@@ -1,0 +1,269 @@
+{
+  "observedAt": "2026-11-28T20:29:30.395278+00:00",
+  "repairCommit": "00dfb9cb710e8ba85e0c3787f6bf60da673acce4",
+  "activationRecordCommit": "d2f7b1ee1661ccb778e69d0eda0d35e823df808d",
+  "currentHead": "d2f7b1ee1661ccb778e69d0eda0d35e823df808d",
+  "previousRuntimeReceiptSha256": "fbde5011f2c3af69c1569aacffed1d4a121beaab73dc49036a63460b85ced179",
+  "decisionWindow": {
+    "path": "logs/decisions/autopsy_2026-11-28.jsonl",
+    "startByte": 16627717,
+    "endByte": 17428434,
+    "sha256": "251c70dc3fb5284e81d9f78adb10fe7ce123185d780a848c287009005f65cd0c",
+    "records": 260,
+    "firstTimestamp": "2026-11-28T19:37:55.315Z",
+    "lastTimestamp": "2026-11-28T20:26:40.876Z",
+    "bySource": {
+      "exit_only": 196,
+      "trading_loop": 64
+    },
+    "executionModes": {
+      "paper": 260
+    },
+    "configurationFingerprints": [
+      "99fe2ac60d6cdebe891843b5c4899528ec036bc1c7cbe08333df29c6b27e94f4"
+    ],
+    "candidateCount": 2,
+    "candidateBearingRecords": 2,
+    "originalMatches": 2,
+    "distinguishingOriginalAdjustedPairs": 2,
+    "mismatches": [],
+    "normalizationErrors": [],
+    "candidates": [
+      {
+        "sourceLine": 5343,
+        "byteOffset": 16990894,
+        "lineSha256WithoutNewline": "c46c1dc122e10ded902737dc214f8a94ad7c2aeb3a770ac6018b8bb23d3382d6",
+        "timestamp": "2026-11-28T20:00:00.596Z",
+        "traceId": "candle_1795896000267_5gy7cq",
+        "symbol": "BTC-USD",
+        "timeframe": "1h",
+        "executionMode": "paper",
+        "strategy": "EMASMACrossover",
+        "recordedBaseConfidence": 0.8,
+        "preservedOriginalConfidence": 0.8,
+        "adjustedPublicConfidence": 0.8739999999999999,
+        "selectionScore": {
+          "scale": "nonnegative_selector",
+          "initial": 0.8,
+          "final": 0.8739999999999999
+        },
+        "contributors": [
+          {
+            "name": "strategy_signal",
+            "type": "base",
+            "confidence": 0.8,
+            "score": 0.8
+          },
+          {
+            "name": "ema_mtf_4h_macd_alignment_context",
+            "type": "annotation",
+            "configuredMultiplier": 1.15,
+            "timeframe": "4h",
+            "direction": "sell",
+            "macdBullish": false
+          },
+          {
+            "name": "atr_pre_entry_filter",
+            "type": "gate",
+            "atrPercent": 0.5754095480530695,
+            "threshold": 0.4,
+            "thresholdSource": "global",
+            "timeframe": "1h",
+            "passed": true
+          },
+          {
+            "name": "regime_boost",
+            "type": "multiplier",
+            "regimeType": "trending",
+            "rawRegime": "trending_down",
+            "regimeConfidence": 0.277246963562753,
+            "positionMultiplier": 1,
+            "configuredMultiplier": 1.15,
+            "previousSelectionScore": 0.8,
+            "nextSelectionScore": 0.9199999999999999,
+            "selectionMultiplier": 1.15
+          },
+          {
+            "name": "volume_profile_boost",
+            "type": "multiplier",
+            "zone": "inValueArea",
+            "currentPrice": 59296.9,
+            "poc": 59854.132,
+            "vah": 60570.316,
+            "val": 59001.532,
+            "configuredMultiplier": 0.95,
+            "previousSelectionScore": 0.9199999999999999,
+            "nextSelectionScore": 0.8739999999999999,
+            "selectionMultiplier": 0.95
+          }
+        ],
+        "competingStrategyMatches": 1,
+        "competingAdjustedConfidence": [
+          0.8739999999999999
+        ],
+        "orchestratorAction": "SELL",
+        "decisionAction": "HOLD",
+        "status": "skip",
+        "skipReason": "asset_already_open",
+        "originalMatchesReceipt": true,
+        "originalDiffersFromAdjusted": true,
+        "adjustedMatchesCompetitor": true
+      },
+      {
+        "sourceLine": 5344,
+        "byteOffset": 16999659,
+        "lineSha256WithoutNewline": "a7035f22bd0ea90fc0bae02ed7515a6d0d5c61cf7a3cfe4d1543f43670dfd94c",
+        "timestamp": "2026-11-28T20:00:00.686Z",
+        "traceId": "candle_1795896000284_sz93qk",
+        "symbol": "BTC-USD",
+        "timeframe": "4h",
+        "executionMode": "paper",
+        "strategy": "EMASMACrossover",
+        "recordedBaseConfidence": 0.675,
+        "preservedOriginalConfidence": 0.675,
+        "adjustedPublicConfidence": 0.64125,
+        "selectionScore": {
+          "scale": "nonnegative_selector",
+          "initial": 0.675,
+          "final": 0.64125
+        },
+        "contributors": [
+          {
+            "name": "strategy_signal",
+            "type": "base",
+            "confidence": 0.675,
+            "score": 0.675
+          },
+          {
+            "name": "ema_mtf_4h_macd_alignment_context",
+            "type": "annotation",
+            "configuredMultiplier": 1.15,
+            "timeframe": "4h",
+            "direction": "sell",
+            "macdBullish": false
+          },
+          {
+            "name": "atr_pre_entry_filter",
+            "type": "gate",
+            "atrPercent": 1.6501596521839246,
+            "threshold": 0.4,
+            "thresholdSource": "global",
+            "timeframe": "4h",
+            "passed": true
+          },
+          {
+            "name": "volume_profile_boost",
+            "type": "multiplier",
+            "zone": "inValueArea",
+            "currentPrice": 59296.9,
+            "poc": 59715.947,
+            "vah": 61882.616,
+            "val": 58302.902,
+            "configuredMultiplier": 0.95,
+            "previousSelectionScore": 0.675,
+            "nextSelectionScore": 0.64125,
+            "selectionMultiplier": 0.95
+          }
+        ],
+        "competingStrategyMatches": 1,
+        "competingAdjustedConfidence": [
+          0.64125
+        ],
+        "orchestratorAction": "SELL",
+        "decisionAction": "HOLD",
+        "status": "skip",
+        "skipReason": "asset_already_open",
+        "originalMatchesReceipt": true,
+        "originalDiffersFromAdjusted": true,
+        "adjustedMatchesCompetitor": true
+      }
+    ]
+  },
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 2158697,
+      "status": "online",
+      "samePidAsActivation": true,
+      "sameStartAsActivation": true,
+      "sameRestartCountAsActivation": true,
+      "canonicalLaunchEnvironmentMatches": true,
+      "profile": null,
+      "alternateDotenvPathPresent": false
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 2218954,
+      "status": "online",
+      "samePidAsActivation": true,
+      "sameStartAsActivation": true,
+      "sameRestartCountAsActivation": true,
+      "canonicalLaunchEnvironmentMatches": true,
+      "profile": null,
+      "alternateDotenvPathPresent": false
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 2158705,
+      "status": "online",
+      "samePidAsActivation": true,
+      "sameStartAsActivation": true,
+      "sameRestartCountAsActivation": true,
+      "canonicalLaunchEnvironmentMatches": true,
+      "profile": null,
+      "alternateDotenvPathPresent": false
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 3509128,
+      "status": "online",
+      "samePidAsActivation": true,
+      "sameStartAsActivation": true,
+      "sameRestartCountAsActivation": true,
+      "canonicalLaunchEnvironmentMatches": true,
+      "profile": "paper",
+      "alternateDotenvPathPresent": false
+    }
+  ],
+  "sourceManifestChecked": 58,
+  "sourceDrift": [],
+  "sourceHashes": {
+    "core/StrategyOrchestrator.js": "cbf5ddf339a08530e0a9cee50dfafe2ab9389e9ef9ac31cae9c47c26f80a1d7b",
+    "core/TradingLoop.js": "50945ec1281fbb9a436c11c99056d5d3095e3e788caa8983123759ee0829b577"
+  },
+  "canonicalConfigurationFilesUnchanged": true,
+  "stateObservation": {
+    "beforePositionCount": 1,
+    "currentPositionCount": 1,
+    "samePositionIds": true,
+    "positionFieldChanges": [
+      {
+        "symbol": "BTC-USD",
+        "changedFields": [
+          "lowestPrice",
+          "maxAdverseExcursionPercent",
+          "maxFavorableExcursionPercent",
+          "maxProfitPercent"
+        ]
+      }
+    ],
+    "closedTradeCountBefore": 1228,
+    "closedTradeCountNow": 1228,
+    "closedTradeCollectionUnchanged": true,
+    "symbolHaltsUnchanged": true,
+    "pauseReason": null,
+    "transition": {
+      "state": "TARGET_ACTIVATED",
+      "activeSession": "crypto",
+      "freezeNewEntries": false
+    }
+  },
+  "observerCorrection": "Initial read-only extraction looked for competingStrategies at the record root. The actual autopsy nests it under orchestratorDecision; the initial assertion stopped publication. Corrected extraction uses the recorded schema. No production file or runtime was changed.",
+  "scope": "Read existing paper decision records and current runtime/source/state only; no imports, synthetic candidates, orders, settings changes or restart.",
+  "acceptance": {
+    "naturalCandidateSerializer": "verified",
+    "freshEntryFill": "not_exercised",
+    "normalizationErrorLivePath": "not_exercised; isolated evidence retained",
+    "fullStop3": "open"
+  }
+}
