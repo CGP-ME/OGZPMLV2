@@ -1,0 +1,228 @@
+{
+  "observedAt": "2026-11-28T19:37:45.336011+00:00",
+  "activatedHead": "00dfb9cb710e8ba85e0c3787f6bf60da673acce4",
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 2158697,
+      "status": "online",
+      "startedAt": 1795285977878,
+      "restartDelta": 0,
+      "pidChanged": false,
+      "canonicalEnvironmentMatches": true,
+      "profile": null,
+      "alternateDotenvPathPresent": false
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 2218954,
+      "status": "online",
+      "startedAt": 1795307302189,
+      "restartDelta": 0,
+      "pidChanged": false,
+      "canonicalEnvironmentMatches": true,
+      "profile": null,
+      "alternateDotenvPathPresent": false
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 2158705,
+      "status": "online",
+      "startedAt": 1795285977962,
+      "restartDelta": 0,
+      "pidChanged": false,
+      "canonicalEnvironmentMatches": true,
+      "profile": null,
+      "alternateDotenvPathPresent": false
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 3509128,
+      "status": "online",
+      "startedAt": 1795894308601,
+      "restartDelta": 1,
+      "pidChanged": true,
+      "canonicalEnvironmentMatches": true,
+      "profile": "paper",
+      "alternateDotenvPathPresent": false
+    }
+  ],
+  "sourceManifestChecked": 58,
+  "sourceDrift": [],
+  "configurationFilesUnchanged": true,
+  "configurationFingerprints": [
+    "99fe2ac60d6cdebe891843b5c4899528ec036bc1c7cbe08333df29c6b27e94f4"
+  ],
+  "positionsBefore": 1,
+  "positionsAfter": 1,
+  "samePositionIds": true,
+  "positionBirthAndPolicyComparison": [
+    {
+      "symbol": "BTC-USD",
+      "fields": []
+    }
+  ],
+  "closedTradesBefore": 1228,
+  "closedTradesAfter": 1228,
+  "symbolHaltsUnchanged": true,
+  "pauseReason": null,
+  "transition": {
+    "state": "TARGET_ACTIVATED",
+    "freezeNewEntries": false,
+    "activeSession": "crypto"
+  },
+  "dashboardConnected": true,
+  "watchdogStarted": true,
+  "liveCandleCounts": [
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "status": "on_time",
+      "count": 244
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "1d",
+      "status": "on_time",
+      "count": 244
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "1h",
+      "status": "on_time",
+      "count": 244
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "status": "on_time",
+      "count": 244
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "30m",
+      "status": "on_time",
+      "count": 244
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "4h",
+      "status": "on_time",
+      "count": 244
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "5m",
+      "status": "on_time",
+      "count": 244
+    }
+  ],
+  "traceCounts": {
+    "CANDLE_INGRESS": 1708,
+    "CANDLE_NORMALIZED": 1708,
+    "LAST_PRICE_INFLUENCE": 1715,
+    "CANDLE_PROCESSOR_RECEIVED": 1708,
+    "CANDLE_ACCEPTED": 2128,
+    "CANDLE_OBSERVATION_ONLY": 488,
+    "BOOT_REST_HYDRATION_CANDLE": 420,
+    "REST_HYDRATION_COMPLETE": 1,
+    "TRADING_CYCLE_TRIGGER": 7,
+    "ANALYSIS_START": 7,
+    "STRATEGY_DECISION": 7,
+    "DECISION_SKIP": 7,
+    "DECISION_AUTOPSY": 29,
+    "EXIT_ONLY_START": 22
+  },
+  "decisionWindow": {
+    "path": "logs/decisions/autopsy_2026-11-28.jsonl",
+    "startByte": 16540146,
+    "endByte": 16627717,
+    "sha256": "47f6fe11346eb923d8a434cc41369d990335beae4a7bd560a4bc105e8c888865",
+    "records": 29,
+    "bySource": {
+      "trading_loop": 7,
+      "exit_only": 22
+    },
+    "executionModes": {
+      "paper": 29
+    },
+    "candidateCount": 0,
+    "mismatchCount": 0,
+    "normalizationErrors": [],
+    "candidates": [],
+    "mismatches": []
+  },
+  "historyFilesPreserved": [
+    {
+      "path": "data/candle-history.json",
+      "exists": true,
+      "bytesBefore": 43406,
+      "bytesAfter": 43406
+    }
+  ],
+  "stderrLines": 1,
+  "limitations": [
+    "Normal paper observation; no order or failure was injected.",
+    "Existing shared source differs from Git in the inherited changes already recorded in the activation manifest.",
+    "Fresh autopsy receipts alone do not prove a new entry fill or profitability."
+  ],
+  "preActivationCandidateContext": {
+    "path": "logs/decisions/autopsy_2026-11-28.jsonl",
+    "prefixBytes": 16540146,
+    "prefixSha256": "f51bccf01cab0c12d5c9c24bff601454c0621a98b80151ef3e64a90a502c2ca9",
+    "candidateBearingRecords": 25,
+    "latest": [
+      {
+        "timestamp": "2026-11-28T13:00:00.697Z",
+        "timeframe": "1h",
+        "candidateCount": 2
+      },
+      {
+        "timestamp": "2026-11-28T14:00:00.899Z",
+        "timeframe": "1h",
+        "candidateCount": 1
+      },
+      {
+        "timestamp": "2026-11-28T15:00:00.776Z",
+        "timeframe": "1h",
+        "candidateCount": 2
+      },
+      {
+        "timestamp": "2026-11-28T16:00:01.098Z",
+        "timeframe": "1h",
+        "candidateCount": 2
+      },
+      {
+        "timestamp": "2026-11-28T16:00:01.397Z",
+        "timeframe": "4h",
+        "candidateCount": 1
+      },
+      {
+        "timestamp": "2026-11-28T17:00:01.529Z",
+        "timeframe": "1h",
+        "candidateCount": 1
+      },
+      {
+        "timestamp": "2026-11-28T18:00:00.794Z",
+        "timeframe": "1h",
+        "candidateCount": 1
+      },
+      {
+        "timestamp": "2026-11-28T19:00:00.871Z",
+        "timeframe": "1h",
+        "candidateCount": 2
+      }
+    ]
+  },
+  "startupLogAssessment": {
+    "stdoutReviewedLines": 11400,
+    "newStartupErrorObserved": false,
+    "stderrOnly": "One dashboard WebSocket-close message during the restart window; new process dashboard connection confirmed. The line itself has no PID.",
+    "keywordMatchQualification": "The only non-trace standalone error/halt/failure word match is PositionTracker describing its existing halt-on-mutation policy."
+  },
+  "acceptance": {
+    "restartAndPreservation": "verified",
+    "liveConfidenceCandidate": "pending_natural_candidate",
+    "fullStop3": "open"
+  }
+}
