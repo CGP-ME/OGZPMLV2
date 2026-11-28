@@ -315,7 +315,7 @@ class TradingLoop {
     return {
       name: this._ledgerStrategyName(result, index),
       direction: this._ledgerDirection(result?.direction, `allResults[${index}].direction`),
-      baseConfidence: this._ledgerConfidence01(result?.confidence, `allResults[${index}].confidence`),
+      baseConfidence: this._ledgerConfidence01(result?.decisionAttribution?.baseConfidence, `allResults[${index}].decisionAttribution.baseConfidence`),
       reason: this._ledgerText(result?.reason || result?.reasons?.join('; '), `allResults[${index}].reason`),
       learningSnapshot: this._ledgerLearningSnapshot(result, 'candidate'),
       decisionAttribution: this._ledgerDecisionAttribution(result, index),
@@ -366,7 +366,7 @@ class TradingLoop {
           name: this._autopsyText(result?.strategyName || result?.name),
           direction: this._autopsyText(result?.direction),
           baseConfidence: null,
-          baseConfidenceRaw: result?.confidence ?? null,
+          baseConfidenceRaw: result?.decisionAttribution?.baseConfidence ?? null,
           reason: this._autopsyText(result?.reason || (Array.isArray(result?.reasons) ? result.reasons.join('; ') : null)),
           normalizationError: error.message,
           raw: this._autopsyRaw(result),

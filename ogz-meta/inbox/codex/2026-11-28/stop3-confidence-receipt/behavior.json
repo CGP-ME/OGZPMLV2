@@ -1,0 +1,253 @@
+{
+  "scope": "Original strategy confidence in entry and autopsy receipts",
+  "base": "02e6e66c6c5d2da9b587295308204730b78c2767",
+  "reviewTree": "deb7c3639097bfffba00bd0b5a875f2085ab8d87",
+  "runs": {
+    "before": {
+      "fixture": true,
+      "phase": "before",
+      "sourceReference": "working-snapshot",
+      "verification": "isolated production receipt methods",
+      "limitations": [
+        "Synthetic inputs; no complete strategy evaluation, order submission or live paper activation."
+      ],
+      "sourceHashes": {
+        "core/TradingLoop.js": "d81174fcca57417b8ba981b2d623d84df4045e440dc8377a3f8c4b1c13421d81",
+        "core/StrategyOrchestrator.js": "cbf5ddf339a08530e0a9cee50dfafe2ab9389e9ef9ac31cae9c47c26f80a1d7b",
+        "core/dto/DecisionLedgerSchema.js": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+        "core/DecisionAutopsyLogger.js": "bfc8289809490d509e0ddf2ab651fdac40ac3f23b89810ad204ebceea807f9ca",
+        "foundation/ConfigLoader.js": "4c777679e4fc7071b05d4aad47fdfba09554e471b150ea001798d150e5d7cf84",
+        "config/settings.json": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+        "config/internals.json": "7191a5e895f0426dc4ed7109bd52216fe5605f1e5df1577a2adeb73d7fcc70e2",
+        "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+        "test/helpers/require-isolation.cjs": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee"
+      },
+      "rows": [
+        {
+          "scenario": "penalty",
+          "original": 0.8,
+          "selectionScore": 0.782,
+          "adjusted": 0.782,
+          "entryBase": 0.782,
+          "autopsyBase": 0.782,
+          "competitorAdjusted": 0.782,
+          "inputUnchanged": true,
+          "schemaAccepted": true
+        },
+        {
+          "scenario": "boost",
+          "original": 0.6,
+          "selectionScore": 0.72,
+          "adjusted": 0.72,
+          "entryBase": 0.72,
+          "autopsyBase": 0.72,
+          "competitorAdjusted": 0.72,
+          "inputUnchanged": true,
+          "schemaAccepted": true
+        },
+        {
+          "scenario": "capped_boost",
+          "original": 0.8,
+          "selectionScore": 1.2,
+          "adjusted": 1,
+          "entryBase": 1,
+          "autopsyBase": 1,
+          "competitorAdjusted": 1,
+          "inputUnchanged": true,
+          "schemaAccepted": true
+        },
+        {
+          "scenario": "unchanged",
+          "original": 0.65,
+          "selectionScore": 0.65,
+          "adjusted": 0.65,
+          "entryBase": 0.65,
+          "autopsyBase": 0.65,
+          "competitorAdjusted": 0.65,
+          "inputUnchanged": true,
+          "schemaAccepted": true
+        }
+      ],
+      "errorReceipt": {
+        "baseConfidence": null,
+        "baseConfidenceRaw": 0.782,
+        "normalizationError": "[LEDGER] allResults[0].reason missing or blank",
+        "rawInputPreserved": true
+      },
+      "persisted": {
+        "primaryWrite": true,
+        "valuesReadBack": true,
+        "path": "logs/decisions/autopsy_2026-11-28.jsonl"
+      }
+    },
+    "after-working": {
+      "fixture": true,
+      "phase": "after",
+      "sourceReference": "working-snapshot",
+      "verification": "isolated production receipt methods",
+      "limitations": [
+        "Synthetic inputs; no complete strategy evaluation, order submission or live paper activation."
+      ],
+      "sourceHashes": {
+        "core/TradingLoop.js": "50945ec1281fbb9a436c11c99056d5d3095e3e788caa8983123759ee0829b577",
+        "core/StrategyOrchestrator.js": "cbf5ddf339a08530e0a9cee50dfafe2ab9389e9ef9ac31cae9c47c26f80a1d7b",
+        "core/dto/DecisionLedgerSchema.js": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+        "core/DecisionAutopsyLogger.js": "bfc8289809490d509e0ddf2ab651fdac40ac3f23b89810ad204ebceea807f9ca",
+        "foundation/ConfigLoader.js": "4c777679e4fc7071b05d4aad47fdfba09554e471b150ea001798d150e5d7cf84",
+        "config/settings.json": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+        "config/internals.json": "7191a5e895f0426dc4ed7109bd52216fe5605f1e5df1577a2adeb73d7fcc70e2",
+        "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+        "test/helpers/require-isolation.cjs": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee"
+      },
+      "rows": [
+        {
+          "scenario": "penalty",
+          "original": 0.8,
+          "selectionScore": 0.782,
+          "adjusted": 0.782,
+          "entryBase": 0.8,
+          "autopsyBase": 0.8,
+          "competitorAdjusted": 0.782,
+          "inputUnchanged": true,
+          "schemaAccepted": true
+        },
+        {
+          "scenario": "boost",
+          "original": 0.6,
+          "selectionScore": 0.72,
+          "adjusted": 0.72,
+          "entryBase": 0.6,
+          "autopsyBase": 0.6,
+          "competitorAdjusted": 0.72,
+          "inputUnchanged": true,
+          "schemaAccepted": true
+        },
+        {
+          "scenario": "capped_boost",
+          "original": 0.8,
+          "selectionScore": 1.2,
+          "adjusted": 1,
+          "entryBase": 0.8,
+          "autopsyBase": 0.8,
+          "competitorAdjusted": 1,
+          "inputUnchanged": true,
+          "schemaAccepted": true
+        },
+        {
+          "scenario": "unchanged",
+          "original": 0.65,
+          "selectionScore": 0.65,
+          "adjusted": 0.65,
+          "entryBase": 0.65,
+          "autopsyBase": 0.65,
+          "competitorAdjusted": 0.65,
+          "inputUnchanged": true,
+          "schemaAccepted": true
+        }
+      ],
+      "errorReceipt": {
+        "baseConfidence": null,
+        "baseConfidenceRaw": 0.8,
+        "normalizationError": "[LEDGER] allResults[0].reason missing or blank",
+        "rawInputPreserved": true
+      },
+      "persisted": {
+        "primaryWrite": true,
+        "valuesReadBack": true,
+        "path": "logs/decisions/autopsy_2026-11-28.jsonl"
+      }
+    },
+    "after-candidate": {
+      "fixture": true,
+      "phase": "after",
+      "sourceReference": "deb7c3639097bfffba00bd0b5a875f2085ab8d87",
+      "verification": "isolated production receipt methods",
+      "limitations": [
+        "Synthetic inputs; no complete strategy evaluation, order submission or live paper activation."
+      ],
+      "sourceHashes": {
+        "core/TradingLoop.js": "b8830ef91dfe83374f2bb721b816925dcea1b00c4c20248e276e6c9019b9818a",
+        "core/StrategyOrchestrator.js": "3517dbea182aa895160fae51778ac150950d0f16ab7e47710ad83fe39bf4257a",
+        "core/dto/DecisionLedgerSchema.js": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+        "core/DecisionAutopsyLogger.js": "bfc8289809490d509e0ddf2ab651fdac40ac3f23b89810ad204ebceea807f9ca",
+        "foundation/ConfigLoader.js": "b9918dffd10c213448a14dcb50cb08b59caff2b74959a8a92d6222880260b767",
+        "config/settings.json": "41d46c6d9f9f098022464c091520dfbfdac9f8312fda51178eaadd7ba565f484",
+        "config/internals.json": "9655db5b575b826acd814c353189883c389bbbf19bfb16a42bcbdb4cf08d7daa",
+        "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+        "test/helpers/require-isolation.cjs": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee"
+      },
+      "rows": [
+        {
+          "scenario": "penalty",
+          "original": 0.8,
+          "selectionScore": 0.782,
+          "adjusted": 0.782,
+          "entryBase": 0.8,
+          "autopsyBase": 0.8,
+          "competitorAdjusted": 0.782,
+          "inputUnchanged": true,
+          "schemaAccepted": true
+        },
+        {
+          "scenario": "boost",
+          "original": 0.6,
+          "selectionScore": 0.72,
+          "adjusted": 0.72,
+          "entryBase": 0.6,
+          "autopsyBase": 0.6,
+          "competitorAdjusted": 0.72,
+          "inputUnchanged": true,
+          "schemaAccepted": true
+        },
+        {
+          "scenario": "capped_boost",
+          "original": 0.8,
+          "selectionScore": 1.2,
+          "adjusted": 1,
+          "entryBase": 0.8,
+          "autopsyBase": 0.8,
+          "competitorAdjusted": 1,
+          "inputUnchanged": true,
+          "schemaAccepted": true
+        },
+        {
+          "scenario": "unchanged",
+          "original": 0.65,
+          "selectionScore": 0.65,
+          "adjusted": 0.65,
+          "entryBase": 0.65,
+          "autopsyBase": 0.65,
+          "competitorAdjusted": 0.65,
+          "inputUnchanged": true,
+          "schemaAccepted": true
+        }
+      ],
+      "errorReceipt": {
+        "baseConfidence": null,
+        "baseConfidenceRaw": 0.8,
+        "normalizationError": "[LEDGER] allResults[0].reason missing or blank",
+        "rawInputPreserved": true
+      },
+      "persisted": {
+        "primaryWrite": true,
+        "valuesReadBack": true,
+        "path": "logs/decisions/autopsy_2026-11-28.jsonl"
+      }
+    }
+  },
+  "workingAndPinnedBehaviorEqual": true,
+  "logs": {
+    "before": {
+      "path": "before.log",
+      "sha256": "14e54d437f13833f1c92d322dbbabbba2215f97e288f91a8ada995a5d79df280"
+    },
+    "after-working": {
+      "path": "after-working.log",
+      "sha256": "99a053819cc1761d0307b2dd03c2b6a6de06f5085f1ad7db8c17b6567190c625"
+    },
+    "after-candidate": {
+      "path": "after-candidate.log",
+      "sha256": "9e278b0c468c09bf4032ed0c9a160ed664bcaf31542b03c104f4d3b65d16f9dd"
+    }
+  }
+}
