@@ -1,0 +1,465 @@
+{
+  "candidate": {
+    "base": "46b901eb2bad1a0ac51c58231bfcd18c483396b8",
+    "candidate": "b2af8cadc45898d902bb75a61ff5a8336e5a6c07",
+    "ownedPaths": [
+      "core/StrategyOrchestrator.js",
+      "core/TradingLoop.js"
+    ],
+    "supersededCandidate": "4b201e450381d0e9f8c8f1a35caa068c7419cb0c"
+  },
+  "verification": "Real StrategyOrchestrator.evaluate, shared entry/autopsy receipt methods, schema and autopsy persistence",
+  "comparisons": [
+    {
+      "lane": "working",
+      "scenarios": 8,
+      "allExistingDecisionFieldsIdentical": true,
+      "excludedFields": [
+        "allResults[].rejected",
+        "allResults[].rejectReason"
+      ],
+      "decisionProjectionSha256": "70eb4048970c424f6b32dcaaaf94087121cf7efa194b3b1d904914e931fd098c"
+    },
+    {
+      "lane": "pinned",
+      "scenarios": 8,
+      "allExistingDecisionFieldsIdentical": true,
+      "excludedFields": [
+        "allResults[].rejected",
+        "allResults[].rejectReason"
+      ],
+      "decisionProjectionSha256": "4b88d517b3e3bdf6fd10c202b98d2a8a24fd37b1e5bc932cfa3a6ffef572d796"
+    }
+  ],
+  "rowsMatchAcrossWorkingAndPinnedSources": true,
+  "runs": {
+    "before-working": {
+      "phase": "before",
+      "sourceReference": "captured-working-before",
+      "sourceHashes": {
+        "core/TradingLoop.js": "50945ec1281fbb9a436c11c99056d5d3095e3e788caa8983123759ee0829b577",
+        "core/StrategyOrchestrator.js": "cbf5ddf339a08530e0a9cee50dfafe2ab9389e9ef9ac31cae9c47c26f80a1d7b",
+        "core/ExitContractManager.js": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+        "core/dto/DecisionLedgerSchema.js": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+        "core/DecisionAutopsyLogger.js": "bfc8289809490d509e0ddf2ab651fdac40ac3f23b89810ad204ebceea807f9ca",
+        "foundation/ConfigLoader.js": "4c777679e4fc7071b05d4aad47fdfba09554e471b150ea001798d150e5d7cf84",
+        "config/settings.json": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+        "config/internals.json": "7191a5e895f0426dc4ed7109bd52216fe5605f1e5df1577a2adeb73d7fcc70e2",
+        "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+        "test/helpers/require-isolation.cjs": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee"
+      },
+      "fixtureSha256": "2120f8d2e9190be9edbaf76193fbb254150aa40850a6daa99cf6dc855574bd16",
+      "errorReceipt": {
+        "normalizationError": "[LEDGER] allResults[1].confidence must be explicit 0..1 confidence (got invalid)",
+        "rawInputPreserved": true,
+        "rejected": true
+      },
+      "persisted": {
+        "primaryWrite": true,
+        "valuesReadBack": true,
+        "path": "logs/decisions/autopsy_2026-11-28.jsonl"
+      },
+      "limitations": [
+        "Synthetic strategy callbacks and market inputs, including explicit unavailable MTF input.",
+        "No built-in signal-generation acceptance, broker submission, full entry journal or live runtime activation."
+      ],
+      "completeReceiptSha256": "c91bb9bf85532582d93e1f47f11ad179f6afb1e91c036841f97b1cdd9e0f2394",
+      "completeLogSha256": "bc40e122cd74cd8af18963d8965e2c82f1f7cf9527255b671f950f342a830b8e",
+      "exitCode": 0
+    },
+    "after-working": {
+      "phase": "after",
+      "sourceReference": "working-snapshot",
+      "sourceHashes": {
+        "core/TradingLoop.js": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e",
+        "core/StrategyOrchestrator.js": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+        "core/ExitContractManager.js": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+        "core/dto/DecisionLedgerSchema.js": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+        "core/DecisionAutopsyLogger.js": "bfc8289809490d509e0ddf2ab651fdac40ac3f23b89810ad204ebceea807f9ca",
+        "foundation/ConfigLoader.js": "4c777679e4fc7071b05d4aad47fdfba09554e471b150ea001798d150e5d7cf84",
+        "config/settings.json": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+        "config/internals.json": "7191a5e895f0426dc4ed7109bd52216fe5605f1e5df1577a2adeb73d7fcc70e2",
+        "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+        "test/helpers/require-isolation.cjs": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee"
+      },
+      "fixtureSha256": "2120f8d2e9190be9edbaf76193fbb254150aa40850a6daa99cf6dc855574bd16",
+      "errorReceipt": {
+        "normalizationError": "[LEDGER] allResults[1].confidence must be explicit 0..1 confidence (got invalid)",
+        "rawInputPreserved": true,
+        "rejected": true
+      },
+      "persisted": {
+        "primaryWrite": true,
+        "valuesReadBack": true,
+        "path": "logs/decisions/autopsy_2026-11-28.jsonl"
+      },
+      "limitations": [
+        "Synthetic strategy callbacks and market inputs, including explicit unavailable MTF input.",
+        "No built-in signal-generation acceptance, broker submission, full entry journal or live runtime activation."
+      ],
+      "completeReceiptSha256": "d3c7c80624a5add6d90f9da4e6dca9d56533d2c754bd982aaa8566bb8525ba38",
+      "completeLogSha256": "1786eef0675e62de85bb3518f19b0c3310a06194fcf231e659725f18adaac237",
+      "exitCode": 0
+    },
+    "before-pinned": {
+      "phase": "before",
+      "sourceReference": "46b901eb2bad1a0ac51c58231bfcd18c483396b8",
+      "sourceHashes": {
+        "core/TradingLoop.js": "b8830ef91dfe83374f2bb721b816925dcea1b00c4c20248e276e6c9019b9818a",
+        "core/StrategyOrchestrator.js": "3517dbea182aa895160fae51778ac150950d0f16ab7e47710ad83fe39bf4257a",
+        "core/ExitContractManager.js": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+        "core/dto/DecisionLedgerSchema.js": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+        "core/DecisionAutopsyLogger.js": "bfc8289809490d509e0ddf2ab651fdac40ac3f23b89810ad204ebceea807f9ca",
+        "foundation/ConfigLoader.js": "b9918dffd10c213448a14dcb50cb08b59caff2b74959a8a92d6222880260b767",
+        "config/settings.json": "41d46c6d9f9f098022464c091520dfbfdac9f8312fda51178eaadd7ba565f484",
+        "config/internals.json": "9655db5b575b826acd814c353189883c389bbbf19bfb16a42bcbdb4cf08d7daa",
+        "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+        "test/helpers/require-isolation.cjs": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee"
+      },
+      "fixtureSha256": "2120f8d2e9190be9edbaf76193fbb254150aa40850a6daa99cf6dc855574bd16",
+      "errorReceipt": {
+        "normalizationError": "[LEDGER] allResults[1].confidence must be explicit 0..1 confidence (got invalid)",
+        "rawInputPreserved": true,
+        "rejected": true
+      },
+      "persisted": {
+        "primaryWrite": true,
+        "valuesReadBack": true,
+        "path": "logs/decisions/autopsy_2026-11-28.jsonl"
+      },
+      "limitations": [
+        "Synthetic strategy callbacks and market inputs, including explicit unavailable MTF input.",
+        "No built-in signal-generation acceptance, broker submission, full entry journal or live runtime activation."
+      ],
+      "completeReceiptSha256": "43e60d1f2ee7eb0e5e07bd393d3f37fe6cee94becd71cde619925790312d2cd5",
+      "completeLogSha256": "ca3e69807ee0c2342f030c2b809d4192c13d70e140955d6c492916039862480d",
+      "exitCode": 0
+    },
+    "after-pinned": {
+      "phase": "after",
+      "sourceReference": "b2af8cadc45898d902bb75a61ff5a8336e5a6c07",
+      "sourceHashes": {
+        "core/TradingLoop.js": "058976900c1ce09257fd6eb994b327226bd12d74aca00c62688cc4b858231927",
+        "core/StrategyOrchestrator.js": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+        "core/ExitContractManager.js": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+        "core/dto/DecisionLedgerSchema.js": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+        "core/DecisionAutopsyLogger.js": "bfc8289809490d509e0ddf2ab651fdac40ac3f23b89810ad204ebceea807f9ca",
+        "foundation/ConfigLoader.js": "b9918dffd10c213448a14dcb50cb08b59caff2b74959a8a92d6222880260b767",
+        "config/settings.json": "41d46c6d9f9f098022464c091520dfbfdac9f8312fda51178eaadd7ba565f484",
+        "config/internals.json": "9655db5b575b826acd814c353189883c389bbbf19bfb16a42bcbdb4cf08d7daa",
+        "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+        "test/helpers/require-isolation.cjs": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee"
+      },
+      "fixtureSha256": "2120f8d2e9190be9edbaf76193fbb254150aa40850a6daa99cf6dc855574bd16",
+      "errorReceipt": {
+        "normalizationError": "[LEDGER] allResults[1].confidence must be explicit 0..1 confidence (got invalid)",
+        "rawInputPreserved": true,
+        "rejected": true
+      },
+      "persisted": {
+        "primaryWrite": true,
+        "valuesReadBack": true,
+        "path": "logs/decisions/autopsy_2026-11-28.jsonl"
+      },
+      "limitations": [
+        "Synthetic strategy callbacks and market inputs, including explicit unavailable MTF input.",
+        "No built-in signal-generation acceptance, broker submission, full entry journal or live runtime activation."
+      ],
+      "completeReceiptSha256": "85593d090e981088cb79b7c7946a2df4d4552fc467a398f6f2302c57f2499fac",
+      "completeLogSha256": "5af4f278706cebbfe4f16031002cfeb7c7fe8ce2d2691c618ec5b2c9d29c5939",
+      "exitCode": 0
+    }
+  },
+  "cases": [
+    {
+      "scenario": "lower_rank",
+      "action": "BUY",
+      "winner": "MarketRegime",
+      "before": [
+        {
+          "name": "MarketRegime",
+          "adjustedConfidence": 0.8,
+          "rankingScore": 0.8,
+          "rejected": false,
+          "rejectReason": null
+        },
+        {
+          "name": "CandlePattern",
+          "adjustedConfidence": 0.6,
+          "rankingScore": 0.6,
+          "rejected": true,
+          "rejectReason": "Lower confidence than winner"
+        }
+      ],
+      "after": [
+        {
+          "name": "MarketRegime",
+          "adjustedConfidence": 0.8,
+          "rankingScore": 0.8,
+          "rejected": false,
+          "rejectReason": null
+        },
+        {
+          "name": "CandlePattern",
+          "adjustedConfidence": 0.6,
+          "rankingScore": 0.6,
+          "rejected": true,
+          "rejectReason": "Lower ranking score 0.6 than MarketRegime (0.8)"
+        }
+      ],
+      "filtered": [],
+      "entryAndAutopsyAgree": true,
+      "schemaPreservesOutcome": true,
+      "recordingDoesNotMutateDecision": true
+    },
+    {
+      "scenario": "exact_tie",
+      "action": "BUY",
+      "winner": "CandlePattern",
+      "before": [
+        {
+          "name": "CandlePattern",
+          "adjustedConfidence": 0.8,
+          "rankingScore": 0.8,
+          "rejected": false,
+          "rejectReason": null
+        },
+        {
+          "name": "MarketRegime",
+          "adjustedConfidence": 0.8,
+          "rankingScore": 0.8,
+          "rejected": true,
+          "rejectReason": "Lower confidence than winner"
+        }
+      ],
+      "after": [
+        {
+          "name": "CandlePattern",
+          "adjustedConfidence": 0.8,
+          "rankingScore": 0.8,
+          "rejected": false,
+          "rejectReason": null
+        },
+        {
+          "name": "MarketRegime",
+          "adjustedConfidence": 0.8,
+          "rankingScore": 0.8,
+          "rejected": true,
+          "rejectReason": "Equal ranking score 0.8; CandlePattern selected by existing candidate order"
+        }
+      ],
+      "filtered": [],
+      "entryAndAutopsyAgree": true,
+      "schemaPreservesOutcome": true,
+      "recordingDoesNotMutateDecision": true
+    },
+    {
+      "scenario": "reversed_exact_tie",
+      "action": "SELL",
+      "winner": "MarketRegime",
+      "before": [
+        {
+          "name": "MarketRegime",
+          "adjustedConfidence": 0.8,
+          "rankingScore": 0.8,
+          "rejected": false,
+          "rejectReason": null
+        },
+        {
+          "name": "CandlePattern",
+          "adjustedConfidence": 0.8,
+          "rankingScore": 0.8,
+          "rejected": true,
+          "rejectReason": "Lower confidence than winner"
+        }
+      ],
+      "after": [
+        {
+          "name": "MarketRegime",
+          "adjustedConfidence": 0.8,
+          "rankingScore": 0.8,
+          "rejected": false,
+          "rejectReason": null
+        },
+        {
+          "name": "CandlePattern",
+          "adjustedConfidence": 0.8,
+          "rankingScore": 0.8,
+          "rejected": true,
+          "rejectReason": "Equal ranking score 0.8; MarketRegime selected by existing candidate order"
+        }
+      ],
+      "filtered": [],
+      "entryAndAutopsyAgree": true,
+      "schemaPreservesOutcome": true,
+      "recordingDoesNotMutateDecision": true
+    },
+    {
+      "scenario": "no_qualified_winner",
+      "action": "HOLD",
+      "winner": null,
+      "before": [
+        {
+          "name": "CandlePattern",
+          "adjustedConfidence": 0.2,
+          "rankingScore": 0.2,
+          "rejected": true,
+          "rejectReason": "Lower confidence than winner"
+        },
+        {
+          "name": "MarketRegime",
+          "adjustedConfidence": 0.1,
+          "rankingScore": 0.1,
+          "rejected": true,
+          "rejectReason": "Lower confidence than winner"
+        }
+      ],
+      "after": [
+        {
+          "name": "CandlePattern",
+          "adjustedConfidence": 0.2,
+          "rankingScore": 0.2,
+          "rejected": true,
+          "rejectReason": "Ranking score 0.2 did not meet selection threshold 0.35"
+        },
+        {
+          "name": "MarketRegime",
+          "adjustedConfidence": 0.1,
+          "rankingScore": 0.1,
+          "rejected": true,
+          "rejectReason": "Ranking score 0.1 did not meet selection threshold 0.35"
+        }
+      ],
+      "filtered": [],
+      "entryAndAutopsyAgree": true,
+      "schemaPreservesOutcome": true,
+      "recordingDoesNotMutateDecision": true
+    },
+    {
+      "scenario": "below_threshold_competitor",
+      "action": "BUY",
+      "winner": "CandlePattern",
+      "before": [
+        {
+          "name": "CandlePattern",
+          "adjustedConfidence": 0.8,
+          "rankingScore": 0.8,
+          "rejected": false,
+          "rejectReason": null
+        },
+        {
+          "name": "MarketRegime",
+          "adjustedConfidence": 0.2,
+          "rankingScore": 0.2,
+          "rejected": true,
+          "rejectReason": "Lower confidence than winner"
+        }
+      ],
+      "after": [
+        {
+          "name": "CandlePattern",
+          "adjustedConfidence": 0.8,
+          "rankingScore": 0.8,
+          "rejected": false,
+          "rejectReason": null
+        },
+        {
+          "name": "MarketRegime",
+          "adjustedConfidence": 0.2,
+          "rankingScore": 0.2,
+          "rejected": true,
+          "rejectReason": "Ranking score 0.2 did not meet selection threshold 0.35"
+        }
+      ],
+      "filtered": [],
+      "entryAndAutopsyAgree": true,
+      "schemaPreservesOutcome": true,
+      "recordingDoesNotMutateDecision": true
+    },
+    {
+      "scenario": "capped_public_scores",
+      "action": "BUY",
+      "winner": "EMASMACrossover",
+      "before": [
+        {
+          "name": "EMASMACrossover",
+          "adjustedConfidence": 1,
+          "rankingScore": 1.3109999999999997,
+          "rejected": false,
+          "rejectReason": null
+        },
+        {
+          "name": "MarketRegime",
+          "adjustedConfidence": 1,
+          "rankingScore": 1,
+          "rejected": true,
+          "rejectReason": "Lower confidence than winner"
+        }
+      ],
+      "after": [
+        {
+          "name": "EMASMACrossover",
+          "adjustedConfidence": 1,
+          "rankingScore": 1.3109999999999997,
+          "rejected": false,
+          "rejectReason": null
+        },
+        {
+          "name": "MarketRegime",
+          "adjustedConfidence": 1,
+          "rankingScore": 1,
+          "rejected": true,
+          "rejectReason": "Lower ranking score 1 than EMASMACrossover (1.3109999999999997)"
+        }
+      ],
+      "filtered": [],
+      "entryAndAutopsyAgree": true,
+      "schemaPreservesOutcome": true,
+      "recordingDoesNotMutateDecision": true
+    },
+    {
+      "scenario": "contract_filtered",
+      "action": "BUY",
+      "winner": "CandlePattern",
+      "before": [
+        {
+          "name": "CandlePattern",
+          "adjustedConfidence": 0.8,
+          "rankingScore": 0.8,
+          "rejected": false,
+          "rejectReason": null
+        }
+      ],
+      "after": [
+        {
+          "name": "CandlePattern",
+          "adjustedConfidence": 0.8,
+          "rankingScore": 0.8,
+          "rejected": false,
+          "rejectReason": null
+        }
+      ],
+      "filtered": [
+        {
+          "name": "RSI",
+          "rejectedBy": "exit_contract_confidence_gate",
+          "rejectReason": "confidence 50.0% below exit contract min 60.0%"
+        }
+      ],
+      "entryAndAutopsyAgree": true,
+      "schemaPreservesOutcome": true,
+      "recordingDoesNotMutateDecision": true
+    },
+    {
+      "scenario": "no_signals",
+      "action": "HOLD",
+      "winner": null,
+      "before": [],
+      "after": [],
+      "filtered": [],
+      "entryAndAutopsyAgree": true,
+      "schemaPreservesOutcome": true,
+      "recordingDoesNotMutateDecision": true
+    }
+  ]
+}

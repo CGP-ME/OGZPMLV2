@@ -2814,15 +2814,29 @@ class StrategyOrchestrator {
       }
     }
 
-    const publicResults = results.map(publicResult);
-    const publicFilteredResults = filteredResults.map(publicResult);
-    const publicUnavailableStrategies = unavailableStrategies.map(item => ({ ...item }));
-
     // ─── Step 3: Filter by ranking score threshold ───
     // Regime/VP multipliers historically affected eligibility before winner
     // selection. Public/risk/exit confidence remains bounded by capping that
     // boosted score to 1.0 at the orchestrator boundary.
     const qualified = results.filter(r => r.rankingScore >= this.minStrategyConfidence);
+    const winner = qualified[0];
+    // Record the selection outcome here, while the exact candidate and uncapped
+    // ranking scores are available. Receipt consumers must not infer it by name.
+    for (const result of results) {
+      result.rejected = result !== winner;
+      if (result === winner) {
+        result.rejectReason = null;
+      } else if (!qualified.includes(result)) {
+        result.rejectReason = `Ranking score ${result.rankingScore} did not meet selection threshold ${this.minStrategyConfidence}`;
+      } else if (result.rankingScore === winner.rankingScore) {
+        result.rejectReason = `Equal ranking score ${result.rankingScore}; ${winner.strategyName} selected by existing candidate order`;
+      } else {
+        result.rejectReason = `Lower ranking score ${result.rankingScore} than ${winner.strategyName} (${winner.rankingScore})`;
+      }
+    }
+    const publicResults = results.map(publicResult);
+    const publicFilteredResults = filteredResults.map(publicResult);
+    const publicUnavailableStrategies = unavailableStrategies.map(item => ({ ...item }));
 
     if (qualified.length === 0) {
       const reasons = results.length > 0
@@ -2853,7 +2867,6 @@ class StrategyOrchestrator {
     }
 
     // ─── Step 4: Winner = highest ranking score among bounded candidates ───
-    const winner = qualified[0];
     const publicWinnerConfidence = boundedConfidenceFromRankingScore(winner.rankingScore, `${winner.strategyName}.winnerRankingScore`);
     assertRankingScore(winner.rankingScore, `${winner.strategyName}.winnerRankingScore`);
 

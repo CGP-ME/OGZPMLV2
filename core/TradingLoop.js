@@ -330,13 +330,13 @@ class TradingLoop {
     };
   }
 
-  _ledgerCompetingStrategy(result, index, winnerName, winnerIndex) {
+  _ledgerCompetingStrategy(result, index, winnerIndex) {
     const name = this._ledgerStrategyName(result, index);
     return {
       name,
       adjustedConfidence: this._ledgerConfidence01(result?.confidence, `allResults[${index}].confidence`),
-      rejected: name !== winnerName,
-      rejectReason: name !== winnerName ? 'Lower confidence than winner' : null,
+      rejected: result.rejected,
+      rejectReason: result.rejectReason,
       learningSnapshot: this._ledgerLearningSnapshot(result, index === winnerIndex ? 'winner' : 'competitor'),
       decisionAttribution: this._ledgerDecisionAttribution(result, index),
       ...this._ledgerSignalMetadata(result, index),
@@ -403,13 +403,13 @@ class TradingLoop {
     const winnerAttribution = this._autopsyWinnerAttribution(allResults, winnerName);
     return allResults.map((result, index) => {
       try {
-        return this._ledgerCompetingStrategy(result, index, winnerName, winnerAttribution.winnerIndex);
+        return this._ledgerCompetingStrategy(result, index, winnerAttribution.winnerIndex);
       } catch (error) {
         return {
           name: this._autopsyText(result?.strategyName || result?.name),
           adjustedConfidence: null,
           adjustedConfidenceRaw: result?.confidence ?? null,
-          rejected: this._autopsyText(result?.strategyName || result?.name) !== winnerName,
+          rejected: result?.rejected,
           rejectReason: error.message,
           normalizationError: error.message,
           raw: this._autopsyRaw(result),
@@ -1815,7 +1815,7 @@ class TradingLoop {
             reason: allResults.length > 1
               ? `${winnerName} (${orchResult.confidence.toFixed(1)}%) selected over ${allResults.length - 1} alternatives`
               : `${winnerName} selected at ${orchResult.confidence.toFixed(1)}%`,
-            competingStrategies: allResults.map((result, index) => this._ledgerCompetingStrategy(result, index, winnerName, winnerIndex)),
+            competingStrategies: allResults.map((result, index) => this._ledgerCompetingStrategy(result, index, winnerIndex)),
             filteredStrategies: filteredResults.map((result, index) => this._ledgerFilteredStrategy(result, index)),
           },
           confluence: {

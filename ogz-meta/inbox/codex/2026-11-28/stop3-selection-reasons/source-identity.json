@@ -1,0 +1,70 @@
+{
+  "base": "46b901eb2bad1a0ac51c58231bfcd18c483396b8",
+  "candidate": "b2af8cadc45898d902bb75a61ff5a8336e5a6c07",
+  "ownedPaths": [
+    "core/StrategyOrchestrator.js",
+    "core/TradingLoop.js"
+  ],
+  "supersededCandidate": "4b201e450381d0e9f8c8f1a35caa068c7419cb0c",
+  "sourceManifest": [
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "baseSha256": "3517dbea182aa895160fae51778ac150950d0f16ab7e47710ad83fe39bf4257a",
+      "candidateSha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+      "workingBeforeSha256": "cbf5ddf339a08530e0a9cee50dfafe2ab9389e9ef9ac31cae9c47c26f80a1d7b",
+      "workingAfterSha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "baseSha256": "b8830ef91dfe83374f2bb721b816925dcea1b00c4c20248e276e6c9019b9818a",
+      "candidateSha256": "058976900c1ce09257fd6eb994b327226bd12d74aca00c62688cc4b858231927",
+      "workingBeforeSha256": "50945ec1281fbb9a436c11c99056d5d3095e3e788caa8983123759ee0829b577",
+      "workingAfterSha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e"
+    }
+  ],
+  "fixtureSha256": "2120f8d2e9190be9edbaf76193fbb254150aa40850a6daa99cf6dc855574bd16",
+  "behaviorReceiptSha256": "8fd2eb2b28ee416de75c5bba6fa522abe6c77914d5602b2e14cb601704452c60",
+  "inheritedTrackedPaths": [
+    "CHANGELOG.md",
+    "config/internals.json",
+    "config/settings.json",
+    "core/ExitContractManager.js",
+    "core/OrderExecutor.js",
+    "core/StateManager.js",
+    "core/StrategyOrchestrator.js",
+    "core/TradingLoop.js",
+    "core/dto/DecisionLedgerSchema.js",
+    "foundation/ConfigLoader.js",
+    "modules/DonchianBreakout.js",
+    "modules/EMATrendRetest.js",
+    "modules/PropSafeEMAPullback.js",
+    "modules/RSI2MeanReversion.js",
+    "modules/TimeSeriesMomentum.js",
+    "ogzprime-ssl-server.js",
+    "test/mercury-astra-challenger.test.js",
+    "test/session-router-fail-safe.test.js",
+    "test/trade-replay-capture-contract.test.js",
+    "trai_brain/mercury-bridge/react-loop.js"
+  ],
+  "capsuleOverlayPaths": [
+    "config/internals.json",
+    "config/settings.json",
+    "core/ExitContractManager.js",
+    "core/OrderExecutor.js",
+    "core/StateManager.js",
+    "core/StrategyOrchestrator.js",
+    "core/TradingLoop.js",
+    "core/dto/DecisionLedgerSchema.js",
+    "foundation/ConfigLoader.js",
+    "modules/DonchianBreakout.js",
+    "modules/EMATrendRetest.js",
+    "modules/PropSafeEMAPullback.js",
+    "modules/RSI2MeanReversion.js",
+    "modules/TimeSeriesMomentum.js",
+    "ogzprime-ssl-server.js",
+    "test/mercury-astra-challenger.test.js",
+    "test/session-router-fail-safe.test.js",
+    "test/trade-replay-capture-contract.test.js",
+    "trai_brain/mercury-bridge/react-loop.js"
+  ]
+}
