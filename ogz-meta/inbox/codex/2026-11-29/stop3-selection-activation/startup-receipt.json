@@ -1,0 +1,228 @@
+{
+  "observedAt": "2026-11-29T05:57:30.932688+00:00",
+  "observedAtPacific": "2026-11-28T21:57:30.933378-08:00",
+  "activatedHead": "9d07c4bd1cb5a0899031361d7f17da3d9b129309",
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 2158697,
+      "status": "online",
+      "startedAt": 1795285977878,
+      "restartDelta": 0,
+      "pidChanged": false,
+      "canonicalEnvironmentMatches": true,
+      "profile": null,
+      "alternateDotenvPathPresent": false
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 2218954,
+      "status": "online",
+      "startedAt": 1795307302189,
+      "restartDelta": 0,
+      "pidChanged": false,
+      "canonicalEnvironmentMatches": true,
+      "profile": null,
+      "alternateDotenvPathPresent": false
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 2158705,
+      "status": "online",
+      "startedAt": 1795285977962,
+      "restartDelta": 0,
+      "pidChanged": false,
+      "canonicalEnvironmentMatches": true,
+      "profile": null,
+      "alternateDotenvPathPresent": false
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 3605671,
+      "status": "online",
+      "startedAt": 1795931679358,
+      "restartDelta": 1,
+      "pidChanged": true,
+      "canonicalEnvironmentMatches": true,
+      "profile": "paper",
+      "alternateDotenvPathPresent": false
+    }
+  ],
+  "logWindows": {
+    "pm_out_log_path": {
+      "sourcePath": "/home/linuxuser/.pm2/logs/ogz-prime-v2-out.log",
+      "inode": 4708918,
+      "startByte": 17291589465,
+      "endByte": 17293313631,
+      "sha256": "8f1ea586af219362e2a954ccacea93c5af6698bcc3750c255915a9c65c452994"
+    },
+    "pm_err_log_path": {
+      "sourcePath": "/home/linuxuser/.pm2/logs/ogz-prime-v2-error.log",
+      "inode": 4708920,
+      "startByte": 358182776,
+      "endByte": 358182851,
+      "sha256": "aec36d13ab464b874c8c637f26ffc57a3dc2b09adde0ed387200dc99b16c919e"
+    }
+  },
+  "sourceManifestChecked": 58,
+  "sourceDrift": [],
+  "configurationFilesUnchanged": true,
+  "configurationFingerprints": [
+    "99fe2ac60d6cdebe891843b5c4899528ec036bc1c7cbe08333df29c6b27e94f4"
+  ],
+  "selectionThreshold": 0.35,
+  "positionsBefore": 0,
+  "positionsAfter": 0,
+  "samePositionIds": true,
+  "retainedPositionDifferences": [],
+  "closedTradesBefore": 1231,
+  "closedTradesAfter": 1231,
+  "completePriorClosedTradesPreserved": true,
+  "symbolHaltsUnchanged": true,
+  "pauseReason": null,
+  "transition": {
+    "state": "TARGET_ACTIVATED",
+    "freezeNewEntries": false,
+    "activeSession": "crypto"
+  },
+  "dashboardConnected": true,
+  "watchdogStarted": true,
+  "hydration": [
+    {
+      "status": "ready",
+      "hydrated": [
+        {
+          "symbol": "BTC-USD",
+          "timeframe": "15m",
+          "candles": 60,
+          "latestEndTime": 1795932000000
+        },
+        {
+          "symbol": "BTC-USD",
+          "timeframe": "1m",
+          "candles": 60,
+          "latestEndTime": 1795931700000
+        },
+        {
+          "symbol": "BTC-USD",
+          "timeframe": "5m",
+          "candles": 60,
+          "latestEndTime": 1795931700000
+        },
+        {
+          "symbol": "BTC-USD",
+          "timeframe": "30m",
+          "candles": 60,
+          "latestEndTime": 1795932000000
+        },
+        {
+          "symbol": "BTC-USD",
+          "timeframe": "1h",
+          "candles": 60,
+          "latestEndTime": 1795932000000
+        },
+        {
+          "symbol": "BTC-USD",
+          "timeframe": "4h",
+          "candles": 60,
+          "latestEndTime": 1795939200000
+        },
+        {
+          "symbol": "BTC-USD",
+          "timeframe": "1d",
+          "candles": 60,
+          "latestEndTime": 1795996800000
+        }
+      ],
+      "unavailable": [],
+      "recoveryPending": []
+    }
+  ],
+  "liveCandleCounts": [
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "status": "on_time",
+      "count": 84
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "1d",
+      "status": "on_time",
+      "count": 84
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "1h",
+      "status": "on_time",
+      "count": 84
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "status": "on_time",
+      "count": 84
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "30m",
+      "status": "on_time",
+      "count": 84
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "4h",
+      "status": "on_time",
+      "count": 84
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "5m",
+      "status": "on_time",
+      "count": 84
+    }
+  ],
+  "traceCounts": {
+    "CANDLE_INGRESS": 588,
+    "CANDLE_NORMALIZED": 588,
+    "LAST_PRICE_INFLUENCE": 595,
+    "CANDLE_PROCESSOR_RECEIVED": 588,
+    "CANDLE_ACCEPTED": 1008,
+    "CANDLE_OBSERVATION_ONLY": 168,
+    "BOOT_REST_HYDRATION_CANDLE": 420,
+    "REST_HYDRATION_COMPLETE": 1,
+    "TRADING_CYCLE_TRIGGER": 4,
+    "ANALYSIS_START": 4,
+    "STRATEGY_DECISION": 4,
+    "DECISION_SKIP": 4,
+    "DECISION_AUTOPSY": 4
+  },
+  "decisionWindow": {
+    "path": "logs/decisions/autopsy_2026-11-29.jsonl",
+    "startByte": 5284525,
+    "endByte": 5300517,
+    "sha256": "68d2fa85cc02c479aa82924ac577d9cd8620ce0610cc5083feaa1e3718216fe1",
+    "records": 4,
+    "bySource": {
+      "trading_loop": 4
+    },
+    "executionModes": {
+      "paper": 4
+    },
+    "configurationFingerprints": [
+      "99fe2ac60d6cdebe891843b5c4899528ec036bc1c7cbe08333df29c6b27e94f4"
+    ],
+    "candidateCount": 0,
+    "rejectedCandidateCount": 0,
+    "mismatchCount": 0,
+    "normalizationErrors": [],
+    "candidates": [],
+    "priorDecisionPrefixUnchanged": true
+  },
+  "stderrLines": 1,
+  "limitations": [
+    "Natural paper observations; no signal, order or outage injected.",
+    "Working source includes the inherited edits recorded in the 58-file activation manifest.",
+    "Autopsy evidence alone does not establish a new entry journal or fill, or every selection branch."
+  ]
+}

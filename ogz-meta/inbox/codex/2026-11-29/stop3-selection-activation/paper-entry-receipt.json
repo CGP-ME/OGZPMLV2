@@ -1,0 +1,129 @@
+{
+  "observedAt": "2026-11-29T06:02:31.878360+00:00",
+  "entryAtPacific": "2026-11-28T22:00:00.639000-08:00",
+  "autopsy": {
+    "sourcePath": "logs/decisions/autopsy_2026-11-29.jsonl",
+    "line": 1637,
+    "byteOffset": 5318003,
+    "lineSha256WithoutNewline": "2957876f50a4e592e215d0e953265af1d539d51967299226b75dbdeb139cda77",
+    "timestamp": "2026-11-29T06:00:00.579Z",
+    "traceId": "candle_1795932000252_z0q5ah",
+    "symbol": "BTC-USD",
+    "timeframe": "1h",
+    "executionMode": "paper",
+    "strategy": "EMASMACrossover",
+    "rankingScore": 0.646,
+    "adjustedConfidence": 0.646,
+    "rejected": false,
+    "rejectReason": null,
+    "outcomeKind": "selected",
+    "consistentWithRecordedSelection": true,
+    "winnerStrategy": "EMASMACrossover",
+    "winnerRankingScore": 0.646,
+    "decisionAction": "SELL_SHORT",
+    "skipReason": null
+  },
+  "persistedPosition": {
+    "id": "SIM_1795932000638_rjv3ai",
+    "symbol": "BTC-USD",
+    "timeframe": "1h",
+    "traceId": "candle_1795932000252_z0q5ah",
+    "direction": "short",
+    "entryStrategy": "EMASMACrossover",
+    "entryTime": 1795932000639,
+    "entryPrice": 59495.4374,
+    "sizeUsd": 69.85384646323436,
+    "entryOrderQuantity": 0.0011741042593500517,
+    "entryOrderQuantityUnit": "base",
+    "executionMode": "paper",
+    "executionRoute": "simulated"
+  },
+  "journal": {
+    "event": "ENTRY",
+    "line": 147,
+    "byteOffset": 3279174,
+    "lineSha256WithoutNewline": "c780dde9f3b3fc12925799104c2ce27d3c04de83e139de4ac710b01f0e977730",
+    "pathDisclosure": "Account-scoped path retained only in private/paper-entry-locator.json",
+    "orderId": "SIM_1795932000638_rjv3ai",
+    "timestamp": 1795932000657,
+    "executionMode": "paper",
+    "executionRoute": "simulated",
+    "symbol": "BTC-USD",
+    "timeframe": "1h",
+    "traceId": "candle_1795932000252_z0q5ah",
+    "winnerStrategy": "EMASMACrossover",
+    "direction": "SELL_SHORT",
+    "entryPrice": 59495.4374
+  },
+  "confidence": {
+    "original": 0.8,
+    "rankingInitial": 0.8,
+    "multipliers": [
+      {
+        "name": "regime_boost",
+        "selectionMultiplier": 0.85,
+        "previousSelectionScore": 0.8,
+        "nextSelectionScore": 0.68
+      },
+      {
+        "name": "volume_profile_boost",
+        "selectionMultiplier": 0.95,
+        "previousSelectionScore": 0.68,
+        "nextSelectionScore": 0.646
+      }
+    ],
+    "rankingFinal": 0.646,
+    "publicConfidence": 0.646,
+    "recomputed": 0.646
+  },
+  "checks": {
+    "singlePersistedPaperPositionForTrace": true,
+    "singleEntryJournalForOrder": true,
+    "traceMatches": true,
+    "symbolMatches": true,
+    "timeframeMatches": true,
+    "paperModeMatches": true,
+    "strategyMatches": true,
+    "entryPriceMatches": true,
+    "candidateRecordsMatch": true,
+    "decisionToPositionDirection": true,
+    "noJournalFailureOnPosition": true
+  },
+  "historyFileChecks": [
+    {
+      "path": "data/candle-history.json",
+      "before": {
+        "size": 43406,
+        "inode": 4210096,
+        "sha256": "f4570319b4e92a9daf4a5050e9ba0cce1e5b1db81964cfd5141efcf41f4c09e3"
+      },
+      "after": {
+        "size": 43406,
+        "inode": 4210096,
+        "sha256": "f4570319b4e92a9daf4a5050e9ba0cce1e5b1db81964cfd5141efcf41f4c09e3"
+      },
+      "sameBytes": true
+    }
+  ],
+  "runtimeWarnings": [
+    {
+      "message": "[StateManager] dashboard WebSocket closed; state_update broadcasts stopped",
+      "qualification": "Within the shutdown/start log interval; no PID on this line, attribution to old/new process unproven. Subsequent connection and decision flow observed."
+    },
+    {
+      "message": "[SMS] VP RTH filter: only 14/35 RTH bars, falling back",
+      "source": "modules/SmartMoneySweep.js:339-355",
+      "sourceSha256": "777dfbd28beaebd5a88286e0173f227804554bbf232f6d81d35084819f2bca7e",
+      "sameAsPreRepairAndCurrentHead": true,
+      "behavior": "When regular-session bars are insufficient, the strategy uses the unfiltered lookback slice. Existing behavior; not repaired or approved as correct here. Warning lacks its own candle trace ID.",
+      "priorRecord": "CHANGELOG.md, existing Mercury prompt benchmark entry, SmartMoneySweep RTH fallback warning"
+    }
+  ],
+  "limitations": [
+    "Only the selected-candidate outcome occurred; threshold, lower-score and equal-score rejection paths remain unobserved in this live window.",
+    "This is a simulated paper fill and persisted journal entry, not an external broker fill.",
+    "Trade selection policy and position sizing correctness are outside this activation claim.",
+    "The existing SmartMoneySweep RTH fallback remains an open Stop 3 investigation."
+  ],
+  "observerPreparation": "The first inline collector had a Python syntax error and did not execute. This corrected file-based collector performs read-only evidence collection; no production module is imported."
+}

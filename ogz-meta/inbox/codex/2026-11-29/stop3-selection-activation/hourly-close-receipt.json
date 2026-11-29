@@ -1,0 +1,259 @@
+{
+  "observedAt": "2026-11-29T06:00:17.007463+00:00",
+  "observedAtPacific": "2026-11-28T22:00:17.007782-08:00",
+  "activatedHead": "9d07c4bd1cb5a0899031361d7f17da3d9b129309",
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 2158697,
+      "status": "online",
+      "startedAt": 1795285977878,
+      "restartDelta": 0,
+      "pidChanged": false,
+      "canonicalEnvironmentMatches": true,
+      "profile": null,
+      "alternateDotenvPathPresent": false
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 2218954,
+      "status": "online",
+      "startedAt": 1795307302189,
+      "restartDelta": 0,
+      "pidChanged": false,
+      "canonicalEnvironmentMatches": true,
+      "profile": null,
+      "alternateDotenvPathPresent": false
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 2158705,
+      "status": "online",
+      "startedAt": 1795285977962,
+      "restartDelta": 0,
+      "pidChanged": false,
+      "canonicalEnvironmentMatches": true,
+      "profile": null,
+      "alternateDotenvPathPresent": false
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 3605671,
+      "status": "online",
+      "startedAt": 1795931679358,
+      "restartDelta": 1,
+      "pidChanged": true,
+      "canonicalEnvironmentMatches": true,
+      "profile": "paper",
+      "alternateDotenvPathPresent": false
+    }
+  ],
+  "logWindows": {
+    "pm_out_log_path": {
+      "sourcePath": "/home/linuxuser/.pm2/logs/ogz-prime-v2-out.log",
+      "inode": 4708918,
+      "startByte": 17291589465,
+      "endByte": 17294921747,
+      "sha256": "6942dc70ac066cbf520fdfe2f919858abca94791de5a5d24df1fc91a9c5298fb"
+    },
+    "pm_err_log_path": {
+      "sourcePath": "/home/linuxuser/.pm2/logs/ogz-prime-v2-error.log",
+      "inode": 4708920,
+      "startByte": 358182776,
+      "endByte": 358182906,
+      "sha256": "f817f8c753f17a1695793977e316c78c873f394d1c4c0ae39fc4e07feace4344"
+    }
+  },
+  "sourceManifestChecked": 58,
+  "sourceDrift": [],
+  "configurationFilesUnchanged": true,
+  "configurationFingerprints": [
+    "99fe2ac60d6cdebe891843b5c4899528ec036bc1c7cbe08333df29c6b27e94f4"
+  ],
+  "selectionThreshold": 0.35,
+  "positionsBefore": 0,
+  "positionsAfter": 1,
+  "samePositionIds": false,
+  "retainedPositionDifferences": [],
+  "closedTradesBefore": 1231,
+  "closedTradesAfter": 1231,
+  "completePriorClosedTradesPreserved": true,
+  "symbolHaltsUnchanged": true,
+  "pauseReason": null,
+  "transition": {
+    "state": "TARGET_ACTIVATED",
+    "freezeNewEntries": false,
+    "activeSession": "crypto"
+  },
+  "dashboardConnected": true,
+  "watchdogStarted": true,
+  "hydration": [
+    {
+      "status": "ready",
+      "hydrated": [
+        {
+          "symbol": "BTC-USD",
+          "timeframe": "15m",
+          "candles": 60,
+          "latestEndTime": 1795932000000
+        },
+        {
+          "symbol": "BTC-USD",
+          "timeframe": "1m",
+          "candles": 60,
+          "latestEndTime": 1795931700000
+        },
+        {
+          "symbol": "BTC-USD",
+          "timeframe": "5m",
+          "candles": 60,
+          "latestEndTime": 1795931700000
+        },
+        {
+          "symbol": "BTC-USD",
+          "timeframe": "30m",
+          "candles": 60,
+          "latestEndTime": 1795932000000
+        },
+        {
+          "symbol": "BTC-USD",
+          "timeframe": "1h",
+          "candles": 60,
+          "latestEndTime": 1795932000000
+        },
+        {
+          "symbol": "BTC-USD",
+          "timeframe": "4h",
+          "candles": 60,
+          "latestEndTime": 1795939200000
+        },
+        {
+          "symbol": "BTC-USD",
+          "timeframe": "1d",
+          "candles": 60,
+          "latestEndTime": 1795996800000
+        }
+      ],
+      "unavailable": [],
+      "recoveryPending": []
+    }
+  ],
+  "liveCandleCounts": [
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "15m",
+      "status": "on_time",
+      "count": 190
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "1d",
+      "status": "on_time",
+      "count": 190
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "1h",
+      "status": "on_time",
+      "count": 190
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "1m",
+      "status": "on_time",
+      "count": 190
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "30m",
+      "status": "on_time",
+      "count": 190
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "4h",
+      "status": "on_time",
+      "count": 190
+    },
+    {
+      "symbol": "BTC-USD",
+      "timeframe": "5m",
+      "status": "on_time",
+      "count": 190
+    }
+  ],
+  "traceCounts": {
+    "CANDLE_INGRESS": 1330,
+    "CANDLE_NORMALIZED": 1330,
+    "LAST_PRICE_INFLUENCE": 1337,
+    "CANDLE_PROCESSOR_RECEIVED": 1330,
+    "CANDLE_ACCEPTED": 1750,
+    "CANDLE_OBSERVATION_ONLY": 380,
+    "BOOT_REST_HYDRATION_CANDLE": 420,
+    "REST_HYDRATION_COMPLETE": 1,
+    "TRADING_CYCLE_TRIGGER": 10,
+    "ANALYSIS_START": 10,
+    "STRATEGY_DECISION": 10,
+    "DECISION_SKIP": 9,
+    "DECISION_AUTOPSY": 11,
+    "EXECUTE_HANDOFF": 1,
+    "ORDER_EXECUTE_START": 1,
+    "ORDER_PLAN": 1,
+    "EVAL_RULE_CHECK": 1,
+    "STATE_MUTATION": 1,
+    "EXECUTE_RETURN": 1,
+    "EXIT_ONLY_START": 1
+  },
+  "decisionWindow": {
+    "path": "logs/decisions/autopsy_2026-11-29.jsonl",
+    "startByte": 5284525,
+    "endByte": 5328743,
+    "sha256": "5aec32356671e73d483a67bad3c1a2495f81a9f295e9172d9cf861a53350ea61",
+    "records": 11,
+    "bySource": {
+      "trading_loop": 10,
+      "exit_only": 1
+    },
+    "executionModes": {
+      "paper": 11
+    },
+    "configurationFingerprints": [
+      "99fe2ac60d6cdebe891843b5c4899528ec036bc1c7cbe08333df29c6b27e94f4"
+    ],
+    "candidateCount": 1,
+    "rejectedCandidateCount": 0,
+    "mismatchCount": 0,
+    "normalizationErrors": [],
+    "candidates": [
+      {
+        "sourcePath": "logs/decisions/autopsy_2026-11-29.jsonl",
+        "line": 1637,
+        "byteOffset": 5318003,
+        "lineSha256WithoutNewline": "2957876f50a4e592e215d0e953265af1d539d51967299226b75dbdeb139cda77",
+        "timestamp": "2026-11-29T06:00:00.579Z",
+        "traceId": "candle_1795932000252_z0q5ah",
+        "symbol": "BTC-USD",
+        "timeframe": "1h",
+        "executionMode": "paper",
+        "strategy": "EMASMACrossover",
+        "rankingScore": 0.646,
+        "adjustedConfidence": 0.646,
+        "rejected": false,
+        "rejectReason": null,
+        "outcomeKind": "selected",
+        "consistentWithRecordedSelection": true,
+        "winnerStrategy": "EMASMACrossover",
+        "winnerRankingScore": 0.646,
+        "decisionAction": "SELL_SHORT",
+        "skipReason": null
+      }
+    ],
+    "priorDecisionPrefixUnchanged": true
+  },
+  "stderrLines": 2,
+  "limitations": [
+    "Natural paper observations; no signal, order or outage injected.",
+    "Working source includes the inherited edits recorded in the 58-file activation manifest.",
+    "Autopsy evidence alone does not establish a new entry journal or fill, or every selection branch."
+  ]
+}
