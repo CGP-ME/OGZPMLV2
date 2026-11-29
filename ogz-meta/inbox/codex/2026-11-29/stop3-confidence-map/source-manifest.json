@@ -1,0 +1,124 @@
+{
+  "purpose": "Read-only Stop 3 confidence investigation of the working source, including preserved inherited changes; not a clean-HEAD or live-process assertion.",
+  "capturedUtc": "2026-11-29T07:20:57.510737+00:00",
+  "capturedPacific": "2026-11-28T23:20:57.510737-08:00",
+  "head": "cf0ef797d689b50182ba1463d983c8e32fc14365",
+  "branch": "codex/archive-legacy-env",
+  "sourceFiles": {
+    "core/StrategyOrchestrator.js": {
+      "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+      "differsFromHead": true,
+      "lines": 3121
+    },
+    "core/TradingLoop.js": {
+      "sha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e",
+      "differsFromHead": true,
+      "lines": 2312
+    },
+    "foundation/ConfigLoader.js": {
+      "sha256": "4c777679e4fc7071b05d4aad47fdfba09554e471b150ea001798d150e5d7cf84",
+      "differsFromHead": true,
+      "lines": 4654
+    },
+    "config/settings.json": {
+      "sha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+      "differsFromHead": true,
+      "lines": 3931
+    },
+    "config/internals.json": {
+      "sha256": "7191a5e895f0426dc4ed7109bd52216fe5605f1e5df1577a2adeb73d7fcc70e2",
+      "differsFromHead": true,
+      "lines": 2938
+    },
+    "modules/MultiTimeframeAdapter.js": {
+      "sha256": "18fb966ad5e34782e24e7bc86e9b020f5a7cc647f2937ef57ec6c54a00f36e0a",
+      "differsFromHead": false,
+      "lines": 519
+    },
+    "core/CandlePatternDetector.js": {
+      "sha256": "ccabedf2e3f2f744137a9bc0c2da14b2a3b6fedf10a92cff3a6151326f7914a8",
+      "differsFromHead": false,
+      "lines": 599
+    },
+    "core/EnhancedPatternRecognition.js": {
+      "sha256": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+      "differsFromHead": false,
+      "lines": 785
+    },
+    "core/UnifiedPatternMemory.js": {
+      "sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+      "differsFromHead": false,
+      "lines": 1210
+    },
+    "core/OgzTpoIntegration.js": {
+      "sha256": "3c25f1f3463d0ddac84fa934401bab2b95a69511c01aace2547a6f2160001f35",
+      "differsFromHead": false,
+      "lines": 583
+    },
+    "src/indicators/ogzTwoPoleOscillator.js": {
+      "sha256": "a0e62233882e4a24c475e0ac6767871591fd1f18459edd8098b29da410734906",
+      "differsFromHead": false,
+      "lines": 354
+    },
+    "modules/EMASMACrossoverSignal.js": {
+      "sha256": "1165fea5ed6b505b518c10be20752418d6bf4373eb1fdf39c73e1575ce7fddc0",
+      "differsFromHead": false,
+      "lines": 651
+    },
+    "modules/MADynamicSR.js": {
+      "sha256": "3ffcd8c3eb4b06520f2567848b42bdd9d50cc4d8852bcf0230e8519d354cee1a",
+      "differsFromHead": false,
+      "lines": 1171
+    },
+    "modules/LiquiditySweepDetector.js": {
+      "sha256": "91f353ccd60991a2e943d434f9fdc7ef4cd2070d9f4bad7998b9b32474df5f40",
+      "differsFromHead": false,
+      "lines": 553
+    },
+    "modules/BreakAndRetest.js": {
+      "sha256": "7fdc3f2144be8ae34de5cad9e640a0222486f52118a613221912eca23fdf7fb0",
+      "differsFromHead": false,
+      "lines": 664
+    },
+    "modules/OpeningRangeBreakout.js": {
+      "sha256": "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042",
+      "differsFromHead": false,
+      "lines": 581
+    },
+    "modules/SmartMoneySweep.js": {
+      "sha256": "777dfbd28beaebd5a88286e0173f227804554bbf232f6d81d35084819f2bca7e",
+      "differsFromHead": false,
+      "lines": 1052
+    },
+    "modules/NoWickImbalance.js": {
+      "sha256": "d838e1f44cae20a3e98a175bc08c5e95f6b2fa1787e01baa5927c2471bcd341e",
+      "differsFromHead": false,
+      "lines": 632
+    },
+    "modules/DonchianBreakout.js": {
+      "sha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+      "differsFromHead": true,
+      "lines": 190
+    },
+    "modules/PropSafeEMAPullback.js": {
+      "sha256": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1",
+      "differsFromHead": true,
+      "lines": 365
+    },
+    "modules/EMATrendRetest.js": {
+      "sha256": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3",
+      "differsFromHead": true,
+      "lines": 348
+    },
+    "modules/RSI2MeanReversion.js": {
+      "sha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+      "differsFromHead": true,
+      "lines": 191
+    },
+    "modules/TimeSeriesMomentum.js": {
+      "sha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+      "differsFromHead": true,
+      "lines": 178
+    }
+  }
+}

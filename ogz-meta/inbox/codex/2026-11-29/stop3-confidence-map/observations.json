@@ -1,0 +1,350 @@
+{
+  "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-11-29/stop3-confidence-map/fixtures/observe-confidence.cjs -- node ogz-meta/inbox/codex/2026-11-29/stop3-confidence-map/fixtures/observe-confidence.cjs",
+  "exitCode": 0,
+  "sourceRef": "cf0ef797d689b50182ba1463d983c8e32fc14365 plus inherited working changes identified by hashes",
+  "scope": "Isolated paper-profile configuration and real score consumers with synthetic candidates/indicators; no complete evaluation or live outcome claim.",
+  "observedAtUtc": "2026-11-29T07:17:38.336Z",
+  "sourceHashes": {
+    "core/StrategyOrchestrator.js": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+    "foundation/ConfigLoader.js": "4c777679e4fc7071b05d4aad47fdfba09554e471b150ea001798d150e5d7cf84",
+    "config/settings.json": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+    "config/internals.json": "7191a5e895f0426dc4ed7109bd52216fe5605f1e5df1577a2adeb73d7fcc70e2"
+  },
+  "registered": [
+    "EMASMACrossover",
+    "MADynamicSR",
+    "LiquiditySweep",
+    "BreakRetest",
+    "RSI",
+    "CandlePattern",
+    "MarketRegime",
+    "OGZTPO",
+    "OpeningRangeBreakout",
+    "SmartMoneySweep",
+    "NoWickImbalance",
+    "DonchianBreakout",
+    "PropSafeEMAPullback",
+    "EMATrendRetest",
+    "RSI2MeanReversion",
+    "TimeSeriesMomentum"
+  ],
+  "active": [
+    "EMASMACrossover",
+    "MADynamicSR",
+    "LiquiditySweep",
+    "BreakRetest",
+    "RSI",
+    "CandlePattern",
+    "OGZTPO",
+    "OpeningRangeBreakout",
+    "SmartMoneySweep",
+    "NoWickImbalance",
+    "DonchianBreakout",
+    "PropSafeEMAPullback",
+    "EMATrendRetest",
+    "RSI2MeanReversion",
+    "TimeSeriesMomentum"
+  ],
+  "controls": {
+    "confidence": {
+      "minStrategyConfidence": 0.35,
+      "candlePatternMinConfidence": 0.7,
+      "minTradeConfidence": 0.5
+    },
+    "strategies.soloFilter": [],
+    "orchestrator.entryTimeframes": [
+      "1m",
+      "5m",
+      "15m",
+      "1h",
+      "4h"
+    ],
+    "orchestrator.mtfTimeframes": [
+      "1m",
+      "5m",
+      "15m",
+      "30m",
+      "1h",
+      "4h",
+      "1d"
+    ],
+    "orchestrator.mtfConfluenceBooster": {
+      "enabled": true,
+      "minScore": 0.3,
+      "minConfidence": 0.45,
+      "strengthMultiplier": 0.2,
+      "maxMultiplier": 1.15,
+      "conflictMultiplier": 0.88,
+      "penalizeConflicts": true
+    },
+    "orchestrator.strategyMtfConfluence": {
+      "enabled": true
+    },
+    "orchestrator.emaCrossoverMtf": {
+      "hourlyTrendVetoMultiplier": 0.95,
+      "fourHourMacdBoostMultiplier": 1.15,
+      "freshLongTermCrossoverMinTrendStrength": 0.3
+    },
+    "orchestrator.maDynamicSRMtf": {
+      "requireHourlyTrendAlign": true,
+      "hourlyTrendConflictMultiplier": 0.95,
+      "fourHourAlignBoost": 0.08,
+      "compressionBandwidthThreshold": 0.01
+    },
+    "orchestrator.rsiMtf": {
+      "penalizeAgainst4hTrend": true,
+      "fourHourTrendConflictMultiplier": 0.95,
+      "hourlyRsiAlignBoost": 0.1,
+      "hourlyRsiBuyMax": 40,
+      "hourlyRsiSellMin": 60
+    },
+    "orchestrator.ogzTpoMtf": {
+      "fourHourTrendBoostMultiplier": 1.12,
+      "hourlyMacdAlignBoost": 1.08,
+      "bandwidthThreshold": 0.015
+    }
+  },
+  "perStrategyBooster": {
+    "EMASMACrossover": {
+      "enabled": false,
+      "weight": 0
+    },
+    "MADynamicSR": {
+      "enabled": false,
+      "weight": 0
+    },
+    "LiquiditySweep": {
+      "enabled": false,
+      "weight": 0
+    },
+    "BreakRetest": {
+      "enabled": false,
+      "weight": 0
+    },
+    "RSI": {
+      "enabled": false,
+      "weight": 0
+    },
+    "CandlePattern": {
+      "enabled": false,
+      "weight": 0
+    },
+    "MarketRegime": {
+      "enabled": false,
+      "weight": 0
+    },
+    "OGZTPO": {
+      "enabled": false,
+      "weight": 0
+    },
+    "OpeningRangeBreakout": {
+      "enabled": false,
+      "weight": 0
+    },
+    "SmartMoneySweep": {
+      "enabled": false,
+      "weight": 0
+    },
+    "NoWickImbalance": {
+      "enabled": false,
+      "weight": 0
+    },
+    "DonchianBreakout": {
+      "enabled": false,
+      "weight": 0
+    },
+    "PropSafeEMAPullback": {
+      "enabled": false,
+      "weight": 0
+    },
+    "EMATrendRetest": {
+      "enabled": false,
+      "weight": 0
+    },
+    "RSI2MeanReversion": {
+      "enabled": false,
+      "weight": 0
+    },
+    "TimeSeriesMomentum": {
+      "enabled": false,
+      "weight": 0
+    }
+  },
+  "cases": {
+    "ema_context_only": {
+      "strategy": "EMASMACrossover",
+      "entryTimeframe": "15m",
+      "suppliedIndicators": {
+        "1h": {
+          "trend": "bearish",
+          "rsi": 25
+        },
+        "4h": {
+          "trend": "bearish",
+          "macd": {
+            "bullish": true
+          }
+        }
+      },
+      "before": 0.8,
+      "after": 0.8,
+      "contributors": [
+        {
+          "name": "strategy_signal",
+          "type": "base",
+          "confidence": 0.8,
+          "score": 0.8
+        },
+        {
+          "name": "ema_mtf_1h_trend_conflict_context",
+          "type": "annotation",
+          "passed": false,
+          "configuredMultiplier": 0.95,
+          "timeframe": "1h",
+          "mtfTrend": "bearish",
+          "direction": "buy"
+        },
+        {
+          "name": "ema_mtf_4h_macd_alignment_context",
+          "type": "annotation",
+          "configuredMultiplier": 1.15,
+          "timeframe": "4h",
+          "direction": "buy",
+          "macdBullish": true
+        }
+      ]
+    },
+    "rsi_penalty_and_boost": {
+      "strategy": "RSI",
+      "entryTimeframe": "15m",
+      "suppliedIndicators": {
+        "1h": {
+          "trend": "bearish",
+          "rsi": 25
+        },
+        "4h": {
+          "trend": "bearish",
+          "macd": {
+            "bullish": true
+          }
+        }
+      },
+      "before": 0.8,
+      "after": 0.86,
+      "contributors": [
+        {
+          "name": "strategy_signal",
+          "type": "base",
+          "confidence": 0.8,
+          "score": 0.8
+        },
+        {
+          "name": "rsi_mtf_4h_trend_conflict_penalty",
+          "type": "mtf_confluence",
+          "passed": false,
+          "reason": "RSI 4h trend conflicts with mean-reversion direction",
+          "configuredMultiplier": 0.95,
+          "timeframe": "4h",
+          "mtfTrend": "bearish",
+          "direction": "buy",
+          "previousSelectionScore": 0.8,
+          "nextSelectionScore": 0.76,
+          "selectionMultiplier": 0.95
+        },
+        {
+          "name": "rsi_mtf_1h_rsi_boost",
+          "type": "additive",
+          "amount": 0.1,
+          "timeframe": "1h",
+          "hourlyRsi": 25,
+          "direction": "buy",
+          "previousSelectionScore": 0.76,
+          "nextSelectionScore": 0.86,
+          "selectionMultiplier": 1.131578947368421
+        }
+      ]
+    },
+    "rsi_lower_frame_boost": {
+      "strategy": "RSI",
+      "entryTimeframe": "4h",
+      "suppliedIndicators": {
+        "1h": {
+          "trend": "bullish",
+          "rsi": 25
+        },
+        "4h": {
+          "trend": "bullish"
+        }
+      },
+      "before": 0.8,
+      "after": 0.9,
+      "contributors": [
+        {
+          "name": "strategy_signal",
+          "type": "base",
+          "confidence": 0.8,
+          "score": 0.8
+        },
+        {
+          "name": "rsi_mtf_1h_rsi_boost",
+          "type": "additive",
+          "amount": 0.1,
+          "timeframe": "1h",
+          "hourlyRsi": 25,
+          "direction": "buy",
+          "previousSelectionScore": 0.8,
+          "nextSelectionScore": 0.9,
+          "selectionMultiplier": 1.125
+        }
+      ]
+    }
+  },
+  "commonBooster": [
+    {
+      "signedScore": 0.8,
+      "changed": false,
+      "candidateCount": 16,
+      "scores": {
+        "EMASMACrossover": 0.8,
+        "MADynamicSR": 0.8,
+        "LiquiditySweep": 0.8,
+        "BreakRetest": 0.8,
+        "RSI": 0.8,
+        "CandlePattern": 0.8,
+        "MarketRegime": 0.8,
+        "OGZTPO": 0.8,
+        "OpeningRangeBreakout": 0.8,
+        "SmartMoneySweep": 0.8,
+        "NoWickImbalance": 0.8,
+        "DonchianBreakout": 0.8,
+        "PropSafeEMAPullback": 0.8,
+        "EMATrendRetest": 0.8,
+        "RSI2MeanReversion": 0.8,
+        "TimeSeriesMomentum": 0.8
+      }
+    },
+    {
+      "signedScore": -0.8,
+      "changed": false,
+      "candidateCount": 16,
+      "scores": {
+        "EMASMACrossover": 0.8,
+        "MADynamicSR": 0.8,
+        "LiquiditySweep": 0.8,
+        "BreakRetest": 0.8,
+        "RSI": 0.8,
+        "CandlePattern": 0.8,
+        "MarketRegime": 0.8,
+        "OGZTPO": 0.8,
+        "OpeningRangeBreakout": 0.8,
+        "SmartMoneySweep": 0.8,
+        "NoWickImbalance": 0.8,
+        "DonchianBreakout": 0.8,
+        "PropSafeEMAPullback": 0.8,
+        "EMATrendRetest": 0.8,
+        "RSI2MeanReversion": 0.8,
+        "TimeSeriesMomentum": 0.8
+      }
+    }
+  ]
+}
