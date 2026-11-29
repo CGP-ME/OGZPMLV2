@@ -2,10 +2,10 @@
 
 Ruling authority: Trey
 
-Recorded verbatim:
+Historical rulings are recorded verbatim. Later corrections are explicitly identified, with superseded wording preserved below.
 
 1. One net position per symbol — one trade per ticker at any time. Cross-frame conflicts resolve through the existing signal ranking; every declined frame writes a named refusal to the trace.
-2. Base timeframe = 1m. The base is received from the broker, never manufactured. All higher frames derive from it via TimeframeEngine per the MTF wire spec; Kraken native frames serve as validation.
+2. BROKER-NATIVE TIMEFRAMES (later Trey instruction; wording reconciled 2026-11-29). Receive and display the seven configured frames: 1m, 5m, 15m, 30m, 1h, 4h and 1d. Every frame comes from the broker; none are constructed or aggregated locally. Kraken pushes the configured native frames. Alpaca streams 1m and supplies larger native frames through REST. TimeframeEngine stays retired from the live path. This is a paraphrase of Trey's later MTF instruction, not a new verbatim quote.
 3. Account-level loss protection = TTP venue guards only. The six dead env caps are deleted, not rebuilt. Venue-guard translation through the bot must be proven (Part C audit + boot probe).
 4. Last price = the newest bar the broker sends, any frame; strategies only ever see the ruled frame architecture.
 5. ogz-meta/ledger is ruled contaminated as a class; per-file verdicts by Trey in progress; no deletion in this mission set.
@@ -41,3 +41,9 @@ Trey explicitly granted the override: "override granted please change it", appro
 15. CHANGELOG AS THE PRIMARY RECORD. This supersedes Rulings 7 and 7a for future work. Each logical change gets one detailed `CHANGELOG.md` entry in its atomic commit, covering the problem, what changed, actual verification, review findings and their resolution, remaining limitations, and whether runtime was activated. Git history identifies the associated commit. Do not duplicate that narrative across MISSION.md, WORK.md, EVIDENCE.md, REVIEW.md, INHERITED.md or separate session forms; none is required for completion.
 
 Supporting raw receipts remain available and are linked from the entry when needed to substantiate results or investigate failures. Mandatory packet assembly, bulk tape commits and dual-hash inventories are retired. Preserve existing packets and original receipts; this ruling authorizes no historical deletion and does not permit publishing secrets or raw private evidence. Supporting artifacts remain routed to the agent inbox. Actual verification, honest review reporting, atomic delivery, and runtime-activation permissions remain in force.
+
+## 2026-11-29 — Superseded timeframe wording
+
+The following original Ruling 2 wording is historical only. Trey's later instruction to receive and display broker-native frames without local aggregation supersedes it; the current instruction is recorded in Ruling 2 above and agrees with the DATA section of `TREY-DOCTRINE-FABLE-LANE.md`.
+
+> Base timeframe = 1m. The base is received from the broker, never manufactured. All higher frames derive from it via TimeframeEngine per the MTF wire spec; Kraken native frames serve as validation.

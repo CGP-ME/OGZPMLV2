@@ -1,3 +1,11 @@
+## 2026-11-29 — Correct the governing broker-native timeframe instruction
+
+**Problem and authority:** Trey authorized addressing the verified Claude follow-up findings while Hermes completes its separate audit. Ruling 2 still instructed agents to derive higher frames locally through TimeframeEngine, contradicting Trey's later native-feed MTF instruction, the doctrine DATA section and the accepted Stop 2 contract.
+
+**Change and verification:** Corrected only that active instruction in `ogz-meta/Alignment/TREY-RULINGS.md`: receive and display the seven configured broker-native frames through 1d, with Kraken native subscriptions and Alpaca minute streaming plus higher-frame REST. The original ruling is retained verbatim in a clearly superseded historical section, and the current paraphrase is identified as such. Checked the current adapter producer paths (`brokers/KrakenIBrokerAdapter.js:363`, `brokers/AlpacaAdapter.js:1216-1282`), doctrine DATA section and the November 28 Stop 2 closeout. Reviewed the complete scoped diff and checked whitespace; this prose correction needs no executable test or Mercury dispatch.
+
+**Limits and delivery:** This changes guidance, not candle handling, entry-trigger frames, MTF weights, config or PM2 state. It does not add runtime proof or reopen the accepted native-data scope. The separate position-policy and Claude hook corrections remain separate logical changes. Preserve all 20 inherited tracked edits; stage only this new changelog entry and the ruling correction for one atomic commit and push. No runtime activation applies.
+
 ## 2026-11-28 — Map Stop 3 confidence producers and selection semantics
 
 **Problem and scope:** Trey requested a source-grounded assessment of confidence, confluence and strategy selection, with established quantitative practice informing the recommendations. Hermes owns a separate read-only entry/exit handoff investigation. This work does not authorize a trading-policy overhaul or reopen completed receipt repairs.
