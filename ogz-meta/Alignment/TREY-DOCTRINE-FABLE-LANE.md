@@ -36,7 +36,11 @@ Closed HTF bars only for decisions. Silent != agree: unavailable evidence is NAM
 
 ## DIRECTION / MDT
 
-Opposite-position block applies at ONE instant only: "at the very instant you cannot open a short and a long on the same position — nothing after, nothing before, blocks it." Hedged coexistence is the architecture. Exits by tradeId; closing one leg never touches the other. Scale-in governed by existing max_positions gate.
+**Current ruling: one trade per ticker at any time.** Trey's later walk instruction permits multiple assets and directions, but only one open trade per asset. A second entry on an open ticker is refused in either direction. Exits remain owned by the individual tradeId. This current-policy paraphrase was reconciled on 2026-11-29; it supersedes the historical hedged-coexistence wording below.
+
+Historical only; superseded by the current one-trade-per-ticker ruling:
+
+> Opposite-position block applies at ONE instant only: "at the very instant you cannot open a short and a long on the same position — nothing after, nothing before, blocks it." Hedged coexistence is the architecture. Exits by tradeId; closing one leg never touches the other. Scale-in governed by existing max_positions gate.
 
 "A trade that does not know its direction never trades, never computes, and never renders on a guess."
 

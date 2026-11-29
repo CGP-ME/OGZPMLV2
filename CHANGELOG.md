@@ -1,3 +1,11 @@
+## 2026-11-29 — Reconcile alignment guidance to one trade per asset
+
+**Problem and authority:** The Claude follow-up identified historical hedged-coexistence wording in Trey Doctrine and a one-long-plus-one-short allowance in Master Alignment. Both conflicted with Trey's later walk instruction: multiple assets and directions may run, but only one trade per asset. Trey authorized correcting these verified findings while Hermes finishes its separate audit.
+
+**Change and verification:** Updated only the current DIRECTION / MDT paragraph and the master position floor to one trade per ticker, with a second entry refused in either direction. Preserved both prior passages as explicitly superseded history, preserved individual tradeId exit ownership, and linked the master instruction to Doctrine and existing Ruling 1. Source inspection confirmed `_sameSymbolHedgeBlock` returns `asset_already_open` for an existing symbol trade and the entry path actually calls it (`core/OrderExecutor.js:1538-1570,2945-2959`). Reviewed both complete document diffs against Trey's instruction; whitespace verification passed. No executable test or Mercury call is needed for this prose correction.
+
+**Limits and delivery:** This reconciles agent guidance; it does not edit the entry guard, position handling, strategy rules or runtime. The inspected OrderExecutor retains inherited dirty work, so this entry is not independent approval of that work or new live duplicate-entry proof. All original dirty bytes remain preserved, with only this new changelog prefix staged alongside the two corrected guidance files. Deliver this single logical correction as its own commit and push; no PM2 activation applies.
+
 ## 2026-11-29 — Correct the governing broker-native timeframe instruction
 
 **Problem and authority:** Trey authorized addressing the verified Claude follow-up findings while Hermes completes its separate audit. Ruling 2 still instructed agents to derive higher frames locally through TimeframeEngine, contradicting Trey's later native-feed MTF instruction, the doctrine DATA section and the accepted Stop 2 contract.

@@ -418,12 +418,16 @@ These apply regardless of what any other doc says.
 - **Clauditos cannot write to `main`.** The committer hard-blocks this. If you find yourself on main, stop and check with Trey.
 - **Account isolation is critical.** Each Apex account runs as its own process with its own state file, log directory, and kill switch. One account's bug never cascades to another.
 - **Position size flows in USD throughout.** No asset-unit conversions. If you see asset-unit math somewhere on the trade path, flag it.
-- **Same-direction position stacking is BANNED.** One long at a time, one short at a time, per ticker. Flipping allowed, stacking is not.
+- **One trade per ticker at any time.** Multiple assets and directions may run concurrently, but a second entry on an already open ticker is refused in either direction. Trey's later walk instruction supersedes the earlier per-direction allowance; see the current DIRECTION / MDT section of `TREY-DOCTRINE-FABLE-LANE.md` and Ruling 1 in `TREY-RULINGS.md`.
 - **ML layer cannot override risk limits or veto safety checks.** TRAI confidence boost cannot bypass RiskManager, KillSwitch, or DrawdownTracker.
 - **Execution always checks:** balance, open positions, broker constraints, max trade count, kill switch.
 - **Never mix broker credentials.** Never place orders on unintended brokers.
 
 Read `ogz-meta/04_guardrails-and-rules.md` and `ogz-meta/05_landmines-and-gotchas.md` for the verified-against-the-repo version of these rules.
+
+Historical position wording, preserved on 2026-11-29 and superseded by the current one-trade-per-ticker rule above:
+
+> **Same-direction position stacking is BANNED.** One long at a time, one short at a time, per ticker. Flipping allowed, stacking is not.
 
 ---
 
