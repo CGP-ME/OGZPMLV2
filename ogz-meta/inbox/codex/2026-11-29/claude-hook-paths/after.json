@@ -1,0 +1,464 @@
+{
+  "phase": "after",
+  "expectedObservationConfirmed": true,
+  "hookBindings": {
+    "prepare": {
+      "event": "UserPromptSubmit",
+      "matcher": null,
+      "type": "command",
+      "command": "node",
+      "args": [
+        "${CLAUDE_PROJECT_DIR}/trai_brain/claude-bridge/cli.js",
+        "prepare"
+      ]
+    },
+    "pipeline": {
+      "event": "PreToolUse",
+      "matcher": "Write|Edit",
+      "type": "command",
+      "command": "${CLAUDE_PROJECT_DIR}/.claude/hooks/enforce-pipeline.sh",
+      "args": []
+    },
+    "pre-edit": {
+      "event": "PreToolUse",
+      "matcher": "Edit|Write|NotebookEdit",
+      "type": "command",
+      "command": "node",
+      "args": [
+        "${CLAUDE_PROJECT_DIR}/trai_brain/claude-bridge/cli.js",
+        "pre-edit"
+      ]
+    },
+    "pre-read": {
+      "event": "PreToolUse",
+      "matcher": "Read",
+      "type": "command",
+      "command": "node",
+      "args": [
+        "${CLAUDE_PROJECT_DIR}/trai_brain/claude-bridge/cli.js",
+        "pre-read"
+      ]
+    },
+    "pre-bash": {
+      "event": "PreToolUse",
+      "matcher": "Bash",
+      "type": "command",
+      "command": "node",
+      "args": [
+        "${CLAUDE_PROJECT_DIR}/trai_brain/claude-bridge/cli.js",
+        "pre-bash"
+      ]
+    },
+    "post-read": {
+      "event": "PostToolUse",
+      "matcher": "Read",
+      "type": "command",
+      "command": "node",
+      "args": [
+        "${CLAUDE_PROJECT_DIR}/trai_brain/claude-bridge/cli.js",
+        "post-read"
+      ]
+    },
+    "post-edit": {
+      "event": "PostToolUse",
+      "matcher": "Edit|Write|NotebookEdit",
+      "type": "command",
+      "command": "node",
+      "args": [
+        "${CLAUDE_PROJECT_DIR}/trai_brain/claude-bridge/cli.js",
+        "post-edit"
+      ]
+    },
+    "warden": {
+      "event": "Stop",
+      "matcher": null,
+      "type": "command",
+      "command": "node",
+      "args": [
+        "${CLAUDE_PROJECT_DIR}/trai_brain/claude-bridge/cli.js",
+        "warden"
+      ]
+    }
+  },
+  "rootBehaviorMatched": true,
+  "nestedBehaviorMatched": true,
+  "ledgers": [
+    {
+      "directory": "root",
+      "readFiles": [
+        "core/PositionTracker.js"
+      ],
+      "editFiles": [
+        "core/PositionTracker.js"
+      ],
+      "expectedFile": "core/PositionTracker.js",
+      "recordedAtProjectRoot": true
+    },
+    {
+      "directory": "alignment",
+      "readFiles": [
+        "core/PositionTracker.js"
+      ],
+      "editFiles": [
+        "core/PositionTracker.js"
+      ],
+      "expectedFile": "core/PositionTracker.js",
+      "recordedAtProjectRoot": true
+    }
+  ],
+  "sourceSha256": {
+    ".claude/settings.json": "2a3bb07b273203f8bec95ebb698b52cc6591685d7e6950417da0e3cfc80c5a86",
+    ".claude/hooks/enforce-pipeline.sh": "5c2f9182ff880d8714fbcccb730e3744c0a184806cfa7a821c9238ebdf22aab4",
+    "trai_brain/claude-bridge/cli.js": "7b658c5663282de81ef38cf60f4c8ea19dee8ba9d24750fb5a800d5026c0accd",
+    "trai_brain/claude-bridge/edit-ledger.js": "72307ab10c4819077c448a501460a626e50edad56e6e1bb4967a088e1a640bb1",
+    "trai_brain/claude-bridge/finish-gate.js": "f95164aa69e83ecafb9cfd57e19b5d92966039a3856a097f3b743cf684d36987",
+    "trai_brain/claude-bridge/hook-input.js": "f8c1892c1f9ca9ba105e6b400010278ec2911fa4110a95ce6d986402440965ca",
+    "trai_brain/claude-bridge/policy.js": "ebf6a53e1141727e24d080369daff133b268c760622a683b5e7956ef628e174c",
+    "trai_brain/claude-bridge/post-edit.js": "9cbc788b066324060891c4724ae191aa18569516c9415ab128acdf3c164adc54",
+    "trai_brain/claude-bridge/post-read.js": "10fdf5ab6b8a0da198b397492212e8ae42c430bf0c818a8bc0cedf4fd7d66851",
+    "trai_brain/claude-bridge/pre-bash.js": "f487ad126cb544a16371adeda705bc81f3d21ac12e7e430c9726a9763875c278",
+    "trai_brain/claude-bridge/pre-edit.js": "023d9eedc1617639fa017c625e8ebceedad723aa3c63ec54adc3da2f19c15aa6",
+    "trai_brain/claude-bridge/pre-read.js": "89377f44cbf1b9e9a8ca71fd76db4c92fbfe5a8a7d3f44bf0c9a535a95c2f00f",
+    "trai_brain/claude-bridge/prepare.js": "f7c4bcaa3ab8981e6faaa44360179afa2535344720ce83cd962eff3c645f2ce2",
+    "trai_brain/claude-bridge/prior-fixes.js": "ba25777b346a519da78c9aa833a65eb8edfb6d6e206808b3300fc7d11988d6f2",
+    "trai_brain/claude-bridge/proof-writer.js": "de05b77a0a7a5459ab634daf25c8a056030e070e43a147cba80d7c70f6a4c134",
+    "trai_brain/claude-bridge/read-ledger.js": "9a0d9857896ee9fb83bef607158d88694264090cf037eaa1548ba0f0ac3b3f54",
+    "trai_brain/claude-bridge/task-contract.js": "3d7d08d881d0387f5949369c2a26734f98ebe8e55652ccab4e186fe3801c4968",
+    "trai_brain/claude-bridge/ignore-policy.json": "f638a57f9813f1be3bedbaf20cf034103296ae2f1d2280d1f7008db6c166d5e4",
+    "trai_brain/shared/mercury-question.js": "8e5955177176003ad340193e30e522d74850f5bde553646a3d669356c91682f1",
+    "ogz-meta/inbox/codex/2026-11-29/claude-hook-paths/fixtures/observe-hooks.py": "9b816c2910942003a50169560604a67107775d5e6624ec5dccbeb863080260b8"
+  },
+  "observations": [
+    {
+      "directory": ".",
+      "hook": "prepare",
+      "case": "prompt context runs",
+      "expectedExit": 0,
+      "exit": 0,
+      "expectedMessage": "UserPromptSubmit",
+      "behaviorMatched": true,
+      "stdout": "{\"hookSpecificOutput\":{\"hookEventName\":\"UserPromptSubmit\",\"additionalContext\":\"\u2500\u2500 PRIOR FIXES CHECK \u2500\u2500\\nNo prior fix entries match this query. Proceeding without prior-fix context.\\n\u2500\u2500\"}}",
+      "stderr": ""
+    },
+    {
+      "directory": ".",
+      "hook": "pipeline",
+      "case": "protected production edit blocked",
+      "expectedExit": 2,
+      "exit": 2,
+      "expectedMessage": "BLOCKED: direct edit",
+      "behaviorMatched": true,
+      "stdout": "",
+      "stderr": "BLOCKED: direct edit to core/PositionTracker.js (protected: core/). Use the pipeline: node ogz-meta/pipeline.js\n"
+    },
+    {
+      "directory": ".",
+      "hook": "pipeline",
+      "case": "documentation edit allowed",
+      "expectedExit": 0,
+      "exit": 0,
+      "expectedMessage": "",
+      "behaviorMatched": true,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "directory": ".",
+      "hook": "pre-read",
+      "case": "ignored state read blocked",
+      "expectedExit": 2,
+      "exit": 2,
+      "expectedMessage": "BLOCKED",
+      "behaviorMatched": true,
+      "stdout": "",
+      "stderr": "BLOCKED (claude-bridge ignore): data/state.json is claude-bridge ignore-policy protected. Claude cannot read this through bridge hooks. See trai_brain/claude-bridge/ignore-policy.json for the policy.\n"
+    },
+    {
+      "directory": ".",
+      "hook": "pre-read",
+      "case": "source read allowed",
+      "expectedExit": 0,
+      "exit": 0,
+      "expectedMessage": "",
+      "behaviorMatched": true,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "directory": ".",
+      "hook": "pre-edit",
+      "case": "enforcement self-edit blocked",
+      "expectedExit": 2,
+      "exit": 2,
+      "expectedMessage": "protected write",
+      "behaviorMatched": true,
+      "stdout": "",
+      "stderr": "BLOCKED (claude-bridge protected write): .claude/settings.json is part of the enforcement surface. Bridge hooks cannot edit their own policy, hooks, or command definitions.\n"
+    },
+    {
+      "directory": ".",
+      "hook": "pre-edit",
+      "case": "edit before read blocked",
+      "expectedExit": 2,
+      "exit": 2,
+      "expectedMessage": "forced-read",
+      "behaviorMatched": true,
+      "stdout": "",
+      "stderr": "BLOCKED (claude-bridge forced-read): core/PositionTracker.js has not been Read in this session. Required action: Read(file_path=\"core/PositionTracker.js\") before Edit/Write. Recent reads (last 5):\n  (none)\nLedger: .claude/session-state/read-ledger.json (TTL 3600s).\n"
+    },
+    {
+      "directory": ".",
+      "hook": "pre-bash",
+      "case": "ignored state shell read blocked",
+      "expectedExit": 2,
+      "exit": 2,
+      "expectedMessage": "BLOCKED",
+      "behaviorMatched": true,
+      "stdout": "",
+      "stderr": "BLOCKED (claude-bridge ignore via Bash): data/state.json is claude-bridge ignore-policy protected. Bash read commands cannot bypass the ignore policy. If the file is genuinely needed, surface the policy decision to Trey.\n"
+    },
+    {
+      "directory": ".",
+      "hook": "pre-bash",
+      "case": "benign shell command allowed",
+      "expectedExit": 0,
+      "exit": 0,
+      "expectedMessage": "",
+      "behaviorMatched": true,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "directory": ".",
+      "hook": "post-read",
+      "case": "read recorded",
+      "expectedExit": 0,
+      "exit": 0,
+      "expectedMessage": "",
+      "behaviorMatched": true,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "directory": ".",
+      "hook": "pre-edit",
+      "case": "forced-read satisfied by recorded read",
+      "expectedExit": 0,
+      "exit": 0,
+      "expectedMessage": "read_verified",
+      "behaviorMatched": true,
+      "stdout": "{\"ok\":true,\"reason\":\"read_verified\",\"rel\":\"core/PositionTracker.js\"}",
+      "stderr": ""
+    },
+    {
+      "directory": ".",
+      "hook": "warden",
+      "case": "no changed hot-path file permits finish",
+      "expectedExit": 0,
+      "exit": 0,
+      "expectedMessage": "",
+      "behaviorMatched": true,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "directory": ".",
+      "hook": "post-edit",
+      "case": "edit recorded",
+      "expectedExit": 0,
+      "exit": 0,
+      "expectedMessage": "",
+      "behaviorMatched": true,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "directory": ".",
+      "hook": "warden",
+      "case": "changed hot-path file without proof blocks finish",
+      "expectedExit": 2,
+      "exit": 2,
+      "expectedMessage": "missing_hot_path_proof",
+      "behaviorMatched": true,
+      "stdout": "",
+      "stderr": "BLOCKED (claude-bridge finish gate): missing_hot_path_proof\nHot-path files:\n  - core/PositionTracker.js\nFailures:\n  - missing_hot_path_proof\nRequired proof file: .claude/session-state/hot-path-proof.json\n"
+    },
+    {
+      "directory": ".",
+      "hook": "warden",
+      "case": "missing session identity blocks finish",
+      "expectedExit": 2,
+      "exit": 2,
+      "expectedMessage": "missing session identity",
+      "behaviorMatched": true,
+      "stdout": "",
+      "stderr": "BLOCKED (claude-bridge finish gate): missing session identity. Finish gate policy fails closed.\n"
+    },
+    {
+      "directory": "ogz-meta/Alignment",
+      "hook": "prepare",
+      "case": "prompt context runs",
+      "expectedExit": 0,
+      "exit": 0,
+      "expectedMessage": "UserPromptSubmit",
+      "behaviorMatched": true,
+      "stdout": "{\"hookSpecificOutput\":{\"hookEventName\":\"UserPromptSubmit\",\"additionalContext\":\"\u2500\u2500 PRIOR FIXES CHECK \u2500\u2500\\nNo prior fix entries match this query. Proceeding without prior-fix context.\\n\u2500\u2500\"}}",
+      "stderr": ""
+    },
+    {
+      "directory": "ogz-meta/Alignment",
+      "hook": "pipeline",
+      "case": "protected production edit blocked",
+      "expectedExit": 2,
+      "exit": 2,
+      "expectedMessage": "BLOCKED: direct edit",
+      "behaviorMatched": true,
+      "stdout": "",
+      "stderr": "BLOCKED: direct edit to core/PositionTracker.js (protected: core/). Use the pipeline: node ogz-meta/pipeline.js\n"
+    },
+    {
+      "directory": "ogz-meta/Alignment",
+      "hook": "pipeline",
+      "case": "documentation edit allowed",
+      "expectedExit": 0,
+      "exit": 0,
+      "expectedMessage": "",
+      "behaviorMatched": true,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "directory": "ogz-meta/Alignment",
+      "hook": "pre-read",
+      "case": "ignored state read blocked",
+      "expectedExit": 2,
+      "exit": 2,
+      "expectedMessage": "BLOCKED",
+      "behaviorMatched": true,
+      "stdout": "",
+      "stderr": "BLOCKED (claude-bridge ignore): data/state.json is claude-bridge ignore-policy protected. Claude cannot read this through bridge hooks. See trai_brain/claude-bridge/ignore-policy.json for the policy.\n"
+    },
+    {
+      "directory": "ogz-meta/Alignment",
+      "hook": "pre-read",
+      "case": "source read allowed",
+      "expectedExit": 0,
+      "exit": 0,
+      "expectedMessage": "",
+      "behaviorMatched": true,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "directory": "ogz-meta/Alignment",
+      "hook": "pre-edit",
+      "case": "enforcement self-edit blocked",
+      "expectedExit": 2,
+      "exit": 2,
+      "expectedMessage": "protected write",
+      "behaviorMatched": true,
+      "stdout": "",
+      "stderr": "BLOCKED (claude-bridge protected write): .claude/settings.json is part of the enforcement surface. Bridge hooks cannot edit their own policy, hooks, or command definitions.\n"
+    },
+    {
+      "directory": "ogz-meta/Alignment",
+      "hook": "pre-edit",
+      "case": "edit before read blocked",
+      "expectedExit": 2,
+      "exit": 2,
+      "expectedMessage": "forced-read",
+      "behaviorMatched": true,
+      "stdout": "",
+      "stderr": "BLOCKED (claude-bridge forced-read): core/PositionTracker.js has not been Read in this session. Required action: Read(file_path=\"core/PositionTracker.js\") before Edit/Write. Recent reads (last 5):\n  (none)\nLedger: .claude/session-state/read-ledger.json (TTL 3600s).\n"
+    },
+    {
+      "directory": "ogz-meta/Alignment",
+      "hook": "pre-bash",
+      "case": "ignored state shell read blocked",
+      "expectedExit": 2,
+      "exit": 2,
+      "expectedMessage": "BLOCKED",
+      "behaviorMatched": true,
+      "stdout": "",
+      "stderr": "BLOCKED (claude-bridge ignore via Bash): data/state.json is claude-bridge ignore-policy protected. Bash read commands cannot bypass the ignore policy. If the file is genuinely needed, surface the policy decision to Trey.\n"
+    },
+    {
+      "directory": "ogz-meta/Alignment",
+      "hook": "pre-bash",
+      "case": "benign shell command allowed",
+      "expectedExit": 0,
+      "exit": 0,
+      "expectedMessage": "",
+      "behaviorMatched": true,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "directory": "ogz-meta/Alignment",
+      "hook": "post-read",
+      "case": "read recorded",
+      "expectedExit": 0,
+      "exit": 0,
+      "expectedMessage": "",
+      "behaviorMatched": true,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "directory": "ogz-meta/Alignment",
+      "hook": "pre-edit",
+      "case": "forced-read satisfied by recorded read",
+      "expectedExit": 0,
+      "exit": 0,
+      "expectedMessage": "read_verified",
+      "behaviorMatched": true,
+      "stdout": "{\"ok\":true,\"reason\":\"read_verified\",\"rel\":\"core/PositionTracker.js\"}",
+      "stderr": ""
+    },
+    {
+      "directory": "ogz-meta/Alignment",
+      "hook": "warden",
+      "case": "no changed hot-path file permits finish",
+      "expectedExit": 0,
+      "exit": 0,
+      "expectedMessage": "",
+      "behaviorMatched": true,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "directory": "ogz-meta/Alignment",
+      "hook": "post-edit",
+      "case": "edit recorded",
+      "expectedExit": 0,
+      "exit": 0,
+      "expectedMessage": "",
+      "behaviorMatched": true,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "directory": "ogz-meta/Alignment",
+      "hook": "warden",
+      "case": "changed hot-path file without proof blocks finish",
+      "expectedExit": 2,
+      "exit": 2,
+      "expectedMessage": "missing_hot_path_proof",
+      "behaviorMatched": true,
+      "stdout": "",
+      "stderr": "BLOCKED (claude-bridge finish gate): missing_hot_path_proof\nHot-path files:\n  - core/PositionTracker.js\nFailures:\n  - missing_hot_path_proof\nRequired proof file: .claude/session-state/hot-path-proof.json\n"
+    },
+    {
+      "directory": "ogz-meta/Alignment",
+      "hook": "warden",
+      "case": "missing session identity blocks finish",
+      "expectedExit": 2,
+      "exit": 2,
+      "expectedMessage": "missing session identity",
+      "behaviorMatched": true,
+      "stdout": "",
+      "stderr": "BLOCKED (claude-bridge finish gate): missing session identity. Finish gate policy fails closed.\n"
+    }
+  ],
+  "limits": "Direct configured-command replay with documented placeholder expansion; no Claude model turn, trading execution, host session ledger, credentials or network."
+}

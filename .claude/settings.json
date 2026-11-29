@@ -5,7 +5,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node trai_brain/claude-bridge/cli.js prepare"
+            "command": "node",
+            "args": ["${CLAUDE_PROJECT_DIR}/trai_brain/claude-bridge/cli.js", "prepare"]
           }
         ]
       }
@@ -16,7 +17,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": ".claude/hooks/enforce-pipeline.sh"
+            "command": "${CLAUDE_PROJECT_DIR}/.claude/hooks/enforce-pipeline.sh",
+            "args": []
           }
         ]
       },
@@ -25,7 +27,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node trai_brain/claude-bridge/cli.js pre-edit"
+            "command": "node",
+            "args": ["${CLAUDE_PROJECT_DIR}/trai_brain/claude-bridge/cli.js", "pre-edit"]
           }
         ]
       },
@@ -34,7 +37,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node trai_brain/claude-bridge/cli.js pre-read"
+            "command": "node",
+            "args": ["${CLAUDE_PROJECT_DIR}/trai_brain/claude-bridge/cli.js", "pre-read"]
           }
         ]
       },
@@ -43,7 +47,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node trai_brain/claude-bridge/cli.js pre-bash"
+            "command": "node",
+            "args": ["${CLAUDE_PROJECT_DIR}/trai_brain/claude-bridge/cli.js", "pre-bash"]
           }
         ]
       }
@@ -54,7 +59,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node trai_brain/claude-bridge/cli.js post-read"
+            "command": "node",
+            "args": ["${CLAUDE_PROJECT_DIR}/trai_brain/claude-bridge/cli.js", "post-read"]
           }
         ]
       },
@@ -63,7 +69,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node trai_brain/claude-bridge/cli.js post-edit"
+            "command": "node",
+            "args": ["${CLAUDE_PROJECT_DIR}/trai_brain/claude-bridge/cli.js", "post-edit"]
           }
         ]
       }
@@ -73,7 +80,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node trai_brain/claude-bridge/cli.js warden"
+            "command": "node",
+            "args": ["${CLAUDE_PROJECT_DIR}/trai_brain/claude-bridge/cli.js", "warden"]
           }
         ]
       }
