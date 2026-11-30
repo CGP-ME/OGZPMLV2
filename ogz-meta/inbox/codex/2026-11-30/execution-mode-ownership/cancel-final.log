@@ -1,0 +1,22 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[Narrator] Enabled mode=USER seed=ogzprime…
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[StateManager] No persisted state; initialized configured starting balance $10000
+[Alpaca] LIVE MODE - real money at risk
+[OrderRouter] Initialized
+[OrderRouter] TSLA -> alpaca
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+[ECM-FINAL] EMASMACrossover → SL%=-0.50 TP%=1.00 Trail%=0.80 (signal had SL%=undefined TP%=undefined)
+[StateManager] State saved to disk
+[OrderRouter] Routing buy 10 TSLA -> alpaca traceId=fixture-trace
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State loaded from disk
+[StateManager] Active trades restored: 0 trades
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+MODE_OWNERSHIP_OBSERVATION={"case":"saved_cancel_request","componentObservationOnly":true,"fullRunnerRestart":false,"brokerPositionQueried":false,"injectedExitDecision":false,"savedExecutionMode":"live","currentExecutionMode":"paper","callsBeforeRecovery":{"submit":1,"read":1,"cancel":0},"callsAfter":{"submit":1,"read":3,"cancel":1},"recovery":[{"success":false,"reason":"broker_order_canceled","pending":false,"orderId":"synthetic-original-order","orderAccepted":true,"stateMutationSucceeded":false}],"recoveredTradeMode":null,"closeResult":null,"localActivePositionsAfter":0,"originalEntryFilledQuantityAfter":0,"closedRecords":[]}

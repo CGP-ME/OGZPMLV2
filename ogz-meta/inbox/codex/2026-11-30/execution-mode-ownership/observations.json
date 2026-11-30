@@ -1,0 +1,395 @@
+{
+  "baselineHead": "69647b11207ce896b3ccf9f2a356c6a2323110ca",
+  "scope": "Current working-tree production components; same-process reload; synthetic credentials and mocked HTTP; no full runner startup or live account proof.",
+  "fixture": {
+    "path": "fixtures/observe-mode.cjs",
+    "sha256": "9d1f58f8cc478d250bbc86c6ae944db8e4ac78ede4deb87069a5b6d3dda5d2e4"
+  },
+  "initialRun": {
+    "log": "filled-before.log",
+    "sha256": "88219ed03058f60faf1cba2ef7f65170d2d7805cb72707ddce0b70329e1a5a76",
+    "helperExitCode": 1,
+    "reason": "Observation was printed, then the fixture called nonexistent bridge.stop(). Removed that fixture-only call before selected reruns; production code was unchanged."
+  },
+  "sources": [
+    {
+      "path": "core/OrderExecutor.js",
+      "workingSha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+      "headSha256": "be3751e7bf8293ef96dad8f763103b0e0d3abc029bec9c1148e29dd698a8a0b1",
+      "matchesHead": false
+    },
+    {
+      "path": "core/OrderRouter.js",
+      "workingSha256": "2413addbfeb41edce08d11096c5a98d1b08d4a389519c7195bd3b2259cb6bf2b",
+      "headSha256": "2413addbfeb41edce08d11096c5a98d1b08d4a389519c7195bd3b2259cb6bf2b",
+      "matchesHead": true
+    },
+    {
+      "path": "core/StateManager.js",
+      "workingSha256": "9eb964c9622d1b4ec899b70fb4c84202e165d2a228dc65e3d047bd2d84ecccaf",
+      "headSha256": "40cec7abc39a913522140c23e1ba1e9c58d0ff733d8ad7ca6bd368b0f8e8c2b6",
+      "matchesHead": false
+    },
+    {
+      "path": "core/TradeJournal.js",
+      "workingSha256": "b44734bdbc0db3f415c8a6da94b2472e03fa87f413bd3eeacdb21a79e7c51e97",
+      "headSha256": "b44734bdbc0db3f415c8a6da94b2472e03fa87f413bd3eeacdb21a79e7c51e97",
+      "matchesHead": true
+    },
+    {
+      "path": "core/TradeJournalBridge.js",
+      "workingSha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+      "headSha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+      "matchesHead": true
+    },
+    {
+      "path": "core/PolicyBuilder.js",
+      "workingSha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+      "headSha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+      "matchesHead": true
+    },
+    {
+      "path": "core/ExitContractManager.js",
+      "workingSha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+      "headSha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+      "matchesHead": false
+    },
+    {
+      "path": "core/FeeModel.js",
+      "workingSha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "headSha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "matchesHead": true
+    },
+    {
+      "path": "brokers/AlpacaAdapter.js",
+      "workingSha256": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+      "headSha256": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+      "matchesHead": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "workingSha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "headSha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+      "matchesHead": false
+    },
+    {
+      "path": "config/settings.json",
+      "workingSha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+      "headSha256": "41d46c6d9f9f098022464c091520dfbfdac9f8312fda51178eaadd7ba565f484",
+      "matchesHead": false
+    },
+    {
+      "path": "config/internals.json",
+      "workingSha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "headSha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "matchesHead": false
+    },
+    {
+      "path": "scripts/test-isolated.py",
+      "workingSha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "headSha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "matchesHead": true
+    },
+    {
+      "path": "test/helpers/require-isolation.cjs",
+      "workingSha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "headSha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "matchesHead": true
+    }
+  ],
+  "reviewedEarlierRuns": [
+    {
+      "log": "filled-observation.log",
+      "sha256": "5b6017db4133d8a870ba25981b798c3e92964888a9837637235ded3405184e48",
+      "helperExitCode": 0,
+      "observation": {
+        "case": "filled_original_entry",
+        "componentObservationOnly": true,
+        "fullRunnerRestart": false,
+        "savedExecutionMode": "live",
+        "currentExecutionMode": "paper",
+        "callsBeforeRecovery": {
+          "submit": 1,
+          "read": 1,
+          "cancel": 0
+        },
+        "callsAfter": {
+          "submit": 1,
+          "read": 2,
+          "cancel": 0
+        },
+        "recovery": [
+          {
+            "success": true,
+            "reason": null,
+            "traceId": "fixture-trace",
+            "signalId": "fixture-signal",
+            "decisionId": "fixture-entry",
+            "symbol": "TSLA",
+            "action": "BUY",
+            "positionEffect": "open_long",
+            "brokerId": "alpaca",
+            "accountId": "synthetic-live-owner",
+            "assetClass": "stocks",
+            "executionMode": "live",
+            "timeframe": "1h",
+            "executionRoute": "broker",
+            "executionVenue": "alpaca",
+            "marketDataBrokerId": "alpaca",
+            "orderId": "synthetic-original-order",
+            "brokerOrderId": "synthetic-original-order",
+            "webhookOrderIdMissing": false,
+            "webhookAcceptedWithoutOrderId": false,
+            "brokerFillConfirmed": true,
+            "brokerFillStatus": "filled",
+            "brokerFlatVerified": false,
+            "orderAccepted": true,
+            "stateMutationSucceeded": true,
+            "price": 100,
+            "amount": 1000,
+            "orderQuantity": 10,
+            "quantityUnit": "shares",
+            "stockShareRangeFillViolation": null
+          }
+        ],
+        "recoveredTradeMode": "live",
+        "closeResult": {
+          "success": true,
+          "reason": null,
+          "traceId": "trace_1796055815623_7lberk",
+          "signalId": "trace_1796055815623_7lberk:signal",
+          "decisionId": "dec_1796055815623_fqcr1h",
+          "symbol": "TSLA",
+          "action": "SELL",
+          "positionEffect": "close_long",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-live-owner",
+          "assetClass": "stocks",
+          "executionMode": "live",
+          "timeframe": "1h",
+          "executionRoute": "simulated",
+          "executionVenue": "alpaca",
+          "marketDataBrokerId": "alpaca",
+          "orderId": "SIM_1796055815628_6yfs5n",
+          "brokerOrderId": "SIM_1796055815628_6yfs5n",
+          "webhookOrderIdMissing": false,
+          "webhookAcceptedWithoutOrderId": false,
+          "brokerFillConfirmed": false,
+          "brokerFillStatus": null,
+          "brokerFlatVerified": false,
+          "orderAccepted": true,
+          "stateMutationSucceeded": true,
+          "price": 109.94500000000001,
+          "amount": 1000,
+          "orderQuantity": 10,
+          "quantityUnit": "shares",
+          "stockShareRangeFillViolation": null
+        },
+        "localActivePositionsAfter": 0,
+        "syntheticBrokerQuantityAfter": 10,
+        "closedRecords": [
+          {
+            "tradeId": "synthetic-original-order",
+            "executionMode": "live",
+            "simulated": true,
+            "pnl": 99.45000000000005
+          }
+        ]
+      }
+    },
+    {
+      "log": "cancel-observation.log",
+      "sha256": "b20c70025eeeb92f48be4ef0c6f24d642f5d5f8b1b57d5406e55764bb5d3c49d",
+      "helperExitCode": 0,
+      "observation": {
+        "case": "saved_cancel_request",
+        "componentObservationOnly": true,
+        "fullRunnerRestart": false,
+        "savedExecutionMode": "live",
+        "currentExecutionMode": "paper",
+        "callsBeforeRecovery": {
+          "submit": 1,
+          "read": 1,
+          "cancel": 0
+        },
+        "callsAfter": {
+          "submit": 1,
+          "read": 3,
+          "cancel": 1
+        },
+        "recovery": [
+          {
+            "success": false,
+            "reason": "broker_order_canceled",
+            "pending": false,
+            "orderId": "synthetic-original-order",
+            "orderAccepted": true,
+            "stateMutationSucceeded": false
+          }
+        ],
+        "recoveredTradeMode": null,
+        "closeResult": null,
+        "localActivePositionsAfter": 0,
+        "syntheticBrokerQuantityAfter": 0,
+        "closedRecords": []
+      }
+    }
+  ],
+  "observations": [
+    {
+      "log": "filled-final.log",
+      "sha256": "b8ca5da9d97fac69632be901a75b298e9c7e3f2f189be0cf5522d2936942a42a",
+      "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-11-30/execution-mode-ownership/fixtures/observe-mode.cjs -- node ogz-meta/inbox/codex/2026-11-30/execution-mode-ownership/fixtures/observe-mode.cjs",
+      "helperExitCode": 0,
+      "exitStatusSource": "exec_command completed result for this exact final run",
+      "observation": {
+        "case": "filled_original_entry",
+        "componentObservationOnly": true,
+        "fullRunnerRestart": false,
+        "brokerPositionQueried": false,
+        "injectedExitDecision": true,
+        "savedExecutionMode": "live",
+        "currentExecutionMode": "paper",
+        "callsBeforeRecovery": {
+          "submit": 1,
+          "read": 1,
+          "cancel": 0
+        },
+        "callsAfter": {
+          "submit": 1,
+          "read": 2,
+          "cancel": 0
+        },
+        "recovery": [
+          {
+            "success": true,
+            "reason": null,
+            "traceId": "fixture-trace",
+            "signalId": "fixture-signal",
+            "decisionId": "fixture-entry",
+            "symbol": "TSLA",
+            "action": "BUY",
+            "positionEffect": "open_long",
+            "brokerId": "alpaca",
+            "accountId": "synthetic-live-owner",
+            "assetClass": "stocks",
+            "executionMode": "live",
+            "timeframe": "1h",
+            "executionRoute": "broker",
+            "executionVenue": "alpaca",
+            "marketDataBrokerId": "alpaca",
+            "orderId": "synthetic-original-order",
+            "brokerOrderId": "synthetic-original-order",
+            "webhookOrderIdMissing": false,
+            "webhookAcceptedWithoutOrderId": false,
+            "brokerFillConfirmed": true,
+            "brokerFillStatus": "filled",
+            "brokerFlatVerified": false,
+            "orderAccepted": true,
+            "stateMutationSucceeded": true,
+            "price": 100,
+            "amount": 1000,
+            "orderQuantity": 10,
+            "quantityUnit": "shares",
+            "stockShareRangeFillViolation": null
+          }
+        ],
+        "recoveredTradeMode": "live",
+        "closeResult": {
+          "success": true,
+          "reason": null,
+          "traceId": "trace_1796056017519_cqcs9f",
+          "signalId": "trace_1796056017519_cqcs9f:signal",
+          "decisionId": "dec_1796056017519_r4axn2",
+          "symbol": "TSLA",
+          "action": "SELL",
+          "positionEffect": "close_long",
+          "brokerId": "alpaca",
+          "accountId": "synthetic-live-owner",
+          "assetClass": "stocks",
+          "executionMode": "live",
+          "timeframe": "1h",
+          "executionRoute": "simulated",
+          "executionVenue": "alpaca",
+          "marketDataBrokerId": "alpaca",
+          "orderId": "SIM_1796056017523_i4l3iv",
+          "brokerOrderId": "SIM_1796056017523_i4l3iv",
+          "webhookOrderIdMissing": false,
+          "webhookAcceptedWithoutOrderId": false,
+          "brokerFillConfirmed": false,
+          "brokerFillStatus": null,
+          "brokerFlatVerified": false,
+          "orderAccepted": true,
+          "stateMutationSucceeded": true,
+          "price": 109.94500000000001,
+          "amount": 1000,
+          "orderQuantity": 10,
+          "quantityUnit": "shares",
+          "stockShareRangeFillViolation": null
+        },
+        "localActivePositionsAfter": 0,
+        "originalEntryFilledQuantityAfter": 10,
+        "closedRecords": [
+          {
+            "tradeId": "synthetic-original-order",
+            "executionMode": "live",
+            "simulated": true,
+            "pnl": 99.45000000000005
+          }
+        ]
+      }
+    },
+    {
+      "log": "cancel-final.log",
+      "sha256": "1b599a9b661104837f873f99038381135e323afe143bc0820407fb27f86e0849",
+      "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-11-30/execution-mode-ownership/fixtures/observe-mode.cjs -- node ogz-meta/inbox/codex/2026-11-30/execution-mode-ownership/fixtures/observe-mode.cjs --cancel",
+      "helperExitCode": 0,
+      "exitStatusSource": "exec_command completed result for this exact final run",
+      "observation": {
+        "case": "saved_cancel_request",
+        "componentObservationOnly": true,
+        "fullRunnerRestart": false,
+        "brokerPositionQueried": false,
+        "injectedExitDecision": false,
+        "savedExecutionMode": "live",
+        "currentExecutionMode": "paper",
+        "callsBeforeRecovery": {
+          "submit": 1,
+          "read": 1,
+          "cancel": 0
+        },
+        "callsAfter": {
+          "submit": 1,
+          "read": 3,
+          "cancel": 1
+        },
+        "recovery": [
+          {
+            "success": false,
+            "reason": "broker_order_canceled",
+            "pending": false,
+            "orderId": "synthetic-original-order",
+            "orderAccepted": true,
+            "stateMutationSucceeded": false
+          }
+        ],
+        "recoveredTradeMode": null,
+        "closeResult": null,
+        "localActivePositionsAfter": 0,
+        "originalEntryFilledQuantityAfter": 0,
+        "closedRecords": []
+      }
+    }
+  ],
+  "review": {
+    "type": "Independent read-only diagnostic review by previously fully aligned Astra recovery researcher",
+    "reviewedFixtureSha256": "3a2a237d136bc73fbff8ff48f3a1ed461baab3222abaf7ec7f2a4b8c6b4e5a02",
+    "reviewerExecutedProbe": false,
+    "corrections": [
+      "Original entry filled quantity is not a broker position query.",
+      "SELL is injected; strategy exit selection is untested."
+    ],
+    "finalFixtureChange": "Output metadata only: quantity field renamed and explicit brokerPositionQueried/injectedExitDecision fields added; both cases rerun, exit 0.",
+    "productionClearance": false
+  }
+}

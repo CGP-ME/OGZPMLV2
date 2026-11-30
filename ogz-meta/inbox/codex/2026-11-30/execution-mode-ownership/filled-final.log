@@ -1,0 +1,84 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[Narrator] Enabled mode=USER seed=ogzprime…
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[StateManager] No persisted state; initialized configured starting balance $10000
+[Alpaca] LIVE MODE - real money at risk
+[OrderRouter] Initialized
+[OrderRouter] TSLA -> alpaca
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+[ECM-FINAL] EMASMACrossover → SL%=-0.50 TP%=1.00 Trail%=0.80 (signal had SL%=undefined TP%=undefined)
+[StateManager] State saved to disk
+[OrderRouter] Routing buy 10 TSLA -> alpaca traceId=fixture-trace
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State loaded from disk
+[StateManager] Active trades restored: 0 trades
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+[StateManager] State saved to disk
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: synthetic-original-order
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for BUY
+CP5: BEFORE BUY - Position: 0, Balance: $10000
+[TRADE-RECEIPT] $1000.00 / $10000.00 = 10.0% of account equity | Conf: 80% | Confluence: 1x | Strategy: EMASMACrossover
+[ORCHESTRATOR-ENTRY] Winner: EMASMACrossover | Sizing: 1x | SL=-0.5%, TP=1%
+[StateManager] Opening LONG position:
+   Size: $1000.00 USD
+   Price: $100
+   USD Cost: $1000.00
+   Direction: long
+   Current Balance: $10000
+[StateManager] Added trade synthetic-original-order to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=long entryFee=0.0000 realizedPnL=0
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-A - LONG, conviction Peak, Tight/Standard risk frame.
+CP6: AFTER BUY - Position: 1000, Balance: $10000 (spent $1000)
+[OrderExecutor] dashboard trade broadcast skipped: socket missing
+[2026-11-30 16:26:57] TRADE: BUY 1000 TSLA @ $100
+   └─ Value: $1000.00 | Fees: $0.0000
+   └─ Reason: Signal-based entry
+   └─ Confidence: 80%
+BUY executed: synthetic-original-order | Size: $1000.00
+
+[TradeJournal] No existing ledger found, starting fresh
+[TradeJournal] initialized | 0 historical trades loaded | Balance: $10000.00
+[TradeReplayCapture] initialized
+[TradeJournal] ENTRY logged: BUY size=1000.000000 @ $100.00 | Conf: 80% | Regime: null
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+*** EXECUTE_TRADE_REACHED ***
+
+SELL SIGNAL @ $110.00 | Confidence: 100.0%
+CP1: executeTrade ENTRY - Balance: $10000, Position: 1000
+[StateManager] State saved to disk
+CP3: Calling ExecutionLayer.executeTrade with USD=$0.00
+PAPER MODE: Simulating order (no real execution)
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: SIM_1796056017523_i4l3iv
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for SELL
+CP7: SELL PATH - Position: 1000, Balance: $10000
+Trade closed: PASS 9.95% | Hold: 0.0min
+[StateManager] State saved to disk
+[TradeJournal] EXIT logged: WIN BUY | P&L: $99.45 (+9.95%) | Reason: stop_loss | Hold: 0s
+[TradeReplayCapture] Replay saved: synthetic-original-order (0 candles)
+Trade closed replay saved; notification pushed
+CP8: SELL COMPLETE - New Balance: $10000 (received $1000.00, P&L: $99.45)
+[OrderExecutor] dashboard trade broadcast skipped: socket missing
+[2026-11-30 16:26:57] TRADE: SELL 1000 TSLA @ $109.94500000000001
+   └─ Value: $1000.00 | Fees: $0.0000
+   └─ Reason: stop_loss
+   └─ Confidence: 100%
+[2026-11-30 16:26:57] 💭 DECISION EXPLANATION:
+   └─ Decision: SELL
+   └─ Why: Closed position at $109.95 after 0.0 minutes. Profit of 9.95% ($99.45).
+   └─ Factors:
+      • Entry: $100.00
+      • Exit: $109.95
+      • Hold time: 0.0 min
+      • RSI at exit: 50.0
+Pattern learning skipped: EMASMACrossover -> 9.95% (no entry features)
+SELL executed: SIM_1796056017523_i4l3iv | Size: $1000.00
+
+MODE_OWNERSHIP_OBSERVATION={"case":"filled_original_entry","componentObservationOnly":true,"fullRunnerRestart":false,"brokerPositionQueried":false,"injectedExitDecision":true,"savedExecutionMode":"live","currentExecutionMode":"paper","callsBeforeRecovery":{"submit":1,"read":1,"cancel":0},"callsAfter":{"submit":1,"read":2,"cancel":0},"recovery":[{"success":true,"reason":null,"traceId":"fixture-trace","signalId":"fixture-signal","decisionId":"fixture-entry","symbol":"TSLA","action":"BUY","positionEffect":"open_long","brokerId":"alpaca","accountId":"synthetic-live-owner","assetClass":"stocks","executionMode":"live","timeframe":"1h","executionRoute":"broker","executionVenue":"alpaca","marketDataBrokerId":"alpaca","orderId":"synthetic-original-order","brokerOrderId":"synthetic-original-order","webhookOrderIdMissing":false,"webhookAcceptedWithoutOrderId":false,"brokerFillConfirmed":true,"brokerFillStatus":"filled","brokerFlatVerified":false,"orderAccepted":true,"stateMutationSucceeded":true,"price":100,"amount":1000,"orderQuantity":10,"quantityUnit":"shares","stockShareRangeFillViolation":null}],"recoveredTradeMode":"live","closeResult":{"success":true,"reason":null,"traceId":"trace_1796056017519_cqcs9f","signalId":"trace_1796056017519_cqcs9f:signal","decisionId":"dec_1796056017519_r4axn2","symbol":"TSLA","action":"SELL","positionEffect":"close_long","brokerId":"alpaca","accountId":"synthetic-live-owner","assetClass":"stocks","executionMode":"live","timeframe":"1h","executionRoute":"simulated","executionVenue":"alpaca","marketDataBrokerId":"alpaca","orderId":"SIM_1796056017523_i4l3iv","brokerOrderId":"SIM_1796056017523_i4l3iv","webhookOrderIdMissing":false,"webhookAcceptedWithoutOrderId":false,"brokerFillConfirmed":false,"brokerFillStatus":null,"brokerFlatVerified":false,"orderAccepted":true,"stateMutationSucceeded":true,"price":109.94500000000001,"amount":1000,"orderQuantity":10,"quantityUnit":"shares","stockShareRangeFillViolation":null},"localActivePositionsAfter":0,"originalEntryFilledQuantityAfter":10,"closedRecords":[{"tradeId":"synthetic-original-order","executionMode":"live","simulated":true,"pnl":99.45000000000005}]}
