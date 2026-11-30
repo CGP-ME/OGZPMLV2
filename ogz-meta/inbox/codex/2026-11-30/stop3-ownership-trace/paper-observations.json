@@ -1,0 +1,247 @@
+{
+  "capturedUtc": "2026-11-30T11:34:35.970938+00:00",
+  "capturedPacific": "2026-11-30T03:34:35.970938-08:00",
+  "method": "Read-only PM2 metadata and saved paper-state/journal parsing. No trading module imported, order injected or process restarted. Private account values and journal directory names omitted. IDs are one-way hashes.",
+  "limits": "A saved-state/journal correlation, not independent exchange execution proof, browser verification or proof that current working bytes are active in PM2. A natural process may update files after this snapshot. Journal prefix parsing errors are counted explicitly.",
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "status": "online",
+      "pid": 2158697,
+      "startedAtUtc": "2026-11-21T18:32:57.878000+00:00"
+    },
+    {
+      "name": "ogz-websocket",
+      "status": "online",
+      "pid": 2218954,
+      "startedAtUtc": "2026-11-22T00:28:22.189000+00:00"
+    },
+    {
+      "name": "ogz-stripe",
+      "status": "online",
+      "pid": 2158705,
+      "startedAtUtc": "2026-11-21T18:32:57.962000+00:00"
+    },
+    {
+      "name": "ogz-prime-v2",
+      "status": "online",
+      "pid": 3605671,
+      "startedAtUtc": "2026-11-29T05:54:39.358000+00:00",
+      "PROFILE": "paper",
+      "NODE_ENV": "production"
+    }
+  ],
+  "state": {
+    "path": "data/state-paper.json",
+    "sha256": "4ea78d9396f03f29aec89c44c9d2a82e961f5d68db31e64cf7ccb34ca03bccdd",
+    "activeTradeCount": 0,
+    "closedTradeCount": 1248,
+    "reconciledTradeCount": 0,
+    "symbolEntryHalts": [
+      {
+        "symbol": "COIN",
+        "reason": "Candle data unavailable for COIN @ 1m: native data unavailable beyond configured cadence: 1m"
+      }
+    ]
+  },
+  "recentCompletedSamples": [
+    {
+      "tradeIdSha256": "4a169be8b4200d6517de13e21e8b9a7482b596b00c9168d5642515a2380d7991",
+      "stateRowSha256": "7f0becbab8ac3d928e66b9f70f70e3798085cd0b8913fa267158e66a720298e9",
+      "symbol": "BTC-USD",
+      "direction": "long",
+      "executionMode": "paper",
+      "simulated": true,
+      "closedAtMs": 1796016715429,
+      "stateStrategy": "EMASMACrossover",
+      "stateGrossPnl": -1.5464272297344053,
+      "journalEntryCount": 1,
+      "journalExitCount": 1,
+      "journalNetPnl": -1.5464272297344053,
+      "journalGrossPnl": -1.5464272297344053,
+      "journalTotalFees": 0,
+      "journalRowHashes": [
+        {
+          "event": "ENTRY",
+          "sha256": "4646732323690c191a8a668177e0c775e722cdc76f812e4d87095d8ab7603ac4"
+        },
+        {
+          "event": "EXIT",
+          "sha256": "c768c056edc1ac7452769dba40f9d51d8bcfb1602732c980f369a592075e1e2b"
+        }
+      ],
+      "journalOwnership": [
+        {
+          "event": "ENTRY",
+          "strategy": "EMASMACrossover",
+          "timeframe": "15m",
+          "originalAction": "BUY",
+          "contractStrategy": "EMASMACrossover",
+          "winnerStrategy": "EMASMACrossover",
+          "entryPolicyHash": "72a1e90c932fce50fdef702cffb492fb64a8c701a637f8b3c2941b4b8b080e1e"
+        },
+        {
+          "event": "EXIT",
+          "strategy": "EMASMACrossover",
+          "timeframe": "15m",
+          "originalAction": "BUY",
+          "contractStrategy": "EMASMACrossover",
+          "winnerStrategy": "EMASMACrossover",
+          "entryPolicyHash": "72a1e90c932fce50fdef702cffb492fb64a8c701a637f8b3c2941b4b8b080e1e"
+        }
+      ],
+      "scopeAgreesAcrossJournalRows": true
+    },
+    {
+      "tradeIdSha256": "7897b4c4119aa4f1cbc15226c5f455f6f7c6bd2e53d139a463008e96d6df1503",
+      "stateRowSha256": "7a85875de9cd8cb89256940abf67846a5c8626aa0577a62eaceb753ecd8bf8b1",
+      "symbol": "BTC-USD",
+      "direction": "long",
+      "executionMode": "paper",
+      "simulated": true,
+      "closedAtMs": 1796023487914,
+      "stateStrategy": "EMASMACrossover",
+      "stateGrossPnl": -0.7130134794203684,
+      "journalEntryCount": 1,
+      "journalExitCount": 1,
+      "journalNetPnl": -0.7130134794203684,
+      "journalGrossPnl": -0.7130134794203684,
+      "journalTotalFees": 0,
+      "journalRowHashes": [
+        {
+          "event": "ENTRY",
+          "sha256": "727be6937faac434dda34a4b8e89f32d427f56bf2fca15d83c632d907e48e41e"
+        },
+        {
+          "event": "EXIT",
+          "sha256": "012842d348275d59ded45a6aacd82b5f2525a85c0cee4d55139227c87a6389a2"
+        }
+      ],
+      "journalOwnership": [
+        {
+          "event": "ENTRY",
+          "strategy": "EMASMACrossover",
+          "timeframe": "1h",
+          "originalAction": "BUY",
+          "contractStrategy": "EMASMACrossover",
+          "winnerStrategy": "EMASMACrossover",
+          "entryPolicyHash": "75d26e3d9baea4257aa45c108aae102d489e5eff374657ed1df0447b3ea5a0e0"
+        },
+        {
+          "event": "EXIT",
+          "strategy": "EMASMACrossover",
+          "timeframe": "1h",
+          "originalAction": "BUY",
+          "contractStrategy": "EMASMACrossover",
+          "winnerStrategy": "EMASMACrossover",
+          "entryPolicyHash": "75d26e3d9baea4257aa45c108aae102d489e5eff374657ed1df0447b3ea5a0e0"
+        }
+      ],
+      "scopeAgreesAcrossJournalRows": true
+    },
+    {
+      "tradeIdSha256": "16797672167f7bc2940dd84031be87f7348a0aed37875ae369664e7075d89cec",
+      "stateRowSha256": "6bb1791ae95cda6e52df3f553afcb8e3ae407c06629def896c051a31fae95594",
+      "symbol": "BTC-USD",
+      "direction": "long",
+      "executionMode": "paper",
+      "simulated": true,
+      "closedAtMs": 1796027138700,
+      "stateStrategy": "EMASMACrossover",
+      "stateGrossPnl": -0.5517951555034273,
+      "journalEntryCount": 1,
+      "journalExitCount": 1,
+      "journalNetPnl": -0.5517951555034273,
+      "journalGrossPnl": -0.5517951555034273,
+      "journalTotalFees": 0,
+      "journalRowHashes": [
+        {
+          "event": "ENTRY",
+          "sha256": "6d78664c1a3b13df755d4183b9b8449b16f950fc0bc0c21eab32aa7100e9cafd"
+        },
+        {
+          "event": "EXIT",
+          "sha256": "761203927df227679b835f5fe17fcd8a2386a5a47d37b39be2679fd855ecdb83"
+        }
+      ],
+      "journalOwnership": [
+        {
+          "event": "ENTRY",
+          "strategy": "EMASMACrossover",
+          "timeframe": "1h",
+          "originalAction": "BUY",
+          "contractStrategy": "EMASMACrossover",
+          "winnerStrategy": "EMASMACrossover",
+          "entryPolicyHash": "d47a44859f103696a433af0bfd9784beeb49cd8eba7d5cf9eaef9109b71cb137"
+        },
+        {
+          "event": "EXIT",
+          "strategy": "EMASMACrossover",
+          "timeframe": "1h",
+          "originalAction": "BUY",
+          "contractStrategy": "EMASMACrossover",
+          "winnerStrategy": "EMASMACrossover",
+          "entryPolicyHash": "d47a44859f103696a433af0bfd9784beeb49cd8eba7d5cf9eaef9109b71cb137"
+        }
+      ],
+      "scopeAgreesAcrossJournalRows": true
+    },
+    {
+      "tradeIdSha256": "fd58d9533c287c4f274b8b4f6370caf63aabf685482746384e86a1e40c79393d",
+      "stateRowSha256": "a44a99139035ec9bcab32946a32b7351f4744dc3d0c0c88fcf7126fd33dcab26",
+      "symbol": "BTC-USD",
+      "direction": "short",
+      "executionMode": "paper",
+      "simulated": true,
+      "closedAtMs": 1796038201072,
+      "stateStrategy": "CandlePattern",
+      "stateGrossPnl": -0.27203231798687,
+      "journalEntryCount": 1,
+      "journalExitCount": 1,
+      "journalNetPnl": -0.27203231798687,
+      "journalGrossPnl": -0.27203231798687,
+      "journalTotalFees": 0,
+      "journalRowHashes": [
+        {
+          "event": "ENTRY",
+          "sha256": "6bf5891c7310a0416831bcf18a78fd3eb52021758e414f3e48974c88c9bc3b80"
+        },
+        {
+          "event": "EXIT",
+          "sha256": "efd4d90f49daabe4cd0b10295f491016828b88dde56b762b28ddd853202ecd89"
+        }
+      ],
+      "journalOwnership": [
+        {
+          "event": "ENTRY",
+          "strategy": "CandlePattern",
+          "timeframe": "1h",
+          "originalAction": "SELL_SHORT",
+          "contractStrategy": "CandlePattern",
+          "winnerStrategy": "CandlePattern",
+          "entryPolicyHash": "3e474e909d6863d03ecf880463bd657d1ec4ff9cc82b1cb9edd6a75cde83f761"
+        },
+        {
+          "event": "EXIT",
+          "strategy": "CandlePattern",
+          "timeframe": "1h",
+          "originalAction": "SELL_SHORT",
+          "contractStrategy": "CandlePattern",
+          "winnerStrategy": "CandlePattern",
+          "entryPolicyHash": "3e474e909d6863d03ecf880463bd657d1ec4ff9cc82b1cb9edd6a75cde83f761"
+        }
+      ],
+      "scopeAgreesAcrossJournalRows": true
+    }
+  ],
+  "boundedExitWindow": {
+    "fromUtc": "2026-11-28T00:00:00+00:00",
+    "throughUtc": "2026-11-30T11:34:35.970938+00:00",
+    "symbol": "BTC-USD",
+    "executionMode": "paper",
+    "tradeScopePairsWithExits": 23,
+    "tradeScopePairsWithMultipleExitRows": 0,
+    "maximumExitRowsPerTradeScopePair": 1,
+    "journalJsonParseErrorsAcrossScannedLedgers": 0
+  }
+}

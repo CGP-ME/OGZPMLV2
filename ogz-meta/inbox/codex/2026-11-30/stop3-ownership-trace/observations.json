@@ -1,0 +1,172 @@
+{
+  "observedAtUtc": "2026-11-30T11:29:15.564Z",
+  "scope": "Real state/open/reload/fill/journal/learning/reconciliation methods with synthetic facts; not the complete trading loop or a broker integration.",
+  "sourceHashes": {
+    "core/StateManager.js": "fd0d1aa72f3916557b042b5caf6d23b31d6ddc85296621342757e958f7db4710",
+    "core/OrderExecutor.js": "dbb04abbff6ed43171087791ae34a2623547a31d095f88d70fbf92da55ced8a1",
+    "core/TradeJournal.js": "ffc004548cb149112dce44aa6298b2c995b05fd675761e59b42cf316caeb8539",
+    "core/TradeJournalBridge.js": "cbbb02e37d70cf1e55cff2a7b7b1323780c39c508b9b408d97ae71ac5654a752",
+    "core/EnhancedPatternRecognition.js": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+    "core/UnifiedPatternMemory.js": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+    "core/PatternScope.js": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+    "core/PolicyBuilder.js": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+    "core/ExitContractManager.js": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+    "foundation/ConfigLoader.js": "4c777679e4fc7071b05d4aad47fdfba09554e471b150ea001798d150e5d7cf84",
+    "config/settings.json": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+    "config/internals.json": "7191a5e895f0426dc4ed7109bd52216fe5605f1e5df1577a2adeb73d7fcc70e2"
+  },
+  "ownership": {
+    "entryStrategy": "EMASMACrossover",
+    "contractStrategy": "EMASMACrossover",
+    "policyStrategy": "EMASMACrossover",
+    "direction": "long",
+    "timeframe": "1h",
+    "reloadPreservedPolicyHash": true
+  },
+  "twoLeg": {
+    "entryFee": 0,
+    "firstGross": 50,
+    "finalGross": -10,
+    "wholeTradeNet": 38,
+    "journalNet": 38,
+    "stateClosedPnl": -10,
+    "afterPartial": {
+      "positionStillOpen": true,
+      "remainingQuantity": 5,
+      "learning": {
+        "timesSeen": 0,
+        "wins": 1,
+        "losses": 0,
+        "totalPnL": 10,
+        "results": [
+          {
+            "timestamp": 1796038155538,
+            "pnl": 10,
+            "success": true
+          }
+        ],
+        "firstSeen": 1796038155538,
+        "lastSeen": 1796038155538
+      }
+    },
+    "stateOwner": "EMASMACrossover",
+    "learned": {
+      "timesSeen": 0,
+      "wins": 1,
+      "losses": 1,
+      "totalPnL": 8,
+      "results": [
+        {
+          "timestamp": 1796038155538,
+          "pnl": 10,
+          "success": true
+        },
+        {
+          "timestamp": 1796038155543,
+          "pnl": -2,
+          "success": false
+        }
+      ],
+      "firstSeen": 1796038155538,
+      "lastSeen": 1796038155538
+    },
+    "stateRealizedPnl": 38
+  },
+  "grossVsNet": {
+    "gross": 0.10000000000002274,
+    "net": -0.8999999999999773,
+    "entryFee": 0,
+    "exitFee": 1,
+    "learned": {
+      "timesSeen": 0,
+      "wins": 1,
+      "losses": 0,
+      "totalPnL": 0.010000000000005116,
+      "results": [
+        {
+          "timestamp": 1796038155551,
+          "pnl": 0.010000000000005116,
+          "success": true
+        }
+      ],
+      "firstSeen": 1796038155551,
+      "lastSeen": 1796038155551
+    }
+  },
+  "learnedDirection": {
+    "suppliedTradeDirection": "short",
+    "suppliedStrategy": "EMASMACrossover",
+    "samples": 10,
+    "predictedDirection": "buy",
+    "confidence": 1,
+    "outcomeFields": [
+      "timestamp",
+      "pnl",
+      "pnlPercent",
+      "holdTimeMs",
+      "exitReason",
+      "strategy",
+      "scopeKey",
+      "symbol",
+      "brokerId",
+      "accountId",
+      "assetClass",
+      "executionMode",
+      "timeframe",
+      "isWin"
+    ]
+  },
+  "reservationRecovery": {
+    "released": {
+      "released": true,
+      "reason": "released",
+      "ageMs": 10052,
+      "origin": {
+        "intentId": "SYNTHETIC_PENDING_EXIT",
+        "lifecycleState": "accepted",
+        "submittedAtMs": 1796038145509,
+        "acceptedAtMs": 1796038146509,
+        "brokerOrderId": "SYNTHETIC_ACCEPTED_ORDER",
+        "sourceEventId": "synthetic_lost_response"
+      }
+    },
+    "orderReads": 1,
+    "positionReads": 0,
+    "positionStillOpen": true,
+    "remainingQuantity": 10,
+    "replacementReserved": true
+  },
+  "flatReconciliation": {
+    "record": {
+      "tradeId": "SYNTHETIC_RECONCILE_TRADE",
+      "orderId": "SYNTHETIC_RECONCILE_TRADE",
+      "symbol": "TSLA",
+      "action": "SELL",
+      "direction": "long",
+      "reason": "synthetic_broker_flat",
+      "responseBody": null,
+      "traceId": "synthetic-reconciliation",
+      "signalId": null,
+      "decisionId": null,
+      "reconciledAt": 1796038155564,
+      "verifiedFill": false
+    },
+    "recordFields": [
+      "tradeId",
+      "orderId",
+      "symbol",
+      "action",
+      "direction",
+      "reason",
+      "responseBody",
+      "traceId",
+      "signalId",
+      "decisionId",
+      "reconciledAt",
+      "verifiedFill"
+    ],
+    "stateStillOpen": false,
+    "journalStillOpen": true,
+    "note": "State reconciliation only; separate journal startup reconciliation was not invoked."
+  }
+}
