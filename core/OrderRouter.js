@@ -159,6 +159,14 @@ class OrderRouter extends EventEmitter {
       throw new Error(`[OrderRouter] No adapter registered for symbol: ${normalizedSymbol}`);
     }
 
+    if (options.clientOrderId) {
+      const ownership = this.executionOrderOwner({ symbol, ...options });
+      if (!ownership.available) {
+        return { success: false, brokerRequestAttempted: false, unknownBrokerReceipt: false,
+          reason: ownership.reason };
+      }
+    }
+
     const brokerName = adapter.getBrokerName ? adapter.getBrokerName() : 'unknown';
     const traceSuffix = traceId ? ` traceId=${traceId}` : '';
     console.log(`[OrderRouter] Routing ${side} ${amount} ${symbol} -> ${brokerName}${traceSuffix}`);
@@ -204,6 +212,47 @@ class OrderRouter extends EventEmitter {
       ...(signalId ? { signalId } : {}),
       ...(decisionId ? { decisionId } : {}),
     };
+  }
+
+  // Submission and recovery use the same registered broker and account.
+  // An account change never redirects an old order to the new account.
+  executionOrderOwner(order) {
+    const adapter = this.getBrokerForSymbol(order.symbol);
+    const identity = adapter?.getAccountIdentity?.();
+    if (!adapter || adapter.getBrokerName().toLowerCase() !== order.brokerId
+        || !identity || identity.accountId !== order.accountId
+        || identity.brokerId !== order.brokerId) {
+      return { available: false, reason: 'broker_order_scope_mismatch' };
+    }
+    if (adapter.executionEvidenceVersion !== 1 || typeof adapter.getOrderStatus !== 'function') {
+      return { available: false, reason: 'broker_order_evidence_unsupported' };
+    }
+    return { available: true, adapter };
+  }
+
+  async getExecutionOrder(order, options = {}) {
+    const owner = this.executionOrderOwner(order);
+    if (!owner.available) return owner;
+    try {
+      const evidence = await owner.adapter.getOrderStatus(order.orderId, { clientOrderId: order.clientOrderId, ...options });
+      return { ...evidence, brokerId: order.brokerId, accountId: order.accountId };
+    } catch (error) {
+      return { available: false, reason: 'broker_order_evidence_unavailable', error: error.message,
+        brokerId: order.brokerId, accountId: order.accountId };
+    }
+  }
+
+  async cancelExecutionOrder(order, options = {}) {
+    const owner = this.executionOrderOwner(order);
+    if (!owner.available) return owner;
+    // A cancellation response is only an acknowledgment. The caller reads the
+    // final order evidence, including any fills that raced the cancellation.
+    if (!order.orderId) return { available: false, reason: 'broker_order_id_unresolved' };
+    try {
+      return { available: true, cancellation: await owner.adapter.cancelOrder(order.orderId, options) };
+    } catch (error) {
+      return { available: false, reason: 'broker_cancel_unavailable', error: error.message };
+    }
   }
 
   /**

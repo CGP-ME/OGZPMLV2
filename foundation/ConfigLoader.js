@@ -1798,6 +1798,10 @@ function validate(config, sources = {}, opts = {}) {
     return { errors, warnings };
   }
   validateBotRuntimeContract(config, errors);
+  const brokerRequestDeadlineMs = config.internals?.executionPolicy?.orderExecutor?.brokerRequestDeadlineMs;
+  if (!Number.isSafeInteger(brokerRequestDeadlineMs) || brokerRequestDeadlineMs <= 0 || brokerRequestDeadlineMs > 2147483647) {
+    errors.push('internals.executionPolicy.orderExecutor.brokerRequestDeadlineMs must be a positive timer-safe integer');
+  }
   // Advisory consumers receive typed canonical values, including at boot.
   // Use the same domains as the sole settings writer; do not invent a threshold.
   for (const name of ['enabled', 'enableBacktest', 'mode', 'weight', 'maxRisk', 'emergencyStopLoss', 'minConf',

@@ -1,0 +1,69 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[Narrator] Enabled mode=USER seed=ogzprime…
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[StateManager] No persisted state; initialized configured starting balance $10000
+[Alpaca] Paper trading mode
+[OrderRouter] Initialized
+[OrderRouter] TSLA -> alpaca
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+[ECM-FINAL] EMASMACrossover → SL%=-0.50 TP%=1.00 Trail%=0.80 (signal had SL%=undefined TP%=undefined)
+[StateManager] State saved to disk
+[OrderRouter] Routing buy 10 TSLA -> alpaca traceId=fixture-trace
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: fixture-order-1
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for BUY
+CP5: BEFORE BUY - Position: 0, Balance: $10000
+[TRADE-RECEIPT] $404.00 / $10000.00 = 4.0% of account | Conf: 80% | Confluence: 1x | Strategy: EMASMACrossover
+[ORCHESTRATOR-ENTRY] Winner: EMASMACrossover | Sizing: 1x | SL=-0.5%, TP=1%
+[StateManager] Opening LONG position:
+   Size: $404.00 USD
+   Price: $101
+   USD Cost: $404.00
+   Direction: long
+   Current Balance: $10000
+[StateManager] Added trade fixture-order-1 to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=long entryFee=0.7500 realizedPnL=0
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-A - LONG, conviction Peak, Tight/Standard risk frame.
+CP6: AFTER BUY - Position: 404, Balance: $10000 (spent $404)
+[OrderExecutor] dashboard trade broadcast skipped: socket missing
+[2026-11-30 15:31:30] TRADE: BUY 404 TSLA @ $101
+   └─ Value: $404.00 | Fees: $0.7500
+   └─ Reason: Signal-based entry
+   └─ Confidence: 80%
+BUY executed: fixture-order-1 | Size: $404.00
+
+[TradeJournal] No existing ledger found, starting fresh
+[TradeJournal] initialized | 0 historical trades loaded | Balance: $10000.00
+[TradeReplayCapture] initialized
+[TradeJournal] ENTRY logged: BUY size=404.000000 @ $101.00 | Conf: 80% | Regime: null
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State loaded from disk
+[StateManager] Active trades restored: 1 trades
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+[StateManager] State saved to disk
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: fixture-order-1
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for BUY
+CP5: BEFORE BUY - Position: 404, Balance: $10000
+[TRADE-RECEIPT] $616.00 / $10000.00 = 6.2% of account | Conf: 80% | Confluence: 1x | Strategy: EMASMACrossover
+[ORCHESTRATOR-ENTRY] Winner: EMASMACrossover | Sizing: 1x | SL=-0.5%, TP=1%
+[StateManager] State saved to disk
+[TradeJournalBridge] trade_entry_recording_exception: synthetic incremental journal append failure
+[TradeJournalBridge] journal persistence failed 1 consecutive time(s): synthetic incremental journal append failure
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+AssertionError [ERR_ASSERTION]: failed incremental append must retain the durable fill receipt
+
+undefined !== 1
+
+    at main (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-11-30/broker-execution-evidence/fixtures/prove-execution.cjs:138:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)

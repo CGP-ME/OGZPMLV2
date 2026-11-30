@@ -2848,6 +2848,7 @@
       "fullExitQuantityTolerance": 1e-09,
       "matchingPositionMinimumSize": 1e-09,
       "exitIntentTimeoutMultiplier": 3,
+      "brokerRequestDeadlineMs": 15000,
       "scaleInAggregateRiskToleranceUsd": 1e-09,
       "patternHealthEveryExits": 10,
       "brokerResultPreviewLength": 500,

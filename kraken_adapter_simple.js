@@ -497,14 +497,95 @@ class KrakenAdapterSimple {
     }
   }
 
-  async cancelOrder(orderId) {
+  _orderEvidence(orderId, order, source) {
+    const numeric = value => !['number', 'string'].includes(typeof value) || String(value).trim() === ''
+      ? null : (Number.isFinite(Number(value)) ? Number(value) : null);
+    const orderQuantity = numeric(order?.vol);
+    const filledAmount = numeric(order?.vol_exec);
+    const filledNotional = numeric(order?.cost);
+    const fillPrice = numeric(order?.price);
+    const status = typeof order?.status === 'string' ? order.status : null;
+    const closeTime = numeric(order?.closetm);
+    return {
+      available: Boolean(order && typeof orderId === 'string'),
+      orderId,
+      clientOrderId: typeof order?.cl_ord_id === 'string' ? order.cl_ord_id : null,
+      symbol: this.normalizeKrakenWsPair(order?.descr?.pair) || null,
+      side: typeof order?.descr?.type === 'string' ? order.descr.type : null,
+      status,
+      terminal: ['closed', 'canceled', 'expired'].includes(status),
+      orderQuantity,
+      amount: orderQuantity,
+      filledAmount,
+      remainingAmount: orderQuantity !== null && filledAmount !== null
+        ? orderQuantity - filledAmount : null,
+      fillPrice,
+      price: fillPrice,
+      filledNotional,
+      brokerFee: numeric(order?.fee),
+      feeSource: 'kraken:order_fee',
+      eventTimeMs: closeTime !== null && closeTime > 0 ? closeTime * 1000 : null,
+      observedAtMs: Date.now(),
+      evidenceSource: source,
+    };
+  }
+
+  async getOrderStatus(orderId, options = {}) {
+    const unavailable = error => {
+      console.error(`[Kraken] Order evidence unavailable: ${error}`);
+      return { available: false, error, orderId: orderId || null,
+        clientOrderId: options.clientOrderId || null, observedAtMs: Date.now() };
+    };
+    try {
+      if (orderId) {
+        const response = await this.makePrivateRequest('/0/private/QueryOrders', { txid: orderId }, options);
+        if (response?.error?.length) return unavailable(response.error.join(', '));
+        const order = response?.result?.[orderId];
+        if (!order || typeof order !== 'object') return unavailable('specific_order_not_returned');
+        return this._orderEvidence(orderId, order, 'kraken:QueryOrders');
+      }
+      if (!options.clientOrderId) return unavailable('order_identity_unavailable');
+      // The locally generated reference is saved before AddOrder. Search both
+      // live and closed orders so a lost HTTP reply cannot become a new order.
+      const request = { cl_ord_id: options.clientOrderId };
+      const openResponse = await this.makePrivateRequest('/0/private/OpenOrders', request, options);
+      if (openResponse?.error?.length) return unavailable(openResponse.error.join(', '));
+      if (!openResponse?.result?.open || typeof openResponse.result.open !== 'object') {
+        return unavailable('open_order_response_incomplete');
+      }
+      const matches = new Map(Object.entries(openResponse.result.open));
+      let offset = 0;
+      let count;
+      do {
+        const closedResponse = await this.makePrivateRequest('/0/private/ClosedOrders', { ...request, ofs: offset }, options);
+        if (closedResponse?.error?.length) return unavailable(closedResponse.error.join(', '));
+        const closed = closedResponse?.result?.closed;
+        count = closedResponse?.result?.count;
+        if (!closed || typeof closed !== 'object' || !Number.isSafeInteger(count) || count < 0) {
+          return unavailable('closed_order_response_incomplete');
+        }
+        const page = Object.entries(closed);
+        if (page.length === 0 && offset < count) return unavailable('closed_order_page_missing');
+        for (const [id, order] of page) matches.set(id, order);
+        offset += page.length;
+      } while (offset < count);
+      const exact = [...matches].filter(([, order]) => order?.cl_ord_id === options.clientOrderId);
+      if (exact.length !== 1) return unavailable(exact.length ? 'client_order_identity_ambiguous' : 'client_order_not_returned');
+      return this._orderEvidence(exact[0][0], exact[0][1], 'kraken:client_reference_open_and_closed_orders');
+    } catch (error) {
+      recordKrakenAuthFailureIfRelevant(error, 'rest-order-status');
+      return unavailable(error.message);
+    }
+  }
+
+  async cancelOrder(orderId, options = {}) {
     const txid = String(orderId || '').trim();
     if (!txid) {
       throw new Error('Kraken cancelOrder requires a non-empty orderId');
     }
 
     try {
-      const response = await this.makePrivateRequest('/0/private/CancelOrder', { txid });
+      const response = await this.makePrivateRequest('/0/private/CancelOrder', { txid }, options);
       if (!response || typeof response !== 'object' || Array.isArray(response)) {
         throw new Error(`CancelOrder malformed response: ${JSON.stringify(response)}`);
       }
@@ -817,20 +898,23 @@ class KrakenAdapterSimple {
         ordertype: order.type,
         volume: quantity.toString()
       };
+      if (order.clientOrderId) orderData.cl_ord_id = order.clientOrderId;
 
       if (order.type === 'limit' && order.price) {
         orderData.price = order.price.toString();
       }
 
       submittedToQueue = true;
-      const response = await this.makePrivateRequest('/0/private/AddOrder', orderData);
+      const response = await this.makePrivateRequest('/0/private/AddOrder', orderData, { signal: order.signal });
 
       if (response.error && response.error.length > 0) {
-        throw new Error(`Order error: ${response.error.join(', ')}`);
+        return { success: false, reason: response.error.join(', '), clientOrderId: order.clientOrderId || null,
+          brokerRequestAttempted: true, unknownBrokerReceipt: false };
       }
 
       return {
         orderId: response.result.txid[0],
+        clientOrderId: order.clientOrderId || null,
         status: 'pending',
         symbol,
         side: order.side,

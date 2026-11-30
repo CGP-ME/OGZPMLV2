@@ -22,6 +22,7 @@ const { ASSET_REGISTRY, normalizeAssetSymbol } = require('../core/AssetRegistry'
 class KrakenIBrokerAdapter extends IBrokerAdapter {
   constructor(options = {}) {
     super();
+    this.executionEvidenceVersion = 1;
     this.kraken = new KrakenAdapterSimple(options);
     this.connected = false;
     this.subscriptions = new Map();
@@ -278,8 +279,8 @@ class KrakenIBrokerAdapter extends IBrokerAdapter {
     return await this.kraken.connectWebSocketStream(callback);
   }
 
-  async cancelOrder(orderId) {
-    return await this.kraken.cancelOrder(orderId);
+  async cancelOrder(orderId, options = {}) {
+    return await this.kraken.cancelOrder(orderId, options);
   }
 
   async modifyOrder(orderId, modifications) {
@@ -287,9 +288,8 @@ class KrakenIBrokerAdapter extends IBrokerAdapter {
     throw new Error('[KrakenIBroker] modifyOrder not implemented in kraken_adapter_simple');
   }
 
-  async getOrderStatus(orderId) {
-    // kraken_adapter_simple doesn't have getOrderStatus, would need to add
-    throw new Error('[KrakenIBroker] getOrderStatus not implemented in kraken_adapter_simple');
+  async getOrderStatus(orderId, options = {}) {
+    return this.kraken.getOrderStatus(orderId, options);
   }
 
   // =========================================================================

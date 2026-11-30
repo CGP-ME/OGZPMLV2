@@ -789,6 +789,7 @@ class TradeJournal extends JournalReport {
       exitContract: jsonCloneOrNull(entry.exitContract),
       riskGates: jsonCloneOrNull(entry.riskGates),
       fees,
+      ...(entry.brokerExecution ? { brokerExecution: jsonCloneOrNull(entry.brokerExecution) } : {}),
       ...this._scopeRecordFields()
     };
 
@@ -800,6 +801,32 @@ class TradeJournal extends JournalReport {
     this.openTrades.set(record.orderId, record);
 
     console.log(`[TradeJournal] ENTRY logged: ${record.direction} size=${record.size.toFixed(6)} @ $${record.entryPrice.toFixed(2)} | Conf: ${record.confidence}% | Regime: ${record.regime}`);
+    return record;
+  }
+
+  recordEntryFill(entry) {
+    const previous = this.openTrades.get(entry.orderId);
+    const evidence = entry.brokerExecution;
+    const priorEvidence = previous?.brokerExecution;
+    if (!previous || !evidence || !priorEvidence
+        || priorEvidence.clientOrderId !== evidence.clientOrderId
+        || priorEvidence.orderId !== evidence.orderId) {
+      console.error(`[TradeJournal] Entry fill ownership unresolved for ${entry.orderId}`);
+      return null;
+    }
+    if (evidence.cumulativeQuantity <= priorEvidence.cumulativeQuantity) return previous;
+    const price = positiveNumberOrNull(entry.entryPrice);
+    const size = positiveNumberOrNull(entry.size);
+    const fees = nonNegativeNumberOrNull(entry.fees);
+    if (price === null || size === null || fees === null
+        || size !== evidence.cumulativeNotional || size !== entry.usdValue) {
+      console.error(`[TradeJournal] Entry fill accounting unavailable for ${entry.orderId}`);
+      return null;
+    }
+    const record = { ...previous, event: 'ENTRY_FILL', entryPrice: price, size, usdValue: size,
+      fees, brokerExecution: jsonCloneOrNull(evidence) };
+    this._appendLedger(record);
+    this.openTrades.set(entry.orderId, record);
     return record;
   }
 
@@ -923,6 +950,7 @@ class TradeJournal extends JournalReport {
       holdTimeFormatted: this._formatDuration(holdTime),
       exitReason,
       fillId: nonEmptyStringOrNull(exit.fillId),
+      ...(exit.brokerExecution ? { brokerExecution: jsonCloneOrNull(exit.brokerExecution) } : {}),
       mfe: finiteNumberOrNull(exit?.maxProfit),
       mae: finiteNumberOrNull(exit?.maxDrawdown),
       confidence: finiteNumberOrNull(entry.confidence),
@@ -1287,6 +1315,12 @@ class TradeJournal extends JournalReport {
           }
           seenEntryOrderIds.add(orderId);
           this.entryOrderIds.add(orderId);
+          entries.set(record.orderId, record);
+          this.openTrades.set(record.orderId, record);
+        } else if (record.event === 'ENTRY_FILL') {
+          this._assertLedgerRecordScope(record, index + 1);
+          // recordEntryFill writes cumulative execution snapshots after the
+          // original ENTRY. Replay replaces that same open trade, never adds one.
           entries.set(record.orderId, record);
           this.openTrades.set(record.orderId, record);
         } else if (record.event === 'EXIT') {

@@ -1,0 +1,19 @@
+{
+  "tree": "0bc9938662ef842dc855c904d5ae7eaac7be0a01",
+  "base": "791200a30638ffa3aeee3947307b3ef634532ad3",
+  "sources": {
+    "brokers/AlpacaAdapter.js": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+    "brokers/KrakenIBrokerAdapter.js": "8f7f045d5d7e6ec24088dc696601c8ee41522839878c3d3e7f6d9166262e6a52",
+    "kraken_adapter_simple.js": "4078a049b53a52ec7b235dacf857b47ca92ef5bcff5d3617fb566cd25e7fc5bf",
+    "core/OrderRouter.js": "2413addbfeb41edce08d11096c5a98d1b08d4a389519c7195bd3b2259cb6bf2b",
+    "core/OrderExecutor.js": "be3751e7bf8293ef96dad8f763103b0e0d3abc029bec9c1148e29dd698a8a0b1",
+    "core/StateManager.js": "40cec7abc39a913522140c23e1ba1e9c58d0ff733d8ad7ca6bd368b0f8e8c2b6",
+    "core/TradeJournal.js": "b44734bdbc0db3f415c8a6da94b2472e03fa87f413bd3eeacdb21a79e7c51e97",
+    "core/TradeJournalBridge.js": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+    "core/TradeReplayCapture.js": "9486de296e800801415d41c752edbcccdf98646905d8e9fb15beef5eafef879a",
+    "run-empire-v2.js": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+    "config/internals.json": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+    "foundation/ConfigLoader.js": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869"
+  },
+  "conflicts": []
+}

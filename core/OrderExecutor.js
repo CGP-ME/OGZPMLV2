@@ -11,6 +11,7 @@
 
 'use strict';
 
+const { randomUUID } = require('crypto');
 const { getInstance: getStateManager } = require('./StateManager');
 const ConfigLoader = require('../foundation/ConfigLoader');
 const exitContractManager = require('./ExitContractManager');
@@ -41,12 +42,244 @@ class OrderExecutor {
     // Local state
     this.pendingTraiDecisions = ctx.pendingTraiDecisions || new Map();
     this.tradeExitCount = 0;
+    this.brokerOrderWork = new Map();
 
     console.log('[OrderExecutor] Initialized (Phase 14 - exact copy)');
   }
 
   _isEntryAction(action) {
     return action === 'BUY' || action === 'SELL_SHORT';
+  }
+
+  async _submitBrokerExecution(context, plan) {
+    const { symbol, executionScope, exitIntent, exitPlan, decision } = context;
+    const owner = this.ctx.orderRouter.executionOrderOwner({ symbol, ...executionScope });
+    if (!owner.available) {
+      if (exitIntent) await stateManager.releaseExitSlot(exitPlan.tradeId, exitIntent.intentId, { reason: owner.reason });
+      return { success: false, reason: owner.reason, orderAccepted: false, stateMutationSucceeded: false };
+    }
+    const clientOrderId = randomUUID();
+    const order = {
+      clientOrderId, orderId: null, symbol, side: plan.side,
+      brokerId: executionScope.brokerId, accountId: executionScope.accountId,
+      requestedQuantity: plan.orderQuantity, quantityUnit: plan.quantityUnit,
+      context: JSON.parse(JSON.stringify(context)),
+      feeModel: { ...FeeModel.fromTradingConfig() },
+      createdAtMs: Date.now(), status: 'submitted', settled: false,
+      appliedQuantity: 0, appliedNotional: 0, appliedFee: 0, receipts: [],
+    };
+    const saved = await stateManager.saveBrokerOrder(order);
+    if (!saved.success) {
+      if (exitIntent) await stateManager.releaseExitSlot(exitPlan.tradeId, exitIntent.intentId, { reason: saved.reason || saved.error });
+      return { success: false, reason: saved.reason || saved.error, orderAccepted: false, stateMutationSucceeded: false };
+    }
+    // The saved client reference is never resubmitted. A lost response is
+    // resolved by reading this original order, including closed-order history.
+    const work = (async () => {
+      let acknowledgment;
+      try {
+        acknowledgment = await this.ctx.orderRouter.sendOrder({
+          symbol, side: plan.side, amount: plan.orderQuantity, type: 'market',
+          traceId: context.traceId, signalId: context.signalId, decisionId: decision.decisionId,
+          options: { clientOrderId, brokerId: order.brokerId, accountId: order.accountId,
+            signal: AbortSignal.timeout(ConfigLoader.getInternalsFileValue('executionPolicy.orderExecutor.brokerRequestDeadlineMs')),
+            sizeUsd: plan.sizeUsd, quantityUnit: plan.quantityUnit },
+        });
+      } catch (error) {
+        if (error.brokerRequestAttempted === false) acknowledgment = { success: false, reason: error.message, brokerRequestAttempted: false };
+        else await stateManager.updateBrokerOrder(clientOrderId, { submissionError: error.message });
+      }
+      if (acknowledgment?.success === false && acknowledgment.unknownBrokerReceipt !== true) {
+        if (exitIntent) await stateManager.releaseExitSlot(exitPlan.tradeId, exitIntent.intentId, { reason: acknowledgment.reason || acknowledgment.error });
+        await stateManager.updateBrokerOrder(clientOrderId, { settled: true, status: 'rejected', rejection: acknowledgment.reason || acknowledgment.error });
+        return { success: false, reason: acknowledgment.reason || acknowledgment.error, orderAccepted: false, stateMutationSucceeded: false };
+      }
+      const orderId = acknowledgment?.orderId || acknowledgment?.id;
+      if (typeof orderId === 'string' && orderId.length > 0) {
+        await stateManager.updateBrokerOrder(clientOrderId, { orderId, status: 'accepted' });
+        if (exitIntent) await stateManager.markExitSlotAccepted(exitPlan.tradeId, exitIntent.intentId, { brokerOrderId: orderId, acceptedAtMs: Date.now() });
+      }
+      return this._reconcileBrokerExecution(clientOrderId);
+    })();
+    this.brokerOrderWork.set(clientOrderId, work);
+    try { return await work; }
+    catch (error) { return this._recordBrokerExecutionUnavailable(order, { reason: 'broker_execution_processing_failed', error: error.message }); }
+    finally { this.brokerOrderWork.delete(clientOrderId); }
+  }
+
+  async reconcileBrokerOrders({ symbol = null, cancelEntry = false } = {}) {
+    const workItems = [];
+    for (const order of stateManager.getBrokerOrders()) {
+      if (symbol && order.symbol !== symbol) continue;
+      if (cancelEntry && !order.settled && this._isEntryAction(order.context.decision.action)) {
+        // The order worker owns cancellation even if it is already reading a
+        // fill. Persist the exit's request before checking that worker's lock.
+        const requested = await stateManager.updateBrokerOrder(order.clientOrderId, { cancelRequested: true });
+        if (!requested.success && requested.reason !== 'broker_order_already_retired') {
+          workItems.push(this._recordBrokerExecutionUnavailable(order, requested));
+          continue;
+        }
+      }
+      if (this.brokerOrderWork.has(order.clientOrderId)) continue;
+      const work = this._reconcileBrokerExecution(order.clientOrderId);
+      this.brokerOrderWork.set(order.clientOrderId, work);
+      workItems.push(work.catch(error => this._recordBrokerExecutionUnavailable(order,
+        { reason: 'broker_execution_processing_failed', error: error.message }))
+        .finally(() => this.brokerOrderWork.delete(order.clientOrderId)));
+    }
+    return Promise.all(workItems);
+  }
+
+  async _recordBrokerExecutionUnavailable(order, evidence) {
+    const reason = evidence.reason || evidence.error || 'broker_execution_evidence_unavailable';
+    console.error(`[BROKER-EXECUTION] ${order.symbol} ${order.clientOrderId}: ${reason}${evidence.error ? ` (${evidence.error})` : ''}; original order remains reserved for reconciliation`);
+    const current = stateManager.getBrokerOrders().find(item => item.clientOrderId === order.clientOrderId);
+    if (current?.lastEvidenceIssue !== reason) {
+      await stateManager.updateBrokerOrder(order.clientOrderId, { lastEvidenceIssue: reason, lastEvidenceError: evidence.error || null });
+      emitTrace(this.ctx, 'BROKER_EXECUTION_RECONCILIATION_REQUIRED', {
+      traceId: order.context.traceId, signalId: order.context.signalId, decisionId: order.context.decision.decisionId,
+      positionEffect: order.context.positionEffect,
+      symbol: order.symbol, brokerId: order.brokerId, accountId: order.accountId,
+      clientOrderId: order.clientOrderId, brokerOrderId: order.orderId,
+      reason, error: evidence.error || null, orderResubmitted: false,
+      recovery: 'read_original_order', entryBlockScope: 'symbol',
+      });
+    }
+    return { success: false, pending: true, reason, error: evidence.error || null, orderAccepted: order.orderId !== null, stateMutationSucceeded: false };
+  }
+
+  _executionEvidenceIssue(order, evidence) {
+    if (!evidence?.available) return evidence?.reason || evidence?.error || 'broker_execution_evidence_unavailable';
+    if (evidence.clientOrderId !== order.clientOrderId || (order.orderId && evidence.orderId !== order.orderId)
+        || typeof evidence.orderId !== 'string' || evidence.orderId.length === 0
+        || evidence.brokerId !== order.brokerId || evidence.accountId !== order.accountId
+        || this.ctx.orderRouter.normalizeSymbol(evidence.symbol) !== this.ctx.orderRouter.normalizeSymbol(order.symbol)
+        || evidence.side !== order.side) return 'broker_execution_identity_mismatch';
+    const tolerance = ConfigLoader.getInternalsFileValue('executionPolicy.orderExecutor.fillLifecycleQuantityTolerance');
+    if (!Number.isFinite(evidence.orderQuantity) || evidence.orderQuantity <= 0
+        || evidence.orderQuantity > order.requestedQuantity + tolerance
+        || !Number.isFinite(evidence.filledAmount) || evidence.filledAmount < order.appliedQuantity
+        || evidence.filledAmount < 0 || evidence.filledAmount > evidence.orderQuantity + tolerance
+        || (['filled', 'closed'].includes(evidence.status) && Math.abs(evidence.filledAmount - evidence.orderQuantity) > tolerance)
+        || !Number.isFinite(evidence.filledNotional) || evidence.filledNotional < order.appliedNotional
+        || (evidence.filledAmount === 0 && evidence.filledNotional !== 0)
+        || (evidence.filledAmount > 0 && evidence.filledNotional <= 0)
+        || (evidence.filledAmount === order.appliedQuantity && evidence.filledNotional !== order.appliedNotional)) {
+      return 'broker_execution_quantity_or_notional_inconsistent';
+    }
+    if (evidence.replacedBy) return 'broker_order_replaced_outside_executor';
+    if (typeof evidence.terminal !== 'boolean' || typeof evidence.status !== 'string') return 'broker_execution_status_unavailable';
+    return null;
+  }
+
+  async _recordBrokerExecutionReceipts(order) {
+    const remaining = [];
+    for (const receipt of order.receipts) {
+      let recorded = false;
+      if (receipt.type === 'entry') {
+        const result = this.ctx.runner?.journalBridge?.recordEntry(receipt.trade);
+        recorded = result?.journalRecorded === true;
+      } else {
+        const { trade, fill, result } = receipt;
+        const size = trade.sizeUsd * fill.filledQuantity / trade.remainingOrderQuantity;
+        recorded = this.ctx.runner?.journalBridge?.recordExit({
+          ...trade, type: order.context.decision.action, action: order.context.decision.action,
+          orderId: trade.orderId, tradeId: trade.orderId,
+          size, sizeUsd: size, usdValue: size, entryPrice: trade.entryPrice,
+          exitPrice: fill.fillPrice, pnl: result.pnl, exitFee: fill.fee,
+          exitTimestamp: fill.eventTimeMs, holdTime: fill.eventTimeMs - trade.entryTime,
+          reason: fill.exitReason, exitReason: fill.exitReason,
+          balance: stateManager.getState().balance, fillId: receipt.fillId,
+          brokerExecution: receipt.executionEvidence,
+        }) === true;
+      }
+      if (!recorded) remaining.push(receipt);
+    }
+    if (remaining.length !== order.receipts.length) await stateManager.updateBrokerOrder(order.clientOrderId, { receipts: remaining });
+  }
+
+  async _reconcileBrokerExecution(clientOrderId, { afterCancellation = false } = {}) {
+    let order = stateManager.getBrokerOrders().find(item => item.clientOrderId === clientOrderId);
+    if (!order) return { success: true, settled: true };
+    await this._recordBrokerExecutionReceipts(order);
+    order = stateManager.getBrokerOrders().find(item => item.clientOrderId === clientOrderId);
+    if (!order || order.settled) return { success: true, settled: true };
+    const evidence = await this.ctx.orderRouter.getExecutionOrder(order, { signal: AbortSignal.timeout(ConfigLoader.getInternalsFileValue('executionPolicy.orderExecutor.brokerRequestDeadlineMs')) });
+    const issue = this._executionEvidenceIssue(order, evidence);
+    if (issue) return this._recordBrokerExecutionUnavailable(order, { ...evidence, reason: issue });
+    const saved = await stateManager.updateBrokerOrder(clientOrderId, { orderId: evidence.orderId, status: evidence.status, evidence, lastEvidenceIssue: null, lastEvidenceError: null });
+    if (!saved.success) return this._recordBrokerExecutionUnavailable(order, { reason: saved.error || saved.reason });
+    const quantity = evidence.filledAmount - order.appliedQuantity;
+    let completion = null;
+    if (quantity > 0) {
+      const notional = evidence.filledNotional - order.appliedNotional;
+      if (!(notional > 0)) return this._recordBrokerExecutionUnavailable(order, { reason: 'broker_incremental_fill_notional_invalid' });
+      const context = { ...order.context, price: notional / quantity };
+      if (context.exitPlan) {
+        const trade = stateManager.getState().activeTrades.get(context.exitPlan.tradeId);
+        if (!trade?.pendingExitIntent || trade.pendingExitIntent.intentId !== context.exitIntent.intentId
+            || trade.remainingOrderQuantity < quantity) {
+          return this._recordBrokerExecutionUnavailable(order, { reason: 'broker_exit_ownership_unresolved' });
+        }
+        context.exitIntent = trade.pendingExitIntent;
+        context.exitPlan = { ...context.exitPlan, remainingOrderQuantity: trade.remainingOrderQuantity,
+          sizeUsd: trade.sizeUsd, stateExitFraction: 1 };
+      }
+      const cumulativeFee = new FeeModel(order.feeModel).calculateOrderFee({ notionalUsd: evidence.filledNotional,
+        quantity: evidence.filledAmount, side: context.exitPlan ? 'exit' : 'entry' });
+      const execution = {
+        clientOrderId, orderId: evidence.orderId,
+        fillId: `${evidence.orderId}:${evidence.filledAmount}:${evidence.filledNotional}`,
+        previousQuantity: order.appliedQuantity,
+        cumulativeQuantity: evidence.filledAmount, cumulativeNotional: evidence.filledNotional,
+        cumulativeFee, fee: cumulativeFee - order.appliedFee, feeBasis: 'configured_fee_estimate',
+        feeConfiguration: order.feeModel,
+        brokerFee: evidence.brokerFee, brokerFeeSource: evidence.feeSource,
+        terminal: evidence.terminal, eventTimeMs: evidence.eventTimeMs,
+        observedAtMs: evidence.observedAtMs, evidenceSource: evidence.evidenceSource,
+      };
+      completion = await this._completeTradeExecution(context, {
+        success: true, orderId: evidence.orderId, brokerOrderId: evidence.orderId,
+        price: context.price, amount: notional, orderQuantity: quantity, quantityUnit: order.quantityUnit,
+        brokerFillConfirmed: true, brokerFillStatus: evidence.status, brokerExecution: execution,
+      });
+      order = stateManager.getBrokerOrders().find(item => item.clientOrderId === clientOrderId);
+      if (!order || order.appliedQuantity !== evidence.filledAmount) {
+        return this._recordBrokerExecutionUnavailable(order || { ...order, context }, { reason: 'broker_fill_accounting_incomplete' });
+      }
+      await this._recordBrokerExecutionReceipts(order);
+    }
+    if (evidence.terminal) {
+      // A terminal partial execution releases only the unfilled order remainder;
+      // the actual remaining position is already stored by applyFill.
+      if (order.context.exitPlan) {
+        const trade = stateManager.getState().activeTrades.get(order.context.exitPlan.tradeId);
+        if (trade?.pendingExitIntent?.intentId === order.context.exitIntent.intentId) {
+          const released = await stateManager.releaseExitSlot(trade.orderId, trade.pendingExitIntent.intentId, { reason: `broker_order_${evidence.status}` });
+          if (!released.success) return this._recordBrokerExecutionUnavailable(order, { reason: released.error || released.reason });
+        }
+      }
+      await stateManager.updateBrokerOrder(clientOrderId, { settled: true });
+    } else if (!afterCancellation) {
+      // Read the request again: an exit may have arrived during the broker read
+      // or fill accounting. Only this worker can cancel this validated order.
+      const current = stateManager.getBrokerOrders().find(item => item.clientOrderId === clientOrderId);
+      if (current?.cancelRequested) {
+        const cancel = await this.ctx.orderRouter.cancelExecutionOrder(current, {
+          signal: AbortSignal.timeout(ConfigLoader.getInternalsFileValue('executionPolicy.orderExecutor.brokerRequestDeadlineMs')),
+        });
+        if (!cancel.available) return this._recordBrokerExecutionUnavailable(current, cancel);
+        // A cancel acknowledgment is not final execution evidence. Read once
+        // more to account for any fill that raced cancellation; a still-open
+        // order retains the request for the next existing monitor cycle.
+        return this._reconcileBrokerExecution(clientOrderId, { afterCancellation: true });
+      }
+    }
+    emitTrace(this.ctx, 'BROKER_EXECUTION_RECONCILED', { symbol: order.symbol, clientOrderId,
+      brokerOrderId: evidence.orderId, status: evidence.status, filledQuantity: evidence.filledAmount,
+      filledNotional: evidence.filledNotional, newlyAppliedQuantity: quantity, terminal: evidence.terminal });
+    return completion || { success: false, reason: evidence.terminal ? `broker_order_${evidence.status}` : 'broker_order_pending',
+      pending: !evidence.terminal, orderId: evidence.orderId, orderAccepted: true, stateMutationSucceeded: false };
   }
 
   _isExitAction(action) {
@@ -1190,6 +1423,9 @@ class OrderExecutor {
   }
 
   async _reconcilePendingExitIntentForReservation({ exitPlan, pendingExitIntent, traceId, signalId, decisionId, symbol, action }) {
+    const owned = stateManager.getBrokerOrders().find(order => !order.settled
+      && order.context.exitIntent?.intentId === pendingExitIntent?.intentId);
+    if (owned) return { released: false, reason: 'broker_execution_reconciliation_pending', clientOrderId: owned.clientOrderId };
     const nowMs = Date.now();
     const ageMs = this._exitIntentAgeMs(pendingExitIntent, nowMs);
     const ttlMs = this._exitIntentTtlMs();
@@ -1212,15 +1448,10 @@ class OrderExecutor {
     if (openOrderState.available === true) {
       const matchingOrder = this._matchingOpenExitOrderForIntent(exitPlan, pendingExitIntent, openOrderState.orders);
       if (!matchingOrder) {
-        return this._releaseExitIntentWithTrace({
-          exitPlan,
-          pendingExitIntent,
-          reason: 'exit_intent_no_matching_open_order',
-          traceId,
-          signalId,
-          decisionId,
-          symbol,
-          action,
+        return this._haltExitIntentReconciliationRequired({
+          exitPlan, pendingExitIntent, reason: 'exit_intent_final_execution_unresolved',
+          traceId, signalId, decisionId, symbol, action,
+          truthSource: openOrderState.truthSource || this._exitIntentTruthSource(exitPlan),
         });
       }
       emitTrace(this.ctx, 'EXIT_INTENT_OPEN_ORDER_CONFIRMED', {
@@ -2128,10 +2359,11 @@ class OrderExecutor {
     const remainingQuantity = Math.max(0, remainingBefore - filledQuantity);
     const tolerance = ConfigLoader.getInternalsFileValue('executionPolicy.orderExecutor.fillLifecycleQuantityTolerance');
     const expectedExitQuantity = Number(exitPlan.orderQuantity);
-    const resolvedLifecycleState = lifecycleState
+    const resolvedLifecycleState = (tradeResult.brokerExecution ? (tradeResult.brokerExecution.terminal ? 'full_fill' : 'partial_fill') : lifecycleState)
       || (Number.isFinite(expectedExitQuantity) && filledQuantity + tolerance < expectedExitQuantity ? 'partial_fill' : 'full_fill');
     return {
-      fillId: `${brokerOrderId}:${intentId}:${filledQuantity}`,
+      fillId: tradeResult.brokerExecution?.fillId || `${brokerOrderId}:${intentId}:${filledQuantity}`,
+      ...(tradeResult.brokerExecution ? { brokerExecution: tradeResult.brokerExecution } : {}),
       brokerOrderId,
       tradeId,
       intentId,
@@ -2812,6 +3044,17 @@ class OrderExecutor {
           orderAccepted: false,
           stateMutationSucceeded: false
         };
+      }
+    }
+    if (!isWebhookExecutionRoute && !this.ctx.backtestMode && !this.ctx.paperTrading) {
+      const pending = stateManager.getBrokerOrders().find(order => order.symbol === symbol && !order.settled);
+      if (pending) {
+        await this.reconcileBrokerOrders({ symbol, cancelEntry: isExitAction });
+        // A fill may have changed the position. The next strategy/exit pass must
+        // build its decision from that actual remainder rather than this old plan.
+        return { success: false, reason: 'broker_order_reconciliation_in_progress', pending: true,
+          clientOrderId: pending.clientOrderId, orderAccepted: pending.orderId !== null,
+          stateMutationSucceeded: false, traceId, signalId, decisionId: decision.decisionId };
       }
     }
     const exitPlan = isExitAction
@@ -3542,165 +3785,125 @@ class OrderExecutor {
         // Use slippage-adjusted price for position tracking
         price = fillPrice;
       } else {
-        // Live: Route through OrderRouter to exchange.
-        // `symbol` is the required executeTrade param — entry-check at the top
-        // of this method already guarantees it's a non-empty string, so the
-        // historical `if (!symbol)` HALT is unreachable and removed here. The
-        // CRIT-03 wrong-market hazard (defaulting missing tradingPair to
-        // BTC-USD) is structurally prevented by the param requirement.
-        const side = brokerOrderPlan.side; // 'buy' or 'sell'
-        try {
-          emitTrace(this.ctx, 'BROKER_ORDER_REQUEST', {
-            traceId,
-            signalId,
-            symbol,
-            action: decision.action,
-            positionEffect,
-            side,
-            amount: brokerOrderPlan.orderQuantity,
-            quantityUnit: brokerOrderPlan.quantityUnit,
-            sizeUsd: brokerOrderPlan.sizeUsd,
-          });
-          const orderResult = await this.ctx.orderRouter.sendOrder({
-            symbol,
-            side,
-            amount: brokerOrderPlan.orderQuantity,
-            type: 'market',
-            traceId,
-            signalId,
-            decisionId,
-            options: {
-              sizeUsd: brokerOrderPlan.sizeUsd,
-              quantityUnit: brokerOrderPlan.quantityUnit
-            }
-          });
-          liveBrokerName = orderResult?.brokerName || null;
-          liveBrokerReceiptUnknown = orderResult?.unknownBrokerReceipt === true;
-          if (orderResult?.success === false && orderResult?.unknownBrokerReceipt !== true) {
-            const knownRejectReason = orderResult.reason || orderResult.error || 'broker_order_rejected';
-            tradeResult = { success: false, reason: knownRejectReason, traceId, signalId };
-            emitTrace(this.ctx, 'BROKER_ORDER_RESULT', {
-              traceId,
-              signalId,
-              symbol,
-              action: decision.action,
-              positionEffect,
-              success: false,
-              orderAccepted: false,
-              stateMutationSucceeded: null,
-              reason: knownRejectReason,
-              brokerName: liveBrokerName,
-            });
-          } else {
-            liveBrokerOrderId = orderResult?.orderId || orderResult?.id || null;
-            if (!liveBrokerOrderId) {
-              const missingOrderId = new Error(`missing_broker_order_id for ${side} ${symbol}`);
-              missingOrderId.brokerRequestAttempted = orderResult?.brokerRequestAttempted === true;
-              missingOrderId.unknownBrokerReceipt = orderResult?.brokerRequestAttempted === true;
-              missingOrderId.brokerName = liveBrokerName;
-              throw missingOrderId;
-            }
-            liveBrokerOrderAccepted = true;
-            liveBrokerReceiptUnknown = false;
-            const acceptedOrderQuantity = this._acceptedOrderQuantity(orderResult, brokerOrderPlan.orderQuantity);
-            const acceptedSizeUsd = this._acceptedOrderSizeUsd(brokerOrderPlan, acceptedOrderQuantity);
-            tradeResult = {
-              success: true,
-              orderId: liveBrokerOrderId,
-              price: orderResult.price ?? price,
-              amount: acceptedSizeUsd,
-              orderQuantity: acceptedOrderQuantity,
-              quantityUnit: brokerOrderPlan.quantityUnit,
-              traceId,
-              signalId
-            };
-            emitTrace(this.ctx, 'BROKER_ORDER_RESULT', {
-              traceId,
-              signalId,
-              symbol,
-              action: decision.action,
-              positionEffect,
-              success: true,
-              orderId: tradeResult.orderId,
-              orderAccepted: true,
-              stateMutationSucceeded: null,
-              acceptedOrderQuantity: tradeResult.orderQuantity,
-              quantityUnit: tradeResult.quantityUnit,
-              amount: tradeResult.amount,
-              sizeUsd: tradeResult.amount,
-              brokerName: liveBrokerName,
-            });
-          }
-        } catch (orderErr) {
-          const receiptUnknown = orderErr?.unknownBrokerReceipt === true || orderErr?.brokerRequestAttempted === true;
-          if (liveBrokerOrderAccepted || receiptUnknown) {
-            const haltResult = await this._haltBrokerOrderReconciliationRequired({
-              symbol,
-              reason: liveBrokerOrderAccepted
-                ? 'post_send_broker_order_reconciliation_failed'
-                : 'broker_order_receipt_unknown',
-              traceId,
-              signalId,
-              decisionId,
-              tradeId: exitPlan?.tradeId || null,
-              action: decision.action,
-              positionEffect,
-              brokerOrderId: liveBrokerOrderId,
-              brokerName: orderErr?.brokerName || liveBrokerName,
-              orderAccepted: liveBrokerOrderAccepted ? true : null,
-              metadata: {
-                side,
-                route: 'broker',
-                error: orderErr.message,
-                brokerReceiptUnknown: !liveBrokerOrderAccepted,
-              },
-            });
-            emitTrace(this.ctx, 'BROKER_ORDER_POST_SEND_RECONCILIATION_FAILED', {
-              traceId,
-              signalId,
-              decisionId,
-              symbol,
-              action: decision.action,
-              positionEffect,
-              brokerOrderId: liveBrokerOrderId,
-              side,
-              orderAccepted: liveBrokerOrderAccepted ? true : null,
-              brokerReceiptUnknown: !liveBrokerOrderAccepted,
-              stateMutationSucceeded: false,
-              reason: orderErr.message,
-            });
-            return blockedReturn('broker_order_reconciliation_required', {
-              detail: orderErr.message,
-              orderId: liveBrokerOrderId,
-              orderAccepted: liveBrokerOrderAccepted ? true : null,
-              brokerReceiptUnknown: !liveBrokerOrderAccepted,
-              stateMutationSucceeded: false,
-              manualReconciliationRequired: true,
-              operatorActionRequired: true,
-              symbolHaltSucceeded: haltResult?.success === true,
-            });
-          }
-          console.error(`Order execution failed: ${orderErr.message}`);
-          tradeResult = { success: false, reason: orderErr.message, traceId, signalId };
-          emitTrace(this.ctx, 'BROKER_ORDER_RESULT', {
-            traceId,
-            signalId,
-            symbol,
-            action: decision.action,
-            positionEffect,
-            success: false,
-            orderAccepted: false,
-            stateMutationSucceeded: null,
-            reason: orderErr.message,
-          });
-        }
+        const brokerResult = await this._submitBrokerExecution({ replayTimestamp, decision, symbol, exitPlan, entryPlan, positionEffect, traceId, signalId, price, positionSize, patterns, indicators, traiDecision, tradeConfidence, confidenceMultiplier, currentBalance, orchResult, executionRoute, executionVenue, marketDataBrokerId, isWebhookExecutionRoute, exitIntent, executionScope }, brokerOrderPlan);
+        return executionReturn(brokerResult.success === true, brokerResult);
       }
 
+      return await this._completeTradeExecution({ replayTimestamp, decision, symbol, exitPlan, entryPlan, positionEffect, traceId, signalId, price, positionSize, patterns, indicators, traiDecision, tradeConfidence, confidenceMultiplier, currentBalance, orchResult, executionRoute, executionVenue, marketDataBrokerId, isWebhookExecutionRoute, exitIntent, executionScope }, tradeResult);
+
+    } catch (error) {
+      if (liveBrokerOrderAccepted || liveBrokerReceiptUnknown) {
+        const haltResult = await this._haltBrokerOrderReconciliationRequired({
+          symbol,
+          reason: error?.message || 'post_broker_order_state_exception',
+          traceId,
+          signalId,
+          decisionId: decision?.decisionId || null,
+          tradeId: exitPlan?.tradeId || null,
+          action: decision?.action || null,
+          positionEffect,
+          brokerOrderId: liveBrokerOrderId,
+          brokerName: liveBrokerName,
+          orderAccepted: liveBrokerOrderAccepted ? true : null,
+          metadata: {
+            route: 'broker',
+            brokerReceiptUnknown: liveBrokerReceiptUnknown && !liveBrokerOrderAccepted,
+            stateMutationException: error?.message || String(error),
+          },
+        });
+        return blockedReturn('broker_order_reconciliation_required', {
+          detail: error?.message || String(error),
+          orderId: liveBrokerOrderId,
+          orderAccepted: liveBrokerOrderAccepted ? true : null,
+          brokerReceiptUnknown: liveBrokerReceiptUnknown && !liveBrokerOrderAccepted,
+          stateMutationSucceeded: false,
+          manualReconciliationRequired: true,
+          operatorActionRequired: true,
+          symbolHaltSucceeded: haltResult?.success === true,
+        });
+      }
+      if (exitIntent) {
+        await this._releaseExitIntentWithTrace({
+          exitPlan,
+          pendingExitIntent: exitIntent,
+          reason: 'order_exception',
+          traceId,
+          signalId,
+          decisionId: decision?.decisionId || null,
+          symbol,
+          action: decision?.action || null,
+        });
+      }
+      // FIX TIER-2-EXECUTE-CATCH: audit-prefixed throws are intentional halts on bad state.
+      // Without this differentiation, the wrapper
+      // turns every "fail-loud" spec into fail-silent behavior. Re-throw audit prefixes
+      // so they reach run-empire-v2's promise-rejection handler (operator-visible).
+      const isAuditThrow = error.message && /^\[[A-Z][A-Z-]*\]/.test(error.message);
+      if (isAuditThrow) {
+        console.error(`[FAIL-LOUD] ${error.message}`);
+        emitTrace(this.ctx, 'ORDER_EXCEPTION', {
+          traceId,
+          signalId,
+          symbol,
+          action: decision?.action || null,
+          positionEffect,
+          message: error.message,
+          failLoud: true,
+        });
+        throw error;
+      }
+
+      console.error(`Trade execution failed at checkpoint between CP3 and CP4`);
+      console.error(`   Error message: ${error.message}`);
+      console.error(`   Stack trace:`, error.stack);
+      console.error(`   Decision: ${decision?.action}, Confidence: ${decision?.confidence}`);
+      console.error(`   Position size: ${positionSize}`);
+      emitTrace(this.ctx, 'ORDER_EXCEPTION', {
+        traceId,
+        signalId,
+        symbol,
+        action: decision?.action || null,
+        positionEffect,
+        message: error.message,
+      });
+      return blockedReturn('order_exception', { message: error.message, orderAccepted: false });
+
+      // Phase 4 REWRITE: tradingBrain.errorHandler deleted - error logging above is sufficient
+    }
+  }
+
+  // Dispatch and persisted recovery share the same accounting consumers.
+  async _completeTradeExecution(context, tradeResult) {
+    const { replayTimestamp, decision, symbol, exitPlan, entryPlan, positionEffect, traceId, signalId, price, positionSize, patterns, indicators, traiDecision, tradeConfidence, confidenceMultiplier, currentBalance, orchResult, executionRoute, executionVenue, marketDataBrokerId, isWebhookExecutionRoute, exitIntent, executionScope } = context;
+    const decisionId = decision.decisionId;
+    const liveBrokerOrderAccepted = context.executionRoute === 'broker';
+    const liveBrokerOrderId = tradeResult.orderId;
+    const liveBrokerName = executionScope.brokerId;
+    const executionReturn = (success, details = {}) => ({
+      success,
+      reason: success ? null : (details.reason || null),
+      traceId,
+      signalId,
+      decisionId: decision.decisionId,
+      symbol,
+      action: decision.action,
+      positionEffect,
+      brokerId: executionScope.brokerId,
+      accountId: executionScope.accountId,
+      assetClass: executionScope.assetClass,
+      executionMode: executionScope.executionMode,
+      timeframe: executionScope.timeframe,
+      executionRoute,
+      executionVenue,
+      marketDataBrokerId,
+      ...details,
+    });
+    const blockedReturn = (reason, details = {}) => executionReturn(false, { reason, ...details });
       // CHECKPOINT 4: After order execution
       console.log(`CP4: Order result:`, tradeResult ? `success=${tradeResult.success}` : 'NULL');
 
       if (tradeResult && tradeResult.success) {
-        const tradeTimestamp = this.ctx.backtestMode ? replayTimestamp : Date.now();
+        const tradeTimestamp = this.ctx.backtestMode ? replayTimestamp : (tradeResult.brokerExecution?.eventTimeMs ?? tradeResult.brokerExecution?.observedAtMs ?? Date.now());
         console.log(`CP4.5: Trade SUCCESS confirmed, creating unified result`);
         if (!tradeResult.orderId) {
           throw new Error(`[EXECUTION-FILL] successful_trade_result_missing_order_id for ${decision.action} ${symbol}`);
@@ -3842,6 +4045,7 @@ class OrderExecutor {
           const entryOrderQuantity = tradeResult.orderQuantity ?? entryPlan.orderQuantity;
           const entryOrderQuantityUnit = tradeResult.quantityUnit ?? entryPlan.quantityUnit;
           const positionResult = await stateManager.openPosition(adjustedPositionSize, price, {
+            ...(tradeResult.brokerExecution ? { brokerExecution: tradeResult.brokerExecution } : {}),
             orderId: unifiedResult.orderId,
             action: 'BUY',
             direction: 'long',
@@ -3959,7 +4163,8 @@ class OrderExecutor {
             });
           }
 
-          this.ctx.runner?.journalBridge?.recordEntry(positionResult.state.activeTrades.get(unifiedResult.orderId));
+          if (!tradeResult.brokerExecution) this.ctx.runner?.journalBridge?.recordEntry(positionResult.state.activeTrades.get(unifiedResult.orderId));
+          if (positionResult.entryIncrement) return executionReturn(true, { orderId: tradeResult.orderId, orderAccepted: true, stateMutationSucceeded: true, brokerFillConfirmed: true, fillId: tradeResult.brokerExecution.fillId });
           // CHANGE 2025-12-13: No longer sync to local balance - read from StateManager
           const stateAfter = stateManager.getState();
 
@@ -3981,7 +4186,7 @@ class OrderExecutor {
             position: stateAfter.position,
             balance: stateAfter.balance,
           });
-          tradeResult.stockShareRangeFillViolation = await this._handleStockShareRangeFillViolation({
+          tradeResult.stockShareRangeFillViolation = tradeResult.brokerExecution ? null : await this._handleStockShareRangeFillViolation({
             entryPlan,
             executedEntryPlan,
             traceId,
@@ -4059,7 +4264,7 @@ class OrderExecutor {
             // as $117M). Internal P&L was correct because StateManager uses the proper
             // formula independently; this was a display-layer bug.
             value_usd: adjustedPositionSize,
-            fees: this._calculateOrderFee({
+            fees: tradeResult.brokerExecution ? tradeResult.brokerExecution.fee : this._calculateOrderFee({
               notionalUsd: adjustedPositionSize,
               orderQuantity: entryOrderQuantity,
               side: 'entry',
@@ -4113,6 +4318,7 @@ class OrderExecutor {
           const entryOrderQuantity = tradeResult.orderQuantity ?? entryPlan.orderQuantity;
           const entryOrderQuantityUnit = tradeResult.quantityUnit ?? entryPlan.quantityUnit;
           const positionResult = await stateManager.openPosition(adjustedPositionSize, price, {
+            ...(tradeResult.brokerExecution ? { brokerExecution: tradeResult.brokerExecution } : {}),
             orderId: unifiedResult.orderId,
             confidence: decision.confidence,
             direction: 'short',
@@ -4228,7 +4434,8 @@ class OrderExecutor {
             });
           }
 
-          this.ctx.runner?.journalBridge?.recordEntry(positionResult.state.activeTrades.get(unifiedResult.orderId));
+          if (!tradeResult.brokerExecution) this.ctx.runner?.journalBridge?.recordEntry(positionResult.state.activeTrades.get(unifiedResult.orderId));
+          if (positionResult.entryIncrement) return executionReturn(true, { orderId: tradeResult.orderId, orderAccepted: true, stateMutationSucceeded: true, brokerFillConfirmed: true, fillId: tradeResult.brokerExecution.fillId });
           const stateAfter = stateManager.getState();
           console.log(`CP6-SHORT: AFTER SHORT - Position: ${stateAfter.position}, Balance: $${stateAfter.balance}`);
           emitTrace(this.ctx, 'STATE_MUTATION', {
@@ -4247,7 +4454,7 @@ class OrderExecutor {
 	            position: stateAfter.position,
 	            balance: stateAfter.balance,
 	          });
-	          tradeResult.stockShareRangeFillViolation = await this._handleStockShareRangeFillViolation({
+	          tradeResult.stockShareRangeFillViolation = tradeResult.brokerExecution ? null : await this._handleStockShareRangeFillViolation({
 	            entryPlan,
 	            executedEntryPlan,
 	            traceId,
@@ -4321,7 +4528,7 @@ class OrderExecutor {
             // as $117M). Internal P&L was correct because StateManager uses the proper
             // formula independently; this was a display-layer bug.
             value_usd: adjustedPositionSize,
-            fees: this._calculateOrderFee({
+            fees: tradeResult.brokerExecution ? tradeResult.brokerExecution.fee : this._calculateOrderFee({
               notionalUsd: adjustedPositionSize,
               orderQuantity: entryOrderQuantity,
               side: 'entry',
@@ -4533,7 +4740,7 @@ class OrderExecutor {
             console.log(`Trade closed: ${pnl >= 0 ? 'PASS' : 'FAIL'} ${pnl.toFixed(2)}% | Hold: ${(holdDuration/60000).toFixed(1)}min`);
 
             isPartialClose = statePartialClose;
-            const longFillFee = this._calculateOrderFee({
+            const longFillFee = tradeResult.brokerExecution ? tradeResult.brokerExecution.fee : this._calculateOrderFee({
               notionalUsd: longExitOrderQuantity * price,
               orderQuantity: longExitOrderQuantity,
               side: 'exit',
@@ -4637,7 +4844,7 @@ class OrderExecutor {
             // Get updated state after close
             // CHANGE 2025-12-13: No local balance sync needed - read from StateManager
             const afterSellState = stateManager.getState();
-            this.ctx.runner?.journalBridge?.recordExit({
+            if (!tradeResult.brokerExecution) this.ctx.runner?.journalBridge?.recordExit({
               ...buyTrade, type: 'SELL', action: 'SELL', direction: 'long',
               orderId: buyTrade.orderId, tradeId: buyTrade.orderId,
               size: executedExitPlan.sizeUsd, sizeUsd: executedExitPlan.sizeUsd,
@@ -4731,7 +4938,7 @@ class OrderExecutor {
               price: price,
               size: usdAmount,
               value_usd: sellValue,
-              fees: this._calculateOrderFee({
+              fees: tradeResult.brokerExecution ? tradeResult.brokerExecution.fee : this._calculateOrderFee({
                 notionalUsd: sellValue,
                 orderQuantity: longExitFeeQuantity,
                 side: 'exit',
@@ -5138,7 +5345,7 @@ class OrderExecutor {
           console.log(`SHORT closed: ${pnl >= 0 ? 'PASS' : 'FAIL'} ${pnl.toFixed(2)}% | Hold: ${(holdDuration/60000).toFixed(1)}min`);
 
           const shortSize = coverExitSizeUsd;
-          const coverFillFee = this._calculateOrderFee({
+          const coverFillFee = tradeResult.brokerExecution ? tradeResult.brokerExecution.fee : this._calculateOrderFee({
             notionalUsd: coverExitOrderQuantity * price,
             orderQuantity: coverExitOrderQuantity,
             side: 'exit',
@@ -5239,7 +5446,7 @@ class OrderExecutor {
           }
 
           const afterCoverState = stateManager.getState();
-          this.ctx.runner?.journalBridge?.recordExit({
+          if (!tradeResult.brokerExecution) this.ctx.runner?.journalBridge?.recordExit({
             ...shortTrade, type: 'COVER', action: 'COVER', direction: 'short',
             orderId: shortTrade.orderId, tradeId: shortTrade.orderId,
             size: executedExitPlan.sizeUsd, sizeUsd: executedExitPlan.sizeUsd,
@@ -5371,7 +5578,7 @@ class OrderExecutor {
             size: shortSize,
             // FIX VALUE-USD-DOUBLE-MULT 2026-05-13: shortSize is already USD.
             value_usd: shortSize,
-            fees: this._calculateOrderFee({
+            fees: tradeResult.brokerExecution ? tradeResult.brokerExecution.fee : this._calculateOrderFee({
               notionalUsd: shortSize,
               orderQuantity: shortExitFeeQuantity,
               side: 'exit',
@@ -5559,86 +5766,12 @@ class OrderExecutor {
         });
       }
 
-    } catch (error) {
-      if (liveBrokerOrderAccepted || liveBrokerReceiptUnknown) {
-        const haltResult = await this._haltBrokerOrderReconciliationRequired({
-          symbol,
-          reason: error?.message || 'post_broker_order_state_exception',
-          traceId,
-          signalId,
-          decisionId: decision?.decisionId || null,
-          tradeId: exitPlan?.tradeId || null,
-          action: decision?.action || null,
-          positionEffect,
-          brokerOrderId: liveBrokerOrderId,
-          brokerName: liveBrokerName,
-          orderAccepted: liveBrokerOrderAccepted ? true : null,
-          metadata: {
-            route: 'broker',
-            brokerReceiptUnknown: liveBrokerReceiptUnknown && !liveBrokerOrderAccepted,
-            stateMutationException: error?.message || String(error),
-          },
-        });
-        return blockedReturn('broker_order_reconciliation_required', {
-          detail: error?.message || String(error),
-          orderId: liveBrokerOrderId,
-          orderAccepted: liveBrokerOrderAccepted ? true : null,
-          brokerReceiptUnknown: liveBrokerReceiptUnknown && !liveBrokerOrderAccepted,
-          stateMutationSucceeded: false,
-          manualReconciliationRequired: true,
-          operatorActionRequired: true,
-          symbolHaltSucceeded: haltResult?.success === true,
-        });
-      }
-      if (exitIntent) {
-        await this._releaseExitIntentWithTrace({
-          exitPlan,
-          pendingExitIntent: exitIntent,
-          reason: 'order_exception',
-          traceId,
-          signalId,
-          decisionId: decision?.decisionId || null,
-          symbol,
-          action: decision?.action || null,
-        });
-      }
-      // FIX TIER-2-EXECUTE-CATCH: audit-prefixed throws are intentional halts on bad state.
-      // Without this differentiation, the wrapper
-      // turns every "fail-loud" spec into fail-silent behavior. Re-throw audit prefixes
-      // so they reach run-empire-v2's promise-rejection handler (operator-visible).
-      const isAuditThrow = error.message && /^\[[A-Z][A-Z-]*\]/.test(error.message);
-      if (isAuditThrow) {
-        console.error(`[FAIL-LOUD] ${error.message}`);
-        emitTrace(this.ctx, 'ORDER_EXCEPTION', {
-          traceId,
-          signalId,
-          symbol,
-          action: decision?.action || null,
-          positionEffect,
-          message: error.message,
-          failLoud: true,
-        });
-        throw error;
-      }
 
-      console.error(`Trade execution failed at checkpoint between CP3 and CP4`);
-      console.error(`   Error message: ${error.message}`);
-      console.error(`   Stack trace:`, error.stack);
-      console.error(`   Decision: ${decision?.action}, Confidence: ${decision?.confidence}`);
-      console.error(`   Position size: ${positionSize}`);
-      emitTrace(this.ctx, 'ORDER_EXCEPTION', {
-        traceId,
-        signalId,
-        symbol,
-        action: decision?.action || null,
-        positionEffect,
-        message: error.message,
-      });
-      return blockedReturn('order_exception', { message: error.message, orderAccepted: false });
 
-      // Phase 4 REWRITE: tradingBrain.errorHandler deleted - error logging above is sufficient
-    }
+
   }
+
+
 }
 
 module.exports = OrderExecutor;

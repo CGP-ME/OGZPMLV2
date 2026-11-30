@@ -1,0 +1,228 @@
+{
+  "capturedAtUtc": "2026-11-30T15:38:10.501674+00:00",
+  "reviewedSourceTree": "0bc9938662ef842dc855c904d5ae7eaac7be0a01",
+  "base": "791200a30638ffa3aeee3947307b3ef634532ad3",
+  "proofs": {
+    "candidate-execution-proof.log": {
+      "sha256": "80472be5e6a7eba27d0061b06b4d8989e14586996666c448015fab3afe910570",
+      "observations": {
+        "acknowledgmentCreatesPosition": false,
+        "sends": 8,
+        "entryQuantity": 10,
+        "entryPrice": 102,
+        "entryNotional": 1020,
+        "tradeCount": 1,
+        "entryEvents": [
+          "ENTRY",
+          "ENTRY_FILL"
+        ],
+        "reloadPreservedStrategy": "EMASMACrossover",
+        "policyHash": "c0f040952ec662e3394a8bd2f4ddaf1a324fee69ec6445bf8f8325371f25c0dc",
+        "exitRows": [
+          {
+            "fillId": "fixture-order-2:4:440",
+            "size": 408,
+            "exitPrice": 110,
+            "pnl": 32
+          },
+          {
+            "fillId": "fixture-order-2:10:1120",
+            "size": 612,
+            "exitPrice": 113.33333333333333,
+            "pnl": 68
+          }
+        ],
+        "realizedPnL": 126.5,
+        "lostReplyResolvedWithoutResend": true,
+        "accountAndSymbolMismatchDoNotMutate": true,
+        "shortPartialCancellationAndCoverVerified": true,
+        "journalFailureDidNotGateTradingAndRecoveredReceipt": true,
+        "incrementalJournalFailureRetainedReceiptAndRecovered": true,
+        "overlappingExitCancellationPreservedAndApplied": true,
+        "identicalExitLegsBothRecorded": true,
+        "brokerReadCancellationReachesHttp": true,
+        "pending": 0
+      }
+    },
+    "candidate-kraken-proof.log": {
+      "sha256": "964ebc39ff8fa39cfd04dee82c1f3dc74ab78cd4662da88a37b073e23e3f95af",
+      "observations": {
+        "requests": [
+          {
+            "endpoint": "AddOrder",
+            "clientOrderId": "d331120c-1a9b-4aa7-9bfe-92a22d65fefe"
+          },
+          {
+            "endpoint": "QueryOrders",
+            "clientOrderId": null
+          },
+          {
+            "endpoint": "QueryOrders",
+            "clientOrderId": null
+          },
+          {
+            "endpoint": "OpenOrders",
+            "clientOrderId": "d331120c-1a9b-4aa7-9bfe-92a22d65fefe"
+          },
+          {
+            "endpoint": "ClosedOrders",
+            "clientOrderId": "d331120c-1a9b-4aa7-9bfe-92a22d65fefe"
+          },
+          {
+            "endpoint": "OpenOrders",
+            "clientOrderId": "d331120c-1a9b-4aa7-9bfe-92a22d65fefe"
+          },
+          {
+            "endpoint": "ClosedOrders",
+            "clientOrderId": "d331120c-1a9b-4aa7-9bfe-92a22d65fefe"
+          },
+          {
+            "endpoint": "AddOrder",
+            "clientOrderId": "d331120c-1a9b-4aa7-9bfe-92a22d65fefe"
+          }
+        ],
+        "acknowledgmentIsPending": true,
+        "nativeFilledQuantity": 0.01,
+        "nativeFilledNotional": 901,
+        "nativeFeePreserved": 2.34,
+        "closedOrderRecovery": true,
+        "ambiguousReferenceUnavailable": true,
+        "rejectionExplicit": true
+      }
+    },
+    "candidate-monitor-proof.log": {
+      "sha256": "eec3803ad42b858d791acb73701f6078ded8aaaeca7a26d1cf9363c8e8d3888f",
+      "observations": {
+        "healthyExitsWhileReadPending": [
+          "cutoff",
+          "sync",
+          "exit:TSLA",
+          "exit:NVDA"
+        ],
+        "brokerReadTrackedUntilSettlement": true,
+        "sourceSha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8"
+      }
+    },
+    "execution-proof.log": {
+      "sha256": "94fa87b0a9c534f9f053420518773bcaa5deccae3ebed0347199f54df97d9270",
+      "observations": {
+        "acknowledgmentCreatesPosition": false,
+        "sends": 8,
+        "entryQuantity": 10,
+        "entryPrice": 102,
+        "entryNotional": 1020,
+        "tradeCount": 1,
+        "entryEvents": [
+          "ENTRY",
+          "ENTRY_FILL"
+        ],
+        "reloadPreservedStrategy": "EMASMACrossover",
+        "policyHash": "2eb24eb4727959104fcb16c2742d1aeabe1ffc62cff2411c292e60d4cb0f01c1",
+        "exitRows": [
+          {
+            "fillId": "fixture-order-2:4:440",
+            "size": 408,
+            "exitPrice": 110,
+            "pnl": 32
+          },
+          {
+            "fillId": "fixture-order-2:10:1120",
+            "size": 612,
+            "exitPrice": 113.33333333333333,
+            "pnl": 68
+          }
+        ],
+        "realizedPnL": 131,
+        "lostReplyResolvedWithoutResend": true,
+        "accountAndSymbolMismatchDoNotMutate": true,
+        "shortPartialCancellationAndCoverVerified": true,
+        "journalFailureDidNotGateTradingAndRecoveredReceipt": true,
+        "incrementalJournalFailureRetainedReceiptAndRecovered": true,
+        "overlappingExitCancellationPreservedAndApplied": true,
+        "identicalExitLegsBothRecorded": true,
+        "brokerReadCancellationReachesHttp": true,
+        "pending": 0
+      }
+    },
+    "candidate-paper-long-proof.log": {
+      "sha256": "e0bd70fa40bdf0ed16f92a1c23087fc27812c5e8140c2983b2301bf4321adcac",
+      "observations": {
+        "long": true,
+        "partial": true,
+        "savedOpenPositions": 0,
+        "tradingPaused": false,
+        "availabilityBeforeRestart": "available",
+        "availabilityAfterRestart": "available",
+        "actualStrategyExecutorStateManagerAndJournal": true,
+        "limits": [
+          "Synthetic prices/accounts and paper fills inside test-isolated.py.",
+          "No live process restart, actual broker order or live browser acceptance."
+        ]
+      },
+      "recordedScopes": [
+        {
+          "symbol": "NVDA",
+          "entrySize": 2459.0689199999997,
+          "exitCount": 2,
+          "exitSizeTotal": 2459.0689199999997,
+          "grossPnl": -27.023950799999966,
+          "fees": 2.25
+        },
+        {
+          "symbol": "TSLA",
+          "entrySize": 2356.6077149999996,
+          "exitCount": 1,
+          "exitSizeTotal": 2356.6077149999996,
+          "grossPnl": -25.89795284999991,
+          "fees": 1.5
+        }
+      ]
+    },
+    "candidate-paper-short-proof.log": {
+      "sha256": "857faac5795c71ad2f7a6216d71e020f5ce49e16f763dde30ccdff559bcdb278",
+      "observations": {
+        "long": false,
+        "partial": true,
+        "savedOpenPositions": 0,
+        "tradingPaused": false,
+        "availabilityBeforeRestart": "available",
+        "availabilityAfterRestart": "available",
+        "actualStrategyExecutorStateManagerAndJournal": true,
+        "limits": [
+          "Synthetic prices/accounts and paper fills inside test-isolated.py.",
+          "No live process restart, actual broker order or live browser acceptance."
+        ]
+      },
+      "recordedScopes": [
+        {
+          "symbol": "NVDA",
+          "entrySize": 2456.61108,
+          "exitCount": 2,
+          "exitSizeTotal": 2456.61108,
+          "grossPnl": 22.132849200000237,
+          "fees": 2.25
+        },
+        {
+          "symbol": "TSLA",
+          "entrySize": 2354.252285,
+          "exitCount": 1,
+          "exitSizeTotal": 2354.252285,
+          "grossPnl": 21.210647150000113,
+          "fees": 1.5
+        }
+      ]
+    }
+  },
+  "review": {
+    "initialTree": "8541f80234941421ed9c1d8844266e9894cdc548",
+    "initialVerdict": "found_break",
+    "revisedVerdict": "no_break_found",
+    "scope": "active-session execution accounting; startup integration open",
+    "reviewer": "fully aligned independent Astra",
+    "sourceReadBeforeFixtureConclusions": true,
+    "reviewerReranFixtures": false,
+    "mercury": "not invoked under Trey clean-Astra exception"
+  },
+  "activation": "not performed",
+  "startupRecovery": "not complete; inherited SessionRouter flat-start hold blocks before recovery"
+}

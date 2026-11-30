@@ -1,0 +1,7 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[OrderRouter] Initialized
+[OrderRouter] BTC-USD -> kraken
+[OrderRouter] Routing buy 0.010000001 BTC-USD -> kraken
+[Kraken] Order evidence unavailable: client_order_identity_ambiguous
+[OrderRouter] Routing buy 0.01 BTC-USD -> kraken
+KRAKEN_PROOF_JSON={"requests":[{"endpoint":"AddOrder","clientOrderId":"d331120c-1a9b-4aa7-9bfe-92a22d65fefe"},{"endpoint":"QueryOrders","clientOrderId":null},{"endpoint":"QueryOrders","clientOrderId":null},{"endpoint":"OpenOrders","clientOrderId":"d331120c-1a9b-4aa7-9bfe-92a22d65fefe"},{"endpoint":"ClosedOrders","clientOrderId":"d331120c-1a9b-4aa7-9bfe-92a22d65fefe"},{"endpoint":"OpenOrders","clientOrderId":"d331120c-1a9b-4aa7-9bfe-92a22d65fefe"},{"endpoint":"ClosedOrders","clientOrderId":"d331120c-1a9b-4aa7-9bfe-92a22d65fefe"},{"endpoint":"AddOrder","clientOrderId":"d331120c-1a9b-4aa7-9bfe-92a22d65fefe"}],"acknowledgmentIsPending":true,"nativeFilledQuantity":0.01,"nativeFilledNotional":901,"nativeFeePreserved":2.34,"closedOrderRecovery":true,"ambiguousReferenceUnavailable":true,"rejectionExplicit":true}

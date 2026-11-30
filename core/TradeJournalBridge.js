@@ -250,6 +250,7 @@ function sourceBackedEntryFromActiveTrade(activeTrade, expectedOrderId) {
       indicators: indicatorObjectOrEmpty(activeTrade?.entryIndicators || activeTrade?.indicators),
       fees,
       timestamp,
+      ...(activeTrade?.brokerExecution ? { brokerExecution: jsonCloneOrNull(activeTrade.brokerExecution) } : {}),
       ...provenance,
       ...(scope.ok ? {
         brokerId: scope.brokerId,
@@ -326,12 +327,14 @@ function normalizeClosedTradeRecord(exitRecord) {
       exitTimestamp,
       exitFee,
       fillId: nonEmptyStringOrNull(exitRecord.fillId),
+      ...(exitRecord.brokerExecution ? { brokerExecution: jsonCloneOrNull(exitRecord.brokerExecution) } : {}),
       ...(scope.ok ? scope : {}),
     },
   };
 }
 
 function closedTradeLogKey(data) {
+  if (data.fillId) return `${data.orderId}|${data.fillId}`;
   return [
     data.orderId,
     data.direction,
@@ -748,14 +751,16 @@ class TradeJournalBridge {
     if (!bundle.journal) this._recordVisibilityFailure('trade_entry_journal_refused', {
       ...context, message: 'Journal history is unavailable for this confirmed entry',
     });
-    if (bundle.journal && !journalEntry) {
+    if (bundle.journal && (!journalEntry || entry.brokerExecution)) {
       try {
-        journalEntry = bundle.journal.recordEntry(entry);
+        journalEntry = journalEntry && entry.brokerExecution
+          ? bundle.journal.recordEntryFill(entry) : bundle.journal.recordEntry(entry);
         if (journalEntry) this._recordJournalPersistenceSuccess(context);
         else this._recordVisibilityFailure('trade_entry_journal_refused', {
           ...context, message: 'TradeJournal refused the confirmed entry record',
         });
       } catch (error) {
+        journalEntry = null;
         const failure = this._recordVisibilityFailure('trade_entry_recording_exception', {
           ...context, message: errorMessageOrNull(error),
         });
@@ -1026,7 +1031,7 @@ class TradeJournalBridge {
     this._closedTradeLogKeys ??= [];
     if (this._closedTradeLogKeySet.has(closeKey)) {
       console.warn(`[TradeJournalBridge] Duplicate closed-trade log ignored from ${source}: ${data.orderId}`);
-      return false;
+      return true; // The same confirmed fill already has its recording receipt.
     }
 
     const progress = this._closedTradeProgress?.get(closeKey) || { journalExit: null, replayPath: null, notification: null };
@@ -1053,6 +1058,7 @@ class TradeJournalBridge {
         fees: data.exitFee,
         exitTimestamp: data.exitTimestamp,
         fillId: data.fillId,
+        ...(data.brokerExecution ? { brokerExecution: data.brokerExecution } : {}),
         maxProfit: data.maxProfit,
         holdTime: data.holdTime,
         balance,

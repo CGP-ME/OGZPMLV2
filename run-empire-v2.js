@@ -2082,15 +2082,6 @@ class OGZPrimeV14Bot {
         // V2 ARCHITECTURE: Connect broker first to load asset pairs
         await this._trackRuntimeOperation('broker_connect', () => this.kraken.connect());
         if (this._shutdownRequested) return;
-        if (this.orderExecutor && typeof this.orderExecutor.reconcilePersistedExitIntents === 'function') {
-          await this._trackRuntimeOperation(
-            'startup_exit_intent_reconciliation',
-            () => this.orderExecutor.reconcilePersistedExitIntents({
-              source: 'startup_after_broker_connect',
-            })
-          );
-          if (this._shutdownRequested) return;
-        }
         const brokerIdentity = this.promoteBrokerAccountIdentity(this.kraken, {
           source: 'broker_connect',
           brokerId: this.kraken.getBrokerName(),
@@ -2102,6 +2093,17 @@ class OGZPrimeV14Bot {
             accountIdSource: brokerIdentity.accountIdSource,
             timeframe: this.candleTimeframe,
           });
+        }
+        await this._trackRuntimeOperation('startup_broker_execution_reconciliation',
+          () => this.orderExecutor.reconcileBrokerOrders());
+        if (this.orderExecutor && typeof this.orderExecutor.reconcilePersistedExitIntents === 'function') {
+          await this._trackRuntimeOperation(
+            'startup_exit_intent_reconciliation',
+            () => this.orderExecutor.reconcilePersistedExitIntents({
+              source: 'startup_after_broker_connect',
+            })
+          );
+          if (this._shutdownRequested) return;
         }
         await this._trackRuntimeOperation(
           'startup_active_timeframe_hydration',
@@ -2590,6 +2592,10 @@ class OGZPrimeV14Bot {
   }
 
   async _runExitMonitorCycle() {
+    // Pending orders reserve only their own symbols. An unavailable broker read
+    // must not postpone exit monitoring for unrelated, healthy positions.
+    this._trackRuntimeOperation('broker_execution_reconciliation',
+      () => this.orderExecutor.reconcileBrokerOrders(), { reportFailure: true });
     try {
       await this.ttpCutoffEnforcer?.enforce();
     } catch (error) {

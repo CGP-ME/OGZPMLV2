@@ -544,6 +544,7 @@ class StateManager {
       // activeTrades Map persists across restarts via save()/load()
       // ─────────────────────────────────────────────────────────────────────
       activeTrades: new Map(),  // orderId → { size, price, entryTime, symbol, ... }
+      brokerOrders: {},        // durable submission identity and confirmed execution progress
       quarantinedTrades: [],
       symbolEntryHalts: {},     // canonical symbol -> { reason, haltedAt }
       ttpCutoffQuarantine: null,
@@ -647,6 +648,7 @@ class StateManager {
       initialBalance,
       inPosition: 0,
       activeTrades: new Map(),
+      brokerOrders: {},
       quarantinedTrades: [],
       symbolEntryHalts: {},
       ttpCutoffQuarantine: null,
@@ -813,6 +815,13 @@ class StateManager {
     if (this.state.activeTrades && this.state.activeTrades.size > 0) {
       for (const trade of this.state.activeTrades.values()) {
         reservedCapital += trade.sizeUsd || trade.size || 0;
+      }
+    }
+
+    for (const order of this.getBrokerOrders()) {
+      if (!order.settled && order.context.entryPlan) {
+        reservedCapital += order.context.entryPlan.sizeUsd
+          * (order.requestedQuantity - order.appliedQuantity) / order.requestedQuantity;
       }
     }
 
@@ -1163,6 +1172,50 @@ class StateManager {
    * - No principal movement on balance
    * - position increases by size (USD)
    */
+  getBrokerOrders() {
+    return Object.values(this.state.brokerOrders || {});
+  }
+
+  async saveBrokerOrder(order) {
+    await this.acquireLock();
+    try {
+      const pending = this.getBrokerOrders().find(existing => !existing.settled
+        && existing.symbol === order.symbol && existing.accountId === order.accountId
+        && existing.brokerId === order.brokerId);
+      if (pending) return { success: false, reason: 'broker_order_pending', clientOrderId: pending.clientOrderId };
+      return this._applyStateUpdatesLocked({
+        brokerOrders: { ...this.state.brokerOrders, [order.clientOrderId]: order },
+      }, { action: 'SAVE_BROKER_ORDER', clientOrderId: order.clientOrderId });
+    } finally { this.releaseLock(); }
+  }
+
+  async updateBrokerOrder(clientOrderId, changes) {
+    await this.acquireLock();
+    try {
+      const existing = this.state.brokerOrders?.[clientOrderId];
+      if (!existing) return { success: false, reason: 'broker_order_already_retired' };
+      const next = { ...existing, ...changes };
+      const brokerOrders = { ...this.state.brokerOrders, [clientOrderId]: next };
+      // Reporting failures retain execution receipts without preventing a new
+      // decision once this order's broker execution has been fully resolved.
+      if (next.settled && next.receipts.length === 0) delete brokerOrders[clientOrderId];
+      return this._applyStateUpdatesLocked({ brokerOrders }, { action: 'UPDATE_BROKER_ORDER', clientOrderId });
+    } finally { this.releaseLock(); }
+  }
+
+  _brokerExecutionUpdates(execution, receipt) {
+    if (!execution) return {};
+    const order = this.state.brokerOrders[execution.clientOrderId];
+    return { brokerOrders: { ...this.state.brokerOrders, [execution.clientOrderId]: {
+      ...order,
+      appliedQuantity: execution.cumulativeQuantity,
+      appliedNotional: execution.cumulativeNotional,
+      appliedFee: execution.cumulativeFee,
+      receipts: [...order.receipts, { ...receipt, fillId: execution.fillId,
+        executionEvidence: execution }],
+    } } };
+  }
+
   async openPosition(size, price, context = {}) {
     const identityMissing = [];
     const cleanIdentityText = (value, field) => {
@@ -1224,7 +1277,7 @@ class StateManager {
 
     // FIX 2026-03-28: Per-trade equity accounting.
     // Entry fee calculated upfront through the config-owned fee model.
-    const entryFee = FeeModel.fromTradingConfig().calculateOrderFee({
+    const entryFee = context.brokerExecution ? context.brokerExecution.fee : FeeModel.fromTradingConfig().calculateOrderFee({
       notionalUsd: usdCost,
       quantity: context.entryOrderQuantity,
       side: 'entry',
@@ -1331,6 +1384,36 @@ class StateManager {
     let result;
     await this.acquireLock();
     try {
+      if (context.brokerExecution) {
+        const execution = context.brokerExecution;
+        const order = this.state.brokerOrders?.[execution.clientOrderId];
+        if (!order || order.appliedQuantity !== execution.previousQuantity) {
+          return { success: false, reason: 'broker_execution_progress_changed', error: 'Broker execution must be reconciled again before accounting' };
+        }
+        const existing = this.state.activeTrades.get(tradeId);
+        if (existing) {
+          const nextTrade = {
+            ...existing,
+            size: existing.size + size, sizeUsd: existing.sizeUsd + size,
+            entryOrderQuantity: execution.cumulativeQuantity,
+            remainingOrderQuantity: existing.remainingOrderQuantity + context.entryOrderQuantity,
+            entryPrice: execution.cumulativeNotional / execution.cumulativeQuantity,
+            price: execution.cumulativeNotional / execution.cumulativeQuantity,
+            entryFee: existing.entryFee + entryFee,
+            brokerExecution: execution,
+          };
+          const activeTrades = new Map(this.state.activeTrades);
+          activeTrades.set(tradeId, nextTrade);
+          const result = this._applyStateUpdatesLocked({
+            activeTrades,
+            position: this._getActiveTradeSignedExposureUsd(activeTrades),
+            inPosition: this._getActiveTradeExposureUsd(activeTrades),
+            realizedPnL: this.state.realizedPnL - entryFee,
+            ...this._brokerExecutionUpdates(execution, { type: 'entry', trade: nextTrade }),
+          }, { action: 'APPLY_ENTRY_EXECUTION_FILL', fillId: execution.fillId, orderId: tradeId });
+          return { ...result, entryIncrement: true };
+        }
+      }
       if (this.state.position > 0) {
         console.warn('[StateManager] Already in position, adding to it');
       }
@@ -1408,6 +1491,7 @@ class StateManager {
         tradeCount: this.state.tradeCount + 1,
         dailyTradeCount: this.state.dailyTradeCount + 1
       };
+      Object.assign(updates, this._brokerExecutionUpdates(context.brokerExecution, { type: 'entry', trade }));
 
       result = this._applyStateUpdatesLocked(updates, { action: 'OPEN_POSITION', price, size, ...context });
     } finally {
@@ -3441,6 +3525,12 @@ class StateManager {
 
     await this.acquireLock();
     try {
+      if (fill.brokerExecution) {
+        const order = this.state.brokerOrders?.[fill.brokerExecution.clientOrderId];
+        if (!order || order.appliedQuantity !== fill.brokerExecution.previousQuantity) {
+          return invalidFill('Broker execution progress changed; read the original order again');
+        }
+      }
       const trades = this.state.activeTrades;
       if (!(trades instanceof Map)) {
         throw new Error(`[${caller}] activeTrades container invariant failed: expected Map, got ${Object.prototype.toString.call(trades)}`);
@@ -3761,6 +3851,11 @@ class StateManager {
         totalPnL: this.state.totalPnL + pnl,
         lastTradeTime: confirmedAtMs,
         ...(closedTradeRecord ? { closedTrades: [...(this.state.closedTrades || []), closedTradeRecord] } : {}),
+        ...this._brokerExecutionUpdates(fill.brokerExecution, {
+          type: 'exit', trade, fill,
+          result: { fillId, tradeId, intentId, filledQuantity, remainingOrderQuantity: computedRemainingQuantity,
+            positionEffect, pnl, netRealizedResult },
+        }),
       };
 
       const result = this._applyStateUpdatesLocked(updates, {

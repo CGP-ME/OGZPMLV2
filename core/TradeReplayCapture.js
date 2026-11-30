@@ -141,6 +141,13 @@ class TradeReplayCapture {
     const entryPath = path.join(this.replayDir, `${id}.entry.json`);
     if (fs.existsSync(entryPath)) {
       const saved = JSON.parse(fs.readFileSync(entryPath, 'utf8'));
+      if (entryData.brokerExecution && saved.entry.brokerExecution
+          && entryData.brokerExecution.clientOrderId === saved.entry.brokerExecution.clientOrderId
+          && entryData.brokerExecution.cumulativeQuantity > saved.entry.brokerExecution.cumulativeQuantity) {
+        saved.entry.price = price;
+        saved.entry.brokerExecution = entryData.brokerExecution;
+        require('./AtomicWrite').writeJsonCompactAtomic(entryPath, saved);
+      }
       this.pendingEntries.set(id, saved);
       return saved;
     }
@@ -161,6 +168,7 @@ class TradeReplayCapture {
         // TRC-MED-01: ?? on numerics (preserve zero); ?? null on strings.
         // Replay is non-critical — null-propagate rather than throw.
         price,
+        ...(entryData.brokerExecution ? { brokerExecution: jsonCloneOrNull(entryData.brokerExecution) } : {}),
         confidence: finiteNumberOrNull(entryData.confidence),
         regime: nonEmptyStringOrNull(entryData.regime),
         patterns: Array.isArray(entryData.patterns) ? entryData.patterns.map(p => ({

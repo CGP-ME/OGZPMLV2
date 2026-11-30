@@ -36,6 +36,7 @@ class AlpacaAdapter extends IBrokerAdapter {
     constructor(config = {}) {
         super();
         this.config = config;
+        this.executionEvidenceVersion = 1;
         this.apiKey = config.apiKey;
         this.apiSecret = config.apiSecret;
         if (!this.apiKey) {
@@ -501,6 +502,7 @@ class AlpacaAdapter extends IBrokerAdapter {
                 type: price ? 'limit' : 'market',
                 time_in_force: options.timeInForce || ConfigLoader.getInternalsFileValue('broker.alpacaOrder.timeInForce')
             };
+            if (options.clientOrderId) orderData.client_order_id = options.clientOrderId;
 
             if (price) {
                 orderData.limit_price = price.toString();
@@ -517,20 +519,18 @@ class AlpacaAdapter extends IBrokerAdapter {
             }
 
             const requestUrl = `${this.baseUrl}/v2/orders`;
-            const requestConfig = { headers: this._authHeaders() };
+            const requestConfig = { headers: this._authHeaders(), ...(options.signal ? { signal: options.signal } : {}) };
             brokerRequestAttempted = true;
             const response = await axios.post(requestUrl, orderData, requestConfig);
 
-            return {
-                orderId: response.data.id,
-                status: response.data.status,
-                symbol: response.data.symbol,
-                side: response.data.side,
-                price: parseFloat(response.data.limit_price || response.data.filled_avg_price || 0),
-                amount: parseFloat(response.data.qty)
-            };
+            return this._orderEvidence(response.data, 'alpaca:POST /v2/orders');
         } catch (error) {
             this._recordAuthFailureIfRelevant(error, 'rest-place-order');
+            if (error.response?.status === 422) {
+                return { success: false, reason: error.response.data?.message || 'alpaca_order_rejected',
+                    brokerRequestAttempted: true, unknownBrokerReceipt: false,
+                    clientOrderId: options.clientOrderId || null, brokerHttpStatus: 422 };
+            }
             const orderError = new Error(`[Alpaca] Failed to place ${side} order: ${error.response?.data?.message || error.message}`);
             orderError.code = error.code;
             orderError.brokerHttpStatus = error.response?.status;
@@ -540,10 +540,10 @@ class AlpacaAdapter extends IBrokerAdapter {
         }
     }
 
-    async cancelOrder(orderId) {
+    async cancelOrder(orderId, options = {}) {
         try {
             await axios.delete(`${this.baseUrl}/v2/orders/${orderId}`, {
-                headers: this._authHeaders()
+                headers: this._authHeaders(), ...(options.signal ? { signal: options.signal } : {})
             });
             return {
                 cancelled: true,
@@ -596,20 +596,60 @@ class AlpacaAdapter extends IBrokerAdapter {
         }
     }
 
-    async getOrderStatus(orderId) {
+    _orderEvidence(data, source) {
+        const numeric = value => !['number', 'string'].includes(typeof value) || String(value).trim() === ''
+            ? null : (Number.isFinite(Number(value)) ? Number(value) : null);
+        const orderQuantity = numeric(data?.qty);
+        const filledAmount = numeric(data?.filled_qty);
+        const fillPrice = numeric(data?.filled_avg_price);
+        const status = typeof data?.status === 'string' ? data.status : null;
+        const updatedAt = data?.filled_at || data?.updated_at;
+        const updatedAtMs = updatedAt ? Date.parse(updatedAt) : NaN;
+        return {
+            available: Boolean(data && typeof data.id === 'string' && data.id.trim()),
+            orderId: typeof data?.id === 'string' ? data.id : null,
+            clientOrderId: typeof data?.client_order_id === 'string' ? data.client_order_id : null,
+            symbol: typeof data?.symbol === 'string' ? data.symbol : null,
+            side: typeof data?.side === 'string' ? data.side : null,
+            status,
+            terminal: ['filled', 'canceled', 'expired', 'rejected'].includes(status),
+            orderQuantity,
+            amount: orderQuantity,
+            filledAmount,
+            remainingAmount: orderQuantity !== null && filledAmount !== null
+                ? orderQuantity - filledAmount : null,
+            fillPrice,
+            price: fillPrice,
+            filledNotional: filledAmount === 0 ? 0
+                : (filledAmount !== null && fillPrice !== null ? filledAmount * fillPrice : null),
+            brokerFee: null,
+            feeSource: 'not_supplied_by_order_endpoint',
+            eventTimeMs: Number.isFinite(updatedAtMs) ? updatedAtMs : null,
+            observedAtMs: Date.now(),
+            evidenceSource: source,
+            replacedBy: typeof data?.replaced_by === 'string' ? data.replaced_by : null,
+        };
+    }
+
+    async getOrderStatus(orderId, options = {}) {
         try {
-            const response = await axios.get(`${this.baseUrl}/v2/orders/${orderId}`, {
-                headers: this._authHeaders()
+            const requestPath = orderId
+                ? `/v2/orders/${encodeURIComponent(orderId)}`
+                : '/v2/orders:by_client_order_id';
+            const response = await axios.get(`${this.baseUrl}${requestPath}`, {
+                headers: this._authHeaders(),
+                ...(orderId ? {} : { params: { client_order_id: options.clientOrderId } }),
+                ...(options.signal ? { signal: options.signal } : {}),
             });
-            return {
-                orderId: response.data.id,
-                status: response.data.status,
-                filledAmount: parseFloat(response.data.filled_qty || 0),
-                remainingAmount: parseFloat(response.data.qty) - parseFloat(response.data.filled_qty || 0)
-            };
+            return this._orderEvidence(response.data, `alpaca:GET ${requestPath}`);
         } catch (error) {
             this._recordAuthFailureIfRelevant(error, 'rest-order-status');
-            throw new Error(`[Alpaca] Failed to get order status: ${error.message}`);
+            const reason = `[Alpaca] Order evidence unavailable: ${error.message}`;
+            console.error(reason);
+            return { available: false, error: reason, orderId,
+                clientOrderId: options.clientOrderId || null,
+                httpStatus: error.response?.status || null,
+                evidenceSource: 'alpaca:GET order', observedAtMs: Date.now() };
         }
     }
 

@@ -1,0 +1,325 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[Narrator] Enabled mode=USER seed=ogzprime…
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[StateManager] No persisted state; initialized configured starting balance $10000
+[Alpaca] Paper trading mode
+[OrderRouter] Initialized
+[OrderRouter] TSLA -> alpaca
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+[ECM-FINAL] EMASMACrossover → SL%=-0.50 TP%=1.00 Trail%=0.80 (signal had SL%=undefined TP%=undefined)
+[StateManager] State saved to disk
+[OrderRouter] Routing buy 10 TSLA -> alpaca traceId=fixture-trace
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: fixture-order-1
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for BUY
+CP5: BEFORE BUY - Position: 0, Balance: $10000
+[TRADE-RECEIPT] $404.00 / $10000.00 = 4.0% of account equity | Conf: 80% | Confluence: 1x | Strategy: EMASMACrossover
+[ORCHESTRATOR-ENTRY] Winner: EMASMACrossover | Sizing: 1x | SL=-0.5%, TP=1%
+[StateManager] Opening LONG position:
+   Size: $404.00 USD
+   Price: $101
+   USD Cost: $404.00
+   Direction: long
+   Current Balance: $10000
+[StateManager] Added trade fixture-order-1 to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=long entryFee=0.0000 realizedPnL=0
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-A - LONG, conviction Peak, Tight/Standard risk frame.
+CP6: AFTER BUY - Position: 404, Balance: $10000 (spent $404)
+[OrderExecutor] dashboard trade broadcast skipped: socket missing
+[2026-11-30 15:33:06] TRADE: BUY 404 TSLA @ $101
+   └─ Value: $404.00 | Fees: $0.0000
+   └─ Reason: Signal-based entry
+   └─ Confidence: 80%
+BUY executed: fixture-order-1 | Size: $404.00
+
+[TradeJournal] No existing ledger found, starting fresh
+[TradeJournal] initialized | 0 historical trades loaded | Balance: $10000.00
+[TradeReplayCapture] initialized
+[TradeJournal] ENTRY logged: BUY size=404.000000 @ $101.00 | Conf: 80% | Regime: null
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State loaded from disk
+[StateManager] Active trades restored: 1 trades
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+[StateManager] State saved to disk
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: fixture-order-1
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for BUY
+CP5: BEFORE BUY - Position: 404, Balance: $10000
+[TRADE-RECEIPT] $616.00 / $10000.00 = 6.2% of account equity | Conf: 80% | Confluence: 1x | Strategy: EMASMACrossover
+[ORCHESTRATOR-ENTRY] Winner: EMASMACrossover | Sizing: 1x | SL=-0.5%, TP=1%
+[StateManager] State saved to disk
+[TradeJournalBridge] trade_entry_recording_exception: synthetic incremental journal append failure
+[TradeJournalBridge] journal persistence failed 1 consecutive time(s): synthetic incremental journal append failure
+[StateManager] State saved to disk
+[StateManager] State loaded from disk
+[StateManager] Active trades restored: 1 trades
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+[StateManager] State saved to disk
+TradeJournal: Rebuilt from ledger — 0 completed trades, 1 open positions
+[TradeJournal] initialized | 0 historical trades loaded | Balance: $10000.00
+[ECM-FINAL] EMASMACrossover → SL%=-0.50 TP%=1.00 Trail%=0.80 (signal had SL%=undefined TP%=undefined)
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[OrderRouter] Routing sell 10 TSLA -> alpaca traceId=fixture-trace
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: fixture-order-2
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for SELL
+CP7: SELL PATH - Position: 1020, Balance: $10000
+Trade closed: PASS 7.84% | Hold: 0.0min
+[StateManager] State saved to disk
+CP8: SELL COMPLETE - New Balance: $10000 (received $408.00, P&L: $32.00)
+[OrderExecutor] dashboard trade broadcast skipped: socket missing
+[2026-11-30 15:33:06] TRADE: SELL 408 TSLA @ $110
+   └─ Value: $408.00 | Fees: $0.0000
+   └─ Reason: fixture_exit
+   └─ Confidence: 80%
+[2026-11-30 15:33:06] 💭 DECISION EXPLANATION:
+   └─ Decision: SELL
+   └─ Why: Closed position at $110.00 after 0.0 minutes. Profit of 7.84% ($32.00).
+   └─ Factors:
+      • Entry: $102.00
+      • Exit: $110.00
+      • Hold time: 0.0 min
+      • RSI at exit: 50.0
+Pattern learning skipped: EMASMACrossover -> 7.84% (no entry features)
+SELL executed: fixture-order-2 | Size: $408.00
+
+[TradeJournal] EXIT logged: WIN BUY | P&L: $32.00 (+7.84%) | Reason: fixture_exit | Hold: 0s
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State loaded from disk
+[StateManager] Active trades restored: 1 trades
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+[StateManager] State saved to disk
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: fixture-order-2
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for SELL
+CP7: SELL PATH - Position: 612, Balance: $10000
+Trade closed: PASS 11.11% | Hold: 0.0min
+[StateManager] State saved to disk
+CP8: SELL COMPLETE - New Balance: $10000 (received $612.00, P&L: $68.00)
+[OrderExecutor] dashboard trade broadcast skipped: socket missing
+[2026-11-30 15:33:06] TRADE: SELL 612 TSLA @ $113.33333333333333
+   └─ Value: $612.00 | Fees: $0.0000
+   └─ Reason: fixture_exit
+   └─ Confidence: 80%
+[2026-11-30 15:33:06] 💭 DECISION EXPLANATION:
+   └─ Decision: SELL
+   └─ Why: Closed position at $113.33 after 0.0 minutes. Profit of 11.11% ($68.00).
+   └─ Factors:
+      • Entry: $102.00
+      • Exit: $113.33
+      • Hold time: 0.0 min
+      • RSI at exit: 50.0
+Pattern learning skipped: EMASMACrossover -> 11.11% (no entry features)
+SELL executed: fixture-order-2 | Size: $612.00
+
+[TradeJournal] EXIT logged: WIN BUY | P&L: $68.00 (+11.11%) | Reason: fixture_exit | Hold: 0s
+[TradeReplayCapture] Replay saved: fixture-order-1 (0 candles)
+Trade closed replay saved; notification pushed
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[ECM-FINAL] EMASMACrossover → SL%=-0.50 TP%=1.00 Trail%=0.80 (signal had SL%=undefined TP%=undefined)
+[StateManager] State saved to disk
+[OrderRouter] Routing buy 10 TSLA -> alpaca traceId=fixture-trace
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[ECM-FINAL] EMASMACrossover → SL%=-0.50 TP%=1.00 Trail%=0.80 (signal had SL%=undefined TP%=undefined)
+[StateManager] State saved to disk
+[OrderRouter] Routing buy 10 TSLA -> alpaca traceId=fixture-trace
+[StateManager] State saved to disk
+[ECM-FINAL] EMASMACrossover → SL%=-0.50 TP%=1.00 Trail%=0.80 (signal had SL%=undefined TP%=undefined)
+[StateManager] State saved to disk
+[OrderRouter] Routing sell 10 TSLA -> alpaca traceId=fixture-trace
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[BROKER-EXECUTION] TSLA bf87fef0-113a-4b00-a85c-739086abb92f: broker_order_scope_mismatch; original order remains reserved for reconciliation
+[StateManager] State saved to disk
+[Alpaca] Order evidence unavailable: synthetic broker read unavailable
+[BROKER-EXECUTION] TSLA bf87fef0-113a-4b00-a85c-739086abb92f: [Alpaca] Order evidence unavailable: synthetic broker read unavailable ([Alpaca] Order evidence unavailable: synthetic broker read unavailable); original order remains reserved for reconciliation
+[StateManager] State saved to disk
+[BROKER-EXECUTION] TSLA bf87fef0-113a-4b00-a85c-739086abb92f: broker_execution_identity_mismatch; original order remains reserved for reconciliation
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: fixture-order-5
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for SELL_SHORT
+[CP5-SHORT] BEFORE SHORT - Position: 0, Balance: $10000
+[TRADE-RECEIPT] SHORT $309.00 / $10000.00 = 3.1% of account equity | Conf: 80% | Confluence: 1x | Strategy: EMASMACrossover
+[ORCHESTRATOR-ENTRY] SHORT Winner: EMASMACrossover | Sizing: 1x | SL=-0.5%, TP=1%
+[StateManager] Opening SHORT position:
+   Size: $309.00 USD
+   Price: $103
+   USD Cost: $309.00
+   Direction: short
+   Current Balance: $10000
+[StateManager] Added trade fixture-order-5 to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=short entryFee=0.0000 realizedPnL=100
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-A - SHORT, conviction Peak, Tight/Standard risk frame.
+CP6-SHORT: AFTER SHORT - Position: -309, Balance: $10000
+[OrderExecutor] dashboard trade broadcast skipped: socket missing
+[2026-11-30 15:33:06] TRADE: SELL_SHORT 309 TSLA @ $103
+   └─ Value: $309.00 | Fees: $0.0000
+   └─ Reason: Signal-based short entry
+   └─ Confidence: 80%
+SELL_SHORT executed: fixture-order-5 | Size: $309.00
+
+[TradeJournal] ENTRY logged: SELL_SHORT size=309.000000 @ $103.00 | Conf: 80% | Regime: null
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[ECM-FINAL] EMASMACrossover → SL%=-0.50 TP%=1.00 Trail%=0.80 (signal had SL%=undefined TP%=undefined)
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[OrderRouter] Routing buy 3 TSLA -> alpaca traceId=fixture-trace
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: fixture-order-6
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for COVER
+CP7-COVER: COVER PATH - Position: -309, Balance: $10000
+SHORT closed: PASS 2.91% | Hold: 0.0min
+[StateManager] State saved to disk
+CP8-COVER: COVER COMPLETE - New Balance: $10000 (P&L: $9.00)
+[OrderExecutor] dashboard trade broadcast skipped: socket missing
+[2026-11-30 15:33:06] TRADE: COVER 309 TSLA @ $100
+   └─ Value: $309.00 | Fees: $0.0000
+   └─ Reason: fixture_cover
+   └─ Confidence: 80%
+Pattern learning skipped: EMASMACrossover -> 2.91% (no entry features)
+COVER executed: fixture-order-6 | Size: $309.00
+
+[TradeJournal] EXIT logged: WIN SELL_SHORT | P&L: $9.00 (+2.91%) | Reason: fixture_cover | Hold: 0s
+[TradeReplayCapture] Replay saved: fixture-order-5 (0 candles)
+Trade closed replay saved; notification pushed
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[ECM-FINAL] EMASMACrossover → SL%=-0.50 TP%=1.00 Trail%=0.80 (signal had SL%=undefined TP%=undefined)
+[StateManager] State saved to disk
+[OrderRouter] Routing buy 2 TSLA -> alpaca traceId=fixture-trace
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: fixture-order-7
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for BUY
+CP5: BEFORE BUY - Position: 0, Balance: $10000
+[TRADE-RECEIPT] $198.00 / $10000.00 = 2.0% of account equity | Conf: 80% | Confluence: 1x | Strategy: EMASMACrossover
+[ORCHESTRATOR-ENTRY] Winner: EMASMACrossover | Sizing: 1x | SL=-0.5%, TP=1%
+[StateManager] Opening LONG position:
+   Size: $198.00 USD
+   Price: $99
+   USD Cost: $198.00
+   Direction: long
+   Current Balance: $10000
+[StateManager] Added trade fixture-order-7 to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=long entryFee=0.0000 realizedPnL=109
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-A - LONG, conviction Peak, Tight/Standard risk frame.
+CP6: AFTER BUY - Position: 198, Balance: $10000 (spent $198)
+[OrderExecutor] dashboard trade broadcast skipped: socket missing
+[2026-11-30 15:33:06] TRADE: BUY 198 TSLA @ $99
+   └─ Value: $198.00 | Fees: $0.0000
+   └─ Reason: Signal-based entry
+   └─ Confidence: 80%
+BUY executed: fixture-order-7 | Size: $198.00
+
+[TradeJournalBridge] trade_entry_recording_exception: synthetic journal disk failure
+[TradeJournalBridge] journal persistence failed 1 consecutive time(s): synthetic journal disk failure
+[StateManager] State saved to disk
+[StateManager] State loaded from disk
+[StateManager] Active trades restored: 1 trades
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+[TradeJournal] ENTRY logged: BUY size=198.000000 @ $99.00 | Conf: 80% | Regime: null
+[StateManager] State saved to disk
+[ECM-FINAL] EMASMACrossover → SL%=-0.50 TP%=1.00 Trail%=0.80 (signal had SL%=undefined TP%=undefined)
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[OrderRouter] Routing sell 2 TSLA -> alpaca traceId=fixture-trace
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: fixture-order-8
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for SELL
+CP7: SELL PATH - Position: 198, Balance: $10000
+Trade closed: PASS 11.11% | Hold: 0.0min
+[StateManager] State saved to disk
+CP8: SELL COMPLETE - New Balance: $10000 (received $99.00, P&L: $11.00)
+[OrderExecutor] dashboard trade broadcast skipped: socket missing
+[2026-11-30 15:33:06] TRADE: SELL 99 TSLA @ $110
+   └─ Value: $99.00 | Fees: $0.0000
+   └─ Reason: equal_fills
+   └─ Confidence: 80%
+[2026-11-30 15:33:06] 💭 DECISION EXPLANATION:
+   └─ Decision: SELL
+   └─ Why: Closed position at $110.00 after 0.0 minutes. Profit of 11.11% ($11.00).
+   └─ Factors:
+      • Entry: $99.00
+      • Exit: $110.00
+      • Hold time: 0.0 min
+      • RSI at exit: 50.0
+Pattern learning skipped: EMASMACrossover -> 11.11% (no entry features)
+SELL executed: fixture-order-8 | Size: $99.00
+
+[TradeJournal] EXIT logged: WIN BUY | P&L: $11.00 (+11.11%) | Reason: equal_fills | Hold: 0s
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: fixture-order-8
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for SELL
+CP7: SELL PATH - Position: 99, Balance: $10000
+Trade closed: PASS 11.11% | Hold: 0.0min
+[StateManager] State saved to disk
+CP8: SELL COMPLETE - New Balance: $10000 (received $99.00, P&L: $11.00)
+[OrderExecutor] dashboard trade broadcast skipped: socket missing
+[2026-11-30 15:33:07] TRADE: SELL 99 TSLA @ $110
+   └─ Value: $99.00 | Fees: $0.0000
+   └─ Reason: equal_fills
+   └─ Confidence: 80%
+[2026-11-30 15:33:07] 💭 DECISION EXPLANATION:
+   └─ Decision: SELL
+   └─ Why: Closed position at $110.00 after 0.0 minutes. Profit of 11.11% ($11.00).
+   └─ Factors:
+      • Entry: $99.00
+      • Exit: $110.00
+      • Hold time: 0.0 min
+      • RSI at exit: 50.0
+Pattern learning skipped: EMASMACrossover -> 11.11% (no entry features)
+SELL executed: fixture-order-8 | Size: $99.00
+
+[TradeJournal] EXIT logged: WIN BUY | P&L: $11.00 (+11.11%) | Reason: equal_fills | Hold: 0s
+[TradeReplayCapture] Replay saved: fixture-order-7 (0 candles)
+Trade closed replay saved; notification pushed
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[Alpaca] Order evidence unavailable: synthetic HTTP request aborted
+EXECUTION_PROOF_JSON={"acknowledgmentCreatesPosition":false,"sends":8,"entryQuantity":10,"entryPrice":102,"entryNotional":1020,"tradeCount":1,"entryEvents":["ENTRY","ENTRY_FILL"],"reloadPreservedStrategy":"EMASMACrossover","policyHash":"2eb24eb4727959104fcb16c2742d1aeabe1ffc62cff2411c292e60d4cb0f01c1","exitRows":[{"fillId":"fixture-order-2:4:440","size":408,"exitPrice":110,"pnl":32},{"fillId":"fixture-order-2:10:1120","size":612,"exitPrice":113.33333333333333,"pnl":68}],"realizedPnL":131,"lostReplyResolvedWithoutResend":true,"accountAndSymbolMismatchDoNotMutate":true,"shortPartialCancellationAndCoverVerified":true,"journalFailureDidNotGateTradingAndRecoveredReceipt":true,"incrementalJournalFailureRetainedReceiptAndRecovered":true,"overlappingExitCancellationPreservedAndApplied":true,"identicalExitLegsBothRecorded":true,"brokerReadCancellationReachesHttp":true,"pending":0}

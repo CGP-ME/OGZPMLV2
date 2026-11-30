@@ -1,0 +1,2 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+MONITOR_PROOF_JSON={"healthyExitsWhileReadPending":["cutoff","sync","exit:TSLA","exit:NVDA"],"brokerReadTrackedUntilSettlement":true,"sourceSha256":"a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8"}
