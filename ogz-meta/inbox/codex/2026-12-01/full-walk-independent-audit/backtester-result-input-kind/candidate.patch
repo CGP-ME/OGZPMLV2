@@ -1,0 +1,44 @@
+diff --git a/public/command-center.html b/public/command-center.html
+index ddae37e2..78dae2db 100644
+--- a/public/command-center.html
++++ b/public/command-center.html
+@@ -108,7 +108,7 @@
+     <div id="dropzone" class="dropzone">
+       <div class="dropzone-icon">📊</div>
+       <div class="dropzone-title">Drop CSV here</div>
+-      <div class="dropzone-sub">OGZPrime backtests · TradingView exports · MT4 reports · Any OHLCV</div>
++      <div class="dropzone-sub">OGZPrime results · TradingView signals · MT4 reports</div>
+       <div class="dropzone-sub mono" style="margin-top:12px">Auto-detects format</div>
+     </div>
+     <div id="format-info" class="format-info" style="display:none"></div>
+@@ -194,7 +194,8 @@
+       if (h.includes('strategy') && h.includes('netpnl') && h.includes('profitfactor') && h.includes('winrate')) return 'matrix';
+       if (h.includes('vah') && h.includes('val') && h.includes('long')) return 'tradingview';
+       if (h.includes('type') && h.includes('profit')) return 'mt4';
+-      return 'generic';
++      if (h.some(x => /pnl|profit|return/.test(x))) return 'generic';
++      return 'unsupported';
+     }
+ 
+     function parseCSV(text) {
+@@ -212,6 +213,9 @@
+     }
+ 
+     function processData(parsed) {
++      if (parsed.format === 'unsupported') return {
++        importError: 'This CSV is not a recognized trade-result or signal export. Raw OHLCV candles are market history, not trade results; replay them through the backtester before importing its results.'
++      };
+       if (parsed.format === 'ogzprime') return processOGZPrime(parsed.rows);
+       if (parsed.format === 'matrix') return processMatrixSweep(parsed.rows);
+       if (parsed.format === 'tradingview') return processTradingView(parsed.rows);
+@@ -763,6 +767,10 @@
+         document.getElementById('format-info').style.display = 'block';
+         document.getElementById('format-info').innerHTML = `Detected: <span style="color:${C.gold}">${parsed.format}</span> · ${parsed.rows.length} rows · ${parsed.headers.length} columns`;
+         const metrics = processData(parsed);
++        if (metrics?.importError) {
++          document.getElementById('format-info').textContent = metrics.importError;
++          return;
++        }
+         if (metrics) { state.data = metrics; saveRun(metrics); render(); }
+       };
+       reader.readAsText(file);

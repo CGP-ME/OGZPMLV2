@@ -1,0 +1,69 @@
+{
+  "atUtc": "2026-12-01T21:28:59.245041+00:00",
+  "artifacts": [
+    {
+      "path": "AUTHOR-FREEZE.json",
+      "sha256": "3ee842e0d387023e74cf6b4af0550a9440fcd3418ae12ae6fc9a51c793071f51",
+      "bytes": 2718
+    },
+    {
+      "path": "EVIDENCE-ADDENDUM.md",
+      "sha256": "97f37f64c2dc92901d91210b04dc014abf1f3695ffcb9701f5ba5eab5f7e78e9",
+      "bytes": 1002
+    },
+    {
+      "path": "capture-guarded.py",
+      "sha256": "831cc9bef65a56d17ed80be95d7a437330826076e577f0bf413714c4d907dc29",
+      "bytes": 1296
+    },
+    {
+      "path": "fixtures/observe-guarded.cjs",
+      "sha256": "d473f18169850553f33377cd4ab4628e187f4be9a9df1a2ffe8f38284f5b5d6d",
+      "bytes": 2960
+    },
+    {
+      "path": "run-baseline-guarded/command.json",
+      "sha256": "c0248698e628fbdb53bf76a7280b28454f31dae5ea3f760366caa8b6a9739347",
+      "bytes": 601
+    },
+    {
+      "path": "run-baseline-guarded/receipt.json",
+      "sha256": "9436c2e57be3351b967e94322fa9b29954890b7bf6949a4229bbdf430b02a9b7",
+      "bytes": 631
+    },
+    {
+      "path": "run-baseline-guarded/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "run-baseline-guarded/stdout.log",
+      "sha256": "28ddb7a629c4fe6448e5dac92c05b2c7934cebf5fd8a13f3e25a0923bee3b80d",
+      "bytes": 13845
+    },
+    {
+      "path": "run-candidate-guarded/command.json",
+      "sha256": "b0f8cdb570684f2a704dc173e867c806dad66885d4fde53ac964a1b51174754d",
+      "bytes": 602
+    },
+    {
+      "path": "run-candidate-guarded/receipt.json",
+      "sha256": "39594f52f107d6dd68e338569809157a3c41f7e4706210e7e70a01c924fc07bb",
+      "bytes": 631
+    },
+    {
+      "path": "run-candidate-guarded/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "run-candidate-guarded/stdout.log",
+      "sha256": "9b09812edd843853c162e90f2f473550a2af58c4173a6ca56fab191727faef0c",
+      "bytes": 9708
+    }
+  ],
+  "originalFreezePreserved": true,
+  "sourceSha256": "a4c7017d0516dc1d4e89c9d4294ba0b1a3f60738e2fe0fe079128a53adfd4132",
+  "pm2Actions": false,
+  "publicRouteObserved": false
+}

@@ -1,0 +1,1308 @@
+{
+  "created_utc": "2026-12-01T21:44:12.659069+00:00",
+  "question": "How can Command Center's candidate CSV format admission and its save-result path fail or cost money?",
+  "sequence": "Two independent source conclusions frozen and parent-verified before author evidence release. This read-only evidence assessment followed release; source freezes remain immutable.",
+  "final_source": {
+    "path": "public/command-center.html",
+    "blob": "98831be8ed9e9a7d6be0bcca5e35da162d25a75a",
+    "sha256": "f04a5c2a895fc07b4861bc0d179782443c7dfcea477958eecf8d90bc8a8f5021"
+  },
+  "source_freeze_preservation": [
+    {
+      "path": "SOURCE-FREEZE.json",
+      "sha256": "103198d12ff57096de00853f7c83d7bdfd18ea7718138b3beed34b60869ad9da",
+      "all_frozen_artifacts_unchanged": true
+    },
+    {
+      "path": "SOURCE-FREEZE-02.json",
+      "sha256": "60d18171a25b179a810e25896702a37a9fd888b7a53059ecacd370f8897c3583",
+      "all_frozen_artifacts_unchanged": true
+    }
+  ],
+  "author_manifest_checks": [
+    {
+      "path": "AUTHOR-FREEZE.json",
+      "sha256": "3ee842e0d387023e74cf6b4af0550a9440fcd3418ae12ae6fc9a51c793071f51",
+      "artifact_count": 17,
+      "hash_and_size_mismatches": 0,
+      "checked_paths": [
+        "BASELINE.json",
+        "MANIFEST.md",
+        "README.md",
+        "SOURCE-PIN.json",
+        "candidate.patch",
+        "capture.py",
+        "fixtures/baseline.html",
+        "fixtures/browser.cjs",
+        "fixtures/observe.cjs",
+        "run-baseline/command.json",
+        "run-baseline/receipt.json",
+        "run-baseline/stderr.log",
+        "run-baseline/stdout.log",
+        "run-candidate/command.json",
+        "run-candidate/receipt.json",
+        "run-candidate/stderr.log",
+        "run-candidate/stdout.log"
+      ]
+    },
+    {
+      "path": "AUTHOR-FINAL-FREEZE.json",
+      "sha256": "d3f4a3d1dac61174994c23bbbfd32e76377fc417af2ca1c4aea8f4bbe7dbab5c",
+      "artifact_count": 12,
+      "hash_and_size_mismatches": 0,
+      "checked_paths": [
+        "AUTHOR-FREEZE.json",
+        "EVIDENCE-ADDENDUM.md",
+        "capture-guarded.py",
+        "fixtures/observe-guarded.cjs",
+        "run-baseline-guarded/command.json",
+        "run-baseline-guarded/receipt.json",
+        "run-baseline-guarded/stderr.log",
+        "run-baseline-guarded/stdout.log",
+        "run-candidate-guarded/command.json",
+        "run-candidate-guarded/receipt.json",
+        "run-candidate-guarded/stderr.log",
+        "run-candidate-guarded/stdout.log"
+      ]
+    },
+    {
+      "path": "AUTHOR-FREEZE-02.json",
+      "sha256": "c1d75bbf388802ca17fc22557b5cbd5716e186eb413a43e24b36c367a5e36706",
+      "artifact_count": 16,
+      "hash_and_size_mismatches": 0,
+      "checked_paths": [
+        "AUTHOR-FREEZE.json",
+        "AUTHOR-FINAL-FREEZE.json",
+        "REVISION-02-RESULTS.md",
+        "SOURCE-PIN-02.json",
+        "CANDIDATE-02.patch",
+        "fixtures/baseline-bars.html",
+        "fixtures/observe-bars.cjs",
+        "capture-bars.py",
+        "run-baseline-bars/command.json",
+        "run-baseline-bars/receipt.json",
+        "run-baseline-bars/stderr.log",
+        "run-baseline-bars/stdout.log",
+        "run-candidate-bars/command.json",
+        "run-candidate-bars/receipt.json",
+        "run-candidate-bars/stderr.log",
+        "run-candidate-bars/stdout.log"
+      ]
+    }
+  ],
+  "unique_author_files_including_manifests": 45,
+  "author_read_ledger": [
+    {
+      "path": "AUTHOR-FINAL-FREEZE.json",
+      "sha256": "d3f4a3d1dac61174994c23bbbfd32e76377fc417af2ca1c4aea8f4bbe7dbab5c",
+      "bytes": 2204,
+      "lines": 69,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          69
+        ]
+      ]
+    },
+    {
+      "path": "AUTHOR-FREEZE-02.json",
+      "sha256": "c1d75bbf388802ca17fc22557b5cbd5716e186eb413a43e24b36c367a5e36706",
+      "bytes": 2847,
+      "lines": 89,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          89
+        ]
+      ]
+    },
+    {
+      "path": "AUTHOR-FREEZE.json",
+      "sha256": "3ee842e0d387023e74cf6b4af0550a9440fcd3418ae12ae6fc9a51c793071f51",
+      "bytes": 2718,
+      "lines": 91,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          91
+        ]
+      ]
+    },
+    {
+      "path": "BASELINE.json",
+      "sha256": "6abd806f2281d059042612505066fc48fc77e5960b1e4e21575c05f5c8e2fab4",
+      "bytes": 588,
+      "lines": 8,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          8
+        ]
+      ]
+    },
+    {
+      "path": "CANDIDATE-02.patch",
+      "sha256": "bc856385fe73ae935696edf3d6a9ac3b36d41189435084c63f07c724ec151709",
+      "bytes": 2520,
+      "lines": 46,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          46
+        ]
+      ]
+    },
+    {
+      "path": "EVIDENCE-ADDENDUM.md",
+      "sha256": "97f37f64c2dc92901d91210b04dc014abf1f3695ffcb9701f5ba5eab5f7e78e9",
+      "bytes": 1002,
+      "lines": 5,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          5
+        ]
+      ]
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "908527ab2e590272f13aae89d1c60592575c2860e75dd3a52a9808b3135c3599",
+      "bytes": 704,
+      "lines": 5,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          5
+        ]
+      ]
+    },
+    {
+      "path": "README.md",
+      "sha256": "e3f1e137309f2896f8e40bdffe893a316ea8dd93574750019a81f7bbc295f494",
+      "bytes": 1975,
+      "lines": 9,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          9
+        ]
+      ]
+    },
+    {
+      "path": "REVISION-02-RESULTS.md",
+      "sha256": "559c784036511a6181fcbf06f69e9c52dd8a9c3c6f34b83af4e43e43d4113073",
+      "bytes": 4104,
+      "lines": 25,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          25
+        ]
+      ]
+    },
+    {
+      "path": "SOURCE-PIN-02.json",
+      "sha256": "cd669ea6130380f1ae024a41ff9629382f14f55417fdf01440c288a7283b530b",
+      "bytes": 377,
+      "lines": 7,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          7
+        ]
+      ]
+    },
+    {
+      "path": "SOURCE-PIN.json",
+      "sha256": "686e0923c6e63e5fb7c6c1cbcfe4829ea8610f2f5cb16882b7397fc0dfaac5ab",
+      "bytes": 387,
+      "lines": 7,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          7
+        ]
+      ]
+    },
+    {
+      "path": "candidate.patch",
+      "sha256": "c998987cd172a98403dbd10cf75af007291e65e1a11de94e040ae7ba6c55bdf6",
+      "bytes": 2365,
+      "lines": 44,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          44
+        ]
+      ]
+    },
+    {
+      "path": "capture-bars.py",
+      "sha256": "628a7357bb7b4e6d3b5fea4c8ef0999cd5926ce80b12346ed7cc4d8e85fb7da9",
+      "bytes": 1295,
+      "lines": 17,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          17
+        ]
+      ]
+    },
+    {
+      "path": "capture-guarded.py",
+      "sha256": "831cc9bef65a56d17ed80be95d7a437330826076e577f0bf413714c4d907dc29",
+      "bytes": 1296,
+      "lines": 17,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          17
+        ]
+      ]
+    },
+    {
+      "path": "capture.py",
+      "sha256": "e1d4a794e95b4bbcce196156d81530422fa15aeeb680f28aca1254b2b4e67c8a",
+      "bytes": 1277,
+      "lines": 17,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          17
+        ]
+      ]
+    },
+    {
+      "path": "fixtures/baseline-bars.html",
+      "sha256": "a4c7017d0516dc1d4e89c9d4294ba0b1a3f60738e2fe0fe079128a53adfd4132",
+      "bytes": 48193,
+      "lines": 804,
+      "read_mode": "whole bytes for source-identity continuity; source behavior examined in frozen source phase, not a fresh full manual HTML read",
+      "manual_ranges": []
+    },
+    {
+      "path": "fixtures/baseline.html",
+      "sha256": "9c51fe1d7d9591a9b9e81f2c5d3708a23dea7f68f2db5788f354909f828b70d0",
+      "bytes": 47720,
+      "lines": 796,
+      "read_mode": "whole bytes for source-identity continuity; source behavior examined in frozen source phase, not a fresh full manual HTML read",
+      "manual_ranges": []
+    },
+    {
+      "path": "fixtures/browser.cjs",
+      "sha256": "d9dde25cd048979d25e6d4e70821e04b5ce2430394c3f47f24af487e0b96fe7d",
+      "bytes": 2641,
+      "lines": 57,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          57
+        ]
+      ]
+    },
+    {
+      "path": "fixtures/observe-bars.cjs",
+      "sha256": "fb20c8832eced26529bd413a109587d0d94aa0799ce5144ad250c9609dd0132f",
+      "bytes": 2923,
+      "lines": 46,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          46
+        ]
+      ]
+    },
+    {
+      "path": "fixtures/observe-guarded.cjs",
+      "sha256": "d473f18169850553f33377cd4ab4628e187f4be9a9df1a2ffe8f38284f5b5d6d",
+      "bytes": 2960,
+      "lines": 47,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          47
+        ]
+      ]
+    },
+    {
+      "path": "fixtures/observe.cjs",
+      "sha256": "3df4f92a65bb387cbc3bafe7f5f139d6f089978e886bc78aeb745ba1088bc8bc",
+      "bytes": 2958,
+      "lines": 47,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          47
+        ]
+      ]
+    },
+    {
+      "path": "run-baseline-bars/command.json",
+      "sha256": "3b4c300a1cbb57066bd1e7fe6a8f1cf1b541da996bd2d8bf6521f5ffa287c1e3",
+      "bytes": 600,
+      "lines": 14,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          14
+        ]
+      ]
+    },
+    {
+      "path": "run-baseline-bars/receipt.json",
+      "sha256": "3ea66026c0c230220a1e876a78ce1c04f334b3a01ac487dee7bd32f599bebbf2",
+      "bytes": 633,
+      "lines": 13,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          13
+        ]
+      ]
+    },
+    {
+      "path": "run-baseline-bars/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "lines": 1,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "path": "run-baseline-bars/stdout.log",
+      "sha256": "24eb7683fc8487f89d5e65df508a43766d7791f8ad7544919f48319235ec9b1f",
+      "bytes": 12295,
+      "lines": 6,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          6
+        ]
+      ]
+    },
+    {
+      "path": "run-baseline-guarded/command.json",
+      "sha256": "c0248698e628fbdb53bf76a7280b28454f31dae5ea3f760366caa8b6a9739347",
+      "bytes": 601,
+      "lines": 14,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          14
+        ]
+      ]
+    },
+    {
+      "path": "run-baseline-guarded/receipt.json",
+      "sha256": "9436c2e57be3351b967e94322fa9b29954890b7bf6949a4229bbdf430b02a9b7",
+      "bytes": 631,
+      "lines": 13,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          13
+        ]
+      ]
+    },
+    {
+      "path": "run-baseline-guarded/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "lines": 1,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "path": "run-baseline-guarded/stdout.log",
+      "sha256": "28ddb7a629c4fe6448e5dac92c05b2c7934cebf5fd8a13f3e25a0923bee3b80d",
+      "bytes": 13845,
+      "lines": 7,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          7
+        ]
+      ]
+    },
+    {
+      "path": "run-baseline/command.json",
+      "sha256": "85ced2cafd7884733489d9a980328379d5d94d92d07275766b3d99d234889b1d",
+      "bytes": 585,
+      "lines": 14,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          14
+        ]
+      ]
+    },
+    {
+      "path": "run-baseline/receipt.json",
+      "sha256": "a97fb70538f1f64b77e1376c380e1fe6c91e4918073d6eb16019422ba40b013a",
+      "bytes": 623,
+      "lines": 13,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          13
+        ]
+      ]
+    },
+    {
+      "path": "run-baseline/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "lines": 1,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "path": "run-baseline/stdout.log",
+      "sha256": "28ddb7a629c4fe6448e5dac92c05b2c7934cebf5fd8a13f3e25a0923bee3b80d",
+      "bytes": 13845,
+      "lines": 7,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          7
+        ]
+      ]
+    },
+    {
+      "path": "run-candidate-bars/command.json",
+      "sha256": "694ec142342ffa6929611ddf8a23324138b4773363b4af34f1ba3adc8d1d8c9f",
+      "bytes": 601,
+      "lines": 14,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          14
+        ]
+      ]
+    },
+    {
+      "path": "run-candidate-bars/receipt.json",
+      "sha256": "89a32b7127434531dac35a06bab6cae894923fec689290c30c42e8c9c9ba530d",
+      "bytes": 633,
+      "lines": 13,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          13
+        ]
+      ]
+    },
+    {
+      "path": "run-candidate-bars/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "lines": 1,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "path": "run-candidate-bars/stdout.log",
+      "sha256": "c26f4fb860c2d3cd2e1b9a747ad99ec7c7505a87e932a536f65135f427d9d09a",
+      "bytes": 9209,
+      "lines": 6,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          6
+        ]
+      ]
+    },
+    {
+      "path": "run-candidate-guarded/command.json",
+      "sha256": "b0f8cdb570684f2a704dc173e867c806dad66885d4fde53ac964a1b51174754d",
+      "bytes": 602,
+      "lines": 14,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          14
+        ]
+      ]
+    },
+    {
+      "path": "run-candidate-guarded/receipt.json",
+      "sha256": "39594f52f107d6dd68e338569809157a3c41f7e4706210e7e70a01c924fc07bb",
+      "bytes": 631,
+      "lines": 13,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          13
+        ]
+      ]
+    },
+    {
+      "path": "run-candidate-guarded/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "lines": 1,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "path": "run-candidate-guarded/stdout.log",
+      "sha256": "9b09812edd843853c162e90f2f473550a2af58c4173a6ca56fab191727faef0c",
+      "bytes": 9708,
+      "lines": 7,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          7
+        ]
+      ]
+    },
+    {
+      "path": "run-candidate/command.json",
+      "sha256": "0864e9b0b5f5f1c12362d8772335a753ee83eb366f992081a104947b52c872fd",
+      "bytes": 586,
+      "lines": 14,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          14
+        ]
+      ]
+    },
+    {
+      "path": "run-candidate/receipt.json",
+      "sha256": "cb60a5533a6bfcd23607569def0c2bf953a4477400db7c18d4e3735a76444ba8",
+      "bytes": 623,
+      "lines": 13,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          13
+        ]
+      ]
+    },
+    {
+      "path": "run-candidate/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "lines": 1,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "path": "run-candidate/stdout.log",
+      "sha256": "9b09812edd843853c162e90f2f473550a2af58c4173a6ca56fab191727faef0c",
+      "bytes": 9708,
+      "lines": 7,
+      "read_mode": "complete numbered text read in evidence phase",
+      "manual_ranges": [
+        [
+          1,
+          7
+        ]
+      ]
+    }
+  ],
+  "baseline_identity_reconciliation": "BASELINE.json names older commit 0e4b45ce, while SOURCE-PIN and assignment name cbd102c8. The saved baseline HTML SHA matches the independently read cbd102c8 baseline bytes. The bars baseline is the first candidate, not the original repository baseline.",
+  "fixture_execution_analysis": {
+    "real_page_code": "browser.cjs:40-43 extracts the complete nonempty inline script, executes it without replacing page functions, and invokes DOMContentLoaded; line 46 invokes the actual registered drop listener.",
+    "simulated_interfaces": "browser.cjs supplies minimal DOM elements, synchronous FileReader, Map-backed localStorage and no real layout/network/external script execution.",
+    "observed_state": "Actual state.data, saved run count, stored metrics and import message after the drop callback; per-case assertions check rejected storage equality and an unrelated stored value.",
+    "render_scope": "Accepted callbacks execute actual render against shims. No raw generated dashboard HTML, visibility assertion, graphical screenshot or render-call counter is captured. Source establishes the rejected early return.",
+    "initial_guard_omission": "observe.cjs:2 requires but does not invoke require-isolation. Both initial commands still explicitly use scripts/test-isolated.py and print its notice. observe-guarded.cjs:2 and observe-bars.cjs:2 invoke the helper. Initial evidence preserved, not relabeled.",
+    "fresh_page_scope": "Every case begins with state.data null and an empty run list plus one unrelated stored value. No prior populated dashboard, old saved-result reopen, storage quota/error or concurrent read scenario is exercised."
+  },
+  "runs": [
+    {
+      "path": "run-baseline",
+      "source_sha256": "9c51fe1d7d9591a9b9e81f2c5d3708a23dea7f68f2db5788f354909f828b70d0",
+      "started_utc": "2026-12-01T21:22:23.554028+00:00",
+      "ended_utc": "2026-12-01T21:22:24.131108+00:00",
+      "exit_code": 0,
+      "completion_record": {
+        "event": "complete",
+        "stage": "baseline",
+        "cases": 6,
+        "proof": "Actual inline parser, drop callback, metrics, save and render with explicit DOM/FileReader/storage shims; not a graphical browser or replay."
+      },
+      "checks": {
+        "command_uses_isolation_launcher": true,
+        "stdout_matches_receipt": true,
+        "stderr_matches_receipt": true,
+        "fixtures_match_receipt": true,
+        "every_source_hash_matches_frozen_version": true,
+        "every_input_hash_matches_logged_csv": true,
+        "completion_count_matches": true,
+        "stored_data_matches_metrics": true,
+        "only_isolation_notice_on_stderr": true
+      },
+      "cases": [
+        {
+          "case": "raw-candles",
+          "input_sha256": "2e3cc8acff72fdd0ed80537d454eec380e6a9e749c62433dd8b5f86a4dfa3276",
+          "parsed_format": "generic",
+          "metrics_present": true,
+          "trade_count": 2,
+          "net_pnl": 0,
+          "saved_runs": 1,
+          "message": "Detected: <span style=\"color:#FFB800\">generic</span> \u00b7 2 rows \u00b7 6 columns",
+          "message_display": "block",
+          "metrics_and_stored_object_equal": true
+        },
+        {
+          "case": "raw-short-headers",
+          "input_sha256": "15871c3fc3de7af342c286545269f13c9ebed8a5a3bae8f906e8eaa201fd77d4",
+          "parsed_format": "generic",
+          "metrics_present": true,
+          "trade_count": 1,
+          "net_pnl": 0,
+          "saved_runs": 1,
+          "message": "Detected: <span style=\"color:#FFB800\">generic</span> \u00b7 1 rows \u00b7 6 columns",
+          "message_display": "block",
+          "metrics_and_stored_object_equal": true
+        },
+        {
+          "case": "unrelated-table",
+          "input_sha256": "c601f3e4920dc06c766f7c30665d16408371a067d72a287217c771e7fd746c21",
+          "parsed_format": "generic",
+          "metrics_present": true,
+          "trade_count": 1,
+          "net_pnl": 0,
+          "saved_runs": 1,
+          "message": "Detected: <span style=\"color:#FFB800\">generic</span> \u00b7 1 rows \u00b7 2 columns",
+          "message_display": "block",
+          "metrics_and_stored_object_equal": true
+        },
+        {
+          "case": "generic-results",
+          "input_sha256": "b79788ece06fb659805a484e2d615686951881d0d21f956b75ac71b242643b93",
+          "parsed_format": "generic",
+          "metrics_present": true,
+          "trade_count": 2,
+          "net_pnl": 0,
+          "saved_runs": 1,
+          "message": "Detected: <span style=\"color:#FFB800\">generic</span> \u00b7 2 rows \u00b7 5 columns",
+          "message_display": "block",
+          "metrics_and_stored_object_equal": true
+        },
+        {
+          "case": "mt4-results",
+          "input_sha256": "08ac246f8fa5d58464779ae3c724a3bca1d2f507901786c0756d507e1570d205",
+          "parsed_format": "mt4",
+          "metrics_present": true,
+          "trade_count": 1,
+          "net_pnl": 2,
+          "saved_runs": 1,
+          "message": "Detected: <span style=\"color:#FFB800\">mt4</span> \u00b7 1 rows \u00b7 5 columns",
+          "message_display": "block",
+          "metrics_and_stored_object_equal": true
+        },
+        {
+          "case": "native-results",
+          "input_sha256": "108421a61a3a04fdb3c69886429a075488b9874fd6ef2f11c26a4bd62fcf3fc4",
+          "parsed_format": "ogzprime",
+          "metrics_present": true,
+          "trade_count": 1,
+          "net_pnl": 0.9,
+          "saved_runs": 1,
+          "message": "Detected: <span style=\"color:#FFB800\">ogzprime</span> \u00b7 1 rows \u00b7 10 columns",
+          "message_display": "block",
+          "metrics_and_stored_object_equal": true
+        }
+      ]
+    },
+    {
+      "path": "run-candidate",
+      "source_sha256": "a4c7017d0516dc1d4e89c9d4294ba0b1a3f60738e2fe0fe079128a53adfd4132",
+      "started_utc": "2026-12-01T21:22:35.725918+00:00",
+      "ended_utc": "2026-12-01T21:22:36.378704+00:00",
+      "exit_code": 0,
+      "completion_record": {
+        "event": "complete",
+        "stage": "candidate",
+        "cases": 6,
+        "proof": "Actual inline parser, drop callback, metrics, save and render with explicit DOM/FileReader/storage shims; not a graphical browser or replay."
+      },
+      "checks": {
+        "command_uses_isolation_launcher": true,
+        "stdout_matches_receipt": true,
+        "stderr_matches_receipt": true,
+        "fixtures_match_receipt": true,
+        "every_source_hash_matches_frozen_version": true,
+        "every_input_hash_matches_logged_csv": true,
+        "completion_count_matches": true,
+        "stored_data_matches_metrics": true,
+        "only_isolation_notice_on_stderr": true
+      },
+      "cases": [
+        {
+          "case": "raw-candles",
+          "input_sha256": "2e3cc8acff72fdd0ed80537d454eec380e6a9e749c62433dd8b5f86a4dfa3276",
+          "parsed_format": "unsupported",
+          "metrics_present": false,
+          "trade_count": null,
+          "net_pnl": null,
+          "saved_runs": 0,
+          "message": "This CSV is not a recognized trade-result or signal export. Raw OHLCV candles are market history, not trade results; replay them through the backtester before importing its results.",
+          "message_display": "block",
+          "metrics_and_stored_object_equal": true
+        },
+        {
+          "case": "raw-short-headers",
+          "input_sha256": "15871c3fc3de7af342c286545269f13c9ebed8a5a3bae8f906e8eaa201fd77d4",
+          "parsed_format": "unsupported",
+          "metrics_present": false,
+          "trade_count": null,
+          "net_pnl": null,
+          "saved_runs": 0,
+          "message": "This CSV is not a recognized trade-result or signal export. Raw OHLCV candles are market history, not trade results; replay them through the backtester before importing its results.",
+          "message_display": "block",
+          "metrics_and_stored_object_equal": true
+        },
+        {
+          "case": "unrelated-table",
+          "input_sha256": "c601f3e4920dc06c766f7c30665d16408371a067d72a287217c771e7fd746c21",
+          "parsed_format": "unsupported",
+          "metrics_present": false,
+          "trade_count": null,
+          "net_pnl": null,
+          "saved_runs": 0,
+          "message": "This CSV is not a recognized trade-result or signal export. Raw OHLCV candles are market history, not trade results; replay them through the backtester before importing its results.",
+          "message_display": "block",
+          "metrics_and_stored_object_equal": true
+        },
+        {
+          "case": "generic-results",
+          "input_sha256": "b79788ece06fb659805a484e2d615686951881d0d21f956b75ac71b242643b93",
+          "parsed_format": "generic",
+          "metrics_present": true,
+          "trade_count": 2,
+          "net_pnl": 0,
+          "saved_runs": 1,
+          "message": "Detected: <span style=\"color:#FFB800\">generic</span> \u00b7 2 rows \u00b7 5 columns",
+          "message_display": "block",
+          "metrics_and_stored_object_equal": true
+        },
+        {
+          "case": "mt4-results",
+          "input_sha256": "08ac246f8fa5d58464779ae3c724a3bca1d2f507901786c0756d507e1570d205",
+          "parsed_format": "mt4",
+          "metrics_present": true,
+          "trade_count": 1,
+          "net_pnl": 2,
+          "saved_runs": 1,
+          "message": "Detected: <span style=\"color:#FFB800\">mt4</span> \u00b7 1 rows \u00b7 5 columns",
+          "message_display": "block",
+          "metrics_and_stored_object_equal": true
+        },
+        {
+          "case": "native-results",
+          "input_sha256": "108421a61a3a04fdb3c69886429a075488b9874fd6ef2f11c26a4bd62fcf3fc4",
+          "parsed_format": "ogzprime",
+          "metrics_present": true,
+          "trade_count": 1,
+          "net_pnl": 0.9,
+          "saved_runs": 1,
+          "message": "Detected: <span style=\"color:#FFB800\">ogzprime</span> \u00b7 1 rows \u00b7 10 columns",
+          "message_display": "block",
+          "metrics_and_stored_object_equal": true
+        }
+      ]
+    },
+    {
+      "path": "run-baseline-guarded",
+      "source_sha256": "9c51fe1d7d9591a9b9e81f2c5d3708a23dea7f68f2db5788f354909f828b70d0",
+      "started_utc": "2026-12-01T21:28:42.570430+00:00",
+      "ended_utc": "2026-12-01T21:28:43.310928+00:00",
+      "exit_code": 0,
+      "completion_record": {
+        "event": "complete",
+        "stage": "baseline",
+        "cases": 6,
+        "proof": "Actual inline parser, drop callback, metrics, save and render with explicit DOM/FileReader/storage shims; not a graphical browser or replay."
+      },
+      "checks": {
+        "command_uses_isolation_launcher": true,
+        "stdout_matches_receipt": true,
+        "stderr_matches_receipt": true,
+        "fixtures_match_receipt": true,
+        "every_source_hash_matches_frozen_version": true,
+        "every_input_hash_matches_logged_csv": true,
+        "completion_count_matches": true,
+        "stored_data_matches_metrics": true,
+        "only_isolation_notice_on_stderr": true
+      },
+      "cases": [
+        {
+          "case": "raw-candles",
+          "input_sha256": "2e3cc8acff72fdd0ed80537d454eec380e6a9e749c62433dd8b5f86a4dfa3276",
+          "parsed_format": "generic",
+          "metrics_present": true,
+          "trade_count": 2,
+          "net_pnl": 0,
+          "saved_runs": 1,
+          "message": "Detected: <span style=\"color:#FFB800\">generic</span> \u00b7 2 rows \u00b7 6 columns",
+          "message_display": "block",
+          "metrics_and_stored_object_equal": true
+        },
+        {
+          "case": "raw-short-headers",
+          "input_sha256": "15871c3fc3de7af342c286545269f13c9ebed8a5a3bae8f906e8eaa201fd77d4",
+          "parsed_format": "generic",
+          "metrics_present": true,
+          "trade_count": 1,
+          "net_pnl": 0,
+          "saved_runs": 1,
+          "message": "Detected: <span style=\"color:#FFB800\">generic</span> \u00b7 1 rows \u00b7 6 columns",
+          "message_display": "block",
+          "metrics_and_stored_object_equal": true
+        },
+        {
+          "case": "unrelated-table",
+          "input_sha256": "c601f3e4920dc06c766f7c30665d16408371a067d72a287217c771e7fd746c21",
+          "parsed_format": "generic",
+          "metrics_present": true,
+          "trade_count": 1,
+          "net_pnl": 0,
+          "saved_runs": 1,
+          "message": "Detected: <span style=\"color:#FFB800\">generic</span> \u00b7 1 rows \u00b7 2 columns",
+          "message_display": "block",
+          "metrics_and_stored_object_equal": true
+        },
+        {
+          "case": "generic-results",
+          "input_sha256": "b79788ece06fb659805a484e2d615686951881d0d21f956b75ac71b242643b93",
+          "parsed_format": "generic",
+          "metrics_present": true,
+          "trade_count": 2,
+          "net_pnl": 0,
+          "saved_runs": 1,
+          "message": "Detected: <span style=\"color:#FFB800\">generic</span> \u00b7 2 rows \u00b7 5 columns",
+          "message_display": "block",
+          "metrics_and_stored_object_equal": true
+        },
+        {
+          "case": "mt4-results",
+          "input_sha256": "08ac246f8fa5d58464779ae3c724a3bca1d2f507901786c0756d507e1570d205",
+          "parsed_format": "mt4",
+          "metrics_present": true,
+          "trade_count": 1,
+          "net_pnl": 2,
+          "saved_runs": 1,
+          "message": "Detected: <span style=\"color:#FFB800\">mt4</span> \u00b7 1 rows \u00b7 5 columns",
+          "message_display": "block",
+          "metrics_and_stored_object_equal": true
+        },
+        {
+          "case": "native-results",
+          "input_sha256": "108421a61a3a04fdb3c69886429a075488b9874fd6ef2f11c26a4bd62fcf3fc4",
+          "parsed_format": "ogzprime",
+          "metrics_present": true,
+          "trade_count": 1,
+          "net_pnl": 0.9,
+          "saved_runs": 1,
+          "message": "Detected: <span style=\"color:#FFB800\">ogzprime</span> \u00b7 1 rows \u00b7 10 columns",
+          "message_display": "block",
+          "metrics_and_stored_object_equal": true
+        }
+      ]
+    },
+    {
+      "path": "run-candidate-guarded",
+      "source_sha256": "a4c7017d0516dc1d4e89c9d4294ba0b1a3f60738e2fe0fe079128a53adfd4132",
+      "started_utc": "2026-12-01T21:28:43.416841+00:00",
+      "ended_utc": "2026-12-01T21:28:44.294441+00:00",
+      "exit_code": 0,
+      "completion_record": {
+        "event": "complete",
+        "stage": "candidate",
+        "cases": 6,
+        "proof": "Actual inline parser, drop callback, metrics, save and render with explicit DOM/FileReader/storage shims; not a graphical browser or replay."
+      },
+      "checks": {
+        "command_uses_isolation_launcher": true,
+        "stdout_matches_receipt": true,
+        "stderr_matches_receipt": true,
+        "fixtures_match_receipt": true,
+        "every_source_hash_matches_frozen_version": true,
+        "every_input_hash_matches_logged_csv": true,
+        "completion_count_matches": true,
+        "stored_data_matches_metrics": true,
+        "only_isolation_notice_on_stderr": true
+      },
+      "cases": [
+        {
+          "case": "raw-candles",
+          "input_sha256": "2e3cc8acff72fdd0ed80537d454eec380e6a9e749c62433dd8b5f86a4dfa3276",
+          "parsed_format": "unsupported",
+          "metrics_present": false,
+          "trade_count": null,
+          "net_pnl": null,
+          "saved_runs": 0,
+          "message": "This CSV is not a recognized trade-result or signal export. Raw OHLCV candles are market history, not trade results; replay them through the backtester before importing its results.",
+          "message_display": "block",
+          "metrics_and_stored_object_equal": true
+        },
+        {
+          "case": "raw-short-headers",
+          "input_sha256": "15871c3fc3de7af342c286545269f13c9ebed8a5a3bae8f906e8eaa201fd77d4",
+          "parsed_format": "unsupported",
+          "metrics_present": false,
+          "trade_count": null,
+          "net_pnl": null,
+          "saved_runs": 0,
+          "message": "This CSV is not a recognized trade-result or signal export. Raw OHLCV candles are market history, not trade results; replay them through the backtester before importing its results.",
+          "message_display": "block",
+          "metrics_and_stored_object_equal": true
+        },
+        {
+          "case": "unrelated-table",
+          "input_sha256": "c601f3e4920dc06c766f7c30665d16408371a067d72a287217c771e7fd746c21",
+          "parsed_format": "unsupported",
+          "metrics_present": false,
+          "trade_count": null,
+          "net_pnl": null,
+          "saved_runs": 0,
+          "message": "This CSV is not a recognized trade-result or signal export. Raw OHLCV candles are market history, not trade results; replay them through the backtester before importing its results.",
+          "message_display": "block",
+          "metrics_and_stored_object_equal": true
+        },
+        {
+          "case": "generic-results",
+          "input_sha256": "b79788ece06fb659805a484e2d615686951881d0d21f956b75ac71b242643b93",
+          "parsed_format": "generic",
+          "metrics_present": true,
+          "trade_count": 2,
+          "net_pnl": 0,
+          "saved_runs": 1,
+          "message": "Detected: <span style=\"color:#FFB800\">generic</span> \u00b7 2 rows \u00b7 5 columns",
+          "message_display": "block",
+          "metrics_and_stored_object_equal": true
+        },
+        {
+          "case": "mt4-results",
+          "input_sha256": "08ac246f8fa5d58464779ae3c724a3bca1d2f507901786c0756d507e1570d205",
+          "parsed_format": "mt4",
+          "metrics_present": true,
+          "trade_count": 1,
+          "net_pnl": 2,
+          "saved_runs": 1,
+          "message": "Detected: <span style=\"color:#FFB800\">mt4</span> \u00b7 1 rows \u00b7 5 columns",
+          "message_display": "block",
+          "metrics_and_stored_object_equal": true
+        },
+        {
+          "case": "native-results",
+          "input_sha256": "108421a61a3a04fdb3c69886429a075488b9874fd6ef2f11c26a4bd62fcf3fc4",
+          "parsed_format": "ogzprime",
+          "metrics_present": true,
+          "trade_count": 1,
+          "net_pnl": 0.9,
+          "saved_runs": 1,
+          "message": "Detected: <span style=\"color:#FFB800\">ogzprime</span> \u00b7 1 rows \u00b7 10 columns",
+          "message_display": "block",
+          "metrics_and_stored_object_equal": true
+        }
+      ]
+    },
+    {
+      "path": "run-baseline-bars",
+      "source_sha256": "a4c7017d0516dc1d4e89c9d4294ba0b1a3f60738e2fe0fe079128a53adfd4132",
+      "started_utc": "2026-12-01T21:34:32.666480+00:00",
+      "ended_utc": "2026-12-01T21:34:33.401469+00:00",
+      "exit_code": 0,
+      "completion_record": {
+        "event": "complete",
+        "stage": "baseline",
+        "cases": 5,
+        "proof": "Actual inline parser, drop callback, metrics, save and render with explicit DOM/FileReader/storage shims; not a graphical browser or replay."
+      },
+      "checks": {
+        "command_uses_isolation_launcher": true,
+        "stdout_matches_receipt": true,
+        "stderr_matches_receipt": true,
+        "fixtures_match_receipt": true,
+        "every_source_hash_matches_frozen_version": true,
+        "every_input_hash_matches_logged_csv": true,
+        "completion_count_matches": true,
+        "stored_data_matches_metrics": true,
+        "only_isolation_notice_on_stderr": true
+      },
+      "cases": [
+        {
+          "case": "candles-with-return",
+          "input_sha256": "8c8612ab9d7fe262bbcbaa55caaac91ef8bd9f325c47d6931b33cc66aa8a89c0",
+          "parsed_format": "generic",
+          "metrics_present": true,
+          "trade_count": 2,
+          "net_pnl": 0.03,
+          "saved_runs": 1,
+          "message": "Detected: <span style=\"color:#FFB800\">generic</span> \u00b7 2 rows \u00b7 7 columns",
+          "message_display": "block",
+          "metrics_and_stored_object_equal": true
+        },
+        {
+          "case": "short-candles-with-pnl",
+          "input_sha256": "7fed9807194cf79199342dbd0cb686fef5dcd13558e4db3379a3129c739f18b3",
+          "parsed_format": "generic",
+          "metrics_present": true,
+          "trade_count": 1,
+          "net_pnl": 1,
+          "saved_runs": 1,
+          "message": "Detected: <span style=\"color:#FFB800\">generic</span> \u00b7 1 rows \u00b7 7 columns",
+          "message_display": "block",
+          "metrics_and_stored_object_equal": true
+        },
+        {
+          "case": "generic-results",
+          "input_sha256": "b79788ece06fb659805a484e2d615686951881d0d21f956b75ac71b242643b93",
+          "parsed_format": "generic",
+          "metrics_present": true,
+          "trade_count": 2,
+          "net_pnl": 0,
+          "saved_runs": 1,
+          "message": "Detected: <span style=\"color:#FFB800\">generic</span> \u00b7 2 rows \u00b7 5 columns",
+          "message_display": "block",
+          "metrics_and_stored_object_equal": true
+        },
+        {
+          "case": "mt4-results",
+          "input_sha256": "08ac246f8fa5d58464779ae3c724a3bca1d2f507901786c0756d507e1570d205",
+          "parsed_format": "mt4",
+          "metrics_present": true,
+          "trade_count": 1,
+          "net_pnl": 2,
+          "saved_runs": 1,
+          "message": "Detected: <span style=\"color:#FFB800\">mt4</span> \u00b7 1 rows \u00b7 5 columns",
+          "message_display": "block",
+          "metrics_and_stored_object_equal": true
+        },
+        {
+          "case": "native-results",
+          "input_sha256": "108421a61a3a04fdb3c69886429a075488b9874fd6ef2f11c26a4bd62fcf3fc4",
+          "parsed_format": "ogzprime",
+          "metrics_present": true,
+          "trade_count": 1,
+          "net_pnl": 0.9,
+          "saved_runs": 1,
+          "message": "Detected: <span style=\"color:#FFB800\">ogzprime</span> \u00b7 1 rows \u00b7 10 columns",
+          "message_display": "block",
+          "metrics_and_stored_object_equal": true
+        }
+      ]
+    },
+    {
+      "path": "run-candidate-bars",
+      "source_sha256": "f04a5c2a895fc07b4861bc0d179782443c7dfcea477958eecf8d90bc8a8f5021",
+      "started_utc": "2026-12-01T21:34:33.475946+00:00",
+      "ended_utc": "2026-12-01T21:34:34.226670+00:00",
+      "exit_code": 0,
+      "completion_record": {
+        "event": "complete",
+        "stage": "candidate",
+        "cases": 5,
+        "proof": "Actual inline parser, drop callback, metrics, save and render with explicit DOM/FileReader/storage shims; not a graphical browser or replay."
+      },
+      "checks": {
+        "command_uses_isolation_launcher": true,
+        "stdout_matches_receipt": true,
+        "stderr_matches_receipt": true,
+        "fixtures_match_receipt": true,
+        "every_source_hash_matches_frozen_version": true,
+        "every_input_hash_matches_logged_csv": true,
+        "completion_count_matches": true,
+        "stored_data_matches_metrics": true,
+        "only_isolation_notice_on_stderr": true
+      },
+      "cases": [
+        {
+          "case": "candles-with-return",
+          "input_sha256": "8c8612ab9d7fe262bbcbaa55caaac91ef8bd9f325c47d6931b33cc66aa8a89c0",
+          "parsed_format": "unsupported",
+          "metrics_present": false,
+          "trade_count": null,
+          "net_pnl": null,
+          "saved_runs": 0,
+          "message": "This CSV is not a recognized trade-result or signal export. Raw OHLCV candles are market history, not trade results; replay them through the backtester before importing its results.",
+          "message_display": "block",
+          "metrics_and_stored_object_equal": true
+        },
+        {
+          "case": "short-candles-with-pnl",
+          "input_sha256": "7fed9807194cf79199342dbd0cb686fef5dcd13558e4db3379a3129c739f18b3",
+          "parsed_format": "unsupported",
+          "metrics_present": false,
+          "trade_count": null,
+          "net_pnl": null,
+          "saved_runs": 0,
+          "message": "This CSV is not a recognized trade-result or signal export. Raw OHLCV candles are market history, not trade results; replay them through the backtester before importing its results.",
+          "message_display": "block",
+          "metrics_and_stored_object_equal": true
+        },
+        {
+          "case": "generic-results",
+          "input_sha256": "b79788ece06fb659805a484e2d615686951881d0d21f956b75ac71b242643b93",
+          "parsed_format": "generic",
+          "metrics_present": true,
+          "trade_count": 2,
+          "net_pnl": 0,
+          "saved_runs": 1,
+          "message": "Detected: <span style=\"color:#FFB800\">generic</span> \u00b7 2 rows \u00b7 5 columns",
+          "message_display": "block",
+          "metrics_and_stored_object_equal": true
+        },
+        {
+          "case": "mt4-results",
+          "input_sha256": "08ac246f8fa5d58464779ae3c724a3bca1d2f507901786c0756d507e1570d205",
+          "parsed_format": "mt4",
+          "metrics_present": true,
+          "trade_count": 1,
+          "net_pnl": 2,
+          "saved_runs": 1,
+          "message": "Detected: <span style=\"color:#FFB800\">mt4</span> \u00b7 1 rows \u00b7 5 columns",
+          "message_display": "block",
+          "metrics_and_stored_object_equal": true
+        },
+        {
+          "case": "native-results",
+          "input_sha256": "108421a61a3a04fdb3c69886429a075488b9874fd6ef2f11c26a4bd62fcf3fc4",
+          "parsed_format": "ogzprime",
+          "metrics_present": true,
+          "trade_count": 1,
+          "net_pnl": 0.9,
+          "saved_runs": 1,
+          "message": "Detected: <span style=\"color:#FFB800\">ogzprime</span> \u00b7 1 rows \u00b7 10 columns",
+          "message_display": "block",
+          "metrics_and_stored_object_equal": true
+        }
+      ]
+    }
+  ],
+  "guarded_stdout_byte_identity": {
+    "baseline": true,
+    "candidate": true
+  },
+  "retained_format_equality": [
+    {
+      "case": "generic-results",
+      "all_six_runs_equal_for_fields": [
+        "csv",
+        "inputSha256",
+        "parsedFormat",
+        "data",
+        "storedData",
+        "savedRuns",
+        "message",
+        "messageDisplay"
+      ],
+      "equal": true,
+      "scope_note": "Does not compare generated localStorage index keys/timestamps or graphical rendering."
+    },
+    {
+      "case": "mt4-results",
+      "all_six_runs_equal_for_fields": [
+        "csv",
+        "inputSha256",
+        "parsedFormat",
+        "data",
+        "storedData",
+        "savedRuns",
+        "message",
+        "messageDisplay"
+      ],
+      "equal": true,
+      "scope_note": "Does not compare generated localStorage index keys/timestamps or graphical rendering."
+    },
+    {
+      "case": "native-results",
+      "all_six_runs_equal_for_fields": [
+        "csv",
+        "inputSha256",
+        "parsedFormat",
+        "data",
+        "storedData",
+        "savedRuns",
+        "message",
+        "messageDisplay"
+      ],
+      "equal": true,
+      "scope_note": "Does not compare generated localStorage index keys/timestamps or graphical rendering."
+    }
+  ],
+  "verification_limits": [
+    "No new execution by reviewer; raw evidence was reconciled only",
+    "Final revision directly executed two OHLC-with-outcome cases and three retained controls; earlier raw/no-outcome six-case set was not rerun on final source",
+    "No Matrix or TradingView sample was executed in these runs; precedence remains source evidence",
+    "No graphical browser, public HTTP route, real FileReader timing, file-picker flow, browser storage failure or old-record reopening acceptance",
+    "Generic result files with a full OHLC quartet and no earlier recognized signature are rejected; compatibility tradeoff source-only and explicitly accepted in author addendum",
+    "Remaining generic parser meaning, malformed numbers, CSV quoting, fee/balance assumptions and all recognized schemas remain uncertified",
+    "No PM2/service operation is not proof static HTML stayed inactive; public activation unobserved"
+  ],
+  "reviewer_actions": "Read-only filesystem and standard-library hashing/JSON reconciliation only. No git commands, runtime imports/tests/probes, providers or production writes in evidence phase. New writes confined to review directory.",
+  "verdict": "No blocking finding for the bounded revised input-kind admission/save path. Observed synthetic callback/storage behavior supports source resolution; broader importer and browser acceptance remain explicitly incomplete."
+}

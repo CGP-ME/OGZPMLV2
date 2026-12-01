@@ -1,0 +1,82 @@
+--- cbd102c8cf1d114942a49f08e66f9479961269f8:public/command-center.html
++++ 78dae2db479df36c90eca88b550c927d949eee99:public/command-center.html
+@@ -103,17 +103,17 @@
+   <div id="landing" class="landing">
+     <div class="logo">
+       <div class="logo-text"><span class="logo-gold">OGZ</span><span class="logo-red">Prime</span></div>
+       <div class="logo-sub">Command Center</div>
+     </div>
+     <div id="dropzone" class="dropzone">
+       <div class="dropzone-icon">📊</div>
+       <div class="dropzone-title">Drop CSV here</div>
+-      <div class="dropzone-sub">OGZPrime backtests · TradingView exports · MT4 reports · Any OHLCV</div>
++      <div class="dropzone-sub">OGZPrime results · TradingView signals · MT4 reports</div>
+       <div class="dropzone-sub mono" style="margin-top:12px">Auto-detects format</div>
+     </div>
+     <div id="format-info" class="format-info" style="display:none"></div>
+     <div id="saved-runs" class="saved-runs" style="display:none">
+       <div class="saved-label">Saved Runs</div>
+       <div id="runs-list"></div>
+     </div>
+   </div>
+@@ -189,17 +189,18 @@
+       const h = headers.map(x => x.toLowerCase().trim());
+       if (h.includes('trade_number') && h.includes('entry_price')) return 'ogzprime';
+       // CHANGE 2026-04-22: matrix-sweep leaderboards (tools/matrix-sweep.js).
+       // Each row is a full backtest with aggregate stats — NOT a single trade.
+       // Detect early so we don't misread them as individual trades.
+       if (h.includes('strategy') && h.includes('netpnl') && h.includes('profitfactor') && h.includes('winrate')) return 'matrix';
+       if (h.includes('vah') && h.includes('val') && h.includes('long')) return 'tradingview';
+       if (h.includes('type') && h.includes('profit')) return 'mt4';
+-      return 'generic';
++      if (h.some(x => /pnl|profit|return/.test(x))) return 'generic';
++      return 'unsupported';
+     }
+ 
+     function parseCSV(text) {
+       const sep = text.indexOf('\t') > -1 && text.indexOf(',') === -1 ? '\t' : ',';
+       const lines = text.trim().split('\n');
+       const headers = lines[0].split(sep).map(h => h.trim().replace(/^["']|["']$/g, ''));
+       const format = detectFormat(headers);
+       const rows = lines.slice(1).filter(l => l.trim()).map(line => {
+@@ -207,16 +208,19 @@
+         const obj = {};
+         headers.forEach((h, i) => obj[h] = vals[i] || '');
+         return obj;
+       });
+       return { format, headers, rows };
+     }
+ 
+     function processData(parsed) {
++      if (parsed.format === 'unsupported') return {
++        importError: 'This CSV is not a recognized trade-result or signal export. Raw OHLCV candles are market history, not trade results; replay them through the backtester before importing its results.'
++      };
+       if (parsed.format === 'ogzprime') return processOGZPrime(parsed.rows);
+       if (parsed.format === 'matrix') return processMatrixSweep(parsed.rows);
+       if (parsed.format === 'tradingview') return processTradingView(parsed.rows);
+       return processGeneric(parsed.rows, parsed.headers);
+     }
+ 
+     // CHANGE 2026-04-22: matrix-sweep leaderboard format.
+     // Each row is a completed backtest with aggregate stats — we render these
+@@ -758,16 +762,20 @@
+     // Event handlers
+     function handleFile(file) {
+       const reader = new FileReader();
+       reader.onload = e => {
+         const parsed = parseCSV(e.target.result);
+         document.getElementById('format-info').style.display = 'block';
+         document.getElementById('format-info').innerHTML = `Detected: <span style="color:${C.gold}">${parsed.format}</span> · ${parsed.rows.length} rows · ${parsed.headers.length} columns`;
+         const metrics = processData(parsed);
++        if (metrics?.importError) {
++          document.getElementById('format-info').textContent = metrics.importError;
++          return;
++        }
+         if (metrics) { state.data = metrics; saveRun(metrics); render(); }
+       };
+       reader.readAsText(file);
+     }
+ 
+     // Init
+     document.addEventListener('DOMContentLoaded', () => {
+       renderSavedRuns();

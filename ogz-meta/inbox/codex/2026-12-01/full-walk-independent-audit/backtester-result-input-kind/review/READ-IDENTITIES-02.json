@@ -1,0 +1,80 @@
+{
+  "created_utc": "2026-12-01T21:37:05.860319+00:00",
+  "phase": "revision 02 source-only follow-up before author evidence",
+  "question": "How can Command Center's candidate CSV format admission and its save-result path fail or cost money?",
+  "source_path": "public/command-center.html",
+  "baseline": {
+    "commit": "cbd102c8cf1d114942a49f08e66f9479961269f8",
+    "sha256": "9c51fe1d7d9591a9b9e81f2c5d3708a23dea7f68f2db5788f354909f828b70d0",
+    "bytes": 47720,
+    "lines": 796
+  },
+  "prior_candidate": {
+    "blob": "78dae2db479df36c90eca88b550c927d949eee99",
+    "sha256": "a4c7017d0516dc1d4e89c9d4294ba0b1a3f60738e2fe0fe079128a53adfd4132",
+    "bytes": 48193,
+    "lines": 804,
+    "prior_manual_coverage": "1-804, recorded in original READ-IDENTITIES.json"
+  },
+  "revised_candidate": {
+    "blob": "98831be8ed9e9a7d6be0bcca5e35da162d25a75a",
+    "sha256": "f04a5c2a895fc07b4861bc0d179782443c7dfcea477958eecf8d90bc8a8f5021",
+    "bytes": 48345,
+    "lines": 806,
+    "manual_ranges_this_followup": [
+      [
+        178,
+        225
+      ],
+      [
+        419,
+        449
+      ],
+      [
+        733,
+        806
+      ]
+    ],
+    "diff_context_read": "Complete revision delta with 45 context lines, including revised lines 152-243; complete baseline diff with eight context lines.",
+    "coverage_basis": "Prior full 804-line read plus complete two-line delta and affected-route rereads, not a new full 806-line manual read."
+  },
+  "original_freeze": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-result-input-kind/review/SOURCE-FREEZE.json",
+    "sha256": "103198d12ff57096de00853f7c83d7bdfd18ea7718138b3beed34b60869ad9da",
+    "all_original_artifact_hashes_match": true,
+    "original_artifacts": [
+      {
+        "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-result-input-kind/review/SOURCE-ASSESSMENT.md",
+        "sha256": "ae372f357dffccf8a920415e249b0919b8abc3dea924ac7ab5b42062c3f0b784",
+        "bytes": 7653,
+        "lines": 35
+      },
+      {
+        "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-result-input-kind/review/READ-IDENTITIES.json",
+        "sha256": "03eeab5905d48552cb1e20276418c0a57835555ac6c7c7cc74bc23a216869915",
+        "bytes": 4053,
+        "lines": 111
+      },
+      {
+        "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-result-input-kind/review/PINNED-CHANGE.patch",
+        "sha256": "51df37c95c7166cb309932ff5b84853d1a1ef47d1f31d287373217dde4117983",
+        "bytes": 4120,
+        "lines": 82
+      }
+    ]
+  },
+  "operating_alignment": "Parent-verified unchanged identities and this agent's prior completed full operating reads continue to apply; no new alignment claim based on summaries.",
+  "prior_exposure": "Original CSV source conclusion and previously disclosed Command Center/Matrix/parity reviews; original freeze preserved. No author CSV evidence or peer findings read.",
+  "source_conclusion": {
+    "identified_complete_ohlc_return_route": "closed by admission ordering",
+    "introduced_tradeoff": "Generic trade-result exports with full OHLC context are rejected unless an earlier named-format signature matches; no current exporter occurrence established.",
+    "residual_limits": [
+      "Other generic/import schemas are not semantically certified",
+      "Historical saved records bypass new-file admission",
+      "Existing storage-error and partial persistence behavior unchanged"
+    ]
+  },
+  "execution": "None. Only read-only git blob access and standard-library text/hash/diff/report operations.",
+  "writes": "Only new addendum artifacts under assigned review directory.",
+  "author_evidence_read": false
+}

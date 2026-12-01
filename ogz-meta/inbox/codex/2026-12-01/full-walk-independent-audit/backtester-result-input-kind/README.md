@@ -1,0 +1,9 @@
+# Result CSV input admission
+
+The existing page treated every unmatched CSV as a generic trade report. Raw OHLCV, abbreviated candles and even unrelated table rows became presumed trades, zero P&L and a saved run. This is a result-viewer admission defect; the page does not submit a native backtest job.
+
+The candidate changes format detection to admit the existing generic path only when it finds the same P&L/profit/return header already used by that parser. Other unmatched formats return an explicit import error. The existing file callback displays that message and leaves metrics and saved data untouched. The drop-zone copy no longer promises arbitrary OHLCV support. Recognized native, Matrix, TradingView and MT4 format precedence remains unchanged.
+
+The isolated fixture executes the complete actual page script and its registered drop callback with explicit DOM, FileReader and browser-storage shims. Both versions receive the same six CSV inputs. Before the correction, raw candles, abbreviated candles and an unrelated table create 2/1/1 presumed trades and one saved run each. Afterward each has no metrics, no saved run and an import explanation. Existing generic-result, MT4 and native-result examples produce byte-equivalent metric objects and stored data across versions. Unrelated stored browser content remains unchanged. Both isolated harnesses exit 0; no production methods are mocked.
+
+This is not graphical-browser proof, replay or financial validation of every admitted format. The existing broad outcome-column heuristic can still accept misleading headers; malformed numeric cells, CSV quoting, header-only/no-outcome behavior, generic balance/fee assumptions and TradingView signal simulation need separate review. Existing saved fabricated runs are not deleted. No new uploader, server route, alternate replay engine, trading default or runtime activation is introduced. Review and delivery remain separate until recorded in a delivery manifest.

@@ -1,0 +1,29 @@
+--- 78dae2db479df36c90eca88b550c927d949eee99:public/command-center.html
++++ 98831be8ed9e9a7d6be0bcca5e35da162d25a75a:public/command-center.html
+@@ -185,24 +185,26 @@
+     };
+ 
+     // CSV Parser
+     function detectFormat(headers) {
+       const h = headers.map(x => x.toLowerCase().trim());
+       if (h.includes('trade_number') && h.includes('entry_price')) return 'ogzprime';
+       // CHANGE 2026-04-22: matrix-sweep leaderboards (tools/matrix-sweep.js).
+       // Each row is a full backtest with aggregate stats — NOT a single trade.
+       // Detect early so we don't misread them as individual trades.
+       if (h.includes('strategy') && h.includes('netpnl') && h.includes('profitfactor') && h.includes('winrate')) return 'matrix';
+       if (h.includes('vah') && h.includes('val') && h.includes('long')) return 'tradingview';
+       if (h.includes('type') && h.includes('profit')) return 'mt4';
++      if (['open', 'high', 'low', 'close'].every(x => h.includes(x))
++          || ['o', 'h', 'l', 'c'].every(x => h.includes(x))) return 'unsupported';
+       if (h.some(x => /pnl|profit|return/.test(x))) return 'generic';
+       return 'unsupported';
+     }
+ 
+     function parseCSV(text) {
+       const sep = text.indexOf('\t') > -1 && text.indexOf(',') === -1 ? '\t' : ',';
+       const lines = text.trim().split('\n');
+       const headers = lines[0].split(sep).map(h => h.trim().replace(/^["']|["']$/g, ''));
+       const format = detectFormat(headers);
+       const rows = lines.slice(1).filter(l => l.trim()).map(line => {
+         const vals = line.split(sep).map(v => v.trim().replace(/^["']|["']$/g, ''));
+         const obj = {};

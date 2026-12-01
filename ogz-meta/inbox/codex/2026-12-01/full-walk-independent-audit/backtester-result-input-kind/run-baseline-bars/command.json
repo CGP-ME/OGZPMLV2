@@ -1,0 +1,14 @@
+[
+  "python3",
+  "scripts/test-isolated.py",
+  "--fixture",
+  "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-result-input-kind/fixtures/observe-bars.cjs",
+  "--fixture",
+  "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-result-input-kind/fixtures/browser.cjs",
+  "--fixture",
+  "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-result-input-kind/fixtures/baseline-bars.html",
+  "--",
+  "node",
+  "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-result-input-kind/fixtures/observe-bars.cjs",
+  "baseline"
+]

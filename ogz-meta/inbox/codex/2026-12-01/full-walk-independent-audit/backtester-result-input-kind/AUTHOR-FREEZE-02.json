@@ -1,0 +1,89 @@
+{
+  "atUtc": "2026-12-01T21:39:19.195701+00:00",
+  "sourceBlob": "98831be8ed9e9a7d6be0bcca5e35da162d25a75a",
+  "sourceSha256": "f04a5c2a895fc07b4861bc0d179782443c7dfcea477958eecf8d90bc8a8f5021",
+  "pathBase": "this packet directory",
+  "artifacts": [
+    {
+      "path": "AUTHOR-FREEZE.json",
+      "sha256": "3ee842e0d387023e74cf6b4af0550a9440fcd3418ae12ae6fc9a51c793071f51",
+      "bytes": 2718
+    },
+    {
+      "path": "AUTHOR-FINAL-FREEZE.json",
+      "sha256": "d3f4a3d1dac61174994c23bbbfd32e76377fc417af2ca1c4aea8f4bbe7dbab5c",
+      "bytes": 2204
+    },
+    {
+      "path": "REVISION-02-RESULTS.md",
+      "sha256": "559c784036511a6181fcbf06f69e9c52dd8a9c3c6f34b83af4e43e43d4113073",
+      "bytes": 4104
+    },
+    {
+      "path": "SOURCE-PIN-02.json",
+      "sha256": "cd669ea6130380f1ae024a41ff9629382f14f55417fdf01440c288a7283b530b",
+      "bytes": 377
+    },
+    {
+      "path": "CANDIDATE-02.patch",
+      "sha256": "bc856385fe73ae935696edf3d6a9ac3b36d41189435084c63f07c724ec151709",
+      "bytes": 2520
+    },
+    {
+      "path": "fixtures/baseline-bars.html",
+      "sha256": "a4c7017d0516dc1d4e89c9d4294ba0b1a3f60738e2fe0fe079128a53adfd4132",
+      "bytes": 48193
+    },
+    {
+      "path": "fixtures/observe-bars.cjs",
+      "sha256": "fb20c8832eced26529bd413a109587d0d94aa0799ce5144ad250c9609dd0132f",
+      "bytes": 2923
+    },
+    {
+      "path": "capture-bars.py",
+      "sha256": "628a7357bb7b4e6d3b5fea4c8ef0999cd5926ce80b12346ed7cc4d8e85fb7da9",
+      "bytes": 1295
+    },
+    {
+      "path": "run-baseline-bars/command.json",
+      "sha256": "3b4c300a1cbb57066bd1e7fe6a8f1cf1b541da996bd2d8bf6521f5ffa287c1e3",
+      "bytes": 600
+    },
+    {
+      "path": "run-baseline-bars/receipt.json",
+      "sha256": "3ea66026c0c230220a1e876a78ce1c04f334b3a01ac487dee7bd32f599bebbf2",
+      "bytes": 633
+    },
+    {
+      "path": "run-baseline-bars/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "run-baseline-bars/stdout.log",
+      "sha256": "24eb7683fc8487f89d5e65df508a43766d7791f8ad7544919f48319235ec9b1f",
+      "bytes": 12295
+    },
+    {
+      "path": "run-candidate-bars/command.json",
+      "sha256": "694ec142342ffa6929611ddf8a23324138b4773363b4af34f1ba3adc8d1d8c9f",
+      "bytes": 601
+    },
+    {
+      "path": "run-candidate-bars/receipt.json",
+      "sha256": "89a32b7127434531dac35a06bab6cae894923fec689290c30c42e8c9c9ba530d",
+      "bytes": 633
+    },
+    {
+      "path": "run-candidate-bars/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "run-candidate-bars/stdout.log",
+      "sha256": "c26f4fb860c2d3cd2e1b9a747ad99ec7c7505a87e932a536f65135f427d9d09a",
+      "bytes": 9209
+    }
+  ],
+  "earlierFreezesPreserved": true
+}

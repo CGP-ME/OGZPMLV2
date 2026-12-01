@@ -1,0 +1,29 @@
+{
+  "frozen_utc": "2026-12-01T21:32:25.737400+00:00",
+  "phase": "source only; author evidence unopened",
+  "source_blob": "78dae2db479df36c90eca88b550c927d949eee99",
+  "source_sha256": "a4c7017d0516dc1d4e89c9d4294ba0b1a3f60738e2fe0fe079128a53adfd4132",
+  "baseline_commit": "cbd102c8cf1d114942a49f08e66f9479961269f8",
+  "source_outcome": "No newly introduced reachable defect identified in the narrow rejection-before-save guard; generic semantic admission and historical stored-result limitations remain pre-existing. No end-to-end verification claim.",
+  "artifacts": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-result-input-kind/review/SOURCE-ASSESSMENT.md",
+      "sha256": "ae372f357dffccf8a920415e249b0919b8abc3dea924ac7ab5b42062c3f0b784",
+      "bytes": 7653,
+      "lines": 35
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-result-input-kind/review/READ-IDENTITIES.json",
+      "sha256": "03eeab5905d48552cb1e20276418c0a57835555ac6c7c7cc74bc23a216869915",
+      "bytes": 4053,
+      "lines": 111
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-result-input-kind/review/PINNED-CHANGE.patch",
+      "sha256": "51df37c95c7166cb309932ff5b84853d1a1ef47d1f31d287373217dde4117983",
+      "bytes": 4120,
+      "lines": 82
+    }
+  ],
+  "immutable": "Preserve this source freeze when author evidence is released; any later assessment belongs in separate artifacts."
+}

@@ -1,0 +1,29 @@
+# CSV admission source addendum: revision 02
+
+The revised source closes the specific R1 route identified in the first source freeze: a CSV with `time,open,high,low,close,volume,return` no longer reaches the generic trade builder. It also rejects a complete abbreviated `o,h,l,c` quartet before generic admission. I found no additional blocking defect in that bounded change. A material compatibility tradeoff remains explicit: a genuine generic trade-result export containing the full OHLC quartet is now rejected unless an earlier recognized-format signature matches. This conclusion is based on source, not an executed fixture or browser result.
+
+The exact revised file is `public/command-center.html`, git blob `98831be8ed9e9a7d6be0bcca5e35da162d25a75a`, SHA-256 `f04a5c2a895fc07b4861bc0d179782443c7dfcea477958eecf8d90bc8a8f5021`, 806 lines. Its only delta from the first reviewed blob `78dae2db479df36c90eca88b550c927d949eee99` is the two-line OHLC header check. The baseline remains commit `cbd102c8cf1d114942a49f08e66f9479961269f8`, file SHA-256 `9c51fe1d7d9591a9b9e81f2c5d3708a23dea7f68f2db5788f354909f828b70d0`. All line references below use the revised blob.
+
+## Resolution of the identified route
+
+`detectFormat` lowercases and trims headers (`public/command-center.html:188-189`). After the existing named-format predicates, it returns `unsupported` if all four of `open/high/low/close` or all four of `o/h/l/c` are present (`197-198`). That happens before the generic `pnl|profit|return` allowance (`199`). Volume is not required. Therefore adding a `return`, `pnl` or `profit` column alone cannot route either complete OHLC form into the generic importer.
+
+For the previously identified `time,open,high,low,close,volume,return` file, none of the earlier named-format predicates matches (`190-196`), so the new check determines admission. `processData` returns the import error (`217-220`), and both file-picker and drop events still reach the same `handleFile` (`788-789`), which returns before its state assignment, `saveRun` call and render (`765-778`). This closes the previous false-bar-as-trade save path for that concrete header set. The error object still cannot itself be saved by this caller.
+
+The new check retains the earlier recognized-format order. In particular, the TradingView signal signature at `195` is evaluated before OHLC rejection, preserving the existing signal-processing route even when its export carries OHLC columns. OGZPrime, Matrix and MT4 signatures likewise retain their earlier precedence (`190`, `194`, `196`). These predicates establish routing only; I am not certifying all data or financial semantics accepted by them.
+
+## Introduced compatibility boundary
+
+Reachable trigger: a nonempty, otherwise generic one-row-per-trade result export has headers such as `date,side,entry_price,exit_price,pnl,open,high,low,close`. If those extra OHLC fields describe context around actual trades, it is still a trade-results file, but none of the earlier named-format signatures matches. Revision 01 would route it to `processGeneric`; revision 02 returns `unsupported` at `197-198` before consulting the P&L header at `199`.
+
+The consequence is a visible refusal to import/save this shape, not fabrication of a result. Supporting it would require an unambiguous way to distinguish results from market-bar rows; the current predicate deliberately does not infer that distinction from the extra P&L-like field. I have not established that a current OGZ producer emits this example shape: it is a directly reachable user-file compatibility case, not a claimed existing exporter regression. The report should therefore describe rejection of these unrecognized OHLC forms, not universal support for every valid trade export or universal classification of arbitrary CSVs. No general importer rewrite is proposed by this review.
+
+## Remaining limits and unchanged boundaries
+
+The generic allowance still relies on a P&L/profit/return header (`199`) and unchanged `processGeneric` assumptions (`419-434`). A market-return table without a complete recognized OHLC quartet can still be admitted, and the earlier named-format checks remain header heuristics. This revision resolves the specific complete-OHLC route; it does not prove all retained generic imports are real strategy outcomes. No claim of complete input-schema certification follows from this source read.
+
+The first freeze's historical-record boundary remains unchanged: selecting a stored run directly loads its metrics into dashboard state without new-file admission (`791-795`). The existing storage-error swallowing and separate index/object writes also remain unchanged (`181-184`, `733-738`, `776`). The review does not authorize deleting records, migrating browser storage, or treating prior results as retrospectively validated.
+
+I read the complete revision-01/revision-02 delta and complete baseline/revision-02 diff, and reread the affected admission, generic-processing, save and input/reopen caller ranges. The prior complete 804-line source read is retained as the unchanged-source basis; I do not claim a second full manual read of all 806 revised lines. Exact identities, ranges and the original-freeze preservation check are recorded separately. All three original source artifacts and the original freeze still match their frozen hashes.
+
+No author evidence, fixture, result, new writer narrative, or peer review was opened. No tests, imports, browser, probes, providers, runtime/state reads, production edits or git mutations were performed. Only separate review addendum artifacts were written. This remains the user-authorized independent Astra review, not Mercury or a panel verdict. Author behavior evidence is still pending; source resolution and verification completeness remain separate.

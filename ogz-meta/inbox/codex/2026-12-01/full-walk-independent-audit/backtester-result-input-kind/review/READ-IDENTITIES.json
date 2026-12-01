@@ -1,0 +1,111 @@
+{
+  "created_utc": "2026-12-01T21:32:25.737400+00:00",
+  "question": "How can Command Center's candidate CSV format admission and its save-result path fail or cost money?",
+  "phase": "independent source conclusion frozen before author evidence",
+  "operating_alignment": {
+    "basis": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-web-research/ALIGNMENT-VERIFICATION.json",
+    "continuity": "Parent verified all ten required identities unchanged against this agent's completed full operating reads; no duplicate alignment packet or new operational review was performed in this source phase.",
+    "exception": "User-authorized independent Astra review while Mercury is unavailable; not a Mercury or panel result."
+  },
+  "sources": [
+    {
+      "role": "baseline",
+      "commit": "cbd102c8cf1d114942a49f08e66f9479961269f8",
+      "path": "public/command-center.html",
+      "blob": "ddae37e2a1759d8479bd9b16af56f049f008e014",
+      "sha256": "9c51fe1d7d9591a9b9e81f2c5d3708a23dea7f68f2db5788f354909f828b70d0",
+      "bytes": 47720,
+      "lines": 796,
+      "read_mode": "Whole bytes for hash and unified diff; complete diff/context read, not a separate full manual baseline read."
+    },
+    {
+      "role": "candidate",
+      "path": "public/command-center.html",
+      "blob": "78dae2db479df36c90eca88b550c927d949eee99",
+      "sha256": "a4c7017d0516dc1d4e89c9d4294ba0b1a3f60738e2fe0fe079128a53adfd4132",
+      "bytes": 48193,
+      "lines": 804,
+      "complete_manual_ranges": [
+        [
+          1,
+          149
+        ],
+        [
+          150,
+          410
+        ],
+        [
+          411,
+          679
+        ],
+        [
+          680,
+          804
+        ]
+      ],
+      "coverage": "1-804, complete; no truncated read remains",
+      "focused_rechecks": [
+        [
+          178,
+          223
+        ],
+        [
+          417,
+          487
+        ],
+        [
+          731,
+          804
+        ],
+        [
+          105,
+          113
+        ],
+        [
+          490,
+          514
+        ],
+        [
+          685,
+          728
+        ]
+      ]
+    }
+  ],
+  "searches": [
+    {
+      "source": "78dae2db479df36c90eca88b550c927d949eee99",
+      "kind": "rg over pinned blob only",
+      "pattern": "function |processData\\(|processGeneric\\(|processOGZPrime\\(|processTradingView\\(|saveRun\\(|handleFile\\(|fetch\\(|localStorage|<script|rawHeaders|headers\\."
+    },
+    {
+      "source": "assigned review directory only",
+      "kind": "existence and immediate filename check",
+      "result": "directory did not exist before writing; no author directory listing or reads"
+    }
+  ],
+  "comparison": "Complete unified diff with context was read; saved patch uses eight lines of context. Single-file blob comparison only, no candidate tree was supplied.",
+  "prior_exposure": [
+    "Earlier Command Center/Matrix result-label and configuration-identity review",
+    "Frozen preparatory Matrix dataset handoff source review",
+    "Completed parity-input-identity correction review"
+  ],
+  "author_evidence_read": false,
+  "executed_probes_or_tests": false,
+  "production_or_git_mutations": false,
+  "read_boundaries": [
+    "No author CSV correction packet, fixtures, diagnostics or reports",
+    "No paused Matrix candidate or new consumer correction",
+    "No real inputs, localStorage data, runtime, state, journals, banks or credentials",
+    "No provider/Mercury/network calls",
+    "No export producer or external analytics script source read in this task"
+  ],
+  "applied_constraints": [
+    "Pinned source first; one neutral behavior question; no required defect or preferred verdict",
+    "Fourth Shape: identify producers rather than invent throws or defaults; no source edits authorized",
+    "No runtime imports/tests/probes in this phase; no new Jest",
+    "Preserve inherited dirty work and existing freezes",
+    "Writes confined to assigned review directory; parent owns delivery",
+    "Freeze source conclusion before author evidence, then wait for release"
+  ]
+}

@@ -1,0 +1,5 @@
+# Parent evidence qualifications
+
+The initial fixture imported the require-isolation helper but omitted its function call. Both initial commands still ran inside scripts/test-isolated.py, as their exact commands and isolation notice show; no host page/trading import occurred. A separate guarded fixture now calls the helper before loading the page. The guarded before/after runs both exit 0 and their complete stdout bytes match the initial observations exactly. Original fixture, commands, receipts and author freeze remain unchanged; use observe-guarded.cjs for subsequent verification.
+
+The earlier packet's no-activation wording means no PM2/service operation. Static HTML may be served directly from the shared checkout without a restart; this work has not observed the public route. No installed Chromium, Chrome or Firefox executable was found in the current PATH. Script/DOM-shim receipts do not establish visual browser acceptance. No current public-host or user-browser behavior is claimed.

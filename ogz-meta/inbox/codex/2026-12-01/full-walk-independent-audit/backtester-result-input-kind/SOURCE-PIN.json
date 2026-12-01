@@ -1,0 +1,7 @@
+{
+  "baseCommit": "cbd102c8cf1d114942a49f08e66f9479961269f8",
+  "source": "public/command-center.html",
+  "sha256": "a4c7017d0516dc1d4e89c9d4294ba0b1a3f60738e2fe0fe079128a53adfd4132",
+  "baseSha256": "9c51fe1d7d9591a9b9e81f2c5d3708a23dea7f68f2db5788f354909f828b70d0",
+  "reviewPin": "Source blob and exact patch; not staged yet because a separate Matrix candidate occupies the index."
+}

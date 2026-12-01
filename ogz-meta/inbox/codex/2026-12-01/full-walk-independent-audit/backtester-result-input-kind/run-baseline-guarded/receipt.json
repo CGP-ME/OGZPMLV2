@@ -1,0 +1,13 @@
+{
+  "startedUtc": "2026-12-01T21:28:42.570430+00:00",
+  "endedUtc": "2026-12-01T21:28:43.310928+00:00",
+  "exitCode": 0,
+  "timeout": null,
+  "fixtures": {
+    "fixtures/observe-guarded.cjs": "d473f18169850553f33377cd4ab4628e187f4be9a9df1a2ffe8f38284f5b5d6d",
+    "fixtures/browser.cjs": "d9dde25cd048979d25e6d4e70821e04b5ce2430394c3f47f24af487e0b96fe7d",
+    "fixtures/baseline.html": "9c51fe1d7d9591a9b9e81f2c5d3708a23dea7f68f2db5788f354909f828b70d0"
+  },
+  "stdoutSha256": "28ddb7a629c4fe6448e5dac92c05b2c7934cebf5fd8a13f3e25a0923bee3b80d",
+  "stderrSha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+}
