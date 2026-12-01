@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "frozenAtUtc": "2026-12-01T10:32:00.542407+00:00",
+  "agent": "/root/walk_decisions_independent",
+  "role": "author correction",
+  "scope": "Native historical metadata symbol, canonical timeframe and Alpaca-request timeframe admission",
+  "beforeTree": "0f9198996d0ec3294acc6615e135309e1c315cfd",
+  "candidateBacktestRunnerSha256": "f6517cb87550e2ddacba54009deed9257d00255f0323253ed8cadb57b56bc995",
+  "candidateBacktestRunnerGitBlob": "b885588a8a3ad753361c501e8c4e3824910d1677",
+  "reportSha256": "63d8d1b165a5413d18fe9f444763575118b7b796ba37f59e0ecb8e75a13c77a8",
+  "sourceManifestSha256": "c18be9dcb0a84613f511c6ad47a126a9136dde652d018f6a98724b56d19a61a3",
+  "patchSha256": "10b6aed63a56096de154e3821e87cd755c5b224e88441fa5e5b5b0bd43d680a7",
+  "disposition": "Ready for separately assigned independent review and parent integration; no claim of independent approval or runtime activation",
+  "verification": "One isolated comparison, 28 cases, launcher exit 0, all assertions passed; actual bot result exits preserved",
+  "artifacts": {
+    "EXTERNAL-REFERENCE.json": {
+      "sha256": "c7f5cfb14eee7e94ea7889810da69689e64f88c3a53896db9acefcd9389a0afa",
+      "bytes": 1271
+    },
+    "OBSERVATIONS.json": {
+      "sha256": "ddb9c01d409d0b463012a2092386a538a1804f2a3f416ffcddcee6f439de941c",
+      "bytes": 259403
+    },
+    "REPORT.md": {
+      "sha256": "63d8d1b165a5413d18fe9f444763575118b7b796ba37f59e0ecb8e75a13c77a8",
+      "bytes": 14255
+    },
+    "SOURCE-MANIFEST.json": {
+      "sha256": "c18be9dcb0a84613f511c6ad47a126a9136dde652d018f6a98724b56d19a61a3",
+      "bytes": 29937
+    },
+    "WORKSPACE-FINISH.json": {
+      "sha256": "0e3a918bbc63719eea982926ef4b3a9b8cdbc5690f4ab71ebc100299dd4de247",
+      "bytes": 1350
+    },
+    "WORKSPACE-START.json": {
+      "sha256": "de780b4684e6cdff2148d9bddf51ff7beb834a6409e3f33f5898315d0f85a0d2",
+      "bytes": 1201
+    },
+    "candidate/core/BacktestRunner.js": {
+      "sha256": "f6517cb87550e2ddacba54009deed9257d00255f0323253ed8cadb57b56bc995",
+      "bytes": 37175
+    },
+    "candidate.patch": {
+      "sha256": "10b6aed63a56096de154e3821e87cd755c5b224e88441fa5e5b5b0bd43d680a7",
+      "bytes": 1918
+    },
+    "fixtures/replay-v1.cjs": {
+      "sha256": "9b001758bdf5a3d4e574505829876409a2bd751e0ec89e8663a0388a92ebdaff",
+      "bytes": 7056
+    },
+    "fixtures/run-v1.py": {
+      "sha256": "80b9379b751608eb1902aa99c6c6b44568b403996895e47ed814e316c135941b",
+      "bytes": 4244
+    },
+    "fixtures/source-bundle-v1.json": {
+      "sha256": "1134484a5ab20e43e596a4b64d3fd6ed4acde36497218f3d343bd4da4a7f0e62",
+      "bytes": 1389688
+    },
+    "run-1/COMMAND.json": {
+      "sha256": "d489beaf88cc2c82e56eef9506bcf48234e645a26f9ec01e39b0864a63665a7b",
+      "bytes": 1173
+    },
+    "run-1/STATUS.json": {
+      "sha256": "d53fe8180de69702246cc8e5a87d9331e8907fe50614e5e56d7d076846d75868",
+      "bytes": 1523
+    },
+    "run-1/stderr.log": {
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    "run-1/stdout.log": {
+      "sha256": "f67656b0f46d615519ec6fbb461b52d7d0a5c045c82b846ad29e2fd324986a38",
+      "bytes": 228376
+    }
+  },
+  "freezeScope": "All listed files immutable after this freeze; FREEZE.json identity reported separately to parent. Original independent review remains unchanged."
+}

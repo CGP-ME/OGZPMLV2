@@ -1,0 +1,410 @@
+{
+  "checks": [
+    {
+      "name": "thirteen isolated invocations retained",
+      "passed": true,
+      "evidence": [
+        "bad-tail-base",
+        "bad-tail-candidate",
+        "direct-candidate",
+        "duplicate-row-base",
+        "duplicate-row-candidate",
+        "malformed-json-base",
+        "malformed-json-candidate",
+        "metadata-mismatch-base",
+        "metadata-mismatch-candidate",
+        "valid-native-base",
+        "valid-native-candidate",
+        "wrong-interval-base",
+        "wrong-interval-candidate"
+      ]
+    },
+    {
+      "name": "bad-tail-base: mandatory launcher and exact restoration",
+      "passed": true,
+      "evidence": {
+        "launch": "runs/bad-tail-base/launch.json",
+        "receipt": "runs/bad-tail-base/receipt.json",
+        "restoredPaths": 20
+      }
+    },
+    {
+      "name": "bad-tail-base: extracted artifact bytes match execution receipt",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "name": "bad-tail-candidate: mandatory launcher and exact restoration",
+      "passed": true,
+      "evidence": {
+        "launch": "runs/bad-tail-candidate/launch.json",
+        "receipt": "runs/bad-tail-candidate/receipt.json",
+        "restoredPaths": 20
+      }
+    },
+    {
+      "name": "bad-tail-candidate: extracted artifact bytes match execution receipt",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "name": "direct-candidate: mandatory launcher and exact restoration",
+      "passed": true,
+      "evidence": {
+        "launch": "runs/direct-candidate/launch.json",
+        "receipt": "runs/direct-candidate/receipt.json",
+        "restoredPaths": 20
+      }
+    },
+    {
+      "name": "direct-candidate: extracted artifact bytes match execution receipt",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "name": "duplicate-row-base: mandatory launcher and exact restoration",
+      "passed": true,
+      "evidence": {
+        "launch": "runs/duplicate-row-base/launch.json",
+        "receipt": "runs/duplicate-row-base/receipt.json",
+        "restoredPaths": 20
+      }
+    },
+    {
+      "name": "duplicate-row-base: extracted artifact bytes match execution receipt",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "name": "duplicate-row-candidate: mandatory launcher and exact restoration",
+      "passed": true,
+      "evidence": {
+        "launch": "runs/duplicate-row-candidate/launch.json",
+        "receipt": "runs/duplicate-row-candidate/receipt.json",
+        "restoredPaths": 20
+      }
+    },
+    {
+      "name": "duplicate-row-candidate: extracted artifact bytes match execution receipt",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "name": "malformed-json-base: mandatory launcher and exact restoration",
+      "passed": true,
+      "evidence": {
+        "launch": "runs/malformed-json-base/launch.json",
+        "receipt": "runs/malformed-json-base/receipt.json",
+        "restoredPaths": 20
+      }
+    },
+    {
+      "name": "malformed-json-base: extracted artifact bytes match execution receipt",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "name": "malformed-json-candidate: mandatory launcher and exact restoration",
+      "passed": true,
+      "evidence": {
+        "launch": "runs/malformed-json-candidate/launch.json",
+        "receipt": "runs/malformed-json-candidate/receipt.json",
+        "restoredPaths": 20
+      }
+    },
+    {
+      "name": "malformed-json-candidate: extracted artifact bytes match execution receipt",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "name": "metadata-mismatch-base: mandatory launcher and exact restoration",
+      "passed": true,
+      "evidence": {
+        "launch": "runs/metadata-mismatch-base/launch.json",
+        "receipt": "runs/metadata-mismatch-base/receipt.json",
+        "restoredPaths": 20
+      }
+    },
+    {
+      "name": "metadata-mismatch-base: extracted artifact bytes match execution receipt",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "name": "metadata-mismatch-candidate: mandatory launcher and exact restoration",
+      "passed": true,
+      "evidence": {
+        "launch": "runs/metadata-mismatch-candidate/launch.json",
+        "receipt": "runs/metadata-mismatch-candidate/receipt.json",
+        "restoredPaths": 20
+      }
+    },
+    {
+      "name": "metadata-mismatch-candidate: extracted artifact bytes match execution receipt",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "name": "valid-native-base: mandatory launcher and exact restoration",
+      "passed": true,
+      "evidence": {
+        "launch": "runs/valid-native-base/launch.json",
+        "receipt": "runs/valid-native-base/receipt.json",
+        "restoredPaths": 20
+      }
+    },
+    {
+      "name": "valid-native-base: extracted artifact bytes match execution receipt",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "name": "valid-native-candidate: mandatory launcher and exact restoration",
+      "passed": true,
+      "evidence": {
+        "launch": "runs/valid-native-candidate/launch.json",
+        "receipt": "runs/valid-native-candidate/receipt.json",
+        "restoredPaths": 20
+      }
+    },
+    {
+      "name": "valid-native-candidate: extracted artifact bytes match execution receipt",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "name": "wrong-interval-base: mandatory launcher and exact restoration",
+      "passed": true,
+      "evidence": {
+        "launch": "runs/wrong-interval-base/launch.json",
+        "receipt": "runs/wrong-interval-base/receipt.json",
+        "restoredPaths": 20
+      }
+    },
+    {
+      "name": "wrong-interval-base: extracted artifact bytes match execution receipt",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "name": "wrong-interval-candidate: mandatory launcher and exact restoration",
+      "passed": true,
+      "evidence": {
+        "launch": "runs/wrong-interval-candidate/launch.json",
+        "receipt": "runs/wrong-interval-candidate/receipt.json",
+        "restoredPaths": 20
+      }
+    },
+    {
+      "name": "wrong-interval-candidate: extracted artifact bytes match execution receipt",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "name": "twenty-nine actual-method cases, seven accepted and twenty-two atomically rejected",
+      "passed": true,
+      "evidence": {
+        "accepted": [
+          "native-stock-writer",
+          "numeric-strings-and-equivalent-aliases",
+          "iso-with-millisecond-fraction",
+          "provider-alias-15T",
+          "gap-between-completed-bars",
+          "explicit-one-minute-interval-declared-fifteen",
+          "overlapping-intervals"
+        ],
+        "rejected": [
+          "empty-array",
+          "invalid-wrapper",
+          "invalid-row",
+          "metadata-symbol-conflict",
+          "metadata-timeframe-conflict",
+          "provider-timeframe-conflict",
+          "provider-timeframe-unknown",
+          "invalid-metadata",
+          "row-symbol-conflict",
+          "row-incomplete",
+          "close-alias-conflict",
+          "timestamp-alias-conflict",
+          "volume-missing",
+          "volume-boolean",
+          "volume-negative",
+          "price-nonfinite",
+          "ohlc-geometry-invalid",
+          "duplicate-time",
+          "reversed-time",
+          "end-not-after-start",
+          "conflicting-end-aliases",
+          "timestamp-date-range"
+        ]
+      }
+    },
+    {
+      "name": "twelve actual native workers and eleven persisted reports",
+      "passed": true,
+      "evidence": {
+        "bad-tail-base": {
+          "workerExit": 1,
+          "report": "runs/bad-tail-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121246276-10-input-review-base-bad-tail-2f4e9a8e-c920-460f-b10b-5728a80c4e8b/report-TSLA.json"
+        },
+        "bad-tail-candidate": {
+          "workerExit": 1,
+          "report": "runs/bad-tail-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121249261-10-input-review-candidate-bad-tail-b5ade6ab-cbcb-43fa-a90a-22f5739f2e0d/report-TSLA.json"
+        },
+        "duplicate-row-base": {
+          "workerExit": 0,
+          "report": "runs/duplicate-row-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121257303-10-input-review-base-duplicate-row-c449c3d9-8dcb-4e21-a28b-d6ec13c601ea/report-TSLA.json"
+        },
+        "duplicate-row-candidate": {
+          "workerExit": 1,
+          "report": "runs/duplicate-row-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121259970-10-input-review-candidate-duplicate-row-38dd3a61-ae4d-42cc-9605-655e3a020fbd/report-TSLA.json"
+        },
+        "malformed-json-base": {
+          "workerExit": 1,
+          "report": null
+        },
+        "malformed-json-candidate": {
+          "workerExit": 1,
+          "report": "runs/malformed-json-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121265608-10-input-review-candidate-malformed-json-6488efe8-699a-4c6c-95e3-1871c63991a5/report-TSLA.json"
+        },
+        "metadata-mismatch-base": {
+          "workerExit": 0,
+          "report": "runs/metadata-mismatch-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121251929-10-input-review-base-metadata-mismatch-44add607-7c58-4d05-a27a-094666d95e37/report-TSLA.json"
+        },
+        "metadata-mismatch-candidate": {
+          "workerExit": 1,
+          "report": "runs/metadata-mismatch-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121254487-10-input-review-candidate-metadata-mismatch-ad4fc5b1-d2ec-4b2a-91ab-a26e836b306f/report-TSLA.json"
+        },
+        "valid-native-base": {
+          "workerExit": 0,
+          "report": "runs/valid-native-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121240522-10-input-review-base-valid-native-4ce96562-90da-4a36-a38f-1f9daae2ba62/report-TSLA.json"
+        },
+        "valid-native-candidate": {
+          "workerExit": 0,
+          "report": "runs/valid-native-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121243427-10-input-review-candidate-valid-native-734bd9ef-1b7f-4d0a-94fc-8f9c3fd024ae/report-TSLA.json"
+        },
+        "wrong-interval-base": {
+          "workerExit": 0,
+          "report": "runs/wrong-interval-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121268584-10-input-review-base-wrong-interval-76d83c9e-52a7-42fa-9666-153e9a949d7c/report-TSLA.json"
+        },
+        "wrong-interval-candidate": {
+          "workerExit": 0,
+          "report": "runs/wrong-interval-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121271397-10-input-review-candidate-wrong-interval-e62388c0-a822-4ca2-ad8e-f7b76956ac07/report-TSLA.json"
+        }
+      }
+    },
+    {
+      "name": "all persisted native reports have zero trades",
+      "passed": true,
+      "evidence": "No active-position termination or monetary-loss claim is established."
+    },
+    {
+      "name": "native writer output remains executable with exact completion counters",
+      "passed": true,
+      "evidence": [
+        "valid-native-base",
+        "valid-native-candidate"
+      ]
+    },
+    {
+      "name": "bad-tail: candidate rejects before any row attempts and reports failure",
+      "passed": true,
+      "evidence": "runs/bad-tail-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121249261-10-input-review-candidate-bad-tail-b5ade6ab-cbcb-43fa-a90a-22f5739f2e0d/report-TSLA.json"
+    },
+    {
+      "name": "metadata-mismatch: candidate rejects before any row attempts and reports failure",
+      "passed": true,
+      "evidence": "runs/metadata-mismatch-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121254487-10-input-review-candidate-metadata-mismatch-ad4fc5b1-d2ec-4b2a-91ab-a26e836b306f/report-TSLA.json"
+    },
+    {
+      "name": "duplicate-row: candidate rejects before any row attempts and reports failure",
+      "passed": true,
+      "evidence": "runs/duplicate-row-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121259970-10-input-review-candidate-duplicate-row-38dd3a61-ae4d-42cc-9605-655e3a020fbd/report-TSLA.json"
+    },
+    {
+      "name": "malformed-json: candidate rejects before any row attempts and reports failure",
+      "passed": true,
+      "evidence": "runs/malformed-json-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121265608-10-input-review-candidate-malformed-json-6488efe8-699a-4c6c-95e3-1871c63991a5/report-TSLA.json"
+    },
+    {
+      "name": "metadata and duplicate baseline falsely completed; malformed baseline has no report",
+      "passed": true,
+      "evidence": [
+        "metadata-mismatch-base",
+        "duplicate-row-base",
+        "malformed-json-base"
+      ]
+    },
+    {
+      "name": "base: explicit sixty-second rows declared fifteen minutes complete",
+      "passed": true,
+      "evidence": {
+        "workerResult": "runs/wrong-interval-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/worker-result.json",
+        "report": "runs/wrong-interval-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121268584-10-input-review-base-wrong-interval-76d83c9e-52a7-42fa-9666-153e9a949d7c/report-TSLA.json",
+        "first": {
+          "t": 1736173800000,
+          "o": 99.97,
+          "h": 100.3,
+          "l": 99.7,
+          "c": 100,
+          "v": 10000,
+          "etime": 1736173860000,
+          "timeframe": "15m",
+          "symbol": "TSLA",
+          "complete": true
+        },
+        "last": {
+          "t": 1736175180000,
+          "o": 100.27,
+          "h": 100.6,
+          "l": 100,
+          "c": 100.3,
+          "v": 10000,
+          "etime": 1736175240000,
+          "timeframe": "15m",
+          "symbol": "TSLA",
+          "complete": true
+        },
+        "actualIntervalMs": 60000,
+        "declaredIntervalMs": 900000
+      }
+    },
+    {
+      "name": "candidate: explicit sixty-second rows declared fifteen minutes complete",
+      "passed": true,
+      "evidence": {
+        "workerResult": "runs/wrong-interval-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/worker-result.json",
+        "report": "runs/wrong-interval-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121271397-10-input-review-candidate-wrong-interval-e62388c0-a822-4ca2-ad8e-f7b76956ac07/report-TSLA.json",
+        "first": {
+          "t": 1736173800000,
+          "o": 99.97,
+          "h": 100.3,
+          "l": 99.7,
+          "c": 100,
+          "v": 10000,
+          "etime": 1736173860000,
+          "timeframe": "15m",
+          "symbol": "TSLA",
+          "complete": true
+        },
+        "last": {
+          "t": 1736175180000,
+          "o": 100.27,
+          "h": 100.6,
+          "l": 100,
+          "c": 100.3,
+          "v": 10000,
+          "etime": 1736175240000,
+          "timeframe": "15m",
+          "symbol": "TSLA",
+          "complete": true
+        },
+        "actualIntervalMs": 60000,
+        "declaredIntervalMs": 900000
+      }
+    }
+  ],
+  "passed": true,
+  "scope": "Saved artifact verification only; no application execution or additional campaign."
+}

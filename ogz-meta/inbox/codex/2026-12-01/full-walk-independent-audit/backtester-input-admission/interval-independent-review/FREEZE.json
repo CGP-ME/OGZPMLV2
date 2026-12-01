@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "frozenAt": "2026-12-01T11:12:43.988554+00:00",
+  "assignment": "Independent normalized candle interval admission review",
+  "disposition": "No introduced blocker identified within the six-line change and stated verification limits.",
+  "reviewedPriorTree": "6251e3defb4e65aa3482f666c71ef3c4239d8c3a",
+  "reviewedCorrectedTree": "8f48d0b503fd3c069f3ba6fe86c8e7bee0b3dd90",
+  "committedBase": "1ae7abbb67e530be9ceedfe47da0f8ba7ebe22e6",
+  "reportSha256": "dd312f8984d407f98ae4eca33301ae3e4eaba069146abd606c1f4177b2daddbc",
+  "sourceManifestSha256": "16f43bb49092fae303d8d02d3b101b16097842629efe626ab67bc652f08d6f55",
+  "outsideIntervalAuthorOrPeerOutputsReadBeforeFreeze": false,
+  "priorMetadataAuthorshipDisclosed": true,
+  "currentHostHead": "13bec5c5f6ece927c7275c3ac69a006821193c94",
+  "currentBranch": "codex/archive-legacy-env",
+  "stagedPaths": [],
+  "artifactCountExcludingFreeze": 40,
+  "artifactBytesExcludingFreeze": 2322856,
+  "artifactManifest": [
+    {
+      "path": "OBSERVATIONS.json",
+      "bytes": 92459,
+      "sha256": "0a3428423d1392ea116756b72c7726e2302c7b4878222d38c2126f29aa435aa7"
+    },
+    {
+      "path": "PINNED-DIFF.patch",
+      "bytes": 2842,
+      "sha256": "11f138adbcd3f1f72f29539e92f2dd6fb6cfb59b5179e4997fd6eece769efa74"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 16554,
+      "sha256": "dd312f8984d407f98ae4eca33301ae3e4eaba069146abd606c1f4177b2daddbc"
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "bytes": 34097,
+      "sha256": "16f43bb49092fae303d8d02d3b101b16097842629efe626ab67bc652f08d6f55"
+    },
+    {
+      "path": "WORKSPACE-END.json",
+      "bytes": 9909,
+      "sha256": "03824029f844f76f0cad854bb59a51b2b5b2334ed6ec42dd7c54855c20b4aa3c"
+    },
+    {
+      "path": "WORKSPACE-START.json",
+      "bytes": 9408,
+      "sha256": "38f13686d0a12d6fb85cf252d5ac64c4fe55dcbd1495444c78c2e7ecccf9bf3f"
+    },
+    {
+      "path": "fixtures/probe-v1.cjs",
+      "bytes": 7754,
+      "sha256": "4d79c9bf2897049c6427645d10c1d58afd5e3c78f616e6462310c19a341c1d82"
+    },
+    {
+      "path": "fixtures/probe-v2.cjs",
+      "bytes": 7756,
+      "sha256": "4e51f27cc538f0d5fda46245e53bea004c5fdbc8ce32d81807b356abcb2b6b53"
+    },
+    {
+      "path": "fixtures/run-v1.py",
+      "bytes": 3302,
+      "sha256": "6b40840272c9c19f3c4f0e3f5839b093be4738e5069b002af523383c6cb73be0"
+    },
+    {
+      "path": "fixtures/run-v2.py",
+      "bytes": 3302,
+      "sha256": "132297665f69ef65e7bfb1abcaa01331d378a9bf94d5d4625a6b9e291fd36448"
+    },
+    {
+      "path": "fixtures/source-bundle-v1.json",
+      "bytes": 1390135,
+      "sha256": "e926f118801835e70cb0fc6ea81a96047d443cf236d73d923ddd1cb71685da73"
+    },
+    {
+      "path": "run-1/command.json",
+      "bytes": 1652,
+      "sha256": "ead816bd6613114ebe258d52bd09ddc55cd00c786ad6ef8b3a7f0244c5d18f6c"
+    },
+    {
+      "path": "run-1/status.json",
+      "bytes": 1757,
+      "sha256": "6cedca08fdc8f7779b5acdc707d5a0b075f9c9fa3eba153fd5577ce20bce176b"
+    },
+    {
+      "path": "run-1/stderr.txt",
+      "bytes": 94,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    },
+    {
+      "path": "run-1/stdout.txt",
+      "bytes": 1123,
+      "sha256": "c4bd723b09a848bab8398177c1c39181fba7f4942975a123f361864766b922e9"
+    },
+    {
+      "path": "run-2/command.json",
+      "bytes": 1652,
+      "sha256": "57f51558b834dc63c78bc10158fcd843617156a991d14f9285bc5f7ec29359f5"
+    },
+    {
+      "path": "run-2/status.json",
+      "bytes": 1758,
+      "sha256": "60666094abd652ec0e1af82e327c5286f0206fe63a31349b670bf2ac17a57158"
+    },
+    {
+      "path": "run-2/stderr.txt",
+      "bytes": 94,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    },
+    {
+      "path": "run-2/stdout.txt",
+      "bytes": 54288,
+      "sha256": "0943c2f61f7fc9eb1ba8a42afb9979f0d359e6992d0e98bd5ec1664512ebeafd"
+    },
+    {
+      "path": "sources/corrected/brokers/AlpacaAdapter.js",
+      "bytes": 61647,
+      "sha256": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d"
+    },
+    {
+      "path": "sources/corrected/brokers/KrakenIBrokerAdapter.js",
+      "bytes": 20012,
+      "sha256": "8f7f045d5d7e6ec24088dc696601c8ee41522839878c3d3e7f6d9166262e6a52"
+    },
+    {
+      "path": "sources/corrected/core/BacktestRunner.js",
+      "bytes": 37586,
+      "sha256": "75a536fcbaffc337eed6514e057f1b14c1f66731ee19fce349aeb86226fbfe83"
+    },
+    {
+      "path": "sources/corrected/core/CandleAggregator.js",
+      "bytes": 6600,
+      "sha256": "905ebcd54e300cf3679d250e2e4c3ba93114f62ccf0325a47bc2177807f91a8a"
+    },
+    {
+      "path": "sources/corrected/core/CandleProcessor.js",
+      "bytes": 56356,
+      "sha256": "ee750ecee3ea9bffea57687ba3470a9c9b336b4677c2fc7ffda0cab39f88ddd9"
+    },
+    {
+      "path": "sources/corrected/core/CandleStore.js",
+      "bytes": 14621,
+      "sha256": "4dfcd6b8af14c02f2f7c95e5967f5d6bd327f751b86a1b1c42923ec65e7cdfe0"
+    },
+    {
+      "path": "sources/corrected/core/ReplayClosedCandleBoundary.js",
+      "bytes": 1482,
+      "sha256": "dae0b940c1f11321326472449cdb78fa2271ea00e8af5dea0e9943d8d292657e"
+    },
+    {
+      "path": "sources/corrected/core/TradeReplayCapture.js",
+      "bytes": 18812,
+      "sha256": "9486de296e800801415d41c752edbcccdf98646905d8e9fb15beef5eafef879a"
+    },
+    {
+      "path": "sources/corrected/core/TradingLoop.js",
+      "bytes": 101042,
+      "sha256": "058976900c1ce09257fd6eb994b327226bd12d74aca00c62688cc4b858231927"
+    },
+    {
+      "path": "sources/corrected/foundation/ohlc-normalize.js",
+      "bytes": 4546,
+      "sha256": "d2e36fa331c19c859efb60b00b34e276a5bc4b9caa9e8d073808832b3390d0df"
+    },
+    {
+      "path": "sources/corrected/kraken_adapter_simple.js",
+      "bytes": 57523,
+      "sha256": "4078a049b53a52ec7b235dacf857b47ca92ef5bcff5d3617fb566cd25e7fc5bf"
+    },
+    {
+      "path": "sources/corrected/run-empire-v2.js",
+      "bytes": 190935,
+      "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8"
+    },
+    {
+      "path": "sources/corrected/scripts/candle-interpolator.js",
+      "bytes": 6407,
+      "sha256": "6aa97c8f363f1f0b060770eaf332fb0c47a4eca4768a3545b4b4eda65d95bed9"
+    },
+    {
+      "path": "sources/corrected/scripts/download-tsla-polygon.js",
+      "bytes": 3557,
+      "sha256": "1d54f86e9d7f5d5f9c1a9d40502d72b3391811062ad0841e5ee371d2edb4e711"
+    },
+    {
+      "path": "sources/corrected/scripts/download-tsla-walkback.js",
+      "bytes": 3400,
+      "sha256": "07e9731abc42b33735b187c749126b89a9daba37cb3c38309276fc83adba7906"
+    },
+    {
+      "path": "sources/corrected/scripts/download-tsla-walkforward.js",
+      "bytes": 3506,
+      "sha256": "c0112313fa0fa4256e63847df960f21cac8bd224552d62cf863e739b4f9cad3c"
+    },
+    {
+      "path": "sources/corrected/scripts/fetch-cryptocompare.js",
+      "bytes": 3887,
+      "sha256": "edfc42ec96de93439b7da7f252c38054fc911fef5ccc84d4b7eb2bede97eadd3"
+    },
+    {
+      "path": "sources/corrected/scripts/fetch-historical-candles.js",
+      "bytes": 4488,
+      "sha256": "ccd2ec52d7b46adc0cc311b415be812844ad50fefdd704d706c2e3a38888c1f7"
+    },
+    {
+      "path": "sources/corrected/scripts/fetch-stock-data.js",
+      "bytes": 9240,
+      "sha256": "5623f30bdafad8a3f1989b2cd0e8661c9d88f75abdbb50302a86508d501d7f14"
+    },
+    {
+      "path": "sources/corrected/tools/fetch-candles.py",
+      "bytes": 40098,
+      "sha256": "18aa669f7f32f38d0e3ee4d2c530e65c06eba72d5522ad88c8fe4dc455306bba"
+    },
+    {
+      "path": "sources/prior/core/BacktestRunner.js",
+      "bytes": 37175,
+      "sha256": "f6517cb87550e2ddacba54009deed9257d00255f0323253ed8cadb57b56bc995"
+    }
+  ],
+  "freezeExclusion": "This seal cannot include its own SHA; the parent delivery message records it."
+}

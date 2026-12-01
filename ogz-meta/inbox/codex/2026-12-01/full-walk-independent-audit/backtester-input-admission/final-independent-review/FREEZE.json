@@ -1,0 +1,977 @@
+{
+  "frozenUtc": "2026-12-01T10:42:30.383992+00:00",
+  "agent": "backtester_independent_a",
+  "task": "Independent historical candle-file admission and completion reporting review",
+  "sourceBase": "1ae7abbb67e530be9ceedfe47da0f8ba7ebe22e6",
+  "candidateTree": "6251e3defb4e65aa3482f666c71ef3c4239d8c3a",
+  "disposition": "No introduced defect established; one reachable pre-existing explicit-duration admission defect remains.",
+  "artifactCount": 193,
+  "totalBytes": 11750779,
+  "files": [
+    {
+      "path": "ALIGNMENT.json",
+      "sha256": "b6c512716da4957b102f27bcc603bb1affb9422d5dec02bfbf6e3ae1d285a958",
+      "bytes": 2984
+    },
+    {
+      "path": "ASSIGNED-SOURCE.json",
+      "sha256": "64d605fab6954c3c2effd75d2fd844b739a4c36204d2822b180a053a50917e6e",
+      "bytes": 370
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "79bbc3161c738eb0fea11c445feddaea1f2cdfe2f5a7949769b4aa20869d08eb",
+      "bytes": 1767
+    },
+    {
+      "path": "PROOF-CHECK.json",
+      "sha256": "4dfbdd2c8a0ab0bb5b2d98d0d159268e0962229bdb598c82b562e118e7ee3601",
+      "bytes": 16955
+    },
+    {
+      "path": "RESIDUAL-INTERVAL-RECEIPT.json",
+      "sha256": "91e202016ce4b053ca60204d85de39f06f3f1456fca04f132fd493034f57ce59",
+      "bytes": 6313
+    },
+    {
+      "path": "RESULTS.json",
+      "sha256": "c7b25bb96936fb6d931f36b824ee47b742ebff3ac307f57189d24b7180f46355",
+      "bytes": 42114
+    },
+    {
+      "path": "REVIEW.md",
+      "sha256": "45efc38b7346944773b6015ba4f87552fd55e7acceff8c2886e17d548123cbde",
+      "bytes": 10018
+    },
+    {
+      "path": "SOURCE-DRIFT.json",
+      "sha256": "797a67451ec7f69747032dba2b1db132279d23b12ee1e501e17f1457bad41471",
+      "bytes": 7365
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "sha256": "d266545556eaaef31fc69400871ed55c8ebd0162cac44245b7f1e7c5ad8f5124",
+      "bytes": 7731
+    },
+    {
+      "path": "candidate.patch",
+      "sha256": "9515f3b4252493ffb715d586e05478b493f33302e1f24d2ff7c1fd526068d3eb",
+      "bytes": 20456
+    },
+    {
+      "path": "fixtures/isolated-input.py",
+      "sha256": "e54fb9e1d648f9bd01a8a3f16e8826845ffc70827ebbd3bcfd71efdf4f43210e",
+      "bytes": 3142
+    },
+    {
+      "path": "fixtures/native-input.cjs",
+      "sha256": "849aca48508e250ae9536a3942b522505319448ee516da704f11cd5dab325bef",
+      "bytes": 6067
+    },
+    {
+      "path": "fixtures/pinned-source.json",
+      "sha256": "70a98d94a2ad403965232316304f3d2c4863f03e99c1a2c8688eeef1569f9fa6",
+      "bytes": 2166961
+    },
+    {
+      "path": "fixtures/run-review.py",
+      "sha256": "4fd77d4d81543da2a716ea7e677934f3828af25d338cf444a286d88afcf8ccf1",
+      "bytes": 2978
+    },
+    {
+      "path": "fixtures/verify-evidence-v1.py",
+      "sha256": "e7b756a1a2919bbd6f5fc20c51ecd1a0e015f1be8e9ca8f6baaf4f3b34f18ee8",
+      "bytes": 6289
+    },
+    {
+      "path": "fixtures/verify-evidence.py",
+      "sha256": "0db746445c2e8971e0c4764c64178368184b1303aff8e7da3a324c06550e2402",
+      "bytes": 6305
+    },
+    {
+      "path": "host-artifact-check-v1.failure.txt",
+      "sha256": "2c0451b0cb0d352661a3ac350b5a2635494b4415761587ff5f8d969066349dc3",
+      "bytes": 1153
+    },
+    {
+      "path": "runs/bad-tail-base/artifacts/logs/metrics.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "runs/bad-tail-base/artifacts/logs/telemetry.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "runs/bad-tail-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/alpaca-tsla-15m-input-review.json",
+      "sha256": "4abc6f6fed94ef55803a46e2c62d6d4f4aa9ede05c7ac2a5b1c53e2d24e7c007",
+      "bytes": 2284
+    },
+    {
+      "path": "runs/bad-tail-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-data/state.json.run.json",
+      "sha256": "ee668e75ef433a89fdff9789577179bf4349cc3804ef1a6db5aca85b7de73ea4",
+      "bytes": 1335
+    },
+    {
+      "path": "runs/bad-tail-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/ledger/autopsy_2026-12-01.jsonl",
+      "sha256": "48ebf0c7b149a230a0330bdd906e19d3f3284036b73a3761f170884feefdfa9e",
+      "bytes": 44121
+    },
+    {
+      "path": "runs/bad-tail-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121246276-10-input-review-base-bad-tail-2f4e9a8e-c920-460f-b10b-5728a80c4e8b/report-TSLA.json",
+      "sha256": "b7e4dc3dcca281f023778b0996fdb323f19b2b9f8f9740668f8a2333e7cb6e1c",
+      "bytes": 1576
+    },
+    {
+      "path": "runs/bad-tail-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121246276-10-input-review-base-bad-tail-2f4e9a8e-c920-460f-b10b-5728a80c4e8b/trades.csv",
+      "sha256": "23efea02212ac5d0c15fc364baf40bdf474930dfcbc5cdcef6e503694ce5c9d0",
+      "bytes": 957
+    },
+    {
+      "path": "runs/bad-tail-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native.stderr",
+      "sha256": "28ffa3f739a780a1373386faee3a6612ff43ddd50fd2612cd18644dc40838a3c",
+      "bytes": 1512
+    },
+    {
+      "path": "runs/bad-tail-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native.stdout",
+      "sha256": "db83e3377d01a8503e65064bd6a6aff63cb20960942ae28434016f639d678f5e",
+      "bytes": 778
+    },
+    {
+      "path": "runs/bad-tail-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/worker-result.json",
+      "sha256": "7524acc1989e31ae64f0480c5d04b3c817bd61f188bea8be28a210456eff2fd1",
+      "bytes": 43779
+    },
+    {
+      "path": "runs/bad-tail-base/launch.json",
+      "sha256": "f4e0e75280fa7c4e2ac19fcf83f43b2d4ce039e7ab54d399a4939bbbd32a5ef1",
+      "bytes": 881
+    },
+    {
+      "path": "runs/bad-tail-base/launcher.stderr",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "runs/bad-tail-base/launcher.stdout",
+      "sha256": "3de3df9dea6c2d074d3251558322cfbb74f105913b4cd164816dc1211c40e8ad",
+      "bytes": 304391
+    },
+    {
+      "path": "runs/bad-tail-base/receipt.json",
+      "sha256": "e5f4c18040cd5cd03faae73ba1636d989e89d290d75afed73e7733892fc26aaf",
+      "bytes": 288404
+    },
+    {
+      "path": "runs/bad-tail-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/alpaca-tsla-15m-input-review.json",
+      "sha256": "af0db2bb878a6dd74cfaeeee64058efe663efa509f2253824993f8f7abc8bf29",
+      "bytes": 2284
+    },
+    {
+      "path": "runs/bad-tail-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-data/state.json.run.json",
+      "sha256": "e7b47c35578bcf0ac7e33bd0f859b534d522683ce792629f30ffb61339b3cd26",
+      "bytes": 1340
+    },
+    {
+      "path": "runs/bad-tail-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121249261-10-input-review-candidate-bad-tail-b5ade6ab-cbcb-43fa-a90a-22f5739f2e0d/report-TSLA.json",
+      "sha256": "050e1729a40441d6a88b185e089dfc214d0794b9d325102bd3962bd0f52147c9",
+      "bytes": 2183
+    },
+    {
+      "path": "runs/bad-tail-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121249261-10-input-review-candidate-bad-tail-b5ade6ab-cbcb-43fa-a90a-22f5739f2e0d/trades.csv",
+      "sha256": "23efea02212ac5d0c15fc364baf40bdf474930dfcbc5cdcef6e503694ce5c9d0",
+      "bytes": 957
+    },
+    {
+      "path": "runs/bad-tail-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native.stderr",
+      "sha256": "5c4d7b157340f612ed7f282b02b15442940097955854a5cc94c717df6d79a046",
+      "bytes": 565
+    },
+    {
+      "path": "runs/bad-tail-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native.stdout",
+      "sha256": "e3246a2cc87e849372f714cb13e1ec5dc4c8ad2eb4c1b678429bfd25677cd894",
+      "bytes": 716
+    },
+    {
+      "path": "runs/bad-tail-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/worker-result.json",
+      "sha256": "81cf56d3c20d638be4934ad9ae3281a28d8891ff7593d7cd4bde98543a5a7efe",
+      "bytes": 43789
+    },
+    {
+      "path": "runs/bad-tail-candidate/launch.json",
+      "sha256": "1c2f7673f09c8efcf62600ed7f11f8d1bba411420f852fbe38c95c57dc9fe89a",
+      "bytes": 886
+    },
+    {
+      "path": "runs/bad-tail-candidate/launcher.stderr",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "runs/bad-tail-candidate/launcher.stdout",
+      "sha256": "c7bd74818c8ee026eabcae4c3fe9f54e28224b21e96e60e702ffafaa257d3d4a",
+      "bytes": 244594
+    },
+    {
+      "path": "runs/bad-tail-candidate/receipt.json",
+      "sha256": "5d0ae2eed214e5a2ddb3ecaa167488f439d457fdd1151831881c0e45b1832c50",
+      "bytes": 287825
+    },
+    {
+      "path": "runs/direct-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/alpaca-tsla-15m-input-review.json",
+      "sha256": "6e859cf8f4ba66f161d2dbc0e7294d489b3f79147a58164607aa77dda15d6e59",
+      "bytes": 2288
+    },
+    {
+      "path": "runs/direct-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/direct-result.json",
+      "sha256": "491acb218deb2e9b8779e21a23d5d653f1df77c3cf8c29f1f33cec74b594f6fc",
+      "bytes": 63978
+    },
+    {
+      "path": "runs/direct-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-data/state.json.run.json",
+      "sha256": "7698edadc40a375fb5814f381b70c84367d49a7174869073d73df8e46bcb5033",
+      "bytes": 1338
+    },
+    {
+      "path": "runs/direct-candidate/launch.json",
+      "sha256": "c597a1ea67fb2c6111db1fa4d2687083ab1856d24456c3be19c08e754dea3b6b",
+      "bytes": 884
+    },
+    {
+      "path": "runs/direct-candidate/launcher.stderr",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "runs/direct-candidate/launcher.stdout",
+      "sha256": "4dce45019c717591ad31512d55fd5ddce441555b8b45981bb45746ffd2836dc4",
+      "bytes": 264598
+    },
+    {
+      "path": "runs/direct-candidate/receipt.json",
+      "sha256": "03f5d001128b61f236e19a0d9236038dd527515e866c90d8511d11127197826d",
+      "bytes": 286648
+    },
+    {
+      "path": "runs/duplicate-row-base/artifacts/logs/metrics.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "runs/duplicate-row-base/artifacts/logs/telemetry.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "runs/duplicate-row-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/alpaca-tsla-15m-input-review.json",
+      "sha256": "457140ef0a50c9cc7d26b7d5b09da08a437f81dbbea60eea3ae78a57fd4c0034",
+      "bytes": 2355
+    },
+    {
+      "path": "runs/duplicate-row-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-data/state.json.run.json",
+      "sha256": "063ea2c1c5a4682a90aab2d1a6ec973d95fecc7e75d5d722162da39ca80ee6b4",
+      "bytes": 1340
+    },
+    {
+      "path": "runs/duplicate-row-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/ledger/autopsy_2026-12-01.jsonl",
+      "sha256": "ed12a48c5f0cc3f484e5406e9da369703429ee9aba33002609b3b175bd17fcc0",
+      "bytes": 46228
+    },
+    {
+      "path": "runs/duplicate-row-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121257303-10-input-review-base-duplicate-row-c449c3d9-8dcb-4e21-a28b-d6ec13c601ea/report-TSLA.json",
+      "sha256": "fd6bbddfb13ea38234091fa8d3c3f0124978bbc656315c8b91b7c4ba0d3c9abd",
+      "bytes": 1574
+    },
+    {
+      "path": "runs/duplicate-row-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121257303-10-input-review-base-duplicate-row-c449c3d9-8dcb-4e21-a28b-d6ec13c601ea/trades.csv",
+      "sha256": "23efea02212ac5d0c15fc364baf40bdf474930dfcbc5cdcef6e503694ce5c9d0",
+      "bytes": 957
+    },
+    {
+      "path": "runs/duplicate-row-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native.stderr",
+      "sha256": "07a7f3217e7e2a66d39ade7a0be70e6e6fe0681df4337dda52b17343836ecf77",
+      "bytes": 688
+    },
+    {
+      "path": "runs/duplicate-row-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native.stdout",
+      "sha256": "b20fd659a25b50df857da253714062be8e56a98506f3b07e6dcf7d6f053f52d8",
+      "bytes": 779
+    },
+    {
+      "path": "runs/duplicate-row-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/worker-result.json",
+      "sha256": "976e018683f54c9f8bad6da2ae8d7bbf2f275660dd83b335bc3ea5913cc327e7",
+      "bytes": 43934
+    },
+    {
+      "path": "runs/duplicate-row-base/launch.json",
+      "sha256": "394b7dba7882f417165b77a133c691451c7679264bed94443a7879593a091af3",
+      "bytes": 886
+    },
+    {
+      "path": "runs/duplicate-row-base/launcher.stderr",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "runs/duplicate-row-base/launcher.stdout",
+      "sha256": "8a94ce531e3df7ca00dcfa33b7de47bbdd783371976128de888250aaafd9633f",
+      "bytes": 306436
+    },
+    {
+      "path": "runs/duplicate-row-base/receipt.json",
+      "sha256": "113ea205c7a2f72a96b48679a8cb78853f454c8fb32aabfcccf775db6e118f99",
+      "bytes": 288428
+    },
+    {
+      "path": "runs/duplicate-row-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/alpaca-tsla-15m-input-review.json",
+      "sha256": "4012428945b8767c651414ebbf5292c560765ebf9b833e330d9f1d4748fd8ad5",
+      "bytes": 2355
+    },
+    {
+      "path": "runs/duplicate-row-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-data/state.json.run.json",
+      "sha256": "4fa1a92aa5a09f485f21fe5121a932d26af0da68dcbc90272a60ee477dd83fe0",
+      "bytes": 1345
+    },
+    {
+      "path": "runs/duplicate-row-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121259970-10-input-review-candidate-duplicate-row-38dd3a61-ae4d-42cc-9605-655e3a020fbd/report-TSLA.json",
+      "sha256": "4a6afc72720e52a35afcf8767c02494510367bfd9071f26b2d31329ac4094ad4",
+      "bytes": 2186
+    },
+    {
+      "path": "runs/duplicate-row-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121259970-10-input-review-candidate-duplicate-row-38dd3a61-ae4d-42cc-9605-655e3a020fbd/trades.csv",
+      "sha256": "23efea02212ac5d0c15fc364baf40bdf474930dfcbc5cdcef6e503694ce5c9d0",
+      "bytes": 957
+    },
+    {
+      "path": "runs/duplicate-row-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native.stderr",
+      "sha256": "fa9820cbb7169e12c477845b256f43ce1998db4c0c27a08dff77a22792047dd3",
+      "bytes": 568
+    },
+    {
+      "path": "runs/duplicate-row-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native.stdout",
+      "sha256": "809c8ddd12ac993610b2ea0b8c043e9c1f8dbe65cacc99015192846f4a32cb2b",
+      "bytes": 721
+    },
+    {
+      "path": "runs/duplicate-row-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/worker-result.json",
+      "sha256": "8e14973aacc345ebbaf2cfd9272c386bd6e2725f391cdafd5533a46eb6ec900c",
+      "bytes": 43944
+    },
+    {
+      "path": "runs/duplicate-row-candidate/launch.json",
+      "sha256": "be3b26640a50c60e036781f508305ec357d8553eba1a213a5afe4bfef8950ad9",
+      "bytes": 891
+    },
+    {
+      "path": "runs/duplicate-row-candidate/launcher.stderr",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "runs/duplicate-row-candidate/launcher.stdout",
+      "sha256": "4e559cbf8140823685525f03d20fe80c07e4766b17c916830eaa0375c7114267",
+      "bytes": 244939
+    },
+    {
+      "path": "runs/duplicate-row-candidate/receipt.json",
+      "sha256": "aeaa0c27ab7e562ae73920b18e81fcbc13f6dfe496d53dd7b3a4677fa8538950",
+      "bytes": 287850
+    },
+    {
+      "path": "runs/malformed-json-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/alpaca-tsla-15m-input-review.json",
+      "sha256": "df1e8621557f3c8c2edc5cf9ca1b6d9a7b214725f1390630957df1d9009dbe56",
+      "bytes": 13
+    },
+    {
+      "path": "runs/malformed-json-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-data/state.json.run.json",
+      "sha256": "7b68cac67c115b195f655d5ee54d3c8d07dcefc140018b02f90459fc194605dd",
+      "bytes": 1341
+    },
+    {
+      "path": "runs/malformed-json-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native.stderr",
+      "sha256": "c5a2ff1bb9deb4ffa98c81199b4e8c898b6a958d8cbdff3f2dd6007c6e7a059e",
+      "bytes": 510
+    },
+    {
+      "path": "runs/malformed-json-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native.stdout",
+      "sha256": "6fcaeb026793765056f79634074299bad41d1fe44b8de2018838990c4c4552e8",
+      "bytes": 185
+    },
+    {
+      "path": "runs/malformed-json-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/worker-result.json",
+      "sha256": "e79757a660049e4a2bbd68e20751504e5ba5294eac8714884ac27656339f0f9f",
+      "bytes": 43795
+    },
+    {
+      "path": "runs/malformed-json-base/launch.json",
+      "sha256": "c8c85f52278a9144ede5087a2bd034c3a8a790bbaba19fe52d1c78e73574ca98",
+      "bytes": 887
+    },
+    {
+      "path": "runs/malformed-json-base/launcher.stderr",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "runs/malformed-json-base/launcher.stdout",
+      "sha256": "5fde96df53579492b0fd59301a68f5172531dcb822c6bda750069be52ab98757",
+      "bytes": 235941
+    },
+    {
+      "path": "runs/malformed-json-base/receipt.json",
+      "sha256": "a14d073785d376cf819a29a8549115333aa9dc723708ed68d3c960426b114f86",
+      "bytes": 287079
+    },
+    {
+      "path": "runs/malformed-json-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/alpaca-tsla-15m-input-review.json",
+      "sha256": "df1e8621557f3c8c2edc5cf9ca1b6d9a7b214725f1390630957df1d9009dbe56",
+      "bytes": 13
+    },
+    {
+      "path": "runs/malformed-json-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-data/state.json.run.json",
+      "sha256": "dede2822fcd462c5e9e5b538c7607bbcc390d731d881e22a2d9ccf96168362c8",
+      "bytes": 1346
+    },
+    {
+      "path": "runs/malformed-json-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121265608-10-input-review-candidate-malformed-json-6488efe8-699a-4c6c-95e3-1871c63991a5/report-TSLA.json",
+      "sha256": "c68c5c5c49d51873b5e6256a82bffb619922eef396beaf0cc1b0ae153af6a00b",
+      "bytes": 2123
+    },
+    {
+      "path": "runs/malformed-json-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121265608-10-input-review-candidate-malformed-json-6488efe8-699a-4c6c-95e3-1871c63991a5/trades.csv",
+      "sha256": "23efea02212ac5d0c15fc364baf40bdf474930dfcbc5cdcef6e503694ce5c9d0",
+      "bytes": 957
+    },
+    {
+      "path": "runs/malformed-json-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native.stderr",
+      "sha256": "7e47a08e2073d8bf0f72905d2ebfb37e36c92c44f11b39496919943d5475acf2",
+      "bytes": 514
+    },
+    {
+      "path": "runs/malformed-json-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native.stdout",
+      "sha256": "490c2a6674171ba7805c3fdc4a207c62d259500e603d69d8096d4e4058ab1736",
+      "bytes": 727
+    },
+    {
+      "path": "runs/malformed-json-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/worker-result.json",
+      "sha256": "3d5ac1f92089512c6fe0e1137d1044e1dd953ec1e5a4cb812d704c374cf0248c",
+      "bytes": 43805
+    },
+    {
+      "path": "runs/malformed-json-candidate/launch.json",
+      "sha256": "1070639b97d68c4650726ca24c2b4e1e81d2607379f63d4293a49a7ef31b4ea0",
+      "bytes": 892
+    },
+    {
+      "path": "runs/malformed-json-candidate/launcher.stderr",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "runs/malformed-json-candidate/launcher.stdout",
+      "sha256": "ccea8556692c69ecdaaaa2888f971012d8103b43c28690c641170f1bc163d1ec",
+      "bytes": 241492
+    },
+    {
+      "path": "runs/malformed-json-candidate/receipt.json",
+      "sha256": "265a0477fe0f6c16227220b2b032abd4650dc72afa90e233e07f2cc274612862",
+      "bytes": 287853
+    },
+    {
+      "path": "runs/metadata-mismatch-base/artifacts/logs/metrics.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "runs/metadata-mismatch-base/artifacts/logs/telemetry.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "runs/metadata-mismatch-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/alpaca-tsla-15m-input-review.json",
+      "sha256": "82226a54e0093d60a72640db6cfb6da5c91984d1174ddbbdec6149110f5da88a",
+      "bytes": 2287
+    },
+    {
+      "path": "runs/metadata-mismatch-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-data/state.json.run.json",
+      "sha256": "bb8e5c0be153cf2dae3ad2aa13ade59adcd74d6ff6bba8ff790211ce18a45266",
+      "bytes": 1344
+    },
+    {
+      "path": "runs/metadata-mismatch-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/ledger/autopsy_2026-12-01.jsonl",
+      "sha256": "d839052de61623e12c3190f156a8d36bb461a11813624a30b112401d53933730",
+      "bytes": 46228
+    },
+    {
+      "path": "runs/metadata-mismatch-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121251929-10-input-review-base-metadata-mismatch-44add607-7c58-4d05-a27a-094666d95e37/report-TSLA.json",
+      "sha256": "87081f9983b5a7c9e24a77f4c24731cfc130dfba356d60067ba10cf58fc05118",
+      "bytes": 1574
+    },
+    {
+      "path": "runs/metadata-mismatch-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121251929-10-input-review-base-metadata-mismatch-44add607-7c58-4d05-a27a-094666d95e37/trades.csv",
+      "sha256": "23efea02212ac5d0c15fc364baf40bdf474930dfcbc5cdcef6e503694ce5c9d0",
+      "bytes": 957
+    },
+    {
+      "path": "runs/metadata-mismatch-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native.stderr",
+      "sha256": "07a7f3217e7e2a66d39ade7a0be70e6e6fe0681df4337dda52b17343836ecf77",
+      "bytes": 688
+    },
+    {
+      "path": "runs/metadata-mismatch-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native.stdout",
+      "sha256": "92368bb0e234eff2d8625213b8de5b6a2d548008ea0a641b962bc8bbecf624b9",
+      "bytes": 783
+    },
+    {
+      "path": "runs/metadata-mismatch-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/worker-result.json",
+      "sha256": "5d534f86c8365cdf1d9d88b84c116137254f92ee41ec6bea9264b11b22ebd6b5",
+      "bytes": 43800
+    },
+    {
+      "path": "runs/metadata-mismatch-base/launch.json",
+      "sha256": "6e2385166bcba5baf21c688d3f601f267076d4ae468c49df9140a2d45afe391c",
+      "bytes": 890
+    },
+    {
+      "path": "runs/metadata-mismatch-base/launcher.stderr",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "runs/metadata-mismatch-base/launcher.stdout",
+      "sha256": "c0de9a7569f8168e3a169a7dd51c00a87ff9f808f5a3923e3a16ffbc17b0fcb6",
+      "bytes": 306196
+    },
+    {
+      "path": "runs/metadata-mismatch-base/receipt.json",
+      "sha256": "b1ca5375171bf3db90d377c07aaf4924edd63d9f9a56386b8ec8b98a2261cb13",
+      "bytes": 288448
+    },
+    {
+      "path": "runs/metadata-mismatch-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/alpaca-tsla-15m-input-review.json",
+      "sha256": "059c057fa2b459eb34a27bd53f6a7da5c54db0971ef5c903d6b24fa60503833e",
+      "bytes": 2287
+    },
+    {
+      "path": "runs/metadata-mismatch-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-data/state.json.run.json",
+      "sha256": "eb65b93173e840f353b9b2b7a7e657495318f505424f662c5c144cc07e7e3dcd",
+      "bytes": 1349
+    },
+    {
+      "path": "runs/metadata-mismatch-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121254487-10-input-review-candidate-metadata-mismatch-ad4fc5b1-d2ec-4b2a-91ab-a26e836b306f/report-TSLA.json",
+      "sha256": "94772fbdd6a4499dfea34ceaa26068a60d015a6e52931efe443755426ff02571",
+      "bytes": 2178
+    },
+    {
+      "path": "runs/metadata-mismatch-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121254487-10-input-review-candidate-metadata-mismatch-ad4fc5b1-d2ec-4b2a-91ab-a26e836b306f/trades.csv",
+      "sha256": "23efea02212ac5d0c15fc364baf40bdf474930dfcbc5cdcef6e503694ce5c9d0",
+      "bytes": 957
+    },
+    {
+      "path": "runs/metadata-mismatch-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native.stderr",
+      "sha256": "3735556e0b162298c47d1d133e27bd5838b04324cede0d7f47b69d81d58a26d1",
+      "bytes": 560
+    },
+    {
+      "path": "runs/metadata-mismatch-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native.stdout",
+      "sha256": "b388c47798fa5bc7c2f875e096ced1292ba7819089cb69f5c04ac71cc430d7dc",
+      "bytes": 725
+    },
+    {
+      "path": "runs/metadata-mismatch-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/worker-result.json",
+      "sha256": "fa61fd47edc8895253e2c2801f356edcd4cab5e2321e1d865f57c7bebf6db916",
+      "bytes": 43810
+    },
+    {
+      "path": "runs/metadata-mismatch-candidate/launch.json",
+      "sha256": "4f8db4b9cd09ad5d746f2bb4e853140d0c89f39afcabedeef69b5433590367ba",
+      "bytes": 895
+    },
+    {
+      "path": "runs/metadata-mismatch-candidate/launcher.stderr",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "runs/metadata-mismatch-candidate/launcher.stdout",
+      "sha256": "7aa96dac546f38d1275396c7ee2ce722d179ad90a24d281366fb8040fee4661c",
+      "bytes": 244679
+    },
+    {
+      "path": "runs/metadata-mismatch-candidate/receipt.json",
+      "sha256": "2b2a1c8a2e0b7c7cd6ddc3c17911ad710a523fb68ff89a3f5726334bd200bb37",
+      "bytes": 287870
+    },
+    {
+      "path": "runs/valid-native-base/artifacts/logs/metrics.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "runs/valid-native-base/artifacts/logs/telemetry.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "runs/valid-native-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/alpaca-tsla-15m-input-review.json",
+      "sha256": "0441a4259f3f3622325062e2bfbcef796fea86705efc555ba699518514fa6f38",
+      "bytes": 2288
+    },
+    {
+      "path": "runs/valid-native-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-data/state.json.run.json",
+      "sha256": "64bc348ffc66d9f597debabd4048a8e939cea322942a9f3347178f6d91d4ffe5",
+      "bytes": 1339
+    },
+    {
+      "path": "runs/valid-native-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/ledger/autopsy_2026-12-01.jsonl",
+      "sha256": "bf92ee8d4e993f9d256c5628eedf9edd1e98d4d39b68fcae1a3a865821b008ec",
+      "bytes": 46228
+    },
+    {
+      "path": "runs/valid-native-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121240522-10-input-review-base-valid-native-4ce96562-90da-4a36-a38f-1f9daae2ba62/report-TSLA.json",
+      "sha256": "2baa41c6f9ae07cf09b1d2497eb2ee9f119da56aeec6f389d03cdc34d0e8f789",
+      "bytes": 1574
+    },
+    {
+      "path": "runs/valid-native-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121240522-10-input-review-base-valid-native-4ce96562-90da-4a36-a38f-1f9daae2ba62/trades.csv",
+      "sha256": "23efea02212ac5d0c15fc364baf40bdf474930dfcbc5cdcef6e503694ce5c9d0",
+      "bytes": 957
+    },
+    {
+      "path": "runs/valid-native-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native.stderr",
+      "sha256": "07a7f3217e7e2a66d39ade7a0be70e6e6fe0681df4337dda52b17343836ecf77",
+      "bytes": 688
+    },
+    {
+      "path": "runs/valid-native-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native.stdout",
+      "sha256": "1b911f2f07200bf57f06431e3c85b29da962807a87d2a8bd267e9d93f2e49f67",
+      "bytes": 778
+    },
+    {
+      "path": "runs/valid-native-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/worker-result.json",
+      "sha256": "8656df788e436ddd421fa969213bc6c0575b3d6d5f3fb58497da39b962f0b2cb",
+      "bytes": 43791
+    },
+    {
+      "path": "runs/valid-native-base/launch.json",
+      "sha256": "0c646448baf52cb9f3d9c03ad3400034a384c9e96af0d55a253815bc69fdc94d",
+      "bytes": 885
+    },
+    {
+      "path": "runs/valid-native-base/launcher.stderr",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "runs/valid-native-base/launcher.stdout",
+      "sha256": "5ed1e6ac9f879451dec9721c5aea1d6d1c55121e3800c8cf1368a18a650ca3e3",
+      "bytes": 306151
+    },
+    {
+      "path": "runs/valid-native-base/receipt.json",
+      "sha256": "b5f86136d5bbfca57e3b6e66c0580f479f4c14d452dd26c4815328b0a0fe1a04",
+      "bytes": 288423
+    },
+    {
+      "path": "runs/valid-native-candidate/artifacts/logs/metrics.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "runs/valid-native-candidate/artifacts/logs/telemetry.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "runs/valid-native-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/alpaca-tsla-15m-input-review.json",
+      "sha256": "d95518c161f0096650238157bce54c34acd35f45f9ca4109d057b1e6613daf21",
+      "bytes": 2288
+    },
+    {
+      "path": "runs/valid-native-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-data/state.json.run.json",
+      "sha256": "e376dc9ba314eb7b08c5c71b3be9bbb3ff9009fad6f44607646744c3588a3d67",
+      "bytes": 1344
+    },
+    {
+      "path": "runs/valid-native-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/ledger/autopsy_2026-12-01.jsonl",
+      "sha256": "beab548ae579f7e51598f3d864c8d9c4068989d4f45cf1e6280d7b1a1c0d641f",
+      "bytes": 46228
+    },
+    {
+      "path": "runs/valid-native-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121243427-10-input-review-candidate-valid-native-734bd9ef-1b7f-4d0a-94fc-8f9c3fd024ae/report-TSLA.json",
+      "sha256": "0d1acf7a51088a9b006e40ae007cfdc4095fd9400d3209494848268672da0710",
+      "bytes": 2054
+    },
+    {
+      "path": "runs/valid-native-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121243427-10-input-review-candidate-valid-native-734bd9ef-1b7f-4d0a-94fc-8f9c3fd024ae/trades.csv",
+      "sha256": "23efea02212ac5d0c15fc364baf40bdf474930dfcbc5cdcef6e503694ce5c9d0",
+      "bytes": 957
+    },
+    {
+      "path": "runs/valid-native-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native.stderr",
+      "sha256": "07a7f3217e7e2a66d39ade7a0be70e6e6fe0681df4337dda52b17343836ecf77",
+      "bytes": 688
+    },
+    {
+      "path": "runs/valid-native-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native.stdout",
+      "sha256": "a67cc6c16228f836cdaf8f596dac6167a40c61a44077f74185b79a868996c457",
+      "bytes": 783
+    },
+    {
+      "path": "runs/valid-native-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/worker-result.json",
+      "sha256": "fe39289286b71099a3f0d22a75cd9b24e3c08f22be22abeeece38c5e3c540c22",
+      "bytes": 43801
+    },
+    {
+      "path": "runs/valid-native-candidate/launch.json",
+      "sha256": "ca3f1b8684dc090ca61cfa4e2609388eb17037da2a89540d364046f944817077",
+      "bytes": 890
+    },
+    {
+      "path": "runs/valid-native-candidate/launcher.stderr",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "runs/valid-native-candidate/launcher.stdout",
+      "sha256": "655303a4d77b7b7dda20c31ffa5dbb2c535aa7acb27e40d283d93cc25bbedf84",
+      "bytes": 306840
+    },
+    {
+      "path": "runs/valid-native-candidate/receipt.json",
+      "sha256": "2d91e72b5695e0481e365736171d220013fd9b9d3406010682d21defbedffcd3",
+      "bytes": 288448
+    },
+    {
+      "path": "runs/wrong-interval-base/artifacts/logs/metrics.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "runs/wrong-interval-base/artifacts/logs/telemetry.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "runs/wrong-interval-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/alpaca-tsla-15m-input-review.json",
+      "sha256": "fbefeb66bd3b2e447028e979c5c0a10ba7e70eb0cdc848976199d0a8dda35ac6",
+      "bytes": 3463
+    },
+    {
+      "path": "runs/wrong-interval-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-data/state.json.run.json",
+      "sha256": "e8ae7d8754303f626208f724e8a8fcdbca92e257974ac340dcd8bb19c3bfb6bb",
+      "bytes": 1341
+    },
+    {
+      "path": "runs/wrong-interval-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/ledger/autopsy_2026-12-01.jsonl",
+      "sha256": "d7a10b920c1795fbb4ea5ac6ec49400aca537b7176c54265fbad04ff13f996d6",
+      "bytes": 46228
+    },
+    {
+      "path": "runs/wrong-interval-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121268584-10-input-review-base-wrong-interval-76d83c9e-52a7-42fa-9666-153e9a949d7c/report-TSLA.json",
+      "sha256": "435df681a4ecfa56c3258819842c659ca2afef6aa950c3200b5fd4a3cc858407",
+      "bytes": 1574
+    },
+    {
+      "path": "runs/wrong-interval-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121268584-10-input-review-base-wrong-interval-76d83c9e-52a7-42fa-9666-153e9a949d7c/trades.csv",
+      "sha256": "23efea02212ac5d0c15fc364baf40bdf474930dfcbc5cdcef6e503694ce5c9d0",
+      "bytes": 957
+    },
+    {
+      "path": "runs/wrong-interval-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native.stderr",
+      "sha256": "07a7f3217e7e2a66d39ade7a0be70e6e6fe0681df4337dda52b17343836ecf77",
+      "bytes": 688
+    },
+    {
+      "path": "runs/wrong-interval-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native.stdout",
+      "sha256": "157ec6cdf0033c64712fb5588ba3e6f72d12984aa751596fbdf11f52d4d702bf",
+      "bytes": 780
+    },
+    {
+      "path": "runs/wrong-interval-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/worker-result.json",
+      "sha256": "c40a18fd9108b653b38d635239d4f34669269b7c8a2e5ed53b5264b48ada7d4d",
+      "bytes": 45188
+    },
+    {
+      "path": "runs/wrong-interval-base/launch.json",
+      "sha256": "67f9994b7a5db1edab64ed8f7b4ce20d5e0b35dad622771f96d36efdc6b64e19",
+      "bytes": 887
+    },
+    {
+      "path": "runs/wrong-interval-base/launcher.stderr",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "runs/wrong-interval-base/launcher.stdout",
+      "sha256": "2817ccd4717010fbfdf13732a497baa0b840e2e3bf80ac5c87fe968c9c19745e",
+      "bytes": 309593
+    },
+    {
+      "path": "runs/wrong-interval-base/receipt.json",
+      "sha256": "72cdccaf8aaad1120403121ea9ae16f358b1ac2cd701c605079faeed32c3d90b",
+      "bytes": 288433
+    },
+    {
+      "path": "runs/wrong-interval-candidate/artifacts/logs/metrics.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "runs/wrong-interval-candidate/artifacts/logs/telemetry.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "runs/wrong-interval-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/alpaca-tsla-15m-input-review.json",
+      "sha256": "fbefeb66bd3b2e447028e979c5c0a10ba7e70eb0cdc848976199d0a8dda35ac6",
+      "bytes": 3463
+    },
+    {
+      "path": "runs/wrong-interval-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-data/state.json.run.json",
+      "sha256": "fcbc0382710f7811020e70a0f0d6153b44664741e8eca8b3d4cbd1fb630aa3d2",
+      "bytes": 1346
+    },
+    {
+      "path": "runs/wrong-interval-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/ledger/autopsy_2026-12-01.jsonl",
+      "sha256": "aeb10483265c4da37ecf907d3bfccdaaabb8448300a022428c43f40e285e1fb8",
+      "bytes": 46228
+    },
+    {
+      "path": "runs/wrong-interval-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121271397-10-input-review-candidate-wrong-interval-e62388c0-a822-4ca2-ad8e-f7b76956ac07/report-TSLA.json",
+      "sha256": "0231e995d07759d2999b7babe9952e0081db2866a5179b00f2c04ff5f634b1ec",
+      "bytes": 2054
+    },
+    {
+      "path": "runs/wrong-interval-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121271397-10-input-review-candidate-wrong-interval-e62388c0-a822-4ca2-ad8e-f7b76956ac07/trades.csv",
+      "sha256": "23efea02212ac5d0c15fc364baf40bdf474930dfcbc5cdcef6e503694ce5c9d0",
+      "bytes": 957
+    },
+    {
+      "path": "runs/wrong-interval-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native.stderr",
+      "sha256": "07a7f3217e7e2a66d39ade7a0be70e6e6fe0681df4337dda52b17343836ecf77",
+      "bytes": 688
+    },
+    {
+      "path": "runs/wrong-interval-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native.stdout",
+      "sha256": "5a3fd4a11055f0fc008072c09f352602f1778a863fb6900bdba06e35fcc141ea",
+      "bytes": 785
+    },
+    {
+      "path": "runs/wrong-interval-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/worker-result.json",
+      "sha256": "abfd03e64240f35127044e6854236745ca7b9f3c34146da0521521034547a2a2",
+      "bytes": 45198
+    },
+    {
+      "path": "runs/wrong-interval-candidate/launch.json",
+      "sha256": "414b6600ca817c7c57fb26b050b957786858a544416f12e97b730f94c90a219e",
+      "bytes": 892
+    },
+    {
+      "path": "runs/wrong-interval-candidate/launcher.stderr",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "runs/wrong-interval-candidate/launcher.stdout",
+      "sha256": "e71cf9fe86eaf5bdcb2cdba4eac36425b6eec433603d105f5763daf4aab22490",
+      "bytes": 310286
+    },
+    {
+      "path": "runs/wrong-interval-candidate/receipt.json",
+      "sha256": "1254c38b0ed2b4211cbd168fb754c39aec70633f1b501272cf1a8608872a3afb",
+      "bytes": 288458
+    },
+    {
+      "path": "source/base/core/BacktestRunner.js",
+      "sha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e",
+      "bytes": 27598
+    },
+    {
+      "path": "source/candidate/brokers/AlpacaAdapter.js",
+      "sha256": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+      "bytes": 61647
+    },
+    {
+      "path": "source/candidate/config/internals.json",
+      "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "bytes": 104109
+    },
+    {
+      "path": "source/candidate/config/settings.json",
+      "sha256": "41d46c6d9f9f098022464c091520dfbfdac9f8312fda51178eaadd7ba565f484",
+      "bytes": 137022
+    },
+    {
+      "path": "source/candidate/core/BacktestRunner.js",
+      "sha256": "f6517cb87550e2ddacba54009deed9257d00255f0323253ed8cadb57b56bc995",
+      "bytes": 37175
+    },
+    {
+      "path": "source/candidate/core/CandleProcessor.js",
+      "sha256": "ee750ecee3ea9bffea57687ba3470a9c9b336b4677c2fc7ffda0cab39f88ddd9",
+      "bytes": 56356
+    },
+    {
+      "path": "source/candidate/core/DataFileInstrument.js",
+      "sha256": "f0695f028b6a16ede82c2f91781da668141900a62688c35f7e00c7a49defe4b9",
+      "bytes": 4709
+    },
+    {
+      "path": "source/candidate/foundation/ConfigLoader.js",
+      "sha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+      "bytes": 267638
+    },
+    {
+      "path": "source/candidate/foundation/ohlc-normalize.js",
+      "sha256": "d2e36fa331c19c859efb60b00b34e276a5bc4b9caa9e8d073808832b3390d0df",
+      "bytes": 4546
+    },
+    {
+      "path": "source/candidate/run-empire-v2.js",
+      "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+      "bytes": 190935
+    },
+    {
+      "path": "source/candidate/scripts/download-tsla-polygon.js",
+      "sha256": "1d54f86e9d7f5d5f9c1a9d40502d72b3391811062ad0841e5ee371d2edb4e711",
+      "bytes": 3557
+    },
+    {
+      "path": "source/candidate/scripts/fetch-cryptocompare.js",
+      "sha256": "edfc42ec96de93439b7da7f252c38054fc911fef5ccc84d4b7eb2bede97eadd3",
+      "bytes": 3887
+    },
+    {
+      "path": "source/candidate/scripts/fetch-historical-candles.js",
+      "sha256": "ccd2ec52d7b46adc0cc311b415be812844ad50fefdd704d706c2e3a38888c1f7",
+      "bytes": 4488
+    },
+    {
+      "path": "source/candidate/scripts/fetch-stock-data.js",
+      "sha256": "5623f30bdafad8a3f1989b2cd0e8661c9d88f75abdbb50302a86508d501d7f14",
+      "bytes": 9240
+    },
+    {
+      "path": "source/candidate/tools/backtest-worker-env.js",
+      "sha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+      "bytes": 9580
+    },
+    {
+      "path": "source/candidate/tools/fetch-candles.py",
+      "sha256": "18aa669f7f32f38d0e3ee4d2c530e65c06eba72d5522ad88c8fe4dc455306bba",
+      "bytes": 40098
+    },
+    {
+      "path": "source/candidate/tools/matrix-sweep.js",
+      "sha256": "461b95e9f4cd4be243edbe4d21a988efab008a6691de8afe2b2add11b034a0c0",
+      "bytes": 50400
+    },
+    {
+      "path": "source/candidate/tools/parallel-backtest.js",
+      "sha256": "07dbefc865903c5100e93119015656d839c953ec877ce5ef73dc5c0833a73e72",
+      "bytes": 38464
+    }
+  ]
+}

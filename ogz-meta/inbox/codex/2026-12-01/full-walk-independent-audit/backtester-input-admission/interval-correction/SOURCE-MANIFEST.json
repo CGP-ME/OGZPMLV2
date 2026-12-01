@@ -1,0 +1,195 @@
+{
+  "committedBase": "1ae7abbb67e530be9ceedfe47da0f8ba7ebe22e6",
+  "startingCandidateTree": "6251e3defb4e65aa3482f666c71ef3c4239d8c3a",
+  "files": [
+    {
+      "path": "core/BacktestRunner.js",
+      "sha256": "f6517cb87550e2ddacba54009deed9257d00255f0323253ed8cadb57b56bc995",
+      "bytes": 37175,
+      "lines": 756,
+      "gitBlob": "b885588a8a3ad753361c501e8c4e3824910d1677"
+    },
+    {
+      "path": "core/CandleAggregator.js",
+      "sha256": "905ebcd54e300cf3679d250e2e4c3ba93114f62ccf0325a47bc2177807f91a8a",
+      "bytes": 6600,
+      "lines": 230,
+      "gitBlob": "911c4685d435111fbe57e845ea46873a537c1f13"
+    },
+    {
+      "path": "core/CandleStore.js",
+      "sha256": "4dfcd6b8af14c02f2f7c95e5967f5d6bd327f751b86a1b1c42923ec65e7cdfe0",
+      "bytes": 14621,
+      "lines": 363,
+      "gitBlob": "a45f5734500c485b695207a2621f4821fb71782e"
+    },
+    {
+      "path": "core/KrakenAdapterV2.js",
+      "sha256": "86d98ed9583d7e7feb3f696225142e68aeed327f8fc70e44b9a663333f6d396c",
+      "bytes": 10678,
+      "lines": 357,
+      "gitBlob": "14230ad2d3510c6684a80d8eb7b7969b89db599f"
+    },
+    {
+      "path": "brokers/KrakenIBrokerAdapter.js",
+      "sha256": "8f7f045d5d7e6ec24088dc696601c8ee41522839878c3d3e7f6d9166262e6a52",
+      "bytes": 20012,
+      "lines": 586,
+      "gitBlob": "d03ef6f2c50e3361d8a33ed9a27e4b3c2f940711"
+    },
+    {
+      "path": "brokers/AlpacaAdapter.js",
+      "sha256": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+      "bytes": 61647,
+      "lines": 1364,
+      "gitBlob": "cee6df91d7370d9e58b32e4f456447dd2289ec83"
+    },
+    {
+      "path": "scripts/fetch-stock-data.js",
+      "sha256": "5623f30bdafad8a3f1989b2cd0e8661c9d88f75abdbb50302a86508d501d7f14",
+      "bytes": 9240,
+      "lines": 262,
+      "gitBlob": "1053e3f0e416d4965d679018a0ee94231c3da3e1"
+    },
+    {
+      "path": "scripts/download-tsla-polygon.js",
+      "sha256": "1d54f86e9d7f5d5f9c1a9d40502d72b3391811062ad0841e5ee371d2edb4e711",
+      "bytes": 3557,
+      "lines": 127,
+      "gitBlob": "6bf65fbfb1a532f397c9bf1831394f8a2407cf7c"
+    },
+    {
+      "path": "scripts/download-tsla-walkforward.js",
+      "sha256": "c0112313fa0fa4256e63847df960f21cac8bd224552d62cf863e739b4f9cad3c",
+      "bytes": 3506,
+      "lines": 123,
+      "gitBlob": "d301fa16ec28cd25d9160e3ae2c75639de5662de"
+    },
+    {
+      "path": "scripts/download-tsla-walkback.js",
+      "sha256": "07e9731abc42b33735b187c749126b89a9daba37cb3c38309276fc83adba7906",
+      "bytes": 3400,
+      "lines": 122,
+      "gitBlob": "d209750bc8f534d734f128ed6735e05c4bbe869e"
+    },
+    {
+      "path": "scripts/fetch-historical-candles.js",
+      "sha256": "ccd2ec52d7b46adc0cc311b415be812844ad50fefdd704d706c2e3a38888c1f7",
+      "bytes": 4488,
+      "lines": 140,
+      "gitBlob": "c82967265360061f32b4b3c011fb9b78fee83d1b"
+    },
+    {
+      "path": "scripts/fetch-cryptocompare.js",
+      "sha256": "edfc42ec96de93439b7da7f252c38054fc911fef5ccc84d4b7eb2bede97eadd3",
+      "bytes": 3887,
+      "lines": 126,
+      "gitBlob": "177ff8aac625f84c3f87d81bf74ffccfa6606d44"
+    },
+    {
+      "path": "scripts/candle-interpolator.js",
+      "sha256": "6aa97c8f363f1f0b060770eaf332fb0c47a4eca4768a3545b4b4eda65d95bed9",
+      "bytes": 6407,
+      "lines": 191,
+      "gitBlob": "1c5e76b6322d91a72b83f9d95c60d45fb69ed960"
+    },
+    {
+      "path": "tools/fetch-candles.py",
+      "sha256": "18aa669f7f32f38d0e3ee4d2c530e65c06eba72d5522ad88c8fe4dc455306bba",
+      "bytes": 40098,
+      "lines": 785,
+      "gitBlob": "52742efc8ae21ff579720ecd1d41ba5603a7a4cd"
+    },
+    {
+      "path": "foundation/ohlc-normalize.js",
+      "sha256": "d2e36fa331c19c859efb60b00b34e276a5bc4b9caa9e8d073808832b3390d0df",
+      "bytes": 4546,
+      "lines": 112,
+      "gitBlob": "f9326d08c9e7a15d44e5a502c9fd97e6c7238d69"
+    },
+    {
+      "path": "kraken_adapter_simple.js",
+      "sha256": "4078a049b53a52ec7b235dacf857b47ca92ef5bcff5d3617fb566cd25e7fc5bf",
+      "bytes": 57523,
+      "lines": 1480,
+      "gitBlob": "cdee22524bbe010fa11f615f5ce34403664af57f"
+    }
+  ],
+  "correctedSource": {
+    "path": "source/corrected/core/BacktestRunner.js",
+    "sha256": "75a536fcbaffc337eed6514e057f1b14c1f66731ee19fce349aeb86226fbfe83",
+    "bytes": 37586,
+    "lines": 762
+  },
+  "throwLinesUnchanged": true,
+  "restoredSources": {
+    "config/internals.json": {
+      "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7"
+    },
+    "config/settings.json": {
+      "sha256": "41d46c6d9f9f098022464c091520dfbfdac9f8312fda51178eaadd7ba565f484"
+    },
+    "core/BacktestRunner.js": {
+      "sha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e"
+    },
+    "core/ExitContractManager.js": {
+      "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb"
+    },
+    "core/OrderExecutor.js": {
+      "sha256": "f6bae8e02cde1e0a68cea5385c99ecdff9fef5fefd202206f63a0753cbc03804"
+    },
+    "core/StateManager.js": {
+      "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff"
+    },
+    "core/StrategyOrchestrator.js": {
+      "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739"
+    },
+    "core/TradingLoop.js": {
+      "sha256": "058976900c1ce09257fd6eb994b327226bd12d74aca00c62688cc4b858231927"
+    },
+    "core/dto/DecisionLedgerSchema.js": {
+      "sha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf"
+    },
+    "foundation/ConfigLoader.js": {
+      "sha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869"
+    },
+    "modules/DonchianBreakout.js": {
+      "sha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9"
+    },
+    "modules/EMATrendRetest.js": {
+      "sha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba"
+    },
+    "modules/PropSafeEMAPullback.js": {
+      "sha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393"
+    },
+    "modules/RSI2MeanReversion.js": {
+      "sha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611"
+    },
+    "modules/TimeSeriesMomentum.js": {
+      "sha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900"
+    },
+    "ogzprime-ssl-server.js": {
+      "sha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2"
+    },
+    "test/mercury-astra-challenger.test.js": {
+      "sha256": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689"
+    },
+    "test/session-router-fail-safe.test.js": {
+      "sha256": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a"
+    },
+    "test/trade-replay-capture-contract.test.js": {
+      "sha256": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43"
+    },
+    "trai_brain/mercury-bridge/react-loop.js": {
+      "sha256": "00d124bbf097343878fd163b15f3ca817595393a67f5691f9e1326b1dfab9644"
+    }
+  },
+  "variantRunnerHashes": {
+    "start": "f6517cb87550e2ddacba54009deed9257d00255f0323253ed8cadb57b56bc995",
+    "corrected": "75a536fcbaffc337eed6514e057f1b14c1f66731ee19fce349aeb86226fbfe83"
+  },
+  "patches": {
+    "correction.patch": "a09aebf78b15439a1ccca0669b4c6587833122ec2638e33db154772a87aed921",
+    "cumulative-from-base.patch": "d46102a09335fbdc861bcb01309f109d531b2194fe4d8c12640bcbb207751cc0"
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "finding": "Residual explicit candle duration conflicts with declared replay timeframe",
+  "introducedByCandidate": false,
+  "candidateTree": "6251e3defb4e65aa3482f666c71ef3c4239d8c3a",
+  "sourceBase": "1ae7abbb67e530be9ceedfe47da0f8ba7ebe22e6",
+  "scope": "Explicit supplied etime minus t, independent of missing bars/calendar completeness.",
+  "variants": [
+    {
+      "variant": "base",
+      "workerReceipt": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/runs/wrong-interval-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/worker-result.json",
+      "workerReceiptSha256": "c40a18fd9108b653b38d635239d4f34669269b7c8a2e5ed53b5264b48ada7d4d",
+      "report": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/runs/wrong-interval-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121268584-10-input-review-base-wrong-interval-76d83c9e-52a7-42fa-9666-153e9a949d7c/report-TSLA.json",
+      "reportSha256": "435df681a4ecfa56c3258819842c659ca2afef6aa950c3200b5fd4a3cc858407",
+      "rowCount": 24,
+      "explicitDurationMs": [
+        60000
+      ],
+      "adjacentStartDeltasMs": [
+        60000
+      ],
+      "declaredTimeframes": [
+        "15m"
+      ],
+      "firstRow": {
+        "t": 1736173800000,
+        "o": 99.97,
+        "h": 100.3,
+        "l": 99.7,
+        "c": 100,
+        "v": 10000,
+        "etime": 1736173860000,
+        "timeframe": "15m",
+        "symbol": "TSLA",
+        "complete": true
+      },
+      "lastRow": {
+        "t": 1736175180000,
+        "o": 100.27,
+        "h": 100.6,
+        "l": 100,
+        "c": 100.3,
+        "v": 10000,
+        "etime": 1736175240000,
+        "timeframe": "15m",
+        "symbol": "TSLA",
+        "complete": true
+      },
+      "workerExit": 0,
+      "summary": {
+        "totalTrades": 0,
+        "message": "No trades recorded",
+        "initialBalance": 10000,
+        "finalBalance": 10000,
+        "totalReturn": 0,
+        "totalPnL": 0,
+        "duration": "0.2s",
+        "candlesProcessed": 24,
+        "errors": 0,
+        "executionErrors": 0,
+        "windowEndErrors": 0,
+        "executionComplete": true
+      },
+      "inputAdmission": null,
+      "dataCoverage": {
+        "dataFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/alpaca-tsla-15m-input-review.json",
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "expectedCandles": 24,
+        "candlesProcessed": 24,
+        "startTimestamp": 1736173800000,
+        "endTimestamp": 1736175180000,
+        "startIso": "2025-01-06T14:30:00.000Z",
+        "endIso": "2025-01-06T14:53:00.000Z",
+        "complete": true
+      },
+      "tradeCount": 0
+    },
+    {
+      "variant": "candidate",
+      "workerReceipt": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/runs/wrong-interval-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/worker-result.json",
+      "workerReceiptSha256": "abfd03e64240f35127044e6854236745ca7b9f3c34146da0521521034547a2a2",
+      "report": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/runs/wrong-interval-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/native-output/runs/1796121271397-10-input-review-candidate-wrong-interval-e62388c0-a822-4ca2-ad8e-f7b76956ac07/report-TSLA.json",
+      "reportSha256": "0231e995d07759d2999b7babe9952e0081db2866a5179b00f2c04ff5f634b1ec",
+      "rowCount": 24,
+      "explicitDurationMs": [
+        60000
+      ],
+      "adjacentStartDeltasMs": [
+        60000
+      ],
+      "declaredTimeframes": [
+        "15m"
+      ],
+      "firstRow": {
+        "t": 1736173800000,
+        "o": 99.97,
+        "h": 100.3,
+        "l": 99.7,
+        "c": 100,
+        "v": 10000,
+        "etime": 1736173860000,
+        "timeframe": "15m",
+        "symbol": "TSLA",
+        "complete": true
+      },
+      "lastRow": {
+        "t": 1736175180000,
+        "o": 100.27,
+        "h": 100.6,
+        "l": 100,
+        "c": 100.3,
+        "v": 10000,
+        "etime": 1736175240000,
+        "timeframe": "15m",
+        "symbol": "TSLA",
+        "complete": true
+      },
+      "workerExit": 0,
+      "summary": {
+        "totalTrades": 0,
+        "message": "No trades recorded",
+        "initialBalance": 10000,
+        "finalBalance": 10000,
+        "totalReturn": 0,
+        "totalPnL": 0,
+        "duration": "0.2s",
+        "candlesProcessed": 24,
+        "candlesAttempted": 24,
+        "candlesAccepted": 24,
+        "candlesRejected": 0,
+        "inputErrors": 0,
+        "errors": 0,
+        "executionErrors": 0,
+        "windowEndErrors": 0,
+        "executionComplete": true
+      },
+      "inputAdmission": {
+        "status": "accepted",
+        "expectedCandles": 24,
+        "validatedCandles": 24,
+        "failures": [],
+        "fileScopeAccepted": true
+      },
+      "dataCoverage": {
+        "dataFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/alpaca-tsla-15m-input-review.json",
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "expectedCandles": 24,
+        "validatedCandles": 24,
+        "attemptedCandles": 24,
+        "acceptedCandles": 24,
+        "rejectedCandles": 0,
+        "candlesProcessed": 24,
+        "startTimestamp": 1736173800000,
+        "endTimestamp": 1736175180000,
+        "startIso": "2025-01-06T14:30:00.000Z",
+        "endIso": "2025-01-06T14:53:00.000Z",
+        "lastAcceptedTimestamp": 1736175180000,
+        "coverageBasis": "provided_rows",
+        "complete": true
+      },
+      "tradeCount": 0
+    }
+  ]
+}

@@ -1,0 +1,2989 @@
+{
+  "derivedFrom": "run-2/stdout.txt",
+  "sourceSha256": "0943c2f61f7fc9eb1ba8a42afb9979f0d359e6992d0e98bd5ec1664512ebeafd",
+  "results": [
+    {
+      "variant": "prior",
+      "descriptor": {
+        "schemaVersion": 1,
+        "launchProfile": "backtest-all",
+        "identity": {
+          "broker": "alpaca",
+          "assetClass": "stocks",
+          "tradingPair": "SYNTH",
+          "symbols": [
+            "SYNTH"
+          ],
+          "candleTimeframe": "1m"
+        },
+        "data": {
+          "candleFile": "/tmp/interval-review-ivoSar/synth-1m.json"
+        },
+        "report": {
+          "tag": "independent-interval",
+          "outputDir": "/tmp/interval-review-ivoSar/reports"
+        },
+        "state": {
+          "stateFile": "/tmp/interval-review-ivoSar/state/state.json",
+          "dataDir": "/tmp/interval-review-ivoSar/state",
+          "freshStart": true
+        },
+        "services": {
+          "dashboard": false,
+          "notifications": false,
+          "sentry": false,
+          "webhookOrders": false
+        },
+        "feeProfile": "ttp_real"
+      },
+      "intervalMs": 60000,
+      "producedCandles": [
+        {
+          "t": 1683034200125,
+          "o": 100,
+          "h": 103,
+          "l": 99,
+          "c": 101,
+          "v": 100
+        },
+        {
+          "t": 1683034260125,
+          "o": 100,
+          "h": 103,
+          "l": 99,
+          "c": 101,
+          "v": 100
+        },
+        {
+          "t": 1683034320125,
+          "o": 100,
+          "h": 103,
+          "l": 99,
+          "c": 101,
+          "v": 100
+        }
+      ],
+      "admission": [
+        {
+          "name": "producer_missing_ends",
+          "input": {
+            "metadata": {
+              "provider": "alpaca",
+              "feed": "iex",
+              "feedType": "single-exchange",
+              "adjustment": "raw",
+              "sessionProfile": "synthetic",
+              "timestampConvention": "bar_start_ms_aligned",
+              "symbol": "SYNTH",
+              "timeframe": "1m",
+              "alpacaTimeframe": "1Min",
+              "requestedStart": "2023-05-02T13:30:00.125Z",
+              "requestedEnd": "2023-05-02T13:33:00.125Z",
+              "firstTimestamp": 1683034200125,
+              "firstIso": "2023-05-02T13:30:00.125Z",
+              "lastTimestamp": 1683034320125,
+              "lastIso": "2023-05-02T13:32:00.125Z",
+              "candleCount": 3,
+              "generatedAt": "2026-12-01T11:03:03.283Z",
+              "source": "scripts/fetch-stock-data.js"
+            },
+            "candles": [
+              {
+                "t": 1683034200125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100
+              },
+              {
+                "t": 1683034260125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100
+              },
+              {
+                "t": 1683034320125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100
+              }
+            ]
+          },
+          "expectedAcceptedForCorrected": true,
+          "expectedRejection": null,
+          "result": {
+            "candles": [
+              {
+                "t": 1683034200125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "etime": 1683034260125
+              },
+              {
+                "t": 1683034260125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "etime": 1683034320125
+              },
+              {
+                "t": 1683034320125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "etime": 1683034380125
+              }
+            ],
+            "receipt": {
+              "status": "accepted",
+              "expectedCandles": 3,
+              "validatedCandles": 3,
+              "failures": []
+            }
+          }
+        },
+        {
+          "name": "explicit_exclusive_ends",
+          "input": [
+            {
+              "t": 1683034200125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "etime": 1683034260125
+            },
+            {
+              "t": 1683034260125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "etime": 1683034320125
+            }
+          ],
+          "expectedAcceptedForCorrected": true,
+          "expectedRejection": null,
+          "result": {
+            "candles": [
+              {
+                "t": 1683034200125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "etime": 1683034260125
+              },
+              {
+                "t": 1683034260125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "etime": 1683034320125
+              }
+            ],
+            "receipt": {
+              "status": "accepted",
+              "expectedCandles": 2,
+              "validatedCandles": 2,
+              "failures": []
+            }
+          }
+        },
+        {
+          "name": "iso_end_alias",
+          "input": [
+            {
+              "t": "2023-05-02T13:30:00.125Z",
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "endTime": "2023-05-02T13:31:00.125Z"
+            },
+            {
+              "t": "2023-05-02T13:31:00.125Z",
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "endTime": "2023-05-02T13:32:00.125Z"
+            }
+          ],
+          "expectedAcceptedForCorrected": true,
+          "expectedRejection": null,
+          "result": {
+            "candles": [
+              {
+                "t": 1683034200125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "etime": 1683034260125
+              },
+              {
+                "t": 1683034260125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "etime": 1683034320125
+              }
+            ],
+            "receipt": {
+              "status": "accepted",
+              "expectedCandles": 2,
+              "validatedCandles": 2,
+              "failures": []
+            }
+          }
+        },
+        {
+          "name": "seconds_end_alias",
+          "input": [
+            {
+              "t": 1683034200.125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "end": "1683034260.125"
+            },
+            {
+              "t": 1683034260.125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "end": "1683034320.125"
+            }
+          ],
+          "expectedAcceptedForCorrected": true,
+          "expectedRejection": null,
+          "result": {
+            "candles": [
+              {
+                "t": 1683034200125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "etime": 1683034260125
+              },
+              {
+                "t": 1683034260125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "etime": 1683034320125
+              }
+            ],
+            "receipt": {
+              "status": "accepted",
+              "expectedCandles": 2,
+              "validatedCandles": 2,
+              "failures": []
+            }
+          }
+        },
+        {
+          "name": "gap_without_ends",
+          "input": [
+            {
+              "t": 1683034200125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100
+            },
+            {
+              "t": 1683034380125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100
+            }
+          ],
+          "expectedAcceptedForCorrected": true,
+          "expectedRejection": null,
+          "result": {
+            "candles": [
+              {
+                "t": 1683034200125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "etime": 1683034260125
+              },
+              {
+                "t": 1683034380125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "etime": 1683034440125
+              }
+            ],
+            "receipt": {
+              "status": "accepted",
+              "expectedCandles": 2,
+              "validatedCandles": 2,
+              "failures": []
+            }
+          }
+        },
+        {
+          "name": "short_duration",
+          "input": [
+            {
+              "t": 1683034200125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "etime": 1683034230125
+            },
+            {
+              "t": 1683034260125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "etime": 1683034290125
+            }
+          ],
+          "expectedAcceptedForCorrected": false,
+          "expectedRejection": "interval_duration_mismatch",
+          "result": {
+            "candles": [
+              {
+                "t": 1683034200125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "etime": 1683034230125
+              },
+              {
+                "t": 1683034260125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "etime": 1683034290125
+              }
+            ],
+            "receipt": {
+              "status": "accepted",
+              "expectedCandles": 2,
+              "validatedCandles": 2,
+              "failures": []
+            }
+          }
+        },
+        {
+          "name": "long_duration",
+          "input": [
+            {
+              "t": 1683034200125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "etime": 1683034320125
+            },
+            {
+              "t": 1683034320125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "etime": 1683034440125
+            }
+          ],
+          "expectedAcceptedForCorrected": false,
+          "expectedRejection": "interval_duration_mismatch",
+          "result": {
+            "candles": [
+              {
+                "t": 1683034200125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "etime": 1683034320125
+              },
+              {
+                "t": 1683034320125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "etime": 1683034440125
+              }
+            ],
+            "receipt": {
+              "status": "accepted",
+              "expectedCandles": 2,
+              "validatedCandles": 2,
+              "failures": []
+            }
+          }
+        },
+        {
+          "name": "raw_inclusive_end",
+          "input": [
+            {
+              "t": 1683034200125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "etime": 1683034260124
+            },
+            {
+              "t": 1683034260125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "etime": 1683034320124
+            }
+          ],
+          "expectedAcceptedForCorrected": false,
+          "expectedRejection": "interval_duration_mismatch",
+          "result": {
+            "candles": [
+              {
+                "t": 1683034200125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "etime": 1683034260124
+              },
+              {
+                "t": 1683034260125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "etime": 1683034320124
+              }
+            ],
+            "receipt": {
+              "status": "accepted",
+              "expectedCandles": 2,
+              "validatedCandles": 2,
+              "failures": []
+            }
+          }
+        },
+        {
+          "name": "overlap_missing_ends",
+          "input": [
+            {
+              "t": 1683034200125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100
+            },
+            {
+              "t": 1683034230125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100
+            },
+            {
+              "t": 1683034260125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100
+            }
+          ],
+          "expectedAcceptedForCorrected": false,
+          "expectedRejection": "overlapping_intervals",
+          "result": {
+            "candles": [
+              {
+                "t": 1683034200125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "etime": 1683034260125
+              },
+              {
+                "t": 1683034230125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "etime": 1683034290125
+              },
+              {
+                "t": 1683034260125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "etime": 1683034320125
+              }
+            ],
+            "receipt": {
+              "status": "accepted",
+              "expectedCandles": 3,
+              "validatedCandles": 3,
+              "failures": []
+            }
+          }
+        },
+        {
+          "name": "overlap_explicit_ends",
+          "input": [
+            {
+              "t": 1683034200125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "etime": 1683034260125
+            },
+            {
+              "t": 1683034230125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "etime": 1683034290125
+            },
+            {
+              "t": 1683034260125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "etime": 1683034320125
+            }
+          ],
+          "expectedAcceptedForCorrected": false,
+          "expectedRejection": "overlapping_intervals",
+          "result": {
+            "candles": [
+              {
+                "t": 1683034200125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "etime": 1683034260125
+              },
+              {
+                "t": 1683034230125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "etime": 1683034290125
+              },
+              {
+                "t": 1683034260125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "etime": 1683034320125
+              }
+            ],
+            "receipt": {
+              "status": "accepted",
+              "expectedCandles": 3,
+              "validatedCandles": 3,
+              "failures": []
+            }
+          }
+        }
+      ],
+      "native": [
+        {
+          "name": "producer_missing_ends",
+          "input": {
+            "metadata": {
+              "provider": "alpaca",
+              "feed": "iex",
+              "feedType": "single-exchange",
+              "adjustment": "raw",
+              "sessionProfile": "synthetic",
+              "timestampConvention": "bar_start_ms_aligned",
+              "symbol": "SYNTH",
+              "timeframe": "1m",
+              "alpacaTimeframe": "1Min",
+              "requestedStart": "2023-05-02T13:30:00.125Z",
+              "requestedEnd": "2023-05-02T13:33:00.125Z",
+              "firstTimestamp": 1683034200125,
+              "firstIso": "2023-05-02T13:30:00.125Z",
+              "lastTimestamp": 1683034320125,
+              "lastIso": "2023-05-02T13:32:00.125Z",
+              "candleCount": 3,
+              "generatedAt": "2026-12-01T11:03:03.283Z",
+              "source": "scripts/fetch-stock-data.js"
+            },
+            "candles": [
+              {
+                "t": 1683034200125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100
+              },
+              {
+                "t": 1683034260125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100
+              },
+              {
+                "t": 1683034320125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100
+              }
+            ]
+          },
+          "result": {
+            "success": true,
+            "exitCode": 0,
+            "errors": 0,
+            "executionErrors": 0,
+            "windowEndErrors": 0,
+            "reportSaved": true,
+            "candlesProcessed": 3,
+            "candlesAttempted": 3,
+            "candlesAccepted": 3,
+            "candlesRejected": 0,
+            "inputErrors": 0,
+            "expectedCandles": 3
+          },
+          "stored": [
+            {
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "t": 1683034200125,
+              "etime": 1683034260125,
+              "timeframe": "1m",
+              "symbol": "SYNTH",
+              "symbolSource": "payload",
+              "timeframeSource": "payload",
+              "brokerId": "alpaca",
+              "accountId": "backtest",
+              "accountIdSource": "backtest",
+              "assetClass": "stocks",
+              "executionMode": "backtest",
+              "traceId": "candle_1796122983310_nzwhhr",
+              "scopeKey": "backtest:alpaca:backtest:stocks:SYNTH:1m",
+              "scopeKeyVersion": 2
+            },
+            {
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "t": 1683034260125,
+              "etime": 1683034320125,
+              "timeframe": "1m",
+              "symbol": "SYNTH",
+              "symbolSource": "payload",
+              "timeframeSource": "payload",
+              "brokerId": "alpaca",
+              "accountId": "backtest",
+              "accountIdSource": "backtest",
+              "assetClass": "stocks",
+              "executionMode": "backtest",
+              "traceId": "candle_1796122983318_qm84wz",
+              "scopeKey": "backtest:alpaca:backtest:stocks:SYNTH:1m",
+              "scopeKeyVersion": 2
+            },
+            {
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "t": 1683034320125,
+              "etime": 1683034380125,
+              "timeframe": "1m",
+              "symbol": "SYNTH",
+              "symbolSource": "payload",
+              "timeframeSource": "payload",
+              "brokerId": "alpaca",
+              "accountId": "backtest",
+              "accountIdSource": "backtest",
+              "assetClass": "stocks",
+              "executionMode": "backtest",
+              "traceId": "candle_1796122983319_p5ueml",
+              "scopeKey": "backtest:alpaca:backtest:stocks:SYNTH:1m",
+              "scopeKeyVersion": 2
+            }
+          ],
+          "indicatorInputs": [
+            {
+              "t": 1683034200125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100
+            },
+            {
+              "t": 1683034260125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100
+            },
+            {
+              "t": 1683034320125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100
+            }
+          ],
+          "strategyInputs": [
+            {
+              "symbol": "SYNTH",
+              "candle": {
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "t": 1683034200125,
+                "etime": 1683034260125,
+                "timeframe": "1m",
+                "symbol": "SYNTH",
+                "symbolSource": "payload",
+                "timeframeSource": "payload",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "accountIdSource": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "traceId": "candle_1796122983310_nzwhhr",
+                "scopeKey": "backtest:alpaca:backtest:stocks:SYNTH:1m",
+                "scopeKeyVersion": 2
+              }
+            },
+            {
+              "symbol": "SYNTH",
+              "candle": {
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "t": 1683034260125,
+                "etime": 1683034320125,
+                "timeframe": "1m",
+                "symbol": "SYNTH",
+                "symbolSource": "payload",
+                "timeframeSource": "payload",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "accountIdSource": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "traceId": "candle_1796122983318_qm84wz",
+                "scopeKey": "backtest:alpaca:backtest:stocks:SYNTH:1m",
+                "scopeKeyVersion": 2
+              }
+            },
+            {
+              "symbol": "SYNTH",
+              "candle": {
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "t": 1683034320125,
+                "etime": 1683034380125,
+                "timeframe": "1m",
+                "symbol": "SYNTH",
+                "symbolSource": "payload",
+                "timeframeSource": "payload",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "accountIdSource": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "traceId": "candle_1796122983319_p5ueml",
+                "scopeKey": "backtest:alpaca:backtest:stocks:SYNTH:1m",
+                "scopeKeyVersion": 2
+              }
+            }
+          ],
+          "cycles": [
+            {
+              "symbol": "SYNTH",
+              "last": {
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "t": 1683034200125,
+                "etime": 1683034260125,
+                "timeframe": "1m",
+                "symbol": "SYNTH",
+                "symbolSource": "payload",
+                "timeframeSource": "payload",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "accountIdSource": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "traceId": "candle_1796122983310_nzwhhr",
+                "scopeKey": "backtest:alpaca:backtest:stocks:SYNTH:1m",
+                "scopeKeyVersion": 2
+              }
+            },
+            {
+              "symbol": "SYNTH",
+              "last": {
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "t": 1683034260125,
+                "etime": 1683034320125,
+                "timeframe": "1m",
+                "symbol": "SYNTH",
+                "symbolSource": "payload",
+                "timeframeSource": "payload",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "accountIdSource": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "traceId": "candle_1796122983318_qm84wz",
+                "scopeKey": "backtest:alpaca:backtest:stocks:SYNTH:1m",
+                "scopeKeyVersion": 2
+              }
+            },
+            {
+              "symbol": "SYNTH",
+              "last": {
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "t": 1683034320125,
+                "etime": 1683034380125,
+                "timeframe": "1m",
+                "symbol": "SYNTH",
+                "symbolSource": "payload",
+                "timeframeSource": "payload",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "accountIdSource": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "traceId": "candle_1796122983319_p5ueml",
+                "scopeKey": "backtest:alpaca:backtest:stocks:SYNTH:1m",
+                "scopeKeyVersion": 2
+              }
+            }
+          ],
+          "reports": [
+            {
+              "path": "/tmp/interval-review-ivoSar/reports/runs/1796122983323-3-independent-interval-c829f3e4-ff23-45ad-ad1f-904c52bdaf34/report-SYNTH.json",
+              "content": {
+                "configuration": {
+                  "fingerprint": "11cf442bb8e28d2191f6aa3b78cdc177dc41e12543fd4e598eda97c1ac33f321",
+                  "role": "bot",
+                  "settings": 24,
+                  "internals": 15,
+                  "settingsHash": "54adab38e96abe68513dd3f963cb5cef18d0173caf18bfe932c6ae9e885703a5",
+                  "internalsHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf"
+                },
+                "summary": {
+                  "totalTrades": 0,
+                  "message": "No trades recorded",
+                  "initialBalance": 10000,
+                  "finalBalance": 10000,
+                  "totalReturn": 0,
+                  "totalPnL": 0,
+                  "duration": "0.0s",
+                  "candlesProcessed": 3,
+                  "candlesAttempted": 3,
+                  "candlesAccepted": 3,
+                  "candlesRejected": 0,
+                  "inputErrors": 0,
+                  "errors": 0,
+                  "executionErrors": 0,
+                  "windowEndErrors": 0,
+                  "executionComplete": true
+                },
+                "executionFailures": [],
+                "windowEndFailures": [],
+                "inputAdmission": {
+                  "status": "accepted",
+                  "expectedCandles": 3,
+                  "validatedCandles": 3,
+                  "failures": [],
+                  "fileScopeAccepted": true
+                },
+                "processingFailures": [],
+                "dataCoverage": {
+                  "dataFile": "/tmp/interval-review-ivoSar/synth-1m.json",
+                  "symbol": "SYNTH",
+                  "timeframe": "1m",
+                  "expectedCandles": 3,
+                  "validatedCandles": 3,
+                  "attemptedCandles": 3,
+                  "acceptedCandles": 3,
+                  "rejectedCandles": 0,
+                  "candlesProcessed": 3,
+                  "startTimestamp": 1683034200125,
+                  "endTimestamp": 1683034320125,
+                  "startIso": "2023-05-02T13:30:00.125Z",
+                  "endIso": "2023-05-02T13:32:00.125Z",
+                  "lastAcceptedTimestamp": 1683034320125,
+                  "coverageBasis": "provided_rows",
+                  "complete": true
+                },
+                "metrics": {
+                  "totalTrades": 0,
+                  "winningTrades": 0,
+                  "losingTrades": 0,
+                  "winRate": 0,
+                  "totalPnL": 0
+                },
+                "mtfConfluenceBooster": null,
+                "trades": [],
+                "windowEndPositions": [],
+                "config": {
+                  "initialBalance": 10000,
+                  "tier": "ML",
+                  "directionFilter": "both"
+                },
+                "timestamp": "2026-12-01T11:03:03.326Z"
+              }
+            }
+          ]
+        },
+        {
+          "name": "short_duration",
+          "input": [
+            {
+              "t": 1683034200125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "etime": 1683034230125
+            },
+            {
+              "t": 1683034260125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "etime": 1683034290125
+            }
+          ],
+          "result": {
+            "success": true,
+            "exitCode": 0,
+            "errors": 0,
+            "executionErrors": 0,
+            "windowEndErrors": 0,
+            "reportSaved": true,
+            "candlesProcessed": 2,
+            "candlesAttempted": 2,
+            "candlesAccepted": 2,
+            "candlesRejected": 0,
+            "inputErrors": 0,
+            "expectedCandles": 2
+          },
+          "stored": [
+            {
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "t": 1683034200125,
+              "etime": 1683034230125,
+              "timeframe": "1m",
+              "symbol": "SYNTH",
+              "symbolSource": "payload",
+              "timeframeSource": "payload",
+              "brokerId": "alpaca",
+              "accountId": "backtest",
+              "accountIdSource": "backtest",
+              "assetClass": "stocks",
+              "executionMode": "backtest",
+              "traceId": "candle_1796122983333_8lfwyk",
+              "scopeKey": "backtest:alpaca:backtest:stocks:SYNTH:1m",
+              "scopeKeyVersion": 2
+            },
+            {
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "t": 1683034260125,
+              "etime": 1683034290125,
+              "timeframe": "1m",
+              "symbol": "SYNTH",
+              "symbolSource": "payload",
+              "timeframeSource": "payload",
+              "brokerId": "alpaca",
+              "accountId": "backtest",
+              "accountIdSource": "backtest",
+              "assetClass": "stocks",
+              "executionMode": "backtest",
+              "traceId": "candle_1796122983334_74r0na",
+              "scopeKey": "backtest:alpaca:backtest:stocks:SYNTH:1m",
+              "scopeKeyVersion": 2
+            }
+          ],
+          "indicatorInputs": [
+            {
+              "t": 1683034200125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100
+            },
+            {
+              "t": 1683034260125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100
+            }
+          ],
+          "strategyInputs": [
+            {
+              "symbol": "SYNTH",
+              "candle": {
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "t": 1683034200125,
+                "etime": 1683034230125,
+                "timeframe": "1m",
+                "symbol": "SYNTH",
+                "symbolSource": "payload",
+                "timeframeSource": "payload",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "accountIdSource": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "traceId": "candle_1796122983333_8lfwyk",
+                "scopeKey": "backtest:alpaca:backtest:stocks:SYNTH:1m",
+                "scopeKeyVersion": 2
+              }
+            },
+            {
+              "symbol": "SYNTH",
+              "candle": {
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "t": 1683034260125,
+                "etime": 1683034290125,
+                "timeframe": "1m",
+                "symbol": "SYNTH",
+                "symbolSource": "payload",
+                "timeframeSource": "payload",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "accountIdSource": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "traceId": "candle_1796122983334_74r0na",
+                "scopeKey": "backtest:alpaca:backtest:stocks:SYNTH:1m",
+                "scopeKeyVersion": 2
+              }
+            }
+          ],
+          "cycles": [
+            {
+              "symbol": "SYNTH",
+              "last": {
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "t": 1683034200125,
+                "etime": 1683034230125,
+                "timeframe": "1m",
+                "symbol": "SYNTH",
+                "symbolSource": "payload",
+                "timeframeSource": "payload",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "accountIdSource": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "traceId": "candle_1796122983333_8lfwyk",
+                "scopeKey": "backtest:alpaca:backtest:stocks:SYNTH:1m",
+                "scopeKeyVersion": 2
+              }
+            },
+            {
+              "symbol": "SYNTH",
+              "last": {
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "t": 1683034260125,
+                "etime": 1683034290125,
+                "timeframe": "1m",
+                "symbol": "SYNTH",
+                "symbolSource": "payload",
+                "timeframeSource": "payload",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "accountIdSource": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "traceId": "candle_1796122983334_74r0na",
+                "scopeKey": "backtest:alpaca:backtest:stocks:SYNTH:1m",
+                "scopeKeyVersion": 2
+              }
+            }
+          ],
+          "reports": [
+            {
+              "path": "/tmp/interval-review-ivoSar/reports/runs/1796122983335-3-independent-interval-b196d53f-d20e-459c-9769-fd0ffe0da2ce/report-SYNTH.json",
+              "content": {
+                "configuration": {
+                  "fingerprint": "11cf442bb8e28d2191f6aa3b78cdc177dc41e12543fd4e598eda97c1ac33f321",
+                  "role": "bot",
+                  "settings": 24,
+                  "internals": 15,
+                  "settingsHash": "54adab38e96abe68513dd3f963cb5cef18d0173caf18bfe932c6ae9e885703a5",
+                  "internalsHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf"
+                },
+                "summary": {
+                  "totalTrades": 0,
+                  "message": "No trades recorded",
+                  "initialBalance": 10000,
+                  "finalBalance": 10000,
+                  "totalReturn": 0,
+                  "totalPnL": 0,
+                  "duration": "0.0s",
+                  "candlesProcessed": 2,
+                  "candlesAttempted": 2,
+                  "candlesAccepted": 2,
+                  "candlesRejected": 0,
+                  "inputErrors": 0,
+                  "errors": 0,
+                  "executionErrors": 0,
+                  "windowEndErrors": 0,
+                  "executionComplete": true
+                },
+                "executionFailures": [],
+                "windowEndFailures": [],
+                "inputAdmission": {
+                  "status": "accepted",
+                  "expectedCandles": 2,
+                  "validatedCandles": 2,
+                  "failures": [],
+                  "fileScopeAccepted": true
+                },
+                "processingFailures": [],
+                "dataCoverage": {
+                  "dataFile": "/tmp/interval-review-ivoSar/synth-1m.json",
+                  "symbol": "SYNTH",
+                  "timeframe": "1m",
+                  "expectedCandles": 2,
+                  "validatedCandles": 2,
+                  "attemptedCandles": 2,
+                  "acceptedCandles": 2,
+                  "rejectedCandles": 0,
+                  "candlesProcessed": 2,
+                  "startTimestamp": 1683034200125,
+                  "endTimestamp": 1683034260125,
+                  "startIso": "2023-05-02T13:30:00.125Z",
+                  "endIso": "2023-05-02T13:31:00.125Z",
+                  "lastAcceptedTimestamp": 1683034260125,
+                  "coverageBasis": "provided_rows",
+                  "complete": true
+                },
+                "metrics": {
+                  "totalTrades": 0,
+                  "winningTrades": 0,
+                  "losingTrades": 0,
+                  "winRate": 0,
+                  "totalPnL": 0
+                },
+                "mtfConfluenceBooster": null,
+                "trades": [],
+                "windowEndPositions": [],
+                "config": {
+                  "initialBalance": 10000,
+                  "tier": "ML",
+                  "directionFilter": "both"
+                },
+                "timestamp": "2026-12-01T11:03:03.337Z"
+              }
+            }
+          ]
+        },
+        {
+          "name": "overlap_missing_ends",
+          "input": [
+            {
+              "t": 1683034200125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100
+            },
+            {
+              "t": 1683034230125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100
+            },
+            {
+              "t": 1683034260125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100
+            }
+          ],
+          "result": {
+            "success": true,
+            "exitCode": 0,
+            "errors": 0,
+            "executionErrors": 0,
+            "windowEndErrors": 0,
+            "reportSaved": true,
+            "candlesProcessed": 3,
+            "candlesAttempted": 3,
+            "candlesAccepted": 3,
+            "candlesRejected": 0,
+            "inputErrors": 0,
+            "expectedCandles": 3
+          },
+          "stored": [
+            {
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "t": 1683034200125,
+              "etime": 1683034260125,
+              "timeframe": "1m",
+              "symbol": "SYNTH",
+              "symbolSource": "payload",
+              "timeframeSource": "payload",
+              "brokerId": "alpaca",
+              "accountId": "backtest",
+              "accountIdSource": "backtest",
+              "assetClass": "stocks",
+              "executionMode": "backtest",
+              "traceId": "candle_1796122983341_4lkmuy",
+              "scopeKey": "backtest:alpaca:backtest:stocks:SYNTH:1m",
+              "scopeKeyVersion": 2
+            },
+            {
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "t": 1683034230125,
+              "etime": 1683034290125,
+              "timeframe": "1m",
+              "symbol": "SYNTH",
+              "symbolSource": "payload",
+              "timeframeSource": "payload",
+              "brokerId": "alpaca",
+              "accountId": "backtest",
+              "accountIdSource": "backtest",
+              "assetClass": "stocks",
+              "executionMode": "backtest",
+              "traceId": "candle_1796122983341_6wy7xb",
+              "scopeKey": "backtest:alpaca:backtest:stocks:SYNTH:1m",
+              "scopeKeyVersion": 2
+            },
+            {
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "t": 1683034260125,
+              "etime": 1683034320125,
+              "timeframe": "1m",
+              "symbol": "SYNTH",
+              "symbolSource": "payload",
+              "timeframeSource": "payload",
+              "brokerId": "alpaca",
+              "accountId": "backtest",
+              "accountIdSource": "backtest",
+              "assetClass": "stocks",
+              "executionMode": "backtest",
+              "traceId": "candle_1796122983342_i1sgj4",
+              "scopeKey": "backtest:alpaca:backtest:stocks:SYNTH:1m",
+              "scopeKeyVersion": 2
+            }
+          ],
+          "indicatorInputs": [
+            {
+              "t": 1683034200125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100
+            },
+            {
+              "t": 1683034230125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100
+            },
+            {
+              "t": 1683034260125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100
+            }
+          ],
+          "strategyInputs": [
+            {
+              "symbol": "SYNTH",
+              "candle": {
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "t": 1683034200125,
+                "etime": 1683034260125,
+                "timeframe": "1m",
+                "symbol": "SYNTH",
+                "symbolSource": "payload",
+                "timeframeSource": "payload",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "accountIdSource": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "traceId": "candle_1796122983341_4lkmuy",
+                "scopeKey": "backtest:alpaca:backtest:stocks:SYNTH:1m",
+                "scopeKeyVersion": 2
+              }
+            },
+            {
+              "symbol": "SYNTH",
+              "candle": {
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "t": 1683034230125,
+                "etime": 1683034290125,
+                "timeframe": "1m",
+                "symbol": "SYNTH",
+                "symbolSource": "payload",
+                "timeframeSource": "payload",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "accountIdSource": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "traceId": "candle_1796122983341_6wy7xb",
+                "scopeKey": "backtest:alpaca:backtest:stocks:SYNTH:1m",
+                "scopeKeyVersion": 2
+              }
+            },
+            {
+              "symbol": "SYNTH",
+              "candle": {
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "t": 1683034260125,
+                "etime": 1683034320125,
+                "timeframe": "1m",
+                "symbol": "SYNTH",
+                "symbolSource": "payload",
+                "timeframeSource": "payload",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "accountIdSource": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "traceId": "candle_1796122983342_i1sgj4",
+                "scopeKey": "backtest:alpaca:backtest:stocks:SYNTH:1m",
+                "scopeKeyVersion": 2
+              }
+            }
+          ],
+          "cycles": [
+            {
+              "symbol": "SYNTH",
+              "last": {
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "t": 1683034200125,
+                "etime": 1683034260125,
+                "timeframe": "1m",
+                "symbol": "SYNTH",
+                "symbolSource": "payload",
+                "timeframeSource": "payload",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "accountIdSource": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "traceId": "candle_1796122983341_4lkmuy",
+                "scopeKey": "backtest:alpaca:backtest:stocks:SYNTH:1m",
+                "scopeKeyVersion": 2
+              }
+            },
+            {
+              "symbol": "SYNTH",
+              "last": {
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "t": 1683034230125,
+                "etime": 1683034290125,
+                "timeframe": "1m",
+                "symbol": "SYNTH",
+                "symbolSource": "payload",
+                "timeframeSource": "payload",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "accountIdSource": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "traceId": "candle_1796122983341_6wy7xb",
+                "scopeKey": "backtest:alpaca:backtest:stocks:SYNTH:1m",
+                "scopeKeyVersion": 2
+              }
+            },
+            {
+              "symbol": "SYNTH",
+              "last": {
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "t": 1683034260125,
+                "etime": 1683034320125,
+                "timeframe": "1m",
+                "symbol": "SYNTH",
+                "symbolSource": "payload",
+                "timeframeSource": "payload",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "accountIdSource": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "traceId": "candle_1796122983342_i1sgj4",
+                "scopeKey": "backtest:alpaca:backtest:stocks:SYNTH:1m",
+                "scopeKeyVersion": 2
+              }
+            }
+          ],
+          "reports": [
+            {
+              "path": "/tmp/interval-review-ivoSar/reports/runs/1796122983343-3-independent-interval-a0519b5f-1beb-4fe1-8574-e7174045631a/report-SYNTH.json",
+              "content": {
+                "configuration": {
+                  "fingerprint": "11cf442bb8e28d2191f6aa3b78cdc177dc41e12543fd4e598eda97c1ac33f321",
+                  "role": "bot",
+                  "settings": 24,
+                  "internals": 15,
+                  "settingsHash": "54adab38e96abe68513dd3f963cb5cef18d0173caf18bfe932c6ae9e885703a5",
+                  "internalsHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf"
+                },
+                "summary": {
+                  "totalTrades": 0,
+                  "message": "No trades recorded",
+                  "initialBalance": 10000,
+                  "finalBalance": 10000,
+                  "totalReturn": 0,
+                  "totalPnL": 0,
+                  "duration": "0.0s",
+                  "candlesProcessed": 3,
+                  "candlesAttempted": 3,
+                  "candlesAccepted": 3,
+                  "candlesRejected": 0,
+                  "inputErrors": 0,
+                  "errors": 0,
+                  "executionErrors": 0,
+                  "windowEndErrors": 0,
+                  "executionComplete": true
+                },
+                "executionFailures": [],
+                "windowEndFailures": [],
+                "inputAdmission": {
+                  "status": "accepted",
+                  "expectedCandles": 3,
+                  "validatedCandles": 3,
+                  "failures": [],
+                  "fileScopeAccepted": true
+                },
+                "processingFailures": [],
+                "dataCoverage": {
+                  "dataFile": "/tmp/interval-review-ivoSar/synth-1m.json",
+                  "symbol": "SYNTH",
+                  "timeframe": "1m",
+                  "expectedCandles": 3,
+                  "validatedCandles": 3,
+                  "attemptedCandles": 3,
+                  "acceptedCandles": 3,
+                  "rejectedCandles": 0,
+                  "candlesProcessed": 3,
+                  "startTimestamp": 1683034200125,
+                  "endTimestamp": 1683034260125,
+                  "startIso": "2023-05-02T13:30:00.125Z",
+                  "endIso": "2023-05-02T13:31:00.125Z",
+                  "lastAcceptedTimestamp": 1683034260125,
+                  "coverageBasis": "provided_rows",
+                  "complete": true
+                },
+                "metrics": {
+                  "totalTrades": 0,
+                  "winningTrades": 0,
+                  "losingTrades": 0,
+                  "winRate": 0,
+                  "totalPnL": 0
+                },
+                "mtfConfluenceBooster": null,
+                "trades": [],
+                "windowEndPositions": [],
+                "config": {
+                  "initialBalance": 10000,
+                  "tier": "ML",
+                  "directionFilter": "both"
+                },
+                "timestamp": "2026-12-01T11:03:03.345Z"
+              }
+            }
+          ]
+        }
+      ],
+      "loadedSources": [
+        "core/AssetRegistry.js",
+        "core/AtomicWrite.js",
+        "core/BacktestRecorder.js",
+        "core/BacktestRunner.js",
+        "core/CandleHelper.js",
+        "core/CandleProcessor.js",
+        "core/CandleStore.js",
+        "core/ContractValidator.js",
+        "core/DataFileInstrument.js",
+        "core/DecisionLedgerLogger.js",
+        "core/FeeModel.js",
+        "core/OutputPaths.js",
+        "core/PatternMaturity.js",
+        "core/PositionEffect.js",
+        "core/StateManager.js",
+        "core/TraceSpine.js",
+        "core/TradeNarrator.js",
+        "core/dto/ExitContractOwnership.js",
+        "core/dto/FrozenExitPolicy.js",
+        "foundation/ConfigLoader.js",
+        "foundation/MarketCalendar.js",
+        "foundation/ohlc-normalize.js",
+        "scripts/fetch-stock-data.js"
+      ]
+    },
+    {
+      "variant": "corrected",
+      "descriptor": {
+        "schemaVersion": 1,
+        "launchProfile": "backtest-all",
+        "identity": {
+          "broker": "alpaca",
+          "assetClass": "stocks",
+          "tradingPair": "SYNTH",
+          "symbols": [
+            "SYNTH"
+          ],
+          "candleTimeframe": "1m"
+        },
+        "data": {
+          "candleFile": "/tmp/interval-review-6EaVVb/synth-1m.json"
+        },
+        "report": {
+          "tag": "independent-interval",
+          "outputDir": "/tmp/interval-review-6EaVVb/reports"
+        },
+        "state": {
+          "stateFile": "/tmp/interval-review-6EaVVb/state/state.json",
+          "dataDir": "/tmp/interval-review-6EaVVb/state",
+          "freshStart": true
+        },
+        "services": {
+          "dashboard": false,
+          "notifications": false,
+          "sentry": false,
+          "webhookOrders": false
+        },
+        "feeProfile": "ttp_real"
+      },
+      "intervalMs": 60000,
+      "producedCandles": [
+        {
+          "t": 1683034200125,
+          "o": 100,
+          "h": 103,
+          "l": 99,
+          "c": 101,
+          "v": 100
+        },
+        {
+          "t": 1683034260125,
+          "o": 100,
+          "h": 103,
+          "l": 99,
+          "c": 101,
+          "v": 100
+        },
+        {
+          "t": 1683034320125,
+          "o": 100,
+          "h": 103,
+          "l": 99,
+          "c": 101,
+          "v": 100
+        }
+      ],
+      "admission": [
+        {
+          "name": "producer_missing_ends",
+          "input": {
+            "metadata": {
+              "provider": "alpaca",
+              "feed": "iex",
+              "feedType": "single-exchange",
+              "adjustment": "raw",
+              "sessionProfile": "synthetic",
+              "timestampConvention": "bar_start_ms_aligned",
+              "symbol": "SYNTH",
+              "timeframe": "1m",
+              "alpacaTimeframe": "1Min",
+              "requestedStart": "2023-05-02T13:30:00.125Z",
+              "requestedEnd": "2023-05-02T13:33:00.125Z",
+              "firstTimestamp": 1683034200125,
+              "firstIso": "2023-05-02T13:30:00.125Z",
+              "lastTimestamp": 1683034320125,
+              "lastIso": "2023-05-02T13:32:00.125Z",
+              "candleCount": 3,
+              "generatedAt": "2026-12-01T11:03:03.952Z",
+              "source": "scripts/fetch-stock-data.js"
+            },
+            "candles": [
+              {
+                "t": 1683034200125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100
+              },
+              {
+                "t": 1683034260125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100
+              },
+              {
+                "t": 1683034320125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100
+              }
+            ]
+          },
+          "expectedAcceptedForCorrected": true,
+          "expectedRejection": null,
+          "result": {
+            "candles": [
+              {
+                "t": 1683034200125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "etime": 1683034260125
+              },
+              {
+                "t": 1683034260125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "etime": 1683034320125
+              },
+              {
+                "t": 1683034320125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "etime": 1683034380125
+              }
+            ],
+            "receipt": {
+              "status": "accepted",
+              "expectedCandles": 3,
+              "validatedCandles": 3,
+              "failures": []
+            }
+          }
+        },
+        {
+          "name": "explicit_exclusive_ends",
+          "input": [
+            {
+              "t": 1683034200125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "etime": 1683034260125
+            },
+            {
+              "t": 1683034260125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "etime": 1683034320125
+            }
+          ],
+          "expectedAcceptedForCorrected": true,
+          "expectedRejection": null,
+          "result": {
+            "candles": [
+              {
+                "t": 1683034200125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "etime": 1683034260125
+              },
+              {
+                "t": 1683034260125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "etime": 1683034320125
+              }
+            ],
+            "receipt": {
+              "status": "accepted",
+              "expectedCandles": 2,
+              "validatedCandles": 2,
+              "failures": []
+            }
+          }
+        },
+        {
+          "name": "iso_end_alias",
+          "input": [
+            {
+              "t": "2023-05-02T13:30:00.125Z",
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "endTime": "2023-05-02T13:31:00.125Z"
+            },
+            {
+              "t": "2023-05-02T13:31:00.125Z",
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "endTime": "2023-05-02T13:32:00.125Z"
+            }
+          ],
+          "expectedAcceptedForCorrected": true,
+          "expectedRejection": null,
+          "result": {
+            "candles": [
+              {
+                "t": 1683034200125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "etime": 1683034260125
+              },
+              {
+                "t": 1683034260125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "etime": 1683034320125
+              }
+            ],
+            "receipt": {
+              "status": "accepted",
+              "expectedCandles": 2,
+              "validatedCandles": 2,
+              "failures": []
+            }
+          }
+        },
+        {
+          "name": "seconds_end_alias",
+          "input": [
+            {
+              "t": 1683034200.125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "end": "1683034260.125"
+            },
+            {
+              "t": 1683034260.125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "end": "1683034320.125"
+            }
+          ],
+          "expectedAcceptedForCorrected": true,
+          "expectedRejection": null,
+          "result": {
+            "candles": [
+              {
+                "t": 1683034200125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "etime": 1683034260125
+              },
+              {
+                "t": 1683034260125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "etime": 1683034320125
+              }
+            ],
+            "receipt": {
+              "status": "accepted",
+              "expectedCandles": 2,
+              "validatedCandles": 2,
+              "failures": []
+            }
+          }
+        },
+        {
+          "name": "gap_without_ends",
+          "input": [
+            {
+              "t": 1683034200125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100
+            },
+            {
+              "t": 1683034380125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100
+            }
+          ],
+          "expectedAcceptedForCorrected": true,
+          "expectedRejection": null,
+          "result": {
+            "candles": [
+              {
+                "t": 1683034200125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "etime": 1683034260125
+              },
+              {
+                "t": 1683034380125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "etime": 1683034440125
+              }
+            ],
+            "receipt": {
+              "status": "accepted",
+              "expectedCandles": 2,
+              "validatedCandles": 2,
+              "failures": []
+            }
+          }
+        },
+        {
+          "name": "short_duration",
+          "input": [
+            {
+              "t": 1683034200125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "etime": 1683034230125
+            },
+            {
+              "t": 1683034260125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "etime": 1683034290125
+            }
+          ],
+          "expectedAcceptedForCorrected": false,
+          "expectedRejection": "interval_duration_mismatch",
+          "result": {
+            "candles": [],
+            "receipt": {
+              "status": "rejected",
+              "expectedCandles": 2,
+              "validatedCandles": 0,
+              "failures": [
+                {
+                  "code": "interval_duration_mismatch",
+                  "message": "Candle duration must match the declared replay timeframe",
+                  "rowIndex": 0,
+                  "field": "etime"
+                },
+                {
+                  "code": "interval_duration_mismatch",
+                  "message": "Candle duration must match the declared replay timeframe",
+                  "rowIndex": 1,
+                  "field": "etime"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "long_duration",
+          "input": [
+            {
+              "t": 1683034200125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "etime": 1683034320125
+            },
+            {
+              "t": 1683034320125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "etime": 1683034440125
+            }
+          ],
+          "expectedAcceptedForCorrected": false,
+          "expectedRejection": "interval_duration_mismatch",
+          "result": {
+            "candles": [],
+            "receipt": {
+              "status": "rejected",
+              "expectedCandles": 2,
+              "validatedCandles": 0,
+              "failures": [
+                {
+                  "code": "interval_duration_mismatch",
+                  "message": "Candle duration must match the declared replay timeframe",
+                  "rowIndex": 0,
+                  "field": "etime"
+                },
+                {
+                  "code": "interval_duration_mismatch",
+                  "message": "Candle duration must match the declared replay timeframe",
+                  "rowIndex": 1,
+                  "field": "etime"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "raw_inclusive_end",
+          "input": [
+            {
+              "t": 1683034200125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "etime": 1683034260124
+            },
+            {
+              "t": 1683034260125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "etime": 1683034320124
+            }
+          ],
+          "expectedAcceptedForCorrected": false,
+          "expectedRejection": "interval_duration_mismatch",
+          "result": {
+            "candles": [],
+            "receipt": {
+              "status": "rejected",
+              "expectedCandles": 2,
+              "validatedCandles": 0,
+              "failures": [
+                {
+                  "code": "interval_duration_mismatch",
+                  "message": "Candle duration must match the declared replay timeframe",
+                  "rowIndex": 0,
+                  "field": "etime"
+                },
+                {
+                  "code": "interval_duration_mismatch",
+                  "message": "Candle duration must match the declared replay timeframe",
+                  "rowIndex": 1,
+                  "field": "etime"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "overlap_missing_ends",
+          "input": [
+            {
+              "t": 1683034200125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100
+            },
+            {
+              "t": 1683034230125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100
+            },
+            {
+              "t": 1683034260125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100
+            }
+          ],
+          "expectedAcceptedForCorrected": false,
+          "expectedRejection": "overlapping_intervals",
+          "result": {
+            "candles": [],
+            "receipt": {
+              "status": "rejected",
+              "expectedCandles": 3,
+              "validatedCandles": 2,
+              "failures": [
+                {
+                  "code": "overlapping_intervals",
+                  "message": "Candle must start at or after the previous candle end",
+                  "rowIndex": 1,
+                  "field": null
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "overlap_explicit_ends",
+          "input": [
+            {
+              "t": 1683034200125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "etime": 1683034260125
+            },
+            {
+              "t": 1683034230125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "etime": 1683034290125
+            },
+            {
+              "t": 1683034260125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "etime": 1683034320125
+            }
+          ],
+          "expectedAcceptedForCorrected": false,
+          "expectedRejection": "overlapping_intervals",
+          "result": {
+            "candles": [],
+            "receipt": {
+              "status": "rejected",
+              "expectedCandles": 3,
+              "validatedCandles": 2,
+              "failures": [
+                {
+                  "code": "overlapping_intervals",
+                  "message": "Candle must start at or after the previous candle end",
+                  "rowIndex": 1,
+                  "field": null
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "native": [
+        {
+          "name": "producer_missing_ends",
+          "input": {
+            "metadata": {
+              "provider": "alpaca",
+              "feed": "iex",
+              "feedType": "single-exchange",
+              "adjustment": "raw",
+              "sessionProfile": "synthetic",
+              "timestampConvention": "bar_start_ms_aligned",
+              "symbol": "SYNTH",
+              "timeframe": "1m",
+              "alpacaTimeframe": "1Min",
+              "requestedStart": "2023-05-02T13:30:00.125Z",
+              "requestedEnd": "2023-05-02T13:33:00.125Z",
+              "firstTimestamp": 1683034200125,
+              "firstIso": "2023-05-02T13:30:00.125Z",
+              "lastTimestamp": 1683034320125,
+              "lastIso": "2023-05-02T13:32:00.125Z",
+              "candleCount": 3,
+              "generatedAt": "2026-12-01T11:03:03.952Z",
+              "source": "scripts/fetch-stock-data.js"
+            },
+            "candles": [
+              {
+                "t": 1683034200125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100
+              },
+              {
+                "t": 1683034260125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100
+              },
+              {
+                "t": 1683034320125,
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100
+              }
+            ]
+          },
+          "result": {
+            "success": true,
+            "exitCode": 0,
+            "errors": 0,
+            "executionErrors": 0,
+            "windowEndErrors": 0,
+            "reportSaved": true,
+            "candlesProcessed": 3,
+            "candlesAttempted": 3,
+            "candlesAccepted": 3,
+            "candlesRejected": 0,
+            "inputErrors": 0,
+            "expectedCandles": 3
+          },
+          "stored": [
+            {
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "t": 1683034200125,
+              "etime": 1683034260125,
+              "timeframe": "1m",
+              "symbol": "SYNTH",
+              "symbolSource": "payload",
+              "timeframeSource": "payload",
+              "brokerId": "alpaca",
+              "accountId": "backtest",
+              "accountIdSource": "backtest",
+              "assetClass": "stocks",
+              "executionMode": "backtest",
+              "traceId": "candle_1796122983978_pal83s",
+              "scopeKey": "backtest:alpaca:backtest:stocks:SYNTH:1m",
+              "scopeKeyVersion": 2
+            },
+            {
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "t": 1683034260125,
+              "etime": 1683034320125,
+              "timeframe": "1m",
+              "symbol": "SYNTH",
+              "symbolSource": "payload",
+              "timeframeSource": "payload",
+              "brokerId": "alpaca",
+              "accountId": "backtest",
+              "accountIdSource": "backtest",
+              "assetClass": "stocks",
+              "executionMode": "backtest",
+              "traceId": "candle_1796122983985_ue7ckx",
+              "scopeKey": "backtest:alpaca:backtest:stocks:SYNTH:1m",
+              "scopeKeyVersion": 2
+            },
+            {
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "t": 1683034320125,
+              "etime": 1683034380125,
+              "timeframe": "1m",
+              "symbol": "SYNTH",
+              "symbolSource": "payload",
+              "timeframeSource": "payload",
+              "brokerId": "alpaca",
+              "accountId": "backtest",
+              "accountIdSource": "backtest",
+              "assetClass": "stocks",
+              "executionMode": "backtest",
+              "traceId": "candle_1796122983986_6656d3",
+              "scopeKey": "backtest:alpaca:backtest:stocks:SYNTH:1m",
+              "scopeKeyVersion": 2
+            }
+          ],
+          "indicatorInputs": [
+            {
+              "t": 1683034200125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100
+            },
+            {
+              "t": 1683034260125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100
+            },
+            {
+              "t": 1683034320125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100
+            }
+          ],
+          "strategyInputs": [
+            {
+              "symbol": "SYNTH",
+              "candle": {
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "t": 1683034200125,
+                "etime": 1683034260125,
+                "timeframe": "1m",
+                "symbol": "SYNTH",
+                "symbolSource": "payload",
+                "timeframeSource": "payload",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "accountIdSource": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "traceId": "candle_1796122983978_pal83s",
+                "scopeKey": "backtest:alpaca:backtest:stocks:SYNTH:1m",
+                "scopeKeyVersion": 2
+              }
+            },
+            {
+              "symbol": "SYNTH",
+              "candle": {
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "t": 1683034260125,
+                "etime": 1683034320125,
+                "timeframe": "1m",
+                "symbol": "SYNTH",
+                "symbolSource": "payload",
+                "timeframeSource": "payload",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "accountIdSource": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "traceId": "candle_1796122983985_ue7ckx",
+                "scopeKey": "backtest:alpaca:backtest:stocks:SYNTH:1m",
+                "scopeKeyVersion": 2
+              }
+            },
+            {
+              "symbol": "SYNTH",
+              "candle": {
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "t": 1683034320125,
+                "etime": 1683034380125,
+                "timeframe": "1m",
+                "symbol": "SYNTH",
+                "symbolSource": "payload",
+                "timeframeSource": "payload",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "accountIdSource": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "traceId": "candle_1796122983986_6656d3",
+                "scopeKey": "backtest:alpaca:backtest:stocks:SYNTH:1m",
+                "scopeKeyVersion": 2
+              }
+            }
+          ],
+          "cycles": [
+            {
+              "symbol": "SYNTH",
+              "last": {
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "t": 1683034200125,
+                "etime": 1683034260125,
+                "timeframe": "1m",
+                "symbol": "SYNTH",
+                "symbolSource": "payload",
+                "timeframeSource": "payload",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "accountIdSource": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "traceId": "candle_1796122983978_pal83s",
+                "scopeKey": "backtest:alpaca:backtest:stocks:SYNTH:1m",
+                "scopeKeyVersion": 2
+              }
+            },
+            {
+              "symbol": "SYNTH",
+              "last": {
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "t": 1683034260125,
+                "etime": 1683034320125,
+                "timeframe": "1m",
+                "symbol": "SYNTH",
+                "symbolSource": "payload",
+                "timeframeSource": "payload",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "accountIdSource": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "traceId": "candle_1796122983985_ue7ckx",
+                "scopeKey": "backtest:alpaca:backtest:stocks:SYNTH:1m",
+                "scopeKeyVersion": 2
+              }
+            },
+            {
+              "symbol": "SYNTH",
+              "last": {
+                "o": 100,
+                "h": 103,
+                "l": 99,
+                "c": 101,
+                "v": 100,
+                "t": 1683034320125,
+                "etime": 1683034380125,
+                "timeframe": "1m",
+                "symbol": "SYNTH",
+                "symbolSource": "payload",
+                "timeframeSource": "payload",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "accountIdSource": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "traceId": "candle_1796122983986_6656d3",
+                "scopeKey": "backtest:alpaca:backtest:stocks:SYNTH:1m",
+                "scopeKeyVersion": 2
+              }
+            }
+          ],
+          "reports": [
+            {
+              "path": "/tmp/interval-review-6EaVVb/reports/runs/1796122983989-14-independent-interval-619fd6bd-9cf7-44a2-8ccf-0fc0ce6e0e30/report-SYNTH.json",
+              "content": {
+                "configuration": {
+                  "fingerprint": "b7dcecbbc7e8f1e397f3d369e764e66d7935f6cde3f43cad06a1798dfde94f1e",
+                  "role": "bot",
+                  "settings": 24,
+                  "internals": 15,
+                  "settingsHash": "54adab38e96abe68513dd3f963cb5cef18d0173caf18bfe932c6ae9e885703a5",
+                  "internalsHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf"
+                },
+                "summary": {
+                  "totalTrades": 0,
+                  "message": "No trades recorded",
+                  "initialBalance": 10000,
+                  "finalBalance": 10000,
+                  "totalReturn": 0,
+                  "totalPnL": 0,
+                  "duration": "0.0s",
+                  "candlesProcessed": 3,
+                  "candlesAttempted": 3,
+                  "candlesAccepted": 3,
+                  "candlesRejected": 0,
+                  "inputErrors": 0,
+                  "errors": 0,
+                  "executionErrors": 0,
+                  "windowEndErrors": 0,
+                  "executionComplete": true
+                },
+                "executionFailures": [],
+                "windowEndFailures": [],
+                "inputAdmission": {
+                  "status": "accepted",
+                  "expectedCandles": 3,
+                  "validatedCandles": 3,
+                  "failures": [],
+                  "fileScopeAccepted": true
+                },
+                "processingFailures": [],
+                "dataCoverage": {
+                  "dataFile": "/tmp/interval-review-6EaVVb/synth-1m.json",
+                  "symbol": "SYNTH",
+                  "timeframe": "1m",
+                  "expectedCandles": 3,
+                  "validatedCandles": 3,
+                  "attemptedCandles": 3,
+                  "acceptedCandles": 3,
+                  "rejectedCandles": 0,
+                  "candlesProcessed": 3,
+                  "startTimestamp": 1683034200125,
+                  "endTimestamp": 1683034320125,
+                  "startIso": "2023-05-02T13:30:00.125Z",
+                  "endIso": "2023-05-02T13:32:00.125Z",
+                  "lastAcceptedTimestamp": 1683034320125,
+                  "coverageBasis": "provided_rows",
+                  "complete": true
+                },
+                "metrics": {
+                  "totalTrades": 0,
+                  "winningTrades": 0,
+                  "losingTrades": 0,
+                  "winRate": 0,
+                  "totalPnL": 0
+                },
+                "mtfConfluenceBooster": null,
+                "trades": [],
+                "windowEndPositions": [],
+                "config": {
+                  "initialBalance": 10000,
+                  "tier": "ML",
+                  "directionFilter": "both"
+                },
+                "timestamp": "2026-12-01T11:03:03.992Z"
+              }
+            }
+          ]
+        },
+        {
+          "name": "short_duration",
+          "input": [
+            {
+              "t": 1683034200125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "etime": 1683034230125
+            },
+            {
+              "t": 1683034260125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100,
+              "etime": 1683034290125
+            }
+          ],
+          "result": {
+            "success": false,
+            "exitCode": 1,
+            "errors": 2,
+            "executionErrors": 0,
+            "windowEndErrors": 0,
+            "reportSaved": true,
+            "candlesProcessed": 0,
+            "candlesAttempted": 0,
+            "candlesAccepted": 0,
+            "candlesRejected": 0,
+            "inputErrors": 2,
+            "expectedCandles": 2
+          },
+          "stored": [],
+          "indicatorInputs": [],
+          "strategyInputs": [],
+          "cycles": [],
+          "reports": [
+            {
+              "path": "/tmp/interval-review-6EaVVb/reports/runs/1796122983998-14-independent-interval-2d648beb-398f-49ca-9b4f-5bff55dc04d8/report-SYNTH.json",
+              "content": {
+                "configuration": {
+                  "fingerprint": "b7dcecbbc7e8f1e397f3d369e764e66d7935f6cde3f43cad06a1798dfde94f1e",
+                  "role": "bot",
+                  "settings": 24,
+                  "internals": 15,
+                  "settingsHash": "54adab38e96abe68513dd3f963cb5cef18d0173caf18bfe932c6ae9e885703a5",
+                  "internalsHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf"
+                },
+                "summary": {
+                  "totalTrades": 0,
+                  "message": "No trades recorded",
+                  "initialBalance": 10000,
+                  "finalBalance": 10000,
+                  "totalReturn": 0,
+                  "totalPnL": 0,
+                  "duration": "0.0s",
+                  "candlesProcessed": 0,
+                  "candlesAttempted": 0,
+                  "candlesAccepted": 0,
+                  "candlesRejected": 0,
+                  "inputErrors": 2,
+                  "errors": 2,
+                  "executionErrors": 0,
+                  "windowEndErrors": 0,
+                  "executionComplete": false
+                },
+                "executionFailures": [],
+                "windowEndFailures": [],
+                "inputAdmission": {
+                  "status": "rejected",
+                  "expectedCandles": 2,
+                  "validatedCandles": 0,
+                  "failures": [
+                    {
+                      "code": "interval_duration_mismatch",
+                      "message": "Candle duration must match the declared replay timeframe",
+                      "rowIndex": 0,
+                      "field": "etime"
+                    },
+                    {
+                      "code": "interval_duration_mismatch",
+                      "message": "Candle duration must match the declared replay timeframe",
+                      "rowIndex": 1,
+                      "field": "etime"
+                    }
+                  ],
+                  "fileScopeAccepted": true
+                },
+                "processingFailures": [],
+                "dataCoverage": {
+                  "dataFile": "/tmp/interval-review-6EaVVb/synth-1m.json",
+                  "symbol": "SYNTH",
+                  "timeframe": "1m",
+                  "expectedCandles": 2,
+                  "validatedCandles": 0,
+                  "attemptedCandles": 0,
+                  "acceptedCandles": 0,
+                  "rejectedCandles": 0,
+                  "candlesProcessed": 0,
+                  "startTimestamp": null,
+                  "endTimestamp": null,
+                  "startIso": null,
+                  "endIso": null,
+                  "lastAcceptedTimestamp": null,
+                  "coverageBasis": "provided_rows",
+                  "complete": false
+                },
+                "metrics": {
+                  "totalTrades": 0,
+                  "winningTrades": 0,
+                  "losingTrades": 0,
+                  "winRate": 0,
+                  "totalPnL": 0
+                },
+                "mtfConfluenceBooster": null,
+                "trades": [],
+                "windowEndPositions": [],
+                "config": {
+                  "initialBalance": 10000,
+                  "tier": "ML",
+                  "directionFilter": "both"
+                },
+                "timestamp": "2026-12-01T11:03:03.999Z"
+              }
+            }
+          ]
+        },
+        {
+          "name": "overlap_missing_ends",
+          "input": [
+            {
+              "t": 1683034200125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100
+            },
+            {
+              "t": 1683034230125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100
+            },
+            {
+              "t": 1683034260125,
+              "o": 100,
+              "h": 103,
+              "l": 99,
+              "c": 101,
+              "v": 100
+            }
+          ],
+          "result": {
+            "success": false,
+            "exitCode": 1,
+            "errors": 1,
+            "executionErrors": 0,
+            "windowEndErrors": 0,
+            "reportSaved": true,
+            "candlesProcessed": 0,
+            "candlesAttempted": 0,
+            "candlesAccepted": 0,
+            "candlesRejected": 0,
+            "inputErrors": 1,
+            "expectedCandles": 3
+          },
+          "stored": [],
+          "indicatorInputs": [],
+          "strategyInputs": [],
+          "cycles": [],
+          "reports": [
+            {
+              "path": "/tmp/interval-review-6EaVVb/reports/runs/1796122984003-14-independent-interval-c6ff4f59-a0c4-4a6c-b989-0a24b08adc37/report-SYNTH.json",
+              "content": {
+                "configuration": {
+                  "fingerprint": "b7dcecbbc7e8f1e397f3d369e764e66d7935f6cde3f43cad06a1798dfde94f1e",
+                  "role": "bot",
+                  "settings": 24,
+                  "internals": 15,
+                  "settingsHash": "54adab38e96abe68513dd3f963cb5cef18d0173caf18bfe932c6ae9e885703a5",
+                  "internalsHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf"
+                },
+                "summary": {
+                  "totalTrades": 0,
+                  "message": "No trades recorded",
+                  "initialBalance": 10000,
+                  "finalBalance": 10000,
+                  "totalReturn": 0,
+                  "totalPnL": 0,
+                  "duration": "0.0s",
+                  "candlesProcessed": 0,
+                  "candlesAttempted": 0,
+                  "candlesAccepted": 0,
+                  "candlesRejected": 0,
+                  "inputErrors": 1,
+                  "errors": 1,
+                  "executionErrors": 0,
+                  "windowEndErrors": 0,
+                  "executionComplete": false
+                },
+                "executionFailures": [],
+                "windowEndFailures": [],
+                "inputAdmission": {
+                  "status": "rejected",
+                  "expectedCandles": 3,
+                  "validatedCandles": 2,
+                  "failures": [
+                    {
+                      "code": "overlapping_intervals",
+                      "message": "Candle must start at or after the previous candle end",
+                      "rowIndex": 1,
+                      "field": null
+                    }
+                  ],
+                  "fileScopeAccepted": true
+                },
+                "processingFailures": [],
+                "dataCoverage": {
+                  "dataFile": "/tmp/interval-review-6EaVVb/synth-1m.json",
+                  "symbol": "SYNTH",
+                  "timeframe": "1m",
+                  "expectedCandles": 3,
+                  "validatedCandles": 2,
+                  "attemptedCandles": 0,
+                  "acceptedCandles": 0,
+                  "rejectedCandles": 0,
+                  "candlesProcessed": 0,
+                  "startTimestamp": null,
+                  "endTimestamp": null,
+                  "startIso": null,
+                  "endIso": null,
+                  "lastAcceptedTimestamp": null,
+                  "coverageBasis": "provided_rows",
+                  "complete": false
+                },
+                "metrics": {
+                  "totalTrades": 0,
+                  "winningTrades": 0,
+                  "losingTrades": 0,
+                  "winRate": 0,
+                  "totalPnL": 0
+                },
+                "mtfConfluenceBooster": null,
+                "trades": [],
+                "windowEndPositions": [],
+                "config": {
+                  "initialBalance": 10000,
+                  "tier": "ML",
+                  "directionFilter": "both"
+                },
+                "timestamp": "2026-12-01T11:03:04.004Z"
+              }
+            }
+          ]
+        }
+      ],
+      "loadedSources": [
+        "core/AssetRegistry.js",
+        "core/AtomicWrite.js",
+        "core/BacktestRecorder.js",
+        "core/BacktestRunner.js",
+        "core/CandleHelper.js",
+        "core/CandleProcessor.js",
+        "core/CandleStore.js",
+        "core/ContractValidator.js",
+        "core/DataFileInstrument.js",
+        "core/DecisionLedgerLogger.js",
+        "core/FeeModel.js",
+        "core/OutputPaths.js",
+        "core/PatternMaturity.js",
+        "core/PositionEffect.js",
+        "core/StateManager.js",
+        "core/TraceSpine.js",
+        "core/TradeNarrator.js",
+        "core/dto/ExitContractOwnership.js",
+        "core/dto/FrozenExitPolicy.js",
+        "foundation/ConfigLoader.js",
+        "foundation/MarketCalendar.js",
+        "foundation/ohlc-normalize.js",
+        "scripts/fetch-stock-data.js"
+      ]
+    }
+  ],
+  "acceptance": {
+    "variantCount": 2,
+    "admissionChecks": 20,
+    "nativeRuns": 6,
+    "allAssertionsPassed": true
+  }
+}

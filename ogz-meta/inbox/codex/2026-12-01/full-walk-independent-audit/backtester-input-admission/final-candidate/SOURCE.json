@@ -1,0 +1,11 @@
+{
+  "base": "1ae7abbb67e530be9ceedfe47da0f8ba7ebe22e6",
+  "candidateTree": "8f48d0b503fd3c069f3ba6fe86c8e7bee0b3dd90",
+  "files": {
+    "core/BacktestRunner.js": {
+      "blob": "85d6d98db4f488165ff7641b664bdee1185ceee0",
+      "sha256": "75a536fcbaffc337eed6514e057f1b14c1f66731ee19fce349aeb86226fbfe83"
+    }
+  },
+  "priorReviewedTree": "6251e3defb4e65aa3482f666c71ef3c4239d8c3a"
+}

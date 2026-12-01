@@ -1,0 +1,317 @@
+{
+  "checks": [
+    {
+      "name": "direct-corrected: mandatory launcher, exact source restoration, successful probe",
+      "passed": true,
+      "evidence": {
+        "launch": "runs/direct-corrected/launch.json",
+        "receipt": "runs/direct-corrected/receipt.json"
+      }
+    },
+    {
+      "name": "direct-corrected: extracted artifact hashes match native receipt",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "name": "direct-start: mandatory launcher, exact source restoration, successful probe",
+      "passed": true,
+      "evidence": {
+        "launch": "runs/direct-start/launch.json",
+        "receipt": "runs/direct-start/receipt.json"
+      }
+    },
+    {
+      "name": "direct-start: extracted artifact hashes match native receipt",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "name": "gapped-native-corrected: mandatory launcher, exact source restoration, successful probe",
+      "passed": true,
+      "evidence": {
+        "launch": "runs/gapped-native-corrected/launch.json",
+        "receipt": "runs/gapped-native-corrected/receipt.json"
+      }
+    },
+    {
+      "name": "gapped-native-corrected: extracted artifact hashes match native receipt",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "name": "gapped-native-start: mandatory launcher, exact source restoration, successful probe",
+      "passed": true,
+      "evidence": {
+        "launch": "runs/gapped-native-start/launch.json",
+        "receipt": "runs/gapped-native-start/receipt.json"
+      }
+    },
+    {
+      "name": "gapped-native-start: extracted artifact hashes match native receipt",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "name": "overlap-corrected: mandatory launcher, exact source restoration, successful probe",
+      "passed": true,
+      "evidence": {
+        "launch": "runs/overlap-corrected/launch.json",
+        "receipt": "runs/overlap-corrected/receipt.json"
+      }
+    },
+    {
+      "name": "overlap-corrected: extracted artifact hashes match native receipt",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "name": "overlap-start: mandatory launcher, exact source restoration, successful probe",
+      "passed": true,
+      "evidence": {
+        "launch": "runs/overlap-start/launch.json",
+        "receipt": "runs/overlap-start/receipt.json"
+      }
+    },
+    {
+      "name": "overlap-start: extracted artifact hashes match native receipt",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "name": "valid-native-corrected: mandatory launcher, exact source restoration, successful probe",
+      "passed": true,
+      "evidence": {
+        "launch": "runs/valid-native-corrected/launch.json",
+        "receipt": "runs/valid-native-corrected/receipt.json"
+      }
+    },
+    {
+      "name": "valid-native-corrected: extracted artifact hashes match native receipt",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "name": "valid-native-start: mandatory launcher, exact source restoration, successful probe",
+      "passed": true,
+      "evidence": {
+        "launch": "runs/valid-native-start/launch.json",
+        "receipt": "runs/valid-native-start/receipt.json"
+      }
+    },
+    {
+      "name": "valid-native-start: extracted artifact hashes match native receipt",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "name": "wrong-interval-corrected: mandatory launcher, exact source restoration, successful probe",
+      "passed": true,
+      "evidence": {
+        "launch": "runs/wrong-interval-corrected/launch.json",
+        "receipt": "runs/wrong-interval-corrected/receipt.json"
+      }
+    },
+    {
+      "name": "wrong-interval-corrected: extracted artifact hashes match native receipt",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "name": "wrong-interval-start: mandatory launcher, exact source restoration, successful probe",
+      "passed": true,
+      "evidence": {
+        "launch": "runs/wrong-interval-start/launch.json",
+        "receipt": "runs/wrong-interval-start/receipt.json"
+      }
+    },
+    {
+      "name": "wrong-interval-start: extracted artifact hashes match native receipt",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "name": "ten isolation invocations, eight native workers",
+      "passed": true,
+      "evidence": [
+        "direct-corrected",
+        "direct-start",
+        "gapped-native-corrected",
+        "gapped-native-start",
+        "overlap-corrected",
+        "overlap-start",
+        "valid-native-corrected",
+        "valid-native-start",
+        "wrong-interval-corrected",
+        "wrong-interval-start"
+      ]
+    },
+    {
+      "name": "valid-native-start: native writer output executes completely",
+      "passed": true,
+      "evidence": "runs/valid-native-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-output/runs/1796122145226-10-interval-correction-start-valid-native-6647ae18-b2e2-4bb8-ad18-9eb4c60aa5d0/report-TSLA.json"
+    },
+    {
+      "name": "valid-native-corrected: native writer output executes completely",
+      "passed": true,
+      "evidence": "runs/valid-native-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-output/runs/1796122148050-10-interval-correction-corrected-valid-native-82b8c6be-be64-467d-8ac4-7f99205b44cf/report-TSLA.json"
+    },
+    {
+      "name": "gapped-native-start: native writer output executes completely",
+      "passed": true,
+      "evidence": "runs/gapped-native-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-output/runs/1796122161246-10-interval-correction-start-gapped-native-09476efb-0b7a-4f12-be58-476bdc0e8f36/report-TSLA.json"
+    },
+    {
+      "name": "gapped-native-corrected: native writer output executes completely",
+      "passed": true,
+      "evidence": "runs/gapped-native-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-output/runs/1796122163893-10-interval-correction-corrected-gapped-native-c99632f7-b11c-47fe-8066-44e2e8cf630d/report-TSLA.json"
+    },
+    {
+      "name": "wrong-interval: old success becomes atomic admission rejection with failure report",
+      "passed": true,
+      "evidence": {
+        "before": "runs/wrong-interval-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-output/runs/1796122150667-10-interval-correction-start-wrong-interval-981546f0-c9f4-496d-bea7-8f578d3d49f1/report-TSLA.json",
+        "after": "runs/wrong-interval-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-output/runs/1796122153040-10-interval-correction-corrected-wrong-interval-33013ad2-56e6-4250-946b-0bb2557680cc/report-TSLA.json"
+      }
+    },
+    {
+      "name": "overlap: old success becomes atomic admission rejection with failure report",
+      "passed": true,
+      "evidence": {
+        "before": "runs/overlap-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-output/runs/1796122155804-10-interval-correction-start-overlap-f885b5e8-2d0f-4059-95d9-8fab34f0e56a/report-TSLA.json",
+        "after": "runs/overlap-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-output/runs/1796122158387-10-interval-correction-corrected-overlap-f6cc847a-b674-49d7-9036-6366b5397df2/report-TSLA.json"
+      }
+    },
+    {
+      "name": "twenty-four actual-method calls; old twelve accepted; corrected seven accepted and five rejected",
+      "passed": true,
+      "evidence": [
+        {
+          "case": "native-stock-writer",
+          "status": "accepted",
+          "failures": []
+        },
+        {
+          "case": "explicit-width-touching-boundaries",
+          "status": "accepted",
+          "failures": []
+        },
+        {
+          "case": "equivalent-end-aliases-seconds-and-iso",
+          "status": "accepted",
+          "failures": []
+        },
+        {
+          "case": "explicit-missing-bar-gap",
+          "status": "accepted",
+          "failures": []
+        },
+        {
+          "case": "explicit-overnight-gap",
+          "status": "accepted",
+          "failures": []
+        },
+        {
+          "case": "inferred-end-missing-bar-gap",
+          "status": "accepted",
+          "failures": []
+        },
+        {
+          "case": "fractional-second-start-correct-width",
+          "status": "accepted",
+          "failures": []
+        },
+        {
+          "case": "explicit-sixty-seconds-declared-fifteen-minutes",
+          "status": "rejected",
+          "failures": [
+            {
+              "code": "interval_duration_mismatch",
+              "message": "Candle duration must match the declared replay timeframe",
+              "rowIndex": 0,
+              "field": "etime"
+            }
+          ]
+        },
+        {
+          "case": "explicit-thirty-minutes-declared-fifteen-minutes",
+          "status": "rejected",
+          "failures": [
+            {
+              "code": "interval_duration_mismatch",
+              "message": "Candle duration must match the declared replay timeframe",
+              "rowIndex": 0,
+              "field": "etime"
+            }
+          ]
+        },
+        {
+          "case": "inclusive-end-not-native-exclusive-end",
+          "status": "rejected",
+          "failures": [
+            {
+              "code": "interval_duration_mismatch",
+              "message": "Candle duration must match the declared replay timeframe",
+              "rowIndex": 0,
+              "field": "etime"
+            }
+          ]
+        },
+        {
+          "case": "correct-width-overlap",
+          "status": "rejected",
+          "failures": [
+            {
+              "code": "overlapping_intervals",
+              "message": "Candle must start at or after the previous candle end",
+              "rowIndex": 1,
+              "field": null
+            }
+          ]
+        },
+        {
+          "case": "inferred-width-overlap",
+          "status": "rejected",
+          "failures": [
+            {
+              "code": "overlapping_intervals",
+              "message": "Candle must start at or after the previous candle end",
+              "rowIndex": 1,
+              "field": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "start: exact earlier counterexample preserved",
+      "passed": true,
+      "evidence": {
+        "worker": "runs/wrong-interval-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/worker-result.json",
+        "priorWorker": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/runs/wrong-interval-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/worker-result.json",
+        "priorWorkerSha256": "abfd03e64240f35127044e6854236745ca7b9f3c34146da0521521034547a2a2"
+      }
+    },
+    {
+      "name": "corrected: exact earlier counterexample preserved",
+      "passed": true,
+      "evidence": {
+        "worker": "runs/wrong-interval-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/worker-result.json",
+        "priorWorker": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/runs/wrong-interval-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/final-independent-review/fixtures/worker-result.json",
+        "priorWorkerSha256": "abfd03e64240f35127044e6854236745ca7b9f3c34146da0521521034547a2a2"
+      }
+    },
+    {
+      "name": "all eight native runs have zero trades and no active window-end positions",
+      "passed": true,
+      "evidence": "This proof makes no active-trade lifecycle or PnL claim."
+    },
+    {
+      "name": "all existing throw lines remain identical",
+      "passed": true,
+      "evidence": "The correction adds only existing-shape admission failure receipts."
+    }
+  ],
+  "passed": true,
+  "scope": "Saved artifact verification; application execution occurred only in mandatory isolation."
+}

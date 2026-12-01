@@ -56,23 +56,147 @@ class BacktestRunner {
     return value * multiplier;
   }
 
-  _normalizeBacktestCandle(rawCandle, timeframeMs) {
-    const t = toTimestampMs(rawCandle.timestamp ?? rawCandle.t ?? rawCandle.time);
-    if (!Number.isFinite(t)) {
-      throw new Error('BacktestRunner: candle missing valid timestamp');
-    }
-    const etime = toTimestampMs(rawCandle.etime ?? rawCandle.endTime ?? rawCandle.end)
-      ?? (t + timeframeMs);
-
-    return {
-      o: rawCandle.open ?? rawCandle.o,
-      h: rawCandle.high ?? rawCandle.h,
-      l: rawCandle.low ?? rawCandle.l,
-      c: rawCandle.close ?? rawCandle.c,
-      v: rawCandle.volume ?? rawCandle.v ?? 0,
-      t,
-      etime,
+  _admitBacktestData(parsedData, symbol, timeframe, timeframeMs) {
+    const rows = Array.isArray(parsedData) ? parsedData
+      : parsedData && typeof parsedData === 'object' && Array.isArray(parsedData.candles)
+        ? parsedData.candles : null;
+    const receipt = {
+      status: 'rejected', expectedCandles: rows?.length ?? null,
+      validatedCandles: 0, failures: [],
     };
+    const failure = (code, message, rowIndex = null, field = null) => ({ code, message, rowIndex, field });
+    if (!rows || rows.length === 0) {
+      receipt.failures.push(failure('invalid_dataset', 'Expected a nonempty array or an object containing a nonempty candles array'));
+      return { candles: [], receipt };
+    }
+    const has = (value, key) => Object.prototype.hasOwnProperty.call(value, key);
+    const timestamp = value => {
+      const parsed = toTimestampMs(value);
+      return Number.isSafeInteger(parsed) && parsed > 0 && Number.isFinite(new Date(parsed).getTime())
+        ? parsed : null;
+    };
+    const number = value => {
+      if (typeof value !== 'number' && (typeof value !== 'string' || !value.trim())) return null;
+      const parsed = Number(value);
+      return Number.isFinite(parsed) ? parsed : null;
+    };
+    const aliases = (row, keys, parse, rowIndex) => {
+      const supplied = keys.filter(key => has(row, key));
+      if (supplied.length === 0) return { error: failure('missing_field', 'Required candle field is absent', rowIndex, keys[0]) };
+      const values = supplied.map(key => parse(row[key]));
+      if (values.some(value => value === null)) return { error: failure('invalid_field', 'Supplied candle field is invalid', rowIndex, supplied[values.indexOf(null)]) };
+      if (values.some(value => value !== values[0])) return { error: failure('conflicting_aliases', 'Supplied aliases disagree', rowIndex, keys.join('/')) };
+      return { value: values[0] };
+    };
+    const normalizeSymbol = value => {
+      if (typeof value !== 'string' || !value.trim()) return null;
+      return this.ctx.runtimeConfig.execution.assetClass === 'stocks'
+        ? value.trim().toUpperCase() : normalizeAssetSymbol(value);
+    };
+    const checkMetadata = (row, rowIndex) => {
+      for (const key of ['symbol', 'S', 'tradingPair', 'pair']) {
+        if (has(row, key) && normalizeSymbol(row[key]) !== normalizeSymbol(symbol)) {
+          return failure('symbol_mismatch', 'Supplied symbol conflicts with the declared replay identity', rowIndex, key);
+        }
+      }
+      for (const key of ['timeframe', 'candleTimeframe']) {
+        if (has(row, key) && (typeof row[key] !== 'string' || row[key].trim() !== timeframe)) {
+          return failure('timeframe_mismatch', 'Supplied timeframe conflicts with the declared replay identity', rowIndex, key);
+        }
+      }
+      for (const key of ['complete', 'isClosed']) {
+        if (has(row, key) && row[key] !== true) {
+          return failure('incomplete_candle', 'Supplied completion flag must be true', rowIndex, key);
+        }
+      }
+      return null;
+    };
+    if (!Array.isArray(parsedData)) {
+      const metadataFailure = checkMetadata(parsedData, null);
+      if (metadataFailure) receipt.failures.push(metadataFailure);
+      // Native stock downloads put their identity beside candles, in metadata.
+      // Validate it independently so wrapper or row labels cannot override it.
+      if (has(parsedData, 'metadata')) {
+        const metadata = parsedData.metadata;
+        if (!metadata || typeof metadata !== 'object' || Array.isArray(metadata)) {
+          receipt.failures.push(failure('invalid_metadata', 'Supplied native metadata must be an object', null, 'metadata'));
+        } else {
+          const nativeFailure = checkMetadata(metadata, null);
+          if (nativeFailure) receipt.failures.push({ ...nativeFailure, field: `metadata.${nativeFailure.field}` });
+          if (has(metadata, 'alpacaTimeframe')) {
+            // Same intervals as AlpacaAdapter._mapTimeframe; T/H/D are the
+            // provider's documented aliases, not additional replay intervals.
+            const alpacaTimeframes = {
+              '1Min': '1m', '1T': '1m', '5Min': '5m', '5T': '5m',
+              '15Min': '15m', '15T': '15m', '30Min': '30m', '30T': '30m',
+              '1Hour': '1h', '1H': '1h', '4Hour': '4h', '4H': '4h',
+              '1Day': '1d', '1D': '1d',
+            };
+            const providerTimeframe = typeof metadata.alpacaTimeframe === 'string'
+              ? alpacaTimeframes[metadata.alpacaTimeframe.trim()] : null;
+            if (providerTimeframe !== timeframe) {
+              receipt.failures.push(failure('timeframe_mismatch', 'Supplied Alpaca timeframe must match the supported replay identity', null, 'metadata.alpacaTimeframe'));
+            }
+          }
+        }
+      }
+    }
+    const candles = [];
+    let previous = null;
+    for (const [rowIndex, row] of rows.entries()) {
+      if (!row || typeof row !== 'object' || Array.isArray(row)) {
+        receipt.failures.push(failure('invalid_row', 'Candle must be an object', rowIndex));
+        continue;
+      }
+      const metadataFailure = checkMetadata(row, rowIndex);
+      if (metadataFailure) {
+        receipt.failures.push(metadataFailure);
+        continue;
+      }
+      const candle = {};
+      let rowFailure = null;
+      for (const [field, keys, parse] of [
+        ['t', ['timestamp', 't', 'time'], timestamp],
+        ['o', ['open', 'o'], number], ['h', ['high', 'h'], number],
+        ['l', ['low', 'l'], number], ['c', ['close', 'c'], number],
+        ['v', ['volume', 'v'], number],
+      ]) {
+        const result = aliases(row, keys, parse, rowIndex);
+        if (result.error) { rowFailure = result.error; break; }
+        candle[field] = result.value;
+      }
+      if (!rowFailure) {
+        const endKeys = ['etime', 'endTime', 'end'];
+        const end = endKeys.some(key => has(row, key))
+          ? aliases(row, endKeys, timestamp, rowIndex) : { value: candle.t + timeframeMs };
+        if (end.error) rowFailure = end.error;
+        else candle.etime = end.value;
+      }
+      if (!rowFailure && (![candle.o, candle.h, candle.l, candle.c].every(value => value > 0)
+          || candle.h < Math.max(candle.o, candle.c, candle.l)
+          || candle.l > Math.min(candle.o, candle.c) || candle.v < 0)) {
+        rowFailure = failure('invalid_ohlcv', 'OHLC must be positive with valid high/low geometry and volume must be nonnegative', rowIndex);
+      }
+      if (!rowFailure && (!Number.isSafeInteger(candle.etime) || !Number.isFinite(new Date(candle.etime).getTime())
+          || candle.etime <= candle.t)) {
+        rowFailure = failure('invalid_interval_end', 'Candle end must be a valid millisecond time after its start', rowIndex, 'etime');
+      }
+      if (!rowFailure && candle.etime - candle.t !== timeframeMs) {
+        rowFailure = failure('interval_duration_mismatch', 'Candle duration must match the declared replay timeframe', rowIndex, 'etime');
+      }
+      if (!rowFailure && previous && (candle.t <= previous.t || candle.etime <= previous.etime)) {
+        rowFailure = failure('non_increasing_time', 'Candle starts and ends must be unique and strictly increasing in supplied order', rowIndex);
+      }
+      if (!rowFailure && previous && candle.t < previous.etime) {
+        rowFailure = failure('overlapping_intervals', 'Candle must start at or after the previous candle end', rowIndex);
+      }
+      if (rowFailure) receipt.failures.push(rowFailure);
+      else { candles.push(candle); previous = candle; receipt.validatedCandles++; }
+    }
+    // Admission is atomic: a bad row cannot leave earlier rows trading under a
+    // descriptor that contradicts the file. No sorting, filling or aggregation.
+    if (receipt.failures.length === 0) receipt.status = 'accepted';
+    return { candles: receipt.status === 'accepted' ? candles : [], receipt };
   }
 
   _assertDataFileMatchesRuntimeScope(dataPath, symbol, timeframe) {
@@ -174,17 +298,13 @@ class BacktestRunner {
       const candleDataFile = getConfigValue('backtest.candleDataFile');
       const dataPath = candleDataFile;
       console.log(`[BacktestRunner] Using descriptor data file: ${dataPath}`);
-      const rawData = await fs.readFile(dataPath, 'utf8');
-      const parsedData = JSON.parse(rawData);
-      // Handle both formats: array of candles or object with .candles property
-      const historicalCandles = parsedData.candles || parsedData;
-
-      console.log(`✅ Loaded ${historicalCandles.length.toLocaleString()} historical candles`);
-      console.log(`📅 Date range: ${new Date(historicalCandles[0].timestamp).toLocaleDateString()} → ${new Date(historicalCandles[historicalCandles.length - 1].timestamp).toLocaleDateString()}`);
-      console.log(`⏱️  Starting backtest simulation...\n`);
-
       let processedCount = 0;
+      let attemptedCount = 0;
+      let acceptedCount = 0;
+      let downstreamRejectedCount = 0;
+      let lastAcceptedCandle = null;
       let errorCount = 0;
+      const processingFailures = [];
       const startTime = Date.now();
       const symbol = this.ctx.symbol;
       const timeframe = this.ctx.timeframe;
@@ -203,21 +323,51 @@ class BacktestRunner {
       if (typeof this.ctx.runTradingCycle !== 'function') {
         throw new Error('BacktestRunner: ctx.runTradingCycle required to mirror runtime trading-cycle trigger');
       }
-      this._assertDataFileMatchesRuntimeScope(dataPath, symbol, timeframe);
       const timeframeMs = this._getTimeframeMs(timeframe);
-      const firstCoverageCandle = this._normalizeBacktestCandle(historicalCandles[0], timeframeMs);
-      const lastCoverageCandle = this._normalizeBacktestCandle(historicalCandles[historicalCandles.length - 1], timeframeMs);
+      let historicalCandles = [];
+      let inputAdmission = { status: 'rejected', expectedCandles: null, validatedCandles: 0, failures: [] };
+      let fileScopeAccepted = false;
+      try {
+        this._assertDataFileMatchesRuntimeScope(dataPath, symbol, timeframe);
+        fileScopeAccepted = true;
+      } catch (err) {
+        inputAdmission.failures.push({ code: 'file_scope_mismatch', message: err.message, rowIndex: null });
+      }
+      if (fileScopeAccepted) {
+        let parsedData;
+        let dataRead = false;
+        try {
+          parsedData = JSON.parse(await fs.readFile(dataPath, 'utf8'));
+          dataRead = true;
+        } catch (err) {
+          inputAdmission.failures.push({ code: 'file_read_or_parse_failed', message: err.message, rowIndex: null });
+        }
+        if (dataRead) {
+          const admitted = this._admitBacktestData(parsedData, symbol, timeframe, timeframeMs);
+          historicalCandles = admitted.candles;
+          inputAdmission = admitted.receipt;
+        }
+      }
+      inputAdmission.fileScopeAccepted = fileScopeAccepted;
+      errorCount = inputAdmission.failures.length;
+      const expectedCount = inputAdmission.expectedCandles;
+      const firstCoverageCandle = historicalCandles[0] || null;
+      const lastCoverageCandle = historicalCandles[historicalCandles.length - 1] || null;
+      if (inputAdmission.status === 'accepted') {
+        console.log(`Admitted ${historicalCandles.length.toLocaleString()} historical candles`);
+        console.log(`Date range: ${new Date(firstCoverageCandle.t).toISOString()} -> ${new Date(lastCoverageCandle.t).toISOString()}`);
+      } else {
+        console.error(`[BacktestRunner] INPUT_REJECTED: ${JSON.stringify(inputAdmission)}`);
+      }
 
       // Process each candle through the trading logic
-      for (const polygonCandle of historicalCandles) {
+      for (const [rowIndex, ohlcvCandle] of historicalCandles.entries()) {
         try {
-          const ohlcvCandle = this._normalizeBacktestCandle(polygonCandle, timeframeMs);
-
           const traceId = createTraceId('candle');
           const traceContext = {
             traceId,
             source: 'backtest_file',
-            candleIndex: processedCount + 1,
+            candleIndex: rowIndex + 1,
           };
           emitTrace(this.ctx, 'CANDLE_INGRESS', {
             traceId,
@@ -229,9 +379,11 @@ class BacktestRunner {
             time: ohlcvCandle.t,
           });
 
+          // ISO avoids applying the seconds/milliseconds heuristic a second
+          // time to normalized timestamps, including sub-second historical rows.
           const processorOhlcData = [
-            ohlcvCandle.t / 1000,
-            ohlcvCandle.etime / 1000,
+            new Date(ohlcvCandle.t).toISOString(),
+            new Date(ohlcvCandle.etime).toISOString(),
             ohlcvCandle.o,
             ohlcvCandle.h,
             ohlcvCandle.l,
@@ -240,6 +392,7 @@ class BacktestRunner {
             ohlcvCandle.v,
             null
           ];
+          attemptedCount++;
           const candleResult = this.ctx.handleMarketData({
             data: processorOhlcData,
             symbol,
@@ -248,10 +401,16 @@ class BacktestRunner {
             ...candleScope,
           }, traceContext);
 
-          if (candleResult?.acceptedAsNew) {
-            await this.ctx.runTradingCycle(symbol, traceId);
+          if (candleResult?.acceptedAsNew !== true) {
+            downstreamRejectedCount++;
+            errorCount++;
+            processingFailures.push({ rowIndex, code: 'candle_not_accepted', message: 'CandleProcessor did not accept the supplied row as a new candle' });
+            console.error(`[BacktestRunner] CANDLE_REJECTED: row ${rowIndex}`);
+            break;
           }
-
+          acceptedCount++;
+          lastAcceptedCandle = ohlcvCandle;
+          await this.ctx.runTradingCycle(symbol, traceId);
           processedCount++;
 
           // Progress reporting every 5,000 candles
@@ -264,9 +423,11 @@ class BacktestRunner {
         } catch (err) {
           errorCount++;
           if (errorCount <= 5) {
-            console.error(`❌ Error processing candle #${processedCount}:`, err.message);
+            console.error(`Error processing candle row ${rowIndex}:`, err.message);
           }
-            console.error(err.stack);
+          processingFailures.push({ rowIndex, code: 'candle_processing_failed', message: err.message });
+          console.error(err.stack);
+          break;
         }
       }
 
@@ -275,10 +436,12 @@ class BacktestRunner {
       // FIX 2026-03-26 Bug 11: Use !== 0 to also close short positions (negative values)
       const activeTrades = stateManager.getAllTrades();
       const windowEndPositions = [];
-      if (activeTrades.length > 0) {
-        const lastCandle = historicalCandles[historicalCandles.length - 1];
-        const lastPrice = lastCandle.close ?? lastCandle.c;
-        const exitTimestamp = lastCandle.timestamp ?? lastCandle.t ?? lastCandle.time ?? Date.now();
+      if (activeTrades.length > 0 && !lastAcceptedCandle) {
+        windowEndFailures.push({ reason: 'no_accepted_terminal_candle', tradeIds: activeTrades.map(trade => trade.orderId || trade.id) });
+      }
+      if (activeTrades.length > 0 && lastAcceptedCandle) {
+        const lastPrice = lastAcceptedCandle.c;
+        const exitTimestamp = lastAcceptedCandle.t;
         for (const trade of activeTrades) {
           const tradeId = trade.orderId || trade.id;
           const tradeDirection = this._activeTradeDirectionForWindowEnd(trade);
@@ -375,9 +538,10 @@ class BacktestRunner {
       // L8: Flush any buffered decision ledger entries
       try { require('./DecisionLedgerLogger').flush(); } catch (_) {}
 
-      const candlesComplete = errorCount === 0 && processedCount === historicalCandles.length;
+      const candlesComplete = inputAdmission.status === 'accepted' && errorCount === 0
+        && acceptedCount === expectedCount && processedCount === expectedCount;
       const executionComplete = candlesComplete && executionFailures.length === 0 && windowEndFailures.length === 0;
-      console.log(`\n${executionComplete ? 'BACKTEST PROCESSING COMPLETE' : 'BACKTEST PROCESSING INCOMPLETE'}: ${processedCount}/${historicalCandles.length} candles, ${errorCount} candle errors, ${executionFailures.length} state mutation failures, ${windowEndFailures.length} window-close failures`);
+      console.log(`\n${executionComplete ? 'BACKTEST PROCESSING COMPLETE' : 'BACKTEST PROCESSING INCOMPLETE'}: ${processedCount}/${expectedCount ?? 'unknown'} candles, ${errorCount} candle errors, ${executionFailures.length} state mutation failures, ${windowEndFailures.length} window-close failures`);
       console.log(`   📊 Candles processed: ${processedCount.toLocaleString()}`);
       console.log(`   ⏱️  Duration: ${totalTime}s`);
       console.log(`   ⚡ Rate: ${(processedCount / totalTime).toFixed(0)} candles/sec`);
@@ -419,11 +583,13 @@ class BacktestRunner {
       // FIX 2026-04-22 (2nd pass): tagged workers write to backtest-results/worker-reports/
       // instead of project root. Keeps repo root clean; standalone backtests keep legacy path.
       let reportAssetSuffix = '';
-      if (this.ctx.runtimeConfig.backtest.candleDataFile) {
+      if (this.ctx.runtimeConfig.backtest.candleDataFile && fileScopeAccepted) {
         const reportAssetSlug = deriveReportAssetSlugFromDataFile(
           this.ctx.runtimeConfig.backtest.candleDataFile, this.ctx.runtimeConfig.execution
         );
         reportAssetSuffix = `-${reportAssetSlug}`;
+      } else if (!fileScopeAccepted) {
+        reportAssetSuffix = '-input-rejected';
       }
       let reportPath;
       if (configuredOutputRoot) {
@@ -455,6 +621,10 @@ class BacktestRunner {
           totalPnL: totalPnL,
           duration: `${totalTime}s`,
           candlesProcessed: processedCount,
+          candlesAttempted: attemptedCount,
+          candlesAccepted: acceptedCount,
+          candlesRejected: downstreamRejectedCount,
+          inputErrors: inputAdmission.failures.length,
           errors: errorCount,
           executionErrors: executionFailures.length,
           windowEndErrors: windowEndFailures.length,
@@ -463,16 +633,24 @@ class BacktestRunner {
         executionFailures,
         windowEndFailures,
         patternMemory: this.ctx.patternChecker?.getMemoryStats ? this.ctx.patternChecker.getMemoryStats() : null,
+        inputAdmission,
+        processingFailures,
         dataCoverage: {
           dataFile: dataPath,
           symbol,
           timeframe,
-          expectedCandles: historicalCandles.length,
+          expectedCandles: expectedCount,
+          validatedCandles: inputAdmission.validatedCandles,
+          attemptedCandles: attemptedCount,
+          acceptedCandles: acceptedCount,
+          rejectedCandles: downstreamRejectedCount,
           candlesProcessed: processedCount,
-          startTimestamp: firstCoverageCandle.t,
-          endTimestamp: lastCoverageCandle.t,
-          startIso: new Date(firstCoverageCandle.t).toISOString(),
-          endIso: new Date(lastCoverageCandle.t).toISOString(),
+          startTimestamp: firstCoverageCandle?.t ?? null,
+          endTimestamp: lastCoverageCandle?.t ?? null,
+          startIso: firstCoverageCandle ? new Date(firstCoverageCandle.t).toISOString() : null,
+          endIso: lastCoverageCandle ? new Date(lastCoverageCandle.t).toISOString() : null,
+          lastAcceptedTimestamp: lastAcceptedCandle?.t ?? null,
+          coverageBasis: 'provided_rows',
           complete: candlesComplete,
         },
         metrics: {
@@ -560,7 +738,11 @@ class BacktestRunner {
         windowEndErrors: windowEndFailures.length,
         reportSaved,
         candlesProcessed: processedCount,
-        expectedCandles: historicalCandles.length,
+        candlesAttempted: attemptedCount,
+        candlesAccepted: acceptedCount,
+        candlesRejected: downstreamRejectedCount,
+        inputErrors: inputAdmission.failures.length,
+        expectedCandles: expectedCount,
       };
 
     } catch (err) {

@@ -1,0 +1,773 @@
+{
+  "frozenUtc": "2026-12-01T10:53:56.671846+00:00",
+  "agent": "backtester_independent_a",
+  "task": "Author supplied interval duration and overlap admission correction",
+  "committedBase": "1ae7abbb67e530be9ceedfe47da0f8ba7ebe22e6",
+  "startingCandidateTree": "6251e3defb4e65aa3482f666c71ef3c4239d8c3a",
+  "correctedSourceSha256": "75a536fcbaffc337eed6514e057f1b14c1f66731ee19fce349aeb86226fbfe83",
+  "independentReviewStatus": "Pending separate aligned reviewer; this is author evidence only.",
+  "artifactCount": 152,
+  "totalBytes": 9053627,
+  "files": [
+    {
+      "path": "ALIGNMENT.json",
+      "sha256": "7149cc7d068c02429d59dba3ce7c9debb54514c88f261068a109e04cf931f671",
+      "bytes": 3046
+    },
+    {
+      "path": "AUTHOR-RECEIPT.md",
+      "sha256": "e0cd4be225d3676aad17e32ba44087d819a2f92f39fe70d7d51ef792f055ccfb",
+      "bytes": 7917
+    },
+    {
+      "path": "DIFF-CHECK.json",
+      "sha256": "e52ebec7555246271781b4721eccedf0445ddd30d3f30752b1e81212bdfb9657",
+      "bytes": 538
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "65c3d55df69c8ae9a7cdec14506d079c4a86d429442ea4ca4968ca38fe91d9db",
+      "bytes": 1518
+    },
+    {
+      "path": "PROOF-CHECK.json",
+      "sha256": "48c38b6fbcf7b377d93d400c1f100d059e933fc5134bf2308cb78899f22c87cc",
+      "bytes": 12781
+    },
+    {
+      "path": "RESULTS.json",
+      "sha256": "c98e9bfaa4b1788c247d626723f1ea4effecc82cd1b35fb695914e26bcf02bab",
+      "bytes": 46967
+    },
+    {
+      "path": "SOURCE-DRIFT.json",
+      "sha256": "7185b4bbee0df138e4aa4f2f8fbe7c942a1186040804aafc47e30515ea404480",
+      "bytes": 5167
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "sha256": "4d9844a6d28c1470806be16224f4a16307932d5885efcf71804b4c4121bb478f",
+      "bytes": 7281
+    },
+    {
+      "path": "correction.patch",
+      "sha256": "a09aebf78b15439a1ccca0669b4c6587833122ec2638e33db154772a87aed921",
+      "bytes": 1084
+    },
+    {
+      "path": "cumulative-from-base.patch",
+      "sha256": "d46102a09335fbdc861bcb01309f109d531b2194fe4d8c12640bcbb207751cc0",
+      "bytes": 20481
+    },
+    {
+      "path": "fixtures/isolated-input.py",
+      "sha256": "0ca2d6c6b6c618b8b77e5b184ac597bc430e60bc4172210707f71d07f9e0c314",
+      "bytes": 3210
+    },
+    {
+      "path": "fixtures/native-input.cjs",
+      "sha256": "b5a64002c8c92c873c40110c9f8cdc732d6e3a9d70b0560dae17a9473a3b9cfa",
+      "bytes": 5304
+    },
+    {
+      "path": "fixtures/pinned-source.json",
+      "sha256": "328b76ccd8999910153b79fe8c37717fb6e013edde0e52ddfa9f9b939254447e",
+      "bytes": 2180286
+    },
+    {
+      "path": "fixtures/run-correction.py",
+      "sha256": "eb440bce0542b9efe45448f012b05299a92b838932716ff7f6496cd5399294cf",
+      "bytes": 2894
+    },
+    {
+      "path": "fixtures/verify-saved-artifacts.py",
+      "sha256": "0c3b4c8c6c136addc8c41157f4760ce044d7abba30c1823ee95dc88e40909baf",
+      "bytes": 6254
+    },
+    {
+      "path": "runs/direct-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/alpaca-tsla-15m-input-review.json",
+      "sha256": "9b98680cda6e44ddb8d3a100a709c6dd203bc3e81feab557a675997cbadbd7cf",
+      "bytes": 2288
+    },
+    {
+      "path": "runs/direct-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/direct-result.json",
+      "sha256": "6dc15b4450d8495ab052519fef95126e4087b3a9bb02c54fd867ecb9f642d8df",
+      "bytes": 20533
+    },
+    {
+      "path": "runs/direct-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-data/state.json.run.json",
+      "sha256": "944ed6e1d3ad0bb5c6cb842d3e7073477b2f5d2f4073990fc41b5efeb18e397e",
+      "bytes": 1325
+    },
+    {
+      "path": "runs/direct-corrected/launch.json",
+      "sha256": "e521d6c701b81e2b7ebecb76fd5e00f2d1c96046ad83e53516d1309eb55ab2bf",
+      "bytes": 864
+    },
+    {
+      "path": "runs/direct-corrected/launcher.stderr",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "runs/direct-corrected/launcher.stdout",
+      "sha256": "05997c264d796e8d73ebcb7c64d19c3e351edbaacb9d2467c6abda83e3a27187",
+      "bytes": 206723
+    },
+    {
+      "path": "runs/direct-corrected/receipt.json",
+      "sha256": "2f90e64094f448f9ca44e1ab976c7180b97a30ff9f115f90e3f81d3a4fcff48d",
+      "bytes": 286717
+    },
+    {
+      "path": "runs/direct-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/alpaca-tsla-15m-input-review.json",
+      "sha256": "edae4c41367efb188a9add5f9440298e836646c2b1ec4b6da6c019ddb1220c79",
+      "bytes": 2288
+    },
+    {
+      "path": "runs/direct-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/direct-result.json",
+      "sha256": "e81fb77e314ec2e202f62bf8020a012ea9b72d4864ad0c20b3b458843611fc26",
+      "bytes": 20906
+    },
+    {
+      "path": "runs/direct-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-data/state.json.run.json",
+      "sha256": "0480e33b6403df6be62c9874a45cfac835dbf5c3d7734388f00cb691b94834de",
+      "bytes": 1321
+    },
+    {
+      "path": "runs/direct-start/launch.json",
+      "sha256": "64eee1ffbd3d5da96cb216ec06a4b69eeb69aa28c9577348a348770ac8f6b13d",
+      "bytes": 860
+    },
+    {
+      "path": "runs/direct-start/launcher.stderr",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "runs/direct-start/launcher.stdout",
+      "sha256": "88a297050e20d7c13881b8be970c487f79b58bda616cfef3c649324b281174a8",
+      "bytes": 207207
+    },
+    {
+      "path": "runs/direct-start/receipt.json",
+      "sha256": "c2fa11e85c7378cc7cb9ce86a460bf5184fc057d80ce75fe9b0a896c370fbb94",
+      "bytes": 286709
+    },
+    {
+      "path": "runs/gapped-native-corrected/artifacts/logs/metrics.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "runs/gapped-native-corrected/artifacts/logs/telemetry.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "runs/gapped-native-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/alpaca-tsla-15m-input-review.json",
+      "sha256": "62e4f8132696c6a3233073e8b8e5c63467c1d39155fad2792a1f7d8a8a1b85f1",
+      "bytes": 2288
+    },
+    {
+      "path": "runs/gapped-native-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-data/state.json.run.json",
+      "sha256": "1bde3b90842c54552a8eb6e1ed45988a8f69b298c6487720ab2a8b111b5df863",
+      "bytes": 1332
+    },
+    {
+      "path": "runs/gapped-native-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-output/ledger/autopsy_2026-12-01.jsonl",
+      "sha256": "591b18723246c87a5d3bc963e06c484f1731c6872f649af7a2175314d1653072",
+      "bytes": 46228
+    },
+    {
+      "path": "runs/gapped-native-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-output/runs/1796122163893-10-interval-correction-corrected-gapped-native-c99632f7-b11c-47fe-8066-44e2e8cf630d/report-TSLA.json",
+      "sha256": "d9e2a255a0605009802aed65975c125825530b2f5e5b2343fa859d41db90202f",
+      "bytes": 2049
+    },
+    {
+      "path": "runs/gapped-native-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-output/runs/1796122163893-10-interval-correction-corrected-gapped-native-c99632f7-b11c-47fe-8066-44e2e8cf630d/trades.csv",
+      "sha256": "23efea02212ac5d0c15fc364baf40bdf474930dfcbc5cdcef6e503694ce5c9d0",
+      "bytes": 957
+    },
+    {
+      "path": "runs/gapped-native-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native.stderr",
+      "sha256": "a4b5704586fc712756508b459d7e48fe136845af23bca6d64e0304c467ab078f",
+      "bytes": 683
+    },
+    {
+      "path": "runs/gapped-native-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native.stdout",
+      "sha256": "f393be536ab35fd605370050d0bdf9fb542efabf3d2996d6892d1d18133fb90b",
+      "bytes": 786
+    },
+    {
+      "path": "runs/gapped-native-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/worker-result.json",
+      "sha256": "7c215d3242421547b853e609358bb6100122619a66091797657258755d51a51c",
+      "bytes": 43785
+    },
+    {
+      "path": "runs/gapped-native-corrected/launch.json",
+      "sha256": "be5391de5e3e4f18a9046c3a86848ec7392c6df1559fd9aa574d5ed445a11914",
+      "bytes": 871
+    },
+    {
+      "path": "runs/gapped-native-corrected/launcher.stderr",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "runs/gapped-native-corrected/launcher.stdout",
+      "sha256": "e6d2880513f968c8dbd40cf06ff3a2447e2df41b83550cb1d026870a73edeed6",
+      "bytes": 306847
+    },
+    {
+      "path": "runs/gapped-native-corrected/receipt.json",
+      "sha256": "0ca0a4f0b6e8833412889dcc941bfe396576b94f026263237b1930300848614a",
+      "bytes": 288511
+    },
+    {
+      "path": "runs/gapped-native-start/artifacts/logs/metrics.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "runs/gapped-native-start/artifacts/logs/telemetry.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "runs/gapped-native-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/alpaca-tsla-15m-input-review.json",
+      "sha256": "eab0ca855439e979bf1b34655bd2e4eb135bbbd07d00ae04e7e3ad378448cfa8",
+      "bytes": 2288
+    },
+    {
+      "path": "runs/gapped-native-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-data/state.json.run.json",
+      "sha256": "b970c660517f658f43a80e7700ac6594874acfff00ea1567e53ff5822639db7e",
+      "bytes": 1328
+    },
+    {
+      "path": "runs/gapped-native-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-output/ledger/autopsy_2026-12-01.jsonl",
+      "sha256": "d907bcc4d6561a1e37e5d62e233c6efd04a4a0c9381b970f73e1291f35891b89",
+      "bytes": 46228
+    },
+    {
+      "path": "runs/gapped-native-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-output/runs/1796122161246-10-interval-correction-start-gapped-native-09476efb-0b7a-4f12-be58-476bdc0e8f36/report-TSLA.json",
+      "sha256": "fecf37d11fb75794a03b7adf63c8078c4816c3e1841b5ba54f540bd447ae010b",
+      "bytes": 2049
+    },
+    {
+      "path": "runs/gapped-native-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-output/runs/1796122161246-10-interval-correction-start-gapped-native-09476efb-0b7a-4f12-be58-476bdc0e8f36/trades.csv",
+      "sha256": "23efea02212ac5d0c15fc364baf40bdf474930dfcbc5cdcef6e503694ce5c9d0",
+      "bytes": 957
+    },
+    {
+      "path": "runs/gapped-native-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native.stderr",
+      "sha256": "a4b5704586fc712756508b459d7e48fe136845af23bca6d64e0304c467ab078f",
+      "bytes": 683
+    },
+    {
+      "path": "runs/gapped-native-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native.stdout",
+      "sha256": "7742af5399436fd1dcba27113b0d82c09542a6ee466c3c2d896c5e9ebc66ddf2",
+      "bytes": 782
+    },
+    {
+      "path": "runs/gapped-native-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/worker-result.json",
+      "sha256": "b1c8aabe0c80987036f9992df4bec250da8263ddc3b5d18df299c7bcba25ec5a",
+      "bytes": 43777
+    },
+    {
+      "path": "runs/gapped-native-start/launch.json",
+      "sha256": "782fbda994d52ef50d22d9b7577f1e9752ed4322da46b755fba35fa64cdbe2d7",
+      "bytes": 867
+    },
+    {
+      "path": "runs/gapped-native-start/launcher.stderr",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "runs/gapped-native-start/launcher.stdout",
+      "sha256": "068d10abbdf9d9e15fed86b09b044394b496ca177a46aab08dcc716be8b7d2e6",
+      "bytes": 306811
+    },
+    {
+      "path": "runs/gapped-native-start/receipt.json",
+      "sha256": "e6de68cf8c687b0afac0c82b45c68ff88bb08e774979837a3c17a8630db7c07e",
+      "bytes": 288491
+    },
+    {
+      "path": "runs/overlap-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/alpaca-tsla-15m-input-review.json",
+      "sha256": "b5ef408ea57e4a7e7ccd3ab9ebd9d569f3fdd83475d1469f89063984880876f0",
+      "bytes": 3463
+    },
+    {
+      "path": "runs/overlap-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-data/state.json.run.json",
+      "sha256": "9c34a1e78a9e9a0470ca1756b11666ba95fb931e414a93a73117634b0eb13c86",
+      "bytes": 1326
+    },
+    {
+      "path": "runs/overlap-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-output/runs/1796122158387-10-interval-correction-corrected-overlap-f6cc847a-b674-49d7-9036-6366b5397df2/report-TSLA.json",
+      "sha256": "b0cb32daccd94566790e558a679e15cbfdfac42ddef5eb1ab52fe1cf44ee53b6",
+      "bytes": 4135
+    },
+    {
+      "path": "runs/overlap-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-output/runs/1796122158387-10-interval-correction-corrected-overlap-f6cc847a-b674-49d7-9036-6366b5397df2/trades.csv",
+      "sha256": "23efea02212ac5d0c15fc364baf40bdf474930dfcbc5cdcef6e503694ce5c9d0",
+      "bytes": 957
+    },
+    {
+      "path": "runs/overlap-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native.stderr",
+      "sha256": "b93b2260f61d8d63e9a46da7633e6281ed8e904c8c5152d75bb6ec3afc07fd7f",
+      "bytes": 1921
+    },
+    {
+      "path": "runs/overlap-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native.stdout",
+      "sha256": "54a0a7e2c7a433dfe50c3f9db6bb151758ad0cb3def6cf08f81bc4c1db527914",
+      "bytes": 718
+    },
+    {
+      "path": "runs/overlap-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/worker-result.json",
+      "sha256": "6d9416d898869e15d1cc3bb5c27ea9dc6fd15360252fd7ff13e9dc866d581d1f",
+      "bytes": 45166
+    },
+    {
+      "path": "runs/overlap-corrected/launch.json",
+      "sha256": "7e89a3563463d154d6efea5a3882df06b851312fb161f4ba47d992ca3b2235a5",
+      "bytes": 865
+    },
+    {
+      "path": "runs/overlap-corrected/launcher.stderr",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "runs/overlap-corrected/launcher.stdout",
+      "sha256": "f67cff3a396edea2f3c7095fce472f9f3ec957bb8e4262f1c56b2be3ecd918d3",
+      "bytes": 252452
+    },
+    {
+      "path": "runs/overlap-corrected/receipt.json",
+      "sha256": "754d84f5e0fb56428eed144c72355a82cfa5a8e83ce4da7797981049ff7c1c6c",
+      "bytes": 287884
+    },
+    {
+      "path": "runs/overlap-start/artifacts/logs/metrics.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "runs/overlap-start/artifacts/logs/telemetry.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "runs/overlap-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/alpaca-tsla-15m-input-review.json",
+      "sha256": "b5ef408ea57e4a7e7ccd3ab9ebd9d569f3fdd83475d1469f89063984880876f0",
+      "bytes": 3463
+    },
+    {
+      "path": "runs/overlap-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-data/state.json.run.json",
+      "sha256": "b415739d07e7fe37cc15ac0de1af41f552fd4b1c4a40383e3f86c1c8ed124065",
+      "bytes": 1322
+    },
+    {
+      "path": "runs/overlap-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-output/ledger/autopsy_2026-12-01.jsonl",
+      "sha256": "698476ea9e6ec9a9e906b707403e4d245c01b27d3937a05e38d514fc33b85acf",
+      "bytes": 46228
+    },
+    {
+      "path": "runs/overlap-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-output/runs/1796122155804-10-interval-correction-start-overlap-f885b5e8-2d0f-4059-95d9-8fab34f0e56a/report-TSLA.json",
+      "sha256": "3ec731d4a5a63072f5149ee5ddbf927f57d99789404d3bc742dacfb166af642f",
+      "bytes": 2049
+    },
+    {
+      "path": "runs/overlap-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-output/runs/1796122155804-10-interval-correction-start-overlap-f885b5e8-2d0f-4059-95d9-8fab34f0e56a/trades.csv",
+      "sha256": "23efea02212ac5d0c15fc364baf40bdf474930dfcbc5cdcef6e503694ce5c9d0",
+      "bytes": 957
+    },
+    {
+      "path": "runs/overlap-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native.stderr",
+      "sha256": "a4b5704586fc712756508b459d7e48fe136845af23bca6d64e0304c467ab078f",
+      "bytes": 683
+    },
+    {
+      "path": "runs/overlap-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native.stdout",
+      "sha256": "7bb0e83a9cbaace95b123e31f09b5096cf174ba41a6194394686ade53cb5e8e1",
+      "bytes": 776
+    },
+    {
+      "path": "runs/overlap-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/worker-result.json",
+      "sha256": "44ec4bc13a0bf869f22f3a3765a7b43a93290537bbccf947769fb1dcfde7f1ce",
+      "bytes": 45158
+    },
+    {
+      "path": "runs/overlap-start/launch.json",
+      "sha256": "508e7a6fe4344a63890ddc6fd10ad8c1bf28c65f493289a7d652cdf04bbcd375",
+      "bytes": 861
+    },
+    {
+      "path": "runs/overlap-start/launcher.stderr",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "runs/overlap-start/launcher.stdout",
+      "sha256": "bd70b7ce80ab3cafb078d4296597d069f7aca622465c4b0d97cba8aef6cf7f80",
+      "bytes": 310173
+    },
+    {
+      "path": "runs/overlap-start/receipt.json",
+      "sha256": "856f6ab4091ce6da5a1dc13ff1d9811a199b14c5362727ce76273552c97d6ff9",
+      "bytes": 288461
+    },
+    {
+      "path": "runs/valid-native-corrected/artifacts/logs/metrics.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "runs/valid-native-corrected/artifacts/logs/telemetry.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "runs/valid-native-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/alpaca-tsla-15m-input-review.json",
+      "sha256": "d3b7d114107787e68551734209fe4d4ed8b901c2b8e683019c1e5e0f380dbc4d",
+      "bytes": 2288
+    },
+    {
+      "path": "runs/valid-native-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-data/state.json.run.json",
+      "sha256": "ea384f3cf8058d94fa46c62eec264f3c76986c9e6412c62ff8033f62fd916ffd",
+      "bytes": 1331
+    },
+    {
+      "path": "runs/valid-native-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-output/ledger/autopsy_2026-12-01.jsonl",
+      "sha256": "4a983ebef72bdab77317048b90a149af12b7b30a5161e36910c88ac58cc38e9d",
+      "bytes": 46228
+    },
+    {
+      "path": "runs/valid-native-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-output/runs/1796122148050-10-interval-correction-corrected-valid-native-82b8c6be-be64-467d-8ac4-7f99205b44cf/report-TSLA.json",
+      "sha256": "bab40a600da6ff247602d8c61013633e54c747438c16f8e54a95bdaa841d303b",
+      "bytes": 2049
+    },
+    {
+      "path": "runs/valid-native-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-output/runs/1796122148050-10-interval-correction-corrected-valid-native-82b8c6be-be64-467d-8ac4-7f99205b44cf/trades.csv",
+      "sha256": "23efea02212ac5d0c15fc364baf40bdf474930dfcbc5cdcef6e503694ce5c9d0",
+      "bytes": 957
+    },
+    {
+      "path": "runs/valid-native-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native.stderr",
+      "sha256": "a4b5704586fc712756508b459d7e48fe136845af23bca6d64e0304c467ab078f",
+      "bytes": 683
+    },
+    {
+      "path": "runs/valid-native-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native.stdout",
+      "sha256": "6c6cf2ed48c20f7ff83fbd463d3e47ea4a54621e49ef4194c324da029f81560e",
+      "bytes": 785
+    },
+    {
+      "path": "runs/valid-native-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/worker-result.json",
+      "sha256": "1b497e4c2f791803d5e5f34b1d57e161a07b1a0cf1471d11b51582229c943257",
+      "bytes": 43783
+    },
+    {
+      "path": "runs/valid-native-corrected/launch.json",
+      "sha256": "85a3e186c24579a785571facfec7d07346b9d1e38ed29843fe86148fd16ef1d7",
+      "bytes": 870
+    },
+    {
+      "path": "runs/valid-native-corrected/launcher.stderr",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "runs/valid-native-corrected/launcher.stdout",
+      "sha256": "798654d135916f5d0b7a3eb2a745827047b9d1aa8c5e56e4017be326c6f14ab4",
+      "bytes": 306842
+    },
+    {
+      "path": "runs/valid-native-corrected/receipt.json",
+      "sha256": "584c35e349e8ec4a2f9193b4390a75eb211e2b7d5c21896a2ce67f257d3c9f6b",
+      "bytes": 288506
+    },
+    {
+      "path": "runs/valid-native-start/artifacts/logs/metrics.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "runs/valid-native-start/artifacts/logs/telemetry.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "runs/valid-native-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/alpaca-tsla-15m-input-review.json",
+      "sha256": "a68bbbff9eb2feabe796ba7b8591bcf02293fbbf1af2bf67290a22461eb07f58",
+      "bytes": 2288
+    },
+    {
+      "path": "runs/valid-native-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-data/state.json.run.json",
+      "sha256": "3a8a2e03350499254ab6038e8fde3123ca8f04f424a825c758a9e7302012497d",
+      "bytes": 1327
+    },
+    {
+      "path": "runs/valid-native-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-output/ledger/autopsy_2026-12-01.jsonl",
+      "sha256": "e51415164b9fa37d77e13a1d42dce11638794b1832f63f5e8ab019f916e30b8c",
+      "bytes": 46228
+    },
+    {
+      "path": "runs/valid-native-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-output/runs/1796122145226-10-interval-correction-start-valid-native-6647ae18-b2e2-4bb8-ad18-9eb4c60aa5d0/report-TSLA.json",
+      "sha256": "e02a375d7d92ed1c73575d3971b9ee481643891b4c03cb0eb9e9a82acea9a2c8",
+      "bytes": 2049
+    },
+    {
+      "path": "runs/valid-native-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-output/runs/1796122145226-10-interval-correction-start-valid-native-6647ae18-b2e2-4bb8-ad18-9eb4c60aa5d0/trades.csv",
+      "sha256": "23efea02212ac5d0c15fc364baf40bdf474930dfcbc5cdcef6e503694ce5c9d0",
+      "bytes": 957
+    },
+    {
+      "path": "runs/valid-native-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native.stderr",
+      "sha256": "a4b5704586fc712756508b459d7e48fe136845af23bca6d64e0304c467ab078f",
+      "bytes": 683
+    },
+    {
+      "path": "runs/valid-native-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native.stdout",
+      "sha256": "323cf175757139a54ab7d496adc4011bbd510f37072595acbd3197386e69f353",
+      "bytes": 781
+    },
+    {
+      "path": "runs/valid-native-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/worker-result.json",
+      "sha256": "7166506f9eac7e537fa4fbf415261dcf604501e365087e1fb94e30e82c804479",
+      "bytes": 43775
+    },
+    {
+      "path": "runs/valid-native-start/launch.json",
+      "sha256": "3b3e0cc61a77791de21fedb02e205933b0844ca5a4c5a0d10b8af9a5ae22f61b",
+      "bytes": 866
+    },
+    {
+      "path": "runs/valid-native-start/launcher.stderr",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "runs/valid-native-start/launcher.stdout",
+      "sha256": "834aafb5186419b0fce65862381f8fedd4aac449e6f081df227b118a8de0f742",
+      "bytes": 306802
+    },
+    {
+      "path": "runs/valid-native-start/receipt.json",
+      "sha256": "023aa5509a49a5cc2e3459a34b6a865c2da5f7a669c171f91bc909d6ffaef4e4",
+      "bytes": 288486
+    },
+    {
+      "path": "runs/wrong-interval-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/alpaca-tsla-15m-input-review.json",
+      "sha256": "fbefeb66bd3b2e447028e979c5c0a10ba7e70eb0cdc848976199d0a8dda35ac6",
+      "bytes": 3463
+    },
+    {
+      "path": "runs/wrong-interval-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-data/state.json.run.json",
+      "sha256": "18305708f6dfb0ab267e7be02e02a3fcf5bb7430b6103c19c4f2c66c92fd4b73",
+      "bytes": 1333
+    },
+    {
+      "path": "runs/wrong-interval-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-output/runs/1796122153040-10-interval-correction-corrected-wrong-interval-33013ad2-56e6-4250-946b-0bb2557680cc/report-TSLA.json",
+      "sha256": "a48ef537172034905725b88483a3d3c924b7b414358b643974e86ef67acb1bac",
+      "bytes": 6552
+    },
+    {
+      "path": "runs/wrong-interval-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-output/runs/1796122153040-10-interval-correction-corrected-wrong-interval-33013ad2-56e6-4250-946b-0bb2557680cc/trades.csv",
+      "sha256": "23efea02212ac5d0c15fc364baf40bdf474930dfcbc5cdcef6e503694ce5c9d0",
+      "bytes": 957
+    },
+    {
+      "path": "runs/wrong-interval-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native.stderr",
+      "sha256": "771f76f18276505cf68048ec13b8a1eb6579196468d141d34e705a2b63f451db",
+      "bytes": 3691
+    },
+    {
+      "path": "runs/wrong-interval-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native.stdout",
+      "sha256": "c48e130c716a7e47796d231617701b3daddc76400d021896eb69f8f1de8908a7",
+      "bytes": 725
+    },
+    {
+      "path": "runs/wrong-interval-corrected/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/worker-result.json",
+      "sha256": "66aa301408af8c6051b51d1676dc4344ebca76071d821ce58c3249ee3a98d9e3",
+      "bytes": 45180
+    },
+    {
+      "path": "runs/wrong-interval-corrected/launch.json",
+      "sha256": "5ed0d1680792a89d457ec52ece5831fcc3597082ae0fe4a2b4df24aa451ab378",
+      "bytes": 872
+    },
+    {
+      "path": "runs/wrong-interval-corrected/launcher.stderr",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "runs/wrong-interval-corrected/launcher.stdout",
+      "sha256": "37688a66994e8de387a25a574eaa362d6ef8d48772fdfd9f2f872cb49b5634d0",
+      "bytes": 258103
+    },
+    {
+      "path": "runs/wrong-interval-corrected/receipt.json",
+      "sha256": "5ea98551b27749b65adc221fb650baf311ffbd87ce626ff405ce4b2d461f0933",
+      "bytes": 287919
+    },
+    {
+      "path": "runs/wrong-interval-start/artifacts/logs/metrics.json",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "runs/wrong-interval-start/artifacts/logs/telemetry.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "runs/wrong-interval-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/alpaca-tsla-15m-input-review.json",
+      "sha256": "fbefeb66bd3b2e447028e979c5c0a10ba7e70eb0cdc848976199d0a8dda35ac6",
+      "bytes": 3463
+    },
+    {
+      "path": "runs/wrong-interval-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-data/state.json.run.json",
+      "sha256": "7ef8cfdc387724d41cf2f3bb0e0c93d448f56a69cc37cabdba0e0a7c26a7399c",
+      "bytes": 1329
+    },
+    {
+      "path": "runs/wrong-interval-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-output/ledger/autopsy_2026-12-01.jsonl",
+      "sha256": "342d851c3edf7d86d7050cc4a8ac7a8ff77ab6ce188bb4450c92bc5f36e0a501",
+      "bytes": 46228
+    },
+    {
+      "path": "runs/wrong-interval-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-output/runs/1796122150667-10-interval-correction-start-wrong-interval-981546f0-c9f4-496d-bea7-8f578d3d49f1/report-TSLA.json",
+      "sha256": "9f5eaef41eccef452889ddaca0b30620b22438cec7355e4d8f2030a37eadf5c9",
+      "bytes": 2049
+    },
+    {
+      "path": "runs/wrong-interval-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native-output/runs/1796122150667-10-interval-correction-start-wrong-interval-981546f0-c9f4-496d-bea7-8f578d3d49f1/trades.csv",
+      "sha256": "23efea02212ac5d0c15fc364baf40bdf474930dfcbc5cdcef6e503694ce5c9d0",
+      "bytes": 957
+    },
+    {
+      "path": "runs/wrong-interval-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native.stderr",
+      "sha256": "a4b5704586fc712756508b459d7e48fe136845af23bca6d64e0304c467ab078f",
+      "bytes": 683
+    },
+    {
+      "path": "runs/wrong-interval-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/native.stdout",
+      "sha256": "c842ca19da2283baab32f29eb7b4d6a83e15b0dbe66950f21502d60bb0ea52ce",
+      "bytes": 783
+    },
+    {
+      "path": "runs/wrong-interval-start/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/interval-correction/fixtures/worker-result.json",
+      "sha256": "6b67840fe3aa4457a2d11b0219b8d0daabe11b84429909841a21091dfaa5a863",
+      "bytes": 45172
+    },
+    {
+      "path": "runs/wrong-interval-start/launch.json",
+      "sha256": "e488db254bd076dc76a51f9b71e10b5686b552d69f2df583a421b820caaf6d57",
+      "bytes": 868
+    },
+    {
+      "path": "runs/wrong-interval-start/launcher.stderr",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "runs/wrong-interval-start/launcher.stdout",
+      "sha256": "c7f8aef6d89cf0f9498e59533df4af46dfddb7800d0f06b57401fd13506afd25",
+      "bytes": 310244
+    },
+    {
+      "path": "runs/wrong-interval-start/receipt.json",
+      "sha256": "25ba14e6a0816ac28f93f5584e0a6f2e82d3e014561f2bb4c2d2299c6263023b",
+      "bytes": 288496
+    },
+    {
+      "path": "source/corrected/core/BacktestRunner.js",
+      "sha256": "75a536fcbaffc337eed6514e057f1b14c1f66731ee19fce349aeb86226fbfe83",
+      "bytes": 37586
+    },
+    {
+      "path": "source/start/brokers/AlpacaAdapter.js",
+      "sha256": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+      "bytes": 61647
+    },
+    {
+      "path": "source/start/brokers/KrakenIBrokerAdapter.js",
+      "sha256": "8f7f045d5d7e6ec24088dc696601c8ee41522839878c3d3e7f6d9166262e6a52",
+      "bytes": 20012
+    },
+    {
+      "path": "source/start/core/BacktestRunner.js",
+      "sha256": "f6517cb87550e2ddacba54009deed9257d00255f0323253ed8cadb57b56bc995",
+      "bytes": 37175
+    },
+    {
+      "path": "source/start/core/CandleAggregator.js",
+      "sha256": "905ebcd54e300cf3679d250e2e4c3ba93114f62ccf0325a47bc2177807f91a8a",
+      "bytes": 6600
+    },
+    {
+      "path": "source/start/core/CandleStore.js",
+      "sha256": "4dfcd6b8af14c02f2f7c95e5967f5d6bd327f751b86a1b1c42923ec65e7cdfe0",
+      "bytes": 14621
+    },
+    {
+      "path": "source/start/core/KrakenAdapterV2.js",
+      "sha256": "86d98ed9583d7e7feb3f696225142e68aeed327f8fc70e44b9a663333f6d396c",
+      "bytes": 10678
+    },
+    {
+      "path": "source/start/foundation/ohlc-normalize.js",
+      "sha256": "d2e36fa331c19c859efb60b00b34e276a5bc4b9caa9e8d073808832b3390d0df",
+      "bytes": 4546
+    },
+    {
+      "path": "source/start/kraken_adapter_simple.js",
+      "sha256": "4078a049b53a52ec7b235dacf857b47ca92ef5bcff5d3617fb566cd25e7fc5bf",
+      "bytes": 57523
+    },
+    {
+      "path": "source/start/scripts/candle-interpolator.js",
+      "sha256": "6aa97c8f363f1f0b060770eaf332fb0c47a4eca4768a3545b4b4eda65d95bed9",
+      "bytes": 6407
+    },
+    {
+      "path": "source/start/scripts/download-tsla-polygon.js",
+      "sha256": "1d54f86e9d7f5d5f9c1a9d40502d72b3391811062ad0841e5ee371d2edb4e711",
+      "bytes": 3557
+    },
+    {
+      "path": "source/start/scripts/download-tsla-walkback.js",
+      "sha256": "07e9731abc42b33735b187c749126b89a9daba37cb3c38309276fc83adba7906",
+      "bytes": 3400
+    },
+    {
+      "path": "source/start/scripts/download-tsla-walkforward.js",
+      "sha256": "c0112313fa0fa4256e63847df960f21cac8bd224552d62cf863e739b4f9cad3c",
+      "bytes": 3506
+    },
+    {
+      "path": "source/start/scripts/fetch-cryptocompare.js",
+      "sha256": "edfc42ec96de93439b7da7f252c38054fc911fef5ccc84d4b7eb2bede97eadd3",
+      "bytes": 3887
+    },
+    {
+      "path": "source/start/scripts/fetch-historical-candles.js",
+      "sha256": "ccd2ec52d7b46adc0cc311b415be812844ad50fefdd704d706c2e3a38888c1f7",
+      "bytes": 4488
+    },
+    {
+      "path": "source/start/scripts/fetch-stock-data.js",
+      "sha256": "5623f30bdafad8a3f1989b2cd0e8661c9d88f75abdbb50302a86508d501d7f14",
+      "bytes": 9240
+    },
+    {
+      "path": "source/start/tools/fetch-candles.py",
+      "sha256": "18aa669f7f32f38d0e3ee4d2c530e65c06eba72d5522ad88c8fe4dc455306bba",
+      "bytes": 40098
+    }
+  ]
+}
