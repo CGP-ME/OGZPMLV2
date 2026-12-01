@@ -1,0 +1,18 @@
+{
+  "argv": [
+    "rg",
+    "-n",
+    "TRAI|trai",
+    "core/FeatureFlagManager.js",
+    "core/PatternMemoryBank.js",
+    "core/invariants.js",
+    "brokers/KrakenIBrokerAdapter.js",
+    "public/js/command-palette.js",
+    "public/js/panels/configuration-settings.js",
+    "public/js/panels/ambient-fx.js",
+    "public/js/panels/session-phase.js"
+  ],
+  "cwd": "/opt/ogzprime/OGZPMLV2",
+  "exit_code": 0,
+  "observed_at": "2026-12-01T03:54:23.975419+00:00"
+}

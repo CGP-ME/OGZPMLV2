@@ -1,0 +1,2 @@
+RECEIPT {"name":"pool_limit_and_static_prompt_contract","advertisedLimit":4,"outstandingProviderCalls":6,"activeProcessesCounter":0,"queueLength":0,"firstPrompt":"You are TRAI, the AI co-founder and tech support for OGZ Prime trading system.\nRespond naturally and helpfully. Be concise but thorough.\nBased on trading knowledge from our development history:\nUser Question: Explain synthetic item 0\nResponse:","actualStaticFactIncluded":false,"toolExecutions":0}
+ALL_SYNTHETIC_PROMPT_CONCURRENCY_ASSERTIONS_PASSED

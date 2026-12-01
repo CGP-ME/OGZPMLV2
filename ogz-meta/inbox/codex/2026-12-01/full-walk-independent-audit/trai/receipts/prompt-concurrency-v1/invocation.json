@@ -1,0 +1,21 @@
+{
+  "argv": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/fixtures/prompt-concurrency-v1.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/fixtures/prompt-concurrency-v1.cjs"
+  ],
+  "cwd": "/opt/ogzprime/OGZPMLV2",
+  "fixture_sha256": "25547c04993cbd7b4ca56c66efaecb07a00bcebe11701b4057c4ddd815d0355c",
+  "started_at": "2026-12-01T03:56:39.108383+00:00",
+  "timeout": null,
+  "note": "Synthetic contracts, not full runtime proof. No provider or broker calls authorized.",
+  "exit_code": 0,
+  "completed_at": "2026-12-01T03:56:39.722569+00:00",
+  "fixture_unchanged": true,
+  "stdout_sha256": "2a8f89d664af59e5ffeb3e2aeb31db7c0ef4cc5e3c96249ee8170105a923b432",
+  "stderr_sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+}

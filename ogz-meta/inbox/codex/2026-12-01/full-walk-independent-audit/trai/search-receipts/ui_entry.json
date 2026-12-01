@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "rg",
+    "-n",
+    "trai-widget|trai-brain|chain-of-thought|bot-intelligence|/api/trai|trai_query|trai_response",
+    "public/unified-dashboard.html",
+    "public/unified-dashboard-v2.html",
+    "public/unified-dashboard-legacy.html",
+    "public/js",
+    "public/trai-widget.js",
+    "public/snapshot.html"
+  ],
+  "cwd": "/opt/ogzprime/OGZPMLV2",
+  "exit_code": 0,
+  "observed_at": "2026-12-01T03:54:24.007819+00:00"
+}

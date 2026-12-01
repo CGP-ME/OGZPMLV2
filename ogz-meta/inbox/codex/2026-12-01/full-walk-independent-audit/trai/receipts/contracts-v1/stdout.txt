@@ -1,0 +1,40 @@
+[UnifiedPatternMemory] Initialized: 0 patterns, mode=backtest, persist=false
+🏆 [PATTERN PROMOTED] backtest:alpaca:synthetic-account:stocks:FIX:1m:415009e03ec4: 100.0% WR over 10 trades
+[UnifiedPatternMemory] Loaded 1 patterns from disk
+[UnifiedPatternMemory] Initialized: 1 patterns, mode=backtest, persist=false
+[TRAI-CALC-1] calculateConfidence START
+[TRAI-CALC-2] Input - signal.action: BUY, signal.confidence: 0.5
+[DEBUG] calculateConfidence called with signal.action: BUY, signal.confidence: 0.5
+[TRAI-CALC-3] Checking UnifiedPatternMemory
+[TRAI-CALC-4] Extracted features, calling getConfidence
+[TRAI-CALC-5] learnedPattern result: {"confidence":1,"source":"learned_success","status":"promoted","stats":{"symbol":"FIX","brokerId":"alpaca","accountId":"synthetic-account","assetClass":"stocks","executionMode":"backtest","timeframe":"1m","scopeKey":"backtest:alpaca:synthetic-account:stocks:FIX:1m","totalTrades":12,"wins":12,"losses":0,"winRate":1,"avgPnL":1,"timesSeen":0,"status":"promoted","firstSeen":1796097138271,"lastSeen":1796097138271,"age":5}}
+[TRAI-CALC-6] LEARNED SUCCESS - confidence: 1
+[Pattern Memory] Using learned pattern confidence: 100.0%
+RECEIPT {"name":"backtest_reads_synthetic_bank_with_learning_disabled","persistToDisk":false,"enableLearning":false,"hit":{"confidence":1,"source":"learned_success","status":"promoted","stats":{"symbol":"FIX","brokerId":"alpaca","accountId":"synthetic-account","assetClass":"stocks","executionMode":"backtest","timeframe":"1m","scopeKey":"backtest:alpaca:synthetic-account:stocks:FIX:1m","totalTrades":12,"wins":12,"losses":0,"winRate":1,"avgPnL":1,"timesSeen":0,"status":"promoted","firstSeen":1796097138271,"lastSeen":1796097138271,"age":4}},"confidence":1,"features":[0.5,1,1,0.1,3,0.5,0,0,0]}
+[TRAI] Initializing Decision Module...
+[TRAI] Running in rule-based mode (LLM disabled by runtime config)
+[TRAI-CHECKPOINT-1] processDecision START
+[TRAI-CHECKPOINT-2] Input - action: BUY, confidence: 50
+[TRAI-CHECKPOINT-3] Decision initialized - originalConfidence: 0.5
+[TRAI-CHECKPOINT-4] Calling analyzeMarketConditions
+[TRAI-CHECKPOINT-5] Market analysis - volatility: 3, trend: up
+[TRAI-CHECKPOINT-6] Calling calculateConfidence
+[TRAI-CALC-1] calculateConfidence START
+[TRAI-CALC-2] Input - signal.action: BUY, signal.confidence: 0.5
+[DEBUG] calculateConfidence called with signal.action: BUY, signal.confidence: 0.5
+[TRAI-CALC-3] Checking UnifiedPatternMemory
+[TRAI-CALC-4] Extracted features, calling getConfidence
+[TRAI-CALC-5] learnedPattern result: {"confidence":1,"source":"learned_success","status":"promoted","stats":{"symbol":"FIX","brokerId":"alpaca","accountId":"synthetic-account","assetClass":"stocks","executionMode":"backtest","timeframe":"1m","scopeKey":"backtest:alpaca:synthetic-account:stocks:FIX:1m","totalTrades":12,"wins":12,"losses":0,"winRate":1,"avgPnL":1,"timesSeen":0,"status":"promoted","firstSeen":1796097138271,"lastSeen":1796097138271,"age":7}}
+[TRAI-CALC-6] LEARNED SUCCESS - confidence: 1
+[Pattern Memory] Using learned pattern confidence: 100.0%
+[TRAI-CHECKPOINT-7] TRAI confidence calculated: 1
+RECEIPT {"name":"provider_failure_falls_back_without_failure_flag","reason":"Buy signal: 50.0% base -> 50.0% final (TRAI observed 95.0%). Risk: 100.0%. Favorable conditions detected. Market: RSI 50.0, up trend, 3.000 volatility.","llmReasoningUnavailable":null,"finalConfidence":0.5,"vetoApplied":false}
+RECEIPT {"name":"strong_sell_explanation","strongSellText":"Holding: 90.0% confidence (base 50.0%, TRAI observed 95.0%), 100.0% risk. Waiting for clearer setup. Market: RSI 50.0, up trend, 3.000 volatility."}
+[TRAI] Dashboard WebSocket connected
+RECEIPT {"name":"broadcast_missing_values","indicators":{"rsi":0,"atr":0,"macd":null,"macdSignal":null,"macdHistogram":null,"volume":null},"hasPrice":false,"hasDecisionId":false}
+RECEIPT {"name":"harvest_consumer_contract","dimensionsWritten":{"strategy":"synthetic","session":"morning","dayOfWeek":"Tue","holdBucket":"short","confidenceTier":"high","exitType":"target"},"dimensionsRead":{"direction":"BUY","session":"morning","dayOfWeek":"Tue","confTier":"low","holdBucket":"short","priceBucket":"low"},"evaluated":{"confidenceMultiplier":1,"matchedPatterns":[],"matchedAntiPatterns":[],"patternBoost":1,"patternPenalty":1,"recommendation":"neutral","adjustedConfidence":0.9},"antiOnly":{"confidenceMultiplier":1,"matchedPatterns":[],"matchedAntiPatterns":[],"patternBoost":0,"patternPenalty":0,"recommendation":"neutral"}}
+[TRAI] LLM client initializing...
+   Provider: OpenAI-Compatible
+   Model:    synthetic-requested
+   Endpoint: https://fixture.invalid
+[TRAI] LLM client ready. Provider: OpenAI-Compatible | Model: synthetic-requested

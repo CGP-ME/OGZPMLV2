@@ -1,0 +1,4 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[UnifiedPatternMemory] No primary or backup pattern bank found; initializing empty bank at /tmp/trai-synthetic-banks/unified-patterns.backtest.FIX.json
+[TRAI] LLM reasoning failed: synthetic provider failure
+[TRAI] Chat query failed: stateManager.getPosition is not a function

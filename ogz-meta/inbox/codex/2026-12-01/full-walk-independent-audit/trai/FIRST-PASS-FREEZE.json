@@ -1,0 +1,23 @@
+{
+  "frozen_at": "2026-12-01T04:05:28.336927+00:00",
+  "investigator": "/root/walk_trai_source_first",
+  "status": "independent first pass frozen before peer/historical reconciliation",
+  "report": "REPORT.md",
+  "report_sha256": "a4f04b9dd96df7aae0cac07d4d4d5bd490cde3e6064d67f429a7db1c336a906e",
+  "artifact_manifest_sha256": "b68535e2f04b57eec6b32a6ba1c69270d17f344aa6982556369cc06eb1218409",
+  "source_manifest_sha256": "dea7d1232062321e9a52fa5fe7d940a10360562a7d37228c2bbc6d6fa9f18a54",
+  "head_at_alignment": "07888543b910aefe82c0a33b0e4a2d8e4608a3a1",
+  "head_at_freeze_receipt": "7cca10cd515bd3163c62a885b45a021504646657",
+  "branch": "codex/archive-legacy-env",
+  "source_files": 67,
+  "full_reads": 38,
+  "partial_reads": 29,
+  "source_drift": [],
+  "isolated_runs": 6,
+  "passing_runs": 4,
+  "preserved_fixture_failures": 2,
+  "peer_reports_read": false,
+  "historical_technical_reports_read": false,
+  "exposure_disclosed_in": "ALIGNMENT.md",
+  "mutation_boundary": "Only this investigator folder was written. No production/config/state or Git mutation."
+}

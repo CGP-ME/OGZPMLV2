@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "rg",
+    "-n",
+    "inference_server|inference.py|data_ingestion|mock_inference|trai_brain|TRAI",
+    "package.json",
+    "start-ogzprime.sh",
+    "ecosystem.config.js",
+    "deploy/create-package.sh",
+    "core/trai_core.js",
+    "core/persistent_llm_client.js"
+  ],
+  "cwd": "/opt/ogzprime/OGZPMLV2",
+  "exit_code": 0,
+  "observed_at": "2026-12-01T03:54:24.016092+00:00"
+}

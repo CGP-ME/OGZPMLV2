@@ -1,0 +1,6 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+Traceback (most recent call last):
+  File "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/fixtures/ingestion-v1.py", line 4, in <module>
+    assert os.environ.get('OGZ_HELPER_ISOLATED') == '1', 'Isolation marker required'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Isolation marker required

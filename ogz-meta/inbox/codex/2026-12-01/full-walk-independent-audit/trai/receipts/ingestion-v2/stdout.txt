@@ -1,0 +1,8 @@
+Processing JSON file: /tmp/trai-ingestion-fixture/synthetic.json
+RECEIPT {"name": "json_ingestion_does_not_filter", "result": {"file": "synthetic.json", "messages_processed": 1, "format": "json", "stats": {"total_messages": 1, "categorized_messages": 1, "uncategorized_messages": 0, "secrets_filtered": 0, "filtered_patterns": []}}, "synthetic_marker_retained": true}
+Processing large file /tmp/trai-ingestion-fixture/synthetic.md using memory-efficient streaming...
+🔒 Filtered 1 secrets from chunk message 0
+RECEIPT {"name": "large_file_filter_then_original_content_storage", "result": {"file": "synthetic.md", "messages_processed": 1, "chunks_processed": 1, "processing_method": "streaming_large", "stats": {"total_messages": 1, "categorized_messages": 1, "uncategorized_messages": 0, "secrets_filtered": 1, "filtered_patterns": [{"message_index": 0, "pattern": "([A-Za-z0-9_-]{20,})", "preview": "SYNTHETIC_SECRET_ABC..."}]}}, "synthetic_marker_retained": true, "limitation": "Direct production streaming method invoked with a short synthetic file; dispatcher size threshold not exercised."}
+Processing JSON file: /tmp/trai-ingestion-fixture/strings.json
+RECEIPT {"name": "supported_string_message_shape_fails", "error": "'str' object has no attribute 'items'"}
+ALL_SYNTHETIC_INGESTION_ASSERTIONS_PASSED

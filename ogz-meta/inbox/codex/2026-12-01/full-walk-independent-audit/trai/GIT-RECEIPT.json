@@ -1,0 +1,68 @@
+{
+  "branch": {
+    "argv": [
+      "git",
+      "branch",
+      "--show-current"
+    ],
+    "exit_code": 0,
+    "stdout": "codex/archive-legacy-env\n",
+    "stderr": ""
+  },
+  "head": {
+    "argv": [
+      "git",
+      "rev-parse",
+      "HEAD"
+    ],
+    "exit_code": 0,
+    "stdout": "7cca10cd515bd3163c62a885b45a021504646657\n",
+    "stderr": ""
+  },
+  "tree": {
+    "argv": [
+      "git",
+      "rev-parse",
+      "HEAD^{tree}"
+    ],
+    "exit_code": 0,
+    "stdout": "c4cc687a96885f3bf3b1626e5fc6049dc39eea48\n",
+    "stderr": ""
+  },
+  "tracked_status": {
+    "argv": [
+      "git",
+      "status",
+      "--short",
+      "--branch",
+      "--untracked-files=no"
+    ],
+    "exit_code": 0,
+    "stdout": "## codex/archive-legacy-env...origin/codex/archive-legacy-env\n M CHANGELOG.md\n M config/internals.json\n M config/settings.json\n M core/ExitContractManager.js\n M core/OrderExecutor.js\n M core/StateManager.js\n M core/StrategyOrchestrator.js\n M core/TradingLoop.js\n M core/dto/DecisionLedgerSchema.js\n M foundation/ConfigLoader.js\n M modules/DonchianBreakout.js\n M modules/EMATrendRetest.js\n M modules/PropSafeEMAPullback.js\n M modules/RSI2MeanReversion.js\n M modules/TimeSeriesMomentum.js\n M ogzprime-ssl-server.js\n M test/mercury-astra-challenger.test.js\n M test/session-router-fail-safe.test.js\n M test/trade-replay-capture-contract.test.js\n M trai_brain/mercury-bridge/react-loop.js\n",
+    "stderr": ""
+  },
+  "staged_names": {
+    "argv": [
+      "git",
+      "diff",
+      "--cached",
+      "--name-status"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "tracked_dirty_names": {
+    "argv": [
+      "git",
+      "diff",
+      "--name-only"
+    ],
+    "exit_code": 0,
+    "stdout": "CHANGELOG.md\nconfig/internals.json\nconfig/settings.json\ncore/ExitContractManager.js\ncore/OrderExecutor.js\ncore/StateManager.js\ncore/StrategyOrchestrator.js\ncore/TradingLoop.js\ncore/dto/DecisionLedgerSchema.js\nfoundation/ConfigLoader.js\nmodules/DonchianBreakout.js\nmodules/EMATrendRetest.js\nmodules/PropSafeEMAPullback.js\nmodules/RSI2MeanReversion.js\nmodules/TimeSeriesMomentum.js\nogzprime-ssl-server.js\ntest/mercury-astra-challenger.test.js\ntest/session-router-fail-safe.test.js\ntest/trade-replay-capture-contract.test.js\ntrai_brain/mercury-bridge/react-loop.js\n",
+    "stderr": ""
+  },
+  "observed_at": "2026-12-01T04:04:57.902370+00:00",
+  "index_sha256": "58f460874fb0dc271aaea8696601b82528fd4bf83da7c100d5866e313eb9ba09",
+  "source_drift": []
+}

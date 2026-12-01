@@ -1,0 +1,68 @@
+core/persistent_llm_client.js:2: * Provider-Agnostic LLM Client for TRAI
+core/persistent_llm_client.js:152:    console.log('[TRAI] LLM client initializing...');
+core/persistent_llm_client.js:167:          throw new Error('TRAI LLM warm-up returned an empty response');
+core/persistent_llm_client.js:170:        console.log(`[TRAI] LLM warm-up complete (${warmupTime}ms)`);
+core/persistent_llm_client.js:173:      console.log(`[TRAI] LLM client ready. Provider: ${this.provider.name} | Model: ${this.model}`);
+core/persistent_llm_client.js:175:      console.error('[TRAI] LLM initialization failed:', error.message);
+core/persistent_llm_client.js:222:        console.warn(`[TRAI] Slow inference: ${latency}ms`);
+core/persistent_llm_client.js:229:        throw new Error('TRAI LLM response empty after cleaning');
+core/persistent_llm_client.js:236:      console.error(`[TRAI] Inference error (${this.provider.name}):`, error.message);
+core/persistent_llm_client.js:394:   * The default generateResponse() remains unchanged for TRAI chat mode.
+core/persistent_llm_client.js:719:      console.log(`[TRAI] Warming up ${this.model}...`);
+core/persistent_llm_client.js:722:      console.log(`[TRAI] Warmup: ${Date.now() - start}ms`);
+core/persistent_llm_client.js:809:    console.log('[TRAI] LLM client shutdown');
+deploy/create-package.sh:24:  --exclude='trai_brain/models' \
+core/trai_core.js:2: * @fileoverview TRAI Core - AI Co-Founder & Business Automation System (Unified)
+core/trai_core.js:4: * TRAI (Trading Research & Analysis Intelligence) is the AI backbone of OGZ Prime,
+core/trai_core.js:8: *   TRAI sits alongside the trading engine, providing:
+core/trai_core.js:21: *   Uses UnifiedPatternMemory singleton — one store for pipeline writes + TRAI reads.
+core/trai_core.js:25: *   TRAIMemoryStore provides keyword+recency retrieval from a local JSONL journal.
+core/trai_core.js:35: * UNIFIED 2026-03-30: Merged core/trai_core.js + trai_brain/trai_core.js
+core/trai_core.js:37: *   - TRAIMemoryStore + ReadOnlyToolbox + prompt_schemas from trai_brain/
+core/trai_core.js:42: *   - Importance threshold + object-safe assessImportance from trai_brain/
+core/trai_core.js:59:// Optional trai_brain modules — graceful if missing
+core/trai_core.js:60:let TRAIMemoryStore = null;
+core/trai_core.js:65:  TRAIMemoryStore = require('../trai_brain/memory_store');
+core/trai_core.js:69:  ReadOnlyToolbox = require('../trai_brain/read_only_tools');
+core/trai_core.js:73:  ({ chooseSchema } = require('../trai_brain/prompt_schemas'));
+core/trai_core.js:80:class TRAICore extends EventEmitter {
+core/trai_core.js:92:      throw new Error('TRAI Core requires explicit llmConfig for PersistentLLMClient');
+core/trai_core.js:96:    this.memoryStore = TRAIMemoryStore
+core/trai_core.js:97:          ? new TRAIMemoryStore({
+core/trai_core.js:141:    console.log('TRAI Core initializing...');
+core/trai_core.js:154:      console.log('Loading TRAI static brain...');
+core/trai_core.js:167:        console.log('TRAI LLM ready');
+core/trai_core.js:175:      console.log('TRAI Core initialized successfully!');
+core/trai_core.js:178:      console.error('TRAI initialization failed:', error);
+core/trai_core.js:240:    // PRODUCTION READY: ElevenLabs voice & D-ID video TRAINED and ready for launch
+core/trai_core.js:267:      throw new Error('TRAI not initialized');
+core/trai_core.js:282:      console.error('TRAI query processing failed:', error);
+core/trai_core.js:321:      console.error('[TRAI] Memory retrieval failed:', error.message);
+core/trai_core.js:416:      throw new Error('TRAI LLM response requested before successful initialization');
+core/trai_core.js:447:          'You are TRAI, the AI co-founder and tech support for OGZ Prime trading system.',
+core/trai_core.js:484:        console.warn(`Slow TRAI inference: ${inferenceTime}ms`);
+core/trai_core.js:489:      console.error('TRAI persistent LLM error:', error.message);
+core/trai_core.js:499:      // FIX MIRROR-TRAI-ASSET-LABEL: refuse phantom 'BTC' label when both
+core/trai_core.js:503:        console.warn('[TRAI] no asset label in context — skipping pattern operation');
+core/trai_core.js:559:      return 'TRAI pattern engine is active but LLM analysis is offline. Confidence multipliers from pattern data are still applied to your signals.';
+core/trai_core.js:561:    return 'TRAI LLM is currently offline. Pattern-based confidence multipliers are still active. Configure trai.llm in config/settings.json to enable full analysis.';
+core/trai_core.js:567:      status: 'TRAI_OFFLINE',
+core/trai_core.js:568:      message: 'LLM server is not running. Configure trai.llm in config/settings.json to enable TRAI.',
+core/trai_core.js:738:  // TRAI-HIGH-01: build a 9-element feature vector ONLY from clean inputs.
+core/trai_core.js:791:      console.error('[TRAI-HIGH-01] checkPatternMemory failed:', error.message);
+core/trai_core.js:837:      console.error('[TRAI-HIGH-01] recordTradeResult failed:', error.message);
+core/trai_core.js:893:      try { await this.analyzeBotState(); } catch (e) { console.error('TRAI analysis failed:', e); }
+core/trai_core.js:897:      try { await this.proactiveMonitoring(); } catch (e) { console.error('TRAI monitoring error:', e); }
+core/trai_core.js:900:    console.log('TRAI integrated with bot (analysis + proactive monitoring active)');
+core/trai_core.js:903:      try { await this.analyzeBotState(); } catch (e) { console.error('TRAI initial analysis failed:', e); }
+core/trai_core.js:929:        console.log(`TRAI ${alert.level}:`, alert.message);
+core/trai_core.js:936:    console.log('TRAI analyzing bot state...');
+core/trai_core.js:950:      console.log('TRAI AI Analysis:');
+core/trai_core.js:961:      console.error('TRAI analysis error:', error);
+core/trai_core.js:1025:    return `You are TRAI, the co-founder of OGZ Prime. Talk like a real person — casual, direct, experienced.
+core/trai_core.js:1054:      console.log('TRAI Optimization Suggestions:');
+core/trai_core.js:1075:    console.log('TRAI analyzing trade execution:', trade.id);
+core/trai_core.js:1084:    console.log('TRAI learning from error:', error.message);
+core/trai_core.js:1113:    console.log('Shutting down TRAI Core...');
+core/trai_core.js:1128:    console.log('TRAI Core shutdown complete');
+core/trai_core.js:1132:module.exports = TRAICore;

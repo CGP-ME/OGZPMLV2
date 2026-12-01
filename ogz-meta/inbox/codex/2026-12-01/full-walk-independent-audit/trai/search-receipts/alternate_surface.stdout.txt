@@ -1,0 +1,74 @@
+public/js/panels/session-phase.js:24:    // holidays, update BOTH files (or wire to /api/trai/session-context).
+public/js/panels/configuration-settings.js:48:        ['TrAI', 'TrAI controls returned by the selected owner.', /^trai\./i],
+public/js/command-palette.js:577:            id: 'ui-focus-trai',
+public/js/command-palette.js:578:            title: 'Focus TRAI chat',
+public/js/command-palette.js:579:            subtitle: 'Open the TRAI widget if collapsed',
+public/js/command-palette.js:583:                // trai-widget.js uses a known button id; fall back to any *trai*
+public/js/command-palette.js:585:                const btn = document.getElementById('traiChatToggle')
+public/js/command-palette.js:586:                    || document.querySelector('[id*="trai" i][id*="toggle" i]')
+public/js/command-palette.js:587:                    || document.querySelector('.trai-widget button, .trai-chat-toggle');
+public/js/command-palette.js:590:                    toast('Opened TRAI widget');
+public/js/command-palette.js:592:                    toast('TRAI widget not found on this page');
+brokers/KrakenIBrokerAdapter.js:218:  // EMPIRE V2 EXECUTION CONTRACT (CRITICAL FOR TRAI/RECONCILER)
+brokers/KrakenIBrokerAdapter.js:260:      decisionId: decisionId,      // CRITICAL: For TRAI attribution
+public/js/panels/ambient-fx.js:6: * something just happened — ambient and restrained, not a rave.
+public/js/panels/ambient-fx.js:10: * optional, extremely understated slow "breathing" pulse on the TRAI status
+public/js/panels/ambient-fx.js:24: *   - 'bot_thinking'  → soft GOLD pulse on #traiBrain
+public/js/panels/ambient-fx.js:140:               breathing glow on the TRAI status dot. Reaction-free but tiny. */
+public/js/panels/ambient-fx.js:200:    function onBotThinking() { pulse('traiBrain', 'gold'); }
+public/js/panels/ambient-fx.js:205:    // A single very-subtle slow pulse on the small TRAI status dot. Not a
+public/js/panels/ambient-fx.js:209:        const dot = document.getElementById('traiLight');
+public/js/panels/ambient-fx.js:213:        const dot = document.getElementById('traiLight');
+core/invariants.js:7:// INVARIANT 1: TRAI must NEVER block the hot path
+core/invariants.js:9:  if (global.__awaitedTRAI__) {
+core/invariants.js:10:    throw new Error("❌ INVARIANT VIOLATION: TRAI awaited in hot path! Must be fire-and-forget");
+core/PatternMemoryBank.js:2: * @fileoverview PatternMemoryBank - TRAI Pattern Learning & Memory System
+core/PatternMemoryBank.js:9: * PatternMemoryBank is the "long-term memory" of TRAI. It stores patterns seen
+core/PatternMemoryBank.js:36: * @author TRAI Core Team
+core/PatternMemoryBank.js:231:        console.log(`[TRAI Memory] Mode: ${mode}, File: ${memoryFile}, Persist: ${this.persistenceEnabled}`);
+core/PatternMemoryBank.js:248:        console.log(`[TRAI Memory] Initialized: ${counts.PROMOTED} promoted, ${counts.QUARANTINED} quarantined, ${counts.CANDIDATE} candidates`);
+core/PatternMemoryBank.js:267:                console.error(`[TRAI Memory] Primary pattern bank load failed: ${primaryError.message}`);
+core/PatternMemoryBank.js:276:                console.warn(`[TRAI Memory] Primary pattern bank missing; restored from backup: ${this.backupPath}`);
+core/PatternMemoryBank.js:279:                throw new Error(`[TRAI Memory] Primary pattern bank missing and backup failed: ${backupError.message}`);
+core/PatternMemoryBank.js:284:            console.warn(`[TRAI Memory] No primary or backup pattern bank found; initializing empty bank at ${this.dbPath}`);
+core/PatternMemoryBank.js:291:        console.log(`[TRAI Memory] Loaded ${label} pattern bank from disk: ${filePath}`);
+core/PatternMemoryBank.js:302:            throw new Error(`[TRAI Memory] Primary pattern bank failed and no backup exists at ${this.backupPath}: ${primaryError.message}`);
+core/PatternMemoryBank.js:308:            console.warn(`[TRAI Memory] Recovered pattern bank from backup: ${this.backupPath}`);
+core/PatternMemoryBank.js:311:            throw new Error(`[TRAI Memory] Primary and backup pattern banks both failed. primary=${primaryError.message}; backup=${backupError.message}`);
+core/PatternMemoryBank.js:342:            console.error('[TRAI Memory] Failed to write trade outcome telemetry:', error.message);
+core/PatternMemoryBank.js:454:     * This is called after every trade closes to build TRAI's memory
+core/PatternMemoryBank.js:464:                console.error(`[TRAI Memory] Refusing trade outcome after failed required prune: ${this.pruneFailureReason}`);
+core/PatternMemoryBank.js:471:                console.warn('[TRAI Memory] Invalid pattern extracted, skipping');
+core/PatternMemoryBank.js:485:                console.warn('[TRAI Memory] Incomplete trade outcome metadata, skipping');
+core/PatternMemoryBank.js:557:                console.log(`[TRAI Memory] PROMOTED: "${pattern.name}" - ` +
+core/PatternMemoryBank.js:561:                console.log(`[TRAI Memory] QUARANTINED: "${pattern.name}" - ` +
+core/PatternMemoryBank.js:575:                decisionId: trade.decisionId || null,  // Join key to trai-decisions.log
+core/PatternMemoryBank.js:620:                console.error('[TRAI Memory] Error recording trade outcome: pruning was required but did not complete');
+core/PatternMemoryBank.js:638:            console.error('[TRAI Memory] Error recording trade outcome:', error.message);
+core/PatternMemoryBank.js:734:                console.log(`[TRAI Memory] PROMOTED MATCH: "${record.name}" - ` +
+core/PatternMemoryBank.js:754:                console.log(`[TRAI Memory] AVOID (${record.status}): "${record.name}" - ` +
+core/PatternMemoryBank.js:776:            console.error('[TRAI Memory] Error getting pattern confidence:', error.message);
+core/PatternMemoryBank.js:864:            console.error('[TRAI Memory] Error extracting pattern:', error.message);
+core/PatternMemoryBank.js:906:            console.log(`📰 [TRAI Memory] News correlation: "${keyword}" → ` +
+core/PatternMemoryBank.js:949:                console.log(`🗑️ [TRAI Memory] Pruned DEAD: "${record.name}"`);
+core/PatternMemoryBank.js:953:                console.log(`🗑️ [TRAI Memory] Pruned old: "${record.name}" (${Math.floor(age / (24 * 60 * 60 * 1000))} days)`);
+core/PatternMemoryBank.js:972:                console.log(`🗑️ [TRAI Memory] Pruned (cap): "${record.name}" score=${record.score.toFixed(3)}`);
+core/PatternMemoryBank.js:979:            console.log(`🗑️ [TRAI Memory] Pruned ${pruned} patterns total`);
+core/PatternMemoryBank.js:983:                console.warn('[TRAI Memory] Prune rolled back after failed save');
+core/PatternMemoryBank.js:1056:            console.log(`⏭️ [TRAI Memory] Skipping save (persistence disabled for mode)`);
+core/PatternMemoryBank.js:1069:            console.log(`💾 [TRAI Memory] Saved ${total} patterns`);
+core/PatternMemoryBank.js:1073:            console.error('❌ [TRAI Memory] Failed to save:', error.message);
+core/PatternMemoryBank.js:1088:            console.warn(`[TRAI Memory] Skipped backup snapshot because primary pattern bank is invalid; preserving existing backup: ${error.message}`);
+core/PatternMemoryBank.js:1111:            console.warn('[TRAI Memory] Import rolled back after failed save');
+core/PatternMemoryBank.js:1114:        console.log('📥 [TRAI Memory] Imported memory with',
+core/PatternMemoryBank.js:1120:     * Get statistics about TRAI's learning
+core/PatternMemoryBank.js:1168:        console.warn('⚠️ [TRAI Memory] RESETTING ALL LEARNED PATTERNS');
+core/PatternMemoryBank.js:1173:            console.warn('[TRAI Memory] Reset rolled back after failed save');
+core/FeatureFlagManager.js:19: * - ConfigLoader owns featureCatalog toggles and the canonical trai.enabled switch
+core/FeatureFlagManager.js:26: *   "TRAI_ENABLED": { "enabled": true, "settings": { "model": "ollama" } },
+core/FeatureFlagManager.js:40: * if (flags.isEnabled('TRAI_ENABLED')) {
+core/FeatureFlagManager.js:41: *   // Use TRAI
+core/FeatureFlagManager.js:45: * const traiSettings = flags.getSettings('TRAI_ENABLED');
+core/FeatureFlagManager.js:46: * console.log(`Using model: ${traiSettings.model}`);
+core/FeatureFlagManager.js:132:    if (featureName === 'TRAI_INFERENCE' || featureName === 'traiEnabled') {
+core/FeatureFlagManager.js:133:      return ConfigLoader.get('trai.enabled') === true;

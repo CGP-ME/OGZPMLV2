@@ -1,0 +1,27 @@
+trai_brain/research_mode.js:17:class TRAIResearchMode {
+trai_brain/research_mode.js:187:module.exports = TRAIResearchMode;
+run-empire-v2.js:3691:  async handleTraiQuery(msg) {
+core/TRAIDecisionModule.js:989:  updateOutcome(decisionId, outcome) {
+core/TRAIDecisionModule.js:1146:      const recorded = this.traiCore.recordTradeResult(tradeData);
+core/EnhancedPatternRecognition.js.pipeline-backup:1159:  recordTradeResult(features, result) {
+core/TradeIntelligenceEngine.js:2: * @fileoverview TradeIntelligenceEngine - Intelligent Trade Management System
+core/TradeIntelligenceEngine.js:36: * @module core/TradeIntelligenceEngine
+core/TradeIntelligenceEngine.js:46:class TradeIntelligenceEngine extends EventEmitter {
+core/TradeIntelligenceEngine.js:1378:module.exports = TradeIntelligenceEngine;
+core/WebSocketManager.js:361:            this.ctx.handleTraiQuery(msg);
+core/RiskManager.js:23:  recordTradeResult(trade = {}) {
+core/trai_core.js:30: *   - generateTradeAdvice(marketData): Analysis with market context
+core/trai_core.js:32: *   - recordTradeResult(trade): Pattern learning from outcomes
+core/trai_core.js:33: *   - runReadOnlyTool(name, args): Repo search, log tail, bot status
+core/trai_core.js:740:  // Both checkPatternMemory and recordTradeResult share this — they write to the
+core/trai_core.js:796:  recordTradeResult(trade) {
+core/trai_core.js:837:      console.error('[TRAI-HIGH-01] recordTradeResult failed:', error.message);
+core/trai_core.js:873:  runReadOnlyTool(name, args = {}) {
+core/trai_core.js:888:  integrateWithBot(bot) {
+core/trai_core.js:1074:  onTradeExecuted(trade) {
+core/trai_core.js:1083:  onErrorOccurred(error) {
+core/BacktestRunner.js:520:      if (this.ctx.trai && this.ctx.trai.analyzeBacktestResults) {
+core/BacktestRunner.js:523:          const traiAnalysis = await this.ctx.trai.analyzeBacktestResults(report);
+core/EnhancedPatternRecognition.js:683:  recordTradeResult(features, result) {
+core/OrderExecutor.js:5052:	              this.ctx.riskManager.recordTradeResult({
+core/OrderExecutor.js:5667:	            this.ctx.riskManager.recordTradeResult({

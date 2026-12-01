@@ -1,0 +1,61 @@
+public/snapshot.html:431:        const response = await fetch('/api/trai/analyze', {
+public/snapshot.html:489:        const response = await fetch('/api/trai/analyze', {
+public/unified-dashboard-legacy.html:746:        .chain-of-thought {
+public/unified-dashboard-legacy.html:2668:                <div class="chain-of-thought" id="chainOfThought">
+public/unified-dashboard-legacy.html:4257:            const chainOfThought = document.querySelector('.chain-of-thought');
+public/unified-dashboard-legacy.html:5691:    <script src="trai-widget.js"></script>
+public/unified-dashboard-v2.html:55:    <link rel="stylesheet" href="/css/panels/trai-brain.css?v=1778198704778">
+public/unified-dashboard-v2.html:57:    <link rel="stylesheet" href="/css/panels/chain-of-thought.css?v=1780065267327">
+public/unified-dashboard-v2.html:546:         * watchlist, news ticker, chain-of-thought, footer, and #liveReport
+public/unified-dashboard-v2.html:936:            <!-- Status: SHIPPED — public/js/panels/chain-of-thought.js
+public/unified-dashboard-v2.html:1007:            <!-- Status: SHIPPED — public/js/panels/trai-brain.js
+public/unified-dashboard-v2.html:1008:                 Replaces the popup chat behavior of trai-widget.js on this dashboard.
+public/unified-dashboard-v2.html:1009:                 trai-widget.js stays loaded for backward compat / non-dashboard pages. -->
+public/unified-dashboard-v2.html:1080:         7. Root-level widgets (trai-widget.js loads last)
+public/unified-dashboard-v2.html:1140:    <script src="/js/panels/trai-brain.js?v=1782876600000"></script>
+public/unified-dashboard-v2.html:1142:    <script src="/js/panels/chain-of-thought.js?v=20261107-reasons"></script>
+public/unified-dashboard-v2.html:1182:         NOTE: trai-widget.js lives at the public/ root, not in public/js/.
+public/unified-dashboard-v2.html:1183:         Path is /trai-widget.js (no /js/ prefix). -->
+public/unified-dashboard-v2.html:1184:    <script src="/trai-widget.js?v=1782860100000"></script>
+public/unified-dashboard.html:912:        .chain-of-thought {
+public/unified-dashboard.html:2465:        .chain-of-thought {
+public/unified-dashboard.html:2474:        .chain-of-thought::-webkit-scrollbar { width: 6px; }
+public/unified-dashboard.html:2475:        .chain-of-thought::-webkit-scrollbar-track { background: transparent; }
+public/unified-dashboard.html:2476:        .chain-of-thought::-webkit-scrollbar-thumb {
+public/unified-dashboard.html:3306:                <div class="chain-of-thought" id="chainOfThought">
+public/unified-dashboard.html:3371:    <script src="/js/panels/bot-intelligence.js?v=1776116744941"></script>
+public/unified-dashboard.html:3464:    <script src="trai-widget.js?v=1781269500000"></script>
+public/trai-widget.js:33:    container.id = 'trai-widget-container';
+public/trai-widget.js:36:        #trai-widget-container {
+public/trai-widget.js:327:      const response = await fetch('/api/trai/status');
+public/trai-widget.js:426:          if (data.type === 'trai_response' && data.sessionId === sessionId) {
+public/trai-widget.js:477:      const response = await fetch('/api/trai/analyze', {
+public/js/command-palette.js:583:                // trai-widget.js uses a known button id; fall back to any *trai*
+public/js/command-palette.js:587:                    || document.querySelector('.trai-widget button, .trai-chat-toggle');
+public/js/run-frontend-empire-v2.js:47:        { name: 'TRAIBrain', script: '/js/panels/trai-brain.js', exportName: 'TRAIBrain', mount: 'traiBrain' },
+public/js/run-frontend-empire-v2.js:49:        { name: 'ChainOfThought', script: '/js/panels/chain-of-thought.js', exportName: 'ChainOfThought', mount: 'chainOfThought' },
+public/js/run-frontend-empire-v2.js:66:        { name: 'TRAIWidget', script: '/trai-widget.js' },
+public/js/run-frontend-empire-v2.js:81:        '/css/panels/trai-brain.css',
+public/js/run-frontend-empire-v2.js:83:        '/css/panels/chain-of-thought.css',
+public/js/core.js:108:            fetch('/api/trai/status').then(r => r.ok ? r.json() : null).then(d => {
+public/js/panels/trai-brain.js:2: * trai-brain.js — TRAIBrain: White-Box AI Reasoning Panel
+public/js/panels/trai-brain.js:43: *   POST /api/trai/analyze { prompt, maxTokens } → { response, provider, latency }
+public/js/panels/trai-brain.js:44: *   GET /api/trai/status → { ready, providerName, model }
+public/js/panels/trai-brain.js:52: *   askTRAI(query) — Submit a query to /api/trai/analyze, display response
+public/js/panels/trai-brain.js:83: * @module public/js/panels/trai-brain
+public/js/panels/trai-brain.js:89:    const STYLE_ID = 'ogz-trai-brain-styles';
+public/js/panels/trai-brain.js:95:    const STATUS_CHECK_INTERVAL_MS = 30000; // Check /api/trai/status every 30s
+public/js/panels/trai-brain.js:882:            // POST to /api/trai/analyze
+public/js/panels/trai-brain.js:883:            const response = await fetch('/api/trai/analyze', {
+public/js/panels/trai-brain.js:1008:                        const response = await fetch('/api/trai/status');
+public/js/panels/news-ticker.js:8: * /css/panels/news-ticker.css. Polls /api/trai/events and also listens for
+public/js/panels/news-ticker.js:25: *   REST /api/trai/events?symbol=X returns real Tavily + TRAI extracted events
+public/js/panels/news-ticker.js:53:    // TRAI events REST poll — /api/trai/events?symbol=X returns Tavily-searched +
+public/js/panels/news-ticker.js:57:    const TRAI_EVENTS_ENDPOINT = '/api/trai/events';
+public/js/panels/news-ticker.js:682:                // Start REST poll loop against /api/trai/events
+public/js/panels/bot-intelligence.js:2: * bot-intelligence.js - AI Strategy Visualization
+public/js/panels/loss-recovery.js:14: * downstream renderers (e.g. a chain-of-thought banner could pick it up).
+public/js/panels/session-phase.js:24:    // holidays, update BOTH files (or wire to /api/trai/session-context).
+public/js/panels/chain-of-thought.js:2: * chain-of-thought.js — ChainOfThought: Streaming Reasoning Ribbon
+public/js/panels/chain-of-thought.js:48: * @module public/js/panels/chain-of-thought
+public/js/panels/chain-of-thought.js:63:    const STYLE_ID = 'ogz-chain-of-thought-styles';

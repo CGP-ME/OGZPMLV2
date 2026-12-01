@@ -1,0 +1,1860 @@
+{
+  "generated_at": "2026-12-01T04:04:57.827533+00:00",
+  "note": "Only numbered source reads count as reading. Search/import/hash inventories are not full reads. Unread ranges remain explicit. Declared initial truncations are excluded; repeated complete reads repair coverage.",
+  "excluded_truncated_read_attempts": [
+    {
+      "record_number": 1,
+      "path": "core/trai_core.js",
+      "sha256": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810",
+      "lines": 1132,
+      "start": 1,
+      "end": 1132,
+      "observed_at": "2026-12-01T03:32:31.121353+00:00",
+      "reason": "Initial tool response truncated; repaired by subsequent reads. Not credited as a full read."
+    },
+    {
+      "record_number": 85,
+      "path": "core/NewsSearchProvider.js",
+      "sha256": "332d4015b794b16b5b561293b6d793f8fa9d3bb539035f703582e917b413b324",
+      "lines": 579,
+      "start": 1,
+      "end": 200,
+      "observed_at": "2026-12-01T03:40:09.582235+00:00",
+      "reason": "Initial tool response truncated; repaired by subsequent reads. Not credited as a full read."
+    },
+    {
+      "record_number": 86,
+      "path": "core/TradeIntelligenceEngine.js",
+      "sha256": "29d9e341738cf900ebda0498a639881a865081aef31880181ff5ab87fe2c28d0",
+      "lines": 1378,
+      "start": 90,
+      "end": 205,
+      "observed_at": "2026-12-01T03:40:09.649393+00:00",
+      "reason": "Initial tool response truncated; repaired by subsequent reads. Not credited as a full read."
+    },
+    {
+      "record_number": 102,
+      "path": "ogzprime-ssl-server.js",
+      "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "lines": 2393,
+      "start": 2350,
+      "end": 2393,
+      "observed_at": "2026-12-01T03:40:51.213563+00:00",
+      "reason": "Initial tool response truncated; repaired by subsequent reads. Not credited as a full read."
+    },
+    {
+      "record_number": 171,
+      "path": "public/js/panels/trai-brain.js",
+      "sha256": "4514158fa830b5b363bb1c8a94e660126ac2688b575babd5e6e4e7f0a411bab8",
+      "lines": 1079,
+      "start": 498,
+      "end": 570,
+      "observed_at": "2026-12-01T03:45:50.905590+00:00",
+      "reason": "Initial tool response truncated; repaired by subsequent reads. Not credited as a full read."
+    }
+  ],
+  "files": [
+    {
+      "path": "config/internals.json",
+      "lines": 2939,
+      "read_ranges": [
+        [
+          283,
+          795
+        ],
+        [
+          1262,
+          1368
+        ]
+      ],
+      "unread_ranges": [
+        [
+          1,
+          282
+        ],
+        [
+          796,
+          1261
+        ],
+        [
+          1369,
+          2939
+        ]
+      ],
+      "complete_read": false,
+      "sha256_at_manifest": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "observed_sha256": [
+        "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:34:31.123279+00:00",
+      "last_read": "2026-12-01T03:45:26.999157+00:00"
+    },
+    {
+      "path": "config/settings.json",
+      "lines": 3931,
+      "read_ranges": [
+        [
+          117,
+          250
+        ],
+        [
+          1563,
+          1615
+        ],
+        [
+          3750,
+          3931
+        ]
+      ],
+      "unread_ranges": [
+        [
+          1,
+          116
+        ],
+        [
+          251,
+          1562
+        ],
+        [
+          1616,
+          3749
+        ]
+      ],
+      "complete_read": false,
+      "sha256_at_manifest": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+      "observed_sha256": [
+        "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:34:31.083454+00:00",
+      "last_read": "2026-12-01T03:55:14.236771+00:00"
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "lines": 807,
+      "read_ranges": [
+        [
+          320,
+          425
+        ]
+      ],
+      "unread_ranges": [
+        [
+          1,
+          319
+        ],
+        [
+          426,
+          807
+        ]
+      ],
+      "complete_read": false,
+      "sha256_at_manifest": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6",
+      "observed_sha256": [
+        "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:41:41.145999+00:00",
+      "last_read": "2026-12-01T03:41:41.145999+00:00"
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "lines": 580,
+      "read_ranges": [
+        [
+          500,
+          540
+        ]
+      ],
+      "unread_ranges": [
+        [
+          1,
+          499
+        ],
+        [
+          541,
+          580
+        ]
+      ],
+      "complete_read": false,
+      "sha256_at_manifest": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e",
+      "observed_sha256": [
+        "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:35:12.847291+00:00",
+      "last_read": "2026-12-01T03:35:12.847291+00:00"
+    },
+    {
+      "path": "core/DecisionLedgerLogger.js",
+      "lines": 134,
+      "read_ranges": [
+        [
+          1,
+          134
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "367aa42bc0d6f2be49129b61190e446fe6b7ef806c8f6175227d36d6d0476fb1",
+      "observed_sha256": [
+        "367aa42bc0d6f2be49129b61190e446fe6b7ef806c8f6175227d36d6d0476fb1"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:44:06.885334+00:00",
+      "last_read": "2026-12-01T03:44:06.885334+00:00"
+    },
+    {
+      "path": "core/EnhancedPatternRecognition.js",
+      "lines": 785,
+      "read_ranges": [
+        [
+          1,
+          53
+        ],
+        [
+          141,
+          304
+        ],
+        [
+          350,
+          465
+        ],
+        [
+          540,
+          720
+        ]
+      ],
+      "unread_ranges": [
+        [
+          54,
+          140
+        ],
+        [
+          305,
+          349
+        ],
+        [
+          466,
+          539
+        ],
+        [
+          721,
+          785
+        ]
+      ],
+      "complete_read": false,
+      "sha256_at_manifest": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+      "observed_sha256": [
+        "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:41:41.290279+00:00",
+      "last_read": "2026-12-01T03:52:43.998474+00:00"
+    },
+    {
+      "path": "core/FeatureExtractor.js",
+      "lines": 319,
+      "read_ranges": [
+        [
+          1,
+          319
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "b5be346ab3c8d62be1c42b2ca81b7161ff1c26f7b9bbd918e1cdab352ae7daf4",
+      "observed_sha256": [
+        "b5be346ab3c8d62be1c42b2ca81b7161ff1c26f7b9bbd918e1cdab352ae7daf4"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:39:32.453299+00:00",
+      "last_read": "2026-12-01T03:39:43.560592+00:00"
+    },
+    {
+      "path": "core/FeatureFlagManager.js",
+      "lines": 323,
+      "read_ranges": [
+        [
+          1,
+          323
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "38d64b660fe2a4e93efa6cd2c402c07d3596d641cd08ccf0fb01ed7806569efd",
+      "observed_sha256": [
+        "38d64b660fe2a4e93efa6cd2c402c07d3596d641cd08ccf0fb01ed7806569efd"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:54:42.879967+00:00",
+      "last_read": "2026-12-01T03:54:42.879967+00:00"
+    },
+    {
+      "path": "core/NewsSearchProvider.js",
+      "lines": 579,
+      "read_ranges": [
+        [
+          1,
+          579
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "332d4015b794b16b5b561293b6d793f8fa9d3bb539035f703582e917b413b324",
+      "observed_sha256": [
+        "332d4015b794b16b5b561293b6d793f8fa9d3bb539035f703582e917b413b324"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:40:18.348172+00:00",
+      "last_read": "2026-12-01T03:40:27.985013+00:00"
+    },
+    {
+      "path": "core/OptimizedIndicators.js",
+      "lines": 592,
+      "read_ranges": [
+        [
+          1,
+          95
+        ]
+      ],
+      "unread_ranges": [
+        [
+          96,
+          592
+        ]
+      ],
+      "complete_read": false,
+      "sha256_at_manifest": "4d267fd3fc955b05e42732e02f679bb34cbfe91627b0078dcf784c5058df7c76",
+      "observed_sha256": [
+        "4d267fd3fc955b05e42732e02f679bb34cbfe91627b0078dcf784c5058df7c76"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:45:27.033219+00:00",
+      "last_read": "2026-12-01T03:45:27.033219+00:00"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "lines": 5835,
+      "read_ranges": [
+        [
+          395,
+          535
+        ],
+        [
+          4000,
+          4055
+        ],
+        [
+          5140,
+          5235
+        ],
+        [
+          5675,
+          5765
+        ]
+      ],
+      "unread_ranges": [
+        [
+          1,
+          394
+        ],
+        [
+          536,
+          3999
+        ],
+        [
+          4056,
+          5139
+        ],
+        [
+          5236,
+          5674
+        ],
+        [
+          5766,
+          5835
+        ]
+      ],
+      "complete_read": false,
+      "sha256_at_manifest": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+      "observed_sha256": [
+        "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:34:06.542773+00:00",
+      "last_read": "2026-12-01T03:41:41.345840+00:00"
+    },
+    {
+      "path": "core/OutputPaths.js",
+      "lines": 95,
+      "read_ranges": [
+        [
+          1,
+          95
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "observed_sha256": [
+        "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:44:13.982762+00:00",
+      "last_read": "2026-12-01T03:55:14.288158+00:00"
+    },
+    {
+      "path": "core/PatternMemoryBank.js",
+      "lines": 1181,
+      "read_ranges": [
+        [
+          170,
+          345
+        ]
+      ],
+      "unread_ranges": [
+        [
+          1,
+          169
+        ],
+        [
+          346,
+          1181
+        ]
+      ],
+      "complete_read": false,
+      "sha256_at_manifest": "02a9d1c60dce0b2736d9993d008f05ed8ce85b48d8410a31449c5d9447a27707",
+      "observed_sha256": [
+        "02a9d1c60dce0b2736d9993d008f05ed8ce85b48d8410a31449c5d9447a27707"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:54:42.916790+00:00",
+      "last_read": "2026-12-01T03:54:42.916790+00:00"
+    },
+    {
+      "path": "core/PatternScope.js",
+      "lines": 93,
+      "read_ranges": [
+        [
+          1,
+          93
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+      "observed_sha256": [
+        "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:35:46.278823+00:00",
+      "last_read": "2026-12-01T03:35:46.278823+00:00"
+    },
+    {
+      "path": "core/PipelineSnapshot.js",
+      "lines": 492,
+      "read_ranges": [
+        [
+          350,
+          377
+        ]
+      ],
+      "unread_ranges": [
+        [
+          1,
+          349
+        ],
+        [
+          378,
+          492
+        ]
+      ],
+      "complete_read": false,
+      "sha256_at_manifest": "138d289b9b45129b455f81037fe37bdbe89a914532ecfb877032cbc61348db47",
+      "observed_sha256": [
+        "138d289b9b45129b455f81037fe37bdbe89a914532ecfb877032cbc61348db47"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:35:12.809549+00:00",
+      "last_read": "2026-12-01T03:35:12.809549+00:00"
+    },
+    {
+      "path": "core/SessionRouter.js",
+      "lines": 2032,
+      "read_ranges": [
+        [
+          1005,
+          1065
+        ]
+      ],
+      "unread_ranges": [
+        [
+          1,
+          1004
+        ],
+        [
+          1066,
+          2032
+        ]
+      ],
+      "complete_read": false,
+      "sha256_at_manifest": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563",
+      "observed_sha256": [
+        "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:42:01.362569+00:00",
+      "last_read": "2026-12-01T03:42:01.362569+00:00"
+    },
+    {
+      "path": "core/StateManager.js",
+      "lines": 5114,
+      "read_ranges": [
+        [
+          1,
+          120
+        ],
+        [
+          514,
+          570
+        ],
+        [
+          1790,
+          1840
+        ],
+        [
+          3850,
+          3900
+        ],
+        [
+          5070,
+          5114
+        ]
+      ],
+      "unread_ranges": [
+        [
+          121,
+          513
+        ],
+        [
+          571,
+          1789
+        ],
+        [
+          1841,
+          3849
+        ],
+        [
+          3901,
+          5069
+        ]
+      ],
+      "complete_read": false,
+      "sha256_at_manifest": "9eb964c9622d1b4ec899b70fb4c84202e165d2a228dc65e3d047bd2d84ecccaf",
+      "observed_sha256": [
+        "9eb964c9622d1b4ec899b70fb4c84202e165d2a228dc65e3d047bd2d84ecccaf"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:44:06.819364+00:00",
+      "last_read": "2026-12-01T03:50:51.988334+00:00"
+    },
+    {
+      "path": "core/TRAIDecisionModule.js",
+      "lines": 1195,
+      "read_ranges": [
+        [
+          1,
+          1195
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "b0f50bb1a43f353ce8608812815a24dc5a35f335bf69a08500b508b32209d701",
+      "observed_sha256": [
+        "b0f50bb1a43f353ce8608812815a24dc5a35f335bf69a08500b508b32209d701"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:32:47.255504+00:00",
+      "last_read": "2026-12-01T04:03:47.996658+00:00"
+    },
+    {
+      "path": "core/TRAIPatternIntegration.js",
+      "lines": 243,
+      "read_ranges": [
+        [
+          1,
+          243
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+      "observed_sha256": [
+        "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:33:53.308409+00:00",
+      "last_read": "2026-12-01T03:50:04.604267+00:00"
+    },
+    {
+      "path": "core/TRAIWebContext.js",
+      "lines": 303,
+      "read_ranges": [
+        [
+          1,
+          303
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "001d8c6ce77fdd352adebed714f5d8e0f003c8c871de00ea602cc18b532d81d8",
+      "observed_sha256": [
+        "001d8c6ce77fdd352adebed714f5d8e0f003c8c871de00ea602cc18b532d81d8"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:34:44.663810+00:00",
+      "last_read": "2026-12-01T03:43:45.909089+00:00"
+    },
+    {
+      "path": "core/TradeIntelligenceEngine.js",
+      "lines": 1378,
+      "read_ranges": [
+        [
+          90,
+          205
+        ],
+        [
+          750,
+          815
+        ],
+        [
+          1070,
+          1180
+        ]
+      ],
+      "unread_ranges": [
+        [
+          1,
+          89
+        ],
+        [
+          206,
+          749
+        ],
+        [
+          816,
+          1069
+        ],
+        [
+          1181,
+          1378
+        ]
+      ],
+      "complete_read": false,
+      "sha256_at_manifest": "29d9e341738cf900ebda0498a639881a865081aef31880181ff5ab87fe2c28d0",
+      "observed_sha256": [
+        "29d9e341738cf900ebda0498a639881a865081aef31880181ff5ab87fe2c28d0"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:40:09.711207+00:00",
+      "last_read": "2026-12-01T03:40:18.543273+00:00"
+    },
+    {
+      "path": "core/TradeNarrator.js",
+      "lines": 958,
+      "read_ranges": [
+        [
+          1,
+          130
+        ],
+        [
+          680,
+          890
+        ]
+      ],
+      "unread_ranges": [
+        [
+          131,
+          679
+        ],
+        [
+          891,
+          958
+        ]
+      ],
+      "complete_read": false,
+      "sha256_at_manifest": "47b14c6a487eb8c78cdf8f1cad0764f7fe46fd248ca916f8c21cd6dae423cae0",
+      "observed_sha256": [
+        "47b14c6a487eb8c78cdf8f1cad0764f7fe46fd248ca916f8c21cd6dae423cae0"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:41:11.144642+00:00",
+      "last_read": "2026-12-01T03:42:01.397917+00:00"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "lines": 2312,
+      "read_ranges": [
+        [
+          710,
+          760
+        ],
+        [
+          1400,
+          1470
+        ],
+        [
+          1880,
+          1925
+        ],
+        [
+          1960,
+          2095
+        ],
+        [
+          2120,
+          2312
+        ]
+      ],
+      "unread_ranges": [
+        [
+          1,
+          709
+        ],
+        [
+          761,
+          1399
+        ],
+        [
+          1471,
+          1879
+        ],
+        [
+          1926,
+          1959
+        ],
+        [
+          2096,
+          2119
+        ]
+      ],
+      "complete_read": false,
+      "sha256_at_manifest": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e",
+      "observed_sha256": [
+        "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:34:06.443807+00:00",
+      "last_read": "2026-12-01T03:55:06.978563+00:00"
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "lines": 1210,
+      "read_ranges": [
+        [
+          1,
+          550
+        ],
+        [
+          700,
+          875
+        ],
+        [
+          1180,
+          1210
+        ]
+      ],
+      "unread_ranges": [
+        [
+          551,
+          699
+        ],
+        [
+          876,
+          1179
+        ]
+      ],
+      "complete_read": false,
+      "sha256_at_manifest": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+      "observed_sha256": [
+        "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:35:12.765522+00:00",
+      "last_read": "2026-12-01T03:50:51.882004+00:00"
+    },
+    {
+      "path": "core/WebSocketManager.js",
+      "lines": 527,
+      "read_ranges": [
+        [
+          245,
+          380
+        ]
+      ],
+      "unread_ranges": [
+        [
+          1,
+          244
+        ],
+        [
+          381,
+          527
+        ]
+      ],
+      "complete_read": false,
+      "sha256_at_manifest": "318df3b733589c19862a36edd4e19189120e780e88ae8b8b8fe1a8777df7e98b",
+      "observed_sha256": [
+        "318df3b733589c19862a36edd4e19189120e780e88ae8b8b8fe1a8777df7e98b"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:34:31.113680+00:00",
+      "last_read": "2026-12-01T03:34:31.113680+00:00"
+    },
+    {
+      "path": "core/WhaleFilings.js",
+      "lines": 282,
+      "read_ranges": [
+        [
+          1,
+          282
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "0227af520fb17f59091d5a28466316fc0089616c0f81307fd383a35162713272",
+      "observed_sha256": [
+        "0227af520fb17f59091d5a28466316fc0089616c0f81307fd383a35162713272"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:41:52.203357+00:00",
+      "last_read": "2026-12-01T03:41:52.274423+00:00"
+    },
+    {
+      "path": "core/dto/DecisionLedgerSchema.js",
+      "lines": 254,
+      "read_ranges": [
+        [
+          1,
+          140
+        ]
+      ],
+      "unread_ranges": [
+        [
+          141,
+          254
+        ]
+      ],
+      "complete_read": false,
+      "sha256_at_manifest": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+      "observed_sha256": [
+        "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:43:26.047684+00:00",
+      "last_read": "2026-12-01T03:43:26.047684+00:00"
+    },
+    {
+      "path": "core/dto/IndicatorSnapshotDTO.js",
+      "lines": 85,
+      "read_ranges": [
+        [
+          1,
+          85
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "77e2e0d313aedff1bf606fb39b4e4e802e658d0cedcf022b6994cd9c8f98b00e",
+      "observed_sha256": [
+        "77e2e0d313aedff1bf606fb39b4e4e802e658d0cedcf022b6994cd9c8f98b00e"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:45:27.053480+00:00",
+      "last_read": "2026-12-01T03:45:27.053480+00:00"
+    },
+    {
+      "path": "core/indicators/IndicatorEngine.js",
+      "lines": 1680,
+      "read_ranges": [
+        [
+          358,
+          422
+        ]
+      ],
+      "unread_ranges": [
+        [
+          1,
+          357
+        ],
+        [
+          423,
+          1680
+        ]
+      ],
+      "complete_read": false,
+      "sha256_at_manifest": "1d144ca06465809b222295d2fa7239f85442fbbdced854f9b2e4c57106392bf9",
+      "observed_sha256": [
+        "1d144ca06465809b222295d2fa7239f85442fbbdced854f9b2e4c57106392bf9"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:45:27.085745+00:00",
+      "last_read": "2026-12-01T03:45:27.085745+00:00"
+    },
+    {
+      "path": "core/invariants.js",
+      "lines": 33,
+      "read_ranges": [
+        [
+          1,
+          33
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "30b80f035651e754ac1e737cf250ae4292a1c2e305a389999d041672058d89b5",
+      "observed_sha256": [
+        "30b80f035651e754ac1e737cf250ae4292a1c2e305a389999d041672058d89b5"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:54:42.897082+00:00",
+      "last_read": "2026-12-01T03:54:42.897082+00:00"
+    },
+    {
+      "path": "core/persistent_llm_client.js",
+      "lines": 828,
+      "read_ranges": [
+        [
+          1,
+          828
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "fe775717cd69489036a244d890d5c50ec5daf2d27f75a2b8f228234a9e5b6039",
+      "observed_sha256": [
+        "fe775717cd69489036a244d890d5c50ec5daf2d27f75a2b8f228234a9e5b6039"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:33:31.023348+00:00",
+      "last_read": "2026-12-01T03:50:30.729558+00:00"
+    },
+    {
+      "path": "core/trai_core.js",
+      "lines": 1132,
+      "read_ranges": [
+        [
+          1,
+          1132
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810",
+      "observed_sha256": [
+        "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:32:47.297148+00:00",
+      "last_read": "2026-12-01T04:03:47.928831+00:00"
+    },
+    {
+      "path": "core/trai_llm_config.js",
+      "lines": 85,
+      "read_ranges": [
+        [
+          1,
+          85
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "f4e38657aa260078b9a5f2c22b7476e1bc8998f3bcf26a16b4f9bea5046a5df2",
+      "observed_sha256": [
+        "f4e38657aa260078b9a5f2c22b7476e1bc8998f3bcf26a16b4f9bea5046a5df2"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:32:31.182865+00:00",
+      "last_read": "2026-12-01T03:32:31.182865+00:00"
+    },
+    {
+      "path": "core/trai_symbol_extractor.js",
+      "lines": 35,
+      "read_ranges": [
+        [
+          1,
+          35
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "0b3f8dbf1f1f9ef6169348d7f98eaf605457ee396ff353ee5fcbfcf15e530c9b",
+      "observed_sha256": [
+        "0b3f8dbf1f1f9ef6169348d7f98eaf605457ee396ff353ee5fcbfcf15e530c9b"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:32:31.237460+00:00",
+      "last_read": "2026-12-01T03:32:31.237460+00:00"
+    },
+    {
+      "path": "deploy/create-package.sh",
+      "lines": 86,
+      "read_ranges": [
+        [
+          1,
+          86
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "b40a8e666f22d08f18a69ef525fbd671bbf90fa6a637999d7ad53188917c69ea",
+      "observed_sha256": [
+        "b40a8e666f22d08f18a69ef525fbd671bbf90fa6a637999d7ad53188917c69ea"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:44:06.966098+00:00",
+      "last_read": "2026-12-01T04:03:48.060191+00:00"
+    },
+    {
+      "path": "ecosystem.config.js",
+      "lines": 103,
+      "read_ranges": [
+        [
+          1,
+          103
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "26a2a68118ea16c2e3c06b75b51c3aed1fe89fc56fcb0912e5095fea9716b555",
+      "observed_sha256": [
+        "26a2a68118ea16c2e3c06b75b51c3aed1fe89fc56fcb0912e5095fea9716b555"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:33:31.239288+00:00",
+      "last_read": "2026-12-01T03:33:31.239288+00:00"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "lines": 4658,
+      "read_ranges": [
+        [
+          350,
+          398
+        ],
+        [
+          520,
+          575
+        ],
+        [
+          950,
+          990
+        ],
+        [
+          1100,
+          1140
+        ],
+        [
+          1440,
+          1540
+        ],
+        [
+          2530,
+          2570
+        ],
+        [
+          2585,
+          2625
+        ],
+        [
+          2795,
+          2850
+        ],
+        [
+          4430,
+          4459
+        ]
+      ],
+      "unread_ranges": [
+        [
+          1,
+          349
+        ],
+        [
+          399,
+          519
+        ],
+        [
+          576,
+          949
+        ],
+        [
+          991,
+          1099
+        ],
+        [
+          1141,
+          1439
+        ],
+        [
+          1541,
+          2529
+        ],
+        [
+          2571,
+          2584
+        ],
+        [
+          2626,
+          2794
+        ],
+        [
+          2851,
+          4429
+        ],
+        [
+          4460,
+          4658
+        ]
+      ],
+      "complete_read": false,
+      "sha256_at_manifest": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "observed_sha256": [
+        "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:34:44.684138+00:00",
+      "last_read": "2026-12-01T03:44:14.038885+00:00"
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "lines": 2393,
+      "read_ranges": [
+        [
+          1,
+          1345
+        ],
+        [
+          1800,
+          2050
+        ],
+        [
+          2085,
+          2265
+        ],
+        [
+          2350,
+          2393
+        ]
+      ],
+      "unread_ranges": [
+        [
+          1346,
+          1799
+        ],
+        [
+          2051,
+          2084
+        ],
+        [
+          2266,
+          2349
+        ]
+      ],
+      "complete_read": false,
+      "sha256_at_manifest": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "observed_sha256": [
+        "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:33:31.085359+00:00",
+      "last_read": "2026-12-01T03:55:14.198394+00:00"
+    },
+    {
+      "path": "package.json",
+      "lines": 85,
+      "read_ranges": [
+        [
+          1,
+          85
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d",
+      "observed_sha256": [
+        "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:33:31.150522+00:00",
+      "last_read": "2026-12-01T03:33:31.150522+00:00"
+    },
+    {
+      "path": "public/js/core.js",
+      "lines": 361,
+      "read_ranges": [
+        [
+          1,
+          130
+        ],
+        [
+          220,
+          350
+        ]
+      ],
+      "unread_ranges": [
+        [
+          131,
+          219
+        ],
+        [
+          351,
+          361
+        ]
+      ],
+      "complete_read": false,
+      "sha256_at_manifest": "0470d22842d84762d4c117d8484f817dbd9819d5a6f4e9bbe515570a66942c90",
+      "observed_sha256": [
+        "0470d22842d84762d4c117d8484f817dbd9819d5a6f4e9bbe515570a66942c90"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:41:11.192266+00:00",
+      "last_read": "2026-12-01T04:03:47.970209+00:00"
+    },
+    {
+      "path": "public/js/panels/bot-intelligence.js",
+      "lines": 65,
+      "read_ranges": [
+        [
+          1,
+          65
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "3d44341559e046d4479f14831e122b7a8f896a38b435c063647a845459792010",
+      "observed_sha256": [
+        "3d44341559e046d4479f14831e122b7a8f896a38b435c063647a845459792010"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:41:11.113771+00:00",
+      "last_read": "2026-12-01T03:52:34.754170+00:00"
+    },
+    {
+      "path": "public/js/panels/chain-of-thought.js",
+      "lines": 732,
+      "read_ranges": [
+        [
+          1,
+          200
+        ],
+        [
+          340,
+          732
+        ]
+      ],
+      "unread_ranges": [
+        [
+          201,
+          339
+        ]
+      ],
+      "complete_read": false,
+      "sha256_at_manifest": "28dd8a467348f2a4127c5944c10eede369a87980225360d8602361d0b2f1d8a3",
+      "observed_sha256": [
+        "28dd8a467348f2a4127c5944c10eede369a87980225360d8602361d0b2f1d8a3"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:39:20.311109+00:00",
+      "last_read": "2026-12-01T03:39:43.713644+00:00"
+    },
+    {
+      "path": "public/js/panels/header-strip.js",
+      "lines": 1096,
+      "read_ranges": [
+        [
+          875,
+          915
+        ]
+      ],
+      "unread_ranges": [
+        [
+          1,
+          874
+        ],
+        [
+          916,
+          1096
+        ]
+      ],
+      "complete_read": false,
+      "sha256_at_manifest": "5e93ca609b16898f0ca482eb3c543524d5df0f8b15b82dab02e96d46856301bb",
+      "observed_sha256": [
+        "5e93ca609b16898f0ca482eb3c543524d5df0f8b15b82dab02e96d46856301bb"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:41:11.096061+00:00",
+      "last_read": "2026-12-01T03:41:11.096061+00:00"
+    },
+    {
+      "path": "public/js/panels/news-ticker.js",
+      "lines": 783,
+      "read_ranges": [
+        [
+          490,
+          690
+        ]
+      ],
+      "unread_ranges": [
+        [
+          1,
+          489
+        ],
+        [
+          691,
+          783
+        ]
+      ],
+      "complete_read": false,
+      "sha256_at_manifest": "0a459e09316d8f530ab5bbecacc4295376a2d237b99ad0560702b3b443fd5cd4",
+      "observed_sha256": [
+        "0a459e09316d8f530ab5bbecacc4295376a2d237b99ad0560702b3b443fd5cd4"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:41:41.083287+00:00",
+      "last_read": "2026-12-01T03:41:41.083287+00:00"
+    },
+    {
+      "path": "public/js/panels/trai-brain.js",
+      "lines": 1079,
+      "read_ranges": [
+        [
+          1,
+          1079
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "4514158fa830b5b363bb1c8a94e660126ac2688b575babd5e6e4e7f0a411bab8",
+      "observed_sha256": [
+        "4514158fa830b5b363bb1c8a94e660126ac2688b575babd5e6e4e7f0a411bab8"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:35:37.099624+00:00",
+      "last_read": "2026-12-01T03:52:43.950877+00:00"
+    },
+    {
+      "path": "public/js/run-frontend-empire-v2.js",
+      "lines": 709,
+      "read_ranges": [
+        [
+          1,
+          125
+        ]
+      ],
+      "unread_ranges": [
+        [
+          126,
+          709
+        ]
+      ],
+      "complete_read": false,
+      "sha256_at_manifest": "ea7891f80af511f6affad18a8e76af11493bed8ab94682283ee12aa102700c19",
+      "observed_sha256": [
+        "ea7891f80af511f6affad18a8e76af11493bed8ab94682283ee12aa102700c19"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:43:46.027411+00:00",
+      "last_read": "2026-12-01T03:43:46.027411+00:00"
+    },
+    {
+      "path": "public/snapshot.html",
+      "lines": 565,
+      "read_ranges": [
+        [
+          411,
+          565
+        ]
+      ],
+      "unread_ranges": [
+        [
+          1,
+          410
+        ]
+      ],
+      "complete_read": false,
+      "sha256_at_manifest": "cf2198f626547917aa97bf430b822685bb579ff3eb5edf63fd249e88671242ca",
+      "observed_sha256": [
+        "cf2198f626547917aa97bf430b822685bb579ff3eb5edf63fd249e88671242ca"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:43:45.942576+00:00",
+      "last_read": "2026-12-01T03:43:53.470560+00:00"
+    },
+    {
+      "path": "public/trai-widget.js",
+      "lines": 641,
+      "read_ranges": [
+        [
+          1,
+          80
+        ],
+        [
+          280,
+          641
+        ]
+      ],
+      "unread_ranges": [
+        [
+          81,
+          279
+        ]
+      ],
+      "complete_read": false,
+      "sha256_at_manifest": "654e172fd5839eeff0807047a24aaffc6b4b4f0e95f4177914a8007ddb735ebc",
+      "observed_sha256": [
+        "654e172fd5839eeff0807047a24aaffc6b4b4f0e95f4177914a8007ddb735ebc"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:35:37.135259+00:00",
+      "last_read": "2026-12-01T03:35:46.237909+00:00"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "lines": 4050,
+      "read_ranges": [
+        [
+          1065,
+          1115
+        ],
+        [
+          1320,
+          1505
+        ],
+        [
+          2045,
+          2085
+        ],
+        [
+          2615,
+          2665
+        ],
+        [
+          3320,
+          3440
+        ],
+        [
+          3670,
+          3800
+        ],
+        [
+          3910,
+          3990
+        ]
+      ],
+      "unread_ranges": [
+        [
+          1,
+          1064
+        ],
+        [
+          1116,
+          1319
+        ],
+        [
+          1506,
+          2044
+        ],
+        [
+          2086,
+          2614
+        ],
+        [
+          2666,
+          3319
+        ],
+        [
+          3441,
+          3669
+        ],
+        [
+          3801,
+          3909
+        ],
+        [
+          3991,
+          4050
+        ]
+      ],
+      "complete_read": false,
+      "sha256_at_manifest": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+      "observed_sha256": [
+        "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:34:17.831698+00:00",
+      "last_read": "2026-12-01T03:50:30.814519+00:00"
+    },
+    {
+      "path": "scripts/test-isolated.py",
+      "lines": 114,
+      "read_ranges": [
+        [
+          1,
+          114
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "observed_sha256": [
+        "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:40:51.147516+00:00",
+      "last_read": "2026-12-01T03:40:51.147516+00:00"
+    },
+    {
+      "path": "start-ogzprime.sh",
+      "lines": 49,
+      "read_ranges": [
+        [
+          1,
+          49
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "d4af8a3e48dbd13a18b79f022ede0f7dbbb237d36339d3259675999d4cbded1c",
+      "observed_sha256": [
+        "d4af8a3e48dbd13a18b79f022ede0f7dbbb237d36339d3259675999d4cbded1c"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:33:31.197908+00:00",
+      "last_read": "2026-12-01T03:33:31.197908+00:00"
+    },
+    {
+      "path": "test/helpers/require-isolation.cjs",
+      "lines": 17,
+      "read_ranges": [
+        [
+          1,
+          17
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "observed_sha256": [
+        "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:41:29.007289+00:00",
+      "last_read": "2026-12-01T03:41:29.007289+00:00"
+    },
+    {
+      "path": "tools/harvest-pattern-pack.js",
+      "lines": 333,
+      "read_ranges": [
+        [
+          1,
+          333
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+      "observed_sha256": [
+        "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:39:32.467099+00:00",
+      "last_read": "2026-12-01T03:50:30.855685+00:00"
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "lines": 1199,
+      "read_ranges": [
+        [
+          725,
+          770
+        ],
+        [
+          960,
+          1005
+        ]
+      ],
+      "unread_ranges": [
+        [
+          1,
+          724
+        ],
+        [
+          771,
+          959
+        ],
+        [
+          1006,
+          1199
+        ]
+      ],
+      "complete_read": false,
+      "sha256_at_manifest": "461b95e9f4cd4be243edbe4d21a988efab008a6691de8afe2b2add11b034a0c0",
+      "observed_sha256": [
+        "461b95e9f4cd4be243edbe4d21a988efab008a6691de8afe2b2add11b034a0c0"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:41:41.184107+00:00",
+      "last_read": "2026-12-01T03:41:41.245451+00:00"
+    },
+    {
+      "path": "trai_brain/Modelfile.trai",
+      "lines": 8,
+      "read_ranges": [
+        [
+          1,
+          8
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "561c324ba39d72e8008bed466d9d7a1906e82e813c7481e6dcd53ebe76d4754f",
+      "observed_sha256": [
+        "561c324ba39d72e8008bed466d9d7a1906e82e813c7481e6dcd53ebe76d4754f"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:40:28.026791+00:00",
+      "last_read": "2026-12-01T03:40:28.026791+00:00"
+    },
+    {
+      "path": "trai_brain/data_ingestion.py",
+      "lines": 867,
+      "read_ranges": [
+        [
+          1,
+          867
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "609a5c33e1c56d0b48493161aee1ca4a868b55432450b51d448795171b251c0d",
+      "observed_sha256": [
+        "609a5c33e1c56d0b48493161aee1ca4a868b55432450b51d448795171b251c0d"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:40:09.520647+00:00",
+      "last_read": "2026-12-01T03:52:43.921591+00:00"
+    },
+    {
+      "path": "trai_brain/inference.py",
+      "lines": 61,
+      "read_ranges": [
+        [
+          1,
+          61
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "a148987be5b7e635b2b037339f1fb04f419e1e39a8f6edd5aae797f6850eb401",
+      "observed_sha256": [
+        "a148987be5b7e635b2b037339f1fb04f419e1e39a8f6edd5aae797f6850eb401"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:39:32.565421+00:00",
+      "last_read": "2026-12-01T03:39:32.565421+00:00"
+    },
+    {
+      "path": "trai_brain/inference_server.py",
+      "lines": 211,
+      "read_ranges": [
+        [
+          1,
+          211
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "623a882151e84ce4a9ccd5b75b0feed907196868f7961f426b75145ec430c1cf",
+      "observed_sha256": [
+        "623a882151e84ce4a9ccd5b75b0feed907196868f7961f426b75145ec430c1cf"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:39:43.621267+00:00",
+      "last_read": "2026-12-01T03:39:43.621267+00:00"
+    },
+    {
+      "path": "trai_brain/inference_server_gguf.py",
+      "lines": 134,
+      "read_ranges": [
+        [
+          1,
+          134
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "272d61baa1b58e1ed6144abba6cfa4cc752d989895b52a28dc1a4dcc5e8726d0",
+      "observed_sha256": [
+        "272d61baa1b58e1ed6144abba6cfa4cc752d989895b52a28dc1a4dcc5e8726d0"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:39:32.519163+00:00",
+      "last_read": "2026-12-01T03:39:43.656236+00:00"
+    },
+    {
+      "path": "trai_brain/memory_store.js",
+      "lines": 243,
+      "read_ranges": [
+        [
+          1,
+          243
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "6516ce04653475b4b71595c78ee7fbfe0e15e8c7ed77db6a7016edcea3afff96",
+      "observed_sha256": [
+        "6516ce04653475b4b71595c78ee7fbfe0e15e8c7ed77db6a7016edcea3afff96"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:34:06.396043+00:00",
+      "last_read": "2026-12-01T03:50:51.902910+00:00"
+    },
+    {
+      "path": "trai_brain/mock_inference_server.py",
+      "lines": 43,
+      "read_ranges": [
+        [
+          1,
+          43
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "365ddfa8181a371919dd9996158907f9cf11012a3e7066f8efae2235bcea9d94",
+      "observed_sha256": [
+        "365ddfa8181a371919dd9996158907f9cf11012a3e7066f8efae2235bcea9d94"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:40:27.926300+00:00",
+      "last_read": "2026-12-01T03:40:27.926300+00:00"
+    },
+    {
+      "path": "trai_brain/persistent_llm_client.js",
+      "lines": 5,
+      "read_ranges": [
+        [
+          1,
+          5
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "b6237d26ae3f598d0bcbe3b7cf71d67b4e366cae04b2d96d03fa95bd23dbaeae",
+      "observed_sha256": [
+        "b6237d26ae3f598d0bcbe3b7cf71d67b4e366cae04b2d96d03fa95bd23dbaeae"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:35:24.113070+00:00",
+      "last_read": "2026-12-01T03:35:24.113070+00:00"
+    },
+    {
+      "path": "trai_brain/prompt_schemas.js",
+      "lines": 52,
+      "read_ranges": [
+        [
+          1,
+          52
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "6c964f6e70e7e7efa47faa5d14ee49e0e9069fae6ad46ca843c96d5bcb3cd619",
+      "observed_sha256": [
+        "6c964f6e70e7e7efa47faa5d14ee49e0e9069fae6ad46ca843c96d5bcb3cd619"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:33:53.347408+00:00",
+      "last_read": "2026-12-01T03:33:53.347408+00:00"
+    },
+    {
+      "path": "trai_brain/read_only_tools.js",
+      "lines": 127,
+      "read_ranges": [
+        [
+          1,
+          127
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "281e849c3d7384de7bda7f804e1b6e5e7df8d82d691f8bfc81d9c9038441d143",
+      "observed_sha256": [
+        "281e849c3d7384de7bda7f804e1b6e5e7df8d82d691f8bfc81d9c9038441d143"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:34:06.445317+00:00",
+      "last_read": "2026-12-01T03:34:06.445317+00:00"
+    },
+    {
+      "path": "trai_brain/repository-policy.js",
+      "lines": 90,
+      "read_ranges": [
+        [
+          1,
+          90
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "89ae0b79aecfe6e9bd5d23c95bb048a91935f3a668f697d7bd5e3907d6c2abde",
+      "observed_sha256": [
+        "89ae0b79aecfe6e9bd5d23c95bb048a91935f3a668f697d7bd5e3907d6c2abde"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:35:46.326913+00:00",
+      "last_read": "2026-12-01T03:35:46.326913+00:00"
+    },
+    {
+      "path": "trai_brain/research_mode.js",
+      "lines": 187,
+      "read_ranges": [
+        [
+          1,
+          187
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "76a7d97cce1e866305a507d8c73300462f9796d2225052ea0b190881e10ef61a",
+      "observed_sha256": [
+        "76a7d97cce1e866305a507d8c73300462f9796d2225052ea0b190881e10ef61a"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:35:24.002303+00:00",
+      "last_read": "2026-12-01T03:35:24.002303+00:00"
+    },
+    {
+      "path": "trai_brain/trai_core.js",
+      "lines": 9,
+      "read_ranges": [
+        [
+          1,
+          9
+        ]
+      ],
+      "unread_ranges": [],
+      "complete_read": true,
+      "sha256_at_manifest": "e6932156b3cac221eb134df55af716316299b7b319ae5750ed9a93d19d462f55",
+      "observed_sha256": [
+        "e6932156b3cac221eb134df55af716316299b7b319ae5750ed9a93d19d462f55"
+      ],
+      "unchanged_since_reads": true,
+      "first_read": "2026-12-01T03:35:24.056781+00:00",
+      "last_read": "2026-12-01T03:35:24.056781+00:00"
+    }
+  ]
+}

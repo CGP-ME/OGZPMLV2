@@ -1,0 +1,10 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[UnifiedPatternMemory] No primary or backup pattern bank found; initializing empty bank at /tmp/trai-synthetic-banks/unified-patterns.backtest.FIX.json
+[TRAI] LLM reasoning failed: synthetic provider failure
+[TRAI] Inference error (OpenAI-Compatible): "[object Object]" is not valid JSON
+SyntaxError: "[object Object]" is not valid JSON
+    at JSON.parse (<anonymous>)
+    at PersistentLLMClient._callOpenAI (/opt/ogzprime/OGZPMLV2/core/persistent_llm_client.js:657:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async PersistentLLMClient.generateResponse (/opt/ogzprime/OGZPMLV2/core/persistent_llm_client.js:208:26)
+    at async /opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/fixtures/contracts-v1.cjs:95:18

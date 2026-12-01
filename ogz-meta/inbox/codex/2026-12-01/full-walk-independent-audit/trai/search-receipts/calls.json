@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "rg",
+    "-n",
+    "integrateWithBot|analyzeBacktestResults|onTradeExecuted|onErrorOccurred|generateTradeAdvice|runReadOnlyTool|updateOutcome|recordTradeResult|handleTraiQuery|TRAIResearchMode|TradeIntelligenceEngine",
+    "core",
+    "modules",
+    "foundation",
+    "run-empire-v2.js",
+    "ogzprime-ssl-server.js",
+    "trai_brain/trai_core.js",
+    "trai_brain/research_mode.js"
+  ],
+  "cwd": "/opt/ogzprime/OGZPMLV2",
+  "exit_code": 0,
+  "observed_at": "2026-12-01T03:54:23.994234+00:00"
+}
