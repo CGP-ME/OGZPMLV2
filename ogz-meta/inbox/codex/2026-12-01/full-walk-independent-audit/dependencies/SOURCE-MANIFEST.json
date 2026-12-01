@@ -1,0 +1,139 @@
+{
+  "recorded_at_utc": "2026-12-01T02:52:24.205235+00:00",
+  "head": "e0832d1bd2a27b1c4ff861257f8102801b582288",
+  "scope": "Bounded parent dependency applicability investigation, not an exhaustive security audit. No production change. Installed package reads do not prove loaded PM2 bytes.",
+  "sources": [
+    {
+      "path": "package.json",
+      "bytes": 3014,
+      "sha256": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d",
+      "coverage": "Parsed all declared dependency groups; not a complete script review.",
+      "head_sha256": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d",
+      "matches_head": true
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 331430,
+      "sha256": "0bd70005735e5846df29bcba0d2d8b88ab568caf1294c2e617a692bd139189ad",
+      "coverage": "Parsed complete package/version inventory; not a complete audit of 713 packages.",
+      "head_sha256": "0bd70005735e5846df29bcba0d2d8b88ab568caf1294c2e617a692bd139189ad",
+      "matches_head": true
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "bytes": 97289,
+      "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "coverage": "Targeted reads 1210-1262 and 1860-1955; searches for import, socket creation, authentication, close, payload and ping handling. Not a full application audit.",
+      "head_sha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+      "matches_head": false
+    },
+    {
+      "path": "brokers/AlpacaAdapter.js",
+      "bytes": 61647,
+      "sha256": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+      "coverage": "Targeted reads 30-100 and 400-535; axios/header/close searches. Other methods not fully read in this dependency review.",
+      "head_sha256": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+      "matches_head": true
+    },
+    {
+      "path": "core/TRAIWebContext.js",
+      "bytes": 11177,
+      "sha256": "001d8c6ce77fdd352adebed714f5d8e0f003c8c871de00ea602cc18b532d81d8",
+      "coverage": "Search only; no complete review.",
+      "head_sha256": "001d8c6ce77fdd352adebed714f5d8e0f003c8c871de00ea602cc18b532d81d8",
+      "matches_head": true
+    },
+    {
+      "path": "core/WebSocketManager.js",
+      "bytes": 19913,
+      "sha256": "318df3b733589c19862a36edd4e19189120e780e88ae8b8b8fe1a8777df7e98b",
+      "coverage": "Import and close-site search only.",
+      "head_sha256": "318df3b733589c19862a36edd4e19189120e780e88ae8b8b8fe1a8777df7e98b",
+      "matches_head": true
+    },
+    {
+      "path": "brokers/KrakenIBrokerAdapter.js",
+      "bytes": 20012,
+      "sha256": "8f7f045d5d7e6ec24088dc696601c8ee41522839878c3d3e7f6d9166262e6a52",
+      "coverage": "Import and close-site search only.",
+      "head_sha256": "8f7f045d5d7e6ec24088dc696601c8ee41522839878c3d3e7f6d9166262e6a52",
+      "matches_head": true
+    },
+    {
+      "path": "kraken_adapter_simple.js",
+      "bytes": 57523,
+      "sha256": "4078a049b53a52ec7b235dacf857b47ca92ef5bcff5d3617fb566cd25e7fc5bf",
+      "coverage": "Axios/close-site search only.",
+      "head_sha256": "4078a049b53a52ec7b235dacf857b47ca92ef5bcff5d3617fb566cd25e7fc5bf",
+      "matches_head": true
+    },
+    {
+      "path": "node_modules/ws/lib/websocket.js",
+      "bytes": 36463,
+      "sha256": "ea50fd045185975e0e572637cd96fa065a7e988a1d1c890d18002c75a8a253b9",
+      "coverage": "Targeted 1210-1240 plus automatic-pong/import/config searches.",
+      "head_sha256": null,
+      "matches_head": null
+    },
+    {
+      "path": "node_modules/ws/lib/websocket-server.js",
+      "bytes": 16393,
+      "sha256": "fe8a410e89325608dc94d09778a2650bf041b9b7f5dff61d5005ea111e09a508",
+      "coverage": "Targeted 58-86 plus options/upgrade searches.",
+      "head_sha256": null,
+      "matches_head": null
+    },
+    {
+      "path": "node_modules/ws/lib/receiver.js",
+      "bytes": 16460,
+      "sha256": "7b9f6afc1fffb5c98d768d7d3d6fc1b709f28b45c6ae2682ff255075394323d9",
+      "coverage": "Targeted 480-570 plus payload/fragment/ping searches.",
+      "head_sha256": null,
+      "matches_head": null
+    }
+  ],
+  "versions": [
+    {
+      "name": "axios",
+      "lock_version": "1.13.6",
+      "installed_version": "1.13.6",
+      "installed_manifest_sha256": "104413d1400cbeb96381c962ce88a37654c0bd642040e6706c1f605656fe0a02"
+    },
+    {
+      "name": "express",
+      "lock_version": "4.22.1",
+      "installed_version": "4.22.1",
+      "installed_manifest_sha256": "c8c3c3159737c9747b5f77f0a5312a890a416563250cf5a12e3d09032f02e91b"
+    },
+    {
+      "name": "ws",
+      "lock_version": "8.18.3",
+      "installed_version": "8.18.3",
+      "installed_manifest_sha256": "aaedef2a72b60db8fb36d9b46c48d44986051785a2b6450c62994603c85dd959"
+    },
+    {
+      "name": "body-parser",
+      "lock_version": "1.20.4",
+      "installed_version": "1.20.4",
+      "installed_manifest_sha256": "7809b7346fa45cb942a012e9b006b735014d09242eeb47056520aab90d210121"
+    },
+    {
+      "name": "qs",
+      "lock_version": "6.14.2",
+      "installed_version": "6.14.2",
+      "installed_manifest_sha256": "044da82330f7dd2c812f511288fe99e5a4d908ca8a6881583822114a119e6a64"
+    },
+    {
+      "name": "path-to-regexp",
+      "lock_version": "0.1.12",
+      "installed_version": "0.1.12",
+      "installed_manifest_sha256": "39441795d309275bbe74b5836e34e6ab41feb31d74d37d54fca1090339fe6425"
+    },
+    {
+      "name": "form-data",
+      "lock_version": "4.0.5",
+      "installed_version": "4.0.5",
+      "installed_manifest_sha256": "5aa0a49ad333a05776c6c236fed575c73ec2290dd4204d3d79e749281baa8787"
+    }
+  ]
+}

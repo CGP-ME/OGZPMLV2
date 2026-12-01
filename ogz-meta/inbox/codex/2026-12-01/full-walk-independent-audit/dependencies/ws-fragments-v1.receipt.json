@@ -1,0 +1,22 @@
+{
+  "recorded_at_utc": "2026-12-01T02:52:24.148072+00:00",
+  "command": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/dependencies/fixtures/ws-fragments-v1.cjs -- node ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/dependencies/fixtures/ws-fragments-v1.cjs",
+  "fixture_sha256": "8537a4e4923c2c22f99a7b35e655aaaae7a930cdc7780155a35534ef10c059f6",
+  "exit_code": 0,
+  "tool_chunk_id": "ec38d3",
+  "wall_time_seconds": 0.455946035,
+  "output_capture": "Complete combined output returned by exec_command; stdout and stderr were not separately tagged.",
+  "complete_output": "[helper isolation] disposable source snapshot; host runtime, credentials and network excluded\n{\"scenario\":\"bounded-incomplete-fragment-retention\",\"wsVersion\":\"8.18.3\",\"configuredMaxPayloadBytes\":1024,\"inputPayloadBytes\":512,\"retainedPayloadBytes\":512,\"retainedFragmentObjects\":512,\"completedMessages\":0,\"proves\":\"The installed receiver retains one object per unfinished fragment before an application message event.\",\"doesNotProve\":\"No exhaustion, process termination, network exposure, production server activation or complete application authentication scenario was tested.\"}\n",
+  "observation": {
+    "scenario": "bounded-incomplete-fragment-retention",
+    "wsVersion": "8.18.3",
+    "configuredMaxPayloadBytes": 1024,
+    "inputPayloadBytes": 512,
+    "retainedPayloadBytes": 512,
+    "retainedFragmentObjects": 512,
+    "completedMessages": 0,
+    "proves": "The installed receiver retains one object per unfinished fragment before an application message event.",
+    "doesNotProve": "No exhaustion, process termination, network exposure, production server activation or complete application authentication scenario was tested."
+  },
+  "limitations": "No exhaustion, process termination, network exposure, production server activation or complete application authentication scenario was tested."
+}
