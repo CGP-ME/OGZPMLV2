@@ -1,3 +1,10 @@
+## 2026-12-01 — Refresh visible backtester status and classify alternate entry points
+
+- **Status:** moved saved profit factor (`975d51b2`), native matrix display (`0617b35d`) and CSV precision (`902042fd`) into the delivered register. Native multi-asset/frame replay, daily data ownership, tested matrix configuration identity and final acceptance remain explicitly open. The complete thirteen-topic walk coverage, including strategies, TRAI and learning, remains intact; the broader pair is not released.
+- **Trace:** aligned reader examined both retained alternate simulator files, their actual callers/results, canonical launchers, declared four services and named public routes. Neither alternate enters the inspected production-module replay/matrix chain. Both remain directly executable; a conditional shared-results-directory API route is documented. This is scoped source reachability, not proof they are absent from every manual/external deployment.
+- **Verification/review:** parent read the complete alternate report, checked producer/caller evidence and all sixteen pinned source hashes, and verified report/manifest hashes. Reviewed the complete status diff and local Markdown targets. No code probe, provider request, PM2/process inventory or runtime activation was performed for this prose-only delivery; Mercury is not required for documentation.
+- **Delivery:** one documentation update, detailed evidence and this entry; inherited source and changelog content preserved. No alternate engine deleted or silently made canonical. [Central index](ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/README.md), [alternate entry-point trace](ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-alternate-entrypoints/REPORT.md).
+
 ## 2026-12-01 — Preserve recorded financial precision in native backtest CSV
 
 - **Problem:** native CSV rounded prices, P&L and balances before export. Importing the eleven recorded closes changed total net P&L from $44.19337604834993 to $44.20; independent sub-cent controls also turned one win and one loss into two zero-valued losses and erased the finite profit factor.

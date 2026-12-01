@@ -1,0 +1,526 @@
+{
+  "createdUtc": "2026-12-01T13:13:05.534613+00:00",
+  "scope": "Bounded static alternate-entrypoint reachability trace; no tests, runtime inspection or application execution.",
+  "sourceCommit": "975d51b2f7908a06a39bf75270cc774cd27d137a",
+  "sourceTree": "f4090df44457e140072886a62489148a9295d454",
+  "governing": [
+    {
+      "path": "AGENTS.md",
+      "acceptedSha256": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e",
+      "currentSha256": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e",
+      "matches": true
+    },
+    {
+      "path": "ogz-meta/AGENTS.md",
+      "acceptedSha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+      "currentSha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+      "matches": true
+    },
+    {
+      "path": "ogz-meta/Alignment/README.md",
+      "acceptedSha256": "191391b82c7c5711cef7a2e443c64fc4e54b13258b4a7c736af2f82126cb7d15",
+      "currentSha256": "191391b82c7c5711cef7a2e443c64fc4e54b13258b4a7c736af2f82126cb7d15",
+      "matches": true
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-DOCTRINE-FABLE-LANE.md",
+      "acceptedSha256": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209",
+      "currentSha256": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209",
+      "matches": true
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-RULINGS.md",
+      "acceptedSha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2",
+      "currentSha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2",
+      "matches": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/README.md",
+      "acceptedSha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a",
+      "currentSha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a",
+      "matches": true
+    },
+    {
+      "path": "mercury.ignore",
+      "acceptedSha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840",
+      "currentSha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840",
+      "matches": true
+    },
+    {
+      "path": "ogz-meta/ROUTING.md",
+      "acceptedSha256": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647",
+      "currentSha256": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647",
+      "matches": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-backtester/PAIR-PROMPT.md",
+      "acceptedSha256": "c37c38135c8347602efa3e82436ad712e82d6b9a8b9f5afd2d57ec01bf331695",
+      "currentSha256": "c37c38135c8347602efa3e82436ad712e82d6b9a8b9f5afd2d57ec01bf331695",
+      "matches": true
+    },
+    {
+      "path": "ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md",
+      "acceptedSha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+      "currentSha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+      "matches": true
+    }
+  ],
+  "sources": [
+    {
+      "path": "backtest/backtest-api.js",
+      "blob": "a5b9afc97d1093248afca32f82c05ed373635cf0",
+      "sha256": "42e709f3f9daabdb8bbdbc52bc44f490d7065f64c57879d9c2f8a6548be27b97",
+      "bytes": 21974,
+      "lines": 798,
+      "displayedReadRanges": [
+        [
+          1,
+          798
+        ]
+      ],
+      "additionalScope": "Named-identifier/route grep where applicable; not every entire dependency file was read.",
+      "workingFileMatchesCommitted": true,
+      "workingSha256": "42e709f3f9daabdb8bbdbc52bc44f490d7065f64c57879d9c2f8a6548be27b97"
+    },
+    {
+      "path": "backtest/OptimizedBacktestEngine.js",
+      "blob": "3ff05c472289ffcf4d54330730baef17093c686d",
+      "sha256": "054de1f67f48ecf5a29b202370fb89e0593cb0a6a219114eef32fa075d6d4199",
+      "bytes": 13353,
+      "lines": 386,
+      "displayedReadRanges": [
+        [
+          1,
+          386
+        ]
+      ],
+      "additionalScope": "Named-identifier/route grep where applicable; not every entire dependency file was read.",
+      "workingFileMatchesCommitted": true,
+      "workingSha256": "054de1f67f48ecf5a29b202370fb89e0593cb0a6a219114eef32fa075d6d4199"
+    },
+    {
+      "path": "package.json",
+      "blob": "6cd9347a240ff18f65aec9ebeef8f1bd3a277281",
+      "sha256": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d",
+      "bytes": 3014,
+      "lines": 85,
+      "displayedReadRanges": [
+        [
+          1,
+          85
+        ]
+      ],
+      "additionalScope": "Named-identifier/route grep where applicable; not every entire dependency file was read.",
+      "workingFileMatchesCommitted": true,
+      "workingSha256": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d"
+    },
+    {
+      "path": "ecosystem.config.js",
+      "blob": "4dd676ffbf2e6c53ec66669722a60bb7ba7b4cbe",
+      "sha256": "26a2a68118ea16c2e3c06b75b51c3aed1fe89fc56fcb0912e5095fea9716b555",
+      "bytes": 4560,
+      "lines": 103,
+      "displayedReadRanges": [
+        [
+          1,
+          103
+        ]
+      ],
+      "additionalScope": "Named-identifier/route grep where applicable; not every entire dependency file was read.",
+      "workingFileMatchesCommitted": true,
+      "workingSha256": "26a2a68118ea16c2e3c06b75b51c3aed1fe89fc56fcb0912e5095fea9716b555"
+    },
+    {
+      "path": "start-ogzprime.sh",
+      "blob": "fc33c21bf8751e5f95f672540e4c23897b06a942",
+      "sha256": "d4af8a3e48dbd13a18b79f022ede0f7dbbb237d36339d3259675999d4cbded1c",
+      "bytes": 2033,
+      "lines": 49,
+      "displayedReadRanges": [
+        [
+          1,
+          49
+        ]
+      ],
+      "additionalScope": "Named-identifier/route grep where applicable; not every entire dependency file was read.",
+      "workingFileMatchesCommitted": true,
+      "workingSha256": "d4af8a3e48dbd13a18b79f022ede0f7dbbb237d36339d3259675999d4cbded1c"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "blob": "1d74c9acd830cbff8914eaf5cf39092309e69188",
+      "sha256": "d8b46386f3963305367b032e5eeb24c60e2fb4c3fb8bdc7c04b96e2e3948c437",
+      "bytes": 191069,
+      "lines": 4054,
+      "displayedReadRanges": [
+        [
+          368,
+          368
+        ],
+        [
+          1461,
+          1512
+        ],
+        [
+          2074,
+          2089
+        ],
+        [
+          3634,
+          3672
+        ],
+        [
+          4029,
+          4047
+        ]
+      ],
+      "additionalScope": "Named-identifier/route grep where applicable; not every entire dependency file was read.",
+      "workingFileMatchesCommitted": true,
+      "workingSha256": "d8b46386f3963305367b032e5eeb24c60e2fb4c3fb8bdc7c04b96e2e3948c437"
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "blob": "0c36c445354ee7d1dd88427a8e5d08a7bcd67461",
+      "sha256": "2d9ee034496f7bc571f0f2f9f876c068e3207650e722e94e6d38c8564d3ec24f",
+      "bytes": 36439,
+      "lines": 742,
+      "displayedReadRanges": [
+        [
+          389,
+          422
+        ]
+      ],
+      "additionalScope": "Named-identifier/route grep where applicable; not every entire dependency file was read.",
+      "workingFileMatchesCommitted": true,
+      "workingSha256": "2d9ee034496f7bc571f0f2f9f876c068e3207650e722e94e6d38c8564d3ec24f"
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "blob": "e713f6561bf248dc629fe3df709bd44b535c1c7c",
+      "sha256": "7b282ded9859dfe5f974f622b80b0ef2ea6de6f972a5974b08e9d420638b0c08",
+      "bytes": 47930,
+      "lines": 1154,
+      "displayedReadRanges": [
+        [
+          72,
+          80
+        ],
+        [
+          540,
+          574
+        ],
+        [
+          633,
+          698
+        ]
+      ],
+      "additionalScope": "Named-identifier/route grep where applicable; not every entire dependency file was read.",
+      "workingFileMatchesCommitted": true,
+      "workingSha256": "7b282ded9859dfe5f974f622b80b0ef2ea6de6f972a5974b08e9d420638b0c08"
+    },
+    {
+      "path": "tools/single-backtest.js",
+      "blob": "ef5644f83a339cdbc489e818461129375291f0ed",
+      "sha256": "70330b0565221ac268e2072f02ccf9f0f1753cffc40f5a5aed5dda2a28e5c494",
+      "bytes": 5755,
+      "lines": 187,
+      "displayedReadRanges": [
+        [
+          1,
+          24
+        ],
+        [
+          138,
+          181
+        ]
+      ],
+      "additionalScope": "Named-identifier/route grep where applicable; not every entire dependency file was read.",
+      "workingFileMatchesCommitted": true,
+      "workingSha256": "70330b0565221ac268e2072f02ccf9f0f1753cffc40f5a5aed5dda2a28e5c494"
+    },
+    {
+      "path": "tools/parallel-backtest.js",
+      "blob": "3cc1d01108251d55d6778a42f684ed89dbbad202",
+      "sha256": "289d3d3275affe58ff3e9b54e73a1cc6fa9e80b78ad8dd6dcdfb99950c145af4",
+      "bytes": 35485,
+      "lines": 852,
+      "displayedReadRanges": [
+        [
+          62,
+          62
+        ],
+        [
+          377,
+          377
+        ]
+      ],
+      "additionalScope": "Named-identifier/route grep where applicable; not every entire dependency file was read.",
+      "workingFileMatchesCommitted": true,
+      "workingSha256": "289d3d3275affe58ff3e9b54e73a1cc6fa9e80b78ad8dd6dcdfb99950c145af4"
+    },
+    {
+      "path": "tools/grid-search-confidence.js",
+      "blob": "a949fe6f973d82cafc30a061a2d9d5dc7001da99",
+      "sha256": "82ef627be966e672db8d113937fa5dac59b648e16b9bcf600fac09c12dabc3d7",
+      "bytes": 10239,
+      "lines": 261,
+      "displayedReadRanges": [
+        [
+          69,
+          69
+        ]
+      ],
+      "additionalScope": "Named-identifier/route grep where applicable; not every entire dependency file was read.",
+      "workingFileMatchesCommitted": true,
+      "workingSha256": "82ef627be966e672db8d113937fa5dac59b648e16b9bcf600fac09c12dabc3d7"
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "blob": "8d144d831f86fe5a8f6063f15f2e909ef2213b85",
+      "sha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+      "bytes": 97137,
+      "lines": 2389,
+      "displayedReadRanges": [
+        [
+          200,
+          335
+        ]
+      ],
+      "additionalScope": "Named-identifier/route grep where applicable; not every entire dependency file was read.",
+      "workingFileMatchesCommitted": false,
+      "workingSha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159"
+    },
+    {
+      "path": "public/command-center.html",
+      "blob": "c7cdf65a44ad19be1f59b5f9efaf6baef2a93900",
+      "sha256": "8456ad85e095e3166079615b7858ef60492617f70fe6d42153695afb3817a2a5",
+      "bytes": 46171,
+      "lines": 774,
+      "displayedReadRanges": [
+        [
+          187,
+          220
+        ],
+        [
+          705,
+          751
+        ]
+      ],
+      "additionalScope": "Named-identifier/route grep where applicable; not every entire dependency file was read.",
+      "workingFileMatchesCommitted": true,
+      "workingSha256": "8456ad85e095e3166079615b7858ef60492617f70fe6d42153695afb3817a2a5"
+    },
+    {
+      "path": "public/index.html",
+      "blob": "c0b1973a9814115a8f05b96c598fa21db062e4e9",
+      "sha256": "9e8938d7f4c92577d7ddbdf581b5b474a169677d44024986a093cf3ea92981b5",
+      "bytes": 24758,
+      "lines": 286,
+      "displayedReadRanges": [
+        [
+          88,
+          88
+        ],
+        [
+          206,
+          206
+        ]
+      ],
+      "additionalScope": "Named-identifier/route grep where applicable; not every entire dependency file was read.",
+      "workingFileMatchesCommitted": true,
+      "workingSha256": "9e8938d7f4c92577d7ddbdf581b5b474a169677d44024986a093cf3ea92981b5"
+    },
+    {
+      "path": "public/features.html",
+      "blob": "e65d0c6af826ea88322429275d6f9751782c132b",
+      "sha256": "a3d6cc09451c88195cfe26f73810f30359ba35d41a53e9e98370a87b12c616a5",
+      "bytes": 29023,
+      "lines": 302,
+      "displayedReadRanges": [
+        [
+          215,
+          215
+        ],
+        [
+          291,
+          291
+        ]
+      ],
+      "additionalScope": "Named-identifier/route grep where applicable; not every entire dependency file was read.",
+      "workingFileMatchesCommitted": true,
+      "workingSha256": "a3d6cc09451c88195cfe26f73810f30359ba35d41a53e9e98370a87b12c616a5"
+    },
+    {
+      "path": "public/learn/backtest-crypto-strategy-real-fees.html",
+      "blob": "766dfb97c48f51dcb032d48d7c1bd645d249ffe2",
+      "sha256": "14c54d9ea1548973cd95c95bebec6e9552152668219af26cb63f8c34fe178505",
+      "bytes": 13836,
+      "lines": 129,
+      "displayedReadRanges": [
+        [
+          8,
+          8
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          20,
+          20
+        ]
+      ],
+      "additionalScope": "Named-identifier/route grep where applicable; not every entire dependency file was read.",
+      "workingFileMatchesCommitted": true,
+      "workingSha256": "14c54d9ea1548973cd95c95bebec6e9552152668219af26cb63f8c34fe178505"
+    }
+  ],
+  "searches": [
+    {
+      "label": "module-and-environment-callers",
+      "command": [
+        "git",
+        "grep",
+        "-n",
+        "-i",
+        "-E",
+        "OptimizedBacktestEngine|backtest-api|BACKTEST_PORT",
+        "975d51b2f7908a06a39bf75270cc774cd27d137a",
+        "--",
+        "*.js",
+        "*.cjs",
+        "*.mjs",
+        "*.ts",
+        "*.tsx",
+        "*.jsx",
+        "*.html",
+        "*.sh",
+        "*.py",
+        "*.json",
+        "*.yaml",
+        "*.yml",
+        "*.service",
+        "*.conf",
+        "Dockerfile*",
+        ":(exclude)ogz-meta/**",
+        ":(exclude)data/**",
+        ":(exclude)backtest/results/**",
+        ":(exclude)package-lock.json",
+        ":(exclude)yarn.lock"
+      ],
+      "exitCode": 0,
+      "stdout": "975d51b2f7908a06a39bf75270cc774cd27d137a:backtest/OptimizedBacktestEngine.js:14:class OptimizedBacktestEngine {\n975d51b2f7908a06a39bf75270cc774cd27d137a:backtest/OptimizedBacktestEngine.js:359:module.exports = OptimizedBacktestEngine;\n975d51b2f7908a06a39bf75270cc774cd27d137a:backtest/OptimizedBacktestEngine.js:372:            const engine = new OptimizedBacktestEngine(tier);\n975d51b2f7908a06a39bf75270cc774cd27d137a:backtest/backtest-api.js:31:const PORT = process.env.BACKTEST_PORT || 3011;\n",
+      "stderr": ""
+    },
+    {
+      "label": "named-api-routes",
+      "command": [
+        "git",
+        "grep",
+        "-n",
+        "-i",
+        "-E",
+        "/api/backtest/",
+        "975d51b2f7908a06a39bf75270cc774cd27d137a",
+        "--",
+        "*.js",
+        "*.cjs",
+        "*.mjs",
+        "*.ts",
+        "*.tsx",
+        "*.jsx",
+        "*.html",
+        "*.sh",
+        "*.py",
+        "*.json",
+        "*.yaml",
+        "*.yml",
+        "*.service",
+        "*.conf",
+        "Dockerfile*",
+        ":(exclude)ogz-meta/**",
+        ":(exclude)data/**",
+        ":(exclude)backtest/results/**",
+        ":(exclude)package-lock.json",
+        ":(exclude)yarn.lock"
+      ],
+      "exitCode": 0,
+      "stdout": "975d51b2f7908a06a39bf75270cc774cd27d137a:backtest/backtest-api.js:7: * - POST /api/backtest/run - Run single backtest with params\n975d51b2f7908a06a39bf75270cc774cd27d137a:backtest/backtest-api.js:8: * - POST /api/backtest/optimize - Run optimization grid search\n975d51b2f7908a06a39bf75270cc774cd27d137a:backtest/backtest-api.js:9: * - GET /api/backtest/results/:id - Get backtest results\n975d51b2f7908a06a39bf75270cc774cd27d137a:backtest/backtest-api.js:10: * - GET /api/backtest/list - List all backtest runs\n975d51b2f7908a06a39bf75270cc774cd27d137a:backtest/backtest-api.js:11: * - GET /api/backtest/best - Get best performing parameters\n975d51b2f7908a06a39bf75270cc774cd27d137a:backtest/backtest-api.js:392: * POST /api/backtest/run\n975d51b2f7908a06a39bf75270cc774cd27d137a:backtest/backtest-api.js:395:app.post('/api/backtest/run', async (req, res) => {\n975d51b2f7908a06a39bf75270cc774cd27d137a:backtest/backtest-api.js:420: * POST /api/backtest/optimize\n975d51b2f7908a06a39bf75270cc774cd27d137a:backtest/backtest-api.js:423:app.post('/api/backtest/optimize', async (req, res) => {\n975d51b2f7908a06a39bf75270cc774cd27d137a:backtest/backtest-api.js:559: * GET /api/backtest/results/:id\n975d51b2f7908a06a39bf75270cc774cd27d137a:backtest/backtest-api.js:562:app.get('/api/backtest/results/:id', async (req, res) => {\n975d51b2f7908a06a39bf75270cc774cd27d137a:backtest/backtest-api.js:603: * GET /api/backtest/list\n975d51b2f7908a06a39bf75270cc774cd27d137a:backtest/backtest-api.js:606:app.get('/api/backtest/list', async (req, res) => {\n975d51b2f7908a06a39bf75270cc774cd27d137a:backtest/backtest-api.js:629: * GET /api/backtest/best\n975d51b2f7908a06a39bf75270cc774cd27d137a:backtest/backtest-api.js:632:app.get('/api/backtest/best', async (req, res) => {\n975d51b2f7908a06a39bf75270cc774cd27d137a:backtest/backtest-api.js:658: * GET /api/backtest/presets\n975d51b2f7908a06a39bf75270cc774cd27d137a:backtest/backtest-api.js:661:app.get('/api/backtest/presets', (req, res) => {\n975d51b2f7908a06a39bf75270cc774cd27d137a:backtest/backtest-api.js:723:                <span class=\"path\">/api/backtest/run</span>\n975d51b2f7908a06a39bf75270cc774cd27d137a:backtest/backtest-api.js:729:                <span class=\"path\">/api/backtest/optimize</span>\n975d51b2f7908a06a39bf75270cc774cd27d137a:backtest/backtest-api.js:735:                <span class=\"path\">/api/backtest/results/:id</span>\n975d51b2f7908a06a39bf75270cc774cd27d137a:backtest/backtest-api.js:741:                <span class=\"path\">/api/backtest/list</span>\n975d51b2f7908a06a39bf75270cc774cd27d137a:backtest/backtest-api.js:747:                <span class=\"path\">/api/backtest/best</span>\n975d51b2f7908a06a39bf75270cc774cd27d137a:backtest/backtest-api.js:753:                <span class=\"path\">/api/backtest/presets</span>\n",
+      "stderr": ""
+    },
+    {
+      "label": "engine-result-filenames",
+      "command": [
+        "git",
+        "grep",
+        "-n",
+        "-i",
+        "-E",
+        "optimized-.*json|all-results-.*json",
+        "975d51b2f7908a06a39bf75270cc774cd27d137a",
+        "--",
+        "*.js",
+        "*.cjs",
+        "*.mjs",
+        "*.ts",
+        "*.tsx",
+        "*.jsx",
+        "*.html",
+        "*.sh",
+        "*.py",
+        "*.json",
+        "*.yaml",
+        "*.yml",
+        "*.service",
+        "*.conf",
+        "Dockerfile*",
+        ":(exclude)ogz-meta/**",
+        ":(exclude)data/**",
+        ":(exclude)backtest/results/**",
+        ":(exclude)package-lock.json",
+        ":(exclude)yarn.lock"
+      ],
+      "exitCode": 0,
+      "stdout": "975d51b2f7908a06a39bf75270cc774cd27d137a:backtest/OptimizedBacktestEngine.js:338:                path.join(resultsDir, `optimized-${this.tier}-${timestamp}.json`),\n975d51b2f7908a06a39bf75270cc774cd27d137a:backtest/OptimizedBacktestEngine.js:352:            path.join(resultsDir, `all-results-${this.tier}-${timestamp}.json`),\n",
+      "stderr": ""
+    }
+  ],
+  "namedPublicFiles": [
+    "public/command-center.html",
+    "public/learn/backtest-crypto-strategy-real-fees.html"
+  ],
+  "searchLimits": [
+    "Tracked code/config extensions and named identifiers only; no numeric-port search.",
+    "No data/result-file contents inspected; ls-tree revealed two tracked backtest/results filenames only.",
+    "No process/PM2/socket/HTTP/deployed-proxy inspection. No dynamic/untracked/external invocation exclusion proof."
+  ],
+  "displayRecovery": "Combined tool output clipped backtest-api.js 601-691; recovered with a separate complete 601-694 display. Both target source files were read completely.",
+  "readCommandFailure": {
+    "stage": "Source display only",
+    "error": "SyntaxError: unmatched parenthesis in a Python print statement; corrected and the requested lines read.",
+    "applicationExecutionOrMutation": false,
+    "additionalDiagnostic": "The Python apport exception hook also printed FileNotFoundError for /opt/ogzprime/OGZPMLV2/-. No application process was involved."
+  },
+  "custody": {
+    "startHead": "975d51b2f7908a06a39bf75270cc774cd27d137a",
+    "startBranch": "codex/archive-legacy-env",
+    "startStaged": "",
+    "endHead": "975d51b2f7908a06a39bf75270cc774cd27d137a",
+    "branch": "codex/archive-legacy-env",
+    "staged": "",
+    "trackedStatus": "## codex/archive-legacy-env...origin/codex/archive-legacy-env\n M CHANGELOG.md\n M config/internals.json\n M config/settings.json\n M core/ExitContractManager.js\n M core/OrderExecutor.js\n M core/StateManager.js\n M core/StrategyOrchestrator.js\n M core/TradingLoop.js\n M core/dto/DecisionLedgerSchema.js\n M foundation/ConfigLoader.js\n M modules/DonchianBreakout.js\n M modules/EMATrendRetest.js\n M modules/PropSafeEMAPullback.js\n M modules/RSI2MeanReversion.js\n M modules/TimeSeriesMomentum.js\n M ogzprime-ssl-server.js\n M test/mercury-astra-challenger.test.js\n M test/session-router-fail-safe.test.js\n M test/trade-replay-capture-contract.test.js\n M trai_brain/mercury-bridge/react-loop.js\n",
+    "endIndexSha256": "ffa6ea86d617166d22cb27cf2a29818e0ac5ddc8d881f99dbc4cebb82747387f",
+    "startIndexHashCaptured": false,
+    "authorWrites": [
+      "REPORT.md",
+      "SOURCE-MANIFEST.json"
+    ],
+    "productionIndexRuntimeOrProviderActions": false,
+    "sourceHeadDrift": ""
+  },
+  "report": {
+    "path": "REPORT.md",
+    "sha256": "fd3fb781de3df757836b9caa645c0db2d5057a53bec4e5a554e25a9e6f0891f1",
+    "bytes": 7743
+  }
+}
