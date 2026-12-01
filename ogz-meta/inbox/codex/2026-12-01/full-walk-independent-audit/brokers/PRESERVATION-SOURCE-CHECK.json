@@ -1,0 +1,156 @@
+{
+  "purpose": "Preservation identity check only; not resumed source investigation or verification of all findings",
+  "checkedUTC": "2026-12-01",
+  "rows": [
+    {
+      "path": "brokers/AlpacaAdapter.js",
+      "recordedSha256": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+      "currentSha256": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+      "status": "match"
+    },
+    {
+      "path": "brokers/BinanceAdapter.js",
+      "recordedSha256": "17e49eb1b427a9e01e4218d7d2fee497ddf98199fa8b13964a37160da1c23ec5",
+      "currentSha256": "17e49eb1b427a9e01e4218d7d2fee497ddf98199fa8b13964a37160da1c23ec5",
+      "status": "match"
+    },
+    {
+      "path": "brokers/BrokerFactory.js",
+      "recordedSha256": "3a5172db5d0b5b6deab3aedc494d6d289038a39b1ef5c6dc44015e582f988e6c",
+      "currentSha256": "3a5172db5d0b5b6deab3aedc494d6d289038a39b1ef5c6dc44015e582f988e6c",
+      "status": "match"
+    },
+    {
+      "path": "brokers/BrokerRegistry.js",
+      "recordedSha256": "2533590a406e3cc1572e4dc7734e9d1502a5c23bdaa658ad326e1e74ff5d5da2",
+      "currentSha256": "2533590a406e3cc1572e4dc7734e9d1502a5c23bdaa658ad326e1e74ff5d5da2",
+      "status": "match"
+    },
+    {
+      "path": "brokers/CMEAdapter.js",
+      "recordedSha256": "7ecdaa48c48771b98ccd06fd6b4b013e13af9764a38bb7a24b6a1f42c6b641c4",
+      "currentSha256": "7ecdaa48c48771b98ccd06fd6b4b013e13af9764a38bb7a24b6a1f42c6b641c4",
+      "status": "match"
+    },
+    {
+      "path": "brokers/CoinbaseAdapter.js",
+      "recordedSha256": "215001f1479be30eeec43cc7507812ece939d77a91f6914ba1a29dd367ba7f79",
+      "currentSha256": "215001f1479be30eeec43cc7507812ece939d77a91f6914ba1a29dd367ba7f79",
+      "status": "match"
+    },
+    {
+      "path": "brokers/GeminiAdapter.js",
+      "recordedSha256": "311c25bb5733ab2fd9a0a7523b0b1eb69232c912b37a2ce4bd169f539bb5e72f",
+      "currentSha256": "311c25bb5733ab2fd9a0a7523b0b1eb69232c912b37a2ce4bd169f539bb5e72f",
+      "status": "match"
+    },
+    {
+      "path": "brokers/IBrokerAdapter.js",
+      "recordedSha256": "ee21c31e3f6a11915ad9a5430fe0b906f4f09bff4dad6f4a46a07783e2cae0cb",
+      "currentSha256": "ee21c31e3f6a11915ad9a5430fe0b906f4f09bff4dad6f4a46a07783e2cae0cb",
+      "status": "match"
+    },
+    {
+      "path": "brokers/InteractiveBrokersAdapter.js",
+      "recordedSha256": "1f52939cac50fd97bb3b552b14b8cdae86bd198aa5e749113799f4c41f9c9f60",
+      "currentSha256": "1f52939cac50fd97bb3b552b14b8cdae86bd198aa5e749113799f4c41f9c9f60",
+      "status": "match"
+    },
+    {
+      "path": "brokers/KrakenIBrokerAdapter.js",
+      "recordedSha256": "8f7f045d5d7e6ec24088dc696601c8ee41522839878c3d3e7f6d9166262e6a52",
+      "currentSha256": "8f7f045d5d7e6ec24088dc696601c8ee41522839878c3d3e7f6d9166262e6a52",
+      "status": "match"
+    },
+    {
+      "path": "brokers/OandaAdapter.js",
+      "recordedSha256": "40a7f2aeb10136df153878c362750e0be14c3878eca50491cfdffa7c6ff6cdef",
+      "currentSha256": "40a7f2aeb10136df153878c362750e0be14c3878eca50491cfdffa7c6ff6cdef",
+      "status": "match"
+    },
+    {
+      "path": "brokers/SchwabAdapter.js",
+      "recordedSha256": "14e79b0cad51bf7d8bfcc0afa70973cfb207f9fa350c383c990de52f9a890675",
+      "currentSha256": "14e79b0cad51bf7d8bfcc0afa70973cfb207f9fa350c383c990de52f9a890675",
+      "status": "match"
+    },
+    {
+      "path": "brokers/TastyworksAdapter.js",
+      "recordedSha256": "ac3dc2a9e570c1d2caa4d979dc1eae701213a44bd8f635e35d7d32d4454c929c",
+      "currentSha256": "ac3dc2a9e570c1d2caa4d979dc1eae701213a44bd8f635e35d7d32d4454c929c",
+      "status": "match"
+    },
+    {
+      "path": "brokers/UpholdAdapter.js",
+      "recordedSha256": "2aa1dd1a15ad1b7caad99e50c31820e2163614c1fadccd1de9db02cb6d47bf87",
+      "currentSha256": "2aa1dd1a15ad1b7caad99e50c31820e2163614c1fadccd1de9db02cb6d47bf87",
+      "status": "match"
+    },
+    {
+      "path": "config/internals.json",
+      "recordedSha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "currentSha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "status": "match"
+    },
+    {
+      "path": "config/settings.json",
+      "recordedSha256": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae",
+      "currentSha256": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae",
+      "status": "match"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "recordedSha256": "599cc7a3badbff5c700a2be649cd1ae52b28f9119da579582326b70ff38a7e4b",
+      "currentSha256": "599cc7a3badbff5c700a2be649cd1ae52b28f9119da579582326b70ff38a7e4b",
+      "status": "match"
+    },
+    {
+      "path": "core/SessionRouter.js",
+      "recordedSha256": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563",
+      "currentSha256": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563",
+      "status": "match"
+    },
+    {
+      "path": "core/StateManager.js",
+      "recordedSha256": "94d1c878d1f1dc1e72f4474b344428faf405ac130aa88bb2022818b485a1fd28",
+      "currentSha256": "94d1c878d1f1dc1e72f4474b344428faf405ac130aa88bb2022818b485a1fd28",
+      "status": "match"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "recordedSha256": "b22380af3e28e1085a9dd490bed9fd6f201b46adb778408e2b312f806e98d200",
+      "currentSha256": "b22380af3e28e1085a9dd490bed9fd6f201b46adb778408e2b312f806e98d200",
+      "status": "match"
+    },
+    {
+      "path": "ecosystem.config.js",
+      "recordedSha256": "26a2a68118ea16c2e3c06b75b51c3aed1fe89fc56fcb0912e5095fea9716b555",
+      "currentSha256": "26a2a68118ea16c2e3c06b75b51c3aed1fe89fc56fcb0912e5095fea9716b555",
+      "status": "match"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "recordedSha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "currentSha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "status": "match"
+    },
+    {
+      "path": "kraken_adapter_simple.js",
+      "recordedSha256": "4078a049b53a52ec7b235dacf857b47ca92ef5bcff5d3617fb566cd25e7fc5bf",
+      "currentSha256": "4078a049b53a52ec7b235dacf857b47ca92ef5bcff5d3617fb566cd25e7fc5bf",
+      "status": "match"
+    },
+    {
+      "path": "package.json",
+      "recordedSha256": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d",
+      "currentSha256": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d",
+      "status": "match"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "recordedSha256": "d8b46386f3963305367b032e5eeb24c60e2fb4c3fb8bdc7c04b96e2e3948c437",
+      "currentSha256": "d8b46386f3963305367b032e5eeb24c60e2fb4c3fb8bdc7c04b96e2e3948c437",
+      "status": "match"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "proof": "isolated synthetic VM dependencies; no provider behavior claim",
+  "sourceHashes": {
+    "core/AssetRegistry.js": "cd3041e6ed5c8e23d9fae27fafc15cc33ee001c6972426a8bad862b13e92a0d7",
+    "brokers/KrakenIBrokerAdapter.js": "8f7f045d5d7e6ec24088dc696601c8ee41522839878c3d3e7f6d9166262e6a52",
+    "core/OrderRouter.js": "2413addbfeb41edce08d11096c5a98d1b08d4a389519c7195bd3b2259cb6bf2b",
+    "brokers/CMEAdapter.js": "7ecdaa48c48771b98ccd06fd6b4b013e13af9764a38bb7a24b6a1f42c6b641c4",
+    "brokers/SchwabAdapter.js": "14e79b0cad51bf7d8bfcc0afa70973cfb207f9fa350c383c990de52f9a890675",
+    "brokers/BinanceAdapter.js": "17e49eb1b427a9e01e4218d7d2fee497ddf98199fa8b13964a37160da1c23ec5",
+    "brokers/CoinbaseAdapter.js": "215001f1479be30eeec43cc7507812ece939d77a91f6914ba1a29dd367ba7f79",
+    "kraken_adapter_simple.js": "4078a049b53a52ec7b235dacf857b47ca92ef5bcff5d3617fb566cd25e7fc5bf"
+  },
+  "observations": [
+    {
+      "case": "Kraken inner connect false",
+      "connectResult": true,
+      "connectedEvents": 1,
+      "consequence": "Wrapper reports connected despite inner failure"
+    },
+    {
+      "case": "Kraken stale producer timestamp",
+      "health": {
+        "status": "HEALTHY",
+        "timestamp": 1796142333959,
+        "details": {
+          "broker": "kraken",
+          "wsReadyState": 1,
+          "connected": true,
+          "reconnectAttempts": 0,
+          "lastDataAt": 0,
+          "msSinceData": null,
+          "subscriptionCount": 0
+        },
+        "lastSuccessAt": 1796142333959,
+        "failureReason": null
+      }
+    },
+    {
+      "case": "Unconnected Kraken activated with open public socket",
+      "health": {
+        "status": "UNHEALTHY",
+        "timestamp": 1796142333960,
+        "details": {
+          "broker": "kraken",
+          "wsReadyState": 1,
+          "connected": false,
+          "reconnectAttempts": 0,
+          "lastDataAt": 0,
+          "msSinceData": null,
+          "subscriptionCount": 0
+        },
+        "lastSuccessAt": 0,
+        "failureReason": "connect() not yet succeeded"
+      }
+    },
+    {
+      "case": "Spot asset code versus requested market symbol",
+      "positionRead": {
+        "positions": [],
+        "brokerStatuses": [
+          {
+            "broker": "kraken",
+            "status": "complete",
+            "positionCount": 0
+          }
+        ],
+        "complete": true,
+        "unavailableBrokers": [],
+        "matchedAdapters": 1,
+        "scope": {
+          "symbols": [
+            "BTC-USD"
+          ],
+          "brokerNames": [
+            "kraken"
+          ]
+        }
+      }
+    },
+    {
+      "case": "Two accounts of same broker",
+      "aggregateAccount": "synthetic-B",
+      "tslaRouteAccount": "synthetic-A"
+    },
+    {
+      "case": "CME nominal successful order and fixed history without transport",
+      "cmeOrder": {
+        "orderId": "CME-1796142333969",
+        "status": "pending",
+        "symbol": "ES",
+        "side": "BUY",
+        "amount": 1,
+        "price": null
+      },
+      "cmeCandles": [
+        {
+          "t": 1796142333.969,
+          "o": 4500,
+          "h": 4510,
+          "l": 4495,
+          "c": 4505,
+          "v": 100000
+        }
+      ],
+      "providerCalls": 0
+    },
+    {
+      "case": "Schwab transport drops Location header",
+      "returnedOrderId": "1796142333973",
+      "suppliedBrokerOrderId": "real-order-17"
+    },
+    {
+      "case": "Binance cancel called with shared interface signature",
+      "symbol": "ORDER17",
+      "orderIdPresent": false
+    },
+    {
+      "case": "Coinbase candle subscription key differs from delivery key",
+      "callbacks": 0,
+      "registeredKeys": [
+        "candles-BTC-USD-1m"
+      ]
+    },
+    {
+      "case": "Kraken base rounding and client identity preserved; margin intent omitted",
+      "submitted": {
+        "endpoint": "/0/private/AddOrder",
+        "data": {
+          "pair": "XXBTZUSD",
+          "type": "sell",
+          "ordertype": "market",
+          "volume": "0.00123456",
+          "cl_ord_id": "synthetic-client"
+        }
+      }
+    },
+    {
+      "case": "Kraken target not connected before first order",
+      "uninitialized": {
+        "valid": false,
+        "errors": [
+          "Symbol BTC-USD not found in Kraken asset pairs"
+        ],
+        "symbol": "BTC-USD",
+        "quantity": null
+      }
+    }
+  ]
+}

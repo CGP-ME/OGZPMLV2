@@ -1,0 +1,72 @@
+{
+  "recordedUTC": "2026-12-01T16:44:43.958713+00:00",
+  "purpose": "Preserve incomplete paused broker research; no accepted whole-topic audit or provider certification",
+  "sourceHead": "c5dd78b395f2d69884e898322af07a6d221d8ade",
+  "files": [
+    {
+      "path": "ALIGNMENT-RECEIPT.md",
+      "bytes": 7521,
+      "sha256": "110c2878a01a17423c228a6fe6c5d68c5543bf6198686a0833b97a46fb89a63b"
+    },
+    {
+      "path": "PAUSED-HANDOFF.md",
+      "bytes": 13996,
+      "sha256": "a0143d870fbeae1ba8589af205084453a885819e733912ff9e84dd91116de3aa"
+    },
+    {
+      "path": "PRESERVATION-REVIEW.md",
+      "bytes": 2891,
+      "sha256": "f5fe1fce3a86bfaf018957331eeb844f5c587a9c8b656488160dfd36ab4468b1"
+    },
+    {
+      "path": "PRESERVATION-SOURCE-CHECK.json",
+      "bytes": 6693,
+      "sha256": "3790a40846ffb9993d65b8eb33092aa21b444b3b85035e04ca43561ac1273961"
+    },
+    {
+      "path": "READ-RANGES.jsonl",
+      "bytes": 107037,
+      "sha256": "0d1ab08b368e76cffe15a4da5fa42d4145d27aa152dc37e952a869a916fdeefb"
+    },
+    {
+      "path": "SOURCE-IDENTITY.json",
+      "bytes": 7746,
+      "sha256": "9a993cef6e48ec73f0413bae7869f1c85981d6cf85de7c32971c0b490da44f59"
+    },
+    {
+      "path": "TOPIC-INVENTORY.md",
+      "bytes": 2193,
+      "sha256": "cc6c1cd387db36a10c809f0eea9309fec3a8231db27e9a92e2f74a95327112b2"
+    },
+    {
+      "path": "attempt-1-contract-probe.stderr.txt",
+      "bytes": 934,
+      "sha256": "ee3a32be589250758b0470be603388e8480883ff2ea3a1a1a191559cd7d3433c"
+    },
+    {
+      "path": "attempt-1-contract-probe.stdout.json",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "contract-probe.stderr.txt",
+      "bytes": 94,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    },
+    {
+      "path": "contract-probe.stdout.json",
+      "bytes": 4371,
+      "sha256": "1599155f0f7e4a087734d9cd0c4d36cb8f7ca63e62c71544143a73d27b6fbf26"
+    },
+    {
+      "path": "fixtures/contract-probe.cjs",
+      "bytes": 8790,
+      "sha256": "96a51e0f82a7ae22c8a7358058995759535798b82047b05da43fccd0f58e7f87"
+    },
+    {
+      "path": "read_source.py",
+      "bytes": 2282,
+      "sha256": "9a67feba259fd6f55fe3ed4f5b42f7732e7726050a4893586498280dbf5f49ef"
+    }
+  ]
+}

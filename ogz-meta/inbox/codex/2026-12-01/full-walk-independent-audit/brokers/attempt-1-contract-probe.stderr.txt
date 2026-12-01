@@ -1,0 +1,13 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/brokers/fixtures/contract-probe.cjs:31
+    throw new Error('Unstubbed dependency: ' + name);
+    ^
+
+Error: Unstubbed dependency: ../foundation/MarketCalendar
+    at dependency (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/brokers/fixtures/contract-probe.cjs:31:11)
+    at brokers/SchwabAdapter.js:16:44
+    at Script.runInContext (node:vm:149:12)
+    at Script.runInNewContext (node:vm:154:17)
+    at Object.runInNewContext (node:vm:310:38)
+    at load (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/brokers/fixtures/contract-probe.cjs:37:6)
+    at main (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/brokers/fixtures/contract-probe.cjs:102:18)
