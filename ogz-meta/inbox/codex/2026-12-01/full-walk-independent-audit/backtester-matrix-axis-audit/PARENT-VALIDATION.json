@@ -1,0 +1,12 @@
+{
+  "atUtc": "2026-12-01T21:42:55.996519+00:00",
+  "archive": "EVIDENCE.tar.gz",
+  "sha256": "f7879998d7c6f7dd74ac05ea0cf0eae84f639cb620b9a6ef1431af35cf5deb90",
+  "bytes": 387740,
+  "members": 49,
+  "allMembersByteVerified": true,
+  "sourceCopiesVerifiedAgainstGit": 42,
+  "originalFrozenArtifactsVerified": 48,
+  "sourceCommit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+  "noExecution": true
+}

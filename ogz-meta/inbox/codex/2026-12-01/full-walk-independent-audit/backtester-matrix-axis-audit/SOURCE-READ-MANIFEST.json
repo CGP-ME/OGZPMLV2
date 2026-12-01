@@ -1,0 +1,1066 @@
+{
+  "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+  "source_tree": "22f5a3fa56b8b92047f338eb6f0f0fd295eb7f4b",
+  "source_mode": "git show from committed pin only; every snapshot byte-compared to git show before freeze",
+  "working_tree_not_evidence": true,
+  "inherited_changes_preserved": true,
+  "alignment_receipt": "ALIGNMENT-CONTINUITY.json",
+  "alignment_sha256": "169727f354abc48851d60592e8c74a5388c06d40eab35b25de9b77eddd9e5b4d",
+  "files": [
+    {
+      "path": "config/internals.json",
+      "snapshot_path": "source/config/internals.json",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "3b23b6faff2587f105ab7968475ab888b281e689",
+      "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "bytes": 104109,
+      "lines": 2949,
+      "read_ranges_1_based_inclusive": [
+        [
+          1,
+          135
+        ],
+        [
+          1297,
+          2650
+        ]
+      ],
+      "full_file_read": false,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "config/settings.json",
+      "snapshot_path": "source/config/settings.json",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "e99e9eb31779c1bf5d34270ae7475af39cb48e39",
+      "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+      "bytes": 137656,
+      "lines": 3964,
+      "read_ranges_1_based_inclusive": [
+        [
+          1,
+          60
+        ],
+        [
+          419,
+          570
+        ],
+        [
+          594,
+          815
+        ],
+        [
+          834,
+          1711
+        ],
+        [
+          2340,
+          2437
+        ],
+        [
+          2546,
+          2631
+        ],
+        [
+          2768,
+          2795
+        ],
+        [
+          2910,
+          2980
+        ],
+        [
+          3100,
+          3250
+        ],
+        [
+          3265,
+          3325
+        ],
+        [
+          3465,
+          3502
+        ],
+        [
+          3570,
+          3710
+        ]
+      ],
+      "full_file_read": false,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "snapshot_path": "source/core/BacktestRunner.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "2b59675f4243dacec8d8ae5d0d0dbc1aedd93df5",
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "bytes": 45234,
+      "lines": 830,
+      "read_ranges_1_based_inclusive": [
+        [
+          286,
+          525
+        ]
+      ],
+      "full_file_read": false,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "core/CandleProcessor.js",
+      "snapshot_path": "source/core/CandleProcessor.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "59074f92ab3fcd96f213da8b4ac6f790a2f2b3a6",
+      "sha256": "ee750ecee3ea9bffea57687ba3470a9c9b336b4677c2fc7ffda0cab39f88ddd9",
+      "bytes": 56356,
+      "lines": 1266,
+      "read_ranges_1_based_inclusive": [
+        [
+          465,
+          550
+        ],
+        [
+          1040,
+          1098
+        ]
+      ],
+      "full_file_read": false,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "core/DataFileInstrument.js",
+      "snapshot_path": "source/core/DataFileInstrument.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "070cbf7a1367f3d436f3f0c0b4c5026a38c89a93",
+      "sha256": "f0695f028b6a16ede82c2f91781da668141900a62688c35f7e00c7a49defe4b9",
+      "bytes": 4709,
+      "lines": 129,
+      "read_ranges_1_based_inclusive": [
+        [
+          1,
+          129
+        ]
+      ],
+      "full_file_read": true,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "core/ExitContractManager.js",
+      "snapshot_path": "source/core/ExitContractManager.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "20e302fc6349d6d8ae959c47ba527da0edd21bb9",
+      "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+      "bytes": 47331,
+      "lines": 1110,
+      "read_ranges_1_based_inclusive": [
+        [
+          1,
+          270
+        ],
+        [
+          310,
+          705
+        ],
+        [
+          730,
+          858
+        ],
+        [
+          972,
+          1110
+        ]
+      ],
+      "full_file_read": false,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "core/FeeModel.js",
+      "snapshot_path": "source/core/FeeModel.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "7fd28afa389811f7849277d85a9344261bb49130",
+      "sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "bytes": 5238,
+      "lines": 174,
+      "read_ranges_1_based_inclusive": [
+        [
+          1,
+          174
+        ]
+      ],
+      "full_file_read": true,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "snapshot_path": "source/core/OrderExecutor.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "803ba8006c9256e1fb541d9b6b95d06a5d39df55",
+      "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+      "bytes": 265206,
+      "lines": 5811,
+      "read_ranges_1_based_inclusive": [
+        [
+          1802,
+          1970
+        ],
+        [
+          2245,
+          2288
+        ],
+        [
+          2300,
+          2348
+        ],
+        [
+          2400,
+          2525
+        ],
+        [
+          2570,
+          2648
+        ],
+        [
+          3205,
+          3315
+        ],
+        [
+          3360,
+          3415
+        ],
+        [
+          3770,
+          3805
+        ],
+        [
+          4270,
+          4305
+        ],
+        [
+          4655,
+          4730
+        ],
+        [
+          4950,
+          4992
+        ]
+      ],
+      "full_file_read": false,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "core/PolicyBuilder.js",
+      "snapshot_path": "source/core/PolicyBuilder.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "2800ba69e3a7d8dd9dfde0f8741ca2af3c0e5777",
+      "sha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+      "bytes": 23884,
+      "lines": 574,
+      "read_ranges_1_based_inclusive": [
+        [
+          200,
+          574
+        ]
+      ],
+      "full_file_read": false,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "core/ProfitExitPlanner.js",
+      "snapshot_path": "source/core/ProfitExitPlanner.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "45266da6c09ddea7a5e05b3630cf5970c6513cbb",
+      "sha256": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3",
+      "bytes": 12233,
+      "lines": 338,
+      "read_ranges_1_based_inclusive": [
+        [
+          141,
+          338
+        ]
+      ],
+      "full_file_read": false,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "core/RiskManager.js",
+      "snapshot_path": "source/core/RiskManager.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "95ff77ab2973566a4522752dbe184fe5129bac5e",
+      "sha256": "4b7ba8b85de938eb410e2053764eb92f4799ffea8fd08e571afbaf48c19b23f0",
+      "bytes": 6150,
+      "lines": 145,
+      "read_ranges_1_based_inclusive": [],
+      "full_file_read": false,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "snapshot_path": "source/core/StrategyOrchestrator.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "196d163f2530b9c19262e4d9b62bf33d6f419833",
+      "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+      "bytes": 136508,
+      "lines": 3119,
+      "read_ranges_1_based_inclusive": [
+        [
+          120,
+          223
+        ],
+        [
+          352,
+          555
+        ],
+        [
+          606,
+          646
+        ],
+        [
+          728,
+          945
+        ],
+        [
+          965,
+          1164
+        ],
+        [
+          1178,
+          1355
+        ],
+        [
+          1525,
+          1695
+        ],
+        [
+          1780,
+          1842
+        ],
+        [
+          1908,
+          2017
+        ],
+        [
+          2020,
+          2445
+        ],
+        [
+          2528,
+          2612
+        ],
+        [
+          2645,
+          2682
+        ],
+        [
+          2765,
+          2950
+        ]
+      ],
+      "full_file_read": false,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "snapshot_path": "source/core/TradingLoop.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "46f175e6f432cecdf359f3c3bc1e291aa45e1799",
+      "sha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+      "bytes": 102611,
+      "lines": 2328,
+      "read_ranges_1_based_inclusive": [
+        [
+          1005,
+          1100
+        ],
+        [
+          1384,
+          1535
+        ],
+        [
+          1590,
+          1665
+        ]
+      ],
+      "full_file_read": false,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "core/dto/ExitContractOwnership.js",
+      "snapshot_path": "source/core/dto/ExitContractOwnership.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "f6954522a2b16d92edee3893e9c601ecefca2ad0",
+      "sha256": "5574b18d725b7ce0c544ccc47e39d1bd33d84cd82b6e402808a137b55ba0e3aa",
+      "bytes": 661,
+      "lines": 17,
+      "read_ranges_1_based_inclusive": [],
+      "full_file_read": false,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "core/exit/BreakEvenManager.js",
+      "snapshot_path": "source/core/exit/BreakEvenManager.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "d22602f350ceae2e105d852939752d861c5716a2",
+      "sha256": "f2dbe9294f5b8d7d0c6d3e6eba35af76f4e825f344fbe5cd8da7dc87ebbb72b7",
+      "bytes": 2726,
+      "lines": 90,
+      "read_ranges_1_based_inclusive": [
+        [
+          1,
+          90
+        ]
+      ],
+      "full_file_read": true,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "core/exit/MaxHoldChecker.js",
+      "snapshot_path": "source/core/exit/MaxHoldChecker.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "89d8ba4e05e0a8205eb533a558f642ad94b2d3e8",
+      "sha256": "84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b",
+      "bytes": 1830,
+      "lines": 55,
+      "read_ranges_1_based_inclusive": [
+        [
+          1,
+          55
+        ]
+      ],
+      "full_file_read": true,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "core/exit/StopLossChecker.js",
+      "snapshot_path": "source/core/exit/StopLossChecker.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "6ef0cea65325ad2290f7051c11b69e34e72ab7e5",
+      "sha256": "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d",
+      "bytes": 3244,
+      "lines": 86,
+      "read_ranges_1_based_inclusive": [
+        [
+          1,
+          86
+        ]
+      ],
+      "full_file_read": true,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "core/exit/TakeProfitChecker.js",
+      "snapshot_path": "source/core/exit/TakeProfitChecker.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "1255b1285523e10977075562f5475e25cfe902a5",
+      "sha256": "cf599d44caf1f985409857a3a2d7671640a1607861e5f3a3cc617777683fbf6b",
+      "bytes": 1130,
+      "lines": 38,
+      "read_ranges_1_based_inclusive": [
+        [
+          1,
+          38
+        ]
+      ],
+      "full_file_read": true,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "core/exit/TrailingStopChecker.js",
+      "snapshot_path": "source/core/exit/TrailingStopChecker.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "b524065103f1f183f4a01ed1f3c24f8d13a8ce46",
+      "sha256": "0f1347d006a512aaa42c9406d53be519d6936a533ccb5aa55085b9caf616b3c0",
+      "bytes": 3563,
+      "lines": 89,
+      "read_ranges_1_based_inclusive": [
+        [
+          1,
+          89
+        ]
+      ],
+      "full_file_read": true,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "snapshot_path": "source/foundation/ConfigLoader.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "96c06af3ef4f6f7920a24437ef780f6edfe1a528",
+      "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+      "bytes": 270380,
+      "lines": 4706,
+      "read_ranges_1_based_inclusive": [
+        [
+          1,
+          120
+        ],
+        [
+          590,
+          1115
+        ],
+        [
+          1117,
+          1163
+        ],
+        [
+          1190,
+          1245
+        ],
+        [
+          1268,
+          1335
+        ],
+        [
+          2295,
+          2405
+        ],
+        [
+          4460,
+          4622
+        ]
+      ],
+      "full_file_read": false,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "modules/DonchianBreakout.js",
+      "snapshot_path": "source/modules/DonchianBreakout.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "dc51a0b0e25d83bcf0d85ad2f807d525e9066c86",
+      "sha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+      "bytes": 6627,
+      "lines": 188,
+      "read_ranges_1_based_inclusive": [
+        [
+          1,
+          188
+        ]
+      ],
+      "full_file_read": true,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "modules/EMATrendRetest.js",
+      "snapshot_path": "source/modules/EMATrendRetest.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "6f04c4fadda99c2121708fb420f56ad9864c470c",
+      "sha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+      "bytes": 12569,
+      "lines": 346,
+      "read_ranges_1_based_inclusive": [
+        [
+          65,
+          155
+        ],
+        [
+          188,
+          222
+        ],
+        [
+          292,
+          346
+        ]
+      ],
+      "full_file_read": false,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "modules/MultiTimeframeAdapter.js",
+      "snapshot_path": "source/modules/MultiTimeframeAdapter.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "a1e73f0633f5e8d649c31da9a93c286d04d69a58",
+      "sha256": "18fb966ad5e34782e24e7bc86e9b020f5a7cc647f2937ef57ec6c54a00f36e0a",
+      "bytes": 21525,
+      "lines": 519,
+      "read_ranges_1_based_inclusive": [
+        [
+          76,
+          115
+        ],
+        [
+          120,
+          214
+        ],
+        [
+          270,
+          300
+        ],
+        [
+          335,
+          386
+        ],
+        [
+          445,
+          475
+        ]
+      ],
+      "full_file_read": false,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "modules/NoWickImbalance.js",
+      "snapshot_path": "source/modules/NoWickImbalance.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "59012bc129d9b2f493015e90fea9a6c5396270a8",
+      "sha256": "d838e1f44cae20a3e98a175bc08c5e95f6b2fa1787e01baa5927c2471bcd341e",
+      "bytes": 24126,
+      "lines": 632,
+      "read_ranges_1_based_inclusive": [
+        [
+          30,
+          135
+        ],
+        [
+          280,
+          454
+        ],
+        [
+          500,
+          560
+        ]
+      ],
+      "full_file_read": false,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "modules/OpeningRangeBreakout.js",
+      "snapshot_path": "source/modules/OpeningRangeBreakout.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "4c4bfb55d449ec5abf049d9c27784e10a5432a53",
+      "sha256": "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042",
+      "bytes": 20376,
+      "lines": 581,
+      "read_ranges_1_based_inclusive": [
+        [
+          190,
+          382
+        ],
+        [
+          475,
+          512
+        ]
+      ],
+      "full_file_read": false,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "modules/PropSafeEMAPullback.js",
+      "snapshot_path": "source/modules/PropSafeEMAPullback.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "a488fa8777d348fa3cd42ce8a34f70a861db0586",
+      "sha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+      "bytes": 13948,
+      "lines": 363,
+      "read_ranges_1_based_inclusive": [
+        [
+          50,
+          145
+        ],
+        [
+          175,
+          363
+        ]
+      ],
+      "full_file_read": false,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "modules/RSI2MeanReversion.js",
+      "snapshot_path": "source/modules/RSI2MeanReversion.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "bb1b0fb377d473fe8a6eb103a2c76b0a26eef72c",
+      "sha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+      "bytes": 6912,
+      "lines": 189,
+      "read_ranges_1_based_inclusive": [
+        [
+          1,
+          189
+        ]
+      ],
+      "full_file_read": true,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "modules/SmartMoneySweep.js",
+      "snapshot_path": "source/modules/SmartMoneySweep.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "52e36db304f3559a1582696d996b525cf642d43e",
+      "sha256": "777dfbd28beaebd5a88286e0173f227804554bbf232f6d81d35084819f2bca7e",
+      "bytes": 45471,
+      "lines": 1052,
+      "read_ranges_1_based_inclusive": [
+        [
+          117,
+          335
+        ]
+      ],
+      "full_file_read": false,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "modules/TimeSeriesMomentum.js",
+      "snapshot_path": "source/modules/TimeSeriesMomentum.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "a251cf1bdd53c05b7c7be34af581ed7ba794cf24",
+      "sha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+      "bytes": 7525,
+      "lines": 176,
+      "read_ranges_1_based_inclusive": [
+        [
+          1,
+          176
+        ]
+      ],
+      "full_file_read": true,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "package.json",
+      "snapshot_path": "source/package.json",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "6cd9347a240ff18f65aec9ebeef8f1bd3a277281",
+      "sha256": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d",
+      "bytes": 3014,
+      "lines": 85,
+      "read_ranges_1_based_inclusive": [
+        [
+          1,
+          85
+        ]
+      ],
+      "full_file_read": true,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "run-empire-v2.js",
+      "snapshot_path": "source/run-empire-v2.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "1ff130fbd5b2ed71b5193c41dd58c729846a8462",
+      "sha256": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+      "bytes": 190903,
+      "lines": 4049,
+      "read_ranges_1_based_inclusive": [
+        [
+          660,
+          710
+        ],
+        [
+          1200,
+          1235
+        ],
+        [
+          1430,
+          1485
+        ],
+        [
+          3615,
+          3675
+        ]
+      ],
+      "full_file_read": false,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "tools/backtest-matrix.example.json",
+      "snapshot_path": "source/tools/backtest-matrix.example.json",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "c270f89ec80e3b338ca23d623e1153e57aa47344",
+      "sha256": "d0d72adcf8ebfb4fa22c5b14df7501b685e6b5a81bcd399c2de1909558c04d7f",
+      "bytes": 442,
+      "lines": 19,
+      "read_ranges_1_based_inclusive": [
+        [
+          1,
+          19
+        ]
+      ],
+      "full_file_read": true,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "tools/backtest-worker-env.js",
+      "snapshot_path": "source/tools/backtest-worker-env.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "fa221d837b69763ab89983e8735d1f5140799c19",
+      "sha256": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+      "bytes": 10136,
+      "lines": 240,
+      "read_ranges_1_based_inclusive": [
+        [
+          1,
+          240
+        ]
+      ],
+      "full_file_read": true,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "tools/campaign-integrity.js",
+      "snapshot_path": "source/tools/campaign-integrity.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "9bf2be5ae8dc7e8de682b2d232e333c19ac0cbc6",
+      "sha256": "43480f6a456ec9bcd4d2f0ebeef7fc6f22fd9c403743518ba8e3a48fe76f9bbf",
+      "bytes": 21411,
+      "lines": 541,
+      "read_ranges_1_based_inclusive": [],
+      "full_file_read": false,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "tools/fee-profiles.js",
+      "snapshot_path": "source/tools/fee-profiles.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "c3ff91497ed4741ddc1f99fe869f2cf8f3d4f2d4",
+      "sha256": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283",
+      "bytes": 1456,
+      "lines": 50,
+      "read_ranges_1_based_inclusive": [
+        [
+          1,
+          50
+        ]
+      ],
+      "full_file_read": true,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "tools/instrument-env.js",
+      "snapshot_path": "source/tools/instrument-env.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "0e6906f31ae46abe518b8337af4e4dfe394c6345",
+      "sha256": "d5875a4050f36d91c551d24698ce5ef2ef03229cdfb83053e9f8ecc6956c7375",
+      "bytes": 325,
+      "lines": 15,
+      "read_ranges_1_based_inclusive": [],
+      "full_file_read": false,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "snapshot_path": "source/tools/matrix-sweep.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "7324d67c8d8f0056d433a7440cfb9feaeed3b56f",
+      "sha256": "66fd5987c21e7c3dda5f3fd20b5888b193f3b1be30e5f7e871a0d77db27e043b",
+      "bytes": 48326,
+      "lines": 1155,
+      "read_ranges_1_based_inclusive": [
+        [
+          1,
+          1155
+        ]
+      ],
+      "full_file_read": true,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "tools/parallel-backtest.js",
+      "snapshot_path": "source/tools/parallel-backtest.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "3cc1d01108251d55d6778a42f684ed89dbbad202",
+      "sha256": "289d3d3275affe58ff3e9b54e73a1cc6fa9e80b78ad8dd6dcdfb99950c145af4",
+      "bytes": 35485,
+      "lines": 852,
+      "read_ranges_1_based_inclusive": [
+        [
+          1,
+          852
+        ]
+      ],
+      "full_file_read": true,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "tools/single-backtest.js",
+      "snapshot_path": "source/tools/single-backtest.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "ef5644f83a339cdbc489e818461129375291f0ed",
+      "sha256": "70330b0565221ac268e2072f02ccf9f0f1753cffc40f5a5aed5dda2a28e5c494",
+      "bytes": 5755,
+      "lines": 187,
+      "read_ranges_1_based_inclusive": [
+        [
+          75,
+          159
+        ]
+      ],
+      "full_file_read": false,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "tools/strategy-lab.js",
+      "snapshot_path": "source/tools/strategy-lab.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "2427452f0389471565a856b98c3040f37cb1ad4a",
+      "sha256": "d3a9d6dd1de8003d92bc1e775634062386fa87b97847bfff645ba4cf6b146e31",
+      "bytes": 19953,
+      "lines": 564,
+      "read_ranges_1_based_inclusive": [
+        [
+          221,
+          290
+        ],
+        [
+          325,
+          353
+        ]
+      ],
+      "full_file_read": false,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "tools/tuning-profiles.js",
+      "snapshot_path": "source/tools/tuning-profiles.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "8dee480e5e3aa51197208291ecbc24b0ec6127de",
+      "sha256": "0dfd1d884d7e317f08bf785474769a9d7a96dbd292ce682bee909b0f0a3d813d",
+      "bytes": 1239,
+      "lines": 39,
+      "read_ranges_1_based_inclusive": [
+        [
+          1,
+          39
+        ]
+      ],
+      "full_file_read": true,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    },
+    {
+      "path": "tools/weekend-campaign-gauntlet.js",
+      "snapshot_path": "source/tools/weekend-campaign-gauntlet.js",
+      "source_commit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+      "git_blob": "14f006a05dfca32e9267eb04f28afd748c3a534e",
+      "sha256": "dfe1968f3e838b86477df090c64b1394f5754ee6d7502401d88c6f95d3e14494",
+      "bytes": 42450,
+      "lines": 1207,
+      "read_ranges_1_based_inclusive": [
+        [
+          1,
+          31
+        ],
+        [
+          115,
+          175
+        ],
+        [
+          610,
+          683
+        ]
+      ],
+      "full_file_read": false,
+      "read_method": "numbered exact source ranges; additional targeted rg/navigation or canonical JSON projection where stated",
+      "notes": "Complete snapshot retained; empty/partial ranges do not assert full reading."
+    }
+  ],
+  "json_projection_read_scope": {
+    "config/settings.json": [
+      "tuningProfiles.definitions.*",
+      "feeProfiles.definitions.*",
+      "launchProfiles.backtest*.venueGuards.ttp.enabled",
+      "launchProfiles.backtest*.strategies.soloFilter",
+      "exitContracts.*.selected ownership fields (STATIC-INVENTORY.json)",
+      "exitContracts.*.profitManagement (initial printed projection)",
+      "strategies.*.confluenceBoost"
+    ],
+    "config/internals.json": [
+      "tooling.matrixSweep",
+      "tooling.parallelBacktest"
+    ]
+  },
+  "bounded_discovery": [
+    "Committed tracked path names under tools/scripts/core/foundation/config plus package.json and run-empire-v2.js; names matching matrix/sweep/tuning/campaign/backtest/strategy-lab/fee-profile.",
+    "Final caller search limited to package.json, tools/matrix-sweep.js, tools/parallel-backtest.js, tools/strategy-lab.js, tools/weekend-campaign-gauntlet.js, tools/single-backtest.js, tools/backtest-worker-env.js and scripts.",
+    "Relevant exact snapshot paths searched for axis names, configuration consumers, hints, exit ownership, MTF ingestion, fees, sizing and result fields. Search excerpts are navigation unless an explicit numbered range is listed."
+  ],
+  "exposures": [
+    "Returning investigator with prior Pine/native replay/Phase10/history assignments and injected parent summaries; these were not source findings for the present map.",
+    "An initial committed-source broad caller grep omitted the singular test/ exclusion; test names/assertion fragments and two tools/run-audit-revised*.js audit-question literals appeared. They were not adopted as findings and subsequent callers were path-restricted.",
+    "Production source comments include historical author assertions; actual code/consumer paths, not HONORED/audit comments, support the conclusions."
+  ],
+  "truncation_disclosure": [
+    "Initial broad search output was truncated and is not complete coverage.",
+    "ConfigLoader 590-1040 and settings profile/canonical parameter batches had truncated outer output; relevant complete ranges were recovered in smaller reads.",
+    "Parallel canonical preset ranges 1791-1954 and 2041-2279 were recovered after a truncated batch.",
+    "Other lengthy navigation greps were not claimed as full reads; exact implementation ranges supporting findings are listed above."
+  ],
+  "failed_static_inspections": [
+    {
+      "kind": "JSON projection",
+      "error": "AttributeError: str object has no attribute get",
+      "cause": "Assumed tuningProfiles root directly contained each definition; corrected to tuningProfiles.definitions and feeProfiles.definitions. Host Python apport hook also reported that source/- was not a file; no bot module was invoked."
+    },
+    {
+      "kind": "exact git-show path lookup",
+      "missing": [
+        "core/BreakEvenManager.js",
+        "core/ExitExecutionCoordinator.js",
+        "core/exit/StrategyInvalidationChecker.js"
+      ],
+      "resolution": "Actual BreakEvenManager path came from StopLossChecker import; invalidation was read in ExitContractManager. No guessed file content used."
+    },
+    {
+      "kind": "empty accidental local snapshot lookup",
+      "missing": "source/core/StopLossChecker.js",
+      "resolution": "Actual source/core/exit/StopLossChecker.js had already been read fully; accidental final lookup produced no source content and was not counted."
+    }
+  ],
+  "excluded": [
+    "Earlier axis research and peer/author packets",
+    "Working-tree Matrix/integrity/Lab versions",
+    "Real candle datasets, runtime state, account files, journals, learned banks, proof/result dumps, credentials",
+    "Python Matrix implementation and arbitrary custom descriptor axes",
+    "Exhaustive internals of every strategy, live broker bracket behavior and profitability outcomes"
+  ],
+  "not_performed": [
+    "Source imports",
+    "Tests or runtime probes",
+    "Jest",
+    "Providers/paid calls",
+    "PM2 or runtime operations",
+    "Git mutations/staging/commit/push/branch/worktree",
+    "Production/config edits",
+    "Global index/changelog edits",
+    "Child agents"
+  ],
+  "scope_note": "This is a source-reachable-effect and ownership map. No observed experiment counts or numerical outcome deltas are claimed."
+}

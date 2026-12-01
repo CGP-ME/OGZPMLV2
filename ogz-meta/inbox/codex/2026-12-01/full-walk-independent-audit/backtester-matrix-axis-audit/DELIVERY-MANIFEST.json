@@ -1,0 +1,63 @@
+{
+  "atUtc": "2026-12-01T21:43:40.303376+00:00",
+  "baseCommit": "cbd102c8cf1d114942a49f08e66f9479961269f8",
+  "branch": "codex/archive-legacy-env",
+  "scope": "Documentation and independent JavaScript Matrix axis evidence only",
+  "artifacts": [
+    {
+      "path": "ALIGNMENT-CONTINUITY.json",
+      "sha256": "169727f354abc48851d60592e8c74a5388c06d40eab35b25de9b77eddd9e5b4d",
+      "bytes": 11512
+    },
+    {
+      "path": "AXIS-MAPPING.md",
+      "sha256": "f2a67ba62c42ff009b1bf385a12753710c141f89c51d20eb17b1d956b130e1f1",
+      "bytes": 25728
+    },
+    {
+      "path": "SOURCE-CONCLUSION.md",
+      "sha256": "2f5a89ca98970f4f07bc18516c2d7ef8d08e1789ac9aa8541252744232a3f32d",
+      "bytes": 7144
+    },
+    {
+      "path": "SOURCE-READ-MANIFEST.json",
+      "sha256": "3e736091a2d905f402265f61c956cabee51c92b6f8113a4134ff15fdf124cb1c",
+      "bytes": 38043
+    },
+    {
+      "path": "STATIC-INVENTORY.json",
+      "sha256": "f3102ef930f80f28f46376b02f563863b803981e5bc5e50d81bec259b2d725ee",
+      "bytes": 121601
+    },
+    {
+      "path": "FREEZE.json",
+      "sha256": "fee2191c214d1738c2a12b9344d1c02655cbf9bbb0a957d9b6b73c040ef5aa86",
+      "bytes": 9671
+    },
+    {
+      "path": "EVIDENCE.tar.gz",
+      "sha256": "f7879998d7c6f7dd74ac05ea0cf0eae84f639cb620b9a6ef1431af35cf5deb90",
+      "bytes": 387740
+    },
+    {
+      "path": "PARENT-ASSESSMENT.md",
+      "sha256": "666666299fe97d38397404f5bf4362bbd6e0132e5292266502a80132ede5a48b",
+      "bytes": 3806
+    },
+    {
+      "path": "PARENT-VALIDATION.json",
+      "sha256": "2d81ad8fd2e728a17ff9dd23b2a1d5e51e65fc89d0757042fb6047aadc8a6683",
+      "bytes": 398
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "aca304e49c50ef1f426aacf3d11f787dfcf38aa92ee4d83ad8854ca6bba86e03",
+      "bytes": 909
+    }
+  ],
+  "priorWorkingChangelogSha256": "cab1e8e21d5266a0af8eb84ffab2f20db4bfda41cd110d7a2109167b5ad9191b",
+  "priorWorkingChangelogTailPreserved": true,
+  "matrixSourceCandidatePreserved": "d512d2ba76f065d5a717b299c32da056d75ce051",
+  "commitIdentity": "Containing commit; remote confirmation reported after push",
+  "runtimeActivation": false
+}
