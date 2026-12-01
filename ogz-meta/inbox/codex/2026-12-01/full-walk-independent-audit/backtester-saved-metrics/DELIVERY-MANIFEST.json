@@ -1,0 +1,96 @@
+{
+  "preparedUtc": "2026-12-01T12:58:16.758564+00:00",
+  "deliveryBase": "8719961e8308f51b6199d3104890349800edc2a4",
+  "reviewBase": "f505b4e1449d814639dd5ee04f4c91f5950db11a",
+  "candidate": "8dfb5ff70104949c5a997aea1e8483d17d1b286b",
+  "sourceFiles": [
+    {
+      "path": "public/command-center.html",
+      "sha256": "8456ad85e095e3166079615b7858ef60492617f70fe6d42153695afb3817a2a5"
+    }
+  ],
+  "verifiedSeals": [
+    {
+      "path": "repair-candidate/AUTHOR-FREEZE.json",
+      "sha256": "a49c53eb284d974af51dc018b9695fb15e2ec83680d3dcd3dd8ff8f32352c254",
+      "checkedFiles": 517,
+      "checkedBytes": 2730059
+    },
+    {
+      "path": "repair-candidate/custody-clarification/FREEZE.json",
+      "sha256": "f7cff6f01df66730c2fe5b362ea64efe5f275ef6583cdbf24866b91d17f59da9",
+      "checkedFiles": 1,
+      "checkedBytes": 1181
+    },
+    {
+      "path": "independent-review/FREEZE.json",
+      "sha256": "44e7dbd60c326deb642a00c6ba46697ec674923741bcf3cbba2d927eefc1f21f",
+      "checkedFiles": 26,
+      "checkedBytes": 1793680
+    }
+  ],
+  "supportingFiles": [
+    {
+      "path": "repair-candidate/VERIFICATION.md",
+      "bytes": 11053,
+      "sha256": "1d575c30dfb41d5b56400c1a91703b0041284395796527cbfa2d27e6aa4e2d8c"
+    },
+    {
+      "path": "repair-candidate/SOURCE.json",
+      "bytes": 1304,
+      "sha256": "bc4c03897d8ecca46c5b6741307be07c8010693815e333757d479a19bf74cbf6"
+    },
+    {
+      "path": "repair-candidate/DECISIONS.md",
+      "bytes": 5008,
+      "sha256": "1c8eaccc1a4cc27edd8340fb96a1adedf2dc2264c58a26c27bacd860c0f284f8"
+    },
+    {
+      "path": "repair-candidate/BEHAVIOR.json",
+      "bytes": 32397,
+      "sha256": "3622af30bde74c8f4adafa76a99d45c8f235a3c8835d55492f84269c92651401"
+    },
+    {
+      "path": "repair-candidate/PRESERVATION.json",
+      "bytes": 1424,
+      "sha256": "4e63d15f4a35ebddda2d57ebc0730a8be3710e3f8fa0b7d1d88270b7903f4a59"
+    },
+    {
+      "path": "repair-candidate/AUTHOR-FREEZE.json",
+      "bytes": 99520,
+      "sha256": "a49c53eb284d974af51dc018b9695fb15e2ec83680d3dcd3dd8ff8f32352c254"
+    },
+    {
+      "path": "repair-candidate/custody-clarification/NOTE.md",
+      "bytes": 1181,
+      "sha256": "8780e3f12539825fecc0a1406ff038f35e50552ece013e3e874f3d357859aea4"
+    },
+    {
+      "path": "repair-candidate/custody-clarification/FREEZE.json",
+      "bytes": 310,
+      "sha256": "f7cff6f01df66730c2fe5b362ea64efe5f275ef6583cdbf24866b91d17f59da9"
+    },
+    {
+      "path": "independent-review/REPORT.md",
+      "bytes": 11983,
+      "sha256": "ccb947d74e80bef3169637a33b500605eea420e0e4bc6d9524ebb859329a386f"
+    },
+    {
+      "path": "independent-review/SOURCE-MANIFEST.json",
+      "bytes": 9397,
+      "sha256": "60b073b0a21d075332037c14181722e80043b49922e7168d0c02802bc7e6803b"
+    },
+    {
+      "path": "independent-review/FREEZE.json",
+      "bytes": 4888,
+      "sha256": "44e7dbd60c326deb642a00c6ba46697ec674923741bcf3cbba2d927eefc1f21f"
+    },
+    {
+      "path": "DELIVERY-SOURCE-PRESERVATION.json",
+      "bytes": 5525,
+      "sha256": "a9de011b4dbf6399dbbbbb520d262b2bc7668cd73915830add242ac074564aea"
+    }
+  ],
+  "localOnly": "Raw synthetic sources, fixtures and repeated rendered artifacts remain local under published evidence seals.",
+  "activation": "Static HTML updated on disk; no PM2 restart or fresh public browser proof."
+}

@@ -1,0 +1,26 @@
+{
+  "baseHtmlAndStylesOutsideScriptUnchanged": true,
+  "unchangedFunctions": {
+    "parseCSV": true,
+    "detectFormat": true,
+    "processData": true,
+    "processOGZPrime": true,
+    "processTradingView": true,
+    "processGeneric": true,
+    "renderEquityCurve": true,
+    "renderOverview": true,
+    "renderTrades": true,
+    "renderAnalysis": true,
+    "render": true,
+    "saveRun": true,
+    "loadRunList": true,
+    "handleFile": true
+  },
+  "baseStoreKeyCallers": [
+    "f505b4e1449d814639dd5ee04f4c91f5950db11a:public/command-center.html:678:      const runs = JSON.parse(storage.get('ogz-run-list')?.value || '[]');",
+    "f505b4e1449d814639dd5ee04f4c91f5950db11a:public/command-center.html:680:      storage.set('ogz-run-list', JSON.stringify(runs));",
+    "f505b4e1449d814639dd5ee04f4c91f5950db11a:public/command-center.html:686:      return JSON.parse(storage.get('ogz-run-list')?.value || '[]');",
+    "f505b4e1449d814639dd5ee04f4c91f5950db11a:public/command-center.html:732:        if (del) { e.stopPropagation(); const key = del.dataset.key; storage.delete(key); const runs = loadRunList().filter(r => r.key !== key); storage.set('ogz-run-list', JSON.stringify(runs)); renderSavedRuns(); return; }"
+  ],
+  "scope": "PF producer/aggregate semantics and PF format/color consumers only. Storage and event functions unchanged; new producer values make their JSON serialization lossless for known PF meaning."
+}

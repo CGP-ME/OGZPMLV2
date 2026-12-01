@@ -1,0 +1,19 @@
+{
+  "baseCommit": "f505b4e1449d814639dd5ee04f4c91f5950db11a",
+  "baseTree": "23fb47b64a5cf4c17049833035de7bde7ace2601",
+  "candidateTree": "8dfb5ff70104949c5a997aea1e8483d17d1b286b",
+  "candidatePublicTree": "01808a1dc3e7c5b443e1dbbee5810b0f3bb0f361",
+  "candidateBlob": "c7cdf65a44ad19be1f59b5f9efaf6baef2a93900",
+  "baseBlob": "fe7610ecb72b2f7757108789e959c24fbf82a02f",
+  "path": "public/command-center.html",
+  "baseSha256": "92673dbbb35f835a92f19482ecbec9c1924aa7da17eb53140ec595178fc72884",
+  "candidateSha256": "8456ad85e095e3166079615b7858ef60492617f70fe6d42153695afb3817a2a5",
+  "diffSha256": "309d9e1b5de7cd7666579c725c2ef136091f57017629c2bfda14c9efa1cc069a",
+  "changedPaths": [
+    "public/command-center.html"
+  ],
+  "version": "v2",
+  "firstVersionTree": "4680960d12dfee341c8cb161324018d7c33138ae",
+  "privateObjectDirectory": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-metrics/repair-candidate/git-objects",
+  "objectCustody": "Six new Git objects total (three per author version), written only in this packet private object directory. Shared Git object database/index not mutated. Read candidates with GIT_ALTERNATE_OBJECT_DIRECTORIES set to this private directory; unchanged tree entries resolve from repository base objects."
+}

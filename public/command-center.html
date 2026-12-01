@@ -154,6 +154,27 @@
     const fmtUsd = n => (n >= 0 ? '+$' : '-$') + Math.abs(n).toFixed(2);
     const fmtPct = n => (n >= 0 ? '+' : '') + Number(n).toFixed(2) + '%';
 
+    // Profit factor stays JSON-safe: finite number, 'unbounded', or unavailable null.
+    // Old null saves lost their meaning; do not infer zero or no-loss performance.
+    function profitFactorValue(value) {
+      const raw = typeof value === 'string' ? value.trim() : value;
+      if (raw === 'unbounded' || raw === Infinity || raw === 'Infinity') return 'unbounded';
+      if ((typeof raw !== 'number' && typeof raw !== 'string') || raw === '') return null;
+      const numeric = Number(raw);
+      return Number.isFinite(numeric) && numeric >= 0 ? numeric : null;
+    }
+
+    function formatProfitFactor(value) {
+      const pf = profitFactorValue(value);
+      return pf === null ? 'N/A' : pf === 'unbounded' ? '∞' : fmt(pf);
+    }
+
+    function profitFactorColor(value, greenAt = 1.2) {
+      const pf = profitFactorValue(value);
+      if (pf === null) return C.textMid;
+      return pf === 'unbounded' || pf >= greenAt ? C.green : pf >= 1 ? C.gold : C.red;
+    }
+
     let state = { data: null, tab: 'overview', tradePage: 0, savedRuns: [] };
 
     // Storage (localStorage fallback)
@@ -212,7 +233,7 @@
         trades: Number(r.trades) || 0,
         winRate: Number(r.winRate) || 0,
         maxDrawdown: Number(r.maxDrawdown) || 0,
-        profitFactor: Number(r.profitFactor) || 0,
+        profitFactor: profitFactorValue(r.profitFactor),
         expectancy: Number(r.expectancy) || 0,
         avgWin: Number(r.avgWin) || 0,
         avgLoss: Number(r.avgLoss) || 0,
@@ -224,7 +245,11 @@
       const worst = configs[configs.length - 1] || {};
       const positives = configs.filter(c => c.netPnl > 0);
       const totalTrades = configs.reduce((s, c) => s + c.trades, 0);
-      const avgPF = configs.length ? configs.reduce((s, c) => s + c.profitFactor, 0) / configs.length : 0;
+      const avgPF = !configs.length || configs.some(c => c.profitFactor === null)
+        ? null
+        : configs.some(c => c.profitFactor === 'unbounded')
+          ? 'unbounded'
+          : configs.reduce((sum, c) => sum + c.profitFactor / configs.length, 0);
       const strategyName = [...new Set(configs.map(c => c.strategy))].join(', ');
 
       return {
@@ -239,7 +264,7 @@
           totalTrades,
           winners: positives.length, losers: configs.length - positives.length,
           winRate: configs.length ? (positives.length / configs.length) * 100 : 0,
-          profitFactor: best.profitFactor,
+          profitFactor: best.profitFactor ?? null,
           avgWin: best.avgWin, avgLoss: best.avgLoss,
           maxDrawdownPct: best.maxDrawdown,
           losingStreak: 0, winningStreak: 0,
@@ -384,6 +409,10 @@
       const winners = trades.filter(t => t.pnl > 0), losers = trades.filter(t => t.pnl <= 0);
       const grossW = winners.reduce((s, t) => s + t.pnl, 0);
       const grossL = Math.abs(losers.reduce((s, t) => s + t.pnl, 0));
+      const ratio = grossL > 0 ? grossW / grossL : null;
+      const profitFactor = grossL > 0
+        ? (Number.isFinite(ratio) ? ratio : null)
+        : grossW > 0 ? 'unbounded' : null;
       const totalPnl = trades.reduce((s, t) => s + t.pnl, 0);
       const startBal = trades[0].balance ? trades[0].balance - trades[0].pnl : 10000;
       const endBal = trades[trades.length - 1].balance || startBal + totalPnl;
@@ -419,7 +448,7 @@
           netPnL: totalPnl, netPnLPct: startBal > 0 ? (totalPnl / startBal) * 100 : 0,
           totalTrades: trades.length, winners: winners.length, losers: losers.length,
           winRate: trades.length > 0 ? (winners.length / trades.length) * 100 : 0,
-          profitFactor: grossL > 0 ? grossW / grossL : grossW > 0 ? Infinity : 0,
+          profitFactor,
           avgWin: winners.length > 0 ? grossW / winners.length : 0,
           avgLoss: losers.length > 0 ? -(grossL / losers.length) : 0,
           maxDrawdownPct: maxDD, losingStreak: maxLs, winningStreak: maxWs,
@@ -434,21 +463,21 @@
       if (isMatrix) {
         const bestClr = s.bestNetPnl >= 0 ? C.green : C.red;
         const worstClr = s.worstNetPnl >= 0 ? C.green : C.red;
-        const pfClr = s.profitFactor >= 1.2 ? C.green : s.profitFactor >= 1.0 ? C.gold : C.red;
+        const pfClr = profitFactorColor(s.profitFactor);
         return `
           <div class="metric-card"><div class="metric-label">Best Net P&L</div><div class="metric-value mono" style="color:${bestClr}">${fmtUsd(s.bestNetPnl)}</div><div class="metric-sub">${s.bestStrategy}</div></div>
-          <div class="metric-card"><div class="metric-label">Best PF</div><div class="metric-value mono" style="color:${pfClr}">${fmt(s.profitFactor)}</div><div class="metric-sub">top config</div></div>
+          <div class="metric-card"><div class="metric-label">Best PF</div><div class="metric-value mono" style="color:${pfClr}">${formatProfitFactor(s.profitFactor)}</div><div class="metric-sub">top config</div></div>
           <div class="metric-card"><div class="metric-label">Configs Tested</div><div class="metric-value mono" style="color:${C.gold}">${s.configCount}</div><div class="metric-sub">${s.profitableConfigs} profitable</div></div>
           <div class="metric-card"><div class="metric-label">Best Max DD</div><div class="metric-value mono" style="color:${C.red}">${fmt(s.maxDrawdownPct, 2)}%</div><div class="metric-sub">of top config</div></div>
           <div class="metric-card"><div class="metric-label">Total Trades</div><div class="metric-value mono" style="color:${C.textMid}">${s.totalTrades.toLocaleString()}</div><div class="metric-sub">across sweep</div></div>
-          <div class="metric-card"><div class="metric-label">Avg PF</div><div class="metric-value mono" style="color:${s.avgProfitFactor >= 1 ? C.green : C.red}">${fmt(s.avgProfitFactor)}</div><div class="metric-sub">sweep-wide</div></div>
+          <div class="metric-card"><div class="metric-label">Avg PF</div><div class="metric-value mono" style="color:${profitFactorColor(s.avgProfitFactor, 1)}">${formatProfitFactor(s.avgProfitFactor)}</div><div class="metric-sub">sweep-wide</div></div>
         `;
       }
       const pnlClr = s.netPnL >= 0 ? C.green : C.red;
-      const pfClr = s.profitFactor >= 1.2 ? C.green : s.profitFactor >= 1.0 ? C.gold : C.red;
+      const pfClr = profitFactorColor(s.profitFactor);
       return `
         <div class="metric-card"><div class="metric-label">Net P&L</div><div class="metric-value mono" style="color:${pnlClr}">${fmtUsd(s.netPnL)}</div><div class="metric-sub">${fmtPct(s.netPnLPct)}</div></div>
-        <div class="metric-card"><div class="metric-label">Profit Factor</div><div class="metric-value mono" style="color:${pfClr}">${s.profitFactor === Infinity ? '∞' : fmt(s.profitFactor)}</div><div class="metric-sub">${s.winners}W / ${s.losers}L</div></div>
+        <div class="metric-card"><div class="metric-label">Profit Factor</div><div class="metric-value mono" style="color:${pfClr}">${formatProfitFactor(s.profitFactor)}</div><div class="metric-sub">${s.winners}W / ${s.losers}L</div></div>
         <div class="metric-card"><div class="metric-label">Win Rate</div><div class="metric-value mono" style="color:${s.winRate >= 50 ? C.green : C.gold}">${fmt(s.winRate, 1)}%</div><div class="metric-sub">${s.totalTrades} trades</div></div>
         <div class="metric-card"><div class="metric-label">Max Drawdown</div><div class="metric-value mono" style="color:${C.red}">${fmt(s.maxDrawdownPct, 1)}%</div></div>
         <div class="metric-card"><div class="metric-label">Avg Win</div><div class="metric-value mono" style="color:${C.green}">${fmtUsd(s.avgWin)}</div></div>
@@ -464,7 +493,7 @@
       const slice = configs.slice(page * pp, (page + 1) * pp);
       const rows = slice.map(c => {
         const pnlClr = c.netPnl >= 0 ? C.green : C.red;
-        const pfClr = c.profitFactor >= 1.2 ? C.green : c.profitFactor >= 1.0 ? C.gold : C.red;
+        const pfClr = profitFactorColor(c.profitFactor);
         const wrClr = c.winRate >= 50 ? C.green : C.gold;
         return `<tr>
           <td style="color:${C.textDim}">${c.rank}</td>
@@ -475,7 +504,7 @@
           <td class="mono" style="color:${pnlClr};font-weight:600">${fmtUsd(c.netPnl)}</td>
           <td class="mono" style="color:${C.text}">${c.trades}</td>
           <td class="mono" style="color:${wrClr}">${fmt(c.winRate, 1)}%</td>
-          <td class="mono" style="color:${pfClr}">${fmt(c.profitFactor)}</td>
+          <td class="mono" style="color:${pfClr}">${formatProfitFactor(c.profitFactor)}</td>
           <td class="mono" style="color:${C.textMid}">${fmt(c.maxDrawdown, 2)}%</td>
           <td class="mono" style="color:${c.expectancy >= 0 ? C.green : C.red}">${fmt(c.expectancy)}</td>
         </tr>`;
@@ -535,7 +564,7 @@
             <div style="font-size:11px;color:${C.textMid};font-family:'JetBrains Mono',monospace;margin-bottom:8px">${data.summary.bestParams}</div>
             <div class="streaks-grid">
               <div><div class="streak-label">Net P&L</div><div class="streak-value mono" style="color:${data.summary.bestNetPnl >= 0 ? C.green : C.red}">${fmtUsd(data.summary.bestNetPnl)}</div></div>
-              <div><div class="streak-label">PF</div><div class="streak-value mono" style="color:${C.gold}">${fmt(data.summary.profitFactor)}</div></div>
+              <div><div class="streak-label">PF</div><div class="streak-value mono" style="color:${C.gold}">${formatProfitFactor(data.summary.profitFactor)}</div></div>
               <div><div class="streak-label">Max DD</div><div class="streak-value mono" style="color:${C.red}">${fmt(data.summary.maxDrawdownPct, 2)}%</div></div>
             </div>
           </div>
@@ -696,7 +725,7 @@
           <div><span class="run-name">${r.name}</span><span class="run-date">${new Date(r.date).toLocaleDateString()}</span></div>
           <div class="run-stats mono">
             <span style="color:${C.textMid}">${r.trades} trades</span>
-            <span style="color:${r.pf >= 1 ? C.green : C.red}">PF ${Number(r.pf).toFixed(2)}</span>
+            <span style="color:${profitFactorColor(r.pf, 1)}">PF ${formatProfitFactor(r.pf)}</span>
             <span style="color:${r.pnl >= 0 ? C.green : C.red}">${fmtUsd(r.pnl)}</span>
             <button class="run-delete" data-key="${r.key}">×</button>
           </div>

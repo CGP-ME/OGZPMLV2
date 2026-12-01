@@ -1,0 +1,11 @@
+{
+  "frozenUtc": "2026-12-01T12:47:52.870546+00:00",
+  "primaryFreezeSha256": "a49c53eb284d974af51dc018b9695fb15e2ec83680d3dcd3dd8ff8f32352c254",
+  "artifacts": [
+    {
+      "path": "NOTE.md",
+      "bytes": 1181,
+      "sha256": "8780e3f12539825fecc0a1406ff038f35e50552ece013e3e874f3d357859aea4"
+    }
+  ]
+}

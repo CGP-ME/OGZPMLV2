@@ -1,0 +1,334 @@
+{
+  "createdAt": "2026-12-01T12:54:30.457929+00:00",
+  "question": "How does the Command Center saved profit-factor producer/save/list/reload/display path fail or mislead an operator evaluating backtest results?",
+  "baseCommit": "f505b4e1449d814639dd5ee04f4c91f5950db11a",
+  "baseTree": "23fb47b64a5cf4c17049833035de7bde7ace2601",
+  "candidateTree": "8dfb5ff70104949c5a997aea1e8483d17d1b286b",
+  "alternateObjectDirectory": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-metrics/repair-candidate/git-objects",
+  "sourceDiffSha256": "309d9e1b5de7cd7666579c725c2ef136091f57017629c2bfda14c9efa1cc069a",
+  "coverage": [
+    {
+      "path": "public/command-center.html",
+      "ref": "8dfb5ff70104949c5a997aea1e8483d17d1b286b",
+      "readRanges": [
+        [
+          1,
+          200
+        ],
+        [
+          201,
+          410
+        ],
+        [
+          293,
+          410
+        ],
+        [
+          411,
+          600
+        ],
+        [
+          601,
+          774
+        ]
+      ],
+      "fullRead": true,
+      "recoveredRanges": [
+        [
+          293,
+          410
+        ],
+        [
+          411,
+          600
+        ],
+        [
+          601,
+          774
+        ]
+      ],
+      "note": "Full candidate read; three ranges repeated after aggregate output truncation.",
+      "sha256": "8456ad85e095e3166079615b7858ef60492617f70fe6d42153695afb3817a2a5",
+      "bytes": 46171,
+      "lineCount": 774,
+      "blob": "c7cdf65a44ad19be1f59b5f9efaf6baef2a93900"
+    },
+    {
+      "path": "public/command-center.html",
+      "ref": "f505b4e1449d814639dd5ee04f4c91f5950db11a",
+      "readRanges": [
+        [
+          153,
+          157
+        ],
+        [
+          208,
+          245
+        ],
+        [
+          382,
+          425
+        ],
+        [
+          433,
+          455
+        ],
+        [
+          674,
+          716
+        ],
+        [
+          730,
+          741
+        ]
+      ],
+      "fullRead": false,
+      "note": "Base changed lines also read in complete diff; unmodified counterparts inspected in full candidate.",
+      "sha256": "92673dbbb35f835a92f19482ecbec9c1924aa7da17eb53140ec595178fc72884",
+      "bytes": 44978,
+      "lineCount": 745,
+      "blob": "fe7610ecb72b2f7757108789e959c24fbf82a02f"
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "ref": "f505b4e1449d814639dd5ee04f4c91f5950db11a",
+      "readRanges": [
+        [
+          1,
+          115
+        ],
+        [
+          1,
+          30
+        ],
+        [
+          116,
+          260
+        ],
+        [
+          261,
+          399
+        ],
+        [
+          400,
+          570
+        ],
+        [
+          570,
+          705
+        ],
+        [
+          705,
+          734
+        ],
+        [
+          735,
+          805
+        ]
+      ],
+      "fullRead": true,
+      "recoveredRanges": [
+        [
+          1,
+          30
+        ]
+      ],
+      "note": "Common to candidate. Initial beginning recovered after aggregate output truncation.",
+      "sha256": "4d473582d0e3cf6e4e3e3cb08b18e3bc4c3fe434cf77ffd9a33f4b060cca2dbb",
+      "bytes": 34821,
+      "lineCount": 805,
+      "blob": "a5b6f6409e220cd42e95fd474bedcd825a452d68",
+      "unchangedInCandidate": true
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "ref": "f505b4e1449d814639dd5ee04f4c91f5950db11a",
+      "readRanges": [
+        [
+          548,
+          642
+        ],
+        [
+          643,
+          710
+        ]
+      ],
+      "fullRead": false,
+      "sha256": "2d9ee034496f7bc571f0f2f9f876c068e3207650e722e94e6d38c8564d3ec24f",
+      "bytes": 36439,
+      "lineCount": 742,
+      "blob": "0c36c445354ee7d1dd88427a8e5d08a7bcd67461",
+      "unchangedInCandidate": true
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "ref": "f505b4e1449d814639dd5ee04f4c91f5950db11a",
+      "readRanges": [
+        [
+          438,
+          471
+        ]
+      ],
+      "fullRead": false,
+      "sha256": "f6bae8e02cde1e0a68cea5385c99ecdff9fef5fefd202206f63a0753cbc03804",
+      "bytes": 263702,
+      "lineCount": 5781,
+      "blob": "f0a2d84404d4b4310ae026057ec241a19d480d0e",
+      "unchangedInCandidate": true
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "ref": "f505b4e1449d814639dd5ee04f4c91f5950db11a",
+      "readRanges": [
+        [
+          701,
+          750
+        ],
+        [
+          771,
+          795
+        ],
+        [
+          949,
+          970
+        ]
+      ],
+      "fullRead": false,
+      "sha256": "c2d2ae5114e3ea947e29f091ebbb044ae672a4d39178877b29ad7af4ac629af8",
+      "bytes": 50573,
+      "lineCount": 1200,
+      "blob": "0625bd7249cad703bd9c64c7f863d63bd4853d2a",
+      "unchangedInCandidate": true
+    },
+    {
+      "path": "core/AtomicWrite.js",
+      "ref": "f505b4e1449d814639dd5ee04f4c91f5950db11a",
+      "readRanges": [
+        [
+          1,
+          57
+        ]
+      ],
+      "fullRead": true,
+      "sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+      "bytes": 1724,
+      "lineCount": 57,
+      "blob": "0b6703368ccd36c0bea6b8e221309ef7cc856950",
+      "unchangedInCandidate": true
+    },
+    {
+      "path": "core/PositionEffect.js",
+      "ref": "f505b4e1449d814639dd5ee04f4c91f5950db11a",
+      "readRanges": [
+        [
+          1,
+          50
+        ]
+      ],
+      "fullRead": true,
+      "sha256": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0",
+      "bytes": 1250,
+      "lineCount": 50,
+      "blob": "a37c22375049178cfd8abadbd071c235adc42bcf",
+      "unchangedInCandidate": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "ref": "f505b4e1449d814639dd5ee04f4c91f5950db11a",
+      "readRanges": [
+        [
+          1,
+          75
+        ],
+        [
+          404,
+          404
+        ],
+        [
+          862,
+          862
+        ],
+        [
+          4668,
+          4668
+        ]
+      ],
+      "fullRead": false,
+      "note": "Dependency restored exactly; only import/config-read routing inspected, not a full configuration review.",
+      "sha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+      "bytes": 267638,
+      "lineCount": 4668,
+      "blob": "07be7cbb7247cecf92a0ee28e4aad15d8288930b",
+      "unchangedInCandidate": true
+    },
+    {
+      "path": "config/settings.json",
+      "ref": "f505b4e1449d814639dd5ee04f4c91f5950db11a",
+      "readRanges": [],
+      "fullRead": false,
+      "note": "Pinned dependency bytes restored and compared; no current semantic reread.",
+      "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+      "bytes": 137656,
+      "lineCount": 3964,
+      "blob": "e99e9eb31779c1bf5d34270ae7475af39cb48e39",
+      "unchangedInCandidate": true
+    },
+    {
+      "path": "config/internals.json",
+      "ref": "f505b4e1449d814639dd5ee04f4c91f5950db11a",
+      "readRanges": [],
+      "fullRead": false,
+      "note": "Pinned dependency bytes restored and compared; no current semantic reread.",
+      "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "bytes": 104109,
+      "lineCount": 2949,
+      "blob": "3b23b6faff2587f105ab7968475ab888b281e689",
+      "unchangedInCandidate": true
+    }
+  ],
+  "launcher": {
+    "path": "scripts/test-isolated.py",
+    "readRanges": [
+      [
+        1,
+        114
+      ]
+    ],
+    "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+    "equalsBase": true
+  },
+  "executions": [
+    {
+      "variant": "base",
+      "statusPath": "runs/01-base/status.json",
+      "exitCode": 0,
+      "caseCount": 7,
+      "observationsSha256": "3a52690e95f58d07dc20dcc7ae68f8365e7d1bd822b31a4d3cde08e125938887",
+      "sourceImports": {
+        "core/BacktestRecorder.js": "4d473582d0e3cf6e4e3e3cb08b18e3bc4c3fe434cf77ffd9a33f4b060cca2dbb",
+        "foundation/ConfigLoader.js": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+        "core/AtomicWrite.js": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+        "core/PositionEffect.js": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0"
+      }
+    },
+    {
+      "variant": "candidate",
+      "statusPath": "runs/01-candidate/status.json",
+      "exitCode": 0,
+      "caseCount": 7,
+      "observationsSha256": "828faf51f98fe170e1e4884c96d61aa4bca568f23393a485ef1e251e121cf548",
+      "sourceImports": {
+        "core/BacktestRecorder.js": "4d473582d0e3cf6e4e3e3cb08b18e3bc4c3fe434cf77ffd9a33f4b060cca2dbb",
+        "foundation/ConfigLoader.js": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+        "core/AtomicWrite.js": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+        "core/PositionEffect.js": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0"
+      }
+    }
+  ],
+  "methodLimits": [
+    "In-memory DOM/FileReader/localStorage adapters; full actual inline page script with actual handlers.",
+    "Actual Recorder methods, synthetic inputs. Matrix producer route source-traced; imported matrix rows synthetic.",
+    "One accidental broad tracked git grep output was captured then discarded before display or inspection. No output from it informed conclusions.",
+    "Memory registry lookup restricted to standing correctness/scope rules. No historical findings used."
+  ]
+}

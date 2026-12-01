@@ -1,0 +1,1251 @@
+{
+  "baseCommit": "f505b4e1449d814639dd5ee04f4c91f5950db11a",
+  "candidateTree": "8dfb5ff70104949c5a997aea1e8483d17d1b286b",
+  "candidateSha256": "8456ad85e095e3166079615b7858ef60492617f70fe6d42153695afb3817a2a5",
+  "phase": "Author verification, not independent review",
+  "runs": {
+    "v1": {
+      "transport": {
+        "command": [
+          "python3",
+          "scripts/test-isolated.py",
+          "--fixture",
+          "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-metrics/repair-candidate/fixtures/saved-metrics-v1.py",
+          "--",
+          "python3",
+          "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-metrics/repair-candidate/fixtures/saved-metrics-v1.py"
+        ],
+        "fixtureSha256": "09bddb22995b40ebe058700c06cccd9def475c8ef107ae9012dcd8a06902ee56",
+        "exitCode": 0
+      },
+      "child": {
+        "command": [
+          "node",
+          "saved-metrics-method.cjs"
+        ],
+        "startedUtc": "2026-12-01T12:32:20.077662+00:00",
+        "source": {
+          "source": {
+            "baseCommit": "f505b4e1449d814639dd5ee04f4c91f5950db11a",
+            "baseTree": "23fb47b64a5cf4c17049833035de7bde7ace2601",
+            "candidateTree": "4680960d12dfee341c8cb161324018d7c33138ae",
+            "candidatePublicTree": "4b2a26b2cb2987899f20cc78207845bf4a8b40bd",
+            "candidateBlob": "d9a12317025d2b0cc0db74ec2679817877d47a61",
+            "baseBlob": "fe7610ecb72b2f7757108789e959c24fbf82a02f",
+            "path": "public/command-center.html",
+            "baseSha256": "92673dbbb35f835a92f19482ecbec9c1924aa7da17eb53140ec595178fc72884",
+            "candidateSha256": "da7e89acf32a3aad8860824a4010ea0051f2729f1bd33b61fb38f9f713f7d817",
+            "diffSha256": "b85755cab1f8ed29248273fe22a626df5f3ae1eba55c0e2b99cd29026d4a88bd",
+            "changedPaths": [
+              "public/command-center.html"
+            ],
+            "privateObjectDirectory": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-metrics/repair-candidate/git-objects",
+            "objectCustody": "Three new Git objects are written only in this packet private object directory. Shared Git object database/index not mutated. Read this candidate with GIT_ALTERNATE_OBJECT_DIRECTORIES set to the private directory; unchanged tree entries resolve from repository base objects."
+          },
+          "methodCodeSha256": "4d463394fdd931eb11f489ee325ee55f2e7b5308529dcaa92e38fcd43a396eae",
+          "reusedInputs": [
+            {
+              "path": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-export-contract/independent-review/run-v1/artifacts/candidate/native-replay.csv",
+              "sha256": "9f9d44db2d07bb704f67aa17aa88eddfcb22fc6e6c32431d002b79d85e3973b4",
+              "reason": "Own frozen synthetic input reused for author verification; not another native trading replay"
+            },
+            {
+              "path": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-export-contract/independent-review/run-v1/artifacts/candidate/legacy-ogz-ms.csv",
+              "sha256": "32a1d16d46464232f30f69b164fd5b05ba504151eccebcd8b693529d23e2d181",
+              "reason": "Own frozen synthetic input reused for author verification; not another native trading replay"
+            },
+            {
+              "path": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-export-contract/independent-review/run-v1/artifacts/candidate/tradingview.csv",
+              "sha256": "1297d80b2939659af4e14249d5c41e9e481e6f4711c0e8e29343bff611d86d1f",
+              "reason": "Own frozen synthetic input reused for author verification; not another native trading replay"
+            }
+          ]
+        },
+        "scope": "Actual page methods and event callbacks using declared browser boundary shims. No trading modules, network, real credentials or real browser state.",
+        "exitCode": 0,
+        "finishedUtc": "2026-12-01T12:32:20.493837+00:00"
+      },
+      "unexpectedErrors": [],
+      "checks": 141
+    },
+    "v2": {
+      "transport": {
+        "command": [
+          "python3",
+          "scripts/test-isolated.py",
+          "--fixture",
+          "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-metrics/repair-candidate/fixtures/saved-metrics-v2.py",
+          "--",
+          "python3",
+          "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-metrics/repair-candidate/fixtures/saved-metrics-v2.py"
+        ],
+        "fixtureSha256": "63970d046f9c53e1dc5fde73f1ec1ce836be8832ebc68431c2706a1fc3160b03",
+        "exitCode": 0
+      },
+      "child": {
+        "command": [
+          "node",
+          "saved-metrics-method.cjs"
+        ],
+        "startedUtc": "2026-12-01T12:35:28.433654+00:00",
+        "source": {
+          "source": {
+            "baseCommit": "f505b4e1449d814639dd5ee04f4c91f5950db11a",
+            "baseTree": "23fb47b64a5cf4c17049833035de7bde7ace2601",
+            "candidateTree": "8dfb5ff70104949c5a997aea1e8483d17d1b286b",
+            "candidatePublicTree": "01808a1dc3e7c5b443e1dbbee5810b0f3bb0f361",
+            "candidateBlob": "c7cdf65a44ad19be1f59b5f9efaf6baef2a93900",
+            "baseBlob": "fe7610ecb72b2f7757108789e959c24fbf82a02f",
+            "path": "public/command-center.html",
+            "baseSha256": "92673dbbb35f835a92f19482ecbec9c1924aa7da17eb53140ec595178fc72884",
+            "candidateSha256": "8456ad85e095e3166079615b7858ef60492617f70fe6d42153695afb3817a2a5",
+            "diffSha256": "309d9e1b5de7cd7666579c725c2ef136091f57017629c2bfda14c9efa1cc069a",
+            "changedPaths": [
+              "public/command-center.html"
+            ],
+            "version": "v2",
+            "firstVersionTree": "4680960d12dfee341c8cb161324018d7c33138ae",
+            "privateObjectDirectory": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-metrics/repair-candidate/git-objects",
+            "objectCustody": "Six new Git objects total (three per author version), written only in this packet private object directory. Shared Git object database/index not mutated. Read candidates with GIT_ALTERNATE_OBJECT_DIRECTORIES set to this private directory; unchanged tree entries resolve from repository base objects."
+          },
+          "methodCodeSha256": "0db02ad1c0149d03cfe702a72d27e5c4eb7970fafd0fea63a04cb9d5a8c882a0",
+          "reusedInputs": [
+            {
+              "path": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-export-contract/independent-review/run-v1/artifacts/candidate/native-replay.csv",
+              "sha256": "9f9d44db2d07bb704f67aa17aa88eddfcb22fc6e6c32431d002b79d85e3973b4",
+              "reason": "Own frozen synthetic input reused; no new native trading replay"
+            },
+            {
+              "path": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-export-contract/independent-review/run-v1/artifacts/candidate/legacy-ogz-ms.csv",
+              "sha256": "32a1d16d46464232f30f69b164fd5b05ba504151eccebcd8b693529d23e2d181",
+              "reason": "Own frozen synthetic input reused; no new native trading replay"
+            },
+            {
+              "path": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-export-contract/independent-review/run-v1/artifacts/candidate/tradingview.csv",
+              "sha256": "1297d80b2939659af4e14249d5c41e9e481e6f4711c0e8e29343bff611d86d1f",
+              "reason": "Own frozen synthetic input reused; no new native trading replay"
+            }
+          ],
+          "firstVersion": {
+            "baseCommit": "f505b4e1449d814639dd5ee04f4c91f5950db11a",
+            "baseTree": "23fb47b64a5cf4c17049833035de7bde7ace2601",
+            "candidateTree": "4680960d12dfee341c8cb161324018d7c33138ae",
+            "candidatePublicTree": "4b2a26b2cb2987899f20cc78207845bf4a8b40bd",
+            "candidateBlob": "d9a12317025d2b0cc0db74ec2679817877d47a61",
+            "baseBlob": "fe7610ecb72b2f7757108789e959c24fbf82a02f",
+            "path": "public/command-center.html",
+            "baseSha256": "92673dbbb35f835a92f19482ecbec9c1924aa7da17eb53140ec595178fc72884",
+            "candidateSha256": "da7e89acf32a3aad8860824a4010ea0051f2729f1bd33b61fb38f9f713f7d817",
+            "diffSha256": "b85755cab1f8ed29248273fe22a626df5f3ae1eba55c0e2b99cd29026d4a88bd",
+            "changedPaths": [
+              "public/command-center.html"
+            ],
+            "privateObjectDirectory": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-metrics/repair-candidate/git-objects",
+            "objectCustody": "Three new Git objects are written only in this packet private object directory. Shared Git object database/index not mutated. Read this candidate with GIT_ALTERNATE_OBJECT_DIRECTORIES set to the private directory; unchanged tree entries resolve from repository base objects."
+          }
+        },
+        "scope": "Actual page methods and event callbacks using declared browser boundary shims. No trading modules, network, real credentials or real browser state.",
+        "exitCode": 0,
+        "finishedUtc": "2026-12-01T12:35:28.850572+00:00"
+      },
+      "unexpectedErrors": [],
+      "checks": 154
+    }
+  },
+  "finalCases": [
+    {
+      "variant": "base",
+      "name": "native-all-winning",
+      "before": {
+        "profitFactor": {
+          "type": "number",
+          "value": "positive-infinity"
+        },
+        "label": "\u221e",
+        "avg": null
+      },
+      "saved": {
+        "profitFactor": {
+          "type": "object",
+          "value": null
+        },
+        "listProfitFactor": {
+          "type": "object",
+          "value": null
+        }
+      },
+      "after": {
+        "profitFactor": {
+          "type": "object",
+          "value": null
+        },
+        "label": "0.00",
+        "listLabel": "0.00",
+        "avgLabel": null,
+        "rowLabels": null
+      }
+    },
+    {
+      "variant": "base",
+      "name": "legacy-ogz-mixed",
+      "before": {
+        "profitFactor": {
+          "type": "number",
+          "value": 0.5272727272727272
+        },
+        "label": "0.53",
+        "avg": null
+      },
+      "saved": {
+        "profitFactor": {
+          "type": "number",
+          "value": 0.5272727272727272
+        },
+        "listProfitFactor": {
+          "type": "number",
+          "value": 0.5272727272727272
+        }
+      },
+      "after": {
+        "profitFactor": {
+          "type": "number",
+          "value": 0.5272727272727272
+        },
+        "label": "0.53",
+        "listLabel": "0.53",
+        "avgLabel": null,
+        "rowLabels": null
+      }
+    },
+    {
+      "variant": "base",
+      "name": "generic-finite",
+      "before": {
+        "profitFactor": {
+          "type": "number",
+          "value": 2.4
+        },
+        "label": "2.40",
+        "avg": null
+      },
+      "saved": {
+        "profitFactor": {
+          "type": "number",
+          "value": 2.4
+        },
+        "listProfitFactor": {
+          "type": "number",
+          "value": 2.4
+        }
+      },
+      "after": {
+        "profitFactor": {
+          "type": "number",
+          "value": 2.4
+        },
+        "label": "2.40",
+        "listLabel": "2.40",
+        "avgLabel": null,
+        "rowLabels": null
+      }
+    },
+    {
+      "variant": "base",
+      "name": "generic-zero-with-loss",
+      "before": {
+        "profitFactor": {
+          "type": "number",
+          "value": 0
+        },
+        "label": "0.00",
+        "avg": null
+      },
+      "saved": {
+        "profitFactor": {
+          "type": "number",
+          "value": 0
+        },
+        "listProfitFactor": {
+          "type": "number",
+          "value": 0
+        }
+      },
+      "after": {
+        "profitFactor": {
+          "type": "number",
+          "value": 0
+        },
+        "label": "0.00",
+        "listLabel": "0.00",
+        "avgLabel": null,
+        "rowLabels": null
+      }
+    },
+    {
+      "variant": "base",
+      "name": "generic-flat-unavailable",
+      "before": {
+        "profitFactor": {
+          "type": "number",
+          "value": 0
+        },
+        "label": "0.00",
+        "avg": null
+      },
+      "saved": {
+        "profitFactor": {
+          "type": "number",
+          "value": 0
+        },
+        "listProfitFactor": {
+          "type": "number",
+          "value": 0
+        }
+      },
+      "after": {
+        "profitFactor": {
+          "type": "number",
+          "value": 0
+        },
+        "label": "0.00",
+        "listLabel": "0.00",
+        "avgLabel": null,
+        "rowLabels": null
+      }
+    },
+    {
+      "variant": "base",
+      "name": "generic-ratio-overflow-with-loss",
+      "before": {
+        "profitFactor": {
+          "type": "number",
+          "value": "positive-infinity"
+        },
+        "label": "\u221e",
+        "avg": null
+      },
+      "saved": {
+        "profitFactor": {
+          "type": "object",
+          "value": null
+        },
+        "listProfitFactor": {
+          "type": "object",
+          "value": null
+        }
+      },
+      "after": {
+        "profitFactor": {
+          "type": "object",
+          "value": null
+        },
+        "label": "0.00",
+        "listLabel": "0.00",
+        "avgLabel": null,
+        "rowLabels": null
+      }
+    },
+    {
+      "variant": "base",
+      "name": "tradingview-all-winning",
+      "before": {
+        "profitFactor": {
+          "type": "number",
+          "value": "positive-infinity"
+        },
+        "label": "\u221e",
+        "avg": null
+      },
+      "saved": {
+        "profitFactor": {
+          "type": "object",
+          "value": null
+        },
+        "listProfitFactor": {
+          "type": "object",
+          "value": null
+        }
+      },
+      "after": {
+        "profitFactor": {
+          "type": "object",
+          "value": null
+        },
+        "label": "0.00",
+        "listLabel": "0.00",
+        "avgLabel": null,
+        "rowLabels": null
+      }
+    },
+    {
+      "variant": "base",
+      "name": "matrix-finite",
+      "before": {
+        "profitFactor": {
+          "type": "number",
+          "value": 2
+        },
+        "label": "2.00",
+        "avg": {
+          "type": "number",
+          "value": 1.25
+        }
+      },
+      "saved": {
+        "profitFactor": {
+          "type": "number",
+          "value": 2
+        },
+        "listProfitFactor": {
+          "type": "number",
+          "value": 2
+        }
+      },
+      "after": {
+        "profitFactor": {
+          "type": "number",
+          "value": 2
+        },
+        "label": "2.00",
+        "listLabel": "2.00",
+        "avgLabel": "1.25",
+        "rowLabels": [
+          "2.00",
+          "0.50"
+        ]
+      }
+    },
+    {
+      "variant": "base",
+      "name": "matrix-unbounded",
+      "before": {
+        "profitFactor": {
+          "type": "number",
+          "value": "positive-infinity"
+        },
+        "label": "Infinity",
+        "avg": {
+          "type": "number",
+          "value": "positive-infinity"
+        }
+      },
+      "saved": {
+        "profitFactor": {
+          "type": "object",
+          "value": null
+        },
+        "listProfitFactor": {
+          "type": "object",
+          "value": null
+        }
+      },
+      "after": {
+        "profitFactor": {
+          "type": "object",
+          "value": null
+        },
+        "label": "0.00",
+        "listLabel": "0.00",
+        "avgLabel": "0.00",
+        "rowLabels": [
+          "0.00",
+          "2.00"
+        ]
+      }
+    },
+    {
+      "variant": "base",
+      "name": "matrix-unavailable",
+      "before": {
+        "profitFactor": {
+          "type": "number",
+          "value": 0
+        },
+        "label": "0.00",
+        "avg": {
+          "type": "number",
+          "value": 1
+        }
+      },
+      "saved": {
+        "profitFactor": {
+          "type": "number",
+          "value": 0
+        },
+        "listProfitFactor": {
+          "type": "number",
+          "value": 0
+        }
+      },
+      "after": {
+        "profitFactor": {
+          "type": "number",
+          "value": 0
+        },
+        "label": "0.00",
+        "listLabel": "0.00",
+        "avgLabel": "1.00",
+        "rowLabels": [
+          "0.00",
+          "2.00"
+        ]
+      }
+    },
+    {
+      "variant": "base",
+      "name": "matrix-na-unbounded",
+      "before": {
+        "profitFactor": {
+          "type": "number",
+          "value": 0
+        },
+        "label": "0.00",
+        "avg": {
+          "type": "number",
+          "value": "positive-infinity"
+        }
+      },
+      "saved": {
+        "profitFactor": {
+          "type": "number",
+          "value": 0
+        },
+        "listProfitFactor": {
+          "type": "number",
+          "value": 0
+        }
+      },
+      "after": {
+        "profitFactor": {
+          "type": "number",
+          "value": 0
+        },
+        "label": "0.00",
+        "listLabel": "0.00",
+        "avgLabel": "0.00",
+        "rowLabels": [
+          "0.00",
+          "0.00"
+        ]
+      }
+    },
+    {
+      "variant": "base",
+      "name": "matrix-finite-zero",
+      "before": {
+        "profitFactor": {
+          "type": "number",
+          "value": 0
+        },
+        "label": "0.00",
+        "avg": {
+          "type": "number",
+          "value": 0.55
+        }
+      },
+      "saved": {
+        "profitFactor": {
+          "type": "number",
+          "value": 0
+        },
+        "listProfitFactor": {
+          "type": "number",
+          "value": 0
+        }
+      },
+      "after": {
+        "profitFactor": {
+          "type": "number",
+          "value": 0
+        },
+        "label": "0.00",
+        "listLabel": "0.00",
+        "avgLabel": "0.55",
+        "rowLabels": [
+          "0.00",
+          "1.10"
+        ]
+      }
+    },
+    {
+      "variant": "candidate",
+      "name": "native-all-winning",
+      "before": {
+        "profitFactor": {
+          "type": "string",
+          "value": "unbounded"
+        },
+        "label": "\u221e",
+        "avg": null
+      },
+      "saved": {
+        "profitFactor": {
+          "type": "string",
+          "value": "unbounded"
+        },
+        "listProfitFactor": {
+          "type": "string",
+          "value": "unbounded"
+        }
+      },
+      "after": {
+        "profitFactor": {
+          "type": "string",
+          "value": "unbounded"
+        },
+        "label": "\u221e",
+        "listLabel": "\u221e",
+        "avgLabel": null,
+        "rowLabels": null
+      }
+    },
+    {
+      "variant": "candidate",
+      "name": "legacy-ogz-mixed",
+      "before": {
+        "profitFactor": {
+          "type": "number",
+          "value": 0.5272727272727272
+        },
+        "label": "0.53",
+        "avg": null
+      },
+      "saved": {
+        "profitFactor": {
+          "type": "number",
+          "value": 0.5272727272727272
+        },
+        "listProfitFactor": {
+          "type": "number",
+          "value": 0.5272727272727272
+        }
+      },
+      "after": {
+        "profitFactor": {
+          "type": "number",
+          "value": 0.5272727272727272
+        },
+        "label": "0.53",
+        "listLabel": "0.53",
+        "avgLabel": null,
+        "rowLabels": null
+      }
+    },
+    {
+      "variant": "candidate",
+      "name": "generic-finite",
+      "before": {
+        "profitFactor": {
+          "type": "number",
+          "value": 2.4
+        },
+        "label": "2.40",
+        "avg": null
+      },
+      "saved": {
+        "profitFactor": {
+          "type": "number",
+          "value": 2.4
+        },
+        "listProfitFactor": {
+          "type": "number",
+          "value": 2.4
+        }
+      },
+      "after": {
+        "profitFactor": {
+          "type": "number",
+          "value": 2.4
+        },
+        "label": "2.40",
+        "listLabel": "2.40",
+        "avgLabel": null,
+        "rowLabels": null
+      }
+    },
+    {
+      "variant": "candidate",
+      "name": "generic-zero-with-loss",
+      "before": {
+        "profitFactor": {
+          "type": "number",
+          "value": 0
+        },
+        "label": "0.00",
+        "avg": null
+      },
+      "saved": {
+        "profitFactor": {
+          "type": "number",
+          "value": 0
+        },
+        "listProfitFactor": {
+          "type": "number",
+          "value": 0
+        }
+      },
+      "after": {
+        "profitFactor": {
+          "type": "number",
+          "value": 0
+        },
+        "label": "0.00",
+        "listLabel": "0.00",
+        "avgLabel": null,
+        "rowLabels": null
+      }
+    },
+    {
+      "variant": "candidate",
+      "name": "generic-flat-unavailable",
+      "before": {
+        "profitFactor": {
+          "type": "object",
+          "value": null
+        },
+        "label": "N/A",
+        "avg": null
+      },
+      "saved": {
+        "profitFactor": {
+          "type": "object",
+          "value": null
+        },
+        "listProfitFactor": {
+          "type": "object",
+          "value": null
+        }
+      },
+      "after": {
+        "profitFactor": {
+          "type": "object",
+          "value": null
+        },
+        "label": "N/A",
+        "listLabel": "N/A",
+        "avgLabel": null,
+        "rowLabels": null
+      }
+    },
+    {
+      "variant": "candidate",
+      "name": "generic-ratio-overflow-with-loss",
+      "before": {
+        "profitFactor": {
+          "type": "object",
+          "value": null
+        },
+        "label": "N/A",
+        "avg": null
+      },
+      "saved": {
+        "profitFactor": {
+          "type": "object",
+          "value": null
+        },
+        "listProfitFactor": {
+          "type": "object",
+          "value": null
+        }
+      },
+      "after": {
+        "profitFactor": {
+          "type": "object",
+          "value": null
+        },
+        "label": "N/A",
+        "listLabel": "N/A",
+        "avgLabel": null,
+        "rowLabels": null
+      }
+    },
+    {
+      "variant": "candidate",
+      "name": "tradingview-all-winning",
+      "before": {
+        "profitFactor": {
+          "type": "string",
+          "value": "unbounded"
+        },
+        "label": "\u221e",
+        "avg": null
+      },
+      "saved": {
+        "profitFactor": {
+          "type": "string",
+          "value": "unbounded"
+        },
+        "listProfitFactor": {
+          "type": "string",
+          "value": "unbounded"
+        }
+      },
+      "after": {
+        "profitFactor": {
+          "type": "string",
+          "value": "unbounded"
+        },
+        "label": "\u221e",
+        "listLabel": "\u221e",
+        "avgLabel": null,
+        "rowLabels": null
+      }
+    },
+    {
+      "variant": "candidate",
+      "name": "matrix-finite",
+      "before": {
+        "profitFactor": {
+          "type": "number",
+          "value": 2
+        },
+        "label": "2.00",
+        "avg": {
+          "type": "number",
+          "value": 1.25
+        }
+      },
+      "saved": {
+        "profitFactor": {
+          "type": "number",
+          "value": 2
+        },
+        "listProfitFactor": {
+          "type": "number",
+          "value": 2
+        }
+      },
+      "after": {
+        "profitFactor": {
+          "type": "number",
+          "value": 2
+        },
+        "label": "2.00",
+        "listLabel": "2.00",
+        "avgLabel": "1.25",
+        "rowLabels": [
+          "2.00",
+          "0.50"
+        ]
+      }
+    },
+    {
+      "variant": "candidate",
+      "name": "matrix-unbounded",
+      "before": {
+        "profitFactor": {
+          "type": "string",
+          "value": "unbounded"
+        },
+        "label": "\u221e",
+        "avg": {
+          "type": "string",
+          "value": "unbounded"
+        }
+      },
+      "saved": {
+        "profitFactor": {
+          "type": "string",
+          "value": "unbounded"
+        },
+        "listProfitFactor": {
+          "type": "string",
+          "value": "unbounded"
+        }
+      },
+      "after": {
+        "profitFactor": {
+          "type": "string",
+          "value": "unbounded"
+        },
+        "label": "\u221e",
+        "listLabel": "\u221e",
+        "avgLabel": "\u221e",
+        "rowLabels": [
+          "\u221e",
+          "2.00"
+        ]
+      }
+    },
+    {
+      "variant": "candidate",
+      "name": "matrix-unavailable",
+      "before": {
+        "profitFactor": {
+          "type": "object",
+          "value": null
+        },
+        "label": "N/A",
+        "avg": {
+          "type": "object",
+          "value": null
+        }
+      },
+      "saved": {
+        "profitFactor": {
+          "type": "object",
+          "value": null
+        },
+        "listProfitFactor": {
+          "type": "object",
+          "value": null
+        }
+      },
+      "after": {
+        "profitFactor": {
+          "type": "object",
+          "value": null
+        },
+        "label": "N/A",
+        "listLabel": "N/A",
+        "avgLabel": "N/A",
+        "rowLabels": [
+          "N/A",
+          "2.00"
+        ]
+      }
+    },
+    {
+      "variant": "candidate",
+      "name": "matrix-na-unbounded",
+      "before": {
+        "profitFactor": {
+          "type": "object",
+          "value": null
+        },
+        "label": "N/A",
+        "avg": {
+          "type": "object",
+          "value": null
+        }
+      },
+      "saved": {
+        "profitFactor": {
+          "type": "object",
+          "value": null
+        },
+        "listProfitFactor": {
+          "type": "object",
+          "value": null
+        }
+      },
+      "after": {
+        "profitFactor": {
+          "type": "object",
+          "value": null
+        },
+        "label": "N/A",
+        "listLabel": "N/A",
+        "avgLabel": "N/A",
+        "rowLabels": [
+          "N/A",
+          "\u221e"
+        ]
+      }
+    },
+    {
+      "variant": "candidate",
+      "name": "matrix-finite-zero",
+      "before": {
+        "profitFactor": {
+          "type": "number",
+          "value": 0
+        },
+        "label": "0.00",
+        "avg": {
+          "type": "number",
+          "value": 0.55
+        }
+      },
+      "saved": {
+        "profitFactor": {
+          "type": "number",
+          "value": 0
+        },
+        "listProfitFactor": {
+          "type": "number",
+          "value": 0
+        }
+      },
+      "after": {
+        "profitFactor": {
+          "type": "number",
+          "value": 0
+        },
+        "label": "0.00",
+        "listLabel": "0.00",
+        "avgLabel": "0.55",
+        "rowLabels": [
+          "0.00",
+          "1.10"
+        ]
+      }
+    }
+  ],
+  "legacyCases": [
+    {
+      "name": "legacy-native-all-winning",
+      "variant": "base",
+      "listLabel": "0.00",
+      "mainLabel": "0.00",
+      "summaryProfitFactor": {
+        "type": "object",
+        "value": null
+      },
+      "avgLabel": null,
+      "rowLabels": null,
+      "checks": [
+        {
+          "name": "legacy-storage-not-migrated",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "legacy-native-all-winning",
+      "variant": "candidate",
+      "listLabel": "N/A",
+      "mainLabel": "N/A",
+      "summaryProfitFactor": {
+        "type": "object",
+        "value": null
+      },
+      "avgLabel": null,
+      "rowLabels": null,
+      "checks": [
+        {
+          "name": "legacy-storage-not-migrated",
+          "ok": true
+        },
+        {
+          "name": "legacy-meaning-not-inferred",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "legacy-generic-zero-with-loss",
+      "variant": "base",
+      "listLabel": "0.00",
+      "mainLabel": "0.00",
+      "summaryProfitFactor": {
+        "type": "number",
+        "value": 0
+      },
+      "avgLabel": null,
+      "rowLabels": null,
+      "checks": [
+        {
+          "name": "legacy-storage-not-migrated",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "legacy-generic-zero-with-loss",
+      "variant": "candidate",
+      "listLabel": "0.00",
+      "mainLabel": "0.00",
+      "summaryProfitFactor": {
+        "type": "number",
+        "value": 0
+      },
+      "avgLabel": null,
+      "rowLabels": null,
+      "checks": [
+        {
+          "name": "legacy-storage-not-migrated",
+          "ok": true
+        },
+        {
+          "name": "legacy-meaning-not-inferred",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "legacy-matrix-unbounded",
+      "variant": "base",
+      "listLabel": "0.00",
+      "mainLabel": "0.00",
+      "summaryProfitFactor": {
+        "type": "object",
+        "value": null
+      },
+      "avgLabel": "0.00",
+      "rowLabels": [
+        "0.00",
+        "2.00"
+      ],
+      "checks": [
+        {
+          "name": "legacy-storage-not-migrated",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "legacy-matrix-unbounded",
+      "variant": "candidate",
+      "listLabel": "N/A",
+      "mainLabel": "N/A",
+      "summaryProfitFactor": {
+        "type": "object",
+        "value": null
+      },
+      "avgLabel": "N/A",
+      "rowLabels": [
+        "N/A",
+        "2.00"
+      ],
+      "checks": [
+        {
+          "name": "legacy-storage-not-migrated",
+          "ok": true
+        },
+        {
+          "name": "legacy-meaning-not-inferred",
+          "ok": true
+        },
+        {
+          "name": "legacy-matrix-null-retained",
+          "ok": true
+        }
+      ]
+    }
+  ],
+  "firstVersionDefect": [
+    {
+      "name": "author-v1-overflow-counterexample",
+      "variant": "author-v1",
+      "recordedLossRows": 1,
+      "produced": {
+        "type": "string",
+        "value": "unbounded"
+      },
+      "saved": "unbounded",
+      "label": "\u221e",
+      "checks": [
+        {
+          "name": "first-version-misclassification-reproduced",
+          "ok": true
+        },
+        {
+          "name": "final-version-does-not-claim-no-loss",
+          "ok": true
+        }
+      ]
+    }
+  ],
+  "preservation": [
+    {
+      "name": "native-all-winning",
+      "checks": [
+        {
+          "name": "base-candidate-other-data-equal",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "legacy-ogz-mixed",
+      "checks": [
+        {
+          "name": "base-candidate-other-data-equal",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "generic-finite",
+      "checks": [
+        {
+          "name": "base-candidate-other-data-equal",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "generic-zero-with-loss",
+      "checks": [
+        {
+          "name": "base-candidate-other-data-equal",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "generic-flat-unavailable",
+      "checks": [
+        {
+          "name": "base-candidate-other-data-equal",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "generic-ratio-overflow-with-loss",
+      "checks": [
+        {
+          "name": "base-candidate-other-data-equal",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "tradingview-all-winning",
+      "checks": [
+        {
+          "name": "base-candidate-other-data-equal",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "matrix-finite",
+      "checks": [
+        {
+          "name": "base-candidate-other-data-equal",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "matrix-unbounded",
+      "checks": [
+        {
+          "name": "base-candidate-other-data-equal",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "matrix-unavailable",
+      "checks": [
+        {
+          "name": "base-candidate-other-data-equal",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "matrix-na-unbounded",
+      "checks": [
+        {
+          "name": "base-candidate-other-data-equal",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "name": "matrix-finite-zero",
+      "checks": [
+        {
+          "name": "base-candidate-other-data-equal",
+          "ok": true
+        }
+      ]
+    }
+  ],
+  "nativeReplay": "No new native trading replay. Reused exact synthetic native CSV SHA256 9f9d44db2d07bb704f67aa17aa88eddfcb22fc6e6c32431d002b79d85e3973b4; provenance is the frozen independent export review."
+}

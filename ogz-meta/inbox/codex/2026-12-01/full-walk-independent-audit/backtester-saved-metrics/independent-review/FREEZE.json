@@ -1,0 +1,146 @@
+{
+  "frozenAt": "2026-12-01T12:55:34.998684+00:00",
+  "question": "Command Center saved profit-factor producer, JSON/list, reload and display behavior.",
+  "baseCommit": "f505b4e1449d814639dd5ee04f4c91f5950db11a",
+  "candidateTree": "8dfb5ff70104949c5a997aea1e8483d17d1b286b",
+  "disposition": "No introduced blocker found for the scoped saved profit-factor path; base false-zero behaviors reproduced and candidate representation preserved.",
+  "authorFindingsReadBeforeFreeze": false,
+  "executions": 2,
+  "casesPerExecution": 7,
+  "failedExecutions": 0,
+  "browserAdaptersExplicitlyDisclosed": true,
+  "fileCount": 26,
+  "totalBytes": 1793680,
+  "files": [
+    {
+      "path": "END.json",
+      "sha256": "ea4a1593f4e396fed0f6d05c581594f8849c09a73b3f6e61eec2c0a76298a2b4",
+      "bytes": 5320
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "ccb947d74e80bef3169637a33b500605eea420e0e4bc6d9524ebb859329a386f",
+      "bytes": 11983
+    },
+    {
+      "path": "SOURCE-DIFF-COMMANDS.json",
+      "sha256": "13d6ff37bcc376062f07d5a720541cb8d70612e3af413dd0c4ab7c8093b28aec",
+      "bytes": 11792
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "sha256": "60b073b0a21d075332037c14181722e80043b49922e7168d0c02802bc7e6803b",
+      "bytes": 9397
+    },
+    {
+      "path": "START.json",
+      "sha256": "df7b3f3c6e541b082d2252db308bbd6135db513ea7bf0635d03f5dd45074025c",
+      "bytes": 7710
+    },
+    {
+      "path": "fixtures/page-flow-v1.cjs",
+      "sha256": "41f321cd0de50690c3df1cc456b9368d62859a161bb16f86c4ab24557f956663",
+      "bytes": 11770
+    },
+    {
+      "path": "fixtures/run-isolated-v1.py",
+      "sha256": "f012af4a081e39b38d931bc0b31fee166c69917431881a185922bc1ab98cf14c",
+      "bytes": 1108
+    },
+    {
+      "path": "fixtures/source-bundle-v1.json",
+      "sha256": "ff2272fb17f09b81bf9cd43692fc038824e981a58a97c796642a7bc13e125346",
+      "bytes": 853846
+    },
+    {
+      "path": "runs/01-base/command.json",
+      "sha256": "6d15576b627a42ec290d8aa34ea1e87b043efb0972c2bf7aa1632dfcfad9de56",
+      "bytes": 1504
+    },
+    {
+      "path": "runs/01-base/observations.json",
+      "sha256": "3a52690e95f58d07dc20dcc7ae68f8365e7d1bd822b31a4d3cde08e125938887",
+      "bytes": 172112
+    },
+    {
+      "path": "runs/01-base/status.json",
+      "sha256": "b69bf0120c5b34d5a0ec4438ff02bbea4cc0e99e57b6d33f1e5c9689fada47d4",
+      "bytes": 1619
+    },
+    {
+      "path": "runs/01-base/stderr.txt",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "runs/01-base/stdout.txt",
+      "sha256": "56ad5947414ee7fd0ffaa90a3e79b3fb66be8e4a12d3624d225a6e4ac5dfa22e",
+      "bytes": 151691
+    },
+    {
+      "path": "runs/01-candidate/command.json",
+      "sha256": "5252ff6e71764278d2211c1dea7279721f84cf9d8bc5d3346dfd4d98a1491ed7",
+      "bytes": 1509
+    },
+    {
+      "path": "runs/01-candidate/observations.json",
+      "sha256": "828faf51f98fe170e1e4884c96d61aa4bca568f23393a485ef1e251e121cf548",
+      "bytes": 172171
+    },
+    {
+      "path": "runs/01-candidate/status.json",
+      "sha256": "ef033ad8903f00ccdb1c51ce18a9277c9ce921f15f8116b7faee685f1df4a0c9",
+      "bytes": 1624
+    },
+    {
+      "path": "runs/01-candidate/stderr.txt",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "runs/01-candidate/stdout.txt",
+      "sha256": "d52d4d99e07b90d3e338b8c9ab074d3f101d05102598219c5de51b91c982158a",
+      "bytes": 151734
+    },
+    {
+      "path": "source/base/public/command-center.html",
+      "sha256": "92673dbbb35f835a92f19482ecbec9c1924aa7da17eb53140ec595178fc72884",
+      "bytes": 44978
+    },
+    {
+      "path": "source/candidate/public/command-center.html",
+      "sha256": "8456ad85e095e3166079615b7858ef60492617f70fe6d42153695afb3817a2a5",
+      "bytes": 46171
+    },
+    {
+      "path": "source/common/core/AtomicWrite.js",
+      "sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+      "bytes": 1724
+    },
+    {
+      "path": "source/common/core/BacktestRecorder.js",
+      "sha256": "4d473582d0e3cf6e4e3e3cb08b18e3bc4c3fe434cf77ffd9a33f4b060cca2dbb",
+      "bytes": 34821
+    },
+    {
+      "path": "source/common/core/BacktestRunner.js",
+      "sha256": "2d9ee034496f7bc571f0f2f9f876c068e3207650e722e94e6d38c8564d3ec24f",
+      "bytes": 36439
+    },
+    {
+      "path": "source/common/core/PositionEffect.js",
+      "sha256": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0",
+      "bytes": 1250
+    },
+    {
+      "path": "source/common/tools/matrix-sweep.js",
+      "sha256": "c2d2ae5114e3ea947e29f091ebbb044ae672a4d39178877b29ad7af4ac629af8",
+      "bytes": 50573
+    },
+    {
+      "path": "source.diff",
+      "sha256": "309d9e1b5de7cd7666579c725c2ef136091f57017629c2bfda14c9efa1cc069a",
+      "bytes": 10646
+    }
+  ]
+}
