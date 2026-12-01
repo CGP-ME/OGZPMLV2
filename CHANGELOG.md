@@ -1,3 +1,11 @@
+## 2026-12-01 — Map the full walk to explicit research evidence
+
+Problem: the expanded walk contains later settings, recovery and frontend requirements, and historical agent notes conflict with later user instructions. A topic assignment alone cannot establish that the whole requirement was examined.
+
+Change: added `ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/REQUIREMENTS-COVERAGE.md`, mapping the complete expanded walk and current doctrine/rulings to evidence obligations and research owners across all eleven stops. Recorded the unresolved loss-rule chronology, historical fee assumption, current sizing revision, per-trade setting scope, crash-recovery limits and the distinction between user instructions and agent interpretation.
+
+Verification/review: the parent read the entire 266-line expanded walk and full current doctrine/rulings, checked each source reference, and reviewed the scoped prose diff. Every checklist item is explicitly pending evidence reconciliation; no audit result or live acceptance is implied. Prose-only documentation does not require Mercury. No production file, runtime, provider, broker or state operation was performed. Independent first-pass workers were not supplied this synthesis or prior investigation findings. Inherited source and changelog work is preserved outside the staged change.
+
 ## 2026-12-01 — Dispatch independent full-walk research
 
 **Authorization and purpose:** Trey requested fresh Astra agents to examine each whole topic independently, without earlier investigation findings, and authorized substantial research before the December 1 14:26 PST / 22:26 UTC subscription reset. This supersedes the earlier research pause. The new [research queue](ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/README.md) covers all eleven walk stops in ten topic assignments; it does not declare them implemented or accepted. The current execution repair remains unactivated and is not silently certified by this research.
