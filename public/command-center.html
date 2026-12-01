@@ -222,12 +222,34 @@
     // Each row is a completed backtest with aggregate stats — we render these
     // as a strategy-optimization leaderboard (sortable parameter combos) rather
     // than treating each row as one trade.
+    function matrixParameterText(config) {
+      const value = number => Number.isFinite(number) ? String(number) : 'N/A';
+      const percent = number => Number.isFinite(number) ? `${number}%` : 'N/A';
+      const tierPercent = target => Number.isFinite(target) ? percent(target * 100) : 'N/A';
+      const parameters = config.parameterFormat === 'native'
+        ? `TF ${config.timeframe ?? 'N/A'} · Locked SL ${percent(config.lockedStopLoss)} · Tiers ${config.tierLabel ?? 'N/A'} (${tierPercent(config.tier1Target)} / ${tierPercent(config.tier2Target)} / ${tierPercent(config.tier3Target)})`
+        : `SL ${value(config.stopLoss)} · TP ${value(config.takeProfit)}`;
+      return `${parameters} · conf ${Number.isFinite(config.confidence) ? (config.confidence * 100).toFixed(0) + '%' : 'N/A'}`;
+    }
+
+    function matrixParameterHtml(config) {
+      return matrixParameterText(config).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
+    }
+
     function processMatrixSweep(rows) {
+      const parameterNumber = value => value == null || String(value).trim() === '' || !Number.isFinite(Number(value)) ? null : Number(value);
       const configs = rows.map((r, i) => ({
         rank: i + 1,
         strategy: r.strategy || 'Unknown',
-        stopLoss: r.stopLoss !== '' ? Number(r.stopLoss) : null,
-        takeProfit: r.takeProfit !== '' ? Number(r.takeProfit) : null,
+        parameterFormat: ['timeframe', 'lockedStopLoss', 'tierLabel', 'tier1Target', 'tier2Target', 'tier3Target'].some(key => Object.prototype.hasOwnProperty.call(r, key)) ? 'native' : 'legacy',
+        timeframe: r.timeframe || null,
+        lockedStopLoss: parameterNumber(r.lockedStopLoss),
+        tierLabel: r.tierLabel || null,
+        tier1Target: parameterNumber(r.tier1Target),
+        tier2Target: parameterNumber(r.tier2Target),
+        tier3Target: parameterNumber(r.tier3Target),
+        stopLoss: parameterNumber(r.stopLoss),
+        takeProfit: parameterNumber(r.takeProfit),
         confidence: Number(r.confidence) || 0,
         netPnl: Number(r.netPnl) || 0,
         trades: Number(r.trades) || 0,
@@ -273,7 +295,7 @@
           configCount: configs.length,
           bestNetPnl: best.netPnl,
           bestStrategy: best.strategy,
-          bestParams: `SL ${best.stopLoss ?? '—'} · TP ${best.takeProfit ?? '—'} · conf ${(best.confidence * 100).toFixed(0)}%`,
+          bestParams: matrixParameterText(best),
           worstNetPnl: worst.netPnl,
           avgProfitFactor: avgPF,
           profitableConfigs: positives.length,
@@ -498,9 +520,7 @@
         return `<tr>
           <td style="color:${C.textDim}">${c.rank}</td>
           <td style="color:${C.gold};font-weight:600">${c.strategy}</td>
-          <td class="mono" style="color:${C.textMid}">${c.stopLoss ?? '—'}</td>
-          <td class="mono" style="color:${C.textMid}">${c.takeProfit ?? '—'}</td>
-          <td class="mono" style="color:${C.textMid}">${(c.confidence * 100).toFixed(0)}%</td>
+          <td class="mono" style="color:${C.textMid}">${matrixParameterHtml(c)}</td>
           <td class="mono" style="color:${pnlClr};font-weight:600">${fmtUsd(c.netPnl)}</td>
           <td class="mono" style="color:${C.text}">${c.trades}</td>
           <td class="mono" style="color:${wrClr}">${fmt(c.winRate, 1)}%</td>
@@ -512,7 +532,7 @@
       return `<div class="panel"><div class="panel-title">Parameter Leaderboard · Sorted by Net P&L</div>
         <div style="overflow-x:auto"><table>
           <thead><tr>
-            <th>#</th><th>Strategy</th><th>SL</th><th>TP</th><th>Conf</th>
+            <th>#</th><th>Strategy</th><th>Parameters</th>
             <th>Net P&L</th><th>Trades</th><th>Win %</th><th>PF</th><th>Max DD</th><th>Expectancy</th>
           </tr></thead>
           <tbody>${rows}</tbody>
@@ -553,7 +573,7 @@
         </svg>`;
       })();
       const topRows = top.map(c => `<div class="tier-row">
-        <span style="color:${C.textMid}">#${c.rank} · <span style="color:${C.gold}">${c.strategy}</span> · SL ${c.stopLoss ?? '—'} · conf ${(c.confidence * 100).toFixed(0)}%</span>
+        <span style="color:${C.textMid}">#${c.rank} · <span style="color:${C.gold}">${c.strategy}</span> · ${matrixParameterHtml(c)}</span>
         <span class="mono" style="color:${c.netPnl >= 0 ? C.green : C.red};font-weight:600">${fmtUsd(c.netPnl)}</span>
       </div>`).join('');
       return `<div class="overview-grid">
@@ -561,7 +581,7 @@
         <div class="side-panels">
           <div class="panel"><div class="panel-title">Best Config</div>
             <div style="font-size:13px;color:${C.gold};font-weight:600;margin-bottom:4px">${data.summary.bestStrategy}</div>
-            <div style="font-size:11px;color:${C.textMid};font-family:'JetBrains Mono',monospace;margin-bottom:8px">${data.summary.bestParams}</div>
+            <div style="font-size:11px;color:${C.textMid};font-family:'JetBrains Mono',monospace;margin-bottom:8px">${matrixParameterHtml(configs[0] || {})}</div>
             <div class="streaks-grid">
               <div><div class="streak-label">Net P&L</div><div class="streak-value mono" style="color:${data.summary.bestNetPnl >= 0 ? C.green : C.red}">${fmtUsd(data.summary.bestNetPnl)}</div></div>
               <div><div class="streak-label">PF</div><div class="streak-value mono" style="color:${C.gold}">${formatProfitFactor(data.summary.profitFactor)}</div></div>

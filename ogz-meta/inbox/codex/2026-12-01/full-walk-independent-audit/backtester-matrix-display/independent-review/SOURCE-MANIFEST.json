@@ -1,0 +1,466 @@
+{
+  "createdAt": "2026-12-01T13:10:05.495429+00:00",
+  "question": "How does Command Center matrix parameter identification/display mislead an operator comparing backtests?",
+  "baseTree": "a35358ad06c343983771a98236a9d79b830865fb",
+  "candidateTree": "5b9cd0d7ccc535a79d55284d4d3196ba5b27b8f1",
+  "changedPaths": [
+    "public/command-center.html"
+  ],
+  "sourceDiff": {
+    "sha256": "036ac6512b3187225e381a2d31ba5417f606f2590af8d97f4ce0f73afbb5b053",
+    "bytes": 5705,
+    "lines": 86
+  },
+  "coverage": [
+    {
+      "path": "public/command-center.html",
+      "ref": "a35358ad06c343983771a98236a9d79b830865fb",
+      "sha256": "8456ad85e095e3166079615b7858ef60492617f70fe6d42153695afb3817a2a5",
+      "blob": "c7cdf65a44ad19be1f59b5f9efaf6baef2a93900",
+      "bytes": 46171,
+      "lines": 774,
+      "variant": "base",
+      "currentReadRanges": [],
+      "completeDiffRead": true,
+      "fullReadThisAssignment": false,
+      "priorFullReadReceipt": "backtester-saved-metrics/independent-review/SOURCE-MANIFEST.json",
+      "priorFullReadPageSha256": "8456ad85e095e3166079615b7858ef60492617f70fe6d42153695afb3817a2a5",
+      "note": "Base bytes were fully read in the prior independent saved-PF review. Current candidate is that base plus the complete inspected diff; affected parsing/formatting/save/reload ranges reread here. No claim of a new full-file reread."
+    },
+    {
+      "path": "public/command-center.html",
+      "ref": "5b9cd0d7ccc535a79d55284d4d3196ba5b27b8f1",
+      "sha256": "8b3c60764a6151dfb81ee5986f2786f678fc636e4f3bc277ed1c0593c62ab553",
+      "blob": "83c30189b6658460d67501707bda8d180411a51e",
+      "bytes": 47283,
+      "lines": 792,
+      "variant": "candidate",
+      "currentReadRanges": [
+        [
+          187,
+          310
+        ],
+        [
+          500,
+          600
+        ],
+        [
+          722,
+          792
+        ]
+      ],
+      "completeDiffRead": true,
+      "fullReadThisAssignment": false,
+      "priorFullReadReceipt": "backtester-saved-metrics/independent-review/SOURCE-MANIFEST.json",
+      "priorFullReadPageSha256": "8456ad85e095e3166079615b7858ef60492617f70fe6d42153695afb3817a2a5",
+      "note": "Base bytes were fully read in the prior independent saved-PF review. Current candidate is that base plus the complete inspected diff; affected parsing/formatting/save/reload ranges reread here. No claim of a new full-file reread."
+    },
+    {
+      "path": "config/internals.json",
+      "ref": "a35358ad06c343983771a98236a9d79b830865fb",
+      "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "blob": "3b23b6faff2587f105ab7968475ab888b281e689",
+      "bytes": 104109,
+      "lines": 2949,
+      "identicalAtCandidate": true,
+      "currentReadRanges": [],
+      "fullReadThisAssignment": false,
+      "role": "Actual matrix grid presets read as parsed JSON; remainder pinned for imports, not full reread.",
+      "currentStructuredRead": [
+        "tooling.matrixSweep"
+      ]
+    },
+    {
+      "path": "config/settings.json",
+      "ref": "a35358ad06c343983771a98236a9d79b830865fb",
+      "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+      "blob": "e99e9eb31779c1bf5d34270ae7475af39cb48e39",
+      "bytes": 137656,
+      "lines": 3964,
+      "identicalAtCandidate": true,
+      "currentReadRanges": [],
+      "fullReadThisAssignment": false,
+      "role": "Static configured tier values inspected; file pinned for actual ConfigLoader imports, no credentials/environment read.",
+      "currentStructuredRead": [
+        "exitContracts.*.profitManagement.tieredExit.profitTiers"
+      ]
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "ref": "a35358ad06c343983771a98236a9d79b830865fb",
+      "sha256": "7b282ded9859dfe5f974f622b80b0ef2ea6de6f972a5974b08e9d420638b0c08",
+      "blob": "e713f6561bf248dc629fe3df709bd44b535c1c7c",
+      "bytes": 47930,
+      "lines": 1154,
+      "identicalAtCandidate": true,
+      "currentReadRanges": [
+        [
+          52,
+          178
+        ],
+        [
+          230,
+          390
+        ],
+        [
+          476,
+          526
+        ],
+        [
+          582,
+          596
+        ],
+        [
+          616,
+          637
+        ],
+        [
+          752,
+          810
+        ],
+        [
+          874,
+          958
+        ],
+        [
+          1130,
+          1154
+        ]
+      ],
+      "fullReadThisAssignment": false,
+      "role": "Native config, worker-result identity, JSON/CSV producer and ranking; current focused read ranges plus prior matrix ownership/consumer coverage."
+    },
+    {
+      "path": "tools/harvest-pattern-pack.js",
+      "ref": "a35358ad06c343983771a98236a9d79b830865fb",
+      "sha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+      "blob": "99fc9e819a317ee1e365c4881e2396bf1386df9b",
+      "bytes": 11531,
+      "lines": 333,
+      "identicalAtCandidate": true,
+      "currentReadRanges": [],
+      "fullReadThisAssignment": false,
+      "role": "Pinned isolated source dependency; importing/byte verification is not a claim of full semantic source review."
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "ref": "a35358ad06c343983771a98236a9d79b830865fb",
+      "sha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+      "blob": "07be7cbb7247cecf92a0ee28e4aad15d8288930b",
+      "bytes": 267638,
+      "lines": 4668,
+      "identicalAtCandidate": true,
+      "currentReadRanges": [],
+      "fullReadThisAssignment": false,
+      "role": "Actual isolated config dependency; no full ConfigLoader audit in this bounded review.",
+      "currentSearchRead": [
+        "DEFAULT_TUNING_PROFILE definition/export at 4639 and dependency require lines"
+      ]
+    },
+    {
+      "path": "core/AtomicWrite.js",
+      "ref": "a35358ad06c343983771a98236a9d79b830865fb",
+      "sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+      "blob": "0b6703368ccd36c0bea6b8e221309ef7cc856950",
+      "bytes": 1724,
+      "lines": 57,
+      "identicalAtCandidate": true,
+      "currentReadRanges": [],
+      "fullReadThisAssignment": false,
+      "role": "Pinned isolated source dependency; importing/byte verification is not a claim of full semantic source review."
+    },
+    {
+      "path": "tools/fee-profiles.js",
+      "ref": "a35358ad06c343983771a98236a9d79b830865fb",
+      "sha256": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283",
+      "blob": "c3ff91497ed4741ddc1f99fe869f2cf8f3d4f2d4",
+      "bytes": 1456,
+      "lines": 50,
+      "identicalAtCandidate": true,
+      "currentReadRanges": [
+        [
+          1,
+          50
+        ]
+      ],
+      "fullReadThisAssignment": true,
+      "role": "Pinned isolated source dependency; importing/byte verification is not a claim of full semantic source review."
+    },
+    {
+      "path": "tools/tuning-profiles.js",
+      "ref": "a35358ad06c343983771a98236a9d79b830865fb",
+      "sha256": "0dfd1d884d7e317f08bf785474769a9d7a96dbd292ce682bee909b0f0a3d813d",
+      "blob": "8dee480e5e3aa51197208291ecbc24b0ec6127de",
+      "bytes": 1239,
+      "lines": 39,
+      "identicalAtCandidate": true,
+      "currentReadRanges": [
+        [
+          1,
+          39
+        ]
+      ],
+      "fullReadThisAssignment": true,
+      "role": "Pinned isolated source dependency; importing/byte verification is not a claim of full semantic source review."
+    },
+    {
+      "path": "tools/backtest-worker-env.js",
+      "ref": "a35358ad06c343983771a98236a9d79b830865fb",
+      "sha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+      "blob": "7e20694c8fbb35d25b59b72f6773b30e88a5d99e",
+      "bytes": 9580,
+      "lines": 235,
+      "identicalAtCandidate": true,
+      "currentReadRanges": [],
+      "fullReadThisAssignment": false,
+      "role": "Pinned isolated source dependency; importing/byte verification is not a claim of full semantic source review."
+    },
+    {
+      "path": "tools/instrument-env.js",
+      "ref": "a35358ad06c343983771a98236a9d79b830865fb",
+      "sha256": "d5875a4050f36d91c551d24698ce5ef2ef03229cdfb83053e9f8ecc6956c7375",
+      "blob": "0e6906f31ae46abe518b8337af4e4dfe394c6345",
+      "bytes": 325,
+      "lines": 15,
+      "identicalAtCandidate": true,
+      "currentReadRanges": [],
+      "fullReadThisAssignment": false,
+      "role": "Pinned isolated source dependency; importing/byte verification is not a claim of full semantic source review."
+    },
+    {
+      "path": "core/DataFileInstrument.js",
+      "ref": "a35358ad06c343983771a98236a9d79b830865fb",
+      "sha256": "f0695f028b6a16ede82c2f91781da668141900a62688c35f7e00c7a49defe4b9",
+      "blob": "070cbf7a1367f3d436f3f0c0b4c5026a38c89a93",
+      "bytes": 4709,
+      "lines": 129,
+      "identicalAtCandidate": true,
+      "currentReadRanges": [],
+      "fullReadThisAssignment": false,
+      "role": "Pinned isolated source dependency; importing/byte verification is not a claim of full semantic source review."
+    },
+    {
+      "path": "core/OutputPaths.js",
+      "ref": "a35358ad06c343983771a98236a9d79b830865fb",
+      "sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "blob": "d0817a2e029a1546cd763ab2cff336fda6aca6a6",
+      "bytes": 2815,
+      "lines": 95,
+      "identicalAtCandidate": true,
+      "currentReadRanges": [],
+      "fullReadThisAssignment": false,
+      "role": "Pinned isolated source dependency; importing/byte verification is not a claim of full semantic source review."
+    },
+    {
+      "path": "core/PolicyBuilder.js",
+      "ref": "a35358ad06c343983771a98236a9d79b830865fb",
+      "blob": "2800ba69e3a7d8dd9dfde0f8741ca2af3c0e5777",
+      "sha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+      "bytes": 23884,
+      "lines": 574,
+      "identicalAtCandidate": true,
+      "currentReadRanges": [
+        [
+          450,
+          510
+        ],
+        [
+          535,
+          565
+        ]
+      ],
+      "fullReadThisAssignment": false,
+      "role": "Source-only unit contract evidence; not imported/executed in page proof."
+    },
+    {
+      "path": "core/ProfitExitPlanner.js",
+      "ref": "a35358ad06c343983771a98236a9d79b830865fb",
+      "blob": "45266da6c09ddea7a5e05b3630cf5970c6513cbb",
+      "sha256": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3",
+      "bytes": 12233,
+      "lines": 338,
+      "identicalAtCandidate": true,
+      "currentReadRanges": [
+        [
+          1,
+          90
+        ],
+        [
+          260,
+          338
+        ]
+      ],
+      "fullReadThisAssignment": false,
+      "role": "Source-only unit contract evidence; not imported/executed in page proof."
+    }
+  ],
+  "fixtureSourceBundle": {
+    "sha256": "01b7e57f74971271c0c323c56ef89445c093cbcfb013bf96f382d39210eb3467",
+    "bytes": 916833,
+    "lines": 136
+  },
+  "fixtures": {
+    "browser-adapter-v1.cjs": {
+      "sha256": "d9dde25cd048979d25e6d4e70821e04b5ce2430394c3f47f24af487e0b96fe7d",
+      "bytes": 2641,
+      "lines": 57
+    },
+    "matrix-flow-v1.cjs": {
+      "sha256": "4619c5f88c7c0986659c7beea47b4da63970c14a52b7984211fef0cc9abc28d6",
+      "bytes": 8364,
+      "lines": 134
+    },
+    "run-isolated-v1.py": {
+      "sha256": "57d3f67814750a943e8ab59b8aea386bd6658f16041b8b7d6166b1cfe6299ec3",
+      "bytes": 1110,
+      "lines": 25
+    },
+    "source-bundle-v1.json": {
+      "sha256": "01b7e57f74971271c0c323c56ef89445c093cbcfb013bf96f382d39210eb3467",
+      "bytes": 916833,
+      "lines": 136
+    }
+  },
+  "launcher": {
+    "path": "scripts/test-isolated.py",
+    "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+    "bytes": 6207,
+    "lines": 114,
+    "currentIdentityMatchesExecuted": true,
+    "fullReadPreviously": true
+  },
+  "executions": [
+    {
+      "variant": "base",
+      "path": "runs/01-base",
+      "startedAt": "2026-12-01T13:02:31.977905+00:00",
+      "command": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-display/independent-review/fixtures/source-bundle-v1.json",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-display/independent-review/fixtures/run-isolated-v1.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-display/independent-review/fixtures/browser-adapter-v1.cjs",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-display/independent-review/fixtures/matrix-flow-v1.cjs",
+        "--",
+        "python3",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-display/independent-review/fixtures/run-isolated-v1.py",
+        "base"
+      ],
+      "fixtureHashes": {
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-display/independent-review/fixtures/source-bundle-v1.json": "01b7e57f74971271c0c323c56ef89445c093cbcfb013bf96f382d39210eb3467",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-display/independent-review/fixtures/run-isolated-v1.py": "57d3f67814750a943e8ab59b8aea386bd6658f16041b8b7d6166b1cfe6299ec3",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-display/independent-review/fixtures/browser-adapter-v1.cjs": "d9dde25cd048979d25e6d4e70821e04b5ce2430394c3f47f24af487e0b96fe7d",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-display/independent-review/fixtures/matrix-flow-v1.cjs": "4619c5f88c7c0986659c7beea47b4da63970c14a52b7984211fef0cc9abc28d6"
+      },
+      "launcherSha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "finishedAt": "2026-12-01T13:02:32.798354+00:00",
+      "exitCode": 0,
+      "stdoutBytes": 68166,
+      "stderrBytes": 94,
+      "artifacts": {
+        "command.json": {
+          "sha256": "e545d1dfa7d84ed1074bf176dda2fa8bd1f085583063330ca39a34cd60b0c0d6",
+          "bytes": 1884,
+          "lines": 26
+        },
+        "observations.json": {
+          "sha256": "d5ba93aa1c56bf196c08d6a2503c6abbe31db5863af8cf9b6b4cb24202bd5c3a",
+          "bytes": 75160,
+          "lines": 756
+        },
+        "status.json": {
+          "sha256": "f0faa4eacdd876db17b6fe8fd257facb72437603a8758d323c73c207e5d8977e",
+          "bytes": 1998,
+          "lines": 30
+        },
+        "stderr.txt": {
+          "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+          "bytes": 94,
+          "lines": 1
+        },
+        "stdout.txt": {
+          "sha256": "2992fddda085656a6338641dc8338a89eff0b89a3aacf1e9dcc5ecdbf5bdb09b",
+          "bytes": 68166,
+          "lines": 47
+        }
+      }
+    },
+    {
+      "variant": "candidate",
+      "path": "runs/01-candidate",
+      "startedAt": "2026-12-01T13:02:56.818520+00:00",
+      "command": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-display/independent-review/fixtures/source-bundle-v1.json",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-display/independent-review/fixtures/run-isolated-v1.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-display/independent-review/fixtures/browser-adapter-v1.cjs",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-display/independent-review/fixtures/matrix-flow-v1.cjs",
+        "--",
+        "python3",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-display/independent-review/fixtures/run-isolated-v1.py",
+        "candidate"
+      ],
+      "fixtureHashes": {
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-display/independent-review/fixtures/source-bundle-v1.json": "01b7e57f74971271c0c323c56ef89445c093cbcfb013bf96f382d39210eb3467",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-display/independent-review/fixtures/run-isolated-v1.py": "57d3f67814750a943e8ab59b8aea386bd6658f16041b8b7d6166b1cfe6299ec3",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-display/independent-review/fixtures/browser-adapter-v1.cjs": "d9dde25cd048979d25e6d4e70821e04b5ce2430394c3f47f24af487e0b96fe7d",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-display/independent-review/fixtures/matrix-flow-v1.cjs": "4619c5f88c7c0986659c7beea47b4da63970c14a52b7984211fef0cc9abc28d6"
+      },
+      "launcherSha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "finishedAt": "2026-12-01T13:02:57.684601+00:00",
+      "exitCode": 0,
+      "stdoutBytes": 69899,
+      "stderrBytes": 94,
+      "artifacts": {
+        "command.json": {
+          "sha256": "3d4eba594f3cca23317832a163ad641f2c1c020b24b78edb8dbeeee635b81869",
+          "bytes": 1889,
+          "lines": 26
+        },
+        "observations.json": {
+          "sha256": "d122b4750bec0e66c32d7544dac31ca5ad71472d56f7442848690b7e72ad708f",
+          "bytes": 77914,
+          "lines": 812
+        },
+        "status.json": {
+          "sha256": "2f94009089ffb64bbb75c98cb7d7860faff995a01bb8f6cfef6a3a7500c20837",
+          "bytes": 2003,
+          "lines": 30
+        },
+        "stderr.txt": {
+          "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+          "bytes": 94,
+          "lines": 1
+        },
+        "stdout.txt": {
+          "sha256": "7349acf9c4048c5dc58e5620f43cd542497aba53dca753780ae2e750c2dd79df",
+          "bytes": 69899,
+          "lines": 47
+        }
+      }
+    }
+  ],
+  "governance": {
+    "startReceipt": "START.json",
+    "endReceipt": "END.json",
+    "acceptedIdentitiesUnchangedAtStart": true,
+    "acceptedIdentitiesUnchangedAtEnd": true
+  },
+  "methodLimits": [
+    "Only runWorker was replaced with explicit synthetic completed financial values; actual generator/result shell/runMatrix/CSV writer/page code executed.",
+    "DOM, FileReader and browser storage are adapters; no real browser rendering or persistence profile.",
+    "No candle replay, native child worker, broker, provider, real state or learned bank.",
+    "Current focused source ranges are recorded separately from prior full reads and pinned import-only dependencies.",
+    "An overlarge metadata inspection printed encoded static config bundle bytes and truncated; no full-read credit is assigned to those bytes. The intended non-content metadata and observation summaries were retrieved separately.",
+    "Author packet and corrected candidate were not read before original-candidate conclusion."
+  ]
+}

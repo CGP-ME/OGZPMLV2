@@ -1,0 +1,103 @@
+{
+  "frozenAt": "2026-12-01T13:13:40.333835+00:00",
+  "baseCommit": "975d51b2f7908a06a39bf75270cc774cd27d137a",
+  "candidateTree": "9d85e20ef8a17fa7ef21ce6ed154781c8b23aef7",
+  "disposition": "original material tier unit defect resolved; no additional material blocker established within focused scope",
+  "artifactCount": 18,
+  "artifactBytes": 1215154,
+  "files": [
+    {
+      "path": "END.json",
+      "sha256": "868f1a1a53f54741561905c6713809900137ce337c54af82b762d094ec18e77c",
+      "bytes": 9461
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "c8a02ab276444438b0dd299c6931bdb30b8391bfcccf2c264fa093ae4eaf316e",
+      "bytes": 5083
+    },
+    {
+      "path": "SOURCE-DIFF-COMMANDS.json",
+      "sha256": "a813965f6267056c39f4aec768fb7c73cac490056cba0f5e7c572f5f8ede0b20",
+      "bytes": 200
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "sha256": "b76d3f774dd55e53a1fdc01742ab7ec73fe2d31f082524bd7ce62d3081e4c314",
+      "bytes": 12130
+    },
+    {
+      "path": "START.json",
+      "sha256": "02541b98a5fdd79bf0e00ec826e36a8172f4ad27a08a2b3457e4631e886be033",
+      "bytes": 5618
+    },
+    {
+      "path": "fixtures/browser-adapter-v1.cjs",
+      "sha256": "d9dde25cd048979d25e6d4e70821e04b5ce2430394c3f47f24af487e0b96fe7d",
+      "bytes": 2641
+    },
+    {
+      "path": "fixtures/matrix-flow-v1.cjs",
+      "sha256": "010c4890bd79ef4a322f7f50ae2faa73f9cf37e9fccc05902b68820b28019581",
+      "bytes": 8957
+    },
+    {
+      "path": "fixtures/run-isolated-v1.py",
+      "sha256": "57d3f67814750a943e8ab59b8aea386bd6658f16041b8b7d6166b1cfe6299ec3",
+      "bytes": 1110
+    },
+    {
+      "path": "fixtures/source-bundle-v1.json",
+      "sha256": "8e0f5b13f4d5082deb6aa665a7725443e8ca36ff88827baadfd3761b68b74260",
+      "bytes": 917085
+    },
+    {
+      "path": "revision.diff",
+      "sha256": "e243a13e83d8c0ed5917b3a8eb9ebb8263dc608f911088b82397f81cafad08d5",
+      "bytes": 1275
+    },
+    {
+      "path": "runs/01-candidate/command.json",
+      "sha256": "381f5d802ff4e398feba7a4136caf55022ec9becaaec2c2383eb012192c3fe2f",
+      "bytes": 1970
+    },
+    {
+      "path": "runs/01-candidate/observations.json",
+      "sha256": "d5537391698804c0877c39f9dab84ad3b00d372b9f64c941fa05ef1ba70b3ce9",
+      "bytes": 77961
+    },
+    {
+      "path": "runs/01-candidate/status.json",
+      "sha256": "c2dc5d1bc3469a256ae88e860c1cc4d1a533550cbb6bfcf7f34e2a5cc0c2fd6b",
+      "bytes": 2084
+    },
+    {
+      "path": "runs/01-candidate/stderr.txt",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "runs/01-candidate/stdout.txt",
+      "sha256": "fd8f22fc43202956dda7a287bef4fb0ca699c689ef81f8b8470218f49d13d178",
+      "bytes": 69946
+    },
+    {
+      "path": "source/base/public/command-center.html",
+      "sha256": "8456ad85e095e3166079615b7858ef60492617f70fe6d42153695afb3817a2a5",
+      "bytes": 46171
+    },
+    {
+      "path": "source/candidate/public/command-center.html",
+      "sha256": "a197d9df126d8df03143d2c20ff3f362c1339ad01a0f8e6dfb940298aa6549e9",
+      "bytes": 47472
+    },
+    {
+      "path": "source.diff",
+      "sha256": "02c2eaa248b7e7013783d97b31bc5d3356dd5bf2b04ac55d879d6b0f4e8adc9e",
+      "bytes": 5896
+    }
+  ],
+  "exclusions": [
+    "FREEZE.json self-hash supplied to parent. Original independent-review packet remains separately sealed and unchanged."
+  ]
+}

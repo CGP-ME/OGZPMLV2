@@ -1,0 +1,19 @@
+{
+  "createdUtc": "2026-12-01T12:52:24.523859+00:00",
+  "integrationBaseCommit": "8719961e8308f51b6199d3104890349800edc2a4",
+  "pendingDependency": "Saved PF candidate 8dfb5ff70104949c5a997aea1e8483d17d1b286b; virtual base composes its exact page blob over current HEAD. No host production source edit.",
+  "base": {
+    "tree": "a35358ad06c343983771a98236a9d79b830865fb",
+    "blob": "c7cdf65a44ad19be1f59b5f9efaf6baef2a93900",
+    "sha256": "8456ad85e095e3166079615b7858ef60492617f70fe6d42153695afb3817a2a5"
+  },
+  "candidate": {
+    "tree": "5b9cd0d7ccc535a79d55284d4d3196ba5b27b8f1",
+    "blob": "83c30189b6658460d67501707bda8d180411a51e",
+    "sha256": "8b3c60764a6151dfb81ee5986f2786f678fc636e4f3bc277ed1c0593c62ab553"
+  },
+  "changedPaths": [
+    "public/command-center.html"
+  ],
+  "nativeCsv": "d6f287ede37b70cf1c99a9f14b3df5d76ceabb8b7b22438b378b01c77822d3ad"
+}

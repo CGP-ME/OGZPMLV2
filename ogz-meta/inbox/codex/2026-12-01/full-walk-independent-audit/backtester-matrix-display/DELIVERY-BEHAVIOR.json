@@ -1,0 +1,232 @@
+{
+  "fullReceiptSha256": "fc2d02c93a8d9c588747a42e1460e89087de7b139bccd01172c54c214e2a1c8e",
+  "boundary": "Exact complete page script and actual init/drop/FileReader callback/import/save/reload/render; DOM, FileReader and memory-backed localStorage are explicit shims. No browser layout or public activation proof.",
+  "checks": [
+    {
+      "name": "native-default",
+      "financialFieldsUnchanged": true,
+      "parametersPreservedThroughReload": true,
+      "rendered": true
+    },
+    {
+      "name": "native-explicit",
+      "financialFieldsUnchanged": true,
+      "parametersPreservedThroughReload": true,
+      "rendered": true
+    },
+    {
+      "name": "legacy",
+      "financialFieldsUnchanged": true,
+      "parametersPreservedThroughReload": true,
+      "rendered": true
+    }
+  ],
+  "observations": [
+    {
+      "case": "native-default",
+      "variant": "base",
+      "bestParameters": "SL NaN \u00b7 TP NaN \u00b7 conf 60%",
+      "configurations": [
+        {
+          "rank": 1,
+          "strategy": "RSI",
+          "stopLoss": null,
+          "takeProfit": null,
+          "confidence": 0.6,
+          "netPnl": 0,
+          "trades": 0,
+          "winRate": 0,
+          "maxDrawdown": 0,
+          "profitFactor": null,
+          "expectancy": 0,
+          "avgWin": 0,
+          "avgLoss": 0,
+          "fees": 0,
+          "elapsed": 1.5
+        }
+      ]
+    },
+    {
+      "case": "native-default",
+      "variant": "candidate",
+      "bestParameters": "TF 15m \u00b7 Locked SL 0.8% \u00b7 Tiers default (N/A / N/A / N/A) \u00b7 conf 60%",
+      "configurations": [
+        {
+          "rank": 1,
+          "strategy": "RSI",
+          "parameterFormat": "native",
+          "timeframe": "15m",
+          "lockedStopLoss": 0.8,
+          "tierLabel": "default",
+          "tier1Target": null,
+          "tier2Target": null,
+          "tier3Target": null,
+          "stopLoss": null,
+          "takeProfit": null,
+          "confidence": 0.6,
+          "netPnl": 0,
+          "trades": 0,
+          "winRate": 0,
+          "maxDrawdown": 0,
+          "profitFactor": null,
+          "expectancy": 0,
+          "avgWin": 0,
+          "avgLoss": 0,
+          "fees": 0,
+          "elapsed": 1.5
+        }
+      ]
+    },
+    {
+      "case": "native-explicit",
+      "variant": "base",
+      "bestParameters": "SL NaN \u00b7 TP NaN \u00b7 conf 70%",
+      "configurations": [
+        {
+          "rank": 1,
+          "strategy": "RSI",
+          "stopLoss": null,
+          "takeProfit": null,
+          "confidence": 0.7,
+          "netPnl": 20,
+          "trades": 6,
+          "winRate": 50,
+          "maxDrawdown": 2,
+          "profitFactor": 1.2,
+          "expectancy": 3,
+          "avgWin": 8,
+          "avgLoss": -4,
+          "fees": 5,
+          "elapsed": 0.5
+        },
+        {
+          "rank": 2,
+          "strategy": "RSI",
+          "stopLoss": null,
+          "takeProfit": null,
+          "confidence": 0.6,
+          "netPnl": 10,
+          "trades": 4,
+          "winRate": 75,
+          "maxDrawdown": 1,
+          "profitFactor": 2.5,
+          "expectancy": 2.5,
+          "avgWin": 5,
+          "avgLoss": -2,
+          "fees": 3,
+          "elapsed": 0.3
+        }
+      ]
+    },
+    {
+      "case": "native-explicit",
+      "variant": "candidate",
+      "bestParameters": "TF 1h \u00b7 Locked SL 1.2% \u00b7 Tiers wide (2% / 4% / 6%) \u00b7 conf 70%",
+      "configurations": [
+        {
+          "rank": 1,
+          "strategy": "RSI",
+          "parameterFormat": "native",
+          "timeframe": "1h",
+          "lockedStopLoss": 1.2,
+          "tierLabel": "wide",
+          "tier1Target": 0.02,
+          "tier2Target": 0.04,
+          "tier3Target": 0.06,
+          "stopLoss": null,
+          "takeProfit": null,
+          "confidence": 0.7,
+          "netPnl": 20,
+          "trades": 6,
+          "winRate": 50,
+          "maxDrawdown": 2,
+          "profitFactor": 1.2,
+          "expectancy": 3,
+          "avgWin": 8,
+          "avgLoss": -4,
+          "fees": 5,
+          "elapsed": 0.5
+        },
+        {
+          "rank": 2,
+          "strategy": "RSI",
+          "parameterFormat": "native",
+          "timeframe": "5m",
+          "lockedStopLoss": 0.8,
+          "tierLabel": "fast",
+          "tier1Target": 0.005,
+          "tier2Target": 0.01,
+          "tier3Target": 0.015,
+          "stopLoss": null,
+          "takeProfit": null,
+          "confidence": 0.6,
+          "netPnl": 10,
+          "trades": 4,
+          "winRate": 75,
+          "maxDrawdown": 1,
+          "profitFactor": 2.5,
+          "expectancy": 2.5,
+          "avgWin": 5,
+          "avgLoss": -2,
+          "fees": 3,
+          "elapsed": 0.3
+        }
+      ]
+    },
+    {
+      "case": "legacy",
+      "variant": "base",
+      "bestParameters": "SL 0.8 \u00b7 TP 1.5 \u00b7 conf 60%",
+      "configurations": [
+        {
+          "rank": 1,
+          "strategy": "RSI",
+          "stopLoss": 0.8,
+          "takeProfit": 1.5,
+          "confidence": 0.6,
+          "netPnl": 10,
+          "trades": 4,
+          "winRate": 75,
+          "maxDrawdown": 1,
+          "profitFactor": 2.5,
+          "expectancy": 2.5,
+          "avgWin": 5,
+          "avgLoss": -2,
+          "fees": 3,
+          "elapsed": 0.3
+        }
+      ]
+    },
+    {
+      "case": "legacy",
+      "variant": "candidate",
+      "bestParameters": "SL 0.8 \u00b7 TP 1.5 \u00b7 conf 60%",
+      "configurations": [
+        {
+          "rank": 1,
+          "strategy": "RSI",
+          "parameterFormat": "legacy",
+          "timeframe": null,
+          "lockedStopLoss": null,
+          "tierLabel": null,
+          "tier1Target": null,
+          "tier2Target": null,
+          "tier3Target": null,
+          "stopLoss": 0.8,
+          "takeProfit": 1.5,
+          "confidence": 0.6,
+          "netPnl": 10,
+          "trades": 4,
+          "winRate": 75,
+          "maxDrawdown": 1,
+          "profitFactor": 2.5,
+          "expectancy": 2.5,
+          "avgWin": 5,
+          "avgLoss": -2,
+          "fees": 3,
+          "elapsed": 0.3
+        }
+      ]
+    }
+  ]
+}

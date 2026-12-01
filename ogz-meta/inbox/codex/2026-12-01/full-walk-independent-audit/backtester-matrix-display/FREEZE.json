@@ -1,0 +1,70 @@
+{
+  "frozenUtc": "2026-12-01T12:52:24.525956+00:00",
+  "files": [
+    {
+      "path": "MANIFEST.md",
+      "bytes": 344,
+      "sha256": "12a858318b0650ed63a56f7052d26945c7335a5e4baa4ca59e4a73645551c785"
+    },
+    {
+      "path": "RECEIPT.md",
+      "bytes": 3059,
+      "sha256": "c324cf6558ae27af285f9bdd7aec1bceb6a52ba8b1d45299fd56a7bbd99e50e8"
+    },
+    {
+      "path": "RESULT.json",
+      "bytes": 55795,
+      "sha256": "130b19f98d0e6560960fa782ac46f6b2fd64409c97993a4f542438df57f744ea"
+    },
+    {
+      "path": "SOURCE.json",
+      "bytes": 872,
+      "sha256": "e63e1f1ed5b07bf35f56c84b0ac86302351cf20bd75e66131ace5d5317389a7b"
+    },
+    {
+      "path": "base.html",
+      "bytes": 46171,
+      "sha256": "8456ad85e095e3166079615b7858ef60492617f70fe6d42153695afb3817a2a5"
+    },
+    {
+      "path": "candidate.html",
+      "bytes": 47283,
+      "sha256": "8b3c60764a6151dfb81ee5986f2786f678fc636e4f3bc277ed1c0593c62ab553"
+    },
+    {
+      "path": "candidate.patch",
+      "bytes": 5705,
+      "sha256": "036ac6512b3187225e381a2d31ba5417f606f2590af8d97f4ce0f73afbb5b053"
+    },
+    {
+      "path": "fixtures/page.cjs",
+      "bytes": 4467,
+      "sha256": "6032d7553bc9a44a907747822e4f3ced53db817a132372905d55ee251d0b00a4"
+    },
+    {
+      "path": "fixtures/run.py",
+      "bytes": 135788,
+      "sha256": "c3ff7e192791da174f1753e72e1111c5034930bf2d8802b5d91099d0870ff736"
+    },
+    {
+      "path": "native-input-record.json",
+      "bytes": 512,
+      "sha256": "1bf75857dbb315d099588973f6bac7607f11342e6283da12ff67881195b6814c"
+    },
+    {
+      "path": "probe-input.json",
+      "bytes": 97095,
+      "sha256": "e67f5b74eaf58cf44ec9249a8705df1b24cf8dc26dfdabe2b971dc87179add78"
+    },
+    {
+      "path": "run.stderr",
+      "bytes": 94,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    },
+    {
+      "path": "run.stdout",
+      "bytes": 40680,
+      "sha256": "e67571198d2e0ff00cc2a48e6f0f0aabb6fdf8e3147b435817df97fcec2581ce"
+    }
+  ]
+}

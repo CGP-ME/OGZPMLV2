@@ -1,0 +1,266 @@
+{
+  "createdAt": "2026-12-01T13:13:28.931034+00:00",
+  "question": "Does corrected native matrix parameter identification/display preserve the meaning of the actual producer values through import/save/reload?",
+  "refs": {
+    "base": "975d51b2f7908a06a39bf75270cc774cd27d137a",
+    "candidate": "9d85e20ef8a17fa7ef21ce6ed154781c8b23aef7"
+  },
+  "originalPacket": "../independent-review",
+  "originalFreezeSha256": "d780f8dd7b37ae2a518d50477bb1b75de00fbec9518131d6d3068057a37c072f",
+  "originalArtifactsVerified": 25,
+  "originalMismatchesAtEnd": [],
+  "sourceDiff": {
+    "sha256": "02c2eaa248b7e7013783d97b31bc5d3356dd5bf2b04ac55d879d6b0f4e8adc9e",
+    "bytes": 5896,
+    "lines": 88
+  },
+  "revisionDiff": {
+    "sha256": "e243a13e83d8c0ed5917b3a8eb9ebb8263dc608f911088b82397f81cafad08d5",
+    "bytes": 1275,
+    "lines": 16
+  },
+  "pages": {
+    "base": {
+      "path": "public/command-center.html",
+      "ref": "975d51b2f7908a06a39bf75270cc774cd27d137a",
+      "sha256": "8456ad85e095e3166079615b7858ef60492617f70fe6d42153695afb3817a2a5",
+      "blob": "c7cdf65a44ad19be1f59b5f9efaf6baef2a93900",
+      "bytes": 46171,
+      "lines": 774,
+      "currentReadRanges": [],
+      "completeDiffRead": true,
+      "fullReadThisAddendum": false,
+      "coverageNote": "Changed formatter and complete diffs read; unchanged page functions retain original review coverage. Base page exact identity equals earlier executed and fully read base."
+    },
+    "candidate": {
+      "path": "public/command-center.html",
+      "ref": "9d85e20ef8a17fa7ef21ce6ed154781c8b23aef7",
+      "sha256": "a197d9df126d8df03143d2c20ff3f362c1339ad01a0f8e6dfb940298aa6549e9",
+      "blob": "6a3c01bdc6673d0882bfd15a17d3a8ce977eda7b",
+      "bytes": 47472,
+      "lines": 794,
+      "currentReadRanges": [
+        [
+          220,
+          310
+        ]
+      ],
+      "completeDiffRead": true,
+      "fullReadThisAddendum": false,
+      "coverageNote": "Changed formatter and complete diffs read; unchanged page functions retain original review coverage. Base page exact identity equals earlier executed and fully read base."
+    }
+  },
+  "common": [
+    {
+      "path": "config/internals.json",
+      "ref": "975d51b2f7908a06a39bf75270cc774cd27d137a",
+      "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "blob": "3b23b6faff2587f105ab7968475ab888b281e689",
+      "bytes": 104109,
+      "lines": 2949,
+      "sameBytesAcrossAllReviewRefs": true,
+      "readCoverage": "Inherited focused review coverage from the original SOURCE-MANIFEST; no redundant full reread claimed."
+    },
+    {
+      "path": "config/settings.json",
+      "ref": "975d51b2f7908a06a39bf75270cc774cd27d137a",
+      "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+      "blob": "e99e9eb31779c1bf5d34270ae7475af39cb48e39",
+      "bytes": 137656,
+      "lines": 3964,
+      "sameBytesAcrossAllReviewRefs": true,
+      "readCoverage": "Inherited focused review coverage from the original SOURCE-MANIFEST; no redundant full reread claimed."
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "ref": "975d51b2f7908a06a39bf75270cc774cd27d137a",
+      "sha256": "7b282ded9859dfe5f974f622b80b0ef2ea6de6f972a5974b08e9d420638b0c08",
+      "blob": "e713f6561bf248dc629fe3df709bd44b535c1c7c",
+      "bytes": 47930,
+      "lines": 1154,
+      "sameBytesAcrossAllReviewRefs": true,
+      "readCoverage": "Inherited focused review coverage from the original SOURCE-MANIFEST; no redundant full reread claimed."
+    },
+    {
+      "path": "tools/harvest-pattern-pack.js",
+      "ref": "975d51b2f7908a06a39bf75270cc774cd27d137a",
+      "sha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+      "blob": "99fc9e819a317ee1e365c4881e2396bf1386df9b",
+      "bytes": 11531,
+      "lines": 333,
+      "sameBytesAcrossAllReviewRefs": true,
+      "readCoverage": "Inherited focused review coverage from the original SOURCE-MANIFEST; no redundant full reread claimed."
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "ref": "975d51b2f7908a06a39bf75270cc774cd27d137a",
+      "sha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+      "blob": "07be7cbb7247cecf92a0ee28e4aad15d8288930b",
+      "bytes": 267638,
+      "lines": 4668,
+      "sameBytesAcrossAllReviewRefs": true,
+      "readCoverage": "Inherited focused review coverage from the original SOURCE-MANIFEST; no redundant full reread claimed."
+    },
+    {
+      "path": "core/AtomicWrite.js",
+      "ref": "975d51b2f7908a06a39bf75270cc774cd27d137a",
+      "sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+      "blob": "0b6703368ccd36c0bea6b8e221309ef7cc856950",
+      "bytes": 1724,
+      "lines": 57,
+      "sameBytesAcrossAllReviewRefs": true,
+      "readCoverage": "Inherited focused review coverage from the original SOURCE-MANIFEST; no redundant full reread claimed."
+    },
+    {
+      "path": "tools/fee-profiles.js",
+      "ref": "975d51b2f7908a06a39bf75270cc774cd27d137a",
+      "sha256": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283",
+      "blob": "c3ff91497ed4741ddc1f99fe869f2cf8f3d4f2d4",
+      "bytes": 1456,
+      "lines": 50,
+      "sameBytesAcrossAllReviewRefs": true,
+      "readCoverage": "Inherited focused review coverage from the original SOURCE-MANIFEST; no redundant full reread claimed."
+    },
+    {
+      "path": "tools/tuning-profiles.js",
+      "ref": "975d51b2f7908a06a39bf75270cc774cd27d137a",
+      "sha256": "0dfd1d884d7e317f08bf785474769a9d7a96dbd292ce682bee909b0f0a3d813d",
+      "blob": "8dee480e5e3aa51197208291ecbc24b0ec6127de",
+      "bytes": 1239,
+      "lines": 39,
+      "sameBytesAcrossAllReviewRefs": true,
+      "readCoverage": "Inherited focused review coverage from the original SOURCE-MANIFEST; no redundant full reread claimed."
+    },
+    {
+      "path": "tools/backtest-worker-env.js",
+      "ref": "975d51b2f7908a06a39bf75270cc774cd27d137a",
+      "sha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+      "blob": "7e20694c8fbb35d25b59b72f6773b30e88a5d99e",
+      "bytes": 9580,
+      "lines": 235,
+      "sameBytesAcrossAllReviewRefs": true,
+      "readCoverage": "Inherited focused review coverage from the original SOURCE-MANIFEST; no redundant full reread claimed."
+    },
+    {
+      "path": "tools/instrument-env.js",
+      "ref": "975d51b2f7908a06a39bf75270cc774cd27d137a",
+      "sha256": "d5875a4050f36d91c551d24698ce5ef2ef03229cdfb83053e9f8ecc6956c7375",
+      "blob": "0e6906f31ae46abe518b8337af4e4dfe394c6345",
+      "bytes": 325,
+      "lines": 15,
+      "sameBytesAcrossAllReviewRefs": true,
+      "readCoverage": "Inherited focused review coverage from the original SOURCE-MANIFEST; no redundant full reread claimed."
+    },
+    {
+      "path": "core/DataFileInstrument.js",
+      "ref": "975d51b2f7908a06a39bf75270cc774cd27d137a",
+      "sha256": "f0695f028b6a16ede82c2f91781da668141900a62688c35f7e00c7a49defe4b9",
+      "blob": "070cbf7a1367f3d436f3f0c0b4c5026a38c89a93",
+      "bytes": 4709,
+      "lines": 129,
+      "sameBytesAcrossAllReviewRefs": true,
+      "readCoverage": "Inherited focused review coverage from the original SOURCE-MANIFEST; no redundant full reread claimed."
+    },
+    {
+      "path": "core/OutputPaths.js",
+      "ref": "975d51b2f7908a06a39bf75270cc774cd27d137a",
+      "sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "blob": "d0817a2e029a1546cd763ab2cff336fda6aca6a6",
+      "bytes": 2815,
+      "lines": 95,
+      "sameBytesAcrossAllReviewRefs": true,
+      "readCoverage": "Inherited focused review coverage from the original SOURCE-MANIFEST; no redundant full reread claimed."
+    }
+  ],
+  "fixtures": {
+    "browser-adapter-v1.cjs": {
+      "sha256": "d9dde25cd048979d25e6d4e70821e04b5ce2430394c3f47f24af487e0b96fe7d",
+      "bytes": 2641,
+      "lines": 57
+    },
+    "matrix-flow-v1.cjs": {
+      "sha256": "010c4890bd79ef4a322f7f50ae2faa73f9cf37e9fccc05902b68820b28019581",
+      "bytes": 8957,
+      "lines": 142
+    },
+    "run-isolated-v1.py": {
+      "sha256": "57d3f67814750a943e8ab59b8aea386bd6658f16041b8b7d6166b1cfe6299ec3",
+      "bytes": 1110,
+      "lines": 25
+    },
+    "source-bundle-v1.json": {
+      "sha256": "8e0f5b13f4d5082deb6aa665a7725443e8ca36ff88827baadfd3761b68b74260",
+      "bytes": 917085,
+      "lines": 136
+    }
+  },
+  "execution": {
+    "startedAt": "2026-12-01T13:11:52.745039+00:00",
+    "command": [
+      "python3",
+      "scripts/test-isolated.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-display/independent-review-addendum/fixtures/source-bundle-v1.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-display/independent-review-addendum/fixtures/run-isolated-v1.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-display/independent-review-addendum/fixtures/browser-adapter-v1.cjs",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-display/independent-review-addendum/fixtures/matrix-flow-v1.cjs",
+      "--",
+      "python3",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-display/independent-review-addendum/fixtures/run-isolated-v1.py",
+      "candidate"
+    ],
+    "fixtureHashes": {
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-display/independent-review-addendum/fixtures/source-bundle-v1.json": "8e0f5b13f4d5082deb6aa665a7725443e8ca36ff88827baadfd3761b68b74260",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-display/independent-review-addendum/fixtures/run-isolated-v1.py": "57d3f67814750a943e8ab59b8aea386bd6658f16041b8b7d6166b1cfe6299ec3",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-display/independent-review-addendum/fixtures/browser-adapter-v1.cjs": "d9dde25cd048979d25e6d4e70821e04b5ce2430394c3f47f24af487e0b96fe7d",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-display/independent-review-addendum/fixtures/matrix-flow-v1.cjs": "010c4890bd79ef4a322f7f50ae2faa73f9cf37e9fccc05902b68820b28019581"
+    },
+    "launcherSha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+    "finishedAt": "2026-12-01T13:11:53.707450+00:00",
+    "exitCode": 0,
+    "stdoutBytes": 69946,
+    "stderrBytes": 94,
+    "artifacts": {
+      "command.json": {
+        "sha256": "381f5d802ff4e398feba7a4136caf55022ec9becaaec2c2383eb012192c3fe2f",
+        "bytes": 1970,
+        "lines": 26
+      },
+      "observations.json": {
+        "sha256": "d5537391698804c0877c39f9dab84ad3b00d372b9f64c941fa05ef1ba70b3ce9",
+        "bytes": 77961,
+        "lines": 812
+      },
+      "status.json": {
+        "sha256": "c2dc5d1bc3469a256ae88e860c1cc4d1a533550cbb6bfcf7f34e2a5cc0c2fd6b",
+        "bytes": 2084,
+        "lines": 30
+      },
+      "stderr.txt": {
+        "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+        "bytes": 94,
+        "lines": 1
+      },
+      "stdout.txt": {
+        "sha256": "fd8f22fc43202956dda7a287bef4fb0ca699c689ef81f8b8470218f49d13d178",
+        "bytes": 69946,
+        "lines": 47
+      }
+    }
+  },
+  "baseControl": {
+    "packet": "../independent-review/runs/01-base",
+    "reasonNotRerun": "Pinned base page and all source dependencies are byte-identical; only corrected affected flow rerun as assigned."
+  },
+  "governanceUnchanged": true,
+  "methodLimits": [
+    "Only worker execution substituted; actual production writer and complete page script used.",
+    "DOM/FileReader/localStorage adapters, native JSON; no real browser or trading replay.",
+    "Long binary-floating-point percentage string retained as observed presentation limitation; raw values and units preserved.",
+    "No revision-2 author narrative/fixtures/results opened before conclusion.",
+    "No broad extra campaign; preexisting CSV identity omissions remain qualified."
+  ]
+}

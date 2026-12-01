@@ -1,0 +1,138 @@
+{
+  "frozenAt": "2026-12-01T13:10:23.751619+00:00",
+  "baseTree": "a35358ad06c343983771a98236a9d79b830865fb",
+  "candidateTree": "5b9cd0d7ccc535a79d55284d4d3196ba5b27b8f1",
+  "disposition": "correction-required: native fractional tier targets mislabeled as percent",
+  "artifactCount": 25,
+  "artifactBytes": 1464374,
+  "files": [
+    {
+      "path": "END.json",
+      "sha256": "5ba96423131009dc2d402add151f8cc856b321810812b1509222f0c7a0038bc7",
+      "bytes": 9822
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "2d517ee60012b6d6d5b54166c10065c46f9e1d4db86766d31d365c08ca3bec2c",
+      "bytes": 10048
+    },
+    {
+      "path": "SOURCE-DIFF-COMMANDS.json",
+      "sha256": "17afc586a1315766b7f03eccdbce4d76986e9cafe637f8f194483c67ff1afe58",
+      "bytes": 6725
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "sha256": "18747d5597985a1bbf1148313c90b5130680acc430198ec979812aaa0b143670",
+      "bytes": 18990
+    },
+    {
+      "path": "START.json",
+      "sha256": "5dee0b995cfea5aac1b188164eeabb7eefeaf28f0e2add1948be670f9acd1202",
+      "bytes": 7534
+    },
+    {
+      "path": "fixtures/browser-adapter-v1.cjs",
+      "sha256": "d9dde25cd048979d25e6d4e70821e04b5ce2430394c3f47f24af487e0b96fe7d",
+      "bytes": 2641
+    },
+    {
+      "path": "fixtures/matrix-flow-v1.cjs",
+      "sha256": "4619c5f88c7c0986659c7beea47b4da63970c14a52b7984211fef0cc9abc28d6",
+      "bytes": 8364
+    },
+    {
+      "path": "fixtures/run-isolated-v1.py",
+      "sha256": "57d3f67814750a943e8ab59b8aea386bd6658f16041b8b7d6166b1cfe6299ec3",
+      "bytes": 1110
+    },
+    {
+      "path": "fixtures/source-bundle-v1.json",
+      "sha256": "01b7e57f74971271c0c323c56ef89445c093cbcfb013bf96f382d39210eb3467",
+      "bytes": 916833
+    },
+    {
+      "path": "runs/01-base/command.json",
+      "sha256": "e545d1dfa7d84ed1074bf176dda2fa8bd1f085583063330ca39a34cd60b0c0d6",
+      "bytes": 1884
+    },
+    {
+      "path": "runs/01-base/observations.json",
+      "sha256": "d5ba93aa1c56bf196c08d6a2503c6abbe31db5863af8cf9b6b4cb24202bd5c3a",
+      "bytes": 75160
+    },
+    {
+      "path": "runs/01-base/status.json",
+      "sha256": "f0faa4eacdd876db17b6fe8fd257facb72437603a8758d323c73c207e5d8977e",
+      "bytes": 1998
+    },
+    {
+      "path": "runs/01-base/stderr.txt",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "runs/01-base/stdout.txt",
+      "sha256": "2992fddda085656a6338641dc8338a89eff0b89a3aacf1e9dcc5ecdbf5bdb09b",
+      "bytes": 68166
+    },
+    {
+      "path": "runs/01-candidate/command.json",
+      "sha256": "3d4eba594f3cca23317832a163ad641f2c1c020b24b78edb8dbeeee635b81869",
+      "bytes": 1889
+    },
+    {
+      "path": "runs/01-candidate/observations.json",
+      "sha256": "d122b4750bec0e66c32d7544dac31ca5ad71472d56f7442848690b7e72ad708f",
+      "bytes": 77914
+    },
+    {
+      "path": "runs/01-candidate/status.json",
+      "sha256": "2f94009089ffb64bbb75c98cb7d7860faff995a01bb8f6cfef6a3a7500c20837",
+      "bytes": 2003
+    },
+    {
+      "path": "runs/01-candidate/stderr.txt",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "runs/01-candidate/stdout.txt",
+      "sha256": "7349acf9c4048c5dc58e5620f43cd542497aba53dca753780ae2e750c2dd79df",
+      "bytes": 69899
+    },
+    {
+      "path": "source/base/public/command-center.html",
+      "sha256": "8456ad85e095e3166079615b7858ef60492617f70fe6d42153695afb3817a2a5",
+      "bytes": 46171
+    },
+    {
+      "path": "source/candidate/public/command-center.html",
+      "sha256": "8b3c60764a6151dfb81ee5986f2786f678fc636e4f3bc277ed1c0593c62ab553",
+      "bytes": 47283
+    },
+    {
+      "path": "source/common/core/PolicyBuilder.js",
+      "sha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+      "bytes": 23884
+    },
+    {
+      "path": "source/common/core/ProfitExitPlanner.js",
+      "sha256": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3",
+      "bytes": 12233
+    },
+    {
+      "path": "source/common/tools/matrix-sweep.js",
+      "sha256": "7b282ded9859dfe5f974f622b80b0ef2ea6de6f972a5974b08e9d420638b0c08",
+      "bytes": 47930
+    },
+    {
+      "path": "source.diff",
+      "sha256": "036ac6512b3187225e381a2d31ba5417f606f2590af8d97f4ce0f73afbb5b053",
+      "bytes": 5705
+    }
+  ],
+  "exclusions": [
+    "FREEZE.json self-hash is supplied in parent message; subsequent corrected-source review must use a separate sibling directory."
+  ]
+}

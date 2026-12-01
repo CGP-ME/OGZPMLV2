@@ -1,0 +1,27 @@
+{
+  "createdUtc": "2026-12-01T13:05:28.428373+00:00",
+  "baseCommit": "975d51b2f7908a06a39bf75270cc774cd27d137a",
+  "basePageSha256": "8456ad85e095e3166079615b7858ef60492617f70fe6d42153695afb3817a2a5",
+  "candidateTree": "9d85e20ef8a17fa7ef21ce6ed154781c8b23aef7",
+  "candidateBlob": "6a3c01bdc6673d0882bfd15a17d3a8ce977eda7b",
+  "candidatePageSha256": "a197d9df126d8df03143d2c20ff3f362c1339ad01a0f8e6dfb940298aa6549e9",
+  "changedPaths": [
+    "public/command-center.html"
+  ],
+  "unitsEvidence": {
+    "tools/matrix-sweep.js": {
+      "sha256": "7b282ded9859dfe5f974f622b80b0ef2ea6de6f972a5974b08e9d420638b0c08",
+      "blob": "e713f6561bf248dc629fe3df709bd44b535c1c7c"
+    },
+    "core/PolicyBuilder.js": {
+      "sha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+      "blob": "2800ba69e3a7d8dd9dfde0f8741ca2af3c0e5777"
+    },
+    "core/ProfitExitPlanner.js": {
+      "sha256": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3",
+      "blob": "45266da6c09ddea7a5e05b3630cf5970c6513cbb"
+    }
+  },
+  "previousCandidate": "5b9cd0d7ccc535a79d55284d4d3196ba5b27b8f1",
+  "correction": "Native tier values are fractional returns; multiply by 100 only for percentage display. Locked stop values already use percent units. Missing values stay N/A."
+}
