@@ -1,0 +1,46 @@
+# Independent complete Pine-system investigation
+
+Trey authorized the next research topic on December 1, 2026, with approximately 90 minutes remaining in his research window. The completed strategy and frontend assignments leave the separate Pine importer/interpreter investigation unfinished. This pair now owns that whole topic. The earlier parent investigation stays frozen; it is not the investigators' map. Backtester repairs and separate boot/configuration or broad broker audits remain paused.
+
+This is the identical technical assignment for two fresh Astra Max investigators. Begin only after the parent verifies your full operating-alignment receipt and explicitly releases this prompt. Discover the system from current implementation. Do not read earlier research, peer work, technical architecture narratives, repair plans or changelog findings before freezing your independent result. Source comments and retained tests are leads to verify, not authority for correctness.
+
+## Ownership and objective
+
+Work in `/opt/ogzprime/OGZPMLV2` on `codex/archive-legacy-env`. Agent `pine_complete_a` owns this directory's `a/` subdirectory; `pine_complete_b` owns `b/`. Persist your alignment receipt there before technical research. The parent owns coordination, evidence comparison and delivery. Your repository writes are limited to non-secret research and synthetic fixtures inside your assigned directory.
+
+Determine what the entire existing Pine system accepts, what it actually executes, which product paths use it, and whether the resulting signals, orders, exits and displayed results preserve the script's meaning and Trey's rules. Build your own inventory before concentrating on findings. Do not assume an advertised language version, supported feature set, registration, or absence of integration from a directory name. Distinguish language support, script acceptance, semantic correctness, execution integration and observed runtime use.
+
+Cover the whole subsystem and its actual adjacent interfaces:
+
+1. All intake and invocation routes: script import or upload, command-line tools, generated artifacts, configuration, persistence, UI/server paths, registrations, optional or alternate callers and retained orphan paths. Identify actual consumers and scope every absence claim to the searches performed.
+2. Lexing, parsing, syntax/version admission, AST representation and validation, name and type resolution, supported and unsupported constructs, diagnostics, recovery and any partially accepted input. Explain how an operator learns what was accepted or rejected.
+3. Execution semantics: statements and expressions, variables and persistence, functions, branches and loops, arrays or other retained data structures, numeric precision, missing values, series/history, ordering, initialization and warm-up. Cover symbol, timeframe, session, account/profile and run boundaries wherever they affect this system.
+4. Market and indicator semantics: time, sessions, native timeframe inputs, completed/forming bars, requested external series where supported, price/volume units, indicator and TA functions, history sufficiency and numerical assumptions. Inspect shared library consumers outside the importer where needed to establish the actual contract.
+5. Strategy and indicator behavior: actual retained script corpus and generated examples, inputs and configuration, signals, entry/exit/order/cancellation declarations, direction, quantity, price, stop/target intent, pyramiding and position information where present. Classify every discovered script as strategy, indicator/study or other and show its actual examination depth. Do not imply a strategy can trade merely because parsing succeeds.
+6. Production integration: conversion from script output into the bot's selection, sizing, order and exit paths; ownership across acknowledgment, fill, partial fill, rejection, cancellation and final close; state synchronization and reset; one trade per asset; strategy-specific policy and attribution. Follow both producers and consumers far enough to determine whether the script's meaning survives. Inspect interfaces without reopening completed stops as new audits.
+7. Historical verification and visible truth: parity tooling, comparison criteria, fixtures, replay callers, reports, logs, chart/dashboard output, warnings and public claims. Determine what each existing check proves and what it cannot prove. Backtester repairs remain halted; this assignment does not authorize another replay engine or a broad historical campaign.
+8. Failure and isolation: malformed or unsupported input, missing dependencies/data, duplicate or out-of-order events, partial evaluation, interrupted work, repeated imports, resource bounds and cross-script/user/symbol/frame/run ownership where those surfaces exist. Trace actual effects; do not invent a vulnerability or feature requirement from a hypothetical route.
+
+The list is a coverage floor for the entire existing topic, not a request to select one narrow defect. Inventory correct behavior and contrary evidence as carefully as failures. Name all material boundaries that remain unexamined. A time window is not permission to omit those limitations or call partial work complete.
+
+## Evidence and permitted diagnostics
+
+Every finding needs exact source identity and file:line evidence, the reachable trigger, producer and consumer, consequence, contrary evidence, and a clear evidence level: observed isolated behavior, source-supported current route, conditional route or unresolved hypothesis. Separate defects from product-policy questions and unsupported-language choices. A missing feature is not automatically a defect; show the promise or accepted input that requires it.
+
+Verify material language/indicator semantics against primary official documentation, including the applicable Pine version, and cite the exact pages actually read. Current public documentation may be researched with available search tools; no paid research service or model-provider call is authorized. Disclose an inference or unavailable reference rather than claiming external parity from memory or from an existing test name.
+
+Useful bounded diagnostics of real implementation methods are allowed only through `python3 scripts/test-isolated.py --fixture <your-repo-relative-fixtures/file> -- <command>`. Use synthetic source/data/credentials in your assigned fixtures. Preserve exact fixture bytes, command, complete stdout/stderr, original exit status and source identity for each attempt whose result you cite. Save revisions separately before a rerun so an earlier log cannot be paired with later fixture bytes. State every stub, injected interface and limitation. Successful import, one fixture, exit code zero or matching direction alone does not establish complete semantic or live trading parity.
+
+No raw host imports of trading modules, production/configuration edits, new Jest suites, broker/provider calls, real credentials/state/journals/learned banks, PM2 operations, dependency installation, RAG builds, broad backtests, backtest timeouts, staging, commits, pushes or child-agent dispatches. Do not repair the subject while investigating it. Do not read another investigator's artifacts before your own independent freeze.
+
+## Deliverables and freeze
+
+Produce an independently constructed architecture map, full subsystem and script coverage matrix, report, actual source/read manifest and bounded diagnostic receipts in your directory. Record full/partial reads with exact ranges, line counts and hashes; recover truncated reads and disclose any remaining omission. Record branch/HEAD and inherited dirty-source identities before and after. Hashing or enumerating files alone is not reading.
+
+The coverage matrix must connect intake, language/runtime semantics, data/indicators, strategy or indicator output, execution integration, state/failures, and recording/display for each relevant component or script family. Identify active, optional, alternate, orphan, unsupported and unknown paths. Group shared behavior only where the common implementation and caller contract are established.
+
+Recommend coherent Fourth Shape producer-level corrections and the exact observable acceptance evidence for each, without implementing them or inventing trading policy. Prioritize material incorrect execution, data, state, admission and operator-truth consequences. Preserve useful counterexamples and accepted behavior.
+
+Freeze your complete independent report, matrix, manifests, fixtures and logs before receiving peer or previous findings. Send the parent the freeze paths and concise results, limitations and outstanding policy questions. If the time window closes before completion, freeze an explicitly incomplete packet with the exact remaining coverage; do not manufacture completion. The parent will compare the two originals and earlier evidence afterward. Any material disagreement receives the same evidence exchange and one equal vote per investigator, with dissent and missing votes retained; no final judge.
+
+Research completion does not close a walk stop or certify language compatibility, broker execution, live operation or profitability.
