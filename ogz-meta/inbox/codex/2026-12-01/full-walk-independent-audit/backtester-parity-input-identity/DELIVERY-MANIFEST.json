@@ -1,0 +1,23 @@
+{
+  "atUtc": "2026-12-01T21:19:38.649550+00:00",
+  "baseCommit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+  "sourceOnlyReviewTree": "5cca6b3c28a27b70ed20d7b33c221ccecd823a3c",
+  "source": {
+    "path": "tools/data-parity-check.js",
+    "sha256": "3175a4de03c084fa435af94f94a3013714bb6029a62b6e301bf021913117c069"
+  },
+  "authorFreezeSha256": "04c2fe9ea67052181f50f7075c7c42400e55614c1d0116edafb5bc591162441b",
+  "reviewFreezeSha256": "ad1b93b167e6d2df0e7c1ea37501692ebb0b1ed6de2e1cd8f7222baef9c8ee7d",
+  "reviewVerdict": "No blocking finding for the bounded producer correction; independent Astra exception, no Mercury call.",
+  "evidence": "Same-byte parse/hash production-function executions, three cases per version, isolated synthetic inputs; exact source and artifact identities verified.",
+  "inheritedSourcePathsUnchanged": 19,
+  "priorWorkingChangelogSha256": "003e49ce1fbec6a199fd90e371c6e3336a1769464bfb240113f48e6be8abd3d4",
+  "workingChangelogTailPreserved": true,
+  "limits": [
+    "No downstream worker binding, provider, full replay or runtime acceptance.",
+    "Input paths remain mutable; stamp records the bytes actually compared."
+  ],
+  "runtimeActivation": false,
+  "delivery": "The containing commit delivers this one correction and its non-secret evidence. Remote SHA is confirmed separately.",
+  "whitespaceCheck": "Authored source/docs check passes. Whole-index check flags context-space lines in the two immutable saved patch artifacts; their reviewed bytes remain unchanged."
+}

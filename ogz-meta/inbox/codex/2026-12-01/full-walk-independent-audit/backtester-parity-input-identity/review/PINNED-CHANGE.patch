@@ -1,0 +1,304 @@
+diff --git a/tools/data-parity-check.js b/tools/data-parity-check.js
+index 931f2e67..145ff02f 100644
+--- a/tools/data-parity-check.js
++++ b/tools/data-parity-check.js
+@@ -1,212 +1,207 @@
+ #!/usr/bin/env node
+ 'use strict';
+ 
+ const fs = require('fs');
+ const path = require('path');
+ const crypto = require('crypto');
+ const axios = require('axios');
+ const ConfigLoader = require('../foundation/ConfigLoader');
+ 
+ const PROJECT_ROOT = path.resolve(__dirname, '..');
+ const DATA_PARITY_CONFIG = ConfigLoader.getInternalsFileValue('tooling.dataParity');
+ const PROVIDER_PREFIXES = new Set(['alpaca', 'polygon', 'iex', 'sip']);
+ const TIMEFRAME_MS = Object.freeze({
+   '1m': 60 * 1000,
+   '5m': 5 * 60 * 1000,
+   '15m': 15 * 60 * 1000,
+   '30m': 30 * 60 * 1000,
+   '1h': 60 * 60 * 1000,
+   '4h': 4 * 60 * 60 * 1000,
+   '1d': 24 * 60 * 60 * 1000,
+ });
+ 
+-function readJson(filePath) {
+-  return JSON.parse(fs.readFileSync(filePath, 'utf8'));
+-}
+-
+ function writeJson(filePath, payload) {
+   fs.mkdirSync(path.dirname(filePath), { recursive: true });
+   fs.writeFileSync(filePath, `${JSON.stringify(payload, null, 2)}\n`);
+ }
+ 
+-function sha256File(filePath) {
+-  return crypto.createHash('sha256').update(fs.readFileSync(filePath)).digest('hex');
+-}
+-
+ function parseArgs(argv) {
+   const options = {};
+   for (const arg of argv.slice(2)) {
+     if (!arg.startsWith('--')) continue;
+     const eq = arg.indexOf('=');
+     if (eq === -1) {
+       options[arg.slice(2)] = true;
+     } else {
+       options[arg.slice(2, eq)] = arg.slice(eq + 1);
+     }
+   }
+   return options;
+ }
+ 
+ function loadLiveReferenceCredentials(liveReference) {
+   if (liveReference !== 'alpaca') return null;
+   const config = ConfigLoader.load({ role: 'market-data-tool', silent: true }).config;
+   return {
+     apiKey: config.services.marketData.alpaca.apiKey,
+     apiSecret: config.services.marketData.alpaca.apiSecret,
+   };
+ }
+ 
+ function numericTime(value) {
+   if (value === null || value === undefined) return null;
+   const parsed = typeof value === 'string' ? Date.parse(value) : Number(value);
+   return Number.isFinite(parsed) ? parsed : null;
+ }
+ 
+ function candleTimestamp(candle) {
+   return numericTime(candle?.t ?? candle?.timestamp ?? candle?.time ?? candle?.start);
+ }
+ 
+ function candleValue(candle, keys) {
+   for (const key of keys) {
+     const value = Number(candle?.[key]);
+     if (Number.isFinite(value)) return value;
+   }
+   return null;
+ }
+ 
+ function normalizeCandle(candle) {
+   return {
+     t: candleTimestamp(candle),
+     o: candleValue(candle, ['o', 'open']),
+     h: candleValue(candle, ['h', 'high']),
+     l: candleValue(candle, ['l', 'low']),
+     c: candleValue(candle, ['c', 'close']),
+     v: candleValue(candle, ['v', 'volume']),
+   };
+ }
+ 
+ function loadCandles(filePath) {
+   const absolute = path.isAbsolute(filePath) ? filePath : path.resolve(PROJECT_ROOT, filePath);
+-  const parsed = readJson(absolute);
++  const bytes = fs.readFileSync(absolute);
++  const parsed = JSON.parse(bytes.toString('utf8'));
+   const rawCandles = Array.isArray(parsed) ? parsed : parsed.candles;
+   if (!Array.isArray(rawCandles)) {
+     throw new Error(`No candle array found in ${absolute}`);
+   }
+   const candles = rawCandles
+     .map(normalizeCandle)
+     .filter(candle => Number.isFinite(candle.t))
+     .sort((a, b) => a.t - b.t);
+   return {
+     absolute,
++    sha256: crypto.createHash('sha256').update(bytes).digest('hex'),
+     raw: parsed,
+     metadata: Array.isArray(parsed) ? {} : (parsed.metadata || parsed.provenance || {}),
+     candles,
+   };
+ }
+ 
+ function nyParts(timestamp) {
+   const parts = new Intl.DateTimeFormat('en-US', {
+     timeZone: 'America/New_York',
+     hour12: false,
+     weekday: 'short',
+     hour: '2-digit',
+     minute: '2-digit',
+   }).formatToParts(new Date(timestamp));
+   const get = type => parts.find(part => part.type === type)?.value;
+   return {
+     weekday: get('weekday'),
+     hour: Number(get('hour')),
+     minute: Number(get('minute')),
+   };
+ }
+ 
+ function isRth(timestamp) {
+   const parts = nyParts(timestamp);
+   if (parts.weekday === 'Sat' || parts.weekday === 'Sun') return false;
+   const minutes = parts.hour * 60 + parts.minute;
+   return minutes >= 570 && minutes < 960;
+ }
+ 
+ function sessionProfile(candles) {
+   let rth = 0;
+   let extended = 0;
+   for (const candle of candles) {
+     if (isRth(candle.t)) rth += 1;
+     else extended += 1;
+   }
+   return {
+     rthBars: rth,
+     extendedBars: extended,
+     inferred: extended > 0 ? 'includes_pre_post_or_overnight' : 'rth_only_or_missing_extended',
+   };
+ }
+ 
+ function inferProviderFromPath(filePath) {
+   const tokens = path.basename(filePath, '.json').toLowerCase().split(/[-_]/).filter(Boolean);
+   return tokens.find(token => PROVIDER_PREFIXES.has(token)) || null;
+ }
+ 
+ function inferTimestampConvention(candles, timeframe) {
+   const interval = TIMEFRAME_MS[timeframe];
+   if (!interval || candles.length === 0) return 'unknown';
+   const aligned = candles.every(candle => candle.t % interval === 0);
+   return aligned ? 'bar_start_ms_aligned' : 'unknown';
+ }
+ 
+ function summarizeDataFile(filePath, symbol, timeframe) {
+   const loaded = loadCandles(filePath);
+   const meta = loaded.metadata || {};
+   const provider = meta.provider || meta.source || inferProviderFromPath(loaded.absolute);
+   const feed = meta.feed || meta.alpacaFeed || (provider === 'iex' ? 'iex' : null);
+   const session = meta.session || meta.sessionProfile || sessionProfile(loaded.candles).inferred;
+   const timestampConvention = meta.timestampConvention || inferTimestampConvention(loaded.candles, timeframe);
+   const sessionStats = sessionProfile(loaded.candles);
+   const provenanceErrors = [];
+   if (!provider) provenanceErrors.push('campaign data provider unknown');
+   if (!feed) provenanceErrors.push('campaign feed/consolidation source unknown');
+   if (!meta.session && !meta.sessionProfile) provenanceErrors.push(`campaign session handling inferred only (${session})`);
+   if (!meta.timestampConvention) provenanceErrors.push(`campaign timestamp convention inferred only (${timestampConvention})`);
+ 
+   return {
+     ok: provenanceErrors.length === 0,
+     filePath: loaded.absolute,
++    sha256: loaded.sha256,
+     symbol,
+     timeframe,
+     candleCount: loaded.candles.length,
+     firstTimestamp: loaded.candles[0]?.t ?? null,
+     firstIso: loaded.candles[0] ? new Date(loaded.candles[0].t).toISOString() : null,
+     lastTimestamp: loaded.candles[loaded.candles.length - 1]?.t ?? null,
+     lastIso: loaded.candles[loaded.candles.length - 1] ? new Date(loaded.candles[loaded.candles.length - 1].t).toISOString() : null,
+     provider: provider || 'unknown',
+     feed: feed || 'unknown',
+     session,
+     timestampConvention,
+     sessionStats,
+     errors: provenanceErrors,
+     candles: loaded.candles,
+   };
+ }
+ 
+ function liveSourceProvenance(symbol, timeframe) {
+   return {
+     provider: 'alpaca',
+     feed: DATA_PARITY_CONFIG.alpacaFeed,
+     feedType: 'single-exchange',
+     adjustment: DATA_PARITY_CONFIG.alpacaAdjustment,
+     restEndpoint: '/v2/stocks/{symbol}/bars',
+     websocketUrl: 'wss://stream.data.alpaca.markets/v2/iex',
+     sessionHandling: 'adapter requests bars without a session filter; trading availability is RTH-gated by AlpacaAdapter.isTradeableNow',
+     timestampConvention: 'Alpaca bar start time converted to epoch ms',
+     symbol,
+     timeframe,
+     codeEvidence: [
+       'brokers/AlpacaAdapter.js:48',
+       'brokers/AlpacaAdapter.js:513',
+       'brokers/AlpacaAdapter.js:519-526',
+       'brokers/AlpacaAdapter.js:723-732',
+     ],
+   };
+ }
+ 
+ function filterWindow(candles, start, end) {
+   return candles.filter(candle => candle.t >= start && candle.t <= end);
+@@ -464,81 +459,81 @@ async function runDataParityCheck(options) {
+   if (!symbol) throw new Error('symbol is required');
+   if (!timeframe) throw new Error('timeframe is required');
+   if (![sameStart, sameEnd, spotStart, spotEnd].every(Number.isFinite)) {
+     throw new Error('invalid parity window timestamp');
+   }
+ 
+   const campaign = summarizeDataFile(options.dataFile, symbol, timeframe);
+   const reference = await resolveReferenceCandles(options, sameStart, sameEnd);
+   const sameWindow = compareCandles(campaign.candles, reference.candles, {
+     start: sameStart,
+     end: sameEnd,
+     maxCloseBps: Number(options.maxCloseBps ?? DATA_PARITY_CONFIG.maxCloseBps),
+   });
+   sameWindow.referenceSource = reference.source;
+   sameWindow.errors.push(...reference.errors);
+   sameWindow.ok = sameWindow.ok && reference.errors.length === 0;
+ 
+   const groundTruth = compareJournalFills(campaign.candles, {
+     symbol,
+     timeframe,
+     journalPath: options.journalPath ?? null,
+     start: spotStart,
+     end: spotEnd,
+     requireSpotCheck: options.requireSpotCheck !== false,
+     maxOutsideBps: Number(options.maxFillOutsideBps ?? DATA_PARITY_CONFIG.maxFillOutsideBps),
+   });
+ 
+   const checks = {
+     provenance: campaign.ok,
+     sameWindow: sameWindow.ok,
+     groundTruth: groundTruth.ok,
+   };
+   const status = Object.values(checks).every(Boolean) ? 'PASS' : 'FAILED-DATA-PARITY';
+   const stamp = {
+     version: 1,
+     status,
+     stampedAt: new Date().toISOString(),
+     symbol,
+     timeframe,
+     dataFile: campaign.filePath,
+-    dataFileSha256: sha256File(campaign.filePath),
++    dataFileSha256: campaign.sha256,
+     checks,
+     campaignProvenance: {
+       ok: campaign.ok,
+       filePath: campaign.filePath,
+       candleCount: campaign.candleCount,
+       firstIso: campaign.firstIso,
+       lastIso: campaign.lastIso,
+       provider: campaign.provider,
+       feed: campaign.feed,
+       session: campaign.session,
+       timestampConvention: campaign.timestampConvention,
+       sessionStats: campaign.sessionStats,
+       errors: campaign.errors,
+     },
+     liveProvenance: liveSourceProvenance(symbol, timeframe),
+     sameWindow,
+     groundTruth,
+     requiredAction: status === 'PASS'
+       ? null
+       : 'Regenerate campaign data from the same Alpaca IEX/session/timestamp profile the bot trades before launching the campaign.',
+   };
+   if (options.output) {
+     writeJson(path.resolve(PROJECT_ROOT, options.output), stamp);
+   }
+   return stamp;
+ }
+ 
+ async function main() {
+   const options = parseArgs(process.argv);
+   if (!options.data || !options.symbol || !options.timeframe) {
+     process.stderr.write('Usage: node tools/data-parity-check.js --data=<file> --symbol=<symbol> --timeframe=<timeframe> [--reference=<file>|--live-reference=alpaca] [--journal=<file>] [--output=<file>]\n');
+     process.exit(1);
+   }
+   const stamp = await runDataParityCheck({
+     dataFile: options.data,
+     symbol: options.symbol,
+     timeframe: options.timeframe,
+     referenceFile: options.reference,
+     liveReference: options['live-reference'],
+     credentials: loadLiveReferenceCredentials(options['live-reference']),

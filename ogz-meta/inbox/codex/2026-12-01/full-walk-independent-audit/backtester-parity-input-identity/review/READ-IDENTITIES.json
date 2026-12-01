@@ -1,0 +1,139 @@
+{
+  "recordedAt": "2026-12-01T21:13:26.936007+00:00",
+  "baseCommit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+  "baseTree": "22f5a3fa56b8b92047f338eb6f0f0fd295eb7f4b",
+  "candidateTree": "5cca6b3c28a27b70ed20d7b33c221ccecd823a3c",
+  "candidateObjectType": "tree",
+  "changedPaths": [
+    "tools/data-parity-check.js"
+  ],
+  "sources": [
+    {
+      "path": "tools/data-parity-check.js",
+      "candidateBlob": "145ff02f3c9cb6612ad2f38988e5598f3efafd5b",
+      "candidateSha256": "3175a4de03c084fa435af94f94a3013714bb6029a62b6e301bf021913117c069",
+      "candidateBytes": 20191,
+      "candidateLines": 568,
+      "candidateExaminedRanges": [
+        [
+          1,
+          568
+        ]
+      ],
+      "candidateFullTextRead": true,
+      "baseBlob": "931f2e67f1d537ac4b1a3f2cf1f13653d6a65cf3",
+      "baseSha256": "e4b8dbe9295c8402297b359a54c59bf0b4b2f380ad62f70e03988e173f084f31",
+      "baseLines": 573,
+      "candidateEqualsBase": false,
+      "baseReadBoundary": "Compared changed-file diff with full context shown; whole blob additionally read for hashing. Unchanged consumer ranges read from candidate."
+    },
+    {
+      "path": "tools/campaign-integrity.js",
+      "candidateBlob": "9bf2be5ae8dc7e8de682b2d232e333c19ac0cbc6",
+      "candidateSha256": "43480f6a456ec9bcd4d2f0ebeef7fc6f22fd9c403743518ba8e3a48fe76f9bbf",
+      "candidateBytes": 21411,
+      "candidateLines": 541,
+      "candidateExaminedRanges": [
+        [
+          1,
+          104
+        ],
+        [
+          241,
+          344
+        ],
+        [
+          347,
+          380
+        ],
+        [
+          437,
+          541
+        ]
+      ],
+      "candidateFullTextRead": false,
+      "baseBlob": "9bf2be5ae8dc7e8de682b2d232e333c19ac0cbc6",
+      "baseSha256": "43480f6a456ec9bcd4d2f0ebeef7fc6f22fd9c403743518ba8e3a48fe76f9bbf",
+      "baseLines": 541,
+      "candidateEqualsBase": true,
+      "baseReadBoundary": "Compared changed-file diff with full context shown; whole blob additionally read for hashing. Unchanged consumer ranges read from candidate."
+    },
+    {
+      "path": "tools/weekend-campaign-gauntlet.js",
+      "candidateBlob": "14f006a05dfca32e9267eb04f28afd748c3a534e",
+      "candidateSha256": "dfe1968f3e838b86477df090c64b1394f5754ee6d7502401d88c6f95d3e14494",
+      "candidateBytes": 42450,
+      "candidateLines": 1207,
+      "candidateExaminedRanges": [
+        [
+          28,
+          35
+        ],
+        [
+          905,
+          975
+        ],
+        [
+          1003,
+          1091
+        ]
+      ],
+      "candidateFullTextRead": false,
+      "baseBlob": "14f006a05dfca32e9267eb04f28afd748c3a534e",
+      "baseSha256": "dfe1968f3e838b86477df090c64b1394f5754ee6d7502401d88c6f95d3e14494",
+      "baseLines": 1207,
+      "candidateEqualsBase": true,
+      "baseReadBoundary": "Compared changed-file diff with full context shown; whole blob additionally read for hashing. Unchanged consumer ranges read from candidate."
+    },
+    {
+      "path": "tools/strategy-lab.js",
+      "candidateBlob": "2427452f0389471565a856b98c3040f37cb1ad4a",
+      "candidateSha256": "d3a9d6dd1de8003d92bc1e775634062386fa87b97847bfff645ba4cf6b146e31",
+      "candidateBytes": 19953,
+      "candidateLines": 564,
+      "candidateExaminedRanges": [
+        [
+          249,
+          320
+        ]
+      ],
+      "candidateFullTextRead": false,
+      "baseBlob": "2427452f0389471565a856b98c3040f37cb1ad4a",
+      "baseSha256": "d3a9d6dd1de8003d92bc1e775634062386fa87b97847bfff645ba4cf6b146e31",
+      "baseLines": 564,
+      "candidateEqualsBase": true,
+      "baseReadBoundary": "Compared changed-file diff with full context shown; whole blob additionally read for hashing. Unchanged consumer ranges read from candidate."
+    }
+  ],
+  "patch": {
+    "path": "PINNED-CHANGE.patch",
+    "sha256": "f399e6b1d7124a61787a38491e460df1509379c7581e504d5e8bf37283b460df",
+    "lines": 304,
+    "origin": "git diff of assigned pinned objects, not an author narrative"
+  },
+  "searches": [
+    {
+      "command": "git grep -n -E",
+      "pattern": "summarizeDataFile|runDataParityCheck|dataFileSha256",
+      "sourceRef": "5cca6b3c28a27b70ed20d7b33c221ccecd823a3c",
+      "pathExpressions": [
+        "tools/*.js",
+        "scripts/*.js",
+        "scripts/*.py"
+      ],
+      "returnedPaths": [
+        "tools/campaign-integrity.js",
+        "tools/data-parity-check.js",
+        "tools/weekend-campaign-gauntlet.js"
+      ],
+      "boundary": "Automated source search includes no-hit matching committed files; not a complete manual read of all matching files. No inbox/author artifact search."
+    }
+  ],
+  "truncations": [],
+  "authorDiagnosticsRead": false,
+  "testsOrImportsExecuted": false,
+  "providerCalls": false,
+  "productionEdits": false,
+  "gitMutations": false,
+  "priorExposure": "Own frozen source-first Matrix/Lab review identified this producer reread issue. Current candidate assessed independently from its source and actual pinned consumers."
+}

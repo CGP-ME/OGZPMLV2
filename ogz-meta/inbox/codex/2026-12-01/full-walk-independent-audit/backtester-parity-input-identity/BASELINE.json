@@ -1,0 +1,13 @@
+{
+  "atUtc": "2026-12-01T21:07:37.170008+00:00",
+  "baseCommit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+  "scope": "Bind parity stamp content hash to exactly the candle bytes parsed before reference comparison. No validation thresholds, provider, policies or Matrix source changed.",
+  "source": {
+    "tools/data-parity-check.js": "e4b8dbe9295c8402297b359a54c59bf0b4b2f380ad62f70e03988e173f084f31",
+    "foundation/ConfigLoader.js": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+    "config/internals.json": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+    "config/settings.json": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf"
+  },
+  "noHostTradingImports": true,
+  "syntheticOnly": true
+}

@@ -1,0 +1,36 @@
+Independent final review — parity input identity
+
+No blocking finding remains for the bounded producer correction in tree `5cca6b3c28a27b70ed20d7b33c221ccecd823a3c`, against `0e4b45ce3beb69b8b4e67839462e654cdc72bc48`. Source inspection and the saved executions support that the parity stamp now identifies the campaign bytes actually loaded for comparison. This conclusion does not resolve the separate Matrix worker-binding question or approve runtime activation.
+
+The source assessment was frozen before author evidence was released. Its manifest remains SHA-256 `c3432f52d2d52f38af821ab3ea30674c0784c6de380edc20ac09837cd175d67b`, and all four referenced artifacts remain unchanged. The prior exposure to this producer issue is disclosed in that assessment. This is Trey's independent Astra exception, not a Mercury run or panel vote.
+
+I read the full author fixture, capture script, source pin, baseline, README, manifest, patch, both complete commands/receipts, and all stdout/stderr records. All 17 artifacts named by `AUTHOR-FREEZE.json` match their saved hashes and lengths. The candidate copy matches the pinned git blob, and the author patch matches the exact pinned diff. The complete snapshot JSON was decoded; each of its four embedded source/config byte strings matches the base git blob. This establishes identity of the restored dependencies without claiming a new full manual audit of the embedded ConfigLoader/config bodies. Details are saved in [EVIDENCE-RECONCILIATION.json](/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-parity-input-identity/review/EVIDENCE-RECONCILIATION.json).
+
+**What actually ran**
+
+Both saved commands invoke `scripts/test-isolated.py` with the same two fixture files. The fixture restores the recorded baseline ConfigLoader/settings/internals copies inside the disposable source snapshot, restores old parity code only for the baseline run, hashes all four files, and then imports the real parity module. The candidate's emitted parity-source hash is `3175a4de03c084fa435af94f94a3013714bb6029a62b6e301bf021913117c069`, exactly the reviewed candidate. Both receipts have exit code 0, no timeout, and matching fixture/snapshot/output hashes; each stderr contains only the isolation notice. These are production-function executions with synthetic external files, not trading-worker executions. [Fixture](/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-parity-input-identity/fixtures/observe-parity.cjs:7), lines 7–19 and 38–78; [capture](/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-parity-input-identity/capture.py:16), lines 16–28.
+
+The replacement timing is genuine for the code path exercised. `runDataParityCheck` synchronously loads campaign A and calls the asynchronous local-reference helper. The `await` yields after that helper has read the reference file. The fixture then writes B to the campaign path before awaiting the pending result. It does not mock the production function or require a provider request. Source lines 465–499 of [data-parity-check.js](/opt/ogzprime/OGZPMLV2/tools/data-parity-check.js:465) and fixture lines 42–50 establish that order; the outputs confirm that comparisons used A while the path contained B. This is a controlled local-reference interleaving, not a measured network race.
+
+A and B contain three synthetic 1m candles with identical timestamps, volumes and metadata. B adds 50 to every OHLC value. Their raw UTF-8 bytes are retained in both stdout logs, and independently recomputed hashes match:
+
+- A: `4489278cf7b217aa715811365efae81ebc413bf821bae823dffd994635ab158b`.
+- B: `6a294b05a6d6edc77779341c85c1e66a9336f4aa80bcfb44d2c50f98ddc26fdc`.
+
+| Saved case | Baseline | Candidate | Observed comparison |
+| --- | --- | --- | --- |
+| Unchanged campaign/reference | PASS; stamp names A | PASS; stamp names A | Three matched bars, zero close difference, one synthetic fill checked. |
+| A replaced by B after the call yields; reference remains A | PASS; stamp incorrectly names B | PASS; stamp names checked A, while current-path hash is B | Same three matches, zero close difference and A's 99–101 range for the fill at 100. |
+| Same replacement; reference is B | FAILED-DATA-PARITY; stamp names B | Same failure; stamp names checked A | Maximum close difference remains 3333.333333333333 bps against the explicit 1 bps fixture threshold. |
+
+Raw evidence is [baseline stdout](/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-parity-input-identity/run-baseline/stdout.log:1), lines 1–7, and [candidate stdout](/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-parity-input-identity/run-candidate/stdout.log:1), lines 1–7. Every stamp field is equal between versions after excluding `stampedAt` and `dataFileSha256`. The exported summary also returns A's hash only in the candidate. Baseline exit 0 means its fixture correctly observed the expected baseline defect; it does not mean the old stamp was correct.
+
+The fixture also compares each persisted stamp with the returned object before printing the observation. The full objects survive in stdout; the disposable stamp files themselves were not separately archived. The synthetic journal row is defined in fixture line 34 and appears in the reported ground-truth sample, but it has no separate runtime byte-hash artifact. Candle A/B bytes, rather than all external files indiscriminately, are the explicitly retained and hashed input evidence.
+
+**Limits and final disposition**
+
+The evidence is adequate for this one producer behavior. I did not rerun it: the full source, exact source/input identities, real file replacement and complete before/after output resolve the targeted concern. No new defect was found while examining the author evidence.
+
+The fixture does not run the downstream campaign-integrity gate, Matrix workers, Strategy Lab, strategies or browser. Rejection of a remaining B file by the existing integrity hash comparison is source evidence only, at [campaign-integrity.js](/opt/ogzprime/OGZPMLV2/tools/campaign-integrity.js:314), lines 314–329. Actual worker-consumed hashes are still a separate binding issue at this source pin. No live provider reference was fetched; `liveProvenance` strings in the stamps are generated metadata, not proof of such a fetch. Three cases per version, one process per version, establish the demonstrated behavior rather than race frequency, market-wide parity or financial performance. The emitted source manifest covers four source/config files, not every transitive dependency or the Node runtime.
+
+All source-freeze limits remain: this change does not make paths immutable, change normalization or validation policy, certify all rows/fields/windows, or demonstrate full campaign/runtime correctness. The remaining Matrix concern stays in its separately frozen review. I made no production/config edits, git mutations, imports/tests, provider calls or runtime actions during evidence assessment; only saved artifacts were read and reconciled. The parent retains delivery ownership.

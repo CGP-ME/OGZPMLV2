@@ -20,17 +20,9 @@ const TIMEFRAME_MS = Object.freeze({
   '1d': 24 * 60 * 60 * 1000,
 });
 
-function readJson(filePath) {
-  return JSON.parse(fs.readFileSync(filePath, 'utf8'));
-}
-
 function writeJson(filePath, payload) {
   fs.mkdirSync(path.dirname(filePath), { recursive: true });
   fs.writeFileSync(filePath, `${JSON.stringify(payload, null, 2)}\n`);
-}
-
-function sha256File(filePath) {
-  return crypto.createHash('sha256').update(fs.readFileSync(filePath)).digest('hex');
 }
 
 function parseArgs(argv) {
@@ -87,7 +79,8 @@ function normalizeCandle(candle) {
 
 function loadCandles(filePath) {
   const absolute = path.isAbsolute(filePath) ? filePath : path.resolve(PROJECT_ROOT, filePath);
-  const parsed = readJson(absolute);
+  const bytes = fs.readFileSync(absolute);
+  const parsed = JSON.parse(bytes.toString('utf8'));
   const rawCandles = Array.isArray(parsed) ? parsed : parsed.candles;
   if (!Array.isArray(rawCandles)) {
     throw new Error(`No candle array found in ${absolute}`);
@@ -98,6 +91,7 @@ function loadCandles(filePath) {
     .sort((a, b) => a.t - b.t);
   return {
     absolute,
+    sha256: crypto.createHash('sha256').update(bytes).digest('hex'),
     raw: parsed,
     metadata: Array.isArray(parsed) ? {} : (parsed.metadata || parsed.provenance || {}),
     candles,
@@ -170,6 +164,7 @@ function summarizeDataFile(filePath, symbol, timeframe) {
   return {
     ok: provenanceErrors.length === 0,
     filePath: loaded.absolute,
+    sha256: loaded.sha256,
     symbol,
     timeframe,
     candleCount: loaded.candles.length,
@@ -501,7 +496,7 @@ async function runDataParityCheck(options) {
     symbol,
     timeframe,
     dataFile: campaign.filePath,
-    dataFileSha256: sha256File(campaign.filePath),
+    dataFileSha256: campaign.sha256,
     checks,
     campaignProvenance: {
       ok: campaign.ok,

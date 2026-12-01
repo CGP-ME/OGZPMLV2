@@ -1,0 +1,10 @@
+{
+  "startedUtc": "2026-12-01T21:08:53.162710+00:00",
+  "endedUtc": "2026-12-01T21:08:54.014995+00:00",
+  "exitCode": 0,
+  "timeout": null,
+  "fixtureSha256": "7e47a497e03858faddca0ae49158f90b05c63682658ad5347d0b963ffaa5b091",
+  "snapshotSha256": "f94fda188cc3fef70171d992912bab05ed3e68e5b5b97db4d853fcf2147d6b51",
+  "stdoutSha256": "b7306ff7790f2fa96a6e5f0665d4a96b45840b43eea802e54dd9e0a3f016a82a",
+  "stderrSha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+}

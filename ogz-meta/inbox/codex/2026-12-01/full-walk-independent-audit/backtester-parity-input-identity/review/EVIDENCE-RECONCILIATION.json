@@ -1,0 +1,341 @@
+{
+  "checkedAt": "2026-12-01T21:16:19.101885+00:00",
+  "authorFreezeSha256": "04c2fe9ea67052181f50f7075c7c42400e55614c1d0116edafb5bc591162441b",
+  "authorArtifacts": [
+    {
+      "path": "BASELINE.json",
+      "sha256": "cfaf04efa63e974b101d28db7eb38a8dffb08c1179f4caa01c1f1c07a207d2b8",
+      "bytes": 762,
+      "lines": 13,
+      "matchesAuthorFreeze": true
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "9c9bd08a1c68c4159e2036c55afa9c7b02ef1dd8ff64fe7be35ea3ec71dee646",
+      "bytes": 1182,
+      "lines": 7,
+      "matchesAuthorFreeze": true
+    },
+    {
+      "path": "README.md",
+      "sha256": "f7e54e5e5683eb4d0aad2c6584f302e32530228a910b013d6392ed501a4b3f1f",
+      "bytes": 2671,
+      "lines": 19,
+      "matchesAuthorFreeze": true
+    },
+    {
+      "path": "SOURCE-PIN.json",
+      "sha256": "66b4c0baa19e36b714014dab971bf0b6c2162d712d6846b7839b4b9b821608c9",
+      "bytes": 287,
+      "lines": 7,
+      "matchesAuthorFreeze": true
+    },
+    {
+      "path": "candidate-source.js",
+      "sha256": "3175a4de03c084fa435af94f94a3013714bb6029a62b6e301bf021913117c069",
+      "bytes": 20191,
+      "lines": 568,
+      "matchesAuthorFreeze": true
+    },
+    {
+      "path": "candidate.patch",
+      "sha256": "9be8d8fd495eab6cc0ef652f264f12b26696823e15e0bdff75d8559038c4ab08",
+      "bytes": 2085,
+      "lines": 59,
+      "matchesAuthorFreeze": true
+    },
+    {
+      "path": "capture.py",
+      "sha256": "b0471f47152b980041c27551613c9c5159a8a94bdb584c0b182b609479caef74",
+      "bytes": 1493,
+      "lines": 30,
+      "matchesAuthorFreeze": true
+    },
+    {
+      "path": "fixtures/observe-parity.cjs",
+      "sha256": "7e47a497e03858faddca0ae49158f90b05c63682658ad5347d0b963ffaa5b091",
+      "bytes": 4715,
+      "lines": 78,
+      "matchesAuthorFreeze": true
+    },
+    {
+      "path": "fixtures/source-snapshot.json",
+      "sha256": "f94fda188cc3fef70171d992912bab05ed3e68e5b5b97db4d853fcf2147d6b51",
+      "bytes": 560194,
+      "lines": 9,
+      "matchesAuthorFreeze": true
+    },
+    {
+      "path": "run-baseline/command.json",
+      "sha256": "629ab5520f26b7032b2f0d9d4054d37f9deb57f572c26c280957a2cefec3f267",
+      "bytes": 488,
+      "lines": 12,
+      "matchesAuthorFreeze": true
+    },
+    {
+      "path": "run-baseline/receipt.json",
+      "sha256": "de70d51dd08e83dec76e378b2479b1d7bbb2951a27f822c5f41b068c3b06d4d0",
+      "bytes": 488,
+      "lines": 10,
+      "matchesAuthorFreeze": true
+    },
+    {
+      "path": "run-baseline/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "lines": 1,
+      "matchesAuthorFreeze": true
+    },
+    {
+      "path": "run-baseline/stdout.log",
+      "sha256": "03015d8fb00fcbad3622aabdd9b8fd373543e1287b7bab136bcf20ade2899095",
+      "bytes": 10485,
+      "lines": 7,
+      "matchesAuthorFreeze": true
+    },
+    {
+      "path": "run-candidate/command.json",
+      "sha256": "29931509878a03773f872e84b1e8abadbfd425e3af545d387510d60a64e1d7a2",
+      "bytes": 489,
+      "lines": 12,
+      "matchesAuthorFreeze": true
+    },
+    {
+      "path": "run-candidate/receipt.json",
+      "sha256": "8895a93040b41d5610c2e4ec856e99ff1d42c5854755d1b7c5c1ac31b709aeb6",
+      "bytes": 488,
+      "lines": 10,
+      "matchesAuthorFreeze": true
+    },
+    {
+      "path": "run-candidate/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "lines": 1,
+      "matchesAuthorFreeze": true
+    },
+    {
+      "path": "run-candidate/stdout.log",
+      "sha256": "b7306ff7790f2fa96a6e5f0665d4a96b45840b43eea802e54dd9e0a3f016a82a",
+      "bytes": 10549,
+      "lines": 7,
+      "matchesAuthorFreeze": true
+    }
+  ],
+  "embeddedSnapshot": [
+    {
+      "path": "tools/data-parity-check.js",
+      "sha256": "e4b8dbe9295c8402297b359a54c59bf0b4b2f380ad62f70e03988e173f084f31",
+      "bytes": 20260,
+      "lines": 573,
+      "equalsPinnedBaseBytes": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+      "bytes": 270380,
+      "lines": 4706,
+      "equalsPinnedBaseBytes": true
+    },
+    {
+      "path": "config/internals.json",
+      "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "bytes": 104109,
+      "lines": 2949,
+      "equalsPinnedBaseBytes": true
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+      "bytes": 137656,
+      "lines": 3964,
+      "equalsPinnedBaseBytes": true
+    }
+  ],
+  "snapshotBoundary": "Complete JSON record decoded; all four full embedded byte strings compared to authoritative base blobs. Embedded unchanged ConfigLoader/config bodies were not manually reread in full; this is byte-identity verification, not a new whole-module audit. Candidate source had already been read in full before author release.",
+  "candidateSourceEqualsPinnedGit": true,
+  "authorPatchEqualsPinnedGitDiff": true,
+  "runs": {
+    "baseline": {
+      "receipt": {
+        "startedUtc": "2026-12-01T21:08:25.804184+00:00",
+        "endedUtc": "2026-12-01T21:08:26.882374+00:00",
+        "exitCode": 0,
+        "timeout": null,
+        "fixtureSha256": "7e47a497e03858faddca0ae49158f90b05c63682658ad5347d0b963ffaa5b091",
+        "snapshotSha256": "f94fda188cc3fef70171d992912bab05ed3e68e5b5b97db4d853fcf2147d6b51",
+        "stdoutSha256": "03015d8fb00fcbad3622aabdd9b8fd373543e1287b7bab136bcf20ade2899095",
+        "stderrSha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+      },
+      "commandMatchesCapture": true,
+      "receiptArtifactHashesMatch": true,
+      "recordCount": 7,
+      "source": {
+        "kind": "source",
+        "stage": "baseline",
+        "base": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+        "sourceHashes": {
+          "tools/data-parity-check.js": "e4b8dbe9295c8402297b359a54c59bf0b4b2f380ad62f70e03988e173f084f31",
+          "foundation/ConfigLoader.js": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+          "config/internals.json": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+          "config/settings.json": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf"
+        }
+      },
+      "inputHashes": {
+        "A": "4489278cf7b217aa715811365efae81ebc413bf821bae823dffd994635ab158b",
+        "B": "6a294b05a6d6edc77779341c85c1e66a9336f4aa80bcfb44d2c50f98ddc26fdc"
+      },
+      "inputByteLengths": {
+        "A": 505,
+        "B": 506
+      },
+      "inputRelations": {
+        "metadataEqual": true,
+        "sameCount": true,
+        "timestampsAndVolumeEqual": true,
+        "replacementOhlcPlus50": true
+      },
+      "summary": {
+        "kind": "summary",
+        "recordedHash": null,
+        "expectedHash": "4489278cf7b217aa715811365efae81ebc413bf821bae823dffd994635ab158b",
+        "candleCount": 3
+      },
+      "completion": {
+        "kind": "complete",
+        "stage": "baseline",
+        "scenarios": 3,
+        "limits": [
+          "Synthetic local reference and journal; no provider or live data.",
+          "No strategy, worker, full Matrix, browser or runtime acceptance.",
+          "Thresholds, candle normalization and provenance validation are unchanged."
+        ]
+      },
+      "stderrCompleteText": "[helper isolation] disposable source snapshot; host runtime, credentials and network excluded\n",
+      "observationTimesWithinReceipt": true
+    },
+    "candidate": {
+      "receipt": {
+        "startedUtc": "2026-12-01T21:08:53.162710+00:00",
+        "endedUtc": "2026-12-01T21:08:54.014995+00:00",
+        "exitCode": 0,
+        "timeout": null,
+        "fixtureSha256": "7e47a497e03858faddca0ae49158f90b05c63682658ad5347d0b963ffaa5b091",
+        "snapshotSha256": "f94fda188cc3fef70171d992912bab05ed3e68e5b5b97db4d853fcf2147d6b51",
+        "stdoutSha256": "b7306ff7790f2fa96a6e5f0665d4a96b45840b43eea802e54dd9e0a3f016a82a",
+        "stderrSha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+      },
+      "commandMatchesCapture": true,
+      "receiptArtifactHashesMatch": true,
+      "recordCount": 7,
+      "source": {
+        "kind": "source",
+        "stage": "candidate",
+        "base": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+        "sourceHashes": {
+          "tools/data-parity-check.js": "3175a4de03c084fa435af94f94a3013714bb6029a62b6e301bf021913117c069",
+          "foundation/ConfigLoader.js": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+          "config/internals.json": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+          "config/settings.json": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf"
+        }
+      },
+      "inputHashes": {
+        "A": "4489278cf7b217aa715811365efae81ebc413bf821bae823dffd994635ab158b",
+        "B": "6a294b05a6d6edc77779341c85c1e66a9336f4aa80bcfb44d2c50f98ddc26fdc"
+      },
+      "inputByteLengths": {
+        "A": 505,
+        "B": 506
+      },
+      "inputRelations": {
+        "metadataEqual": true,
+        "sameCount": true,
+        "timestampsAndVolumeEqual": true,
+        "replacementOhlcPlus50": true
+      },
+      "summary": {
+        "kind": "summary",
+        "recordedHash": "4489278cf7b217aa715811365efae81ebc413bf821bae823dffd994635ab158b",
+        "expectedHash": "4489278cf7b217aa715811365efae81ebc413bf821bae823dffd994635ab158b",
+        "candleCount": 3
+      },
+      "completion": {
+        "kind": "complete",
+        "stage": "candidate",
+        "scenarios": 3,
+        "limits": [
+          "Synthetic local reference and journal; no provider or live data.",
+          "No strategy, worker, full Matrix, browser or runtime acceptance.",
+          "Thresholds, candle normalization and provenance validation are unchanged."
+        ]
+      },
+      "stderrCompleteText": "[helper isolation] disposable source snapshot; host runtime, credentials and network excluded\n",
+      "observationTimesWithinReceipt": true
+    }
+  },
+  "comparativeObservations": [
+    {
+      "scenario": "unchanged",
+      "baselineStatus": "PASS",
+      "candidateStatus": "PASS",
+      "baselineStampHash": "4489278cf7b217aa715811365efae81ebc413bf821bae823dffd994635ab158b",
+      "candidateStampHash": "4489278cf7b217aa715811365efae81ebc413bf821bae823dffd994635ab158b",
+      "baselineMatchesChecked": true,
+      "candidateMatchesChecked": true,
+      "baselineMatchesCurrentPath": true,
+      "candidateMatchesCurrentPath": true,
+      "checkedHash": "4489278cf7b217aa715811365efae81ebc413bf821bae823dffd994635ab158b",
+      "currentHash": "4489278cf7b217aa715811365efae81ebc413bf821bae823dffd994635ab158b",
+      "allStampFieldsEqualExceptTimestampAndDatasetHash": true,
+      "matchedBars": 3,
+      "closeDeltaMaxBps": 0,
+      "groundTruthFillsChecked": 1
+    },
+    {
+      "scenario": "replaced-during-reference",
+      "baselineStatus": "PASS",
+      "candidateStatus": "PASS",
+      "baselineStampHash": "6a294b05a6d6edc77779341c85c1e66a9336f4aa80bcfb44d2c50f98ddc26fdc",
+      "candidateStampHash": "4489278cf7b217aa715811365efae81ebc413bf821bae823dffd994635ab158b",
+      "baselineMatchesChecked": false,
+      "candidateMatchesChecked": true,
+      "baselineMatchesCurrentPath": true,
+      "candidateMatchesCurrentPath": false,
+      "checkedHash": "4489278cf7b217aa715811365efae81ebc413bf821bae823dffd994635ab158b",
+      "currentHash": "6a294b05a6d6edc77779341c85c1e66a9336f4aa80bcfb44d2c50f98ddc26fdc",
+      "allStampFieldsEqualExceptTimestampAndDatasetHash": true,
+      "matchedBars": 3,
+      "closeDeltaMaxBps": 0,
+      "groundTruthFillsChecked": 1
+    },
+    {
+      "scenario": "failed-reference-with-replacement",
+      "baselineStatus": "FAILED-DATA-PARITY",
+      "candidateStatus": "FAILED-DATA-PARITY",
+      "baselineStampHash": "6a294b05a6d6edc77779341c85c1e66a9336f4aa80bcfb44d2c50f98ddc26fdc",
+      "candidateStampHash": "4489278cf7b217aa715811365efae81ebc413bf821bae823dffd994635ab158b",
+      "baselineMatchesChecked": false,
+      "candidateMatchesChecked": true,
+      "baselineMatchesCurrentPath": true,
+      "candidateMatchesCurrentPath": false,
+      "checkedHash": "4489278cf7b217aa715811365efae81ebc413bf821bae823dffd994635ab158b",
+      "currentHash": "6a294b05a6d6edc77779341c85c1e66a9336f4aa80bcfb44d2c50f98ddc26fdc",
+      "allStampFieldsEqualExceptTimestampAndDatasetHash": true,
+      "matchedBars": 3,
+      "closeDeltaMaxBps": 3333.333333333333,
+      "groundTruthFillsChecked": 1
+    }
+  ],
+  "sourceFreezeUnchanged": true,
+  "analysisMethod": "Python stdlib only to reconcile saved receipts and bytes; no production imports or diagnostic reruns.",
+  "executionBoundary": "Actual production runDataParityCheck/summarizeDataFile; synthetic local reference, campaign files and one journal row inside the required isolated launcher. Source and input observations emitted by the fixture.",
+  "limits": [
+    "No provider/live reference executed; liveProvenance strings in stamps do not establish a live fetch.",
+    "No downstream campaign-integrity or Matrix/worker/Lab gate executed by this fixture.",
+    "Temporary saved stamp files were checked against returned objects by fixture assertion; full returned stamps are in stdout but temp files were not separately retained.",
+    "Candle A/B bytes are printed and hashed. The synthetic journal row is reconstructable from fixture source and appears in groundTruth samples, but has no separately archived runtime byte hash.",
+    "Only four production source/config hashes are emitted/restored; not a full imported dependency or Node runtime manifest.",
+    "Three scenarios per version in one process each; not a repeated stress/race-frequency test.",
+    "No reviewer rerun; recorded source hashes and full receipts were independently reconciled."
+  ]
+}

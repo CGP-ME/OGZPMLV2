@@ -1,0 +1,38 @@
+{
+  "frozenAt": "2026-12-01T21:13:26.945810+00:00",
+  "agent": "/root/pine_complete_a",
+  "question": "How can the parity stamp dataset identity fail to describe the candle contents actually compared, and mislead a trading decision?",
+  "baseCommit": "0e4b45ce3beb69b8b4e67839462e654cdc72bc48",
+  "candidateTree": "5cca6b3c28a27b70ed20d7b33c221ccecd823a3c",
+  "candidateChangedFileSha256": "3175a4de03c084fa435af94f94a3013714bb6029a62b6e301bf021913117c069",
+  "sourceOutcome": "No reachable defect introduced by the correction found in the reviewed behavior; previous late-reread identity mechanism removed by hashing the same Buffer used for parsing.",
+  "remainingScope": "Separate Matrix consumed-worker hash binding is unchanged and not resolved by this correction. Parity comparison semantics and coverage limits are not certified wholesale.",
+  "verificationCompleteness": "Source review only; no tests/imports executed; author diagnostics not read; not delivery approval.",
+  "sequence": "Freeze before author evidence. Parent must release evidence assessment next.",
+  "artifacts": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-parity-input-identity/review/ALIGNMENT-CONTINUITY.json",
+      "sha256": "e21acdd1235b9d8978c35117ac14c109a8a48f832c0f958d68b0345315588a55",
+      "bytes": 6256,
+      "lines": 177
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-parity-input-identity/review/SOURCE-ASSESSMENT.md",
+      "sha256": "f1a9b0a097d29d860757514a749e7fcf144c83c6ac52b2ebbda52e7901177ceb",
+      "bytes": 8657,
+      "lines": 45
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-parity-input-identity/review/READ-IDENTITIES.json",
+      "sha256": "0404b933691c191f76aeb249216489abe5eed04de6d81a89980ef76aaaf5c4e6",
+      "bytes": 4963,
+      "lines": 139
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-parity-input-identity/review/PINNED-CHANGE.patch",
+      "sha256": "f399e6b1d7124a61787a38491e460df1509379c7581e504d5e8bf37283b460df",
+      "bytes": 10928,
+      "lines": 304
+    }
+  ]
+}

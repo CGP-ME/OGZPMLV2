@@ -1,0 +1,12 @@
+[
+  "python3",
+  "scripts/test-isolated.py",
+  "--fixture",
+  "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-parity-input-identity/fixtures/observe-parity.cjs",
+  "--fixture",
+  "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-parity-input-identity/fixtures/source-snapshot.json",
+  "--",
+  "node",
+  "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-parity-input-identity/fixtures/observe-parity.cjs",
+  "candidate"
+]
