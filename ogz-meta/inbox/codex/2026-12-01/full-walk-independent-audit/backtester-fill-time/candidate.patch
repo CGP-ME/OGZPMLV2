@@ -1,0 +1,49 @@
+--- a/core/StateManager.js
++++ b/core/StateManager.js
+@@ -3676,6 +3676,8 @@
+       const rawExitReason = firstNonEmptyString(fill.exitReason, pending.exitReason, pending.reason, lifecycleState);
+       const exitReason = normalizeDecisionLedgerExitReason(rawExitReason);
+       const existingLedgerExits = Array.isArray(trade.decisionLedger?.exits) ? trade.decisionLedger.exits : [];
++      // Trade economics use the fill event time; confirmation remains in the
++      // execution receipt and operational lifecycle fields.
+       const ledgerExitEntry = trade.decisionLedger
+         ? {
+             legNumber: existingLedgerExits.length + 1,
+@@ -3697,7 +3699,7 @@
+             intentId,
+             sourceEventId,
+             lifecycleState,
+-            timestamp: confirmedAtMs,
++            timestamp: eventTimeMs,
+           }
+         : null;
+       const nextDecisionLedger = ledgerExitEntry
+@@ -3748,7 +3750,7 @@
+             ...nextDecisionLedger,
+             outcome: {
+               exitPrice: fillPrice,
+-              exitTime: confirmedAtMs,
++              exitTime: eventTimeMs,
+               positionEffect,
+               pnlDollars: pnl,
+               pnlPercent,
+@@ -3756,7 +3758,7 @@
+               netPnlDollars: netRealizedResult,
+               exitReason,
+               rawExitReason,
+-              holdTimeMs: holdTimeMsOrNull(trade, confirmedAtMs),
++              holdTimeMs: holdTimeMsOrNull(trade, eventTimeMs),
+             },
+           };
+         }
+@@ -3770,8 +3772,8 @@
+           entryPrice: trade.entryPrice,
+           exitPrice: fillPrice,
+           strategy: firstNonEmptyString(trade.entryStrategy, trade.strategy),
+-          holdMs: holdTimeMsOrNull(trade, confirmedAtMs),
+-          closedAt: confirmedAtMs,
++          holdMs: holdTimeMsOrNull(trade, eventTimeMs),
++          closedAt: eventTimeMs,
+           fillId,
+           brokerOrderId,
+           intentId,

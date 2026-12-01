@@ -1,0 +1,59 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-repair-reviewer/fill-time/fixtures/run-pinned-v2.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-repair-reviewer/fill-time/fixtures/fill-time-v2.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-repair-reviewer/fill-time/fixtures/pinned-source-v1.json",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-repair-reviewer/fill-time/fixtures/descriptor-v2.json",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-repair-reviewer/fill-time/fixtures/synthetic-candles-v2.json",
+    "--",
+    "python3",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-repair-reviewer/fill-time/fixtures/run-pinned-v2.py"
+  ],
+  "cwd": "/opt/ogzprime/OGZPMLV2",
+  "startedAt": "2026-12-01T09:42:10.051641+00:00",
+  "fixtures": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-repair-reviewer/fill-time/fixtures/run-pinned-v2.py",
+      "sha256": "234e5e0b469ebf3f572f756a1aa22151b6f15444ed7f76f143a778e9e4d49cac",
+      "bytes": 2701
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-repair-reviewer/fill-time/fixtures/fill-time-v2.cjs",
+      "sha256": "7078f4dafecbc8c878cdb78be77f3b89ffd5850fd45d2b381ea35fe80dda436b",
+      "bytes": 9707
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-repair-reviewer/fill-time/fixtures/pinned-source-v1.json",
+      "sha256": "8371ba8cb6b6d1381f1f61eb3330a7d582b1932cc060d5c0372d814424502039",
+      "bytes": 1976712
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-repair-reviewer/fill-time/fixtures/descriptor-v2.json",
+      "sha256": "cf4fe0d9b306b03e4bc7b2e52bd7e1aae72b98af4f550999168c92a55feda95e",
+      "bytes": 803
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-repair-reviewer/fill-time/fixtures/synthetic-candles-v2.json",
+      "sha256": "7ea5421a51d4689eca036ee05fe5b50d09a998c706eda45926617b1efb5ebe82",
+      "bytes": 87
+    }
+  ],
+  "launcherSha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+  "exitCode": 1,
+  "finishedAt": "2026-12-01T09:42:11.117885+00:00",
+  "stdout.log": {
+    "sha256": "d267735d75bdba5ad55cff41ab5e34fd3c28c639404b9504000fff148fe22a8a",
+    "bytes": 1125
+  },
+  "stderr.log": {
+    "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "bytes": 94
+  }
+}

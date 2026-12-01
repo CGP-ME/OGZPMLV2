@@ -1,0 +1,7 @@
+{
+  "entryHeading": "## 2026-12-01 \u2014 Preserve execution event time in historical trade records",
+  "beforeWorktreeSha256": "b07002b3c320618ccbb6ded0a422089680e25c96d815f60f1aa6e28a6647043c",
+  "afterWorktreeSha256": "c2e3f17db2c81609e8008bdac1a5448d6746ca6bc111802b288fc5d3b7d8e329",
+  "inheritedWorktreeSuffixPreservedExactly": true,
+  "stagedEntryPlusCommittedHistoryOnly": true
+}

@@ -1,0 +1,33 @@
+{
+  "frozenAt": "2026-12-01T09:50:54.710534+00:00",
+  "disposition": "NO_BLOCKER_FOUND_FOR_SUPPLIED_EXECUTION_FILL_EVENT_TIME_CHANGE",
+  "baseCommit": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+  "candidateTree": "b64a349810065c472efb8458cb204c1ff9fe60fe",
+  "report": {
+    "path": "REPORT.md",
+    "sha256": "7e0b754539551dcaa2112828c682813aa112b221df3793a0afc6c5fd18a62a64"
+  },
+  "sourceManifest": {
+    "path": "SOURCE-MANIFEST.json",
+    "sha256": "8c7d3e31ed91c7054bd72cc6201ccfa8d8bd5c081c50dea65330421b2d59e715"
+  },
+  "successfulProof": {
+    "path": "run-4/STATUS.json",
+    "sha256": "4d96cae7486ee8ed940a5fcdde02b30cf2d0a95f30ec0778fd728bf117683928",
+    "exitCode": 0
+  },
+  "alignmentReceiptSha256": "435ad6372a77c4adca47f229bfcc01531bedc8c6cc3d367ec76186faa7a681a5",
+  "finalWorkspaceObservation": {
+    "branch": "codex/archive-legacy-env",
+    "head": "b9132e70171cf82055a238ac831e1482a3201ba7",
+    "indexSha256": "d0330c8031394056351ba63d597ad3755294765bf340a44b2d5ff66e81f29610",
+    "cachedNameStatus": "M\tcore/StateManager.js",
+    "indexStateManagerBlob": "809d3825c1ec3cc5503de33856f0da7c9ff6cea7",
+    "candidateStateManagerBlob": "809d3825c1ec3cc5503de33856f0da7c9ff6cea7",
+    "worktreeStateManagerSha256": "94d1c878d1f1dc1e72f4474b344428faf405ac130aa88bb2022818b485a1fd28",
+    "qualification": "Parent reported reviewed candidate staging after probes/report; worktree includes inherited serialization hunk. No new source reassessment or probe after successful comparison. Pinned candidate remains review identity."
+  },
+  "scopeBoundary": "Independent disposition frozen before outside comparison; current task used no peer/parent review, candidate explanation or other proof receipts. No delivery/runtime authority implied.",
+  "originalFailedFixtureVersionsPreserved": true,
+  "numberedSourceLinesRead": 5591
+}

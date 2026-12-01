@@ -1,0 +1,1080 @@
+{
+  "schemaVersion": 1,
+  "assignment": "bounded backtester repair reviewer \u2014 alignment refresh only",
+  "agent": "/root/walk_decisions_independent",
+  "createdAtUtc": "2026-12-01T09:29:22.615416+00:00",
+  "status": "awaiting_parent_alignment_verification",
+  "repo": "/opt/ogzprime/OGZPMLV2",
+  "outputDirectory": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-repair-reviewer",
+  "directAssignmentOverrides": {
+    "writes": "only alignment receipt/manifest now in this assigned directory",
+    "scope": "single pinned-source question after parent release, not the reusable prompt full-topic investigation"
+  },
+  "git": {
+    "branch": "codex/archive-legacy-env",
+    "head": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+    "headTree": "f66b7d23cab98fe1e9e2ee7d33426738518c1c96",
+    "indexEmptyRelativeToHead": true,
+    "trackedDirtyPaths": [
+      "CHANGELOG.md",
+      "config/internals.json",
+      "config/settings.json",
+      "core/ExitContractManager.js",
+      "core/OrderExecutor.js",
+      "core/StateManager.js",
+      "core/StrategyOrchestrator.js",
+      "core/TradingLoop.js",
+      "core/dto/DecisionLedgerSchema.js",
+      "foundation/ConfigLoader.js",
+      "modules/DonchianBreakout.js",
+      "modules/EMATrendRetest.js",
+      "modules/PropSafeEMAPullback.js",
+      "modules/RSI2MeanReversion.js",
+      "modules/TimeSeriesMomentum.js",
+      "ogzprime-ssl-server.js",
+      "test/mercury-astra-challenger.test.js",
+      "test/session-router-fail-safe.test.js",
+      "test/trade-replay-capture-contract.test.js",
+      "trai_brain/mercury-bridge/react-loop.js"
+    ],
+    "readOnlyCommandReceipts": [
+      {
+        "argv": [
+          "git",
+          "branch",
+          "--show-current"
+        ],
+        "exitStatus": 0,
+        "stdout": "codex/archive-legacy-env\n",
+        "stderr": ""
+      },
+      {
+        "argv": [
+          "git",
+          "rev-parse",
+          "HEAD"
+        ],
+        "exitStatus": 0,
+        "stdout": "dd4e7cce8b54994d565a3383f8d7184e19148912\n",
+        "stderr": ""
+      },
+      {
+        "argv": [
+          "git",
+          "rev-parse",
+          "HEAD^{tree}"
+        ],
+        "exitStatus": 0,
+        "stdout": "f66b7d23cab98fe1e9e2ee7d33426738518c1c96\n",
+        "stderr": ""
+      },
+      {
+        "argv": [
+          "git",
+          "status",
+          "--short",
+          "--branch",
+          "--untracked-files=no"
+        ],
+        "exitStatus": 0,
+        "stdout": "## codex/archive-legacy-env...origin/codex/archive-legacy-env\n M CHANGELOG.md\n M config/internals.json\n M config/settings.json\n M core/ExitContractManager.js\n M core/OrderExecutor.js\n M core/StateManager.js\n M core/StrategyOrchestrator.js\n M core/TradingLoop.js\n M core/dto/DecisionLedgerSchema.js\n M foundation/ConfigLoader.js\n M modules/DonchianBreakout.js\n M modules/EMATrendRetest.js\n M modules/PropSafeEMAPullback.js\n M modules/RSI2MeanReversion.js\n M modules/TimeSeriesMomentum.js\n M ogzprime-ssl-server.js\n M test/mercury-astra-challenger.test.js\n M test/session-router-fail-safe.test.js\n M test/trade-replay-capture-contract.test.js\n M trai_brain/mercury-bridge/react-loop.js\n",
+        "stderr": ""
+      },
+      {
+        "argv": [
+          "git",
+          "diff",
+          "--cached",
+          "--name-status"
+        ],
+        "exitStatus": 0,
+        "stdout": "",
+        "stderr": ""
+      }
+    ]
+  },
+  "requiredOperatingCoverage": [
+    {
+      "path": "AGENTS.md",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/AGENTS.md",
+      "sha256": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e",
+      "physicalLines": 233,
+      "previousLineCount": 233,
+      "previousReadRangesText": "1\u2013233",
+      "previousSha256": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e",
+      "identityMatchesPriorFullRead": true,
+      "coverage": "prior complete read, unchanged identity verified in this refresh",
+      "freshReadRanges": [],
+      "effectiveAuthorizedCoverage": [
+        [
+          1,
+          233
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/AGENTS.md",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/ogz-meta/AGENTS.md",
+      "sha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+      "physicalLines": 529,
+      "previousLineCount": 529,
+      "previousReadRangesText": "1\u2013180; 181\u2013360; 361\u2013529",
+      "previousSha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+      "identityMatchesPriorFullRead": true,
+      "coverage": "prior complete read, unchanged identity verified in this refresh",
+      "freshReadRanges": [],
+      "effectiveAuthorizedCoverage": [
+        [
+          1,
+          529
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/Alignment/README.md",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/ogz-meta/Alignment/README.md",
+      "sha256": "191391b82c7c5711cef7a2e443c64fc4e54b13258b4a7c736af2f82126cb7d15",
+      "physicalLines": 175,
+      "previousLineCount": 175,
+      "previousReadRangesText": "1\u2013175",
+      "previousSha256": "191391b82c7c5711cef7a2e443c64fc4e54b13258b4a7c736af2f82126cb7d15",
+      "identityMatchesPriorFullRead": true,
+      "coverage": "prior complete read, unchanged identity verified in this refresh",
+      "freshReadRanges": [],
+      "effectiveAuthorizedCoverage": [
+        [
+          1,
+          175
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-DOCTRINE-FABLE-LANE.md",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/ogz-meta/Alignment/TREY-DOCTRINE-FABLE-LANE.md",
+      "sha256": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209",
+      "physicalLines": 81,
+      "previousLineCount": 81,
+      "previousReadRangesText": "1\u201381",
+      "previousSha256": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209",
+      "identityMatchesPriorFullRead": true,
+      "coverage": "prior complete read, unchanged identity verified in this refresh",
+      "freshReadRanges": [],
+      "effectiveAuthorizedCoverage": [
+        [
+          1,
+          81
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-RULINGS.md",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/ogz-meta/Alignment/TREY-RULINGS.md",
+      "sha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2",
+      "physicalLines": 49,
+      "previousLineCount": 49,
+      "previousReadRangesText": "1\u201349",
+      "previousSha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2",
+      "identityMatchesPriorFullRead": true,
+      "coverage": "prior complete read, unchanged identity verified in this refresh",
+      "freshReadRanges": [],
+      "effectiveAuthorizedCoverage": [
+        [
+          1,
+          49
+        ]
+      ]
+    },
+    {
+      "path": "trai_brain/mercury-bridge/README.md",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/trai_brain/mercury-bridge/README.md",
+      "sha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a",
+      "physicalLines": 287,
+      "previousLineCount": 287,
+      "previousReadRangesText": "1\u2013155; 156\u2013287",
+      "previousSha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a",
+      "identityMatchesPriorFullRead": true,
+      "coverage": "prior complete read, unchanged identity verified in this refresh",
+      "freshReadRanges": [],
+      "effectiveAuthorizedCoverage": [
+        [
+          1,
+          287
+        ]
+      ]
+    },
+    {
+      "path": "mercury.ignore",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/mercury.ignore",
+      "sha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840",
+      "physicalLines": 53,
+      "previousLineCount": 53,
+      "previousReadRangesText": "1\u201353",
+      "previousSha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840",
+      "identityMatchesPriorFullRead": true,
+      "coverage": "prior complete read, unchanged identity verified in this refresh",
+      "freshReadRanges": [],
+      "effectiveAuthorizedCoverage": [
+        [
+          1,
+          53
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/ROUTING.md",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/ogz-meta/ROUTING.md",
+      "sha256": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647",
+      "physicalLines": 24,
+      "previousLineCount": 24,
+      "previousReadRangesText": "1\u201324",
+      "previousSha256": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647",
+      "identityMatchesPriorFullRead": true,
+      "coverage": "prior complete read, unchanged identity verified in this refresh",
+      "freshReadRanges": [],
+      "effectiveAuthorizedCoverage": [
+        [
+          1,
+          24
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/ALIGNMENT-DISPATCH.md",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/ALIGNMENT-DISPATCH.md",
+      "sha256": "f9e19b4fa2fea84547ae963f8303faa5de7466981557cc1c0f6725a3500a4c02",
+      "physicalLines": 57,
+      "previousLineCount": 54,
+      "previousReadRangesText": "1\u201354",
+      "previousSha256": "b83413f31bcccf4646b1b63645f54a41f3b1e0eb41402a5de6fce987303797fb",
+      "identityMatchesPriorFullRead": false,
+      "coverage": "fresh complete operating-instruction read",
+      "freshReadRanges": [
+        [
+          1,
+          57
+        ]
+      ],
+      "effectiveAuthorizedCoverage": [
+        [
+          1,
+          57
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-backtester/PAIR-PROMPT.md",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-backtester/PAIR-PROMPT.md",
+      "sha256": "c37c38135c8347602efa3e82436ad712e82d6b9a8b9f5afd2d57ec01bf331695",
+      "physicalLines": 49,
+      "coverage": "fresh complete operating-instruction read",
+      "freshReadRanges": [
+        [
+          1,
+          49
+        ]
+      ],
+      "effectiveAuthorizedCoverage": [
+        [
+          1,
+          49
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md",
+      "sha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+      "physicalLines": 266,
+      "previousLineCount": 266,
+      "previousReadRangesText": "1\u2013140; 141\u2013266",
+      "previousSha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+      "identityMatchesPriorFullRead": true,
+      "coverage": "fresh partial-file read of designated user-authored requirements only",
+      "freshReadRanges": [
+        [
+          1,
+          168
+        ],
+        [
+          234,
+          252
+        ]
+      ],
+      "effectiveAuthorizedCoverage": [
+        [
+          1,
+          168
+        ],
+        [
+          234,
+          252
+        ]
+      ],
+      "excludedCurrentReadRanges": [
+        [
+          169,
+          233
+        ],
+        [
+          253,
+          266
+        ]
+      ]
+    }
+  ],
+  "freshReadLines": 293,
+  "effectiveAuthorizedCoverageLines": 1724,
+  "priorFullReadReceipt": {
+    "path": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/ALIGNMENT-RECEIPT.md",
+    "sha256": "b9aa7b7016c679c3efeeb1bddfea9740ff46caaccc9814eded2764969f36e965"
+  },
+  "priorRepositoryIdentityInventory": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/ALIGNMENT-DISPATCH.md",
+      "currentSha256": "f9e19b4fa2fea84547ae963f8303faa5de7466981557cc1c0f6725a3500a4c02",
+      "previousLineCount": 54,
+      "previousReadRangesText": "1\u201354",
+      "previousSha256": "b83413f31bcccf4646b1b63645f54a41f3b1e0eb41402a5de6fce987303797fb",
+      "unchanged": false,
+      "semanticContentRereadInRefresh": true,
+      "classification": "current required operating document/user-requirement selection"
+    },
+    {
+      "path": "AGENTS.md",
+      "currentSha256": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e",
+      "previousLineCount": 233,
+      "previousReadRangesText": "1\u2013233",
+      "previousSha256": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e",
+      "unchanged": true,
+      "semanticContentRereadInRefresh": false,
+      "classification": "current required operating document/user-requirement selection"
+    },
+    {
+      "path": "ogz-meta/AGENTS.md",
+      "currentSha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+      "previousLineCount": 529,
+      "previousReadRangesText": "1\u2013180; 181\u2013360; 361\u2013529",
+      "previousSha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+      "unchanged": true,
+      "semanticContentRereadInRefresh": false,
+      "classification": "current required operating document/user-requirement selection"
+    },
+    {
+      "path": "ogz-meta/Alignment/README.md",
+      "currentSha256": "191391b82c7c5711cef7a2e443c64fc4e54b13258b4a7c736af2f82126cb7d15",
+      "previousLineCount": 175,
+      "previousReadRangesText": "1\u2013175",
+      "previousSha256": "191391b82c7c5711cef7a2e443c64fc4e54b13258b4a7c736af2f82126cb7d15",
+      "unchanged": true,
+      "semanticContentRereadInRefresh": false,
+      "classification": "current required operating document/user-requirement selection"
+    },
+    {
+      "path": "ogz-meta/Alignment/OGZ-MASTER-ALIGNMENT.md",
+      "currentSha256": "61f703c455bab1c3561e1a07735c4f01e82e2b12147458b8edda78ccb04d9533",
+      "previousLineCount": 539,
+      "previousReadRangesText": "1\u2013100; 101\u2013300; 301\u2013539",
+      "previousSha256": "61f703c455bab1c3561e1a07735c4f01e82e2b12147458b8edda78ccb04d9533",
+      "unchanged": true,
+      "semanticContentRereadInRefresh": false,
+      "classification": "historical/config identity check only; not current review evidence"
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-DOCTRINE-FABLE-LANE.md",
+      "currentSha256": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209",
+      "previousLineCount": 81,
+      "previousReadRangesText": "1\u201381",
+      "previousSha256": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209",
+      "unchanged": true,
+      "semanticContentRereadInRefresh": false,
+      "classification": "current required operating document/user-requirement selection"
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-RULINGS.md",
+      "currentSha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2",
+      "previousLineCount": 49,
+      "previousReadRangesText": "1\u201349",
+      "previousSha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2",
+      "unchanged": true,
+      "semanticContentRereadInRefresh": false,
+      "classification": "current required operating document/user-requirement selection"
+    },
+    {
+      "path": "ogz-meta/Alignment/OGZ-MASTER-ALIGNMENT-2026-05-19.md",
+      "currentSha256": "e060ebca40c7d6d3cddda57a7753a6c6d88604d399f81cb1914b76d01ad18b88",
+      "previousLineCount": 405,
+      "previousReadRangesText": "1\u2013180; 181\u2013405",
+      "previousSha256": "e060ebca40c7d6d3cddda57a7753a6c6d88604d399f81cb1914b76d01ad18b88",
+      "unchanged": true,
+      "semanticContentRereadInRefresh": false,
+      "classification": "historical/config identity check only; not current review evidence"
+    },
+    {
+      "path": "ogz-meta/Alignment/OGZ-DIGEST-2026-05-19-VERIFIED.md",
+      "currentSha256": "1bd4b67b2de06bc38c53dcfacc76163101d19d4494edc25d9eb776738dab94b7",
+      "previousLineCount": 452,
+      "previousReadRangesText": "1\u2013220; 221\u2013452",
+      "previousSha256": "1bd4b67b2de06bc38c53dcfacc76163101d19d4494edc25d9eb776738dab94b7",
+      "unchanged": true,
+      "semanticContentRereadInRefresh": false,
+      "classification": "historical/config identity check only; not current review evidence"
+    },
+    {
+      "path": "claude.md",
+      "currentSha256": "d66123861188bde6d4cbf2d85c8e9222b6b31506a6c94c1b0c8281e2ce1e642d",
+      "previousLineCount": 39,
+      "previousReadRangesText": "1\u201339",
+      "previousSha256": "d66123861188bde6d4cbf2d85c8e9222b6b31506a6c94c1b0c8281e2ce1e642d",
+      "unchanged": true,
+      "semanticContentRereadInRefresh": false,
+      "classification": "historical/config identity check only; not current review evidence"
+    },
+    {
+      "path": "CLAUDE.md",
+      "currentSha256": "f41f25ebd8b3d512a93c69cf20b072f3c3646ef52a8f6f42576d47a91df206ee",
+      "previousLineCount": 304,
+      "previousReadRangesText": "1\u2013304 initial output; 1\u2013100 reread to recover omitted text",
+      "previousSha256": "f41f25ebd8b3d512a93c69cf20b072f3c3646ef52a8f6f42576d47a91df206ee",
+      "unchanged": true,
+      "semanticContentRereadInRefresh": false,
+      "classification": "historical/config identity check only; not current review evidence"
+    },
+    {
+      "path": "ogz-meta/04_guardrails-and-rules.md",
+      "currentSha256": "719b924ab0ec4439b539e909415100ce5586378ce9e17a483c4160e9b19f736b",
+      "previousLineCount": 152,
+      "previousReadRangesText": "1\u2013152",
+      "previousSha256": "719b924ab0ec4439b539e909415100ce5586378ce9e17a483c4160e9b19f736b",
+      "unchanged": true,
+      "semanticContentRereadInRefresh": false,
+      "classification": "historical/config identity check only; not current review evidence"
+    },
+    {
+      "path": "ogz-meta/05_landmines-and-gotchas.md",
+      "currentSha256": "41c65a30837f43be26f2da52b21f16a13d5f11105054aac79de4b5fd8fdc2002",
+      "previousLineCount": 521,
+      "previousReadRangesText": "1\u2013175; 176\u2013521",
+      "previousSha256": "41c65a30837f43be26f2da52b21f16a13d5f11105054aac79de4b5fd8fdc2002",
+      "unchanged": true,
+      "semanticContentRereadInRefresh": false,
+      "classification": "historical/config identity check only; not current review evidence"
+    },
+    {
+      "path": "ogz-meta/claudito_context.md",
+      "currentSha256": "ba169d1924d3f99d1ee2e3d1d5f294478822c238ed8221d904e257785da83f63",
+      "previousLineCount": 1300,
+      "previousReadRangesText": "1\u2013250; 251\u2013520; 521\u2013850; 851\u20131100; 1101\u20131300",
+      "previousSha256": "ba169d1924d3f99d1ee2e3d1d5f294478822c238ed8221d904e257785da83f63",
+      "unchanged": true,
+      "semanticContentRereadInRefresh": false,
+      "classification": "historical/config identity check only; not current review evidence"
+    },
+    {
+      "path": "ogz-meta/GRAND-SCHEME.md",
+      "currentSha256": "0f45f935861020c731d5a25b68b36086455c3e506507b2cae40d0686fc053cfe",
+      "previousLineCount": 157,
+      "previousReadRangesText": "1\u2013157",
+      "previousSha256": "0f45f935861020c731d5a25b68b36086455c3e506507b2cae40d0686fc053cfe",
+      "unchanged": true,
+      "semanticContentRereadInRefresh": false,
+      "classification": "historical/config identity check only; not current review evidence"
+    },
+    {
+      "path": "ogz-meta/MASTER-ROLLOUT.md",
+      "currentSha256": "414c70114846d738e58e38faac2ed9e131f88621b9072c8910cd84beab07bcc4",
+      "previousLineCount": 511,
+      "previousReadRangesText": "1\u2013220; 221\u2013400; 401\u2013511",
+      "previousSha256": "414c70114846d738e58e38faac2ed9e131f88621b9072c8910cd84beab07bcc4",
+      "unchanged": true,
+      "semanticContentRereadInRefresh": false,
+      "classification": "historical/config identity check only; not current review evidence"
+    },
+    {
+      "path": "ogz-meta/recent-changes.md",
+      "currentSha256": "ff2c1136b67ffd5cbf65bdcbbc3a5a248794d5c5c2474134722e651b82e0d0e5",
+      "previousLineCount": 357,
+      "previousReadRangesText": "1\u2013180; 181\u2013357",
+      "previousSha256": "ff2c1136b67ffd5cbf65bdcbbc3a5a248794d5c5c2474134722e651b82e0d0e5",
+      "unchanged": true,
+      "semanticContentRereadInRefresh": false,
+      "classification": "historical/config identity check only; not current review evidence"
+    },
+    {
+      "path": "ogz-meta/ROUTING.md",
+      "currentSha256": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647",
+      "previousLineCount": 24,
+      "previousReadRangesText": "1\u201324",
+      "previousSha256": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647",
+      "unchanged": true,
+      "semanticContentRereadInRefresh": false,
+      "classification": "current required operating document/user-requirement selection"
+    },
+    {
+      "path": "ogz-meta/sessions/session-2026-08-20-session-recording-resumed.md",
+      "currentSha256": "96ba6eec3859d2e915ac53c34a695c4d9d23e1011dde46a3355593140cf20fe9",
+      "previousLineCount": 165,
+      "previousReadRangesText": "1\u2013165",
+      "previousSha256": "96ba6eec3859d2e915ac53c34a695c4d9d23e1011dde46a3355593140cf20fe9",
+      "unchanged": true,
+      "semanticContentRereadInRefresh": false,
+      "classification": "historical/config identity check only; not current review evidence"
+    },
+    {
+      "path": "ogz-meta/sessions/session-2026-08-03-06-posthog-p0-removal-directional-audit.md",
+      "currentSha256": "b3f900acd534338f84133da444a0346ba5e4aeb4247f9c35b8cbaf5581e946a0",
+      "previousLineCount": 108,
+      "previousReadRangesText": "1\u2013108",
+      "previousSha256": "b3f900acd534338f84133da444a0346ba5e4aeb4247f9c35b8cbaf5581e946a0",
+      "unchanged": true,
+      "semanticContentRereadInRefresh": false,
+      "classification": "historical/config identity check only; not current review evidence"
+    },
+    {
+      "path": "ogz-meta/sessions/session-2026-07-07-proof-honesty-and-marketing-lanes.md",
+      "currentSha256": "de41107704e83fe9c73cb72fd67681ba93d55b8784d5631b7a2f0947dc1dabc6",
+      "previousLineCount": 64,
+      "previousReadRangesText": "1\u201364",
+      "previousSha256": "de41107704e83fe9c73cb72fd67681ba93d55b8784d5631b7a2f0947dc1dabc6",
+      "unchanged": true,
+      "semanticContentRereadInRefresh": false,
+      "classification": "historical/config identity check only; not current review evidence"
+    },
+    {
+      "path": "trai_brain/mercury-bridge/README.md",
+      "currentSha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a",
+      "previousLineCount": 287,
+      "previousReadRangesText": "1\u2013155; 156\u2013287",
+      "previousSha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a",
+      "unchanged": true,
+      "semanticContentRereadInRefresh": false,
+      "classification": "current required operating document/user-requirement selection"
+    },
+    {
+      "path": "mercury.config.json",
+      "currentSha256": "220bf31139090e7b16012aaff6c40c617a8e39bd4a63c62941f62909344e964b",
+      "previousLineCount": 318,
+      "previousReadRangesText": "1\u2013180; 181\u2013318",
+      "previousSha256": "220bf31139090e7b16012aaff6c40c617a8e39bd4a63c62941f62909344e964b",
+      "unchanged": true,
+      "semanticContentRereadInRefresh": false,
+      "classification": "historical/config identity check only; not current review evidence"
+    },
+    {
+      "path": "mercury.ignore",
+      "currentSha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840",
+      "previousLineCount": 53,
+      "previousReadRangesText": "1\u201353",
+      "previousSha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840",
+      "unchanged": true,
+      "semanticContentRereadInRefresh": false,
+      "classification": "current required operating document/user-requirement selection"
+    },
+    {
+      "path": "ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md",
+      "currentSha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+      "previousLineCount": 266,
+      "previousReadRangesText": "1\u2013140; 141\u2013266",
+      "previousSha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+      "unchanged": true,
+      "semanticContentRereadInRefresh": true,
+      "classification": "current required operating document/user-requirement selection"
+    }
+  ],
+  "archiveIdentityInventory": {
+    "path": "/opt/ogzprime/OGZPMLV2/ogz-meta/claudememories.zip",
+    "sha256": "903dc7bd2172932b9ab158a2b19ea714a3ed3d2b27dabeec2b8041973ba7be6f",
+    "members": [
+      {
+        "member": "claudememories/MEMORY.md",
+        "lines": 85,
+        "priorFullReadRanges": "1\u201385",
+        "sha256": "96e643d45dc8d6d884bb12611c1c3805d5a0c88223d2ab750e0327e008b291e7",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/grand-scheme-vision.md",
+        "lines": 18,
+        "priorFullReadRanges": "1\u201318",
+        "sha256": "fa9fc0137919cbf8e793d0f88e76a66b4842e245b79492924a96bf73d7a55a09",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/architecture-invariants.md",
+        "lines": 43,
+        "priorFullReadRanges": "1\u201343",
+        "sha256": "a01c66b80729bc97d25a200ead1a04a95df67a04d143517d80a8185fa9b3dad6",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/project-single-symbol-guardrails.md",
+        "lines": 15,
+        "priorFullReadRanges": "1\u201315",
+        "sha256": "44cc95cafa752519ed03ea40cf0e41b93f56ec9534c387b0bc6b9b36ca3e8300",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/architecture-notes.md",
+        "lines": 48,
+        "priorFullReadRanges": "1\u201348",
+        "sha256": "55e8420cc800a572dd455e072414d79629980e83677306192fdc3257d186d913",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-commit-hygiene.md",
+        "lines": 13,
+        "priorFullReadRanges": "1\u201313",
+        "sha256": "8694a138f55748fc3442b7d2736b6b4a7b300413eaebd0a3472fc64f246694f9",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-revert-first-default.md",
+        "lines": 13,
+        "priorFullReadRanges": "1\u201313",
+        "sha256": "40798fdd8e8ba80477051f1848b5962cc6fd4254713d6d591096d99b6f39acbd",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-role-division.md",
+        "lines": 15,
+        "priorFullReadRanges": "1\u201315",
+        "sha256": "0474400aea9d0e3e5b141ecc2494348dfb9d470a86c6dbafc75b4c0080c8b032",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/mercury-dispatch-playbook.md",
+        "lines": 17,
+        "priorFullReadRanges": "1\u201317",
+        "sha256": "ab2a22337cefe96dcc7b112d2140b8a3b46a0a55b1cec505bf34f6975ac78ca4",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/mercury-multi-pass-adversarial-dynamics.md",
+        "lines": 41,
+        "priorFullReadRanges": "1\u201341",
+        "sha256": "5483e3b948598576b6ccc332dc0b773084825874bc672d457b50f3e2b8cb543e",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-mercury-one-at-a-time.md",
+        "lines": 24,
+        "priorFullReadRanges": "1\u201324",
+        "sha256": "5efe5a94be31e0904a52096b7549ab381d3ddd10fd61a9c7364c3566f26132e3",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-mercury-exact-line-ranges.md",
+        "lines": 20,
+        "priorFullReadRanges": "1\u201320",
+        "sha256": "7d20d3519ad41cee14861545bedef4e193251d1a422b0444d865e2e26024bcaf",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-mercury-max-tokens.md",
+        "lines": 15,
+        "priorFullReadRanges": "1\u201315",
+        "sha256": "452925be80507c45192fb6ce2659ac04f5ffb86fbc39317855b17a45c54338a2",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-mercury-scope-hot-path.md",
+        "lines": 17,
+        "priorFullReadRanges": "1\u201317",
+        "sha256": "d7e4569a4c96fc61b270cbecf71bc1a03cc9460a8ca2b70dde70a2e0868794c9",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-teammates-not-targets.md",
+        "lines": 17,
+        "priorFullReadRanges": "1\u201317",
+        "sha256": "6815076672c723e164e82d9e24303288513725e5e887b2026c4cb53611a735c4",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-no-fake-data.md",
+        "lines": 11,
+        "priorFullReadRanges": "1\u201311",
+        "sha256": "9708712c2e723f7e0674da23c44b79bb778b0fa9e8f324be2371cf410deac0dc",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-verify-before-claiming.md",
+        "lines": 18,
+        "priorFullReadRanges": "1\u201318",
+        "sha256": "0d64676d2cc2558661125f7e6f5d31bdcbda1170a00068f4b6b37d56ef2c4eef",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-no-backtest-timeout.md",
+        "lines": 24,
+        "priorFullReadRanges": "1\u201324",
+        "sha256": "88cc377248cfea2e783868292bc3f6c72ca5d38066a6c57c17a193cda095ba5f",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-no-emojis.md",
+        "lines": 19,
+        "priorFullReadRanges": "1\u201319",
+        "sha256": "e23ee7523e824df7a2c90b783184b617ab2a225990698f9b1dfd899591edc742",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-no-trading-jargon.md",
+        "lines": 24,
+        "priorFullReadRanges": "1\u201324",
+        "sha256": "14b375eeecea3fb02a1acd47b250b6d9f432250db6afa281af82d8ade6f437dd",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-no-sed-scrub.md",
+        "lines": 16,
+        "priorFullReadRanges": "1\u201316",
+        "sha256": "0cadd34a639fa4d0e3f8941d67eb50579face851ac6b0f93690c4764277f8db0",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-no-stamina-questions.md",
+        "lines": 16,
+        "priorFullReadRanges": "1\u201316",
+        "sha256": "866a4de1541c5f575498776ea3aa05c73f5876fa87e2fde724cf51fabedd4eb8",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-trey-gut-is-stop-signal.md",
+        "lines": 21,
+        "priorFullReadRanges": "1\u201321",
+        "sha256": "a093bde30b78974992f36c769df2afe780452bddba83c255b4d9b45cb27e454d",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-stop-creating-options.md",
+        "lines": 16,
+        "priorFullReadRanges": "1\u201316",
+        "sha256": "c68261331fd918d50a4c41594c8ef6a84d5a0ae9097e4aa50c9a4b6ad5eefe7b",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-ship-when-told.md",
+        "lines": 27,
+        "priorFullReadRanges": "1\u201327",
+        "sha256": "09d2d9b66a800fdc745b5b0106cd572aab2b45f346516b7bad3d5585fa2671a2",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-verify-questions-are-correct.md",
+        "lines": 17,
+        "priorFullReadRanges": "1\u201317",
+        "sha256": "8c7f954afb9cdf2db4caa4dad3a08711b4b9fad92a33cf950fcc04e313fff04e",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-transparent-audit-categorization.md",
+        "lines": 22,
+        "priorFullReadRanges": "1\u201322",
+        "sha256": "f1a8635688e5a2ae051a04e95e23f22ff08e0a8b32fbf878b1176945a77ce397",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-verify-before-citing.md",
+        "lines": 16,
+        "priorFullReadRanges": "1\u201316",
+        "sha256": "60d2a90c56919c7d85d8c19b6266109eba9b9c958d32cdf424503a4c041e32a5",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-reverify-before-alarms.md",
+        "lines": 16,
+        "priorFullReadRanges": "1\u201316",
+        "sha256": "b157538c2dd274acba8b36a57d206be3dfff92479db137008ca92f1976d421b1",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-default-to-hard-path.md",
+        "lines": 28,
+        "priorFullReadRanges": "1\u201328",
+        "sha256": "27066e0524072f2a0da64991fa3442d0205f06831dd1a00e51469f60fd01308b",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-session-doc-pattern.md",
+        "lines": 17,
+        "priorFullReadRanges": "1\u201317",
+        "sha256": "aebff22e7e609cd7288040610357ac00ff82dcf3d9372cc8daa7197b390963db",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-no-deferred.md",
+        "lines": 19,
+        "priorFullReadRanges": "1\u201319",
+        "sha256": "8a3610a682e0b6acf502eab6fd416698280aee01e41ff7e59ce822b8b3580928",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-bandaid-vs-fix.md",
+        "lines": 35,
+        "priorFullReadRanges": "1\u201335",
+        "sha256": "1b8b52161183b9e08d6530d427575cd75bddd89289cd80d2696c31d6cb2b011e",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-mercury-attack-not-verify.md",
+        "lines": 46,
+        "priorFullReadRanges": "1\u201346",
+        "sha256": "564d2b77eaf3fc81d7bb1a76618d0599f1e41e05d1fea2c92e365d71a68a78e1",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-read-and-internalize.md",
+        "lines": 15,
+        "priorFullReadRanges": "1\u201315",
+        "sha256": "30386af3c998246516f93fcf69f8b1f3bf6ecc10c699a5283e6a58230577e14f",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-just-do-it-right.md",
+        "lines": 16,
+        "priorFullReadRanges": "1\u201316",
+        "sha256": "bec0a2486d0326b7245facc46ca981459136a6d8f76a3d62e09f564ba84285f2",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-suggest-not-do-proactive.md",
+        "lines": 24,
+        "priorFullReadRanges": "1\u201324",
+        "sha256": "812930580c153b98a3656857c5cd87355bf259ebdc3f0d164a8122c82fc662cd",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-prophylactic-bugclass-grep.md",
+        "lines": 22,
+        "priorFullReadRanges": "1\u201322",
+        "sha256": "005b5653f9ffa525614e2304e8e1f85579231763f0bf0e2aff127e9e642c2b48",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-rule-letter-vs-rule-spirit.md",
+        "lines": 53,
+        "priorFullReadRanges": "1\u201353",
+        "sha256": "d614dea92f1be527329ded6ca60bc730a33b3ced6bb44c7c10f9f9775b9621ba",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-trade-path-p0-law.md",
+        "lines": 28,
+        "priorFullReadRanges": "1\u201328",
+        "sha256": "c0970c784724a69c5cf864fc0d170ea57ef7064fec4ff5af7782b4369b4d65b9",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-mercury-dispatch-law.md",
+        "lines": 40,
+        "priorFullReadRanges": "1\u201340",
+        "sha256": "75ef036a9f3912fb3b6bdecb87682c92aae646da81b1cba297027f37b51cc798",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-build-tool-not-workaround.md",
+        "lines": 30,
+        "priorFullReadRanges": "1\u201330",
+        "sha256": "7d165673493856e4c1b89e9c50c4e6fddde4ecf89204d6311fbfbd6bc5498bed",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-no-false-positive-cope.md",
+        "lines": 41,
+        "priorFullReadRanges": "1\u201341",
+        "sha256": "e783405f6693b4fae9e68643bd1722238ff633dbdf7221f5ad256cb779f9aad0",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/workflow-trey-delivery-channel.md",
+        "lines": 30,
+        "priorFullReadRanges": "1\u201330",
+        "sha256": "8057a53b1255a35e841a46821e1712a7a9bb41737284aef22a52ea94a0429589",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/feedback-no-tmp-for-cognition.md",
+        "lines": 26,
+        "priorFullReadRanges": "1\u201326",
+        "sha256": "67f0f6ce95374d573be0db3ed063a2eeea63379cdf87686dade22126c4a90324",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/ollama-cloud.md",
+        "lines": 29,
+        "priorFullReadRanges": "1\u201329",
+        "sha256": "7effdb057ebd92104a66e1fa05e40b1882bbe3f0568f02504efdf3dced0d8dec",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/reference-sourcegraph-vps-local.md",
+        "lines": 23,
+        "priorFullReadRanges": "1\u201323",
+        "sha256": "a05752390b37a3634a80f4977067d7b81239e9d29b1f5bf21be0af3d23f3f881",
+        "unchanged": true,
+        "rereadInRefresh": false
+      },
+      {
+        "member": "claudememories/architecture-asset-bank-isolation.md",
+        "lines": 32,
+        "priorFullReadRanges": [
+          [
+            1,
+            32
+          ]
+        ],
+        "sha256": "baedc28d9a956213c5e6beb96b21586453b4510b37f4dc0580e874dff04fbe15",
+        "unchanged": true,
+        "rereadInRefresh": false,
+        "priorReadTiming": "supplement after Stop3 freeze, not original pre-investigation alignment"
+      },
+      {
+        "member": "claudememories/feedback-git-status-before-commit.md",
+        "lines": 20,
+        "priorFullReadRanges": [
+          [
+            1,
+            20
+          ]
+        ],
+        "sha256": "80d2a5c1c50b490bc8966d849966bddd08ec87c68d4ae0a88fe6dbb91785cc67",
+        "unchanged": true,
+        "rereadInRefresh": false,
+        "priorReadTiming": "supplement after Stop3 freeze, not original pre-investigation alignment"
+      },
+      {
+        "member": "claudememories/feedback-listen-first.md",
+        "lines": 17,
+        "priorFullReadRanges": [
+          [
+            1,
+            17
+          ]
+        ],
+        "sha256": "be43e4480037fb347d2c049db9c02e1d8b72d0fe4218d741dda4b15636887f0d",
+        "unchanged": true,
+        "rereadInRefresh": false,
+        "priorReadTiming": "supplement after Stop3 freeze, not original pre-investigation alignment"
+      },
+      {
+        "member": "claudememories/feedback-mercury-before-delete.md",
+        "lines": 21,
+        "priorFullReadRanges": [
+          [
+            1,
+            21
+          ]
+        ],
+        "sha256": "120d994928b335358793f21cf57b813e2b62e0b3ee8d6f334f7a9bf83b86dd86",
+        "unchanged": true,
+        "rereadInRefresh": false,
+        "priorReadTiming": "supplement after Stop3 freeze, not original pre-investigation alignment"
+      },
+      {
+        "member": "claudememories/feedback-no-exits.md",
+        "lines": 17,
+        "priorFullReadRanges": [
+          [
+            1,
+            17
+          ]
+        ],
+        "sha256": "6f8eab3bc3991f99230b3aad30d3c3ae11503f9f266ed3a4240782a470c56f5c",
+        "unchanged": true,
+        "rereadInRefresh": false,
+        "priorReadTiming": "supplement after Stop3 freeze, not original pre-investigation alignment"
+      },
+      {
+        "member": "claudememories/feedback-working-vs-correct.md",
+        "lines": 26,
+        "priorFullReadRanges": [
+          [
+            1,
+            26
+          ]
+        ],
+        "sha256": "bd7bd23aa87620ec43d07a62963f44371f3b6eab200767a63eb029226329d877",
+        "unchanged": true,
+        "rereadInRefresh": false,
+        "priorReadTiming": "supplement after Stop3 freeze, not original pre-investigation alignment"
+      }
+    ],
+    "unreadMembers": [
+      "claudememories/branch-strategy.md",
+      "claudememories/dashboard-known-issues.md",
+      "claudememories/regime-filter-spec.md",
+      "claudememories/trading-journey.md"
+    ],
+    "semanticContentReread": false,
+    "extracted": false
+  },
+  "missingLiveClaudeIndex": {
+    "path": "/home/linuxuser/.claude/projects/-opt-ogzprime-OGZPMLV2/memory/MEMORY.md",
+    "exists": false,
+    "requiredByCorrectedPrompt": false
+  },
+  "exposure": {
+    "priorStop3SourceInvestigation": true,
+    "priorStop3FrozenAt": "2026-12-01T02:29:13.823301Z",
+    "postFreezeTechnicalSupplement": "Three diagrams and BACKTEST-OPS were read after Stop3 freeze, then Trey corrected the method; no impact reassessment followed. Historical supplemental archive reads also preserved.",
+    "priorCodexMemoryExposure": "MEMORY.md90\u2013104 including97\u201399; no linked rollout; disclosed before original release",
+    "newTechnicalNarrativeContentRead": false,
+    "candidateEvidenceRead": false,
+    "peerReportsRead": false,
+    "currentChangelogRead": false,
+    "candidateSourcePinReceived": false,
+    "interpretation": "Earlier source/architecture exposure is not review evidence; derive future conclusion from released pinned question/source."
+  },
+  "prohibitedOperationsPerformed": [],
+  "writes": [
+    "ALIGNMENT-RECEIPT.md",
+    "ALIGNMENT-MANIFEST.json"
+  ],
+  "alignmentReceiptSha256": "435ad6372a77c4adca47f229bfcc01531bedc8c6cc3d367ec76186faa7a681a5"
+}

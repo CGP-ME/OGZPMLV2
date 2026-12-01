@@ -1,0 +1,17 @@
+{
+  "capturedAt": "2026-12-01T09:38:51.320015+00:00",
+  "branch": "codex/archive-legacy-env",
+  "head": "b9132e70171cf82055a238ac831e1482a3201ba7",
+  "candidate": "b64a349810065c472efb8458cb204c1ff9fe60fe",
+  "base": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+  "candidateDelta": "M\tcore/StateManager.js\n",
+  "statusTracked": " M CHANGELOG.md\n M config/internals.json\n M config/settings.json\n M core/ExitContractManager.js\n M core/OrderExecutor.js\n M core/StateManager.js\n M core/StrategyOrchestrator.js\n M core/TradingLoop.js\n M core/dto/DecisionLedgerSchema.js\n M foundation/ConfigLoader.js\n M modules/DonchianBreakout.js\n M modules/EMATrendRetest.js\n M modules/PropSafeEMAPullback.js\n M modules/RSI2MeanReversion.js\n M modules/TimeSeriesMomentum.js\n M ogzprime-ssl-server.js\n M test/mercury-astra-challenger.test.js\n M test/session-router-fail-safe.test.js\n M test/trade-replay-capture-contract.test.js\n M trai_brain/mercury-bridge/react-loop.js\n",
+  "indexDiff": "",
+  "indexSha256": "0022ef51a5dae5124c55f07ab876d7279f0e4ff43c0a3eb99ce3ea2ddb71cc93",
+  "sourcePayload": {
+    "file": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-repair-reviewer/fill-time/fixtures/pinned-source-v1.json",
+    "sha256": "8371ba8cb6b6d1381f1f61eb3330a7d582b1932cc060d5c0372d814424502039",
+    "bytes": 1976712,
+    "fileCount": 30
+  }
+}

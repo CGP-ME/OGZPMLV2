@@ -1,0 +1,13 @@
+{
+  "baseCommit": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+  "candidateTree": "b64a349810065c472efb8458cb204c1ff9fe60fe",
+  "files": {
+    "core/StateManager.js": {
+      "baseSha256": "40cec7abc39a913522140c23e1ba1e9c58d0ff733d8ad7ca6bd368b0f8e8c2b6",
+      "candidateSha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff"
+    }
+  },
+  "scope": "Use supplied fill eventTimeMs for economic ledger exit leg/outcome and closed trade; keep confirmation metadata and operational lifecycle clocks unchanged",
+  "hostSourceEdited": false,
+  "sharedIndexChanged": false
+}

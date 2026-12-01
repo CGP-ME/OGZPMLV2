@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "launchProfile": "backtest-all",
+  "identity": {
+    "broker": "alpaca",
+    "assetClass": "stocks",
+    "tradingPair": "SYNTH",
+    "symbols": [
+      "SYNTH"
+    ],
+    "candleTimeframe": "1m"
+  },
+  "data": {
+    "candleFile": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-repair-reviewer/fill-time/fixtures/synthetic-candles-v2.json"
+  },
+  "report": {
+    "tag": "independent-fill-time",
+    "outputDir": "/tmp/synthetic-fill-time-output"
+  },
+  "state": {
+    "stateFile": "/tmp/synthetic-fill-time-state/state.json",
+    "dataDir": "/tmp/synthetic-fill-time-state",
+    "freshStart": true
+  },
+  "services": {
+    "dashboard": false,
+    "notifications": false,
+    "sentry": false,
+    "webhookOrders": false
+  },
+  "feeProfile": "ttp_real"
+}

@@ -1,0 +1,35 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-repair-reviewer/fill-time/fixtures/run-pinned-v1.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-repair-reviewer/fill-time/fixtures/fill-time-v1.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-repair-reviewer/fill-time/fixtures/pinned-source-v1.json",
+    "--",
+    "python3",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-repair-reviewer/fill-time/fixtures/run-pinned-v1.py"
+  ],
+  "cwd": "/opt/ogzprime/OGZPMLV2",
+  "startedAt": "2026-12-01T09:41:18.554471+00:00",
+  "fixtures": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-repair-reviewer/fill-time/fixtures/run-pinned-v1.py",
+      "sha256": "41778fc9bba79e0daad8838780046c195421180ebf4b469c3d2eafe2180ee7b5",
+      "bytes": 2701
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-repair-reviewer/fill-time/fixtures/fill-time-v1.cjs",
+      "sha256": "2824189b60476aae80ce0de3ea2cd82c984e2a3d76f725924697ad6471b9808e",
+      "bytes": 9550
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-repair-reviewer/fill-time/fixtures/pinned-source-v1.json",
+      "sha256": "8371ba8cb6b6d1381f1f61eb3330a7d582b1932cc060d5c0372d814424502039",
+      "bytes": 1976712
+    }
+  ],
+  "launcherSha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+}

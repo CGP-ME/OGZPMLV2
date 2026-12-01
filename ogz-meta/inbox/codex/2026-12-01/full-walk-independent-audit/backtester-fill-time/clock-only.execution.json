@@ -1,0 +1,24 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-fill-time/fixtures/native-fill-time.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-fill-time/fixtures/observe-fill-time.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-window-end/fixtures/native-window-end.py",
+    "--",
+    "python3",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-fill-time/fixtures/native-fill-time.py"
+  ],
+  "source": {
+    "base": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+    "clock": "b64a349810065c472efb8458cb204c1ff9fe60fe",
+    "terminal": "dd4e7cce8b54994d565a3383f8d7184e19148912"
+  },
+  "exitCode": 0,
+  "elapsedSeconds": 6.46276068687439,
+  "stdoutSha256": "90a715d01d1f69ff28387c21dc5f55427b9cd6cb7c37a4f5ada17433d942a224",
+  "stderrSha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+}

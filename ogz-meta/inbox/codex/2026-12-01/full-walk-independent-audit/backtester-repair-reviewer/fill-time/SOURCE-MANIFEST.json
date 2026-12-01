@@ -1,0 +1,875 @@
+{
+  "scope": "Independent single-question execution-fill historical event-time review",
+  "createdAt": "2026-12-01T09:49:33.000400+00:00",
+  "baseCommit": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+  "baseTree": "f66b7d23cab98fe1e9e2ee7d33426738518c1c96",
+  "candidateTree": "b64a349810065c472efb8458cb204c1ff9fe60fe",
+  "candidateChangedPaths": [
+    "M\tcore/StateManager.js"
+  ],
+  "sourceIdentityRule": "Every implementation reference is to candidate tree unless explicitly base; worktree not used as reviewed source. Complete base/candidate diff read; candidate applyFill method read 3444-3911. No claim of full base-file semantic read; exact base blob was restored and executed.",
+  "gitObservation": {
+    "branch": "codex/archive-legacy-env",
+    "head": "b9132e70171cf82055a238ac831e1482a3201ba7",
+    "indexSha256": "0022ef51a5dae5124c55f07ab876d7279f0e4ff43c0a3eb99ce3ea2ddb71cc93",
+    "cachedNameStatus": "",
+    "trackedStatus": " M CHANGELOG.md\n M config/internals.json\n M config/settings.json\n M core/ExitContractManager.js\n M core/OrderExecutor.js\n M core/StateManager.js\n M core/StrategyOrchestrator.js\n M core/TradingLoop.js\n M core/dto/DecisionLedgerSchema.js\n M foundation/ConfigLoader.js\n M modules/DonchianBreakout.js\n M modules/EMATrendRetest.js\n M modules/PropSafeEMAPullback.js\n M modules/RSI2MeanReversion.js\n M modules/TimeSeriesMomentum.js\n M ogzprime-ssl-server.js\n M test/mercury-astra-challenger.test.js\n M test/session-router-fail-safe.test.js\n M test/trade-replay-capture-contract.test.js\n M trai_brain/mercury-bridge/react-loop.js\n",
+    "note": "Inherited branch and dirty work preserved; parent may advance documentation or other assigned candidates. No index/branch mutation performed by this reviewer."
+  },
+  "alignment": {
+    "receipt": "../ALIGNMENT-RECEIPT.md",
+    "receiptSha256": "435ad6372a77c4adca47f229bfcc01531bedc8c6cc3d367ec76186faa7a681a5",
+    "manifestSha256": "d95405b7722eb2df30392e859492cbd061c652a6b00ef443e88042b2af9051a7",
+    "parentAccepted": true
+  },
+  "numberedSourceReads": [
+    {
+      "path": "brokers/AlpacaAdapter.js",
+      "candidateBlob": "cee6df91d7370d9e58b32e4f456447dd2289ec83",
+      "candidateSha256": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+      "baseBlob": "cee6df91d7370d9e58b32e4f456447dd2289ec83",
+      "baseSha256": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+      "lineCount": 1364,
+      "currentTaskReadRanges": [
+        [
+          548,
+          647
+        ]
+      ],
+      "selectedJsonSections": [],
+      "uniqueNumberedLinesRead": 100,
+      "readMode": "targeted current pinned source, not a whole-repository audit",
+      "worktreeSha256AtManifest": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+      "headSha256AtManifest": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+      "worktreeEqualsCandidate": true,
+      "headEqualsCandidate": true
+    },
+    {
+      "path": "config/internals.json",
+      "candidateBlob": "3b23b6faff2587f105ab7968475ab888b281e689",
+      "candidateSha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "baseBlob": "3b23b6faff2587f105ab7968475ab888b281e689",
+      "baseSha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "lineCount": 2949,
+      "currentTaskReadRanges": [],
+      "selectedJsonSections": [
+        "/paths",
+        "/decisionRecords",
+        "root key names"
+      ],
+      "uniqueNumberedLinesRead": 0,
+      "readMode": "targeted current pinned source, not a whole-repository audit",
+      "worktreeSha256AtManifest": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "headSha256AtManifest": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "worktreeEqualsCandidate": false,
+      "headEqualsCandidate": true
+    },
+    {
+      "path": "config/settings.json",
+      "candidateBlob": "937df125f754f8372d63ae77364f76cd36c5b3df",
+      "candidateSha256": "41d46c6d9f9f098022464c091520dfbfdac9f8312fda51178eaadd7ba565f484",
+      "baseBlob": "937df125f754f8372d63ae77364f76cd36c5b3df",
+      "baseSha256": "41d46c6d9f9f098022464c091520dfbfdac9f8312fda51178eaadd7ba565f484",
+      "lineCount": 3947,
+      "currentTaskReadRanges": [],
+      "selectedJsonSections": [
+        "/launchProfiles",
+        "/fees",
+        "/feeProfiles",
+        "/startingBalance",
+        "root key names"
+      ],
+      "uniqueNumberedLinesRead": 0,
+      "readMode": "targeted current pinned source, not a whole-repository audit",
+      "worktreeSha256AtManifest": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+      "headSha256AtManifest": "41d46c6d9f9f098022464c091520dfbfdac9f8312fda51178eaadd7ba565f484",
+      "worktreeEqualsCandidate": false,
+      "headEqualsCandidate": true
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "candidateBlob": "306b2dfbde7ed2498cc2ef2783dc906e33650039",
+      "candidateSha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e",
+      "baseBlob": "306b2dfbde7ed2498cc2ef2783dc906e33650039",
+      "baseSha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e",
+      "lineCount": 580,
+      "currentTaskReadRanges": [
+        [
+          1,
+          110
+        ],
+        [
+          230,
+          355
+        ]
+      ],
+      "selectedJsonSections": [],
+      "uniqueNumberedLinesRead": 236,
+      "readMode": "targeted current pinned source, not a whole-repository audit",
+      "worktreeSha256AtManifest": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e",
+      "headSha256AtManifest": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e",
+      "worktreeEqualsCandidate": true,
+      "headEqualsCandidate": true
+    },
+    {
+      "path": "core/CandleProcessor.js",
+      "candidateBlob": "59074f92ab3fcd96f213da8b4ac6f790a2f2b3a6",
+      "candidateSha256": "ee750ecee3ea9bffea57687ba3470a9c9b336b4677c2fc7ffda0cab39f88ddd9",
+      "baseBlob": "59074f92ab3fcd96f213da8b4ac6f790a2f2b3a6",
+      "baseSha256": "ee750ecee3ea9bffea57687ba3470a9c9b336b4677c2fc7ffda0cab39f88ddd9",
+      "lineCount": 1266,
+      "currentTaskReadRanges": [
+        [
+          1145,
+          1225
+        ]
+      ],
+      "selectedJsonSections": [],
+      "uniqueNumberedLinesRead": 81,
+      "readMode": "targeted current pinned source, not a whole-repository audit",
+      "worktreeSha256AtManifest": "ee750ecee3ea9bffea57687ba3470a9c9b336b4677c2fc7ffda0cab39f88ddd9",
+      "headSha256AtManifest": "ee750ecee3ea9bffea57687ba3470a9c9b336b4677c2fc7ffda0cab39f88ddd9",
+      "worktreeEqualsCandidate": true,
+      "headEqualsCandidate": true
+    },
+    {
+      "path": "core/DecisionLedgerLogger.js",
+      "candidateBlob": "62318054a639ce5f1e0a24da8ecd990141962ed1",
+      "candidateSha256": "367aa42bc0d6f2be49129b61190e446fe6b7ef806c8f6175227d36d6d0476fb1",
+      "baseBlob": "62318054a639ce5f1e0a24da8ecd990141962ed1",
+      "baseSha256": "367aa42bc0d6f2be49129b61190e446fe6b7ef806c8f6175227d36d6d0476fb1",
+      "lineCount": 134,
+      "currentTaskReadRanges": [
+        [
+          1,
+          134
+        ]
+      ],
+      "selectedJsonSections": [],
+      "uniqueNumberedLinesRead": 134,
+      "readMode": "targeted current pinned source, not a whole-repository audit",
+      "worktreeSha256AtManifest": "367aa42bc0d6f2be49129b61190e446fe6b7ef806c8f6175227d36d6d0476fb1",
+      "headSha256AtManifest": "367aa42bc0d6f2be49129b61190e446fe6b7ef806c8f6175227d36d6d0476fb1",
+      "worktreeEqualsCandidate": true,
+      "headEqualsCandidate": true
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "candidateBlob": "ef40d46d071a7f02154cf78614c971641859e564",
+      "candidateSha256": "be3751e7bf8293ef96dad8f763103b0e0d3abc029bec9c1148e29dd698a8a0b1",
+      "baseBlob": "ef40d46d071a7f02154cf78614c971641859e564",
+      "baseSha256": "be3751e7bf8293ef96dad8f763103b0e0d3abc029bec9c1148e29dd698a8a0b1",
+      "lineCount": 5777,
+      "currentTaskReadRanges": [
+        [
+          1,
+          285
+        ],
+        [
+          2320,
+          2405
+        ],
+        [
+          3410,
+          3505
+        ],
+        [
+          3735,
+          3795
+        ],
+        [
+          3820,
+          3945
+        ],
+        [
+          4044,
+          4105
+        ],
+        [
+          4316,
+          4344
+        ],
+        [
+          4460,
+          4795
+        ],
+        [
+          4835,
+          4885
+        ],
+        [
+          5200,
+          5370
+        ],
+        [
+          5440,
+          5478
+        ]
+      ],
+      "selectedJsonSections": [],
+      "uniqueNumberedLinesRead": 1342,
+      "readMode": "targeted current pinned source, not a whole-repository audit",
+      "worktreeSha256AtManifest": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+      "headSha256AtManifest": "be3751e7bf8293ef96dad8f763103b0e0d3abc029bec9c1148e29dd698a8a0b1",
+      "worktreeEqualsCandidate": false,
+      "headEqualsCandidate": true
+    },
+    {
+      "path": "core/OrderRouter.js",
+      "candidateBlob": "4ecbabe1039010ecb0ae0d7d9071f65f83892abe",
+      "candidateSha256": "2413addbfeb41edce08d11096c5a98d1b08d4a389519c7195bd3b2259cb6bf2b",
+      "baseBlob": "4ecbabe1039010ecb0ae0d7d9071f65f83892abe",
+      "baseSha256": "2413addbfeb41edce08d11096c5a98d1b08d4a389519c7195bd3b2259cb6bf2b",
+      "lineCount": 663,
+      "currentTaskReadRanges": [
+        [
+          1,
+          5
+        ],
+        [
+          210,
+          252
+        ]
+      ],
+      "selectedJsonSections": [],
+      "uniqueNumberedLinesRead": 48,
+      "readMode": "targeted current pinned source, not a whole-repository audit",
+      "worktreeSha256AtManifest": "2413addbfeb41edce08d11096c5a98d1b08d4a389519c7195bd3b2259cb6bf2b",
+      "headSha256AtManifest": "2413addbfeb41edce08d11096c5a98d1b08d4a389519c7195bd3b2259cb6bf2b",
+      "worktreeEqualsCandidate": true,
+      "headEqualsCandidate": true
+    },
+    {
+      "path": "core/OutputPaths.js",
+      "candidateBlob": "d0817a2e029a1546cd763ab2cff336fda6aca6a6",
+      "candidateSha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "baseBlob": "d0817a2e029a1546cd763ab2cff336fda6aca6a6",
+      "baseSha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "lineCount": 95,
+      "currentTaskReadRanges": [
+        [
+          1,
+          95
+        ]
+      ],
+      "selectedJsonSections": [],
+      "uniqueNumberedLinesRead": 95,
+      "readMode": "targeted current pinned source, not a whole-repository audit",
+      "worktreeSha256AtManifest": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "headSha256AtManifest": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "worktreeEqualsCandidate": true,
+      "headEqualsCandidate": true
+    },
+    {
+      "path": "core/StateManager.js",
+      "candidateBlob": "809d3825c1ec3cc5503de33856f0da7c9ff6cea7",
+      "candidateSha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+      "baseBlob": "f9d96239b847b87c3c9628772cf6374ab8c4ad0e",
+      "baseSha256": "40cec7abc39a913522140c23e1ba1e9c58d0ff733d8ad7ca6bd368b0f8e8c2b6",
+      "lineCount": 5115,
+      "currentTaskReadRanges": [
+        [
+          1,
+          240
+        ],
+        [
+          249,
+          298
+        ],
+        [
+          300,
+          355
+        ],
+        [
+          394,
+          725
+        ],
+        [
+          1040,
+          1135
+        ],
+        [
+          1210,
+          1525
+        ],
+        [
+          1639,
+          1855
+        ],
+        [
+          2045,
+          2110
+        ],
+        [
+          2920,
+          3005
+        ],
+        [
+          3060,
+          3970
+        ],
+        [
+          4222,
+          4355
+        ],
+        [
+          4965,
+          5032
+        ],
+        [
+          5080,
+          5115
+        ]
+      ],
+      "selectedJsonSections": [],
+      "uniqueNumberedLinesRead": 2608,
+      "readMode": "targeted current pinned source, not a whole-repository audit",
+      "worktreeSha256AtManifest": "9eb964c9622d1b4ec899b70fb4c84202e165d2a228dc65e3d047bd2d84ecccaf",
+      "headSha256AtManifest": "40cec7abc39a913522140c23e1ba1e9c58d0ff733d8ad7ca6bd368b0f8e8c2b6",
+      "worktreeEqualsCandidate": false,
+      "headEqualsCandidate": false
+    },
+    {
+      "path": "core/dto/DecisionLedgerSchema.js",
+      "candidateBlob": "7196e9d38040b3b57d1e31539ec5efedfd861afc",
+      "candidateSha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+      "baseBlob": "7196e9d38040b3b57d1e31539ec5efedfd861afc",
+      "baseSha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+      "lineCount": 252,
+      "currentTaskReadRanges": [
+        [
+          1,
+          220
+        ]
+      ],
+      "selectedJsonSections": [],
+      "uniqueNumberedLinesRead": 220,
+      "readMode": "targeted current pinned source, not a whole-repository audit",
+      "worktreeSha256AtManifest": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+      "headSha256AtManifest": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+      "worktreeEqualsCandidate": false,
+      "headEqualsCandidate": true
+    },
+    {
+      "path": "core/dto/ExitContractOwnership.js",
+      "candidateBlob": "f6954522a2b16d92edee3893e9c601ecefca2ad0",
+      "candidateSha256": "5574b18d725b7ce0c544ccc47e39d1bd33d84cd82b6e402808a137b55ba0e3aa",
+      "baseBlob": "f6954522a2b16d92edee3893e9c601ecefca2ad0",
+      "baseSha256": "5574b18d725b7ce0c544ccc47e39d1bd33d84cd82b6e402808a137b55ba0e3aa",
+      "lineCount": 17,
+      "currentTaskReadRanges": [
+        [
+          1,
+          17
+        ]
+      ],
+      "selectedJsonSections": [],
+      "uniqueNumberedLinesRead": 17,
+      "readMode": "targeted current pinned source, not a whole-repository audit",
+      "worktreeSha256AtManifest": "5574b18d725b7ce0c544ccc47e39d1bd33d84cd82b6e402808a137b55ba0e3aa",
+      "headSha256AtManifest": "5574b18d725b7ce0c544ccc47e39d1bd33d84cd82b6e402808a137b55ba0e3aa",
+      "worktreeEqualsCandidate": true,
+      "headEqualsCandidate": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "candidateBlob": "07be7cbb7247cecf92a0ee28e4aad15d8288930b",
+      "candidateSha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+      "baseBlob": "07be7cbb7247cecf92a0ee28e4aad15d8288930b",
+      "baseSha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+      "lineCount": 4668,
+      "currentTaskReadRanges": [
+        [
+          700,
+          886
+        ],
+        [
+          1300,
+          1335
+        ],
+        [
+          1800,
+          1850
+        ],
+        [
+          1865,
+          1915
+        ],
+        [
+          2240,
+          2368
+        ],
+        [
+          2500,
+          2590
+        ]
+      ],
+      "selectedJsonSections": [],
+      "uniqueNumberedLinesRead": 545,
+      "readMode": "targeted current pinned source, not a whole-repository audit",
+      "worktreeSha256AtManifest": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "headSha256AtManifest": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+      "worktreeEqualsCandidate": false,
+      "headEqualsCandidate": true
+    },
+    {
+      "path": "run-empire-v2.js",
+      "candidateBlob": "eaf9e58a8ab87e247db9dbe33221df830a3d0ab2",
+      "candidateSha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+      "baseBlob": "eaf9e58a8ab87e247db9dbe33221df830a3d0ab2",
+      "baseSha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+      "lineCount": 4050,
+      "currentTaskReadRanges": [
+        [
+          3625,
+          3658
+        ]
+      ],
+      "selectedJsonSections": [],
+      "uniqueNumberedLinesRead": 34,
+      "readMode": "targeted current pinned source, not a whole-repository audit",
+      "worktreeSha256AtManifest": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+      "headSha256AtManifest": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+      "worktreeEqualsCandidate": true,
+      "headEqualsCandidate": true
+    },
+    {
+      "path": "test/helpers/require-isolation.cjs",
+      "candidateBlob": "ea1811be60656a348d346961bab8bc9b9c4ff5eb",
+      "candidateSha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "baseBlob": "ea1811be60656a348d346961bab8bc9b9c4ff5eb",
+      "baseSha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "lineCount": 17,
+      "currentTaskReadRanges": [
+        [
+          1,
+          17
+        ]
+      ],
+      "selectedJsonSections": [],
+      "uniqueNumberedLinesRead": 17,
+      "readMode": "targeted current pinned source, not a whole-repository audit",
+      "worktreeSha256AtManifest": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "headSha256AtManifest": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "worktreeEqualsCandidate": true,
+      "headEqualsCandidate": true
+    },
+    {
+      "path": "scripts/test-isolated.py",
+      "source": "current host launcher",
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "candidateSha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "lineCount": 114,
+      "currentTaskReadRanges": [
+        [
+          1,
+          114
+        ]
+      ],
+      "uniqueNumberedLinesRead": 114,
+      "readMode": "complete current launcher read, before proof"
+    }
+  ],
+  "numberedLinesReadTotal": 5591,
+  "searchCoverage": {
+    "mechanism": "git grep -n against pinned candidate; no history/peer report search",
+    "patterns": [
+      "applyFill and all direct callers",
+      "eventTimeMs, confirmedAtMs, exitTimestamp, replayTimestamp",
+      "closedTrades, closedAt, holdMs, holdTimeMs and decision ledger outcome readers",
+      "closePosition alternate callers",
+      "executionOrderOwner, getExecutionOrder, executionEvidenceVersion",
+      "ConfigLoader load/descriptor/validation and helper setup"
+    ],
+    "paths": [
+      "core/",
+      "foundation/",
+      "modules/",
+      "brokers/",
+      "utils/",
+      "server/",
+      "backtest/",
+      "run-empire-v2.js",
+      "ogzprime-ssl-server.js",
+      "scripts/",
+      "public/",
+      "tracked JavaScript excluding test/tests/ogz-meta/private evidence for consumer inventory"
+    ],
+    "note": "Search hits are navigation/coverage evidence, not full-file reads. Technical historical narratives and current changelog not opened."
+  },
+  "recoveredOutputs": [
+    {
+      "source": "core/OrderExecutor.js initial combined output",
+      "recoveredReadRange": [
+        151,
+        285
+      ],
+      "note": "Initial aggregate tool output truncated this region; complete range reread in a smaller call."
+    },
+    {
+      "source": "run-4 structured observation projection",
+      "recovered": "base cases short-full-historical, short-partial-historical, long-full-aligned",
+      "note": "Large aggregate projection truncated part of base rows; all three rows reread in a smaller call. Raw full output retained."
+    }
+  ],
+  "proof": {
+    "successfulRun": "run-4",
+    "exitCode": 0,
+    "nativeMethods": [
+      "StateManager.openPosition",
+      "StateManager.reserveExitSlot",
+      "OrderExecutor._buildExecutionFill",
+      "StateManager.applyFill",
+      "DecisionLedgerLogger.writeOnClose",
+      "StateManager.closePosition (unchanged-path control)"
+    ],
+    "syntheticOnly": true,
+    "restoredPinnedFiles": {
+      "brokers/BrokerRegistry.js": {
+        "blob": "718b08a38b218d00694fb8ccfac3df13a1cf6ef6",
+        "sha256": "2533590a406e3cc1572e4dc7734e9d1502a5c23bdaa658ad326e1e74ff5d5da2"
+      },
+      "config/internals.json": {
+        "blob": "3b23b6faff2587f105ab7968475ab888b281e689",
+        "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7"
+      },
+      "config/settings.json": {
+        "blob": "937df125f754f8372d63ae77364f76cd36c5b3df",
+        "sha256": "41d46c6d9f9f098022464c091520dfbfdac9f8312fda51178eaadd7ba565f484"
+      },
+      "core/AtomicWrite.js": {
+        "blob": "0b6703368ccd36c0bea6b8e221309ef7cc856950",
+        "sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924"
+      },
+      "core/CandleHelper.js": {
+        "blob": "56dbc05a3bcb40037cc0a6432b0abfc0d477d843",
+        "sha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3"
+      },
+      "core/DecisionLedgerLogger.js": {
+        "blob": "62318054a639ce5f1e0a24da8ecd990141962ed1",
+        "sha256": "367aa42bc0d6f2be49129b61190e446fe6b7ef806c8f6175227d36d6d0476fb1"
+      },
+      "core/ExitContractManager.js": {
+        "blob": "20e302fc6349d6d8ae959c47ba527da0edd21bb9",
+        "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb"
+      },
+      "core/FeeModel.js": {
+        "blob": "7fd28afa389811f7849277d85a9344261bb49130",
+        "sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a"
+      },
+      "core/IndicatorCalculator.js": {
+        "blob": "2aab7d9a3017912c6dba8420866a060a9eaa27fb",
+        "sha256": "6f6f7c813740a5f02839584f87bf8dcf0b01fb57e9acee70377fe5a52e0ba155"
+      },
+      "core/OrderExecutor.js": {
+        "blob": "ef40d46d071a7f02154cf78614c971641859e564",
+        "sha256": "be3751e7bf8293ef96dad8f763103b0e0d3abc029bec9c1148e29dd698a8a0b1"
+      },
+      "core/OutputPaths.js": {
+        "blob": "d0817a2e029a1546cd763ab2cff336fda6aca6a6",
+        "sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237"
+      },
+      "core/PatternMaturity.js": {
+        "blob": "96551d9c50f4d989f30b6cdcf24306779821f0de",
+        "sha256": "4900b8a6e23206d305a5a9767d8d05ed5c15e283236f7c59f527057bd72ab878"
+      },
+      "core/PatternScope.js": {
+        "blob": "54aa0ba33805dc2cdb2c182c51730e7ca366dbcd",
+        "sha256": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce"
+      },
+      "core/PolicyBuilder.js": {
+        "blob": "2800ba69e3a7d8dd9dfde0f8741ca2af3c0e5777",
+        "sha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6"
+      },
+      "core/PositionEffect.js": {
+        "blob": "a37c22375049178cfd8abadbd071c235adc42bcf",
+        "sha256": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0"
+      },
+      "core/ProfitExitPlanner.js": {
+        "blob": "45266da6c09ddea7a5e05b3630cf5970c6513cbb",
+        "sha256": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3"
+      },
+      "core/StateManager.js": {
+        "blob": "809d3825c1ec3cc5503de33856f0da7c9ff6cea7",
+        "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff"
+      },
+      "core/TraceSpine.js": {
+        "blob": "32b749a1296dd5936451887e70d58730be096fb5",
+        "sha256": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5"
+      },
+      "core/TradeNarrator.js": {
+        "blob": "15c51a3a261a318b8ba9c36a2873562822f4b6db",
+        "sha256": "47b14c6a487eb8c78cdf8f1cad0764f7fe46fd248ca916f8c21cd6dae423cae0"
+      },
+      "core/UnifiedPatternMemory.js": {
+        "blob": "3dbe5608ec74bc1391f4fcd2d65349fccc2cfd62",
+        "sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712"
+      },
+      "core/dto/DecisionLedgerSchema.js": {
+        "blob": "7196e9d38040b3b57d1e31539ec5efedfd861afc",
+        "sha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf"
+      },
+      "core/dto/ExitContractOwnership.js": {
+        "blob": "f6954522a2b16d92edee3893e9c601ecefca2ad0",
+        "sha256": "5574b18d725b7ce0c544ccc47e39d1bd33d84cd82b6e402808a137b55ba0e3aa"
+      },
+      "core/dto/FrozenExitPolicy.js": {
+        "blob": "d9e46ad4525800c9b2df6df5210ec93783eb66e7",
+        "sha256": "76300ec0b959d5964fa14a49cefbf9614718a35b723e22e7062bb8fe84f359f4"
+      },
+      "core/exit/BreakEvenManager.js": {
+        "blob": "d22602f350ceae2e105d852939752d861c5716a2",
+        "sha256": "f2dbe9294f5b8d7d0c6d3e6eba35af76f4e825f344fbe5cd8da7dc87ebbb72b7"
+      },
+      "core/exit/MaxHoldChecker.js": {
+        "blob": "89d8ba4e05e0a8205eb533a558f642ad94b2d3e8",
+        "sha256": "84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b"
+      },
+      "core/exit/StopLossChecker.js": {
+        "blob": "6ef0cea65325ad2290f7051c11b69e34e72ab7e5",
+        "sha256": "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d"
+      },
+      "core/exit/TakeProfitChecker.js": {
+        "blob": "1255b1285523e10977075562f5475e25cfe902a5",
+        "sha256": "cf599d44caf1f985409857a3a2d7671640a1607861e5f3a3cc617777683fbf6b"
+      },
+      "foundation/ConfigLoader.js": {
+        "blob": "07be7cbb7247cecf92a0ee28e4aad15d8288930b",
+        "sha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869"
+      },
+      "ogz-meta/claudito-logger.js": {
+        "blob": "58104b5b970fad6a25d270820a8786c53510e299",
+        "sha256": "94f42d5a5968baacfd2ed8f6601381330d28f1cc8a0267c8bbbfd0e42d426c7d"
+      },
+      "package.json": {
+        "blob": "6cd9347a240ff18f65aec9ebeef8f1bd3a277281",
+        "sha256": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d"
+      }
+    },
+    "baseStateManager": {
+      "blob": "f9d96239b847b87c3c9628772cf6374ab8c4ad0e",
+      "sha256": "40cec7abc39a913522140c23e1ba1e9c58d0ff733d8ad7ca6bd368b0f8e8c2b6"
+    },
+    "loadedLocalModuleCountPerChild": [
+      {
+        "label": "base",
+        "count": 27
+      },
+      {
+        "label": "candidate",
+        "count": 27
+      }
+    ],
+    "sourceRestoration": "Inside disposable launcher snapshot only; 30 exact blobs before each child, identity guard checks 27 loaded local production modules. Canonical files checked on restoration; config fingerprints equal.",
+    "dependencyBoundary": "Read-only installed node_modules from launcher; not rebuilt. No full runner or broker execution.",
+    "configFingerprints": [
+      {
+        "label": "base",
+        "receipt": {
+          "fingerprint": "cb604c9c19e8300440d1fecc8232f1379f90501a84697ad5169e2e2f832051a8",
+          "role": "bot",
+          "settings": 24,
+          "internals": 15,
+          "settingsHash": "54adab38e96abe68513dd3f963cb5cef18d0173caf18bfe932c6ae9e885703a5",
+          "internalsHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf"
+        }
+      },
+      {
+        "label": "candidate",
+        "receipt": {
+          "fingerprint": "cb604c9c19e8300440d1fecc8232f1379f90501a84697ad5169e2e2f832051a8",
+          "role": "bot",
+          "settings": 24,
+          "internals": 15,
+          "settingsHash": "54adab38e96abe68513dd3f963cb5cef18d0173caf18bfe932c6ae9e885703a5",
+          "internalsHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf"
+        }
+      }
+    ],
+    "earlierFailures": [
+      {
+        "run": 1,
+        "exitCode": 1,
+        "cause": "fixture omitted typed backtest descriptor and synthetic dashboard auth token; ConfigLoader refused before trading methods"
+      },
+      {
+        "run": 2,
+        "exitCode": 1,
+        "cause": "fixture identity hook attempted to call undefined original .cjs loader while loading schema dependency"
+      },
+      {
+        "run": 3,
+        "exitCode": 1,
+        "cause": "incorrect fixture expectation: preexisting normalizeBeScaleOutState omits lastUpdatedMs; full base case already completed, partial base assertion then stopped candidate execution"
+      }
+    ],
+    "exactEarlierFixturesPreserved": true
+  },
+  "independence": {
+    "priorStop3Work": true,
+    "historicalCodexMemoryExposurePreviouslyDisclosed": true,
+    "architectureSupplementAfterEarlierFreeze": true,
+    "supplementNotUsedAsEvidence": true,
+    "parentPeerReportsOpened": false,
+    "candidateExplanationsOpened": false,
+    "oldReportImpactReassessmentResumed": false,
+    "currentConclusionBasis": "Pinned implementation plus this assignment own synthetic observations."
+  },
+  "artifacts": [
+    {
+      "path": "REPORT.md",
+      "sha256": "7e0b754539551dcaa2112828c682813aa112b221df3793a0afc6c5fd18a62a64",
+      "bytes": 12895
+    },
+    {
+      "path": "START-SOURCE-IDENTITY.json",
+      "sha256": "c74dd410eb74f86cb20df22aa2bcc3353452a24ebe09a2665248841a36b1d59d",
+      "bytes": 1373
+    },
+    {
+      "path": "fixtures/descriptor-v2.json",
+      "sha256": "cf4fe0d9b306b03e4bc7b2e52bd7e1aae72b98af4f550999168c92a55feda95e",
+      "bytes": 803
+    },
+    {
+      "path": "fixtures/fill-time-v1.cjs",
+      "sha256": "2824189b60476aae80ce0de3ea2cd82c984e2a3d76f725924697ad6471b9808e",
+      "bytes": 9550
+    },
+    {
+      "path": "fixtures/fill-time-v2.cjs",
+      "sha256": "7078f4dafecbc8c878cdb78be77f3b89ffd5850fd45d2b381ea35fe80dda436b",
+      "bytes": 9707
+    },
+    {
+      "path": "fixtures/fill-time-v3.cjs",
+      "sha256": "06f2305a1ce0cc3f9eaeb270d880e9f166ae3d5c1c2d1a74ab70ef93213beb04",
+      "bytes": 9699
+    },
+    {
+      "path": "fixtures/fill-time-v4.cjs",
+      "sha256": "8d972f8530ad803a6fca2f568c39cb39a5d2456e6e5be69c2e8ef3be642212a8",
+      "bytes": 9734
+    },
+    {
+      "path": "fixtures/pinned-source-v1.json",
+      "sha256": "8371ba8cb6b6d1381f1f61eb3330a7d582b1932cc060d5c0372d814424502039",
+      "bytes": 1976712
+    },
+    {
+      "path": "fixtures/run-pinned-v1.py",
+      "sha256": "41778fc9bba79e0daad8838780046c195421180ebf4b469c3d2eafe2180ee7b5",
+      "bytes": 2701
+    },
+    {
+      "path": "fixtures/run-pinned-v2.py",
+      "sha256": "234e5e0b469ebf3f572f756a1aa22151b6f15444ed7f76f143a778e9e4d49cac",
+      "bytes": 2701
+    },
+    {
+      "path": "fixtures/run-pinned-v3.py",
+      "sha256": "c7429fcb52f6a7e632ef99196153f420e46e715af5f77b165e70b2dde693247c",
+      "bytes": 2701
+    },
+    {
+      "path": "fixtures/run-pinned-v4.py",
+      "sha256": "77345d0c567406f266b89e29d85c47c48cf87fcc2b8f60a191b9d3a30ccf3e91",
+      "bytes": 2701
+    },
+    {
+      "path": "fixtures/synthetic-candles-v2.json",
+      "sha256": "7ea5421a51d4689eca036ee05fe5b50d09a998c706eda45926617b1efb5ebe82",
+      "bytes": 87
+    },
+    {
+      "path": "run-1/COMMAND.json",
+      "sha256": "9ab9ccc9c69f2afcb5bf85907d510fb04e54f78b164e4962b726e922c61e4a64",
+      "bytes": 1643
+    },
+    {
+      "path": "run-1/STATUS.json",
+      "sha256": "e0d5a8631e2b21b7c8cdec2ab3195c5308b904fe933727071c487685fff34018",
+      "bytes": 1956
+    },
+    {
+      "path": "run-1/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "run-1/stdout.log",
+      "sha256": "168abfa3aeefe84b2cd37748ea0c660120ccc87512b2f04726a50e586ec1f007",
+      "bytes": 1246
+    },
+    {
+      "path": "run-2/COMMAND.json",
+      "sha256": "887510155cf6a2bbb3f8eeb11e1d34e84696c26d530f3301cd1e77a7f91693bb",
+      "bytes": 2470
+    },
+    {
+      "path": "run-2/STATUS.json",
+      "sha256": "cec66b4a40ba84f01ce9665ff3506d8e4f202747224a07cfa6a9a0516a9f6daf",
+      "bytes": 2783
+    },
+    {
+      "path": "run-2/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "run-2/stdout.log",
+      "sha256": "d267735d75bdba5ad55cff41ab5e34fd3c28c639404b9504000fff148fe22a8a",
+      "bytes": 1125
+    },
+    {
+      "path": "run-3/COMMAND.json",
+      "sha256": "e19117d0c920d18663dc065aa35af6400e18c1be0fcf768bf353645293c1812d",
+      "bytes": 2470
+    },
+    {
+      "path": "run-3/STATUS.json",
+      "sha256": "1e579d32a5dd7afcd5d7a2ef169d8680f6a17aa0fe3b7a3f49d428b682405d4f",
+      "bytes": 2783
+    },
+    {
+      "path": "run-3/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "run-3/stdout.log",
+      "sha256": "e5efa6a649e578e712151a1d638fc945218dc45b9192c56f9361072180b8aada",
+      "bytes": 1613
+    },
+    {
+      "path": "run-4/COMMAND.json",
+      "sha256": "05424f1e4fcd549ea02e4c6e8e5ff0befd82a18527d2259dd1c67f1e69ad3ea6",
+      "bytes": 2470
+    },
+    {
+      "path": "run-4/OBSERVATIONS.json",
+      "sha256": "b255d39cac0bcbefd3d3fd26d74203472b89dd2dd2362e7d6a7d9be5b8d0e0ba",
+      "bytes": 81270
+    },
+    {
+      "path": "run-4/STATUS.json",
+      "sha256": "4d96cae7486ee8ed940a5fcdde02b30cf2d0a95f30ec0778fd728bf117683928",
+      "bytes": 2784
+    },
+    {
+      "path": "run-4/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "run-4/stdout.log",
+      "sha256": "1d1e70f2fd5e0973d988f6669b7b3240e33b07f1b60221b9e6f91f325a9d755c",
+      "bytes": 62453
+    }
+  ],
+  "parentMutationNotice": {
+    "source": "Parent message after report and probes",
+    "reportedAt": "2026-12-01T09:49:54Z",
+    "description": "Parent applied/staged reviewed StateManager candidate bytes. Worktree retained inherited strategyStopLossPercent serialization hunk excluded from staging. This reviewer did not perform that mutation. Earlier manifest workspace hashes remain observations at their capture time; review pin unchanged."
+  }
+}

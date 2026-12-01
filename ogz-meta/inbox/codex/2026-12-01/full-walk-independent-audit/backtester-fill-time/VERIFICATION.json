@@ -1,0 +1,2899 @@
+{
+  "base": {
+    "nativeExitCode": 0,
+    "rowsCompared": 71,
+    "directions": [
+      "long",
+      "short"
+    ],
+    "timeMismatches": 71,
+    "stateOnlyCloses": 1,
+    "netPnl": -184.29683521868594,
+    "stateRealizedPnl": -187.59177317374753,
+    "activeTrades": 0,
+    "checks": [
+      {
+        "direction": "long",
+        "entryTime": "2026-11-02T19:15:00.000Z",
+        "exitTime": "2026-11-02T19:45:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-02T20:00:00.000Z",
+        "exitTime": "2026-11-02T20:30:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-02T20:45:00.000Z",
+        "exitTime": "2026-11-03T14:30:00.000Z",
+        "holdMs": 63900000,
+        "exitReason": "max_hold_loser",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-03T14:45:00.000Z",
+        "exitTime": "2026-11-03T15:15:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-03T15:30:00.000Z",
+        "exitTime": "2026-11-03T16:15:00.000Z",
+        "holdMs": 2700000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-03T16:30:00.000Z",
+        "exitTime": "2026-11-03T19:00:00.000Z",
+        "holdMs": 9000000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-03T19:15:00.000Z",
+        "exitTime": "2026-11-03T19:45:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-03T20:00:00.000Z",
+        "exitTime": "2026-11-03T20:30:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-03T20:45:00.000Z",
+        "exitTime": "2026-11-04T14:30:00.000Z",
+        "holdMs": 63900000,
+        "exitReason": "max_hold_loser",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-04T14:45:00.000Z",
+        "exitTime": "2026-11-04T15:15:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-04T15:30:00.000Z",
+        "exitTime": "2026-11-04T16:15:00.000Z",
+        "holdMs": 2700000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-04T16:30:00.000Z",
+        "exitTime": "2026-11-04T18:45:00.000Z",
+        "holdMs": 8100000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-04T19:00:00.000Z",
+        "exitTime": "2026-11-04T19:30:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-04T19:45:00.000Z",
+        "exitTime": "2026-11-04T20:15:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-04T20:30:00.000Z",
+        "exitTime": "2026-11-05T14:30:00.000Z",
+        "holdMs": 64800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-05T14:45:00.000Z",
+        "exitTime": "2026-11-05T15:15:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-05T15:30:00.000Z",
+        "exitTime": "2026-11-05T16:15:00.000Z",
+        "holdMs": 2700000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-05T16:30:00.000Z",
+        "exitTime": "2026-11-05T18:15:00.000Z",
+        "holdMs": 6300000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-05T18:30:00.000Z",
+        "exitTime": "2026-11-05T19:00:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-05T19:15:00.000Z",
+        "exitTime": "2026-11-05T19:45:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-05T20:00:00.000Z",
+        "exitTime": "2026-11-05T20:30:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-05T20:45:00.000Z",
+        "exitTime": "2026-11-06T14:30:00.000Z",
+        "holdMs": 63900000,
+        "exitReason": "max_hold_loser",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-06T14:45:00.000Z",
+        "exitTime": "2026-11-06T15:15:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-06T15:30:00.000Z",
+        "exitTime": "2026-11-06T16:45:00.000Z",
+        "holdMs": 4500000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-06T17:00:00.000Z",
+        "exitTime": "2026-11-06T18:15:00.000Z",
+        "holdMs": 4500000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-06T18:30:00.000Z",
+        "exitTime": "2026-11-06T19:00:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-06T19:15:00.000Z",
+        "exitTime": "2026-11-06T19:45:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-06T20:00:00.000Z",
+        "exitTime": "2026-11-06T20:30:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-06T20:45:00.000Z",
+        "exitTime": "2026-11-09T14:30:00.000Z",
+        "holdMs": 236700000,
+        "exitReason": "max_hold_loser",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-09T14:45:00.000Z",
+        "exitTime": "2026-11-09T15:30:00.000Z",
+        "holdMs": 2700000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-09T15:45:00.000Z",
+        "exitTime": "2026-11-09T18:00:00.000Z",
+        "holdMs": 8100000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-09T18:15:00.000Z",
+        "exitTime": "2026-11-09T18:45:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-09T19:00:00.000Z",
+        "exitTime": "2026-11-09T19:30:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-09T19:45:00.000Z",
+        "exitTime": "2026-11-09T20:15:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-09T20:30:00.000Z",
+        "exitTime": "2026-11-10T14:30:00.000Z",
+        "holdMs": 64800000,
+        "exitReason": "max_hold_winner",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-10T14:45:00.000Z",
+        "exitTime": "2026-11-10T15:30:00.000Z",
+        "holdMs": 2700000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-10T15:45:00.000Z",
+        "exitTime": "2026-11-10T18:00:00.000Z",
+        "holdMs": 8100000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-10T18:15:00.000Z",
+        "exitTime": "2026-11-10T18:45:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-10T19:00:00.000Z",
+        "exitTime": "2026-11-10T19:30:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-10T19:45:00.000Z",
+        "exitTime": "2026-11-10T20:15:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-10T20:30:00.000Z",
+        "exitTime": "2026-11-11T14:30:00.000Z",
+        "holdMs": 64800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-11T14:45:00.000Z",
+        "exitTime": "2026-11-11T15:45:00.000Z",
+        "holdMs": 3600000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-11T16:00:00.000Z",
+        "exitTime": "2026-11-11T17:15:00.000Z",
+        "holdMs": 4500000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-11T17:30:00.000Z",
+        "exitTime": "2026-11-11T18:00:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-11T18:15:00.000Z",
+        "exitTime": "2026-11-11T18:45:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-11T19:00:00.000Z",
+        "exitTime": "2026-11-11T19:30:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-11T19:45:00.000Z",
+        "exitTime": "2026-11-11T20:15:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-11T20:30:00.000Z",
+        "exitTime": "2026-11-12T14:30:00.000Z",
+        "holdMs": 64800000,
+        "exitReason": "max_hold_loser",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-12T14:45:00.000Z",
+        "exitTime": "2026-11-12T17:45:00.000Z",
+        "holdMs": 10800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-12T18:00:00.000Z",
+        "exitTime": "2026-11-12T18:30:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-12T18:45:00.000Z",
+        "exitTime": "2026-11-12T19:15:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-12T19:30:00.000Z",
+        "exitTime": "2026-11-12T20:00:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-12T20:15:00.000Z",
+        "exitTime": "2026-11-12T20:45:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-13T14:30:00.000Z",
+        "exitTime": "2026-11-13T17:30:00.000Z",
+        "holdMs": 10800000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-13T17:45:00.000Z",
+        "exitTime": "2026-11-13T18:15:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-13T18:30:00.000Z",
+        "exitTime": "2026-11-13T19:00:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-13T19:15:00.000Z",
+        "exitTime": "2026-11-13T19:45:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-13T20:00:00.000Z",
+        "exitTime": "2026-11-13T20:45:00.000Z",
+        "holdMs": 2700000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-16T14:30:00.000Z",
+        "exitTime": "2026-11-16T17:15:00.000Z",
+        "holdMs": 9900000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-16T17:30:00.000Z",
+        "exitTime": "2026-11-16T18:00:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-16T18:15:00.000Z",
+        "exitTime": "2026-11-16T18:45:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-16T19:00:00.000Z",
+        "exitTime": "2026-11-16T19:30:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-16T19:45:00.000Z",
+        "exitTime": "2026-11-16T20:15:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-16T20:30:00.000Z",
+        "exitTime": "2026-11-17T14:30:00.000Z",
+        "holdMs": 64800000,
+        "exitReason": "max_hold_loser",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-17T14:45:00.000Z",
+        "exitTime": "2026-11-17T16:30:00.000Z",
+        "holdMs": 6300000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-17T16:45:00.000Z",
+        "exitTime": "2026-11-17T17:15:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-17T17:30:00.000Z",
+        "exitTime": "2026-11-17T18:00:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-17T18:15:00.000Z",
+        "exitTime": "2026-11-17T18:45:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-17T19:00:00.000Z",
+        "exitTime": "2026-11-17T19:30:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-17T19:45:00.000Z",
+        "exitTime": "2026-11-17T20:30:00.000Z",
+        "holdMs": 2700000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": false
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-17T20:45:00.000Z",
+        "exitTime": "2026-11-18T14:30:00.000Z",
+        "holdMs": 63900000,
+        "exitReason": "max_hold_loser",
+        "timeFieldsAgree": false
+      }
+    ],
+    "mismatches": [
+      {
+        "tradeId": "SIM_1796116972979_d3jkyz",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1793648700000,
+        "actual": {
+          "closedAt": 1796116973053,
+          "outcome.exitTime": 1796116973053,
+          "exit.timestamp": 1796116973053
+        }
+      },
+      {
+        "tradeId": "SIM_1796116973078_vw01r3",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1793651400000,
+        "actual": {
+          "closedAt": 1796116973106,
+          "outcome.exitTime": 1796116973106,
+          "exit.timestamp": 1796116973106
+        }
+      },
+      {
+        "tradeId": "SIM_1796116973117_xe5i1d",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1793716200000,
+        "actual": {
+          "closedAt": 1796116973132,
+          "outcome.exitTime": 1796116973132,
+          "exit.timestamp": 1796116973132
+        }
+      },
+      {
+        "tradeId": "SIM_1796116973149_7i23w1",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1793718900000,
+        "actual": {
+          "closedAt": 1796116973174,
+          "outcome.exitTime": 1796116973174,
+          "exit.timestamp": 1796116973174
+        }
+      },
+      {
+        "tradeId": "SIM_1796116973184_0kdm99",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1793722500000,
+        "actual": {
+          "closedAt": 1796116973214,
+          "outcome.exitTime": 1796116973214,
+          "exit.timestamp": 1796116973214
+        }
+      },
+      {
+        "tradeId": "SIM_1796116973224_cc3act",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1793732400000,
+        "actual": {
+          "closedAt": 1796116973309,
+          "outcome.exitTime": 1796116973309,
+          "exit.timestamp": 1796116973309
+        }
+      },
+      {
+        "tradeId": "SIM_1796116973319_pxy5hs",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1793735100000,
+        "actual": {
+          "closedAt": 1796116973342,
+          "outcome.exitTime": 1796116973342,
+          "exit.timestamp": 1796116973342
+        }
+      },
+      {
+        "tradeId": "SIM_1796116973352_su1bej",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1793737800000,
+        "actual": {
+          "closedAt": 1796116973373,
+          "outcome.exitTime": 1796116973373,
+          "exit.timestamp": 1796116973373
+        }
+      },
+      {
+        "tradeId": "SIM_1796116973383_lb0za0",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1793802600000,
+        "actual": {
+          "closedAt": 1796116973400,
+          "outcome.exitTime": 1796116973400,
+          "exit.timestamp": 1796116973400
+        }
+      },
+      {
+        "tradeId": "SIM_1796116973417_rxsmlh",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1793805300000,
+        "actual": {
+          "closedAt": 1796116973447,
+          "outcome.exitTime": 1796116973447,
+          "exit.timestamp": 1796116973447
+        }
+      },
+      {
+        "tradeId": "SIM_1796116973458_j4zcp0",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1793808900000,
+        "actual": {
+          "closedAt": 1796116973483,
+          "outcome.exitTime": 1796116973483,
+          "exit.timestamp": 1796116973483
+        }
+      },
+      {
+        "tradeId": "SIM_1796116973494_00q18e",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1793817900000,
+        "actual": {
+          "closedAt": 1796116973580,
+          "outcome.exitTime": 1796116973580,
+          "exit.timestamp": 1796116973580
+        }
+      },
+      {
+        "tradeId": "SIM_1796116973589_3umrdm",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1793820600000,
+        "actual": {
+          "closedAt": 1796116973609,
+          "outcome.exitTime": 1796116973609,
+          "exit.timestamp": 1796116973609
+        }
+      },
+      {
+        "tradeId": "SIM_1796116973618_yudq10",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1793823300000,
+        "actual": {
+          "closedAt": 1796116973636,
+          "outcome.exitTime": 1796116973636,
+          "exit.timestamp": 1796116973636
+        }
+      },
+      {
+        "tradeId": "SIM_1796116973646_aeiw9c",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1793889000000,
+        "actual": {
+          "closedAt": 1796116973666,
+          "outcome.exitTime": 1796116973666,
+          "exit.timestamp": 1796116973666
+        }
+      },
+      {
+        "tradeId": "SIM_1796116973679_xeoj64",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1793891700000,
+        "actual": {
+          "closedAt": 1796116973697,
+          "outcome.exitTime": 1796116973697,
+          "exit.timestamp": 1796116973697
+        }
+      },
+      {
+        "tradeId": "SIM_1796116973706_ywm2ri",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1793895300000,
+        "actual": {
+          "closedAt": 1796116973731,
+          "outcome.exitTime": 1796116973731,
+          "exit.timestamp": 1796116973731
+        }
+      },
+      {
+        "tradeId": "SIM_1796116973739_tdz0sp",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1793902500000,
+        "actual": {
+          "closedAt": 1796116973802,
+          "outcome.exitTime": 1796116973802,
+          "exit.timestamp": 1796116973802
+        }
+      },
+      {
+        "tradeId": "SIM_1796116973814_pamurz",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1793905200000,
+        "actual": {
+          "closedAt": 1796116973837,
+          "outcome.exitTime": 1796116973837,
+          "exit.timestamp": 1796116973837
+        }
+      },
+      {
+        "tradeId": "SIM_1796116973847_auhxa7",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1793907900000,
+        "actual": {
+          "closedAt": 1796116973871,
+          "outcome.exitTime": 1796116973871,
+          "exit.timestamp": 1796116973871
+        }
+      },
+      {
+        "tradeId": "SIM_1796116973881_usr9g3",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1793910600000,
+        "actual": {
+          "closedAt": 1796116973905,
+          "outcome.exitTime": 1796116973905,
+          "exit.timestamp": 1796116973905
+        }
+      },
+      {
+        "tradeId": "SIM_1796116973919_y7u80v",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1793975400000,
+        "actual": {
+          "closedAt": 1796116973934,
+          "outcome.exitTime": 1796116973934,
+          "exit.timestamp": 1796116973934
+        }
+      },
+      {
+        "tradeId": "SIM_1796116973946_84ex8x",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1793978100000,
+        "actual": {
+          "closedAt": 1796116973968,
+          "outcome.exitTime": 1796116973968,
+          "exit.timestamp": 1796116973968
+        }
+      },
+      {
+        "tradeId": "SIM_1796116973979_fqptbf",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1793983500000,
+        "actual": {
+          "closedAt": 1796116974031,
+          "outcome.exitTime": 1796116974031,
+          "exit.timestamp": 1796116974031
+        }
+      },
+      {
+        "tradeId": "SIM_1796116974042_k1i7gh",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1793988900000,
+        "actual": {
+          "closedAt": 1796116974091,
+          "outcome.exitTime": 1796116974091,
+          "exit.timestamp": 1796116974091
+        }
+      },
+      {
+        "tradeId": "SIM_1796116974103_lzp3qm",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1793991600000,
+        "actual": {
+          "closedAt": 1796116974129,
+          "outcome.exitTime": 1796116974129,
+          "exit.timestamp": 1796116974129
+        }
+      },
+      {
+        "tradeId": "SIM_1796116974142_0t1m82",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1793994300000,
+        "actual": {
+          "closedAt": 1796116974170,
+          "outcome.exitTime": 1796116974170,
+          "exit.timestamp": 1796116974170
+        }
+      },
+      {
+        "tradeId": "SIM_1796116974184_xn3wja",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1793997000000,
+        "actual": {
+          "closedAt": 1796116974207,
+          "outcome.exitTime": 1796116974207,
+          "exit.timestamp": 1796116974207
+        }
+      },
+      {
+        "tradeId": "SIM_1796116974216_h0eh5n",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794234600000,
+        "actual": {
+          "closedAt": 1796116974229,
+          "outcome.exitTime": 1796116974229,
+          "exit.timestamp": 1796116974229
+        }
+      },
+      {
+        "tradeId": "SIM_1796116974238_1bqv00",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794238200000,
+        "actual": {
+          "closedAt": 1796116974273,
+          "outcome.exitTime": 1796116974273,
+          "exit.timestamp": 1796116974273
+        }
+      },
+      {
+        "tradeId": "SIM_1796116974284_prwpet",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794247200000,
+        "actual": {
+          "closedAt": 1796116974380,
+          "outcome.exitTime": 1796116974380,
+          "exit.timestamp": 1796116974380
+        }
+      },
+      {
+        "tradeId": "SIM_1796116974395_hqd04z",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794249900000,
+        "actual": {
+          "closedAt": 1796116974413,
+          "outcome.exitTime": 1796116974413,
+          "exit.timestamp": 1796116974413
+        }
+      },
+      {
+        "tradeId": "SIM_1796116974421_28hbid",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794252600000,
+        "actual": {
+          "closedAt": 1796116974443,
+          "outcome.exitTime": 1796116974443,
+          "exit.timestamp": 1796116974443
+        }
+      },
+      {
+        "tradeId": "SIM_1796116974453_dmrxq1",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794255300000,
+        "actual": {
+          "closedAt": 1796116974474,
+          "outcome.exitTime": 1796116974474,
+          "exit.timestamp": 1796116974474
+        }
+      },
+      {
+        "tradeId": "SIM_1796116974485_sb6wxp",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794321000000,
+        "actual": {
+          "closedAt": 1796116974509,
+          "outcome.exitTime": 1796116974509,
+          "exit.timestamp": 1796116974509
+        }
+      },
+      {
+        "tradeId": "SIM_1796116974519_4x43d7",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794324600000,
+        "actual": {
+          "closedAt": 1796116974547,
+          "outcome.exitTime": 1796116974547,
+          "exit.timestamp": 1796116974547
+        }
+      },
+      {
+        "tradeId": "SIM_1796116974557_l3szm5",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794333600000,
+        "actual": {
+          "closedAt": 1796116974656,
+          "outcome.exitTime": 1796116974656,
+          "exit.timestamp": 1796116974656
+        }
+      },
+      {
+        "tradeId": "SIM_1796116974668_pqbsw6",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794336300000,
+        "actual": {
+          "closedAt": 1796116974692,
+          "outcome.exitTime": 1796116974692,
+          "exit.timestamp": 1796116974692
+        }
+      },
+      {
+        "tradeId": "SIM_1796116974705_ts82li",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794339000000,
+        "actual": {
+          "closedAt": 1796116974727,
+          "outcome.exitTime": 1796116974727,
+          "exit.timestamp": 1796116974727
+        }
+      },
+      {
+        "tradeId": "SIM_1796116974738_yc01zv",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794341700000,
+        "actual": {
+          "closedAt": 1796116974760,
+          "outcome.exitTime": 1796116974760,
+          "exit.timestamp": 1796116974760
+        }
+      },
+      {
+        "tradeId": "SIM_1796116974771_fxdfz1",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794407400000,
+        "actual": {
+          "closedAt": 1796116974790,
+          "outcome.exitTime": 1796116974790,
+          "exit.timestamp": 1796116974790
+        }
+      },
+      {
+        "tradeId": "SIM_1796116974799_o8xokk",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794411900000,
+        "actual": {
+          "closedAt": 1796116974837,
+          "outcome.exitTime": 1796116974837,
+          "exit.timestamp": 1796116974837
+        }
+      },
+      {
+        "tradeId": "SIM_1796116974846_tdyai6",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794417300000,
+        "actual": {
+          "closedAt": 1796116974893,
+          "outcome.exitTime": 1796116974893,
+          "exit.timestamp": 1796116974893
+        }
+      },
+      {
+        "tradeId": "SIM_1796116974906_aw7zot",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794420000000,
+        "actual": {
+          "closedAt": 1796116974929,
+          "outcome.exitTime": 1796116974929,
+          "exit.timestamp": 1796116974929
+        }
+      },
+      {
+        "tradeId": "SIM_1796116974941_0k11td",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794422700000,
+        "actual": {
+          "closedAt": 1796116974967,
+          "outcome.exitTime": 1796116974967,
+          "exit.timestamp": 1796116974967
+        }
+      },
+      {
+        "tradeId": "SIM_1796116974977_hrbw5a",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794425400000,
+        "actual": {
+          "closedAt": 1796116974999,
+          "outcome.exitTime": 1796116974999,
+          "exit.timestamp": 1796116974999
+        }
+      },
+      {
+        "tradeId": "SIM_1796116975015_mbmn7q",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794428100000,
+        "actual": {
+          "closedAt": 1796116975037,
+          "outcome.exitTime": 1796116975037,
+          "exit.timestamp": 1796116975037
+        }
+      },
+      {
+        "tradeId": "SIM_1796116975049_e708h4",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794493800000,
+        "actual": {
+          "closedAt": 1796116975073,
+          "outcome.exitTime": 1796116975073,
+          "exit.timestamp": 1796116975073
+        }
+      },
+      {
+        "tradeId": "SIM_1796116975085_10ravf",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794505500000,
+        "actual": {
+          "closedAt": 1796116975202,
+          "outcome.exitTime": 1796116975202,
+          "exit.timestamp": 1796116975202
+        }
+      },
+      {
+        "tradeId": "SIM_1796116975220_2q641f",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794508200000,
+        "actual": {
+          "closedAt": 1796116975273,
+          "outcome.exitTime": 1796116975273,
+          "exit.timestamp": 1796116975273
+        }
+      },
+      {
+        "tradeId": "SIM_1796116975297_13ifff",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794510900000,
+        "actual": {
+          "closedAt": 1796116975318,
+          "outcome.exitTime": 1796116975318,
+          "exit.timestamp": 1796116975318
+        }
+      },
+      {
+        "tradeId": "SIM_1796116975329_og7dan",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794513600000,
+        "actual": {
+          "closedAt": 1796116975352,
+          "outcome.exitTime": 1796116975352,
+          "exit.timestamp": 1796116975352
+        }
+      },
+      {
+        "tradeId": "SIM_1796116975363_m9amcv",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794516300000,
+        "actual": {
+          "closedAt": 1796116975388,
+          "outcome.exitTime": 1796116975388,
+          "exit.timestamp": 1796116975388
+        }
+      },
+      {
+        "tradeId": "SIM_1796116975402_306alh",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794591000000,
+        "actual": {
+          "closedAt": 1796116975524,
+          "outcome.exitTime": 1796116975524,
+          "exit.timestamp": 1796116975524
+        }
+      },
+      {
+        "tradeId": "SIM_1796116975538_n4mdj9",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794593700000,
+        "actual": {
+          "closedAt": 1796116975570,
+          "outcome.exitTime": 1796116975570,
+          "exit.timestamp": 1796116975570
+        }
+      },
+      {
+        "tradeId": "SIM_1796116975585_sz2z9s",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794596400000,
+        "actual": {
+          "closedAt": 1796116975618,
+          "outcome.exitTime": 1796116975618,
+          "exit.timestamp": 1796116975618
+        }
+      },
+      {
+        "tradeId": "SIM_1796116975632_in4s0d",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794599100000,
+        "actual": {
+          "closedAt": 1796116975664,
+          "outcome.exitTime": 1796116975664,
+          "exit.timestamp": 1796116975664
+        }
+      },
+      {
+        "tradeId": "SIM_1796116975674_18k0yq",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794602700000,
+        "actual": {
+          "closedAt": 1796116975705,
+          "outcome.exitTime": 1796116975705,
+          "exit.timestamp": 1796116975705
+        }
+      },
+      {
+        "tradeId": "SIM_1796116975721_yhhyq2",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794849300000,
+        "actual": {
+          "closedAt": 1796116975822,
+          "outcome.exitTime": 1796116975822,
+          "exit.timestamp": 1796116975822
+        }
+      },
+      {
+        "tradeId": "SIM_1796116975834_gsmedx",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794852000000,
+        "actual": {
+          "closedAt": 1796116975857,
+          "outcome.exitTime": 1796116975857,
+          "exit.timestamp": 1796116975857
+        }
+      },
+      {
+        "tradeId": "SIM_1796116975867_xdiqhs",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794854700000,
+        "actual": {
+          "closedAt": 1796116975890,
+          "outcome.exitTime": 1796116975890,
+          "exit.timestamp": 1796116975890
+        }
+      },
+      {
+        "tradeId": "SIM_1796116975901_hkis6y",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794857400000,
+        "actual": {
+          "closedAt": 1796116975920,
+          "outcome.exitTime": 1796116975920,
+          "exit.timestamp": 1796116975920
+        }
+      },
+      {
+        "tradeId": "SIM_1796116975931_a1an8q",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794860100000,
+        "actual": {
+          "closedAt": 1796116975956,
+          "outcome.exitTime": 1796116975956,
+          "exit.timestamp": 1796116975956
+        }
+      },
+      {
+        "tradeId": "SIM_1796116975966_xfq3z2",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794925800000,
+        "actual": {
+          "closedAt": 1796116975990,
+          "outcome.exitTime": 1796116975990,
+          "exit.timestamp": 1796116975990
+        }
+      },
+      {
+        "tradeId": "SIM_1796116976004_n6qmev",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794933000000,
+        "actual": {
+          "closedAt": 1796116976076,
+          "outcome.exitTime": 1796116976076,
+          "exit.timestamp": 1796116976076
+        }
+      },
+      {
+        "tradeId": "SIM_1796116976088_66wpjy",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794935700000,
+        "actual": {
+          "closedAt": 1796116976114,
+          "outcome.exitTime": 1796116976114,
+          "exit.timestamp": 1796116976114
+        }
+      },
+      {
+        "tradeId": "SIM_1796116976131_45q6rj",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794938400000,
+        "actual": {
+          "closedAt": 1796116976162,
+          "outcome.exitTime": 1796116976162,
+          "exit.timestamp": 1796116976162
+        }
+      },
+      {
+        "tradeId": "SIM_1796116976176_yum0yg",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794941100000,
+        "actual": {
+          "closedAt": 1796116976210,
+          "outcome.exitTime": 1796116976210,
+          "exit.timestamp": 1796116976210
+        }
+      },
+      {
+        "tradeId": "SIM_1796116976225_fqko1y",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794943800000,
+        "actual": {
+          "closedAt": 1796116976261,
+          "outcome.exitTime": 1796116976261,
+          "exit.timestamp": 1796116976261
+        }
+      },
+      {
+        "tradeId": "SIM_1796116976275_eb2tr5",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1794947400000,
+        "actual": {
+          "closedAt": 1796116976322,
+          "outcome.exitTime": 1796116976322,
+          "exit.timestamp": 1796116976322
+        }
+      },
+      {
+        "tradeId": "SIM_1796116976337_52prqv",
+        "fields": [
+          "closedAt",
+          "outcome.exitTime",
+          "exit.timestamp",
+          "closed.holdMs",
+          "outcome.holdTimeMs"
+        ],
+        "expectedExitTime": 1795012200000,
+        "actual": {
+          "closedAt": 1796116976358,
+          "outcome.exitTime": 1796116976358,
+          "exit.timestamp": 1796116976358
+        }
+      }
+    ]
+  },
+  "clock-only": {
+    "nativeExitCode": 0,
+    "rowsCompared": 71,
+    "directions": [
+      "long",
+      "short"
+    ],
+    "timeMismatches": 0,
+    "stateOnlyCloses": 1,
+    "netPnl": -184.29683521868594,
+    "stateRealizedPnl": -187.59177317374753,
+    "activeTrades": 0,
+    "checks": [
+      {
+        "direction": "long",
+        "entryTime": "2026-11-02T19:15:00.000Z",
+        "exitTime": "2026-11-02T19:45:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-02T20:00:00.000Z",
+        "exitTime": "2026-11-02T20:30:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-02T20:45:00.000Z",
+        "exitTime": "2026-11-03T14:30:00.000Z",
+        "holdMs": 63900000,
+        "exitReason": "max_hold_loser",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-03T14:45:00.000Z",
+        "exitTime": "2026-11-03T15:15:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-03T15:30:00.000Z",
+        "exitTime": "2026-11-03T16:15:00.000Z",
+        "holdMs": 2700000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-03T16:30:00.000Z",
+        "exitTime": "2026-11-03T19:00:00.000Z",
+        "holdMs": 9000000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-03T19:15:00.000Z",
+        "exitTime": "2026-11-03T19:45:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-03T20:00:00.000Z",
+        "exitTime": "2026-11-03T20:30:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-03T20:45:00.000Z",
+        "exitTime": "2026-11-04T14:30:00.000Z",
+        "holdMs": 63900000,
+        "exitReason": "max_hold_loser",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-04T14:45:00.000Z",
+        "exitTime": "2026-11-04T15:15:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-04T15:30:00.000Z",
+        "exitTime": "2026-11-04T16:15:00.000Z",
+        "holdMs": 2700000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-04T16:30:00.000Z",
+        "exitTime": "2026-11-04T18:45:00.000Z",
+        "holdMs": 8100000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-04T19:00:00.000Z",
+        "exitTime": "2026-11-04T19:30:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-04T19:45:00.000Z",
+        "exitTime": "2026-11-04T20:15:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-04T20:30:00.000Z",
+        "exitTime": "2026-11-05T14:30:00.000Z",
+        "holdMs": 64800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-05T14:45:00.000Z",
+        "exitTime": "2026-11-05T15:15:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-05T15:30:00.000Z",
+        "exitTime": "2026-11-05T16:15:00.000Z",
+        "holdMs": 2700000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-05T16:30:00.000Z",
+        "exitTime": "2026-11-05T18:15:00.000Z",
+        "holdMs": 6300000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-05T18:30:00.000Z",
+        "exitTime": "2026-11-05T19:00:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-05T19:15:00.000Z",
+        "exitTime": "2026-11-05T19:45:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-05T20:00:00.000Z",
+        "exitTime": "2026-11-05T20:30:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-05T20:45:00.000Z",
+        "exitTime": "2026-11-06T14:30:00.000Z",
+        "holdMs": 63900000,
+        "exitReason": "max_hold_loser",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-06T14:45:00.000Z",
+        "exitTime": "2026-11-06T15:15:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-06T15:30:00.000Z",
+        "exitTime": "2026-11-06T16:45:00.000Z",
+        "holdMs": 4500000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-06T17:00:00.000Z",
+        "exitTime": "2026-11-06T18:15:00.000Z",
+        "holdMs": 4500000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-06T18:30:00.000Z",
+        "exitTime": "2026-11-06T19:00:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-06T19:15:00.000Z",
+        "exitTime": "2026-11-06T19:45:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-06T20:00:00.000Z",
+        "exitTime": "2026-11-06T20:30:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-06T20:45:00.000Z",
+        "exitTime": "2026-11-09T14:30:00.000Z",
+        "holdMs": 236700000,
+        "exitReason": "max_hold_loser",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-09T14:45:00.000Z",
+        "exitTime": "2026-11-09T15:30:00.000Z",
+        "holdMs": 2700000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-09T15:45:00.000Z",
+        "exitTime": "2026-11-09T18:00:00.000Z",
+        "holdMs": 8100000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-09T18:15:00.000Z",
+        "exitTime": "2026-11-09T18:45:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-09T19:00:00.000Z",
+        "exitTime": "2026-11-09T19:30:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-09T19:45:00.000Z",
+        "exitTime": "2026-11-09T20:15:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-09T20:30:00.000Z",
+        "exitTime": "2026-11-10T14:30:00.000Z",
+        "holdMs": 64800000,
+        "exitReason": "max_hold_winner",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-10T14:45:00.000Z",
+        "exitTime": "2026-11-10T15:30:00.000Z",
+        "holdMs": 2700000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-10T15:45:00.000Z",
+        "exitTime": "2026-11-10T18:00:00.000Z",
+        "holdMs": 8100000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-10T18:15:00.000Z",
+        "exitTime": "2026-11-10T18:45:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-10T19:00:00.000Z",
+        "exitTime": "2026-11-10T19:30:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-10T19:45:00.000Z",
+        "exitTime": "2026-11-10T20:15:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-10T20:30:00.000Z",
+        "exitTime": "2026-11-11T14:30:00.000Z",
+        "holdMs": 64800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-11T14:45:00.000Z",
+        "exitTime": "2026-11-11T15:45:00.000Z",
+        "holdMs": 3600000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-11T16:00:00.000Z",
+        "exitTime": "2026-11-11T17:15:00.000Z",
+        "holdMs": 4500000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-11T17:30:00.000Z",
+        "exitTime": "2026-11-11T18:00:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-11T18:15:00.000Z",
+        "exitTime": "2026-11-11T18:45:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-11T19:00:00.000Z",
+        "exitTime": "2026-11-11T19:30:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-11T19:45:00.000Z",
+        "exitTime": "2026-11-11T20:15:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-11T20:30:00.000Z",
+        "exitTime": "2026-11-12T14:30:00.000Z",
+        "holdMs": 64800000,
+        "exitReason": "max_hold_loser",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-12T14:45:00.000Z",
+        "exitTime": "2026-11-12T17:45:00.000Z",
+        "holdMs": 10800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-12T18:00:00.000Z",
+        "exitTime": "2026-11-12T18:30:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-12T18:45:00.000Z",
+        "exitTime": "2026-11-12T19:15:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-12T19:30:00.000Z",
+        "exitTime": "2026-11-12T20:00:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-12T20:15:00.000Z",
+        "exitTime": "2026-11-12T20:45:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-13T14:30:00.000Z",
+        "exitTime": "2026-11-13T17:30:00.000Z",
+        "holdMs": 10800000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-13T17:45:00.000Z",
+        "exitTime": "2026-11-13T18:15:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-13T18:30:00.000Z",
+        "exitTime": "2026-11-13T19:00:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-13T19:15:00.000Z",
+        "exitTime": "2026-11-13T19:45:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-13T20:00:00.000Z",
+        "exitTime": "2026-11-13T20:45:00.000Z",
+        "holdMs": 2700000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-16T14:30:00.000Z",
+        "exitTime": "2026-11-16T17:15:00.000Z",
+        "holdMs": 9900000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-16T17:30:00.000Z",
+        "exitTime": "2026-11-16T18:00:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-16T18:15:00.000Z",
+        "exitTime": "2026-11-16T18:45:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-16T19:00:00.000Z",
+        "exitTime": "2026-11-16T19:30:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-16T19:45:00.000Z",
+        "exitTime": "2026-11-16T20:15:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-16T20:30:00.000Z",
+        "exitTime": "2026-11-17T14:30:00.000Z",
+        "holdMs": 64800000,
+        "exitReason": "max_hold_loser",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-17T14:45:00.000Z",
+        "exitTime": "2026-11-17T16:30:00.000Z",
+        "holdMs": 6300000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-17T16:45:00.000Z",
+        "exitTime": "2026-11-17T17:15:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-17T17:30:00.000Z",
+        "exitTime": "2026-11-17T18:00:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-17T18:15:00.000Z",
+        "exitTime": "2026-11-17T18:45:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-17T19:00:00.000Z",
+        "exitTime": "2026-11-17T19:30:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-17T19:45:00.000Z",
+        "exitTime": "2026-11-17T20:30:00.000Z",
+        "holdMs": 2700000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-17T20:45:00.000Z",
+        "exitTime": "2026-11-18T14:30:00.000Z",
+        "holdMs": 63900000,
+        "exitReason": "max_hold_loser",
+        "timeFieldsAgree": true
+      }
+    ],
+    "mismatches": []
+  },
+  "terminal-and-clock": {
+    "nativeExitCode": 0,
+    "rowsCompared": 72,
+    "directions": [
+      "long",
+      "short"
+    ],
+    "timeMismatches": 0,
+    "stateOnlyCloses": 0,
+    "netPnl": -187.70822182171582,
+    "stateRealizedPnl": -187.708221821716,
+    "activeTrades": 0,
+    "checks": [
+      {
+        "direction": "long",
+        "entryTime": "2026-11-02T19:15:00.000Z",
+        "exitTime": "2026-11-02T19:45:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-02T20:00:00.000Z",
+        "exitTime": "2026-11-02T20:30:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-02T20:45:00.000Z",
+        "exitTime": "2026-11-03T14:30:00.000Z",
+        "holdMs": 63900000,
+        "exitReason": "max_hold_loser",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-03T14:45:00.000Z",
+        "exitTime": "2026-11-03T15:15:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-03T15:30:00.000Z",
+        "exitTime": "2026-11-03T16:15:00.000Z",
+        "holdMs": 2700000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-03T16:30:00.000Z",
+        "exitTime": "2026-11-03T19:00:00.000Z",
+        "holdMs": 9000000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-03T19:15:00.000Z",
+        "exitTime": "2026-11-03T19:45:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-03T20:00:00.000Z",
+        "exitTime": "2026-11-03T20:30:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-03T20:45:00.000Z",
+        "exitTime": "2026-11-04T14:30:00.000Z",
+        "holdMs": 63900000,
+        "exitReason": "max_hold_loser",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-04T14:45:00.000Z",
+        "exitTime": "2026-11-04T15:15:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-04T15:30:00.000Z",
+        "exitTime": "2026-11-04T16:15:00.000Z",
+        "holdMs": 2700000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-04T16:30:00.000Z",
+        "exitTime": "2026-11-04T18:45:00.000Z",
+        "holdMs": 8100000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-04T19:00:00.000Z",
+        "exitTime": "2026-11-04T19:30:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-04T19:45:00.000Z",
+        "exitTime": "2026-11-04T20:15:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-04T20:30:00.000Z",
+        "exitTime": "2026-11-05T14:30:00.000Z",
+        "holdMs": 64800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-05T14:45:00.000Z",
+        "exitTime": "2026-11-05T15:15:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-05T15:30:00.000Z",
+        "exitTime": "2026-11-05T16:15:00.000Z",
+        "holdMs": 2700000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-05T16:30:00.000Z",
+        "exitTime": "2026-11-05T18:15:00.000Z",
+        "holdMs": 6300000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-05T18:30:00.000Z",
+        "exitTime": "2026-11-05T19:00:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-05T19:15:00.000Z",
+        "exitTime": "2026-11-05T19:45:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-05T20:00:00.000Z",
+        "exitTime": "2026-11-05T20:30:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-05T20:45:00.000Z",
+        "exitTime": "2026-11-06T14:30:00.000Z",
+        "holdMs": 63900000,
+        "exitReason": "max_hold_loser",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-06T14:45:00.000Z",
+        "exitTime": "2026-11-06T15:15:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-06T15:30:00.000Z",
+        "exitTime": "2026-11-06T16:45:00.000Z",
+        "holdMs": 4500000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-06T17:00:00.000Z",
+        "exitTime": "2026-11-06T18:15:00.000Z",
+        "holdMs": 4500000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-06T18:30:00.000Z",
+        "exitTime": "2026-11-06T19:00:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-06T19:15:00.000Z",
+        "exitTime": "2026-11-06T19:45:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-06T20:00:00.000Z",
+        "exitTime": "2026-11-06T20:30:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-06T20:45:00.000Z",
+        "exitTime": "2026-11-09T14:30:00.000Z",
+        "holdMs": 236700000,
+        "exitReason": "max_hold_loser",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-09T14:45:00.000Z",
+        "exitTime": "2026-11-09T15:30:00.000Z",
+        "holdMs": 2700000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-09T15:45:00.000Z",
+        "exitTime": "2026-11-09T18:00:00.000Z",
+        "holdMs": 8100000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-09T18:15:00.000Z",
+        "exitTime": "2026-11-09T18:45:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-09T19:00:00.000Z",
+        "exitTime": "2026-11-09T19:30:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-09T19:45:00.000Z",
+        "exitTime": "2026-11-09T20:15:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-09T20:30:00.000Z",
+        "exitTime": "2026-11-10T14:30:00.000Z",
+        "holdMs": 64800000,
+        "exitReason": "max_hold_winner",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-10T14:45:00.000Z",
+        "exitTime": "2026-11-10T15:30:00.000Z",
+        "holdMs": 2700000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-10T15:45:00.000Z",
+        "exitTime": "2026-11-10T18:00:00.000Z",
+        "holdMs": 8100000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-10T18:15:00.000Z",
+        "exitTime": "2026-11-10T18:45:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-10T19:00:00.000Z",
+        "exitTime": "2026-11-10T19:30:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-10T19:45:00.000Z",
+        "exitTime": "2026-11-10T20:15:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-10T20:30:00.000Z",
+        "exitTime": "2026-11-11T14:30:00.000Z",
+        "holdMs": 64800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-11T14:45:00.000Z",
+        "exitTime": "2026-11-11T15:45:00.000Z",
+        "holdMs": 3600000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-11T16:00:00.000Z",
+        "exitTime": "2026-11-11T17:15:00.000Z",
+        "holdMs": 4500000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-11T17:30:00.000Z",
+        "exitTime": "2026-11-11T18:00:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-11T18:15:00.000Z",
+        "exitTime": "2026-11-11T18:45:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-11T19:00:00.000Z",
+        "exitTime": "2026-11-11T19:30:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-11T19:45:00.000Z",
+        "exitTime": "2026-11-11T20:15:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-11T20:30:00.000Z",
+        "exitTime": "2026-11-12T14:30:00.000Z",
+        "holdMs": 64800000,
+        "exitReason": "max_hold_loser",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-12T14:45:00.000Z",
+        "exitTime": "2026-11-12T17:45:00.000Z",
+        "holdMs": 10800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-12T18:00:00.000Z",
+        "exitTime": "2026-11-12T18:30:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-12T18:45:00.000Z",
+        "exitTime": "2026-11-12T19:15:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-12T19:30:00.000Z",
+        "exitTime": "2026-11-12T20:00:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-12T20:15:00.000Z",
+        "exitTime": "2026-11-12T20:45:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-13T14:30:00.000Z",
+        "exitTime": "2026-11-13T17:30:00.000Z",
+        "holdMs": 10800000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-13T17:45:00.000Z",
+        "exitTime": "2026-11-13T18:15:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-13T18:30:00.000Z",
+        "exitTime": "2026-11-13T19:00:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-13T19:15:00.000Z",
+        "exitTime": "2026-11-13T19:45:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-13T20:00:00.000Z",
+        "exitTime": "2026-11-13T20:45:00.000Z",
+        "holdMs": 2700000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-16T14:30:00.000Z",
+        "exitTime": "2026-11-16T17:15:00.000Z",
+        "holdMs": 9900000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-16T17:30:00.000Z",
+        "exitTime": "2026-11-16T18:00:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-16T18:15:00.000Z",
+        "exitTime": "2026-11-16T18:45:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-16T19:00:00.000Z",
+        "exitTime": "2026-11-16T19:30:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-16T19:45:00.000Z",
+        "exitTime": "2026-11-16T20:15:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-16T20:30:00.000Z",
+        "exitTime": "2026-11-17T14:30:00.000Z",
+        "holdMs": 64800000,
+        "exitReason": "max_hold_loser",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-17T14:45:00.000Z",
+        "exitTime": "2026-11-17T16:30:00.000Z",
+        "holdMs": 6300000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-17T16:45:00.000Z",
+        "exitTime": "2026-11-17T17:15:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "short",
+        "entryTime": "2026-11-17T17:30:00.000Z",
+        "exitTime": "2026-11-17T18:00:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "stop_loss",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-17T18:15:00.000Z",
+        "exitTime": "2026-11-17T18:45:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-17T19:00:00.000Z",
+        "exitTime": "2026-11-17T19:30:00.000Z",
+        "holdMs": 1800000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-17T19:45:00.000Z",
+        "exitTime": "2026-11-17T20:30:00.000Z",
+        "holdMs": 2700000,
+        "exitReason": "take_profit",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-17T20:45:00.000Z",
+        "exitTime": "2026-11-18T14:30:00.000Z",
+        "holdMs": 63900000,
+        "exitReason": "max_hold_loser",
+        "timeFieldsAgree": true
+      },
+      {
+        "direction": "long",
+        "entryTime": "2026-11-18T14:45:00.000Z",
+        "exitTime": "2026-11-18T16:15:00.000Z",
+        "holdMs": 5400000,
+        "exitReason": "BACKTEST_END_CLOSE",
+        "timeFieldsAgree": true
+      }
+    ],
+    "mismatches": []
+  }
+}

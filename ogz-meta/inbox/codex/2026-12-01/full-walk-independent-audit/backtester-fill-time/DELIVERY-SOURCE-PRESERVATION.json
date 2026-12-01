@@ -1,0 +1,12 @@
+{
+  "utc": "2026-12-01T09:49:54.441634+00:00",
+  "headBefore": "b9132e70171cf82055a238ac831e1482a3201ba7",
+  "candidateTree": "b64a349810065c472efb8458cb204c1ff9fe60fe",
+  "sourcePath": "core/StateManager.js",
+  "beforeWorktreeSha256": "9eb964c9622d1b4ec899b70fb4c84202e165d2a228dc65e3d047bd2d84ecccaf",
+  "afterWorktreeSha256": "94d1c878d1f1dc1e72f4474b344428faf405ac130aa88bb2022818b485a1fd28",
+  "stagedSourceSha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+  "inheritedHunkRetainedExactly": true,
+  "stagedSourceExcludesInheritedHunk": true,
+  "runtimeActivated": false
+}

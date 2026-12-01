@@ -1,0 +1,134 @@
+{
+  "manifestSha256": "d95405b7722eb2df30392e859492cbd061c652a6b00ef443e88042b2af9051a7",
+  "receiptSha256": "435ad6372a77c4adca47f229bfcc01531bedc8c6cc3d367ec76186faa7a681a5",
+  "priorReadReceiptMatches": true,
+  "requiredDocuments": [
+    {
+      "path": "AGENTS.md",
+      "shaMatch": true,
+      "lineMatch": true,
+      "ranges": [
+        [
+          1,
+          233
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/AGENTS.md",
+      "shaMatch": true,
+      "lineMatch": true,
+      "ranges": [
+        [
+          1,
+          529
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/Alignment/README.md",
+      "shaMatch": true,
+      "lineMatch": true,
+      "ranges": [
+        [
+          1,
+          175
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-DOCTRINE-FABLE-LANE.md",
+      "shaMatch": true,
+      "lineMatch": true,
+      "ranges": [
+        [
+          1,
+          81
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-RULINGS.md",
+      "shaMatch": true,
+      "lineMatch": true,
+      "ranges": [
+        [
+          1,
+          49
+        ]
+      ]
+    },
+    {
+      "path": "trai_brain/mercury-bridge/README.md",
+      "shaMatch": true,
+      "lineMatch": true,
+      "ranges": [
+        [
+          1,
+          287
+        ]
+      ]
+    },
+    {
+      "path": "mercury.ignore",
+      "shaMatch": true,
+      "lineMatch": true,
+      "ranges": [
+        [
+          1,
+          53
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/ROUTING.md",
+      "shaMatch": true,
+      "lineMatch": true,
+      "ranges": [
+        [
+          1,
+          24
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/ALIGNMENT-DISPATCH.md",
+      "shaMatch": true,
+      "lineMatch": true,
+      "ranges": [
+        [
+          1,
+          57
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-backtester/PAIR-PROMPT.md",
+      "shaMatch": true,
+      "lineMatch": true,
+      "ranges": [
+        [
+          1,
+          49
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md",
+      "shaMatch": true,
+      "lineMatch": true,
+      "ranges": [
+        [
+          1,
+          168
+        ],
+        [
+          234,
+          252
+        ]
+      ]
+    }
+  ],
+  "accepted": true,
+  "currentIndexNote": "Parent staged only paired research documentation after reviewer status observation; candidate review remains exact Git tree, not index/worktree"
+}
