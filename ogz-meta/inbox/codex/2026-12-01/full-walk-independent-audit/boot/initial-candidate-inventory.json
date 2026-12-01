@@ -1,0 +1,232 @@
+[
+  {
+    "path": ".github/workflows/auto-deploy.yml.DANGEROUS.disabled",
+    "lines": 5,
+    "sha256": "0366f2e7b39098565b6ee01be47defe33c1d4161243222993270284fcccea90b"
+  },
+  {
+    "path": ".github/workflows/deploy.yml",
+    "lines": 50,
+    "sha256": "3e40ab82322288897d1516996e646b57154f0c9880e57d14e5cc6daf8cb17537"
+  },
+  {
+    "path": ".gitignore",
+    "lines": 223,
+    "sha256": "2d2e26ee2ed49cea4807c6e4f2675aff8cb6a074c6d8ddb701f3f7fa02d759c1"
+  },
+  {
+    "path": "BASELINE-matrix-2026-04-07.json",
+    "lines": 124,
+    "sha256": "09fc16439804b87e957082f6f1402586b6f07e583574d4d682e8ff917fb77bd1"
+  },
+  {
+    "path": "Dockerfile",
+    "lines": 87,
+    "sha256": "e2d0c06f46d0b388565902d512d5c432f224a48fc0b5f5db22ec69cddcf32a4f"
+  },
+  {
+    "path": "TierFeatureFlags.js",
+    "lines": 258,
+    "sha256": "273c3be752a94d47244596c8b0cc0961d291c53a3390d305813abb81d01f3d55"
+  },
+  {
+    "path": "TradingProfileManager.js",
+    "lines": 23,
+    "sha256": "5a1299332b02700d9d42f377886acfcbe432d23ff2c83de96e62020e0a20e350"
+  },
+  {
+    "path": "backtest.ps1",
+    "lines": 106,
+    "sha256": "0b815589e2cc8dea9ea488f58c23138f2a6ec88ec9d3b8340f95318dfe492d07"
+  },
+  {
+    "path": "backtest.sh",
+    "lines": 121,
+    "sha256": "9ab864e542adec22b82f534faea826a3e58c47a14f3ada942bd1080405ed900b"
+  },
+  {
+    "path": "config/internals.json",
+    "lines": 2939,
+    "sha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b"
+  },
+  {
+    "path": "config/matrix-runs/.gitkeep",
+    "lines": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "config/pattern-descriptions.json",
+    "lines": 18,
+    "sha256": "b5fea381a7b84994161f9d2d5c1834bb1262cd78b4be4363249efe804dcb5562"
+  },
+  {
+    "path": "config/settings.json",
+    "lines": 3948,
+    "sha256": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae"
+  },
+  {
+    "path": "config/snapshots/.gitkeep",
+    "lines": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "core/AssetConfigManager.js",
+    "lines": 575,
+    "sha256": "801919412b92a17f6a95098e4fabd4ee70be0f001241b7cf50e02ba4f19b37c1"
+  },
+  {
+    "path": "core/CandleProcessor.js",
+    "lines": 1266,
+    "sha256": "ee750ecee3ea9bffea57687ba3470a9c9b336b4677c2fc7ffda0cab39f88ddd9"
+  },
+  {
+    "path": "core/KillSwitch.js",
+    "lines": 184,
+    "sha256": "92eff1dc3f5b3ddf1441b2f75c965143215be9fefee3d8043920e18e1fa81bd6"
+  },
+  {
+    "path": "core/PolicyBuilder.js",
+    "lines": 574,
+    "sha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6"
+  },
+  {
+    "path": "core/RuntimeConfigProof.js",
+    "lines": 188,
+    "sha256": "10c053c65ceaa9787de5d936baf202bf757d2e8d82b4c5f014d850ddb8bdd790"
+  },
+  {
+    "path": "core/SingletonLock.js",
+    "lines": 503,
+    "sha256": "b6e89a882656150397c35e58f0b6772c582ba638f398296fc9074434961f3c84"
+  },
+  {
+    "path": "core/Supervisor.js",
+    "lines": 1066,
+    "sha256": "42b3891f7685e496d7899a67ad077c740b0e72babfd93fd5be9370160c88a8ac"
+  },
+  {
+    "path": "core/exit/DynamicTrailingStop.js",
+    "lines": 261,
+    "sha256": "736607dcf9b6a2db83e058713cf7891d43b0a1d2e299dd6003a75301bf49d52f"
+  },
+  {
+    "path": "core/exit/StopLossChecker.js",
+    "lines": 86,
+    "sha256": "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d"
+  },
+  {
+    "path": "core/exit/TrailingStopChecker.js",
+    "lines": 89,
+    "sha256": "0f1347d006a512aaa42c9406d53be519d6936a533ccb5aa55085b9caf616b3c0"
+  },
+  {
+    "path": "core/trai_llm_config.js",
+    "lines": 85,
+    "sha256": "f4e38657aa260078b9a5f2c22b7476e1bc8998f3bcf26a16b4f9bea5046a5df2"
+  },
+  {
+    "path": "deploy/create-package.sh",
+    "lines": 86,
+    "sha256": "b40a8e666f22d08f18a69ef525fbd671bbf90fa6a637999d7ad53188917c69ea"
+  },
+  {
+    "path": "ecosystem.config.js",
+    "lines": 103,
+    "sha256": "26a2a68118ea16c2e3c06b75b51c3aed1fe89fc56fcb0912e5095fea9716b555"
+  },
+  {
+    "path": "ecosystem.watch.config.js",
+    "lines": 5,
+    "sha256": "bfe66e3341ec964df7b5c0cfed525bd344238c27d4b2a3fa064a8a9df8a55cda"
+  },
+  {
+    "path": "foundation/ConfigLoader.js",
+    "lines": 4658,
+    "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b"
+  },
+  {
+    "path": "instrument.js",
+    "lines": 68,
+    "sha256": "2cd89f545e9fc21a13ad03f0a14aa6fbad8b53812b28cc09c5e7d1073e86acb7"
+  },
+  {
+    "path": "kraken_adapter_simple.js",
+    "lines": 1480,
+    "sha256": "4078a049b53a52ec7b235dacf857b47ca92ef5bcff5d3617fb566cd25e7fc5bf"
+  },
+  {
+    "path": "mercury.config.json",
+    "lines": 318,
+    "sha256": "220bf31139090e7b16012aaff6c40c617a8e39bd4a63c62941f62909344e964b"
+  },
+  {
+    "path": "mercury.ignore",
+    "lines": 53,
+    "sha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "lines": 2393,
+    "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159"
+  },
+  {
+    "path": "package-lock.json",
+    "lines": 8902,
+    "sha256": "0bd70005735e5846df29bcba0d2d8b88ab568caf1294c2e617a692bd139189ad"
+  },
+  {
+    "path": "package.json",
+    "lines": 85,
+    "sha256": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d"
+  },
+  {
+    "path": "run-empire-v2.js",
+    "lines": 4054,
+    "sha256": "d8b46386f3963305367b032e5eeb24c60e2fb4c3fb8bdc7c04b96e2e3948c437"
+  },
+  {
+    "path": "sanity.ps1",
+    "lines": 11,
+    "sha256": "4c9036d509800bae57f6692a8cba09777bcd91b668b1e680fc4dae924d7d7fc7"
+  },
+  {
+    "path": "scripts/build-ogz-rag-index.js",
+    "lines": 66,
+    "sha256": "5ef62c8744e985522bde6e73bd76427aef661651daa121f0f2e05c90c43ba1b3"
+  },
+  {
+    "path": "scripts/check-config-boundary.js",
+    "lines": 511,
+    "sha256": "c56e94cdaba9a16f092f8d3ca73fecc1a00fa369e8f032cd8481d0532e382f57"
+  },
+  {
+    "path": "scripts/supervisor-daemon.js",
+    "lines": 575,
+    "sha256": "4da0a416174ab0aa9e4ef496215a4980db04cc5c82f91ab2a469e20e4cf4048c"
+  },
+  {
+    "path": "scripts/systemd/ogz-disk-alarm.service",
+    "lines": 19,
+    "sha256": "c94c9163ee61fa65ab433ad1db957abcfb358eaad052c3f87bb15f5b61419ba0"
+  },
+  {
+    "path": "scripts/systemd/ogz-disk-alarm.timer",
+    "lines": 11,
+    "sha256": "e99ce3db4fa6e93f806696bb2b80aad3bb582a44fd12b19b16c7f1e808031a1a"
+  },
+  {
+    "path": "server/dashboard-stock-stream-config.js",
+    "lines": 70,
+    "sha256": "b2c14ce7b2267a4d00bc687cd8cba7f4198f8e653672eae7a14bd23dba7d4533"
+  },
+  {
+    "path": "sonar-project.properties",
+    "lines": 20,
+    "sha256": "430d4e773c05c17dc53312d53284e5ab8c9e74c90036fe6721ee52864f360e2d"
+  },
+  {
+    "path": "start-ogzprime.sh",
+    "lines": 49,
+    "sha256": "d4af8a3e48dbd13a18b79f022ede0f7dbbb237d36339d3259675999d4cbded1c"
+  }
+]

@@ -1,0 +1,122 @@
+{
+  "recordedUTC": "2026-12-01T16:43:32.376351+00:00",
+  "purpose": "Preserve an incomplete stopped assignment; no completed audit or runtime approval",
+  "sourceHead": "eb4fbb57c5fa172abe3fba7f5f6afbce98f3fceb",
+  "files": [
+    {
+      "path": "ALIGNMENT-RECEIPT.md",
+      "bytes": 9822,
+      "sha256": "b0585dd6f03e4f68c40cfa7c2e3964bf5f7cc8af705de56643060f7cac6ef326"
+    },
+    {
+      "path": "PAUSED-HANDOFF.md",
+      "bytes": 9172,
+      "sha256": "f39d7586c366cb370e1c2d726afbf64e511e34dd084c186b922a018c0da4a3f6"
+    },
+    {
+      "path": "PRESERVATION-REVIEW.md",
+      "bytes": 3129,
+      "sha256": "c984dada0a9f1ae64bd2c6d86da1e6eec2176a33c4bd2dd5910f64ca106456da"
+    },
+    {
+      "path": "PRESERVATION-SOURCE-CHECK.json",
+      "bytes": 59044,
+      "sha256": "eee01ed8411e69e14e1d301499f6affcd312e1eb048b09cea9b8dd3c967d0ea5"
+    },
+    {
+      "path": "PROBE-RECEIPT.md",
+      "bytes": 3291,
+      "sha256": "889dccb78e644dd5622152967a9228aefb637ad179e4b2b6a1750e1c1cf6b8dc"
+    },
+    {
+      "path": "SCOPE.md",
+      "bytes": 2045,
+      "sha256": "88bf114ccc699d86eabd5e640608f69e3d7e4222f8ee7edcc9922ad5b7927729"
+    },
+    {
+      "path": "census-source-identities-initial.json",
+      "bytes": 33730,
+      "sha256": "9f1678f42aaa3dd2aef7823f311f2ffb6ebec1c7dc52e85af21323d72e05e097"
+    },
+    {
+      "path": "census-source-identities.json",
+      "bytes": 33432,
+      "sha256": "2c7a826ff1d199e7c7f4dff6f444998bf9f2f19c012ad606b0cc60e28eb2fc09"
+    },
+    {
+      "path": "config-call-sites-initial.json",
+      "bytes": 172853,
+      "sha256": "d4c9e66713df07824a3d9df12f78302ed78004541ab41c65274e758d043dcdb3"
+    },
+    {
+      "path": "config-call-sites.json",
+      "bytes": 172853,
+      "sha256": "d4c9e66713df07824a3d9df12f78302ed78004541ab41c65274e758d043dcdb3"
+    },
+    {
+      "path": "environment-call-sites-initial.json",
+      "bytes": 6367,
+      "sha256": "3a85fe641f872b47cf00d96de61a3e12c3aa106fa284478bbcc1f65886ea9280"
+    },
+    {
+      "path": "environment-call-sites.json",
+      "bytes": 6367,
+      "sha256": "3a85fe641f872b47cf00d96de61a3e12c3aa106fa284478bbcc1f65886ea9280"
+    },
+    {
+      "path": "fixtures/boot-probes.cjs",
+      "bytes": 11975,
+      "sha256": "40c1c7c1b47f0cce0fce2747186badfc77f1c4ea6f10158708dcb7486b4bb39e"
+    },
+    {
+      "path": "hot-setting-inventory.json",
+      "bytes": 285327,
+      "sha256": "126350fdbe73a533aac456f50865733fd9e681b593d9aa8bc93f1be4fcee1ce4"
+    },
+    {
+      "path": "initial-candidate-inventory.json",
+      "bytes": 6765,
+      "sha256": "7f2f872ae2e9b66671b751bb110e8d469a778026c24a1c63d71b1f6f72e66857"
+    },
+    {
+      "path": "launch-call-sites-initial.json",
+      "bytes": 7706,
+      "sha256": "6764461b11667f0bb3c1ca0c9d1e5f96acde76145abe436b76ff99d72031226e"
+    },
+    {
+      "path": "launch-call-sites.json",
+      "bytes": 7706,
+      "sha256": "6764461b11667f0bb3c1ca0c9d1e5f96acde76145abe436b76ff99d72031226e"
+    },
+    {
+      "path": "probe-configuration-corrected.log",
+      "bytes": 236908,
+      "sha256": "ae7ecbce9878de5b34282a1f0dc3acb3bf741e8a005833e42cbe921fae1867e5"
+    },
+    {
+      "path": "probe-dashboard-lifecycle.log",
+      "bytes": 865,
+      "sha256": "b346274e4b42aa6026b92772c5f1f45b4491fb8558226873adaaaf35d1e09964"
+    },
+    {
+      "path": "probe-output.log",
+      "bytes": 3111,
+      "sha256": "4eaf3871ae61bd24db8ecec8b224fe94060aaccbe19a0761b5d1dd9432b2f7ba"
+    },
+    {
+      "path": "read_source.py",
+      "bytes": 1059,
+      "sha256": "8586553fdb65d3dd7b29b3e5b07817a47b0735e2abc8651d8e2e7c27cdd242cb"
+    },
+    {
+      "path": "source-reads.jsonl",
+      "bytes": 29555,
+      "sha256": "a7255ac9befff1690db5d81418a02594c3cbb21ca1442a2e0da3dc582571b43f"
+    },
+    {
+      "path": "source_census.py",
+      "bytes": 3106,
+      "sha256": "9bb8b19fb32faf1a70b56626e9ee0bbb83ea9508a7765236af0b5f0ded63ca5b"
+    }
+  ]
+}

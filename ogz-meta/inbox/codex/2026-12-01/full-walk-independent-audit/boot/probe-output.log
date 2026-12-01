@@ -1,0 +1,16 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+BOOT_PROBE_FAILURE {"message":"{\"success\":false,\"saved\":false,\"applied\":false,\"reason\":\"invalid_settings_request\"}\n\nfalse !== true\n","stack":"AssertionError [ERR_ASSERTION]: {\"success\":false,\"saved\":false,\"applied\":false,\"reason\":\"invalid_settings_request\"}\n\nfalse !== true\n\n    at main (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/boot/fixtures/boot-probes.cjs:55:12)\n    at Object.<anonymous> (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/boot/fixtures/boot-probes.cjs:161:1)\n    at Module._compile (node:internal/modules/cjs/loader:1705:14)\n    at Module._extensions..js (node:internal/modules/cjs/loader:1838:10)\n    at Module.load (node:internal/modules/cjs/loader:1441:32)\n    at Module._load (node:internal/modules/cjs/loader:1263:12)\n    at TracingChannel.traceSync (node:diagnostics_channel:328:14)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)\n    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)\n    at node:internal/main/run_main_module:36:49"}
+BOOT_PROBE {"name":"scenario-exit","scenario":"configuration","status":1,"error":null}
+[Narrator] Enabled mode=USER seed=ogzprime…
+[StateManager] State loaded from disk
+[StateManager] State saved to disk
+[StateManager] Active trades restored: 0 trades
+[boot-probe] Attempting to acquire singleton lock...
+BOOT_PROBE {"name":"state-before-lock","outcome":"observed","syntheticStateRewrittenBeforeLockAttempt":true,"duplicateLockRefused":true,"incumbentLockPreserved":true,"limitation":"Exercises the real StateManager and SingletonLock in runner source order; does not instantiate the full networked runner."}
+[StateManager] Dropped persisted recoveryMode field; Trey drawdown law owns risk halt authority.
+[boot-probe] Singleton lock acquisition failed: already owned by running PID 16
+BOOT_PROBE {"name":"scenario-exit","scenario":"state-before-lock","status":0,"error":null}
+BOOT_PROBE {"name":"supervisor","outcome":"observed","stoppedRelayHealth":"UNHEALTHY","twoIndependentEscalationsRestartSameRelay":2,"onlineProcessEscalationSkipped":true,"sslEscalationRestartsEvenWhenRelayOnline":true,"onlineBotHealth":"HEALTHY","limitation":"Calls actual escalation factories with synthetic PM2 responses. State-machine timing and live PM2/provider behavior are not exercised."}
+BOOT_PROBE {"name":"scenario-exit","scenario":"supervisor","status":0,"error":null}
+BOOT_PROBE {"name":"ci-self-match","outcome":"observed","grepMatchesOwnWorkflow":true,"matchingLine":"./.github/workflows/ci.yml:          if grep -r \"git reset --hard\" . --include=\"*.yml\" --include=\"*.yaml\" --include=\"*.js\" --include=\"*.sh\"; then\n./.github/workflows/ci.yml:            echo \"❌ CRITICAL: Found forbidden 'git reset --hard' command!\"","limitation":"Minimal isolated tree containing only the current CI workflow."}
+BOOT_PROBE {"name":"scenario-exit","scenario":"ci-self-match","status":0,"error":null}

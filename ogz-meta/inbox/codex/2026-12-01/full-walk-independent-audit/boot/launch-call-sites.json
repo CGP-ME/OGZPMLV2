@@ -1,0 +1,282 @@
+[
+  {
+    "path": ".github/workflows/ci.yml",
+    "line": 63,
+    "code": "timeout 30 node run-empire-v2.js 2>&1 | tee ci-test.log || true"
+  },
+  {
+    "path": ".github/workflows/deploy.yml",
+    "line": 42,
+    "code": "bash start-ogzprime.sh start"
+  },
+  {
+    "path": "Dockerfile",
+    "line": 44,
+    "code": "RUN chmod +x launch-ogzprime-tiered.sh"
+  },
+  {
+    "path": "Dockerfile",
+    "line": 62,
+    "code": "CMD [\"./launch-ogzprime-tiered.sh\"]"
+  },
+  {
+    "path": "core/BacktestRunner.js",
+    "line": 4,
+    "code": "* EXACT COPY of loadHistoricalDataAndBacktest() from run-empire-v2.js"
+  },
+  {
+    "path": "core/BacktestRunner.js",
+    "line": 274,
+    "code": "* EXACT COPY from run-empire-v2.js"
+  },
+  {
+    "path": "core/BacktestRunner.js",
+    "line": 277,
+    "code": "// NOTE: State isolation moved to run-empire-v2.js startup (BEFORE StateManager loads)"
+  },
+  {
+    "path": "core/BacktestRunner.js",
+    "line": 278,
+    "code": "// See: FIX 2026-03-12 at top of run-empire-v2.js"
+  },
+  {
+    "path": "core/CandleStore.js",
+    "line": 245,
+    "code": "* (For migration from run-empire-v2.js priceHistory)"
+  },
+  {
+    "path": "core/DashboardBroadcaster.js",
+    "line": 150,
+    "code": "* EXACT COPY from run-empire-v2.js"
+  },
+  {
+    "path": "core/MarketRegimeDetector.js",
+    "line": 22,
+    "code": "* TradingBrain and run-empire-v2.js consult the current regime to adjust"
+  },
+  {
+    "path": "core/ModuleInitializer.js",
+    "line": 22,
+    "code": "* EXACT COPY from run-empire-v2.js constructor"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 4,
+    "code": "* EXACT COPY of executeTrade() from run-empire-v2.js"
+  },
+  {
+    "path": "core/PipelineSnapshot.js",
+    "line": 17,
+    "code": "* Usage in run-empire-v2.js:"
+  },
+  {
+    "path": "core/PnLCalculator.js",
+    "line": 4,
+    "code": "* Phase 13: Extracted from run-empire-v2.js"
+  },
+  {
+    "path": "core/PositionSizer.js",
+    "line": 4,
+    "code": "* Phase 13: Extracted from run-empire-v2.js executeTrade BUY path"
+  },
+  {
+    "path": "core/PositionTracker.js",
+    "line": 4,
+    "code": "* Phase 13: Extracted from run-empire-v2.js"
+  },
+  {
+    "path": "core/SingletonLock.js",
+    "line": 42,
+    "code": "* Centralized here - not scattered in run-empire-v2.js"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 21,
+    "code": "* WIRING INTO run-empire-v2.js:"
+  },
+  {
+    "path": "core/SymbolTradingContext.js",
+    "line": 4,
+    "code": "// Replaces the global priceHistory + IndicatorEngine pattern at run-empire-v2.js"
+  },
+  {
+    "path": "core/SymbolTradingContext.js",
+    "line": 49,
+    "code": "// (run-empire-v2.js commit 2) reads execution.candleTimeframe \u2014 threaded"
+  },
+  {
+    "path": "core/SymbolTradingContext.js",
+    "line": 80,
+    "code": "// run-empire-v2.js:799). Fix 10's constructor throw exposed this \u2014"
+  },
+  {
+    "path": "core/TRAIWebContext.js",
+    "line": 11,
+    "code": "* Extracted from run-empire-v2.js to reduce orchestrator size."
+  },
+  {
+    "path": "core/TradeJournal.js",
+    "line": 701,
+    "code": "* Call this from run-empire-v2.js after ExecutionLayer confirms the trade."
+  },
+  {
+    "path": "core/TradingLoop.js",
+    "line": 1375,
+    "code": "// Caught by runner at run-empire-v2.js:1466-1471 (logs and skips tick)."
+  },
+  {
+    "path": "core/WebSocketManager.js",
+    "line": 4,
+    "code": "* EXACT COPY of initializeDashboardWebSocket() + startHeartbeatPing() from run-empire-v2.js"
+  },
+  {
+    "path": "core/WebSocketManager.js",
+    "line": 157,
+    "code": "* EXACT COPY from run-empire-v2.js"
+  },
+  {
+    "path": "core/WebSocketManager.js",
+    "line": 379,
+    "code": "* EXACT COPY from run-empire-v2.js"
+  },
+  {
+    "path": "deploy/create-package.sh",
+    "line": 6,
+    "code": "# ecosystem.config.js, and start-ogzprime.sh unchanged."
+  },
+  {
+    "path": "deploy/create-package.sh",
+    "line": 62,
+    "code": "exec bash start-ogzprime.sh start"
+  },
+  {
+    "path": "deploy/create-package.sh",
+    "line": 68,
+    "code": "exec bash start-ogzprime.sh stop"
+  },
+  {
+    "path": "deploy/create-package.sh",
+    "line": 83,
+    "code": "chmod +x \"$PACKAGE_DIR/setup.sh\" \"$PACKAGE_DIR/start.sh\" \"$PACKAGE_DIR/stop.sh\" \"$PACKAGE_DIR/start-ogzprime.sh\""
+  },
+  {
+    "path": "ecosystem.config.js",
+    "line": 49,
+    "code": "script: 'run-empire-v2.js',"
+  },
+  {
+    "path": "ecosystem.config.js",
+    "line": 75,
+    "code": "//   pm2 startOrReload ecosystem.config.js --only ogz-supervisor --update-env"
+  },
+  {
+    "path": "instrument.js",
+    "line": 8,
+    "code": "* CRITICAL: This file MUST be required at the very top of run-empire-v2.js"
+  },
+  {
+    "path": "instrument.js",
+    "line": 29,
+    "code": "* // In run-empire-v2.js (MUST be first line):"
+  },
+  {
+    "path": "kraken_adapter_simple.js",
+    "line": 15,
+    "code": "* Kraken WebSocket \u2192 onMessage() \u2192 emit('ohlc') \u2192 run-empire-v2.js"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 11,
+    "code": "* OGZ Prime. It runs separately from the trading bot (run-empire-v2.js)"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 27,
+    "code": "* run-empire-v2.js \u2500\u2500WebSocket\u2500\u2500\u2192 Dashboard (real-time updates)"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 44,
+    "code": "* pm2 startOrReload ecosystem.config.js --only ogz-websocket --update-env"
+  },
+  {
+    "path": "package.json",
+    "line": 5,
+    "code": "\"main\": \"run-empire-v2.js\","
+  },
+  {
+    "path": "package.json",
+    "line": 7,
+    "code": "\"start\": \"bash start-ogzprime.sh start\","
+  },
+  {
+    "path": "package.json",
+    "line": 14,
+    "code": "\"start:prod\": \"bash start-ogzprime.sh start\","
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line": 178,
+    "code": "* \u00e2\u201d\u201a                         run-empire-v2.js (ORCHESTRATOR)                 \u00e2\u201d\u201a"
+  },
+  {
+    "path": "scripts/backup-state.sh",
+    "line": 16,
+    "code": "pm2 save"
+  },
+  {
+    "path": "scripts/check-config-boundary.js",
+    "line": 14,
+    "code": "'run-empire-v2.js',"
+  },
+  {
+    "path": "scripts/cpu-vps-setup.sh",
+    "line": 30,
+    "code": "echo \"Starting the four declared paper-runtime processes through start-ogzprime.sh.\""
+  },
+  {
+    "path": "scripts/cpu-vps-setup.sh",
+    "line": 31,
+    "code": "exec bash start-ogzprime.sh start"
+  },
+  {
+    "path": "scripts/supervisor-daemon.js",
+    "line": 138,
+    "code": "if (err) return reject(new Error(`pm2 restart ${name}: ${err.message}`));"
+  },
+  {
+    "path": "scripts/systemd/ogz-disk-alarm.service",
+    "line": 11,
+    "code": "ExecStart=/usr/bin/node /opt/ogzprime/OGZPMLV2/scripts/vps-disk-alarm.js --check"
+  },
+  {
+    "path": "start-ogzprime.sh",
+    "line": 25,
+    "code": "env -i \"${OGZ_PM2_ENV[@]}\" pm2 startOrReload ecosystem.config.js --only ogz-websocket --update-env"
+  },
+  {
+    "path": "start-ogzprime.sh",
+    "line": 26,
+    "code": "env -i \"${OGZ_PM2_ENV[@]}\" pm2 startOrReload ecosystem.config.js --only ogz-stripe --update-env"
+  },
+  {
+    "path": "start-ogzprime.sh",
+    "line": 27,
+    "code": "env -i \"${OGZ_PM2_ENV[@]}\" pm2 startOrReload ecosystem.config.js --only ogz-prime-v2 --update-env"
+  },
+  {
+    "path": "start-ogzprime.sh",
+    "line": 28,
+    "code": "env -i \"${OGZ_PM2_ENV[@]}\" pm2 startOrReload ecosystem.config.js --only ogz-supervisor --update-env"
+  },
+  {
+    "path": "start-ogzprime.sh",
+    "line": 29,
+    "code": "env -i \"${OGZ_PM2_ENV[@]}\" pm2 save"
+  },
+  {
+    "path": "start-ogzprime.sh",
+    "line": 35,
+    "code": "env -i \"${OGZ_PM2_ENV[@]}\" pm2 stop ogz-prime-v2 ogz-websocket ogz-stripe ogz-supervisor"
+  }
+]

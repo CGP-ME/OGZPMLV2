@@ -1,3 +1,11 @@
+## 2026-12-01 — Preserve the stopped boot/configuration research without reopening Stop 1
+
+- **Problem and scope correction:** Trey rejected the new boot/configuration assignment after that stop had already been completed. The parent stopped the worker; this entry preserves its unfinished work and does not resume the audit or declare a new defect accepted.
+- **Preserved work:** [Paused handoff](ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/boot/PAUSED-HANDOFF.md), alignment/read/source metadata, census scripts, synthetic fixture, failed and corrected receipts, and [parent preservation review](ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/boot/PRESERVATION-REVIEW.md). Initial artifacts and incomplete/truncated-read disclosures remain intact.
+- **Actual review:** Parent read the handoff, fixture, receipt and bounded outputs; parsed the large metadata inventory separately; checked all 223 corrected-census source identities and the 19 inherited non-changelog dirty-file hashes. All matched. No probe was rerun. This establishes preservation and source identity, not acceptance of every provisional finding.
+- **Evidence limits:** The first configuration scenario failed because the research fixture used the wrong revision property; its failure and targeted rerun remain visible. Supervisor/state/dashboard observations use synthetic boundaries, not a live bot or PM2 process. No full report or final coverage freeze exists. The source/probe leads remain provisional; no claim of current deployment readiness, crash recovery, account exposure or runtime correctness is made.
+- **Delivery and activation:** One documentation/evidence preservation commit; no production/configuration/state/journal/bank/dependency change, no PM2 activation, no broker/provider/paid-model call. Backtester repairs remain halted. Artifact identities are in the preservation manifest.
+
 ## 2026-12-01 — Halt backtester repairs and release the remaining whole-topic research
 
 - **Problem and direction:** The parent expanded the backtester repair sequence while the remaining research waited. Trey halted repairs and instructed the team to finish research across whole topics, not isolated defects. He then explicitly assigned the parent to coordination and verification only. No new production repair is included here.

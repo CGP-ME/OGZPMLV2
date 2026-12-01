@@ -1,0 +1,4432 @@
+[
+  {
+    "path": "TierFeatureFlags.js",
+    "line": 36,
+    "code": "const ogzTpoConfig = ConfigLoader.get('strategies.OGZTPO');"
+  },
+  {
+    "path": "brokers/AlpacaAdapter.js",
+    "line": 54,
+    "code": "this.baseUrl = ConfigLoader.getInternalsFileValue('broker.alpacaEndpoints.live.tradingUrl');"
+  },
+  {
+    "path": "brokers/AlpacaAdapter.js",
+    "line": 55,
+    "code": "this.dataUrl = ConfigLoader.getInternalsFileValue('broker.alpacaEndpoints.live.dataUrl');"
+  },
+  {
+    "path": "brokers/AlpacaAdapter.js",
+    "line": 56,
+    "code": "this.wsUrl = ConfigLoader.getInternalsFileValue('broker.alpacaEndpoints.live.dataWsUrl');"
+  },
+  {
+    "path": "brokers/AlpacaAdapter.js",
+    "line": 57,
+    "code": "this.accountStreamUrl = ConfigLoader.getInternalsFileValue('broker.alpacaEndpoints.live.accountWsUrl');"
+  },
+  {
+    "path": "brokers/AlpacaAdapter.js",
+    "line": 60,
+    "code": "this.baseUrl = ConfigLoader.getInternalsFileValue('broker.alpacaEndpoints.paper.tradingUrl');"
+  },
+  {
+    "path": "brokers/AlpacaAdapter.js",
+    "line": 61,
+    "code": "this.dataUrl = ConfigLoader.getInternalsFileValue('broker.alpacaEndpoints.paper.dataUrl'); // Data API is same for paper"
+  },
+  {
+    "path": "brokers/AlpacaAdapter.js",
+    "line": 62,
+    "code": "this.wsUrl = ConfigLoader.getInternalsFileValue('broker.alpacaEndpoints.paper.dataWsUrl');"
+  },
+  {
+    "path": "brokers/AlpacaAdapter.js",
+    "line": 63,
+    "code": "this.accountStreamUrl = ConfigLoader.getInternalsFileValue('broker.alpacaEndpoints.paper.accountWsUrl');"
+  },
+  {
+    "path": "brokers/AlpacaAdapter.js",
+    "line": 503,
+    "code": "time_in_force: options.timeInForce || ConfigLoader.getInternalsFileValue('broker.alpacaOrder.timeInForce')"
+  },
+  {
+    "path": "brokers/AlpacaAdapter.js",
+    "line": 703,
+    "code": "async getCandles(symbol, timeframe = ConfigLoader.getInternalsFileValue('broker.alpacaHistorical.timeframeDefault'), limit = ConfigLoader.getInternalsFileValue('broker.alpacaHistorical.limitDefault'), range = null, options = {}) {"
+  },
+  {
+    "path": "brokers/AlpacaAdapter.js",
+    "line": 709,
+    "code": "const requestedLimit = Math.min(limit, ConfigLoader.getInternalsFileValue('broker.alpacaHistorical.maxLimit'));"
+  },
+  {
+    "path": "brokers/AlpacaAdapter.js",
+    "line": 712,
+    "code": "start: range ? new Date(range.start).toISOString() : ConfigLoader.getInternalsFileValue('broker.alpacaHistorical.historyStart'),"
+  },
+  {
+    "path": "brokers/AlpacaAdapter.js",
+    "line": 716,
+    "code": "adjustment: ConfigLoader.getInternalsFileValue('broker.alpacaHistorical.adjustment'),"
+  },
+  {
+    "path": "brokers/AlpacaAdapter.js",
+    "line": 717,
+    "code": "feed: ConfigLoader.getInternalsFileValue('broker.alpacaHistorical.feed'),"
+  },
+  {
+    "path": "brokers/AlpacaAdapter.js",
+    "line": 718,
+    "code": "sort: ConfigLoader.getInternalsFileValue('broker.alpacaHistorical.sort')"
+  },
+  {
+    "path": "brokers/AlpacaAdapter.js",
+    "line": 1064,
+    "code": "return map[tf] || ConfigLoader.getInternalsFileValue('broker.alpacaHistorical.mappedTimeframeFallback');"
+  },
+  {
+    "path": "brokers/AlpacaAdapter.js",
+    "line": 1197,
+    "code": "console.log('[Alpaca] RX ctrl:', msg.T, JSON.stringify(msg).slice(0, ConfigLoader.getInternalsFileValue('broker.alpacaDiagnostics.controlMessageMaxChars')));"
+  },
+  {
+    "path": "brokers/AlpacaAdapter.js",
+    "line": 1287,
+    "code": "const fetchCount = ConfigLoader.getInternalsFileValue('broker.alpacaHistorical.requestedBarFetchCount');"
+  },
+  {
+    "path": "brokers/BinanceAdapter.js",
+    "line": 126,
+    "code": "recvWindow: ConfigLoader.getInternalsFileValue('broker.binance.recvWindowMs')"
+  },
+  {
+    "path": "brokers/BinanceAdapter.js",
+    "line": 176,
+    "code": "recvWindow: ConfigLoader.getInternalsFileValue('broker.binance.recvWindowMs')"
+  },
+  {
+    "path": "brokers/BinanceAdapter.js",
+    "line": 227,
+    "code": "recvWindow: ConfigLoader.getInternalsFileValue('broker.binance.recvWindowMs')"
+  },
+  {
+    "path": "brokers/BinanceAdapter.js",
+    "line": 266,
+    "code": "recvWindow: ConfigLoader.getInternalsFileValue('broker.binance.recvWindowMs')"
+  },
+  {
+    "path": "brokers/BinanceAdapter.js",
+    "line": 297,
+    "code": "recvWindow: ConfigLoader.getInternalsFileValue('broker.binance.recvWindowMs')"
+  },
+  {
+    "path": "brokers/KrakenIBrokerAdapter.js",
+    "line": 317,
+    "code": "async getCandles(symbol, timeframe = ConfigLoader.getInternalsFileValue('broker.krakenWrapperHistorical.timeframeDefault'), limit = ConfigLoader.getInternalsFileValue('broker.krakenWrapperHistorical.limitDefault'), range = null, options = {}) {"
+  },
+  {
+    "path": "brokers/KrakenIBrokerAdapter.js",
+    "line": 326,
+    "code": "const interval = timeframeToInterval[timeframe] || ConfigLoader.getInternalsFileValue('broker.krakenWrapperHistorical.intervalFallback');"
+  },
+  {
+    "path": "core/AuthFailureGuard.js",
+    "line": 38,
+    "code": "const block = ConfigLoader.get('authFailureGuard');"
+  },
+  {
+    "path": "core/AuthFailureGuard.js",
+    "line": 95,
+    "code": ": `: ${(typeof detail === 'string' ? detail : JSON.stringify(detail)).slice(0, ConfigLoader.getInternalsFileValue('broker.authDiagnostics.detailMaxChars'))}`;"
+  },
+  {
+    "path": "core/BacktestRunner.js",
+    "line": 298,
+    "code": "const candleDataFile = getConfigValue('backtest.candleDataFile');"
+  },
+  {
+    "path": "core/BacktestRunner.js",
+    "line": 653,
+    "code": "tier: getConfigValue('misc.subscriptionTier').toUpperCase(),"
+  },
+  {
+    "path": "core/BacktestRunner.js",
+    "line": 654,
+    "code": "directionFilter: getConfigValue('pipeline.directionFilter')"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 34,
+    "code": "if (!candles || candles.length < ConfigLoader.getInternalsFileValue('candlePatterns.history.minimumCandles')) return [];"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 86,
+    "code": "if (c.length >= ConfigLoader.getInternalsFileValue('candlePatterns.history.structureMinimum')) {"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 87,
+    "code": "const recent = c.slice(-ConfigLoader.getInternalsFileValue('candlePatterns.history.structureLookback')); // Use last 30 candles for structure"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 108,
+    "code": "if (c.length >= ConfigLoader.getInternalsFileValue('candlePatterns.history.continuationMinimum')) {"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 109,
+    "code": "const recent = c.slice(-ConfigLoader.getInternalsFileValue('candlePatterns.history.continuationLookback'));"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 146,
+    "code": "if (lowerWick >= body * ConfigLoader.getInternalsFileValue('candlePatterns.single.hammerLongWick') && upperWick < body * ConfigLoader.getInternalsFileValue('candlePatterns.single.hammerShortWick') && body > range * ConfigLoader.getInternalsFileValue('candlePatterns.single.minimumBody')) {"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 148,
+    "code": "const trendBonus = (indicators.trend === 'downtrend' || indicators.trend === 'bearish') ? ConfigLoader.getInternalsFileValue('candlePatterns.single.trendBonus') : 0;"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 149,
+    "code": "const rsiBonus = (indicators.rsi && indicators.rsi < ConfigLoader.getInternalsFileValue('candlePatterns.single.hammerRsi')) ? ConfigLoader.getInternalsFileValue('candlePatterns.single.rsiBonus') : 0;"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 150,
+    "code": "const conf = Math.min(ConfigLoader.getInternalsFileValue('candlePatterns.single.baseConfidence') + trendBonus + rsiBonus + (lowerWick / range) * ConfigLoader.getInternalsFileValue('candlePatterns.single.wickConfidenceScale'), ConfigLoader.getInternalsFileValue('candlePatterns.single.confidenceCap'));"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 169,
+    "code": "if (upperWick >= body * ConfigLoader.getInternalsFileValue('candlePatterns.single.hammerLongWick') && lowerWick < body * ConfigLoader.getInternalsFileValue('candlePatterns.single.hammerShortWick') && body > range * ConfigLoader.getInternalsFileValue('candlePatterns.single.minimumBody')) {"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 170,
+    "code": "const trendBonus = (indicators.trend === 'uptrend' || indicators.trend === 'bullish') ? ConfigLoader.getInternalsFileValue('candlePatterns.single.trendBonus') : 0;"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 171,
+    "code": "const rsiBonus = (indicators.rsi && indicators.rsi > ConfigLoader.getInternalsFileValue('candlePatterns.single.shootingRsi')) ? ConfigLoader.getInternalsFileValue('candlePatterns.single.rsiBonus') : 0;"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 172,
+    "code": "const conf = Math.min(ConfigLoader.getInternalsFileValue('candlePatterns.single.baseConfidence') + trendBonus + rsiBonus + (upperWick / range) * ConfigLoader.getInternalsFileValue('candlePatterns.single.wickConfidenceScale'), ConfigLoader.getInternalsFileValue('candlePatterns.single.confidenceCap'));"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 189,
+    "code": "if (range > 0 && body / range < ConfigLoader.getInternalsFileValue('candlePatterns.single.dojiBodyRatio')) {"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 192,
+    "code": "confidence: ConfigLoader.getInternalsFileValue('candlePatterns.single.dojiConfidence'),"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 207,
+    "code": "if (o(curr) <= c(prev) && c(curr) >= o(prev) && currBody > prevBody * ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.bodyRatio')) {"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 209,
+    "code": "const trendBonus = (indicators.trend === 'downtrend' || indicators.trend === 'bearish') ? ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.trendBonus') : 0;"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 210,
+    "code": "const conf = Math.min(ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.baseConfidence') + Math.min(ratio * ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.ratioScale'), ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.ratioBonusCap')) + trendBonus, ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.confidenceCap'));"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 228,
+    "code": "if (o(curr) >= c(prev) && c(curr) <= o(prev) && currBody > prevBody * ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.bodyRatio')) {"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 230,
+    "code": "const trendBonus = (indicators.trend === 'uptrend' || indicators.trend === 'bullish') ? ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.trendBonus') : 0;"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 231,
+    "code": "const conf = Math.min(ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.baseConfidence') + Math.min(ratio * ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.ratioScale'), ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.ratioBonusCap')) + trendBonus, ConfigLoader.getInternalsFileValue('candlePatterns.engulfing.confidenceCap'));"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 253,
+    "code": "if (bBody < aBody * ConfigLoader.getInternalsFileValue('candlePatterns.star.middleBodyRatio') && this._isBullish(curr) && cBody > aBody * ConfigLoader.getInternalsFileValue('candlePatterns.star.lastBodyRatio')) {"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 254,
+    "code": "const conf = Math.min(ConfigLoader.getInternalsFileValue('candlePatterns.star.baseConfidence') + (cBody / aBody) * ConfigLoader.getInternalsFileValue('candlePatterns.star.bodyConfidenceScale'), ConfigLoader.getInternalsFileValue('candlePatterns.star.confidenceCap'));"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 272,
+    "code": "if (bBody < aBody * ConfigLoader.getInternalsFileValue('candlePatterns.star.middleBodyRatio') && this._isBearish(curr) && cBody > aBody * ConfigLoader.getInternalsFileValue('candlePatterns.star.lastBodyRatio')) {"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 273,
+    "code": "const conf = Math.min(ConfigLoader.getInternalsFileValue('candlePatterns.star.baseConfidence') + (cBody / aBody) * ConfigLoader.getInternalsFileValue('candlePatterns.star.bodyConfidenceScale'), ConfigLoader.getInternalsFileValue('candlePatterns.star.confidenceCap'));"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 290,
+    "code": "const tolerance = avgRange * ConfigLoader.getInternalsFileValue('candlePatterns.double.priceTolerance'); // 2% of range"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 297,
+    "code": "for (let i = 2; i < candles.length - ConfigLoader.getInternalsFileValue('candlePatterns.double.minimumSeparation'); i++) {"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 306,
+    "code": "for (let i = minIdx1 + ConfigLoader.getInternalsFileValue('candlePatterns.double.minimumSeparation'); i < candles.length - 2; i++) {"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 318,
+    "code": "if (necklineDistance < avgRange * ConfigLoader.getInternalsFileValue('candlePatterns.double.minimumNeckline')) return null;"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 322,
+    "code": "if (lastClose < minVal + necklineDistance * ConfigLoader.getInternalsFileValue('candlePatterns.double.recoveryFraction')) return null;"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 324,
+    "code": "const conf = Math.min(ConfigLoader.getInternalsFileValue('candlePatterns.double.baseConfidence') + (necklineDistance / avgRange) * ConfigLoader.getInternalsFileValue('candlePatterns.double.necklineConfidenceScale'), ConfigLoader.getInternalsFileValue('candlePatterns.double.confidenceCap'));"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 337,
+    "code": "const tolerance = avgRange * ConfigLoader.getInternalsFileValue('candlePatterns.double.priceTolerance');"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 342,
+    "code": "for (let i = 2; i < candles.length - ConfigLoader.getInternalsFileValue('candlePatterns.double.minimumSeparation'); i++) {"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 350,
+    "code": "for (let i = maxIdx1 + ConfigLoader.getInternalsFileValue('candlePatterns.double.minimumSeparation'); i < candles.length - 2; i++) {"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 361,
+    "code": "if (necklineDistance < avgRange * ConfigLoader.getInternalsFileValue('candlePatterns.double.minimumNeckline')) return null;"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 364,
+    "code": "if (lastClose > maxVal - necklineDistance * ConfigLoader.getInternalsFileValue('candlePatterns.double.recoveryFraction')) return null;"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 366,
+    "code": "const conf = Math.min(ConfigLoader.getInternalsFileValue('candlePatterns.double.baseConfidence') + (necklineDistance / avgRange) * ConfigLoader.getInternalsFileValue('candlePatterns.double.necklineConfidenceScale'), ConfigLoader.getInternalsFileValue('candlePatterns.double.confidenceCap'));"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 380,
+    "code": "const recentHighs = highs.slice(-ConfigLoader.getInternalsFileValue('candlePatterns.triangle.flatLookback'));"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 392,
+    "code": "if (relHighRange < ConfigLoader.getInternalsFileValue('candlePatterns.triangle.flatRange') && avgQ2Low > avgQ1Low * ConfigLoader.getInternalsFileValue('candlePatterns.triangle.risingLowMultiplier')) {"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 394,
+    "code": "const conf = Math.min(ConfigLoader.getInternalsFileValue('candlePatterns.triangle.baseConfidence') + slopeStrength * ConfigLoader.getInternalsFileValue('candlePatterns.triangle.slopeScale') + (ConfigLoader.getInternalsFileValue('candlePatterns.triangle.flatRange') - relHighRange) * ConfigLoader.getInternalsFileValue('candlePatterns.triangle.flatnessScale'), ConfigLoader.getInternalsFileValue('candlePatterns.triangle.confidenceCap'));"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 409,
+    "code": "const recentLows = lows.slice(-ConfigLoader.getInternalsFileValue('candlePatterns.triangle.flatLookback'));"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 419,
+    "code": "if (relLowRange < ConfigLoader.getInternalsFileValue('candlePatterns.triangle.flatRange') && avgQ2High < avgQ1High * ConfigLoader.getInternalsFileValue('candlePatterns.triangle.fallingHighMultiplier')) {"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 421,
+    "code": "const conf = Math.min(ConfigLoader.getInternalsFileValue('candlePatterns.triangle.baseConfidence') + slopeStrength * ConfigLoader.getInternalsFileValue('candlePatterns.triangle.slopeScale') + (ConfigLoader.getInternalsFileValue('candlePatterns.triangle.flatRange') - relLowRange) * ConfigLoader.getInternalsFileValue('candlePatterns.triangle.flatnessScale'), ConfigLoader.getInternalsFileValue('candlePatterns.triangle.confidenceCap'));"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 453,
+    "code": "if (shoulderDiff > ConfigLoader.getInternalsFileValue('candlePatterns.headShoulders.shoulderDifferenceMax')) return null;"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 457,
+    "code": "if (headProminence < ConfigLoader.getInternalsFileValue('candlePatterns.headShoulders.headProminenceMin')) return null;"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 459,
+    "code": "const conf = Math.min(ConfigLoader.getInternalsFileValue('candlePatterns.headShoulders.baseConfidence') + (1 - shoulderDiff) * ConfigLoader.getInternalsFileValue('candlePatterns.headShoulders.shoulderScale') + headProminence * ConfigLoader.getInternalsFileValue('candlePatterns.headShoulders.headScale'), ConfigLoader.getInternalsFileValue('candlePatterns.headShoulders.confidenceCap'));"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 485,
+    "code": "if (shoulderDiff > ConfigLoader.getInternalsFileValue('candlePatterns.headShoulders.shoulderDifferenceMax')) return null;"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 488,
+    "code": "if (headProminence < ConfigLoader.getInternalsFileValue('candlePatterns.headShoulders.headProminenceMin')) return null;"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 490,
+    "code": "const conf = Math.min(ConfigLoader.getInternalsFileValue('candlePatterns.headShoulders.baseConfidence') + (1 - shoulderDiff) * ConfigLoader.getInternalsFileValue('candlePatterns.headShoulders.shoulderScale') + headProminence * ConfigLoader.getInternalsFileValue('candlePatterns.headShoulders.headScale'), ConfigLoader.getInternalsFileValue('candlePatterns.headShoulders.confidenceCap'));"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 501,
+    "code": "const pole = candles.slice(0, Math.floor(candles.length * ConfigLoader.getInternalsFileValue('candlePatterns.flag.poleFraction')));"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 502,
+    "code": "const flag = candles.slice(Math.floor(candles.length * ConfigLoader.getInternalsFileValue('candlePatterns.flag.poleFraction')));"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 509,
+    "code": "if (relPole < ConfigLoader.getInternalsFileValue('candlePatterns.flag.poleMin')) return null; // Need meaningful pole"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 518,
+    "code": "if (flagRange > poleRange * ConfigLoader.getInternalsFileValue('candlePatterns.flag.flagPoleRatioMax')) return null;"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 520,
+    "code": "if (relFlag > ConfigLoader.getInternalsFileValue('candlePatterns.flag.flagPriceRatioMax')) return null;"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 523,
+    "code": "const conf = Math.min(ConfigLoader.getInternalsFileValue('candlePatterns.flag.baseConfidence') + (1 - flagRange / poleRange) * ConfigLoader.getInternalsFileValue('candlePatterns.flag.compressionScale'), ConfigLoader.getInternalsFileValue('candlePatterns.flag.confidenceCap'));"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 548,
+    "code": "const earlyRange = highs.slice(0, ConfigLoader.getInternalsFileValue('candlePatterns.wedge.edgeWindow')).reduce((a,b)=>a+b,0)/ConfigLoader.getInternalsFileValue('candlePatterns.wedge.edgeWindow') - lows.slice(0, ConfigLoader.getInternalsFileValue('candlePatterns.wedge.edgeWindow')).reduce((a,b)=>a+b,0)/ConfigLoader.getInternalsFileValue('candlePatterns.wedge.edgeWindow');"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 549,
+    "code": "const lateRange = highs.slice(-ConfigLoader.getInternalsFileValue('candlePatterns.wedge.edgeWindow')).reduce((a,b)=>a+b,0)/ConfigLoader.getInternalsFileValue('candlePatterns.wedge.edgeWindow') - lows.slice(-ConfigLoader.getInternalsFileValue('candlePatterns.wedge.edgeWindow')).reduce((a,b)=>a+b,0)/ConfigLoader.getInternalsFileValue('candlePatterns.wedge.edgeWindow');"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 551,
+    "code": "if (lateRange < earlyRange * ConfigLoader.getInternalsFileValue('candlePatterns.wedge.compressionRatioMax') && converging) {"
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line": 554,
+    "code": "const conf = Math.min(ConfigLoader.getInternalsFileValue('candlePatterns.wedge.baseConfidence') + compression * ConfigLoader.getInternalsFileValue('candlePatterns.wedge.compressionScale'), ConfigLoader.getInternalsFileValue('candlePatterns.wedge.confidenceCap'));"
+  },
+  {
+    "path": "core/CandleProcessor.js",
+    "line": 64,
+    "code": "addConfiguredStockSymbols(symbols, getConfigValue('execution.symbols'));"
+  },
+  {
+    "path": "core/CandleProcessor.js",
+    "line": 65,
+    "code": "const brokerId = getConfigValue('execution.broker');"
+  },
+  {
+    "path": "core/CandleProcessor.js",
+    "line": 66,
+    "code": "const assetClass = getConfigValue('execution.assetClass');"
+  },
+  {
+    "path": "core/CandleProcessor.js",
+    "line": 68,
+    "code": "addConfiguredStockSymbols(symbols, getConfigValue('execution.tradingPair'));"
+  },
+  {
+    "path": "core/CandleProcessor.js",
+    "line": 92,
+    "code": "return Number.isInteger(value) && value >= ConfigLoader.getInternalsFileValue('indicators.candleProcessorPolicy.minimumIntegerEpochMs');"
+  },
+  {
+    "path": "core/CandleProcessor.js",
+    "line": 104,
+    "code": "return cleaned.replace(/[^\\w:.-]/g, '_').slice(0, ConfigLoader.getInternalsFileValue('indicators.candleProcessorPolicy.statusTextLimit'));"
+  },
+  {
+    "path": "core/CandleProcessor.js",
+    "line": 117,
+    "code": "const redacted = redactErrorMessage(value, ConfigLoader.getInternalsFileValue('indicators.candleProcessorPolicy.redactedStatusTextLimit'));"
+  },
+  {
+    "path": "core/CandleProcessor.js",
+    "line": 148,
+    "code": "const value = Number(getConfigValue(path));"
+  },
+  {
+    "path": "core/CandleProcessor.js",
+    "line": 593,
+    "code": "if (isLegacyRootMirrorCandle && this.ctx.priceHistory.length <= ConfigLoader.getInternalsFileValue('indicators.candleProcessorPolicy.warmupLogCandleCount')) {"
+  },
+  {
+    "path": "core/CandleProcessor.js",
+    "line": 599,
+    "code": "if (isLegacyRootMirrorCandle && this.ctx.priceHistory.length > ConfigLoader.getInternalsFileValue('indicators.candleProcessorPolicy.legacyHistoryLimit')) {"
+  },
+  {
+    "path": "core/CandleProcessor.js",
+    "line": 600,
+    "code": "this.ctx.priceHistory = this.ctx.priceHistory.slice(-ConfigLoader.getInternalsFileValue('indicators.candleProcessorPolicy.legacyHistoryLimit'));"
+  },
+  {
+    "path": "core/CandleProcessor.js",
+    "line": 606,
+    "code": "if (this.ctx.candleSaveCounter >= ConfigLoader.getInternalsFileValue('indicators.candleProcessorPolicy.saveEveryCandles')) {"
+  },
+  {
+    "path": "core/CandleProcessor.js",
+    "line": 650,
+    "code": "const closeBoundary = lastDayPhase.rthCloseMinute - ConfigLoader.getInternalsFileValue('indicators.candleProcessorPolicy.expectedCloseSlopMinutes');  // 30-min slop for last bar pre-close"
+  },
+  {
+    "path": "core/CandleProcessor.js",
+    "line": 652,
+    "code": "const isBeforeOpen = next.minuteOfDay <= ConfigLoader.getInternalsFileValue('indicators.candleProcessorPolicy.expectedNextOpenHour') * 60;  // 10:00 ET morning slop"
+  },
+  {
+    "path": "core/CandleProcessor.js",
+    "line": 975,
+    "code": "const isBacktesting = getConfigValue('mode.backtest') || this.ctx.config?.enableBacktestMode;"
+  },
+  {
+    "path": "core/CandleProcessor.js",
+    "line": 1139,
+    "code": "if (!getConfigValue('backtest.fast') && this.ctx.dashboardWsConnected && this.ctx.dashboardWs) {"
+  },
+  {
+    "path": "core/CandleProcessor.js",
+    "line": 1142,
+    "code": "const renderPacket = frameCtx.indicatorEngine.getRenderPacket({ maxPoints: ConfigLoader.getInternalsFileValue('indicators.candleProcessorPolicy.renderRequestMaxPoints') });"
+  },
+  {
+    "path": "core/CandleProcessor.js",
+    "line": 1154,
+    "code": "const _initialBalance = stateManager.get('initialBalance') ?? getConfigValue('startingBalance');"
+  },
+  {
+    "path": "core/CandleProcessor.js",
+    "line": 1181,
+    "code": "const dashboardCandles = frameCtx.priceHistory.slice(ConfigLoader.getInternalsFileValue('indicators.candleProcessorPolicy.dashboardCandleSliceStart'));"
+  },
+  {
+    "path": "core/DashboardDepthCoalescer.js",
+    "line": 5,
+    "code": "function resolveDashboardDepthMinIntervalMs(rawValue = ConfigLoader.get('dashboard.depthMinIntervalMs')) {"
+  },
+  {
+    "path": "core/DataFileInstrument.js",
+    "line": 14,
+    "code": "const configured = ConfigLoader.getInternalsFileValue('instruments.cryptoBases');"
+  },
+  {
+    "path": "core/DataFileInstrument.js",
+    "line": 19,
+    "code": "const parallelConfig = ConfigLoader.getParallelBacktestConfig();"
+  },
+  {
+    "path": "core/DataFileInstrument.js",
+    "line": 20,
+    "code": "const matrixConfig = ConfigLoader.getMatrixSweepConfig();"
+  },
+  {
+    "path": "core/DecisionAutopsyLogger.js",
+    "line": 9,
+    "code": "const AUTOPSY_ENABLED = ConfigLoader.get('internals.decisionRecords.autopsyEnabled');"
+  },
+  {
+    "path": "core/DecisionAutopsyLogger.js",
+    "line": 18,
+    "code": "const configuredDir = ConfigLoader.get('internals.decisionRecords.autopsyFallbackDirectory');"
+  },
+  {
+    "path": "core/DecisionLedgerLogger.js",
+    "line": 10,
+    "code": "const LEDGER_BUFFER_SIZE = ConfigLoader.get('internals.decisionRecords.ledgerBufferSize');"
+  },
+  {
+    "path": "core/DecisionLedgerLogger.js",
+    "line": 11,
+    "code": "const LEDGER_VALIDATE = ConfigLoader.get('internals.decisionRecords.ledgerValidate');"
+  },
+  {
+    "path": "core/DynamicPositionSizer.js",
+    "line": 58,
+    "code": "?? ConfigLoader.get('positionSizing.basePositionSize')"
+  },
+  {
+    "path": "core/DynamicPositionSizer.js",
+    "line": 62,
+    "code": "?? ConfigLoader.get('positionSizing.maxPositionSize')"
+  },
+  {
+    "path": "core/EnhancedPatternRecognition.js",
+    "line": 177,
+    "code": "const patternConfig = ConfigLoader.get('patternRecognition');"
+  },
+  {
+    "path": "core/EnhancedPatternRecognition.js",
+    "line": 397,
+    "code": "...ConfigLoader.get('patternRecognition'),"
+  },
+  {
+    "path": "core/EnhancedPatternRecognition.js",
+    "line": 398,
+    "code": "signatureQuantizationSteps: ConfigLoader.get('internals.patternRecognition.signatureQuantizationSteps'),"
+  },
+  {
+    "path": "core/EnhancedPatternRecognition.js",
+    "line": 563,
+    "code": "if (ConfigLoader.get('backtest.fast') !== true) {"
+  },
+  {
+    "path": "core/EnhancedPatternRecognition.js",
+    "line": 697,
+    "code": "findSimilarPatterns(features, threshold = ConfigLoader.get('patternMemory.querySimilarityThreshold'), limit = ConfigLoader.get('internals.patternMemory.matching.similarityLimitDefault')) {"
+  },
+  {
+    "path": "core/ExitContractManager.js",
+    "line": 160,
+    "code": "return ConfigLoader.get(path, MISSING_EXIT_CONTRACT_VALUE);"
+  },
+  {
+    "path": "core/ExitContractManager.js",
+    "line": 268,
+    "code": "const defaultContracts = ConfigLoader.get('exitContracts');"
+  },
+  {
+    "path": "core/ExitContractManager.js",
+    "line": 441,
+    "code": "const invalidation = ConfigLoader.get('internals.exitPolicy.invalidation');"
+  },
+  {
+    "path": "core/ExitContractManager.js",
+    "line": 821,
+    "code": "const roundNumbers = [...ConfigLoader.get('internals.exitPolicy.trailing.roundNumberIncrements')];"
+  },
+  {
+    "path": "core/ExitContractManager.js",
+    "line": 996,
+    "code": "const hasConfiguredStrategyContract = Boolean(ConfigLoader.get('exitContracts')[strategyName]);"
+  },
+  {
+    "path": "core/ExitContractManager.js",
+    "line": 1000,
+    "code": "const tfConfig = ConfigLoader.getTimeframeConfig(timeframe);"
+  },
+  {
+    "path": "core/FeatureExtractor.js",
+    "line": 196,
+    "code": "const config = ConfigLoader.get('featureExtraction');"
+  },
+  {
+    "path": "core/FeatureExtractor.js",
+    "line": 207,
+    "code": "const config = ConfigLoader.get('featureExtraction');"
+  },
+  {
+    "path": "core/FeatureExtractor.js",
+    "line": 226,
+    "code": "Math.max(0, atrPercent / ConfigLoader.get('featureExtraction.volatilityPercentCeiling'))"
+  },
+  {
+    "path": "core/FeatureExtractor.js",
+    "line": 257,
+    "code": "const config = ConfigLoader.get('featureExtraction');"
+  },
+  {
+    "path": "core/FeatureExtractor.js",
+    "line": 277,
+    "code": "const config = ConfigLoader.get('featureExtraction');"
+  },
+  {
+    "path": "core/FeatureExtractor.js",
+    "line": 286,
+    "code": "const config = ConfigLoader.get('featureExtraction');"
+  },
+  {
+    "path": "core/FeatureExtractor.js",
+    "line": 313,
+    "code": "const steps = ConfigLoader.get('featureExtraction.signatureQuantizationSteps');"
+  },
+  {
+    "path": "core/FeatureFlagManager.js",
+    "line": 66,
+    "code": "this.tier = ConfigLoader.get('misc.botTier');"
+  },
+  {
+    "path": "core/FeatureFlagManager.js",
+    "line": 72,
+    "code": "this.tierPolicy = ConfigLoader.get('tierPolicy');"
+  },
+  {
+    "path": "core/FeatureFlagManager.js",
+    "line": 103,
+    "code": "return explicitMode || ConfigLoader.load({ silent: true }).config.mode.execution;"
+  },
+  {
+    "path": "core/FeatureFlagManager.js",
+    "line": 108,
+    "code": "return ConfigLoader.get('featureCatalog');"
+  },
+  {
+    "path": "core/FeatureFlagManager.js",
+    "line": 133,
+    "code": "return ConfigLoader.get('trai.enabled') === true;"
+  },
+  {
+    "path": "core/FeeModel.js",
+    "line": 51,
+    "code": "model: ConfigLoader.get('fees.model'),"
+  },
+  {
+    "path": "core/FeeModel.js",
+    "line": 52,
+    "code": "makerFee: ConfigLoader.get('fees.makerFee'),"
+  },
+  {
+    "path": "core/FeeModel.js",
+    "line": 53,
+    "code": "takerFee: ConfigLoader.get('fees.takerFee'),"
+  },
+  {
+    "path": "core/FeeModel.js",
+    "line": 54,
+    "code": "totalRoundTrip: ConfigLoader.get('fees.totalRoundTrip'),"
+  },
+  {
+    "path": "core/FeeModel.js",
+    "line": 55,
+    "code": "perShare: ConfigLoader.get('fees.perShare'),"
+  },
+  {
+    "path": "core/FeeModel.js",
+    "line": 56,
+    "code": "minOrderFee: ConfigLoader.get('fees.minOrderFee'),"
+  },
+  {
+    "path": "core/FibonacciDetector.js",
+    "line": 22,
+    "code": "return ConfigLoader.get('fibonacci');"
+  },
+  {
+    "path": "core/FibonacciDetector.js",
+    "line": 216,
+    "code": "for (let i = Math.max(0, index - ConfigLoader.getInternalsFileValue('fibonacci.swingConfirmBarsBefore')); i < index; i++) {"
+  },
+  {
+    "path": "core/FibonacciDetector.js",
+    "line": 221,
+    "code": "for (let i = index + 1; i < Math.min(candles.length, index + ConfigLoader.getInternalsFileValue('fibonacci.swingConfirmEndOffset')); i++) {"
+  },
+  {
+    "path": "core/FibonacciDetector.js",
+    "line": 231,
+    "code": "for (let i = Math.max(0, index - ConfigLoader.getInternalsFileValue('fibonacci.swingConfirmBarsBefore')); i < index; i++) {"
+  },
+  {
+    "path": "core/FibonacciDetector.js",
+    "line": 236,
+    "code": "for (let i = index + 1; i < Math.min(candles.length, index + ConfigLoader.getInternalsFileValue('fibonacci.swingConfirmEndOffset')); i++) {"
+  },
+  {
+    "path": "core/IndicatorCalculator.js",
+    "line": 448,
+    "code": "return ConfigLoader.getInternalsFileValue('indicators.calculator.unavailableVolatility'); // Default 2%"
+  },
+  {
+    "path": "core/IndicatorCalculator.js",
+    "line": 463,
+    "code": "return ConfigLoader.getInternalsFileValue('indicators.calculator.unavailableVolatility');"
+  },
+  {
+    "path": "core/KrakenAdapterV2.js",
+    "line": 329,
+    "code": "maker: ConfigLoader.get('fees.makerFee'), // From ConfigLoader"
+  },
+  {
+    "path": "core/KrakenAdapterV2.js",
+    "line": 330,
+    "code": "taker: ConfigLoader.get('fees.takerFee')  // From ConfigLoader"
+  },
+  {
+    "path": "core/MarketRegimeDetector.js",
+    "line": 279,
+    "code": "if (ConfigLoader.get('observability.backtestVerbose') === true && this.updateCount % 500 === 0) {"
+  },
+  {
+    "path": "core/ModuleInitializer.js",
+    "line": 30,
+    "code": "minConfidenceThreshold: ConfigLoader.get('confidence.minTradeConfidence'),"
+  },
+  {
+    "path": "core/ModuleInitializer.js",
+    "line": 31,
+    "code": "basePositionSize: ConfigLoader.get('positionSizing.basePositionSize'),"
+  },
+  {
+    "path": "core/ModuleInitializer.js",
+    "line": 32,
+    "code": "maxPositionSize: ConfigLoader.get('positionSizing.maxPositionSize'),"
+  },
+  {
+    "path": "core/ModuleInitializer.js",
+    "line": 33,
+    "code": "houstonFundTarget: ConfigLoader.get('fundTarget'),"
+  },
+  {
+    "path": "core/NewsSearchProvider.js",
+    "line": 118,
+    "code": "if (!Number.isInteger(n) || n < 1 || n > ConfigLoader.getInternalsFileValue('services.newsSearchPolicy.maximumResults')) {"
+  },
+  {
+    "path": "core/NewsSearchProvider.js",
+    "line": 139,
+    "code": "search_depth: ConfigLoader.getInternalsFileValue('services.newsSearchPolicy.tavilySearchDepth'),"
+  },
+  {
+    "path": "core/NewsSearchProvider.js",
+    "line": 141,
+    "code": "include_answer: ConfigLoader.getInternalsFileValue('services.newsSearchPolicy.tavilyIncludeAnswer'),"
+  },
+  {
+    "path": "core/NewsSearchProvider.js",
+    "line": 142,
+    "code": "include_raw_content: ConfigLoader.getInternalsFileValue('services.newsSearchPolicy.tavilyIncludeRawContent'),"
+  },
+  {
+    "path": "core/NewsSearchProvider.js",
+    "line": 160,
+    "code": "snippet: cleanString(r && r.content).substring(0, ConfigLoader.getInternalsFileValue('services.newsSearchPolicy.tavilySnippetLength')),"
+  },
+  {
+    "path": "core/NewsSearchProvider.js",
+    "line": 203,
+    "code": "snippet: cleanString(r && r.description).substring(0, ConfigLoader.getInternalsFileValue('services.newsSearchPolicy.brightDataSnippetLength')),"
+  },
+  {
+    "path": "core/NewsSearchProvider.js",
+    "line": 256,
+    "code": "snippet: cleanString(n && (n.summary || n.headline)).substring(0, ConfigLoader.getInternalsFileValue('services.newsSearchPolicy.alpacaSnippetLength')),"
+  },
+  {
+    "path": "core/NewsSearchProvider.js",
+    "line": 386,
+    "code": "const parts = txns.slice(0, ConfigLoader.getInternalsFileValue('services.newsSearchPolicy.form4SummaryTransactions')).map(t => {"
+  },
+  {
+    "path": "core/NewsSearchProvider.js",
+    "line": 395,
+    "code": "snippet: `SEC EDGAR primary source. ${owner}${role}, ${filingDate}: ${parts.join('; ')}${txns.length > ConfigLoader.getInternalsFileValue('services.newsSearchPolicy.form4SummaryTransactions') ? `; +${txns.length - ConfigLoader.getInternalsFileValue('services.newsSearchPolicy.form4SummaryTransactions')} more transactions` : ''}.`,"
+  },
+  {
+    "path": "core/NewsSearchProvider.js",
+    "line": 455,
+    "code": "const collectMax = maxResults * ConfigLoader.getInternalsFileValue('services.newsSearchPolicy.filingCollectionMultiplier');"
+  },
+  {
+    "path": "core/NewsSearchProvider.js",
+    "line": 480,
+    "code": "snippet: snippet.substring(0, ConfigLoader.getInternalsFileValue('services.newsSearchPolicy.edgarSnippetLength')),"
+  },
+  {
+    "path": "core/NewsSearchProvider.js",
+    "line": 526,
+    "code": "? whaleActivityForSymbol(symbol, { userAgent: config.edgarUserAgent, maxRows: ConfigLoader.getInternalsFileValue('services.newsSearchPolicy.whaleMaxRows') }).catch(() => [])"
+  },
+  {
+    "path": "core/NewsSearchProvider.js",
+    "line": 534,
+    "code": "const merged = whaleRows.slice(0, Math.max(0, maxResults - ConfigLoader.getInternalsFileValue('services.newsSearchPolicy.minimumNonWhaleSlots')));"
+  },
+  {
+    "path": "core/NewsSearchProvider.js",
+    "line": 535,
+    "code": "const filingSlots = Math.min(filings.length, Math.ceil((maxResults - merged.length) / ConfigLoader.getInternalsFileValue('services.newsSearchPolicy.filingSlotsDivisor')));"
+  },
+  {
+    "path": "core/NtfyTraceNotifier.js",
+    "line": 11,
+    "code": "return `${ConfigLoader.getInternalsFileValue('services.notifications.ntfyTransport.defaultOrigin')}/${encodeURIComponent(rawTopic)}`;"
+  },
+  {
+    "path": "core/OgzTpoIntegration.js",
+    "line": 159,
+    "code": "this.entriesEnabled = ConfigLoader.get('pipeline.enableOGZTPO');"
+  },
+  {
+    "path": "core/OgzTpoIntegration.js",
+    "line": 211,
+    "code": "return new OgzTpoIntegration(() => ConfigLoader.get('strategies.OGZTPO'));"
+  },
+  {
+    "path": "core/OgzTpoIntegration.js",
+    "line": 272,
+    "code": "if (this.candleHistory.closes.length < this.config.normLength + ConfigLoader.get('internals.indicators.ogzTpoIntegrationPolicy.warmupPadding')) {"
+  },
+  {
+    "path": "core/OgzTpoIntegration.js",
+    "line": 277,
+    "code": "message: `Warming up (${this.candleHistory.closes.length}/${this.config.normLength + ConfigLoader.get('internals.indicators.ogzTpoIntegrationPolicy.warmupPadding')})`"
+  },
+  {
+    "path": "core/OptimizedIndicators.js",
+    "line": 45,
+    "code": "const indicatorSettings = ConfigLoader.get('indicators.optimized');"
+  },
+  {
+    "path": "core/OptimizedIndicators.js",
+    "line": 46,
+    "code": "const indicatorInternals = ConfigLoader.get('internals.indicators.optimized');"
+  },
+  {
+    "path": "core/OptimizedIndicators.js",
+    "line": 70,
+    "code": "const settings = ConfigLoader.get('indicators.optimized');"
+  },
+  {
+    "path": "core/OptimizedIndicators.js",
+    "line": 75,
+    "code": "const internals = ConfigLoader.get('internals.indicators.optimized');"
+  },
+  {
+    "path": "core/OptimizedIndicators.js",
+    "line": 244,
+    "code": "const minCandles = ConfigLoader.get('mode.testMode') === true ? 1 : this.config.macdSlowPeriod;"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 87,
+    "code": "signal: AbortSignal.timeout(ConfigLoader.getInternalsFileValue('executionPolicy.orderExecutor.brokerRequestDeadlineMs')),"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 160,
+    "code": "const tolerance = ConfigLoader.getInternalsFileValue('executionPolicy.orderExecutor.fillLifecycleQuantityTolerance');"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 209,
+    "code": "const evidence = await this.ctx.orderRouter.getExecutionOrder(order, { signal: AbortSignal.timeout(ConfigLoader.getInternalsFileValue('executionPolicy.orderExecutor.brokerRequestDeadlineMs')) });"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 271,
+    "code": "signal: AbortSignal.timeout(ConfigLoader.getInternalsFileValue('executionPolicy.orderExecutor.brokerRequestDeadlineMs')),"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 441,
+    "code": "&& traiDecisionAgeMs <= ConfigLoader.getInternalsFileValue('executionPolicy.orderExecutor.traiDecisionMaximumAgeMs')"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 504,
+    "code": "if (!Array.isArray(features) || features.length === 0 || features.length > ConfigLoader.getInternalsFileValue('executionPolicy.orderExecutor.patternFeatureMaximumLength')) {"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 856,
+    "code": "const tolerance = Math.max(Math.abs(plannedQuantity) * ConfigLoader.getInternalsFileValue('executionPolicy.orderExecutor.acceptedQuantityRelativeTolerance'), ConfigLoader.getInternalsFileValue('executionPolicy.orderExecutor.acceptedQuantityAbsoluteTolerance'));"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 1052,
+    "code": "&& filledQuantity + ConfigLoader.getInternalsFileValue('executionPolicy.orderExecutor.fullExitQuantityTolerance') >= remainingQuantity;"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 1082,
+    "code": "return symbol === targetSymbol && size !== null && size > ConfigLoader.getInternalsFileValue('executionPolicy.orderExecutor.matchingPositionMinimumSize');"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 1130,
+    "code": "const webhookTimeout = ConfigLoader.getInternalsFileValue('webhookOrders.timeoutMs');"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 1131,
+    "code": "return webhookTimeout * ConfigLoader.getInternalsFileValue('executionPolicy.orderExecutor.exitIntentTimeoutMultiplier');"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 1963,
+    "code": "activeRisk + proposedRisk > singleEntryRisk * aggregateRiskCap + ConfigLoader.getInternalsFileValue('executionPolicy.orderExecutor.scaleInAggregateRiskToleranceUsd')"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 2135,
+    "code": "if ((this.tradeExitCount % ConfigLoader.getInternalsFileValue('executionPolicy.orderExecutor.patternHealthEveryExits') !== 0 && rejectedSinceHealth === 0) || this._patternOutcomeRecordingDisabled()) {"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 2184,
+    "code": "const body = typeof response?.body === 'string' ? response.body.slice(0, ConfigLoader.getInternalsFileValue('executionPolicy.orderExecutor.brokerResultPreviewLength')) : null;"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 2249,
+    "code": "const absoluteCap = ConfigLoader.get('entryLogic.sizing.absoluteCapPercent');"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 2357,
+    "code": "const tolerance = ConfigLoader.getInternalsFileValue('executionPolicy.orderExecutor.fillLifecycleQuantityTolerance');"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 2398,
+    "code": "const value = Number(ConfigLoader.get(path));"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 2428,
+    "code": "enabled: ConfigLoader.get('entryLogic.sizing.stockShareRange.enabled'),"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 2429,
+    "code": "minShares: ConfigLoader.get('entryLogic.sizing.stockShareRange.minShares'),"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 2430,
+    "code": "maxShares: ConfigLoader.get('entryLogic.sizing.stockShareRange.maxShares'),"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 2431,
+    "code": "maxNotionalUsd: ConfigLoader.get('entryLogic.sizing.stockShareRange.maxNotionalUsd'),"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 2432,
+    "code": "consistencyCapBuffer: ConfigLoader.get('entryLogic.sizing.stockShareRange.consistencyCapBuffer'),"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 2433,
+    "code": "dailyLossRiskFraction: ConfigLoader.get('entryLogic.sizing.stockShareRange.dailyLossRiskFraction'),"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 2473,
+    "code": "const consistencyEnabled = ConfigLoader.get('evalRules.enabled') === true"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 2474,
+    "code": "&& ConfigLoader.get('evalRules.ttp.consistency.enabled') === true;"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 2495,
+    "code": "const accountLimitsEnabled = ConfigLoader.get('evalRules.enabled') === true"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 2496,
+    "code": "&& ConfigLoader.get('evalRules.ttp.accountLimits.enabled') === true;"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 2590,
+    "code": "configuration: ConfigLoader.getReceipt(),"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 2603,
+    "code": "const maxPositionSizeUsd = currentBalance * ConfigLoader.get('positionSizing.maxPositionSize');"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 2612,
+    "code": "const maxTotalExposure = ConfigLoader.get('positionSizing.maxTotalExposure');"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 2622,
+    "code": "const simulationSlippage = this.ctx.backtestMode || this.ctx.paperTrading ? ConfigLoader.get('fees.slippage') : 0;"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 2662,
+    "code": "configuredBasePercent: ConfigLoader.get('positionSizing.basePositionSize'),"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 2987,
+    "code": "responseBody: typeof response?.body === 'string' ? response.body.slice(0, ConfigLoader.getInternalsFileValue('executionPolicy.orderExecutor.brokerResultPreviewLength')) : null,"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 3210,
+    "code": "const maxPositions = ConfigLoader.get('positionSizing.maxPositions');"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 3262,
+    "code": "const configuredMinConfidence = ConfigLoader.get('confidence.minTradeConfidence');"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 3287,
+    "code": "const dynamicSizingEnabled = ConfigLoader.get('features.enableDynamicSizing') === true;"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 3290,
+    "code": "basePositionPercent = ConfigLoader.get('positionSizing.basePositionSize');"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 3294,
+    "code": "const confidenceSizing = ConfigLoader.get('internals.confidenceSizing');"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 3304,
+    "code": "const maxPositionPercent = ConfigLoader.get('positionSizing.maxPositionSize');"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 3653,
+    "code": "const responseBody = this._webhookResponseBody(webhookResult).slice(0, ConfigLoader.getInternalsFileValue('executionPolicy.orderExecutor.brokerResultPreviewLength'));"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 3709,
+    "code": "const responseBody = this._webhookResponseBody(webhookResult).slice(0, ConfigLoader.getInternalsFileValue('executionPolicy.orderExecutor.brokerResultPreviewLength'));"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 3771,
+    "code": "responseBody: this._webhookResponseBody(webhookResult).slice(0, ConfigLoader.getInternalsFileValue('executionPolicy.orderExecutor.brokerResultPreviewLength')),"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line": 3816,
+    "code": "const slippagePercent = ConfigLoader.get('fees.slippage');"
+  },
+  {
+    "path": "core/OutputPaths.js",
+    "line": 8,
+    "code": "const loadedSnapshot = ConfigLoader.getCachedSnapshot();"
+  },
+  {
+    "path": "core/OutputPaths.js",
+    "line": 11,
+    "code": "return ConfigLoader.getInternalsFileValue('paths.backtestOutputDir');"
+  },
+  {
+    "path": "core/PIDController.js",
+    "line": 126,
+    "code": "this.enabled = config.enabled ?? ConfigLoader.get('pid.enabled');"
+  },
+  {
+    "path": "core/PIDController.js",
+    "line": 127,
+    "code": "this.updateInterval = config.updateInterval ?? ConfigLoader.get('pid.updateInterval');"
+  },
+  {
+    "path": "core/PIDController.js",
+    "line": 128,
+    "code": "this.warmupTrades = config.warmupTrades ?? ConfigLoader.get('pid.warmupTrades');"
+  },
+  {
+    "path": "core/PIDController.js",
+    "line": 135,
+    "code": "Kp: ConfigLoader.get('pid.positionKp'),"
+  },
+  {
+    "path": "core/PIDController.js",
+    "line": 136,
+    "code": "Ki: ConfigLoader.get('pid.positionKi'),"
+  },
+  {
+    "path": "core/PIDController.js",
+    "line": 137,
+    "code": "Kd: ConfigLoader.get('pid.positionKd'),"
+  },
+  {
+    "path": "core/PIDController.js",
+    "line": 138,
+    "code": "setpoint: ConfigLoader.get('pid.targetEquitySlope'),"
+  },
+  {
+    "path": "core/PIDController.js",
+    "line": 139,
+    "code": "outputMin: ConfigLoader.get('pid.positionOutputMin'),"
+  },
+  {
+    "path": "core/PIDController.js",
+    "line": 140,
+    "code": "outputMax: ConfigLoader.get('pid.positionOutputMax'),"
+  },
+  {
+    "path": "core/PIDController.js",
+    "line": 141,
+    "code": "integralMax: ConfigLoader.get('pid.positionIntegralMax'),"
+  },
+  {
+    "path": "core/PIDController.js",
+    "line": 142,
+    "code": "rateLimit: ConfigLoader.get('pid.positionRateLimit'),"
+  },
+  {
+    "path": "core/PIDController.js",
+    "line": 151,
+    "code": "Kp: ConfigLoader.get('pid.regimeKp'),"
+  },
+  {
+    "path": "core/PIDController.js",
+    "line": 152,
+    "code": "Ki: ConfigLoader.get('pid.regimeKi'),"
+  },
+  {
+    "path": "core/PIDController.js",
+    "line": 153,
+    "code": "Kd: ConfigLoader.get('pid.regimeKd'),"
+  },
+  {
+    "path": "core/PIDController.js",
+    "line": 154,
+    "code": "setpoint: ConfigLoader.get('pid.targetRegimePnl'),"
+  },
+  {
+    "path": "core/PIDController.js",
+    "line": 155,
+    "code": "outputMin: ConfigLoader.get('pid.regimeOutputMin'),"
+  },
+  {
+    "path": "core/PIDController.js",
+    "line": 156,
+    "code": "outputMax: ConfigLoader.get('pid.regimeOutputMax'),"
+  },
+  {
+    "path": "core/PIDController.js",
+    "line": 157,
+    "code": "integralMax: ConfigLoader.get('pid.regimeIntegralMax'),"
+  },
+  {
+    "path": "core/PIDController.js",
+    "line": 158,
+    "code": "rateLimit: ConfigLoader.get('pid.regimeRateLimit'),"
+  },
+  {
+    "path": "core/PIDController.js",
+    "line": 165,
+    "code": "Kp: ConfigLoader.get('pid.trailKp'),"
+  },
+  {
+    "path": "core/PIDController.js",
+    "line": 166,
+    "code": "Ki: ConfigLoader.get('pid.trailKi'),"
+  },
+  {
+    "path": "core/PIDController.js",
+    "line": 167,
+    "code": "Kd: ConfigLoader.get('pid.trailKd'),"
+  },
+  {
+    "path": "core/PIDController.js",
+    "line": 168,
+    "code": "setpoint: ConfigLoader.get('pid.targetMFERatio'),"
+  },
+  {
+    "path": "core/PIDController.js",
+    "line": 169,
+    "code": "outputMin: ConfigLoader.get('pid.trailOutputMin'),"
+  },
+  {
+    "path": "core/PIDController.js",
+    "line": 170,
+    "code": "outputMax: ConfigLoader.get('pid.trailOutputMax'),"
+  },
+  {
+    "path": "core/PIDController.js",
+    "line": 171,
+    "code": "integralMax: ConfigLoader.get('pid.trailIntegralMax'),"
+  },
+  {
+    "path": "core/PIDController.js",
+    "line": 172,
+    "code": "rateLimit: ConfigLoader.get('pid.trailRateLimit'),"
+  },
+  {
+    "path": "core/PIDController.js",
+    "line": 177,
+    "code": "this.windowSize = config.windowSize ?? ConfigLoader.get('pid.windowSize');"
+  },
+  {
+    "path": "core/PatternBasedExitModel.js",
+    "line": 215,
+    "code": "return ConfigLoader.getInternalsFileValue('patternExit.tracking.targetFallback'); // Default 1.5%"
+  },
+  {
+    "path": "core/PatternBasedExitModel.js",
+    "line": 223,
+    "code": "const avgGain = stats.avgPnL || stats.averageGain || ConfigLoader.getInternalsFileValue('patternExit.tracking.averageGainFallback');"
+  },
+  {
+    "path": "core/PatternBasedExitModel.js",
+    "line": 224,
+    "code": "const winRate = stats.winRate || (stats.wins / stats.timesSeen) || ConfigLoader.getInternalsFileValue('patternExit.tracking.targetWinRateFallback');"
+  },
+  {
+    "path": "core/PatternBasedExitModel.js",
+    "line": 235,
+    "code": "if (totalWeight === 0) return ConfigLoader.getInternalsFileValue('patternExit.tracking.targetFallback');"
+  },
+  {
+    "path": "core/PatternBasedExitModel.js",
+    "line": 238,
+    "code": "return Math.max(ConfigLoader.getInternalsFileValue('patternExit.tracking.targetMin'), Math.min(ConfigLoader.getInternalsFileValue('patternExit.tracking.targetMax'), patternTarget));"
+  },
+  {
+    "path": "core/PatternBasedExitModel.js",
+    "line": 246,
+    "code": "return ConfigLoader.getInternalsFileValue('patternExit.tracking.stopFallback'); // Default 2%"
+  },
+  {
+    "path": "core/PatternBasedExitModel.js",
+    "line": 254,
+    "code": "const maxDrawdown = stats.maxDrawdown || stats.avgDrawdown || ConfigLoader.getInternalsFileValue('patternExit.tracking.drawdownFallback');"
+  },
+  {
+    "path": "core/PatternBasedExitModel.js",
+    "line": 255,
+    "code": "const winRate = stats.winRate || ConfigLoader.getInternalsFileValue('patternExit.tracking.stopWinRateFallback');"
+  },
+  {
+    "path": "core/PatternBasedExitModel.js",
+    "line": 259,
+    "code": "weightedStop += maxDrawdown * ConfigLoader.getInternalsFileValue('patternExit.tracking.drawdownBuffer') * weight;"
+  },
+  {
+    "path": "core/PatternBasedExitModel.js",
+    "line": 263,
+    "code": "if (totalWeight === 0) return ConfigLoader.getInternalsFileValue('patternExit.tracking.stopFallback');"
+  },
+  {
+    "path": "core/PatternBasedExitModel.js",
+    "line": 266,
+    "code": "return Math.max(ConfigLoader.getInternalsFileValue('patternExit.tracking.stopMin'), Math.min(ConfigLoader.getInternalsFileValue('patternExit.tracking.stopMax'), patternStop));"
+  },
+  {
+    "path": "core/PatternMemoryBank.js",
+    "line": 126,
+    "code": "const patternMemoryConfig = ConfigLoader.getSection('patternMemory');"
+  },
+  {
+    "path": "core/PatternMemoryBank.js",
+    "line": 161,
+    "code": "return explicitMode || ConfigLoader.load({ silent: true }).config.mode.execution;"
+  },
+  {
+    "path": "core/PatternMemoryBank.js",
+    "line": 168,
+    "code": ": ConfigLoader.load({ silent: true }).config.paths.dataDir;"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 80,
+    "code": "...ConfigLoader.get('performanceAnalysis'),"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 81,
+    "code": "...ConfigLoader.get('internals.performanceAnalysis'),"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 372,
+    "code": "let entryQuality = ConfigLoader.getInternalsFileValue('analysisPolicy.performance.entryBase');"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 380,
+    "code": "entryQuality += confidence * ConfigLoader.getInternalsFileValue('analysisPolicy.performance.entryPatternWeight'); // Max 0.3 boost from pattern confidence"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 398,
+    "code": "entryQuality += ConfigLoader.getInternalsFileValue('analysisPolicy.performance.entryTrendBonus');"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 400,
+    "code": "entryQuality -= ConfigLoader.getInternalsFileValue('analysisPolicy.performance.entryTrendPenalty');"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 412,
+    "code": "if ((analysisData.rsi < ConfigLoader.getInternalsFileValue('analysisPolicy.performance.entryRsiLow') && normalizedDirection === 'buy') ||"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 413,
+    "code": "(analysisData.rsi > ConfigLoader.getInternalsFileValue('analysisPolicy.performance.entryRsiHigh') && normalizedDirection === 'sell')) {"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 414,
+    "code": "entryQuality += ConfigLoader.getInternalsFileValue('analysisPolicy.performance.entryRsiBonus');"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 425,
+    "code": "entryQuality += ConfigLoader.getInternalsFileValue('analysisPolicy.performance.entrySrBonus');"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 448,
+    "code": "let exitQuality = ConfigLoader.getInternalsFileValue('analysisPolicy.performance.exitBase');"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 459,
+    "code": "exitQuality += ConfigLoader.getInternalsFileValue('analysisPolicy.performance.disciplinedExitBonus'); // Disciplined exit"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 467,
+    "code": "if (trade.holdTimeMin < ConfigLoader.getInternalsFileValue('analysisPolicy.performance.quickHoldMinutes')) {"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 470,
+    "code": "exitQuality += ConfigLoader.getInternalsFileValue('analysisPolicy.performance.quickProfitBonus');"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 473,
+    "code": "exitQuality -= ConfigLoader.getInternalsFileValue('analysisPolicy.performance.quickLossPenalty');"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 475,
+    "code": "} else if (trade.holdTimeMin > ConfigLoader.getInternalsFileValue('analysisPolicy.performance.longHoldMinutes')) {"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 477,
+    "code": "if (trade.profitable && Math.abs(trade.pnl) > ConfigLoader.getInternalsFileValue('analysisPolicy.performance.longHoldProfitThreshold')) {"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 478,
+    "code": "exitQuality += ConfigLoader.getInternalsFileValue('analysisPolicy.performance.longHoldProfitBonus');"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 480,
+    "code": "exitQuality -= ConfigLoader.getInternalsFileValue('analysisPolicy.performance.longHoldPenalty'); // Holding too long without significant profit"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 499,
+    "code": "exitQuality += ConfigLoader.getInternalsFileValue('analysisPolicy.performance.exitSrBonus');"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 522,
+    "code": "let patternAccuracy = ConfigLoader.getInternalsFileValue('analysisPolicy.performance.patternBase');"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 555,
+    "code": "patternAccuracy += ConfigLoader.getInternalsFileValue('analysisPolicy.performance.exactPatternBonus');"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 569,
+    "code": "patternAccuracy += ConfigLoader.getInternalsFileValue('analysisPolicy.performance.correctPatternDirectionBonus');"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 571,
+    "code": "patternAccuracy -= ConfigLoader.getInternalsFileValue('analysisPolicy.performance.incorrectPatternDirectionPenalty');"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 583,
+    "code": "if (history.trades > ConfigLoader.getInternalsFileValue('analysisPolicy.performance.patternHistoryMinimumExclusive')) {"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 587,
+    "code": "if (historicalWinRate > ConfigLoader.getInternalsFileValue('analysisPolicy.performance.patternHistoryHighWinRate')) {"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 588,
+    "code": "patternAccuracy += ConfigLoader.getInternalsFileValue('analysisPolicy.performance.patternHistoryBonus');"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 589,
+    "code": "} else if (historicalWinRate < ConfigLoader.getInternalsFileValue('analysisPolicy.performance.patternHistoryLowWinRate')) {"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 590,
+    "code": "patternAccuracy -= ConfigLoader.getInternalsFileValue('analysisPolicy.performance.patternHistoryPenalty');"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 609,
+    "code": "const proximityThreshold = ConfigLoader.getInternalsFileValue('analysisPolicy.performance.srProximityFraction');"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 657,
+    "code": "if (qualityScore < ConfigLoader.getInternalsFileValue('analysisPolicy.performance.improvementQualityThreshold')) {"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 659,
+    "code": "if (trade.qualityComponents && trade.qualityComponents.entryQuality < ConfigLoader.getInternalsFileValue('analysisPolicy.performance.improvementEntryThreshold')) {"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 668,
+    "code": "if (trade.qualityComponents && trade.qualityComponents.exitQuality < ConfigLoader.getInternalsFileValue('analysisPolicy.performance.improvementExitThreshold')) {"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 677,
+    "code": "if (trade.holdTimeMin < ConfigLoader.getInternalsFileValue('analysisPolicy.performance.improvementQuickLossMinutes') && !trade.profitable) {"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 685,
+    "code": "if (trade.holdTimeMin > ConfigLoader.getInternalsFileValue('analysisPolicy.performance.improvementLongLossMinutes') && !trade.profitable) {"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 756,
+    "code": "if (this.state.totalTrades < ConfigLoader.getInternalsFileValue('analysisPolicy.performance.edgeMinimumTrades')) {"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 838,
+    "code": "const significance = Math.min(1, delta / (ConfigLoader.getInternalsFileValue('analysisPolicy.performance.significanceVariationMultiplier') * expectedVariation));"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 867,
+    "code": "if (this.state.averageQuality < ConfigLoader.getInternalsFileValue('analysisPolicy.performance.recommendationQualityThreshold') && this.state.qualityScores.length >= ConfigLoader.getInternalsFileValue('analysisPolicy.performance.recommendationMinimumSamples')) {"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 873,
+    "code": "confidence: ConfigLoader.getInternalsFileValue('analysisPolicy.performance.qualityRecommendationConfidence'),"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 886,
+    "code": "confidence: ConfigLoader.getInternalsFileValue('analysisPolicy.performance.patternRecommendationConfidence'),"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 909,
+    "code": "if (stats.trades >= ConfigLoader.getInternalsFileValue('analysisPolicy.performance.ineffectiveMinimumTrades') && stats.winRate < ConfigLoader.getInternalsFileValue('analysisPolicy.performance.ineffectiveWinRateThreshold')) {"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 931,
+    "code": "if (score >= ConfigLoader.getInternalsFileValue('analysisPolicy.performance.excellentThreshold')) return 'excellent';"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 932,
+    "code": "if (score >= ConfigLoader.getInternalsFileValue('analysisPolicy.performance.goodThreshold')) return 'good';"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 933,
+    "code": "if (score >= ConfigLoader.getInternalsFileValue('analysisPolicy.performance.satisfactoryThreshold')) return 'satisfactory';"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 934,
+    "code": "if (score >= ConfigLoader.getInternalsFileValue('analysisPolicy.performance.needsImprovementThreshold')) return 'needs improvement';"
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line": 935,
+    "code": "if (score >= ConfigLoader.getInternalsFileValue('analysisPolicy.performance.poorThreshold')) return 'poor';"
+  },
+  {
+    "path": "core/PositionSizer.js",
+    "line": 28,
+    "code": "const fromConfig = ConfigLoader.get('positionSizing.maxPositionSize');"
+  },
+  {
+    "path": "core/RegimeDetector.js",
+    "line": 170,
+    "code": "if (recent.length < ConfigLoader.getInternalsFileValue('analysisPolicy.regime.directionalMinimumCandles')) return 0;"
+  },
+  {
+    "path": "core/RuntimeConfigProof.js",
+    "line": 47,
+    "code": "const value = ConfigLoader.get(path);"
+  },
+  {
+    "path": "core/RuntimeConfigProof.js",
+    "line": 83,
+    "code": "? ConfigLoader.getTuningProfileStatus()"
+  },
+  {
+    "path": "core/SessionRouter.js",
+    "line": 49,
+    "code": "const WIND_DOWN_SOFT_STOP_MINUTES = ConfigLoader.getInternalsFileValue('sessionRouter.fixedPolicy.softStopMinutes');"
+  },
+  {
+    "path": "core/SessionRouter.js",
+    "line": 50,
+    "code": "const WIND_DOWN_WARN_MINUTES = ConfigLoader.getInternalsFileValue('sessionRouter.fixedPolicy.warnMinutes');"
+  },
+  {
+    "path": "core/SessionRouter.js",
+    "line": 51,
+    "code": "const WIND_DOWN_FORCE_FLATTEN_MINUTES = ConfigLoader.getInternalsFileValue('sessionRouter.fixedPolicy.forceFlattenMinutes');"
+  },
+  {
+    "path": "core/SingletonLock.js",
+    "line": 32,
+    "code": "? ConfigLoader.getInternalsFileValue('singleton.monitorIntervalMs')"
+  },
+  {
+    "path": "core/StateManager.js",
+    "line": 125,
+    "code": "ConfigLoader.load({ silent: true });"
+  },
+  {
+    "path": "core/StateManager.js",
+    "line": 537,
+    "code": "balance: ConfigLoader.get('startingBalance'),           // Available USD (not locked in positions)"
+  },
+  {
+    "path": "core/StateManager.js",
+    "line": 538,
+    "code": "totalBalance: ConfigLoader.get('startingBalance'),      // Total account value in USD"
+  },
+  {
+    "path": "core/StateManager.js",
+    "line": 539,
+    "code": "initialBalance: ConfigLoader.get('startingBalance'),    // FIX 2026-03-14: Reference point for drawdown calculation"
+  },
+  {
+    "path": "core/StateManager.js",
+    "line": 593,
+    "code": "this.maxLogSize = ConfigLoader.getInternalsFileValue('singleton.stateManagerPolicy.transactionLogLimit');"
+  },
+  {
+    "path": "core/StateManager.js",
+    "line": 2058,
+    "code": "const tolerance = ConfigLoader.getInternalsFileValue('singleton.stateManagerPolicy.activeTradeQuantityTolerance');"
+  },
+  {
+    "path": "core/StateManager.js",
+    "line": 2401,
+    "code": "const apiKey = getConfigValue('broker.alpacaApiKey');"
+  },
+  {
+    "path": "core/StateManager.js",
+    "line": 2544,
+    "code": "if (diff > ConfigLoader.getInternalsFileValue('singleton.stateManagerPolicy.balanceConsistencyToleranceUsd')) {"
+  },
+  {
+    "path": "core/StateManager.js",
+    "line": 2875,
+    "code": "stack: stack.split('\\n').slice(1, ConfigLoader.getInternalsFileValue('singleton.stateManagerPolicy.bypassStackSliceEnd')).join('\\n')"
+  },
+  {
+    "path": "core/StateManager.js",
+    "line": 3059,
+    "code": "|| value.trim() !== value || value.length === 0 || value.length > ConfigLoader.getInternalsFileValue('singleton.stateManagerPolicy.operatorStopIdentityMaxLength'))) {"
+  },
+  {
+    "path": "core/StateManager.js",
+    "line": 3077,
+    "code": "persistence: getConfigValue('mode.backtest') ? 'backtest_memory_only' : 'state_file',"
+  },
+  {
+    "path": "core/StateManager.js",
+    "line": 3101,
+    "code": "persistence: getConfigValue('mode.backtest') ? 'backtest_memory_only' : 'state_file',"
+  },
+  {
+    "path": "core/StateManager.js",
+    "line": 3500,
+    "code": "const fillNotionalTolerance = Math.max(ConfigLoader.getInternalsFileValue('singleton.stateManagerPolicy.fillNotionalAbsoluteToleranceUsd'), Math.abs(expectedFilledSizeUsd) * ConfigLoader.getInternalsFileValue('singleton.stateManagerPolicy.fillNotionalRelativeTolerance'));"
+  },
+  {
+    "path": "core/StateManager.js",
+    "line": 3630,
+    "code": "const tolerance = ConfigLoader.getInternalsFileValue('singleton.stateManagerPolicy.fillQuantityTolerance');"
+  },
+  {
+    "path": "core/StateManager.js",
+    "line": 4226,
+    "code": "if (getConfigValue('mode.backtest')) {"
+  },
+  {
+    "path": "core/StateManager.js",
+    "line": 4232,
+    "code": "const dataDir = getConfigValue('paths.dataDir');"
+  },
+  {
+    "path": "core/StateManager.js",
+    "line": 4233,
+    "code": "const stateFile = getConfigValue('paths.stateFile');"
+  },
+  {
+    "path": "core/StateManager.js",
+    "line": 4301,
+    "code": "if (getConfigValue('mode.backtest')) {"
+  },
+  {
+    "path": "core/StateManager.js",
+    "line": 4306,
+    "code": "const initialBalance = getConfigValue('startingBalance');"
+  },
+  {
+    "path": "core/StateManager.js",
+    "line": 4314,
+    "code": "if (getConfigValue('backtest.freshStart')) {"
+  },
+  {
+    "path": "core/StateManager.js",
+    "line": 4315,
+    "code": "if (getConfigValue('mode.liveTrading')) {"
+  },
+  {
+    "path": "core/StateManager.js",
+    "line": 4322,
+    "code": "const initialBalance = getConfigValue('startingBalance');"
+  },
+  {
+    "path": "core/StateManager.js",
+    "line": 4330,
+    "code": "const dataDir = getConfigValue('paths.dataDir');"
+  },
+  {
+    "path": "core/StateManager.js",
+    "line": 4331,
+    "code": "const stateFile = getConfigValue('paths.stateFile');"
+  },
+  {
+    "path": "core/StateManager.js",
+    "line": 4633,
+    "code": "const initialBalance = getConfigValue('startingBalance');"
+  },
+  {
+    "path": "core/StateManager.js",
+    "line": 4762,
+    "code": "const heartbeatMs = Number(ConfigLoader.get('dashboard.stateUpdateHeartbeatMs'));"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 418,
+    "code": "const config = ConfigLoader.get('strategies.RSI');"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 461,
+    "code": "...ConfigLoader.get('strategies.EMASMACrossover'),"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 462,
+    "code": "entryEventsOnly: booleanConfigValue(ConfigLoader.get('strategyBehavior.emaCrossover.entryEventsOnly'), 'emaCrossover.entryEventsOnly'),"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 463,
+    "code": "confirmBars: finiteConfigNumber(ConfigLoader.get('strategyBehavior.emaCrossover.confirmBars'), 'emaCrossover.confirmBars', 0),"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 464,
+    "code": "warmupBars: finiteConfigNumber(ConfigLoader.get('strategyBehavior.emaCrossover.warmupBars'), 'emaCrossover.warmupBars', 1),"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 469,
+    "code": "const strategyListConfig = ConfigLoader.get('strategyBehavior.trendRegimeGate.strategies');"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 472,
+    "code": "enabled: booleanConfigValue(ConfigLoader.get('strategyBehavior.trendRegimeGate.enabled'), 'trendRegimeGate.enabled'),"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 473,
+    "code": "minConfidence: finiteConfigNumber(ConfigLoader.get('strategyBehavior.trendRegimeGate.minConfidence'), 'trendRegimeGate.minConfidence', 0),"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 480,
+    "code": "enabled: booleanConfigValue(ConfigLoader.get('strategyBehavior.atrContracts.enabled'), 'atrContracts.enabled'),"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 481,
+    "code": "stopMultiplier: finiteConfigNumber(ConfigLoader.get('strategyBehavior.atrContracts.stopMultiplier'), 'atrContracts.stopMultiplier', 0),"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 482,
+    "code": "trailMultiplier: finiteConfigNumber(ConfigLoader.get('strategyBehavior.atrContracts.trailMultiplier'), 'atrContracts.trailMultiplier', 0),"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 483,
+    "code": "trailingActivationR: finiteConfigNumber(ConfigLoader.get('strategyBehavior.atrContracts.trailingActivationR'), 'atrContracts.trailingActivationR', 0),"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 611,
+    "code": "const timeframeValue = ConfigLoader.get(`exitContracts.${strategyName}.timeframes.${normalizedTimeframe}.${key}`, MISSING_EXIT_CONTRACT_VALUE);"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 616,
+    "code": "const strategyValue = ConfigLoader.get(`exitContracts.${strategyName}.${key}`, MISSING_EXIT_CONTRACT_VALUE);"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 620,
+    "code": "const strategyContract = ConfigLoader.get(`exitContracts.${strategyName}`, MISSING_EXIT_CONTRACT_VALUE);"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 625,
+    "code": "const defaultTimeframeValue = ConfigLoader.get(`exitContracts.default.timeframes.${normalizedTimeframe}.${key}`, MISSING_EXIT_CONTRACT_VALUE);"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 631,
+    "code": "value: ConfigLoader.get(`exitContracts.default.${key}`, null),"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 818,
+    "code": "this.strategyDiagnostics = ConfigLoader.get('observability.strategyDiagnostics') === true;"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 834,
+    "code": "this.openingRangeBreakoutEntryConfigProvider = () => ConfigLoader.get('strategies.OpeningRangeBreakout');"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 835,
+    "code": "this.openingRangeBreakoutExitConfigProvider = () => ConfigLoader.get('exitContracts.OpeningRangeBreakout');"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 849,
+    "code": "ConfigLoader.get('strategies.MADynamicSR'),"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 850,
+    "code": "() => ConfigLoader.get('strategies.MADynamicSR')"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 853,
+    "code": "...ConfigLoader.get('strategies.LiquiditySweep'),"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 854,
+    "code": "verbose: ConfigLoader.get('observability.backtestVerbose') === true,"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 857,
+    "code": "this.breakAndRetestConfigProvider = () => ConfigLoader.get('strategies.BreakRetest');"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 858,
+    "code": "this.breakAndRetestExitConfigProvider = () => ConfigLoader.get('exitContracts.BreakRetest');"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 861,
+    "code": "const noWickConfig = ConfigLoader.get('strategies.NoWickImbalance');"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 862,
+    "code": "const noWickExitConfig = () => ConfigLoader.get('exitContracts.NoWickImbalance');"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 865,
+    "code": "() => Number(ConfigLoader.get('strategies.NoWickImbalance.confidence')),"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 866,
+    "code": "() => ConfigLoader.get('strategies.NoWickImbalance'),"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 870,
+    "code": "this.ogzTpoConfigProvider = () => ConfigLoader.get('strategies.OGZTPO');"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 872,
+    "code": "this.smartMoneySweepConfigProvider = () => ({ ...ConfigLoader.get('strategies.SmartMoneySweep'), debug: ConfigLoader.get('observability.smartMoneyDebug') === true });"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 874,
+    "code": "this.donchianEntryConfigProvider = () => ConfigLoader.get('strategies.DonchianBreakout');"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 875,
+    "code": "this.donchianExitConfigProvider = () => ConfigLoader.get('exitContracts.DonchianBreakout');"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 880,
+    "code": "const soloFilter = ConfigLoader.get('strategies.soloFilter');"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 922,
+    "code": "return ConfigLoader.get('confidence.minStrategyConfidence');"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 926,
+    "code": "const serviceConfig = ConfigLoader.get('orchestrator.mtfConfluenceService');"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 929,
+    "code": "activeTimeframes: ConfigLoader.get('orchestrator.mtfTimeframes'),"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 932,
+    "code": "maxCandlesByTimeframe: ConfigLoader.get('internals.multiTimeframe.maxCandlesByTimeframe'),"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 1003,
+    "code": ": ctx.priceHistory.length < ConfigLoader.get('orchestrator.minCandlesMTF') ? 'insufficient_candles' : null;"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 1196,
+    "code": "const booster = ConfigLoader.get('orchestrator.mtfConfluenceBooster');"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 1197,
+    "code": "const strategyMtf = ConfigLoader.get('orchestrator.strategyMtfConfluence');"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 1202,
+    "code": "const config = ConfigLoader.get('orchestrator.mtfConfluenceBooster');"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 1225,
+    "code": "const strategyConfig = ConfigLoader.get(`strategies.${result.strategyName}`);"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 1286,
+    "code": "const strategyMtfConfig = ConfigLoader.get('orchestrator.strategyMtfConfluence');"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 1348,
+    "code": "const cfg = ConfigLoader.get('orchestrator.emaCrossoverMtf');"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 1395,
+    "code": "const cfg = ConfigLoader.get('orchestrator.maDynamicSRMtf');"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 1428,
+    "code": "const cfg = ConfigLoader.get('orchestrator.rsiMtf');"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 1457,
+    "code": "const cfg = ConfigLoader.get('orchestrator.ogzTpoMtf');"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 1559,
+    "code": "if (!candles || candles.length < ConfigLoader.get('orchestrator.minCandlesEMA')) return null;"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 1603,
+    "code": "if (fib && fib.distance < ConfigLoader.get('orchestrator.fibDistanceEMA')) {"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 1605,
+    "code": "const boost = fib.isGoldenZone ? ConfigLoader.get('orchestrator.fibBoostGolden') : ConfigLoader.get('orchestrator.fibBoostNormal');"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 1629,
+    "code": "if (!candles || candles.length < ConfigLoader.get('orchestrator.minCandlesMASR')) return null;"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 1638,
+    "code": "ConfigLoader.get('strategies.MADynamicSR'),"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 1639,
+    "code": "() => ConfigLoader.get('strategies.MADynamicSR')"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 1665,
+    "code": "if (fib && fib.distance < ConfigLoader.get('orchestrator.fibDistanceMASR')) {"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 1666,
+    "code": "const boost = fib.isGoldenZone ? ConfigLoader.get('orchestrator.fibBoostGolden') : ConfigLoader.get('orchestrator.fibBoostNormal');"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 1691,
+    "code": "if (!candles || candles.length < ConfigLoader.get('orchestrator.minCandlesSweep')) {"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 1692,
+    "code": "if (this.strategyDiagnostics) console.log(`[DIAG] LiquiditySweep: NOT ENOUGH CANDLES (${candles?.length || 0} < ${ConfigLoader.get('orchestrator.minCandlesSweep')})`);"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 1725,
+    "code": "if (fib && fib.distance < ConfigLoader.get('orchestrator.fibDistanceSweep')) {"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 1726,
+    "code": "const boost = fib.isGoldenZone ? ConfigLoader.get('orchestrator.fibBoostGolden') : ConfigLoader.get('orchestrator.fibBoostNormal');"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 1868,
+    "code": "const marketRegimeVote = ConfigLoader.get('internals.orchestrator.marketRegimeVote');"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 1920,
+    "code": "if (!candles || candles.length < ConfigLoader.get('orchestrator.minCandlesTPO')) return null;"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 2025,
+    "code": "const smartMoneyFib = ConfigLoader.get('internals.orchestrator.smartMoneyFib');"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 2028,
+    "code": "if (!candles || candles.length < ConfigLoader.get('orchestrator.minCandlesSmartMoneySweep')) return null;"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 2060,
+    "code": "const boost = fib.isGoldenZone ? ConfigLoader.get('orchestrator.fibBoostGolden') : ConfigLoader.get('orchestrator.fibBoostNormal');"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 2116,
+    "code": "ConfigLoader.get('strategies.PropSafeEMAPullback'),"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 2117,
+    "code": "ConfigLoader.get('exitContracts.PropSafeEMAPullback')"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 2127,
+    "code": "ConfigLoader.get('strategies.PropSafeEMAPullback'),"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 2128,
+    "code": "ConfigLoader.get('exitContracts.PropSafeEMAPullback')"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 2132,
+    "code": "ConfigLoader.get('strategies.PropSafeEMAPullback'),"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 2133,
+    "code": "ConfigLoader.get('exitContracts.PropSafeEMAPullback')"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 2140,
+    "code": "ConfigLoader.get('strategies.EMATrendRetest'),"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 2141,
+    "code": "ConfigLoader.get('exitContracts.EMATrendRetest')"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 2151,
+    "code": "ConfigLoader.get('strategies.EMATrendRetest'),"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 2152,
+    "code": "ConfigLoader.get('exitContracts.EMATrendRetest')"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 2156,
+    "code": "ConfigLoader.get('strategies.EMATrendRetest'),"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 2157,
+    "code": "ConfigLoader.get('exitContracts.EMATrendRetest')"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 2164,
+    "code": "ConfigLoader.get('strategies.RSI2MeanReversion'),"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 2165,
+    "code": "ConfigLoader.get('exitContracts.RSI2MeanReversion')"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 2175,
+    "code": "ConfigLoader.get('strategies.RSI2MeanReversion'),"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 2176,
+    "code": "ConfigLoader.get('exitContracts.RSI2MeanReversion')"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 2180,
+    "code": "ConfigLoader.get('strategies.RSI2MeanReversion'),"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 2181,
+    "code": "ConfigLoader.get('exitContracts.RSI2MeanReversion')"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 2187,
+    "code": "const timeSeriesMomentumEntryConfigProvider = () => ConfigLoader.get('strategies.TimeSeriesMomentum');"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 2188,
+    "code": "const timeSeriesMomentumExitConfigProvider = () => ConfigLoader.get('exitContracts.TimeSeriesMomentum');"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 2220,
+    "code": "const pipeline = ConfigLoader.get('pipeline');"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 2257,
+    "code": "this.pipelineConfiguration = ConfigLoader.load().fingerprint;"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 2271,
+    "code": "if (this.pipelineConfiguration !== ConfigLoader.load().fingerprint) this._applyPipelineToggles();"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 2274,
+    "code": "const entrySizingInput = ConfigLoader.getEntrySizingInput();"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 2546,
+    "code": "const atrFilterEnabled = ConfigLoader.get('filters.atrEnabled');"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 2547,
+    "code": "const globalAtrMin = ConfigLoader.get('filters.atrMinPercent');"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 2612,
+    "code": "const regimeBoosts = ConfigLoader.get('regimeBoosts');"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 2645,
+    "code": "const regimeType = regimeConfidence >= ConfigLoader.get('strategyBehavior.regimeBoostMinConfidence') ? detectedRegimeType : 'unknown';"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 2709,
+    "code": "const volumeProfileBoosts = ConfigLoader.get('volumeProfileBoosts');"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 2728,
+    "code": "const volumeProfileZones = ConfigLoader.get('internals.orchestrator.volumeProfileZones');"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line": 2880,
+    "code": "const confluenceConfig = ConfigLoader.get('internals.orchestrator.confluence');"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 67,
+    "code": "this.patternIntegration = ConfigLoader.get('mode.backtest') === true"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 68,
+    "code": "? null : new TRAIPatternIntegration(ConfigLoader.get('trai.patternPackPath'));"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 75,
+    "code": "const settings = ConfigLoader.get('trai');"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 238,
+    "code": "decision.patternMemoryPolicy = ConfigLoader.get('mode.backtest') === true ? 'backtest_harvest_only' : 'learned_decisions';"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 296,
+    "code": "const useLLM = normalizedSignal.confidence >= ConfigLoader.get('internals.trai.decisionClassification.llmConfidenceLow') && normalizedSignal.confidence <= ConfigLoader.get('internals.trai.decisionClassification.llmConfidenceHigh');"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 458,
+    "code": "} else if (analysis.volatility < ConfigLoader.get('internals.trai.decisionClassification.volatilityLow')) {"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 460,
+    "code": "} else if (analysis.volatility > ConfigLoader.get('internals.trai.decisionClassification.volatilityHigh')) {"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 469,
+    "code": "if (rsi > ConfigLoader.get('internals.trai.decisionClassification.rsiOverbought')) analysis.sentiment = 'overbought';"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 470,
+    "code": "else if (rsi < ConfigLoader.get('internals.trai.decisionClassification.rsiOversold')) analysis.sentiment = 'oversold';"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 471,
+    "code": "else if (rsi > ConfigLoader.get('internals.trai.decisionClassification.rsiBullish') && macd?.histogram > 0) analysis.sentiment = 'bullish';"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 472,
+    "code": "else if (rsi < ConfigLoader.get('internals.trai.decisionClassification.rsiBearish') && macd?.histogram < 0) analysis.sentiment = 'bearish';"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 572,
+    "code": "confidence = actionLower === 'hold' ? ConfigLoader.get('internals.trai.confidencePolicy.missingHoldConfidence') : ConfigLoader.get('internals.trai.confidencePolicy.missingActionConfidence');"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 577,
+    "code": "if (confidence < ConfigLoader.get('internals.trai.confidencePolicy.minimumActionConfidence')) {"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 579,
+    "code": "confidence = ConfigLoader.get('internals.trai.confidencePolicy.minimumActionConfidence'); // Minimum base confidence for actionable signals"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 587,
+    "code": "confidence += patternBoost * ConfigLoader.get('internals.trai.confidencePolicy.patternScale'); // Scale down pattern boost"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 596,
+    "code": "confidence += indicatorScore * ConfigLoader.get('internals.trai.confidencePolicy.indicatorScale'); // Scale down indicator boost"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 603,
+    "code": "confidence += ConfigLoader.get('internals.trai.confidencePolicy.alignedSentimentBonus'); // Reduced from 0.1"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 605,
+    "code": "confidence += ConfigLoader.get('internals.trai.confidencePolicy.alignedSentimentBonus'); // Reduced from 0.1"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 610,
+    "code": "confidence += ConfigLoader.get('internals.trai.confidencePolicy.lowRiskBonus'); // Reduced from 0.05"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 612,
+    "code": "confidence -= ConfigLoader.get('internals.trai.confidencePolicy.highRiskPenalty'); // Reduced from 0.1"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 617,
+    "code": "if (ConfigLoader.get('mode.backtest') !== true && patternKey && this.patternMemory.has(patternKey)) {"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 621,
+    "code": "confidence = confidence * ConfigLoader.get('internals.trai.confidencePolicy.currentWeight') + successRate * ConfigLoader.get('internals.trai.confidencePolicy.historyWeight'); // 30% weight to history"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 647,
+    "code": "boost += ConfigLoader.get('internals.trai.confidencePolicy.strongPatternBonus');"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 649,
+    "code": "boost += ConfigLoader.get('internals.trai.confidencePolicy.otherPatternBonus');"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 653,
+    "code": "return Math.min(ConfigLoader.get('internals.trai.confidencePolicy.patternBonusCap'), boost); // Cap at 30% boost"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 667,
+    "code": "if (rsi > ConfigLoader.get('internals.trai.confidencePolicy.rsiBroadLow') && rsi < ConfigLoader.get('internals.trai.confidencePolicy.rsiBroadHigh')) score += ConfigLoader.get('internals.trai.confidencePolicy.rsiBroadBonus');"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 668,
+    "code": "if (rsi > ConfigLoader.get('internals.trai.confidencePolicy.rsiOptimalLow') && rsi < ConfigLoader.get('internals.trai.confidencePolicy.rsiOptimalHigh')) score += ConfigLoader.get('internals.trai.confidencePolicy.rsiOptimalBonus'); // Optimal range"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 669,
+    "code": "if (macd?.histogram > 0) score += ConfigLoader.get('internals.trai.confidencePolicy.macdBonus');"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 670,
+    "code": "if (trend === 'upward' || trend === 'up' || trend === 'uptrend') score += ConfigLoader.get('internals.trai.confidencePolicy.trendBonus');"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 672,
+    "code": "if (rsi > ConfigLoader.get('internals.trai.confidencePolicy.rsiBroadLow') && rsi < ConfigLoader.get('internals.trai.confidencePolicy.rsiBroadHigh')) score += ConfigLoader.get('internals.trai.confidencePolicy.rsiBroadBonus');"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 673,
+    "code": "if (rsi > ConfigLoader.get('internals.trai.confidencePolicy.rsiOptimalLow') && rsi < ConfigLoader.get('internals.trai.confidencePolicy.rsiOptimalHigh')) score += ConfigLoader.get('internals.trai.confidencePolicy.rsiOptimalBonus');"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 674,
+    "code": "if (macd?.histogram < 0) score += ConfigLoader.get('internals.trai.confidencePolicy.macdBonus');"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 675,
+    "code": "if (trend === 'downward' || trend === 'down' || trend === 'downtrend') score += ConfigLoader.get('internals.trai.confidencePolicy.trendBonus');"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 743,
+    "code": "riskScore += volatility * ConfigLoader.get('internals.trai.riskPolicy.volatilityScale'); // Scale volatility to 0-0.5 range"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 747,
+    "code": "if (confidence < ConfigLoader.get('internals.trai.riskPolicy.lowConfidenceThreshold')) {"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 748,
+    "code": "riskScore += (ConfigLoader.get('internals.trai.riskPolicy.lowConfidenceThreshold') - confidence) * ConfigLoader.get('internals.trai.riskPolicy.lowConfidenceScale');"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 754,
+    "code": "riskScore += ConfigLoader.get('internals.trai.riskPolicy.uncertainRegimeRisk');"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 760,
+    "code": "if (hour >= ConfigLoader.get('internals.trai.riskPolicy.lowLiquidityStartHour') && hour < ConfigLoader.get('internals.trai.riskPolicy.lowLiquidityEndHour')) {"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 761,
+    "code": "riskScore += ConfigLoader.get('internals.trai.riskPolicy.lowLiquidityRisk'); // Low liquidity hours"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 804,
+    "code": "return confidence >= ConfigLoader.get('internals.trai.decisionClassification.strongRecommendationConfidence') ? 'STRONG_SELL' : 'SELL';"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 806,
+    "code": "return confidence >= ConfigLoader.get('internals.trai.decisionClassification.strongRecommendationConfidence') ? 'STRONG_BUY' : 'BUY';"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 906,
+    "code": "if (confidence > ConfigLoader.get('internals.trai.adjustmentPolicy.confidenceHigh')) {"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 909,
+    "code": "factor: ConfigLoader.get('internals.trai.adjustmentPolicy.highSizeFactor'),"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 912,
+    "code": "} else if (confidence < ConfigLoader.get('internals.trai.adjustmentPolicy.confidenceLow')) {"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 915,
+    "code": "factor: ConfigLoader.get('internals.trai.adjustmentPolicy.lowSizeFactor'),"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 921,
+    "code": "if (riskAssessment.riskScore > ConfigLoader.get('internals.trai.adjustmentPolicy.riskThreshold')) {"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 924,
+    "code": "factor: ConfigLoader.get('internals.trai.adjustmentPolicy.stopFactor'), // Tighter stop"
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line": 933,
+    "code": "factor: ConfigLoader.get('internals.trai.adjustmentPolicy.lowLiquidityTargetFactor'), // Lower target"
+  },
+  {
+    "path": "core/TRAIWebContext.js",
+    "line": 24,
+    "code": "const cryptoPatterns = structuredClone(ConfigLoader.getInternalsFileValue('trai.webContextPolicy.cryptoPatterns'));"
+  },
+  {
+    "path": "core/TRAIWebContext.js",
+    "line": 27,
+    "code": "const stockPatterns = structuredClone(ConfigLoader.getInternalsFileValue('trai.webContextPolicy.stockPatterns'));"
+  },
+  {
+    "path": "core/TRAIWebContext.js",
+    "line": 34,
+    "code": "if (pattern.startsWith(word) && word.length >= ConfigLoader.getInternalsFileValue('trai.webContextPolicy.prefixMinimumLength')) return true;"
+  },
+  {
+    "path": "core/TRAIWebContext.js",
+    "line": 35,
+    "code": "if (Math.abs(word.length - pattern.length) <= ConfigLoader.getInternalsFileValue('trai.webContextPolicy.maximumLengthDifference')) {"
+  },
+  {
+    "path": "core/TRAIWebContext.js",
+    "line": 39,
+    "code": "for (let i = 0; i < longer.length && diffs <= ConfigLoader.getInternalsFileValue('trai.webContextPolicy.differenceLoopLimit'); i++) {"
+  },
+  {
+    "path": "core/TRAIWebContext.js",
+    "line": 42,
+    "code": "if (diffs <= ConfigLoader.getInternalsFileValue('trai.webContextPolicy.maximumDifferences') && shorter.length >= ConfigLoader.getInternalsFileValue('trai.webContextPolicy.shorterMinimumLength')) return true;"
+  },
+  {
+    "path": "core/TRAIWebContext.js",
+    "line": 74,
+    "code": "w.length >= ConfigLoader.getInternalsFileValue('trai.webContextPolicy.assetWordMinimumLength') &&"
+  },
+  {
+    "path": "core/TRAIWebContext.js",
+    "line": 75,
+    "code": "!structuredClone(ConfigLoader.getInternalsFileValue('trai.webContextPolicy.assetStopWords')).includes(w)"
+  },
+  {
+    "path": "core/TRAIWebContext.js",
+    "line": 83,
+    "code": "return structuredClone(ConfigLoader.getInternalsFileValue('trai.webContextPolicy.defaultAsset'));"
+  },
+  {
+    "path": "core/TRAIWebContext.js",
+    "line": 93,
+    "code": "{ timeout: ConfigLoader.getInternalsFileValue('trai.webContextPolicy.cryptoSearchTimeoutMs') }"
+  },
+  {
+    "path": "core/TRAIWebContext.js",
+    "line": 114,
+    "code": "{ timeout: ConfigLoader.getInternalsFileValue('trai.webContextPolicy.stockSearchTimeoutMs'), headers: { 'User-Agent': 'Mozilla/5.0' } }"
+  },
+  {
+    "path": "core/TRAIWebContext.js",
+    "line": 135,
+    "code": "{ timeout: ConfigLoader.getInternalsFileValue('trai.webContextPolicy.fearGreedTimeoutMs') }"
+  },
+  {
+    "path": "core/TRAIWebContext.js",
+    "line": 158,
+    "code": "{ timeout: ConfigLoader.getInternalsFileValue('trai.webContextPolicy.newsTimeoutMs') }"
+  },
+  {
+    "path": "core/TRAIWebContext.js",
+    "line": 161,
+    "code": "const headlines = response.data.Data?.slice(0, ConfigLoader.getInternalsFileValue('trai.webContextPolicy.headlineLimit')).map(article => ({"
+  },
+  {
+    "path": "core/TRAIWebContext.js",
+    "line": 181,
+    "code": "{ timeout: ConfigLoader.getInternalsFileValue('trai.webContextPolicy.cryptoContextTimeoutMs') }"
+  },
+  {
+    "path": "core/TRAIWebContext.js",
+    "line": 207,
+    "code": "sentimentUp: data.sentiment_votes_up_percentage || ConfigLoader.getInternalsFileValue('trai.webContextPolicy.cryptoSentimentUpFallback'),"
+  },
+  {
+    "path": "core/TRAIWebContext.js",
+    "line": 208,
+    "code": "sentimentDown: data.sentiment_votes_down_percentage || ConfigLoader.getInternalsFileValue('trai.webContextPolicy.cryptoSentimentDownFallback'),"
+  },
+  {
+    "path": "core/TRAIWebContext.js",
+    "line": 221,
+    "code": "{ timeout: ConfigLoader.getInternalsFileValue('trai.webContextPolicy.stockContextTimeoutMs'), headers: { 'User-Agent': 'Mozilla/5.0' } }"
+  },
+  {
+    "path": "core/TRAIWebContext.js",
+    "line": 233,
+    "code": "const price7dAgo = closes[closes.length - ConfigLoader.getInternalsFileValue('trai.webContextPolicy.stockWeekCloseOffset')] || closes[0];"
+  },
+  {
+    "path": "core/TRAIWebContext.js",
+    "line": 255,
+    "code": "sentimentUp: ConfigLoader.getInternalsFileValue('trai.webContextPolicy.stockSentimentUp'),"
+  },
+  {
+    "path": "core/TRAIWebContext.js",
+    "line": 256,
+    "code": "sentimentDown: ConfigLoader.getInternalsFileValue('trai.webContextPolicy.stockSentimentDown')"
+  },
+  {
+    "path": "core/TRAIWebContext.js",
+    "line": 278,
+    "code": "asset = structuredClone(ConfigLoader.getInternalsFileValue('trai.webContextPolicy.defaultAsset'));"
+  },
+  {
+    "path": "core/TRAIWebContext.js",
+    "line": 291,
+    "code": "return await fetchCryptoContext(ConfigLoader.getInternalsFileValue('trai.webContextPolicy.defaultAsset.id'), ConfigLoader.getInternalsFileValue('trai.webContextPolicy.defaultAsset.symbol'));"
+  },
+  {
+    "path": "core/Telemetry.js",
+    "line": 12,
+    "code": "const defaults = ConfigLoader.getTelemetryConfig();"
+  },
+  {
+    "path": "core/TradeJournal.js",
+    "line": 101,
+    "code": "return Math.max(ConfigLoader.getInternalsFileValue('journal.tradeJournalPolicy.pnlToleranceAbsoluteUsd'), Math.abs(expected) * ConfigLoader.getInternalsFileValue('journal.tradeJournalPolicy.pnlToleranceRelative'), usdValue * ConfigLoader.getInternalsFileValue('journal.tradeJournalPolicy.pnlToleranceNotionalRelative'));"
+  },
+  {
+    "path": "core/TradeJournal.js",
+    "line": 105,
+    "code": "return Math.max(ConfigLoader.getInternalsFileValue('journal.tradeJournalPolicy.notionalToleranceAbsoluteUsd'), sizeUsd * ConfigLoader.getInternalsFileValue('journal.tradeJournalPolicy.notionalToleranceRelative'));"
+  },
+  {
+    "path": "core/TradeJournal.js",
+    "line": 110,
+    "code": "return Math.max(Number.EPSILON * Math.max(1, n), n * ConfigLoader.getInternalsFileValue('journal.tradeJournalPolicy.remainingLifecycleRelativeTolerance'));"
+  },
+  {
+    "path": "core/TradeJournal.js",
+    "line": 161,
+    "code": "getEquityCurve(limit = ConfigLoader.getInternalsFileValue('journal.tradeJournalPolicy.equityCurveDefaultLimit')) {"
+  },
+  {
+    "path": "core/TradeJournal.js",
+    "line": 211,
+    "code": "if (conf < ConfigLoader.getInternalsFileValue('journal.tradeJournalPolicy.confidenceBand55')) key = '< 55%';"
+  },
+  {
+    "path": "core/TradeJournal.js",
+    "line": 212,
+    "code": "else if (conf < ConfigLoader.getInternalsFileValue('journal.tradeJournalPolicy.confidenceBand65')) key = '55-65%';"
+  },
+  {
+    "path": "core/TradeJournal.js",
+    "line": 213,
+    "code": "else if (conf < ConfigLoader.getInternalsFileValue('journal.tradeJournalPolicy.confidenceBand75')) key = '65-75%';"
+  },
+  {
+    "path": "core/TradeJournal.js",
+    "line": 214,
+    "code": "else if (conf < ConfigLoader.getInternalsFileValue('journal.tradeJournalPolicy.confidenceBand85')) key = '75-85%';"
+  },
+  {
+    "path": "core/TradeJournal.js",
+    "line": 246,
+    "code": "getDailySummaries(days = ConfigLoader.getInternalsFileValue('journal.tradeJournalPolicy.dailySummaryDefaultDays')) {"
+  },
+  {
+    "path": "core/TradeJournal.js",
+    "line": 328,
+    "code": "recentHistory: streakHistory.slice(ConfigLoader.getInternalsFileValue('journal.tradeJournalPolicy.streakHistorySliceStart'))  // last 30 trades W/L pattern"
+  },
+  {
+    "path": "core/TradeJournal.js",
+    "line": 335,
+    "code": "const recentTrades = this.trades.slice(ConfigLoader.getInternalsFileValue('journal.tradeJournalPolicy.snapshotTradesSliceStart')).reverse();"
+  },
+  {
+    "path": "core/TradeJournal.js",
+    "line": 401,
+    "code": "dailySummaries: this.getDailySummaries(ConfigLoader.getInternalsFileValue('journal.tradeJournalPolicy.reportDailySummaryDays')),"
+  },
+  {
+    "path": "core/TradeJournal.js",
+    "line": 411,
+    "code": "equityCurve: this.getEquityCurve(ConfigLoader.getInternalsFileValue('journal.tradeJournalPolicy.reportEquityCurveLimit'))"
+  },
+  {
+    "path": "core/TradeJournal.js",
+    "line": 548,
+    "code": "if (s._pnlArray.length > ConfigLoader.getInternalsFileValue('journal.tradeJournalPolicy.pnlRollingWindow')) s._pnlArray = s._pnlArray.slice(-ConfigLoader.getInternalsFileValue('journal.tradeJournalPolicy.pnlRollingWindow'));"
+  },
+  {
+    "path": "core/TradeJournal.js",
+    "line": 574,
+    "code": "return stdDev > 0 ? (mean / stdDev * Math.sqrt(ConfigLoader.getInternalsFileValue('journal.tradeJournalPolicy.sharpeAnnualizationPeriods'))) : 0;  // Annualized"
+  },
+  {
+    "path": "core/TradeJournal.js",
+    "line": 584,
+    "code": "return downsideDev > 0 ? (mean / downsideDev * Math.sqrt(ConfigLoader.getInternalsFileValue('journal.tradeJournalPolicy.sharpeAnnualizationPeriods'))) : 0;"
+  },
+  {
+    "path": "core/TradeJournalBridge.js",
+    "line": 1132,
+    "code": "if (this._closedTradeLogKeys.length > ConfigLoader.getInternalsFileValue('journal.bridgePolicy.closedTradeLogKeyLimit')) {"
+  },
+  {
+    "path": "core/TradeJournalBridge.js",
+    "line": 1358,
+    "code": "context.droppedOrderIds = [...context.droppedOrderIds, ...droppedOrderIds].slice(ConfigLoader.getInternalsFileValue('journal.bridgePolicy.droppedOrderIdsSliceStart'));"
+  },
+  {
+    "path": "core/TradeJournalBridge.js",
+    "line": 1359,
+    "code": "context.droppedEventTypes = [...context.droppedEventTypes, ...droppedEventTypes].slice(ConfigLoader.getInternalsFileValue('journal.bridgePolicy.droppedEventTypesSliceStart'));"
+  },
+  {
+    "path": "core/TradeJournalBridge.js",
+    "line": 1650,
+    "code": "_combinedReplayList(limit = ConfigLoader.getInternalsFileValue('journal.bridgePolicy.combinedReplayDefaultLimit')) {"
+  },
+  {
+    "path": "core/TradeJournalBridge.js",
+    "line": 1700,
+    "code": "_sendReplayList(limit = ConfigLoader.getInternalsFileValue('journal.bridgePolicy.combinedReplayDefaultLimit')) {"
+  },
+  {
+    "path": "core/TradeNarrator.js",
+    "line": 275,
+    "code": "const narratorConfig = ConfigLoader.get('services.narrator');"
+  },
+  {
+    "path": "core/TradeReplayCapture.js",
+    "line": 413,
+    "code": "listReplays(limit = ConfigLoader.getInternalsFileValue('journal.replayCapturePolicy.listDefaultLimit')) {"
+  },
+  {
+    "path": "core/TradingLoop.js",
+    "line": 76,
+    "code": "if (ConfigLoader.get('observability.strategyDiagnostics') !== true) return;"
+  },
+  {
+    "path": "core/TradingLoop.js",
+    "line": 502,
+    "code": "const warmupCandles = ConfigLoader.get('entryLogic.warmupCandles');"
+  },
+  {
+    "path": "core/TradingLoop.js",
+    "line": 564,
+    "code": "configuration: ConfigLoader.getReceipt(),"
+  },
+  {
+    "path": "core/TradingLoop.js",
+    "line": 1314,
+    "code": "const warmupCandles = ConfigLoader.get('entryLogic.warmupCandles');"
+  },
+  {
+    "path": "core/TradingLoop.js",
+    "line": 1404,
+    "code": "const directionFilter = ConfigLoader.get('pipeline.directionFilter');"
+  },
+  {
+    "path": "core/TradingLoop.js",
+    "line": 1405,
+    "code": "const minConfidence = ConfigLoader.get('confidence.minTradeConfidence');"
+  },
+  {
+    "path": "core/TradingLoop.js",
+    "line": 1449,
+    "code": "maxPositions: ConfigLoader.get('positionSizing.maxPositions'),"
+  },
+  {
+    "path": "core/TradingLoop.js",
+    "line": 1478,
+    "code": "const maxPositions = ConfigLoader.get('positionSizing.maxPositions');"
+  },
+  {
+    "path": "core/TradingLoop.js",
+    "line": 1796,
+    "code": "decisionConfiguration: ConfigLoader.getReceipt(),"
+  },
+  {
+    "path": "core/TradingLoop.js",
+    "line": 2014,
+    "code": "const minPatternConf = ConfigLoader.get('confidence.candlePatternMinConfidence');"
+  },
+  {
+    "path": "core/TradingLoop.js",
+    "line": 2021,
+    "code": "const runtimeBacktestMode = ConfigLoader.get('mode.backtest') === true;"
+  },
+  {
+    "path": "core/TradingLoop.js",
+    "line": 2022,
+    "code": "const patternSaveInBacktest = ConfigLoader.get('internals.patternMemory.saveInBacktest') === true;"
+  },
+  {
+    "path": "core/TradingLoop.js",
+    "line": 2023,
+    "code": "const patternLearningEnabled = ConfigLoader.get('features.enableLearning') === true;"
+  },
+  {
+    "path": "core/TradingLoop.js",
+    "line": 2110,
+    "code": "}, ConfigLoader.get('pipeline.enableOGZTPO'));"
+  },
+  {
+    "path": "core/TradingLoop.js",
+    "line": 2162,
+    "code": "const traiPositionSize = stateManager.get('balance') * ConfigLoader.get('positionSizing.basePositionSize');"
+  },
+  {
+    "path": "core/UnifiedPatternMemory.js",
+    "line": 84,
+    "code": "const windowStart = Math.max(1, i - ConfigLoader.get('internals.patternMemory.matching.dtwWindow'));"
+  },
+  {
+    "path": "core/UnifiedPatternMemory.js",
+    "line": 85,
+    "code": "const windowEnd = Math.min(m, i + ConfigLoader.get('internals.patternMemory.matching.dtwWindow'));"
+  },
+  {
+    "path": "core/UnifiedPatternMemory.js",
+    "line": 150,
+    "code": "const ownedConfig = ConfigLoader.getSection('patternMemory');"
+  },
+  {
+    "path": "core/UnifiedPatternMemory.js",
+    "line": 206,
+    "code": "const runtimeConfig = ConfigLoader.load({ silent: true }).config;"
+  },
+  {
+    "path": "core/UnifiedPatternMemory.js",
+    "line": 246,
+    "code": "const settings = ConfigLoader.get('patternMemory');"
+  },
+  {
+    "path": "core/UnifiedPatternMemory.js",
+    "line": 250,
+    "code": "&& (!ConfigLoader.get('mode.backtest') || ConfigLoader.get('internals.patternMemory.saveInBacktest') === true),"
+  },
+  {
+    "path": "core/UnifiedPatternMemory.js",
+    "line": 265,
+    "code": "return this.storageMode !== 'backtest' && ConfigLoader.get('mode.backtest') !== true;"
+  },
+  {
+    "path": "core/UnifiedPatternMemory.js",
+    "line": 571,
+    "code": "if (totalTrades < ConfigLoader.get('internals.patternMemory.matching.dtwMinimumTrades')) continue; // Skip very sparse patterns"
+  },
+  {
+    "path": "core/UnifiedPatternMemory.js",
+    "line": 576,
+    "code": "const similarity = Math.max(0, 1 - (distance / (features.length * ConfigLoader.get('internals.patternMemory.matching.distanceScale'))));"
+  },
+  {
+    "path": "core/UnifiedPatternMemory.js",
+    "line": 601,
+    "code": "if (age > maxAgeMs && totalTrades < ConfigLoader.get('internals.patternMemory.retention.sparseTradeCutoff')) {"
+  },
+  {
+    "path": "core/UnifiedPatternMemory.js",
+    "line": 608,
+    "code": "if (now - pattern.lastSeen > maxAgeMs * ConfigLoader.get('internals.patternMemory.retention.unseenAgeMultiplier')) {"
+  },
+  {
+    "path": "core/UnifiedPatternMemory.js",
+    "line": 1137,
+    "code": "const direction = result.confidence >= ConfigLoader.get('internals.patternMemory.matching.compatBuyConfidence') ? 'buy' :"
+  },
+  {
+    "path": "core/UnifiedPatternMemory.js",
+    "line": 1138,
+    "code": "result.confidence <= ConfigLoader.get('internals.patternMemory.matching.compatSellConfidence') ? 'sell' : 'hold';"
+  },
+  {
+    "path": "core/UnifiedPatternMemory.js",
+    "line": 1144,
+    "code": "quality: result.stats ? result.stats.totalTrades / ConfigLoader.get('internals.patternMemory.matching.compatQualitySamples') : 0,"
+  },
+  {
+    "path": "core/UnifiedPatternMemory.js",
+    "line": 1159,
+    "code": "findSimilarPatterns(featuresOrQuery, threshold = ConfigLoader.get('patternMemory.querySimilarityThreshold'), limit = ConfigLoader.get('internals.patternMemory.matching.similarityLimitDefault')) {"
+  },
+  {
+    "path": "core/UnifiedPatternMemory.js",
+    "line": 1179,
+    "code": "const similarity = Math.max(0, 1 - (distance / (features.length * ConfigLoader.get('internals.patternMemory.matching.distanceScale'))));"
+  },
+  {
+    "path": "core/VolumeProfile.js",
+    "line": 27,
+    "code": "*   const vp = new VolumeProfile(() => ConfigLoader.get('strategies.VolumeProfile'));"
+  },
+  {
+    "path": "core/VolumeProfile.js",
+    "line": 63,
+    "code": "if (!priceHistory || priceHistory.length < ConfigLoader.getInternalsFileValue('volumeProfile.minimumCandles')) return;"
+  },
+  {
+    "path": "core/VolumeProfile.js",
+    "line": 211,
+    "code": "if (candles.length < ConfigLoader.getInternalsFileValue('volumeProfile.minimumCandles')) return;"
+  },
+  {
+    "path": "core/VolumeProfile.js",
+    "line": 308,
+    "code": "if (bins[i] < lvnThreshold && bins[i] < bins[i - 1] * ConfigLoader.getInternalsFileValue('volumeProfile.lvnNeighborVolumeRatio') && bins[i] < bins[i + 1] * ConfigLoader.getInternalsFileValue('volumeProfile.lvnNeighborVolumeRatio')) {"
+  },
+  {
+    "path": "core/WebSocketManager.js",
+    "line": 142,
+    "code": "? { success: true, ...ConfigLoader.getSettingsView() }"
+  },
+  {
+    "path": "core/WebSocketManager.js",
+    "line": 143,
+    "code": ": ConfigLoader.saveSettings(message);"
+  },
+  {
+    "path": "core/WebSocketManager.js",
+    "line": 146,
+    "code": "this.ctx.onSettingsApplied(ConfigLoader.getCachedSnapshot(), receipt);"
+  },
+  {
+    "path": "core/WebSocketManager.js",
+    "line": 224,
+    "code": "}, ConfigLoader.getInternalsFileValue('transport.dashboardClient.reconnectDelayMs'));"
+  },
+  {
+    "path": "core/WebSocketManager.js",
+    "line": 302,
+    "code": "const timeframe = msg.timeframe || ConfigLoader.getInternalsFileValue('runner.dashboard.initialTimeframe');"
+  },
+  {
+    "path": "core/WebSocketManager.js",
+    "line": 303,
+    "code": "const limit = msg.limit || ConfigLoader.getInternalsFileValue('runner.dashboard.historicalRequestDefaultLimit');"
+  },
+  {
+    "path": "core/WebSocketManager.js",
+    "line": 360,
+    "code": "console.log('[TRAI] Received chat query:', msg.query?.substring(0, ConfigLoader.getInternalsFileValue('transport.dashboardClient.queryLogMaxChars')) + '...');"
+  },
+  {
+    "path": "core/WebSocketManager.js",
+    "line": 390,
+    "code": "const PING_INTERVAL = ConfigLoader.getInternalsFileValue('transport.dashboardClient.pingIntervalMs'); // 15 seconds (more aggressive)"
+  },
+  {
+    "path": "core/WebSocketManager.js",
+    "line": 391,
+    "code": "const PONG_TIMEOUT = ConfigLoader.getInternalsFileValue('transport.dashboardClient.pongTimeoutMs');  // 30 seconds (miss 2 pings = dead)"
+  },
+  {
+    "path": "core/WebSocketManager.js",
+    "line": 392,
+    "code": "const DATA_TIMEOUT = ConfigLoader.getInternalsFileValue('transport.dashboardClient.dataTimeoutMs');  // 60 seconds no data = force reconnect"
+  },
+  {
+    "path": "core/WebSocketManager.js",
+    "line": 450,
+    "code": "}, ConfigLoader.getInternalsFileValue('transport.dashboardClient.watchdogPollMs')); // Check every 30s"
+  },
+  {
+    "path": "core/WebSocketManager.js",
+    "line": 523,
+    "code": "}, ConfigLoader.getInternalsFileValue('transport.dashboardClient.botStateIntervalMs'));"
+  },
+  {
+    "path": "core/indicators/IndicatorEngine.js",
+    "line": 42,
+    "code": "this._indicatorSettings = ConfigLoader.get('indicators.engine');"
+  },
+  {
+    "path": "core/indicators/IndicatorEngine.js",
+    "line": 195,
+    "code": "const settings = ConfigLoader.get('indicators.engine');"
+  },
+  {
+    "path": "core/indicators/IndicatorEngine.js",
+    "line": 495,
+    "code": "markers: this.series.markers.slice(-ConfigLoader.getInternalsFileValue('indicators.engine.renderMarkerLimit')),"
+  },
+  {
+    "path": "core/indicators/IndicatorEngine.js",
+    "line": 645,
+    "code": "const rsiSeries = this._getRSISeries(p + ConfigLoader.getInternalsFileValue('indicators.engine.stochRsiLookbackPadding')); // small lookback buffer"
+  },
+  {
+    "path": "core/indicators/IndicatorEngine.js",
+    "line": 655,
+    "code": "if (this.stochRsiState.history.length > ConfigLoader.getInternalsFileValue('indicators.engine.stochRsiHistoryLimit')) this.stochRsiState.history.shift();"
+  },
+  {
+    "path": "core/indicators/IndicatorEngine.js",
+    "line": 781,
+    "code": "const cs = this.candles.slice(-Math.max(lookback, p * ConfigLoader.getInternalsFileValue('indicators.engine.dxLookbackPeriodMultiple')));"
+  },
+  {
+    "path": "core/indicators/IndicatorEngine.js",
+    "line": 984,
+    "code": "const need = this.config.ogzTpoNormLength + ConfigLoader.getInternalsFileValue('indicators.engine.ogzTpoWarmupPadding');"
+  },
+  {
+    "path": "core/indicators/IndicatorEngine.js",
+    "line": 1117,
+    "code": "const max = this.config.maxCandles + this.config.ichimokuDisplacement + ConfigLoader.getInternalsFileValue('indicators.engine.ichimokuForwardPadding');"
+  },
+  {
+    "path": "core/indicators/IndicatorEngine.js",
+    "line": 1170,
+    "code": "const maxLook = Math.max(this.config.trendMaxLookback, ConfigLoader.getInternalsFileValue('indicators.engine.pivotMinimumLookback'));"
+  },
+  {
+    "path": "core/indicators/IndicatorEngine.js",
+    "line": 1295,
+    "code": ".slice(-Math.max(minPts, ConfigLoader.getInternalsFileValue('indicators.engine.trendMinimumRetainedPivots')));"
+  },
+  {
+    "path": "core/indicators/IndicatorEngine.js",
+    "line": 1347,
+    "code": "if (this.series.candles.length > this.config.maxSeriesPoints * ConfigLoader.getInternalsFileValue('indicators.engine.seriesRetentionMultiple')) {"
+  },
+  {
+    "path": "core/indicators/IndicatorEngine.js",
+    "line": 1348,
+    "code": "this.series.candles = this.series.candles.slice(-this.config.maxSeriesPoints * ConfigLoader.getInternalsFileValue('indicators.engine.seriesRetentionMultiple'));"
+  },
+  {
+    "path": "core/indicators/IndicatorEngine.js",
+    "line": 1497,
+    "code": "if (arr.length > this.config.maxSeriesPoints * ConfigLoader.getInternalsFileValue('indicators.engine.seriesRetentionMultiple')) this.series.lines.set(id, arr.slice(-this.config.maxSeriesPoints * ConfigLoader.getInternalsFileValue('indicators.engine.seriesRetentionMultiple')));"
+  },
+  {
+    "path": "core/indicators/IndicatorEngine.js",
+    "line": 1512,
+    "code": "const cap = this.config.maxSeriesPoints * ConfigLoader.getInternalsFileValue('indicators.engine.seriesRetentionMultiple');"
+  },
+  {
+    "path": "core/indicators/IndicatorEngine.js",
+    "line": 1525,
+    "code": "if (arr.length > this.config.maxSeriesPoints * ConfigLoader.getInternalsFileValue('indicators.engine.seriesRetentionMultiple')) this.series.panels.set(id, arr.slice(-this.config.maxSeriesPoints * ConfigLoader.getInternalsFileValue('indicators.engine.seriesRetentionMultiple')));"
+  },
+  {
+    "path": "core/indicators/TwoPoleOscillator.js",
+    "line": 109,
+    "code": "upperExtreme: ConfigLoader.getInternalsFileValue('indicators.ogzTpoReferenceBands.upperExtreme'),"
+  },
+  {
+    "path": "core/indicators/TwoPoleOscillator.js",
+    "line": 110,
+    "code": "upperZone: ConfigLoader.getInternalsFileValue('indicators.ogzTpoReferenceBands.upperZone'),"
+  },
+  {
+    "path": "core/indicators/TwoPoleOscillator.js",
+    "line": 112,
+    "code": "lowerZone: ConfigLoader.getInternalsFileValue('indicators.ogzTpoReferenceBands.lowerZone'),"
+  },
+  {
+    "path": "core/indicators/TwoPoleOscillator.js",
+    "line": 113,
+    "code": "lowerExtreme: ConfigLoader.getInternalsFileValue('indicators.ogzTpoReferenceBands.lowerExtreme')"
+  },
+  {
+    "path": "core/indicators/TwoPoleOscillator.js",
+    "line": 184,
+    "code": "for (let j = prevIndex - 1; j >= 0 && j > prevIndex - ConfigLoader.getInternalsFileValue('indicators.ogzTpoStreamingPolicy.s1ReconstructionLookback'); j--) {"
+  },
+  {
+    "path": "core/ogzTwoPoleOscillator.js",
+    "line": 130,
+    "code": "upperExtreme: ConfigLoader.getInternalsFileValue('indicators.ogzTpoReferenceBands.upperExtreme'),"
+  },
+  {
+    "path": "core/ogzTwoPoleOscillator.js",
+    "line": 131,
+    "code": "upperZone: ConfigLoader.getInternalsFileValue('indicators.ogzTpoReferenceBands.upperZone'),"
+  },
+  {
+    "path": "core/ogzTwoPoleOscillator.js",
+    "line": 133,
+    "code": "lowerZone: ConfigLoader.getInternalsFileValue('indicators.ogzTpoReferenceBands.lowerZone'),"
+  },
+  {
+    "path": "core/ogzTwoPoleOscillator.js",
+    "line": 134,
+    "code": "lowerExtreme: ConfigLoader.getInternalsFileValue('indicators.ogzTpoReferenceBands.lowerExtreme')"
+  },
+  {
+    "path": "core/ogzTwoPoleOscillator.js",
+    "line": 231,
+    "code": "upperExtreme: ConfigLoader.getInternalsFileValue('indicators.ogzTpoReferenceBands.upperExtreme'),"
+  },
+  {
+    "path": "core/ogzTwoPoleOscillator.js",
+    "line": 232,
+    "code": "upperZone: ConfigLoader.getInternalsFileValue('indicators.ogzTpoReferenceBands.upperZone'),"
+  },
+  {
+    "path": "core/ogzTwoPoleOscillator.js",
+    "line": 234,
+    "code": "lowerZone: ConfigLoader.getInternalsFileValue('indicators.ogzTpoReferenceBands.lowerZone'),"
+  },
+  {
+    "path": "core/ogzTwoPoleOscillator.js",
+    "line": 235,
+    "code": "lowerExtreme: ConfigLoader.getInternalsFileValue('indicators.ogzTpoReferenceBands.lowerExtreme')"
+  },
+  {
+    "path": "core/ogzTwoPoleOscillator.js",
+    "line": 311,
+    "code": "const tpDistance = stopDistance * ConfigLoader.getInternalsFileValue('indicators.ogzTpoRewardRiskRatio');"
+  },
+  {
+    "path": "core/ogzTwoPoleOscillator.js",
+    "line": 319,
+    "code": "riskRewardRatio: ConfigLoader.getInternalsFileValue('indicators.ogzTpoRewardRiskRatio')"
+  },
+  {
+    "path": "core/ogzTwoPoleOscillator.js",
+    "line": 327,
+    "code": "riskRewardRatio: ConfigLoader.getInternalsFileValue('indicators.ogzTpoRewardRiskRatio')"
+  },
+  {
+    "path": "core/persistent_llm_client.js",
+    "line": 115,
+    "code": "maxTokens: requireInteger(resolvedConfig, 'maxTokens', { min: 1, max: ConfigLoader.getInternalsFileValue('trai.resolverPolicy.maxTokensUpper') }),"
+  },
+  {
+    "path": "core/persistent_llm_client.js",
+    "line": 116,
+    "code": "minimumTokens: requireInteger(resolvedConfig, 'minimumTokens', { min: 0, max: ConfigLoader.getInternalsFileValue('trai.resolverPolicy.minimumTokensUpper') }),"
+  },
+  {
+    "path": "core/persistent_llm_client.js",
+    "line": 117,
+    "code": "temperature: requireNumber(resolvedConfig, 'temperature', { min: 0, max: ConfigLoader.getInternalsFileValue('trai.resolverPolicy.temperatureUpper') }),"
+  },
+  {
+    "path": "core/persistent_llm_client.js",
+    "line": 118,
+    "code": "requestTimeoutMs: requireInteger(resolvedConfig, 'requestTimeoutMs', { min: ConfigLoader.getInternalsFileValue('trai.resolverPolicy.timeoutLowerMs'), max: ConfigLoader.getInternalsFileValue('trai.clientPolicy.timeoutUpperMs') }),"
+  },
+  {
+    "path": "core/persistent_llm_client.js",
+    "line": 165,
+    "code": "const warmupResponse = await this.generateRawResponse(ConfigLoader.getInternalsFileValue('trai.clientPolicy.warmupPrompt'), ConfigLoader.getInternalsFileValue('trai.clientPolicy.warmupTokens'));"
+  },
+  {
+    "path": "core/persistent_llm_client.js",
+    "line": 221,
+    "code": "if (latency > ConfigLoader.getInternalsFileValue('trai.clientPolicy.slowInferenceMs')) {"
+  },
+  {
+    "path": "core/persistent_llm_client.js",
+    "line": 228,
+    "code": "if (!responseText || responseText.length < ConfigLoader.getInternalsFileValue('trai.clientPolicy.minimumCleanResponseLength')) {"
+  },
+  {
+    "path": "core/persistent_llm_client.js",
+    "line": 293,
+    "code": "keep_alive: ConfigLoader.getInternalsFileValue('trai.clientPolicy.ollamaKeepAlive'),"
+  },
+  {
+    "path": "core/persistent_llm_client.js",
+    "line": 485,
+    "code": "throw new Error(`Unexpected response shape: ${JSON.stringify(data).slice(0, ConfigLoader.getInternalsFileValue('trai.clientPolicy.unexpectedShapePreviewLength'))}`);"
+  },
+  {
+    "path": "core/persistent_llm_client.js",
+    "line": 670,
+    "code": "keep_alive: ConfigLoader.getInternalsFileValue('trai.clientPolicy.ollamaKeepAlive'),"
+  },
+  {
+    "path": "core/persistent_llm_client.js",
+    "line": 696,
+    "code": "return sentences[sentences.length - 1] || thinking.slice(ConfigLoader.getInternalsFileValue('trai.clientPolicy.thinkingTailStart'));"
+  },
+  {
+    "path": "core/persistent_llm_client.js",
+    "line": 721,
+    "code": "await this._callOllama(ConfigLoader.getInternalsFileValue('trai.clientPolicy.ollamaWarmupPrompt'), ConfigLoader.getInternalsFileValue('trai.clientPolicy.warmupTokens'));"
+  },
+  {
+    "path": "core/persistent_llm_client.js",
+    "line": 738,
+    "code": "text = idx > ConfigLoader.getInternalsFileValue('trai.clientPolicy.unclosedThinkPrefixThreshold') ? text.substring(0, idx) : '';"
+  },
+  {
+    "path": "core/persistent_llm_client.js",
+    "line": 750,
+    "code": "if (text.length > ConfigLoader.getInternalsFileValue('trai.clientPolicy.sentenceCleanupLengthThreshold') && !/[.!?]$/.test(text)) {"
+  },
+  {
+    "path": "core/persistent_llm_client.js",
+    "line": 752,
+    "code": "if (lastEnd > text.length * ConfigLoader.getInternalsFileValue('trai.clientPolicy.sentenceCleanupMinimumFraction')) {"
+  },
+  {
+    "path": "core/persistent_llm_client.js",
+    "line": 788,
+    "code": "const error = new Error(`HTTP ${res.statusCode}: ${rawBody.toString('utf8', 0, ConfigLoader.getInternalsFileValue('trai.clientPolicy.httpErrorPreviewBytes'))}`);"
+  },
+  {
+    "path": "core/tradeLogger.js",
+    "line": 145,
+    "code": "if (ConfigLoader.load({ silent: true }).config.mode.backtest === true) return true;"
+  },
+  {
+    "path": "core/trai_core.js",
+    "line": 122,
+    "code": "() => ConfigLoader.get('trai.llm'),"
+  },
+  {
+    "path": "core/trai_core.js",
+    "line": 149,
+    "code": "return ConfigLoader.get('features.enableLearning') ? getUnifiedPatternMemory() : null;"
+  },
+  {
+    "path": "core/trai_core.js",
+    "line": 195,
+    "code": "await new Promise((resolve) => setTimeout(resolve, ConfigLoader.getInternalsFileValue('trai.corePolicy.brainLoadPollMs')));"
+  },
+  {
+    "path": "core/trai_core.js",
+    "line": 297,
+    "code": "if (relevance > ConfigLoader.getInternalsFileValue('trai.corePolicy.categoryRelevanceThreshold')) {"
+  },
+  {
+    "path": "core/trai_core.js",
+    "line": 334,
+    "code": "for (const message of messages.slice(0, ConfigLoader.getInternalsFileValue('trai.corePolicy.relevanceMessageLimit'))) {"
+  },
+  {
+    "path": "core/trai_core.js",
+    "line": 348,
+    "code": "const complexityIndicators = structuredClone(ConfigLoader.getInternalsFileValue('trai.corePolicy.complexityKeywords'));"
+  },
+  {
+    "path": "core/trai_core.js",
+    "line": 353,
+    "code": "if (keywords.some((kw) => queryLower.includes(kw))) complexity += ConfigLoader.getInternalsFileValue('trai.corePolicy.complexityCategoryWeight');"
+  },
+  {
+    "path": "core/trai_core.js",
+    "line": 359,
+    "code": "const intents = structuredClone(ConfigLoader.getInternalsFileValue('trai.corePolicy.intentKeywords'));"
+  },
+  {
+    "path": "core/trai_core.js",
+    "line": 381,
+    "code": "const planningKeywords = structuredClone(ConfigLoader.getInternalsFileValue('trai.schemaPolicy.planningKeywords'));"
+  },
+  {
+    "path": "core/trai_core.js",
+    "line": 483,
+    "code": "if (inferenceTime > ConfigLoader.getInternalsFileValue('trai.corePolicy.slowInferenceMs')) {"
+  },
+  {
+    "path": "core/trai_core.js",
+    "line": 601,
+    "code": "if (importance < ConfigLoader.getInternalsFileValue('trai.corePolicy.minimumInteractionImportance')) return;"
+  },
+  {
+    "path": "core/trai_core.js",
+    "line": 620,
+    "code": "if (this.learningQueue.length >= ConfigLoader.getInternalsFileValue('trai.corePolicy.learningCommitBatchSize')) {"
+  },
+  {
+    "path": "core/trai_core.js",
+    "line": 633,
+    "code": "const indicators = structuredClone(ConfigLoader.getInternalsFileValue('trai.corePolicy.importanceKeywords'));"
+  },
+  {
+    "path": "core/trai_core.js",
+    "line": 634,
+    "code": "const keywordScore = Math.min(indicators.filter((i) => content.includes(i)).length * ConfigLoader.getInternalsFileValue('trai.corePolicy.importanceKeywordWeight'), ConfigLoader.getInternalsFileValue('trai.corePolicy.importanceKeywordCap'));"
+  },
+  {
+    "path": "core/trai_core.js",
+    "line": 638,
+    "code": "const highValue = structuredClone(ConfigLoader.getInternalsFileValue('trai.corePolicy.highValueCategories'));"
+  },
+  {
+    "path": "core/trai_core.js",
+    "line": 639,
+    "code": "totalScore += highValue.includes(context.category) ? ConfigLoader.getInternalsFileValue('trai.corePolicy.highValueCategoryScore') : ConfigLoader.getInternalsFileValue('trai.corePolicy.otherCategoryScore');"
+  },
+  {
+    "path": "core/trai_core.js",
+    "line": 645,
+    "code": "totalScore += Math.min((query.length + responseText.length) / ConfigLoader.getInternalsFileValue('trai.corePolicy.importanceLengthDivisor'), ConfigLoader.getInternalsFileValue('trai.corePolicy.importanceLengthCap'));"
+  },
+  {
+    "path": "core/trai_core.js",
+    "line": 649,
+    "code": "totalScore += Math.max(ConfigLoader.getInternalsFileValue('trai.corePolicy.timelinessInitialScore') - (ageHours / ConfigLoader.getInternalsFileValue('trai.corePolicy.timelinessDecayHours')) * ConfigLoader.getInternalsFileValue('trai.corePolicy.timelinessDecayAmount'), 0);"
+  },
+  {
+    "path": "core/trai_core.js",
+    "line": 655,
+    "code": "const recentLearnings = this.learningQueue.slice(-ConfigLoader.getInternalsFileValue('trai.corePolicy.noveltyRecentLimit'));"
+  },
+  {
+    "path": "core/trai_core.js",
+    "line": 664,
+    "code": "return Math.max(ConfigLoader.getInternalsFileValue('trai.corePolicy.noveltyInitialScore') - similarityScore * ConfigLoader.getInternalsFileValue('trai.corePolicy.noveltyOverlapWeight'), 0);"
+  },
+  {
+    "path": "core/trai_core.js",
+    "line": 668,
+    "code": "const words1 = text1.split(/\\s+/).filter((w) => w.length > ConfigLoader.getInternalsFileValue('trai.corePolicy.overlapMinimumWordLengthExclusive'));"
+  },
+  {
+    "path": "core/trai_core.js",
+    "line": 669,
+    "code": "const words2 = text2.split(/\\s+/).filter((w) => w.length > ConfigLoader.getInternalsFileValue('trai.corePolicy.overlapMinimumWordLengthExclusive'));"
+  },
+  {
+    "path": "core/trai_core.js",
+    "line": 676,
+    "code": "const importantLearnings = this.learningQueue.filter((e) => e.importance > ConfigLoader.getInternalsFileValue('trai.corePolicy.staticCommitImportanceExclusive'));"
+  },
+  {
+    "path": "core/trai_core.js",
+    "line": 718,
+    "code": "if (content.includes(ConfigLoader.getInternalsFileValue('trai.learningCategoryKeywords.customerKeyword')) || content.includes(ConfigLoader.getInternalsFileValue('trai.learningCategoryKeywords.supportKeyword'))) categories.push('customer_service');"
+  },
+  {
+    "path": "core/trai_core.js",
+    "line": 719,
+    "code": "if (content.includes(ConfigLoader.getInternalsFileValue('trai.learningCategoryKeywords.errorKeyword')) || content.includes(ConfigLoader.getInternalsFileValue('trai.learningCategoryKeywords.fixKeyword')) || content.includes(ConfigLoader.getInternalsFileValue('trai.learningCategoryKeywords.debugKeyword'))) categories.push('technical_support');"
+  },
+  {
+    "path": "core/trai_core.js",
+    "line": 720,
+    "code": "if (content.includes(ConfigLoader.getInternalsFileValue('trai.learningCategoryKeywords.tradeKeyword')) || content.includes(ConfigLoader.getInternalsFileValue('trai.learningCategoryKeywords.strategyKeyword'))) categories.push('trading_optimization');"
+  },
+  {
+    "path": "core/trai_llm_config.js",
+    "line": 5,
+    "code": "function readTradingConfig() {"
+  },
+  {
+    "path": "core/trai_llm_config.js",
+    "line": 6,
+    "code": "return ConfigLoader.getAll();"
+  },
+  {
+    "path": "core/trai_llm_config.js",
+    "line": 53,
+    "code": "traiConfig = requireObject(ConfigLoader.get('trai'), 'trai');"
+  },
+  {
+    "path": "core/trai_llm_config.js",
+    "line": 74,
+    "code": "maxTokens: requireInteger(llmConfig.maxTokens, 'trai.llm.maxTokens', { min: 1, max: ConfigLoader.getInternalsFileValue('trai.resolverPolicy.maxTokensUpper') }),"
+  },
+  {
+    "path": "core/trai_llm_config.js",
+    "line": 75,
+    "code": "minimumTokens: requireInteger(llmConfig.minimumTokens, 'trai.llm.minimumTokens', { min: 0, max: ConfigLoader.getInternalsFileValue('trai.resolverPolicy.minimumTokensUpper') }),"
+  },
+  {
+    "path": "core/trai_llm_config.js",
+    "line": 76,
+    "code": "temperature: requireNumber(llmConfig.temperature, 'trai.llm.temperature', { min: 0, max: ConfigLoader.getInternalsFileValue('trai.resolverPolicy.temperatureUpper') }),"
+  },
+  {
+    "path": "core/trai_llm_config.js",
+    "line": 77,
+    "code": "requestTimeoutMs: requireInteger(llmConfig.requestTimeoutMs, 'trai.llm.requestTimeoutMs', { min: ConfigLoader.getInternalsFileValue('trai.resolverPolicy.timeoutLowerMs'), max: ConfigLoader.getInternalsFileValue('trai.resolverPolicy.timeoutUpperMs') }),"
+  },
+  {
+    "path": "core/trai_symbol_extractor.js",
+    "line": 4,
+    "code": "const KNOWN_TICKERS = structuredClone(ConfigLoader.getInternalsFileValue('trai.symbolExtractionPolicy.knownTickers'));"
+  },
+  {
+    "path": "ecosystem.config.js",
+    "line": 15,
+    "code": "watch: ConfigLoader.getInternalsFileValue('deployment.pm2.websocket.watch'),"
+  },
+  {
+    "path": "ecosystem.config.js",
+    "line": 25,
+    "code": "PM2_HOME: ConfigLoader.getInternalsFileValue('services.supervisor.pm2Home'),"
+  },
+  {
+    "path": "ecosystem.config.js",
+    "line": 26,
+    "code": "NODE_ENV: ConfigLoader.getInternalsFileValue('deployment.pm2.websocket.nodeEnv')"
+  },
+  {
+    "path": "ecosystem.config.js",
+    "line": 33,
+    "code": "watch: ConfigLoader.getInternalsFileValue('deployment.pm2.checkout.watch'),"
+  },
+  {
+    "path": "ecosystem.config.js",
+    "line": 43,
+    "code": "PM2_HOME: ConfigLoader.getInternalsFileValue('services.supervisor.pm2Home'),"
+  },
+  {
+    "path": "ecosystem.config.js",
+    "line": 44,
+    "code": "NODE_ENV: ConfigLoader.getInternalsFileValue('deployment.pm2.checkout.nodeEnv')"
+  },
+  {
+    "path": "ecosystem.config.js",
+    "line": 51,
+    "code": "watch: ConfigLoader.getInternalsFileValue('deployment.pm2.bot.watch'),"
+  },
+  {
+    "path": "ecosystem.config.js",
+    "line": 61,
+    "code": "PM2_HOME: ConfigLoader.getInternalsFileValue('services.supervisor.pm2Home'),"
+  },
+  {
+    "path": "ecosystem.config.js",
+    "line": 62,
+    "code": "NODE_ENV: ConfigLoader.getInternalsFileValue('deployment.pm2.bot.nodeEnv'),"
+  },
+  {
+    "path": "ecosystem.config.js",
+    "line": 63,
+    "code": "PROFILE: ConfigLoader.getInternalsFileValue('deployment.pm2.bot.launchProfile')"
+  },
+  {
+    "path": "ecosystem.config.js",
+    "line": 83,
+    "code": "watch: ConfigLoader.getInternalsFileValue('deployment.pm2.supervisor.watch'),"
+  },
+  {
+    "path": "ecosystem.config.js",
+    "line": 98,
+    "code": "PM2_HOME: ConfigLoader.getInternalsFileValue('services.supervisor.pm2Home'),"
+  },
+  {
+    "path": "ecosystem.config.js",
+    "line": 99,
+    "code": "NODE_ENV: ConfigLoader.getInternalsFileValue('deployment.pm2.supervisor.nodeEnv')"
+  },
+  {
+    "path": "foundation/ConfigLoader.js",
+    "line": 4653,
+    "code": "return ConfigLoader.getSection(section);"
+  },
+  {
+    "path": "foundation/MarketCalendar.js",
+    "line": 521,
+    "code": "? ConfigLoader.getInternalsFileValue('marketCalendar')"
+  },
+  {
+    "path": "foundation/ResilientWebSocket.js",
+    "line": 457,
+    "code": "this.initialReconnectDelayMs * Math.pow(ConfigLoader.getInternalsFileValue('transport.resilientWebSocket.backoffMultiplier'), this.reconnectAttempts),"
+  },
+  {
+    "path": "foundation/ResilientWebSocket.js",
+    "line": 518,
+    "code": "const checkMs = Math.max(ConfigLoader.getInternalsFileValue('transport.resilientWebSocket.watchdogMinPollMs'), Math.floor(this.dataWatchdogMs / ConfigLoader.getInternalsFileValue('transport.resilientWebSocket.watchdogPollDivisor')));"
+  },
+  {
+    "path": "kraken_adapter_simple.js",
+    "line": 79,
+    "code": "this.baseUrl = ConfigLoader.getInternalsFileValue('broker.krakenTransport.baseUrl');"
+  },
+  {
+    "path": "kraken_adapter_simple.js",
+    "line": 106,
+    "code": "this.dataTimeout = ConfigLoader.getInternalsFileValue('broker.krakenTransport.dataTimeoutMs'); // 60 seconds without data = force reconnect"
+  },
+  {
+    "path": "kraken_adapter_simple.js",
+    "line": 109,
+    "code": "this.requestWindow = ConfigLoader.getInternalsFileValue('broker.krakenTransport.requestWindowMs'); // 1 second window"
+  },
+  {
+    "path": "kraken_adapter_simple.js",
+    "line": 110,
+    "code": "this.maxRequestsPerWindow = ConfigLoader.getInternalsFileValue('broker.krakenTransport.maxRequestsPerWindow');"
+  },
+  {
+    "path": "kraken_adapter_simple.js",
+    "line": 112,
+    "code": "this.rateLimitBackoff = ConfigLoader.getInternalsFileValue('broker.krakenTransport.initialRateLimitBackoffMs'); // Start at 1s for 429 errors"
+  },
+  {
+    "path": "kraken_adapter_simple.js",
+    "line": 240,
+    "code": "this.processQueueInterval = setInterval(() => this.processQueue(), ConfigLoader.getInternalsFileValue('broker.krakenTransport.queuePollMs'));"
+  },
+  {
+    "path": "kraken_adapter_simple.js",
+    "line": 293,
+    "code": "this.rateLimitBackoff = ConfigLoader.getInternalsFileValue('broker.krakenTransport.initialRateLimitBackoffMs');"
+  },
+  {
+    "path": "kraken_adapter_simple.js",
+    "line": 313,
+    "code": "this.rateLimitBackoff = Math.min(this.rateLimitBackoff * ConfigLoader.getInternalsFileValue('broker.krakenTransport.rateLimitBackoffMultiplier'), ConfigLoader.getInternalsFileValue('broker.krakenTransport.maxRateLimitBackoffMs'));"
+  },
+  {
+    "path": "kraken_adapter_simple.js",
+    "line": 333,
+    "code": "async getHistoricalOHLC(pair, interval = ConfigLoader.getInternalsFileValue('broker.krakenHistorical.intervalDefault'), count = ConfigLoader.getInternalsFileValue('broker.krakenHistorical.countDefault'), range = null, options = {}) {"
+  },
+  {
+    "path": "kraken_adapter_simple.js",
+    "line": 776,
+    "code": "const hasDepthSnapshot = (Array.isArray(bids) && bids.length > ConfigLoader.getInternalsFileValue('broker.krakenBook.liveDepthThreshold'))"
+  },
+  {
+    "path": "kraken_adapter_simple.js",
+    "line": 777,
+    "code": "|| (Array.isArray(asks) && asks.length > ConfigLoader.getInternalsFileValue('broker.krakenBook.liveDepthThreshold'));"
+  },
+  {
+    "path": "kraken_adapter_simple.js",
+    "line": 818,
+    "code": "subscription: { name: 'book', depth: ConfigLoader.getInternalsFileValue('broker.krakenBook.subscriptionDepth') }"
+  },
+  {
+    "path": "kraken_adapter_simple.js",
+    "line": 1073,
+    "code": "this.ws = new WebSocket(ConfigLoader.getInternalsFileValue('broker.krakenTransport.publicWsUrl'));"
+  },
+  {
+    "path": "kraken_adapter_simple.js",
+    "line": 1115,
+    "code": "const ohlcIntervals = structuredClone(ConfigLoader.getInternalsFileValue('broker.krakenBook.ohlcIntervals'));"
+  },
+  {
+    "path": "kraken_adapter_simple.js",
+    "line": 1120,
+    "code": "subscription: { name: 'book', depth: ConfigLoader.getInternalsFileValue('broker.krakenBook.subscriptionDepth') }"
+  },
+  {
+    "path": "kraken_adapter_simple.js",
+    "line": 1166,
+    "code": "}, ConfigLoader.getInternalsFileValue('broker.krakenTransport.heartbeatPingMs')); // Ping every 30 seconds"
+  },
+  {
+    "path": "kraken_adapter_simple.js",
+    "line": 1182,
+    "code": "}, ConfigLoader.getInternalsFileValue('broker.krakenTransport.dataWatchdogPollMs')); // Check every 30 seconds"
+  },
+  {
+    "path": "kraken_adapter_simple.js",
+    "line": 1363,
+    "code": "const baseDelay = ConfigLoader.getInternalsFileValue('broker.krakenTransport.reconnectBaseDelayMs');"
+  },
+  {
+    "path": "kraken_adapter_simple.js",
+    "line": 1364,
+    "code": "const maxDelay = ConfigLoader.getInternalsFileValue('broker.krakenTransport.reconnectMaxDelayMs'); // 5 minutes max"
+  },
+  {
+    "path": "kraken_adapter_simple.js",
+    "line": 1365,
+    "code": "const delay = Math.min(baseDelay * Math.pow(ConfigLoader.getInternalsFileValue('broker.krakenTransport.reconnectMultiplier'), this.reconnectAttempts - 1), maxDelay);"
+  },
+  {
+    "path": "kraken_adapter_simple.js",
+    "line": 1368,
+    "code": "if (this.reconnectAttempts === ConfigLoader.getInternalsFileValue('broker.krakenTransport.reconnectWarningAttempt')) {"
+  },
+  {
+    "path": "kraken_adapter_simple.js",
+    "line": 1370,
+    "code": "} else if (this.reconnectAttempts === ConfigLoader.getInternalsFileValue('broker.krakenTransport.reconnectErrorAttempt')) {"
+  },
+  {
+    "path": "modules/BreakAndRetest.js",
+    "line": 23,
+    "code": "*     () => ConfigLoader.get('strategies.BreakRetest'),"
+  },
+  {
+    "path": "modules/BreakAndRetest.js",
+    "line": 24,
+    "code": "*     () => ConfigLoader.get('exitContracts.BreakRetest')"
+  },
+  {
+    "path": "modules/DonchianBreakout.js",
+    "line": 175,
+    "code": "const confidence = ConfigLoader.getInternalsFileValue('strategies.DonchianBreakout.confidence');"
+  },
+  {
+    "path": "modules/EMASMACrossoverSignal.js",
+    "line": 155,
+    "code": "const pairWeights = ConfigLoader.getInternalsFileValue('strategies.EMASMACrossover.pairWeights');"
+  },
+  {
+    "path": "modules/LiquiditySweepDetector.js",
+    "line": 421,
+    "code": "if (bodyRatio <= this.config.hammerBodyMaxPct && lowerWick / body >= this.config.hammerWickMinRatio && lowerWick > upperWick * ConfigLoader.getInternalsFileValue('strategies.LiquiditySweep.oppositeWickRatio')) {"
+  },
+  {
+    "path": "modules/LiquiditySweepDetector.js",
+    "line": 434,
+    "code": "if (bodyRatio <= this.config.hammerBodyMaxPct && upperWick / body >= this.config.hammerWickMinRatio && upperWick > lowerWick * ConfigLoader.getInternalsFileValue('strategies.LiquiditySweep.oppositeWickRatio')) {"
+  },
+  {
+    "path": "modules/LiquiditySweepDetector.js",
+    "line": 475,
+    "code": "const rewardRisk = ConfigLoader.getInternalsFileValue('strategies.LiquiditySweep');"
+  },
+  {
+    "path": "modules/MADynamicSR.js",
+    "line": 305,
+    "code": "const minBars = Math.max(entryMaPeriod, srMaPeriod) + slopeLookback + ConfigLoader.getInternalsFileValue('strategies.MADynamicSR.historyPadding');"
+  },
+  {
+    "path": "modules/MADynamicSR.js",
+    "line": 507,
+    "code": "if (this.swings.length > ConfigLoader.getInternalsFileValue('strategies.MADynamicSR.maxSwings')) {"
+  },
+  {
+    "path": "modules/MADynamicSR.js",
+    "line": 508,
+    "code": "this.swings = this.swings.slice(-ConfigLoader.getInternalsFileValue('strategies.MADynamicSR.maxSwings'));"
+  },
+  {
+    "path": "modules/MADynamicSR.js",
+    "line": 556,
+    "code": ".slice(0, ConfigLoader.getInternalsFileValue('strategies.MADynamicSR.maxSrLevels'));"
+  },
+  {
+    "path": "modules/MADynamicSR.js",
+    "line": 921,
+    "code": "const atrBuffer = atr && atr > 0 ? atr * structuralConfig.atrBufferMultiplier : price * ConfigLoader.getInternalsFileValue('strategies.MADynamicSR.missingAtrPriceFraction');"
+  },
+  {
+    "path": "modules/MADynamicSR.js",
+    "line": 1021,
+    "code": "if (close > open && lowerWick >= body * ConfigLoader.getInternalsFileValue('strategies.MADynamicSR.hammerLongWickRatio') && upperWick <= body * ConfigLoader.getInternalsFileValue('strategies.MADynamicSR.hammerShortWickRatio')) {"
+  },
+  {
+    "path": "modules/MADynamicSR.js",
+    "line": 1027,
+    "code": "else if (close < open && upperWick >= body * ConfigLoader.getInternalsFileValue('strategies.MADynamicSR.hammerLongWickRatio') && lowerWick <= body * ConfigLoader.getInternalsFileValue('strategies.MADynamicSR.hammerShortWickRatio')) {"
+  },
+  {
+    "path": "modules/MADynamicSR.js",
+    "line": 1054,
+    "code": "if (!result.bullish && close > open && body / range > ConfigLoader.getInternalsFileValue('strategies.MADynamicSR.strongBodyFraction')) {"
+  },
+  {
+    "path": "modules/MADynamicSR.js",
+    "line": 1057,
+    "code": "result.strength = body / range * ConfigLoader.getInternalsFileValue('strategies.MADynamicSR.strongBodyStrengthScale');"
+  },
+  {
+    "path": "modules/MADynamicSR.js",
+    "line": 1060,
+    "code": "if (!result.bearish && close < open && body / range > ConfigLoader.getInternalsFileValue('strategies.MADynamicSR.strongBodyFraction')) {"
+  },
+  {
+    "path": "modules/MADynamicSR.js",
+    "line": 1063,
+    "code": "result.strength = body / range * ConfigLoader.getInternalsFileValue('strategies.MADynamicSR.strongBodyStrengthScale');"
+  },
+  {
+    "path": "modules/MultiTimeframeAdapter.js",
+    "line": 211,
+    "code": "const minimum = ConfigLoader.get('orchestrator.mtfAdapter.minCandlesForAnalysis');"
+  },
+  {
+    "path": "modules/MultiTimeframeAdapter.js",
+    "line": 233,
+    "code": "const p = ConfigLoader.get('orchestrator.mtfAdapter.indicatorPeriods');"
+  },
+  {
+    "path": "modules/MultiTimeframeAdapter.js",
+    "line": 248,
+    "code": "volumeSMA: this._calcSMA(volumes, ConfigLoader.getInternalsFileValue('multiTimeframe.scoring.volumeSmaPeriod')),"
+  },
+  {
+    "path": "modules/MultiTimeframeAdapter.js",
+    "line": 278,
+    "code": "if (closed.length >= ConfigLoader.get('orchestrator.mtfAdapter.minCandlesForAnalysis')) {"
+  },
+  {
+    "path": "modules/MultiTimeframeAdapter.js",
+    "line": 400,
+    "code": "if (ind.rsi < ConfigLoader.getInternalsFileValue('multiTimeframe.scoring.rsiLow')) signal += ConfigLoader.getInternalsFileValue('multiTimeframe.scoring.rsiExtremeWeight');"
+  },
+  {
+    "path": "modules/MultiTimeframeAdapter.js",
+    "line": 401,
+    "code": "else if (ind.rsi > ConfigLoader.getInternalsFileValue('multiTimeframe.scoring.rsiHigh')) signal -= ConfigLoader.getInternalsFileValue('multiTimeframe.scoring.rsiExtremeWeight');"
+  },
+  {
+    "path": "modules/MultiTimeframeAdapter.js",
+    "line": 402,
+    "code": "else if (ind.rsi < ConfigLoader.getInternalsFileValue('multiTimeframe.scoring.rsiSoftLow')) signal += ConfigLoader.getInternalsFileValue('multiTimeframe.scoring.rsiSoftWeight');"
+  },
+  {
+    "path": "modules/MultiTimeframeAdapter.js",
+    "line": 403,
+    "code": "else if (ind.rsi > ConfigLoader.getInternalsFileValue('multiTimeframe.scoring.rsiSoftHigh')) signal -= ConfigLoader.getInternalsFileValue('multiTimeframe.scoring.rsiSoftWeight');"
+  },
+  {
+    "path": "modules/MultiTimeframeAdapter.js",
+    "line": 408,
+    "code": "signal += ConfigLoader.getInternalsFileValue('multiTimeframe.scoring.trendWeight') * Math.min(1, ind.trendStrength);"
+  },
+  {
+    "path": "modules/MultiTimeframeAdapter.js",
+    "line": 411,
+    "code": "signal -= ConfigLoader.getInternalsFileValue('multiTimeframe.scoring.trendWeight') * Math.min(1, ind.trendStrength);"
+  },
+  {
+    "path": "modules/MultiTimeframeAdapter.js",
+    "line": 418,
+    "code": "if (ind.macd) signal += ind.macd.bullish ? ConfigLoader.getInternalsFileValue('multiTimeframe.scoring.macdWeight') : -ConfigLoader.getInternalsFileValue('multiTimeframe.scoring.macdWeight');"
+  },
+  {
+    "path": "modules/MultiTimeframeAdapter.js",
+    "line": 425,
+    "code": "if (bbPos < ConfigLoader.getInternalsFileValue('multiTimeframe.scoring.bbLow')) signal += ConfigLoader.getInternalsFileValue('multiTimeframe.scoring.bbWeight');"
+  },
+  {
+    "path": "modules/MultiTimeframeAdapter.js",
+    "line": 426,
+    "code": "else if (bbPos > ConfigLoader.getInternalsFileValue('multiTimeframe.scoring.bbHigh')) signal -= ConfigLoader.getInternalsFileValue('multiTimeframe.scoring.bbWeight');"
+  },
+  {
+    "path": "modules/MultiTimeframeAdapter.js",
+    "line": 432,
+    "code": "if (!primaryTrend && ind.trend && weight >= ConfigLoader.getInternalsFileValue('multiTimeframe.scoring.primaryTrendMinimumWeight')) primaryTrend = ind.trend;"
+  },
+  {
+    "path": "modules/MultiTimeframeAdapter.js",
+    "line": 442,
+    "code": "signal: signal > ConfigLoader.getInternalsFileValue('multiTimeframe.scoring.directionThreshold') ? 'bullish' : signal < -ConfigLoader.getInternalsFileValue('multiTimeframe.scoring.directionThreshold') ? 'bearish' : 'neutral',"
+  },
+  {
+    "path": "modules/MultiTimeframeAdapter.js",
+    "line": 454,
+    "code": "analysis.rsiExtreme = analysis.rsiAverage < ConfigLoader.getInternalsFileValue('multiTimeframe.scoring.rsiLow') || analysis.rsiAverage > ConfigLoader.getInternalsFileValue('multiTimeframe.scoring.rsiHigh');"
+  },
+  {
+    "path": "modules/MultiTimeframeAdapter.js",
+    "line": 459,
+    "code": "if (score > ConfigLoader.getInternalsFileValue('multiTimeframe.scoring.strongBiasThreshold')) analysis.overallBias = 'strong_bullish';"
+  },
+  {
+    "path": "modules/MultiTimeframeAdapter.js",
+    "line": 460,
+    "code": "else if (score > ConfigLoader.getInternalsFileValue('multiTimeframe.scoring.directionThreshold')) analysis.overallBias = 'bullish';"
+  },
+  {
+    "path": "modules/MultiTimeframeAdapter.js",
+    "line": 461,
+    "code": "else if (score < -ConfigLoader.getInternalsFileValue('multiTimeframe.scoring.strongBiasThreshold')) analysis.overallBias = 'strong_bearish';"
+  },
+  {
+    "path": "modules/MultiTimeframeAdapter.js",
+    "line": 462,
+    "code": "else if (score < -ConfigLoader.getInternalsFileValue('multiTimeframe.scoring.directionThreshold')) analysis.overallBias = 'bearish';"
+  },
+  {
+    "path": "modules/MultiTimeframeAdapter.js",
+    "line": 468,
+    "code": "analysis.shouldTrade = analysis.confidence > ConfigLoader.getInternalsFileValue('multiTimeframe.scoring.tradeConfidenceThreshold') && Math.abs(score) > ConfigLoader.getInternalsFileValue('multiTimeframe.scoring.directionThreshold');"
+  },
+  {
+    "path": "modules/OpeningRangeBreakout.js",
+    "line": 516,
+    "code": "const coefficients = ConfigLoader.getInternalsFileValue('strategies.OpeningRangeBreakout.confidence');"
+  },
+  {
+    "path": "modules/SmartMoneySweep.js",
+    "line": 348,
+    "code": "if (rthCandles.length < lookbackBars * ConfigLoader.getInternalsFileValue('strategies.SmartMoneySweep.minimumVpRthFraction')) {"
+  },
+  {
+    "path": "modules/SmartMoneySweep.js",
+    "line": 568,
+    "code": "const initBullProg = !initBullMet && cV > volAvg * ConfigLoader.getInternalsFileValue('strategies.SmartMoneySweep.initiativeProgressVolumeRatio') && bodyPct > this.initBodyProgPct && isBullish;"
+  },
+  {
+    "path": "modules/SmartMoneySweep.js",
+    "line": 569,
+    "code": "const initBearProg = !initBearMet && cV > volAvg * ConfigLoader.getInternalsFileValue('strategies.SmartMoneySweep.initiativeProgressVolumeRatio') && bodyPct > this.initBodyProgPct && isBearish;"
+  },
+  {
+    "path": "modules/SmartMoneySweep.js",
+    "line": 626,
+    "code": "cvdBullProg = !cvdBullMet && priceSlope3 < 0 && cvdSlope3 > -Math.abs(priceSlope3) * ConfigLoader.getInternalsFileValue('strategies.SmartMoneySweep.cvdProgressSlopeRatio');"
+  },
+  {
+    "path": "modules/SmartMoneySweep.js",
+    "line": 627,
+    "code": "cvdBearProg = !cvdBearMet && priceSlope3 > 0 && cvdSlope3 < Math.abs(priceSlope3) * ConfigLoader.getInternalsFileValue('strategies.SmartMoneySweep.cvdProgressSlopeRatio');"
+  },
+  {
+    "path": "modules/SmartMoneySweep.js",
+    "line": 721,
+    "code": "confidence += ConfigLoader.getInternalsFileValue('strategies.SmartMoneySweep.partialIvbScore');"
+  },
+  {
+    "path": "modules/SmartMoneySweep.js",
+    "line": 730,
+    "code": "confidence += ConfigLoader.getInternalsFileValue('strategies.SmartMoneySweep.partialProfileScore');"
+  },
+  {
+    "path": "modules/SmartMoneySweep.js",
+    "line": 741,
+    "code": "confidence += ConfigLoader.getInternalsFileValue('strategies.SmartMoneySweep.partialAbsorptionScore');"
+  },
+  {
+    "path": "modules/SmartMoneySweep.js",
+    "line": 751,
+    "code": "confidence += ConfigLoader.getInternalsFileValue('strategies.SmartMoneySweep.partialInitiativeScore');"
+  },
+  {
+    "path": "modules/SmartMoneySweep.js",
+    "line": 764,
+    "code": "const nearVAH = Math.abs(priorClose - vp.vah) / vp.vah * 100 < ConfigLoader.getInternalsFileValue('strategies.SmartMoneySweep.nearVaPercent');"
+  },
+  {
+    "path": "modules/SmartMoneySweep.js",
+    "line": 765,
+    "code": "const nearVAL = Math.abs(priorClose - vp.val) / vp.val * 100 < ConfigLoader.getInternalsFileValue('strategies.SmartMoneySweep.nearVaPercent');"
+  },
+  {
+    "path": "modules/SmartMoneySweep.js",
+    "line": 767,
+    "code": "confidence += ConfigLoader.getInternalsFileValue('strategies.SmartMoneySweep.partialVaScore');"
+  },
+  {
+    "path": "modules/SmartMoneySweep.js",
+    "line": 778,
+    "code": "confidence += ConfigLoader.getInternalsFileValue('strategies.SmartMoneySweep.partialCvdScore');"
+  },
+  {
+    "path": "modules/SmartMoneySweep.js",
+    "line": 787,
+    "code": "confidence += ConfigLoader.getInternalsFileValue('strategies.SmartMoneySweep.partialExhaustionScore');"
+  },
+  {
+    "path": "modules/SmartMoneySweep.js",
+    "line": 804,
+    "code": "confidence += ConfigLoader.getInternalsFileValue('strategies.SmartMoneySweep.partialIvbScore');"
+  },
+  {
+    "path": "modules/SmartMoneySweep.js",
+    "line": 813,
+    "code": "confidence += ConfigLoader.getInternalsFileValue('strategies.SmartMoneySweep.partialProfileScore');"
+  },
+  {
+    "path": "modules/SmartMoneySweep.js",
+    "line": 824,
+    "code": "confidence += ConfigLoader.getInternalsFileValue('strategies.SmartMoneySweep.partialAbsorptionScore');"
+  },
+  {
+    "path": "modules/SmartMoneySweep.js",
+    "line": 834,
+    "code": "confidence += ConfigLoader.getInternalsFileValue('strategies.SmartMoneySweep.partialInitiativeScore');"
+  },
+  {
+    "path": "modules/SmartMoneySweep.js",
+    "line": 846,
+    "code": "const nearVAH = Math.abs(priorClose - vp.vah) / vp.vah * 100 < ConfigLoader.getInternalsFileValue('strategies.SmartMoneySweep.nearVaPercent');"
+  },
+  {
+    "path": "modules/SmartMoneySweep.js",
+    "line": 847,
+    "code": "const nearVAL = Math.abs(priorClose - vp.val) / vp.val * 100 < ConfigLoader.getInternalsFileValue('strategies.SmartMoneySweep.nearVaPercent');"
+  },
+  {
+    "path": "modules/SmartMoneySweep.js",
+    "line": 849,
+    "code": "confidence += ConfigLoader.getInternalsFileValue('strategies.SmartMoneySweep.partialVaScore');"
+  },
+  {
+    "path": "modules/SmartMoneySweep.js",
+    "line": 860,
+    "code": "confidence += ConfigLoader.getInternalsFileValue('strategies.SmartMoneySweep.partialCvdScore');"
+  },
+  {
+    "path": "modules/SmartMoneySweep.js",
+    "line": 869,
+    "code": "confidence += ConfigLoader.getInternalsFileValue('strategies.SmartMoneySweep.partialExhaustionScore');"
+  },
+  {
+    "path": "modules/SmartMoneySweep.js",
+    "line": 919,
+    "code": "const takeProfit = conditionsMet >= ConfigLoader.getInternalsFileValue('strategies.SmartMoneySweep.tpHighConditions') ? highTarget : conditionsMet >= ConfigLoader.getInternalsFileValue('strategies.SmartMoneySweep.tpMidConditions') ? midTarget : atrTPLow;"
+  },
+  {
+    "path": "modules/SmartMoneySweep.js",
+    "line": 948,
+    "code": "const takeProfit = conditionsMet >= ConfigLoader.getInternalsFileValue('strategies.SmartMoneySweep.tpHighConditions') ? highTarget : conditionsMet >= ConfigLoader.getInternalsFileValue('strategies.SmartMoneySweep.tpMidConditions') ? midTarget : atrTPLow;"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 337,
+    "code": "const response = await fetch(ConfigLoader.getInternalsFileValue('dashboard.marketSnapshot.ollamaChatUrl'), {"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 378,
+    "code": "async function newsSearch(query, maxResults = ConfigLoader.getInternalsFileValue('dashboard.traiRequests.searchDefaultResults')) {"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 421,
+    "code": "const fromDate = new Date(Date.now() - ConfigLoader.getInternalsFileValue('dashboard.marketSnapshot.lookbackDays') * 24 * 60 * 60 * 1000).toISOString().split('T')[0];"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 425,
+    "code": "fetch(`${ConfigLoader.getInternalsFileValue('dashboard.marketSnapshot.polygonOrigin')}/v2/aggs/ticker/${symbol}/prev?apiKey=${POLYGON_API_KEY}`),"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 426,
+    "code": "fetch(`${ConfigLoader.getInternalsFileValue('dashboard.marketSnapshot.polygonOrigin')}/v2/snapshot/locale/us/markets/stocks/tickers/${symbol}?apiKey=${POLYGON_API_KEY}`),"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 427,
+    "code": "fetch(`${ConfigLoader.getInternalsFileValue('dashboard.marketSnapshot.polygonOrigin')}/v2/aggs/ticker/${symbol}/range/1/day/${fromDate}/${toDate}?limit=${ConfigLoader.getInternalsFileValue('dashboard.marketSnapshot.candleLimit')}&apiKey=${POLYGON_API_KEY}`)"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 459,
+    "code": "if (candles.length >= ConfigLoader.getInternalsFileValue('dashboard.marketSnapshot.indicatorWarmupBars')) {"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 464,
+    "code": "rsi = PineTALib.rsi(closes, ConfigLoader.getInternalsFileValue('dashboard.marketSnapshot.rsiPeriod'));"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 465,
+    "code": "ema9 = PineTALib.ema(closes, ConfigLoader.getInternalsFileValue('dashboard.marketSnapshot.emaFastPeriod'));"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 466,
+    "code": "ema21 = PineTALib.ema(closes, ConfigLoader.getInternalsFileValue('dashboard.marketSnapshot.emaSlowPeriod'));"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 467,
+    "code": "atr = PineTALib.atr(highs, lows, closes, ConfigLoader.getInternalsFileValue('dashboard.marketSnapshot.atrPeriod'));"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 473,
+    "code": "rsi = changePct > ConfigLoader.getInternalsFileValue('dashboard.marketSnapshot.positiveChangeThreshold') ? ConfigLoader.getInternalsFileValue('dashboard.marketSnapshot.highMomentumRsi') : changePct > 0 ? ConfigLoader.getInternalsFileValue('dashboard.marketSnapshot.positiveMomentumRsi') : changePct > ConfigLoader.getInternalsFileValue('dashboard.marketSnapshot.negativeChangeThreshold') ? ConfigLoader.getInternalsFileValue('dashboard.marketSnapshot.negativeMomentumRsi') : ConfigLoader.getInternalsFileValue('dashboard.marketSnapshot.lowMomentumRsi');"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 557,
+    "code": "const searchResults = await newsSearch(newsQuery, ConfigLoader.getInternalsFileValue('dashboard.traiRequests.analyzeSearchResults'));"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 661,
+    "code": "const results = await newsSearch(query, maxResults === undefined ? ConfigLoader.getInternalsFileValue('dashboard.traiRequests.searchRouteDefaultResults') : maxResults);"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 725,
+    "code": "function _str(v, maxLen = ConfigLoader.getInternalsFileValue('dashboard.traiResponseBounds.stringDefault')) {"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 737,
+    "code": "return arr.slice(0, ConfigLoader.getInternalsFileValue('dashboard.traiResponseBounds.eventCount')).map(e => {"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 742,
+    "code": "date: _str(e.date, ConfigLoader.getInternalsFileValue('dashboard.traiResponseBounds.eventDateChars')),"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 743,
+    "code": "title: _str(e.title, ConfigLoader.getInternalsFileValue('dashboard.traiResponseBounds.eventTitleChars')),"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 744,
+    "code": "summary: _str(e.summary, ConfigLoader.getInternalsFileValue('dashboard.traiResponseBounds.eventSummaryChars')),"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 745,
+    "code": "source: _str(e.source, ConfigLoader.getInternalsFileValue('dashboard.traiResponseBounds.eventSourceChars')),"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 761,
+    "code": "summary: _str(obj.summary, ConfigLoader.getInternalsFileValue('dashboard.traiResponseBounds.regimeSummaryChars')),"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 767,
+    "code": "return arr.slice(0, ConfigLoader.getInternalsFileValue('dashboard.traiResponseBounds.whaleCount')).map(a => {"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 772,
+    "code": "actor: _str(a.actor, ConfigLoader.getInternalsFileValue('dashboard.traiResponseBounds.whaleActorChars')),"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 773,
+    "code": "detail: _str(a.detail, ConfigLoader.getInternalsFileValue('dashboard.traiResponseBounds.whaleDetailChars')),"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 774,
+    "code": "date: _str(a.date, ConfigLoader.getInternalsFileValue('dashboard.traiResponseBounds.whaleDateChars')),"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 775,
+    "code": "source: _str(a.source, ConfigLoader.getInternalsFileValue('dashboard.traiResponseBounds.whaleSourceChars')),"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 784,
+    "code": "tags = tags.slice(0, ConfigLoader.getInternalsFileValue('dashboard.traiResponseBounds.summaryTagCount')).map(t => _str(t, ConfigLoader.getInternalsFileValue('dashboard.traiResponseBounds.summaryTagChars'))).filter(Boolean);"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 786,
+    "code": "summary: _str(obj.summary, ConfigLoader.getInternalsFileValue('dashboard.traiResponseBounds.tradeSummaryChars')),"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 787,
+    "code": "lesson: _str(obj.lesson, ConfigLoader.getInternalsFileValue('dashboard.traiResponseBounds.tradeLessonChars')),"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 858,
+    "code": "ConfigLoader.getInternalsFileValue('dashboard.traiRequests.eventsSearchResults')"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 966,
+    "code": "const news = await newsSearch(`${symbol} stock market trend today`, ConfigLoader.getInternalsFileValue('dashboard.traiRequests.regimeSearchResults'));"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 1028,
+    "code": "} else if (mod >= ConfigLoader.getInternalsFileValue('dashboard.sessionDisplay.premarketStartMinute') && mod < ConfigLoader.getInternalsFileValue('dashboard.sessionDisplay.regularStartMinute')) {"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 1030,
+    "code": "} else if (mod >= ConfigLoader.getInternalsFileValue('dashboard.sessionDisplay.regularStartMinute') && mod < ConfigLoader.getInternalsFileValue('dashboard.sessionDisplay.regularEndMinute')) {"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 1032,
+    "code": "} else if (mod >= ConfigLoader.getInternalsFileValue('dashboard.sessionDisplay.regularEndMinute') && mod < ConfigLoader.getInternalsFileValue('dashboard.sessionDisplay.afterHoursEndMinute')) {"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 1038,
+    "code": "const news = await newsSearch(`${symbol} stock what to watch market open`, ConfigLoader.getInternalsFileValue('dashboard.traiRequests.sessionSearchResults'));"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 1165,
+    "code": "ConfigLoader.getInternalsFileValue('dashboard.traiRequests.whalesSearchResults')"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 1340,
+    "code": "return cleaned.replace(/[^\\w:.-]/g, '_').slice(0, ConfigLoader.getInternalsFileValue('dashboard.relayDiagnostics.brokerStatusMaxChars'));"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 1780,
+    "code": "throw new Error(`HTTP ${response.status}: ${text.slice(0, ConfigLoader.getInternalsFileValue('dashboard.relayDiagnostics.restErrorMaxChars'))}`);"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 2037,
+    "code": "const tf = data.timeframe || ConfigLoader.getInternalsFileValue('dashboard.stockHistorical.timeframeDefault');"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 2038,
+    "code": "const limit = data.limit || ConfigLoader.getInternalsFileValue('dashboard.stockHistorical.limitDefault');"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "line": 2323,
+    "code": "if (tickCount % ConfigLoader.getInternalsFileValue('dashboard.relayDiagnostics.cryptoTickLogEvery') === 0) {"
+  },
+  {
+    "path": "public/stripe-checkout.js",
+    "line": 84,
+    "code": "payment_method_types: structuredClone(ConfigLoader.getInternalsFileValue('services.checkoutPolicy.paymentMethodTypes')),"
+  },
+  {
+    "path": "public/stripe-checkout.js",
+    "line": 85,
+    "code": "mode: ConfigLoader.getInternalsFileValue('services.checkoutPolicy.mode'),"
+  },
+  {
+    "path": "public/stripe-checkout.js",
+    "line": 88,
+    "code": "quantity: ConfigLoader.getInternalsFileValue('services.checkoutPolicy.quantity'),"
+  },
+  {
+    "path": "public/stripe-checkout.js",
+    "line": 95,
+    "code": "allow_promotion_codes: ConfigLoader.getInternalsFileValue('services.checkoutPolicy.allowPromotionCodes'),"
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line": 383,
+    "code": "features: ConfigLoader.get('featureCatalog'),"
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line": 682,
+    "code": "this.observationTimeframes = ConfigLoader.get('orchestrator.mtfTimeframes');"
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line": 683,
+    "code": "this.evaluationTimeframes = ConfigLoader.get('orchestrator.entryTimeframes');"
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line": 688,
+    "code": "minStrategyConfidence: ConfigLoader.get('confidence.minStrategyConfidence'),"
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line": 725,
+    "code": "...ConfigLoader.get('strategies.EMASMACrossover'),"
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line": 726,
+    "code": "...ConfigLoader.get('strategyBehavior.emaCrossover'),"
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line": 731,
+    "code": "ConfigLoader.get('strategies.MADynamicSR'),"
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line": 732,
+    "code": "() => ConfigLoader.get('strategies.MADynamicSR')"
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line": 747,
+    "code": "...ConfigLoader.get('strategies.LiquiditySweep'),"
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line": 754,
+    "code": "this.volumeProfile = new VolumeProfile(() => ConfigLoader.get('strategies.VolumeProfile'));"
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line": 1295,
+    "code": "get minTradeConfidence() { return ConfigLoader.get('confidence.minTradeConfidence'); },"
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line": 1436,
+    "code": "get regimeDetection() { return ConfigLoader.get('regimeDetection'); },"
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line": 1484,
+    "code": "if (ConfigLoader.get('trai.enabled') !== true"
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line": 1485,
+    "code": "|| (ConfigLoader.get('mode.backtest') && ConfigLoader.get('trai.enableBacktest') !== true)) return null;"
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line": 1487,
+    "code": "const config = ConfigLoader.getCachedSnapshot().config;"
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line": 1544,
+    "code": "for (let i = ConfigLoader.get('internals.runner.startup.liveCountdownSteps'); i > 0; i--) {"
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line": 1546,
+    "code": "require('child_process').execSync(`sleep ${ConfigLoader.get('internals.runner.startup.liveCountdownSleepSeconds')}`);"
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line": 1984,
+    "code": "const runtimePipeline = ConfigLoader.get('pipeline');"
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line": 1985,
+    "code": "const runtimeSoloFilter = ConfigLoader.get('strategies.soloFilter');"
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line": 2458,
+    "code": "async fetchAndSendHistoricalCandles(timeframe, limit = ConfigLoader.get('internals.runner.dashboard.historicalRequestDefaultLimit'), requestedAsset = null) {"
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line": 2615,
+    "code": "if (!this.marketData || activeHistory.length < ConfigLoader.get('internals.runner.diagnostics.warmupLogCandleCount')) {"
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line": 3243,
+    "code": "...ConfigLoader.get('strategies.EMASMACrossover'),"
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line": 3244,
+    "code": "...ConfigLoader.get('strategyBehavior.emaCrossover'),"
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line": 3246,
+    "code": "maDynamicSRConfig: ConfigLoader.get('strategies.MADynamicSR'),"
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line": 3247,
+    "code": "maDynamicSRConfigProvider: () => ConfigLoader.get('strategies.MADynamicSR'),"
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line": 3248,
+    "code": "volumeProfileConfigProvider: () => ConfigLoader.get('strategies.VolumeProfile'),"
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line": 3518,
+    "code": ": (patternMemoryCount > ConfigLoader.get('internals.runner.dashboard.learningActiveCountThreshold') ? 'Learning Active' : 'Building Memory')"
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line": 3740,
+    "code": "marketSentiment: webContext.sentimentUp > ConfigLoader.get('internals.runner.dashboard.bullishSentimentThreshold') ? 'BULLISH' :"
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line": 3741,
+    "code": "webContext.sentimentDown > ConfigLoader.get('internals.runner.dashboard.bearishSentimentThreshold') ? 'BEARISH' : 'NEUTRAL'"
+  },
+  {
+    "path": "scripts/fetch-stock-data.js",
+    "line": 13,
+    "code": "const { config } = ConfigLoader.load({ silent: true, role: 'market-data-tool' });"
+  },
+  {
+    "path": "scripts/smoke-test.js",
+    "line": 157,
+    "code": "const makerFee = ConfigLoader.get('fees.makerFee');"
+  },
+  {
+    "path": "scripts/smoke-test.js",
+    "line": 158,
+    "code": "const takerFee = ConfigLoader.get('fees.takerFee');"
+  },
+  {
+    "path": "scripts/smoke-test.js",
+    "line": 159,
+    "code": "const roundTrip = ConfigLoader.get('fees.totalRoundTrip');"
+  },
+  {
+    "path": "scripts/smoke-test.js",
+    "line": 176,
+    "code": "const config = ConfigLoader.get(configPath);"
+  },
+  {
+    "path": "scripts/smoke-test.js",
+    "line": 190,
+    "code": "const stopLoss = ConfigLoader.get(`exitContracts.${strategyName}.stopLossPercent`);"
+  },
+  {
+    "path": "scripts/smoke-test.js",
+    "line": 191,
+    "code": "const takeProfit = ConfigLoader.get(`exitContracts.${strategyName}.takeProfitPercent`);"
+  },
+  {
+    "path": "scripts/smoke-test.js",
+    "line": 210,
+    "code": "...ConfigLoader.get('indicators.engine'),"
+  },
+  {
+    "path": "scripts/smoke-test.js",
+    "line": 211,
+    "code": "...ConfigLoader.get('internals.indicators.engine'),"
+  },
+  {
+    "path": "scripts/smoke-test.js",
+    "line": 241,
+    "code": "...ConfigLoader.get('strategies.EMASMACrossover'),"
+  },
+  {
+    "path": "scripts/smoke-test.js",
+    "line": 242,
+    "code": "...ConfigLoader.get('strategyBehavior.emaCrossover'),"
+  },
+  {
+    "path": "scripts/smoke-test.js",
+    "line": 260,
+    "code": "const configProvider = () => ConfigLoader.get('strategies.MADynamicSR');"
+  },
+  {
+    "path": "scripts/smoke-test.js",
+    "line": 276,
+    "code": "ConfigLoader.get('strategies.LiquiditySweep'),"
+  },
+  {
+    "path": "scripts/smoke-test.js",
+    "line": 309,
+    "code": "...ConfigLoader.get('indicators.engine'),"
+  },
+  {
+    "path": "scripts/smoke-test.js",
+    "line": 310,
+    "code": "...ConfigLoader.get('internals.indicators.engine'),"
+  },
+  {
+    "path": "scripts/smoke-test.js",
+    "line": 424,
+    "code": "...ConfigLoader.get('indicators.engine'),"
+  },
+  {
+    "path": "scripts/smoke-test.js",
+    "line": 425,
+    "code": "...ConfigLoader.get('internals.indicators.engine'),"
+  },
+  {
+    "path": "scripts/telemetry-report.js",
+    "line": 12,
+    "code": "const internalPaths = ConfigLoader.getInternalsFileValue('paths');"
+  },
+  {
+    "path": "scripts/telemetry-report.js",
+    "line": 13,
+    "code": "const telemetryConfig = ConfigLoader.getTelemetryConfig();"
+  },
+  {
+    "path": "server/kraken-depth-adapter.js",
+    "line": 14,
+    "code": "WALL_MIN_USD: ConfigLoader.getInternalsFileValue('dashboard.krakenDepthHelper.wallMinUsd'), // $2M+ qualifies as whale wall"
+  },
+  {
+    "path": "server/kraken-depth-adapter.js",
+    "line": 42,
+    "code": "const isLive = Boolean(metadata.isLive || rawBook?.isLive || bids.length > ConfigLoader.getInternalsFileValue('dashboard.krakenDepthHelper.liveDepthThreshold') || asks.length > ConfigLoader.getInternalsFileValue('dashboard.krakenDepthHelper.liveDepthThreshold'));"
+  },
+  {
+    "path": "server/kraken-depth-adapter.js",
+    "line": 70,
+    "code": "walls: walls.sort((a, b) => b.size - a.size).slice(0, ConfigLoader.getInternalsFileValue('dashboard.krakenDepthHelper.maxWalls')),"
+  },
+  {
+    "path": "server/kraken-depth-adapter.js",
+    "line": 73,
+    "code": "bids: bids.slice(0, ConfigLoader.getInternalsFileValue('dashboard.krakenDepthHelper.maxDepthLevels')),"
+  },
+  {
+    "path": "server/kraken-depth-adapter.js",
+    "line": 74,
+    "code": "asks: asks.slice(0, ConfigLoader.getInternalsFileValue('dashboard.krakenDepthHelper.maxDepthLevels'))"
+  },
+  {
+    "path": "server/stock-data-adapter.js",
+    "line": 62,
+    "code": "async function fetchStockCandles(ticker, timeframe = ConfigLoader.getInternalsFileValue('dashboard.stockHistorical.timeframeDefault'), limit = ConfigLoader.getInternalsFileValue('dashboard.stockHistorical.limitDefault'), options = {}) {"
+  },
+  {
+    "path": "server/stock-data-adapter.js",
+    "line": 85,
+    "code": "start: ConfigLoader.getInternalsFileValue('broker.alpacaHistorical.historyStart'),"
+  },
+  {
+    "path": "server/stock-data-adapter.js",
+    "line": 91,
+    "code": "sort: ConfigLoader.getInternalsFileValue('dashboard.stockHistorical.sort')"
+  },
+  {
+    "path": "start-ogzprime.sh",
+    "line": 16,
+    "code": "const environment = ConfigLoader.getInternalsFileValue('deployment.pm2.launchEnvironment');"
+  },
+  {
+    "path": "start-ogzprime.sh",
+    "line": 18,
+    "code": "console.log('PM2_HOME=' + ConfigLoader.getInternalsFileValue('services.supervisor.pm2Home'));"
+  },
+  {
+    "path": "utils/discordNotifier.js",
+    "line": 113,
+    "code": "sendMessage(content, webhookType = ConfigLoader.getInternalsFileValue('services.notifications.discordTransport.webhookTypeDefault'), embeds = null) {"
+  },
+  {
+    "path": "utils/telegramNotifier.js",
+    "line": 73,
+    "code": "async sendMessage(message, silent = ConfigLoader.getInternalsFileValue('services.notifications.telegramTransport.silentDefault')) {"
+  },
+  {
+    "path": "utils/telegramNotifier.js",
+    "line": 88,
+    "code": "parse_mode: ConfigLoader.getInternalsFileValue('services.notifications.telegramTransport.parseMode'),"
+  },
+  {
+    "path": "utils/telegramNotifier.js",
+    "line": 93,
+    "code": "hostname: ConfigLoader.getInternalsFileValue('services.notifications.telegramTransport.hostname'),"
+  },
+  {
+    "path": "utils/telegramNotifier.js",
+    "line": 94,
+    "code": "port: ConfigLoader.getInternalsFileValue('services.notifications.telegramTransport.port'),"
+  }
+]

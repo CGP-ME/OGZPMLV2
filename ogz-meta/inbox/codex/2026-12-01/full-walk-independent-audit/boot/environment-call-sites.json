@@ -1,0 +1,212 @@
+[
+  {
+    "path": "core/RuntimeAuditSink.js",
+    "line": 315,
+    "code": ": process.env;"
+  },
+  {
+    "path": "core/RuntimeAuditSink.js",
+    "line": 376,
+    "code": "if (!source.startsWith('dotenv:') && !source.startsWith('explicit:')) continue;"
+  },
+  {
+    "path": "core/RuntimeAuditSink.js",
+    "line": 381,
+    "code": "// This is private diagnostic context; process.env is never modified."
+  },
+  {
+    "path": "foundation/ConfigLoader.js",
+    "line": 15,
+    "code": "*   // tradingLoop NEVER touches process.env"
+  },
+  {
+    "path": "foundation/ConfigLoader.js",
+    "line": 26,
+    "code": "const dotenv = require('dotenv');"
+  },
+  {
+    "path": "foundation/ConfigLoader.js",
+    "line": 404,
+    "code": "return dotenv.parse(fs.readFileSync(resolvedPath));"
+  },
+  {
+    "path": "foundation/ConfigLoader.js",
+    "line": 519,
+    "code": "sources[pathName] = activeCredentialSources[envKey] || `dotenv:${envKey}:missing`;"
+  },
+  {
+    "path": "foundation/ConfigLoader.js",
+    "line": 1061,
+    "code": "const source = activeCredentialSources[envKey] || `dotenv:${envKey}:missing`;"
+  },
+  {
+    "path": "foundation/ConfigLoader.js",
+    "line": 2190,
+    "code": "if (!/^(dotenv|explicit):/.test(String(source))) continue;"
+  },
+  {
+    "path": "foundation/ConfigLoader.js",
+    "line": 2244,
+    "code": "function buildSnapshot(sourceEnv = process.env, opts = {}) {"
+  },
+  {
+    "path": "foundation/ConfigLoader.js",
+    "line": 2256,
+    "code": "const dotenvValues = opts.loadDotenv === false ? {} : loadDotenvValues(envPath);"
+  },
+  {
+    "path": "foundation/ConfigLoader.js",
+    "line": 2288,
+    "code": "activeCredentialEnv = opts.loadDotenv === false ? { ...sourceEnv } : { ...dotenvValues };"
+  },
+  {
+    "path": "foundation/ConfigLoader.js",
+    "line": 2290,
+    "code": "Object.keys(activeCredentialEnv).map(key => [key, opts.loadDotenv === false ? `explicit:${key}` : `dotenv:${key}`])"
+  },
+  {
+    "path": "foundation/ConfigLoader.js",
+    "line": 2355,
+    "code": "function snapshot(sourceEnv = process.env, opts = {}) {"
+  },
+  {
+    "path": "foundation/ConfigLoader.js",
+    "line": 2516,
+    "code": "const candidate = buildSnapshot(process.env, opts);"
+  },
+  {
+    "path": "package-lock.json",
+    "line": 17,
+    "code": "\"dotenv\": \"^16.0.0\","
+  },
+  {
+    "path": "package-lock.json",
+    "line": 4415,
+    "code": "\"node_modules/dotenv\": {"
+  },
+  {
+    "path": "package-lock.json",
+    "line": 4417,
+    "code": "\"resolved\": \"https://registry.npmjs.org/dotenv/-/dotenv-16.6.1.tgz\","
+  },
+  {
+    "path": "package-lock.json",
+    "line": 4424,
+    "code": "\"url\": \"https://dotenvx.com\""
+  },
+  {
+    "path": "package.json",
+    "line": 55,
+    "code": "\"dotenv\": \"^16.0.0\","
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line": 1348,
+    "code": "// CHANGE 2026-03-17: ConfigLoader injection (no more module-level process.env)"
+  },
+  {
+    "path": "scripts/check-config-boundary.js",
+    "line": 409,
+    "code": "addFinding(findings, source, file, node, 'process_env_object_reassignment', 'process.env');"
+  },
+  {
+    "path": "scripts/check-config-boundary.js",
+    "line": 434,
+    "code": "addFinding(findings, source, file, node, 'process_env_bulk_mutation', 'Object.assign(process.env, ...)');"
+  },
+  {
+    "path": "scripts/check-config-boundary.js",
+    "line": 438,
+    "code": "addFinding(findings, source, file, node, 'process_env_define_property', 'Object.defineProperty(process.env, ...)');"
+  },
+  {
+    "path": "scripts/check-config-boundary.js",
+    "line": 442,
+    "code": "addFinding(findings, source, file, node, 'process_env_spread', '...process.env');"
+  },
+  {
+    "path": "scripts/check-config-boundary.js",
+    "line": 460,
+    "code": "if (text.includes('process.env') || text.includes('ConfigLoader.get') || mentionsEnvAlias || mentionsConfigAlias) {"
+  },
+  {
+    "path": "scripts/check-dashboard-token-containment.js",
+    "line": 63,
+    "code": "const baseUrl = process.env.DASHBOARD_TOKEN_CHECK_BASE_URL || DEFAULT_BASE_URL;"
+  },
+  {
+    "path": "scripts/check-protected-paths.js",
+    "line": 119,
+    "code": "const topic = String(process.env.NTFY_TOPIC || '').trim();"
+  },
+  {
+    "path": "scripts/download-tsla-polygon.js",
+    "line": 7,
+    "code": "require('dotenv').config();"
+  },
+  {
+    "path": "scripts/download-tsla-polygon.js",
+    "line": 11,
+    "code": "const API_KEY = process.env.POLYGON_API_KEY;"
+  },
+  {
+    "path": "scripts/download-tsla-walkback.js",
+    "line": 9,
+    "code": "require('dotenv').config();"
+  },
+  {
+    "path": "scripts/download-tsla-walkback.js",
+    "line": 13,
+    "code": "const API_KEY = process.env.POLYGON_API_KEY;"
+  },
+  {
+    "path": "scripts/download-tsla-walkforward.js",
+    "line": 10,
+    "code": "require('dotenv').config();"
+  },
+  {
+    "path": "scripts/download-tsla-walkforward.js",
+    "line": 14,
+    "code": "const API_KEY = process.env.POLYGON_API_KEY;"
+  },
+  {
+    "path": "scripts/mercury-analyze.js",
+    "line": 7,
+    "code": "require('dotenv').config();"
+  },
+  {
+    "path": "scripts/mercury-analyze.js",
+    "line": 12,
+    "code": "const API_KEY = process.env.INCEPTION_API_KEY;"
+  },
+  {
+    "path": "scripts/scan-secrets.js",
+    "line": 139,
+    "code": "normalized.includes('process.env') ||"
+  },
+  {
+    "path": "scripts/session-handoff-rehearsal/run.js",
+    "line": 38,
+    "code": "env: { PATH: process.env.PATH, PROFILE: 'paper', WEBSOCKET_AUTH_TOKEN: 'placeholder-token', ALPACA_API_KEY: 'placeholder-key', ALPACA_API_SECRET: 'placeholder-secret', KRAKEN_API_KEY: 'placeholder-key', KRAKEN_API_SECRET: 'placeholder-secret' },"
+  },
+  {
+    "path": "scripts/smoke-test.js",
+    "line": 22,
+    "code": "process.env.PROFILE = 'paper';"
+  },
+  {
+    "path": "scripts/supervisor-daemon.js",
+    "line": 124,
+    "code": "execFile('pm2', ['jlist'], { timeout: PM2_LIST_TIMEOUT_MS, env: { ...process.env, PM2_HOME: supervisorConfig.pm2Home } }, (err, stdout) => {"
+  },
+  {
+    "path": "scripts/supervisor-daemon.js",
+    "line": 137,
+    "code": "execFile('pm2', ['restart', name], { timeout: PM2_RESTART_TIMEOUT_MS, env: { ...process.env, PM2_HOME: supervisorConfig.pm2Home } }, (err, stdout, stderr) => {"
+  },
+  {
+    "path": "scripts/vps-disk-alarm.js",
+    "line": 136,
+    "code": "const credentials = require('dotenv').parse(fs.readFileSync(path.join(root, '.env')));"
+  }
+]

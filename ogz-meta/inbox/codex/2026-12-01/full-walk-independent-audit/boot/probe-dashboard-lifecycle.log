@@ -1,0 +1,10 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[Narrator] Enabled mode=USER seed=ogzprime…
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[StateManager] No persisted state; initialized configured starting balance $10000
+[WebSocketManager] Initialized (Phase 20 - exact copy)
+
+[WebSocketManager] Connecting to Dashboard WebSocket at ws://synthetic.invalid/ws...
+[WebSocketManager] Dashboard WebSocket closed - reconnecting in 2s
+BOOT_PROBE {"name":"dashboard-lifecycle","outcome":"observed","preRunningCloseSchedulesNoReconnect":true,"becomingRunningDoesNotReconnect":true,"closeHandshakeWithoutCloseEvent":"still-pending-without-close-event","limitation":"Actual WebSocketManager with a synthetic EventEmitter socket; real connection timing and PM2 termination are not exercised."}
