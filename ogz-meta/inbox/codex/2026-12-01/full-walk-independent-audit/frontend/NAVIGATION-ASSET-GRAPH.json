@@ -1,0 +1,3303 @@
+{
+  "method": "Static HTML attribute resolution, query strings removed. Does not execute dynamic loaders, rewrite rules or external requests. Server aliases separately described.",
+  "local": [
+    {
+      "from": "public/404.html",
+      "line": 8,
+      "url": "/js/posthog-init.js",
+      "resolved": "public/js/posthog-init.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/404.html",
+      "line": 24,
+      "url": "/",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/404.html",
+      "line": 25,
+      "url": "/learn/",
+      "resolved": "public/learn/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/command-center.html",
+      "line": 7,
+      "url": "/js/posthog-init.js",
+      "resolved": "public/js/posthog-init.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/control-panel.html",
+      "line": 10,
+      "url": "/css/panels/configuration-settings.css",
+      "resolved": "public/css/panels/configuration-settings.css",
+      "exists": true,
+      "tag": "link"
+    },
+    {
+      "from": "public/control-panel.html",
+      "line": 36,
+      "url": "/unified-dashboard-v2.html",
+      "resolved": "public/unified-dashboard-v2.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/control-panel.html",
+      "line": 53,
+      "url": "/js/core.js",
+      "resolved": "public/js/core.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/control-panel.html",
+      "line": 54,
+      "url": "/js/websocket.js",
+      "resolved": "public/js/websocket.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/control-panel.html",
+      "line": 55,
+      "url": "/js/panels/configuration-settings.js",
+      "resolved": "public/js/panels/configuration-settings.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/control-panel.html",
+      "line": 116,
+      "url": "/js/panels/supervisor-recovery.js",
+      "resolved": "public/js/panels/supervisor-recovery.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/distribution-portal.html",
+      "line": 681,
+      "url": "/docs/setup-guide",
+      "resolved": "public/docs/setup-guide",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/distribution-portal.html",
+      "line": 682,
+      "url": "/docs/user-manual",
+      "resolved": "public/docs/user-manual",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/distribution-portal.html",
+      "line": 684,
+      "url": "/docs/troubleshooting",
+      "resolved": "public/docs/troubleshooting",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/distribution-portal.html",
+      "line": 692,
+      "url": "/",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/features.html",
+      "line": 21,
+      "url": "./support.js",
+      "resolved": "public/support.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/features.html",
+      "line": 22,
+      "url": "/js/posthog-init.js",
+      "resolved": "public/js/posthog-init.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/features.html",
+      "line": 28,
+      "url": "./ds-base.js",
+      "resolved": "public/ds-base.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/features.html",
+      "line": 42,
+      "url": "index.html",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/features.html",
+      "line": 44,
+      "url": "index.html",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/features.html",
+      "line": 45,
+      "url": "pricing.html",
+      "resolved": "public/pricing.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/features.html",
+      "line": 46,
+      "url": "proof.html",
+      "resolved": "public/proof.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/features.html",
+      "line": 47,
+      "url": "pricing.html",
+      "resolved": "public/pricing.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/features.html",
+      "line": 167,
+      "url": "proof/track-record/",
+      "resolved": "public/proof/track-record/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/features.html",
+      "line": 215,
+      "url": "command-center.html",
+      "resolved": "public/command-center.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/features.html",
+      "line": 278,
+      "url": "pricing.html",
+      "resolved": "public/pricing.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/features.html",
+      "line": 279,
+      "url": "proof/track-record/",
+      "resolved": "public/proof/track-record/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/features.html",
+      "line": 286,
+      "url": "legal.html",
+      "resolved": "public/legal.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/features.html",
+      "line": 287,
+      "url": "index.html",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/features.html",
+      "line": 288,
+      "url": "pricing.html",
+      "resolved": "public/pricing.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/features.html",
+      "line": 289,
+      "url": "proof.html",
+      "resolved": "public/proof.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/features.html",
+      "line": 290,
+      "url": "proof/track-record/",
+      "resolved": "public/proof/track-record/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/features.html",
+      "line": 291,
+      "url": "command-center.html",
+      "resolved": "public/command-center.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/index.html",
+      "line": 22,
+      "url": "./support.js",
+      "resolved": "public/support.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/index.html",
+      "line": 23,
+      "url": "/js/posthog-init.js",
+      "resolved": "public/js/posthog-init.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/index.html",
+      "line": 29,
+      "url": "./ds-base.js",
+      "resolved": "public/ds-base.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/index.html",
+      "line": 44,
+      "url": "features.html",
+      "resolved": "public/features.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/index.html",
+      "line": 45,
+      "url": "pricing.html",
+      "resolved": "public/pricing.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/index.html",
+      "line": 46,
+      "url": "proof.html",
+      "resolved": "public/proof.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/index.html",
+      "line": 47,
+      "url": "learn/",
+      "resolved": "public/learn/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/index.html",
+      "line": 48,
+      "url": "pricing.html",
+      "resolved": "public/pricing.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/index.html",
+      "line": 64,
+      "url": "pricing.html",
+      "resolved": "public/pricing.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/index.html",
+      "line": 88,
+      "url": "command-center.html",
+      "resolved": "public/command-center.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/index.html",
+      "line": 162,
+      "url": "proof.html",
+      "resolved": "public/proof.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/index.html",
+      "line": 163,
+      "url": "proof/track-record/",
+      "resolved": "public/proof/track-record/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/index.html",
+      "line": 192,
+      "url": "pricing.html",
+      "resolved": "public/pricing.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/index.html",
+      "line": 200,
+      "url": "legal.html",
+      "resolved": "public/legal.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/index.html",
+      "line": 201,
+      "url": "features.html",
+      "resolved": "public/features.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/index.html",
+      "line": 202,
+      "url": "pricing.html",
+      "resolved": "public/pricing.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/index.html",
+      "line": 203,
+      "url": "proof.html",
+      "resolved": "public/proof.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/index.html",
+      "line": 204,
+      "url": "learn/",
+      "resolved": "public/learn/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/index.html",
+      "line": 205,
+      "url": "proof/track-record/",
+      "resolved": "public/proof/track-record/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/index.html",
+      "line": 206,
+      "url": "command-center.html",
+      "resolved": "public/command-center.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/index.html",
+      "line": 224,
+      "url": "legal.html",
+      "resolved": "public/legal.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/launch.html",
+      "line": 38,
+      "url": "index.html",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/launch.html",
+      "line": 39,
+      "url": "memory-dashboard-9000.html",
+      "resolved": "public/memory-dashboard-9000.html",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/launch.html",
+      "line": 40,
+      "url": "tailscale.html",
+      "resolved": "public/tailscale.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/backtest-crypto-strategy-real-fees.html",
+      "line": 56,
+      "url": "/",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/backtest-crypto-strategy-real-fees.html",
+      "line": 58,
+      "url": "/features.html",
+      "resolved": "public/features.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/backtest-crypto-strategy-real-fees.html",
+      "line": 59,
+      "url": "/pricing.html",
+      "resolved": "public/pricing.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/backtest-crypto-strategy-real-fees.html",
+      "line": 60,
+      "url": "/proof/",
+      "resolved": "public/proof/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/backtest-crypto-strategy-real-fees.html",
+      "line": 61,
+      "url": "/learn/",
+      "resolved": "public/learn/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/backtest-crypto-strategy-real-fees.html",
+      "line": 65,
+      "url": "/",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/backtest-crypto-strategy-real-fees.html",
+      "line": 65,
+      "url": "/learn/",
+      "resolved": "public/learn/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/backtest-crypto-strategy-real-fees.html",
+      "line": 102,
+      "url": "/learn/kraken-trading-bot.html",
+      "resolved": "public/learn/kraken-trading-bot.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/backtest-crypto-strategy-real-fees.html",
+      "line": 102,
+      "url": "/learn/crypto-trading-bot-risk-management.html",
+      "resolved": "public/learn/crypto-trading-bot-risk-management.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/backtest-crypto-strategy-real-fees.html",
+      "line": 120,
+      "url": "/pricing.html",
+      "resolved": "public/pricing.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/backtest-crypto-strategy-real-fees.html",
+      "line": 126,
+      "url": "/",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/backtest-crypto-strategy-real-fees.html",
+      "line": 126,
+      "url": "/features.html",
+      "resolved": "public/features.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/backtest-crypto-strategy-real-fees.html",
+      "line": 126,
+      "url": "/pricing.html",
+      "resolved": "public/pricing.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/backtest-crypto-strategy-real-fees.html",
+      "line": 126,
+      "url": "/proof/",
+      "resolved": "public/proof/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/backtest-crypto-strategy-real-fees.html",
+      "line": 126,
+      "url": "/legal.html",
+      "resolved": "public/legal.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/build-vs-buy-crypto-trading-bot.html",
+      "line": 56,
+      "url": "/",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/build-vs-buy-crypto-trading-bot.html",
+      "line": 58,
+      "url": "/features.html",
+      "resolved": "public/features.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/build-vs-buy-crypto-trading-bot.html",
+      "line": 59,
+      "url": "/pricing.html",
+      "resolved": "public/pricing.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/build-vs-buy-crypto-trading-bot.html",
+      "line": 60,
+      "url": "/proof/",
+      "resolved": "public/proof/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/build-vs-buy-crypto-trading-bot.html",
+      "line": 61,
+      "url": "/learn/",
+      "resolved": "public/learn/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/build-vs-buy-crypto-trading-bot.html",
+      "line": 65,
+      "url": "/",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/build-vs-buy-crypto-trading-bot.html",
+      "line": 65,
+      "url": "/learn/",
+      "resolved": "public/learn/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/build-vs-buy-crypto-trading-bot.html",
+      "line": 79,
+      "url": "/learn/backtest-crypto-strategy-real-fees.html",
+      "resolved": "public/learn/backtest-crypto-strategy-real-fees.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/build-vs-buy-crypto-trading-bot.html",
+      "line": 91,
+      "url": "/learn/kraken-trading-bot.html",
+      "resolved": "public/learn/kraken-trading-bot.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/build-vs-buy-crypto-trading-bot.html",
+      "line": 105,
+      "url": "/learn/crypto-trading-bot-risk-management.html",
+      "resolved": "public/learn/crypto-trading-bot-risk-management.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/build-vs-buy-crypto-trading-bot.html",
+      "line": 105,
+      "url": "/features.html",
+      "resolved": "public/features.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/build-vs-buy-crypto-trading-bot.html",
+      "line": 123,
+      "url": "/pricing.html",
+      "resolved": "public/pricing.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/build-vs-buy-crypto-trading-bot.html",
+      "line": 129,
+      "url": "/",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/build-vs-buy-crypto-trading-bot.html",
+      "line": 129,
+      "url": "/features.html",
+      "resolved": "public/features.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/build-vs-buy-crypto-trading-bot.html",
+      "line": 129,
+      "url": "/pricing.html",
+      "resolved": "public/pricing.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/build-vs-buy-crypto-trading-bot.html",
+      "line": 129,
+      "url": "/proof/",
+      "resolved": "public/proof/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/build-vs-buy-crypto-trading-bot.html",
+      "line": 129,
+      "url": "/legal.html",
+      "resolved": "public/legal.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-risk-management.html",
+      "line": 56,
+      "url": "/",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-risk-management.html",
+      "line": 58,
+      "url": "/features.html",
+      "resolved": "public/features.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-risk-management.html",
+      "line": 59,
+      "url": "/pricing.html",
+      "resolved": "public/pricing.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-risk-management.html",
+      "line": 60,
+      "url": "/proof/",
+      "resolved": "public/proof/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-risk-management.html",
+      "line": 61,
+      "url": "/learn/",
+      "resolved": "public/learn/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-risk-management.html",
+      "line": 65,
+      "url": "/",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-risk-management.html",
+      "line": 65,
+      "url": "/learn/",
+      "resolved": "public/learn/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-risk-management.html",
+      "line": 98,
+      "url": "/learn/kraken-trading-bot.html",
+      "resolved": "public/learn/kraken-trading-bot.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-risk-management.html",
+      "line": 102,
+      "url": "/proof/",
+      "resolved": "public/proof/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-risk-management.html",
+      "line": 106,
+      "url": "/learn/backtest-crypto-strategy-real-fees.html",
+      "resolved": "public/learn/backtest-crypto-strategy-real-fees.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-risk-management.html",
+      "line": 120,
+      "url": "/pricing.html",
+      "resolved": "public/pricing.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-risk-management.html",
+      "line": 126,
+      "url": "/",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-risk-management.html",
+      "line": 126,
+      "url": "/features.html",
+      "resolved": "public/features.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-risk-management.html",
+      "line": 126,
+      "url": "/pricing.html",
+      "resolved": "public/pricing.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-risk-management.html",
+      "line": 126,
+      "url": "/proof/",
+      "resolved": "public/proof/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-risk-management.html",
+      "line": 126,
+      "url": "/legal.html",
+      "resolved": "public/legal.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-strategies.html",
+      "line": 56,
+      "url": "/",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-strategies.html",
+      "line": 58,
+      "url": "/features.html",
+      "resolved": "public/features.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-strategies.html",
+      "line": 59,
+      "url": "/pricing.html",
+      "resolved": "public/pricing.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-strategies.html",
+      "line": 60,
+      "url": "/proof/",
+      "resolved": "public/proof/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-strategies.html",
+      "line": 61,
+      "url": "/learn/",
+      "resolved": "public/learn/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-strategies.html",
+      "line": 65,
+      "url": "/",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-strategies.html",
+      "line": 65,
+      "url": "/learn/",
+      "resolved": "public/learn/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-strategies.html",
+      "line": 83,
+      "url": "/learn/backtest-crypto-strategy-real-fees.html",
+      "resolved": "public/learn/backtest-crypto-strategy-real-fees.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-strategies.html",
+      "line": 86,
+      "url": "/learn/crypto-trading-bot-risk-management.html",
+      "resolved": "public/learn/crypto-trading-bot-risk-management.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-strategies.html",
+      "line": 99,
+      "url": "/features.html",
+      "resolved": "public/features.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-strategies.html",
+      "line": 117,
+      "url": "/pricing.html",
+      "resolved": "public/pricing.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-strategies.html",
+      "line": 123,
+      "url": "/",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-strategies.html",
+      "line": 123,
+      "url": "/features.html",
+      "resolved": "public/features.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-strategies.html",
+      "line": 123,
+      "url": "/pricing.html",
+      "resolved": "public/pricing.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-strategies.html",
+      "line": 123,
+      "url": "/proof/",
+      "resolved": "public/proof/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-strategies.html",
+      "line": 123,
+      "url": "/legal.html",
+      "resolved": "public/legal.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/index.html",
+      "line": 39,
+      "url": "/",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/index.html",
+      "line": 41,
+      "url": "/features.html",
+      "resolved": "public/features.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/index.html",
+      "line": 42,
+      "url": "/pricing.html",
+      "resolved": "public/pricing.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/index.html",
+      "line": 43,
+      "url": "/proof/",
+      "resolved": "public/proof/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/index.html",
+      "line": 44,
+      "url": "/learn/",
+      "resolved": "public/learn/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/index.html",
+      "line": 50,
+      "url": "/learn/kraken-trading-bot.html",
+      "resolved": "public/learn/kraken-trading-bot.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/index.html",
+      "line": 54,
+      "url": "/learn/backtest-crypto-strategy-real-fees.html",
+      "resolved": "public/learn/backtest-crypto-strategy-real-fees.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/index.html",
+      "line": 58,
+      "url": "/learn/build-vs-buy-crypto-trading-bot.html",
+      "resolved": "public/learn/build-vs-buy-crypto-trading-bot.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/index.html",
+      "line": 62,
+      "url": "/learn/crypto-trading-bot-risk-management.html",
+      "resolved": "public/learn/crypto-trading-bot-risk-management.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/index.html",
+      "line": 66,
+      "url": "/learn/crypto-trading-bot-strategies.html",
+      "resolved": "public/learn/crypto-trading-bot-strategies.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/index.html",
+      "line": 73,
+      "url": "/",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/index.html",
+      "line": 73,
+      "url": "/features.html",
+      "resolved": "public/features.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/index.html",
+      "line": 73,
+      "url": "/pricing.html",
+      "resolved": "public/pricing.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/index.html",
+      "line": 73,
+      "url": "/proof/",
+      "resolved": "public/proof/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/index.html",
+      "line": 73,
+      "url": "/legal.html",
+      "resolved": "public/legal.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/kraken-trading-bot.html",
+      "line": 56,
+      "url": "/",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/kraken-trading-bot.html",
+      "line": 58,
+      "url": "/features.html",
+      "resolved": "public/features.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/kraken-trading-bot.html",
+      "line": 59,
+      "url": "/pricing.html",
+      "resolved": "public/pricing.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/kraken-trading-bot.html",
+      "line": 60,
+      "url": "/proof/",
+      "resolved": "public/proof/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/kraken-trading-bot.html",
+      "line": 61,
+      "url": "/learn/",
+      "resolved": "public/learn/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/kraken-trading-bot.html",
+      "line": 65,
+      "url": "/",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/kraken-trading-bot.html",
+      "line": 65,
+      "url": "/learn/",
+      "resolved": "public/learn/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/kraken-trading-bot.html",
+      "line": 103,
+      "url": "/learn/backtest-crypto-strategy-real-fees.html",
+      "resolved": "public/learn/backtest-crypto-strategy-real-fees.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/kraken-trading-bot.html",
+      "line": 103,
+      "url": "/learn/crypto-trading-bot-risk-management.html",
+      "resolved": "public/learn/crypto-trading-bot-risk-management.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/kraken-trading-bot.html",
+      "line": 103,
+      "url": "/proof/",
+      "resolved": "public/proof/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/kraken-trading-bot.html",
+      "line": 107,
+      "url": "/learn/crypto-trading-bot-strategies.html",
+      "resolved": "public/learn/crypto-trading-bot-strategies.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/kraken-trading-bot.html",
+      "line": 121,
+      "url": "/pricing.html",
+      "resolved": "public/pricing.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/kraken-trading-bot.html",
+      "line": 127,
+      "url": "/",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/kraken-trading-bot.html",
+      "line": 127,
+      "url": "/features.html",
+      "resolved": "public/features.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/kraken-trading-bot.html",
+      "line": 127,
+      "url": "/pricing.html",
+      "resolved": "public/pricing.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/kraken-trading-bot.html",
+      "line": 127,
+      "url": "/proof/",
+      "resolved": "public/proof/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/learn/kraken-trading-bot.html",
+      "line": 127,
+      "url": "/legal.html",
+      "resolved": "public/legal.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/legal-final.html",
+      "line": 522,
+      "url": "/",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/legal.html",
+      "line": 7,
+      "url": "/js/posthog-init.js",
+      "resolved": "public/js/posthog-init.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/legal.html",
+      "line": 461,
+      "url": "/cdn-cgi/l/email-protection",
+      "resolved": "public/cdn-cgi/l/email-protection",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/legal.html",
+      "line": 532,
+      "url": "/",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/legal.html",
+      "line": 535,
+      "url": "/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+      "resolved": "public/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+      "exists": false,
+      "tag": "script"
+    },
+    {
+      "from": "public/payment-portal.html",
+      "line": 7,
+      "url": "/js/posthog-init.js",
+      "resolved": "public/js/posthog-init.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/pricing.html",
+      "line": 21,
+      "url": "./support.js",
+      "resolved": "public/support.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/pricing.html",
+      "line": 22,
+      "url": "/js/posthog-init.js",
+      "resolved": "public/js/posthog-init.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/pricing.html",
+      "line": 28,
+      "url": "./ds-base.js",
+      "resolved": "public/ds-base.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/pricing.html",
+      "line": 39,
+      "url": "index.html",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/pricing.html",
+      "line": 40,
+      "url": "features.html",
+      "resolved": "public/features.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/pricing.html",
+      "line": 41,
+      "url": "proof.html",
+      "resolved": "public/proof.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/pricing.html",
+      "line": 137,
+      "url": "index.html",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/pricing.html",
+      "line": 138,
+      "url": "proof.html",
+      "resolved": "public/proof.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/pricing.html",
+      "line": 143,
+      "url": "legal.html",
+      "resolved": "public/legal.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/pricing.html",
+      "line": 144,
+      "url": "features.html",
+      "resolved": "public/features.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/pricing.html",
+      "line": 145,
+      "url": "proof.html",
+      "resolved": "public/proof.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/pricing.html",
+      "line": 146,
+      "url": "proof/track-record/",
+      "resolved": "public/proof/track-record/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/pricing.html",
+      "line": 147,
+      "url": "command-center.html",
+      "resolved": "public/command-center.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/proof.html",
+      "line": 21,
+      "url": "./support.js",
+      "resolved": "public/support.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/proof.html",
+      "line": 22,
+      "url": "/js/posthog-init.js",
+      "resolved": "public/js/posthog-init.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/proof.html",
+      "line": 28,
+      "url": "./ds-base.js",
+      "resolved": "public/ds-base.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/proof.html",
+      "line": 41,
+      "url": "index.html",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/proof.html",
+      "line": 43,
+      "url": "features.html",
+      "resolved": "public/features.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/proof.html",
+      "line": 44,
+      "url": "pricing.html",
+      "resolved": "public/pricing.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/proof.html",
+      "line": 45,
+      "url": "pricing.html",
+      "resolved": "public/pricing.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/proof.html",
+      "line": 81,
+      "url": "proof/",
+      "resolved": "public/proof/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/proof.html",
+      "line": 87,
+      "url": "proof/track-record/",
+      "resolved": "public/proof/track-record/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/proof.html",
+      "line": 126,
+      "url": "proof/track-record/",
+      "resolved": "public/proof/track-record/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/proof.html",
+      "line": 159,
+      "url": "proof/",
+      "resolved": "public/proof/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/proof.html",
+      "line": 160,
+      "url": "proof/track-record/",
+      "resolved": "public/proof/track-record/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/proof.html",
+      "line": 167,
+      "url": "index.html",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/proof.html",
+      "line": 168,
+      "url": "features.html",
+      "resolved": "public/features.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/proof.html",
+      "line": 169,
+      "url": "pricing.html",
+      "resolved": "public/pricing.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/proof.html",
+      "line": 170,
+      "url": "proof/track-record/",
+      "resolved": "public/proof/track-record/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/proof.html",
+      "line": 171,
+      "url": "command-center.html",
+      "resolved": "public/command-center.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/proof/index.html",
+      "line": 169,
+      "url": "/",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/proof/track-record/index.html",
+      "line": 338,
+      "url": "/proof/",
+      "resolved": "public/proof/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/proof/track-record/index.html",
+      "line": 339,
+      "url": "/",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/proof/track-record/index.html",
+      "line": 343,
+      "url": "/proof/track-record/app.js",
+      "resolved": "public/proof/track-record/app.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/restore-reference/index-BLENDED-DRAFT.html",
+      "line": 7,
+      "url": "valhalla-style.css",
+      "resolved": "public/restore-reference/valhalla-style.css",
+      "exists": false,
+      "tag": "link"
+    },
+    {
+      "from": "public/restore-reference/index-BLENDED-DRAFT.html",
+      "line": 9,
+      "url": "trai-widget.js",
+      "resolved": "public/restore-reference/trai-widget.js",
+      "exists": false,
+      "tag": "script"
+    },
+    {
+      "from": "public/restore-reference/index-BLENDED-DRAFT.html",
+      "line": 157,
+      "url": "why-ogzp.html",
+      "resolved": "public/restore-reference/why-ogzp.html",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/index-BLENDED-DRAFT.html",
+      "line": 160,
+      "url": "proof/",
+      "resolved": "public/restore-reference/proof",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/index-BLENDED-DRAFT.html",
+      "line": 224,
+      "url": "proof/",
+      "resolved": "public/restore-reference/proof",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/index-BLENDED-DRAFT.html",
+      "line": 247,
+      "url": "pricing.html",
+      "resolved": "public/restore-reference/pricing.html",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/index-BLENDED-DRAFT.html",
+      "line": 268,
+      "url": "legal-final.html",
+      "resolved": "public/restore-reference/legal-final.html",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/index-BLENDED-DRAFT.html",
+      "line": 349,
+      "url": "legal.html",
+      "resolved": "public/restore-reference/legal.html",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/index-BLENDED-DRAFT.html",
+      "line": 350,
+      "url": "signup.html",
+      "resolved": "public/restore-reference/signup.html",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/index-CURRENT.html",
+      "line": 7,
+      "url": "valhalla-style.css",
+      "resolved": "public/restore-reference/valhalla-style.css",
+      "exists": false,
+      "tag": "link"
+    },
+    {
+      "from": "public/restore-reference/index-CURRENT.html",
+      "line": 9,
+      "url": "trai-widget.js",
+      "resolved": "public/restore-reference/trai-widget.js",
+      "exists": false,
+      "tag": "script"
+    },
+    {
+      "from": "public/restore-reference/index-CURRENT.html",
+      "line": 158,
+      "url": "proof/",
+      "resolved": "public/restore-reference/proof",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/index-CURRENT.html",
+      "line": 196,
+      "url": "proof/",
+      "resolved": "public/restore-reference/proof",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/index-CURRENT.html",
+      "line": 201,
+      "url": "pricing.html",
+      "resolved": "public/restore-reference/pricing.html",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/index-CURRENT.html",
+      "line": 222,
+      "url": "legal-final.html",
+      "resolved": "public/restore-reference/legal-final.html",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/index-CURRENT.html",
+      "line": 305,
+      "url": "legal.html",
+      "resolved": "public/restore-reference/legal.html",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/index-CURRENT.html",
+      "line": 306,
+      "url": "signup.html",
+      "resolved": "public/restore-reference/signup.html",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/index-ORIGINAL.html",
+      "line": 7,
+      "url": "valhalla-style.css",
+      "resolved": "public/restore-reference/valhalla-style.css",
+      "exists": false,
+      "tag": "link"
+    },
+    {
+      "from": "public/restore-reference/index-ORIGINAL.html",
+      "line": 9,
+      "url": "trai-widget.js",
+      "resolved": "public/restore-reference/trai-widget.js",
+      "exists": false,
+      "tag": "script"
+    },
+    {
+      "from": "public/restore-reference/index-ORIGINAL.html",
+      "line": 155,
+      "url": "why-ogzp.html",
+      "resolved": "public/restore-reference/why-ogzp.html",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/index-ORIGINAL.html",
+      "line": 208,
+      "url": "pricing.html",
+      "resolved": "public/restore-reference/pricing.html",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/index-ORIGINAL.html",
+      "line": 229,
+      "url": "legal-final.html",
+      "resolved": "public/restore-reference/legal-final.html",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/index-ORIGINAL.html",
+      "line": 312,
+      "url": "legal.html",
+      "resolved": "public/restore-reference/legal.html",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/index-ORIGINAL.html",
+      "line": 313,
+      "url": "signup.html",
+      "resolved": "public/restore-reference/signup.html",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/unified-dashboard-CURRENT-FOR-GROK.html",
+      "line": 4288,
+      "url": "trai-widget.js",
+      "resolved": "public/restore-reference/trai-widget.js",
+      "exists": false,
+      "tag": "script"
+    },
+    {
+      "from": "public/restore-reference/why-ogzp-BLENDED-DRAFT.html",
+      "line": 352,
+      "url": "proof/",
+      "resolved": "public/restore-reference/proof",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/why-ogzp-BLENDED-DRAFT.html",
+      "line": 405,
+      "url": "proof/",
+      "resolved": "public/restore-reference/proof",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/why-ogzp-BLENDED-DRAFT.html",
+      "line": 406,
+      "url": "/",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/why-ogzp-CURRENT.html",
+      "line": 347,
+      "url": "proof/",
+      "resolved": "public/restore-reference/proof",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/why-ogzp-CURRENT.html",
+      "line": 400,
+      "url": "proof/",
+      "resolved": "public/restore-reference/proof",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/why-ogzp-CURRENT.html",
+      "line": 401,
+      "url": "/",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/why-ogzp-ORIGINAL.html",
+      "line": 401,
+      "url": "/",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/snapshot.html",
+      "line": 309,
+      "url": "/",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/success.html",
+      "line": 7,
+      "url": "/js/posthog-init.js",
+      "resolved": "public/js/posthog-init.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/success.html",
+      "line": 26,
+      "url": "/",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/trade-journal.html",
+      "line": 7,
+      "url": "/js/posthog-init.js",
+      "resolved": "public/js/posthog-init.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/trade-journal.html",
+      "line": 516,
+      "url": "/dashboard",
+      "resolved": "public/dashboard",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/trade-journal.html",
+      "line": 718,
+      "url": "/js/core.js",
+      "resolved": "public/js/core.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/trade-journal.html",
+      "line": 719,
+      "url": "/js/websocket.js",
+      "resolved": "public/js/websocket.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/trade-replay.html",
+      "line": 7,
+      "url": "/js/posthog-init.js",
+      "resolved": "public/js/posthog-init.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/trade-replay.html",
+      "line": 292,
+      "url": "/journal",
+      "resolved": "public/journal",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/trade-replay.html",
+      "line": 367,
+      "url": "/js/core.js",
+      "resolved": "public/js/core.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/trade-replay.html",
+      "line": 368,
+      "url": "/js/websocket.js",
+      "resolved": "public/js/websocket.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-legacy.html",
+      "line": 5691,
+      "url": "trai-widget.js",
+      "resolved": "public/trai-widget.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 37,
+      "url": "/js/posthog-init.js",
+      "resolved": "public/js/posthog-init.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 43,
+      "url": "/css/dashboard.css?v=1777847456749",
+      "resolved": "public/css/dashboard.css",
+      "exists": true,
+      "tag": "link"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 44,
+      "url": "/css/trading-panel.css?v=1777847456749",
+      "resolved": "public/css/trading-panel.css",
+      "exists": true,
+      "tag": "link"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 45,
+      "url": "/css/asset-tf-card.css?v=1777847456749",
+      "resolved": "public/css/asset-tf-card.css",
+      "exists": true,
+      "tag": "link"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 46,
+      "url": "/css/header-brand.css?v=1777847456749",
+      "resolved": "public/css/header-brand.css",
+      "exists": true,
+      "tag": "link"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 47,
+      "url": "/css/golden-proximity.css?v=1777847456749",
+      "resolved": "public/css/golden-proximity.css",
+      "exists": true,
+      "tag": "link"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 48,
+      "url": "/css/pattern-sparkline.css?v=1777847456749",
+      "resolved": "public/css/pattern-sparkline.css",
+      "exists": true,
+      "tag": "link"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 51,
+      "url": "/css/panels/news-ticker.css?v=1778198704738",
+      "resolved": "public/css/panels/news-ticker.css",
+      "exists": true,
+      "tag": "link"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 52,
+      "url": "/css/panels/watchlist-strip.css?v=1780007965824",
+      "resolved": "public/css/panels/watchlist-strip.css",
+      "exists": true,
+      "tag": "link"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 53,
+      "url": "/css/panels/pattern-card.css?v=1778198704762",
+      "resolved": "public/css/panels/pattern-card.css",
+      "exists": true,
+      "tag": "link"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 54,
+      "url": "/css/panels/header-strip.css?v=1778198704766",
+      "resolved": "public/css/panels/header-strip.css",
+      "exists": true,
+      "tag": "link"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 55,
+      "url": "/css/panels/trai-brain.css?v=1778198704778",
+      "resolved": "public/css/panels/trai-brain.css",
+      "exists": true,
+      "tag": "link"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 56,
+      "url": "/css/panels/open-positions.css?v=1778198704782",
+      "resolved": "public/css/panels/open-positions.css",
+      "exists": true,
+      "tag": "link"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 57,
+      "url": "/css/panels/chain-of-thought.css?v=1780065267327",
+      "resolved": "public/css/panels/chain-of-thought.css",
+      "exists": true,
+      "tag": "link"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 58,
+      "url": "/css/panels/equity-curve.css?v=1778198704794",
+      "resolved": "public/css/panels/equity-curve.css",
+      "exists": true,
+      "tag": "link"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 59,
+      "url": "/css/panels/system-health.css?v=1778198704798",
+      "resolved": "public/css/panels/system-health.css",
+      "exists": true,
+      "tag": "link"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 60,
+      "url": "/css/panels/live-readouts.css?v=1778198704834",
+      "resolved": "public/css/panels/live-readouts.css",
+      "exists": true,
+      "tag": "link"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 61,
+      "url": "/css/panels/cyberpunk-polish.css?v=1778237687548",
+      "resolved": "public/css/panels/cyberpunk-polish.css",
+      "exists": true,
+      "tag": "link"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 65,
+      "url": "/css/panels/chart-panel.css?v=1779627961788",
+      "resolved": "public/css/panels/chart-panel.css",
+      "exists": true,
+      "tag": "link"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 66,
+      "url": "/css/panels/edge-analytics-panel.css?v=1778238729126",
+      "resolved": "public/css/panels/edge-analytics-panel.css",
+      "exists": true,
+      "tag": "link"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 69,
+      "url": "/css/layouts.css?v=1779548927391",
+      "resolved": "public/css/layouts.css",
+      "exists": true,
+      "tag": "link"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1085,
+      "url": "/js/core.js?v=20261119-observed-analytics",
+      "resolved": "public/js/core.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1088,
+      "url": "/js/indicators.js?v=20261119-native-samples",
+      "resolved": "public/js/indicators.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1089,
+      "url": "/js/websocket.js?v=20261118-native-mtf",
+      "resolved": "public/js/websocket.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1095,
+      "url": "/js/drawing-tools.js?v=1776116744941",
+      "resolved": "public/js/drawing-tools.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1096,
+      "url": "/js/theme-customizer.js?v=1776116744941",
+      "resolved": "public/js/theme-customizer.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1097,
+      "url": "/js/command-palette.js?v=1777005166748",
+      "resolved": "public/js/command-palette.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1100,
+      "url": "/js/operator/trade-manager.js?v=1776116744941",
+      "resolved": "public/js/operator/trade-manager.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1106,
+      "url": "/js/panels/rail-resize.js?v=1777847456749",
+      "resolved": "public/js/panels/rail-resize.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1109,
+      "url": "/js/panels/system-snapshot.js?v=1778705869178",
+      "resolved": "public/js/panels/system-snapshot.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1115,
+      "url": "/js/panels/asset-tf-card.js?v=20261124-selected-asset",
+      "resolved": "public/js/panels/asset-tf-card.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1116,
+      "url": "/js/panels/pattern-sparkline.js?v=1777847456749",
+      "resolved": "public/js/panels/pattern-sparkline.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1119,
+      "url": "/js/panels/confidence-heatbar.js?v=20261107-winner",
+      "resolved": "public/js/panels/confidence-heatbar.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1120,
+      "url": "/js/panels/risk-gauge.js?v=1782700000000",
+      "resolved": "public/js/panels/risk-gauge.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1123,
+      "url": "/js/panels/candle-countdown.js?v=1777005601913",
+      "resolved": "public/js/panels/candle-countdown.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1124,
+      "url": "/js/panels/session-phase.js?v=1777945312788",
+      "resolved": "public/js/panels/session-phase.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1125,
+      "url": "/js/panels/size-preview.js?v=1777847456749",
+      "resolved": "public/js/panels/size-preview.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1126,
+      "url": "/js/panels/strategy-leaderboard.js?v=1782860200000",
+      "resolved": "public/js/panels/strategy-leaderboard.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1129,
+      "url": "/js/panels/trade-log.js?v=1782670000000",
+      "resolved": "public/js/panels/trade-log.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1136,
+      "url": "/js/panels/watchlist-strip.js?v=1782876600000",
+      "resolved": "public/js/panels/watchlist-strip.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1137,
+      "url": "/js/panels/news-ticker.js?v=1780041905373",
+      "resolved": "public/js/panels/news-ticker.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1138,
+      "url": "/js/panels/pattern-card.js?v=1782876600000",
+      "resolved": "public/js/panels/pattern-card.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1139,
+      "url": "/js/panels/header-strip.js?v=1782876600000",
+      "resolved": "public/js/panels/header-strip.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1140,
+      "url": "/js/panels/trai-brain.js?v=1782876600000",
+      "resolved": "public/js/panels/trai-brain.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1141,
+      "url": "/js/panels/open-positions.js?v=1780008102308",
+      "resolved": "public/js/panels/open-positions.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1142,
+      "url": "/js/panels/chain-of-thought.js?v=20261107-reasons",
+      "resolved": "public/js/panels/chain-of-thought.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1143,
+      "url": "/js/panels/gate-meter.js?v=1782876600000",
+      "resolved": "public/js/panels/gate-meter.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1144,
+      "url": "/js/panels/live-report.js?v=1782680000000",
+      "resolved": "public/js/panels/live-report.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1145,
+      "url": "/js/panels/equity-curve.js?v=1782670000000",
+      "resolved": "public/js/panels/equity-curve.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1146,
+      "url": "/js/panels/system-health.js?v=1778257698025",
+      "resolved": "public/js/panels/system-health.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1147,
+      "url": "/js/panels/live-readouts.js?v=1782876600000",
+      "resolved": "public/js/panels/live-readouts.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1148,
+      "url": "/js/panels/celebration.js?v=1778309878156",
+      "resolved": "public/js/panels/celebration.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1153,
+      "url": "/js/panels/custom-alerts.js?v=1779478645349",
+      "resolved": "public/js/panels/custom-alerts.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1154,
+      "url": "/js/panels/victory-animations.js?v=1779478645349",
+      "resolved": "public/js/panels/victory-animations.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1155,
+      "url": "/js/panels/loss-recovery.js?v=1779478645349",
+      "resolved": "public/js/panels/loss-recovery.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1161,
+      "url": "/js/panels/milestone-effects.js?v=1782680000000",
+      "resolved": "public/js/panels/milestone-effects.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1162,
+      "url": "/js/panels/voice-manager.js?v=1779478645353",
+      "resolved": "public/js/panels/voice-manager.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1163,
+      "url": "/js/panels/voice-fx.js?v=1779478645353",
+      "resolved": "public/js/panels/voice-fx.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1164,
+      "url": "/js/panels/ambient-fx.js?v=1779548927395",
+      "resolved": "public/js/panels/ambient-fx.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1168,
+      "url": "/js/panels/layout-switcher.js?v=1779478645357",
+      "resolved": "public/js/panels/layout-switcher.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1171,
+      "url": "/js/panels/chart-panel.js?v=20261124-live-quote-owner",
+      "resolved": "public/js/panels/chart-panel.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1172,
+      "url": "/js/panels/edge-analytics-panel.js?v=20261119-analytics-selection2",
+      "resolved": "public/js/panels/edge-analytics-panel.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1175,
+      "url": "/js/panels/trade-replay.js?v=1778310055065",
+      "resolved": "public/js/panels/trade-replay.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1179,
+      "url": "/js/run-frontend-empire-v2.js?v=1782680000000",
+      "resolved": "public/js/run-frontend-empire-v2.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1184,
+      "url": "/trai-widget.js?v=1782860100000",
+      "resolved": "public/trai-widget.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 1219,
+      "url": "/js/panels/supervisor-recovery.js",
+      "resolved": "public/js/panels/supervisor-recovery.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard.html",
+      "line": 12,
+      "url": "/css/dashboard.css?v=1777847456749",
+      "resolved": "public/css/dashboard.css",
+      "exists": true,
+      "tag": "link"
+    },
+    {
+      "from": "public/unified-dashboard.html",
+      "line": 13,
+      "url": "/css/trading-panel.css?v=1777847456749",
+      "resolved": "public/css/trading-panel.css",
+      "exists": true,
+      "tag": "link"
+    },
+    {
+      "from": "public/unified-dashboard.html",
+      "line": 14,
+      "url": "/css/asset-tf-card.css?v=1777847456749",
+      "resolved": "public/css/asset-tf-card.css",
+      "exists": true,
+      "tag": "link"
+    },
+    {
+      "from": "public/unified-dashboard.html",
+      "line": 15,
+      "url": "/css/header-brand.css?v=1777847456749",
+      "resolved": "public/css/header-brand.css",
+      "exists": true,
+      "tag": "link"
+    },
+    {
+      "from": "public/unified-dashboard.html",
+      "line": 16,
+      "url": "/css/golden-proximity.css?v=1777847456749",
+      "resolved": "public/css/golden-proximity.css",
+      "exists": true,
+      "tag": "link"
+    },
+    {
+      "from": "public/unified-dashboard.html",
+      "line": 17,
+      "url": "/css/pattern-sparkline.css?v=1777847456749",
+      "resolved": "public/css/pattern-sparkline.css",
+      "exists": true,
+      "tag": "link"
+    },
+    {
+      "from": "public/unified-dashboard.html",
+      "line": 3356,
+      "url": "/js/core.js?v=20261119-observed-analytics",
+      "resolved": "public/js/core.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard.html",
+      "line": 3359,
+      "url": "/js/indicators.js?v=20261119-native-samples",
+      "resolved": "public/js/indicators.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard.html",
+      "line": 3360,
+      "url": "/js/websocket.js?v=20261118-native-mtf",
+      "resolved": "public/js/websocket.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard.html",
+      "line": 3361,
+      "url": "/js/chart.js?v=20261124-live-quote-owner",
+      "resolved": "public/js/chart.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard.html",
+      "line": 3364,
+      "url": "/js/panels/rail-resize.js?v=1777847456749",
+      "resolved": "public/js/panels/rail-resize.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard.html",
+      "line": 3365,
+      "url": "/js/panels/system-snapshot.js?v=1778705869178",
+      "resolved": "public/js/panels/system-snapshot.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard.html",
+      "line": 3366,
+      "url": "/js/panels/trade-log.js?v=1777847456749",
+      "resolved": "public/js/panels/trade-log.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard.html",
+      "line": 3367,
+      "url": "/js/panels/edge-analytics.js?v=20261119-observed-analytics",
+      "resolved": "public/js/panels/edge-analytics.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard.html",
+      "line": 3368,
+      "url": "/js/panels/edge-analytics-panel.js?v=20261119-analytics-selection2",
+      "resolved": "public/js/panels/edge-analytics-panel.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard.html",
+      "line": 3369,
+      "url": "/js/panels/asset-tf-card.js?v=20261124-selected-asset",
+      "resolved": "public/js/panels/asset-tf-card.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard.html",
+      "line": 3370,
+      "url": "/js/panels/pattern-sparkline.js?v=1777847456749",
+      "resolved": "public/js/panels/pattern-sparkline.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard.html",
+      "line": 3371,
+      "url": "/js/panels/bot-intelligence.js?v=1776116744941",
+      "resolved": "public/js/panels/bot-intelligence.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard.html",
+      "line": 3372,
+      "url": "/js/drawing-tools.js?v=1776116744941",
+      "resolved": "public/js/drawing-tools.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard.html",
+      "line": 3373,
+      "url": "/js/theme-customizer.js?v=1776116744941",
+      "resolved": "public/js/theme-customizer.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard.html",
+      "line": 3376,
+      "url": "/js/panels/confidence-heatbar.js?v=20261107-winner",
+      "resolved": "public/js/panels/confidence-heatbar.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard.html",
+      "line": 3377,
+      "url": "/js/panels/risk-gauge.js?v=1777847456749",
+      "resolved": "public/js/panels/risk-gauge.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard.html",
+      "line": 3380,
+      "url": "/js/panels/candle-countdown.js?v=1777005601913",
+      "resolved": "public/js/panels/candle-countdown.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard.html",
+      "line": 3381,
+      "url": "/js/panels/session-phase.js?v=1777945312788",
+      "resolved": "public/js/panels/session-phase.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard.html",
+      "line": 3382,
+      "url": "/js/panels/size-preview.js?v=1777847456749",
+      "resolved": "public/js/panels/size-preview.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard.html",
+      "line": 3383,
+      "url": "/js/panels/strategy-leaderboard.js?v=1780008152632",
+      "resolved": "public/js/panels/strategy-leaderboard.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard.html",
+      "line": 3386,
+      "url": "/js/operator/trade-manager.js?v=1776116744941",
+      "resolved": "public/js/operator/trade-manager.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard.html",
+      "line": 3389,
+      "url": "/js/command-palette.js?v=1777005166748",
+      "resolved": "public/js/command-palette.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard.html",
+      "line": 3464,
+      "url": "trai-widget.js?v=1781269500000",
+      "resolved": "public/trai-widget.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/unified-dashboard.html",
+      "line": 3465,
+      "url": "/js/panels/supervisor-recovery.js",
+      "resolved": "public/js/panels/supervisor-recovery.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/why-ogzp.html",
+      "line": 7,
+      "url": "/js/posthog-init.js",
+      "resolved": "public/js/posthog-init.js",
+      "exists": true,
+      "tag": "script"
+    },
+    {
+      "from": "public/why-ogzp.html",
+      "line": 348,
+      "url": "proof/",
+      "resolved": "public/proof/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/why-ogzp.html",
+      "line": 401,
+      "url": "proof/",
+      "resolved": "public/proof/index.html",
+      "exists": true,
+      "tag": "a"
+    },
+    {
+      "from": "public/why-ogzp.html",
+      "line": 402,
+      "url": "/",
+      "resolved": "public/index.html",
+      "exists": true,
+      "tag": "a"
+    }
+  ],
+  "external": [
+    {
+      "from": "public/404.html",
+      "line": 9,
+      "url": "https://fonts.googleapis.com"
+    },
+    {
+      "from": "public/404.html",
+      "line": 10,
+      "url": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap"
+    },
+    {
+      "from": "public/command-center.html",
+      "line": 8,
+      "url": "https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+    },
+    {
+      "from": "public/control-panel.html",
+      "line": 8,
+      "url": "https://fonts.googleapis.com"
+    },
+    {
+      "from": "public/control-panel.html",
+      "line": 9,
+      "url": "https://fonts.googleapis.com/css2?family=Orbitron:wght@700;800;900&family=JetBrains+Mono:wght@400;600;700&display=swap"
+    },
+    {
+      "from": "public/dashboard-mockup-v1.html",
+      "line": 9,
+      "url": "https://fonts.googleapis.com"
+    },
+    {
+      "from": "public/dashboard-mockup-v1.html",
+      "line": 10,
+      "url": "https://fonts.gstatic.com"
+    },
+    {
+      "from": "public/dashboard-mockup-v1.html",
+      "line": 11,
+      "url": "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700;800&family=Orbitron:wght@400;700;900&display=swap"
+    },
+    {
+      "from": "public/demo.html",
+      "line": 8,
+      "url": "https://cdn.jsdelivr.net/npm/chart.js@3.9.1/dist/chart.min.js"
+    },
+    {
+      "from": "public/demo.html",
+      "line": 9,
+      "url": "https://cdn.jsdelivr.net/npm/moment@2.29.4/moment.min.js"
+    },
+    {
+      "from": "public/demo.html",
+      "line": 10,
+      "url": "https://cdn.jsdelivr.net/npm/chartjs-adapter-moment@1.0.1/dist/chartjs-adapter-moment.min.js"
+    },
+    {
+      "from": "public/demo.html",
+      "line": 782,
+      "url": "https://www.tradingview.com/chart/?symbol=BINANCE:BTCUSDT"
+    },
+    {
+      "from": "public/demo.html",
+      "line": 783,
+      "url": "https://www.binance.com/en/trade/BTC_USDT"
+    },
+    {
+      "from": "public/demo.html",
+      "line": 784,
+      "url": "https://coinmarketcap.com/currencies/bitcoin/"
+    },
+    {
+      "from": "public/demo.html",
+      "line": 785,
+      "url": "https://polygon.io/"
+    },
+    {
+      "from": "public/demo.html",
+      "line": 786,
+      "url": "https://finance.yahoo.com/quote/BTC-USD"
+    },
+    {
+      "from": "public/distribution-portal.html",
+      "line": 7,
+      "url": "https://js.stripe.com/v3/"
+    },
+    {
+      "from": "public/features.html",
+      "line": 6,
+      "url": "https://www.ogzprime.com/features.html"
+    },
+    {
+      "from": "public/features.html",
+      "line": 29,
+      "url": "https://fonts.googleapis.com/css2?family=Orbitron:wght@700;800;900&family=JetBrains+Mono:wght@400;500;700&family=Space+Mono:wght@400;700&family=DM+Sans:wght@400;500;700&display=swap"
+    },
+    {
+      "from": "public/index.html",
+      "line": 6,
+      "url": "https://www.ogzprime.com/"
+    },
+    {
+      "from": "public/index.html",
+      "line": 30,
+      "url": "https://fonts.googleapis.com/css2?family=Orbitron:wght@700;800;900&family=JetBrains+Mono:wght@400;500;700&family=Space+Mono:wght@400;700&family=DM+Sans:wght@400;500;700&display=swap"
+    },
+    {
+      "from": "public/learn/backtest-crypto-strategy-real-fees.html",
+      "line": 8,
+      "url": "https://www.ogzprime.com/learn/backtest-crypto-strategy-real-fees.html"
+    },
+    {
+      "from": "public/learn/backtest-crypto-strategy-real-fees.html",
+      "line": 18,
+      "url": "https://fonts.googleapis.com"
+    },
+    {
+      "from": "public/learn/backtest-crypto-strategy-real-fees.html",
+      "line": 19,
+      "url": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap"
+    },
+    {
+      "from": "public/learn/build-vs-buy-crypto-trading-bot.html",
+      "line": 8,
+      "url": "https://www.ogzprime.com/learn/build-vs-buy-crypto-trading-bot.html"
+    },
+    {
+      "from": "public/learn/build-vs-buy-crypto-trading-bot.html",
+      "line": 18,
+      "url": "https://fonts.googleapis.com"
+    },
+    {
+      "from": "public/learn/build-vs-buy-crypto-trading-bot.html",
+      "line": 19,
+      "url": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-risk-management.html",
+      "line": 8,
+      "url": "https://www.ogzprime.com/learn/crypto-trading-bot-risk-management.html"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-risk-management.html",
+      "line": 18,
+      "url": "https://fonts.googleapis.com"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-risk-management.html",
+      "line": 19,
+      "url": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-strategies.html",
+      "line": 8,
+      "url": "https://www.ogzprime.com/learn/crypto-trading-bot-strategies.html"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-strategies.html",
+      "line": 18,
+      "url": "https://fonts.googleapis.com"
+    },
+    {
+      "from": "public/learn/crypto-trading-bot-strategies.html",
+      "line": 19,
+      "url": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap"
+    },
+    {
+      "from": "public/learn/index.html",
+      "line": 8,
+      "url": "https://www.ogzprime.com/learn/"
+    },
+    {
+      "from": "public/learn/index.html",
+      "line": 16,
+      "url": "https://fonts.googleapis.com"
+    },
+    {
+      "from": "public/learn/index.html",
+      "line": 17,
+      "url": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap"
+    },
+    {
+      "from": "public/learn/kraken-trading-bot.html",
+      "line": 8,
+      "url": "https://www.ogzprime.com/learn/kraken-trading-bot.html"
+    },
+    {
+      "from": "public/learn/kraken-trading-bot.html",
+      "line": 18,
+      "url": "https://fonts.googleapis.com"
+    },
+    {
+      "from": "public/learn/kraken-trading-bot.html",
+      "line": 19,
+      "url": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap"
+    },
+    {
+      "from": "public/payment-portal.html",
+      "line": 8,
+      "url": "https://js.stripe.com/v3/"
+    },
+    {
+      "from": "public/practicingGUItrading.html",
+      "line": 46,
+      "url": "https://cdn.jsdelivr.net/npm/chart.js"
+    },
+    {
+      "from": "public/practicingGUItrading.html",
+      "line": 47,
+      "url": "https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"
+    },
+    {
+      "from": "public/pricing.html",
+      "line": 6,
+      "url": "https://www.ogzprime.com/pricing.html"
+    },
+    {
+      "from": "public/pricing.html",
+      "line": 29,
+      "url": "https://fonts.googleapis.com/css2?family=Orbitron:wght@700;800;900&family=JetBrains+Mono:wght@400;500;700&family=Space+Mono:wght@400;700&family=DM+Sans:wght@400;500;700&display=swap"
+    },
+    {
+      "from": "public/pricing.html",
+      "line": 30,
+      "url": "https://js.stripe.com/v3/"
+    },
+    {
+      "from": "public/proof.html",
+      "line": 6,
+      "url": "https://www.ogzprime.com/proof.html"
+    },
+    {
+      "from": "public/proof.html",
+      "line": 29,
+      "url": "https://fonts.googleapis.com/css2?family=Orbitron:wght@700;800;900&family=JetBrains+Mono:wght@400;500;700&family=Space+Mono:wght@400;700&family=DM+Sans:wght@400;500;700&display=swap"
+    },
+    {
+      "from": "public/proof/track-record/index.html",
+      "line": 7,
+      "url": "https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+    },
+    {
+      "from": "public/restore-reference/index-BLENDED-DRAFT.html",
+      "line": 8,
+      "url": "https://js.stripe.com/v3/"
+    },
+    {
+      "from": "public/restore-reference/index-CURRENT.html",
+      "line": 8,
+      "url": "https://js.stripe.com/v3/"
+    },
+    {
+      "from": "public/restore-reference/index-ORIGINAL.html",
+      "line": 8,
+      "url": "https://js.stripe.com/v3/"
+    },
+    {
+      "from": "public/restore-reference/unified-dashboard-CURRENT-FOR-GROK.html",
+      "line": 8,
+      "url": "https://unpkg.com/lightweight-charts@4.1.0/dist/lightweight-charts.standalone.production.js"
+    },
+    {
+      "from": "public/snapshot.html",
+      "line": 354,
+      "url": "https://s3.tradingview.com/tv.js"
+    },
+    {
+      "from": "public/success.html",
+      "line": 8,
+      "url": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap"
+    },
+    {
+      "from": "public/trade-journal.html",
+      "line": 8,
+      "url": "https://unpkg.com/lightweight-charts@4.1.0/dist/lightweight-charts.standalone.production.js"
+    },
+    {
+      "from": "public/trade-journal.html",
+      "line": 9,
+      "url": "https://fonts.googleapis.com"
+    },
+    {
+      "from": "public/trade-journal.html",
+      "line": 10,
+      "url": "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700;800&family=Orbitron:wght@400;700;900&display=swap"
+    },
+    {
+      "from": "public/trade-replay.html",
+      "line": 8,
+      "url": "https://unpkg.com/lightweight-charts@4.1.0/dist/lightweight-charts.standalone.production.js"
+    },
+    {
+      "from": "public/trade-replay.html",
+      "line": 9,
+      "url": "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700;800&family=Orbitron:wght@400;700;900&display=swap"
+    },
+    {
+      "from": "public/unified-dashboard-legacy.html",
+      "line": 8,
+      "url": "https://unpkg.com/lightweight-charts@4.1.0/dist/lightweight-charts.standalone.production.js"
+    },
+    {
+      "from": "public/unified-dashboard-v2.html",
+      "line": 40,
+      "url": "https://unpkg.com/lightweight-charts@4.1.0/dist/lightweight-charts.standalone.production.js"
+    },
+    {
+      "from": "public/unified-dashboard.html",
+      "line": 11,
+      "url": "https://unpkg.com/lightweight-charts@4.1.0/dist/lightweight-charts.standalone.production.js"
+    }
+  ],
+  "missing": [
+    {
+      "from": "public/distribution-portal.html",
+      "line": 681,
+      "url": "/docs/setup-guide",
+      "resolved": "public/docs/setup-guide",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/distribution-portal.html",
+      "line": 682,
+      "url": "/docs/user-manual",
+      "resolved": "public/docs/user-manual",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/distribution-portal.html",
+      "line": 684,
+      "url": "/docs/troubleshooting",
+      "resolved": "public/docs/troubleshooting",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/launch.html",
+      "line": 39,
+      "url": "memory-dashboard-9000.html",
+      "resolved": "public/memory-dashboard-9000.html",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/legal.html",
+      "line": 461,
+      "url": "/cdn-cgi/l/email-protection",
+      "resolved": "public/cdn-cgi/l/email-protection",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/legal.html",
+      "line": 535,
+      "url": "/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+      "resolved": "public/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+      "exists": false,
+      "tag": "script"
+    },
+    {
+      "from": "public/restore-reference/index-BLENDED-DRAFT.html",
+      "line": 7,
+      "url": "valhalla-style.css",
+      "resolved": "public/restore-reference/valhalla-style.css",
+      "exists": false,
+      "tag": "link"
+    },
+    {
+      "from": "public/restore-reference/index-BLENDED-DRAFT.html",
+      "line": 9,
+      "url": "trai-widget.js",
+      "resolved": "public/restore-reference/trai-widget.js",
+      "exists": false,
+      "tag": "script"
+    },
+    {
+      "from": "public/restore-reference/index-BLENDED-DRAFT.html",
+      "line": 157,
+      "url": "why-ogzp.html",
+      "resolved": "public/restore-reference/why-ogzp.html",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/index-BLENDED-DRAFT.html",
+      "line": 160,
+      "url": "proof/",
+      "resolved": "public/restore-reference/proof",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/index-BLENDED-DRAFT.html",
+      "line": 224,
+      "url": "proof/",
+      "resolved": "public/restore-reference/proof",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/index-BLENDED-DRAFT.html",
+      "line": 247,
+      "url": "pricing.html",
+      "resolved": "public/restore-reference/pricing.html",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/index-BLENDED-DRAFT.html",
+      "line": 268,
+      "url": "legal-final.html",
+      "resolved": "public/restore-reference/legal-final.html",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/index-BLENDED-DRAFT.html",
+      "line": 349,
+      "url": "legal.html",
+      "resolved": "public/restore-reference/legal.html",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/index-BLENDED-DRAFT.html",
+      "line": 350,
+      "url": "signup.html",
+      "resolved": "public/restore-reference/signup.html",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/index-CURRENT.html",
+      "line": 7,
+      "url": "valhalla-style.css",
+      "resolved": "public/restore-reference/valhalla-style.css",
+      "exists": false,
+      "tag": "link"
+    },
+    {
+      "from": "public/restore-reference/index-CURRENT.html",
+      "line": 9,
+      "url": "trai-widget.js",
+      "resolved": "public/restore-reference/trai-widget.js",
+      "exists": false,
+      "tag": "script"
+    },
+    {
+      "from": "public/restore-reference/index-CURRENT.html",
+      "line": 158,
+      "url": "proof/",
+      "resolved": "public/restore-reference/proof",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/index-CURRENT.html",
+      "line": 196,
+      "url": "proof/",
+      "resolved": "public/restore-reference/proof",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/index-CURRENT.html",
+      "line": 201,
+      "url": "pricing.html",
+      "resolved": "public/restore-reference/pricing.html",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/index-CURRENT.html",
+      "line": 222,
+      "url": "legal-final.html",
+      "resolved": "public/restore-reference/legal-final.html",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/index-CURRENT.html",
+      "line": 305,
+      "url": "legal.html",
+      "resolved": "public/restore-reference/legal.html",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/index-CURRENT.html",
+      "line": 306,
+      "url": "signup.html",
+      "resolved": "public/restore-reference/signup.html",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/index-ORIGINAL.html",
+      "line": 7,
+      "url": "valhalla-style.css",
+      "resolved": "public/restore-reference/valhalla-style.css",
+      "exists": false,
+      "tag": "link"
+    },
+    {
+      "from": "public/restore-reference/index-ORIGINAL.html",
+      "line": 9,
+      "url": "trai-widget.js",
+      "resolved": "public/restore-reference/trai-widget.js",
+      "exists": false,
+      "tag": "script"
+    },
+    {
+      "from": "public/restore-reference/index-ORIGINAL.html",
+      "line": 155,
+      "url": "why-ogzp.html",
+      "resolved": "public/restore-reference/why-ogzp.html",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/index-ORIGINAL.html",
+      "line": 208,
+      "url": "pricing.html",
+      "resolved": "public/restore-reference/pricing.html",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/index-ORIGINAL.html",
+      "line": 229,
+      "url": "legal-final.html",
+      "resolved": "public/restore-reference/legal-final.html",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/index-ORIGINAL.html",
+      "line": 312,
+      "url": "legal.html",
+      "resolved": "public/restore-reference/legal.html",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/index-ORIGINAL.html",
+      "line": 313,
+      "url": "signup.html",
+      "resolved": "public/restore-reference/signup.html",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/unified-dashboard-CURRENT-FOR-GROK.html",
+      "line": 4288,
+      "url": "trai-widget.js",
+      "resolved": "public/restore-reference/trai-widget.js",
+      "exists": false,
+      "tag": "script"
+    },
+    {
+      "from": "public/restore-reference/why-ogzp-BLENDED-DRAFT.html",
+      "line": 352,
+      "url": "proof/",
+      "resolved": "public/restore-reference/proof",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/why-ogzp-BLENDED-DRAFT.html",
+      "line": 405,
+      "url": "proof/",
+      "resolved": "public/restore-reference/proof",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/why-ogzp-CURRENT.html",
+      "line": 347,
+      "url": "proof/",
+      "resolved": "public/restore-reference/proof",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/restore-reference/why-ogzp-CURRENT.html",
+      "line": 400,
+      "url": "proof/",
+      "resolved": "public/restore-reference/proof",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/trade-journal.html",
+      "line": 516,
+      "url": "/dashboard",
+      "resolved": "public/dashboard",
+      "exists": false,
+      "tag": "a"
+    },
+    {
+      "from": "public/trade-replay.html",
+      "line": 292,
+      "url": "/journal",
+      "resolved": "public/journal",
+      "exists": false,
+      "tag": "a"
+    }
+  ]
+}

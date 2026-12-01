@@ -1,0 +1,138 @@
+{
+  "frozen_at": "2026-12-01T17:01:53.668829+00:00",
+  "phase": "independent-source-discovery-complete-before-prior-report-or-peer-comparison",
+  "branch": "codex/archive-legacy-env",
+  "head": "bfab762041ce4545be30c82a61779e7e82390a89",
+  "index_stage_sha256": "6bf99a9843d46421906f986918b8393b76c2ce1639132ed3c15dc30348a20045",
+  "staged_paths": [],
+  "source_pin_count": 202,
+  "source_drift": [],
+  "findings": 21,
+  "html_inventory_rows": 45,
+  "js_inventory_rows": 76,
+  "server_boundary_rows": 31,
+  "explicit_citation_bound_checks": 68,
+  "artifacts": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/frontend/ALIGNMENT.md",
+      "sha256": "941f9d0d46409c3336440c42333eb421a0019d6c636b94792dcd05ed0cd650d1",
+      "bytes": 8483
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/frontend/ARCHITECTURE.md",
+      "sha256": "483891404b54050f749e53e2c012632b20c64b1acbeedf15ff77020d2a9b045d",
+      "bytes": 14791
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/frontend/BROWSER-CONTRACTS.json",
+      "sha256": "05c48f658ba15e3a4409eb16f30d67fcf390d861744de12b399a187185b86208",
+      "bytes": 93538
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/frontend/CITATION-RANGE-CHECK.json",
+      "sha256": "729e6be124bdb000168edd88e52041acbd8d56d1247f718dc6b674d8e85f2584",
+      "bytes": 11742
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/frontend/COVERAGE.md",
+      "sha256": "1679e97b49a29220efd02db1bd1aa91d3533f53d71298b47b482bd9a9bcf02a6",
+      "bytes": 41239
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/frontend/NAVIGATION-ASSET-GRAPH.json",
+      "sha256": "de00a89f80e3a9da0ebef3e48d03af793a03278de673cca4c7a9c4eb5d942088",
+      "bytes": 89608
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/frontend/PROBES.md",
+      "sha256": "5fd116fcf41b85ebec2556cf106ae866c40bbf21d7b7bc4b9f300d5685c81992",
+      "bytes": 6016
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/frontend/PUBLIC-CREDENTIAL-SHAPES.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/frontend/READS.jsonl",
+      "sha256": "25cf2581693a942974b5a15b65462a7acfea0fe377d384b53e43e702d475a391",
+      "bytes": 85656
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/frontend/REPORT.md",
+      "sha256": "f264b9c31ef41fc83e5994f156b19003576827b0fb3f399e2505c4d10a4bf8ff",
+      "bytes": 35982
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/frontend/SCOPE.md",
+      "sha256": "728e13e38f9ebaef2ad54829fdbd0a72e2512938f6713766a438340627237654",
+      "bytes": 1527
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/frontend/SOURCE-IDENTITY.md",
+      "sha256": "6a9992257112330e7e85f02d53a96492c94c9a7ba33bb64c9a74945c13c3ac43",
+      "bytes": 4046
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/frontend/SOURCE-MANIFEST-FINAL.json",
+      "sha256": "3e498ef1c5f4aee4cee40476dc86d52d428eb26cf78d94e236f00c560920b3b9",
+      "bytes": 120173
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/frontend/SOURCE-MANIFEST.json",
+      "sha256": "57e51ee272b7222092513cbd95f2b42b0096717db5a8ae8662188ce08b0f3084",
+      "bytes": 57991
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/frontend/STATE-FINAL.json",
+      "sha256": "f6b9c35619f80f3f00d403e52ecaf29538c3478cb29662048a7bf5bb4a0e8ba6",
+      "bytes": 1533
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/frontend/SURFACE-INVENTORY.json",
+      "sha256": "e604b587f24d138bf9c2945d3322c42e0ce7e2946bbe6bd7067edb1ae99f14bf",
+      "bytes": 114006
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/frontend/VISIBLE-TEXT-CENSUS.json",
+      "sha256": "14d3929e37109c8ab9c24ff13485451b27e448a08f1bde9b5193e0ed2d149b1a",
+      "bytes": 301350
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/frontend/build-coverage.py",
+      "sha256": "ae20173ea66250dca2201fab7987a012cf66f5195c07ad27082a4e4f978780cb",
+      "bytes": 20581
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/frontend/capture-source.py",
+      "sha256": "298090a982e80de305c3c6d2b2263604154b95e23a1809fd3776fa176cf06731",
+      "bytes": 3205
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/frontend/fixtures/browser-syntax.cjs",
+      "sha256": "289be1bc0a9830a21efd2f077e3bcc69703f973ba24a094b0f67c1de1cfc401b",
+      "bytes": 1703
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/frontend/fixtures/panel-contracts.cjs",
+      "sha256": "867952dbb2cee695a89f5b3af241bdecad25e90edea1dca17b84f2b67a22b599",
+      "bytes": 2402
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/frontend/fixtures/surface-probes.cjs",
+      "sha256": "89336c8c7739ed55a632541b10bbce8689adf8cb8d09317896b855573d272764",
+      "bytes": 8389
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/frontend/read-source.py",
+      "sha256": "2bc1c31668d32754071f825867fc5671aecdebeb3180b81a2823780d59fd1c74",
+      "bytes": 1619
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/frontend/settings-template.decoded.html",
+      "sha256": "7fd9a3e85fd4eba3055bbcf82904e7a086105de9090b34043f2237ffa90bf8e9",
+      "bytes": 67786
+    }
+  ],
+  "limits": "Source and isolated synthetic evidence only. No live browser, runtime, provider, broker, payment, private data, production change or deployment proof. Probe stdout/exit capture limitations in PROBES.md. Parent owns review and delivery."
+}

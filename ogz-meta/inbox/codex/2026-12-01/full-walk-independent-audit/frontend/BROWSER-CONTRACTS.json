@@ -1,0 +1,4593 @@
+[
+  {
+    "path": "public/404.html",
+    "sha256": "cd892cd7ed96da97c2c0343e9ae43a4ebe9b19dd315e5f4c4203f80080cf0199",
+    "lines": 28,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/TimeframeManager.js",
+    "sha256": "b1c1e0ff760bebe07ca079587ae7a2c5a454e8f17c0699a6386c508e646a43ae",
+    "lines": 416,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [
+      55
+    ],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/_ds/ogzprime-design-system-802711b8-5fec-4a65-9ea6-0c4f5160d99c/_ds_bundle.js",
+    "sha256": "d5ff8be603ad482d08f093dc5deec49e15d2fb5b8eb68850b9a3df2f34019ce0",
+    "lines": 27256,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [
+      {
+        "line": 3191,
+        "value": "celebration:win"
+      },
+      {
+        "line": 3192,
+        "value": "celebration:loss"
+      },
+      {
+        "line": 3193,
+        "value": "celebration:milestone-hit"
+      },
+      {
+        "line": 3194,
+        "value": "celebration:alert"
+      },
+      {
+        "line": 3195,
+        "value": "watchlist:select"
+      },
+      {
+        "line": 5806,
+        "value": "watchlist:select"
+      },
+      {
+        "line": 9714,
+        "value": "account:change"
+      },
+      {
+        "line": 10157,
+        "value": "celebration:milestone"
+      },
+      {
+        "line": 11017,
+        "value": "risk:update"
+      },
+      {
+        "line": 11018,
+        "value": "account:change"
+      },
+      {
+        "line": 12237,
+        "value": "watchlist:select"
+      },
+      {
+        "line": 13534,
+        "value": "celebration:loss"
+      },
+      {
+        "line": 14021,
+        "value": "celebration:milestone"
+      },
+      {
+        "line": 14022,
+        "value": "celebration:win"
+      },
+      {
+        "line": 14707,
+        "value": "watchlist:select"
+      },
+      {
+        "line": 15781,
+        "value": "watchlist:select"
+      },
+      {
+        "line": 15895,
+        "value": "watchlist:select"
+      },
+      {
+        "line": 16897,
+        "value": "watchlist:select"
+      },
+      {
+        "line": 19386,
+        "value": "risk:update"
+      },
+      {
+        "line": 21859,
+        "value": "watchlist:select"
+      },
+      {
+        "line": 22183,
+        "value": "celebration:win"
+      },
+      {
+        "line": 22184,
+        "value": "celebration:milestone-hit"
+      },
+      {
+        "line": 22484,
+        "value": "celebration:win"
+      },
+      {
+        "line": 22485,
+        "value": "celebration:loss"
+      },
+      {
+        "line": 22486,
+        "value": "celebration:milestone-hit"
+      },
+      {
+        "line": 22759,
+        "value": "celebration:alert"
+      },
+      {
+        "line": 22760,
+        "value": "celebration:win"
+      },
+      {
+        "line": 22761,
+        "value": "celebration:loss"
+      }
+    ],
+    "emit": [
+      {
+        "line": 8010,
+        "value": "celebration:alert"
+      },
+      {
+        "line": 8064,
+        "value": "celebration:win"
+      },
+      {
+        "line": 8087,
+        "value": "celebration:loss"
+      },
+      {
+        "line": 8132,
+        "value": "celebration:milestone"
+      },
+      {
+        "line": 10768,
+        "value": "account:change"
+      },
+      {
+        "line": 11582,
+        "value": "layout:change"
+      },
+      {
+        "line": 13507,
+        "value": "celebration:loss-message"
+      },
+      {
+        "line": 13971,
+        "value": "celebration:milestone-hit"
+      },
+      {
+        "line": 23529,
+        "value": "watchlist:select"
+      }
+    ],
+    "type": [
+      {
+        "line": 169,
+        "value": "button"
+      },
+      {
+        "line": 546,
+        "value": "button"
+      },
+      {
+        "line": 1017,
+        "value": "bar"
+      },
+      {
+        "line": 1481,
+        "value": "command"
+      },
+      {
+        "line": 1500,
+        "value": "command"
+      },
+      {
+        "line": 1515,
+        "value": "ping"
+      },
+      {
+        "line": 2682,
+        "value": "resistance"
+      },
+      {
+        "line": 2697,
+        "value": "support"
+      },
+      {
+        "line": 2716,
+        "value": "resistance"
+      },
+      {
+        "line": 2722,
+        "value": "support"
+      },
+      {
+        "line": 2805,
+        "value": "update_stop_loss"
+      },
+      {
+        "line": 2821,
+        "value": "command"
+      },
+      {
+        "line": 2837,
+        "value": "set_take_profits"
+      },
+      {
+        "line": 2893,
+        "value": "execute_trade"
+      },
+      {
+        "line": 4188,
+        "value": "trade"
+      },
+      {
+        "line": 4192,
+        "value": "bot_thinking"
+      },
+      {
+        "line": 4196,
+        "value": "narrator_event"
+      },
+      {
+        "line": 4749,
+        "value": "volume"
+      },
+      {
+        "line": 4767,
+        "value": "custom"
+      },
+      {
+        "line": 5190,
+        "value": "volume"
+      },
+      {
+        "line": 5326,
+        "value": "custom"
+      },
+      {
+        "line": 5630,
+        "value": "asset_change"
+      },
+      {
+        "line": 5634,
+        "value": "request_historical"
+      },
+      {
+        "line": 5646,
+        "value": "delta"
+      },
+      {
+        "line": 5671,
+        "value": "trade"
+      },
+      {
+        "line": 5687,
+        "value": "state_update"
+      },
+      {
+        "line": 5991,
+        "value": "timeframe_change"
+      },
+      {
+        "line": 5995,
+        "value": "request_historical"
+      },
+      {
+        "line": 6063,
+        "value": "asset_change"
+      },
+      {
+        "line": 6087,
+        "value": "request_historical"
+      },
+      {
+        "line": 8022,
+        "value": "trade"
+      },
+      {
+        "line": 10240,
+        "value": "price"
+      },
+      {
+        "line": 10243,
+        "value": "state_update"
+      },
+      {
+        "line": 10246,
+        "value": "balance_update"
+      },
+      {
+        "line": 10248,
+        "value": "bot_thinking"
+      },
+      {
+        "line": 10251,
+        "value": "narrator_event"
+      },
+      {
+        "line": 10253,
+        "value": "trade"
+      },
+      {
+        "line": 10955,
+        "value": "balance_update"
+      },
+      {
+        "line": 10983,
+        "value": "trade"
+      },
+      {
+        "line": 14828,
+        "value": "trade"
+      },
+      {
+        "line": 15567,
+        "value": "trade"
+      },
+      {
+        "line": 18480,
+        "value": "spoof_alert"
+      },
+      {
+        "line": 20909,
+        "value": "whale_trade"
+      },
+      {
+        "line": 20913,
+        "value": "narrator_event"
+      },
+      {
+        "line": 21629,
+        "value": "whale_trade"
+      },
+      {
+        "line": 21661,
+        "value": "narrator_event"
+      },
+      {
+        "line": 21988,
+        "value": "bigWin"
+      },
+      {
+        "line": 21991,
+        "value": "mediumWin"
+      },
+      {
+        "line": 21994,
+        "value": "smallWin"
+      },
+      {
+        "line": 22062,
+        "value": "sine"
+      },
+      {
+        "line": 22067,
+        "value": "triangle"
+      },
+      {
+        "line": 22079,
+        "value": "triangle"
+      },
+      {
+        "line": 22091,
+        "value": "sawtooth"
+      },
+      {
+        "line": 22096,
+        "value": "square"
+      },
+      {
+        "line": 22102,
+        "value": "triangle"
+      },
+      {
+        "line": 22113,
+        "value": "sawtooth"
+      },
+      {
+        "line": 22117,
+        "value": "sawtooth"
+      },
+      {
+        "line": 22121,
+        "value": "triangle"
+      },
+      {
+        "line": 24586,
+        "value": "ping"
+      },
+      {
+        "line": 24624,
+        "value": "auth"
+      },
+      {
+        "line": 24651,
+        "value": "identify"
+      },
+      {
+        "line": 24667,
+        "value": "asset_change"
+      },
+      {
+        "line": 24671,
+        "value": "request_historical"
+      },
+      {
+        "line": 25125,
+        "value": "scan"
+      },
+      {
+        "line": 25129,
+        "value": "signal"
+      },
+      {
+        "line": 25133,
+        "value": "signal"
+      },
+      {
+        "line": 25137,
+        "value": "decide"
+      },
+      {
+        "line": 25141,
+        "value": "risk"
+      },
+      {
+        "line": 25145,
+        "value": "entry"
+      },
+      {
+        "line": 25540,
+        "value": "button"
+      },
+      {
+        "line": 25574,
+        "value": "checkbox"
+      }
+    ],
+    "fetch": [
+      {
+        "line": 2180,
+        "value": "/api/trai/status"
+      },
+      {
+        "line": 14596,
+        "value": "${TRAI_EVENTS_ENDPOINT}?symbol=${encodeURIComponent(symbol)}"
+      },
+      {
+        "line": 21736,
+        "value": "/api/trai/analyze"
+      },
+      {
+        "line": 21871,
+        "value": "/api/trai/status"
+      }
+    ],
+    "storage": [
+      {
+        "line": 9836,
+        "value": "ogz.profile"
+      },
+      {
+        "line": 9839,
+        "value": "ogz.profile"
+      },
+      {
+        "line": 12397,
+        "value": "ogz.profile"
+      },
+      {
+        "line": 24381,
+        "value": "ogz_theme"
+      },
+      {
+        "line": 24446,
+        "value": "ogz_theme"
+      },
+      {
+        "line": 24454,
+        "value": "ogz_theme"
+      },
+      {
+        "line": 24458,
+        "value": "ogz_theme"
+      },
+      {
+        "line": 24527,
+        "value": "ogz.dashboard.wsToken"
+      },
+      {
+        "line": 24725,
+        "value": "ogz.dashboard.wsToken"
+      },
+      {
+        "line": 24735,
+        "value": "ogz.dashboard.wsToken"
+      },
+      {
+        "line": 24864,
+        "value": "ogz.layout.mode"
+      },
+      {
+        "line": 24873,
+        "value": "ogz.layout.mode"
+      }
+    ],
+    "module": [
+      {
+        "line": 2101,
+        "value": "CommandPalette"
+      },
+      {
+        "line": 2456,
+        "value": "DrawingTools"
+      },
+      {
+        "line": 2751,
+        "value": "Indicators"
+      },
+      {
+        "line": 2910,
+        "value": "Operator"
+      },
+      {
+        "line": 3265,
+        "value": "AmbientFX"
+      },
+      {
+        "line": 3269,
+        "value": "AmbientFX"
+      },
+      {
+        "line": 3512,
+        "value": "Intelligence"
+      },
+      {
+        "line": 3748,
+        "value": "CandleCountdown"
+      },
+      {
+        "line": 3752,
+        "value": "CandleCountdown"
+      },
+      {
+        "line": 4353,
+        "value": "ChartPanel"
+      },
+      {
+        "line": 7282,
+        "value": "ChartPanel"
+      },
+      {
+        "line": 7283,
+        "value": "Chart"
+      },
+      {
+        "line": 7288,
+        "value": "ChartPanel"
+      },
+      {
+        "line": 7289,
+        "value": "Chart"
+      },
+      {
+        "line": 7660,
+        "value": "Heatbar"
+      },
+      {
+        "line": 7665,
+        "value": "Heatbar"
+      },
+      {
+        "line": 8196,
+        "value": "CustomAlerts"
+      },
+      {
+        "line": 8200,
+        "value": "CustomAlerts"
+      },
+      {
+        "line": 8643,
+        "value": "EdgeAnalyticsPanel"
+      },
+      {
+        "line": 8647,
+        "value": "EdgeAnalyticsPanel"
+      },
+      {
+        "line": 8928,
+        "value": "Edge"
+      },
+      {
+        "line": 9788,
+        "value": "EquityCurve"
+      },
+      {
+        "line": 10201,
+        "value": "GoalTracker"
+      },
+      {
+        "line": 10205,
+        "value": "GoalTracker"
+      },
+      {
+        "line": 11171,
+        "value": "HeaderStrip"
+      },
+      {
+        "line": 11637,
+        "value": "LayoutSwitcher"
+      },
+      {
+        "line": 11641,
+        "value": "LayoutSwitcher"
+      },
+      {
+        "line": 12335,
+        "value": "LiveReadouts"
+      },
+      {
+        "line": 13360,
+        "value": "LiveReport"
+      },
+      {
+        "line": 13364,
+        "value": "LiveReport"
+      },
+      {
+        "line": 13568,
+        "value": "LossRecovery"
+      },
+      {
+        "line": 13572,
+        "value": "LossRecovery"
+      },
+      {
+        "line": 14062,
+        "value": "MilestoneEffects"
+      },
+      {
+        "line": 14066,
+        "value": "MilestoneEffects"
+      },
+      {
+        "line": 14791,
+        "value": "NewsTicker"
+      },
+      {
+        "line": 14795,
+        "value": "NewsTicker"
+      },
+      {
+        "line": 15864,
+        "value": "OpenPositions"
+      },
+      {
+        "line": 16979,
+        "value": "PatternCard"
+      },
+      {
+        "line": 16983,
+        "value": "PatternCard"
+      },
+      {
+        "line": 17797,
+        "value": "RiskGauge"
+      },
+      {
+        "line": 17801,
+        "value": "RiskGauge"
+      },
+      {
+        "line": 18085,
+        "value": "SessionPhase"
+      },
+      {
+        "line": 18089,
+        "value": "SessionPhase"
+      },
+      {
+        "line": 18420,
+        "value": "SizePreview"
+      },
+      {
+        "line": 18424,
+        "value": "SizePreview"
+      },
+      {
+        "line": 18821,
+        "value": "StrategyLeaderboard"
+      },
+      {
+        "line": 18825,
+        "value": "StrategyLeaderboard"
+      },
+      {
+        "line": 19631,
+        "value": "SystemHealth"
+      },
+      {
+        "line": 19635,
+        "value": "SystemHealth"
+      },
+      {
+        "line": 19805,
+        "value": "TradeLog"
+      },
+      {
+        "line": 21925,
+        "value": "TRAIBrain"
+      },
+      {
+        "line": 21929,
+        "value": "TRAIBrain"
+      },
+      {
+        "line": 22220,
+        "value": "VictoryAnimations"
+      },
+      {
+        "line": 22224,
+        "value": "VictoryAnimations"
+      },
+      {
+        "line": 22516,
+        "value": "VoiceFX"
+      },
+      {
+        "line": 22520,
+        "value": "VoiceFX"
+      },
+      {
+        "line": 22801,
+        "value": "VoiceManager"
+      },
+      {
+        "line": 22805,
+        "value": "VoiceManager"
+      },
+      {
+        "line": 23634,
+        "value": "WatchlistStrip"
+      },
+      {
+        "line": 23638,
+        "value": "WatchlistStrip"
+      },
+      {
+        "line": 24472,
+        "value": "Theme"
+      },
+      {
+        "line": 24745,
+        "value": "Socket"
+      }
+    ],
+    "unsafe_html_lines": [
+      1323,
+      1544,
+      1558,
+      1816,
+      1849,
+      2206,
+      2323,
+      2412,
+      3498,
+      3643,
+      4638,
+      4885,
+      4911,
+      4920,
+      4945,
+      7506,
+      7517,
+      7535,
+      7584,
+      8171,
+      8266,
+      8272,
+      8293,
+      8306,
+      8325,
+      8336,
+      8362,
+      8384,
+      8401,
+      8492,
+      8518,
+      8561,
+      8616,
+      8618,
+      8697,
+      8805,
+      8848,
+      8865,
+      8880,
+      8899,
+      8914,
+      9286,
+      9290,
+      9308,
+      9546,
+      9564,
+      9767,
+      10011,
+      10708,
+      11139,
+      11914,
+      12311,
+      12841,
+      12972,
+      12999,
+      13053,
+      13108,
+      13931,
+      14227,
+      14380,
+      14759,
+      15340,
+      15346,
+      15370,
+      15397,
+      15839,
+      16771,
+      16780,
+      16824,
+      16948,
+      17625,
+      17697,
+      17700,
+      18029,
+      18330,
+      18527,
+      18750,
+      19142,
+      19479,
+      19773,
+      20488,
+      20580,
+      21400,
+      21405,
+      21421,
+      21428,
+      21435,
+      21442,
+      21449,
+      21499,
+      21535,
+      21581,
+      21720,
+      21723,
+      21758,
+      21761,
+      21776,
+      21779,
+      21898,
+      23135,
+      23271,
+      23290,
+      23331,
+      23592
+    ],
+    "mock_marker_lines": [
+      472,
+      486,
+      1175,
+      1330,
+      2391,
+      2392,
+      2393,
+      2394,
+      2929,
+      3436,
+      3796,
+      3986,
+      7469,
+      7535,
+      7719,
+      7998,
+      8216,
+      8219,
+      8230,
+      8235,
+      8482,
+      8679,
+      8686,
+      8688,
+      8691,
+      8692,
+      8693,
+      8703,
+      8707,
+      8757,
+      8759,
+      8770,
+      8776,
+      8777,
+      8778,
+      8780,
+      8786,
+      8794,
+      8795,
+      8796,
+      8799,
+      8804,
+      8965,
+      8966,
+      8991,
+      9022,
+      9810,
+      12357,
+      13409,
+      13461,
+      13878,
+      13885,
+      14089,
+      14383,
+      14384,
+      14391,
+      14392,
+      14393,
+      15898,
+      18866,
+      19206,
+      19390,
+      21284,
+      21450,
+      21599,
+      21603,
+      22367,
+      22717,
+      22833,
+      23416,
+      23477,
+      25019,
+      25369,
+      26619,
+      26810
+    ]
+  },
+  {
+    "path": "public/command-center.html",
+    "sha256": "a197d9df126d8df03143d2c20ff3f362c1339ad01a0f8e6dfb940298aa6549e9",
+    "lines": 794,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [
+      696,
+      710,
+      715,
+      720,
+      743,
+      762
+    ],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/communityMilestone.html",
+    "sha256": "bd5aa14104d5f461c52e164ed3b15a8c32fc6aef2d00be5ce0d57619ed996e6b",
+    "lines": 71,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [
+      {
+        "line": 11,
+        "value": "base64"
+      }
+    ],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/complete-integration.js",
+    "sha256": "27eea272e994a4443789c4b43013333dd3467fbc7d9b723a8eb633cd90a69ada",
+    "lines": 374,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [
+      {
+        "line": 298,
+        "value": "OGZ Prime Valhalla Edition Ready!"
+      },
+      {
+        "line": 304,
+        "value": "OGZ Prime initialization completed with errors"
+      },
+      {
+        "line": 308,
+        "value": "System initialization failed!"
+      }
+    ],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": [
+      225,
+      226,
+      253
+    ]
+  },
+  {
+    "path": "public/control-panel.html",
+    "sha256": "74488f13ea39e65935712b660934675aa37919a528d3cc859dd524d0da621dcd",
+    "lines": 118,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [
+      {
+        "line": 74,
+        "value": "/api/dashboard/session"
+      },
+      {
+        "line": 93,
+        "value": "/api/dashboard/logout"
+      }
+    ],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": [
+      45
+    ]
+  },
+  {
+    "path": "public/convert-modules.js",
+    "sha256": "fa67ed00cc834db45790b47c58f8785e98516217fee396a2b1c16fcfde1296aa",
+    "lines": 30,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/customer-control-panel.html",
+    "sha256": "2864d9863f41c2295473fc7e7f927cd117138487ce047dd331bdf10b75e777c7",
+    "lines": 674,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/customer-gui-mockup.html",
+    "sha256": "0d13cb60df2ef6202958d1edc5f9f63c55d623f3d4815a9875ea3e3b938d0bce",
+    "lines": 317,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/dashboard-mockup-v1.html",
+    "sha256": "724f90e1a5b2bfa992f397ccd078f072d687b8374b568da3e8b73087d6dbd4a3",
+    "lines": 2068,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": [
+      904,
+      1142,
+      1403,
+      1811,
+      2051
+    ]
+  },
+  {
+    "path": "public/demo.html",
+    "sha256": "b1be99c13f0008a9349434e7b825d2ecdef0a1c758e2d4ed8f6d0846320ca48e",
+    "lines": 1596,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [
+      {
+        "line": 877,
+        "value": "line"
+      },
+      {
+        "line": 936,
+        "value": "time"
+      },
+      {
+        "line": 984,
+        "value": "ping"
+      },
+      {
+        "line": 995,
+        "value": "status_request"
+      },
+      {
+        "line": 1584,
+        "value": "ping"
+      }
+    ],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [
+      1419,
+      1420,
+      1426,
+      1462
+    ],
+    "mock_marker_lines": [
+      1256,
+      1279,
+      1280,
+      1281,
+      1282,
+      1283,
+      1284,
+      1301,
+      1306,
+      1311,
+      1320,
+      1325,
+      1340,
+      1341,
+      1373,
+      1376,
+      1380,
+      1418,
+      1579
+    ]
+  },
+  {
+    "path": "public/distribution-portal.html",
+    "sha256": "0c001f0f072205de0c993ec80fba036b19577e2f28f4b1f429df3b6729ca1b1b",
+    "lines": 878,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [
+      {
+        "line": 730,
+        "value": "/api/stripe/customer"
+      },
+      {
+        "line": 746,
+        "value": "/api/stripe/subscription"
+      }
+    ],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": [
+      696,
+      800
+    ]
+  },
+  {
+    "path": "public/ds-base.js",
+    "sha256": "8522e0a9c697c28962130b5e8852a47afd6afd5f4d608823934a799520401d86",
+    "lines": 15,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/features.html",
+    "sha256": "a3d6cc09451c88195cfe26f73810f30359ba35d41a53e9e98370a87b12c616a5",
+    "lines": 302,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/final-dashboard.js",
+    "sha256": "3797c067aad4f299c7796590fe17b9b23a6587cd3e8e011a3c03cf4a86d02358",
+    "lines": 48,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/index.html",
+    "sha256": "9e8938d7f4c92577d7ddbdf581b5b474a169677d44024986a093cf3ea92981b5",
+    "lines": 286,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [
+      {
+        "line": 254,
+        "value": "demo_gate"
+      }
+    ],
+    "fetch": [
+      {
+        "line": 264,
+        "value": "https://hook.us2.make.com/qvl54ugr24grkqgkbbm7i0xmfub3oh5a"
+      }
+    ],
+    "storage": [
+      {
+        "line": 270,
+        "value": "ogz_lead_demo_ok"
+      }
+    ],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": [
+      217,
+      218
+    ]
+  },
+  {
+    "path": "public/js/ChartManager.js",
+    "sha256": "2dc031c05b4aa30ae5bc37360cf0bbedc98394800a798df06cb3c2b9876ebe28",
+    "lines": 154,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/js/IndicatorAdapter.js",
+    "sha256": "b0b291df14cdc166e75d0fc2138db04a9d648552bc6f1c0953ebbb861438b109",
+    "lines": 285,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [
+      {
+        "line": 272,
+        "value": "bar"
+      }
+    ],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/js/chart.js",
+    "sha256": "b68f05a6242f73f414b1122091e5be2215f677b64af7fa23194597ce46f93b36",
+    "lines": 1102,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [
+      {
+        "line": 290,
+        "value": "volume"
+      },
+      {
+        "line": 353,
+        "value": "custom"
+      },
+      {
+        "line": 606,
+        "value": "asset_change"
+      },
+      {
+        "line": 613,
+        "value": "request_historical"
+      },
+      {
+        "line": 631,
+        "value": "request_historical"
+      }
+    ],
+    "fetch": [],
+    "storage": [],
+    "module": [
+      {
+        "line": 22,
+        "value": "Chart"
+      },
+      {
+        "line": 1101,
+        "value": "Chart"
+      }
+    ],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/js/command-palette.js",
+    "sha256": "a7bfebc57c0a9c17f624aa6de51e893f17c3ccc0f483d944110163688e5dcbd5",
+    "lines": 1067,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [
+      {
+        "line": 442,
+        "value": "command"
+      },
+      {
+        "line": 460,
+        "value": "command"
+      },
+      {
+        "line": 472,
+        "value": "ping"
+      }
+    ],
+    "fetch": [],
+    "storage": [],
+    "module": [
+      {
+        "line": 1044,
+        "value": "CommandPalette"
+      }
+    ],
+    "unsafe_html_lines": [
+      291,
+      503,
+      517,
+      762,
+      795
+    ],
+    "mock_marker_lines": [
+      142,
+      298
+    ]
+  },
+  {
+    "path": "public/js/core.js",
+    "sha256": "0470d22842d84762d4c117d8484f817dbd9819d5a6f4e9bbe515570a66942c90",
+    "lines": 361,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [
+      {
+        "line": 108,
+        "value": "/api/trai/status"
+      }
+    ],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [
+      134,
+      270,
+      350
+    ],
+    "mock_marker_lines": [
+      336,
+      337,
+      338,
+      339
+    ]
+  },
+  {
+    "path": "public/js/drawing-tools.js",
+    "sha256": "766db7112d12bda85c9310e0b05a65a572922cfe6f752a382da51d417d582f42",
+    "lines": 43,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [
+      {
+        "line": 34,
+        "value": "DrawingTools"
+      }
+    ],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/js/indicators.js",
+    "sha256": "0a6fbda2e5597ea36c35c61a58e9f10a35a25dddf43e93cf3a007dc45c357e1f",
+    "lines": 205,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [
+      {
+        "line": 162,
+        "value": "resistance"
+      },
+      {
+        "line": 167,
+        "value": "support"
+      },
+      {
+        "line": 178,
+        "value": "resistance"
+      },
+      {
+        "line": 182,
+        "value": "support"
+      }
+    ],
+    "fetch": [],
+    "storage": [],
+    "module": [
+      {
+        "line": 204,
+        "value": "Indicators"
+      }
+    ],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/js/operator/trade-manager.js",
+    "sha256": "8a0cf7ddd86ecde4ac3f79a962fe312b0e9a0d5a456949f7364614a4d535248f",
+    "lines": 167,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [
+      {
+        "line": 53,
+        "value": "update_stop_loss"
+      },
+      {
+        "line": 68,
+        "value": "command"
+      },
+      {
+        "line": 80,
+        "value": "set_take_profits"
+      },
+      {
+        "line": 142,
+        "value": "execute_trade"
+      }
+    ],
+    "fetch": [],
+    "storage": [],
+    "module": [
+      {
+        "line": 161,
+        "value": "Operator"
+      }
+    ],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/js/panels/ambient-fx.js",
+    "sha256": "9fc85b09fe549849132122e8d2405d6fbc83b554341975ae63ac72823d8ce8f2",
+    "lines": 309,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [
+      {
+        "line": 230,
+        "value": "celebration:win"
+      },
+      {
+        "line": 231,
+        "value": "celebration:loss"
+      },
+      {
+        "line": 232,
+        "value": "celebration:milestone-hit"
+      },
+      {
+        "line": 233,
+        "value": "celebration:alert"
+      },
+      {
+        "line": 234,
+        "value": "watchlist:select"
+      }
+    ],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [
+      {
+        "line": 299,
+        "value": "AmbientFX"
+      },
+      {
+        "line": 303,
+        "value": "AmbientFX"
+      }
+    ],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": [
+      9
+    ]
+  },
+  {
+    "path": "public/js/panels/asset-tf-card.js",
+    "sha256": "4c9c8171184eaeb43350e5e601e42728f364e197f41587b4014a6b37d6e1f140",
+    "lines": 120,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": [
+      104
+    ]
+  },
+  {
+    "path": "public/js/panels/bot-intelligence.js",
+    "sha256": "3d44341559e046d4479f14831e122b7a8f896a38b435c063647a845459792010",
+    "lines": 65,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [
+      {
+        "line": 64,
+        "value": "Intelligence"
+      }
+    ],
+    "unsafe_html_lines": [
+      49
+    ],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/js/panels/candle-countdown.js",
+    "sha256": "dadd5b93e6f2502ee504e7bbe9641304cd585d6f93186cc4ab1cd4b0d92b47a0",
+    "lines": 256,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [
+      {
+        "line": 246,
+        "value": "CandleCountdown"
+      },
+      {
+        "line": 250,
+        "value": "CandleCountdown"
+      }
+    ],
+    "unsafe_html_lines": [
+      127
+    ],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/js/panels/celebration.js",
+    "sha256": "205d8d4f484a7c52a1c53ed17b715e7ddc8a9574a43d70f714120e1837d8c2f0",
+    "lines": 551,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [
+      {
+        "line": 446,
+        "value": "trade"
+      },
+      {
+        "line": 447,
+        "value": "bot_thinking"
+      },
+      {
+        "line": 448,
+        "value": "narrator_event"
+      }
+    ],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": [
+      33,
+      231
+    ]
+  },
+  {
+    "path": "public/js/panels/chain-of-thought.js",
+    "sha256": "28dd8a467348f2a4127c5944c10eede369a87980225360d8602361d0b2f1d8a3",
+    "lines": 732,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [
+      {
+        "line": 509,
+        "value": "watchlist:select"
+      }
+    ],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [
+      {
+        "line": 723,
+        "value": "ChainOfThought"
+      },
+      {
+        "line": 727,
+        "value": "ChainOfThought"
+      }
+    ],
+    "unsafe_html_lines": [
+      388,
+      394,
+      606,
+      694
+    ],
+    "mock_marker_lines": [
+      313,
+      314,
+      369,
+      697,
+      698,
+      699,
+      700
+    ]
+  },
+  {
+    "path": "public/js/panels/chart-panel.js",
+    "sha256": "9fdef0b1418f0713af349dad2b8b5cda9bbd927ff521e1f4e6463809134a3ae6",
+    "lines": 2685,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [
+      {
+        "line": 503,
+        "value": "watchlist:select"
+      }
+    ],
+    "emit": [],
+    "type": [
+      {
+        "line": 616,
+        "value": "volume"
+      },
+      {
+        "line": 628,
+        "value": "custom"
+      },
+      {
+        "line": 977,
+        "value": "volume"
+      },
+      {
+        "line": 1029,
+        "value": "custom"
+      },
+      {
+        "line": 1245,
+        "value": "trade"
+      },
+      {
+        "line": 1261,
+        "value": "state_update"
+      },
+      {
+        "line": 1519,
+        "value": "request_historical"
+      },
+      {
+        "line": 1588,
+        "value": "asset_change"
+      },
+      {
+        "line": 1608,
+        "value": "request_historical"
+      }
+    ],
+    "fetch": [],
+    "storage": [],
+    "module": [
+      {
+        "line": 58,
+        "value": "ChartPanel"
+      },
+      {
+        "line": 2671,
+        "value": "ChartPanel"
+      },
+      {
+        "line": 2672,
+        "value": "Chart"
+      },
+      {
+        "line": 2677,
+        "value": "ChartPanel"
+      },
+      {
+        "line": 2678,
+        "value": "Chart"
+      }
+    ],
+    "unsafe_html_lines": [
+      456,
+      711,
+      741,
+      751,
+      775
+    ],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/js/panels/confidence-heatbar.js",
+    "sha256": "9cf6137f810bebab5413cfc61b11162ba1427ec6dcfa8d4e3333640c53fb9d4f",
+    "lines": 383,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [
+      {
+        "line": 371,
+        "value": "Heatbar"
+      },
+      {
+        "line": 376,
+        "value": "Heatbar"
+      }
+    ],
+    "unsafe_html_lines": [
+      203,
+      216,
+      235,
+      290
+    ],
+    "mock_marker_lines": [
+      170,
+      235
+    ]
+  },
+  {
+    "path": "public/js/panels/configuration-settings.js",
+    "sha256": "cc187751605195eae2a9afbd69e56c90061bf59259a50413f15a300ca0ea6c43",
+    "lines": 657,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [
+      {
+        "line": 404,
+        "value": "get_settings"
+      },
+      {
+        "line": 542,
+        "value": "save_settings"
+      }
+    ],
+    "fetch": [],
+    "storage": [],
+    "module": [
+      {
+        "line": 559,
+        "value": "ConfigurationSettings"
+      }
+    ],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": [
+      585
+    ]
+  },
+  {
+    "path": "public/js/panels/custom-alerts.js",
+    "sha256": "251406acf7fa98134973e9c610cf6ccdbec46acca3fe6aa7a1c6a93f85ebbf1e",
+    "lines": 482,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [
+      {
+        "line": 314,
+        "value": "celebration:alert"
+      },
+      {
+        "line": 365,
+        "value": "celebration:win"
+      },
+      {
+        "line": 380,
+        "value": "celebration:loss"
+      },
+      {
+        "line": 417,
+        "value": "celebration:milestone"
+      }
+    ],
+    "type": [
+      {
+        "line": 326,
+        "value": "trade"
+      }
+    ],
+    "fetch": [],
+    "storage": [],
+    "module": [
+      {
+        "line": 472,
+        "value": "CustomAlerts"
+      },
+      {
+        "line": 476,
+        "value": "CustomAlerts"
+      }
+    ],
+    "unsafe_html_lines": [
+      447
+    ],
+    "mock_marker_lines": [
+      41,
+      301
+    ]
+  },
+  {
+    "path": "public/js/panels/edge-analytics-panel.js",
+    "sha256": "5a72ee8a817539fbeace18eb61d480f4b494352beaff58d495951b3b6e2e9ee2",
+    "lines": 495,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [
+      {
+        "line": 410,
+        "value": "watchlist:select"
+      }
+    ],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [
+      {
+        "line": 485,
+        "value": "EdgeAnalyticsPanel"
+      },
+      {
+        "line": 489,
+        "value": "EdgeAnalyticsPanel"
+      }
+    ],
+    "unsafe_html_lines": [
+      46,
+      52,
+      73,
+      86,
+      105,
+      116,
+      142,
+      164,
+      181,
+      292,
+      330,
+      448,
+      450
+    ],
+    "mock_marker_lines": [
+      13,
+      280
+    ]
+  },
+  {
+    "path": "public/js/panels/edge-analytics.js",
+    "sha256": "64b92db0f958ed406a70e5926aa268261899bc9c845b64139a332145148b3837",
+    "lines": 90,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [
+      {
+        "line": 89,
+        "value": "Edge"
+      }
+    ],
+    "unsafe_html_lines": [
+      51,
+      74
+    ],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/js/panels/equity-curve.js",
+    "sha256": "345fe83a9874fad4e18406ff5fe63b70b13724e2233c168409e6b02730bf332e",
+    "lines": 987,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [
+      {
+        "line": 891,
+        "value": "account:change"
+      }
+    ],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [
+      {
+        "line": 985,
+        "value": "EquityCurve"
+      }
+    ],
+    "unsafe_html_lines": [
+      422,
+      426,
+      443,
+      701,
+      722,
+      961
+    ],
+    "mock_marker_lines": [
+      32,
+      33,
+      58,
+      89
+    ]
+  },
+  {
+    "path": "public/js/panels/gate-meter.js",
+    "sha256": "95e05ad9e5ef6e6db58d8bf520dd43805a8f20ec4ff03b553d64e089585b6722",
+    "lines": 422,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [
+      {
+        "line": 20,
+        "value": "gate_event"
+      }
+    ],
+    "fetch": [],
+    "storage": [],
+    "module": [
+      {
+        "line": 421,
+        "value": "GateMeter"
+      }
+    ],
+    "unsafe_html_lines": [
+      281,
+      303,
+      410
+    ],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/js/panels/goal-tracker.js",
+    "sha256": "84b2b63fda16fc4367baac051bf9ea23a8745cf435ba52910dfec4d50453f050",
+    "lines": 385,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [
+      {
+        "line": 341,
+        "value": "celebration:milestone"
+      }
+    ],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [
+      {
+        "line": 46,
+        "value": "ogz.profile"
+      },
+      {
+        "line": 47,
+        "value": "ogz.layout"
+      },
+      {
+        "line": 47,
+        "value": "ogz.layout.mode"
+      }
+    ],
+    "module": [
+      {
+        "line": 376,
+        "value": "GoalTracker"
+      },
+      {
+        "line": 380,
+        "value": "GoalTracker"
+      }
+    ],
+    "unsafe_html_lines": [
+      203
+    ],
+    "mock_marker_lines": [
+      17
+    ]
+  },
+  {
+    "path": "public/js/panels/header-strip.js",
+    "sha256": "5e93ca609b16898f0ca482eb3c543524d5df0f8b15b82dab02e96d46856301bb",
+    "lines": 1096,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [
+      {
+        "line": 944,
+        "value": "risk:update"
+      },
+      {
+        "line": 945,
+        "value": "account:change"
+      }
+    ],
+    "emit": [
+      {
+        "line": 583,
+        "value": "account:change"
+      }
+    ],
+    "type": [
+      {
+        "line": 24,
+        "value": "price"
+      },
+      {
+        "line": 27,
+        "value": "state_update"
+      },
+      {
+        "line": 30,
+        "value": "balance_update"
+      },
+      {
+        "line": 32,
+        "value": "bot_state"
+      },
+      {
+        "line": 35,
+        "value": "bot_thinking"
+      },
+      {
+        "line": 38,
+        "value": "narrator_event"
+      },
+      {
+        "line": 40,
+        "value": "trade"
+      },
+      {
+        "line": 863,
+        "value": "balance_update"
+      },
+      {
+        "line": 909,
+        "value": "trade"
+      }
+    ],
+    "fetch": [],
+    "storage": [],
+    "module": [
+      {
+        "line": 1091,
+        "value": "HeaderStrip"
+      }
+    ],
+    "unsafe_html_lines": [
+      520,
+      1056
+    ],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/js/panels/layout-switcher.js",
+    "sha256": "77cc618bb47fe9e55d296f8cce9e3d514280425839600c0531fab420ec80d7c2",
+    "lines": 452,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [
+      {
+        "line": 390,
+        "value": "layout:change"
+      }
+    ],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [
+      {
+        "line": 443,
+        "value": "LayoutSwitcher"
+      },
+      {
+        "line": 447,
+        "value": "LayoutSwitcher"
+      }
+    ],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/js/panels/live-readouts.js",
+    "sha256": "e88bdcf1ffbe6b056944b71c68ac44d91762e98ef146486487dca2b1f3aeddc9",
+    "lines": 825,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [
+      {
+        "line": 701,
+        "value": "watchlist:select"
+      }
+    ],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [
+      {
+        "line": 812,
+        "value": "LiveReadouts"
+      }
+    ],
+    "unsafe_html_lines": [
+      300,
+      786
+    ],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/js/panels/live-report.js",
+    "sha256": "7d6e930c37d439ada3f25c5ca2c96ef917673178abbf1aafce7578ba42f9d242",
+    "lines": 1219,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [
+      {
+        "line": 99,
+        "value": "ogz.profile"
+      }
+    ],
+    "module": [
+      {
+        "line": 1209,
+        "value": "LiveReport"
+      },
+      {
+        "line": 1213,
+        "value": "LiveReport"
+      }
+    ],
+    "unsafe_html_lines": [
+      622,
+      760,
+      784,
+      841,
+      907
+    ],
+    "mock_marker_lines": [
+      5
+    ]
+  },
+  {
+    "path": "public/js/panels/loss-recovery.js",
+    "sha256": "8887591880c37a3fe537a2686eacd0135b990853ad6dcfebaaf3020f30dfbb5b",
+    "lines": 217,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [
+      {
+        "line": 179,
+        "value": "celebration:loss"
+      }
+    ],
+    "emit": [
+      {
+        "line": 155,
+        "value": "celebration:loss-message"
+      }
+    ],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [
+      {
+        "line": 207,
+        "value": "LossRecovery"
+      },
+      {
+        "line": 211,
+        "value": "LossRecovery"
+      }
+    ],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": [
+      41,
+      117
+    ]
+  },
+  {
+    "path": "public/js/panels/milestone-effects.js",
+    "sha256": "3df4a2bfad9d00ed079451b31a4cf1332703becd6cd9833969727b99f1f3d843",
+    "lines": 480,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [
+      {
+        "line": 430,
+        "value": "celebration:milestone"
+      },
+      {
+        "line": 431,
+        "value": "celebration:win"
+      }
+    ],
+    "emit": [
+      {
+        "line": 368,
+        "value": "celebration:milestone-hit"
+      }
+    ],
+    "type": [],
+    "fetch": [],
+    "storage": [
+      {
+        "line": 71,
+        "value": "ogz.profile"
+      },
+      {
+        "line": 72,
+        "value": "ogz.layout"
+      },
+      {
+        "line": 72,
+        "value": "ogz.layout.mode"
+      }
+    ],
+    "module": [
+      {
+        "line": 471,
+        "value": "MilestoneEffects"
+      },
+      {
+        "line": 475,
+        "value": "MilestoneEffects"
+      }
+    ],
+    "unsafe_html_lines": [
+      330
+    ],
+    "mock_marker_lines": [
+      282,
+      289
+    ]
+  },
+  {
+    "path": "public/js/panels/news-ticker.js",
+    "sha256": "0a459e09316d8f530ab5bbecacc4295376a2d237b99ad0560702b3b443fd5cd4",
+    "lines": 783,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [
+      {
+        "line": 679,
+        "value": "watchlist:select"
+      }
+    ],
+    "emit": [],
+    "type": [],
+    "fetch": [
+      {
+        "line": 545,
+        "value": "${TRAI_EVENTS_ENDPOINT}?symbol=${encodeURIComponent(symbol)}"
+      }
+    ],
+    "storage": [],
+    "module": [
+      {
+        "line": 773,
+        "value": "NewsTicker"
+      },
+      {
+        "line": 777,
+        "value": "NewsTicker"
+      }
+    ],
+    "unsafe_html_lines": [
+      141,
+      304,
+      738
+    ],
+    "mock_marker_lines": [
+      12,
+      308,
+      309,
+      316,
+      317,
+      318
+    ]
+  },
+  {
+    "path": "public/js/panels/open-positions.js",
+    "sha256": "028e61b2d6ef3024705ec84eb4f7e0c91b861305a7c452bbb45851fe6df3b19f",
+    "lines": 1172,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [
+      {
+        "line": 1063,
+        "value": "watchlist:select"
+      }
+    ],
+    "emit": [],
+    "type": [
+      {
+        "line": 22,
+        "value": "trade"
+      },
+      {
+        "line": 820,
+        "value": "update_trade_stop"
+      },
+      {
+        "line": 840,
+        "value": "trade"
+      }
+    ],
+    "fetch": [],
+    "storage": [],
+    "module": [
+      {
+        "line": 1167,
+        "value": "OpenPositions"
+      }
+    ],
+    "unsafe_html_lines": [
+      544,
+      550,
+      576,
+      611,
+      1140
+    ],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/js/panels/pattern-card.js",
+    "sha256": "46c17424f943e691fa30178c4a4b657ae3cf01e533ed9576c11f8022f253d09a",
+    "lines": 1195,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [
+      {
+        "line": 23,
+        "value": "watchlist:select"
+      },
+      {
+        "line": 1087,
+        "value": "watchlist:select"
+      }
+    ],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [
+      {
+        "line": 1185,
+        "value": "PatternCard"
+      },
+      {
+        "line": 1189,
+        "value": "PatternCard"
+      }
+    ],
+    "unsafe_html_lines": [
+      920,
+      951,
+      1000,
+      1143
+    ],
+    "mock_marker_lines": [
+      26
+    ]
+  },
+  {
+    "path": "public/js/panels/pattern-sparkline.js",
+    "sha256": "e226df50234636ae95301855945b96a3b6f37064bdbafc3248a9c8fdca2dd858",
+    "lines": 210,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/js/panels/rail-resize.js",
+    "sha256": "626f94c82d3d2b689471200d2468c6513f43d1573d27ef48ddf75445fd39b059",
+    "lines": 121,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/js/panels/risk-gauge.js",
+    "sha256": "7d60e17480c6460d4fe0bfe423f7bb80867022add942d5acb8ade8f926b83226",
+    "lines": 521,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [
+      {
+        "line": 510,
+        "value": "RiskGauge"
+      },
+      {
+        "line": 514,
+        "value": "RiskGauge"
+      }
+    ],
+    "unsafe_html_lines": [
+      325,
+      403,
+      406
+    ],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/js/panels/session-phase.js",
+    "sha256": "22816099f829e8701108c56a24472661c16d338a9b1e01c4a97b014d8f31c07f",
+    "lines": 263,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [
+      {
+        "line": 253,
+        "value": "SessionPhase"
+      },
+      {
+        "line": 257,
+        "value": "SessionPhase"
+      }
+    ],
+    "unsafe_html_lines": [
+      196
+    ],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/js/panels/size-preview.js",
+    "sha256": "69c43583facebfe06862546efee72302f912de30f4aa67b14b785400406d2036",
+    "lines": 311,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [
+      {
+        "line": 301,
+        "value": "SizePreview"
+      },
+      {
+        "line": 305,
+        "value": "SizePreview"
+      }
+    ],
+    "unsafe_html_lines": [
+      213
+    ],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/js/panels/spoofing-detector.js",
+    "sha256": "522256dc9557e08c1eb3d62827780d2a5a37155d0f87f593fe46b2cc8578bb16",
+    "lines": 53,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [
+      {
+        "line": 49,
+        "value": "spoof_alert"
+      }
+    ],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/js/panels/strategy-leaderboard.js",
+    "sha256": "444c9d7cc6840c64225c0353621d1f8565a7f240700307fbba1c173f392910c0",
+    "lines": 366,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [
+      {
+        "line": 356,
+        "value": "StrategyLeaderboard"
+      },
+      {
+        "line": 360,
+        "value": "StrategyLeaderboard"
+      }
+    ],
+    "unsafe_html_lines": [
+      39,
+      289
+    ],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/js/panels/supervisor-recovery.js",
+    "sha256": "2ccf9a2ead86f5ebb7ed0200be7481dd1f5b80473c441593a5eec3b63000d4ca",
+    "lines": 109,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/js/panels/system-health.js",
+    "sha256": "ea0d5412c442c6852962298a476acee8506ad201f2f590d6630868ea82e04b18",
+    "lines": 827,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [
+      {
+        "line": 508,
+        "value": "risk:update"
+      }
+    ],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [
+      {
+        "line": 817,
+        "value": "SystemHealth"
+      },
+      {
+        "line": 821,
+        "value": "SystemHealth"
+      }
+    ],
+    "unsafe_html_lines": [
+      278,
+      610
+    ],
+    "mock_marker_lines": [
+      30,
+      341,
+      512
+    ]
+  },
+  {
+    "path": "public/js/panels/system-snapshot.js",
+    "sha256": "fe429dd7f3c59db6643f979ebb88209243d88f55ee3e08ce8e4b38cee494ed54",
+    "lines": 34,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/js/panels/trade-log.js",
+    "sha256": "174ca880fad7d57b7878323d39c5eba11adf2833ba0801ae0eb56a3d0ac8ccfc",
+    "lines": 152,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [
+      {
+        "line": 151,
+        "value": "TradeLog"
+      }
+    ],
+    "unsafe_html_lines": [
+      64,
+      118
+    ],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/js/panels/trade-replay.js",
+    "sha256": "559caca221a5fff324534ac7e4b617674b792211b533f18ca3c3671ba540480f",
+    "lines": 1006,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [
+      {
+        "line": 785,
+        "value": "request_replay"
+      }
+    ],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [
+      645,
+      737
+    ],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/js/panels/trai-brain.js",
+    "sha256": "4514158fa830b5b363bb1c8a94e660126ac2688b575babd5e6e4e7f0a411bab8",
+    "lines": 1079,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [
+      {
+        "line": 996,
+        "value": "watchlist:select"
+      }
+    ],
+    "emit": [],
+    "type": [
+      {
+        "line": 24,
+        "value": "whale_trade"
+      },
+      {
+        "line": 28,
+        "value": "narrator_event"
+      },
+      {
+        "line": 765,
+        "value": "whale_trade"
+      },
+      {
+        "line": 803,
+        "value": "narrator_event"
+      }
+    ],
+    "fetch": [
+      {
+        "line": 883,
+        "value": "/api/trai/analyze"
+      },
+      {
+        "line": 1008,
+        "value": "/api/trai/status"
+      }
+    ],
+    "storage": [],
+    "module": [
+      {
+        "line": 1069,
+        "value": "TRAIBrain"
+      },
+      {
+        "line": 1073,
+        "value": "TRAIBrain"
+      }
+    ],
+    "unsafe_html_lines": [
+      511,
+      516,
+      532,
+      539,
+      546,
+      553,
+      560,
+      621,
+      659,
+      713,
+      864,
+      868,
+      906,
+      910,
+      927,
+      931,
+      1039
+    ],
+    "mock_marker_lines": [
+      393,
+      561,
+      732,
+      736
+    ]
+  },
+  {
+    "path": "public/js/panels/victory-animations.js",
+    "sha256": "70e8ed7c3985051b770b92e9144e05df5269a256182f967b912f51bad4bfc1b5",
+    "lines": 245,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [
+      {
+        "line": 198,
+        "value": "celebration:win"
+      },
+      {
+        "line": 199,
+        "value": "celebration:milestone-hit"
+      }
+    ],
+    "emit": [],
+    "type": [
+      {
+        "line": 47,
+        "value": "bigWin"
+      },
+      {
+        "line": 48,
+        "value": "mediumWin"
+      },
+      {
+        "line": 49,
+        "value": "smallWin"
+      },
+      {
+        "line": 112,
+        "value": "sine"
+      },
+      {
+        "line": 113,
+        "value": "triangle"
+      },
+      {
+        "line": 123,
+        "value": "triangle"
+      },
+      {
+        "line": 133,
+        "value": "sawtooth"
+      },
+      {
+        "line": 135,
+        "value": "square"
+      },
+      {
+        "line": 137,
+        "value": "triangle"
+      },
+      {
+        "line": 146,
+        "value": "sawtooth"
+      },
+      {
+        "line": 147,
+        "value": "sawtooth"
+      },
+      {
+        "line": 148,
+        "value": "triangle"
+      }
+    ],
+    "fetch": [],
+    "storage": [],
+    "module": [
+      {
+        "line": 235,
+        "value": "VictoryAnimations"
+      },
+      {
+        "line": 239,
+        "value": "VictoryAnimations"
+      }
+    ],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/js/panels/voice-fx.js",
+    "sha256": "a3846f0d0894a5acb8ac563bf2a262f7c188f1aa07d45d19eac84c869f47d187",
+    "lines": 236,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [
+      {
+        "line": 198,
+        "value": "celebration:win"
+      },
+      {
+        "line": 199,
+        "value": "celebration:loss"
+      },
+      {
+        "line": 200,
+        "value": "celebration:milestone-hit"
+      }
+    ],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [
+      {
+        "line": 227,
+        "value": "VoiceFX"
+      },
+      {
+        "line": 231,
+        "value": "VoiceFX"
+      }
+    ],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": [
+      97
+    ]
+  },
+  {
+    "path": "public/js/panels/voice-manager.js",
+    "sha256": "a7d46a0ef0368f20ac88906af4329884de3d75209ff070d73b2d030af6ab3175",
+    "lines": 240,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [
+      {
+        "line": 201,
+        "value": "celebration:alert"
+      },
+      {
+        "line": 202,
+        "value": "celebration:win"
+      },
+      {
+        "line": 203,
+        "value": "celebration:loss"
+      }
+    ],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [
+      {
+        "line": 231,
+        "value": "VoiceManager"
+      },
+      {
+        "line": 235,
+        "value": "VoiceManager"
+      }
+    ],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": [
+      160
+    ]
+  },
+  {
+    "path": "public/js/panels/watchlist-strip.js",
+    "sha256": "81151b6452c8096df030f232a7d84b8ec013f1233d98bb21e29b86a2b463ed9d",
+    "lines": 862,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [
+      {
+        "line": 742,
+        "value": "watchlist:select"
+      }
+    ],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [
+      {
+        "line": 852,
+        "value": "WatchlistStrip"
+      },
+      {
+        "line": 856,
+        "value": "WatchlistStrip"
+      }
+    ],
+    "unsafe_html_lines": [
+      286,
+      426,
+      451,
+      492,
+      804
+    ],
+    "mock_marker_lines": [
+      17,
+      626,
+      690
+    ]
+  },
+  {
+    "path": "public/js/posthog-init.js",
+    "sha256": "83cc4a555be7aa946eb55370dc281c87a213c971852f9c35cbf321c9ef9df19b",
+    "lines": 37,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/js/run-frontend-empire-v2.js",
+    "sha256": "ea7891f80af511f6affad18a8e76af11493bed8ab94682283ee12aa102700c19",
+    "lines": 709,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [
+      {
+        "line": 310,
+        "value": "watchlist:select"
+      }
+    ],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/js/theme-customizer.js",
+    "sha256": "5627ad3c06306ab35a111e0c92602ad1045814dd44905c88d3ddaa8447274b7c",
+    "lines": 110,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [
+      {
+        "line": 17,
+        "value": "ogz_theme"
+      },
+      {
+        "line": 80,
+        "value": "ogz_theme"
+      },
+      {
+        "line": 89,
+        "value": "ogz_theme"
+      },
+      {
+        "line": 94,
+        "value": "ogz_theme"
+      }
+    ],
+    "module": [
+      {
+        "line": 109,
+        "value": "Theme"
+      }
+    ],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/js/websocket.js",
+    "sha256": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+    "lines": 541,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [
+      {
+        "line": 348,
+        "value": "ping"
+      },
+      {
+        "line": 395,
+        "value": "auth"
+      },
+      {
+        "line": 398,
+        "value": "auth"
+      },
+      {
+        "line": 420,
+        "value": "identify"
+      },
+      {
+        "line": 432,
+        "value": "asset_change"
+      },
+      {
+        "line": 433,
+        "value": "request_historical"
+      }
+    ],
+    "fetch": [
+      {
+        "line": 240,
+        "value": "/api/dashboard/session-ticket"
+      }
+    ],
+    "storage": [],
+    "module": [
+      {
+        "line": 540,
+        "value": "Socket"
+      }
+    ],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/launch.html",
+    "sha256": "ee3760c5df812dbd0b3a07037a7cb118f69a0f780f0855e2ca91242814bdb801",
+    "lines": 42,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/launcher.html",
+    "sha256": "e37a268980944559a485bd36abeb3c68dcc9db229ca43da3cb4a5c2d5a49a4f8",
+    "lines": 253,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [
+      127
+    ],
+    "mock_marker_lines": [
+      183
+    ]
+  },
+  {
+    "path": "public/learn/backtest-crypto-strategy-real-fees.html",
+    "sha256": "14c54d9ea1548973cd95c95bebec6e9552152668219af26cb63f8c34fe178505",
+    "lines": 129,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/learn/build-vs-buy-crypto-trading-bot.html",
+    "sha256": "a589f16cb38fb156ad19190b09120017d21813a9dc2dd8cece9ff2ed3cba0adf",
+    "lines": 132,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/learn/crypto-trading-bot-risk-management.html",
+    "sha256": "537171531ca094efd27fc7c3b97757ae07696920180e41fa1ec47a03fb5b3199",
+    "lines": 129,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/learn/crypto-trading-bot-strategies.html",
+    "sha256": "243a0520a0f5e9b6a516f30fe02c2e2f75f5dc1bbbc5689b03c6a8e63f3137ef",
+    "lines": 126,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/learn/index.html",
+    "sha256": "44b5524682d04c21a972cc4139d56250fff50cab3b92ebb6a356aba3cf05462e",
+    "lines": 76,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/learn/kraken-trading-bot.html",
+    "sha256": "676c0dc1afa829d11896509273de2b8f09348190e5fed1867cd990600221f4b7",
+    "lines": 130,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/legal-final.html",
+    "sha256": "eaecf840cdba2b29347c851b9d8fa6ec649788521848f45049c9edba8846e2b4",
+    "lines": 557,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": [
+      354
+    ]
+  },
+  {
+    "path": "public/legal.html",
+    "sha256": "4b2702d3d20397684aa402a15266045417e82a70eb43da6a062b3aaf3f70f49b",
+    "lines": 559,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": [
+      511
+    ]
+  },
+  {
+    "path": "public/module-integrator.js",
+    "sha256": "345202d7a545704c94c6e21e1f740971c02ecc5386209bbc6402b27cd43b2f40",
+    "lines": 217,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": [
+      210,
+      211
+    ]
+  },
+  {
+    "path": "public/modules/fibOverlay.js",
+    "sha256": "7907cdf0d1fdea6a69c6aa8c8a7fe1d00e39ed599d06edf8b706b2bee1940676",
+    "lines": 39,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/modules/goalTracker.js",
+    "sha256": "555aa396f4257ca5ee6c8df113cb5a15ce428f9bb00b2750f751d84a832e6f6a",
+    "lines": 312,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [
+      {
+        "line": 197,
+        "value": "ogzp-goals"
+      },
+      {
+        "line": 205,
+        "value": "ogzp-goals"
+      }
+    ],
+    "module": [],
+    "unsafe_html_lines": [
+      158
+    ],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/modules/leaderboardUploader.js",
+    "sha256": "47b9d8a398accdeb1a12c07d5209b5546941c04f0db85cca42e2aacfd73eacde",
+    "lines": 33,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [
+      {
+        "line": 13,
+        "value": "https://your-server.com/api/leaderboard"
+      }
+    ],
+    "storage": [
+      {
+        "line": 27,
+        "value": "ogzAnonID"
+      },
+      {
+        "line": 30,
+        "value": "ogzAnonID"
+      }
+    ],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/modules/sparkleEffects.js",
+    "sha256": "696ba5191ecaeddf2119f17d17b8f630b157585ed286ca0d044a459174c0996a",
+    "lines": 71,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": [
+      54,
+      57,
+      58
+    ]
+  },
+  {
+    "path": "public/modules/stochasticOverlay.js",
+    "sha256": "91df2acde113602ce2068cc541284d0c6ca4e18e076a8220de86cc421a26d630",
+    "lines": 113,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [
+      {
+        "line": 69,
+        "value": "\ud83c\udfaf Stochastic OVERSOLD - Potential BUY signal!"
+      },
+      {
+        "line": 74,
+        "value": "\u26a0\ufe0f Stochastic OVERBOUGHT - Consider taking profits!"
+      }
+    ],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [
+      21
+    ],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/modules/supportResistance.js",
+    "sha256": "682a866255b420c713aeab995f7c21075fe05e0595694430c19e3ef1878b5a5a",
+    "lines": 107,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/modules/trendLines.js",
+    "sha256": "4cd5fb712dae94ff9357908e50f92ccab9f6aa96a12486a3eca09454c149f7be",
+    "lines": 53,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/ogz-core-config.js",
+    "sha256": "e4d282379da54ea008dbf2b1b3d02404f1655ddb0a7638aec0055ece18c73152",
+    "lines": 4,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/ogz-fx-engine.js",
+    "sha256": "195e28f1ceea2e23ee51119f1024a50a7f6077a5e10763ba00e451c69d52e209",
+    "lines": 1,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/ogzp-core-mind.js",
+    "sha256": "8d6796dcc95b5d90bb839c3e9038baabb52bd8ef730e227b1c900d9a69044cea",
+    "lines": 52,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [
+      {
+        "line": 50,
+        "value": "trade"
+      },
+      {
+        "line": 51,
+        "value": "trade"
+      },
+      {
+        "line": 52,
+        "value": "info"
+      }
+    ],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": [
+      43
+    ]
+  },
+  {
+    "path": "public/payment-portal.html",
+    "sha256": "87a8b24a1a264408789dc288bad43f9081efac66f37c3f952ab80d6c08f53a48",
+    "lines": 732,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [
+      {
+        "line": 721,
+        "value": "change"
+      }
+    ],
+    "emit": [],
+    "type": [
+      {
+        "line": 629,
+        "value": "direct_payment"
+      }
+    ],
+    "fetch": [
+      {
+        "line": 636,
+        "value": "https://hook.us2.make.com/qvl54ugr24grkqgkbbm7i0xmfub3oh5a"
+      },
+      {
+        "line": 653,
+        "value": "/create_checkout_session.php"
+      }
+    ],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [
+      566,
+      585
+    ],
+    "mock_marker_lines": [
+      480,
+      517,
+      546
+    ]
+  },
+  {
+    "path": "public/practicingGUItrading.html",
+    "sha256": "0502f46060e1d5054ac9f96bc9fdf4a9095ce2216026bfde6fa78c2fcdf7008d",
+    "lines": 238,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [
+      {
+        "line": 11,
+        "value": "base64"
+      },
+      {
+        "line": 124,
+        "value": "line"
+      }
+    ],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [
+      201,
+      202
+    ],
+    "mock_marker_lines": [
+      100,
+      162,
+      213,
+      234
+    ]
+  },
+  {
+    "path": "public/pricing.html",
+    "sha256": "4cae45f5dec39868c14f04f1f7478c9bfdaeaae6aad7b2d82113c2a1afc38dbe",
+    "lines": 181,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [
+      {
+        "line": 162,
+        "value": "/create-checkout-session"
+      }
+    ],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [
+      159,
+      174
+    ],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/prime-bootstorm.js",
+    "sha256": "cb45722573e91edae22ecd9921525e9f994dcd78dfbbcf982c6383284822334b",
+    "lines": 267,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [
+      {
+        "line": 258,
+        "value": "\ud83d\ude80 OGZ Prime Valhalla Edition Ready for Trading!"
+      }
+    ],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [
+      6,
+      11,
+      101,
+      139,
+      152,
+      156,
+      179,
+      184,
+      236
+    ],
+    "mock_marker_lines": [
+      45,
+      46,
+      68,
+      77,
+      133,
+      169
+    ]
+  },
+  {
+    "path": "public/proof/index.html",
+    "sha256": "4777d0f7586a6eb160eaa621c1aabfa31ca3802d9f826c3f905716b64235aa8a",
+    "lines": 299,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [
+      {
+        "line": 182,
+        "value": "/api/health"
+      },
+      {
+        "line": 191,
+        "value": "/proof/gates/latest.json"
+      }
+    ],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [
+      232,
+      245,
+      282
+    ],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/proof/track-record/app.js",
+    "sha256": "a0cfa41b06e16dc4c46b8a690558933f8487695671091d8b683a12cb1f10833e",
+    "lines": 554,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [
+      158,
+      161,
+      264,
+      319,
+      338,
+      361,
+      386,
+      389,
+      391,
+      394,
+      408,
+      457,
+      463,
+      466
+    ],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/proof/track-record/index.html",
+    "sha256": "b1a2f42b143758a1dff7030cc45eec453bcf88d133ae0b8c512ff30cbb929336",
+    "lines": 345,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/proof.html",
+    "sha256": "4bd16809e6284830b7aae38b32d32ec29727c3f56da48d5db7512e23765fafc8",
+    "lines": 178,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/restore-reference/dashboard-upgrade-ADDITIONS.html",
+    "sha256": "f36e5dac16298b4f6a99c82486fd7d8a3a6682f8a7bc92c9690861269ec7f87b",
+    "lines": 873,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [
+      {
+        "line": 845,
+        "value": "/service-worker.js"
+      }
+    ],
+    "unsafe_html_lines": [
+      556,
+      564,
+      611
+    ],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/restore-reference/index-BLENDED-DRAFT.html",
+    "sha256": "1f374cae50362e40c717ff8d576638a9074679d3267fc7c47217d52b8e1a478d",
+    "lines": 354,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [
+      {
+        "line": 318,
+        "value": "demo_gate"
+      }
+    ],
+    "fetch": [
+      {
+        "line": 19,
+        "value": "/create-checkout-session"
+      },
+      {
+        "line": 326,
+        "value": "https://hook.us2.make.com/qvl54ugr24grkqgkbbm7i0xmfub3oh5a"
+      }
+    ],
+    "storage": [
+      {
+        "line": 277,
+        "value": "ogz_lead_demo_ok"
+      },
+      {
+        "line": 335,
+        "value": "ogz_lead_demo_ok"
+      }
+    ],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": [
+      258,
+      261
+    ]
+  },
+  {
+    "path": "public/restore-reference/index-CURRENT.html",
+    "sha256": "1192b8cb829ccbabecf329a9b61d8f8f4586f2efb6076928239a39f4d591e130",
+    "lines": 310,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [
+      {
+        "line": 273,
+        "value": "demo_gate"
+      }
+    ],
+    "fetch": [
+      {
+        "line": 20,
+        "value": "/create-checkout-session"
+      },
+      {
+        "line": 282,
+        "value": "https://hook.us2.make.com/qvl54ugr24grkqgkbbm7i0xmfub3oh5a"
+      }
+    ],
+    "storage": [
+      {
+        "line": 232,
+        "value": "ogz_lead_demo_ok"
+      },
+      {
+        "line": 291,
+        "value": "ogz_lead_demo_ok"
+      }
+    ],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": [
+      212,
+      215
+    ]
+  },
+  {
+    "path": "public/restore-reference/index-ORIGINAL.html",
+    "sha256": "560b8481ef3945042a9383e4dcfaa86d3b9cf52eab993b4aa77707cc5fcf2e1d",
+    "lines": 316,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [
+      {
+        "line": 280,
+        "value": "demo_gate"
+      }
+    ],
+    "fetch": [
+      {
+        "line": 20,
+        "value": "/create-checkout-session"
+      },
+      {
+        "line": 289,
+        "value": "https://hook.us2.make.com/qvl54ugr24grkqgkbbm7i0xmfub3oh5a"
+      }
+    ],
+    "storage": [
+      {
+        "line": 239,
+        "value": "ogz_lead_demo_ok"
+      },
+      {
+        "line": 298,
+        "value": "ogz_lead_demo_ok"
+      }
+    ],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": [
+      219,
+      222
+    ]
+  },
+  {
+    "path": "public/restore-reference/service-worker.js",
+    "sha256": "fbf997da0c9fd5cd9d4bbb6b4eb74857dc956b0b2dec7ff52790f21a126fca08",
+    "lines": 162,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [
+      {
+        "line": 146,
+        "value": "window"
+      }
+    ],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/restore-reference/unified-dashboard-CURRENT-FOR-GROK.html",
+    "sha256": "eaa65f7b8e958516c8fac1d63246fe98af1e3106a81957e18dd12dc98998aa73",
+    "lines": 4290,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [
+      {
+        "line": 2587,
+        "value": "solid"
+      },
+      {
+        "line": 2631,
+        "value": "price"
+      },
+      {
+        "line": 2644,
+        "value": "volume"
+      },
+      {
+        "line": 2878,
+        "value": "ping"
+      },
+      {
+        "line": 2924,
+        "value": "auth"
+      },
+      {
+        "line": 2961,
+        "value": "identify"
+      },
+      {
+        "line": 3216,
+        "value": "tier_change"
+      },
+      {
+        "line": 3462,
+        "value": "command"
+      },
+      {
+        "line": 3476,
+        "value": "command"
+      },
+      {
+        "line": 3509,
+        "value": "chart_type_change"
+      },
+      {
+        "line": 3520,
+        "value": "asset_change"
+      },
+      {
+        "line": 3538,
+        "value": "timeframe_change"
+      },
+      {
+        "line": 3545,
+        "value": "request_historical"
+      },
+      {
+        "line": 3575,
+        "value": "indicator_selection"
+      },
+      {
+        "line": 3713,
+        "value": "update_stop_loss"
+      },
+      {
+        "line": 3733,
+        "value": "set_take_profits"
+      },
+      {
+        "line": 3749,
+        "value": "close_position"
+      },
+      {
+        "line": 3760,
+        "value": "close_position"
+      },
+      {
+        "line": 3772,
+        "value": "reverse_position"
+      },
+      {
+        "line": 3782,
+        "value": "hedge_position"
+      }
+    ],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [
+      3079,
+      3087,
+      3352,
+      3371,
+      4087,
+      4101,
+      4239
+    ],
+    "mock_marker_lines": [
+      2737,
+      2738,
+      2741,
+      2744,
+      4111,
+      4112,
+      4113,
+      4154,
+      4155,
+      4156,
+      4157,
+      4183,
+      4184,
+      4185,
+      4186,
+      4187,
+      4188,
+      4223,
+      4229,
+      4230,
+      4231,
+      4249,
+      4274,
+      4275,
+      4276,
+      4278
+    ]
+  },
+  {
+    "path": "public/restore-reference/why-ogzp-BLENDED-DRAFT.html",
+    "sha256": "5cbe146dc820fe703c8a9409083454997988ca1b255aab6f06702c0bfb0a13fa",
+    "lines": 410,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": [
+      225
+    ]
+  },
+  {
+    "path": "public/restore-reference/why-ogzp-CURRENT.html",
+    "sha256": "cc42b6b95a9d1c39e1cd27c739d2b01514e8c1d6ca926c823041217aaaa6d071",
+    "lines": 405,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": [
+      225
+    ]
+  },
+  {
+    "path": "public/restore-reference/why-ogzp-ORIGINAL.html",
+    "sha256": "e67c12357cdac0731e98cd6e2355beeec59453dd77be7b3f30917e166a00544c",
+    "lines": 405,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": [
+      225
+    ]
+  },
+  {
+    "path": "public/settings.html",
+    "sha256": "151c2d767051c48bfdfdb4e76b5b99d7ee08b94108d1872e0c3ee2f85b44bf7c",
+    "lines": 385,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [
+      {
+        "line": 141,
+        "value": "text/html"
+      }
+    ],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": [
+      382
+    ]
+  },
+  {
+    "path": "public/snapshot.html",
+    "sha256": "cf2198f626547917aa97bf430b822685bb579ff3eb5edf63fd249e88671242ca",
+    "lines": 565,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [
+      {
+        "line": 431,
+        "value": "/api/trai/analyze"
+      },
+      {
+        "line": 489,
+        "value": "/api/trai/analyze"
+      }
+    ],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [
+      371,
+      418,
+      450,
+      461,
+      481,
+      509
+    ],
+    "mock_marker_lines": [
+      314,
+      342
+    ]
+  },
+  {
+    "path": "public/stripe-checkout.js",
+    "sha256": "262a7b9a515f51539b71f13c6f53dfbcc102121800b591ac5641e199519203ef",
+    "lines": 131,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [
+      {
+        "line": 32,
+        "value": "uncaughtException"
+      },
+      {
+        "line": 38,
+        "value": "unhandledRejection"
+      }
+    ],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/success.html",
+    "sha256": "cf5279e475c72ed39f12e7c2207de5244cdda8f2df1e5a5312de21220c3b4f18",
+    "lines": 30,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/support.js",
+    "sha256": "fab925b9a2ecd39654935eff0cf72691465750f4dd5fe2f836e5c5e18659979b",
+    "lines": 1595,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [
+      {
+        "line": 707,
+        "value": "DCLogic"
+      },
+      {
+        "line": 1054,
+        "value": "React"
+      }
+    ],
+    "emit": [],
+    "type": [
+      {
+        "line": 1209,
+        "value": "__dc_design_mode"
+      },
+      {
+        "line": 1548,
+        "value": "__dc_booted"
+      }
+    ],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [
+      32,
+      424,
+      434
+    ],
+    "mock_marker_lines": [
+      87,
+      90,
+      94,
+      99,
+      102,
+      504,
+      538,
+      622,
+      645,
+      725,
+      735,
+      741,
+      761,
+      912,
+      928,
+      940,
+      1352,
+      1372
+    ]
+  },
+  {
+    "path": "public/tailscale.html",
+    "sha256": "336c43f759dbd7c03b76f9674034ca88eebb4669b6446539b8373fa0e9ef51f8",
+    "lines": 907,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [
+      805,
+      831
+    ],
+    "mock_marker_lines": [
+      771,
+      772,
+      782,
+      851
+    ]
+  },
+  {
+    "path": "public/trade-journal.html",
+    "sha256": "621e5ec59afdca45c0eb5791de63950ae5c64fac7bd7143a64748c96deb158e8",
+    "lines": 1148,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [
+      {
+        "line": 739,
+        "value": "request_journal"
+      },
+      {
+        "line": 740,
+        "value": "request_journal_breakdowns"
+      },
+      {
+        "line": 741,
+        "value": "request_journal_equity"
+      },
+      {
+        "line": 742,
+        "value": "request_journal_calendar"
+      },
+      {
+        "line": 747,
+        "value": "journal_snapshot"
+      },
+      {
+        "line": 754,
+        "value": "journal_snapshot"
+      },
+      {
+        "line": 800,
+        "value": "request_journal"
+      },
+      {
+        "line": 801,
+        "value": "request_journal_equity"
+      },
+      {
+        "line": 802,
+        "value": "request_journal_breakdowns"
+      },
+      {
+        "line": 803,
+        "value": "request_journal_calendar"
+      },
+      {
+        "line": 964,
+        "value": "custom"
+      },
+      {
+        "line": 1002,
+        "value": "request_journal_breakdowns"
+      },
+      {
+        "line": 1069,
+        "value": "label"
+      },
+      {
+        "line": 1074,
+        "value": "day"
+      },
+      {
+        "line": 1099,
+        "value": "request_journal_export_csv"
+      },
+      {
+        "line": 1106,
+        "value": "request_journal_export_report"
+      },
+      {
+        "line": 1140,
+        "value": "request_journal"
+      }
+    ],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [
+      844,
+      894,
+      898,
+      929,
+      1012,
+      1019,
+      1048,
+      1077
+    ],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/trade-replay.html",
+    "sha256": "ab27aee4eac04e578f7872900b3b659d64da212785178fbf2e30b7402178f8c1",
+    "lines": 821,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [
+      {
+        "line": 402,
+        "value": "request_replay"
+      },
+      {
+        "line": 403,
+        "value": "request_replay_list"
+      },
+      {
+        "line": 494,
+        "value": "solid"
+      },
+      {
+        "line": 630,
+        "value": "volume"
+      },
+      {
+        "line": 774,
+        "value": "application/json"
+      }
+    ],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [
+      394,
+      460,
+      462,
+      485
+    ],
+    "mock_marker_lines": []
+  },
+  {
+    "path": "public/trai-widget.js",
+    "sha256": "654e172fd5839eeff0807047a24aaffc6b4b4f0e95f4177914a8007ddb735ebc",
+    "lines": 641,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [
+      {
+        "line": 402,
+        "value": "auth"
+      },
+      {
+        "line": 416,
+        "value": "identify"
+      }
+    ],
+    "fetch": [
+      {
+        "line": 327,
+        "value": "/api/trai/status"
+      },
+      {
+        "line": 477,
+        "value": "/api/trai/analyze"
+      }
+    ],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [
+      34,
+      609,
+      617
+    ],
+    "mock_marker_lines": [
+      19,
+      251,
+      300
+    ]
+  },
+  {
+    "path": "public/unified-dashboard-legacy.html",
+    "sha256": "e46617938ccd329dd9feb801f6b02273cc7cd00ae23ded6da0ece7aeefb84b30",
+    "lines": 5693,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [
+      {
+        "line": 2981,
+        "value": "solid"
+      },
+      {
+        "line": 3057,
+        "value": "price"
+      },
+      {
+        "line": 3073,
+        "value": "volume"
+      },
+      {
+        "line": 3169,
+        "value": "custom"
+      },
+      {
+        "line": 3576,
+        "value": "resistance"
+      },
+      {
+        "line": 3580,
+        "value": "support"
+      },
+      {
+        "line": 3735,
+        "value": "ping"
+      },
+      {
+        "line": 3791,
+        "value": "auth"
+      },
+      {
+        "line": 3828,
+        "value": "identify"
+      },
+      {
+        "line": 4234,
+        "value": "tier_change"
+      },
+      {
+        "line": 4522,
+        "value": "command"
+      },
+      {
+        "line": 4536,
+        "value": "command"
+      },
+      {
+        "line": 4569,
+        "value": "chart_type_change"
+      },
+      {
+        "line": 4616,
+        "value": "asset_change"
+      },
+      {
+        "line": 4657,
+        "value": "timeframe_change"
+      },
+      {
+        "line": 4664,
+        "value": "request_historical"
+      },
+      {
+        "line": 4777,
+        "value": "indicator_selection"
+      },
+      {
+        "line": 5109,
+        "value": "update_stop_loss"
+      },
+      {
+        "line": 5129,
+        "value": "set_take_profits"
+      },
+      {
+        "line": 5145,
+        "value": "close_position"
+      },
+      {
+        "line": 5156,
+        "value": "close_position"
+      },
+      {
+        "line": 5168,
+        "value": "reverse_position"
+      },
+      {
+        "line": 5178,
+        "value": "hedge_position"
+      }
+    ],
+    "fetch": [],
+    "storage": [
+      {
+        "line": 5017,
+        "value": "ogz-theme"
+      },
+      {
+        "line": 5024,
+        "value": "ogz-accent"
+      },
+      {
+        "line": 5030,
+        "value": "ogz-font"
+      },
+      {
+        "line": 5036,
+        "value": "ogz-theme"
+      },
+      {
+        "line": 5037,
+        "value": "ogz-accent"
+      },
+      {
+        "line": 5038,
+        "value": "ogz-font"
+      }
+    ],
+    "module": [],
+    "unsafe_html_lines": [
+      3257,
+      3999,
+      4045,
+      4097,
+      4115,
+      4369,
+      4383,
+      4408,
+      5485,
+      5499,
+      5641
+    ],
+    "mock_marker_lines": [
+      2953,
+      3288,
+      3289,
+      3292,
+      3295,
+      4037,
+      5509,
+      5510,
+      5511,
+      5555,
+      5557,
+      5558,
+      5559,
+      5585,
+      5586,
+      5587,
+      5588,
+      5589,
+      5590,
+      5625,
+      5631,
+      5632,
+      5633,
+      5651,
+      5677,
+      5678,
+      5679,
+      5681
+    ]
+  },
+  {
+    "path": "public/unified-dashboard-v2.html",
+    "sha256": "44ca3bb384237163220cdca0b92d6d4bd1082c571b260ded73c0e8be4e9c4f2f",
+    "lines": 1221,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": [
+      24,
+      30,
+      489,
+      491,
+      494,
+      971,
+      982,
+      1016,
+      1023,
+      1030
+    ]
+  },
+  {
+    "path": "public/unified-dashboard.html",
+    "sha256": "9e81c19183d0d0b01464768f1abb5c78f61ac7945920ed2a1eaacbdcfbc3fcd4",
+    "lines": 3467,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": [
+      6,
+      20
+    ]
+  },
+  {
+    "path": "public/why-ogzp.html",
+    "sha256": "4772a4fd48c7f7f9690fd80f1478f1441013fdf3c6d5812acc299ce1af747125",
+    "lines": 406,
+    "inspection": "static interface census only; manual ranges separately recorded",
+    "listen": [],
+    "emit": [],
+    "type": [],
+    "fetch": [],
+    "storage": [],
+    "module": [],
+    "unsafe_html_lines": [],
+    "mock_marker_lines": [
+      226
+    ]
+  }
+]

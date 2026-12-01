@@ -1,0 +1,5907 @@
+[
+  {
+    "path": "public/404.html",
+    "lines": 28,
+    "sha256": "cd892cd7ed96da97c2c0343e9ae43a4ebe9b19dd315e5f4c4203f80080cf0199",
+    "items": [
+      {
+        "tag": "script",
+        "line": 8,
+        "attrs": {
+          "src": "/js/posthog-init.js"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 9,
+        "attrs": {
+          "href": "https://fonts.googleapis.com"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 10,
+        "attrs": {
+          "href": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 24,
+        "attrs": {
+          "href": "/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 25,
+        "attrs": {
+          "href": "/learn/"
+        }
+      }
+    ],
+    "inline_script_ranges": []
+  },
+  {
+    "path": "public/command-center.html",
+    "lines": 794,
+    "sha256": "a197d9df126d8df03143d2c20ff3f362c1339ad01a0f8e6dfb940298aa6549e9",
+    "items": [
+      {
+        "tag": "script",
+        "line": 7,
+        "attrs": {
+          "src": "/js/posthog-init.js"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 8,
+        "attrs": {
+          "href": "https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 131,
+        "attrs": {
+          "id": "back-btn"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 137,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 138,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 139,
+        "attrs": {}
+      },
+      {
+        "tag": "script",
+        "line": 151,
+        "attrs": {}
+      }
+    ],
+    "inline_script_ranges": [
+      [
+        151,
+        792
+      ]
+    ]
+  },
+  {
+    "path": "public/communityMilestone.html",
+    "lines": 71,
+    "sha256": "bd5aa14104d5f461c52e164ed3b15a8c32fc6aef2d00be5ce0d57619ed996e6b",
+    "items": [
+      {
+        "tag": "script",
+        "line": 1,
+        "attrs": {
+          "type": "text/javascript"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 60,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 66,
+        "attrs": {}
+      }
+    ],
+    "inline_script_ranges": [
+      [
+        1,
+        40
+      ]
+    ]
+  },
+  {
+    "path": "public/control-panel.html",
+    "lines": 118,
+    "sha256": "74488f13ea39e65935712b660934675aa37919a528d3cc859dd524d0da621dcd",
+    "items": [
+      {
+        "tag": "link",
+        "line": 8,
+        "attrs": {
+          "href": "https://fonts.googleapis.com"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 9,
+        "attrs": {
+          "href": "https://fonts.googleapis.com/css2?family=Orbitron:wght@700;800;900&family=JetBrains+Mono:wght@400;600;700&display=swap"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 10,
+        "attrs": {
+          "href": "/css/panels/configuration-settings.css"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 36,
+        "attrs": {
+          "href": "/unified-dashboard-v2.html"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 36,
+        "attrs": {
+          "type": "button",
+          "id": "cpSignOut"
+        }
+      },
+      {
+        "tag": "form",
+        "line": 44,
+        "attrs": {
+          "id": "cpSignInForm"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 45,
+        "attrs": {
+          "type": "password",
+          "id": "cpToken"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 46,
+        "attrs": {
+          "type": "submit",
+          "id": "cpSubmit"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 53,
+        "attrs": {
+          "src": "/js/core.js"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 54,
+        "attrs": {
+          "src": "/js/websocket.js"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 55,
+        "attrs": {
+          "src": "/js/panels/configuration-settings.js"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 56,
+        "attrs": {}
+      },
+      {
+        "tag": "script",
+        "line": 116,
+        "attrs": {
+          "src": "/js/panels/supervisor-recovery.js"
+        }
+      }
+    ],
+    "inline_script_ranges": [
+      [
+        56,
+        115
+      ]
+    ]
+  },
+  {
+    "path": "public/customer-control-panel.html",
+    "lines": 674,
+    "sha256": "2864d9863f41c2295473fc7e7f927cd117138487ce047dd331bdf10b75e777c7",
+    "items": [
+      {
+        "tag": "button",
+        "line": 469,
+        "attrs": {
+          "onclick": "startBot()"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 472,
+        "attrs": {
+          "onclick": "stopBot()"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 495,
+        "attrs": {
+          "onclick": "emergencyStop()"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 506,
+        "attrs": {
+          "type": "number",
+          "id": "dailyLossLimit"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 511,
+        "attrs": {
+          "type": "number",
+          "id": "dailyProfitTarget"
+        }
+      },
+      {
+        "tag": "select",
+        "line": 516,
+        "attrs": {}
+      },
+      {
+        "tag": "input",
+        "line": 529,
+        "attrs": {
+          "type": "number"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 533,
+        "attrs": {
+          "type": "number"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 537,
+        "attrs": {
+          "type": "number"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 541,
+        "attrs": {
+          "type": "number"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 545,
+        "attrs": {
+          "type": "number"
+        }
+      },
+      {
+        "tag": "select",
+        "line": 549,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 580,
+        "attrs": {
+          "onclick": "showHelp()"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 582,
+        "attrs": {}
+      }
+    ],
+    "inline_script_ranges": [
+      [
+        582,
+        672
+      ]
+    ]
+  },
+  {
+    "path": "public/customer-gui-mockup.html",
+    "lines": 317,
+    "sha256": "0d13cb60df2ef6202958d1edc5f9f63c55d623f3d4815a9875ea3e3b938d0bce",
+    "items": [
+      {
+        "tag": "button",
+        "line": 205,
+        "attrs": {
+          "onclick": "alert('Bot Started!')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 209,
+        "attrs": {
+          "onclick": "alert('Bot Stopped!')"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 258,
+        "attrs": {
+          "type": "number"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 263,
+        "attrs": {
+          "type": "number"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 269,
+        "attrs": {
+          "onclick": "emergencyStop()"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 276,
+        "attrs": {
+          "onclick": "alert('Calling support...')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 279,
+        "attrs": {
+          "onclick": "alert('Opening help guide...')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 282,
+        "attrs": {
+          "onclick": "alert('Opening chat...')"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 294,
+        "attrs": {}
+      }
+    ],
+    "inline_script_ranges": [
+      [
+        294,
+        315
+      ]
+    ]
+  },
+  {
+    "path": "public/dashboard-mockup-v1.html",
+    "lines": 2068,
+    "sha256": "724f90e1a5b2bfa992f397ccd078f072d687b8374b568da3e8b73087d6dbd4a3",
+    "items": [
+      {
+        "tag": "link",
+        "line": 9,
+        "attrs": {
+          "href": "https://fonts.googleapis.com"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 10,
+        "attrs": {
+          "href": "https://fonts.gstatic.com"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 11,
+        "attrs": {
+          "href": "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700;800&family=Orbitron:wght@400;700;900&display=swap"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 1173,
+        "attrs": {}
+      },
+      {
+        "tag": "input",
+        "line": 1811,
+        "attrs": {
+          "type": "text"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1997,
+        "attrs": {}
+      }
+    ],
+    "inline_script_ranges": [
+      [
+        1997,
+        2066
+      ]
+    ]
+  },
+  {
+    "path": "public/demo.html",
+    "lines": 1596,
+    "sha256": "b1be99c13f0008a9349434e7b825d2ecdef0a1c758e2d4ed8f6d0846320ca48e",
+    "items": [
+      {
+        "tag": "script",
+        "line": 8,
+        "attrs": {
+          "src": "https://cdn.jsdelivr.net/npm/chart.js@3.9.1/dist/chart.min.js"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 9,
+        "attrs": {
+          "src": "https://cdn.jsdelivr.net/npm/moment@2.29.4/moment.min.js"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 10,
+        "attrs": {
+          "src": "https://cdn.jsdelivr.net/npm/chartjs-adapter-moment@1.0.1/dist/chartjs-adapter-moment.min.js"
+        }
+      },
+      {
+        "tag": "select",
+        "line": 618,
+        "attrs": {
+          "id": "assetSelector"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 632,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 633,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 634,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 635,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 636,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 637,
+        "attrs": {}
+      },
+      {
+        "tag": "a",
+        "line": 782,
+        "attrs": {
+          "href": "https://www.tradingview.com/chart/?symbol=BINANCE:BTCUSDT"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 783,
+        "attrs": {
+          "href": "https://www.binance.com/en/trade/BTC_USDT"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 784,
+        "attrs": {
+          "href": "https://coinmarketcap.com/currencies/bitcoin/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 785,
+        "attrs": {
+          "href": "https://polygon.io/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 786,
+        "attrs": {
+          "href": "https://finance.yahoo.com/quote/BTC-USD"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 790,
+        "attrs": {}
+      }
+    ],
+    "inline_script_ranges": [
+      [
+        790,
+        1594
+      ]
+    ]
+  },
+  {
+    "path": "public/distribution-portal.html",
+    "lines": 878,
+    "sha256": "0c001f0f072205de0c993ec80fba036b19577e2f28f4b1f429df3b6729ca1b1b",
+    "items": [
+      {
+        "tag": "script",
+        "line": 7,
+        "attrs": {
+          "src": "https://js.stripe.com/v3/"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 497,
+        "attrs": {
+          "onclick": "subscribe('operator_core')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 512,
+        "attrs": {
+          "onclick": "subscribe('prime_operator')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 526,
+        "attrs": {
+          "onclick": "subscribe('blacksite')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 550,
+        "attrs": {
+          "onclick": "downloadFile('windows')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 572,
+        "attrs": {
+          "onclick": "downloadFile('mac')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 594,
+        "attrs": {
+          "onclick": "downloadFile('linux')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 616,
+        "attrs": {
+          "id": "sourceBtn",
+          "onclick": "downloadFile('source')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 629,
+        "attrs": {
+          "onclick": "copyLicenseKey()"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 681,
+        "attrs": {
+          "href": "/docs/setup-guide"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 682,
+        "attrs": {
+          "href": "/docs/user-manual"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 683,
+        "attrs": {
+          "href": "mailto:support@ogzprime.com"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 684,
+        "attrs": {
+          "href": "/docs/troubleshooting"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 692,
+        "attrs": {
+          "href": "/"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 695,
+        "attrs": {}
+      }
+    ],
+    "inline_script_ranges": [
+      [
+        695,
+        876
+      ]
+    ]
+  },
+  {
+    "path": "public/features.html",
+    "lines": 302,
+    "sha256": "a3d6cc09451c88195cfe26f73810f30359ba35d41a53e9e98370a87b12c616a5",
+    "items": [
+      {
+        "tag": "link",
+        "line": 6,
+        "attrs": {
+          "href": "https://www.ogzprime.com/features.html"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 21,
+        "attrs": {
+          "src": "./support.js"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 22,
+        "attrs": {
+          "src": "/js/posthog-init.js"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 28,
+        "attrs": {
+          "src": "./ds-base.js"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 29,
+        "attrs": {
+          "href": "https://fonts.googleapis.com/css2?family=Orbitron:wght@700;800;900&family=JetBrains+Mono:wght@400;500;700&family=Space+Mono:wght@400;700&family=DM+Sans:wght@400;500;700&display=swap"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 42,
+        "attrs": {
+          "href": "index.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 44,
+        "attrs": {
+          "href": "index.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 45,
+        "attrs": {
+          "href": "pricing.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 46,
+        "attrs": {
+          "href": "proof.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 47,
+        "attrs": {
+          "href": "pricing.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 167,
+        "attrs": {
+          "href": "proof/track-record/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 215,
+        "attrs": {
+          "href": "command-center.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 278,
+        "attrs": {
+          "href": "pricing.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 279,
+        "attrs": {
+          "href": "proof/track-record/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 286,
+        "attrs": {
+          "href": "legal.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 287,
+        "attrs": {
+          "href": "index.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 288,
+        "attrs": {
+          "href": "pricing.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 289,
+        "attrs": {
+          "href": "proof.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 290,
+        "attrs": {
+          "href": "proof/track-record/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 291,
+        "attrs": {
+          "href": "command-center.html"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 296,
+        "attrs": {
+          "type": "text/x-dc"
+        }
+      }
+    ],
+    "inline_script_ranges": [
+      [
+        296,
+        300
+      ]
+    ]
+  },
+  {
+    "path": "public/index.html",
+    "lines": 286,
+    "sha256": "9e8938d7f4c92577d7ddbdf581b5b474a169677d44024986a093cf3ea92981b5",
+    "items": [
+      {
+        "tag": "link",
+        "line": 6,
+        "attrs": {
+          "href": "https://www.ogzprime.com/"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 19,
+        "attrs": {
+          "type": "application/ld+json"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 22,
+        "attrs": {
+          "src": "./support.js"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 23,
+        "attrs": {
+          "src": "/js/posthog-init.js"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 29,
+        "attrs": {
+          "src": "./ds-base.js"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 30,
+        "attrs": {
+          "href": "https://fonts.googleapis.com/css2?family=Orbitron:wght@700;800;900&family=JetBrains+Mono:wght@400;500;700&family=Space+Mono:wght@400;700&family=DM+Sans:wght@400;500;700&display=swap"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 44,
+        "attrs": {
+          "href": "features.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 45,
+        "attrs": {
+          "href": "pricing.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 46,
+        "attrs": {
+          "href": "proof.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 47,
+        "attrs": {
+          "href": "learn/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 48,
+        "attrs": {
+          "href": "pricing.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 64,
+        "attrs": {
+          "href": "pricing.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 65,
+        "attrs": {
+          "href": "#",
+          "onclick": "document.getElementById('leadModal').style.display='flex'; return false;"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 88,
+        "attrs": {
+          "href": "command-center.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 162,
+        "attrs": {
+          "href": "proof.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 163,
+        "attrs": {
+          "href": "proof/track-record/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 192,
+        "attrs": {
+          "href": "pricing.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 193,
+        "attrs": {
+          "href": "#",
+          "onclick": "document.getElementById('leadModal').style.display='flex'; return false;"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 200,
+        "attrs": {
+          "href": "legal.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 201,
+        "attrs": {
+          "href": "features.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 202,
+        "attrs": {
+          "href": "pricing.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 203,
+        "attrs": {
+          "href": "proof.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 204,
+        "attrs": {
+          "href": "learn/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 205,
+        "attrs": {
+          "href": "proof/track-record/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 206,
+        "attrs": {
+          "href": "command-center.html"
+        }
+      },
+      {
+        "tag": "form",
+        "line": 216,
+        "attrs": {
+          "id": "leadForm"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 217,
+        "attrs": {
+          "id": "leadName"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 218,
+        "attrs": {
+          "id": "leadEmail",
+          "type": "email"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 221,
+        "attrs": {
+          "id": "leadSubmit",
+          "type": "submit"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 222,
+        "attrs": {
+          "type": "button",
+          "onclick": "document.getElementById('leadModal').style.display='none'"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 224,
+        "attrs": {
+          "href": "legal.html"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 225,
+        "attrs": {
+          "type": "text",
+          "id": "leadBot"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 231,
+        "attrs": {
+          "type": "text/x-dc"
+        }
+      }
+    ],
+    "inline_script_ranges": [
+      [
+        19,
+        19
+      ],
+      [
+        231,
+        284
+      ]
+    ]
+  },
+  {
+    "path": "public/launch.html",
+    "lines": 42,
+    "sha256": "ee3760c5df812dbd0b3a07037a7cb118f69a0f780f0855e2ca91242814bdb801",
+    "items": [
+      {
+        "tag": "a",
+        "line": 38,
+        "attrs": {
+          "href": "index.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 39,
+        "attrs": {
+          "href": "memory-dashboard-9000.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 40,
+        "attrs": {
+          "href": "tailscale.html"
+        }
+      }
+    ],
+    "inline_script_ranges": []
+  },
+  {
+    "path": "public/launcher.html",
+    "lines": 253,
+    "sha256": "e37a268980944559a485bd36abeb3c68dcc9db229ca43da3cb4a5c2d5a49a4f8",
+    "items": [
+      {
+        "tag": "button",
+        "line": 106,
+        "attrs": {
+          "onclick": "startAll()",
+          "id": "start-btn"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 107,
+        "attrs": {
+          "onclick": "stopAll()",
+          "id": "stop-btn"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 108,
+        "attrs": {
+          "onclick": "viewDashboard()"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 109,
+        "attrs": {
+          "onclick": "viewLogs()"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 110,
+        "attrs": {
+          "onclick": "checkStatus()"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 111,
+        "attrs": {
+          "onclick": "backup()"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 112,
+        "attrs": {
+          "onclick": "launchTrading()"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 120,
+        "attrs": {}
+      }
+    ],
+    "inline_script_ranges": [
+      [
+        120,
+        251
+      ]
+    ]
+  },
+  {
+    "path": "public/learn/backtest-crypto-strategy-real-fees.html",
+    "lines": 129,
+    "sha256": "14c54d9ea1548973cd95c95bebec6e9552152668219af26cb63f8c34fe178505",
+    "items": [
+      {
+        "tag": "link",
+        "line": 8,
+        "attrs": {
+          "href": "https://www.ogzprime.com/learn/backtest-crypto-strategy-real-fees.html"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 18,
+        "attrs": {
+          "href": "https://fonts.googleapis.com"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 19,
+        "attrs": {
+          "href": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 20,
+        "attrs": {
+          "type": "application/ld+json"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 56,
+        "attrs": {
+          "href": "/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 58,
+        "attrs": {
+          "href": "/features.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 59,
+        "attrs": {
+          "href": "/pricing.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 60,
+        "attrs": {
+          "href": "/proof/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 61,
+        "attrs": {
+          "href": "/learn/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 65,
+        "attrs": {
+          "href": "/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 65,
+        "attrs": {
+          "href": "/learn/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 102,
+        "attrs": {
+          "href": "/learn/kraken-trading-bot.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 102,
+        "attrs": {
+          "href": "/learn/crypto-trading-bot-risk-management.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 120,
+        "attrs": {
+          "href": "/pricing.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 126,
+        "attrs": {
+          "href": "/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 126,
+        "attrs": {
+          "href": "/features.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 126,
+        "attrs": {
+          "href": "/pricing.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 126,
+        "attrs": {
+          "href": "/proof/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 126,
+        "attrs": {
+          "href": "/legal.html"
+        }
+      }
+    ],
+    "inline_script_ranges": [
+      [
+        20,
+        20
+      ]
+    ]
+  },
+  {
+    "path": "public/learn/build-vs-buy-crypto-trading-bot.html",
+    "lines": 132,
+    "sha256": "a589f16cb38fb156ad19190b09120017d21813a9dc2dd8cece9ff2ed3cba0adf",
+    "items": [
+      {
+        "tag": "link",
+        "line": 8,
+        "attrs": {
+          "href": "https://www.ogzprime.com/learn/build-vs-buy-crypto-trading-bot.html"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 18,
+        "attrs": {
+          "href": "https://fonts.googleapis.com"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 19,
+        "attrs": {
+          "href": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 20,
+        "attrs": {
+          "type": "application/ld+json"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 56,
+        "attrs": {
+          "href": "/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 58,
+        "attrs": {
+          "href": "/features.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 59,
+        "attrs": {
+          "href": "/pricing.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 60,
+        "attrs": {
+          "href": "/proof/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 61,
+        "attrs": {
+          "href": "/learn/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 65,
+        "attrs": {
+          "href": "/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 65,
+        "attrs": {
+          "href": "/learn/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 79,
+        "attrs": {
+          "href": "/learn/backtest-crypto-strategy-real-fees.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 91,
+        "attrs": {
+          "href": "/learn/kraken-trading-bot.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 105,
+        "attrs": {
+          "href": "/learn/crypto-trading-bot-risk-management.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 105,
+        "attrs": {
+          "href": "/features.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 123,
+        "attrs": {
+          "href": "/pricing.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 129,
+        "attrs": {
+          "href": "/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 129,
+        "attrs": {
+          "href": "/features.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 129,
+        "attrs": {
+          "href": "/pricing.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 129,
+        "attrs": {
+          "href": "/proof/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 129,
+        "attrs": {
+          "href": "/legal.html"
+        }
+      }
+    ],
+    "inline_script_ranges": [
+      [
+        20,
+        20
+      ]
+    ]
+  },
+  {
+    "path": "public/learn/crypto-trading-bot-risk-management.html",
+    "lines": 129,
+    "sha256": "537171531ca094efd27fc7c3b97757ae07696920180e41fa1ec47a03fb5b3199",
+    "items": [
+      {
+        "tag": "link",
+        "line": 8,
+        "attrs": {
+          "href": "https://www.ogzprime.com/learn/crypto-trading-bot-risk-management.html"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 18,
+        "attrs": {
+          "href": "https://fonts.googleapis.com"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 19,
+        "attrs": {
+          "href": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 20,
+        "attrs": {
+          "type": "application/ld+json"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 56,
+        "attrs": {
+          "href": "/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 58,
+        "attrs": {
+          "href": "/features.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 59,
+        "attrs": {
+          "href": "/pricing.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 60,
+        "attrs": {
+          "href": "/proof/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 61,
+        "attrs": {
+          "href": "/learn/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 65,
+        "attrs": {
+          "href": "/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 65,
+        "attrs": {
+          "href": "/learn/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 98,
+        "attrs": {
+          "href": "/learn/kraken-trading-bot.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 102,
+        "attrs": {
+          "href": "/proof/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 106,
+        "attrs": {
+          "href": "/learn/backtest-crypto-strategy-real-fees.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 120,
+        "attrs": {
+          "href": "/pricing.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 126,
+        "attrs": {
+          "href": "/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 126,
+        "attrs": {
+          "href": "/features.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 126,
+        "attrs": {
+          "href": "/pricing.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 126,
+        "attrs": {
+          "href": "/proof/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 126,
+        "attrs": {
+          "href": "/legal.html"
+        }
+      }
+    ],
+    "inline_script_ranges": [
+      [
+        20,
+        20
+      ]
+    ]
+  },
+  {
+    "path": "public/learn/crypto-trading-bot-strategies.html",
+    "lines": 126,
+    "sha256": "243a0520a0f5e9b6a516f30fe02c2e2f75f5dc1bbbc5689b03c6a8e63f3137ef",
+    "items": [
+      {
+        "tag": "link",
+        "line": 8,
+        "attrs": {
+          "href": "https://www.ogzprime.com/learn/crypto-trading-bot-strategies.html"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 18,
+        "attrs": {
+          "href": "https://fonts.googleapis.com"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 19,
+        "attrs": {
+          "href": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 20,
+        "attrs": {
+          "type": "application/ld+json"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 56,
+        "attrs": {
+          "href": "/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 58,
+        "attrs": {
+          "href": "/features.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 59,
+        "attrs": {
+          "href": "/pricing.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 60,
+        "attrs": {
+          "href": "/proof/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 61,
+        "attrs": {
+          "href": "/learn/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 65,
+        "attrs": {
+          "href": "/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 65,
+        "attrs": {
+          "href": "/learn/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 83,
+        "attrs": {
+          "href": "/learn/backtest-crypto-strategy-real-fees.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 86,
+        "attrs": {
+          "href": "/learn/crypto-trading-bot-risk-management.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 99,
+        "attrs": {
+          "href": "/features.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 117,
+        "attrs": {
+          "href": "/pricing.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 123,
+        "attrs": {
+          "href": "/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 123,
+        "attrs": {
+          "href": "/features.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 123,
+        "attrs": {
+          "href": "/pricing.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 123,
+        "attrs": {
+          "href": "/proof/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 123,
+        "attrs": {
+          "href": "/legal.html"
+        }
+      }
+    ],
+    "inline_script_ranges": [
+      [
+        20,
+        20
+      ]
+    ]
+  },
+  {
+    "path": "public/learn/index.html",
+    "lines": 76,
+    "sha256": "44b5524682d04c21a972cc4139d56250fff50cab3b92ebb6a356aba3cf05462e",
+    "items": [
+      {
+        "tag": "link",
+        "line": 8,
+        "attrs": {
+          "href": "https://www.ogzprime.com/learn/"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 16,
+        "attrs": {
+          "href": "https://fonts.googleapis.com"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 17,
+        "attrs": {
+          "href": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 18,
+        "attrs": {
+          "type": "application/ld+json"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 39,
+        "attrs": {
+          "href": "/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 41,
+        "attrs": {
+          "href": "/features.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 42,
+        "attrs": {
+          "href": "/pricing.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 43,
+        "attrs": {
+          "href": "/proof/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 44,
+        "attrs": {
+          "href": "/learn/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 50,
+        "attrs": {
+          "href": "/learn/kraken-trading-bot.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 54,
+        "attrs": {
+          "href": "/learn/backtest-crypto-strategy-real-fees.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 58,
+        "attrs": {
+          "href": "/learn/build-vs-buy-crypto-trading-bot.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 62,
+        "attrs": {
+          "href": "/learn/crypto-trading-bot-risk-management.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 66,
+        "attrs": {
+          "href": "/learn/crypto-trading-bot-strategies.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 73,
+        "attrs": {
+          "href": "/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 73,
+        "attrs": {
+          "href": "/features.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 73,
+        "attrs": {
+          "href": "/pricing.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 73,
+        "attrs": {
+          "href": "/proof/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 73,
+        "attrs": {
+          "href": "/legal.html"
+        }
+      }
+    ],
+    "inline_script_ranges": [
+      [
+        18,
+        18
+      ]
+    ]
+  },
+  {
+    "path": "public/learn/kraken-trading-bot.html",
+    "lines": 130,
+    "sha256": "676c0dc1afa829d11896509273de2b8f09348190e5fed1867cd990600221f4b7",
+    "items": [
+      {
+        "tag": "link",
+        "line": 8,
+        "attrs": {
+          "href": "https://www.ogzprime.com/learn/kraken-trading-bot.html"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 18,
+        "attrs": {
+          "href": "https://fonts.googleapis.com"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 19,
+        "attrs": {
+          "href": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 20,
+        "attrs": {
+          "type": "application/ld+json"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 56,
+        "attrs": {
+          "href": "/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 58,
+        "attrs": {
+          "href": "/features.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 59,
+        "attrs": {
+          "href": "/pricing.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 60,
+        "attrs": {
+          "href": "/proof/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 61,
+        "attrs": {
+          "href": "/learn/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 65,
+        "attrs": {
+          "href": "/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 65,
+        "attrs": {
+          "href": "/learn/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 103,
+        "attrs": {
+          "href": "/learn/backtest-crypto-strategy-real-fees.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 103,
+        "attrs": {
+          "href": "/learn/crypto-trading-bot-risk-management.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 103,
+        "attrs": {
+          "href": "/proof/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 107,
+        "attrs": {
+          "href": "/learn/crypto-trading-bot-strategies.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 121,
+        "attrs": {
+          "href": "/pricing.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 127,
+        "attrs": {
+          "href": "/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 127,
+        "attrs": {
+          "href": "/features.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 127,
+        "attrs": {
+          "href": "/pricing.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 127,
+        "attrs": {
+          "href": "/proof/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 127,
+        "attrs": {
+          "href": "/legal.html"
+        }
+      }
+    ],
+    "inline_script_ranges": [
+      [
+        20,
+        20
+      ]
+    ]
+  },
+  {
+    "path": "public/legal-final.html",
+    "lines": 557,
+    "sha256": "eaecf840cdba2b29347c851b9d8fa6ec649788521848f45049c9edba8846e2b4",
+    "items": [
+      {
+        "tag": "a",
+        "line": 320,
+        "attrs": {
+          "href": "#terms",
+          "onclick": "showContent('terms')"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 321,
+        "attrs": {
+          "href": "#risk",
+          "onclick": "showContent('risk')"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 322,
+        "attrs": {
+          "href": "#refund",
+          "onclick": "showContent('refund')"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 323,
+        "attrs": {
+          "href": "#contact",
+          "onclick": "showContent('contact')"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 522,
+        "attrs": {
+          "href": "/"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 525,
+        "attrs": {}
+      }
+    ],
+    "inline_script_ranges": [
+      [
+        525,
+        555
+      ]
+    ]
+  },
+  {
+    "path": "public/legal.html",
+    "lines": 559,
+    "sha256": "4b2702d3d20397684aa402a15266045417e82a70eb43da6a062b3aaf3f70f49b",
+    "items": [
+      {
+        "tag": "script",
+        "line": 7,
+        "attrs": {
+          "src": "/js/posthog-init.js"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 305,
+        "attrs": {
+          "href": "#terms",
+          "onclick": "showContent('terms')"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 306,
+        "attrs": {
+          "href": "#privacy",
+          "onclick": "showContent('privacy')"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 307,
+        "attrs": {
+          "href": "#risk",
+          "onclick": "showContent('risk')"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 308,
+        "attrs": {
+          "href": "#cookies",
+          "onclick": "showContent('cookies')"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 309,
+        "attrs": {
+          "href": "#copyright",
+          "onclick": "showContent('copyright')"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 310,
+        "attrs": {
+          "href": "#refund",
+          "onclick": "showContent('refund')"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 311,
+        "attrs": {
+          "href": "#eula",
+          "onclick": "showContent('eula')"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 312,
+        "attrs": {
+          "href": "#contact",
+          "onclick": "showContent('contact')"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 461,
+        "attrs": {
+          "href": "/cdn-cgi/l/email-protection"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 532,
+        "attrs": {
+          "href": "/"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 535,
+        "attrs": {
+          "src": "/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 535,
+        "attrs": {}
+      }
+    ],
+    "inline_script_ranges": []
+  },
+  {
+    "path": "public/payment-portal.html",
+    "lines": 732,
+    "sha256": "87a8b24a1a264408789dc288bad43f9081efac66f37c3f952ab80d6c08f53a48",
+    "items": [
+      {
+        "tag": "script",
+        "line": 7,
+        "attrs": {
+          "src": "/js/posthog-init.js"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 8,
+        "attrs": {
+          "src": "https://js.stripe.com/v3/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 398,
+        "attrs": {
+          "href": "#",
+          "onclick": "openDemo()"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 415,
+        "attrs": {
+          "onclick": "selectPlan('starter', 97, 'monthly')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 416,
+        "attrs": {
+          "onclick": "showCryptoPayment('starter', 97)"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 439,
+        "attrs": {
+          "onclick": "selectPlan('pro', 197, 'monthly')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 440,
+        "attrs": {
+          "onclick": "showCryptoPayment('pro', 197)"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 462,
+        "attrs": {
+          "onclick": "selectPlan('enterprise', 497, 'monthly')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 463,
+        "attrs": {
+          "onclick": "showCryptoPayment('enterprise', 497)"
+        }
+      },
+      {
+        "tag": "form",
+        "line": 477,
+        "attrs": {
+          "id": "card-form"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 480,
+        "attrs": {
+          "type": "email",
+          "id": "email"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 492,
+        "attrs": {
+          "type": "submit",
+          "id": "submit-payment"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 507,
+        "attrs": {
+          "onclick": "closeCryptoModal()"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 527,
+        "attrs": {
+          "onclick": "confirmCryptoPayment()"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 533,
+        "attrs": {}
+      }
+    ],
+    "inline_script_ranges": [
+      [
+        533,
+        730
+      ]
+    ]
+  },
+  {
+    "path": "public/practicingGUItrading.html",
+    "lines": 238,
+    "sha256": "0502f46060e1d5054ac9f96bc9fdf4a9095ce2216026bfde6fa78c2fcdf7008d",
+    "items": [
+      {
+        "tag": "script",
+        "line": 1,
+        "attrs": {
+          "type": "text/javascript"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 46,
+        "attrs": {
+          "src": "https://cdn.jsdelivr.net/npm/chart.js"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 47,
+        "attrs": {
+          "src": "https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 109,
+        "attrs": {
+          "id": "buy-btn"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 110,
+        "attrs": {
+          "id": "sell-btn"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 111,
+        "attrs": {
+          "id": "reset-btn"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 121,
+        "attrs": {}
+      }
+    ],
+    "inline_script_ranges": [
+      [
+        1,
+        40
+      ],
+      [
+        121,
+        236
+      ]
+    ]
+  },
+  {
+    "path": "public/pricing.html",
+    "lines": 181,
+    "sha256": "4cae45f5dec39868c14f04f1f7478c9bfdaeaae6aad7b2d82113c2a1afc38dbe",
+    "items": [
+      {
+        "tag": "link",
+        "line": 6,
+        "attrs": {
+          "href": "https://www.ogzprime.com/pricing.html"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 21,
+        "attrs": {
+          "src": "./support.js"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 22,
+        "attrs": {
+          "src": "/js/posthog-init.js"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 28,
+        "attrs": {
+          "src": "./ds-base.js"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 29,
+        "attrs": {
+          "href": "https://fonts.googleapis.com/css2?family=Orbitron:wght@700;800;900&family=JetBrains+Mono:wght@400;500;700&family=Space+Mono:wght@400;700&family=DM+Sans:wght@400;500;700&display=swap"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 30,
+        "attrs": {
+          "src": "https://js.stripe.com/v3/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 39,
+        "attrs": {
+          "href": "index.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 40,
+        "attrs": {
+          "href": "features.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 41,
+        "attrs": {
+          "href": "proof.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 137,
+        "attrs": {
+          "href": "index.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 138,
+        "attrs": {
+          "href": "proof.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 143,
+        "attrs": {
+          "href": "legal.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 144,
+        "attrs": {
+          "href": "features.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 145,
+        "attrs": {
+          "href": "proof.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 146,
+        "attrs": {
+          "href": "proof/track-record/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 147,
+        "attrs": {
+          "href": "command-center.html"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 152,
+        "attrs": {
+          "type": "text/x-dc"
+        }
+      }
+    ],
+    "inline_script_ranges": [
+      [
+        152,
+        179
+      ]
+    ]
+  },
+  {
+    "path": "public/proof.html",
+    "lines": 178,
+    "sha256": "4bd16809e6284830b7aae38b32d32ec29727c3f56da48d5db7512e23765fafc8",
+    "items": [
+      {
+        "tag": "link",
+        "line": 6,
+        "attrs": {
+          "href": "https://www.ogzprime.com/proof.html"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 21,
+        "attrs": {
+          "src": "./support.js"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 22,
+        "attrs": {
+          "src": "/js/posthog-init.js"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 28,
+        "attrs": {
+          "src": "./ds-base.js"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 29,
+        "attrs": {
+          "href": "https://fonts.googleapis.com/css2?family=Orbitron:wght@700;800;900&family=JetBrains+Mono:wght@400;500;700&family=Space+Mono:wght@400;700&family=DM+Sans:wght@400;500;700&display=swap"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 41,
+        "attrs": {
+          "href": "index.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 43,
+        "attrs": {
+          "href": "features.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 44,
+        "attrs": {
+          "href": "pricing.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 45,
+        "attrs": {
+          "href": "pricing.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 81,
+        "attrs": {
+          "href": "proof/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 87,
+        "attrs": {
+          "href": "proof/track-record/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 126,
+        "attrs": {
+          "href": "proof/track-record/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 159,
+        "attrs": {
+          "href": "proof/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 160,
+        "attrs": {
+          "href": "proof/track-record/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 167,
+        "attrs": {
+          "href": "index.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 168,
+        "attrs": {
+          "href": "features.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 169,
+        "attrs": {
+          "href": "pricing.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 170,
+        "attrs": {
+          "href": "proof/track-record/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 171,
+        "attrs": {
+          "href": "command-center.html"
+        }
+      }
+    ],
+    "inline_script_ranges": []
+  },
+  {
+    "path": "public/proof/index.html",
+    "lines": 299,
+    "sha256": "4777d0f7586a6eb160eaa621c1aabfa31ca3802d9f826c3f905716b64235aa8a",
+    "items": [
+      {
+        "tag": "a",
+        "line": 169,
+        "attrs": {
+          "href": "/"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 173,
+        "attrs": {}
+      }
+    ],
+    "inline_script_ranges": [
+      [
+        173,
+        297
+      ]
+    ]
+  },
+  {
+    "path": "public/proof/track-record/index.html",
+    "lines": 345,
+    "sha256": "b1a2f42b143758a1dff7030cc45eec453bcf88d133ae0b8c512ff30cbb929336",
+    "items": [
+      {
+        "tag": "link",
+        "line": 7,
+        "attrs": {
+          "href": "https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 299,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 300,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 301,
+        "attrs": {}
+      },
+      {
+        "tag": "a",
+        "line": 338,
+        "attrs": {
+          "href": "/proof/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 339,
+        "attrs": {
+          "href": "/"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 343,
+        "attrs": {
+          "src": "/proof/track-record/app.js"
+        }
+      }
+    ],
+    "inline_script_ranges": []
+  },
+  {
+    "path": "public/restore-reference/dashboard-upgrade-ADDITIONS.html",
+    "lines": 873,
+    "sha256": "f36e5dac16298b4f6a99c82486fd7d8a3a6682f8a7bc92c9690861269ec7f87b",
+    "items": [
+      {
+        "tag": "button",
+        "line": 407,
+        "attrs": {
+          "id": "pwaInstallBtn",
+          "onclick": "installPWA()"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 415,
+        "attrs": {}
+      }
+    ],
+    "inline_script_ranges": [
+      [
+        415,
+        873
+      ]
+    ]
+  },
+  {
+    "path": "public/restore-reference/index-BLENDED-DRAFT.html",
+    "lines": 354,
+    "sha256": "1f374cae50362e40c717ff8d576638a9074679d3267fc7c47217d52b8e1a478d",
+    "items": [
+      {
+        "tag": "link",
+        "line": 7,
+        "attrs": {
+          "href": "valhalla-style.css"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 8,
+        "attrs": {
+          "src": "https://js.stripe.com/v3/"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 9,
+        "attrs": {
+          "src": "trai-widget.js"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 10,
+        "attrs": {}
+      },
+      {
+        "tag": "a",
+        "line": 157,
+        "attrs": {
+          "href": "why-ogzp.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 160,
+        "attrs": {
+          "href": "proof/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 224,
+        "attrs": {
+          "href": "proof/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 242,
+        "attrs": {
+          "href": "#",
+          "id": "liveDemoLink",
+          "onclick": "return openDemoGate(event)"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 243,
+        "attrs": {}
+      },
+      {
+        "tag": "a",
+        "line": 247,
+        "attrs": {
+          "href": "pricing.html"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 247,
+        "attrs": {}
+      },
+      {
+        "tag": "form",
+        "line": 256,
+        "attrs": {
+          "id": "leadForm"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 258,
+        "attrs": {
+          "id": "leadName"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 261,
+        "attrs": {
+          "id": "leadEmail",
+          "type": "email"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 265,
+        "attrs": {
+          "id": "leadSubmit",
+          "type": "submit"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 266,
+        "attrs": {
+          "type": "button",
+          "onclick": "closeLeadModal()"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 268,
+        "attrs": {
+          "href": "legal-final.html"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 269,
+        "attrs": {
+          "type": "text",
+          "id": "leadBot"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 274,
+        "attrs": {}
+      },
+      {
+        "tag": "a",
+        "line": 349,
+        "attrs": {
+          "href": "legal.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 350,
+        "attrs": {
+          "href": "signup.html"
+        }
+      }
+    ],
+    "inline_script_ranges": [
+      [
+        10,
+        28
+      ],
+      [
+        274,
+        345
+      ]
+    ]
+  },
+  {
+    "path": "public/restore-reference/index-CURRENT.html",
+    "lines": 310,
+    "sha256": "1192b8cb829ccbabecf329a9b61d8f8f4586f2efb6076928239a39f4d591e130",
+    "items": [
+      {
+        "tag": "link",
+        "line": 7,
+        "attrs": {
+          "href": "valhalla-style.css"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 8,
+        "attrs": {
+          "src": "https://js.stripe.com/v3/"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 9,
+        "attrs": {
+          "src": "trai-widget.js"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 10,
+        "attrs": {}
+      },
+      {
+        "tag": "a",
+        "line": 158,
+        "attrs": {
+          "href": "proof/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 196,
+        "attrs": {
+          "href": "proof/"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 197,
+        "attrs": {}
+      },
+      {
+        "tag": "a",
+        "line": 201,
+        "attrs": {
+          "href": "pricing.html"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 201,
+        "attrs": {}
+      },
+      {
+        "tag": "form",
+        "line": 210,
+        "attrs": {
+          "id": "leadForm"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 212,
+        "attrs": {
+          "id": "leadName"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 215,
+        "attrs": {
+          "id": "leadEmail",
+          "type": "email"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 219,
+        "attrs": {
+          "id": "leadSubmit",
+          "type": "submit"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 220,
+        "attrs": {
+          "type": "button",
+          "onclick": "closeLeadModal()"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 222,
+        "attrs": {
+          "href": "legal-final.html"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 223,
+        "attrs": {
+          "type": "text",
+          "id": "leadBot"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 228,
+        "attrs": {}
+      },
+      {
+        "tag": "a",
+        "line": 305,
+        "attrs": {
+          "href": "legal.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 306,
+        "attrs": {
+          "href": "signup.html"
+        }
+      }
+    ],
+    "inline_script_ranges": [
+      [
+        10,
+        29
+      ],
+      [
+        228,
+        301
+      ]
+    ]
+  },
+  {
+    "path": "public/restore-reference/index-ORIGINAL.html",
+    "lines": 316,
+    "sha256": "560b8481ef3945042a9383e4dcfaa86d3b9cf52eab993b4aa77707cc5fcf2e1d",
+    "items": [
+      {
+        "tag": "link",
+        "line": 7,
+        "attrs": {
+          "href": "valhalla-style.css"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 8,
+        "attrs": {
+          "src": "https://js.stripe.com/v3/"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 9,
+        "attrs": {
+          "src": "trai-widget.js"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 10,
+        "attrs": {}
+      },
+      {
+        "tag": "a",
+        "line": 155,
+        "attrs": {
+          "href": "why-ogzp.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 202,
+        "attrs": {
+          "href": "#",
+          "id": "liveDemoLink",
+          "onclick": "return openDemoGate(event)"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 203,
+        "attrs": {}
+      },
+      {
+        "tag": "a",
+        "line": 208,
+        "attrs": {
+          "href": "pricing.html"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 208,
+        "attrs": {}
+      },
+      {
+        "tag": "form",
+        "line": 217,
+        "attrs": {
+          "id": "leadForm"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 219,
+        "attrs": {
+          "id": "leadName"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 222,
+        "attrs": {
+          "id": "leadEmail",
+          "type": "email"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 226,
+        "attrs": {
+          "id": "leadSubmit",
+          "type": "submit"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 227,
+        "attrs": {
+          "type": "button",
+          "onclick": "closeLeadModal()"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 229,
+        "attrs": {
+          "href": "legal-final.html"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 230,
+        "attrs": {
+          "type": "text",
+          "id": "leadBot"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 235,
+        "attrs": {}
+      },
+      {
+        "tag": "a",
+        "line": 312,
+        "attrs": {
+          "href": "legal.html"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 313,
+        "attrs": {
+          "href": "signup.html"
+        }
+      }
+    ],
+    "inline_script_ranges": [
+      [
+        10,
+        29
+      ],
+      [
+        235,
+        308
+      ]
+    ]
+  },
+  {
+    "path": "public/restore-reference/unified-dashboard-CURRENT-FOR-GROK.html",
+    "lines": 4290,
+    "sha256": "eaa65f7b8e958516c8fac1d63246fe98af1e3106a81957e18dd12dc98998aa73",
+    "items": [
+      {
+        "tag": "script",
+        "line": 8,
+        "attrs": {
+          "src": "https://unpkg.com/lightweight-charts@4.1.0/dist/lightweight-charts.standalone.production.js"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 1865,
+        "attrs": {
+          "onclick": "toggleEdgePanel()"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2012,
+        "attrs": {
+          "onclick": "event.stopPropagation(); document.getElementById('drawingTools').classList.add('collapsed')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2013,
+        "attrs": {
+          "onclick": "activateDrawingTool('trendline')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2014,
+        "attrs": {
+          "onclick": "activateDrawingTool('horizontal')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2015,
+        "attrs": {
+          "onclick": "activateDrawingTool('vertical')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2016,
+        "attrs": {
+          "onclick": "activateDrawingTool('rectangle')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2017,
+        "attrs": {
+          "onclick": "activateDrawingTool('fibonacci')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2018,
+        "attrs": {
+          "onclick": "activateDrawingTool('arrow')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2019,
+        "attrs": {
+          "onclick": "activateDrawingTool('text')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2020,
+        "attrs": {
+          "onclick": "clearDrawings()"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2034,
+        "attrs": {
+          "type": "number",
+          "id": "accountBalance"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2038,
+        "attrs": {
+          "type": "number",
+          "id": "riskPercent"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2042,
+        "attrs": {
+          "type": "number",
+          "id": "entryPrice"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2046,
+        "attrs": {
+          "type": "number",
+          "id": "stopLoss"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2059,
+        "attrs": {
+          "onclick": "setSLMode('fixed')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2060,
+        "attrs": {
+          "onclick": "setSLMode('trailing')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2061,
+        "attrs": {
+          "onclick": "setSLMode('breakeven')"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2066,
+        "attrs": {
+          "type": "number",
+          "id": "currentSL"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2070,
+        "attrs": {
+          "type": "number",
+          "id": "trailDistance"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2074,
+        "attrs": {
+          "type": "number",
+          "id": "beTarget"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2077,
+        "attrs": {
+          "onclick": "applyStopLoss()"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2083,
+        "attrs": {
+          "onclick": "closeHalf()"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2084,
+        "attrs": {
+          "onclick": "closeAll()"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2085,
+        "attrs": {
+          "onclick": "reversePosition()"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2086,
+        "attrs": {
+          "onclick": "hedgePosition()"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2094,
+        "attrs": {
+          "type": "number",
+          "id": "tp1"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2098,
+        "attrs": {
+          "type": "number",
+          "id": "tp2"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2102,
+        "attrs": {
+          "type": "number",
+          "id": "tp3"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2104,
+        "attrs": {
+          "onclick": "setTakeProfits()"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2119,
+        "attrs": {
+          "onclick": "applyTheme('cyberpunk')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2120,
+        "attrs": {
+          "onclick": "applyTheme('matrix')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2121,
+        "attrs": {
+          "onclick": "applyTheme('neon')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2122,
+        "attrs": {
+          "onclick": "applyTheme('dark')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2123,
+        "attrs": {
+          "onclick": "applyTheme('ocean')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2124,
+        "attrs": {
+          "onclick": "applyTheme('sunset')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2125,
+        "attrs": {
+          "onclick": "applyTheme('royal')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2126,
+        "attrs": {
+          "onclick": "applyTheme('hacker')"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2134,
+        "attrs": {
+          "type": "color",
+          "id": "accentColor"
+        }
+      },
+      {
+        "tag": "select",
+        "line": 2142,
+        "attrs": {
+          "id": "fontSelect"
+        }
+      },
+      {
+        "tag": "select",
+        "line": 2157,
+        "attrs": {
+          "id": "chartStyle"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2169,
+        "attrs": {
+          "type": "checkbox",
+          "id": "animToggle"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2176,
+        "attrs": {
+          "onclick": "saveTheme()"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2177,
+        "attrs": {
+          "onclick": "resetTheme()"
+        }
+      },
+      {
+        "tag": "select",
+        "line": 2187,
+        "attrs": {
+          "id": "tierSelector"
+        }
+      },
+      {
+        "tag": "select",
+        "line": 2207,
+        "attrs": {
+          "id": "chartTypeSelector"
+        }
+      },
+      {
+        "tag": "select",
+        "line": 2211,
+        "attrs": {
+          "id": "assetSelector"
+        }
+      },
+      {
+        "tag": "select",
+        "line": 2228,
+        "attrs": {
+          "id": "timeframeSelector"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2239,
+        "attrs": {
+          "type": "checkbox",
+          "id": "chk-ema"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2244,
+        "attrs": {
+          "type": "checkbox",
+          "id": "chk-sma"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2249,
+        "attrs": {
+          "type": "checkbox",
+          "id": "chk-bollinger"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2254,
+        "attrs": {
+          "type": "checkbox",
+          "id": "chk-atr"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2259,
+        "attrs": {
+          "type": "checkbox",
+          "id": "chk-fibonacci"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2264,
+        "attrs": {
+          "type": "checkbox",
+          "id": "chk-trendlines"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2269,
+        "attrs": {
+          "type": "checkbox",
+          "id": "chk-rsi"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2274,
+        "attrs": {
+          "type": "checkbox",
+          "id": "chk-macd"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2279,
+        "attrs": {
+          "type": "checkbox",
+          "id": "chk-vwap"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2284,
+        "attrs": {
+          "type": "checkbox",
+          "id": "chk-ichimoku"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2289,
+        "attrs": {
+          "type": "checkbox",
+          "id": "chk-sr"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2368,
+        "attrs": {
+          "onclick": "executeTrade('buy')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2369,
+        "attrs": {
+          "onclick": "executeTrade('sell')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2370,
+        "attrs": {
+          "onclick": "executeTrade('kill')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2373,
+        "attrs": {
+          "onclick": "executeTrade('long')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2374,
+        "attrs": {
+          "onclick": "executeTrade('short')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2375,
+        "attrs": {
+          "onclick": "executeTrade('hedge')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2380,
+        "attrs": {
+          "id": "pauseBtn",
+          "onclick": "pauseTrading()"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2381,
+        "attrs": {
+          "id": "resumeBtn",
+          "onclick": "resumeTrading()"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 2479,
+        "attrs": {}
+      },
+      {
+        "tag": "script",
+        "line": 4288,
+        "attrs": {
+          "src": "trai-widget.js"
+        }
+      }
+    ],
+    "inline_script_ranges": [
+      [
+        2479,
+        4285
+      ]
+    ]
+  },
+  {
+    "path": "public/restore-reference/why-ogzp-BLENDED-DRAFT.html",
+    "lines": 410,
+    "sha256": "5cbe146dc820fe703c8a9409083454997988ca1b255aab6f06702c0bfb0a13fa",
+    "items": [
+      {
+        "tag": "a",
+        "line": 352,
+        "attrs": {
+          "href": "proof/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 405,
+        "attrs": {
+          "href": "proof/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 406,
+        "attrs": {
+          "href": "/"
+        }
+      }
+    ],
+    "inline_script_ranges": []
+  },
+  {
+    "path": "public/restore-reference/why-ogzp-CURRENT.html",
+    "lines": 405,
+    "sha256": "cc42b6b95a9d1c39e1cd27c739d2b01514e8c1d6ca926c823041217aaaa6d071",
+    "items": [
+      {
+        "tag": "a",
+        "line": 347,
+        "attrs": {
+          "href": "proof/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 400,
+        "attrs": {
+          "href": "proof/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 401,
+        "attrs": {
+          "href": "/"
+        }
+      }
+    ],
+    "inline_script_ranges": []
+  },
+  {
+    "path": "public/restore-reference/why-ogzp-ORIGINAL.html",
+    "lines": 405,
+    "sha256": "e67c12357cdac0731e98cd6e2355beeec59453dd77be7b3f30917e166a00544c",
+    "items": [
+      {
+        "tag": "a",
+        "line": 401,
+        "attrs": {
+          "href": "/"
+        }
+      }
+    ],
+    "inline_script_ranges": []
+  },
+  {
+    "path": "public/snapshot.html",
+    "lines": 565,
+    "sha256": "cf2198f626547917aa97bf430b822685bb579ff3eb5edf63fd249e88671242ca",
+    "items": [
+      {
+        "tag": "a",
+        "line": 309,
+        "attrs": {
+          "href": "/"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 314,
+        "attrs": {
+          "type": "text",
+          "id": "symbol-input"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 315,
+        "attrs": {
+          "onclick": "loadSymbol()"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 342,
+        "attrs": {
+          "type": "text",
+          "id": "quick-ask-input"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 343,
+        "attrs": {
+          "id": "quick-ask-btn",
+          "onclick": "quickAsk()"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 354,
+        "attrs": {
+          "type": "text/javascript",
+          "src": "https://s3.tradingview.com/tv.js"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 355,
+        "attrs": {}
+      }
+    ],
+    "inline_script_ranges": [
+      [
+        355,
+        563
+      ]
+    ]
+  },
+  {
+    "path": "public/success.html",
+    "lines": 30,
+    "sha256": "cf5279e475c72ed39f12e7c2207de5244cdda8f2df1e5a5312de21220c3b4f18",
+    "items": [
+      {
+        "tag": "script",
+        "line": 7,
+        "attrs": {
+          "src": "/js/posthog-init.js"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 8,
+        "attrs": {
+          "href": "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 26,
+        "attrs": {
+          "href": "/"
+        }
+      }
+    ],
+    "inline_script_ranges": []
+  },
+  {
+    "path": "public/tailscale.html",
+    "lines": 907,
+    "sha256": "336c43f759dbd7c03b76f9674034ca88eebb4669b6446539b8373fa0e9ef51f8",
+    "items": [
+      {
+        "tag": "button",
+        "line": 660,
+        "attrs": {
+          "id": "refresh-button",
+          "onclick": "refreshData()"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 676,
+        "attrs": {}
+      }
+    ],
+    "inline_script_ranges": []
+  },
+  {
+    "path": "public/trade-journal.html",
+    "lines": 1148,
+    "sha256": "621e5ec59afdca45c0eb5791de63950ae5c64fac7bd7143a64748c96deb158e8",
+    "items": [
+      {
+        "tag": "script",
+        "line": 7,
+        "attrs": {
+          "src": "/js/posthog-init.js"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 8,
+        "attrs": {
+          "src": "https://unpkg.com/lightweight-charts@4.1.0/dist/lightweight-charts.standalone.production.js"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 9,
+        "attrs": {
+          "href": "https://fonts.googleapis.com"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 10,
+        "attrs": {
+          "href": "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700;800&family=Orbitron:wght@400;700;900&display=swap"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 514,
+        "attrs": {
+          "onclick": "exportCSV()"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 515,
+        "attrs": {
+          "onclick": "exportReport()"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 516,
+        "attrs": {
+          "href": "/dashboard"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 688,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 689,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 690,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 691,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 692,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 693,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 694,
+        "attrs": {}
+      },
+      {
+        "tag": "script",
+        "line": 718,
+        "attrs": {
+          "src": "/js/core.js"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 719,
+        "attrs": {
+          "src": "/js/websocket.js"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 720,
+        "attrs": {}
+      }
+    ],
+    "inline_script_ranges": [
+      [
+        720,
+        1146
+      ]
+    ]
+  },
+  {
+    "path": "public/trade-replay.html",
+    "lines": 821,
+    "sha256": "ab27aee4eac04e578f7872900b3b659d64da212785178fbf2e30b7402178f8c1",
+    "items": [
+      {
+        "tag": "script",
+        "line": 7,
+        "attrs": {
+          "src": "/js/posthog-init.js"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 8,
+        "attrs": {
+          "src": "https://unpkg.com/lightweight-charts@4.1.0/dist/lightweight-charts.standalone.production.js"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 9,
+        "attrs": {
+          "href": "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700;800&family=Orbitron:wght@400;700;900&display=swap"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 292,
+        "attrs": {
+          "href": "/journal"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 293,
+        "attrs": {
+          "id": "btn-prev"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 294,
+        "attrs": {
+          "id": "btn-next"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 295,
+        "attrs": {
+          "id": "btn-screenshot"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 346,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 347,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 348,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 349,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 350,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 351,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 360,
+        "attrs": {
+          "onclick": "downloadJSON()"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 361,
+        "attrs": {
+          "onclick": "window.print()"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 367,
+        "attrs": {
+          "src": "/js/core.js"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 368,
+        "attrs": {
+          "src": "/js/websocket.js"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 369,
+        "attrs": {}
+      }
+    ],
+    "inline_script_ranges": [
+      [
+        369,
+        819
+      ]
+    ]
+  },
+  {
+    "path": "public/unified-dashboard-legacy.html",
+    "lines": 5693,
+    "sha256": "e46617938ccd329dd9feb801f6b02273cc7cd00ae23ded6da0ece7aeefb84b30",
+    "items": [
+      {
+        "tag": "script",
+        "line": 8,
+        "attrs": {
+          "src": "https://unpkg.com/lightweight-charts@4.1.0/dist/lightweight-charts.standalone.production.js"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2115,
+        "attrs": {
+          "onclick": "toggleEdgePanel()"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2262,
+        "attrs": {
+          "onclick": "event.stopPropagation(); document.getElementById('drawingTools').classList.add('collapsed')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2263,
+        "attrs": {
+          "onclick": "activateDrawingTool('trendline')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2264,
+        "attrs": {
+          "onclick": "activateDrawingTool('horizontal')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2265,
+        "attrs": {
+          "onclick": "activateDrawingTool('vertical')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2266,
+        "attrs": {
+          "onclick": "activateDrawingTool('rectangle')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2267,
+        "attrs": {
+          "onclick": "activateDrawingTool('fibonacci')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2268,
+        "attrs": {
+          "onclick": "activateDrawingTool('arrow')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2269,
+        "attrs": {
+          "onclick": "activateDrawingTool('text')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2270,
+        "attrs": {
+          "onclick": "clearDrawings()"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2284,
+        "attrs": {
+          "type": "number",
+          "id": "accountBalance"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2288,
+        "attrs": {
+          "type": "number",
+          "id": "riskPercent"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2292,
+        "attrs": {
+          "type": "number",
+          "id": "entryPrice"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2296,
+        "attrs": {
+          "type": "number",
+          "id": "stopLoss"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2309,
+        "attrs": {
+          "onclick": "setSLMode('fixed')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2310,
+        "attrs": {
+          "onclick": "setSLMode('trailing')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2311,
+        "attrs": {
+          "onclick": "setSLMode('breakeven')"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2316,
+        "attrs": {
+          "type": "number",
+          "id": "currentSL"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2320,
+        "attrs": {
+          "type": "number",
+          "id": "trailDistance"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2324,
+        "attrs": {
+          "type": "number",
+          "id": "beTarget"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2327,
+        "attrs": {
+          "onclick": "applyStopLoss()"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2333,
+        "attrs": {
+          "onclick": "closeHalf()"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2334,
+        "attrs": {
+          "onclick": "closeAll()"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2335,
+        "attrs": {
+          "onclick": "reversePosition()"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2336,
+        "attrs": {
+          "onclick": "hedgePosition()"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2344,
+        "attrs": {
+          "type": "number",
+          "id": "tp1"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2348,
+        "attrs": {
+          "type": "number",
+          "id": "tp2"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2352,
+        "attrs": {
+          "type": "number",
+          "id": "tp3"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2354,
+        "attrs": {
+          "onclick": "setTakeProfits()"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2369,
+        "attrs": {
+          "onclick": "applyTheme('cyberpunk')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2370,
+        "attrs": {
+          "onclick": "applyTheme('matrix')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2371,
+        "attrs": {
+          "onclick": "applyTheme('neon')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2372,
+        "attrs": {
+          "onclick": "applyTheme('dark')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2373,
+        "attrs": {
+          "onclick": "applyTheme('ocean')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2374,
+        "attrs": {
+          "onclick": "applyTheme('sunset')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2375,
+        "attrs": {
+          "onclick": "applyTheme('royal')"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2376,
+        "attrs": {
+          "onclick": "applyTheme('hacker')"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2384,
+        "attrs": {
+          "type": "color",
+          "id": "accentColor"
+        }
+      },
+      {
+        "tag": "select",
+        "line": 2392,
+        "attrs": {
+          "id": "fontSelect"
+        }
+      },
+      {
+        "tag": "select",
+        "line": 2407,
+        "attrs": {
+          "id": "chartStyle"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2419,
+        "attrs": {
+          "type": "checkbox",
+          "id": "animToggle"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2426,
+        "attrs": {
+          "onclick": "saveTheme()"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2427,
+        "attrs": {
+          "onclick": "resetTheme()"
+        }
+      },
+      {
+        "tag": "select",
+        "line": 2437,
+        "attrs": {
+          "id": "tierSelector"
+        }
+      },
+      {
+        "tag": "select",
+        "line": 2473,
+        "attrs": {
+          "id": "chartTypeSelector"
+        }
+      },
+      {
+        "tag": "select",
+        "line": 2477,
+        "attrs": {
+          "id": "assetSelector"
+        }
+      },
+      {
+        "tag": "select",
+        "line": 2494,
+        "attrs": {
+          "id": "timeframeSelector"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2505,
+        "attrs": {
+          "type": "checkbox",
+          "id": "chk-ema"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2510,
+        "attrs": {
+          "type": "checkbox",
+          "id": "chk-sma"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2515,
+        "attrs": {
+          "type": "checkbox",
+          "id": "chk-bollinger"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2520,
+        "attrs": {
+          "type": "checkbox",
+          "id": "chk-atr"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2525,
+        "attrs": {
+          "type": "checkbox",
+          "id": "chk-fibonacci"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2530,
+        "attrs": {
+          "type": "checkbox",
+          "id": "chk-trendlines"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2535,
+        "attrs": {
+          "type": "checkbox",
+          "id": "chk-rsi"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2540,
+        "attrs": {
+          "type": "checkbox",
+          "id": "chk-macd"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2545,
+        "attrs": {
+          "type": "checkbox",
+          "id": "chk-vwap"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2550,
+        "attrs": {
+          "type": "checkbox",
+          "id": "chk-ichimoku"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2555,
+        "attrs": {
+          "type": "checkbox",
+          "id": "chk-sr"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 2715,
+        "attrs": {}
+      },
+      {
+        "tag": "script",
+        "line": 5691,
+        "attrs": {
+          "src": "trai-widget.js"
+        }
+      }
+    ],
+    "inline_script_ranges": [
+      [
+        2715,
+        5688
+      ]
+    ]
+  },
+  {
+    "path": "public/unified-dashboard-v2.html",
+    "lines": 1221,
+    "sha256": "44ca3bb384237163220cdca0b92d6d4bd1082c571b260ded73c0e8be4e9c4f2f",
+    "items": [
+      {
+        "tag": "script",
+        "line": 37,
+        "attrs": {
+          "src": "/js/posthog-init.js"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 40,
+        "attrs": {
+          "src": "https://unpkg.com/lightweight-charts@4.1.0/dist/lightweight-charts.standalone.production.js"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 43,
+        "attrs": {
+          "href": "/css/dashboard.css?v=1777847456749"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 44,
+        "attrs": {
+          "href": "/css/trading-panel.css?v=1777847456749"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 45,
+        "attrs": {
+          "href": "/css/asset-tf-card.css?v=1777847456749"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 46,
+        "attrs": {
+          "href": "/css/header-brand.css?v=1777847456749"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 47,
+        "attrs": {
+          "href": "/css/golden-proximity.css?v=1777847456749"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 48,
+        "attrs": {
+          "href": "/css/pattern-sparkline.css?v=1777847456749"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 51,
+        "attrs": {
+          "href": "/css/panels/news-ticker.css?v=1778198704738"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 52,
+        "attrs": {
+          "href": "/css/panels/watchlist-strip.css?v=1780007965824"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 53,
+        "attrs": {
+          "href": "/css/panels/pattern-card.css?v=1778198704762"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 54,
+        "attrs": {
+          "href": "/css/panels/header-strip.css?v=1778198704766"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 55,
+        "attrs": {
+          "href": "/css/panels/trai-brain.css?v=1778198704778"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 56,
+        "attrs": {
+          "href": "/css/panels/open-positions.css?v=1778198704782"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 57,
+        "attrs": {
+          "href": "/css/panels/chain-of-thought.css?v=1780065267327"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 58,
+        "attrs": {
+          "href": "/css/panels/equity-curve.css?v=1778198704794"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 59,
+        "attrs": {
+          "href": "/css/panels/system-health.css?v=1778198704798"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 60,
+        "attrs": {
+          "href": "/css/panels/live-readouts.css?v=1778198704834"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 61,
+        "attrs": {
+          "href": "/css/panels/cyberpunk-polish.css?v=1778237687548"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 65,
+        "attrs": {
+          "href": "/css/panels/chart-panel.css?v=1779627961788"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 66,
+        "attrs": {
+          "href": "/css/panels/edge-analytics-panel.css?v=1778238729126"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 69,
+        "attrs": {
+          "href": "/css/layouts.css?v=1779548927391"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1085,
+        "attrs": {
+          "src": "/js/core.js?v=20261119-observed-analytics"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1088,
+        "attrs": {
+          "src": "/js/indicators.js?v=20261119-native-samples"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1089,
+        "attrs": {
+          "src": "/js/websocket.js?v=20261118-native-mtf"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1095,
+        "attrs": {
+          "src": "/js/drawing-tools.js?v=1776116744941"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1096,
+        "attrs": {
+          "src": "/js/theme-customizer.js?v=1776116744941"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1097,
+        "attrs": {
+          "src": "/js/command-palette.js?v=1777005166748"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1100,
+        "attrs": {
+          "src": "/js/operator/trade-manager.js?v=1776116744941"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1106,
+        "attrs": {
+          "src": "/js/panels/rail-resize.js?v=1777847456749"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1109,
+        "attrs": {
+          "src": "/js/panels/system-snapshot.js?v=1778705869178"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1115,
+        "attrs": {
+          "src": "/js/panels/asset-tf-card.js?v=20261124-selected-asset"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1116,
+        "attrs": {
+          "src": "/js/panels/pattern-sparkline.js?v=1777847456749"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1119,
+        "attrs": {
+          "src": "/js/panels/confidence-heatbar.js?v=20261107-winner"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1120,
+        "attrs": {
+          "src": "/js/panels/risk-gauge.js?v=1782700000000"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1123,
+        "attrs": {
+          "src": "/js/panels/candle-countdown.js?v=1777005601913"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1124,
+        "attrs": {
+          "src": "/js/panels/session-phase.js?v=1777945312788"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1125,
+        "attrs": {
+          "src": "/js/panels/size-preview.js?v=1777847456749"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1126,
+        "attrs": {
+          "src": "/js/panels/strategy-leaderboard.js?v=1782860200000"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1129,
+        "attrs": {
+          "src": "/js/panels/trade-log.js?v=1782670000000"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1136,
+        "attrs": {
+          "src": "/js/panels/watchlist-strip.js?v=1782876600000"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1137,
+        "attrs": {
+          "src": "/js/panels/news-ticker.js?v=1780041905373"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1138,
+        "attrs": {
+          "src": "/js/panels/pattern-card.js?v=1782876600000"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1139,
+        "attrs": {
+          "src": "/js/panels/header-strip.js?v=1782876600000"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1140,
+        "attrs": {
+          "src": "/js/panels/trai-brain.js?v=1782876600000"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1141,
+        "attrs": {
+          "src": "/js/panels/open-positions.js?v=1780008102308"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1142,
+        "attrs": {
+          "src": "/js/panels/chain-of-thought.js?v=20261107-reasons"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1143,
+        "attrs": {
+          "src": "/js/panels/gate-meter.js?v=1782876600000"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1144,
+        "attrs": {
+          "src": "/js/panels/live-report.js?v=1782680000000"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1145,
+        "attrs": {
+          "src": "/js/panels/equity-curve.js?v=1782670000000"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1146,
+        "attrs": {
+          "src": "/js/panels/system-health.js?v=1778257698025"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1147,
+        "attrs": {
+          "src": "/js/panels/live-readouts.js?v=1782876600000"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1148,
+        "attrs": {
+          "src": "/js/panels/celebration.js?v=1778309878156"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1153,
+        "attrs": {
+          "src": "/js/panels/custom-alerts.js?v=1779478645349"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1154,
+        "attrs": {
+          "src": "/js/panels/victory-animations.js?v=1779478645349"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1155,
+        "attrs": {
+          "src": "/js/panels/loss-recovery.js?v=1779478645349"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1156,
+        "attrs": {}
+      },
+      {
+        "tag": "script",
+        "line": 1161,
+        "attrs": {
+          "src": "/js/panels/milestone-effects.js?v=1782680000000"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1162,
+        "attrs": {
+          "src": "/js/panels/voice-manager.js?v=1779478645353"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1163,
+        "attrs": {
+          "src": "/js/panels/voice-fx.js?v=1779478645353"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1164,
+        "attrs": {
+          "src": "/js/panels/ambient-fx.js?v=1779548927395"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1168,
+        "attrs": {
+          "src": "/js/panels/layout-switcher.js?v=1779478645357"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1171,
+        "attrs": {
+          "src": "/js/panels/chart-panel.js?v=20261124-live-quote-owner"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1172,
+        "attrs": {
+          "src": "/js/panels/edge-analytics-panel.js?v=20261119-analytics-selection2"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1175,
+        "attrs": {
+          "src": "/js/panels/trade-replay.js?v=1778310055065"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1179,
+        "attrs": {
+          "src": "/js/run-frontend-empire-v2.js?v=1782680000000"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1184,
+        "attrs": {
+          "src": "/trai-widget.js?v=1782860100000"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 1187,
+        "attrs": {}
+      },
+      {
+        "tag": "script",
+        "line": 1219,
+        "attrs": {
+          "src": "/js/panels/supervisor-recovery.js"
+        }
+      }
+    ],
+    "inline_script_ranges": [
+      [
+        1156,
+        1160
+      ],
+      [
+        1187,
+        1218
+      ]
+    ]
+  },
+  {
+    "path": "public/unified-dashboard.html",
+    "lines": 3467,
+    "sha256": "9e81c19183d0d0b01464768f1abb5c78f61ac7945920ed2a1eaacbdcfbc3fcd4",
+    "items": [
+      {
+        "tag": "script",
+        "line": 11,
+        "attrs": {
+          "src": "https://unpkg.com/lightweight-charts@4.1.0/dist/lightweight-charts.standalone.production.js"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 12,
+        "attrs": {
+          "href": "/css/dashboard.css?v=1777847456749"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 13,
+        "attrs": {
+          "href": "/css/trading-panel.css?v=1777847456749"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 14,
+        "attrs": {
+          "href": "/css/asset-tf-card.css?v=1777847456749"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 15,
+        "attrs": {
+          "href": "/css/header-brand.css?v=1777847456749"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 16,
+        "attrs": {
+          "href": "/css/golden-proximity.css?v=1777847456749"
+        }
+      },
+      {
+        "tag": "link",
+        "line": 17,
+        "attrs": {
+          "href": "/css/pattern-sparkline.css?v=1777847456749"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2697,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 2714,
+        "attrs": {
+          "type": "button"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2715,
+        "attrs": {
+          "type": "button"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2716,
+        "attrs": {
+          "type": "button"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2717,
+        "attrs": {
+          "type": "button"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2718,
+        "attrs": {
+          "type": "button"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2719,
+        "attrs": {
+          "type": "button"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2720,
+        "attrs": {
+          "type": "button"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2859,
+        "attrs": {
+          "type": "number",
+          "id": "accountBalance"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2863,
+        "attrs": {
+          "type": "number",
+          "id": "riskPercent"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2867,
+        "attrs": {
+          "type": "number",
+          "id": "entryPrice"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2871,
+        "attrs": {
+          "type": "number",
+          "id": "stopLoss"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2884,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 2885,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 2886,
+        "attrs": {}
+      },
+      {
+        "tag": "input",
+        "line": 2891,
+        "attrs": {
+          "type": "number",
+          "id": "currentSL"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2895,
+        "attrs": {
+          "type": "number",
+          "id": "trailDistance"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2899,
+        "attrs": {
+          "type": "number",
+          "id": "beTarget"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2902,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 2908,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 2909,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 2910,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 2911,
+        "attrs": {}
+      },
+      {
+        "tag": "input",
+        "line": 2919,
+        "attrs": {
+          "type": "number",
+          "id": "tp1"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2923,
+        "attrs": {
+          "type": "number",
+          "id": "tp2"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2927,
+        "attrs": {
+          "type": "number",
+          "id": "tp3"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2929,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 2944,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 2945,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 2946,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 2947,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 2948,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 2949,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 2950,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 2951,
+        "attrs": {}
+      },
+      {
+        "tag": "input",
+        "line": 2959,
+        "attrs": {
+          "type": "color",
+          "id": "accentColor"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 2972,
+        "attrs": {
+          "type": "checkbox",
+          "id": "animToggle"
+        }
+      },
+      {
+        "tag": "button",
+        "line": 2979,
+        "attrs": {}
+      },
+      {
+        "tag": "button",
+        "line": 2980,
+        "attrs": {}
+      },
+      {
+        "tag": "select",
+        "line": 3035,
+        "attrs": {
+          "id": "tierSelector"
+        }
+      },
+      {
+        "tag": "select",
+        "line": 3060,
+        "attrs": {
+          "id": "chartTypeSelector"
+        }
+      },
+      {
+        "tag": "select",
+        "line": 3066,
+        "attrs": {
+          "id": "assetSelector"
+        }
+      },
+      {
+        "tag": "select",
+        "line": 3097,
+        "attrs": {
+          "id": "timeframeSelector"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 3110,
+        "attrs": {
+          "type": "checkbox",
+          "id": "chk-ema"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 3115,
+        "attrs": {
+          "type": "checkbox",
+          "id": "chk-sma"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 3120,
+        "attrs": {
+          "type": "checkbox",
+          "id": "chk-bollinger"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 3125,
+        "attrs": {
+          "type": "checkbox",
+          "id": "chk-atr"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 3130,
+        "attrs": {
+          "type": "checkbox",
+          "id": "chk-fibonacci"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 3135,
+        "attrs": {
+          "type": "checkbox",
+          "id": "chk-trendlines"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 3140,
+        "attrs": {
+          "type": "checkbox",
+          "id": "chk-rsi"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 3145,
+        "attrs": {
+          "type": "checkbox",
+          "id": "chk-macd"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 3150,
+        "attrs": {
+          "type": "checkbox",
+          "id": "chk-vwap"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 3155,
+        "attrs": {
+          "type": "checkbox",
+          "id": "chk-ichimoku"
+        }
+      },
+      {
+        "tag": "input",
+        "line": 3160,
+        "attrs": {
+          "type": "checkbox",
+          "id": "chk-sr"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 3356,
+        "attrs": {
+          "src": "/js/core.js?v=20261119-observed-analytics"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 3359,
+        "attrs": {
+          "src": "/js/indicators.js?v=20261119-native-samples"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 3360,
+        "attrs": {
+          "src": "/js/websocket.js?v=20261118-native-mtf"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 3361,
+        "attrs": {
+          "src": "/js/chart.js?v=20261124-live-quote-owner"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 3364,
+        "attrs": {
+          "src": "/js/panels/rail-resize.js?v=1777847456749"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 3365,
+        "attrs": {
+          "src": "/js/panels/system-snapshot.js?v=1778705869178"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 3366,
+        "attrs": {
+          "src": "/js/panels/trade-log.js?v=1777847456749"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 3367,
+        "attrs": {
+          "src": "/js/panels/edge-analytics.js?v=20261119-observed-analytics"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 3368,
+        "attrs": {
+          "src": "/js/panels/edge-analytics-panel.js?v=20261119-analytics-selection2"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 3369,
+        "attrs": {
+          "src": "/js/panels/asset-tf-card.js?v=20261124-selected-asset"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 3370,
+        "attrs": {
+          "src": "/js/panels/pattern-sparkline.js?v=1777847456749"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 3371,
+        "attrs": {
+          "src": "/js/panels/bot-intelligence.js?v=1776116744941"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 3372,
+        "attrs": {
+          "src": "/js/drawing-tools.js?v=1776116744941"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 3373,
+        "attrs": {
+          "src": "/js/theme-customizer.js?v=1776116744941"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 3376,
+        "attrs": {
+          "src": "/js/panels/confidence-heatbar.js?v=20261107-winner"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 3377,
+        "attrs": {
+          "src": "/js/panels/risk-gauge.js?v=1777847456749"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 3380,
+        "attrs": {
+          "src": "/js/panels/candle-countdown.js?v=1777005601913"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 3381,
+        "attrs": {
+          "src": "/js/panels/session-phase.js?v=1777945312788"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 3382,
+        "attrs": {
+          "src": "/js/panels/size-preview.js?v=1777847456749"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 3383,
+        "attrs": {
+          "src": "/js/panels/strategy-leaderboard.js?v=1780008152632"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 3386,
+        "attrs": {
+          "src": "/js/operator/trade-manager.js?v=1776116744941"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 3389,
+        "attrs": {
+          "src": "/js/command-palette.js?v=1777005166748"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 3391,
+        "attrs": {}
+      },
+      {
+        "tag": "script",
+        "line": 3404,
+        "attrs": {}
+      },
+      {
+        "tag": "script",
+        "line": 3464,
+        "attrs": {
+          "src": "trai-widget.js?v=1781269500000"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 3465,
+        "attrs": {
+          "src": "/js/panels/supervisor-recovery.js"
+        }
+      }
+    ],
+    "inline_script_ranges": [
+      [
+        3391,
+        3397
+      ],
+      [
+        3404,
+        3461
+      ]
+    ]
+  },
+  {
+    "path": "public/why-ogzp.html",
+    "lines": 406,
+    "sha256": "4772a4fd48c7f7f9690fd80f1478f1441013fdf3c6d5812acc299ce1af747125",
+    "items": [
+      {
+        "tag": "script",
+        "line": 7,
+        "attrs": {
+          "src": "/js/posthog-init.js"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 348,
+        "attrs": {
+          "href": "proof/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 401,
+        "attrs": {
+          "href": "proof/"
+        }
+      },
+      {
+        "tag": "a",
+        "line": 402,
+        "attrs": {
+          "href": "/"
+        }
+      }
+    ],
+    "inline_script_ranges": []
+  },
+  {
+    "path": "public/settings.html",
+    "lines": 385,
+    "sha256": "151c2d767051c48bfdfdb4e76b5b99d7ee08b94108d1872e0c3ee2f85b44bf7c",
+    "items": [
+      {
+        "tag": "script",
+        "line": 25,
+        "attrs": {}
+      },
+      {
+        "tag": "script",
+        "line": 369,
+        "attrs": {
+          "type": "__bundler/manifest"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 373,
+        "attrs": {
+          "type": "__bundler/ext_resources"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 377,
+        "attrs": {
+          "type": "__bundler/page_order"
+        }
+      },
+      {
+        "tag": "script",
+        "line": 381,
+        "attrs": {
+          "type": "__bundler/template"
+        }
+      }
+    ],
+    "inline_script_ranges": [
+      [
+        25,
+        367
+      ],
+      [
+        369,
+        371
+      ],
+      [
+        373,
+        375
+      ],
+      [
+        377,
+        379
+      ],
+      [
+        381,
+        383
+      ]
+    ]
+  }
+]

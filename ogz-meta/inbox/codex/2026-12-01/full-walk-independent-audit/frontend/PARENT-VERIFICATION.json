@@ -1,0 +1,49 @@
+{
+  "captured_at": "2026-12-01T17:06:59.994800+00:00",
+  "head": "bfab762041ce4545be30c82a61779e7e82390a89",
+  "branch": "codex/archive-legacy-env",
+  "freeze_sha256": "ce841094ad5e654e9f492e853fc9adcc56288acc03b42c410a8432b505b15cab",
+  "checks": [
+    {
+      "set": "frozen_artifacts",
+      "checked": 24,
+      "mismatches": []
+    },
+    {
+      "set": "source_pins",
+      "checked": 202,
+      "mismatches": []
+    }
+  ],
+  "inherited_non_changelog_files_checked": 19,
+  "inherited_source_drift": [],
+  "parent_additional_source": [
+    {
+      "path": "ogz-meta/claudito-logger.js",
+      "sha256": "94f42d5a5968baacfd2ed8f6601381330d28f1cc8a0267c8bbbfd0e42d426c7d"
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae"
+    }
+  ],
+  "earlier_evidence_read_after_freeze": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/customer-path/REPORT.md",
+      "sha256": "d9260b90278ef6c86de514c7b56994231d51c5060dc9a6fcb4fc7172ab1f6a61"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/PARENT-REVIEW.md",
+      "sha256": "35a0cfdce4d903fd9e9e8d79836d724bf85bf319135b009f48689673022e7e24"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/PARENT-REVIEW.md",
+      "sha256": "2ad3d5b3600fead12f4f4e769fd28c26bd559d247cbaf5ac6dc76cb03fa8fbfe"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/PARENT-REVIEW.md",
+      "sha256": "51f0f34ae1fc09814cfda2a33ea75055b87e8347b8f11ad6a71955e0df118fa7"
+    }
+  ],
+  "limits": "Metadata identity and bounded source review; no new diagnostic execution or runtime/provider/broker/browser proof. Raw diagnostic stdout files absent as disclosed by the author. Limited credential-shape scan found no matches; not a comprehensive secret audit."
+}

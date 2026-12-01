@@ -1,0 +1,414 @@
+{
+  "interpretation": "Mechanical file existence and line bounds only, not semantic validation. Short unique filenames resolved within source manifest. Abbreviated continuation citations not parsed.",
+  "checks": [
+    {
+      "document": "REPORT.md",
+      "reference": "server/dashboard-session-auth.js:45-60",
+      "resolved": "server/dashboard-session-auth.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "ogzprime-ssl-server.js:1901-1974",
+      "resolved": "ogzprime-ssl-server.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "public/js/panels/header-strip.js:559-583",
+      "resolved": "public/js/panels/header-strip.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "server/dashboard-session-auth.js:104-113",
+      "resolved": "server/dashboard-session-auth.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "ogzprime-ssl-server.js:253",
+      "resolved": "ogzprime-ssl-server.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "ogzprime-ssl-server.js:335-354",
+      "resolved": "ogzprime-ssl-server.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "public/js/command-palette.js:431-457",
+      "resolved": "public/js/command-palette.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "ogzprime-ssl-server.js:1864-2244",
+      "resolved": "ogzprime-ssl-server.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "core/WebSocketManager.js:327-359",
+      "resolved": "core/WebSocketManager.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "public/js/operator/trade-manager.js:48",
+      "resolved": "public/js/operator/trade-manager.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "public/customer-control-panel.html:446",
+      "resolved": "public/customer-control-panel.html",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "public/customer-gui-mockup.html:305",
+      "resolved": "public/customer-gui-mockup.html",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "public/launcher.html:178-240",
+      "resolved": "public/launcher.html",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "ogzprime-ssl-server.js:320",
+      "resolved": "ogzprime-ssl-server.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "dashboard-mockup-v1.html:1141",
+      "resolved": "public/dashboard-mockup-v1.html",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "practicingGUItrading.html:99",
+      "resolved": "public/practicingGUItrading.html",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "public/js/panels/open-positions.js:619-641",
+      "resolved": "public/js/panels/open-positions.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "public/js/panels/trade-replay.js:778-800",
+      "resolved": "public/js/panels/trade-replay.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "core/StateManager.js:3054-3190",
+      "resolved": "core/StateManager.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "configuration-settings.js:537-551",
+      "resolved": "public/js/panels/configuration-settings.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "public/stripe-checkout.js:67-106",
+      "resolved": "public/stripe-checkout.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "public/success.html:24-25",
+      "resolved": "public/success.html",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "core/FeatureFlagManager.js:64-72",
+      "resolved": "core/FeatureFlagManager.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "TierFeatureFlags.js:17-25",
+      "resolved": "TierFeatureFlags.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "pricing.html:76",
+      "resolved": "public/pricing.html",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "config/settings.json:3899-3902",
+      "resolved": "config/settings.json",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "public/index.html:264-271",
+      "resolved": "public/index.html",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "public/js/websocket.js:237-274",
+      "resolved": "public/js/websocket.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "public/distribution-portal.html:695-878",
+      "resolved": "public/distribution-portal.html",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "public/payment-portal.html:582",
+      "resolved": "public/payment-portal.html",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "core/StateManager.js:4934-4991",
+      "resolved": "core/StateManager.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "public/js/panels/header-strip.js:804-860",
+      "resolved": "public/js/panels/header-strip.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "risk-gauge.js:418",
+      "resolved": "public/js/panels/risk-gauge.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "equity-curve.js:164-213",
+      "resolved": "public/js/panels/equity-curve.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "public/js/panels/system-health.js:701-735",
+      "resolved": "public/js/panels/system-health.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "StateManager.js:5001-5034",
+      "resolved": "core/StateManager.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "public/js/core.js:188-226",
+      "resolved": "public/js/core.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "watchlist-strip.js:719-744",
+      "resolved": "public/js/panels/watchlist-strip.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "live-readouts.js:664",
+      "resolved": "public/js/panels/live-readouts.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "candle-countdown.js:41-45",
+      "resolved": "public/js/panels/candle-countdown.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "ogzprime-ssl-server.js:455-501",
+      "resolved": "ogzprime-ssl-server.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "public/proof/index.html:182-237",
+      "resolved": "public/proof/index.html",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "public/proof.html:50-82",
+      "resolved": "public/proof.html",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "scripts/generate-live-proof.js:277-295",
+      "resolved": "scripts/generate-live-proof.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "public/proof/track-record/app.js:67-125",
+      "resolved": "public/proof/track-record/app.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "public/command-center.html:200",
+      "resolved": "public/command-center.html",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "core/TradeJournalBridge.js:1708-1726",
+      "resolved": "core/TradeJournalBridge.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "public/trade-journal.html:789",
+      "resolved": "public/trade-journal.html",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "trade-replay.html:772",
+      "resolved": "public/trade-replay.html",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "public/legal.html:535-559",
+      "resolved": "public/legal.html",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "public/tailscale.html:676-907",
+      "resolved": "public/tailscale.html",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "ogzp-core-mind.js:4",
+      "resolved": "public/ogzp-core-mind.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "public/js/panels/trade-log.js:17",
+      "resolved": "public/js/panels/trade-log.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "strategy-leaderboard.js:299-325",
+      "resolved": "public/js/panels/strategy-leaderboard.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "open-positions.js:877-919",
+      "resolved": "public/js/panels/open-positions.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "core/OrderExecutor.js:5535-5588",
+      "resolved": "core/OrderExecutor.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "backtest/backtest-api.js:30-60",
+      "resolved": "backtest/backtest-api.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "public/control-panel.html:74-100",
+      "resolved": "public/control-panel.html",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "foundation/ConfigLoader.js:4209-4410",
+      "resolved": "foundation/ConfigLoader.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "run-empire-v2.js:1089-1113",
+      "resolved": "run-empire-v2.js",
+      "in_range": true
+    },
+    {
+      "document": "REPORT.md",
+      "reference": "TradingLoop.js:818-853",
+      "resolved": "core/TradingLoop.js",
+      "in_range": true
+    },
+    {
+      "document": "ARCHITECTURE.md",
+      "reference": "ecosystem.config.js:12",
+      "resolved": "ecosystem.config.js",
+      "in_range": true
+    },
+    {
+      "document": "ARCHITECTURE.md",
+      "reference": "ogzprime-ssl-server.js:203",
+      "resolved": "ogzprime-ssl-server.js",
+      "in_range": true
+    },
+    {
+      "document": "ARCHITECTURE.md",
+      "reference": "public/stripe-checkout.js:72",
+      "resolved": "public/stripe-checkout.js",
+      "in_range": true
+    },
+    {
+      "document": "ARCHITECTURE.md",
+      "reference": "backtest/backtest-api.js:395",
+      "resolved": "backtest/backtest-api.js",
+      "in_range": true
+    },
+    {
+      "document": "ARCHITECTURE.md",
+      "reference": "public/unified-dashboard-v2.html:1084-1184",
+      "resolved": "public/unified-dashboard-v2.html",
+      "in_range": true
+    },
+    {
+      "document": "ARCHITECTURE.md",
+      "reference": "TradingProfileManager.js:10-19",
+      "resolved": "TradingProfileManager.js",
+      "in_range": true
+    },
+    {
+      "document": "ARCHITECTURE.md",
+      "reference": "core/PerformanceDashboardIntegration.js:19-75",
+      "resolved": "core/PerformanceDashboardIntegration.js",
+      "in_range": true
+    }
+  ],
+  "bad": []
+}
