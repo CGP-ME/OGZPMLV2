@@ -1,0 +1,180 @@
+{
+  "freeze_utc": "2026-12-01T19:10:07.402425+00:00",
+  "investigator": "pine_complete_a",
+  "scope": "Independent primary-source strategy candidate research; source reads only for registration/overlap/fit; no empirical performance claim",
+  "branch": "codex/archive-legacy-env",
+  "head": "4aa2876b20080720bdb2ef8a17a5f5ed6cd69a52",
+  "head_tree": "05c2732a9aa947826f84ab1318b9317d73aadd6a",
+  "index_sha256": "876108b8c010f3c5812b4173af987551610f6ee6c4188b15a9b15cf2638289cf",
+  "staged_paths": [
+    "public/command-center.html",
+    "tools/matrix-sweep.js",
+    "tools/strategy-lab.js"
+  ],
+  "tracked_dirty_status": [
+    "## codex/archive-legacy-env...origin/codex/archive-legacy-env",
+    " M CHANGELOG.md",
+    " M config/internals.json",
+    " M config/settings.json",
+    " M core/ExitContractManager.js",
+    " M core/OrderExecutor.js",
+    " M core/StateManager.js",
+    " M core/StrategyOrchestrator.js",
+    " M core/TradingLoop.js",
+    " M core/dto/DecisionLedgerSchema.js",
+    " M foundation/ConfigLoader.js",
+    " M modules/DonchianBreakout.js",
+    " M modules/EMATrendRetest.js",
+    " M modules/PropSafeEMAPullback.js",
+    " M modules/RSI2MeanReversion.js",
+    " M modules/TimeSeriesMomentum.js",
+    " M ogzprime-ssl-server.js",
+    "M  public/command-center.html",
+    " M test/mercury-astra-challenger.test.js",
+    " M test/session-router-fail-safe.test.js",
+    " M test/trade-replay-capture-contract.test.js",
+    "M  tools/matrix-sweep.js",
+    "M  tools/strategy-lab.js",
+    " M trai_brain/mercury-bridge/react-loop.js"
+  ],
+  "concurrent_work_note": "The parent owns public/command-center.html, tools/matrix-sweep.js and tools/strategy-lab.js backtester repair. Those source contents were not read or edited. No staging by this investigator; the staged-path/index change is concurrent parent work. Git observations are sequential read-only snapshots, not an exclusive repository lock.",
+  "source_receipts": [
+    {
+      "path": "core/OgzTpoIntegration.js",
+      "sha256": "3c25f1f3463d0ddac84fa934401bab2b95a69511c01aace2547a6f2160001f35",
+      "line_count": 583,
+      "read_ranges": [
+        [
+          1,
+          100
+        ]
+      ],
+      "matches_every_recorded_read": true,
+      "inspection": "numbered ranges"
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+      "line_count": 3121,
+      "read_ranges": [
+        [
+          1543,
+          1815
+        ],
+        [
+          1816,
+          2255
+        ],
+        [
+          2260,
+          2315
+        ],
+        [
+          2705,
+          2785
+        ],
+        [
+          2815,
+          2880
+        ]
+      ],
+      "matches_every_recorded_read": true,
+      "inspection": "numbered ranges"
+    },
+    {
+      "path": "modules/DonchianBreakout.js",
+      "sha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+      "line_count": 190,
+      "read_ranges": [
+        [
+          1,
+          190
+        ]
+      ],
+      "matches_every_recorded_read": true,
+      "inspection": "numbered ranges"
+    },
+    {
+      "path": "modules/NoWickImbalance.js",
+      "sha256": "d838e1f44cae20a3e98a175bc08c5e95f6b2fa1787e01baa5927c2471bcd341e",
+      "line_count": 632,
+      "read_ranges": [],
+      "matches_every_recorded_read": null,
+      "inspection": "rg search; hash captured at freeze only"
+    },
+    {
+      "path": "modules/OpeningRangeBreakout.js",
+      "sha256": "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042",
+      "line_count": 581,
+      "read_ranges": [
+        [
+          1,
+          226
+        ],
+        [
+          267,
+          514
+        ]
+      ],
+      "matches_every_recorded_read": true,
+      "inspection": "numbered ranges"
+    },
+    {
+      "path": "modules/RSI2MeanReversion.js",
+      "sha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+      "line_count": 191,
+      "read_ranges": [
+        [
+          1,
+          191
+        ]
+      ],
+      "matches_every_recorded_read": true,
+      "inspection": "numbered ranges"
+    },
+    {
+      "path": "modules/TimeSeriesMomentum.js",
+      "sha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+      "line_count": 178,
+      "read_ranges": [
+        [
+          1,
+          178
+        ]
+      ],
+      "matches_every_recorded_read": true,
+      "inspection": "numbered ranges"
+    }
+  ],
+  "observed_numbered_source_drift": false,
+  "artifact_review": {
+    "REPORT.md": {
+      "lines": 84,
+      "words_whitespace_delimited": 2063,
+      "review": "complete reread"
+    },
+    "SOURCE-LOG.md": {
+      "lines": 74,
+      "words_whitespace_delimited": 1347,
+      "review": "complete reread"
+    },
+    "SOURCE-READS.jsonl": {
+      "records": 11,
+      "review": "all records checked against current source identities",
+      "schema_note": "Earlier records use lines/readStart/readEnd; later records use whole_line_count/start/end. Both express whole-file line count and inclusive read range."
+    }
+  },
+  "prohibited_actions_performed": [],
+  "no_peer_strategy_report_before_conclusion": true,
+  "writes_confined_to": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-web-research/candidates",
+  "empirical_status": "No tests, replay, paper trading or runtime validation performed. No candidate return estimate or acceptance threshold invented.",
+  "retained_limitations": [
+    "Selected primary sections/abstracts, not full-paper reads",
+    "External PDF byte hashes not captured; direct URLs/version metadata/retrieval date retained",
+    "Current universe, native/quote historical data availability, broker/account capability and costs not verified",
+    "Downstream sizing/execution/watchlist controls not exhaustively audited; duplicate-control check required before implementation",
+    "Coupled-position ownership and policy unresolved for deferred candidates",
+    "Bounded survey, not exhaustive literature search"
+  ],
+  "freeze_policy": "Do not rewrite originals after independent freeze. Any later correction or comparison must be a separately named addendum."
+}

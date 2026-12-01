@@ -1,0 +1,94 @@
+{
+  "createdAtUtc": "2026-12-01T19:29:27.733650+00:00",
+  "sourceAndCustody": "See MANIFEST.md, both independent freeze records and PARENT-VERIFICATION.json.",
+  "artifacts": [
+    {
+      "path": "ALIGNMENT-VERIFICATION.json",
+      "sha256": "ae1a6f0ee861f31fd9eceafde895b014f750c1f7bf93edc3d9d1ed3980488351",
+      "bytes": 4953
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "7cb378cb24269e96bba57a027fe2abcc6585de6f245dec12f03d42bd9a0d389f",
+      "bytes": 1767
+    },
+    {
+      "path": "PARENT-VERIFICATION.json",
+      "sha256": "0cde53efdfd2baa71c4f831d48baf9ee169084b9b9d263b9392073fdb98500c7",
+      "bytes": 14722
+    },
+    {
+      "path": "README.md",
+      "sha256": "d2de9cd59704b7a4ee8709873c3a92e1cafb3a4a88f5ae830049445cdeed6501",
+      "bytes": 5878
+    },
+    {
+      "path": "candidates/FREEZE.json",
+      "sha256": "c23b4c30cadfbee5b426369f9ec693c3773b6f756047c24ce6e7bc4663d1da53",
+      "bytes": 6190
+    },
+    {
+      "path": "candidates/MANIFEST.sha256",
+      "sha256": "ef07099a526312fb6eb4eb6138535300b340b81ce979cfb8669919501936c52c",
+      "bytes": 319
+    },
+    {
+      "path": "candidates/REPORT.md",
+      "sha256": "e8b2fa645159c97167d7604742ff8f711e1350fa6aa7fba9bf02c43b1f84f47b",
+      "bytes": 17323
+    },
+    {
+      "path": "candidates/SOURCE-LOG.md",
+      "sha256": "06f8d2eb7fe10db5962465951bc4ba23eb4c3c357a9358b14e376d9ce79f24c6",
+      "bytes": 11334
+    },
+    {
+      "path": "candidates/SOURCE-READS.jsonl",
+      "sha256": "658348a78a52f94e8bfecda5aebe1352a81b4fa52b9bda80aa1675554bc211b1",
+      "bytes": 2336
+    },
+    {
+      "path": "htf-amendments/FREEZE.json",
+      "sha256": "d519cf48999117fd7c1085edf1f523ae8e18cedd3a0c0f591e3238a8dea9714d",
+      "bytes": 4421
+    },
+    {
+      "path": "htf-amendments/FREEZE.sha256",
+      "sha256": "54215f147862be605a93301a6d149f1c3cfb89800cf203b3ee4591c7d3be2b4e",
+      "bytes": 583
+    },
+    {
+      "path": "htf-amendments/READ-RECEIPT.md",
+      "sha256": "9ff0877011fd12f51684e301c6b4d926b130ca179c3a323dea70624240ffed20",
+      "bytes": 7162
+    },
+    {
+      "path": "htf-amendments/RECOMMENDATIONS.md",
+      "sha256": "6a1a8b4afd56cf97cf2310a4ac96052a49b1c698d3cd02da231ab0f7638c8d43",
+      "bytes": 8978
+    },
+    {
+      "path": "htf-amendments/REPLAY-REQUIREMENTS.md",
+      "sha256": "f8cf86058a1ce1a16fc94bf28890009cdeedb57b52ffb8e7ce501d7e73f5a2bf",
+      "bytes": 8120
+    },
+    {
+      "path": "htf-amendments/SOURCE-IDENTITY.json",
+      "sha256": "af0e2ec4251ec87785330e3da3ff740a66b9457666e026d92c3f369a0f2a5109",
+      "bytes": 55096
+    },
+    {
+      "path": "htf-amendments/SOURCES.md",
+      "sha256": "6e4fea9d6ea42b94ff5f9de7b7b2bb0ae41f45ae9298373a715df64b03230f2a",
+      "bytes": 12013
+    },
+    {
+      "path": "htf-amendments/STRATEGY-MATRIX.md",
+      "sha256": "0cee2c19dfd7616c568d509c0673d466c82c58b54515b9773826e1a6c92a3b3e",
+      "bytes": 18354
+    }
+  ],
+  "scope": "Research delivery only; no adoption, implementation or walk-stop completion.",
+  "originalsPreserved": true,
+  "activation": "none"
+}

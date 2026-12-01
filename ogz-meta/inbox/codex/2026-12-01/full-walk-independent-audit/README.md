@@ -12,6 +12,10 @@ Trey subsequently authorized a [fresh paired architecture-discovery round](paire
 
 The [entry/exit collection](entry-exit-research/README.md) now preserves 44 earlier documents: October exit-method research and its corrections, recorded partial-exit intent, Fabio entry/orderflow work, selected November Astra entry/strategy/exit reports, and confidence/outcome research. Originals remain untouched. Every copy matches its original bytes; the [catalog](entry-exit-research/CATALOG.json) records source, date, author, classification and checksum. This is a selected historical collection with [explicit gaps](entry-exit-research/EXCLUSIONS-AND-GAPS.md), not current-source or profitability validation. Old proposals and instructions do not become current trading authority.
 
+## Strategy amendment and web research
+
+The [web research guide](strategy-web-research/README.md) links the individually mapped [HTF amendments for all 16 registered strategies](strategy-web-research/htf-amendments/STRATEGY-MATRIX.md) and [seven candidate mechanisms](strategy-web-research/candidates/REPORT.md), including overlap, costs, data, exits and policy constraints. Both independent reports are frozen; the parent checked their evidence and source identities. No universal HTF gate, profitable OGZ amendment or new trading policy is established. Proposed entry, exit, sizing and selection experiments remain distinct and require causal production-module replay before adoption.
+
 ## Source and authority
 
 - Selected branch: `codex/archive-legacy-env`.

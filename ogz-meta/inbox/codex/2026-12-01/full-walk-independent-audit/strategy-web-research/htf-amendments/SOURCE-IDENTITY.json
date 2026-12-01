@@ -1,0 +1,1677 @@
+{
+  "recorded_utc": "2026-12-01T19:19:41.327518+00:00",
+  "repository": "/opt/ogzprime/OGZPMLV2",
+  "branch": "codex/archive-legacy-env",
+  "HEAD": "4aa2876b20080720bdb2ef8a17a5f5ed6cd69a52",
+  "research_release_HEAD": "4aa2876b20080720bdb2ef8a17a5f5ed6cd69a52",
+  "local_upstream_reference": "4aa2876b20080720bdb2ef8a17a5f5ed6cd69a52",
+  "remote_contacted": false,
+  "staged_name_status": [
+    "M\tpublic/command-center.html",
+    "M\ttools/matrix-sweep.js",
+    "M\ttools/strategy-lab.js"
+  ],
+  "tracked_status": [
+    " M CHANGELOG.md",
+    " M config/internals.json",
+    " M config/settings.json",
+    " M core/ExitContractManager.js",
+    " M core/OrderExecutor.js",
+    " M core/StateManager.js",
+    " M core/StrategyOrchestrator.js",
+    " M core/TradingLoop.js",
+    " M core/dto/DecisionLedgerSchema.js",
+    " M foundation/ConfigLoader.js",
+    " M modules/DonchianBreakout.js",
+    " M modules/EMATrendRetest.js",
+    " M modules/PropSafeEMAPullback.js",
+    " M modules/RSI2MeanReversion.js",
+    " M modules/TimeSeriesMomentum.js",
+    " M ogzprime-ssl-server.js",
+    "M  public/command-center.html",
+    " M test/mercury-astra-challenger.test.js",
+    " M test/session-router-fail-safe.test.js",
+    " M test/trade-replay-capture-contract.test.js",
+    "M  tools/matrix-sweep.js",
+    "M  tools/strategy-lab.js",
+    " M trai_brain/mercury-bridge/react-loop.js"
+  ],
+  "prior_inventory_manifest": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/SOURCE-IDENTITY.json",
+  "prior_inventory_manifest_sha256": "978c4f5fe0aae0b51ce8fadc319d72f097a51b44bb3b9331882637cbefc21832",
+  "prior_inventory_source_count": 56,
+  "current_prior_pin_matches": 56,
+  "prior_pin_drift": [],
+  "additional_source_count": 2,
+  "source_count": 58,
+  "own_prior_matrix_reread": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/STRATEGY-MATRIX.md",
+    "line_ranges": [
+      [
+        1,
+        61
+      ]
+    ],
+    "sha256": "c365418eef011a59956b014936799af1992a1aa6836bf40e51191d29ec19e54a"
+  },
+  "selected_confirmation_configuration": {
+    "launchProfiles": {
+      "production": {
+        "mode": "paper",
+        "confluence": {
+          "mtfBooster": {
+            "enabled": true,
+            "minScore": 0.3,
+            "minConfidence": 0.45,
+            "strengthMultiplier": 0.2,
+            "maxMultiplier": 1.15,
+            "conflictMultiplier": 0.88,
+            "penalizeConflicts": true
+          },
+          "strategyMtf": {
+            "enabled": true
+          },
+          "mtfService": {
+            "minReadyTimeframes": 2,
+            "weights": {
+              "1m": 0.05,
+              "5m": 0.08,
+              "15m": 0.1,
+              "30m": 0.1,
+              "1h": 0.15,
+              "4h": 0.17,
+              "1d": 0.15
+            }
+          }
+        }
+      },
+      "paper": {
+        "mode": "paper",
+        "confluence": {
+          "mtfBooster": {
+            "enabled": true,
+            "minScore": 0.3,
+            "minConfidence": 0.45,
+            "strengthMultiplier": 0.2,
+            "maxMultiplier": 1.15,
+            "conflictMultiplier": 0.88,
+            "penalizeConflicts": true
+          },
+          "strategyMtf": {
+            "enabled": true
+          },
+          "mtfService": {
+            "minReadyTimeframes": 2,
+            "weights": {
+              "1m": 0.05,
+              "5m": 0.08,
+              "15m": 0.1,
+              "30m": 0.1,
+              "1h": 0.15,
+              "4h": 0.17,
+              "1d": 0.15
+            }
+          }
+        }
+      },
+      "backtest-all": {
+        "mode": "backtest",
+        "confluence": {
+          "mtfBooster": {
+            "enabled": true,
+            "minScore": 0.3,
+            "minConfidence": 0.45,
+            "strengthMultiplier": 0.2,
+            "maxMultiplier": 1.15,
+            "conflictMultiplier": 0.88,
+            "penalizeConflicts": true
+          },
+          "strategyMtf": {
+            "enabled": true
+          },
+          "mtfService": {
+            "minReadyTimeframes": 2,
+            "weights": {
+              "1m": 0.05,
+              "5m": 0.08,
+              "15m": 0.1,
+              "30m": 0.1,
+              "1h": 0.15,
+              "4h": 0.17,
+              "1d": 0.15
+            }
+          }
+        }
+      },
+      "backtest-masr": {
+        "mode": "backtest",
+        "confluence": {
+          "mtfBooster": {
+            "enabled": true,
+            "minScore": 0.3,
+            "minConfidence": 0.45,
+            "strengthMultiplier": 0.2,
+            "maxMultiplier": 1.15,
+            "conflictMultiplier": 0.88,
+            "penalizeConflicts": true
+          },
+          "strategyMtf": {
+            "enabled": true
+          },
+          "mtfService": {
+            "minReadyTimeframes": 2,
+            "weights": {
+              "1m": 0.05,
+              "5m": 0.08,
+              "15m": 0.1,
+              "30m": 0.1,
+              "1h": 0.15,
+              "4h": 0.17,
+              "1d": 0.15
+            }
+          }
+        }
+      },
+      "backtest-rsi": {
+        "mode": "backtest",
+        "confluence": {
+          "mtfBooster": {
+            "enabled": true,
+            "minScore": 0.3,
+            "minConfidence": 0.45,
+            "strengthMultiplier": 0.2,
+            "maxMultiplier": 1.15,
+            "conflictMultiplier": 0.88,
+            "penalizeConflicts": true
+          },
+          "strategyMtf": {
+            "enabled": true
+          },
+          "mtfService": {
+            "minReadyTimeframes": 2,
+            "weights": {
+              "1m": 0.05,
+              "5m": 0.08,
+              "15m": 0.1,
+              "30m": 0.1,
+              "1h": 0.15,
+              "4h": 0.17,
+              "1d": 0.15
+            }
+          }
+        }
+      },
+      "backtest-ttp-5k-max": {
+        "mode": "backtest",
+        "confluence": {
+          "mtfBooster": {
+            "enabled": true,
+            "minScore": 0.3,
+            "minConfidence": 0.45,
+            "strengthMultiplier": 0.2,
+            "maxMultiplier": 1.15,
+            "conflictMultiplier": 0.88,
+            "penalizeConflicts": true
+          },
+          "strategyMtf": {
+            "enabled": true
+          },
+          "mtfService": {
+            "minReadyTimeframes": 2,
+            "weights": {
+              "1m": 0.05,
+              "5m": 0.08,
+              "15m": 0.1,
+              "30m": 0.1,
+              "1h": 0.15,
+              "4h": 0.17,
+              "1d": 0.15
+            }
+          }
+        }
+      },
+      "backtest-trey-spec": {
+        "mode": "backtest",
+        "confluence": {
+          "mtfBooster": {
+            "enabled": true,
+            "minScore": 0.3,
+            "minConfidence": 0.45,
+            "strengthMultiplier": 0.2,
+            "maxMultiplier": 1.15,
+            "conflictMultiplier": 0.88,
+            "penalizeConflicts": true
+          },
+          "strategyMtf": {
+            "enabled": true
+          },
+          "mtfService": {
+            "minReadyTimeframes": 2,
+            "weights": {
+              "1m": 0.05,
+              "5m": 0.08,
+              "15m": 0.1,
+              "30m": 0.1,
+              "1h": 0.15,
+              "4h": 0.17,
+              "1d": 0.15
+            }
+          }
+        }
+      }
+    },
+    "strategies_confluenceBoost": {
+      "MADynamicSR": {
+        "enabled": false,
+        "weight": 0
+      },
+      "EMASMACrossover": {
+        "enabled": false,
+        "weight": 0
+      },
+      "LiquiditySweep": {
+        "enabled": false,
+        "weight": 0
+      },
+      "RSI": {
+        "enabled": false,
+        "weight": 0
+      },
+      "VolumeProfile": null,
+      "BreakRetest": {
+        "enabled": false,
+        "weight": 0
+      },
+      "CandlePattern": {
+        "enabled": false,
+        "weight": 0
+      },
+      "MarketRegime": {
+        "enabled": false,
+        "weight": 0
+      },
+      "SmartMoneySweep": {
+        "enabled": false,
+        "weight": 0
+      },
+      "OpeningRangeBreakout": {
+        "enabled": false,
+        "weight": 0
+      },
+      "DonchianBreakout": {
+        "enabled": false,
+        "weight": 0
+      },
+      "OGZTPO": {
+        "enabled": false,
+        "weight": 0
+      },
+      "NoWickImbalance": {
+        "enabled": false,
+        "weight": 0
+      },
+      "PropSafeEMAPullback": {
+        "enabled": false,
+        "weight": 0
+      },
+      "EMATrendRetest": {
+        "enabled": false,
+        "weight": 0
+      },
+      "RSI2MeanReversion": {
+        "enabled": false,
+        "weight": 0
+      },
+      "TimeSeriesMomentum": {
+        "enabled": false,
+        "weight": 0
+      }
+    }
+  },
+  "runtime_or_provider_state_inspected": false,
+  "trading_modules_imported": false,
+  "tests_or_replays_run": false,
+  "git_mutation_performed": false,
+  "parent_repair_content_excluded": [
+    "public/command-center.html",
+    "tools/matrix-sweep.js",
+    "tools/strategy-lab.js"
+  ],
+  "sources": [
+    {
+      "path": "config/internals.json",
+      "sha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "line_count": 2939,
+      "prior_inventory_sha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          110
+        ],
+        [
+          1205,
+          1240
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [
+        {
+          "utc": "2026-12-01T17:14:43.822569+00:00",
+          "selected_json_fields": [
+            "strategies.DonchianBreakout",
+            "strategies.TimeSeriesMomentum",
+            "strategies.RSI2MeanReversion",
+            "strategies.PropSafeEMAPullback",
+            "strategies.EMATrendRetest",
+            "strategies.NoWickImbalance",
+            "strategies.SmartMoneySweep",
+            "strategies.LiquiditySweep"
+          ],
+          "method": "selected JSON fields displayed; not full line read"
+        }
+      ],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [
+        "orchestrator (complete subobject)",
+        "multiTimeframe (complete subobject)"
+      ],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae",
+      "line_count": 3948,
+      "prior_inventory_sha256": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          3152,
+          3760
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [
+        {
+          "method": "partial JSON selection",
+          "json_paths": [
+            "confidence",
+            "launchProfiles.*.execution/pipeline/strategies/strategyBehavior/risk/positionSizing/confidence/filters",
+            "positionSizing",
+            "regimeBoosts",
+            "volumeProfileBoosts",
+            "exitContracts.* selected fields: stopType,stopLossPercent,takeProfitPercent,trailType,trailingStopPercent,trailingActivation,maxHoldMode,maxHoldTimeMinutes,tpMode,atrPeriod,partialExit,invalidationConditions,minConfidence,atrMinPercent,rsiExitLong,profitManagement,timeframes"
+          ],
+          "read_lines": null
+        },
+        {
+          "utc": "2026-12-01T17:04:33.239431+00:00",
+          "method": "JSON selected fields displayed; not full file read",
+          "fields": [
+            "confidence",
+            "positionSizing",
+            "entryLogic",
+            "orchestrator",
+            "execution",
+            "strategyBehavior",
+            "features",
+            "launchProfiles.*.mode/confidence/strategies/confluence/strategyBehavior"
+          ]
+        },
+        {
+          "utc": "2026-12-01T17:14:43.817926+00:00",
+          "selected_json_fields": [
+            "strategies.DonchianBreakout",
+            "strategies.TimeSeriesMomentum",
+            "strategies.RSI2MeanReversion",
+            "strategies.PropSafeEMAPullback",
+            "strategies.EMATrendRetest",
+            "strategies.NoWickImbalance",
+            "strategies.SmartMoneySweep",
+            "strategies.LiquiditySweep"
+          ],
+          "method": "selected JSON fields displayed; not full line read"
+        }
+      ],
+      "fresh_line_ranges": [
+        [
+          3230,
+          3318
+        ],
+        [
+          3350,
+          3395
+        ],
+        [
+          3560,
+          3588
+        ]
+      ],
+      "fresh_unique_line_count": 164,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [
+        "orchestrator (complete subobject)",
+        "strategies.*.confluenceBoost",
+        "launchProfiles object-valued entries: mode, confluence, strategies, pipeline",
+        "launchProfiles.defaultProfile"
+      ],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "sha256": "2d9ee034496f7bc571f0f2f9f876c068e3207650e722e94e6d38c8564d3ec24f",
+      "line_count": 742,
+      "prior_inventory_sha256": "2d9ee034496f7bc571f0f2f9f876c068e3207650e722e94e6d38c8564d3ec24f",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          305,
+          485
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "core/CandlePatternDetector.js",
+      "sha256": "ccabedf2e3f2f744137a9bc0c2da14b2a3b6fedf10a92cff3a6151326f7914a8",
+      "line_count": 599,
+      "prior_inventory_sha256": "ccabedf2e3f2f744137a9bc0c2da14b2a3b6fedf10a92cff3a6151326f7914a8",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          599
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "core/CandleProcessor.js",
+      "sha256": "ee750ecee3ea9bffea57687ba3470a9c9b336b4677c2fc7ffda0cab39f88ddd9",
+      "line_count": 1266,
+      "prior_inventory_sha256": "ee750ecee3ea9bffea57687ba3470a9c9b336b4677c2fc7ffda0cab39f88ddd9",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          456,
+          601
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "core/CandleStore.js",
+      "sha256": "4dfcd6b8af14c02f2f7c95e5967f5d6bd327f751b86a1b1c42923ec65e7cdfe0",
+      "line_count": 363,
+      "prior_inventory_sha256": "4dfcd6b8af14c02f2f7c95e5967f5d6bd327f751b86a1b1c42923ec65e7cdfe0",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          103
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "core/DecisionLedgerLogger.js",
+      "sha256": "367aa42bc0d6f2be49129b61190e446fe6b7ef806c8f6175227d36d6d0476fb1",
+      "line_count": 134,
+      "prior_inventory_sha256": "367aa42bc0d6f2be49129b61190e446fe6b7ef806c8f6175227d36d6d0476fb1",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          134
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "core/EnhancedPatternRecognition.js",
+      "sha256": "3358f596a02c93fd2f468c5160e44493d2db38013e3f0f1d77c8e4bf5bfb9d39",
+      "line_count": 786,
+      "prior_inventory_sha256": "3358f596a02c93fd2f468c5160e44493d2db38013e3f0f1d77c8e4bf5bfb9d39",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          378,
+          720
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "core/ExitContractManager.js",
+      "sha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+      "line_count": 1111,
+      "prior_inventory_sha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          1111
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "core/FeeModel.js",
+      "sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "line_count": 174,
+      "prior_inventory_sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          174
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "core/MarketRegimeDetector.js",
+      "sha256": "7e6bb22acd5f9afd75a11d72561d108a04eadfe0865aeca0adc197aafa9bc7ab",
+      "line_count": 797,
+      "prior_inventory_sha256": "7e6bb22acd5f9afd75a11d72561d108a04eadfe0865aeca0adc197aafa9bc7ab",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          35,
+          151
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "core/OgzTpoIntegration.js",
+      "sha256": "3c25f1f3463d0ddac84fa934401bab2b95a69511c01aace2547a6f2160001f35",
+      "line_count": 583,
+      "prior_inventory_sha256": "3c25f1f3463d0ddac84fa934401bab2b95a69511c01aace2547a6f2160001f35",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          583
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "599cc7a3badbff5c700a2be649cd1ae52b28f9119da579582326b70ff38a7e4b",
+      "line_count": 5839,
+      "prior_inventory_sha256": "599cc7a3badbff5c700a2be649cd1ae52b28f9119da579582326b70ff38a7e4b",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          287
+        ],
+        [
+          1129,
+          1230
+        ],
+        [
+          1427,
+          1573
+        ],
+        [
+          1769,
+          5839
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "core/PolicyBuilder.js",
+      "sha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+      "line_count": 574,
+      "prior_inventory_sha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          574
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "core/PositionSizer.js",
+      "sha256": "e98e07537ffcf3d857871f6aff518eddd0d06c071d979620afa8a609a5dffcba",
+      "line_count": 188,
+      "prior_inventory_sha256": "e98e07537ffcf3d857871f6aff518eddd0d06c071d979620afa8a609a5dffcba",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          188
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "core/ProfitExitPlanner.js",
+      "sha256": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3",
+      "line_count": 338,
+      "prior_inventory_sha256": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          338
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "core/RegimeDetector.js",
+      "sha256": "f719e946821e818fbe40c2f20eaf7dda42e8bc15e6b68c664574d93f78835a48",
+      "line_count": 311,
+      "prior_inventory_sha256": "f719e946821e818fbe40c2f20eaf7dda42e8bc15e6b68c664574d93f78835a48",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          311
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "core/StateManager.js",
+      "sha256": "94d1c878d1f1dc1e72f4474b344428faf405ac130aa88bb2022818b485a1fd28",
+      "line_count": 5116,
+      "prior_inventory_sha256": "94d1c878d1f1dc1e72f4474b344428faf405ac130aa88bb2022818b485a1fd28",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          454,
+          521
+        ],
+        [
+          698,
+          925
+        ],
+        [
+          1175,
+          1525
+        ],
+        [
+          3054,
+          3912
+        ],
+        [
+          4222,
+          4655
+        ],
+        [
+          4851,
+          4965
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+      "line_count": 3121,
+      "prior_inventory_sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          3121
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [
+        [
+          343,
+          368
+        ],
+        [
+          992,
+          1073
+        ],
+        [
+          1195,
+          1504
+        ],
+        [
+          1543,
+          1564
+        ],
+        [
+          1678,
+          1698
+        ],
+        [
+          1738,
+          1758
+        ],
+        [
+          1788,
+          1849
+        ],
+        [
+          1860,
+          1911
+        ],
+        [
+          1965,
+          1978
+        ],
+        [
+          2210,
+          2265
+        ],
+        [
+          2350,
+          2471
+        ],
+        [
+          2780,
+          2805
+        ]
+      ],
+      "fresh_unique_line_count": 814,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "core/SymbolTradingContext.js",
+      "sha256": "b51a97564d335c1d1687f58de52abeadf80603ecc93def6f9d4792c7c73e117f",
+      "line_count": 135,
+      "prior_inventory_sha256": "b51a97564d335c1d1687f58de52abeadf80603ecc93def6f9d4792c7c73e117f",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          35,
+          135
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "core/TimeframeEngine.js",
+      "sha256": "43ce0bdd3f71d107105436ceee6f42fe61194ff40a237e0cd631f71fb99f52af",
+      "line_count": 421,
+      "prior_inventory_sha256": null,
+      "matches_prior_inventory": null,
+      "prior_inventory_actual_line_ranges": null,
+      "prior_inventory_selected_field_reads": null,
+      "fresh_line_ranges": [
+        [
+          1,
+          130
+        ],
+        [
+          280,
+          365
+        ]
+      ],
+      "fresh_unique_line_count": 216,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Additional confirmation/timing source; no prior inventory hash exists for comparison."
+    },
+    {
+      "path": "core/TradeJournal.js",
+      "sha256": "b44734bdbc0db3f415c8a6da94b2472e03fa87f413bd3eeacdb21a79e7c51e97",
+      "line_count": 1512,
+      "prior_inventory_sha256": "b44734bdbc0db3f415c8a6da94b2472e03fa87f413bd3eeacdb21a79e7c51e97",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          847,
+          1013
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "core/TradeJournalBridge.js",
+      "sha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+      "line_count": 1767,
+      "prior_inventory_sha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          732,
+          789
+        ],
+        [
+          1009,
+          1153
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "sha256": "b22380af3e28e1085a9dd490bed9fd6f201b46adb778408e2b312f806e98d200",
+      "line_count": 2312,
+      "prior_inventory_sha256": "b22380af3e28e1085a9dd490bed9fd6f201b46adb778408e2b312f806e98d200",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          2312
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [
+        [
+          977,
+          1049
+        ],
+        [
+          1307,
+          1380
+        ]
+      ],
+      "fresh_unique_line_count": 147,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "sha256": "5cb8fd7cf79f3f2b7b47872f21fb733ab5dc769f78dc540518794c26d1017fb5",
+      "line_count": 1229,
+      "prior_inventory_sha256": "5cb8fd7cf79f3f2b7b47872f21fb733ab5dc769f78dc540518794c26d1017fb5",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          205,
+          475
+        ],
+        [
+          1047,
+          1096
+        ],
+        [
+          1122,
+          1158
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "core/exit/BreakEvenManager.js",
+      "sha256": "f2dbe9294f5b8d7d0c6d3e6eba35af76f4e825f344fbe5cd8da7dc87ebbb72b7",
+      "line_count": 90,
+      "prior_inventory_sha256": "f2dbe9294f5b8d7d0c6d3e6eba35af76f4e825f344fbe5cd8da7dc87ebbb72b7",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          90
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "core/exit/MaxHoldChecker.js",
+      "sha256": "84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b",
+      "line_count": 55,
+      "prior_inventory_sha256": "84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          55
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "core/exit/StopLossChecker.js",
+      "sha256": "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d",
+      "line_count": 86,
+      "prior_inventory_sha256": "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          86
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "core/exit/TakeProfitChecker.js",
+      "sha256": "cf599d44caf1f985409857a3a2d7671640a1607861e5f3a3cc617777683fbf6b",
+      "line_count": 38,
+      "prior_inventory_sha256": "cf599d44caf1f985409857a3a2d7671640a1607861e5f3a3cc617777683fbf6b",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          38
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "line_count": 4658,
+      "prior_inventory_sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          2090,
+          2365
+        ],
+        [
+          2498,
+          2580
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [
+        [
+          1090,
+          1165
+        ]
+      ],
+      "fresh_unique_line_count": 76,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "modules/BreakAndRetest.js",
+      "sha256": "7fdc3f2144be8ae34de5cad9e640a0222486f52118a613221912eca23fdf7fb0",
+      "line_count": 664,
+      "prior_inventory_sha256": "7fdc3f2144be8ae34de5cad9e640a0222486f52118a613221912eca23fdf7fb0",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          664
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "modules/DonchianBreakout.js",
+      "sha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+      "line_count": 190,
+      "prior_inventory_sha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          190
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "modules/EMASMACrossoverSignal.js",
+      "sha256": "1165fea5ed6b505b518c10be20752418d6bf4373eb1fdf39c73e1575ce7fddc0",
+      "line_count": 651,
+      "prior_inventory_sha256": "1165fea5ed6b505b518c10be20752418d6bf4373eb1fdf39c73e1575ce7fddc0",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          651
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "modules/EMATrendRetest.js",
+      "sha256": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3",
+      "line_count": 348,
+      "prior_inventory_sha256": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          348
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "modules/FairValueGapDetector.js",
+      "sha256": "c59c640bbedc6fa1d7ea1ac67c01dfa4e31f0edea957221cdca094a2fe8ee6bd",
+      "line_count": 233,
+      "prior_inventory_sha256": "c59c640bbedc6fa1d7ea1ac67c01dfa4e31f0edea957221cdca094a2fe8ee6bd",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          233
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "modules/LiquiditySweepDetector.js",
+      "sha256": "91f353ccd60991a2e943d434f9fdc7ef4cd2070d9f4bad7998b9b32474df5f40",
+      "line_count": 553,
+      "prior_inventory_sha256": "91f353ccd60991a2e943d434f9fdc7ef4cd2070d9f4bad7998b9b32474df5f40",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          553
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "modules/MADynamicSR.js",
+      "sha256": "3ffcd8c3eb4b06520f2567848b42bdd9d50cc4d8852bcf0230e8519d354cee1a",
+      "line_count": 1171,
+      "prior_inventory_sha256": "3ffcd8c3eb4b06520f2567848b42bdd9d50cc4d8852bcf0230e8519d354cee1a",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          1171
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "modules/MultiTimeframeAdapter.js",
+      "sha256": "18fb966ad5e34782e24e7bc86e9b020f5a7cc647f2937ef57ec6c54a00f36e0a",
+      "line_count": 519,
+      "prior_inventory_sha256": null,
+      "matches_prior_inventory": null,
+      "prior_inventory_actual_line_ranges": null,
+      "prior_inventory_selected_field_reads": null,
+      "fresh_line_ranges": [
+        [
+          1,
+          519
+        ]
+      ],
+      "fresh_unique_line_count": 519,
+      "fresh_full_line_read": true,
+      "fresh_selected_field_reads": [],
+      "note": "Additional confirmation/timing source; no prior inventory hash exists for comparison."
+    },
+    {
+      "path": "modules/NoWickImbalance.js",
+      "sha256": "d838e1f44cae20a3e98a175bc08c5e95f6b2fa1787e01baa5927c2471bcd341e",
+      "line_count": 632,
+      "prior_inventory_sha256": "d838e1f44cae20a3e98a175bc08c5e95f6b2fa1787e01baa5927c2471bcd341e",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          632
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "modules/OpeningRangeBreakout.js",
+      "sha256": "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042",
+      "line_count": 581,
+      "prior_inventory_sha256": "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          581
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "modules/PropSafeEMAPullback.js",
+      "sha256": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1",
+      "line_count": 365,
+      "prior_inventory_sha256": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          365
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "modules/RSI2MeanReversion.js",
+      "sha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+      "line_count": 191,
+      "prior_inventory_sha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          191
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "modules/SmartMoneySweep.js",
+      "sha256": "777dfbd28beaebd5a88286e0173f227804554bbf232f6d81d35084819f2bca7e",
+      "line_count": 1052,
+      "prior_inventory_sha256": "777dfbd28beaebd5a88286e0173f227804554bbf232f6d81d35084819f2bca7e",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          1052
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [
+        [
+          579,
+          617
+        ]
+      ],
+      "fresh_unique_line_count": 39,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "modules/TimeSeriesMomentum.js",
+      "sha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+      "line_count": 178,
+      "prior_inventory_sha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          178
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "package.json",
+      "sha256": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d",
+      "line_count": 85,
+      "prior_inventory_sha256": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          85
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "pine-transpiler/core/PineStrategyBridge.js",
+      "sha256": "f3cee47a117158d2840b1e7601aff85c0cbb32c59ecdd429bdcc5670d98e33a6",
+      "line_count": 174,
+      "prior_inventory_sha256": "f3cee47a117158d2840b1e7601aff85c0cbb32c59ecdd429bdcc5670d98e33a6",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          174
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "pine-transpiler/corpus/10-macd-strategy.pine",
+      "sha256": "081bd6e43c5424c0652af615b5bed2d2e3011121d21fbf224e460e2686db04b7",
+      "line_count": 13,
+      "prior_inventory_sha256": "081bd6e43c5424c0652af615b5bed2d2e3011121d21fbf224e460e2686db04b7",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          13
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "pine-transpiler/corpus/18-supertrend-strategy.pine",
+      "sha256": "b3b34859493456dbd754dd26c3aa7d023fae151443a2d9f6a6dc5f46963c904f",
+      "line_count": 56,
+      "prior_inventory_sha256": "b3b34859493456dbd754dd26c3aa7d023fae151443a2d9f6a6dc5f46963c904f",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          56
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "pine-transpiler/corpus/20-rsi-strategy.pine",
+      "sha256": "60f6938005d5f7528562a88312b6235490de192d5543af4a2eb15075610b5c76",
+      "line_count": 99,
+      "prior_inventory_sha256": "60f6938005d5f7528562a88312b6235490de192d5543af4a2eb15075610b5c76",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          99
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "pine-transpiler/corpus/22-bollinger-bands-strategy.pine",
+      "sha256": "cd54ba9036321a7a05c49cb8c1406b3c7b2323f62ef824e90f9a0455ea7b9cef",
+      "line_count": 20,
+      "prior_inventory_sha256": "cd54ba9036321a7a05c49cb8c1406b3c7b2323f62ef824e90f9a0455ea7b9cef",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          20
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "pine-transpiler/corpus/25-parabolic-sar-strategy.pine",
+      "sha256": "f965bd25f0f667ba7b0f3140414c52c2207e3c0a6d7682bd7345ebe577431013",
+      "line_count": 55,
+      "prior_inventory_sha256": "f965bd25f0f667ba7b0f3140414c52c2207e3c0a6d7682bd7345ebe577431013",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          55
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "pine-transpiler/modules/SmartMoneySweep-v4.js",
+      "sha256": "37d840c7f199293d190cde43f10e40462ce34d4cca69e72dd36bd3eead3087dd",
+      "line_count": 730,
+      "prior_inventory_sha256": "37d840c7f199293d190cde43f10e40462ce34d4cca69e72dd36bd3eead3087dd",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          730
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "public/js/panels/confidence-heatbar.js",
+      "sha256": "9cf6137f810bebab5413cfc61b11162ba1427ec6dcfa8d4e3333640c53fb9d4f",
+      "line_count": 383,
+      "prior_inventory_sha256": "9cf6137f810bebab5413cfc61b11162ba1427ec6dcfa8d4e3333640c53fb9d4f",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          36,
+          150
+        ],
+        [
+          280,
+          358
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "public/js/panels/live-report.js",
+      "sha256": "7d6e930c37d439ada3f25c5ca2c96ef917673178abbf1aafce7578ba42f9d242",
+      "line_count": 1219,
+      "prior_inventory_sha256": "7d6e930c37d439ada3f25c5ca2c96ef917673178abbf1aafce7578ba42f9d242",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          960,
+          1017
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "run-empire-v2.js",
+      "sha256": "d8b46386f3963305367b032e5eeb24c60e2fb4c3fb8bdc7c04b96e2e3948c437",
+      "line_count": 4054,
+      "prior_inventory_sha256": "d8b46386f3963305367b032e5eeb24c60e2fb4c3fb8bdc7c04b96e2e3948c437",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          943,
+          1063
+        ],
+        [
+          1834,
+          1972
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "scripts/test-isolated.py",
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "line_count": 114,
+      "prior_inventory_sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          114
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "src/indicators/ogzTwoPoleOscillator.js",
+      "sha256": "a0e62233882e4a24c475e0ac6767871591fd1f18459edd8098b29da410734906",
+      "line_count": 354,
+      "prior_inventory_sha256": "a0e62233882e4a24c475e0ac6767871591fd1f18459edd8098b29da410734906",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          1,
+          354
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [
+        [
+          1,
+          75
+        ]
+      ],
+      "fresh_unique_line_count": 75,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    },
+    {
+      "path": "tools/strategy-parity.js",
+      "sha256": "59db5f1e200fcfb620bed76fe84b8e7a17695fa4b55ad3067822cab90bec158a",
+      "line_count": 240,
+      "prior_inventory_sha256": "59db5f1e200fcfb620bed76fe84b8e7a17695fa4b55ad3067822cab90bec158a",
+      "matches_prior_inventory": true,
+      "prior_inventory_actual_line_ranges": [
+        [
+          108,
+          153
+        ]
+      ],
+      "prior_inventory_selected_field_reads": [],
+      "fresh_line_ranges": [],
+      "fresh_unique_line_count": 0,
+      "fresh_full_line_read": false,
+      "fresh_selected_field_reads": [],
+      "note": "Prior coverage is reused explicitly; a matching hash is not a fresh full semantic read."
+    }
+  ],
+  "staged_status_note": "The observed three staged files belong to the parent's separate repair. This researcher did not stage or inspect their contents.",
+  "registered_strategy_names": [
+    "EMASMACrossover",
+    "MADynamicSR",
+    "LiquiditySweep",
+    "BreakRetest",
+    "RSI",
+    "CandlePattern",
+    "MarketRegime",
+    "OGZTPO",
+    "OpeningRangeBreakout",
+    "SmartMoneySweep",
+    "NoWickImbalance",
+    "DonchianBreakout",
+    "PropSafeEMAPullback",
+    "EMATrendRetest",
+    "RSI2MeanReversion",
+    "TimeSeriesMomentum"
+  ],
+  "configuration_only_context_section": "VolumeProfile is included in the selected settings-object snapshot but is not a seventeenth registered built-in."
+}

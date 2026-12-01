@@ -1,0 +1,117 @@
+{
+  "frozen_utc": "2026-12-01T19:22:30.935230+00:00",
+  "status": "Independent research frozen before any candidate-researcher proposal comparison",
+  "repository": "/opt/ogzprime/OGZPMLV2",
+  "lane": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-web-research/htf-amendments",
+  "branch": "codex/archive-legacy-env",
+  "HEAD_at_freeze": "4aa2876b20080720bdb2ef8a17a5f5ed6cd69a52",
+  "local_upstream_at_freeze": "4aa2876b20080720bdb2ef8a17a5f5ed6cd69a52",
+  "remote_contacted": false,
+  "staged_name_status_at_freeze": [
+    "M\tpublic/command-center.html",
+    "M\ttools/matrix-sweep.js",
+    "M\ttools/strategy-lab.js"
+  ],
+  "staged_ownership_note": "The parent owns the separately authorized repair. This researcher made no index mutation and did not inspect repair contents.",
+  "tracked_status_at_freeze": [
+    " M CHANGELOG.md",
+    " M config/internals.json",
+    " M config/settings.json",
+    " M core/ExitContractManager.js",
+    " M core/OrderExecutor.js",
+    " M core/StateManager.js",
+    " M core/StrategyOrchestrator.js",
+    " M core/TradingLoop.js",
+    " M core/dto/DecisionLedgerSchema.js",
+    " M foundation/ConfigLoader.js",
+    " M modules/DonchianBreakout.js",
+    " M modules/EMATrendRetest.js",
+    " M modules/PropSafeEMAPullback.js",
+    " M modules/RSI2MeanReversion.js",
+    " M modules/TimeSeriesMomentum.js",
+    " M ogzprime-ssl-server.js",
+    "M  public/command-center.html",
+    " M test/mercury-astra-challenger.test.js",
+    " M test/session-router-fail-safe.test.js",
+    " M test/trade-replay-capture-contract.test.js",
+    "M  tools/matrix-sweep.js",
+    "M  tools/strategy-lab.js",
+    " M trai_brain/mercury-bridge/react-loop.js"
+  ],
+  "registered_strategies_covered": [
+    "EMASMACrossover",
+    "MADynamicSR",
+    "LiquiditySweep",
+    "BreakRetest",
+    "RSI",
+    "CandlePattern",
+    "MarketRegime",
+    "OGZTPO",
+    "OpeningRangeBreakout",
+    "SmartMoneySweep",
+    "NoWickImbalance",
+    "DonchianBreakout",
+    "PropSafeEMAPullback",
+    "EMATrendRetest",
+    "RSI2MeanReversion",
+    "TimeSeriesMomentum"
+  ],
+  "source_identity": "SOURCE-IDENTITY.json",
+  "source_pin_count": 58,
+  "reused_prior_pins_verified_unchanged": 56,
+  "source_drift_at_freeze": [],
+  "document_integrity": {
+    "local_citations_checked": 54,
+    "matrix_rows_checked": 16,
+    "planned_manifest_links_resolve_when_this_freeze_pair_is_created": true,
+    "application_tests_or_replays": false
+  },
+  "independent_conclusion": "No universal HTF gate is established. Compare family-specific causal context and separately specified exit behavior against unchanged current behavior after costs. The packet establishes no OGZ profitability, chosen new threshold or production policy.",
+  "material_gaps": [
+    "No OGZ feature-on/off empirical comparison was executed.",
+    "Exact current strategy composites generally lack directly matching literature validation.",
+    "Abstract-limited and inaccessible full methods are explicitly marked.",
+    "Native closed-bar availability, latency/revision behavior and live execution were not proved.",
+    "Known lifecycle, history and session limitations remain explicit baseline confounders."
+  ],
+  "prohibited_actions_performed": false,
+  "artifacts": [
+    {
+      "path": "READ-RECEIPT.md",
+      "sha256": "9ff0877011fd12f51684e301c6b4d926b130ca179c3a323dea70624240ffed20",
+      "bytes": 7162,
+      "lines": 27
+    },
+    {
+      "path": "RECOMMENDATIONS.md",
+      "sha256": "6a1a8b4afd56cf97cf2310a4ac96052a49b1c698d3cd02da231ab0f7638c8d43",
+      "bytes": 8978,
+      "lines": 23
+    },
+    {
+      "path": "REPLAY-REQUIREMENTS.md",
+      "sha256": "f8cf86058a1ce1a16fc94bf28890009cdeedb57b52ffb8e7ce501d7e73f5a2bf",
+      "bytes": 8120,
+      "lines": 28
+    },
+    {
+      "path": "SOURCE-IDENTITY.json",
+      "sha256": "af0e2ec4251ec87785330e3da3ff740a66b9457666e026d92c3f369a0f2a5109",
+      "bytes": 55096,
+      "lines": 1677
+    },
+    {
+      "path": "SOURCES.md",
+      "sha256": "6e4fea9d6ea42b94ff5f9de7b7b2bb0ae41f45ae9298373a715df64b03230f2a",
+      "bytes": 12013,
+      "lines": 37
+    },
+    {
+      "path": "STRATEGY-MATRIX.md",
+      "sha256": "0cee2c19dfd7616c568d509c0673d466c82c58b54515b9773826e1a6c92a3b3e",
+      "bytes": 18354,
+      "lines": 26
+    }
+  ],
+  "checksum_format": "FREEZE.sha256 hashes the six content artifacts and FREEZE.json; the checksum file does not hash itself."
+}

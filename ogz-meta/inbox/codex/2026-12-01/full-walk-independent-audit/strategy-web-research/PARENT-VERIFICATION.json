@@ -1,0 +1,416 @@
+{
+  "checkedAtUtc": "2026-12-01T19:29:27.732711+00:00",
+  "frozenManifests": {
+    "candidates/MANIFEST.sha256": {
+      "sha256": "ef07099a526312fb6eb4eb6138535300b340b81ce979cfb8669919501936c52c",
+      "verifiedArtifacts": [
+        {
+          "path": "candidates/REPORT.md",
+          "sha256": "e8b2fa645159c97167d7604742ff8f711e1350fa6aa7fba9bf02c43b1f84f47b"
+        },
+        {
+          "path": "candidates/SOURCE-LOG.md",
+          "sha256": "06f8d2eb7fe10db5962465951bc4ba23eb4c3c357a9358b14e376d9ce79f24c6"
+        },
+        {
+          "path": "candidates/SOURCE-READS.jsonl",
+          "sha256": "658348a78a52f94e8bfecda5aebe1352a81b4fa52b9bda80aa1675554bc211b1"
+        },
+        {
+          "path": "candidates/FREEZE.json",
+          "sha256": "c23b4c30cadfbee5b426369f9ec693c3773b6f756047c24ce6e7bc4663d1da53"
+        }
+      ]
+    },
+    "htf-amendments/FREEZE.sha256": {
+      "sha256": "54215f147862be605a93301a6d149f1c3cfb89800cf203b3ee4591c7d3be2b4e",
+      "verifiedArtifacts": [
+        {
+          "path": "htf-amendments/READ-RECEIPT.md",
+          "sha256": "9ff0877011fd12f51684e301c6b4d926b130ca179c3a323dea70624240ffed20"
+        },
+        {
+          "path": "htf-amendments/RECOMMENDATIONS.md",
+          "sha256": "6a1a8b4afd56cf97cf2310a4ac96052a49b1c698d3cd02da231ab0f7638c8d43"
+        },
+        {
+          "path": "htf-amendments/REPLAY-REQUIREMENTS.md",
+          "sha256": "f8cf86058a1ce1a16fc94bf28890009cdeedb57b52ffb8e7ce501d7e73f5a2bf"
+        },
+        {
+          "path": "htf-amendments/SOURCE-IDENTITY.json",
+          "sha256": "af0e2ec4251ec87785330e3da3ff740a66b9457666e026d92c3f369a0f2a5109"
+        },
+        {
+          "path": "htf-amendments/SOURCES.md",
+          "sha256": "6e4fea9d6ea42b94ff5f9de7b7b2bb0ae41f45ae9298373a715df64b03230f2a"
+        },
+        {
+          "path": "htf-amendments/STRATEGY-MATRIX.md",
+          "sha256": "0cee2c19dfd7616c568d509c0673d466c82c58b54515b9773826e1a6c92a3b3e"
+        },
+        {
+          "path": "htf-amendments/FREEZE.json",
+          "sha256": "d519cf48999117fd7c1085edf1f523ae8e18cedd3a0c0f591e3238a8dea9714d"
+        }
+      ]
+    }
+  },
+  "sourcePinsVerified": [
+    {
+      "lane": "htf",
+      "path": "config/internals.json",
+      "sha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b"
+    },
+    {
+      "lane": "htf",
+      "path": "config/settings.json",
+      "sha256": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae"
+    },
+    {
+      "lane": "htf",
+      "path": "core/BacktestRunner.js",
+      "sha256": "2d9ee034496f7bc571f0f2f9f876c068e3207650e722e94e6d38c8564d3ec24f"
+    },
+    {
+      "lane": "htf",
+      "path": "core/CandlePatternDetector.js",
+      "sha256": "ccabedf2e3f2f744137a9bc0c2da14b2a3b6fedf10a92cff3a6151326f7914a8"
+    },
+    {
+      "lane": "htf",
+      "path": "core/CandleProcessor.js",
+      "sha256": "ee750ecee3ea9bffea57687ba3470a9c9b336b4677c2fc7ffda0cab39f88ddd9"
+    },
+    {
+      "lane": "htf",
+      "path": "core/CandleStore.js",
+      "sha256": "4dfcd6b8af14c02f2f7c95e5967f5d6bd327f751b86a1b1c42923ec65e7cdfe0"
+    },
+    {
+      "lane": "htf",
+      "path": "core/DecisionLedgerLogger.js",
+      "sha256": "367aa42bc0d6f2be49129b61190e446fe6b7ef806c8f6175227d36d6d0476fb1"
+    },
+    {
+      "lane": "htf",
+      "path": "core/EnhancedPatternRecognition.js",
+      "sha256": "3358f596a02c93fd2f468c5160e44493d2db38013e3f0f1d77c8e4bf5bfb9d39"
+    },
+    {
+      "lane": "htf",
+      "path": "core/ExitContractManager.js",
+      "sha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf"
+    },
+    {
+      "lane": "htf",
+      "path": "core/FeeModel.js",
+      "sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a"
+    },
+    {
+      "lane": "htf",
+      "path": "core/MarketRegimeDetector.js",
+      "sha256": "7e6bb22acd5f9afd75a11d72561d108a04eadfe0865aeca0adc197aafa9bc7ab"
+    },
+    {
+      "lane": "htf",
+      "path": "core/OgzTpoIntegration.js",
+      "sha256": "3c25f1f3463d0ddac84fa934401bab2b95a69511c01aace2547a6f2160001f35"
+    },
+    {
+      "lane": "htf",
+      "path": "core/OrderExecutor.js",
+      "sha256": "599cc7a3badbff5c700a2be649cd1ae52b28f9119da579582326b70ff38a7e4b"
+    },
+    {
+      "lane": "htf",
+      "path": "core/PolicyBuilder.js",
+      "sha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6"
+    },
+    {
+      "lane": "htf",
+      "path": "core/PositionSizer.js",
+      "sha256": "e98e07537ffcf3d857871f6aff518eddd0d06c071d979620afa8a609a5dffcba"
+    },
+    {
+      "lane": "htf",
+      "path": "core/ProfitExitPlanner.js",
+      "sha256": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3"
+    },
+    {
+      "lane": "htf",
+      "path": "core/RegimeDetector.js",
+      "sha256": "f719e946821e818fbe40c2f20eaf7dda42e8bc15e6b68c664574d93f78835a48"
+    },
+    {
+      "lane": "htf",
+      "path": "core/StateManager.js",
+      "sha256": "94d1c878d1f1dc1e72f4474b344428faf405ac130aa88bb2022818b485a1fd28"
+    },
+    {
+      "lane": "htf",
+      "path": "core/StrategyOrchestrator.js",
+      "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c"
+    },
+    {
+      "lane": "htf",
+      "path": "core/SymbolTradingContext.js",
+      "sha256": "b51a97564d335c1d1687f58de52abeadf80603ecc93def6f9d4792c7c73e117f"
+    },
+    {
+      "lane": "htf",
+      "path": "core/TimeframeEngine.js",
+      "sha256": "43ce0bdd3f71d107105436ceee6f42fe61194ff40a237e0cd631f71fb99f52af"
+    },
+    {
+      "lane": "htf",
+      "path": "core/TradeJournal.js",
+      "sha256": "b44734bdbc0db3f415c8a6da94b2472e03fa87f413bd3eeacdb21a79e7c51e97"
+    },
+    {
+      "lane": "htf",
+      "path": "core/TradeJournalBridge.js",
+      "sha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5"
+    },
+    {
+      "lane": "htf",
+      "path": "core/TradingLoop.js",
+      "sha256": "b22380af3e28e1085a9dd490bed9fd6f201b46adb778408e2b312f806e98d200"
+    },
+    {
+      "lane": "htf",
+      "path": "core/UnifiedPatternMemory.js",
+      "sha256": "5cb8fd7cf79f3f2b7b47872f21fb733ab5dc769f78dc540518794c26d1017fb5"
+    },
+    {
+      "lane": "htf",
+      "path": "core/exit/BreakEvenManager.js",
+      "sha256": "f2dbe9294f5b8d7d0c6d3e6eba35af76f4e825f344fbe5cd8da7dc87ebbb72b7"
+    },
+    {
+      "lane": "htf",
+      "path": "core/exit/MaxHoldChecker.js",
+      "sha256": "84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b"
+    },
+    {
+      "lane": "htf",
+      "path": "core/exit/StopLossChecker.js",
+      "sha256": "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d"
+    },
+    {
+      "lane": "htf",
+      "path": "core/exit/TakeProfitChecker.js",
+      "sha256": "cf599d44caf1f985409857a3a2d7671640a1607861e5f3a3cc617777683fbf6b"
+    },
+    {
+      "lane": "htf",
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b"
+    },
+    {
+      "lane": "htf",
+      "path": "modules/BreakAndRetest.js",
+      "sha256": "7fdc3f2144be8ae34de5cad9e640a0222486f52118a613221912eca23fdf7fb0"
+    },
+    {
+      "lane": "htf",
+      "path": "modules/DonchianBreakout.js",
+      "sha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2"
+    },
+    {
+      "lane": "htf",
+      "path": "modules/EMASMACrossoverSignal.js",
+      "sha256": "1165fea5ed6b505b518c10be20752418d6bf4373eb1fdf39c73e1575ce7fddc0"
+    },
+    {
+      "lane": "htf",
+      "path": "modules/EMATrendRetest.js",
+      "sha256": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3"
+    },
+    {
+      "lane": "htf",
+      "path": "modules/FairValueGapDetector.js",
+      "sha256": "c59c640bbedc6fa1d7ea1ac67c01dfa4e31f0edea957221cdca094a2fe8ee6bd"
+    },
+    {
+      "lane": "htf",
+      "path": "modules/LiquiditySweepDetector.js",
+      "sha256": "91f353ccd60991a2e943d434f9fdc7ef4cd2070d9f4bad7998b9b32474df5f40"
+    },
+    {
+      "lane": "htf",
+      "path": "modules/MADynamicSR.js",
+      "sha256": "3ffcd8c3eb4b06520f2567848b42bdd9d50cc4d8852bcf0230e8519d354cee1a"
+    },
+    {
+      "lane": "htf",
+      "path": "modules/MultiTimeframeAdapter.js",
+      "sha256": "18fb966ad5e34782e24e7bc86e9b020f5a7cc647f2937ef57ec6c54a00f36e0a"
+    },
+    {
+      "lane": "htf",
+      "path": "modules/NoWickImbalance.js",
+      "sha256": "d838e1f44cae20a3e98a175bc08c5e95f6b2fa1787e01baa5927c2471bcd341e"
+    },
+    {
+      "lane": "htf",
+      "path": "modules/OpeningRangeBreakout.js",
+      "sha256": "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042"
+    },
+    {
+      "lane": "htf",
+      "path": "modules/PropSafeEMAPullback.js",
+      "sha256": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1"
+    },
+    {
+      "lane": "htf",
+      "path": "modules/RSI2MeanReversion.js",
+      "sha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f"
+    },
+    {
+      "lane": "htf",
+      "path": "modules/SmartMoneySweep.js",
+      "sha256": "777dfbd28beaebd5a88286e0173f227804554bbf232f6d81d35084819f2bca7e"
+    },
+    {
+      "lane": "htf",
+      "path": "modules/TimeSeriesMomentum.js",
+      "sha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367"
+    },
+    {
+      "lane": "htf",
+      "path": "package.json",
+      "sha256": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d"
+    },
+    {
+      "lane": "htf",
+      "path": "pine-transpiler/core/PineStrategyBridge.js",
+      "sha256": "f3cee47a117158d2840b1e7601aff85c0cbb32c59ecdd429bdcc5670d98e33a6"
+    },
+    {
+      "lane": "htf",
+      "path": "pine-transpiler/corpus/10-macd-strategy.pine",
+      "sha256": "081bd6e43c5424c0652af615b5bed2d2e3011121d21fbf224e460e2686db04b7"
+    },
+    {
+      "lane": "htf",
+      "path": "pine-transpiler/corpus/18-supertrend-strategy.pine",
+      "sha256": "b3b34859493456dbd754dd26c3aa7d023fae151443a2d9f6a6dc5f46963c904f"
+    },
+    {
+      "lane": "htf",
+      "path": "pine-transpiler/corpus/20-rsi-strategy.pine",
+      "sha256": "60f6938005d5f7528562a88312b6235490de192d5543af4a2eb15075610b5c76"
+    },
+    {
+      "lane": "htf",
+      "path": "pine-transpiler/corpus/22-bollinger-bands-strategy.pine",
+      "sha256": "cd54ba9036321a7a05c49cb8c1406b3c7b2323f62ef824e90f9a0455ea7b9cef"
+    },
+    {
+      "lane": "htf",
+      "path": "pine-transpiler/corpus/25-parabolic-sar-strategy.pine",
+      "sha256": "f965bd25f0f667ba7b0f3140414c52c2207e3c0a6d7682bd7345ebe577431013"
+    },
+    {
+      "lane": "htf",
+      "path": "pine-transpiler/modules/SmartMoneySweep-v4.js",
+      "sha256": "37d840c7f199293d190cde43f10e40462ce34d4cca69e72dd36bd3eead3087dd"
+    },
+    {
+      "lane": "htf",
+      "path": "public/js/panels/confidence-heatbar.js",
+      "sha256": "9cf6137f810bebab5413cfc61b11162ba1427ec6dcfa8d4e3333640c53fb9d4f"
+    },
+    {
+      "lane": "htf",
+      "path": "public/js/panels/live-report.js",
+      "sha256": "7d6e930c37d439ada3f25c5ca2c96ef917673178abbf1aafce7578ba42f9d242"
+    },
+    {
+      "lane": "htf",
+      "path": "run-empire-v2.js",
+      "sha256": "d8b46386f3963305367b032e5eeb24c60e2fb4c3fb8bdc7c04b96e2e3948c437"
+    },
+    {
+      "lane": "htf",
+      "path": "scripts/test-isolated.py",
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+    },
+    {
+      "lane": "htf",
+      "path": "src/indicators/ogzTwoPoleOscillator.js",
+      "sha256": "a0e62233882e4a24c475e0ac6767871591fd1f18459edd8098b29da410734906"
+    },
+    {
+      "lane": "htf",
+      "path": "tools/strategy-parity.js",
+      "sha256": "59db5f1e200fcfb620bed76fe84b8e7a17695fa4b55ad3067822cab90bec158a"
+    },
+    {
+      "lane": "candidates",
+      "path": "core/OgzTpoIntegration.js",
+      "sha256": "3c25f1f3463d0ddac84fa934401bab2b95a69511c01aace2547a6f2160001f35"
+    },
+    {
+      "lane": "candidates",
+      "path": "core/StrategyOrchestrator.js",
+      "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c"
+    },
+    {
+      "lane": "candidates",
+      "path": "modules/DonchianBreakout.js",
+      "sha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2"
+    },
+    {
+      "lane": "candidates",
+      "path": "modules/NoWickImbalance.js",
+      "sha256": "d838e1f44cae20a3e98a175bc08c5e95f6b2fa1787e01baa5927c2471bcd341e"
+    },
+    {
+      "lane": "candidates",
+      "path": "modules/OpeningRangeBreakout.js",
+      "sha256": "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042"
+    },
+    {
+      "lane": "candidates",
+      "path": "modules/RSI2MeanReversion.js",
+      "sha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f"
+    },
+    {
+      "lane": "candidates",
+      "path": "modules/TimeSeriesMomentum.js",
+      "sha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367"
+    }
+  ],
+  "counts": {
+    "htfSources": 58,
+    "candidateSources": 7,
+    "htfRegisteredStrategyRows": 16,
+    "candidateMechanisms": 7,
+    "frozenArtifactsExcludingChecksumFiles": 11
+  },
+  "parentReading": "Complete report/conclusion prose, source/access logs, HTF strategy matrix and replay requirements, final read receipt and raw-confidence ordering addition. Source manifests parsed and every pinned file hash checked; not a fresh full read of all source files or every cited paper.",
+  "selectedCurrentSourceChecks": [
+    "core/StrategyOrchestrator.js generic opt-in and strategy-MTF consumers",
+    "All 16 config/settings.json confluenceBoost objects",
+    "core/StrategyOrchestrator.js:2333-2382 and :2450-2475 confidence admission before strategy-MTF adjustment"
+  ],
+  "selectedPrimaryChecks": [
+    "ORB author PDF relative opening-volume definition and entry design",
+    "de Groot et al. author manuscript turnover/cost and universe qualifications",
+    "Cederburg et al. author PDF direct/out-of-sample counterevidence",
+    "Nagel institutional abstract",
+    "Osler New York Fed staff-report abstract",
+    "TradingView official HTF availability guidance"
+  ],
+  "independence": "Returning aligned researchers, with own prior research/context exposure disclosed; no peer new proposal before independent freeze. Parent synthesis followed both freezes.",
+  "limitations": [
+    "No empirical OGZ comparison or measured profitability",
+    "No newly selected threshold, exit or allocation policy",
+    "No runtime configuration census or broker/account capability proof",
+    "Selected sections/abstracts, not full literature replication",
+    "Published papers often use different horizons, universes and execution assumptions"
+  ],
+  "productionAndRuntimeChanges": "none for this research; separate bounded parent reporting repair recorded in its own commit"
+}
