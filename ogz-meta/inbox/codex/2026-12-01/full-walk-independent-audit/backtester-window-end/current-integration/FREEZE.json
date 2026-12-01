@@ -1,0 +1,87 @@
+{
+  "frozenUtc": "2026-12-01T11:12:15.961545+00:00",
+  "artifactCount": 16,
+  "totalBytes": 17716649,
+  "files": [
+    {
+      "path": "RECEIPT.md",
+      "bytes": 2367,
+      "sha256": "0edfe24925694b5aeaad45a1ebc0eccb2eebc69121e01f1f2a014daa871e8968"
+    },
+    {
+      "path": "SOURCE.json",
+      "bytes": 762,
+      "sha256": "7f96e3ab2a2ea8b5246d806451e20b14005aeee213d719651c019ad5021e7d54"
+    },
+    {
+      "path": "VERIFICATION.json",
+      "bytes": 29796,
+      "sha256": "4dded204ec43abdb19a0079c57f40ee56f7bd1e69542a2694716cadad752f3e7"
+    },
+    {
+      "path": "base/RESULT.json",
+      "bytes": 4193339,
+      "sha256": "c5dcba721a948cb8fa66afae1e89084ad89e2af89a8e1ac1a114af9b0858f8f5"
+    },
+    {
+      "path": "base/execution.json",
+      "bytes": 513,
+      "sha256": "7033c9f9b0dcc8dc4e0c9945809a912caa969576c967a92ba1a7aa65f78232bc"
+    },
+    {
+      "path": "base/source-input.json",
+      "bytes": 2052785,
+      "sha256": "dace7de5e30bb4d0aacaa15a02a61cf706f06c46de21e433a037ad390581eca5"
+    },
+    {
+      "path": "base/stderr.txt",
+      "bytes": 94,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    },
+    {
+      "path": "base/stdout.txt",
+      "bytes": 2487093,
+      "sha256": "aad51c1674fb76b5f4b6dcaa50ededd5be2d26796186021ef3fa401d7de2372b"
+    },
+    {
+      "path": "candidate/RESULT.json",
+      "bytes": 4325216,
+      "sha256": "e0eb9beaf31b08fac3c624c4859d0bef35b9fd046a3c951cf234c8aa702b1cbb"
+    },
+    {
+      "path": "candidate/execution.json",
+      "bytes": 513,
+      "sha256": "7033c9f9b0dcc8dc4e0c9945809a912caa969576c967a92ba1a7aa65f78232bc"
+    },
+    {
+      "path": "candidate/source-input.json",
+      "bytes": 2051538,
+      "sha256": "c73838abf62843e4d6d6d1bdeb1b892d90bab05ab0fbd97932d691fd1501c4ec"
+    },
+    {
+      "path": "candidate/stderr.txt",
+      "bytes": 94,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    },
+    {
+      "path": "candidate/stdout.txt",
+      "bytes": 2559330,
+      "sha256": "fc30708ef88ed487641ab91307c4717a4634bfe53f51633026357c362584aa29"
+    },
+    {
+      "path": "run-native.py",
+      "bytes": 1123,
+      "sha256": "11a06644ad05a95511883a651d70cf0e92a58a83816ec706295416b268cee4c4"
+    },
+    {
+      "path": "terminal-only.diff",
+      "bytes": 7339,
+      "sha256": "b9e885bc8e6d815d8211b5549e99c53bf7b5df69cefed4a693cba9ced3846f79"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 4747,
+      "sha256": "fb612502b7226f9325256e661d5acfaa35626067cb30e4ae3bf2bfa1aa3c491a"
+    }
+  ]
+}

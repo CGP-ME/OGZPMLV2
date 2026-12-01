@@ -64,7 +64,7 @@ No console regex is used to reconstruct financial results. A unique structured r
 - OHLC cannot recover intrabar stop/target ordering or broker fill latency. Existing simulated slippage/fee code is used, not perfect fills.
 - Learning settings remain intact, but each cell starts with empty isolated stores. Deployed learned-state parity is not claimed.
 - External TrAI model service is unavailable in the offline namespace. The configured local TrAI code is not switched off; model initialization errors remain in logs. This matrix does not claim full model-assisted equivalence.
-- Current `BacktestRunner` reports window-end closes separately from recorder trade rows. The matrix retains those rows and flags their presence; it does not invent a fully reconciled liquidation-equity result or automatically rank/promote a winner by headline P&L.
+- End-of-data positions close through the bot's normal executor. Successful closes appear in `trades` and its P&L summary; the matching `windowEndPositions` rows carry `includedInTrades: true` and must not be counted again. A failed close, remaining position or missing full-close record makes the run incomplete. This does not automatically rank or promote a strategy, certify fill realism or prove all other accounting behavior.
 - No production configuration, process, broker account or trading state is modified. Running the matrix is not deployment.
 
 ## Native verification

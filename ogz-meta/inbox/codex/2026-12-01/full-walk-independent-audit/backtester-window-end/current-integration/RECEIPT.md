@@ -1,0 +1,11 @@
+# Current-source terminal-close integration
+
+Eight native `run-empire-v2.js` executions compared four end-of-input cases before/after the terminal-path change: long, short, an already partially closed short, and a long opened on the final candle. Every execution ran through `scripts/test-isolated.py`, restoring 26 paths to the pinned source before imports. No trading method was replaced; a passive process-exit observer read the already loaded state singleton.
+
+The candidate uses the existing executor for the terminal sale/cover. The final ordinary trade count rises by one in each case: 71 to 72, 64 to 65, 4 to 5 and 49 to 50. Each final account is flat. Recorded net P&L equals actual state realized P&L; initial balance plus realized P&L equals reported final balance. Every fee row reconciles, the remaining partial-close entry charge is allocated once, and the last-candle trade retains zero holding duration. Diagnostic terminal rows exactly identify their ordinary recorded close and are marked `includedInTrades: true`; they are not additional trades.
+
+The previous 16 economic fields of every ordinary trade remain unchanged. The delivered learned-bank policy remains harvest-only with decision reads disabled, and admitted/processed candle counts remain complete. `VERIFICATION.json` contains 244 checks, all satisfied, and the four account/fee totals. This is evidence from four scenarios, not 244 market scenarios.
+
+`SOURCE.json` names the base and candidate trees. Integrating the separately reviewed input-admission code with the delivered learned-bank report field required resolving a Git text conflict at the adjacent report fields; both fields were preserved. The first temporary-index three-way application failed explicitly and did not touch the host source or index. The source fixture restores exact files, so later host fee/matrix deliveries cannot enter these completed runs.
+
+Limits: synthetic stock 15m prices, `ttp_real` fees and inert credentials. TRAI is disabled only in disposable descriptors. BacktestStateManager suppresses ordinary account-file saves; final state proof is the actual in-memory account observed at process exit, not a saved live account. No live/provider calls, broker reconciliation, multi-timeframe/multi-asset completeness, or profitability proof. No runtime activation. Independent review remains separate.

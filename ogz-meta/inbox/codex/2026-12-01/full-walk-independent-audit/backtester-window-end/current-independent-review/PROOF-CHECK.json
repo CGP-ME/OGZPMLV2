@@ -1,0 +1,260 @@
+{
+  "checkCount": 50,
+  "passed": 50,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "method-missing-record-candidate: exact restoration manifest",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "method-missing-record-candidate: launcher completed",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "method-observe-candidate: exact restoration manifest",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "method-observe-candidate: launcher completed",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "method-retained-position-candidate: exact restoration manifest",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "method-retained-position-candidate: launcher completed",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "partial-base: exact restoration manifest",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "partial-base: launcher completed",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "partial-candidate: exact restoration manifest",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "partial-candidate: launcher completed",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "partial-v2-base: exact restoration manifest",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "partial-v2-base: launcher completed",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "partial-v2-candidate: exact restoration manifest",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "partial-v2-candidate: launcher completed",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "partial-v3-base: exact restoration manifest",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "partial-v3-base: launcher completed",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "partial-v3-candidate: exact restoration manifest",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "partial-v3-candidate: launcher completed",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "partial-v4-base: exact restoration manifest",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "partial-v4-base: launcher completed",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "partial-v4-candidate: exact restoration manifest",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "partial-v4-candidate: launcher completed",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "same-candle-v4-base: exact restoration manifest",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "same-candle-v4-base: launcher completed",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "same-candle-v4-candidate: exact restoration manifest",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "same-candle-v4-candidate: launcher completed",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "short-natural-v6-candidate: exact restoration manifest",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "short-natural-v6-candidate: launcher completed",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "short-natural-v7-candidate: exact restoration manifest",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "short-natural-v7-candidate: launcher completed",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "base omitted terminal trade row",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "candidate partial plus terminal rows",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "stored entry and remainder quantities",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "single actual entry minimum allocated once",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "exit minimum each actual exit",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "terminal adverse sell slippage",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "terminal diagnostic is exact recorded row plus labels",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "summary includes terminal once",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "natural replay completes",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "CSV has both financial rows and partial truth",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "CSV fee allocations match unrounded JSON",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "observed actual executor closes stored remainder",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "actual state realizes same net result",
+      "passed": true,
+      "details": {
+        "stateRealizedPnL": 2.7565000000001874,
+        "reportPnL": 2.7565000000003583
+      }
+    },
+    {
+      "name": "event time survives close",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "natural final-candle entry yields one complete close",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "zero-hold close preserves real fees and slippage loss",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "method-missing-record: injected boundary reports incomplete",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "method-missing-record: still reports candle coverage separately",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "method-retained-position: injected boundary reports incomplete",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "method-retained-position: still reports candle coverage separately",
+      "passed": true,
+      "details": null
+    }
+  ]
+}

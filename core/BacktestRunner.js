@@ -455,47 +455,26 @@ class BacktestRunner {
           const direction = tradeDirection.toUpperCase();
           console.log(`\nBACKTEST_END_CLOSE: Force-closing ${direction} trade ${tradeId} at $${lastPrice.toFixed(2)}`);
           try {
-            const closed = await stateManager.closePosition(lastPrice, false, null, { tradeId, reason: 'BACKTEST_END_CLOSE' });
-            if (closed?.success) {
-              const entryPrice = Number(trade.entryPrice ?? trade.price);
-              const remainingOrderQuantity = Number(trade.remainingOrderQuantity);
-              const sizeUsd = Number(trade.sizeUsd ?? trade.size);
-              const exitOrderQuantity = Number.isFinite(remainingOrderQuantity) && remainingOrderQuantity > 0
-                ? remainingOrderQuantity
-                : (Number.isFinite(entryPrice) && entryPrice > 0 ? sizeUsd / entryPrice : null);
-              windowEndPositions.push({
-                tradeId,
-                entryTime: trade.entryTime ? new Date(trade.entryTime).toISOString() : '',
-                exitTime: new Date(exitTimestamp).toISOString(),
-                status: 'closed_at_window_end',
-                exitReason: 'BACKTEST_END_CLOSE',
-                direction: tradeDirection,
-                entryPrice,
-                exitPrice: lastPrice,
-                size: sizeUsd,
-                entryOrderQuantity: trade.entryOrderQuantity,
-                entryOrderQuantityUnit: trade.entryOrderQuantityUnit,
-                remainingOrderQuantityBeforeExit: trade.remainingOrderQuantity,
-                remainingOrderQuantityUnit: trade.remainingOrderQuantityUnit,
-                exitOrderQuantity,
-                exitOrderQuantityUnit: trade.remainingOrderQuantityUnit || trade.entryOrderQuantityUnit,
-                quantityUnit: trade.remainingOrderQuantityUnit || trade.entryOrderQuantityUnit,
-                strategyName: trade.entryStrategy || trade.strategy,
-                confidence: trade.confidence,
-                maxFavorableExcursionPercent: trade.maxFavorableExcursionPercent ?? trade.maxProfitPercent ?? null,
-                maxAdverseExcursionPercent: trade.maxAdverseExcursionPercent ?? null,
-                symbol: trade.symbol,
-                brokerId: trade.brokerId,
-                accountId: trade.accountId,
-                accountIdSource: trade.accountIdSource,
-                assetClass: trade.assetClass,
-                executionMode: trade.executionMode,
-                timeframe: trade.timeframe,
-                scopeKey: trade.scopeKey,
-                scopeKeyVersion: trade.scopeKeyVersion,
-              });
+            const firstNewRecord = this.ctx.backtestRecorder.trades.length;
+            const closed = await this.ctx.executeTrade(
+              { action: tradeDirection === 'long' ? 'SELL' : 'COVER',
+                confidence: trade.confidence, tradeId, exitReason: 'BACKTEST_END_CLOSE' },
+              { totalConfidence: trade.confidence },
+              lastPrice, {}, [], null, null, trade.symbol, trade.timeframe
+            );
+            const stillOpen = stateManager.getAllTrades().some(
+              active => (active.orderId || active.id) === tradeId
+            );
+            const recorded = this.ctx.backtestRecorder.trades.slice(firstNewRecord).find(
+              row => row.tradeId === tradeId && row.isPartialClose === false
+            );
+            if (closed?.success === true && !stillOpen && recorded) {
+              windowEndPositions.push({ ...recorded,
+                status: 'closed_at_window_end', includedInTrades: true });
             } else {
-              const reason = closed?.error || closed?.reason || 'state_close_not_successful';
+              const reason = closed?.error || closed?.reason
+                || (closed?.success !== true ? 'window_end_execution_not_successful'
+                  : stillOpen ? 'window_end_position_remains_open' : 'window_end_trade_unrecorded');
               windowEndFailures.push({ tradeId, reason });
               console.error(`[BacktestRunner] BACKTEST_END_CLOSE failed for trade ${tradeId}: ${reason}`);
             }

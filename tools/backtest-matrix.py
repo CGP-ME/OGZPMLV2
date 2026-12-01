@@ -563,7 +563,7 @@ def execute_matrix(plan, candles, output, workers=1):
             'No tick tape: live intrabar order, latency and broker fills are not reproduced.',
             'Fresh isolated learned/account state, not the deployed learned banks.',
             'External TrAI model service unavailable offline; local code stays configured.',
-            'Window-end positions are reported separately by the current runner; headline trade P&L is not a fully reconciled liquidation-equity ranking.']}
+            'Window-end exits use the production executor and are included in trade P&L; their diagnostic rows must not be counted again.']}
     saved = write_json(output / 'matrix.json', aggregate)
     if rejected(saved):
         return saved

@@ -1,0 +1,12 @@
+{
+  "committedBase": "5a5a2d568f2520bd417bb6f1516d5960d1e6df20",
+  "admissionBaseTree": "0a2b6d3c4e552e5f8cf9d8c313ea337254792c43",
+  "terminalCandidateTree": "de9e4f5e526c5016160c7544aa98a6882e1a5fe4",
+  "mergeResolution": "Preserved the delivered patternMemory report field beside independently reviewed inputAdmission and processingFailures fields.",
+  "files": {
+    "core/BacktestRunner.js": "2d9ee034496f7bc571f0f2f9f876c068e3207650e722e94e6d38c8564d3ec24f",
+    "run-empire-v2.js": "82591cfdff07d098963ca0aba3229ccf3e2fcf88b7ad93378652204cc213483f",
+    "tools/BACKTEST-MATRIX.md": "e057d8fcb632669a1d07867a7ef87b96bb5dbc2f10b6a4558d403dca3f7cd160",
+    "tools/backtest-matrix.py": "172a4cf4627adbdebe4b9d13c0c81a657e6f2c83f214831e118151459daa98b1"
+  }
+}

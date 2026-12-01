@@ -1,0 +1,103 @@
+{
+  "preparedUtc": "2026-12-01T11:28:28.935778+00:00",
+  "base": "408aacf938a1aedcf96087c26bcb1a582a5ed383",
+  "candidate": "4bdee783bb31982180a5bbd7650d6ccf6a1a7b98",
+  "reviewedCandidate": "de9e4f5e526c5016160c7544aa98a6882e1a5fe4",
+  "sourceFiles": [
+    {
+      "path": "core/BacktestRunner.js",
+      "sha256": "2d9ee034496f7bc571f0f2f9f876c068e3207650e722e94e6d38c8564d3ec24f"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "sha256": "82591cfdff07d098963ca0aba3229ccf3e2fcf88b7ad93378652204cc213483f"
+    },
+    {
+      "path": "tools/backtest-matrix.py",
+      "sha256": "172a4cf4627adbdebe4b9d13c0c81a657e6f2c83f214831e118151459daa98b1"
+    },
+    {
+      "path": "tools/BACKTEST-MATRIX.md",
+      "sha256": "e057d8fcb632669a1d07867a7ef87b96bb5dbc2f10b6a4558d403dca3f7cd160"
+    }
+  ],
+  "activation": "not performed",
+  "publishedSupportingFiles": [
+    {
+      "path": "DELIVERY-SOURCE-PRESERVATION.json",
+      "bytes": 5606,
+      "sha256": "8e76cb78bdd15b7c45701a502afc9707eedef90df57eea6a09795c92afcde367"
+    },
+    {
+      "path": "current-integration/SOURCE.json",
+      "bytes": 762,
+      "sha256": "7f96e3ab2a2ea8b5246d806451e20b14005aeee213d719651c019ad5021e7d54"
+    },
+    {
+      "path": "current-integration/RECEIPT.md",
+      "bytes": 2367,
+      "sha256": "0edfe24925694b5aeaad45a1ebc0eccb2eebc69121e01f1f2a014daa871e8968"
+    },
+    {
+      "path": "current-integration/VERIFICATION.json",
+      "bytes": 29796,
+      "sha256": "4dded204ec43abdb19a0079c57f40ee56f7bd1e69542a2694716cadad752f3e7"
+    },
+    {
+      "path": "current-integration/FREEZE.json",
+      "bytes": 2569,
+      "sha256": "18793c42c0242c09ceab874ec1aac033cfbb09f84f36717bf74b0188d7c46dcd"
+    },
+    {
+      "path": "current-crypto-integration/SOURCE.json",
+      "bytes": 355,
+      "sha256": "bb8f8f64336d1b971ccec1374d1f115496baaef87a2fb160758f2caf6c6df388"
+    },
+    {
+      "path": "current-crypto-integration/RECEIPT.md",
+      "bytes": 1794,
+      "sha256": "b8c2b50ff221e5d1804428003e592e4ded87600446cf74e4482dc205ff01d09f"
+    },
+    {
+      "path": "current-crypto-integration/VERIFICATION.json",
+      "bytes": 8967,
+      "sha256": "5974aaee3a21587775a49decd9ab5139dbfed51702dd222f4e4c80d3c537588c"
+    },
+    {
+      "path": "current-crypto-integration/FREEZE.json",
+      "bytes": 2725,
+      "sha256": "de75f94382f37d5dcfed81d0794b2398a1e81940b7b583784bc88257edf7901f"
+    },
+    {
+      "path": "current-independent-review/REVIEW.md",
+      "bytes": 11023,
+      "sha256": "384185a59cada542ba58cc010678016abca15f7db20e4019d44bf26d791dc5b0"
+    },
+    {
+      "path": "current-independent-review/SOURCE-MANIFEST.json",
+      "bytes": 15134,
+      "sha256": "faa0b9235818c0094cd9db34a61126c5bb32f4bc73e82d381214cf7d77fd986c"
+    },
+    {
+      "path": "current-independent-review/PROOF-CHECK.json",
+      "bytes": 6133,
+      "sha256": "acc303c87786561e4100e447a7373d9e54cce28e55e2d377c0fbea03dd6400cf"
+    },
+    {
+      "path": "current-independent-review/FREEZE.json",
+      "bytes": 55923,
+      "sha256": "fca8f5ad2e9ee46c3b14d16e168951113a261978e430c31bbf7df469cf820f8c"
+    },
+    {
+      "path": "current-independent-review/SYNTHETIC-SETTINGS-CHANGES.json",
+      "bytes": 17672,
+      "sha256": "b862c61cf39baebc0af4e283742c035e835aae92795ba6d4ee8e3948036d874a"
+    }
+  ],
+  "localOnly": "Full raw synthetic executions, archives and source bundles remain local; published freezes identify them.",
+  "parentRehashedArtifactCounts": {
+    "current-integration": 16,
+    "current-crypto-integration": 17,
+    "current-independent-review": 295
+  }
+}

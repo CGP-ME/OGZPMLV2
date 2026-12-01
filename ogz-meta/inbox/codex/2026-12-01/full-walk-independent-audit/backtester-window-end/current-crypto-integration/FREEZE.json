@@ -1,0 +1,92 @@
+{
+  "frozenUtc": "2026-12-01T11:17:27.278608+00:00",
+  "artifactCount": 17,
+  "totalBytes": 7848630,
+  "files": [
+    {
+      "path": "RECEIPT.md",
+      "bytes": 1794,
+      "sha256": "b8c2b50ff221e5d1804428003e592e4ded87600446cf74e4482dc205ff01d09f"
+    },
+    {
+      "path": "SOURCE.json",
+      "bytes": 355,
+      "sha256": "bb8f8f64336d1b971ccec1374d1f115496baaef87a2fb160758f2caf6c6df388"
+    },
+    {
+      "path": "VERIFICATION.json",
+      "bytes": 8967,
+      "sha256": "5974aaee3a21587775a49decd9ab5139dbfed51702dd222f4e4c80d3c537588c"
+    },
+    {
+      "path": "base/RESULT.json",
+      "bytes": 1143153,
+      "sha256": "92afffe0b54255824a8b19dba768fb59e042eb32c54dbf984504b3ef6dc225a2"
+    },
+    {
+      "path": "base/execution.json",
+      "bytes": 558,
+      "sha256": "96264b167bd5672e1b16283b8933fa66038608df1e912d453e86767ef0480a66"
+    },
+    {
+      "path": "base/source-input.json",
+      "bytes": 2053470,
+      "sha256": "cc72d8f03b4b60335780186cb824717454342b4942d80af674ab537814d3681e"
+    },
+    {
+      "path": "base/stderr.txt",
+      "bytes": 94,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    },
+    {
+      "path": "base/stdout.txt",
+      "bytes": 686079,
+      "sha256": "4099fb937b23c093a9f0473c626a7dd0ae5106516bbbeb9271ac402af34796dd"
+    },
+    {
+      "path": "candidate/RESULT.json",
+      "bytes": 1181654,
+      "sha256": "dab90c2457026089d4d1229f38d5f67d84e5ca9527f6f04ffd63728202eb025e"
+    },
+    {
+      "path": "candidate/execution.json",
+      "bytes": 558,
+      "sha256": "96264b167bd5672e1b16283b8933fa66038608df1e912d453e86767ef0480a66"
+    },
+    {
+      "path": "candidate/source-input.json",
+      "bytes": 2052223,
+      "sha256": "5b7d01f04ceff9d745561fc03ddbb11c07ce3c8418ee8b88c00d9b3bbf18468e"
+    },
+    {
+      "path": "candidate/stderr.txt",
+      "bytes": 94,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    },
+    {
+      "path": "candidate/stdout.txt",
+      "bytes": 706998,
+      "sha256": "35176fd889e5902ec8379ad8d168107ee363f717e27031c087ca85ab4fbc0334"
+    },
+    {
+      "path": "fixtures/observe-state.cjs",
+      "bytes": 819,
+      "sha256": "de189044875da52d0130c13cc1329904ecd33c3da7fe0fedba5995769aa78383"
+    },
+    {
+      "path": "fixtures/replay.py",
+      "bytes": 5898,
+      "sha256": "2c8184e158c07c9a53e108cbdc9b6043efa5174f7ae3bb0c661c1fa1ffc4b53e"
+    },
+    {
+      "path": "run-native.py",
+      "bytes": 1026,
+      "sha256": "150185bd1fd95613f58f38a04eadb0622f5cbff02671347b39617e441c617223"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 4890,
+      "sha256": "c615b7f19a498390de277cd76cacb2c55634e4195b2df7730fbe39615242dbdc"
+    }
+  ]
+}

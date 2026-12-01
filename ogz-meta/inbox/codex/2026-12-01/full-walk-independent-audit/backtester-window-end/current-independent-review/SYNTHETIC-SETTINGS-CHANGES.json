@@ -1,0 +1,740 @@
+[
+  {
+    "run": "method-missing-record-candidate",
+    "sha256": "300c8a0632861591a9a8bc8b05f6c3f338a0f75704961024dbf88bd488e5b61d",
+    "changes": [
+      {
+        "path": "entryLogic.sizing.absoluteCapPercent",
+        "before": 0.15,
+        "after": 0.25
+      },
+      {
+        "path": "exitContracts.RSI.minConfidence",
+        "before": 0.6,
+        "after": 0.1
+      },
+      {
+        "path": "features.enableDynamicSizing",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "positionSizing.basePositionSize",
+        "before": 0.01,
+        "after": 0.2
+      },
+      {
+        "path": "positionSizing.maxPositionSize",
+        "before": 0.05,
+        "after": 0.25
+      },
+      {
+        "path": "trai.enableBacktest",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "trai.enabled",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "trai.llm.enabled",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "tuningProfiles.definitions.terminal-review",
+        "beforeAbsent": true,
+        "after": {
+          "name": "terminal-review",
+          "launchProfile": "backtest-all",
+          "description": "Synthetic bounded terminal lifecycle verification",
+          "overrides": {}
+        }
+      }
+    ]
+  },
+  {
+    "run": "method-observe-candidate",
+    "sha256": "300c8a0632861591a9a8bc8b05f6c3f338a0f75704961024dbf88bd488e5b61d",
+    "changes": [
+      {
+        "path": "entryLogic.sizing.absoluteCapPercent",
+        "before": 0.15,
+        "after": 0.25
+      },
+      {
+        "path": "exitContracts.RSI.minConfidence",
+        "before": 0.6,
+        "after": 0.1
+      },
+      {
+        "path": "features.enableDynamicSizing",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "positionSizing.basePositionSize",
+        "before": 0.01,
+        "after": 0.2
+      },
+      {
+        "path": "positionSizing.maxPositionSize",
+        "before": 0.05,
+        "after": 0.25
+      },
+      {
+        "path": "trai.enableBacktest",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "trai.enabled",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "trai.llm.enabled",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "tuningProfiles.definitions.terminal-review",
+        "beforeAbsent": true,
+        "after": {
+          "name": "terminal-review",
+          "launchProfile": "backtest-all",
+          "description": "Synthetic bounded terminal lifecycle verification",
+          "overrides": {}
+        }
+      }
+    ]
+  },
+  {
+    "run": "method-retained-position-candidate",
+    "sha256": "300c8a0632861591a9a8bc8b05f6c3f338a0f75704961024dbf88bd488e5b61d",
+    "changes": [
+      {
+        "path": "entryLogic.sizing.absoluteCapPercent",
+        "before": 0.15,
+        "after": 0.25
+      },
+      {
+        "path": "exitContracts.RSI.minConfidence",
+        "before": 0.6,
+        "after": 0.1
+      },
+      {
+        "path": "features.enableDynamicSizing",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "positionSizing.basePositionSize",
+        "before": 0.01,
+        "after": 0.2
+      },
+      {
+        "path": "positionSizing.maxPositionSize",
+        "before": 0.05,
+        "after": 0.25
+      },
+      {
+        "path": "trai.enableBacktest",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "trai.enabled",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "trai.llm.enabled",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "tuningProfiles.definitions.terminal-review",
+        "beforeAbsent": true,
+        "after": {
+          "name": "terminal-review",
+          "launchProfile": "backtest-all",
+          "description": "Synthetic bounded terminal lifecycle verification",
+          "overrides": {}
+        }
+      }
+    ]
+  },
+  {
+    "run": "partial-v2-base",
+    "sha256": "7973ef382f3cf44d2916ec7ed0e9196528d5aa6e550e3f10380888b51a196801",
+    "changes": [
+      {
+        "path": "entryLogic.sizing.absoluteCapPercent",
+        "before": 0.15,
+        "after": 0.5
+      },
+      {
+        "path": "exitContracts.RSI.minConfidence",
+        "before": 0.6,
+        "after": 0.1
+      },
+      {
+        "path": "features.enableDynamicSizing",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "positionSizing.basePositionSize",
+        "before": 0.01,
+        "after": 0.5
+      },
+      {
+        "path": "positionSizing.maxPositionSize",
+        "before": 0.05,
+        "after": 0.5
+      },
+      {
+        "path": "trai.enableBacktest",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "trai.enabled",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "trai.llm.enabled",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "tuningProfiles.definitions.terminal-review",
+        "beforeAbsent": true,
+        "after": {
+          "name": "terminal-review",
+          "launchProfile": "backtest-all",
+          "description": "Synthetic bounded terminal lifecycle verification",
+          "overrides": {}
+        }
+      }
+    ]
+  },
+  {
+    "run": "partial-v2-candidate",
+    "sha256": "7973ef382f3cf44d2916ec7ed0e9196528d5aa6e550e3f10380888b51a196801",
+    "changes": [
+      {
+        "path": "entryLogic.sizing.absoluteCapPercent",
+        "before": 0.15,
+        "after": 0.5
+      },
+      {
+        "path": "exitContracts.RSI.minConfidence",
+        "before": 0.6,
+        "after": 0.1
+      },
+      {
+        "path": "features.enableDynamicSizing",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "positionSizing.basePositionSize",
+        "before": 0.01,
+        "after": 0.5
+      },
+      {
+        "path": "positionSizing.maxPositionSize",
+        "before": 0.05,
+        "after": 0.5
+      },
+      {
+        "path": "trai.enableBacktest",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "trai.enabled",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "trai.llm.enabled",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "tuningProfiles.definitions.terminal-review",
+        "beforeAbsent": true,
+        "after": {
+          "name": "terminal-review",
+          "launchProfile": "backtest-all",
+          "description": "Synthetic bounded terminal lifecycle verification",
+          "overrides": {}
+        }
+      }
+    ]
+  },
+  {
+    "run": "partial-v3-base",
+    "sha256": "300c8a0632861591a9a8bc8b05f6c3f338a0f75704961024dbf88bd488e5b61d",
+    "changes": [
+      {
+        "path": "entryLogic.sizing.absoluteCapPercent",
+        "before": 0.15,
+        "after": 0.25
+      },
+      {
+        "path": "exitContracts.RSI.minConfidence",
+        "before": 0.6,
+        "after": 0.1
+      },
+      {
+        "path": "features.enableDynamicSizing",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "positionSizing.basePositionSize",
+        "before": 0.01,
+        "after": 0.2
+      },
+      {
+        "path": "positionSizing.maxPositionSize",
+        "before": 0.05,
+        "after": 0.25
+      },
+      {
+        "path": "trai.enableBacktest",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "trai.enabled",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "trai.llm.enabled",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "tuningProfiles.definitions.terminal-review",
+        "beforeAbsent": true,
+        "after": {
+          "name": "terminal-review",
+          "launchProfile": "backtest-all",
+          "description": "Synthetic bounded terminal lifecycle verification",
+          "overrides": {}
+        }
+      }
+    ]
+  },
+  {
+    "run": "partial-v3-candidate",
+    "sha256": "300c8a0632861591a9a8bc8b05f6c3f338a0f75704961024dbf88bd488e5b61d",
+    "changes": [
+      {
+        "path": "entryLogic.sizing.absoluteCapPercent",
+        "before": 0.15,
+        "after": 0.25
+      },
+      {
+        "path": "exitContracts.RSI.minConfidence",
+        "before": 0.6,
+        "after": 0.1
+      },
+      {
+        "path": "features.enableDynamicSizing",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "positionSizing.basePositionSize",
+        "before": 0.01,
+        "after": 0.2
+      },
+      {
+        "path": "positionSizing.maxPositionSize",
+        "before": 0.05,
+        "after": 0.25
+      },
+      {
+        "path": "trai.enableBacktest",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "trai.enabled",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "trai.llm.enabled",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "tuningProfiles.definitions.terminal-review",
+        "beforeAbsent": true,
+        "after": {
+          "name": "terminal-review",
+          "launchProfile": "backtest-all",
+          "description": "Synthetic bounded terminal lifecycle verification",
+          "overrides": {}
+        }
+      }
+    ]
+  },
+  {
+    "run": "partial-v4-base",
+    "sha256": "300c8a0632861591a9a8bc8b05f6c3f338a0f75704961024dbf88bd488e5b61d",
+    "changes": [
+      {
+        "path": "entryLogic.sizing.absoluteCapPercent",
+        "before": 0.15,
+        "after": 0.25
+      },
+      {
+        "path": "exitContracts.RSI.minConfidence",
+        "before": 0.6,
+        "after": 0.1
+      },
+      {
+        "path": "features.enableDynamicSizing",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "positionSizing.basePositionSize",
+        "before": 0.01,
+        "after": 0.2
+      },
+      {
+        "path": "positionSizing.maxPositionSize",
+        "before": 0.05,
+        "after": 0.25
+      },
+      {
+        "path": "trai.enableBacktest",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "trai.enabled",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "trai.llm.enabled",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "tuningProfiles.definitions.terminal-review",
+        "beforeAbsent": true,
+        "after": {
+          "name": "terminal-review",
+          "launchProfile": "backtest-all",
+          "description": "Synthetic bounded terminal lifecycle verification",
+          "overrides": {}
+        }
+      }
+    ]
+  },
+  {
+    "run": "partial-v4-candidate",
+    "sha256": "300c8a0632861591a9a8bc8b05f6c3f338a0f75704961024dbf88bd488e5b61d",
+    "changes": [
+      {
+        "path": "entryLogic.sizing.absoluteCapPercent",
+        "before": 0.15,
+        "after": 0.25
+      },
+      {
+        "path": "exitContracts.RSI.minConfidence",
+        "before": 0.6,
+        "after": 0.1
+      },
+      {
+        "path": "features.enableDynamicSizing",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "positionSizing.basePositionSize",
+        "before": 0.01,
+        "after": 0.2
+      },
+      {
+        "path": "positionSizing.maxPositionSize",
+        "before": 0.05,
+        "after": 0.25
+      },
+      {
+        "path": "trai.enableBacktest",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "trai.enabled",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "trai.llm.enabled",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "tuningProfiles.definitions.terminal-review",
+        "beforeAbsent": true,
+        "after": {
+          "name": "terminal-review",
+          "launchProfile": "backtest-all",
+          "description": "Synthetic bounded terminal lifecycle verification",
+          "overrides": {}
+        }
+      }
+    ]
+  },
+  {
+    "run": "same-candle-v4-base",
+    "sha256": "300c8a0632861591a9a8bc8b05f6c3f338a0f75704961024dbf88bd488e5b61d",
+    "changes": [
+      {
+        "path": "entryLogic.sizing.absoluteCapPercent",
+        "before": 0.15,
+        "after": 0.25
+      },
+      {
+        "path": "exitContracts.RSI.minConfidence",
+        "before": 0.6,
+        "after": 0.1
+      },
+      {
+        "path": "features.enableDynamicSizing",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "positionSizing.basePositionSize",
+        "before": 0.01,
+        "after": 0.2
+      },
+      {
+        "path": "positionSizing.maxPositionSize",
+        "before": 0.05,
+        "after": 0.25
+      },
+      {
+        "path": "trai.enableBacktest",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "trai.enabled",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "trai.llm.enabled",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "tuningProfiles.definitions.terminal-review",
+        "beforeAbsent": true,
+        "after": {
+          "name": "terminal-review",
+          "launchProfile": "backtest-all",
+          "description": "Synthetic bounded terminal lifecycle verification",
+          "overrides": {}
+        }
+      }
+    ]
+  },
+  {
+    "run": "same-candle-v4-candidate",
+    "sha256": "300c8a0632861591a9a8bc8b05f6c3f338a0f75704961024dbf88bd488e5b61d",
+    "changes": [
+      {
+        "path": "entryLogic.sizing.absoluteCapPercent",
+        "before": 0.15,
+        "after": 0.25
+      },
+      {
+        "path": "exitContracts.RSI.minConfidence",
+        "before": 0.6,
+        "after": 0.1
+      },
+      {
+        "path": "features.enableDynamicSizing",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "positionSizing.basePositionSize",
+        "before": 0.01,
+        "after": 0.2
+      },
+      {
+        "path": "positionSizing.maxPositionSize",
+        "before": 0.05,
+        "after": 0.25
+      },
+      {
+        "path": "trai.enableBacktest",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "trai.enabled",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "trai.llm.enabled",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "tuningProfiles.definitions.terminal-review",
+        "beforeAbsent": true,
+        "after": {
+          "name": "terminal-review",
+          "launchProfile": "backtest-all",
+          "description": "Synthetic bounded terminal lifecycle verification",
+          "overrides": {}
+        }
+      }
+    ]
+  },
+  {
+    "run": "short-natural-v6-candidate",
+    "sha256": "d35fa5be607a701a6ef8da6924f85519e672bf73c9d55e60771ff563edf471f9",
+    "changes": [
+      {
+        "path": "entryLogic.sizing.absoluteCapPercent",
+        "before": 0.15,
+        "after": 0.25
+      },
+      {
+        "path": "exitContracts.EMASMACrossover.minConfidence",
+        "before": null,
+        "after": 0.1
+      },
+      {
+        "path": "exitContracts.RSI.minConfidence",
+        "before": 0.6,
+        "after": 0.1
+      },
+      {
+        "path": "features.enableDynamicSizing",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "positionSizing.basePositionSize",
+        "before": 0.01,
+        "after": 0.2
+      },
+      {
+        "path": "positionSizing.maxPositionSize",
+        "before": 0.05,
+        "after": 0.25
+      },
+      {
+        "path": "trai.enableBacktest",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "trai.enabled",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "trai.llm.enabled",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "tuningProfiles.definitions.terminal-review",
+        "beforeAbsent": true,
+        "after": {
+          "name": "terminal-review",
+          "launchProfile": "backtest-all",
+          "description": "Synthetic bounded terminal lifecycle verification",
+          "overrides": {}
+        }
+      }
+    ]
+  },
+  {
+    "run": "short-natural-v7-candidate",
+    "sha256": "d35fa5be607a701a6ef8da6924f85519e672bf73c9d55e60771ff563edf471f9",
+    "changes": [
+      {
+        "path": "entryLogic.sizing.absoluteCapPercent",
+        "before": 0.15,
+        "after": 0.25
+      },
+      {
+        "path": "exitContracts.EMASMACrossover.minConfidence",
+        "before": null,
+        "after": 0.1
+      },
+      {
+        "path": "exitContracts.RSI.minConfidence",
+        "before": 0.6,
+        "after": 0.1
+      },
+      {
+        "path": "features.enableDynamicSizing",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "positionSizing.basePositionSize",
+        "before": 0.01,
+        "after": 0.2
+      },
+      {
+        "path": "positionSizing.maxPositionSize",
+        "before": 0.05,
+        "after": 0.25
+      },
+      {
+        "path": "trai.enableBacktest",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "trai.enabled",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "trai.llm.enabled",
+        "before": true,
+        "after": false
+      },
+      {
+        "path": "tuningProfiles.definitions.terminal-review",
+        "beforeAbsent": true,
+        "after": {
+          "name": "terminal-review",
+          "launchProfile": "backtest-all",
+          "description": "Synthetic bounded terminal lifecycle verification",
+          "overrides": {}
+        }
+      }
+    ]
+  }
+]

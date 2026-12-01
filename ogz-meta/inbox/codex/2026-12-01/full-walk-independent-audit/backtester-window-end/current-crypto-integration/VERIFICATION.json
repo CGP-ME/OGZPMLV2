@@ -1,0 +1,362 @@
+{
+  "source": {
+    "base": "408aacf938a1aedcf96087c26bcb1a582a5ed383",
+    "candidate": "4bdee783bb31982180a5bbd7650d6ccf6a1a7b98",
+    "feeProfile": "crypto_placeholder",
+    "makerFee": 0.005,
+    "takerFee": 0.005,
+    "source": "Same native four-case fixture reduced to one 360-bar crypto case; synthetic candles/credentials, real modules and passive final-state observer."
+  },
+  "results": [
+    {
+      "scenario": "zero_duration",
+      "candles": 360,
+      "ordinaryRowsBefore": 49,
+      "closedRowsAfter": 50,
+      "terminalDirection": "long",
+      "terminalHoldMinutes": 0,
+      "net": -190.30635898368698,
+      "fees": 106.56098214430654,
+      "realizedPnL": -190.30635898368712,
+      "flatEquity": 9809.693641016313
+    }
+  ],
+  "checks": [
+    {
+      "scenario": null,
+      "check": "both isolation commands succeeded",
+      "ok": true
+    },
+    {
+      "scenario": null,
+      "check": "one crypto case each",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "actual runner complete and flat",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "all provided candles admitted and processed",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "one terminal row added",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "terminal exact ordinary full close and no duplicate",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "recorded rows sum to net summary",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "realized pnl equals recorded net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "flat equity equals reported final balance",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "summary fees conserved",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "ordinary economic fields unchanged",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "learned bank decisions disabled",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 0 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 1 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 2 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 3 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 4 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 5 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 6 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 7 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 8 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 9 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 10 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 11 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 12 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 13 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 14 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 15 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 16 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 17 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 18 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 19 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 20 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 21 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 22 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 23 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 24 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 25 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 26 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 27 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 28 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 29 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 30 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 31 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 32 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 33 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 34 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 35 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 36 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 37 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 38 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 39 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 40 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 41 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 42 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 43 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 44 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 45 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 46 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 47 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 48 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "row 49 gross less fees equals net",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "CSV contains every recorded row",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "terminal fees charged on actual remainder",
+      "ok": true
+    },
+    {
+      "scenario": "zero_duration",
+      "check": "crypto entry/exit fees match executed notional",
+      "ok": true
+    }
+  ],
+  "failures": [],
+  "artifacts": {
+    "base/RESULT.json": "92afffe0b54255824a8b19dba768fb59e042eb32c54dbf984504b3ef6dc225a2",
+    "candidate/RESULT.json": "dab90c2457026089d4d1229f38d5f67d84e5ca9527f6f04ffd63728202eb025e"
+  },
+  "limitations": [
+    "Synthetic crypto 15m candles; explicitly selected temporary 0.50 percent maker/taker fees, unverified venue costs.",
+    "TRAI disabled only in disposable descriptors; no provider proof.",
+    "Passive process-exit observer reads actual state; BacktestStateManager suppresses ordinary account-file saves.",
+    "No full MTF/multi-asset replay coverage."
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "base": "408aacf938a1aedcf96087c26bcb1a582a5ed383",
+  "candidate": "4bdee783bb31982180a5bbd7650d6ccf6a1a7b98",
+  "feeProfile": "crypto_placeholder",
+  "makerFee": 0.005,
+  "takerFee": 0.005,
+  "source": "Same native four-case fixture reduced to one 360-bar crypto case; synthetic candles/credentials, real modules and passive final-state observer."
+}

@@ -1462,6 +1462,7 @@ class OGZPrimeV14Bot {
       patternChecker: this.patternChecker,
       get trai() { return traiOwner.trai; },
       backtestRecorder: this.backtestRecorder,
+      executeTrade: this.executeTrade.bind(this),
       runtimeConfig: resolvedConfig.config,
       // DynamicPositionSizer NOT WIRED - stats printing disabled
     });

@@ -1,0 +1,349 @@
+{
+  "base": "0a2b6d3c4e552e5f8cf9d8c313ea337254792c43",
+  "candidate": "de9e4f5e526c5016160c7544aa98a6882e1a5fe4",
+  "committedDependency": "5a5a2d568f2520bd417bb6f1516d5960d1e6df20",
+  "copiedSources": [
+    {
+      "path": "core/BacktestRunner.js",
+      "ref": "0a2b6d3c4e552e5f8cf9d8c313ea337254792c43",
+      "version": "base",
+      "savedPath": "source/base/core/BacktestRunner.js",
+      "sha256": "10eff51c82b466bed7d966e22dac431174bf9a2483bbe9189ca403911d8715c7",
+      "blob": "69c5c0cd9b2ec7bd2ed09602f5338e3e9cc4feb4",
+      "lines": 763
+    },
+    {
+      "path": "run-empire-v2.js",
+      "ref": "0a2b6d3c4e552e5f8cf9d8c313ea337254792c43",
+      "version": "base",
+      "savedPath": "source/base/run-empire-v2.js",
+      "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+      "blob": "eaf9e58a8ab87e247db9dbe33221df830a3d0ab2",
+      "lines": 4050
+    },
+    {
+      "path": "tools/BACKTEST-MATRIX.md",
+      "ref": "0a2b6d3c4e552e5f8cf9d8c313ea337254792c43",
+      "version": "base",
+      "savedPath": "source/base/tools/BACKTEST-MATRIX.md",
+      "sha256": "c69fc68d376ae6d1f2210f1d1ec73256b56e06ada16cfc195dd393fccc7c8a9f",
+      "blob": "97fd914b5193d1c363feb8aef616551da9dfdbb5",
+      "lines": 83
+    },
+    {
+      "path": "tools/backtest-matrix.py",
+      "ref": "0a2b6d3c4e552e5f8cf9d8c313ea337254792c43",
+      "version": "base",
+      "savedPath": "source/base/tools/backtest-matrix.py",
+      "sha256": "6fc4d360cdbe4e3749b9fe7e7bbef5a187509c2ed35f36e4b9df94ec48d09ad8",
+      "blob": "e4b412eb526e0dccad9b7bf9b369cef41c81925f",
+      "lines": 745
+    },
+    {
+      "path": "config/internals.json",
+      "ref": "de9e4f5e526c5016160c7544aa98a6882e1a5fe4",
+      "version": "candidate",
+      "savedPath": "source/candidate/config/internals.json",
+      "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "blob": "3b23b6faff2587f105ab7968475ab888b281e689",
+      "lines": 2949
+    },
+    {
+      "path": "config/settings.json",
+      "ref": "de9e4f5e526c5016160c7544aa98a6882e1a5fe4",
+      "version": "candidate",
+      "savedPath": "source/candidate/config/settings.json",
+      "sha256": "41d46c6d9f9f098022464c091520dfbfdac9f8312fda51178eaadd7ba565f484",
+      "blob": "937df125f754f8372d63ae77364f76cd36c5b3df",
+      "lines": 3947
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "ref": "de9e4f5e526c5016160c7544aa98a6882e1a5fe4",
+      "version": "candidate",
+      "savedPath": "source/candidate/core/BacktestRecorder.js",
+      "sha256": "dfbc6d3ceb29cd6429b930a75925a922bc403d132fae13beea0ba6495de7ee9f",
+      "blob": "4f2b2fe8a3522e30d9f7ecca7e2008e90ca78b17",
+      "lines": 803
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "ref": "de9e4f5e526c5016160c7544aa98a6882e1a5fe4",
+      "version": "candidate",
+      "savedPath": "source/candidate/core/BacktestRunner.js",
+      "sha256": "2d9ee034496f7bc571f0f2f9f876c068e3207650e722e94e6d38c8564d3ec24f",
+      "blob": "0c36c445354ee7d1dd88427a8e5d08a7bcd67461",
+      "lines": 742
+    },
+    {
+      "path": "core/FeeModel.js",
+      "ref": "de9e4f5e526c5016160c7544aa98a6882e1a5fe4",
+      "version": "candidate",
+      "savedPath": "source/candidate/core/FeeModel.js",
+      "sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "blob": "7fd28afa389811f7849277d85a9344261bb49130",
+      "lines": 174
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "ref": "de9e4f5e526c5016160c7544aa98a6882e1a5fe4",
+      "version": "candidate",
+      "savedPath": "source/candidate/core/OrderExecutor.js",
+      "sha256": "f6bae8e02cde1e0a68cea5385c99ecdff9fef5fefd202206f63a0753cbc03804",
+      "blob": "f0a2d84404d4b4310ae026057ec241a19d480d0e",
+      "lines": 5781
+    },
+    {
+      "path": "core/StateManager.js",
+      "ref": "de9e4f5e526c5016160c7544aa98a6882e1a5fe4",
+      "version": "candidate",
+      "savedPath": "source/candidate/core/StateManager.js",
+      "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+      "blob": "809d3825c1ec3cc5503de33856f0da7c9ff6cea7",
+      "lines": 5115
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "ref": "de9e4f5e526c5016160c7544aa98a6882e1a5fe4",
+      "version": "candidate",
+      "savedPath": "source/candidate/core/StrategyOrchestrator.js",
+      "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+      "blob": "196d163f2530b9c19262e4d9b62bf33d6f419833",
+      "lines": 3119
+    },
+    {
+      "path": "core/TradeIntelligenceEngine.js",
+      "ref": "de9e4f5e526c5016160c7544aa98a6882e1a5fe4",
+      "version": "candidate",
+      "savedPath": "source/candidate/core/TradeIntelligenceEngine.js",
+      "sha256": "29d9e341738cf900ebda0498a639881a865081aef31880181ff5ab87fe2c28d0",
+      "blob": "700f51aab365d6a541000311e55394ca692a378a",
+      "lines": 1378
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "ref": "de9e4f5e526c5016160c7544aa98a6882e1a5fe4",
+      "version": "candidate",
+      "savedPath": "source/candidate/core/TradingLoop.js",
+      "sha256": "476b5cc1070e976fbffeab41345f6395652e5cc5e625c3c6b755097145dd84ff",
+      "blob": "95573b5dbc230df9dc26b47bbb55e909613d61a8",
+      "lines": 2310
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "ref": "de9e4f5e526c5016160c7544aa98a6882e1a5fe4",
+      "version": "candidate",
+      "savedPath": "source/candidate/foundation/ConfigLoader.js",
+      "sha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+      "blob": "07be7cbb7247cecf92a0ee28e4aad15d8288930b",
+      "lines": 4668
+    },
+    {
+      "path": "run-empire-v2.js",
+      "ref": "de9e4f5e526c5016160c7544aa98a6882e1a5fe4",
+      "version": "candidate",
+      "savedPath": "source/candidate/run-empire-v2.js",
+      "sha256": "82591cfdff07d098963ca0aba3229ccf3e2fcf88b7ad93378652204cc213483f",
+      "blob": "440e51c52e4a110cf843f6d9fd36d8aef9305fda",
+      "lines": 4051
+    },
+    {
+      "path": "scripts/test-isolated.py",
+      "ref": "de9e4f5e526c5016160c7544aa98a6882e1a5fe4",
+      "version": "candidate",
+      "savedPath": "source/candidate/scripts/test-isolated.py",
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "blob": "a8cecbf24b5ab53620ffca2c3d5cc67c2974b5f6",
+      "lines": 114
+    },
+    {
+      "path": "tools/BACKTEST-MATRIX.md",
+      "ref": "de9e4f5e526c5016160c7544aa98a6882e1a5fe4",
+      "version": "candidate",
+      "savedPath": "source/candidate/tools/BACKTEST-MATRIX.md",
+      "sha256": "e057d8fcb632669a1d07867a7ef87b96bb5dbc2f10b6a4558d403dca3f7cd160",
+      "blob": "447c9d66123c2042d9d28a4d030d33e55904c3b2",
+      "lines": 83
+    },
+    {
+      "path": "tools/backtest-matrix.py",
+      "ref": "de9e4f5e526c5016160c7544aa98a6882e1a5fe4",
+      "version": "candidate",
+      "savedPath": "source/candidate/tools/backtest-matrix.py",
+      "sha256": "172a4cf4627adbdebe4b9d13c0c81a657e6f2c83f214831e118151459daa98b1",
+      "blob": "448ce1192d64037ec3ac2ddf0443aa6a05059b6f",
+      "lines": 745
+    },
+    {
+      "path": "tools/backtest-worker-env.js",
+      "ref": "de9e4f5e526c5016160c7544aa98a6882e1a5fe4",
+      "version": "candidate",
+      "savedPath": "source/candidate/tools/backtest-worker-env.js",
+      "sha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+      "blob": "7e20694c8fbb35d25b59b72f6773b30e88a5d99e",
+      "lines": 235
+    },
+    {
+      "path": "tools/campaign-integrity.js",
+      "ref": "de9e4f5e526c5016160c7544aa98a6882e1a5fe4",
+      "version": "candidate",
+      "savedPath": "source/candidate/tools/campaign-integrity.js",
+      "sha256": "43480f6a456ec9bcd4d2f0ebeef7fc6f22fd9c403743518ba8e3a48fe76f9bbf",
+      "blob": "9bf2be5ae8dc7e8de682b2d232e333c19ac0cbc6",
+      "lines": 541
+    }
+  ],
+  "restoration": [
+    {
+      "path": "config/internals.json",
+      "baseSha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "candidateSha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7"
+    },
+    {
+      "path": "config/settings.json",
+      "baseSha256": "41d46c6d9f9f098022464c091520dfbfdac9f8312fda51178eaadd7ba565f484",
+      "candidateSha256": "41d46c6d9f9f098022464c091520dfbfdac9f8312fda51178eaadd7ba565f484"
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "baseSha256": "dfbc6d3ceb29cd6429b930a75925a922bc403d132fae13beea0ba6495de7ee9f",
+      "candidateSha256": "dfbc6d3ceb29cd6429b930a75925a922bc403d132fae13beea0ba6495de7ee9f"
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "baseSha256": "10eff51c82b466bed7d966e22dac431174bf9a2483bbe9189ca403911d8715c7",
+      "candidateSha256": "2d9ee034496f7bc571f0f2f9f876c068e3207650e722e94e6d38c8564d3ec24f"
+    },
+    {
+      "path": "core/EnhancedPatternRecognition.js",
+      "baseSha256": "3358f596a02c93fd2f468c5160e44493d2db38013e3f0f1d77c8e4bf5bfb9d39",
+      "candidateSha256": "3358f596a02c93fd2f468c5160e44493d2db38013e3f0f1d77c8e4bf5bfb9d39"
+    },
+    {
+      "path": "core/ExitContractManager.js",
+      "baseSha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+      "candidateSha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "baseSha256": "f6bae8e02cde1e0a68cea5385c99ecdff9fef5fefd202206f63a0753cbc03804",
+      "candidateSha256": "f6bae8e02cde1e0a68cea5385c99ecdff9fef5fefd202206f63a0753cbc03804"
+    },
+    {
+      "path": "core/StateManager.js",
+      "baseSha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+      "candidateSha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff"
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "baseSha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+      "candidateSha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739"
+    },
+    {
+      "path": "core/TRAIDecisionModule.js",
+      "baseSha256": "8fe62ee8f07d9456cfe2bd3b7b0a8008358846f09fb245dc7c5bc05eb28f1a97",
+      "candidateSha256": "8fe62ee8f07d9456cfe2bd3b7b0a8008358846f09fb245dc7c5bc05eb28f1a97"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "baseSha256": "476b5cc1070e976fbffeab41345f6395652e5cc5e625c3c6b755097145dd84ff",
+      "candidateSha256": "476b5cc1070e976fbffeab41345f6395652e5cc5e625c3c6b755097145dd84ff"
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "baseSha256": "5cb8fd7cf79f3f2b7b47872f21fb733ab5dc769f78dc540518794c26d1017fb5",
+      "candidateSha256": "5cb8fd7cf79f3f2b7b47872f21fb733ab5dc769f78dc540518794c26d1017fb5"
+    },
+    {
+      "path": "core/dto/DecisionLedgerSchema.js",
+      "baseSha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+      "candidateSha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "baseSha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+      "candidateSha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869"
+    },
+    {
+      "path": "modules/DonchianBreakout.js",
+      "baseSha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+      "candidateSha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9"
+    },
+    {
+      "path": "modules/EMATrendRetest.js",
+      "baseSha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+      "candidateSha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba"
+    },
+    {
+      "path": "modules/NoWickImbalance.js",
+      "baseSha256": "d838e1f44cae20a3e98a175bc08c5e95f6b2fa1787e01baa5927c2471bcd341e",
+      "candidateSha256": "d838e1f44cae20a3e98a175bc08c5e95f6b2fa1787e01baa5927c2471bcd341e"
+    },
+    {
+      "path": "modules/PropSafeEMAPullback.js",
+      "baseSha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+      "candidateSha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393"
+    },
+    {
+      "path": "modules/RSI2MeanReversion.js",
+      "baseSha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+      "candidateSha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611"
+    },
+    {
+      "path": "modules/TimeSeriesMomentum.js",
+      "baseSha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+      "candidateSha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900"
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "baseSha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+      "candidateSha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "baseSha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+      "candidateSha256": "82591cfdff07d098963ca0aba3229ccf3e2fcf88b7ad93378652204cc213483f"
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "baseSha256": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689",
+      "candidateSha256": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689"
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "baseSha256": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a",
+      "candidateSha256": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a"
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "baseSha256": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43",
+      "candidateSha256": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43"
+    },
+    {
+      "path": "tools/backtest-worker-env.js",
+      "baseSha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+      "candidateSha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473"
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "baseSha256": "461b95e9f4cd4be243edbe4d21a988efab008a6691de8afe2b2add11b034a0c0",
+      "candidateSha256": "461b95e9f4cd4be243edbe4d21a988efab008a6691de8afe2b2add11b034a0c0"
+    },
+    {
+      "path": "tools/backtest-matrix.py",
+      "baseSha256": "6fc4d360cdbe4e3749b9fe7e7bbef5a187509c2ed35f36e4b9df94ec48d09ad8",
+      "candidateSha256": "172a4cf4627adbdebe4b9d13c0c81a657e6f2c83f214831e118151459daa98b1"
+    },
+    {
+      "path": "tools/BACKTEST-MATRIX.md",
+      "baseSha256": "c69fc68d376ae6d1f2210f1d1ec73256b56e06ada16cfc195dd393fccc7c8a9f",
+      "candidateSha256": "e057d8fcb632669a1d07867a7ef87b96bb5dbc2f10b6a4558d403dca3f7cd160"
+    },
+    {
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "baseSha256": "00d124bbf097343878fd163b15f3ca817595393a67f5691f9e1326b1dfab9644",
+      "candidateSha256": "00d124bbf097343878fd163b15f3ca817595393a67f5691f9e1326b1dfab9644"
+    }
+  ],
+  "isolatedConfigMutation": "See SYNTHETIC-SETTINGS-CHANGES.json and exact descriptors. No production code was altered after source restoration."
+}
