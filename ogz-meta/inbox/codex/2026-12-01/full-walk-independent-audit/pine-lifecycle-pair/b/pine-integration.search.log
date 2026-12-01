@@ -1,0 +1,264 @@
+ogzprime-ssl-server.js:91:const PineTALib = require('./pine-transpiler/core/PineTALib');
+ogzprime-ssl-server.js:457:    // Compute real indicators from candle data using PineTALib
+ogzprime-ssl-server.js:464:      rsi = PineTALib.rsi(closes, ConfigLoader.getInternalsFileValue('dashboard.marketSnapshot.rsiPeriod'));
+ogzprime-ssl-server.js:465:      ema9 = PineTALib.ema(closes, ConfigLoader.getInternalsFileValue('dashboard.marketSnapshot.emaFastPeriod'));
+ogzprime-ssl-server.js:466:      ema21 = PineTALib.ema(closes, ConfigLoader.getInternalsFileValue('dashboard.marketSnapshot.emaSlowPeriod'));
+ogzprime-ssl-server.js:467:      atr = PineTALib.atr(highs, lows, closes, ConfigLoader.getInternalsFileValue('dashboard.marketSnapshot.atrPeriod'));
+pine-transpiler/__tests__/PineTALib.edge-evidence.test.js:1:const PineTALib = require('../core/PineTALib');
+pine-transpiler/__tests__/PineTALib.edge-evidence.test.js:10:describe('PineTALib edge evidence (Kimi adversarial recheck)', () => {
+pine-transpiler/__tests__/PineTALib.edge-evidence.test.js:12:    expect(PineTALib.wma([5], 1)).toBe(5);
+pine-transpiler/__tests__/PineTALib.edge-evidence.test.js:16:    expect(PineTALib.rma([1, 2, 3], 3)).toBeCloseTo(2, 10);
+pine-transpiler/__tests__/PineTALib.edge-evidence.test.js:17:    expect(PineTALib.rma([1, 2], 3)).toBeNull();
+pine-transpiler/__tests__/PineTALib.edge-evidence.test.js:21:    expect(PineTALib.linreg([1, 2, 3, 4, 5], 3, 3)).toBeCloseTo(2, 10);
+pine-transpiler/__tests__/PineTALib.edge-evidence.test.js:25:    expect(PineTALib.stoch([10, 12, 14], [15, 15, 15], [15, 15, 15], 3)).toBeNull();
+pine-transpiler/__tests__/PineTALib.edge-evidence.test.js:29:    expect(PineTALib.cross([1, 2, 3], [3, 2, 1])).toBe(true);
+pine-transpiler/__tests__/PineTALib.edge-evidence.test.js:30:    expect(PineTALib.cross([3, 2, 1], [1, 2, 3])).toBe(true);
+pine-transpiler/__tests__/PineTALib.edge-evidence.test.js:31:    expect(PineTALib.cross([1, 2, 3], [0, 0, 0])).toBe(false);
+pine-transpiler/__tests__/PineParityHarness.test.js:11:const tmpDir = path.join(__dirname, '.tmp-pine-parity');
+pine-transpiler/__tests__/PineParityHarness.test.js:21:  const pinePath = path.join(tmpDir, 'fixture.pine');
+pine-transpiler/__tests__/PineParityHarness.test.js:48:    pineSourcePath: 'fixture.pine',
+pine-transpiler/__tests__/PineParityHarness.test.js:83:    const pinePath = path.join(tmpDir, 'fixture.pine');
+pine-transpiler/__tests__/PineParityHarness.test.js:125:      pineSourcePath: 'fixture.pine',
+pine-transpiler/__tests__/PineParityHarness.test.js:179:      'pine-transpiler',
+pine-transpiler/__tests__/PineParityHarness.test.js:190:      path.join(repoRoot, 'pine-transpiler', 'fixtures', 'parity', 'tradingview', 'sms-v4-candles.csv'),
+pine-transpiler/__tests__/PineParityHarness.test.js:191:      path.join(repoRoot, 'pine-transpiler', 'fixtures', 'parity', 'tradingview', 'sms-v4-trades.csv'),
+pine-transpiler/core/PineStrategyBridge.js:1:// core/PineStrategyBridge.js
+pine-transpiler/core/PineStrategyBridge.js:2:class PineStrategyBridge {
+pine-transpiler/core/PineStrategyBridge.js:71:  // Runtime helpers (read-only) - Pine script property access
+pine-transpiler/core/PineStrategyBridge.js:136:      signal.reason = `Pine ${signal.direction === 'buy' ? 'Long' : 'Short'} entry`;
+pine-transpiler/core/PineStrategyBridge.js:174:module.exports = PineStrategyBridge;
+pine-transpiler/tools/pine-import.js:2:// tools/pine-import.js
+pine-transpiler/tools/pine-import.js:5:const PineFeatureScanner = require('../core/PineFeatureScanner');
+pine-transpiler/tools/pine-import.js:10:    console.error('Usage: node tools/pine-import.js path/to/strategy.pine');
+pine-transpiler/tools/pine-import.js:15:  const scanner = new PineFeatureScanner();
+pine-transpiler/tools/pine-import.js:18:  console.log('\n--- Pine Feature Scan ---');
+pine-transpiler/tools/pine-import.js:27:  const moduleName = path.basename(srcPath, '.pine');
+pine-transpiler/tools/pine-import.js:32: * Requires: pine-transpiler/core/*
+pine-transpiler/tools/pine-import.js:34:const PineRuntime = require('../core/PineRuntime');
+pine-transpiler/tools/pine-import.js:38:const runtime = new PineRuntime(SOURCE);
+pine-transpiler/__tests__/PineRuntime.tv-oracle.test.js:1:const PineRuntime = require('../core/PineRuntime');
+pine-transpiler/__tests__/PineRuntime.tv-oracle.test.js:4:// The probe battery (pine-transpiler/probes/tv-semantics-probe.pine, v5
+pine-transpiler/__tests__/PineRuntime.tv-oracle.test.js:26:  const runtime = new PineRuntime(
+pine-transpiler/__tests__/PineRuntime.tv-oracle.test.js:68:      new PineRuntime(
+pine-transpiler/__tests__/PineRuntime.cast-fns.test.js:1:const PineRuntime = require('../core/PineRuntime');
+pine-transpiler/__tests__/PineRuntime.cast-fns.test.js:12:  const runtime = new PineRuntime(
+pine-transpiler/__tests__/PineRuntime.cast-fns.test.js:60:    // Pine: any na argument -> na.
+pine-transpiler/__tests__/PineRuntime.cast-fns.test.js:76:    const runtime = new PineRuntime(
+modules/SmartMoneySweep.js:4: * Port of SmartMoneySweep v4 PineScript to Node.js.
+modules/SmartMoneySweep.js:5: * PineScript answer key: TSLA 15m, 207 trades, PF 1.555.
+modules/SmartMoneySweep.js:708:  // CONFIDENCE SCORING — Matches PineScript exactly
+modules/SmartMoneySweep.js:877:  // EXIT LEVELS — SL/TP from PineScript logic
+pine-transpiler/__tests__/PineRuntime.noop-ta-arg.repro.test.js:1:const PineRuntime = require('../core/PineRuntime');
+pine-transpiler/__tests__/PineRuntime.noop-ta-arg.repro.test.js:29:    new PineRuntime(script);
+pine-transpiler/__tests__/PineRuntime.noop-ta-arg.repro.test.js:47:  const runtime = new PineRuntime(script);
+pine-transpiler/__tests__/PineRuntime.noop-ta-arg.repro.test.js:61:// is legal TV Pine (type-inferred, compiles fine there), so accepting it is
+pine-transpiler/__tests__/PineRuntime.noop-ta-arg.repro.test.js:65:test('unused color argument to a user function is legal TV Pine - runs clean', () => {
+pine-transpiler/__tests__/PineRuntime.noop-ta-arg.repro.test.js:73:  const runtime = new PineRuntime(script);
+pine-transpiler/__tests__/PineRuntime.noop-ta-arg.repro.test.js:88:  const runtime = new PineRuntime(script);
+pine-transpiler/__tests__/PineRuntime.noop-ta-arg.repro.test.js:108:  const runtime = new PineRuntime(script);
+pine-transpiler/__tests__/PineTupleAssignment.test.js:1:const PineLexer = require('../core/PineLexer');
+pine-transpiler/__tests__/PineTupleAssignment.test.js:2:const PineParser = require('../core/PineParser');
+pine-transpiler/__tests__/PineTupleAssignment.test.js:3:const PineRuntime = require('../core/PineRuntime');
+pine-transpiler/__tests__/PineTupleAssignment.test.js:4:const PineTALib = require('../core/PineTALib');
+pine-transpiler/__tests__/PineTupleAssignment.test.js:6:describe('Pine tuple assignment T-B1', () => {
+pine-transpiler/__tests__/PineTupleAssignment.test.js:8:    const lexer = new PineLexer('[macdLine, signalLine, histLine] = ta.macd(close, 3, 5, 3)');
+pine-transpiler/__tests__/PineTupleAssignment.test.js:9:    const parser = new PineParser(lexer.lex());
+pine-transpiler/__tests__/PineTupleAssignment.test.js:31:    const [macdLine, signalLine, histLine] = PineTALib.macd(closes, 3, 5, 3);
+pine-transpiler/__tests__/PineTupleAssignment.test.js:39:    const runtime = new PineRuntime([
+pine-transpiler/__tests__/PineTupleAssignment.test.js:63:    const runtime = new PineRuntime([
+pine-transpiler/core/PineArray.js:15:  // Static versions that Pine expects (array.set(arr, idx, val) syntax)
+public/index.html:5:<meta name="description" content="Risk management execution engine for traders. Plug in your strategies, backtest with real fees, deploy to live markets. 11 broker adapters, Pine Script transpiler, exit contracts sealed at entry, every decision logged. First month free.">
+public/index.html:10:<meta property="og:description" content="Risk management execution engine for traders. Plug in your strategies, backtest with real fees, deploy to live markets. 11 broker adapters, Pine Script transpiler, exit contracts sealed at entry, every decision logged. First month free.">
+public/index.html:15:<meta name="twitter:description" content="Risk management execution engine for traders. Plug in your strategies, backtest with real fees, deploy to live markets. 11 broker adapters, Pine Script transpiler, exit contracts sealed at entry, every decision logged. First month free.">
+public/index.html:19:<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"OGZPrime","applicationCategory":"FinanceApplication","operatingSystem":"Web","url":"https://www.ogzprime.com","description":"Risk management execution engine for algorithmic trading. Multi-broker, multi-asset, with a Pine Script transpiler and full decision logging.","offers":[{"@type":"Offer","name":"Starter","price":"19","priceCurrency":"USD"},{"@type":"Offer","name":"Core","price":"49","priceCurrency":"USD"},{"@type":"Offer","name":"Pro","price":"149","priceCurrency":"USD"}]}</script>
+public/index.html:80:      <div style="font-family:'Space Mono',monospace; font-size:13px; color:#dc2626; text-transform:uppercase; letter-spacing:2px; margin-bottom:8px;">Pine Script Transpiler</div>
+public/index.html:82:      <p style="color:#888; font-size:15px; max-width:480px; margin:0 auto;">Drop your .pine files in. Full lexer, parser, AST runtime, and TA library. No rewrite. No vendor lock-in. Your code, real infrastructure.</p>
+pine-transpiler/core/PineRuntime.js:1:// core/PineRuntime.js
+pine-transpiler/core/PineRuntime.js:3:const PineTALib = require('./PineTALib');
+pine-transpiler/core/PineRuntime.js:5:const PineStrategyBridge = require('./PineStrategyBridge');
+pine-transpiler/core/PineRuntime.js:23:// same ta.* dispatcher, so old-Pine scripts compute with the identical
+pine-transpiler/core/PineRuntime.js:46:// Checked numeric functions - Pine's rules at the FUNCTION boundary, never
+pine-transpiler/core/PineRuntime.js:193:// ta.* methods special-cased by the runtime dispatcher beyond PineTALib statics.
+pine-transpiler/core/PineRuntime.js:204:class PineRuntime {
+pine-transpiler/core/PineRuntime.js:206:    const Lexer = require('./PineLexer');
+pine-transpiler/core/PineRuntime.js:207:    const Parser = require('./PineParser');
+pine-transpiler/core/PineRuntime.js:237:    this.bridge = new PineStrategyBridge();
+pine-transpiler/core/PineRuntime.js:309:      ta: new Set([...staticNames(PineTALib), ...TA_SPECIAL_METHODS]),
+pine-transpiler/core/PineRuntime.js:312:        Object.getOwnPropertyNames(PineStrategyBridge.prototype).filter(
+pine-transpiler/core/PineRuntime.js:435:              // Math verbatim plus Pine spellings like math.avg).
+pine-transpiler/core/PineRuntime.js:607:      const error = new Error(`Pine load refused: unsupported feature(s): ${names.join(', ')}`);
+pine-transpiler/core/PineRuntime.js:620:      `Unsupported Pine feature reached runtime (${detail}) - unreachable: ` +
+pine-transpiler/core/PineRuntime.js:634:  // Checked operator semantics - Pine's rules, never JavaScript's.
+pine-transpiler/core/PineRuntime.js:637:  // x/0=Infinity) is structurally unreachable from Pine programs.
+pine-transpiler/core/PineRuntime.js:829:      strategyName: this.hostContext.strategyName || this.hostContext.moduleName || 'PineRuntime',
+pine-transpiler/core/PineRuntime.js:838:      pine: {
+pine-transpiler/core/PineRuntime.js:852:        item.pine?.method === record.pine.method &&
+pine-transpiler/core/PineRuntime.js:853:        item.pine?.node === record.pine.node
+pine-transpiler/core/PineRuntime.js:860:    console.error(`[PineRuntime] STRATEGY_UNAVAILABLE source=${source} reason=${reason}${detail ? ` error=${detail}` : ''}`);
+pine-transpiler/core/PineRuntime.js:1023:        if (node.name === 'ta') return PineTALib;
+pine-transpiler/core/PineRuntime.js:1051:        // na in value position is Pine's empty value
+pine-transpiler/core/PineRuntime.js:1124:          // A cosmetic value in a unary op is invalid Pine - fail loud, never
+pine-transpiler/core/PineRuntime.js:1167:          // Pine (TV rejects color-in-bool-context at compile time) - fail loud.
+pine-transpiler/core/PineRuntime.js:1175:          // booleans (Pine's and/or return bool, never a JS-style operand
+pine-transpiler/core/PineRuntime.js:1199:          // color-valued BRANCHES are valid Pine everywhere (cond ? color.red :
+pine-transpiler/core/PineRuntime.js:1201:          // invalid Pine and must fail loud, not act truthy.
+pine-transpiler/core/PineRuntime.js:1379:      if (obj === PineTALib) {
+pine-transpiler/core/PineRuntime.js:1644:          if (arg.name === 'ta') return constantSeries(PineTALib);
+pine-transpiler/core/PineRuntime.js:1812:        return this._roundToTick(PineTALib[method](series, length));
+pine-transpiler/core/PineRuntime.js:1834:        return this._roundToTick(PineTALib.vwma(series, volume, length));
+pine-transpiler/core/PineRuntime.js:1841:        return this._roundToTick(PineTALib.linreg(series, length, offset));
+pine-transpiler/core/PineRuntime.js:1849:        return PineTALib.stoch(source, highs, lows, length);
+pine-transpiler/core/PineRuntime.js:1852:        // Pine: ta.atr(length) - implicitly uses high, low, close
+pine-transpiler/core/PineRuntime.js:1855:        return this._roundToTick(PineTALib.atr(getSeries('high'), getSeries('low'), getSeries('close'), length));
+pine-transpiler/core/PineRuntime.js:1865:        return PineTALib.macd(series, fastLength, slowLength, signalLength);
+pine-transpiler/core/PineRuntime.js:1868:        // Pine: ta.vwap(src) or ta.vwap() - default src is hlc3
+pine-transpiler/core/PineRuntime.js:1871:        return this._roundToTick(PineTALib.vwap(source, getSeries('volume')));
+pine-transpiler/core/PineRuntime.js:1890:        return PineTALib[method](seriesA, seriesB);
+pine-transpiler/core/PineRuntime.js:1926:        if (typeof PineTALib[method] === 'function') {
+pine-transpiler/core/PineRuntime.js:1928:          return PineTALib[method](...evaluated);
+pine-transpiler/core/PineRuntime.js:1988:    if (name === 'ta') return PineTALib;
+pine-transpiler/core/PineRuntime.js:2026:module.exports = PineRuntime;
+pine-transpiler/__tests__/PineTALib.golden.test.js:1:const PineTALib = require('../core/PineTALib');
+pine-transpiler/__tests__/PineTALib.golden.test.js:62:describe('PineTALib TradingView goldens — SMA / highest / lowest', () => {
+pine-transpiler/__tests__/PineTALib.golden.test.js:66:    expect(PineTALib.sma(s, 3)).toBeCloseTo(9, 10);
+pine-transpiler/__tests__/PineTALib.golden.test.js:68:    expect(PineTALib.sma(s, 10)).toBeCloseTo(5.5, 10);
+pine-transpiler/__tests__/PineTALib.golden.test.js:73:    expect(PineTALib.sma([1, 2], 3)).toBeNull();
+pine-transpiler/__tests__/PineTALib.golden.test.js:79:    expect(PineTALib.highest(s, 4)).toBe(9);
+pine-transpiler/__tests__/PineTALib.golden.test.js:80:    expect(PineTALib.lowest(s, 4)).toBe(2);
+pine-transpiler/__tests__/PineTALib.golden.test.js:82:    expect(PineTALib.highest([3, 1], 3)).toBeNull();
+pine-transpiler/__tests__/PineTALib.golden.test.js:83:    expect(PineTALib.lowest([3, 1], 3)).toBeNull();
+pine-transpiler/__tests__/PineTALib.golden.test.js:87:describe('PineTALib TradingView goldens — EMA', () => {
+pine-transpiler/__tests__/PineTALib.golden.test.js:97:    expect(PineTALib.ema(series, len)).toBeCloseTo(40, 10);
+pine-transpiler/__tests__/PineTALib.golden.test.js:102:    expect(PineTALib.ema([10, 20], 3)).toBeNull();
+pine-transpiler/__tests__/PineTALib.golden.test.js:106:describe('PineTALib TradingView goldens — RSI', () => {
+pine-transpiler/__tests__/PineTALib.golden.test.js:117:    expect(PineTALib.rsi(series, length)).toBeCloseTo(tvReference, 10);
+pine-transpiler/__tests__/PineTALib.golden.test.js:122:    expect(PineTALib.rsi([10, 11, 12], 3)).toBeNull();
+pine-transpiler/__tests__/PineTALib.golden.test.js:126:describe('PineTALib TradingView goldens — ATR', () => {
+pine-transpiler/__tests__/PineTALib.golden.test.js:139:    expect(PineTALib.atr(high, low, close, length)).toBeCloseTo(tvReference, 10);
+pine-transpiler/__tests__/PineTALib.golden.test.js:147:    expect(PineTALib.atr([10, 12], [8, 9], [9, 11], 3)).toBeNull();
+pine-transpiler/__tests__/PineTALib.golden.test.js:151:describe('PineTALib TradingView goldens — stdev', () => {
+pine-transpiler/__tests__/PineTALib.golden.test.js:163:    expect(PineTALib.stdev(series, length)).toBeCloseTo(Math.sqrt(5), 10);
+pine-transpiler/__tests__/PineTALib.golden.test.js:168:    expect(PineTALib.stdev([2, 4, 6], 4)).toBeNull();
+pine-transpiler/__tests__/PineTALib.golden.test.js:172:describe('PineTALib TradingView goldens — VWAP', () => {
+pine-transpiler/__tests__/PineTALib.golden.test.js:179:    expect(PineTALib.vwap(source, volume)).toBeCloseTo(manual, 10);
+pine-transpiler/__tests__/PineTALib.golden.test.js:184:    expect(PineTALib.vwap([1, 2], [0, 0])).toBeNull();
+pine-transpiler/__tests__/PineTALib.golden.test.js:188:describe('PineTALib TradingView goldens — VWMA', () => {
+pine-transpiler/__tests__/PineTALib.golden.test.js:195:    expect(PineTALib.vwma(source, volume, 3)).toBeCloseTo(manual, 10);
+pine-transpiler/__tests__/PineTALib.golden.test.js:199:    expect(PineTALib.vwma([1, 2], [10, 20], 3)).toBeNull();
+pine-transpiler/__tests__/PineTALib.golden.test.js:200:    expect(PineTALib.vwma([1, 2, 3], [0, 0, 0], 3)).toBeNull();
+pine-transpiler/__tests__/PineTALib.golden.test.js:204:describe('PineTALib TradingView goldens — crossover / crossunder', () => {
+pine-transpiler/__tests__/PineTALib.golden.test.js:207:    expect(PineTALib.crossover([1, 2], [2, 1])).toBe(true);
+pine-transpiler/__tests__/PineTALib.golden.test.js:208:    expect(PineTALib.crossover([2, 2], [1, 1])).toBe(false);
+pine-transpiler/__tests__/PineTALib.golden.test.js:209:    expect(PineTALib.crossover([2, 3], [2, 1])).toBe(true);
+pine-transpiler/__tests__/PineTALib.golden.test.js:210:    expect(PineTALib.crossover([2, 2], [2, 2])).toBe(false);
+pine-transpiler/__tests__/PineTALib.golden.test.js:215:    expect(PineTALib.crossunder([2, 1], [1, 2])).toBe(true);
+pine-transpiler/__tests__/PineTALib.golden.test.js:216:    expect(PineTALib.crossunder([1, 1], [2, 2])).toBe(false);
+pine-transpiler/__tests__/PineTALib.golden.test.js:217:    expect(PineTALib.crossunder([2, 1], [2, 3])).toBe(true);
+pine-transpiler/__tests__/PineTALib.golden.test.js:218:    expect(PineTALib.crossunder([2, 2], [2, 2])).toBe(false);
+pine-transpiler/__tests__/PineTALib.golden.test.js:222:describe('PineTALib TradingView goldens — edge cases', () => {
+pine-transpiler/__tests__/PineTALib.golden.test.js:224:    expect(PineTALib.sma([1, 2, 3], 0)).toBeNull();
+pine-transpiler/__tests__/PineTALib.golden.test.js:225:    expect(PineTALib.ema([1, 2, 3], 0)).toBeNull();
+pine-transpiler/__tests__/PineTALib.golden.test.js:226:    expect(PineTALib.rsi([1, 2, 3], 0)).toBeNull();
+pine-transpiler/__tests__/PineTALib.golden.test.js:227:    expect(PineTALib.atr([1], [1], [1], 0)).toBeNull();
+pine-transpiler/__tests__/PineTALib.golden.test.js:228:    expect(PineTALib.highest([1], 0)).toBeNull();
+pine-transpiler/__tests__/PineTALib.golden.test.js:229:    expect(PineTALib.lowest([1], 0)).toBeNull();
+pine-transpiler/__tests__/PineTALib.golden.test.js:230:    expect(PineTALib.stdev([1, 2, 3], 0)).toBeNull();
+pine-transpiler/__tests__/PineTALib.golden.test.js:235:    expect(PineTALib.crossover([1], [2])).toBe(false);
+pine-transpiler/__tests__/PineTALib.golden.test.js:236:    expect(PineTALib.crossunder([1], [2])).toBe(false);
+pine-transpiler/__tests__/PineRuntime.fabrication-purge.test.js:1:const PineRuntime = require('../core/PineRuntime');
+pine-transpiler/__tests__/PineRuntime.fabrication-purge.test.js:11:  const runtime = new PineRuntime(['//@version=5', 'indicator("fabrication purge")', ...script].join('\n'));
+pine-transpiler/__tests__/PineRuntime.fabrication-purge.test.js:16:describe('PineRuntime fabrication purge', () => {
+pine-transpiler/__tests__/PineRuntime.fabrication-purge.test.js:97:    const runtime = new PineRuntime([
+pine-transpiler/__tests__/PineRuntime.fabrication-purge.test.js:129:      const runtime = new PineRuntime([
+pine-transpiler/__tests__/PineRuntime.fabrication-purge.test.js:159:    ], candles.slice(0, 2))).toThrow(/Pine load refused/);
+test/mercury-index-scope.test.js:104:    expect(config.isPathIgnoredByMercury('pine-transpiler/fixtures/input.json')).toBe(true);
+pine-transpiler/modules/SmartMoneySweep-v4.js:2: * Auto-generated from SmartMoneySweep-v4.pine - DO NOT EDIT MANUALLY
+pine-transpiler/modules/SmartMoneySweep-v4.js:3: * Requires: pine-transpiler/core/*
+pine-transpiler/modules/SmartMoneySweep-v4.js:5:const PineRuntime = require('../core/PineRuntime');
+pine-transpiler/modules/SmartMoneySweep-v4.js:716:const runtime = new PineRuntime(SOURCE);
+tools/strategy-parity.js:3: * strategy-parity.js — Dual-run harness (native vs PineRuntime module)
+tools/strategy-parity.js:90:    if (!approxEq(n[k], p[k], eps)) return { ok: false, key: k, native: n[k], pine: p[k] };
+tools/strategy-parity.js:114:  const pinePath = path.join(projectRoot, 'pine-transpiler/modules/SmartMoneySweep-v4.js');
+tools/strategy-parity.js:147:        row.pine = dp;
+tools/strategy-parity.js:160:        row.pine = cp;
+public/features.html:4:<title>Features — OGZPrime | Strategy Orchestrator, Pine Transpiler, 4-Layer Risk</title>
+public/features.html:5:<meta name="description" content="Strategy orchestrator, exit contracts sealed at birth, 4-layer risk management, Pine Script transpiler, TRAI AI brain, and a decision ledger that logs every action. 11 broker adapters.">
+public/features.html:9:<meta property="og:title" content="Features — OGZPrime | Strategy Orchestrator, Pine Transpiler, 4-Layer Risk">
+public/features.html:10:<meta property="og:description" content="Strategy orchestrator, exit contracts sealed at birth, 4-layer risk management, Pine Script transpiler, TRAI AI brain, and a decision ledger that logs every action. 11 broker adapters.">
+public/features.html:14:<meta name="twitter:title" content="Features — OGZPrime | Strategy Orchestrator, Pine Transpiler, 4-Layer Risk">
+public/features.html:15:<meta name="twitter:description" content="Strategy orchestrator, exit contracts sealed at birth, 4-layer risk management, Pine Script transpiler, TRAI AI brain, and a decision ledger that logs every action. 11 broker adapters.">
+public/features.html:136:      <h2 style="font-family:'Space Mono',monospace; font-size:26px; color:#dc2626; margin:0 0 14px;">Pine Script Transpiler</h2>
+public/features.html:137:      <p style="color:#a0a0a0; font-size:15px; margin:0 0 14px;">Your TradingView strategies aren't trapped anymore. Drop your .pine files in — the transpiler converts them to native OGZPrime strategies. Full lexer, parser, AST runtime, and TA library.</p>
+public/features.html:146:        <span style="font-family:'JetBrains Mono',monospace; font-size:11px; color:#666; margin-left:8px;">ogz transpile</span>
+public/features.html:149:        <div style="color:#888;">$ ogz transpile my_strategy.pine</div>
+pine-transpiler/__tests__/PineFeatureScanner.refusal.test.js:4:const PineFeatureScanner = require('../core/PineFeatureScanner');
+pine-transpiler/__tests__/PineFeatureScanner.refusal.test.js:7:const importCli = path.join(repoRoot, 'pine-transpiler', 'tools', 'pine-import.js');
+pine-transpiler/__tests__/PineFeatureScanner.refusal.test.js:8:const tmpDir = path.join(__dirname, '.tmp-pine-import-refusal');
+pine-transpiler/__tests__/PineFeatureScanner.refusal.test.js:10:describe('PineFeatureScanner refusal gate', () => {
+pine-transpiler/__tests__/PineFeatureScanner.refusal.test.js:39:    const scanner = new PineFeatureScanner();
+pine-transpiler/__tests__/PineFeatureScanner.refusal.test.js:48:    const result = new PineFeatureScanner().scan(
+pine-transpiler/__tests__/PineFeatureScanner.refusal.test.js:59:      path.join(repoRoot, 'pine-transpiler', 'modules', 'SmartMoneySweep-v4.js'),
+pine-transpiler/__tests__/PineFeatureScanner.refusal.test.js:65:    const result = new PineFeatureScanner().scan(sourceMatch[1]);
+pine-transpiler/__tests__/PineFeatureScanner.refusal.test.js:74:    const result = new PineFeatureScanner().scan(`
+pine-transpiler/__tests__/PineFeatureScanner.refusal.test.js:84:    const result = new PineFeatureScanner().scan(
+pine-transpiler/__tests__/PineFeatureScanner.refusal.test.js:93:describe('pine-import refusal gate', () => {
+pine-transpiler/__tests__/PineFeatureScanner.refusal.test.js:101:    fs.rmSync(path.join(repoRoot, 'pine-transpiler', 'modules', 'refuse-lookahead.js'), { force: true });
+pine-transpiler/__tests__/PineFeatureScanner.refusal.test.js:105:    const pinePath = path.join(tmpDir, 'refuse-lookahead.pine');
+pine-transpiler/__tests__/PineFeatureScanner.refusal.test.js:118:    expect(result.stderr).toContain('Pine import refused');
+pine-transpiler/__tests__/PineFeatureScanner.refusal.test.js:120:    expect(fs.existsSync(path.join(repoRoot, 'pine-transpiler', 'modules', 'refuse-lookahead.js'))).toBe(false);
+pine-transpiler/__tests__/PineCorpus.catalog.test.js:3:const PineRuntime = require('../core/PineRuntime');
+pine-transpiler/__tests__/PineCorpus.catalog.test.js:19:  ? fs.readdirSync(corpusDir).filter((f) => f.endsWith('.pine')).sort()
+pine-transpiler/__tests__/PineCorpus.catalog.test.js:25:    new PineRuntime(source);
+public/pricing.html:92:          <div style="color:#ccc; font-size:13px; padding-left:18px; position:relative;"><span style="position:absolute; left:0; color:#ffd700;">✓</span> Pine Script transpiler</div>
+pine-transpiler/core/PineLexer.js:1:// core/PineLexer.js
+pine-transpiler/core/PineLexer.js:2:class PineLexer {
+pine-transpiler/core/PineLexer.js:239:module.exports = PineLexer;
+pine-transpiler/core/PineTALib.js:1:// core/PineTALib.js
+pine-transpiler/core/PineTALib.js:4:class PineTALib {
+pine-transpiler/core/PineTALib.js:257:module.exports = PineTALib;
+scripts/test-isolated.py:15:    'tests', 'scripts', 'tools', 'pine-transpiler', 'backtest', 'trai_brain',
+src/indicators/ogzTwoPoleOscillator.js:9: * Inspired by general oscillator concepts, NOT copied from any Pine script
+core/ogzTwoPoleOscillator.js:9: * Inspired by general oscillator concepts, NOT copied from any Pine script
+pine-transpiler/core/PineParityHarness.js:4:const PineRuntime = require('./PineRuntime');
+pine-transpiler/core/PineParityHarness.js:232:  const runtime = new PineRuntime(pineSource);
+pine-transpiler/core/PineFeatureScanner.js:1:// core/PineFeatureScanner.js
+pine-transpiler/core/PineFeatureScanner.js:2:class PineFeatureScanner {
+pine-transpiler/core/PineFeatureScanner.js:145:    const error = new Error(`Pine import refused: unsupported repaint/untested feature(s): ${names}. ${reasons}`);
+pine-transpiler/core/PineFeatureScanner.js:153:module.exports = PineFeatureScanner;
+pine-transpiler/__tests__/PineRuntime.load-refusal.test.js:1:const PineRuntime = require('../core/PineRuntime');
+pine-transpiler/__tests__/PineRuntime.load-refusal.test.js:3:// Known-answer probes for the load gate: every unsupported Pine feature
+pine-transpiler/__tests__/PineRuntime.load-refusal.test.js:8:describe('PineRuntime load gate refuses unsupported features by name', () => {
+pine-transpiler/__tests__/PineRuntime.load-refusal.test.js:47:      new PineRuntime(source);
+pine-transpiler/__tests__/PineRuntime.load-refusal.test.js:69:      new PineRuntime(source);
+pine-transpiler/__tests__/PineRuntime.load-refusal.test.js:101:    expect(() => new PineRuntime(source)).not.toThrow();
+pine-transpiler/__tests__/PineRuntime.load-refusal.test.js:112:    const runtime = new PineRuntime(source);
+pine-transpiler/__tests__/PineRuntime.load-refusal.test.js:127:    const runtime = new PineRuntime('plot(close)');
+pine-transpiler/__tests__/PineRuntime.load-refusal.test.js:141:    const runtime = new PineRuntime('plot(close)');
+pine-transpiler/__tests__/PineParser.call-vs-def.test.js:1:const PineLexer = require('../core/PineLexer');
+pine-transpiler/__tests__/PineParser.call-vs-def.test.js:2:const PineParser = require('../core/PineParser');
+pine-transpiler/__tests__/PineParser.call-vs-def.test.js:12:  return new PineParser(new PineLexer(source).lex()).parse();
+pine-transpiler/__tests__/PineParser.call-vs-def.test.js:49:describe('old-Pine comma-separated declarations (madrid-ribbon shape)', () => {
+pine-transpiler/__tests__/PineParser.call-vs-def.test.js:64:describe('PineParser call-vs-definition dispatch', () => {
+pine-transpiler/__tests__/PineRuntime.sms-v4-behavior.test.js:3:const PineRuntime = require('../core/PineRuntime');
+pine-transpiler/__tests__/PineRuntime.sms-v4-behavior.test.js:9:    path.join(repoRoot, 'pine-transpiler', 'modules', 'SmartMoneySweep-v4.js'),
+pine-transpiler/__tests__/PineRuntime.sms-v4-behavior.test.js:25:      new PineRuntime(loadSmsSource());
+pine-transpiler/__tests__/PineRuntime.sms-v4-behavior.test.js:75:    const runtime = new PineRuntime(CORPUS);
+pine-transpiler/__tests__/PineRuntime.sms-v4-behavior.test.js:96:    const runtime = new PineRuntime(
+pine-transpiler/__tests__/PineRuntime.sms-v4-behavior.test.js:121:    const runtime = new PineRuntime(
+pine-transpiler/helpers/SessionTracker.js:3: * Bridges Pine Script's time() and session() functions.
+pine-transpiler/__tests__/PineRuntime.type-violation.test.js:1:const PineRuntime = require('../core/PineRuntime');
+pine-transpiler/__tests__/PineRuntime.type-violation.test.js:21:    new PineRuntime(buildScript(bodyLines));
+pine-transpiler/__tests__/PineRuntime.type-violation.test.js:29:  const runtime = new PineRuntime(buildScript(bodyLines));
+pine-transpiler/__tests__/PineRuntime.type-violation.test.js:151:    const runtime = new PineRuntime(
+pine-transpiler/__tests__/PineRuntime.type-violation.test.js:162:    const runtime = new PineRuntime(
+pine-transpiler/__tests__/PineRuntime.type-violation.test.js:169:    const runtime = new PineRuntime(
+pine-transpiler/__tests__/PineRuntime.type-violation.test.js:178:    const runtime = new PineRuntime(
+public/learn/crypto-trading-bot-strategies.html:20:  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Crypto Trading Bot Strategies That Survive Backtesting","description":"Trend following, mean reversion, breakout, and confluence bot strategies \u2014 what breaks each one after fees, and the testing gauntlet that separates edge from noise.","datePublished":"2026-07-03","dateModified":"2026-07-03","mainEntityOfPage":"https://www.ogzprime.com/learn/crypto-trading-bot-strategies.html","author":{"@type":"Organization","name":"OGZPrime","url":"https://www.ogzprime.com/"},"publisher":{"@type":"Organization","name":"OGZPrime","logo":{"@type":"ImageObject","url":"https://www.ogzprime.com/assets/logos/ogz-logo-white.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.ogzprime.com/"},{"@type":"ListItem","position":2,"name":"Learn","item":"https://www.ogzprime.com/learn/"},{"@type":"ListItem","position":3,"name":"Bot Strategies","item":"https://www.ogzprime.com/learn/crypto-trading-bot-strategies.html"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the most profitable crypto trading bot strategy?","acceptedAnswer":{"@type":"Answer","text":"There isn't a static answer \u2014 profitability depends on market regime, fees, and execution. Trend following earns in trending markets and bleeds in ranges; mean reversion does the opposite. Durable results come from validating a specific, fee-aware implementation out-of-sample, not from picking a named strategy off a list."}},{"@type":"Question","name":"Do RSI and MACD strategies actually work for bots?","acceptedAnswer":{"@type":"Answer","text":"As standalone triggers, rarely after fees \u2014 they're the most crowded signals in existence. As components in a filtered system (e.g., RSI entries only in a confirmed range, with defined exits and sizing), they can contribute real edge. The test is out-of-sample performance after costs."}},{"@type":"Question","name":"How many strategies should a trading bot run?","acceptedAnswer":{"@type":"Answer","text":"More than one, if each is independently validated \u2014 different strategies earn in different regimes. But they should compete for trades rather than blend signals, and you need per-strategy attribution to know which ones to keep."}},{"@type":"Question","name":"Can I use TradingView Pine Script strategies in a bot?","acceptedAnswer":{"@type":"Answer","text":"Often, with translation. Pine Script logic (indicators, entry/exit conditions) can usually be re-implemented in a bot platform's strategy format. OGZPrime includes Pine-transpiler tooling to help port existing Pine strategies into its strategy template."}}]}]}</script>
+public/learn/crypto-trading-bot-strategies.html:112:    <h3>Can I use TradingView Pine Script strategies in a bot?</h3>
+public/learn/crypto-trading-bot-strategies.html:113:    <p>Often, with translation. Pine Script logic (indicators, entry/exit conditions) can usually be re-implemented in a bot platform's strategy format. OGZPrime includes Pine-transpiler tooling to help port existing Pine strategies into its strategy template.</p>
+pine-transpiler/core/PineParser.js:1:// core/PineParser.js
+pine-transpiler/core/PineParser.js:2:class PineParser {
+pine-transpiler/core/PineParser.js:6:    // Old-Pine comma-separated declarations (a = 1, b = 2, ... on one
+pine-transpiler/core/PineParser.js:214:    // Old-Pine multi-declaration: `a = expr, b = expr, ...`. A statement-
+pine-transpiler/core/PineParser.js:282:    // Pine v5: condition is just an expression, no mandatory parens
+pine-transpiler/core/PineParser.js:739:module.exports = PineParser;

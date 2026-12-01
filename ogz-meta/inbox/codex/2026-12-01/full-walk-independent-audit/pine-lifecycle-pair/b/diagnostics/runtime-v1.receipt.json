@@ -1,0 +1,46 @@
+{
+  "label": "runtime-v1",
+  "started": "2026-12-01T17:58:29.927596+00:00",
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/fixtures/runtime-probes-v1.js",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/fixtures/runtime-probes-v1.js"
+  ],
+  "cwd": "/opt/ogzprime/OGZPMLV2",
+  "head": "3344e397aed8ff7b08c4a98388261698fff2815f",
+  "fixtures": {
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/fixtures/runtime-probes-v1.js": "fb9703898248d1310f2f0b29adefacd3a149ca87b706f7f62ed863924c4363f8"
+  },
+  "source_sha256": {
+    "core/IndicatorCalculator.js": "6f6f7c813740a5f02839584f87bf8dcf0b01fb57e9acee70377fe5a52e0ba155",
+    "core/StrategyOrchestrator.js": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+    "ogzprime-ssl-server.js": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+    "package.json": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d",
+    "pine-transpiler/core/PineArray.js": "0b159a05274a25b5581ca68d262413bf72b165681d156b097d00cb39a44e2901",
+    "pine-transpiler/core/PineFeatureScanner.js": "b2e56f4025f41ee7882fa91a5c524c3085a530d26dea1390b66e0c7161fe3aab",
+    "pine-transpiler/core/PineLexer.js": "9d2472ab0d9e803a9882f3955f0a82e6dfb7294e400de9a743b641b0bb6eba80",
+    "pine-transpiler/core/PineParityHarness.js": "fe0ed9c016fd94c734ccb219aefd6c64a009118a4d8ecb75417a53588d0307bb",
+    "pine-transpiler/core/PineParser.js": "4a70e93981118f6ed923765b1bf78f45e9272b1a78ce426239b6df5c7712ac4d",
+    "pine-transpiler/core/PineRuntime.js": "129939e8794fb661f0a4ec0718259a653f75192ca11649df7e4b1e258d379a52",
+    "pine-transpiler/core/PineStrategyBridge.js": "f3cee47a117158d2840b1e7601aff85c0cbb32c59ecdd429bdcc5670d98e33a6",
+    "pine-transpiler/core/PineTALib.js": "a0222c949e560c499a78e8762b22594599eed87785c9fb887542eb463f13e2bb",
+    "pine-transpiler/helpers/SessionTracker.js": "438e65a48758231de8a122b1acaec19af5b7fa83843c9309d930e7d600ecd82a",
+    "pine-transpiler/modules/SmartMoneySweep-v4.js": "37d840c7f199293d190cde43f10e40462ce34d4cca69e72dd36bd3eead3087dd",
+    "pine-transpiler/tools/pine-import.js": "341ad22a8681d1ae320683631ff16bec8f288bbbd4ac757eed36b95ed77371a2",
+    "pinescript/SmartMoneySweep-v4.pine": "e6ba157b99e39e2701098bee227bc9396fbb0058f54f6066c9fc9909593a4a90",
+    "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+    "tools/strategy-parity.js": "59db5f1e200fcfb620bed76fe84b8e7a17695fa4b55ad3067822cab90bec158a"
+  },
+  "stubs": [],
+  "environment": "isolation launcher clears supervisor and sandbox environment",
+  "finished": "2026-12-01T17:58:30.967507+00:00",
+  "exit_status": 0,
+  "stdout": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/diagnostics/runtime-v1.stdout.log",
+  "stdout_sha256": "bf97de15cb44cadd4aeaacae8e77f70053902da3b6806660f9ba3e625762c9eb",
+  "stderr": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/diagnostics/runtime-v1.stderr.log",
+  "stderr_sha256": "28465e410eb515acebb6ef5daec4b640d52717996ec0b7665f39a72a5bdb149b"
+}

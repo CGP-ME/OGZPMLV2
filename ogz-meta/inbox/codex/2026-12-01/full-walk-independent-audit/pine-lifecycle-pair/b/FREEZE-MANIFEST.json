@@ -1,0 +1,432 @@
+{
+  "freeze_time": "2026-12-01T18:31:10.059366+00:00",
+  "investigator": "pine_complete_b",
+  "independent": true,
+  "root": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b",
+  "source_head": "3344e397aed8ff7b08c4a98388261698fff2815f",
+  "source_branch": "codex/archive-legacy-env",
+  "file_count": 57,
+  "files": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/ALIGNMENT-RECEIPT.md",
+      "bytes": 9067,
+      "lines": 78,
+      "sha256": "8c03dbc302179588f9f91cb55921767ef99de233c9910237bb8975670ebcdc22"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/ARCHITECTURE.md",
+      "bytes": 9216,
+      "lines": 58,
+      "sha256": "deb480cb64aa22aa04691f82e1ffff7d90c8cbe4da6db58ff361e6081f69696a"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/BASELINE.json",
+      "bytes": 4788,
+      "lines": 142,
+      "sha256": "3bc342b3944e27bfaaa26e7723d4d2df14c41e0f254133806a8112939d07be50"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/COVERAGE.md",
+      "bytes": 18554,
+      "lines": 89,
+      "sha256": "752ad489d1a8da0363abad2b2c8f061c1f130cc1e5ebc85103c56c8e38f2e666"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/DIAGNOSTICS.md",
+      "bytes": 14374,
+      "lines": 184,
+      "sha256": "4b9914b68ee0d22424ec4c7e85cf5afadb9a9c82a8e888170e58d5fdf4eb2939"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/EXPOSURE-NOTE.md",
+      "bytes": 2701,
+      "lines": 13,
+      "sha256": "c0dbe193f83b90c7450cdeb7258f4dfc801442ebca903397af14a5adf863d290"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/FREEZE.md",
+      "bytes": 4165,
+      "lines": 23,
+      "sha256": "0f8ecec6bdaa6408c15b48d277a8fae303a38b560425bade17a2746f52c4fba4"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/GENERATED-SOURCE-EQUIVALENCE.json",
+      "bytes": 342,
+      "lines": 10,
+      "sha256": "f829cb063d1afa642838843dd7feb95fe641509a8944f49e36326133612b2c98"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/PRIMARY-SEMANTICS.md",
+      "bytes": 6490,
+      "lines": 31,
+      "sha256": "315c6c5922e534ca8ae8032ac6d9b994b1270591d156bc19ad00b7d7b21360e5"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/READ-COVERAGE.json",
+      "bytes": 44887,
+      "lines": 1589,
+      "sha256": "fd7a9196c44e6098acb827df7aa3a743e016f8586d726c9019f80134dfdfba8e"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/READ-COVERAGE.md",
+      "bytes": 11714,
+      "lines": 81,
+      "sha256": "2a212e7261182ad944cf7893c94e695d00fd57eb641c4bdc4a357792ed6f3311"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/READ-MANIFEST.jsonl",
+      "bytes": 24920,
+      "lines": 110,
+      "sha256": "2a0978361ca1bf497041ad4ca1fdbd92f6f7e729158fe419f4911e2953423418"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/REPORT.md",
+      "bytes": 31222,
+      "lines": 168,
+      "sha256": "b51df620bfbe9a5857c09351eebf23ad57301888e2560c6ec575d8dc02aa86dc"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/SEARCH-RECEIPT.json",
+      "bytes": 27019,
+      "lines": 712,
+      "sha256": "0bfd2492f29ae90ee8d0323eeddcc914ef9109a61461c8c1c7ac79dc4ad46d01"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/SOURCE-BOUNDARY.json",
+      "bytes": 9084,
+      "lines": 169,
+      "sha256": "0f1240deaffb1fec0f030d559416556ca43c31d48b36f9d61704888cef700627"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/SUBSYSTEM-INVENTORY.json",
+      "bytes": 11210,
+      "lines": 380,
+      "sha256": "884b4ba2311eac5fa81865e0b6f1ba32cfa95c2cd6fd880fef485a20758ee8f4"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/bridge-feedback.search.log",
+      "bytes": 630,
+      "lines": 7,
+      "sha256": "6ae509f73c82aa43061f9fed07fe0d2a21a4e92b9857962cee672047d4c67f81"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/bridge-feedback.search.stderr.log",
+      "bytes": 0,
+      "lines": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/diagnostics/corpus-v1.receipt.json",
+      "bytes": 8917,
+      "lines": 92,
+      "sha256": "e9f030cbeadeb89a959b877be734e611a76bc433be8d951a4711af653c7b5fe1"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/diagnostics/corpus-v1.stderr.log",
+      "bytes": 94,
+      "lines": 1,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/diagnostics/corpus-v1.stdout.log",
+      "bytes": 36020,
+      "lines": 28,
+      "sha256": "b94dcf2ec825534e3c16a24e8e0ecb27b303e7f404e089a8413edc8761d79a4b"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/diagnostics/existing-pine-tests-v1.receipt.json",
+      "bytes": 8708,
+      "lines": 92,
+      "sha256": "d4dd21d1894fa847e5214511e412ed170a6d5c46a079cc72d8e7b99ff5a983ce"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/diagnostics/existing-pine-tests-v1.stderr.log",
+      "bytes": 2149,
+      "lines": 44,
+      "sha256": "edb7513691067bf5bc7012f5ccc377399669fb6448743a59a44456ba6890ae8d"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/diagnostics/existing-pine-tests-v1.stdout.log",
+      "bytes": 0,
+      "lines": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/diagnostics/existing-pine-tests-v2.receipt.json",
+      "bytes": 9280,
+      "lines": 95,
+      "sha256": "d6b558a29f05e9f5fa004009f05b7f869d2a18759b149f5ab9e9d5af6770e6a7"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/diagnostics/existing-pine-tests-v2.stderr.log",
+      "bytes": 5297,
+      "lines": 155,
+      "sha256": "6b69842b04ec129a560b4dd296663f30e9283fc5dae1a1215c9006776431f7db"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/diagnostics/existing-pine-tests-v2.stdout.log",
+      "bytes": 3718,
+      "lines": 26,
+      "sha256": "ee3a8f9bc573404f445df6f67e8ea27f8f8d1045d435db9b28ff1a841c169391"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/diagnostics/import-v1.receipt.json",
+      "bytes": 8693,
+      "lines": 90,
+      "sha256": "93a1d51c4f64d5f2f45e3355c596d6382d0827205d697c44bd781acffebc586e"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/diagnostics/import-v1.stderr.log",
+      "bytes": 215,
+      "lines": 2,
+      "sha256": "d82509f9f3954cb71af671dde7e4105538b3d178b04aeaf8822dcdbfe69e3234"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/diagnostics/import-v1.stdout.log",
+      "bytes": 10229,
+      "lines": 8,
+      "sha256": "d7a3c679c0773ecbbd979bbd6453ecd7aff73fbaa7bcb75f977e24f2f1677237"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/diagnostics/runtime-v1.receipt.json",
+      "bytes": 3297,
+      "lines": 46,
+      "sha256": "a9c36c765e06c00f237bbc4a7852041964bc875dfd52709d44e69d11a9dd904f"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/diagnostics/runtime-v1.stderr.log",
+      "bytes": 650,
+      "lines": 5,
+      "sha256": "28465e410eb515acebb6ef5daec4b640d52717996ec0b7665f39a72a5bdb149b"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/diagnostics/runtime-v1.stdout.log",
+      "bytes": 28791,
+      "lines": 46,
+      "sha256": "bf97de15cb44cadd4aeaacae8e77f70053902da3b6806660f9ba3e625762c9eb"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/diagnostics/supplement-v3.receipt.json",
+      "bytes": 9382,
+      "lines": 97,
+      "sha256": "db1cbd29249f1ca30b6769a63ccd5c6f4fd421f2dd9bea18249ab2fd6daab147"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/diagnostics/supplement-v3.stderr.log",
+      "bytes": 94,
+      "lines": 1,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/diagnostics/supplement-v3.stdout.log",
+      "bytes": 7032,
+      "lines": 8,
+      "sha256": "67a6f3dd16722e0d716c52e8924a4acb6eac60e6c6137e5b210ee86fcf2fc136"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/diagnostics/supplement-v4.receipt.json",
+      "bytes": 9382,
+      "lines": 97,
+      "sha256": "be5820e0a9bf8e16b78a37635667def6c866ece476adb8400c182b66bb646be5"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/diagnostics/supplement-v4.stderr.log",
+      "bytes": 216,
+      "lines": 2,
+      "sha256": "87dc8fadfcac1a2fd571802b573f04e9c0091edd8701e76dbcebe5ace41eb580"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/diagnostics/supplement-v4.stdout.log",
+      "bytes": 8517,
+      "lines": 8,
+      "sha256": "5549373ccc1a701fb5b3c8eb244d69d593a2baec47d4aaf3f346a8cd610076e3"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/diagnostics/versioned-v2.receipt.json",
+      "bytes": 8998,
+      "lines": 93,
+      "sha256": "b972b7cc0651847c850d8aa902e342c5f74b4d96faac128d8f5bee2c827f65c0"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/diagnostics/versioned-v2.stderr.log",
+      "bytes": 406,
+      "lines": 3,
+      "sha256": "db363edca5b17f68850773efc12f8b6f46ec5be077f15282a936aed7f9df78f0"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/diagnostics/versioned-v2.stdout.log",
+      "bytes": 12753,
+      "lines": 22,
+      "sha256": "6c4af64654667c48a4ac45390463465d41e21b45bf808904822d6754f610b896"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/fixtures/corpus-probe-v1.js",
+      "bytes": 2957,
+      "lines": 44,
+      "sha256": "6145ddaa7c2198b26f488724de051e6616877f31ca9662d9ee4596cf22234fdf"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/fixtures/corpus-source-v1.json",
+      "bytes": 135836,
+      "lines": 132,
+      "sha256": "68f4bcb94b4deeb95a7cc18c861ab4911aecf712058e6dbdce7461438511c410"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/fixtures/existing-tests-bootstrap-v2.js",
+      "bytes": 1042,
+      "lines": 14,
+      "sha256": "f3ccd361e5ae5a2ed33552230f7eab3ea7289948b0834f365839e38ddcf3bc03"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/fixtures/import-probe-v1.js",
+      "bytes": 3024,
+      "lines": 37,
+      "sha256": "2e06d263205808e05528257e1f68c3db8d6ec33fb52c624ab4dd4e6de8660000"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/fixtures/runtime-probes-v1.js",
+      "bytes": 8986,
+      "lines": 100,
+      "sha256": "fb9703898248d1310f2f0b29adefacd3a149ca87b706f7f62ed863924c4363f8"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/fixtures/supplement-v3.js",
+      "bytes": 3138,
+      "lines": 46,
+      "sha256": "a4232939f1a7d8ffaed2b3152a21d2d670c98dc5a09cbde7f8145b7f9f336304"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/fixtures/supplement-v4.js",
+      "bytes": 3145,
+      "lines": 46,
+      "sha256": "d29ee43a67e4a61a86511783ae0c2ecf1535a73cd322e8186cdb54aae58a0bbd"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/fixtures/versioned-probes-v2.js",
+      "bytes": 2860,
+      "lines": 35,
+      "sha256": "ee378c0e8845e4ee5f848f94e7edccf50f23148b262c63c58916c9eb9cde1e5d"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/handoff-discovery.search.log",
+      "bytes": 34462,
+      "lines": 322,
+      "sha256": "33c114edd05069ffad2e0e01c06b0833fbcea705562c81c5406271c08bb24237"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/pine-integration.search.log",
+      "bytes": 33654,
+      "lines": 264,
+      "sha256": "215219413db653086da1ddd8554766cbeb3be7a34bd2829229761c67fdd20daa"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/pine-integration.search.stderr.log",
+      "bytes": 0,
+      "lines": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/read-source.py",
+      "bytes": 736,
+      "lines": 18,
+      "sha256": "0f23538039a8a6d55fab4cb90b5e57e13abf6356d1499ce8c776bde5ac2d991d"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/registration-loaders.search.log",
+      "bytes": 70774,
+      "lines": 4,
+      "sha256": "80c3f05fc5a1126f46188b97771d06eee8aec183044ff9f6986c2f168cfa1aef"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/registration-loaders.search.stderr.log",
+      "bytes": 0,
+      "lines": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/run-diagnostic.py",
+      "bytes": 2157,
+      "lines": 37,
+      "sha256": "367adee8385a71627c9fac6f90f66aa0a584ea39b5bef659f6e2aa9b1b072294"
+    }
+  ],
+  "diagnostic_attempts": [
+    {
+      "label": "corpus-v1",
+      "exit_status": 0,
+      "fixture_identities": {
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/fixtures/corpus-probe-v1.js": "6145ddaa7c2198b26f488724de051e6616877f31ca9662d9ee4596cf22234fdf",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/fixtures/corpus-source-v1.json": "68f4bcb94b4deeb95a7cc18c861ab4911aecf712058e6dbdce7461438511c410"
+      },
+      "stdout_sha256": "b94dcf2ec825534e3c16a24e8e0ecb27b303e7f404e089a8413edc8761d79a4b",
+      "stderr_sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    },
+    {
+      "label": "existing-pine-tests-v1",
+      "exit_status": 1,
+      "fixture_identities": {
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/fixtures/runtime-probes-v1.js": "fb9703898248d1310f2f0b29adefacd3a149ca87b706f7f62ed863924c4363f8"
+      },
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "edb7513691067bf5bc7012f5ccc377399669fb6448743a59a44456ba6890ae8d"
+    },
+    {
+      "label": "existing-pine-tests-v2",
+      "exit_status": 0,
+      "fixture_identities": {
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/fixtures/existing-tests-bootstrap-v2.js": "f3ccd361e5ae5a2ed33552230f7eab3ea7289948b0834f365839e38ddcf3bc03",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/fixtures/corpus-source-v1.json": "68f4bcb94b4deeb95a7cc18c861ab4911aecf712058e6dbdce7461438511c410"
+      },
+      "stdout_sha256": "ee3a8f9bc573404f445df6f67e8ea27f8f8d1045d435db9b28ff1a841c169391",
+      "stderr_sha256": "6b69842b04ec129a560b4dd296663f30e9283fc5dae1a1215c9006776431f7db"
+    },
+    {
+      "label": "import-v1",
+      "exit_status": 0,
+      "fixture_identities": {
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/fixtures/import-probe-v1.js": "2e06d263205808e05528257e1f68c3db8d6ec33fb52c624ab4dd4e6de8660000"
+      },
+      "stdout_sha256": "d7a3c679c0773ecbbd979bbd6453ecd7aff73fbaa7bcb75f977e24f2f1677237",
+      "stderr_sha256": "d82509f9f3954cb71af671dde7e4105538b3d178b04aeaf8822dcdbfe69e3234"
+    },
+    {
+      "label": "runtime-v1",
+      "exit_status": 0,
+      "fixture_identities": {
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/fixtures/runtime-probes-v1.js": "fb9703898248d1310f2f0b29adefacd3a149ca87b706f7f62ed863924c4363f8"
+      },
+      "stdout_sha256": "bf97de15cb44cadd4aeaacae8e77f70053902da3b6806660f9ba3e625762c9eb",
+      "stderr_sha256": "28465e410eb515acebb6ef5daec4b640d52717996ec0b7665f39a72a5bdb149b"
+    },
+    {
+      "label": "supplement-v3",
+      "exit_status": 0,
+      "fixture_identities": {
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/fixtures/supplement-v3.js": "a4232939f1a7d8ffaed2b3152a21d2d670c98dc5a09cbde7f8145b7f9f336304"
+      },
+      "stdout_sha256": "67a6f3dd16722e0d716c52e8924a4acb6eac60e6c6137e5b210ee86fcf2fc136",
+      "stderr_sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    },
+    {
+      "label": "supplement-v4",
+      "exit_status": 0,
+      "fixture_identities": {
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/fixtures/supplement-v4.js": "d29ee43a67e4a61a86511783ae0c2ecf1535a73cd322e8186cdb54aae58a0bbd"
+      },
+      "stdout_sha256": "5549373ccc1a701fb5b3c8eb244d69d593a2baec47d4aaf3f346a8cd610076e3",
+      "stderr_sha256": "87dc8fadfcac1a2fd571802b573f04e9c0091edd8701e76dbcebe5ace41eb580"
+    },
+    {
+      "label": "versioned-v2",
+      "exit_status": 0,
+      "fixture_identities": {
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/fixtures/versioned-probes-v2.js": "ee378c0e8845e4ee5f848f94e7edccf50f23148b262c63c58916c9eb9cde1e5d"
+      },
+      "stdout_sha256": "6c4af64654667c48a4ac45390463465d41e21b45bf808904822d6754f610b896",
+      "stderr_sha256": "db363edca5b17f68850773efc12f8b6f46ec5be077f15282a936aed7f9df78f0"
+    }
+  ],
+  "excludes": [
+    "FREEZE-MANIFEST.json (self hash reported separately)"
+  ]
+}

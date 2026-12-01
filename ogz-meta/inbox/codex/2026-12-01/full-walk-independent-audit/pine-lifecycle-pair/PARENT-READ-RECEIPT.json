@@ -1,0 +1,292 @@
+{
+  "priorParentTechnicalExposure": "Earlier incomplete Pine source notes and prior strategy/frontend research were read by the parent; not supplied to this fresh pair before independent freeze.",
+  "completedReads": [
+    "a/read_source.py (full)",
+    "a/custody.py (full)",
+    "b/read-source.py (full)",
+    "a/execute_probe.py (full)",
+    "a/fixtures/semantics-v1.cjs (full)",
+    "a/diagnostic-semantics-v1/command.json (full)",
+    "b/run-diagnostic.py (full)",
+    "b/fixtures/runtime-probes-v1.js (full)",
+    "b/diagnostics/runtime-v1.receipt.json (full)",
+    "b/diagnostics/runtime-v1.stdout.log (all 46 lines, two untruncated reads)",
+    "b/diagnostics/runtime-v1.stderr.log (full)",
+    "a/fixtures/corpus-v1.cjs (full)",
+    "a/fixtures/corpus-v2.cjs (full)",
+    "b/fixtures/corpus-probe-v1.js (full)",
+    "a/GENERATED-SOURCE-EQUIVALENCE.json (full)",
+    "b/GENERATED-SOURCE-EQUIVALENCE.json (full)",
+    "a/diagnostic-corpus-v1/result.json (full)",
+    "a/diagnostic-corpus-v2/result.json (full)",
+    "b/diagnostics/corpus-v1.receipt.json (full)",
+    "a/fixtures/capability-v1.cjs (full)",
+    "a/fixtures/semantics-v2.cjs (full)",
+    "a/diagnostic-capability-v1/stdout.log and stderr.log (full)",
+    "a/diagnostic-semantics-v2/stdout.log and stderr.log (full)",
+    "b/fixtures/versioned-probes-v2.js (full)",
+    "b/fixtures/import-probe-v1.js (full)",
+    "b/fixtures/existing-tests-bootstrap-v2.js (full)",
+    "b/diagnostics/versioned-v2.stdout.log and stderr.log (full)",
+    "b/diagnostics/import-v1.stdout.log and stderr.log (full)",
+    "b/diagnostics/existing-pine-tests-v1.stderr.log (full)",
+    "b/diagnostics/existing-pine-tests-v2.stderr.log (full)",
+    "a/ARCHITECTURE.md (full pre-freeze draft; final hash requires verification)",
+    "a/OFFICIAL-SOURCES.md (full pre-freeze draft; final hash requires verification)",
+    "a/REPORT.md (full pre-freeze draft; verify final delta)",
+    "a/COVERAGE-MATRIX.md (full pre-freeze draft; verify final delta)",
+    "a/SOURCE-READ-MANIFEST.md (full pre-freeze draft; verify final delta)",
+    "b/ARCHITECTURE.md (full draft; later agent reported evaluate/evaluateBar wording correction)",
+    "b/COVERAGE.md (full pre-freeze draft)",
+    "b/DIAGNOSTICS.md (six-attempt draft; supplemental attempts require final read)",
+    "b/PRIMARY-SEMANTICS.md (full pre-freeze draft)",
+    "a/fixtures/native-reference-v1.cjs (full)",
+    "a/diagnostic-native-reference-v1/stdout.log and stderr.log (full)",
+    "full-walk README.md and RESEARCH-COVERAGE.md (full; first combined output truncated then missing sections recovered)",
+    "custom-strategies/PAUSED.md (full, historical parent partial)",
+    "a/DIAGNOSTIC-LEDGER.md (full final)",
+    "a/BOUNDARY-EXPOSURES.json (full final; no underlying result/proof files reopened)",
+    "a/README.md (full final)",
+    "a/FREEZE-RECEIPT.json (full)",
+    "a/CUSTODY-COMPARISON.json (full)",
+    "b/REPORT.md (all 166 lines, three bounded reads)",
+    "b/DIAGNOSTICS.md supplemental sections and final exposure note (full)",
+    "b/fixtures/supplement-v3.js and supplement-v4.js (full)",
+    "b/diagnostics/supplement-v4.stdout.log and stderr.log (full)",
+    "b/SOURCE-BOUNDARY.json (full)",
+    "b/ARCHITECTURE.md final evaluate(candle)/context correction (all affected matches read)",
+    "b/COVERAGE.md final supplemental-count/host-context qualification (all affected matches read)",
+    "strategy-lifecycle-pair/COMPARISON.md and frontend/PARENT-REVIEW.md (selected Pine/native/reference overlaps)",
+    "trai/REPORT.md:70-78 (T04 duplicate after initial overbroad truncated search)",
+    "b/REPORT.md final versioned-probe qualification at line 11; b/DIAGNOSTICS.md final eight-attempt and external-compile qualification at lines 3-5",
+    "a/POST-FREEZE-COMPARISON-REVIEW.md (full)",
+    "b/POST-FREEZE-COMPARISON-REVIEW.md (all 34 lines, complete bounded output)"
+  ],
+  "diagnosticReview": {
+    "directory": "a/diagnostic-semantics-v1",
+    "fixtureSha256": "a5406b497ac50746886ca4d5522c68841ca3daf8229fe9c2945be2b1f3bc138a",
+    "exitStatus": 0,
+    "stdoutSha256": "cde4a36ea459450b5438f83b7feee386f404a90c2eb3ed453a7c5ba71462081f",
+    "stderrSha256": "5cb3a191242b7257f1357284476e025d5021304e70c98e4cc2f2c281b9332e0e",
+    "review": "Initial raw output exceeded the display budget. Parent then parsed all 41 original JSON records and reviewed all distinct signal values with exact counts (503 identical cap-case outputs summarized), remaining values and complete stderr; original raw bytes preserved. No rerun.",
+    "limits": "Synthetic snippets and real modules in required isolated launcher; no stubs reported; fixture catches errors for observation. Does not establish natural script behavior, TradingView oracle parity, registration or live broker execution."
+  },
+  "primaryReferenceChecks": [
+    {
+      "url": "https://www.tradingview.com/pine-script-docs/v5/language/operators/",
+      "section": "History-referencing operator",
+      "supports": "Unavailable history is na; current offset is zero; bar_index increases across bars."
+    },
+    {
+      "url": "https://www.tradingview.com/pine-script-docs/v5/language/variable-declarations/",
+      "section": "Variable reassignment and var",
+      "supports": "Declaration versus outer-variable reassignment; persistent var initialization semantics."
+    },
+    {
+      "url": "https://www.tradingview.com/pine-script-docs/v5/language/user-defined-functions/",
+      "section": "Introduction and scopes",
+      "supports": "Each function call instance maintains independent history."
+    },
+    {
+      "url": "https://www.tradingview.com/pine-script-docs/v5/concepts/strategies/",
+      "section": "Position sizing; strategy.close; cancellation",
+      "supports": "Explicit qty denotes units; close produces exit orders and targets entry id; cancel acts on pending orders."
+    },
+    {
+      "url": "https://www.tradingview.com/pine-script-docs/migration-guides/to-pine-version-6/",
+      "section": "Removal of when parameter",
+      "supports": "when exists in v5 and conditions order creation; removed in v6. Version-specific interpretation required."
+    },
+    {
+      "url": "https://www.tradingview.com/pine-script-docs/v5/language/arrays/",
+      "section": "Using var and varip; history referencing; declaring arrays",
+      "supports": "Arrays are reference objects. Persistent var arrays retain the same instance; history returns previously assigned instances. The documented example creates a new array each bar. A same-instance alias observation alone does not establish a semantic defect. Missing initial values default to na."
+    }
+  ],
+  "nonActions": "No parent synthetic probe rerun or production edit. Selected source reads verify agents' submitted observations; no separate parent investigation lane.",
+  "completedSourceReads": [
+    {
+      "path": "pine-transpiler/core/PineStrategyBridge.js",
+      "ranges": [
+        [
+          1,
+          174
+        ]
+      ],
+      "purpose": "Verify A diagnostic bridge ownership, argument and close observations."
+    },
+    {
+      "path": "pine-transpiler/core/PineRuntime.js",
+      "ranges": [
+        [
+          855,
+          910
+        ],
+        [
+          1018,
+          1042
+        ],
+        [
+          1923,
+          1985
+        ],
+        [
+          428,
+          460
+        ],
+        [
+          1205,
+          1228
+        ],
+        [
+          1374,
+          1430
+        ],
+        [
+          1470,
+          1530
+        ],
+        [
+          1431,
+          1469
+        ]
+      ],
+      "purpose": "Verify A diagnostic history cap, unavailable queue and strategy argument producers. Verify constant-only constructor-chain capability and function call behavior."
+    },
+    {
+      "path": "pine-transpiler/core/PineParityHarness.js",
+      "ranges": [
+        [
+          158,
+          250
+        ],
+        [
+          316,
+          361
+        ]
+      ],
+      "purpose": "Verify parity comparison scope and retained fixture provenance checks."
+    },
+    {
+      "path": "pine-transpiler/tools/pine-import.js",
+      "ranges": [
+        [
+          1,
+          73
+        ]
+      ],
+      "purpose": "Verify preserved real-import diagnostics and generated wrapper ownership."
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "ranges": [
+        [
+          936,
+          955
+        ],
+        [
+          2022,
+          2075
+        ],
+        [
+          2320,
+          2350
+        ]
+      ],
+      "purpose": "Verify native SmartMoneySweep route, scoped native state and directionless generic result handling."
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "ranges": [
+        [
+          412,
+          505
+        ]
+      ],
+      "purpose": "Verify shared PineTALib consumer and insufficient-data RSI substitution."
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "ranges": [
+        [
+          520,
+          545
+        ],
+        [
+          960,
+          990
+        ]
+      ],
+      "purpose": "Verify false RSI label consumers in analysis and regime; no HTTP/provider call."
+    },
+    {
+      "path": "pine-transpiler/core/PineRuntime.js",
+      "ranges": [
+        [
+          840,
+          905
+        ]
+      ],
+      "purpose": "Verify real evaluate API and unavailability/pending intent ordering."
+    },
+    {
+      "path": "modules/SmartMoneySweep.js",
+      "ranges": [
+        [
+          995,
+          1035
+        ]
+      ],
+      "purpose": "Verify agent native ATR/session leaf evidence and prior-research overlap."
+    }
+  ],
+  "bDiagnosticReview": {
+    "directory": "b/diagnostics/runtime-v1",
+    "fixtureSha256": "fb9703898248d1310f2f0b29adefacd3a149ca87b706f7f62ed863924c4363f8",
+    "exitStatus": 0,
+    "stdoutSha256": "bf97de15cb44cadd4aeaacae8e77f70053902da3b6806660f9ba3e625762c9eb",
+    "stderrSha256": "28465e410eb515acebb6ef5daec4b640d52717996ec0b7665f39a72a5bdb149b",
+    "limits": "Synthetic snippets and direct real-module calls in isolated launcher. No stubs. Fixture catches errors for observation. All observed outputs are evidence of behavior, not automatic proof of Pine-version defect or active bot reachability."
+  },
+  "corpusReview": {
+    "scope": "Parsed all 26 source rows per attempt; reviewed admission status, evaluation completion/error and directional count summaries. Full finalState trees and every signal output have not been manually read; preserve originals and do not claim full raw-read coverage.",
+    "v1Issue": "A v1 used a static Scanner.assertImportable call; all scanner results are fixture API errors. Runtime results separately recorded. V2 corrected instance construction.",
+    "v2Issue": "A v1/v2 check result.unavailable, not status. Parent notified A; agent independently confirmed and will preserve originals plus a separate revision if needed.",
+    "comparatorNote": "A scanner.accepted means assertImportable returned; B signalModeReady is a report flag. False signalModeReady without scannerError is not an importer rejection. These formats must not be compared as contradictory outcomes.",
+    "noParity": "A and B use different synthetic bar sequences/timeframes; counts are not expected to match and no TV oracle output was provided.",
+    "v3Correction": "A V3 separately records actual return-status categories and runtime unavailable record counts. Parent reviewed all 26 result rows: 20 corpus scripts complete 520 synthetic evaluations, two reject at load, two error on first evaluation; flagship and semantic probe also refuse load. No unavailable runtime records in accepted corpus evaluations. This is execution coverage, not oracle parity. Parent's first log-summary reader assumed refused rows had a runtime field and stopped; corrected reader handles non-evaluated rows explicitly, without rerunning production modules."
+  },
+  "receiptIntegrity": {
+    "checkedAtUtc": "2026-12-01 approximately 18:06 UTC",
+    "identityChecks": 291,
+    "distinctPinnedSources": 64,
+    "mismatches": [],
+    "scope": "A semantics-v1/corpus-v1/corpus-v2, B runtime-v1/corpus-v1; fixture bytes, output logs and currently pinned sources, plus all 26 source bundle rows in each investigator's fixture."
+  },
+  "additionalNotes": {
+    "securityProbe": "A constant-only Pine string constructor chain returned 42 as JavaScript. Parent read exact fixture and output; no process/environment/file/network access in payload. Public reachability remains conditional pending current route evidence.",
+    "retainedSuites": "B ran existing Pine tests inside isolation; initial missing .pine snapshot-source failure is preserved. V2 restores hash-checked public Pine source only inside snapshot, no JS/test replacement. Existing suite passing is not semantic parity or broker integration acceptance; no new Jest suite was written.",
+    "coverageCheck": "Range union checked for both: all lines of eight core modules and all 24 corpus scripts recorded read. Actual truncation recovery and partial adjacent-source coverage still require final agent statements.",
+    "searchScopeCorrection": "A frozen disclosure enumerates 35 mistakenly searched/hashed tracked historical/result/proof/restore files. No result/proof JSON content hits returned; four restore CSS lines did. Saved paths/hashes were exposed. Parent read saved exposure metadata only and did not reopen underlying files. A source-only assertion is explicitly withdrawn.",
+    "latestIdentityCheck": "Parent script verified 1065 identities across 15 current attempts, core/corpus read manifests and 26-source bundles; no mismatches or missing read lines. Final freeze verification still pending.",
+    "supplementCorrection": "B V3 called nonexistent evaluateBar and evaluated no bars. Original fixture and errors preserved. V4 separately invokes actual evaluate(candle), with synthetic context in candle fields. Parent read both versions and all eight corrected output rows.",
+    "metadataReaderError": "One parent administrative reader assumed B had README.md; it printed the freeze schema, then failed on that nonexistent index. B report/map/matrix and manifest are the actual entry points. No technical execution result derives from that command.",
+    "finalReads": "A full report/map/matrix pre-freeze reads were followed by all reported final search-scope correction passages and final hash verification. Original pre-edit body snapshot was not saved, so no recovered byte diff is claimed. B full report was read in bounded ranges; final API/context/count corrections to its earlier map/matrix drafts were read separately. Final B report/diagnostic pre-freeze additions qualify that a version annotation is not proof the whole diagnostic script would compile on TradingView; those added paragraphs were read after freeze.",
+    "finalIdentityCheck": "1192 recorded identity checks match, including A's 67 frozen artifacts, B's 57 frozen artifacts, supplied freeze-manifest identities, all 15 diagnostic attempts and the full 32-file core/corpus read-range floor per investigator. This is artifact/custody evidence, not semantic acceptance.",
+    "postFreezeComparisonReview": {
+      "comparisonSha256": "dd452b61329cbe847bd2022d2e0fcccbe068908551f578bb538823647ef9f7f0",
+      "a": {
+        "path": "a/POST-FREEZE-COMPARISON-REVIEW.md",
+        "sha256": "83096c094ddf34fac4bafd5535fdcf0c1be83c0d6109ff974db10d21e191c72f",
+        "result": "No material misstatement; no required correction"
+      },
+      "b": {
+        "path": "b/POST-FREEZE-COMPARISON-REVIEW.md",
+        "sha256": "56a196cc55f543568ae6bec262df63b2bb76c99efaa9fc3de407bcff7d5ef3a8",
+        "result": "No material misstatement; no required correction"
+      },
+      "scope": "Independent documentation-fidelity reviews after original freezes. Neither is a production verdict or technical agreement vote. Reviewers did not read each other's responses. Their citations identify the earlier parent-read-receipt version; this final receipt adds their review outcomes."
+    }
+  },
+  "reviewedAtUtc": "2026-12-01 18:43:29 UTC"
+}

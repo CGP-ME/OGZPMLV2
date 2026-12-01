@@ -1,0 +1,14 @@
+{
+  "utc": "2026-12-01T18:11:14.127063+00:00",
+  "paths": [
+    {
+      "path": "pine-transpiler/fixtures/parity/tradingview/sms-v4-candles.csv",
+      "exists": false
+    },
+    {
+      "path": "pine-transpiler/fixtures/parity/tradingview/sms-v4-trades.csv",
+      "exists": false
+    }
+  ],
+  "fileContentsRead": false
+}

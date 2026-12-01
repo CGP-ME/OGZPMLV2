@@ -1,0 +1,322 @@
+modules/SmartMoneySweep.js:15: *   const signal = sms.update(candle, priceHistory);
+modules/SmartMoneySweep.js:147:   * @param {Array} priceHistory - Full candle array, newest LAST
+modules/SmartMoneySweep.js:150:  update(candle, priceHistory) { return this._update(candle, priceHistory, true); }
+modules/SmartMoneySweep.js:152:  observe(candle, priceHistory) { return this._update(candle, priceHistory, false); }
+modules/SmartMoneySweep.js:154:  _update(candle, priceHistory, emitEntries) {
+modules/SmartMoneySweep.js:156:    if (!priceHistory || priceHistory.length < this.minimumHistoryBars) return null;
+modules/SmartMoneySweep.js:157:    this.barIndex = priceHistory.length - 1;
+modules/SmartMoneySweep.js:159:    const tfMinutes = this._detectTimeframe(priceHistory);
+modules/SmartMoneySweep.js:166:    if (priceHistory.length < vpLookback) return null;
+modules/SmartMoneySweep.js:169:    const vpSlice = this._buildVpSlice(priceHistory, vpLookback);
+modules/SmartMoneySweep.js:177:    const volAvg = this._smaVolume(priceHistory, this.volAvgLen);
+modules/SmartMoneySweep.js:178:    const atrVal = this._computeATR(priceHistory, this.atrLen);
+modules/SmartMoneySweep.js:186:    if (priceHistory.length < 5) return null;
+modules/SmartMoneySweep.js:188:    for (let i = 0; i <= this.sweepMaxOffset && i < priceHistory.length; i++) {
+modules/SmartMoneySweep.js:189:      const idx = priceHistory.length - 1 - i;
+modules/SmartMoneySweep.js:190:      cc.push(this._classifyCandle(priceHistory[idx], volAvg));
+modules/SmartMoneySweep.js:195:    const cvdResult = this._computeCVDDivergence(priceHistory);
+modules/SmartMoneySweep.js:198:    const exh = this._detectExhaustion(priceHistory);
+modules/SmartMoneySweep.js:202:    const sweeps = this._detectSweeps(priceHistory, vp);
+modules/SmartMoneySweep.js:232:      longResult = this._scoreLong(cc, sweepBarIdxL, vp, cvdResult, exh, priceHistory);
+modules/SmartMoneySweep.js:235:      shortResult = this._scoreShort(cc, sweepBarIdxS, vp, cvdResult, exh, priceHistory);
+modules/SmartMoneySweep.js:275:    const levels = this._computeExitLevels(direction, price, priceHistory, atrVal, vp, result.conditionsMet);
+modules/SmartMoneySweep.js:339:  _buildVpSlice(priceHistory, lookbackBars) {
+modules/SmartMoneySweep.js:340:    if (!this.vpRthOnly) return priceHistory.slice(-lookbackBars);
+modules/SmartMoneySweep.js:342:    for (let i = priceHistory.length - 1; i >= 0 && rthCandles.length < lookbackBars; i--) {
+modules/SmartMoneySweep.js:343:      if (this._inCashSession(this._getCandleDate(priceHistory[i]))) {
+modules/SmartMoneySweep.js:344:        rthCandles.push(priceHistory[i]);
+modules/SmartMoneySweep.js:353:      return priceHistory.slice(-lookbackBars);
+modules/SmartMoneySweep.js:590:  _computeCVDDivergence(priceHistory) {
+modules/SmartMoneySweep.js:591:    const len = Math.min(this.cvdDivLen, priceHistory.length);
+modules/SmartMoneySweep.js:598:    const startIdx = Math.max(0, priceHistory.length - len);
+modules/SmartMoneySweep.js:599:    for (let i = startIdx; i < priceHistory.length; i++) {
+modules/SmartMoneySweep.js:600:      const candle = priceHistory[i];
+modules/SmartMoneySweep.js:637:  _detectExhaustion(priceHistory) {
+modules/SmartMoneySweep.js:638:    if (priceHistory.length < 4) return { bullMet: false, bearMet: false, bullProg: false, bearProg: false };
+modules/SmartMoneySweep.js:640:    const len = priceHistory.length;
+modules/SmartMoneySweep.js:641:    const c1 = priceHistory[len - 2]; // [1]
+modules/SmartMoneySweep.js:642:    const c2 = priceHistory[len - 3]; // [2]
+modules/SmartMoneySweep.js:643:    const c3 = priceHistory[len - 4]; // [3]
+modules/SmartMoneySweep.js:671:  _detectSweeps(priceHistory, vp) {
+modules/SmartMoneySweep.js:674:    for (let offset = 1; offset <= this.sweepMaxOffset && offset < priceHistory.length; offset++) {
+modules/SmartMoneySweep.js:675:      const idx = priceHistory.length - 1 - offset;
+modules/SmartMoneySweep.js:676:      const candle = priceHistory[idx];
+modules/SmartMoneySweep.js:711:  _scoreLong(cc, sweepBarIdx, vp, cvdResult, exh, priceHistory) {
+modules/SmartMoneySweep.js:794:  _scoreShort(cc, sweepBarIdx, vp, cvdResult, exh, priceHistory) {
+modules/SmartMoneySweep.js:880:  _computeExitLevels(direction, price, priceHistory, atrVal, vp, conditionsMet) {
+modules/SmartMoneySweep.js:881:    // ATR is required for TP calculation. Warmup (priceHistory < period+1) returns 0,
+modules/SmartMoneySweep.js:886:    const sweepBars = priceHistory.slice(Math.max(0, priceHistory.length - this.sweepMaxOffset - 1), -1);
+modules/SmartMoneySweep.js:959:  _detectTimeframe(priceHistory) {
+modules/SmartMoneySweep.js:963:    if (priceHistory.length < 2) return null;
+modules/SmartMoneySweep.js:964:    const t1 = t(priceHistory[priceHistory.length - 1]);
+modules/SmartMoneySweep.js:965:    const t2 = t(priceHistory[priceHistory.length - 2]);
+modules/SmartMoneySweep.js:979:  _smaVolume(priceHistory, period) {
+modules/SmartMoneySweep.js:980:    const len = Math.min(period, priceHistory.length);
+modules/SmartMoneySweep.js:983:    for (let i = priceHistory.length - len; i < priceHistory.length; i++) {
+modules/SmartMoneySweep.js:984:      sum += v(priceHistory[i]);
+modules/SmartMoneySweep.js:989:  _computeATR(priceHistory, period) {
+modules/SmartMoneySweep.js:990:    if (priceHistory.length < period + 1) return 0;
+modules/SmartMoneySweep.js:992:    for (let i = priceHistory.length - period; i < priceHistory.length; i++) {
+modules/SmartMoneySweep.js:993:      const candle = priceHistory[i];
+modules/SmartMoneySweep.js:994:      const prev = priceHistory[i - 1];
+core/TradingLoop.js:7: *   1. Gather data (indicators, patterns, regime, orchestrator)
+core/TradingLoop.js:43:const exitContractManager = getExitContractManager();
+core/TradingLoop.js:501:  _entryRiskGates(finalDirection, directionFilter, priceHistory, activeTrades, maxPositions, minConfidence, confidence, riskGates = [], decisionInstantKey = null) {
+core/TradingLoop.js:506:      { gate: 'warmup', threshold: warmupCandles, value: priceHistory.length, passed: priceHistory.length >= warmupCandles },
+core/TradingLoop.js:526:    priceHistory,
+core/TradingLoop.js:580:          priceHistoryLength: Array.isArray(priceHistory) ? priceHistory.length : null,
+core/TradingLoop.js:595:        orchestratorDecision: {
+core/TradingLoop.js:606:        strategySignals: this._autopsyStrategySignals(orchResult, indicators),
+core/TradingLoop.js:609:        exitContract: orchResult?.exitContract || null,
+core/TradingLoop.js:660:        strategySignalCount: record.strategySignals.length,
+core/TradingLoop.js:1019:    const priceHistory = structuredClone(frame.priceHistory);
+core/TradingLoop.js:1020:    const candle = priceHistory.at(-1);
+core/TradingLoop.js:1022:      priceHistory,
+core/TradingLoop.js:1088:    const priceHistory = symCtx.priceHistory;
+core/TradingLoop.js:1097:      const fibLevels = fibonacciDetector.update(priceHistory);
+core/TradingLoop.js:1102:    return { exitTimeframe, marketData, price, priceSource, priceHistory, indicators, nearestStructure };
+core/TradingLoop.js:1113:      const { exitTimeframe, marketData, price, priceSource, priceHistory, indicators, nearestStructure } = this._getTradeExitContext(symbol, activeTrade);
+core/TradingLoop.js:1117:        this._writeDecisionAutopsy({ traceId, symbol, price, priceHistory, marketData, skipReason: 'no_scoped_price', decision: { action: 'HOLD' }, activeTrades, source: 'exit_only', timeframe: exitTimeframe });
+core/TradingLoop.js:1143:          priceHistory,
+core/TradingLoop.js:1152:        await this.ctx.executeTrade(consistencyDecision, { totalConfidence: 100 }, price, indicators, [], null, null, symbol, exitTimeframe);
+core/TradingLoop.js:1156:      exitContractManager.updateMaxProfit(activeTrade, price);
+core/TradingLoop.js:1158:      const exitCheck = exitContractManager.checkExitConditions(activeTrade, price, {
+core/TradingLoop.js:1160:        priceHistory,
+core/TradingLoop.js:1209:          priceHistory,
+core/TradingLoop.js:1218:        await this.ctx.executeTrade(exitDecision, { totalConfidence: exitConfidence }, price, indicators, [], null, null, symbol, exitTimeframe);
+core/TradingLoop.js:1237:        priceHistory,
+core/TradingLoop.js:1263:    const priceHistory = decisionInput.priceHistory;
+core/TradingLoop.js:1273:      priceHistory: priceHistory.length,
+core/TradingLoop.js:1277:    console.log(`[VIS][TradingLoop] analyze symbol=${symbol} route=${symCtx ? 'symbolContext' : 'global'} marketSymbol=${this.ctx.marketData?.symbol || '(missing)'} priceHistory=${priceHistory.length} broker=${analysisScope.brokerId || '(missing)'} assetClass=${analysisScope.assetClass || '(missing)'}`);
+core/TradingLoop.js:1303:        priceHistory,
+core/TradingLoop.js:1315:    if (priceHistory.length < warmupCandles) {
+core/TradingLoop.js:1318:        priceHistory: priceHistory.length,
+core/TradingLoop.js:1325:        priceHistory: priceHistory.length,
+core/TradingLoop.js:1332:        priceHistory,
+core/TradingLoop.js:1335:        riskGates: [{ gate: 'warmup', threshold: warmupCandles, value: priceHistory.length, passed: false }],
+core/TradingLoop.js:1349:      indicators, patterns, regime, priceHistory,
+core/TradingLoop.js:1353:        // 2026-05-04: breakRetestSignal removed — orchestrator now owns BreakAndRetest instance directly.
+core/TradingLoop.js:1362:        // HIGH-16: pass timeframe so orchestrator can validate + scale SL/TP
+core/TradingLoop.js:1371:    // HIGH-25: throw on non-finite orchestrator confidence. `undefined/100` and
+core/TradingLoop.js:1373:    // would silently block with no alert. Post-CRIT-09/CRIT-10 the orchestrator
+core/TradingLoop.js:1390:      exitContract: !!orchResult.exitContract
+core/TradingLoop.js:1400:      hasExitContract: !!orchResult.exitContract,
+core/TradingLoop.js:1412:    // Direction and sizing belong to the same orchestrator entry plan.
+core/TradingLoop.js:1439:        priceHistory,
+core/TradingLoop.js:1525:        exitContractManager.updateMaxProfit(activeTrade, tradeExit.price);
+core/TradingLoop.js:1527:        const exitCheck = exitContractManager.checkExitConditions(activeTrade, tradeExit.price, {
+core/TradingLoop.js:1529:          priceHistory: tradeExit.priceHistory,
+core/TradingLoop.js:1601:        decisionInstantKey: marketData?.timestamp ?? (Array.isArray(priceHistory) && priceHistory.length > 0 ? priceHistory[priceHistory.length - 1]?.time : null),
+core/TradingLoop.js:1708:        priceHistory,
+core/TradingLoop.js:1715:          decisionInstantKey: marketData?.timestamp ?? (Array.isArray(priceHistory) && priceHistory.length > 0 ? priceHistory[priceHistory.length - 1]?.time : null),
+core/TradingLoop.js:1724:      priceHistory,
+core/TradingLoop.js:1763:        exitContract: !!orchResult.exitContract
+core/TradingLoop.js:1774:          priceHistory,
+core/TradingLoop.js:1781:            decisionInstantKey: marketData?.timestamp ?? (Array.isArray(priceHistory) && priceHistory.length > 0 ? priceHistory[priceHistory.length - 1]?.time : null),
+core/TradingLoop.js:1809:          strategySignals: allResults.map((result, index) => this._ledgerStrategySignal(result, index, indicators)),
+core/TradingLoop.js:1810:          // L2: orchestrator decision with competing strategies
+core/TradingLoop.js:1811:          orchestratorDecision: {
+core/TradingLoop.js:1830:          exitContract: orchResult.exitContract || null,
+core/TradingLoop.js:1860:              exitContract: entry.exitContract || decision.ledgerData.exitContract,
+core/TradingLoop.js:1907:        const executionResult = await this.ctx.executeTrade(
+core/TradingLoop.js:1984:    const priceHistory = decisionInput.priceHistory;
+core/TradingLoop.js:1995:      candles: priceHistory,
+core/TradingLoop.js:2008:    const rawCandlePatterns = candlePatternDetector.detect(priceHistory, {
+core/TradingLoop.js:2044:          pattern.features = FeatureExtractor.extractArray({ indicators, candles: priceHistory });
+core/TradingLoop.js:2078:    const regimeResult = _regimeDetector.detect(indicators, priceHistory);
+core/TradingLoop.js:2097:      fibLevels = fibonacciDetector.update(priceHistory);
+core/TradingLoop.js:2105:    if (this.ctx.ogzTpo && priceHistory.length > 0) {
+core/TradingLoop.js:2106:      const latestCandle = priceHistory[priceHistory.length - 1];
+core/TradingLoop.js:2224:        orchestrator: orchResult ? {
+core/TradingLoop.js:2254:        module: orchResult.winnerStrategy || 'orchestrator',
+run-empire-v2.js:170: * This is the main entry point and orchestration layer for the OGZ Prime trading bot.
+run-empire-v2.js:223: * - executeTrade(decision, ...): Executes BUY/SELL orders
+run-empire-v2.js:324:// CandleStore: stores candles by symbol/timeframe (will replace this.priceHistory)
+run-empire-v2.js:351:// REFACTOR Phase 14: OrderExecutor - exact copy of executeTrade() extracted
+run-empire-v2.js:410:const exitContractManager = getExitContractManager();
+run-empire-v2.js:521:// Phase 2 REWRITE: OptimizedTradingBrain deleted - orchestrator replaced it
+run-empire-v2.js:670:    // Profiles now in ConfigLoader, orchestrator replaced brain, PatternStatsManager unused
+run-empire-v2.js:682:    this.observationTimeframes = ConfigLoader.get('orchestrator.mtfTimeframes');
+run-empire-v2.js:683:    this.evaluationTimeframes = ConfigLoader.get('orchestrator.entryTimeframes');
+run-empire-v2.js:767:    // Phase 2 REWRITE: tradingBrain deleted - orchestrator handles confidence
+run-empire-v2.js:792:    this.priceHistory = [];
+run-empire-v2.js:809:    const stockSymbols = this._registerRoutableSymbolContexts(rawStockSymbols, {
+run-empire-v2.js:815:    const cryptoSymbols = this._registerRoutableSymbolContexts(
+run-empire-v2.js:863:        executeTrade: this.executeTrade.bind(this),
+run-empire-v2.js:969:        const priorSymbolCandle = candleContext?.priceHistory?.at(-1);
+run-empire-v2.js:1002:            candleContext.lastDecisionCandle = { ...decisionInput.priceHistory.at(-1) };
+run-empire-v2.js:1003:            this.journalBridge?.recordClosedCandle(decisionInput.priceHistory.at(-1));
+run-empire-v2.js:1143:    // IndicatorEngine, signal modules, and asset metadata. priceHistory on
+run-empire-v2.js:1147:    // these contexts. Backward compat: legacy this.priceHistory pathway
+run-empire-v2.js:1151:    // Symbol contexts are registered before broker/router wiring; any symbol
+run-empire-v2.js:1158:    console.log(`[VIS][BOOT][SymbolContexts] broker=${resolvedConfig.config.execution.broker} sessionRouterMode=${sessionRouterMode || '(missing)'} staticSession=${staticSession || '(none)'} tradingPair=${this.tradingPair} registered=${describeSymbolContexts(this.symbolContexts)} quarantined=${Array.from(this.symbolContextQuarantine.keys()).join(',') || '(none)'}`);
+run-empire-v2.js:1171:    // Bug: priceHistory loaded from disk but IndicatorEngine started empty
+run-empire-v2.js:1172:    // Result: RSI was null because IndicatorEngine had 0 candles while priceHistory had 16
+run-empire-v2.js:1174:    if (this.priceHistory.length > 0) {
+run-empire-v2.js:1175:      console.log(`Replaying ${this.priceHistory.length} saved candles through IndicatorEngine...`);
+run-empire-v2.js:1176:      indicatorEngine.computeBatch(this.priceHistory);
+run-empire-v2.js:1177:      console.log(`IndicatorEngine synced with priceHistory (RSI: ${indicatorEngine.getSnapshot().indicators?.rsi?.toFixed(1) || 'warming up'})`);
+run-empire-v2.js:1184:    if (this.priceHistory.length > 0 && this.emaCrossover && this.maDynamicSR) {
+run-empire-v2.js:1185:      console.log(`Replaying ${this.priceHistory.length} saved candles through signal modules...`);
+run-empire-v2.js:1186:      for (let i = 0; i < this.priceHistory.length; i++) {
+run-empire-v2.js:1187:        const candle = this.priceHistory[i];
+run-empire-v2.js:1188:        const historyUpToNow = this.priceHistory.slice(0, i + 1);
+run-empire-v2.js:1398:      executeTrade: this.executeTrade.bind(this),
+run-empire-v2.js:1413:    // Phase 2 REWRITE: tradingBrain, executionLayer deleted - orchestrator handles decisions
+run-empire-v2.js:1434:      // HIGH-16: execution.candleTimeframe threaded into ctx for orchestrator validation
+run-empire-v2.js:1437:      // Additional context for strategy orchestration
+run-empire-v2.js:1441:      // 2026-05-04: breakRetestSignal removed — orchestrator owns the instance directly.
+run-empire-v2.js:1468:      executeTrade: this.executeTrade.bind(this),
+run-empire-v2.js:1584:    // wrong asset's candle history into priceHistory if resolvedConfig
+run-empire-v2.js:1590:    // Clear in-memory priceHistory before hydrating. Defends against
+run-empire-v2.js:1594:    this.priceHistory = [];
+run-empire-v2.js:1600:    this.priceHistory = this._candleStore.getCandles(symbol, timeframe);
+run-empire-v2.js:1622:    // Sync priceHistory to CandleStore before saving
+run-empire-v2.js:1623:    this._candleStore.addCandles(symbol, timeframe, this.priceHistory);
+run-empire-v2.js:2613:        ? this.symbolContexts.get(activeSymbol).priceHistory
+run-empire-v2.js:2614:        : this.priceHistory;
+run-empire-v2.js:2649:    this.tradingLoop.ctx.priceHistory = this.priceHistory;
+run-empire-v2.js:2654:    this.tradingLoop.ctx.executeTrade = this.executeTrade.bind(this);
+run-empire-v2.js:2894:      : context.priceHistory.findLast(candle => candle.etime <= this.livenessWatchdogStartedAt);
+run-empire-v2.js:3188:   * Core trading pipeline orchestration
+run-empire-v2.js:3228:  _registerRoutableSymbolContexts(rawSymbols, metadata = {}) {
+run-empire-v2.js:3255:        console.log(`[BOOT][SymbolContexts] registered ${sym} @ ${metadata.timeframe}`);
+run-empire-v2.js:3347:    this.tradingLoop.ctx.priceHistory = this.priceHistory;
+run-empire-v2.js:3352:    this.tradingLoop.ctx.executeTrade = this.executeTrade.bind(this);
+run-empire-v2.js:3368:   * Phase 3 REWRITE: Renamed brainDecision → orchResult (orchestrator result)
+run-empire-v2.js:3399:  async executeTrade(decision, confidenceData, price, indicators, patterns, traiDecision = null, orchResult = null, symbol, timeframe, decisionInput) {
+run-empire-v2.js:3424:    return this.orderExecutor.executeTrade(decision, confidenceData, price, indicators, patterns, traiDecision, orchResult, symbol, timeframe, decisionInput);
+run-empire-v2.js:3427:  // REMOVED 2026-03-03: Original executeTrade() body (~810 lines) moved to core/OrderExecutor.js
+run-empire-v2.js:3594:    const candles = this.symbolContexts?.get(symbol)?.priceHistory || this.priceHistory || [];
+run-empire-v2.js:3639:    this.backtestRunner.ctx.priceHistory = this.priceHistory;
+run-empire-v2.js:3713:      const lastCandle = this.priceHistory[this.priceHistory.length - 1];
+run-empire-v2.js:3748:        candleCount: this.priceHistory.length,
+core/StrategyOrchestrator.js:17: *   const orchestrator = new StrategyOrchestrator(config);
+core/StrategyOrchestrator.js:18: *   const result = orchestrator.evaluate(indicators, patterns, regime, priceHistory, extras);
+core/StrategyOrchestrator.js:19: *   // result = { action, direction, confidence, winnerStrategy, exitContract, sizingMultiplier, ... }
+core/StrategyOrchestrator.js:23: *     const orchResult = this.strategyOrchestrator.evaluate(indicators, patterns, regime, priceHistory, extras);
+core/StrategyOrchestrator.js:24: *   Then use orchResult.direction, orchResult.confidence, orchResult.exitContract, orchResult.sizingMultiplier
+core/StrategyOrchestrator.js:140:  const exitContractHint = result.exitContractHint || result.signalData?.exitContractHint;
+core/StrategyOrchestrator.js:141:  if (exitContractHint || strategyName === 'OpeningRangeBreakout') {
+core/StrategyOrchestrator.js:385:    || requireOptionalTimeframe(ctx?.priceHistory?.[ctx.priceHistory.length - 1]?.timeframe, 'latestCandle.timeframe')
+core/StrategyOrchestrator.js:611:    const timeframeValue = ConfigLoader.get(`exitContracts.${strategyName}.timeframes.${normalizedTimeframe}.${key}`, MISSING_EXIT_CONTRACT_VALUE);
+core/StrategyOrchestrator.js:616:  const strategyValue = ConfigLoader.get(`exitContracts.${strategyName}.${key}`, MISSING_EXIT_CONTRACT_VALUE);
+core/StrategyOrchestrator.js:620:  const strategyContract = ConfigLoader.get(`exitContracts.${strategyName}`, MISSING_EXIT_CONTRACT_VALUE);
+core/StrategyOrchestrator.js:625:    const defaultTimeframeValue = ConfigLoader.get(`exitContracts.default.timeframes.${normalizedTimeframe}.${key}`, MISSING_EXIT_CONTRACT_VALUE);
+core/StrategyOrchestrator.js:631:    value: ConfigLoader.get(`exitContracts.default.${key}`, null),
+core/StrategyOrchestrator.js:658:    throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.${key} must be one of ${allowed.join(', ')} (got ${hint[key]})`);
+core/StrategyOrchestrator.js:671:      throw new Error('[EXIT-HINT] DonchianBreakout exitContractHint must remain structural/channel/tp-off/maxHold-off');
+core/StrategyOrchestrator.js:676:      throw new Error('[EXIT-HINT] TimeSeriesMomentum exitContractHint must keep tpMode/maxHoldMode off');
+core/StrategyOrchestrator.js:684:    throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.partialExit must be an object when provided`);
+core/StrategyOrchestrator.js:688:    throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.partialExit.triggerR must be positive when provided (got ${partialExit.triggerR})`);
+core/StrategyOrchestrator.js:692:    throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.partialExit.fraction must be between 0 and 1 when provided (got ${partialExit.fraction})`);
+core/StrategyOrchestrator.js:695:    throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.partialExit.enabled must be boolean when provided`);
+core/StrategyOrchestrator.js:698:    throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.partialExit.remainderTrail must be terrain or atr when provided`);
+core/StrategyOrchestrator.js:710:    throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint must be an object`);
+core/StrategyOrchestrator.js:715:    throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.stopLossPercent must be a negative finite risk distance (got ${hint.stopLossPercent})`);
+core/StrategyOrchestrator.js:735:    throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.takeProfitPercent must be a positive finite target distance (got ${hint.takeProfitPercent})`);
+core/StrategyOrchestrator.js:763:      throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.${key} must be numeric when provided (got null)`);
+core/StrategyOrchestrator.js:767:      throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.${key} must be finite when provided (got ${hint[key]})`);
+core/StrategyOrchestrator.js:770:      throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.${key} must be positive when provided (got ${hint[key]})`);
+core/StrategyOrchestrator.js:773:      throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.${key} must be non-negative when provided (got ${hint[key]})`);
+core/StrategyOrchestrator.js:782:      throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.${key} must be finite when provided (got ${hint[key]})`);
+core/StrategyOrchestrator.js:787:    throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.tpAtrMultiple is required when tpMode is atrMultiple`);
+core/StrategyOrchestrator.js:796:      throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.invalidationConditions must be an array when provided`);
+core/StrategyOrchestrator.js:800:        throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.invalidationConditions entries must be non-empty strings`);
+core/StrategyOrchestrator.js:808:      throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.rsiExitLong must be between 1 and 99 when provided (got ${hint.rsiExitLong})`);
+core/StrategyOrchestrator.js:833:    // MUST be initialized BEFORE _registerBuiltinStrategies() so closure captures it
+core/StrategyOrchestrator.js:835:    this.openingRangeBreakoutExitConfigProvider = () => ConfigLoader.get('exitContracts.OpeningRangeBreakout');
+core/StrategyOrchestrator.js:858:    this.breakAndRetestExitConfigProvider = () => ConfigLoader.get('exitContracts.BreakRetest');
+core/StrategyOrchestrator.js:862:    const noWickExitConfig = () => ConfigLoader.get('exitContracts.NoWickImbalance');
+core/StrategyOrchestrator.js:875:    this.donchianExitConfigProvider = () => ConfigLoader.get('exitContracts.DonchianBreakout');
+core/StrategyOrchestrator.js:894:    // DIAGNOSTIC FUNNELS - track where signals die (MUST be before _registerBuiltinStrategies)
+core/StrategyOrchestrator.js:918:    this._registerBuiltinStrategies();
+core/StrategyOrchestrator.js:926:    const serviceConfig = ConfigLoader.get('orchestrator.mtfConfluenceService');
+core/StrategyOrchestrator.js:929:      activeTimeframes: ConfigLoader.get('orchestrator.mtfTimeframes'),
+core/StrategyOrchestrator.js:1003:      : ctx.priceHistory.length < ConfigLoader.get('orchestrator.minCandlesMTF') ? 'insufficient_candles' : null;
+core/StrategyOrchestrator.js:1033:    const tradingCandles = Array.isArray(ctx.priceHistory) ? ctx.priceHistory : [];
+core/StrategyOrchestrator.js:1133:    const candles = ctx?.priceHistory;
+core/StrategyOrchestrator.js:1196:    const booster = ConfigLoader.get('orchestrator.mtfConfluenceBooster');
+core/StrategyOrchestrator.js:1197:    const strategyMtf = ConfigLoader.get('orchestrator.strategyMtfConfluence');
+core/StrategyOrchestrator.js:1202:    const config = ConfigLoader.get('orchestrator.mtfConfluenceBooster');
+core/StrategyOrchestrator.js:1286:    const strategyMtfConfig = ConfigLoader.get('orchestrator.strategyMtfConfluence');
+core/StrategyOrchestrator.js:1348:        const cfg = ConfigLoader.get('orchestrator.emaCrossoverMtf');
+core/StrategyOrchestrator.js:1395:        const cfg = ConfigLoader.get('orchestrator.maDynamicSRMtf');
+core/StrategyOrchestrator.js:1428:        const cfg = ConfigLoader.get('orchestrator.rsiMtf');
+core/StrategyOrchestrator.js:1457:        const cfg = ConfigLoader.get('orchestrator.ogzTpoMtf');
+core/StrategyOrchestrator.js:1523:    const candles = Array.isArray(ctx.priceHistory) ? ctx.priceHistory.length : 0;
+core/StrategyOrchestrator.js:1543:  _registerBuiltinStrategies() {
+core/StrategyOrchestrator.js:1544:    // Helper: check if strategy should be registered (respects strategies.soloFilter)
+core/StrategyOrchestrator.js:1546:      if (!this.soloStrategies) return true;  // No filter — register all
+core/StrategyOrchestrator.js:1558:        const candles = ctx.priceHistory;
+core/StrategyOrchestrator.js:1559:        if (!candles || candles.length < ConfigLoader.get('orchestrator.minCandlesEMA')) return null;
+core/StrategyOrchestrator.js:1603:        if (fib && fib.distance < ConfigLoader.get('orchestrator.fibDistanceEMA')) {
+core/StrategyOrchestrator.js:1605:          const boost = fib.isGoldenZone ? ConfigLoader.get('orchestrator.fibBoostGolden') : ConfigLoader.get('orchestrator.fibBoostNormal');
+core/StrategyOrchestrator.js:1628:        const candles = ctx.priceHistory;
+core/StrategyOrchestrator.js:1629:        if (!candles || candles.length < ConfigLoader.get('orchestrator.minCandlesMASR')) return null;
+core/StrategyOrchestrator.js:1665:        if (fib && fib.distance < ConfigLoader.get('orchestrator.fibDistanceMASR')) {
+core/StrategyOrchestrator.js:1666:          const boost = fib.isGoldenZone ? ConfigLoader.get('orchestrator.fibBoostGolden') : ConfigLoader.get('orchestrator.fibBoostNormal');
+core/StrategyOrchestrator.js:1690:        const candles = ctx.priceHistory;
+core/StrategyOrchestrator.js:1691:        if (!candles || candles.length < ConfigLoader.get('orchestrator.minCandlesSweep')) {
+core/StrategyOrchestrator.js:1692:          if (this.strategyDiagnostics) console.log(`[DIAG] LiquiditySweep: NOT ENOUGH CANDLES (${candles?.length || 0} < ${ConfigLoader.get('orchestrator.minCandlesSweep')})`);
+core/StrategyOrchestrator.js:1725:        if (fib && fib.distance < ConfigLoader.get('orchestrator.fibDistanceSweep')) {
+core/StrategyOrchestrator.js:1726:          const boost = fib.isGoldenZone ? ConfigLoader.get('orchestrator.fibBoostGolden') : ConfigLoader.get('orchestrator.fibBoostNormal');
+core/StrategyOrchestrator.js:1750:          const candles = ctx.priceHistory;
+core/StrategyOrchestrator.js:1796:        const candles = ctx.priceHistory;
+core/StrategyOrchestrator.js:1829:          exitContractHint: {
+core/StrategyOrchestrator.js:1868:        const marketRegimeVote = ConfigLoader.get('internals.orchestrator.marketRegimeVote');
+core/StrategyOrchestrator.js:1919:        const candles = ctx.priceHistory;
+core/StrategyOrchestrator.js:1920:        if (!candles || candles.length < ConfigLoader.get('orchestrator.minCandlesTPO')) return null;
+core/StrategyOrchestrator.js:1973:        // ORB needs the latest candle from priceHistory
+core/StrategyOrchestrator.js:1974:        const candles = ctx.priceHistory;
+core/StrategyOrchestrator.js:2010:          exitContractHint: signal.exitContractHint,
+core/StrategyOrchestrator.js:2025:        const smartMoneyFib = ConfigLoader.get('internals.orchestrator.smartMoneyFib');
+core/StrategyOrchestrator.js:2027:        const candles = ctx.priceHistory;
+core/StrategyOrchestrator.js:2028:        if (!candles || candles.length < ConfigLoader.get('orchestrator.minCandlesSmartMoneySweep')) return null;
+core/StrategyOrchestrator.js:2060:          const boost = fib.isGoldenZone ? ConfigLoader.get('orchestrator.fibBoostGolden') : ConfigLoader.get('orchestrator.fibBoostNormal');
+core/StrategyOrchestrator.js:2117:        ConfigLoader.get('exitContracts.PropSafeEMAPullback')
+core/StrategyOrchestrator.js:2128:            ConfigLoader.get('exitContracts.PropSafeEMAPullback')
+core/StrategyOrchestrator.js:2133:          ConfigLoader.get('exitContracts.PropSafeEMAPullback')
+core/StrategyOrchestrator.js:2141:        ConfigLoader.get('exitContracts.EMATrendRetest')
+core/StrategyOrchestrator.js:2152:            ConfigLoader.get('exitContracts.EMATrendRetest')
+core/StrategyOrchestrator.js:2157:          ConfigLoader.get('exitContracts.EMATrendRetest')
+core/StrategyOrchestrator.js:2165:        ConfigLoader.get('exitContracts.RSI2MeanReversion')
+core/StrategyOrchestrator.js:2176:            ConfigLoader.get('exitContracts.RSI2MeanReversion')
+core/StrategyOrchestrator.js:2181:          ConfigLoader.get('exitContracts.RSI2MeanReversion')
+core/StrategyOrchestrator.js:2188:      const timeSeriesMomentumExitConfigProvider = () => ConfigLoader.get('exitContracts.TimeSeriesMomentum');
+core/StrategyOrchestrator.js:2207:    // Keep the registered closures and per-symbol state when an operator
+core/StrategyOrchestrator.js:2209:    this.registeredStrategies = this.strategies.slice();
+core/StrategyOrchestrator.js:2210:    this.builtinStrategies = new Set(this.registeredStrategies);
+core/StrategyOrchestrator.js:2215:   * Filter registered strategies based on pipeline toggles.
+core/StrategyOrchestrator.js:2239:    const before = this.registeredStrategies.length;
+core/StrategyOrchestrator.js:2242:    this.strategies = this.registeredStrategies.filter(s => {
+core/StrategyOrchestrator.js:2266:   * @param {Array} priceHistory - Candle history
+core/StrategyOrchestrator.js:2268:   * @returns {Object} { action, direction, confidence, winnerStrategy, exitContract, sizingMultiplier, confluence, allResults }
+core/StrategyOrchestrator.js:2270:  evaluate(indicators, patterns = [], regime = null, priceHistory = [], extras = {}) {
+core/StrategyOrchestrator.js:2275:    const ctx = { indicators, patterns, regime, priceHistory, extras, entriesEnabled: true };
+core/StrategyOrchestrator.js:2325:    const entryStrategies = entrySizingInput.multipliers === null ? [] : this.registeredStrategies.filter(
+core/StrategyOrchestrator.js:2401:          const structuralPriceBasis = extras.price ?? (priceHistory.length > 0 ? priceHistory[priceHistory.length - 1]?.c : null);
+core/StrategyOrchestrator.js:2506:    // `extras.price || (priceHistory[last]?.c ?? 0)` silently degraded
+core/StrategyOrchestrator.js:2511:    const filterPrice = extras.price ?? (priceHistory.length > 0 ? priceHistory[priceHistory.length - 1]?.c : null);
+core/StrategyOrchestrator.js:2513:      console.warn('[FILTER:atr] HALT — no valid price (extras.price + priceHistory both unusable). Clearing all candidates.');
+core/StrategyOrchestrator.js:2544:    // ATR filter: Per-strategy threshold via effective exitContracts.{strategy}.atrMinPercent
+core/StrategyOrchestrator.js:2717:    const currentPrice = extras.price ?? (priceHistory.length > 0 ? priceHistory[priceHistory.length - 1]?.c : null);
+core/StrategyOrchestrator.js:2728:        const volumeProfileZones = ConfigLoader.get('internals.orchestrator.volumeProfileZones');
+core/StrategyOrchestrator.js:2822:    // boosted score to 1.0 at the orchestrator boundary.
+core/StrategyOrchestrator.js:2860:        exitContract: null,
+core/StrategyOrchestrator.js:2880:    const confluenceConfig = ConfigLoader.get('internals.orchestrator.confluence');
+core/StrategyOrchestrator.js:2887:    let exitContract = null;
+core/StrategyOrchestrator.js:2889:    const price = extras.price ?? (priceHistory.length > 0 ? priceHistory[priceHistory.length - 1]?.c : 0);
+core/StrategyOrchestrator.js:2896:    const exitContractHint = winner.exitContractHint || winner.signalData?.exitContractHint;
+core/StrategyOrchestrator.js:2897:    if (exitContractHint) {
+core/StrategyOrchestrator.js:2898:      Object.assign(signalOverrides, normalizeExitContractHint(exitContractHint, winner.strategyName));
+core/StrategyOrchestrator.js:2902:      console.log(`[EXIT-DEBUG] ${winner.strategyName} using exitContractHint SL%=${signalOverrides.stopLossPercent.toFixed(2)} TP%=${tpLog}`);
+core/StrategyOrchestrator.js:2904:      console.warn('[EXIT-HINT] OpeningRangeBreakout overrideLevels ignored without entry-based exitContractHint');
+core/StrategyOrchestrator.js:2951:    exitContract = ecm.createExitContract(
+core/StrategyOrchestrator.js:2971:          exitContract: entryExitContract,
+core/StrategyOrchestrator.js:3013:      exitContract,
+core/StrategyOrchestrator.js:3084:  registerStrategy(strategy) {
+core/StrategyOrchestrator.js:3088:    this.registeredStrategies.push(strategy);
+core/StrategyOrchestrator.js:3097:    for (const strategy of this.registeredStrategies) {
+core/StrategyOrchestrator.js:3100:    this.registeredStrategies = this.registeredStrategies.filter(s => s.name !== name);
+core/StrategyOrchestrator.js:3110:      registeredStrategies: this.strategies.map(s => s.name),

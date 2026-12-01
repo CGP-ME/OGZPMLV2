@@ -1,0 +1,174 @@
+{
+  "utc": "2026-12-01T18:25:17.633151+00:00",
+  "origin": "Final validation of saved SOURCE-SEARCHES.json argv and already saved search outputs; affected repository files were not reopened.",
+  "originalSearchReceiptPreserved": true,
+  "scopeStatementCorrection": "The helper searched 436 tracked source/configuration/retained artifact files, not 436 code-only files. Its recorded assertion of excluding all historical/runtime-like output was too broad.",
+  "affectedFileCount": 35,
+  "affectedFiles": [
+    {
+      "path": "BASELINE-matrix-2026-04-07.json",
+      "recordedSha256": "09fc16439804b87e957082f6f1402586b6f07e583574d4d682e8ff917fb77bd1"
+    },
+    {
+      "path": "backtest/results/7dcf4a74-23fb-4608-b21c-cffabd800938.json",
+      "recordedSha256": "a9ac26d42e39011663db1226ab01ca44b27a517b03cb1c6c5878de33f1e02257"
+    },
+    {
+      "path": "backtest/results/fe2296d2-a8f1-4bd2-9024-41b6c6eed55d.json",
+      "recordedSha256": "f9005c03f0265d533f11d0db497f0bd0a5f87ea7775101040a027af2d881d976"
+    },
+    {
+      "path": "public/performance/equity_2025-11-08T13-04-33-291Z.json",
+      "recordedSha256": "bd03953fb6229e270a4efbd5c686c8696aba1c2255d99781b62bf8fa99ef35d0"
+    },
+    {
+      "path": "public/performance/equity_2025-11-08T14-13-53-873Z.json",
+      "recordedSha256": "5758c085814060f7a1856def8687c3bd61bf6530421482b70251cbdc89440fb9"
+    },
+    {
+      "path": "public/performance/equity_2025-11-08T22-33-56-969Z.json",
+      "recordedSha256": "1677f8cd52608d6170ce7decc84f6ec5e20fd4707ce187a97322583097a73d84"
+    },
+    {
+      "path": "public/performance/equity_2025-11-08T22-58-52-879Z.json",
+      "recordedSha256": "fb83d4a425251e6eb2b15bb90e2151d382f2e0e6ab51fbc43b2452103777632f"
+    },
+    {
+      "path": "public/performance/equity_2025-11-08T23-03-52-879Z.json",
+      "recordedSha256": "ea9df57a6b08eb67dea30959d3e05e9c8274b82febe54a6ea1e7402a9536632f"
+    },
+    {
+      "path": "public/performance/equity_2025-11-09T09-43-57-915Z.json",
+      "recordedSha256": "12ed84fb3800f636aade1968298e3b755191173f924c755646e74c2386c0fb97"
+    },
+    {
+      "path": "public/performance/metrics_2025-11-08T13-04-33-291Z.json",
+      "recordedSha256": "3a396fb8bebea2902e22c6494d58edc8e235f90f3f02af548ecadac8e39587d9"
+    },
+    {
+      "path": "public/performance/metrics_2025-11-08T14-13-53-873Z.json",
+      "recordedSha256": "10f57ac780a5775df280a4f991e1e8a27f31e3a0e01cf26267a19fd5092e6de6"
+    },
+    {
+      "path": "public/performance/metrics_2025-11-08T22-33-56-969Z.json",
+      "recordedSha256": "1ded2d5f76609ba5ae73db369696b9499cf9f3956ff97aeb9f36f4aad032f418"
+    },
+    {
+      "path": "public/performance/metrics_2025-11-08T22-58-52-879Z.json",
+      "recordedSha256": "f63f96ff2e1af0bd6781bd0481fa78e14841c6ee7abbaecdea430dc4b9af246e"
+    },
+    {
+      "path": "public/performance/metrics_2025-11-08T23-03-52-879Z.json",
+      "recordedSha256": "fcb05a61050c131ad95e46f179564607439964b404faad407a26e6e145fe542a"
+    },
+    {
+      "path": "public/performance/metrics_2025-11-09T09-43-57-915Z.json",
+      "recordedSha256": "6f9c9ec6b9f5c1671c010e104c76470cedef1baf50afb6d8089fd50aa1e0aa7c"
+    },
+    {
+      "path": "public/performance/trades_2025-11-08T13-04-33-291Z.json",
+      "recordedSha256": "d4efc3af935897bc64971eea937ce19b7c322e6cbd10e9a3052b2d9d6540ffd5"
+    },
+    {
+      "path": "public/performance/trades_2025-11-08T14-13-53-873Z.json",
+      "recordedSha256": "548f98b74e21c5b6cfc0c63a20ccd7fbfb6d0bb1ffbcf8ebe11b90ad0bdd242f"
+    },
+    {
+      "path": "public/performance/trades_2025-11-08T22-33-56-969Z.json",
+      "recordedSha256": "3eff2da4cbc7d2f61a53b9d78c7030957aec9cf4a41d181074ff51655903aef3"
+    },
+    {
+      "path": "public/performance/trades_2025-11-08T22-58-52-879Z.json",
+      "recordedSha256": "3b17110dcbe595220a3a90c8ed4ddeaf2b63da6e38c715c014c45bcc1c7d7fdd"
+    },
+    {
+      "path": "public/performance/trades_2025-11-08T23-03-52-879Z.json",
+      "recordedSha256": "7cbe34062f4d55265e8bc5dd08ccfc4e9715237aedd00ebd66e305414e7307bf"
+    },
+    {
+      "path": "public/performance/trades_2025-11-09T09-43-57-915Z.json",
+      "recordedSha256": "5588b5ee22eb4d1ac54b5bc46be2a49113fa3e86f6b709cbebd3555514547876"
+    },
+    {
+      "path": "public/proof/track-record/data/accounts/MAX58356.json",
+      "recordedSha256": "0d2a2db0ccf88e3011461b820180cd13e366b2e00b8ab31fe8641e10d69ca7f3"
+    },
+    {
+      "path": "public/proof/track-record/data/accounts/preview-001.json",
+      "recordedSha256": "f1a6ec3782295612ed748a8ed558018f3d0f915c134096e523e5d35a2e5f550a"
+    },
+    {
+      "path": "public/proof/track-record/data/index.json",
+      "recordedSha256": "01fbf69cdd35b668c0b83a01e5cdd2fb2733936a7b7f1e15820c859916ff0151"
+    },
+    {
+      "path": "public/proof/track-record/data/streams.json",
+      "recordedSha256": "8e4a27b20982d75e77336984667d49ba6f1f6456297e30b43c3747b501ea41ae"
+    },
+    {
+      "path": "public/restore-reference/dashboard-upgrade-ADDITIONS.html",
+      "recordedSha256": "f36e5dac16298b4f6a99c82486fd7d8a3a6682f8a7bc92c9690861269ec7f87b"
+    },
+    {
+      "path": "public/restore-reference/index-BLENDED-DRAFT.html",
+      "recordedSha256": "1f374cae50362e40c717ff8d576638a9074679d3267fc7c47217d52b8e1a478d"
+    },
+    {
+      "path": "public/restore-reference/index-CURRENT.html",
+      "recordedSha256": "1192b8cb829ccbabecf329a9b61d8f8f4586f2efb6076928239a39f4d591e130"
+    },
+    {
+      "path": "public/restore-reference/index-ORIGINAL.html",
+      "recordedSha256": "560b8481ef3945042a9383e4dcfaa86d3b9cf52eab993b4aa77707cc5fcf2e1d"
+    },
+    {
+      "path": "public/restore-reference/manifest.json",
+      "recordedSha256": "7b739128c6b505b1eca9d888d978c3c08fc99d8e9f075abcecfeb634137a55c8"
+    },
+    {
+      "path": "public/restore-reference/service-worker.js",
+      "recordedSha256": "fbf997da0c9fd5cd9d4bbb6b4eb74857dc956b0b2dec7ff52790f21a126fca08"
+    },
+    {
+      "path": "public/restore-reference/unified-dashboard-CURRENT-FOR-GROK.html",
+      "recordedSha256": "eaa65f7b8e958516c8fac1d63246fe98af1e3106a81957e18dd12dc98998aa73"
+    },
+    {
+      "path": "public/restore-reference/why-ogzp-BLENDED-DRAFT.html",
+      "recordedSha256": "5cbe146dc820fe703c8a9409083454997988ca1b255aab6f06702c0bfb0a13fa"
+    },
+    {
+      "path": "public/restore-reference/why-ogzp-CURRENT.html",
+      "recordedSha256": "cc42b6b95a9d1c39e1cd27c739d2b01514e8c1d6ca926c823041217aaaa6d071"
+    },
+    {
+      "path": "public/restore-reference/why-ogzp-ORIGINAL.html",
+      "recordedSha256": "e67c12357cdac0731e98cd6e2355beeec59453dd77be7b3f30917e166a00544c"
+    }
+  ],
+  "exposedOutputLines": [
+    {
+      "query": "pine-percentages",
+      "line": "public/restore-reference/unified-dashboard-CURRENT-FOR-GROK.html:780:                max-width: 95%;"
+    },
+    {
+      "query": "pine-percentages",
+      "line": "public/restore-reference/index-BLENDED-DRAFT.html:253:    <div style=\"width: 95%; max-width: 520px; background:#0b0b0b; border:1px solid #dc2626; border-radius:12px; padding:22px; box-shadow: 0 20px 60px rgba(0,0,0,0.7);\">"
+    },
+    {
+      "query": "pine-percentages",
+      "line": "public/restore-reference/index-ORIGINAL.html:214:    <div style=\"width: 95%; max-width: 520px; background:#0b0b0b; border:1px solid #dc2626; border-radius:12px; padding:22px; box-shadow: 0 20px 60px rgba(0,0,0,0.7);\">"
+    },
+    {
+      "query": "pine-percentages",
+      "line": "public/restore-reference/index-CURRENT.html:207:    <div style=\"width: 95%; max-width: 520px; background:#0b0b0b; border:1px solid #dc2626; border-radius:12px; padding:22px; box-shadow: 0 20px 60px rgba(0,0,0,0.7);\">"
+    }
+  ],
+  "noContentHitsFromHistoricalResultOrProofJson": true,
+  "limitation": "Hashing and grep scanned these bytes even though no result/proof JSON content was returned to the investigator. This was an unintended search-boundary breach, not successful exclusion. File names and hashes were exposed. No technical finding or expected result uses these data. Exact original contents are neither copied into this packet nor re-read for final integrity checks.",
+  "otherKnownExposures": [
+    "Initial untracked filename listing truncated; recovered tracked-only boundary remains authoritative.",
+    "Two initial broad-search lines from old audit prompt files, before exclusion.",
+    "Required operating-document material, injected memory summary and current source/test comments with historical assertions; not used as technical authority."
+  ]
+}

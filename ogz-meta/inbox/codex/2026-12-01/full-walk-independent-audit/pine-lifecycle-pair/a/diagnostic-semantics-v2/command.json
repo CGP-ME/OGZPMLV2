@@ -1,0 +1,143 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/a/fixtures/semantics-v2.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/a/fixtures/semantics-v2.cjs"
+  ],
+  "fixtureIdentity": {
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/a/fixtures/semantics-v2.cjs": {
+      "sha256": "b562038c68437f8847f5186302b57edfa207f13e7f56935980839cd962110a97",
+      "bytes": 6067
+    }
+  },
+  "sourceIdentity": {
+    "pine-transpiler/__tests__/PineCorpus.catalog.test.js": {
+      "sha256": "e4bfd9b1ee7defc9cc307a5ad3e7ed1a574d471aa5e05898a9b32ece283cc90e",
+      "bytes": 2220
+    },
+    "pine-transpiler/__tests__/PineFeatureScanner.refusal.test.js": {
+      "sha256": "efe8514c0277348f128ce9e975855341edb9555e0bc5c5878907c766b59d6749",
+      "bytes": 4368
+    },
+    "pine-transpiler/__tests__/PineParityHarness.test.js": {
+      "sha256": "59c4e72b3b62a0d2e810dc29a9a3c0de3a34b6fec7ab3d582e3290d36ba25a24",
+      "bytes": 5981
+    },
+    "pine-transpiler/__tests__/PineParser.call-vs-def.test.js": {
+      "sha256": "cf8145c7959aa943042ec4ad00aa6c396171fb13add6184e4efa898f1b0feb2b",
+      "bytes": 5083
+    },
+    "pine-transpiler/__tests__/PineRuntime.cast-fns.test.js": {
+      "sha256": "533b890120b6467f1f14ddd3d7e24427a6b2b2bb230e3ef1c0cad962a208c95e",
+      "bytes": 2687
+    },
+    "pine-transpiler/__tests__/PineRuntime.fabrication-purge.test.js": {
+      "sha256": "858240f4968f1830cab8ef363725f11a312abb88cce8ab91f6d9fe8ea638f5b7",
+      "bytes": 5634
+    },
+    "pine-transpiler/__tests__/PineRuntime.load-refusal.test.js": {
+      "sha256": "9d7c831a32c530b7410ae4bdbb17eac37673e424e1546464f9909877ff1cd696",
+      "bytes": 4787
+    },
+    "pine-transpiler/__tests__/PineRuntime.noop-ta-arg.repro.test.js": {
+      "sha256": "96e7578403fa9a8727d582d10484a1c0942b5d64306ddbf5de8c068f7d0390c7",
+      "bytes": 3675
+    },
+    "pine-transpiler/__tests__/PineRuntime.sms-v4-behavior.test.js": {
+      "sha256": "1386842e4c749bcd10758d02ac4b586b15cf311e1084377ebdbe7b7f466e9673",
+      "bytes": 5484
+    },
+    "pine-transpiler/__tests__/PineRuntime.tv-oracle.test.js": {
+      "sha256": "c1f3511290532f28155924db0c02da6ef0e5c022617ae3063f48831a68c5e57f",
+      "bytes": 4880
+    },
+    "pine-transpiler/__tests__/PineRuntime.type-violation.test.js": {
+      "sha256": "8cffd751cde6089ddfbd12ef7847f40c36b23ac7c22d6f2b6e32c69e6997a983",
+      "bytes": 7338
+    },
+    "pine-transpiler/__tests__/PineTALib.edge-evidence.test.js": {
+      "sha256": "b3988961d1ab0994d7ab465e24c5e3f3ce86197d65dbab013b76b8f1e46cfce2",
+      "bytes": 1490
+    },
+    "pine-transpiler/__tests__/PineTALib.golden.test.js": {
+      "sha256": "7e3015cf798364545093cad4cdb7083c245948f512fc560bbad0f717fe97f8b6",
+      "bytes": 9612
+    },
+    "pine-transpiler/__tests__/PineTupleAssignment.test.js": {
+      "sha256": "24884bceb20502f8e3666fbc94f380e28324a66b2445f3ba77533b076749c513",
+      "bytes": 3004
+    },
+    "pine-transpiler/core/PineArray.js": {
+      "sha256": "0b159a05274a25b5581ca68d262413bf72b165681d156b097d00cb39a44e2901",
+      "bytes": 1253
+    },
+    "pine-transpiler/core/PineFeatureScanner.js": {
+      "sha256": "b2e56f4025f41ee7882fa91a5c524c3085a530d26dea1390b66e0c7161fe3aab",
+      "bytes": 5367
+    },
+    "pine-transpiler/core/PineLexer.js": {
+      "sha256": "9d2472ab0d9e803a9882f3955f0a82e6dfb7294e400de9a743b641b0bb6eba80",
+      "bytes": 8009
+    },
+    "pine-transpiler/core/PineParityHarness.js": {
+      "sha256": "fe0ed9c016fd94c734ccb219aefd6c64a009118a4d8ecb75417a53588d0307bb",
+      "bytes": 11537
+    },
+    "pine-transpiler/core/PineParser.js": {
+      "sha256": "4a70e93981118f6ed923765b1bf78f45e9272b1a78ce426239b6df5c7712ac4d",
+      "bytes": 27034
+    },
+    "pine-transpiler/core/PineRuntime.js": {
+      "sha256": "129939e8794fb661f0a4ec0718259a653f75192ca11649df7e4b1e258d379a52",
+      "bytes": 82823
+    },
+    "pine-transpiler/core/PineStrategyBridge.js": {
+      "sha256": "f3cee47a117158d2840b1e7601aff85c0cbb32c59ecdd429bdcc5670d98e33a6",
+      "bytes": 5350
+    },
+    "pine-transpiler/core/PineTALib.js": {
+      "sha256": "a0222c949e560c499a78e8762b22594599eed87785c9fb887542eb463f13e2bb",
+      "bytes": 9803
+    },
+    "pine-transpiler/helpers/SessionTracker.js": {
+      "sha256": "438e65a48758231de8a122b1acaec19af5b7fa83843c9309d930e7d600ecd82a",
+      "bytes": 2249
+    },
+    "pine-transpiler/modules/SmartMoneySweep-v4.js": {
+      "sha256": "37d840c7f199293d190cde43f10e40462ce34d4cca69e72dd36bd3eead3087dd",
+      "bytes": 35675
+    },
+    "pine-transpiler/tools/pine-import.js": {
+      "sha256": "341ad22a8681d1ae320683631ff16bec8f288bbbd4ac757eed36b95ed77371a2",
+      "bytes": 2264
+    },
+    "core/IndicatorCalculator.js": {
+      "sha256": "6f6f7c813740a5f02839584f87bf8dcf0b01fb57e9acee70377fe5a52e0ba155",
+      "bytes": 19723
+    },
+    "core/CandleHelper.js": {
+      "sha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+      "bytes": 3845
+    },
+    "core/TraceSpine.js": {
+      "sha256": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5",
+      "bytes": 12247
+    },
+    "foundation/ConfigLoader.js": {
+      "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "bytes": 267123
+    },
+    "scripts/test-isolated.py": {
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "bytes": 6207
+    }
+  },
+  "head": "3344e397aed8ff7b08c4a98388261698fff2815f",
+  "startedUtc": "2026-12-01T18:06:43.890398+00:00",
+  "stubs": [],
+  "timeout": null
+}

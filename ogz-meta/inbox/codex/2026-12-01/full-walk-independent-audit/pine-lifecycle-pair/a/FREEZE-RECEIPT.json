@@ -1,0 +1,34 @@
+{
+  "frozenUtc": "2026-12-01T18:28:01.923354+00:00",
+  "investigator": "pine_complete_a",
+  "packetDirectory": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/a",
+  "status": "Complete scoped independent research packet, with explicit evidence and semantic gaps; not compatibility certification or walk-stop closure.",
+  "independentOfPeerAndPriorResearchPackets": true,
+  "sourceSearchBoundaryPerfect": false,
+  "boundaryDisclosure": "BOUNDARY-EXPOSURES.json",
+  "manifest": "FREEZE-MANIFEST.sha256",
+  "manifestSha256": "cf71765498917f876059950b74139958fb238cfe894ab32188b815c9dbfffdb5",
+  "manifestArtifactCount": 67,
+  "manifestTotalBytes": 1029953,
+  "manifestSelfExclusion": [
+    "FREEZE-MANIFEST.sha256",
+    "FREEZE-RECEIPT.json"
+  ],
+  "branch": "codex/archive-legacy-env",
+  "head": "3344e397aed8ff7b08c4a98388261698fff2815f",
+  "endIndexSha256": "463202305fbc7b1f9fd16c95953c8b5d2effeb751dd004652824ea2ec834f15f",
+  "stagedPaths": [],
+  "productionSourceChangesByInvestigator": false,
+  "rawDiagnosticAttempts": 7,
+  "readEvents": 100,
+  "actualReadFiles": 64,
+  "integrityIssues": [],
+  "pendingEvidence": [
+    "No live TradingView/export oracle; flagship declared exports absent.",
+    "Applicable EMA initialization and selected TA optional/warm-up details remain unverified.",
+    "Only bounded synthetic/default-input execution; no arbitrary-language compatibility percentage.",
+    "No deployed browser, account/provider, PM2 or broker lifecycle observation.",
+    "Optional/dynamic/external/untracked integration and policy decisions remain qualified."
+  ],
+  "freezeRule": "Original artifacts, fixture revisions and complete raw logs are immutable after this record. Any later comparison or correction belongs in a separately identified parent artifact, not these originals."
+}

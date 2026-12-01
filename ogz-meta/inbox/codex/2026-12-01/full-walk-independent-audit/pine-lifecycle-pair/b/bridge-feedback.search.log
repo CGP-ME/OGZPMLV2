@@ -1,0 +1,7 @@
+pine-transpiler/core/PineStrategyBridge.js:166:  updatePosition({ size, avgPrice, equity, closedTrade }) {
+pine-transpiler/core/PineRuntime.js:901:    return this.bridge.flushSignal();
+pine-transpiler/core/PineRuntime.js:1419:        this.bridge.config = config;
+pine-transpiler/core/PineRuntime.js:1956:        return this.bridge.entry(id, direction, opts);
+pine-transpiler/core/PineRuntime.js:1963:        return this.bridge.exit(id, opts.from_entry, opts);
+pine-transpiler/core/PineRuntime.js:1968:        return this.bridge.close(id, getOpts());
+pine-transpiler/core/PineRuntime.js:1974:        return this.bridge.cancel(id);

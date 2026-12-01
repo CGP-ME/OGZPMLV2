@@ -1,0 +1,43 @@
+{
+  "utc": "2026-12-01T18:26:29.122011+00:00",
+  "startBranch": "codex/archive-legacy-env",
+  "endBranch": "codex/archive-legacy-env",
+  "startHead": "1740f1be0a62d78797bda6719a1025583624a42f",
+  "endHead": "3344e397aed8ff7b08c4a98388261698fff2815f",
+  "startHeadTree": "70b4e6909398fea7a91647c5e101928fd148797a",
+  "endHeadTree": "be914b28702ce77fbafa06474bf30e0da90b405f",
+  "startIndex": {
+    "path": ".git/index",
+    "sha256": "ff0e1f12873394e40d995d0dca09e9a12c00d4506f0ed9abf159d16b74486f81",
+    "bytes": 1479619
+  },
+  "endIndex": {
+    "path": ".git/index",
+    "sha256": "463202305fbc7b1f9fd16c95953c8b5d2effeb751dd004652824ea2ec834f15f",
+    "bytes": 1480707
+  },
+  "startStagedPaths": [],
+  "endStagedPaths": [],
+  "startDirtyCount": 22,
+  "endDirtyCount": 20,
+  "initialProductionDirtyCount": 19,
+  "initialProductionDirtyChanged": [],
+  "newDirtyPaths": [],
+  "noLongerDirtyPaths": [
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/README.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/RESEARCH-COVERAGE.md"
+  ],
+  "headChangedPaths": [
+    "CHANGELOG.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/README.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/RESEARCH-COVERAGE.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/ALIGNMENT-VERIFICATION.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/DISPATCH-BASELINE.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/PAIR-PROMPT.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/USER-STEERING.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/a/ALIGNMENT-RECEIPT.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/ALIGNMENT-RECEIPT.md"
+  ],
+  "headChangedOnlyDocumentation": true,
+  "interpretation": "Parent documentation-only commit 3344e397 changed HEAD and index; this investigator performed no staging, commit or push. Inherited production dirty bytes are checked against the initial capture, not presumed clean."
+}

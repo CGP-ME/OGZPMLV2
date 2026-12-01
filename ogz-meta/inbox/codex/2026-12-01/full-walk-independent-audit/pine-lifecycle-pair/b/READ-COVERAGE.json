@@ -1,0 +1,1589 @@
+{
+  "generated_at": "2026-12-01T18:28:17.285837+00:00",
+  "definition": "Ranges record actual numbered source reads. Hash-only inventory and search-only matches are not full reads. Generated SMS embedded body has separate machine equivalence proof, not a second manual read. Truncation/exposure limitations are in EXPOSURE-NOTE.md.",
+  "full_files": 58,
+  "partial_files": 11,
+  "unique_read_lines": 11742,
+  "files": [
+    {
+      "path": "core/CandleHelper.js",
+      "total_lines": 104,
+      "sha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+      "observed_read_sha256": [
+        "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3"
+      ],
+      "final_sha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          104
+        ]
+      ],
+      "read_lines": 104,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "core/IndicatorCalculator.js",
+      "total_lines": 518,
+      "sha256": "6f6f7c813740a5f02839584f87bf8dcf0b01fb57e9acee70377fe5a52e0ba155",
+      "observed_read_sha256": [
+        "6f6f7c813740a5f02839584f87bf8dcf0b01fb57e9acee70377fe5a52e0ba155"
+      ],
+      "final_sha256": "6f6f7c813740a5f02839584f87bf8dcf0b01fb57e9acee70377fe5a52e0ba155",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          150
+        ],
+        [
+          250,
+          340
+        ]
+      ],
+      "read_lines": 241,
+      "read_status": "partial",
+      "unread_ranges": [
+        [
+          151,
+          249
+        ],
+        [
+          341,
+          518
+        ]
+      ],
+      "read_calls": 3
+    },
+    {
+      "path": "core/ModuleAutoLoader.js",
+      "total_lines": 452,
+      "sha256": "182e0df810fd622767b0aa0ddda326210865b0ea8cc06185b25e08c35c716b78",
+      "observed_read_sha256": [
+        "182e0df810fd622767b0aa0ddda326210865b0ea8cc06185b25e08c35c716b78"
+      ],
+      "final_sha256": "182e0df810fd622767b0aa0ddda326210865b0ea8cc06185b25e08c35c716b78",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          452
+        ]
+      ],
+      "read_lines": 452,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 2
+    },
+    {
+      "path": "core/ModuleInitializer.js",
+      "total_lines": 39,
+      "sha256": "bda4267081c6b13cf64ce3d42be79bdb12e6f1161f98a47ac1f50e7b39d45beb",
+      "observed_read_sha256": [
+        "bda4267081c6b13cf64ce3d42be79bdb12e6f1161f98a47ac1f50e7b39d45beb"
+      ],
+      "final_sha256": "bda4267081c6b13cf64ce3d42be79bdb12e6f1161f98a47ac1f50e7b39d45beb",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          39
+        ]
+      ],
+      "read_lines": 39,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "total_lines": 5839,
+      "sha256": "599cc7a3badbff5c700a2be649cd1ae52b28f9119da579582326b70ff38a7e4b",
+      "observed_read_sha256": [
+        "599cc7a3badbff5c700a2be649cd1ae52b28f9119da579582326b70ff38a7e4b"
+      ],
+      "final_sha256": "599cc7a3badbff5c700a2be649cd1ae52b28f9119da579582326b70ff38a7e4b",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1750,
+          1885
+        ],
+        [
+          2550,
+          2695
+        ],
+        [
+          3020,
+          3045
+        ],
+        [
+          3178,
+          3215
+        ],
+        [
+          4790,
+          4828
+        ],
+        [
+          5400,
+          5440
+        ]
+      ],
+      "read_lines": 426,
+      "read_status": "partial",
+      "unread_ranges": [
+        [
+          1,
+          1749
+        ],
+        [
+          1886,
+          2549
+        ],
+        [
+          2696,
+          3019
+        ],
+        [
+          3046,
+          3177
+        ],
+        [
+          3216,
+          4789
+        ],
+        [
+          4829,
+          5399
+        ],
+        [
+          5441,
+          5839
+        ]
+      ],
+      "read_calls": 6
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "total_lines": 3121,
+      "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+      "observed_read_sha256": [
+        "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c"
+      ],
+      "final_sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          170
+        ],
+        [
+          2015,
+          2090
+        ],
+        [
+          2200,
+          2490
+        ],
+        [
+          2750,
+          2960
+        ],
+        [
+          2990,
+          3121
+        ]
+      ],
+      "read_lines": 880,
+      "read_status": "partial",
+      "unread_ranges": [
+        [
+          171,
+          2014
+        ],
+        [
+          2091,
+          2199
+        ],
+        [
+          2491,
+          2749
+        ],
+        [
+          2961,
+          2989
+        ]
+      ],
+      "read_calls": 6
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "total_lines": 2312,
+      "sha256": "b22380af3e28e1085a9dd490bed9fd6f201b46adb778408e2b312f806e98d200",
+      "observed_read_sha256": [
+        "b22380af3e28e1085a9dd490bed9fd6f201b46adb778408e2b312f806e98d200"
+      ],
+      "final_sha256": "b22380af3e28e1085a9dd490bed9fd6f201b46adb778408e2b312f806e98d200",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1250,
+          1274
+        ],
+        [
+          1345,
+          1420
+        ],
+        [
+          1895,
+          1945
+        ]
+      ],
+      "read_lines": 152,
+      "read_status": "partial",
+      "unread_ranges": [
+        [
+          1,
+          1249
+        ],
+        [
+          1275,
+          1344
+        ],
+        [
+          1421,
+          1894
+        ],
+        [
+          1946,
+          2312
+        ]
+      ],
+      "read_calls": 3
+    },
+    {
+      "path": "modules/SmartMoneySweep.js",
+      "total_lines": 1052,
+      "sha256": "777dfbd28beaebd5a88286e0173f227804554bbf232f6d81d35084819f2bca7e",
+      "observed_read_sha256": [
+        "777dfbd28beaebd5a88286e0173f227804554bbf232f6d81d35084819f2bca7e"
+      ],
+      "final_sha256": "777dfbd28beaebd5a88286e0173f227804554bbf232f6d81d35084819f2bca7e",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          170
+        ],
+        [
+          260,
+          320
+        ],
+        [
+          875,
+          956
+        ]
+      ],
+      "read_lines": 313,
+      "read_status": "partial",
+      "unread_ranges": [
+        [
+          171,
+          259
+        ],
+        [
+          321,
+          874
+        ],
+        [
+          957,
+          1052
+        ]
+      ],
+      "read_calls": 3
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "total_lines": 2393,
+      "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "observed_read_sha256": [
+        "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159"
+      ],
+      "final_sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          435,
+          485
+        ]
+      ],
+      "read_lines": 51,
+      "read_status": "partial",
+      "unread_ranges": [
+        [
+          1,
+          434
+        ],
+        [
+          486,
+          2393
+        ]
+      ],
+      "read_calls": 1
+    },
+    {
+      "path": "package.json",
+      "total_lines": 85,
+      "sha256": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d",
+      "observed_read_sha256": [
+        "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d"
+      ],
+      "final_sha256": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          85
+        ]
+      ],
+      "read_lines": 85,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/__tests__/PineCorpus.catalog.test.js",
+      "total_lines": 63,
+      "sha256": "e4bfd9b1ee7defc9cc307a5ad3e7ed1a574d471aa5e05898a9b32ece283cc90e",
+      "observed_read_sha256": [
+        "e4bfd9b1ee7defc9cc307a5ad3e7ed1a574d471aa5e05898a9b32ece283cc90e"
+      ],
+      "final_sha256": "e4bfd9b1ee7defc9cc307a5ad3e7ed1a574d471aa5e05898a9b32ece283cc90e",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          63
+        ]
+      ],
+      "read_lines": 63,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/__tests__/PineFeatureScanner.refusal.test.js",
+      "total_lines": 122,
+      "sha256": "efe8514c0277348f128ce9e975855341edb9555e0bc5c5878907c766b59d6749",
+      "observed_read_sha256": [
+        "efe8514c0277348f128ce9e975855341edb9555e0bc5c5878907c766b59d6749"
+      ],
+      "final_sha256": "efe8514c0277348f128ce9e975855341edb9555e0bc5c5878907c766b59d6749",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          122
+        ]
+      ],
+      "read_lines": 122,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/__tests__/PineParityHarness.test.js",
+      "total_lines": 194,
+      "sha256": "59c4e72b3b62a0d2e810dc29a9a3c0de3a34b6fec7ab3d582e3290d36ba25a24",
+      "observed_read_sha256": [
+        "59c4e72b3b62a0d2e810dc29a9a3c0de3a34b6fec7ab3d582e3290d36ba25a24"
+      ],
+      "final_sha256": "59c4e72b3b62a0d2e810dc29a9a3c0de3a34b6fec7ab3d582e3290d36ba25a24",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          194
+        ]
+      ],
+      "read_lines": 194,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/__tests__/PineParser.call-vs-def.test.js",
+      "total_lines": 126,
+      "sha256": "cf8145c7959aa943042ec4ad00aa6c396171fb13add6184e4efa898f1b0feb2b",
+      "observed_read_sha256": [
+        "cf8145c7959aa943042ec4ad00aa6c396171fb13add6184e4efa898f1b0feb2b"
+      ],
+      "final_sha256": "cf8145c7959aa943042ec4ad00aa6c396171fb13add6184e4efa898f1b0feb2b",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          126
+        ]
+      ],
+      "read_lines": 126,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/__tests__/PineRuntime.cast-fns.test.js",
+      "total_lines": 88,
+      "sha256": "533b890120b6467f1f14ddd3d7e24427a6b2b2bb230e3ef1c0cad962a208c95e",
+      "observed_read_sha256": [
+        "533b890120b6467f1f14ddd3d7e24427a6b2b2bb230e3ef1c0cad962a208c95e"
+      ],
+      "final_sha256": "533b890120b6467f1f14ddd3d7e24427a6b2b2bb230e3ef1c0cad962a208c95e",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          88
+        ]
+      ],
+      "read_lines": 88,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/__tests__/PineRuntime.fabrication-purge.test.js",
+      "total_lines": 161,
+      "sha256": "858240f4968f1830cab8ef363725f11a312abb88cce8ab91f6d9fe8ea638f5b7",
+      "observed_read_sha256": [
+        "858240f4968f1830cab8ef363725f11a312abb88cce8ab91f6d9fe8ea638f5b7"
+      ],
+      "final_sha256": "858240f4968f1830cab8ef363725f11a312abb88cce8ab91f6d9fe8ea638f5b7",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          161
+        ]
+      ],
+      "read_lines": 161,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/__tests__/PineRuntime.load-refusal.test.js",
+      "total_lines": 159,
+      "sha256": "9d7c831a32c530b7410ae4bdbb17eac37673e424e1546464f9909877ff1cd696",
+      "observed_read_sha256": [
+        "9d7c831a32c530b7410ae4bdbb17eac37673e424e1546464f9909877ff1cd696"
+      ],
+      "final_sha256": "9d7c831a32c530b7410ae4bdbb17eac37673e424e1546464f9909877ff1cd696",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          159
+        ]
+      ],
+      "read_lines": 159,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/__tests__/PineRuntime.noop-ta-arg.repro.test.js",
+      "total_lines": 117,
+      "sha256": "96e7578403fa9a8727d582d10484a1c0942b5d64306ddbf5de8c068f7d0390c7",
+      "observed_read_sha256": [
+        "96e7578403fa9a8727d582d10484a1c0942b5d64306ddbf5de8c068f7d0390c7"
+      ],
+      "final_sha256": "96e7578403fa9a8727d582d10484a1c0942b5d64306ddbf5de8c068f7d0390c7",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          117
+        ]
+      ],
+      "read_lines": 117,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/__tests__/PineRuntime.sms-v4-behavior.test.js",
+      "total_lines": 137,
+      "sha256": "1386842e4c749bcd10758d02ac4b586b15cf311e1084377ebdbe7b7f466e9673",
+      "observed_read_sha256": [
+        "1386842e4c749bcd10758d02ac4b586b15cf311e1084377ebdbe7b7f466e9673"
+      ],
+      "final_sha256": "1386842e4c749bcd10758d02ac4b586b15cf311e1084377ebdbe7b7f466e9673",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          137
+        ]
+      ],
+      "read_lines": 137,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/__tests__/PineRuntime.tv-oracle.test.js",
+      "total_lines": 140,
+      "sha256": "c1f3511290532f28155924db0c02da6ef0e5c022617ae3063f48831a68c5e57f",
+      "observed_read_sha256": [
+        "c1f3511290532f28155924db0c02da6ef0e5c022617ae3063f48831a68c5e57f"
+      ],
+      "final_sha256": "c1f3511290532f28155924db0c02da6ef0e5c022617ae3063f48831a68c5e57f",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          140
+        ]
+      ],
+      "read_lines": 140,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/__tests__/PineRuntime.type-violation.test.js",
+      "total_lines": 188,
+      "sha256": "8cffd751cde6089ddfbd12ef7847f40c36b23ac7c22d6f2b6e32c69e6997a983",
+      "observed_read_sha256": [
+        "8cffd751cde6089ddfbd12ef7847f40c36b23ac7c22d6f2b6e32c69e6997a983"
+      ],
+      "final_sha256": "8cffd751cde6089ddfbd12ef7847f40c36b23ac7c22d6f2b6e32c69e6997a983",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          188
+        ]
+      ],
+      "read_lines": 188,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/__tests__/PineTALib.edge-evidence.test.js",
+      "total_lines": 33,
+      "sha256": "b3988961d1ab0994d7ab465e24c5e3f3ce86197d65dbab013b76b8f1e46cfce2",
+      "observed_read_sha256": [
+        "b3988961d1ab0994d7ab465e24c5e3f3ce86197d65dbab013b76b8f1e46cfce2"
+      ],
+      "final_sha256": "b3988961d1ab0994d7ab465e24c5e3f3ce86197d65dbab013b76b8f1e46cfce2",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          33
+        ]
+      ],
+      "read_lines": 33,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/__tests__/PineTALib.golden.test.js",
+      "total_lines": 238,
+      "sha256": "7e3015cf798364545093cad4cdb7083c245948f512fc560bbad0f717fe97f8b6",
+      "observed_read_sha256": [
+        "7e3015cf798364545093cad4cdb7083c245948f512fc560bbad0f717fe97f8b6"
+      ],
+      "final_sha256": "7e3015cf798364545093cad4cdb7083c245948f512fc560bbad0f717fe97f8b6",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          238
+        ]
+      ],
+      "read_lines": 238,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/__tests__/PineTupleAssignment.test.js",
+      "total_lines": 85,
+      "sha256": "24884bceb20502f8e3666fbc94f380e28324a66b2445f3ba77533b076749c513",
+      "observed_read_sha256": [
+        "24884bceb20502f8e3666fbc94f380e28324a66b2445f3ba77533b076749c513"
+      ],
+      "final_sha256": "24884bceb20502f8e3666fbc94f380e28324a66b2445f3ba77533b076749c513",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          85
+        ]
+      ],
+      "read_lines": 85,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/core/PineArray.js",
+      "total_lines": 76,
+      "sha256": "0b159a05274a25b5581ca68d262413bf72b165681d156b097d00cb39a44e2901",
+      "observed_read_sha256": [
+        "0b159a05274a25b5581ca68d262413bf72b165681d156b097d00cb39a44e2901"
+      ],
+      "final_sha256": "0b159a05274a25b5581ca68d262413bf72b165681d156b097d00cb39a44e2901",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          76
+        ]
+      ],
+      "read_lines": 76,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/core/PineFeatureScanner.js",
+      "total_lines": 153,
+      "sha256": "b2e56f4025f41ee7882fa91a5c524c3085a530d26dea1390b66e0c7161fe3aab",
+      "observed_read_sha256": [
+        "b2e56f4025f41ee7882fa91a5c524c3085a530d26dea1390b66e0c7161fe3aab"
+      ],
+      "final_sha256": "b2e56f4025f41ee7882fa91a5c524c3085a530d26dea1390b66e0c7161fe3aab",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          153
+        ]
+      ],
+      "read_lines": 153,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/core/PineLexer.js",
+      "total_lines": 239,
+      "sha256": "9d2472ab0d9e803a9882f3955f0a82e6dfb7294e400de9a743b641b0bb6eba80",
+      "observed_read_sha256": [
+        "9d2472ab0d9e803a9882f3955f0a82e6dfb7294e400de9a743b641b0bb6eba80"
+      ],
+      "final_sha256": "9d2472ab0d9e803a9882f3955f0a82e6dfb7294e400de9a743b641b0bb6eba80",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          239
+        ]
+      ],
+      "read_lines": 239,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/core/PineParityHarness.js",
+      "total_lines": 378,
+      "sha256": "fe0ed9c016fd94c734ccb219aefd6c64a009118a4d8ecb75417a53588d0307bb",
+      "observed_read_sha256": [
+        "fe0ed9c016fd94c734ccb219aefd6c64a009118a4d8ecb75417a53588d0307bb"
+      ],
+      "final_sha256": "fe0ed9c016fd94c734ccb219aefd6c64a009118a4d8ecb75417a53588d0307bb",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          378
+        ]
+      ],
+      "read_lines": 378,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 2
+    },
+    {
+      "path": "pine-transpiler/core/PineParser.js",
+      "total_lines": 739,
+      "sha256": "4a70e93981118f6ed923765b1bf78f45e9272b1a78ce426239b6df5c7712ac4d",
+      "observed_read_sha256": [
+        "4a70e93981118f6ed923765b1bf78f45e9272b1a78ce426239b6df5c7712ac4d"
+      ],
+      "final_sha256": "4a70e93981118f6ed923765b1bf78f45e9272b1a78ce426239b6df5c7712ac4d",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          739
+        ]
+      ],
+      "read_lines": 739,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 3
+    },
+    {
+      "path": "pine-transpiler/core/PineRuntime.js",
+      "total_lines": 2026,
+      "sha256": "129939e8794fb661f0a4ec0718259a653f75192ca11649df7e4b1e258d379a52",
+      "observed_read_sha256": [
+        "129939e8794fb661f0a4ec0718259a653f75192ca11649df7e4b1e258d379a52"
+      ],
+      "final_sha256": "129939e8794fb661f0a4ec0718259a653f75192ca11649df7e4b1e258d379a52",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          2026
+        ]
+      ],
+      "read_lines": 2026,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 14
+    },
+    {
+      "path": "pine-transpiler/core/PineStrategyBridge.js",
+      "total_lines": 174,
+      "sha256": "f3cee47a117158d2840b1e7601aff85c0cbb32c59ecdd429bdcc5670d98e33a6",
+      "observed_read_sha256": [
+        "f3cee47a117158d2840b1e7601aff85c0cbb32c59ecdd429bdcc5670d98e33a6"
+      ],
+      "final_sha256": "f3cee47a117158d2840b1e7601aff85c0cbb32c59ecdd429bdcc5670d98e33a6",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          174
+        ]
+      ],
+      "read_lines": 174,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 2
+    },
+    {
+      "path": "pine-transpiler/core/PineTALib.js",
+      "total_lines": 257,
+      "sha256": "a0222c949e560c499a78e8762b22594599eed87785c9fb887542eb463f13e2bb",
+      "observed_read_sha256": [
+        "a0222c949e560c499a78e8762b22594599eed87785c9fb887542eb463f13e2bb"
+      ],
+      "final_sha256": "a0222c949e560c499a78e8762b22594599eed87785c9fb887542eb463f13e2bb",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          257
+        ]
+      ],
+      "read_lines": 257,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/corpus/01-squeeze-momentum.pine",
+      "total_lines": 40,
+      "sha256": "b6258d76e36eb06fea57431daa2eb09303cf9b24b2427f9090b29cdf54c33b6a",
+      "observed_read_sha256": [
+        "b6258d76e36eb06fea57431daa2eb09303cf9b24b2427f9090b29cdf54c33b6a"
+      ],
+      "final_sha256": "b6258d76e36eb06fea57431daa2eb09303cf9b24b2427f9090b29cdf54c33b6a",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          40
+        ]
+      ],
+      "read_lines": 40,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/corpus/02-wavetrend.pine",
+      "total_lines": 31,
+      "sha256": "4c070f1e661207273c7464efdb0bae6bb472f86e3704dc0d529f04fce0f0421c",
+      "observed_read_sha256": [
+        "4c070f1e661207273c7464efdb0bae6bb472f86e3704dc0d529f04fce0f0421c"
+      ],
+      "final_sha256": "4c070f1e661207273c7464efdb0bae6bb472f86e3704dc0d529f04fce0f0421c",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          31
+        ]
+      ],
+      "read_lines": 31,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/corpus/03-supertrend.pine",
+      "total_lines": 37,
+      "sha256": "3ddd7b5dc61b285ff7c3932255bd0d66ce427a9e17edcca87322b05a384a6ce8",
+      "observed_read_sha256": [
+        "3ddd7b5dc61b285ff7c3932255bd0d66ce427a9e17edcca87322b05a384a6ce8"
+      ],
+      "final_sha256": "3ddd7b5dc61b285ff7c3932255bd0d66ce427a9e17edcca87322b05a384a6ce8",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          37
+        ]
+      ],
+      "read_lines": 37,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/corpus/04-ssl-channel.pine",
+      "total_lines": 13,
+      "sha256": "5e74bda36605f4d11f3d4d2839b7922cc9a33095d4d9b99d52c951ee2152a45c",
+      "observed_read_sha256": [
+        "5e74bda36605f4d11f3d4d2839b7922cc9a33095d4d9b99d52c951ee2152a45c"
+      ],
+      "final_sha256": "5e74bda36605f4d11f3d4d2839b7922cc9a33095d4d9b99d52c951ee2152a45c",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          13
+        ]
+      ],
+      "read_lines": 13,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/corpus/05-hull-suite.pine",
+      "total_lines": 52,
+      "sha256": "ff1f528ededada47dcd718bd313967e6638332787824a153f89abc99c21015f9",
+      "observed_read_sha256": [
+        "ff1f528ededada47dcd718bd313967e6638332787824a153f89abc99c21015f9"
+      ],
+      "final_sha256": "ff1f528ededada47dcd718bd313967e6638332787824a153f89abc99c21015f9",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          52
+        ]
+      ],
+      "read_lines": 52,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/corpus/06-qqe-mod.pine",
+      "total_lines": 94,
+      "sha256": "3b288bba70fe91a7dd976037f52b934adb91ed781175122f95970fc5588511d8",
+      "observed_read_sha256": [
+        "3b288bba70fe91a7dd976037f52b934adb91ed781175122f95970fc5588511d8"
+      ],
+      "final_sha256": "3b288bba70fe91a7dd976037f52b934adb91ed781175122f95970fc5588511d8",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          94
+        ]
+      ],
+      "read_lines": 94,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/corpus/07-vumanchu-cipher-b.pine",
+      "total_lines": 523,
+      "sha256": "3ea17699b066cd338b27f622e77aefb77577210c89a9f30eb837d7128dd0a0a4",
+      "observed_read_sha256": [
+        "3ea17699b066cd338b27f622e77aefb77577210c89a9f30eb837d7128dd0a0a4"
+      ],
+      "final_sha256": "3ea17699b066cd338b27f622e77aefb77577210c89a9f30eb837d7128dd0a0a4",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          523
+        ]
+      ],
+      "read_lines": 523,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 2
+    },
+    {
+      "path": "pine-transpiler/corpus/09-madrid-ribbon.pine",
+      "total_lines": 164,
+      "sha256": "667c78a232ad36b9bef5e4b30ef608a4dd9f9b10d854061cb432365122590cb1",
+      "observed_read_sha256": [
+        "667c78a232ad36b9bef5e4b30ef608a4dd9f9b10d854061cb432365122590cb1"
+      ],
+      "final_sha256": "667c78a232ad36b9bef5e4b30ef608a4dd9f9b10d854061cb432365122590cb1",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          164
+        ]
+      ],
+      "read_lines": 164,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/corpus/10-macd-strategy.pine",
+      "total_lines": 13,
+      "sha256": "081bd6e43c5424c0652af615b5bed2d2e3011121d21fbf224e460e2686db04b7",
+      "observed_read_sha256": [
+        "081bd6e43c5424c0652af615b5bed2d2e3011121d21fbf224e460e2686db04b7"
+      ],
+      "final_sha256": "081bd6e43c5424c0652af615b5bed2d2e3011121d21fbf224e460e2686db04b7",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          13
+        ]
+      ],
+      "read_lines": 13,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/corpus/11-chandelier-exit.pine",
+      "total_lines": 57,
+      "sha256": "d505921fb4b9b7933b45a443cd3c13c255b30fa6c6216e7061844d3fb62eceda",
+      "observed_read_sha256": [
+        "d505921fb4b9b7933b45a443cd3c13c255b30fa6c6216e7061844d3fb62eceda"
+      ],
+      "final_sha256": "d505921fb4b9b7933b45a443cd3c13c255b30fa6c6216e7061844d3fb62eceda",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          57
+        ]
+      ],
+      "read_lines": 57,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/corpus/12-range-filter.pine",
+      "total_lines": 120,
+      "sha256": "c90d4dd2cffe40d0bb446692faf4d5fc88d7fc866d1b14b3b0a812f1ce4812b3",
+      "observed_read_sha256": [
+        "c90d4dd2cffe40d0bb446692faf4d5fc88d7fc866d1b14b3b0a812f1ce4812b3"
+      ],
+      "final_sha256": "c90d4dd2cffe40d0bb446692faf4d5fc88d7fc866d1b14b3b0a812f1ce4812b3",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          120
+        ]
+      ],
+      "read_lines": 120,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/corpus/13-waddah-attar-explosion.pine",
+      "total_lines": 41,
+      "sha256": "769eac967d93be2398014a347952ec49d3d8c3eb03a52fb94bccc3c1134cd11d",
+      "observed_read_sha256": [
+        "769eac967d93be2398014a347952ec49d3d8c3eb03a52fb94bccc3c1134cd11d"
+      ],
+      "final_sha256": "769eac967d93be2398014a347952ec49d3d8c3eb03a52fb94bccc3c1134cd11d",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          41
+        ]
+      ],
+      "read_lines": 41,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/corpus/14-traders-dynamic-index.pine",
+      "total_lines": 29,
+      "sha256": "7ce7520e16ebde1339e7bb171de30344eb18c3c2ff316ed280885aa36067c24a",
+      "observed_read_sha256": [
+        "7ce7520e16ebde1339e7bb171de30344eb18c3c2ff316ed280885aa36067c24a"
+      ],
+      "final_sha256": "7ce7520e16ebde1339e7bb171de30344eb18c3c2ff316ed280885aa36067c24a",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          29
+        ]
+      ],
+      "read_lines": 29,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/corpus/15-fisher-transform.pine",
+      "total_lines": 35,
+      "sha256": "07fb920ab76120e75035a7a802fad25b6db2439e2552a3c6f565e3db319d24c5",
+      "observed_read_sha256": [
+        "07fb920ab76120e75035a7a802fad25b6db2439e2552a3c6f565e3db319d24c5"
+      ],
+      "final_sha256": "07fb920ab76120e75035a7a802fad25b6db2439e2552a3c6f565e3db319d24c5",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          35
+        ]
+      ],
+      "read_lines": 35,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/corpus/16-mavilimw.pine",
+      "total_lines": 37,
+      "sha256": "6879bb5247ef43caf81abff22cb3c04eaddaec25eabcc254f94559eada8ca45a",
+      "observed_read_sha256": [
+        "6879bb5247ef43caf81abff22cb3c04eaddaec25eabcc254f94559eada8ca45a"
+      ],
+      "final_sha256": "6879bb5247ef43caf81abff22cb3c04eaddaec25eabcc254f94559eada8ca45a",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          37
+        ]
+      ],
+      "read_lines": 37,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/corpus/17-braid-filter.pine",
+      "total_lines": 64,
+      "sha256": "d02e563835a69da528b2ec8d9149b2ddac50eadb757afa708ff68ecedd8ea17a",
+      "observed_read_sha256": [
+        "d02e563835a69da528b2ec8d9149b2ddac50eadb757afa708ff68ecedd8ea17a"
+      ],
+      "final_sha256": "d02e563835a69da528b2ec8d9149b2ddac50eadb757afa708ff68ecedd8ea17a",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          64
+        ]
+      ],
+      "read_lines": 64,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/corpus/18-supertrend-strategy.pine",
+      "total_lines": 56,
+      "sha256": "b3b34859493456dbd754dd26c3aa7d023fae151443a2d9f6a6dc5f46963c904f",
+      "observed_read_sha256": [
+        "b3b34859493456dbd754dd26c3aa7d023fae151443a2d9f6a6dc5f46963c904f"
+      ],
+      "final_sha256": "b3b34859493456dbd754dd26c3aa7d023fae151443a2d9f6a6dc5f46963c904f",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          56
+        ]
+      ],
+      "read_lines": 56,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/corpus/19-cm-williams-vix-fix.pine",
+      "total_lines": 28,
+      "sha256": "f9c88a3c39f5f2f24225de9135661e2d507f37b9fb4ce529a60f237e41e710c1",
+      "observed_read_sha256": [
+        "f9c88a3c39f5f2f24225de9135661e2d507f37b9fb4ce529a60f237e41e710c1"
+      ],
+      "final_sha256": "f9c88a3c39f5f2f24225de9135661e2d507f37b9fb4ce529a60f237e41e710c1",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          28
+        ]
+      ],
+      "read_lines": 28,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/corpus/20-rsi-strategy.pine",
+      "total_lines": 99,
+      "sha256": "60f6938005d5f7528562a88312b6235490de192d5543af4a2eb15075610b5c76",
+      "observed_read_sha256": [
+        "60f6938005d5f7528562a88312b6235490de192d5543af4a2eb15075610b5c76"
+      ],
+      "final_sha256": "60f6938005d5f7528562a88312b6235490de192d5543af4a2eb15075610b5c76",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          99
+        ]
+      ],
+      "read_lines": 99,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/corpus/21-ichimoku-cloud.pine",
+      "total_lines": 21,
+      "sha256": "c7d69dce5460f0faec100202b74692331c8a78cf0d972d3b604fd96a3e81418a",
+      "observed_read_sha256": [
+        "c7d69dce5460f0faec100202b74692331c8a78cf0d972d3b604fd96a3e81418a"
+      ],
+      "final_sha256": "c7d69dce5460f0faec100202b74692331c8a78cf0d972d3b604fd96a3e81418a",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          21
+        ]
+      ],
+      "read_lines": 21,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/corpus/22-bollinger-bands-strategy.pine",
+      "total_lines": 20,
+      "sha256": "cd54ba9036321a7a05c49cb8c1406b3c7b2323f62ef824e90f9a0455ea7b9cef",
+      "observed_read_sha256": [
+        "cd54ba9036321a7a05c49cb8c1406b3c7b2323f62ef824e90f9a0455ea7b9cef"
+      ],
+      "final_sha256": "cd54ba9036321a7a05c49cb8c1406b3c7b2323f62ef824e90f9a0455ea7b9cef",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          20
+        ]
+      ],
+      "read_lines": 20,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/corpus/23-adx-and-di.pine",
+      "total_lines": 32,
+      "sha256": "d0853c4724651a1d3c63542a2ae767861030137cb1c75ea57a376c53a1630499",
+      "observed_read_sha256": [
+        "d0853c4724651a1d3c63542a2ae767861030137cb1c75ea57a376c53a1630499"
+      ],
+      "final_sha256": "d0853c4724651a1d3c63542a2ae767861030137cb1c75ea57a376c53a1630499",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          32
+        ]
+      ],
+      "read_lines": 32,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/corpus/24-stochastic-rsi.pine",
+      "total_lines": 16,
+      "sha256": "295cf8f6524bcbf7fceccf266d8dd39820c72639c6b504610b89b7635c901779",
+      "observed_read_sha256": [
+        "295cf8f6524bcbf7fceccf266d8dd39820c72639c6b504610b89b7635c901779"
+      ],
+      "final_sha256": "295cf8f6524bcbf7fceccf266d8dd39820c72639c6b504610b89b7635c901779",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          16
+        ]
+      ],
+      "read_lines": 16,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/corpus/25-parabolic-sar-strategy.pine",
+      "total_lines": 55,
+      "sha256": "f965bd25f0f667ba7b0f3140414c52c2207e3c0a6d7682bd7345ebe577431013",
+      "observed_read_sha256": [
+        "f965bd25f0f667ba7b0f3140414c52c2207e3c0a6d7682bd7345ebe577431013"
+      ],
+      "final_sha256": "f965bd25f0f667ba7b0f3140414c52c2207e3c0a6d7682bd7345ebe577431013",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          55
+        ]
+      ],
+      "read_lines": 55,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/fixtures/parity/sms-v4.fixture.json",
+      "total_lines": 14,
+      "sha256": "40dc430b1f2394ca2db6ab8d4c227762c9d797b2f410de9f2b8651b4a0c2c8bc",
+      "observed_read_sha256": [
+        "40dc430b1f2394ca2db6ab8d4c227762c9d797b2f410de9f2b8651b4a0c2c8bc"
+      ],
+      "final_sha256": "40dc430b1f2394ca2db6ab8d4c227762c9d797b2f410de9f2b8651b4a0c2c8bc",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          14
+        ]
+      ],
+      "read_lines": 14,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/helpers/SessionTracker.js",
+      "total_lines": 77,
+      "sha256": "438e65a48758231de8a122b1acaec19af5b7fa83843c9309d930e7d600ecd82a",
+      "observed_read_sha256": [
+        "438e65a48758231de8a122b1acaec19af5b7fa83843c9309d930e7d600ecd82a"
+      ],
+      "final_sha256": "438e65a48758231de8a122b1acaec19af5b7fa83843c9309d930e7d600ecd82a",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          77
+        ]
+      ],
+      "read_lines": 77,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/modules/SmartMoneySweep-v4.js",
+      "total_lines": 730,
+      "sha256": "37d840c7f199293d190cde43f10e40462ce34d4cca69e72dd36bd3eead3087dd",
+      "observed_read_sha256": [
+        "37d840c7f199293d190cde43f10e40462ce34d4cca69e72dd36bd3eead3087dd"
+      ],
+      "final_sha256": "37d840c7f199293d190cde43f10e40462ce34d4cca69e72dd36bd3eead3087dd",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          12
+        ],
+        [
+          700,
+          730
+        ]
+      ],
+      "read_lines": 43,
+      "read_status": "partial",
+      "unread_ranges": [
+        [
+          13,
+          699
+        ]
+      ],
+      "read_calls": 2
+    },
+    {
+      "path": "pine-transpiler/probes/tv-semantics-probe.pine",
+      "total_lines": 50,
+      "sha256": "1057d2dbc7cc100e987a55dc8a632d28d3ef498562fb27edac01ef191f2edf4b",
+      "observed_read_sha256": [
+        "1057d2dbc7cc100e987a55dc8a632d28d3ef498562fb27edac01ef191f2edf4b"
+      ],
+      "final_sha256": "1057d2dbc7cc100e987a55dc8a632d28d3ef498562fb27edac01ef191f2edf4b",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          50
+        ]
+      ],
+      "read_lines": 50,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pine-transpiler/tools/pine-import.js",
+      "total_lines": 73,
+      "sha256": "341ad22a8681d1ae320683631ff16bec8f288bbbd4ac757eed36b95ed77371a2",
+      "observed_read_sha256": [
+        "341ad22a8681d1ae320683631ff16bec8f288bbbd4ac757eed36b95ed77371a2"
+      ],
+      "final_sha256": "341ad22a8681d1ae320683631ff16bec8f288bbbd4ac757eed36b95ed77371a2",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          73
+        ]
+      ],
+      "read_lines": 73,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "pinescript/SmartMoneySweep-v4.pine",
+      "total_lines": 707,
+      "sha256": "e6ba157b99e39e2701098bee227bc9396fbb0058f54f6066c9fc9909593a4a90",
+      "observed_read_sha256": [
+        "e6ba157b99e39e2701098bee227bc9396fbb0058f54f6066c9fc9909593a4a90"
+      ],
+      "final_sha256": "e6ba157b99e39e2701098bee227bc9396fbb0058f54f6066c9fc9909593a4a90",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          707
+        ]
+      ],
+      "read_lines": 707,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 3
+    },
+    {
+      "path": "public/convert-modules.js",
+      "total_lines": 30,
+      "sha256": "fa67ed00cc834db45790b47c58f8785e98516217fee396a2b1c16fcfde1296aa",
+      "observed_read_sha256": [
+        "fa67ed00cc834db45790b47c58f8785e98516217fee396a2b1c16fcfde1296aa"
+      ],
+      "final_sha256": "fa67ed00cc834db45790b47c58f8785e98516217fee396a2b1c16fcfde1296aa",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          30
+        ]
+      ],
+      "read_lines": 30,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "public/features.html",
+      "total_lines": 302,
+      "sha256": "a3d6cc09451c88195cfe26f73810f30359ba35d41a53e9e98370a87b12c616a5",
+      "observed_read_sha256": [
+        "a3d6cc09451c88195cfe26f73810f30359ba35d41a53e9e98370a87b12c616a5"
+      ],
+      "final_sha256": "a3d6cc09451c88195cfe26f73810f30359ba35d41a53e9e98370a87b12c616a5",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          130,
+          160
+        ]
+      ],
+      "read_lines": 31,
+      "read_status": "partial",
+      "unread_ranges": [
+        [
+          1,
+          129
+        ],
+        [
+          161,
+          302
+        ]
+      ],
+      "read_calls": 2
+    },
+    {
+      "path": "public/index.html",
+      "total_lines": 286,
+      "sha256": "9e8938d7f4c92577d7ddbdf581b5b474a169677d44024986a093cf3ea92981b5",
+      "observed_read_sha256": [
+        "9e8938d7f4c92577d7ddbdf581b5b474a169677d44024986a093cf3ea92981b5"
+      ],
+      "final_sha256": "9e8938d7f4c92577d7ddbdf581b5b474a169677d44024986a093cf3ea92981b5",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          75,
+          85
+        ]
+      ],
+      "read_lines": 11,
+      "read_status": "partial",
+      "unread_ranges": [
+        [
+          1,
+          74
+        ],
+        [
+          86,
+          286
+        ]
+      ],
+      "read_calls": 2
+    },
+    {
+      "path": "public/pricing.html",
+      "total_lines": 181,
+      "sha256": "4cae45f5dec39868c14f04f1f7478c9bfdaeaae6aad7b2d82113c2a1afc38dbe",
+      "observed_read_sha256": [
+        "4cae45f5dec39868c14f04f1f7478c9bfdaeaae6aad7b2d82113c2a1afc38dbe"
+      ],
+      "final_sha256": "4cae45f5dec39868c14f04f1f7478c9bfdaeaae6aad7b2d82113c2a1afc38dbe",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          85,
+          96
+        ]
+      ],
+      "read_lines": 12,
+      "read_status": "partial",
+      "unread_ranges": [
+        [
+          1,
+          84
+        ],
+        [
+          97,
+          181
+        ]
+      ],
+      "read_calls": 2
+    },
+    {
+      "path": "run-empire-v2.js",
+      "total_lines": 4054,
+      "sha256": "d8b46386f3963305367b032e5eeb24c60e2fb4c3fb8bdc7c04b96e2e3948c437",
+      "observed_read_sha256": [
+        "d8b46386f3963305367b032e5eeb24c60e2fb4c3fb8bdc7c04b96e2e3948c437"
+      ],
+      "final_sha256": "d8b46386f3963305367b032e5eeb24c60e2fb4c3fb8bdc7c04b96e2e3948c437",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          3399,
+          3425
+        ]
+      ],
+      "read_lines": 27,
+      "read_status": "partial",
+      "unread_ranges": [
+        [
+          1,
+          3398
+        ],
+        [
+          3426,
+          4054
+        ]
+      ],
+      "read_calls": 1
+    },
+    {
+      "path": "scripts/test-isolated.py",
+      "total_lines": 114,
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "observed_read_sha256": [
+        "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+      ],
+      "final_sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          114
+        ]
+      ],
+      "read_lines": 114,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    },
+    {
+      "path": "tools/strategy-parity.js",
+      "total_lines": 240,
+      "sha256": "59db5f1e200fcfb620bed76fe84b8e7a17695fa4b55ad3067822cab90bec158a",
+      "observed_read_sha256": [
+        "59db5f1e200fcfb620bed76fe84b8e7a17695fa4b55ad3067822cab90bec158a"
+      ],
+      "final_sha256": "59db5f1e200fcfb620bed76fe84b8e7a17695fa4b55ad3067822cab90bec158a",
+      "unchanged_since_reads": true,
+      "read_ranges": [
+        [
+          1,
+          240
+        ]
+      ],
+      "read_lines": 240,
+      "read_status": "full",
+      "unread_ranges": [],
+      "read_calls": 1
+    }
+  ],
+  "intentionally_unread_narratives": [
+    "pine-transpiler/README.md",
+    "pine-transpiler/TRANSPILER-STATUS.md"
+  ],
+  "operating_reads": "ALIGNMENT-RECEIPT.md records separate full operating-document identities/ranges and designated user walk spans."
+}

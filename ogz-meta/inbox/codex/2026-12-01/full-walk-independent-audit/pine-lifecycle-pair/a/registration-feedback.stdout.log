@@ -1,0 +1,5 @@
+core/ExitContractManager.js:174:function applyRuntimeExitContractOverrides(contract, strategyName, timeframe) {
+core/ExitContractManager.js:221:  return normalizeRuntimeContract(applyRuntimeExitContractOverrides(
+core/StrategyOrchestrator.js:3084:  registerStrategy(strategy) {
+tools/strategy-parity.js:114:  const pinePath = path.join(projectRoot, 'pine-transpiler/modules/SmartMoneySweep-v4.js');
+pine-transpiler/core/PineStrategyBridge.js:166:  updatePosition({ size, avgPrice, equity, closedTrade }) {

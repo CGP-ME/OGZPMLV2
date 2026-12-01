@@ -1,0 +1,10 @@
+{
+  "sourcePath": "pinescript/SmartMoneySweep-v4.pine",
+  "generatedPath": "pine-transpiler/modules/SmartMoneySweep-v4.js",
+  "sourceSha256": "e6ba157b99e39e2701098bee227bc9396fbb0058f54f6066c9fc9909593a4a90",
+  "generatedSha256": "37d840c7f199293d190cde43f10e40462ce34d4cca69e72dd36bd3eead3087dd",
+  "sameAsImporterEscaping": true,
+  "embeddedStartLine": 7,
+  "embeddedEndLine": 714,
+  "sourceLines": 707
+}

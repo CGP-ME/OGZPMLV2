@@ -1,0 +1,2 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[PineRuntime] STRATEGY_UNAVAILABLE source=host_context reason=pine_host_context_unavailable error=missing syminfo.mintick

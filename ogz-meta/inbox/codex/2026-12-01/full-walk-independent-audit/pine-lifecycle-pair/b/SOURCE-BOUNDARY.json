@@ -1,0 +1,169 @@
+{
+  "time": "2026-12-01T18:28:17.302715+00:00",
+  "branch": "codex/archive-legacy-env",
+  "head": "3344e397aed8ff7b08c4a98388261698fff2815f",
+  "head_tree": "be914b28702ce77fbafa06474bf30e0da90b405f",
+  "index_sha256": "463202305fbc7b1f9fd16c95953c8b5d2effeb751dd004652824ea2ec834f15f",
+  "staged": "",
+  "tracked_status": "M CHANGELOG.md\n M config/internals.json\n M config/settings.json\n M core/ExitContractManager.js\n M core/OrderExecutor.js\n M core/StateManager.js\n M core/StrategyOrchestrator.js\n M core/TradingLoop.js\n M core/dto/DecisionLedgerSchema.js\n M foundation/ConfigLoader.js\n M modules/DonchianBreakout.js\n M modules/EMATrendRetest.js\n M modules/PropSafeEMAPullback.js\n M modules/RSI2MeanReversion.js\n M modules/TimeSeriesMomentum.js\n M ogzprime-ssl-server.js\n M test/mercury-astra-challenger.test.js\n M test/session-router-fail-safe.test.js\n M test/trade-replay-capture-contract.test.js\n M trai_brain/mercury-bridge/react-loop.js",
+  "baseline_head": "1740f1be0a62d78797bda6719a1025583624a42f",
+  "head_change_paths": "M\tCHANGELOG.md\nM\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/README.md\nM\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/RESEARCH-COVERAGE.md\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/ALIGNMENT-VERIFICATION.md\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/DISPATCH-BASELINE.json\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/PAIR-PROMPT.md\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/USER-STEERING.md\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/a/ALIGNMENT-RECEIPT.md\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/pine-lifecycle-pair/b/ALIGNMENT-RECEIPT.md",
+  "inherited_dirty_comparison": [
+    {
+      "path": "CHANGELOG.md",
+      "baseline_sha256": "257ddc4e361219da0c29369c9ef51a9b501ab2274a8acdb43f8e694534569a7a",
+      "final_sha256": "93dd4ba545de7b154396e2f5299bb2c74496978a715fc56049adc9de4b84721b",
+      "unchanged": false,
+      "content_read_for_this_boundary": false
+    },
+    {
+      "path": "config/internals.json",
+      "baseline_sha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "final_sha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "unchanged": true,
+      "content_read_for_this_boundary": false
+    },
+    {
+      "path": "config/settings.json",
+      "baseline_sha256": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae",
+      "final_sha256": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae",
+      "unchanged": true,
+      "content_read_for_this_boundary": false
+    },
+    {
+      "path": "core/ExitContractManager.js",
+      "baseline_sha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+      "final_sha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+      "unchanged": true,
+      "content_read_for_this_boundary": false
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "baseline_sha256": "599cc7a3badbff5c700a2be649cd1ae52b28f9119da579582326b70ff38a7e4b",
+      "final_sha256": "599cc7a3badbff5c700a2be649cd1ae52b28f9119da579582326b70ff38a7e4b",
+      "unchanged": true,
+      "content_read_for_this_boundary": false
+    },
+    {
+      "path": "core/StateManager.js",
+      "baseline_sha256": "94d1c878d1f1dc1e72f4474b344428faf405ac130aa88bb2022818b485a1fd28",
+      "final_sha256": "94d1c878d1f1dc1e72f4474b344428faf405ac130aa88bb2022818b485a1fd28",
+      "unchanged": true,
+      "content_read_for_this_boundary": false
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "baseline_sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+      "final_sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+      "unchanged": true,
+      "content_read_for_this_boundary": false
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "baseline_sha256": "b22380af3e28e1085a9dd490bed9fd6f201b46adb778408e2b312f806e98d200",
+      "final_sha256": "b22380af3e28e1085a9dd490bed9fd6f201b46adb778408e2b312f806e98d200",
+      "unchanged": true,
+      "content_read_for_this_boundary": false
+    },
+    {
+      "path": "core/dto/DecisionLedgerSchema.js",
+      "baseline_sha256": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+      "final_sha256": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+      "unchanged": true,
+      "content_read_for_this_boundary": false
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "baseline_sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "final_sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "unchanged": true,
+      "content_read_for_this_boundary": false
+    },
+    {
+      "path": "modules/DonchianBreakout.js",
+      "baseline_sha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+      "final_sha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+      "unchanged": true,
+      "content_read_for_this_boundary": false
+    },
+    {
+      "path": "modules/EMATrendRetest.js",
+      "baseline_sha256": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3",
+      "final_sha256": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3",
+      "unchanged": true,
+      "content_read_for_this_boundary": false
+    },
+    {
+      "path": "modules/PropSafeEMAPullback.js",
+      "baseline_sha256": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1",
+      "final_sha256": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1",
+      "unchanged": true,
+      "content_read_for_this_boundary": false
+    },
+    {
+      "path": "modules/RSI2MeanReversion.js",
+      "baseline_sha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+      "final_sha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+      "unchanged": true,
+      "content_read_for_this_boundary": false
+    },
+    {
+      "path": "modules/TimeSeriesMomentum.js",
+      "baseline_sha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+      "final_sha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+      "unchanged": true,
+      "content_read_for_this_boundary": false
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/README.md",
+      "baseline_sha256": "4ea031ab5d706d282cc534ba84a7dda49cbdc5e41275b16630974847bed21b3c",
+      "final_sha256": "4ea031ab5d706d282cc534ba84a7dda49cbdc5e41275b16630974847bed21b3c",
+      "unchanged": true,
+      "content_read_for_this_boundary": false
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/RESEARCH-COVERAGE.md",
+      "baseline_sha256": "7e86dfc1ea6bd4dc22a6552dd60dd14c6d7929b5a355560f43191281e8a319ae",
+      "final_sha256": "7e86dfc1ea6bd4dc22a6552dd60dd14c6d7929b5a355560f43191281e8a319ae",
+      "unchanged": true,
+      "content_read_for_this_boundary": false
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "baseline_sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "final_sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "unchanged": true,
+      "content_read_for_this_boundary": false
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "baseline_sha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "final_sha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "unchanged": true,
+      "content_read_for_this_boundary": false
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "baseline_sha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "final_sha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "unchanged": true,
+      "content_read_for_this_boundary": false
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "baseline_sha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "final_sha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "unchanged": true,
+      "content_read_for_this_boundary": false
+    },
+    {
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "baseline_sha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+      "final_sha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+      "unchanged": true,
+      "content_read_for_this_boundary": false
+    }
+  ],
+  "read_source_drift": [],
+  "scope": "No source/runtime mutation by investigator B. Parent assignment/index/changelog documentation updates expected. Untracked peer paths/content not inspected. All own writes under b/."
+}

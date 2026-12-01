@@ -1,0 +1,155 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+PASS pine-transpiler/__tests__/PineTALib.golden.test.js
+PASS pine-transpiler/__tests__/PineRuntime.type-violation.test.js
+PASS pine-transpiler/__tests__/PineParityHarness.test.js
+PASS pine-transpiler/__tests__/PineRuntime.fabrication-purge.test.js
+PASS pine-transpiler/__tests__/PineRuntime.sms-v4-behavior.test.js
+  ● Console
+
+    console.log
+      [behavior-freeze] sequence=-,-,buy,-,sell,-,buy,- peak=14
+
+      at Object.log (pine-transpiler/__tests__/PineRuntime.sms-v4-behavior.test.js:81:13)
+
+PASS pine-transpiler/__tests__/PineParser.call-vs-def.test.js
+PASS pine-transpiler/__tests__/PineRuntime.tv-oracle.test.js
+PASS pine-transpiler/__tests__/PineRuntime.load-refusal.test.js
+PASS pine-transpiler/__tests__/PineFeatureScanner.refusal.test.js
+PASS pine-transpiler/__tests__/PineRuntime.noop-ta-arg.repro.test.js
+PASS pine-transpiler/__tests__/PineTupleAssignment.test.js
+PASS pine-transpiler/__tests__/PineRuntime.cast-fns.test.js
+PASS pine-transpiler/__tests__/PineCorpus.catalog.test.js
+  ● Console
+
+    console.log
+      [corpus] 01-squeeze-momentum.pine :: {"status":"LOADS"}
+
+      at log (pine-transpiler/__tests__/PineCorpus.catalog.test.js:51:15)
+
+    console.log
+      [corpus] 02-wavetrend.pine :: {"status":"LOADS"}
+
+      at log (pine-transpiler/__tests__/PineCorpus.catalog.test.js:51:15)
+
+    console.log
+      [corpus] 03-supertrend.pine :: {"status":"LOADS"}
+
+      at log (pine-transpiler/__tests__/PineCorpus.catalog.test.js:51:15)
+
+    console.log
+      [corpus] 04-ssl-channel.pine :: {"status":"LOADS"}
+
+      at log (pine-transpiler/__tests__/PineCorpus.catalog.test.js:51:15)
+
+    console.log
+      [corpus] 05-hull-suite.pine :: {"status":"REFUSED_NAMED","unsupported":["function 'security()'"]}
+
+      at log (pine-transpiler/__tests__/PineCorpus.catalog.test.js:51:15)
+
+    console.log
+      [corpus] 06-qqe-mod.pine :: {"status":"LOADS"}
+
+      at log (pine-transpiler/__tests__/PineCorpus.catalog.test.js:51:15)
+
+    console.log
+      [corpus] 07-vumanchu-cipher-b.pine :: {"status":"REFUSED_NAMED","unsupported":["function 'heikinashi()'","function 'security()'","identifier 'barmerge'"]}
+
+      at log (pine-transpiler/__tests__/PineCorpus.catalog.test.js:51:15)
+
+    console.log
+      [corpus] 09-madrid-ribbon.pine :: {"status":"LOADS"}
+
+      at log (pine-transpiler/__tests__/PineCorpus.catalog.test.js:51:15)
+
+    console.log
+      [corpus] 10-macd-strategy.pine :: {"status":"LOADS"}
+
+      at log (pine-transpiler/__tests__/PineCorpus.catalog.test.js:51:15)
+
+    console.log
+      [corpus] 11-chandelier-exit.pine :: {"status":"LOADS"}
+
+      at log (pine-transpiler/__tests__/PineCorpus.catalog.test.js:51:15)
+
+    console.log
+      [corpus] 12-range-filter.pine :: {"status":"LOADS"}
+
+      at log (pine-transpiler/__tests__/PineCorpus.catalog.test.js:51:15)
+
+    console.log
+      [corpus] 13-waddah-attar-explosion.pine :: {"status":"LOADS"}
+
+      at log (pine-transpiler/__tests__/PineCorpus.catalog.test.js:51:15)
+
+    console.log
+      [corpus] 14-traders-dynamic-index.pine :: {"status":"LOADS"}
+
+      at log (pine-transpiler/__tests__/PineCorpus.catalog.test.js:51:15)
+
+    console.log
+      [corpus] 15-fisher-transform.pine :: {"status":"LOADS"}
+
+      at log (pine-transpiler/__tests__/PineCorpus.catalog.test.js:51:15)
+
+    console.log
+      [corpus] 16-mavilimw.pine :: {"status":"LOADS"}
+
+      at log (pine-transpiler/__tests__/PineCorpus.catalog.test.js:51:15)
+
+    console.log
+      [corpus] 17-braid-filter.pine :: {"status":"LOADS"}
+
+      at log (pine-transpiler/__tests__/PineCorpus.catalog.test.js:51:15)
+
+    console.log
+      [corpus] 18-supertrend-strategy.pine :: {"status":"LOADS"}
+
+      at log (pine-transpiler/__tests__/PineCorpus.catalog.test.js:51:15)
+
+    console.log
+      [corpus] 19-cm-williams-vix-fix.pine :: {"status":"LOADS"}
+
+      at log (pine-transpiler/__tests__/PineCorpus.catalog.test.js:51:15)
+
+    console.log
+      [corpus] 20-rsi-strategy.pine :: {"status":"LOADS"}
+
+      at log (pine-transpiler/__tests__/PineCorpus.catalog.test.js:51:15)
+
+    console.log
+      [corpus] 21-ichimoku-cloud.pine :: {"status":"LOADS"}
+
+      at log (pine-transpiler/__tests__/PineCorpus.catalog.test.js:51:15)
+
+    console.log
+      [corpus] 22-bollinger-bands-strategy.pine :: {"status":"LOADS"}
+
+      at log (pine-transpiler/__tests__/PineCorpus.catalog.test.js:51:15)
+
+    console.log
+      [corpus] 23-adx-and-di.pine :: {"status":"LOADS"}
+
+      at log (pine-transpiler/__tests__/PineCorpus.catalog.test.js:51:15)
+
+    console.log
+      [corpus] 24-stochastic-rsi.pine :: {"status":"LOADS"}
+
+      at log (pine-transpiler/__tests__/PineCorpus.catalog.test.js:51:15)
+
+    console.log
+      [corpus] 25-parabolic-sar-strategy.pine :: {"status":"LOADS"}
+
+      at log (pine-transpiler/__tests__/PineCorpus.catalog.test.js:51:15)
+
+    console.log
+      [corpus-summary] {"LOADS":22,"REFUSED_NAMED":2}
+
+      at Object.log (pine-transpiler/__tests__/PineCorpus.catalog.test.js:60:15)
+
+PASS pine-transpiler/__tests__/PineTALib.edge-evidence.test.js
+
+Test Suites: 14 passed, 14 total
+Tests:       136 passed, 136 total
+Snapshots:   0 total
+Time:        4.913 s
+Ran all test suites matching pine-transpiler/__tests__.

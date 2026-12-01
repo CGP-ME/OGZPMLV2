@@ -1,0 +1,142 @@
+{
+  "time": "2026-12-01T17:52:07.322842+00:00",
+  "branch": "codex/archive-legacy-env",
+  "head": "1740f1be0a62d78797bda6719a1025583624a42f",
+  "head_tree": "70b4e6909398fea7a91647c5e101928fd148797a",
+  "index_sha256": "ff0e1f12873394e40d995d0dca09e9a12c00d4506f0ed9abf159d16b74486f81",
+  "staged": "",
+  "dirty": {
+    "CHANGELOG.md": {
+      "sha256": "257ddc4e361219da0c29369c9ef51a9b501ab2274a8acdb43f8e694534569a7a",
+      "bytes": 2248975,
+      "lines": 13533,
+      "content_read": false
+    },
+    "config/internals.json": {
+      "sha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "bytes": 104035,
+      "lines": 2939,
+      "content_read": false
+    },
+    "config/settings.json": {
+      "sha256": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae",
+      "bytes": 137355,
+      "lines": 3948,
+      "content_read": false
+    },
+    "core/ExitContractManager.js": {
+      "sha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+      "bytes": 47411,
+      "lines": 1111,
+      "content_read": false
+    },
+    "core/OrderExecutor.js": {
+      "sha256": "599cc7a3badbff5c700a2be649cd1ae52b28f9119da579582326b70ff38a7e4b",
+      "bytes": 267325,
+      "lines": 5839,
+      "content_read": false
+    },
+    "core/StateManager.js": {
+      "sha256": "94d1c878d1f1dc1e72f4474b344428faf405ac130aa88bb2022818b485a1fd28",
+      "bytes": 209027,
+      "lines": 5116,
+      "content_read": false
+    },
+    "core/StrategyOrchestrator.js": {
+      "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+      "bytes": 136510,
+      "lines": 3121,
+      "content_read": false
+    },
+    "core/TradingLoop.js": {
+      "sha256": "b22380af3e28e1085a9dd490bed9fd6f201b46adb778408e2b312f806e98d200",
+      "bytes": 101408,
+      "lines": 2312,
+      "content_read": false
+    },
+    "core/dto/DecisionLedgerSchema.js": {
+      "sha256": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+      "bytes": 8013,
+      "lines": 254,
+      "content_read": false
+    },
+    "foundation/ConfigLoader.js": {
+      "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "bytes": 267123,
+      "lines": 4658,
+      "content_read": false
+    },
+    "modules/DonchianBreakout.js": {
+      "sha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+      "bytes": 6696,
+      "lines": 190,
+      "content_read": false
+    },
+    "modules/EMATrendRetest.js": {
+      "sha256": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3",
+      "bytes": 12638,
+      "lines": 348,
+      "content_read": false
+    },
+    "modules/PropSafeEMAPullback.js": {
+      "sha256": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1",
+      "bytes": 14012,
+      "lines": 365,
+      "content_read": false
+    },
+    "modules/RSI2MeanReversion.js": {
+      "sha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+      "bytes": 6981,
+      "lines": 191,
+      "content_read": false
+    },
+    "modules/TimeSeriesMomentum.js": {
+      "sha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+      "bytes": 7594,
+      "lines": 178,
+      "content_read": false
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/README.md": {
+      "sha256": "4ea031ab5d706d282cc534ba84a7dda49cbdc5e41275b16630974847bed21b3c",
+      "bytes": 26649,
+      "lines": 117,
+      "content_read": false
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/RESEARCH-COVERAGE.md": {
+      "sha256": "7e86dfc1ea6bd4dc22a6552dd60dd14c6d7929b5a355560f43191281e8a319ae",
+      "bytes": 9268,
+      "lines": 44,
+      "content_read": false
+    },
+    "ogzprime-ssl-server.js": {
+      "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "bytes": 97289,
+      "lines": 2393,
+      "content_read": false
+    },
+    "test/mercury-astra-challenger.test.js": {
+      "sha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "bytes": 23185,
+      "lines": 323,
+      "content_read": false
+    },
+    "test/session-router-fail-safe.test.js": {
+      "sha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "bytes": 31470,
+      "lines": 759,
+      "content_read": false
+    },
+    "test/trade-replay-capture-contract.test.js": {
+      "sha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "bytes": 9715,
+      "lines": 232,
+      "content_read": false
+    },
+    "trai_brain/mercury-bridge/react-loop.js": {
+      "sha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+      "bytes": 55088,
+      "lines": 1256,
+      "content_read": false
+    }
+  }
+}

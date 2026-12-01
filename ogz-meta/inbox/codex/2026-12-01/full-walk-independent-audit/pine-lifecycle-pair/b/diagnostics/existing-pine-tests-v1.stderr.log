@@ -1,0 +1,44 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+PASS pine-transpiler/__tests__/PineTALib.golden.test.js
+PASS pine-transpiler/__tests__/PineRuntime.type-violation.test.js
+FAIL pine-transpiler/__tests__/PineParityHarness.test.js
+  ● PineParityHarness › blocks SMS-v4 fixture until the TradingView candle and trade exports are present
+
+    ENOENT: no such file or directory, open '/opt/ogzprime/OGZPMLV2/pinescript/SmartMoneySweep-v4.pine'
+
+       7 |
+       8 | function sha256File(filePath) {
+    >  9 |   return crypto.createHash('sha256').update(fs.readFileSync(filePath)).digest('hex');
+         |                                                ^
+      10 | }
+      11 |
+      12 | function resolveRepoPath(filePath, baseDir = repoRoot) {
+
+      at readFileSync (pine-transpiler/core/PineParityHarness.js:9:48)
+      at sha256File (pine-transpiler/core/PineParityHarness.js:260:28)
+      at loadParityFixture (pine-transpiler/core/PineParityHarness.js:311:19)
+      at Object.runParityFixture (pine-transpiler/__tests__/PineParityHarness.test.js:185:20)
+
+PASS pine-transpiler/__tests__/PineRuntime.fabrication-purge.test.js
+PASS pine-transpiler/__tests__/PineRuntime.sms-v4-behavior.test.js
+  ● Console
+
+    console.log
+      [behavior-freeze] sequence=-,-,buy,-,sell,-,buy,- peak=14
+
+      at Object.log (pine-transpiler/__tests__/PineRuntime.sms-v4-behavior.test.js:81:13)
+
+PASS pine-transpiler/__tests__/PineParser.call-vs-def.test.js
+PASS pine-transpiler/__tests__/PineRuntime.tv-oracle.test.js
+PASS pine-transpiler/__tests__/PineRuntime.load-refusal.test.js
+PASS pine-transpiler/__tests__/PineFeatureScanner.refusal.test.js
+PASS pine-transpiler/__tests__/PineRuntime.noop-ta-arg.repro.test.js
+PASS pine-transpiler/__tests__/PineTupleAssignment.test.js
+PASS pine-transpiler/__tests__/PineRuntime.cast-fns.test.js
+PASS pine-transpiler/__tests__/PineTALib.edge-evidence.test.js
+
+Test Suites: 1 failed, 1 skipped, 12 passed, 13 of 14 total
+Tests:       1 failed, 1 skipped, 111 passed, 113 total
+Snapshots:   0 total
+Time:        5.397 s
+Ran all test suites matching pine-transpiler/__tests__.

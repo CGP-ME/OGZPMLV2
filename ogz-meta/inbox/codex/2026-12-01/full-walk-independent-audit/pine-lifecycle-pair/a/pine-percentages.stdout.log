@@ -1,0 +1,13 @@
+pine-transpiler/corpus/19-cm-williams-vix-fix.pine:6:ph = input(.85, title="Highest Percentile - 0.90=90%, 0.95=95%, 0.99=99%")
+pine-transpiler/corpus/19-cm-williams-vix-fix.pine:7:pl = input(1.01, title="Lowest Percentile - 1.10=90%, 1.05=95%, 1.01=99%")
+brokers/UpholdAdapter.js:11: * - Low fees (0.8% - 1.95%)
+brokers/UpholdAdapter.js:378:      crypto: 0.0195,    // 1.95% for US
+public/index.html:213:  <div style="width:95%; max-width:480px; background:#0b0b0b; border:1px solid #dc2626; border-radius:12px; padding:28px;">
+public/unified-dashboard.html:1115:                max-width: 95%;
+public/restore-reference/unified-dashboard-CURRENT-FOR-GROK.html:780:                max-width: 95%;
+public/restore-reference/index-BLENDED-DRAFT.html:253:    <div style="width: 95%; max-width: 520px; background:#0b0b0b; border:1px solid #dc2626; border-radius:12px; padding:22px; box-shadow: 0 20px 60px rgba(0,0,0,0.7);">
+public/restore-reference/index-ORIGINAL.html:214:    <div style="width: 95%; max-width: 520px; background:#0b0b0b; border:1px solid #dc2626; border-radius:12px; padding:22px; box-shadow: 0 20px 60px rgba(0,0,0,0.7);">
+public/restore-reference/index-CURRENT.html:207:    <div style="width: 95%; max-width: 520px; background:#0b0b0b; border:1px solid #dc2626; border-radius:12px; padding:22px; box-shadow: 0 20px 60px rgba(0,0,0,0.7);">
+run-empire-v2.js:526:// REMOVED 2026-02-20: ExecutionRateLimiter was blocking 95% of trades in backtest
+run-empire-v2.js:760:    // REMOVED 2026-02-20: ExecutionRateLimiter was blocking 95% of trades in backtest
+public/unified-dashboard-legacy.html:950:                max-width: 95%;

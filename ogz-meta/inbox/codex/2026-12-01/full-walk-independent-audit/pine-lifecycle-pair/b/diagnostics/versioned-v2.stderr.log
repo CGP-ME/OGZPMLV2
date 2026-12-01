@@ -1,0 +1,3 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[PineRuntime] STRATEGY_UNAVAILABLE source=ta.sma.series reason=pine_series_unavailable error=expression type 'NamedArgument' used as ta.sma series argument
+[PineRuntime] STRATEGY_UNAVAILABLE source=ta.sma.series reason=pine_series_unavailable error=expression type 'NamedArgument' used as ta.sma series argument

@@ -1,0 +1,30 @@
+# Post-freeze documentation review — investigator A
+
+**Result: no material misstatement found in the reviewed comparison. No correction to COMPARISON.md is required by this review.** This result concerns representation of the two frozen research packets and their limits. It is not a production review, compatibility approval, implementation verdict or agreement ballot.
+
+The complete reviewed comparison is `COMPARISON.md`, lines 1–80, SHA-256 `dd452b61329cbe847bd2022d2e0fcccbe068908551f578bb538823647ef9f7f0`. Its identity was checked again after the supporting reads and remained the same. This review is a separate authorized addition after A's independent freeze; it does not alter or become part of the original 67-artifact manifest.
+
+## Material representation checks
+
+| Comparison location | Review and supporting frozen evidence |
+|---|---|
+| Lines 3–7, 73–80 | Correctly describes partial interpretation/intent handling and research-only delivery. A report opening and policy/limit sections, and B `REPORT.md:3–11,162–168`, distinguish research from compatibility, real execution, deployment, policy and walk-stop closure. Neither supplies a measured 95% baseline. |
+| Lines 5, 25–34 | Correctly distinguishes the found native SMS registration from optional/generated Pine integration. A11 and B1/B4 retain scoped search absence and conditional execution consequences. No live order loss or Pine bypass of native ownership is asserted. |
+| Lines 25–33 | The common-finding summaries match A02–A10 and B2–B7/B9–B11. They preserve observed emitted intents rather than broker fills, version-sensitive behavior, useful refusal/counterexamples and narrower parity scope. B's top-level fixture caveat at `REPORT.md:148` is compatible with the comparison's helper/comparator wording. |
+| Lines 38–44 | Correctly keeps A's harmless JavaScript capability observation, B's string-value finding and B's array-default/bounds findings separate. The array reference-identity non-finding is explicit in B `REPORT.md:140,160`. A's native-reference divergence and server RSI substitution retain their source/route limits. EMA and other external numerical uncertainties remain unresolved. |
+| Lines 46, 50–57 | The reports show additional observations and different input streams rather than a material contradictory technical verdict. The 19-indicator/five-strategy classification, two constructor refusals, two first-bar errors and 20 bounded completions match both coverage records. A uses 520 15-minute bars; B `COVERAGE.md:53,85` uses 550 one-minute bars. No direction count is called a filled-trade or compatibility count. |
+| Lines 52–57 | Seven A attempts plus eight B attempts equals 15. A's Scanner/counter/exit-field mistakes are accurately qualified. B `DIAGNOSTICS.md:73–114,143–183` preserves the missing-source suite attempt and correction, the nonexistent `evaluateBar` mistake and separate corrected fixture. Passing retained tests is not promoted to external semantic proof. |
+| Lines 61–63 | Accurately discloses A's automated reads of the 35 affected paths; it does not hide them behind the absence of JSON content hits. The four CSS lines, path/hash exposure and unchanged receipt are preserved. B's exposure description agrees with `EXPOSURE-NOTE.md:3–13`. Neither packet is characterized as perfectly free of incidental historical exposure. |
+| Lines 13–19 | A's 67-artifact freeze and B's 57-artifact freeze/time/head agree with their receipts. Structured comparison of the saved read records independently confirms 64 A paths, 69 B paths, 63 shared identities with no mismatch, and 70 union paths. The parent identity receipt records 15 attempts, no identity mismatches, complete recorded core/corpus ranges, and 20 inherited-file comparisons including the separately identified changelog-prefix treatment. These are custody checks rather than a semantic rerun. |
+
+## Actual review scope and limits
+
+I read the complete 80-line comparison, B's complete `REPORT.md` (168 lines), `DIAGNOSTICS.md` (184), `COVERAGE.md` (89), and `EXPOSURE-NOTE.md` (13). A's frozen findings, matrix and diagnostic qualifications were checked against the packet I authored and finalized before this assignment. Relevant B freeze metadata, both saved read-identity maps, and the parent's verification/read receipts were consulted as documentation; the 8,920-line parent identity JSON was parsed for the relevant fields, not represented as a full manual read of every check.
+
+B's report identity is `b51df620bfbe9a5857c09351eebf23ad57301888e2560c6ec575d8dc02aa86dc`; its diagnostic ledger is `4b9914b68ee0d22424ec4c7e85cf5afadb9a9c82a8e888170e58d5fdf4eb2939`; its coverage matrix is `752ad489d1a8da0363abad2b2c8f061c1f130cc1e5ebc85103c56c8e38f2e666`. The consulted parent identity receipt is `e6c6cda379d7310520bfa0a205f1a6b652e12694de0111db4515b155c6099563`; the parent read receipt is `7735e0882d65b8a30fb9a3596191f5db7993b583c1d1110e5f06f9bf75ac88f6`.
+
+One initial administrative read encountered the parent read receipt before that in-progress file existed; it was subsequently present and read. A combined display truncated the last B coverage rows; lines 80–89 were recovered separately. Neither event supplies technical evidence or remains a missing review range.
+
+The comparison's deduplication against earlier strategy/TRAI/frontend packets is explicitly a parent comparison. I did not reopen those earlier investigations or independently audit the historical overlap assertions. They do not change either frozen packet's independent evidence or add production authority. Final staging/publication/commit/push state is outside this documentation question and remains the parent's delivery responsibility.
+
+No new implementation investigation, source-module import, diagnostic rerun, production edit, external request, staging, commit or push occurred in this review. I did not read the other investigator's post-freeze response. All independent originals remain unchanged; this separate review is the only file written.

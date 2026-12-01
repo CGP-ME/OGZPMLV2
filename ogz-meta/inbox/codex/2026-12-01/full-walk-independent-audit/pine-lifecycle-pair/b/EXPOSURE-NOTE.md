@@ -1,0 +1,13 @@
+# Discovery exposure disclosure
+
+The first broad case-insensitive search on 2026-12-01 matched TraceSpine and retained `test/fixtures` JSON source snapshots, producing truncated output. It also exposed one old question in `tools/run-audit-revised-part2.js` about a Pine upload route, not that question's answer or a finding. No prior or peer research packet was opened. Those fixture snapshots and audit drivers are excluded from subsequent discovery. The original broad search is not counted as a complete source read, and no finding relies on its snapshot content. Current relevant source is read separately and recorded in READ-MANIFEST.jsonl.
+
+Parent documentation updates first appeared as additional dirty paths in BASELINE.json; their bytes were hashed solely for boundary identity and their narratives were not read.
+
+Current implementation comments and retained test headers include historical Mercury/oracle statements. They were encountered while reading current executable source/tests and treated only as claims to verify. No referenced historical report or prior/peer packet was opened. Required operating documents and the injected memory summary also contained technical context; the alignment receipt discloses that exposure. No technical memory file was opened.
+
+The initial handoff search was truncated in terminal output; its saved 322-line output was subsequently read completely in bounded ranges. One corpus-output display truncated the Mavilim row; that complete raw row was recovered. The broad registration search includes an unrelated very long embedded settings-source line; its complete contents are not claimed as a source read. The bounded search files are preserved as search evidence, not full reads of every matching file.
+
+A later administrative display of inventory/receipt metadata was truncated and intentionally shortened. No technical claim depends on missing metadata text; complete machine-readable artifacts remain preserved, and coverage/identity fields were recovered through bounded structured summaries. Public documentation reads are selected sections, not complete manuals.
+
+Supplement-v3 used an incorrect fixture API name, evaluateBar. It ran no interpreter bars and is not finding evidence. The raw attempt and bytes remain intact. Supplement-v4 corrects the call to evaluate(candle), with context in candle fields, and is separately versioned. Draft architecture API wording was corrected before freeze; the parent was notified. Initial exploratory snippets without version/header remain mechanism observations and were not presented as valid complete Pine programs; material claims are tied to versioned follow-ups or clearly marked observations.
