@@ -1,5 +1,7 @@
 # Alignment coverage correction
 
+**Subsequent user correction:** the historical prerequisite and pending supplemental-read statements below are superseded by [RESEARCH-METHOD-CORRECTION.md](RESEARCH-METHOD-CORRECTION.md). Trey requires operating-rule alignment while postponing unverified technical narratives until independent discovery. This notice preserves the original accountability record rather than rewriting its chronology.
+
 Recorded December 1, 2026 by the parent. This corrects the parent's earlier acceptance of complete alignment for the Decisions, Sizing and Accounting seats. It does not rewrite their frozen receipts or claim the missing reads happened before research.
 
 The original dispatch at SHA-256 `b83413f31bcccf4646b1b63645f54a41f3b1e0eb41402a5de6fce987303797fb` explicitly listed 25 repository documents. The three first-wave receipts recorded those reads and 47 archive members. They did not record the three architecture references required by `CLAUDE.md:98–101`, or `ogz-meta/BACKTEST-OPS.md`, required for backtest work by `ogz-meta/AGENTS.md:75`. These topics included historical execution and should have completed those references before investigation. The parent failed to catch that dependency before releasing the first wave.
