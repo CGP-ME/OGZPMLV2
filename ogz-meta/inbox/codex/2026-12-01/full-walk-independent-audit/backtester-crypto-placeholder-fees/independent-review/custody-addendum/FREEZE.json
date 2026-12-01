@@ -1,0 +1,23 @@
+{
+  "frozenAtUtc": "2026-12-01T11:04:49.726927+00:00",
+  "base": "1ae7abbb67e530be9ceedfe47da0f8ba7ebe22e6",
+  "candidate": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+  "originalFreezeSha256": "7dddd563e9f5e64c521a81b6b40356e35b6023e796cb5397490aae865d01c467",
+  "files": [
+    {
+      "path": "MANIFEST.md",
+      "sha256": "fffc053d7cf2fa32bbd8d90ff1bb23b37608c8558a12178eee3ade3682284f77",
+      "bytes": 514
+    },
+    {
+      "path": "RECEIPT.json",
+      "sha256": "b931b2eee783d6a3410b5f80c14a33fd94aee4b3a3ae56492387c7ff24b92e0a",
+      "bytes": 7320
+    },
+    {
+      "path": "RECEIPT.md",
+      "sha256": "6809103ba9c204cd0d463a7ed59562da3c6e026578d446dfbbce02d256024b14",
+      "bytes": 2220
+    }
+  ]
+}

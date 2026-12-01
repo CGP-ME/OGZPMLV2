@@ -1,0 +1,128 @@
+[
+  {
+    "path": "config/internals.json",
+    "ref": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+    "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+    "bytes": 104109
+  },
+  {
+    "path": "config/settings.json",
+    "ref": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+    "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+    "bytes": 137656
+  },
+  {
+    "path": "core/BacktestRecorder.js",
+    "ref": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+    "sha256": "dfbc6d3ceb29cd6429b930a75925a922bc403d132fae13beea0ba6495de7ee9f",
+    "bytes": 34774
+  },
+  {
+    "path": "core/BacktestRunner.js",
+    "ref": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+    "sha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e",
+    "bytes": 27598
+  },
+  {
+    "path": "core/ExitContractManager.js",
+    "ref": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+    "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+    "bytes": 47331
+  },
+  {
+    "path": "core/FeeModel.js",
+    "ref": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+    "sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+    "bytes": 5238
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "ref": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+    "sha256": "f6bae8e02cde1e0a68cea5385c99ecdff9fef5fefd202206f63a0753cbc03804",
+    "bytes": 263702
+  },
+  {
+    "path": "core/StateManager.js",
+    "ref": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+    "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+    "bytes": 208949
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "ref": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+    "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+    "bytes": 136508
+  },
+  {
+    "path": "core/TradingLoop.js",
+    "ref": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+    "sha256": "058976900c1ce09257fd6eb994b327226bd12d74aca00c62688cc4b858231927",
+    "bytes": 101042
+  },
+  {
+    "path": "core/dto/DecisionLedgerSchema.js",
+    "ref": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+    "sha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+    "bytes": 7860
+  },
+  {
+    "path": "foundation/ConfigLoader.js",
+    "ref": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+    "sha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+    "bytes": 267638
+  },
+  {
+    "path": "modules/DonchianBreakout.js",
+    "ref": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+    "sha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+    "bytes": 6627
+  },
+  {
+    "path": "modules/EMATrendRetest.js",
+    "ref": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+    "sha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+    "bytes": 12569
+  },
+  {
+    "path": "modules/PropSafeEMAPullback.js",
+    "ref": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+    "sha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+    "bytes": 13948
+  },
+  {
+    "path": "modules/RSI2MeanReversion.js",
+    "ref": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+    "sha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+    "bytes": 6912
+  },
+  {
+    "path": "modules/TimeSeriesMomentum.js",
+    "ref": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+    "sha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+    "bytes": 7525
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "ref": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+    "sha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+    "bytes": 97137
+  },
+  {
+    "path": "run-empire-v2.js",
+    "ref": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+    "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+    "bytes": 190935
+  },
+  {
+    "path": "tools/backtest-worker-env.js",
+    "ref": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+    "sha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+    "bytes": 9580
+  },
+  {
+    "path": "tools/fee-profiles.js",
+    "ref": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+    "sha256": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283",
+    "bytes": 1456
+  }
+]

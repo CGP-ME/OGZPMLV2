@@ -1,0 +1,98 @@
+[
+  {
+    "ref": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+    "path": "config/settings.json",
+    "blob": "e99e9eb31779c1bf5d34270ae7475af39cb48e39",
+    "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+    "bytes": 137656,
+    "lines": 3964
+  },
+  {
+    "ref": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+    "path": "config/internals.json",
+    "blob": "3b23b6faff2587f105ab7968475ab888b281e689",
+    "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+    "bytes": 104109,
+    "lines": 2949
+  },
+  {
+    "ref": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+    "path": "foundation/ConfigLoader.js",
+    "blob": "07be7cbb7247cecf92a0ee28e4aad15d8288930b",
+    "sha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+    "bytes": 267638,
+    "lines": 4668
+  },
+  {
+    "ref": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+    "path": "tools/fee-profiles.js",
+    "blob": "c3ff91497ed4741ddc1f99fe869f2cf8f3d4f2d4",
+    "sha256": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283",
+    "bytes": 1456,
+    "lines": 50
+  },
+  {
+    "ref": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+    "path": "tools/backtest-worker-env.js",
+    "blob": "7e20694c8fbb35d25b59b72f6773b30e88a5d99e",
+    "sha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+    "bytes": 9580,
+    "lines": 235
+  },
+  {
+    "ref": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+    "path": "core/FeeModel.js",
+    "blob": "7fd28afa389811f7849277d85a9344261bb49130",
+    "sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+    "bytes": 5238,
+    "lines": 174
+  },
+  {
+    "ref": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+    "path": "core/OrderExecutor.js",
+    "blob": "f0a2d84404d4b4310ae026057ec241a19d480d0e",
+    "sha256": "f6bae8e02cde1e0a68cea5385c99ecdff9fef5fefd202206f63a0753cbc03804",
+    "bytes": 263702,
+    "lines": 5781
+  },
+  {
+    "ref": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+    "path": "core/StateManager.js",
+    "blob": "809d3825c1ec3cc5503de33856f0da7c9ff6cea7",
+    "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+    "bytes": 208949,
+    "lines": 5115
+  },
+  {
+    "ref": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+    "path": "core/BacktestRunner.js",
+    "blob": "306b2dfbde7ed2498cc2ef2783dc906e33650039",
+    "sha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e",
+    "bytes": 27598,
+    "lines": 580
+  },
+  {
+    "ref": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+    "path": "run-empire-v2.js",
+    "blob": "eaf9e58a8ab87e247db9dbe33221df830a3d0ab2",
+    "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+    "bytes": 190935,
+    "lines": 4050
+  },
+  {
+    "ref": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+    "path": "core/PolicyBuilder.js",
+    "blob": "2800ba69e3a7d8dd9dfde0f8741ca2af3c0e5777",
+    "sha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+    "bytes": 23884,
+    "lines": 574
+  },
+  {
+    "ref": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+    "path": "core/ProfitExitPlanner.js",
+    "blob": "45266da6c09ddea7a5e05b3630cf5970c6513cbb",
+    "sha256": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3",
+    "bytes": 12233,
+    "lines": 338
+  }
+]

@@ -1,0 +1,92 @@
+{
+  "preparedUtc": "2026-12-01T11:07:45.699335+00:00",
+  "base": "5a5a2d568f2520bd417bb6f1516d5960d1e6df20",
+  "reviewedCandidate": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+  "sourceFiles": [
+    "config/settings.json"
+  ],
+  "activation": "not performed",
+  "publishedSupportingFiles": [
+    {
+      "path": "SOURCE.json",
+      "bytes": 647,
+      "sha256": "14edbeacef97ac37de68d5699fb36697bf8d9ef002147da1e80cb93f13fc7597"
+    },
+    {
+      "path": "VERIFICATION.json",
+      "bytes": 20287,
+      "sha256": "f8ddf25ff25841adf1120dfc24ffdbc57c67f2f950ed5d7e9a054a3499b155a7"
+    },
+    {
+      "path": "DELIVERY-SOURCE-PRESERVATION.json",
+      "bytes": 2335,
+      "sha256": "d2762f2b27330e72ec865887b94f50982d6e70e36ceb190c3301a3fa2b4f0964"
+    },
+    {
+      "path": "independent-review/REVIEW.md",
+      "bytes": 8338,
+      "sha256": "e215992b36a5216e7b6db4561f934497151dc157c388f8c13991aa77f09e801c"
+    },
+    {
+      "path": "independent-review/MANIFEST.md",
+      "bytes": 1056,
+      "sha256": "877ac580005bb0020c0208f6c28986b43656d106966f69a2b6bd112a15fef0c1"
+    },
+    {
+      "path": "independent-review/REVIEW-FREEZE.json",
+      "bytes": 8897,
+      "sha256": "7dddd563e9f5e64c521a81b6b40356e35b6023e796cb5397490aae865d01c467"
+    },
+    {
+      "path": "independent-review/SOURCE-MANIFEST.json",
+      "bytes": 3328,
+      "sha256": "599bf9d0c5dc811384b36a09e16a573f83f713638a9e668286f17e8a358656a6"
+    },
+    {
+      "path": "independent-review/RESTORE-MANIFEST.json",
+      "bytes": 4307,
+      "sha256": "b5147ea978c8b869485af6a601711aca65e3a85225e215a134a7d66ab5d08f67"
+    },
+    {
+      "path": "independent-review/BEHAVIOR-RECEIPT.json",
+      "bytes": 60083,
+      "sha256": "d4831283f6672e075f4b49c2b95b9f907c5756aae333837a131db522c6c69986"
+    },
+    {
+      "path": "independent-review/fixture-template.py.txt",
+      "bytes": 5024,
+      "sha256": "232ec1854c205af866539a0e811516f4498c249501d8ea7f8be36f955bce0101"
+    },
+    {
+      "path": "independent-review/execute_probe.py",
+      "bytes": 1495,
+      "sha256": "0b8496a08be6e217a0eae582f5bb65dc6777d9be2875bf67a36d4f226477444f"
+    },
+    {
+      "path": "independent-review/reconcile.py",
+      "bytes": 3957,
+      "sha256": "9c1205c5d73bfee75ff9747382385622f2f2163d54114e2c3b428099787c9278"
+    },
+    {
+      "path": "independent-review/custody-addendum/RECEIPT.md",
+      "bytes": 2220,
+      "sha256": "6809103ba9c204cd0d463a7ed59562da3c6e026578d446dfbbce02d256024b14"
+    },
+    {
+      "path": "independent-review/custody-addendum/FREEZE.json",
+      "bytes": 717,
+      "sha256": "f32c4c8865382a5e42054966fb42f6cdabd661a71382b7ee5d5bcf132494e3af"
+    },
+    {
+      "path": "independent-review/custody-addendum/RECEIPT.json",
+      "bytes": 7320,
+      "sha256": "b931b2eee783d6a3410b5f80c14a33fd94aee4b3a3ae56492387c7ff24b92e0a"
+    },
+    {
+      "path": "independent-review/custody-addendum/MANIFEST.md",
+      "bytes": 514,
+      "sha256": "fffc053d7cf2fa32bbd8d90ff1bb23b37608c8558a12178eee3ade3682284f77"
+    }
+  ],
+  "localOnly": "Full synthetic source/input bundles and raw native output remain local, hash-sealed by published receipts. No real credentials/state included."
+}

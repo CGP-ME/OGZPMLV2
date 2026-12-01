@@ -1,0 +1,837 @@
+{
+  "scope": "Explicit temporary crypto backtest profile; no claim of verified venue costs or end-to-end readiness",
+  "candidateTree": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+  "base": "1ae7abbb67e530be9ceedfe47da0f8ba7ebe22e6",
+  "checks": [
+    {
+      "check": "base rejects absent explicit profile",
+      "pass": true
+    },
+    {
+      "check": "candidate actual model and CLI succeed",
+      "pass": true
+    },
+    {
+      "check": "placeholder five dollars on 1000 entry and six on 1200 exit",
+      "pass": true
+    },
+    {
+      "check": "360 rows processed without reported errors",
+      "pass": true
+    },
+    {
+      "check": "49 actual closed rows",
+      "pass": true
+    },
+    {
+      "check": "row 1: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 1: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 1: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 1: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 2: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 2: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 2: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 2: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 3: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 3: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 3: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 3: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 4: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 4: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 4: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 4: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 5: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 5: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 5: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 5: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 6: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 6: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 6: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 6: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 7: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 7: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 7: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 7: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 8: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 8: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 8: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 8: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 9: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 9: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 9: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 9: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 10: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 10: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 10: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 10: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 11: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 11: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 11: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 11: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 12: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 12: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 12: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 12: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 13: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 13: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 13: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 13: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 14: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 14: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 14: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 14: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 15: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 15: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 15: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 15: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 16: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 16: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 16: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 16: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 17: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 17: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 17: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 17: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 18: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 18: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 18: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 18: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 19: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 19: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 19: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 19: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 20: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 20: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 20: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 20: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 21: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 21: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 21: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 21: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 22: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 22: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 22: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 22: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 23: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 23: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 23: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 23: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 24: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 24: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 24: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 24: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 25: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 25: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 25: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 25: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 26: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 26: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 26: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 26: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 27: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 27: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 27: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 27: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 28: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 28: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 28: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 28: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 29: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 29: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 29: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 29: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 30: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 30: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 30: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 30: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 31: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 31: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 31: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 31: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 32: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 32: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 32: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 32: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 33: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 33: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 33: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 33: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 34: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 34: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 34: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 34: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 35: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 35: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 35: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 35: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 36: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 36: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 36: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 36: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 37: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 37: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 37: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 37: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 38: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 38: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 38: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 38: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 39: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 39: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 39: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 39: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 40: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 40: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 40: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 40: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 41: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 41: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 41: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 41: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 42: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 42: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 42: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 42: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 43: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 43: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 43: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 43: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 44: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 44: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 44: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 44: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 45: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 45: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 45: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 45: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 46: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 46: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 46: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 46: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 47: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 47: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 47: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 47: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 48: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 48: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 48: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 48: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "row 49: actual entry allocation at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 49: actual exit fee at 0.5 percent",
+      "pass": true
+    },
+    {
+      "check": "row 49: gross minus charged fees equals net",
+      "pass": true
+    },
+    {
+      "check": "row 49: frozen policy has explicit nonzero rates",
+      "pass": true
+    },
+    {
+      "check": "summary fee sum agrees",
+      "pass": true
+    },
+    {
+      "check": "summary net sum agrees",
+      "pass": true
+    }
+  ],
+  "failures": [],
+  "native": {
+    "candles": 360,
+    "closedRows": 49,
+    "recordedFees": 104.00380940787498,
+    "recordedNet": -187.4934689736123,
+    "terminalDiagnosticRows": 1
+  },
+  "limitations": [
+    "Terminal close integration remains separate; the base report omits its terminal diagnostic position from ordinary trades.",
+    "TRAI explicitly disabled in disposable descriptor. Synthetic candles and inert credentials; no provider calls.",
+    "0.50 percent rates are arbitrary, approved pending actual account rates; equal rates do not prove liquidity-side classification.",
+    "Existing profile slippage assumption 0.05 percent retained, not verified venue slippage."
+  ],
+  "artifacts": {
+    "base/RESULT.json": "0db5c2eeb41243083b68c7f3bfed6a91713ebef6d0406c2904048f13f6d3bfb9",
+    "candidate/RESULT.json": "c57eb5be951abdcc27e522f871101df5f3ca298da5038aad78606f73be0ff156"
+  }
+}

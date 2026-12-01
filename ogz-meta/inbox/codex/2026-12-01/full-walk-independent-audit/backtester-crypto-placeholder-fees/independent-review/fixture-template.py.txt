@@ -1,0 +1,56 @@
+from pathlib import Path
+import base64,hashlib,json,math,subprocess,os
+assert Path('/run/ogz-helper-isolation.json').is_file()
+BLOBS=__BLOBS__
+BASE_SETTINGS=__BASE_SETTINGS__
+for name,encoded in BLOBS.items():
+ p=Path(name);p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(base64.b64decode(encoded))
+root=Path.cwd();out=root/'crypto-fee-evidence';out.mkdir()
+(out/'restored-source.json').write_text(json.dumps([{'path':p,'sha256':hashlib.sha256(Path(p).read_bytes()).hexdigest()} for p in BLOBS],indent=2))
+settings=json.loads(Path('config/settings.json').read_text())
+keys=['ALPACA_API_KEY','ALPACA_API_SECRET','KRAKEN_API_KEY','KRAKEN_API_SECRET','WEBSOCKET_AUTH_TOKEN',settings['trai']['llm']['apiKeyEnv']]
+Path('.env').write_text('\n'.join(k+'=synthetic-offline-unusable' for k in keys)+'\n')
+rows=[]
+for i in range(360):
+ o=50000+1500*math.sin(.23*i)+4*i;c=50000+1500*math.sin(.23*(i+1))+4*(i+1)
+ rows.append(dict(timestamp=1736173800000+i*900000,open=o,high=max(o,c)+225,low=min(o,c)-225,close=c,volume=100,symbol='BTC-USD',timeframe='15m',complete=True))
+data=out/'btc-15m-synthetic.json';data.write_text(json.dumps(rows));(out/'tsla-15m-empty.json').write_text('[]')
+producer=r'''
+const fs=require('fs');const path=require('path');
+const dir=path.resolve('crypto-fee-evidence');
+const profiles=require('./tools/fee-profiles');const workers=require('./tools/backtest-worker-env');
+const opts={sourceEnv:process.env,projectRoot:process.cwd(),dataFile:path.join(dir,'btc-15m-synthetic.json'),stateFile:path.join(dir,'state/account.json'),dataDir:path.join(dir,'state'),reportTag:'synthetic-crypto-placeholder',outputDir:path.join(dir,'output'),freshStart:true,profileName:'current-eval',feeProfileName:'crypto_placeholder',overrides:{'trai.enabled':false}};
+const env=workers.buildBacktestWorkerEnv(opts);
+fs.writeFileSync(path.join(dir,'worker-env.json'),JSON.stringify(env,null,2));
+fs.writeFileSync(path.join(dir,'producer-receipt.json'),JSON.stringify({profile:profiles.summarizeFeeProfile('crypto_placeholder'),worker:workers.summarizeWorkerEnv(env)},null,2));
+let rejected=false;let error=null;
+try{workers.buildBacktestWorkerEnv({...opts,dataFile:path.join(dir,'tsla-15m-empty.json'),stateFile:path.join(dir,'stock/account.json')});}catch(e){rejected=true;error=e.message;}
+fs.writeFileSync(path.join(dir,'stock-rejection.json'),JSON.stringify({rejected,error},null,2));
+console.log(JSON.stringify({producer:'complete',rejected,error}));
+'''
+consumer=r'''
+const fs=require('fs');const C=require('./foundation/ConfigLoader');const F=require('./core/FeeModel');const f=F.fromTradingConfig();
+const result={fees:C.get('fees'),identity:C.get('execution'),model:{...f},entry1000:f.calculateOrderFee({notionalUsd:1000,quantity:.02,side:'entry'}),maker1000:f.calculateOrderFee({notionalUsd:1000,quantity:.02,side:'maker'}),exit1100:f.calculateOrderFee({notionalUsd:1100,quantity:.02,side:'exit'}),taker1100:f.calculateOrderFee({notionalUsd:1100,quantity:.02,side:'taker'}),roundTripEqual:f.calculateRoundTripFees({entryNotionalUsd:1000,exitNotionalUsd:1000,entryQuantity:.02,exitQuantity:.02}),roundTripUnequal:f.calculateRoundTripFees({entryNotionalUsd:1000,exitNotionalUsd:1100,entryQuantity:.02,exitQuantity:.02}),roundTripPercent:f.calculateRoundTripFeePercent({entryNotionalUsd:1000,exitNotionalUsd:1000,entryQuantity:.02,exitQuantity:.02})};
+fs.writeFileSync('crypto-fee-evidence/fee-consumer.json',JSON.stringify(result,null,2));console.log(JSON.stringify(result));
+'''
+Path('crypto-fee-producer.cjs').write_text(producer);Path('crypto-fee-consumer.cjs').write_text(consumer)
+results=[]
+def run(label,cmd,env=None):
+ with (out/(label+'.stdout')).open('w') as stdout,(out/(label+'.stderr')).open('w') as stderr:
+  try:r=subprocess.run(cmd,env=env,stdout=stdout,stderr=stderr,timeout=180);result={'label':label,'command':cmd,'exitCode':r.returncode}
+  except subprocess.TimeoutExpired:result={'label':label,'command':cmd,'timeoutSeconds':180}
+ results.append(result);print('CASE_RESULT '+json.dumps(result),flush=True);return result
+# Exact base config proves that explicit profile selection was unavailable before.
+Path('config/settings.json').write_bytes(base64.b64decode(BASE_SETTINGS))
+run('base-profile',['node','tools/fee-profiles.js','show','crypto_placeholder'])
+Path('config/settings.json').write_bytes(base64.b64decode(BLOBS['config/settings.json']))
+run('candidate-profile',['node','tools/fee-profiles.js','show','crypto_placeholder'])
+producer_result=run('producer',['node','crypto-fee-producer.cjs'])
+if producer_result.get('exitCode')==0:
+ env=json.loads((out/'worker-env.json').read_text())
+ run('fee-consumer',['node','crypto-fee-consumer.cjs'],env)
+ run('native',['node','run-empire-v2.js'],env)
+(out/'results.json').write_text(json.dumps(results,indent=2))
+for p in sorted(out.rglob('*')):
+ if p.is_file():
+  d=p.read_bytes();print('SYNTHETIC_ARTIFACT '+json.dumps({'path':str(p.relative_to(out)),'sha256':hashlib.sha256(d).hexdigest(),'base64':base64.b64encode(d).decode()}),flush=True)

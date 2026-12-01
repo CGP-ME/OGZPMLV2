@@ -1,0 +1,2431 @@
+{
+  "base": "1ae7abbb67e530be9ceedfe47da0f8ba7ebe22e6",
+  "candidate": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+  "checks": [
+    {
+      "name": "isolation-exit",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "base-profile:expected-exit",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "candidate-profile:expected-exit",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "producer:expected-exit",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "fee-consumer:expected-exit",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "native:expected-exit",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "exact-source-restoration",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "artifact:base-profile.stderr",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "artifact:base-profile.stdout",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "artifact:btc-15m-synthetic.json",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "artifact:candidate-profile.stderr",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "artifact:candidate-profile.stdout",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "artifact:fee-consumer.json",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "artifact:fee-consumer.stderr",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "artifact:fee-consumer.stdout",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "artifact:native.stderr",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "artifact:native.stdout",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "artifact:output/ledger/autopsy_2026-12-01.jsonl",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "artifact:output/ledger/decisions_2026-12-01.jsonl",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "artifact:output/runs/1796122442344-31-synthetic-crypto-placeholder-db1707da-5071-4a66-b108-f073a6064ac3/report-BTC-USD.json",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "artifact:output/runs/1796122442344-31-synthetic-crypto-placeholder-db1707da-5071-4a66-b108-f073a6064ac3/trades.csv",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "artifact:producer-receipt.json",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "artifact:producer.stderr",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "artifact:producer.stdout",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "artifact:restored-source.json",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "artifact:results.json",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "artifact:state/account.json.run.json",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "artifact:stock-rejection.json",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "artifact:tsla-15m-empty.json",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "artifact:worker-env.json",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "actual-FeeModel:entry1000",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "actual-FeeModel:maker1000",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "actual-FeeModel:exit1100",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "actual-FeeModel:taker1100",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "actual-FeeModel:roundTripEqual",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "actual-FeeModel:roundTripUnequal",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "actual-FeeModel:roundTripPercent",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "percent-units",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "stock-rejected",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "worker-fees-equal-consumer",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "temporary-label-preserved",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "native-360-zero-errors",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "natural-long-and-short",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "close:1:entry",
+      "ok": true,
+      "details": {
+        "actual": 0.7901359860588285,
+        "expected": 0.7901359860588284
+      }
+    },
+    {
+      "name": "close:1:exit",
+      "ok": true,
+      "details": {
+        "actual": 0.8000464616901777,
+        "expected": 0.8000464616901777
+      }
+    },
+    {
+      "name": "close:1:sum",
+      "ok": true,
+      "details": {
+        "actual": 1.5901824477490063,
+        "expected": 1.590182447749006
+      }
+    },
+    {
+      "name": "close:1:net",
+      "ok": true,
+      "details": {
+        "actual": 0.3919126785208549,
+        "expected": 0.3919126785208551
+      }
+    },
+    {
+      "name": "close:2:entry",
+      "ok": true,
+      "details": {
+        "actual": 0.7504044081476144,
+        "expected": 0.7504044081476144
+      }
+    },
+    {
+      "name": "close:2:exit",
+      "ok": true,
+      "details": {
+        "actual": 0.7588964550683536,
+        "expected": 0.7588964550683536
+      }
+    },
+    {
+      "name": "close:2:sum",
+      "ok": true,
+      "details": {
+        "actual": 1.5093008632159681,
+        "expected": 1.5093008632159681
+      }
+    },
+    {
+      "name": "close:2:net",
+      "ok": true,
+      "details": {
+        "actual": 0.18910852093184527,
+        "expected": 0.18910852093184538
+      }
+    },
+    {
+      "name": "close:3:entry",
+      "ok": true,
+      "details": {
+        "actual": 0.7496685548016639,
+        "expected": 0.7496685548016639
+      }
+    },
+    {
+      "name": "close:3:exit",
+      "ok": true,
+      "details": {
+        "actual": 0.7411227805392393,
+        "expected": 0.7411227805392393
+      }
+    },
+    {
+      "name": "close:3:sum",
+      "ok": true,
+      "details": {
+        "actual": 1.4907913353409032,
+        "expected": 1.4907913353409032
+      }
+    },
+    {
+      "name": "close:3:net",
+      "ok": true,
+      "details": {
+        "actual": 0.2183635171440108,
+        "expected": 0.2183635171440108
+      }
+    },
+    {
+      "name": "close:4:entry",
+      "ok": true,
+      "details": {
+        "actual": 0.35664790619262393,
+        "expected": 0.35664790619262393
+      }
+    },
+    {
+      "name": "close:4:exit",
+      "ok": true,
+      "details": {
+        "actual": 0.35580228168704026,
+        "expected": 0.35580228168704026
+      }
+    },
+    {
+      "name": "close:4:sum",
+      "ok": true,
+      "details": {
+        "actual": 0.7124501878796642,
+        "expected": 0.7124501878796642
+      }
+    },
+    {
+      "name": "close:4:net",
+      "ok": true,
+      "details": {
+        "actual": -0.8815750889963965,
+        "expected": -0.8815750889963965
+      }
+    },
+    {
+      "name": "close:5:entry",
+      "ok": true,
+      "details": {
+        "actual": 0.822096071363059,
+        "expected": 0.822096071363059
+      }
+    },
+    {
+      "name": "close:5:exit",
+      "ok": true,
+      "details": {
+        "actual": 0.8324677335276529,
+        "expected": 0.8324677335276529
+      }
+    },
+    {
+      "name": "close:5:sum",
+      "ok": true,
+      "details": {
+        "actual": 1.6545638048907119,
+        "expected": 1.6545638048907119
+      }
+    },
+    {
+      "name": "close:5:net",
+      "ok": true,
+      "details": {
+        "actual": 0.4197686280280588,
+        "expected": 0.4197686280280588
+      }
+    },
+    {
+      "name": "close:6:entry",
+      "ok": true,
+      "details": {
+        "actual": 1.0505604634396992,
+        "expected": 1.0505604634396992
+      }
+    },
+    {
+      "name": "close:6:exit",
+      "ok": true,
+      "details": {
+        "actual": 1.0245967708397277,
+        "expected": 1.0245967708397277
+      }
+    },
+    {
+      "name": "close:6:sum",
+      "ok": true,
+      "details": {
+        "actual": 2.075157234279427,
+        "expected": 2.075157234279427
+      }
+    },
+    {
+      "name": "close:6:net",
+      "ok": true,
+      "details": {
+        "actual": -7.267895754273763,
+        "expected": -7.267895754273763
+      }
+    },
+    {
+      "name": "close:7:entry",
+      "ok": true,
+      "details": {
+        "actual": 0.7498549663006955,
+        "expected": 0.7498549663006955
+      }
+    },
+    {
+      "name": "close:7:exit",
+      "ok": true,
+      "details": {
+        "actual": 0.7584094486196109,
+        "expected": 0.7584094486196109
+      }
+    },
+    {
+      "name": "close:7:sum",
+      "ok": true,
+      "details": {
+        "actual": 1.5082644149203064,
+        "expected": 1.5082644149203064
+      }
+    },
+    {
+      "name": "close:7:net",
+      "ok": true,
+      "details": {
+        "actual": 0.20263204886279929,
+        "expected": 0.20263204886279929
+      }
+    },
+    {
+      "name": "close:8:entry",
+      "ok": true,
+      "details": {
+        "actual": 0.7658081311391359,
+        "expected": 0.7658081311391358
+      }
+    },
+    {
+      "name": "close:8:exit",
+      "ok": true,
+      "details": {
+        "actual": 0.7570180812811529,
+        "expected": 0.7570180812811529
+      }
+    },
+    {
+      "name": "close:8:sum",
+      "ok": true,
+      "details": {
+        "actual": 1.5228262124202887,
+        "expected": 1.5228262124202887
+      }
+    },
+    {
+      "name": "close:8:net",
+      "ok": true,
+      "details": {
+        "actual": 0.2351837591762871,
+        "expected": 0.2351837591762871
+      }
+    },
+    {
+      "name": "close:9:entry",
+      "ok": true,
+      "details": {
+        "actual": 0.35525930828852775,
+        "expected": 0.35525930828852775
+      }
+    },
+    {
+      "name": "close:9:exit",
+      "ok": true,
+      "details": {
+        "actual": 0.3542839253665207,
+        "expected": 0.3542839253665207
+      }
+    },
+    {
+      "name": "close:9:sum",
+      "ok": true,
+      "details": {
+        "actual": 0.7095432336550485,
+        "expected": 0.7095432336550485
+      }
+    },
+    {
+      "name": "close:9:net",
+      "ok": true,
+      "details": {
+        "actual": -0.9046198180564466,
+        "expected": -0.9046198180564466
+      }
+    },
+    {
+      "name": "close:10:entry",
+      "ok": true,
+      "details": {
+        "actual": 0.8568111094253533,
+        "expected": 0.8568111094253534
+      }
+    },
+    {
+      "name": "close:10:exit",
+      "ok": true,
+      "details": {
+        "actual": 0.8676814798846201,
+        "expected": 0.8676814798846201
+      }
+    },
+    {
+      "name": "close:10:sum",
+      "ok": true,
+      "details": {
+        "actual": 1.7244925893099734,
+        "expected": 1.7244925893099734
+      }
+    },
+    {
+      "name": "close:10:net",
+      "ok": true,
+      "details": {
+        "actual": 0.4495815025433436,
+        "expected": 0.4495815025433435
+      }
+    },
+    {
+      "name": "close:11:entry",
+      "ok": true,
+      "details": {
+        "actual": 0.9551438734783444,
+        "expected": 0.9551438734783444
+      }
+    },
+    {
+      "name": "close:11:exit",
+      "ok": true,
+      "details": {
+        "actual": 0.9625035250022564,
+        "expected": 0.9625035250022564
+      }
+    },
+    {
+      "name": "close:11:sum",
+      "ok": true,
+      "details": {
+        "actual": 1.9176473984806008,
+        "expected": 1.9176473984806008
+      }
+    },
+    {
+      "name": "close:11:net",
+      "ok": true,
+      "details": {
+        "actual": -0.4457170936982173,
+        "expected": -0.4457170936982173
+      }
+    },
+    {
+      "name": "close:12:entry",
+      "ok": true,
+      "details": {
+        "actual": 1.0915709519695258,
+        "expected": 1.0915709519695258
+      }
+    },
+    {
+      "name": "close:12:exit",
+      "ok": true,
+      "details": {
+        "actual": 1.0775676453404837,
+        "expected": 1.0775676453404837
+      }
+    },
+    {
+      "name": "close:12:sum",
+      "ok": true,
+      "details": {
+        "actual": 2.1691385973100097,
+        "expected": 2.1691385973100097
+      }
+    },
+    {
+      "name": "close:12:net",
+      "ok": true,
+      "details": {
+        "actual": -4.969799923118397,
+        "expected": -4.969799923118397
+      }
+    },
+    {
+      "name": "close:13:entry",
+      "ok": true,
+      "details": {
+        "actual": 1.049795143553507,
+        "expected": 1.049795143553507
+      }
+    },
+    {
+      "name": "close:13:exit",
+      "ok": true,
+      "details": {
+        "actual": 1.0234384531907472,
+        "expected": 1.0234384531907472
+      }
+    },
+    {
+      "name": "close:13:sum",
+      "ok": true,
+      "details": {
+        "actual": 2.073233596744254,
+        "expected": 2.073233596744254
+      }
+    },
+    {
+      "name": "close:13:net",
+      "ok": true,
+      "details": {
+        "actual": -7.344571669296222,
+        "expected": -7.344571669296222
+      }
+    },
+    {
+      "name": "close:14:entry",
+      "ok": true,
+      "details": {
+        "actual": 2.0081267945607557,
+        "expected": 2.0081267945607557
+      }
+    },
+    {
+      "name": "close:14:exit",
+      "ok": true,
+      "details": {
+        "actual": 1.969240463865261,
+        "expected": 1.969240463865261
+      }
+    },
+    {
+      "name": "close:14:sum",
+      "ok": true,
+      "details": {
+        "actual": 3.9773672584260167,
+        "expected": 3.9773672584260167
+      }
+    },
+    {
+      "name": "close:14:net",
+      "ok": true,
+      "details": {
+        "actual": -11.754633397524977,
+        "expected": -11.754633397524977
+      }
+    },
+    {
+      "name": "close:15:entry",
+      "ok": true,
+      "details": {
+        "actual": 0.7303166586300017,
+        "expected": 0.7303166586300018
+      }
+    },
+    {
+      "name": "close:15:exit",
+      "ok": true,
+      "details": {
+        "actual": 0.7387132180031877,
+        "expected": 0.7387132180031877
+      }
+    },
+    {
+      "name": "close:15:sum",
+      "ok": true,
+      "details": {
+        "actual": 1.4690298766331895,
+        "expected": 1.4690298766331895
+      }
+    },
+    {
+      "name": "close:15:net",
+      "ok": true,
+      "details": {
+        "actual": 0.21028199800396452,
+        "expected": 0.21028199800396452
+      }
+    },
+    {
+      "name": "close:16:entry",
+      "ok": true,
+      "details": {
+        "actual": 1.171888835796556,
+        "expected": 1.171888835796556
+      }
+    },
+    {
+      "name": "close:16:exit",
+      "ok": true,
+      "details": {
+        "actual": 1.1998094141621063,
+        "expected": 1.1998094141621063
+      }
+    },
+    {
+      "name": "close:16:sum",
+      "ok": true,
+      "details": {
+        "actual": 2.371698249958662,
+        "expected": 2.371698249958662
+      }
+    },
+    {
+      "name": "close:16:net",
+      "ok": true,
+      "details": {
+        "actual": 3.212417423151396,
+        "expected": 3.212417423151396
+      }
+    },
+    {
+      "name": "close:17:entry",
+      "ok": true,
+      "details": {
+        "actual": 0.41487240281831866,
+        "expected": 0.41487240281831866
+      }
+    },
+    {
+      "name": "close:17:exit",
+      "ok": true,
+      "details": {
+        "actual": 0.4191839443684951,
+        "expected": 0.4191839443684951
+      }
+    },
+    {
+      "name": "close:17:sum",
+      "ok": true,
+      "details": {
+        "actual": 0.8340563471868138,
+        "expected": 0.8340563471868138
+      }
+    },
+    {
+      "name": "close:17:net",
+      "ok": true,
+      "details": {
+        "actual": 0.028251962848466095,
+        "expected": 0.028251962848466095
+      }
+    },
+    {
+      "name": "close:18:entry",
+      "ok": true,
+      "details": {
+        "actual": 0.9793747423731027,
+        "expected": 0.9793747423731027
+      }
+    },
+    {
+      "name": "close:18:exit",
+      "ok": true,
+      "details": {
+        "actual": 0.973716920160779,
+        "expected": 0.973716920160779
+      }
+    },
+    {
+      "name": "close:18:sum",
+      "ok": true,
+      "details": {
+        "actual": 1.9530916625338817,
+        "expected": 1.9530916625338817
+      }
+    },
+    {
+      "name": "close:18:net",
+      "ok": true,
+      "details": {
+        "actual": -3.0846561049986194,
+        "expected": -3.0846561049986194
+      }
+    },
+    {
+      "name": "close:19:entry",
+      "ok": true,
+      "details": {
+        "actual": 0.5863859668845364,
+        "expected": 0.5863859668845364
+      }
+    },
+    {
+      "name": "close:19:exit",
+      "ok": true,
+      "details": {
+        "actual": 0.5709872423396581,
+        "expected": 0.5709872423396581
+      }
+    },
+    {
+      "name": "close:19:sum",
+      "ok": true,
+      "details": {
+        "actual": 1.1573732092241946,
+        "expected": 1.1573732092241946
+      }
+    },
+    {
+      "name": "close:19:net",
+      "ok": true,
+      "details": {
+        "actual": -4.237118118199833,
+        "expected": -4.237118118199833
+      }
+    },
+    {
+      "name": "close:20:entry",
+      "ok": true,
+      "details": {
+        "actual": 1.7656323146691504,
+        "expected": 1.7656323146691504
+      }
+    },
+    {
+      "name": "close:20:exit",
+      "ok": true,
+      "details": {
+        "actual": 1.7300817870073433,
+        "expected": 1.7300817870073433
+      }
+    },
+    {
+      "name": "close:20:sum",
+      "ok": true,
+      "details": {
+        "actual": 3.4957141016764934,
+        "expected": 3.4957141016764934
+      }
+    },
+    {
+      "name": "close:20:net",
+      "ok": true,
+      "details": {
+        "actual": -10.6058196340379,
+        "expected": -10.6058196340379
+      }
+    },
+    {
+      "name": "close:21:entry",
+      "ok": true,
+      "details": {
+        "actual": 0.631089939484305,
+        "expected": 0.631089939484305
+      }
+    },
+    {
+      "name": "close:21:exit",
+      "ok": true,
+      "details": {
+        "actual": 0.6249517867623456,
+        "expected": 0.6249517867623456
+      }
+    },
+    {
+      "name": "close:21:sum",
+      "ok": true,
+      "details": {
+        "actual": 1.2560417262466506,
+        "expected": 1.2560417262466506
+      }
+    },
+    {
+      "name": "close:21:net",
+      "ok": true,
+      "details": {
+        "actual": -0.02841118185478031,
+        "expected": -0.02841118185478042
+      }
+    },
+    {
+      "name": "close:22:entry",
+      "ok": true,
+      "details": {
+        "actual": 1.595394277932089,
+        "expected": 1.595394277932089
+      }
+    },
+    {
+      "name": "close:22:exit",
+      "ok": true,
+      "details": {
+        "actual": 1.611305980042307,
+        "expected": 1.611305980042307
+      }
+    },
+    {
+      "name": "close:22:sum",
+      "ok": true,
+      "details": {
+        "actual": 3.206700257974396,
+        "expected": 3.206700257974396
+      }
+    },
+    {
+      "name": "close:22:net",
+      "ok": true,
+      "details": {
+        "actual": -6.389040680017983,
+        "expected": -6.389040680017983
+      }
+    },
+    {
+      "name": "close:23:entry",
+      "ok": true,
+      "details": {
+        "actual": 0.3941753104592077,
+        "expected": 0.3941753104592077
+      }
+    },
+    {
+      "name": "close:23:exit",
+      "ok": true,
+      "details": {
+        "actual": 0.3998863511091335,
+        "expected": 0.3998863511091335
+      }
+    },
+    {
+      "name": "close:23:sum",
+      "ok": true,
+      "details": {
+        "actual": 0.7940616615683411,
+        "expected": 0.7940616615683411
+      }
+    },
+    {
+      "name": "close:23:net",
+      "ok": true,
+      "details": {
+        "actual": -1.9362697915535052,
+        "expected": -1.9362697915535052
+      }
+    },
+    {
+      "name": "close:24:entry",
+      "ok": true,
+      "details": {
+        "actual": 0.7350090696931586,
+        "expected": 0.7350090696931586
+      }
+    },
+    {
+      "name": "close:24:exit",
+      "ok": true,
+      "details": {
+        "actual": 0.7430074023099813,
+        "expected": 0.7430074023099813
+      }
+    },
+    {
+      "name": "close:24:sum",
+      "ok": true,
+      "details": {
+        "actual": 1.47801647200314,
+        "expected": 1.47801647200314
+      }
+    },
+    {
+      "name": "close:24:net",
+      "ok": true,
+      "details": {
+        "actual": 0.12165005136140405,
+        "expected": 0.12165005136140405
+      }
+    },
+    {
+      "name": "close:25:entry",
+      "ok": true,
+      "details": {
+        "actual": 1.3046054018954225,
+        "expected": 1.3046054018954225
+      }
+    },
+    {
+      "name": "close:25:exit",
+      "ok": true,
+      "details": {
+        "actual": 1.2940442436476827,
+        "expected": 1.2940442436476827
+      }
+    },
+    {
+      "name": "close:25:sum",
+      "ok": true,
+      "details": {
+        "actual": 2.598649645543105,
+        "expected": 2.598649645543105
+      }
+    },
+    {
+      "name": "close:25:net",
+      "ok": true,
+      "details": {
+        "actual": -4.710881295091122,
+        "expected": -4.710881295091122
+      }
+    },
+    {
+      "name": "close:26:entry",
+      "ok": true,
+      "details": {
+        "actual": 0.5570932252987187,
+        "expected": 0.5570932252987187
+      }
+    },
+    {
+      "name": "close:26:exit",
+      "ok": true,
+      "details": {
+        "actual": 0.5404330799394105,
+        "expected": 0.5404330799394105
+      }
+    },
+    {
+      "name": "close:26:sum",
+      "ok": true,
+      "details": {
+        "actual": 1.0975263052381292,
+        "expected": 1.0975263052381292
+      }
+    },
+    {
+      "name": "close:26:net",
+      "ok": true,
+      "details": {
+        "actual": -4.429555377099772,
+        "expected": -4.429555377099772
+      }
+    },
+    {
+      "name": "close:27:entry",
+      "ok": true,
+      "details": {
+        "actual": 2.366446739386699,
+        "expected": 2.366446739386699
+      }
+    },
+    {
+      "name": "close:27:exit",
+      "ok": true,
+      "details": {
+        "actual": 2.3181004385175235,
+        "expected": 2.3181004385175235
+      }
+    },
+    {
+      "name": "close:27:sum",
+      "ok": true,
+      "details": {
+        "actual": 4.684547177904222,
+        "expected": 4.684547177904222
+      }
+    },
+    {
+      "name": "close:27:net",
+      "ok": true,
+      "details": {
+        "actual": -14.353807351739292,
+        "expected": -14.353807351739293
+      }
+    },
+    {
+      "name": "close:28:entry",
+      "ok": true,
+      "details": {
+        "actual": 0.7909083310714415,
+        "expected": 0.7909083310714417
+      }
+    },
+    {
+      "name": "close:28:exit",
+      "ok": true,
+      "details": {
+        "actual": 0.7988082485386946,
+        "expected": 0.7988082485386946
+      }
+    },
+    {
+      "name": "close:28:sum",
+      "ok": true,
+      "details": {
+        "actual": 1.589716579610136,
+        "expected": 1.5897165796101362
+      }
+    },
+    {
+      "name": "close:28:net",
+      "ok": true,
+      "details": {
+        "actual": -3.169700073060705,
+        "expected": -3.1697000730607052
+      }
+    },
+    {
+      "name": "close:29:entry",
+      "ok": true,
+      "details": {
+        "actual": 1.300749044191773,
+        "expected": 1.300749044191773
+      }
+    },
+    {
+      "name": "close:29:exit",
+      "ok": true,
+      "details": {
+        "actual": 1.3192900219570995,
+        "expected": 1.3192900219570995
+      }
+    },
+    {
+      "name": "close:29:sum",
+      "ok": true,
+      "details": {
+        "actual": 2.6200390661488724,
+        "expected": 2.6200390661488724
+      }
+    },
+    {
+      "name": "close:29:net",
+      "ok": true,
+      "details": {
+        "actual": -6.328234619214145,
+        "expected": -6.328234619214145
+      }
+    },
+    {
+      "name": "close:30:entry",
+      "ok": true,
+      "details": {
+        "actual": 0.9969016043547267,
+        "expected": 0.9969016043547267
+      }
+    },
+    {
+      "name": "close:30:exit",
+      "ok": true,
+      "details": {
+        "actual": 1.0065603526452775,
+        "expected": 1.0065603526452775
+      }
+    },
+    {
+      "name": "close:30:sum",
+      "ok": true,
+      "details": {
+        "actual": 2.0034619570000043,
+        "expected": 2.0034619570000043
+      }
+    },
+    {
+      "name": "close:30:net",
+      "ok": true,
+      "details": {
+        "actual": -0.07171229888986685,
+        "expected": -0.07171229888986685
+      }
+    },
+    {
+      "name": "close:31:entry",
+      "ok": true,
+      "details": {
+        "actual": 1.2931324426175892,
+        "expected": 1.2931324426175892
+      }
+    },
+    {
+      "name": "close:31:exit",
+      "ok": true,
+      "details": {
+        "actual": 1.2818306596268767,
+        "expected": 1.2818306596268767
+      }
+    },
+    {
+      "name": "close:31:sum",
+      "ok": true,
+      "details": {
+        "actual": 2.5749631022444657,
+        "expected": 2.5749631022444657
+      }
+    },
+    {
+      "name": "close:31:net",
+      "ok": true,
+      "details": {
+        "actual": -4.8353197003869415,
+        "expected": -4.835319700386942
+      }
+    },
+    {
+      "name": "close:32:entry",
+      "ok": true,
+      "details": {
+        "actual": 0.6021075969341078,
+        "expected": 0.6021075969341078
+      }
+    },
+    {
+      "name": "close:32:exit",
+      "ok": true,
+      "details": {
+        "actual": 0.584545888893007,
+        "expected": 0.584545888893007
+      }
+    },
+    {
+      "name": "close:32:sum",
+      "ok": true,
+      "details": {
+        "actual": 1.1866534858271147,
+        "expected": 1.1866534858271147
+      }
+    },
+    {
+      "name": "close:32:net",
+      "ok": true,
+      "details": {
+        "actual": -4.6989950940472855,
+        "expected": -4.698995094047285
+      }
+    },
+    {
+      "name": "close:33:entry",
+      "ok": true,
+      "details": {
+        "actual": 2.2853996053512273,
+        "expected": 2.2853996053512273
+      }
+    },
+    {
+      "name": "close:33:exit",
+      "ok": true,
+      "details": {
+        "actual": 2.2390259805246,
+        "expected": 2.2390259805246
+      }
+    },
+    {
+      "name": "close:33:sum",
+      "ok": true,
+      "details": {
+        "actual": 4.524425585875827,
+        "expected": 4.524425585875827
+      }
+    },
+    {
+      "name": "close:33:net",
+      "ok": true,
+      "details": {
+        "actual": -13.799150551201263,
+        "expected": -13.799150551201263
+      }
+    },
+    {
+      "name": "close:34:entry",
+      "ok": true,
+      "details": {
+        "actual": 0.6316651150625476,
+        "expected": 0.6316651150625476
+      }
+    },
+    {
+      "name": "close:34:exit",
+      "ok": true,
+      "details": {
+        "actual": 0.6239733437428829,
+        "expected": 0.6239733437428829
+      }
+    },
+    {
+      "name": "close:34:sum",
+      "ok": true,
+      "details": {
+        "actual": 1.2556384588054306,
+        "expected": 1.2556384588054306
+      }
+    },
+    {
+      "name": "close:34:net",
+      "ok": true,
+      "details": {
+        "actual": 0.2827158051275078,
+        "expected": 0.2827158051275078
+      }
+    },
+    {
+      "name": "close:35:entry",
+      "ok": true,
+      "details": {
+        "actual": 1.0246129388991958,
+        "expected": 1.0246129388991958
+      }
+    },
+    {
+      "name": "close:35:exit",
+      "ok": true,
+      "details": {
+        "actual": 1.0244759441517721,
+        "expected": 1.0244759441517721
+      }
+    },
+    {
+      "name": "close:35:sum",
+      "ok": true,
+      "details": {
+        "actual": 2.0490888830509677,
+        "expected": 2.0490888830509677
+      }
+    },
+    {
+      "name": "close:35:net",
+      "ok": true,
+      "details": {
+        "actual": -2.0216899335662726,
+        "expected": -2.0216899335662726
+      }
+    },
+    {
+      "name": "close:36:entry",
+      "ok": true,
+      "details": {
+        "actual": 0.6924845577784714,
+        "expected": 0.6924845577784714
+      }
+    },
+    {
+      "name": "close:36:exit",
+      "ok": true,
+      "details": {
+        "actual": 0.700740852217524,
+        "expected": 0.700740852217524
+      }
+    },
+    {
+      "name": "close:36:sum",
+      "ok": true,
+      "details": {
+        "actual": 1.3932254099959955,
+        "expected": 1.3932254099959955
+      }
+    },
+    {
+      "name": "close:36:net",
+      "ok": true,
+      "details": {
+        "actual": 0.25803347781451813,
+        "expected": 0.25803347781451824
+      }
+    },
+    {
+      "name": "close:37:entry",
+      "ok": true,
+      "details": {
+        "actual": 1.9681665509322546,
+        "expected": 1.9681665509322546
+      }
+    },
+    {
+      "name": "close:37:exit",
+      "ok": true,
+      "details": {
+        "actual": 1.9536230410728892,
+        "expected": 1.9536230410728892
+      }
+    },
+    {
+      "name": "close:37:sum",
+      "ok": true,
+      "details": {
+        "actual": 3.921789592005144,
+        "expected": 3.921789592005144
+      }
+    },
+    {
+      "name": "close:37:net",
+      "ok": true,
+      "details": {
+        "actual": -6.8304915638782315,
+        "expected": -6.8304915638782315
+      }
+    },
+    {
+      "name": "close:38:entry",
+      "ok": true,
+      "details": {
+        "actual": 2.270078128156533,
+        "expected": 2.270078128156533
+      }
+    },
+    {
+      "name": "close:38:exit",
+      "ok": true,
+      "details": {
+        "actual": 2.238149399064031,
+        "expected": 2.238149399064031
+      }
+    },
+    {
+      "name": "close:38:sum",
+      "ok": true,
+      "details": {
+        "actual": 4.508227527220564,
+        "expected": 4.508227527220564
+      }
+    },
+    {
+      "name": "close:38:net",
+      "ok": true,
+      "details": {
+        "actual": -10.893973345720957,
+        "expected": -10.893973345720958
+      }
+    },
+    {
+      "name": "close:39:entry",
+      "ok": true,
+      "details": {
+        "actual": 2.0170886430254957,
+        "expected": 2.0170886430254957
+      }
+    },
+    {
+      "name": "close:39:exit",
+      "ok": true,
+      "details": {
+        "actual": 1.9734779688739719,
+        "expected": 1.9734779688739719
+      }
+    },
+    {
+      "name": "close:39:sum",
+      "ok": true,
+      "details": {
+        "actual": 3.9905666118994674,
+        "expected": 3.9905666118994674
+      }
+    },
+    {
+      "name": "close:39:net",
+      "ok": true,
+      "details": {
+        "actual": -12.712701442204228,
+        "expected": -12.712701442204228
+      }
+    },
+    {
+      "name": "close:40:entry",
+      "ok": true,
+      "details": {
+        "actual": 1.439416179168209,
+        "expected": 1.439416179168209
+      }
+    },
+    {
+      "name": "close:40:exit",
+      "ok": true,
+      "details": {
+        "actual": 1.4094323581320125,
+        "expected": 1.4094323581320125
+      }
+    },
+    {
+      "name": "close:40:sum",
+      "ok": true,
+      "details": {
+        "actual": 2.8488485373002215,
+        "expected": 2.8488485373002215
+      }
+    },
+    {
+      "name": "close:40:net",
+      "ok": true,
+      "details": {
+        "actual": -8.84561274453949,
+        "expected": -8.845612744539489
+      }
+    },
+    {
+      "name": "close:41:entry",
+      "ok": true,
+      "details": {
+        "actual": 1.5790157515125451,
+        "expected": 1.5790157515125451
+      }
+    },
+    {
+      "name": "close:41:exit",
+      "ok": true,
+      "details": {
+        "actual": 1.5952881145049909,
+        "expected": 1.5952881145049909
+      }
+    },
+    {
+      "name": "close:41:sum",
+      "ok": true,
+      "details": {
+        "actual": 3.174303866017536,
+        "expected": 3.174303866017536
+      }
+    },
+    {
+      "name": "close:41:net",
+      "ok": true,
+      "details": {
+        "actual": -6.428776464506628,
+        "expected": -6.428776464506628
+      }
+    },
+    {
+      "name": "close:42:entry",
+      "ok": true,
+      "details": {
+        "actual": 0.3744828130495644,
+        "expected": 0.3744828130495644
+      }
+    },
+    {
+      "name": "close:42:exit",
+      "ok": true,
+      "details": {
+        "actual": 0.37988458739731573,
+        "expected": 0.37988458739731573
+      }
+    },
+    {
+      "name": "close:42:sum",
+      "ok": true,
+      "details": {
+        "actual": 0.7543674004468801,
+        "expected": 0.7543674004468801
+      }
+    },
+    {
+      "name": "close:42:net",
+      "ok": true,
+      "details": {
+        "actual": -1.8347222699971488,
+        "expected": -1.8347222699971488
+      }
+    },
+    {
+      "name": "close:43:entry",
+      "ok": true,
+      "details": {
+        "actual": 0.7279309446123301,
+        "expected": 0.7279309446123301
+      }
+    },
+    {
+      "name": "close:43:exit",
+      "ok": true,
+      "details": {
+        "actual": 0.7357470272518672,
+        "expected": 0.7357470272518672
+      }
+    },
+    {
+      "name": "close:43:sum",
+      "ok": true,
+      "details": {
+        "actual": 1.4636779718641972,
+        "expected": 1.4636779718641972
+      }
+    },
+    {
+      "name": "close:43:net",
+      "ok": true,
+      "details": {
+        "actual": 0.09953855604323647,
+        "expected": 0.09953855604323636
+      }
+    },
+    {
+      "name": "close:44:entry",
+      "ok": true,
+      "details": {
+        "actual": 1.2905526898929511,
+        "expected": 1.2905526898929511
+      }
+    },
+    {
+      "name": "close:44:exit",
+      "ok": true,
+      "details": {
+        "actual": 1.2796200475508455,
+        "expected": 1.2796200475508455
+      }
+    },
+    {
+      "name": "close:44:sum",
+      "ok": true,
+      "details": {
+        "actual": 2.5701727374437966,
+        "expected": 2.5701727374437966
+      }
+    },
+    {
+      "name": "close:44:net",
+      "ok": true,
+      "details": {
+        "actual": -4.756701205864952,
+        "expected": -4.756701205864952
+      }
+    },
+    {
+      "name": "close:45:entry",
+      "ok": true,
+      "details": {
+        "actual": 0.5524963518788423,
+        "expected": 0.5524963518788423
+      }
+    },
+    {
+      "name": "close:45:exit",
+      "ok": true,
+      "details": {
+        "actual": 0.5358504189497418,
+        "expected": 0.5358504189497418
+      }
+    },
+    {
+      "name": "close:45:sum",
+      "ok": true,
+      "details": {
+        "actual": 1.088346770828584,
+        "expected": 1.088346770828584
+      }
+    },
+    {
+      "name": "close:45:net",
+      "ok": true,
+      "details": {
+        "actual": -4.41753335664867,
+        "expected": -4.41753335664867
+      }
+    },
+    {
+      "name": "close:46:entry",
+      "ok": true,
+      "details": {
+        "actual": 2.3507047781939123,
+        "expected": 2.3507047781939123
+      }
+    },
+    {
+      "name": "close:46:exit",
+      "ok": true,
+      "details": {
+        "actual": 2.302955964094914,
+        "expected": 2.302955964094914
+      }
+    },
+    {
+      "name": "close:46:sum",
+      "ok": true,
+      "details": {
+        "actual": 4.653660742288826,
+        "expected": 4.653660742288826
+      }
+    },
+    {
+      "name": "close:46:net",
+      "ok": true,
+      "details": {
+        "actual": -14.203423562088508,
+        "expected": -14.203423562088506
+      }
+    },
+    {
+      "name": "close:47:entry",
+      "ok": true,
+      "details": {
+        "actual": 0.782740902588747,
+        "expected": 0.782740902588747
+      }
+    },
+    {
+      "name": "close:47:exit",
+      "ok": true,
+      "details": {
+        "actual": 0.7870904024331442,
+        "expected": 0.7870904024331442
+      }
+    },
+    {
+      "name": "close:47:sum",
+      "ok": true,
+      "details": {
+        "actual": 1.569831305021891,
+        "expected": 1.569831305021891
+      }
+    },
+    {
+      "name": "close:47:net",
+      "ok": true,
+      "details": {
+        "actual": -2.439731273901317,
+        "expected": -2.439731273901317
+      }
+    },
+    {
+      "name": "close:48:entry",
+      "ok": true,
+      "details": {
+        "actual": 0.6213113690695626,
+        "expected": 0.6213113690695626
+      }
+    },
+    {
+      "name": "close:48:exit",
+      "ok": true,
+      "details": {
+        "actual": 0.6254716344239017,
+        "expected": 0.6254716344239017
+      }
+    },
+    {
+      "name": "close:48:sum",
+      "ok": true,
+      "details": {
+        "actual": 1.2467830034934644,
+        "expected": 1.2467830034934644
+      }
+    },
+    {
+      "name": "close:48:net",
+      "ok": true,
+      "details": {
+        "actual": -2.078836074361303,
+        "expected": -2.078836074361303
+      }
+    },
+    {
+      "name": "close:49:entry",
+      "ok": true,
+      "details": {
+        "actual": 0.9875691628469752,
+        "expected": 0.9875691628469752
+      }
+    },
+    {
+      "name": "close:49:exit",
+      "ok": true,
+      "details": {
+        "actual": 0.9969857823251637,
+        "expected": 0.9969857823251637
+      }
+    },
+    {
+      "name": "close:49:sum",
+      "ok": true,
+      "details": {
+        "actual": 1.984554945172139,
+        "expected": 1.984554945172139
+      }
+    },
+    {
+      "name": "close:49:net",
+      "ok": true,
+      "details": {
+        "actual": -0.1012310495344162,
+        "expected": -0.10123104953441608
+      }
+    },
+    {
+      "name": "recorded-summary-fees",
+      "ok": true,
+      "details": null
+    }
+  ],
+  "total": 240,
+  "passed": 240,
+  "failures": [],
+  "native": {
+    "report": "run-v1/artifacts/output/runs/1796122442344-31-synthetic-crypto-placeholder-db1707da-5071-4a66-b108-f073a6064ac3/report-BTC-USD.json",
+    "candles": 360,
+    "directions": {
+      "long": 36,
+      "short": 13
+    },
+    "recordedFees": 104.00380940787493,
+    "netPnl": -187.4934689736119,
+    "windowEndPositions": [
+      {
+        "tradeId": "SIM_1796122442329_xuz5mp",
+        "entryTime": "2025-01-10T08:15:00.000Z",
+        "exitTime": "2025-01-10T08:15:00.000Z",
+        "status": "closed_at_window_end",
+        "exitReason": "BACKTEST_END_CLOSE",
+        "direction": "long",
+        "entryPrice": 52815.62312713031,
+        "exitPrice": 52789.22851287388,
+        "size": 255.84513227998082,
+        "entryOrderQuantity": 0.004844118409133346,
+        "entryOrderQuantityUnit": "base",
+        "remainingOrderQuantityBeforeExit": 0.004844118409133346,
+        "remainingOrderQuantityUnit": "base",
+        "exitOrderQuantity": 0.004844118409133346,
+        "exitOrderQuantityUnit": "base",
+        "quantityUnit": "base",
+        "strategyName": "EMASMACrossover",
+        "confidence": 70.07542719011207,
+        "maxFavorableExcursionPercent": 0,
+        "maxAdverseExcursionPercent": 0,
+        "symbol": "BTC-USD",
+        "brokerId": "kraken",
+        "accountId": "backtest",
+        "accountIdSource": "backtest",
+        "assetClass": "crypto",
+        "executionMode": "backtest",
+        "timeframe": "15m",
+        "scopeKey": "backtest:kraken:backtest:crypto:BTC-USD:15m",
+        "scopeKeyVersion": 2
+      }
+    ],
+    "closedRows": [
+      {
+        "tradeNumber": 1,
+        "direction": "long",
+        "entryPrice": 48702.055046696354,
+        "exitPrice": 49312.91259305924,
+        "closedOrderQuantity": 0.0032447747237821178,
+        "entryFeeDollars": 0.7901359860588285,
+        "exitFeeDollars": 0.8000464616901777,
+        "feesDollars": 1.5901824477490063,
+        "rawPnlDollars": 1.9820951262698612,
+        "netPnlDollars": 0.3919126785208549
+      },
+      {
+        "tradeNumber": 2,
+        "direction": "long",
+        "entryPrice": 48776.50458684862,
+        "exitPrice": 49328.4901043693,
+        "closedOrderQuantity": 0.003076909321419241,
+        "entryFeeDollars": 0.7504044081476144,
+        "exitFeeDollars": 0.7588964550683536,
+        "feesDollars": 1.5093008632159681,
+        "rawPnlDollars": 1.6984093841478134,
+        "netPnlDollars": 0.18910852093184527
+      },
+      {
+        "tradeNumber": 3,
+        "direction": "short",
+        "entryPrice": 51633.76644389237,
+        "exitPrice": 51045.17231182957,
+        "closedOrderQuantity": 0.002903791865024173,
+        "entryFeeDollars": 0.7496685548016639,
+        "exitFeeDollars": 0.7411227805392393,
+        "feesDollars": 1.4907913353409032,
+        "rawPnlDollars": 1.709154852484914,
+        "netPnlDollars": 0.2183635171440108
+      },
+      {
+        "tradeNumber": 4,
+        "direction": "long",
+        "entryPrice": 51572.60143455224,
+        "exitPrice": 51450.32101503338,
+        "closedOrderQuantity": 0.0013830906189412407,
+        "entryFeeDollars": 0.35664790619262393,
+        "exitFeeDollars": 0.35580228168704026,
+        "feesDollars": 0.7124501878796642,
+        "rawPnlDollars": -0.16912490111673223,
+        "netPnlDollars": -0.8815750889963965
+      },
+      {
+        "tradeNumber": 5,
+        "direction": "long",
+        "entryPrice": 49035.635276858375,
+        "exitPrice": 49654.27470457705,
+        "closedOrderQuantity": 0.003353055657264156,
+        "entryFeeDollars": 0.822096071363059,
+        "exitFeeDollars": 0.8324677335276529,
+        "feesDollars": 1.6545638048907119,
+        "rawPnlDollars": 2.0743324329187707,
+        "netPnlDollars": 0.4197686280280588
+      },
+      {
+        "tradeNumber": 6,
+        "direction": "long",
+        "entryPrice": 51049.85023430306,
+        "exitPrice": 49788.19736910925,
+        "closedOrderQuantity": 0.004115821921584298,
+        "entryFeeDollars": 1.0505604634396992,
+        "exitFeeDollars": 1.0245967708397277,
+        "feesDollars": 2.075157234279427,
+        "rawPnlDollars": -5.192738519994336,
+        "netPnlDollars": -7.267895754273763
+      },
+      {
+        "tradeNumber": 7,
+        "direction": "long",
+        "entryPrice": 49108.99484563727,
+        "exitPrice": 49669.23922219883,
+        "closedOrderQuantity": 0.003053839601717325,
+        "entryFeeDollars": 0.7498549663006955,
+        "exitFeeDollars": 0.7584094486196109,
+        "feesDollars": 1.5082644149203064,
+        "rawPnlDollars": 1.7108964637831057,
+        "netPnlDollars": 0.20263204886279929
+      },
+      {
+        "tradeNumber": 8,
+        "direction": "short",
+        "entryPrice": 51956.114970674615,
+        "exitPrice": 51359.755618443676,
+        "closedOrderQuantity": 0.002947903751353918,
+        "entryFeeDollars": 0.7658081311391359,
+        "exitFeeDollars": 0.7570180812811529,
+        "feesDollars": 1.5228262124202887,
+        "rawPnlDollars": 1.7580099715965758,
+        "netPnlDollars": 0.2351837591762871
+      },
+      {
+        "tradeNumber": 9,
+        "direction": "long",
+        "entryPrice": 51910.06447041971,
+        "exitPrice": 51767.542686518675,
+        "closedOrderQuantity": 0.0013687492470403988,
+        "entryFeeDollars": 0.35525930828852775,
+        "exitFeeDollars": 0.3542839253665207,
+        "feesDollars": 0.7095432336550485,
+        "rawPnlDollars": -0.19507658440139822,
+        "netPnlDollars": -0.9046198180564466
+      },
+      {
+        "tradeNumber": 10,
+        "direction": "long",
+        "entryPrice": 49369.368823777426,
+        "exitPrice": 49995.71846204782,
+        "closedOrderQuantity": 0.00347102314588512,
+        "entryFeeDollars": 0.8568111094253533,
+        "exitFeeDollars": 0.8676814798846201,
+        "feesDollars": 1.7244925893099734,
+        "rawPnlDollars": 2.174074091853317,
+        "netPnlDollars": 0.4495815025433436
+      },
+      {
+        "tradeNumber": 11,
+        "direction": "long",
+        "entryPrice": 51694.86151275515,
+        "exitPrice": 52093.18492441591,
+        "closedOrderQuantity": 0.0036953145652307163,
+        "entryFeeDollars": 0.9551438734783444,
+        "exitFeeDollars": 0.9625035250022564,
+        "feesDollars": 1.9176473984806008,
+        "rawPnlDollars": 1.4719303047823835,
+        "netPnlDollars": -0.4457170936982173
+      },
+      {
+        "tradeNumber": 12,
+        "direction": "long",
+        "entryPrice": 51758.143819809906,
+        "exitPrice": 51094.160267342595,
+        "closedOrderQuantity": 0.00421796792315314,
+        "entryFeeDollars": 1.0915709519695258,
+        "exitFeeDollars": 1.0775676453404837,
+        "feesDollars": 2.1691385973100097,
+        "rawPnlDollars": -2.8006613258083872,
+        "netPnlDollars": -4.969799923118397
+      },
+      {
+        "tradeNumber": 13,
+        "direction": "long",
+        "entryPrice": 51392.435646825106,
+        "exitPrice": 50102.15104068148,
+        "closedOrderQuantity": 0.004085407240738008,
+        "entryFeeDollars": 1.049795143553507,
+        "exitFeeDollars": 1.0234384531907472,
+        "feesDollars": 2.073233596744254,
+        "rawPnlDollars": -5.271338072551968,
+        "netPnlDollars": -7.344571669296222
+      },
+      {
+        "tradeNumber": 14,
+        "direction": "long",
+        "entryPrice": 50806.2295753031,
+        "exitPrice": 49822.393370334474,
+        "closedOrderQuantity": 0.007905041611420447,
+        "entryFeeDollars": 2.0081267945607557,
+        "exitFeeDollars": 1.969240463865261,
+        "feesDollars": 3.9773672584260167,
+        "rawPnlDollars": -7.777266139098961,
+        "netPnlDollars": -11.754633397524977
+      },
+      {
+        "tradeNumber": 15,
+        "direction": "long",
+        "entryPrice": 49441.642205574615,
+        "exitPrice": 50010.080128195295,
+        "closedOrderQuantity": 0.002954257286169421,
+        "entryFeeDollars": 0.7303166586300017,
+        "exitFeeDollars": 0.7387132180031877,
+        "feesDollars": 1.4690298766331895,
+        "rawPnlDollars": 1.679311874637154,
+        "netPnlDollars": 0.21028199800396452
+      },
+      {
+        "tradeNumber": 16,
+        "direction": "long",
+        "entryPrice": 49480.05171443166,
+        "exitPrice": 50658.92774705913,
+        "closedOrderQuantity": 0.0047368133022979665,
+        "entryFeeDollars": 1.171888835796556,
+        "exitFeeDollars": 1.1998094141621063,
+        "feesDollars": 2.371698249958662,
+        "rawPnlDollars": 5.584115673110058,
+        "netPnlDollars": 3.212417423151396
+      },
+      {
+        "tradeNumber": 17,
+        "direction": "long",
+        "entryPrice": 51398.15647589749,
+        "exitPrice": 51932.30935216231,
+        "closedOrderQuantity": 0.0016143474056812437,
+        "entryFeeDollars": 0.41487240281831866,
+        "exitFeeDollars": 0.4191839443684951,
+        "feesDollars": 0.8340563471868138,
+        "rawPnlDollars": 0.8623083100352799,
+        "netPnlDollars": 0.028251962848466095
+      },
+      {
+        "tradeNumber": 18,
+        "direction": "long",
+        "entryPrice": 52199.78231807261,
+        "exitPrice": 51898.22554404143,
+        "closedOrderQuantity": 0.0037524092970557216,
+        "entryFeeDollars": 0.9793747423731027,
+        "exitFeeDollars": 0.973716920160779,
+        "feesDollars": 1.9530916625338817,
+        "rawPnlDollars": -1.1315644424647375,
+        "netPnlDollars": -3.0846561049986194
+      },
+      {
+        "tradeNumber": 19,
+        "direction": "long",
+        "entryPrice": 52347.759919345735,
+        "exitPrice": 50973.08729574568,
+        "closedOrderQuantity": 0.002240347888001337,
+        "entryFeeDollars": 0.5863859668845364,
+        "exitFeeDollars": 0.5709872423396581,
+        "feesDollars": 1.1573732092241946,
+        "rawPnlDollars": -3.079744908975638,
+        "netPnlDollars": -4.237118118199833
+      },
+      {
+        "tradeNumber": 20,
+        "direction": "long",
+        "entryPrice": 51674.25793920833,
+        "exitPrice": 50633.81077418495,
+        "closedOrderQuantity": 0.00683370167307022,
+        "entryFeeDollars": 1.7656323146691504,
+        "exitFeeDollars": 1.7300817870073433,
+        "feesDollars": 3.4957141016764934,
+        "rawPnlDollars": -7.110105532361407,
+        "netPnlDollars": -10.6058196340379
+      },
+      {
+        "tradeNumber": 21,
+        "direction": "short",
+        "entryPrice": 50308.89782402717,
+        "exitPrice": 49819.57977473349,
+        "closedOrderQuantity": 0.0025088601292429864,
+        "entryFeeDollars": 0.631089939484305,
+        "exitFeeDollars": 0.6249517867623456,
+        "feesDollars": 1.2560417262466506,
+        "rawPnlDollars": 1.2276305443918702,
+        "netPnlDollars": -0.02841118185478031
+      },
+      {
+        "tradeNumber": 22,
+        "direction": "short",
+        "entryPrice": 49584.4000011914,
+        "exitPrice": 50078.931173232144,
+        "closedOrderQuantity": 0.0064350653749717865,
+        "entryFeeDollars": 1.595394277932089,
+        "exitFeeDollars": 1.611305980042307,
+        "feesDollars": 3.206700257974396,
+        "rawPnlDollars": -3.1823404220435867,
+        "netPnlDollars": -6.389040680017983
+      },
+      {
+        "tradeNumber": 23,
+        "direction": "short",
+        "entryPrice": 50327.334529840344,
+        "exitPrice": 51056.50615900071,
+        "closedOrderQuantity": 0.0015664462032078858,
+        "entryFeeDollars": 0.3941753104592077,
+        "exitFeeDollars": 0.3998863511091335,
+        "feesDollars": 0.7940616615683411,
+        "rawPnlDollars": -1.142208129985164,
+        "netPnlDollars": -1.9362697915535052
+      },
+      {
+        "tradeNumber": 24,
+        "direction": "long",
+        "entryPrice": 51401.23944927898,
+        "exitPrice": 51960.585213820246,
+        "closedOrderQuantity": 0.002859888506845991,
+        "entryFeeDollars": 0.7350090696931586,
+        "exitFeeDollars": 0.7430074023099813,
+        "feesDollars": 1.47801647200314,
+        "rawPnlDollars": 1.599666523364544,
+        "netPnlDollars": 0.12165005136140405
+      },
+      {
+        "tradeNumber": 25,
+        "direction": "long",
+        "entryPrice": 52247.39522455378,
+        "exitPrice": 51824.437441152724,
+        "closedOrderQuantity": 0.004993953847032437,
+        "entryFeeDollars": 1.3046054018954225,
+        "exitFeeDollars": 1.2940442436476827,
+        "feesDollars": 2.598649645543105,
+        "rawPnlDollars": -2.1122316495480162,
+        "netPnlDollars": -4.710881295091122
+      },
+      {
+        "tradeNumber": 26,
+        "direction": "long",
+        "entryPrice": 52417.86484440781,
+        "exitPrice": 50850.28296030908,
+        "closedOrderQuantity": 0.002125585339854422,
+        "entryFeeDollars": 0.5570932252987187,
+        "exitFeeDollars": 0.5404330799394105,
+        "feesDollars": 1.0975263052381292,
+        "rawPnlDollars": -3.332029071861643,
+        "netPnlDollars": -4.429555377099772
+      },
+      {
+        "tradeNumber": 27,
+        "direction": "long",
+        "entryPrice": 51572.48699519238,
+        "exitPrice": 50518.865575642754,
+        "closedOrderQuantity": 0.009177167428855236,
+        "entryFeeDollars": 2.366446739386699,
+        "exitFeeDollars": 2.3181004385175235,
+        "feesDollars": 4.684547177904222,
+        "rawPnlDollars": -9.66926017383507,
+        "netPnlDollars": -14.353807351739292
+      },
+      {
+        "tradeNumber": 28,
+        "direction": "short",
+        "entryPrice": 49607.16800447703,
+        "exitPrice": 50102.66478662449,
+        "closedOrderQuantity": 0.003188685679456898,
+        "entryFeeDollars": 0.7909083310714415,
+        "exitFeeDollars": 0.7988082485386946,
+        "feesDollars": 1.589716579610136,
+        "rawPnlDollars": -1.579983493450569,
+        "netPnlDollars": -3.169700073060705
+      },
+      {
+        "tradeNumber": 29,
+        "direction": "short",
+        "entryPrice": 50337.24238116752,
+        "exitPrice": 51054.753338353716,
+        "closedOrderQuantity": 0.005168137874308416,
+        "entryFeeDollars": 1.300749044191773,
+        "exitFeeDollars": 1.3192900219570995,
+        "feesDollars": 2.6200390661488724,
+        "rawPnlDollars": -3.708195553065272,
+        "netPnlDollars": -6.328234619214145
+      },
+      {
+        "tradeNumber": 30,
+        "direction": "long",
+        "entryPrice": 51734.956152650666,
+        "exitPrice": 52236.204136522225,
+        "closedOrderQuantity": 0.00385388015566589,
+        "entryFeeDollars": 0.9969016043547267,
+        "exitFeeDollars": 1.0065603526452775,
+        "feesDollars": 2.0034619570000043,
+        "rawPnlDollars": 1.9317496581101374,
+        "netPnlDollars": -0.07171229888986685
+      },
+      {
+        "tradeNumber": 31,
+        "direction": "long",
+        "entryPrice": 52480.536892735916,
+        "exitPrice": 52021.86489623325,
+        "closedOrderQuantity": 0.0049280457829941815,
+        "entryFeeDollars": 1.2931324426175892,
+        "exitFeeDollars": 1.2818306596268767,
+        "feesDollars": 2.5749631022444657,
+        "rawPnlDollars": -2.2603565981424762,
+        "netPnlDollars": -4.8353197003869415
+      },
+      {
+        "tradeNumber": 32,
+        "direction": "long",
+        "entryPrice": 52601.87625695616,
+        "exitPrice": 51067.63420795595,
+        "closedOrderQuantity": 0.0022893008378364987,
+        "entryFeeDollars": 0.6021075969341078,
+        "exitFeeDollars": 0.584545888893007,
+        "feesDollars": 1.1866534858271147,
+        "rawPnlDollars": -3.5123416082201704,
+        "netPnlDollars": -4.6989950940472855
+      },
+      {
+        "tradeNumber": 33,
+        "direction": "long",
+        "entryPrice": 51782.234598063435,
+        "exitPrice": 50731.50810178142,
+        "closedOrderQuantity": 0.00882696400837324,
+        "entryFeeDollars": 2.2853996053512273,
+        "exitFeeDollars": 2.2390259805246,
+        "feesDollars": 4.524425585875827,
+        "rawPnlDollars": -9.274724965325436,
+        "netPnlDollars": -13.799150551201263
+      },
+      {
+        "tradeNumber": 34,
+        "direction": "short",
+        "entryPrice": 50416.181114146486,
+        "exitPrice": 49802.264456896206,
+        "closedOrderQuantity": 0.0025058031017161117,
+        "entryFeeDollars": 0.6316651150625476,
+        "exitFeeDollars": 0.6239733437428829,
+        "feesDollars": 1.2556384588054306,
+        "rawPnlDollars": 1.5383542639329384,
+        "netPnlDollars": 0.2827158051275078
+      },
+      {
+        "tradeNumber": 35,
+        "direction": "short",
+        "entryPrice": 50138.47120122969,
+        "exitPrice": 50131.76749201654,
+        "closedOrderQuantity": 0.004087132751961796,
+        "entryFeeDollars": 1.0246129388991958,
+        "exitFeeDollars": 1.0244759441517721,
+        "feesDollars": 2.0490888830509677,
+        "rawPnlDollars": 0.027398949484695175,
+        "netPnlDollars": -2.0216899335662726
+      },
+      {
+        "tradeNumber": 36,
+        "direction": "long",
+        "entryPrice": 50401.387603315954,
+        "exitPrice": 51002.308867935564,
+        "closedOrderQuantity": 0.0027478789402731133,
+        "entryFeeDollars": 0.6924845577784714,
+        "exitFeeDollars": 0.700740852217524,
+        "feesDollars": 1.3932254099959955,
+        "rawPnlDollars": 1.6512588878105137,
+        "netPnlDollars": 0.25803347781451813
+      },
+      {
+        "tradeNumber": 37,
+        "direction": "long",
+        "entryPrice": 52323.35466538491,
+        "exitPrice": 51936.718064894645,
+        "closedOrderQuantity": 0.007523090075240595,
+        "entryFeeDollars": 1.9681665509322546,
+        "exitFeeDollars": 1.9536230410728892,
+        "feesDollars": 3.921789592005144,
+        "rawPnlDollars": -2.9087019718730875,
+        "netPnlDollars": -6.8304915638782315
+      },
+      {
+        "tradeNumber": 38,
+        "direction": "long",
+        "entryPrice": 51673.04813682442,
+        "exitPrice": 50946.264888758735,
+        "closedOrderQuantity": 0.008786313987692855,
+        "entryFeeDollars": 2.270078128156533,
+        "exitFeeDollars": 2.238149399064031,
+        "feesDollars": 4.508227527220564,
+        "rawPnlDollars": -6.385745818500393,
+        "netPnlDollars": -10.893973345720957
+      },
+      {
+        "tradeNumber": 39,
+        "direction": "long",
+        "entryPrice": 51741.09845965018,
+        "exitPrice": 50622.42467554659,
+        "closedOrderQuantity": 0.0077968528039601,
+        "entryFeeDollars": 2.0170886430254957,
+        "exitFeeDollars": 1.9734779688739719,
+        "feesDollars": 3.9905666118994674,
+        "rawPnlDollars": -8.72213483030476,
+        "netPnlDollars": -12.712701442204228
+      },
+      {
+        "tradeNumber": 40,
+        "direction": "long",
+        "entryPrice": 51401.75087567482,
+        "exitPrice": 50331.02447874492,
+        "closedOrderQuantity": 0.005600650385041234,
+        "entryFeeDollars": 1.439416179168209,
+        "exitFeeDollars": 1.4094323581320125,
+        "feesDollars": 2.8488485373002215,
+        "rawPnlDollars": -5.996764207239268,
+        "netPnlDollars": -8.84561274453949
+      },
+      {
+        "tradeNumber": 41,
+        "direction": "short",
+        "entryPrice": 49905.24741880261,
+        "exitPrice": 50419.54013592634,
+        "closedOrderQuantity": 0.00632805499694858,
+        "entryFeeDollars": 1.5790157515125451,
+        "exitFeeDollars": 1.5952881145049909,
+        "feesDollars": 3.174303866017536,
+        "rawPnlDollars": -3.2544725984890914,
+        "netPnlDollars": -6.428776464506628
+      },
+      {
+        "tradeNumber": 42,
+        "direction": "short",
+        "entryPrice": 50669.44578628121,
+        "exitPrice": 51400.333567843794,
+        "closedOrderQuantity": 0.0014781405529047877,
+        "entryFeeDollars": 0.3744828130495644,
+        "exitFeeDollars": 0.37988458739731573,
+        "feesDollars": 0.7543674004468801,
+        "rawPnlDollars": -1.0803548695502687,
+        "netPnlDollars": -1.8347222699971488
+      },
+      {
+        "tradeNumber": 43,
+        "direction": "long",
+        "entryPrice": 51744.523794082335,
+        "exitPrice": 52300.1252245634,
+        "closedOrderQuantity": 0.002813557421106573,
+        "entryFeeDollars": 0.7279309446123301,
+        "exitFeeDollars": 0.7357470272518672,
+        "feesDollars": 1.4636779718641972,
+        "rawPnlDollars": 1.5632165279074337,
+        "netPnlDollars": 0.09953855604323647
+      },
+      {
+        "tradeNumber": 44,
+        "direction": "long",
+        "entryPrice": 52584.59269706521,
+        "exitPrice": 52139.13351576668,
+        "closedOrderQuantity": 0.004908482213897524,
+        "entryFeeDollars": 1.2905526898929511,
+        "exitFeeDollars": 1.2796200475508455,
+        "feesDollars": 2.5701727374437966,
+        "rawPnlDollars": -2.1865284684211557,
+        "netPnlDollars": -4.756701205864952
+      },
+      {
+        "tradeNumber": 45,
+        "direction": "long",
+        "entryPrice": 52751.90430102817,
+        "exitPrice": 51162.56410377416,
+        "closedOrderQuantity": 0.002094697278513503,
+        "entryFeeDollars": 0.5524963518788423,
+        "exitFeeDollars": 0.5358504189497418,
+        "feesDollars": 1.088346770828584,
+        "rawPnlDollars": -3.329186585820086,
+        "netPnlDollars": -4.41753335664867
+      },
+      {
+        "tradeNumber": 46,
+        "direction": "long",
+        "entryPrice": 51885.90089538733,
+        "exitPrice": 50831.96581209014,
+        "closedOrderQuantity": 0.009061054111533759,
+        "entryFeeDollars": 2.3507047781939123,
+        "exitFeeDollars": 2.302955964094914,
+        "feesDollars": 4.653660742288826,
+        "rawPnlDollars": -9.549762819799682,
+        "netPnlDollars": -14.203423562088508
+      },
+      {
+        "tradeNumber": 47,
+        "direction": "short",
+        "entryPrice": 49930.289484695655,
+        "exitPrice": 50207.73989724742,
+        "closedOrderQuantity": 0.0031353349266227196,
+        "entryFeeDollars": 0.782740902588747,
+        "exitFeeDollars": 0.7870904024331442,
+        "feesDollars": 1.569831305021891,
+        "rawPnlDollars": -0.8698999688794259,
+        "netPnlDollars": -2.439731273901317
+      },
+      {
+        "tradeNumber": 48,
+        "direction": "short",
+        "entryPrice": 50392.12637294482,
+        "exitPrice": 50729.549165955665,
+        "closedOrderQuantity": 0.0024659065365542515,
+        "entryFeeDollars": 0.6213113690695626,
+        "exitFeeDollars": 0.6254716344239017,
+        "feesDollars": 1.2467830034934644,
+        "rawPnlDollars": -0.8320530708678383,
+        "netPnlDollars": -2.078836074361303
+      },
+      {
+        "tradeNumber": 49,
+        "direction": "long",
+        "entryPrice": 52077.41018580391,
+        "exitPrice": 52573.9760705826,
+        "closedOrderQuantity": 0.0037926969076360964,
+        "entryFeeDollars": 0.9875691628469752,
+        "exitFeeDollars": 0.9969857823251637,
+        "feesDollars": 1.984554945172139,
+        "rawPnlDollars": 1.8833238956377227,
+        "netPnlDollars": -0.1012310495344162
+      }
+    ]
+  },
+  "limitation": "The one terminal diagnostic close is outside the 49 recorded close rows and their fee sum. No complete final-account fee reconciliation is claimed."
+}

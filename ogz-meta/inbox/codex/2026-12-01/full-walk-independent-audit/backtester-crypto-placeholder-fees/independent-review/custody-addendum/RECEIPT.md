@@ -1,0 +1,11 @@
+# Crypto fee review source-custody clarification
+
+The original replay predates the parent's learned-bank writes. The earlier coordination message's “12:14:02 UTC” was an incorrect epoch conversion, not the preserved run time. The original native report records **2026-12-01T10:54:02.348Z**. Its run identifier's epoch `1796122442344` converts to **10:54:02.344Z**. The completed launcher receipt, containing exit code zero, has mtime **10:54:02.561393Z**.
+
+The parent reports first writes to UnifiedPatternMemory, EnhancedPatternRecognition and TRAIDecisionModule at **10:57:55.754824Z**, **10:57:55.754526Z** and **10:57:55.754597Z**. Current nanosecond mtimes match that report. Even the earliest is more than 233 seconds after the completed launcher receipt. `scripts/test-isolated.py:47-55,79-90,104-110` copies source into the disposable workspace before launching the command. Those later host writes therefore could not enter the completed snapshot.
+
+These three files were clean in the initial Git state and are identical between the assigned base `1ae7abbb67e530be9ceedfe47da0f8ba7ebe22e6` and candidate `e4d3db99466122b3b9cbbe6d8ab1100c838440b4`. They were not explicitly restored or hashed within that earlier fixture; their custody is established by the source state and timing evidence just described. The original 21-file restoration receipt is unchanged.
+
+All 51 original artifacts still match the original freeze, SHA-256 `7dddd563e9f5e64c521a81b6b40356e35b6023e796cb5397490aae865d01c467`. No supplemental replay was run. The conclusion remains: no profile-specific defect demonstrated in the tested ordinary fee path; terminal-close fee/account reconciliation remains incomplete as documented in the original report. This addendum corrects the coordination timestamp and records source custody without changing the first conclusion or its evidence.
+
+One read-only display command initially requested the wrong JSON seal key (`artifacts` instead of `files`) and failed with `KeyError`; it made no write. The subsequent correct-key check verified every original hash and byte length. No host application/configuration/index/runtime write, provider call, commit or push occurred in this clarification.

@@ -1,0 +1,11 @@
+{
+  "baseCommit": "1ae7abbb67e530be9ceedfe47da0f8ba7ebe22e6",
+  "candidateTree": "e4d3db99466122b3b9cbbe6d8ab1100c838440b4",
+  "sourceSha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+  "authorization": "Trey 2026-12-01 authorized arbitrary temporary maker and taker rates while obtaining actual rates. This profile is crypto-only and explicitly selected by backtest descriptor.",
+  "ratesPercent": {
+    "maker": 0.5,
+    "taker": 0.5
+  },
+  "limits": "Equal assumed rates avoid claiming actual maker/taker liquidity classification. Existing profile slippage assumption remains 0.05%; actual venue costs unverified."
+}

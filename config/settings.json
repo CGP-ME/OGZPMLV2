@@ -1557,6 +1557,23 @@
           "fees.minOrderFee": 0,
           "fees.slippage": 0.0005
         }
+      },
+      "crypto_placeholder": {
+        "name": "crypto_placeholder",
+        "description": "Trey-authorized temporary crypto backtest assumption, 2026-12-01: 0.50% maker and 0.50% taker. Arbitrary rates pending operator account fees; not verified Kraken costs.",
+        "assetClasses": [
+          "crypto"
+        ],
+        "overrides": {
+          "fees.model": "percent",
+          "fees.makerFee": 0.005,
+          "fees.takerFee": 0.005,
+          "fees.totalRoundTrip": 0.01,
+          "fees.safetyBuffer": 0,
+          "fees.perShare": 0,
+          "fees.minOrderFee": 0,
+          "fees.slippage": 0.0005
+        }
       }
     }
   },
