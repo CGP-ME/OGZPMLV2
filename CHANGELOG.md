@@ -1,3 +1,9 @@
+## 2026-12-01 — Give backtest and frontend separate full-topic research seats
+
+Change: split the queued Stop 11 assignment into historical execution and application-surface seats, retaining shared ownership of the request/job/result boundary. Updated the requirements mapping and recorded the fresh exit seat's alignment-only status. This preserves complete topic coverage as Trey requested; it does not authorize a second production writer.
+
+Review and evidence: checked the assignment table against Stop 11's backtest and website/control scope and retained all four F-series evidence obligations. Also recorded the default-branch dependency alert counts returned by GitHub during the preceding push as an unverified external lead for the later dependency inventory. No applicability, current exploit, upgrade or repair is asserted. This prose-only coordination change received parent review and no Mercury call; no source/config/runtime change or new policy was made.
+
 ## 2026-12-01 — Deliver independent Stop 4 sizing and entry-contract research
 
 - Scope: Trey's authorized independent full-walk research. A fully aligned Astra Max reader examined sizing, capital reservations, entry eligibility, order units and submission end to end, with 33 complete implementation reads (31,523 lines), seven supporting range sets and three inventoried alternatives. Production code, configuration, runtime and real account/state data were not changed or accessed by the research probes.

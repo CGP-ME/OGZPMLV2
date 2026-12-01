@@ -17,20 +17,23 @@ The requested subscription reset is December 1 at 14:26 PST / 22:26 UTC. The fir
 
 Each topic is examined in full, including its own producers, callers, consumers, configuration, identity, error handling, recovery and displayed/recorded facts. Adjacent-topic boundaries must be followed far enough to verify the contract, and any unfinished dependency must be named.
 
-| Seat | Complete topic | Walk coverage | Initial state |
+| Seat | Complete topic | Walk coverage | Research state |
 | --- | --- | --- | --- |
 | Decisions | Signal generation, score meanings, confidence contributions, candidate-specific confluence, selection and rejection receipts | Stop 3 | Alignment dispatched |
 | Sizing | Capital and reservations, sizing, exposure limits, entry eligibility, quantity/units and order construction | Stop 4 | [Research complete; parent reviewed](sizing/PARENT-REVIEW.md). Original first pass and authority correction preserved. Stop 4 is not closed. |
 | Accounting | Order acknowledgements/fills, position creation, partial/final execution, fees, persistence and complete trade outcomes | Stops 5 and 7 | Alignment dispatched |
-| Exits | Strategy-owned position management, stop/target/trailing behavior, partials, manual flattening and per-trade changes | Stop 6 | Queued |
+| Exits | Strategy-owned position management, stop/target/trailing behavior, partials, manual flattening and per-trade changes | Stop 6 | Fresh Astra Max alignment dispatched; topic release pending parent verification |
 | Reconciliation | Broker truth, known/unknown exposure, account/mode authority, fault recovery/clearance, crashes and session switching | Stop 8 and recovery boundaries | Queued |
 | Learning | Pattern production/retrieval/outcomes, five bank categories, harvesting, PID and actual decision influence | Stop 9 | Queued |
 | TRAI | Context production, retrieval/tools, model path, decision correlation, learning and truthful explanations | Stop 10 | Queued |
-| Backtest and frontend | Historical execution parity, event time, execution assumptions, input/run/results and functioning public/authenticated surfaces | Stop 11 | Queued |
+| Backtest | Historical execution parity, event time, execution assumptions, input/run/results, job ownership and isolation | Stop 11 historical execution | Queued |
+| Frontend | Main website, dashboard, command center, authentication/settings, controls, backtest UI and truthful public surfaces | Stop 11 application surfaces | Queued |
 | Boot and configuration | Startup/process ownership, canonical configuration provenance, settings activation, profile/scope and paper-on-boot | Stop 1 | Queued |
 | Market data | Broker-native timeframe intake, symbol/scope, history/live ownership, timing/completeness, recovery and dashboard delivery | Stop 2 | Queued |
 
 Three fresh agents can work concurrently alongside the parent. Queued topics receive fresh independent seats as slots become available. Required alignment is completed before each topic is released. A subsequent evidence challenge may reuse an aligned seat after the independent report is fixed in the record.
+
+Backtesting and application surfaces have separate seats because each needs an entire-topic trace. Both must follow their shared request/job/result boundary; assignment separation is not permission to omit a consumer. The December 1 research push also returned GitHub's default-branch dependency alert count (110: one critical, 37 high, 62 moderate, ten low). That is an external lead, not verified applicability to this branch or evidence that this research introduced a vulnerability. The frontend/boot dependency inventory should establish actual versions, runtime use and reachability before proposing changes. No automatic dependency upgrade is authorized.
 
 ## Research deliverables
 
