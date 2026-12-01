@@ -1,0 +1,80 @@
+run-empire-v2.js:1066:    // DynamicPositionSizer NOT WIRED - needs tuning. Using inline confidence multiplier.
+run-empire-v2.js:1067:    // See core/DynamicPositionSizer.js for the module (curves need calibration).
+run-empire-v2.js:1358:      // DynamicPositionSizer NOT WIRED - using inline confidence multiplier
+run-empire-v2.js:1466:      // DynamicPositionSizer NOT WIRED - stats printing disabled
+trai_brain/inference.py:3:import torch
+trai_brain/inference.py:16:        device = "cuda" if torch.cuda.is_available() else "cpu"
+trai_brain/inference.py:22:            torch_dtype=torch.float16,
+trai_brain/inference_server.py:10:import torch
+trai_brain/inference_server.py:80:        if not torch.cuda.is_available():
+trai_brain/inference_server.py:85:            print(f"⚡ GPU: {torch.cuda.get_device_name(0)}", file=sys.stderr)
+trai_brain/inference_server.py:86:            print(f"💾 GPU Memory: {torch.cuda.get_device_properties(0).total_memory / 1e9:.1f} GB", file=sys.stderr)
+trai_brain/inference_server.py:96:            torch_dtype=torch.float16,  # Half precision for speed
+trai_brain/inference_server.py:116:            with torch.no_grad():
+trai_brain/inference_server.py:140:            with torch.no_grad():
+core/AtomicWrite.js:14: *   PatternMemoryBank, KillSwitch, etc.
+core/TradeJournalBridge.js:706:    const result = bundle.replay.capturePostExitCandle(candle, scope);
+core/TradeJournalBridge.js:774:        replayEntry = bundle.replay.captureEntry(entry.orderId, {
+core/TradeJournalBridge.js:1103:          const replayResult = bundle.replay.captureExitResult(data.orderId, {
+core/TradeReplayCapture.js:135:  captureEntry(orderId, entryData, priceHistory, scope = null) {
+core/TradeReplayCapture.js:217:  captureExitResult(orderId, exitData, priceHistory, scope = null) {
+core/TradeReplayCapture.js:352:  capturePostExitCandle(candle, scope = null) {
+core/trai_core.js:36: *   - UnifiedPatternMemory from core/ (replaces old PatternMemoryBank)
+core/trai_core.js:741:  // same PatternMemoryBank store, so partial fabrication on either side poisons
+core/trai_core.js:820:      // hashed into PatternMemoryBank — those upstream fields don't pollute it.
+core/DynamicPositionSizer.js:2: * DynamicPositionSizer.js — Intelligent Position Sizing Engine
+core/DynamicPositionSizer.js:23: *   const sizer = new DynamicPositionSizer();
+core/DynamicPositionSizer.js:38: * @module core/DynamicPositionSizer
+core/DynamicPositionSizer.js:52:class DynamicPositionSizer {
+core/DynamicPositionSizer.js:121:    console.log(`[DynamicPositionSizer] Initialized — base=${(this.basePositionPercent * 100).toFixed(1)}%, max=${(this.maxPositionPercent * 100).toFixed(1)}%`);
+core/DynamicPositionSizer.js:132:    console.log('[DynamicPositionSizer] Pattern memory connected');
+core/DynamicPositionSizer.js:387:module.exports = DynamicPositionSizer;
+core/BacktestRunner.js:543:      // DynamicPositionSizer NOT WIRED - stats printing disabled
+core/PIDController.js:2: * PIDController.js — Adaptive Parameter Optimization
+core/PIDController.js:22: * @module core/PIDController
+core/PIDController.js:124:class PIDController {
+core/PIDController.js:365:function getPIDController() {
+core/PIDController.js:367:    instance = new PIDController();
+core/PIDController.js:372:function resetPIDController() {
+core/PIDController.js:378:module.exports = { PIDController, PIDLoop, getPIDController, resetPIDController };
+core/PatternQualityScoring.js:7:class PatternQualityScoring {
+core/PatternQualityScoring.js:209:module.exports = PatternQualityScoring;
+core/PatternMemoryBank.js:2: * @fileoverview PatternMemoryBank - TRAI Pattern Learning & Memory System
+core/PatternMemoryBank.js:9: * PatternMemoryBank is the "long-term memory" of TRAI. It stores patterns seen
+core/PatternMemoryBank.js:33: * @module core/PatternMemoryBank
+core/PatternMemoryBank.js:40: * const PatternMemoryBank = require('./core/PatternMemoryBank');
+core/PatternMemoryBank.js:41: * const memory = new PatternMemoryBank({ featureFlags });
+core/PatternMemoryBank.js:106:        throw new Error(`[PatternMemoryBank] patternMemory.bank.${key} must be a finite number`);
+core/PatternMemoryBank.js:109:        throw new Error(`[PatternMemoryBank] patternMemory.bank.${key} must be an integer`);
+core/PatternMemoryBank.js:112:        throw new Error(`[PatternMemoryBank] patternMemory.bank.${key} must be >= ${rule.min}`);
+core/PatternMemoryBank.js:115:        throw new Error(`[PatternMemoryBank] patternMemory.bank.${key} must be <= ${rule.max}`);
+core/PatternMemoryBank.js:128:        throw new Error('[PatternMemoryBank] ConfigLoader.patternMemory is required');
+core/PatternMemoryBank.js:131:        throw new Error('[PatternMemoryBank] ConfigLoader.patternMemory.bank is required');
+core/PatternMemoryBank.js:171:        throw new Error('[PatternMemoryBank] paths.dataDir must be a non-empty string');
+core/PatternMemoryBank.js:177:class PatternMemoryBank {
+core/PatternMemoryBank.js:186:        const constructorScope = normalizePatternScope(config, 'PatternMemoryBank.constructor');
+core/PatternMemoryBank.js:218:            this.dbPath = assertJsonPathInsideRoot(`${basePath}.${mode}${scopeSuffix}.json`, dataDir, 'PatternMemoryBank.dbPath');
+core/PatternMemoryBank.js:219:            this.backupPath = assertJsonPathInsideRoot(`${basePath}.${mode}${scopeSuffix}.backup.json`, dataDir, 'PatternMemoryBank.backupPath');
+core/PatternMemoryBank.js:221:            this.dbPath = assertJsonPathInsideRoot(memoryFile, dataDir, 'PatternMemoryBank.memoryFile');
+core/PatternMemoryBank.js:222:            this.backupPath = assertJsonPathInsideRoot(memoryFile.replace(/\.json$/, '.backup.json'), dataDir, 'PatternMemoryBank.backupPath');
+core/PatternMemoryBank.js:256:        throw new Error('PatternMemoryBank.memory is read-only; use importMemory() for validated replacements');
+core/PatternMemoryBank.js:383:                throw new Error(`PatternMemoryBank.validateMemoryStructure pattern ${hash} missing immutable scope field(s): ${missingFields.join(', ')}`);
+core/PatternMemoryBank.js:393:                throw new Error(`PatternMemoryBank.validateMemoryStructure pattern ${hash} mismatched immutable scope field(s): ${mismatches.join(', ')}`);
+core/PatternMemoryBank.js:397:                throw new Error(`PatternMemoryBank.validateMemoryStructure pattern ${hash} invalid status: ${record.status}`);
+core/PatternMemoryBank.js:400:                throw new Error(`PatternMemoryBank.validateMemoryStructure pattern ${hash} missing valid name`);
+core/PatternMemoryBank.js:403:                throw new Error(`PatternMemoryBank.validateMemoryStructure pattern ${hash} missing valid data`);
+core/PatternMemoryBank.js:408:                    throw new Error(`PatternMemoryBank.validateMemoryStructure pattern ${hash} invalid nonnegative integer field: ${field}`);
+core/PatternMemoryBank.js:412:                throw new Error(`PatternMemoryBank.validateMemoryStructure pattern ${hash} inconsistent outcome counters`);
+core/PatternMemoryBank.js:417:                    throw new Error(`PatternMemoryBank.validateMemoryStructure pattern ${hash} invalid finite numeric field: ${field}`);
+core/PatternMemoryBank.js:567:            // Ground truth for PatternMemoryBank learning evaluation
+core/PatternMemoryBank.js:789:            const scope = normalizePatternScope(trade, 'PatternMemoryBank.extractPattern');
+core/PatternMemoryBank.js:804:            // wrote 'unknown' / phantom buckets that poisoned PatternMemoryBank
+core/PatternMemoryBank.js:1180:module.exports = PatternMemoryBank;
+core/OrderExecutor.js:3241:    // NOTE: DynamicPositionSizer.js exists in core/ but is NOT WIRED - needs tuning first
+core/OrderExecutor.js:4268:            const exitTracking = this.ctx.patternExitModel.startTracking({
+core/OrderExecutor.js:4535:            const exitTracking = this.ctx.patternExitModel.startTracking({
+core/OrderExecutor.js:5167:            // 5. TRAI learning — feed PatternMemoryBank for promotion/quarantine
+core/OrderExecutor.js:5168:            // FIX 2026-02-14: Pass complete trade object matching PatternMemoryBank schema
+core/OrderExecutor.js:5226:            this.ctx.patternExitModel.stopTracking({
+core/OrderExecutor.js:5754:          if (this.ctx.patternExitModel && typeof this.ctx.patternExitModel.stopTracking === 'function') {
+core/OrderExecutor.js:5755:            this.ctx.patternExitModel.stopTracking({

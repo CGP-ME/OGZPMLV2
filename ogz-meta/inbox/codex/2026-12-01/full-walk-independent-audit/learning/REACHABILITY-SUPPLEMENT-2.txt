@@ -1,0 +1,8 @@
+core/PIDController.js:367:    instance = new PIDController();
+core/PerformanceDashboardIntegration.js:19:class PerformanceDashboardIntegration extends EventEmitter {
+core/PerformanceDashboardIntegration.js:32:        `[PerformanceDashboardIntegration] Profile tracking is disabled: ${RUNTIME_PROFILE_DISABLED_REASON}`
+core/PerformanceDashboardIntegration.js:43:    this.validator = new PerformanceValidator();
+core/PerformanceDashboardIntegration.js:200:      `[PerformanceDashboardIntegration] Runtime profile switch rejected for '${requestedProfile}': ${RUNTIME_PROFILE_DISABLED_REASON}`
+core/PerformanceDashboardIntegration.js:205:module.exports = PerformanceDashboardIntegration;
+core/DynamicPositionSizer.js:23: *   const sizer = new DynamicPositionSizer();
+core/PatternMemoryBank.js:41: * const memory = new PatternMemoryBank({ featureFlags });

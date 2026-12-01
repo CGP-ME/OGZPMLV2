@@ -1,0 +1,931 @@
+diff --git a/config/internals.json b/config/internals.json
+index 3b23b6fa..3170279c 100644
+--- a/config/internals.json
++++ b/config/internals.json
+@@ -36,5 +36,162 @@
+-      "roundNumberIncrements": [
+-        1000,
+-        5000,
+-        10000
+-      ]
++      "roundNumberIncrements": [1000, 5000, 10000]
++    }
++  },
++  "strategies": {
++    "SmartMoneySweep": {
++      "minimumVpRthFraction": 0.5,
++      "initiativeProgressVolumeRatio": 0.8,
++      "cvdProgressSlopeRatio": 0.3,
++      "partialIvbScore": 10,
++      "partialProfileScore": 10,
++      "partialAbsorptionScore": 20,
++      "partialInitiativeScore": 20,
++      "nearVaPercent": 0.5,
++      "partialVaScore": 15,
++      "partialCvdScore": 15,
++      "partialExhaustionScore": 10,
++      "tpHighConditions": 3,
++      "tpMidConditions": 2
++    },
++    "MADynamicSR": {
++      "historyPadding": 20,
++      "maxSwings": 50,
++      "maxSrLevels": 20,
++      "missingAtrPriceFraction": 0.01,
++      "hammerLongWickRatio": 2,
++      "hammerShortWickRatio": 0.5,
++      "strongBodyFraction": 0.6,
++      "strongBodyStrengthScale": 0.8
++    },
++    "LiquiditySweep": {
++      "oppositeWickRatio": 1.5,
++      "rrHigh": 2.0,
++      "rrMid": 1.5,
++      "rrLow": 1.0,
++      "rrHighBonus": 0.1,
++      "rrMidBonus": 0.05,
++      "rrLowPenalty": 0.1
++    },
++    "OpeningRangeBreakout": {
++      "confidence": {
++        "base": 0.5,
++        "gapLow": 0.3,
++        "gapMiddle": 1.0,
++        "gapHigh": 1.5,
++        "cleanBonus": 0.15,
++        "largeBonus": 0.1,
++        "cap": 0.85
++      }
++    },
++    "EMASMACrossover": {
++      "pairWeights": {"ema9_20": 1.0, "ema20_50": 1.2, "ema50_200": 1.5, "sma20_50": 1.0, "sma50_200": 1.4}
++    },
++    "DonchianBreakout": {
++      "confidence": {
++        "base": 0.55,
++        "extensionCap": 0.3,
++        "extensionScale": 0.15
++      }
++    }
++  },
++  "volumeProfile": {
++    "minimumCandles": 20,
++    "lvnNeighborVolumeRatio": 0.6
++  },
++  "fibonacci": {
++    "swingConfirmBarsBefore": 5,
++    "swingConfirmEndOffset": 6
++  },
++  "patternExit": {
++    "tracking": {
++      "targetFallback": 0.015,
++      "averageGainFallback": 0.01,
++      "targetWinRateFallback": 0.5,
++      "targetMin": 0.005,
++      "targetMax": 0.05,
++      "stopFallback": 0.02,
++      "drawdownFallback": 0.015,
++      "stopWinRateFallback": 0.5,
++      "drawdownBuffer": 1.2,
++      "stopMin": 0.01,
++      "stopMax": 0.05
++    }
++  },
++  "candlePatterns": {
++    "history": {
++      "minimumCandles": 5,
++      "structureMinimum": 20,
++      "structureLookback": 30,
++      "continuationMinimum": 15,
++      "continuationLookback": 20
++    },
++    "single": {
++      "hammerLongWick": 2,
++      "hammerShortWick": 0.5,
++      "minimumBody": 0.05,
++      "trendBonus": 0.15,
++      "hammerRsi": 35,
++      "shootingRsi": 65,
++      "rsiBonus": 0.1,
++      "baseConfidence": 0.55,
++      "wickConfidenceScale": 0.2,
++      "confidenceCap": 0.95,
++      "dojiBodyRatio": 0.1,
++      "dojiConfidence": 0.4
++    },
++    "engulfing": {
++      "bodyRatio": 1.2,
++      "trendBonus": 0.15,
++      "baseConfidence": 0.5,
++      "ratioScale": 0.1,
++      "ratioBonusCap": 0.25,
++      "confidenceCap": 0.92
++    },
++    "star": {
++      "middleBodyRatio": 0.4,
++      "lastBodyRatio": 0.5,
++      "baseConfidence": 0.6,
++      "bodyConfidenceScale": 0.15,
++      "confidenceCap": 0.88
++    },
++    "double": {
++      "priceTolerance": 0.02,
++      "minimumSeparation": 5,
++      "minimumNeckline": 0.03,
++      "recoveryFraction": 0.3,
++      "baseConfidence": 0.55,
++      "necklineConfidenceScale": 0.3,
++      "confidenceCap": 0.85
++    },
++    "triangle": {
++      "flatLookback": 10,
++      "flatRange": 0.01,
++      "risingLowMultiplier": 1.005,
++      "fallingHighMultiplier": 0.995,
++      "baseConfidence": 0.5,
++      "slopeScale": 10,
++      "flatnessScale": 20,
++      "confidenceCap": 0.85
++    },
++    "headShoulders": {
++      "shoulderDifferenceMax": 0.03,
++      "headProminenceMin": 0.005,
++      "baseConfidence": 0.55,
++      "shoulderScale": 0.15,
++      "headScale": 5,
++      "confidenceCap": 0.88
++    },
++    "flag": {
++      "poleFraction": 0.4,
++      "poleMin": 0.01,
++      "flagPoleRatioMax": 0.5,
++      "flagPriceRatioMax": 0.015,
++      "baseConfidence": 0.5,
++      "compressionScale": 0.25,
++      "confidenceCap": 0.82
++    },
++    "wedge": {
++      "edgeWindow": 5,
++      "compressionRatioMax": 0.7,
++      "baseConfidence": 0.45,
++      "compressionScale": 0.4,
++      "confidenceCap": 0.8
+@@ -70 +227 @@
+-      "pnlToleranceNotionalRelative": 1e-06,
++      "pnlToleranceNotionalRelative": 0.000001,
+@@ -72 +229 @@
+-      "notionalToleranceRelative": 1e-06,
++      "notionalToleranceRelative": 0.000001,
+@@ -1011 +1168 @@
+-        "stopMarkerSymbol": "━",
++        "stopMarkerSymbol": "\u2501",
+@@ -1028,12 +1184,0 @@
+-    "candleProcessorPolicy": {
+-      "renderRequestMaxPoints": 200,
+-      "statusTextLimit": 80,
+-      "redactedStatusTextLimit": 80,
+-      "warmupLogCandleCount": 20,
+-      "legacyHistoryLimit": 250,
+-      "saveEveryCandles": 5,
+-      "expectedCloseSlopMinutes": 30,
+-      "expectedNextOpenHour": 10,
+-      "dashboardCandleSliceStart": -50,
+-      "minimumIntegerEpochMs": 1000000000000
+-    },
+@@ -1054,0 +1200,12 @@
++    },
++    "candleProcessorPolicy": {
++      "renderRequestMaxPoints": 200,
++      "statusTextLimit": 80,
++      "redactedStatusTextLimit": 80,
++      "warmupLogCandleCount": 20,
++      "legacyHistoryLimit": 250,
++      "saveEveryCandles": 5,
++      "expectedCloseSlopMinutes": 30,
++      "expectedNextOpenHour": 10,
++      "dashboardCandleSliceStart": -50,
++      "minimumIntegerEpochMs": 1000000000000
+@@ -1063,9 +1219,0 @@
+-    "maxCandlesByTimeframe": {
+-      "1m": 1440,
+-      "5m": 576,
+-      "15m": 384,
+-      "30m": 336,
+-      "1h": 720,
+-      "4h": 360,
+-      "1d": 365
+-    },
+@@ -1088,0 +1237,9 @@
++    },
++    "maxCandlesByTimeframe": {
++      "1m": 1440,
++      "5m": 576,
++      "15m": 384,
++      "30m": 336,
++      "1h": 720,
++      "4h": 360,
++      "1d": 365
+@@ -1101,2 +1258,2 @@
+-      "fillNotionalRelativeTolerance": 1e-06,
+-      "fillQuantityTolerance": 1e-09
++      "fillNotionalRelativeTolerance": 0.000001,
++      "fillQuantityTolerance": 1e-9
+@@ -1156,0 +1314,6 @@
++    "krakenDepthHelper": {
++      "wallMinUsd": 2000000,
++      "liveDepthThreshold": 10,
++      "maxWalls": 15,
++      "maxDepthLevels": 25
++    },
+@@ -1211,6 +1373,0 @@
+-    },
+-    "krakenDepthHelper": {
+-      "wallMinUsd": 2000000,
+-      "liveDepthThreshold": 10,
+-      "maxWalls": 15,
+-      "maxDepthLevels": 25
+@@ -1248 +1404,0 @@
+-    "saveInBacktest": false,
+@@ -1261 +1417,2 @@
+-    }
++    },
++    "saveInBacktest": false
+@@ -2626,0 +2784,8 @@
++    "checkoutPolicy": {
++      "paymentMethodTypes": [
++        "card"
++      ],
++      "mode": "subscription",
++      "quantity": 1,
++      "allowPromotionCodes": true
++    },
+@@ -2641,8 +2805,0 @@
+-    },
+-    "checkoutPolicy": {
+-      "paymentMethodTypes": [
+-        "card"
+-      ],
+-      "mode": "subscription",
+-      "quantity": 1,
+-      "allowPromotionCodes": true
+@@ -2675,214 +2832,5 @@
+-  "strategies": {
+-    "DonchianBreakout": {
+-      "confidence": {
+-        "base": 0.55,
+-        "extensionCap": 0.3,
+-        "extensionScale": 0.15
+-      }
+-    },
+-    "EMASMACrossover": {
+-      "pairWeights": {
+-        "ema9_20": 1.0,
+-        "ema20_50": 1.2,
+-        "ema50_200": 1.5,
+-        "sma20_50": 1.0,
+-        "sma50_200": 1.4
+-      }
+-    },
+-    "LiquiditySweep": {
+-      "oppositeWickRatio": 1.5,
+-      "rrHigh": 2.0,
+-      "rrMid": 1.5,
+-      "rrLow": 1.0,
+-      "rrHighBonus": 0.1,
+-      "rrMidBonus": 0.05,
+-      "rrLowPenalty": 0.1
+-    },
+-    "OpeningRangeBreakout": {
+-      "confidence": {
+-        "base": 0.5,
+-        "gapLow": 0.3,
+-        "gapMiddle": 1.0,
+-        "gapHigh": 1.5,
+-        "cleanBonus": 0.15,
+-        "largeBonus": 0.1,
+-        "cap": 0.85
+-      }
+-    },
+-    "MADynamicSR": {
+-      "historyPadding": 20,
+-      "maxSwings": 50,
+-      "maxSrLevels": 20,
+-      "missingAtrPriceFraction": 0.01,
+-      "hammerLongWickRatio": 2,
+-      "hammerShortWickRatio": 0.5,
+-      "strongBodyFraction": 0.6,
+-      "strongBodyStrengthScale": 0.8
+-    },
+-    "SmartMoneySweep": {
+-      "minimumVpRthFraction": 0.5,
+-      "initiativeProgressVolumeRatio": 0.8,
+-      "cvdProgressSlopeRatio": 0.3,
+-      "partialIvbScore": 10,
+-      "partialProfileScore": 10,
+-      "partialAbsorptionScore": 20,
+-      "partialInitiativeScore": 20,
+-      "nearVaPercent": 0.5,
+-      "partialVaScore": 15,
+-      "partialCvdScore": 15,
+-      "partialExhaustionScore": 10,
+-      "tpHighConditions": 3,
+-      "tpMidConditions": 2
+-    }
+-  },
+-  "volumeProfile": {
+-    "minimumCandles": 20,
+-    "lvnNeighborVolumeRatio": 0.6
+-  },
+-  "fibonacci": {
+-    "swingConfirmBarsBefore": 5,
+-    "swingConfirmEndOffset": 6
+-  },
+-  "patternExit": {
+-    "tracking": {
+-      "targetFallback": 0.015,
+-      "averageGainFallback": 0.01,
+-      "targetWinRateFallback": 0.5,
+-      "targetMin": 0.005,
+-      "targetMax": 0.05,
+-      "stopFallback": 0.02,
+-      "drawdownFallback": 0.015,
+-      "stopWinRateFallback": 0.5,
+-      "drawdownBuffer": 1.2,
+-      "stopMin": 0.01,
+-      "stopMax": 0.05
+-    }
+-  },
+-  "candlePatterns": {
+-    "history": {
+-      "minimumCandles": 5,
+-      "structureMinimum": 20,
+-      "structureLookback": 30,
+-      "continuationMinimum": 15,
+-      "continuationLookback": 20
+-    },
+-    "single": {
+-      "hammerLongWick": 2,
+-      "hammerShortWick": 0.5,
+-      "minimumBody": 0.05,
+-      "trendBonus": 0.15,
+-      "hammerRsi": 35,
+-      "shootingRsi": 65,
+-      "rsiBonus": 0.1,
+-      "baseConfidence": 0.55,
+-      "wickConfidenceScale": 0.2,
+-      "confidenceCap": 0.95,
+-      "dojiBodyRatio": 0.1,
+-      "dojiConfidence": 0.4
+-    },
+-    "engulfing": {
+-      "bodyRatio": 1.2,
+-      "trendBonus": 0.15,
+-      "baseConfidence": 0.5,
+-      "ratioScale": 0.1,
+-      "ratioBonusCap": 0.25,
+-      "confidenceCap": 0.92
+-    },
+-    "star": {
+-      "middleBodyRatio": 0.4,
+-      "lastBodyRatio": 0.5,
+-      "baseConfidence": 0.6,
+-      "bodyConfidenceScale": 0.15,
+-      "confidenceCap": 0.88
+-    },
+-    "double": {
+-      "priceTolerance": 0.02,
+-      "minimumSeparation": 5,
+-      "minimumNeckline": 0.03,
+-      "recoveryFraction": 0.3,
+-      "baseConfidence": 0.55,
+-      "necklineConfidenceScale": 0.3,
+-      "confidenceCap": 0.85
+-    },
+-    "triangle": {
+-      "flatLookback": 10,
+-      "flatRange": 0.01,
+-      "risingLowMultiplier": 1.005,
+-      "fallingHighMultiplier": 0.995,
+-      "baseConfidence": 0.5,
+-      "slopeScale": 10,
+-      "flatnessScale": 20,
+-      "confidenceCap": 0.85
+-    },
+-    "headShoulders": {
+-      "shoulderDifferenceMax": 0.03,
+-      "headProminenceMin": 0.005,
+-      "baseConfidence": 0.55,
+-      "shoulderScale": 0.15,
+-      "headScale": 5,
+-      "confidenceCap": 0.88
+-    },
+-    "flag": {
+-      "poleFraction": 0.4,
+-      "poleMin": 0.01,
+-      "flagPoleRatioMax": 0.5,
+-      "flagPriceRatioMax": 0.015,
+-      "baseConfidence": 0.5,
+-      "compressionScale": 0.25,
+-      "confidenceCap": 0.82
+-    },
+-    "wedge": {
+-      "edgeWindow": 5,
+-      "compressionRatioMax": 0.7,
+-      "baseConfidence": 0.45,
+-      "compressionScale": 0.4,
+-      "confidenceCap": 0.8
+-    }
+-  },
+-  "executionPolicy": {
+-    "orderExecutor": {
+-      "traiDecisionMaximumAgeMs": 60000,
+-      "patternFeatureMaximumLength": 50,
+-      "acceptedQuantityRelativeTolerance": 1e-08,
+-      "acceptedQuantityAbsoluteTolerance": 1e-12,
+-      "fullExitQuantityTolerance": 1e-09,
+-      "matchingPositionMinimumSize": 1e-09,
+-      "exitIntentTimeoutMultiplier": 3,
+-      "brokerRequestDeadlineMs": 15000,
+-      "scaleInAggregateRiskToleranceUsd": 1e-09,
+-      "patternHealthEveryExits": 10,
+-      "brokerResultPreviewLength": 500,
+-      "fillLifecycleQuantityTolerance": 1e-09
+-    }
+-  },
+-  "transport": {
+-    "resilientWebSocket": {
+-      "backoffMultiplier": 2,
+-      "watchdogMinPollMs": 1000,
+-      "watchdogPollDivisor": 2
+-    },
+-    "dashboardClient": {
+-      "reconnectDelayMs": 2000,
+-      "pingIntervalMs": 15000,
+-      "pongTimeoutMs": 30000,
+-      "dataTimeoutMs": 60000,
+-      "watchdogPollMs": 30000,
+-      "botStateIntervalMs": 60000,
+-      "queryLogMaxChars": 50
+-    }
+-  },
+-  "runner": {
+-    "startup": {
+-      "liveCountdownSteps": 10,
+-      "liveCountdownSleepSeconds": 1
+-    },
+-    "dashboard": {
+-      "initialTimeframe": "1m",
+-      "historicalRequestDefaultLimit": 200,
+-      "learningActiveCountThreshold": 100,
+-      "bullishSentimentThreshold": 60,
+-      "bearishSentimentThreshold": 60
+-    },
+-    "diagnostics": {
+-      "warmupLogCandleCount": 3
+-    }
++  "telemetry": {
++    "enabled": true,
++    "logToConsole": false,
++    "logFile": "logs/telemetry.jsonl",
++    "metricsFile": "logs/metrics.json"
+@@ -2943,5 +2891,47 @@
+-  "telemetry": {
+-    "enabled": true,
+-    "logToConsole": false,
+-    "logFile": "logs/telemetry.jsonl",
+-    "metricsFile": "logs/metrics.json"
++  "runner": {
++    "startup": {
++      "liveCountdownSteps": 10,
++      "liveCountdownSleepSeconds": 1
++    },
++    "dashboard": {
++      "initialTimeframe": "1m",
++      "historicalRequestDefaultLimit": 200,
++      "learningActiveCountThreshold": 100,
++      "bullishSentimentThreshold": 60,
++      "bearishSentimentThreshold": 60
++    },
++    "diagnostics": {
++      "warmupLogCandleCount": 3
++    }
++  },
++  "transport": {
++    "dashboardClient": {
++      "reconnectDelayMs": 2000,
++      "pingIntervalMs": 15000,
++      "pongTimeoutMs": 30000,
++      "dataTimeoutMs": 60000,
++      "watchdogPollMs": 30000,
++      "botStateIntervalMs": 60000,
++      "queryLogMaxChars": 50
++    },
++    "resilientWebSocket": {
++      "backoffMultiplier": 2,
++      "watchdogMinPollMs": 1000,
++      "watchdogPollDivisor": 2
++    }
++  },
++  "executionPolicy": {
++    "orderExecutor": {
++      "traiDecisionMaximumAgeMs": 60000,
++      "patternFeatureMaximumLength": 50,
++      "acceptedQuantityRelativeTolerance": 1e-8,
++      "acceptedQuantityAbsoluteTolerance": 1e-12,
++      "fullExitQuantityTolerance": 1e-9,
++      "matchingPositionMinimumSize": 1e-9,
++      "exitIntentTimeoutMultiplier": 3,
++      "brokerRequestDeadlineMs": 15000,
++      "scaleInAggregateRiskToleranceUsd": 1e-9,
++      "patternHealthEveryExits": 10,
++      "brokerResultPreviewLength": 500,
++      "fillLifecycleQuantityTolerance": 1e-9
++    }
+diff --git a/config/settings.json b/config/settings.json
+index 937df125..210b9c51 100644
+--- a/config/settings.json
++++ b/config/settings.json
+@@ -1572,0 +1573 @@
++    "querySimilarityThreshold": 0.8,
+@@ -1586,2 +1587 @@
+-    },
+-    "querySimilarityThreshold": 0.8
++    }
+@@ -1591,0 +1592 @@
++    "maxTotalExposure": 0.25,
+@@ -1859,3 +1860 @@
+-      "invalidationConditions": [
+-        "liquidity_absorbed"
+-      ],
++      "invalidationConditions": [],
+@@ -1943,3 +1942 @@
+-      "invalidationConditions": [
+-        "break_retest_invalidated"
+-      ],
++      "invalidationConditions": [],
+@@ -2113,3 +2110 @@
+-      "invalidationConditions": [
+-        "sr_break"
+-      ],
++      "invalidationConditions": [],
+@@ -2197,3 +2192 @@
+-      "invalidationConditions": [
+-        "pattern_invalidated"
+-      ]
++      "invalidationConditions": []
+@@ -2444,4 +2437 @@
+-      "invalidationConditions": [
+-        "fvg_filled",
+-        "or_break_reversal"
+-      ],
++      "invalidationConditions": [],
+@@ -2530,3 +2520 @@
+-      "invalidationConditions": [
+-        "sweep_absorbed"
+-      ]
++      "invalidationConditions": []
+@@ -2701,3 +2689 @@
+-      "invalidationConditions": [
+-        "ema_pullback_invalidated"
+-      ],
++      "invalidationConditions": [],
+@@ -2789,3 +2775 @@
+-      "invalidationConditions": [
+-        "ema_retest_failed"
+-      ],
++      "invalidationConditions": [],
+@@ -3175 +3159 @@
+-      "absoluteCapPercent": 0.15,
++      "absoluteCapPercent": 0.075,
+@@ -3651 +3635 @@
+-    "model": "per_share_minimum",
++    "model": "percent",
+@@ -3654,2 +3638,2 @@
+-    "perShare": 0.005,
+-    "minOrderFee": 0.75,
++    "perShare": 0,
++    "minOrderFee": 0,
+@@ -3657,2 +3641,2 @@
+-    "totalRoundTrip": 0.005,
+-    "safetyBuffer": 0.001
++    "totalRoundTrip": 0,
++    "safetyBuffer": 0
+diff --git a/core/OrderExecutor.js b/core/OrderExecutor.js
+index ef40d46d..b21324ca 100644
+--- a/core/OrderExecutor.js
++++ b/core/OrderExecutor.js
+@@ -21,0 +22 @@ const { getInstance: getUnifiedPatternMemory } = require('./UnifiedPatternMemory
++
+@@ -45,0 +47 @@ class OrderExecutor {
++    this.pendingEntries = new Map();
+@@ -1772 +1773,0 @@ class OrderExecutor {
+-    const oppositeDirection = nextDirection === 'long' ? 'short' : 'long';
+@@ -1792,6 +1793,2 @@ class OrderExecutor {
+-    const oppositeTrade = activeTrades.find((trade) => {
+-      if (!trade || typeof trade !== 'object') return false;
+-      const direction = this._activeTradeDirection(trade);
+-      return direction === oppositeDirection;
+-    });
+-    if (!oppositeTrade) return null;
++    const existingTrade = activeTrades[0];
++    if (!existingTrade) return null;
+@@ -1800 +1797 @@ class OrderExecutor {
+-      reason: 'same_symbol_hedge_blocked',
++      reason: 'asset_already_open',
+@@ -1802,2 +1799,2 @@ class OrderExecutor {
+-      existingDirection: oppositeDirection,
+-      existingTradeId: oppositeTrade.orderId || oppositeTrade.id || null,
++      existingDirection: this._activeTradeDirection(existingTrade),
++      existingTradeId: existingTrade.orderId || existingTrade.id || null,
+@@ -2429 +2426 @@ class OrderExecutor {
+-  _applyStockShareRange({ orderQuantity, price, exitContract, absoluteCapSizeUsd, capReason }) {
++  _applyStockShareRange({ orderQuantity, price, exitContract, entryBudgetUsd, absoluteCapSizeUsd, capReason }) {
+@@ -2452,0 +2450,2 @@ class OrderExecutor {
++    // A configured share minimum cannot enlarge an order beyond its already
++    // resolved sizing budget. Conflicting limits use the existing refusal.
+@@ -2459,2 +2458,2 @@ class OrderExecutor {
+-    const caps = [absoluteCapShares];
+-    const reasons = [capReason];
++    const caps = [Math.floor(entryBudgetUsd / price), absoluteCapShares];
++    const reasons = ['entry_sizing_budget', capReason];
+@@ -2603 +2602 @@ class OrderExecutor {
+-    const absoluteCapSizeUsd = currentBalance * capPercent;
++    const absoluteCapSizeUsd = currentEquity * capPercent;
+@@ -2607 +2606,9 @@ class OrderExecutor {
+-    const sizeUsd = Math.min(requestedSizeUsd, absoluteCapSizeUsd, maxPositionSizeUsd);
++    const pendingExposureUsd = [...this.pendingEntries].reduce((sum, [asset, value]) => (
++      stateManager.getTradesBySymbol(asset).length === 0
++        && !stateManager.getBrokerOrders().some(order => order.symbol === asset && !order.settled)
++        ? sum + value : sum
++    ), 0);
++    const openExposureUsd = Math.max(0, currentEquity - currentBalance);
++    const maxTotalExposure = ConfigLoader.get('positionSizing.maxTotalExposure');
++    const remainingExposureUsd = Math.max(0, currentEquity * maxTotalExposure - openExposureUsd - pendingExposureUsd);
++    const sizeUsd = Math.min(requestedSizeUsd, absoluteCapSizeUsd, maxPositionSizeUsd, currentBalance, remainingExposureUsd);
+@@ -2612 +2619 @@ class OrderExecutor {
+-      console.log(`[POSITION_MAXIMUM] Requested ${requestedSizeUsd.toFixed(2)}, configured ceiling ${maxPositionSizeUsd.toFixed(2)}, planned ${sizeUsd.toFixed(2)}`);
++      console.log(`[POSITION_MAXIMUM] Requested $${requestedSizeUsd.toFixed(2)}, configured ceiling $${maxPositionSizeUsd.toFixed(2)}, planned $${sizeUsd.toFixed(2)}`);
+@@ -2615 +2622,4 @@ class OrderExecutor {
+-    let orderQuantity = this._orderQuantityFromSizeUsd(sizeUsd, price, scope, { forceWholeShares });
++    const simulationSlippage = this.ctx.backtestMode || this.ctx.paperTrading ? ConfigLoader.get('fees.slippage') : 0;
++    const budgetPrice = price * (decision.action === 'BUY' ? 1 + simulationSlippage : 1 - simulationSlippage);
++    let orderQuantity = sizeUsd > 0
++      ? this._orderQuantityFromSizeUsd(sizeUsd, budgetPrice, scope, { forceWholeShares }) : 0;
+@@ -2620 +2630 @@ class OrderExecutor {
+-        price,
++        price: budgetPrice,
+@@ -2621,0 +2632 @@ class OrderExecutor {
++        entryBudgetUsd: sizeUsd,
+@@ -2627,4 +2638 @@ class OrderExecutor {
+-    let plannedSizeUsd = sizeUsd;
+-    if (quantityUnit === 'shares' && (forceWholeShares || shareRange?.adjusted)) {
+-      plannedSizeUsd = orderQuantity * price;
+-    }
++    const plannedSizeUsd = orderQuantity * budgetPrice;
+@@ -2650,0 +2659 @@ class OrderExecutor {
++      budgetPrice,
+@@ -2652,0 +2662 @@ class OrderExecutor {
++      configuredBasePercent: ConfigLoader.get('positionSizing.basePositionSize'),
+@@ -2661 +2671,4 @@ class OrderExecutor {
+-      configuredBasePercent: ConfigLoader.get('positionSizing.basePositionSize'),
++      maxTotalExposure,
++      openExposureUsd,
++      pendingExposureUsd,
++      remainingExposureUsd,
+@@ -2663 +2676 @@ class OrderExecutor {
+-      stockShareRangeBlockReason: shareRange?.blockReason || null,
++      stockShareRangeBlockReason: remainingExposureUsd <= 0 ? 'max_total_exposure' : (shareRange?.blockReason || null),
+@@ -3010,0 +3024,21 @@ class OrderExecutor {
++    if (!this._isEntryAction(decision?.action) || typeof symbol !== 'string' || !symbol) {
++      return this._executeTrade(decision, confidenceData, price, indicators, patterns, traiDecision, orchResult, symbol, timeframe, decisionInput);
++    }
++    const asset = stateManager.normalizeSymbol(symbol, 'OrderExecutor.executeTrade');
++    if (this.pendingEntries.has(asset)) {
++      const refusal = { success: false, reason: 'asset_entry_in_progress', symbol: asset,
++        action: decision.action, orderAccepted: false, stateMutationSucceeded: false };
++      emitTrace(this.ctx, 'ORDER_BLOCKED', { ...refusal, traceId: decision.traceId, signalId: decision.signalId });
++      return refusal;
++    }
++    // Reserve the asset before the first await. Exit requests do not wait for
++    // entries; other assets retain their own entry slots and budget receipts.
++    this.pendingEntries.set(asset, 0);
++    try {
++      return await this._executeTrade(decision, confidenceData, price, indicators, patterns, traiDecision, orchResult, asset, timeframe, decisionInput);
++    } finally {
++      this.pendingEntries.delete(asset);
++    }
++  }
++
++  async _executeTrade(decision, confidenceData, price, indicators, patterns, traiDecision = null, orchResult = null, symbol, timeframe, decisionInput) {
+@@ -3158 +3192 @@ class OrderExecutor {
+-        console.error(`[ENTRY] Refusing ${decision.action} for ${symbol}: same-symbol hedge blocked existing=${hedgeBlock.existingDirection} trade=${hedgeBlock.existingTradeId || 'unknown'} next=${hedgeBlock.nextDirection}`);
++        console.error(`[ENTRY] Refusing ${decision.action} for ${symbol}: ${hedgeBlock.reason} existing=${hedgeBlock.existingDirection} trade=${hedgeBlock.existingTradeId || 'unknown'} next=${hedgeBlock.nextDirection}`);
+@@ -3171,0 +3206,10 @@ class OrderExecutor {
++      const otherPendingAssets = [...this.pendingEntries.keys()].filter(asset => (
++        asset !== symbol && stateManager.getTradesBySymbol(asset).length === 0
++      ));
++      const occupied = stateManager.get('activeTrades').size + otherPendingAssets.length;
++      const maxPositions = ConfigLoader.get('positionSizing.maxPositions');
++      if (occupied >= maxPositions) {
++        emitTrace(this.ctx, 'ORDER_BLOCKED', { traceId, signalId, symbol,
++          action: decision.action, reason: 'max_positions', occupied, maxPositions });
++        return blockedReturn('max_positions', { occupied, maxPositions });
++      }
+@@ -3256,0 +3301,2 @@ class OrderExecutor {
++
++
+@@ -3275 +3321 @@ class OrderExecutor {
+-    const baseSizeUSD = isEntryAction ? currentBalance * basePositionPercent : 0;
++    const baseSizeUSD = isEntryAction ? currentEquity * basePositionPercent : 0;
+@@ -3281 +3327 @@ class OrderExecutor {
+-      console.log(`Position sizing: Balance=$${currentBalance.toFixed(2)}, Percent=${(basePositionPercent*100).toFixed(1)}%, USD=$${positionSize.toFixed(2)}`);
++      console.log(`Position sizing: Equity=$${currentEquity.toFixed(2)}, Available=$${currentBalance.toFixed(2)}, Percent=${(basePositionPercent*100).toFixed(1)}%, USD=$${positionSize.toFixed(2)}`);
+@@ -3377,0 +3424 @@ class OrderExecutor {
++      this.pendingEntries.set(symbol, entryPlan.sizeUsd);
+@@ -3391,0 +3439,4 @@ class OrderExecutor {
++        budget: { equity: entryPlan.currentEquity, availableCapital: entryPlan.accountBalance,
++          absoluteCapPercent: entryPlan.absoluteCapPercent, maxTotalExposure: entryPlan.maxTotalExposure,
++          openExposureUsd: entryPlan.openExposureUsd, pendingExposureUsd: entryPlan.pendingExposureUsd,
++          remainingExposureUsd: entryPlan.remainingExposureUsd, price: entryPlan.budgetPrice },
+@@ -3788 +3839 @@ class OrderExecutor {
+-        const brokerResult = await this._submitBrokerExecution({ replayTimestamp, decision, symbol, exitPlan, entryPlan, positionEffect, traceId, signalId, price, positionSize, patterns, indicators, traiDecision, tradeConfidence, confidenceMultiplier, currentBalance, orchResult, executionRoute, executionVenue, marketDataBrokerId, isWebhookExecutionRoute, exitIntent, executionScope }, brokerOrderPlan);
++        const brokerResult = await this._submitBrokerExecution({ replayTimestamp, decision, symbol, exitPlan, entryPlan, positionEffect, traceId, signalId, price, positionSize, patterns, indicators, traiDecision, currentEquity, tradeConfidence, confidenceMultiplier, currentBalance, orchResult, executionRoute, executionVenue, marketDataBrokerId, isWebhookExecutionRoute, exitIntent, executionScope }, brokerOrderPlan);
+@@ -3792 +3843 @@ class OrderExecutor {
+-      return await this._completeTradeExecution({ replayTimestamp, decision, symbol, exitPlan, entryPlan, positionEffect, traceId, signalId, price, positionSize, patterns, indicators, traiDecision, tradeConfidence, confidenceMultiplier, currentBalance, orchResult, executionRoute, executionVenue, marketDataBrokerId, isWebhookExecutionRoute, exitIntent, executionScope }, tradeResult);
++      return await this._completeTradeExecution({ replayTimestamp, decision, symbol, exitPlan, entryPlan, positionEffect, traceId, signalId, price, positionSize, patterns, indicators, traiDecision, currentEquity, tradeConfidence, confidenceMultiplier, currentBalance, orchResult, executionRoute, executionVenue, marketDataBrokerId, isWebhookExecutionRoute, exitIntent, executionScope }, tradeResult);
+@@ -3874 +3924,0 @@ class OrderExecutor {
+-
+@@ -3877 +3927 @@ class OrderExecutor {
+-    const { replayTimestamp, decision, symbol, exitPlan, entryPlan, positionEffect, traceId, signalId, price, positionSize, patterns, indicators, traiDecision, tradeConfidence, confidenceMultiplier, currentBalance, orchResult, executionRoute, executionVenue, marketDataBrokerId, isWebhookExecutionRoute, exitIntent, executionScope } = context;
++    const { replayTimestamp, decision, symbol, exitPlan, entryPlan, positionEffect, traceId, signalId, price, positionSize, patterns, indicators, traiDecision, currentEquity, tradeConfidence, confidenceMultiplier, currentBalance, orchResult, executionRoute, executionVenue, marketDataBrokerId, isWebhookExecutionRoute, exitIntent, executionScope } = context;
+@@ -4024,2 +4074,2 @@ class OrderExecutor {
+-          const actualPercent = currentBalance > 0 ? (actualDollars / currentBalance) * 100 : 0;
+-          console.log(`[TRADE-RECEIPT] $${actualDollars.toFixed(2)} / $${currentBalance.toFixed(2)} = ${actualPercent.toFixed(1)}% of account | Conf: ${(tradeConfidence * 100).toFixed(0)}% | Confluence: ${sizingMultiplier}x | Strategy: ${entryStrategy}`);
++          const actualPercent = currentEquity > 0 ? (actualDollars / currentEquity) * 100 : 0;
++          console.log(`[TRADE-RECEIPT] $${actualDollars.toFixed(2)} / $${currentEquity.toFixed(2)} = ${actualPercent.toFixed(1)}% of account equity | Conf: ${(tradeConfidence * 100).toFixed(0)}% | Confluence: ${sizingMultiplier}x | Strategy: ${entryStrategy}`);
+@@ -4038 +4088 @@ class OrderExecutor {
+-              finalPercent: currentBalance > 0 ? adjustedPositionSize / currentBalance : 0,
++              finalPercent: currentEquity > 0 ? adjustedPositionSize / currentEquity : 0,
+@@ -4039,0 +4090 @@ class OrderExecutor {
++              accountEquity: currentEquity,
+@@ -4041 +4092 @@ class OrderExecutor {
+-              formula: `${(baseP*100).toFixed(1)}% base × ${confidenceMultiplier.toFixed(2)} conf × ${sizingMultiplier.toFixed(2)} confluence = ${actualPercent.toFixed(2)}% of $${currentBalance.toFixed(0)} = $${adjustedPositionSize.toFixed(2)}`,
++              formula: `${(baseP*100).toFixed(1)}% base × ${confidenceMultiplier.toFixed(2)} conf × ${sizingMultiplier.toFixed(2)} confluence; after position/book caps and quantity rounding: ${actualPercent.toFixed(2)}% of equity $${currentEquity.toFixed(0)} = $${adjustedPositionSize.toFixed(2)}`,
+@@ -4297,2 +4348,2 @@ class OrderExecutor {
+-          const actualPercent = currentBalance > 0 ? (actualDollars / currentBalance) * 100 : 0;
+-          console.log(`[TRADE-RECEIPT] SHORT $${actualDollars.toFixed(2)} / $${currentBalance.toFixed(2)} = ${actualPercent.toFixed(1)}% of account | Conf: ${(tradeConfidence * 100).toFixed(0)}% | Confluence: ${sizingMultiplier}x | Strategy: ${entryStrategy}`);
++          const actualPercent = currentEquity > 0 ? (actualDollars / currentEquity) * 100 : 0;
++          console.log(`[TRADE-RECEIPT] SHORT $${actualDollars.toFixed(2)} / $${currentEquity.toFixed(2)} = ${actualPercent.toFixed(1)}% of account equity | Conf: ${(tradeConfidence * 100).toFixed(0)}% | Confluence: ${sizingMultiplier}x | Strategy: ${entryStrategy}`);
+@@ -4311 +4362 @@ class OrderExecutor {
+-              finalPercent: currentBalance > 0 ? adjustedPositionSize / currentBalance : 0,
++              finalPercent: currentEquity > 0 ? adjustedPositionSize / currentEquity : 0,
+@@ -4312,0 +4364 @@ class OrderExecutor {
++              accountEquity: currentEquity,
+@@ -4314 +4366 @@ class OrderExecutor {
+-              formula: `${(baseP*100).toFixed(1)}% base × ${confidenceMultiplier.toFixed(2)} conf × ${sizingMultiplier.toFixed(2)} confluence = ${actualPercent.toFixed(2)}% of $${currentBalance.toFixed(0)} = $${adjustedPositionSize.toFixed(2)}`,
++              formula: `${(baseP*100).toFixed(1)}% base × ${confidenceMultiplier.toFixed(2)} conf × ${sizingMultiplier.toFixed(2)} confluence; after position/book caps and quantity rounding: ${actualPercent.toFixed(2)}% of equity $${currentEquity.toFixed(0)} = $${adjustedPositionSize.toFixed(2)}`,
+@@ -4994,0 +5047,2 @@ class OrderExecutor {
++
++
+@@ -5021,0 +5076,2 @@ class OrderExecutor {
++
++
+@@ -5265,0 +5322,3 @@ class OrderExecutor {
++
++
++
+@@ -5631,0 +5691,2 @@ class OrderExecutor {
++
++
+@@ -5769,3 +5829,0 @@ class OrderExecutor {
+-
+-
+-
+diff --git a/core/StrategyOrchestrator.js b/core/StrategyOrchestrator.js
+index 196d163f..1bcc18c5 100644
+--- a/core/StrategyOrchestrator.js
++++ b/core/StrategyOrchestrator.js
+@@ -39,0 +40 @@ const { TIMEFRAME_MS } = require('./TimeframeEngine');
++
+@@ -2696,0 +2698 @@ class StrategyOrchestrator {
++
+diff --git a/core/TradingLoop.js b/core/TradingLoop.js
+index 4f6b346a..b88393bc 100644
+--- a/core/TradingLoop.js
++++ b/core/TradingLoop.js
+@@ -649 +648,0 @@ class TradingLoop {
+-        symbol,
+@@ -650,0 +650 @@ class TradingLoop {
++        symbol,
+@@ -1629 +1629,4 @@ class TradingLoop {
+-      } else if (activeTrades.length >= maxPositions) {
++      } else if (activeTrades.length > 0) {
++        this._diag('ENTRY_BLOCK', { symbol, reason: 'asset_already_open', activeTrades: activeTrades.length });
++        decision = { action: 'HOLD', confidence: orchResult.confidence, blockReason: 'asset_already_open' };
++      } else if (stateManager.get('activeTrades').size >= maxPositions) {
+@@ -1633 +1636 @@ class TradingLoop {
+-          activeTrades: activeTrades.length,
++          activeTrades: stateManager.get('activeTrades').size,
+@@ -1636 +1639 @@ class TradingLoop {
+-        console.log(`[ENTRY] Blocked: at max positions (${activeTrades.length}/${maxPositions})`);
++        console.log(`[ENTRY] Blocked: at max positions (${stateManager.get('activeTrades').size}/${maxPositions})`);
+@@ -1974 +1976,0 @@ class TradingLoop {
+-
+diff --git a/core/dto/DecisionLedgerSchema.js b/core/dto/DecisionLedgerSchema.js
+index 7196e9d3..a710e866 100644
+--- a/core/dto/DecisionLedgerSchema.js
++++ b/core/dto/DecisionLedgerSchema.js
+@@ -81,0 +82 @@ const ExitContractSchema = z.object({
++  // Normalized off/ATR contracts intentionally have no percentage target.
+@@ -95,0 +97 @@ const DecisionLedgerSkeletonSchema = z.object({
++  // Old records may lack identity. Never relabel them with today's settings.
+diff --git a/foundation/ConfigLoader.js b/foundation/ConfigLoader.js
+index 07be7cbb..fd278796 100644
+--- a/foundation/ConfigLoader.js
++++ b/foundation/ConfigLoader.js
+@@ -413 +413,3 @@ function loadDotenvValues(envPath) {
+-const VALID_LAUNCH_MODES = Object.freeze(new Set(['live', 'paper', 'backtest']));
++// Launch profiles describe paper startup or file-backed backtesting, never
++// permission to activate live trading (Trey's walk, Part A10).
++const VALID_LAUNCH_MODES = Object.freeze(new Set(['paper', 'backtest']));
+@@ -449 +451 @@ function normalizeLaunchMode(profileName, profile) {
+-    throw new Error(`[ConfigLoader] launchProfiles.${profileName}.mode must be live, paper, or backtest`);
++    throw new Error(`[ConfigLoader] launchProfiles.${profileName}.mode must be paper or backtest; live activation is not a launch setting`);
+@@ -1828 +1830 @@ function validate(config, sources = {}, opts = {}) {
+-    errors.push(`mode.execution must be live, paper, or backtest; got ${config.mode.execution || '(missing)'}`);
++    errors.push(`mode.execution must be paper or backtest at launch; got ${config.mode.execution || '(missing)'}`);
+@@ -1852,5 +1853,0 @@ function validate(config, sources = {}, opts = {}) {
+-  // Sizing
+-  if (config.positionSizing.maxPositionSize > 0.25) {
+-    errors.push(`maxPositionSize too high: ${config.positionSizing.maxPositionSize} (>25% of account per trade)`);
+-  }
+-
+@@ -1883 +1880 @@ function validate(config, sources = {}, opts = {}) {
+-  if (!Number.isFinite(config.fees.slippage) || config.fees.slippage < 0) {
++  if (!Number.isFinite(config.fees.slippage) || config.fees.slippage < 0 || config.fees.slippage >= 1) {
+@@ -1959,6 +1955,0 @@ function validate(config, sources = {}, opts = {}) {
+-  if (config.mode.liveTrading && config.evalRules.enabled !== true) {
+-    errors.push('LIVE_TRADING=true cannot run with launchProfiles.<profile>.venueGuards.ttp.enabled=false because EvalRuleEngine fails open when disabled');
+-  }
+-  if (config.mode.liveTrading && config.evalRules.enabled === true && config.evalRules.ttp.enabled !== true) {
+-    errors.push('LIVE_TRADING=true cannot run with launchProfiles.<profile>.venueGuards.ttp.enabled=false while eval rules are enabled because TTP rules fail open when disabled');
+-  }
+@@ -2605,5 +2595,0 @@ const EDITABLE_SETTINGS = deepFreeze({
+-  'strategyBehavior.regimeBoostMinConfidence': { type: 'number', min: 0, max: 1, unit: 'fraction', label: 'Regime boost minimum confidence', effect: 'next_strategy_evaluation' },
+-  'orchestrator.minCandlesSmartMoneySweep': { type: 'number', unit: 'candles', min: 1, max: Number.MAX_SAFE_INTEGER, integer: true, label: 'Smart money sweep wrapper minimum candles', effect: 'next_strategy_evaluation' },
+-  'strategies.SmartMoneySweep.minimumHistoryBars': { type: 'number', unit: 'candles', min: 1, max: Number.MAX_SAFE_INTEGER, integer: true, label: 'Smart money sweep module minimum history', effect: 'next_SmartMoneySweep_observation_and_entry_evaluation' },
+-  'fibonacci.minimumHistoryCandles': { type: 'number', unit: 'candles', min: 1, max: Number.MAX_SAFE_INTEGER, integer: true, label: 'Fibonacci minimum history candles', effect: 'next_fibonacci_analysis' },
+-  'entryLogic.warmupCandles': { type: 'number', unit: 'candles', min: 1, max: Number.MAX_SAFE_INTEGER, integer: true, label: 'Global analysis warmup candles', effect: 'next_entry_evaluation' },
+@@ -2693,0 +2680 @@ const EDITABLE_SETTINGS = deepFreeze({
++  'strategyBehavior.regimeBoostMinConfidence': { type: 'number', min: 0, max: 1, unit: 'fraction', label: 'Regime boost minimum confidence', effect: 'next_strategy_evaluation' },
+@@ -2710,0 +2698,4 @@ const EDITABLE_SETTINGS = deepFreeze({
++  'entryLogic.warmupCandles': { type: 'number', unit: 'candles', min: 1, max: Number.MAX_SAFE_INTEGER, integer: true, label: 'Global analysis warmup candles', effect: 'next_entry_evaluation' },
++  'fibonacci.minimumHistoryCandles': { type: 'number', unit: 'candles', min: 1, max: Number.MAX_SAFE_INTEGER, integer: true, label: 'Fibonacci minimum history candles', effect: 'next_fibonacci_analysis' },
++  'orchestrator.minCandlesSmartMoneySweep': { type: 'number', unit: 'candles', min: 1, max: Number.MAX_SAFE_INTEGER, integer: true, label: 'Smart money sweep wrapper minimum candles', effect: 'next_strategy_evaluation' },
++  'strategies.SmartMoneySweep.minimumHistoryBars': { type: 'number', unit: 'candles', min: 1, max: Number.MAX_SAFE_INTEGER, integer: true, label: 'Smart money sweep module minimum history', effect: 'next_SmartMoneySweep_observation_and_entry_evaluation' },
+@@ -3005,0 +2997,21 @@ const EDITABLE_SETTINGS = deepFreeze({
++  ...Object.fromEntries([
++    ['confidenceBase', 'PropSafe base confidence'],
++    ['confidenceTrendBonus', 'PropSafe trend confidence contribution'],
++    ['confidencePullbackBonus', 'PropSafe pullback confidence contribution'],
++    ['confidenceConfirmationBonus', 'PropSafe confirmation confidence contribution'],
++    ['confidenceFreshCrossBonus', 'PropSafe fresh-cross confidence contribution'],
++    ['maxConfidence', 'PropSafe confidence ceiling'],
++  ].map(([key, label]) => [`strategies.PropSafeEMAPullback.${key}`, {
++    type: 'number', unit: 'fraction', min: 0, max: 1,
++    label, effect: 'next_entry_evaluation',
++  }])),
++  ...Object.fromEntries([
++    ['confidenceBase', 'EMA retest base confidence'],
++    ['confidenceSlopeBonus', 'EMA retest slope confidence contribution'],
++    ['confidenceRetestBonus', 'EMA retest quality confidence contribution'],
++    ['confidenceConfirmationBonus', 'EMA retest confirmation confidence contribution'],
++    ['maxConfidence', 'EMA retest confidence ceiling'],
++  ].map(([key, label]) => [`strategies.EMATrendRetest.${key}`, {
++    type: 'number', unit: 'fraction', min: 0, max: 1,
++    label, effect: 'next_entry_evaluation',
++  }])),
+@@ -3088,21 +3099,0 @@ const EDITABLE_SETTINGS = deepFreeze({
+-  ...Object.fromEntries([
+-    ['confidenceBase', 'PropSafe base confidence'],
+-    ['confidenceTrendBonus', 'PropSafe trend confidence contribution'],
+-    ['confidencePullbackBonus', 'PropSafe pullback confidence contribution'],
+-    ['confidenceConfirmationBonus', 'PropSafe confirmation confidence contribution'],
+-    ['confidenceFreshCrossBonus', 'PropSafe fresh-cross confidence contribution'],
+-    ['maxConfidence', 'PropSafe confidence ceiling'],
+-  ].map(([key, label]) => [`strategies.PropSafeEMAPullback.${key}`, {
+-    type: 'number', unit: 'fraction', min: 0, max: 1,
+-    label, effect: 'next_entry_evaluation',
+-  }])),
+-  ...Object.fromEntries([
+-    ['confidenceBase', 'EMA retest base confidence'],
+-    ['confidenceSlopeBonus', 'EMA retest slope confidence contribution'],
+-    ['confidenceRetestBonus', 'EMA retest quality confidence contribution'],
+-    ['confidenceConfirmationBonus', 'EMA retest confirmation confidence contribution'],
+-    ['maxConfidence', 'EMA retest confidence ceiling'],
+-  ].map(([key, label]) => [`strategies.EMATrendRetest.${key}`, {
+-    type: 'number', unit: 'fraction', min: 0, max: 1,
+-    label, effect: 'next_entry_evaluation',
+-  }])),
+@@ -3765 +3755,0 @@ const EDITABLE_SETTINGS = deepFreeze({
+-

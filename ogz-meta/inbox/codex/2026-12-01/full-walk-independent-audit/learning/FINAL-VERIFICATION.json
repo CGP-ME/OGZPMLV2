@@ -1,0 +1,61 @@
+{
+  "verified_utc": "2026-12-01T03:21:13.332674+00:00",
+  "kind": "read-only source/artifact verification, not native application execution",
+  "source_reference_head": "9b80c60f802b7bb2d26ca4046f23ca5ec271d440",
+  "observed_head": "2dfce5a38777eadc74fc2c3003d5371c9bc9aaa8",
+  "head_advance_names": {
+    "argv": [
+      "git",
+      "diff",
+      "--name-only",
+      "9b80c60f802b7bb2d26ca4046f23ca5ec271d440",
+      "2dfce5a38777eadc74fc2c3003d5371c9bc9aaa8"
+    ],
+    "exit_status": 0,
+    "stdout": "CHANGELOG.md\nogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/README.md\nogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/REQUIREMENTS-COVERAGE.md\nogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/SOURCE-COVERAGE-CENSUS.json\nogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/customer-path/REPORT.md\nogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/customer-path/SOURCE-MANIFEST.json\n",
+    "stderr": ""
+  },
+  "tracked_status": {
+    "argv": [
+      "git",
+      "status",
+      "--short",
+      "--untracked-files=no"
+    ],
+    "exit_status": 0,
+    "stdout": " M CHANGELOG.md\n M config/internals.json\n M config/settings.json\n M core/ExitContractManager.js\n M core/OrderExecutor.js\n M core/StateManager.js\n M core/StrategyOrchestrator.js\n M core/TradingLoop.js\n M core/dto/DecisionLedgerSchema.js\n M foundation/ConfigLoader.js\n M modules/DonchianBreakout.js\n M modules/EMATrendRetest.js\n M modules/PropSafeEMAPullback.js\n M modules/RSI2MeanReversion.js\n M modules/TimeSeriesMomentum.js\n M ogzprime-ssl-server.js\n M test/mercury-astra-challenger.test.js\n M test/session-router-fail-safe.test.js\n M test/trade-replay-capture-contract.test.js\n M trai_brain/mercury-bridge/react-loop.js\n",
+    "stderr": ""
+  },
+  "staged_names": {
+    "argv": [
+      "git",
+      "diff",
+      "--cached",
+      "--name-only"
+    ],
+    "exit_status": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "source_count": 59,
+  "all_source_hashes_match_reads": true,
+  "report_line_anchors_checked": 112,
+  "diagnostics": [
+    {
+      "name": "memory-boundaries-v1",
+      "receipt_valid": true,
+      "exit_status": 0,
+      "invocation_path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/learning/diagnostics/memory-boundaries-v1/invocation.json",
+      "result_path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/learning/diagnostics/memory-boundaries-v1/result.json"
+    },
+    {
+      "name": "harvest-contract-v1",
+      "receipt_valid": true,
+      "exit_status": 0,
+      "invocation_path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/learning/diagnostics/harvest-contract-v1/invocation.json",
+      "result_path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/learning/diagnostics/harvest-contract-v1/result.json"
+    }
+  ],
+  "errors": [],
+  "no_deliberate_comparison": true
+}

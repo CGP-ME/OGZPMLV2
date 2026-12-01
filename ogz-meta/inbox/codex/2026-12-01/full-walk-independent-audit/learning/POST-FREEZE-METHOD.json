@@ -1,0 +1,21 @@
+{
+  "created_utc": "2026-12-01T03:25:26.656005+00:00",
+  "kind": "post-freeze method/exposure correction only",
+  "original_freeze_utc": "2026-12-01T03:21:59.540958+00:00",
+  "parent_correction_received_after_original_freeze": true,
+  "new_architecture_or_prior_peer_document_reads": false,
+  "new_native_diagnostics": 0,
+  "comparison_started": false,
+  "original_frozen_artifacts_unchanged": {
+    "REPORT.md": "6026dd3fcc386eb3429e2f0d4200b11685dc8dac21119f6ca430df15f7c88da8",
+    "MANIFEST.json": "713ec1f8e8e8e1659adc78701afd59233fa0e87433da406f366d9922cdea7af5",
+    "FREEZE.json": "1f912a65e229dd3f645a4b541991e9e19dfb5ddae43a78502694e6b35594d6ae"
+  },
+  "addendum": {
+    "path": "METHOD-EXPOSURE-ADDENDUM.md",
+    "sha256": "f6ccfaec6547ab6043295b3be70d42e658bf5dcbb081087cfa927e17027abe36",
+    "line_count": 67
+  },
+  "correction": "REPORT.md:15 overstates absence of prior technical-finding exposure; required alignment contained historical technical narratives. No mechanical finding depends on those descriptions as evidence. Current task/user requirements are distinct from architecture claims.",
+  "manifest_relationship": "This receipt and its addendum were created after the original freeze and are intentionally not added to the immutable original MANIFEST.json."
+}

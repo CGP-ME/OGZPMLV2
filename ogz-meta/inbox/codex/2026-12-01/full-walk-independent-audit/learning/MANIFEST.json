@@ -1,0 +1,2126 @@
+{
+  "schema_version": 1,
+  "topic": "Stop 9 pattern / ML / PID lifecycle independent first pass",
+  "created_utc": "2026-12-01T03:21:59.540028+00:00",
+  "repo_root": "/opt/ogzprime/OGZPMLV2",
+  "branch": "codex/archive-legacy-env",
+  "release_head": "a890610c950f5e874a1699bef35c80bc05358f64",
+  "source_reference_head": "9b80c60f802b7bb2d26ca4046f23ca5ec271d440",
+  "observed_head_at_final_verification": "2dfce5a38777eadc74fc2c3003d5371c9bc9aaa8",
+  "source_identity_note": "Current worktree bytes are authoritative. Seven examined source/config files were already dirty. Parent advanced documentation only; no source read hash drift. No Git mutation by this agent.",
+  "coverage_summary": {
+    "content_read_files": 59,
+    "full_files": 34,
+    "partial_files": 25,
+    "unique_source_lines_read": 15577,
+    "inventory_only_files": 28,
+    "governance_receipt": "ALIGNMENT.md (complete original plus supplement and archive-member evidence)"
+  },
+  "sources": [
+    {
+      "path": "config/internals.json",
+      "sha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "head_sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "differs_from_reference_head": true,
+      "line_count": 2939,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          1400,
+          1458
+        ],
+        [
+          2420,
+          2460
+        ],
+        [
+          2815,
+          2850
+        ]
+      ],
+      "unread_ranges_inclusive": [
+        [
+          1,
+          1399
+        ],
+        [
+          1459,
+          2419
+        ],
+        [
+          2461,
+          2814
+        ],
+        [
+          2851,
+          2939
+        ]
+      ],
+      "unique_lines_read": 136,
+      "read_events": 3,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+      "head_sha256": "41d46c6d9f9f098022464c091520dfbfdac9f8312fda51178eaadd7ba565f484",
+      "differs_from_reference_head": true,
+      "line_count": 3931,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          110,
+          152
+        ],
+        [
+          180,
+          195
+        ],
+        [
+          273,
+          292
+        ],
+        [
+          390,
+          408
+        ],
+        [
+          508,
+          526
+        ],
+        [
+          628,
+          646
+        ],
+        [
+          748,
+          766
+        ],
+        [
+          866,
+          884
+        ],
+        [
+          984,
+          1002
+        ],
+        [
+          1560,
+          1740
+        ],
+        [
+          3688,
+          3850
+        ]
+      ],
+      "unread_ranges_inclusive": [
+        [
+          1,
+          109
+        ],
+        [
+          153,
+          179
+        ],
+        [
+          196,
+          272
+        ],
+        [
+          293,
+          389
+        ],
+        [
+          409,
+          507
+        ],
+        [
+          527,
+          627
+        ],
+        [
+          647,
+          747
+        ],
+        [
+          767,
+          865
+        ],
+        [
+          885,
+          983
+        ],
+        [
+          1003,
+          1559
+        ],
+        [
+          1741,
+          3687
+        ],
+        [
+          3851,
+          3931
+        ]
+      ],
+      "unique_lines_read": 537,
+      "read_events": 11,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "sha256": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6",
+      "head_sha256": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6",
+      "differs_from_reference_head": false,
+      "line_count": 807,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          300,
+          422
+        ]
+      ],
+      "unread_ranges_inclusive": [
+        [
+          1,
+          299
+        ],
+        [
+          423,
+          807
+        ]
+      ],
+      "unique_lines_read": 123,
+      "read_events": 5,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "sha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e",
+      "head_sha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e",
+      "differs_from_reference_head": false,
+      "line_count": 580,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          385,
+          406
+        ]
+      ],
+      "unread_ranges_inclusive": [
+        [
+          1,
+          384
+        ],
+        [
+          407,
+          580
+        ]
+      ],
+      "unique_lines_read": 22,
+      "read_events": 3,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "core/CandleHelper.js",
+      "sha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+      "head_sha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+      "differs_from_reference_head": false,
+      "line_count": 104,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          104
+        ]
+      ],
+      "unread_ranges_inclusive": [],
+      "unique_lines_read": 104,
+      "read_events": 1,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "core/CandlePatternDetector.js",
+      "sha256": "ccabedf2e3f2f744137a9bc0c2da14b2a3b6fedf10a92cff3a6151326f7914a8",
+      "head_sha256": "ccabedf2e3f2f744137a9bc0c2da14b2a3b6fedf10a92cff3a6151326f7914a8",
+      "differs_from_reference_head": false,
+      "line_count": 599,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          599
+        ]
+      ],
+      "unread_ranges_inclusive": [],
+      "unique_lines_read": 599,
+      "read_events": 4,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "core/DynamicPositionSizer.js",
+      "sha256": "14f5141e872b2ff74b7c2e0cd3a245a322f065fc99905c4c77ef80f5e6bc7f29",
+      "head_sha256": "14f5141e872b2ff74b7c2e0cd3a245a322f065fc99905c4c77ef80f5e6bc7f29",
+      "differs_from_reference_head": false,
+      "line_count": 387,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          387
+        ]
+      ],
+      "unread_ranges_inclusive": [],
+      "unique_lines_read": 387,
+      "read_events": 2,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "core/EnhancedPatternRecognition.js",
+      "sha256": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+      "head_sha256": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+      "differs_from_reference_head": false,
+      "line_count": 785,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          785
+        ]
+      ],
+      "unread_ranges_inclusive": [],
+      "unique_lines_read": 785,
+      "read_events": 15,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "core/FeatureExtractor.js",
+      "sha256": "b5be346ab3c8d62be1c42b2ca81b7161ff1c26f7b9bbd918e1cdab352ae7daf4",
+      "head_sha256": "b5be346ab3c8d62be1c42b2ca81b7161ff1c26f7b9bbd918e1cdab352ae7daf4",
+      "differs_from_reference_head": false,
+      "line_count": 319,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          319
+        ]
+      ],
+      "unread_ranges_inclusive": [],
+      "unique_lines_read": 319,
+      "read_events": 5,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "core/FeatureFlagManager.js",
+      "sha256": "38d64b660fe2a4e93efa6cd2c402c07d3596d641cd08ccf0fb01ed7806569efd",
+      "head_sha256": "38d64b660fe2a4e93efa6cd2c402c07d3596d641cd08ccf0fb01ed7806569efd",
+      "differs_from_reference_head": false,
+      "line_count": 323,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          1,
+          150
+        ]
+      ],
+      "unread_ranges_inclusive": [
+        [
+          151,
+          323
+        ]
+      ],
+      "unique_lines_read": 150,
+      "read_events": 1,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "core/OptimizedIndicators.js",
+      "sha256": "4d267fd3fc955b05e42732e02f679bb34cbfe91627b0078dcf784c5058df7c76",
+      "head_sha256": "4d267fd3fc955b05e42732e02f679bb34cbfe91627b0078dcf784c5058df7c76",
+      "differs_from_reference_head": false,
+      "line_count": 592,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          1,
+          90
+        ]
+      ],
+      "unread_ranges_inclusive": [
+        [
+          91,
+          592
+        ]
+      ],
+      "unique_lines_read": 90,
+      "read_events": 1,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+      "head_sha256": "be3751e7bf8293ef96dad8f763103b0e0d3abc029bec9c1148e29dd698a8a0b1",
+      "differs_from_reference_head": true,
+      "line_count": 5835,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          620,
+          662
+        ],
+        [
+          2050,
+          2165
+        ],
+        [
+          3240,
+          3355
+        ],
+        [
+          3950,
+          4048
+        ],
+        [
+          4633,
+          4662
+        ],
+        [
+          4800,
+          5045
+        ],
+        [
+          5160,
+          5223
+        ],
+        [
+          5260,
+          5280
+        ],
+        [
+          5605,
+          5705
+        ]
+      ],
+      "unread_ranges_inclusive": [
+        [
+          1,
+          619
+        ],
+        [
+          663,
+          2049
+        ],
+        [
+          2166,
+          3239
+        ],
+        [
+          3356,
+          3949
+        ],
+        [
+          4049,
+          4632
+        ],
+        [
+          4663,
+          4799
+        ],
+        [
+          5046,
+          5159
+        ],
+        [
+          5224,
+          5259
+        ],
+        [
+          5281,
+          5604
+        ],
+        [
+          5706,
+          5835
+        ]
+      ],
+      "unique_lines_read": 836,
+      "read_events": 15,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "core/PIDController.js",
+      "sha256": "0547d70f57b72b1a6f44ea5562a4d21036c4b31bdd4bb24711e7959ac93213d4",
+      "head_sha256": "0547d70f57b72b1a6f44ea5562a4d21036c4b31bdd4bb24711e7959ac93213d4",
+      "differs_from_reference_head": false,
+      "line_count": 378,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          378
+        ]
+      ],
+      "unread_ranges_inclusive": [],
+      "unique_lines_read": 378,
+      "read_events": 4,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "core/PatternBasedExitModel.js",
+      "sha256": "ab3976d2905f489c0d1d130fe310330cca78546c04906e8cd24998fe69dcba52",
+      "head_sha256": "ab3976d2905f489c0d1d130fe310330cca78546c04906e8cd24998fe69dcba52",
+      "differs_from_reference_head": false,
+      "line_count": 529,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          529
+        ]
+      ],
+      "unread_ranges_inclusive": [],
+      "unique_lines_read": 529,
+      "read_events": 3,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "core/PatternMaturity.js",
+      "sha256": "4900b8a6e23206d305a5a9767d8d05ed5c15e283236f7c59f527057bd72ab878",
+      "head_sha256": "4900b8a6e23206d305a5a9767d8d05ed5c15e283236f7c59f527057bd72ab878",
+      "differs_from_reference_head": false,
+      "line_count": 95,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          95
+        ]
+      ],
+      "unread_ranges_inclusive": [],
+      "unique_lines_read": 95,
+      "read_events": 2,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "core/PatternMemoryBank.js",
+      "sha256": "02a9d1c60dce0b2736d9993d008f05ed8ce85b48d8410a31449c5d9447a27707",
+      "head_sha256": "02a9d1c60dce0b2736d9993d008f05ed8ce85b48d8410a31449c5d9447a27707",
+      "differs_from_reference_head": false,
+      "line_count": 1181,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          177,
+          260
+        ],
+        [
+          330,
+          430
+        ],
+        [
+          480,
+          650
+        ],
+        [
+          780,
+          865
+        ]
+      ],
+      "unread_ranges_inclusive": [
+        [
+          1,
+          176
+        ],
+        [
+          261,
+          329
+        ],
+        [
+          431,
+          479
+        ],
+        [
+          651,
+          779
+        ],
+        [
+          866,
+          1181
+        ]
+      ],
+      "unique_lines_read": 442,
+      "read_events": 4,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "core/PatternQualityScoring.js",
+      "sha256": "7aef5d7033cc2f24dae3c31449764cb53ae8e9c9dc738f2455b761db6b0aff93",
+      "head_sha256": "7aef5d7033cc2f24dae3c31449764cb53ae8e9c9dc738f2455b761db6b0aff93",
+      "differs_from_reference_head": false,
+      "line_count": 209,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          209
+        ]
+      ],
+      "unread_ranges_inclusive": [],
+      "unique_lines_read": 209,
+      "read_events": 1,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "core/PatternScope.js",
+      "sha256": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+      "head_sha256": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+      "differs_from_reference_head": false,
+      "line_count": 93,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          93
+        ]
+      ],
+      "unread_ranges_inclusive": [],
+      "unique_lines_read": 93,
+      "read_events": 3,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "core/PerformanceAnalyzer.js",
+      "sha256": "c7c39eca75304124e1f9f197d0cd885759115dc7b3ade45c1ba0c5a5b8214ab2",
+      "head_sha256": "c7c39eca75304124e1f9f197d0cd885759115dc7b3ade45c1ba0c5a5b8214ab2",
+      "differs_from_reference_head": false,
+      "line_count": 1175,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          178,
+          284
+        ],
+        [
+          698,
+          750
+        ],
+        [
+          843,
+          920
+        ],
+        [
+          1013,
+          1080
+        ]
+      ],
+      "unread_ranges_inclusive": [
+        [
+          1,
+          177
+        ],
+        [
+          285,
+          697
+        ],
+        [
+          751,
+          842
+        ],
+        [
+          921,
+          1012
+        ],
+        [
+          1081,
+          1175
+        ]
+      ],
+      "unique_lines_read": 306,
+      "read_events": 4,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "core/PerformanceDashboardIntegration.js",
+      "sha256": "ea526c5d71d26ee45d5ffa8d1197f37097727b8988524aa6c3b76761a3bde57e",
+      "head_sha256": "ea526c5d71d26ee45d5ffa8d1197f37097727b8988524aa6c3b76761a3bde57e",
+      "differs_from_reference_head": false,
+      "line_count": 205,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          205
+        ]
+      ],
+      "unread_ranges_inclusive": [],
+      "unique_lines_read": 205,
+      "read_events": 2,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "core/PerformanceValidator.js",
+      "sha256": "a5d5b551330a5d28c6a9b218db672ae6c309d0f92620fe72cd9eb8243fffd47e",
+      "head_sha256": "a5d5b551330a5d28c6a9b218db672ae6c309d0f92620fe72cd9eb8243fffd47e",
+      "differs_from_reference_head": false,
+      "line_count": 419,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          419
+        ]
+      ],
+      "unread_ranges_inclusive": [],
+      "unique_lines_read": 419,
+      "read_events": 6,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "core/PositionSizer.js",
+      "sha256": "e98e07537ffcf3d857871f6aff518eddd0d06c071d979620afa8a609a5dffcba",
+      "head_sha256": "e98e07537ffcf3d857871f6aff518eddd0d06c071d979620afa8a609a5dffcba",
+      "differs_from_reference_head": false,
+      "line_count": 188,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          188
+        ]
+      ],
+      "unread_ranges_inclusive": [],
+      "unique_lines_read": 188,
+      "read_events": 2,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "core/ReplayClosedCandleBoundary.js",
+      "sha256": "dae0b940c1f11321326472449cdb78fa2271ea00e8af5dea0e9943d8d292657e",
+      "head_sha256": "dae0b940c1f11321326472449cdb78fa2271ea00e8af5dea0e9943d8d292657e",
+      "differs_from_reference_head": false,
+      "line_count": 32,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          32
+        ]
+      ],
+      "unread_ranges_inclusive": [],
+      "unique_lines_read": 32,
+      "read_events": 1,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "core/SessionRouter.js",
+      "sha256": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563",
+      "head_sha256": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563",
+      "differs_from_reference_head": false,
+      "line_count": 2032,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          1030,
+          1135
+        ]
+      ],
+      "unread_ranges_inclusive": [
+        [
+          1,
+          1029
+        ],
+        [
+          1136,
+          2032
+        ]
+      ],
+      "unique_lines_read": 106,
+      "read_events": 2,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+      "head_sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+      "differs_from_reference_head": true,
+      "line_count": 3121,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          510,
+          615
+        ],
+        [
+          1536,
+          1555
+        ],
+        [
+          1820,
+          1890
+        ],
+        [
+          2200,
+          2250
+        ]
+      ],
+      "unread_ranges_inclusive": [
+        [
+          1,
+          509
+        ],
+        [
+          616,
+          1535
+        ],
+        [
+          1556,
+          1819
+        ],
+        [
+          1891,
+          2199
+        ],
+        [
+          2251,
+          3121
+        ]
+      ],
+      "unique_lines_read": 248,
+      "read_events": 9,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "core/TRAIDecisionModule.js",
+      "sha256": "b0f50bb1a43f353ce8608812815a24dc5a35f335bf69a08500b508b32209d701",
+      "head_sha256": "b0f50bb1a43f353ce8608812815a24dc5a35f335bf69a08500b508b32209d701",
+      "differs_from_reference_head": false,
+      "line_count": 1195,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          20,
+          345
+        ],
+        [
+          474,
+          575
+        ],
+        [
+          580,
+          646
+        ],
+        [
+          940,
+          1025
+        ],
+        [
+          1120,
+          1170
+        ]
+      ],
+      "unread_ranges_inclusive": [
+        [
+          1,
+          19
+        ],
+        [
+          346,
+          473
+        ],
+        [
+          576,
+          579
+        ],
+        [
+          647,
+          939
+        ],
+        [
+          1026,
+          1119
+        ],
+        [
+          1171,
+          1195
+        ]
+      ],
+      "unique_lines_read": 632,
+      "read_events": 10,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "core/TRAIPatternIntegration.js",
+      "sha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+      "head_sha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+      "differs_from_reference_head": false,
+      "line_count": 243,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          243
+        ]
+      ],
+      "unread_ranges_inclusive": [],
+      "unique_lines_read": 243,
+      "read_events": 4,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "core/TradeJournalBridge.js",
+      "sha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+      "head_sha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+      "differs_from_reference_head": false,
+      "line_count": 1767,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          740,
+          825
+        ],
+        [
+          1080,
+          1135
+        ]
+      ],
+      "unread_ranges_inclusive": [
+        [
+          1,
+          739
+        ],
+        [
+          826,
+          1079
+        ],
+        [
+          1136,
+          1767
+        ]
+      ],
+      "unique_lines_read": 142,
+      "read_events": 2,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "core/TradeReplayCapture.js",
+      "sha256": "9486de296e800801415d41c752edbcccdf98646905d8e9fb15beef5eafef879a",
+      "head_sha256": "9486de296e800801415d41c752edbcccdf98646905d8e9fb15beef5eafef879a",
+      "differs_from_reference_head": false,
+      "line_count": 436,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          436
+        ]
+      ],
+      "unread_ranges_inclusive": [],
+      "unique_lines_read": 436,
+      "read_events": 2,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "sha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e",
+      "head_sha256": "058976900c1ce09257fd6eb994b327226bd12d74aca00c62688cc4b858231927",
+      "differs_from_reference_head": true,
+      "line_count": 2312,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          730,
+          778
+        ],
+        [
+          1820,
+          1925
+        ],
+        [
+          1960,
+          2118
+        ],
+        [
+          2120,
+          2178
+        ]
+      ],
+      "unread_ranges_inclusive": [
+        [
+          1,
+          729
+        ],
+        [
+          779,
+          1819
+        ],
+        [
+          1926,
+          1959
+        ],
+        [
+          2119,
+          2119
+        ],
+        [
+          2179,
+          2312
+        ]
+      ],
+      "unique_lines_read": 373,
+      "read_events": 10,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+      "head_sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+      "differs_from_reference_head": false,
+      "line_count": 1210,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          1210
+        ]
+      ],
+      "unread_ranges_inclusive": [],
+      "unique_lines_read": 1210,
+      "read_events": 17,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "core/WebSocketManager.js",
+      "sha256": "318df3b733589c19862a36edd4e19189120e780e88ae8b8b8fe1a8777df7e98b",
+      "head_sha256": "318df3b733589c19862a36edd4e19189120e780e88ae8b8b8fe1a8777df7e98b",
+      "differs_from_reference_head": false,
+      "line_count": 527,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          112,
+          170
+        ]
+      ],
+      "unread_ranges_inclusive": [
+        [
+          1,
+          111
+        ],
+        [
+          171,
+          527
+        ]
+      ],
+      "unique_lines_read": 59,
+      "read_events": 1,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "core/dto/DecisionLedgerSchema.js",
+      "sha256": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+      "head_sha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+      "differs_from_reference_head": true,
+      "line_count": 254,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          1,
+          150
+        ]
+      ],
+      "unread_ranges_inclusive": [
+        [
+          151,
+          254
+        ]
+      ],
+      "unique_lines_read": 150,
+      "read_events": 1,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "core/persistent_llm_client.js",
+      "sha256": "fe775717cd69489036a244d890d5c50ec5daf2d27f75a2b8f228234a9e5b6039",
+      "head_sha256": "fe775717cd69489036a244d890d5c50ec5daf2d27f75a2b8f228234a9e5b6039",
+      "differs_from_reference_head": false,
+      "line_count": 828,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          1,
+          200
+        ]
+      ],
+      "unread_ranges_inclusive": [
+        [
+          201,
+          828
+        ]
+      ],
+      "unique_lines_read": 200,
+      "read_events": 1,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "core/trai_core.js",
+      "sha256": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810",
+      "head_sha256": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810",
+      "differs_from_reference_head": false,
+      "line_count": 1132,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          39,
+          180
+        ],
+        [
+          183,
+          264
+        ],
+        [
+          300,
+          330
+        ],
+        [
+          640,
+          842
+        ]
+      ],
+      "unread_ranges_inclusive": [
+        [
+          1,
+          38
+        ],
+        [
+          181,
+          182
+        ],
+        [
+          265,
+          299
+        ],
+        [
+          331,
+          639
+        ],
+        [
+          843,
+          1132
+        ]
+      ],
+      "unique_lines_read": 458,
+      "read_events": 9,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "head_sha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+      "differs_from_reference_head": true,
+      "line_count": 4658,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          930,
+          990
+        ],
+        [
+          1090,
+          1125
+        ],
+        [
+          1820,
+          1855
+        ],
+        [
+          2734,
+          2762
+        ],
+        [
+          4209,
+          4403
+        ]
+      ],
+      "unread_ranges_inclusive": [
+        [
+          1,
+          929
+        ],
+        [
+          991,
+          1089
+        ],
+        [
+          1126,
+          1819
+        ],
+        [
+          1856,
+          2733
+        ],
+        [
+          2763,
+          4208
+        ],
+        [
+          4404,
+          4658
+        ]
+      ],
+      "unique_lines_read": 357,
+      "read_events": 5,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "ogz-meta/ledger/generate-premium-pattern-pack.js",
+      "sha256": "5052fc1b7d6b13a0d7b8e1604d82bc378fd8a8ef3472336987a94961e6f4aa04",
+      "head_sha256": "5052fc1b7d6b13a0d7b8e1604d82bc378fd8a8ef3472336987a94961e6f4aa04",
+      "differs_from_reference_head": false,
+      "line_count": 316,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          316
+        ]
+      ],
+      "unread_ranges_inclusive": [],
+      "unique_lines_read": 316,
+      "read_events": 1,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "package.json",
+      "sha256": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d",
+      "head_sha256": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d",
+      "differs_from_reference_head": false,
+      "line_count": 85,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          85
+        ]
+      ],
+      "unread_ranges_inclusive": [],
+      "unique_lines_read": 85,
+      "read_events": 1,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "public/js/panels/configuration-settings.js",
+      "sha256": "cc187751605195eae2a9afbd69e56c90061bf59259a50413f15a300ca0ea6c43",
+      "head_sha256": "cc187751605195eae2a9afbd69e56c90061bf59259a50413f15a300ca0ea6c43",
+      "differs_from_reference_head": false,
+      "line_count": 657,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          389,
+          468
+        ],
+        [
+          500,
+          565
+        ]
+      ],
+      "unread_ranges_inclusive": [
+        [
+          1,
+          388
+        ],
+        [
+          469,
+          499
+        ],
+        [
+          566,
+          657
+        ]
+      ],
+      "unique_lines_read": 146,
+      "read_events": 2,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "public/js/panels/pattern-card.js",
+      "sha256": "46c17424f943e691fa30178c4a4b657ae3cf01e533ed9576c11f8022f253d09a",
+      "head_sha256": "46c17424f943e691fa30178c4a4b657ae3cf01e533ed9576c11f8022f253d09a",
+      "differs_from_reference_head": false,
+      "line_count": 1195,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          505,
+          518
+        ],
+        [
+          615,
+          655
+        ],
+        [
+          960,
+          1017
+        ]
+      ],
+      "unread_ranges_inclusive": [
+        [
+          1,
+          504
+        ],
+        [
+          519,
+          614
+        ],
+        [
+          656,
+          959
+        ],
+        [
+          1018,
+          1195
+        ]
+      ],
+      "unique_lines_read": 113,
+      "read_events": 4,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+      "head_sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+      "differs_from_reference_head": false,
+      "line_count": 4050,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          245,
+          264
+        ],
+        [
+          625,
+          670
+        ],
+        [
+          680,
+          730
+        ],
+        [
+          1054,
+          1075
+        ],
+        [
+          1080,
+          1120
+        ],
+        [
+          2350,
+          2407
+        ],
+        [
+          3431,
+          3520
+        ],
+        [
+          3594,
+          3616
+        ]
+      ],
+      "unread_ranges_inclusive": [
+        [
+          1,
+          244
+        ],
+        [
+          265,
+          624
+        ],
+        [
+          671,
+          679
+        ],
+        [
+          731,
+          1053
+        ],
+        [
+          1076,
+          1079
+        ],
+        [
+          1121,
+          2349
+        ],
+        [
+          2408,
+          3430
+        ],
+        [
+          3521,
+          3593
+        ],
+        [
+          3617,
+          4050
+        ]
+      ],
+      "unique_lines_read": 351,
+      "read_events": 10,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "scripts/cleanup-patterns.js",
+      "sha256": "5dc224af6a83f2273e5e6ed99a7211e3ffc386c4700b13bf472b039b84fb25f4",
+      "head_sha256": "5dc224af6a83f2273e5e6ed99a7211e3ffc386c4700b13bf472b039b84fb25f4",
+      "differs_from_reference_head": false,
+      "line_count": 61,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          61
+        ]
+      ],
+      "unread_ranges_inclusive": [],
+      "unique_lines_read": 61,
+      "read_events": 1,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "scripts/test-isolated.py",
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "head_sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "differs_from_reference_head": false,
+      "line_count": 114,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          114
+        ]
+      ],
+      "unread_ranges_inclusive": [],
+      "unique_lines_read": 114,
+      "read_events": 1,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "server/dashboard-pattern-contract.js",
+      "sha256": "d9c381e9219624390803cbcce816bad8a2fb38df11d1ea40a69397450b05015b",
+      "head_sha256": "d9c381e9219624390803cbcce816bad8a2fb38df11d1ea40a69397450b05015b",
+      "differs_from_reference_head": false,
+      "line_count": 120,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          120
+        ]
+      ],
+      "unread_ranges_inclusive": [],
+      "unique_lines_read": 120,
+      "read_events": 2,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "test/helpers/require-isolation.cjs",
+      "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "head_sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "differs_from_reference_head": false,
+      "line_count": 17,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          17
+        ]
+      ],
+      "unread_ranges_inclusive": [],
+      "unique_lines_read": 17,
+      "read_events": 1,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "tools/backtest-matrix.py",
+      "sha256": "6fc4d360cdbe4e3749b9fe7e7bbef5a187509c2ed35f36e4b9df94ec48d09ad8",
+      "head_sha256": "6fc4d360cdbe4e3749b9fe7e7bbef5a187509c2ed35f36e4b9df94ec48d09ad8",
+      "differs_from_reference_head": false,
+      "line_count": 745,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          340,
+          470
+        ]
+      ],
+      "unread_ranges_inclusive": [
+        [
+          1,
+          339
+        ],
+        [
+          471,
+          745
+        ]
+      ],
+      "unique_lines_read": 131,
+      "read_events": 1,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "tools/backtest-worker-env.js",
+      "sha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+      "head_sha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+      "differs_from_reference_head": false,
+      "line_count": 235,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          235
+        ]
+      ],
+      "unread_ranges_inclusive": [],
+      "unique_lines_read": 235,
+      "read_events": 2,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "tools/harvest-pattern-pack.js",
+      "sha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+      "head_sha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+      "differs_from_reference_head": false,
+      "line_count": 333,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          333
+        ]
+      ],
+      "unread_ranges_inclusive": [],
+      "unique_lines_read": 333,
+      "read_events": 7,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "sha256": "461b95e9f4cd4be243edbe4d21a988efab008a6691de8afe2b2add11b034a0c0",
+      "head_sha256": "461b95e9f4cd4be243edbe4d21a988efab008a6691de8afe2b2add11b034a0c0",
+      "differs_from_reference_head": false,
+      "line_count": 1199,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          530,
+          560
+        ],
+        [
+          730,
+          795
+        ],
+        [
+          970,
+          1002
+        ]
+      ],
+      "unread_ranges_inclusive": [
+        [
+          1,
+          529
+        ],
+        [
+          561,
+          729
+        ],
+        [
+          796,
+          969
+        ],
+        [
+          1003,
+          1199
+        ]
+      ],
+      "unique_lines_read": 130,
+      "read_events": 3,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "tools/parallel-backtest.js",
+      "sha256": "07dbefc865903c5100e93119015656d839c953ec877ce5ef73dc5c0833a73e72",
+      "head_sha256": "07dbefc865903c5100e93119015656d839c953ec877ce5ef73dc5c0833a73e72",
+      "differs_from_reference_head": false,
+      "line_count": 910,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          55,
+          100
+        ],
+        [
+          340,
+          395
+        ]
+      ],
+      "unread_ranges_inclusive": [
+        [
+          1,
+          54
+        ],
+        [
+          101,
+          339
+        ],
+        [
+          396,
+          910
+        ]
+      ],
+      "unique_lines_read": 102,
+      "read_events": 2,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "tools/single-backtest.js",
+      "sha256": "5417027ed2cb97420f8638408cc086978ec72d1ed9827f8167cadefdd406ccc4",
+      "head_sha256": "5417027ed2cb97420f8638408cc086978ec72d1ed9827f8167cadefdd406ccc4",
+      "differs_from_reference_head": false,
+      "line_count": 187,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          187
+        ]
+      ],
+      "unread_ranges_inclusive": [],
+      "unique_lines_read": 187,
+      "read_events": 1,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "trai_brain/Modelfile.trai",
+      "sha256": "561c324ba39d72e8008bed466d9d7a1906e82e813c7481e6dcd53ebe76d4754f",
+      "head_sha256": "561c324ba39d72e8008bed466d9d7a1906e82e813c7481e6dcd53ebe76d4754f",
+      "differs_from_reference_head": false,
+      "line_count": 8,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          8
+        ]
+      ],
+      "unread_ranges_inclusive": [],
+      "unique_lines_read": 8,
+      "read_events": 1,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "trai_brain/data_ingestion.py",
+      "sha256": "609a5c33e1c56d0b48493161aee1ca4a868b55432450b51d448795171b251c0d",
+      "head_sha256": "609a5c33e1c56d0b48493161aee1ca4a868b55432450b51d448795171b251c0d",
+      "differs_from_reference_head": false,
+      "line_count": 867,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          867
+        ]
+      ],
+      "unread_ranges_inclusive": [],
+      "unique_lines_read": 867,
+      "read_events": 6,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "trai_brain/inference.py",
+      "sha256": "a148987be5b7e635b2b037339f1fb04f419e1e39a8f6edd5aae797f6850eb401",
+      "head_sha256": "a148987be5b7e635b2b037339f1fb04f419e1e39a8f6edd5aae797f6850eb401",
+      "differs_from_reference_head": false,
+      "line_count": 61,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          61
+        ]
+      ],
+      "unread_ranges_inclusive": [],
+      "unique_lines_read": 61,
+      "read_events": 2,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "trai_brain/inference_server.py",
+      "sha256": "623a882151e84ce4a9ccd5b75b0feed907196868f7961f426b75145ec430c1cf",
+      "head_sha256": "623a882151e84ce4a9ccd5b75b0feed907196868f7961f426b75145ec430c1cf",
+      "differs_from_reference_head": false,
+      "line_count": 211,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          211
+        ]
+      ],
+      "unread_ranges_inclusive": [],
+      "unique_lines_read": 211,
+      "read_events": 1,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "trai_brain/inference_server_gguf.py",
+      "sha256": "272d61baa1b58e1ed6144abba6cfa4cc752d989895b52a28dc1a4dcc5e8726d0",
+      "head_sha256": "272d61baa1b58e1ed6144abba6cfa4cc752d989895b52a28dc1a4dcc5e8726d0",
+      "differs_from_reference_head": false,
+      "line_count": 134,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          134
+        ]
+      ],
+      "unread_ranges_inclusive": [],
+      "unique_lines_read": 134,
+      "read_events": 1,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "trai_brain/memory_store.js",
+      "sha256": "6516ce04653475b4b71595c78ee7fbfe0e15e8c7ed77db6a7016edcea3afff96",
+      "head_sha256": "6516ce04653475b4b71595c78ee7fbfe0e15e8c7ed77db6a7016edcea3afff96",
+      "differs_from_reference_head": false,
+      "line_count": 243,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          243
+        ]
+      ],
+      "unread_ranges_inclusive": [],
+      "unique_lines_read": 243,
+      "read_events": 1,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "trai_brain/persistent_llm_client.js",
+      "sha256": "b6237d26ae3f598d0bcbe3b7cf71d67b4e366cae04b2d96d03fa95bd23dbaeae",
+      "head_sha256": "b6237d26ae3f598d0bcbe3b7cf71d67b4e366cae04b2d96d03fa95bd23dbaeae",
+      "differs_from_reference_head": false,
+      "line_count": 5,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          5
+        ]
+      ],
+      "unread_ranges_inclusive": [],
+      "unique_lines_read": 5,
+      "read_events": 1,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    },
+    {
+      "path": "trai_brain/trai_core.js",
+      "sha256": "e6932156b3cac221eb134df55af716316299b7b319ae5750ed9a93d19d462f55",
+      "head_sha256": "e6932156b3cac221eb134df55af716316299b7b319ae5750ed9a93d19d462f55",
+      "differs_from_reference_head": false,
+      "line_count": 9,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          9
+        ]
+      ],
+      "unread_ranges_inclusive": [],
+      "unique_lines_read": 9,
+      "read_events": 2,
+      "recovery_record": "INDEPENDENCE.md and SOURCE-READS.json; overlapping events include truncation recoveries"
+    }
+  ],
+  "inventory_only": [
+    {
+      "path": "core/EnhancedPatternRecognition.js.pipeline-backup",
+      "coverage": "inventory_only",
+      "sha256": null,
+      "note": "Filename only; no semantic content-read or execution claim."
+    },
+    {
+      "path": "core/FeeModel.js",
+      "coverage": "inventory_only",
+      "sha256": null,
+      "note": "Filename only; no semantic content-read or execution claim."
+    },
+    {
+      "path": "scripts/test-patterns.js",
+      "coverage": "inventory_only",
+      "sha256": null,
+      "note": "Filename only; no semantic content-read or execution claim."
+    },
+    {
+      "path": "test/adaptive-timeframe-fee-model.test.js",
+      "coverage": "inventory_only",
+      "sha256": null,
+      "note": "Filename only; no semantic content-read or execution claim."
+    },
+    {
+      "path": "test/backtest-config-overrides.test.js",
+      "coverage": "inventory_only",
+      "sha256": null,
+      "note": "Filename only; no semantic content-read or execution claim."
+    },
+    {
+      "path": "test/backtest-recorder-scope.test.js",
+      "coverage": "inventory_only",
+      "sha256": null,
+      "note": "Filename only; no semantic content-read or execution claim."
+    },
+    {
+      "path": "test/backtest-report-asset-slug.test.js",
+      "coverage": "inventory_only",
+      "sha256": null,
+      "note": "Filename only; no semantic content-read or execution claim."
+    },
+    {
+      "path": "test/backtest-runner-runtime-path.test.js",
+      "coverage": "inventory_only",
+      "sha256": null,
+      "note": "Filename only; no semantic content-read or execution claim."
+    },
+    {
+      "path": "test/backtest-worker-env.test.js",
+      "coverage": "inventory_only",
+      "sha256": null,
+      "note": "Filename only; no semantic content-read or execution claim."
+    },
+    {
+      "path": "test/dashboard-pattern-contract.test.js",
+      "coverage": "inventory_only",
+      "sha256": null,
+      "note": "Filename only; no semantic content-read or execution claim."
+    },
+    {
+      "path": "test/dynamic-position-sizer-pattern-mitigation.test.js",
+      "coverage": "inventory_only",
+      "sha256": null,
+      "note": "Filename only; no semantic content-read or execution claim."
+    },
+    {
+      "path": "test/feature-flag-manager-no-emoji.test.js",
+      "coverage": "inventory_only",
+      "sha256": null,
+      "note": "Filename only; no semantic content-read or execution claim."
+    },
+    {
+      "path": "test/fee-model.test.js",
+      "coverage": "inventory_only",
+      "sha256": null,
+      "note": "Filename only; no semantic content-read or execution claim."
+    },
+    {
+      "path": "test/fixtures/backtest-matrix-boundaries.py",
+      "coverage": "inventory_only",
+      "sha256": null,
+      "note": "Filename only; no semantic content-read or execution claim."
+    },
+    {
+      "path": "test/fixtures/backtest-matrix-doctrine.py",
+      "coverage": "inventory_only",
+      "sha256": null,
+      "note": "Filename only; no semantic content-read or execution claim."
+    },
+    {
+      "path": "test/fixtures/backtest-matrix-observation.py",
+      "coverage": "inventory_only",
+      "sha256": null,
+      "note": "Filename only; no semantic content-read or execution claim."
+    },
+    {
+      "path": "test/fixtures/backtest-stock-identity.py",
+      "coverage": "inventory_only",
+      "sha256": null,
+      "note": "Filename only; no semantic content-read or execution claim."
+    },
+    {
+      "path": "test/fixtures/backtest-strategy-admission.py",
+      "coverage": "inventory_only",
+      "sha256": null,
+      "note": "Filename only; no semantic content-read or execution claim."
+    },
+    {
+      "path": "test/order-executor-trai-learning-payload.test.js",
+      "coverage": "inventory_only",
+      "sha256": null,
+      "note": "Filename only; no semantic content-read or execution claim."
+    },
+    {
+      "path": "test/parallel-backtest-solo-env.test.js",
+      "coverage": "inventory_only",
+      "sha256": null,
+      "note": "Filename only; no semantic content-read or execution claim."
+    },
+    {
+      "path": "test/pattern-card-flat-outcome.test.js",
+      "coverage": "inventory_only",
+      "sha256": null,
+      "note": "Filename only; no semantic content-read or execution claim."
+    },
+    {
+      "path": "test/pattern-maturity.test.js",
+      "coverage": "inventory_only",
+      "sha256": null,
+      "note": "Filename only; no semantic content-read or execution claim."
+    },
+    {
+      "path": "test/pattern-memory-eviction-boundary.test.js",
+      "coverage": "inventory_only",
+      "sha256": null,
+      "note": "Filename only; no semantic content-read or execution claim."
+    },
+    {
+      "path": "test/pattern-memory-flood.test.js",
+      "coverage": "inventory_only",
+      "sha256": null,
+      "note": "Filename only; no semantic content-read or execution claim."
+    },
+    {
+      "path": "test/pattern-memory-scope.test.js",
+      "coverage": "inventory_only",
+      "sha256": null,
+      "note": "Filename only; no semantic content-read or execution claim."
+    },
+    {
+      "path": "test/strategy-orchestrator-learning-shadow.test.js",
+      "coverage": "inventory_only",
+      "sha256": null,
+      "note": "Filename only; no semantic content-read or execution claim."
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "coverage": "inventory_only",
+      "sha256": null,
+      "note": "Filename only; no semantic content-read or execution claim."
+    },
+    {
+      "path": "trai_brain/mock_inference_server.py",
+      "coverage": "inventory_only",
+      "sha256": null,
+      "note": "Filename only; no semantic content-read or execution claim."
+    }
+  ],
+  "native_diagnostics": {
+    "executions": 2,
+    "reported_cases": 12,
+    "exit_statuses": [
+      0,
+      0
+    ],
+    "fixture_versions_preserved": [
+      "fixtures/memory-boundaries-v1.cjs",
+      "fixtures/harvest-contract-v1.cjs"
+    ],
+    "complete_receipts": [
+      "diagnostics/memory-boundaries-v1",
+      "diagnostics/harvest-contract-v1"
+    ],
+    "setup_failures": 0,
+    "scope": "Actual specified modules with synthetic files/inputs and explicit ConfigLoader stubs; no whole-runner/profitability/live-account verification."
+  },
+  "independence": {
+    "no_deliberate_comparison_before_freeze": true,
+    "incidental_exposure_record": "INDEPENDENCE.md",
+    "postponed_material": "Peer/prior technical reports, comparison documents, CHANGELOG narratives and technical handoffs; actual bank/state/model data excluded.",
+    "manual_premium_source_exception": "Parent explicitly approved current implementation ogz-meta/ledger/generate-premium-pattern-pack.js; no real input/output reads or execution."
+  },
+  "artifact_hash_rule": "All files in this assigned folder except MANIFEST.json and FREEZE.json are hashed below. FREEZE.json binds this manifest and REPORT.md. FREEZE.json own hash is delivered separately to avoid circular self-hashing.",
+  "artifacts": [
+    {
+      "path": "ALIGNMENT.md",
+      "sha256": "1e2bbe02422f7e2eba3fc4ed23ba75c706c4b36b6ad150d929af1d25bcf1b6b4",
+      "bytes": 29122,
+      "line_count": 200
+    },
+    {
+      "path": "FILENAME-EXPOSURE-command.json",
+      "sha256": "06a764b7f5d72f5689b31f1e2f5d376329101c0ced8615cb22759081d1750824",
+      "bytes": 246,
+      "line_count": 18
+    },
+    {
+      "path": "FILENAME-EXPOSURE.txt",
+      "sha256": "f60c9a3bd0fec2bdfd63b56afdd0ed4315b1b2c0d04a04c1400340d40d0b74e0",
+      "bytes": 9106,
+      "line_count": 134
+    },
+    {
+      "path": "FINAL-VERIFICATION.json",
+      "sha256": "f3a10f0de7ba2aa6ce9fc8715ffeb456ecc287654403a010bb7be46aa2e0ab3b",
+      "bytes": 2911,
+      "line_count": 61
+    },
+    {
+      "path": "INDEPENDENCE.md",
+      "sha256": "7430c31314602bc24d258c232d5653556b72a3a46a6a04fa54f495129ea91dc6",
+      "bytes": 4598,
+      "line_count": 19
+    },
+    {
+      "path": "INHERITED-SOURCE-DIFF-command.json",
+      "sha256": "557c8a9b54a83152516ddf1b31289d55f81dc65a573e2d9b1dea404cbfee8805",
+      "bytes": 1962,
+      "line_count": 64
+    },
+    {
+      "path": "INHERITED-SOURCE-DIFF.patch",
+      "sha256": "f704c8734d3b9b05202591be6c32db9adf0e29a1f9d33245bf3918338939d012",
+      "bytes": 40069,
+      "line_count": 931
+    },
+    {
+      "path": "INVENTORY.json",
+      "sha256": "4732f7a1255e3c4038ba593cdb3eac346781eb3e1843a1183bb0de9dab3d88b9",
+      "bytes": 2559,
+      "line_count": 76
+    },
+    {
+      "path": "REACHABILITY-SEARCH-command.json",
+      "sha256": "f14cb53fa9a64e88b24d01a95251276ee33c60b43c9b1f8f1a70642814f423c0",
+      "bytes": 626,
+      "line_count": 22
+    },
+    {
+      "path": "REACHABILITY-SEARCH.txt",
+      "sha256": "aa8e86a21f6a2e255fdbf7bda155f396b55c85e8d788336c94cc5c4f88bdbfd6",
+      "bytes": 8398,
+      "line_count": 80
+    },
+    {
+      "path": "REACHABILITY-SUPPLEMENT-1.txt",
+      "sha256": "87a67aa22f65e6f8a61c121f19eab990977dbad9011605e86c028f2b0ee07100",
+      "bytes": 280,
+      "line_count": 4
+    },
+    {
+      "path": "REACHABILITY-SUPPLEMENT-2.txt",
+      "sha256": "90098599ffabed8f2fb3f75e1f737c3dde7dced64aa6469d6f48c16be57d6e56",
+      "bytes": 851,
+      "line_count": 8
+    },
+    {
+      "path": "REACHABILITY-SUPPLEMENT-3.txt",
+      "sha256": "ab74dbd5ae6acf7dfc70b25e07fad40f4c5b73cd403329da47901630cc5cdce4",
+      "bytes": 2919,
+      "line_count": 32
+    },
+    {
+      "path": "REACHABILITY-SUPPLEMENT-command.json",
+      "sha256": "0c75f8dd59440680680e9aa5770b563c499834547762224ca17e45c492e0f6c5",
+      "bytes": 1776,
+      "line_count": 72
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "6026dd3fcc386eb3429e2f0d4200b11685dc8dac21119f6ca430df15f7c88da8",
+      "bytes": 57087,
+      "line_count": 213
+    },
+    {
+      "path": "SEARCH-RECOVERY-command.json",
+      "sha256": "ca3fb6dac750329c044d9ee587208da1a3842f38d101c6559afbc3c2d30963e8",
+      "bytes": 424,
+      "line_count": 18
+    },
+    {
+      "path": "SEARCH-RECOVERY.txt",
+      "sha256": "885978cf5d6a44994c29c7f710ef19525f20fb20c9f35711c70e03837263e111",
+      "bytes": 49587,
+      "line_count": 535
+    },
+    {
+      "path": "SOURCE-IDENTITY.json",
+      "sha256": "60dd64c0ef15eac29474cfd37828d8d76807a1054994087fa1c4e16fff561155",
+      "bytes": 20114,
+      "line_count": 466
+    },
+    {
+      "path": "SOURCE-READS.json",
+      "sha256": "3eb8d9fe837b6b6ce9fd9b3f98eb59815efb51191d9570163b805544225194a0",
+      "bytes": 68475,
+      "line_count": 2477
+    },
+    {
+      "path": "diagnostics/harvest-contract-v1/invocation.json",
+      "sha256": "dd495f67b4ae386e317601fd5d052da818e0a1149e1597fc5b34b7c8a912d2b6",
+      "bytes": 498,
+      "line_count": 14
+    },
+    {
+      "path": "diagnostics/harvest-contract-v1/result.json",
+      "sha256": "2d190e4d54e708c6235ce177062f91a9080e861d6153ee9a76e31cc87a0adf66",
+      "bytes": 742,
+      "line_count": 18
+    },
+    {
+      "path": "diagnostics/harvest-contract-v1/stderr.txt",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "line_count": 1
+    },
+    {
+      "path": "diagnostics/harvest-contract-v1/stdout.txt",
+      "sha256": "d958ff68e8bc8b87425f4f12344c63dec47eb68cf6b2a03dc98cc6aeea6da636",
+      "bytes": 1260,
+      "line_count": 4
+    },
+    {
+      "path": "diagnostics/memory-boundaries-v1/invocation.json",
+      "sha256": "4dab0e8aee97e824ffe637de812dfeb78b474ddbf157c967ff572fb4d86b1713",
+      "bytes": 500,
+      "line_count": 14
+    },
+    {
+      "path": "diagnostics/memory-boundaries-v1/result.json",
+      "sha256": "866af28d17f06e70bf2f3564bad6bb905f90efbf003f84dd9bfdc40f11568a03",
+      "bytes": 748,
+      "line_count": 18
+    },
+    {
+      "path": "diagnostics/memory-boundaries-v1/stderr.txt",
+      "sha256": "7b2195ece194cd3e16f724c30943d38447aa1ccf5d0458968b7c4238e79ce944",
+      "bytes": 755,
+      "line_count": 5
+    },
+    {
+      "path": "diagnostics/memory-boundaries-v1/stdout.txt",
+      "sha256": "a7f76043264720b1d4a421da4d8d6fabc4f03cfa8dbb7552c899e7b4a779feb0",
+      "bytes": 2199,
+      "line_count": 22
+    },
+    {
+      "path": "fixtures/harvest-contract-v1.cjs",
+      "sha256": "d856682ad5d16b38183603a9626e286977fadf631391cd31fd78a54543768496",
+      "bytes": 3084,
+      "line_count": 42
+    },
+    {
+      "path": "fixtures/memory-boundaries-v1.cjs",
+      "sha256": "96a962b7ca0f5fc1568357b54cdb68b8b49d835f759cf91ddd01e537f7bafbf0",
+      "bytes": 6342,
+      "line_count": 83
+    },
+    {
+      "path": "read-source.py",
+      "sha256": "f626654f33273533ece218665a77e8ccae1d70f419078fd0d7130834a18d9b66",
+      "bytes": 1088,
+      "line_count": 18
+    }
+  ],
+  "delivery_boundary": "Research only; parent owns review, CHANGELOG, atomic commit/push. No runtime activation or production repair is claimed."
+}

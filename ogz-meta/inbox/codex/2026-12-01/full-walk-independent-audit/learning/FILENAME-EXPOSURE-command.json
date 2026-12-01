@@ -1,0 +1,18 @@
+{
+  "argv": [
+    "git",
+    "ls-files",
+    "*pattern*",
+    "*Pattern*",
+    "*learn*",
+    "*Learn*",
+    "*train*",
+    "*Train*",
+    "*marketplace*",
+    "*Marketplace*",
+    "*pack*",
+    "*Pack*"
+  ],
+  "exit_status": 0,
+  "stderr": ""
+}

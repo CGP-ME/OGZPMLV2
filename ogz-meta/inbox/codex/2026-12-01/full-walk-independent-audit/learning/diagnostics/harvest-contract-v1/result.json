@@ -1,0 +1,18 @@
+{
+  "argv": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/learning/fixtures/harvest-contract-v1.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/learning/fixtures/harvest-contract-v1.cjs"
+  ],
+  "cwd": "/opt/ogzprime/OGZPMLV2",
+  "fixture_sha256": "d856682ad5d16b38183603a9626e286977fadf631391cd31fd78a54543768496",
+  "started_at": "2026-12-01T02:59:00.594737+00:00",
+  "ended_at": "2026-12-01T02:59:01.191650+00:00",
+  "exit_status": 0,
+  "stdout_sha256": "d958ff68e8bc8b87425f4f12344c63dec47eb68cf6b2a03dc98cc6aeea6da636",
+  "stderr_sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+}

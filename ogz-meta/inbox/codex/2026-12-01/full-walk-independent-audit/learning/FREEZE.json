@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "frozen_utc": "2026-12-01T03:21:59.540958+00:00",
+  "phase": "independent_first_pass",
+  "comparison_started": false,
+  "branch": "codex/archive-legacy-env",
+  "source_reference_head": "9b80c60f802b7bb2d26ca4046f23ca5ec271d440",
+  "observed_head_at_final_verification": "2dfce5a38777eadc74fc2c3003d5371c9bc9aaa8",
+  "report": {
+    "path": "REPORT.md",
+    "sha256": "6026dd3fcc386eb3429e2f0d4200b11685dc8dac21119f6ca430df15f7c88da8"
+  },
+  "manifest": {
+    "path": "MANIFEST.json",
+    "sha256": "713ec1f8e8e8e1659adc78701afd59233fa0e87433da406f366d9922cdea7af5"
+  },
+  "alignment": {
+    "path": "ALIGNMENT.md",
+    "sha256": "1e2bbe02422f7e2eba3fc4ed23ba75c706c4b36b6ad150d929af1d25bcf1b6b4"
+  },
+  "verification": {
+    "path": "FINAL-VERIFICATION.json",
+    "sha256": "f3a10f0de7ba2aa6ce9fc8715ffeb456ecc287654403a010bb7be46aa2e0ab3b"
+  },
+  "coverage_summary": {
+    "content_read_files": 59,
+    "full_files": 34,
+    "partial_files": 25,
+    "unique_source_lines_read": 15577,
+    "inventory_only_files": 28,
+    "governance_receipt": "ALIGNMENT.md (complete original plus supplement and archive-member evidence)"
+  },
+  "native_diagnostic_executions": 2,
+  "native_reported_cases": 12,
+  "immutable_rule": "Do not modify these frozen artifacts. Any later comparison, correction, or additional evidence must be a separate artifact retaining this receipt.",
+  "review_and_delivery": "Not yet parent-reviewed or delivered by this subagent; parent owns that process. Research artifacts only; no production/state/runtime change."
+}

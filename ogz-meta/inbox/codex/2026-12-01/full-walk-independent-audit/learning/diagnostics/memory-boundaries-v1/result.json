@@ -1,0 +1,18 @@
+{
+  "argv": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/learning/fixtures/memory-boundaries-v1.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/learning/fixtures/memory-boundaries-v1.cjs"
+  ],
+  "cwd": "/opt/ogzprime/OGZPMLV2",
+  "started_at": "2026-12-01T02:52:33.607285+00:00",
+  "fixture_sha256": "96a962b7ca0f5fc1568357b54cdb68b8b49d835f759cf91ddd01e537f7bafbf0",
+  "exit_status": 0,
+  "completed_at": "2026-12-01T02:52:34.226863+00:00",
+  "stdout_sha256": "a7f76043264720b1d4a421da4d8d6fabc4f03cfa8dbb7552c899e7b4a779feb0",
+  "stderr_sha256": "7b2195ece194cd3e16f724c30943d38447aa1ccf5d0458968b7c4238e79ce944"
+}

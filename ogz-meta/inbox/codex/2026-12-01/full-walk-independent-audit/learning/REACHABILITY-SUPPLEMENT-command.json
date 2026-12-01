@@ -1,0 +1,72 @@
+[
+  {
+    "argv": [
+      "rg",
+      "-n",
+      "--glob",
+      "*.js",
+      "--glob",
+      "*.cjs",
+      "--glob",
+      "*.py",
+      "--glob",
+      "*.json",
+      "--glob",
+      "!run-audit*",
+      "generate-premium-pattern-pack|generate-pattern-pack|loadPack|patternPackPath|refreshPatterns|refreshPatternPack|\\.refresh\\(",
+      "package.json",
+      "run-empire-v2.js",
+      "ogzprime-ssl-server.js",
+      "core",
+      "modules",
+      "tools",
+      "scripts",
+      "server",
+      "src",
+      "public/js/panels/configuration-settings.js"
+    ],
+    "exit_status": 0,
+    "stderr": "",
+    "output": "REACHABILITY-SUPPLEMENT-1.txt"
+  },
+  {
+    "argv": [
+      "rg",
+      "-n",
+      "--glob",
+      "*.js",
+      "--glob",
+      "*.cjs",
+      "--glob",
+      "!run-audit*",
+      "PerformanceDashboardIntegration|new PerformanceValidator|new PIDController|new DynamicPositionSizer|new PositionSizer|new PatternQualityScoring|new PatternMemoryBank|ModuleLoader|moduleLoader",
+      "run-empire-v2.js",
+      "core",
+      "foundation",
+      "modules",
+      "brokers",
+      "server",
+      "src"
+    ],
+    "exit_status": 0,
+    "stderr": "",
+    "output": "REACHABILITY-SUPPLEMENT-2.txt"
+  },
+  {
+    "argv": [
+      "rg",
+      "-n",
+      "evaluateExit|startTracking|stopTracking|patternExitModel|PIDController|pidController|PatternQualityScoring|performanceAnalyzer\\.processTrade|learningSnapshot|memoryAdjustment",
+      "run-empire-v2.js",
+      "core/TradingLoop.js",
+      "core/OrderExecutor.js",
+      "core/TRAIDecisionModule.js",
+      "core/StrategyOrchestrator.js",
+      "core/PatternBasedExitModel.js",
+      "core/PIDController.js"
+    ],
+    "exit_status": 0,
+    "stderr": "",
+    "output": "REACHABILITY-SUPPLEMENT-3.txt"
+  }
+]

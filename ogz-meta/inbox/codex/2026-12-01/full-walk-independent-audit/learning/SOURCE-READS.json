@@ -1,0 +1,2477 @@
+[
+  {
+    "path": "core/UnifiedPatternMemory.js",
+    "line_count": 1210,
+    "sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+    "range": [
+      1,
+      450
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/PatternScope.js",
+    "line_count": 93,
+    "sha256": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+    "range": [
+      1,
+      93
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/UnifiedPatternMemory.js",
+    "line_count": 1210,
+    "sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+    "range": [
+      451,
+      850
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/UnifiedPatternMemory.js",
+    "line_count": 1210,
+    "sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+    "range": [
+      851,
+      1210
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/FeatureExtractor.js",
+    "line_count": 319,
+    "sha256": "b5be346ab3c8d62be1c42b2ca81b7161ff1c26f7b9bbd918e1cdab352ae7daf4",
+    "range": [
+      1,
+      319
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/EnhancedPatternRecognition.js",
+    "line_count": 785,
+    "sha256": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+    "range": [
+      1,
+      430
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/EnhancedPatternRecognition.js",
+    "line_count": 785,
+    "sha256": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+    "range": [
+      431,
+      785
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line_count": 3121,
+    "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+    "range": [
+      510,
+      612
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line_count": 3121,
+    "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+    "range": [
+      1820,
+      1890
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/TradingLoop.js",
+    "line_count": 2312,
+    "sha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e",
+    "range": [
+      1960,
+      2118
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/TradingLoop.js",
+    "line_count": 2312,
+    "sha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e",
+    "range": [
+      2150,
+      2178
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/TradingLoop.js",
+    "line_count": 2312,
+    "sha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e",
+    "range": [
+      730,
+      778
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line_count": 5835,
+    "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+    "range": [
+      2050,
+      2165
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line_count": 5835,
+    "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+    "range": [
+      5025,
+      5044
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line_count": 5835,
+    "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+    "range": [
+      5160,
+      5223
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "config/settings.json",
+    "line_count": 3931,
+    "sha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+    "range": [
+      110,
+      152
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "config/settings.json",
+    "line_count": 3931,
+    "sha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+    "range": [
+      1560,
+      1740
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "config/settings.json",
+    "line_count": 3931,
+    "sha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+    "range": [
+      3688,
+      3850
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "config/internals.json",
+    "line_count": 2939,
+    "sha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+    "range": [
+      1400,
+      1458
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "config/internals.json",
+    "line_count": 2939,
+    "sha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+    "range": [
+      2815,
+      2850
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/PIDController.js",
+    "line_count": 378,
+    "sha256": "0547d70f57b72b1a6f44ea5562a4d21036c4b31bdd4bb24711e7959ac93213d4",
+    "range": [
+      1,
+      378
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/DynamicPositionSizer.js",
+    "line_count": 387,
+    "sha256": "14f5141e872b2ff74b7c2e0cd3a245a322f065fc99905c4c77ef80f5e6bc7f29",
+    "range": [
+      1,
+      225
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/DynamicPositionSizer.js",
+    "line_count": 387,
+    "sha256": "14f5141e872b2ff74b7c2e0cd3a245a322f065fc99905c4c77ef80f5e6bc7f29",
+    "range": [
+      226,
+      387
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/TRAIPatternIntegration.js",
+    "line_count": 243,
+    "sha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+    "range": [
+      1,
+      243
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line_count": 5835,
+    "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+    "range": [
+      3240,
+      3355
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line_count": 5835,
+    "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+    "range": [
+      3950,
+      4048
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line_count": 5835,
+    "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+    "range": [
+      4800,
+      4925
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line_count": 5835,
+    "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+    "range": [
+      5635,
+      5705
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line_count": 4050,
+    "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+    "range": [
+      680,
+      730
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line_count": 4050,
+    "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+    "range": [
+      1054,
+      1075
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "scripts/test-isolated.py",
+    "line_count": 114,
+    "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+    "range": [
+      1,
+      114
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line_count": 1195,
+    "sha256": "b0f50bb1a43f353ce8608812815a24dc5a35f335bf69a08500b508b32209d701",
+    "range": [
+      20,
+      180
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line_count": 1195,
+    "sha256": "b0f50bb1a43f353ce8608812815a24dc5a35f335bf69a08500b508b32209d701",
+    "range": [
+      186,
+      345
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line_count": 1195,
+    "sha256": "b0f50bb1a43f353ce8608812815a24dc5a35f335bf69a08500b508b32209d701",
+    "range": [
+      495,
+      575
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line_count": 1195,
+    "sha256": "b0f50bb1a43f353ce8608812815a24dc5a35f335bf69a08500b508b32209d701",
+    "range": [
+      1120,
+      1170
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/trai_core.js",
+    "line_count": 1132,
+    "sha256": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810",
+    "range": [
+      735,
+      842
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "test/helpers/require-isolation.cjs",
+    "line_count": 17,
+    "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+    "range": [
+      1,
+      17
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/CandleHelper.js",
+    "line_count": 104,
+    "sha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+    "range": [
+      1,
+      104
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/PatternMaturity.js",
+    "line_count": 95,
+    "sha256": "4900b8a6e23206d305a5a9767d8d05ed5c15e283236f7c59f527057bd72ab878",
+    "range": [
+      1,
+      95
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/PatternQualityScoring.js",
+    "line_count": 209,
+    "sha256": "7aef5d7033cc2f24dae3c31449764cb53ae8e9c9dc738f2455b761db6b0aff93",
+    "range": [
+      1,
+      209
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/PatternMemoryBank.js",
+    "line_count": 1181,
+    "sha256": "02a9d1c60dce0b2736d9993d008f05ed8ce85b48d8410a31449c5d9447a27707",
+    "range": [
+      177,
+      260
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/PatternMemoryBank.js",
+    "line_count": 1181,
+    "sha256": "02a9d1c60dce0b2736d9993d008f05ed8ce85b48d8410a31449c5d9447a27707",
+    "range": [
+      330,
+      430
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/PatternMemoryBank.js",
+    "line_count": 1181,
+    "sha256": "02a9d1c60dce0b2736d9993d008f05ed8ce85b48d8410a31449c5d9447a27707",
+    "range": [
+      480,
+      650
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/PatternMemoryBank.js",
+    "line_count": 1181,
+    "sha256": "02a9d1c60dce0b2736d9993d008f05ed8ce85b48d8410a31449c5d9447a27707",
+    "range": [
+      780,
+      865
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/PatternBasedExitModel.js",
+    "line_count": 529,
+    "sha256": "ab3976d2905f489c0d1d130fe310330cca78546c04906e8cd24998fe69dcba52",
+    "range": [
+      1,
+      180
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/PatternBasedExitModel.js",
+    "line_count": 529,
+    "sha256": "ab3976d2905f489c0d1d130fe310330cca78546c04906e8cd24998fe69dcba52",
+    "range": [
+      181,
+      529
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "trai_brain/data_ingestion.py",
+    "line_count": 867,
+    "sha256": "609a5c33e1c56d0b48493161aee1ca4a868b55432450b51d448795171b251c0d",
+    "range": [
+      1,
+      867
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "trai_brain/inference.py",
+    "line_count": 61,
+    "sha256": "a148987be5b7e635b2b037339f1fb04f419e1e39a8f6edd5aae797f6850eb401",
+    "range": [
+      1,
+      61
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "trai_brain/trai_core.js",
+    "line_count": 9,
+    "sha256": "e6932156b3cac221eb134df55af716316299b7b319ae5750ed9a93d19d462f55",
+    "range": [
+      1,
+      9
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "trai_brain/data_ingestion.py",
+    "line_count": 867,
+    "sha256": "609a5c33e1c56d0b48493161aee1ca4a868b55432450b51d448795171b251c0d",
+    "range": [
+      1,
+      220
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "trai_brain/data_ingestion.py",
+    "line_count": 867,
+    "sha256": "609a5c33e1c56d0b48493161aee1ca4a868b55432450b51d448795171b251c0d",
+    "range": [
+      221,
+      440
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "trai_brain/data_ingestion.py",
+    "line_count": 867,
+    "sha256": "609a5c33e1c56d0b48493161aee1ca4a868b55432450b51d448795171b251c0d",
+    "range": [
+      441,
+      660
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "trai_brain/data_ingestion.py",
+    "line_count": 867,
+    "sha256": "609a5c33e1c56d0b48493161aee1ca4a868b55432450b51d448795171b251c0d",
+    "range": [
+      661,
+      867
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "trai_brain/inference.py",
+    "line_count": 61,
+    "sha256": "a148987be5b7e635b2b037339f1fb04f419e1e39a8f6edd5aae797f6850eb401",
+    "range": [
+      1,
+      61
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "trai_brain/trai_core.js",
+    "line_count": 9,
+    "sha256": "e6932156b3cac221eb134df55af716316299b7b319ae5750ed9a93d19d462f55",
+    "range": [
+      1,
+      9
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "tools/harvest-pattern-pack.js",
+    "line_count": 333,
+    "sha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+    "range": [
+      1,
+      250
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/BacktestRecorder.js",
+    "line_count": 807,
+    "sha256": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6",
+    "range": [
+      300,
+      390
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line_count": 3121,
+    "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+    "range": [
+      1536,
+      1555
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line_count": 3121,
+    "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+    "range": [
+      2200,
+      2245
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/TradingLoop.js",
+    "line_count": 2312,
+    "sha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e",
+    "range": [
+      1895,
+      1925
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "tools/harvest-pattern-pack.js",
+    "line_count": 333,
+    "sha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+    "range": [
+      251,
+      333
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/BacktestRecorder.js",
+    "line_count": 807,
+    "sha256": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6",
+    "range": [
+      386,
+      422
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/SessionRouter.js",
+    "line_count": 2032,
+    "sha256": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563",
+    "range": [
+      1030,
+      1135
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/BacktestRunner.js",
+    "line_count": 580,
+    "sha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e",
+    "range": [
+      385,
+      406
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "foundation/ConfigLoader.js",
+    "line_count": 4658,
+    "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+    "range": [
+      930,
+      990
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "foundation/ConfigLoader.js",
+    "line_count": 4658,
+    "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+    "range": [
+      1090,
+      1125
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "foundation/ConfigLoader.js",
+    "line_count": 4658,
+    "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+    "range": [
+      1820,
+      1855
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "tools/matrix-sweep.js",
+    "line_count": 1199,
+    "sha256": "461b95e9f4cd4be243edbe4d21a988efab008a6691de8afe2b2add11b034a0c0",
+    "range": [
+      530,
+      560
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "tools/matrix-sweep.js",
+    "line_count": 1199,
+    "sha256": "461b95e9f4cd4be243edbe4d21a988efab008a6691de8afe2b2add11b034a0c0",
+    "range": [
+      730,
+      795
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "tools/matrix-sweep.js",
+    "line_count": 1199,
+    "sha256": "461b95e9f4cd4be243edbe4d21a988efab008a6691de8afe2b2add11b034a0c0",
+    "range": [
+      970,
+      1002
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "config/internals.json",
+    "line_count": 2939,
+    "sha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+    "range": [
+      2420,
+      2460
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line_count": 4050,
+    "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+    "range": [
+      625,
+      670
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/TradeReplayCapture.js",
+    "line_count": 436,
+    "sha256": "9486de296e800801415d41c752edbcccdf98646905d8e9fb15beef5eafef879a",
+    "range": [
+      1,
+      240
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/TradeReplayCapture.js",
+    "line_count": 436,
+    "sha256": "9486de296e800801415d41c752edbcccdf98646905d8e9fb15beef5eafef879a",
+    "range": [
+      241,
+      436
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "trai_brain/memory_store.js",
+    "line_count": 243,
+    "sha256": "6516ce04653475b4b71595c78ee7fbfe0e15e8c7ed77db6a7016edcea3afff96",
+    "range": [
+      1,
+      243
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/trai_core.js",
+    "line_count": 1132,
+    "sha256": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810",
+    "range": [
+      39,
+      125
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/trai_core.js",
+    "line_count": 1132,
+    "sha256": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810",
+    "range": [
+      300,
+      330
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/trai_core.js",
+    "line_count": 1132,
+    "sha256": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810",
+    "range": [
+      740,
+      842
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line_count": 1195,
+    "sha256": "b0f50bb1a43f353ce8608812815a24dc5a35f335bf69a08500b508b32209d701",
+    "range": [
+      35,
+      110
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line_count": 1195,
+    "sha256": "b0f50bb1a43f353ce8608812815a24dc5a35f335bf69a08500b508b32209d701",
+    "range": [
+      180,
+      275
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/TradingLoop.js",
+    "line_count": 2312,
+    "sha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e",
+    "range": [
+      1820,
+      1920
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line_count": 5835,
+    "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+    "range": [
+      4925,
+      5045
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line_count": 5835,
+    "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+    "range": [
+      5605,
+      5668
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/trai_core.js",
+    "line_count": 1132,
+    "sha256": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810",
+    "range": [
+      640,
+      714
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/trai_core.js",
+    "line_count": 1132,
+    "sha256": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810",
+    "range": [
+      125,
+      180
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/trai_core.js",
+    "line_count": 1132,
+    "sha256": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810",
+    "range": [
+      183,
+      264
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/trai_core.js",
+    "line_count": 1132,
+    "sha256": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810",
+    "range": [
+      715,
+      738
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/persistent_llm_client.js",
+    "line_count": 828,
+    "sha256": "fe775717cd69489036a244d890d5c50ec5daf2d27f75a2b8f228234a9e5b6039",
+    "range": [
+      1,
+      200
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line_count": 599,
+    "sha256": "ccabedf2e3f2f744137a9bc0c2da14b2a3b6fedf10a92cff3a6151326f7914a8",
+    "range": [
+      1,
+      160
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/TradingLoop.js",
+    "line_count": 2312,
+    "sha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e",
+    "range": [
+      2120,
+      2175
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line_count": 5835,
+    "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+    "range": [
+      4633,
+      4662
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line_count": 5835,
+    "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+    "range": [
+      5260,
+      5280
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "trai_brain/persistent_llm_client.js",
+    "line_count": 5,
+    "sha256": "b6237d26ae3f598d0bcbe3b7cf71d67b4e366cae04b2d96d03fa95bd23dbaeae",
+    "range": [
+      1,
+      5
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "tools/harvest-pattern-pack.js",
+    "line_count": 333,
+    "sha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+    "range": [
+      1,
+      82
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "tools/harvest-pattern-pack.js",
+    "line_count": 333,
+    "sha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+    "range": [
+      178,
+      245
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "tools/harvest-pattern-pack.js",
+    "line_count": 333,
+    "sha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+    "range": [
+      319,
+      333
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/TRAIPatternIntegration.js",
+    "line_count": 243,
+    "sha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+    "range": [
+      70,
+      121
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/TRAIPatternIntegration.js",
+    "line_count": 243,
+    "sha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+    "range": [
+      140,
+      215
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/EnhancedPatternRecognition.js",
+    "line_count": 785,
+    "sha256": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+    "range": [
+      140,
+      168
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/EnhancedPatternRecognition.js",
+    "line_count": 785,
+    "sha256": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+    "range": [
+      252,
+      285
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/EnhancedPatternRecognition.js",
+    "line_count": 785,
+    "sha256": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+    "range": [
+      166,
+      252
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/EnhancedPatternRecognition.js",
+    "line_count": 785,
+    "sha256": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+    "range": [
+      770,
+      785
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/FeatureExtractor.js",
+    "line_count": 319,
+    "sha256": "b5be346ab3c8d62be1c42b2ca81b7161ff1c26f7b9bbd918e1cdab352ae7daf4",
+    "range": [
+      20,
+      172
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "tools/harvest-pattern-pack.js",
+    "line_count": 333,
+    "sha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+    "range": [
+      82,
+      176
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "tools/harvest-pattern-pack.js",
+    "line_count": 333,
+    "sha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+    "range": [
+      280,
+      300
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/EnhancedPatternRecognition.js",
+    "line_count": 785,
+    "sha256": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+    "range": [
+      14,
+      85
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/OptimizedIndicators.js",
+    "line_count": 592,
+    "sha256": "4d267fd3fc955b05e42732e02f679bb34cbfe91627b0078dcf784c5058df7c76",
+    "range": [
+      1,
+      90
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/FeatureExtractor.js",
+    "line_count": 319,
+    "sha256": "b5be346ab3c8d62be1c42b2ca81b7161ff1c26f7b9bbd918e1cdab352ae7daf4",
+    "range": [
+      1,
+      20
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/FeatureExtractor.js",
+    "line_count": 319,
+    "sha256": "b5be346ab3c8d62be1c42b2ca81b7161ff1c26f7b9bbd918e1cdab352ae7daf4",
+    "range": [
+      173,
+      267
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line_count": 599,
+    "sha256": "ccabedf2e3f2f744137a9bc0c2da14b2a3b6fedf10a92cff3a6151326f7914a8",
+    "range": [
+      161,
+      380
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line_count": 599,
+    "sha256": "ccabedf2e3f2f744137a9bc0c2da14b2a3b6fedf10a92cff3a6151326f7914a8",
+    "range": [
+      381,
+      599
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/TradeJournalBridge.js",
+    "line_count": 1767,
+    "sha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+    "range": [
+      740,
+      825
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/TradeJournalBridge.js",
+    "line_count": 1767,
+    "sha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+    "range": [
+      1080,
+      1135
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "trai_brain/inference_server.py",
+    "line_count": 211,
+    "sha256": "623a882151e84ce4a9ccd5b75b0feed907196868f7961f426b75145ec430c1cf",
+    "range": [
+      1,
+      211
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "trai_brain/inference_server_gguf.py",
+    "line_count": 134,
+    "sha256": "272d61baa1b58e1ed6144abba6cfa4cc752d989895b52a28dc1a4dcc5e8726d0",
+    "range": [
+      1,
+      134
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "scripts/cleanup-patterns.js",
+    "line_count": 61,
+    "sha256": "5dc224af6a83f2273e5e6ed99a7211e3ffc386c4700b13bf472b039b84fb25f4",
+    "range": [
+      1,
+      61
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "server/dashboard-pattern-contract.js",
+    "line_count": 120,
+    "sha256": "d9c381e9219624390803cbcce816bad8a2fb38df11d1ea40a69397450b05015b",
+    "range": [
+      1,
+      120
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "trai_brain/Modelfile.trai",
+    "line_count": 8,
+    "sha256": "561c324ba39d72e8008bed466d9d7a1906e82e813c7481e6dcd53ebe76d4754f",
+    "range": [
+      1,
+      8
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/ReplayClosedCandleBoundary.js",
+    "line_count": 32,
+    "sha256": "dae0b940c1f11321326472449cdb78fa2271ea00e8af5dea0e9943d8d292657e",
+    "range": [
+      1,
+      32
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/UnifiedPatternMemory.js",
+    "line_count": 1210,
+    "sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+    "range": [
+      105,
+      270
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/UnifiedPatternMemory.js",
+    "line_count": 1210,
+    "sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+    "range": [
+      395,
+      525
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/UnifiedPatternMemory.js",
+    "line_count": 1210,
+    "sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+    "range": [
+      585,
+      630
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/TradingLoop.js",
+    "line_count": 2312,
+    "sha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e",
+    "range": [
+      1970,
+      2080
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line_count": 3121,
+    "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+    "range": [
+      540,
+      615
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line_count": 3121,
+    "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+    "range": [
+      1830,
+      1868
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line_count": 3121,
+    "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+    "range": [
+      2220,
+      2250
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line_count": 5835,
+    "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+    "range": [
+      2050,
+      2132
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/EnhancedPatternRecognition.js",
+    "line_count": 785,
+    "sha256": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+    "range": [
+      332,
+      482
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/UnifiedPatternMemory.js",
+    "line_count": 1210,
+    "sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+    "range": [
+      1030,
+      1160
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/UnifiedPatternMemory.js",
+    "line_count": 1210,
+    "sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+    "range": [
+      315,
+      380
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/UnifiedPatternMemory.js",
+    "line_count": 1210,
+    "sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+    "range": [
+      555,
+      584
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/PatternScope.js",
+    "line_count": 93,
+    "sha256": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+    "range": [
+      1,
+      93
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/UnifiedPatternMemory.js",
+    "line_count": 1210,
+    "sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+    "range": [
+      640,
+      818
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/EnhancedPatternRecognition.js",
+    "line_count": 785,
+    "sha256": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+    "range": [
+      483,
+      724
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/PatternBasedExitModel.js",
+    "line_count": 529,
+    "sha256": "ab3976d2905f489c0d1d130fe310330cca78546c04906e8cd24998fe69dcba52",
+    "range": [
+      168,
+      270
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/PIDController.js",
+    "line_count": 378,
+    "sha256": "0547d70f57b72b1a6f44ea5562a4d21036c4b31bdd4bb24711e7959ac93213d4",
+    "range": [
+      124,
+      359
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/FeatureFlagManager.js",
+    "line_count": 323,
+    "sha256": "38d64b660fe2a4e93efa6cd2c402c07d3596d641cd08ccf0fb01ed7806569efd",
+    "range": [
+      1,
+      150
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line_count": 4050,
+    "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+    "range": [
+      700,
+      720
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/PositionSizer.js",
+    "line_count": 188,
+    "sha256": "e98e07537ffcf3d857871f6aff518eddd0d06c071d979620afa8a609a5dffcba",
+    "range": [
+      1,
+      180
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/WebSocketManager.js",
+    "line_count": 527,
+    "sha256": "318df3b733589c19862a36edd4e19189120e780e88ae8b8b8fe1a8777df7e98b",
+    "range": [
+      112,
+      170
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "public/js/panels/configuration-settings.js",
+    "line_count": 657,
+    "sha256": "cc187751605195eae2a9afbd69e56c90061bf59259a50413f15a300ca0ea6c43",
+    "range": [
+      389,
+      468
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "foundation/ConfigLoader.js",
+    "line_count": 4658,
+    "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+    "range": [
+      4209,
+      4403
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line_count": 4050,
+    "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+    "range": [
+      1080,
+      1120
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "public/js/panels/configuration-settings.js",
+    "line_count": 657,
+    "sha256": "cc187751605195eae2a9afbd69e56c90061bf59259a50413f15a300ca0ea6c43",
+    "range": [
+      500,
+      565
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/PositionSizer.js",
+    "line_count": 188,
+    "sha256": "e98e07537ffcf3d857871f6aff518eddd0d06c071d979620afa8a609a5dffcba",
+    "range": [
+      180,
+      188
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line_count": 1175,
+    "sha256": "c7c39eca75304124e1f9f197d0cd885759115dc7b3ade45c1ba0c5a5b8214ab2",
+    "range": [
+      178,
+      284
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line_count": 1175,
+    "sha256": "c7c39eca75304124e1f9f197d0cd885759115dc7b3ade45c1ba0c5a5b8214ab2",
+    "range": [
+      698,
+      750
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line_count": 1175,
+    "sha256": "c7c39eca75304124e1f9f197d0cd885759115dc7b3ade45c1ba0c5a5b8214ab2",
+    "range": [
+      843,
+      920
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "line_count": 1175,
+    "sha256": "c7c39eca75304124e1f9f197d0cd885759115dc7b3ade45c1ba0c5a5b8214ab2",
+    "range": [
+      1013,
+      1080
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "public/js/panels/pattern-card.js",
+    "line_count": 1195,
+    "sha256": "46c17424f943e691fa30178c4a4b657ae3cf01e533ed9576c11f8022f253d09a",
+    "range": [
+      505,
+      518
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "public/js/panels/pattern-card.js",
+    "line_count": 1195,
+    "sha256": "46c17424f943e691fa30178c4a4b657ae3cf01e533ed9576c11f8022f253d09a",
+    "range": [
+      615,
+      655
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "public/js/panels/pattern-card.js",
+    "line_count": 1195,
+    "sha256": "46c17424f943e691fa30178c4a4b657ae3cf01e533ed9576c11f8022f253d09a",
+    "range": [
+      960,
+      1017
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/TradingLoop.js",
+    "line_count": 2312,
+    "sha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e",
+    "range": [
+      730,
+      750
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line_count": 5835,
+    "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+    "range": [
+      620,
+      662
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line_count": 4050,
+    "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+    "range": [
+      245,
+      264
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line_count": 4050,
+    "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+    "range": [
+      2350,
+      2407
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/SessionRouter.js",
+    "line_count": 2032,
+    "sha256": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563",
+    "range": [
+      1030,
+      1125
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line_count": 4050,
+    "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+    "range": [
+      3431,
+      3520
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line_count": 4050,
+    "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+    "range": [
+      3594,
+      3616
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/BacktestRunner.js",
+    "line_count": 580,
+    "sha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e",
+    "range": [
+      385,
+      406
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line_count": 1195,
+    "sha256": "b0f50bb1a43f353ce8608812815a24dc5a35f335bf69a08500b508b32209d701",
+    "range": [
+      580,
+      646
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line_count": 1195,
+    "sha256": "b0f50bb1a43f353ce8608812815a24dc5a35f335bf69a08500b508b32209d701",
+    "range": [
+      940,
+      1025
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/TradingLoop.js",
+    "line_count": 2312,
+    "sha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e",
+    "range": [
+      750,
+      759
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/UnifiedPatternMemory.js",
+    "line_count": 1210,
+    "sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+    "range": [
+      963,
+      1024
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/PerformanceValidator.js",
+    "line_count": 419,
+    "sha256": "a5d5b551330a5d28c6a9b218db672ae6c309d0f92620fe72cd9eb8243fffd47e",
+    "range": [
+      1,
+      130
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/PerformanceValidator.js",
+    "line_count": 419,
+    "sha256": "a5d5b551330a5d28c6a9b218db672ae6c309d0f92620fe72cd9eb8243fffd47e",
+    "range": [
+      250,
+      370
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/dto/DecisionLedgerSchema.js",
+    "line_count": 254,
+    "sha256": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+    "range": [
+      1,
+      150
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/PerformanceDashboardIntegration.js",
+    "line_count": 205,
+    "sha256": "ea526c5d71d26ee45d5ffa8d1197f37097727b8988524aa6c3b76761a3bde57e",
+    "range": [
+      1,
+      120
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/PerformanceValidator.js",
+    "line_count": 419,
+    "sha256": "a5d5b551330a5d28c6a9b218db672ae6c309d0f92620fe72cd9eb8243fffd47e",
+    "range": [
+      130,
+      205
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/BacktestRecorder.js",
+    "line_count": 807,
+    "sha256": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6",
+    "range": [
+      300,
+      340
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "foundation/ConfigLoader.js",
+    "line_count": 4658,
+    "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+    "range": [
+      2734,
+      2762
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/PerformanceValidator.js",
+    "line_count": 419,
+    "sha256": "a5d5b551330a5d28c6a9b218db672ae6c309d0f92620fe72cd9eb8243fffd47e",
+    "range": [
+      130,
+      205
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/BacktestRecorder.js",
+    "line_count": 807,
+    "sha256": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6",
+    "range": [
+      300,
+      340
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/PerformanceDashboardIntegration.js",
+    "line_count": 205,
+    "sha256": "ea526c5d71d26ee45d5ffa8d1197f37097727b8988524aa6c3b76761a3bde57e",
+    "range": [
+      121,
+      205
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/PerformanceValidator.js",
+    "line_count": 419,
+    "sha256": "a5d5b551330a5d28c6a9b218db672ae6c309d0f92620fe72cd9eb8243fffd47e",
+    "range": [
+      206,
+      249
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/PerformanceValidator.js",
+    "line_count": 419,
+    "sha256": "a5d5b551330a5d28c6a9b218db672ae6c309d0f92620fe72cd9eb8243fffd47e",
+    "range": [
+      371,
+      419
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/UnifiedPatternMemory.js",
+    "line_count": 1210,
+    "sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+    "range": [
+      315,
+      460
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/UnifiedPatternMemory.js",
+    "line_count": 1210,
+    "sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+    "range": [
+      1030,
+      1135
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/UnifiedPatternMemory.js",
+    "line_count": 1210,
+    "sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+    "range": [
+      146,
+      270
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/PatternScope.js",
+    "line_count": 93,
+    "sha256": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+    "range": [
+      1,
+      93
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/EnhancedPatternRecognition.js",
+    "line_count": 785,
+    "sha256": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+    "range": [
+      410,
+      469
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/EnhancedPatternRecognition.js",
+    "line_count": 785,
+    "sha256": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+    "range": [
+      1,
+      45
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/EnhancedPatternRecognition.js",
+    "line_count": 785,
+    "sha256": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+    "range": [
+      150,
+      270
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/FeatureExtractor.js",
+    "line_count": 319,
+    "sha256": "b5be346ab3c8d62be1c42b2ca81b7161ff1c26f7b9bbd918e1cdab352ae7daf4",
+    "range": [
+      67,
+      171
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/TradingLoop.js",
+    "line_count": 2312,
+    "sha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e",
+    "range": [
+      1980,
+      2068
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/EnhancedPatternRecognition.js",
+    "line_count": 785,
+    "sha256": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+    "range": [
+      267,
+      337
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line_count": 1195,
+    "sha256": "b0f50bb1a43f353ce8608812815a24dc5a35f335bf69a08500b508b32209d701",
+    "range": [
+      474,
+      514
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/trai_core.js",
+    "line_count": 1132,
+    "sha256": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810",
+    "range": [
+      750,
+      795
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line_count": 5835,
+    "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+    "range": [
+      2050,
+      2125
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line_count": 3121,
+    "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+    "range": [
+      1832,
+      1870
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "tools/single-backtest.js",
+    "line_count": 187,
+    "sha256": "5417027ed2cb97420f8638408cc086978ec72d1ed9827f8167cadefdd406ccc4",
+    "range": [
+      1,
+      187
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "tools/backtest-worker-env.js",
+    "line_count": 235,
+    "sha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+    "range": [
+      1,
+      140
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "tools/parallel-backtest.js",
+    "line_count": 910,
+    "sha256": "07dbefc865903c5100e93119015656d839c953ec877ce5ef73dc5c0833a73e72",
+    "range": [
+      55,
+      100
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "tools/parallel-backtest.js",
+    "line_count": 910,
+    "sha256": "07dbefc865903c5100e93119015656d839c953ec877ce5ef73dc5c0833a73e72",
+    "range": [
+      340,
+      395
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "package.json",
+    "line_count": 85,
+    "sha256": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d",
+    "range": [
+      1,
+      85
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "ogz-meta/ledger/generate-premium-pattern-pack.js",
+    "line_count": 316,
+    "sha256": "5052fc1b7d6b13a0d7b8e1604d82bc378fd8a8ef3472336987a94961e6f4aa04",
+    "range": [
+      1,
+      316
+    ],
+    "kind": "content",
+    "note": "Named current optional implementation file only; not a historical finding/report. Static read; never executed. Explicit read exception to broad ogz-meta guard in administrative helper."
+  },
+  {
+    "path": "tools/backtest-worker-env.js",
+    "line_count": 235,
+    "sha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+    "range": [
+      141,
+      235
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "tools/backtest-matrix.py",
+    "line_count": 745,
+    "sha256": "6fc4d360cdbe4e3749b9fe7e7bbef5a187509c2ed35f36e4b9df94ec48d09ad8",
+    "range": [
+      340,
+      470
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "config/settings.json",
+    "line_count": 3931,
+    "sha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+    "range": [
+      180,
+      195
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "config/settings.json",
+    "line_count": 3931,
+    "sha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+    "range": [
+      273,
+      292
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "config/settings.json",
+    "line_count": 3931,
+    "sha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+    "range": [
+      390,
+      408
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "config/settings.json",
+    "line_count": 3931,
+    "sha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+    "range": [
+      508,
+      526
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "config/settings.json",
+    "line_count": 3931,
+    "sha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+    "range": [
+      628,
+      646
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "config/settings.json",
+    "line_count": 3931,
+    "sha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+    "range": [
+      748,
+      766
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "config/settings.json",
+    "line_count": 3931,
+    "sha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+    "range": [
+      866,
+      884
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "config/settings.json",
+    "line_count": 3931,
+    "sha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+    "range": [
+      984,
+      1002
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/UnifiedPatternMemory.js",
+    "line_count": 1210,
+    "sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+    "range": [
+      981,
+      1025
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/PatternMaturity.js",
+    "line_count": 95,
+    "sha256": "4900b8a6e23206d305a5a9767d8d05ed5c15e283236f7c59f527057bd72ab878",
+    "range": [
+      1,
+      95
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "run-empire-v2.js",
+    "line_count": 4050,
+    "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+    "range": [
+      3460,
+      3505
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/BacktestRunner.js",
+    "line_count": 580,
+    "sha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e",
+    "range": [
+      385,
+      406
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "server/dashboard-pattern-contract.js",
+    "line_count": 120,
+    "sha256": "d9c381e9219624390803cbcce816bad8a2fb38df11d1ea40a69397450b05015b",
+    "range": [
+      1,
+      120
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "public/js/panels/pattern-card.js",
+    "line_count": 1195,
+    "sha256": "46c17424f943e691fa30178c4a4b657ae3cf01e533ed9576c11f8022f253d09a",
+    "range": [
+      505,
+      518
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "line_count": 5835,
+    "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+    "range": [
+      3240,
+      3325
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "line_count": 3121,
+    "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+    "range": [
+      545,
+      606
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/TRAIDecisionModule.js",
+    "line_count": 1195,
+    "sha256": "b0f50bb1a43f353ce8608812815a24dc5a35f335bf69a08500b508b32209d701",
+    "range": [
+      180,
+      255
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/PIDController.js",
+    "line_count": 378,
+    "sha256": "0547d70f57b72b1a6f44ea5562a4d21036c4b31bdd4bb24711e7959ac93213d4",
+    "range": [
+      124,
+      215
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/PIDController.js",
+    "line_count": 378,
+    "sha256": "0547d70f57b72b1a6f44ea5562a4d21036c4b31bdd4bb24711e7959ac93213d4",
+    "range": [
+      260,
+      295
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/UnifiedPatternMemory.js",
+    "line_count": 1210,
+    "sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+    "range": [
+      470,
+      557
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/EnhancedPatternRecognition.js",
+    "line_count": 785,
+    "sha256": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+    "range": [
+      483,
+      532
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "trai_brain/data_ingestion.py",
+    "line_count": 867,
+    "sha256": "609a5c33e1c56d0b48493161aee1ca4a868b55432450b51d448795171b251c0d",
+    "range": [
+      490,
+      523
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/BacktestRecorder.js",
+    "line_count": 807,
+    "sha256": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6",
+    "range": [
+      343,
+      398
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/TRAIPatternIntegration.js",
+    "line_count": 243,
+    "sha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+    "range": [
+      148,
+      208
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/EnhancedPatternRecognition.js",
+    "line_count": 785,
+    "sha256": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+    "range": [
+      580,
+      710
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/UnifiedPatternMemory.js",
+    "line_count": 1210,
+    "sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+    "range": [
+      1135,
+      1174
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  },
+  {
+    "path": "core/CandlePatternDetector.js",
+    "line_count": 599,
+    "sha256": "ccabedf2e3f2f744137a9bc0c2da14b2a3b6fedf10a92cff3a6151326f7914a8",
+    "range": [
+      33,
+      125
+    ],
+    "kind": "content",
+    "note": "Printed full range; any tool truncation requires explicit recovery."
+  }
+]

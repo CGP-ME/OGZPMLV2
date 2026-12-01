@@ -1,0 +1,22 @@
+[UnifiedPatternMemory] Initialized: 0 patterns, mode=paper, persist=false
+🏆 [PATTERN PROMOTED] paper:synthetic:synthetic-account:stocks:SYNTH:1m:63a357110bad: 100.0% WR over 10 trades
+{"label":"short-wins-become-buy-and-duplicate-id-counts","direction":"buy","confidence":1,"totalTrades":10,"uniqueSuppliedTradeIds":1,"storedOutcomeHasDirection":false}
+{"label":"learning-disabled-memory-write","enableLearning":false,"totalTrades":11}
+[UnifiedPatternMemory] Initialized: 0 patterns, mode=backtest, persist=false
+🏆 [PATTERN PROMOTED] backtest:synthetic:synthetic-account:stocks:SYNTH:1m:63a357110bad: 100.0% WR over 10 trades
+[UnifiedPatternMemory] Loaded 1 patterns from disk
+[UnifiedPatternMemory] Initialized: 1 patterns, mode=backtest, persist=false
+{"label":"backtest-reloads-and-queries-synthetic-learned-bank","persistToDisk":false,"saveInBacktest":false,"source":"learned_success","confidence":1,"totalTrades":10}
+[UnifiedPatternMemory] Initialized: 0 patterns, mode=paper, persist=false
+{"label":"bank-path-does-not-authorize-write-scope","bankMode":"paper","bankBucket":"stocks","recordedScope":"live:synthetic:synthetic-account:crypto:SYNTH:1m","defaultAccountAccepted":true}
+[UnifiedPatternMemory] Initialized: 0 patterns, mode=paper, persist=false
+[UnifiedPatternMemory] Loaded 2 patterns from disk
+[UnifiedPatternMemory] Initialized: 2 patterns, mode=paper, persist=false
+[UnifiedPatternMemory] Pruned 1 patterns. Remaining: 1
+{"label":"cap-prefers-neutral-over-promoted","kept":["neutral"]}
+[UnifiedPatternMemory] Loaded 1 patterns from disk
+{"label":"snapshot-header-validation-only","loaded":true,"record":{"wins":-7,"losses":"oops","scopeKey":"anything"}}
+{"label":"pack-confidence-unit-mismatch","fractionInput":0.8,"fractionTier":"low","percentInput":80,"percentTier":"high","fractionMatches":0,"percentMatches":1}
+{"label":"anti-only-pack","result":{"confidenceMultiplier":1,"matchedPatterns":[],"matchedAntiPatterns":[],"patternBoost":0,"patternPenalty":0,"recommendation":"neutral"}}
+{"label":"maturity-is-observations-not-outcomes","result":{"sampleCount":100,"maturity":"Mature"}}
+SYNTHETIC_DIAGNOSTICS_COMPLETE {"cases":9,"realRuntimeInputs":false,"configStub":true}

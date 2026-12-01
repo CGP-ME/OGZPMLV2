@@ -1,0 +1,22 @@
+{
+  "argv": [
+    "rg",
+    "-n",
+    "--glob",
+    "*.js",
+    "--glob",
+    "*.py",
+    "--glob",
+    "*.cjs",
+    "PIDController|DynamicPositionSizer|PatternQualityScoring|PatternMemoryBank|patternExitModel\\.evaluate|patternExitModel\\.start|patternExitModel\\.stop|trainModel|tensorflow|torch|\\.fit\\(|\\.train\\(|captureEntry\\(|captureExitResult\\(|capturePostExitCandle\\(",
+    "core",
+    "foundation",
+    "modules",
+    "brokers",
+    "trai_brain",
+    "run-empire-v2.js"
+  ],
+  "cwd": "/opt/ogzprime/OGZPMLV2",
+  "exit_status": 0,
+  "sha256": "aa8e86a21f6a2e255fdbf7bda155f396b55c85e8d788336c94cc5c4f88bdbfd6"
+}

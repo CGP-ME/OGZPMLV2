@@ -1,0 +1,4 @@
+core/TRAIDecisionModule.js:68:      ConfigLoader.get('trai.patternPackPath')
+core/TRAIPatternIntegration.js:23:  constructor(patternPackPath = null) {
+core/TRAIPatternIntegration.js:29:    if (patternPackPath) {
+core/TRAIPatternIntegration.js:30:      this.load(patternPackPath);

@@ -1,0 +1,5 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[UnifiedPatternMemory] No primary or backup pattern bank found; initializing empty bank at /tmp/learning-memory-v1-sPjaD5/direction/unified-patterns.paper.stocks.json
+[UnifiedPatternMemory] No primary or backup pattern bank found; initializing empty bank at /tmp/learning-memory-v1-sPjaD5/backtest/unified-patterns.backtest.SYNTH.json
+[UnifiedPatternMemory] No primary or backup pattern bank found; initializing empty bank at /tmp/learning-memory-v1-sPjaD5/scope/unified-patterns.paper.stocks.json
+[UnifiedPatternMemory] No primary or backup pattern bank found; initializing empty bank at /tmp/learning-memory-v1-sPjaD5/prune/unified-patterns.paper.stocks.json

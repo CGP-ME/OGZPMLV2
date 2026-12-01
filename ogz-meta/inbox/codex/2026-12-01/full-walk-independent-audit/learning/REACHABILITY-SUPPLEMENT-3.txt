@@ -1,0 +1,32 @@
+core/PIDController.js:2: * PIDController.js — Adaptive Parameter Optimization
+core/PIDController.js:22: * @module core/PIDController
+core/PIDController.js:124:class PIDController {
+core/PIDController.js:365:function getPIDController() {
+core/PIDController.js:367:    instance = new PIDController();
+core/PIDController.js:372:function resetPIDController() {
+core/PIDController.js:378:module.exports = { PIDController, PIDLoop, getPIDController, resetPIDController };
+core/PatternBasedExitModel.js:42:  startTracking(position) {
+core/PatternBasedExitModel.js:50:      throw new Error(`PatternBasedExitModel.startTracking: position.confidence missing/invalid (got ${position.confidence}) — refusing to default to phantom 50% entry confidence`);
+core/PatternBasedExitModel.js:83:  evaluateExit(params) {
+core/PatternBasedExitModel.js:492:  stopTracking(result = {}) {
+core/OrderExecutor.js:4267:          if (this.ctx.patternExitModel) {
+core/OrderExecutor.js:4268:            const exitTracking = this.ctx.patternExitModel.startTracking({
+core/OrderExecutor.js:4534:          if (this.ctx.patternExitModel) {
+core/OrderExecutor.js:4535:            const exitTracking = this.ctx.patternExitModel.startTracking({
+core/OrderExecutor.js:5041:            this.ctx.performanceAnalyzer.processTrade(completeTradeResult);
+core/OrderExecutor.js:5225:          if (this.ctx.patternExitModel) {
+core/OrderExecutor.js:5226:            this.ctx.patternExitModel.stopTracking({
+core/OrderExecutor.js:5754:          if (this.ctx.patternExitModel && typeof this.ctx.patternExitModel.stopTracking === 'function') {
+core/OrderExecutor.js:5755:            this.ctx.patternExitModel.stopTracking({
+core/OrderExecutor.js:5760:          this.ctx.performanceAnalyzer.processTrade(completeTradeResult);
+core/TradingLoop.js:256:    if (!result?.learningSnapshot) return null;
+core/TradingLoop.js:258:      ...result.learningSnapshot,
+core/TradingLoop.js:320:      learningSnapshot: this._ledgerLearningSnapshot(result, 'candidate'),
+core/TradingLoop.js:340:      learningSnapshot: this._ledgerLearningSnapshot(result, index === winnerIndex ? 'winner' : 'competitor'),
+core/TradingLoop.js:354:      learningSnapshot: this._ledgerLearningSnapshot(result, 'filtered'),
+core/TradingLoop.js:1815:            learningSnapshot: winnerIndex !== null ? this._ledgerLearningSnapshot(allResults[winnerIndex], 'winner') : null,
+core/StrategyOrchestrator.js:2363:              learningSnapshot: buildLearningSnapshot({ ...result, strategyName: strategy.name }, ctx),
+core/StrategyOrchestrator.js:2389:            learningSnapshot: buildLearningSnapshot({ ...result, strategyName: strategy.name }, ctx),
+run-empire-v2.js:709:    this.patternExitModel = null;
+run-empire-v2.js:712:      this.patternExitModel = new PatternBasedExitModel(featureFlags.features.PATTERN_EXIT_MODEL.settings);
+run-empire-v2.js:1337:      patternExitModel: this.patternExitModel,

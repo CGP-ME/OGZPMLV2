@@ -1,0 +1,535 @@
+core/FeatureFlagManager.js:4: * Single source of truth for ALL feature flags in OGZ Prime.
+core/FeatureFlagManager.js:5: * Combines ConfigLoader-owned feature toggles with tier-based scaling.
+core/FeatureFlagManager.js:9: * FeatureFlagManager centralizes all feature toggles, replacing the previous
+core/FeatureFlagManager.js:14: * 1. config/settings.json featureCatalog - runtime toggles
+core/FeatureFlagManager.js:15: * 2. TierFeatureFlags.js - hardcoded tier features
+core/FeatureFlagManager.js:19: * - ConfigLoader owns featureCatalog toggles and the canonical trai.enabled switch
+core/FeatureFlagManager.js:23: * FEATURE FLAG STRUCTURE (in config/settings.json featureCatalog):
+core/FeatureFlagManager.js:39: * // Check if feature is enabled
+core/FeatureFlagManager.js:44: * // Get feature settings
+core/FeatureFlagManager.js:68:    // Load features from JSON (single source of truth)
+core/FeatureFlagManager.js:69:    this.features = this._loadFeatures();
+core/FeatureFlagManager.js:75:    console.log(`[FeatureFlagManager] Enabled features:`,
+core/FeatureFlagManager.js:76:      Object.keys(this.features).filter(f => this.isEnabled(f)));
+core/FeatureFlagManager.js:106:  /** Load features from the ConfigLoader settings snapshot. */
+core/FeatureFlagManager.js:108:    return ConfigLoader.get('featureCatalog');
+core/FeatureFlagManager.js:112:   * Reload features from disk (for runtime updates)
+core/FeatureFlagManager.js:115:    this.features = this._loadFeatures();
+core/FeatureFlagManager.js:117:    console.log('[FeatureFlagManager] Reloaded features');
+core/FeatureFlagManager.js:125:   * Check if a feature is enabled
+core/FeatureFlagManager.js:126:   * This is the PRIMARY method for checking feature flags
+core/FeatureFlagManager.js:128:   * @param {string} featureName - Feature name (e.g., 'PATTERN_DOMINANCE', 'ml_enhanced_signals')
+core/FeatureFlagManager.js:131:  isEnabled(featureName) {
+core/FeatureFlagManager.js:132:    if (featureName === 'TRAI_INFERENCE' || featureName === 'traiEnabled') {
+core/FeatureFlagManager.js:136:    // Check the ConfigLoader-owned feature catalog first
+core/FeatureFlagManager.js:137:    const feature = this.features[featureName];
+core/FeatureFlagManager.js:138:    if (feature !== undefined) {
+core/FeatureFlagManager.js:139:      return feature.enabled === true;
+core/FeatureFlagManager.js:142:    // Legacy support: map old TierFeatureFlags names to featureCatalog
+core/FeatureFlagManager.js:144:      'ml_enhanced_signals': 'ML_ENHANCED_SIGNALS',
+core/FeatureFlagManager.js:146:      'ml_volume_analysis': 'ML_VOLUME_ANALYSIS',
+core/FeatureFlagManager.js:151:      'patternsEnabled': 'PATTERN_DOMINANCE',
+core/FeatureFlagManager.js:155:    const mappedName = legacyMapping[featureName];
+core/FeatureFlagManager.js:156:    if (mappedName && this.features[mappedName]) {
+core/FeatureFlagManager.js:157:      return this.features[mappedName].enabled === true;
+core/FeatureFlagManager.js:167:  hasFeature(featureName) {
+core/FeatureFlagManager.js:168:    return this.isEnabled(featureName);
+core/FeatureFlagManager.js:172:   * Get feature settings
+core/FeatureFlagManager.js:174:   * @param {string} featureName - Feature name
+core/FeatureFlagManager.js:177:  getSettings(featureName) {
+core/FeatureFlagManager.js:178:    const feature = this.features[featureName];
+core/FeatureFlagManager.js:179:    return feature?.settings || {};
+core/FeatureFlagManager.js:185:   * @param {string} featureName - Feature name
+core/FeatureFlagManager.js:186:   * @param {string} settingKey - Setting key within the feature
+core/FeatureFlagManager.js:190:  getSetting(featureName, settingKey, defaultValue = null) {
+core/FeatureFlagManager.js:191:    const settings = this.getSettings(featureName);
+core/FeatureFlagManager.js:196:   * Check if feature is in shadow mode (logging only, no behavior change)
+core/FeatureFlagManager.js:198:   * @param {string} featureName - Feature name
+core/FeatureFlagManager.js:201:  isShadowMode(featureName) {
+core/FeatureFlagManager.js:202:    const feature = this.features[featureName];
+core/FeatureFlagManager.js:203:    return feature?.shadowMode === true;
+core/FeatureFlagManager.js:246:   * Check if in test mode (signal testing without pattern corruption)
+core/FeatureFlagManager.js:302:   * Get all enabled features as array
+core/FeatureFlagManager.js:306:    return Object.keys(this.features).filter(f => this.isEnabled(f));
+core/FeatureFlagManager.js:310:   * Get feature flag summary for logging
+core/BacktestRunner.js:389:      // Pattern Learning Summary - Visual proof patterns are being recorded
+core/BacktestRunner.js:390:      if (this.ctx.patternChecker?.getMemoryStats) {
+core/BacktestRunner.js:391:        const patternStats = this.ctx.patternChecker.getMemoryStats();
+core/BacktestRunner.js:392:        const wins = patternStats.totalWins || 0;
+core/BacktestRunner.js:393:        const losses = patternStats.totalLosses || 0;
+core/BacktestRunner.js:397:        console.log(`      📊 Patterns Recorded: ${patternStats.tradeResults || 0}`);
+core/BacktestRunner.js:401:        console.log(`      🎯 Promoted Patterns: ${patternStats.promoted || 0}`);
+core/BacktestRunner.js:402:        console.log(`      🔬 Candidates: ${patternStats.candidates || 0}`);
+core/BacktestRunner.js:413:        ? `${runTimestamp}-${process.pid}-${reportTag}-${randomUUID()}`
+core/BacktestRunner.js:414:        : `${runTimestamp}-${process.pid}-${randomUUID()}`;
+core/StrategyOrchestrator.js:18: *   const result = orchestrator.evaluate(indicators, patterns, regime, priceHistory, extras);
+core/StrategyOrchestrator.js:23: *     const orchResult = this.strategyOrchestrator.evaluate(indicators, patterns, regime, priceHistory, extras);
+core/StrategyOrchestrator.js:310:      boosterEvaluations: 0,
+core/StrategyOrchestrator.js:526:    { source: 'signalData.features', value: result?.signalData?.features },
+core/StrategyOrchestrator.js:527:    { source: 'result.features', value: result?.features },
+core/StrategyOrchestrator.js:530:  if (Array.isArray(ctx?.patterns)) {
+core/StrategyOrchestrator.js:531:    ctx.patterns.forEach((pattern, index) => {
+core/StrategyOrchestrator.js:532:      candidates.push({ source: `patterns[${index}].features`, value: pattern?.features });
+core/StrategyOrchestrator.js:538:      return { source: candidate.source, features: candidate.value };
+core/StrategyOrchestrator.js:546:  const memory = ctx?.extras?.patternMemory;
+core/StrategyOrchestrator.js:551:  const featureVector = firstFeatureVector(result, ctx);
+core/StrategyOrchestrator.js:552:  if (!featureVector) {
+core/StrategyOrchestrator.js:554:      mode: 'shadow',
+core/StrategyOrchestrator.js:556:      decisionImpact: 'none_shadow_only',
+core/StrategyOrchestrator.js:557:      featureSource: null,
+core/StrategyOrchestrator.js:558:      source: 'no_features',
+core/StrategyOrchestrator.js:569:    const learned = memory.getConfidence(featureVector.features, ctx.extras?.patternScope || {});
+core/StrategyOrchestrator.js:570:    const stats = learned?.stats || null;
+core/StrategyOrchestrator.js:578:      mode: 'shadow',
+core/StrategyOrchestrator.js:580:      decisionImpact: 'none_shadow_only',
+core/StrategyOrchestrator.js:581:      featureSource: featureVector.source,
+core/StrategyOrchestrator.js:582:      source: learned?.source || 'unknown',
+core/StrategyOrchestrator.js:583:      status: learned?.status || stats?.status || 'unknown',
+core/StrategyOrchestrator.js:584:      confidence: firstFiniteNumber(learned?.confidence),
+core/StrategyOrchestrator.js:592:      mode: 'shadow',
+core/StrategyOrchestrator.js:594:      decisionImpact: 'none_shadow_only',
+core/StrategyOrchestrator.js:595:      featureSource: featureVector.source,
+core/StrategyOrchestrator.js:1196:    const booster = ConfigLoader.get('orchestrator.mtfConfluenceBooster');
+core/StrategyOrchestrator.js:1198:    return booster.enabled === true || strategyMtf.enabled === true;
+core/StrategyOrchestrator.js:1222:    stats.boosterEvaluations += 1;
+core/StrategyOrchestrator.js:1238:      const boostedScore = previousRankingScore * multiplier;
+core/StrategyOrchestrator.js:1242:      const floorProtected = !aligned && boostedScore < conflictFloor;
+core/StrategyOrchestrator.js:1244:        ? Math.min(boostedScore, Math.max(previousRankingScore, 1))
+core/StrategyOrchestrator.js:1245:        : Math.max(boostedScore, conflictFloor);
+core/StrategyOrchestrator.js:1252:          name: 'mtf_confluence_booster',
+core/StrategyOrchestrator.js:1407:          const boost = finiteConfigNumber(cfg.fourHourAlignBoost, 'maDynamicSRMtf.fourHourAlignBoost', 0);
+core/StrategyOrchestrator.js:1408:          add('masr_mtf_4h_trend_boost', boost, {
+core/StrategyOrchestrator.js:1447:          const boost = finiteConfigNumber(cfg.hourlyRsiAlignBoost, 'rsiMtf.hourlyRsiAlignBoost', 0);
+core/StrategyOrchestrator.js:1448:          add('rsi_mtf_1h_rsi_boost', boost, {
+core/StrategyOrchestrator.js:1461:          multiply('ogztpo_mtf_4h_trend_boost', multiplier, {
+core/StrategyOrchestrator.js:1470:          multiply('ogztpo_mtf_1h_macd_boost', multiplier, {
+core/StrategyOrchestrator.js:1524:    const patterns = Array.isArray(ctx.patterns) ? ctx.patterns.length : 0;
+core/StrategyOrchestrator.js:1533:      `[ORCH][NO_SIGNAL] eval=${this.evalCount} candles=${candles} patterns=${patterns} rsi=${rsi} trend=${trend} regime=${regime} minStrategy=${minStrategyPct}% returnedNull=${noSignalStrategies.length}/${this.strategies.length}${nullList ? ` nullStrategies=${nullList}` : ''}${thrownList ? ` thrown=${thrownList}` : ''}`
+core/StrategyOrchestrator.js:1600:        // Fib level boost: if price is bouncing at a fib level, this is a stronger setup
+core/StrategyOrchestrator.js:1604:          // Price is within fib distance — boost confidence
+core/StrategyOrchestrator.js:1605:          const boost = fib.isGoldenZone ? ConfigLoader.get('orchestrator.fibBoostGolden') : ConfigLoader.get('orchestrator.fibBoostNormal');
+core/StrategyOrchestrator.js:1606:          conf = Math.min(1.0, conf + boost);
+core/StrategyOrchestrator.js:1662:        // Fib level boost: bounce at MA + fib level = very strong S/R
+core/StrategyOrchestrator.js:1666:          const boost = fib.isGoldenZone ? ConfigLoader.get('orchestrator.fibBoostGolden') : ConfigLoader.get('orchestrator.fibBoostNormal');
+core/StrategyOrchestrator.js:1667:          conf = Math.min(1.0, conf + boost);
+core/StrategyOrchestrator.js:1722:        // Fib level boost: sweep reversal at a fib level = institutional level
+core/StrategyOrchestrator.js:1726:          const boost = fib.isGoldenZone ? ConfigLoader.get('orchestrator.fibBoostGolden') : ConfigLoader.get('orchestrator.fibBoostNormal');
+core/StrategyOrchestrator.js:1727:          conf = Math.min(1.0, conf + boost);
+core/StrategyOrchestrator.js:1743:    // 2026-05-04: Migrated to self-contained pattern (was return-null disabled
+core/StrategyOrchestrator.js:1772:            const boost = fib.isGoldenZone
+core/StrategyOrchestrator.js:1775:            conf = Math.min(1.0, conf + boost);
+core/StrategyOrchestrator.js:1842:        const patterns = ctx.patterns || [];
+core/StrategyOrchestrator.js:1843:        if (patterns.length === 0) return null;
+core/StrategyOrchestrator.js:1845:        // Use the highest-confidence pattern
+core/StrategyOrchestrator.js:1846:        const best = patterns.reduce((a, b) =>
+core/StrategyOrchestrator.js:1847:          (b.confidence || 0) > (a.confidence || 0) ? b : a, patterns[0]);
+core/StrategyOrchestrator.js:2056:        // Fib level boost (same pattern as other strategies)
+core/StrategyOrchestrator.js:2060:          const boost = fib.isGoldenZone ? ConfigLoader.get('orchestrator.fibBoostGolden') : ConfigLoader.get('orchestrator.fibBoostNormal');
+core/StrategyOrchestrator.js:2061:          conf = Math.min(1.0, conf + boost);
+core/StrategyOrchestrator.js:2264:   * @param {Array} patterns - From EnhancedPatternRecognition.analyzePatterns()
+core/StrategyOrchestrator.js:2270:  evaluate(indicators, patterns = [], regime = null, priceHistory = [], extras = {}) {
+core/StrategyOrchestrator.js:2275:    const ctx = { indicators, patterns, regime, priceHistory, extras, entriesEnabled: true };
+core/StrategyOrchestrator.js:2289:    // Narrator: pattern-spotted event. narrator is the module-cached
+core/StrategyOrchestrator.js:2291:    // allocation). Try/catch only entered when enabled AND patterns
+core/StrategyOrchestrator.js:2294:    if (narrator.enabled && Array.isArray(patterns) && patterns.length > 0) {
+core/StrategyOrchestrator.js:2296:        narrator.patternSpotted(patterns);
+core/StrategyOrchestrator.js:2298:        console.warn('[Narrator] patternSpotted hook failed:', e && e.message);
+core/StrategyOrchestrator.js:2363:              learningSnapshot: buildLearningSnapshot({ ...result, strategyName: strategy.name }, ctx),
+core/StrategyOrchestrator.js:2389:            learningSnapshot: buildLearningSnapshot({ ...result, strategyName: strategy.name }, ctx),
+core/StrategyOrchestrator.js:2605:    // ─── Step 2.5: Regime-based strategy boosting ───
+core/StrategyOrchestrator.js:2611:    // back to {} which silently disables boosts.
+core/StrategyOrchestrator.js:2622:    // common during warmup) — that semantically means "no regime boosting" and
+core/StrategyOrchestrator.js:2644:    // Keep the existing confidence floor for boosts; entry eligibility has its own canonical threshold.
+core/StrategyOrchestrator.js:2647:    const boosts = regimeBoosts[regimeType] || {};
+core/StrategyOrchestrator.js:2648:    const regimePositionMultiplier = boosts._positionSizeMultiplier || 1.0;
+core/StrategyOrchestrator.js:2680:    if (Object.keys(boosts).length > 0 && results.length > 0) {
+core/StrategyOrchestrator.js:2682:        const boost = boosts[result.strategyName] || 1.0;
+core/StrategyOrchestrator.js:2683:        if (boost !== 1.0) {
+core/StrategyOrchestrator.js:2686:            result.rankingScore * boost,
+core/StrategyOrchestrator.js:2689:              name: 'regime_boost',
+core/StrategyOrchestrator.js:2695:              configuredMultiplier: boost,
+core/StrategyOrchestrator.js:2701:      // Re-sort after boosting
+core/StrategyOrchestrator.js:2705:    // ─── Step 2.6: Volume Profile-based strategy boosting ───
+core/StrategyOrchestrator.js:2706:    // FIX 2026-04-05: Auction Market Theory - boost based on price position
+core/StrategyOrchestrator.js:2719:      console.warn('[FILTER:vp] currentPrice non-positive — VP zone boosting will be skipped');
+core/StrategyOrchestrator.js:2757:            const boost = vpBoosts._allStrategies || vpBoosts[result.strategyName] || 1.0;
+core/StrategyOrchestrator.js:2758:            if (boost !== 1.0) {
+core/StrategyOrchestrator.js:2761:                result.rankingScore * boost,
+core/StrategyOrchestrator.js:2764:                  name: 'volume_profile_boost',
+core/StrategyOrchestrator.js:2771:                  configuredMultiplier: boost,
+core/StrategyOrchestrator.js:2776:          // Re-sort after VP boosting
+core/StrategyOrchestrator.js:2822:    // boosted score to 1.0 at the orchestrator boundary.
+TierFeatureFlags.js:4: * IMPORTANT: This class now DELEGATES to FeatureFlagManager for all feature checks.
+TierFeatureFlags.js:7: * The tier system provides SCALING (multipliers, limits) on top of feature TOGGLES.
+TierFeatureFlags.js:8: * Toggles are controlled by config/settings.json featureCatalog.
+TierFeatureFlags.js:23:    // Legacy features object for backward compatibility
+TierFeatureFlags.js:24:    // Maps old feature names to new unified system
+TierFeatureFlags.js:25:    this.features = this._buildLegacyFeatures();
+TierFeatureFlags.js:31:   * Build legacy features object from FeatureFlagManager
+TierFeatureFlags.js:32:   * This provides backward compatibility for code that accesses this.features directly
+TierFeatureFlags.js:40:      patterns: this.tier === 'ml' ? 'AI-Powered (Unlimited)' : 'All (25+)',
+TierFeatureFlags.js:69:      // OGZ TPO enablement is a feature toggle. Its behavior is owned once by
+TierFeatureFlags.js:70:      // strategies.OGZTPO rather than duplicated inside featureCatalog.
+TierFeatureFlags.js:78:      // Derived features for compatibility
+TierFeatureFlags.js:80:      patternsEnabled: this.flagManager.isEnabled('PATTERN_DOMINANCE'),
+TierFeatureFlags.js:81:      patternsMaxPatterns: tierScaling.patternLimit
+TierFeatureFlags.js:93:   * Check if a feature is enabled
+TierFeatureFlags.js:96:  isEnabled(feature) {
+TierFeatureFlags.js:98:    if (this.flagManager.isEnabled(feature)) {
+TierFeatureFlags.js:102:    // Fallback to legacy features object for tier-specific booleans
+TierFeatureFlags.js:103:    const parts = feature.split('.');
+TierFeatureFlags.js:104:    let value = this.features;
+TierFeatureFlags.js:112:   * Check if feature exists (alias for hasFeature)
+TierFeatureFlags.js:115:  hasFeature(feature) {
+TierFeatureFlags.js:116:    return this.flagManager.hasFeature(feature) || this.isEnabled(feature);
+TierFeatureFlags.js:120:   * Get feature value for current tier
+TierFeatureFlags.js:122:  getValue(feature) {
+TierFeatureFlags.js:124:    const settings = this.flagManager.getSettings(feature);
+TierFeatureFlags.js:128:    return this.features[feature];
+TierFeatureFlags.js:132:   * Get feature value with nested path support
+TierFeatureFlags.js:134:  getFeatureValue(feature) {
+TierFeatureFlags.js:135:    const parts = feature.split('.');
+TierFeatureFlags.js:136:    let value = this.features;
+TierFeatureFlags.js:149:      patterns: this.features.patterns,
+TierFeatureFlags.js:150:      maxPositions: this.features.maxPositions,
+TierFeatureFlags.js:151:      multiDirectional: this.features.multiDirectional,
+TierFeatureFlags.js:152:      quantum: this.features.quantum,
+TierFeatureFlags.js:153:      leverage: this.features.leverage,
+TierFeatureFlags.js:154:      analytics: this.features.analytics,
+TierFeatureFlags.js:155:      strategies: this.features.strategies.join(', '),
+TierFeatureFlags.js:156:      maxDailyTrades: this.features.maxDailyTrades
+TierFeatureFlags.js:161:   * Check if user can access a specific trading feature
+TierFeatureFlags.js:171:    if (this.features.strategies.includes('All Available')) {
+TierFeatureFlags.js:174:    return this.features.strategies.includes(strategy);
+TierFeatureFlags.js:192:   * Get pattern detector based on tier
+TierFeatureFlags.js:231:        benefits: ['Multi-directional trading', 'Advanced patterns', 'ML learning systems', 'Forex trading', 'Live alerts']
+TierFeatureFlags.js:236:        benefits: ['Quantum features', 'Options & Futures trading', 'Professional backtesting', 'Full API access', 'VIP support']
+TierFeatureFlags.js:248:    console.log(`Patterns: ${summary.patterns}`);
+config/internals.json:104:  "patternExit": {
+config/internals.json:304:      "patternScale": 0.1,
+config/internals.json:313:      "patternBonusCap": 0.3,
+config/internals.json:348:      "learningCommitBatchSize": 10,
+config/internals.json:380:          "pattern",
+config/internals.json:440:        "pattern",
+config/internals.json:463:    "learningCategoryKeywords": {
+config/internals.json:657:        "ASML",
+config/internals.json:727:          "patterns": [
+config/internals.json:735:          "patterns": [
+config/internals.json:744:          "patterns": [
+config/internals.json:752:          "patterns": [
+config/internals.json:760:          "patterns": [
+config/internals.json:768:          "patterns": [
+config/internals.json:776:          "patterns": [
+config/internals.json:784:          "patterns": [
+config/internals.json:792:          "patterns": [
+config/internals.json:800:          "patterns": [
+config/internals.json:808:          "patterns": [
+config/internals.json:816:          "patterns": [
+config/internals.json:824:          "patterns": [
+config/internals.json:832:          "patterns": [
+config/internals.json:840:          "patterns": [
+config/internals.json:850:          "patterns": [
+config/internals.json:857:          "patterns": [
+config/internals.json:864:          "patterns": [
+config/internals.json:871:          "patterns": [
+config/internals.json:879:          "patterns": [
+config/internals.json:886:          "patterns": [
+config/internals.json:893:          "patterns": [
+config/internals.json:901:          "patterns": [
+config/internals.json:908:          "patterns": [
+config/internals.json:917:          "patterns": [
+config/internals.json:927:          "patterns": [
+config/internals.json:933:          "patterns": [
+config/internals.json:940:          "patterns": [
+config/internals.json:947:          "patterns": [
+config/internals.json:954:          "patterns": [
+config/internals.json:961:          "patterns": [
+config/internals.json:968:          "patterns": [
+config/internals.json:1404:  "patternMemory": {
+config/internals.json:2441:        "boostThreshold": 0.55,
+config/internals.json:2821:  "featureExtraction": {
+config/internals.json:2829:  "patternRecognition": {
+config/internals.json:2861:      "patternBase": 0.5,
+config/internals.json:2865:      "patternHistoryMinimumExclusive": 5,
+config/internals.json:2866:      "patternHistoryHighWinRate": 0.6,
+config/internals.json:2867:      "patternHistoryBonus": 0.1,
+config/internals.json:2868:      "patternHistoryLowWinRate": 0.4,
+config/internals.json:2869:      "patternHistoryPenalty": 0.1,
+config/internals.json:2881:      "patternRecommendationConfidence": 0.75,
+config/internals.json:2899:      "learningActiveCountThreshold": 100,
+config/internals.json:2926:      "patternFeatureMaximumLength": 50,
+config/internals.json:2934:      "patternHealthEveryExits": 10,
+core/TradingLoop.js:7: *   1. Gather data (indicators, patterns, regime, orchestrator)
+core/TradingLoop.js:256:    if (!result?.learningSnapshot) return null;
+core/TradingLoop.js:258:      ...result.learningSnapshot,
+core/TradingLoop.js:320:      learningSnapshot: this._ledgerLearningSnapshot(result, 'candidate'),
+core/TradingLoop.js:340:      learningSnapshot: this._ledgerLearningSnapshot(result, index === winnerIndex ? 'winner' : 'competitor'),
+core/TradingLoop.js:354:      learningSnapshot: this._ledgerLearningSnapshot(result, 'filtered'),
+core/TradingLoop.js:529:    patterns = [],
+core/TradingLoop.js:545:      const scope = this._patternScope(symbol, timeframe);
+core/TradingLoop.js:643:        patternCount: Array.isArray(patterns) ? patterns.length : 0,
+core/TradingLoop.js:730:  _patternScope(symbol, timeframe) {
+core/TradingLoop.js:879:    const runtimeScope = this._patternScope(activeTrade.symbol || this.ctx.marketData?.symbol || null, timeframe);
+core/TradingLoop.js:1344:    const { indicators, patterns, regime, tpoResult, fibLevels, nearestFibLevel, nearestStructure } = this._gatherData(price, symCtx, symbol, marketData, analysisTimeframe, decisionInput);
+core/TradingLoop.js:1345:    const patternScope = this._patternScope(symbol, analysisTimeframe);
+core/TradingLoop.js:1349:      indicators, patterns, regime, priceHistory,
+core/TradingLoop.js:1365:        patternMemory: this.ctx.patternChecker?.memory || null,
+core/TradingLoop.js:1366:        patternScope,
+core/TradingLoop.js:1442:        patterns,
+core/TradingLoop.js:1455:      this._broadcastAndReturn(symbol, price, indicators, patterns, regime, orchResult, confidenceData, marketData, analysisTimeframe);
+core/TradingLoop.js:1460:    this._runTRAI(finalDirection, orchResult, indicators, patterns, regime, price, symbol, marketData, analysisTimeframe);
+core/TradingLoop.js:1727:      patterns,
+core/TradingLoop.js:1749:    this._broadcastDecision(symbol, price, indicators, patterns, regime, orchResult, decision, confidenceData, minConfidence, marketData, analysisTimeframe);
+core/TradingLoop.js:1794:        const ledgerScope = this._patternScope(symbol, analysisTimeframe);
+core/TradingLoop.js:1815:            learningSnapshot: winnerIndex !== null ? this._ledgerLearningSnapshot(allResults[winnerIndex], 'winner') : null,
+core/TradingLoop.js:1912:          patterns,
+core/TradingLoop.js:1993:    const patternScope = this._patternScope(symbol, timeframe);
+core/TradingLoop.js:1994:    const memoryPatterns = this.ctx.patternChecker.analyzePatterns({
+core/TradingLoop.js:2001:      ...patternScope
+core/TradingLoop.js:2005:    // pattern_performance — root cause was unbounded JSON-of-features signature
+core/TradingLoop.js:2016:    const patterns = [...candlePatterns, ...memoryPatterns];
+core/TradingLoop.js:2018:    // Record patterns for learning (skip in backtest/replay modes)
+core/TradingLoop.js:2019:    if (patterns.length > 0 && !this.ctx.backtestFast) {
+core/TradingLoop.js:2022:      const patternSaveInBacktest = ConfigLoader.get('internals.patternMemory.saveInBacktest') === true;
+core/TradingLoop.js:2023:      const patternLearningEnabled = ConfigLoader.get('features.enableLearning') === true;
+core/TradingLoop.js:2024:      const patternModeAllowsRecording = patternLearningEnabled
+core/TradingLoop.js:2025:        && (runtimeBacktestMode ? patternSaveInBacktest : true);
+core/TradingLoop.js:2027:        patternModeAllowsRecording &&
+core/TradingLoop.js:2028:        typeof this.ctx.patternChecker?.memory?.recordObservation === 'function';
+core/TradingLoop.js:2030:        typeof this.ctx.patternChecker?.memory?.getPatternStats === 'function';
+core/TradingLoop.js:2032:        throw new Error('[PATTERN][OBSERVE] pattern memory records observations but exposes no getPatternStats readback');
+core/TradingLoop.js:2035:      patterns.forEach(pattern => {
+core/TradingLoop.js:2036:        // MED-08: skip telemetry record for nameless patterns instead of
+core/TradingLoop.js:2037:        // collapsing them all into 'unknown_pattern' bucket. Detector contract
+core/TradingLoop.js:2039:        const signature = pattern.signature || pattern.name;
+core/TradingLoop.js:2043:        if (!Array.isArray(pattern.features)) {
+core/TradingLoop.js:2044:          pattern.features = FeatureExtractor.extractArray({ indicators, candles: priceHistory });
+core/TradingLoop.js:2047:        if (canRecordPatternObservations && Array.isArray(pattern.features) && pattern.features.length > 0) {
+core/TradingLoop.js:2048:          observed = this.ctx.patternChecker.memory.recordObservation(pattern.features, {
+core/TradingLoop.js:2050:            strategy: pattern.name || pattern.type,
+core/TradingLoop.js:2052:            ...patternScope,
+core/TradingLoop.js:2056:        if (Array.isArray(pattern.features) && pattern.features.length > 0) {
+core/TradingLoop.js:2058:            ? this.ctx.patternChecker.memory.getPatternStats(pattern.features, patternScope)
+core/TradingLoop.js:2063:          stampPatternMaturity(pattern, stats);
+core/TradingLoop.js:2065:        telemetry.event('pattern_detected', { signature, confidence: pattern.confidence, price });
+core/TradingLoop.js:2068:        this._patternObservationCount = (this._patternObservationCount || 0) + recordedObservations;
+core/TradingLoop.js:2069:        if (this._patternObservationCount === recordedObservations || this._patternObservationCount % 100 === 0) {
+core/TradingLoop.js:2070:          console.log(`[PATTERN][OBSERVE] recorded=${recordedObservations} total=${this._patternObservationCount} price=${price}`);
+core/TradingLoop.js:2074:    this.ctx.broadcastPatternAnalysis(patterns, indicators, symbol);
+core/TradingLoop.js:2116:    return { indicators, patterns, regime, tpoResult, fibLevels, nearestFibLevel, nearestStructure };
+core/TradingLoop.js:2157:  _runTRAI(direction, orchResult, indicators, patterns, regime, price, symbol, marketData = null, timeframe) {
+core/TradingLoop.js:2161:      const patternScope = this._patternScope(symbol, timeframe);
+core/TradingLoop.js:2164:        { action: direction.toUpperCase(), confidence: orchResult.confidence, patterns, indicators, price, timestamp: Date.now(), ...patternScope },
+core/TradingLoop.js:2165:        { volatility: indicators.volatility, trend: indicators.trend, volume: marketData?.volume ?? null, regime: regime.currentRegime ?? 'unknown', indicators, positionSize: traiPositionSize, currentPosition: stateManager.get('position'), ...patternScope }
+core/TradingLoop.js:2177:  _broadcastAndReturn(symbol, price, indicators, patterns, regime, orchResult, confidenceData, marketData = null, timeframe) {
+core/TradingLoop.js:2178:    this._broadcastDecision(symbol, price, indicators, patterns, regime, orchResult, { action: 'HOLD' }, confidenceData, 0, marketData, timeframe);
+core/TradingLoop.js:2201:  _broadcastDecision(symbol, price, indicators, patterns, regime, orchResult, decision, confidenceData, minConfidence, marketData = null, timeframe) {
+core/OrderExecutor.js:21:const { getInstance: getUnifiedPatternMemory } = require('./UnifiedPatternMemory');  // CHANGE 2026-03-18: Unified pattern store
+core/OrderExecutor.js:503:  _normalizePatternFeatureVector(features) {
+core/OrderExecutor.js:504:    if (!Array.isArray(features) || features.length === 0 || features.length > ConfigLoader.getInternalsFileValue('executionPolicy.orderExecutor.patternFeatureMaximumLength')) {
+core/OrderExecutor.js:507:    if (!features.every(value => Number.isFinite(value))) {
+core/OrderExecutor.js:510:    return [...features];
+core/OrderExecutor.js:514:    const pattern = this._firstPatternWithOutcomeFeatures(trade);
+core/OrderExecutor.js:515:    return pattern ? [...pattern.features] : null;
+core/OrderExecutor.js:569:      primaryPattern: trade?.patterns?.[0]?.name ?? null
+core/OrderExecutor.js:787:    if (Array.isArray(brokerInfo?.features) && brokerInfo.features.some(feature => String(feature).toLowerCase() === 'fractional')) {
+core/OrderExecutor.js:2063:    if (!trade || !Array.isArray(trade.patterns)) return null;
+core/OrderExecutor.js:2064:    for (const pattern of trade.patterns) {
+core/OrderExecutor.js:2065:      const features = this._normalizePatternFeatureVector(pattern?.features);
+core/OrderExecutor.js:2066:      if (features) {
+core/OrderExecutor.js:2067:        return { ...pattern, features };
+core/OrderExecutor.js:2073:  _patternOutcomeRecordingDisabled() {
+core/OrderExecutor.js:2078:    const pattern = this._firstPatternWithOutcomeFeatures(trade);
+core/OrderExecutor.js:2079:    const patternName = this._firstNonEmptyString(pattern?.name, trade?.entryStrategy, trade?.strategy);
+core/OrderExecutor.js:2081:    if (!pattern) {
+core/OrderExecutor.js:2082:      console.log(`Pattern learning skipped: ${patternName || 'missing-pattern-name'} -> ${pnl.toFixed(2)}% (no entry features)`);
+core/OrderExecutor.js:2086:    if (this._patternOutcomeRecordingDisabled()) {
+core/OrderExecutor.js:2087:      console.log('TEST MODE: Would record P&L pattern but SKIPPING - pattern base protected');
+core/OrderExecutor.js:2102:      this.patternOutcomeRejectedSinceHealth = (this.patternOutcomeRejectedSinceHealth || 0) + 1;
+core/OrderExecutor.js:2103:      console.warn(`[PATTERN][OUTCOME] skipped pattern=${patternName || 'missing-pattern-name'} tradeId=${trade.orderId || trade.id} missing=${missing.join(',')}`);
+core/OrderExecutor.js:2107:    const recorded = this.ctx.patternChecker.recordPatternResult(pattern.features, {
+core/OrderExecutor.js:2124:      this.patternOutcomeRejectedSinceHealth = (this.patternOutcomeRejectedSinceHealth || 0) + 1;
+core/OrderExecutor.js:2125:      console.error(`[PATTERN][OUTCOME] recordPatternResult rejected pattern=${patternName || 'missing-pattern-name'} tradeId=${trade.orderId || trade.id} scopeKey=${trade.scopeKey}`);
+core/OrderExecutor.js:2128:    console.log(`Pattern learning: ${patternName || 'missing-pattern-name'} -> ${outcomePnl.toFixed(2)}%`);
+core/OrderExecutor.js:2134:    const rejectedSinceHealth = this.patternOutcomeRejectedSinceHealth || 0;
+core/OrderExecutor.js:2135:    if ((this.tradeExitCount % ConfigLoader.getInternalsFileValue('executionPolicy.orderExecutor.patternHealthEveryExits') !== 0 && rejectedSinceHealth === 0) || this._patternOutcomeRecordingDisabled()) {
+core/OrderExecutor.js:2139:    if (!this.ctx.patternChecker?.memory || typeof this.ctx.patternChecker.memory.healthCheck !== 'function') {
+core/OrderExecutor.js:2140:      console.error('[PATTERN][OUTCOME] health check unavailable - patternChecker.memory.healthCheck missing while pattern outcomes are enabled');
+core/OrderExecutor.js:2143:        issues: ['patternChecker.memory.healthCheck missing']
+core/OrderExecutor.js:2147:    this.patternOutcomeRejectedSinceHealth = 0;
+core/OrderExecutor.js:2148:    const health = this.ctx.patternChecker.memory.healthCheck();
+core/OrderExecutor.js:2151:      issues.push(`${rejectedSinceHealth} pattern outcome recording rejection(s) since last health check`);
+core/OrderExecutor.js:3023:  async executeTrade(decision, confidenceData, price, indicators, patterns, traiDecision = null, orchResult = null, symbol, timeframe, decisionInput) {
+core/OrderExecutor.js:3025:      return this._executeTrade(decision, confidenceData, price, indicators, patterns, traiDecision, orchResult, symbol, timeframe, decisionInput);
+core/OrderExecutor.js:3038:      return await this._executeTrade(decision, confidenceData, price, indicators, patterns, traiDecision, orchResult, asset, timeframe, decisionInput);
+core/OrderExecutor.js:3044:  async _executeTrade(decision, confidenceData, price, indicators, patterns, traiDecision = null, orchResult = null, symbol, timeframe, decisionInput) {
+core/OrderExecutor.js:3287:    const dynamicSizingEnabled = ConfigLoader.get('features.enableDynamicSizing') === true;
+core/OrderExecutor.js:3839:        const brokerResult = await this._submitBrokerExecution({ replayTimestamp, decision, symbol, exitPlan, entryPlan, positionEffect, traceId, signalId, price, positionSize, patterns, indicators, traiDecision, currentEquity, tradeConfidence, confidenceMultiplier, currentBalance, orchResult, executionRoute, executionVenue, marketDataBrokerId, isWebhookExecutionRoute, exitIntent, executionScope }, brokerOrderPlan);
+core/OrderExecutor.js:3843:      return await this._completeTradeExecution({ replayTimestamp, decision, symbol, exitPlan, entryPlan, positionEffect, traceId, signalId, price, positionSize, patterns, indicators, traiDecision, currentEquity, tradeConfidence, confidenceMultiplier, currentBalance, orchResult, executionRoute, executionVenue, marketDataBrokerId, isWebhookExecutionRoute, exitIntent, executionScope }, tradeResult);
+core/OrderExecutor.js:3927:    const { replayTimestamp, decision, symbol, exitPlan, entryPlan, positionEffect, traceId, signalId, price, positionSize, patterns, indicators, traiDecision, currentEquity, tradeConfidence, confidenceMultiplier, currentBalance, orchResult, executionRoute, executionVenue, marketDataBrokerId, isWebhookExecutionRoute, exitIntent, executionScope } = context;
+core/OrderExecutor.js:3989:          // CHANGE 648: Store full pattern objects with signatures for learning
+core/OrderExecutor.js:3990:          // BUGFIX 2026-02-01: Include features array for pattern outcome recording!
+core/OrderExecutor.js:3991:          // Without features, recordPatternResult at trade close fails with "empty features array"
+core/OrderExecutor.js:3992:          patterns: patterns?.map(p => ({
+core/OrderExecutor.js:3996:            features: this._normalizePatternFeatureVector(p.features) || []  // CRITICAL: Required for pattern learning!
+core/OrderExecutor.js:4027:        // FIX 2026-02-14: Store TRAI decision for learning feedback loop
+core/OrderExecutor.js:4029:        // before they can safely feed outcome learning.
+core/OrderExecutor.js:4042:          console.log(`[TRAI] Decision stored for learning (orderId: ${unifiedResult.orderId})`);
+core/OrderExecutor.js:4045:          console.warn(`[TRAI] Skipped async observer decision learning for orderId: ${unifiedResult.orderId || 'unknown'} until order correlation is explicit`);
+core/OrderExecutor.js:4059:          // FIX 2026-02-02: Attach patterns + indicators for learning feedback at exit
+core/OrderExecutor.js:4105:            patterns: patterns || [],
+core/OrderExecutor.js:4266:          // Start pattern exit tracking (shadow mode or active)
+core/OrderExecutor.js:4267:          if (this.ctx.patternExitModel) {
+core/OrderExecutor.js:4268:            const exitTracking = this.ctx.patternExitModel.startTracking({
+core/OrderExecutor.js:4272:              patterns: patterns || [],
+core/OrderExecutor.js:4277:            if (this.ctx.patternExitShadowMode) {
+core/OrderExecutor.js:4279:              console.log(`   Pattern Target: ${(exitTracking.patternTarget * 100).toFixed(2)}%`);
+core/OrderExecutor.js:4280:              console.log(`   Pattern Stop: ${(exitTracking.patternStop * 100).toFixed(2)}%`);
+core/OrderExecutor.js:4323:            reason: unifiedResult.patterns?.map(p => p.name).join(' + ') || 'Signal-based entry',
+core/OrderExecutor.js:4329:            pattern: unifiedResult.patterns?.[0]?.name || null,
+core/OrderExecutor.js:4379:            patterns: patterns || [],
+core/OrderExecutor.js:4534:          if (this.ctx.patternExitModel) {
+core/OrderExecutor.js:4535:            const exitTracking = this.ctx.patternExitModel.startTracking({
+core/OrderExecutor.js:4539:              patterns: patterns || [],
+core/OrderExecutor.js:4544:            if (this.ctx.patternExitShadowMode) {
+core/OrderExecutor.js:4546:              console.log(`   Pattern Target: ${(exitTracking.patternTarget * 100).toFixed(2)}%`);
+core/OrderExecutor.js:4547:              console.log(`   Pattern Stop: ${(exitTracking.patternStop * 100).toFixed(2)}%`);
+core/OrderExecutor.js:4588:            reason: unifiedResult.patterns?.map(p => p.name).join(' + ') || 'Signal-based short entry',
+core/OrderExecutor.js:4594:            pattern: unifiedResult.patterns?.[0]?.name || null,
+core/OrderExecutor.js:5004:              pattern: buyTrade.patterns?.[0]?.name || null,
+core/OrderExecutor.js:5030:            // 2. Record pattern outcome for learning.
+core/OrderExecutor.js:5031:            // Outcome recording uses the first clean feature vector captured at
+core/OrderExecutor.js:5032:            // entry, not necessarily patterns[0]. Candlestick labels often lack
+core/OrderExecutor.js:5033:            // features while the same entry-time pattern array can carry a
+core/OrderExecutor.js:5034:            // later array element with the learning feature vector.
+core/OrderExecutor.js:5037:            // FIX 2026-02-26: Run health check every 10 trade exits to detect broken pattern recording
+core/OrderExecutor.js:5147:                patternType: buyTrade.patterns?.[0]?.name || null,
+core/OrderExecutor.js:5148:                patternConfidence: this._firstFiniteNumber(buyTrade.patterns?.[0]?.confidence),
+core/OrderExecutor.js:5167:            // 5. TRAI learning — feed PatternMemoryBank for promotion/quarantine
+core/OrderExecutor.js:5189:                features: traiEntryFeatures,
+core/OrderExecutor.js:5193:                  features: traiEntryFeatures,
+core/OrderExecutor.js:5219:                console.warn(`[TRAI] Learning skipped for ${buyTrade.orderId}: pattern outcome was not recorded`);
+core/OrderExecutor.js:5224:          // Stop pattern exit tracking
+core/OrderExecutor.js:5225:          if (this.ctx.patternExitModel) {
+core/OrderExecutor.js:5226:            this.ctx.patternExitModel.stopTracking({
+core/OrderExecutor.js:5230:            if (this.ctx.patternExitShadowMode) {
+core/OrderExecutor.js:5614:              patternType: shortTrade.patterns?.[0]?.name || null,
+core/OrderExecutor.js:5615:              patternConfidence: shortTrade.patterns?.[0]?.confidence ?? null,
+core/OrderExecutor.js:5651:            pattern: shortTrade.patterns?.[0]?.name || null,
+core/OrderExecutor.js:5693:          // TRAI learning — mirror SELL path for short trade outcomes
+core/OrderExecutor.js:5719:              features: traiEntryFeatures,
+core/OrderExecutor.js:5723:                features: traiEntryFeatures,
+core/OrderExecutor.js:5749:              console.warn(`[TRAI] Learning skipped for SHORT ${shortTrade.orderId}: pattern outcome was not recorded`);
+core/OrderExecutor.js:5754:          if (this.ctx.patternExitModel && typeof this.ctx.patternExitModel.stopTracking === 'function') {
+core/OrderExecutor.js:5755:            this.ctx.patternExitModel.stopTracking({
+run-empire-v2.js:130:// SILENT MODE: Disable logging during backtest for 100x speed boost
+run-empire-v2.js:211: * 3. Detect patterns (EnhancedPatternRecognition)
+run-empire-v2.js:247:} = require('./server/dashboard-pattern-contract');
+run-empire-v2.js:308:// Load feature flags configuration via unified FeatureFlagManager
+run-empire-v2.js:327:const patternDescriptions = require('./config/pattern-descriptions.json');
+run-empire-v2.js:378:// Legacy object shape, backed by the same ConfigLoader-owned feature catalog.
+run-empire-v2.js:379:const featureFlags = {
+run-empire-v2.js:380:  features: ConfigLoader.get('featureCatalog'),
+run-empire-v2.js:642:    console.log('[CHECKPOINT-008] Creating pattern checker...');
+run-empire-v2.js:652:    this.patternChecker = new EnhancedPatternChecker();
+run-empire-v2.js:708:    // Initialize Pattern Exit Model (shadow mode by default)
+run-empire-v2.js:709:    this.patternExitModel = null;
+run-empire-v2.js:710:    if (featureFlags.features.PATTERN_EXIT_MODEL?.enabled) {
+run-empire-v2.js:712:      this.patternExitModel = new PatternBasedExitModel(featureFlags.features.PATTERN_EXIT_MODEL.settings);
+run-empire-v2.js:713:      this.patternExitShadowMode = featureFlags.features.PATTERN_EXIT_MODEL.shadowMode !== false;
+run-empire-v2.js:714:      console.log(`Pattern Exit Model: ${this.patternExitShadowMode ? 'SHADOW MODE' : 'ACTIVE'}`);
+run-empire-v2.js:732:    // 2026-05-04: BreakAndRetest now owned by StrategyOrchestrator (self-contained pattern).
+run-empire-v2.js:755:    // Phase 2 REWRITE: GridTradingStrategy deleted - different trading style, feature-flagged off
+run-empire-v2.js:1103:      this.patternChecker.memory.refreshPersistenceSchedule();
+run-empire-v2.js:1180:    // MADynamicSR: swings, srLevels, pattern123, barCount
+run-empire-v2.js:1268:    const enableTestMode = resolvedConfig.config.mode.testMode;  // Signal testing without pattern corruption
+run-empire-v2.js:1336:      patternChecker: this.patternChecker,
+run-empire-v2.js:1337:      patternExitModel: this.patternExitModel,
+run-empire-v2.js:1338:      patternExitShadowMode: this.patternExitShadowMode,
+run-empire-v2.js:1417:      patternChecker: this.patternChecker,
+run-empire-v2.js:1462:      patternChecker: this.patternChecker,
+run-empire-v2.js:1608:    // Same fail-loud pattern as the load companion. Saving under wrong asset
+run-empire-v2.js:1991:    console.log(`  PATTERN_SAVE_IN_BACKTEST=${resolvedConfig.config.internals.patternMemory.saveInBacktest}`);
+run-empire-v2.js:3395:  async executeTrade(decision, confidenceData, price, indicators, patterns, traiDecision = null, orchResult = null, symbol, timeframe, decisionInput) {
+run-empire-v2.js:3420:    return this.orderExecutor.executeTrade(decision, confidenceData, price, indicators, patterns, traiDecision, orchResult, symbol, timeframe, decisionInput);
+run-empire-v2.js:3429:   * Broadcast pattern analysis to dashboard for transparency
+run-empire-v2.js:3431:  broadcastPatternAnalysis(patterns, indicators, symbol) {
+run-empire-v2.js:3451:        // Format real patterns for display. Missing names or non-finite
+run-empire-v2.js:3454:        const patternGeometry = this.buildDashboardPatternGeometry(scope.symbol);
+run-empire-v2.js:3455:        const dashboardPatterns = Array.isArray(patterns)
+run-empire-v2.js:3456:          ? patterns
+run-empire-v2.js:3457:              .map(pattern => this.normalizePatternForDashboard(pattern, patternGeometry, scope.symbol))
+run-empire-v2.js:3465:        // CHANGE 2.0.12: Include pattern memory stats in dashboard
+run-empire-v2.js:3466:        const rawPatternCount = this.patternChecker?.memory?.patternCount;
+run-empire-v2.js:3467:        const patternMemoryCount = Number.isFinite(Number(rawPatternCount)) ? Number(rawPatternCount) : null;
+run-empire-v2.js:3468:        const rawPatternMemory = this.patternChecker?.memory?.memory;
+run-empire-v2.js:3469:        const patternMemorySize = rawPatternMemory && typeof rawPatternMemory === 'object'
+run-empire-v2.js:3472:        const patternGrowthRate = patternMemoryCount !== null && this.candleCount > 0
+run-empire-v2.js:3473:          ? `${(patternMemoryCount / this.candleCount).toFixed(2)} patterns/candle`
+run-empire-v2.js:3478:        const patternItemForDashboard = (pattern) => {
+run-empire-v2.js:3480:            name: pattern.name,
+run-empire-v2.js:3481:            confidence: pattern.confidence
+run-empire-v2.js:3483:          if (pattern.maturity) {
+run-empire-v2.js:3484:            item.maturity = pattern.maturity;
+run-empire-v2.js:3485:            item.sampleCount = pattern.sampleCount;
+run-empire-v2.js:3487:          if (pattern.geometry) {
+run-empire-v2.js:3488:            item.geometry = pattern.geometry;
+run-empire-v2.js:3490:          if (pattern.asset) {
+run-empire-v2.js:3491:            item.asset = pattern.asset;
+run-empire-v2.js:3498:          ...patternItemForDashboard(primaryPattern),
+run-empire-v2.js:3500:          allPatterns: dashboardPatterns.map(patternItemForDashboard)
+run-empire-v2.js:3504:          type: 'pattern_analysis',
+run-empire-v2.js:3507:          pattern: primaryPatternFrame,
+run-empire-v2.js:3508:          patternMemory: {
+run-empire-v2.js:3509:            count: patternMemoryCount,
+run-empire-v2.js:3510:            uniquePatterns: patternMemorySize,
+run-empire-v2.js:3511:            growthRate: patternGrowthRate,
+run-empire-v2.js:3512:            status: patternMemoryCount === null
+run-empire-v2.js:3514:              : (patternMemoryCount > ConfigLoader.get('internals.runner.dashboard.learningActiveCountThreshold') ? 'Learning Active' : 'Building Memory')
+run-empire-v2.js:3541:      this.emitDashboardErrorEvent('pattern_analysis.dashboard_broadcast', error, {
+run-empire-v2.js:3553:      this.emitDashboardErrorEvent('pattern_analysis.indicator_state', error, scope);
+run-empire-v2.js:3594:  normalizePatternForDashboard(pattern, geometry = null, asset = null) {
+run-empire-v2.js:3595:    if (!pattern || typeof pattern !== 'object') return null;
+run-empire-v2.js:3596:    const rawName = this.resolvePatternDisplayName(pattern);
+run-empire-v2.js:3598:    const confidence = Number(pattern.confidence);
+run-empire-v2.js:3600:    const maturity = resolvePatternMaturity(pattern, pattern.stats);
+run-empire-v2.js:3601:    const patternGeometry = pattern.geometry || geometry || null;
+run-empire-v2.js:3602:    const dashboardName = normalizeDashboardPatternName(rawName, Boolean(patternGeometry));
+run-empire-v2.js:3605:      raw: pattern,
+run-empire-v2.js:3610:      asset: pattern.asset || pattern.symbol || asset || null,
+run-empire-v2.js:3611:      geometry: patternGeometry,
+run-empire-v2.js:3612:      direction: typeof pattern.direction === 'string' && pattern.direction.trim()
+run-empire-v2.js:3613:        ? pattern.direction.trim()
+run-empire-v2.js:3618:  resolvePatternDisplayName(pattern) {
+run-empire-v2.js:3619:    if (!pattern || typeof pattern !== 'object') return null;
+run-empire-v2.js:3620:    const candidates = [pattern.name, pattern.type];
+run-empire-v2.js:3660:   * Get human-readable pattern description
+run-empire-v2.js:3662:  getPatternDescription(pattern) {
+run-empire-v2.js:3663:    if (!pattern || typeof pattern !== 'object') return null;
+run-empire-v2.js:3664:    const patternName = this.resolvePatternDisplayName(pattern);
+run-empire-v2.js:3665:    if (!patternName) return null;
+run-empire-v2.js:3666:    if (typeof pattern.description === 'string' && pattern.description.trim()) {
+run-empire-v2.js:3667:      return pattern.description.trim();
+run-empire-v2.js:3669:    const description = patternDescriptions[patternName];
+run-empire-v2.js:3965:    await cleanup('pattern_persistence', async () => this.patternChecker?.cleanup?.());
+config/settings.json:117:  "patternRecognition": {
+config/settings.json:129:  "featureExtraction": {
+config/settings.json:143:    "patternAccuracyWeight": 0.2,
+config/settings.json:1028:          "features.enableDynamicSizing": true,
+config/settings.json:1181:          "features.enableDynamicSizing": true,
+config/settings.json:1322:          "features.enableDynamicSizing": true,
+config/settings.json:1404:          "features.enableDynamicSizing": true,
+config/settings.json:1563:  "patternMemory": {
+config/settings.json:1666:  "pid": {
+config/settings.json:3182:      "patternPersistBars": 15,
+config/settings.json:3692:  "features": {
+config/settings.json:3696:  "featureCatalog": {
+config/settings.json:3701:      "shadowMode": true,
+config/settings.json:3714:        "patternTrailWeight": 0.2,
+config/settings.json:3763:      "description": "TRAI AI model inference for advanced pattern recognition",
+config/settings.json:3777:      "patternLimit": 10,
+config/settings.json:3786:      "patternLimit": 50,
+config/settings.json:3796:      "patternLimit": 100,
+config/settings.json:3808:      "patternLimit": 10000,
+config/settings.json:3831:    "patternPackPath": "./data/pattern-pack.json",
+config/settings.json:3846:      "systemPrompt": "You are TRAI, the AI trading advisor for OGZPrime. You analyze market conditions, evaluate trade setups, explain trading decisions, and provide actionable insights. You have access to technical indicators, volume profile data, pattern recognition, and market regime analysis. Be direct, data-driven, and specific. When analyzing trades, reference the actual numbers: entry price, stop loss, take profit, confidence score, and the conditions that triggered the signal."

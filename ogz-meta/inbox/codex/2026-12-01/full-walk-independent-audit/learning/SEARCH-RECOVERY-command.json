@@ -1,0 +1,18 @@
+{
+  "argv": [
+    "rg",
+    "-n",
+    "pattern|learn|feature|PID|pid|neural|ML|train|tensor|LSTM|Forest|boost|shadow",
+    "core/StrategyOrchestrator.js",
+    "core/TradingLoop.js",
+    "core/OrderExecutor.js",
+    "core/BacktestRunner.js",
+    "run-empire-v2.js",
+    "config/settings.json",
+    "config/internals.json",
+    "core/FeatureFlagManager.js",
+    "TierFeatureFlags.js"
+  ],
+  "exit_status": 0,
+  "stderr": ""
+}
