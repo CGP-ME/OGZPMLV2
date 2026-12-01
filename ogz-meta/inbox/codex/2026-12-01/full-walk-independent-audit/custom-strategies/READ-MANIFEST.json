@@ -1,0 +1,156 @@
+{
+  "capturedAtPauseUtc": "2026-12-01T16:21:53.899615+00:00",
+  "head": "2ceedbb48fc375e7a2e26d17b847ba2e97c908a6",
+  "purpose": "Partial parent source reading preserved after research was paused; no isolated or live verification",
+  "files": [
+    {
+      "path": "pine-transpiler/core/PineLexer.js",
+      "sha256": "9d2472ab0d9e803a9882f3955f0a82e6dfb7294e400de9a743b641b0bb6eba80",
+      "totalLines": 239,
+      "readRanges": [
+        [
+          1,
+          239
+        ]
+      ],
+      "coverage": "full"
+    },
+    {
+      "path": "pine-transpiler/core/PineParser.js",
+      "sha256": "4a70e93981118f6ed923765b1bf78f45e9272b1a78ce426239b6df5c7712ac4d",
+      "totalLines": 739,
+      "readRanges": [
+        [
+          1,
+          739
+        ]
+      ],
+      "coverage": "full"
+    },
+    {
+      "path": "pine-transpiler/core/PineRuntime.js",
+      "sha256": "129939e8794fb661f0a4ec0718259a653f75192ca11649df7e4b1e258d379a52",
+      "totalLines": 2026,
+      "readRanges": [
+        [
+          1,
+          2026
+        ]
+      ],
+      "coverage": "full"
+    },
+    {
+      "path": "pine-transpiler/core/PineFeatureScanner.js",
+      "sha256": "b2e56f4025f41ee7882fa91a5c524c3085a530d26dea1390b66e0c7161fe3aab",
+      "totalLines": 153,
+      "readRanges": [
+        [
+          1,
+          153
+        ]
+      ],
+      "coverage": "full"
+    },
+    {
+      "path": "pine-transpiler/core/PineTALib.js",
+      "sha256": "a0222c949e560c499a78e8762b22594599eed87785c9fb887542eb463f13e2bb",
+      "totalLines": 257,
+      "readRanges": [
+        [
+          1,
+          257
+        ]
+      ],
+      "coverage": "full"
+    },
+    {
+      "path": "pine-transpiler/core/PineStrategyBridge.js",
+      "sha256": "f3cee47a117158d2840b1e7601aff85c0cbb32c59ecdd429bdcc5670d98e33a6",
+      "totalLines": 174,
+      "readRanges": [
+        [
+          1,
+          174
+        ]
+      ],
+      "coverage": "full"
+    },
+    {
+      "path": "pine-transpiler/core/PineArray.js",
+      "sha256": "0b159a05274a25b5581ca68d262413bf72b165681d156b097d00cb39a44e2901",
+      "totalLines": 76,
+      "readRanges": [
+        [
+          1,
+          76
+        ]
+      ],
+      "coverage": "full"
+    },
+    {
+      "path": "pine-transpiler/helpers/SessionTracker.js",
+      "sha256": "438e65a48758231de8a122b1acaec19af5b7fa83843c9309d930e7d600ecd82a",
+      "totalLines": 77,
+      "readRanges": [
+        [
+          1,
+          77
+        ]
+      ],
+      "coverage": "full"
+    },
+    {
+      "path": "pine-transpiler/tools/pine-import.js",
+      "sha256": "341ad22a8681d1ae320683631ff16bec8f288bbbd4ac757eed36b95ed77371a2",
+      "totalLines": 73,
+      "readRanges": [
+        [
+          1,
+          73
+        ]
+      ],
+      "coverage": "full"
+    },
+    {
+      "path": "tools/strategy-parity.js",
+      "sha256": "59db5f1e200fcfb620bed76fe84b8e7a17695fa4b55ad3067822cab90bec158a",
+      "totalLines": 240,
+      "readRanges": [
+        [
+          1,
+          240
+        ]
+      ],
+      "coverage": "full"
+    },
+    {
+      "path": "pine-transpiler/core/PineParityHarness.js",
+      "sha256": "fe0ed9c016fd94c734ccb219aefd6c64a009118a4d8ecb75417a53588d0307bb",
+      "totalLines": 378,
+      "readRanges": [
+        [
+          1,
+          210
+        ]
+      ],
+      "coverage": "partial"
+    },
+    {
+      "path": "pine-transpiler/modules/SmartMoneySweep-v4.js",
+      "sha256": "37d840c7f199293d190cde43f10e40462ce34d4cca69e72dd36bd3eead3087dd",
+      "totalLines": 730,
+      "readRanges": [
+        [
+          1,
+          220
+        ],
+        [
+          700,
+          730
+        ]
+      ],
+      "coverage": "partial"
+    }
+  ],
+  "otherTargetedSearches": "Selected StrategyOrchestrator registration/toggle boundaries and scoped source callers; not full reads or exhaustive caller absence proof."
+}

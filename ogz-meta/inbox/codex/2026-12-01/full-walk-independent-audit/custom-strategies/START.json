@@ -1,0 +1,88 @@
+{
+  "startedUtc": "2026-12-01T16:05:10.032459+00:00",
+  "branch": "codex/archive-legacy-env",
+  "head": "2ceedbb48fc375e7a2e26d17b847ba2e97c908a6",
+  "stagedPaths": "",
+  "trackedDirtySha256": {
+    "CHANGELOG.md": "51f9b1772d5d73d64462578cf5524276f3433d2a69f88e75085c42c502ff9182",
+    "config/internals.json": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+    "config/settings.json": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae",
+    "core/ExitContractManager.js": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+    "core/OrderExecutor.js": "599cc7a3badbff5c700a2be649cd1ae52b28f9119da579582326b70ff38a7e4b",
+    "core/StateManager.js": "94d1c878d1f1dc1e72f4474b344428faf405ac130aa88bb2022818b485a1fd28",
+    "core/StrategyOrchestrator.js": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+    "core/TradingLoop.js": "b22380af3e28e1085a9dd490bed9fd6f201b46adb778408e2b312f806e98d200",
+    "core/dto/DecisionLedgerSchema.js": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+    "foundation/ConfigLoader.js": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+    "modules/DonchianBreakout.js": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+    "modules/EMATrendRetest.js": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3",
+    "modules/PropSafeEMAPullback.js": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1",
+    "modules/RSI2MeanReversion.js": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+    "modules/TimeSeriesMomentum.js": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+    "ogzprime-ssl-server.js": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+    "test/mercury-astra-challenger.test.js": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+    "test/session-router-fail-safe.test.js": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+    "test/trade-replay-capture-contract.test.js": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+    "trai_brain/mercury-bridge/react-loop.js": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c"
+  },
+  "governing": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e",
+      "unchangedFromAcceptedFullRead": true
+    },
+    {
+      "path": "ogz-meta/AGENTS.md",
+      "sha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+      "unchangedFromAcceptedFullRead": true
+    },
+    {
+      "path": "ogz-meta/Alignment/README.md",
+      "sha256": "191391b82c7c5711cef7a2e443c64fc4e54b13258b4a7c736af2f82126cb7d15",
+      "unchangedFromAcceptedFullRead": true
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-DOCTRINE-FABLE-LANE.md",
+      "sha256": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209",
+      "unchangedFromAcceptedFullRead": true
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-RULINGS.md",
+      "sha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2",
+      "unchangedFromAcceptedFullRead": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/README.md",
+      "sha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a",
+      "unchangedFromAcceptedFullRead": true
+    },
+    {
+      "path": "mercury.ignore",
+      "sha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840",
+      "unchangedFromAcceptedFullRead": true
+    },
+    {
+      "path": "ogz-meta/ROUTING.md",
+      "sha256": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647",
+      "unchangedFromAcceptedFullRead": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/ALIGNMENT-DISPATCH.md",
+      "sha256": "f9e19b4fa2fea84547ae963f8303faa5de7466981557cc1c0f6725a3500a4c02",
+      "unchangedFromAcceptedFullRead": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-backtester/PAIR-PROMPT.md",
+      "sha256": "c37c38135c8347602efa3e82436ad712e82d6b9a8b9f5afd2d57ec01bf331695",
+      "unchangedFromAcceptedFullRead": true
+    },
+    {
+      "path": "ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md",
+      "sha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+      "unchangedFromAcceptedFullRead": true
+    }
+  ],
+  "scope": "Read-only custom strategy and Pine translation/runtime integration research. No production edits, backtester repairs, broker/provider calls or runtime actions.",
+  "priorExposure": "Parent has read earlier general walk reports and backtester sources; this is source-led parent research, not a claim of a blind independent first pass. No prior custom-strategy architecture or findings supplied as the map.",
+  "deadline": "User now says less than three hours; no automatic repair or evidence relaxation."
+}
