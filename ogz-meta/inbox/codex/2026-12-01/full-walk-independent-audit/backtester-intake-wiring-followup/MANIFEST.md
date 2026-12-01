@@ -1,0 +1,7 @@
+# Intake wiring evidence manifest
+
+Source: independent read-only investigation of current repository code on 2026-12-01 by /root/strategy_lifecycle_b. Kept to identify the actual existing producer/consumer boundary for the next authorized backtester repair, and prevent confusing a completed-result CSV viewer with a historical-data launcher.
+
+REPORT.md records the findings and limits. SOURCE-MANIFEST.json pins 20 working-tree sources and 35 ranged reads; SOURCE-READS.json and READING-NOTES.md preserve the actual examination and recovered output. CONTINUITY.json records unchanged completed operating alignment. FREEZE.json preserves the original seven artifacts. The parent read the complete report, verified all frozen hashes and all 20 source hashes, and checked the material CSV, worker-helper, Matrix report, integrity and StrategyLab source connections against live files. The inherited working checkout is not a clean committed/runtime snapshot.
+
+No historical data, private state, credentials, real browser/network behavior, execution or trading correctness was verified. The parent subsequently delivered native replay source as 1416c23f; source hashes in this inventory still matched after that commit. The next launcher implementation is separate work. Source discovery and the initial accidentally oversized filename traversal remain honestly bounded in the read notes. No report was promoted to canonical specs.

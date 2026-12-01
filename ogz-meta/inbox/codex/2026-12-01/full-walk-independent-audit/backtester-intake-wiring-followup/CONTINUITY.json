@@ -1,0 +1,164 @@
+{
+  "checked_utc": "2026-12-01T20:26:25.821261+00:00",
+  "repository": "/opt/ogzprime/OGZPMLV2",
+  "branch": "codex/archive-legacy-env",
+  "HEAD": "e5b228d5f824c8f7a83c2f9148e946251c379bc2",
+  "staged_paths": 6,
+  "tracked_dirty_paths": 24,
+  "checked_documents": [
+    {
+      "path": "AGENTS.md",
+      "lines": 233,
+      "sha256": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e",
+      "requiredReadRanges": [
+        [
+          1,
+          233
+        ]
+      ],
+      "actual_sha256": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e",
+      "actual_lines": 233,
+      "unchanged": true
+    },
+    {
+      "path": "ogz-meta/AGENTS.md",
+      "lines": 529,
+      "sha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+      "requiredReadRanges": [
+        [
+          1,
+          529
+        ]
+      ],
+      "actual_sha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+      "actual_lines": 529,
+      "unchanged": true
+    },
+    {
+      "path": "ogz-meta/Alignment/README.md",
+      "lines": 175,
+      "sha256": "191391b82c7c5711cef7a2e443c64fc4e54b13258b4a7c736af2f82126cb7d15",
+      "requiredReadRanges": [
+        [
+          1,
+          175
+        ]
+      ],
+      "actual_sha256": "191391b82c7c5711cef7a2e443c64fc4e54b13258b4a7c736af2f82126cb7d15",
+      "actual_lines": 175,
+      "unchanged": true
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-DOCTRINE-FABLE-LANE.md",
+      "lines": 81,
+      "sha256": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209",
+      "requiredReadRanges": [
+        [
+          1,
+          81
+        ]
+      ],
+      "actual_sha256": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209",
+      "actual_lines": 81,
+      "unchanged": true
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-RULINGS.md",
+      "lines": 49,
+      "sha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2",
+      "requiredReadRanges": [
+        [
+          1,
+          49
+        ]
+      ],
+      "actual_sha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2",
+      "actual_lines": 49,
+      "unchanged": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/README.md",
+      "lines": 287,
+      "sha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a",
+      "requiredReadRanges": [
+        [
+          1,
+          287
+        ]
+      ],
+      "actual_sha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a",
+      "actual_lines": 287,
+      "unchanged": true
+    },
+    {
+      "path": "mercury.ignore",
+      "lines": 53,
+      "sha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840",
+      "requiredReadRanges": [
+        [
+          1,
+          53
+        ]
+      ],
+      "actual_sha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840",
+      "actual_lines": 53,
+      "unchanged": true
+    },
+    {
+      "path": "ogz-meta/ROUTING.md",
+      "lines": 24,
+      "sha256": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647",
+      "requiredReadRanges": [
+        [
+          1,
+          24
+        ]
+      ],
+      "actual_sha256": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647",
+      "actual_lines": 24,
+      "unchanged": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/ALIGNMENT-DISPATCH.md",
+      "lines": 57,
+      "sha256": "f9e19b4fa2fea84547ae963f8303faa5de7466981557cc1c0f6725a3500a4c02",
+      "requiredReadRanges": [
+        [
+          1,
+          57
+        ]
+      ],
+      "actual_sha256": "f9e19b4fa2fea84547ae963f8303faa5de7466981557cc1c0f6725a3500a4c02",
+      "actual_lines": 57,
+      "unchanged": true
+    },
+    {
+      "path": "ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md",
+      "lines": 266,
+      "sha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+      "requiredReadRanges": [
+        [
+          1,
+          168
+        ],
+        [
+          234,
+          252
+        ]
+      ],
+      "actual_sha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+      "actual_lines": 266,
+      "unchanged": true
+    }
+  ],
+  "reading_continuity": "Reuses the parent-accepted complete operating reads and designated walk spans at unchanged hashes. No changed guidance or lost operating section required rereading; hash equality is continuity evidence, not a new full-read claim.",
+  "scope": "Read-only current-source historical-data intake and report wiring; no prior research before source discovery. Writes restricted to this lane; no source/config/runtime/index/CHANGELOG edits, imports, tests, providers or child delegation.",
+  "constraints": [
+    "Fourth Shape governs implementation; this inventory will recommend no guessed quantities, event history, critical defaults or trading policy.",
+    "No host or isolated execution is authorized in this task; no Jest, trading module imports, real data/state/journals/banks or credentials.",
+    "Preserve all inherited work and frozen packets. Current source pins qualify any concurrently changing native code.",
+    "Parent retains review/delivery. No Mercury or clean-Astra review is claimed; direct Trey exception is not an absent review result."
+  ],
+  "prior_exposure": "Own completed strategy research and Phase10 source/evidence; the Phase10 task read bounded native CSV export routing. No prior intake-research packet will be read to guide this inventory.",
+  "discovery_mistake": "A filename-only no-ignore search omitted the cognition-history exclusion and returned a large truncated list of historical source-copy filenames (3168 displayed-output lines reported). No historical file body, prior report or peer finding was opened or used. This was an accidental oversized inventory; the parent was notified. Further discovery is limited to current tracked/source directories and targeted root entries."
+}

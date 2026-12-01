@@ -1,0 +1,586 @@
+[
+  {
+    "path": "tools/backtest-worker-env.js",
+    "sha256": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+    "lines": 240,
+    "ranges": [
+      [
+        1,
+        240
+      ]
+    ],
+    "read_utc": "2026-12-01T20:28:21.114568+00:00"
+  },
+  {
+    "path": "public/command-center.html",
+    "sha256": "9c51fe1d7d9591a9b9e81f2c5d3708a23dea7f68f2db5788f354909f828b70d0",
+    "lines": 796,
+    "ranges": [
+      [
+        80,
+        130
+      ],
+      [
+        175,
+        222
+      ],
+      [
+        239,
+        370
+      ],
+      [
+        745,
+        796
+      ]
+    ],
+    "read_utc": "2026-12-01T20:29:28.108638+00:00"
+  },
+  {
+    "path": "tools/matrix-sweep.js",
+    "sha256": "66fd5987c21e7c3dda5f3fd20b5888b193f3b1be30e5f7e871a0d77db27e043b",
+    "lines": 1155,
+    "ranges": [
+      [
+        530,
+        640
+      ],
+      [
+        649,
+        715
+      ],
+      [
+        882,
+        925
+      ],
+      [
+        971,
+        1107
+      ],
+      [
+        1140,
+        1155
+      ]
+    ],
+    "read_utc": "2026-12-01T20:29:28.171826+00:00"
+  },
+  {
+    "path": "tools/strategy-lab.js",
+    "sha256": "d3a9d6dd1de8003d92bc1e775634062386fa87b97847bfff645ba4cf6b146e31",
+    "lines": 564,
+    "ranges": [
+      [
+        1,
+        20
+      ],
+      [
+        223,
+        425
+      ],
+      [
+        490,
+        564
+      ]
+    ],
+    "read_utc": "2026-12-01T20:29:45.392010+00:00"
+  },
+  {
+    "path": "tools/single-backtest.js",
+    "sha256": "70330b0565221ac268e2072f02ccf9f0f1753cffc40f5a5aed5dda2a28e5c494",
+    "lines": 187,
+    "ranges": [
+      [
+        1,
+        187
+      ]
+    ],
+    "read_utc": "2026-12-01T20:29:45.406695+00:00"
+  },
+  {
+    "path": "core/BacktestRunner.js",
+    "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+    "lines": 830,
+    "ranges": [
+      [
+        286,
+        398
+      ],
+      [
+        610,
+        756
+      ],
+      [
+        779,
+        808
+      ]
+    ],
+    "read_utc": "2026-12-01T20:30:07.971694+00:00"
+  },
+  {
+    "path": "backtest/backtest-api.js",
+    "sha256": "42e709f3f9daabdb8bbdbc52bc44f490d7065f64c57879d9c2f8a6548be27b97",
+    "lines": 798,
+    "ranges": [
+      [
+        15,
+        155
+      ],
+      [
+        392,
+        421
+      ],
+      [
+        559,
+        603
+      ],
+      [
+        697,
+        718
+      ],
+      [
+        780,
+        798
+      ]
+    ],
+    "read_utc": "2026-12-01T20:30:07.986490+00:00"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+    "lines": 2393,
+    "ranges": [
+      [
+        307,
+        333
+      ]
+    ],
+    "read_utc": "2026-12-01T20:30:47.148713+00:00"
+  },
+  {
+    "path": "foundation/ConfigLoader.js",
+    "sha256": "9b6c17b32d32b958b1832704fb96788e471d9f8e1aa9ddb60493fc51048f50eb",
+    "lines": 4696,
+    "ranges": [
+      [
+        772,
+        856
+      ],
+      [
+        904,
+        967
+      ],
+      [
+        1839,
+        1876
+      ]
+    ],
+    "read_utc": "2026-12-01T20:30:47.159078+00:00"
+  },
+  {
+    "path": "core/BacktestRunner.js",
+    "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+    "lines": 830,
+    "ranges": [
+      [
+        26,
+        230
+      ],
+      [
+        572,
+        610
+      ]
+    ],
+    "read_utc": "2026-12-01T20:30:47.173931+00:00"
+  },
+  {
+    "path": "tools/parallel-backtest.js",
+    "sha256": "289d3d3275affe58ff3e9b54e73a1cc6fa9e80b78ad8dd6dcdfb99950c145af4",
+    "lines": 852,
+    "ranges": [
+      [
+        350,
+        440
+      ],
+      [
+        470,
+        554
+      ],
+      [
+        636,
+        652
+      ],
+      [
+        674,
+        694
+      ],
+      [
+        790,
+        824
+      ]
+    ],
+    "read_utc": "2026-12-01T20:33:22.313176+00:00"
+  },
+  {
+    "path": "public/command-center.html",
+    "sha256": "9c51fe1d7d9591a9b9e81f2c5d3708a23dea7f68f2db5788f354909f828b70d0",
+    "lines": 796,
+    "ranges": [
+      [
+        413,
+        465
+      ]
+    ],
+    "read_utc": "2026-12-01T20:33:22.346747+00:00"
+  },
+  {
+    "path": "tools/backtest-matrix.py",
+    "sha256": "172a4cf4627adbdebe4b9d13c0c81a657e6f2c83f214831e118151459daa98b1",
+    "lines": 745,
+    "ranges": [
+      [
+        127,
+        245
+      ],
+      [
+        356,
+        438
+      ],
+      [
+        531,
+        595
+      ],
+      [
+        676,
+        745
+      ]
+    ],
+    "read_utc": "2026-12-01T20:33:22.387518+00:00"
+  },
+  {
+    "path": "public/index.html",
+    "sha256": "9e8938d7f4c92577d7ddbdf581b5b474a169677d44024986a093cf3ea92981b5",
+    "lines": 286,
+    "ranges": [
+      [
+        80,
+        91
+      ]
+    ],
+    "read_utc": "2026-12-01T20:33:22.414695+00:00"
+  },
+  {
+    "path": "core/DataFileInstrument.js",
+    "sha256": "f0695f028b6a16ede82c2f91781da668141900a62688c35f7e00c7a49defe4b9",
+    "lines": 129,
+    "ranges": [
+      [
+        1,
+        129
+      ]
+    ],
+    "read_utc": "2026-12-01T20:33:22.459574+00:00"
+  },
+  {
+    "path": "core/OutputPaths.js",
+    "sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+    "lines": 95,
+    "ranges": [
+      [
+        1,
+        73
+      ]
+    ],
+    "read_utc": "2026-12-01T20:33:22.484656+00:00"
+  },
+  {
+    "path": "tools/instrument-env.js",
+    "sha256": "d5875a4050f36d91c551d24698ce5ef2ef03229cdfb83053e9f8ecc6956c7375",
+    "lines": 15,
+    "ranges": [
+      [
+        1,
+        15
+      ]
+    ],
+    "read_utc": "2026-12-01T20:33:22.519474+00:00"
+  },
+  {
+    "path": "tools/matrix-sweep.js",
+    "sha256": "66fd5987c21e7c3dda5f3fd20b5888b193f3b1be30e5f7e871a0d77db27e043b",
+    "lines": 1155,
+    "ranges": [
+      [
+        66,
+        83
+      ],
+      [
+        715,
+        747
+      ],
+      [
+        753,
+        791
+      ],
+      [
+        1108,
+        1130
+      ]
+    ],
+    "read_utc": "2026-12-01T20:33:22.539605+00:00"
+  },
+  {
+    "path": "tools/parallel-backtest.js",
+    "sha256": "289d3d3275affe58ff3e9b54e73a1cc6fa9e80b78ad8dd6dcdfb99950c145af4",
+    "lines": 852,
+    "ranges": [
+      [
+        498,
+        554
+      ],
+      [
+        636,
+        652
+      ],
+      [
+        674,
+        694
+      ],
+      [
+        790,
+        824
+      ]
+    ],
+    "read_utc": "2026-12-01T20:33:32.168608+00:00"
+  },
+  {
+    "path": "tools/backtest-matrix.py",
+    "sha256": "172a4cf4627adbdebe4b9d13c0c81a657e6f2c83f214831e118151459daa98b1",
+    "lines": 745,
+    "ranges": [
+      [
+        127,
+        245
+      ]
+    ],
+    "read_utc": "2026-12-01T20:33:32.184203+00:00"
+  },
+  {
+    "path": "tools/campaign-integrity.js",
+    "sha256": "43480f6a456ec9bcd4d2f0ebeef7fc6f22fd9c403743518ba8e3a48fe76f9bbf",
+    "lines": 541,
+    "ranges": [
+      [
+        234,
+        275
+      ],
+      [
+        497,
+        524
+      ]
+    ],
+    "read_utc": "2026-12-01T20:34:02.533033+00:00"
+  },
+  {
+    "path": "tools/weekend-campaign-gauntlet.js",
+    "sha256": "dfe1968f3e838b86477df090c64b1394f5754ee6d7502401d88c6f95d3e14494",
+    "lines": 1207,
+    "ranges": [
+      [
+        137,
+        177
+      ]
+    ],
+    "read_utc": "2026-12-01T20:34:02.591322+00:00"
+  },
+  {
+    "path": "tools/grid-search-confidence.js",
+    "sha256": "82ef627be966e672db8d113937fa5dac59b648e16b9bcf600fac09c12dabc3d7",
+    "lines": 261,
+    "ranges": [
+      [
+        31,
+        62
+      ]
+    ],
+    "read_utc": "2026-12-01T20:34:02.648027+00:00"
+  },
+  {
+    "path": "run-empire-v2.js",
+    "sha256": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+    "lines": 4049,
+    "ranges": [
+      [
+        1461,
+        1478
+      ],
+      [
+        3632,
+        3651
+      ]
+    ],
+    "read_utc": "2026-12-01T20:34:11.471660+00:00"
+  },
+  {
+    "path": "core/BacktestRunner.js",
+    "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+    "lines": 830,
+    "ranges": [
+      [
+        286,
+        327
+      ]
+    ],
+    "read_utc": "2026-12-01T20:34:11.521903+00:00"
+  },
+  {
+    "path": "tools/backtest-matrix.py",
+    "sha256": "172a4cf4627adbdebe4b9d13c0c81a657e6f2c83f214831e118151459daa98b1",
+    "lines": 745,
+    "ranges": [
+      [
+        356,
+        400
+      ],
+      [
+        595,
+        662
+      ]
+    ],
+    "read_utc": "2026-12-01T20:34:11.569921+00:00"
+  },
+  {
+    "path": "tools/campaign-integrity.js",
+    "sha256": "43480f6a456ec9bcd4d2f0ebeef7fc6f22fd9c403743518ba8e3a48fe76f9bbf",
+    "lines": 541,
+    "ranges": [
+      [
+        305,
+        409
+      ],
+      [
+        508,
+        534
+      ]
+    ],
+    "read_utc": "2026-12-01T20:34:34.235569+00:00"
+  },
+  {
+    "path": "tools/strategy-lab.js",
+    "sha256": "d3a9d6dd1de8003d92bc1e775634062386fa87b97847bfff645ba4cf6b146e31",
+    "lines": 564,
+    "ranges": [
+      [
+        223,
+        313
+      ],
+      [
+        373,
+        417
+      ]
+    ],
+    "read_utc": "2026-12-01T20:34:34.290437+00:00"
+  },
+  {
+    "path": "tools/weekend-campaign-gauntlet.js",
+    "sha256": "dfe1968f3e838b86477df090c64b1394f5754ee6d7502401d88c6f95d3e14494",
+    "lines": 1207,
+    "ranges": [
+      [
+        1074,
+        1089
+      ]
+    ],
+    "read_utc": "2026-12-01T20:34:34.293438+00:00"
+  },
+  {
+    "path": "core/BacktestRecorder.js",
+    "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+    "lines": 806,
+    "ranges": [
+      [
+        424,
+        507
+      ],
+      [
+        513,
+        548
+      ]
+    ],
+    "read_utc": "2026-12-01T20:35:24.795020+00:00"
+  },
+  {
+    "path": "run-empire-v2.js",
+    "sha256": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+    "lines": 4049,
+    "ranges": [
+      [
+        2076,
+        2088
+      ]
+    ],
+    "read_utc": "2026-12-01T20:35:24.853817+00:00"
+  },
+  {
+    "path": "tools/backtest-worker-env.js",
+    "sha256": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+    "lines": 240,
+    "ranges": [
+      [
+        39,
+        64
+      ],
+      [
+        82,
+        158
+      ],
+      [
+        184,
+        202
+      ]
+    ],
+    "read_utc": "2026-12-01T20:35:24.856676+00:00"
+  },
+  {
+    "path": "core/OutputPaths.js",
+    "sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+    "lines": 95,
+    "ranges": [
+      [
+        75,
+        95
+      ]
+    ],
+    "read_utc": "2026-12-01T20:35:24.899709+00:00"
+  },
+  {
+    "path": "foundation/ConfigLoader.js",
+    "sha256": "9b6c17b32d32b958b1832704fb96788e471d9f8e1aa9ddb60493fc51048f50eb",
+    "lines": 4696,
+    "ranges": [
+      [
+        1839,
+        1876
+      ]
+    ],
+    "read_utc": "2026-12-01T20:35:24.917284+00:00"
+  },
+  {
+    "path": "tools/matrix-sweep.js",
+    "sha256": "66fd5987c21e7c3dda5f3fd20b5888b193f3b1be30e5f7e871a0d77db27e043b",
+    "lines": 1155,
+    "ranges": [
+      [
+        476,
+        520
+      ],
+      [
+        614,
+        625
+      ],
+      [
+        1098,
+        1106
+      ]
+    ],
+    "read_utc": "2026-12-01T20:41:24.536058+00:00"
+  }
+]

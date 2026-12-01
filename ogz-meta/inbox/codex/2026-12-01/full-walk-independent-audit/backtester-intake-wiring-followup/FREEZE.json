@@ -1,0 +1,50 @@
+{
+  "frozen_utc": "2026-12-01T20:42:29.263175+00:00",
+  "task": "Read-only current-source historical-data intake and native-stream wiring inventory",
+  "repository": "/opt/ogzprime/OGZPMLV2",
+  "branch": "codex/archive-legacy-env",
+  "HEAD_at_freeze": "1416c23f1fb74029d883c9232748bbc3e13ab4a8",
+  "artifact_count": 7,
+  "artifacts": [
+    {
+      "path": "CONTINUITY.json",
+      "bytes": 6037,
+      "sha256": "0cdaac45d186695546d1fb7afaa25308a3c3f23abaeaa5d168dfe3e13e90f161"
+    },
+    {
+      "path": "READING-NOTES.md",
+      "bytes": 5805,
+      "sha256": "844386bc5cc3bb04cf49a385f5610beae10eb01d685b427ed3f7ade78cf5e8be"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 21470,
+      "sha256": "e1c60d8628e9ae31b638c423e8849445ea96b50522c03ee9c410f3635000db8c"
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "bytes": 46701,
+      "sha256": "d7cd03e6159fe8dcbc40a5fc740ebc95825f8ad969a96c806014423c59abc83e"
+    },
+    {
+      "path": "SOURCE-READS.json",
+      "bytes": 10960,
+      "sha256": "141a7a1cdad17212b487a2cf6c64878d8a284b44c5a40c3e897cf1ac2c98bbb3"
+    },
+    {
+      "path": "read-source.py",
+      "bytes": 1273,
+      "sha256": "01916f63311e533d8fd2c47b323ed4f5131807286e853c370a6381cbdf472db4"
+    },
+    {
+      "path": "source-read.lock",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "source_pins": 20,
+  "all_source_pins_rechecked_unchanged": true,
+  "operating_identities": 10,
+  "status": "Inventory frozen; no implementation, behavior verification, production review, commit, push or runtime activation claimed.",
+  "preservation": "Frozen content is preserved; any later corrections must be a separate addendum. FREEZE.json is covered by SHA256SUMS; the checksum file does not hash itself."
+}

@@ -1,0 +1,839 @@
+{
+  "checked_utc": "2026-12-01T20:41:55.415555+00:00",
+  "repository": "/opt/ogzprime/OGZPMLV2",
+  "branch": "codex/archive-legacy-env",
+  "HEAD": "e5b228d5f824c8f7a83c2f9148e946251c379bc2",
+  "identity_basis": "Current working-tree bytes; not a staged-candidate or runtime pin.",
+  "staged_paths": [
+    "CHANGELOG.md",
+    "core/BacktestRunner.js",
+    "core/OrderExecutor.js",
+    "core/TradingLoop.js",
+    "foundation/ConfigLoader.js",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/README.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/BASELINE.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/BEHAVIOR-SUMMARY.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/DELIVERY-MANIFEST.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/EVIDENCE-ARCHIVE-MANIFEST.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/EVIDENCE.tar.gz",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/MANIFEST.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/PACKAGE-VALIDATION.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/PRESERVATION-CHECK.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/README.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/SOURCE-PIN.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/UNRELATED-CUSTODY.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/assess-native.py",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/candidate.patch",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/descriptor.cjs",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/observe.cjs",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/source-pack.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/verify-native.py",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/ALIGNMENT-CHECKPOINT.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/ATTEMPT-06-07-EXAMINATION.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/ATTEMPT-09-10-EXAMINATION.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/AUTHOR-EVIDENCE-SUMMARY.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/BEHAVIOR-ENTRY-INVENTORY.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/EVIDENCE-CONTINUATION-READS.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/EVIDENCE-READS.jsonl",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/FINAL-BEHAVIOR-INVENTORY.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/FINAL-EVIDENCE-ASSESSMENT.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/FINAL-FREEZE.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/FINAL-SOURCE-RECEIPT.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/FINANCIAL-CROSSCHECK.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/FIXTURE-PRESERVATION-RESOLUTION.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/INITIAL-FREEZE.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/INITIAL-SOURCE-CONCLUSION.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/READS.jsonl",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/SOURCE-DIFF.patch",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/SOURCE-IDENTITY.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/V3-SOURCE-ADDENDUM.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/V3-SOURCE-FREEZE.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/V5-WARMUP-SOURCE-ADDENDUM.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/V5-WARMUP-SOURCE-FREEZE.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/MANIFEST.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/bundle-partial/applied-source.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/bundle-partial/observed-final-state.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/bundle-partial/report.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/bundle-partial/trades.csv",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/cross-frame/applied-source.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/cross-frame/observed-final-state.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/cross-frame/report.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/cross-frame/trades.csv",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/observation-stop/applied-source.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/observation-stop/observed-final-state.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/observation-stop/report.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/observation-stop/trades.csv",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/observation-warmup/applied-source.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/observation-warmup/observed-final-state.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/observation-warmup/report.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/observation-warmup/trades.csv",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/seven-frames/applied-source.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/seven-frames/observed-final-state.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/seven-frames/report.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/seven-frames/trades.csv",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/short-terminal/applied-source.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/short-terminal/observed-final-state.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/short-terminal/report.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/short-terminal/trades.csv",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/single-1d/applied-source.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/single-1d/observed-final-state.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/single-1d/report.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/single-1d/trades.csv",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/single-30m/applied-source.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/single-30m/observed-final-state.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/single-30m/report.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/single-30m/trades.csv",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/ALIGNMENT-CHECKPOINT.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/ATTEMPT-05-RECEIPT-ASSESSMENT.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/ATTEMPT-05-RECEIPT-REVIEW.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/ATTEMPT-08-RECEIPT-ASSESSMENT.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/AUTHOR-EVIDENCE-PRESERVATION-RESOLVED.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/AUTHOR-EVIDENCE-PRESERVATION.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/AUTHOR-READ-LEDGER.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/CALLER-SOURCE-CONCLUSION.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/CALLER-SOURCE-DIFF.patch",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/CALLER-SOURCE-FREEZE.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/CALLER-SOURCE-READS.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/FINAL-FREEZE.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/MANIFEST.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/RECEIPT-READER-ATTEMPTS.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/REVIEW.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/SOURCE-CONCLUSION.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/SOURCE-DIFF.patch",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/SOURCE-FREEZE.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/SOURCE-IDENTITIES.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/SOURCE-READS.jsonl",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/read-attempt-05-v2.py",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/read-attempt-05.py",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/read-attempt-08.py",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/read-pinned.py",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/source/1d831238/core/TradingLoop.js",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/source/3b596c63/core/TradingLoop.js",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/source/3f5b7a6f/core/OrderExecutor.js",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/source/8947b1cf/core/BacktestRunner.js",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/source/8947b1cf/core/OrderExecutor.js",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/source/8947b1cf/core/TraceSpine.js",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/source/8947b1cf/core/TradingLoop.js",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/source/8947b1cf/public/js/panels/live-report.js",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/source/8947b1cf/run-empire-v2.js",
+    "run-empire-v2.js",
+    "tools/backtest-worker-env.js"
+  ],
+  "tracked_status": [
+    "MM CHANGELOG.md",
+    " M config/internals.json",
+    " M config/settings.json",
+    "M  core/BacktestRunner.js",
+    " M core/ExitContractManager.js",
+    "MM core/OrderExecutor.js",
+    " M core/StateManager.js",
+    " M core/StrategyOrchestrator.js",
+    "MM core/TradingLoop.js",
+    " M core/dto/DecisionLedgerSchema.js",
+    "MM foundation/ConfigLoader.js",
+    " M modules/DonchianBreakout.js",
+    " M modules/EMATrendRetest.js",
+    " M modules/PropSafeEMAPullback.js",
+    " M modules/RSI2MeanReversion.js",
+    " M modules/TimeSeriesMomentum.js",
+    "M  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/README.md",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/BASELINE.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/BEHAVIOR-SUMMARY.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/DELIVERY-MANIFEST.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/EVIDENCE-ARCHIVE-MANIFEST.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/EVIDENCE.tar.gz",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/MANIFEST.md",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/PACKAGE-VALIDATION.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/PRESERVATION-CHECK.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/README.md",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/SOURCE-PIN.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/UNRELATED-CUSTODY.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/assess-native.py",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/candidate.patch",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/descriptor.cjs",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/observe.cjs",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/source-pack.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/verify-native.py",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/ALIGNMENT-CHECKPOINT.md",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/ATTEMPT-06-07-EXAMINATION.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/ATTEMPT-09-10-EXAMINATION.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/AUTHOR-EVIDENCE-SUMMARY.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/BEHAVIOR-ENTRY-INVENTORY.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/EVIDENCE-CONTINUATION-READS.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/EVIDENCE-READS.jsonl",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/FINAL-BEHAVIOR-INVENTORY.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/FINAL-EVIDENCE-ASSESSMENT.md",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/FINAL-FREEZE.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/FINAL-SOURCE-RECEIPT.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/FINANCIAL-CROSSCHECK.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/FIXTURE-PRESERVATION-RESOLUTION.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/INITIAL-FREEZE.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/INITIAL-SOURCE-CONCLUSION.md",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/READS.jsonl",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/SOURCE-DIFF.patch",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/SOURCE-IDENTITY.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/V3-SOURCE-ADDENDUM.md",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/V3-SOURCE-FREEZE.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/V5-WARMUP-SOURCE-ADDENDUM.md",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/independent-review/V5-WARMUP-SOURCE-FREEZE.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/MANIFEST.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/bundle-partial/applied-source.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/bundle-partial/observed-final-state.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/bundle-partial/report.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/bundle-partial/trades.csv",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/cross-frame/applied-source.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/cross-frame/observed-final-state.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/cross-frame/report.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/cross-frame/trades.csv",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/observation-stop/applied-source.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/observation-stop/observed-final-state.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/observation-stop/report.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/observation-stop/trades.csv",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/observation-warmup/applied-source.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/observation-warmup/observed-final-state.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/observation-warmup/report.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/observation-warmup/trades.csv",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/seven-frames/applied-source.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/seven-frames/observed-final-state.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/seven-frames/report.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/seven-frames/trades.csv",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/short-terminal/applied-source.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/short-terminal/observed-final-state.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/short-terminal/report.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/short-terminal/trades.csv",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/single-1d/applied-source.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/single-1d/observed-final-state.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/single-1d/report.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/single-1d/trades.csv",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/single-30m/applied-source.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/single-30m/observed-final-state.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/single-30m/report.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/single-30m/trades.csv",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/ALIGNMENT-CHECKPOINT.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/ATTEMPT-05-RECEIPT-ASSESSMENT.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/ATTEMPT-05-RECEIPT-REVIEW.md",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/ATTEMPT-08-RECEIPT-ASSESSMENT.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/AUTHOR-EVIDENCE-PRESERVATION-RESOLVED.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/AUTHOR-EVIDENCE-PRESERVATION.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/AUTHOR-READ-LEDGER.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/CALLER-SOURCE-CONCLUSION.md",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/CALLER-SOURCE-DIFF.patch",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/CALLER-SOURCE-FREEZE.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/CALLER-SOURCE-READS.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/FINAL-FREEZE.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/MANIFEST.md",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/RECEIPT-READER-ATTEMPTS.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/REVIEW.md",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/SOURCE-CONCLUSION.md",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/SOURCE-DIFF.patch",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/SOURCE-FREEZE.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/SOURCE-IDENTITIES.json",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/SOURCE-READS.jsonl",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/read-attempt-05-v2.py",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/read-attempt-05.py",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/read-attempt-08.py",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/read-pinned.py",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/source/1d831238/core/TradingLoop.js",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/source/3b596c63/core/TradingLoop.js",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/source/3f5b7a6f/core/OrderExecutor.js",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/source/8947b1cf/core/BacktestRunner.js",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/source/8947b1cf/core/OrderExecutor.js",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/source/8947b1cf/core/TraceSpine.js",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/source/8947b1cf/core/TradingLoop.js",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/source/8947b1cf/public/js/panels/live-report.js",
+    "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/trace-scope-review/source/8947b1cf/run-empire-v2.js",
+    " M ogz-meta/pipeline-phase10-statemachine.js",
+    " M ogzprime-ssl-server.js",
+    "M  run-empire-v2.js",
+    " M test/mercury-astra-challenger.test.js",
+    " M test/session-router-fail-safe.test.js",
+    " M test/trade-replay-capture-contract.test.js",
+    "M  tools/backtest-worker-env.js",
+    " M trai_brain/mercury-bridge/react-loop.js"
+  ],
+  "source_count": 20,
+  "read_events": 35,
+  "sources": [
+    {
+      "path": "backtest/backtest-api.js",
+      "sha256": "42e709f3f9daabdb8bbdbc52bc44f490d7065f64c57879d9c2f8a6548be27b97",
+      "lines": 798,
+      "read_events": [
+        "2026-12-01T20:30:07.986490+00:00"
+      ],
+      "read_ranges": [
+        [
+          15,
+          155
+        ],
+        [
+          392,
+          421
+        ],
+        [
+          559,
+          603
+        ],
+        [
+          697,
+          718
+        ],
+        [
+          780,
+          798
+        ]
+      ],
+      "unique_read_lines": 257,
+      "entire_file_read": false,
+      "closing_sha256": "42e709f3f9daabdb8bbdbc52bc44f490d7065f64c57879d9c2f8a6548be27b97",
+      "unchanged_at_close": true
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "lines": 806,
+      "read_events": [
+        "2026-12-01T20:35:24.795020+00:00"
+      ],
+      "read_ranges": [
+        [
+          424,
+          507
+        ],
+        [
+          513,
+          548
+        ]
+      ],
+      "unique_read_lines": 120,
+      "entire_file_read": false,
+      "closing_sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "unchanged_at_close": true
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "lines": 830,
+      "read_events": [
+        "2026-12-01T20:30:07.971694+00:00",
+        "2026-12-01T20:30:47.173931+00:00",
+        "2026-12-01T20:34:11.521903+00:00"
+      ],
+      "read_ranges": [
+        [
+          26,
+          230
+        ],
+        [
+          286,
+          398
+        ],
+        [
+          572,
+          756
+        ],
+        [
+          779,
+          808
+        ]
+      ],
+      "unique_read_lines": 533,
+      "entire_file_read": false,
+      "closing_sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "unchanged_at_close": true
+    },
+    {
+      "path": "core/DataFileInstrument.js",
+      "sha256": "f0695f028b6a16ede82c2f91781da668141900a62688c35f7e00c7a49defe4b9",
+      "lines": 129,
+      "read_events": [
+        "2026-12-01T20:33:22.459574+00:00"
+      ],
+      "read_ranges": [
+        [
+          1,
+          129
+        ]
+      ],
+      "unique_read_lines": 129,
+      "entire_file_read": true,
+      "closing_sha256": "f0695f028b6a16ede82c2f91781da668141900a62688c35f7e00c7a49defe4b9",
+      "unchanged_at_close": true
+    },
+    {
+      "path": "core/OutputPaths.js",
+      "sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "lines": 95,
+      "read_events": [
+        "2026-12-01T20:33:22.484656+00:00",
+        "2026-12-01T20:35:24.899709+00:00"
+      ],
+      "read_ranges": [
+        [
+          1,
+          73
+        ],
+        [
+          75,
+          95
+        ]
+      ],
+      "unique_read_lines": 94,
+      "entire_file_read": false,
+      "closing_sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "unchanged_at_close": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "9b6c17b32d32b958b1832704fb96788e471d9f8e1aa9ddb60493fc51048f50eb",
+      "lines": 4696,
+      "read_events": [
+        "2026-12-01T20:30:47.159078+00:00",
+        "2026-12-01T20:35:24.917284+00:00"
+      ],
+      "read_ranges": [
+        [
+          772,
+          856
+        ],
+        [
+          904,
+          967
+        ],
+        [
+          1839,
+          1876
+        ]
+      ],
+      "unique_read_lines": 187,
+      "entire_file_read": false,
+      "closing_sha256": "9b6c17b32d32b958b1832704fb96788e471d9f8e1aa9ddb60493fc51048f50eb",
+      "unchanged_at_close": true
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "lines": 2393,
+      "read_events": [
+        "2026-12-01T20:30:47.148713+00:00"
+      ],
+      "read_ranges": [
+        [
+          307,
+          333
+        ]
+      ],
+      "unique_read_lines": 27,
+      "entire_file_read": false,
+      "closing_sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "unchanged_at_close": true
+    },
+    {
+      "path": "public/command-center.html",
+      "sha256": "9c51fe1d7d9591a9b9e81f2c5d3708a23dea7f68f2db5788f354909f828b70d0",
+      "lines": 796,
+      "read_events": [
+        "2026-12-01T20:29:28.108638+00:00",
+        "2026-12-01T20:33:22.346747+00:00"
+      ],
+      "read_ranges": [
+        [
+          80,
+          130
+        ],
+        [
+          175,
+          222
+        ],
+        [
+          239,
+          370
+        ],
+        [
+          413,
+          465
+        ],
+        [
+          745,
+          796
+        ]
+      ],
+      "unique_read_lines": 336,
+      "entire_file_read": false,
+      "closing_sha256": "9c51fe1d7d9591a9b9e81f2c5d3708a23dea7f68f2db5788f354909f828b70d0",
+      "unchanged_at_close": true
+    },
+    {
+      "path": "public/index.html",
+      "sha256": "9e8938d7f4c92577d7ddbdf581b5b474a169677d44024986a093cf3ea92981b5",
+      "lines": 286,
+      "read_events": [
+        "2026-12-01T20:33:22.414695+00:00"
+      ],
+      "read_ranges": [
+        [
+          80,
+          91
+        ]
+      ],
+      "unique_read_lines": 12,
+      "entire_file_read": false,
+      "closing_sha256": "9e8938d7f4c92577d7ddbdf581b5b474a169677d44024986a093cf3ea92981b5",
+      "unchanged_at_close": true
+    },
+    {
+      "path": "run-empire-v2.js",
+      "sha256": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+      "lines": 4049,
+      "read_events": [
+        "2026-12-01T20:34:11.471660+00:00",
+        "2026-12-01T20:35:24.853817+00:00"
+      ],
+      "read_ranges": [
+        [
+          1461,
+          1478
+        ],
+        [
+          2076,
+          2088
+        ],
+        [
+          3632,
+          3651
+        ]
+      ],
+      "unique_read_lines": 51,
+      "entire_file_read": false,
+      "closing_sha256": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+      "unchanged_at_close": true
+    },
+    {
+      "path": "tools/backtest-matrix.py",
+      "sha256": "172a4cf4627adbdebe4b9d13c0c81a657e6f2c83f214831e118151459daa98b1",
+      "lines": 745,
+      "read_events": [
+        "2026-12-01T20:33:22.387518+00:00",
+        "2026-12-01T20:33:32.184203+00:00",
+        "2026-12-01T20:34:11.569921+00:00"
+      ],
+      "read_ranges": [
+        [
+          127,
+          245
+        ],
+        [
+          356,
+          438
+        ],
+        [
+          531,
+          662
+        ],
+        [
+          676,
+          745
+        ]
+      ],
+      "unique_read_lines": 404,
+      "entire_file_read": false,
+      "closing_sha256": "172a4cf4627adbdebe4b9d13c0c81a657e6f2c83f214831e118151459daa98b1",
+      "unchanged_at_close": true
+    },
+    {
+      "path": "tools/backtest-worker-env.js",
+      "sha256": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+      "lines": 240,
+      "read_events": [
+        "2026-12-01T20:28:21.114568+00:00",
+        "2026-12-01T20:35:24.856676+00:00"
+      ],
+      "read_ranges": [
+        [
+          1,
+          240
+        ]
+      ],
+      "unique_read_lines": 240,
+      "entire_file_read": true,
+      "closing_sha256": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+      "unchanged_at_close": true
+    },
+    {
+      "path": "tools/campaign-integrity.js",
+      "sha256": "43480f6a456ec9bcd4d2f0ebeef7fc6f22fd9c403743518ba8e3a48fe76f9bbf",
+      "lines": 541,
+      "read_events": [
+        "2026-12-01T20:34:02.533033+00:00",
+        "2026-12-01T20:34:34.235569+00:00"
+      ],
+      "read_ranges": [
+        [
+          234,
+          275
+        ],
+        [
+          305,
+          409
+        ],
+        [
+          497,
+          534
+        ]
+      ],
+      "unique_read_lines": 185,
+      "entire_file_read": false,
+      "closing_sha256": "43480f6a456ec9bcd4d2f0ebeef7fc6f22fd9c403743518ba8e3a48fe76f9bbf",
+      "unchanged_at_close": true
+    },
+    {
+      "path": "tools/grid-search-confidence.js",
+      "sha256": "82ef627be966e672db8d113937fa5dac59b648e16b9bcf600fac09c12dabc3d7",
+      "lines": 261,
+      "read_events": [
+        "2026-12-01T20:34:02.648027+00:00"
+      ],
+      "read_ranges": [
+        [
+          31,
+          62
+        ]
+      ],
+      "unique_read_lines": 32,
+      "entire_file_read": false,
+      "closing_sha256": "82ef627be966e672db8d113937fa5dac59b648e16b9bcf600fac09c12dabc3d7",
+      "unchanged_at_close": true
+    },
+    {
+      "path": "tools/instrument-env.js",
+      "sha256": "d5875a4050f36d91c551d24698ce5ef2ef03229cdfb83053e9f8ecc6956c7375",
+      "lines": 15,
+      "read_events": [
+        "2026-12-01T20:33:22.519474+00:00"
+      ],
+      "read_ranges": [
+        [
+          1,
+          15
+        ]
+      ],
+      "unique_read_lines": 15,
+      "entire_file_read": true,
+      "closing_sha256": "d5875a4050f36d91c551d24698ce5ef2ef03229cdfb83053e9f8ecc6956c7375",
+      "unchanged_at_close": true
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "sha256": "66fd5987c21e7c3dda5f3fd20b5888b193f3b1be30e5f7e871a0d77db27e043b",
+      "lines": 1155,
+      "read_events": [
+        "2026-12-01T20:29:28.171826+00:00",
+        "2026-12-01T20:33:22.539605+00:00",
+        "2026-12-01T20:41:24.536058+00:00"
+      ],
+      "read_ranges": [
+        [
+          66,
+          83
+        ],
+        [
+          476,
+          520
+        ],
+        [
+          530,
+          640
+        ],
+        [
+          649,
+          747
+        ],
+        [
+          753,
+          791
+        ],
+        [
+          882,
+          925
+        ],
+        [
+          971,
+          1130
+        ],
+        [
+          1140,
+          1155
+        ]
+      ],
+      "unique_read_lines": 532,
+      "entire_file_read": false,
+      "closing_sha256": "66fd5987c21e7c3dda5f3fd20b5888b193f3b1be30e5f7e871a0d77db27e043b",
+      "unchanged_at_close": true
+    },
+    {
+      "path": "tools/parallel-backtest.js",
+      "sha256": "289d3d3275affe58ff3e9b54e73a1cc6fa9e80b78ad8dd6dcdfb99950c145af4",
+      "lines": 852,
+      "read_events": [
+        "2026-12-01T20:33:22.313176+00:00",
+        "2026-12-01T20:33:32.168608+00:00"
+      ],
+      "read_ranges": [
+        [
+          350,
+          440
+        ],
+        [
+          470,
+          554
+        ],
+        [
+          636,
+          652
+        ],
+        [
+          674,
+          694
+        ],
+        [
+          790,
+          824
+        ]
+      ],
+      "unique_read_lines": 249,
+      "entire_file_read": false,
+      "closing_sha256": "289d3d3275affe58ff3e9b54e73a1cc6fa9e80b78ad8dd6dcdfb99950c145af4",
+      "unchanged_at_close": true
+    },
+    {
+      "path": "tools/single-backtest.js",
+      "sha256": "70330b0565221ac268e2072f02ccf9f0f1753cffc40f5a5aed5dda2a28e5c494",
+      "lines": 187,
+      "read_events": [
+        "2026-12-01T20:29:45.406695+00:00"
+      ],
+      "read_ranges": [
+        [
+          1,
+          187
+        ]
+      ],
+      "unique_read_lines": 187,
+      "entire_file_read": true,
+      "closing_sha256": "70330b0565221ac268e2072f02ccf9f0f1753cffc40f5a5aed5dda2a28e5c494",
+      "unchanged_at_close": true
+    },
+    {
+      "path": "tools/strategy-lab.js",
+      "sha256": "d3a9d6dd1de8003d92bc1e775634062386fa87b97847bfff645ba4cf6b146e31",
+      "lines": 564,
+      "read_events": [
+        "2026-12-01T20:29:45.392010+00:00",
+        "2026-12-01T20:34:34.290437+00:00"
+      ],
+      "read_ranges": [
+        [
+          1,
+          20
+        ],
+        [
+          223,
+          425
+        ],
+        [
+          490,
+          564
+        ]
+      ],
+      "unique_read_lines": 298,
+      "entire_file_read": false,
+      "closing_sha256": "d3a9d6dd1de8003d92bc1e775634062386fa87b97847bfff645ba4cf6b146e31",
+      "unchanged_at_close": true
+    },
+    {
+      "path": "tools/weekend-campaign-gauntlet.js",
+      "sha256": "dfe1968f3e838b86477df090c64b1394f5754ee6d7502401d88c6f95d3e14494",
+      "lines": 1207,
+      "read_events": [
+        "2026-12-01T20:34:02.591322+00:00",
+        "2026-12-01T20:34:34.293438+00:00"
+      ],
+      "read_ranges": [
+        [
+          137,
+          177
+        ],
+        [
+          1074,
+          1089
+        ]
+      ],
+      "unique_read_lines": 57,
+      "entire_file_read": false,
+      "closing_sha256": "dfe1968f3e838b86477df090c64b1394f5754ee6d7502401d88c6f95d3e14494",
+      "unchanged_at_close": true
+    }
+  ],
+  "operating_document_recheck": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e",
+      "lines": 233,
+      "unchanged": true
+    },
+    {
+      "path": "ogz-meta/AGENTS.md",
+      "sha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+      "lines": 529,
+      "unchanged": true
+    },
+    {
+      "path": "ogz-meta/Alignment/README.md",
+      "sha256": "191391b82c7c5711cef7a2e443c64fc4e54b13258b4a7c736af2f82126cb7d15",
+      "lines": 175,
+      "unchanged": true
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-DOCTRINE-FABLE-LANE.md",
+      "sha256": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209",
+      "lines": 81,
+      "unchanged": true
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-RULINGS.md",
+      "sha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2",
+      "lines": 49,
+      "unchanged": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/README.md",
+      "sha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a",
+      "lines": 287,
+      "unchanged": true
+    },
+    {
+      "path": "mercury.ignore",
+      "sha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840",
+      "lines": 53,
+      "unchanged": true
+    },
+    {
+      "path": "ogz-meta/ROUTING.md",
+      "sha256": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647",
+      "lines": 24,
+      "unchanged": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/ALIGNMENT-DISPATCH.md",
+      "sha256": "f9e19b4fa2fea84547ae963f8303faa5de7466981557cc1c0f6725a3500a4c02",
+      "lines": 57,
+      "unchanged": true
+    },
+    {
+      "path": "ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md",
+      "sha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+      "lines": 266,
+      "unchanged": true
+    }
+  ]
+}
