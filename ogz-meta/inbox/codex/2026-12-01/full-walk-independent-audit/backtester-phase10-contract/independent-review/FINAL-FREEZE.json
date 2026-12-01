@@ -1,0 +1,142 @@
+{
+  "frozen_utc": "2026-12-01T20:54:08.210711+00:00",
+  "stage": "completed_independent_source_and_preserved_behavior_review",
+  "source_first_freeze_sha256": "c1f0a2724b25fed7ffd362f52d2c321a090fec0a12cbc4b93662ce70721b07cb",
+  "candidate_sha256": "2c47c7c5254f91c8a8b8ce2cddbb9168bafe2a5b68957e137b78f3af15625936",
+  "candidate_tree": "20fd544086aef40c02ee44c1478c4c8de6bc6167",
+  "base_commit": "5da3ecd139df610e742ac90569fdc143f16a1ea6",
+  "outcome": "No blocking defect found in bounded native close-row validation; retain source residuals, unexercised branches and baseline EISDIR causal qualification.",
+  "files": [
+    {
+      "path": "ALIGNMENT-CONTINUITY.json",
+      "bytes": 9862,
+      "sha256": "867964d56faa28af93c3f4f4588489a972df51288771f3326cb7a1d4f7a7908c",
+      "raw_copy_for_git_archive": true
+    },
+    {
+      "path": "BEHAVIOR-READBACK.json",
+      "bytes": 107544,
+      "sha256": "90ecb222ace24a4db0e52299cc231fef3d67c8322b3f16c948478e5f9b26b405",
+      "raw_copy_for_git_archive": true
+    },
+    {
+      "path": "DELIVERY-SOURCE-IDENTITY.json",
+      "bytes": 1788,
+      "sha256": "4bb8a114e56d9f9d5ff452c6ae1bcb7ead5bdb093a91fbebb590ea847ac862d3",
+      "raw_copy_for_git_archive": true
+    },
+    {
+      "path": "EVIDENCE-READ-LEDGER.json",
+      "bytes": 10208,
+      "sha256": "4644ba12d4862a6e90f58569217f27d68e141a313660f4f50616a02eff6b973c",
+      "raw_copy_for_git_archive": true
+    },
+    {
+      "path": "MANIFEST.md",
+      "bytes": 2110,
+      "sha256": "8bb5d6f9bc9e618741851221b355f29df3fc82211bc1eda3cc67b6dbe0b9b7d3",
+      "raw_copy_for_git_archive": true
+    },
+    {
+      "path": "REVIEW-MANIFEST.md",
+      "bytes": 1925,
+      "sha256": "73d8c8d1cdc5259eda7f7caaf721f015099f23c309da520b833fc58b3f042d24",
+      "raw_copy_for_git_archive": true
+    },
+    {
+      "path": "REVIEW.md",
+      "bytes": 10925,
+      "sha256": "572237c66e692f0e662e2a967555cfc75b418c2e0aae57a74639329a06ce5aff",
+      "raw_copy_for_git_archive": true
+    },
+    {
+      "path": "SOURCE-CONCLUSION.md",
+      "bytes": 11405,
+      "sha256": "5ff0a0f1b32d01dfe7cc659eb82888c523aac2a158bb8842e5363f49a527b8b9",
+      "raw_copy_for_git_archive": true
+    },
+    {
+      "path": "SOURCE-DIFF.patch",
+      "bytes": 26206,
+      "sha256": "a839509e50ba3970dfcf641d33ff5abe4b9ef379b4ca605c6744003c37f23df4",
+      "raw_copy_for_git_archive": true
+    },
+    {
+      "path": "SOURCE-FREEZE.json",
+      "bytes": 2619,
+      "sha256": "c1f0a2724b25fed7ffd362f52d2c321a090fec0a12cbc4b93662ce70721b07cb",
+      "raw_copy_for_git_archive": true
+    },
+    {
+      "path": "SOURCE-READ-LEDGER.json",
+      "bytes": 6514,
+      "sha256": "2d99cb3fda2c4f12017ca01f5a259ae19c47072a2d9c09e03cf5fb450d6e73bb",
+      "raw_copy_for_git_archive": true
+    },
+    {
+      "path": "SOURCE-SEARCHES-v2.json",
+      "bytes": 8158,
+      "sha256": "8a3f17b8ffb71320f102fda513fc105ce8e79a1580c1cb519032cb6bc82b6537",
+      "raw_copy_for_git_archive": true
+    },
+    {
+      "path": "SOURCE-SEARCHES.json",
+      "bytes": 7857,
+      "sha256": "b7a0dcee67dbd2373541038059b14f5bd58704011237dbfa174c6e63cee65952",
+      "raw_copy_for_git_archive": true
+    },
+    {
+      "path": "assess-saved-evidence.py",
+      "bytes": 13097,
+      "sha256": "8a89f691bb62b7c99101c769f2c6c8600258be07dde8e913195d206896559b54",
+      "raw_copy_for_git_archive": true
+    },
+    {
+      "path": "source/base/ogz-meta/pipeline-phase10-statemachine.js",
+      "bytes": 18680,
+      "sha256": "9a2a51c9f2f473c406534eb340dee598f61372144ea1607dbbe40d72f9cd4fa0",
+      "raw_copy_for_git_archive": true
+    },
+    {
+      "path": "source/candidate/ogz-meta/pipeline-phase10-statemachine.js",
+      "bytes": 13049,
+      "sha256": "2c47c7c5254f91c8a8b8ce2cddbb9168bafe2a5b68957e137b78f3af15625936",
+      "raw_copy_for_git_archive": true
+    },
+    {
+      "path": "source/current/core/BacktestRecorder.js",
+      "bytes": 34825,
+      "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "raw_copy_for_git_archive": true
+    },
+    {
+      "path": "source/current/core/BacktestRunner.js",
+      "bytes": 45234,
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "raw_copy_for_git_archive": true
+    },
+    {
+      "path": "source/current/core/OrderExecutor.js",
+      "bytes": 268829,
+      "sha256": "522df41fd0ec9aef33b551ffce097dd764251edb51ada42fb41c14ec6418be91",
+      "raw_copy_for_git_archive": false
+    },
+    {
+      "path": "source/current/core/PositionEffect.js",
+      "bytes": 1250,
+      "sha256": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0",
+      "raw_copy_for_git_archive": true
+    },
+    {
+      "path": "source/current/run-empire-v2.js",
+      "bytes": 190903,
+      "sha256": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+      "raw_copy_for_git_archive": true
+    }
+  ],
+  "publication_exclusions": [
+    "source/current/core/OrderExecutor.js"
+  ],
+  "new_runtime_tests_or_probes": false,
+  "production_or_git_mutations_by_reviewer": false
+}

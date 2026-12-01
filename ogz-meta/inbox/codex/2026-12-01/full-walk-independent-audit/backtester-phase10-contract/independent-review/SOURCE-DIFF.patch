@@ -1,0 +1,618 @@
+diff --git a/ogz-meta/pipeline-phase10-statemachine.js b/ogz-meta/pipeline-phase10-statemachine.js
+index 182af041..ad5597cf 100644
+--- a/ogz-meta/pipeline-phase10-statemachine.js
++++ b/ogz-meta/pipeline-phase10-statemachine.js
+@@ -1,44 +1,15 @@
+ #!/usr/bin/env node
+ /**
+- * OGZPrime Phase 10: STATE MACHINE VALIDATOR
+- * ============================================
++ * OGZPrime Phase 10: native close-outcome CSV validation.
+  *
+- * PURPOSE: Model the bot's valid states and transitions.
+- * Any invalid transition = a bug that produced an impossible state.
+- *
+- * VALID STATES:
+- *   IDLE          — No position, no active trades, waiting for signal
+- *   ENTERING      — Signal received, position being opened
+- *   IN_POSITION   — Position open, monitoring for exit
+- *   EXITING       — Exit triggered, position being closed
+- *   PARTIAL       — Partial exit done, reduced position still open
+- *   COOLDOWN      — Just exited, waiting before next trade
+- *
+- * VALID TRANSITIONS:
+- *   IDLE → ENTERING         (BUY signal with sufficient confidence)
+- *   ENTERING → IN_POSITION  (Position confirmed open)
+- *   ENTERING → IDLE         (Entry failed/rejected)
+- *   IN_POSITION → EXITING   (Exit signal: SL, TP, trailing, max_hold, tiered)
+- *   IN_POSITION → PARTIAL   (Partial exit from tiered profit system)
+- *   PARTIAL → EXITING       (Full exit of remaining position)
+- *   PARTIAL → PARTIAL       (Another partial exit tier)
+- *   EXITING → COOLDOWN      (Position confirmed closed)
+- *   EXITING → IN_POSITION   (Exit failed, still holding)
+- *   COOLDOWN → IDLE         (Cooldown period elapsed)
+- *
+- * INVALID TRANSITIONS (bugs):
+- *   IDLE → EXITING           (Selling nothing)
+- *   IDLE → PARTIAL           (Partial exit of nothing)
+- *   IN_POSITION → ENTERING   (Buying when already in position)
+- *   EXITING → ENTERING       (Buying during exit)
+- *   COOLDOWN → EXITING       (Selling during cooldown)
++ * BacktestRecorder rows describe full or partial closes. They do not supply
++ * entry/fill events, a complete position history, or final position state.
++ * The legacy static guard scan is reported separately and remains heuristic.
+  *
+  * Usage:
+- *   node ogz-meta/pipeline-phase10-statemachine.js                          # Analyze backtest CSV
++ *   node ogz-meta/pipeline-phase10-statemachine.js
+  *   node ogz-meta/pipeline-phase10-statemachine.js --file path/to/trades.csv
+- *   node ogz-meta/pipeline-phase10-statemachine.js --json
+- *
+- * Created: 2026-02-24 | Catches impossible state transitions
++ *   node ogz-meta/pipeline-phase10-statemachine.js --file=path/to/trades.csv --json
+  */
+ 
+ 'use strict';
+@@ -49,266 +20,167 @@ const path = require('path');
+ const ROOT = path.resolve(__dirname, '..');
+ const args = process.argv.slice(2);
+ const JSON_OUT = args.includes('--json');
+-const csvFileArg = args.find(a => a.startsWith('--file='));
+-const CSV_FILE = csvFileArg
+-  ? csvFileArg.split('=')[1]
+-  : path.join(ROOT, 'backtest-trades.csv');
+-
+-// ─── STATE DEFINITIONS ───────────────────────────────────────
+-const STATES = {
+-  IDLE: 'IDLE',
+-  ENTERING: 'ENTERING',
+-  IN_POSITION: 'IN_POSITION',
+-  EXITING: 'EXITING',
+-  PARTIAL: 'PARTIAL',
+-  COOLDOWN: 'COOLDOWN',
+-};
+-
+-// Valid transitions: fromState → [toStates]
+-const VALID_TRANSITIONS = {
+-  IDLE: ['ENTERING'],
+-  ENTERING: ['IN_POSITION', 'IDLE'],
+-  IN_POSITION: ['EXITING', 'PARTIAL'],
+-  PARTIAL: ['EXITING', 'PARTIAL'],
+-  EXITING: ['COOLDOWN', 'IN_POSITION', 'IDLE'],
+-  COOLDOWN: ['IDLE'],
+-};
+-
+-// ─── RESULTS ─────────────────────────────────────────────────
+-let totalEvents = 0;
+-let validTransitions = 0;
+-let invalidTransitions = 0;
+-const violations = [];
+-const stateHistory = [];
+-
+-function logTransition(from, to, event, tradeNum, detail) {
+-  totalEvents++;
+-  const isValid = VALID_TRANSITIONS[from]?.includes(to);
+-  const entry = {
+-    trade: tradeNum,
+-    from,
+-    to,
+-    event,
+-    valid: isValid,
+-    detail,
+-  };
+-  stateHistory.push(entry);
+-
+-  if (isValid) {
+-    validTransitions++;
+-  } else {
+-    invalidTransitions++;
+-    violations.push(entry);
+-  }
+-  return isValid;
+-}
+-
+-// ─── PARSE BACKTEST CSV ──────────────────────────────────────
+-function parseCSV(csvPath) {
+-  const content = fs.readFileSync(csvPath, 'utf8');
+-  const lines = content.trim().split('\n');
+-  if (lines.length < 2) return [];
+-
+-  const headers = lines[0].split(',').map(h => h.trim());
+-  const trades = [];
+-
+-  for (let i = 1; i < lines.length; i++) {
+-    const values = lines[i].split(',').map(v => v.trim());
+-    const trade = {};
+-    for (let j = 0; j < headers.length; j++) {
+-      trade[headers[j]] = values[j];
++const REQUIRED_COLUMNS = [
++  'trade_number', 'entry_time', 'exit_time', 'direction', 'position_effect',
++  'entry_price', 'exit_price', 'net_pnl_dollars', 'is_partial_close',
++];
++const OPTIONAL_CONTEXT_COLUMNS = [
++  'trade_id', 'symbol', 'scope_key', 'entry_order_quantity', 'entry_order_quantity_unit',
++  'remaining_order_quantity_before_exit', 'remaining_order_quantity_unit',
++  'exit_order_quantity', 'exit_order_quantity_unit', 'closed_order_quantity',
++  'quantity_unit', 'partial_fraction',
++];
++
++function fileInput() {
++  let file = path.join(ROOT, 'backtest-trades.csv');
++  let explicit = false;
++  const findings = [];
++  for (let i = 0; i < args.length; i++) {
++    if (args[i] !== '--file' && !args[i].startsWith('--file=')) continue;
++    const duplicate = explicit;
++    explicit = true;
++    const value = args[i] === '--file'
++      ? (args[i + 1] !== undefined && !args[i + 1].startsWith('--') ? args[++i] : '')
++      : args[i].slice('--file='.length);
++    if (duplicate || !value.trim()) {
++      findings.push({ code: 'INVALID_FILE_ARGUMENT', detail: 'Supply one nonempty --file path or --file=path.' });
++    } else {
++      file = path.resolve(value);
+     }
+-    trade._lineNum = i + 1;
+-    trades.push(trade);
+   }
+-
+-  return trades;
++  return { file: findings.length ? null : file, explicit, findings };
+ }
+ 
+-// ─── RUN STATE MACHINE AGAINST TRADES ────────────────────────
+-function validateTrades(trades) {
+-  let currentState = STATES.IDLE;
+-  let positionSize = 0;
+-  let entryPrice = 0;
+-  let tradeCount = 0;
+-  let lastExitTime = null;
+-
+-  for (const trade of trades) {
+-    tradeCount++;
+-    const action = (trade.action || trade.side || trade.direction || '').toUpperCase();
+-    const exitReason = trade.exitReason || trade.exit_reason || trade.reason || '';
+-    const size = parseFloat(trade.size || trade.positionSize || trade.amount || 0);
+-    const price = parseFloat(trade.price || trade.entryPrice || trade.entry_price || 0);
+-    const pnl = parseFloat(trade.pnl || trade.profit || trade.net_pnl || 0);
+-    const time = trade.time || trade.timestamp || trade.entryTime || '';
+-
+-    if (action === 'BUY' || action === 'LONG' || action === 'ENTRY') {
+-      // ── ENTRY EVENT ──
+-
+-      // Check: Can we enter from current state?
+-      const prevState = currentState;
+-      const newState = STATES.ENTERING;
+-      const valid = logTransition(prevState, newState, `BUY #${tradeCount}`, tradeCount,
+-        `price=${price}, size=${size}`);
+-
+-      if (!valid) {
+-        if (prevState === STATES.IN_POSITION) {
+-          // Buying while already in position — double entry
+-          violations[violations.length - 1].bugType = 'DOUBLE_ENTRY';
+-          violations[violations.length - 1].severity = 'CRITICAL';
+-          violations[violations.length - 1].detail = `Already in position (size=${positionSize}) but trying to BUY again at ${price}`;
+-        }
+-      }
+-
+-      // Transition to IN_POSITION (assuming instant fill for backtest)
+-      currentState = STATES.IN_POSITION;
+-      logTransition(STATES.ENTERING, STATES.IN_POSITION, `FILL #${tradeCount}`, tradeCount,
+-        `position=${size}@${price}`);
+-      positionSize = size;
+-      entryPrice = price;
+-
+-    } else if (action === 'SELL' || action === 'SHORT' || action === 'EXIT' || action === 'CLOSE') {
+-      // ── EXIT EVENT ──
+-
+-      const prevState = currentState;
+-      const isPartial = exitReason.includes('partial') || exitReason.includes('tier');
+-      const newState = isPartial ? STATES.PARTIAL : STATES.EXITING;
+-
+-      const valid = logTransition(prevState, newState, `${isPartial ? 'PARTIAL' : 'SELL'} #${tradeCount}`, tradeCount,
+-        `reason=${exitReason}, pnl=${pnl}`);
+-
+-      if (!valid) {
+-        if (prevState === STATES.IDLE) {
+-          violations[violations.length - 1].bugType = 'SELL_NOTHING';
+-          violations[violations.length - 1].severity = 'CRITICAL';
+-          violations[violations.length - 1].detail = `Trying to SELL with no position! exitReason=${exitReason}`;
+-        } else if (prevState === STATES.COOLDOWN) {
+-          violations[violations.length - 1].bugType = 'SELL_IN_COOLDOWN';
+-          violations[violations.length - 1].severity = 'HIGH';
+-          violations[violations.length - 1].detail = `Selling during cooldown period`;
+-        }
+-      }
+-
+-      if (isPartial) {
+-        // Partial exit — still in position with reduced size
+-        currentState = STATES.PARTIAL;
+-        positionSize *= 0.7; // Approximate remaining after partial
+-      } else {
+-        // Full exit
+-        currentState = STATES.COOLDOWN;
+-        logTransition(STATES.EXITING, STATES.COOLDOWN, `CLOSED #${tradeCount}`, tradeCount,
+-          `pnl=${pnl}`);
+-        positionSize = 0;
+-        entryPrice = 0;
+-        lastExitTime = time;
+-
+-        // Instant cooldown transition for backtest (no real time delay)
+-        currentState = STATES.IDLE;
+-        logTransition(STATES.COOLDOWN, STATES.IDLE, `READY #${tradeCount}`, tradeCount, '');
+-      }
++function validateClosedOutcomeRows(input) {
++  const result = {
++    file: input.file,
++    explicitFile: input.explicit,
++    format: null,
++    inputStatus: 'invalid',
++    status: 'invalid_input',
++    rowsExamined: 0,
++    validRows: 0,
++    invalidRows: 0,
++    partialRows: 0,
++    fullRows: 0,
++    findings: [...input.findings],
++    unavailableFields: [],
++    notVerified: [
++      'entry_fill_exit_history', 'final_position_state', 'one_position_per_ticker',
++      'recorder_completeness', 'subsequent_state_mutation', 'quantity_reconciliation',
++      'fee_and_pnl_correctness',
++    ],
++  };
++  if (result.findings.length) return result;
+ 
++  let content;
++  try {
++    content = fs.readFileSync(input.file, 'utf8');
++  } catch (error) {
++    result.inputStatus = error.code === 'ENOENT' ? 'missing' : 'unreadable';
++    if (error.code === 'ENOENT' && !input.explicit) {
++      result.status = 'not_performed';
+     } else {
+-      // ── UNKNOWN ACTION ──
+-      // In backtest CSV, each row is typically an entry+exit pair
+-      // Try to infer from fields
+-
+-      if (trade.entryPrice && trade.exitPrice) {
+-        // This is a complete trade record (entry + exit in one row)
+-        const ep = parseFloat(trade.entryPrice || trade.entry_price);
+-        const xp = parseFloat(trade.exitPrice || trade.exit_price);
+-
+-        // Entry
+-        const prevState = currentState;
+-        logTransition(prevState, STATES.ENTERING, `ENTRY #${tradeCount}`, tradeCount,
+-          `entry=${ep}`);
+-
+-        if (prevState !== STATES.IDLE) {
+-          if (violations.length > 0) {
+-            violations[violations.length - 1].bugType = 'ENTRY_WITHOUT_IDLE';
+-            violations[violations.length - 1].severity = prevState === STATES.IN_POSITION ? 'CRITICAL' : 'HIGH';
+-          }
+-        }
+-
+-        currentState = STATES.IN_POSITION;
+-        logTransition(STATES.ENTERING, STATES.IN_POSITION, `FILL #${tradeCount}`, tradeCount,
+-          `position@${ep}`);
+-
+-        // Exit
+-        const isPartial = exitReason.includes('partial') || exitReason.includes('tier');
+-        if (isPartial) {
+-          currentState = STATES.PARTIAL;
+-          logTransition(STATES.IN_POSITION, STATES.PARTIAL, `PARTIAL #${tradeCount}`, tradeCount,
+-            `reason=${exitReason}`);
+-        }
+-
+-        currentState = STATES.EXITING;
+-        logTransition(isPartial ? STATES.PARTIAL : STATES.IN_POSITION, STATES.EXITING,
+-          `EXIT #${tradeCount}`, tradeCount, `exit=${xp}, reason=${exitReason}`);
+-
+-        currentState = STATES.COOLDOWN;
+-        logTransition(STATES.EXITING, STATES.COOLDOWN, `CLOSED #${tradeCount}`, tradeCount,
+-          `pnl=${pnl}`);
+-
+-        currentState = STATES.IDLE;
+-        logTransition(STATES.COOLDOWN, STATES.IDLE, `READY #${tradeCount}`, tradeCount, '');
+-
+-        positionSize = 0;
+-        entryPrice = 0;
+-      }
++      result.findings.push({
++        code: error.code === 'ENOENT' ? 'INPUT_NOT_FOUND' : 'INPUT_READ_ERROR',
++        detail: error.message,
++      });
+     }
++    return result;
+   }
+ 
+-  // ── CHECK FINAL STATE ──
+-  if (currentState !== STATES.IDLE) {
+-    violations.push({
+-      trade: tradeCount,
+-      from: currentState,
+-      to: 'END',
+-      event: 'SESSION_END',
+-      valid: false,
+-      bugType: 'DANGLING_POSITION',
+-      severity: 'HIGH',
+-      detail: `Session ended in state ${currentState} (positionSize=${positionSize}) — position may not have been closed`,
++  if (!content.trim()) {
++    result.findings.push({ code: 'EMPTY_INPUT', line: 1, detail: 'No native CSV header is present.' });
++    return result;
++  }
++  const lines = content.split(/\r?\n/);
++  if (lines[lines.length - 1] === '') lines.pop();
++  const headers = lines[0].split(',').map(value => value.trim());
++  if (headers.some(value => !value) || new Set(headers).size !== headers.length) {
++    result.findings.push({ code: 'INVALID_HEADER', line: 1, detail: 'CSV header names must be nonempty and unique.' });
++    return result;
++  }
++  const missingColumns = REQUIRED_COLUMNS.filter(name => !headers.includes(name));
++  if (missingColumns.length) {
++    result.findings.push({
++      code: 'UNSUPPORTED_SCHEMA', line: 1, missingColumns,
++      detail: 'Required native close-outcome columns are absent; event logs are not supported.',
+     });
+-    invalidTransitions++;
++    return result;
+   }
+-}
+-
+-// ─── ANALYZE PATTERNS ────────────────────────────────────────
+-function analyzePatterns(trades) {
+-  const patterns = {
+-    consecutiveEntries: 0,
+-    consecutiveExits: 0,
+-    maxConsecutiveEntries: 0,
+-    maxConsecutiveExits: 0,
+-    entryExitPairs: 0,
+-    orphanEntries: 0,
+-    orphanExits: 0,
+-  };
+-
+-  let lastAction = null;
+-  let consecutiveCount = 0;
+-
+-  for (const trade of trades) {
+-    const action = (trade.action || trade.side || '').toUpperCase();
+-    const isEntry = action === 'BUY' || action === 'LONG' || action === 'ENTRY';
+-    const isExit = action === 'SELL' || action === 'SHORT' || action === 'EXIT';
+-    const currentAction = isEntry ? 'entry' : isExit ? 'exit' : 'complete';
+-
+-    if (currentAction === lastAction) {
+-      consecutiveCount++;
+-      if (currentAction === 'entry') {
+-        patterns.consecutiveEntries = Math.max(patterns.consecutiveEntries, consecutiveCount);
+-      } else if (currentAction === 'exit') {
+-        patterns.consecutiveExits = Math.max(patterns.consecutiveExits, consecutiveCount);
++  result.format = 'native_closed_outcomes';
++  result.inputStatus = 'available';
++
++  for (let index = 1; index < lines.length; index++) {
++    result.rowsExamined++;
++    const context = { line: index + 1, row: index };
++    const values = lines[index].split(',').map(value => value.trim());
++    // The native writer uses plain comma joins. Do not guess which field an
++    // extra delimiter belonged to or omit a malformed outcome from the count.
++    if (values.length !== headers.length) {
++      result.invalidRows++;
++      result.findings.push({
++        ...context, code: 'ROW_WIDTH_MISMATCH',
++        detail: `Expected ${headers.length} fields; received ${values.length}.`,
++      });
++      continue;
++    }
++    const row = Object.fromEntries(headers.map((header, column) => [header, values[column]]));
++    context.identifiers = {
++      tradeNumber: row.trade_number,
++      tradeId: row.trade_id || null,
++      symbol: row.symbol || null,
++      scopeKey: row.scope_key || null,
++    };
++    const before = result.findings.length;
++    const finding = (field, code, detail) => result.findings.push({ ...context, field, code, detail });
++    const numeric = value => value !== ''
++      && /^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:e[+-]?\d+)?$/i.test(value)
++      && Number.isFinite(Number(value));
++    for (const field of ['entry_price', 'exit_price', 'net_pnl_dollars']) {
++      if (!numeric(row[field])) {
++        finding(field, 'INVALID_NUMBER', 'Expected a nonblank finite numeric value.');
++      } else if (field !== 'net_pnl_dollars' && Number(row[field]) <= 0) {
++        finding(field, 'INVALID_PRICE', 'A priced close requires a positive price.');
+       }
++    }
++    if (!numeric(row.trade_number) || !Number.isInteger(Number(row.trade_number)) || Number(row.trade_number) <= 0) {
++      finding('trade_number', 'INVALID_ROW_NUMBER', 'Expected a positive integer row number.');
++    }
++    if (row.direction !== 'long' && row.direction !== 'short') {
++      finding('direction', 'INVALID_DIRECTION', 'Expected the closed-position direction long or short.');
++    } else if (row.position_effect !== `close_${row.direction}`) {
++      finding('position_effect', 'DIRECTION_EFFECT_MISMATCH', 'Position effect must match the explicit closed-position direction.');
++    }
++    const times = {};
++    for (const field of ['entry_time', 'exit_time']) {
++      const timestamp = Date.parse(row[field]);
++      // Native close producers use toISOString(). The round trip also rejects
++      // calendar normalization and avoids guessing epoch units or time zones.
++      if (!Number.isFinite(timestamp) || new Date(timestamp).toISOString() !== row[field]) {
++        finding(field, 'INVALID_TIMESTAMP', 'Expected a valid native ISO timestamp.');
++      } else {
++        times[field] = timestamp;
++      }
++    }
++    if (times.exit_time < times.entry_time) {
++      finding('exit_time', 'EXIT_BEFORE_ENTRY', 'The reported exit precedes the reported entry.');
++    }
++    if (row.is_partial_close !== 'true' && row.is_partial_close !== 'false') {
++      finding('is_partial_close', 'INVALID_PARTIAL_FLAG', 'Expected the native literal true or false.');
++    }
++    const unavailable = OPTIONAL_CONTEXT_COLUMNS.filter(field => !row[field]);
++    if (unavailable.length) result.unavailableFields.push({ ...context, fields: unavailable });
++    if (result.findings.length === before) {
++      result.validRows++;
++      if (row.is_partial_close === 'true') result.partialRows++;
++      else result.fullRows++;
+     } else {
+-      consecutiveCount = 1;
++      result.invalidRows++;
+     }
+-    lastAction = currentAction;
+   }
+-
+-  return patterns;
++  result.status = result.invalidRows ? 'invalid_rows' : result.rowsExamined ? 'valid_rows' : 'no_outcomes';
++  return result;
+ }
+ 
+ // ─── STATIC CODE ANALYSIS ────────────────────────────────────
+@@ -392,110 +264,59 @@ function analyzeCodeStateGuards() {
+   return issues;
+ }
+ 
+-// ─── PRINT RESULTS ───────────────────────────────────────────
+-function printResults() {
+-  if (!JSON_OUT) {
+-    console.log(`\n${'╔'.padEnd(64, '═')}╗`);
+-    console.log(`║  OGZPrime Phase 10: STATE MACHINE VALIDATOR                 ║`);
+-    console.log(`║  "Every state change must be legal"                         ║`);
+-    console.log(`║  ${new Date().toISOString().padEnd(61)}║`);
+-    console.log(`${'╚'.padEnd(64, '═')}╝`);
+-  }
+-
+-  // ── Trade Analysis ──
+-  if (!JSON_OUT) {
+-    console.log(`\n${'═'.repeat(65)}`);
+-    console.log(`  TRADE LOG STATE MACHINE ANALYSIS`);
+-    console.log(`${'═'.repeat(65)}`);
+-    console.log(`\n  Total state transitions: ${totalEvents}`);
+-    console.log(`  ✅ Valid:   ${validTransitions}`);
+-    console.log(`  ❌ Invalid: ${invalidTransitions}`);
+-  }
+-
+-  if (violations.length > 0 && !JSON_OUT) {
+-    console.log(`\n${'─'.repeat(65)}`);
+-    console.log(`  STATE VIOLATIONS:`);
+-    console.log(`${'─'.repeat(65)}`);
+-
+-    for (const v of violations) {
+-      const sev = v.severity === 'CRITICAL' ? '🔴' : v.severity === 'HIGH' ? '🟠' : '🟡';
+-      console.log(`\n  ${sev} Trade #${v.trade}: ${v.from} → ${v.to} (${v.event})`);
+-      console.log(`     Type: ${v.bugType || 'INVALID_TRANSITION'}`);
+-      console.log(`     ${v.detail}`);
+-    }
+-  } else if (!JSON_OUT) {
+-    console.log(`\n  ✅ All state transitions are valid`);
+-  }
+-
+-  // ── Code Guard Analysis ──
+-  if (!JSON_OUT) {
+-    console.log(`\n${'═'.repeat(65)}`);
+-    console.log(`  CODE STATE GUARDS ANALYSIS`);
+-    console.log(`${'═'.repeat(65)}`);
+-  }
+-
++// Report row facts separately from the unchanged legacy static heuristic.
++function printResults(closedOutcomeValidation) {
+   const codeIssues = analyzeCodeStateGuards();
+-  if (codeIssues.length > 0 && !JSON_OUT) {
+-    for (const issue of codeIssues) {
+-      const sev = issue.severity === 'CRITICAL' ? '🔴' : issue.severity === 'HIGH' ? '🟠' : '🟡';
+-      console.log(`\n  ${sev} ${issue.type}: ${issue.detail}`);
+-      if (issue.fix) console.log(`     💡 FIX: ${issue.fix}`);
+-    }
+-  } else if (!JSON_OUT) {
+-    console.log(`\n  ✅ All state guards present in code`);
+-  }
+-
+-  // ── Summary ──
+-  if (!JSON_OUT) {
+-    console.log(`\n${'═'.repeat(65)}`);
+-    console.log(`  SUMMARY`);
+-    console.log(`${'═'.repeat(65)}`);
+-    console.log(`  State transitions:  ${totalEvents}`);
+-    console.log(`  Valid:              ${validTransitions}`);
+-    console.log(`  Invalid:            ${invalidTransitions}`);
+-    console.log(`  Code guard issues:  ${codeIssues.length}`);
+-    console.log(`  Verdict:            ${invalidTransitions === 0 && codeIssues.length === 0
+-      ? '🟢 STATE MACHINE CLEAN' : '🔴 STATE VIOLATIONS FOUND'}`);
+-    console.log(`${'═'.repeat(65)}\n`);
+-  }
+-
+-  // Save report
+   const report = {
+     timestamp: new Date().toISOString(),
+-    totalEvents, validTransitions, invalidTransitions,
+-    violations,
+-    codeIssues: analyzeCodeStateGuards(),
++    closedOutcomeValidation,
++    // Retained keys are explicitly unevaluated, never counts of outcome rows.
++    totalEvents: null,
++    validTransitions: null,
++    invalidTransitions: null,
++    violations: null,
++    codeIssues,
++    codeAnalysis: {
++      kind: 'legacy_static_heuristic',
++      limitation: 'Regex proximity findings do not prove reachable execution behavior or authorize the suggested policy changes.',
++    },
+     summary: {
+-      passRate: totalEvents > 0 ? ((validTransitions / totalEvents) * 100).toFixed(1) + '%' : 'N/A',
+-    }
++      passRate: null,
++      outcomeStatus: closedOutcomeValidation.status,
++      codeIssueCount: codeIssues.length,
++    },
+   };
+ 
+   if (JSON_OUT) {
+     console.log(JSON.stringify(report, null, 2));
+   } else {
++    const rows = closedOutcomeValidation;
++    console.log('\nOGZPrime Phase 10: NATIVE CLOSE-OUTCOME VALIDATION');
++    console.log(`Input: ${rows.file || '(invalid file argument)'} (${rows.inputStatus})`);
++    console.log(`Outcome validation: ${rows.status}`);
++    console.log(`Rows examined: ${rows.rowsExamined}; valid: ${rows.validRows}; invalid: ${rows.invalidRows}`);
++    console.log(`Valid close rows: ${rows.partialRows} partial; ${rows.fullRows} full`);
++    for (const item of rows.findings) {
++      console.log(`  ${item.code}${item.line ? ` at CSV line ${item.line}` : ''}${item.field ? ` (${item.field})` : ''}: ${item.detail}`);
++    }
++    for (const item of rows.unavailableFields) {
++      console.log(`  Unavailable at CSV line ${item.line}: ${item.fields.join(', ')}`);
++    }
++    console.log(`History and execution properties not verified: ${rows.notVerified.join(', ')}`);
++    console.log(`\nLegacy static heuristic: ${codeIssues.length} finding(s)`);
++    console.log(report.codeAnalysis.limitation);
++    for (const issue of codeIssues) {
++      console.log(`  ${issue.severity} ${issue.type}: ${issue.detail}`);
++      if (issue.fix) console.log(`  Unverified legacy suggestion: ${issue.fix}`);
++    }
+     const reportDir = path.join(ROOT, 'logs');
+     if (!fs.existsSync(reportDir)) fs.mkdirSync(reportDir, { recursive: true });
+     const reportPath = path.join(reportDir, `phase10-statemachine-${new Date().toISOString().split('T')[0]}.json`);
+     fs.writeFileSync(reportPath, JSON.stringify(report, null, 2));
+-    console.log(`  📄 Report saved: ${reportPath}\n`);
+-  }
+-
+-  process.exit(invalidTransitions > 0 || codeIssues.length > 0 ? 1 : 0);
+-}
+-
+-// ─── MAIN ────────────────────────────────────────────────────
+-function main() {
+-  if (fs.existsSync(CSV_FILE)) {
+-    if (!JSON_OUT) console.log(`  📁 Loading trades from: ${path.relative(ROOT, CSV_FILE)}`);
+-    const trades = parseCSV(CSV_FILE);
+-    if (!JSON_OUT) console.log(`  📊 Found ${trades.length} trades\n`);
+-    validateTrades(trades);
+-  } else {
+-    if (!JSON_OUT) console.log(`  ⚠️  No backtest CSV found at ${CSV_FILE}`);
+-    if (!JSON_OUT) console.log(`  Running code analysis only...\n`);
++    console.log(`Report saved: ${reportPath}\n`);
+   }
+ 
+-  printResults();
++  process.exitCode = ['invalid_input', 'invalid_rows'].includes(closedOutcomeValidation.status) || codeIssues.length ? 1 : 0;
+ }
+ 
+-main();
++printResults(validateClosedOutcomeRows(fileInput()));

@@ -1,0 +1,194 @@
+{
+  "date_utc": "2026-12-01T20:42:40.237914+00:00",
+  "question": "When this command consumes a native BacktestRecorder CSV, how can its reported result mislead an operator decision about bot execution?",
+  "branch": "codex/archive-legacy-env",
+  "head_at_freeze": "1416c23f1fb74029d883c9232748bbc3e13ab4a8",
+  "base_commit": "e5b228d5f824c8f7a83c2f9148e946251c379bc2",
+  "index_sha256_read_only": "53b858d308d6cae90dc3601ea03fe4e41b48936e2132ca2340b47e656811f326",
+  "sources": [
+    {
+      "snapshot": "source/candidate/ogz-meta/pipeline-phase10-statemachine.js",
+      "sha256": "2c47c7c5254f91c8a8b8ce2cddbb9168bafe2a5b68957e137b78f3af15625936",
+      "bytes": 13049,
+      "lines": 322,
+      "read_ranges": [
+        [
+          1,
+          322
+        ]
+      ],
+      "read_lines": 322,
+      "note": "working candidate; full read"
+    },
+    {
+      "snapshot": "source/base/ogz-meta/pipeline-phase10-statemachine.js",
+      "sha256": "9a2a51c9f2f473c406534eb340dee598f61372144ea1607dbbe40d72f9cd4fa0",
+      "bytes": 18680,
+      "lines": 501,
+      "read_ranges": [
+        [
+          1,
+          501
+        ]
+      ],
+      "read_lines": 501,
+      "note": "committed e5b228d5f824c8f7a83c2f9148e946251c379bc2; full read"
+    },
+    {
+      "snapshot": "source/current/core/BacktestRecorder.js",
+      "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "bytes": 34825,
+      "lines": 806,
+      "read_ranges": [
+        [
+          1,
+          806
+        ]
+      ],
+      "read_lines": 806,
+      "note": "current producer; full read in 1-330,331-620,621-806 chunks"
+    },
+    {
+      "snapshot": "source/current/core/PositionEffect.js",
+      "sha256": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0",
+      "bytes": 1250,
+      "lines": 50,
+      "read_ranges": [
+        [
+          1,
+          50
+        ]
+      ],
+      "read_lines": 50,
+      "note": "current direction/effect producer; full read"
+    },
+    {
+      "snapshot": "source/current/core/OrderExecutor.js",
+      "sha256": "522df41fd0ec9aef33b551ffce097dd764251edb51ada42fb41c14ec6418be91",
+      "bytes": 268829,
+      "lines": 5869,
+      "read_ranges": [
+        [
+          400,
+          510
+        ],
+        [
+          1740,
+          1855
+        ],
+        [
+          2685,
+          2760
+        ],
+        [
+          3030,
+          3120
+        ],
+        [
+          3180,
+          3220
+        ],
+        [
+          3475,
+          3520
+        ],
+        [
+          4630,
+          4840
+        ],
+        [
+          5295,
+          5475
+        ]
+      ],
+      "read_lines": 873,
+      "note": "targeted close producers, mutation ordering, and directly contradicted legacy guard claims; rest snapshot retained but not a full review"
+    },
+    {
+      "snapshot": "source/current/core/BacktestRunner.js",
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "bytes": 45234,
+      "lines": 830,
+      "read_ranges": [
+        [
+          215,
+          270
+        ],
+        [
+          390,
+          443
+        ],
+        [
+          765,
+          810
+        ]
+      ],
+      "read_lines": 156,
+      "note": "native window-end execution and CSV export; rest snapshot retained but not a full review"
+    },
+    {
+      "snapshot": "source/current/run-empire-v2.js",
+      "sha256": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+      "bytes": 190903,
+      "lines": 4049,
+      "read_ranges": [
+        [
+          725,
+          755
+        ],
+        [
+          3365,
+          3470
+        ]
+      ],
+      "read_lines": 137,
+      "note": "recorder construction and direct executor forwarding; bounded textual search over whole source, no full review"
+    }
+  ],
+  "working_sources_rechecked": [
+    {
+      "path": "ogz-meta/pipeline-phase10-statemachine.js",
+      "current_sha256": "2c47c7c5254f91c8a8b8ce2cddbb9168bafe2a5b68957e137b78f3af15625936",
+      "matches_snapshot": true
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "current_sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "matches_snapshot": true
+    },
+    {
+      "path": "core/PositionEffect.js",
+      "current_sha256": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0",
+      "matches_snapshot": true
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "current_sha256": "522df41fd0ec9aef33b551ffce097dd764251edb51ada42fb41c14ec6418be91",
+      "matches_snapshot": true
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "current_sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "matches_snapshot": true
+    },
+    {
+      "path": "run-empire-v2.js",
+      "current_sha256": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+      "matches_snapshot": true
+    }
+  ],
+  "legacy_static_function_byte_identical": true,
+  "legacy_static_function_sha256": "ab071e0410fe0deda43afad397b20cd2d7762ae3a56690abfe344a6cba13913e",
+  "source_diff_sha256": "a839509e50ba3970dfcf641d33ff5abe4b9ef379b4ca605c6744003c37f23df4",
+  "source_diff_read_basis": "Both complete source versions read; diff retained as mechanical comparison, not separately claimed a full line-by-line read.",
+  "search_receipt": "SOURCE-SEARCHES-v2.json",
+  "search_limitations": [
+    "No caller/result-consumer match outside this command in the stated committed/current source boundaries. This is not a claim about all external automation or untracked files.",
+    "Initial git filename inventory exposed names of old pipeline research files only; none of those contents opened.",
+    "No writer RESULTS, EVIDENCE, fixtures, existing behavior logs, real CSV or private runtime/state data opened.",
+    "Prior native-replay and trace-scope work is returning-investigator exposure; this source conclusion is a fresh reading of pinned consumer/producer code, not a claim of a fresh unexposed agent."
+  ],
+  "operations": "Read-only source/git metadata and documentation/snapshot writes only within the assigned review lane; no tests, source imports, probes, provider calls, production/config/runtime writes or git mutations.",
+  "prior_search_receipt": "SOURCE-SEARCHES.json",
+  "search_receipt_revision_reason": "Use literal searches. The saved first rerun accidentally overescaped the regex; original tool search used the intended single escapes. Preserve the first receipt without relying on its regex semantics."
+}

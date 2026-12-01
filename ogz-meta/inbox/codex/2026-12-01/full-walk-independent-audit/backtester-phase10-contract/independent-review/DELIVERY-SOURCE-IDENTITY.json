@@ -1,0 +1,36 @@
+{
+  "checked_utc": "2026-12-01T20:52:37.565911+00:00",
+  "source_pin_path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-phase10-contract/SOURCE-PIN.json",
+  "source_pin_sha256": "85c0e61d13a49dcf3ee5e95e8c8563f9dd0975e40854bd6bcbe2df13d8bfc405",
+  "source_pin": {
+    "atUtc": "2026-12-01T20:51:12.526884+00:00",
+    "baseCommit": "5da3ecd139df610e742ac90569fdc143f16a1ea6",
+    "candidateTree": "20fd544086aef40c02ee44c1478c4c8de6bc6167",
+    "source": "ogz-meta/pipeline-phase10-statemachine.js",
+    "candidateSha256": "2c47c7c5254f91c8a8b8ce2cddbb9168bafe2a5b68957e137b78f3af15625936",
+    "baseSha256": "9a2a51c9f2f473c406534eb340dee598f61372144ea1607dbbe40d72f9cd4fa0",
+    "identityNote": "Only the reviewed Phase10 consumer is staged. Source bytes match writer and independent source review; later documentation/evidence staging does not change this source."
+  },
+  "base": "5da3ecd139df610e742ac90569fdc143f16a1ea6",
+  "candidate_tree": "20fd544086aef40c02ee44c1478c4c8de6bc6167",
+  "changed_paths": [
+    "ogz-meta/pipeline-phase10-statemachine.js"
+  ],
+  "identities": [
+    {
+      "ref": "5da3ecd139df610e742ac90569fdc143f16a1ea6",
+      "path": "ogz-meta/pipeline-phase10-statemachine.js",
+      "sha256": "9a2a51c9f2f473c406534eb340dee598f61372144ea1607dbbe40d72f9cd4fa0",
+      "lines": 501,
+      "matches_reviewed_source": true
+    },
+    {
+      "ref": "20fd544086aef40c02ee44c1478c4c8de6bc6167",
+      "path": "ogz-meta/pipeline-phase10-statemachine.js",
+      "sha256": "2c47c7c5254f91c8a8b8ce2cddbb9168bafe2a5b68957e137b78f3af15625936",
+      "lines": 322,
+      "matches_reviewed_source": true
+    }
+  ],
+  "scope": "Identity-only reconciliation; no new behavior run, broader tree review, source/config/runtime write or git mutation."
+}

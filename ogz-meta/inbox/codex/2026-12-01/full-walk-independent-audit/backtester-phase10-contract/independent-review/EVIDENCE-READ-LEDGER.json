@@ -1,0 +1,190 @@
+{
+  "recorded_utc": "2026-12-01T20:54:08.205391+00:00",
+  "author_release": "After parent verified SOURCE-CONCLUSION.md and all 14 source-freeze artifacts.",
+  "artifact_reads": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-phase10-contract/implementation/RESULTS.md",
+      "bytes": 11754,
+      "lines": 71,
+      "sha256": "1114f651f8e882c994d7ab6943795b1d3589f98a1f9c7247cea44edd6ff24be8",
+      "read_basis": "Complete line-numbered read 1-71."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-phase10-contract/implementation/MANIFEST.md",
+      "bytes": 1928,
+      "lines": 13,
+      "sha256": "4179a34620e84c753eefedc3e57b7a38b34712716f5bc8a44ae84d6073fb139b",
+      "read_basis": "Complete line-numbered read 1-13."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-phase10-contract/implementation/FREEZE.json",
+      "bytes": 4911,
+      "lines": 123,
+      "sha256": "9788bf0669ae21e5a93bfc32b43e674c13c0843a488c1f510410ace022cf5aa7",
+      "read_basis": "Complete line-numbered read 1-123; every listed artifact verified."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-phase10-contract/implementation/FREEZE.sha256",
+      "bytes": 1840,
+      "lines": 20,
+      "sha256": "86b9944eebb26f68b25531295da32f86b1e65438fb068a09de1cb6423988dd82",
+      "read_basis": "Complete displayed read; manifest and own listed freeze identity reconciled."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-phase10-contract/implementation/fixtures/native-outcomes.cjs",
+      "bytes": 13529,
+      "lines": 182,
+      "sha256": "5494dbdf73d7e7e5b48bc85a4044d20f15869469970a56f829898744c2a3e669",
+      "read_basis": "Complete line-numbered read 1-182; synthetic producer generation and every case inspected."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-phase10-contract/implementation/capture-run.py",
+      "bytes": 2745,
+      "lines": 59,
+      "sha256": "16e1b4ba87023455eac5f8d401e1f86d758dc95aaa3841c7c178ef9c2fe728ea",
+      "read_basis": "Complete line-numbered read 1-59; no execution of this wrapper by reviewer."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-phase10-contract/implementation/EVIDENCE.json",
+      "bytes": 58559,
+      "lines": 1863,
+      "sha256": "fa97d839e3785322ca30287b065658d33eed409c8fb2767ec04e69decc30c7c7",
+      "read_basis": "Complete JSON parse; all metadata displayed and all 40 complete case comparison objects reconciled with raw child results. No claim of displaying all 1863 source lines verbatim."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-phase10-contract/implementation/original/pipeline-phase10-statemachine.js",
+      "bytes": 18680,
+      "lines": 501,
+      "sha256": "9a2a51c9f2f473c406534eb340dee598f61372144ea1607dbbe40d72f9cd4fa0",
+      "read_basis": "Byte-identical to independently fully read original 1-501; full-read reuse verified by bytes."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-phase10-contract/implementation/candidate/pipeline-phase10-statemachine.js",
+      "bytes": 13049,
+      "lines": 322,
+      "sha256": "2c47c7c5254f91c8a8b8ce2cddbb9168bafe2a5b68957e137b78f3af15625936",
+      "read_basis": "Byte-identical to independently fully read candidate 1-322; full-read reuse verified by bytes."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-phase10-contract/implementation/candidate.diff",
+      "bytes": 26206,
+      "lines": 618,
+      "sha256": "a839509e50ba3970dfcf641d33ff5abe4b9ef379b4ca605c6744003c37f23df4",
+      "read_basis": "Byte-identical to retained source-first diff. Both complete versions read; no claim of separate full diff display."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-phase10-contract/implementation/runs/baseline-01/command.json",
+      "bytes": 1676,
+      "lines": 29,
+      "sha256": "647f44f94e8ff609eadc906b297042b14b970f6c10a2c2a1b7962fde1ef47337",
+      "read_basis": "Complete line-numbered read 1-29; identity/argv reconciled."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-phase10-contract/implementation/runs/baseline-01/receipt.json",
+      "bytes": 2976,
+      "lines": 44,
+      "sha256": "294164ca0ea868d2341f1437b37eeecdce1ae1732f30eb15f9c642b3b116c1ad",
+      "read_basis": "Complete line-numbered read 1-44; all host/source/exit/log identities reconciled."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-phase10-contract/implementation/runs/baseline-01/stderr.log",
+      "bytes": 94,
+      "lines": 1,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "read_basis": "Complete line-numbered read 1-1."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-phase10-contract/implementation/runs/baseline-01/native-outcomes.cjs",
+      "bytes": 13529,
+      "lines": 182,
+      "sha256": "5494dbdf73d7e7e5b48bc85a4044d20f15869469970a56f829898744c2a3e669",
+      "read_basis": "Byte-identical to completely read shared 182-line fixture; exact identity verified."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-phase10-contract/implementation/runs/baseline-01/stdout.log",
+      "bytes": 131853,
+      "lines": 113,
+      "sha256": "cf26708a7e5a83a32b1bd513d36121b75183d311b86f6b39f4ebb93b9ed2d273",
+      "read_basis": "All 113 raw lines consumed. All tagged records and nested child stdout parsed; every input hash, child exit/signal/error and returned report reconciled. All producer lines, both text children and baseline EISDIR stderr displayed in full; all case field/code/line and input facts inspected. Raw originals remain complete."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-phase10-contract/implementation/runs/candidate-01/command.json",
+      "bytes": 1678,
+      "lines": 29,
+      "sha256": "1c9e7460dfc1ffa11576bf32b76382baff3cadf2ac3e186ac2478e7dd4405736",
+      "read_basis": "Complete line-numbered read 1-29; identity/argv reconciled."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-phase10-contract/implementation/runs/candidate-01/receipt.json",
+      "bytes": 2978,
+      "lines": 44,
+      "sha256": "1eee02de6438d530f5edd2c64b84389b8958588ca3c22b7e7eac0f26c59e2976",
+      "read_basis": "Complete line-numbered read 1-44; all host/source/exit/log identities reconciled."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-phase10-contract/implementation/runs/candidate-01/stderr.log",
+      "bytes": 94,
+      "lines": 1,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "read_basis": "Complete line-numbered read 1-1."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-phase10-contract/implementation/runs/candidate-01/native-outcomes.cjs",
+      "bytes": 13529,
+      "lines": 182,
+      "sha256": "5494dbdf73d7e7e5b48bc85a4044d20f15869469970a56f829898744c2a3e669",
+      "read_basis": "Byte-identical to completely read shared 182-line fixture; exact identity verified."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-phase10-contract/implementation/runs/candidate-01/stdout.log",
+      "bytes": 166231,
+      "lines": 113,
+      "sha256": "7ee77f6fc2cedf14fafa517802d8c2c14642d757f23f647165d72cf3477b6590",
+      "read_basis": "All 113 raw lines consumed. All tagged records and nested child stdout parsed; every input hash, child exit/signal/error and returned report reconciled. All producer lines, both text children and baseline EISDIR stderr displayed in full; all case field/code/line and input facts inspected. Raw originals remain complete."
+    }
+  ],
+  "hash_only_artifact": "implementation/CONTINUITY.json was included in the 19-file freeze integrity check; it was not substituted for this reviewer operating reads or claimed fully read.",
+  "raw_evidence_reader": "assess-saved-evidence.py",
+  "reader_invocation": "python3 ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-phase10-contract/independent-review/assess-saved-evidence.py",
+  "reader_exit_code": 0,
+  "reader_role": "Pure saved-file/JSON/hash reconciliation, no subprocesses, project imports, tests or new runtime probes.",
+  "reader_result": "BEHAVIOR-READBACK.json",
+  "reader_comparison_errors": [],
+  "scanner_boundary_reconciliation": {
+    "writer_block": {
+      "base_lines": [
+        314,
+        394
+      ],
+      "candidate_lines": [
+        186,
+        266
+      ],
+      "bytes": 2834,
+      "includes": "STATIC CODE ANALYSIS comments, function, two trailing newlines",
+      "sha256": "b52f60342453e36488e85fe7f099983b3fc5722c092452e99bb604b5603d40d8"
+    },
+    "reviewer_function": {
+      "base_lines": [
+        316,
+        393
+      ],
+      "candidate_lines": [
+        188,
+        265
+      ],
+      "bytes": 2637,
+      "includes": "function only, no trailing newline",
+      "sha256": "ab071e0410fe0deda43afad397b20cd2d7762ae3a56690abfe344a6cba13913e"
+    },
+    "both_corresponding_byte_sequences_identical": true
+  },
+  "delivery_identity_receipt": "DELIVERY-SOURCE-IDENTITY.json",
+  "new_runtime_execution_performed": false,
+  "source_first_freeze_preserved": true,
+  "publication_custody_exclusion": {
+    "path": "source/current/core/OrderExecutor.js",
+    "sha256": "522df41fd0ec9aef33b551ffce097dd764251edb51ada42fb41c14ec6418be91",
+    "custody": "Retain locally and hash-pinned. Parent will exclude raw copy from git archive because it includes unrelated inherited dirty work; publication notice is explicit."
+  }
+}

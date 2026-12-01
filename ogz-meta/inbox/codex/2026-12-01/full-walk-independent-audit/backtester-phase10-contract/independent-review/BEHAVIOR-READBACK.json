@@ -1,0 +1,3180 @@
+{
+  "purpose": "Read-only reconciliation of existing author artifacts, not a new runtime test or probe.",
+  "summary": {
+    "author_manifest_files_verified": 19,
+    "own_frozen_source_files_verified": 14,
+    "same_input_records": 39,
+    "same_fixture_sha256": "5494dbdf73d7e7e5b48bc85a4044d20f15869469970a56f829898744c2a3e669",
+    "loaded_dependencies": 11,
+    "unchanged_loaded_dependencies": 10,
+    "changed_loaded_dependencies": [
+      "ogz-meta/pipeline-phase10-statemachine.js"
+    ],
+    "node_versions": [
+      "v22.22.1",
+      "v22.22.1"
+    ],
+    "harness_exits": [
+      0,
+      0
+    ],
+    "cli_children": {
+      "baseline-01": 40,
+      "candidate-01": 40
+    },
+    "cli_exit_counts": {
+      "baseline-01": {
+        "1": 40
+      },
+      "candidate-01": {
+        "1": 40
+      }
+    },
+    "candidate_status_counts": {
+      "not_performed": 1,
+      "valid_rows": 13,
+      "no_outcomes": 1,
+      "invalid_rows": 14,
+      "invalid_input": 10
+    },
+    "candidate_rows_total": 31,
+    "candidate_valid_rows": 17,
+    "candidate_invalid_rows": 14,
+    "baseline_report_count": 38,
+    "candidate_report_count": 39,
+    "static_issues_per_returned_json_report": 4,
+    "baseline_directory_exception": "input-directory exits 1 on uncaught EISDIR before any report/static scan; not a scanner-caused exit.",
+    "comparison_errors": []
+  },
+  "author_manifest": [
+    {
+      "path": "CONTINUITY.json",
+      "sha256": "fb4c1d91c4b2bf3593354bb5a9b656a9896c3525cee0fecd27e6e7e314f34221",
+      "bytes": 4240,
+      "match": true
+    },
+    {
+      "path": "EVIDENCE.json",
+      "sha256": "fa97d839e3785322ca30287b065658d33eed409c8fb2767ec04e69decc30c7c7",
+      "bytes": 58559,
+      "match": true
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "4179a34620e84c753eefedc3e57b7a38b34712716f5bc8a44ae84d6073fb139b",
+      "bytes": 1928,
+      "match": true
+    },
+    {
+      "path": "RESULTS.md",
+      "sha256": "1114f651f8e882c994d7ab6943795b1d3589f98a1f9c7247cea44edd6ff24be8",
+      "bytes": 11754,
+      "match": true
+    },
+    {
+      "path": "candidate/pipeline-phase10-statemachine.js",
+      "sha256": "2c47c7c5254f91c8a8b8ce2cddbb9168bafe2a5b68957e137b78f3af15625936",
+      "bytes": 13049,
+      "match": true
+    },
+    {
+      "path": "candidate.diff",
+      "sha256": "a839509e50ba3970dfcf641d33ff5abe4b9ef379b4ca605c6744003c37f23df4",
+      "bytes": 26206,
+      "match": true
+    },
+    {
+      "path": "capture-run.py",
+      "sha256": "16e1b4ba87023455eac5f8d401e1f86d758dc95aaa3841c7c178ef9c2fe728ea",
+      "bytes": 2745,
+      "match": true
+    },
+    {
+      "path": "fixtures/native-outcomes.cjs",
+      "sha256": "5494dbdf73d7e7e5b48bc85a4044d20f15869469970a56f829898744c2a3e669",
+      "bytes": 13529,
+      "match": true
+    },
+    {
+      "path": "original/pipeline-phase10-statemachine.js",
+      "sha256": "9a2a51c9f2f473c406534eb340dee598f61372144ea1607dbbe40d72f9cd4fa0",
+      "bytes": 18680,
+      "match": true
+    },
+    {
+      "path": "runs/baseline-01/command.json",
+      "sha256": "647f44f94e8ff609eadc906b297042b14b970f6c10a2c2a1b7962fde1ef47337",
+      "bytes": 1676,
+      "match": true
+    },
+    {
+      "path": "runs/baseline-01/native-outcomes.cjs",
+      "sha256": "5494dbdf73d7e7e5b48bc85a4044d20f15869469970a56f829898744c2a3e669",
+      "bytes": 13529,
+      "match": true
+    },
+    {
+      "path": "runs/baseline-01/receipt.json",
+      "sha256": "294164ca0ea868d2341f1437b37eeecdce1ae1732f30eb15f9c642b3b116c1ad",
+      "bytes": 2976,
+      "match": true
+    },
+    {
+      "path": "runs/baseline-01/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "match": true
+    },
+    {
+      "path": "runs/baseline-01/stdout.log",
+      "sha256": "cf26708a7e5a83a32b1bd513d36121b75183d311b86f6b39f4ebb93b9ed2d273",
+      "bytes": 131853,
+      "match": true
+    },
+    {
+      "path": "runs/candidate-01/command.json",
+      "sha256": "1c9e7460dfc1ffa11576bf32b76382baff3cadf2ac3e186ac2478e7dd4405736",
+      "bytes": 1678,
+      "match": true
+    },
+    {
+      "path": "runs/candidate-01/native-outcomes.cjs",
+      "sha256": "5494dbdf73d7e7e5b48bc85a4044d20f15869469970a56f829898744c2a3e669",
+      "bytes": 13529,
+      "match": true
+    },
+    {
+      "path": "runs/candidate-01/receipt.json",
+      "sha256": "1eee02de6438d530f5edd2c64b84389b8958588ca3c22b7e7eac0f26c59e2976",
+      "bytes": 2978,
+      "match": true
+    },
+    {
+      "path": "runs/candidate-01/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "match": true
+    },
+    {
+      "path": "runs/candidate-01/stdout.log",
+      "sha256": "7ee77f6fc2cedf14fafa517802d8c2c14642d757f23f647165d72cf3477b6590",
+      "bytes": 166231,
+      "match": true
+    }
+  ],
+  "source_freeze_verification": [
+    {
+      "path": "ALIGNMENT-CONTINUITY.json",
+      "sha256": "867964d56faa28af93c3f4f4588489a972df51288771f3326cb7a1d4f7a7908c",
+      "bytes": 9862,
+      "match": true
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "8bb5d6f9bc9e618741851221b355f29df3fc82211bc1eda3cc67b6dbe0b9b7d3",
+      "bytes": 2110,
+      "match": true
+    },
+    {
+      "path": "SOURCE-CONCLUSION.md",
+      "sha256": "5ff0a0f1b32d01dfe7cc659eb82888c523aac2a158bb8842e5363f49a527b8b9",
+      "bytes": 11405,
+      "match": true
+    },
+    {
+      "path": "SOURCE-DIFF.patch",
+      "sha256": "a839509e50ba3970dfcf641d33ff5abe4b9ef379b4ca605c6744003c37f23df4",
+      "bytes": 26206,
+      "match": true
+    },
+    {
+      "path": "SOURCE-READ-LEDGER.json",
+      "sha256": "2d99cb3fda2c4f12017ca01f5a259ae19c47072a2d9c09e03cf5fb450d6e73bb",
+      "bytes": 6514,
+      "match": true
+    },
+    {
+      "path": "SOURCE-SEARCHES-v2.json",
+      "sha256": "8a3f17b8ffb71320f102fda513fc105ce8e79a1580c1cb519032cb6bc82b6537",
+      "bytes": 8158,
+      "match": true
+    },
+    {
+      "path": "SOURCE-SEARCHES.json",
+      "sha256": "b7a0dcee67dbd2373541038059b14f5bd58704011237dbfa174c6e63cee65952",
+      "bytes": 7857,
+      "match": true
+    },
+    {
+      "path": "source/base/ogz-meta/pipeline-phase10-statemachine.js",
+      "sha256": "9a2a51c9f2f473c406534eb340dee598f61372144ea1607dbbe40d72f9cd4fa0",
+      "bytes": 18680,
+      "match": true
+    },
+    {
+      "path": "source/candidate/ogz-meta/pipeline-phase10-statemachine.js",
+      "sha256": "2c47c7c5254f91c8a8b8ce2cddbb9168bafe2a5b68957e137b78f3af15625936",
+      "bytes": 13049,
+      "match": true
+    },
+    {
+      "path": "source/current/core/BacktestRecorder.js",
+      "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "bytes": 34825,
+      "match": true
+    },
+    {
+      "path": "source/current/core/BacktestRunner.js",
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "bytes": 45234,
+      "match": true
+    },
+    {
+      "path": "source/current/core/OrderExecutor.js",
+      "sha256": "522df41fd0ec9aef33b551ffce097dd764251edb51ada42fb41c14ec6418be91",
+      "bytes": 268829,
+      "match": true
+    },
+    {
+      "path": "source/current/core/PositionEffect.js",
+      "sha256": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0",
+      "bytes": 1250,
+      "match": true
+    },
+    {
+      "path": "source/current/run-empire-v2.js",
+      "sha256": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+      "bytes": 190903,
+      "match": true
+    }
+  ],
+  "snapshots": {
+    "baseline-01": {
+      "stage": "baseline",
+      "node": "v22.22.1",
+      "dependencies": [
+        {
+          "path": "core/AtomicWrite.js",
+          "sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924"
+        },
+        {
+          "path": "core/BacktestRecorder.js",
+          "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87"
+        },
+        {
+          "path": "core/PositionEffect.js",
+          "sha256": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0"
+        },
+        {
+          "path": "foundation/ConfigLoader.js",
+          "sha256": "9b6c17b32d32b958b1832704fb96788e471d9f8e1aa9ddb60493fc51048f50eb"
+        },
+        {
+          "path": "node_modules/dotenv/lib/main.js",
+          "sha256": "3381601545980775b6ecd2bf078ce369a3b24316e10a3182ab78811f01dc83b5"
+        },
+        {
+          "path": "node_modules/dotenv/package.json",
+          "sha256": "922be338d27d6b0b3a238f8da99daeb1f42ef972e71b4568d5104bbef661f5f5"
+        },
+        {
+          "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-phase10-contract/implementation/fixtures/native-outcomes.cjs",
+          "sha256": "5494dbdf73d7e7e5b48bc85a4044d20f15869469970a56f829898744c2a3e669"
+        },
+        {
+          "path": "ogz-meta/pipeline-phase10-statemachine.js",
+          "sha256": "9a2a51c9f2f473c406534eb340dee598f61372144ea1607dbbe40d72f9cd4fa0"
+        },
+        {
+          "path": "run-empire-v2.js",
+          "sha256": "072d35c049fc3282aa29fd11a330a81bbdf30de9fa84138a48de781643025ac9"
+        },
+        {
+          "path": "scripts/test-isolated.py",
+          "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+        },
+        {
+          "path": "test/helpers/require-isolation.cjs",
+          "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee"
+        }
+      ]
+    },
+    "candidate-01": {
+      "stage": "candidate",
+      "node": "v22.22.1",
+      "dependencies": [
+        {
+          "path": "core/AtomicWrite.js",
+          "sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924"
+        },
+        {
+          "path": "core/BacktestRecorder.js",
+          "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87"
+        },
+        {
+          "path": "core/PositionEffect.js",
+          "sha256": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0"
+        },
+        {
+          "path": "foundation/ConfigLoader.js",
+          "sha256": "9b6c17b32d32b958b1832704fb96788e471d9f8e1aa9ddb60493fc51048f50eb"
+        },
+        {
+          "path": "node_modules/dotenv/lib/main.js",
+          "sha256": "3381601545980775b6ecd2bf078ce369a3b24316e10a3182ab78811f01dc83b5"
+        },
+        {
+          "path": "node_modules/dotenv/package.json",
+          "sha256": "922be338d27d6b0b3a238f8da99daeb1f42ef972e71b4568d5104bbef661f5f5"
+        },
+        {
+          "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-phase10-contract/implementation/fixtures/native-outcomes.cjs",
+          "sha256": "5494dbdf73d7e7e5b48bc85a4044d20f15869469970a56f829898744c2a3e669"
+        },
+        {
+          "path": "ogz-meta/pipeline-phase10-statemachine.js",
+          "sha256": "2c47c7c5254f91c8a8b8ce2cddbb9168bafe2a5b68957e137b78f3af15625936"
+        },
+        {
+          "path": "run-empire-v2.js",
+          "sha256": "072d35c049fc3282aa29fd11a330a81bbdf30de9fa84138a48de781643025ac9"
+        },
+        {
+          "path": "scripts/test-isolated.py",
+          "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+        },
+        {
+          "path": "test/helpers/require-isolation.cjs",
+          "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee"
+        }
+      ]
+    }
+  },
+  "cases": [
+    {
+      "case": "default-absent",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 0,
+      "before_invalid_transitions": 0,
+      "before_violations": [],
+      "after_outcome_result": {
+        "file": "/opt/ogzprime/OGZPMLV2/backtest-trades.csv",
+        "explicitFile": false,
+        "format": null,
+        "inputStatus": "missing",
+        "status": "not_performed",
+        "rowsExamined": 0,
+        "validRows": 0,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 35,
+      "raw_after_line": 35,
+      "input_line": 34,
+      "input_sha256": null,
+      "input_rows": [],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "long",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/long.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "valid_rows",
+        "rowsExamined": 1,
+        "validRows": 1,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 1,
+        "findings": [],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 37,
+      "raw_after_line": 37,
+      "input_line": 36,
+      "input_sha256": "31fff39af0ded8ddcbd0e84e76948f5bb07d7c1449fd1cae3ebe6eb248421868",
+      "input_rows": [
+        {
+          "csv_line": 2,
+          "header_width": 61,
+          "row_width": 61,
+          "selected_facts": {
+            "trade_number": "1",
+            "trade_id": "synthetic-long-1",
+            "symbol": "SYNTH-A",
+            "entry_time": "2026-01-05T14:30:00.000Z",
+            "exit_time": "2026-01-05T14:35:00.000Z",
+            "direction": "long",
+            "position_effect": "close_long",
+            "entry_price": "100",
+            "exit_price": "110",
+            "net_pnl_dollars": "98",
+            "is_partial_close": "false",
+            "partial_fraction": "0"
+          }
+        }
+      ],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file=/tmp/phase10-native-outcomes/long.csv"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "two-longs",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 4,
+      "before_invalid_transitions": 2,
+      "before_violations": [
+        "DOUBLE_ENTRY",
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/two-longs.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "valid_rows",
+        "rowsExamined": 2,
+        "validRows": 2,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 2,
+        "findings": [],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 39,
+      "raw_after_line": 39,
+      "input_line": 38,
+      "input_sha256": "1d9bd9dad89cc068d766c74b6a8fa7e97285542ad2651def6f8ddf38ac0cd5b2",
+      "input_rows": [
+        {
+          "csv_line": 2,
+          "header_width": 61,
+          "row_width": 61,
+          "selected_facts": {
+            "trade_number": "1",
+            "trade_id": "synthetic-long-1",
+            "symbol": "SYNTH-A",
+            "entry_time": "2026-01-05T14:30:00.000Z",
+            "exit_time": "2026-01-05T14:35:00.000Z",
+            "direction": "long",
+            "position_effect": "close_long",
+            "entry_price": "100",
+            "exit_price": "110",
+            "net_pnl_dollars": "98",
+            "is_partial_close": "false",
+            "partial_fraction": "0"
+          }
+        },
+        {
+          "csv_line": 3,
+          "header_width": 61,
+          "row_width": 61,
+          "selected_facts": {
+            "trade_number": "2",
+            "trade_id": "synthetic-long-2",
+            "symbol": "SYNTH-B",
+            "entry_time": "2026-01-05T14:30:00.000Z",
+            "exit_time": "2026-01-05T14:35:00.000Z",
+            "direction": "long",
+            "position_effect": "close_long",
+            "entry_price": "100",
+            "exit_price": "110",
+            "net_pnl_dollars": "98",
+            "is_partial_close": "false",
+            "partial_fraction": "0"
+          }
+        }
+      ],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file=/tmp/phase10-native-outcomes/two-longs.csv"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "short",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 3,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "SELL_NOTHING"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/short.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "valid_rows",
+        "rowsExamined": 1,
+        "validRows": 1,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 1,
+        "findings": [],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 41,
+      "raw_after_line": 41,
+      "input_line": 40,
+      "input_sha256": "e59f1e9a103fdab1e54f18e254931f8ed7d364ca8a80e2938f7ad36c22203c19",
+      "input_rows": [
+        {
+          "csv_line": 2,
+          "header_width": 61,
+          "row_width": 61,
+          "selected_facts": {
+            "trade_number": "1",
+            "trade_id": "synthetic-short-1",
+            "symbol": "SYNTH-A",
+            "entry_time": "2026-01-05T14:30:00.000Z",
+            "exit_time": "2026-01-05T14:35:00.000Z",
+            "direction": "short",
+            "position_effect": "close_short",
+            "entry_price": "100",
+            "exit_price": "90",
+            "net_pnl_dollars": "98",
+            "is_partial_close": "false",
+            "partial_fraction": "0"
+          }
+        }
+      ],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file=/tmp/phase10-native-outcomes/short.csv"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "mixed-directions",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 5,
+      "before_invalid_transitions": 0,
+      "before_violations": [],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/mixed-directions.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "valid_rows",
+        "rowsExamined": 2,
+        "validRows": 2,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 2,
+        "findings": [],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 43,
+      "raw_after_line": 43,
+      "input_line": 42,
+      "input_sha256": "d04f18a9923a743601e7f033b08402cb296bb4cfc48aac2661c4ecc17319dd9c",
+      "input_rows": [
+        {
+          "csv_line": 2,
+          "header_width": 61,
+          "row_width": 61,
+          "selected_facts": {
+            "trade_number": "1",
+            "trade_id": "synthetic-long-1",
+            "symbol": "SYNTH-A",
+            "entry_time": "2026-01-05T14:30:00.000Z",
+            "exit_time": "2026-01-05T14:35:00.000Z",
+            "direction": "long",
+            "position_effect": "close_long",
+            "entry_price": "100",
+            "exit_price": "110",
+            "net_pnl_dollars": "98",
+            "is_partial_close": "false",
+            "partial_fraction": "0"
+          }
+        },
+        {
+          "csv_line": 3,
+          "header_width": 61,
+          "row_width": 61,
+          "selected_facts": {
+            "trade_number": "2",
+            "trade_id": "synthetic-short-1",
+            "symbol": "SYNTH-B",
+            "entry_time": "2026-01-05T14:30:00.000Z",
+            "exit_time": "2026-01-05T14:35:00.000Z",
+            "direction": "short",
+            "position_effect": "close_short",
+            "entry_price": "100",
+            "exit_price": "90",
+            "net_pnl_dollars": "98",
+            "is_partial_close": "false",
+            "partial_fraction": "0"
+          }
+        }
+      ],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file=/tmp/phase10-native-outcomes/mixed-directions.csv"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "partial-final-same-id",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 4,
+      "before_invalid_transitions": 2,
+      "before_violations": [
+        "DOUBLE_ENTRY",
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/partial-final-same-id.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "valid_rows",
+        "rowsExamined": 2,
+        "validRows": 2,
+        "invalidRows": 0,
+        "partialRows": 1,
+        "fullRows": 1,
+        "findings": [],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 45,
+      "raw_after_line": 45,
+      "input_line": 44,
+      "input_sha256": "fee2eeece0932ac570c471d0786776866e737c71f7ad28b320908d37846fdff2",
+      "input_rows": [
+        {
+          "csv_line": 2,
+          "header_width": 61,
+          "row_width": 61,
+          "selected_facts": {
+            "trade_number": "1",
+            "trade_id": "synthetic-long-1",
+            "symbol": "SYNTH-A",
+            "entry_time": "2026-01-05T14:30:00.000Z",
+            "exit_time": "2026-01-05T14:35:00.000Z",
+            "direction": "long",
+            "position_effect": "close_long",
+            "entry_price": "100",
+            "exit_price": "110",
+            "net_pnl_dollars": "38.6",
+            "is_partial_close": "true",
+            "partial_fraction": "0.4"
+          }
+        },
+        {
+          "csv_line": 3,
+          "header_width": 61,
+          "row_width": 61,
+          "selected_facts": {
+            "trade_number": "2",
+            "trade_id": "synthetic-long-1",
+            "symbol": "SYNTH-A",
+            "entry_time": "2026-01-05T14:30:00.000Z",
+            "exit_time": "2026-01-05T14:36:00.000Z",
+            "direction": "long",
+            "position_effect": "close_long",
+            "entry_price": "100",
+            "exit_price": "110",
+            "net_pnl_dollars": "58.4",
+            "is_partial_close": "false",
+            "partial_fraction": "0"
+          }
+        }
+      ],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file=/tmp/phase10-native-outcomes/partial-final-same-id.csv"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "partial-only",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/partial-only.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "valid_rows",
+        "rowsExamined": 1,
+        "validRows": 1,
+        "invalidRows": 0,
+        "partialRows": 1,
+        "fullRows": 0,
+        "findings": [],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 47,
+      "raw_after_line": 47,
+      "input_line": 46,
+      "input_sha256": "2db6e6bd6f904e78c0a55669dd04fa8994b4c1d966de3dddd7b43d9873db3b24",
+      "input_rows": [
+        {
+          "csv_line": 2,
+          "header_width": 61,
+          "row_width": 61,
+          "selected_facts": {
+            "trade_number": "1",
+            "trade_id": "synthetic-long-1",
+            "symbol": "SYNTH-A",
+            "entry_time": "2026-01-05T14:30:00.000Z",
+            "exit_time": "2026-01-05T14:35:00.000Z",
+            "direction": "long",
+            "position_effect": "close_long",
+            "entry_price": "100",
+            "exit_price": "110",
+            "net_pnl_dollars": "38.6",
+            "is_partial_close": "true",
+            "partial_fraction": "0.4"
+          }
+        }
+      ],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file=/tmp/phase10-native-outcomes/partial-only.csv"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "tier-reason-full-close",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/tier-reason-full-close.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "valid_rows",
+        "rowsExamined": 1,
+        "validRows": 1,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 1,
+        "findings": [],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 49,
+      "raw_after_line": 49,
+      "input_line": 48,
+      "input_sha256": "2747d79a64fd3031a4334ae2bde9c64a32f964cb57452cf8c65342c0668a1093",
+      "input_rows": [
+        {
+          "csv_line": 2,
+          "header_width": 61,
+          "row_width": 61,
+          "selected_facts": {
+            "trade_number": "1",
+            "trade_id": "synthetic-long-1",
+            "symbol": "SYNTH-A",
+            "entry_time": "2026-01-05T14:30:00.000Z",
+            "exit_time": "2026-01-05T14:35:00.000Z",
+            "direction": "long",
+            "position_effect": "close_long",
+            "entry_price": "100",
+            "exit_price": "110",
+            "net_pnl_dollars": "98",
+            "is_partial_close": "false",
+            "partial_fraction": "0"
+          }
+        }
+      ],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file=/tmp/phase10-native-outcomes/tier-reason-full-close.csv"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "zero-pnl-equal-times",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/zero-pnl-equal-times.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "valid_rows",
+        "rowsExamined": 1,
+        "validRows": 1,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 1,
+        "findings": [],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 51,
+      "raw_after_line": 51,
+      "input_line": 50,
+      "input_sha256": "733c3250f04ca0eabb08f89e2f92e38298a8c53daed3cbd488e31b2dd2f04e48",
+      "input_rows": [
+        {
+          "csv_line": 2,
+          "header_width": 61,
+          "row_width": 61,
+          "selected_facts": {
+            "trade_number": "1",
+            "trade_id": "synthetic-long-1",
+            "symbol": "SYNTH-A",
+            "entry_time": "2026-01-05T14:30:00.000Z",
+            "exit_time": "2026-01-05T14:30:00.000Z",
+            "direction": "long",
+            "position_effect": "close_long",
+            "entry_price": "100",
+            "exit_price": "100",
+            "net_pnl_dollars": "0",
+            "is_partial_close": "false",
+            "partial_fraction": "0"
+          }
+        }
+      ],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file=/tmp/phase10-native-outcomes/zero-pnl-equal-times.csv"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "negative-pnl",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/negative-pnl.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "valid_rows",
+        "rowsExamined": 1,
+        "validRows": 1,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 1,
+        "findings": [],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 53,
+      "raw_after_line": 53,
+      "input_line": 52,
+      "input_sha256": "16c8c4f814588cef93bdaad9435a5cf4fa118755e301229a58941a5ab64fe6bb",
+      "input_rows": [
+        {
+          "csv_line": 2,
+          "header_width": 61,
+          "row_width": 61,
+          "selected_facts": {
+            "trade_number": "1",
+            "trade_id": "synthetic-long-1",
+            "symbol": "SYNTH-A",
+            "entry_time": "2026-01-05T14:30:00.000Z",
+            "exit_time": "2026-01-05T14:35:00.000Z",
+            "direction": "long",
+            "position_effect": "close_long",
+            "entry_price": "100",
+            "exit_price": "90",
+            "net_pnl_dollars": "-102",
+            "is_partial_close": "false",
+            "partial_fraction": "0"
+          }
+        }
+      ],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file=/tmp/phase10-native-outcomes/negative-pnl.csv"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "header-only",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 0,
+      "before_invalid_transitions": 0,
+      "before_violations": [],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/header-only.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "no_outcomes",
+        "rowsExamined": 0,
+        "validRows": 0,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 55,
+      "raw_after_line": 55,
+      "input_line": 54,
+      "input_sha256": "393a7ae02c8a5641c4f50561168c1839855ffd39813fe6444c36c4481d51d255",
+      "input_rows": [],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file=/tmp/phase10-native-outcomes/header-only.csv"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "optional-fields-unavailable",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/optional-fields-unavailable.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "valid_rows",
+        "rowsExamined": 1,
+        "validRows": 1,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 1,
+        "findings": [],
+        "unavailableFields": [
+          {
+            "line": 2,
+            "row": 1,
+            "identifiers": {
+              "tradeNumber": "1",
+              "tradeId": null,
+              "symbol": "SYNTH-A",
+              "scopeKey": "backtest:synthetic:fixture-account:equity:SYNTH-A:1m"
+            },
+            "fields": [
+              "trade_id",
+              "closed_order_quantity",
+              "quantity_unit",
+              "partial_fraction"
+            ]
+          }
+        ],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 57,
+      "raw_after_line": 57,
+      "input_line": 56,
+      "input_sha256": "582d1165fd3b3df43b4a0258441706df109507c9003734e2f9316db5b42bba06",
+      "input_rows": [
+        {
+          "csv_line": 2,
+          "header_width": 61,
+          "row_width": 61,
+          "selected_facts": {
+            "trade_number": "1",
+            "trade_id": "",
+            "symbol": "SYNTH-A",
+            "entry_time": "2026-01-05T14:30:00.000Z",
+            "exit_time": "2026-01-05T14:35:00.000Z",
+            "direction": "long",
+            "position_effect": "close_long",
+            "entry_price": "100",
+            "exit_price": "110",
+            "net_pnl_dollars": "98",
+            "is_partial_close": "false",
+            "partial_fraction": ""
+          }
+        }
+      ],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file=/tmp/phase10-native-outcomes/optional-fields-unavailable.csv"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "blank-price",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/blank-price.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "invalid_rows",
+        "rowsExamined": 1,
+        "validRows": 0,
+        "invalidRows": 1,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "line": 2,
+            "row": 1,
+            "identifiers": {
+              "tradeNumber": "1",
+              "tradeId": "synthetic-long-1",
+              "symbol": "SYNTH-A",
+              "scopeKey": "backtest:synthetic:fixture-account:equity:SYNTH-A:1m"
+            },
+            "field": "entry_price",
+            "code": "INVALID_NUMBER",
+            "detail": "Expected a nonblank finite numeric value."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 59,
+      "raw_after_line": 59,
+      "input_line": 58,
+      "input_sha256": "b5f3e064a5bc741f2af56734b13e9e5fcc620fd67af7fa143d448115b3817dd9",
+      "input_rows": [
+        {
+          "csv_line": 2,
+          "header_width": 61,
+          "row_width": 61,
+          "selected_facts": {
+            "trade_number": "1",
+            "trade_id": "synthetic-long-1",
+            "symbol": "SYNTH-A",
+            "entry_time": "2026-01-05T14:30:00.000Z",
+            "exit_time": "2026-01-05T14:35:00.000Z",
+            "direction": "long",
+            "position_effect": "close_long",
+            "entry_price": "",
+            "exit_price": "110",
+            "net_pnl_dollars": "98",
+            "is_partial_close": "false",
+            "partial_fraction": "0"
+          }
+        }
+      ],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file=/tmp/phase10-native-outcomes/blank-price.csv"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "suffix-price",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/suffix-price.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "invalid_rows",
+        "rowsExamined": 1,
+        "validRows": 0,
+        "invalidRows": 1,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "line": 2,
+            "row": 1,
+            "identifiers": {
+              "tradeNumber": "1",
+              "tradeId": "synthetic-long-1",
+              "symbol": "SYNTH-A",
+              "scopeKey": "backtest:synthetic:fixture-account:equity:SYNTH-A:1m"
+            },
+            "field": "exit_price",
+            "code": "INVALID_NUMBER",
+            "detail": "Expected a nonblank finite numeric value."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 61,
+      "raw_after_line": 61,
+      "input_line": 60,
+      "input_sha256": "46d70a481d3b4cef1c46d9b29906cc50e4c00c696a6ad4574e748df7d91ffbe1",
+      "input_rows": [
+        {
+          "csv_line": 2,
+          "header_width": 61,
+          "row_width": 61,
+          "selected_facts": {
+            "trade_number": "1",
+            "trade_id": "synthetic-long-1",
+            "symbol": "SYNTH-A",
+            "entry_time": "2026-01-05T14:30:00.000Z",
+            "exit_time": "2026-01-05T14:35:00.000Z",
+            "direction": "long",
+            "position_effect": "close_long",
+            "entry_price": "100",
+            "exit_price": "110junk",
+            "net_pnl_dollars": "98",
+            "is_partial_close": "false",
+            "partial_fraction": "0"
+          }
+        }
+      ],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file=/tmp/phase10-native-outcomes/suffix-price.csv"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "zero-price",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/zero-price.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "invalid_rows",
+        "rowsExamined": 1,
+        "validRows": 0,
+        "invalidRows": 1,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "line": 2,
+            "row": 1,
+            "identifiers": {
+              "tradeNumber": "1",
+              "tradeId": "synthetic-long-1",
+              "symbol": "SYNTH-A",
+              "scopeKey": "backtest:synthetic:fixture-account:equity:SYNTH-A:1m"
+            },
+            "field": "exit_price",
+            "code": "INVALID_PRICE",
+            "detail": "A priced close requires a positive price."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 63,
+      "raw_after_line": 63,
+      "input_line": 62,
+      "input_sha256": "b46fd946daf95fa4ce82b58bb38bc07736f5ee2f1a0d4c5eb7d4843c47e13ac0",
+      "input_rows": [
+        {
+          "csv_line": 2,
+          "header_width": 61,
+          "row_width": 61,
+          "selected_facts": {
+            "trade_number": "1",
+            "trade_id": "synthetic-long-1",
+            "symbol": "SYNTH-A",
+            "entry_time": "2026-01-05T14:30:00.000Z",
+            "exit_time": "2026-01-05T14:35:00.000Z",
+            "direction": "long",
+            "position_effect": "close_long",
+            "entry_price": "100",
+            "exit_price": "0",
+            "net_pnl_dollars": "98",
+            "is_partial_close": "false",
+            "partial_fraction": "0"
+          }
+        }
+      ],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file=/tmp/phase10-native-outcomes/zero-price.csv"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "infinite-pnl",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/infinite-pnl.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "invalid_rows",
+        "rowsExamined": 1,
+        "validRows": 0,
+        "invalidRows": 1,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "line": 2,
+            "row": 1,
+            "identifiers": {
+              "tradeNumber": "1",
+              "tradeId": "synthetic-long-1",
+              "symbol": "SYNTH-A",
+              "scopeKey": "backtest:synthetic:fixture-account:equity:SYNTH-A:1m"
+            },
+            "field": "net_pnl_dollars",
+            "code": "INVALID_NUMBER",
+            "detail": "Expected a nonblank finite numeric value."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 65,
+      "raw_after_line": 65,
+      "input_line": 64,
+      "input_sha256": "b2f09cc308433a2f2c65078330b70a148315df18ab876120632ed1d2f770164d",
+      "input_rows": [
+        {
+          "csv_line": 2,
+          "header_width": 61,
+          "row_width": 61,
+          "selected_facts": {
+            "trade_number": "1",
+            "trade_id": "synthetic-long-1",
+            "symbol": "SYNTH-A",
+            "entry_time": "2026-01-05T14:30:00.000Z",
+            "exit_time": "2026-01-05T14:35:00.000Z",
+            "direction": "long",
+            "position_effect": "close_long",
+            "entry_price": "100",
+            "exit_price": "110",
+            "net_pnl_dollars": "Infinity",
+            "is_partial_close": "false",
+            "partial_fraction": "0"
+          }
+        }
+      ],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file=/tmp/phase10-native-outcomes/infinite-pnl.csv"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "blank-pnl",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/blank-pnl.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "invalid_rows",
+        "rowsExamined": 1,
+        "validRows": 0,
+        "invalidRows": 1,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "line": 2,
+            "row": 1,
+            "identifiers": {
+              "tradeNumber": "1",
+              "tradeId": "synthetic-long-1",
+              "symbol": "SYNTH-A",
+              "scopeKey": "backtest:synthetic:fixture-account:equity:SYNTH-A:1m"
+            },
+            "field": "net_pnl_dollars",
+            "code": "INVALID_NUMBER",
+            "detail": "Expected a nonblank finite numeric value."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 67,
+      "raw_after_line": 67,
+      "input_line": 66,
+      "input_sha256": "b7a1ef6cdb63fc575215556c74360ab16ffac2ad5ca8005fbc1f83cf7f83bd2a",
+      "input_rows": [
+        {
+          "csv_line": 2,
+          "header_width": 61,
+          "row_width": 61,
+          "selected_facts": {
+            "trade_number": "1",
+            "trade_id": "synthetic-long-1",
+            "symbol": "SYNTH-A",
+            "entry_time": "2026-01-05T14:30:00.000Z",
+            "exit_time": "2026-01-05T14:35:00.000Z",
+            "direction": "long",
+            "position_effect": "close_long",
+            "entry_price": "100",
+            "exit_price": "110",
+            "net_pnl_dollars": "",
+            "is_partial_close": "false",
+            "partial_fraction": "0"
+          }
+        }
+      ],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file=/tmp/phase10-native-outcomes/blank-pnl.csv"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "backward-time",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/backward-time.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "invalid_rows",
+        "rowsExamined": 1,
+        "validRows": 0,
+        "invalidRows": 1,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "line": 2,
+            "row": 1,
+            "identifiers": {
+              "tradeNumber": "1",
+              "tradeId": "synthetic-long-1",
+              "symbol": "SYNTH-A",
+              "scopeKey": "backtest:synthetic:fixture-account:equity:SYNTH-A:1m"
+            },
+            "field": "exit_time",
+            "code": "EXIT_BEFORE_ENTRY",
+            "detail": "The reported exit precedes the reported entry."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 69,
+      "raw_after_line": 69,
+      "input_line": 68,
+      "input_sha256": "0b608fb52668e77851d35148181243f6f740947e2de2991f1f69e8060c18bc4d",
+      "input_rows": [
+        {
+          "csv_line": 2,
+          "header_width": 61,
+          "row_width": 61,
+          "selected_facts": {
+            "trade_number": "1",
+            "trade_id": "synthetic-long-1",
+            "symbol": "SYNTH-A",
+            "entry_time": "2026-01-05T14:30:00.000Z",
+            "exit_time": "2026-01-05T14:29:00.000Z",
+            "direction": "long",
+            "position_effect": "close_long",
+            "entry_price": "100",
+            "exit_price": "110",
+            "net_pnl_dollars": "98",
+            "is_partial_close": "false",
+            "partial_fraction": "0"
+          }
+        }
+      ],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file=/tmp/phase10-native-outcomes/backward-time.csv"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "invalid-calendar-time",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/invalid-calendar-time.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "invalid_rows",
+        "rowsExamined": 1,
+        "validRows": 0,
+        "invalidRows": 1,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "line": 2,
+            "row": 1,
+            "identifiers": {
+              "tradeNumber": "1",
+              "tradeId": "synthetic-long-1",
+              "symbol": "SYNTH-A",
+              "scopeKey": "backtest:synthetic:fixture-account:equity:SYNTH-A:1m"
+            },
+            "field": "entry_time",
+            "code": "INVALID_TIMESTAMP",
+            "detail": "Expected a valid native ISO timestamp."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 71,
+      "raw_after_line": 71,
+      "input_line": 70,
+      "input_sha256": "eb41754656f249f88d9fbad7cecaa6f1f715b9066d85ee46be412762cf18c953",
+      "input_rows": [
+        {
+          "csv_line": 2,
+          "header_width": 61,
+          "row_width": 61,
+          "selected_facts": {
+            "trade_number": "1",
+            "trade_id": "synthetic-long-1",
+            "symbol": "SYNTH-A",
+            "entry_time": "2026-02-30T14:30:00.000Z",
+            "exit_time": "2026-01-05T14:35:00.000Z",
+            "direction": "long",
+            "position_effect": "close_long",
+            "entry_price": "100",
+            "exit_price": "110",
+            "net_pnl_dollars": "98",
+            "is_partial_close": "false",
+            "partial_fraction": "0"
+          }
+        }
+      ],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file=/tmp/phase10-native-outcomes/invalid-calendar-time.csv"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "epoch-time",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/epoch-time.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "invalid_rows",
+        "rowsExamined": 1,
+        "validRows": 0,
+        "invalidRows": 1,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "line": 2,
+            "row": 1,
+            "identifiers": {
+              "tradeNumber": "1",
+              "tradeId": "synthetic-long-1",
+              "symbol": "SYNTH-A",
+              "scopeKey": "backtest:synthetic:fixture-account:equity:SYNTH-A:1m"
+            },
+            "field": "entry_time",
+            "code": "INVALID_TIMESTAMP",
+            "detail": "Expected a valid native ISO timestamp."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 73,
+      "raw_after_line": 73,
+      "input_line": 72,
+      "input_sha256": "7f86c17fbd395d5eb8550c7a6b9475088d3a5316045a045ecbc7ee8572be50fc",
+      "input_rows": [
+        {
+          "csv_line": 2,
+          "header_width": 61,
+          "row_width": 61,
+          "selected_facts": {
+            "trade_number": "1",
+            "trade_id": "synthetic-long-1",
+            "symbol": "SYNTH-A",
+            "entry_time": "1767623400000",
+            "exit_time": "2026-01-05T14:35:00.000Z",
+            "direction": "long",
+            "position_effect": "close_long",
+            "entry_price": "100",
+            "exit_price": "110",
+            "net_pnl_dollars": "98",
+            "is_partial_close": "false",
+            "partial_fraction": "0"
+          }
+        }
+      ],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file=/tmp/phase10-native-outcomes/epoch-time.csv"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "direction-effect-mismatch",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/direction-effect-mismatch.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "invalid_rows",
+        "rowsExamined": 1,
+        "validRows": 0,
+        "invalidRows": 1,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "line": 2,
+            "row": 1,
+            "identifiers": {
+              "tradeNumber": "1",
+              "tradeId": "synthetic-long-1",
+              "symbol": "SYNTH-A",
+              "scopeKey": "backtest:synthetic:fixture-account:equity:SYNTH-A:1m"
+            },
+            "field": "position_effect",
+            "code": "DIRECTION_EFFECT_MISMATCH",
+            "detail": "Position effect must match the explicit closed-position direction."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 75,
+      "raw_after_line": 75,
+      "input_line": 74,
+      "input_sha256": "3c7062c119d35f39ad43f5001661380c07119d61f718f02ce29e06d10242bfd4",
+      "input_rows": [
+        {
+          "csv_line": 2,
+          "header_width": 61,
+          "row_width": 61,
+          "selected_facts": {
+            "trade_number": "1",
+            "trade_id": "synthetic-long-1",
+            "symbol": "SYNTH-A",
+            "entry_time": "2026-01-05T14:30:00.000Z",
+            "exit_time": "2026-01-05T14:35:00.000Z",
+            "direction": "long",
+            "position_effect": "close_short",
+            "entry_price": "100",
+            "exit_price": "110",
+            "net_pnl_dollars": "98",
+            "is_partial_close": "false",
+            "partial_fraction": "0"
+          }
+        }
+      ],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file=/tmp/phase10-native-outcomes/direction-effect-mismatch.csv"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "unknown-direction",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 0,
+      "before_invalid_transitions": 0,
+      "before_violations": [],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/unknown-direction.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "invalid_rows",
+        "rowsExamined": 1,
+        "validRows": 0,
+        "invalidRows": 1,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "line": 2,
+            "row": 1,
+            "identifiers": {
+              "tradeNumber": "1",
+              "tradeId": "synthetic-long-1",
+              "symbol": "SYNTH-A",
+              "scopeKey": "backtest:synthetic:fixture-account:equity:SYNTH-A:1m"
+            },
+            "field": "direction",
+            "code": "INVALID_DIRECTION",
+            "detail": "Expected the closed-position direction long or short."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 77,
+      "raw_after_line": 77,
+      "input_line": 76,
+      "input_sha256": "e7809f46f287b2b297ac98bebe9367ab5d498f0185faf050576c1088e4345b0b",
+      "input_rows": [
+        {
+          "csv_line": 2,
+          "header_width": 61,
+          "row_width": 61,
+          "selected_facts": {
+            "trade_number": "1",
+            "trade_id": "synthetic-long-1",
+            "symbol": "SYNTH-A",
+            "entry_time": "2026-01-05T14:30:00.000Z",
+            "exit_time": "2026-01-05T14:35:00.000Z",
+            "direction": "unknown",
+            "position_effect": "close_long",
+            "entry_price": "100",
+            "exit_price": "110",
+            "net_pnl_dollars": "98",
+            "is_partial_close": "false",
+            "partial_fraction": "0"
+          }
+        }
+      ],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file=/tmp/phase10-native-outcomes/unknown-direction.csv"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "invalid-partial",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/invalid-partial.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "invalid_rows",
+        "rowsExamined": 1,
+        "validRows": 0,
+        "invalidRows": 1,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "line": 2,
+            "row": 1,
+            "identifiers": {
+              "tradeNumber": "1",
+              "tradeId": "synthetic-long-1",
+              "symbol": "SYNTH-A",
+              "scopeKey": "backtest:synthetic:fixture-account:equity:SYNTH-A:1m"
+            },
+            "field": "is_partial_close",
+            "code": "INVALID_PARTIAL_FLAG",
+            "detail": "Expected the native literal true or false."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 79,
+      "raw_after_line": 79,
+      "input_line": 78,
+      "input_sha256": "734280a6b15fc72044aa760eae684036b70fe0670390926cc98bb6163e2a7cba",
+      "input_rows": [
+        {
+          "csv_line": 2,
+          "header_width": 61,
+          "row_width": 61,
+          "selected_facts": {
+            "trade_number": "1",
+            "trade_id": "synthetic-long-1",
+            "symbol": "SYNTH-A",
+            "entry_time": "2026-01-05T14:30:00.000Z",
+            "exit_time": "2026-01-05T14:35:00.000Z",
+            "direction": "long",
+            "position_effect": "close_long",
+            "entry_price": "100",
+            "exit_price": "110",
+            "net_pnl_dollars": "98",
+            "is_partial_close": "FALSE",
+            "partial_fraction": "0"
+          }
+        }
+      ],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file=/tmp/phase10-native-outcomes/invalid-partial.csv"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "invalid-row-number",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/invalid-row-number.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "invalid_rows",
+        "rowsExamined": 1,
+        "validRows": 0,
+        "invalidRows": 1,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "line": 2,
+            "row": 1,
+            "identifiers": {
+              "tradeNumber": "0",
+              "tradeId": "synthetic-long-1",
+              "symbol": "SYNTH-A",
+              "scopeKey": "backtest:synthetic:fixture-account:equity:SYNTH-A:1m"
+            },
+            "field": "trade_number",
+            "code": "INVALID_ROW_NUMBER",
+            "detail": "Expected a positive integer row number."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 81,
+      "raw_after_line": 81,
+      "input_line": 80,
+      "input_sha256": "a28b9d85d13611f3df3d7ebe2429941dcb473f452a0a66967762d9d676f47f5f",
+      "input_rows": [
+        {
+          "csv_line": 2,
+          "header_width": 61,
+          "row_width": 61,
+          "selected_facts": {
+            "trade_number": "0",
+            "trade_id": "synthetic-long-1",
+            "symbol": "SYNTH-A",
+            "entry_time": "2026-01-05T14:30:00.000Z",
+            "exit_time": "2026-01-05T14:35:00.000Z",
+            "direction": "long",
+            "position_effect": "close_long",
+            "entry_price": "100",
+            "exit_price": "110",
+            "net_pnl_dollars": "98",
+            "is_partial_close": "false",
+            "partial_fraction": "0"
+          }
+        }
+      ],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file=/tmp/phase10-native-outcomes/invalid-row-number.csv"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "empty",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 0,
+      "before_invalid_transitions": 0,
+      "before_violations": [],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/empty.csv",
+        "explicitFile": true,
+        "format": null,
+        "inputStatus": "invalid",
+        "status": "invalid_input",
+        "rowsExamined": 0,
+        "validRows": 0,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "code": "EMPTY_INPUT",
+            "line": 1,
+            "detail": "No native CSV header is present."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 83,
+      "raw_after_line": 83,
+      "input_line": 82,
+      "input_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "input_rows": [],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file=/tmp/phase10-native-outcomes/empty.csv"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "event-log-unsupported",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/event-log-unsupported.csv",
+        "explicitFile": true,
+        "format": null,
+        "inputStatus": "invalid",
+        "status": "invalid_input",
+        "rowsExamined": 0,
+        "validRows": 0,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "code": "UNSUPPORTED_SCHEMA",
+            "line": 1,
+            "missingColumns": [
+              "trade_number",
+              "entry_time",
+              "exit_time",
+              "direction",
+              "position_effect",
+              "entry_price",
+              "exit_price",
+              "net_pnl_dollars",
+              "is_partial_close"
+            ],
+            "detail": "Required native close-outcome columns are absent; event logs are not supported."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 85,
+      "raw_after_line": 85,
+      "input_line": 84,
+      "input_sha256": "eaec163fcb8f2010d2004f5660c5b941559479a45bc5d99a5b597b3b9760c35b",
+      "input_rows": [
+        {
+          "csv_line": 2,
+          "header_width": 3,
+          "row_width": 3,
+          "selected_facts": {}
+        }
+      ],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file=/tmp/phase10-native-outcomes/event-log-unsupported.csv"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "missing-native-column",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/missing-native-column.csv",
+        "explicitFile": true,
+        "format": null,
+        "inputStatus": "invalid",
+        "status": "invalid_input",
+        "rowsExamined": 0,
+        "validRows": 0,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "code": "UNSUPPORTED_SCHEMA",
+            "line": 1,
+            "missingColumns": [
+              "entry_time"
+            ],
+            "detail": "Required native close-outcome columns are absent; event logs are not supported."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 87,
+      "raw_after_line": 87,
+      "input_line": 86,
+      "input_sha256": "8a71a6d93b6abfb0144f7e1e988b41b98cb783a15a21896f9a87737e41f52fa8",
+      "input_rows": [
+        {
+          "csv_line": 2,
+          "header_width": 61,
+          "row_width": 61,
+          "selected_facts": {
+            "trade_number": "1",
+            "trade_id": "synthetic-long-1",
+            "symbol": "SYNTH-A",
+            "exit_time": "2026-01-05T14:35:00.000Z",
+            "direction": "long",
+            "position_effect": "close_long",
+            "entry_price": "100",
+            "exit_price": "110",
+            "net_pnl_dollars": "98",
+            "is_partial_close": "false",
+            "partial_fraction": "0"
+          }
+        }
+      ],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file=/tmp/phase10-native-outcomes/missing-native-column.csv"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "duplicate-header",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/duplicate-header.csv",
+        "explicitFile": true,
+        "format": null,
+        "inputStatus": "invalid",
+        "status": "invalid_input",
+        "rowsExamined": 0,
+        "validRows": 0,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "code": "INVALID_HEADER",
+            "line": 1,
+            "detail": "CSV header names must be nonempty and unique."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 89,
+      "raw_after_line": 89,
+      "input_line": 88,
+      "input_sha256": "3bd05d0ebc2afa7a0bc60599bba06af5a383b95e91af6556414b227e8f82cad0",
+      "input_rows": [
+        {
+          "csv_line": 2,
+          "header_width": 61,
+          "row_width": 61,
+          "selected_facts": {
+            "trade_number": "1",
+            "symbol": "SYNTH-A",
+            "entry_time": "2026-01-05T14:30:00.000Z",
+            "exit_time": "2026-01-05T14:35:00.000Z",
+            "direction": "long",
+            "position_effect": "close_long",
+            "entry_price": "100",
+            "exit_price": "110",
+            "net_pnl_dollars": "98",
+            "is_partial_close": "false",
+            "partial_fraction": "0"
+          }
+        }
+      ],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file=/tmp/phase10-native-outcomes/duplicate-header.csv"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "empty-header",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/empty-header.csv",
+        "explicitFile": true,
+        "format": null,
+        "inputStatus": "invalid",
+        "status": "invalid_input",
+        "rowsExamined": 0,
+        "validRows": 0,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "code": "INVALID_HEADER",
+            "line": 1,
+            "detail": "CSV header names must be nonempty and unique."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 91,
+      "raw_after_line": 91,
+      "input_line": 90,
+      "input_sha256": "613bbe9111559e3010237fd9278598ddb46660e852eb21e3479c093be1a66f07",
+      "input_rows": [
+        {
+          "csv_line": 2,
+          "header_width": 61,
+          "row_width": 61,
+          "selected_facts": {
+            "trade_number": "1",
+            "symbol": "SYNTH-A",
+            "entry_time": "2026-01-05T14:30:00.000Z",
+            "exit_time": "2026-01-05T14:35:00.000Z",
+            "direction": "long",
+            "position_effect": "close_long",
+            "entry_price": "100",
+            "exit_price": "110",
+            "net_pnl_dollars": "98",
+            "is_partial_close": "false",
+            "partial_fraction": "0"
+          }
+        }
+      ],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file=/tmp/phase10-native-outcomes/empty-header.csv"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "row-width-mismatch",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/row-width-mismatch.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "invalid_rows",
+        "rowsExamined": 1,
+        "validRows": 0,
+        "invalidRows": 1,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "line": 2,
+            "row": 1,
+            "code": "ROW_WIDTH_MISMATCH",
+            "detail": "Expected 61 fields; received 62."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 93,
+      "raw_after_line": 93,
+      "input_line": 92,
+      "input_sha256": "bf6cd62268ae246db00b60c0ebe07f3dfa366912c99e9496700b95a1f7db6f4b",
+      "input_rows": [
+        {
+          "csv_line": 2,
+          "header_width": 61,
+          "row_width": 62,
+          "selected_facts": {
+            "trade_number": "1",
+            "trade_id": "synthetic-long-1",
+            "symbol": "SYNTH-A",
+            "entry_time": "2026-01-05T14:30:00.000Z",
+            "exit_time": "2026-01-05T14:35:00.000Z",
+            "direction": "long",
+            "position_effect": "close_long",
+            "entry_price": "100",
+            "exit_price": "110",
+            "net_pnl_dollars": "98",
+            "is_partial_close": "false",
+            "partial_fraction": "0"
+          }
+        }
+      ],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file=/tmp/phase10-native-outcomes/row-width-mismatch.csv"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "valid-after-malformed-row",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 4,
+      "before_invalid_transitions": 2,
+      "before_violations": [
+        "DOUBLE_ENTRY",
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/valid-after-malformed-row.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "invalid_rows",
+        "rowsExamined": 2,
+        "validRows": 1,
+        "invalidRows": 1,
+        "partialRows": 0,
+        "fullRows": 1,
+        "findings": [
+          {
+            "line": 2,
+            "row": 1,
+            "code": "ROW_WIDTH_MISMATCH",
+            "detail": "Expected 61 fields; received 62."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 95,
+      "raw_after_line": 95,
+      "input_line": 94,
+      "input_sha256": "676ff354eb6d4e96fb0875421969618fcf88c31ce5e854c66614cd4500b4767c",
+      "input_rows": [
+        {
+          "csv_line": 2,
+          "header_width": 61,
+          "row_width": 62,
+          "selected_facts": {
+            "trade_number": "1",
+            "trade_id": "synthetic-long-1",
+            "symbol": "SYNTH-A",
+            "entry_time": "2026-01-05T14:30:00.000Z",
+            "exit_time": "2026-01-05T14:35:00.000Z",
+            "direction": "long",
+            "position_effect": "close_long",
+            "entry_price": "100",
+            "exit_price": "110",
+            "net_pnl_dollars": "98",
+            "is_partial_close": "false",
+            "partial_fraction": "0"
+          }
+        },
+        {
+          "csv_line": 3,
+          "header_width": 61,
+          "row_width": 61,
+          "selected_facts": {
+            "trade_number": "1",
+            "trade_id": "synthetic-long-1",
+            "symbol": "SYNTH-A",
+            "entry_time": "2026-01-05T14:30:00.000Z",
+            "exit_time": "2026-01-05T14:35:00.000Z",
+            "direction": "long",
+            "position_effect": "close_long",
+            "entry_price": "100",
+            "exit_price": "110",
+            "net_pnl_dollars": "98",
+            "is_partial_close": "false",
+            "partial_fraction": "0"
+          }
+        }
+      ],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file=/tmp/phase10-native-outcomes/valid-after-malformed-row.csv"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "space-form=name",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 0,
+      "before_invalid_transitions": 0,
+      "before_violations": [],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/space-form=name.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "valid_rows",
+        "rowsExamined": 1,
+        "validRows": 1,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 1,
+        "findings": [],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 97,
+      "raw_after_line": 97,
+      "input_line": 96,
+      "input_sha256": "31fff39af0ded8ddcbd0e84e76948f5bb07d7c1449fd1cae3ebe6eb248421868",
+      "input_rows": [
+        {
+          "csv_line": 2,
+          "header_width": 61,
+          "row_width": 61,
+          "selected_facts": {
+            "trade_number": "1",
+            "trade_id": "synthetic-long-1",
+            "symbol": "SYNTH-A",
+            "entry_time": "2026-01-05T14:30:00.000Z",
+            "exit_time": "2026-01-05T14:35:00.000Z",
+            "direction": "long",
+            "position_effect": "close_long",
+            "entry_price": "100",
+            "exit_price": "110",
+            "net_pnl_dollars": "98",
+            "is_partial_close": "false",
+            "partial_fraction": "0"
+          }
+        }
+      ],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file",
+        "/tmp/phase10-native-outcomes/space-form=name.csv"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "equals-form=name",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 0,
+      "before_invalid_transitions": 0,
+      "before_violations": [],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/equals-form=name.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "valid_rows",
+        "rowsExamined": 1,
+        "validRows": 1,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 1,
+        "findings": [],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 99,
+      "raw_after_line": 99,
+      "input_line": 98,
+      "input_sha256": "31fff39af0ded8ddcbd0e84e76948f5bb07d7c1449fd1cae3ebe6eb248421868",
+      "input_rows": [
+        {
+          "csv_line": 2,
+          "header_width": 61,
+          "row_width": 61,
+          "selected_facts": {
+            "trade_number": "1",
+            "trade_id": "synthetic-long-1",
+            "symbol": "SYNTH-A",
+            "entry_time": "2026-01-05T14:30:00.000Z",
+            "exit_time": "2026-01-05T14:35:00.000Z",
+            "direction": "long",
+            "position_effect": "close_long",
+            "entry_price": "100",
+            "exit_price": "110",
+            "net_pnl_dollars": "98",
+            "is_partial_close": "false",
+            "partial_fraction": "0"
+          }
+        }
+      ],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file=/tmp/phase10-native-outcomes/equals-form=name.csv"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "crlf-terminal-newline",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/crlf-terminal-newline.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "valid_rows",
+        "rowsExamined": 1,
+        "validRows": 1,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 1,
+        "findings": [],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 101,
+      "raw_after_line": 101,
+      "input_line": 100,
+      "input_sha256": "2eeb5d888025104ae95c29460e52dee7b944c1885af0fa27b257b60fb7d595da",
+      "input_rows": [
+        {
+          "csv_line": 2,
+          "header_width": 61,
+          "row_width": 61,
+          "selected_facts": {
+            "trade_number": "1",
+            "trade_id": "synthetic-long-1",
+            "symbol": "SYNTH-A",
+            "entry_time": "2026-01-05T14:30:00.000Z",
+            "exit_time": "2026-01-05T14:35:00.000Z",
+            "direction": "long",
+            "position_effect": "close_long",
+            "entry_price": "100",
+            "exit_price": "110",
+            "net_pnl_dollars": "98",
+            "is_partial_close": "false",
+            "partial_fraction": "0"
+          }
+        }
+      ],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file=/tmp/phase10-native-outcomes/crlf-terminal-newline.csv"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "explicit-missing",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 0,
+      "before_invalid_transitions": 0,
+      "before_violations": [],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/absent.csv",
+        "explicitFile": true,
+        "format": null,
+        "inputStatus": "missing",
+        "status": "invalid_input",
+        "rowsExamined": 0,
+        "validRows": 0,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "code": "INPUT_NOT_FOUND",
+            "detail": "ENOENT: no such file or directory, open '/tmp/phase10-native-outcomes/absent.csv'"
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 103,
+      "raw_after_line": 103,
+      "input_line": 102,
+      "input_sha256": null,
+      "input_rows": [],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file",
+        "/tmp/phase10-native-outcomes/absent.csv"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "input-directory",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 941,
+      "after_stderr_bytes": 0,
+      "before_total_events": null,
+      "before_invalid_transitions": null,
+      "before_violations": null,
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes",
+        "explicitFile": true,
+        "format": null,
+        "inputStatus": "unreadable",
+        "status": "invalid_input",
+        "rowsExamined": 0,
+        "validRows": 0,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "code": "INPUT_READ_ERROR",
+            "detail": "EISDIR: illegal operation on a directory, read"
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 105,
+      "raw_after_line": 105,
+      "input_line": 104,
+      "input_sha256": null,
+      "input_rows": [],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file=/tmp/phase10-native-outcomes"
+      ],
+      "before_stderr": "node:fs:440\n    return binding.readFileUtf8(path, stringToFlags(options.flag));\n                   ^\n\nError: EISDIR: illegal operation on a directory, read\n    at Object.readFileSync (node:fs:440:20)\n    at parseCSV (/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js:108:22)\n    at main (/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js:490:20)\n    at Object.<anonymous> (/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js:501:1)\n    at Module._compile (node:internal/modules/cjs/loader:1705:14)\n    at Module._extensions..js (node:internal/modules/cjs/loader:1838:10)\n    at Module.load (node:internal/modules/cjs/loader:1441:32)\n    at Module._load (node:internal/modules/cjs/loader:1263:12)\n    at TracingChannel.traceSync (node:diagnostics_channel:328:14)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24) {\n  errno: -21,\n  code: 'EISDIR',\n  syscall: 'read'\n}\n\nNode.js v22.22.1\n"
+    },
+    {
+      "case": "empty-file-value-with-default",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 0,
+      "before_invalid_transitions": 0,
+      "before_violations": [],
+      "after_outcome_result": {
+        "file": null,
+        "explicitFile": true,
+        "format": null,
+        "inputStatus": "invalid",
+        "status": "invalid_input",
+        "rowsExamined": 0,
+        "validRows": 0,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "code": "INVALID_FILE_ARGUMENT",
+            "detail": "Supply one nonempty --file path or --file=path."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 107,
+      "raw_after_line": 107,
+      "input_line": 106,
+      "input_sha256": null,
+      "input_rows": [],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file="
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "missing-file-value-with-default",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": null,
+        "explicitFile": true,
+        "format": null,
+        "inputStatus": "invalid",
+        "status": "invalid_input",
+        "rowsExamined": 0,
+        "validRows": 0,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "code": "INVALID_FILE_ARGUMENT",
+            "detail": "Supply one nonempty --file path or --file=path."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 109,
+      "raw_after_line": 109,
+      "input_line": 108,
+      "input_sha256": null,
+      "input_rows": [],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "duplicate-file-argument",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": null,
+        "explicitFile": true,
+        "format": null,
+        "inputStatus": "invalid",
+        "status": "invalid_input",
+        "rowsExamined": 0,
+        "validRows": 0,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "code": "INVALID_FILE_ARGUMENT",
+            "detail": "Supply one nonempty --file path or --file=path."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      },
+      "raw_before_line": 111,
+      "raw_after_line": 111,
+      "input_line": 110,
+      "input_sha256": null,
+      "input_rows": [],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--json",
+        "--file=/tmp/phase10-native-outcomes/long.csv",
+        "--file=/tmp/phase10-native-outcomes/short.csv"
+      ],
+      "before_stderr": null
+    },
+    {
+      "case": "text-long",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": null,
+      "before_invalid_transitions": null,
+      "before_violations": null,
+      "after_outcome_result": null,
+      "raw_before_line": 112,
+      "raw_after_line": 112,
+      "input_line": null,
+      "input_sha256": null,
+      "input_rows": [],
+      "executable": "/usr/bin/node",
+      "argv": [
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+        "--file",
+        "/tmp/phase10-native-outcomes/long.csv"
+      ],
+      "before_stderr": null
+    }
+  ],
+  "text_children": {
+    "baseline-01": {
+      "line": 112,
+      "value": {
+        "name": "text-long",
+        "executable": "/usr/bin/node",
+        "argv": [
+          "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+          "--file",
+          "/tmp/phase10-native-outcomes/long.csv"
+        ],
+        "stdout": "  \ud83d\udcc1 Loading trades from: backtest-trades.csv\n  \ud83d\udcca Found 1 trades\n\n\n\u2554\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2557\n\u2551  OGZPrime Phase 10: STATE MACHINE VALIDATOR                 \u2551\n\u2551  \"Every state change must be legal\"                         \u2551\n\u2551  2026-12-01T20:14:17.484Z                                     \u2551\n\u255a\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u255d\n\n\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\n  TRADE LOG STATE MACHINE ANALYSIS\n\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\n\n  Total state transitions: 2\n  \u2705 Valid:   2\n  \u274c Invalid: 1\n\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n  STATE VIOLATIONS:\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\n  \ud83d\udfe0 Trade #1: IN_POSITION \u2192 END (SESSION_END)\n     Type: DANGLING_POSITION\n     Session ended in state IN_POSITION (positionSize=0) \u2014 position may not have been closed\n\n\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\n  CODE STATE GUARDS ANALYSIS\n\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\n\n  \ud83d\udd34 MISSING_GUARD: BUY action has no position check \u2014 could double-enter\n     \ud83d\udca1 FIX: Add: if (stateManager.get(\"position\") > 0) return; before BUY execution\n\n  \ud83d\udd34 MISSING_GUARD: SELL action has no position check \u2014 could sell nothing\n     \ud83d\udca1 FIX: Add: if (stateManager.get(\"position\") === 0) return; before SELL execution\n\n  \ud83d\udfe0 MISSING_STATE: No cooldown mechanism found \u2014 could rapid-fire trades after exit\n     \ud83d\udca1 FIX: Add cooldown timer: no new entry for N candles after exit\n\n  \ud83d\udfe0 MISSING_GUARD: closePosition() may not verify position exists before closing\n     \ud83d\udca1 FIX: Add position existence check at top of closePosition()\n\n\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\n  SUMMARY\n\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\n  State transitions:  2\n  Valid:              2\n  Invalid:            1\n  Code guard issues:  4\n  Verdict:            \ud83d\udd34 STATE VIOLATIONS FOUND\n\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\n\n  \ud83d\udcc4 Report saved: /opt/ogzprime/OGZPMLV2/logs/phase10-statemachine-2026-12-01.json\n\n",
+        "stderr": "",
+        "status": 1,
+        "signal": null,
+        "error": null
+      }
+    },
+    "candidate-01": {
+      "line": 112,
+      "value": {
+        "name": "text-long",
+        "executable": "/usr/bin/node",
+        "argv": [
+          "/opt/ogzprime/OGZPMLV2/ogz-meta/pipeline-phase10-statemachine.js",
+          "--file",
+          "/tmp/phase10-native-outcomes/long.csv"
+        ],
+        "stdout": "\nOGZPrime Phase 10: NATIVE CLOSE-OUTCOME VALIDATION\nInput: /tmp/phase10-native-outcomes/long.csv (available)\nOutcome validation: valid_rows\nRows examined: 1; valid: 1; invalid: 0\nValid close rows: 0 partial; 1 full\nHistory and execution properties not verified: entry_fill_exit_history, final_position_state, one_position_per_ticker, recorder_completeness, subsequent_state_mutation, quantity_reconciliation, fee_and_pnl_correctness\n\nLegacy static heuristic: 4 finding(s)\nRegex proximity findings do not prove reachable execution behavior or authorize the suggested policy changes.\n  CRITICAL MISSING_GUARD: BUY action has no position check \u2014 could double-enter\n  Unverified legacy suggestion: Add: if (stateManager.get(\"position\") > 0) return; before BUY execution\n  CRITICAL MISSING_GUARD: SELL action has no position check \u2014 could sell nothing\n  Unverified legacy suggestion: Add: if (stateManager.get(\"position\") === 0) return; before SELL execution\n  HIGH MISSING_STATE: No cooldown mechanism found \u2014 could rapid-fire trades after exit\n  Unverified legacy suggestion: Add cooldown timer: no new entry for N candles after exit\n  HIGH MISSING_GUARD: closePosition() may not verify position exists before closing\n  Unverified legacy suggestion: Add position existence check at top of closePosition()\nReport saved: /opt/ogzprime/OGZPMLV2/logs/phase10-statemachine-2026-12-01.json\n\n",
+        "stderr": "",
+        "status": 1,
+        "signal": null,
+        "error": null
+      }
+    }
+  }
+}

@@ -1,0 +1,1863 @@
+{
+  "recorded_utc": "2026-12-01T20:19:36.604863+00:00",
+  "HEAD_at_completion": "e5b228d5f824c8f7a83c2f9148e946251c379bc2",
+  "branch": "codex/archive-legacy-env",
+  "staged_path_count_at_completion": 6,
+  "tracked_dirty_path_count_at_completion": 24,
+  "phase10_scoped_status": "M ogz-meta/pipeline-phase10-statemachine.js",
+  "attempts": [
+    {
+      "name": "baseline-01",
+      "receipt": "runs/baseline-01/receipt.json",
+      "harness_exit": 0,
+      "fixture_result": {
+        "stage": "baseline",
+        "jsonCases": 39,
+        "textCases": 1,
+        "failures": [],
+        "staticCodeIssues": null
+      }
+    },
+    {
+      "name": "candidate-01",
+      "receipt": "runs/candidate-01/receipt.json",
+      "harness_exit": 0,
+      "fixture_result": {
+        "stage": "candidate",
+        "jsonCases": 39,
+        "textCases": 1,
+        "failures": [],
+        "staticCodeIssues": [
+          {
+            "type": "MISSING_GUARD",
+            "severity": "CRITICAL",
+            "detail": "BUY action has no position check \u2014 could double-enter",
+            "fix": "Add: if (stateManager.get(\"position\") > 0) return; before BUY execution"
+          },
+          {
+            "type": "MISSING_GUARD",
+            "severity": "CRITICAL",
+            "detail": "SELL action has no position check \u2014 could sell nothing",
+            "fix": "Add: if (stateManager.get(\"position\") === 0) return; before SELL execution"
+          },
+          {
+            "type": "MISSING_STATE",
+            "severity": "HIGH",
+            "detail": "No cooldown mechanism found \u2014 could rapid-fire trades after exit",
+            "fix": "Add cooldown timer: no new entry for N candles after exit"
+          },
+          {
+            "type": "MISSING_GUARD",
+            "severity": "HIGH",
+            "detail": "closePosition() may not verify position exists before closing",
+            "fix": "Add position existence check at top of closePosition()"
+          }
+        ]
+      }
+    }
+  ],
+  "baseline_snapshot": {
+    "stage": "baseline",
+    "node": "v22.22.1",
+    "dependencies": [
+      {
+        "path": "core/AtomicWrite.js",
+        "sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924"
+      },
+      {
+        "path": "core/BacktestRecorder.js",
+        "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87"
+      },
+      {
+        "path": "core/PositionEffect.js",
+        "sha256": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0"
+      },
+      {
+        "path": "foundation/ConfigLoader.js",
+        "sha256": "9b6c17b32d32b958b1832704fb96788e471d9f8e1aa9ddb60493fc51048f50eb"
+      },
+      {
+        "path": "node_modules/dotenv/lib/main.js",
+        "sha256": "3381601545980775b6ecd2bf078ce369a3b24316e10a3182ab78811f01dc83b5"
+      },
+      {
+        "path": "node_modules/dotenv/package.json",
+        "sha256": "922be338d27d6b0b3a238f8da99daeb1f42ef972e71b4568d5104bbef661f5f5"
+      },
+      {
+        "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-phase10-contract/implementation/fixtures/native-outcomes.cjs",
+        "sha256": "5494dbdf73d7e7e5b48bc85a4044d20f15869469970a56f829898744c2a3e669"
+      },
+      {
+        "path": "ogz-meta/pipeline-phase10-statemachine.js",
+        "sha256": "9a2a51c9f2f473c406534eb340dee598f61372144ea1607dbbe40d72f9cd4fa0"
+      },
+      {
+        "path": "run-empire-v2.js",
+        "sha256": "072d35c049fc3282aa29fd11a330a81bbdf30de9fa84138a48de781643025ac9"
+      },
+      {
+        "path": "scripts/test-isolated.py",
+        "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+      },
+      {
+        "path": "test/helpers/require-isolation.cjs",
+        "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee"
+      }
+    ]
+  },
+  "candidate_snapshot": {
+    "stage": "candidate",
+    "node": "v22.22.1",
+    "dependencies": [
+      {
+        "path": "core/AtomicWrite.js",
+        "sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924"
+      },
+      {
+        "path": "core/BacktestRecorder.js",
+        "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87"
+      },
+      {
+        "path": "core/PositionEffect.js",
+        "sha256": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0"
+      },
+      {
+        "path": "foundation/ConfigLoader.js",
+        "sha256": "9b6c17b32d32b958b1832704fb96788e471d9f8e1aa9ddb60493fc51048f50eb"
+      },
+      {
+        "path": "node_modules/dotenv/lib/main.js",
+        "sha256": "3381601545980775b6ecd2bf078ce369a3b24316e10a3182ab78811f01dc83b5"
+      },
+      {
+        "path": "node_modules/dotenv/package.json",
+        "sha256": "922be338d27d6b0b3a238f8da99daeb1f42ef972e71b4568d5104bbef661f5f5"
+      },
+      {
+        "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-phase10-contract/implementation/fixtures/native-outcomes.cjs",
+        "sha256": "5494dbdf73d7e7e5b48bc85a4044d20f15869469970a56f829898744c2a3e669"
+      },
+      {
+        "path": "ogz-meta/pipeline-phase10-statemachine.js",
+        "sha256": "2c47c7c5254f91c8a8b8ce2cddbb9168bafe2a5b68957e137b78f3af15625936"
+      },
+      {
+        "path": "run-empire-v2.js",
+        "sha256": "072d35c049fc3282aa29fd11a330a81bbdf30de9fa84138a48de781643025ac9"
+      },
+      {
+        "path": "scripts/test-isolated.py",
+        "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+      },
+      {
+        "path": "test/helpers/require-isolation.cjs",
+        "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee"
+      }
+    ]
+  },
+  "changed_snapshot_dependencies": [
+    "ogz-meta/pipeline-phase10-statemachine.js"
+  ],
+  "unchanged_snapshot_dependency_count": 10,
+  "identical_input_records": 39,
+  "cli_children_per_attempt": 40,
+  "static_scanner_byte_identical": true,
+  "static_scanner_block_sha256": "b52f60342453e36488e85fe7f099983b3fc5722c092452e99bb604b5603d40d8",
+  "static_findings_unchanged": [
+    {
+      "type": "MISSING_GUARD",
+      "severity": "CRITICAL",
+      "detail": "BUY action has no position check \u2014 could double-enter",
+      "fix": "Add: if (stateManager.get(\"position\") > 0) return; before BUY execution"
+    },
+    {
+      "type": "MISSING_GUARD",
+      "severity": "CRITICAL",
+      "detail": "SELL action has no position check \u2014 could sell nothing",
+      "fix": "Add: if (stateManager.get(\"position\") === 0) return; before SELL execution"
+    },
+    {
+      "type": "MISSING_STATE",
+      "severity": "HIGH",
+      "detail": "No cooldown mechanism found \u2014 could rapid-fire trades after exit",
+      "fix": "Add cooldown timer: no new entry for N candles after exit"
+    },
+    {
+      "type": "MISSING_GUARD",
+      "severity": "HIGH",
+      "detail": "closePosition() may not verify position exists before closing",
+      "fix": "Add position existence check at top of closePosition()"
+    }
+  ],
+  "candidate_snapshot_vs_current_drift": [
+    {
+      "path": "run-empire-v2.js",
+      "snapshot": "072d35c049fc3282aa29fd11a330a81bbdf30de9fa84138a48de781643025ac9",
+      "current": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e"
+    }
+  ],
+  "scoped_diff_check_exit": 0,
+  "case_comparison": [
+    {
+      "case": "default-absent",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 0,
+      "before_invalid_transitions": 0,
+      "before_violations": [],
+      "after_outcome_result": {
+        "file": "/opt/ogzprime/OGZPMLV2/backtest-trades.csv",
+        "explicitFile": false,
+        "format": null,
+        "inputStatus": "missing",
+        "status": "not_performed",
+        "rowsExamined": 0,
+        "validRows": 0,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "long",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/long.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "valid_rows",
+        "rowsExamined": 1,
+        "validRows": 1,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 1,
+        "findings": [],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "two-longs",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 4,
+      "before_invalid_transitions": 2,
+      "before_violations": [
+        "DOUBLE_ENTRY",
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/two-longs.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "valid_rows",
+        "rowsExamined": 2,
+        "validRows": 2,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 2,
+        "findings": [],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "short",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 3,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "SELL_NOTHING"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/short.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "valid_rows",
+        "rowsExamined": 1,
+        "validRows": 1,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 1,
+        "findings": [],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "mixed-directions",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 5,
+      "before_invalid_transitions": 0,
+      "before_violations": [],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/mixed-directions.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "valid_rows",
+        "rowsExamined": 2,
+        "validRows": 2,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 2,
+        "findings": [],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "partial-final-same-id",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 4,
+      "before_invalid_transitions": 2,
+      "before_violations": [
+        "DOUBLE_ENTRY",
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/partial-final-same-id.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "valid_rows",
+        "rowsExamined": 2,
+        "validRows": 2,
+        "invalidRows": 0,
+        "partialRows": 1,
+        "fullRows": 1,
+        "findings": [],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "partial-only",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/partial-only.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "valid_rows",
+        "rowsExamined": 1,
+        "validRows": 1,
+        "invalidRows": 0,
+        "partialRows": 1,
+        "fullRows": 0,
+        "findings": [],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "tier-reason-full-close",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/tier-reason-full-close.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "valid_rows",
+        "rowsExamined": 1,
+        "validRows": 1,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 1,
+        "findings": [],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "zero-pnl-equal-times",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/zero-pnl-equal-times.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "valid_rows",
+        "rowsExamined": 1,
+        "validRows": 1,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 1,
+        "findings": [],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "negative-pnl",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/negative-pnl.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "valid_rows",
+        "rowsExamined": 1,
+        "validRows": 1,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 1,
+        "findings": [],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "header-only",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 0,
+      "before_invalid_transitions": 0,
+      "before_violations": [],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/header-only.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "no_outcomes",
+        "rowsExamined": 0,
+        "validRows": 0,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "optional-fields-unavailable",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/optional-fields-unavailable.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "valid_rows",
+        "rowsExamined": 1,
+        "validRows": 1,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 1,
+        "findings": [],
+        "unavailableFields": [
+          {
+            "line": 2,
+            "row": 1,
+            "identifiers": {
+              "tradeNumber": "1",
+              "tradeId": null,
+              "symbol": "SYNTH-A",
+              "scopeKey": "backtest:synthetic:fixture-account:equity:SYNTH-A:1m"
+            },
+            "fields": [
+              "trade_id",
+              "closed_order_quantity",
+              "quantity_unit",
+              "partial_fraction"
+            ]
+          }
+        ],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "blank-price",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/blank-price.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "invalid_rows",
+        "rowsExamined": 1,
+        "validRows": 0,
+        "invalidRows": 1,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "line": 2,
+            "row": 1,
+            "identifiers": {
+              "tradeNumber": "1",
+              "tradeId": "synthetic-long-1",
+              "symbol": "SYNTH-A",
+              "scopeKey": "backtest:synthetic:fixture-account:equity:SYNTH-A:1m"
+            },
+            "field": "entry_price",
+            "code": "INVALID_NUMBER",
+            "detail": "Expected a nonblank finite numeric value."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "suffix-price",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/suffix-price.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "invalid_rows",
+        "rowsExamined": 1,
+        "validRows": 0,
+        "invalidRows": 1,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "line": 2,
+            "row": 1,
+            "identifiers": {
+              "tradeNumber": "1",
+              "tradeId": "synthetic-long-1",
+              "symbol": "SYNTH-A",
+              "scopeKey": "backtest:synthetic:fixture-account:equity:SYNTH-A:1m"
+            },
+            "field": "exit_price",
+            "code": "INVALID_NUMBER",
+            "detail": "Expected a nonblank finite numeric value."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "zero-price",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/zero-price.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "invalid_rows",
+        "rowsExamined": 1,
+        "validRows": 0,
+        "invalidRows": 1,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "line": 2,
+            "row": 1,
+            "identifiers": {
+              "tradeNumber": "1",
+              "tradeId": "synthetic-long-1",
+              "symbol": "SYNTH-A",
+              "scopeKey": "backtest:synthetic:fixture-account:equity:SYNTH-A:1m"
+            },
+            "field": "exit_price",
+            "code": "INVALID_PRICE",
+            "detail": "A priced close requires a positive price."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "infinite-pnl",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/infinite-pnl.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "invalid_rows",
+        "rowsExamined": 1,
+        "validRows": 0,
+        "invalidRows": 1,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "line": 2,
+            "row": 1,
+            "identifiers": {
+              "tradeNumber": "1",
+              "tradeId": "synthetic-long-1",
+              "symbol": "SYNTH-A",
+              "scopeKey": "backtest:synthetic:fixture-account:equity:SYNTH-A:1m"
+            },
+            "field": "net_pnl_dollars",
+            "code": "INVALID_NUMBER",
+            "detail": "Expected a nonblank finite numeric value."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "blank-pnl",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/blank-pnl.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "invalid_rows",
+        "rowsExamined": 1,
+        "validRows": 0,
+        "invalidRows": 1,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "line": 2,
+            "row": 1,
+            "identifiers": {
+              "tradeNumber": "1",
+              "tradeId": "synthetic-long-1",
+              "symbol": "SYNTH-A",
+              "scopeKey": "backtest:synthetic:fixture-account:equity:SYNTH-A:1m"
+            },
+            "field": "net_pnl_dollars",
+            "code": "INVALID_NUMBER",
+            "detail": "Expected a nonblank finite numeric value."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "backward-time",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/backward-time.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "invalid_rows",
+        "rowsExamined": 1,
+        "validRows": 0,
+        "invalidRows": 1,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "line": 2,
+            "row": 1,
+            "identifiers": {
+              "tradeNumber": "1",
+              "tradeId": "synthetic-long-1",
+              "symbol": "SYNTH-A",
+              "scopeKey": "backtest:synthetic:fixture-account:equity:SYNTH-A:1m"
+            },
+            "field": "exit_time",
+            "code": "EXIT_BEFORE_ENTRY",
+            "detail": "The reported exit precedes the reported entry."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "invalid-calendar-time",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/invalid-calendar-time.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "invalid_rows",
+        "rowsExamined": 1,
+        "validRows": 0,
+        "invalidRows": 1,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "line": 2,
+            "row": 1,
+            "identifiers": {
+              "tradeNumber": "1",
+              "tradeId": "synthetic-long-1",
+              "symbol": "SYNTH-A",
+              "scopeKey": "backtest:synthetic:fixture-account:equity:SYNTH-A:1m"
+            },
+            "field": "entry_time",
+            "code": "INVALID_TIMESTAMP",
+            "detail": "Expected a valid native ISO timestamp."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "epoch-time",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/epoch-time.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "invalid_rows",
+        "rowsExamined": 1,
+        "validRows": 0,
+        "invalidRows": 1,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "line": 2,
+            "row": 1,
+            "identifiers": {
+              "tradeNumber": "1",
+              "tradeId": "synthetic-long-1",
+              "symbol": "SYNTH-A",
+              "scopeKey": "backtest:synthetic:fixture-account:equity:SYNTH-A:1m"
+            },
+            "field": "entry_time",
+            "code": "INVALID_TIMESTAMP",
+            "detail": "Expected a valid native ISO timestamp."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "direction-effect-mismatch",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/direction-effect-mismatch.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "invalid_rows",
+        "rowsExamined": 1,
+        "validRows": 0,
+        "invalidRows": 1,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "line": 2,
+            "row": 1,
+            "identifiers": {
+              "tradeNumber": "1",
+              "tradeId": "synthetic-long-1",
+              "symbol": "SYNTH-A",
+              "scopeKey": "backtest:synthetic:fixture-account:equity:SYNTH-A:1m"
+            },
+            "field": "position_effect",
+            "code": "DIRECTION_EFFECT_MISMATCH",
+            "detail": "Position effect must match the explicit closed-position direction."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "unknown-direction",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 0,
+      "before_invalid_transitions": 0,
+      "before_violations": [],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/unknown-direction.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "invalid_rows",
+        "rowsExamined": 1,
+        "validRows": 0,
+        "invalidRows": 1,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "line": 2,
+            "row": 1,
+            "identifiers": {
+              "tradeNumber": "1",
+              "tradeId": "synthetic-long-1",
+              "symbol": "SYNTH-A",
+              "scopeKey": "backtest:synthetic:fixture-account:equity:SYNTH-A:1m"
+            },
+            "field": "direction",
+            "code": "INVALID_DIRECTION",
+            "detail": "Expected the closed-position direction long or short."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "invalid-partial",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/invalid-partial.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "invalid_rows",
+        "rowsExamined": 1,
+        "validRows": 0,
+        "invalidRows": 1,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "line": 2,
+            "row": 1,
+            "identifiers": {
+              "tradeNumber": "1",
+              "tradeId": "synthetic-long-1",
+              "symbol": "SYNTH-A",
+              "scopeKey": "backtest:synthetic:fixture-account:equity:SYNTH-A:1m"
+            },
+            "field": "is_partial_close",
+            "code": "INVALID_PARTIAL_FLAG",
+            "detail": "Expected the native literal true or false."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "invalid-row-number",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/invalid-row-number.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "invalid_rows",
+        "rowsExamined": 1,
+        "validRows": 0,
+        "invalidRows": 1,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "line": 2,
+            "row": 1,
+            "identifiers": {
+              "tradeNumber": "0",
+              "tradeId": "synthetic-long-1",
+              "symbol": "SYNTH-A",
+              "scopeKey": "backtest:synthetic:fixture-account:equity:SYNTH-A:1m"
+            },
+            "field": "trade_number",
+            "code": "INVALID_ROW_NUMBER",
+            "detail": "Expected a positive integer row number."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "empty",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 0,
+      "before_invalid_transitions": 0,
+      "before_violations": [],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/empty.csv",
+        "explicitFile": true,
+        "format": null,
+        "inputStatus": "invalid",
+        "status": "invalid_input",
+        "rowsExamined": 0,
+        "validRows": 0,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "code": "EMPTY_INPUT",
+            "line": 1,
+            "detail": "No native CSV header is present."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "event-log-unsupported",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/event-log-unsupported.csv",
+        "explicitFile": true,
+        "format": null,
+        "inputStatus": "invalid",
+        "status": "invalid_input",
+        "rowsExamined": 0,
+        "validRows": 0,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "code": "UNSUPPORTED_SCHEMA",
+            "line": 1,
+            "missingColumns": [
+              "trade_number",
+              "entry_time",
+              "exit_time",
+              "direction",
+              "position_effect",
+              "entry_price",
+              "exit_price",
+              "net_pnl_dollars",
+              "is_partial_close"
+            ],
+            "detail": "Required native close-outcome columns are absent; event logs are not supported."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "missing-native-column",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/missing-native-column.csv",
+        "explicitFile": true,
+        "format": null,
+        "inputStatus": "invalid",
+        "status": "invalid_input",
+        "rowsExamined": 0,
+        "validRows": 0,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "code": "UNSUPPORTED_SCHEMA",
+            "line": 1,
+            "missingColumns": [
+              "entry_time"
+            ],
+            "detail": "Required native close-outcome columns are absent; event logs are not supported."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "duplicate-header",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/duplicate-header.csv",
+        "explicitFile": true,
+        "format": null,
+        "inputStatus": "invalid",
+        "status": "invalid_input",
+        "rowsExamined": 0,
+        "validRows": 0,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "code": "INVALID_HEADER",
+            "line": 1,
+            "detail": "CSV header names must be nonempty and unique."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "empty-header",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/empty-header.csv",
+        "explicitFile": true,
+        "format": null,
+        "inputStatus": "invalid",
+        "status": "invalid_input",
+        "rowsExamined": 0,
+        "validRows": 0,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "code": "INVALID_HEADER",
+            "line": 1,
+            "detail": "CSV header names must be nonempty and unique."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "row-width-mismatch",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/row-width-mismatch.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "invalid_rows",
+        "rowsExamined": 1,
+        "validRows": 0,
+        "invalidRows": 1,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "line": 2,
+            "row": 1,
+            "code": "ROW_WIDTH_MISMATCH",
+            "detail": "Expected 61 fields; received 62."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "valid-after-malformed-row",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 4,
+      "before_invalid_transitions": 2,
+      "before_violations": [
+        "DOUBLE_ENTRY",
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/valid-after-malformed-row.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "invalid_rows",
+        "rowsExamined": 2,
+        "validRows": 1,
+        "invalidRows": 1,
+        "partialRows": 0,
+        "fullRows": 1,
+        "findings": [
+          {
+            "line": 2,
+            "row": 1,
+            "code": "ROW_WIDTH_MISMATCH",
+            "detail": "Expected 61 fields; received 62."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "space-form=name",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 0,
+      "before_invalid_transitions": 0,
+      "before_violations": [],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/space-form=name.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "valid_rows",
+        "rowsExamined": 1,
+        "validRows": 1,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 1,
+        "findings": [],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "equals-form=name",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 0,
+      "before_invalid_transitions": 0,
+      "before_violations": [],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/equals-form=name.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "valid_rows",
+        "rowsExamined": 1,
+        "validRows": 1,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 1,
+        "findings": [],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "crlf-terminal-newline",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/crlf-terminal-newline.csv",
+        "explicitFile": true,
+        "format": "native_closed_outcomes",
+        "inputStatus": "available",
+        "status": "valid_rows",
+        "rowsExamined": 1,
+        "validRows": 1,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 1,
+        "findings": [],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "explicit-missing",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 0,
+      "before_invalid_transitions": 0,
+      "before_violations": [],
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes/absent.csv",
+        "explicitFile": true,
+        "format": null,
+        "inputStatus": "missing",
+        "status": "invalid_input",
+        "rowsExamined": 0,
+        "validRows": 0,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "code": "INPUT_NOT_FOUND",
+            "detail": "ENOENT: no such file or directory, open '/tmp/phase10-native-outcomes/absent.csv'"
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "input-directory",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 941,
+      "after_stderr_bytes": 0,
+      "before_total_events": null,
+      "before_invalid_transitions": null,
+      "before_violations": null,
+      "after_outcome_result": {
+        "file": "/tmp/phase10-native-outcomes",
+        "explicitFile": true,
+        "format": null,
+        "inputStatus": "unreadable",
+        "status": "invalid_input",
+        "rowsExamined": 0,
+        "validRows": 0,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "code": "INPUT_READ_ERROR",
+            "detail": "EISDIR: illegal operation on a directory, read"
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "empty-file-value-with-default",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 0,
+      "before_invalid_transitions": 0,
+      "before_violations": [],
+      "after_outcome_result": {
+        "file": null,
+        "explicitFile": true,
+        "format": null,
+        "inputStatus": "invalid",
+        "status": "invalid_input",
+        "rowsExamined": 0,
+        "validRows": 0,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "code": "INVALID_FILE_ARGUMENT",
+            "detail": "Supply one nonempty --file path or --file=path."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "missing-file-value-with-default",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": null,
+        "explicitFile": true,
+        "format": null,
+        "inputStatus": "invalid",
+        "status": "invalid_input",
+        "rowsExamined": 0,
+        "validRows": 0,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "code": "INVALID_FILE_ARGUMENT",
+            "detail": "Supply one nonempty --file path or --file=path."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "duplicate-file-argument",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": 2,
+      "before_invalid_transitions": 1,
+      "before_violations": [
+        "DANGLING_POSITION"
+      ],
+      "after_outcome_result": {
+        "file": null,
+        "explicitFile": true,
+        "format": null,
+        "inputStatus": "invalid",
+        "status": "invalid_input",
+        "rowsExamined": 0,
+        "validRows": 0,
+        "invalidRows": 0,
+        "partialRows": 0,
+        "fullRows": 0,
+        "findings": [
+          {
+            "code": "INVALID_FILE_ARGUMENT",
+            "detail": "Supply one nonempty --file path or --file=path."
+          }
+        ],
+        "unavailableFields": [],
+        "notVerified": [
+          "entry_fill_exit_history",
+          "final_position_state",
+          "one_position_per_ticker",
+          "recorder_completeness",
+          "subsequent_state_mutation",
+          "quantity_reconciliation",
+          "fee_and_pnl_correctness"
+        ]
+      }
+    },
+    {
+      "case": "text-long",
+      "before_child_exit": 1,
+      "after_child_exit": 1,
+      "before_stderr_bytes": 0,
+      "after_stderr_bytes": 0,
+      "before_total_events": null,
+      "before_invalid_transitions": null,
+      "before_violations": null,
+      "after_outcome_result": null
+    }
+  ],
+  "limits": [
+    "All CLI children exited 1 because the actual unchanged legacy scanner reports four findings. Row validity was asserted independently. The no-static-finding exit-0 branch and invalid-CSV-only exit distinction were not behaviorally exercised; source implements both. The scanner was not stubbed or changed to manufacture those outcomes.",
+    "Validation is limited to the selected nine native columns and row shape. Other supplied columns are not certified. Optional identities/quantities stay absent when absent; partial/full counts count only rows passing the selected checks.",
+    "No CSV can prove entry/fill/rejection history, final flatness, one-position-per-ticker compliance, recorder completeness, subsequent state mutation, correct fees/PnL or native replay correctness.",
+    "The unchanged plain comma-join writer can create ambiguous rows; the consumer diagnoses width mismatch and does not repair the writer or guess column ownership.",
+    "Current caller-search limits are in the frozen preparation packet; no new caller, static guard policy or event-log format was added.",
+    "Writer verification and source self-review only. No independent applied-patch review, Mercury/Astra verdict, staging, commit, push or runtime activation was performed."
+  ],
+  "read_continuity": {
+    "operating": "Ten unchanged operating identities; reuse of parent-accepted completed full reads/ranges, recorded before edits in CONTINUITY.json.",
+    "fresh_reads": {
+      "ogz-meta/pipeline-phase10-statemachine.js": "Full original 1-501 and full candidate 1-322",
+      "core/BacktestRecorder.js": "1-565; original aggregated display truncated, missing range recovered with bounded 1-197 and 333-423 reads. Prior complete 1-806 source read reused at unchanged hash.",
+      "core/AtomicWrite.js": "1-57",
+      "core/PositionEffect.js": "1-50",
+      "scripts/test-isolated.py": "1-114",
+      "test/helpers/require-isolation.cjs": "1-17",
+      "foundation/ConfigLoader.js": "1-105 and 4656-4696 plus require/export navigation; no claim of full read."
+    },
+    "concurrent_native_work": "No author repair receipt or separate native replay proposal was read. The unchanged runner entry file is consumed as text by the unchanged scanner and pinned as such; native replay correctness is outside this test.",
+    "display_limits": "One verbose baseline-log summary display was truncated; a later compact read recovered all relied-on case summaries. Original stdout/stderr artifacts are complete and hash-verified."
+  },
+  "mutations_by_writer": {
+    "production_files": [
+      "ogz-meta/pipeline-phase10-statemachine.js"
+    ],
+    "other_files_only_under": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-phase10-contract/implementation",
+    "git_index": false,
+    "shared_changelog": false,
+    "runtime": false,
+    "providers": false,
+    "real_state_or_credentials": false
+  }
+}

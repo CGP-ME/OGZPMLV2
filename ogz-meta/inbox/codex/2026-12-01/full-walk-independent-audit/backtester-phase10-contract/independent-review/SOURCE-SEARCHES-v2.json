@@ -1,0 +1,107 @@
+[
+  {
+    "command_argv": [
+      "git",
+      "ls-files",
+      "*BacktestRecorder*",
+      "*phase10*",
+      "*pipeline*"
+    ],
+    "exit_code": 0,
+    "stdout": ".claude/commands/pipeline.md\n.claude/hooks/enforce-pipeline.sh\ncore/BacktestRecorder.js\ncore/EnhancedPatternRecognition.js.pipeline-backup\ncore/indicators/IndicatorEngine.js.pipeline-backup\nogz-meta/inbox/codex/2026-08-12/trading-pipeline-broad-catch-producer-census.md\nogz-meta/inbox/codex/2026-10-11/deferred-fee-context/pipeline-manifest.json\nogz-meta/inbox/codex/2026-10-11/stop1-completion-map/map/internals/pipelineSnapshot.jsonl\nogz-meta/inbox/codex/2026-10-17/config-provenance-continuation/remaining-nonpipeline-readers.json\nogz-meta/inbox/fable/2026-07-20/codex1-summary-pipeline-proof-language-failure.md\nogz-meta/pipeline-audit.js\nogz-meta/pipeline-phase10-statemachine.js\nogz-meta/pipeline-phase12-fuzz.js\nogz-meta/pipeline-phase7-handoff.js\nogz-meta/pipeline-phase7b-connectionmap_1.js\nogz-meta/pipeline-phase9-invariants.js\nogz-meta/pipeline-supervisor.js\nogz-meta/pipeline-toggle-spec.md\nogz-meta/pipeline.js\nogz-meta/prodlock-portable/pipeline.js\nogz-meta/review-artifacts/pipeline-multifile-write-smoke-spec.md\nogz-meta/sessions/SESSION-2026-02-11-07-58-01-test-session-form-pipeline.json\ntest/pipeline-operator-review-contract.test.js\ntest/pipeline-snapshot-scope.test.js\ntest/pipeline-snapshot-state-source.test.js\ntest/strategy-orchestrator-pipeline-toggles.test.js\ntest/trai-pipeline-default.test.js\ntuning/pipeline-diagnostic.js\n",
+    "stderr": ""
+  },
+  {
+    "command_argv": [
+      "rg",
+      "-n",
+      "pipeline-phase10-statemachine|phase10-statemachine",
+      "package.json",
+      "scripts",
+      "tools",
+      ".github",
+      "ogz-meta/pipeline-audit.js",
+      "ogz-meta/pipeline-phase10-statemachine.js",
+      "ogz-meta/pipeline-phase12-fuzz.js",
+      "ogz-meta/pipeline-phase7-handoff.js",
+      "ogz-meta/pipeline-phase7b-connectionmap_1.js",
+      "ogz-meta/pipeline-phase9-invariants.js",
+      "ogz-meta/pipeline-supervisor.js",
+      "ogz-meta/pipeline.js"
+    ],
+    "exit_code": 0,
+    "stdout": "ogz-meta/pipeline-phase10-statemachine.js:10: *   node ogz-meta/pipeline-phase10-statemachine.js\nogz-meta/pipeline-phase10-statemachine.js:11: *   node ogz-meta/pipeline-phase10-statemachine.js --file path/to/trades.csv\nogz-meta/pipeline-phase10-statemachine.js:12: *   node ogz-meta/pipeline-phase10-statemachine.js --file=path/to/trades.csv --json\nogz-meta/pipeline-phase10-statemachine.js:314:    const reportPath = path.join(reportDir, `phase10-statemachine-${new Date().toISOString().split('T')[0]}.json`);\n",
+    "stderr": ""
+  },
+  {
+    "command_argv": [
+      "git",
+      "grep",
+      "-n",
+      "-E",
+      "phase10-statemachine|STATE_MACHINE_CLEAN|closedOutcomeValidation|invalidTransitions|validTransitions",
+      "e5b228d5f824c8f7a83c2f9148e946251c379bc2",
+      "--",
+      "package.json",
+      "scripts",
+      "tools",
+      "core",
+      "modules",
+      "foundation",
+      ".github",
+      "run-empire-v2.js",
+      "ogz-meta/pipeline*.js",
+      ".claude/hooks",
+      ".claude/commands/pipeline.md"
+    ],
+    "exit_code": 0,
+    "stdout": "e5b228d5f824c8f7a83c2f9148e946251c379bc2:ogz-meta/pipeline-phase10-statemachine.js:37: *   node ogz-meta/pipeline-phase10-statemachine.js                          # Analyze backtest CSV\ne5b228d5f824c8f7a83c2f9148e946251c379bc2:ogz-meta/pipeline-phase10-statemachine.js:38: *   node ogz-meta/pipeline-phase10-statemachine.js --file path/to/trades.csv\ne5b228d5f824c8f7a83c2f9148e946251c379bc2:ogz-meta/pipeline-phase10-statemachine.js:39: *   node ogz-meta/pipeline-phase10-statemachine.js --json\ne5b228d5f824c8f7a83c2f9148e946251c379bc2:ogz-meta/pipeline-phase10-statemachine.js:79:let validTransitions = 0;\ne5b228d5f824c8f7a83c2f9148e946251c379bc2:ogz-meta/pipeline-phase10-statemachine.js:80:let invalidTransitions = 0;\ne5b228d5f824c8f7a83c2f9148e946251c379bc2:ogz-meta/pipeline-phase10-statemachine.js:98:    validTransitions++;\ne5b228d5f824c8f7a83c2f9148e946251c379bc2:ogz-meta/pipeline-phase10-statemachine.js:100:    invalidTransitions++;\ne5b228d5f824c8f7a83c2f9148e946251c379bc2:ogz-meta/pipeline-phase10-statemachine.js:273:    invalidTransitions++;\ne5b228d5f824c8f7a83c2f9148e946251c379bc2:ogz-meta/pipeline-phase10-statemachine.js:411:    console.log(`  \u2705 Valid:   ${validTransitions}`);\ne5b228d5f824c8f7a83c2f9148e946251c379bc2:ogz-meta/pipeline-phase10-statemachine.js:412:    console.log(`  \u274c Invalid: ${invalidTransitions}`);\ne5b228d5f824c8f7a83c2f9148e946251c379bc2:ogz-meta/pipeline-phase10-statemachine.js:454:    console.log(`  Valid:              ${validTransitions}`);\ne5b228d5f824c8f7a83c2f9148e946251c379bc2:ogz-meta/pipeline-phase10-statemachine.js:455:    console.log(`  Invalid:            ${invalidTransitions}`);\ne5b228d5f824c8f7a83c2f9148e946251c379bc2:ogz-meta/pipeline-phase10-statemachine.js:457:    console.log(`  Verdict:            ${invalidTransitions === 0 && codeIssues.length === 0\ne5b228d5f824c8f7a83c2f9148e946251c379bc2:ogz-meta/pipeline-phase10-statemachine.js:465:    totalEvents, validTransitions, invalidTransitions,\ne5b228d5f824c8f7a83c2f9148e946251c379bc2:ogz-meta/pipeline-phase10-statemachine.js:469:      passRate: totalEvents > 0 ? ((validTransitions / totalEvents) * 100).toFixed(1) + '%' : 'N/A',\ne5b228d5f824c8f7a83c2f9148e946251c379bc2:ogz-meta/pipeline-phase10-statemachine.js:478:    const reportPath = path.join(reportDir, `phase10-statemachine-${new Date().toISOString().split('T')[0]}.json`);\ne5b228d5f824c8f7a83c2f9148e946251c379bc2:ogz-meta/pipeline-phase10-statemachine.js:483:  process.exit(invalidTransitions > 0 || codeIssues.length > 0 ? 1 : 0);\n",
+    "stderr": ""
+  },
+  {
+    "command_argv": [
+      "rg",
+      "-n",
+      "--fixed-strings",
+      "--glob",
+      "!**/fixtures/**",
+      "-e",
+      "backtestRecorder.recordTrade(",
+      "-e",
+      "_recordBacktestTrade(",
+      "-e",
+      ".exportCSV(",
+      "core",
+      "run-empire-v2.js",
+      "tools",
+      "scripts",
+      "modules"
+    ],
+    "exit_code": 0,
+    "stdout": "core/BacktestRunner.js:786:        this.ctx.backtestRecorder.exportCSV(csvPath);\ncore/OrderExecutor.js:463:  _recordBacktestTrade(tradeRecord, context = {}) {\ncore/OrderExecutor.js:466:      return this.ctx.backtestRecorder.recordTrade(tradeRecord);\ncore/OrderExecutor.js:4738:              backtestRecordResult = this._recordBacktestTrade({\ncore/OrderExecutor.js:5362:            backtestRecordResult = this._recordBacktestTrade({\n",
+    "stderr": "",
+    "revision_reason": "Use literal searches. The saved first rerun accidentally overescaped the regex; original tool search used the intended single escapes. Preserve the first receipt without relying on its regex semantics."
+  },
+  {
+    "command_argv": [
+      "rg",
+      "-n",
+      "cooldown|cool.?down|lastTradeTime|tradeDelay|closePosition|decision.action|action ===|action ==",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-phase10-contract/independent-review/source/current/run-empire-v2.js"
+    ],
+    "exit_code": 0,
+    "stdout": "3400:    const action = typeof decision?.action === 'string' ? decision.action.trim().toUpperCase() : '';\n3401:    if (action === 'BUY' || action === 'SELL_SHORT') {\n",
+    "stderr": ""
+  },
+  {
+    "command_argv": [
+      "rg",
+      "-n",
+      "_sameSymbolHedgeBlock|_buildExitPlan|!exitPlan",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-phase10-contract/independent-review/source/current/core/OrderExecutor.js"
+    ],
+    "exit_code": 0,
+    "stdout": "1340:    if (!exitPlan?.tradeId || !intentId) {\n1554:      if (!exitPlan) continue;\n1769:  _sameSymbolHedgeBlock(action, symbol) {\n2297:    if (!exitPlan || !decision) {\n2727:  _buildExitPlan({ decision, symbol, price, forceWholeShares = false }) {\n2835:    if (!exitPlan) return null;\n3095:      ? this._buildExitPlan({\n3191:      const hedgeBlock = this._sameSymbolHedgeBlock(decision.action, symbol);\n3490:    if (isExitAction && !exitPlan) {\n",
+    "stderr": ""
+  }
+]

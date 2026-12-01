@@ -1,0 +1,227 @@
+{
+  "createdUtc": "2026-12-01T21:01:29.920629+00:00",
+  "archive": {
+    "path": "EVIDENCE.tar.gz",
+    "bytes": 174407,
+    "sha256": "b849698dda4b19d1bff8fb0b71554983c3c9547cb5c6b7980a3b902575be1cd7",
+    "memberCount": 42,
+    "uncompressedBytes": 1021303
+  },
+  "members": [
+    {
+      "path": "implementation/CONTINUITY.json",
+      "bytes": 4240,
+      "sha256": "fb4c1d91c4b2bf3593354bb5a9b656a9896c3525cee0fecd27e6e7e314f34221"
+    },
+    {
+      "path": "implementation/EVIDENCE.json",
+      "bytes": 58559,
+      "sha256": "fa97d839e3785322ca30287b065658d33eed409c8fb2767ec04e69decc30c7c7"
+    },
+    {
+      "path": "implementation/FREEZE.json",
+      "bytes": 4911,
+      "sha256": "9788bf0669ae21e5a93bfc32b43e674c13c0843a488c1f510410ace022cf5aa7"
+    },
+    {
+      "path": "implementation/FREEZE.sha256",
+      "bytes": 1840,
+      "sha256": "86b9944eebb26f68b25531295da32f86b1e65438fb068a09de1cb6423988dd82"
+    },
+    {
+      "path": "implementation/MANIFEST.md",
+      "bytes": 1928,
+      "sha256": "4179a34620e84c753eefedc3e57b7a38b34712716f5bc8a44ae84d6073fb139b"
+    },
+    {
+      "path": "implementation/RESULTS.md",
+      "bytes": 11754,
+      "sha256": "1114f651f8e882c994d7ab6943795b1d3589f98a1f9c7247cea44edd6ff24be8"
+    },
+    {
+      "path": "implementation/candidate/pipeline-phase10-statemachine.js",
+      "bytes": 13049,
+      "sha256": "2c47c7c5254f91c8a8b8ce2cddbb9168bafe2a5b68957e137b78f3af15625936"
+    },
+    {
+      "path": "implementation/candidate.diff",
+      "bytes": 26206,
+      "sha256": "a839509e50ba3970dfcf641d33ff5abe4b9ef379b4ca605c6744003c37f23df4"
+    },
+    {
+      "path": "implementation/capture-run.py",
+      "bytes": 2745,
+      "sha256": "16e1b4ba87023455eac5f8d401e1f86d758dc95aaa3841c7c178ef9c2fe728ea"
+    },
+    {
+      "path": "implementation/fixtures/native-outcomes.cjs",
+      "bytes": 13529,
+      "sha256": "5494dbdf73d7e7e5b48bc85a4044d20f15869469970a56f829898744c2a3e669"
+    },
+    {
+      "path": "implementation/original/pipeline-phase10-statemachine.js",
+      "bytes": 18680,
+      "sha256": "9a2a51c9f2f473c406534eb340dee598f61372144ea1607dbbe40d72f9cd4fa0"
+    },
+    {
+      "path": "implementation/runs/baseline-01/command.json",
+      "bytes": 1676,
+      "sha256": "647f44f94e8ff609eadc906b297042b14b970f6c10a2c2a1b7962fde1ef47337"
+    },
+    {
+      "path": "implementation/runs/baseline-01/native-outcomes.cjs",
+      "bytes": 13529,
+      "sha256": "5494dbdf73d7e7e5b48bc85a4044d20f15869469970a56f829898744c2a3e669"
+    },
+    {
+      "path": "implementation/runs/baseline-01/receipt.json",
+      "bytes": 2976,
+      "sha256": "294164ca0ea868d2341f1437b37eeecdce1ae1732f30eb15f9c642b3b116c1ad"
+    },
+    {
+      "path": "implementation/runs/baseline-01/stderr.log",
+      "bytes": 94,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    },
+    {
+      "path": "implementation/runs/baseline-01/stdout.log",
+      "bytes": 131853,
+      "sha256": "cf26708a7e5a83a32b1bd513d36121b75183d311b86f6b39f4ebb93b9ed2d273"
+    },
+    {
+      "path": "implementation/runs/candidate-01/command.json",
+      "bytes": 1678,
+      "sha256": "1c9e7460dfc1ffa11576bf32b76382baff3cadf2ac3e186ac2478e7dd4405736"
+    },
+    {
+      "path": "implementation/runs/candidate-01/native-outcomes.cjs",
+      "bytes": 13529,
+      "sha256": "5494dbdf73d7e7e5b48bc85a4044d20f15869469970a56f829898744c2a3e669"
+    },
+    {
+      "path": "implementation/runs/candidate-01/receipt.json",
+      "bytes": 2978,
+      "sha256": "1eee02de6438d530f5edd2c64b84389b8958588ca3c22b7e7eac0f26c59e2976"
+    },
+    {
+      "path": "implementation/runs/candidate-01/stderr.log",
+      "bytes": 94,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    },
+    {
+      "path": "implementation/runs/candidate-01/stdout.log",
+      "bytes": 166231,
+      "sha256": "7ee77f6fc2cedf14fafa517802d8c2c14642d757f23f647165d72cf3477b6590"
+    },
+    {
+      "path": "independent-review/ALIGNMENT-CONTINUITY.json",
+      "bytes": 9862,
+      "sha256": "867964d56faa28af93c3f4f4588489a972df51288771f3326cb7a1d4f7a7908c"
+    },
+    {
+      "path": "independent-review/BEHAVIOR-READBACK.json",
+      "bytes": 107544,
+      "sha256": "90ecb222ace24a4db0e52299cc231fef3d67c8322b3f16c948478e5f9b26b405"
+    },
+    {
+      "path": "independent-review/DELIVERY-SOURCE-IDENTITY.json",
+      "bytes": 1788,
+      "sha256": "4bb8a114e56d9f9d5ff452c6ae1bcb7ead5bdb093a91fbebb590ea847ac862d3"
+    },
+    {
+      "path": "independent-review/EVIDENCE-READ-LEDGER.json",
+      "bytes": 10208,
+      "sha256": "4644ba12d4862a6e90f58569217f27d68e141a313660f4f50616a02eff6b973c"
+    },
+    {
+      "path": "independent-review/FINAL-FREEZE.json",
+      "bytes": 5065,
+      "sha256": "f5485bc8a54f6ea775f77f0edfbdf4c9438499c8652d240f038f81d51a3ad0f5"
+    },
+    {
+      "path": "independent-review/MANIFEST.md",
+      "bytes": 2110,
+      "sha256": "8bb5d6f9bc9e618741851221b355f29df3fc82211bc1eda3cc67b6dbe0b9b7d3"
+    },
+    {
+      "path": "independent-review/REVIEW-MANIFEST.md",
+      "bytes": 1925,
+      "sha256": "73d8c8d1cdc5259eda7f7caaf721f015099f23c309da520b833fc58b3f042d24"
+    },
+    {
+      "path": "independent-review/REVIEW.md",
+      "bytes": 10925,
+      "sha256": "572237c66e692f0e662e2a967555cfc75b418c2e0aae57a74639329a06ce5aff"
+    },
+    {
+      "path": "independent-review/SOURCE-CONCLUSION.md",
+      "bytes": 11405,
+      "sha256": "5ff0a0f1b32d01dfe7cc659eb82888c523aac2a158bb8842e5363f49a527b8b9"
+    },
+    {
+      "path": "independent-review/SOURCE-DIFF.patch",
+      "bytes": 26206,
+      "sha256": "a839509e50ba3970dfcf641d33ff5abe4b9ef379b4ca605c6744003c37f23df4"
+    },
+    {
+      "path": "independent-review/SOURCE-FREEZE.json",
+      "bytes": 2619,
+      "sha256": "c1f0a2724b25fed7ffd362f52d2c321a090fec0a12cbc4b93662ce70721b07cb"
+    },
+    {
+      "path": "independent-review/SOURCE-READ-LEDGER.json",
+      "bytes": 6514,
+      "sha256": "2d99cb3fda2c4f12017ca01f5a259ae19c47072a2d9c09e03cf5fb450d6e73bb"
+    },
+    {
+      "path": "independent-review/SOURCE-SEARCHES-v2.json",
+      "bytes": 8158,
+      "sha256": "8a3f17b8ffb71320f102fda513fc105ce8e79a1580c1cb519032cb6bc82b6537"
+    },
+    {
+      "path": "independent-review/SOURCE-SEARCHES.json",
+      "bytes": 7857,
+      "sha256": "b7a0dcee67dbd2373541038059b14f5bd58704011237dbfa174c6e63cee65952"
+    },
+    {
+      "path": "independent-review/assess-saved-evidence.py",
+      "bytes": 13097,
+      "sha256": "8a89f691bb62b7c99101c769f2c6c8600258be07dde8e913195d206896559b54"
+    },
+    {
+      "path": "independent-review/source/base/ogz-meta/pipeline-phase10-statemachine.js",
+      "bytes": 18680,
+      "sha256": "9a2a51c9f2f473c406534eb340dee598f61372144ea1607dbbe40d72f9cd4fa0"
+    },
+    {
+      "path": "independent-review/source/candidate/ogz-meta/pipeline-phase10-statemachine.js",
+      "bytes": 13049,
+      "sha256": "2c47c7c5254f91c8a8b8ce2cddbb9168bafe2a5b68957e137b78f3af15625936"
+    },
+    {
+      "path": "independent-review/source/current/core/BacktestRecorder.js",
+      "bytes": 34825,
+      "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87"
+    },
+    {
+      "path": "independent-review/source/current/core/BacktestRunner.js",
+      "bytes": 45234,
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b"
+    },
+    {
+      "path": "independent-review/source/current/core/PositionEffect.js",
+      "bytes": 1250,
+      "sha256": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0"
+    },
+    {
+      "path": "independent-review/source/current/run-empire-v2.js",
+      "bytes": 190903,
+      "sha256": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e"
+    }
+  ],
+  "excludedRawCopy": {
+    "path": "independent-review/source/current/core/OrderExecutor.js",
+    "sha256": "522df41fd0ec9aef33b551ffce097dd764251edb51ada42fb41c14ec6418be91",
+    "reason": "Unrelated inherited OrderExecutor edits; raw copy remains local and is not part of this delivery."
+  }
+}

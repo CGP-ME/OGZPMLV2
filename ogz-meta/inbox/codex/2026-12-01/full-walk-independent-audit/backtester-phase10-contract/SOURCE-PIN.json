@@ -1,0 +1,9 @@
+{
+  "atUtc": "2026-12-01T20:51:12.526884+00:00",
+  "baseCommit": "5da3ecd139df610e742ac90569fdc143f16a1ea6",
+  "candidateTree": "20fd544086aef40c02ee44c1478c4c8de6bc6167",
+  "source": "ogz-meta/pipeline-phase10-statemachine.js",
+  "candidateSha256": "2c47c7c5254f91c8a8b8ce2cddbb9168bafe2a5b68957e137b78f3af15625936",
+  "baseSha256": "9a2a51c9f2f473c406534eb340dee598f61372144ea1607dbbe40d72f9cd4fa0",
+  "identityNote": "Only the reviewed Phase10 consumer is staged. Source bytes match writer and independent source review; later documentation/evidence staging does not change this source."
+}

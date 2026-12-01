@@ -1,0 +1,123 @@
+{
+  "frozen_utc": "2026-12-01T20:23:06.784424+00:00",
+  "repository": "/opt/ogzprime/OGZPMLV2",
+  "branch": "codex/archive-legacy-env",
+  "HEAD_at_freeze": "e5b228d5f824c8f7a83c2f9148e946251c379bc2",
+  "candidate": {
+    "path": "ogz-meta/pipeline-phase10-statemachine.js",
+    "sha256": "2c47c7c5254f91c8a8b8ce2cddbb9168bafe2a5b68957e137b78f3af15625936",
+    "lines": 322
+  },
+  "original_sha256": "9a2a51c9f2f473c406534eb340dee598f61372144ea1607dbbe40d72f9cd4fa0",
+  "artifacts": [
+    {
+      "path": "CONTINUITY.json",
+      "sha256": "fb4c1d91c4b2bf3593354bb5a9b656a9896c3525cee0fecd27e6e7e314f34221",
+      "bytes": 4240
+    },
+    {
+      "path": "EVIDENCE.json",
+      "sha256": "fa97d839e3785322ca30287b065658d33eed409c8fb2767ec04e69decc30c7c7",
+      "bytes": 58559
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "4179a34620e84c753eefedc3e57b7a38b34712716f5bc8a44ae84d6073fb139b",
+      "bytes": 1928
+    },
+    {
+      "path": "RESULTS.md",
+      "sha256": "1114f651f8e882c994d7ab6943795b1d3589f98a1f9c7247cea44edd6ff24be8",
+      "bytes": 11754
+    },
+    {
+      "path": "candidate/pipeline-phase10-statemachine.js",
+      "sha256": "2c47c7c5254f91c8a8b8ce2cddbb9168bafe2a5b68957e137b78f3af15625936",
+      "bytes": 13049
+    },
+    {
+      "path": "candidate.diff",
+      "sha256": "a839509e50ba3970dfcf641d33ff5abe4b9ef379b4ca605c6744003c37f23df4",
+      "bytes": 26206
+    },
+    {
+      "path": "capture-run.py",
+      "sha256": "16e1b4ba87023455eac5f8d401e1f86d758dc95aaa3841c7c178ef9c2fe728ea",
+      "bytes": 2745
+    },
+    {
+      "path": "fixtures/native-outcomes.cjs",
+      "sha256": "5494dbdf73d7e7e5b48bc85a4044d20f15869469970a56f829898744c2a3e669",
+      "bytes": 13529
+    },
+    {
+      "path": "original/pipeline-phase10-statemachine.js",
+      "sha256": "9a2a51c9f2f473c406534eb340dee598f61372144ea1607dbbe40d72f9cd4fa0",
+      "bytes": 18680
+    },
+    {
+      "path": "runs/baseline-01/command.json",
+      "sha256": "647f44f94e8ff609eadc906b297042b14b970f6c10a2c2a1b7962fde1ef47337",
+      "bytes": 1676
+    },
+    {
+      "path": "runs/baseline-01/native-outcomes.cjs",
+      "sha256": "5494dbdf73d7e7e5b48bc85a4044d20f15869469970a56f829898744c2a3e669",
+      "bytes": 13529
+    },
+    {
+      "path": "runs/baseline-01/receipt.json",
+      "sha256": "294164ca0ea868d2341f1437b37eeecdce1ae1732f30eb15f9c642b3b116c1ad",
+      "bytes": 2976
+    },
+    {
+      "path": "runs/baseline-01/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "runs/baseline-01/stdout.log",
+      "sha256": "cf26708a7e5a83a32b1bd513d36121b75183d311b86f6b39f4ebb93b9ed2d273",
+      "bytes": 131853
+    },
+    {
+      "path": "runs/candidate-01/command.json",
+      "sha256": "1c9e7460dfc1ffa11576bf32b76382baff3cadf2ac3e186ac2478e7dd4405736",
+      "bytes": 1678
+    },
+    {
+      "path": "runs/candidate-01/native-outcomes.cjs",
+      "sha256": "5494dbdf73d7e7e5b48bc85a4044d20f15869469970a56f829898744c2a3e669",
+      "bytes": 13529
+    },
+    {
+      "path": "runs/candidate-01/receipt.json",
+      "sha256": "1eee02de6438d530f5edd2c64b84389b8958588ca3c22b7e7eac0f26c59e2976",
+      "bytes": 2978
+    },
+    {
+      "path": "runs/candidate-01/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "runs/candidate-01/stdout.log",
+      "sha256": "7ee77f6fc2cedf14fafa517802d8c2c14642d757f23f647165d72cf3477b6590",
+      "bytes": 166231
+    }
+  ],
+  "completed": [
+    "Ten unchanged operating identities verified before writing; accepted full-read continuity recorded.",
+    "Original clean consumer preserved before edits.",
+    "One consumer correction authored; legacy static scanner block preserved byte-for-byte.",
+    "Actual Recorder-generated baseline/candidate isolated runs completed; 39 JSON cases and one text case each, same fixture and inputs, complete logs and child exits retained.",
+    "Source/diff/log/document consistency checked."
+  ],
+  "named_limits": [
+    "Independent review and git delivery remain with parent; this is writer verification, not a Mercury/Astra result.",
+    "All actual CLI children exited 1 due to the four unchanged static findings in the tested snapshot; row checks were asserted separately. No static-clean exit-0 or invalid-CSV-only exit branch was behaviorally exercised.",
+    "The parent changed run-empire-v2.js after both runs. Tested source hash and observed later hash are recorded in EVIDENCE.json and RESULTS.md; no later-source static result is claimed.",
+    "Close-outcome rows do not establish entry/fill/rejection history, final position state, one-position-per-ticker compliance, recorder completeness, later state mutation, financial correctness or native replay correctness."
+  ],
+  "staging_commit_push_runtime_operations_by_writer": false
+}

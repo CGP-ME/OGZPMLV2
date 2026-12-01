@@ -1,0 +1,35 @@
+{
+  "createdUtc": "2026-12-01T21:01:29.920629+00:00",
+  "branch": "codex/archive-legacy-env",
+  "baseCommit": "5da3ecd139df610e742ac90569fdc143f16a1ea6",
+  "sourceOnlyCandidateTree": "20fd544086aef40c02ee44c1478c4c8de6bc6167",
+  "productionChanges": [
+    {
+      "path": "ogz-meta/pipeline-phase10-statemachine.js",
+      "sha256": "2c47c7c5254f91c8a8b8ce2cddbb9168bafe2a5b68957e137b78f3af15625936"
+    }
+  ],
+  "review": {
+    "kind": "independent Astra under explicit Trey exception",
+    "result": "No blocking defect in bounded close-row correction",
+    "finalFreezeSha256": "f5485bc8a54f6ea775f77f0edfbdf4c9438499c8652d240f038f81d51a3ad0f5",
+    "authorFreezeSha256": "9788bf0669ae21e5a93bfc32b43e674c13c0843a488c1f510410ace022cf5aa7",
+    "paidProviderCalls": false
+  },
+  "archive": {
+    "path": "EVIDENCE.tar.gz",
+    "bytes": 174407,
+    "sha256": "b849698dda4b19d1bff8fb0b71554983c3c9547cb5c6b7980a3b902575be1cd7",
+    "memberCount": 42,
+    "uncompressedBytes": 1021303
+  },
+  "activation": "None; no PM2 action",
+  "limitations": [
+    "Legacy scanner unchanged and all candidate CLI exits 1; row statuses are distinct.",
+    "Baseline directory case uncaught EISDIR before scanner; original author narrative qualified.",
+    "Static-clean exit and CSV-only exit contribution not exercised.",
+    "Close rows do not certify lifecycle, final state, completeness or financial correctness.",
+    "Default root CSV can be stale; actual behavior refers to preserved dependency hashes."
+  ],
+  "deliveryCommit": "Containing atomic commit; remote SHA confirmed separately after push."
+}
