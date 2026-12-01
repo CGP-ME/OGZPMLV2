@@ -1,0 +1,18 @@
+{
+  "utc": "2026-12-01T19:18:16.431995+00:00",
+  "stage": "initial independent source conclusion before author verification artifacts",
+  "conclusion_sha256": "06cd4ed2bcff250ab06ce129901b5cfeb58ebde3cc99449f7f704f245fa06ec9",
+  "branch": "codex/archive-legacy-env",
+  "head": "4aa2876b20080720bdb2ef8a17a5f5ed6cd69a52",
+  "candidate_tree": "80a9fcf4594b83b1db93263631247c6487a9332a",
+  "base": "4aa2876b20080720bdb2ef8a17a5f5ed6cd69a52",
+  "index_sha256": "876108b8c010f3c5812b4173af987551610f6ee6c4188b15a9b15cf2638289cf",
+  "tracked_status": "M CHANGELOG.md\n M config/internals.json\n M config/settings.json\n M core/ExitContractManager.js\n M core/OrderExecutor.js\n M core/StateManager.js\n M core/StrategyOrchestrator.js\n M core/TradingLoop.js\n M core/dto/DecisionLedgerSchema.js\n M foundation/ConfigLoader.js\n M modules/DonchianBreakout.js\n M modules/EMATrendRetest.js\n M modules/PropSafeEMAPullback.js\n M modules/RSI2MeanReversion.js\n M modules/TimeSeriesMomentum.js\n M ogzprime-ssl-server.js\nM  public/command-center.html\n M test/mercury-astra-challenger.test.js\n M test/session-router-fail-safe.test.js\n M test/trade-replay-capture-contract.test.js\nM  tools/matrix-sweep.js\nM  tools/strategy-lab.js\n M trai_brain/mercury-bridge/react-loop.js",
+  "staged_paths": [
+    "public/command-center.html",
+    "tools/matrix-sweep.js",
+    "tools/strategy-lab.js"
+  ],
+  "source_identity_sha256": "caa8f459b68375ed9798be6ac3ffd7679a45d16f860aa1f97106b0049a70e738",
+  "reads_sha256_at_initial_freeze": "266419933e8ccae114d06e09ef83ec863dfaebcf85b3852720f3cf2492586010"
+}

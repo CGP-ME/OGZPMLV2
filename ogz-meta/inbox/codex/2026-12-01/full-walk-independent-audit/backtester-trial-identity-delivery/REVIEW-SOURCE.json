@@ -1,0 +1,16 @@
+{
+  "atUtc": "2026-12-01T19:00:28.872214+00:00",
+  "base": "4aa2876b20080720bdb2ef8a17a5f5ed6cd69a52",
+  "reviewTree": "80a9fcf4594b83b1db93263631247c6487a9332a",
+  "changePaths": [
+    "tools/matrix-sweep.js",
+    "tools/strategy-lab.js",
+    "public/command-center.html"
+  ],
+  "workingSourceSha256": {
+    "tools/matrix-sweep.js": "66fd5987c21e7c3dda5f3fd20b5888b193f3b1be30e5f7e871a0d77db27e043b",
+    "tools/strategy-lab.js": "f0b842185bc0f3c78adc2df9eb1fbeea58cbc50f0a8bceb92a33e660dc3025a0",
+    "public/command-center.html": "9c51fe1d7d9591a9b9e81f2c5d3708a23dea7f68f2db5788f354909f828b70d0"
+  },
+  "reviewAuthority": "Trey permits a clean independent Astra review in place of unavailable Mercury; no paid retry is made. This record is a dispatch identity, not a completed review."
+}

@@ -1,0 +1,99 @@
+diff --git a/public/command-center.html b/public/command-center.html
+index 6a3c01bd..ddae37e2 100644
+--- a/public/command-center.html
++++ b/public/command-center.html
+@@ -227,9 +227,9 @@
+       const percent = number => Number.isFinite(number) ? `${number}%` : 'N/A';
+       const tierPercent = target => Number.isFinite(target) ? percent(target * 100) : 'N/A';
+       const parameters = config.parameterFormat === 'native'
+-        ? `TF ${config.timeframe ?? 'N/A'} · Locked SL ${percent(config.lockedStopLoss)} · Tiers ${config.tierLabel ?? 'N/A'} (${tierPercent(config.tier1Target)} / ${tierPercent(config.tier2Target)} / ${tierPercent(config.tier3Target)})`
++        ? `TF ${config.timeframe ?? 'N/A'} · Stop setting ${percent(config.stopLossPercent)} · Locked SL ${percent(config.lockedStopLoss)} · Tiers ${config.tierLabel ?? 'N/A'} (${tierPercent(config.tier1Target)} / ${tierPercent(config.tier2Target)} / ${tierPercent(config.tier3Target)})`
+         : `SL ${value(config.stopLoss)} · TP ${value(config.takeProfit)}`;
+-      return `${parameters} · conf ${Number.isFinite(config.confidence) ? (config.confidence * 100).toFixed(0) + '%' : 'N/A'}`;
++      return `${config.configurationName ? 'Config ' + config.configurationName + ' · ' : ''}${parameters} · conf ${Number.isFinite(config.confidence) ? (config.confidence * 100).toFixed(0) + '%' : 'N/A'}`;
+     }
+ 
+     function matrixParameterHtml(config) {
+@@ -242,7 +242,9 @@
+         rank: i + 1,
+         strategy: r.strategy || 'Unknown',
+         parameterFormat: ['timeframe', 'lockedStopLoss', 'tierLabel', 'tier1Target', 'tier2Target', 'tier3Target'].some(key => Object.prototype.hasOwnProperty.call(r, key)) ? 'native' : 'legacy',
++        configurationName: r.configurationName || null,
+         timeframe: r.timeframe || null,
++        stopLossPercent: parameterNumber(r.stopLossPercent),
+         lockedStopLoss: parameterNumber(r.lockedStopLoss),
+         tierLabel: r.tierLabel || null,
+         tier1Target: parameterNumber(r.tier1Target),
+diff --git a/tools/matrix-sweep.js b/tools/matrix-sweep.js
+index e713f656..7324d67c 100644
+--- a/tools/matrix-sweep.js
++++ b/tools/matrix-sweep.js
+@@ -619,6 +619,7 @@ function buildWorkerResult(config) {
+     strategy: config.strategy,
+     timeframe: config.timeframe || null,
+     lockedSL: config.lockedSL,
++    stopLossPercent: config.sl,
+     tiers: config.tiers,
+     conf: config.conf,
+     finalBalance: null,
+@@ -834,7 +835,7 @@ async function runMatrix(configs, dataFile, stockMode, soloStrategy, phase, prof
+ 
+     console.log('\n  +-- ' + strat + ' (' + stratResults.length + ' configs tested) -----');
+     console.log('  |');
+-    console.log('  |  BEST:   LockedSL=' + best.lockedSL + '% Tiers=' + formatTiers(best.tiers) + ' Conf=' + (best.conf * 100).toFixed(0) + '%');
++    console.log('  |  BEST:   Config=' + best.name + ' StopSetting=' + best.stopLossPercent + '% LockedSL=' + best.lockedSL + '% Tiers=' + formatTiers(best.tiers) + ' Conf=' + (best.conf * 100).toFixed(0) + '%');
+     console.log('  |          P&L: $' + best.netPnl.toFixed(2) + ' | ' + (best.trades != null ? best.trades : '?') + ' trades | WR: ' + (best.winRate != null ? best.winRate.toFixed(1) : '?') + '%');
+     if (best.maxDrawdown != null) {
+       console.log('  |          DD: ' + best.maxDrawdown.toFixed(1) + '% | PF: ' + (best.profitFactor != null ? best.profitFactor.toFixed(2) : '?'));
+@@ -847,7 +848,7 @@ async function runMatrix(configs, dataFile, stockMode, soloStrategy, phase, prof
+     // Show top 5
+     console.log('  |  Top 5:');
+     stratResults.slice(0, 5).forEach(function(r, idx) {
+-      console.log('  |   #' + (idx + 1) + ' TF=' + (r.timeframe || 'default') + ' LockedSL=' + r.lockedSL + ' Tiers=' + formatTiers(r.tiers) + ' C=' + (r.conf * 100).toFixed(0) + '%  ->  $' + r.netPnl.toFixed(2) + ' | ' + (r.trades != null ? r.trades : '?') + ' trades | WR ' + (r.winRate != null ? r.winRate.toFixed(1) : '?') + '%');
++      console.log('  |   #' + (idx + 1) + ' Config=' + r.name + ' TF=' + (r.timeframe || 'default') + ' StopSetting=' + r.stopLossPercent + '% LockedSL=' + r.lockedSL + ' Tiers=' + formatTiers(r.tiers) + ' C=' + (r.conf * 100).toFixed(0) + '%  ->  $' + r.netPnl.toFixed(2) + ' | ' + (r.trades != null ? r.trades : '?') + ' trades | WR ' + (r.winRate != null ? r.winRate.toFixed(1) : '?') + '%');
+     });
+ 
+     // Report the measured top-three profitability without turning it into an
+@@ -868,7 +869,7 @@ async function runMatrix(configs, dataFile, stockMode, soloStrategy, phase, prof
+ 
+   Object.entries(bestPerStrategy).forEach(function(e) {
+     var stName = e[0], b = e[1];
+-    console.log('  ' + stName + ': timeframe=' + (b.timeframe || 'default') + ' conf=' + (b.conf * 100).toFixed(0) + '% tiers=' + formatTiers(b.tiers) + ' lockedSL=' + b.lockedSL + '% -> $' + b.netPnl.toFixed(2));
++    console.log('  ' + stName + ': Config=' + b.name + ' timeframe=' + (b.timeframe || 'default') + ' conf=' + (b.conf * 100).toFixed(0) + '% tiers=' + formatTiers(b.tiers) + ' StopSetting=' + b.stopLossPercent + '% LockedSL=' + b.lockedSL + '% -> $' + b.netPnl.toFixed(2));
+   });
+ 
+   // -- Save results --
+@@ -905,10 +906,10 @@ async function runMatrix(configs, dataFile, stockMode, soloStrategy, phase, prof
+   console.log('\nJSON: ' + reportPath);
+ 
+   // CSV for spreadsheet analysis
+-  var csvHeader = 'strategy,timeframe,lockedStopLoss,tierLabel,tier1Target,tier2Target,tier3Target,confidence,netPnl,trades,winRate,maxDrawdown,profitFactor,expectancy,avgWin,avgLoss,fees,elapsed';
++  var csvHeader = 'strategy,configurationName,timeframe,lockedStopLoss,stopLossPercent,tierLabel,tier1Target,tier2Target,tier3Target,confidence,netPnl,trades,winRate,maxDrawdown,profitFactor,expectancy,avgWin,avgLoss,fees,elapsed';
+   var csvRows = parsed.map(function(r) {
+     var tiers = r.tiers || {};
+-    return [r.strategy, r.timeframe || '', r.lockedSL, tiers.label || 'default', tiers.t1 || '', tiers.t2 || '', tiers.t3 || '', r.conf,
++    return [r.strategy, r.name, r.timeframe || '', r.lockedSL, r.stopLossPercent == null ? '' : r.stopLossPercent, tiers.label || 'default', tiers.t1 || '', tiers.t2 || '', tiers.t3 || '', r.conf,
+       r.netPnl != null ? r.netPnl.toFixed(2) : '',
+       r.trades != null ? r.trades : '', r.winRate != null ? r.winRate.toFixed(2) : '',
+       r.maxDrawdown != null ? r.maxDrawdown.toFixed(2) : '',
+@@ -925,7 +926,7 @@ async function runMatrix(configs, dataFile, stockMode, soloStrategy, phase, prof
+   // -- Summary --
+   var overallBest = parsed.sort(function(a, b) { return b.netPnl - a.netPnl; })[0];
+   if (overallBest) {
+-    console.log('\nOVERALL BEST: ' + overallBest.strategy + ' TF=' + (overallBest.timeframe || 'default') + ' LockedSL=' + overallBest.lockedSL + '% Tiers=' + formatTiers(overallBest.tiers) + ' Conf=' + (overallBest.conf * 100).toFixed(0) + '%');
++    console.log('\nOVERALL BEST: ' + overallBest.strategy + ' Config=' + overallBest.name + ' TF=' + (overallBest.timeframe || 'default') + ' StopSetting=' + overallBest.stopLossPercent + '% LockedSL=' + overallBest.lockedSL + '% Tiers=' + formatTiers(overallBest.tiers) + ' Conf=' + (overallBest.conf * 100).toFixed(0) + '%');
+     console.log('   P&L: $' + overallBest.netPnl.toFixed(2) + ' | Trades: ' + overallBest.trades + ' | WR: ' + (overallBest.winRate != null ? overallBest.winRate.toFixed(1) : '?') + '%');
+   }
+ 
+diff --git a/tools/strategy-lab.js b/tools/strategy-lab.js
+index e437d067..44063308 100644
+--- a/tools/strategy-lab.js
++++ b/tools/strategy-lab.js
+@@ -234,6 +234,7 @@ function normalizeMatrixResult(result) {
+     fees: finiteNumber(result.fees),
+     confidence: result.conf ?? null,
+     lockedStopLoss: result.lockedSL ?? null,
++    stopLossPercent: result.stopLossPercent ?? null,
+     tiers: result.tiers || null,
+     reportPath: result.reportPath || null,
+     hasWorkerReportPointer,

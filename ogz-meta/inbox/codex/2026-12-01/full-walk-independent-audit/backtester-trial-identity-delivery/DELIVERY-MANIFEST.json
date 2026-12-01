@@ -1,0 +1,138 @@
+{
+  "atUtc": "2026-12-01T19:25:38.114517+00:00",
+  "sourceBase": "4aa2876b20080720bdb2ef8a17a5f5ed6cd69a52",
+  "sourceReviewTree": "80a9fcf4594b83b1db93263631247c6487a9332a",
+  "sourceSha256": {
+    "tools/matrix-sweep.js": "66fd5987c21e7c3dda5f3fd20b5888b193f3b1be30e5f7e871a0d77db27e043b",
+    "tools/strategy-lab.js": "f0b842185bc0f3c78adc2df9eb1fbeea58cbc50f0a8bceb92a33e660dc3025a0",
+    "public/command-center.html": "9c51fe1d7d9591a9b9e81f2c5d3708a23dea7f68f2db5788f354909f828b70d0"
+  },
+  "publishedArtifacts": [
+    {
+      "path": "BASELINE.json",
+      "sha256": "3cab4c24c88c3463a824a52021a28aa0ad79b6cd291c0c1758370dd241c52b36",
+      "bytes": 2755
+    },
+    {
+      "path": "BEHAVIOR.json",
+      "sha256": "53baa1c62762e8844b1d3280f8f16b8a4c0470c1196e6eaff4efe43e0c4a4175",
+      "bytes": 5925
+    },
+    {
+      "path": "COMMAND.json",
+      "sha256": "2691edd10e859b7a96733fa2bac7ea43ca6aab88e292f7273f6f727e316e8110",
+      "bytes": 1613
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "538f687e9639b018ec26410b36866db1f53121a4266663ea186c17f3c32f43a0",
+      "bytes": 1714
+    },
+    {
+      "path": "README.md",
+      "sha256": "084598dbf3435fd1f5eb25df8aa2f592e32f5f45926ea84c15d3bc6ddc6a5e12",
+      "bytes": 5900
+    },
+    {
+      "path": "RESULT.json",
+      "sha256": "a9497b524bd0bc63be5b01e74711b82038731c62b9a196a4983b15859c03a7e5",
+      "bytes": 1860
+    },
+    {
+      "path": "REVIEW-SOURCE.json",
+      "sha256": "a307b062f013963a539f253fb1ecc6414140b9b3be8ce0cbaa6bf21a55506b48",
+      "bytes": 792
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "sha256": "bb0a94fd7df7b1d985074f8ad4113a7083a3fe60e270602ce3222f46588e08f2",
+      "bytes": 3268
+    },
+    {
+      "path": "SOURCE.patch",
+      "sha256": "3ca215c4e9ad0a54875c24d8816dd644a5647856f8891de4fc298c4c1f88d342",
+      "bytes": 7883
+    },
+    {
+      "path": "fixtures/browser.cjs",
+      "sha256": "d9dde25cd048979d25e6d4e70821e04b5ce2430394c3f47f24af487e0b96fe7d",
+      "bytes": 2641
+    },
+    {
+      "path": "fixtures/flow.cjs",
+      "sha256": "fec62e4284675586c84befa06561cf4c4b68fd88b9fff6c262d5503cefa4c259",
+      "bytes": 7789
+    },
+    {
+      "path": "fixtures/run.py",
+      "sha256": "1ce9a57cdd56d77dded54ee35d18da858a24b297fe7bcfec5b0a7f7b201c3db7",
+      "bytes": 850
+    },
+    {
+      "path": "independent-review/AUTHOR-EVIDENCE-ASSESSMENT.json",
+      "sha256": "ced77491ac5ee958d784bf6cb5b96b7fd5835e70abe3a41d971de0bd6ca1098d",
+      "bytes": 33260
+    },
+    {
+      "path": "independent-review/AUTHOR-EVIDENCE-READS.jsonl",
+      "sha256": "e3bc9c66b199400d610b6f91d67e05de075bc3327e8c1703a9940c8a3985dfe5",
+      "bytes": 3050
+    },
+    {
+      "path": "independent-review/FINAL-FREEZE.json",
+      "sha256": "51dd34e301ae42cb6ca570fc659e3a1950d59d1acf44c6b16bbc0fbaf7750dc3",
+      "bytes": 6290
+    },
+    {
+      "path": "independent-review/INITIAL-FREEZE.json",
+      "sha256": "888f565d28341a1608e2ad5e76aefe437195703d9bd839afa729f6fe3282fe40",
+      "bytes": 1588
+    },
+    {
+      "path": "independent-review/INITIAL-SOURCE-CONCLUSION.md",
+      "sha256": "06cd4ed2bcff250ab06ce129901b5cfeb58ebde3cc99449f7f704f245fa06ec9",
+      "bytes": 7308
+    },
+    {
+      "path": "independent-review/MANIFEST.sha256",
+      "sha256": "d6c81d3e08791e1309c02df7b57865df887e1967f626f59cfa3b951dd6e01725",
+      "bytes": 698
+    },
+    {
+      "path": "independent-review/READS.jsonl",
+      "sha256": "266419933e8ccae114d06e09ef83ec863dfaebcf85b3852720f3cf2492586010",
+      "bytes": 6261
+    },
+    {
+      "path": "independent-review/REVIEW.md",
+      "sha256": "a83b83f1482238e979e6f9041b608c06792d96a9bba394785399324fda4fdf47",
+      "bytes": 10110
+    },
+    {
+      "path": "independent-review/SOURCE-IDENTITY.json",
+      "sha256": "caa8f459b68375ed9798be6ac3ffd7679a45d16f860aa1f97106b0049a70e738",
+      "bytes": 5950
+    },
+    {
+      "path": "launcher.stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "launcher.stdout.log",
+      "sha256": "233f37ad933ebb00748966cb7f84bc4fd41e3008e22355461147f69071f75bb0",
+      "bytes": 109682
+    }
+  ],
+  "excludedLocalBundle": {
+    "path": "fixtures/source-bundle.json",
+    "sha256": "593206a7401dc31e6401b60566dc3347d2f5d6ba5a27c3e22e9fd2cbf990f9fb",
+    "reason": "Exact tested inherited dirty dependencies are preserved locally, not published as unrelated source changes."
+  },
+  "review": "Independent source-first Astra review, complete answer read; no introduced blocker in this narrow change. Mercury exception authorized by Trey.",
+  "verification": "One actual isolated before/after reporting probe, synthetic worker outcomes and browser shims. Lab normalizer only; not engine/full Lab CLI/browser/runtime acceptance.",
+  "remaining": "Pre-existing mixed-input Lab timeframe/replay identity and broader backtester acceptance remain open.",
+  "runtimeActivation": "none",
+  "inheritedFilesPreserved": 20,
+  "whitespaceCheck": "Production/docs checked separately from the immutable SOURCE.patch, whose blank context lines contain the required unified-diff space marker."
+}

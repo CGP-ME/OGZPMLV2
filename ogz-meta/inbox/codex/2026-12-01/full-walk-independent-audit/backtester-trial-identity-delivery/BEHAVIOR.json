@@ -1,0 +1,137 @@
+{
+  "scope": "Actual production generator/result/CSV/JSON/Strategy Lab/page callback behavior under isolation; explicit synthetic completed worker outcomes; browser interfaces shimmed, no graphical browser or trading campaign proof.",
+  "generatedConfigurationsIdentical": true,
+  "selectedFinancialOutputsIdentical": true,
+  "observations": [
+    {
+      "variant": "base",
+      "rows": [
+        {
+          "strategy": "NoWickImbalance",
+          "name": "NoWi_lockedsl1.5_def_entryModerejection_targetRR2_minReadyTimeframes3_c55",
+          "requestedStop": 1.5,
+          "baselineStop": 1.5,
+          "recordedStop": null,
+          "importedStop": null,
+          "importedName": null,
+          "netPnl": 40,
+          "savedReloadMatches": true
+        },
+        {
+          "strategy": "NoWickImbalance",
+          "name": "NoWi_lockedsl1.5_def_entryModetap_targetRR1_minReadyTimeframes2_c55",
+          "requestedStop": 1.5,
+          "baselineStop": 1.5,
+          "recordedStop": null,
+          "importedStop": null,
+          "importedName": null,
+          "netPnl": 30,
+          "savedReloadMatches": true
+        },
+        {
+          "strategy": "RSI",
+          "name": "RSI_sl0.8_default_c55",
+          "requestedStop": 0.8,
+          "baselineStop": 0.8,
+          "recordedStop": null,
+          "importedStop": null,
+          "importedName": null,
+          "netPnl": 20,
+          "savedReloadMatches": true
+        },
+        {
+          "strategy": "RSI",
+          "name": "RSI_sl0.5_default_c55",
+          "requestedStop": 0.5,
+          "baselineStop": 0.8,
+          "recordedStop": null,
+          "importedStop": null,
+          "importedName": null,
+          "netPnl": 10,
+          "savedReloadMatches": true
+        }
+      ],
+      "csv": "strategy,timeframe,lockedStopLoss,tierLabel,tier1Target,tier2Target,tier3Target,confidence,netPnl,trades,winRate,maxDrawdown,profitFactor,expectancy,avgWin,avgLoss,fees,elapsed\nNoWickImbalance,15m,1.5,default,,,,0.55,40.00,2,50.00,0.10,2.00,5.00,20.00,-10.00,2.00,0.1\nNoWickImbalance,15m,1.5,default,,,,0.55,30.00,2,50.00,0.10,2.00,5.00,20.00,-10.00,2.00,0.1\nRSI,15m,0.8,default,0.007,0.01,0.015,0.55,20.00,2,50.00,0.10,2.00,5.00,20.00,-10.00,2.00,0.1\nRSI,15m,0.8,default,0.007,0.01,0.015,0.55,10.00,2,50.00,0.10,2.00,5.00,20.00,-10.00,2.00,0.1",
+      "noWickLabels": [
+        "TF 15m \u00b7 Locked SL 1.5% \u00b7 Tiers default (N/A / N/A / N/A) \u00b7 conf 55%",
+        "TF 15m \u00b7 Locked SL 1.5% \u00b7 Tiers default (N/A / N/A / N/A) \u00b7 conf 55%"
+      ],
+      "legacyPreserved": true,
+      "oldNativeUnavailability": null
+    },
+    {
+      "variant": "candidate",
+      "rows": [
+        {
+          "strategy": "NoWickImbalance",
+          "name": "NoWi_lockedsl1.5_def_entryModerejection_targetRR2_minReadyTimeframes3_c55",
+          "requestedStop": 1.5,
+          "baselineStop": 1.5,
+          "recordedStop": 1.5,
+          "importedStop": 1.5,
+          "importedName": "NoWi_lockedsl1.5_def_entryModerejection_targetRR2_minReadyTimeframes3_c55",
+          "netPnl": 40,
+          "savedReloadMatches": true
+        },
+        {
+          "strategy": "NoWickImbalance",
+          "name": "NoWi_lockedsl1.5_def_entryModetap_targetRR1_minReadyTimeframes2_c55",
+          "requestedStop": 1.5,
+          "baselineStop": 1.5,
+          "recordedStop": 1.5,
+          "importedStop": 1.5,
+          "importedName": "NoWi_lockedsl1.5_def_entryModetap_targetRR1_minReadyTimeframes2_c55",
+          "netPnl": 30,
+          "savedReloadMatches": true
+        },
+        {
+          "strategy": "RSI",
+          "name": "RSI_sl0.8_default_c55",
+          "requestedStop": 0.8,
+          "baselineStop": 0.8,
+          "recordedStop": 0.8,
+          "importedStop": 0.8,
+          "importedName": "RSI_sl0.8_default_c55",
+          "netPnl": 20,
+          "savedReloadMatches": true
+        },
+        {
+          "strategy": "RSI",
+          "name": "RSI_sl0.5_default_c55",
+          "requestedStop": 0.5,
+          "baselineStop": 0.8,
+          "recordedStop": 0.5,
+          "importedStop": 0.5,
+          "importedName": "RSI_sl0.5_default_c55",
+          "netPnl": 10,
+          "savedReloadMatches": true
+        }
+      ],
+      "csv": "strategy,configurationName,timeframe,lockedStopLoss,stopLossPercent,tierLabel,tier1Target,tier2Target,tier3Target,confidence,netPnl,trades,winRate,maxDrawdown,profitFactor,expectancy,avgWin,avgLoss,fees,elapsed\nNoWickImbalance,NoWi_lockedsl1.5_def_entryModerejection_targetRR2_minReadyTimeframes3_c55,15m,1.5,1.5,default,,,,0.55,40.00,2,50.00,0.10,2.00,5.00,20.00,-10.00,2.00,0.1\nNoWickImbalance,NoWi_lockedsl1.5_def_entryModetap_targetRR1_minReadyTimeframes2_c55,15m,1.5,1.5,default,,,,0.55,30.00,2,50.00,0.10,2.00,5.00,20.00,-10.00,2.00,0.1\nRSI,RSI_sl0.8_default_c55,15m,0.8,0.8,default,0.007,0.01,0.015,0.55,20.00,2,50.00,0.10,2.00,5.00,20.00,-10.00,2.00,0.1\nRSI,RSI_sl0.5_default_c55,15m,0.8,0.5,default,0.007,0.01,0.015,0.55,10.00,2,50.00,0.10,2.00,5.00,20.00,-10.00,2.00,0.1",
+      "noWickLabels": [
+        "Config NoWi_lockedsl1.5_def_entryModerejection_targetRR2_minReadyTimeframes3_c55 \u00b7 TF 15m \u00b7 Stop setting 1.5% \u00b7 Locked SL 1.5% \u00b7 Tiers default (N/A / N/A / N/A) \u00b7 conf 55%",
+        "Config NoWi_lockedsl1.5_def_entryModetap_targetRR1_minReadyTimeframes2_c55 \u00b7 TF 15m \u00b7 Stop setting 1.5% \u00b7 Locked SL 1.5% \u00b7 Tiers default (N/A / N/A / N/A) \u00b7 conf 55%"
+      ],
+      "legacyPreserved": true,
+      "oldNativeUnavailability": [
+        {
+          "stop": null,
+          "name": null
+        },
+        {
+          "stop": null,
+          "name": null
+        },
+        {
+          "stop": null,
+          "name": null
+        },
+        {
+          "stop": null,
+          "name": null
+        }
+      ]
+    }
+  ],
+  "rawStdoutSha256": "233f37ad933ebb00748966cb7f84bc4fd41e3008e22355461147f69071f75bb0"
+}

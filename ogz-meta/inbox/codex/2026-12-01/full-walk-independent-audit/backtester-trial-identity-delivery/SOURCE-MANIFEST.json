@@ -1,0 +1,42 @@
+{
+  "base": {
+    "head": "4aa2876b20080720bdb2ef8a17a5f5ed6cd69a52",
+    "sourceSha256": {
+      "config/internals.json": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "config/settings.json": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae",
+      "tools/matrix-sweep.js": "7b282ded9859dfe5f974f622b80b0ef2ea6de6f972a5974b08e9d420638b0c08",
+      "tools/harvest-pattern-pack.js": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+      "foundation/ConfigLoader.js": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "core/AtomicWrite.js": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+      "tools/fee-profiles.js": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283",
+      "tools/tuning-profiles.js": "0dfd1d884d7e317f08bf785474769a9d7a96dbd292ce682bee909b0f0a3d813d",
+      "tools/backtest-worker-env.js": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+      "tools/instrument-env.js": "d5875a4050f36d91c551d24698ce5ef2ef03229cdfb83053e9f8ecc6956c7375",
+      "core/DataFileInstrument.js": "f0695f028b6a16ede82c2f91781da668141900a62688c35f7e00c7a49defe4b9",
+      "core/OutputPaths.js": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "tools/strategy-lab.js": "9801d7d4fb7f9241e4878d04350a066d72a7a6bb509c02415181be6799409191",
+      "tools/campaign-integrity.js": "43480f6a456ec9bcd4d2f0ebeef7fc6f22fd9c403743518ba8e3a48fe76f9bbf",
+      "public/command-center.html": "a197d9df126d8df03143d2c20ff3f362c1339ad01a0f8e6dfb940298aa6549e9"
+    }
+  },
+  "candidate": {
+    "ref": "current working source, inherited non-target bytes retained",
+    "sourceSha256": {
+      "config/internals.json": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "config/settings.json": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae",
+      "tools/matrix-sweep.js": "66fd5987c21e7c3dda5f3fd20b5888b193f3b1be30e5f7e871a0d77db27e043b",
+      "tools/harvest-pattern-pack.js": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+      "foundation/ConfigLoader.js": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "core/AtomicWrite.js": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+      "tools/fee-profiles.js": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283",
+      "tools/tuning-profiles.js": "0dfd1d884d7e317f08bf785474769a9d7a96dbd292ce682bee909b0f0a3d813d",
+      "tools/backtest-worker-env.js": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+      "tools/instrument-env.js": "d5875a4050f36d91c551d24698ce5ef2ef03229cdfb83053e9f8ecc6956c7375",
+      "core/DataFileInstrument.js": "f0695f028b6a16ede82c2f91781da668141900a62688c35f7e00c7a49defe4b9",
+      "core/OutputPaths.js": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "tools/strategy-lab.js": "f0b842185bc0f3c78adc2df9eb1fbeea58cbc50f0a8bceb92a33e660dc3025a0",
+      "tools/campaign-integrity.js": "43480f6a456ec9bcd4d2f0ebeef7fc6f22fd9c403743518ba8e3a48fe76f9bbf",
+      "public/command-center.html": "9c51fe1d7d9591a9b9e81f2c5d3708a23dea7f68f2db5788f354909f828b70d0"
+    }
+  }
+}

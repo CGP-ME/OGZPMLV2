@@ -1,0 +1,113 @@
+{
+  "utc": "2026-12-01T19:20:53.195718+00:00",
+  "verdict": "No introduced blocker found in the reviewed configuration-name/stop-setting transport; separate pre-existing Lab reuse limitation disclosed",
+  "candidate_tree": "80a9fcf4594b83b1db93263631247c6487a9332a",
+  "base": "4aa2876b20080720bdb2ef8a17a5f5ed6cd69a52",
+  "branch": "codex/archive-legacy-env",
+  "head": "4aa2876b20080720bdb2ef8a17a5f5ed6cd69a52",
+  "index_sha256": "876108b8c010f3c5812b4173af987551610f6ee6c4188b15a9b15cf2638289cf",
+  "tracked_status": " M CHANGELOG.md\n M config/internals.json\n M config/settings.json\n M core/ExitContractManager.js\n M core/OrderExecutor.js\n M core/StateManager.js\n M core/StrategyOrchestrator.js\n M core/TradingLoop.js\n M core/dto/DecisionLedgerSchema.js\n M foundation/ConfigLoader.js\n M modules/DonchianBreakout.js\n M modules/EMATrendRetest.js\n M modules/PropSafeEMAPullback.js\n M modules/RSI2MeanReversion.js\n M modules/TimeSeriesMomentum.js\n M ogzprime-ssl-server.js\nM  public/command-center.html\n M test/mercury-astra-challenger.test.js\n M test/session-router-fail-safe.test.js\n M test/trade-replay-capture-contract.test.js\nM  tools/matrix-sweep.js\nM  tools/strategy-lab.js\n M trai_brain/mercury-bridge/react-loop.js",
+  "source_checks": [
+    {
+      "path": "config/internals.json",
+      "expected_sha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "current_working_sha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "unchanged": true
+    },
+    {
+      "path": "config/settings.json",
+      "expected_sha256": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae",
+      "current_working_sha256": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae",
+      "unchanged": true
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "expected_sha256": "66fd5987c21e7c3dda5f3fd20b5888b193f3b1be30e5f7e871a0d77db27e043b",
+      "current_working_sha256": "66fd5987c21e7c3dda5f3fd20b5888b193f3b1be30e5f7e871a0d77db27e043b",
+      "unchanged": true
+    },
+    {
+      "path": "tools/harvest-pattern-pack.js",
+      "expected_sha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+      "current_working_sha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+      "unchanged": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "expected_sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "current_working_sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "unchanged": true
+    },
+    {
+      "path": "core/AtomicWrite.js",
+      "expected_sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+      "current_working_sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+      "unchanged": true
+    },
+    {
+      "path": "tools/fee-profiles.js",
+      "expected_sha256": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283",
+      "current_working_sha256": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283",
+      "unchanged": true
+    },
+    {
+      "path": "tools/tuning-profiles.js",
+      "expected_sha256": "0dfd1d884d7e317f08bf785474769a9d7a96dbd292ce682bee909b0f0a3d813d",
+      "current_working_sha256": "0dfd1d884d7e317f08bf785474769a9d7a96dbd292ce682bee909b0f0a3d813d",
+      "unchanged": true
+    },
+    {
+      "path": "tools/backtest-worker-env.js",
+      "expected_sha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+      "current_working_sha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+      "unchanged": true
+    },
+    {
+      "path": "tools/instrument-env.js",
+      "expected_sha256": "d5875a4050f36d91c551d24698ce5ef2ef03229cdfb83053e9f8ecc6956c7375",
+      "current_working_sha256": "d5875a4050f36d91c551d24698ce5ef2ef03229cdfb83053e9f8ecc6956c7375",
+      "unchanged": true
+    },
+    {
+      "path": "core/DataFileInstrument.js",
+      "expected_sha256": "f0695f028b6a16ede82c2f91781da668141900a62688c35f7e00c7a49defe4b9",
+      "current_working_sha256": "f0695f028b6a16ede82c2f91781da668141900a62688c35f7e00c7a49defe4b9",
+      "unchanged": true
+    },
+    {
+      "path": "core/OutputPaths.js",
+      "expected_sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "current_working_sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "unchanged": true
+    },
+    {
+      "path": "tools/strategy-lab.js",
+      "expected_sha256": "f0b842185bc0f3c78adc2df9eb1fbeea58cbc50f0a8bceb92a33e660dc3025a0",
+      "current_working_sha256": "f0b842185bc0f3c78adc2df9eb1fbeea58cbc50f0a8bceb92a33e660dc3025a0",
+      "unchanged": true
+    },
+    {
+      "path": "tools/campaign-integrity.js",
+      "expected_sha256": "43480f6a456ec9bcd4d2f0ebeef7fc6f22fd9c403743518ba8e3a48fe76f9bbf",
+      "current_working_sha256": "43480f6a456ec9bcd4d2f0ebeef7fc6f22fd9c403743518ba8e3a48fe76f9bbf",
+      "unchanged": true
+    },
+    {
+      "path": "public/command-center.html",
+      "expected_sha256": "9c51fe1d7d9591a9b9e81f2c5d3708a23dea7f68f2db5788f354909f828b70d0",
+      "current_working_sha256": "9c51fe1d7d9591a9b9e81f2c5d3708a23dea7f68f2db5788f354909f828b70d0",
+      "unchanged": true
+    }
+  ],
+  "reviewer_execution": "No new tests, diagnostic executions or trading imports. Source/static receipt reads and evidence writes only.",
+  "author_evidence_sequence": "Read only after INITIAL-SOURCE-CONCLUSION and INITIAL-FREEZE were written.",
+  "final_files": {
+    "AUTHOR-EVIDENCE-ASSESSMENT.json": "ced77491ac5ee958d784bf6cb5b96b7fd5835e70abe3a41d971de0bd6ca1098d",
+    "AUTHOR-EVIDENCE-READS.jsonl": "e3bc9c66b199400d610b6f91d67e05de075bc3327e8c1703a9940c8a3985dfe5",
+    "INITIAL-FREEZE.json": "888f565d28341a1608e2ad5e76aefe437195703d9bd839afa729f6fe3282fe40",
+    "INITIAL-SOURCE-CONCLUSION.md": "06cd4ed2bcff250ab06ce129901b5cfeb58ebde3cc99449f7f704f245fa06ec9",
+    "READS.jsonl": "266419933e8ccae114d06e09ef83ec863dfaebcf85b3852720f3cf2492586010",
+    "REVIEW.md": "a83b83f1482238e979e6f9041b608c06792d96a9bba394785399324fda4fdf47",
+    "SOURCE-IDENTITY.json": "caa8f459b68375ed9798be6ac3ffd7679a45d16f860aa1f97106b0049a70e738"
+  }
+}

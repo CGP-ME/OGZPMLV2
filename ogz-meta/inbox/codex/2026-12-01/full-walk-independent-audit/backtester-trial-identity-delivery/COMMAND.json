@@ -1,0 +1,24 @@
+{
+  "startedAtUtc": "2026-12-01T18:59:05.861523+00:00",
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-trial-identity-delivery/fixtures/run.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-trial-identity-delivery/fixtures/flow.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-trial-identity-delivery/fixtures/browser.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-trial-identity-delivery/fixtures/source-bundle.json",
+    "--",
+    "python3",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-trial-identity-delivery/fixtures/run.py"
+  ],
+  "fixtureSha256": {
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-trial-identity-delivery/fixtures/run.py": "1ce9a57cdd56d77dded54ee35d18da858a24b297fe7bcfec5b0a7f7b201c3db7",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-trial-identity-delivery/fixtures/flow.cjs": "fec62e4284675586c84befa06561cf4c4b68fd88b9fff6c262d5503cefa4c259",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-trial-identity-delivery/fixtures/browser.cjs": "d9dde25cd048979d25e6d4e70821e04b5ce2430394c3f47f24af487e0b96fe7d",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-trial-identity-delivery/fixtures/source-bundle.json": "593206a7401dc31e6401b60566dc3347d2f5d6ba5a27c3e22e9fd2cbf990f9fb"
+  }
+}

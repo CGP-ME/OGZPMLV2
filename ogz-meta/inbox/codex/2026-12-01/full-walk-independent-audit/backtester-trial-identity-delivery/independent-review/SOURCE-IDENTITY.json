@@ -1,0 +1,130 @@
+{
+  "utc": "2026-12-01T19:12:14.585749+00:00",
+  "tree": "80a9fcf4594b83b1db93263631247c6487a9332a",
+  "base": "4aa2876b20080720bdb2ef8a17a5f5ed6cd69a52",
+  "supplied_manifest_sha256": "bb0a94fd7df7b1d985074f8ad4113a7083a3fe60e270602ce3222f46588e08f2",
+  "files": [
+    {
+      "path": "config/internals.json",
+      "source": "working dependency pinned by supplied manifest",
+      "sha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "expected": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "match": true,
+      "lines": 2939
+    },
+    {
+      "path": "config/settings.json",
+      "source": "working dependency pinned by supplied manifest",
+      "sha256": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae",
+      "expected": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae",
+      "match": true,
+      "lines": 3948
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "source": "80a9fcf4594b83b1db93263631247c6487a9332a",
+      "sha256": "66fd5987c21e7c3dda5f3fd20b5888b193f3b1be30e5f7e871a0d77db27e043b",
+      "expected": "66fd5987c21e7c3dda5f3fd20b5888b193f3b1be30e5f7e871a0d77db27e043b",
+      "match": true,
+      "lines": 1155
+    },
+    {
+      "path": "tools/harvest-pattern-pack.js",
+      "source": "working dependency pinned by supplied manifest",
+      "sha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+      "expected": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+      "match": true,
+      "lines": 333
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "source": "working dependency pinned by supplied manifest",
+      "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "expected": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "match": true,
+      "lines": 4658
+    },
+    {
+      "path": "core/AtomicWrite.js",
+      "source": "working dependency pinned by supplied manifest",
+      "sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+      "expected": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+      "match": true,
+      "lines": 57
+    },
+    {
+      "path": "tools/fee-profiles.js",
+      "source": "working dependency pinned by supplied manifest",
+      "sha256": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283",
+      "expected": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283",
+      "match": true,
+      "lines": 50
+    },
+    {
+      "path": "tools/tuning-profiles.js",
+      "source": "working dependency pinned by supplied manifest",
+      "sha256": "0dfd1d884d7e317f08bf785474769a9d7a96dbd292ce682bee909b0f0a3d813d",
+      "expected": "0dfd1d884d7e317f08bf785474769a9d7a96dbd292ce682bee909b0f0a3d813d",
+      "match": true,
+      "lines": 39
+    },
+    {
+      "path": "tools/backtest-worker-env.js",
+      "source": "working dependency pinned by supplied manifest",
+      "sha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+      "expected": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+      "match": true,
+      "lines": 235
+    },
+    {
+      "path": "tools/instrument-env.js",
+      "source": "working dependency pinned by supplied manifest",
+      "sha256": "d5875a4050f36d91c551d24698ce5ef2ef03229cdfb83053e9f8ecc6956c7375",
+      "expected": "d5875a4050f36d91c551d24698ce5ef2ef03229cdfb83053e9f8ecc6956c7375",
+      "match": true,
+      "lines": 15
+    },
+    {
+      "path": "core/DataFileInstrument.js",
+      "source": "working dependency pinned by supplied manifest",
+      "sha256": "f0695f028b6a16ede82c2f91781da668141900a62688c35f7e00c7a49defe4b9",
+      "expected": "f0695f028b6a16ede82c2f91781da668141900a62688c35f7e00c7a49defe4b9",
+      "match": true,
+      "lines": 129
+    },
+    {
+      "path": "core/OutputPaths.js",
+      "source": "working dependency pinned by supplied manifest",
+      "sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "expected": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "match": true,
+      "lines": 95
+    },
+    {
+      "path": "tools/strategy-lab.js",
+      "source": "80a9fcf4594b83b1db93263631247c6487a9332a",
+      "sha256": "f0b842185bc0f3c78adc2df9eb1fbeea58cbc50f0a8bceb92a33e660dc3025a0",
+      "expected": "f0b842185bc0f3c78adc2df9eb1fbeea58cbc50f0a8bceb92a33e660dc3025a0",
+      "match": true,
+      "lines": 553
+    },
+    {
+      "path": "tools/campaign-integrity.js",
+      "source": "working dependency pinned by supplied manifest",
+      "sha256": "43480f6a456ec9bcd4d2f0ebeef7fc6f22fd9c403743518ba8e3a48fe76f9bbf",
+      "expected": "43480f6a456ec9bcd4d2f0ebeef7fc6f22fd9c403743518ba8e3a48fe76f9bbf",
+      "match": true,
+      "lines": 541
+    },
+    {
+      "path": "public/command-center.html",
+      "source": "80a9fcf4594b83b1db93263631247c6487a9332a",
+      "sha256": "9c51fe1d7d9591a9b9e81f2c5d3708a23dea7f68f2db5788f354909f828b70d0",
+      "expected": "9c51fe1d7d9591a9b9e81f2c5d3708a23dea7f68f2db5788f354909f828b70d0",
+      "match": true,
+      "lines": 796
+    }
+  ],
+  "alignment_continuity": "All ten line counts and hashes match original completed alignment. Initial ogz-meta/AGENTS.md comparison literal omitted one 9; original ALIGNMENT-RECEIPT.md line 25 and parent independently confirmed unchanged actual hash e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf.",
+  "prior_exposure": "Current filename-only discovery inadvertently returned earlier backtester packet directory names and SOURCE-MANIFEST paths. No contents of earlier technical packets were opened. Assigned SOURCE-MANIFEST is the sole author technical artifact read before independent source conclusion. Prior completed Pine audit/review and strategy research context exists; neither supplies findings for this question."
+}

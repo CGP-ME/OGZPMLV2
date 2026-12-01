@@ -234,6 +234,7 @@ function normalizeMatrixResult(result) {
     fees: finiteNumber(result.fees),
     confidence: result.conf ?? null,
     lockedStopLoss: result.lockedSL ?? null,
+    stopLossPercent: result.stopLossPercent ?? null,
     tiers: result.tiers || null,
     reportPath: result.reportPath || null,
     hasWorkerReportPointer,

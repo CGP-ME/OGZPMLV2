@@ -227,9 +227,9 @@
       const percent = number => Number.isFinite(number) ? `${number}%` : 'N/A';
       const tierPercent = target => Number.isFinite(target) ? percent(target * 100) : 'N/A';
       const parameters = config.parameterFormat === 'native'
-        ? `TF ${config.timeframe ?? 'N/A'} · Locked SL ${percent(config.lockedStopLoss)} · Tiers ${config.tierLabel ?? 'N/A'} (${tierPercent(config.tier1Target)} / ${tierPercent(config.tier2Target)} / ${tierPercent(config.tier3Target)})`
+        ? `TF ${config.timeframe ?? 'N/A'} · Stop setting ${percent(config.stopLossPercent)} · Locked SL ${percent(config.lockedStopLoss)} · Tiers ${config.tierLabel ?? 'N/A'} (${tierPercent(config.tier1Target)} / ${tierPercent(config.tier2Target)} / ${tierPercent(config.tier3Target)})`
         : `SL ${value(config.stopLoss)} · TP ${value(config.takeProfit)}`;
-      return `${parameters} · conf ${Number.isFinite(config.confidence) ? (config.confidence * 100).toFixed(0) + '%' : 'N/A'}`;
+      return `${config.configurationName ? 'Config ' + config.configurationName + ' · ' : ''}${parameters} · conf ${Number.isFinite(config.confidence) ? (config.confidence * 100).toFixed(0) + '%' : 'N/A'}`;
     }
 
     function matrixParameterHtml(config) {
@@ -242,7 +242,9 @@
         rank: i + 1,
         strategy: r.strategy || 'Unknown',
         parameterFormat: ['timeframe', 'lockedStopLoss', 'tierLabel', 'tier1Target', 'tier2Target', 'tier3Target'].some(key => Object.prototype.hasOwnProperty.call(r, key)) ? 'native' : 'legacy',
+        configurationName: r.configurationName || null,
         timeframe: r.timeframe || null,
+        stopLossPercent: parameterNumber(r.stopLossPercent),
         lockedStopLoss: parameterNumber(r.lockedStopLoss),
         tierLabel: r.tierLabel || null,
         tier1Target: parameterNumber(r.tier1Target),
