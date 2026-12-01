@@ -1,0 +1,34 @@
+{
+  "frozen_utc": "2026-12-01T20:26:34.602915+00:00",
+  "phase": "caller delta source conclusion before new caller behavior evidence",
+  "tree": "1d831238d1f76e596f49881bdce71bff5c6d3e82",
+  "base_tree": "3b596c637957196a11ab14e5a88aadbe64875fa0",
+  "original_source_freeze_sha256": "02575b2dc5069ee06002bcfb729a5ba58d0d60a5689611da9d9388d2b633c30e",
+  "files": [
+    {
+      "path": "CALLER-SOURCE-CONCLUSION.md",
+      "sha256": "690d2aa30bd114f90fe71d116d5bd4024e9673a0cf4582e77351dd786620978a",
+      "bytes": 3209
+    },
+    {
+      "path": "CALLER-SOURCE-DIFF.patch",
+      "sha256": "098e38b7161a3cd12ee01ac7a32ba417112a8c9b361209cc1cec1d5fe8eb0380",
+      "bytes": 4890
+    },
+    {
+      "path": "CALLER-SOURCE-READS.json",
+      "sha256": "17ff8b2b9b4643b9e338475a4df026550d4e7bc0d49bc3a1933be292859b52a9",
+      "bytes": 686
+    },
+    {
+      "path": "source/1d831238/core/TradingLoop.js",
+      "sha256": "7a9aeafe6fd1956c2c8ddfbd714aca8ed19f8bf00072cc00c512e0b09c452017",
+      "bytes": 102334
+    },
+    {
+      "path": "source/3b596c63/core/TradingLoop.js",
+      "sha256": "2ebf6ad19b4b473abe6b430f23cf769097b02bc14ca26a921a58dbb0ad3a108e",
+      "bytes": 101787
+    }
+  ]
+}

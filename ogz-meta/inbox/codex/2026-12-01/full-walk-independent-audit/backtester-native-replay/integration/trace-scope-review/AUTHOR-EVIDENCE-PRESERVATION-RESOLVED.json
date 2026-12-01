@@ -1,0 +1,18 @@
+{
+  "verified_utc": "2026-12-01T20:31:59.672520+00:00",
+  "files": [
+    {
+      "versioned_path": "assess-native-v2.py",
+      "expected_sha256": "141261185363df195d33e4fd3d6fa23b58e6a82e140b106494cde46b3e148429",
+      "actual_sha256": "141261185363df195d33e4fd3d6fa23b58e6a82e140b106494cde46b3e148429",
+      "matches": true
+    },
+    {
+      "versioned_path": "BEHAVIOR-v2.json",
+      "expected_sha256": "2df49629d287ba874946db4523cdd618def55c3435f490ccb8ece14aa7fad37f",
+      "actual_sha256": "2df49629d287ba874946db4523cdd618def55c3435f490ccb8ece14aa7fad37f",
+      "matches": true
+    }
+  ],
+  "conclusion": "Exact earlier author versions retained; mutable alias changes were not loss of the frozen evidence."
+}

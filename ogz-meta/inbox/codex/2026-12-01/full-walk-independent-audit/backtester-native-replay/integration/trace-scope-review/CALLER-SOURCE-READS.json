@@ -1,0 +1,40 @@
+{
+  "tree": "1d831238d1f76e596f49881bdce71bff5c6d3e82",
+  "path": "core/TradingLoop.js",
+  "sha256": "7a9aeafe6fd1956c2c8ddfbd714aca8ed19f8bf00072cc00c512e0b09c452017",
+  "lines": 2323,
+  "ranges": [
+    [
+      745,
+      800
+    ],
+    [
+      1065,
+      1110
+    ],
+    [
+      1480,
+      1595
+    ],
+    [
+      1910,
+      1960
+    ],
+    [
+      690,
+      745
+    ]
+  ],
+  "diff_fully_read": true,
+  "unchanged_consumers": "OrderExecutor, TraceSpine and Live Report identical to original 8947b1cf pin; original read basis retained.",
+  "targeted_searches": [
+    {
+      "range": [
+        1272,
+        1881
+      ],
+      "literal": "await ",
+      "matches": []
+    }
+  ]
+}

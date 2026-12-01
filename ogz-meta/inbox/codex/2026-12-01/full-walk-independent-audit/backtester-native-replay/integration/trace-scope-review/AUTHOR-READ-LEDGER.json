@@ -1,0 +1,1082 @@
+{
+  "created_utc": "2026-12-01T20:31:59.693011+00:00",
+  "files": [
+    {
+      "path": "SOURCE-PIN-v2.json",
+      "sha256": "9ede65959ccc2fdd21a85401d7ea73295f24add932100d0ebbffca2a611044d8",
+      "bytes": 1030,
+      "lines": 16,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          16
+        ]
+      ]
+    },
+    {
+      "path": "SOURCE-PIN-v4.json",
+      "sha256": "d45abdedb51bb65d463be323906f7052d44a9e088510e467f03dbffdea360204",
+      "bytes": 1030,
+      "lines": 16,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          16
+        ]
+      ]
+    },
+    {
+      "path": "trace-producer-inventory.json",
+      "sha256": "5db7b062c901830f9a7ebd669f1938dccd936b72504c93bee261b77d99a8ba26",
+      "bytes": 3170,
+      "lines": 169,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          169
+        ]
+      ]
+    },
+    {
+      "path": "assess-native-v2.py",
+      "sha256": "141261185363df195d33e4fd3d6fa23b58e6a82e140b106494cde46b3e148429",
+      "bytes": 13797,
+      "lines": 205,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          205
+        ]
+      ]
+    },
+    {
+      "path": "assess-native-v4.py",
+      "sha256": "7ac28c834639e1266f46fb030e975ab2008f125153c8e33e17e521366d5f97d0",
+      "bytes": 16103,
+      "lines": 232,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          232
+        ]
+      ]
+    },
+    {
+      "path": "fixtures/descriptor.cjs",
+      "sha256": "1a58488613c884b616fe8447370163798e9385a56e58046dbb03589b9283789d",
+      "bytes": 1480,
+      "lines": 25,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          25
+        ]
+      ]
+    },
+    {
+      "path": "fixtures/observe-v2.cjs",
+      "sha256": "615fdc41220522cf67316e29643d609cefecf22dd60c62310b356d2c9b32a28e",
+      "bytes": 2966,
+      "lines": 49,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          49
+        ]
+      ]
+    },
+    {
+      "path": "fixtures/verify-native-v2.py",
+      "sha256": "0bbe12cce34c023b4c18b820f6534fa21fd3440f2c98845dc5dd204362a854c8",
+      "bytes": 9664,
+      "lines": 185,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          185
+        ]
+      ]
+    },
+    {
+      "path": "attempt-05/PURPOSE.md",
+      "sha256": "304b73cfd4c8f2a2a82ea37cb73268c77592ae18f4a3bfd137b8cea270025138",
+      "bytes": 300,
+      "lines": 1,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "path": "attempt-05/fixture-manifest.json",
+      "sha256": "e4bf1eed871bf1976d169404ee45df40c8a96b6d9080e4d9e76310cf9c998ac4",
+      "bytes": 979,
+      "lines": 7,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          7
+        ]
+      ]
+    },
+    {
+      "path": "attempt-05/launcher-receipt.json",
+      "sha256": "39fc223164dfe5715468e6aca3de2d56d2f627067110b0b05201d71eaa16808e",
+      "bytes": 217,
+      "lines": 6,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          6
+        ]
+      ]
+    },
+    {
+      "path": "attempt-05/stderr.txt",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "lines": 1,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "path": "attempt-05/output/source-restoration.json",
+      "sha256": "e79198aaaec09dd9ea8c86fd6c7d6e8964cfdc1cc6548af9d904ddcd64d5a014",
+      "bytes": 2973,
+      "lines": 35,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          35
+        ]
+      ]
+    },
+    {
+      "path": "attempt-05/output/processes.json",
+      "sha256": "9221be8353a5b12fbacfa4dc7dce6c714f4c82ba43ee5d75e9cc682679a229d5",
+      "bytes": 8530,
+      "lines": 275,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          275
+        ]
+      ]
+    },
+    {
+      "path": "attempt-08/fixture-manifest.json",
+      "sha256": "46d4844046b47332f518fc4da074abdbe3f8707a8fda50716d8feea85abf8354",
+      "bytes": 356,
+      "lines": 6,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          6
+        ]
+      ]
+    },
+    {
+      "path": "attempt-08/fixtures/observe.cjs",
+      "sha256": "b58f339ce9e595e2acd63cdd77f07cb8e1ec28ea84ce4c6c0f4e2438adaa8605",
+      "bytes": 3033,
+      "lines": 50,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          50
+        ]
+      ]
+    },
+    {
+      "path": "attempt-08/fixtures/verify-native.py",
+      "sha256": "022e36faf26b418c9fd5a7410411049bb5fea0ed13bca6760402c43824486c6f",
+      "bytes": 10837,
+      "lines": 201,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          201
+        ]
+      ]
+    },
+    {
+      "path": "attempt-08/launcher-receipt.json",
+      "sha256": "12a57c7ddfffeb6898f5052bb4111a36313815f779b1c99115a6556dfcc0aefc",
+      "bytes": 217,
+      "lines": 6,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          6
+        ]
+      ]
+    },
+    {
+      "path": "attempt-08/launcher.stderr",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "lines": 1,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "path": "attempt-08/output/source-restoration.json",
+      "sha256": "ef973db06b2aee1915e3b444f2d11138848c3e9a8654c09a3720d07a8799f8f0",
+      "bytes": 2973,
+      "lines": 35,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          35
+        ]
+      ]
+    },
+    {
+      "path": "attempt-08/output/processes.json",
+      "sha256": "c00cf2d8d253a9b0677e963e8b3698da932aeb73334a1c76688581c5af6847e5",
+      "bytes": 3631,
+      "lines": 137,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          137
+        ]
+      ]
+    },
+    {
+      "path": "attempt-05/output/bad-provider.stdout",
+      "sha256": "3150ceff21d550c6541f9b67cbb961843085077d72ccceb90b2a0b554ff17c8f",
+      "bytes": 1332,
+      "lines": 21,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          21
+        ]
+      ]
+    },
+    {
+      "path": "attempt-05/output/base-single.stdout",
+      "sha256": "bb71b5acc715171f5d18ccb24b9e943db5c36ac4496a72e6bde4613f505416e5",
+      "bytes": 1605,
+      "lines": 25,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          25
+        ]
+      ]
+    },
+    {
+      "path": "attempt-05/output/bundle-forward.stdout",
+      "sha256": "1519d25f5eb179e4d03bbaecf63f9ebbebcc835d4ecbda1a5c6a43c88ebde528",
+      "bytes": 1983,
+      "lines": 30,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          30
+        ]
+      ]
+    },
+    {
+      "path": "attempt-05/output/bundle-partial.stdout",
+      "sha256": "8a688cfebfc6e994e9f759c92b396a5a017135d55bd04caf77ac7c6f84e44e44",
+      "bytes": 1982,
+      "lines": 30,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          30
+        ]
+      ]
+    },
+    {
+      "path": "attempt-05/output/cross-frame.stdout",
+      "sha256": "b2a4641ba6353980401c8357beaef03efc2404fbe9b5065c0980f5e908eca651",
+      "bytes": 1974,
+      "lines": 30,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          30
+        ]
+      ]
+    },
+    {
+      "path": "attempt-05/output/descriptor-bad-provider.stdout",
+      "sha256": "28bc82d650449265823b1fcb1d5e2f84a41f3767601648bfbe6d56a41b24f073",
+      "bytes": 1238,
+      "lines": 1,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "path": "attempt-05/output/descriptor-base-single.stdout",
+      "sha256": "97a670dc4f7dd0441c60cc3bbf4fe22dec33a5d7608fed83375357ede138c3e2",
+      "bytes": 224,
+      "lines": 1,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "path": "attempt-05/output/descriptor-bundle-forward.stdout",
+      "sha256": "7ef1490abd76c70ac1f9317e59d567cc40f8d13a269d5d7f3ab99bc4db41e795",
+      "bytes": 1246,
+      "lines": 1,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "path": "attempt-05/output/descriptor-bundle-partial.stdout",
+      "sha256": "df0e34ccaef30da18e0a7cf644d70a1a969923ca17e03d3d55ffe56bc1009190",
+      "bytes": 1246,
+      "lines": 1,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "path": "attempt-05/output/descriptor-cross-frame.stdout",
+      "sha256": "b5a9b15923f6f72ff92b536d84b72fde08d0721f07a1b559b6b0566a8dce9f6f",
+      "bytes": 1234,
+      "lines": 1,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "path": "attempt-05/output/descriptor-missing-stream.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": []
+    },
+    {
+      "path": "attempt-05/output/descriptor-seven-frames.stdout",
+      "sha256": "cd221f54a228a62a6fe7ebbb86490753981a815dec0968bb559ecce3fb661313",
+      "bytes": 4162,
+      "lines": 1,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "path": "attempt-05/output/descriptor-short-terminal.stdout",
+      "sha256": "7f537cb6088952fc5cc9a6ce657ba854c1a0d9128331f02f659e0cf300718f7c",
+      "bytes": 227,
+      "lines": 1,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "path": "attempt-05/output/descriptor-single-partial.stdout",
+      "sha256": "fad3812cc1e7a90a06a1cbe71abf40fbd05e39866806a1a1c0cfc5b08fada307",
+      "bytes": 227,
+      "lines": 1,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "path": "attempt-05/output/missing-stream.stdout",
+      "sha256": "40cd74145b65b9bf77eea693fcee73e5de8593eefc3d7ae657d28d77e1016221",
+      "bytes": 282,
+      "lines": 3,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "path": "attempt-05/output/seven-frames.stdout",
+      "sha256": "b191297956cde2123e0afaef6877f8758202b9342462fa91a8f29527a3fd5aad",
+      "bytes": 1460,
+      "lines": 23,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          23
+        ]
+      ]
+    },
+    {
+      "path": "attempt-05/output/short-terminal.stdout",
+      "sha256": "dbc057ecf4c89c03f2074bb5892c4c7f76adc1e7203d5d7aba08232871585bf6",
+      "bytes": 3796,
+      "lines": 48,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          48
+        ]
+      ]
+    },
+    {
+      "path": "attempt-05/output/single-partial.stdout",
+      "sha256": "4732ce8f7557d30a1acbcdf4ed91724e2d3148e595d94d91aa77b62f0c14852e",
+      "bytes": 1614,
+      "lines": 25,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          25
+        ]
+      ]
+    },
+    {
+      "path": "attempt-05/output/syntax-BacktestRunner.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": []
+    },
+    {
+      "path": "attempt-05/output/syntax-ConfigLoader.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": []
+    },
+    {
+      "path": "attempt-05/output/syntax-OrderExecutor.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": []
+    },
+    {
+      "path": "attempt-05/output/syntax-TradingLoop.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": []
+    },
+    {
+      "path": "attempt-05/output/syntax-backtest-worker-env.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": []
+    },
+    {
+      "path": "attempt-05/output/syntax-run-empire-v2.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": []
+    },
+    {
+      "path": "attempt-05/output/bad-provider.stderr",
+      "sha256": "e750d73601935d183bcbc4ed2bd51c909f51fab8128cb1980bfa7b1bd479c4a8",
+      "bytes": 642,
+      "lines": 2,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "path": "attempt-05/output/base-single.stderr",
+      "sha256": "ec98d9f24b5c5b3ccece5a97fe02183bff90c871051045ba3e47989fbac56700",
+      "bytes": 634,
+      "lines": 7,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          7
+        ]
+      ]
+    },
+    {
+      "path": "attempt-05/output/bundle-forward.stderr",
+      "sha256": "c65e71915961844da135b50f90cda279931cd927cda539d40cc708582e656e4e",
+      "bytes": 2253,
+      "lines": 28,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          28
+        ]
+      ]
+    },
+    {
+      "path": "attempt-05/output/bundle-partial.stderr",
+      "sha256": "c65e71915961844da135b50f90cda279931cd927cda539d40cc708582e656e4e",
+      "bytes": 2253,
+      "lines": 28,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          28
+        ]
+      ]
+    },
+    {
+      "path": "attempt-05/output/cross-frame.stderr",
+      "sha256": "ba73782260b81a0bda15e91fcaa22cdd1df412bce753ec31f96a4369e65e4de4",
+      "bytes": 2253,
+      "lines": 28,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          28
+        ]
+      ]
+    },
+    {
+      "path": "attempt-05/output/descriptor-bad-provider.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": []
+    },
+    {
+      "path": "attempt-05/output/descriptor-base-single.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": []
+    },
+    {
+      "path": "attempt-05/output/descriptor-bundle-forward.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": []
+    },
+    {
+      "path": "attempt-05/output/descriptor-bundle-partial.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": []
+    },
+    {
+      "path": "attempt-05/output/descriptor-cross-frame.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": []
+    },
+    {
+      "path": "attempt-05/output/descriptor-missing-stream.stderr",
+      "sha256": "fd4c40a9378ed1aebcf215fb4b28eb696d145f5e4fae98e6da5ac2329d126244",
+      "bytes": 1047,
+      "lines": 17,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          17
+        ]
+      ]
+    },
+    {
+      "path": "attempt-05/output/descriptor-seven-frames.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": []
+    },
+    {
+      "path": "attempt-05/output/descriptor-short-terminal.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": []
+    },
+    {
+      "path": "attempt-05/output/descriptor-single-partial.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": []
+    },
+    {
+      "path": "attempt-05/output/missing-stream.stderr",
+      "sha256": "b559103b84be4009a1e3610f23c7b55b4423872bfb05c2fdf2bff7eb11b1ee1a",
+      "bytes": 1262,
+      "lines": 19,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          19
+        ]
+      ]
+    },
+    {
+      "path": "attempt-05/output/seven-frames.stderr",
+      "sha256": "5bfc5aa1ba3d8d1c09fbb77e84e89df8cfe29a2e2bb2034692e3b98bcb187995",
+      "bytes": 158,
+      "lines": 1,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "path": "attempt-05/output/short-terminal.stderr",
+      "sha256": "4323d321aa806f52a7567b127a4c7713d420026e0488252d9cfd2262d1e68e6b",
+      "bytes": 1530,
+      "lines": 19,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          19
+        ]
+      ]
+    },
+    {
+      "path": "attempt-05/output/single-partial.stderr",
+      "sha256": "ec98d9f24b5c5b3ccece5a97fe02183bff90c871051045ba3e47989fbac56700",
+      "bytes": 634,
+      "lines": 7,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          7
+        ]
+      ]
+    },
+    {
+      "path": "attempt-05/output/syntax-BacktestRunner.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": []
+    },
+    {
+      "path": "attempt-05/output/syntax-ConfigLoader.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": []
+    },
+    {
+      "path": "attempt-05/output/syntax-OrderExecutor.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": []
+    },
+    {
+      "path": "attempt-05/output/syntax-TradingLoop.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": []
+    },
+    {
+      "path": "attempt-05/output/syntax-backtest-worker-env.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": []
+    },
+    {
+      "path": "attempt-05/output/syntax-run-empire-v2.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": []
+    },
+    {
+      "path": "attempt-08/output/bundle-partial.stdout",
+      "sha256": "21b99804c84b90131b5b0959d43835d52eccf3d1b41480328563f1e5afa6c220",
+      "bytes": 1982,
+      "lines": 30,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          30
+        ]
+      ]
+    },
+    {
+      "path": "attempt-08/output/cross-frame.stdout",
+      "sha256": "d6f23fbab0e8f3828808f9fbfab808d4e48cb1441693f06fee0935304c31b44c",
+      "bytes": 1973,
+      "lines": 30,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          30
+        ]
+      ]
+    },
+    {
+      "path": "attempt-08/output/descriptor-bundle-partial.stdout",
+      "sha256": "df0e34ccaef30da18e0a7cf644d70a1a969923ca17e03d3d55ffe56bc1009190",
+      "bytes": 1246,
+      "lines": 1,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "path": "attempt-08/output/descriptor-cross-frame.stdout",
+      "sha256": "b5a9b15923f6f72ff92b536d84b72fde08d0721f07a1b559b6b0566a8dce9f6f",
+      "bytes": 1234,
+      "lines": 1,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "path": "attempt-08/output/descriptor-observation-stop.stdout",
+      "sha256": "ad2c3151ed17f9350bd5a200582c7fc01196dbffbe3b58fa5e7de4b6a50b6eb7",
+      "bytes": 653,
+      "lines": 1,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "path": "attempt-08/output/observation-stop.stdout",
+      "sha256": "68e11e808ddc37b528390d97283629334fd4572491441152c48a3be25d15441b",
+      "bytes": 1631,
+      "lines": 25,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          25
+        ]
+      ]
+    },
+    {
+      "path": "attempt-08/output/syntax-BacktestRunner.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": []
+    },
+    {
+      "path": "attempt-08/output/syntax-ConfigLoader.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": []
+    },
+    {
+      "path": "attempt-08/output/syntax-OrderExecutor.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": []
+    },
+    {
+      "path": "attempt-08/output/syntax-TradingLoop.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": []
+    },
+    {
+      "path": "attempt-08/output/syntax-backtest-worker-env.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": []
+    },
+    {
+      "path": "attempt-08/output/syntax-run-empire-v2.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": []
+    },
+    {
+      "path": "attempt-08/output/bundle-partial.stderr",
+      "sha256": "c65e71915961844da135b50f90cda279931cd927cda539d40cc708582e656e4e",
+      "bytes": 2253,
+      "lines": 28,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          28
+        ]
+      ]
+    },
+    {
+      "path": "attempt-08/output/cross-frame.stderr",
+      "sha256": "ba73782260b81a0bda15e91fcaa22cdd1df412bce753ec31f96a4369e65e4de4",
+      "bytes": 2253,
+      "lines": 28,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          28
+        ]
+      ]
+    },
+    {
+      "path": "attempt-08/output/descriptor-bundle-partial.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": []
+    },
+    {
+      "path": "attempt-08/output/descriptor-cross-frame.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": []
+    },
+    {
+      "path": "attempt-08/output/descriptor-observation-stop.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": []
+    },
+    {
+      "path": "attempt-08/output/observation-stop.stderr",
+      "sha256": "ec98d9f24b5c5b3ccece5a97fe02183bff90c871051045ba3e47989fbac56700",
+      "bytes": 634,
+      "lines": 7,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": [
+        [
+          1,
+          7
+        ]
+      ]
+    },
+    {
+      "path": "attempt-08/output/syntax-BacktestRunner.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": []
+    },
+    {
+      "path": "attempt-08/output/syntax-ConfigLoader.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": []
+    },
+    {
+      "path": "attempt-08/output/syntax-OrderExecutor.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": []
+    },
+    {
+      "path": "attempt-08/output/syntax-TradingLoop.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": []
+    },
+    {
+      "path": "attempt-08/output/syntax-backtest-worker-env.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": []
+    },
+    {
+      "path": "attempt-08/output/syntax-run-empire-v2.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "reading": "full text displayed and read; empty streams explicitly inspected",
+      "ranges": []
+    },
+    {
+      "path": "BEHAVIOR-v2.json",
+      "sha256": "2df49629d287ba874946db4523cdd618def55c3435f490ccb8ece14aa7fad37f",
+      "bytes": 630354,
+      "lines": 26240,
+      "reading": "structured parse and byte/hash validation; not full human prose reading"
+    },
+    {
+      "path": "BEHAVIOR-v4.json",
+      "sha256": "e533298d12d35b4e89b8f191daee816a7535d7ceeb1d2bd503f83380875c2428",
+      "bytes": 734690,
+      "lines": 30608,
+      "reading": "structured parse and byte/hash validation; not full human prose reading"
+    },
+    {
+      "path": "fixtures/source-pack-v2.json",
+      "sha256": "d9a44a3afef7c83c352c74dd12d7b0370ad44479aaa595ad8697145ed39379a2",
+      "bytes": 1131607,
+      "lines": 1,
+      "reading": "structured parse and byte/hash validation; not full human prose reading"
+    },
+    {
+      "path": "attempt-08/fixtures/source-pack.json",
+      "sha256": "0bf2f3d90b7b4aa64149c40b4c888ded41b0f38f9fc2410aa44968c4235a7bf8",
+      "bytes": 1132443,
+      "lines": 1,
+      "reading": "structured parse and byte/hash validation; not full human prose reading"
+    }
+  ],
+  "structured_raw_receipts": "Complete input byte/hash records and exact parsed-row counts are retained in both ATTEMPT-*-RECEIPT-ASSESSMENT.json files. The raw JSON/JSONL files are parsed as data, not represented as full manual line reads.",
+  "recovered_display_truncation": "Combined attempt-05 fixture/log display exceeded the outer tool budget; all child stdout was reread in full separately. Complete fixtures and stderr remained visible.",
+  "manual_raw_examples": {
+    "attempt-08/output/bundle-partial/observed.jsonl": [
+      223,
+      229,
+      230,
+      302,
+      307,
+      308
+    ],
+    "attempt-08/output/cross-frame/observed.jsonl": [
+      245,
+      251,
+      252,
+      322,
+      327,
+      328
+    ]
+  }
+}

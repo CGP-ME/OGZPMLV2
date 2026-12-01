@@ -1,0 +1,2119 @@
+{
+  "atUtc": "2026-12-01T20:32:21.441508+00:00",
+  "scope": "saved author evidence and pinned source continuation only; no trading execution by reviewer",
+  "entries": [
+    {
+      "path": "SOURCE-PIN-v1.json",
+      "sha256": "0abc797696cb827ca4ab178865653d495ef44295c90be92ca4f9335ed122b32e",
+      "bytes": 959,
+      "lines": 15,
+      "method": "full text or complete changed patch read; versioned source pin identities examined"
+    },
+    {
+      "path": "SOURCE-PIN-v2.json",
+      "sha256": "9ede65959ccc2fdd21a85401d7ea73295f24add932100d0ebbffca2a611044d8",
+      "bytes": 1030,
+      "lines": 16,
+      "method": "full text or complete changed patch read; versioned source pin identities examined"
+    },
+    {
+      "path": "SOURCE-PIN-v3.json",
+      "sha256": "cf8ce3353e2818f191c3649dd0baebaf10fb152a2a39938ff1b684fdfa8e2719",
+      "bytes": 1030,
+      "lines": 16,
+      "method": "full text or complete changed patch read; versioned source pin identities examined"
+    },
+    {
+      "path": "SOURCE-PIN-v4.json",
+      "sha256": "d45abdedb51bb65d463be323906f7052d44a9e088510e467f03dbffdea360204",
+      "bytes": 1030,
+      "lines": 16,
+      "method": "full text or complete changed patch read; versioned source pin identities examined"
+    },
+    {
+      "path": "SOURCE-PIN.json",
+      "sha256": "fd8eff35bdf906d3a2835a1ee04e5a5931e29feb7e4fdb1c368847c9c1aa1690",
+      "bytes": 1030,
+      "lines": 16,
+      "method": "full text or complete changed patch read; versioned source pin identities examined"
+    },
+    {
+      "path": "trace-scope-delta.patch",
+      "sha256": "e9cccd7baadd07cf88f4d9e992dd1d689c6cb6263ec41bb85858a3fde6101085",
+      "bytes": 9141,
+      "lines": 172,
+      "method": "full text or complete changed patch read; versioned source pin identities examined"
+    },
+    {
+      "path": "review-resolution-delta.patch",
+      "sha256": "416b2b3ecad6513f6300bf43c68e0ba73fac7b3c3eac0050a3d72beee2d9f31f",
+      "bytes": 4630,
+      "lines": 71,
+      "method": "full text or complete changed patch read; versioned source pin identities examined"
+    },
+    {
+      "path": "warmup-exit-delta.patch",
+      "sha256": "129ddc52c71423a64fd63a9e8a3e8c06c59dd142d88c48f190d31c9ecf767634",
+      "bytes": 571,
+      "lines": 16,
+      "method": "full text or complete changed patch read; versioned source pin identities examined"
+    },
+    {
+      "path": "assess-native-v2.py",
+      "sha256": "141261185363df195d33e4fd3d6fa23b58e6a82e140b106494cde46b3e148429",
+      "bytes": 13797,
+      "lines": 205,
+      "method": "full text or complete changed patch read; versioned source pin identities examined"
+    },
+    {
+      "path": "assess-native.py",
+      "sha256": "27db04e5a66ece0fa9a7db1af4f0ef5391733299afd1f440469c3026a49b35de",
+      "bytes": 16875,
+      "lines": 243,
+      "method": "full text or complete changed patch read; versioned source pin identities examined"
+    },
+    {
+      "path": "attempt-06/BASELINE-BOUNDARIES.json",
+      "sha256": "08a49b863e2bd81fc275b7a33eb77893932c538ea7d6ffc8bf842eb74a96e864",
+      "bytes": 3412,
+      "lines": 90,
+      "method": "full text or complete changed patch read; versioned source pin identities examined"
+    },
+    {
+      "path": "BEHAVIOR-v2.json",
+      "sha256": "2df49629d287ba874946db4523cdd618def55c3435f490ccb8ece14aa7fad37f",
+      "bytes": 630354,
+      "lines": 26240,
+      "method": "complete JSON parsed; all assertion flags, cases, limits and normalized check families examined; not manual reading of every expanded JSON line"
+    },
+    {
+      "path": "BEHAVIOR.json",
+      "sha256": "309a84c5f3adefe22a637af4468c6fde4c45f1a492560d9d33411f9cf3cb8d05",
+      "bytes": 758239,
+      "lines": 31551,
+      "method": "complete JSON parsed; all assertion flags, cases, limits and normalized check families examined; not manual reading of every expanded JSON line"
+    },
+    {
+      "path": "fixtures/source-pack-v1.json",
+      "sha256": "f21d113546e635033f35043351c6fcae3add39e90076b8e26142a980fa4aa9e1",
+      "bytes": 1128719,
+      "lines": 1,
+      "method": "complete wrapper decoded; all 28 embedded blob hashes verified; relevant source ranges separately recorded"
+    },
+    {
+      "path": "fixtures/source-pack-v2.json",
+      "sha256": "d9a44a3afef7c83c352c74dd12d7b0370ad44479aaa595ad8697145ed39379a2",
+      "bytes": 1131607,
+      "lines": 1,
+      "method": "complete wrapper decoded; all 28 embedded blob hashes verified; relevant source ranges separately recorded"
+    },
+    {
+      "path": "fixtures/source-pack-v3.json",
+      "sha256": "2799765565f04f55159cdcf054cf74e18164d56aa9ed6b4dddd206252bbd97be",
+      "bytes": 1132259,
+      "lines": 1,
+      "method": "complete wrapper decoded; all 28 embedded blob hashes verified; relevant source ranges separately recorded"
+    },
+    {
+      "path": "fixtures/source-pack-v4.json",
+      "sha256": "0bf2f3d90b7b4aa64149c40b4c888ded41b0f38f9fc2410aa44968c4235a7bf8",
+      "bytes": 1132443,
+      "lines": 1,
+      "method": "complete wrapper decoded; all 28 embedded blob hashes verified; relevant source ranges separately recorded"
+    },
+    {
+      "path": "attempt-10/fixtures/source-pack.json",
+      "sha256": "5438151042513b05a23000531b2af2cd9b4652ce1dab3d192d2141fb526e1edd",
+      "bytes": 1132439,
+      "lines": 1,
+      "method": "complete wrapper decoded; all 28 embedded blob hashes verified; relevant source ranges separately recorded"
+    },
+    {
+      "path": "attempt-01/fixture-manifest.json",
+      "sha256": "ccb64550b772e782de1835f3d37f40f9211bb6c07a89dbf31e37a7e53d337bc2",
+      "bytes": 780,
+      "lines": 6,
+      "method": "complete fixture hash manifest parsed"
+    },
+    {
+      "path": "attempt-01/fixtures/descriptor.cjs",
+      "sha256": "1a58488613c884b616fe8447370163798e9385a56e58046dbb03589b9283789d",
+      "bytes": 1480,
+      "lines": 25,
+      "method": "preservation/hash verification; technical read coverage is stated in evidence report",
+      "matchesManifest": true
+    },
+    {
+      "path": "attempt-01/fixtures/observe.cjs",
+      "sha256": "84a38f007405c74457ad350d3e64febb775fe7cf1ea414fff71b651364ae70e2",
+      "bytes": 2709,
+      "lines": 46,
+      "method": "preservation/hash verification; technical read coverage is stated in evidence report",
+      "matchesManifest": true
+    },
+    {
+      "path": "attempt-01/fixtures/source-pack.json",
+      "missing": true,
+      "expected": "f21d113546e635033f35043351c6fcae3add39e90076b8e26142a980fa4aa9e1"
+    },
+    {
+      "path": "attempt-01/fixtures/verify-native.py",
+      "sha256": "6b0b661dbc6d7e684bfe6f73ca7e436a3a3996027e07d8eb63e0e1a435e6a1de",
+      "bytes": 9233,
+      "lines": 177,
+      "method": "preservation/hash verification; technical read coverage is stated in evidence report",
+      "matchesManifest": true
+    },
+    {
+      "path": "attempt-01/launcher-receipt.json",
+      "sha256": "51f795563f0cf5e0fd0bd3c1cc084709f6cad1a5ababf28fa31adee1c53872f6",
+      "bytes": 217,
+      "lines": 6,
+      "method": "complete JSON parsed; every captured child/launcher status examined"
+    },
+    {
+      "path": "attempt-01/output/processes.json",
+      "sha256": "0e7c82794ff5405903d7bcb4569787dff707f79f54786dc924b9eddff294cc7a",
+      "bytes": 6896,
+      "lines": 229,
+      "method": "complete JSON parsed; every captured child/launcher status examined"
+    },
+    {
+      "path": "attempt-01/stdout.txt",
+      "sha256": "6f9c4606a0661a3f46c465036df1f070ac8c1cc2fb1a5526512ebf14cc3becd9",
+      "bytes": 312526,
+      "lines": 2,
+      "method": "complete bytes hash-verified against launcher receipt; stdout is encoded synthetic artifact plus process JSON, stderr isolation notice read"
+    },
+    {
+      "path": "attempt-01/stderr.txt",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "lines": 1,
+      "method": "complete bytes hash-verified against launcher receipt; stdout is encoded synthetic artifact plus process JSON, stderr isolation notice read"
+    },
+    {
+      "path": "attempt-02/fixture-manifest.json",
+      "sha256": "ccb64550b772e782de1835f3d37f40f9211bb6c07a89dbf31e37a7e53d337bc2",
+      "bytes": 780,
+      "lines": 6,
+      "method": "complete fixture hash manifest parsed"
+    },
+    {
+      "path": "attempt-02/fixtures/descriptor.cjs",
+      "sha256": "1a58488613c884b616fe8447370163798e9385a56e58046dbb03589b9283789d",
+      "bytes": 1480,
+      "lines": 25,
+      "method": "preservation/hash verification; technical read coverage is stated in evidence report",
+      "matchesManifest": true
+    },
+    {
+      "path": "attempt-02/fixtures/observe.cjs",
+      "sha256": "84a38f007405c74457ad350d3e64febb775fe7cf1ea414fff71b651364ae70e2",
+      "bytes": 2709,
+      "lines": 46,
+      "method": "preservation/hash verification; technical read coverage is stated in evidence report",
+      "matchesManifest": true
+    },
+    {
+      "path": "attempt-02/fixtures/source-pack.json",
+      "missing": true,
+      "expected": "f21d113546e635033f35043351c6fcae3add39e90076b8e26142a980fa4aa9e1"
+    },
+    {
+      "path": "attempt-02/fixtures/verify-native.py",
+      "sha256": "6b0b661dbc6d7e684bfe6f73ca7e436a3a3996027e07d8eb63e0e1a435e6a1de",
+      "bytes": 9233,
+      "lines": 177,
+      "method": "preservation/hash verification; technical read coverage is stated in evidence report",
+      "matchesManifest": true
+    },
+    {
+      "path": "attempt-02/launcher-receipt.json",
+      "sha256": "42200df7f6d72adb654ad8a9dcacd8251238665ad5d4742fcac3f57e0291b841",
+      "bytes": 217,
+      "lines": 6,
+      "method": "complete JSON parsed; every captured child/launcher status examined"
+    },
+    {
+      "path": "attempt-02/output/processes.json",
+      "sha256": "30e3fae174826c3458c642e61d036a26fda073027b049c67abf181804aa90463",
+      "bytes": 2802,
+      "lines": 114,
+      "method": "complete JSON parsed; every captured child/launcher status examined"
+    },
+    {
+      "path": "attempt-02/stdout.txt",
+      "sha256": "8f8f4eee3f2761a074d225d175f3d0ba4598ed821b82128df0d1003a2eee0ce6",
+      "bytes": 106066,
+      "lines": 2,
+      "method": "complete bytes hash-verified against launcher receipt; stdout is encoded synthetic artifact plus process JSON, stderr isolation notice read"
+    },
+    {
+      "path": "attempt-02/stderr.txt",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "lines": 1,
+      "method": "complete bytes hash-verified against launcher receipt; stdout is encoded synthetic artifact plus process JSON, stderr isolation notice read"
+    },
+    {
+      "path": "attempt-03/fixture-manifest.json",
+      "sha256": "ecb4de52d1a66a399419c3ac443d16f5cabd47a2613f07aa8614a55f46bb03f2",
+      "bytes": 780,
+      "lines": 6,
+      "method": "complete fixture hash manifest parsed"
+    },
+    {
+      "path": "attempt-03/fixtures/descriptor.cjs",
+      "sha256": "1a58488613c884b616fe8447370163798e9385a56e58046dbb03589b9283789d",
+      "bytes": 1480,
+      "lines": 25,
+      "method": "preservation/hash verification; technical read coverage is stated in evidence report",
+      "matchesManifest": true
+    },
+    {
+      "path": "attempt-03/fixtures/observe.cjs",
+      "sha256": "84a38f007405c74457ad350d3e64febb775fe7cf1ea414fff71b651364ae70e2",
+      "bytes": 2709,
+      "lines": 46,
+      "method": "preservation/hash verification; technical read coverage is stated in evidence report",
+      "matchesManifest": true
+    },
+    {
+      "path": "attempt-03/fixtures/source-pack.json",
+      "missing": true,
+      "expected": "f21d113546e635033f35043351c6fcae3add39e90076b8e26142a980fa4aa9e1"
+    },
+    {
+      "path": "attempt-03/fixtures/verify-native.py",
+      "sha256": "fb90809af8338e8dd02c76135c23376c9c7f5d63ad54bf0bc423d01dd179baab",
+      "bytes": 9445,
+      "lines": 182,
+      "method": "preservation/hash verification; technical read coverage is stated in evidence report",
+      "matchesManifest": true
+    },
+    {
+      "path": "attempt-03/launcher-receipt.json",
+      "sha256": "ebe29bfea034863bfdcb6e3e56d448812d3c42c574e42d14eaa96b7aaa5944aa",
+      "bytes": 217,
+      "lines": 6,
+      "method": "complete JSON parsed; every captured child/launcher status examined"
+    },
+    {
+      "path": "attempt-03/output/processes.json",
+      "sha256": "9a683c8553c4af34ef2e7be3a0456470992be6cf976a9b4317e3f8fe9ca9ee64",
+      "bytes": 2802,
+      "lines": 114,
+      "method": "complete JSON parsed; every captured child/launcher status examined"
+    },
+    {
+      "path": "attempt-03/stdout.txt",
+      "sha256": "fd85e4c38af39db015fa29dafd9d6222137e99406261c0ee5904200e87174cfb",
+      "bytes": 106314,
+      "lines": 2,
+      "method": "complete bytes hash-verified against launcher receipt; stdout is encoded synthetic artifact plus process JSON, stderr isolation notice read"
+    },
+    {
+      "path": "attempt-03/stderr.txt",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "lines": 1,
+      "method": "complete bytes hash-verified against launcher receipt; stdout is encoded synthetic artifact plus process JSON, stderr isolation notice read"
+    },
+    {
+      "path": "attempt-04/fixture-manifest.json",
+      "sha256": "427fce60eb03b91994162bb30991677f72c879003b6b7b8d9829e043b98ca559",
+      "bytes": 780,
+      "lines": 6,
+      "method": "complete fixture hash manifest parsed"
+    },
+    {
+      "path": "attempt-04/fixtures/descriptor.cjs",
+      "missing": true,
+      "expected": "1a58488613c884b616fe8447370163798e9385a56e58046dbb03589b9283789d"
+    },
+    {
+      "path": "attempt-04/fixtures/observe.cjs",
+      "missing": true,
+      "expected": "84a38f007405c74457ad350d3e64febb775fe7cf1ea414fff71b651364ae70e2"
+    },
+    {
+      "path": "attempt-04/fixtures/source-pack.json",
+      "missing": true,
+      "expected": "f21d113546e635033f35043351c6fcae3add39e90076b8e26142a980fa4aa9e1"
+    },
+    {
+      "path": "attempt-04/fixtures/verify-native.py",
+      "missing": true,
+      "expected": "0bbe12cce34c023b4c18b820f6534fa21fd3440f2c98845dc5dd204362a854c8"
+    },
+    {
+      "path": "attempt-04/launcher-receipt.json",
+      "sha256": "8cd074925d489a346a532ac76a8b7f3c00a28474168d679985c3eb338fd8a46d",
+      "bytes": 217,
+      "lines": 6,
+      "method": "complete JSON parsed; every captured child/launcher status examined"
+    },
+    {
+      "path": "attempt-04/output/processes.json",
+      "sha256": "23cef2744d5df115eac0a622b50ece6e5644601a1bd06f4171cad93142803e8c",
+      "bytes": 1991,
+      "lines": 91,
+      "method": "complete JSON parsed; every captured child/launcher status examined"
+    },
+    {
+      "path": "attempt-04/stdout.txt",
+      "sha256": "9db4190c282997139ac4cbaff582d0c941996d63dd995080e0ec39e894821796",
+      "bytes": 215077,
+      "lines": 2,
+      "method": "complete bytes hash-verified against launcher receipt; stdout is encoded synthetic artifact plus process JSON, stderr isolation notice read"
+    },
+    {
+      "path": "attempt-04/stderr.txt",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "lines": 1,
+      "method": "complete bytes hash-verified against launcher receipt; stdout is encoded synthetic artifact plus process JSON, stderr isolation notice read"
+    },
+    {
+      "path": "attempt-05/fixture-manifest.json",
+      "sha256": "e4bf1eed871bf1976d169404ee45df40c8a96b6d9080e4d9e76310cf9c998ac4",
+      "bytes": 979,
+      "lines": 7,
+      "method": "complete fixture hash manifest parsed"
+    },
+    {
+      "path": "attempt-05/fixtures/descriptor.cjs",
+      "missing": true,
+      "expected": "1a58488613c884b616fe8447370163798e9385a56e58046dbb03589b9283789d"
+    },
+    {
+      "path": "attempt-05/fixtures/observe.cjs",
+      "missing": true,
+      "expected": "615fdc41220522cf67316e29643d609cefecf22dd60c62310b356d2c9b32a28e"
+    },
+    {
+      "path": "attempt-05/fixtures/source-pack-v1.json",
+      "missing": true,
+      "expected": "f21d113546e635033f35043351c6fcae3add39e90076b8e26142a980fa4aa9e1"
+    },
+    {
+      "path": "attempt-05/fixtures/source-pack.json",
+      "missing": true,
+      "expected": "d9a44a3afef7c83c352c74dd12d7b0370ad44479aaa595ad8697145ed39379a2"
+    },
+    {
+      "path": "attempt-05/fixtures/verify-native.py",
+      "missing": true,
+      "expected": "0bbe12cce34c023b4c18b820f6534fa21fd3440f2c98845dc5dd204362a854c8"
+    },
+    {
+      "path": "attempt-05/launcher-receipt.json",
+      "sha256": "39fc223164dfe5715468e6aca3de2d56d2f627067110b0b05201d71eaa16808e",
+      "bytes": 217,
+      "lines": 6,
+      "method": "complete JSON parsed; every captured child/launcher status examined"
+    },
+    {
+      "path": "attempt-05/output/processes.json",
+      "sha256": "9221be8353a5b12fbacfa4dc7dce6c714f4c82ba43ee5d75e9cc682679a229d5",
+      "bytes": 8530,
+      "lines": 275,
+      "method": "complete JSON parsed; every captured child/launcher status examined"
+    },
+    {
+      "path": "attempt-05/stdout.txt",
+      "sha256": "7693b91cabef670cb5e5d66a63e0cbf5846a4a5c311b16203f52168000f0051e",
+      "bytes": 604892,
+      "lines": 2,
+      "method": "complete bytes hash-verified against launcher receipt; stdout is encoded synthetic artifact plus process JSON, stderr isolation notice read"
+    },
+    {
+      "path": "attempt-05/stderr.txt",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "lines": 1,
+      "method": "complete bytes hash-verified against launcher receipt; stdout is encoded synthetic artifact plus process JSON, stderr isolation notice read"
+    },
+    {
+      "path": "attempt-06/fixture-manifest.json",
+      "sha256": "901d009b6ce76abcf0675eec6930d72c14b2cdba6a293295d0b68e6003a570b5",
+      "bytes": 356,
+      "lines": 6,
+      "method": "complete fixture hash manifest parsed"
+    },
+    {
+      "path": "attempt-06/fixtures/verify-native.py",
+      "sha256": "9b41216bdc1f215fd0ed2f4b31fd2ee72691bbfdff2fa4d3556cf6f005165855",
+      "bytes": 10838,
+      "lines": 201,
+      "method": "preservation/hash verification; technical read coverage is stated in evidence report",
+      "matchesManifest": true
+    },
+    {
+      "path": "attempt-06/fixtures/observe.cjs",
+      "sha256": "615fdc41220522cf67316e29643d609cefecf22dd60c62310b356d2c9b32a28e",
+      "bytes": 2966,
+      "lines": 49,
+      "method": "preservation/hash verification; technical read coverage is stated in evidence report",
+      "matchesManifest": true
+    },
+    {
+      "path": "attempt-06/fixtures/descriptor.cjs",
+      "sha256": "1a58488613c884b616fe8447370163798e9385a56e58046dbb03589b9283789d",
+      "bytes": 1480,
+      "lines": 25,
+      "method": "preservation/hash verification; technical read coverage is stated in evidence report",
+      "matchesManifest": true
+    },
+    {
+      "path": "attempt-06/fixtures/source-pack.json",
+      "sha256": "d9a44a3afef7c83c352c74dd12d7b0370ad44479aaa595ad8697145ed39379a2",
+      "bytes": 1131607,
+      "lines": 1,
+      "method": "preservation/hash verification; technical read coverage is stated in evidence report",
+      "matchesManifest": true
+    },
+    {
+      "path": "attempt-06/launcher-receipt.json",
+      "sha256": "1a5c6d8af7e2c9c7570d47ec1aeaf7275fa0c99eae33ac7e6f28951f17397372",
+      "bytes": 217,
+      "lines": 6,
+      "method": "complete JSON parsed; every captured child/launcher status examined"
+    },
+    {
+      "path": "attempt-06/output/processes.json",
+      "sha256": "da57b1425e84133830c2418ed39490d067dac029dd6779d1342d510cc711bfec",
+      "bytes": 5210,
+      "lines": 183,
+      "method": "complete JSON parsed; every captured child/launcher status examined"
+    },
+    {
+      "path": "attempt-06/launcher.stdout",
+      "sha256": "2817bd0211443472d59f36c9e7cfbb6abbccd0bac071b3f51ee5999e0f7ce1c9",
+      "bytes": 192800,
+      "lines": 2,
+      "method": "complete bytes hash-verified against launcher receipt; stdout is encoded synthetic artifact plus process JSON, stderr isolation notice read"
+    },
+    {
+      "path": "attempt-06/launcher.stderr",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "lines": 1,
+      "method": "complete bytes hash-verified against launcher receipt; stdout is encoded synthetic artifact plus process JSON, stderr isolation notice read"
+    },
+    {
+      "path": "attempt-07/fixture-manifest.json",
+      "sha256": "cd12c5be72afe45862e284b765c764c8aa7641e1eff2e9da98cd80b840225810",
+      "bytes": 356,
+      "lines": 6,
+      "method": "complete fixture hash manifest parsed"
+    },
+    {
+      "path": "attempt-07/fixtures/verify-native.py",
+      "sha256": "022e36faf26b418c9fd5a7410411049bb5fea0ed13bca6760402c43824486c6f",
+      "bytes": 10837,
+      "lines": 201,
+      "method": "preservation/hash verification; technical read coverage is stated in evidence report",
+      "matchesManifest": true
+    },
+    {
+      "path": "attempt-07/fixtures/observe.cjs",
+      "sha256": "615fdc41220522cf67316e29643d609cefecf22dd60c62310b356d2c9b32a28e",
+      "bytes": 2966,
+      "lines": 49,
+      "method": "preservation/hash verification; technical read coverage is stated in evidence report",
+      "matchesManifest": true
+    },
+    {
+      "path": "attempt-07/fixtures/descriptor.cjs",
+      "sha256": "1a58488613c884b616fe8447370163798e9385a56e58046dbb03589b9283789d",
+      "bytes": 1480,
+      "lines": 25,
+      "method": "preservation/hash verification; technical read coverage is stated in evidence report",
+      "matchesManifest": true
+    },
+    {
+      "path": "attempt-07/fixtures/source-pack.json",
+      "sha256": "2799765565f04f55159cdcf054cf74e18164d56aa9ed6b4dddd206252bbd97be",
+      "bytes": 1132259,
+      "lines": 1,
+      "method": "preservation/hash verification; technical read coverage is stated in evidence report",
+      "matchesManifest": true
+    },
+    {
+      "path": "attempt-07/launcher-receipt.json",
+      "sha256": "35582707434f8f29b1808a955fff86e838f8e6e8aa4da8e1e852b8be5b86f576",
+      "bytes": 217,
+      "lines": 6,
+      "method": "complete JSON parsed; every captured child/launcher status examined"
+    },
+    {
+      "path": "attempt-07/output/processes.json",
+      "sha256": "bd2dd997ea49fb52c34e2382ab9638d70c1a94add9e69bbabb451663d3140a47",
+      "bytes": 10158,
+      "lines": 321,
+      "method": "complete JSON parsed; every captured child/launcher status examined"
+    },
+    {
+      "path": "attempt-07/launcher.stdout",
+      "sha256": "c96edaa515e0ec70f6faf1bff16db0f18cf606892979d05d5cfa3b19d299c637",
+      "bytes": 700944,
+      "lines": 2,
+      "method": "complete bytes hash-verified against launcher receipt; stdout is encoded synthetic artifact plus process JSON, stderr isolation notice read"
+    },
+    {
+      "path": "attempt-07/launcher.stderr",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "lines": 1,
+      "method": "complete bytes hash-verified against launcher receipt; stdout is encoded synthetic artifact plus process JSON, stderr isolation notice read"
+    },
+    {
+      "path": "attempt-09/fixture-manifest.json",
+      "sha256": "7b62cad8b6760a771bdc3bfc4b17d6341f5727af6f49161ef7d8dcfe26c09245",
+      "bytes": 356,
+      "lines": 6,
+      "method": "complete fixture hash manifest parsed"
+    },
+    {
+      "path": "attempt-09/fixtures/verify-native.py",
+      "sha256": "c11d426624d91af4bc7f0ed1f06289b84c87c5227206949b3bb1bb24826ae0ee",
+      "bytes": 10968,
+      "lines": 201,
+      "method": "preservation/hash verification; technical read coverage is stated in evidence report",
+      "matchesManifest": true
+    },
+    {
+      "path": "attempt-09/fixtures/observe.cjs",
+      "sha256": "b58f339ce9e595e2acd63cdd77f07cb8e1ec28ea84ce4c6c0f4e2438adaa8605",
+      "bytes": 3033,
+      "lines": 50,
+      "method": "preservation/hash verification; technical read coverage is stated in evidence report",
+      "matchesManifest": true
+    },
+    {
+      "path": "attempt-09/fixtures/descriptor.cjs",
+      "sha256": "1a58488613c884b616fe8447370163798e9385a56e58046dbb03589b9283789d",
+      "bytes": 1480,
+      "lines": 25,
+      "method": "preservation/hash verification; technical read coverage is stated in evidence report",
+      "matchesManifest": true
+    },
+    {
+      "path": "attempt-09/fixtures/source-pack.json",
+      "sha256": "0bf2f3d90b7b4aa64149c40b4c888ded41b0f38f9fc2410aa44968c4235a7bf8",
+      "bytes": 1132443,
+      "lines": 1,
+      "method": "preservation/hash verification; technical read coverage is stated in evidence report",
+      "matchesManifest": true
+    },
+    {
+      "path": "attempt-09/launcher-receipt.json",
+      "sha256": "5af2bb882bc6dde1c16b6a5463b9f99fa8e55068976f7c13309e9ccd140b1e2d",
+      "bytes": 216,
+      "lines": 6,
+      "method": "complete JSON parsed; every captured child/launcher status examined"
+    },
+    {
+      "path": "attempt-09/output/processes.json",
+      "sha256": "0db0243316083b2984ced9e0241d791bde930f501df80ee11864ae64d19217c3",
+      "bytes": 2002,
+      "lines": 91,
+      "method": "complete JSON parsed; every captured child/launcher status examined"
+    },
+    {
+      "path": "attempt-09/launcher.stdout",
+      "sha256": "780786703f312b491c91e15b3f4c802989508d94ae58cb05c756a4bd0f2befb2",
+      "bytes": 52744,
+      "lines": 2,
+      "method": "complete bytes hash-verified against launcher receipt; stdout is encoded synthetic artifact plus process JSON, stderr isolation notice read"
+    },
+    {
+      "path": "attempt-09/launcher.stderr",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "lines": 1,
+      "method": "complete bytes hash-verified against launcher receipt; stdout is encoded synthetic artifact plus process JSON, stderr isolation notice read"
+    },
+    {
+      "path": "attempt-10/fixture-manifest.json",
+      "sha256": "3c4aaa549cd409d11e66eb783acb3b81bf5d70faa0d8194fb6fdf297e5a0e769",
+      "bytes": 356,
+      "lines": 6,
+      "method": "complete fixture hash manifest parsed"
+    },
+    {
+      "path": "attempt-10/fixtures/verify-native.py",
+      "sha256": "c11d426624d91af4bc7f0ed1f06289b84c87c5227206949b3bb1bb24826ae0ee",
+      "bytes": 10968,
+      "lines": 201,
+      "method": "preservation/hash verification; technical read coverage is stated in evidence report",
+      "matchesManifest": true
+    },
+    {
+      "path": "attempt-10/fixtures/observe.cjs",
+      "sha256": "b58f339ce9e595e2acd63cdd77f07cb8e1ec28ea84ce4c6c0f4e2438adaa8605",
+      "bytes": 3033,
+      "lines": 50,
+      "method": "preservation/hash verification; technical read coverage is stated in evidence report",
+      "matchesManifest": true
+    },
+    {
+      "path": "attempt-10/fixtures/descriptor.cjs",
+      "sha256": "1a58488613c884b616fe8447370163798e9385a56e58046dbb03589b9283789d",
+      "bytes": 1480,
+      "lines": 25,
+      "method": "preservation/hash verification; technical read coverage is stated in evidence report",
+      "matchesManifest": true
+    },
+    {
+      "path": "attempt-10/fixtures/source-pack.json",
+      "sha256": "5438151042513b05a23000531b2af2cd9b4652ce1dab3d192d2141fb526e1edd",
+      "bytes": 1132439,
+      "lines": 1,
+      "method": "preservation/hash verification; technical read coverage is stated in evidence report",
+      "matchesManifest": true
+    },
+    {
+      "path": "attempt-10/launcher-receipt.json",
+      "sha256": "ada5566d5530c9e4d25586b76e3c761588d9ebf8d57aada2e48a0c805458e156",
+      "bytes": 217,
+      "lines": 6,
+      "method": "complete JSON parsed; every captured child/launcher status examined"
+    },
+    {
+      "path": "attempt-10/output/processes.json",
+      "sha256": "4210ce2cb903d3d98f8f3091efed4734abff04fdeeece2ea83e6dc691055a467",
+      "bytes": 3639,
+      "lines": 137,
+      "method": "complete JSON parsed; every captured child/launcher status examined"
+    },
+    {
+      "path": "attempt-10/launcher.stdout",
+      "sha256": "3851232d034a400f7e7aa06590538ea47a2d31ab9ccafd2f9943edb801524564",
+      "bytes": 156145,
+      "lines": 2,
+      "method": "complete bytes hash-verified against launcher receipt; stdout is encoded synthetic artifact plus process JSON, stderr isolation notice read"
+    },
+    {
+      "path": "attempt-10/launcher.stderr",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "lines": 1,
+      "method": "complete bytes hash-verified against launcher receipt; stdout is encoded synthetic artifact plus process JSON, stderr isolation notice read"
+    },
+    {
+      "path": "attempt-05/output/syntax-backtest-worker-env.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/syntax-backtest-worker-env.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/syntax-ConfigLoader.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/syntax-ConfigLoader.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/syntax-BacktestRunner.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/syntax-BacktestRunner.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/syntax-run-empire-v2.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/syntax-run-empire-v2.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/syntax-TradingLoop.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/syntax-TradingLoop.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/syntax-OrderExecutor.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/syntax-OrderExecutor.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/descriptor-base-single.stdout",
+      "sha256": "97a670dc4f7dd0441c60cc3bbf4fe22dec33a5d7608fed83375357ede138c3e2",
+      "bytes": 224,
+      "lines": 1,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/descriptor-base-single.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/base-single.stdout",
+      "sha256": "bb71b5acc715171f5d18ccb24b9e943db5c36ac4496a72e6bde4613f505416e5",
+      "bytes": 1605,
+      "lines": 25,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/base-single.stderr",
+      "sha256": "ec98d9f24b5c5b3ccece5a97fe02183bff90c871051045ba3e47989fbac56700",
+      "bytes": 634,
+      "lines": 7,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/descriptor-single-partial.stdout",
+      "sha256": "fad3812cc1e7a90a06a1cbe71abf40fbd05e39866806a1a1c0cfc5b08fada307",
+      "bytes": 227,
+      "lines": 1,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/descriptor-single-partial.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/single-partial.stdout",
+      "sha256": "4732ce8f7557d30a1acbcdf4ed91724e2d3148e595d94d91aa77b62f0c14852e",
+      "bytes": 1614,
+      "lines": 25,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/single-partial.stderr",
+      "sha256": "ec98d9f24b5c5b3ccece5a97fe02183bff90c871051045ba3e47989fbac56700",
+      "bytes": 634,
+      "lines": 7,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/descriptor-bundle-partial.stdout",
+      "sha256": "df0e34ccaef30da18e0a7cf644d70a1a969923ca17e03d3d55ffe56bc1009190",
+      "bytes": 1246,
+      "lines": 1,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/descriptor-bundle-partial.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/bundle-partial.stdout",
+      "sha256": "8a688cfebfc6e994e9f759c92b396a5a017135d55bd04caf77ac7c6f84e44e44",
+      "bytes": 1982,
+      "lines": 30,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/bundle-partial.stderr",
+      "sha256": "c65e71915961844da135b50f90cda279931cd927cda539d40cc708582e656e4e",
+      "bytes": 2253,
+      "lines": 28,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/descriptor-bundle-forward.stdout",
+      "sha256": "7ef1490abd76c70ac1f9317e59d567cc40f8d13a269d5d7f3ab99bc4db41e795",
+      "bytes": 1246,
+      "lines": 1,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/descriptor-bundle-forward.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/bundle-forward.stdout",
+      "sha256": "1519d25f5eb179e4d03bbaecf63f9ebbebcc835d4ecbda1a5c6a43c88ebde528",
+      "bytes": 1983,
+      "lines": 30,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/bundle-forward.stderr",
+      "sha256": "c65e71915961844da135b50f90cda279931cd927cda539d40cc708582e656e4e",
+      "bytes": 2253,
+      "lines": 28,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/descriptor-seven-frames.stdout",
+      "sha256": "cd221f54a228a62a6fe7ebbb86490753981a815dec0968bb559ecce3fb661313",
+      "bytes": 4162,
+      "lines": 1,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/descriptor-seven-frames.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/seven-frames.stdout",
+      "sha256": "b191297956cde2123e0afaef6877f8758202b9342462fa91a8f29527a3fd5aad",
+      "bytes": 1460,
+      "lines": 23,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/seven-frames.stderr",
+      "sha256": "5bfc5aa1ba3d8d1c09fbb77e84e89df8cfe29a2e2bb2034692e3b98bcb187995",
+      "bytes": 158,
+      "lines": 1,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/descriptor-bad-provider.stdout",
+      "sha256": "28bc82d650449265823b1fcb1d5e2f84a41f3767601648bfbe6d56a41b24f073",
+      "bytes": 1238,
+      "lines": 1,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/descriptor-bad-provider.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/bad-provider.stdout",
+      "sha256": "3150ceff21d550c6541f9b67cbb961843085077d72ccceb90b2a0b554ff17c8f",
+      "bytes": 1332,
+      "lines": 21,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/bad-provider.stderr",
+      "sha256": "e750d73601935d183bcbc4ed2bd51c909f51fab8128cb1980bfa7b1bd479c4a8",
+      "bytes": 642,
+      "lines": 2,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/descriptor-missing-stream.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/descriptor-missing-stream.stderr",
+      "sha256": "fd4c40a9378ed1aebcf215fb4b28eb696d145f5e4fae98e6da5ac2329d126244",
+      "bytes": 1047,
+      "lines": 17,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/missing-stream.stdout",
+      "sha256": "40cd74145b65b9bf77eea693fcee73e5de8593eefc3d7ae657d28d77e1016221",
+      "bytes": 282,
+      "lines": 3,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/missing-stream.stderr",
+      "sha256": "b559103b84be4009a1e3610f23c7b55b4423872bfb05c2fdf2bff7eb11b1ee1a",
+      "bytes": 1262,
+      "lines": 19,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/descriptor-cross-frame.stdout",
+      "sha256": "b5a9b15923f6f72ff92b536d84b72fde08d0721f07a1b559b6b0566a8dce9f6f",
+      "bytes": 1234,
+      "lines": 1,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/descriptor-cross-frame.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/cross-frame.stdout",
+      "sha256": "b2a4641ba6353980401c8357beaef03efc2404fbe9b5065c0980f5e908eca651",
+      "bytes": 1974,
+      "lines": 30,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/cross-frame.stderr",
+      "sha256": "ba73782260b81a0bda15e91fcaa22cdd1df412bce753ec31f96a4369e65e4de4",
+      "bytes": 2253,
+      "lines": 28,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/descriptor-short-terminal.stdout",
+      "sha256": "7f537cb6088952fc5cc9a6ce657ba854c1a0d9128331f02f659e0cf300718f7c",
+      "bytes": 227,
+      "lines": 1,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/descriptor-short-terminal.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/short-terminal.stdout",
+      "sha256": "dbc057ecf4c89c03f2074bb5892c4c7f76adc1e7203d5d7aba08232871585bf6",
+      "bytes": 3796,
+      "lines": 48,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-05/output/short-terminal.stderr",
+      "sha256": "4323d321aa806f52a7567b127a4c7713d420026e0488252d9cfd2262d1e68e6b",
+      "bytes": 1530,
+      "lines": 19,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-06/output/syntax-backtest-worker-env.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-06/output/syntax-backtest-worker-env.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-06/output/syntax-ConfigLoader.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-06/output/syntax-ConfigLoader.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-06/output/syntax-BacktestRunner.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-06/output/syntax-BacktestRunner.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-06/output/syntax-run-empire-v2.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-06/output/syntax-run-empire-v2.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-06/output/syntax-TradingLoop.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-06/output/syntax-TradingLoop.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-06/output/syntax-OrderExecutor.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-06/output/syntax-OrderExecutor.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-06/output/descriptor-base-30m.stdout",
+      "sha256": "3987eadd73c86d323b6e85a80ecc72c451779674f7fedde2d3e2e0680e96837d",
+      "bytes": 221,
+      "lines": 1,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-06/output/descriptor-base-30m.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-06/output/base-30m.stdout",
+      "sha256": "906b538889cab6ff126c8518d476f708beb7b7909765eea8e6823861c5b3336e",
+      "bytes": 1596,
+      "lines": 25,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-06/output/base-30m.stderr",
+      "sha256": "ec98d9f24b5c5b3ccece5a97fe02183bff90c871051045ba3e47989fbac56700",
+      "bytes": 634,
+      "lines": 7,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-06/output/descriptor-single-30m.stdout",
+      "sha256": "f5517c4743c98c31428fe10e5c171265066aa901b07e3b7a228a587bbd747f3b",
+      "bytes": 223,
+      "lines": 1,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-06/output/descriptor-single-30m.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-06/output/single-30m.stdout",
+      "sha256": "6525a830597e248e9a46907d41712891300c20c564c043f7119965753019b9a4",
+      "bytes": 1261,
+      "lines": 20,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-06/output/single-30m.stderr",
+      "sha256": "5bfc5aa1ba3d8d1c09fbb77e84e89df8cfe29a2e2bb2034692e3b98bcb187995",
+      "bytes": 158,
+      "lines": 1,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-06/output/descriptor-base-1d.stdout",
+      "sha256": "1b17e1c6be0f76488552ccd619b514c5b25bd58cc28442f5672e281e56899e13",
+      "bytes": 219,
+      "lines": 1,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-06/output/descriptor-base-1d.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-06/output/base-1d.stdout",
+      "sha256": "54d5d259bdd7adbae0f0f9b040c9eca1b30793370c70d9702d7a2f10a327b41e",
+      "bytes": 1522,
+      "lines": 24,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-06/output/base-1d.stderr",
+      "sha256": "182866805078b26d0b795f8f9cab86c3acfb672e9d923ddf9b4075aa6e79d381",
+      "bytes": 563,
+      "lines": 6,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-06/output/descriptor-single-1d.stdout",
+      "sha256": "223f0ccbf74bc0e51cabd45aaee211995d99fa0a0e235ba89bfcae74e63e7c98",
+      "bytes": 221,
+      "lines": 1,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-06/output/descriptor-single-1d.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-06/output/single-1d.stdout",
+      "sha256": "5e8082983f20ed48e1ec8ced92321d21e5ffdfa2220ce9377196821bc27cd8e2",
+      "bytes": 1258,
+      "lines": 20,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-06/output/single-1d.stderr",
+      "sha256": "5bfc5aa1ba3d8d1c09fbb77e84e89df8cfe29a2e2bb2034692e3b98bcb187995",
+      "bytes": 158,
+      "lines": 1,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-06/output/descriptor-observation-stop.stdout",
+      "sha256": "ad2c3151ed17f9350bd5a200582c7fc01196dbffbe3b58fa5e7de4b6a50b6eb7",
+      "bytes": 653,
+      "lines": 1,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-06/output/descriptor-observation-stop.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-06/output/observation-stop.stdout",
+      "sha256": "8845ab66ea465efe4c0c048e84f835507f9a410eb01c0cf3f23644c45a28e9a8",
+      "bytes": 1630,
+      "lines": 25,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-06/output/observation-stop.stderr",
+      "sha256": "ec98d9f24b5c5b3ccece5a97fe02183bff90c871051045ba3e47989fbac56700",
+      "bytes": 634,
+      "lines": 7,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/syntax-backtest-worker-env.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/syntax-backtest-worker-env.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/syntax-ConfigLoader.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/syntax-ConfigLoader.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/syntax-BacktestRunner.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/syntax-BacktestRunner.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/syntax-run-empire-v2.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/syntax-run-empire-v2.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/syntax-TradingLoop.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/syntax-TradingLoop.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/syntax-OrderExecutor.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/syntax-OrderExecutor.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/descriptor-single-30m.stdout",
+      "sha256": "f5517c4743c98c31428fe10e5c171265066aa901b07e3b7a228a587bbd747f3b",
+      "bytes": 223,
+      "lines": 1,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/descriptor-single-30m.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/single-30m.stdout",
+      "sha256": "5bee6097c70ffe0e6a46bd6395125aa17b38cf64acf8a028d11963b47d25ab9e",
+      "bytes": 1602,
+      "lines": 25,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/single-30m.stderr",
+      "sha256": "ec98d9f24b5c5b3ccece5a97fe02183bff90c871051045ba3e47989fbac56700",
+      "bytes": 634,
+      "lines": 7,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/descriptor-single-1d.stdout",
+      "sha256": "223f0ccbf74bc0e51cabd45aaee211995d99fa0a0e235ba89bfcae74e63e7c98",
+      "bytes": 221,
+      "lines": 1,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/descriptor-single-1d.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/single-1d.stdout",
+      "sha256": "682545d6068579e650be337e11b449fdf9440960a23b828fc28df2aaae18c72c",
+      "bytes": 1528,
+      "lines": 24,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/single-1d.stderr",
+      "sha256": "182866805078b26d0b795f8f9cab86c3acfb672e9d923ddf9b4075aa6e79d381",
+      "bytes": 563,
+      "lines": 6,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/descriptor-observation-stop.stdout",
+      "sha256": "ad2c3151ed17f9350bd5a200582c7fc01196dbffbe3b58fa5e7de4b6a50b6eb7",
+      "bytes": 653,
+      "lines": 1,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/descriptor-observation-stop.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/observation-stop.stdout",
+      "sha256": "4b87c46dcd8908438b6d4e0e00b72371b09128c3dca8f579d58d31c9ac672ec0",
+      "bytes": 1631,
+      "lines": 25,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/observation-stop.stderr",
+      "sha256": "ec98d9f24b5c5b3ccece5a97fe02183bff90c871051045ba3e47989fbac56700",
+      "bytes": 634,
+      "lines": 7,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/descriptor-single-partial.stdout",
+      "sha256": "fad3812cc1e7a90a06a1cbe71abf40fbd05e39866806a1a1c0cfc5b08fada307",
+      "bytes": 227,
+      "lines": 1,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/descriptor-single-partial.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/single-partial.stdout",
+      "sha256": "1b4442c056834d187ba7602cbc37261f15f4fc087c736ece4bb5e62058bd1a7e",
+      "bytes": 1615,
+      "lines": 25,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/single-partial.stderr",
+      "sha256": "ec98d9f24b5c5b3ccece5a97fe02183bff90c871051045ba3e47989fbac56700",
+      "bytes": 634,
+      "lines": 7,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/descriptor-bundle-partial.stdout",
+      "sha256": "df0e34ccaef30da18e0a7cf644d70a1a969923ca17e03d3d55ffe56bc1009190",
+      "bytes": 1246,
+      "lines": 1,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/descriptor-bundle-partial.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/bundle-partial.stdout",
+      "sha256": "7662504287a705fe13071bcfe9de5f16f30cfa52dc0c7111b61bbc68220084d9",
+      "bytes": 1983,
+      "lines": 30,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/bundle-partial.stderr",
+      "sha256": "c65e71915961844da135b50f90cda279931cd927cda539d40cc708582e656e4e",
+      "bytes": 2253,
+      "lines": 28,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/descriptor-bundle-forward.stdout",
+      "sha256": "7ef1490abd76c70ac1f9317e59d567cc40f8d13a269d5d7f3ab99bc4db41e795",
+      "bytes": 1246,
+      "lines": 1,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/descriptor-bundle-forward.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/bundle-forward.stdout",
+      "sha256": "a92cabfde6e8f6e2b68ae00d3c2e1ebab7d42a0ac854b11627502f3411067da4",
+      "bytes": 1983,
+      "lines": 30,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/bundle-forward.stderr",
+      "sha256": "c65e71915961844da135b50f90cda279931cd927cda539d40cc708582e656e4e",
+      "bytes": 2253,
+      "lines": 28,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/descriptor-seven-frames.stdout",
+      "sha256": "cd221f54a228a62a6fe7ebbb86490753981a815dec0968bb559ecce3fb661313",
+      "bytes": 4162,
+      "lines": 1,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/descriptor-seven-frames.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/seven-frames.stdout",
+      "sha256": "bf2f0975028b205a8c87d37676dedd2311408e2d0c965881659f228168040d62",
+      "bytes": 1460,
+      "lines": 23,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/seven-frames.stderr",
+      "sha256": "5bfc5aa1ba3d8d1c09fbb77e84e89df8cfe29a2e2bb2034692e3b98bcb187995",
+      "bytes": 158,
+      "lines": 1,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/descriptor-bad-provider.stdout",
+      "sha256": "28bc82d650449265823b1fcb1d5e2f84a41f3767601648bfbe6d56a41b24f073",
+      "bytes": 1238,
+      "lines": 1,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/descriptor-bad-provider.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/bad-provider.stdout",
+      "sha256": "d9992d811e1d3ffb20e2ea522c60029a6d15b4f9c6f9c7388d6b473156b68b50",
+      "bytes": 1332,
+      "lines": 21,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/bad-provider.stderr",
+      "sha256": "e750d73601935d183bcbc4ed2bd51c909f51fab8128cb1980bfa7b1bd479c4a8",
+      "bytes": 642,
+      "lines": 2,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/descriptor-missing-stream.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/descriptor-missing-stream.stderr",
+      "sha256": "fd4c40a9378ed1aebcf215fb4b28eb696d145f5e4fae98e6da5ac2329d126244",
+      "bytes": 1047,
+      "lines": 17,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/missing-stream.stdout",
+      "sha256": "40cd74145b65b9bf77eea693fcee73e5de8593eefc3d7ae657d28d77e1016221",
+      "bytes": 282,
+      "lines": 3,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/missing-stream.stderr",
+      "sha256": "b559103b84be4009a1e3610f23c7b55b4423872bfb05c2fdf2bff7eb11b1ee1a",
+      "bytes": 1262,
+      "lines": 19,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/descriptor-cross-frame.stdout",
+      "sha256": "b5a9b15923f6f72ff92b536d84b72fde08d0721f07a1b559b6b0566a8dce9f6f",
+      "bytes": 1234,
+      "lines": 1,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/descriptor-cross-frame.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/cross-frame.stdout",
+      "sha256": "096628cc56ad69b1b410691c6b9d0a487f0c3ade7bc1c1c8fe106bb9ea116d70",
+      "bytes": 1974,
+      "lines": 30,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/cross-frame.stderr",
+      "sha256": "ba73782260b81a0bda15e91fcaa22cdd1df412bce753ec31f96a4369e65e4de4",
+      "bytes": 2253,
+      "lines": 28,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/descriptor-short-terminal.stdout",
+      "sha256": "7f537cb6088952fc5cc9a6ce657ba854c1a0d9128331f02f659e0cf300718f7c",
+      "bytes": 227,
+      "lines": 1,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/descriptor-short-terminal.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/short-terminal.stdout",
+      "sha256": "3fd921e16ce4df8fa64372790b920ef00c35a7d0567b707166ad78a479b40f90",
+      "bytes": 3796,
+      "lines": 48,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-07/output/short-terminal.stderr",
+      "sha256": "4323d321aa806f52a7567b127a4c7713d420026e0488252d9cfd2262d1e68e6b",
+      "bytes": 1530,
+      "lines": 19,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-09/output/syntax-backtest-worker-env.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-09/output/syntax-backtest-worker-env.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-09/output/syntax-ConfigLoader.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-09/output/syntax-ConfigLoader.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-09/output/syntax-BacktestRunner.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-09/output/syntax-BacktestRunner.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-09/output/syntax-run-empire-v2.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-09/output/syntax-run-empire-v2.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-09/output/syntax-TradingLoop.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-09/output/syntax-TradingLoop.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-09/output/syntax-OrderExecutor.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-09/output/syntax-OrderExecutor.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-09/output/descriptor-observation-warmup.stdout",
+      "sha256": "eb3deb58e255bd5770b8b73fdc033fad07f4d19a17754d3b6f67c2108c7ad6d3",
+      "bytes": 657,
+      "lines": 1,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-09/output/descriptor-observation-warmup.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-09/output/observation-warmup.stdout",
+      "sha256": "a079dd9613ff8529f87138eb63e70ea73c6408c2a53b4b9ed4a8852250436486",
+      "bytes": 1635,
+      "lines": 25,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-09/output/observation-warmup.stderr",
+      "sha256": "ec98d9f24b5c5b3ccece5a97fe02183bff90c871051045ba3e47989fbac56700",
+      "bytes": 634,
+      "lines": 7,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-10/output/syntax-backtest-worker-env.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-10/output/syntax-backtest-worker-env.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-10/output/syntax-ConfigLoader.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-10/output/syntax-ConfigLoader.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-10/output/syntax-BacktestRunner.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-10/output/syntax-BacktestRunner.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-10/output/syntax-run-empire-v2.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-10/output/syntax-run-empire-v2.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-10/output/syntax-TradingLoop.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-10/output/syntax-TradingLoop.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-10/output/syntax-OrderExecutor.stdout",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-10/output/syntax-OrderExecutor.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "zero byte output confirmed with saved process receipt",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-10/output/descriptor-observation-warmup.stdout",
+      "sha256": "eb3deb58e255bd5770b8b73fdc033fad07f4d19a17754d3b6f67c2108c7ad6d3",
+      "bytes": 657,
+      "lines": 1,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-10/output/descriptor-observation-warmup.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-10/output/observation-warmup.stdout",
+      "sha256": "68d8b09f6b0b800fdfcd6911f00bdcfaa0c74fb62ea95a3a89ed9fc2ba3eb922",
+      "bytes": 1637,
+      "lines": 25,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-10/output/observation-warmup.stderr",
+      "sha256": "ec98d9f24b5c5b3ccece5a97fe02183bff90c871051045ba3e47989fbac56700",
+      "bytes": 634,
+      "lines": 7,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-10/output/descriptor-seven-frames.stdout",
+      "sha256": "cd221f54a228a62a6fe7ebbb86490753981a815dec0968bb559ecce3fb661313",
+      "bytes": 4162,
+      "lines": 1,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-10/output/descriptor-seven-frames.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-10/output/seven-frames.stdout",
+      "sha256": "555732943af9dd786bb15d73436cd9c550b8cba8d443cbe049d913216488d182",
+      "bytes": 1459,
+      "lines": 23,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-10/output/seven-frames.stderr",
+      "sha256": "5bfc5aa1ba3d8d1c09fbb77e84e89df8cfe29a2e2bb2034692e3b98bcb187995",
+      "bytes": 158,
+      "lines": 1,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-10/output/descriptor-bundle-partial.stdout",
+      "sha256": "df0e34ccaef30da18e0a7cf644d70a1a969923ca17e03d3d55ffe56bc1009190",
+      "bytes": 1246,
+      "lines": 1,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-10/output/descriptor-bundle-partial.stderr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "method": "saved descriptor receipt text/JSON parsed or failure stack read; not broker output",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-10/output/bundle-partial.stdout",
+      "sha256": "99bad6bbbc7cce5b5f003c514052c67d0a1de16be7ed04239023e0258516cf26",
+      "bytes": 1982,
+      "lines": 30,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    },
+    {
+      "path": "attempt-10/output/bundle-partial.stderr",
+      "sha256": "c65e71915961844da135b50f90cda279931cd927cda539d40cc708582e656e4e",
+      "bytes": 2253,
+      "lines": 28,
+      "method": "complete child stdout/stderr text read; synthetic production replay only",
+      "byteCountMatchesProcess": true
+    }
+  ],
+  "limits": [
+    "Fixture preservation hashing does not mean all historical fixture text was manually reread. Complete attempt-07 fixture and changed lines of06/09/10 plus matching unchanged bytes establish the relevant later fixture code.",
+    "No peer review response was opened. Attempt-08 caller-scope review remains separately assigned; no independent A claim about every emitted trace branch."
+  ]
+}

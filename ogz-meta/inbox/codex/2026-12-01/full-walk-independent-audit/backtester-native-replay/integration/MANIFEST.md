@@ -1,0 +1,9 @@
+# Native replay evidence manifest
+
+Source: parent implementation and disposable production-method runs, with two independently aligned Astra source/evidence reviews. Date: 2026-12-01. Kept to prove native input ownership, historical scheduling, execution scope, partial/terminal accounting and the review-driven corrections without replacing production modules.
+
+The exact six-file candidate is in SOURCE-PIN.json and candidate.patch. README.md describes the behavior, reviewed findings and acceptance boundaries. BEHAVIOR-SUMMARY.json identifies each actual case and source version. Readable receipts retain native report/CSV and observer state copies with a checksum manifest.
+
+EVIDENCE.tar.gz retains every member named by EVIDENCE-ARCHIVE-MANIFEST.json: all ten attempts, full child outputs, input data, source packs, versioned observer/launcher fixtures, calculations, original review failures, author corrections and independent review ledgers. No earlier failed attempt is omitted. Every archived byte was re-read and matched after packaging. Extract only into a disposable evidence directory when examining old receipts; do not overwrite the repository or execute archived files directly on the host. Any replay must use scripts/test-isolated.py with the named fixtures.
+
+The original loose evidence remains on the VPS. The inherited private-working-base directory is deliberately excluded; its preserved hashes and the non-destructive reverse-patch check establish custody. This packet contains synthetic run inputs and outputs, not operator state, learned banks, real credentials or real trading results. Independent reviews are Astra under Trey's exception, not Mercury. No PM2 activation occurred. The delivery manifest's containing commit identifies publication, and the remote SHA is checked after push.

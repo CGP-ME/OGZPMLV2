@@ -1,0 +1,568 @@
+{
+  "configuration": {
+    "fingerprint": "4cad8eadfa0c4c0c0beda67cd3c6747da706eed76927339c78236fad05c1e4d6",
+    "role": "bot",
+    "settings": 24,
+    "internals": 15,
+    "settingsHash": "ffdf13e5e3c1199b8c9caa460489a4a7c02bf2bd555d8deb458fce8ae3102f51",
+    "internalsHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf"
+  },
+  "summary": {
+    "totalTrades": 1,
+    "winners": 0,
+    "losers": 1,
+    "breakeven": 0,
+    "winRate": "0.0",
+    "startingBalance": 10000,
+    "finalBalance": 9998.509,
+    "netPnlDollars": -1.4909999999997012,
+    "netPnlPercent": "-0.01",
+    "totalFeesPaid": 1.5,
+    "avgWinnerDollars": 0,
+    "avgLoserDollars": -1.4909999999997012,
+    "avgWinnerPercent": 0,
+    "avgLoserPercent": "-0.07",
+    "maxDrawdownPercent": "0.01",
+    "maxDrawdownDollars": "1.49",
+    "profitFactor": "0.00",
+    "expectancy": "-1.49",
+    "maxLosingStreak": 1,
+    "maxWinningStreak": 0,
+    "bestTrade": {
+      "number": 1,
+      "strategy": "RSI",
+      "pnl": "-1.49"
+    },
+    "worstTrade": {
+      "number": 1,
+      "strategy": "RSI",
+      "pnl": "-1.49"
+    },
+    "strategyStats": {
+      "RSI": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -1.4909999999997012,
+        "count": 1
+      }
+    },
+    "exitStats": {
+      "max_hold_loser": {
+        "count": 1,
+        "pnl": -1.4909999999997012
+      }
+    },
+    "initialBalance": 10000,
+    "totalReturn": -0.014910000000001311,
+    "totalPnL": -1.4909999999997012,
+    "duration": "0.3s",
+    "candlesProcessed": 29,
+    "candlesAttempted": 29,
+    "candlesAccepted": 29,
+    "candlesRejected": 0,
+    "inputErrors": 0,
+    "errors": 0,
+    "executionErrors": 0,
+    "windowEndErrors": 0,
+    "executionComplete": true
+  },
+  "executionFailures": [],
+  "windowEndFailures": [],
+  "patternMemory": {
+    "decisionReadsEnabled": false,
+    "policy": "backtest_harvest_only",
+    "total": 1,
+    "learning": 1,
+    "neutral": 0,
+    "promoted": 0,
+    "quarantined": 0,
+    "totalObservations": 0,
+    "totalOutcomes": 1,
+    "exactMatches": 0,
+    "dtwMatches": 0,
+    "evaluations": 10,
+    "highConfidenceSignals": 0,
+    "tradeResults": 1,
+    "signalRatio": 0
+  },
+  "inputAdmission": {
+    "status": "accepted",
+    "expectedCandles": 29,
+    "validatedCandles": 29,
+    "fileScopeAccepted": true,
+    "failures": []
+  },
+  "processingFailures": [],
+  "dataCoverage": {
+    "dataFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/output/single-1d/TSLA-1d.json",
+    "symbol": "TSLA",
+    "timeframe": "1d",
+    "expectedCandles": 29,
+    "validatedCandles": 29,
+    "attemptedCandles": 29,
+    "acceptedCandles": 29,
+    "rejectedCandles": 0,
+    "candlesProcessed": 29,
+    "startTimestamp": 1736173800000,
+    "endTimestamp": 1738593000000,
+    "startIso": "2025-01-06T14:30:00.000Z",
+    "endIso": "2025-02-03T14:30:00.000Z",
+    "lastAcceptedTimestamp": 1738593000000,
+    "lastAvailableTimeMs": 1738679400000,
+    "finalMarks": {
+      "TSLA": {
+        "price": 99.9,
+        "eventTimeMs": 1738679400000,
+        "timeframe": "1d",
+        "candleStartMs": 1738593000000
+      }
+    },
+    "coverageMode": "single_stream",
+    "coverageBasis": "provided_rows",
+    "batchCount": 29,
+    "entryEvaluationCount": 29,
+    "scheduling": {
+      "availability": "native_interval_end",
+      "sameClose": "ingest_all_then_capture_all_then_evaluate",
+      "symbolOrder": [
+        "TSLA"
+      ],
+      "observationOrder": [
+        "1m",
+        "5m",
+        "15m",
+        "30m",
+        "1h",
+        "4h",
+        "1d"
+      ],
+      "entryOrder": [
+        "1d"
+      ],
+      "equalTimeMarkOwner": "last_supplied_frame_in_configured_observation_order",
+      "observationOnlyClose": "production_exit_monitor_for_open_symbol_without_entry_cycle",
+      "exhaustion": "close_symbol_after_all_normal_cycles_at_its_last_supplied_close"
+    },
+    "streams": [
+      {
+        "dataFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/output/single-1d/TSLA-1d.json",
+        "sha256": "1ac92aa3ca5d963dfe61f8646b8c65971cd6118c65b13e9b8dfe06da677a7ee9",
+        "symbol": "TSLA",
+        "declaredSymbol": "TSLA",
+        "timeframe": "1d",
+        "declaredProvenance": null,
+        "suppliedMetadata": null,
+        "inputAdmission": {
+          "status": "accepted",
+          "expectedCandles": 29,
+          "validatedCandles": 29,
+          "failures": [],
+          "fileScopeAccepted": true
+        },
+        "expectedCandles": 29,
+        "validatedCandles": 29,
+        "attemptedCandles": 29,
+        "acceptedCandles": 29,
+        "rejectedCandles": 0,
+        "candlesProcessed": 29,
+        "firstStartMs": 1736173800000,
+        "lastStartMs": 1738593000000,
+        "lastEndMs": 1738679400000,
+        "lastAcceptedStartMs": 1738593000000
+      }
+    ],
+    "complete": true
+  },
+  "metrics": {
+    "totalTrades": 1,
+    "winningTrades": 0,
+    "losingTrades": 1,
+    "winRate": 0,
+    "totalPnL": -1.4909999999997012
+  },
+  "mtfConfluenceBooster": null,
+  "trades": [
+    {
+      "tradeNumber": 1,
+      "tradeId": "SIM_1796156348420_xf4fjm",
+      "entryTime": "2025-01-31T14:30:00.000Z",
+      "exitTime": "2025-02-01T14:30:00.000Z",
+      "direction": "long",
+      "positionEffect": "close_long",
+      "entryPrice": 99.54974999999999,
+      "exitPrice": 99.5502,
+      "stopLoss": -10,
+      "takeProfit": 50,
+      "size": 1990.995,
+      "entryOrderQuantity": 20,
+      "entryOrderQuantityUnit": "shares",
+      "remainingOrderQuantityBeforeExit": 20,
+      "remainingOrderQuantityUnit": "shares",
+      "exitOrderQuantity": 20,
+      "exitOrderQuantityUnit": "shares",
+      "closedOrderQuantity": 20,
+      "quantityUnit": "shares",
+      "entryFeeQuantity": 20,
+      "exitFeeQuantity": 20,
+      "rawPnlDollars": 0.00900000000029877,
+      "entryOrderFeeDollars": 0.75,
+      "entryFeeDollars": 0.75,
+      "exitFeeDollars": 0.75,
+      "feesDollars": 1.5,
+      "netPnlDollars": -1.4909999999997012,
+      "netPnlPercent": -0.07488717952579997,
+      "strategyName": "RSI",
+      "confidence": 82.8,
+      "exitReason": "max_hold_loser",
+      "signalBreakdown": {
+        "winnerStrategy": "RSI",
+        "timeframe": "1d",
+        "winnerConfidence": 0.828,
+        "confluenceCount": 1,
+        "sizingMultiplier": 1,
+        "fanoutCount": 0,
+        "unavailableStrategies": [],
+        "signals": [
+          {
+            "name": "RSI",
+            "direction": "buy",
+            "timeframe": "1d",
+            "confidence": 0.828,
+            "reason": "RSI(5) mean reversion buy (7.4 < 35) above 200MA",
+            "decisionAttribution": {
+              "strategyName": "RSI",
+              "baseConfidence": 0.9,
+              "confidenceScale": "0..1",
+              "selectionScore": {
+                "scale": "nonnegative_selector",
+                "initial": 0.9,
+                "final": 0.828
+              },
+              "finalConfidence": 0.828,
+              "publicConfidence": 0.828,
+              "contributors": [
+                {
+                  "name": "strategy_signal",
+                  "type": "base",
+                  "confidence": 0.9,
+                  "score": 0.9
+                },
+                {
+                  "name": "exit_contract_confidence_gate",
+                  "type": "gate",
+                  "minConfidence": 0.1,
+                  "actualConfidence": 0.9,
+                  "timeframe": "1d",
+                  "passed": true
+                },
+                {
+                  "name": "atr_pre_entry_filter",
+                  "type": "gate",
+                  "atrPercent": 0.655614842529334,
+                  "threshold": 0.4,
+                  "thresholdSource": "global",
+                  "timeframe": "1d",
+                  "passed": true
+                },
+                {
+                  "name": "regime_boost",
+                  "type": "multiplier",
+                  "regimeType": "ranging",
+                  "rawRegime": "ranging",
+                  "regimeConfidence": 0.7082269107285135,
+                  "positionMultiplier": 1,
+                  "configuredMultiplier": 1.15,
+                  "previousSelectionScore": 0.9,
+                  "nextSelectionScore": 1.035,
+                  "selectionMultiplier": 1.15
+                },
+                {
+                  "name": "volume_profile_boost",
+                  "type": "multiplier",
+                  "zone": "belowVAL",
+                  "currentPrice": 99.5,
+                  "poc": 100.0176,
+                  "vah": 100.2304,
+                  "val": 99.7824,
+                  "configuredMultiplier": 0.8,
+                  "previousSelectionScore": 1.035,
+                  "nextSelectionScore": 0.828,
+                  "selectionMultiplier": 0.8
+                }
+              ]
+            },
+            "signalBasis": null,
+            "crossoverCount": null
+          }
+        ]
+      },
+      "winnerDecisionAttribution": {
+        "strategyName": "RSI",
+        "baseConfidence": 0.9,
+        "confidenceScale": "0..1",
+        "selectionScore": {
+          "scale": "nonnegative_selector",
+          "initial": 0.9,
+          "final": 0.828
+        },
+        "finalConfidence": 0.828,
+        "publicConfidence": 0.828,
+        "contributors": [
+          {
+            "name": "strategy_signal",
+            "type": "base",
+            "confidence": 0.9,
+            "score": 0.9
+          },
+          {
+            "name": "exit_contract_confidence_gate",
+            "type": "gate",
+            "minConfidence": 0.1,
+            "actualConfidence": 0.9,
+            "timeframe": "1d",
+            "passed": true
+          },
+          {
+            "name": "atr_pre_entry_filter",
+            "type": "gate",
+            "atrPercent": 0.655614842529334,
+            "threshold": 0.4,
+            "thresholdSource": "global",
+            "timeframe": "1d",
+            "passed": true
+          },
+          {
+            "name": "regime_boost",
+            "type": "multiplier",
+            "regimeType": "ranging",
+            "rawRegime": "ranging",
+            "regimeConfidence": 0.7082269107285135,
+            "positionMultiplier": 1,
+            "configuredMultiplier": 1.15,
+            "previousSelectionScore": 0.9,
+            "nextSelectionScore": 1.035,
+            "selectionMultiplier": 1.15
+          },
+          {
+            "name": "volume_profile_boost",
+            "type": "multiplier",
+            "zone": "belowVAL",
+            "currentPrice": 99.5,
+            "poc": 100.0176,
+            "vah": 100.2304,
+            "val": 99.7824,
+            "configuredMultiplier": 0.8,
+            "previousSelectionScore": 1.035,
+            "nextSelectionScore": 0.828,
+            "selectionMultiplier": 0.8
+          }
+        ]
+      },
+      "confidenceContributors": "strategy_signal|exit_contract_confidence_gate|atr_pre_entry_filter|regime_boost|volume_profile_boost",
+      "mtfConfluenceSnapshot": {
+        "available": false,
+        "source": "StrategyOrchestrator.mtfConfluence",
+        "entryDirection": "long",
+        "direction": "neutral",
+        "alignment": "unknown",
+        "score": 0,
+        "magnitude": 0,
+        "confidence": 0,
+        "readyTimeframes": [],
+        "totalTimeframes": null,
+        "shouldTrade": null,
+        "overallBias": null
+      },
+      "frozenExitPolicy": {
+        "version": 1,
+        "source": "PolicyBuilder.buildForTrade",
+        "strategyName": "RSI",
+        "builtAtMs": 1796156348414,
+        "configuration": {
+          "fingerprint": "4cad8eadfa0c4c0c0beda67cd3c6747da706eed76927339c78236fad05c1e4d6",
+          "role": "bot",
+          "settings": 24,
+          "internals": 15,
+          "settingsHash": "ffdf13e5e3c1199b8c9caa460489a4a7c02bf2bd555d8deb458fce8ae3102f51",
+          "internalsHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf"
+        },
+        "contract": {
+          "strategyName": "RSI",
+          "stopLossPercent": -10,
+          "stopType": "percent",
+          "atrStopMult": null,
+          "takeProfitPercent": 50,
+          "tpMode": "percent",
+          "tpAtrMultiple": null,
+          "trailingStopPercent": 0.6,
+          "trailingActivation": 0.8,
+          "trailType": "percent",
+          "trailAtrMult": null,
+          "trailChannelBars": null,
+          "maxHoldMode": "minutes",
+          "maxHoldTimeMinutes": 240,
+          "partialExit": {
+            "enabled": false,
+            "triggerR": 1,
+            "fraction": 0.5,
+            "remainderTrail": "atr"
+          },
+          "minConfidence": 0.1,
+          "atrMinPercent": null,
+          "timeframe": "1d",
+          "useStructuralExits": false,
+          "invalidationConditions": [
+            "rsi_exit_long"
+          ],
+          "donchianChannelUpper": null,
+          "donchianChannelLower": null,
+          "tsmLookback": null,
+          "tsmEntryTrailingReturn": null,
+          "rsiPeriod": 5,
+          "rsiExitLong": 99,
+          "validatedAt": "2026-03-20"
+        },
+        "mtfConfluenceSnapshot": {
+          "available": false,
+          "source": "StrategyOrchestrator.mtfConfluence",
+          "entryDirection": "long",
+          "direction": "neutral",
+          "alignment": "unknown",
+          "score": 0,
+          "magnitude": 0,
+          "confidence": 0,
+          "readyTimeframes": [],
+          "totalTimeframes": null,
+          "shouldTrade": null,
+          "overallBias": null
+        },
+        "profitManagement": {
+          "beScaleOut": {
+            "enabled": false,
+            "triggerType": "one_to_one_r",
+            "fixedPercentTrigger": 0.5,
+            "scaleOutFraction": 0.5
+          },
+          "breakEvenStop": {
+            "enabled": false,
+            "triggerPercent": 0.2
+          },
+          "trail": {
+            "enabled": false,
+            "minActivationPercent": 0.5,
+            "atrMultiplier": 2,
+            "trendWidenMultiplier": 1,
+            "structureTightenMultiplier": 1,
+            "structureDistanceThreshold": 1,
+            "profitRatchetThreshold": 3,
+            "profitRatchetRate": 0,
+            "profitRatchetFloor": 0.6,
+            "minTrailPercent": 0,
+            "maxTrailPercent": 100,
+            "feeBufferPercent": 0.65,
+            "roundNumberProximity": 0.5,
+            "roundNumberTighten": 0.7
+          },
+          "tieredExit": {
+            "enabled": true,
+            "enableMarketAdaptation": false,
+            "trendingTargetMultiplier": 1.3,
+            "rangingTargetMultiplier": 0.8,
+            "highConfidenceThreshold": 0.8,
+            "highConfidenceMultiplier": 1.2,
+            "lowConfidenceThreshold": 0.6,
+            "lowConfidenceMultiplier": 0.8,
+            "allocationBasis": "open_tier_weight",
+            "adjustment": {
+              "volatilityTargetFactor": 1,
+              "marketCondition": "ranging",
+              "marketMultiplier": 1,
+              "confidence": 0.828,
+              "confidenceMultiplier": 1.2,
+              "combinedTargetMultiplier": 1.2
+            },
+            "tiers": [
+              {
+                "name": "tier1",
+                "targetProfitMove": 0.0024,
+                "baseTargetProfitMove": 0.002,
+                "exitFraction": 0.5
+              },
+              {
+                "name": "tier2",
+                "targetProfitMove": 0.6,
+                "baseTargetProfitMove": 0.5,
+                "exitFraction": 0.3
+              },
+              {
+                "name": "tier3",
+                "targetProfitMove": 0.84,
+                "baseTargetProfitMove": 0.7,
+                "exitFraction": 0.2
+              },
+              {
+                "name": "final",
+                "targetProfitMove": 1.2,
+                "baseTargetProfitMove": 1,
+                "exitFraction": 0
+              }
+            ]
+          }
+        },
+        "fees": {
+          "model": "per_share_minimum",
+          "makerFee": 0,
+          "takerFee": 0,
+          "slippage": 0.0005,
+          "totalRoundTrip": 0,
+          "safetyBuffer": 0,
+          "perShare": 0.005,
+          "minOrderFee": 0.75
+        },
+        "policyHash": "5093c20819cbf1c9d50d43a43f8637815f64c8c2654b6b19f3dc9238c7982e6b"
+      },
+      "riskGates": [],
+      "maxFavorableExcursionPercent": 0.05047727392585664,
+      "maxAdverseExcursionPercent": 0,
+      "mfePercent": 0.05047727392585664,
+      "maePercent": 0,
+      "isPartialClose": false,
+      "partialFraction": 0,
+      "balanceBefore": 10000,
+      "balanceAfter": 9998.509,
+      "reason": "",
+      "holdTimeMinutes": 1440,
+      "entryCandle": null,
+      "exitCandle": null,
+      "signalDetails": null,
+      "symbol": "TSLA",
+      "brokerId": "alpaca",
+      "accountId": "backtest",
+      "accountIdSource": "backtest",
+      "assetClass": "stocks",
+      "executionMode": "backtest",
+      "timeframe": "1d",
+      "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:1d",
+      "scopeKeyVersion": 2,
+      "scopeComplete": true,
+      "dayOfWeek": "Fri",
+      "hourET": 9,
+      "minuteET": 30,
+      "session": "morning_open",
+      "holdBucket": "position",
+      "confidenceTier": "very_high",
+      "pnlPerShare": -0.07454999999998506,
+      "exitType": "max_hold",
+      "atrAtEntry": 0.6523367683166873,
+      "regimeAtEntry": "ranging",
+      "rsiAtEntry": 17.600778091500146
+    }
+  ],
+  "windowEndPositions": [],
+  "config": {
+    "initialBalance": 10000,
+    "tier": "ML",
+    "directionFilter": "both"
+  },
+  "timestamp": "2026-12-01T20:19:08.502Z"
+}

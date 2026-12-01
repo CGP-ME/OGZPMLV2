@@ -37,12 +37,12 @@ function resolveWorkerLaunchProfile(explicitLaunchProfileName, tuningProfile) {
 }
 
 function resolveIdentity(dataFile, explicitInstrument) {
-  const instrument = explicitInstrument || resolveInstrumentFromDataFile(dataFile);
+  const instrument = explicitInstrument || (dataFile ? resolveInstrumentFromDataFile(dataFile) : {});
   const required = ['tradingPair', 'broker', 'assetClass', 'candleTimeframe'];
   for (const key of required) {
     if (!instrument[key]) throw new Error(`Backtest descriptor identity is missing ${key}`);
   }
-  const derived = resolveInstrumentFromDataFile(dataFile);
+  const derived = dataFile ? resolveInstrumentFromDataFile(dataFile) : instrument;
   for (const key of required) {
     if (instrument[key] !== derived[key]) {
       throw new Error(`Backtest identity ${key}=${instrument[key]} conflicts with data-file identity ${derived[key]}`);
@@ -81,25 +81,27 @@ function atomicWriteJson(filePath, value) {
 
 function buildBacktestRunDescriptor(options = {}) {
   const {
-    projectRoot, dataFile, stateFile, dataDir, reportTag, outputDir,
+    projectRoot, dataFile, streams, stateFile, dataDir, reportTag, outputDir,
     instrumentIdentity, launchProfileName, profileName = DEFAULT_TUNING_PROFILE,
     feeProfileName, overrides = {}, freshStart,
   } = options;
-  if (!projectRoot || !dataFile || !stateFile || !dataDir || !reportTag || !outputDir) {
-    throw new Error('Backtest descriptor requires projectRoot, dataFile, stateFile, dataDir, reportTag, and outputDir');
+  if (!projectRoot || (!dataFile && streams === undefined) || (dataFile && streams !== undefined) || !stateFile || !dataDir || !reportTag || !outputDir) {
+    throw new Error('Backtest descriptor requires projectRoot, exactly one of dataFile/streams, stateFile, dataDir, reportTag, and outputDir');
   }
   if (typeof freshStart !== 'boolean') {
     throw new Error('Backtest descriptor requires an explicit boolean freshStart');
   }
-  const candleFile = path.resolve(projectRoot, dataFile);
-  let candleStat;
-  try {
-    candleStat = fs.statSync(candleFile);
-  } catch (error) {
-    throw new Error(`Backtest candle data is unavailable at ${candleFile}: ${error.message}`);
-  }
-  if (!candleStat.isFile()) {
-    throw new Error(`Backtest candle data must be a regular file: ${candleFile}`);
+  const candleFile = streams === undefined ? path.resolve(projectRoot, dataFile) : null;
+  if (candleFile) {
+    let candleStat;
+    try {
+      candleStat = fs.statSync(candleFile);
+    } catch (error) {
+      throw new Error(`Backtest candle data is unavailable at ${candleFile}: ${error.message}`);
+    }
+    if (!candleStat.isFile()) {
+      throw new Error(`Backtest candle data must be a regular file: ${candleFile}`);
+    }
   }
   const tuningProfile = resolveTuningProfile(profileName);
   const feeProfile = resolveFeeProfile(feeProfileName);
@@ -113,7 +115,9 @@ function buildBacktestRunDescriptor(options = {}) {
     schemaVersion: 1,
     launchProfile: resolveWorkerLaunchProfile(launchProfileName, tuningProfile),
     identity,
-    data: { candleFile },
+    data: streams === undefined ? { candleFile } : { streams: Array.isArray(streams)
+      ? streams.map(stream => stream && typeof stream.candleFile === 'string'
+        ? { ...stream, candleFile: path.resolve(projectRoot, stream.candleFile) } : stream) : streams },
     report: { tag: String(reportTag), outputDir: path.resolve(outputDir) },
     state: {
       stateFile: path.resolve(stateFile),
@@ -186,7 +190,8 @@ function summarizeWorkerEnv(env) {
       symbols: [...config.execution.symbols],
       candleTimeframe: config.execution.candleTimeframe,
     },
-    data: { candleFile: config.backtest.candleDataFile },
+    data: Object.hasOwn(config.backtest, 'candleStreams')
+      ? { streams: config.backtest.candleStreams } : { candleFile: config.backtest.candleDataFile },
     report: { tag: config.backtest.reportTag, outputDir: config.paths.backtestOutputDir },
     state: { stateFile: config.paths.stateFile, dataDir: config.paths.dataDir, freshStart: config.backtest.freshStart },
     profiles: {

@@ -1,0 +1,8 @@
+{
+  "tools/backtest-worker-env.js": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+  "foundation/ConfigLoader.js": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+  "core/BacktestRunner.js": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+  "run-empire-v2.js": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+  "core/TradingLoop.js": "7a9aeafe6fd1956c2c8ddfbd714aca8ed19f8bf00072cc00c512e0b09c452017",
+  "core/OrderExecutor.js": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47"
+}

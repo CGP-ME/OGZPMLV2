@@ -1,0 +1,74 @@
+{
+  "frozen_utc": "2026-12-01T20:19:41.592465+00:00",
+  "phase": "independent source conclusion before author evidence",
+  "candidate_tree": "8947b1cf1c716a6304471b78ea53f339d6e58023",
+  "prior_tree": "3f5b7a6f01a2deec5d5acfa782101f454c8b3a12",
+  "conclusion": "Captured scope additions improve examined main events; no introduced regression found. Pre-existing broker reconciliation and caller return events can still misattribute scope. Static conclusion only; no behavior receipt read.",
+  "files": [
+    {
+      "path": "ALIGNMENT-CHECKPOINT.json",
+      "bytes": 11994,
+      "sha256": "0015b83bbf4b902834135a174cb244b97097c52d394e69fb806b49d6e02ef29a"
+    },
+    {
+      "path": "SOURCE-CONCLUSION.md",
+      "bytes": 12960,
+      "sha256": "5e8b66eebd8697f9d23bcd010b63fb9c0fc9c66627b94ff8b87b9f78b76ddd16"
+    },
+    {
+      "path": "SOURCE-DIFF.patch",
+      "bytes": 16682,
+      "sha256": "35668f99d7d4a02a3b5654f1fd313f50ab824ea9c9fc2781404b8cbc198000eb"
+    },
+    {
+      "path": "SOURCE-IDENTITIES.json",
+      "bytes": 5590,
+      "sha256": "b0b97b9e2b75512e04cc38e19e76272e18e0e9b9cb5f0509afaf993010a94c9c"
+    },
+    {
+      "path": "SOURCE-READS.jsonl",
+      "bytes": 12273,
+      "sha256": "181d1f17f06a34b5e02e58ecea8dc7433b1097c1aa504d157b7dd3ca1435df2c"
+    },
+    {
+      "path": "read-pinned.py",
+      "bytes": 1175,
+      "sha256": "0478dcb355b3d664c6a48ec15dfb4566d527abff257171b17d2f00efeba65194"
+    },
+    {
+      "path": "source/3f5b7a6f/core/OrderExecutor.js",
+      "bytes": 264088,
+      "sha256": "1afa877545879b4efa2f6b75ab7ac60906192833cd6bd1525a91d31d642d8533"
+    },
+    {
+      "path": "source/8947b1cf/core/BacktestRunner.js",
+      "bytes": 44048,
+      "sha256": "a464f2c62f87ad163148206ea47ee675639448b0cd6d32fb7fc2bc53b97c78c3"
+    },
+    {
+      "path": "source/8947b1cf/core/OrderExecutor.js",
+      "bytes": 265206,
+      "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47"
+    },
+    {
+      "path": "source/8947b1cf/core/TraceSpine.js",
+      "bytes": 12247,
+      "sha256": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5"
+    },
+    {
+      "path": "source/8947b1cf/core/TradingLoop.js",
+      "bytes": 101787,
+      "sha256": "2ebf6ad19b4b473abe6b430f23cf769097b02bc14ca26a921a58dbb0ad3a108e"
+    },
+    {
+      "path": "source/8947b1cf/public/js/panels/live-report.js",
+      "bytes": 54946,
+      "sha256": "7d6e930c37d439ada3f25c5ca2c96ef917673178abbf1aafce7578ba42f9d242"
+    },
+    {
+      "path": "source/8947b1cf/run-empire-v2.js",
+      "bytes": 190802,
+      "sha256": "072d35c049fc3282aa29fd11a330a81bbdf30de9fa84138a48de781643025ac9"
+    }
+  ]
+}

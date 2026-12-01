@@ -1,0 +1,11 @@
+[
+  {
+    "script": "read-attempt-05.py",
+    "sha256": "7fc9dc8d4740e74f3d533f5649ddbda7a1b5dfd10a7e223da4eab133e3279b2e",
+    "exit_code": 1,
+    "exception": "KeyError: totalFeesPaid",
+    "location": "read-attempt-05.py:107",
+    "reason": "Receipt reader assumed every report summary contains a fee aggregate. The zero-trade report omits it. No production code ran.",
+    "revision": "read-attempt-05-v2.py records absence explicitly and does not substitute a fee total."
+  }
+]

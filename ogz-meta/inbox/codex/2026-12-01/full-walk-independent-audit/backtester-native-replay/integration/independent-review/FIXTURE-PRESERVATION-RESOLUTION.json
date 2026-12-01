@@ -1,0 +1,109 @@
+{
+  "note": "Some early attempt directories do not duplicate the common source pack or fixture files. Exact matching preserved files are identified by hash here; a missing duplicate is not a missing fixture revision.",
+  "entries": [
+    {
+      "expectedAttemptPath": "attempt-01/fixtures/source-pack.json",
+      "expectedSha256": "f21d113546e635033f35043351c6fcae3add39e90076b8e26142a980fa4aa9e1",
+      "identicalPreservedFiles": [
+        "fixtures/source-pack-v1.json"
+      ]
+    },
+    {
+      "expectedAttemptPath": "attempt-02/fixtures/source-pack.json",
+      "expectedSha256": "f21d113546e635033f35043351c6fcae3add39e90076b8e26142a980fa4aa9e1",
+      "identicalPreservedFiles": [
+        "fixtures/source-pack-v1.json"
+      ]
+    },
+    {
+      "expectedAttemptPath": "attempt-03/fixtures/source-pack.json",
+      "expectedSha256": "f21d113546e635033f35043351c6fcae3add39e90076b8e26142a980fa4aa9e1",
+      "identicalPreservedFiles": [
+        "fixtures/source-pack-v1.json"
+      ]
+    },
+    {
+      "expectedAttemptPath": "attempt-04/fixtures/descriptor.cjs",
+      "expectedSha256": "1a58488613c884b616fe8447370163798e9385a56e58046dbb03589b9283789d",
+      "identicalPreservedFiles": [
+        "fixtures/descriptor.cjs",
+        "attempt-01/fixtures/descriptor.cjs",
+        "attempt-02/fixtures/descriptor.cjs",
+        "attempt-03/fixtures/descriptor.cjs",
+        "attempt-06/fixtures/descriptor.cjs",
+        "attempt-07/fixtures/descriptor.cjs",
+        "attempt-09/fixtures/descriptor.cjs",
+        "attempt-10/fixtures/descriptor.cjs"
+      ]
+    },
+    {
+      "expectedAttemptPath": "attempt-04/fixtures/observe.cjs",
+      "expectedSha256": "84a38f007405c74457ad350d3e64febb775fe7cf1ea414fff71b651364ae70e2",
+      "identicalPreservedFiles": [
+        "attempt-01/fixtures/observe.cjs",
+        "attempt-02/fixtures/observe.cjs",
+        "attempt-03/fixtures/observe.cjs"
+      ]
+    },
+    {
+      "expectedAttemptPath": "attempt-04/fixtures/source-pack.json",
+      "expectedSha256": "f21d113546e635033f35043351c6fcae3add39e90076b8e26142a980fa4aa9e1",
+      "identicalPreservedFiles": [
+        "fixtures/source-pack-v1.json"
+      ]
+    },
+    {
+      "expectedAttemptPath": "attempt-04/fixtures/verify-native.py",
+      "expectedSha256": "0bbe12cce34c023b4c18b820f6534fa21fd3440f2c98845dc5dd204362a854c8",
+      "identicalPreservedFiles": [
+        "fixtures/verify-native-v2.py"
+      ]
+    },
+    {
+      "expectedAttemptPath": "attempt-05/fixtures/descriptor.cjs",
+      "expectedSha256": "1a58488613c884b616fe8447370163798e9385a56e58046dbb03589b9283789d",
+      "identicalPreservedFiles": [
+        "fixtures/descriptor.cjs",
+        "attempt-01/fixtures/descriptor.cjs",
+        "attempt-02/fixtures/descriptor.cjs",
+        "attempt-03/fixtures/descriptor.cjs",
+        "attempt-06/fixtures/descriptor.cjs",
+        "attempt-07/fixtures/descriptor.cjs",
+        "attempt-09/fixtures/descriptor.cjs",
+        "attempt-10/fixtures/descriptor.cjs"
+      ]
+    },
+    {
+      "expectedAttemptPath": "attempt-05/fixtures/observe.cjs",
+      "expectedSha256": "615fdc41220522cf67316e29643d609cefecf22dd60c62310b356d2c9b32a28e",
+      "identicalPreservedFiles": [
+        "fixtures/observe-v2.cjs",
+        "fixtures/observe-v3.cjs",
+        "attempt-06/fixtures/observe.cjs",
+        "attempt-07/fixtures/observe.cjs"
+      ]
+    },
+    {
+      "expectedAttemptPath": "attempt-05/fixtures/source-pack-v1.json",
+      "expectedSha256": "f21d113546e635033f35043351c6fcae3add39e90076b8e26142a980fa4aa9e1",
+      "identicalPreservedFiles": [
+        "fixtures/source-pack-v1.json"
+      ]
+    },
+    {
+      "expectedAttemptPath": "attempt-05/fixtures/source-pack.json",
+      "expectedSha256": "d9a44a3afef7c83c352c74dd12d7b0370ad44479aaa595ad8697145ed39379a2",
+      "identicalPreservedFiles": [
+        "fixtures/source-pack-v2.json",
+        "attempt-06/fixtures/source-pack.json"
+      ]
+    },
+    {
+      "expectedAttemptPath": "attempt-05/fixtures/verify-native.py",
+      "expectedSha256": "0bbe12cce34c023b4c18b820f6534fa21fd3440f2c98845dc5dd204362a854c8",
+      "identicalPreservedFiles": [
+        "fixtures/verify-native-v2.py"
+      ]
+    }
+  ]
+}

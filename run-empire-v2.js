@@ -3638,19 +3638,14 @@ class OGZPrimeV14Bot {
     // Update context with current instance state before delegating
     this.backtestRunner.ctx.priceHistory = this.priceHistory;
     this.backtestRunner.ctx.handleMarketData = this.handleMarketData.bind(this);
-    // CC-C Commit 5/6: bind the single-symbol tradingPair into the closure
-    // so BacktestRunner stays symbol-agnostic (it's a candle-pump loop, owns
-    // no symbol state). this.tradingPair is the env-resolved single-symbol
-    // canonical. Multi-symbol BacktestRunner (commit 6+) replaces this with
-    // per-candle dispatch.
-    const tradingPair = this.tradingPair;
-    this.backtestRunner.ctx.symbol = tradingPair;
+    this.backtestRunner.ctx.symbol = this.tradingPair;
     this.backtestRunner.ctx.timeframe = this.candleTimeframe;
     this.backtestRunner.ctx.backtestMode = resolvedConfig.config.mode.backtest;
-    this.backtestRunner.ctx.runTradingCycle = (symbol, traceId) => {
-      const timeframe = this.backtestRunner.ctx.timeframe;
-      return this.runTradingCycle(symbol, traceId, timeframe, this.tradingLoop.captureDecisionInput(symbol, timeframe));
-    };
+    this.backtestRunner.ctx.normalizeSymbol = normalizeRuntimeSymbol;
+    this.backtestRunner.ctx.getSymbolTimeframeContext = this.getSymbolTimeframeContext.bind(this);
+    this.backtestRunner.ctx.captureDecisionInput = this.tradingLoop.captureDecisionInput.bind(this.tradingLoop);
+    this.backtestRunner.ctx.runTradingCycle = this.runTradingCycle.bind(this);
+    this.backtestRunner.ctx.checkExitsOnly = this.tradingLoop.checkExitsOnly.bind(this.tradingLoop);
     const result = await this._trackRuntimeOperation(
       'backtest_run',
       () => this.backtestRunner.loadHistoricalDataAndBacktest()

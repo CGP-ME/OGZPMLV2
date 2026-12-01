@@ -1,0 +1,90 @@
+diff --git a/core/TradingLoop.js b/core/TradingLoop.js
+index 14374695..4868b1f1 100644
+--- a/core/TradingLoop.js
++++ b/core/TradingLoop.js
+@@ -1093,25 +1093,28 @@ class TradingLoop {
+     indicators.volatility = indicators.atr ?? null;
+     indicators.trend = indicators.superTrendDirection ?? null;
+     let nearestFibLevel = null;
+     if (fibonacciDetector) {
+       const fibLevels = fibonacciDetector.update(priceHistory);
+       if (fibLevels) nearestFibLevel = fibonacciDetector.getNearestLevel(price);
+     }
+     const rawIndicatorState = typeof indicatorEngine.getRawState === 'function' ? indicatorEngine.getRawState() : null;
+     const nearestStructure = this._nearestStructure(price, nearestFibLevel, rawIndicatorState?.sr);
+     const priceEventTimeMs = priceSource === 'state_last_price'
+       ? stateManager.get('lastPriceTimes').get(symbol)
+       : marketData?.eventTimeMs ?? marketData?.timestamp;
+-    return { exitTimeframe, marketData, price, priceSource, priceEventTimeMs, priceHistory, indicators, nearestStructure };
++    const executionScope = Object.fromEntries(
++      ['symbol', 'timeframe', 'brokerId', 'accountId', 'assetClass', 'executionMode']
++        .map(key => [key, activeTrade[key]]));
++    return { exitTimeframe, marketData, price, priceSource, priceEventTimeMs, priceHistory, indicators, nearestStructure, executionScope };
+   }
+ 
+   async _checkExitsOnly(symbol) {
+     const traceId = createTraceId('trace');
+     emitTrace(this.ctx, 'EXIT_ONLY_START', { traceId, symbol });
+     const activeTrades = stateManager.getTradesBySymbol(symbol);
+     if (activeTrades.length === 0) return;
+     const exitEvaluations = [];
+ 
+     for (const activeTrade of activeTrades) {
+       const { exitTimeframe, marketData, price, priceSource, priceEventTimeMs, priceHistory, indicators, nearestStructure } = this._getTradeExitContext(symbol, activeTrade);
+       const replayInput = this.ctx.backtestMode ? { executionEventTimeMs: priceEventTimeMs } : undefined;
+@@ -1867,24 +1870,25 @@ class TradingLoop {
+           };
+           return { decision: fanoutDecision, orchResult: fanoutOrchResult };
+         })
+         : [{ decision, orchResult }];
+ 
+       for (const item of executionItems) {
+         const executionDecision = item.decision;
+         const executionOrchResult = item.orchResult;
+         const executionPrice = selectedExitContext !== null
+           ? selectedExitContext.price
+           : this.ctx.backtestMode ? price : stateManager.getLastPrice(symbol);
+         emitTrace(this.ctx, 'EXECUTE_HANDOFF', {
++          ...(selectedExitContext === null ? analysisScope : selectedExitContext.executionScope),
+           traceId: executionDecision.traceId,
+           signalId: executionDecision.signalId,
+           symbol,
+           action: executionDecision.action,
+           direction: executionDecision.direction || null,
+           positionEffect: positionEffectFromAction(executionDecision.action),
+           confidencePct: executionDecision.confidence,
+           winner: executionOrchResult.winnerStrategy || null,
+           signalBasis: executionOrchResult.allResults?.find(r => r.strategyName === executionOrchResult.winnerStrategy)?.signalData?.signalBasis || null,
+           crossoverCount: executionOrchResult.allResults?.find(r => r.strategyName === executionOrchResult.winnerStrategy)?.signalData?.crossoverCount ?? null,
+           riskGateCount: riskGates.length,
+           candleTimestamp: marketData.timestamp,
+@@ -1924,24 +1928,29 @@ class TradingLoop {
+           || (typeof executionResult?.success === 'boolean' ? null : 'execute_trade_return_missing_success');
+         this._diag('EXECUTE_RETURN', {
+           symbol,
+           action: executionDecision.action,
+           positionEffect: positionEffectFromAction(executionDecision.action),
+           success: executionSuccess,
+           orderId: executionResult?.orderId || null,
+           reason: executionReason,
+           orderAccepted: executionResult?.orderAccepted ?? null,
+           stateMutationSucceeded: executionResult?.stateMutationSucceeded ?? null
+         });
+         emitTrace(this.ctx, 'EXECUTE_RETURN', {
++          timeframe: executionResult?.timeframe,
++          brokerId: executionResult?.brokerId,
++          accountId: executionResult?.accountId,
++          assetClass: executionResult?.assetClass,
++          executionMode: executionResult?.executionMode,
+           traceId: executionDecision.traceId,
+           signalId: executionDecision.signalId,
+           symbol,
+           action: executionDecision.action,
+           success: executionSuccess,
+           orderId: executionResult?.orderId || null,
+           reason: executionReason,
+           orderAccepted: executionResult?.orderAccepted ?? null,
+           stateMutationSucceeded: executionResult?.stateMutationSucceeded ?? null,
+         });
+       }
+     }

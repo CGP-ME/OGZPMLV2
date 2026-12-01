@@ -1,0 +1,35 @@
+{
+  "frozenAtUtc": "2026-12-01T20:10:54.129305+00:00",
+  "candidateTree": "3f5b7a6f01a2deec5d5acfa782101f454c8b3a12",
+  "base": "e5b228d5f824c8f7a83c2f9148e946251c379bc2",
+  "phase": "independent source conclusion before author evidence",
+  "authorEvidenceRead": false,
+  "sourceOutcome": "R1 introduced compatibility concern; R2 native-bundle exit cadence concern extending existing replay limitation; not clean approval",
+  "files": [
+    {
+      "path": "ALIGNMENT-CHECKPOINT.md",
+      "sha256": "ab93c03e1cbac873a713a1e7cfdf593e0b341732ccf32be5bf825b65b22b522f",
+      "bytes": 6140
+    },
+    {
+      "path": "SOURCE-IDENTITY.json",
+      "sha256": "b36c0da87d0ff0fb6e68ccc56c1beced811748c121f0ea5ba0ca8de4f8acfc19",
+      "bytes": 4324
+    },
+    {
+      "path": "SOURCE-DIFF.patch",
+      "sha256": "b9923103426ef1215f8e5f4cc0be62e906d3c88395c1a549a0172a66392dd765",
+      "bytes": 108583
+    },
+    {
+      "path": "READS.jsonl",
+      "sha256": "6c4ba4564c695b5ded1cccfbcb468fc989b323715ee47d333e367c36e681e889",
+      "bytes": 6643
+    },
+    {
+      "path": "INITIAL-SOURCE-CONCLUSION.md",
+      "sha256": "01ef42606ba1b82152412ac22fa598b7069f6b62adf9692cf1bef119f846a6b3",
+      "bytes": 9895
+    }
+  ]
+}

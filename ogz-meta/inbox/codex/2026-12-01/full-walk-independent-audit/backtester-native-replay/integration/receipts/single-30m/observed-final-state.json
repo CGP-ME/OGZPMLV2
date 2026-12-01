@@ -1,0 +1,34 @@
+{
+  "balance": 10000,
+  "realizedPnL": 2.7565000000001874,
+  "position": 0,
+  "activeTrades": [],
+  "closedTrades": [
+    {
+      "tradeId": "SIM_1796156346064_7gguzw",
+      "symbol": "TSLA",
+      "pnl": 3.0030000000001564,
+      "pnlPercent": 0.30165821611808735,
+      "direction": "long",
+      "positionEffect": "close_long",
+      "entryPrice": 99.54974999999999,
+      "exitPrice": 99.85005000000001,
+      "strategy": "RSI",
+      "holdMs": 7200000,
+      "closedAt": 1736226000000,
+      "fillId": "SIM_1796156346162_m4bwqw:exit:SIM_1796156346064_7gguzw:dec_1796156346160_rn0fuf:10",
+      "brokerOrderId": "SIM_1796156346162_m4bwqw",
+      "intentId": "exit:SIM_1796156346064_7gguzw:dec_1796156346160_rn0fuf",
+      "sourceEventId": "dec_1796156346160_rn0fuf",
+      "lifecycleState": "full_fill",
+      "executionMode": "backtest",
+      "simulated": true
+    }
+  ],
+  "lastPrices": {
+    "TSLA": 99.9
+  },
+  "lastPriceTimes": {
+    "TSLA": 1736226000000
+  }
+}

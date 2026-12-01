@@ -1,0 +1,84 @@
+{
+  "utc": "2026-12-01T20:00:46.547055+00:00",
+  "sourcePinSha256": "0abc797696cb827ca4ab178865653d495ef44295c90be92ca4f9335ed122b32e",
+  "base": "e5b228d5f824c8f7a83c2f9148e946251c379bc2",
+  "candidateTree": "3f5b7a6f01a2deec5d5acfa782101f454c8b3a12",
+  "sources": [
+    {
+      "path": "tools/backtest-worker-env.js",
+      "candidate_sha256": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+      "expected": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+      "matches": true,
+      "candidate_lines": 240,
+      "base_sha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+      "base_lines": 235
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "candidate_sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+      "expected": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+      "matches": true,
+      "candidate_lines": 4706,
+      "base_sha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+      "base_lines": 4668
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "candidate_sha256": "a464f2c62f87ad163148206ea47ee675639448b0cd6d32fb7fc2bc53b97c78c3",
+      "expected": "a464f2c62f87ad163148206ea47ee675639448b0cd6d32fb7fc2bc53b97c78c3",
+      "matches": true,
+      "candidate_lines": 814,
+      "base_sha256": "2d9ee034496f7bc571f0f2f9f876c068e3207650e722e94e6d38c8564d3ec24f",
+      "base_lines": 742
+    },
+    {
+      "path": "run-empire-v2.js",
+      "candidate_sha256": "072d35c049fc3282aa29fd11a330a81bbdf30de9fa84138a48de781643025ac9",
+      "expected": "072d35c049fc3282aa29fd11a330a81bbdf30de9fa84138a48de781643025ac9",
+      "matches": true,
+      "candidate_lines": 4048,
+      "base_sha256": "d8b46386f3963305367b032e5eeb24c60e2fb4c3fb8bdc7c04b96e2e3948c437",
+      "base_lines": 4054
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "candidate_sha256": "2ebf6ad19b4b473abe6b430f23cf769097b02bc14ca26a921a58dbb0ad3a108e",
+      "expected": "2ebf6ad19b4b473abe6b430f23cf769097b02bc14ca26a921a58dbb0ad3a108e",
+      "matches": true,
+      "candidate_lines": 2314,
+      "base_sha256": "476b5cc1070e976fbffeab41345f6395652e5cc5e625c3c6b755097145dd84ff",
+      "base_lines": 2310
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "candidate_sha256": "1afa877545879b4efa2f6b75ab7ac60906192833cd6bd1525a91d31d642d8533",
+      "expected": "1afa877545879b4efa2f6b75ab7ac60906192833cd6bd1525a91d31d642d8533",
+      "matches": true,
+      "candidate_lines": 5781,
+      "base_sha256": "f6bae8e02cde1e0a68cea5385c99ecdff9fef5fefd202206f63a0753cbc03804",
+      "base_lines": 5781
+    }
+  ],
+  "patchSha256": "b9923103426ef1215f8e5f4cc0be62e906d3c88395c1a549a0172a66392dd765",
+  "changedPaths": [
+    "core/BacktestRunner.js",
+    "core/OrderExecutor.js",
+    "core/TradingLoop.js",
+    "foundation/ConfigLoader.js",
+    "run-empire-v2.js",
+    "tools/backtest-worker-env.js"
+  ],
+  "branch": "codex/archive-legacy-env",
+  "head": "e5b228d5f824c8f7a83c2f9148e946251c379bc2",
+  "trackedStatus": " M CHANGELOG.md\n M config/internals.json\n M config/settings.json\nM  core/BacktestRunner.js\n M core/ExitContractManager.js\nMM core/OrderExecutor.js\n M core/StateManager.js\n M core/StrategyOrchestrator.js\nMM core/TradingLoop.js\n M core/dto/DecisionLedgerSchema.js\nMM foundation/ConfigLoader.js\n M modules/DonchianBreakout.js\n M modules/EMATrendRetest.js\n M modules/PropSafeEMAPullback.js\n M modules/RSI2MeanReversion.js\n M modules/TimeSeriesMomentum.js\n M ogzprime-ssl-server.js\nM  run-empire-v2.js\n M test/mercury-astra-challenger.test.js\n M test/session-router-fail-safe.test.js\n M test/trade-replay-capture-contract.test.js\nM  tools/backtest-worker-env.js\n M trai_brain/mercury-bridge/react-loop.js",
+  "stagedPaths": [
+    "core/BacktestRunner.js",
+    "core/OrderExecutor.js",
+    "core/TradingLoop.js",
+    "foundation/ConfigLoader.js",
+    "run-empire-v2.js",
+    "tools/backtest-worker-env.js"
+  ],
+  "indexSha256": "e5706b3f359b5526f1af23b839ebd854c5c59c5e52b05913f71089157adf8714",
+  "readingBoundary": "Read candidate/base git objects for technical sources. Inherited working source is not assumed present in candidate. No author policy/plan/narrative or rehearsal evidence read before independent source freeze."
+}

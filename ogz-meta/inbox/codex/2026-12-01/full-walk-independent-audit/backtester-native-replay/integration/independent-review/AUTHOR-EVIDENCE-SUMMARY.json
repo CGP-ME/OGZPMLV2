@@ -1,0 +1,1430 @@
+{
+  "cases": [
+    {
+      "case": "base-single",
+      "report": "attempt-05/output/base-single/reports/runs/1796155767578-52-native-base-single-231b0715-8c2a-436c-86da-c22549f31c7c/report-TSLA.json",
+      "reportKeys": [
+        "configuration",
+        "summary",
+        "executionFailures",
+        "windowEndFailures",
+        "patternMemory",
+        "inputAdmission",
+        "processingFailures",
+        "dataCoverage",
+        "metrics",
+        "mtfConfluenceBooster",
+        "trades",
+        "windowEndPositions",
+        "config",
+        "timestamp"
+      ],
+      "summary": {
+        "executionComplete": true,
+        "candlesProcessed": 29,
+        "errors": 0,
+        "inputErrors": 0,
+        "executionErrors": 0,
+        "windowEndErrors": 0,
+        "totalTrades": 2,
+        "totalPnL": 2.7565000000003583,
+        "totalFeesPaid": 2.25,
+        "finalBalance": 10002.7565
+      },
+      "entryEvaluationCount": null,
+      "streamCount": 0,
+      "entryFrames": [
+        "1m",
+        "5m",
+        "15m",
+        "1h",
+        "4h"
+      ],
+      "observationFrames": [
+        "1m",
+        "5m",
+        "15m",
+        "30m",
+        "1h",
+        "4h",
+        "1d"
+      ],
+      "trades": [
+        {
+          "tradeNumber": 1,
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "direction": "long",
+          "entryTime": "2025-01-06T20:30:00.000Z",
+          "exitTime": "2025-01-06T21:15:00.000Z",
+          "entryPrice": 99.54974999999999,
+          "exitPrice": 99.7501,
+          "isPartialClose": true,
+          "entryOrderQuantity": 20,
+          "closedOrderQuantity": 10,
+          "entryFeeDollars": 0.375,
+          "exitFeeDollars": 0.75,
+          "feesDollars": 1.125,
+          "netPnlDollars": 0.8785000000001446,
+          "exitReason": "profit_tier_1"
+        },
+        {
+          "tradeNumber": 2,
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "direction": "long",
+          "entryTime": "2025-01-06T20:30:00.000Z",
+          "exitTime": "2025-01-06T21:30:00.000Z",
+          "entryPrice": 99.54974999999999,
+          "exitPrice": 99.85005000000001,
+          "isPartialClose": false,
+          "entryOrderQuantity": 20,
+          "closedOrderQuantity": 10,
+          "entryFeeDollars": 0.375,
+          "exitFeeDollars": 0.75,
+          "feesDollars": 1.125,
+          "netPnlDollars": 1.8780000000002137,
+          "exitReason": "BACKTEST_END_CLOSE"
+        }
+      ],
+      "state": {
+        "position": 0,
+        "activeCount": 0,
+        "balance": 10000,
+        "realizedPnL": 2.7565000000001874
+      },
+      "outcomeSumMatchesAccount": true,
+      "feesSumMatchesReport": true,
+      "events": {
+        "capture": 29,
+        "execute": 4,
+        "ORDER_EXECUTE_START": 4,
+        "ORDER_PLAN": 1,
+        "EVAL_RULE_CHECK": 1,
+        "STATE_MUTATION": 3,
+        "executeResult": 4,
+        "ORDER_BLOCKED": 1,
+        "riskResult": 2
+      },
+      "reportFailureCounts": {
+        "executionFailures": 0,
+        "windowEndFailures": 0,
+        "processingFailures": 0
+      }
+    },
+    {
+      "case": "single-partial",
+      "report": "attempt-05/output/single-partial/reports/runs/1796155769885-70-native-single-partial-0fe9f8ee-074f-4913-9c1b-e73867943f30/report-TSLA.json",
+      "reportKeys": [
+        "configuration",
+        "summary",
+        "executionFailures",
+        "windowEndFailures",
+        "patternMemory",
+        "inputAdmission",
+        "processingFailures",
+        "dataCoverage",
+        "metrics",
+        "mtfConfluenceBooster",
+        "trades",
+        "windowEndPositions",
+        "config",
+        "timestamp"
+      ],
+      "summary": {
+        "executionComplete": true,
+        "candlesProcessed": 29,
+        "errors": 0,
+        "inputErrors": 0,
+        "executionErrors": 0,
+        "windowEndErrors": 0,
+        "totalTrades": 2,
+        "totalPnL": 2.7565000000003583,
+        "totalFeesPaid": 2.25,
+        "finalBalance": 10002.7565
+      },
+      "entryEvaluationCount": 29,
+      "streamCount": 1,
+      "entryFrames": [
+        "1m",
+        "5m",
+        "15m",
+        "1h",
+        "4h"
+      ],
+      "observationFrames": [
+        "1m",
+        "5m",
+        "15m",
+        "30m",
+        "1h",
+        "4h",
+        "1d"
+      ],
+      "trades": [
+        {
+          "tradeNumber": 1,
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "direction": "long",
+          "entryTime": "2025-01-06T20:45:00.000Z",
+          "exitTime": "2025-01-06T21:30:00.000Z",
+          "entryPrice": 99.54974999999999,
+          "exitPrice": 99.7501,
+          "isPartialClose": true,
+          "entryOrderQuantity": 20,
+          "closedOrderQuantity": 10,
+          "entryFeeDollars": 0.375,
+          "exitFeeDollars": 0.75,
+          "feesDollars": 1.125,
+          "netPnlDollars": 0.8785000000001446,
+          "exitReason": "profit_tier_1"
+        },
+        {
+          "tradeNumber": 2,
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "direction": "long",
+          "entryTime": "2025-01-06T20:45:00.000Z",
+          "exitTime": "2025-01-06T21:45:00.000Z",
+          "entryPrice": 99.54974999999999,
+          "exitPrice": 99.85005000000001,
+          "isPartialClose": false,
+          "entryOrderQuantity": 20,
+          "closedOrderQuantity": 10,
+          "entryFeeDollars": 0.375,
+          "exitFeeDollars": 0.75,
+          "feesDollars": 1.125,
+          "netPnlDollars": 1.8780000000002137,
+          "exitReason": "BACKTEST_END_CLOSE"
+        }
+      ],
+      "state": {
+        "position": 0,
+        "activeCount": 0,
+        "balance": 10000,
+        "realizedPnL": 2.7565000000001874
+      },
+      "outcomeSumMatchesAccount": true,
+      "feesSumMatchesReport": true,
+      "events": {
+        "REPLAY_BATCH_READY": 29,
+        "capture": 29,
+        "REPLAY_DECISION_CAPTURED": 29,
+        "execute": 4,
+        "ORDER_EXECUTE_START": 4,
+        "ORDER_PLAN": 1,
+        "EVAL_RULE_CHECK": 1,
+        "STATE_MUTATION": 3,
+        "executeResult": 4,
+        "ORDER_BLOCKED": 1,
+        "riskResult": 2,
+        "REPLAY_SYMBOL_EXHAUSTED": 1
+      },
+      "reportFailureCounts": {
+        "executionFailures": 0,
+        "windowEndFailures": 0,
+        "processingFailures": 0
+      }
+    },
+    {
+      "case": "bundle-partial",
+      "report": "attempt-05/output/bundle-partial/reports/runs/1796155772385-88-native-bundle-partial-621f2d7b-5283-49b8-b5bf-11c48adcc454/report-native-streams.json",
+      "reportKeys": [
+        "configuration",
+        "summary",
+        "executionFailures",
+        "windowEndFailures",
+        "patternMemory",
+        "inputAdmission",
+        "processingFailures",
+        "dataCoverage",
+        "metrics",
+        "mtfConfluenceBooster",
+        "trades",
+        "windowEndPositions",
+        "config",
+        "timestamp"
+      ],
+      "summary": {
+        "executionComplete": true,
+        "candlesProcessed": 114,
+        "errors": 0,
+        "inputErrors": 0,
+        "executionErrors": 0,
+        "windowEndErrors": 0,
+        "totalTrades": 4,
+        "totalPnL": 3.7121000000005893,
+        "totalFeesPaid": 4.5,
+        "finalBalance": 10003.7121
+      },
+      "entryEvaluationCount": 114,
+      "streamCount": 4,
+      "entryFrames": [
+        "1m",
+        "15m"
+      ],
+      "observationFrames": [
+        "1m",
+        "15m"
+      ],
+      "trades": [
+        {
+          "tradeNumber": 1,
+          "symbol": "TSLA",
+          "timeframe": "1m",
+          "direction": "long",
+          "entryTime": "2025-01-06T20:45:00.000Z",
+          "exitTime": "2025-01-06T21:30:00.000Z",
+          "entryPrice": 99.54974999999999,
+          "exitPrice": 99.7501,
+          "isPartialClose": true,
+          "entryOrderQuantity": 20,
+          "closedOrderQuantity": 10,
+          "entryFeeDollars": 0.375,
+          "exitFeeDollars": 0.75,
+          "feesDollars": 1.125,
+          "netPnlDollars": 0.8785000000001446,
+          "exitReason": "profit_tier_1"
+        },
+        {
+          "tradeNumber": 2,
+          "symbol": "MSFT",
+          "timeframe": "1m",
+          "direction": "long",
+          "entryTime": "2025-01-06T20:45:00.000Z",
+          "exitTime": "2025-01-06T21:30:00.000Z",
+          "entryPrice": 199.09949999999998,
+          "exitPrice": 199.5002,
+          "isPartialClose": true,
+          "entryOrderQuantity": 8,
+          "closedOrderQuantity": 4,
+          "entryFeeDollars": 0.375,
+          "exitFeeDollars": 0.75,
+          "feesDollars": 1.125,
+          "netPnlDollars": 0.47780000000011547,
+          "exitReason": "profit_tier_1"
+        },
+        {
+          "tradeNumber": 3,
+          "symbol": "MSFT",
+          "timeframe": "1m",
+          "direction": "long",
+          "entryTime": "2025-01-06T20:45:00.000Z",
+          "exitTime": "2025-01-06T21:30:00.000Z",
+          "entryPrice": 199.09949999999998,
+          "exitPrice": 199.5002,
+          "isPartialClose": false,
+          "entryOrderQuantity": 8,
+          "closedOrderQuantity": 4,
+          "entryFeeDollars": 0.375,
+          "exitFeeDollars": 0.75,
+          "feesDollars": 1.125,
+          "netPnlDollars": 0.47780000000011547,
+          "exitReason": "BACKTEST_END_CLOSE"
+        },
+        {
+          "tradeNumber": 4,
+          "symbol": "TSLA",
+          "timeframe": "1m",
+          "direction": "long",
+          "entryTime": "2025-01-06T20:45:00.000Z",
+          "exitTime": "2025-01-06T21:45:00.000Z",
+          "entryPrice": 99.54974999999999,
+          "exitPrice": 99.85005000000001,
+          "isPartialClose": false,
+          "entryOrderQuantity": 20,
+          "closedOrderQuantity": 10,
+          "entryFeeDollars": 0.375,
+          "exitFeeDollars": 0.75,
+          "feesDollars": 1.125,
+          "netPnlDollars": 1.8780000000002137,
+          "exitReason": "BACKTEST_END_CLOSE"
+        }
+      ],
+      "state": {
+        "position": 0,
+        "activeCount": 0,
+        "balance": 10000,
+        "realizedPnL": 3.7121000000004187
+      },
+      "outcomeSumMatchesAccount": true,
+      "feesSumMatchesReport": true,
+      "events": {
+        "REPLAY_BATCH_READY": 29,
+        "capture": 114,
+        "REPLAY_DECISION_CAPTURED": 114,
+        "execute": 12,
+        "ORDER_EXECUTE_START": 12,
+        "ORDER_PLAN": 2,
+        "EVAL_RULE_CHECK": 2,
+        "STATE_MUTATION": 6,
+        "executeResult": 12,
+        "ORDER_BLOCKED": 6,
+        "riskResult": 4,
+        "REPLAY_SYMBOL_EXHAUSTED": 2
+      },
+      "reportFailureCounts": {
+        "executionFailures": 0,
+        "windowEndFailures": 0,
+        "processingFailures": 0
+      }
+    },
+    {
+      "case": "bundle-forward",
+      "report": "attempt-05/output/bundle-forward/reports/runs/1796155774924-106-native-bundle-forward-1c13a62e-0672-494d-a88d-651f29f31238/report-native-streams.json",
+      "reportKeys": [
+        "configuration",
+        "summary",
+        "executionFailures",
+        "windowEndFailures",
+        "patternMemory",
+        "inputAdmission",
+        "processingFailures",
+        "dataCoverage",
+        "metrics",
+        "mtfConfluenceBooster",
+        "trades",
+        "windowEndPositions",
+        "config",
+        "timestamp"
+      ],
+      "summary": {
+        "executionComplete": true,
+        "candlesProcessed": 114,
+        "errors": 0,
+        "inputErrors": 0,
+        "executionErrors": 0,
+        "windowEndErrors": 0,
+        "totalTrades": 4,
+        "totalPnL": 3.7121000000005893,
+        "totalFeesPaid": 4.5,
+        "finalBalance": 10003.7121
+      },
+      "entryEvaluationCount": 114,
+      "streamCount": 4,
+      "entryFrames": [
+        "1m",
+        "15m"
+      ],
+      "observationFrames": [
+        "1m",
+        "15m"
+      ],
+      "trades": [
+        {
+          "tradeNumber": 1,
+          "symbol": "TSLA",
+          "timeframe": "1m",
+          "direction": "long",
+          "entryTime": "2025-01-06T20:45:00.000Z",
+          "exitTime": "2025-01-06T21:30:00.000Z",
+          "entryPrice": 99.54974999999999,
+          "exitPrice": 99.7501,
+          "isPartialClose": true,
+          "entryOrderQuantity": 20,
+          "closedOrderQuantity": 10,
+          "entryFeeDollars": 0.375,
+          "exitFeeDollars": 0.75,
+          "feesDollars": 1.125,
+          "netPnlDollars": 0.8785000000001446,
+          "exitReason": "profit_tier_1"
+        },
+        {
+          "tradeNumber": 2,
+          "symbol": "MSFT",
+          "timeframe": "1m",
+          "direction": "long",
+          "entryTime": "2025-01-06T20:45:00.000Z",
+          "exitTime": "2025-01-06T21:30:00.000Z",
+          "entryPrice": 199.09949999999998,
+          "exitPrice": 199.5002,
+          "isPartialClose": true,
+          "entryOrderQuantity": 8,
+          "closedOrderQuantity": 4,
+          "entryFeeDollars": 0.375,
+          "exitFeeDollars": 0.75,
+          "feesDollars": 1.125,
+          "netPnlDollars": 0.47780000000011547,
+          "exitReason": "profit_tier_1"
+        },
+        {
+          "tradeNumber": 3,
+          "symbol": "MSFT",
+          "timeframe": "1m",
+          "direction": "long",
+          "entryTime": "2025-01-06T20:45:00.000Z",
+          "exitTime": "2025-01-06T21:30:00.000Z",
+          "entryPrice": 199.09949999999998,
+          "exitPrice": 199.5002,
+          "isPartialClose": false,
+          "entryOrderQuantity": 8,
+          "closedOrderQuantity": 4,
+          "entryFeeDollars": 0.375,
+          "exitFeeDollars": 0.75,
+          "feesDollars": 1.125,
+          "netPnlDollars": 0.47780000000011547,
+          "exitReason": "BACKTEST_END_CLOSE"
+        },
+        {
+          "tradeNumber": 4,
+          "symbol": "TSLA",
+          "timeframe": "1m",
+          "direction": "long",
+          "entryTime": "2025-01-06T20:45:00.000Z",
+          "exitTime": "2025-01-06T21:45:00.000Z",
+          "entryPrice": 99.54974999999999,
+          "exitPrice": 99.85005000000001,
+          "isPartialClose": false,
+          "entryOrderQuantity": 20,
+          "closedOrderQuantity": 10,
+          "entryFeeDollars": 0.375,
+          "exitFeeDollars": 0.75,
+          "feesDollars": 1.125,
+          "netPnlDollars": 1.8780000000002137,
+          "exitReason": "BACKTEST_END_CLOSE"
+        }
+      ],
+      "state": {
+        "position": 0,
+        "activeCount": 0,
+        "balance": 10000,
+        "realizedPnL": 3.7121000000004187
+      },
+      "outcomeSumMatchesAccount": true,
+      "feesSumMatchesReport": true,
+      "events": {
+        "REPLAY_BATCH_READY": 29,
+        "capture": 114,
+        "REPLAY_DECISION_CAPTURED": 114,
+        "execute": 12,
+        "ORDER_EXECUTE_START": 12,
+        "ORDER_PLAN": 2,
+        "EVAL_RULE_CHECK": 2,
+        "STATE_MUTATION": 6,
+        "executeResult": 12,
+        "ORDER_BLOCKED": 6,
+        "riskResult": 4,
+        "REPLAY_SYMBOL_EXHAUSTED": 2
+      },
+      "reportFailureCounts": {
+        "executionFailures": 0,
+        "windowEndFailures": 0,
+        "processingFailures": 0
+      }
+    },
+    {
+      "case": "seven-frames",
+      "report": "attempt-05/output/seven-frames/reports/runs/1796155776935-124-native-seven-frames-bd996ca9-7965-487d-be82-b00a024eba45/report-native-streams.json",
+      "reportKeys": [
+        "configuration",
+        "summary",
+        "executionFailures",
+        "windowEndFailures",
+        "patternMemory",
+        "inputAdmission",
+        "processingFailures",
+        "dataCoverage",
+        "metrics",
+        "mtfConfluenceBooster",
+        "trades",
+        "windowEndPositions",
+        "config",
+        "timestamp"
+      ],
+      "summary": {
+        "executionComplete": true,
+        "candlesProcessed": 28,
+        "errors": 0,
+        "inputErrors": 0,
+        "executionErrors": 0,
+        "windowEndErrors": 0,
+        "totalTrades": 0,
+        "totalPnL": 0,
+        "totalFeesPaid": null,
+        "finalBalance": 10000
+      },
+      "entryEvaluationCount": 20,
+      "streamCount": 14,
+      "entryFrames": [
+        "1m",
+        "5m",
+        "15m",
+        "1h",
+        "4h"
+      ],
+      "observationFrames": [
+        "1m",
+        "5m",
+        "15m",
+        "30m",
+        "1h",
+        "4h",
+        "1d"
+      ],
+      "trades": [],
+      "state": {
+        "position": 0,
+        "activeCount": 0,
+        "balance": 10000,
+        "realizedPnL": 0
+      },
+      "outcomeSumMatchesAccount": true,
+      "feesSumMatchesReport": true,
+      "events": {
+        "REPLAY_BATCH_READY": 2,
+        "capture": 20,
+        "REPLAY_DECISION_CAPTURED": 20,
+        "REPLAY_SYMBOL_EXHAUSTED": 2
+      },
+      "reportFailureCounts": {
+        "executionFailures": 0,
+        "windowEndFailures": 0,
+        "processingFailures": 0
+      }
+    },
+    {
+      "case": "cross-frame",
+      "report": "attempt-05/output/cross-frame/reports/runs/1796155782211-174-native-cross-frame-5eedfb9a-ae03-4217-a0a8-2e5590944ffe/report-native-streams.json",
+      "reportKeys": [
+        "configuration",
+        "summary",
+        "executionFailures",
+        "windowEndFailures",
+        "patternMemory",
+        "inputAdmission",
+        "processingFailures",
+        "dataCoverage",
+        "metrics",
+        "mtfConfluenceBooster",
+        "trades",
+        "windowEndPositions",
+        "config",
+        "timestamp"
+      ],
+      "summary": {
+        "executionComplete": true,
+        "candlesProcessed": 114,
+        "errors": 0,
+        "inputErrors": 0,
+        "executionErrors": 0,
+        "windowEndErrors": 0,
+        "totalTrades": 4,
+        "totalPnL": 3.7121000000005893,
+        "totalFeesPaid": 4.5,
+        "finalBalance": 10003.7121
+      },
+      "entryEvaluationCount": 114,
+      "streamCount": 4,
+      "entryFrames": [
+        "15m",
+        "1m"
+      ],
+      "observationFrames": [
+        "1m",
+        "15m"
+      ],
+      "trades": [
+        {
+          "tradeNumber": 1,
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "direction": "long",
+          "entryTime": "2025-01-06T20:45:00.000Z",
+          "exitTime": "2025-01-06T21:16:00.000Z",
+          "entryPrice": 99.54974999999999,
+          "exitPrice": 99.7501,
+          "isPartialClose": true,
+          "entryOrderQuantity": 20,
+          "closedOrderQuantity": 10,
+          "entryFeeDollars": 0.375,
+          "exitFeeDollars": 0.75,
+          "feesDollars": 1.125,
+          "netPnlDollars": 0.8785000000001446,
+          "exitReason": "profit_tier_1"
+        },
+        {
+          "tradeNumber": 2,
+          "symbol": "MSFT",
+          "timeframe": "15m",
+          "direction": "long",
+          "entryTime": "2025-01-06T20:45:00.000Z",
+          "exitTime": "2025-01-06T21:16:00.000Z",
+          "entryPrice": 199.09949999999998,
+          "exitPrice": 199.5002,
+          "isPartialClose": true,
+          "entryOrderQuantity": 8,
+          "closedOrderQuantity": 4,
+          "entryFeeDollars": 0.375,
+          "exitFeeDollars": 0.75,
+          "feesDollars": 1.125,
+          "netPnlDollars": 0.47780000000011547,
+          "exitReason": "profit_tier_1"
+        },
+        {
+          "tradeNumber": 3,
+          "symbol": "MSFT",
+          "timeframe": "15m",
+          "direction": "long",
+          "entryTime": "2025-01-06T20:45:00.000Z",
+          "exitTime": "2025-01-06T21:31:00.000Z",
+          "entryPrice": 199.09949999999998,
+          "exitPrice": 199.5002,
+          "isPartialClose": false,
+          "entryOrderQuantity": 8,
+          "closedOrderQuantity": 4,
+          "entryFeeDollars": 0.375,
+          "exitFeeDollars": 0.75,
+          "feesDollars": 1.125,
+          "netPnlDollars": 0.47780000000011547,
+          "exitReason": "BACKTEST_END_CLOSE"
+        },
+        {
+          "tradeNumber": 4,
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "direction": "long",
+          "entryTime": "2025-01-06T20:45:00.000Z",
+          "exitTime": "2025-01-06T21:46:00.000Z",
+          "entryPrice": 99.54974999999999,
+          "exitPrice": 99.85005000000001,
+          "isPartialClose": false,
+          "entryOrderQuantity": 20,
+          "closedOrderQuantity": 10,
+          "entryFeeDollars": 0.375,
+          "exitFeeDollars": 0.75,
+          "feesDollars": 1.125,
+          "netPnlDollars": 1.8780000000002137,
+          "exitReason": "BACKTEST_END_CLOSE"
+        }
+      ],
+      "state": {
+        "position": 0,
+        "activeCount": 0,
+        "balance": 10000,
+        "realizedPnL": 3.7121000000004187
+      },
+      "outcomeSumMatchesAccount": true,
+      "feesSumMatchesReport": true,
+      "events": {
+        "REPLAY_BATCH_READY": 58,
+        "capture": 114,
+        "REPLAY_DECISION_CAPTURED": 114,
+        "execute": 12,
+        "ORDER_EXECUTE_START": 12,
+        "ORDER_PLAN": 2,
+        "EVAL_RULE_CHECK": 2,
+        "STATE_MUTATION": 6,
+        "executeResult": 12,
+        "ORDER_BLOCKED": 6,
+        "riskResult": 4,
+        "REPLAY_SYMBOL_EXHAUSTED": 2
+      },
+      "reportFailureCounts": {
+        "executionFailures": 0,
+        "windowEndFailures": 0,
+        "processingFailures": 0
+      }
+    },
+    {
+      "case": "short-terminal",
+      "report": "attempt-05/output/short-terminal/reports/runs/1796155787136-192-native-short-terminal-655179b5-94b2-4c10-88d5-fbf857e2b635/report-TSLA.json",
+      "reportKeys": [
+        "configuration",
+        "summary",
+        "executionFailures",
+        "windowEndFailures",
+        "patternMemory",
+        "inputAdmission",
+        "processingFailures",
+        "dataCoverage",
+        "metrics",
+        "mtfConfluenceBooster",
+        "trades",
+        "windowEndPositions",
+        "config",
+        "timestamp"
+      ],
+      "summary": {
+        "executionComplete": true,
+        "candlesProcessed": 293,
+        "errors": 0,
+        "inputErrors": 0,
+        "executionErrors": 0,
+        "windowEndErrors": 0,
+        "totalTrades": 13,
+        "totalPnL": 31.001404597409362,
+        "totalFeesPaid": 24.879999999999995,
+        "finalBalance": 10031.00140459741
+      },
+      "entryEvaluationCount": 293,
+      "streamCount": 1,
+      "entryFrames": [
+        "1m",
+        "5m",
+        "15m",
+        "1h",
+        "4h"
+      ],
+      "observationFrames": [
+        "1m",
+        "5m",
+        "15m",
+        "30m",
+        "1h",
+        "4h",
+        "1d"
+      ],
+      "trades": [
+        {
+          "tradeNumber": 1,
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "direction": "long",
+          "entryTime": "2026-11-11T19:45:00.000Z",
+          "exitTime": "2026-11-11T20:15:00.000Z",
+          "entryPrice": 10.473578807273377,
+          "exitPrice": 10.600179353664837,
+          "isPartialClose": false,
+          "entryOrderQuantity": 191,
+          "closedOrderQuantity": 191,
+          "entryFeeDollars": 0.955,
+          "exitFeeDollars": 0.9550000000000001,
+          "feesDollars": 1.9100000000000001,
+          "netPnlDollars": 22.270704360768843,
+          "exitReason": "take_profit"
+        },
+        {
+          "tradeNumber": 2,
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "direction": "long",
+          "entryTime": "2026-11-11T20:30:00.000Z",
+          "exitTime": "2026-11-11T21:00:00.000Z",
+          "entryPrice": 10.67527469057189,
+          "exitPrice": 10.780381934501383,
+          "isPartialClose": false,
+          "entryOrderQuantity": 187,
+          "closedOrderQuantity": 187,
+          "entryFeeDollars": 0.9349999999999999,
+          "exitFeeDollars": 0.935,
+          "feesDollars": 1.87,
+          "netPnlDollars": 17.785054614815337,
+          "exitReason": "take_profit"
+        },
+        {
+          "tradeNumber": 3,
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "direction": "long",
+          "entryTime": "2026-11-12T15:15:00.000Z",
+          "exitTime": "2026-11-12T18:00:00.000Z",
+          "entryPrice": 10.919853714394925,
+          "exitPrice": 10.769173511908454,
+          "isPartialClose": false,
+          "entryOrderQuantity": 183,
+          "closedOrderQuantity": 183,
+          "entryFeeDollars": 0.9149999999999999,
+          "exitFeeDollars": 0.915,
+          "feesDollars": 1.83,
+          "netPnlDollars": -29.404477055024287,
+          "exitReason": "stop_loss"
+        },
+        {
+          "tradeNumber": 4,
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "direction": "short",
+          "entryTime": "2026-11-12T19:00:00.000Z",
+          "exitTime": "2026-11-12T19:30:00.000Z",
+          "entryPrice": 10.526562789451258,
+          "exitPrice": 10.403926462169405,
+          "isPartialClose": false,
+          "entryOrderQuantity": 190,
+          "closedOrderQuantity": 190,
+          "entryFeeDollars": 0.95,
+          "exitFeeDollars": 0.9500000000000001,
+          "feesDollars": 1.9,
+          "netPnlDollars": 21.400902183552095,
+          "exitReason": "take_profit"
+        },
+        {
+          "tradeNumber": 5,
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "direction": "short",
+          "entryTime": "2026-11-12T20:45:00.000Z",
+          "exitTime": "2026-11-13T14:45:00.000Z",
+          "entryPrice": 10.093951863001028,
+          "exitPrice": 10.017564749572683,
+          "isPartialClose": false,
+          "entryOrderQuantity": 198,
+          "closedOrderQuantity": 198,
+          "entryFeeDollars": 0.9900000000000001,
+          "exitFeeDollars": 0.99,
+          "feesDollars": 1.98,
+          "netPnlDollars": 13.144648458812206,
+          "exitReason": "max_hold_winner"
+        },
+        {
+          "tradeNumber": 6,
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "direction": "short",
+          "entryTime": "2026-11-13T15:30:00.000Z",
+          "exitTime": "2026-11-13T17:15:00.000Z",
+          "entryPrice": 9.932303399916155,
+          "exitPrice": 10.056805908307641,
+          "isPartialClose": false,
+          "entryOrderQuantity": 202,
+          "closedOrderQuantity": 202,
+          "entryFeeDollars": 1.01,
+          "exitFeeDollars": 1.01,
+          "feesDollars": 2.02,
+          "netPnlDollars": -27.16950669508033,
+          "exitReason": "stop_loss"
+        },
+        {
+          "tradeNumber": 7,
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "direction": "short",
+          "entryTime": "2026-11-13T18:00:00.000Z",
+          "exitTime": "2026-11-13T18:30:00.000Z",
+          "entryPrice": 10.205682848073096,
+          "exitPrice": 10.345408146741056,
+          "isPartialClose": false,
+          "entryOrderQuantity": 196,
+          "closedOrderQuantity": 196,
+          "entryFeeDollars": 0.9799999999999999,
+          "exitFeeDollars": 0.98,
+          "feesDollars": 1.96,
+          "netPnlDollars": -29.346158538920164,
+          "exitReason": "stop_loss"
+        },
+        {
+          "tradeNumber": 8,
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "direction": "long",
+          "entryTime": "2026-11-13T18:45:00.000Z",
+          "exitTime": "2026-11-13T19:15:00.000Z",
+          "entryPrice": 10.41436316248613,
+          "exitPrice": 10.544910857655147,
+          "isPartialClose": false,
+          "entryOrderQuantity": 191,
+          "closedOrderQuantity": 191,
+          "entryFeeDollars": 0.955,
+          "exitFeeDollars": 0.9550000000000001,
+          "feesDollars": 1.9100000000000001,
+          "netPnlDollars": 23.02460977728233,
+          "exitReason": "take_profit"
+        },
+        {
+          "tradeNumber": 9,
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "direction": "long",
+          "entryTime": "2026-11-13T20:00:00.000Z",
+          "exitTime": "2026-11-13T20:30:00.000Z",
+          "entryPrice": 10.759091587811849,
+          "exitPrice": 10.86668590202549,
+          "isPartialClose": false,
+          "entryOrderQuantity": 186,
+          "closedOrderQuantity": 186,
+          "entryFeeDollars": 0.93,
+          "exitFeeDollars": 0.93,
+          "feesDollars": 1.86,
+          "netPnlDollars": 18.152542443737158,
+          "exitReason": "take_profit"
+        },
+        {
+          "tradeNumber": 10,
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "direction": "long",
+          "entryTime": "2026-11-16T15:00:00.000Z",
+          "exitTime": "2026-11-16T17:30:00.000Z",
+          "entryPrice": 11.041926887511151,
+          "exitPrice": 10.883467977621994,
+          "isPartialClose": false,
+          "entryOrderQuantity": 181,
+          "closedOrderQuantity": 181,
+          "entryFeeDollars": 0.905,
+          "exitFeeDollars": 0.905,
+          "feesDollars": 1.81,
+          "netPnlDollars": -30.49106268993748,
+          "exitReason": "stop_loss"
+        },
+        {
+          "tradeNumber": 11,
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "direction": "short",
+          "entryTime": "2026-11-16T18:45:00.000Z",
+          "exitTime": "2026-11-16T19:15:00.000Z",
+          "entryPrice": 10.57832630390123,
+          "exitPrice": 10.456013431256691,
+          "isPartialClose": false,
+          "entryOrderQuantity": 188,
+          "closedOrderQuantity": 188,
+          "entryFeeDollars": 0.94,
+          "exitFeeDollars": 0.9400000000000001,
+          "feesDollars": 1.88,
+          "netPnlDollars": 21.114820057173304,
+          "exitReason": "take_profit"
+        },
+        {
+          "tradeNumber": 12,
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "direction": "short",
+          "entryTime": "2026-11-16T20:15:00.000Z",
+          "exitTime": "2026-11-16T21:00:00.000Z",
+          "entryPrice": 10.207746878149877,
+          "exitPrice": 10.093250594263413,
+          "isPartialClose": false,
+          "entryOrderQuantity": 196,
+          "closedOrderQuantity": 196,
+          "entryFeeDollars": 0.9799999999999999,
+          "exitFeeDollars": 0.98,
+          "feesDollars": 1.96,
+          "netPnlDollars": 20.481271641746865,
+          "exitReason": "take_profit"
+        },
+        {
+          "tradeNumber": 13,
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "direction": "short",
+          "entryTime": "2026-11-17T15:00:00.000Z",
+          "exitTime": "2026-11-17T16:15:00.000Z",
+          "entryPrice": 10.036531469628633,
+          "exitPrice": 10.076591489535751,
+          "isPartialClose": false,
+          "entryOrderQuantity": 199,
+          "closedOrderQuantity": 199,
+          "entryFeeDollars": 0.995,
+          "exitFeeDollars": 0.995,
+          "feesDollars": 1.99,
+          "netPnlDollars": -9.961943961516512,
+          "exitReason": "BACKTEST_END_CLOSE"
+        }
+      ],
+      "state": {
+        "position": 0,
+        "activeCount": 0,
+        "balance": 10000,
+        "realizedPnL": 31.001404597408857
+      },
+      "outcomeSumMatchesAccount": true,
+      "feesSumMatchesReport": true,
+      "events": {
+        "REPLAY_BATCH_READY": 293,
+        "capture": 293,
+        "REPLAY_DECISION_CAPTURED": 293,
+        "execute": 38,
+        "ORDER_EXECUTE_START": 38,
+        "ORDER_PLAN": 13,
+        "EVAL_RULE_CHECK": 13,
+        "STATE_MUTATION": 26,
+        "executeResult": 38,
+        "ORDER_BLOCKED": 12,
+        "riskResult": 13,
+        "REPLAY_SYMBOL_EXHAUSTED": 1
+      },
+      "reportFailureCounts": {
+        "executionFailures": 0,
+        "windowEndFailures": 0,
+        "processingFailures": 0
+      }
+    },
+    {
+      "case": "bad-provider",
+      "report": "attempt-05/output/bad-provider/reports/runs/1796155778900-142-native-bad-provider-7843ce2e-310b-4119-9b31-f98fb2874c26/report-native-streams.json",
+      "reportKeys": [
+        "configuration",
+        "summary",
+        "executionFailures",
+        "windowEndFailures",
+        "patternMemory",
+        "inputAdmission",
+        "processingFailures",
+        "dataCoverage",
+        "metrics",
+        "mtfConfluenceBooster",
+        "trades",
+        "windowEndPositions",
+        "config",
+        "timestamp"
+      ],
+      "summary": {
+        "executionComplete": false,
+        "candlesProcessed": 0,
+        "errors": 1,
+        "inputErrors": 1,
+        "executionErrors": 0,
+        "windowEndErrors": 0,
+        "totalTrades": 0,
+        "totalPnL": 0,
+        "totalFeesPaid": null,
+        "finalBalance": 10000
+      },
+      "entryEvaluationCount": 0,
+      "streamCount": 4,
+      "entryFrames": [
+        "1m",
+        "15m"
+      ],
+      "observationFrames": [
+        "1m",
+        "15m"
+      ],
+      "trades": [],
+      "state": {
+        "position": 0,
+        "activeCount": 0,
+        "balance": 10000,
+        "realizedPnL": 0
+      },
+      "outcomeSumMatchesAccount": true,
+      "feesSumMatchesReport": true,
+      "events": {},
+      "reportFailureCounts": {
+        "executionFailures": 0,
+        "windowEndFailures": 0,
+        "processingFailures": 0
+      }
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "launcherExit": 0,
+      "stdoutHashMatches": true,
+      "stderrHashMatches": true,
+      "children": [
+        {
+          "label": "syntax-backtest-worker-env",
+          "exitCode": 0
+        },
+        {
+          "label": "syntax-ConfigLoader",
+          "exitCode": 0
+        },
+        {
+          "label": "syntax-BacktestRunner",
+          "exitCode": 0
+        },
+        {
+          "label": "syntax-run-empire-v2",
+          "exitCode": 0
+        },
+        {
+          "label": "syntax-TradingLoop",
+          "exitCode": 0
+        },
+        {
+          "label": "syntax-OrderExecutor",
+          "exitCode": 0
+        },
+        {
+          "label": "descriptor-base-single",
+          "exitCode": 0
+        },
+        {
+          "label": "base-single",
+          "exitCode": 0
+        },
+        {
+          "label": "descriptor-single-partial",
+          "exitCode": 0
+        },
+        {
+          "label": "single-partial",
+          "exitCode": 0
+        },
+        {
+          "label": "descriptor-bundle-partial",
+          "exitCode": 0
+        },
+        {
+          "label": "bundle-partial",
+          "exitCode": 0
+        },
+        {
+          "label": "descriptor-bundle-forward",
+          "exitCode": 0
+        },
+        {
+          "label": "bundle-forward",
+          "exitCode": 0
+        },
+        {
+          "label": "descriptor-seven-frames",
+          "exitCode": 0
+        },
+        {
+          "label": "seven-frames",
+          "exitCode": 0
+        },
+        {
+          "label": "descriptor-bad-provider",
+          "exitCode": 0
+        },
+        {
+          "label": "bad-provider",
+          "exitCode": 1
+        },
+        {
+          "label": "descriptor-missing-stream",
+          "exitCode": 1
+        },
+        {
+          "label": "missing-stream",
+          "exitCode": 1
+        }
+      ]
+    },
+    {
+      "attempt": 2,
+      "launcherExit": 0,
+      "stdoutHashMatches": true,
+      "stderrHashMatches": true,
+      "children": [
+        {
+          "label": "syntax-backtest-worker-env",
+          "exitCode": 0
+        },
+        {
+          "label": "syntax-ConfigLoader",
+          "exitCode": 0
+        },
+        {
+          "label": "syntax-BacktestRunner",
+          "exitCode": 0
+        },
+        {
+          "label": "syntax-run-empire-v2",
+          "exitCode": 0
+        },
+        {
+          "label": "syntax-TradingLoop",
+          "exitCode": 0
+        },
+        {
+          "label": "syntax-OrderExecutor",
+          "exitCode": 0
+        },
+        {
+          "label": "descriptor-cross-frame",
+          "exitCode": 0
+        },
+        {
+          "label": "cross-frame",
+          "exitCode": 0
+        },
+        {
+          "label": "descriptor-short-terminal",
+          "exitCode": 1
+        },
+        {
+          "label": "short-terminal",
+          "exitCode": 1
+        }
+      ]
+    },
+    {
+      "attempt": 3,
+      "launcherExit": 0,
+      "stdoutHashMatches": true,
+      "stderrHashMatches": true,
+      "children": [
+        {
+          "label": "syntax-backtest-worker-env",
+          "exitCode": 0
+        },
+        {
+          "label": "syntax-ConfigLoader",
+          "exitCode": 0
+        },
+        {
+          "label": "syntax-BacktestRunner",
+          "exitCode": 0
+        },
+        {
+          "label": "syntax-run-empire-v2",
+          "exitCode": 0
+        },
+        {
+          "label": "syntax-TradingLoop",
+          "exitCode": 0
+        },
+        {
+          "label": "syntax-OrderExecutor",
+          "exitCode": 0
+        },
+        {
+          "label": "descriptor-cross-frame",
+          "exitCode": 0
+        },
+        {
+          "label": "cross-frame",
+          "exitCode": 0
+        },
+        {
+          "label": "descriptor-short-terminal",
+          "exitCode": 1
+        },
+        {
+          "label": "short-terminal",
+          "exitCode": 1
+        }
+      ]
+    },
+    {
+      "attempt": 4,
+      "launcherExit": 0,
+      "stdoutHashMatches": true,
+      "stderrHashMatches": true,
+      "children": [
+        {
+          "label": "syntax-backtest-worker-env",
+          "exitCode": 0
+        },
+        {
+          "label": "syntax-ConfigLoader",
+          "exitCode": 0
+        },
+        {
+          "label": "syntax-BacktestRunner",
+          "exitCode": 0
+        },
+        {
+          "label": "syntax-run-empire-v2",
+          "exitCode": 0
+        },
+        {
+          "label": "syntax-TradingLoop",
+          "exitCode": 0
+        },
+        {
+          "label": "syntax-OrderExecutor",
+          "exitCode": 0
+        },
+        {
+          "label": "descriptor-short-terminal",
+          "exitCode": 0
+        },
+        {
+          "label": "short-terminal",
+          "exitCode": 0
+        }
+      ]
+    },
+    {
+      "attempt": 5,
+      "launcherExit": 0,
+      "stdoutHashMatches": true,
+      "stderrHashMatches": true,
+      "children": [
+        {
+          "label": "syntax-backtest-worker-env",
+          "exitCode": 0
+        },
+        {
+          "label": "syntax-ConfigLoader",
+          "exitCode": 0
+        },
+        {
+          "label": "syntax-BacktestRunner",
+          "exitCode": 0
+        },
+        {
+          "label": "syntax-run-empire-v2",
+          "exitCode": 0
+        },
+        {
+          "label": "syntax-TradingLoop",
+          "exitCode": 0
+        },
+        {
+          "label": "syntax-OrderExecutor",
+          "exitCode": 0
+        },
+        {
+          "label": "descriptor-base-single",
+          "exitCode": 0
+        },
+        {
+          "label": "base-single",
+          "exitCode": 0
+        },
+        {
+          "label": "descriptor-single-partial",
+          "exitCode": 0
+        },
+        {
+          "label": "single-partial",
+          "exitCode": 0
+        },
+        {
+          "label": "descriptor-bundle-partial",
+          "exitCode": 0
+        },
+        {
+          "label": "bundle-partial",
+          "exitCode": 0
+        },
+        {
+          "label": "descriptor-bundle-forward",
+          "exitCode": 0
+        },
+        {
+          "label": "bundle-forward",
+          "exitCode": 0
+        },
+        {
+          "label": "descriptor-seven-frames",
+          "exitCode": 0
+        },
+        {
+          "label": "seven-frames",
+          "exitCode": 0
+        },
+        {
+          "label": "descriptor-bad-provider",
+          "exitCode": 0
+        },
+        {
+          "label": "bad-provider",
+          "exitCode": 1
+        },
+        {
+          "label": "descriptor-missing-stream",
+          "exitCode": 1
+        },
+        {
+          "label": "missing-stream",
+          "exitCode": 1
+        },
+        {
+          "label": "descriptor-cross-frame",
+          "exitCode": 0
+        },
+        {
+          "label": "cross-frame",
+          "exitCode": 0
+        },
+        {
+          "label": "descriptor-short-terminal",
+          "exitCode": 0
+        },
+        {
+          "label": "short-terminal",
+          "exitCode": 0
+        }
+      ]
+    }
+  ]
+}

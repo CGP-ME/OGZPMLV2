@@ -1,0 +1,168 @@
+{
+  "frozenAtUtc": "2026-12-01T20:35:46.577351+00:00",
+  "candidateTree": "080de8408430bd0f59a6d967a9a10f0016e23cf6",
+  "base": "e5b228d5f824c8f7a83c2f9148e946251c379bc2",
+  "authority": "Trey clean independent Astra exception; not Mercury",
+  "outcome": "R1, original R2 and warmup variant resolved in reviewed source and saved synthetic production receipts; no remaining introduced blocker found in those corrections. Existing other early-return limits and empirical scope remain explicit.",
+  "sourceOutcomeSeparateFromVerification": true,
+  "testsOrRuntimeRunByReviewer": false,
+  "peerReviewResponseRead": false,
+  "originalFreezesUnchanged": [
+    {
+      "path": "ALIGNMENT-CHECKPOINT.md",
+      "matches": true
+    },
+    {
+      "path": "SOURCE-IDENTITY.json",
+      "matches": true
+    },
+    {
+      "path": "SOURCE-DIFF.patch",
+      "matches": true
+    },
+    {
+      "path": "READS.jsonl",
+      "matches": true
+    },
+    {
+      "path": "INITIAL-SOURCE-CONCLUSION.md",
+      "matches": true
+    },
+    {
+      "path": "V3-SOURCE-ADDENDUM.md",
+      "matches": true
+    },
+    {
+      "path": "V5-WARMUP-SOURCE-ADDENDUM.md",
+      "matches": true
+    }
+  ],
+  "files": [
+    {
+      "path": "ALIGNMENT-CHECKPOINT.md",
+      "sha256": "ab93c03e1cbac873a713a1e7cfdf593e0b341732ccf32be5bf825b65b22b522f",
+      "bytes": 6140,
+      "lines": 66
+    },
+    {
+      "path": "ATTEMPT-06-07-EXAMINATION.json",
+      "sha256": "8aea4e82cfa5533005113c5e2d9ef1d4eba4810b797e0247d9c0fd0146eebad9",
+      "bytes": 397312,
+      "lines": 11924
+    },
+    {
+      "path": "ATTEMPT-09-10-EXAMINATION.json",
+      "sha256": "4653ca3951560b3f1cefdb7082649c8679dd0db5f06c02def1bf1dbbf5f4b860",
+      "bytes": 84856,
+      "lines": 2855
+    },
+    {
+      "path": "AUTHOR-EVIDENCE-SUMMARY.json",
+      "sha256": "828aaf95e4a61efbc8d154c0a2178feeb5dcd757f0dbe162ff4b5f30899cd8bf",
+      "bytes": 39794,
+      "lines": 1430
+    },
+    {
+      "path": "BEHAVIOR-ENTRY-INVENTORY.json",
+      "sha256": "8afb3ffcea3122804b6035fb69bf4ef618e1c984983b014f0dc808876223eb48",
+      "bytes": 28223,
+      "lines": 1182
+    },
+    {
+      "path": "EVIDENCE-CONTINUATION-READS.json",
+      "sha256": "e8a05589150e83983ce5b90e4c2c65b33f873a982251626f2d68010f26c0af57",
+      "bytes": 86066,
+      "lines": 2119
+    },
+    {
+      "path": "EVIDENCE-READS.jsonl",
+      "sha256": "aa3bd9c1b4dc4661aae60e92615f323c809731e2029fd3cc463d1e3902d3a6e4",
+      "bytes": 47672,
+      "lines": 185
+    },
+    {
+      "path": "FINAL-BEHAVIOR-INVENTORY.json",
+      "sha256": "dc84943610d05fe479a5586e408f1ae8e2a33865497ff5ae309a5b4050c186f6",
+      "bytes": 24836,
+      "lines": 514
+    },
+    {
+      "path": "FINAL-EVIDENCE-ASSESSMENT.md",
+      "sha256": "f878e63a761c62eeff50c0f919bf70cca0e757e5d3a3cef7e161f30ffa49a1c0",
+      "bytes": 11461,
+      "lines": 39
+    },
+    {
+      "path": "FINAL-SOURCE-RECEIPT.json",
+      "sha256": "ad689cba0359c52ffe584670dae4c7aa62a9dfef5893d29238a8bd20f951f2ea",
+      "bytes": 4148,
+      "lines": 73
+    },
+    {
+      "path": "FINANCIAL-CROSSCHECK.json",
+      "sha256": "01b6d949587b240332a4b64cc470e8664ad11e33c6b6ce36e4b8d82329af21c3",
+      "bytes": 11488,
+      "lines": 301
+    },
+    {
+      "path": "FIXTURE-PRESERVATION-RESOLUTION.json",
+      "sha256": "0b4b32e7a5f5689aa54cef979c33b233464a9cec37c6f87c8189e65f1702adc6",
+      "bytes": 4187,
+      "lines": 109
+    },
+    {
+      "path": "INITIAL-FREEZE.json",
+      "sha256": "eb10872298788928975d9800c648569da311bfdfc2dea4da9d2d06f6e56150d4",
+      "bytes": 1218,
+      "lines": 35
+    },
+    {
+      "path": "INITIAL-SOURCE-CONCLUSION.md",
+      "sha256": "01ef42606ba1b82152412ac22fa598b7069f6b62adf9692cf1bef119f846a6b3",
+      "bytes": 9895,
+      "lines": 33
+    },
+    {
+      "path": "READS.jsonl",
+      "sha256": "6c4ba4564c695b5ded1cccfbcb468fc989b323715ee47d333e367c36e681e889",
+      "bytes": 6643,
+      "lines": 30
+    },
+    {
+      "path": "SOURCE-DIFF.patch",
+      "sha256": "b9923103426ef1215f8e5f4cc0be62e906d3c88395c1a549a0172a66392dd765",
+      "bytes": 108583,
+      "lines": 2079
+    },
+    {
+      "path": "SOURCE-IDENTITY.json",
+      "sha256": "b36c0da87d0ff0fb6e68ccc56c1beced811748c121f0ea5ba0ca8de4f8acfc19",
+      "bytes": 4324,
+      "lines": 84
+    },
+    {
+      "path": "V3-SOURCE-ADDENDUM.md",
+      "sha256": "1853d691fe6efca4a19cc0dff5d925064ab1b2911b3d99dc1d6e5e80c3fc1bbe",
+      "bytes": 5768,
+      "lines": 21
+    },
+    {
+      "path": "V3-SOURCE-FREEZE.json",
+      "sha256": "86d7fb27b93db062c9a3d36d388a3aa728d53c1418bf6a042fb2a3baf64bc5e3",
+      "bytes": 389,
+      "lines": 9
+    },
+    {
+      "path": "V5-WARMUP-SOURCE-ADDENDUM.md",
+      "sha256": "60e404d15085802207262018c4f926470008331f73a2a85c1051d3bfdbb37dd9",
+      "bytes": 3814,
+      "lines": 13
+    },
+    {
+      "path": "V5-WARMUP-SOURCE-FREEZE.json",
+      "sha256": "d065586cf617529dfa16c116cd2e74ea4524990f1d1d83487050222cd3b27bdf",
+      "bytes": 330,
+      "lines": 9
+    }
+  ]
+}

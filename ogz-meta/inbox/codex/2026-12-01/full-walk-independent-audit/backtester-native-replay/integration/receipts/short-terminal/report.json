@@ -1,0 +1,5542 @@
+{
+  "configuration": {
+    "fingerprint": "81a696376257fc74ec714b8d05dc7ae73797b2de9152dacc7b793c6895470200",
+    "role": "bot",
+    "settings": 24,
+    "internals": 15,
+    "settingsHash": "e7c751b9625e0064b10e1d678d12ee01ad333a1fb1890622e1da3d60c6aa2654",
+    "internalsHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf"
+  },
+  "summary": {
+    "totalTrades": 13,
+    "winners": 8,
+    "losers": 5,
+    "breakeven": 0,
+    "winRate": "61.5",
+    "startingBalance": 10000,
+    "finalBalance": 10031.00140459741,
+    "netPnlDollars": 31.001404597409362,
+    "netPnlPercent": "0.31",
+    "totalFeesPaid": 24.879999999999995,
+    "avgWinnerDollars": 19.67181919223602,
+    "avgLoserDollars": -25.274629788095755,
+    "avgWinnerPercent": "0.99",
+    "avgLoserPercent": "-1.26",
+    "maxDrawdownPercent": "0.56",
+    "maxDrawdownDollars": "56.52",
+    "profitFactor": "1.25",
+    "expectancy": "2.38",
+    "maxLosingStreak": 2,
+    "maxWinningStreak": 2,
+    "bestTrade": {
+      "number": 8,
+      "strategy": "EMASMACrossover",
+      "pnl": "23.02"
+    },
+    "worstTrade": {
+      "number": 10,
+      "strategy": "EMASMACrossover",
+      "pnl": "-30.49"
+    },
+    "strategyStats": {
+      "EMASMACrossover": {
+        "wins": 8,
+        "losses": 5,
+        "pnl": 31.001404597409362,
+        "count": 13
+      }
+    },
+    "exitStats": {
+      "take_profit": {
+        "count": 7,
+        "pnl": 144.22990507907593
+      },
+      "stop_loss": {
+        "count": 4,
+        "pnl": -116.41120497896226
+      },
+      "max_hold_winner": {
+        "count": 1,
+        "pnl": 13.144648458812206
+      },
+      "BACKTEST_END_CLOSE": {
+        "count": 1,
+        "pnl": -9.961943961516512
+      }
+    },
+    "initialBalance": 10000,
+    "totalReturn": 0.3100140459741052,
+    "totalPnL": 31.001404597409362,
+    "duration": "3.2s",
+    "candlesProcessed": 293,
+    "candlesAttempted": 293,
+    "candlesAccepted": 293,
+    "candlesRejected": 0,
+    "inputErrors": 0,
+    "errors": 0,
+    "executionErrors": 0,
+    "windowEndErrors": 0,
+    "executionComplete": true
+  },
+  "executionFailures": [],
+  "windowEndFailures": [],
+  "patternMemory": {
+    "decisionReadsEnabled": false,
+    "policy": "backtest_harvest_only",
+    "total": 13,
+    "learning": 13,
+    "neutral": 0,
+    "promoted": 0,
+    "quarantined": 0,
+    "totalObservations": 0,
+    "totalOutcomes": 13,
+    "exactMatches": 0,
+    "dtwMatches": 0,
+    "evaluations": 274,
+    "highConfidenceSignals": 0,
+    "tradeResults": 13,
+    "signalRatio": 0
+  },
+  "inputAdmission": {
+    "status": "accepted",
+    "expectedCandles": 293,
+    "validatedCandles": 293,
+    "fileScopeAccepted": true,
+    "failures": []
+  },
+  "processingFailures": [],
+  "dataCoverage": {
+    "dataFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/output/short-terminal/TSLA-15m.json",
+    "symbol": "TSLA",
+    "timeframe": "15m",
+    "expectedCandles": 293,
+    "validatedCandles": 293,
+    "attemptedCandles": 293,
+    "acceptedCandles": 293,
+    "rejectedCandles": 0,
+    "candlesProcessed": 293,
+    "startTimestamp": 1793629800000,
+    "endTimestamp": 1794931200000,
+    "startIso": "2026-11-02T14:30:00.000Z",
+    "endIso": "2026-11-17T16:00:00.000Z",
+    "lastAcceptedTimestamp": 1794931200000,
+    "lastAvailableTimeMs": 1794932100000,
+    "finalMarks": {
+      "TSLA": {
+        "price": 10.071555711679911,
+        "eventTimeMs": 1794932100000,
+        "timeframe": "15m",
+        "candleStartMs": 1794931200000
+      }
+    },
+    "coverageMode": "single_stream",
+    "coverageBasis": "provided_rows",
+    "batchCount": 293,
+    "entryEvaluationCount": 293,
+    "scheduling": {
+      "availability": "native_interval_end",
+      "sameClose": "ingest_all_then_capture_all_then_evaluate",
+      "symbolOrder": [
+        "TSLA"
+      ],
+      "observationOrder": [
+        "1m",
+        "5m",
+        "15m",
+        "30m",
+        "1h",
+        "4h",
+        "1d"
+      ],
+      "entryOrder": [
+        "15m"
+      ],
+      "equalTimeMarkOwner": "last_supplied_frame_in_configured_observation_order",
+      "observationOnlyClose": "production_exit_monitor_for_open_symbol_without_entry_cycle",
+      "exhaustion": "close_symbol_after_all_normal_cycles_at_its_last_supplied_close"
+    },
+    "streams": [
+      {
+        "dataFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/output/short-terminal/TSLA-15m.json",
+        "sha256": "7d22563322fc4c957b0e96461c70d06af46f6336eacc354e9c63411966d47745",
+        "symbol": "TSLA",
+        "declaredSymbol": "TSLA",
+        "timeframe": "15m",
+        "declaredProvenance": null,
+        "suppliedMetadata": null,
+        "inputAdmission": {
+          "status": "accepted",
+          "expectedCandles": 293,
+          "validatedCandles": 293,
+          "failures": [],
+          "fileScopeAccepted": true
+        },
+        "expectedCandles": 293,
+        "validatedCandles": 293,
+        "attemptedCandles": 293,
+        "acceptedCandles": 293,
+        "rejectedCandles": 0,
+        "candlesProcessed": 293,
+        "firstStartMs": 1793629800000,
+        "lastStartMs": 1794931200000,
+        "lastEndMs": 1794932100000,
+        "lastAcceptedStartMs": 1794931200000
+      }
+    ],
+    "complete": true
+  },
+  "metrics": {
+    "totalTrades": 13,
+    "winningTrades": 8,
+    "losingTrades": 5,
+    "winRate": 0.6153846153846154,
+    "totalPnL": 31.001404597409362
+  },
+  "mtfConfluenceBooster": null,
+  "trades": [
+    {
+      "tradeNumber": 1,
+      "tradeId": "SIM_1796156371117_lmzwvy",
+      "entryTime": "2026-11-11T19:45:00.000Z",
+      "exitTime": "2026-11-11T20:15:00.000Z",
+      "direction": "long",
+      "positionEffect": "close_long",
+      "entryPrice": 10.473578807273377,
+      "exitPrice": 10.600179353664837,
+      "stopLoss": -1,
+      "takeProfit": 1,
+      "size": 2000.453552189215,
+      "entryOrderQuantity": 191,
+      "entryOrderQuantityUnit": "shares",
+      "remainingOrderQuantityBeforeExit": 191,
+      "remainingOrderQuantityUnit": "shares",
+      "exitOrderQuantity": 191,
+      "exitOrderQuantityUnit": "shares",
+      "closedOrderQuantity": 191,
+      "quantityUnit": "shares",
+      "entryFeeQuantity": 191,
+      "exitFeeQuantity": 191,
+      "rawPnlDollars": 24.180704360768843,
+      "entryOrderFeeDollars": 0.9550000000000001,
+      "entryFeeDollars": 0.955,
+      "exitFeeDollars": 0.9550000000000001,
+      "feesDollars": 1.9100000000000001,
+      "netPnlDollars": 22.270704360768843,
+      "netPnlPercent": 1.1132827521237216,
+      "strategyName": "EMASMACrossover",
+      "confidence": 78.90010255026824,
+      "exitReason": "take_profit",
+      "signalBreakdown": {
+        "winnerStrategy": "EMASMACrossover",
+        "timeframe": "15m",
+        "winnerConfidence": 0.7890010255026825,
+        "confluenceCount": 1,
+        "sizingMultiplier": 1,
+        "fanoutCount": 0,
+        "unavailableStrategies": [],
+        "signals": [
+          {
+            "name": "EMASMACrossover",
+            "direction": "buy",
+            "timeframe": "15m",
+            "confidence": 0.7890010255026825,
+            "reason": "EMA/SMA Crossover buy (1 fresh cross) + Fib 61.8% (GOLDEN ZONE)",
+            "decisionAttribution": {
+              "strategyName": "EMASMACrossover",
+              "baseConfidence": 0.7221977350138972,
+              "confidenceScale": "0..1",
+              "selectionScore": {
+                "scale": "nonnegative_selector",
+                "initial": 0.7221977350138972,
+                "final": 0.7890010255026825
+              },
+              "finalConfidence": 0.7890010255026825,
+              "publicConfidence": 0.7890010255026825,
+              "contributors": [
+                {
+                  "name": "strategy_signal",
+                  "type": "base",
+                  "confidence": 0.7221977350138972,
+                  "score": 0.7221977350138972
+                },
+                {
+                  "name": "exit_contract_confidence_gate",
+                  "type": "gate",
+                  "minConfidence": 0.4,
+                  "actualConfidence": 0.7221977350138972,
+                  "timeframe": "15m",
+                  "passed": true
+                },
+                {
+                  "name": "ema_mtf_fresh_50_200_unconfirmed",
+                  "type": "annotation",
+                  "passed": false,
+                  "timeframe": "1h",
+                  "requiredTrendStrength": 0.3,
+                  "actualTrendStrength": null,
+                  "crossoverCount": 1
+                },
+                {
+                  "name": "atr_pre_entry_filter",
+                  "type": "gate",
+                  "atrPercent": 1.6071616623847935,
+                  "threshold": 0.1,
+                  "thresholdSource": "strategy",
+                  "timeframe": "15m",
+                  "passed": true
+                },
+                {
+                  "name": "regime_boost",
+                  "type": "multiplier",
+                  "regimeType": "trending",
+                  "rawRegime": "trending_up",
+                  "regimeConfidence": 0.8421052631578947,
+                  "positionMultiplier": 1,
+                  "configuredMultiplier": 1.15,
+                  "previousSelectionScore": 0.7221977350138972,
+                  "nextSelectionScore": 0.8305273952659816,
+                  "selectionMultiplier": 1.15
+                },
+                {
+                  "name": "volume_profile_boost",
+                  "type": "multiplier",
+                  "zone": "inValueArea",
+                  "currentPrice": 10.4683446349559,
+                  "poc": 10.796553202782238,
+                  "vah": 10.91085580793132,
+                  "val": 9.971034387816648,
+                  "configuredMultiplier": 0.95,
+                  "previousSelectionScore": 0.8305273952659816,
+                  "nextSelectionScore": 0.7890010255026825,
+                  "selectionMultiplier": 0.95
+                }
+              ]
+            },
+            "signalBasis": "fresh_crossover",
+            "crossoverCount": 1
+          }
+        ]
+      },
+      "winnerDecisionAttribution": {
+        "strategyName": "EMASMACrossover",
+        "baseConfidence": 0.7221977350138972,
+        "confidenceScale": "0..1",
+        "selectionScore": {
+          "scale": "nonnegative_selector",
+          "initial": 0.7221977350138972,
+          "final": 0.7890010255026825
+        },
+        "finalConfidence": 0.7890010255026825,
+        "publicConfidence": 0.7890010255026825,
+        "contributors": [
+          {
+            "name": "strategy_signal",
+            "type": "base",
+            "confidence": 0.7221977350138972,
+            "score": 0.7221977350138972
+          },
+          {
+            "name": "exit_contract_confidence_gate",
+            "type": "gate",
+            "minConfidence": 0.4,
+            "actualConfidence": 0.7221977350138972,
+            "timeframe": "15m",
+            "passed": true
+          },
+          {
+            "name": "ema_mtf_fresh_50_200_unconfirmed",
+            "type": "annotation",
+            "passed": false,
+            "timeframe": "1h",
+            "requiredTrendStrength": 0.3,
+            "actualTrendStrength": null,
+            "crossoverCount": 1
+          },
+          {
+            "name": "atr_pre_entry_filter",
+            "type": "gate",
+            "atrPercent": 1.6071616623847935,
+            "threshold": 0.1,
+            "thresholdSource": "strategy",
+            "timeframe": "15m",
+            "passed": true
+          },
+          {
+            "name": "regime_boost",
+            "type": "multiplier",
+            "regimeType": "trending",
+            "rawRegime": "trending_up",
+            "regimeConfidence": 0.8421052631578947,
+            "positionMultiplier": 1,
+            "configuredMultiplier": 1.15,
+            "previousSelectionScore": 0.7221977350138972,
+            "nextSelectionScore": 0.8305273952659816,
+            "selectionMultiplier": 1.15
+          },
+          {
+            "name": "volume_profile_boost",
+            "type": "multiplier",
+            "zone": "inValueArea",
+            "currentPrice": 10.4683446349559,
+            "poc": 10.796553202782238,
+            "vah": 10.91085580793132,
+            "val": 9.971034387816648,
+            "configuredMultiplier": 0.95,
+            "previousSelectionScore": 0.8305273952659816,
+            "nextSelectionScore": 0.7890010255026825,
+            "selectionMultiplier": 0.95
+          }
+        ]
+      },
+      "confidenceContributors": "strategy_signal|exit_contract_confidence_gate|ema_mtf_fresh_50_200_unconfirmed|atr_pre_entry_filter|regime_boost|volume_profile_boost",
+      "mtfConfluenceSnapshot": {
+        "available": false,
+        "source": "StrategyOrchestrator.mtfConfluence",
+        "entryDirection": "long",
+        "direction": "neutral",
+        "alignment": "unknown",
+        "score": 0,
+        "magnitude": 0,
+        "confidence": 0,
+        "readyTimeframes": [
+          "15m"
+        ],
+        "totalTimeframes": 7,
+        "shouldTrade": null,
+        "overallBias": "neutral"
+      },
+      "frozenExitPolicy": {
+        "version": 1,
+        "source": "PolicyBuilder.buildForTrade",
+        "strategyName": "EMASMACrossover",
+        "builtAtMs": 1796156371107,
+        "configuration": {
+          "fingerprint": "81a696376257fc74ec714b8d05dc7ae73797b2de9152dacc7b793c6895470200",
+          "role": "bot",
+          "settings": 24,
+          "internals": 15,
+          "settingsHash": "e7c751b9625e0064b10e1d678d12ee01ad333a1fb1890622e1da3d60c6aa2654",
+          "internalsHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf"
+        },
+        "contract": {
+          "strategyName": "EMASMACrossover",
+          "stopLossPercent": -1,
+          "stopType": "percent",
+          "atrStopMult": null,
+          "takeProfitPercent": 1,
+          "tpMode": "percent",
+          "tpAtrMultiple": null,
+          "trailingStopPercent": 0.8,
+          "trailingActivation": 1,
+          "trailType": "percent",
+          "trailAtrMult": null,
+          "trailChannelBars": null,
+          "maxHoldMode": "minutes",
+          "maxHoldTimeMinutes": 300,
+          "partialExit": {
+            "enabled": false,
+            "triggerR": 1,
+            "fraction": 0.5,
+            "remainderTrail": "atr"
+          },
+          "minConfidence": 0.4,
+          "atrMinPercent": 0.1,
+          "timeframe": "15m",
+          "useStructuralExits": false,
+          "invalidationConditions": [
+            "ema_cross_reversal"
+          ],
+          "donchianChannelUpper": null,
+          "donchianChannelLower": null,
+          "tsmLookback": null,
+          "tsmEntryTrailingReturn": null,
+          "validatedAt": "2026-03-20"
+        },
+        "mtfConfluenceSnapshot": {
+          "available": false,
+          "source": "StrategyOrchestrator.mtfConfluence",
+          "entryDirection": "long",
+          "direction": "neutral",
+          "alignment": "unknown",
+          "score": 0,
+          "magnitude": 0,
+          "confidence": 0,
+          "readyTimeframes": [
+            "15m"
+          ],
+          "totalTimeframes": 7,
+          "shouldTrade": null,
+          "overallBias": "neutral"
+        },
+        "profitManagement": {
+          "beScaleOut": {
+            "enabled": false,
+            "triggerType": "one_to_one_r",
+            "fixedPercentTrigger": 0.5,
+            "scaleOutFraction": 0.5
+          },
+          "breakEvenStop": {
+            "enabled": false,
+            "triggerPercent": 0.2
+          },
+          "trail": {
+            "enabled": true,
+            "minActivationPercent": 0.5,
+            "atrMultiplier": 2,
+            "trendWidenMultiplier": 1,
+            "structureTightenMultiplier": 1,
+            "structureDistanceThreshold": 1,
+            "profitRatchetThreshold": 3,
+            "profitRatchetRate": 0,
+            "profitRatchetFloor": 0.6,
+            "minTrailPercent": 0,
+            "maxTrailPercent": 100,
+            "feeBufferPercent": 0.65,
+            "roundNumberProximity": 0.5,
+            "roundNumberTighten": 0.7
+          },
+          "tieredExit": {
+            "enabled": false,
+            "enableMarketAdaptation": true,
+            "trendingTargetMultiplier": 1.3,
+            "rangingTargetMultiplier": 0.8,
+            "highConfidenceThreshold": 0.8,
+            "highConfidenceMultiplier": 1.2,
+            "lowConfidenceThreshold": 0.6,
+            "lowConfidenceMultiplier": 0.8,
+            "allocationBasis": "open_tier_weight",
+            "adjustment": {
+              "volatilityTargetFactor": 1,
+              "marketCondition": "trending",
+              "marketMultiplier": 1.3,
+              "confidence": 0.7890010255026825,
+              "confidenceMultiplier": 1,
+              "combinedTargetMultiplier": 1.3
+            },
+            "tiers": [
+              {
+                "name": "tier1",
+                "targetProfitMove": 0.0091,
+                "baseTargetProfitMove": 0.007,
+                "exitFraction": 0.3
+              },
+              {
+                "name": "tier2",
+                "targetProfitMove": 0.013000000000000001,
+                "baseTargetProfitMove": 0.01,
+                "exitFraction": 0.3
+              },
+              {
+                "name": "tier3",
+                "targetProfitMove": 0.0195,
+                "baseTargetProfitMove": 0.015,
+                "exitFraction": 0.2
+              },
+              {
+                "name": "final",
+                "targetProfitMove": 0.0325,
+                "baseTargetProfitMove": 0.025,
+                "exitFraction": 0.19999999999999996
+              }
+            ]
+          }
+        },
+        "fees": {
+          "model": "per_share_minimum",
+          "makerFee": 0,
+          "takerFee": 0,
+          "slippage": 0.0005,
+          "totalRoundTrip": 0,
+          "safetyBuffer": 0,
+          "perShare": 0.005,
+          "minOrderFee": 0.75
+        },
+        "policyHash": "58118f67c1e60e15c02701a7dff547f8547d33745acedadc532372e24736b804"
+      },
+      "riskGates": [],
+      "maxFavorableExcursionPercent": 1.25939079531454,
+      "maxAdverseExcursionPercent": 0,
+      "mfePercent": 1.25939079531454,
+      "maePercent": 0,
+      "isPartialClose": false,
+      "partialFraction": 0,
+      "balanceBefore": 10000,
+      "balanceAfter": 10022.27070436077,
+      "reason": "",
+      "holdTimeMinutes": 30,
+      "entryCandle": null,
+      "exitCandle": null,
+      "signalDetails": null,
+      "symbol": "TSLA",
+      "brokerId": "alpaca",
+      "accountId": "backtest",
+      "accountIdSource": "backtest",
+      "assetClass": "stocks",
+      "executionMode": "backtest",
+      "timeframe": "15m",
+      "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+      "scopeKeyVersion": 2,
+      "scopeComplete": true,
+      "dayOfWeek": "Wed",
+      "hourET": 14,
+      "minuteET": 45,
+      "session": "afternoon",
+      "holdBucket": "short_swing",
+      "confidenceTier": "very_high",
+      "pnlPerShare": 0.1166005463914599,
+      "exitType": "take_profit",
+      "atrAtEntry": 0.1682432216593266,
+      "regimeAtEntry": "trending_up",
+      "rsiAtEntry": 74.11128557476638
+    },
+    {
+      "tradeNumber": 2,
+      "tradeId": "SIM_1796156371250_e0cynh",
+      "entryTime": "2026-11-11T20:30:00.000Z",
+      "exitTime": "2026-11-11T21:00:00.000Z",
+      "direction": "long",
+      "positionEffect": "close_long",
+      "entryPrice": 10.67527469057189,
+      "exitPrice": 10.780381934501383,
+      "stopLoss": -1,
+      "takeProfit": 1,
+      "size": 1996.2763671369432,
+      "entryOrderQuantity": 187,
+      "entryOrderQuantityUnit": "shares",
+      "remainingOrderQuantityBeforeExit": 187,
+      "remainingOrderQuantityUnit": "shares",
+      "exitOrderQuantity": 187,
+      "exitOrderQuantityUnit": "shares",
+      "closedOrderQuantity": 187,
+      "quantityUnit": "shares",
+      "entryFeeQuantity": 187,
+      "exitFeeQuantity": 187,
+      "rawPnlDollars": 19.655054614815338,
+      "entryOrderFeeDollars": 0.935,
+      "entryFeeDollars": 0.9349999999999999,
+      "exitFeeDollars": 0.935,
+      "feesDollars": 1.87,
+      "netPnlDollars": 17.785054614815337,
+      "netPnlPercent": 0.890911444306814,
+      "strategyName": "EMASMACrossover",
+      "confidence": 72.95039395204758,
+      "exitReason": "take_profit",
+      "signalBreakdown": {
+        "winnerStrategy": "EMASMACrossover",
+        "timeframe": "15m",
+        "winnerConfidence": 0.7295039395204758,
+        "confluenceCount": 1,
+        "sizingMultiplier": 1,
+        "fanoutCount": 0,
+        "unavailableStrategies": [],
+        "signals": [
+          {
+            "name": "EMASMACrossover",
+            "direction": "buy",
+            "timeframe": "15m",
+            "confidence": 0.7295039395204758,
+            "reason": "EMA/SMA Crossover buy (1 fresh cross) + Fib 78.6% (near level)",
+            "decisionAttribution": {
+              "strategyName": "EMASMACrossover",
+              "baseConfidence": 0.6677381597441426,
+              "confidenceScale": "0..1",
+              "selectionScore": {
+                "scale": "nonnegative_selector",
+                "initial": 0.6677381597441426,
+                "final": 0.7295039395204758
+              },
+              "finalConfidence": 0.7295039395204758,
+              "publicConfidence": 0.7295039395204758,
+              "contributors": [
+                {
+                  "name": "strategy_signal",
+                  "type": "base",
+                  "confidence": 0.6677381597441426,
+                  "score": 0.6677381597441426
+                },
+                {
+                  "name": "exit_contract_confidence_gate",
+                  "type": "gate",
+                  "minConfidence": 0.4,
+                  "actualConfidence": 0.6677381597441426,
+                  "timeframe": "15m",
+                  "passed": true
+                },
+                {
+                  "name": "atr_pre_entry_filter",
+                  "type": "gate",
+                  "atrPercent": 1.6119722067859716,
+                  "threshold": 0.1,
+                  "thresholdSource": "strategy",
+                  "timeframe": "15m",
+                  "passed": true
+                },
+                {
+                  "name": "regime_boost",
+                  "type": "multiplier",
+                  "regimeType": "trending",
+                  "rawRegime": "trending_up",
+                  "regimeConfidence": 0.9368421052631579,
+                  "positionMultiplier": 1,
+                  "configuredMultiplier": 1.15,
+                  "previousSelectionScore": 0.6677381597441426,
+                  "nextSelectionScore": 0.767898883705764,
+                  "selectionMultiplier": 1.15
+                },
+                {
+                  "name": "volume_profile_boost",
+                  "type": "multiplier",
+                  "zone": "inValueArea",
+                  "currentPrice": 10.669939720711534,
+                  "poc": 10.796553202782238,
+                  "vah": 10.885455229009303,
+                  "val": 9.94563380889463,
+                  "configuredMultiplier": 0.95,
+                  "previousSelectionScore": 0.767898883705764,
+                  "nextSelectionScore": 0.7295039395204758,
+                  "selectionMultiplier": 0.95
+                }
+              ]
+            },
+            "signalBasis": "fresh_crossover",
+            "crossoverCount": 1
+          }
+        ]
+      },
+      "winnerDecisionAttribution": {
+        "strategyName": "EMASMACrossover",
+        "baseConfidence": 0.6677381597441426,
+        "confidenceScale": "0..1",
+        "selectionScore": {
+          "scale": "nonnegative_selector",
+          "initial": 0.6677381597441426,
+          "final": 0.7295039395204758
+        },
+        "finalConfidence": 0.7295039395204758,
+        "publicConfidence": 0.7295039395204758,
+        "contributors": [
+          {
+            "name": "strategy_signal",
+            "type": "base",
+            "confidence": 0.6677381597441426,
+            "score": 0.6677381597441426
+          },
+          {
+            "name": "exit_contract_confidence_gate",
+            "type": "gate",
+            "minConfidence": 0.4,
+            "actualConfidence": 0.6677381597441426,
+            "timeframe": "15m",
+            "passed": true
+          },
+          {
+            "name": "atr_pre_entry_filter",
+            "type": "gate",
+            "atrPercent": 1.6119722067859716,
+            "threshold": 0.1,
+            "thresholdSource": "strategy",
+            "timeframe": "15m",
+            "passed": true
+          },
+          {
+            "name": "regime_boost",
+            "type": "multiplier",
+            "regimeType": "trending",
+            "rawRegime": "trending_up",
+            "regimeConfidence": 0.9368421052631579,
+            "positionMultiplier": 1,
+            "configuredMultiplier": 1.15,
+            "previousSelectionScore": 0.6677381597441426,
+            "nextSelectionScore": 0.767898883705764,
+            "selectionMultiplier": 1.15
+          },
+          {
+            "name": "volume_profile_boost",
+            "type": "multiplier",
+            "zone": "inValueArea",
+            "currentPrice": 10.669939720711534,
+            "poc": 10.796553202782238,
+            "vah": 10.885455229009303,
+            "val": 9.94563380889463,
+            "configuredMultiplier": 0.95,
+            "previousSelectionScore": 0.767898883705764,
+            "nextSelectionScore": 0.7295039395204758,
+            "selectionMultiplier": 0.95
+          }
+        ]
+      },
+      "confidenceContributors": "strategy_signal|exit_contract_confidence_gate|atr_pre_entry_filter|regime_boost|volume_profile_boost",
+      "mtfConfluenceSnapshot": {
+        "available": false,
+        "source": "StrategyOrchestrator.mtfConfluence",
+        "entryDirection": "long",
+        "direction": "neutral",
+        "alignment": "unknown",
+        "score": 0,
+        "magnitude": 0,
+        "confidence": 0,
+        "readyTimeframes": [
+          "15m"
+        ],
+        "totalTimeframes": 7,
+        "shouldTrade": null,
+        "overallBias": "neutral"
+      },
+      "frozenExitPolicy": {
+        "version": 1,
+        "source": "PolicyBuilder.buildForTrade",
+        "strategyName": "EMASMACrossover",
+        "builtAtMs": 1796156371249,
+        "configuration": {
+          "fingerprint": "81a696376257fc74ec714b8d05dc7ae73797b2de9152dacc7b793c6895470200",
+          "role": "bot",
+          "settings": 24,
+          "internals": 15,
+          "settingsHash": "e7c751b9625e0064b10e1d678d12ee01ad333a1fb1890622e1da3d60c6aa2654",
+          "internalsHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf"
+        },
+        "contract": {
+          "strategyName": "EMASMACrossover",
+          "stopLossPercent": -1,
+          "stopType": "percent",
+          "atrStopMult": null,
+          "takeProfitPercent": 1,
+          "tpMode": "percent",
+          "tpAtrMultiple": null,
+          "trailingStopPercent": 0.8,
+          "trailingActivation": 1,
+          "trailType": "percent",
+          "trailAtrMult": null,
+          "trailChannelBars": null,
+          "maxHoldMode": "minutes",
+          "maxHoldTimeMinutes": 300,
+          "partialExit": {
+            "enabled": false,
+            "triggerR": 1,
+            "fraction": 0.5,
+            "remainderTrail": "atr"
+          },
+          "minConfidence": 0.4,
+          "atrMinPercent": 0.1,
+          "timeframe": "15m",
+          "useStructuralExits": false,
+          "invalidationConditions": [
+            "ema_cross_reversal"
+          ],
+          "donchianChannelUpper": null,
+          "donchianChannelLower": null,
+          "tsmLookback": null,
+          "tsmEntryTrailingReturn": null,
+          "validatedAt": "2026-03-20"
+        },
+        "mtfConfluenceSnapshot": {
+          "available": false,
+          "source": "StrategyOrchestrator.mtfConfluence",
+          "entryDirection": "long",
+          "direction": "neutral",
+          "alignment": "unknown",
+          "score": 0,
+          "magnitude": 0,
+          "confidence": 0,
+          "readyTimeframes": [
+            "15m"
+          ],
+          "totalTimeframes": 7,
+          "shouldTrade": null,
+          "overallBias": "neutral"
+        },
+        "profitManagement": {
+          "beScaleOut": {
+            "enabled": false,
+            "triggerType": "one_to_one_r",
+            "fixedPercentTrigger": 0.5,
+            "scaleOutFraction": 0.5
+          },
+          "breakEvenStop": {
+            "enabled": false,
+            "triggerPercent": 0.2
+          },
+          "trail": {
+            "enabled": true,
+            "minActivationPercent": 0.5,
+            "atrMultiplier": 2,
+            "trendWidenMultiplier": 1,
+            "structureTightenMultiplier": 1,
+            "structureDistanceThreshold": 1,
+            "profitRatchetThreshold": 3,
+            "profitRatchetRate": 0,
+            "profitRatchetFloor": 0.6,
+            "minTrailPercent": 0,
+            "maxTrailPercent": 100,
+            "feeBufferPercent": 0.65,
+            "roundNumberProximity": 0.5,
+            "roundNumberTighten": 0.7
+          },
+          "tieredExit": {
+            "enabled": false,
+            "enableMarketAdaptation": true,
+            "trendingTargetMultiplier": 1.3,
+            "rangingTargetMultiplier": 0.8,
+            "highConfidenceThreshold": 0.8,
+            "highConfidenceMultiplier": 1.2,
+            "lowConfidenceThreshold": 0.6,
+            "lowConfidenceMultiplier": 0.8,
+            "allocationBasis": "open_tier_weight",
+            "adjustment": {
+              "volatilityTargetFactor": 1,
+              "marketCondition": "trending",
+              "marketMultiplier": 1.3,
+              "confidence": 0.7295039395204758,
+              "confidenceMultiplier": 1,
+              "combinedTargetMultiplier": 1.3
+            },
+            "tiers": [
+              {
+                "name": "tier1",
+                "targetProfitMove": 0.0091,
+                "baseTargetProfitMove": 0.007,
+                "exitFraction": 0.3
+              },
+              {
+                "name": "tier2",
+                "targetProfitMove": 0.013000000000000001,
+                "baseTargetProfitMove": 0.01,
+                "exitFraction": 0.3
+              },
+              {
+                "name": "tier3",
+                "targetProfitMove": 0.0195,
+                "baseTargetProfitMove": 0.015,
+                "exitFraction": 0.2
+              },
+              {
+                "name": "final",
+                "targetProfitMove": 0.0325,
+                "baseTargetProfitMove": 0.025,
+                "exitFraction": 0.19999999999999996
+              }
+            ]
+          }
+        },
+        "fees": {
+          "model": "per_share_minimum",
+          "makerFee": 0,
+          "takerFee": 0,
+          "slippage": 0.0005,
+          "totalRoundTrip": 0,
+          "safetyBuffer": 0,
+          "perShare": 0.005,
+          "minOrderFee": 0.75
+        },
+        "policyHash": "44870d85c76905f7a9217c82e3fe21c789d2a999c6b5d5f9a452e803a9de5a42"
+      },
+      "riskGates": [],
+      "maxFavorableExcursionPercent": 1.0351034005526842,
+      "maxAdverseExcursionPercent": 0,
+      "mfePercent": 1.0351034005526842,
+      "maePercent": 0,
+      "isPartialClose": false,
+      "partialFraction": 0,
+      "balanceBefore": 10022.27070436077,
+      "balanceAfter": 10040.055758975584,
+      "reason": "",
+      "holdTimeMinutes": 30,
+      "entryCandle": null,
+      "exitCandle": null,
+      "signalDetails": null,
+      "symbol": "TSLA",
+      "brokerId": "alpaca",
+      "accountId": "backtest",
+      "accountIdSource": "backtest",
+      "assetClass": "stocks",
+      "executionMode": "backtest",
+      "timeframe": "15m",
+      "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+      "scopeKeyVersion": 2,
+      "scopeComplete": true,
+      "dayOfWeek": "Wed",
+      "hourET": 15,
+      "minuteET": 30,
+      "session": "close",
+      "holdBucket": "short_swing",
+      "confidenceTier": "very_high",
+      "pnlPerShare": 0.09510724392949378,
+      "exitType": "take_profit",
+      "atrAtEntry": 0.17199646277868666,
+      "regimeAtEntry": "trending_up",
+      "rsiAtEntry": 80.76824242102873
+    },
+    {
+      "tradeNumber": 3,
+      "tradeId": "SIM_1796156371326_adtwu3",
+      "entryTime": "2026-11-12T15:15:00.000Z",
+      "exitTime": "2026-11-12T18:00:00.000Z",
+      "direction": "long",
+      "positionEffect": "close_long",
+      "entryPrice": 10.919853714394925,
+      "exitPrice": 10.769173511908454,
+      "stopLoss": -1,
+      "takeProfit": 1,
+      "size": 1998.3332297342713,
+      "entryOrderQuantity": 183,
+      "entryOrderQuantityUnit": "shares",
+      "remainingOrderQuantityBeforeExit": 183,
+      "remainingOrderQuantityUnit": "shares",
+      "exitOrderQuantity": 183,
+      "exitOrderQuantityUnit": "shares",
+      "closedOrderQuantity": 183,
+      "quantityUnit": "shares",
+      "entryFeeQuantity": 183,
+      "exitFeeQuantity": 183,
+      "rawPnlDollars": -27.57447705502429,
+      "entryOrderFeeDollars": 0.915,
+      "entryFeeDollars": 0.9149999999999999,
+      "exitFeeDollars": 0.915,
+      "feesDollars": 1.83,
+      "netPnlDollars": -29.404477055024287,
+      "netPnlPercent": -1.4714501374194908,
+      "strategyName": "EMASMACrossover",
+      "confidence": 68.16202905022077,
+      "exitReason": "stop_loss",
+      "signalBreakdown": {
+        "winnerStrategy": "EMASMACrossover",
+        "timeframe": "15m",
+        "winnerConfidence": 0.6816202905022076,
+        "confluenceCount": 1,
+        "sizingMultiplier": 1,
+        "fanoutCount": 0,
+        "unavailableStrategies": [],
+        "signals": [
+          {
+            "name": "EMASMACrossover",
+            "direction": "buy",
+            "timeframe": "15m",
+            "confidence": 0.6816202905022076,
+            "reason": "EMA/SMA Crossover buy (1 fresh cross)",
+            "decisionAttribution": {
+              "strategyName": "EMASMACrossover",
+              "baseConfidence": 0.49392774674073026,
+              "confidenceScale": "0..1",
+              "selectionScore": {
+                "scale": "nonnegative_selector",
+                "initial": 0.49392774674073026,
+                "final": 0.6816202905022076
+              },
+              "finalConfidence": 0.6816202905022076,
+              "publicConfidence": 0.6816202905022076,
+              "contributors": [
+                {
+                  "name": "strategy_signal",
+                  "type": "base",
+                  "confidence": 0.49392774674073026,
+                  "score": 0.49392774674073026
+                },
+                {
+                  "name": "exit_contract_confidence_gate",
+                  "type": "gate",
+                  "minConfidence": 0.4,
+                  "actualConfidence": 0.49392774674073026,
+                  "timeframe": "15m",
+                  "passed": true
+                },
+                {
+                  "name": "atr_pre_entry_filter",
+                  "type": "gate",
+                  "atrPercent": 1.5644773361494686,
+                  "threshold": 0.1,
+                  "thresholdSource": "strategy",
+                  "timeframe": "15m",
+                  "passed": true
+                },
+                {
+                  "name": "regime_boost",
+                  "type": "multiplier",
+                  "regimeType": "trending",
+                  "rawRegime": "trending_up",
+                  "regimeConfidence": 1,
+                  "positionMultiplier": 1,
+                  "configuredMultiplier": 1.15,
+                  "previousSelectionScore": 0.49392774674073026,
+                  "nextSelectionScore": 0.5680169087518397,
+                  "selectionMultiplier": 1.15
+                },
+                {
+                  "name": "volume_profile_boost",
+                  "type": "multiplier",
+                  "zone": "aboveVAH",
+                  "currentPrice": 10.914396516136858,
+                  "poc": 9.857067539441873,
+                  "vah": 10.63315060744561,
+                  "val": 9.717118133736282,
+                  "configuredMultiplier": 1.2,
+                  "previousSelectionScore": 0.5680169087518397,
+                  "nextSelectionScore": 0.6816202905022076,
+                  "selectionMultiplier": 1.2
+                }
+              ]
+            },
+            "signalBasis": "fresh_crossover",
+            "crossoverCount": 1
+          }
+        ]
+      },
+      "winnerDecisionAttribution": {
+        "strategyName": "EMASMACrossover",
+        "baseConfidence": 0.49392774674073026,
+        "confidenceScale": "0..1",
+        "selectionScore": {
+          "scale": "nonnegative_selector",
+          "initial": 0.49392774674073026,
+          "final": 0.6816202905022076
+        },
+        "finalConfidence": 0.6816202905022076,
+        "publicConfidence": 0.6816202905022076,
+        "contributors": [
+          {
+            "name": "strategy_signal",
+            "type": "base",
+            "confidence": 0.49392774674073026,
+            "score": 0.49392774674073026
+          },
+          {
+            "name": "exit_contract_confidence_gate",
+            "type": "gate",
+            "minConfidence": 0.4,
+            "actualConfidence": 0.49392774674073026,
+            "timeframe": "15m",
+            "passed": true
+          },
+          {
+            "name": "atr_pre_entry_filter",
+            "type": "gate",
+            "atrPercent": 1.5644773361494686,
+            "threshold": 0.1,
+            "thresholdSource": "strategy",
+            "timeframe": "15m",
+            "passed": true
+          },
+          {
+            "name": "regime_boost",
+            "type": "multiplier",
+            "regimeType": "trending",
+            "rawRegime": "trending_up",
+            "regimeConfidence": 1,
+            "positionMultiplier": 1,
+            "configuredMultiplier": 1.15,
+            "previousSelectionScore": 0.49392774674073026,
+            "nextSelectionScore": 0.5680169087518397,
+            "selectionMultiplier": 1.15
+          },
+          {
+            "name": "volume_profile_boost",
+            "type": "multiplier",
+            "zone": "aboveVAH",
+            "currentPrice": 10.914396516136858,
+            "poc": 9.857067539441873,
+            "vah": 10.63315060744561,
+            "val": 9.717118133736282,
+            "configuredMultiplier": 1.2,
+            "previousSelectionScore": 0.5680169087518397,
+            "nextSelectionScore": 0.6816202905022076,
+            "selectionMultiplier": 1.2
+          }
+        ]
+      },
+      "confidenceContributors": "strategy_signal|exit_contract_confidence_gate|atr_pre_entry_filter|regime_boost|volume_profile_boost",
+      "mtfConfluenceSnapshot": {
+        "available": false,
+        "source": "StrategyOrchestrator.mtfConfluence",
+        "entryDirection": "long",
+        "direction": "neutral",
+        "alignment": "unknown",
+        "score": 0,
+        "magnitude": 0,
+        "confidence": 0,
+        "readyTimeframes": [
+          "15m"
+        ],
+        "totalTimeframes": 7,
+        "shouldTrade": null,
+        "overallBias": "neutral"
+      },
+      "frozenExitPolicy": {
+        "version": 1,
+        "source": "PolicyBuilder.buildForTrade",
+        "strategyName": "EMASMACrossover",
+        "builtAtMs": 1796156371324,
+        "configuration": {
+          "fingerprint": "81a696376257fc74ec714b8d05dc7ae73797b2de9152dacc7b793c6895470200",
+          "role": "bot",
+          "settings": 24,
+          "internals": 15,
+          "settingsHash": "e7c751b9625e0064b10e1d678d12ee01ad333a1fb1890622e1da3d60c6aa2654",
+          "internalsHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf"
+        },
+        "contract": {
+          "strategyName": "EMASMACrossover",
+          "stopLossPercent": -1,
+          "stopType": "percent",
+          "atrStopMult": null,
+          "takeProfitPercent": 1,
+          "tpMode": "percent",
+          "tpAtrMultiple": null,
+          "trailingStopPercent": 0.8,
+          "trailingActivation": 1,
+          "trailType": "percent",
+          "trailAtrMult": null,
+          "trailChannelBars": null,
+          "maxHoldMode": "minutes",
+          "maxHoldTimeMinutes": 300,
+          "partialExit": {
+            "enabled": false,
+            "triggerR": 1,
+            "fraction": 0.5,
+            "remainderTrail": "atr"
+          },
+          "minConfidence": 0.4,
+          "atrMinPercent": 0.1,
+          "timeframe": "15m",
+          "useStructuralExits": false,
+          "invalidationConditions": [
+            "ema_cross_reversal"
+          ],
+          "donchianChannelUpper": null,
+          "donchianChannelLower": null,
+          "tsmLookback": null,
+          "tsmEntryTrailingReturn": null,
+          "validatedAt": "2026-03-20"
+        },
+        "mtfConfluenceSnapshot": {
+          "available": false,
+          "source": "StrategyOrchestrator.mtfConfluence",
+          "entryDirection": "long",
+          "direction": "neutral",
+          "alignment": "unknown",
+          "score": 0,
+          "magnitude": 0,
+          "confidence": 0,
+          "readyTimeframes": [
+            "15m"
+          ],
+          "totalTimeframes": 7,
+          "shouldTrade": null,
+          "overallBias": "neutral"
+        },
+        "profitManagement": {
+          "beScaleOut": {
+            "enabled": false,
+            "triggerType": "one_to_one_r",
+            "fixedPercentTrigger": 0.5,
+            "scaleOutFraction": 0.5
+          },
+          "breakEvenStop": {
+            "enabled": false,
+            "triggerPercent": 0.2
+          },
+          "trail": {
+            "enabled": true,
+            "minActivationPercent": 0.5,
+            "atrMultiplier": 2,
+            "trendWidenMultiplier": 1,
+            "structureTightenMultiplier": 1,
+            "structureDistanceThreshold": 1,
+            "profitRatchetThreshold": 3,
+            "profitRatchetRate": 0,
+            "profitRatchetFloor": 0.6,
+            "minTrailPercent": 0,
+            "maxTrailPercent": 100,
+            "feeBufferPercent": 0.65,
+            "roundNumberProximity": 0.5,
+            "roundNumberTighten": 0.7
+          },
+          "tieredExit": {
+            "enabled": false,
+            "enableMarketAdaptation": true,
+            "trendingTargetMultiplier": 1.3,
+            "rangingTargetMultiplier": 0.8,
+            "highConfidenceThreshold": 0.8,
+            "highConfidenceMultiplier": 1.2,
+            "lowConfidenceThreshold": 0.6,
+            "lowConfidenceMultiplier": 0.8,
+            "allocationBasis": "open_tier_weight",
+            "adjustment": {
+              "volatilityTargetFactor": 1,
+              "marketCondition": "trending",
+              "marketMultiplier": 1.3,
+              "confidence": 0.6816202905022076,
+              "confidenceMultiplier": 1,
+              "combinedTargetMultiplier": 1.3
+            },
+            "tiers": [
+              {
+                "name": "tier1",
+                "targetProfitMove": 0.0091,
+                "baseTargetProfitMove": 0.007,
+                "exitFraction": 0.3
+              },
+              {
+                "name": "tier2",
+                "targetProfitMove": 0.013000000000000001,
+                "baseTargetProfitMove": 0.01,
+                "exitFraction": 0.3
+              },
+              {
+                "name": "tier3",
+                "targetProfitMove": 0.0195,
+                "baseTargetProfitMove": 0.015,
+                "exitFraction": 0.2
+              },
+              {
+                "name": "final",
+                "targetProfitMove": 0.0325,
+                "baseTargetProfitMove": 0.025,
+                "exitFraction": 0.19999999999999996
+              }
+            ]
+          }
+        },
+        "fees": {
+          "model": "per_share_minimum",
+          "makerFee": 0,
+          "takerFee": 0,
+          "slippage": 0.0005,
+          "totalRoundTrip": 0,
+          "safetyBuffer": 0,
+          "perShare": 0.005,
+          "minOrderFee": 0.75
+        },
+        "policyHash": "b54a71470dcdd6cfeaa70245ddd2507a7dc6eadcd6f63d7f2916ad9ad5bb5d24"
+      },
+      "riskGates": [],
+      "maxFavorableExcursionPercent": 0.5270467466341657,
+      "maxAdverseExcursionPercent": -1.3305390886215807,
+      "mfePercent": 0.5270467466341657,
+      "maePercent": -1.3305390886215807,
+      "isPartialClose": false,
+      "partialFraction": 0,
+      "balanceBefore": 10040.055758975584,
+      "balanceAfter": 10010.65128192056,
+      "reason": "",
+      "holdTimeMinutes": 165,
+      "entryCandle": null,
+      "exitCandle": null,
+      "signalDetails": null,
+      "symbol": "TSLA",
+      "brokerId": "alpaca",
+      "accountId": "backtest",
+      "accountIdSource": "backtest",
+      "assetClass": "stocks",
+      "executionMode": "backtest",
+      "timeframe": "15m",
+      "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+      "scopeKeyVersion": 2,
+      "scopeComplete": true,
+      "dayOfWeek": "Thu",
+      "hourET": 10,
+      "minuteET": 15,
+      "session": "morning_open",
+      "holdBucket": "swing",
+      "confidenceTier": "very_high",
+      "pnlPerShare": -0.16068020248647152,
+      "exitType": "stop_loss",
+      "atrAtEntry": 0.1707532598724483,
+      "regimeAtEntry": "trending_up",
+      "rsiAtEntry": 86.39791605370579
+    },
+    {
+      "tradeNumber": 4,
+      "tradeId": "SIM_1796156371505_de87zf",
+      "entryTime": "2026-11-12T19:00:00.000Z",
+      "exitTime": "2026-11-12T19:30:00.000Z",
+      "direction": "short",
+      "positionEffect": "close_short",
+      "entryPrice": 10.526562789451258,
+      "exitPrice": 10.403926462169405,
+      "stopLoss": -1,
+      "takeProfit": 1,
+      "size": 2000.046929995739,
+      "entryOrderQuantity": 190,
+      "entryOrderQuantityUnit": "shares",
+      "remainingOrderQuantityBeforeExit": 190,
+      "remainingOrderQuantityUnit": "shares",
+      "exitOrderQuantity": 190,
+      "exitOrderQuantityUnit": "shares",
+      "closedOrderQuantity": 190,
+      "quantityUnit": "shares",
+      "entryFeeQuantity": 190,
+      "exitFeeQuantity": 190,
+      "rawPnlDollars": 23.300902183552093,
+      "entryOrderFeeDollars": 0.9500000000000001,
+      "entryFeeDollars": 0.95,
+      "exitFeeDollars": 0.9500000000000001,
+      "feesDollars": 1.9,
+      "netPnlDollars": 21.400902183552095,
+      "netPnlPercent": 1.0700200011605572,
+      "strategyName": "EMASMACrossover",
+      "confidence": 74.29608067411199,
+      "exitReason": "take_profit",
+      "signalBreakdown": {
+        "winnerStrategy": "EMASMACrossover",
+        "timeframe": "15m",
+        "winnerConfidence": 0.7429608067411199,
+        "confluenceCount": 1,
+        "sizingMultiplier": 1,
+        "fanoutCount": 0,
+        "unavailableStrategies": [],
+        "signals": [
+          {
+            "name": "EMASMACrossover",
+            "direction": "sell",
+            "timeframe": "15m",
+            "confidence": 0.7429608067411199,
+            "reason": "EMA/SMA Crossover sell (1 fresh cross) + Fib 61.8% (GOLDEN ZONE)",
+            "decisionAttribution": {
+              "strategyName": "EMASMACrossover",
+              "baseConfidence": 0.6800556583442746,
+              "confidenceScale": "0..1",
+              "selectionScore": {
+                "scale": "nonnegative_selector",
+                "initial": 0.6800556583442746,
+                "final": 0.7429608067411199
+              },
+              "finalConfidence": 0.7429608067411199,
+              "publicConfidence": 0.7429608067411199,
+              "contributors": [
+                {
+                  "name": "strategy_signal",
+                  "type": "base",
+                  "confidence": 0.6800556583442746,
+                  "score": 0.6800556583442746
+                },
+                {
+                  "name": "exit_contract_confidence_gate",
+                  "type": "gate",
+                  "minConfidence": 0.4,
+                  "actualConfidence": 0.6800556583442746,
+                  "timeframe": "15m",
+                  "passed": true
+                },
+                {
+                  "name": "atr_pre_entry_filter",
+                  "type": "gate",
+                  "atrPercent": 1.5517287843140486,
+                  "threshold": 0.1,
+                  "thresholdSource": "strategy",
+                  "timeframe": "15m",
+                  "passed": true
+                },
+                {
+                  "name": "regime_boost",
+                  "type": "multiplier",
+                  "regimeType": "trending",
+                  "rawRegime": "trending_down",
+                  "regimeConfidence": 0.4994331983805669,
+                  "positionMultiplier": 1,
+                  "configuredMultiplier": 1.15,
+                  "previousSelectionScore": 0.6800556583442746,
+                  "nextSelectionScore": 0.7820640070959157,
+                  "selectionMultiplier": 1.15
+                },
+                {
+                  "name": "volume_profile_boost",
+                  "type": "multiplier",
+                  "zone": "inValueArea",
+                  "currentPrice": 10.531828703803159,
+                  "poc": 10.886576757321897,
+                  "vah": 11.009982867986226,
+                  "val": 9.967886822376341,
+                  "configuredMultiplier": 0.95,
+                  "previousSelectionScore": 0.7820640070959157,
+                  "nextSelectionScore": 0.7429608067411199,
+                  "selectionMultiplier": 0.95
+                }
+              ]
+            },
+            "signalBasis": "fresh_crossover",
+            "crossoverCount": 1
+          }
+        ]
+      },
+      "winnerDecisionAttribution": {
+        "strategyName": "EMASMACrossover",
+        "baseConfidence": 0.6800556583442746,
+        "confidenceScale": "0..1",
+        "selectionScore": {
+          "scale": "nonnegative_selector",
+          "initial": 0.6800556583442746,
+          "final": 0.7429608067411199
+        },
+        "finalConfidence": 0.7429608067411199,
+        "publicConfidence": 0.7429608067411199,
+        "contributors": [
+          {
+            "name": "strategy_signal",
+            "type": "base",
+            "confidence": 0.6800556583442746,
+            "score": 0.6800556583442746
+          },
+          {
+            "name": "exit_contract_confidence_gate",
+            "type": "gate",
+            "minConfidence": 0.4,
+            "actualConfidence": 0.6800556583442746,
+            "timeframe": "15m",
+            "passed": true
+          },
+          {
+            "name": "atr_pre_entry_filter",
+            "type": "gate",
+            "atrPercent": 1.5517287843140486,
+            "threshold": 0.1,
+            "thresholdSource": "strategy",
+            "timeframe": "15m",
+            "passed": true
+          },
+          {
+            "name": "regime_boost",
+            "type": "multiplier",
+            "regimeType": "trending",
+            "rawRegime": "trending_down",
+            "regimeConfidence": 0.4994331983805669,
+            "positionMultiplier": 1,
+            "configuredMultiplier": 1.15,
+            "previousSelectionScore": 0.6800556583442746,
+            "nextSelectionScore": 0.7820640070959157,
+            "selectionMultiplier": 1.15
+          },
+          {
+            "name": "volume_profile_boost",
+            "type": "multiplier",
+            "zone": "inValueArea",
+            "currentPrice": 10.531828703803159,
+            "poc": 10.886576757321897,
+            "vah": 11.009982867986226,
+            "val": 9.967886822376341,
+            "configuredMultiplier": 0.95,
+            "previousSelectionScore": 0.7820640070959157,
+            "nextSelectionScore": 0.7429608067411199,
+            "selectionMultiplier": 0.95
+          }
+        ]
+      },
+      "confidenceContributors": "strategy_signal|exit_contract_confidence_gate|atr_pre_entry_filter|regime_boost|volume_profile_boost",
+      "mtfConfluenceSnapshot": {
+        "available": false,
+        "source": "StrategyOrchestrator.mtfConfluence",
+        "entryDirection": "short",
+        "direction": "neutral",
+        "alignment": "unknown",
+        "score": 0,
+        "magnitude": 0,
+        "confidence": 0,
+        "readyTimeframes": [
+          "15m"
+        ],
+        "totalTimeframes": 7,
+        "shouldTrade": null,
+        "overallBias": "neutral"
+      },
+      "frozenExitPolicy": {
+        "version": 1,
+        "source": "PolicyBuilder.buildForTrade",
+        "strategyName": "EMASMACrossover",
+        "builtAtMs": 1796156371504,
+        "configuration": {
+          "fingerprint": "81a696376257fc74ec714b8d05dc7ae73797b2de9152dacc7b793c6895470200",
+          "role": "bot",
+          "settings": 24,
+          "internals": 15,
+          "settingsHash": "e7c751b9625e0064b10e1d678d12ee01ad333a1fb1890622e1da3d60c6aa2654",
+          "internalsHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf"
+        },
+        "contract": {
+          "strategyName": "EMASMACrossover",
+          "stopLossPercent": -1,
+          "stopType": "percent",
+          "atrStopMult": null,
+          "takeProfitPercent": 1,
+          "tpMode": "percent",
+          "tpAtrMultiple": null,
+          "trailingStopPercent": 0.8,
+          "trailingActivation": 1,
+          "trailType": "percent",
+          "trailAtrMult": null,
+          "trailChannelBars": null,
+          "maxHoldMode": "minutes",
+          "maxHoldTimeMinutes": 300,
+          "partialExit": {
+            "enabled": false,
+            "triggerR": 1,
+            "fraction": 0.5,
+            "remainderTrail": "atr"
+          },
+          "minConfidence": 0.4,
+          "atrMinPercent": 0.1,
+          "timeframe": "15m",
+          "useStructuralExits": false,
+          "invalidationConditions": [
+            "ema_cross_reversal"
+          ],
+          "donchianChannelUpper": null,
+          "donchianChannelLower": null,
+          "tsmLookback": null,
+          "tsmEntryTrailingReturn": null,
+          "validatedAt": "2026-03-20"
+        },
+        "mtfConfluenceSnapshot": {
+          "available": false,
+          "source": "StrategyOrchestrator.mtfConfluence",
+          "entryDirection": "short",
+          "direction": "neutral",
+          "alignment": "unknown",
+          "score": 0,
+          "magnitude": 0,
+          "confidence": 0,
+          "readyTimeframes": [
+            "15m"
+          ],
+          "totalTimeframes": 7,
+          "shouldTrade": null,
+          "overallBias": "neutral"
+        },
+        "profitManagement": {
+          "beScaleOut": {
+            "enabled": false,
+            "triggerType": "one_to_one_r",
+            "fixedPercentTrigger": 0.5,
+            "scaleOutFraction": 0.5
+          },
+          "breakEvenStop": {
+            "enabled": false,
+            "triggerPercent": 0.2
+          },
+          "trail": {
+            "enabled": true,
+            "minActivationPercent": 0.5,
+            "atrMultiplier": 2,
+            "trendWidenMultiplier": 1,
+            "structureTightenMultiplier": 1,
+            "structureDistanceThreshold": 1,
+            "profitRatchetThreshold": 3,
+            "profitRatchetRate": 0,
+            "profitRatchetFloor": 0.6,
+            "minTrailPercent": 0,
+            "maxTrailPercent": 100,
+            "feeBufferPercent": 0.65,
+            "roundNumberProximity": 0.5,
+            "roundNumberTighten": 0.7
+          },
+          "tieredExit": {
+            "enabled": false,
+            "enableMarketAdaptation": true,
+            "trendingTargetMultiplier": 1.3,
+            "rangingTargetMultiplier": 0.8,
+            "highConfidenceThreshold": 0.8,
+            "highConfidenceMultiplier": 1.2,
+            "lowConfidenceThreshold": 0.6,
+            "lowConfidenceMultiplier": 0.8,
+            "allocationBasis": "open_tier_weight",
+            "adjustment": {
+              "volatilityTargetFactor": 1,
+              "marketCondition": "trending",
+              "marketMultiplier": 1.3,
+              "confidence": 0.7429608067411199,
+              "confidenceMultiplier": 1,
+              "combinedTargetMultiplier": 1.3
+            },
+            "tiers": [
+              {
+                "name": "tier1",
+                "targetProfitMove": 0.0091,
+                "baseTargetProfitMove": 0.007,
+                "exitFraction": 0.3
+              },
+              {
+                "name": "tier2",
+                "targetProfitMove": 0.013000000000000001,
+                "baseTargetProfitMove": 0.01,
+                "exitFraction": 0.3
+              },
+              {
+                "name": "tier3",
+                "targetProfitMove": 0.0195,
+                "baseTargetProfitMove": 0.015,
+                "exitFraction": 0.2
+              },
+              {
+                "name": "final",
+                "targetProfitMove": 0.0325,
+                "baseTargetProfitMove": 0.025,
+                "exitFraction": 0.19999999999999996
+              }
+            ]
+          }
+        },
+        "fees": {
+          "model": "per_share_minimum",
+          "makerFee": 0,
+          "takerFee": 0,
+          "slippage": 0.0005,
+          "totalRoundTrip": 0,
+          "safetyBuffer": 0,
+          "perShare": 0.005,
+          "minOrderFee": 0.75
+        },
+        "policyHash": "ce87e0b50c9b1fa44e847225b2a3fee62a84777b9579bf33217c7beb38a5b4c6"
+      },
+      "riskGates": [],
+      "maxFavorableExcursionPercent": 1.2144105667546792,
+      "maxAdverseExcursionPercent": 0,
+      "mfePercent": 1.2144105667546792,
+      "maePercent": 0,
+      "isPartialClose": false,
+      "partialFraction": 0,
+      "balanceBefore": 10010.65128192056,
+      "balanceAfter": 10032.052184104112,
+      "reason": "",
+      "holdTimeMinutes": 30,
+      "entryCandle": null,
+      "exitCandle": null,
+      "signalDetails": null,
+      "symbol": "TSLA",
+      "brokerId": "alpaca",
+      "accountId": "backtest",
+      "accountIdSource": "backtest",
+      "assetClass": "stocks",
+      "executionMode": "backtest",
+      "timeframe": "15m",
+      "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+      "scopeKeyVersion": 2,
+      "scopeComplete": true,
+      "dayOfWeek": "Thu",
+      "hourET": 14,
+      "minuteET": 0,
+      "session": "afternoon",
+      "holdBucket": "short_swing",
+      "confidenceTier": "very_high",
+      "pnlPerShare": 0.11263632728185313,
+      "exitType": "take_profit",
+      "atrAtEntry": 0.16342541751156278,
+      "regimeAtEntry": "trending_down",
+      "rsiAtEntry": 37.140008631752075
+    },
+    {
+      "tradeNumber": 5,
+      "tradeId": "SIM_1796156371625_yryhmq",
+      "entryTime": "2026-11-12T20:45:00.000Z",
+      "exitTime": "2026-11-13T14:45:00.000Z",
+      "direction": "short",
+      "positionEffect": "close_short",
+      "entryPrice": 10.093951863001028,
+      "exitPrice": 10.017564749572683,
+      "stopLoss": -1,
+      "takeProfit": 1,
+      "size": 1998.6024688742034,
+      "entryOrderQuantity": 198,
+      "entryOrderQuantityUnit": "shares",
+      "remainingOrderQuantityBeforeExit": 198,
+      "remainingOrderQuantityUnit": "shares",
+      "exitOrderQuantity": 198,
+      "exitOrderQuantityUnit": "shares",
+      "closedOrderQuantity": 198,
+      "quantityUnit": "shares",
+      "entryFeeQuantity": 198,
+      "exitFeeQuantity": 198,
+      "rawPnlDollars": 15.124648458812207,
+      "entryOrderFeeDollars": 0.99,
+      "entryFeeDollars": 0.9900000000000001,
+      "exitFeeDollars": 0.99,
+      "feesDollars": 1.98,
+      "netPnlDollars": 13.144648458812206,
+      "netPnlPercent": 0.6576919954580303,
+      "strategyName": "EMASMACrossover",
+      "confidence": 61.70995890900528,
+      "exitReason": "max_hold_winner",
+      "signalBreakdown": {
+        "winnerStrategy": "EMASMACrossover",
+        "timeframe": "15m",
+        "winnerConfidence": 0.6170995890900528,
+        "confluenceCount": 1,
+        "sizingMultiplier": 1,
+        "fanoutCount": 0,
+        "unavailableStrategies": [],
+        "signals": [
+          {
+            "name": "EMASMACrossover",
+            "direction": "sell",
+            "timeframe": "15m",
+            "confidence": 0.6170995890900528,
+            "reason": "EMA/SMA Crossover sell (1 fresh cross)",
+            "decisionAttribution": {
+              "strategyName": "EMASMACrossover",
+              "baseConfidence": 0.564850882462291,
+              "confidenceScale": "0..1",
+              "selectionScore": {
+                "scale": "nonnegative_selector",
+                "initial": 0.564850882462291,
+                "final": 0.6170995890900528
+              },
+              "finalConfidence": 0.6170995890900528,
+              "publicConfidence": 0.6170995890900528,
+              "contributors": [
+                {
+                  "name": "strategy_signal",
+                  "type": "base",
+                  "confidence": 0.564850882462291,
+                  "score": 0.564850882462291
+                },
+                {
+                  "name": "exit_contract_confidence_gate",
+                  "type": "gate",
+                  "minConfidence": 0.4,
+                  "actualConfidence": 0.564850882462291,
+                  "timeframe": "15m",
+                  "passed": true
+                },
+                {
+                  "name": "atr_pre_entry_filter",
+                  "type": "gate",
+                  "atrPercent": 1.6891029593875788,
+                  "threshold": 0.1,
+                  "thresholdSource": "strategy",
+                  "timeframe": "15m",
+                  "passed": true
+                },
+                {
+                  "name": "regime_boost",
+                  "type": "multiplier",
+                  "regimeType": "trending",
+                  "rawRegime": "trending_down",
+                  "regimeConfidence": 0.968421052631579,
+                  "positionMultiplier": 1,
+                  "configuredMultiplier": 1.15,
+                  "previousSelectionScore": 0.564850882462291,
+                  "nextSelectionScore": 0.6495785148316345,
+                  "selectionMultiplier": 1.15
+                },
+                {
+                  "name": "volume_profile_boost",
+                  "type": "multiplier",
+                  "zone": "inValueArea",
+                  "currentPrice": 10.099001363682868,
+                  "poc": 10.886576757321897,
+                  "vah": 11.009982867986226,
+                  "val": 10.0227339826716,
+                  "configuredMultiplier": 0.95,
+                  "previousSelectionScore": 0.6495785148316345,
+                  "nextSelectionScore": 0.6170995890900528,
+                  "selectionMultiplier": 0.95
+                }
+              ]
+            },
+            "signalBasis": "fresh_crossover",
+            "crossoverCount": 1
+          }
+        ]
+      },
+      "winnerDecisionAttribution": {
+        "strategyName": "EMASMACrossover",
+        "baseConfidence": 0.564850882462291,
+        "confidenceScale": "0..1",
+        "selectionScore": {
+          "scale": "nonnegative_selector",
+          "initial": 0.564850882462291,
+          "final": 0.6170995890900528
+        },
+        "finalConfidence": 0.6170995890900528,
+        "publicConfidence": 0.6170995890900528,
+        "contributors": [
+          {
+            "name": "strategy_signal",
+            "type": "base",
+            "confidence": 0.564850882462291,
+            "score": 0.564850882462291
+          },
+          {
+            "name": "exit_contract_confidence_gate",
+            "type": "gate",
+            "minConfidence": 0.4,
+            "actualConfidence": 0.564850882462291,
+            "timeframe": "15m",
+            "passed": true
+          },
+          {
+            "name": "atr_pre_entry_filter",
+            "type": "gate",
+            "atrPercent": 1.6891029593875788,
+            "threshold": 0.1,
+            "thresholdSource": "strategy",
+            "timeframe": "15m",
+            "passed": true
+          },
+          {
+            "name": "regime_boost",
+            "type": "multiplier",
+            "regimeType": "trending",
+            "rawRegime": "trending_down",
+            "regimeConfidence": 0.968421052631579,
+            "positionMultiplier": 1,
+            "configuredMultiplier": 1.15,
+            "previousSelectionScore": 0.564850882462291,
+            "nextSelectionScore": 0.6495785148316345,
+            "selectionMultiplier": 1.15
+          },
+          {
+            "name": "volume_profile_boost",
+            "type": "multiplier",
+            "zone": "inValueArea",
+            "currentPrice": 10.099001363682868,
+            "poc": 10.886576757321897,
+            "vah": 11.009982867986226,
+            "val": 10.0227339826716,
+            "configuredMultiplier": 0.95,
+            "previousSelectionScore": 0.6495785148316345,
+            "nextSelectionScore": 0.6170995890900528,
+            "selectionMultiplier": 0.95
+          }
+        ]
+      },
+      "confidenceContributors": "strategy_signal|exit_contract_confidence_gate|atr_pre_entry_filter|regime_boost|volume_profile_boost",
+      "mtfConfluenceSnapshot": {
+        "available": false,
+        "source": "StrategyOrchestrator.mtfConfluence",
+        "entryDirection": "short",
+        "direction": "neutral",
+        "alignment": "unknown",
+        "score": 0,
+        "magnitude": 0,
+        "confidence": 0,
+        "readyTimeframes": [
+          "15m"
+        ],
+        "totalTimeframes": 7,
+        "shouldTrade": null,
+        "overallBias": "neutral"
+      },
+      "frozenExitPolicy": {
+        "version": 1,
+        "source": "PolicyBuilder.buildForTrade",
+        "strategyName": "EMASMACrossover",
+        "builtAtMs": 1796156371623,
+        "configuration": {
+          "fingerprint": "81a696376257fc74ec714b8d05dc7ae73797b2de9152dacc7b793c6895470200",
+          "role": "bot",
+          "settings": 24,
+          "internals": 15,
+          "settingsHash": "e7c751b9625e0064b10e1d678d12ee01ad333a1fb1890622e1da3d60c6aa2654",
+          "internalsHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf"
+        },
+        "contract": {
+          "strategyName": "EMASMACrossover",
+          "stopLossPercent": -1,
+          "stopType": "percent",
+          "atrStopMult": null,
+          "takeProfitPercent": 1,
+          "tpMode": "percent",
+          "tpAtrMultiple": null,
+          "trailingStopPercent": 0.8,
+          "trailingActivation": 1,
+          "trailType": "percent",
+          "trailAtrMult": null,
+          "trailChannelBars": null,
+          "maxHoldMode": "minutes",
+          "maxHoldTimeMinutes": 300,
+          "partialExit": {
+            "enabled": false,
+            "triggerR": 1,
+            "fraction": 0.5,
+            "remainderTrail": "atr"
+          },
+          "minConfidence": 0.4,
+          "atrMinPercent": 0.1,
+          "timeframe": "15m",
+          "useStructuralExits": false,
+          "invalidationConditions": [
+            "ema_cross_reversal"
+          ],
+          "donchianChannelUpper": null,
+          "donchianChannelLower": null,
+          "tsmLookback": null,
+          "tsmEntryTrailingReturn": null,
+          "validatedAt": "2026-03-20"
+        },
+        "mtfConfluenceSnapshot": {
+          "available": false,
+          "source": "StrategyOrchestrator.mtfConfluence",
+          "entryDirection": "short",
+          "direction": "neutral",
+          "alignment": "unknown",
+          "score": 0,
+          "magnitude": 0,
+          "confidence": 0,
+          "readyTimeframes": [
+            "15m"
+          ],
+          "totalTimeframes": 7,
+          "shouldTrade": null,
+          "overallBias": "neutral"
+        },
+        "profitManagement": {
+          "beScaleOut": {
+            "enabled": false,
+            "triggerType": "one_to_one_r",
+            "fixedPercentTrigger": 0.5,
+            "scaleOutFraction": 0.5
+          },
+          "breakEvenStop": {
+            "enabled": false,
+            "triggerPercent": 0.2
+          },
+          "trail": {
+            "enabled": true,
+            "minActivationPercent": 0.5,
+            "atrMultiplier": 2,
+            "trendWidenMultiplier": 1,
+            "structureTightenMultiplier": 1,
+            "structureDistanceThreshold": 1,
+            "profitRatchetThreshold": 3,
+            "profitRatchetRate": 0,
+            "profitRatchetFloor": 0.6,
+            "minTrailPercent": 0,
+            "maxTrailPercent": 100,
+            "feeBufferPercent": 0.65,
+            "roundNumberProximity": 0.5,
+            "roundNumberTighten": 0.7
+          },
+          "tieredExit": {
+            "enabled": false,
+            "enableMarketAdaptation": true,
+            "trendingTargetMultiplier": 1.3,
+            "rangingTargetMultiplier": 0.8,
+            "highConfidenceThreshold": 0.8,
+            "highConfidenceMultiplier": 1.2,
+            "lowConfidenceThreshold": 0.6,
+            "lowConfidenceMultiplier": 0.8,
+            "allocationBasis": "open_tier_weight",
+            "adjustment": {
+              "volatilityTargetFactor": 1,
+              "marketCondition": "trending",
+              "marketMultiplier": 1.3,
+              "confidence": 0.6170995890900528,
+              "confidenceMultiplier": 1,
+              "combinedTargetMultiplier": 1.3
+            },
+            "tiers": [
+              {
+                "name": "tier1",
+                "targetProfitMove": 0.0091,
+                "baseTargetProfitMove": 0.007,
+                "exitFraction": 0.3
+              },
+              {
+                "name": "tier2",
+                "targetProfitMove": 0.013000000000000001,
+                "baseTargetProfitMove": 0.01,
+                "exitFraction": 0.3
+              },
+              {
+                "name": "tier3",
+                "targetProfitMove": 0.0195,
+                "baseTargetProfitMove": 0.015,
+                "exitFraction": 0.2
+              },
+              {
+                "name": "final",
+                "targetProfitMove": 0.0325,
+                "baseTargetProfitMove": 0.025,
+                "exitFraction": 0.19999999999999996
+              }
+            ]
+          }
+        },
+        "fees": {
+          "model": "per_share_minimum",
+          "makerFee": 0,
+          "takerFee": 0,
+          "slippage": 0.0005,
+          "totalRoundTrip": 0,
+          "safetyBuffer": 0,
+          "perShare": 0.005,
+          "minOrderFee": 0.75
+        },
+        "policyHash": "e82bdaee0f6ade7cf09ba794e09734d0e82bf6470747e9357ee61057af90eb54"
+      },
+      "riskGates": [],
+      "maxFavorableExcursionPercent": 0.8063580426003103,
+      "maxAdverseExcursionPercent": 0,
+      "mfePercent": 0.8063580426003103,
+      "maePercent": 0,
+      "isPartialClose": false,
+      "partialFraction": 0,
+      "balanceBefore": 10032.052184104112,
+      "balanceAfter": 10045.196832562924,
+      "reason": "",
+      "holdTimeMinutes": 1080,
+      "entryCandle": null,
+      "exitCandle": null,
+      "signalDetails": null,
+      "symbol": "TSLA",
+      "brokerId": "alpaca",
+      "accountId": "backtest",
+      "accountIdSource": "backtest",
+      "assetClass": "stocks",
+      "executionMode": "backtest",
+      "timeframe": "15m",
+      "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+      "scopeKeyVersion": 2,
+      "scopeComplete": true,
+      "dayOfWeek": "Thu",
+      "hourET": 15,
+      "minuteET": 45,
+      "session": "close",
+      "holdBucket": "position",
+      "confidenceTier": "very_high",
+      "pnlPerShare": 0.06638711342834447,
+      "exitType": "max_hold",
+      "atrAtEntry": 0.17058253090255926,
+      "regimeAtEntry": "trending_down",
+      "rsiAtEntry": 18.97984577020921
+    },
+    {
+      "tradeNumber": 6,
+      "tradeId": "SIM_1796156371694_7zjjby",
+      "entryTime": "2026-11-13T15:30:00.000Z",
+      "exitTime": "2026-11-13T17:15:00.000Z",
+      "direction": "short",
+      "positionEffect": "close_short",
+      "entryPrice": 9.932303399916155,
+      "exitPrice": 10.056805908307641,
+      "stopLoss": -1,
+      "takeProfit": 1,
+      "size": 2006.3252867830631,
+      "entryOrderQuantity": 202,
+      "entryOrderQuantityUnit": "shares",
+      "remainingOrderQuantityBeforeExit": 202,
+      "remainingOrderQuantityUnit": "shares",
+      "exitOrderQuantity": 202,
+      "exitOrderQuantityUnit": "shares",
+      "closedOrderQuantity": 202,
+      "quantityUnit": "shares",
+      "entryFeeQuantity": 202,
+      "exitFeeQuantity": 202,
+      "rawPnlDollars": -25.14950669508033,
+      "entryOrderFeeDollars": 1.01,
+      "entryFeeDollars": 1.01,
+      "exitFeeDollars": 1.01,
+      "feesDollars": 2.02,
+      "netPnlDollars": -27.16950669508033,
+      "netPnlPercent": -1.3541925067716136,
+      "strategyName": "EMASMACrossover",
+      "confidence": 69.10637971526334,
+      "exitReason": "stop_loss",
+      "signalBreakdown": {
+        "winnerStrategy": "EMASMACrossover",
+        "timeframe": "15m",
+        "winnerConfidence": 0.6910637971526334,
+        "confluenceCount": 1,
+        "sizingMultiplier": 1,
+        "fanoutCount": 0,
+        "unavailableStrategies": [],
+        "signals": [
+          {
+            "name": "EMASMACrossover",
+            "direction": "sell",
+            "timeframe": "15m",
+            "confidence": 0.6910637971526334,
+            "reason": "EMA/SMA Crossover sell (1 fresh cross)",
+            "decisionAttribution": {
+              "strategyName": "EMASMACrossover",
+              "baseConfidence": 0.5007708675019084,
+              "confidenceScale": "0..1",
+              "selectionScore": {
+                "scale": "nonnegative_selector",
+                "initial": 0.5007708675019084,
+                "final": 0.6910637971526334
+              },
+              "finalConfidence": 0.6910637971526334,
+              "publicConfidence": 0.6910637971526334,
+              "contributors": [
+                {
+                  "name": "strategy_signal",
+                  "type": "base",
+                  "confidence": 0.5007708675019084,
+                  "score": 0.5007708675019084
+                },
+                {
+                  "name": "exit_contract_confidence_gate",
+                  "type": "gate",
+                  "minConfidence": 0.4,
+                  "actualConfidence": 0.5007708675019084,
+                  "timeframe": "15m",
+                  "passed": true
+                },
+                {
+                  "name": "atr_pre_entry_filter",
+                  "type": "gate",
+                  "atrPercent": 1.6563838658980936,
+                  "threshold": 0.1,
+                  "thresholdSource": "strategy",
+                  "timeframe": "15m",
+                  "passed": true
+                },
+                {
+                  "name": "regime_boost",
+                  "type": "multiplier",
+                  "regimeType": "trending",
+                  "rawRegime": "trending_down",
+                  "regimeConfidence": 1,
+                  "positionMultiplier": 1,
+                  "configuredMultiplier": 1.15,
+                  "previousSelectionScore": 0.5007708675019084,
+                  "nextSelectionScore": 0.5758864976271946,
+                  "selectionMultiplier": 1.15
+                },
+                {
+                  "name": "volume_profile_boost",
+                  "type": "multiplier",
+                  "zone": "belowVAL",
+                  "currentPrice": 9.937272035934122,
+                  "poc": 10.886576757321897,
+                  "vah": 10.982559287838598,
+                  "val": 10.050157562819228,
+                  "configuredMultiplier": 1.2,
+                  "previousSelectionScore": 0.5758864976271946,
+                  "nextSelectionScore": 0.6910637971526334,
+                  "selectionMultiplier": 1.2
+                }
+              ]
+            },
+            "signalBasis": "fresh_crossover",
+            "crossoverCount": 1
+          }
+        ]
+      },
+      "winnerDecisionAttribution": {
+        "strategyName": "EMASMACrossover",
+        "baseConfidence": 0.5007708675019084,
+        "confidenceScale": "0..1",
+        "selectionScore": {
+          "scale": "nonnegative_selector",
+          "initial": 0.5007708675019084,
+          "final": 0.6910637971526334
+        },
+        "finalConfidence": 0.6910637971526334,
+        "publicConfidence": 0.6910637971526334,
+        "contributors": [
+          {
+            "name": "strategy_signal",
+            "type": "base",
+            "confidence": 0.5007708675019084,
+            "score": 0.5007708675019084
+          },
+          {
+            "name": "exit_contract_confidence_gate",
+            "type": "gate",
+            "minConfidence": 0.4,
+            "actualConfidence": 0.5007708675019084,
+            "timeframe": "15m",
+            "passed": true
+          },
+          {
+            "name": "atr_pre_entry_filter",
+            "type": "gate",
+            "atrPercent": 1.6563838658980936,
+            "threshold": 0.1,
+            "thresholdSource": "strategy",
+            "timeframe": "15m",
+            "passed": true
+          },
+          {
+            "name": "regime_boost",
+            "type": "multiplier",
+            "regimeType": "trending",
+            "rawRegime": "trending_down",
+            "regimeConfidence": 1,
+            "positionMultiplier": 1,
+            "configuredMultiplier": 1.15,
+            "previousSelectionScore": 0.5007708675019084,
+            "nextSelectionScore": 0.5758864976271946,
+            "selectionMultiplier": 1.15
+          },
+          {
+            "name": "volume_profile_boost",
+            "type": "multiplier",
+            "zone": "belowVAL",
+            "currentPrice": 9.937272035934122,
+            "poc": 10.886576757321897,
+            "vah": 10.982559287838598,
+            "val": 10.050157562819228,
+            "configuredMultiplier": 1.2,
+            "previousSelectionScore": 0.5758864976271946,
+            "nextSelectionScore": 0.6910637971526334,
+            "selectionMultiplier": 1.2
+          }
+        ]
+      },
+      "confidenceContributors": "strategy_signal|exit_contract_confidence_gate|atr_pre_entry_filter|regime_boost|volume_profile_boost",
+      "mtfConfluenceSnapshot": {
+        "available": false,
+        "source": "StrategyOrchestrator.mtfConfluence",
+        "entryDirection": "short",
+        "direction": "neutral",
+        "alignment": "unknown",
+        "score": 0,
+        "magnitude": 0,
+        "confidence": 0,
+        "readyTimeframes": [
+          "15m"
+        ],
+        "totalTimeframes": 7,
+        "shouldTrade": null,
+        "overallBias": "neutral"
+      },
+      "frozenExitPolicy": {
+        "version": 1,
+        "source": "PolicyBuilder.buildForTrade",
+        "strategyName": "EMASMACrossover",
+        "builtAtMs": 1796156371693,
+        "configuration": {
+          "fingerprint": "81a696376257fc74ec714b8d05dc7ae73797b2de9152dacc7b793c6895470200",
+          "role": "bot",
+          "settings": 24,
+          "internals": 15,
+          "settingsHash": "e7c751b9625e0064b10e1d678d12ee01ad333a1fb1890622e1da3d60c6aa2654",
+          "internalsHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf"
+        },
+        "contract": {
+          "strategyName": "EMASMACrossover",
+          "stopLossPercent": -1,
+          "stopType": "percent",
+          "atrStopMult": null,
+          "takeProfitPercent": 1,
+          "tpMode": "percent",
+          "tpAtrMultiple": null,
+          "trailingStopPercent": 0.8,
+          "trailingActivation": 1,
+          "trailType": "percent",
+          "trailAtrMult": null,
+          "trailChannelBars": null,
+          "maxHoldMode": "minutes",
+          "maxHoldTimeMinutes": 300,
+          "partialExit": {
+            "enabled": false,
+            "triggerR": 1,
+            "fraction": 0.5,
+            "remainderTrail": "atr"
+          },
+          "minConfidence": 0.4,
+          "atrMinPercent": 0.1,
+          "timeframe": "15m",
+          "useStructuralExits": false,
+          "invalidationConditions": [
+            "ema_cross_reversal"
+          ],
+          "donchianChannelUpper": null,
+          "donchianChannelLower": null,
+          "tsmLookback": null,
+          "tsmEntryTrailingReturn": null,
+          "validatedAt": "2026-03-20"
+        },
+        "mtfConfluenceSnapshot": {
+          "available": false,
+          "source": "StrategyOrchestrator.mtfConfluence",
+          "entryDirection": "short",
+          "direction": "neutral",
+          "alignment": "unknown",
+          "score": 0,
+          "magnitude": 0,
+          "confidence": 0,
+          "readyTimeframes": [
+            "15m"
+          ],
+          "totalTimeframes": 7,
+          "shouldTrade": null,
+          "overallBias": "neutral"
+        },
+        "profitManagement": {
+          "beScaleOut": {
+            "enabled": false,
+            "triggerType": "one_to_one_r",
+            "fixedPercentTrigger": 0.5,
+            "scaleOutFraction": 0.5
+          },
+          "breakEvenStop": {
+            "enabled": false,
+            "triggerPercent": 0.2
+          },
+          "trail": {
+            "enabled": true,
+            "minActivationPercent": 0.5,
+            "atrMultiplier": 2,
+            "trendWidenMultiplier": 1,
+            "structureTightenMultiplier": 1,
+            "structureDistanceThreshold": 1,
+            "profitRatchetThreshold": 3,
+            "profitRatchetRate": 0,
+            "profitRatchetFloor": 0.6,
+            "minTrailPercent": 0,
+            "maxTrailPercent": 100,
+            "feeBufferPercent": 0.65,
+            "roundNumberProximity": 0.5,
+            "roundNumberTighten": 0.7
+          },
+          "tieredExit": {
+            "enabled": false,
+            "enableMarketAdaptation": true,
+            "trendingTargetMultiplier": 1.3,
+            "rangingTargetMultiplier": 0.8,
+            "highConfidenceThreshold": 0.8,
+            "highConfidenceMultiplier": 1.2,
+            "lowConfidenceThreshold": 0.6,
+            "lowConfidenceMultiplier": 0.8,
+            "allocationBasis": "open_tier_weight",
+            "adjustment": {
+              "volatilityTargetFactor": 1,
+              "marketCondition": "trending",
+              "marketMultiplier": 1.3,
+              "confidence": 0.6910637971526334,
+              "confidenceMultiplier": 1,
+              "combinedTargetMultiplier": 1.3
+            },
+            "tiers": [
+              {
+                "name": "tier1",
+                "targetProfitMove": 0.0091,
+                "baseTargetProfitMove": 0.007,
+                "exitFraction": 0.3
+              },
+              {
+                "name": "tier2",
+                "targetProfitMove": 0.013000000000000001,
+                "baseTargetProfitMove": 0.01,
+                "exitFraction": 0.3
+              },
+              {
+                "name": "tier3",
+                "targetProfitMove": 0.0195,
+                "baseTargetProfitMove": 0.015,
+                "exitFraction": 0.2
+              },
+              {
+                "name": "final",
+                "targetProfitMove": 0.0325,
+                "baseTargetProfitMove": 0.025,
+                "exitFraction": 0.19999999999999996
+              }
+            ]
+          }
+        },
+        "fees": {
+          "model": "per_share_minimum",
+          "makerFee": 0,
+          "takerFee": 0,
+          "slippage": 0.0005,
+          "totalRoundTrip": 0,
+          "safetyBuffer": 0,
+          "perShare": 0.005,
+          "minOrderFee": 0.75
+        },
+        "policyHash": "5b90e7a8e5d7e10d60df88015ac393ab48b1141f302f03401fec3be3d90bee68"
+      },
+      "riskGates": [],
+      "maxFavorableExcursionPercent": 0.040857208869679695,
+      "maxAdverseExcursionPercent": -1.202909471969478,
+      "mfePercent": 0.040857208869679695,
+      "maePercent": -1.202909471969478,
+      "isPartialClose": false,
+      "partialFraction": 0,
+      "balanceBefore": 10045.196832562924,
+      "balanceAfter": 10018.027325867844,
+      "reason": "",
+      "holdTimeMinutes": 105,
+      "entryCandle": null,
+      "exitCandle": null,
+      "signalDetails": null,
+      "symbol": "TSLA",
+      "brokerId": "alpaca",
+      "accountId": "backtest",
+      "accountIdSource": "backtest",
+      "assetClass": "stocks",
+      "executionMode": "backtest",
+      "timeframe": "15m",
+      "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+      "scopeKeyVersion": 2,
+      "scopeComplete": true,
+      "dayOfWeek": "Fri",
+      "hourET": 10,
+      "minuteET": 30,
+      "session": "morning",
+      "holdBucket": "swing",
+      "confidenceTier": "very_high",
+      "pnlPerShare": -0.13450250839148678,
+      "exitType": "stop_loss",
+      "atrAtEntry": 0.1645993707136158,
+      "regimeAtEntry": "trending_down",
+      "rsiAtEntry": 14.860762387297157
+    },
+    {
+      "tradeNumber": 7,
+      "tradeId": "SIM_1796156371831_ofjxma",
+      "entryTime": "2026-11-13T18:00:00.000Z",
+      "exitTime": "2026-11-13T18:30:00.000Z",
+      "direction": "short",
+      "positionEffect": "close_short",
+      "entryPrice": 10.205682848073096,
+      "exitPrice": 10.345408146741056,
+      "stopLoss": -1,
+      "takeProfit": 1,
+      "size": 2000.3138382223267,
+      "entryOrderQuantity": 196,
+      "entryOrderQuantityUnit": "shares",
+      "remainingOrderQuantityBeforeExit": 196,
+      "remainingOrderQuantityUnit": "shares",
+      "exitOrderQuantity": 196,
+      "exitOrderQuantityUnit": "shares",
+      "closedOrderQuantity": 196,
+      "quantityUnit": "shares",
+      "entryFeeQuantity": 196,
+      "exitFeeQuantity": 196,
+      "rawPnlDollars": -27.386158538920164,
+      "entryOrderFeeDollars": 0.98,
+      "entryFeeDollars": 0.9799999999999999,
+      "exitFeeDollars": 0.98,
+      "feesDollars": 1.96,
+      "netPnlDollars": -29.346158538920164,
+      "netPnlPercent": -1.4670777144150546,
+      "strategyName": "EMASMACrossover",
+      "confidence": 70.71905685273086,
+      "exitReason": "stop_loss",
+      "signalBreakdown": {
+        "winnerStrategy": "EMASMACrossover",
+        "timeframe": "15m",
+        "winnerConfidence": 0.7071905685273085,
+        "confluenceCount": 1,
+        "sizingMultiplier": 1,
+        "fanoutCount": 0,
+        "unavailableStrategies": [],
+        "signals": [
+          {
+            "name": "EMASMACrossover",
+            "direction": "sell",
+            "timeframe": "15m",
+            "confidence": 0.7071905685273085,
+            "reason": "EMA/SMA Crossover sell (1 fresh cross) + Fib 38.2% (near level)",
+            "decisionAttribution": {
+              "strategyName": "EMASMACrossover",
+              "baseConfidence": 0.6473140215352939,
+              "confidenceScale": "0..1",
+              "selectionScore": {
+                "scale": "nonnegative_selector",
+                "initial": 0.6473140215352939,
+                "final": 0.7071905685273085
+              },
+              "finalConfidence": 0.7071905685273085,
+              "publicConfidence": 0.7071905685273085,
+              "contributors": [
+                {
+                  "name": "strategy_signal",
+                  "type": "base",
+                  "confidence": 0.6473140215352939,
+                  "score": 0.6473140215352939
+                },
+                {
+                  "name": "exit_contract_confidence_gate",
+                  "type": "gate",
+                  "minConfidence": 0.4,
+                  "actualConfidence": 0.6473140215352939,
+                  "timeframe": "15m",
+                  "passed": true
+                },
+                {
+                  "name": "ema_mtf_fresh_50_200_unconfirmed",
+                  "type": "annotation",
+                  "passed": false,
+                  "timeframe": "1h",
+                  "requiredTrendStrength": 0.3,
+                  "actualTrendStrength": null,
+                  "crossoverCount": 1
+                },
+                {
+                  "name": "atr_pre_entry_filter",
+                  "type": "gate",
+                  "atrPercent": 1.553535817265572,
+                  "threshold": 0.1,
+                  "thresholdSource": "strategy",
+                  "timeframe": "15m",
+                  "passed": true
+                },
+                {
+                  "name": "regime_boost",
+                  "type": "multiplier",
+                  "regimeType": "trending",
+                  "rawRegime": "trending_down",
+                  "regimeConfidence": 0.35174089068825914,
+                  "positionMultiplier": 1,
+                  "configuredMultiplier": 1.15,
+                  "previousSelectionScore": 0.6473140215352939,
+                  "nextSelectionScore": 0.744411124765588,
+                  "selectionMultiplier": 1.15
+                },
+                {
+                  "name": "volume_profile_boost",
+                  "type": "multiplier",
+                  "zone": "inValueArea",
+                  "currentPrice": 10.210788242194193,
+                  "poc": 10.846853713605476,
+                  "vah": 10.986592385592953,
+                  "val": 10.071939259856737,
+                  "configuredMultiplier": 0.95,
+                  "previousSelectionScore": 0.744411124765588,
+                  "nextSelectionScore": 0.7071905685273085,
+                  "selectionMultiplier": 0.95
+                }
+              ]
+            },
+            "signalBasis": "fresh_crossover",
+            "crossoverCount": 1
+          }
+        ]
+      },
+      "winnerDecisionAttribution": {
+        "strategyName": "EMASMACrossover",
+        "baseConfidence": 0.6473140215352939,
+        "confidenceScale": "0..1",
+        "selectionScore": {
+          "scale": "nonnegative_selector",
+          "initial": 0.6473140215352939,
+          "final": 0.7071905685273085
+        },
+        "finalConfidence": 0.7071905685273085,
+        "publicConfidence": 0.7071905685273085,
+        "contributors": [
+          {
+            "name": "strategy_signal",
+            "type": "base",
+            "confidence": 0.6473140215352939,
+            "score": 0.6473140215352939
+          },
+          {
+            "name": "exit_contract_confidence_gate",
+            "type": "gate",
+            "minConfidence": 0.4,
+            "actualConfidence": 0.6473140215352939,
+            "timeframe": "15m",
+            "passed": true
+          },
+          {
+            "name": "ema_mtf_fresh_50_200_unconfirmed",
+            "type": "annotation",
+            "passed": false,
+            "timeframe": "1h",
+            "requiredTrendStrength": 0.3,
+            "actualTrendStrength": null,
+            "crossoverCount": 1
+          },
+          {
+            "name": "atr_pre_entry_filter",
+            "type": "gate",
+            "atrPercent": 1.553535817265572,
+            "threshold": 0.1,
+            "thresholdSource": "strategy",
+            "timeframe": "15m",
+            "passed": true
+          },
+          {
+            "name": "regime_boost",
+            "type": "multiplier",
+            "regimeType": "trending",
+            "rawRegime": "trending_down",
+            "regimeConfidence": 0.35174089068825914,
+            "positionMultiplier": 1,
+            "configuredMultiplier": 1.15,
+            "previousSelectionScore": 0.6473140215352939,
+            "nextSelectionScore": 0.744411124765588,
+            "selectionMultiplier": 1.15
+          },
+          {
+            "name": "volume_profile_boost",
+            "type": "multiplier",
+            "zone": "inValueArea",
+            "currentPrice": 10.210788242194193,
+            "poc": 10.846853713605476,
+            "vah": 10.986592385592953,
+            "val": 10.071939259856737,
+            "configuredMultiplier": 0.95,
+            "previousSelectionScore": 0.744411124765588,
+            "nextSelectionScore": 0.7071905685273085,
+            "selectionMultiplier": 0.95
+          }
+        ]
+      },
+      "confidenceContributors": "strategy_signal|exit_contract_confidence_gate|ema_mtf_fresh_50_200_unconfirmed|atr_pre_entry_filter|regime_boost|volume_profile_boost",
+      "mtfConfluenceSnapshot": {
+        "available": false,
+        "source": "StrategyOrchestrator.mtfConfluence",
+        "entryDirection": "short",
+        "direction": "neutral",
+        "alignment": "unknown",
+        "score": 0,
+        "magnitude": 0,
+        "confidence": 0,
+        "readyTimeframes": [
+          "15m"
+        ],
+        "totalTimeframes": 7,
+        "shouldTrade": null,
+        "overallBias": "neutral"
+      },
+      "frozenExitPolicy": {
+        "version": 1,
+        "source": "PolicyBuilder.buildForTrade",
+        "strategyName": "EMASMACrossover",
+        "builtAtMs": 1796156371830,
+        "configuration": {
+          "fingerprint": "81a696376257fc74ec714b8d05dc7ae73797b2de9152dacc7b793c6895470200",
+          "role": "bot",
+          "settings": 24,
+          "internals": 15,
+          "settingsHash": "e7c751b9625e0064b10e1d678d12ee01ad333a1fb1890622e1da3d60c6aa2654",
+          "internalsHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf"
+        },
+        "contract": {
+          "strategyName": "EMASMACrossover",
+          "stopLossPercent": -1,
+          "stopType": "percent",
+          "atrStopMult": null,
+          "takeProfitPercent": 1,
+          "tpMode": "percent",
+          "tpAtrMultiple": null,
+          "trailingStopPercent": 0.8,
+          "trailingActivation": 1,
+          "trailType": "percent",
+          "trailAtrMult": null,
+          "trailChannelBars": null,
+          "maxHoldMode": "minutes",
+          "maxHoldTimeMinutes": 300,
+          "partialExit": {
+            "enabled": false,
+            "triggerR": 1,
+            "fraction": 0.5,
+            "remainderTrail": "atr"
+          },
+          "minConfidence": 0.4,
+          "atrMinPercent": 0.1,
+          "timeframe": "15m",
+          "useStructuralExits": false,
+          "invalidationConditions": [
+            "ema_cross_reversal"
+          ],
+          "donchianChannelUpper": null,
+          "donchianChannelLower": null,
+          "tsmLookback": null,
+          "tsmEntryTrailingReturn": null,
+          "validatedAt": "2026-03-20"
+        },
+        "mtfConfluenceSnapshot": {
+          "available": false,
+          "source": "StrategyOrchestrator.mtfConfluence",
+          "entryDirection": "short",
+          "direction": "neutral",
+          "alignment": "unknown",
+          "score": 0,
+          "magnitude": 0,
+          "confidence": 0,
+          "readyTimeframes": [
+            "15m"
+          ],
+          "totalTimeframes": 7,
+          "shouldTrade": null,
+          "overallBias": "neutral"
+        },
+        "profitManagement": {
+          "beScaleOut": {
+            "enabled": false,
+            "triggerType": "one_to_one_r",
+            "fixedPercentTrigger": 0.5,
+            "scaleOutFraction": 0.5
+          },
+          "breakEvenStop": {
+            "enabled": false,
+            "triggerPercent": 0.2
+          },
+          "trail": {
+            "enabled": true,
+            "minActivationPercent": 0.5,
+            "atrMultiplier": 2,
+            "trendWidenMultiplier": 1,
+            "structureTightenMultiplier": 1,
+            "structureDistanceThreshold": 1,
+            "profitRatchetThreshold": 3,
+            "profitRatchetRate": 0,
+            "profitRatchetFloor": 0.6,
+            "minTrailPercent": 0,
+            "maxTrailPercent": 100,
+            "feeBufferPercent": 0.65,
+            "roundNumberProximity": 0.5,
+            "roundNumberTighten": 0.7
+          },
+          "tieredExit": {
+            "enabled": false,
+            "enableMarketAdaptation": true,
+            "trendingTargetMultiplier": 1.3,
+            "rangingTargetMultiplier": 0.8,
+            "highConfidenceThreshold": 0.8,
+            "highConfidenceMultiplier": 1.2,
+            "lowConfidenceThreshold": 0.6,
+            "lowConfidenceMultiplier": 0.8,
+            "allocationBasis": "open_tier_weight",
+            "adjustment": {
+              "volatilityTargetFactor": 1,
+              "marketCondition": "trending",
+              "marketMultiplier": 1.3,
+              "confidence": 0.7071905685273085,
+              "confidenceMultiplier": 1,
+              "combinedTargetMultiplier": 1.3
+            },
+            "tiers": [
+              {
+                "name": "tier1",
+                "targetProfitMove": 0.0091,
+                "baseTargetProfitMove": 0.007,
+                "exitFraction": 0.3
+              },
+              {
+                "name": "tier2",
+                "targetProfitMove": 0.013000000000000001,
+                "baseTargetProfitMove": 0.01,
+                "exitFraction": 0.3
+              },
+              {
+                "name": "tier3",
+                "targetProfitMove": 0.0195,
+                "baseTargetProfitMove": 0.015,
+                "exitFraction": 0.2
+              },
+              {
+                "name": "final",
+                "targetProfitMove": 0.0325,
+                "baseTargetProfitMove": 0.025,
+                "exitFraction": 0.19999999999999996
+              }
+            ]
+          }
+        },
+        "fees": {
+          "model": "per_share_minimum",
+          "makerFee": 0,
+          "takerFee": 0,
+          "slippage": 0.0005,
+          "totalRoundTrip": 0,
+          "safetyBuffer": 0,
+          "perShare": 0.005,
+          "minOrderFee": 0.75
+        },
+        "policyHash": "04da5fdef66520593ebd77a6c285dede54b1250e4b438babb636d733ace4d745"
+      },
+      "riskGates": [],
+      "maxFavorableExcursionPercent": 0,
+      "maxAdverseExcursionPercent": -1.318433873138647,
+      "mfePercent": 0,
+      "maePercent": -1.318433873138647,
+      "isPartialClose": false,
+      "partialFraction": 0,
+      "balanceBefore": 10018.027325867844,
+      "balanceAfter": 9988.681167328925,
+      "reason": "",
+      "holdTimeMinutes": 30,
+      "entryCandle": null,
+      "exitCandle": null,
+      "signalDetails": null,
+      "symbol": "TSLA",
+      "brokerId": "alpaca",
+      "accountId": "backtest",
+      "accountIdSource": "backtest",
+      "assetClass": "stocks",
+      "executionMode": "backtest",
+      "timeframe": "15m",
+      "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+      "scopeKeyVersion": 2,
+      "scopeComplete": true,
+      "dayOfWeek": "Fri",
+      "hourET": 13,
+      "minuteET": 0,
+      "session": "midday",
+      "holdBucket": "short_swing",
+      "confidenceTier": "very_high",
+      "pnlPerShare": -0.14972529866796003,
+      "exitType": "stop_loss",
+      "atrAtEntry": 0.1586282525676285,
+      "regimeAtEntry": "trending_down",
+      "rsiAtEntry": 52.29185086659973
+    },
+    {
+      "tradeNumber": 8,
+      "tradeId": "SIM_1796156371877_b2y2zs",
+      "entryTime": "2026-11-13T18:45:00.000Z",
+      "exitTime": "2026-11-13T19:15:00.000Z",
+      "direction": "long",
+      "positionEffect": "close_long",
+      "entryPrice": 10.41436316248613,
+      "exitPrice": 10.544910857655147,
+      "stopLoss": -1,
+      "takeProfit": 1,
+      "size": 1989.1433640348507,
+      "entryOrderQuantity": 191,
+      "entryOrderQuantityUnit": "shares",
+      "remainingOrderQuantityBeforeExit": 191,
+      "remainingOrderQuantityUnit": "shares",
+      "exitOrderQuantity": 191,
+      "exitOrderQuantityUnit": "shares",
+      "closedOrderQuantity": 191,
+      "quantityUnit": "shares",
+      "entryFeeQuantity": 191,
+      "exitFeeQuantity": 191,
+      "rawPnlDollars": 24.93460977728233,
+      "entryOrderFeeDollars": 0.9550000000000001,
+      "entryFeeDollars": 0.955,
+      "exitFeeDollars": 0.9550000000000001,
+      "feesDollars": 1.9100000000000001,
+      "netPnlDollars": 23.02460977728233,
+      "netPnlPercent": 1.1575138420680937,
+      "strategyName": "EMASMACrossover",
+      "confidence": 85.19466106487619,
+      "exitReason": "take_profit",
+      "signalBreakdown": {
+        "winnerStrategy": "EMASMACrossover",
+        "timeframe": "15m",
+        "winnerConfidence": 0.8519466106487619,
+        "confluenceCount": 1,
+        "sizingMultiplier": 1,
+        "fanoutCount": 0,
+        "unavailableStrategies": [],
+        "signals": [
+          {
+            "name": "EMASMACrossover",
+            "direction": "buy",
+            "timeframe": "15m",
+            "confidence": 0.8519466106487619,
+            "reason": "EMA/SMA Crossover buy (2 fresh crosses) + Fib 50.0% (near level)",
+            "decisionAttribution": {
+              "strategyName": "EMASMACrossover",
+              "baseConfidence": 0.7798138312574481,
+              "confidenceScale": "0..1",
+              "selectionScore": {
+                "scale": "nonnegative_selector",
+                "initial": 0.7798138312574481,
+                "final": 0.8519466106487619
+              },
+              "finalConfidence": 0.8519466106487619,
+              "publicConfidence": 0.8519466106487619,
+              "contributors": [
+                {
+                  "name": "strategy_signal",
+                  "type": "base",
+                  "confidence": 0.7798138312574481,
+                  "score": 0.7798138312574481
+                },
+                {
+                  "name": "exit_contract_confidence_gate",
+                  "type": "gate",
+                  "minConfidence": 0.4,
+                  "actualConfidence": 0.7798138312574481,
+                  "timeframe": "15m",
+                  "passed": true
+                },
+                {
+                  "name": "ema_mtf_fresh_50_200_unconfirmed",
+                  "type": "annotation",
+                  "passed": false,
+                  "timeframe": "1h",
+                  "requiredTrendStrength": 0.3,
+                  "actualTrendStrength": null,
+                  "crossoverCount": 1
+                },
+                {
+                  "name": "atr_pre_entry_filter",
+                  "type": "gate",
+                  "atrPercent": 1.5768648825664748,
+                  "threshold": 0.1,
+                  "thresholdSource": "strategy",
+                  "timeframe": "15m",
+                  "passed": true
+                },
+                {
+                  "name": "regime_boost",
+                  "type": "multiplier",
+                  "regimeType": "trending",
+                  "rawRegime": "trending_up",
+                  "regimeConfidence": 0.4994331983805669,
+                  "positionMultiplier": 1,
+                  "configuredMultiplier": 1.15,
+                  "previousSelectionScore": 0.7798138312574481,
+                  "nextSelectionScore": 0.8967859059460652,
+                  "selectionMultiplier": 1.15
+                },
+                {
+                  "name": "volume_profile_boost",
+                  "type": "multiplier",
+                  "zone": "inValueArea",
+                  "currentPrice": 10.409158583194532,
+                  "poc": 10.846853713605476,
+                  "vah": 10.986592385592953,
+                  "val": 10.046532228586287,
+                  "configuredMultiplier": 0.95,
+                  "previousSelectionScore": 0.8967859059460652,
+                  "nextSelectionScore": 0.8519466106487619,
+                  "selectionMultiplier": 0.95
+                }
+              ]
+            },
+            "signalBasis": "fresh_crossover",
+            "crossoverCount": 2
+          }
+        ]
+      },
+      "winnerDecisionAttribution": {
+        "strategyName": "EMASMACrossover",
+        "baseConfidence": 0.7798138312574481,
+        "confidenceScale": "0..1",
+        "selectionScore": {
+          "scale": "nonnegative_selector",
+          "initial": 0.7798138312574481,
+          "final": 0.8519466106487619
+        },
+        "finalConfidence": 0.8519466106487619,
+        "publicConfidence": 0.8519466106487619,
+        "contributors": [
+          {
+            "name": "strategy_signal",
+            "type": "base",
+            "confidence": 0.7798138312574481,
+            "score": 0.7798138312574481
+          },
+          {
+            "name": "exit_contract_confidence_gate",
+            "type": "gate",
+            "minConfidence": 0.4,
+            "actualConfidence": 0.7798138312574481,
+            "timeframe": "15m",
+            "passed": true
+          },
+          {
+            "name": "ema_mtf_fresh_50_200_unconfirmed",
+            "type": "annotation",
+            "passed": false,
+            "timeframe": "1h",
+            "requiredTrendStrength": 0.3,
+            "actualTrendStrength": null,
+            "crossoverCount": 1
+          },
+          {
+            "name": "atr_pre_entry_filter",
+            "type": "gate",
+            "atrPercent": 1.5768648825664748,
+            "threshold": 0.1,
+            "thresholdSource": "strategy",
+            "timeframe": "15m",
+            "passed": true
+          },
+          {
+            "name": "regime_boost",
+            "type": "multiplier",
+            "regimeType": "trending",
+            "rawRegime": "trending_up",
+            "regimeConfidence": 0.4994331983805669,
+            "positionMultiplier": 1,
+            "configuredMultiplier": 1.15,
+            "previousSelectionScore": 0.7798138312574481,
+            "nextSelectionScore": 0.8967859059460652,
+            "selectionMultiplier": 1.15
+          },
+          {
+            "name": "volume_profile_boost",
+            "type": "multiplier",
+            "zone": "inValueArea",
+            "currentPrice": 10.409158583194532,
+            "poc": 10.846853713605476,
+            "vah": 10.986592385592953,
+            "val": 10.046532228586287,
+            "configuredMultiplier": 0.95,
+            "previousSelectionScore": 0.8967859059460652,
+            "nextSelectionScore": 0.8519466106487619,
+            "selectionMultiplier": 0.95
+          }
+        ]
+      },
+      "confidenceContributors": "strategy_signal|exit_contract_confidence_gate|ema_mtf_fresh_50_200_unconfirmed|atr_pre_entry_filter|regime_boost|volume_profile_boost",
+      "mtfConfluenceSnapshot": {
+        "available": false,
+        "source": "StrategyOrchestrator.mtfConfluence",
+        "entryDirection": "long",
+        "direction": "neutral",
+        "alignment": "unknown",
+        "score": 0,
+        "magnitude": 0,
+        "confidence": 0,
+        "readyTimeframes": [
+          "15m"
+        ],
+        "totalTimeframes": 7,
+        "shouldTrade": null,
+        "overallBias": "neutral"
+      },
+      "frozenExitPolicy": {
+        "version": 1,
+        "source": "PolicyBuilder.buildForTrade",
+        "strategyName": "EMASMACrossover",
+        "builtAtMs": 1796156371876,
+        "configuration": {
+          "fingerprint": "81a696376257fc74ec714b8d05dc7ae73797b2de9152dacc7b793c6895470200",
+          "role": "bot",
+          "settings": 24,
+          "internals": 15,
+          "settingsHash": "e7c751b9625e0064b10e1d678d12ee01ad333a1fb1890622e1da3d60c6aa2654",
+          "internalsHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf"
+        },
+        "contract": {
+          "strategyName": "EMASMACrossover",
+          "stopLossPercent": -1,
+          "stopType": "percent",
+          "atrStopMult": null,
+          "takeProfitPercent": 1,
+          "tpMode": "percent",
+          "tpAtrMultiple": null,
+          "trailingStopPercent": 0.8,
+          "trailingActivation": 1,
+          "trailType": "percent",
+          "trailAtrMult": null,
+          "trailChannelBars": null,
+          "maxHoldMode": "minutes",
+          "maxHoldTimeMinutes": 300,
+          "partialExit": {
+            "enabled": false,
+            "triggerR": 1,
+            "fraction": 0.5,
+            "remainderTrail": "atr"
+          },
+          "minConfidence": 0.4,
+          "atrMinPercent": 0.1,
+          "timeframe": "15m",
+          "useStructuralExits": false,
+          "invalidationConditions": [
+            "ema_cross_reversal"
+          ],
+          "donchianChannelUpper": null,
+          "donchianChannelLower": null,
+          "tsmLookback": null,
+          "tsmEntryTrailingReturn": null,
+          "validatedAt": "2026-03-20"
+        },
+        "mtfConfluenceSnapshot": {
+          "available": false,
+          "source": "StrategyOrchestrator.mtfConfluence",
+          "entryDirection": "long",
+          "direction": "neutral",
+          "alignment": "unknown",
+          "score": 0,
+          "magnitude": 0,
+          "confidence": 0,
+          "readyTimeframes": [
+            "15m"
+          ],
+          "totalTimeframes": 7,
+          "shouldTrade": null,
+          "overallBias": "neutral"
+        },
+        "profitManagement": {
+          "beScaleOut": {
+            "enabled": false,
+            "triggerType": "one_to_one_r",
+            "fixedPercentTrigger": 0.5,
+            "scaleOutFraction": 0.5
+          },
+          "breakEvenStop": {
+            "enabled": false,
+            "triggerPercent": 0.2
+          },
+          "trail": {
+            "enabled": true,
+            "minActivationPercent": 0.5,
+            "atrMultiplier": 2,
+            "trendWidenMultiplier": 1,
+            "structureTightenMultiplier": 1,
+            "structureDistanceThreshold": 1,
+            "profitRatchetThreshold": 3,
+            "profitRatchetRate": 0,
+            "profitRatchetFloor": 0.6,
+            "minTrailPercent": 0,
+            "maxTrailPercent": 100,
+            "feeBufferPercent": 0.65,
+            "roundNumberProximity": 0.5,
+            "roundNumberTighten": 0.7
+          },
+          "tieredExit": {
+            "enabled": false,
+            "enableMarketAdaptation": true,
+            "trendingTargetMultiplier": 1.3,
+            "rangingTargetMultiplier": 0.8,
+            "highConfidenceThreshold": 0.8,
+            "highConfidenceMultiplier": 1.2,
+            "lowConfidenceThreshold": 0.6,
+            "lowConfidenceMultiplier": 0.8,
+            "allocationBasis": "open_tier_weight",
+            "adjustment": {
+              "volatilityTargetFactor": 1,
+              "marketCondition": "trending",
+              "marketMultiplier": 1.3,
+              "confidence": 0.8519466106487619,
+              "confidenceMultiplier": 1.2,
+              "combinedTargetMultiplier": 1.56
+            },
+            "tiers": [
+              {
+                "name": "tier1",
+                "targetProfitMove": 0.010920000000000001,
+                "baseTargetProfitMove": 0.007,
+                "exitFraction": 0.3
+              },
+              {
+                "name": "tier2",
+                "targetProfitMove": 0.015600000000000001,
+                "baseTargetProfitMove": 0.01,
+                "exitFraction": 0.3
+              },
+              {
+                "name": "tier3",
+                "targetProfitMove": 0.0234,
+                "baseTargetProfitMove": 0.015,
+                "exitFraction": 0.2
+              },
+              {
+                "name": "final",
+                "targetProfitMove": 0.03900000000000001,
+                "baseTargetProfitMove": 0.025,
+                "exitFraction": 0.19999999999999996
+              }
+            ]
+          }
+        },
+        "fees": {
+          "model": "per_share_minimum",
+          "makerFee": 0,
+          "takerFee": 0,
+          "slippage": 0.0005,
+          "totalRoundTrip": 0,
+          "safetyBuffer": 0,
+          "perShare": 0.005,
+          "minOrderFee": 0.75
+        },
+        "policyHash": "b92eb2930973cd4a26f3aa86b46a40c0d9cab59f507364988696def442ff9cea"
+      },
+      "riskGates": [],
+      "maxFavorableExcursionPercent": 1.3041871694428933,
+      "maxAdverseExcursionPercent": 0,
+      "mfePercent": 1.3041871694428933,
+      "maePercent": 0,
+      "isPartialClose": false,
+      "partialFraction": 0,
+      "balanceBefore": 9988.681167328925,
+      "balanceAfter": 10011.705777106206,
+      "reason": "",
+      "holdTimeMinutes": 30,
+      "entryCandle": null,
+      "exitCandle": null,
+      "signalDetails": null,
+      "symbol": "TSLA",
+      "brokerId": "alpaca",
+      "accountId": "backtest",
+      "accountIdSource": "backtest",
+      "assetClass": "stocks",
+      "executionMode": "backtest",
+      "timeframe": "15m",
+      "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+      "scopeKeyVersion": 2,
+      "scopeComplete": true,
+      "dayOfWeek": "Fri",
+      "hourET": 13,
+      "minuteET": 45,
+      "session": "midday",
+      "holdBucket": "short_swing",
+      "confidenceTier": "very_high",
+      "pnlPerShare": 0.12054769516901744,
+      "exitType": "take_profit",
+      "atrAtEntry": 0.1641383662690486,
+      "regimeAtEntry": "trending_up",
+      "rsiAtEntry": 66.57069649431415
+    },
+    {
+      "tradeNumber": 9,
+      "tradeId": "SIM_1796156371948_68kidj",
+      "entryTime": "2026-11-13T20:00:00.000Z",
+      "exitTime": "2026-11-13T20:30:00.000Z",
+      "direction": "long",
+      "positionEffect": "close_long",
+      "entryPrice": 10.759091587811849,
+      "exitPrice": 10.86668590202549,
+      "stopLoss": -1,
+      "takeProfit": 1,
+      "size": 2001.1910353330038,
+      "entryOrderQuantity": 186,
+      "entryOrderQuantityUnit": "shares",
+      "remainingOrderQuantityBeforeExit": 186,
+      "remainingOrderQuantityUnit": "shares",
+      "exitOrderQuantity": 186,
+      "exitOrderQuantityUnit": "shares",
+      "closedOrderQuantity": 186,
+      "quantityUnit": "shares",
+      "entryFeeQuantity": 186,
+      "exitFeeQuantity": 186,
+      "rawPnlDollars": 20.012542443737157,
+      "entryOrderFeeDollars": 0.93,
+      "entryFeeDollars": 0.93,
+      "exitFeeDollars": 0.93,
+      "feesDollars": 1.86,
+      "netPnlDollars": 18.152542443737158,
+      "netPnlPercent": 0.9070869358914815,
+      "strategyName": "EMASMACrossover",
+      "confidence": 72.82079721886053,
+      "exitReason": "take_profit",
+      "signalBreakdown": {
+        "winnerStrategy": "EMASMACrossover",
+        "timeframe": "15m",
+        "winnerConfidence": 0.7282079721886053,
+        "confluenceCount": 1,
+        "sizingMultiplier": 1,
+        "fanoutCount": 0,
+        "unavailableStrategies": [],
+        "signals": [
+          {
+            "name": "EMASMACrossover",
+            "direction": "buy",
+            "timeframe": "15m",
+            "confidence": 0.7282079721886053,
+            "reason": "EMA/SMA Crossover buy (1 fresh cross) + Fib 78.6% (near level)",
+            "decisionAttribution": {
+              "strategyName": "EMASMACrossover",
+              "baseConfidence": 0.6665519196234375,
+              "confidenceScale": "0..1",
+              "selectionScore": {
+                "scale": "nonnegative_selector",
+                "initial": 0.6665519196234375,
+                "final": 0.7282079721886053
+              },
+              "finalConfidence": 0.7282079721886053,
+              "publicConfidence": 0.7282079721886053,
+              "contributors": [
+                {
+                  "name": "strategy_signal",
+                  "type": "base",
+                  "confidence": 0.6665519196234375,
+                  "score": 0.6665519196234375
+                },
+                {
+                  "name": "exit_contract_confidence_gate",
+                  "type": "gate",
+                  "minConfidence": 0.4,
+                  "actualConfidence": 0.6665519196234375,
+                  "timeframe": "15m",
+                  "passed": true
+                },
+                {
+                  "name": "atr_pre_entry_filter",
+                  "type": "gate",
+                  "atrPercent": 1.597130195433059,
+                  "threshold": 0.1,
+                  "thresholdSource": "strategy",
+                  "timeframe": "15m",
+                  "passed": true
+                },
+                {
+                  "name": "regime_boost",
+                  "type": "multiplier",
+                  "regimeType": "trending",
+                  "rawRegime": "trending_up",
+                  "regimeConfidence": 0.9052631578947368,
+                  "positionMultiplier": 1,
+                  "configuredMultiplier": 1.15,
+                  "previousSelectionScore": 0.6665519196234375,
+                  "nextSelectionScore": 0.7665347075669531,
+                  "selectionMultiplier": 1.15
+                },
+                {
+                  "name": "volume_profile_boost",
+                  "type": "multiplier",
+                  "zone": "inValueArea",
+                  "currentPrice": 10.753714730446626,
+                  "poc": 10.846853713605476,
+                  "vah": 10.986592385592953,
+                  "val": 10.046532228586287,
+                  "configuredMultiplier": 0.95,
+                  "previousSelectionScore": 0.7665347075669531,
+                  "nextSelectionScore": 0.7282079721886053,
+                  "selectionMultiplier": 0.9499999999999998
+                }
+              ]
+            },
+            "signalBasis": "fresh_crossover",
+            "crossoverCount": 1
+          }
+        ]
+      },
+      "winnerDecisionAttribution": {
+        "strategyName": "EMASMACrossover",
+        "baseConfidence": 0.6665519196234375,
+        "confidenceScale": "0..1",
+        "selectionScore": {
+          "scale": "nonnegative_selector",
+          "initial": 0.6665519196234375,
+          "final": 0.7282079721886053
+        },
+        "finalConfidence": 0.7282079721886053,
+        "publicConfidence": 0.7282079721886053,
+        "contributors": [
+          {
+            "name": "strategy_signal",
+            "type": "base",
+            "confidence": 0.6665519196234375,
+            "score": 0.6665519196234375
+          },
+          {
+            "name": "exit_contract_confidence_gate",
+            "type": "gate",
+            "minConfidence": 0.4,
+            "actualConfidence": 0.6665519196234375,
+            "timeframe": "15m",
+            "passed": true
+          },
+          {
+            "name": "atr_pre_entry_filter",
+            "type": "gate",
+            "atrPercent": 1.597130195433059,
+            "threshold": 0.1,
+            "thresholdSource": "strategy",
+            "timeframe": "15m",
+            "passed": true
+          },
+          {
+            "name": "regime_boost",
+            "type": "multiplier",
+            "regimeType": "trending",
+            "rawRegime": "trending_up",
+            "regimeConfidence": 0.9052631578947368,
+            "positionMultiplier": 1,
+            "configuredMultiplier": 1.15,
+            "previousSelectionScore": 0.6665519196234375,
+            "nextSelectionScore": 0.7665347075669531,
+            "selectionMultiplier": 1.15
+          },
+          {
+            "name": "volume_profile_boost",
+            "type": "multiplier",
+            "zone": "inValueArea",
+            "currentPrice": 10.753714730446626,
+            "poc": 10.846853713605476,
+            "vah": 10.986592385592953,
+            "val": 10.046532228586287,
+            "configuredMultiplier": 0.95,
+            "previousSelectionScore": 0.7665347075669531,
+            "nextSelectionScore": 0.7282079721886053,
+            "selectionMultiplier": 0.9499999999999998
+          }
+        ]
+      },
+      "confidenceContributors": "strategy_signal|exit_contract_confidence_gate|atr_pre_entry_filter|regime_boost|volume_profile_boost",
+      "mtfConfluenceSnapshot": {
+        "available": false,
+        "source": "StrategyOrchestrator.mtfConfluence",
+        "entryDirection": "long",
+        "direction": "neutral",
+        "alignment": "unknown",
+        "score": 0,
+        "magnitude": 0,
+        "confidence": 0,
+        "readyTimeframes": [
+          "15m"
+        ],
+        "totalTimeframes": 7,
+        "shouldTrade": null,
+        "overallBias": "neutral"
+      },
+      "frozenExitPolicy": {
+        "version": 1,
+        "source": "PolicyBuilder.buildForTrade",
+        "strategyName": "EMASMACrossover",
+        "builtAtMs": 1796156371947,
+        "configuration": {
+          "fingerprint": "81a696376257fc74ec714b8d05dc7ae73797b2de9152dacc7b793c6895470200",
+          "role": "bot",
+          "settings": 24,
+          "internals": 15,
+          "settingsHash": "e7c751b9625e0064b10e1d678d12ee01ad333a1fb1890622e1da3d60c6aa2654",
+          "internalsHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf"
+        },
+        "contract": {
+          "strategyName": "EMASMACrossover",
+          "stopLossPercent": -1,
+          "stopType": "percent",
+          "atrStopMult": null,
+          "takeProfitPercent": 1,
+          "tpMode": "percent",
+          "tpAtrMultiple": null,
+          "trailingStopPercent": 0.8,
+          "trailingActivation": 1,
+          "trailType": "percent",
+          "trailAtrMult": null,
+          "trailChannelBars": null,
+          "maxHoldMode": "minutes",
+          "maxHoldTimeMinutes": 300,
+          "partialExit": {
+            "enabled": false,
+            "triggerR": 1,
+            "fraction": 0.5,
+            "remainderTrail": "atr"
+          },
+          "minConfidence": 0.4,
+          "atrMinPercent": 0.1,
+          "timeframe": "15m",
+          "useStructuralExits": false,
+          "invalidationConditions": [
+            "ema_cross_reversal"
+          ],
+          "donchianChannelUpper": null,
+          "donchianChannelLower": null,
+          "tsmLookback": null,
+          "tsmEntryTrailingReturn": null,
+          "validatedAt": "2026-03-20"
+        },
+        "mtfConfluenceSnapshot": {
+          "available": false,
+          "source": "StrategyOrchestrator.mtfConfluence",
+          "entryDirection": "long",
+          "direction": "neutral",
+          "alignment": "unknown",
+          "score": 0,
+          "magnitude": 0,
+          "confidence": 0,
+          "readyTimeframes": [
+            "15m"
+          ],
+          "totalTimeframes": 7,
+          "shouldTrade": null,
+          "overallBias": "neutral"
+        },
+        "profitManagement": {
+          "beScaleOut": {
+            "enabled": false,
+            "triggerType": "one_to_one_r",
+            "fixedPercentTrigger": 0.5,
+            "scaleOutFraction": 0.5
+          },
+          "breakEvenStop": {
+            "enabled": false,
+            "triggerPercent": 0.2
+          },
+          "trail": {
+            "enabled": true,
+            "minActivationPercent": 0.5,
+            "atrMultiplier": 2,
+            "trendWidenMultiplier": 1,
+            "structureTightenMultiplier": 1,
+            "structureDistanceThreshold": 1,
+            "profitRatchetThreshold": 3,
+            "profitRatchetRate": 0,
+            "profitRatchetFloor": 0.6,
+            "minTrailPercent": 0,
+            "maxTrailPercent": 100,
+            "feeBufferPercent": 0.65,
+            "roundNumberProximity": 0.5,
+            "roundNumberTighten": 0.7
+          },
+          "tieredExit": {
+            "enabled": false,
+            "enableMarketAdaptation": true,
+            "trendingTargetMultiplier": 1.3,
+            "rangingTargetMultiplier": 0.8,
+            "highConfidenceThreshold": 0.8,
+            "highConfidenceMultiplier": 1.2,
+            "lowConfidenceThreshold": 0.6,
+            "lowConfidenceMultiplier": 0.8,
+            "allocationBasis": "open_tier_weight",
+            "adjustment": {
+              "volatilityTargetFactor": 1,
+              "marketCondition": "trending",
+              "marketMultiplier": 1.3,
+              "confidence": 0.7282079721886053,
+              "confidenceMultiplier": 1,
+              "combinedTargetMultiplier": 1.3
+            },
+            "tiers": [
+              {
+                "name": "tier1",
+                "targetProfitMove": 0.0091,
+                "baseTargetProfitMove": 0.007,
+                "exitFraction": 0.3
+              },
+              {
+                "name": "tier2",
+                "targetProfitMove": 0.013000000000000001,
+                "baseTargetProfitMove": 0.01,
+                "exitFraction": 0.3
+              },
+              {
+                "name": "tier3",
+                "targetProfitMove": 0.0195,
+                "baseTargetProfitMove": 0.015,
+                "exitFraction": 0.2
+              },
+              {
+                "name": "final",
+                "targetProfitMove": 0.0325,
+                "baseTargetProfitMove": 0.025,
+                "exitFraction": 0.19999999999999996
+              }
+            ]
+          }
+        },
+        "fees": {
+          "model": "per_share_minimum",
+          "makerFee": 0,
+          "takerFee": 0,
+          "slippage": 0.0005,
+          "totalRoundTrip": 0,
+          "safetyBuffer": 0,
+          "perShare": 0.005,
+          "minOrderFee": 0.75
+        },
+        "policyHash": "b6b5db2432ef4050e6d07c47529085a4466b551a9d844ae0674fd0626b463759"
+      },
+      "riskGates": [],
+      "maxFavorableExcursionPercent": 1.0505568641425653,
+      "maxAdverseExcursionPercent": 0,
+      "mfePercent": 1.0505568641425653,
+      "maePercent": 0,
+      "isPartialClose": false,
+      "partialFraction": 0,
+      "balanceBefore": 10011.705777106206,
+      "balanceAfter": 10029.858319549943,
+      "reason": "",
+      "holdTimeMinutes": 30,
+      "entryCandle": null,
+      "exitCandle": null,
+      "signalDetails": null,
+      "symbol": "TSLA",
+      "brokerId": "alpaca",
+      "accountId": "backtest",
+      "accountIdSource": "backtest",
+      "assetClass": "stocks",
+      "executionMode": "backtest",
+      "timeframe": "15m",
+      "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+      "scopeKeyVersion": 2,
+      "scopeComplete": true,
+      "dayOfWeek": "Fri",
+      "hourET": 15,
+      "minuteET": 0,
+      "session": "afternoon",
+      "holdBucket": "short_swing",
+      "confidenceTier": "very_high",
+      "pnlPerShare": 0.09759431421364063,
+      "exitType": "take_profit",
+      "atrAtEntry": 0.17175082509069586,
+      "regimeAtEntry": "trending_up",
+      "rsiAtEntry": 80.31647440958214
+    },
+    {
+      "tradeNumber": 10,
+      "tradeId": "SIM_1796156372036_fobjrz",
+      "entryTime": "2026-11-16T15:00:00.000Z",
+      "exitTime": "2026-11-16T17:30:00.000Z",
+      "direction": "long",
+      "positionEffect": "close_long",
+      "entryPrice": 11.041926887511151,
+      "exitPrice": 10.883467977621994,
+      "stopLoss": -1,
+      "takeProfit": 1,
+      "size": 1998.5887666395183,
+      "entryOrderQuantity": 181,
+      "entryOrderQuantityUnit": "shares",
+      "remainingOrderQuantityBeforeExit": 181,
+      "remainingOrderQuantityUnit": "shares",
+      "exitOrderQuantity": 181,
+      "exitOrderQuantityUnit": "shares",
+      "closedOrderQuantity": 181,
+      "quantityUnit": "shares",
+      "entryFeeQuantity": 181,
+      "exitFeeQuantity": 181,
+      "rawPnlDollars": -28.68106268993748,
+      "entryOrderFeeDollars": 0.905,
+      "entryFeeDollars": 0.905,
+      "exitFeeDollars": 0.905,
+      "feesDollars": 1.81,
+      "netPnlDollars": -30.49106268993748,
+      "netPnlPercent": -1.5256296442217068,
+      "strategyName": "EMASMACrossover",
+      "confidence": 67.37149758456789,
+      "exitReason": "stop_loss",
+      "signalBreakdown": {
+        "winnerStrategy": "EMASMACrossover",
+        "timeframe": "15m",
+        "winnerConfidence": 0.673714975845679,
+        "confluenceCount": 1,
+        "sizingMultiplier": 1,
+        "fanoutCount": 0,
+        "unavailableStrategies": [],
+        "signals": [
+          {
+            "name": "EMASMACrossover",
+            "direction": "buy",
+            "timeframe": "15m",
+            "confidence": 0.673714975845679,
+            "reason": "EMA/SMA Crossover buy (1 fresh cross)",
+            "decisionAttribution": {
+              "strategyName": "EMASMACrossover",
+              "baseConfidence": 0.4881992578591877,
+              "confidenceScale": "0..1",
+              "selectionScore": {
+                "scale": "nonnegative_selector",
+                "initial": 0.4881992578591877,
+                "final": 0.673714975845679
+              },
+              "finalConfidence": 0.673714975845679,
+              "publicConfidence": 0.673714975845679,
+              "contributors": [
+                {
+                  "name": "strategy_signal",
+                  "type": "base",
+                  "confidence": 0.4881992578591877,
+                  "score": 0.4881992578591877
+                },
+                {
+                  "name": "exit_contract_confidence_gate",
+                  "type": "gate",
+                  "minConfidence": 0.4,
+                  "actualConfidence": 0.4881992578591877,
+                  "timeframe": "15m",
+                  "passed": true
+                },
+                {
+                  "name": "atr_pre_entry_filter",
+                  "type": "gate",
+                  "atrPercent": 1.5367266056811084,
+                  "threshold": 0.1,
+                  "thresholdSource": "strategy",
+                  "timeframe": "15m",
+                  "passed": true
+                },
+                {
+                  "name": "regime_boost",
+                  "type": "multiplier",
+                  "regimeType": "trending",
+                  "rawRegime": "trending_up",
+                  "regimeConfidence": 1,
+                  "positionMultiplier": 1,
+                  "configuredMultiplier": 1.15,
+                  "previousSelectionScore": 0.4881992578591877,
+                  "nextSelectionScore": 0.5614291465380659,
+                  "selectionMultiplier": 1.15
+                },
+                {
+                  "name": "volume_profile_boost",
+                  "type": "multiplier",
+                  "zone": "aboveVAH",
+                  "currentPrice": 11.036408683169567,
+                  "poc": 9.98301465041016,
+                  "vah": 10.732522072888449,
+                  "val": 9.817868947152233,
+                  "configuredMultiplier": 1.2,
+                  "previousSelectionScore": 0.5614291465380659,
+                  "nextSelectionScore": 0.673714975845679,
+                  "selectionMultiplier": 1.2
+                }
+              ]
+            },
+            "signalBasis": "fresh_crossover",
+            "crossoverCount": 1
+          }
+        ]
+      },
+      "winnerDecisionAttribution": {
+        "strategyName": "EMASMACrossover",
+        "baseConfidence": 0.4881992578591877,
+        "confidenceScale": "0..1",
+        "selectionScore": {
+          "scale": "nonnegative_selector",
+          "initial": 0.4881992578591877,
+          "final": 0.673714975845679
+        },
+        "finalConfidence": 0.673714975845679,
+        "publicConfidence": 0.673714975845679,
+        "contributors": [
+          {
+            "name": "strategy_signal",
+            "type": "base",
+            "confidence": 0.4881992578591877,
+            "score": 0.4881992578591877
+          },
+          {
+            "name": "exit_contract_confidence_gate",
+            "type": "gate",
+            "minConfidence": 0.4,
+            "actualConfidence": 0.4881992578591877,
+            "timeframe": "15m",
+            "passed": true
+          },
+          {
+            "name": "atr_pre_entry_filter",
+            "type": "gate",
+            "atrPercent": 1.5367266056811084,
+            "threshold": 0.1,
+            "thresholdSource": "strategy",
+            "timeframe": "15m",
+            "passed": true
+          },
+          {
+            "name": "regime_boost",
+            "type": "multiplier",
+            "regimeType": "trending",
+            "rawRegime": "trending_up",
+            "regimeConfidence": 1,
+            "positionMultiplier": 1,
+            "configuredMultiplier": 1.15,
+            "previousSelectionScore": 0.4881992578591877,
+            "nextSelectionScore": 0.5614291465380659,
+            "selectionMultiplier": 1.15
+          },
+          {
+            "name": "volume_profile_boost",
+            "type": "multiplier",
+            "zone": "aboveVAH",
+            "currentPrice": 11.036408683169567,
+            "poc": 9.98301465041016,
+            "vah": 10.732522072888449,
+            "val": 9.817868947152233,
+            "configuredMultiplier": 1.2,
+            "previousSelectionScore": 0.5614291465380659,
+            "nextSelectionScore": 0.673714975845679,
+            "selectionMultiplier": 1.2
+          }
+        ]
+      },
+      "confidenceContributors": "strategy_signal|exit_contract_confidence_gate|atr_pre_entry_filter|regime_boost|volume_profile_boost",
+      "mtfConfluenceSnapshot": {
+        "available": false,
+        "source": "StrategyOrchestrator.mtfConfluence",
+        "entryDirection": "long",
+        "direction": "neutral",
+        "alignment": "unknown",
+        "score": 0,
+        "magnitude": 0,
+        "confidence": 0,
+        "readyTimeframes": [
+          "15m"
+        ],
+        "totalTimeframes": 7,
+        "shouldTrade": null,
+        "overallBias": "neutral"
+      },
+      "frozenExitPolicy": {
+        "version": 1,
+        "source": "PolicyBuilder.buildForTrade",
+        "strategyName": "EMASMACrossover",
+        "builtAtMs": 1796156372035,
+        "configuration": {
+          "fingerprint": "81a696376257fc74ec714b8d05dc7ae73797b2de9152dacc7b793c6895470200",
+          "role": "bot",
+          "settings": 24,
+          "internals": 15,
+          "settingsHash": "e7c751b9625e0064b10e1d678d12ee01ad333a1fb1890622e1da3d60c6aa2654",
+          "internalsHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf"
+        },
+        "contract": {
+          "strategyName": "EMASMACrossover",
+          "stopLossPercent": -1,
+          "stopType": "percent",
+          "atrStopMult": null,
+          "takeProfitPercent": 1,
+          "tpMode": "percent",
+          "tpAtrMultiple": null,
+          "trailingStopPercent": 0.8,
+          "trailingActivation": 1,
+          "trailType": "percent",
+          "trailAtrMult": null,
+          "trailChannelBars": null,
+          "maxHoldMode": "minutes",
+          "maxHoldTimeMinutes": 300,
+          "partialExit": {
+            "enabled": false,
+            "triggerR": 1,
+            "fraction": 0.5,
+            "remainderTrail": "atr"
+          },
+          "minConfidence": 0.4,
+          "atrMinPercent": 0.1,
+          "timeframe": "15m",
+          "useStructuralExits": false,
+          "invalidationConditions": [
+            "ema_cross_reversal"
+          ],
+          "donchianChannelUpper": null,
+          "donchianChannelLower": null,
+          "tsmLookback": null,
+          "tsmEntryTrailingReturn": null,
+          "validatedAt": "2026-03-20"
+        },
+        "mtfConfluenceSnapshot": {
+          "available": false,
+          "source": "StrategyOrchestrator.mtfConfluence",
+          "entryDirection": "long",
+          "direction": "neutral",
+          "alignment": "unknown",
+          "score": 0,
+          "magnitude": 0,
+          "confidence": 0,
+          "readyTimeframes": [
+            "15m"
+          ],
+          "totalTimeframes": 7,
+          "shouldTrade": null,
+          "overallBias": "neutral"
+        },
+        "profitManagement": {
+          "beScaleOut": {
+            "enabled": false,
+            "triggerType": "one_to_one_r",
+            "fixedPercentTrigger": 0.5,
+            "scaleOutFraction": 0.5
+          },
+          "breakEvenStop": {
+            "enabled": false,
+            "triggerPercent": 0.2
+          },
+          "trail": {
+            "enabled": true,
+            "minActivationPercent": 0.5,
+            "atrMultiplier": 2,
+            "trendWidenMultiplier": 1,
+            "structureTightenMultiplier": 1,
+            "structureDistanceThreshold": 1,
+            "profitRatchetThreshold": 3,
+            "profitRatchetRate": 0,
+            "profitRatchetFloor": 0.6,
+            "minTrailPercent": 0,
+            "maxTrailPercent": 100,
+            "feeBufferPercent": 0.65,
+            "roundNumberProximity": 0.5,
+            "roundNumberTighten": 0.7
+          },
+          "tieredExit": {
+            "enabled": false,
+            "enableMarketAdaptation": true,
+            "trendingTargetMultiplier": 1.3,
+            "rangingTargetMultiplier": 0.8,
+            "highConfidenceThreshold": 0.8,
+            "highConfidenceMultiplier": 1.2,
+            "lowConfidenceThreshold": 0.6,
+            "lowConfidenceMultiplier": 0.8,
+            "allocationBasis": "open_tier_weight",
+            "adjustment": {
+              "volatilityTargetFactor": 1,
+              "marketCondition": "trending",
+              "marketMultiplier": 1.3,
+              "confidence": 0.6737149758456789,
+              "confidenceMultiplier": 1,
+              "combinedTargetMultiplier": 1.3
+            },
+            "tiers": [
+              {
+                "name": "tier1",
+                "targetProfitMove": 0.0091,
+                "baseTargetProfitMove": 0.007,
+                "exitFraction": 0.3
+              },
+              {
+                "name": "tier2",
+                "targetProfitMove": 0.013000000000000001,
+                "baseTargetProfitMove": 0.01,
+                "exitFraction": 0.3
+              },
+              {
+                "name": "tier3",
+                "targetProfitMove": 0.0195,
+                "baseTargetProfitMove": 0.015,
+                "exitFraction": 0.2
+              },
+              {
+                "name": "final",
+                "targetProfitMove": 0.0325,
+                "baseTargetProfitMove": 0.025,
+                "exitFraction": 0.19999999999999996
+              }
+            ]
+          }
+        },
+        "fees": {
+          "model": "per_share_minimum",
+          "makerFee": 0,
+          "takerFee": 0,
+          "slippage": 0.0005,
+          "totalRoundTrip": 0,
+          "safetyBuffer": 0,
+          "perShare": 0.005,
+          "minOrderFee": 0.75
+        },
+        "policyHash": "8e9f25aad61cee7cd2040ec47f48bfd2e6a64f03c4366ee3d1adfc427501d6a1"
+      },
+      "riskGates": [],
+      "maxFavorableExcursionPercent": 0.32625316138066346,
+      "maxAdverseExcursionPercent": -1.3857586201309078,
+      "mfePercent": 0.32625316138066346,
+      "maePercent": -1.3857586201309078,
+      "isPartialClose": false,
+      "partialFraction": 0,
+      "balanceBefore": 10029.858319549943,
+      "balanceAfter": 9999.367256860005,
+      "reason": "",
+      "holdTimeMinutes": 150,
+      "entryCandle": null,
+      "exitCandle": null,
+      "signalDetails": null,
+      "symbol": "TSLA",
+      "brokerId": "alpaca",
+      "accountId": "backtest",
+      "accountIdSource": "backtest",
+      "assetClass": "stocks",
+      "executionMode": "backtest",
+      "timeframe": "15m",
+      "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+      "scopeKeyVersion": 2,
+      "scopeComplete": true,
+      "dayOfWeek": "Mon",
+      "hourET": 10,
+      "minuteET": 0,
+      "session": "morning_open",
+      "holdBucket": "swing",
+      "confidenceTier": "very_high",
+      "pnlPerShare": -0.16845890988915735,
+      "exitType": "stop_loss",
+      "atrAtEntry": 0.1695994285459668,
+      "regimeAtEntry": "trending_up",
+      "rsiAtEntry": 86.8345594772465
+    },
+    {
+      "tradeNumber": 11,
+      "tradeId": "SIM_1796156372203_kcskwe",
+      "entryTime": "2026-11-16T18:45:00.000Z",
+      "exitTime": "2026-11-16T19:15:00.000Z",
+      "direction": "short",
+      "positionEffect": "close_short",
+      "entryPrice": 10.57832630390123,
+      "exitPrice": 10.456013431256691,
+      "stopLoss": -1,
+      "takeProfit": 1,
+      "size": 1988.7253451334313,
+      "entryOrderQuantity": 188,
+      "entryOrderQuantityUnit": "shares",
+      "remainingOrderQuantityBeforeExit": 188,
+      "remainingOrderQuantityUnit": "shares",
+      "exitOrderQuantity": 188,
+      "exitOrderQuantityUnit": "shares",
+      "closedOrderQuantity": 188,
+      "quantityUnit": "shares",
+      "entryFeeQuantity": 188,
+      "exitFeeQuantity": 188,
+      "rawPnlDollars": 22.994820057173303,
+      "entryOrderFeeDollars": 0.9400000000000001,
+      "entryFeeDollars": 0.94,
+      "exitFeeDollars": 0.9400000000000001,
+      "feesDollars": 1.88,
+      "netPnlDollars": 21.114820057173304,
+      "netPnlPercent": 1.0617263016656846,
+      "strategyName": "EMASMACrossover",
+      "confidence": 74.70842965276015,
+      "exitReason": "take_profit",
+      "signalBreakdown": {
+        "winnerStrategy": "EMASMACrossover",
+        "timeframe": "15m",
+        "winnerConfidence": 0.7470842965276014,
+        "confluenceCount": 1,
+        "sizingMultiplier": 1,
+        "fanoutCount": 0,
+        "unavailableStrategies": [],
+        "signals": [
+          {
+            "name": "EMASMACrossover",
+            "direction": "sell",
+            "timeframe": "15m",
+            "confidence": 0.7470842965276014,
+            "reason": "EMA/SMA Crossover sell (1 fresh cross) + Fib 61.8% (GOLDEN ZONE)",
+            "decisionAttribution": {
+              "strategyName": "EMASMACrossover",
+              "baseConfidence": 0.6838300197048984,
+              "confidenceScale": "0..1",
+              "selectionScore": {
+                "scale": "nonnegative_selector",
+                "initial": 0.6838300197048984,
+                "final": 0.7470842965276014
+              },
+              "finalConfidence": 0.7470842965276014,
+              "publicConfidence": 0.7470842965276014,
+              "contributors": [
+                {
+                  "name": "strategy_signal",
+                  "type": "base",
+                  "confidence": 0.6838300197048984,
+                  "score": 0.6838300197048984
+                },
+                {
+                  "name": "exit_contract_confidence_gate",
+                  "type": "gate",
+                  "minConfidence": 0.4,
+                  "actualConfidence": 0.6838300197048984,
+                  "timeframe": "15m",
+                  "passed": true
+                },
+                {
+                  "name": "atr_pre_entry_filter",
+                  "type": "gate",
+                  "atrPercent": 1.5555662817901077,
+                  "threshold": 0.1,
+                  "thresholdSource": "strategy",
+                  "timeframe": "15m",
+                  "passed": true
+                },
+                {
+                  "name": "regime_boost",
+                  "type": "multiplier",
+                  "regimeType": "trending",
+                  "rawRegime": "trending_down",
+                  "regimeConfidence": 0.6866396761133603,
+                  "positionMultiplier": 1,
+                  "configuredMultiplier": 1.15,
+                  "previousSelectionScore": 0.6838300197048984,
+                  "nextSelectionScore": 0.7864045226606331,
+                  "selectionMultiplier": 1.15
+                },
+                {
+                  "name": "volume_profile_boost",
+                  "type": "multiplier",
+                  "zone": "inValueArea",
+                  "currentPrice": 10.583618112957708,
+                  "poc": 9.945271447609528,
+                  "vah": 10.83635426260051,
+                  "val": 9.794472817380285,
+                  "configuredMultiplier": 0.95,
+                  "previousSelectionScore": 0.7864045226606331,
+                  "nextSelectionScore": 0.7470842965276014,
+                  "selectionMultiplier": 0.95
+                }
+              ]
+            },
+            "signalBasis": "fresh_crossover",
+            "crossoverCount": 1
+          }
+        ]
+      },
+      "winnerDecisionAttribution": {
+        "strategyName": "EMASMACrossover",
+        "baseConfidence": 0.6838300197048984,
+        "confidenceScale": "0..1",
+        "selectionScore": {
+          "scale": "nonnegative_selector",
+          "initial": 0.6838300197048984,
+          "final": 0.7470842965276014
+        },
+        "finalConfidence": 0.7470842965276014,
+        "publicConfidence": 0.7470842965276014,
+        "contributors": [
+          {
+            "name": "strategy_signal",
+            "type": "base",
+            "confidence": 0.6838300197048984,
+            "score": 0.6838300197048984
+          },
+          {
+            "name": "exit_contract_confidence_gate",
+            "type": "gate",
+            "minConfidence": 0.4,
+            "actualConfidence": 0.6838300197048984,
+            "timeframe": "15m",
+            "passed": true
+          },
+          {
+            "name": "atr_pre_entry_filter",
+            "type": "gate",
+            "atrPercent": 1.5555662817901077,
+            "threshold": 0.1,
+            "thresholdSource": "strategy",
+            "timeframe": "15m",
+            "passed": true
+          },
+          {
+            "name": "regime_boost",
+            "type": "multiplier",
+            "regimeType": "trending",
+            "rawRegime": "trending_down",
+            "regimeConfidence": 0.6866396761133603,
+            "positionMultiplier": 1,
+            "configuredMultiplier": 1.15,
+            "previousSelectionScore": 0.6838300197048984,
+            "nextSelectionScore": 0.7864045226606331,
+            "selectionMultiplier": 1.15
+          },
+          {
+            "name": "volume_profile_boost",
+            "type": "multiplier",
+            "zone": "inValueArea",
+            "currentPrice": 10.583618112957708,
+            "poc": 9.945271447609528,
+            "vah": 10.83635426260051,
+            "val": 9.794472817380285,
+            "configuredMultiplier": 0.95,
+            "previousSelectionScore": 0.7864045226606331,
+            "nextSelectionScore": 0.7470842965276014,
+            "selectionMultiplier": 0.95
+          }
+        ]
+      },
+      "confidenceContributors": "strategy_signal|exit_contract_confidence_gate|atr_pre_entry_filter|regime_boost|volume_profile_boost",
+      "mtfConfluenceSnapshot": {
+        "available": false,
+        "source": "StrategyOrchestrator.mtfConfluence",
+        "entryDirection": "short",
+        "direction": "neutral",
+        "alignment": "unknown",
+        "score": 0,
+        "magnitude": 0,
+        "confidence": 0,
+        "readyTimeframes": [
+          "15m"
+        ],
+        "totalTimeframes": 7,
+        "shouldTrade": null,
+        "overallBias": "neutral"
+      },
+      "frozenExitPolicy": {
+        "version": 1,
+        "source": "PolicyBuilder.buildForTrade",
+        "strategyName": "EMASMACrossover",
+        "builtAtMs": 1796156372202,
+        "configuration": {
+          "fingerprint": "81a696376257fc74ec714b8d05dc7ae73797b2de9152dacc7b793c6895470200",
+          "role": "bot",
+          "settings": 24,
+          "internals": 15,
+          "settingsHash": "e7c751b9625e0064b10e1d678d12ee01ad333a1fb1890622e1da3d60c6aa2654",
+          "internalsHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf"
+        },
+        "contract": {
+          "strategyName": "EMASMACrossover",
+          "stopLossPercent": -1,
+          "stopType": "percent",
+          "atrStopMult": null,
+          "takeProfitPercent": 1,
+          "tpMode": "percent",
+          "tpAtrMultiple": null,
+          "trailingStopPercent": 0.8,
+          "trailingActivation": 1,
+          "trailType": "percent",
+          "trailAtrMult": null,
+          "trailChannelBars": null,
+          "maxHoldMode": "minutes",
+          "maxHoldTimeMinutes": 300,
+          "partialExit": {
+            "enabled": false,
+            "triggerR": 1,
+            "fraction": 0.5,
+            "remainderTrail": "atr"
+          },
+          "minConfidence": 0.4,
+          "atrMinPercent": 0.1,
+          "timeframe": "15m",
+          "useStructuralExits": false,
+          "invalidationConditions": [
+            "ema_cross_reversal"
+          ],
+          "donchianChannelUpper": null,
+          "donchianChannelLower": null,
+          "tsmLookback": null,
+          "tsmEntryTrailingReturn": null,
+          "validatedAt": "2026-03-20"
+        },
+        "mtfConfluenceSnapshot": {
+          "available": false,
+          "source": "StrategyOrchestrator.mtfConfluence",
+          "entryDirection": "short",
+          "direction": "neutral",
+          "alignment": "unknown",
+          "score": 0,
+          "magnitude": 0,
+          "confidence": 0,
+          "readyTimeframes": [
+            "15m"
+          ],
+          "totalTimeframes": 7,
+          "shouldTrade": null,
+          "overallBias": "neutral"
+        },
+        "profitManagement": {
+          "beScaleOut": {
+            "enabled": false,
+            "triggerType": "one_to_one_r",
+            "fixedPercentTrigger": 0.5,
+            "scaleOutFraction": 0.5
+          },
+          "breakEvenStop": {
+            "enabled": false,
+            "triggerPercent": 0.2
+          },
+          "trail": {
+            "enabled": true,
+            "minActivationPercent": 0.5,
+            "atrMultiplier": 2,
+            "trendWidenMultiplier": 1,
+            "structureTightenMultiplier": 1,
+            "structureDistanceThreshold": 1,
+            "profitRatchetThreshold": 3,
+            "profitRatchetRate": 0,
+            "profitRatchetFloor": 0.6,
+            "minTrailPercent": 0,
+            "maxTrailPercent": 100,
+            "feeBufferPercent": 0.65,
+            "roundNumberProximity": 0.5,
+            "roundNumberTighten": 0.7
+          },
+          "tieredExit": {
+            "enabled": false,
+            "enableMarketAdaptation": true,
+            "trendingTargetMultiplier": 1.3,
+            "rangingTargetMultiplier": 0.8,
+            "highConfidenceThreshold": 0.8,
+            "highConfidenceMultiplier": 1.2,
+            "lowConfidenceThreshold": 0.6,
+            "lowConfidenceMultiplier": 0.8,
+            "allocationBasis": "open_tier_weight",
+            "adjustment": {
+              "volatilityTargetFactor": 1,
+              "marketCondition": "trending",
+              "marketMultiplier": 1.3,
+              "confidence": 0.7470842965276014,
+              "confidenceMultiplier": 1,
+              "combinedTargetMultiplier": 1.3
+            },
+            "tiers": [
+              {
+                "name": "tier1",
+                "targetProfitMove": 0.0091,
+                "baseTargetProfitMove": 0.007,
+                "exitFraction": 0.3
+              },
+              {
+                "name": "tier2",
+                "targetProfitMove": 0.013000000000000001,
+                "baseTargetProfitMove": 0.01,
+                "exitFraction": 0.3
+              },
+              {
+                "name": "tier3",
+                "targetProfitMove": 0.0195,
+                "baseTargetProfitMove": 0.015,
+                "exitFraction": 0.2
+              },
+              {
+                "name": "final",
+                "targetProfitMove": 0.0325,
+                "baseTargetProfitMove": 0.025,
+                "exitFraction": 0.19999999999999996
+              }
+            ]
+          }
+        },
+        "fees": {
+          "model": "per_share_minimum",
+          "makerFee": 0,
+          "takerFee": 0,
+          "slippage": 0.0005,
+          "totalRoundTrip": 0,
+          "safetyBuffer": 0,
+          "perShare": 0.005,
+          "minOrderFee": 0.75
+        },
+        "policyHash": "51bcc8c9c0a41be099b0c781c5d93d02a8a74459ffb6f7583dc561d7382b9570"
+      },
+      "riskGates": [],
+      "maxFavorableExcursionPercent": 1.205656386456158,
+      "maxAdverseExcursionPercent": 0,
+      "mfePercent": 1.205656386456158,
+      "maePercent": 0,
+      "isPartialClose": false,
+      "partialFraction": 0,
+      "balanceBefore": 9999.367256860005,
+      "balanceAfter": 10020.482076917178,
+      "reason": "",
+      "holdTimeMinutes": 30,
+      "entryCandle": null,
+      "exitCandle": null,
+      "signalDetails": null,
+      "symbol": "TSLA",
+      "brokerId": "alpaca",
+      "accountId": "backtest",
+      "accountIdSource": "backtest",
+      "assetClass": "stocks",
+      "executionMode": "backtest",
+      "timeframe": "15m",
+      "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+      "scopeKeyVersion": 2,
+      "scopeComplete": true,
+      "dayOfWeek": "Mon",
+      "hourET": 13,
+      "minuteET": 45,
+      "session": "midday",
+      "holdBucket": "short_swing",
+      "confidenceTier": "very_high",
+      "pnlPerShare": 0.11231287264453885,
+      "exitType": "take_profit",
+      "atrAtEntry": 0.16463519475860058,
+      "regimeAtEntry": "trending_down",
+      "rsiAtEntry": 34.21341468029715
+    },
+    {
+      "tradeNumber": 12,
+      "tradeId": "SIM_1796156372281_t4mtt5",
+      "entryTime": "2026-11-16T20:15:00.000Z",
+      "exitTime": "2026-11-16T21:00:00.000Z",
+      "direction": "short",
+      "positionEffect": "close_short",
+      "entryPrice": 10.207746878149877,
+      "exitPrice": 10.093250594263413,
+      "stopLoss": -1,
+      "takeProfit": 1,
+      "size": 2000.7183881173758,
+      "entryOrderQuantity": 196,
+      "entryOrderQuantityUnit": "shares",
+      "remainingOrderQuantityBeforeExit": 196,
+      "remainingOrderQuantityUnit": "shares",
+      "exitOrderQuantity": 196,
+      "exitOrderQuantityUnit": "shares",
+      "closedOrderQuantity": 196,
+      "quantityUnit": "shares",
+      "entryFeeQuantity": 196,
+      "exitFeeQuantity": 196,
+      "rawPnlDollars": 22.441271641746866,
+      "entryOrderFeeDollars": 0.98,
+      "entryFeeDollars": 0.9799999999999999,
+      "exitFeeDollars": 0.98,
+      "feesDollars": 1.96,
+      "netPnlDollars": 20.481271641746865,
+      "netPnlPercent": 1.0236958766105615,
+      "strategyName": "EMASMACrossover",
+      "confidence": 61.601313576033355,
+      "exitReason": "take_profit",
+      "signalBreakdown": {
+        "winnerStrategy": "EMASMACrossover",
+        "timeframe": "15m",
+        "winnerConfidence": 0.6160131357603336,
+        "confluenceCount": 1,
+        "sizingMultiplier": 1,
+        "fanoutCount": 0,
+        "unavailableStrategies": [],
+        "signals": [
+          {
+            "name": "EMASMACrossover",
+            "direction": "sell",
+            "timeframe": "15m",
+            "confidence": 0.6160131357603336,
+            "reason": "EMA/SMA Crossover sell (1 fresh cross)",
+            "decisionAttribution": {
+              "strategyName": "EMASMACrossover",
+              "baseConfidence": 0.56385641717193,
+              "confidenceScale": "0..1",
+              "selectionScore": {
+                "scale": "nonnegative_selector",
+                "initial": 0.56385641717193,
+                "final": 0.6160131357603336
+              },
+              "finalConfidence": 0.6160131357603336,
+              "publicConfidence": 0.6160131357603336,
+              "contributors": [
+                {
+                  "name": "strategy_signal",
+                  "type": "base",
+                  "confidence": 0.56385641717193,
+                  "score": 0.56385641717193
+                },
+                {
+                  "name": "exit_contract_confidence_gate",
+                  "type": "gate",
+                  "minConfidence": 0.4,
+                  "actualConfidence": 0.56385641717193,
+                  "timeframe": "15m",
+                  "passed": true
+                },
+                {
+                  "name": "atr_pre_entry_filter",
+                  "type": "gate",
+                  "atrPercent": 1.6703140072129357,
+                  "threshold": 0.1,
+                  "thresholdSource": "strategy",
+                  "timeframe": "15m",
+                  "passed": true
+                },
+                {
+                  "name": "regime_boost",
+                  "type": "multiplier",
+                  "regimeType": "trending",
+                  "rawRegime": "trending_down",
+                  "regimeConfidence": 0.968421052631579,
+                  "positionMultiplier": 1,
+                  "configuredMultiplier": 1.15,
+                  "previousSelectionScore": 0.56385641717193,
+                  "nextSelectionScore": 0.6484348797477195,
+                  "selectionMultiplier": 1.15
+                },
+                {
+                  "name": "volume_profile_boost",
+                  "type": "multiplier",
+                  "zone": "inValueArea",
+                  "currentPrice": 10.212853304802277,
+                  "poc": 10.987152892829755,
+                  "vah": 11.110533590290045,
+                  "val": 10.123488010607726,
+                  "configuredMultiplier": 0.95,
+                  "previousSelectionScore": 0.6484348797477195,
+                  "nextSelectionScore": 0.6160131357603336,
+                  "selectionMultiplier": 0.9500000000000001
+                }
+              ]
+            },
+            "signalBasis": "fresh_crossover",
+            "crossoverCount": 1
+          }
+        ]
+      },
+      "winnerDecisionAttribution": {
+        "strategyName": "EMASMACrossover",
+        "baseConfidence": 0.56385641717193,
+        "confidenceScale": "0..1",
+        "selectionScore": {
+          "scale": "nonnegative_selector",
+          "initial": 0.56385641717193,
+          "final": 0.6160131357603336
+        },
+        "finalConfidence": 0.6160131357603336,
+        "publicConfidence": 0.6160131357603336,
+        "contributors": [
+          {
+            "name": "strategy_signal",
+            "type": "base",
+            "confidence": 0.56385641717193,
+            "score": 0.56385641717193
+          },
+          {
+            "name": "exit_contract_confidence_gate",
+            "type": "gate",
+            "minConfidence": 0.4,
+            "actualConfidence": 0.56385641717193,
+            "timeframe": "15m",
+            "passed": true
+          },
+          {
+            "name": "atr_pre_entry_filter",
+            "type": "gate",
+            "atrPercent": 1.6703140072129357,
+            "threshold": 0.1,
+            "thresholdSource": "strategy",
+            "timeframe": "15m",
+            "passed": true
+          },
+          {
+            "name": "regime_boost",
+            "type": "multiplier",
+            "regimeType": "trending",
+            "rawRegime": "trending_down",
+            "regimeConfidence": 0.968421052631579,
+            "positionMultiplier": 1,
+            "configuredMultiplier": 1.15,
+            "previousSelectionScore": 0.56385641717193,
+            "nextSelectionScore": 0.6484348797477195,
+            "selectionMultiplier": 1.15
+          },
+          {
+            "name": "volume_profile_boost",
+            "type": "multiplier",
+            "zone": "inValueArea",
+            "currentPrice": 10.212853304802277,
+            "poc": 10.987152892829755,
+            "vah": 11.110533590290045,
+            "val": 10.123488010607726,
+            "configuredMultiplier": 0.95,
+            "previousSelectionScore": 0.6484348797477195,
+            "nextSelectionScore": 0.6160131357603336,
+            "selectionMultiplier": 0.9500000000000001
+          }
+        ]
+      },
+      "confidenceContributors": "strategy_signal|exit_contract_confidence_gate|atr_pre_entry_filter|regime_boost|volume_profile_boost",
+      "mtfConfluenceSnapshot": {
+        "available": false,
+        "source": "StrategyOrchestrator.mtfConfluence",
+        "entryDirection": "short",
+        "direction": "neutral",
+        "alignment": "unknown",
+        "score": 0,
+        "magnitude": 0,
+        "confidence": 0,
+        "readyTimeframes": [
+          "15m"
+        ],
+        "totalTimeframes": 7,
+        "shouldTrade": null,
+        "overallBias": "neutral"
+      },
+      "frozenExitPolicy": {
+        "version": 1,
+        "source": "PolicyBuilder.buildForTrade",
+        "strategyName": "EMASMACrossover",
+        "builtAtMs": 1796156372280,
+        "configuration": {
+          "fingerprint": "81a696376257fc74ec714b8d05dc7ae73797b2de9152dacc7b793c6895470200",
+          "role": "bot",
+          "settings": 24,
+          "internals": 15,
+          "settingsHash": "e7c751b9625e0064b10e1d678d12ee01ad333a1fb1890622e1da3d60c6aa2654",
+          "internalsHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf"
+        },
+        "contract": {
+          "strategyName": "EMASMACrossover",
+          "stopLossPercent": -1,
+          "stopType": "percent",
+          "atrStopMult": null,
+          "takeProfitPercent": 1,
+          "tpMode": "percent",
+          "tpAtrMultiple": null,
+          "trailingStopPercent": 0.8,
+          "trailingActivation": 1,
+          "trailType": "percent",
+          "trailAtrMult": null,
+          "trailChannelBars": null,
+          "maxHoldMode": "minutes",
+          "maxHoldTimeMinutes": 300,
+          "partialExit": {
+            "enabled": false,
+            "triggerR": 1,
+            "fraction": 0.5,
+            "remainderTrail": "atr"
+          },
+          "minConfidence": 0.4,
+          "atrMinPercent": 0.1,
+          "timeframe": "15m",
+          "useStructuralExits": false,
+          "invalidationConditions": [
+            "ema_cross_reversal"
+          ],
+          "donchianChannelUpper": null,
+          "donchianChannelLower": null,
+          "tsmLookback": null,
+          "tsmEntryTrailingReturn": null,
+          "validatedAt": "2026-03-20"
+        },
+        "mtfConfluenceSnapshot": {
+          "available": false,
+          "source": "StrategyOrchestrator.mtfConfluence",
+          "entryDirection": "short",
+          "direction": "neutral",
+          "alignment": "unknown",
+          "score": 0,
+          "magnitude": 0,
+          "confidence": 0,
+          "readyTimeframes": [
+            "15m"
+          ],
+          "totalTimeframes": 7,
+          "shouldTrade": null,
+          "overallBias": "neutral"
+        },
+        "profitManagement": {
+          "beScaleOut": {
+            "enabled": false,
+            "triggerType": "one_to_one_r",
+            "fixedPercentTrigger": 0.5,
+            "scaleOutFraction": 0.5
+          },
+          "breakEvenStop": {
+            "enabled": false,
+            "triggerPercent": 0.2
+          },
+          "trail": {
+            "enabled": true,
+            "minActivationPercent": 0.5,
+            "atrMultiplier": 2,
+            "trendWidenMultiplier": 1,
+            "structureTightenMultiplier": 1,
+            "structureDistanceThreshold": 1,
+            "profitRatchetThreshold": 3,
+            "profitRatchetRate": 0,
+            "profitRatchetFloor": 0.6,
+            "minTrailPercent": 0,
+            "maxTrailPercent": 100,
+            "feeBufferPercent": 0.65,
+            "roundNumberProximity": 0.5,
+            "roundNumberTighten": 0.7
+          },
+          "tieredExit": {
+            "enabled": false,
+            "enableMarketAdaptation": true,
+            "trendingTargetMultiplier": 1.3,
+            "rangingTargetMultiplier": 0.8,
+            "highConfidenceThreshold": 0.8,
+            "highConfidenceMultiplier": 1.2,
+            "lowConfidenceThreshold": 0.6,
+            "lowConfidenceMultiplier": 0.8,
+            "allocationBasis": "open_tier_weight",
+            "adjustment": {
+              "volatilityTargetFactor": 1,
+              "marketCondition": "trending",
+              "marketMultiplier": 1.3,
+              "confidence": 0.6160131357603336,
+              "confidenceMultiplier": 1,
+              "combinedTargetMultiplier": 1.3
+            },
+            "tiers": [
+              {
+                "name": "tier1",
+                "targetProfitMove": 0.0091,
+                "baseTargetProfitMove": 0.007,
+                "exitFraction": 0.3
+              },
+              {
+                "name": "tier2",
+                "targetProfitMove": 0.013000000000000001,
+                "baseTargetProfitMove": 0.01,
+                "exitFraction": 0.3
+              },
+              {
+                "name": "tier3",
+                "targetProfitMove": 0.0195,
+                "baseTargetProfitMove": 0.015,
+                "exitFraction": 0.2
+              },
+              {
+                "name": "final",
+                "targetProfitMove": 0.0325,
+                "baseTargetProfitMove": 0.025,
+                "exitFraction": 0.19999999999999996
+              }
+            ]
+          }
+        },
+        "fees": {
+          "model": "per_share_minimum",
+          "makerFee": 0,
+          "takerFee": 0,
+          "slippage": 0.0005,
+          "totalRoundTrip": 0,
+          "safetyBuffer": 0,
+          "perShare": 0.005,
+          "minOrderFee": 0.75
+        },
+        "policyHash": "fc0d161ed109818aa5be78fb7ae6bccce8bea1c553841de8ac31b77b4c78a79e"
+      },
+      "riskGates": [],
+      "maxFavorableExcursionPercent": 1.1710751506569284,
+      "maxAdverseExcursionPercent": 0,
+      "mfePercent": 1.1710751506569284,
+      "maePercent": 0,
+      "isPartialClose": false,
+      "partialFraction": 0,
+      "balanceBefore": 10020.482076917178,
+      "balanceAfter": 10040.963348558926,
+      "reason": "",
+      "holdTimeMinutes": 45,
+      "entryCandle": null,
+      "exitCandle": null,
+      "signalDetails": null,
+      "symbol": "TSLA",
+      "brokerId": "alpaca",
+      "accountId": "backtest",
+      "accountIdSource": "backtest",
+      "assetClass": "stocks",
+      "executionMode": "backtest",
+      "timeframe": "15m",
+      "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+      "scopeKeyVersion": 2,
+      "scopeComplete": true,
+      "dayOfWeek": "Mon",
+      "hourET": 15,
+      "minuteET": 15,
+      "session": "afternoon",
+      "holdBucket": "short_swing",
+      "confidenceTier": "very_high",
+      "pnlPerShare": 0.10449628388646359,
+      "exitType": "take_profit",
+      "atrAtEntry": 0.17058671928622163,
+      "regimeAtEntry": "trending_down",
+      "rsiAtEntry": 19.352150841175515
+    },
+    {
+      "tradeNumber": 13,
+      "tradeId": "SIM_1796156372343_myznx4",
+      "entryTime": "2026-11-17T15:00:00.000Z",
+      "exitTime": "2026-11-17T16:15:00.000Z",
+      "direction": "short",
+      "positionEffect": "close_short",
+      "entryPrice": 10.036531469628633,
+      "exitPrice": 10.076591489535751,
+      "stopLoss": -1,
+      "takeProfit": 1,
+      "size": 1997.2697624560979,
+      "entryOrderQuantity": 199,
+      "entryOrderQuantityUnit": "shares",
+      "remainingOrderQuantityBeforeExit": 199,
+      "remainingOrderQuantityUnit": "shares",
+      "exitOrderQuantity": 199,
+      "exitOrderQuantityUnit": "shares",
+      "closedOrderQuantity": 199,
+      "quantityUnit": "shares",
+      "entryFeeQuantity": 199,
+      "exitFeeQuantity": 199,
+      "rawPnlDollars": -7.971943961516513,
+      "entryOrderFeeDollars": 0.995,
+      "entryFeeDollars": 0.995,
+      "exitFeeDollars": 0.995,
+      "feesDollars": 1.99,
+      "netPnlDollars": -9.961943961516512,
+      "netPnlPercent": -0.4987780894087153,
+      "strategyName": "EMASMACrossover",
+      "confidence": 83.13176922067636,
+      "exitReason": "BACKTEST_END_CLOSE",
+      "signalBreakdown": {
+        "winnerStrategy": "EMASMACrossover",
+        "timeframe": "15m",
+        "winnerConfidence": 0.8313176922067635,
+        "confluenceCount": 1,
+        "sizingMultiplier": 1,
+        "fanoutCount": 0,
+        "unavailableStrategies": [],
+        "signals": [
+          {
+            "name": "EMASMACrossover",
+            "direction": "sell",
+            "timeframe": "15m",
+            "confidence": 0.8313176922067635,
+            "reason": "EMA/SMA Crossover sell (1 fresh cross) + Fib 23.6% (near level)",
+            "decisionAttribution": {
+              "strategyName": "EMASMACrossover",
+              "baseConfidence": 0.6024041247875099,
+              "confidenceScale": "0..1",
+              "selectionScore": {
+                "scale": "nonnegative_selector",
+                "initial": 0.6024041247875099,
+                "final": 0.8313176922067635
+              },
+              "finalConfidence": 0.8313176922067635,
+              "publicConfidence": 0.8313176922067635,
+              "contributors": [
+                {
+                  "name": "strategy_signal",
+                  "type": "base",
+                  "confidence": 0.6024041247875099,
+                  "score": 0.6024041247875099
+                },
+                {
+                  "name": "exit_contract_confidence_gate",
+                  "type": "gate",
+                  "minConfidence": 0.4,
+                  "actualConfidence": 0.6024041247875099,
+                  "timeframe": "15m",
+                  "passed": true
+                },
+                {
+                  "name": "atr_pre_entry_filter",
+                  "type": "gate",
+                  "atrPercent": 1.6451812310229783,
+                  "threshold": 0.1,
+                  "thresholdSource": "strategy",
+                  "timeframe": "15m",
+                  "passed": true
+                },
+                {
+                  "name": "regime_boost",
+                  "type": "multiplier",
+                  "regimeType": "trending",
+                  "rawRegime": "trending_down",
+                  "regimeConfidence": 1,
+                  "positionMultiplier": 1,
+                  "configuredMultiplier": 1.15,
+                  "previousSelectionScore": 0.6024041247875099,
+                  "nextSelectionScore": 0.6927647435056363,
+                  "selectionMultiplier": 1.15
+                },
+                {
+                  "name": "volume_profile_boost",
+                  "type": "multiplier",
+                  "zone": "belowVAL",
+                  "currentPrice": 10.041552245751507,
+                  "poc": 10.987152892829755,
+                  "vah": 11.083115657521091,
+                  "val": 10.15090594337668,
+                  "configuredMultiplier": 1.2,
+                  "previousSelectionScore": 0.6927647435056363,
+                  "nextSelectionScore": 0.8313176922067635,
+                  "selectionMultiplier": 1.2
+                }
+              ]
+            },
+            "signalBasis": "fresh_crossover",
+            "crossoverCount": 1
+          }
+        ]
+      },
+      "winnerDecisionAttribution": {
+        "strategyName": "EMASMACrossover",
+        "baseConfidence": 0.6024041247875099,
+        "confidenceScale": "0..1",
+        "selectionScore": {
+          "scale": "nonnegative_selector",
+          "initial": 0.6024041247875099,
+          "final": 0.8313176922067635
+        },
+        "finalConfidence": 0.8313176922067635,
+        "publicConfidence": 0.8313176922067635,
+        "contributors": [
+          {
+            "name": "strategy_signal",
+            "type": "base",
+            "confidence": 0.6024041247875099,
+            "score": 0.6024041247875099
+          },
+          {
+            "name": "exit_contract_confidence_gate",
+            "type": "gate",
+            "minConfidence": 0.4,
+            "actualConfidence": 0.6024041247875099,
+            "timeframe": "15m",
+            "passed": true
+          },
+          {
+            "name": "atr_pre_entry_filter",
+            "type": "gate",
+            "atrPercent": 1.6451812310229783,
+            "threshold": 0.1,
+            "thresholdSource": "strategy",
+            "timeframe": "15m",
+            "passed": true
+          },
+          {
+            "name": "regime_boost",
+            "type": "multiplier",
+            "regimeType": "trending",
+            "rawRegime": "trending_down",
+            "regimeConfidence": 1,
+            "positionMultiplier": 1,
+            "configuredMultiplier": 1.15,
+            "previousSelectionScore": 0.6024041247875099,
+            "nextSelectionScore": 0.6927647435056363,
+            "selectionMultiplier": 1.15
+          },
+          {
+            "name": "volume_profile_boost",
+            "type": "multiplier",
+            "zone": "belowVAL",
+            "currentPrice": 10.041552245751507,
+            "poc": 10.987152892829755,
+            "vah": 11.083115657521091,
+            "val": 10.15090594337668,
+            "configuredMultiplier": 1.2,
+            "previousSelectionScore": 0.6927647435056363,
+            "nextSelectionScore": 0.8313176922067635,
+            "selectionMultiplier": 1.2
+          }
+        ]
+      },
+      "confidenceContributors": "strategy_signal|exit_contract_confidence_gate|atr_pre_entry_filter|regime_boost|volume_profile_boost",
+      "mtfConfluenceSnapshot": {
+        "available": false,
+        "source": "StrategyOrchestrator.mtfConfluence",
+        "entryDirection": "short",
+        "direction": "neutral",
+        "alignment": "unknown",
+        "score": 0,
+        "magnitude": 0,
+        "confidence": 0,
+        "readyTimeframes": [
+          "15m"
+        ],
+        "totalTimeframes": 7,
+        "shouldTrade": null,
+        "overallBias": "neutral"
+      },
+      "frozenExitPolicy": {
+        "version": 1,
+        "source": "PolicyBuilder.buildForTrade",
+        "strategyName": "EMASMACrossover",
+        "builtAtMs": 1796156372343,
+        "configuration": {
+          "fingerprint": "81a696376257fc74ec714b8d05dc7ae73797b2de9152dacc7b793c6895470200",
+          "role": "bot",
+          "settings": 24,
+          "internals": 15,
+          "settingsHash": "e7c751b9625e0064b10e1d678d12ee01ad333a1fb1890622e1da3d60c6aa2654",
+          "internalsHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf"
+        },
+        "contract": {
+          "strategyName": "EMASMACrossover",
+          "stopLossPercent": -1,
+          "stopType": "percent",
+          "atrStopMult": null,
+          "takeProfitPercent": 1,
+          "tpMode": "percent",
+          "tpAtrMultiple": null,
+          "trailingStopPercent": 0.8,
+          "trailingActivation": 1,
+          "trailType": "percent",
+          "trailAtrMult": null,
+          "trailChannelBars": null,
+          "maxHoldMode": "minutes",
+          "maxHoldTimeMinutes": 300,
+          "partialExit": {
+            "enabled": false,
+            "triggerR": 1,
+            "fraction": 0.5,
+            "remainderTrail": "atr"
+          },
+          "minConfidence": 0.4,
+          "atrMinPercent": 0.1,
+          "timeframe": "15m",
+          "useStructuralExits": false,
+          "invalidationConditions": [
+            "ema_cross_reversal"
+          ],
+          "donchianChannelUpper": null,
+          "donchianChannelLower": null,
+          "tsmLookback": null,
+          "tsmEntryTrailingReturn": null,
+          "validatedAt": "2026-03-20"
+        },
+        "mtfConfluenceSnapshot": {
+          "available": false,
+          "source": "StrategyOrchestrator.mtfConfluence",
+          "entryDirection": "short",
+          "direction": "neutral",
+          "alignment": "unknown",
+          "score": 0,
+          "magnitude": 0,
+          "confidence": 0,
+          "readyTimeframes": [
+            "15m"
+          ],
+          "totalTimeframes": 7,
+          "shouldTrade": null,
+          "overallBias": "neutral"
+        },
+        "profitManagement": {
+          "beScaleOut": {
+            "enabled": false,
+            "triggerType": "one_to_one_r",
+            "fixedPercentTrigger": 0.5,
+            "scaleOutFraction": 0.5
+          },
+          "breakEvenStop": {
+            "enabled": false,
+            "triggerPercent": 0.2
+          },
+          "trail": {
+            "enabled": true,
+            "minActivationPercent": 0.5,
+            "atrMultiplier": 2,
+            "trendWidenMultiplier": 1,
+            "structureTightenMultiplier": 1,
+            "structureDistanceThreshold": 1,
+            "profitRatchetThreshold": 3,
+            "profitRatchetRate": 0,
+            "profitRatchetFloor": 0.6,
+            "minTrailPercent": 0,
+            "maxTrailPercent": 100,
+            "feeBufferPercent": 0.65,
+            "roundNumberProximity": 0.5,
+            "roundNumberTighten": 0.7
+          },
+          "tieredExit": {
+            "enabled": false,
+            "enableMarketAdaptation": true,
+            "trendingTargetMultiplier": 1.3,
+            "rangingTargetMultiplier": 0.8,
+            "highConfidenceThreshold": 0.8,
+            "highConfidenceMultiplier": 1.2,
+            "lowConfidenceThreshold": 0.6,
+            "lowConfidenceMultiplier": 0.8,
+            "allocationBasis": "open_tier_weight",
+            "adjustment": {
+              "volatilityTargetFactor": 1,
+              "marketCondition": "trending",
+              "marketMultiplier": 1.3,
+              "confidence": 0.8313176922067637,
+              "confidenceMultiplier": 1.2,
+              "combinedTargetMultiplier": 1.56
+            },
+            "tiers": [
+              {
+                "name": "tier1",
+                "targetProfitMove": 0.010920000000000001,
+                "baseTargetProfitMove": 0.007,
+                "exitFraction": 0.3
+              },
+              {
+                "name": "tier2",
+                "targetProfitMove": 0.015600000000000001,
+                "baseTargetProfitMove": 0.01,
+                "exitFraction": 0.3
+              },
+              {
+                "name": "tier3",
+                "targetProfitMove": 0.0234,
+                "baseTargetProfitMove": 0.015,
+                "exitFraction": 0.2
+              },
+              {
+                "name": "final",
+                "targetProfitMove": 0.03900000000000001,
+                "baseTargetProfitMove": 0.025,
+                "exitFraction": 0.19999999999999996
+              }
+            ]
+          }
+        },
+        "fees": {
+          "model": "per_share_minimum",
+          "makerFee": 0,
+          "takerFee": 0,
+          "slippage": 0.0005,
+          "totalRoundTrip": 0,
+          "safetyBuffer": 0,
+          "perShare": 0.005,
+          "minOrderFee": 0.75
+        },
+        "policyHash": "8780201b4cb9a0a6b223ed58ff6fd005c5dff4af3f85ba0fd3faf99c7c50f4ea"
+      },
+      "riskGates": [],
+      "maxFavorableExcursionPercent": 0.0849740438611764,
+      "maxAdverseExcursionPercent": -0.34896759061897775,
+      "mfePercent": 0.0849740438611764,
+      "maePercent": -0.34896759061897775,
+      "isPartialClose": false,
+      "partialFraction": 0,
+      "balanceBefore": 10040.963348558926,
+      "balanceAfter": 10031.00140459741,
+      "reason": "",
+      "holdTimeMinutes": 75,
+      "entryCandle": null,
+      "exitCandle": null,
+      "signalDetails": null,
+      "symbol": "TSLA",
+      "brokerId": "alpaca",
+      "accountId": "backtest",
+      "accountIdSource": "backtest",
+      "assetClass": "stocks",
+      "executionMode": "backtest",
+      "timeframe": "15m",
+      "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+      "scopeKeyVersion": 2,
+      "scopeComplete": true,
+      "dayOfWeek": "Tue",
+      "hourET": 10,
+      "minuteET": 0,
+      "session": "morning_open",
+      "holdBucket": "swing",
+      "confidenceTier": "very_high",
+      "pnlPerShare": -0.050060019907118156,
+      "exitType": "backtest_end_close",
+      "atrAtEntry": 0.16520173285047016,
+      "regimeAtEntry": "trending_down",
+      "rsiAtEntry": 14.951585697855677
+    }
+  ],
+  "windowEndPositions": [
+    {
+      "tradeNumber": 13,
+      "tradeId": "SIM_1796156372343_myznx4",
+      "entryTime": "2026-11-17T15:00:00.000Z",
+      "exitTime": "2026-11-17T16:15:00.000Z",
+      "direction": "short",
+      "positionEffect": "close_short",
+      "entryPrice": 10.036531469628633,
+      "exitPrice": 10.076591489535751,
+      "stopLoss": -1,
+      "takeProfit": 1,
+      "size": 1997.2697624560979,
+      "entryOrderQuantity": 199,
+      "entryOrderQuantityUnit": "shares",
+      "remainingOrderQuantityBeforeExit": 199,
+      "remainingOrderQuantityUnit": "shares",
+      "exitOrderQuantity": 199,
+      "exitOrderQuantityUnit": "shares",
+      "closedOrderQuantity": 199,
+      "quantityUnit": "shares",
+      "entryFeeQuantity": 199,
+      "exitFeeQuantity": 199,
+      "rawPnlDollars": -7.971943961516513,
+      "entryOrderFeeDollars": 0.995,
+      "entryFeeDollars": 0.995,
+      "exitFeeDollars": 0.995,
+      "feesDollars": 1.99,
+      "netPnlDollars": -9.961943961516512,
+      "netPnlPercent": -0.4987780894087153,
+      "strategyName": "EMASMACrossover",
+      "confidence": 83.13176922067636,
+      "exitReason": "BACKTEST_END_CLOSE",
+      "signalBreakdown": {
+        "winnerStrategy": "EMASMACrossover",
+        "timeframe": "15m",
+        "winnerConfidence": 0.8313176922067635,
+        "confluenceCount": 1,
+        "sizingMultiplier": 1,
+        "fanoutCount": 0,
+        "unavailableStrategies": [],
+        "signals": [
+          {
+            "name": "EMASMACrossover",
+            "direction": "sell",
+            "timeframe": "15m",
+            "confidence": 0.8313176922067635,
+            "reason": "EMA/SMA Crossover sell (1 fresh cross) + Fib 23.6% (near level)",
+            "decisionAttribution": {
+              "strategyName": "EMASMACrossover",
+              "baseConfidence": 0.6024041247875099,
+              "confidenceScale": "0..1",
+              "selectionScore": {
+                "scale": "nonnegative_selector",
+                "initial": 0.6024041247875099,
+                "final": 0.8313176922067635
+              },
+              "finalConfidence": 0.8313176922067635,
+              "publicConfidence": 0.8313176922067635,
+              "contributors": [
+                {
+                  "name": "strategy_signal",
+                  "type": "base",
+                  "confidence": 0.6024041247875099,
+                  "score": 0.6024041247875099
+                },
+                {
+                  "name": "exit_contract_confidence_gate",
+                  "type": "gate",
+                  "minConfidence": 0.4,
+                  "actualConfidence": 0.6024041247875099,
+                  "timeframe": "15m",
+                  "passed": true
+                },
+                {
+                  "name": "atr_pre_entry_filter",
+                  "type": "gate",
+                  "atrPercent": 1.6451812310229783,
+                  "threshold": 0.1,
+                  "thresholdSource": "strategy",
+                  "timeframe": "15m",
+                  "passed": true
+                },
+                {
+                  "name": "regime_boost",
+                  "type": "multiplier",
+                  "regimeType": "trending",
+                  "rawRegime": "trending_down",
+                  "regimeConfidence": 1,
+                  "positionMultiplier": 1,
+                  "configuredMultiplier": 1.15,
+                  "previousSelectionScore": 0.6024041247875099,
+                  "nextSelectionScore": 0.6927647435056363,
+                  "selectionMultiplier": 1.15
+                },
+                {
+                  "name": "volume_profile_boost",
+                  "type": "multiplier",
+                  "zone": "belowVAL",
+                  "currentPrice": 10.041552245751507,
+                  "poc": 10.987152892829755,
+                  "vah": 11.083115657521091,
+                  "val": 10.15090594337668,
+                  "configuredMultiplier": 1.2,
+                  "previousSelectionScore": 0.6927647435056363,
+                  "nextSelectionScore": 0.8313176922067635,
+                  "selectionMultiplier": 1.2
+                }
+              ]
+            },
+            "signalBasis": "fresh_crossover",
+            "crossoverCount": 1
+          }
+        ]
+      },
+      "winnerDecisionAttribution": {
+        "strategyName": "EMASMACrossover",
+        "baseConfidence": 0.6024041247875099,
+        "confidenceScale": "0..1",
+        "selectionScore": {
+          "scale": "nonnegative_selector",
+          "initial": 0.6024041247875099,
+          "final": 0.8313176922067635
+        },
+        "finalConfidence": 0.8313176922067635,
+        "publicConfidence": 0.8313176922067635,
+        "contributors": [
+          {
+            "name": "strategy_signal",
+            "type": "base",
+            "confidence": 0.6024041247875099,
+            "score": 0.6024041247875099
+          },
+          {
+            "name": "exit_contract_confidence_gate",
+            "type": "gate",
+            "minConfidence": 0.4,
+            "actualConfidence": 0.6024041247875099,
+            "timeframe": "15m",
+            "passed": true
+          },
+          {
+            "name": "atr_pre_entry_filter",
+            "type": "gate",
+            "atrPercent": 1.6451812310229783,
+            "threshold": 0.1,
+            "thresholdSource": "strategy",
+            "timeframe": "15m",
+            "passed": true
+          },
+          {
+            "name": "regime_boost",
+            "type": "multiplier",
+            "regimeType": "trending",
+            "rawRegime": "trending_down",
+            "regimeConfidence": 1,
+            "positionMultiplier": 1,
+            "configuredMultiplier": 1.15,
+            "previousSelectionScore": 0.6024041247875099,
+            "nextSelectionScore": 0.6927647435056363,
+            "selectionMultiplier": 1.15
+          },
+          {
+            "name": "volume_profile_boost",
+            "type": "multiplier",
+            "zone": "belowVAL",
+            "currentPrice": 10.041552245751507,
+            "poc": 10.987152892829755,
+            "vah": 11.083115657521091,
+            "val": 10.15090594337668,
+            "configuredMultiplier": 1.2,
+            "previousSelectionScore": 0.6927647435056363,
+            "nextSelectionScore": 0.8313176922067635,
+            "selectionMultiplier": 1.2
+          }
+        ]
+      },
+      "confidenceContributors": "strategy_signal|exit_contract_confidence_gate|atr_pre_entry_filter|regime_boost|volume_profile_boost",
+      "mtfConfluenceSnapshot": {
+        "available": false,
+        "source": "StrategyOrchestrator.mtfConfluence",
+        "entryDirection": "short",
+        "direction": "neutral",
+        "alignment": "unknown",
+        "score": 0,
+        "magnitude": 0,
+        "confidence": 0,
+        "readyTimeframes": [
+          "15m"
+        ],
+        "totalTimeframes": 7,
+        "shouldTrade": null,
+        "overallBias": "neutral"
+      },
+      "frozenExitPolicy": {
+        "version": 1,
+        "source": "PolicyBuilder.buildForTrade",
+        "strategyName": "EMASMACrossover",
+        "builtAtMs": 1796156372343,
+        "configuration": {
+          "fingerprint": "81a696376257fc74ec714b8d05dc7ae73797b2de9152dacc7b793c6895470200",
+          "role": "bot",
+          "settings": 24,
+          "internals": 15,
+          "settingsHash": "e7c751b9625e0064b10e1d678d12ee01ad333a1fb1890622e1da3d60c6aa2654",
+          "internalsHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf"
+        },
+        "contract": {
+          "strategyName": "EMASMACrossover",
+          "stopLossPercent": -1,
+          "stopType": "percent",
+          "atrStopMult": null,
+          "takeProfitPercent": 1,
+          "tpMode": "percent",
+          "tpAtrMultiple": null,
+          "trailingStopPercent": 0.8,
+          "trailingActivation": 1,
+          "trailType": "percent",
+          "trailAtrMult": null,
+          "trailChannelBars": null,
+          "maxHoldMode": "minutes",
+          "maxHoldTimeMinutes": 300,
+          "partialExit": {
+            "enabled": false,
+            "triggerR": 1,
+            "fraction": 0.5,
+            "remainderTrail": "atr"
+          },
+          "minConfidence": 0.4,
+          "atrMinPercent": 0.1,
+          "timeframe": "15m",
+          "useStructuralExits": false,
+          "invalidationConditions": [
+            "ema_cross_reversal"
+          ],
+          "donchianChannelUpper": null,
+          "donchianChannelLower": null,
+          "tsmLookback": null,
+          "tsmEntryTrailingReturn": null,
+          "validatedAt": "2026-03-20"
+        },
+        "mtfConfluenceSnapshot": {
+          "available": false,
+          "source": "StrategyOrchestrator.mtfConfluence",
+          "entryDirection": "short",
+          "direction": "neutral",
+          "alignment": "unknown",
+          "score": 0,
+          "magnitude": 0,
+          "confidence": 0,
+          "readyTimeframes": [
+            "15m"
+          ],
+          "totalTimeframes": 7,
+          "shouldTrade": null,
+          "overallBias": "neutral"
+        },
+        "profitManagement": {
+          "beScaleOut": {
+            "enabled": false,
+            "triggerType": "one_to_one_r",
+            "fixedPercentTrigger": 0.5,
+            "scaleOutFraction": 0.5
+          },
+          "breakEvenStop": {
+            "enabled": false,
+            "triggerPercent": 0.2
+          },
+          "trail": {
+            "enabled": true,
+            "minActivationPercent": 0.5,
+            "atrMultiplier": 2,
+            "trendWidenMultiplier": 1,
+            "structureTightenMultiplier": 1,
+            "structureDistanceThreshold": 1,
+            "profitRatchetThreshold": 3,
+            "profitRatchetRate": 0,
+            "profitRatchetFloor": 0.6,
+            "minTrailPercent": 0,
+            "maxTrailPercent": 100,
+            "feeBufferPercent": 0.65,
+            "roundNumberProximity": 0.5,
+            "roundNumberTighten": 0.7
+          },
+          "tieredExit": {
+            "enabled": false,
+            "enableMarketAdaptation": true,
+            "trendingTargetMultiplier": 1.3,
+            "rangingTargetMultiplier": 0.8,
+            "highConfidenceThreshold": 0.8,
+            "highConfidenceMultiplier": 1.2,
+            "lowConfidenceThreshold": 0.6,
+            "lowConfidenceMultiplier": 0.8,
+            "allocationBasis": "open_tier_weight",
+            "adjustment": {
+              "volatilityTargetFactor": 1,
+              "marketCondition": "trending",
+              "marketMultiplier": 1.3,
+              "confidence": 0.8313176922067637,
+              "confidenceMultiplier": 1.2,
+              "combinedTargetMultiplier": 1.56
+            },
+            "tiers": [
+              {
+                "name": "tier1",
+                "targetProfitMove": 0.010920000000000001,
+                "baseTargetProfitMove": 0.007,
+                "exitFraction": 0.3
+              },
+              {
+                "name": "tier2",
+                "targetProfitMove": 0.015600000000000001,
+                "baseTargetProfitMove": 0.01,
+                "exitFraction": 0.3
+              },
+              {
+                "name": "tier3",
+                "targetProfitMove": 0.0234,
+                "baseTargetProfitMove": 0.015,
+                "exitFraction": 0.2
+              },
+              {
+                "name": "final",
+                "targetProfitMove": 0.03900000000000001,
+                "baseTargetProfitMove": 0.025,
+                "exitFraction": 0.19999999999999996
+              }
+            ]
+          }
+        },
+        "fees": {
+          "model": "per_share_minimum",
+          "makerFee": 0,
+          "takerFee": 0,
+          "slippage": 0.0005,
+          "totalRoundTrip": 0,
+          "safetyBuffer": 0,
+          "perShare": 0.005,
+          "minOrderFee": 0.75
+        },
+        "policyHash": "8780201b4cb9a0a6b223ed58ff6fd005c5dff4af3f85ba0fd3faf99c7c50f4ea"
+      },
+      "riskGates": [],
+      "maxFavorableExcursionPercent": 0.0849740438611764,
+      "maxAdverseExcursionPercent": -0.34896759061897775,
+      "mfePercent": 0.0849740438611764,
+      "maePercent": -0.34896759061897775,
+      "isPartialClose": false,
+      "partialFraction": 0,
+      "balanceBefore": 10040.963348558926,
+      "balanceAfter": 10031.00140459741,
+      "reason": "",
+      "holdTimeMinutes": 75,
+      "entryCandle": null,
+      "exitCandle": null,
+      "signalDetails": null,
+      "symbol": "TSLA",
+      "brokerId": "alpaca",
+      "accountId": "backtest",
+      "accountIdSource": "backtest",
+      "assetClass": "stocks",
+      "executionMode": "backtest",
+      "timeframe": "15m",
+      "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+      "scopeKeyVersion": 2,
+      "scopeComplete": true,
+      "dayOfWeek": "Tue",
+      "hourET": 10,
+      "minuteET": 0,
+      "session": "morning_open",
+      "holdBucket": "swing",
+      "confidenceTier": "very_high",
+      "pnlPerShare": -0.050060019907118156,
+      "exitType": "backtest_end_close",
+      "atrAtEntry": 0.16520173285047016,
+      "regimeAtEntry": "trending_down",
+      "rsiAtEntry": 14.951585697855677,
+      "status": "closed_at_window_end",
+      "includedInTrades": true,
+      "terminalSourceTimeframe": "15m",
+      "terminalCandleStartMs": 1794931200000
+    }
+  ],
+  "config": {
+    "initialBalance": 10000,
+    "tier": "ML",
+    "directionFilter": "both"
+  },
+  "timestamp": "2026-12-01T20:19:32.407Z"
+}

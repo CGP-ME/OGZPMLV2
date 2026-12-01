@@ -1,0 +1,14 @@
+[
+  {
+    "path": "assess-native.py",
+    "sha256_expected": "141261185363df195d33e4fd3d6fa23b58e6a82e140b106494cde46b3e148429",
+    "sha256_current": "7ac28c834639e1266f46fb030e975ab2008f125153c8e33e17e521366d5f97d0",
+    "copy_preserved": false
+  },
+  {
+    "path": "BEHAVIOR.json",
+    "sha256_expected": "2df49629d287ba874946db4523cdd618def55c3435f490ccb8ece14aa7fad37f",
+    "sha256_current": "e533298d12d35b4e89b8f191daee816a7535d7ceeb1d2bd503f83380875c2428",
+    "copy_preserved": false
+  }
+]

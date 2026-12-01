@@ -1,0 +1,2079 @@
+diff --git a/core/BacktestRunner.js b/core/BacktestRunner.js
+index 0c36c445..54efd750 100644
+--- a/core/BacktestRunner.js
++++ b/core/BacktestRunner.js
+@@ -1,131 +1,145 @@
+ /**
+- * BacktestRunner - Phase 18 Extraction
++ * BacktestRunner
+  *
+- * EXACT COPY of loadHistoricalDataAndBacktest() from run-empire-v2.js
+- * NO logic changes. Just moved to separate file.
++ * Replays supplied native historical bars through production ingestion and
++ * decision modules, with explicit data coverage and execution clocks.
+  *
+  * Dependencies passed via context object in constructor.
+  *
+  * @module core/BacktestRunner
+  */
+ 
+ 'use strict';
+ 
+ const { getInstance: getStateManager } = require('./StateManager');
+ const { get: getConfigValue, getReceipt: getConfigurationReceipt } = require('../foundation/ConfigLoader');
+ const { createTraceId, emitTrace, subscribeTrace } = require('./TraceSpine');
+ const { toTimestampMs } = require('../foundation/ohlc-normalize');
+-const { randomUUID } = require('crypto');
++const { randomUUID, createHash } = require('crypto');
++const { confirmedClosedCandleAtBoundary } = require('./ReplayClosedCandleBoundary');
+ const BacktestRecorder = require('./BacktestRecorder');
+ const {
+   deriveReportAssetSlugFromDataFile,
+   resolveInstrumentFromDataFile,
+ } = require('./DataFileInstrument');
+ const { normalizeAssetSymbol } = require('./AssetRegistry');
+ const stateManager = getStateManager();
+ 
+ class BacktestRunner {
+   constructor(ctx) {
+     this.ctx = ctx;
+-    console.log('[BacktestRunner] Initialized (Phase 18 - exact copy)');
++    console.log('[BacktestRunner] Initialized');
+   }
+ 
+   assertScopedReportTrades(trades) {
+     for (let i = 0; i < trades.length; i++) {
+       BacktestRecorder.validateTradeScope(trades[i], `BacktestRunner.report trades[${i}]`);
+     }
+   }
+ 
+   _getTimeframeMs(timeframe) {
+     const fromRuntime = this.ctx.candleAggregator?.getIntervalMs?.(timeframe);
+     if (Number.isFinite(fromRuntime) && fromRuntime > 0) return fromRuntime;
+ 
+     const match = String(timeframe || '').trim().match(/^(\d+)(sec|s|m|h|d)$/i);
+     if (!match) {
+       throw new Error(`BacktestRunner: cannot derive candle interval for timeframe '${timeframe || '(missing)'}'`);
+     }
+     const value = Number(match[1]);
+     const unit = match[2].toLowerCase();
+     const multiplier = unit === 'sec' || unit === 's'
+       ? 1000
+       : unit === 'm'
+         ? 60 * 1000
+         : unit === 'h'
+           ? 60 * 60 * 1000
+           : 24 * 60 * 60 * 1000;
+     return value * multiplier;
+   }
+ 
+-  _admitBacktestData(parsedData, symbol, timeframe, timeframeMs) {
++  _admitBacktestData(parsedData, symbol, timeframe, timeframeMs, nativeStream = null) {
+     const rows = Array.isArray(parsedData) ? parsedData
+       : parsedData && typeof parsedData === 'object' && Array.isArray(parsedData.candles)
+         ? parsedData.candles : null;
+     const receipt = {
+       status: 'rejected', expectedCandles: rows?.length ?? null,
+       validatedCandles: 0, failures: [],
+     };
+     const failure = (code, message, rowIndex = null, field = null) => ({ code, message, rowIndex, field });
+     if (!rows || rows.length === 0) {
+       receipt.failures.push(failure('invalid_dataset', 'Expected a nonempty array or an object containing a nonempty candles array'));
+       return { candles: [], receipt };
+     }
+     const has = (value, key) => Object.prototype.hasOwnProperty.call(value, key);
+     const timestamp = value => {
+       const parsed = toTimestampMs(value);
+       return Number.isSafeInteger(parsed) && parsed > 0 && Number.isFinite(new Date(parsed).getTime())
+         ? parsed : null;
+     };
+     const number = value => {
+       if (typeof value !== 'number' && (typeof value !== 'string' || !value.trim())) return null;
+       const parsed = Number(value);
+       return Number.isFinite(parsed) ? parsed : null;
+     };
+     const aliases = (row, keys, parse, rowIndex) => {
+       const supplied = keys.filter(key => has(row, key));
+       if (supplied.length === 0) return { error: failure('missing_field', 'Required candle field is absent', rowIndex, keys[0]) };
+       const values = supplied.map(key => parse(row[key]));
+       if (values.some(value => value === null)) return { error: failure('invalid_field', 'Supplied candle field is invalid', rowIndex, supplied[values.indexOf(null)]) };
+       if (values.some(value => value !== values[0])) return { error: failure('conflicting_aliases', 'Supplied aliases disagree', rowIndex, keys.join('/')) };
+       return { value: values[0] };
+     };
+     const normalizeSymbol = value => {
+       if (typeof value !== 'string' || !value.trim()) return null;
+       return this.ctx.runtimeConfig.execution.assetClass === 'stocks'
+         ? value.trim().toUpperCase() : normalizeAssetSymbol(value);
+     };
+     const checkMetadata = (row, rowIndex) => {
+       for (const key of ['symbol', 'S', 'tradingPair', 'pair']) {
+         if (has(row, key) && normalizeSymbol(row[key]) !== normalizeSymbol(symbol)) {
+           return failure('symbol_mismatch', 'Supplied symbol conflicts with the declared replay identity', rowIndex, key);
+         }
+       }
+       for (const key of ['timeframe', 'candleTimeframe']) {
+         if (has(row, key) && (typeof row[key] !== 'string' || row[key].trim() !== timeframe)) {
+           return failure('timeframe_mismatch', 'Supplied timeframe conflicts with the declared replay identity', rowIndex, key);
+         }
+       }
++      if (nativeStream) {
++        const providerKeys = rowIndex === null ? ['provider'] : ['provider', 'source'];
++        for (const key of providerKeys) {
++          if (has(row, key) && row[key] !== nativeStream.provider) {
++            return failure('provider_mismatch', 'Supplied provider conflicts with the declared native stream', rowIndex, key);
++          }
++        }
++        for (const key of ['feed', 'adjustment', 'sessionProfile']) {
++          if (has(nativeStream, key) && has(row, key) && row[key] !== nativeStream[key]) {
++            return failure('provenance_mismatch', 'Supplied provenance conflicts with the declared native stream', rowIndex, key);
++          }
++        }
++      }
+       for (const key of ['complete', 'isClosed']) {
+         if (has(row, key) && row[key] !== true) {
+           return failure('incomplete_candle', 'Supplied completion flag must be true', rowIndex, key);
+         }
+       }
+       return null;
+     };
+     if (!Array.isArray(parsedData)) {
+       const metadataFailure = checkMetadata(parsedData, null);
+       if (metadataFailure) receipt.failures.push(metadataFailure);
+       // Native stock downloads put their identity beside candles, in metadata.
+       // Validate it independently so wrapper or row labels cannot override it.
+       if (has(parsedData, 'metadata')) {
+         const metadata = parsedData.metadata;
+         if (!metadata || typeof metadata !== 'object' || Array.isArray(metadata)) {
+           receipt.failures.push(failure('invalid_metadata', 'Supplied native metadata must be an object', null, 'metadata'));
+         } else {
+           const nativeFailure = checkMetadata(metadata, null);
+           if (nativeFailure) receipt.failures.push({ ...nativeFailure, field: `metadata.${nativeFailure.field}` });
+           if (has(metadata, 'alpacaTimeframe')) {
+             // Same intervals as AlpacaAdapter._mapTimeframe; T/H/D are the
+             // provider's documented aliases, not additional replay intervals.
+             const alpacaTimeframes = {
+               '1Min': '1m', '1T': '1m', '5Min': '5m', '5T': '5m',
+               '15Min': '15m', '15T': '15m', '30Min': '30m', '30T': '30m',
+@@ -247,264 +261,297 @@ class BacktestRunner {
+       size: sizeUsd,
+       entryOrderQuantity: trade.entryOrderQuantity,
+       entryOrderQuantityUnit: trade.entryOrderQuantityUnit,
+       remainingOrderQuantityBeforeExit: trade.remainingOrderQuantity,
+       remainingOrderQuantityUnit: trade.remainingOrderQuantityUnit,
+       exitOrderQuantity,
+       exitOrderQuantityUnit: trade.remainingOrderQuantityUnit || trade.entryOrderQuantityUnit,
+       quantityUnit: trade.remainingOrderQuantityUnit || trade.entryOrderQuantityUnit,
+       strategyName: trade.entryStrategy || trade.strategy,
+       confidence: trade.confidence,
+       maxFavorableExcursionPercent: trade.maxFavorableExcursionPercent ?? trade.maxProfitPercent ?? null,
+       maxAdverseExcursionPercent: trade.maxAdverseExcursionPercent ?? null,
+       symbol: trade.symbol,
+       brokerId: trade.brokerId,
+       accountId: trade.accountId,
+       accountIdSource: trade.accountIdSource,
+       assetClass: trade.assetClass,
+       executionMode: trade.executionMode,
+       timeframe: trade.timeframe,
+       scopeKey: trade.scopeKey,
+       scopeKeyVersion: trade.scopeKeyVersion,
+     };
+   }
+ 
+   /**
+-   * BACKTEST MODE: Load historical data and run simulation
+-   * Ported from Change 572 - loads Polygon historical data and feeds through trading logic
+-   * EXACT COPY from run-empire-v2.js
++   * Admit supplied native streams and run the existing production trading path.
+    */
+   async loadHistoricalDataAndBacktest() {
+     // NOTE: State isolation moved to run-empire-v2.js startup (BEFORE StateManager loads)
+     // See: FIX 2026-03-12 at top of run-empire-v2.js
+     const path = require('path');
+ 
+     delete globalThis.__OGZ_MTF_CONFLUENCE_STATS;
+-    console.log('📊 BACKTEST MODE: Loading historical data...');
++    console.log('BACKTEST MODE: Loading historical data...');
+ 
+     const fs = require('fs').promises;
+     // path already required above for state isolation
+     // A processed candle can still contain a refused state mutation. Preserve
+     // those existing execution receipts instead of calling that run complete.
+     const executionFailures = [];
+     const windowEndFailures = [];
+     const unsubscribeTrace = subscribeTrace(payload => {
+       if (payload.event === 'STATE_MUTATION' && payload.fields.success === false) {
+         executionFailures.push(payload);
+       }
+     });
+ 
+     try {
+-      // The typed run descriptor is validated before the bot snapshot is frozen.
+-      const candleDataFile = getConfigValue('backtest.candleDataFile');
+-      const dataPath = candleDataFile;
+-      console.log(`[BacktestRunner] Using descriptor data file: ${dataPath}`);
++      const runtime = this.ctx.runtimeConfig;
++      const isBundle = Object.hasOwn(runtime.backtest, 'candleStreams');
++      const dataPath = runtime.backtest.candleDataFile;
++      const symbol = isBundle ? null : this.ctx.symbol;
++      const timeframe = isBundle ? null : this.ctx.timeframe;
++      const symbolOrder = runtime.execution.symbols.map(this.ctx.normalizeSymbol);
++      const observationOrder = runtime.orchestrator.mtfTimeframes;
++      const entryOrder = runtime.orchestrator.entryTimeframes;
++      const declaredStreams = isBundle ? runtime.backtest.candleStreams
++        : [{ candleFile: dataPath, symbol, timeframe }];
++      const streams = declaredStreams.map(stream => ({
++        ...stream, declaredSymbol: stream.symbol, symbol: this.ctx.normalizeSymbol(stream.symbol),
++        candles: [], cursor: 0, attempted: 0, accepted: 0, processed: 0,
++        rejected: 0, lastAccepted: null, sha256: null, suppliedMetadata: null,
++        admission: { status: 'rejected', expectedCandles: null, validatedCandles: 0, failures: [] },
++      })).sort((left, right) => symbolOrder.indexOf(left.symbol) - symbolOrder.indexOf(right.symbol)
++        || observationOrder.indexOf(left.timeframe) - observationOrder.indexOf(right.timeframe));
+       let processedCount = 0;
+       let attemptedCount = 0;
+       let acceptedCount = 0;
+       let downstreamRejectedCount = 0;
+       let lastAcceptedCandle = null;
+       let errorCount = 0;
++      let batchCount = 0;
++      let entryEvaluationCount = 0;
+       const processingFailures = [];
+       const startTime = Date.now();
+-      const symbol = this.ctx.symbol;
+-      const timeframe = this.ctx.timeframe;
+       const candleScope = {
+-        brokerId: this.ctx.runtimeConfig.execution.broker,
+-        accountId: 'backtest',
+-        accountIdSource: 'backtest',
+-        assetClass: this.ctx.runtimeConfig.execution.assetClass,
+-        executionMode: this.ctx.runtimeConfig.mode.execution,
++        brokerId: runtime.execution.broker,
++        accountId: 'backtest', accountIdSource: 'backtest',
++        assetClass: runtime.execution.assetClass,
++        executionMode: runtime.mode.execution,
+       };
+-      if (!symbol) throw new Error('BacktestRunner: ctx.symbol required to mirror runtime candle scope');
+-      if (!timeframe) throw new Error('BacktestRunner: ctx.timeframe required to mirror runtime candle scope');
+-      if (typeof this.ctx.handleMarketData !== 'function') {
+-        throw new Error('BacktestRunner: ctx.handleMarketData required to mirror runtime candle ingestion');
+-      }
+-      if (typeof this.ctx.runTradingCycle !== 'function') {
+-        throw new Error('BacktestRunner: ctx.runTradingCycle required to mirror runtime trading-cycle trigger');
+-      }
+-      const timeframeMs = this._getTimeframeMs(timeframe);
+-      let historicalCandles = [];
+-      let inputAdmission = { status: 'rejected', expectedCandles: null, validatedCandles: 0, failures: [] };
+-      let fileScopeAccepted = false;
+-      try {
+-        this._assertDataFileMatchesRuntimeScope(dataPath, symbol, timeframe);
+-        fileScopeAccepted = true;
+-      } catch (err) {
+-        inputAdmission.failures.push({ code: 'file_scope_mismatch', message: err.message, rowIndex: null });
+-      }
+-      if (fileScopeAccepted) {
+-        let parsedData;
+-        let dataRead = false;
++      // Read and admit every stream before any candle reaches trading state.
++      // Identity comes from the typed bundle; legacy file calls retain their
++      // filename check and explicitly cover only that one supplied stream.
++      for (const stream of streams) {
++        if (streams.some(other => other !== stream && other.symbol === stream.symbol && other.timeframe === stream.timeframe)) {
++          stream.admission.failures.push({ code: 'duplicate_stream_identity',
++            message: 'Declared stream aliases resolve to the same production symbol/frame', rowIndex: null });
++          continue;
++        }
+         try {
+-          parsedData = JSON.parse(await fs.readFile(dataPath, 'utf8'));
+-          dataRead = true;
++          if (!isBundle) this._assertDataFileMatchesRuntimeScope(stream.candleFile, stream.symbol, stream.timeframe);
++          stream.admission.fileScopeAccepted = true;
+         } catch (err) {
+-          inputAdmission.failures.push({ code: 'file_read_or_parse_failed', message: err.message, rowIndex: null });
++          stream.admission.failures.push({ code: 'file_scope_mismatch', message: err.message, rowIndex: null });
+         }
+-        if (dataRead) {
+-          const admitted = this._admitBacktestData(parsedData, symbol, timeframe, timeframeMs);
+-          historicalCandles = admitted.candles;
+-          inputAdmission = admitted.receipt;
++        if (!stream.admission.fileScopeAccepted) continue;
++        let parsedData;
++        try {
++          const bytes = await fs.readFile(stream.candleFile);
++          stream.sha256 = createHash('sha256').update(bytes).digest('hex');
++          parsedData = JSON.parse(bytes.toString('utf8'));
++        } catch (err) {
++          stream.admission.failures.push({ code: 'file_read_or_parse_failed', message: err.message, rowIndex: null });
++          continue;
+         }
++        const admitted = this._admitBacktestData(parsedData, stream.symbol, stream.timeframe,
++          this._getTimeframeMs(stream.timeframe), isBundle ? stream : null);
++        stream.candles = admitted.candles;
++        stream.admission = { ...admitted.receipt, fileScopeAccepted: true };
++        const metadata = !Array.isArray(parsedData) ? parsedData.metadata : null;
++        stream.suppliedMetadata = metadata && typeof metadata === 'object'
++          ? Object.fromEntries(['provider', 'feed', 'adjustment', 'sessionProfile', 'source']
++            .filter(key => Object.hasOwn(metadata, key)).map(key => [key, metadata[key]])) : null;
+       }
+-      inputAdmission.fileScopeAccepted = fileScopeAccepted;
++      const fileScopeAccepted = streams.every(stream => stream.admission.fileScopeAccepted === true);
++      const expectedCount = streams.every(stream => stream.admission.expectedCandles !== null)
++        ? streams.reduce((sum, stream) => sum + stream.admission.expectedCandles, 0) : null;
++      const inputAdmission = {
++        status: streams.every(stream => stream.admission.status === 'accepted') ? 'accepted' : 'rejected',
++        expectedCandles: expectedCount,
++        validatedCandles: streams.reduce((sum, stream) => sum + stream.admission.validatedCandles, 0),
++        fileScopeAccepted,
++        failures: streams.flatMap(stream => stream.admission.failures.map(failure => ({
++          ...failure, symbol: stream.symbol, timeframe: stream.timeframe, candleFile: stream.candleFile,
++        }))),
++      };
+       errorCount = inputAdmission.failures.length;
+-      const expectedCount = inputAdmission.expectedCandles;
+-      const firstCoverageCandle = historicalCandles[0] || null;
+-      const lastCoverageCandle = historicalCandles[historicalCandles.length - 1] || null;
++      const admittedCandles = streams.flatMap(stream => stream.candles.length
++        ? [stream.candles[0], stream.candles.at(-1)] : []);
++      const firstCoverageCandle = admittedCandles.reduce((first, candle) => !first || candle.t < first.t ? candle : first, null);
++      const lastCoverageCandle = admittedCandles.reduce((last, candle) => !last || candle.t > last.t ? candle : last, null);
+       if (inputAdmission.status === 'accepted') {
+-        console.log(`Admitted ${historicalCandles.length.toLocaleString()} historical candles`);
+-        console.log(`Date range: ${new Date(firstCoverageCandle.t).toISOString()} -> ${new Date(lastCoverageCandle.t).toISOString()}`);
++        console.log(`Admitted ${expectedCount.toLocaleString()} historical candles in ${streams.length} native stream(s)`);
+       } else {
+         console.error(`[BacktestRunner] INPUT_REJECTED: ${JSON.stringify(inputAdmission)}`);
+       }
+-
+-      // Process each candle through the trading logic
+-      for (const [rowIndex, ohlcvCandle] of historicalCandles.entries()) {
+-        try {
+-          const traceId = createTraceId('candle');
+-          const traceContext = {
+-            traceId,
+-            source: 'backtest_file',
+-            candleIndex: rowIndex + 1,
+-          };
+-          emitTrace(this.ctx, 'CANDLE_INGRESS', {
+-            traceId,
+-            source: traceContext.source,
+-            symbol,
+-            timeframe,
+-            candleIndex: traceContext.candleIndex,
+-            close: ohlcvCandle.c,
+-            time: ohlcvCandle.t,
+-          });
+-
+-          // ISO avoids applying the seconds/milliseconds heuristic a second
+-          // time to normalized timestamps, including sub-second historical rows.
+-          const processorOhlcData = [
+-            new Date(ohlcvCandle.t).toISOString(),
+-            new Date(ohlcvCandle.etime).toISOString(),
+-            ohlcvCandle.o,
+-            ohlcvCandle.h,
+-            ohlcvCandle.l,
+-            ohlcvCandle.c,
+-            null,
+-            ohlcvCandle.v,
+-            null
+-          ];
+-          attemptedCount++;
+-          const candleResult = this.ctx.handleMarketData({
+-            data: processorOhlcData,
+-            symbol,
+-            timeframe,
+-            traceId,
+-            ...candleScope,
+-          }, traceContext);
+-
+-          if (candleResult?.acceptedAsNew !== true) {
+-            downstreamRejectedCount++;
+-            errorCount++;
+-            processingFailures.push({ rowIndex, code: 'candle_not_accepted', message: 'CandleProcessor did not accept the supplied row as a new candle' });
+-            console.error(`[BacktestRunner] CANDLE_REJECTED: row ${rowIndex}`);
+-            break;
+-          }
+-          acceptedCount++;
+-          lastAcceptedCandle = ohlcvCandle;
+-          await this.ctx.runTradingCycle(symbol, traceId);
+-          processedCount++;
+-
+-          // Progress reporting every 5,000 candles
+-          if (processedCount % 5000 === 0) {
+-            const elapsed = ((Date.now() - startTime) / 1000).toFixed(1);
+-            const rate = (processedCount / (elapsed || 1)).toFixed(0);
+-            console.log(`📊 Progress: ${processedCount.toLocaleString()}/${historicalCandles.length.toLocaleString()} candles (${rate}/sec) | Errors: ${errorCount}`);
+-          }
+-
+-        } catch (err) {
+-          errorCount++;
+-          if (errorCount <= 5) {
+-            console.error(`Error processing candle row ${rowIndex}:`, err.message);
+-          }
+-          processingFailures.push({ rowIndex, code: 'candle_processing_failed', message: err.message });
+-          console.error(err.stack);
+-          break;
+-        }
+-      }
+-
+-      // FIX 2026-03-12: Force-close any open position at backtest end
+-      // This prevents money from staying "locked" in inPosition when backtest ends mid-trade
+-      // FIX 2026-03-26 Bug 11: Use !== 0 to also close short positions (negative values)
+-      const activeTrades = stateManager.getAllTrades();
++      const symbolMarks = new Map();
++      const exhaustedSymbols = new Set();
+       const windowEndPositions = [];
+-      if (activeTrades.length > 0 && !lastAcceptedCandle) {
+-        windowEndFailures.push({ reason: 'no_accepted_terminal_candle', tradeIds: activeTrades.map(trade => trade.orderId || trade.id) });
+-      }
+-      if (activeTrades.length > 0 && lastAcceptedCandle) {
+-        const lastPrice = lastAcceptedCandle.c;
+-        const exitTimestamp = lastAcceptedCandle.t;
+-        for (const trade of activeTrades) {
++      const closeExhaustedSymbol = async (closingSymbol, mark) => {
++        for (const trade of stateManager.getTradesBySymbol(closingSymbol)) {
+           const tradeId = trade.orderId || trade.id;
+           const tradeDirection = this._activeTradeDirectionForWindowEnd(trade);
+           if (!tradeDirection) {
+-            console.error(`[BacktestRunner] BACKTEST_END_CLOSE refused for trade ${tradeId || '<unknown>'}: active_trade_direction_unknown`);
+-            windowEndFailures.push({ tradeId, reason: 'active_trade_direction_unknown' });
+-            windowEndPositions.push(this._windowEndDirectionRefusal(trade, lastPrice, exitTimestamp));
++            windowEndFailures.push({ tradeId, symbol: closingSymbol, reason: 'active_trade_direction_unknown' });
++            windowEndPositions.push(this._windowEndDirectionRefusal(trade, mark.price, mark.eventTimeMs));
+             continue;
+           }
+-
+-          const direction = tradeDirection.toUpperCase();
+-          console.log(`\nBACKTEST_END_CLOSE: Force-closing ${direction} trade ${tradeId} at $${lastPrice.toFixed(2)}`);
++          console.log(`BACKTEST_END_CLOSE: ${tradeDirection.toUpperCase()} ${closingSymbol} trade ${tradeId} at ${mark.price}`);
+           try {
+             const firstNewRecord = this.ctx.backtestRecorder.trades.length;
+             const closed = await this.ctx.executeTrade(
+               { action: tradeDirection === 'long' ? 'SELL' : 'COVER',
+                 confidence: trade.confidence, tradeId, exitReason: 'BACKTEST_END_CLOSE' },
+-              { totalConfidence: trade.confidence },
+-              lastPrice, {}, [], null, null, trade.symbol, trade.timeframe
+-            );
+-            const stillOpen = stateManager.getAllTrades().some(
+-              active => (active.orderId || active.id) === tradeId
+-            );
+-            const recorded = this.ctx.backtestRecorder.trades.slice(firstNewRecord).find(
+-              row => row.tradeId === tradeId && row.isPartialClose === false
++              { totalConfidence: trade.confidence }, mark.price, {}, [], null, null,
++              closingSymbol, trade.timeframe, { executionEventTimeMs: mark.eventTimeMs }
+             );
++            const stillOpen = stateManager.getAllTrades().some(active => (active.orderId || active.id) === tradeId);
++            const recorded = this.ctx.backtestRecorder.trades.slice(firstNewRecord)
++              .find(row => row.tradeId === tradeId && row.isPartialClose === false);
+             if (closed?.success === true && !stillOpen && recorded) {
+-              windowEndPositions.push({ ...recorded,
+-                status: 'closed_at_window_end', includedInTrades: true });
++              windowEndPositions.push({ ...recorded, status: 'closed_at_window_end', includedInTrades: true,
++                terminalSourceTimeframe: mark.timeframe, terminalCandleStartMs: mark.candleStartMs });
+             } else {
+               const reason = closed?.error || closed?.reason
+                 || (closed?.success !== true ? 'window_end_execution_not_successful'
+                   : stillOpen ? 'window_end_position_remains_open' : 'window_end_trade_unrecorded');
+-              windowEndFailures.push({ tradeId, reason });
++              windowEndFailures.push({ tradeId, symbol: closingSymbol, reason });
+               console.error(`[BacktestRunner] BACKTEST_END_CLOSE failed for trade ${tradeId}: ${reason}`);
+             }
+           } catch (err) {
+-            windowEndFailures.push({ tradeId, reason: err.message });
+-            console.error(`BACKTEST_END_CLOSE failed for trade ${tradeId}: ${err.message}`);
++            windowEndFailures.push({ tradeId, symbol: closingSymbol, reason: err.message });
++            console.error(`BACKTEST_END_CLOSE failed for trade ${tradeId}: ${err.stack}`);
+           }
+         }
++      };
++      // Availability is the supplied native interval end. All bars ending at
++      // that time enter their production contexts before any entry snapshot.
++      // Ties follow configured symbol, then observation/entry frame order.
++      while (inputAdmission.status === 'accepted' && streams.some(stream => stream.cursor < stream.candles.length)) {
++        const batchTime = Math.min(...streams.filter(stream => stream.cursor < stream.candles.length)
++          .map(stream => stream.candles[stream.cursor].etime));
++        const batch = streams.filter(stream => stream.candles[stream.cursor]?.etime === batchTime);
++        let currentStream = null;
++        try {
++          for (const stream of batch) {
++            currentStream = stream;
++            const candle = stream.candles[stream.cursor];
++            const traceId = createTraceId('candle');
++            stream.traceId = traceId;
++            const traceContext = { traceId, source: 'backtest_file', candleIndex: stream.cursor + 1 };
++            emitTrace(this.ctx, 'CANDLE_INGRESS', { ...traceContext, symbol: stream.symbol,
++              timeframe: stream.timeframe, close: candle.c, time: candle.t, availableAtMs: batchTime });
++            attemptedCount++; stream.attempted++;
++            const result = this.ctx.handleMarketData({
++              data: [new Date(candle.t).toISOString(), new Date(candle.etime).toISOString(),
++                candle.o, candle.h, candle.l, candle.c, null, candle.v, null],
++              symbol: stream.symbol, timeframe: stream.timeframe, traceId, ...candleScope,
++              sourceEventTime: new Date(batchTime).toISOString(), sourceEventKind: 'historical_native_close',
++            }, traceContext);
++            if (result?.acceptedAsNew !== true) {
++              downstreamRejectedCount++; stream.rejected++; errorCount++;
++              processingFailures.push({ symbol: stream.symbol, timeframe: stream.timeframe, rowIndex: stream.cursor,
++                code: 'candle_not_accepted', message: 'CandleProcessor did not accept the supplied row as a new candle' });
++              break;
++            }
++            acceptedCount++; stream.accepted++;
++            lastAcceptedCandle = candle; stream.lastAccepted = candle;
++            stateManager.updateLastPrice(stream.symbol, candle.c, batchTime);
++            symbolMarks.set(stream.symbol, { price: candle.c, eventTimeMs: batchTime,
++              timeframe: stream.timeframe, candleStartMs: candle.t });
++          }
++          if (errorCount > 0) break;
++          emitTrace(this.ctx, 'REPLAY_BATCH_READY', { eventTimeMs: batchTime,
++            streams: batch.map(stream => ({ symbol: stream.symbol, timeframe: stream.timeframe, rowIndex: stream.cursor })),
++            marks: Object.fromEntries(symbolMarks) });
++          const decisions = [];
++          for (const decisionSymbol of symbolOrder) {
++            for (const decisionTimeframe of entryOrder) {
++              const stream = batch.find(item => item.symbol === decisionSymbol && item.timeframe === decisionTimeframe);
++              if (!stream) continue;
++              const context = this.ctx.getSymbolTimeframeContext(decisionSymbol, decisionTimeframe);
++              const candle = context.priceHistory.at(-1);
++              const closed = confirmedClosedCandleAtBoundary({ candleClosed: true,
++                lastDecisionCandle: context.lastDecisionCandle, incomingCandle: candle,
++                incomingScope: { ...candleScope, timeframe: decisionTimeframe }, symbol: decisionSymbol });
++              if (!closed) continue;
++              const input = this.ctx.captureDecisionInput(decisionSymbol, decisionTimeframe);
++              input.executionEventTimeMs = batchTime;
++              context.lastDecisionCandle = { ...candle };
++              decisions.push({ stream, input });
++            }
++          }
++          // Freeze every same-close decision input before sequential execution;
++          // the normal strategy selector and shared capital/occupancy still apply.
++          for (const { stream, input } of decisions) {
++            currentStream = stream;
++            emitTrace(this.ctx, 'REPLAY_DECISION_CAPTURED', { traceId: stream.traceId,
++              symbol: stream.symbol, timeframe: stream.timeframe, eventTimeMs: batchTime,
++              candleStartMs: input.marketData.timestamp, candleEndMs: input.marketData.etime,
++              historyLength: input.priceHistory.length });
++            await this.ctx.runTradingCycle(stream.symbol, stream.traceId, stream.timeframe, input);
++            entryEvaluationCount++;
++          }
++          for (const stream of batch) { stream.cursor++; stream.processed++; processedCount++; }
++          batchCount++;
++          // A symbol exhausts after its last supplied native close. Closing here,
++          // after all normal cycles at this time, never backdates a later fill or
++          // borrows another symbol's final price. Released capital is then real.
++          for (const closingSymbol of symbolOrder) {
++            const ownedStreams = streams.filter(stream => stream.symbol === closingSymbol);
++            if (exhaustedSymbols.has(closingSymbol) || ownedStreams.length === 0
++              || ownedStreams.some(stream => stream.cursor < stream.candles.length)) continue;
++            const mark = symbolMarks.get(closingSymbol);
++            emitTrace(this.ctx, 'REPLAY_SYMBOL_EXHAUSTED', { symbol: closingSymbol, ...mark });
++            await closeExhaustedSymbol(closingSymbol, mark);
++            exhaustedSymbols.add(closingSymbol);
++          }
++          if (processedCount % 5000 === 0) console.log(`Progress: ${processedCount}/${expectedCount} native candles`);
++        } catch (err) {
++          errorCount++;
++          processingFailures.push({ symbol: currentStream?.symbol, timeframe: currentStream?.timeframe,
++            rowIndex: currentStream?.cursor, code: 'candle_processing_failed', message: err.message });
++          console.error(err.stack);
++          break;
++        }
++      }
++      const remainingTrades = stateManager.getAllTrades();
++      if (remainingTrades.length) {
++        windowEndFailures.push({ reason: 'replay_ended_with_open_positions',
++          tradeIds: remainingTrades.map(trade => trade.orderId || trade.id) });
+       }
+ 
+       // Final summary
+       const totalTime = ((Date.now() - startTime) / 1000).toFixed(1);
+ 
+       // FIX 2026-04-02: Use BacktestRecorder's P&L (correct) instead of StateManager's balance
+       // StateManager.balance never moves since 2026-03-28 per-trade equity refactor —
+       // only realizedPnL changes. BacktestRecorder independently sums each trade's netPnlDollars
+       // which IS the correct final balance. This eliminates the "two different Final Balance" bug
+       // that caused confusion in debugging sessions.
+       const trades = this.ctx.backtestRecorder?.trades || [];
+       this.assertScopedReportTrades(trades);
+       const winners = trades.filter(t => t.netPnlDollars > 0);
+       const losers = trades.filter(t => t.netPnlDollars < 0);
+       const totalPnL = trades.reduce((sum, t) => sum + (t.netPnlDollars || 0), 0);
+       // CRIT-08-followup-A: refuse $10K phantom default in backtest report.
+       // If backtestRecorder.startingBalance is missing, the final balance and
+       // totalReturn would silently report against a phantom $10K start —
+       // a lie about performance. Pre-money fail-loud: throw on missing.
+       // Mercury Dispatch 18 caught: with `??`, an explicit 0 would pass
+       // through and make `totalReturn = (finalBalance / 0 - 1) * 100` = NaN
+       // /Infinity. Guard explicitly on `<= 0` and non-finite (matches
+       // CRIT-01's zero-capital-halt philosophy).
+       const _startingBalance = this.ctx.backtestRecorder?.startingBalance;
+       if (!Number.isFinite(_startingBalance) || _startingBalance <= 0) {
+@@ -540,51 +587,53 @@ class BacktestRunner {
+         console.log(`      📊 Patterns Recorded: ${patternStats.tradeResults || 0}`);
+         console.log(`      ✅ Wins: ${wins}`);
+         console.log(`      ❌ Losses: ${losses}`);
+         console.log(`      📈 Win Rate: ${winRate}%`);
+         console.log(`      🎯 Promoted Patterns: ${patternStats.promoted || 0}`);
+         console.log(`      🔬 Candidates: ${patternStats.candidates || 0}`);
+       }
+ 
+       // Generate backtest report
+       // FIX 2026-04-16: Route to unified output directory
+       const { getRunDir } = require('./OutputPaths');
+       const runTimestamp = Date.now();
+       const configuredOutputRoot = this.ctx.runtimeConfig.paths.backtestOutputDir;
+       const rawReportTag = this.ctx.runtimeConfig.backtest.reportTag || '';
+       const reportTag = rawReportTag.replace(/[^a-zA-Z0-9_.-]/g, '_');
+       const runId = reportTag
+         ? `${runTimestamp}-${process.pid}-${reportTag}-${randomUUID()}`
+         : `${runTimestamp}-${process.pid}-${randomUUID()}`;
+       const runDir = getRunDir(runId);
+       // FIX 2026-04-22: append BACKTEST_REPORT_TAG (uid) to filename when set.
+       // Matrix-sweep sets it per worker — prevents tryReadReport from grabbing another
+       // worker's report via mtime-sort under parallelism. Unset = unchanged filename.
+       // FIX 2026-04-22 (2nd pass): tagged workers write to backtest-results/worker-reports/
+       // instead of project root. Keeps repo root clean; standalone backtests keep legacy path.
+       let reportAssetSuffix = '';
+-      if (this.ctx.runtimeConfig.backtest.candleDataFile && fileScopeAccepted) {
++      if (isBundle) {
++        reportAssetSuffix = '-native-streams';
++      } else if (this.ctx.runtimeConfig.backtest.candleDataFile && fileScopeAccepted) {
+         const reportAssetSlug = deriveReportAssetSlugFromDataFile(
+           this.ctx.runtimeConfig.backtest.candleDataFile, this.ctx.runtimeConfig.execution
+         );
+         reportAssetSuffix = `-${reportAssetSlug}`;
+       } else if (!fileScopeAccepted) {
+         reportAssetSuffix = '-input-rejected';
+       }
+       let reportPath;
+       if (configuredOutputRoot) {
+         reportPath = path.join(runDir, `report${reportAssetSuffix}.json`);
+       } else if (reportTag) {
+         const fs = require('fs');
+         const workerDir = path.join(this.ctx.__dirname, 'backtest-results', 'worker-reports');
+         if (!fs.existsSync(workerDir)) fs.mkdirSync(workerDir, { recursive: true });
+         reportPath = path.join(workerDir, `backtest-report-${runId}-${reportTag}${reportAssetSuffix}.json`);
+       } else {
+         reportPath = path.join(this.ctx.__dirname, `backtest-report-v14MERGED-${runId}${reportAssetSuffix}.json`);
+       }
+ 
+       // FIX 2026-04-21: report.summary now pulls from BacktestRecorder.getSummary() (23 fields)
+       //   Previously summary was a 7-field inline rebuild — matrix-sweep and grid-search consumers
+       //   only saw finalBalance/totalReturn/totalPnL. Now full metric set (profitFactor, expectancy,
+       //   drawdown, streaks, strategy/exit breakdowns) flows into JSON.
+       //   `totalReturn` preserved as alias for grid-search-confidence.js:77 back-compat.
+       const recorderSummary = this.ctx.backtestRecorder?.getSummary
+@@ -607,51 +656,74 @@ class BacktestRunner {
+           errors: errorCount,
+           executionErrors: executionFailures.length,
+           windowEndErrors: windowEndFailures.length,
+           executionComplete,
+         },
+         executionFailures,
+         windowEndFailures,
+         patternMemory: this.ctx.patternChecker?.getMemoryStats ? this.ctx.patternChecker.getMemoryStats() : null,
+         inputAdmission,
+         processingFailures,
+         dataCoverage: {
+           dataFile: dataPath,
+           symbol,
+           timeframe,
+           expectedCandles: expectedCount,
+           validatedCandles: inputAdmission.validatedCandles,
+           attemptedCandles: attemptedCount,
+           acceptedCandles: acceptedCount,
+           rejectedCandles: downstreamRejectedCount,
+           candlesProcessed: processedCount,
+           startTimestamp: firstCoverageCandle?.t ?? null,
+           endTimestamp: lastCoverageCandle?.t ?? null,
+           startIso: firstCoverageCandle ? new Date(firstCoverageCandle.t).toISOString() : null,
+           endIso: lastCoverageCandle ? new Date(lastCoverageCandle.t).toISOString() : null,
+           lastAcceptedTimestamp: lastAcceptedCandle?.t ?? null,
++          lastAvailableTimeMs: lastAcceptedCandle?.etime ?? null,
++          finalMarks: Object.fromEntries(symbolMarks),
++          coverageMode: isBundle ? 'configured_native_streams' : 'single_stream',
+           coverageBasis: 'provided_rows',
++          batchCount,
++          entryEvaluationCount,
++          scheduling: {
++            availability: 'native_interval_end', sameClose: 'ingest_all_then_capture_all_then_evaluate',
++            symbolOrder: [...symbolOrder], observationOrder: [...observationOrder], entryOrder: [...entryOrder],
++            equalTimeMarkOwner: 'last_supplied_frame_in_configured_observation_order',
++            exhaustion: 'close_symbol_after_all_normal_cycles_at_its_last_supplied_close',
++          },
++          streams: streams.map(stream => ({
++            dataFile: stream.candleFile, sha256: stream.sha256, symbol: stream.symbol,
++            declaredSymbol: stream.declaredSymbol, timeframe: stream.timeframe,
++            declaredProvenance: isBundle ? Object.fromEntries(['provider', 'feed', 'adjustment', 'sessionProfile']
++              .filter(key => Object.hasOwn(stream, key)).map(key => [key, stream[key]])) : null,
++            suppliedMetadata: stream.suppliedMetadata, inputAdmission: stream.admission,
++            expectedCandles: stream.admission.expectedCandles, validatedCandles: stream.admission.validatedCandles,
++            attemptedCandles: stream.attempted, acceptedCandles: stream.accepted,
++            rejectedCandles: stream.rejected, candlesProcessed: stream.processed,
++            firstStartMs: stream.candles[0]?.t ?? null, lastStartMs: stream.candles.at(-1)?.t ?? null,
++            lastEndMs: stream.candles.at(-1)?.etime ?? null, lastAcceptedStartMs: stream.lastAccepted?.t ?? null,
++          })),
+           complete: candlesComplete,
+         },
+         metrics: {
+           totalTrades: trades.length,
+           winningTrades: winners.length,
+           losingTrades: losers.length,
+           winRate: trades.length > 0 ? winners.length / trades.length : 0,
+           totalPnL: totalPnL
+         },
+         mtfConfluenceBooster: globalThis.__OGZ_MTF_CONFLUENCE_STATS
+           ? { ...globalThis.__OGZ_MTF_CONFLUENCE_STATS }
+           : null,
+         trades: trades,
+         windowEndPositions,
+         config: {
+           // CRIT-08-followup-B: was hardcoded 10000 — a lie when the run's
+           // actual initialBalance differs (e.g., INITIAL_BALANCE=50000).
+           // The report's summary correctly carries the real value at :228;
+           // config.initialBalance must mirror it, not invent a phantom.
+           initialBalance: initialBalance,
+           tier: getConfigValue('misc.subscriptionTier').toUpperCase(),
+           directionFilter: getConfigValue('pipeline.directionFilter')
+         },
+         timestamp: new Date().toISOString()
+       };
+diff --git a/core/OrderExecutor.js b/core/OrderExecutor.js
+index f0a2d844..3e8c974c 100644
+--- a/core/OrderExecutor.js
++++ b/core/OrderExecutor.js
+@@ -2090,51 +2090,51 @@ class OrderExecutor {
+       console.log('TEST MODE: Would record P&L pattern but SKIPPING - pattern base protected');
+       return false;
+     }
+ 
+     const outcomePnl = this._firstFiniteNumber(pnl);
+     const outcomeHoldTimeMs = this._firstFiniteNumber(holdDuration);
+     const outcomeExitReason = this._firstNonEmptyString(completeTradeResult.exitReason);
+     const outcomeStrategy = this._firstNonEmptyString(trade.entryStrategy, trade.strategy);
+     const missing = [];
+     if (outcomePnl === null) missing.push('pnl');
+     if (outcomeHoldTimeMs === null || outcomeHoldTimeMs < 0) missing.push('holdTimeMs');
+     if (!outcomeExitReason) missing.push('exitReason');
+     if (!outcomeStrategy) missing.push('strategy');
+ 
+     if (missing.length > 0) {
+       this.patternOutcomeRejectedSinceHealth = (this.patternOutcomeRejectedSinceHealth || 0) + 1;
+       console.warn(`[PATTERN][OUTCOME] skipped pattern=${patternName || 'missing-pattern-name'} tradeId=${trade.orderId || trade.id} missing=${missing.join(',')}`);
+       return false;
+     }
+ 
+     const recorded = this.ctx.patternChecker.recordPatternResult(pattern.features, {
+       pnl: outcomePnl,
+       holdTimeMs: outcomeHoldTimeMs,
+       exitReason: outcomeExitReason,
+       strategy: outcomeStrategy,
+-      timestamp: Date.now(),
++      timestamp: this.ctx.backtestMode ? completeTradeResult.exitTime : Date.now(),
+       symbol: trade.symbol,
+       brokerId: trade.brokerId,
+       accountId: trade.accountId,
+       accountIdSource: trade.accountIdSource,
+       assetClass: trade.assetClass,
+       executionMode: trade.executionMode,
+       timeframe: trade.timeframe,
+       scopeKey: trade.scopeKey
+     });
+ 
+     if (!recorded) {
+       this.patternOutcomeRejectedSinceHealth = (this.patternOutcomeRejectedSinceHealth || 0) + 1;
+       console.error(`[PATTERN][OUTCOME] recordPatternResult rejected pattern=${patternName || 'missing-pattern-name'} tradeId=${trade.orderId || trade.id} scopeKey=${trade.scopeKey}`);
+       return false;
+     }
+     console.log(`Pattern learning: ${patternName || 'missing-pattern-name'} -> ${outcomePnl.toFixed(2)}%`);
+     return true;
+   }
+ 
+   _checkPatternOutcomeHealth() {
+     this.tradeExitCount = (this.tradeExitCount || 0) + 1;
+     const rejectedSinceHealth = this.patternOutcomeRejectedSinceHealth || 0;
+     if ((this.tradeExitCount % ConfigLoader.getInternalsFileValue('executionPolicy.orderExecutor.patternHealthEveryExits') !== 0 && rejectedSinceHealth === 0) || this._patternOutcomeRecordingDisabled()) {
+       return null;
+     }
+@@ -3445,54 +3445,54 @@ class OrderExecutor {
+       if (webhookBlockReason) {
+         console.warn(`[WebhookOrder] BLOCKED ${decision.action} ${symbol} before execution/state side effects: ${webhookBlockReason}`);
+         emitTrace(this.ctx, 'ORDER_BLOCKED', {
+           traceId,
+           signalId,
+           symbol,
+           action: decision.action,
+           positionEffect,
+           reason: webhookBlockReason,
+           route: 'webhook',
+           orderQuantity: brokerOrderPlan?.orderQuantity ?? null,
+           quantityUnit: brokerOrderPlan?.quantityUnit ?? null,
+           sizeUsd: brokerOrderPlan?.sizeUsd ?? null,
+         });
+         return blockedReturn(webhookBlockReason, {
+           route: 'webhook',
+           orderAccepted: false,
+           stateMutationSucceeded: false,
+           orderQuantity: brokerOrderPlan?.orderQuantity ?? null,
+           quantityUnit: brokerOrderPlan?.quantityUnit ?? null,
+           sizeUsd: brokerOrderPlan?.sizeUsd ?? null,
+         });
+       }
+     }
+ 
+-    // Replay time belongs to the selected symbol/frame and must survive awaits.
++    // Replay execution time is the native-close availability event, captured before awaits.
+     // Paper/live trades use the local execution time when the result arrives.
+     const replayTimestamp = this.ctx.backtestMode
+-      ? isEntryAction ? decisionInput.marketData.timestamp : this.ctx.runner.getSymbolTimeframeContext(symbol, executionScope.timeframe).marketData.timestamp
++      ? decisionInput.executionEventTimeMs
+       : null;
+     let exitIntent = null;
+     let reservationBlockOverride = null;
+     let liveBrokerOrderAccepted = false;
+     let liveBrokerOrderId = null;
+     let liveBrokerReceiptUnknown = false;
+     let liveBrokerName = null;
+     if (exitPlan) {
+       const submittedAtMs = Date.now();
+       const intentId = this._buildExitIntentId(exitPlan, decision);
+       const expectedRemainingQuantity = Math.max(0, exitPlan.remainingOrderQuantity - exitPlan.orderQuantity);
+       let reserved = await stateManager.reserveExitSlot(exitPlan.tradeId, intentId, {
+         submittedAtMs,
+         sourceEventId: decision.decisionId,
+         exitFraction: exitPlan.stateExitFraction,
+         expectedRemainingQuantity,
+         stateKey: decision.exitIntent?.stateKey || null,
+         tierIndex: decision.exitIntent?.tierIndex,
+         targetQuantity: exitPlan.orderQuantity,
+       });
+       if (reserved?.reason === 'exit_already_pending' && reserved.pendingExitIntent) {
+         const staleResult = await this._reconcilePendingExitIntentForReservation({
+           exitPlan,
+           pendingExitIntent: reserved.pendingExitIntent,
+           traceId,
+@@ -4220,51 +4220,51 @@ class OrderExecutor {
+               size: adjustedPositionSize,
+               patterns: patterns || [],
+               confidence: decision.confidence / 100,
+               entryTime: tradeTimestamp
+             });
+ 
+             if (this.ctx.patternExitShadowMode) {
+               console.log(`[SHADOW] Pattern Exit Tracking Started:`);
+               console.log(`   Pattern Target: ${(exitTracking.patternTarget * 100).toFixed(2)}%`);
+               console.log(`   Pattern Stop: ${(exitTracking.patternStop * 100).toFixed(2)}%`);
+             }
+           }
+ 
+           // Phase 4 REWRITE: executionLayer.trades deleted - backtestRecorder handles trade recording
+ 
+           // CHANGE 2026-01-23: Broadcast BUY trade to dashboard
+           {
+             const openedTrade = this._getActiveTradeById(unifiedResult.orderId);
+             const sentDashboardTrade = this._broadcastDashboardTrade({
+               action: 'BUY',
+               direction: 'long',
+               positionEffect,
+               symbol,
+               price: price,
+               pnl: 0,  // No P&L on entry
+-              timestamp: Date.now(),
++              timestamp: this.ctx.backtestMode ? tradeTimestamp : Date.now(),
+               confidence: decision.confidence
+             }, openedTrade || { orderId: unifiedResult.orderId, symbol });
+             if (sentDashboardTrade) {
+               console.log(`Broadcast BUY trade to dashboard at $${price.toFixed(2)}`);
+             }
+           }
+ 
+           // CHANGE 2026-01-25: Log trade for website proof
+           // CC-SPEC-EVAL-CAPTURE (2/3): forensic identity for entry/exit pairing
+           TradingProofLogger.trade({
+             action: 'BUY',
+             positionEffect,
+             symbol,
+             price: price,
+             size: adjustedPositionSize,
+             // FIX VALUE-USD-DOUBLE-MULT 2026-05-13: adjustedPositionSize is already USD
+             // (see line 109). Prior code multiplied USD × price, producing nonsense values
+             // (e.g. $250 TSLA position recorded as $106,250; $1452 BTC position recorded
+             // as $117M). Internal P&L was correct because StateManager uses the proper
+             // formula independently; this was a display-layer bug.
+             value_usd: adjustedPositionSize,
+             fees: tradeResult.brokerExecution ? tradeResult.brokerExecution.fee : this._calculateOrderFee({
+               notionalUsd: adjustedPositionSize,
+               orderQuantity: entryOrderQuantity,
+               side: 'entry',
+@@ -4484,51 +4484,51 @@ class OrderExecutor {
+               entryPrice: price,
+               direction: 'short',
+               size: adjustedPositionSize,
+               patterns: patterns || [],
+               confidence: decision.confidence / 100,
+               entryTime: tradeTimestamp
+             });
+ 
+             if (this.ctx.patternExitShadowMode) {
+               console.log(`[SHADOW] Pattern Exit Tracking Started (SHORT):`);
+               console.log(`   Pattern Target: ${(exitTracking.patternTarget * 100).toFixed(2)}%`);
+               console.log(`   Pattern Stop: ${(exitTracking.patternStop * 100).toFixed(2)}%`);
+             }
+           }
+ 
+           // Dashboard broadcast for SHORT
+           {
+             const openedTrade = this._getActiveTradeById(unifiedResult.orderId);
+             const sentDashboardTrade = this._broadcastDashboardTrade({
+               action: 'SELL_SHORT',
+               direction: 'short',
+               positionEffect,
+               symbol,
+               price: price,
+               pnl: 0,
+-              timestamp: Date.now(),
++              timestamp: this.ctx.backtestMode ? tradeTimestamp : Date.now(),
+               confidence: decision.confidence
+             }, openedTrade || { orderId: unifiedResult.orderId, symbol });
+             if (sentDashboardTrade) {
+               console.log(`Broadcast SHORT trade to dashboard at $${price.toFixed(2)}`);
+             }
+           }
+ 
+           // Proof logger for SHORT
+           // CC-SPEC-EVAL-CAPTURE (2/3): forensic identity for entry/exit pairing
+           TradingProofLogger.trade({
+             action: 'SELL_SHORT',
+             positionEffect,
+             symbol,
+             price: price,
+             size: adjustedPositionSize,
+             // FIX VALUE-USD-DOUBLE-MULT 2026-05-13: adjustedPositionSize is already USD
+             // (see line 109). Prior code multiplied USD × price, producing nonsense values
+             // (e.g. $250 TSLA position recorded as $106,250; $1452 BTC position recorded
+             // as $117M). Internal P&L was correct because StateManager uses the proper
+             // formula independently; this was a display-layer bug.
+             value_usd: adjustedPositionSize,
+             fees: tradeResult.brokerExecution ? tradeResult.brokerExecution.fee : this._calculateOrderFee({
+               notionalUsd: adjustedPositionSize,
+               orderQuantity: entryOrderQuantity,
+               side: 'entry',
+@@ -4881,70 +4881,70 @@ class OrderExecutor {
+             });
+ 
+             // Calculate display values
+             // FIX VALUE-USD-DOUBLE-MULT 2026-05-13: usdAmount IS USD per L756 comment.
+             // Prior code computed sellValue = usdAmount × price and entryValue = usdAmount
+             // × entryPrice, then profitLoss = sellValue - entryValue = usdAmount × (price -
+             // entryPrice). Units: USD × $. The bot balance was correct because StateManager
+             // computes P&L independently; this profitLoss was display-only and read by
+             // notifyTradeClose/Discord/explanation strings (all paths skipped under
+             // BACKTEST_FAST or with TRAI disabled, which is why anchor was unaffected).
+             // Correct formula for USD-denominated position: pnl = usd × (priceDelta / entry).
+             const usdAmount = executedExitPlan ? executedExitPlan.sizeUsd : longExitSizeUsd;
+             const sellValue = usdAmount;  // already USD — for display
+             const profitLoss = buyTrade.entryPrice > 0
+               ? usdAmount * ((price - buyTrade.entryPrice) / buyTrade.entryPrice)
+               : 0;
+             console.log(`CP8: SELL COMPLETE - New Balance: $${stateManager.get('balance')} (received $${sellValue.toFixed(2)}, P&L: $${profitLoss.toFixed(2)})`);
+ 
+             // CHANGE 2026-02-01: Send notifications for trade close with P&L
+             // BACKTEST_FAST: Skip notifications during backtest
+             if (!this.ctx.backtestFast) {
+               this.ctx.notifyTradeClose({
+                 pnl: profitLoss,
+                 entryPrice: buyTrade.entryPrice,
+                 exitPrice: price,
+-                duration: `${Math.round((Date.now() - buyTrade.entryTime) / 60000)}m`
++                duration: `${Math.round(((this.ctx.backtestMode ? tradeTimestamp : Date.now()) - buyTrade.entryTime) / 60000)}m`
+               }).catch(err => console.warn(`Telegram notify failed: ${err.message}`));
+ 
+               // CHANGE 2026-02-01: Re-enable Discord notifications for SELL
+               this.ctx.discordNotifier.notifyTrade('sell', price, usdAmount, profitLoss);
+ 
+             }
+ 
+             // Phase 4 REWRITE: executionLayer.trades deleted - backtestRecorder handles trade recording
+ 
+             // CHANGE 2026-01-23: Broadcast SELL trade to dashboard
+             {
+               const sentDashboardTrade = this._broadcastDashboardTrade({
+                 action: 'SELL',
+                 direction: 'long',
+                 positionEffect,
+                 symbol,
+                 price: price,
+                 pnl: completeTradeResult.pnlDollars,
+-                timestamp: Date.now(),
++                timestamp: this.ctx.backtestMode ? tradeTimestamp : Date.now(),
+                 duration: `${(holdDuration / 60000).toFixed(1)}m`,
+                 confidence: decision.confidence
+               }, completeTradeResult);
+               if (sentDashboardTrade) {
+                 console.log(`Broadcast SELL trade to dashboard at $${price.toFixed(2)} (P&L: $${completeTradeResult.pnlDollars.toFixed(2)})`);
+               }
+             }
+ 
+             // CHANGE 2026-01-25: Log trade for website proof
+             // CC-SPEC-EVAL-CAPTURE (2/3): forensic identity for entry/exit pairing
+             TradingProofLogger.trade({
+               action: 'SELL',
+               positionEffect,
+               symbol,
+               price: price,
+               size: usdAmount,
+               value_usd: sellValue,
+               fees: tradeResult.brokerExecution ? tradeResult.brokerExecution.fee : this._calculateOrderFee({
+                 notionalUsd: sellValue,
+                 orderQuantity: longExitFeeQuantity,
+                 side: 'exit',
+               }),
+               reason: completeTradeResult.exitReason,
+               confidence: decision.confidence,
+               traceId,
+@@ -4993,51 +4993,51 @@ class OrderExecutor {
+             // 3.5 CHANGE 2026-02-14: Wire RiskManager trade tracking (was NEVER CALLED)
+             // Updates RiskManager's own-fill realized P&L ledger for Trey drawdown-law reporting.
+             const longResultPnlDollars = this._firstFiniteNumber(completeTradeResult.pnlDollars);
+             const longResultPnlPercent = this._firstFiniteNumber(completeTradeResult.pnl);
+             const longResultStrategy = this._firstNonEmptyString(buyTrade.entryStrategy, buyTrade.strategy);
+ 
+             if (this.ctx.riskManager && longResultPnlDollars !== null) {
+ 	              this.ctx.riskManager.recordTradeResult({
+ 	                success: pnl >= 0,
+ 	                pnl: longResultPnlDollars,
+ 	                pnlPercent: longResultPnlPercent,
+ 	                symbol,
+ 	                strategy: longResultStrategy,
+ 	                venue: buyTrade.executionVenue || buyTrade.venue || buyTrade.brokerId || null,
+ 	                brokerId: buyTrade.brokerId,
+ 	                accountId: buyTrade.accountId,
+ 	                accountIdSource: buyTrade.accountIdSource,
+ 	                executionMode: buyTrade.executionMode,
+ 	                simulated: this.ctx.backtestMode === true || this.ctx.paperTrading === true,
+ 	                fillId: closeResult.fillId,
+ 	                tradeId: closeResult.tradeId,
+ 	                reconciliationPnl: Number.isFinite(closeResult.netRealizedResult) && Number.isFinite(buyTrade.entryFee) &&
+ 	                  Number.isFinite(closeResult.filledQuantity) && Number.isFinite(buyTrade.entryOrderQuantity) && buyTrade.entryOrderQuantity > 0
+ 	                  ? closeResult.netRealizedResult - buyTrade.entryFee * closeResult.filledQuantity / buyTrade.entryOrderQuantity
+ 	                  : null,
+-	                timestamp: new Date().toISOString()
++	                timestamp: new Date(this.ctx.backtestMode ? tradeTimestamp : Date.now()).toISOString()
+ 	              });
+             } else if (this.ctx.riskManager) {
+               console.warn('[RISK] Skipped trade result update: missing finite P&L dollars');
+             }
+ 
+             const traiLearningIndicators = this._buildTraiLearningIndicators(buyTrade);
+             const traiLearningTrend = buyTrade.entryIndicators?.trend ?? buyTrade.indicators?.trend ?? null;
+             const traiLearningVolatility = this._firstFiniteNumber(
+               buyTrade.entryIndicators?.volatility,
+               buyTrade.indicators?.volatility
+             );
+ 
+             // 4. CHANGE 2026-02-13: Re-enable TradeLogger with comprehensive breakdown
+             try {
+               this.ctx.logTrade({
+                 // Basic trade info
+                 type: 'SELL',
+                 action: 'SELL',
+                 positionEffect,
+                 orderId: buyTrade.orderId,
+                 tradeId: buyTrade.orderId,
+                 direction: 'long',
+                 symbol,
+                 strategyName: buyTrade.entryStrategy,
+                 entryPrice: buyTrade.entryPrice || buyTrade.price,
+@@ -5121,51 +5121,51 @@ class OrderExecutor {
+                 decisionId: traiDecisionData.decisionId,
+                 symbol,
+                 brokerId: buyTrade.brokerId,
+                 accountId: buyTrade.accountId,
+                 accountIdSource: buyTrade.accountIdSource,
+                 assetClass: buyTrade.assetClass,
+                 executionMode: buyTrade.executionMode,
+                 timeframe: buyTrade.timeframe,
+                 scopeKey: buyTrade.scopeKey,
+                 strategy: buyTrade.entryStrategy,
+                 exitReason: completeTradeResult.exitReason,
+                 profitLoss: profitLoss,
+                 profitLossPercent: pnl,
+                 holdDuration: holdDuration,
+                 features: traiEntryFeatures,
+                 entry: {
+                   price: buyTrade.entryPrice || buyTrade.price,
+                   timestamp: buyTrade.entryTime,
+                   features: traiEntryFeatures,
+                   indicators: traiLearningIndicators,
+                   trend: traiLearningTrend,
+                   volatility: traiLearningVolatility
+                 },
+                 exit: {
+                   price: price,
+-                  timestamp: Date.now(),
++                  timestamp: this.ctx.backtestMode ? tradeTimestamp : Date.now(),
+                   indicators: {
+                     rsi: indicators.rsi,
+                     macd: indicators.macd?.macd ?? null,
+                     macdHistogram: indicators.macd?.histogram ?? null
+                   },
+                   trend: indicators.trend ?? null,
+                   reason: completeTradeResult.exitReason
+                 },
+                 indicators: traiLearningIndicators,
+                 trend: traiLearningTrend,
+                 volatility: traiLearningVolatility,
+                 traiConfidence: traiDecisionData.traiConfidence,
+                 originalConfidence: traiDecisionData.originalConfidence
+               });
+               this.pendingTraiDecisions.delete(buyTrade.orderId);
+               if (traiRecorded) {
+                 console.log(`[TRAI] Learning from ${pnl >= 0 ? 'WIN' : 'LOSS'}: ${pnl.toFixed(2)}% ($${profitLoss.toFixed(2)})`);
+               } else {
+                 console.warn(`[TRAI] Learning skipped for ${buyTrade.orderId}: pattern outcome was not recorded`);
+               }
+             }
+           }
+ 
+           // Stop pattern exit tracking
+           if (this.ctx.patternExitModel) {
+@@ -5470,68 +5470,68 @@ class OrderExecutor {
+             success: true,
+             operation: 'applyFill',
+             orderId: shortTrade.orderId,
+             intentId: exitIntent?.intentId || null,
+             fillId: closeResult.fillId || null,
+             price,
+             pnlDollars: completeTradeResult.pnlDollars ?? closeResult.pnl ?? null,
+             exitReason: completeTradeResult.exitReason ?? null,
+             closed: Number.isFinite(Number(closeResult.remainingOrderQuantity))
+               ? Number(closeResult.remainingOrderQuantity) <= 0
+               : null,
+             filledQuantity: closeResult.filledQuantity ?? null,
+             remainingOrderQuantity: closeResult.remainingOrderQuantity ?? null,
+             position: afterCoverState.position,
+             balance: afterCoverState.balance,
+           });
+           const profitLoss = completeTradeResult.pnlDollars;
+           console.log(`CP8-COVER: COVER COMPLETE - New Balance: $${afterCoverState.balance} (P&L: $${profitLoss.toFixed(2)})`);
+ 
+           // Notifications
+           if (!this.ctx.backtestFast) {
+             this.ctx.notifyTradeClose({
+               pnl: profitLoss,
+               entryPrice: shortTrade.entryPrice,
+               exitPrice: price,
+-              duration: `${Math.round((Date.now() - shortTrade.entryTime) / 60000)}m`,
++              duration: `${Math.round(((this.ctx.backtestMode ? tradeTimestamp : Date.now()) - shortTrade.entryTime) / 60000)}m`,
+               direction: 'short'
+             }).catch(err => console.warn(`Telegram notify failed: ${err.message}`));
+ 
+             this.ctx.discordNotifier.notifyTrade('cover', price, shortSize, profitLoss);
+ 
+           }
+ 
+           // Dashboard broadcast for COVER
+           {
+             const sentDashboardTrade = this._broadcastDashboardTrade({
+               action: 'COVER',
+               direction: 'short',
+               positionEffect,
+               symbol,
+               price: price,
+               pnl: completeTradeResult.pnlDollars,
+-              timestamp: Date.now(),
++              timestamp: this.ctx.backtestMode ? tradeTimestamp : Date.now(),
+               duration: `${(holdDuration / 60000).toFixed(1)}m`,
+               confidence: decision.confidence
+             }, completeTradeResult);
+             if (sentDashboardTrade) {
+               console.log(`Broadcast COVER trade to dashboard at $${price.toFixed(2)} (P&L: $${completeTradeResult.pnlDollars.toFixed(2)})`);
+             }
+           }
+ 
+           try {
+             this.ctx.logTrade({
+               type: 'COVER',
+               action: 'COVER',
+               positionEffect,
+               orderId: shortTrade.orderId,
+               tradeId: shortTrade.orderId,
+               direction: 'short',
+               symbol,
+               strategyName: shortTrade.entryStrategy,
+               entryPrice: shortTrade.entryPrice || shortTrade.price,
+               exitPrice: price,
+               currentPrice: price,
+               size: shortSize,
+               pnl: completeTradeResult.pnlDollars,
+               pnlPercent: pnl,
+               fees: this._calculateRoundTripFees({
+@@ -5605,94 +5605,94 @@ class OrderExecutor {
+           });
+ 
+           // Risk manager update
+           this._recordClosedTradePatternOutcome(shortTrade, completeTradeResult, pnl, holdDuration);
+           this._checkPatternOutcomeHealth();
+ 
+           if (this.ctx.riskManager && shortResultPnlDollars !== null) {
+ 	            this.ctx.riskManager.recordTradeResult({
+ 	              success: pnl >= 0,
+ 	              pnl: shortResultPnlDollars,
+ 	              pnlPercent: this._firstFiniteNumber(completeTradeResult.pnl),
+ 	              symbol,
+ 	              strategy: shortResultStrategy,
+ 	              venue: shortTrade.executionVenue || shortTrade.venue || shortTrade.brokerId || null,
+ 	              brokerId: shortTrade.brokerId,
+ 	              accountId: shortTrade.accountId,
+ 	              accountIdSource: shortTrade.accountIdSource,
+ 	              executionMode: shortTrade.executionMode,
+ 	              simulated: this.ctx.backtestMode === true || this.ctx.paperTrading === true,
+ 	              fillId: closeResult.fillId,
+ 	              tradeId: closeResult.tradeId,
+ 	              reconciliationPnl: Number.isFinite(closeResult.netRealizedResult) && Number.isFinite(shortTrade.entryFee) &&
+ 	                Number.isFinite(closeResult.filledQuantity) && Number.isFinite(shortTrade.entryOrderQuantity) && shortTrade.entryOrderQuantity > 0
+ 	                ? closeResult.netRealizedResult - shortTrade.entryFee * closeResult.filledQuantity / shortTrade.entryOrderQuantity
+ 	                : null,
+-	              timestamp: new Date().toISOString()
++	              timestamp: new Date(this.ctx.backtestMode ? tradeTimestamp : Date.now()).toISOString()
+ 	            });
+           } else if (this.ctx.riskManager) {
+             console.warn('[RISK] Skipped short trade result update: missing finite P&L dollars');
+           }
+ 
+           // TRAI learning — mirror SELL path for short trade outcomes
+           if (this.ctx.trai && this.pendingTraiDecisions?.has(shortTrade.orderId)) {
+             const traiDecisionData = this.pendingTraiDecisions.get(shortTrade.orderId);
+             const traiLearningIndicators = this._buildTraiLearningIndicators(shortTrade);
+             const traiLearningTrend = shortTrade.entryIndicators?.trend ?? shortTrade.indicators?.trend ?? null;
+             const traiLearningVolatility = this._firstFiniteNumber(
+               shortTrade.entryIndicators?.volatility,
+               shortTrade.indicators?.volatility
+             );
+             const traiEntryFeatures = this._entryPatternFeaturesForTrai(shortTrade);
+             const traiRecorded = this.ctx.trai.recordTradeOutcome({
+               tradeId: shortTrade.orderId,
+               decisionId: traiDecisionData.decisionId,
+               symbol,
+               brokerId: shortTrade.brokerId,
+               accountId: shortTrade.accountId,
+               accountIdSource: shortTrade.accountIdSource,
+               assetClass: shortTrade.assetClass,
+               executionMode: shortTrade.executionMode,
+               timeframe: shortTrade.timeframe,
+               scopeKey: shortTrade.scopeKey,
+               strategy: shortTrade.entryStrategy,
+               exitReason: completeTradeResult.exitReason,
+               profitLoss: profitLoss,
+               profitLossPercent: pnl,
+               holdDuration: holdDuration,
+               features: traiEntryFeatures,
+               entry: {
+                 price: shortTrade.entryPrice || shortTrade.price,
+                 timestamp: shortTrade.entryTime,
+                 features: traiEntryFeatures,
+                 indicators: traiLearningIndicators,
+                 trend: traiLearningTrend,
+                 volatility: traiLearningVolatility
+               },
+               exit: {
+                 price: price,
+-                timestamp: Date.now(),
++                timestamp: this.ctx.backtestMode ? tradeTimestamp : Date.now(),
+                 indicators: {
+                   rsi: indicators.rsi,
+                   macd: indicators.macd?.macd ?? null,
+                   macdHistogram: indicators.macd?.histogram ?? null
+                 },
+                 trend: indicators.trend ?? null,
+                 reason: completeTradeResult.exitReason
+               },
+               indicators: traiLearningIndicators,
+               trend: traiLearningTrend,
+               volatility: traiLearningVolatility,
+               traiConfidence: traiDecisionData.traiConfidence,
+               originalConfidence: traiDecisionData.originalConfidence
+             });
+             this.pendingTraiDecisions.delete(shortTrade.orderId);
+             if (traiRecorded) {
+               console.log(`[TRAI] Learning from SHORT ${pnl >= 0 ? 'WIN' : 'LOSS'}: ${pnl.toFixed(2)}% ($${profitLoss.toFixed(2)})`);
+             } else {
+               console.warn(`[TRAI] Learning skipped for SHORT ${shortTrade.orderId}: pattern outcome was not recorded`);
+             }
+           }
+ 
+           // Pattern exit model
+           if (this.ctx.patternExitModel && typeof this.ctx.patternExitModel.stopTracking === 'function') {
+             this.ctx.patternExitModel.stopTracking({
+diff --git a/core/TradingLoop.js b/core/TradingLoop.js
+index 95573b5d..14374695 100644
+--- a/core/TradingLoop.js
++++ b/core/TradingLoop.js
+@@ -1077,167 +1077,171 @@ class TradingLoop {
+     const exitTimeframe = symCtx.timeframe;
+     const marketData = this._resolveSymbolMarketData(symbol, symCtx);
+     const stateLastPrice = typeof stateManager.getLastPrice === 'function'
+       ? stateManager.getLastPrice(symbol)
+       : null;
+     const price = Number.isFinite(stateLastPrice) && stateLastPrice > 0
+       ? stateLastPrice
+       : marketData?.price;
+     const priceSource = Number.isFinite(stateLastPrice) && stateLastPrice > 0
+       ? 'state_last_price'
+       : (marketData?.priceSource || 'market_data');
+     const priceHistory = symCtx.priceHistory;
+     const indicatorEngine = symCtx.indicatorEngine;
+     const fibonacciDetector = symCtx.fibonacciDetector;
+     const dtoState = indicatorEngine.getSnapshot();
+     const indicators = dtoState.indicators || {};
+     indicators.volatility = indicators.atr ?? null;
+     indicators.trend = indicators.superTrendDirection ?? null;
+     let nearestFibLevel = null;
+     if (fibonacciDetector) {
+       const fibLevels = fibonacciDetector.update(priceHistory);
+       if (fibLevels) nearestFibLevel = fibonacciDetector.getNearestLevel(price);
+     }
+     const rawIndicatorState = typeof indicatorEngine.getRawState === 'function' ? indicatorEngine.getRawState() : null;
+     const nearestStructure = this._nearestStructure(price, nearestFibLevel, rawIndicatorState?.sr);
+-    return { exitTimeframe, marketData, price, priceSource, priceHistory, indicators, nearestStructure };
++    const priceEventTimeMs = priceSource === 'state_last_price'
++      ? stateManager.get('lastPriceTimes').get(symbol)
++      : marketData?.eventTimeMs ?? marketData?.timestamp;
++    return { exitTimeframe, marketData, price, priceSource, priceEventTimeMs, priceHistory, indicators, nearestStructure };
+   }
+ 
+   async _checkExitsOnly(symbol) {
+     const traceId = createTraceId('trace');
+     emitTrace(this.ctx, 'EXIT_ONLY_START', { traceId, symbol });
+     const activeTrades = stateManager.getTradesBySymbol(symbol);
+     if (activeTrades.length === 0) return;
+     const exitEvaluations = [];
+ 
+     for (const activeTrade of activeTrades) {
+-      const { exitTimeframe, marketData, price, priceSource, priceHistory, indicators, nearestStructure } = this._getTradeExitContext(symbol, activeTrade);
++      const { exitTimeframe, marketData, price, priceSource, priceEventTimeMs, priceHistory, indicators, nearestStructure } = this._getTradeExitContext(symbol, activeTrade);
++      const replayInput = this.ctx.backtestMode ? { executionEventTimeMs: priceEventTimeMs } : undefined;
+       if (!Number.isFinite(price) || price <= 0) {
+         this._diag('EXIT_ONLY_NO_PRICE', { symbol, marketSymbol: this.ctx.marketData?.symbol || 'missing' });
+         emitTrace(this.ctx, 'ANALYSIS_SKIP', { traceId, symbol, reason: 'no_scoped_price', source: 'exit_only', route: 'symbolTimeframeContext', marketSymbol: this.ctx.marketData?.symbol || null, timeframe: exitTimeframe });
+         this._writeDecisionAutopsy({ traceId, symbol, price, priceHistory, marketData, skipReason: 'no_scoped_price', decision: { action: 'HOLD' }, activeTrades, source: 'exit_only', timeframe: exitTimeframe });
+         continue;
+       }
+ 
+       const consistencyDecision = this._buildTtpConsistencyExitDecision(
+         activeTrade,
+         price,
+         symbol,
+         traceId,
+         'exit_only',
+         exitTimeframe
+       );
+       if (consistencyDecision) {
+         exitEvaluations.push({
+           checker: 'ttp_consistency_profit_cap',
+           tradeId: activeTrade.id || activeTrade.orderId || null,
+           symbol: activeTrade.symbol || symbol,
+           shouldExit: true,
+           exitReason: consistencyDecision.exitReason,
+           exitFraction: consistencyDecision.exitFraction ?? null,
+           confidence: consistencyDecision.confidence,
+         });
+         this._writeDecisionAutopsy({
+           traceId,
+           symbol,
+           price,
+           priceHistory,
+           marketData,
+           indicators,
+           decision: consistencyDecision,
+           activeTrades,
+           exitEvaluations,
+           source: 'exit_only',
+           timeframe: exitTimeframe,
+         });
+-        await this.ctx.executeTrade(consistencyDecision, { totalConfidence: 100 }, price, indicators, [], null, null, symbol, exitTimeframe);
++        await this.ctx.executeTrade(consistencyDecision, { totalConfidence: 100 }, price, indicators, [], null, null, symbol, exitTimeframe, replayInput);
+         return;
+       }
+ 
+       exitContractManager.updateMaxProfit(activeTrade, price);
+ 
+       const exitCheck = exitContractManager.checkExitConditions(activeTrade, price, {
+         indicators,
+         priceHistory,
+-        currentTime: this.ctx.backtestMode ? marketData.timestamp : Date.now(),
++        currentTime: this.ctx.backtestMode ? priceEventTimeMs : Date.now(),
+         currentPosition: stateManager.get('position'),
+         currentPrice: price,
+         nearestStructure,
+         priceSource,
+-        eventTimeMs: marketData?.eventTimeMs ?? marketData?.timestamp ?? null,
+-        receivedAtMs: marketData?.receivedAtMs ?? Date.now(),
+-        nowMs: Date.now(),
++        eventTimeMs: this.ctx.backtestMode ? priceEventTimeMs : marketData?.eventTimeMs ?? marketData?.timestamp ?? null,
++        receivedAtMs: this.ctx.backtestMode ? priceEventTimeMs : marketData?.receivedAtMs ?? Date.now(),
++        nowMs: this.ctx.backtestMode ? priceEventTimeMs : Date.now(),
+         executionMode: this.ctx.config?.executionMode,
+         brokerId: this.ctx.config?.brokerId,
+         accountId: this.ctx.config?.accountId,
+         assetClass: this.ctx.config?.assetClass,
+         timeframe: exitTimeframe,
+         symbol,
+         intentId: `${traceId}:profit:${activeTrade.id || activeTrade.orderId}`,
+         traceId,
+         signalId: `${traceId}:exit`
+       });
+ 
+       if (exitCheck.shouldExit) {
+         const isClosingShort = this._isClosingShort(activeTrade);
+         const action = isClosingShort ? 'COVER' : 'SELL';
+         const exitConfidence = this._exitConfidenceOrNull(exitCheck);
+         const exitDecision = {
+           action,
+           positionEffect: positionEffectFromAction(action),
+           confidence: exitConfidence,
+           exitReason: exitCheck.exitReason,
+           exitFraction: exitCheck.exitFraction,
+           exitIntent: exitCheck.exitIntent,
+           tradeId: activeTrade.id || activeTrade.orderId,
+           traceId,
+           signalId: `${traceId}:exit`
+         };
+         exitEvaluations.push({
+           checker: 'exit_contract_manager',
+           tradeId: activeTrade.id || activeTrade.orderId || null,
+           symbol: activeTrade.symbol || symbol,
+           shouldExit: true,
+           exitReason: exitCheck.exitReason || null,
+           exitFraction: exitCheck.exitFraction ?? null,
+           confidence: exitCheck.confidence ?? null,
+           details: exitCheck.details || null,
+         });
+         this._writeDecisionAutopsy({
+           traceId,
+           symbol,
+           price,
+           priceHistory,
+           marketData,
+           indicators,
+           decision: exitDecision,
+           activeTrades,
+           exitEvaluations,
+           source: 'exit_only',
+           timeframe: exitTimeframe,
+         });
+-        await this.ctx.executeTrade(exitDecision, { totalConfidence: exitConfidence }, price, indicators, [], null, null, symbol, exitTimeframe);
++        await this.ctx.executeTrade(exitDecision, { totalConfidence: exitConfidence }, price, indicators, [], null, null, symbol, exitTimeframe, replayInput);
+         return;
+       }
+       exitEvaluations.push({
+         checker: 'exit_contract_manager',
+         tradeId: activeTrade.id || activeTrade.orderId || null,
+         symbol: activeTrade.symbol || symbol,
+         shouldExit: false,
+         exitReason: exitCheck.exitReason || null,
+         confidence: exitCheck.confidence ?? null,
+         details: exitCheck.details || null,
+         profitPlannerSkipped: exitCheck.profitPlannerSkipped ?? null,
+         profitPlannerMissing: exitCheck.profitPlannerMissing ?? null,
+         profitStopUpdate: exitCheck.profitStopUpdate ?? null,
+       });
+       this._writeDecisionAutopsy({
+         traceId,
+         symbol,
+         price,
+         priceHistory,
+         marketData,
+         indicators,
+         decision: { action: 'HOLD', confidence: 0 },
+         activeTrades,
+         exitEvaluations,
+         skipReason: 'no_exit_condition',
+@@ -1505,58 +1509,58 @@ class TradingLoop {
+           symbol,
+           traceId,
+           'candle_exit',
+           tradeExit.exitTimeframe
+         );
+         if (consistencyDecision) {
+           exitEvaluations.push({
+             checker: 'ttp_consistency_profit_cap',
+             tradeId: activeTrade.id || activeTrade.orderId || null,
+             symbol: activeTrade.symbol || symbol,
+             shouldExit: true,
+             exitReason: consistencyDecision.exitReason,
+             exitFraction: consistencyDecision.exitFraction ?? null,
+             confidence: consistencyDecision.confidence,
+           });
+           decision = consistencyDecision;
+           selectedExitContext = tradeExit;
+           break;
+         }
+ 
+         exitContractManager.updateMaxProfit(activeTrade, tradeExit.price);
+ 
+         const exitCheck = exitContractManager.checkExitConditions(activeTrade, tradeExit.price, {
+           indicators: tradeExit.indicators,
+           priceHistory: tradeExit.priceHistory,
+-          currentTime: this.ctx.backtestMode ? tradeExit.marketData.timestamp : Date.now(),
++          currentTime: this.ctx.backtestMode ? decisionInput.executionEventTimeMs : Date.now(),
+           currentPosition: stateManager.get('position'),
+           currentPrice: tradeExit.price,
+           nearestStructure: tradeExit.nearestStructure,
+-          priceSource: tradeExit.marketData?.priceSource || 'market_data',
+-          eventTimeMs: tradeExit.marketData?.eventTimeMs ?? tradeExit.marketData?.timestamp ?? null,
+-          receivedAtMs: tradeExit.marketData?.receivedAtMs ?? Date.now(),
+-          nowMs: Date.now(),
++          priceSource: this.ctx.backtestMode ? tradeExit.priceSource : tradeExit.marketData?.priceSource || 'market_data',
++          eventTimeMs: this.ctx.backtestMode ? tradeExit.priceEventTimeMs : tradeExit.marketData?.eventTimeMs ?? tradeExit.marketData?.timestamp ?? null,
++          receivedAtMs: this.ctx.backtestMode ? decisionInput.executionEventTimeMs : tradeExit.marketData?.receivedAtMs ?? Date.now(),
++          nowMs: this.ctx.backtestMode ? decisionInput.executionEventTimeMs : Date.now(),
+           executionMode: this.ctx.config?.executionMode,
+           brokerId: this.ctx.config?.brokerId,
+           accountId: this.ctx.config?.accountId,
+           assetClass: this.ctx.config?.assetClass,
+           timeframe: tradeExit.exitTimeframe,
+           symbol,
+           intentId: `${traceId}:profit:${activeTrade.id || activeTrade.orderId}`,
+           traceId,
+           signalId: `${traceId}:exit`
+         });
+ 
+         if (exitCheck.shouldExit) {
+           exitEvaluations.push({
+             checker: 'exit_contract_manager',
+             tradeId: activeTrade.id || activeTrade.orderId || null,
+             symbol: activeTrade.symbol || symbol,
+             shouldExit: true,
+             exitReason: exitCheck.exitReason || null,
+             exitFraction: exitCheck.exitFraction ?? null,
+             confidence: exitCheck.confidence ?? null,
+             details: exitCheck.details || null,
+           });
+           console.log(`[EXIT-CONTRACT] ${exitCheck.details}`);
+           // Determine correct exit action based on what we're closing
+           const isClosingShort = this._isClosingShort(activeTrade);
+diff --git a/foundation/ConfigLoader.js b/foundation/ConfigLoader.js
+index 07be7cbb..96c06af3 100644
+--- a/foundation/ConfigLoader.js
++++ b/foundation/ConfigLoader.js
+@@ -773,92 +773,92 @@ function validateRunDescriptor(raw, descriptorPath) {
+     const allowed = new Set([...required, ...optional]);
+     const missing = required.filter(key => !Object.prototype.hasOwnProperty.call(value, key));
+     const unknown = Object.keys(value).filter(key => !allowed.has(key));
+     if (missing.length || unknown.length) {
+       throw new Error(
+         `[ConfigLoader] Backtest run descriptor ${label} has invalid keys`
+         + `${missing.length ? `; missing ${missing.join(', ')}` : ''}`
+         + `${unknown.length ? `; unknown ${unknown.join(', ')}` : ''}`
+       );
+     }
+   };
+   assertExactKeys(
+     raw,
+     'root',
+     ['schemaVersion', 'launchProfile', 'identity', 'data', 'report', 'state', 'services', 'feeProfile'],
+     ['tuningProfile', 'overrides']
+   );
+   if (raw.schemaVersion !== 1) throw new Error('[ConfigLoader] Backtest run descriptor schemaVersion must be 1');
+   if (typeof raw.launchProfile !== 'string' || raw.launchProfile.trim() === '') {
+     throw new Error('[ConfigLoader] Backtest run descriptor launchProfile is required');
+   }
+   for (const section of ['identity', 'data', 'report', 'state', 'services']) {
+     if (!isPlainObject(raw[section])) throw new Error(`[ConfigLoader] Backtest run descriptor ${section} must be an object`);
+   }
+   assertExactKeys(raw.identity, 'identity', ['broker', 'assetClass', 'tradingPair', 'symbols', 'candleTimeframe']);
+-  assertExactKeys(raw.data, 'data', ['candleFile']);
++  assertExactKeys(raw.data, 'data', Object.hasOwn(raw.data, 'streams') ? ['streams'] : ['candleFile']);
+   assertExactKeys(raw.report, 'report', ['tag', 'outputDir']);
+   assertExactKeys(raw.state, 'state', ['stateFile', 'dataDir', 'freshStart']);
+   assertExactKeys(raw.services, 'services', ['dashboard', 'notifications', 'sentry', 'webhookOrders']);
+   for (const key of ['broker', 'assetClass', 'tradingPair', 'candleTimeframe']) {
+     if (typeof raw.identity[key] !== 'string' || raw.identity[key].trim() === '') {
+       throw new Error(`[ConfigLoader] Backtest run descriptor identity.${key} is required`);
+     }
+   }
+   if (!Array.isArray(raw.identity.symbols) || raw.identity.symbols.length === 0 || raw.identity.symbols.some(symbol => typeof symbol !== 'string' || symbol.trim() === '')) {
+     throw new Error('[ConfigLoader] Backtest run descriptor identity.symbols must be a non-empty string array');
+   }
+-  for (const [section, key] of [['data', 'candleFile'], ['report', 'tag'], ['report', 'outputDir'], ['state', 'stateFile'], ['state', 'dataDir']]) {
++  for (const [section, key] of [...(Object.hasOwn(raw.data, 'streams') ? [] : [['data', 'candleFile']]), ['report', 'tag'], ['report', 'outputDir'], ['state', 'stateFile'], ['state', 'dataDir']]) {
+     if (typeof raw[section][key] !== 'string' || raw[section][key].trim() === '') {
+       throw new Error(`[ConfigLoader] Backtest run descriptor ${section}.${key} must be a non-empty string`);
+     }
+   }
+   if (typeof raw.state.freshStart !== 'boolean') {
+     throw new Error('[ConfigLoader] Backtest run descriptor state.freshStart must be boolean');
+   }
+   for (const key of ['dashboard', 'notifications', 'sentry', 'webhookOrders']) {
+     if (typeof raw.services[key] !== 'boolean') {
+       throw new Error(`[ConfigLoader] Backtest run descriptor services.${key} must be boolean`);
+     }
+   }
+   if (typeof raw.feeProfile !== 'string' || raw.feeProfile.trim() === '') {
+     throw new Error('[ConfigLoader] Backtest run descriptor feeProfile must be a non-empty string');
+   }
+   if (raw.tuningProfile !== undefined && raw.tuningProfile !== null
+       && (typeof raw.tuningProfile !== 'string' || raw.tuningProfile.trim() === '')) {
+     throw new Error('[ConfigLoader] Backtest run descriptor tuningProfile must be null or a non-empty string');
+   }
+   if (raw.overrides !== undefined && !isPlainObject(raw.overrides)) {
+     throw new Error('[ConfigLoader] Backtest run descriptor overrides must be an object');
+   }
+   const normalized = cloneConfiguredObject(raw);
+   normalized.launchProfile = normalized.launchProfile.trim();
+   for (const key of ['broker', 'assetClass', 'tradingPair', 'candleTimeframe']) {
+     normalized.identity[key] = normalized.identity[key].trim();
+   }
+   normalized.identity.symbols = normalized.identity.symbols.map(symbol => symbol.trim());
+-  normalized.data.candleFile = normalized.data.candleFile.trim();
++  if (Object.hasOwn(normalized.data, 'candleFile')) normalized.data.candleFile = normalized.data.candleFile.trim();
+   normalized.report.tag = normalized.report.tag.trim();
+   normalized.report.outputDir = normalized.report.outputDir.trim();
+   normalized.state.stateFile = normalized.state.stateFile.trim();
+   normalized.state.dataDir = normalized.state.dataDir.trim();
+   normalized.feeProfile = normalized.feeProfile.trim();
+   if (typeof normalized.tuningProfile === 'string') {
+     normalized.tuningProfile = normalized.tuningProfile.trim();
+   }
+   return {
+     value: normalized,
+     path: descriptorPath,
+     hash: canonicalHash(normalized),
+   };
+ }
+ 
+ function loadBacktestRunDescriptor(descriptorPath) {
+   if (typeof descriptorPath !== 'string' || descriptorPath.trim() === '') return null;
+   const resolvedPath = path.isAbsolute(descriptorPath)
+     ? descriptorPath
+     : path.resolve(process.cwd(), descriptorPath);
+   let parsed;
+   try {
+     parsed = JSON.parse(fs.readFileSync(resolvedPath, 'utf8'));
+   } catch (error) {
+     throw new Error(`[ConfigLoader] Unable to read backtest run descriptor ${resolvedPath}: ${error.message}`);
+@@ -927,57 +927,61 @@ function applyRunDescriptor(config, sources, descriptorReceipt) {
+     );
+   }
+ 
+   config.sessionRouter.mode = 'static';
+   config.sessionRouter.staticSession = assetClass === 'crypto' ? 'crypto' : 'stocks';
+   if (assetClass === 'crypto') {
+     config.sessionRouter.cryptoSymbols = cloneConfiguredObject(config.execution.symbols);
+     recordTreeSources(
+       sources,
+       'sessionRouter.cryptoSymbols',
+       config.sessionRouter.cryptoSymbols,
+       `descriptor:${descriptorReceipt.path}:identity.symbols`
+     );
+   } else {
+     config.sessionRouter.stockSymbols = cloneConfiguredObject(config.execution.symbols);
+     recordTreeSources(
+       sources,
+       'sessionRouter.stockSymbols',
+       config.sessionRouter.stockSymbols,
+       `descriptor:${descriptorReceipt.path}:identity.symbols`
+     );
+   }
+   sources['sessionRouter.mode'] = `descriptor:${descriptorReceipt.path}:derived-static-route`;
+   sources['sessionRouter.staticSession'] = `descriptor:${descriptorReceipt.path}:identity.assetClass`;
+ 
+-  config.backtest.candleDataFile = descriptor.data.candleFile;
++  config.backtest.candleDataFile = Object.hasOwn(descriptor.data, 'streams') ? null : descriptor.data.candleFile;
++  if (Object.hasOwn(descriptor.data, 'streams')) {
++    config.backtest.candleStreams = cloneConfiguredObject(descriptor.data.streams);
++    recordTreeSources(sources, 'backtest.candleStreams', config.backtest.candleStreams, `descriptor:${descriptorReceipt.path}:data.streams`);
++  }
+   config.backtest.reportTag = descriptor.report.tag;
+   config.backtest.freshStart = descriptor.state.freshStart;
+   config.paths.backtestOutputDir = descriptor.report.outputDir;
+   config.paths.stateFile = descriptor.state.stateFile;
+   config.paths.dataDir = descriptor.state.dataDir;
+-  sources['backtest.candleDataFile'] = `descriptor:${descriptorReceipt.path}:data.candleFile`;
++  sources['backtest.candleDataFile'] = `descriptor:${descriptorReceipt.path}:data.${Object.hasOwn(descriptor.data, 'streams') ? 'streams' : 'candleFile'}`;
+   sources['backtest.reportTag'] = `descriptor:${descriptorReceipt.path}:report.tag`;
+   sources['backtest.freshStart'] = `descriptor:${descriptorReceipt.path}:state.freshStart`;
+   sources['paths.backtestOutputDir'] = `descriptor:${descriptorReceipt.path}:report.outputDir`;
+   sources['paths.stateFile'] = `descriptor:${descriptorReceipt.path}:state.stateFile`;
+   sources['paths.dataDir'] = `descriptor:${descriptorReceipt.path}:state.dataDir`;
+ 
+   // A worker's state root also owns the stores used by its real consumers.
+   // Leaving these on deployment paths shares live session/performance state
+   // even when the worker's primary state file and report directory are isolated.
+   const workerPaths = {
+     'paths.journalDataDir': path.join(descriptor.state.dataDir, 'journal'),
+     'paths.logDirectory': path.join(descriptor.report.outputDir, 'logs'),
+     'internals.sessionRouter.transitionStoreDir': path.join(descriptor.state.dataDir, 'session-router'),
+     'internals.performanceAnalysis.performanceDbPath': path.join(descriptor.state.dataDir, 'performance.json'),
+     'internals.pipelineSnapshot.outputFile': path.join(descriptor.state.dataDir, 'pipeline-snapshots.jsonl'),
+     'internals.trai.decisionLogPath': path.join(descriptor.report.outputDir, 'logs', 'trai-decisions.log'),
+   };
+   for (const [pathName, value] of Object.entries(workerPaths)) {
+     setObjectPath(config, pathName, value);
+     sources[pathName] = `descriptor:${descriptorReceipt.path}:derived-worker-path`;
+   }
+ 
+   config.services.dashboard.enabled = descriptor.services.dashboard;
+   config.services.notifications.enabled = descriptor.services.notifications;
+   config.monitoring.sentryEnabled = descriptor.services.sentry;
+@@ -1809,51 +1813,85 @@ function validate(config, sources = {}, opts = {}) {
+     'advisoryUnknownPatternThreshold', 'advisoryUnknownPatternPenaltyMultiplier',
+     'autonomousTraiWeight']) {
+     const key = `trai.${name}`;
+     const definition = EDITABLE_SETTINGS[key];
+     const value = readConfiguredPath(config, key);
+     if (typeof value !== definition.type
+       || (definition.values && !definition.values.includes(value))
+       || (definition.type === 'number' && (!Number.isFinite(value)
+         || value < definition.min || value > definition.max
+         || (definition.integer && !Number.isSafeInteger(value))))) {
+       errors.push(`${key} must match its declared settings domain`);
+     }
+   }
+   const currentNewYorkDate = getCurrentNewYorkDate();
+ 
+   if (!config.mode.launchProfile) {
+     errors.push('mode.launchProfile must resolve from PROFILE or config/settings.json launchProfiles.defaultProfile');
+   }
+   if (!VALID_LAUNCH_MODES.has(config.mode.execution)) {
+     errors.push(`mode.execution must be live, paper, or backtest; got ${config.mode.execution || '(missing)'}`);
+   }
+   if (config.mode.backtest && !activeRunDescriptor) {
+     errors.push('backtest mode requires a typed BACKTEST_RUN_DESCRIPTOR_PATH');
+   }
+   if (config.mode.backtest && activeRunDescriptor) {
+-    requireRoleString(errors, config, 'backtest.candleDataFile');
++    if (!Object.hasOwn(config.backtest, 'candleStreams')) {
++      requireRoleString(errors, config, 'backtest.candleDataFile');
++    } else {
++      const streams = config.backtest.candleStreams;
++      const required = ['candleFile', 'symbol', 'timeframe', 'provider'];
++      const optional = ['feed', 'adjustment', 'sessionProfile'];
++      const streamKeys = new Set();
++      if (!Array.isArray(streams) || streams.length === 0) {
++        errors.push('backtest.candleStreams must be a nonempty native stream array');
++      } else {
++        for (const [index, stream] of streams.entries()) {
++          if (!isPlainObject(stream) || required.some(key => typeof stream[key] !== 'string' || !stream[key].trim())
++            || Object.keys(stream).some(key => ![...required, ...optional].includes(key))
++            || optional.some(key => Object.hasOwn(stream, key) && (typeof stream[key] !== 'string' || !stream[key].trim()))) {
++            errors.push(`backtest.candleStreams[${index}] requires explicit file, symbol, timeframe and provider; optional feed/adjustment/sessionProfile must be text`);
++            continue;
++          }
++          const key = `${stream.symbol}:${stream.timeframe}`;
++          if (streamKeys.has(key)) errors.push(`backtest.candleStreams duplicates ${key}`);
++          streamKeys.add(key);
++          if (!config.execution.symbols.includes(stream.symbol) || !config.orchestrator.mtfTimeframes.includes(stream.timeframe)) {
++            errors.push(`backtest.candleStreams[${index}] is outside configured symbol/observation frames`);
++          }
++          if (stream.provider !== config.execution.broker) errors.push(`backtest.candleStreams[${index}] provider does not match the configured native broker`);
++        }
++        for (const symbol of config.execution.symbols) {
++          for (const timeframe of config.orchestrator.mtfTimeframes) {
++            if (!streamKeys.has(`${symbol}:${timeframe}`)) errors.push(`backtest.candleStreams is missing configured native stream ${symbol}:${timeframe}`);
++          }
++        }
++      }
++      if (config.orchestrator.entryTimeframes.some(frame => !config.orchestrator.mtfTimeframes.includes(frame))) {
++        errors.push('backtest entry frames must be configured observation frames');
++      }
++    }
+     requireRoleString(errors, config, 'backtest.reportTag');
+     requireRoleString(errors, config, 'paths.backtestOutputDir');
+     requireRoleString(errors, config, 'paths.stateFile');
+     requireRoleString(errors, config, 'paths.dataDir');
+   }
+ 
+   // Confidence
+   if (config.confidence.minTradeConfidence < 0 || config.confidence.minTradeConfidence > 1) {
+     errors.push(`minTradeConfidence out of range: ${config.confidence.minTradeConfidence}`);
+   }
+   if (config.confidence.minStrategyConfidence < 0 || config.confidence.minStrategyConfidence > 1) {
+     errors.push(`minStrategyConfidence out of range: ${config.confidence.minStrategyConfidence}`);
+   }
+   if (config.confidence.minTradeConfidence < 0.1) {
+     warnings.push(`minTradeConfidence very low (${config.confidence.minTradeConfidence}) — bot will enter on weak signals`);
+   }
+ 
+   // Sizing
+   if (config.positionSizing.maxPositionSize > 0.25) {
+     errors.push(`maxPositionSize too high: ${config.positionSizing.maxPositionSize} (>25% of account per trade)`);
+   }
+ 
+   const feeModel = String(config.fees.model || '').trim().toLowerCase();
+   // Tiers must be above fees. Percent fees can be checked statically; per-share
+   // minimum fees require order quantity/notional and are enforced by FeeModel at runtime.
+diff --git a/run-empire-v2.js b/run-empire-v2.js
+index 1d74c9ac..80e80294 100644
+--- a/run-empire-v2.js
++++ b/run-empire-v2.js
+@@ -3616,63 +3616,57 @@ class OGZPrimeV14Bot {
+       direction: typeof pattern.direction === 'string' && pattern.direction.trim()
+         ? pattern.direction.trim()
+         : null
+     };
+   }
+ 
+   resolvePatternDisplayName(pattern) {
+     if (!pattern || typeof pattern !== 'object') return null;
+     const candidates = [pattern.name, pattern.type];
+     for (const candidate of candidates) {
+       if (typeof candidate === 'string' && candidate.trim()) {
+         return candidate.trim();
+       }
+     }
+     return null;
+   }
+ 
+   /**
+    * BACKTEST MODE: Load historical data and run simulation
+    * REFACTOR Phase 18: Thin dispatcher - delegates to BacktestRunner
+    */
+   async loadHistoricalDataAndBacktest() {
+     // Update context with current instance state before delegating
+     this.backtestRunner.ctx.priceHistory = this.priceHistory;
+     this.backtestRunner.ctx.handleMarketData = this.handleMarketData.bind(this);
+-    // CC-C Commit 5/6: bind the single-symbol tradingPair into the closure
+-    // so BacktestRunner stays symbol-agnostic (it's a candle-pump loop, owns
+-    // no symbol state). this.tradingPair is the env-resolved single-symbol
+-    // canonical. Multi-symbol BacktestRunner (commit 6+) replaces this with
+-    // per-candle dispatch.
+-    const tradingPair = this.tradingPair;
+-    this.backtestRunner.ctx.symbol = tradingPair;
++    this.backtestRunner.ctx.symbol = this.tradingPair;
+     this.backtestRunner.ctx.timeframe = this.candleTimeframe;
+     this.backtestRunner.ctx.backtestMode = resolvedConfig.config.mode.backtest;
+-    this.backtestRunner.ctx.runTradingCycle = (symbol, traceId) => {
+-      const timeframe = this.backtestRunner.ctx.timeframe;
+-      return this.runTradingCycle(symbol, traceId, timeframe, this.tradingLoop.captureDecisionInput(symbol, timeframe));
+-    };
++    this.backtestRunner.ctx.normalizeSymbol = normalizeRuntimeSymbol;
++    this.backtestRunner.ctx.getSymbolTimeframeContext = this.getSymbolTimeframeContext.bind(this);
++    this.backtestRunner.ctx.captureDecisionInput = this.tradingLoop.captureDecisionInput.bind(this.tradingLoop);
++    this.backtestRunner.ctx.runTradingCycle = this.runTradingCycle.bind(this);
+     const result = await this._trackRuntimeOperation(
+       'backtest_run',
+       () => this.backtestRunner.loadHistoricalDataAndBacktest()
+     );
+     await this.shutdown(result?.exitCode === 0 ? 0 : 1);
+     return result;
+   }
+ 
+ 
+   /**
+    * Get human-readable pattern description
+    */
+   getPatternDescription(pattern) {
+     if (!pattern || typeof pattern !== 'object') return null;
+     const patternName = this.resolvePatternDisplayName(pattern);
+     if (!patternName) return null;
+     if (typeof pattern.description === 'string' && pattern.description.trim()) {
+       return pattern.description.trim();
+     }
+     const description = patternDescriptions[patternName];
+     return typeof description === 'string' && description.trim() ? description : null;
+   }
+ 
+   /**
+    * Fetch real market context from web for TRAI
+diff --git a/tools/backtest-worker-env.js b/tools/backtest-worker-env.js
+index 7e20694c..fa221d83 100644
+--- a/tools/backtest-worker-env.js
++++ b/tools/backtest-worker-env.js
+@@ -15,127 +15,131 @@ const WORKER_ENV_ALLOWLIST = Object.freeze([
+   'TEMP', 'TMP', 'SystemRoot', 'SYSTEMROOT', 'ComSpec', 'COMSPEC',
+   'PATHEXT', 'WINDIR',
+ ]);
+ 
+ function buildWorkerBaseEnv(sourceEnv = process.env) {
+   const result = {};
+   for (const key of WORKER_ENV_ALLOWLIST) {
+     if (sourceEnv[key] !== undefined) result[key] = sourceEnv[key];
+   }
+   return result;
+ }
+ 
+ function resolveWorkerLaunchProfile(explicitLaunchProfileName, tuningProfile) {
+   const explicit = String(explicitLaunchProfileName || '').trim();
+   const required = String(tuningProfile?.launchProfile || '').trim();
+   if (!required) throw new Error(`Backtest tuning profile '${tuningProfile?.name || 'unknown'}' has no launch profile`);
+   if (explicit && explicit !== required) {
+     throw new Error(
+       `Backtest tuning profile '${tuningProfile.name}' requires launch profile '${required}', not '${explicit}'`
+     );
+   }
+   return required;
+ }
+ 
+ function resolveIdentity(dataFile, explicitInstrument) {
+-  const instrument = explicitInstrument || resolveInstrumentFromDataFile(dataFile);
++  const instrument = explicitInstrument || (dataFile ? resolveInstrumentFromDataFile(dataFile) : {});
+   const required = ['tradingPair', 'broker', 'assetClass', 'candleTimeframe'];
+   for (const key of required) {
+     if (!instrument[key]) throw new Error(`Backtest descriptor identity is missing ${key}`);
+   }
+-  const derived = resolveInstrumentFromDataFile(dataFile);
++  const derived = dataFile ? resolveInstrumentFromDataFile(dataFile) : instrument;
+   for (const key of required) {
+     if (instrument[key] !== derived[key]) {
+       throw new Error(`Backtest identity ${key}=${instrument[key]} conflicts with data-file identity ${derived[key]}`);
+     }
+   }
+   if (!Array.isArray(instrument.symbols) || instrument.symbols.length === 0) {
+     throw new Error('Backtest descriptor identity is missing symbols');
+   }
+   const symbols = instrument.symbols.map(value => String(value).trim()).filter(Boolean);
+   if (symbols.length !== derived.symbols.length || symbols.some((value, index) => value !== derived.symbols[index])) {
+     throw new Error(`Backtest identity symbols=${symbols.join(',')} conflict with data-file identity ${derived.symbols.join(',')}`);
+   }
+   return {
+     broker: instrument.broker,
+     assetClass: instrument.assetClass,
+     tradingPair: instrument.tradingPair,
+     candleTimeframe: instrument.candleTimeframe,
+     symbols,
+   };
+ }
+ 
+ function atomicWriteJson(filePath, value) {
+   const target = path.resolve(filePath);
+   fs.mkdirSync(path.dirname(target), { recursive: true });
+   const temporary = `${target}.${process.pid}.${Math.random().toString(36).slice(2)}.tmp`;
+   fs.writeFileSync(temporary, `${JSON.stringify(value, null, 2)}\n`, { flag: 'wx', mode: 0o600 });
+   try {
+     fs.linkSync(temporary, target);
+     fs.unlinkSync(temporary);
+   } catch (error) {
+     try { fs.unlinkSync(temporary); } catch (_) {}
+     throw error;
+   }
+   return target;
+ }
+ 
+ function buildBacktestRunDescriptor(options = {}) {
+   const {
+-    projectRoot, dataFile, stateFile, dataDir, reportTag, outputDir,
++    projectRoot, dataFile, streams, stateFile, dataDir, reportTag, outputDir,
+     instrumentIdentity, launchProfileName, profileName = DEFAULT_TUNING_PROFILE,
+     feeProfileName, overrides = {}, freshStart,
+   } = options;
+-  if (!projectRoot || !dataFile || !stateFile || !dataDir || !reportTag || !outputDir) {
+-    throw new Error('Backtest descriptor requires projectRoot, dataFile, stateFile, dataDir, reportTag, and outputDir');
++  if (!projectRoot || (!dataFile && streams === undefined) || (dataFile && streams !== undefined) || !stateFile || !dataDir || !reportTag || !outputDir) {
++    throw new Error('Backtest descriptor requires projectRoot, exactly one of dataFile/streams, stateFile, dataDir, reportTag, and outputDir');
+   }
+   if (typeof freshStart !== 'boolean') {
+     throw new Error('Backtest descriptor requires an explicit boolean freshStart');
+   }
+-  const candleFile = path.resolve(projectRoot, dataFile);
+-  let candleStat;
+-  try {
+-    candleStat = fs.statSync(candleFile);
+-  } catch (error) {
+-    throw new Error(`Backtest candle data is unavailable at ${candleFile}: ${error.message}`);
+-  }
+-  if (!candleStat.isFile()) {
+-    throw new Error(`Backtest candle data must be a regular file: ${candleFile}`);
++  const candleFile = streams === undefined ? path.resolve(projectRoot, dataFile) : null;
++  if (candleFile) {
++    let candleStat;
++    try {
++      candleStat = fs.statSync(candleFile);
++    } catch (error) {
++      throw new Error(`Backtest candle data is unavailable at ${candleFile}: ${error.message}`);
++    }
++    if (!candleStat.isFile()) {
++      throw new Error(`Backtest candle data must be a regular file: ${candleFile}`);
++    }
+   }
+   const tuningProfile = resolveTuningProfile(profileName);
+   const feeProfile = resolveFeeProfile(feeProfileName);
+   const identity = resolveIdentity(dataFile, instrumentIdentity);
+   if (!feeProfile.assetClasses.includes(identity.assetClass)) {
+     throw new Error(
+       `Fee profile '${feeProfile.name}' is not verified for ${identity.assetClass}; verified: ${feeProfile.assetClasses.join(', ') || 'none'}`
+     );
+   }
+   return {
+     schemaVersion: 1,
+     launchProfile: resolveWorkerLaunchProfile(launchProfileName, tuningProfile),
+     identity,
+-    data: { candleFile },
++    data: streams === undefined ? { candleFile } : { streams: Array.isArray(streams)
++      ? streams.map(stream => stream && typeof stream.candleFile === 'string'
++        ? { ...stream, candleFile: path.resolve(projectRoot, stream.candleFile) } : stream) : streams },
+     report: { tag: String(reportTag), outputDir: path.resolve(outputDir) },
+     state: {
+       stateFile: path.resolve(stateFile),
+       dataDir: path.resolve(dataDir),
+       freshStart,
+     },
+     services: { dashboard: false, notifications: false, sentry: false, webhookOrders: false },
+     tuningProfile: tuningProfile.name,
+     feeProfile: feeProfile.name,
+     overrides: { ...overrides },
+   };
+ }
+ 
+ function buildBacktestWorkerEnv(options = {}) {
+   if (options.configEnv !== undefined) {
+     throw new Error('Behavioral configEnv transport was removed; pass typed descriptor overrides');
+   }
+   if (options.stockMode !== undefined) {
+     throw new Error('stockMode transport was removed; broker and asset identity are derived from the candle-data filename');
+   }
+   const descriptor = buildBacktestRunDescriptor(options);
+   const descriptorPath = path.resolve(options.descriptorPath || `${options.stateFile}.run.json`);
+   atomicWriteJson(descriptorPath, descriptor);
+   try {
+     const receipt = ConfigLoader.snapshot({ BACKTEST_RUN_DESCRIPTOR_PATH: descriptorPath }, {
+@@ -164,51 +168,52 @@ function summarizeWorkerEnv(env) {
+   const receipt = ConfigLoader.snapshot({ BACKTEST_RUN_DESCRIPTOR_PATH: descriptorPath }, {
+     role: 'bot', loadDotenv: false, silent: true, runDescriptorPath: descriptorPath,
+   });
+   const config = receipt.config;
+   const requestedOverrides = { ...(receipt.runDescriptor.value.overrides || {}) };
+   const resolvedOverrides = Object.fromEntries(
+     Object.keys(requestedOverrides).map(configPath => [configPath, readConfigPath(config, configPath)])
+   );
+   return {
+     descriptorPath: receipt.runDescriptor.path,
+     descriptorHash: receipt.runDescriptor.hash,
+     fingerprint: receipt.fingerprint,
+     revisions: receipt.revisions,
+     validation: {
+       errors: [...receipt.errors],
+       warnings: [...receipt.warnings],
+     },
+     launchProfile: config.mode.launchProfile,
+     identity: {
+       broker: config.execution.broker,
+       assetClass: config.execution.assetClass,
+       tradingPair: config.execution.tradingPair,
+       symbols: [...config.execution.symbols],
+       candleTimeframe: config.execution.candleTimeframe,
+     },
+-    data: { candleFile: config.backtest.candleDataFile },
++    data: Object.hasOwn(config.backtest, 'candleStreams')
++      ? { streams: config.backtest.candleStreams } : { candleFile: config.backtest.candleDataFile },
+     report: { tag: config.backtest.reportTag, outputDir: config.paths.backtestOutputDir },
+     state: { stateFile: config.paths.stateFile, dataDir: config.paths.dataDir, freshStart: config.backtest.freshStart },
+     profiles: {
+       tuning: receipt.runDescriptor.value.tuningProfile,
+       fee: receipt.runDescriptor.value.feeProfile,
+     },
+     services: { ...receipt.runDescriptor.value.services },
+     resolved: {
+       minTradeConfidence: config.confidence.minTradeConfidence,
+       directionFilter: config.pipeline.directionFilter,
+       soloFilter: [...(config.strategies.soloFilter || [])],
+       maxPositionSize: config.positionSizing.maxPositionSize,
+       atrEnabled: config.filters.atrEnabled,
+       atrMinPercent: config.filters.atrMinPercent,
+       minCandlesEMA: config.orchestrator.minCandlesEMA,
+       atrContractsEnabled: config.strategyBehavior.atrContracts.enabled,
+       exitContracts: Object.fromEntries(Object.entries(config.exitContracts).map(([strategy, contract]) => [strategy, { profitManagement: contract.profitManagement }])),
+       fees: { ...config.fees },
+     },
+     requestedOverrides,
+     overrides: resolvedOverrides,
+   };
+ }
+ 
+ function removeBacktestRunDescriptor(envOrPath) {

@@ -1,0 +1,1182 @@
+{
+  "allEntriesParsed": 5196,
+  "allEntriesTrue": true,
+  "failedChecks": [],
+  "limits": [
+    "Synthetic candle history and diagnostic settings, not profitability or broker/browser proof.",
+    "Cycle counts include production warmup returns.",
+    "Scope comparison covers the emitted order/plan/refusal/mutation events in these actual runs; broker recovery paths are source-reviewed, not exercised here."
+  ],
+  "groups": [
+    {
+      "checkPattern": "base-single: child completed",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "base-single: descriptor validated",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "base-single: one report",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "base-single: runtime complete without execution errors",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "base-single: no recorded failures",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "base-single: every supplied candle processed",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "base-single: flat final saved state",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "base-single: summary equals account equity",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "base-single: outcome net equals account net",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "base-single: fees summed once",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "base-single: outcome arithmetic #",
+      "count": 2,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "base-single: charged entry fee allocation #",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "base-single: fill belongs to open asset",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "base-single: one simultaneous position per asset",
+      "count": 1,
+      "passed": true,
+      "detail": []
+    },
+    {
+      "checkPattern": "base-single: state mutation has actual trade scope",
+      "count": 1,
+      "passed": true,
+      "detail": []
+    },
+    {
+      "checkPattern": "single-partial: child completed",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "single-partial: descriptor validated",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "single-partial: exact candidate source",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "single-partial: one report",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "single-partial: runtime complete without execution errors",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "single-partial: no recorded failures",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "single-partial: every supplied candle processed",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "single-partial: flat final saved state",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "single-partial: summary equals account equity",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "single-partial: outcome net equals account net",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "single-partial: fees summed once",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "single-partial: outcome arithmetic #",
+      "count": 2,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "single-partial: charged entry fee allocation #",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "single-partial: fill belongs to open asset",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "single-partial: one simultaneous position per asset",
+      "count": 1,
+      "passed": true,
+      "detail": []
+    },
+    {
+      "checkPattern": "single-partial: state mutation has actual trade scope",
+      "count": 1,
+      "passed": true,
+      "detail": []
+    },
+    {
+      "checkPattern": "single-partial: execution events preserve returned scope",
+      "count": 4,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "single-partial: all input file hashes retained",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "single-partial: original OHLC #",
+      "count": 29,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "single-partial: no future-ended MTF #",
+      "count": 29,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "single-partial: same-close MTF available #:#m",
+      "count": 116,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "single-partial: same-close MTF available #:#h",
+      "count": 58,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "single-partial: same-close MTF available #:#d",
+      "count": 29,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "single-partial: configured decision order",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "single-partial: cycle count including warmup",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "single-partial: capture batch before execution",
+      "count": 28,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "single-partial: final capture batch before execution",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "single-partial: entry at native availability #",
+      "count": 2,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "single-partial: own-symbol terminal close #",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "single-partial: risk outcomes share historical time",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-partial: child completed",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-partial: descriptor validated",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-partial: exact candidate source",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-partial: one report",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-partial: runtime complete without execution errors",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-partial: no recorded failures",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-partial: every supplied candle processed",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-partial: flat final saved state",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-partial: summary equals account equity",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-partial: outcome net equals account net",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-partial: fees summed once",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-partial: outcome arithmetic #",
+      "count": 4,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-partial: charged entry fee allocation #",
+      "count": 2,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-partial: fill belongs to open asset",
+      "count": 2,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-partial: one simultaneous position per asset",
+      "count": 1,
+      "passed": true,
+      "detail": []
+    },
+    {
+      "checkPattern": "bundle-partial: state mutation has actual trade scope",
+      "count": 1,
+      "passed": true,
+      "detail": []
+    },
+    {
+      "checkPattern": "bundle-partial: execution events preserve returned scope",
+      "count": 12,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-partial: all input file hashes retained",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-partial: original OHLC #",
+      "count": 114,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-partial: no future-ended MTF #",
+      "count": 114,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-partial: same-close MTF available #:#m",
+      "count": 228,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-partial: configured decision order",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-partial: cycle count including warmup",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-partial: capture batch before execution",
+      "count": 28,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-partial: final capture batch before execution",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-partial: entry at native availability #",
+      "count": 4,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-partial: own-symbol terminal close #",
+      "count": 2,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-partial: risk outcomes share historical time",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-forward: child completed",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-forward: descriptor validated",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-forward: exact candidate source",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-forward: one report",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-forward: runtime complete without execution errors",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-forward: no recorded failures",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-forward: every supplied candle processed",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-forward: flat final saved state",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-forward: summary equals account equity",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-forward: outcome net equals account net",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-forward: fees summed once",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-forward: outcome arithmetic #",
+      "count": 4,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-forward: charged entry fee allocation #",
+      "count": 2,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-forward: fill belongs to open asset",
+      "count": 2,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-forward: one simultaneous position per asset",
+      "count": 1,
+      "passed": true,
+      "detail": []
+    },
+    {
+      "checkPattern": "bundle-forward: state mutation has actual trade scope",
+      "count": 1,
+      "passed": true,
+      "detail": []
+    },
+    {
+      "checkPattern": "bundle-forward: execution events preserve returned scope",
+      "count": 12,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-forward: all input file hashes retained",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-forward: original OHLC #",
+      "count": 114,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-forward: no future-ended MTF #",
+      "count": 114,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-forward: same-close MTF available #:#m",
+      "count": 228,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-forward: configured decision order",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-forward: cycle count including warmup",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-forward: capture batch before execution",
+      "count": 28,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-forward: final capture batch before execution",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-forward: entry at native availability #",
+      "count": 4,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-forward: own-symbol terminal close #",
+      "count": 2,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-forward: risk outcomes share historical time",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "seven-frames: child completed",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "seven-frames: descriptor validated",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "seven-frames: exact candidate source",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "seven-frames: one report",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "seven-frames: runtime complete without execution errors",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "seven-frames: no recorded failures",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "seven-frames: every supplied candle processed",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "seven-frames: flat final saved state",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "seven-frames: summary equals account equity",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "seven-frames: outcome net equals account net",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "seven-frames: fees summed once",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "seven-frames: one simultaneous position per asset",
+      "count": 1,
+      "passed": true,
+      "detail": []
+    },
+    {
+      "checkPattern": "seven-frames: state mutation has actual trade scope",
+      "count": 1,
+      "passed": true,
+      "detail": []
+    },
+    {
+      "checkPattern": "seven-frames: all input file hashes retained",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "seven-frames: original OHLC #",
+      "count": 20,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "seven-frames: no future-ended MTF #",
+      "count": 20,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "seven-frames: same-close MTF available #:#m",
+      "count": 80,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "seven-frames: same-close MTF available #:#h",
+      "count": 40,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "seven-frames: same-close MTF available #:#d",
+      "count": 20,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "seven-frames: configured decision order",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "seven-frames: cycle count including warmup",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "seven-frames: capture batch before execution",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "seven-frames: final capture batch before execution",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "seven-frames: risk outcomes share historical time",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "cross-frame: child completed",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "cross-frame: descriptor validated",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "cross-frame: exact candidate source",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "cross-frame: one report",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "cross-frame: runtime complete without execution errors",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "cross-frame: no recorded failures",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "cross-frame: every supplied candle processed",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "cross-frame: flat final saved state",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "cross-frame: summary equals account equity",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "cross-frame: outcome net equals account net",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "cross-frame: fees summed once",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "cross-frame: outcome arithmetic #",
+      "count": 4,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "cross-frame: charged entry fee allocation #",
+      "count": 2,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "cross-frame: fill belongs to open asset",
+      "count": 2,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "cross-frame: one simultaneous position per asset",
+      "count": 1,
+      "passed": true,
+      "detail": []
+    },
+    {
+      "checkPattern": "cross-frame: state mutation has actual trade scope",
+      "count": 1,
+      "passed": true,
+      "detail": []
+    },
+    {
+      "checkPattern": "cross-frame: execution events preserve returned scope",
+      "count": 12,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "cross-frame: all input file hashes retained",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "cross-frame: original OHLC #",
+      "count": 114,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "cross-frame: no future-ended MTF #",
+      "count": 114,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "cross-frame: same-close MTF available #:#m",
+      "count": 228,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "cross-frame: configured decision order",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "cross-frame: cycle count including warmup",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "cross-frame: capture batch before execution",
+      "count": 57,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "cross-frame: final capture batch before execution",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "cross-frame: entry at native availability #",
+      "count": 4,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "cross-frame: own-symbol terminal close #",
+      "count": 2,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "cross-frame: risk outcomes share historical time",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "short-terminal: child completed",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "short-terminal: descriptor validated",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "short-terminal: exact candidate source",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "short-terminal: one report",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "short-terminal: runtime complete without execution errors",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "short-terminal: no recorded failures",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "short-terminal: every supplied candle processed",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "short-terminal: flat final saved state",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "short-terminal: summary equals account equity",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "short-terminal: outcome net equals account net",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "short-terminal: fees summed once",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "short-terminal: outcome arithmetic #",
+      "count": 13,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "short-terminal: charged entry fee allocation #",
+      "count": 13,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "short-terminal: fill belongs to open asset",
+      "count": 13,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "short-terminal: one simultaneous position per asset",
+      "count": 1,
+      "passed": true,
+      "detail": []
+    },
+    {
+      "checkPattern": "short-terminal: state mutation has actual trade scope",
+      "count": 1,
+      "passed": true,
+      "detail": []
+    },
+    {
+      "checkPattern": "short-terminal: execution events preserve returned scope",
+      "count": 38,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "short-terminal: all input file hashes retained",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "short-terminal: original OHLC #",
+      "count": 293,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "short-terminal: no future-ended MTF #",
+      "count": 293,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "short-terminal: same-close MTF available #:#m",
+      "count": 1172,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "short-terminal: same-close MTF available #:#h",
+      "count": 586,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "short-terminal: same-close MTF available #:#d",
+      "count": 293,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "short-terminal: configured decision order",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "short-terminal: cycle count including warmup",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "short-terminal: capture batch before execution",
+      "count": 292,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "short-terminal: final capture batch before execution",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "short-terminal: entry at native availability #",
+      "count": 13,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "short-terminal: own-symbol terminal close #",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "short-terminal: risk outcomes share historical time",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "input permutation leaves financial outcomes unchanged",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "single-stream financial compatibility",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "seven native frames and five entry frames",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "natural short terminal close reached",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "normal exit can use later other-frame event",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "contradictory native provider rejected before all trading",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "missing configured stream rejects startup",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "single-partial: scope correction leaves trade economics unchanged",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-partial: scope correction leaves trade economics unchanged",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "bundle-forward: scope correction leaves trade economics unchanged",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "cross-frame: scope correction leaves trade economics unchanged",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    },
+    {
+      "checkPattern": "short-terminal: scope correction leaves trade economics unchanged",
+      "count": 1,
+      "passed": true,
+      "detail": null
+    }
+  ]
+}

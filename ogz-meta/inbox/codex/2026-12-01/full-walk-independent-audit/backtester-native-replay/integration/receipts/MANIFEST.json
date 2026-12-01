@@ -1,0 +1,197 @@
+{
+  "purpose": "Byte-exact readable copies of selected actual synthetic reports/outcomes/state observations. Full inputs and logs remain in the attempt archive. These are not private operator records.",
+  "files": [
+    {
+      "copy": "receipts/bundle-partial/report.json",
+      "source": "attempt-10/output/bundle-partial/reports/runs/1796156743906-88-native-bundle-partial-3ce94634-ce69-4541-aea0-77b120a61f64/report-native-streams.json",
+      "sha256": "c1aef535cae19aa06249b412e0d3960bd8ed2529db8441cd68b52efb51b523d0",
+      "bytes": 83901
+    },
+    {
+      "copy": "receipts/bundle-partial/trades.csv",
+      "source": "attempt-10/output/bundle-partial/reports/runs/1796156743906-88-native-bundle-partial-3ce94634-ce69-4541-aea0-77b120a61f64/trades.csv",
+      "sha256": "bb10acf6084508cddc7c721be3403a7bd31daceddc0fd406a7462aa712dacb29",
+      "bytes": 3815
+    },
+    {
+      "copy": "receipts/bundle-partial/observed-final-state.json",
+      "source": "attempt-10/output/bundle-partial/final-state.json",
+      "sha256": "f0835b35fbe0dfd96eba38856dcd1e6261cd3a375a2d0275ba7ba822d34d0339",
+      "bytes": 1766
+    },
+    {
+      "copy": "receipts/bundle-partial/applied-source.json",
+      "source": "attempt-10/output/bundle-partial/applied-source.json",
+      "sha256": "8571ef7a343619ebe22426c24ae399647e0b3e573a2fe5ef4f7ff9a5f79fea64",
+      "bytes": 578
+    },
+    {
+      "copy": "receipts/observation-warmup/report.json",
+      "source": "attempt-10/output/observation-warmup/reports/runs/1796156739255-52-native-observation-warmup-3053616e-2b77-4c41-96d2-17319d6614f5/report-native-streams.json",
+      "sha256": "4398e8020f6c69c52da5edf74c4d2763bee135c9172efd54994c4ecc11c3edec",
+      "bytes": 31316
+    },
+    {
+      "copy": "receipts/observation-warmup/trades.csv",
+      "source": "attempt-10/output/observation-warmup/reports/runs/1796156739255-52-native-observation-warmup-3053616e-2b77-4c41-96d2-17319d6614f5/trades.csv",
+      "sha256": "2227a5c758ae5659973a458895db68c27991538986214b2d8535bc8e427a52f4",
+      "bytes": 2356
+    },
+    {
+      "copy": "receipts/observation-warmup/observed-final-state.json",
+      "source": "attempt-10/output/observation-warmup/final-state.json",
+      "sha256": "cb10b22f681fc1fc523b2342e6373f69e73d7944f5d6ff3dbf3743f1535d1421",
+      "bytes": 973
+    },
+    {
+      "copy": "receipts/observation-warmup/applied-source.json",
+      "source": "attempt-10/output/observation-warmup/applied-source.json",
+      "sha256": "8571ef7a343619ebe22426c24ae399647e0b3e573a2fe5ef4f7ff9a5f79fea64",
+      "bytes": 578
+    },
+    {
+      "copy": "receipts/cross-frame/report.json",
+      "source": "attempt-08/output/cross-frame/reports/runs/1796156557494-70-native-cross-frame-51b88523-960f-41c9-8550-a3c162ca4423/report-native-streams.json",
+      "sha256": "fbb7098e49a430fa0bc26903cc9a83227296f87a63fe8e7c5b850fe8e287c624",
+      "bytes": 83939
+    },
+    {
+      "copy": "receipts/cross-frame/trades.csv",
+      "source": "attempt-08/output/cross-frame/reports/runs/1796156557494-70-native-cross-frame-51b88523-960f-41c9-8550-a3c162ca4423/trades.csv",
+      "sha256": "5a5bc13c76ac04c356083b68799cc3b1b7784a8d3cf486647076ac38f7b39619",
+      "bytes": 3823
+    },
+    {
+      "copy": "receipts/cross-frame/observed-final-state.json",
+      "source": "attempt-08/output/cross-frame/final-state.json",
+      "sha256": "e6a427ff73acee4dd4cb1bd6512e11d43490035791ea6fbbedf249856b0786fb",
+      "bytes": 1766
+    },
+    {
+      "copy": "receipts/cross-frame/applied-source.json",
+      "source": "attempt-08/output/cross-frame/applied-source.json",
+      "sha256": "8c43f97ea2eb777a35f1c8facdf50632f82d40d7fd61c1fa4b530362bf8a952a",
+      "bytes": 578
+    },
+    {
+      "copy": "receipts/observation-stop/report.json",
+      "source": "attempt-08/output/observation-stop/reports/runs/1796156559922-88-native-observation-stop-f53dd518-83b0-4aab-ad99-7e8ccf9bf090/report-native-streams.json",
+      "sha256": "2c30d2fe3287c0f717a5d99e144f0222f0dba7f066fbc28c07f092c45b8ec518",
+      "bytes": 31297
+    },
+    {
+      "copy": "receipts/observation-stop/trades.csv",
+      "source": "attempt-08/output/observation-stop/reports/runs/1796156559922-88-native-observation-stop-f53dd518-83b0-4aab-ad99-7e8ccf9bf090/trades.csv",
+      "sha256": "ddcc0ec2d16a6fb72c1715193f2fda8dfdd72d6e04eff158d816210e1032e59e",
+      "bytes": 2356
+    },
+    {
+      "copy": "receipts/observation-stop/observed-final-state.json",
+      "source": "attempt-08/output/observation-stop/final-state.json",
+      "sha256": "e0a11033649c549760d39f9970b3ad66c03ae16c7d05d5a0ad35e4b88a96cdfa",
+      "bytes": 973
+    },
+    {
+      "copy": "receipts/observation-stop/applied-source.json",
+      "source": "attempt-08/output/observation-stop/applied-source.json",
+      "sha256": "8c43f97ea2eb777a35f1c8facdf50632f82d40d7fd61c1fa4b530362bf8a952a",
+      "bytes": 578
+    },
+    {
+      "copy": "receipts/single-30m/report.json",
+      "source": "attempt-07/output/single-30m/reports/runs/1796156346169-52-native-single-30m-ec6d50e8-0d2e-4116-a1c7-0cc627e27efd/report-TSLA.json",
+      "sha256": "ac11e8264513c1cc4122e6d4f895beca1bd7db1652612fe8da43053bcf31fbb6",
+      "bytes": 42817
+    },
+    {
+      "copy": "receipts/single-30m/trades.csv",
+      "source": "attempt-07/output/single-30m/reports/runs/1796156346169-52-native-single-30m-ec6d50e8-0d2e-4116-a1c7-0cc627e27efd/trades.csv",
+      "sha256": "34b87eec3b3b6e30933b956290ed6926789110e29ca2f83ce64b9130c0898e38",
+      "bytes": 2393
+    },
+    {
+      "copy": "receipts/single-30m/observed-final-state.json",
+      "source": "attempt-07/output/single-30m/final-state.json",
+      "sha256": "04a3e548a306f628d14b0243529329da3a97d123a7822f1398e162c5104fbbf0",
+      "bytes": 972
+    },
+    {
+      "copy": "receipts/single-30m/applied-source.json",
+      "source": "attempt-07/output/single-30m/applied-source.json",
+      "sha256": "56949ea1f3ee4a3950c43770438b96e1ca5b2da885813712ce897f992b85681d",
+      "bytes": 578
+    },
+    {
+      "copy": "receipts/single-1d/report.json",
+      "source": "attempt-07/output/single-1d/reports/runs/1796156348499-70-native-single-1d-6cad70c6-e234-4378-9eb1-3af31365b427/report-TSLA.json",
+      "sha256": "0cf26e08e56088e87fc18e437e0758eed20dd0b22134280cc76057e4fe4cb084",
+      "bytes": 17726
+    },
+    {
+      "copy": "receipts/single-1d/trades.csv",
+      "source": "attempt-07/output/single-1d/reports/runs/1796156348499-70-native-single-1d-6cad70c6-e234-4378-9eb1-3af31365b427/trades.csv",
+      "sha256": "8a4277435ff20e6b731ea54cec5bf285096ed760c89f7038703111114ac29a11",
+      "bytes": 1664
+    },
+    {
+      "copy": "receipts/single-1d/observed-final-state.json",
+      "source": "attempt-07/output/single-1d/final-state.json",
+      "sha256": "1d58e08f43513359ee3287e42a94f4f9d75b1701e1473b9ba1c42d715f91f7e8",
+      "bytes": 967
+    },
+    {
+      "copy": "receipts/single-1d/applied-source.json",
+      "source": "attempt-07/output/single-1d/applied-source.json",
+      "sha256": "56949ea1f3ee4a3950c43770438b96e1ca5b2da885813712ce897f992b85681d",
+      "bytes": 578
+    },
+    {
+      "copy": "receipts/short-terminal/report.json",
+      "source": "attempt-07/output/short-terminal/reports/runs/1796156372404-228-native-short-terminal-082a270d-3d5f-4c6f-adbe-ebe8322e6258/report-TSLA.json",
+      "sha256": "a18d9764766674a540288c533aea13a56b792c1ab5c37b445f95f49b6bf53f1e",
+      "bytes": 191391
+    },
+    {
+      "copy": "receipts/short-terminal/trades.csv",
+      "source": "attempt-07/output/short-terminal/reports/runs/1796156372404-228-native-short-terminal-082a270d-3d5f-4c6f-adbe-ebe8322e6258/trades.csv",
+      "sha256": "2b905e649424a5fc16fd1e6f6332702c2a6dca1b8c2f37bbc7da9354d302cfe1",
+      "bytes": 11030
+    },
+    {
+      "copy": "receipts/short-terminal/observed-final-state.json",
+      "source": "attempt-07/output/short-terminal/final-state.json",
+      "sha256": "953dcbb897cefd74ae9a3398d2f43926e6ea7f45dee369555830caa894d2a751",
+      "bytes": 10266
+    },
+    {
+      "copy": "receipts/short-terminal/applied-source.json",
+      "source": "attempt-07/output/short-terminal/applied-source.json",
+      "sha256": "56949ea1f3ee4a3950c43770438b96e1ca5b2da885813712ce897f992b85681d",
+      "bytes": 578
+    },
+    {
+      "copy": "receipts/seven-frames/report.json",
+      "source": "attempt-10/output/seven-frames/reports/runs/1796156741285-70-native-seven-frames-30dc89da-2c4d-4117-a1d4-1f6c941048f8/report-native-streams.json",
+      "sha256": "5d72fd7307251e2b46ef45954d036e5d82f1309e0bc05d72a7be19e512e75e56",
+      "bytes": 19117
+    },
+    {
+      "copy": "receipts/seven-frames/trades.csv",
+      "source": "attempt-10/output/seven-frames/reports/runs/1796156741285-70-native-seven-frames-30dc89da-2c4d-4117-a1d4-1f6c941048f8/trades.csv",
+      "sha256": "393a7ae02c8a5641c4f50561168c1839855ffd39813fe6444c36c4481d51d255",
+      "bytes": 966
+    },
+    {
+      "copy": "receipts/seven-frames/observed-final-state.json",
+      "source": "attempt-10/output/seven-frames/final-state.json",
+      "sha256": "9985caddc44e0ed18502ee88b386cc02fb59d5203582753d9c2377dc129237b4",
+      "bytes": 239
+    },
+    {
+      "copy": "receipts/seven-frames/applied-source.json",
+      "source": "attempt-10/output/seven-frames/applied-source.json",
+      "sha256": "8571ef7a343619ebe22426c24ae399647e0b3e573a2fe5ef4f7ff9a5f79fea64",
+      "bytes": 578
+    }
+  ]
+}

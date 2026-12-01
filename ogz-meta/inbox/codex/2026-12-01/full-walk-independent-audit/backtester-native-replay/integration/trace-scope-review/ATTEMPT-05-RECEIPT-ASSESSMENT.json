@@ -1,0 +1,1731 @@
+{
+  "read_utc": "2026-12-01T20:23:53.981114+00:00",
+  "phase": "receipt review after source freeze",
+  "candidate_tree": "8947b1cf1c716a6304471b78ea53f339d6e58023",
+  "pack_integrity": [
+    {
+      "group": "committed",
+      "path": "config/internals.json",
+      "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "matches_embedded_pin": true,
+      "matches_review_pin": null
+    },
+    {
+      "group": "committed",
+      "path": "config/settings.json",
+      "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+      "matches_embedded_pin": true,
+      "matches_review_pin": null
+    },
+    {
+      "group": "committed",
+      "path": "core/BacktestRunner.js",
+      "sha256": "2d9ee034496f7bc571f0f2f9f876c068e3207650e722e94e6d38c8564d3ec24f",
+      "matches_embedded_pin": true,
+      "matches_review_pin": null
+    },
+    {
+      "group": "committed",
+      "path": "core/ExitContractManager.js",
+      "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+      "matches_embedded_pin": true,
+      "matches_review_pin": null
+    },
+    {
+      "group": "committed",
+      "path": "core/OrderExecutor.js",
+      "sha256": "f6bae8e02cde1e0a68cea5385c99ecdff9fef5fefd202206f63a0753cbc03804",
+      "matches_embedded_pin": true,
+      "matches_review_pin": null
+    },
+    {
+      "group": "committed",
+      "path": "core/StateManager.js",
+      "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+      "matches_embedded_pin": true,
+      "matches_review_pin": null
+    },
+    {
+      "group": "committed",
+      "path": "core/StrategyOrchestrator.js",
+      "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+      "matches_embedded_pin": true,
+      "matches_review_pin": null
+    },
+    {
+      "group": "committed",
+      "path": "core/TradingLoop.js",
+      "sha256": "476b5cc1070e976fbffeab41345f6395652e5cc5e625c3c6b755097145dd84ff",
+      "matches_embedded_pin": true,
+      "matches_review_pin": null
+    },
+    {
+      "group": "committed",
+      "path": "core/dto/DecisionLedgerSchema.js",
+      "sha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+      "matches_embedded_pin": true,
+      "matches_review_pin": null
+    },
+    {
+      "group": "committed",
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+      "matches_embedded_pin": true,
+      "matches_review_pin": null
+    },
+    {
+      "group": "committed",
+      "path": "modules/DonchianBreakout.js",
+      "sha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+      "matches_embedded_pin": true,
+      "matches_review_pin": null
+    },
+    {
+      "group": "committed",
+      "path": "modules/EMATrendRetest.js",
+      "sha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+      "matches_embedded_pin": true,
+      "matches_review_pin": null
+    },
+    {
+      "group": "committed",
+      "path": "modules/PropSafeEMAPullback.js",
+      "sha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+      "matches_embedded_pin": true,
+      "matches_review_pin": null
+    },
+    {
+      "group": "committed",
+      "path": "modules/RSI2MeanReversion.js",
+      "sha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+      "matches_embedded_pin": true,
+      "matches_review_pin": null
+    },
+    {
+      "group": "committed",
+      "path": "modules/TimeSeriesMomentum.js",
+      "sha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+      "matches_embedded_pin": true,
+      "matches_review_pin": null
+    },
+    {
+      "group": "committed",
+      "path": "ogzprime-ssl-server.js",
+      "sha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+      "matches_embedded_pin": true,
+      "matches_review_pin": null
+    },
+    {
+      "group": "committed",
+      "path": "run-empire-v2.js",
+      "sha256": "d8b46386f3963305367b032e5eeb24c60e2fb4c3fb8bdc7c04b96e2e3948c437",
+      "matches_embedded_pin": true,
+      "matches_review_pin": null
+    },
+    {
+      "group": "committed",
+      "path": "test/mercury-astra-challenger.test.js",
+      "sha256": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689",
+      "matches_embedded_pin": true,
+      "matches_review_pin": null
+    },
+    {
+      "group": "committed",
+      "path": "test/session-router-fail-safe.test.js",
+      "sha256": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a",
+      "matches_embedded_pin": true,
+      "matches_review_pin": null
+    },
+    {
+      "group": "committed",
+      "path": "test/trade-replay-capture-contract.test.js",
+      "sha256": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43",
+      "matches_embedded_pin": true,
+      "matches_review_pin": null
+    },
+    {
+      "group": "committed",
+      "path": "tools/backtest-worker-env.js",
+      "sha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+      "matches_embedded_pin": true,
+      "matches_review_pin": null
+    },
+    {
+      "group": "committed",
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "sha256": "00d124bbf097343878fd163b15f3ca817595393a67f5691f9e1326b1dfab9644",
+      "matches_embedded_pin": true,
+      "matches_review_pin": null
+    },
+    {
+      "group": "candidate",
+      "path": "tools/backtest-worker-env.js",
+      "sha256": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+      "matches_embedded_pin": true,
+      "matches_review_pin": true
+    },
+    {
+      "group": "candidate",
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+      "matches_embedded_pin": true,
+      "matches_review_pin": true
+    },
+    {
+      "group": "candidate",
+      "path": "core/BacktestRunner.js",
+      "sha256": "a464f2c62f87ad163148206ea47ee675639448b0cd6d32fb7fc2bc53b97c78c3",
+      "matches_embedded_pin": true,
+      "matches_review_pin": true
+    },
+    {
+      "group": "candidate",
+      "path": "run-empire-v2.js",
+      "sha256": "072d35c049fc3282aa29fd11a330a81bbdf30de9fa84138a48de781643025ac9",
+      "matches_embedded_pin": true,
+      "matches_review_pin": true
+    },
+    {
+      "group": "candidate",
+      "path": "core/TradingLoop.js",
+      "sha256": "2ebf6ad19b4b473abe6b430f23cf769097b02bc14ca26a921a58dbb0ad3a108e",
+      "matches_embedded_pin": true,
+      "matches_review_pin": true
+    },
+    {
+      "group": "candidate",
+      "path": "core/OrderExecutor.js",
+      "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+      "matches_embedded_pin": true,
+      "matches_review_pin": true
+    }
+  ],
+  "restoration_matches_pin": true,
+  "launcher_integrity": {
+    "stdout": true,
+    "stderr": true
+  },
+  "processes": [
+    {
+      "label": "syntax-backtest-worker-env",
+      "command": [
+        "node",
+        "--check",
+        "tools/backtest-worker-env.js"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutSavedBytesMatch": true,
+      "stderrSavedBytesMatch": true
+    },
+    {
+      "label": "syntax-ConfigLoader",
+      "command": [
+        "node",
+        "--check",
+        "foundation/ConfigLoader.js"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutSavedBytesMatch": true,
+      "stderrSavedBytesMatch": true
+    },
+    {
+      "label": "syntax-BacktestRunner",
+      "command": [
+        "node",
+        "--check",
+        "core/BacktestRunner.js"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutSavedBytesMatch": true,
+      "stderrSavedBytesMatch": true
+    },
+    {
+      "label": "syntax-run-empire-v2",
+      "command": [
+        "node",
+        "--check",
+        "run-empire-v2.js"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutSavedBytesMatch": true,
+      "stderrSavedBytesMatch": true
+    },
+    {
+      "label": "syntax-TradingLoop",
+      "command": [
+        "node",
+        "--check",
+        "core/TradingLoop.js"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutSavedBytesMatch": true,
+      "stderrSavedBytesMatch": true
+    },
+    {
+      "label": "syntax-OrderExecutor",
+      "command": [
+        "node",
+        "--check",
+        "core/OrderExecutor.js"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutSavedBytesMatch": true,
+      "stderrSavedBytesMatch": true
+    },
+    {
+      "label": "descriptor-base-single",
+      "command": [
+        "node",
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/descriptor.cjs",
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/output/base-single/descriptor.json"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 224,
+      "stderrBytes": 0,
+      "stdoutSavedBytesMatch": true,
+      "stderrSavedBytesMatch": true
+    },
+    {
+      "label": "base-single",
+      "command": [
+        "node",
+        "--require",
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/observe.cjs",
+        "run-empire-v2.js"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 1605,
+      "stderrBytes": 634,
+      "stdoutSavedBytesMatch": true,
+      "stderrSavedBytesMatch": true
+    },
+    {
+      "label": "descriptor-single-partial",
+      "command": [
+        "node",
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/descriptor.cjs",
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/output/single-partial/descriptor.json"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 227,
+      "stderrBytes": 0,
+      "stdoutSavedBytesMatch": true,
+      "stderrSavedBytesMatch": true
+    },
+    {
+      "label": "single-partial",
+      "command": [
+        "node",
+        "--require",
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/observe.cjs",
+        "run-empire-v2.js"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 1614,
+      "stderrBytes": 634,
+      "stdoutSavedBytesMatch": true,
+      "stderrSavedBytesMatch": true
+    },
+    {
+      "label": "descriptor-bundle-partial",
+      "command": [
+        "node",
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/descriptor.cjs",
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/output/bundle-partial/descriptor.json"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 1246,
+      "stderrBytes": 0,
+      "stdoutSavedBytesMatch": true,
+      "stderrSavedBytesMatch": true
+    },
+    {
+      "label": "bundle-partial",
+      "command": [
+        "node",
+        "--require",
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/observe.cjs",
+        "run-empire-v2.js"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 1982,
+      "stderrBytes": 2253,
+      "stdoutSavedBytesMatch": true,
+      "stderrSavedBytesMatch": true
+    },
+    {
+      "label": "descriptor-bundle-forward",
+      "command": [
+        "node",
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/descriptor.cjs",
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/output/bundle-forward/descriptor.json"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 1246,
+      "stderrBytes": 0,
+      "stdoutSavedBytesMatch": true,
+      "stderrSavedBytesMatch": true
+    },
+    {
+      "label": "bundle-forward",
+      "command": [
+        "node",
+        "--require",
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/observe.cjs",
+        "run-empire-v2.js"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 1983,
+      "stderrBytes": 2253,
+      "stdoutSavedBytesMatch": true,
+      "stderrSavedBytesMatch": true
+    },
+    {
+      "label": "descriptor-seven-frames",
+      "command": [
+        "node",
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/descriptor.cjs",
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/output/seven-frames/descriptor.json"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 4162,
+      "stderrBytes": 0,
+      "stdoutSavedBytesMatch": true,
+      "stderrSavedBytesMatch": true
+    },
+    {
+      "label": "seven-frames",
+      "command": [
+        "node",
+        "--require",
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/observe.cjs",
+        "run-empire-v2.js"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 1460,
+      "stderrBytes": 158,
+      "stdoutSavedBytesMatch": true,
+      "stderrSavedBytesMatch": true
+    },
+    {
+      "label": "descriptor-bad-provider",
+      "command": [
+        "node",
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/descriptor.cjs",
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/output/bad-provider/descriptor.json"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 1238,
+      "stderrBytes": 0,
+      "stdoutSavedBytesMatch": true,
+      "stderrSavedBytesMatch": true
+    },
+    {
+      "label": "bad-provider",
+      "command": [
+        "node",
+        "--require",
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/observe.cjs",
+        "run-empire-v2.js"
+      ],
+      "exitCode": 1,
+      "stdoutBytes": 1332,
+      "stderrBytes": 642,
+      "stdoutSavedBytesMatch": true,
+      "stderrSavedBytesMatch": true
+    },
+    {
+      "label": "descriptor-missing-stream",
+      "command": [
+        "node",
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/descriptor.cjs",
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/output/missing-stream/descriptor.json"
+      ],
+      "exitCode": 1,
+      "stdoutBytes": 0,
+      "stderrBytes": 1047,
+      "stdoutSavedBytesMatch": true,
+      "stderrSavedBytesMatch": true
+    },
+    {
+      "label": "missing-stream",
+      "command": [
+        "node",
+        "--require",
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/observe.cjs",
+        "run-empire-v2.js"
+      ],
+      "exitCode": 1,
+      "stdoutBytes": 282,
+      "stderrBytes": 1262,
+      "stdoutSavedBytesMatch": true,
+      "stderrSavedBytesMatch": true
+    },
+    {
+      "label": "descriptor-cross-frame",
+      "command": [
+        "node",
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/descriptor.cjs",
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/output/cross-frame/descriptor.json"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 1234,
+      "stderrBytes": 0,
+      "stdoutSavedBytesMatch": true,
+      "stderrSavedBytesMatch": true
+    },
+    {
+      "label": "cross-frame",
+      "command": [
+        "node",
+        "--require",
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/observe.cjs",
+        "run-empire-v2.js"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 1974,
+      "stderrBytes": 2253,
+      "stdoutSavedBytesMatch": true,
+      "stderrSavedBytesMatch": true
+    },
+    {
+      "label": "descriptor-short-terminal",
+      "command": [
+        "node",
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/descriptor.cjs",
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/output/short-terminal/descriptor.json"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 227,
+      "stderrBytes": 0,
+      "stdoutSavedBytesMatch": true,
+      "stderrSavedBytesMatch": true
+    },
+    {
+      "label": "short-terminal",
+      "command": [
+        "node",
+        "--require",
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/observe.cjs",
+        "run-empire-v2.js"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 3796,
+      "stderrBytes": 1530,
+      "stdoutSavedBytesMatch": true,
+      "stderrSavedBytesMatch": true
+    }
+  ],
+  "cases": [
+    {
+      "case": "base-single",
+      "applied_source_matches": true,
+      "raw_observation_rows": 49,
+      "event_counts": {
+        "ORDER_EXECUTE_START": 4,
+        "ORDER_PLAN": 1,
+        "EVAL_RULE_CHECK": 1,
+        "STATE_MUTATION": 3,
+        "ORDER_BLOCKED": 1
+      },
+      "successful_actions": {
+        "BUY": 1,
+        "SELL": 2
+      },
+      "return_groups": 4,
+      "empty_return_groups": 0,
+      "executor_events_compared": 10,
+      "executor_scope_mismatches": [],
+      "successful_mutations": 3,
+      "mutation_scope_mismatches": [],
+      "unmatched_mutations": [],
+      "mutation_examples": [
+        {
+          "line": 30,
+          "operation": "openPosition",
+          "action": "BUY",
+          "scope": {
+            "symbol": "TSLA",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "reported_trade_scope": {
+            "symbol": "TSLA",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          }
+        },
+        {
+          "line": 41,
+          "operation": "applyFill",
+          "action": "SELL",
+          "scope": {
+            "symbol": "TSLA",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "reported_trade_scope": {
+            "symbol": "TSLA",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          }
+        },
+        {
+          "line": 47,
+          "operation": "applyFill",
+          "action": "SELL",
+          "scope": {
+            "symbol": "TSLA",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "reported_trade_scope": {
+            "symbol": "TSLA",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          }
+        }
+      ],
+      "outcome_rows": 2,
+      "final_open_positions": 0,
+      "net_matches_saved_state": true,
+      "summary_total_fees_present": true,
+      "fees_match_summary": true
+    },
+    {
+      "case": "single-partial",
+      "applied_source_matches": true,
+      "raw_observation_rows": 108,
+      "event_counts": {
+        "REPLAY_BATCH_READY": 29,
+        "REPLAY_DECISION_CAPTURED": 29,
+        "ORDER_EXECUTE_START": 4,
+        "ORDER_PLAN": 1,
+        "EVAL_RULE_CHECK": 1,
+        "STATE_MUTATION": 3,
+        "ORDER_BLOCKED": 1,
+        "REPLAY_SYMBOL_EXHAUSTED": 1
+      },
+      "successful_actions": {
+        "BUY": 1,
+        "SELL": 2
+      },
+      "return_groups": 4,
+      "empty_return_groups": 0,
+      "executor_events_compared": 10,
+      "executor_scope_mismatches": [],
+      "successful_mutations": 3,
+      "mutation_scope_mismatches": [],
+      "unmatched_mutations": [],
+      "mutation_examples": [
+        {
+          "line": 80,
+          "operation": "openPosition",
+          "action": "BUY",
+          "scope": {
+            "symbol": "TSLA",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "reported_trade_scope": {
+            "symbol": "TSLA",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          }
+        },
+        {
+          "line": 97,
+          "operation": "applyFill",
+          "action": "SELL",
+          "scope": {
+            "symbol": "TSLA",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "reported_trade_scope": {
+            "symbol": "TSLA",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          }
+        },
+        {
+          "line": 106,
+          "operation": "applyFill",
+          "action": "SELL",
+          "scope": {
+            "symbol": "TSLA",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "reported_trade_scope": {
+            "symbol": "TSLA",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          }
+        }
+      ],
+      "outcome_rows": 2,
+      "final_open_positions": 0,
+      "net_matches_saved_state": true,
+      "summary_total_fees_present": true,
+      "fees_match_summary": true
+    },
+    {
+      "case": "bundle-partial",
+      "applied_source_matches": true,
+      "raw_observation_rows": 315,
+      "event_counts": {
+        "REPLAY_BATCH_READY": 29,
+        "REPLAY_DECISION_CAPTURED": 114,
+        "ORDER_EXECUTE_START": 12,
+        "ORDER_PLAN": 2,
+        "EVAL_RULE_CHECK": 2,
+        "STATE_MUTATION": 6,
+        "ORDER_BLOCKED": 6,
+        "REPLAY_SYMBOL_EXHAUSTED": 2
+      },
+      "successful_actions": {
+        "BUY": 2,
+        "SELL": 4
+      },
+      "return_groups": 12,
+      "empty_return_groups": 0,
+      "executor_events_compared": 28,
+      "executor_scope_mismatches": [],
+      "successful_mutations": 6,
+      "mutation_scope_mismatches": [],
+      "unmatched_mutations": [],
+      "mutation_examples": [
+        {
+          "line": 227,
+          "operation": "openPosition",
+          "action": "BUY",
+          "scope": {
+            "symbol": "TSLA",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "reported_trade_scope": {
+            "symbol": "TSLA",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          }
+        },
+        {
+          "line": 239,
+          "operation": "openPosition",
+          "action": "BUY",
+          "scope": {
+            "symbol": "MSFT",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "reported_trade_scope": {
+            "symbol": "MSFT",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          }
+        },
+        {
+          "line": 288,
+          "operation": "applyFill",
+          "action": "SELL",
+          "scope": {
+            "symbol": "TSLA",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "reported_trade_scope": {
+            "symbol": "TSLA",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          }
+        },
+        {
+          "line": 295,
+          "operation": "applyFill",
+          "action": "SELL",
+          "scope": {
+            "symbol": "MSFT",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "reported_trade_scope": {
+            "symbol": "MSFT",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          }
+        }
+      ],
+      "outcome_rows": 4,
+      "final_open_positions": 0,
+      "net_matches_saved_state": true,
+      "summary_total_fees_present": true,
+      "fees_match_summary": true
+    },
+    {
+      "case": "bundle-forward",
+      "applied_source_matches": true,
+      "raw_observation_rows": 315,
+      "event_counts": {
+        "REPLAY_BATCH_READY": 29,
+        "REPLAY_DECISION_CAPTURED": 114,
+        "ORDER_EXECUTE_START": 12,
+        "ORDER_PLAN": 2,
+        "EVAL_RULE_CHECK": 2,
+        "STATE_MUTATION": 6,
+        "ORDER_BLOCKED": 6,
+        "REPLAY_SYMBOL_EXHAUSTED": 2
+      },
+      "successful_actions": {
+        "BUY": 2,
+        "SELL": 4
+      },
+      "return_groups": 12,
+      "empty_return_groups": 0,
+      "executor_events_compared": 28,
+      "executor_scope_mismatches": [],
+      "successful_mutations": 6,
+      "mutation_scope_mismatches": [],
+      "unmatched_mutations": [],
+      "mutation_examples": [
+        {
+          "line": 227,
+          "operation": "openPosition",
+          "action": "BUY",
+          "scope": {
+            "symbol": "TSLA",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "reported_trade_scope": {
+            "symbol": "TSLA",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          }
+        },
+        {
+          "line": 239,
+          "operation": "openPosition",
+          "action": "BUY",
+          "scope": {
+            "symbol": "MSFT",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "reported_trade_scope": {
+            "symbol": "MSFT",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          }
+        },
+        {
+          "line": 288,
+          "operation": "applyFill",
+          "action": "SELL",
+          "scope": {
+            "symbol": "TSLA",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "reported_trade_scope": {
+            "symbol": "TSLA",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          }
+        },
+        {
+          "line": 295,
+          "operation": "applyFill",
+          "action": "SELL",
+          "scope": {
+            "symbol": "MSFT",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "reported_trade_scope": {
+            "symbol": "MSFT",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          }
+        }
+      ],
+      "outcome_rows": 4,
+      "final_open_positions": 0,
+      "net_matches_saved_state": true,
+      "summary_total_fees_present": true,
+      "fees_match_summary": true
+    },
+    {
+      "case": "seven-frames",
+      "applied_source_matches": true,
+      "raw_observation_rows": 44,
+      "event_counts": {
+        "REPLAY_BATCH_READY": 2,
+        "REPLAY_DECISION_CAPTURED": 20,
+        "REPLAY_SYMBOL_EXHAUSTED": 2
+      },
+      "successful_actions": {},
+      "return_groups": 0,
+      "empty_return_groups": 0,
+      "executor_events_compared": 0,
+      "executor_scope_mismatches": [],
+      "successful_mutations": 0,
+      "mutation_scope_mismatches": [],
+      "unmatched_mutations": [],
+      "mutation_examples": [],
+      "outcome_rows": 0,
+      "final_open_positions": 0,
+      "net_matches_saved_state": true,
+      "summary_total_fees_present": false,
+      "fees_match_summary": null
+    },
+    {
+      "case": "cross-frame",
+      "applied_source_matches": true,
+      "raw_observation_rows": 344,
+      "event_counts": {
+        "REPLAY_BATCH_READY": 58,
+        "REPLAY_DECISION_CAPTURED": 114,
+        "ORDER_EXECUTE_START": 12,
+        "ORDER_PLAN": 2,
+        "EVAL_RULE_CHECK": 2,
+        "STATE_MUTATION": 6,
+        "ORDER_BLOCKED": 6,
+        "REPLAY_SYMBOL_EXHAUSTED": 2
+      },
+      "successful_actions": {
+        "BUY": 2,
+        "SELL": 4
+      },
+      "return_groups": 12,
+      "empty_return_groups": 0,
+      "executor_events_compared": 28,
+      "executor_scope_mismatches": [],
+      "successful_mutations": 6,
+      "mutation_scope_mismatches": [],
+      "unmatched_mutations": [],
+      "mutation_examples": [
+        {
+          "line": 249,
+          "operation": "openPosition",
+          "action": "BUY",
+          "scope": {
+            "symbol": "TSLA",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "reported_trade_scope": {
+            "symbol": "TSLA",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          }
+        },
+        {
+          "line": 256,
+          "operation": "openPosition",
+          "action": "BUY",
+          "scope": {
+            "symbol": "MSFT",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "reported_trade_scope": {
+            "symbol": "MSFT",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          }
+        },
+        {
+          "line": 308,
+          "operation": "applyFill",
+          "action": "SELL",
+          "scope": {
+            "symbol": "TSLA",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "reported_trade_scope": {
+            "symbol": "TSLA",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          }
+        },
+        {
+          "line": 314,
+          "operation": "applyFill",
+          "action": "SELL",
+          "scope": {
+            "symbol": "MSFT",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "reported_trade_scope": {
+            "symbol": "MSFT",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          }
+        }
+      ],
+      "outcome_rows": 4,
+      "final_open_positions": 0,
+      "net_matches_saved_state": true,
+      "summary_total_fees_present": true,
+      "fees_match_summary": true
+    },
+    {
+      "case": "short-terminal",
+      "applied_source_matches": true,
+      "raw_observation_rows": 1071,
+      "event_counts": {
+        "REPLAY_BATCH_READY": 293,
+        "REPLAY_DECISION_CAPTURED": 293,
+        "ORDER_EXECUTE_START": 38,
+        "ORDER_PLAN": 13,
+        "EVAL_RULE_CHECK": 13,
+        "STATE_MUTATION": 26,
+        "ORDER_BLOCKED": 12,
+        "REPLAY_SYMBOL_EXHAUSTED": 1
+      },
+      "successful_actions": {
+        "BUY": 6,
+        "SELL": 6,
+        "SELL_SHORT": 7,
+        "COVER": 7
+      },
+      "return_groups": 38,
+      "empty_return_groups": 0,
+      "executor_events_compared": 102,
+      "executor_scope_mismatches": [],
+      "successful_mutations": 26,
+      "mutation_scope_mismatches": [],
+      "unmatched_mutations": [],
+      "mutation_examples": [
+        {
+          "line": 614,
+          "operation": "openPosition",
+          "action": "BUY",
+          "scope": {
+            "symbol": "TSLA",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "reported_trade_scope": {
+            "symbol": "TSLA",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          }
+        },
+        {
+          "line": 628,
+          "operation": "applyFill",
+          "action": "SELL",
+          "scope": {
+            "symbol": "TSLA",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "reported_trade_scope": {
+            "symbol": "TSLA",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          }
+        },
+        {
+          "line": 638,
+          "operation": "openPosition",
+          "action": "BUY",
+          "scope": {
+            "symbol": "TSLA",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "reported_trade_scope": {
+            "symbol": "TSLA",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          }
+        },
+        {
+          "line": 652,
+          "operation": "applyFill",
+          "action": "SELL",
+          "scope": {
+            "symbol": "TSLA",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "reported_trade_scope": {
+            "symbol": "TSLA",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          }
+        }
+      ],
+      "outcome_rows": 13,
+      "final_open_positions": 0,
+      "net_matches_saved_state": true,
+      "summary_total_fees_present": true,
+      "fees_match_summary": true
+    }
+  ],
+  "author_check_count": 5196,
+  "author_failed_checks": [],
+  "limits": [
+    "Saved-data analysis only; no fixture or production code executed.",
+    "The observer excludes caller handoff/return and broker reconciliation traces.",
+    "Executor grouping follows sequential execute/executeResult brackets in this observer.",
+    "Seven-frame warmup case has no executions and cannot establish money-changing scope coverage.",
+    "No claim that every one of the forty source sites executed."
+  ],
+  "inputs": {
+    "SOURCE-PIN-v2.json": {
+      "sha256": "9ede65959ccc2fdd21a85401d7ea73295f24add932100d0ebbffca2a611044d8",
+      "bytes": 1030,
+      "lines": 16,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "fixtures/source-pack-v2.json": {
+      "sha256": "d9a44a3afef7c83c352c74dd12d7b0370ad44479aaa595ad8697145ed39379a2",
+      "bytes": 1131607,
+      "lines": 1,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/source-restoration.json": {
+      "sha256": "e79198aaaec09dd9ea8c86fd6c7d6e8964cfdc1cc6548af9d904ddcd64d5a014",
+      "bytes": 2973,
+      "lines": 35,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/processes.json": {
+      "sha256": "9221be8353a5b12fbacfa4dc7dce6c714f4c82ba43ee5d75e9cc682679a229d5",
+      "bytes": 8530,
+      "lines": 275,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/syntax-backtest-worker-env.stdout": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/syntax-backtest-worker-env.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/syntax-ConfigLoader.stdout": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/syntax-ConfigLoader.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/syntax-BacktestRunner.stdout": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/syntax-BacktestRunner.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/syntax-run-empire-v2.stdout": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/syntax-run-empire-v2.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/syntax-TradingLoop.stdout": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/syntax-TradingLoop.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/syntax-OrderExecutor.stdout": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/syntax-OrderExecutor.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/descriptor-base-single.stdout": {
+      "sha256": "97a670dc4f7dd0441c60cc3bbf4fe22dec33a5d7608fed83375357ede138c3e2",
+      "bytes": 224,
+      "lines": 1,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/descriptor-base-single.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/base-single.stdout": {
+      "sha256": "bb71b5acc715171f5d18ccb24b9e943db5c36ac4496a72e6bde4613f505416e5",
+      "bytes": 1605,
+      "lines": 25,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/base-single.stderr": {
+      "sha256": "ec98d9f24b5c5b3ccece5a97fe02183bff90c871051045ba3e47989fbac56700",
+      "bytes": 634,
+      "lines": 7,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/descriptor-single-partial.stdout": {
+      "sha256": "fad3812cc1e7a90a06a1cbe71abf40fbd05e39866806a1a1c0cfc5b08fada307",
+      "bytes": 227,
+      "lines": 1,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/descriptor-single-partial.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/single-partial.stdout": {
+      "sha256": "4732ce8f7557d30a1acbcdf4ed91724e2d3148e595d94d91aa77b62f0c14852e",
+      "bytes": 1614,
+      "lines": 25,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/single-partial.stderr": {
+      "sha256": "ec98d9f24b5c5b3ccece5a97fe02183bff90c871051045ba3e47989fbac56700",
+      "bytes": 634,
+      "lines": 7,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/descriptor-bundle-partial.stdout": {
+      "sha256": "df0e34ccaef30da18e0a7cf644d70a1a969923ca17e03d3d55ffe56bc1009190",
+      "bytes": 1246,
+      "lines": 1,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/descriptor-bundle-partial.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/bundle-partial.stdout": {
+      "sha256": "8a688cfebfc6e994e9f759c92b396a5a017135d55bd04caf77ac7c6f84e44e44",
+      "bytes": 1982,
+      "lines": 30,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/bundle-partial.stderr": {
+      "sha256": "c65e71915961844da135b50f90cda279931cd927cda539d40cc708582e656e4e",
+      "bytes": 2253,
+      "lines": 28,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/descriptor-bundle-forward.stdout": {
+      "sha256": "7ef1490abd76c70ac1f9317e59d567cc40f8d13a269d5d7f3ab99bc4db41e795",
+      "bytes": 1246,
+      "lines": 1,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/descriptor-bundle-forward.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/bundle-forward.stdout": {
+      "sha256": "1519d25f5eb179e4d03bbaecf63f9ebbebcc835d4ecbda1a5c6a43c88ebde528",
+      "bytes": 1983,
+      "lines": 30,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/bundle-forward.stderr": {
+      "sha256": "c65e71915961844da135b50f90cda279931cd927cda539d40cc708582e656e4e",
+      "bytes": 2253,
+      "lines": 28,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/descriptor-seven-frames.stdout": {
+      "sha256": "cd221f54a228a62a6fe7ebbb86490753981a815dec0968bb559ecce3fb661313",
+      "bytes": 4162,
+      "lines": 1,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/descriptor-seven-frames.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/seven-frames.stdout": {
+      "sha256": "b191297956cde2123e0afaef6877f8758202b9342462fa91a8f29527a3fd5aad",
+      "bytes": 1460,
+      "lines": 23,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/seven-frames.stderr": {
+      "sha256": "5bfc5aa1ba3d8d1c09fbb77e84e89df8cfe29a2e2bb2034692e3b98bcb187995",
+      "bytes": 158,
+      "lines": 1,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/descriptor-bad-provider.stdout": {
+      "sha256": "28bc82d650449265823b1fcb1d5e2f84a41f3767601648bfbe6d56a41b24f073",
+      "bytes": 1238,
+      "lines": 1,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/descriptor-bad-provider.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/bad-provider.stdout": {
+      "sha256": "3150ceff21d550c6541f9b67cbb961843085077d72ccceb90b2a0b554ff17c8f",
+      "bytes": 1332,
+      "lines": 21,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/bad-provider.stderr": {
+      "sha256": "e750d73601935d183bcbc4ed2bd51c909f51fab8128cb1980bfa7b1bd479c4a8",
+      "bytes": 642,
+      "lines": 2,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/descriptor-missing-stream.stdout": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/descriptor-missing-stream.stderr": {
+      "sha256": "fd4c40a9378ed1aebcf215fb4b28eb696d145f5e4fae98e6da5ac2329d126244",
+      "bytes": 1047,
+      "lines": 17,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/missing-stream.stdout": {
+      "sha256": "40cd74145b65b9bf77eea693fcee73e5de8593eefc3d7ae657d28d77e1016221",
+      "bytes": 282,
+      "lines": 3,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/missing-stream.stderr": {
+      "sha256": "b559103b84be4009a1e3610f23c7b55b4423872bfb05c2fdf2bff7eb11b1ee1a",
+      "bytes": 1262,
+      "lines": 19,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/descriptor-cross-frame.stdout": {
+      "sha256": "b5a9b15923f6f72ff92b536d84b72fde08d0721f07a1b559b6b0566a8dce9f6f",
+      "bytes": 1234,
+      "lines": 1,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/descriptor-cross-frame.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/cross-frame.stdout": {
+      "sha256": "b2a4641ba6353980401c8357beaef03efc2404fbe9b5065c0980f5e908eca651",
+      "bytes": 1974,
+      "lines": 30,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/cross-frame.stderr": {
+      "sha256": "ba73782260b81a0bda15e91fcaa22cdd1df412bce753ec31f96a4369e65e4de4",
+      "bytes": 2253,
+      "lines": 28,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/descriptor-short-terminal.stdout": {
+      "sha256": "7f537cb6088952fc5cc9a6ce657ba854c1a0d9128331f02f659e0cf300718f7c",
+      "bytes": 227,
+      "lines": 1,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/descriptor-short-terminal.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/short-terminal.stdout": {
+      "sha256": "dbc057ecf4c89c03f2074bb5892c4c7f76adc1e7203d5d7aba08232871585bf6",
+      "bytes": 3796,
+      "lines": 48,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/short-terminal.stderr": {
+      "sha256": "4323d321aa806f52a7567b127a4c7713d420026e0488252d9cfd2262d1e68e6b",
+      "bytes": 1530,
+      "lines": 19,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/launcher-receipt.json": {
+      "sha256": "39fc223164dfe5715468e6aca3de2d56d2f627067110b0b05201d71eaa16808e",
+      "bytes": 217,
+      "lines": 6,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/stdout.txt": {
+      "sha256": "7693b91cabef670cb5e5d66a63e0cbf5846a4a5c311b16203f52168000f0051e",
+      "bytes": 604892,
+      "lines": 2,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/stderr.txt": {
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "lines": 1,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/base-single/applied-source.json": {
+      "sha256": "319463b3b5ab9bc46c79783fb87dd0da55ca23b4a39d9870765f0099cad13b6a",
+      "bytes": 578,
+      "lines": 8,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/base-single/observed.jsonl": {
+      "sha256": "445b9a3e428bbee1263f5da201d9f30174f4fc791da88e89896884de4273a4e1",
+      "bytes": 48528,
+      "lines": 49,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/base-single/reports/runs/1796155767578-52-native-base-single-231b0715-8c2a-436c-86da-c22549f31c7c/report-TSLA.json": {
+      "sha256": "692eac62c440b162a8ee83917a153e8eaedb9e41b6479e5277ef0238f5f23ce3",
+      "bytes": 40769,
+      "lines": 1263,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/base-single/final-state.json": {
+      "sha256": "d58ae35da79ffbdc0ceb8cef3e3e7800fd0b93c98301592866ea71fbd2cbd7d8",
+      "bytes": 923,
+      "lines": 30,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/single-partial/applied-source.json": {
+      "sha256": "61d6ea97539b3d234c6b626397b1ac0221e198a96e4a551895e1e1822e77be64",
+      "bytes": 578,
+      "lines": 8,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/single-partial/observed.jsonl": {
+      "sha256": "b5d4c8f24f1efddac0c96bdf614e7be59a79e7ecc15e4a8778f1ba84c3210365",
+      "bytes": 78426,
+      "lines": 108,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/single-partial/reports/runs/1796155769885-70-native-single-partial-0fe9f8ee-074f-4913-9c1b-e73867943f30/report-TSLA.json": {
+      "sha256": "e3228879e28b3348452040e7f8c82b4459a5c84491a4e2365f816f0a4559757b",
+      "bytes": 42777,
+      "lines": 1330,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/single-partial/final-state.json": {
+      "sha256": "dbf8e07521bc17ff9e1954b824baa75a4bdabcb3c91027fabf95e17b3d668dab",
+      "bytes": 972,
+      "lines": 34,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/bundle-partial/applied-source.json": {
+      "sha256": "61d6ea97539b3d234c6b626397b1ac0221e198a96e4a551895e1e1822e77be64",
+      "bytes": 578,
+      "lines": 8,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/bundle-partial/observed.jsonl": {
+      "sha256": "61c553b555046754873b5f0a36bfa58da8ce166bb0242bff952cc0fd19535c35",
+      "bytes": 274728,
+      "lines": 315,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/bundle-partial/reports/runs/1796155772385-88-native-bundle-partial-621f2d7b-5283-49b8-b5bf-11c48adcc454/report-native-streams.json": {
+      "sha256": "ec4d9095aff9aff824ccc7f7e339d1f7b8127a1051204e2e515aef4867dbd1ef",
+      "bytes": 83808,
+      "lines": 2556,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/bundle-partial/final-state.json": {
+      "sha256": "f424b0107d2aae483f6527eff68782142bf1de9d76e69d6776b6bc4518459752",
+      "bytes": 1766,
+      "lines": 56,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/bundle-forward/applied-source.json": {
+      "sha256": "61d6ea97539b3d234c6b626397b1ac0221e198a96e4a551895e1e1822e77be64",
+      "bytes": 578,
+      "lines": 8,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/bundle-forward/observed.jsonl": {
+      "sha256": "a6728950942b2844070eab428e3cd44c58a171f4cbb15f47a22a2c1269e7a06e",
+      "bytes": 274728,
+      "lines": 315,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/bundle-forward/reports/runs/1796155774924-106-native-bundle-forward-1c13a62e-0672-494d-a88d-651f29f31238/report-native-streams.json": {
+      "sha256": "03492c508d4f2ebaea3cc35574857c964aa2d9ec99f169a8e41c6e8f35cc1584",
+      "bytes": 83808,
+      "lines": 2556,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/bundle-forward/final-state.json": {
+      "sha256": "6a938d388d98d2ea80df828c48a36a410c8a24702710ca65261994d80bcb68fc",
+      "bytes": 1766,
+      "lines": 56,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/seven-frames/applied-source.json": {
+      "sha256": "61d6ea97539b3d234c6b626397b1ac0221e198a96e4a551895e1e1822e77be64",
+      "bytes": 578,
+      "lines": 8,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/seven-frames/observed.jsonl": {
+      "sha256": "73bd971d31c656891755b53a9c81736dfee80774a4881ef7bde60a28b088dbb8",
+      "bytes": 36638,
+      "lines": 44,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/seven-frames/reports/runs/1796155776935-124-native-seven-frames-bd996ca9-7965-487d-be82-b00a024eba45/report-native-streams.json": {
+      "sha256": "b566377afff3617084e03e7f996dacff4d130796c55a7cee3d1d33a6543c6d47",
+      "bytes": 19024,
+      "lines": 569,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/seven-frames/final-state.json": {
+      "sha256": "9985caddc44e0ed18502ee88b386cc02fb59d5203582753d9c2377dc129237b4",
+      "bytes": 239,
+      "lines": 15,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/cross-frame/applied-source.json": {
+      "sha256": "61d6ea97539b3d234c6b626397b1ac0221e198a96e4a551895e1e1822e77be64",
+      "bytes": 578,
+      "lines": 8,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/cross-frame/observed.jsonl": {
+      "sha256": "6f115a0e930acf3905bce493e724515856a54bc4a7e87921bb346edfe428dc56",
+      "bytes": 288757,
+      "lines": 344,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/cross-frame/reports/runs/1796155782211-174-native-cross-frame-5eedfb9a-ae03-4217-a0a8-2e5590944ffe/report-native-streams.json": {
+      "sha256": "c49ac5f1699060f670ded029a3ff3377b1a3ef90d042c3af00390f73c97e823e",
+      "bytes": 83846,
+      "lines": 2556,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/cross-frame/final-state.json": {
+      "sha256": "d296c22c5b5f79feeac047d8ad71251a02b7c31c0ff9bd10a8c9884294f81e46",
+      "bytes": 1766,
+      "lines": 56,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/short-terminal/applied-source.json": {
+      "sha256": "61d6ea97539b3d234c6b626397b1ac0221e198a96e4a551895e1e1822e77be64",
+      "bytes": 578,
+      "lines": 8,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/short-terminal/observed.jsonl": {
+      "sha256": "9da3cd17d941f0cafe1cbdd007874903bad9d817c55f62c1254de28c1fe1dbd4",
+      "bytes": 1889543,
+      "lines": 1071,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/short-terminal/reports/runs/1796155787136-192-native-short-terminal-655179b5-94b2-4c10-88d5-fbf857e2b635/report-TSLA.json": {
+      "sha256": "2441ab054ff37b976d1a6682e53fd4c6dbdce73609e10aaa486232dedf2cfd76",
+      "bytes": 191354,
+      "lines": 5545,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "attempt-05/output/short-terminal/final-state.json": {
+      "sha256": "3abc918cb4a353884030aa796952b60e02d3fa5051bf9c244000197c7aaf23d8",
+      "bytes": 10266,
+      "lines": 274,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    },
+    "BEHAVIOR.json": {
+      "sha256": "2df49629d287ba874946db4523cdd618def55c3435f490ccb8ece14aa7fad37f",
+      "bytes": 630354,
+      "lines": 26240,
+      "mode": "complete saved bytes parsed; not whole-text manual reading"
+    }
+  }
+}

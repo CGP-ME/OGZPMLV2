@@ -795,7 +795,7 @@ function validateRunDescriptor(raw, descriptorPath) {
     if (!isPlainObject(raw[section])) throw new Error(`[ConfigLoader] Backtest run descriptor ${section} must be an object`);
   }
   assertExactKeys(raw.identity, 'identity', ['broker', 'assetClass', 'tradingPair', 'symbols', 'candleTimeframe']);
-  assertExactKeys(raw.data, 'data', ['candleFile']);
+  assertExactKeys(raw.data, 'data', Object.hasOwn(raw.data, 'streams') ? ['streams'] : ['candleFile']);
   assertExactKeys(raw.report, 'report', ['tag', 'outputDir']);
   assertExactKeys(raw.state, 'state', ['stateFile', 'dataDir', 'freshStart']);
   assertExactKeys(raw.services, 'services', ['dashboard', 'notifications', 'sentry', 'webhookOrders']);
@@ -807,7 +807,7 @@ function validateRunDescriptor(raw, descriptorPath) {
   if (!Array.isArray(raw.identity.symbols) || raw.identity.symbols.length === 0 || raw.identity.symbols.some(symbol => typeof symbol !== 'string' || symbol.trim() === '')) {
     throw new Error('[ConfigLoader] Backtest run descriptor identity.symbols must be a non-empty string array');
   }
-  for (const [section, key] of [['data', 'candleFile'], ['report', 'tag'], ['report', 'outputDir'], ['state', 'stateFile'], ['state', 'dataDir']]) {
+  for (const [section, key] of [...(Object.hasOwn(raw.data, 'streams') ? [] : [['data', 'candleFile']]), ['report', 'tag'], ['report', 'outputDir'], ['state', 'stateFile'], ['state', 'dataDir']]) {
     if (typeof raw[section][key] !== 'string' || raw[section][key].trim() === '') {
       throw new Error(`[ConfigLoader] Backtest run descriptor ${section}.${key} must be a non-empty string`);
     }
@@ -836,7 +836,7 @@ function validateRunDescriptor(raw, descriptorPath) {
     normalized.identity[key] = normalized.identity[key].trim();
   }
   normalized.identity.symbols = normalized.identity.symbols.map(symbol => symbol.trim());
-  normalized.data.candleFile = normalized.data.candleFile.trim();
+  if (Object.hasOwn(normalized.data, 'candleFile')) normalized.data.candleFile = normalized.data.candleFile.trim();
   normalized.report.tag = normalized.report.tag.trim();
   normalized.report.outputDir = normalized.report.outputDir.trim();
   normalized.state.stateFile = normalized.state.stateFile.trim();
@@ -949,13 +949,17 @@ function applyRunDescriptor(config, sources, descriptorReceipt) {
   sources['sessionRouter.mode'] = `descriptor:${descriptorReceipt.path}:derived-static-route`;
   sources['sessionRouter.staticSession'] = `descriptor:${descriptorReceipt.path}:identity.assetClass`;
 
-  config.backtest.candleDataFile = descriptor.data.candleFile;
+  config.backtest.candleDataFile = Object.hasOwn(descriptor.data, 'streams') ? null : descriptor.data.candleFile;
+  if (Object.hasOwn(descriptor.data, 'streams')) {
+    config.backtest.candleStreams = cloneConfiguredObject(descriptor.data.streams);
+    recordTreeSources(sources, 'backtest.candleStreams', config.backtest.candleStreams, `descriptor:${descriptorReceipt.path}:data.streams`);
+  }
   config.backtest.reportTag = descriptor.report.tag;
   config.backtest.freshStart = descriptor.state.freshStart;
   config.paths.backtestOutputDir = descriptor.report.outputDir;
   config.paths.stateFile = descriptor.state.stateFile;
   config.paths.dataDir = descriptor.state.dataDir;
-  sources['backtest.candleDataFile'] = `descriptor:${descriptorReceipt.path}:data.candleFile`;
+  sources['backtest.candleDataFile'] = `descriptor:${descriptorReceipt.path}:data.${Object.hasOwn(descriptor.data, 'streams') ? 'streams' : 'candleFile'}`;
   sources['backtest.reportTag'] = `descriptor:${descriptorReceipt.path}:report.tag`;
   sources['backtest.freshStart'] = `descriptor:${descriptorReceipt.path}:state.freshStart`;
   sources['paths.backtestOutputDir'] = `descriptor:${descriptorReceipt.path}:report.outputDir`;
@@ -1831,7 +1835,41 @@ function validate(config, sources = {}, opts = {}) {
     errors.push('backtest mode requires a typed BACKTEST_RUN_DESCRIPTOR_PATH');
   }
   if (config.mode.backtest && activeRunDescriptor) {
-    requireRoleString(errors, config, 'backtest.candleDataFile');
+    if (!Object.hasOwn(config.backtest, 'candleStreams')) {
+      requireRoleString(errors, config, 'backtest.candleDataFile');
+    } else {
+      const streams = config.backtest.candleStreams;
+      const required = ['candleFile', 'symbol', 'timeframe', 'provider'];
+      const optional = ['feed', 'adjustment', 'sessionProfile'];
+      const streamKeys = new Set();
+      if (!Array.isArray(streams) || streams.length === 0) {
+        errors.push('backtest.candleStreams must be a nonempty native stream array');
+      } else {
+        for (const [index, stream] of streams.entries()) {
+          if (!isPlainObject(stream) || required.some(key => typeof stream[key] !== 'string' || !stream[key].trim())
+            || Object.keys(stream).some(key => ![...required, ...optional].includes(key))
+            || optional.some(key => Object.hasOwn(stream, key) && (typeof stream[key] !== 'string' || !stream[key].trim()))) {
+            errors.push(`backtest.candleStreams[${index}] requires explicit file, symbol, timeframe and provider; optional feed/adjustment/sessionProfile must be text`);
+            continue;
+          }
+          const key = `${stream.symbol}:${stream.timeframe}`;
+          if (streamKeys.has(key)) errors.push(`backtest.candleStreams duplicates ${key}`);
+          streamKeys.add(key);
+          if (!config.execution.symbols.includes(stream.symbol) || !config.orchestrator.mtfTimeframes.includes(stream.timeframe)) {
+            errors.push(`backtest.candleStreams[${index}] is outside configured symbol/observation frames`);
+          }
+          if (stream.provider !== config.execution.broker) errors.push(`backtest.candleStreams[${index}] provider does not match the configured native broker`);
+        }
+        for (const symbol of config.execution.symbols) {
+          for (const timeframe of config.orchestrator.mtfTimeframes) {
+            if (!streamKeys.has(`${symbol}:${timeframe}`)) errors.push(`backtest.candleStreams is missing configured native stream ${symbol}:${timeframe}`);
+          }
+        }
+      }
+      if (config.orchestrator.entryTimeframes.some(frame => !config.orchestrator.mtfTimeframes.includes(frame))) {
+        errors.push('backtest entry frames must be configured observation frames');
+      }
+    }
     requireRoleString(errors, config, 'backtest.reportTag');
     requireRoleString(errors, config, 'paths.backtestOutputDir');
     requireRoleString(errors, config, 'paths.stateFile');

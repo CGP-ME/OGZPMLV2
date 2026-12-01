@@ -1,0 +1,16 @@
+{
+  "atUtc": "2026-12-01T20:25:06.934593+00:00",
+  "base": "e5b228d5f824c8f7a83c2f9148e946251c379bc2",
+  "candidateTree": "080de8408430bd0f59a6d967a9a10f0016e23cf6",
+  "sources": {
+    "tools/backtest-worker-env.js": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+    "foundation/ConfigLoader.js": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+    "core/BacktestRunner.js": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+    "run-empire-v2.js": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+    "core/TradingLoop.js": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+    "core/OrderExecutor.js": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47"
+  },
+  "scope": "Only six native replay deltas; inherited working source is not in the candidate.",
+  "reviewAuthority": "Trey clean independent Astra exception while Mercury unavailable.",
+  "previousCandidateTree": "1d831238d1f76e596f49881bdce71bff5c6d3e82"
+}

@@ -1,0 +1,2855 @@
+[
+  {
+    "attempt": "attempt-09",
+    "case": "observation-warmup",
+    "reportPath": "attempt-09/output/observation-warmup/reports/runs/1796156676808-52-native-observation-warmup-bf7abace-bf6a-4145-a45e-4f7ab5e0211d/report-native-streams.json",
+    "source": {
+      "tools/backtest-worker-env.js": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+      "foundation/ConfigLoader.js": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+      "core/BacktestRunner.js": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "run-empire-v2.js": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+      "core/TradingLoop.js": "7a9aeafe6fd1956c2c8ddfbd714aca8ed19f8bf00072cc00c512e0b09c452017",
+      "core/OrderExecutor.js": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47"
+    },
+    "checks": {
+      "sourceMatches": true,
+      "stateFlat": true,
+      "tradeNetSumMatchesReport": true,
+      "equityMatchesNet": false,
+      "feesMatch": true,
+      "suppliedInputHashesMatchReport": true
+    },
+    "summary": {
+      "totalTrades": 2,
+      "winners": 2,
+      "losers": 0,
+      "breakeven": 0,
+      "winRate": "100.0",
+      "startingBalance": 10000,
+      "finalBalance": 10002.7565,
+      "netPnlDollars": 2.7565000000003583,
+      "netPnlPercent": "0.03",
+      "totalFeesPaid": 2.25,
+      "avgWinnerDollars": 1.3782500000001792,
+      "avgLoserDollars": 0,
+      "avgWinnerPercent": "0.14",
+      "avgLoserPercent": 0,
+      "maxDrawdownPercent": "0.00",
+      "maxDrawdownDollars": "0.00",
+      "profitFactor": "N/A",
+      "expectancy": "1.38",
+      "maxLosingStreak": 0,
+      "maxWinningStreak": 2,
+      "bestTrade": {
+        "number": 2,
+        "strategy": "RSI",
+        "pnl": "1.88"
+      },
+      "worstTrade": {
+        "number": 1,
+        "strategy": "RSI",
+        "pnl": "0.88"
+      },
+      "strategyStats": {
+        "RSI": {
+          "wins": 2,
+          "losses": 0,
+          "pnl": 2.7565000000003583,
+          "count": 2
+        }
+      },
+      "exitStats": {
+        "profit_tier_1": {
+          "count": 1,
+          "pnl": 0.8785000000001446
+        },
+        "BACKTEST_END_CLOSE": {
+          "count": 1,
+          "pnl": 1.8780000000002137
+        }
+      },
+      "initialBalance": 10000,
+      "totalReturn": 0.027564999999984963,
+      "totalPnL": 2.7565000000003583,
+      "duration": "0.4s",
+      "candlesProcessed": 31,
+      "candlesAttempted": 31,
+      "candlesAccepted": 31,
+      "candlesRejected": 0,
+      "inputErrors": 0,
+      "errors": 0,
+      "executionErrors": 0,
+      "windowEndErrors": 0,
+      "executionComplete": true
+    },
+    "entryEvaluationCount": 31,
+    "captureCount": 31,
+    "entryFrames": [
+      "1m",
+      "15m"
+    ],
+    "observationFrames": [
+      "1m",
+      "15m"
+    ],
+    "warmupCandles": 15,
+    "inputs": {
+      "TSLA-15m.json": {
+        "sha256": "b34c43ebe5a38f75c81cf1f354dd452d548ae08af87e4eeff6f3eaa5160497a1",
+        "rows": 2,
+        "firstEnd": 1736200800000,
+        "lastEnd": 1736201700000,
+        "lastCloses": [
+          85,
+          99.9
+        ]
+      },
+      "TSLA-1m.json": {
+        "sha256": "bd369c6639c8e1c5a600f5c0e04afffd65d5c53e8d777292fc928d0a4b85e961",
+        "rows": 29,
+        "firstEnd": 1736174700000,
+        "lastEnd": 1736199900000,
+        "lastCloses": [
+          99.8,
+          99.9
+        ]
+      }
+    },
+    "trades": [
+      {
+        "tradeId": "SIM_1796156676669_l40qr9",
+        "symbol": "TSLA",
+        "timeframe": "1m",
+        "direction": "long",
+        "entryTime": "2025-01-06T20:45:00.000Z",
+        "exitTime": "2025-01-06T21:30:00.000Z",
+        "entryPrice": 99.54974999999999,
+        "exitPrice": 99.7501,
+        "exitReason": "profit_tier_1",
+        "isPartialClose": true,
+        "entryOrderQuantity": 20,
+        "closedOrderQuantity": 10,
+        "quantityUnit": "shares",
+        "rawPnlDollars": 2.0035000000001446,
+        "feesDollars": 1.125,
+        "netPnlDollars": 0.8785000000001446,
+        "holdTimeMinutes": 45
+      },
+      {
+        "tradeId": "SIM_1796156676669_l40qr9",
+        "symbol": "TSLA",
+        "timeframe": "1m",
+        "direction": "long",
+        "entryTime": "2025-01-06T20:45:00.000Z",
+        "exitTime": "2025-01-06T22:15:00.000Z",
+        "entryPrice": 99.54974999999999,
+        "exitPrice": 99.85005000000001,
+        "exitReason": "BACKTEST_END_CLOSE",
+        "isPartialClose": false,
+        "entryOrderQuantity": 20,
+        "closedOrderQuantity": 10,
+        "quantityUnit": "shares",
+        "rawPnlDollars": 3.0030000000002137,
+        "feesDollars": 1.125,
+        "netPnlDollars": 1.8780000000002137,
+        "holdTimeMinutes": 90
+      }
+    ],
+    "events": {
+      "REPLAY_BATCH_READY": 31,
+      "capture": 31,
+      "REPLAY_DECISION_CAPTURED": 31,
+      "EXECUTE_HANDOFF": 3,
+      "execute": 4,
+      "ORDER_EXECUTE_START": 4,
+      "ORDER_PLAN": 1,
+      "EVAL_RULE_CHECK": 1,
+      "STATE_MUTATION": 3,
+      "executeResult": 4,
+      "EXECUTE_RETURN": 3,
+      "ORDER_BLOCKED": 1,
+      "riskResult": 2,
+      "REPLAY_SYMBOL_EXHAUSTED": 1
+    },
+    "executions": [
+      {
+        "kind": "execute",
+        "action": "BUY",
+        "traceId": "candle_1796156676634_f71buh",
+        "price": 99.5,
+        "symbol": "TSLA",
+        "timeframe": "1m",
+        "executionEventTimeMs": 1736196300000,
+        "candleStartMs": 1736196240000,
+        "candleEndMs": 1736196300000
+      },
+      {
+        "kind": "execute",
+        "action": "BUY",
+        "traceId": "candle_1796156676717_l1yn47",
+        "price": 99.6,
+        "symbol": "TSLA",
+        "timeframe": "1m",
+        "executionEventTimeMs": 1736197200000,
+        "candleStartMs": 1736197140000,
+        "candleEndMs": 1736197200000
+      },
+      {
+        "kind": "execute",
+        "action": "SELL",
+        "exitReason": "profit_tier_1",
+        "traceId": "candle_1796156676748_3k0rzg",
+        "tradeId": "SIM_1796156676669_l40qr9",
+        "price": 99.8,
+        "symbol": "TSLA",
+        "timeframe": "1m",
+        "executionEventTimeMs": 1736199000000,
+        "candleStartMs": 1736198940000,
+        "candleEndMs": 1736199000000
+      },
+      {
+        "kind": "execute",
+        "action": "SELL",
+        "exitReason": "BACKTEST_END_CLOSE",
+        "tradeId": "SIM_1796156676669_l40qr9",
+        "price": 99.9,
+        "symbol": "TSLA",
+        "timeframe": "1m",
+        "executionEventTimeMs": 1736201700000
+      }
+    ],
+    "relevantAnalysisEvents": [
+      {
+        "type": "trace_event",
+        "timestamp": 1796156676793,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156676791_ybbsaw",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156676791_ybbsaw",
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "eventTimeMs": 1736200800000,
+          "candleStartMs": 1736199900000,
+          "candleEndMs": 1736200800000,
+          "historyLength": 1
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156676796,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156676794_a4jh2r",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156676794_a4jh2r",
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "eventTimeMs": 1736201700000,
+          "candleStartMs": 1736200800000,
+          "candleEndMs": 1736201700000,
+          "historyLength": 2
+        }
+      }
+    ],
+    "syntheticState": {
+      "balance": 10000,
+      "realizedPnL": 2.7565000000001874,
+      "position": 0,
+      "activeTrades": [],
+      "closedTrades": [
+        {
+          "tradeId": "SIM_1796156676669_l40qr9",
+          "symbol": "TSLA",
+          "pnl": 3.0030000000001564,
+          "pnlPercent": 0.30165821611808735,
+          "direction": "long",
+          "positionEffect": "close_long",
+          "entryPrice": 99.54974999999999,
+          "exitPrice": 99.85005000000001,
+          "strategy": "RSI",
+          "holdMs": 5400000,
+          "closedAt": 1736201700000,
+          "fillId": "SIM_1796156676799_8nwlz0:exit:SIM_1796156676669_l40qr9:dec_1796156676797_krpz7g:10",
+          "brokerOrderId": "SIM_1796156676799_8nwlz0",
+          "intentId": "exit:SIM_1796156676669_l40qr9:dec_1796156676797_krpz7g",
+          "sourceEventId": "dec_1796156676797_krpz7g",
+          "lifecycleState": "full_fill",
+          "executionMode": "backtest",
+          "simulated": true
+        }
+      ],
+      "lastPrices": {
+        "TSLA": 99.9
+      },
+      "lastPriceTimes": {
+        "TSLA": 1736201700000
+      }
+    }
+  },
+  {
+    "attempt": "attempt-10",
+    "case": "bundle-partial",
+    "reportPath": "attempt-10/output/bundle-partial/reports/runs/1796156743906-88-native-bundle-partial-3ce94634-ce69-4541-aea0-77b120a61f64/report-native-streams.json",
+    "source": {
+      "tools/backtest-worker-env.js": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+      "foundation/ConfigLoader.js": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+      "core/BacktestRunner.js": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "run-empire-v2.js": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+      "core/TradingLoop.js": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+      "core/OrderExecutor.js": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47"
+    },
+    "checks": {
+      "sourceMatches": true,
+      "stateFlat": true,
+      "tradeNetSumMatchesReport": true,
+      "equityMatchesNet": false,
+      "feesMatch": true,
+      "suppliedInputHashesMatchReport": true
+    },
+    "summary": {
+      "totalTrades": 4,
+      "winners": 4,
+      "losers": 0,
+      "breakeven": 0,
+      "winRate": "100.0",
+      "startingBalance": 10000,
+      "finalBalance": 10003.7121,
+      "netPnlDollars": 3.7121000000005893,
+      "netPnlPercent": "0.04",
+      "totalFeesPaid": 4.5,
+      "avgWinnerDollars": 0.9280250000001473,
+      "avgLoserDollars": 0,
+      "avgWinnerPercent": "0.10",
+      "avgLoserPercent": 0,
+      "maxDrawdownPercent": "0.00",
+      "maxDrawdownDollars": "0.00",
+      "profitFactor": "N/A",
+      "expectancy": "0.93",
+      "maxLosingStreak": 0,
+      "maxWinningStreak": 4,
+      "bestTrade": {
+        "number": 4,
+        "strategy": "RSI",
+        "pnl": "1.88"
+      },
+      "worstTrade": {
+        "number": 2,
+        "strategy": "RSI",
+        "pnl": "0.48"
+      },
+      "strategyStats": {
+        "RSI": {
+          "wins": 4,
+          "losses": 0,
+          "pnl": 3.7121000000005893,
+          "count": 4
+        }
+      },
+      "exitStats": {
+        "profit_tier_1": {
+          "count": 2,
+          "pnl": 1.35630000000026
+        },
+        "BACKTEST_END_CLOSE": {
+          "count": 2,
+          "pnl": 2.355800000000329
+        }
+      },
+      "initialBalance": 10000,
+      "totalReturn": 0.03712099999999552,
+      "totalPnL": 3.7121000000005893,
+      "duration": "0.6s",
+      "candlesProcessed": 114,
+      "candlesAttempted": 114,
+      "candlesAccepted": 114,
+      "candlesRejected": 0,
+      "inputErrors": 0,
+      "errors": 0,
+      "executionErrors": 0,
+      "windowEndErrors": 0,
+      "executionComplete": true
+    },
+    "entryEvaluationCount": 114,
+    "captureCount": 114,
+    "entryFrames": [
+      "1m",
+      "15m"
+    ],
+    "observationFrames": [
+      "1m",
+      "15m"
+    ],
+    "warmupCandles": 15,
+    "inputs": {
+      "TSLA-15m.json": {
+        "sha256": "9a2b00671fcc6215ceb4d8e19c01471c1d8179dcac3b49485dd4c09b1cca9b24",
+        "rows": 29,
+        "firstEnd": 1736174700000,
+        "lastEnd": 1736199900000,
+        "lastCloses": [
+          99.8,
+          99.9
+        ]
+      },
+      "TSLA-1m.json": {
+        "sha256": "bd369c6639c8e1c5a600f5c0e04afffd65d5c53e8d777292fc928d0a4b85e961",
+        "rows": 29,
+        "firstEnd": 1736174700000,
+        "lastEnd": 1736199900000,
+        "lastCloses": [
+          99.8,
+          99.9
+        ]
+      },
+      "MSFT-15m.json": {
+        "sha256": "2a2c236ccb1bc5647587bd4f8b3fe7a9fdaa088012464e534d512aafa06357f7",
+        "rows": 28,
+        "firstEnd": 1736174700000,
+        "lastEnd": 1736199000000,
+        "lastCloses": [
+          199.4,
+          199.6
+        ]
+      },
+      "MSFT-1m.json": {
+        "sha256": "1f34ad95ccac2d34a7c34cb606a0d2ed8715e921c7da9689e200d1d23d42c553",
+        "rows": 28,
+        "firstEnd": 1736174700000,
+        "lastEnd": 1736199000000,
+        "lastCloses": [
+          199.4,
+          199.6
+        ]
+      }
+    },
+    "trades": [
+      {
+        "tradeId": "SIM_1796156743681_aqtht5",
+        "symbol": "TSLA",
+        "timeframe": "1m",
+        "direction": "long",
+        "entryTime": "2025-01-06T20:45:00.000Z",
+        "exitTime": "2025-01-06T21:30:00.000Z",
+        "entryPrice": 99.54974999999999,
+        "exitPrice": 99.7501,
+        "exitReason": "profit_tier_1",
+        "isPartialClose": true,
+        "entryOrderQuantity": 20,
+        "closedOrderQuantity": 10,
+        "quantityUnit": "shares",
+        "rawPnlDollars": 2.0035000000001446,
+        "feesDollars": 1.125,
+        "netPnlDollars": 0.8785000000001446,
+        "holdTimeMinutes": 45
+      },
+      {
+        "tradeId": "SIM_1796156743747_s4cxei",
+        "symbol": "MSFT",
+        "timeframe": "1m",
+        "direction": "long",
+        "entryTime": "2025-01-06T20:45:00.000Z",
+        "exitTime": "2025-01-06T21:30:00.000Z",
+        "entryPrice": 199.09949999999998,
+        "exitPrice": 199.5002,
+        "exitReason": "profit_tier_1",
+        "isPartialClose": true,
+        "entryOrderQuantity": 8,
+        "closedOrderQuantity": 4,
+        "quantityUnit": "shares",
+        "rawPnlDollars": 1.6028000000001155,
+        "feesDollars": 1.125,
+        "netPnlDollars": 0.47780000000011547,
+        "holdTimeMinutes": 45
+      },
+      {
+        "tradeId": "SIM_1796156743747_s4cxei",
+        "symbol": "MSFT",
+        "timeframe": "1m",
+        "direction": "long",
+        "entryTime": "2025-01-06T20:45:00.000Z",
+        "exitTime": "2025-01-06T21:30:00.000Z",
+        "entryPrice": 199.09949999999998,
+        "exitPrice": 199.5002,
+        "exitReason": "BACKTEST_END_CLOSE",
+        "isPartialClose": false,
+        "entryOrderQuantity": 8,
+        "closedOrderQuantity": 4,
+        "quantityUnit": "shares",
+        "rawPnlDollars": 1.6028000000001155,
+        "feesDollars": 1.125,
+        "netPnlDollars": 0.47780000000011547,
+        "holdTimeMinutes": 45
+      },
+      {
+        "tradeId": "SIM_1796156743681_aqtht5",
+        "symbol": "TSLA",
+        "timeframe": "1m",
+        "direction": "long",
+        "entryTime": "2025-01-06T20:45:00.000Z",
+        "exitTime": "2025-01-06T21:45:00.000Z",
+        "entryPrice": 99.54974999999999,
+        "exitPrice": 99.85005000000001,
+        "exitReason": "BACKTEST_END_CLOSE",
+        "isPartialClose": false,
+        "entryOrderQuantity": 20,
+        "closedOrderQuantity": 10,
+        "quantityUnit": "shares",
+        "rawPnlDollars": 3.0030000000002137,
+        "feesDollars": 1.125,
+        "netPnlDollars": 1.8780000000002137,
+        "holdTimeMinutes": 60
+      }
+    ],
+    "events": {
+      "REPLAY_BATCH_READY": 29,
+      "capture": 114,
+      "REPLAY_DECISION_CAPTURED": 114,
+      "EXECUTE_HANDOFF": 10,
+      "execute": 12,
+      "ORDER_EXECUTE_START": 12,
+      "ORDER_PLAN": 2,
+      "EVAL_RULE_CHECK": 2,
+      "STATE_MUTATION": 6,
+      "executeResult": 12,
+      "EXECUTE_RETURN": 10,
+      "ORDER_BLOCKED": 6,
+      "riskResult": 4,
+      "REPLAY_SYMBOL_EXHAUSTED": 2
+    },
+    "executions": [
+      {
+        "kind": "execute",
+        "action": "BUY",
+        "traceId": "candle_1796156743640_sp9nyx",
+        "price": 99.5,
+        "symbol": "TSLA",
+        "timeframe": "1m",
+        "executionEventTimeMs": 1736196300000,
+        "candleStartMs": 1736196240000,
+        "candleEndMs": 1736196300000
+      },
+      {
+        "kind": "execute",
+        "action": "BUY",
+        "traceId": "candle_1796156743641_b7f8zd",
+        "price": 99.5,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "executionEventTimeMs": 1736196300000,
+        "candleStartMs": 1736195400000,
+        "candleEndMs": 1736196300000
+      },
+      {
+        "kind": "execute",
+        "action": "BUY",
+        "traceId": "candle_1796156743643_6yia43",
+        "price": 199,
+        "symbol": "MSFT",
+        "timeframe": "1m",
+        "executionEventTimeMs": 1736196300000,
+        "candleStartMs": 1736196240000,
+        "candleEndMs": 1736196300000
+      },
+      {
+        "kind": "execute",
+        "action": "BUY",
+        "traceId": "candle_1796156743644_a6dy79",
+        "price": 199,
+        "symbol": "MSFT",
+        "timeframe": "15m",
+        "executionEventTimeMs": 1736196300000,
+        "candleStartMs": 1736195400000,
+        "candleEndMs": 1736196300000
+      },
+      {
+        "kind": "execute",
+        "action": "BUY",
+        "traceId": "candle_1796156743760_m4hsvs",
+        "price": 99.6,
+        "symbol": "TSLA",
+        "timeframe": "1m",
+        "executionEventTimeMs": 1736197200000,
+        "candleStartMs": 1736197140000,
+        "candleEndMs": 1736197200000
+      },
+      {
+        "kind": "execute",
+        "action": "BUY",
+        "traceId": "candle_1796156743762_co22qf",
+        "price": 99.6,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "executionEventTimeMs": 1736197200000,
+        "candleStartMs": 1736196300000,
+        "candleEndMs": 1736197200000
+      },
+      {
+        "kind": "execute",
+        "action": "BUY",
+        "traceId": "candle_1796156743763_1n5c0o",
+        "price": 199.2,
+        "symbol": "MSFT",
+        "timeframe": "1m",
+        "executionEventTimeMs": 1736197200000,
+        "candleStartMs": 1736197140000,
+        "candleEndMs": 1736197200000
+      },
+      {
+        "kind": "execute",
+        "action": "BUY",
+        "traceId": "candle_1796156743763_8syv0b",
+        "price": 199.2,
+        "symbol": "MSFT",
+        "timeframe": "15m",
+        "executionEventTimeMs": 1736197200000,
+        "candleStartMs": 1736196300000,
+        "candleEndMs": 1736197200000
+      },
+      {
+        "kind": "execute",
+        "action": "SELL",
+        "exitReason": "profit_tier_1",
+        "traceId": "candle_1796156743816_6ddbwu",
+        "tradeId": "SIM_1796156743681_aqtht5",
+        "price": 99.8,
+        "symbol": "TSLA",
+        "timeframe": "1m",
+        "executionEventTimeMs": 1736199000000,
+        "candleStartMs": 1736198940000,
+        "candleEndMs": 1736199000000
+      },
+      {
+        "kind": "execute",
+        "action": "SELL",
+        "exitReason": "profit_tier_1",
+        "traceId": "candle_1796156743820_rwac5a",
+        "tradeId": "SIM_1796156743747_s4cxei",
+        "price": 199.6,
+        "symbol": "MSFT",
+        "timeframe": "1m",
+        "executionEventTimeMs": 1736199000000,
+        "candleStartMs": 1736198940000,
+        "candleEndMs": 1736199000000
+      },
+      {
+        "kind": "execute",
+        "action": "SELL",
+        "exitReason": "BACKTEST_END_CLOSE",
+        "tradeId": "SIM_1796156743747_s4cxei",
+        "price": 199.6,
+        "symbol": "MSFT",
+        "timeframe": "1m",
+        "executionEventTimeMs": 1736199000000
+      },
+      {
+        "kind": "execute",
+        "action": "SELL",
+        "exitReason": "BACKTEST_END_CLOSE",
+        "tradeId": "SIM_1796156743681_aqtht5",
+        "price": 99.9,
+        "symbol": "TSLA",
+        "timeframe": "1m",
+        "executionEventTimeMs": 1736199900000
+      }
+    ],
+    "relevantAnalysisEvents": [
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743337,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743319_ju84ez",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743319_ju84ez",
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "eventTimeMs": 1736174700000,
+          "candleStartMs": 1736173800000,
+          "candleEndMs": 1736174700000,
+          "historyLength": 1
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743338,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743325_8s6qbt",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "MSFT",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743325_8s6qbt",
+          "symbol": "MSFT",
+          "timeframe": "15m",
+          "eventTimeMs": 1736174700000,
+          "candleStartMs": 1736173800000,
+          "candleEndMs": 1736174700000,
+          "historyLength": 1
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743352,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743342_w3vwtg",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743342_w3vwtg",
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "eventTimeMs": 1736175600000,
+          "candleStartMs": 1736174700000,
+          "candleEndMs": 1736175600000,
+          "historyLength": 2
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743353,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743346_ly8dg9",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "MSFT",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743346_ly8dg9",
+          "symbol": "MSFT",
+          "timeframe": "15m",
+          "eventTimeMs": 1736175600000,
+          "candleStartMs": 1736174700000,
+          "candleEndMs": 1736175600000,
+          "historyLength": 2
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743364,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743356_zbtac8",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743356_zbtac8",
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "eventTimeMs": 1736176500000,
+          "candleStartMs": 1736175600000,
+          "candleEndMs": 1736176500000,
+          "historyLength": 3
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743365,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743358_103fhv",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "MSFT",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743358_103fhv",
+          "symbol": "MSFT",
+          "timeframe": "15m",
+          "eventTimeMs": 1736176500000,
+          "candleStartMs": 1736175600000,
+          "candleEndMs": 1736176500000,
+          "historyLength": 3
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743373,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743367_vgg4q6",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743367_vgg4q6",
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "eventTimeMs": 1736177400000,
+          "candleStartMs": 1736176500000,
+          "candleEndMs": 1736177400000,
+          "historyLength": 4
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743375,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743369_ihkkzq",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "MSFT",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743369_ihkkzq",
+          "symbol": "MSFT",
+          "timeframe": "15m",
+          "eventTimeMs": 1736177400000,
+          "candleStartMs": 1736176500000,
+          "candleEndMs": 1736177400000,
+          "historyLength": 4
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743383,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743377_3lgmo5",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743377_3lgmo5",
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "eventTimeMs": 1736178300000,
+          "candleStartMs": 1736177400000,
+          "candleEndMs": 1736178300000,
+          "historyLength": 5
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743384,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743379_vlj710",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "MSFT",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743379_vlj710",
+          "symbol": "MSFT",
+          "timeframe": "15m",
+          "eventTimeMs": 1736178300000,
+          "candleStartMs": 1736177400000,
+          "candleEndMs": 1736178300000,
+          "historyLength": 5
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743391,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743385_03gje7",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743385_03gje7",
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "eventTimeMs": 1736179200000,
+          "candleStartMs": 1736178300000,
+          "candleEndMs": 1736179200000,
+          "historyLength": 6
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743393,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743388_wdz7bi",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "MSFT",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743388_wdz7bi",
+          "symbol": "MSFT",
+          "timeframe": "15m",
+          "eventTimeMs": 1736179200000,
+          "candleStartMs": 1736178300000,
+          "candleEndMs": 1736179200000,
+          "historyLength": 6
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743408,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743395_ma5mpj",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743395_ma5mpj",
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "eventTimeMs": 1736180100000,
+          "candleStartMs": 1736179200000,
+          "candleEndMs": 1736180100000,
+          "historyLength": 7
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743409,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743397_vm91dl",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "MSFT",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743397_vm91dl",
+          "symbol": "MSFT",
+          "timeframe": "15m",
+          "eventTimeMs": 1736180100000,
+          "candleStartMs": 1736179200000,
+          "candleEndMs": 1736180100000,
+          "historyLength": 7
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743417,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743411_qo56bs",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743411_qo56bs",
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "eventTimeMs": 1736181000000,
+          "candleStartMs": 1736180100000,
+          "candleEndMs": 1736181000000,
+          "historyLength": 8
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743418,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743414_h4rw9z",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "MSFT",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743414_h4rw9z",
+          "symbol": "MSFT",
+          "timeframe": "15m",
+          "eventTimeMs": 1736181000000,
+          "candleStartMs": 1736180100000,
+          "candleEndMs": 1736181000000,
+          "historyLength": 8
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743424,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743420_86rvq7",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743420_86rvq7",
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "eventTimeMs": 1736181900000,
+          "candleStartMs": 1736181000000,
+          "candleEndMs": 1736181900000,
+          "historyLength": 9
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743425,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743421_wqzyl3",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "MSFT",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743421_wqzyl3",
+          "symbol": "MSFT",
+          "timeframe": "15m",
+          "eventTimeMs": 1736181900000,
+          "candleStartMs": 1736181000000,
+          "candleEndMs": 1736181900000,
+          "historyLength": 9
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743434,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743426_znddrr",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743426_znddrr",
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "eventTimeMs": 1736182800000,
+          "candleStartMs": 1736181900000,
+          "candleEndMs": 1736182800000,
+          "historyLength": 10
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743435,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743428_y8wwtr",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "MSFT",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743428_y8wwtr",
+          "symbol": "MSFT",
+          "timeframe": "15m",
+          "eventTimeMs": 1736182800000,
+          "candleStartMs": 1736181900000,
+          "candleEndMs": 1736182800000,
+          "historyLength": 10
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743443,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743437_9a1pas",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743437_9a1pas",
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "eventTimeMs": 1736183700000,
+          "candleStartMs": 1736182800000,
+          "candleEndMs": 1736183700000,
+          "historyLength": 11
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743444,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743439_gso7sp",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "MSFT",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743439_gso7sp",
+          "symbol": "MSFT",
+          "timeframe": "15m",
+          "eventTimeMs": 1736183700000,
+          "candleStartMs": 1736182800000,
+          "candleEndMs": 1736183700000,
+          "historyLength": 11
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743451,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743445_wrrgtq",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743445_wrrgtq",
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "eventTimeMs": 1736184600000,
+          "candleStartMs": 1736183700000,
+          "candleEndMs": 1736184600000,
+          "historyLength": 12
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743452,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743447_5kmgg1",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "MSFT",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743447_5kmgg1",
+          "symbol": "MSFT",
+          "timeframe": "15m",
+          "eventTimeMs": 1736184600000,
+          "candleStartMs": 1736183700000,
+          "candleEndMs": 1736184600000,
+          "historyLength": 12
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743459,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743453_1y9dcs",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743453_1y9dcs",
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "eventTimeMs": 1736185500000,
+          "candleStartMs": 1736184600000,
+          "candleEndMs": 1736185500000,
+          "historyLength": 13
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743460,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743455_p63tjm",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "MSFT",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743455_p63tjm",
+          "symbol": "MSFT",
+          "timeframe": "15m",
+          "eventTimeMs": 1736185500000,
+          "candleStartMs": 1736184600000,
+          "candleEndMs": 1736185500000,
+          "historyLength": 13
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743471,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743462_n886qi",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743462_n886qi",
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "eventTimeMs": 1736186400000,
+          "candleStartMs": 1736185500000,
+          "candleEndMs": 1736186400000,
+          "historyLength": 14
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743472,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743465_9y8eoy",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "MSFT",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743465_9y8eoy",
+          "symbol": "MSFT",
+          "timeframe": "15m",
+          "eventTimeMs": 1736186400000,
+          "candleStartMs": 1736185500000,
+          "candleEndMs": 1736186400000,
+          "historyLength": 14
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743497,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743474_j8g2yy",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743474_j8g2yy",
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "eventTimeMs": 1736187300000,
+          "candleStartMs": 1736186400000,
+          "candleEndMs": 1736187300000,
+          "historyLength": 15
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743502,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743476_ppnwfc",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "MSFT",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743476_ppnwfc",
+          "symbol": "MSFT",
+          "timeframe": "15m",
+          "eventTimeMs": 1736187300000,
+          "candleStartMs": 1736186400000,
+          "candleEndMs": 1736187300000,
+          "historyLength": 15
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743515,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743505_pny1p2",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743505_pny1p2",
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "eventTimeMs": 1736188200000,
+          "candleStartMs": 1736187300000,
+          "candleEndMs": 1736188200000,
+          "historyLength": 16
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743517,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743509_vy4ehw",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "MSFT",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743509_vy4ehw",
+          "symbol": "MSFT",
+          "timeframe": "15m",
+          "eventTimeMs": 1736188200000,
+          "candleStartMs": 1736187300000,
+          "candleEndMs": 1736188200000,
+          "historyLength": 16
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743529,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743520_jggnhy",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743520_jggnhy",
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "eventTimeMs": 1736189100000,
+          "candleStartMs": 1736188200000,
+          "candleEndMs": 1736189100000,
+          "historyLength": 17
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743532,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743521_f251vr",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "MSFT",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743521_f251vr",
+          "symbol": "MSFT",
+          "timeframe": "15m",
+          "eventTimeMs": 1736189100000,
+          "candleStartMs": 1736188200000,
+          "candleEndMs": 1736189100000,
+          "historyLength": 17
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743543,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743535_8vdeqf",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743535_8vdeqf",
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "eventTimeMs": 1736190000000,
+          "candleStartMs": 1736189100000,
+          "candleEndMs": 1736190000000,
+          "historyLength": 18
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743547,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743537_wrjekr",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "MSFT",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743537_wrjekr",
+          "symbol": "MSFT",
+          "timeframe": "15m",
+          "eventTimeMs": 1736190000000,
+          "candleStartMs": 1736189100000,
+          "candleEndMs": 1736190000000,
+          "historyLength": 18
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743558,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743550_8kfpj7",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743550_8kfpj7",
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "eventTimeMs": 1736190900000,
+          "candleStartMs": 1736190000000,
+          "candleEndMs": 1736190900000,
+          "historyLength": 19
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743560,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743552_sj9t13",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "MSFT",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743552_sj9t13",
+          "symbol": "MSFT",
+          "timeframe": "15m",
+          "eventTimeMs": 1736190900000,
+          "candleStartMs": 1736190000000,
+          "candleEndMs": 1736190900000,
+          "historyLength": 19
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743583,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743565_n8iye9",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743565_n8iye9",
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "eventTimeMs": 1736191800000,
+          "candleStartMs": 1736190900000,
+          "candleEndMs": 1736191800000,
+          "historyLength": 20
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743586,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743571_vakpqy",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "MSFT",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743571_vakpqy",
+          "symbol": "MSFT",
+          "timeframe": "15m",
+          "eventTimeMs": 1736191800000,
+          "candleStartMs": 1736190900000,
+          "candleEndMs": 1736191800000,
+          "historyLength": 20
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743598,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743589_i5ju4n",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743589_i5ju4n",
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "eventTimeMs": 1736192700000,
+          "candleStartMs": 1736191800000,
+          "candleEndMs": 1736192700000,
+          "historyLength": 21
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743600,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743591_j6v5q8",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "MSFT",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743591_j6v5q8",
+          "symbol": "MSFT",
+          "timeframe": "15m",
+          "eventTimeMs": 1736192700000,
+          "candleStartMs": 1736191800000,
+          "candleEndMs": 1736192700000,
+          "historyLength": 21
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743611,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743602_pvkgkg",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743602_pvkgkg",
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "eventTimeMs": 1736193600000,
+          "candleStartMs": 1736192700000,
+          "candleEndMs": 1736193600000,
+          "historyLength": 22
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743613,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743604_y01w2b",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "MSFT",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743604_y01w2b",
+          "symbol": "MSFT",
+          "timeframe": "15m",
+          "eventTimeMs": 1736193600000,
+          "candleStartMs": 1736192700000,
+          "candleEndMs": 1736193600000,
+          "historyLength": 22
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743623,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743615_4ocl2d",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743615_4ocl2d",
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "eventTimeMs": 1736194500000,
+          "candleStartMs": 1736193600000,
+          "candleEndMs": 1736194500000,
+          "historyLength": 23
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743626,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743617_2kf5np",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "MSFT",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743617_2kf5np",
+          "symbol": "MSFT",
+          "timeframe": "15m",
+          "eventTimeMs": 1736194500000,
+          "candleStartMs": 1736193600000,
+          "candleEndMs": 1736194500000,
+          "historyLength": 23
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743637,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743628_sxvq4e",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743628_sxvq4e",
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "eventTimeMs": 1736195400000,
+          "candleStartMs": 1736194500000,
+          "candleEndMs": 1736195400000,
+          "historyLength": 24
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743639,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743630_xdpgzc",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "MSFT",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743630_xdpgzc",
+          "symbol": "MSFT",
+          "timeframe": "15m",
+          "eventTimeMs": 1736195400000,
+          "candleStartMs": 1736194500000,
+          "candleEndMs": 1736195400000,
+          "historyLength": 24
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743725,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743641_b7f8zd",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743641_b7f8zd",
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "eventTimeMs": 1736196300000,
+          "candleStartMs": 1736195400000,
+          "candleEndMs": 1736196300000,
+          "historyLength": 25
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743754,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743644_a6dy79",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "MSFT",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743644_a6dy79",
+          "symbol": "MSFT",
+          "timeframe": "15m",
+          "eventTimeMs": 1736196300000,
+          "candleStartMs": 1736195400000,
+          "candleEndMs": 1736196300000,
+          "historyLength": 25
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743774,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743762_co22qf",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743762_co22qf",
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "eventTimeMs": 1736197200000,
+          "candleStartMs": 1736196300000,
+          "candleEndMs": 1736197200000,
+          "historyLength": 26
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743787,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743763_8syv0b",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "MSFT",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743763_8syv0b",
+          "symbol": "MSFT",
+          "timeframe": "15m",
+          "eventTimeMs": 1736197200000,
+          "candleStartMs": 1736196300000,
+          "candleEndMs": 1736197200000,
+          "historyLength": 26
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743809,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743796_nnnhf9",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743796_nnnhf9",
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "eventTimeMs": 1736198100000,
+          "candleStartMs": 1736197200000,
+          "candleEndMs": 1736198100000,
+          "historyLength": 27
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743813,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743798_k26iyp",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "MSFT",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743798_k26iyp",
+          "symbol": "MSFT",
+          "timeframe": "15m",
+          "eventTimeMs": 1736198100000,
+          "candleStartMs": 1736197200000,
+          "candleEndMs": 1736198100000,
+          "historyLength": 27
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743857,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743818_5sg5sy",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743818_5sg5sy",
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "eventTimeMs": 1736199000000,
+          "candleStartMs": 1736198100000,
+          "candleEndMs": 1736199000000,
+          "historyLength": 28
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743873,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743821_8zdmgc",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "MSFT",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743821_8zdmgc",
+          "symbol": "MSFT",
+          "timeframe": "15m",
+          "eventTimeMs": 1736199000000,
+          "candleStartMs": 1736198100000,
+          "candleEndMs": 1736199000000,
+          "historyLength": 28
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156743896,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156743889_bj3ol6",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156743889_bj3ol6",
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "eventTimeMs": 1736199900000,
+          "candleStartMs": 1736199000000,
+          "candleEndMs": 1736199900000,
+          "historyLength": 29
+        }
+      }
+    ],
+    "syntheticState": {
+      "balance": 10000,
+      "realizedPnL": 3.7121000000004187,
+      "position": 0,
+      "activeTrades": [],
+      "closedTrades": [
+        {
+          "tradeId": "SIM_1796156743747_s4cxei",
+          "symbol": "MSFT",
+          "pnl": 1.6028000000001157,
+          "pnlPercent": 0.20125615584169168,
+          "direction": "long",
+          "positionEffect": "close_long",
+          "entryPrice": 199.09949999999998,
+          "exitPrice": 199.5002,
+          "strategy": "RSI",
+          "holdMs": 2700000,
+          "closedAt": 1736199000000,
+          "fillId": "SIM_1796156743878_lvediy:exit:SIM_1796156743747_s4cxei:dec_1796156743876_uawdjo:4",
+          "brokerOrderId": "SIM_1796156743878_lvediy",
+          "intentId": "exit:SIM_1796156743747_s4cxei:dec_1796156743876_uawdjo",
+          "sourceEventId": "dec_1796156743876_uawdjo",
+          "lifecycleState": "full_fill",
+          "executionMode": "backtest",
+          "simulated": true
+        },
+        {
+          "tradeId": "SIM_1796156743681_aqtht5",
+          "symbol": "TSLA",
+          "pnl": 3.0030000000001564,
+          "pnlPercent": 0.30165821611808735,
+          "direction": "long",
+          "positionEffect": "close_long",
+          "entryPrice": 99.54974999999999,
+          "exitPrice": 99.85005000000001,
+          "strategy": "RSI",
+          "holdMs": 3600000,
+          "closedAt": 1736199900000,
+          "fillId": "SIM_1796156743899_ij93oe:exit:SIM_1796156743681_aqtht5:dec_1796156743898_92ppv8:10",
+          "brokerOrderId": "SIM_1796156743899_ij93oe",
+          "intentId": "exit:SIM_1796156743681_aqtht5:dec_1796156743898_92ppv8",
+          "sourceEventId": "dec_1796156743898_92ppv8",
+          "lifecycleState": "full_fill",
+          "executionMode": "backtest",
+          "simulated": true
+        }
+      ],
+      "lastPrices": {
+        "TSLA": 99.9,
+        "MSFT": 199.6
+      },
+      "lastPriceTimes": {
+        "TSLA": 1736199900000,
+        "MSFT": 1736199000000
+      }
+    }
+  },
+  {
+    "attempt": "attempt-10",
+    "case": "observation-warmup",
+    "reportPath": "attempt-10/output/observation-warmup/reports/runs/1796156739255-52-native-observation-warmup-3053616e-2b77-4c41-96d2-17319d6614f5/report-native-streams.json",
+    "source": {
+      "tools/backtest-worker-env.js": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+      "foundation/ConfigLoader.js": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+      "core/BacktestRunner.js": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "run-empire-v2.js": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+      "core/TradingLoop.js": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+      "core/OrderExecutor.js": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47"
+    },
+    "checks": {
+      "sourceMatches": true,
+      "stateFlat": true,
+      "tradeNetSumMatchesReport": true,
+      "equityMatchesNet": false,
+      "feesMatch": true,
+      "suppliedInputHashesMatchReport": true
+    },
+    "summary": {
+      "totalTrades": 2,
+      "winners": 1,
+      "losers": 1,
+      "breakeven": 0,
+      "winRate": "50.0",
+      "startingBalance": 10000,
+      "finalBalance": 9853.831,
+      "netPnlDollars": -146.16899999999967,
+      "netPnlPercent": "-1.46",
+      "totalFeesPaid": 2.25,
+      "avgWinnerDollars": 0.8785000000001446,
+      "avgLoserDollars": -147.04749999999981,
+      "avgWinnerPercent": "0.09",
+      "avgLoserPercent": "-14.77",
+      "maxDrawdownPercent": "1.47",
+      "maxDrawdownDollars": "147.05",
+      "profitFactor": "0.01",
+      "expectancy": "-73.08",
+      "maxLosingStreak": 1,
+      "maxWinningStreak": 1,
+      "bestTrade": {
+        "number": 1,
+        "strategy": "RSI",
+        "pnl": "0.88"
+      },
+      "worstTrade": {
+        "number": 2,
+        "strategy": "RSI",
+        "pnl": "-147.05"
+      },
+      "strategyStats": {
+        "RSI": {
+          "wins": 1,
+          "losses": 1,
+          "pnl": -146.16899999999967,
+          "count": 2
+        }
+      },
+      "exitStats": {
+        "profit_tier_1": {
+          "count": 1,
+          "pnl": 0.8785000000001446
+        },
+        "stop_loss": {
+          "count": 1,
+          "pnl": -147.04749999999981
+        }
+      },
+      "initialBalance": 10000,
+      "totalReturn": -1.4616899999999933,
+      "totalPnL": -146.16899999999967,
+      "duration": "0.3s",
+      "candlesProcessed": 31,
+      "candlesAttempted": 31,
+      "candlesAccepted": 31,
+      "candlesRejected": 0,
+      "inputErrors": 0,
+      "errors": 0,
+      "executionErrors": 0,
+      "windowEndErrors": 0,
+      "executionComplete": true
+    },
+    "entryEvaluationCount": 31,
+    "captureCount": 31,
+    "entryFrames": [
+      "1m",
+      "15m"
+    ],
+    "observationFrames": [
+      "1m",
+      "15m"
+    ],
+    "warmupCandles": 15,
+    "inputs": {
+      "TSLA-15m.json": {
+        "sha256": "b34c43ebe5a38f75c81cf1f354dd452d548ae08af87e4eeff6f3eaa5160497a1",
+        "rows": 2,
+        "firstEnd": 1736200800000,
+        "lastEnd": 1736201700000,
+        "lastCloses": [
+          85,
+          99.9
+        ]
+      },
+      "TSLA-1m.json": {
+        "sha256": "bd369c6639c8e1c5a600f5c0e04afffd65d5c53e8d777292fc928d0a4b85e961",
+        "rows": 29,
+        "firstEnd": 1736174700000,
+        "lastEnd": 1736199900000,
+        "lastCloses": [
+          99.8,
+          99.9
+        ]
+      }
+    },
+    "trades": [
+      {
+        "tradeId": "SIM_1796156739117_5nq20s",
+        "symbol": "TSLA",
+        "timeframe": "1m",
+        "direction": "long",
+        "entryTime": "2025-01-06T20:45:00.000Z",
+        "exitTime": "2025-01-06T21:30:00.000Z",
+        "entryPrice": 99.54974999999999,
+        "exitPrice": 99.7501,
+        "exitReason": "profit_tier_1",
+        "isPartialClose": true,
+        "entryOrderQuantity": 20,
+        "closedOrderQuantity": 10,
+        "quantityUnit": "shares",
+        "rawPnlDollars": 2.0035000000001446,
+        "feesDollars": 1.125,
+        "netPnlDollars": 0.8785000000001446,
+        "holdTimeMinutes": 45
+      },
+      {
+        "tradeId": "SIM_1796156739117_5nq20s",
+        "symbol": "TSLA",
+        "timeframe": "1m",
+        "direction": "long",
+        "entryTime": "2025-01-06T20:45:00.000Z",
+        "exitTime": "2025-01-06T22:00:00.000Z",
+        "entryPrice": 99.54974999999999,
+        "exitPrice": 84.95750000000001,
+        "exitReason": "stop_loss",
+        "isPartialClose": false,
+        "entryOrderQuantity": 20,
+        "closedOrderQuantity": 10,
+        "quantityUnit": "shares",
+        "rawPnlDollars": -145.92249999999981,
+        "feesDollars": 1.125,
+        "netPnlDollars": -147.04749999999981,
+        "holdTimeMinutes": 75
+      }
+    ],
+    "events": {
+      "REPLAY_BATCH_READY": 31,
+      "capture": 31,
+      "REPLAY_DECISION_CAPTURED": 31,
+      "EXECUTE_HANDOFF": 3,
+      "execute": 4,
+      "ORDER_EXECUTE_START": 4,
+      "ORDER_PLAN": 1,
+      "EVAL_RULE_CHECK": 1,
+      "STATE_MUTATION": 3,
+      "executeResult": 4,
+      "EXECUTE_RETURN": 3,
+      "ORDER_BLOCKED": 1,
+      "riskResult": 2,
+      "REPLAY_SYMBOL_EXHAUSTED": 1
+    },
+    "executions": [
+      {
+        "kind": "execute",
+        "action": "BUY",
+        "traceId": "candle_1796156739083_vydx4l",
+        "price": 99.5,
+        "symbol": "TSLA",
+        "timeframe": "1m",
+        "executionEventTimeMs": 1736196300000,
+        "candleStartMs": 1736196240000,
+        "candleEndMs": 1736196300000
+      },
+      {
+        "kind": "execute",
+        "action": "BUY",
+        "traceId": "candle_1796156739160_7fzxql",
+        "price": 99.6,
+        "symbol": "TSLA",
+        "timeframe": "1m",
+        "executionEventTimeMs": 1736197200000,
+        "candleStartMs": 1736197140000,
+        "candleEndMs": 1736197200000
+      },
+      {
+        "kind": "execute",
+        "action": "SELL",
+        "exitReason": "profit_tier_1",
+        "traceId": "candle_1796156739184_gv8qie",
+        "tradeId": "SIM_1796156739117_5nq20s",
+        "price": 99.8,
+        "symbol": "TSLA",
+        "timeframe": "1m",
+        "executionEventTimeMs": 1736199000000,
+        "candleStartMs": 1736198940000,
+        "candleEndMs": 1736199000000
+      },
+      {
+        "kind": "execute",
+        "action": "SELL",
+        "exitReason": "stop_loss",
+        "traceId": "trace_1796156739237_l1nwxn",
+        "tradeId": "SIM_1796156739117_5nq20s",
+        "price": 85,
+        "symbol": "TSLA",
+        "timeframe": "1m",
+        "executionEventTimeMs": 1736200800000
+      }
+    ],
+    "relevantAnalysisEvents": [
+      {
+        "type": "trace_event",
+        "timestamp": 1796156739235,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156739233_fk8qox",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156739233_fk8qox",
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "eventTimeMs": 1736200800000,
+          "candleStartMs": 1736199900000,
+          "candleEndMs": 1736200800000,
+          "historyLength": 1
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156739252,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156739249_emgxqk",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156739249_emgxqk",
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "eventTimeMs": 1736201700000,
+          "candleStartMs": 1736200800000,
+          "candleEndMs": 1736201700000,
+          "historyLength": 2
+        }
+      }
+    ],
+    "syntheticState": {
+      "balance": 10000,
+      "realizedPnL": -146.16899999999987,
+      "position": 0,
+      "activeTrades": [],
+      "closedTrades": [
+        {
+          "tradeId": "SIM_1796156739117_5nq20s",
+          "symbol": "TSLA",
+          "pnl": -145.9224999999999,
+          "pnlPercent": -14.658248765064693,
+          "direction": "long",
+          "positionEffect": "close_long",
+          "entryPrice": 99.54974999999999,
+          "exitPrice": 84.95750000000001,
+          "strategy": "RSI",
+          "holdMs": 4500000,
+          "closedAt": 1736200800000,
+          "fillId": "SIM_1796156739240_39kjvg:exit:SIM_1796156739117_5nq20s:dec_1796156739238_l8l6i6:10",
+          "brokerOrderId": "SIM_1796156739240_39kjvg",
+          "intentId": "exit:SIM_1796156739117_5nq20s:dec_1796156739238_l8l6i6",
+          "sourceEventId": "dec_1796156739238_l8l6i6",
+          "lifecycleState": "full_fill",
+          "executionMode": "backtest",
+          "simulated": true
+        }
+      ],
+      "lastPrices": {
+        "TSLA": 99.9
+      },
+      "lastPriceTimes": {
+        "TSLA": 1736201700000
+      }
+    }
+  },
+  {
+    "attempt": "attempt-10",
+    "case": "seven-frames",
+    "reportPath": "attempt-10/output/seven-frames/reports/runs/1796156741285-70-native-seven-frames-30dc89da-2c4d-4117-a1d4-1f6c941048f8/report-native-streams.json",
+    "source": {
+      "tools/backtest-worker-env.js": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+      "foundation/ConfigLoader.js": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+      "core/BacktestRunner.js": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "run-empire-v2.js": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+      "core/TradingLoop.js": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+      "core/OrderExecutor.js": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47"
+    },
+    "checks": {
+      "sourceMatches": true,
+      "stateFlat": true,
+      "tradeNetSumMatchesReport": true,
+      "equityMatchesNet": true,
+      "feesMatch": true,
+      "suppliedInputHashesMatchReport": true
+    },
+    "summary": {
+      "totalTrades": 0,
+      "message": "No trades recorded",
+      "initialBalance": 10000,
+      "finalBalance": 10000,
+      "totalReturn": 0,
+      "totalPnL": 0,
+      "duration": "0.1s",
+      "candlesProcessed": 28,
+      "candlesAttempted": 28,
+      "candlesAccepted": 28,
+      "candlesRejected": 0,
+      "inputErrors": 0,
+      "errors": 0,
+      "executionErrors": 0,
+      "windowEndErrors": 0,
+      "executionComplete": true
+    },
+    "entryEvaluationCount": 20,
+    "captureCount": 20,
+    "entryFrames": [
+      "1m",
+      "5m",
+      "15m",
+      "1h",
+      "4h"
+    ],
+    "observationFrames": [
+      "1m",
+      "5m",
+      "15m",
+      "30m",
+      "1h",
+      "4h",
+      "1d"
+    ],
+    "warmupCandles": 15,
+    "inputs": {
+      "TSLA-15m.json": {
+        "sha256": "b957b2415f9f9d5a8aeb5133ab414f932fee101c2640fae1e707edc551240625",
+        "rows": 2,
+        "firstEnd": 1736226000000,
+        "lastEnd": 1736312400000,
+        "lastCloses": [
+          100,
+          100
+        ]
+      },
+      "TSLA-1d.json": {
+        "sha256": "47c827efb4295cf7485ba46d07d0987943ba85b8ab567cb3650fc34b56f2bb6a",
+        "rows": 2,
+        "firstEnd": 1736226000000,
+        "lastEnd": 1736312400000,
+        "lastCloses": [
+          100,
+          100
+        ]
+      },
+      "TSLA-1h.json": {
+        "sha256": "89ef19a3dda88a9366c661a204e3bffc66b1cdc51239b834868a786f385a1f73",
+        "rows": 2,
+        "firstEnd": 1736226000000,
+        "lastEnd": 1736312400000,
+        "lastCloses": [
+          100,
+          100
+        ]
+      },
+      "TSLA-1m.json": {
+        "sha256": "f51800c2ba5ca71d7d8e9b933b3f33104de56aa2124ea76abcd3ff6b5062c2de",
+        "rows": 2,
+        "firstEnd": 1736226000000,
+        "lastEnd": 1736312400000,
+        "lastCloses": [
+          100,
+          100
+        ]
+      },
+      "TSLA-30m.json": {
+        "sha256": "602e8a2bfe86e821b837bd4d80c93bdd5cade5aba1ceba5eb0900d4d5fb02981",
+        "rows": 2,
+        "firstEnd": 1736226000000,
+        "lastEnd": 1736312400000,
+        "lastCloses": [
+          100,
+          100
+        ]
+      },
+      "TSLA-4h.json": {
+        "sha256": "e822b83c012690bf72934d03ece3564594a0bdc840d913132e85b864ba94bf25",
+        "rows": 2,
+        "firstEnd": 1736226000000,
+        "lastEnd": 1736312400000,
+        "lastCloses": [
+          100,
+          100
+        ]
+      },
+      "TSLA-5m.json": {
+        "sha256": "b1b90589231b8f91106ff31e0c248f42cb3a253c95817133b312e8bd44925925",
+        "rows": 2,
+        "firstEnd": 1736226000000,
+        "lastEnd": 1736312400000,
+        "lastCloses": [
+          100,
+          100
+        ]
+      },
+      "MSFT-15m.json": {
+        "sha256": "06625324d7efe1d3b5ffe9c4d5213115380fb437f822491fa7fea6e65b58410c",
+        "rows": 2,
+        "firstEnd": 1736226000000,
+        "lastEnd": 1736312400000,
+        "lastCloses": [
+          200,
+          200
+        ]
+      },
+      "MSFT-1d.json": {
+        "sha256": "375d0a827d2c26a9ccd806a4780ad1ee0a7924fe2b01b2aa177873cb3b9f0408",
+        "rows": 2,
+        "firstEnd": 1736226000000,
+        "lastEnd": 1736312400000,
+        "lastCloses": [
+          200,
+          200
+        ]
+      },
+      "MSFT-1h.json": {
+        "sha256": "2f071788df12cb14a924b73fe2ce9303f6f8e72e81972e8d5b673787b7d662ed",
+        "rows": 2,
+        "firstEnd": 1736226000000,
+        "lastEnd": 1736312400000,
+        "lastCloses": [
+          200,
+          200
+        ]
+      },
+      "MSFT-1m.json": {
+        "sha256": "76086802c08e73f002aa1d4da5eda5fe982ee720bcceb8e79fa13d5aa1172cac",
+        "rows": 2,
+        "firstEnd": 1736226000000,
+        "lastEnd": 1736312400000,
+        "lastCloses": [
+          200,
+          200
+        ]
+      },
+      "MSFT-30m.json": {
+        "sha256": "fe697c53c8f38cf4d34e41b50227cdb6bf3709b8bdcf9b7cd11fe9c428fda137",
+        "rows": 2,
+        "firstEnd": 1736226000000,
+        "lastEnd": 1736312400000,
+        "lastCloses": [
+          200,
+          200
+        ]
+      },
+      "MSFT-4h.json": {
+        "sha256": "1604b5748f87b7a73e5fd8d0a35a5a337e8caecf6d571a62217f7ee1ca5a5333",
+        "rows": 2,
+        "firstEnd": 1736226000000,
+        "lastEnd": 1736312400000,
+        "lastCloses": [
+          200,
+          200
+        ]
+      },
+      "MSFT-5m.json": {
+        "sha256": "376b283629e3585c4a4f507827b71e440f936b567fa60b1ab51ca1bbf90b9b8e",
+        "rows": 2,
+        "firstEnd": 1736226000000,
+        "lastEnd": 1736312400000,
+        "lastCloses": [
+          200,
+          200
+        ]
+      }
+    },
+    "trades": [],
+    "events": {
+      "REPLAY_BATCH_READY": 2,
+      "capture": 20,
+      "REPLAY_DECISION_CAPTURED": 20,
+      "REPLAY_SYMBOL_EXHAUSTED": 2
+    },
+    "executions": [],
+    "relevantAnalysisEvents": [
+      {
+        "type": "trace_event",
+        "timestamp": 1796156741239,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156741187_k0pp9g",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156741187_k0pp9g",
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "eventTimeMs": 1736226000000,
+          "candleStartMs": 1736225100000,
+          "candleEndMs": 1736226000000,
+          "historyLength": 1
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156741244,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156741208_tl2t0k",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "MSFT",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156741208_tl2t0k",
+          "symbol": "MSFT",
+          "timeframe": "15m",
+          "eventTimeMs": 1736226000000,
+          "candleStartMs": 1736225100000,
+          "candleEndMs": 1736226000000,
+          "historyLength": 1
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156741276,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156741251_2a25ky",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156741251_2a25ky",
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "eventTimeMs": 1736312400000,
+          "candleStartMs": 1736311500000,
+          "candleEndMs": 1736312400000,
+          "historyLength": 2
+        }
+      },
+      {
+        "type": "trace_event",
+        "timestamp": 1796156741281,
+        "event": "REPLAY_DECISION_CAPTURED",
+        "traceId": "candle_1796156741259_nhqgqe",
+        "signalId": null,
+        "decisionId": null,
+        "symbol": "MSFT",
+        "timeframe": "15m",
+        "brokerId": null,
+        "accountId": null,
+        "assetClass": null,
+        "executionMode": null,
+        "scopeKey": null,
+        "action": null,
+        "positionEffect": null,
+        "fields": {
+          "traceId": "candle_1796156741259_nhqgqe",
+          "symbol": "MSFT",
+          "timeframe": "15m",
+          "eventTimeMs": 1736312400000,
+          "candleStartMs": 1736311500000,
+          "candleEndMs": 1736312400000,
+          "historyLength": 2
+        }
+      }
+    ],
+    "syntheticState": {
+      "balance": 10000,
+      "realizedPnL": 0,
+      "position": 0,
+      "activeTrades": [],
+      "closedTrades": [],
+      "lastPrices": {
+        "TSLA": 100,
+        "MSFT": 200
+      },
+      "lastPriceTimes": {
+        "TSLA": 1736312400000,
+        "MSFT": 1736312400000
+      }
+    }
+  }
+]

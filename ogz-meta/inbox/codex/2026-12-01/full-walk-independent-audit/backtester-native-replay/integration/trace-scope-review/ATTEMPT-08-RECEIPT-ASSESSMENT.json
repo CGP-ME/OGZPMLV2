@@ -1,0 +1,1430 @@
+{
+  "read_utc": "2026-12-01T20:29:10.982389+00:00",
+  "candidate_tree": "1d831238d1f76e596f49881bdce71bff5c6d3e82",
+  "fixture_matches": {
+    "verify-native.py": true,
+    "observe.cjs": true,
+    "descriptor.cjs": true,
+    "source-pack.json": true
+  },
+  "source_matches_pinned_tree": {
+    "tools/backtest-worker-env.js": true,
+    "foundation/ConfigLoader.js": true,
+    "core/BacktestRunner.js": true,
+    "run-empire-v2.js": true,
+    "core/TradingLoop.js": true,
+    "core/OrderExecutor.js": true
+  },
+  "restoration_matches": true,
+  "launcher_matches": {
+    "stdout": true,
+    "stderr": true
+  },
+  "processes": [
+    {
+      "label": "syntax-backtest-worker-env",
+      "command": [
+        "node",
+        "--check",
+        "tools/backtest-worker-env.js"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutSavedBytesMatch": true,
+      "stderrSavedBytesMatch": true
+    },
+    {
+      "label": "syntax-ConfigLoader",
+      "command": [
+        "node",
+        "--check",
+        "foundation/ConfigLoader.js"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutSavedBytesMatch": true,
+      "stderrSavedBytesMatch": true
+    },
+    {
+      "label": "syntax-BacktestRunner",
+      "command": [
+        "node",
+        "--check",
+        "core/BacktestRunner.js"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutSavedBytesMatch": true,
+      "stderrSavedBytesMatch": true
+    },
+    {
+      "label": "syntax-run-empire-v2",
+      "command": [
+        "node",
+        "--check",
+        "run-empire-v2.js"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutSavedBytesMatch": true,
+      "stderrSavedBytesMatch": true
+    },
+    {
+      "label": "syntax-TradingLoop",
+      "command": [
+        "node",
+        "--check",
+        "core/TradingLoop.js"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutSavedBytesMatch": true,
+      "stderrSavedBytesMatch": true
+    },
+    {
+      "label": "syntax-OrderExecutor",
+      "command": [
+        "node",
+        "--check",
+        "core/OrderExecutor.js"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 0,
+      "stderrBytes": 0,
+      "stdoutSavedBytesMatch": true,
+      "stderrSavedBytesMatch": true
+    },
+    {
+      "label": "descriptor-bundle-partial",
+      "command": [
+        "node",
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/descriptor.cjs",
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/output/bundle-partial/descriptor.json"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 1246,
+      "stderrBytes": 0,
+      "stdoutSavedBytesMatch": true,
+      "stderrSavedBytesMatch": true
+    },
+    {
+      "label": "bundle-partial",
+      "command": [
+        "node",
+        "--require",
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/observe.cjs",
+        "run-empire-v2.js"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 1982,
+      "stderrBytes": 2253,
+      "stdoutSavedBytesMatch": true,
+      "stderrSavedBytesMatch": true
+    },
+    {
+      "label": "descriptor-cross-frame",
+      "command": [
+        "node",
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/descriptor.cjs",
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/output/cross-frame/descriptor.json"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 1234,
+      "stderrBytes": 0,
+      "stdoutSavedBytesMatch": true,
+      "stderrSavedBytesMatch": true
+    },
+    {
+      "label": "cross-frame",
+      "command": [
+        "node",
+        "--require",
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/observe.cjs",
+        "run-empire-v2.js"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 1973,
+      "stderrBytes": 2253,
+      "stdoutSavedBytesMatch": true,
+      "stderrSavedBytesMatch": true
+    },
+    {
+      "label": "descriptor-observation-stop",
+      "command": [
+        "node",
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/descriptor.cjs",
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/output/observation-stop/descriptor.json"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 653,
+      "stderrBytes": 0,
+      "stdoutSavedBytesMatch": true,
+      "stderrSavedBytesMatch": true
+    },
+    {
+      "label": "observation-stop",
+      "command": [
+        "node",
+        "--require",
+        "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/observe.cjs",
+        "run-empire-v2.js"
+      ],
+      "exitCode": 0,
+      "stdoutBytes": 1631,
+      "stderrBytes": 634,
+      "stdoutSavedBytesMatch": true,
+      "stderrSavedBytesMatch": true
+    }
+  ],
+  "cases": [
+    {
+      "case": "bundle-partial",
+      "source_matches": true,
+      "observed_rows": 335,
+      "execution_results": 12,
+      "duplicate_execution_keys": [],
+      "caller_counts": {
+        "EXECUTE_HANDOFF": 10,
+        "EXECUTE_RETURN": 10
+      },
+      "caller_success_actions": {
+        "BUY": 4,
+        "SELL": 4
+      },
+      "caller_comparisons": [
+        {
+          "line": 223,
+          "result_line": 229,
+          "event": "EXECUTE_HANDOFF",
+          "action": "BUY",
+          "success": true,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "TSLA",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 230,
+          "result_line": 229,
+          "event": "EXECUTE_RETURN",
+          "action": "BUY",
+          "success": true,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "TSLA",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 232,
+          "result_line": 236,
+          "event": "EXECUTE_HANDOFF",
+          "action": "BUY",
+          "success": false,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "TSLA",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 237,
+          "result_line": 236,
+          "event": "EXECUTE_RETURN",
+          "action": "BUY",
+          "success": false,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "TSLA",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 239,
+          "result_line": 245,
+          "event": "EXECUTE_HANDOFF",
+          "action": "BUY",
+          "success": true,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "MSFT",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 246,
+          "result_line": 245,
+          "event": "EXECUTE_RETURN",
+          "action": "BUY",
+          "success": true,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "MSFT",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 248,
+          "result_line": 252,
+          "event": "EXECUTE_HANDOFF",
+          "action": "BUY",
+          "success": false,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "MSFT",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 253,
+          "result_line": 252,
+          "event": "EXECUTE_RETURN",
+          "action": "BUY",
+          "success": false,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "MSFT",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 260,
+          "result_line": 264,
+          "event": "EXECUTE_HANDOFF",
+          "action": "BUY",
+          "success": false,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "TSLA",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 265,
+          "result_line": 264,
+          "event": "EXECUTE_RETURN",
+          "action": "BUY",
+          "success": false,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "TSLA",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 267,
+          "result_line": 271,
+          "event": "EXECUTE_HANDOFF",
+          "action": "BUY",
+          "success": false,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "TSLA",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 272,
+          "result_line": 271,
+          "event": "EXECUTE_RETURN",
+          "action": "BUY",
+          "success": false,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "TSLA",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 274,
+          "result_line": 278,
+          "event": "EXECUTE_HANDOFF",
+          "action": "BUY",
+          "success": false,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "MSFT",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 279,
+          "result_line": 278,
+          "event": "EXECUTE_RETURN",
+          "action": "BUY",
+          "success": false,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "MSFT",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 281,
+          "result_line": 285,
+          "event": "EXECUTE_HANDOFF",
+          "action": "BUY",
+          "success": false,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "MSFT",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 286,
+          "result_line": 285,
+          "event": "EXECUTE_RETURN",
+          "action": "BUY",
+          "success": false,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "MSFT",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 302,
+          "result_line": 307,
+          "event": "EXECUTE_HANDOFF",
+          "action": "SELL",
+          "success": true,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "TSLA",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 308,
+          "result_line": 307,
+          "event": "EXECUTE_RETURN",
+          "action": "SELL",
+          "success": true,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "TSLA",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 311,
+          "result_line": 316,
+          "event": "EXECUTE_HANDOFF",
+          "action": "SELL",
+          "success": true,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "MSFT",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 317,
+          "result_line": 316,
+          "event": "EXECUTE_RETURN",
+          "action": "SELL",
+          "success": true,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "MSFT",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        }
+      ],
+      "all_caller_comparisons_match": true,
+      "successful_state_mutations": 6,
+      "mutation_scope_issues": [],
+      "outcomes": 4,
+      "final_open_positions": 0,
+      "net_matches_saved_state": true,
+      "fees_match_summary": true
+    },
+    {
+      "case": "cross-frame",
+      "source_matches": true,
+      "observed_rows": 364,
+      "execution_results": 12,
+      "duplicate_execution_keys": [],
+      "caller_counts": {
+        "EXECUTE_HANDOFF": 10,
+        "EXECUTE_RETURN": 10
+      },
+      "caller_success_actions": {
+        "BUY": 4,
+        "SELL": 4
+      },
+      "caller_comparisons": [
+        {
+          "line": 245,
+          "result_line": 251,
+          "event": "EXECUTE_HANDOFF",
+          "action": "BUY",
+          "success": true,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "TSLA",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 252,
+          "result_line": 251,
+          "event": "EXECUTE_RETURN",
+          "action": "BUY",
+          "success": true,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "TSLA",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 254,
+          "result_line": 260,
+          "event": "EXECUTE_HANDOFF",
+          "action": "BUY",
+          "success": true,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "MSFT",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 261,
+          "result_line": 260,
+          "event": "EXECUTE_RETURN",
+          "action": "BUY",
+          "success": true,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "MSFT",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 266,
+          "result_line": 270,
+          "event": "EXECUTE_HANDOFF",
+          "action": "BUY",
+          "success": false,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "TSLA",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 271,
+          "result_line": 270,
+          "event": "EXECUTE_RETURN",
+          "action": "BUY",
+          "success": false,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "TSLA",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 273,
+          "result_line": 277,
+          "event": "EXECUTE_HANDOFF",
+          "action": "BUY",
+          "success": false,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "MSFT",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 278,
+          "result_line": 277,
+          "event": "EXECUTE_RETURN",
+          "action": "BUY",
+          "success": false,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "MSFT",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 283,
+          "result_line": 287,
+          "event": "EXECUTE_HANDOFF",
+          "action": "BUY",
+          "success": false,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "TSLA",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 288,
+          "result_line": 287,
+          "event": "EXECUTE_RETURN",
+          "action": "BUY",
+          "success": false,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "TSLA",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 290,
+          "result_line": 294,
+          "event": "EXECUTE_HANDOFF",
+          "action": "BUY",
+          "success": false,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "MSFT",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 295,
+          "result_line": 294,
+          "event": "EXECUTE_RETURN",
+          "action": "BUY",
+          "success": false,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "MSFT",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 300,
+          "result_line": 304,
+          "event": "EXECUTE_HANDOFF",
+          "action": "BUY",
+          "success": false,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "TSLA",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 305,
+          "result_line": 304,
+          "event": "EXECUTE_RETURN",
+          "action": "BUY",
+          "success": false,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "TSLA",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 307,
+          "result_line": 311,
+          "event": "EXECUTE_HANDOFF",
+          "action": "BUY",
+          "success": false,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "MSFT",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 312,
+          "result_line": 311,
+          "event": "EXECUTE_RETURN",
+          "action": "BUY",
+          "success": false,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "MSFT",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 322,
+          "result_line": 327,
+          "event": "EXECUTE_HANDOFF",
+          "action": "SELL",
+          "success": true,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "TSLA",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 328,
+          "result_line": 327,
+          "event": "EXECUTE_RETURN",
+          "action": "SELL",
+          "success": true,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "TSLA",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 330,
+          "result_line": 335,
+          "event": "EXECUTE_HANDOFF",
+          "action": "SELL",
+          "success": true,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "MSFT",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 336,
+          "result_line": 335,
+          "event": "EXECUTE_RETURN",
+          "action": "SELL",
+          "success": true,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "MSFT",
+            "timeframe": "15m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        }
+      ],
+      "all_caller_comparisons_match": true,
+      "successful_state_mutations": 6,
+      "mutation_scope_issues": [],
+      "outcomes": 4,
+      "final_open_positions": 0,
+      "net_matches_saved_state": true,
+      "fees_match_summary": true
+    },
+    {
+      "case": "observation-stop",
+      "source_matches": true,
+      "observed_rows": 117,
+      "execution_results": 4,
+      "duplicate_execution_keys": [],
+      "caller_counts": {
+        "EXECUTE_HANDOFF": 3,
+        "EXECUTE_RETURN": 3
+      },
+      "caller_success_actions": {
+        "BUY": 2,
+        "SELL": 2
+      },
+      "caller_comparisons": [
+        {
+          "line": 76,
+          "result_line": 82,
+          "event": "EXECUTE_HANDOFF",
+          "action": "BUY",
+          "success": true,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "TSLA",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 83,
+          "result_line": 82,
+          "event": "EXECUTE_RETURN",
+          "action": "BUY",
+          "success": true,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "TSLA",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 87,
+          "result_line": 91,
+          "event": "EXECUTE_HANDOFF",
+          "action": "BUY",
+          "success": false,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "TSLA",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 92,
+          "result_line": 91,
+          "event": "EXECUTE_RETURN",
+          "action": "BUY",
+          "success": false,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "TSLA",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 99,
+          "result_line": 104,
+          "event": "EXECUTE_HANDOFF",
+          "action": "SELL",
+          "success": true,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "TSLA",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        },
+        {
+          "line": 105,
+          "result_line": 104,
+          "event": "EXECUTE_RETURN",
+          "action": "SELL",
+          "success": true,
+          "unambiguous_result": true,
+          "expected_scope": {
+            "symbol": "TSLA",
+            "timeframe": "1m",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "assetClass": "stocks",
+            "executionMode": "backtest"
+          },
+          "scope_matches": true,
+          "nested_fields_agree": true,
+          "chronology_correct": true
+        }
+      ],
+      "all_caller_comparisons_match": true,
+      "successful_state_mutations": 3,
+      "mutation_scope_issues": [],
+      "outcomes": 2,
+      "final_open_positions": 0,
+      "net_matches_saved_state": true,
+      "fees_match_summary": true
+    }
+  ],
+  "author_check_count": 6056,
+  "author_failed_checks": [],
+  "limits": [
+    "Only saved data and pinned git blobs read; no production tests or probes executed.",
+    "Three synthetic cases; no live broker, WebSocket/browser or account-transition evidence.",
+    "Only caller events actually emitted are compared; direct terminal/exit-only calls may omit these event types.",
+    "No claim that this revalidates the separately reviewed scheduling repairs."
+  ],
+  "inputs": {
+    "SOURCE-PIN-v4.json": {
+      "sha256": "d45abdedb51bb65d463be323906f7052d44a9e088510e467f03dbffdea360204",
+      "bytes": 1030,
+      "lines": 16,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/fixture-manifest.json": {
+      "sha256": "46d4844046b47332f518fc4da074abdbe3f8707a8fda50716d8feea85abf8354",
+      "bytes": 356,
+      "lines": 6,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/fixtures/verify-native.py": {
+      "sha256": "022e36faf26b418c9fd5a7410411049bb5fea0ed13bca6760402c43824486c6f",
+      "bytes": 10837,
+      "lines": 201,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/fixtures/observe.cjs": {
+      "sha256": "b58f339ce9e595e2acd63cdd77f07cb8e1ec28ea84ce4c6c0f4e2438adaa8605",
+      "bytes": 3033,
+      "lines": 50,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/fixtures/descriptor.cjs": {
+      "sha256": "1a58488613c884b616fe8447370163798e9385a56e58046dbb03589b9283789d",
+      "bytes": 1480,
+      "lines": 25,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/fixtures/source-pack.json": {
+      "sha256": "0bf2f3d90b7b4aa64149c40b4c888ded41b0f38f9fc2410aa44968c4235a7bf8",
+      "bytes": 1132443,
+      "lines": 1,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/source-restoration.json": {
+      "sha256": "ef973db06b2aee1915e3b444f2d11138848c3e9a8654c09a3720d07a8799f8f0",
+      "bytes": 2973,
+      "lines": 35,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/processes.json": {
+      "sha256": "c00cf2d8d253a9b0677e963e8b3698da932aeb73334a1c76688581c5af6847e5",
+      "bytes": 3631,
+      "lines": 137,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/syntax-backtest-worker-env.stdout": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/syntax-backtest-worker-env.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/syntax-ConfigLoader.stdout": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/syntax-ConfigLoader.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/syntax-BacktestRunner.stdout": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/syntax-BacktestRunner.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/syntax-run-empire-v2.stdout": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/syntax-run-empire-v2.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/syntax-TradingLoop.stdout": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/syntax-TradingLoop.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/syntax-OrderExecutor.stdout": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/syntax-OrderExecutor.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/descriptor-bundle-partial.stdout": {
+      "sha256": "df0e34ccaef30da18e0a7cf644d70a1a969923ca17e03d3d55ffe56bc1009190",
+      "bytes": 1246,
+      "lines": 1,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/descriptor-bundle-partial.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/bundle-partial.stdout": {
+      "sha256": "21b99804c84b90131b5b0959d43835d52eccf3d1b41480328563f1e5afa6c220",
+      "bytes": 1982,
+      "lines": 30,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/bundle-partial.stderr": {
+      "sha256": "c65e71915961844da135b50f90cda279931cd927cda539d40cc708582e656e4e",
+      "bytes": 2253,
+      "lines": 28,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/descriptor-cross-frame.stdout": {
+      "sha256": "b5a9b15923f6f72ff92b536d84b72fde08d0721f07a1b559b6b0566a8dce9f6f",
+      "bytes": 1234,
+      "lines": 1,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/descriptor-cross-frame.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/cross-frame.stdout": {
+      "sha256": "d6f23fbab0e8f3828808f9fbfab808d4e48cb1441693f06fee0935304c31b44c",
+      "bytes": 1973,
+      "lines": 30,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/cross-frame.stderr": {
+      "sha256": "ba73782260b81a0bda15e91fcaa22cdd1df412bce753ec31f96a4369e65e4de4",
+      "bytes": 2253,
+      "lines": 28,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/descriptor-observation-stop.stdout": {
+      "sha256": "ad2c3151ed17f9350bd5a200582c7fc01196dbffbe3b58fa5e7de4b6a50b6eb7",
+      "bytes": 653,
+      "lines": 1,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/descriptor-observation-stop.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/observation-stop.stdout": {
+      "sha256": "68e11e808ddc37b528390d97283629334fd4572491441152c48a3be25d15441b",
+      "bytes": 1631,
+      "lines": 25,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/observation-stop.stderr": {
+      "sha256": "ec98d9f24b5c5b3ccece5a97fe02183bff90c871051045ba3e47989fbac56700",
+      "bytes": 634,
+      "lines": 7,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/launcher-receipt.json": {
+      "sha256": "12a57c7ddfffeb6898f5052bb4111a36313815f779b1c99115a6556dfcc0aefc",
+      "bytes": 217,
+      "lines": 6,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/launcher.stdout": {
+      "sha256": "a29d4a4622807080ead69e306bbf289a88740c56afa852f323d50b91c1ee9cf5",
+      "bytes": 189465,
+      "lines": 2,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/launcher.stderr": {
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "lines": 1,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/bundle-partial/observed.jsonl": {
+      "sha256": "65496ba61c705682d869cc21bf53a52b43932b59bb9011d86ee10a520ca3b9dc",
+      "bytes": 292032,
+      "lines": 335,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/bundle-partial/reports/runs/1796156554844-52-native-bundle-partial-057e3c96-ba9e-4906-961e-609bc8e04983/report-native-streams.json": {
+      "sha256": "1569af1e2db7e6082fa80361ef7de98bee0f9d26dd1d94d380e64d6c1bafa490",
+      "bytes": 83901,
+      "lines": 2557,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/bundle-partial/final-state.json": {
+      "sha256": "ab62a77661bd5e58de95f1462d1fb4654f506a9e5e114866d561b645a5dcceb7",
+      "bytes": 1766,
+      "lines": 56,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/bundle-partial/applied-source.json": {
+      "sha256": "8c43f97ea2eb777a35f1c8facdf50632f82d40d7fd61c1fa4b530362bf8a952a",
+      "bytes": 578,
+      "lines": 8,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/cross-frame/observed.jsonl": {
+      "sha256": "be2f06b7f4af67cb03b10ab0c76c0a17851dde8de74094ee53a83dcbfecd480f",
+      "bytes": 306069,
+      "lines": 364,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/cross-frame/reports/runs/1796156557494-70-native-cross-frame-51b88523-960f-41c9-8550-a3c162ca4423/report-native-streams.json": {
+      "sha256": "fbb7098e49a430fa0bc26903cc9a83227296f87a63fe8e7c5b850fe8e287c624",
+      "bytes": 83939,
+      "lines": 2557,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/cross-frame/final-state.json": {
+      "sha256": "e6a427ff73acee4dd4cb1bd6512e11d43490035791ea6fbbedf249856b0786fb",
+      "bytes": 1766,
+      "lines": 56,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/cross-frame/applied-source.json": {
+      "sha256": "8c43f97ea2eb777a35f1c8facdf50632f82d40d7fd61c1fa4b530362bf8a952a",
+      "bytes": 578,
+      "lines": 8,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/observation-stop/observed.jsonl": {
+      "sha256": "5451e3af21d1f8c25890963c0b2591756113cb91bd043fb31d282c51eff9ef58",
+      "bytes": 77199,
+      "lines": 117,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/observation-stop/reports/runs/1796156559922-88-native-observation-stop-f53dd518-83b0-4aab-ad99-7e8ccf9bf090/report-native-streams.json": {
+      "sha256": "2c30d2fe3287c0f717a5d99e144f0222f0dba7f066fbc28c07f092c45b8ec518",
+      "bytes": 31297,
+      "lines": 978,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/observation-stop/final-state.json": {
+      "sha256": "e0a11033649c549760d39f9970b3ad66c03ae16c7d05d5a0ad35e4b88a96cdfa",
+      "bytes": 973,
+      "lines": 34,
+      "mode": "complete saved bytes parsed"
+    },
+    "attempt-08/output/observation-stop/applied-source.json": {
+      "sha256": "8c43f97ea2eb777a35f1c8facdf50632f82d40d7fd61c1fa4b530362bf8a952a",
+      "bytes": 578,
+      "lines": 8,
+      "mode": "complete saved bytes parsed"
+    },
+    "BEHAVIOR-v4.json": {
+      "sha256": "e533298d12d35b4e89b8f191daee816a7535d7ceeb1d2bd503f83380875c2428",
+      "bytes": 734690,
+      "lines": 30608,
+      "mode": "complete saved bytes parsed"
+    }
+  }
+}

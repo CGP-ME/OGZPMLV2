@@ -1,0 +1,73 @@
+{
+  "pin": {
+    "atUtc": "2026-12-01T20:25:06.934593+00:00",
+    "base": "e5b228d5f824c8f7a83c2f9148e946251c379bc2",
+    "candidateTree": "080de8408430bd0f59a6d967a9a10f0016e23cf6",
+    "sources": {
+      "tools/backtest-worker-env.js": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+      "foundation/ConfigLoader.js": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+      "core/BacktestRunner.js": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "run-empire-v2.js": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+      "core/TradingLoop.js": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+      "core/OrderExecutor.js": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47"
+    },
+    "scope": "Only six native replay deltas; inherited working source is not in the candidate.",
+    "reviewAuthority": "Trey clean independent Astra exception while Mercury unavailable.",
+    "previousCandidateTree": "1d831238d1f76e596f49881bdce71bff5c6d3e82"
+  },
+  "pinSha256": "fd8eff35bdf906d3a2835a1ee04e5a5931e29feb7e4fdb1c368847c9c1aa1690",
+  "sourcePackPath": "attempt-10/fixtures/source-pack.json",
+  "sourcePackSha256": "5438151042513b05a23000531b2af2cd9b4652ce1dab3d192d2141fb526e1edd",
+  "candidateMatchesPin": true,
+  "restoredDependencies": {
+    "config/internals.json": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+    "config/settings.json": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+    "core/BacktestRunner.js": "2d9ee034496f7bc571f0f2f9f876c068e3207650e722e94e6d38c8564d3ec24f",
+    "core/ExitContractManager.js": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+    "core/OrderExecutor.js": "f6bae8e02cde1e0a68cea5385c99ecdff9fef5fefd202206f63a0753cbc03804",
+    "core/StateManager.js": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+    "core/StrategyOrchestrator.js": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+    "core/TradingLoop.js": "476b5cc1070e976fbffeab41345f6395652e5cc5e625c3c6b755097145dd84ff",
+    "core/dto/DecisionLedgerSchema.js": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+    "foundation/ConfigLoader.js": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+    "modules/DonchianBreakout.js": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+    "modules/EMATrendRetest.js": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+    "modules/PropSafeEMAPullback.js": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+    "modules/RSI2MeanReversion.js": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+    "modules/TimeSeriesMomentum.js": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+    "ogzprime-ssl-server.js": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+    "run-empire-v2.js": "d8b46386f3963305367b032e5eeb24c60e2fb4c3fb8bdc7c04b96e2e3948c437",
+    "test/mercury-astra-challenger.test.js": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689",
+    "test/session-router-fail-safe.test.js": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a",
+    "test/trade-replay-capture-contract.test.js": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43",
+    "tools/backtest-worker-env.js": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+    "trai_brain/mercury-bridge/react-loop.js": "00d124bbf097343878fd163b15f3ca817595393a67f5691f9e1326b1dfab9644"
+  },
+  "branchStatusBoundary": "No current git command permitted in evidence continuation. Original SOURCE-IDENTITY.json captures initial boundary; the dirty working checkout is not the pinned candidate.",
+  "readRangesV5": {
+    "core/TradingLoop.js": [
+      [
+        693,
+        745
+      ],
+      [
+        977,
+        1029
+      ],
+      [
+        1044,
+        1230
+      ],
+      [
+        1314,
+        1353
+      ]
+    ],
+    "core/StateManager.js": [
+      [
+        687,
+        820
+      ]
+    ]
+  }
+}

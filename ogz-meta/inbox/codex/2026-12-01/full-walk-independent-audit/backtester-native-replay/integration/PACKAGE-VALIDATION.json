@@ -1,0 +1,18 @@
+{
+  "atUtc": "2026-12-01T20:41:28.035028+00:00",
+  "reviewedSourceTree": "080de8408430bd0f59a6d967a9a10f0016e23cf6",
+  "stagedSourceMatches": true,
+  "reviewFreezeFilesVerified": {
+    "independent-review": 21,
+    "trace-scope-review": 32
+  },
+  "archiveMembersVerified": 1156,
+  "archiveSha256": "e60475c7b92f4d3b0a35aa5b3e7a90e84c919dccc1edfce0fcfbd52a6202f998",
+  "unrelatedNonChangelogFilesRechecked": 16,
+  "privateInheritedCopiesExcluded": true,
+  "noRuntimeActivation": true,
+  "packagingNotes": [
+    "Initial explicit git add reported repository ignore rules for the evidence archive and eight synthetic CSV copies. Added only those nine authorized evidence paths with -f; ignore rules unchanged.",
+    "Whole-packet whitespace check also examines frozen patch context and preserved historical source copies. Those original bytes retain historical whitespace; scoped authored production source, current verification code, changelog and navigation checks pass. No frozen evidence was rewritten."
+  ]
+}

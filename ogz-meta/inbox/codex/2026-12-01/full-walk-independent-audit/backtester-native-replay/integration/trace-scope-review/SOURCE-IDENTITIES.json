@@ -1,0 +1,231 @@
+{
+  "created_utc": "2026-12-01T20:19:41.566092+00:00",
+  "candidate_tree": "8947b1cf1c716a6304471b78ea53f339d6e58023",
+  "prior_tree": "3f5b7a6f01a2deec5d5acfa782101f454c8b3a12",
+  "tree_types": {
+    "3f5b7a6f01a2deec5d5acfa782101f454c8b3a12": "tree",
+    "8947b1cf1c716a6304471b78ea53f339d6e58023": "tree"
+  },
+  "changed_paths": [
+    "core/OrderExecutor.js"
+  ],
+  "diff": {
+    "path": "SOURCE-DIFF.patch",
+    "sha256": "35668f99d7d4a02a3b5654f1fd313f50ab824ea9c9fc2781404b8cbc198000eb",
+    "bytes": 16682,
+    "lines": 333,
+    "fully_read_ranges": [
+      [
+        1,
+        333
+      ]
+    ],
+    "execution_scope_additions": 40
+  },
+  "sources": [
+    {
+      "tree": "3f5b7a6f01a2deec5d5acfa782101f454c8b3a12",
+      "path": "core/OrderExecutor.js",
+      "git_blob": "3e8c974c9aaf85e757064a982de0450b8b6363da",
+      "sha256": "1afa877545879b4efa2f6b75ab7ac60906192833cd6bd1525a91d31d642d8533",
+      "bytes": 264088,
+      "lines": 5781,
+      "read_ranges_union": [
+        [
+          2683,
+          2818
+        ],
+        [
+          3060,
+          3140
+        ]
+      ],
+      "unique_lines_read": 217,
+      "saved_copy": "source/3f5b7a6f/core/OrderExecutor.js",
+      "identical_in_both_trees": false
+    },
+    {
+      "tree": "8947b1cf1c716a6304471b78ea53f339d6e58023",
+      "path": "core/BacktestRunner.js",
+      "git_blob": "54efd7509f7266967285c1370b9a0d6cd7836421",
+      "sha256": "a464f2c62f87ad163148206ea47ee675639448b0cd6d32fb7fc2bc53b97c78c3",
+      "bytes": 44048,
+      "lines": 814,
+      "read_ranges_union": [
+        [
+          294,
+          309
+        ],
+        [
+          464,
+          520
+        ]
+      ],
+      "unique_lines_read": 73,
+      "saved_copy": "source/8947b1cf/core/BacktestRunner.js",
+      "identical_in_both_trees": true
+    },
+    {
+      "tree": "8947b1cf1c716a6304471b78ea53f339d6e58023",
+      "path": "core/OrderExecutor.js",
+      "git_blob": "803ba8006c9256e1fb541d9b6b95d06a5d39df55",
+      "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+      "bytes": 265206,
+      "lines": 5811,
+      "read_ranges_union": [
+        [
+          1,
+          285
+        ],
+        [
+          565,
+          702
+        ],
+        [
+          758,
+          842
+        ],
+        [
+          1140,
+          1170
+        ],
+        [
+          1300,
+          1418
+        ],
+        [
+          1425,
+          1575
+        ],
+        [
+          2440,
+          2620
+        ],
+        [
+          2635,
+          2835
+        ],
+        [
+          2980,
+          3140
+        ],
+        [
+          3485,
+          3560
+        ],
+        [
+          3780,
+          3920
+        ],
+        [
+          4160,
+          4240
+        ],
+        [
+          4875,
+          4925
+        ],
+        [
+          5450,
+          5520
+        ]
+      ],
+      "unique_lines_read": 1772,
+      "saved_copy": "source/8947b1cf/core/OrderExecutor.js",
+      "identical_in_both_trees": false
+    },
+    {
+      "tree": "8947b1cf1c716a6304471b78ea53f339d6e58023",
+      "path": "core/TraceSpine.js",
+      "git_blob": "32b749a1296dd5936451887e70d58730be096fb5",
+      "sha256": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5",
+      "bytes": 12247,
+      "lines": 335,
+      "read_ranges_union": [
+        [
+          1,
+          335
+        ]
+      ],
+      "unique_lines_read": 335,
+      "saved_copy": "source/8947b1cf/core/TraceSpine.js",
+      "identical_in_both_trees": true
+    },
+    {
+      "tree": "8947b1cf1c716a6304471b78ea53f339d6e58023",
+      "path": "core/TradingLoop.js",
+      "git_blob": "143746956650d45ef9b8e3cb4715ee62a8d12b7f",
+      "sha256": "2ebf6ad19b4b473abe6b430f23cf769097b02bc14ca26a921a58dbb0ad3a108e",
+      "bytes": 101787,
+      "lines": 2314,
+      "read_ranges_union": [
+        [
+          1245,
+          1288
+        ],
+        [
+          1850,
+          1945
+        ]
+      ],
+      "unique_lines_read": 140,
+      "saved_copy": "source/8947b1cf/core/TradingLoop.js",
+      "identical_in_both_trees": true
+    },
+    {
+      "tree": "8947b1cf1c716a6304471b78ea53f339d6e58023",
+      "path": "public/js/panels/live-report.js",
+      "git_blob": "74b46aba091414fb596478d098bf24b9688539c8",
+      "sha256": "7d6e930c37d439ada3f25c5ca2c96ef917673178abbf1aafce7578ba42f9d242",
+      "bytes": 54946,
+      "lines": 1219,
+      "read_ranges_union": [
+        [
+          35,
+          98
+        ],
+        [
+          1000,
+          1146
+        ]
+      ],
+      "unique_lines_read": 211,
+      "saved_copy": "source/8947b1cf/public/js/panels/live-report.js",
+      "identical_in_both_trees": true
+    },
+    {
+      "tree": "8947b1cf1c716a6304471b78ea53f339d6e58023",
+      "path": "run-empire-v2.js",
+      "git_blob": "80e802947ba95aa6f0e2be66cd1f6e5691aa91f6",
+      "sha256": "072d35c049fc3282aa29fd11a330a81bbdf30de9fa84138a48de781643025ac9",
+      "bytes": 190802,
+      "lines": 4048,
+      "read_ranges_union": [
+        [
+          1330,
+          1375
+        ],
+        [
+          1415,
+          1455
+        ],
+        [
+          2270,
+          2355
+        ],
+        [
+          2585,
+          2615
+        ],
+        [
+          3385,
+          3425
+        ]
+      ],
+      "unique_lines_read": 245,
+      "saved_copy": "source/8947b1cf/run-empire-v2.js",
+      "identical_in_both_trees": true
+    }
+  ],
+  "reading_limit": "Ranges are source reads, not execution or test coverage. Complete saved bytes are not a claim of a whole-file read. Wider-context truncated diff recovered via complete narrower-context diff."
+}

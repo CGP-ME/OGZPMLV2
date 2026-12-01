@@ -1,0 +1,570 @@
+{
+  "configuration": {
+    "fingerprint": "f25e2c6c83b19469a8c311aa74d8c57fe5da77cf33b8d59e91db671ca8ea09a1",
+    "role": "bot",
+    "settings": 24,
+    "internals": 15,
+    "settingsHash": "ffdf13e5e3c1199b8c9caa460489a4a7c02bf2bd555d8deb458fce8ae3102f51",
+    "internalsHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf"
+  },
+  "summary": {
+    "totalTrades": 0,
+    "message": "No trades recorded",
+    "initialBalance": 10000,
+    "finalBalance": 10000,
+    "totalReturn": 0,
+    "totalPnL": 0,
+    "duration": "0.1s",
+    "candlesProcessed": 28,
+    "candlesAttempted": 28,
+    "candlesAccepted": 28,
+    "candlesRejected": 0,
+    "inputErrors": 0,
+    "errors": 0,
+    "executionErrors": 0,
+    "windowEndErrors": 0,
+    "executionComplete": true
+  },
+  "executionFailures": [],
+  "windowEndFailures": [],
+  "patternMemory": {
+    "decisionReadsEnabled": false,
+    "policy": "backtest_harvest_only",
+    "total": 0,
+    "learning": 0,
+    "neutral": 0,
+    "promoted": 0,
+    "quarantined": 0,
+    "totalObservations": 0,
+    "totalOutcomes": 0,
+    "exactMatches": 0,
+    "dtwMatches": 0,
+    "evaluations": 0,
+    "highConfidenceSignals": 0,
+    "tradeResults": 0,
+    "signalRatio": 0
+  },
+  "inputAdmission": {
+    "status": "accepted",
+    "expectedCandles": 28,
+    "validatedCandles": 28,
+    "fileScopeAccepted": true,
+    "failures": []
+  },
+  "processingFailures": [],
+  "dataCoverage": {
+    "dataFile": null,
+    "symbol": null,
+    "timeframe": null,
+    "expectedCandles": 28,
+    "validatedCandles": 28,
+    "attemptedCandles": 28,
+    "acceptedCandles": 28,
+    "rejectedCandles": 0,
+    "candlesProcessed": 28,
+    "startTimestamp": 1736139600000,
+    "endTimestamp": 1736312340000,
+    "startIso": "2025-01-06T05:00:00.000Z",
+    "endIso": "2025-01-08T04:59:00.000Z",
+    "lastAcceptedTimestamp": 1736226000000,
+    "lastAvailableTimeMs": 1736312400000,
+    "finalMarks": {
+      "TSLA": {
+        "price": 100,
+        "eventTimeMs": 1736312400000,
+        "timeframe": "1d",
+        "candleStartMs": 1736226000000
+      },
+      "MSFT": {
+        "price": 200,
+        "eventTimeMs": 1736312400000,
+        "timeframe": "1d",
+        "candleStartMs": 1736226000000
+      }
+    },
+    "coverageMode": "configured_native_streams",
+    "coverageBasis": "provided_rows",
+    "batchCount": 2,
+    "entryEvaluationCount": 20,
+    "scheduling": {
+      "availability": "native_interval_end",
+      "sameClose": "ingest_all_then_capture_all_then_evaluate",
+      "symbolOrder": [
+        "TSLA",
+        "MSFT"
+      ],
+      "observationOrder": [
+        "1m",
+        "5m",
+        "15m",
+        "30m",
+        "1h",
+        "4h",
+        "1d"
+      ],
+      "entryOrder": [
+        "1m",
+        "5m",
+        "15m",
+        "1h",
+        "4h"
+      ],
+      "equalTimeMarkOwner": "last_supplied_frame_in_configured_observation_order",
+      "observationOnlyClose": "production_exit_monitor_for_open_symbol_without_entry_cycle",
+      "exhaustion": "close_symbol_after_all_normal_cycles_at_its_last_supplied_close"
+    },
+    "streams": [
+      {
+        "dataFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/output/seven-frames/TSLA-1m.json",
+        "sha256": "f51800c2ba5ca71d7d8e9b933b3f33104de56aa2124ea76abcd3ff6b5062c2de",
+        "symbol": "TSLA",
+        "declaredSymbol": "TSLA",
+        "timeframe": "1m",
+        "declaredProvenance": {
+          "provider": "alpaca",
+          "feed": "iex",
+          "adjustment": "all",
+          "sessionProfile": "extended"
+        },
+        "suppliedMetadata": null,
+        "inputAdmission": {
+          "status": "accepted",
+          "expectedCandles": 2,
+          "validatedCandles": 2,
+          "failures": [],
+          "fileScopeAccepted": true
+        },
+        "expectedCandles": 2,
+        "validatedCandles": 2,
+        "attemptedCandles": 2,
+        "acceptedCandles": 2,
+        "rejectedCandles": 0,
+        "candlesProcessed": 2,
+        "firstStartMs": 1736225940000,
+        "lastStartMs": 1736312340000,
+        "lastEndMs": 1736312400000,
+        "lastAcceptedStartMs": 1736312340000
+      },
+      {
+        "dataFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/output/seven-frames/TSLA-5m.json",
+        "sha256": "b1b90589231b8f91106ff31e0c248f42cb3a253c95817133b312e8bd44925925",
+        "symbol": "TSLA",
+        "declaredSymbol": "TSLA",
+        "timeframe": "5m",
+        "declaredProvenance": {
+          "provider": "alpaca",
+          "feed": "iex",
+          "adjustment": "all",
+          "sessionProfile": "extended"
+        },
+        "suppliedMetadata": null,
+        "inputAdmission": {
+          "status": "accepted",
+          "expectedCandles": 2,
+          "validatedCandles": 2,
+          "failures": [],
+          "fileScopeAccepted": true
+        },
+        "expectedCandles": 2,
+        "validatedCandles": 2,
+        "attemptedCandles": 2,
+        "acceptedCandles": 2,
+        "rejectedCandles": 0,
+        "candlesProcessed": 2,
+        "firstStartMs": 1736225700000,
+        "lastStartMs": 1736312100000,
+        "lastEndMs": 1736312400000,
+        "lastAcceptedStartMs": 1736312100000
+      },
+      {
+        "dataFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/output/seven-frames/TSLA-15m.json",
+        "sha256": "b957b2415f9f9d5a8aeb5133ab414f932fee101c2640fae1e707edc551240625",
+        "symbol": "TSLA",
+        "declaredSymbol": "TSLA",
+        "timeframe": "15m",
+        "declaredProvenance": {
+          "provider": "alpaca",
+          "feed": "iex",
+          "adjustment": "all",
+          "sessionProfile": "extended"
+        },
+        "suppliedMetadata": null,
+        "inputAdmission": {
+          "status": "accepted",
+          "expectedCandles": 2,
+          "validatedCandles": 2,
+          "failures": [],
+          "fileScopeAccepted": true
+        },
+        "expectedCandles": 2,
+        "validatedCandles": 2,
+        "attemptedCandles": 2,
+        "acceptedCandles": 2,
+        "rejectedCandles": 0,
+        "candlesProcessed": 2,
+        "firstStartMs": 1736225100000,
+        "lastStartMs": 1736311500000,
+        "lastEndMs": 1736312400000,
+        "lastAcceptedStartMs": 1736311500000
+      },
+      {
+        "dataFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/output/seven-frames/TSLA-30m.json",
+        "sha256": "602e8a2bfe86e821b837bd4d80c93bdd5cade5aba1ceba5eb0900d4d5fb02981",
+        "symbol": "TSLA",
+        "declaredSymbol": "TSLA",
+        "timeframe": "30m",
+        "declaredProvenance": {
+          "provider": "alpaca",
+          "feed": "iex",
+          "adjustment": "all",
+          "sessionProfile": "extended"
+        },
+        "suppliedMetadata": null,
+        "inputAdmission": {
+          "status": "accepted",
+          "expectedCandles": 2,
+          "validatedCandles": 2,
+          "failures": [],
+          "fileScopeAccepted": true
+        },
+        "expectedCandles": 2,
+        "validatedCandles": 2,
+        "attemptedCandles": 2,
+        "acceptedCandles": 2,
+        "rejectedCandles": 0,
+        "candlesProcessed": 2,
+        "firstStartMs": 1736224200000,
+        "lastStartMs": 1736310600000,
+        "lastEndMs": 1736312400000,
+        "lastAcceptedStartMs": 1736310600000
+      },
+      {
+        "dataFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/output/seven-frames/TSLA-1h.json",
+        "sha256": "89ef19a3dda88a9366c661a204e3bffc66b1cdc51239b834868a786f385a1f73",
+        "symbol": "TSLA",
+        "declaredSymbol": "TSLA",
+        "timeframe": "1h",
+        "declaredProvenance": {
+          "provider": "alpaca",
+          "feed": "iex",
+          "adjustment": "all",
+          "sessionProfile": "extended"
+        },
+        "suppliedMetadata": null,
+        "inputAdmission": {
+          "status": "accepted",
+          "expectedCandles": 2,
+          "validatedCandles": 2,
+          "failures": [],
+          "fileScopeAccepted": true
+        },
+        "expectedCandles": 2,
+        "validatedCandles": 2,
+        "attemptedCandles": 2,
+        "acceptedCandles": 2,
+        "rejectedCandles": 0,
+        "candlesProcessed": 2,
+        "firstStartMs": 1736222400000,
+        "lastStartMs": 1736308800000,
+        "lastEndMs": 1736312400000,
+        "lastAcceptedStartMs": 1736308800000
+      },
+      {
+        "dataFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/output/seven-frames/TSLA-4h.json",
+        "sha256": "e822b83c012690bf72934d03ece3564594a0bdc840d913132e85b864ba94bf25",
+        "symbol": "TSLA",
+        "declaredSymbol": "TSLA",
+        "timeframe": "4h",
+        "declaredProvenance": {
+          "provider": "alpaca",
+          "feed": "iex",
+          "adjustment": "all",
+          "sessionProfile": "extended"
+        },
+        "suppliedMetadata": null,
+        "inputAdmission": {
+          "status": "accepted",
+          "expectedCandles": 2,
+          "validatedCandles": 2,
+          "failures": [],
+          "fileScopeAccepted": true
+        },
+        "expectedCandles": 2,
+        "validatedCandles": 2,
+        "attemptedCandles": 2,
+        "acceptedCandles": 2,
+        "rejectedCandles": 0,
+        "candlesProcessed": 2,
+        "firstStartMs": 1736211600000,
+        "lastStartMs": 1736298000000,
+        "lastEndMs": 1736312400000,
+        "lastAcceptedStartMs": 1736298000000
+      },
+      {
+        "dataFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/output/seven-frames/TSLA-1d.json",
+        "sha256": "47c827efb4295cf7485ba46d07d0987943ba85b8ab567cb3650fc34b56f2bb6a",
+        "symbol": "TSLA",
+        "declaredSymbol": "TSLA",
+        "timeframe": "1d",
+        "declaredProvenance": {
+          "provider": "alpaca",
+          "feed": "iex",
+          "adjustment": "all",
+          "sessionProfile": "extended"
+        },
+        "suppliedMetadata": null,
+        "inputAdmission": {
+          "status": "accepted",
+          "expectedCandles": 2,
+          "validatedCandles": 2,
+          "failures": [],
+          "fileScopeAccepted": true
+        },
+        "expectedCandles": 2,
+        "validatedCandles": 2,
+        "attemptedCandles": 2,
+        "acceptedCandles": 2,
+        "rejectedCandles": 0,
+        "candlesProcessed": 2,
+        "firstStartMs": 1736139600000,
+        "lastStartMs": 1736226000000,
+        "lastEndMs": 1736312400000,
+        "lastAcceptedStartMs": 1736226000000
+      },
+      {
+        "dataFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/output/seven-frames/MSFT-1m.json",
+        "sha256": "76086802c08e73f002aa1d4da5eda5fe982ee720bcceb8e79fa13d5aa1172cac",
+        "symbol": "MSFT",
+        "declaredSymbol": "MSFT",
+        "timeframe": "1m",
+        "declaredProvenance": {
+          "provider": "alpaca",
+          "feed": "iex",
+          "adjustment": "all",
+          "sessionProfile": "extended"
+        },
+        "suppliedMetadata": null,
+        "inputAdmission": {
+          "status": "accepted",
+          "expectedCandles": 2,
+          "validatedCandles": 2,
+          "failures": [],
+          "fileScopeAccepted": true
+        },
+        "expectedCandles": 2,
+        "validatedCandles": 2,
+        "attemptedCandles": 2,
+        "acceptedCandles": 2,
+        "rejectedCandles": 0,
+        "candlesProcessed": 2,
+        "firstStartMs": 1736225940000,
+        "lastStartMs": 1736312340000,
+        "lastEndMs": 1736312400000,
+        "lastAcceptedStartMs": 1736312340000
+      },
+      {
+        "dataFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/output/seven-frames/MSFT-5m.json",
+        "sha256": "376b283629e3585c4a4f507827b71e440f936b567fa60b1ab51ca1bbf90b9b8e",
+        "symbol": "MSFT",
+        "declaredSymbol": "MSFT",
+        "timeframe": "5m",
+        "declaredProvenance": {
+          "provider": "alpaca",
+          "feed": "iex",
+          "adjustment": "all",
+          "sessionProfile": "extended"
+        },
+        "suppliedMetadata": null,
+        "inputAdmission": {
+          "status": "accepted",
+          "expectedCandles": 2,
+          "validatedCandles": 2,
+          "failures": [],
+          "fileScopeAccepted": true
+        },
+        "expectedCandles": 2,
+        "validatedCandles": 2,
+        "attemptedCandles": 2,
+        "acceptedCandles": 2,
+        "rejectedCandles": 0,
+        "candlesProcessed": 2,
+        "firstStartMs": 1736225700000,
+        "lastStartMs": 1736312100000,
+        "lastEndMs": 1736312400000,
+        "lastAcceptedStartMs": 1736312100000
+      },
+      {
+        "dataFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/output/seven-frames/MSFT-15m.json",
+        "sha256": "06625324d7efe1d3b5ffe9c4d5213115380fb437f822491fa7fea6e65b58410c",
+        "symbol": "MSFT",
+        "declaredSymbol": "MSFT",
+        "timeframe": "15m",
+        "declaredProvenance": {
+          "provider": "alpaca",
+          "feed": "iex",
+          "adjustment": "all",
+          "sessionProfile": "extended"
+        },
+        "suppliedMetadata": null,
+        "inputAdmission": {
+          "status": "accepted",
+          "expectedCandles": 2,
+          "validatedCandles": 2,
+          "failures": [],
+          "fileScopeAccepted": true
+        },
+        "expectedCandles": 2,
+        "validatedCandles": 2,
+        "attemptedCandles": 2,
+        "acceptedCandles": 2,
+        "rejectedCandles": 0,
+        "candlesProcessed": 2,
+        "firstStartMs": 1736225100000,
+        "lastStartMs": 1736311500000,
+        "lastEndMs": 1736312400000,
+        "lastAcceptedStartMs": 1736311500000
+      },
+      {
+        "dataFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/output/seven-frames/MSFT-30m.json",
+        "sha256": "fe697c53c8f38cf4d34e41b50227cdb6bf3709b8bdcf9b7cd11fe9c428fda137",
+        "symbol": "MSFT",
+        "declaredSymbol": "MSFT",
+        "timeframe": "30m",
+        "declaredProvenance": {
+          "provider": "alpaca",
+          "feed": "iex",
+          "adjustment": "all",
+          "sessionProfile": "extended"
+        },
+        "suppliedMetadata": null,
+        "inputAdmission": {
+          "status": "accepted",
+          "expectedCandles": 2,
+          "validatedCandles": 2,
+          "failures": [],
+          "fileScopeAccepted": true
+        },
+        "expectedCandles": 2,
+        "validatedCandles": 2,
+        "attemptedCandles": 2,
+        "acceptedCandles": 2,
+        "rejectedCandles": 0,
+        "candlesProcessed": 2,
+        "firstStartMs": 1736224200000,
+        "lastStartMs": 1736310600000,
+        "lastEndMs": 1736312400000,
+        "lastAcceptedStartMs": 1736310600000
+      },
+      {
+        "dataFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/output/seven-frames/MSFT-1h.json",
+        "sha256": "2f071788df12cb14a924b73fe2ce9303f6f8e72e81972e8d5b673787b7d662ed",
+        "symbol": "MSFT",
+        "declaredSymbol": "MSFT",
+        "timeframe": "1h",
+        "declaredProvenance": {
+          "provider": "alpaca",
+          "feed": "iex",
+          "adjustment": "all",
+          "sessionProfile": "extended"
+        },
+        "suppliedMetadata": null,
+        "inputAdmission": {
+          "status": "accepted",
+          "expectedCandles": 2,
+          "validatedCandles": 2,
+          "failures": [],
+          "fileScopeAccepted": true
+        },
+        "expectedCandles": 2,
+        "validatedCandles": 2,
+        "attemptedCandles": 2,
+        "acceptedCandles": 2,
+        "rejectedCandles": 0,
+        "candlesProcessed": 2,
+        "firstStartMs": 1736222400000,
+        "lastStartMs": 1736308800000,
+        "lastEndMs": 1736312400000,
+        "lastAcceptedStartMs": 1736308800000
+      },
+      {
+        "dataFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/output/seven-frames/MSFT-4h.json",
+        "sha256": "1604b5748f87b7a73e5fd8d0a35a5a337e8caecf6d571a62217f7ee1ca5a5333",
+        "symbol": "MSFT",
+        "declaredSymbol": "MSFT",
+        "timeframe": "4h",
+        "declaredProvenance": {
+          "provider": "alpaca",
+          "feed": "iex",
+          "adjustment": "all",
+          "sessionProfile": "extended"
+        },
+        "suppliedMetadata": null,
+        "inputAdmission": {
+          "status": "accepted",
+          "expectedCandles": 2,
+          "validatedCandles": 2,
+          "failures": [],
+          "fileScopeAccepted": true
+        },
+        "expectedCandles": 2,
+        "validatedCandles": 2,
+        "attemptedCandles": 2,
+        "acceptedCandles": 2,
+        "rejectedCandles": 0,
+        "candlesProcessed": 2,
+        "firstStartMs": 1736211600000,
+        "lastStartMs": 1736298000000,
+        "lastEndMs": 1736312400000,
+        "lastAcceptedStartMs": 1736298000000
+      },
+      {
+        "dataFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/output/seven-frames/MSFT-1d.json",
+        "sha256": "375d0a827d2c26a9ccd806a4780ad1ee0a7924fe2b01b2aa177873cb3b9f0408",
+        "symbol": "MSFT",
+        "declaredSymbol": "MSFT",
+        "timeframe": "1d",
+        "declaredProvenance": {
+          "provider": "alpaca",
+          "feed": "iex",
+          "adjustment": "all",
+          "sessionProfile": "extended"
+        },
+        "suppliedMetadata": null,
+        "inputAdmission": {
+          "status": "accepted",
+          "expectedCandles": 2,
+          "validatedCandles": 2,
+          "failures": [],
+          "fileScopeAccepted": true
+        },
+        "expectedCandles": 2,
+        "validatedCandles": 2,
+        "attemptedCandles": 2,
+        "acceptedCandles": 2,
+        "rejectedCandles": 0,
+        "candlesProcessed": 2,
+        "firstStartMs": 1736139600000,
+        "lastStartMs": 1736226000000,
+        "lastEndMs": 1736312400000,
+        "lastAcceptedStartMs": 1736226000000
+      }
+    ],
+    "complete": true
+  },
+  "metrics": {
+    "totalTrades": 0,
+    "winningTrades": 0,
+    "losingTrades": 0,
+    "winRate": 0,
+    "totalPnL": 0
+  },
+  "mtfConfluenceBooster": null,
+  "trades": [],
+  "windowEndPositions": [],
+  "config": {
+    "initialBalance": 10000,
+    "tier": "ML",
+    "directionFilter": "both"
+  },
+  "timestamp": "2026-12-01T20:25:41.288Z"
+}

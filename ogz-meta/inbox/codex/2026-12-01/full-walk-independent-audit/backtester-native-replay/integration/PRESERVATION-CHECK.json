@@ -1,0 +1,54 @@
+{
+  "check": "Reverse only our staged delta in disposable plain directories, compare byte-for-byte with inherited working baseline. No worktree or production source mutation.",
+  "earlierAttempt": "Receipt script stopped at an already-existing temporary parent directory before finishing; no repository file or index was changed. Corrected mkdir exist_ok for this rerun.",
+  "results": [
+    {
+      "path": "tools/backtest-worker-env.js",
+      "reverseOwnPatchExit": 0,
+      "matchesOriginalWorkingBytes": true,
+      "originalWorkingSha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+      "restoredSha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+      "stderr": ""
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "reverseOwnPatchExit": 0,
+      "matchesOriginalWorkingBytes": true,
+      "originalWorkingSha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "restoredSha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "stderr": ""
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "reverseOwnPatchExit": 0,
+      "matchesOriginalWorkingBytes": true,
+      "originalWorkingSha256": "2d9ee034496f7bc571f0f2f9f876c068e3207650e722e94e6d38c8564d3ec24f",
+      "restoredSha256": "2d9ee034496f7bc571f0f2f9f876c068e3207650e722e94e6d38c8564d3ec24f",
+      "stderr": ""
+    },
+    {
+      "path": "run-empire-v2.js",
+      "reverseOwnPatchExit": 0,
+      "matchesOriginalWorkingBytes": true,
+      "originalWorkingSha256": "d8b46386f3963305367b032e5eeb24c60e2fb4c3fb8bdc7c04b96e2e3948c437",
+      "restoredSha256": "d8b46386f3963305367b032e5eeb24c60e2fb4c3fb8bdc7c04b96e2e3948c437",
+      "stderr": ""
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "reverseOwnPatchExit": 0,
+      "matchesOriginalWorkingBytes": true,
+      "originalWorkingSha256": "b22380af3e28e1085a9dd490bed9fd6f201b46adb778408e2b312f806e98d200",
+      "restoredSha256": "b22380af3e28e1085a9dd490bed9fd6f201b46adb778408e2b312f806e98d200",
+      "stderr": ""
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "reverseOwnPatchExit": 0,
+      "matchesOriginalWorkingBytes": true,
+      "originalWorkingSha256": "599cc7a3badbff5c700a2be649cd1ae52b28f9119da579582326b70ff38a7e4b",
+      "restoredSha256": "599cc7a3badbff5c700a2be649cd1ae52b28f9119da579582326b70ff38a7e4b",
+      "stderr": ""
+    }
+  ]
+}

@@ -1099,7 +1099,13 @@ class TradingLoop {
     }
     const rawIndicatorState = typeof indicatorEngine.getRawState === 'function' ? indicatorEngine.getRawState() : null;
     const nearestStructure = this._nearestStructure(price, nearestFibLevel, rawIndicatorState?.sr);
-    return { exitTimeframe, marketData, price, priceSource, priceHistory, indicators, nearestStructure };
+    const priceEventTimeMs = priceSource === 'state_last_price'
+      ? stateManager.get('lastPriceTimes').get(symbol)
+      : marketData?.eventTimeMs ?? marketData?.timestamp;
+    const executionScope = Object.fromEntries(
+      ['symbol', 'timeframe', 'brokerId', 'accountId', 'assetClass', 'executionMode']
+        .map(key => [key, activeTrade[key]]));
+    return { exitTimeframe, marketData, price, priceSource, priceEventTimeMs, priceHistory, indicators, nearestStructure, executionScope };
   }
 
   async _checkExitsOnly(symbol) {
@@ -1110,7 +1116,8 @@ class TradingLoop {
     const exitEvaluations = [];
 
     for (const activeTrade of activeTrades) {
-      const { exitTimeframe, marketData, price, priceSource, priceHistory, indicators, nearestStructure } = this._getTradeExitContext(symbol, activeTrade);
+      const { exitTimeframe, marketData, price, priceSource, priceEventTimeMs, priceHistory, indicators, nearestStructure } = this._getTradeExitContext(symbol, activeTrade);
+      const replayInput = this.ctx.backtestMode ? { executionEventTimeMs: priceEventTimeMs } : undefined;
       if (!Number.isFinite(price) || price <= 0) {
         this._diag('EXIT_ONLY_NO_PRICE', { symbol, marketSymbol: this.ctx.marketData?.symbol || 'missing' });
         emitTrace(this.ctx, 'ANALYSIS_SKIP', { traceId, symbol, reason: 'no_scoped_price', source: 'exit_only', route: 'symbolTimeframeContext', marketSymbol: this.ctx.marketData?.symbol || null, timeframe: exitTimeframe });
@@ -1149,7 +1156,7 @@ class TradingLoop {
           source: 'exit_only',
           timeframe: exitTimeframe,
         });
-        await this.ctx.executeTrade(consistencyDecision, { totalConfidence: 100 }, price, indicators, [], null, null, symbol, exitTimeframe);
+        await this.ctx.executeTrade(consistencyDecision, { totalConfidence: 100 }, price, indicators, [], null, null, symbol, exitTimeframe, replayInput);
         return;
       }
 
@@ -1158,14 +1165,14 @@ class TradingLoop {
       const exitCheck = exitContractManager.checkExitConditions(activeTrade, price, {
         indicators,
         priceHistory,
-        currentTime: this.ctx.backtestMode ? marketData.timestamp : Date.now(),
+        currentTime: this.ctx.backtestMode ? priceEventTimeMs : Date.now(),
         currentPosition: stateManager.get('position'),
         currentPrice: price,
         nearestStructure,
         priceSource,
-        eventTimeMs: marketData?.eventTimeMs ?? marketData?.timestamp ?? null,
-        receivedAtMs: marketData?.receivedAtMs ?? Date.now(),
-        nowMs: Date.now(),
+        eventTimeMs: this.ctx.backtestMode ? priceEventTimeMs : marketData?.eventTimeMs ?? marketData?.timestamp ?? null,
+        receivedAtMs: this.ctx.backtestMode ? priceEventTimeMs : marketData?.receivedAtMs ?? Date.now(),
+        nowMs: this.ctx.backtestMode ? priceEventTimeMs : Date.now(),
         executionMode: this.ctx.config?.executionMode,
         brokerId: this.ctx.config?.brokerId,
         accountId: this.ctx.config?.accountId,
@@ -1215,7 +1222,7 @@ class TradingLoop {
           source: 'exit_only',
           timeframe: exitTimeframe,
         });
-        await this.ctx.executeTrade(exitDecision, { totalConfidence: exitConfidence }, price, indicators, [], null, null, symbol, exitTimeframe);
+        await this.ctx.executeTrade(exitDecision, { totalConfidence: exitConfidence }, price, indicators, [], null, null, symbol, exitTimeframe, replayInput);
         return;
       }
       exitEvaluations.push({
@@ -1337,6 +1344,11 @@ class TradingLoop {
         source: 'trading_loop',
         timeframe: analysisTimeframe,
       });
+      // This frame may be warming up while another frame owns an open trade.
+      // Preserve that position's existing exit protection without opening entries.
+      if (stateManager.getTradesBySymbol(symbol).length > 0) {
+        await this._checkExitsOnly(symbol);
+      }
       return;
     }
 
@@ -1527,14 +1539,14 @@ class TradingLoop {
         const exitCheck = exitContractManager.checkExitConditions(activeTrade, tradeExit.price, {
           indicators: tradeExit.indicators,
           priceHistory: tradeExit.priceHistory,
-          currentTime: this.ctx.backtestMode ? tradeExit.marketData.timestamp : Date.now(),
+          currentTime: this.ctx.backtestMode ? decisionInput.executionEventTimeMs : Date.now(),
           currentPosition: stateManager.get('position'),
           currentPrice: tradeExit.price,
           nearestStructure: tradeExit.nearestStructure,
-          priceSource: tradeExit.marketData?.priceSource || 'market_data',
-          eventTimeMs: tradeExit.marketData?.eventTimeMs ?? tradeExit.marketData?.timestamp ?? null,
-          receivedAtMs: tradeExit.marketData?.receivedAtMs ?? Date.now(),
-          nowMs: Date.now(),
+          priceSource: this.ctx.backtestMode ? tradeExit.priceSource : tradeExit.marketData?.priceSource || 'market_data',
+          eventTimeMs: this.ctx.backtestMode ? tradeExit.priceEventTimeMs : tradeExit.marketData?.eventTimeMs ?? tradeExit.marketData?.timestamp ?? null,
+          receivedAtMs: this.ctx.backtestMode ? decisionInput.executionEventTimeMs : tradeExit.marketData?.receivedAtMs ?? Date.now(),
+          nowMs: this.ctx.backtestMode ? decisionInput.executionEventTimeMs : Date.now(),
           executionMode: this.ctx.config?.executionMode,
           brokerId: this.ctx.config?.brokerId,
           accountId: this.ctx.config?.accountId,
@@ -1872,6 +1884,7 @@ class TradingLoop {
           ? selectedExitContext.price
           : this.ctx.backtestMode ? price : stateManager.getLastPrice(symbol);
         emitTrace(this.ctx, 'EXECUTE_HANDOFF', {
+          ...(selectedExitContext === null ? analysisScope : selectedExitContext.executionScope),
           traceId: executionDecision.traceId,
           signalId: executionDecision.signalId,
           symbol,
@@ -1929,6 +1942,11 @@ class TradingLoop {
           stateMutationSucceeded: executionResult?.stateMutationSucceeded ?? null
         });
         emitTrace(this.ctx, 'EXECUTE_RETURN', {
+          timeframe: executionResult?.timeframe,
+          brokerId: executionResult?.brokerId,
+          accountId: executionResult?.accountId,
+          assetClass: executionResult?.assetClass,
+          executionMode: executionResult?.executionMode,
           traceId: executionDecision.traceId,
           signalId: executionDecision.signalId,
           symbol,

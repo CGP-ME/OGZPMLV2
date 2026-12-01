@@ -1,0 +1,175 @@
+{
+  "frozen_utc": "2026-12-01T20:31:59.700177+00:00",
+  "status": "bounded source and supplied synthetic receipt review complete",
+  "reviewed_trees": [
+    "8947b1cf1c716a6304471b78ea53f339d6e58023",
+    "1d831238d1f76e596f49881bdce71bff5c6d3e82"
+  ],
+  "residuals": [
+    "A1 broker reconciliation scope omission remains open",
+    "Minimum-share and pending-exit helper observations remain open",
+    "Later warmup/scheduling changes are outside this review"
+  ],
+  "files": [
+    {
+      "path": "ALIGNMENT-CHECKPOINT.json",
+      "bytes": 11994,
+      "sha256": "0015b83bbf4b902834135a174cb244b97097c52d394e69fb806b49d6e02ef29a"
+    },
+    {
+      "path": "ATTEMPT-05-RECEIPT-ASSESSMENT.json",
+      "bytes": 60400,
+      "sha256": "9e23b0b337fa14e3847fa606f9e7c3555847dc8e24653ba9406657a55abc92b7"
+    },
+    {
+      "path": "ATTEMPT-05-RECEIPT-REVIEW.md",
+      "bytes": 5563,
+      "sha256": "a8852c4d51daf8490af2c22ee67d88b7d7007684c609d947030fc9ff59cf1b26"
+    },
+    {
+      "path": "ATTEMPT-08-RECEIPT-ASSESSMENT.json",
+      "bytes": 44909,
+      "sha256": "9d22238cc57dc8509941a6609c309fe50757f36a737db5ddfd71b9c541eeedf8"
+    },
+    {
+      "path": "AUTHOR-EVIDENCE-PRESERVATION-RESOLVED.json",
+      "bytes": 722,
+      "sha256": "264756286c7b031837f588fbbb5ba653a14d7bde56c1fc2a8eda703e48940147"
+    },
+    {
+      "path": "AUTHOR-EVIDENCE-PRESERVATION.json",
+      "bytes": 500,
+      "sha256": "281eb808e9e2d673fb8497cfadd2f4e9279a314bf0ab70f0f9e39817a93536a5"
+    },
+    {
+      "path": "AUTHOR-READ-LEDGER.json",
+      "bytes": 32588,
+      "sha256": "2fa8757d7391d83759f9f2818d74a27862a236067062534a804641ff00f48b78"
+    },
+    {
+      "path": "CALLER-SOURCE-CONCLUSION.md",
+      "bytes": 3209,
+      "sha256": "690d2aa30bd114f90fe71d116d5bd4024e9673a0cf4582e77351dd786620978a"
+    },
+    {
+      "path": "CALLER-SOURCE-DIFF.patch",
+      "bytes": 4890,
+      "sha256": "098e38b7161a3cd12ee01ac7a32ba417112a8c9b361209cc1cec1d5fe8eb0380"
+    },
+    {
+      "path": "CALLER-SOURCE-FREEZE.json",
+      "bytes": 1192,
+      "sha256": "ff24402412dbc228c192a16b839b6e13390287ae9428fa0e64bf92b91c67c9e3"
+    },
+    {
+      "path": "CALLER-SOURCE-READS.json",
+      "bytes": 686,
+      "sha256": "17ff8b2b9b4643b9e338475a4df026550d4e7bc0d49bc3a1933be292859b52a9"
+    },
+    {
+      "path": "MANIFEST.md",
+      "bytes": 2758,
+      "sha256": "5ddd7865f06b94a7880f238e3d776f5694f77cc96572a48f5882ccef10a6240f"
+    },
+    {
+      "path": "RECEIPT-READER-ATTEMPTS.json",
+      "bytes": 483,
+      "sha256": "bb3114ceecff71a5fa8446b52b26337f5cacaa78aaa4a7f27f229720ba5ff1c5"
+    },
+    {
+      "path": "REVIEW.md",
+      "bytes": 8108,
+      "sha256": "51a31d1358bc588641dc20a0f5dde379c0c30ab7bfb320e3bb2947f5866a6122"
+    },
+    {
+      "path": "SOURCE-CONCLUSION.md",
+      "bytes": 12960,
+      "sha256": "5e8b66eebd8697f9d23bcd010b63fb9c0fc9c66627b94ff8b87b9f78b76ddd16"
+    },
+    {
+      "path": "SOURCE-DIFF.patch",
+      "bytes": 16682,
+      "sha256": "35668f99d7d4a02a3b5654f1fd313f50ab824ea9c9fc2781404b8cbc198000eb"
+    },
+    {
+      "path": "SOURCE-FREEZE.json",
+      "bytes": 2655,
+      "sha256": "02575b2dc5069ee06002bcfb729a5ba58d0d60a5689611da9d9388d2b633c30e"
+    },
+    {
+      "path": "SOURCE-IDENTITIES.json",
+      "bytes": 5590,
+      "sha256": "b0b97b9e2b75512e04cc38e19e76272e18e0e9b9cb5f0509afaf993010a94c9c"
+    },
+    {
+      "path": "SOURCE-READS.jsonl",
+      "bytes": 12273,
+      "sha256": "181d1f17f06a34b5e02e58ecea8dc7433b1097c1aa504d157b7dd3ca1435df2c"
+    },
+    {
+      "path": "read-attempt-05-v2.py",
+      "bytes": 7142,
+      "sha256": "c547a7229eb5314d446b0ea825b13297315a71c9c18e3e9a3c0ea3c8de80c4f1"
+    },
+    {
+      "path": "read-attempt-05.py",
+      "bytes": 7016,
+      "sha256": "7fc9dc8d4740e74f3d533f5649ddbda7a1b5dfd10a7e223da4eab133e3279b2e"
+    },
+    {
+      "path": "read-attempt-08.py",
+      "bytes": 6784,
+      "sha256": "baf61cb108e3f8b25284e0ab80c3ab5c75947ce71117a2b80227950b10bbe65a"
+    },
+    {
+      "path": "read-pinned.py",
+      "bytes": 1175,
+      "sha256": "0478dcb355b3d664c6a48ec15dfb4566d527abff257171b17d2f00efeba65194"
+    },
+    {
+      "path": "source/1d831238/core/TradingLoop.js",
+      "bytes": 102334,
+      "sha256": "7a9aeafe6fd1956c2c8ddfbd714aca8ed19f8bf00072cc00c512e0b09c452017"
+    },
+    {
+      "path": "source/3b596c63/core/TradingLoop.js",
+      "bytes": 101787,
+      "sha256": "2ebf6ad19b4b473abe6b430f23cf769097b02bc14ca26a921a58dbb0ad3a108e"
+    },
+    {
+      "path": "source/3f5b7a6f/core/OrderExecutor.js",
+      "bytes": 264088,
+      "sha256": "1afa877545879b4efa2f6b75ab7ac60906192833cd6bd1525a91d31d642d8533"
+    },
+    {
+      "path": "source/8947b1cf/core/BacktestRunner.js",
+      "bytes": 44048,
+      "sha256": "a464f2c62f87ad163148206ea47ee675639448b0cd6d32fb7fc2bc53b97c78c3"
+    },
+    {
+      "path": "source/8947b1cf/core/OrderExecutor.js",
+      "bytes": 265206,
+      "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47"
+    },
+    {
+      "path": "source/8947b1cf/core/TraceSpine.js",
+      "bytes": 12247,
+      "sha256": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5"
+    },
+    {
+      "path": "source/8947b1cf/core/TradingLoop.js",
+      "bytes": 101787,
+      "sha256": "2ebf6ad19b4b473abe6b430f23cf769097b02bc14ca26a921a58dbb0ad3a108e"
+    },
+    {
+      "path": "source/8947b1cf/public/js/panels/live-report.js",
+      "bytes": 54946,
+      "sha256": "7d6e930c37d439ada3f25c5ca2c96ef917673178abbf1aafce7578ba42f9d242"
+    },
+    {
+      "path": "source/8947b1cf/run-empire-v2.js",
+      "bytes": 190802,
+      "sha256": "072d35c049fc3282aa29fd11a330a81bbdf30de9fa84138a48de781643025ac9"
+    }
+  ]
+}

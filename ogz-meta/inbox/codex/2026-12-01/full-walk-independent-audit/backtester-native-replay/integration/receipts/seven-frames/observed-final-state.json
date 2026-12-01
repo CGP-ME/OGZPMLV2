@@ -1,0 +1,15 @@
+{
+  "balance": 10000,
+  "realizedPnL": 0,
+  "position": 0,
+  "activeTrades": [],
+  "closedTrades": [],
+  "lastPrices": {
+    "TSLA": 100,
+    "MSFT": 200
+  },
+  "lastPriceTimes": {
+    "TSLA": 1736312400000,
+    "MSFT": 1736312400000
+  }
+}

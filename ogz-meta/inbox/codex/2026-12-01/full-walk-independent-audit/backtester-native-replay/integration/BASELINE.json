@@ -1,0 +1,52 @@
+{
+  "atUtc": "2026-12-01T19:50:23.662547+00:00",
+  "baseHead": "e5b228d5f824c8f7a83c2f9148e946251c379bc2",
+  "branch": "codex/archive-legacy-env",
+  "authority": "Trey renewed remaining backtester repair list after reset. Same-close native ingestion/configured evaluation order previously settled.",
+  "scope": [
+    "tools/backtest-worker-env.js",
+    "foundation/ConfigLoader.js",
+    "core/BacktestRunner.js",
+    "run-empire-v2.js",
+    "core/TradingLoop.js",
+    "core/OrderExecutor.js"
+  ],
+  "source": {
+    "tools/backtest-worker-env.js": {
+      "committedSha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+      "workingBeforeSha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+      "candidateSha256": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+      "inheritedChanges": false
+    },
+    "foundation/ConfigLoader.js": {
+      "committedSha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+      "workingBeforeSha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "candidateSha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+      "inheritedChanges": true
+    },
+    "core/BacktestRunner.js": {
+      "committedSha256": "2d9ee034496f7bc571f0f2f9f876c068e3207650e722e94e6d38c8564d3ec24f",
+      "workingBeforeSha256": "2d9ee034496f7bc571f0f2f9f876c068e3207650e722e94e6d38c8564d3ec24f",
+      "candidateSha256": "a464f2c62f87ad163148206ea47ee675639448b0cd6d32fb7fc2bc53b97c78c3",
+      "inheritedChanges": false
+    },
+    "run-empire-v2.js": {
+      "committedSha256": "d8b46386f3963305367b032e5eeb24c60e2fb4c3fb8bdc7c04b96e2e3948c437",
+      "workingBeforeSha256": "d8b46386f3963305367b032e5eeb24c60e2fb4c3fb8bdc7c04b96e2e3948c437",
+      "candidateSha256": "072d35c049fc3282aa29fd11a330a81bbdf30de9fa84138a48de781643025ac9",
+      "inheritedChanges": false
+    },
+    "core/TradingLoop.js": {
+      "committedSha256": "476b5cc1070e976fbffeab41345f6395652e5cc5e625c3c6b755097145dd84ff",
+      "workingBeforeSha256": "b22380af3e28e1085a9dd490bed9fd6f201b46adb778408e2b312f806e98d200",
+      "candidateSha256": "2ebf6ad19b4b473abe6b430f23cf769097b02bc14ca26a921a58dbb0ad3a108e",
+      "inheritedChanges": true
+    },
+    "core/OrderExecutor.js": {
+      "committedSha256": "f6bae8e02cde1e0a68cea5385c99ecdff9fef5fefd202206f63a0753cbc03804",
+      "workingBeforeSha256": "599cc7a3badbff5c700a2be649cd1ae52b28f9119da579582326b70ff38a7e4b",
+      "candidateSha256": "1afa877545879b4efa2f6b75ab7ac60906192833cd6bd1525a91d31d642d8533",
+      "inheritedChanges": true
+    }
+  }
+}
