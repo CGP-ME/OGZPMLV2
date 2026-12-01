@@ -1,0 +1,434 @@
+{
+  "sourceRef": "b945efe24bd871c379488f3dcc0df92a95c0c8e9",
+  "files": {
+    "config/settings.json": {
+      "committedSha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+      "workingSha256": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae"
+    },
+    "config/internals.json": {
+      "committedSha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "workingSha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b"
+    }
+  },
+  "execution": {
+    "broker": "alpaca",
+    "assetClass": "stocks",
+    "tradingPair": "TSLA",
+    "symbols": [
+      "TSLA",
+      "NVDA",
+      "COIN",
+      "MARA",
+      "RIOT"
+    ]
+  },
+  "orchestrator": {
+    "minCandlesSmartMoneySweep": 50,
+    "minCandlesEMA": 20,
+    "minCandlesMASR": 50,
+    "minCandlesSweep": 20,
+    "minCandlesMTF": 30,
+    "minCandlesTPO": 30,
+    "fibDistanceEMA": 0.5,
+    "fibDistanceMASR": 0.5,
+    "fibDistanceSweep": 0.8,
+    "fibBoostNormal": 0.1,
+    "fibBoostGolden": 0.15,
+    "mtfTimeframes": [
+      "1m",
+      "5m",
+      "15m",
+      "30m",
+      "1h",
+      "4h",
+      "1d"
+    ],
+    "entryTimeframes": [
+      "1m",
+      "5m",
+      "15m",
+      "1h",
+      "4h"
+    ],
+    "mtfAdapter": {
+      "indicatorPeriods": {
+        "rsi": 14,
+        "smaFast": 10,
+        "smaSlow": 50,
+        "ema": 21,
+        "macdFast": 12,
+        "macdSlow": 26,
+        "atr": 14,
+        "bollingerPeriod": 20,
+        "bollingerStd": 2
+      },
+      "minCandlesForAnalysis": 30
+    },
+    "emaCrossoverMtf": {
+      "hourlyTrendVetoMultiplier": 0.95,
+      "fourHourMacdBoostMultiplier": 1.15,
+      "freshLongTermCrossoverMinTrendStrength": 0.3
+    },
+    "maDynamicSRMtf": {
+      "requireHourlyTrendAlign": true,
+      "hourlyTrendConflictMultiplier": 0.95,
+      "fourHourAlignBoost": 0.08,
+      "compressionBandwidthThreshold": 0.01
+    },
+    "rsiMtf": {
+      "penalizeAgainst4hTrend": true,
+      "fourHourTrendConflictMultiplier": 0.95,
+      "hourlyRsiAlignBoost": 0.1,
+      "hourlyRsiBuyMax": 40,
+      "hourlyRsiSellMin": 60
+    },
+    "ogzTpoMtf": {
+      "fourHourTrendBoostMultiplier": 1.12,
+      "hourlyMacdAlignBoost": 1.08,
+      "bandwidthThreshold": 0.015
+    }
+  },
+  "timeframeConfig": {
+    "1m": {
+      "trailPct": 0.003,
+      "maxHoldMin": 15,
+      "slPct": 0.005,
+      "tpPct": 0.008
+    },
+    "5m": {
+      "trailPct": 0.006,
+      "maxHoldMin": 60,
+      "slPct": 0.01,
+      "tpPct": 0.018
+    },
+    "15m": {
+      "trailPct": 0.01,
+      "maxHoldMin": 120,
+      "slPct": 0.015,
+      "tpPct": 0.025
+    },
+    "30m": {
+      "trailPct": 0.015,
+      "maxHoldMin": 240,
+      "slPct": 0.02,
+      "tpPct": 0.035
+    },
+    "1h": {
+      "trailPct": 0.02,
+      "maxHoldMin": 480,
+      "slPct": 0.025,
+      "tpPct": 0.045
+    },
+    "4h": {
+      "trailPct": 0.03,
+      "maxHoldMin": 1440,
+      "slPct": 0.035,
+      "tpPct": 0.07
+    },
+    "1d": {
+      "trailPct": 0.04,
+      "maxHoldMin": 4320,
+      "slPct": 0.05,
+      "tpPct": 0.1
+    }
+  },
+  "entryWarmup": 15,
+  "canonicalBacktestProfile": {
+    "mode": "backtest",
+    "sessionRouter": {
+      "mode": "static",
+      "staticSession": "stocks",
+      "cryptoSymbols": [
+        "BTC-USD"
+      ],
+      "checkIntervalMs": 60000,
+      "forceCloseOnSessionEnd": true,
+      "fast": false
+    },
+    "strategies": {
+      "soloFilter": []
+    },
+    "strategyBehavior": {
+      "emaCrossover": {
+        "entryEventsOnly": true,
+        "confirmBars": 1,
+        "warmupBars": 200
+      }
+    },
+    "confluence": {
+      "mtfBooster": {
+        "enabled": true,
+        "minScore": 0.3,
+        "minConfidence": 0.45,
+        "strengthMultiplier": 0.2,
+        "maxMultiplier": 1.15,
+        "conflictMultiplier": 0.88,
+        "penalizeConflicts": true
+      },
+      "strategyMtf": {
+        "enabled": true
+      },
+      "mtfService": {
+        "minReadyTimeframes": 2,
+        "weights": {
+          "1m": 0.05,
+          "5m": 0.08,
+          "15m": 0.1,
+          "30m": 0.1,
+          "1h": 0.15,
+          "4h": 0.17,
+          "1d": 0.15
+        }
+      }
+    },
+    "pipeline": {
+      "enableRSI": true,
+      "enableMADynamicSR": true,
+      "enableEMACrossover": true,
+      "enableLiquiditySweep": true,
+      "enableCandlePattern": true,
+      "enableBreakRetest": true,
+      "enableMarketRegime": false,
+      "enableOGZTPO": true,
+      "enableOpeningRangeBreakout": true,
+      "enableSmartMoneySweep": true,
+      "enableNoWickImbalance": true,
+      "enableDonchianBreakout": true,
+      "enablePropSafeEMAPullback": true,
+      "enableEMATrendRetest": true,
+      "enableRSI2MeanReversion": true,
+      "enableTimeSeriesMomentum": true,
+      "directionFilter": "both"
+    }
+  },
+  "backtestDefaults": {
+    "candleDataFile": "",
+    "reportTag": "",
+    "silent": false,
+    "verbose": false,
+    "fast": false,
+    "freshStart": false
+  },
+  "multiTimeframe": {
+    "maxCandlesByTimeframe": {
+      "1m": 1440,
+      "5m": 576,
+      "15m": 384,
+      "30m": 336,
+      "1h": 720,
+      "4h": 360,
+      "1d": 365
+    },
+    "scoring": {
+      "volumeSmaPeriod": 20,
+      "rsiLow": 30,
+      "rsiHigh": 70,
+      "rsiSoftLow": 45,
+      "rsiSoftHigh": 55,
+      "rsiExtremeWeight": 0.4,
+      "rsiSoftWeight": 0.1,
+      "trendWeight": 0.3,
+      "macdWeight": 0.2,
+      "bbLow": 0.2,
+      "bbHigh": 0.8,
+      "bbWeight": 0.1,
+      "primaryTrendMinimumWeight": 0.1,
+      "directionThreshold": 0.15,
+      "strongBiasThreshold": 0.4,
+      "tradeConfidenceThreshold": 0.5
+    }
+  },
+  "matrixDataShortcuts": {
+    "tsla": "tuning/alpaca-tsla-15m-2y.json",
+    "tsla-unseen": "tuning/tsla-15m-unseen.json",
+    "spy": "tuning/alpaca-spy-15m-2y.json",
+    "qqq": "tuning/alpaca-qqq-15m-2y.json",
+    "nvda": "tuning/alpaca-nvda-15m-2y.json",
+    "riot": "tuning/alpaca-riot-15m-2y.json",
+    "mara": "tuning/alpaca-mara-15m-2y.json",
+    "coin": "tuning/alpaca-coin-15m-2y.json"
+  },
+  "strategyHistoryInputs": {
+    "MADynamicSR": {
+      "entryMaPeriod": 20,
+      "srMaPeriod": 200,
+      "swingLookback": 3,
+      "slopeLookback": 5,
+      "atrPeriod": 14,
+      "patternPersistBars": 15
+    },
+    "EMASMACrossover": {
+      "decayBars": 10,
+      "velocityWindowBars": 5,
+      "velocityAtrPeriod": 14
+    },
+    "LiquiditySweep": {
+      "sweepLookbackBars": 50,
+      "atrPeriod": 14
+    },
+    "RSI": {
+      "period": 5
+    },
+    "VolumeProfile": {
+      "sessionLookback": 96
+    },
+    "BreakRetest": {
+      "sessionLookback": 96,
+      "swingLookback": 5,
+      "minimumHistoryBars": 30,
+      "recentBufferExtraBars": 50,
+      "atrPeriod": 14,
+      "keyLevelRefreshBars": 10,
+      "minimumLevelHistoryBars": 20,
+      "minimumDefendingWicks": 2,
+      "battleConfidenceOffsetBars": 2
+    },
+    "CandlePattern": {},
+    "MarketRegime": {},
+    "SmartMoneySweep": {
+      "minimumHistoryBars": 30,
+      "maxHoldBars": 60,
+      "vpLookbackBars": 0
+    },
+    "OpeningRangeBreakout": {
+      "fvgScanBars": 10
+    },
+    "DonchianBreakout": {
+      "entryPeriod": 20,
+      "atrPeriod": 20
+    },
+    "OGZTPO": {
+      "tpoLength": 20,
+      "normLength": 25,
+      "volLength": 20,
+      "lagBars": 4,
+      "maxHistory": 200,
+      "lastSignalTtlBars": 0
+    },
+    "NoWickImbalance": {
+      "swingLookback": 20,
+      "swingExtremeLookback": 20,
+      "twinProximityBars": 1
+    },
+    "PropSafeEMAPullback": {
+      "fastEmaPeriod": 9,
+      "pullbackEmaPeriod": 21,
+      "trendEmaPeriod": 50,
+      "atrPeriod": 14,
+      "crossLookbackBars": 3,
+      "pullbackLookbackBars": 4
+    },
+    "EMATrendRetest": {
+      "emaPeriods": "9,20,21,50,100,200",
+      "atrPeriod": 14,
+      "slopeLookbackBars": 5,
+      "retestLookbackBars": 4
+    },
+    "RSI2MeanReversion": {
+      "rsiPeriod": 2,
+      "trendPeriod": 200
+    },
+    "TimeSeriesMomentum": {
+      "lookback": 100,
+      "trendPeriod": 200,
+      "atrPeriod": 14
+    }
+  },
+  "semanticWorkingDifferences": {
+    "config/settings.json": [
+      {
+        "path": "entryLogic.sizing.absoluteCapPercent",
+        "committed": 0.15,
+        "working": 0.075
+      },
+      {
+        "path": "exitContracts.BreakRetest.invalidationConditions",
+        "committed": [
+          "break_retest_invalidated"
+        ],
+        "working": []
+      },
+      {
+        "path": "exitContracts.CandlePattern.invalidationConditions",
+        "committed": [
+          "pattern_invalidated"
+        ],
+        "working": []
+      },
+      {
+        "path": "exitContracts.EMATrendRetest.invalidationConditions",
+        "committed": [
+          "ema_retest_failed"
+        ],
+        "working": []
+      },
+      {
+        "path": "exitContracts.LiquiditySweep.invalidationConditions",
+        "committed": [
+          "liquidity_absorbed"
+        ],
+        "working": []
+      },
+      {
+        "path": "exitContracts.MADynamicSR.invalidationConditions",
+        "committed": [
+          "sr_break"
+        ],
+        "working": []
+      },
+      {
+        "path": "exitContracts.OpeningRangeBreakout.invalidationConditions",
+        "committed": [
+          "fvg_filled",
+          "or_break_reversal"
+        ],
+        "working": []
+      },
+      {
+        "path": "exitContracts.PropSafeEMAPullback.invalidationConditions",
+        "committed": [
+          "ema_pullback_invalidated"
+        ],
+        "working": []
+      },
+      {
+        "path": "exitContracts.SmartMoneySweep.invalidationConditions",
+        "committed": [
+          "sweep_absorbed"
+        ],
+        "working": []
+      },
+      {
+        "path": "fees.minOrderFee",
+        "committed": 0.75,
+        "working": 0
+      },
+      {
+        "path": "fees.model",
+        "committed": "per_share_minimum",
+        "working": "percent"
+      },
+      {
+        "path": "fees.perShare",
+        "committed": 0.005,
+        "working": 0
+      },
+      {
+        "path": "fees.safetyBuffer",
+        "committed": 0.001,
+        "working": 0
+      },
+      {
+        "path": "fees.totalRoundTrip",
+        "committed": 0.005,
+        "working": 0
+      },
+      {
+        "path": "positionSizing.maxTotalExposure",
+        "committed": null,
+        "working": 0.25
+      }
+    ],
+    "config/internals.json": []
+  }
+}

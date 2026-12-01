@@ -1,0 +1,42 @@
+{
+  "createdUtc": "2026-12-01T22:17:03.578408+00:00",
+  "operations": [
+    {
+      "argv": [
+        "python3",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-acceptance-prep/inspect-history.py"
+      ],
+      "exitCode": 0,
+      "stdout": "inventory-read.stdout.log",
+      "stderr": "inventory-read.stderr.log",
+      "meaning": "Read-only metadata/content inventory, not a production test",
+      "stdoutSha256": "778dbdb54cc7f2bbf957694ac625872623a5504c3e005be4e97ab0c0fa009c7e",
+      "stdoutBytes": 34853,
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderrBytes": 0,
+      "scriptSha256": "e7768399a9aa81ac8f7e508780736204a9400f8d23ce23162d121eec4b0298e0"
+    },
+    {
+      "argv": [
+        "python3",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-acceptance-prep/analyze-windows.py"
+      ],
+      "exitCode": 0,
+      "stdout": "window-read.stdout.log",
+      "stderr": "window-read.stderr.log",
+      "meaning": "Read-only causal history counts, not a replay or generated dataset",
+      "stdoutSha256": "2214147d9912662ac799a5b41a28b1ce5a7880535053a7dfd53de3a544723579",
+      "stdoutBytes": 11227,
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderrBytes": 0,
+      "scriptSha256": "508aa550eb6ee0d38f8e49e5a9f964a7c2b91bb28cf3b03c04c2ca1aae53bca3"
+    }
+  ],
+  "displayAndReadLimitations": [
+    "READ-ATTEMPT-01 preserves a failed config display projection caused by treating descriptive text as a profile object. The corrected bounded extraction is CONFIG-CONTRACT.json.",
+    "READ-ATTEMPT-02 preserves an oversized display of full profile/config sections. Required values were recovered in smaller explicit projections; no full manual reading claim is made for unrelated profiles.",
+    "Preliminary filename displays also exceeded the output budget because they contained archived source copies. Complete enumerated selections are preserved in DISCOVERY-PATHS.json and DISCOVERY-CANDIDATES.json; relevant original intake candidates were recovered with narrower filters.",
+    "Initial broad filename-search shell call yielded before its printed output was returned. Its complete saved JSON selection and exact rg argv were subsequently read/filtered. No candle content was read by that search."
+  ],
+  "noTradingActions": "No trading modules imported, no tests/replay/provider/PM2/state/credential calls, no git mutation, no input file edit and no dataset generated."
+}

@@ -1,0 +1,5641 @@
+{
+  "createdUtc": "2026-12-01T22:10:26.563939+00:00",
+  "fileCount": 102,
+  "method": "Read-only JSON and timestamp/field arithmetic with Python standard library; no trading imports, runtime calls, tests or dataset generation.",
+  "records": [
+    {
+      "path": "tuning/15m-tsla-1yr-walkback.json",
+      "sha256": "46cdf8053a30c7861419bbd924b89140584414d0efc5a80a687c08dbd7974960",
+      "bytes": 1202063,
+      "unchangedDuringRead": true,
+      "container": "array",
+      "replayContainerCompatible": true,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 16018,
+      "timestampCount": 16018,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2023-03-20T08:00:00Z",
+      "lastIsoInSuppliedOrder": "2024-03-18T23:45:00Z",
+      "minTimestampMs": 1679299200000,
+      "maxTimestampMs": 1710805500000,
+      "firstImpliedCloseIso": "2023-03-20T08:15:00Z",
+      "lastImpliedCloseIso": "2024-03-19T00:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          15765
+        ],
+        [
+          29700000,
+          196
+        ],
+        [
+          202500000,
+          41
+        ],
+        [
+          288900000,
+          8
+        ],
+        [
+          10800000,
+          2
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 16018,
+        "o": 16018,
+        "h": 16018,
+        "l": 16018,
+        "c": 16018,
+        "v": 16018
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/15m-tsla-1yr-walkforward.json",
+      "sha256": "f891b0f7816df627e0b85943f32a1dd3c69e9f2ecda620a398f22a800fb87a61",
+      "bytes": 263274,
+      "unchangedDuringRead": true,
+      "container": "array",
+      "replayContainerCompatible": true,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 3264,
+      "timestampCount": 3264,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-02-04T09:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-04-17T23:45:00Z",
+      "minTimestampMs": 1770195600000,
+      "maxTimestampMs": 1776469500000,
+      "firstImpliedCloseIso": "2026-02-04T09:15:00Z",
+      "lastImpliedCloseIso": "2026-04-18T00:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          3213
+        ],
+        [
+          29700000,
+          40
+        ],
+        [
+          202500000,
+          7
+        ],
+        [
+          288900000,
+          2
+        ],
+        [
+          198900000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 3264,
+        "o": 3264,
+        "h": 3264,
+        "l": 3264,
+        "c": 3264,
+        "v": 3264
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/aapl-15m-10mo.json",
+      "sha256": "245ce2a7e92a02373e0a7147a327dc45ac28502c786e50db8aa84616d28a411c",
+      "bytes": 363443,
+      "unchangedDuringRead": true,
+      "container": "array",
+      "replayContainerCompatible": true,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 4164,
+      "timestampCount": 4164,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2025-06-02T08:00:00Z",
+      "lastIsoInSuppliedOrder": "2025-09-04T16:45:00Z",
+      "minTimestampMs": 1748851200000,
+      "maxTimestampMs": 1757004300000,
+      "firstImpliedCloseIso": "2025-06-02T08:15:00Z",
+      "lastImpliedCloseIso": "2025-09-04T17:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          4089
+        ],
+        [
+          29700000,
+          51
+        ],
+        [
+          202500000,
+          11
+        ],
+        [
+          1800000,
+          7
+        ],
+        [
+          116100000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 4164,
+        "o": 4164,
+        "h": 4164,
+        "l": 4164,
+        "c": 4164,
+        "v": 4164
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/alpaca-coin-15m-2y.json",
+      "sha256": "3dec5f3e030c2007c1983fa6eb69ec0aeb7f600cd04dac82a5afa44f855713aa",
+      "bytes": 1749797,
+      "unchangedDuringRead": true,
+      "container": "candles",
+      "replayContainerCompatible": true,
+      "metadata": {
+        "symbol": "COIN",
+        "timeframe": "15m",
+        "alpacaTimeframe": "15Min",
+        "provider": "alpaca",
+        "feed": "iex",
+        "feedType": "single-exchange",
+        "adjustment": "raw",
+        "sessionProfile": "alpaca_bars_no_session_filter",
+        "timestampConvention": "bar_start_ms_aligned",
+        "source": "scripts/fetch-stock-data.js",
+        "requestedStart": "2024-07-03T18:13:56.176Z",
+        "requestedEnd": "2026-07-03T18:13:56.176Z",
+        "generatedAt": "2026-07-03T18:14:49.560Z",
+        "candleCount": 13326
+      },
+      "topLevelIdentity": {},
+      "declaredFrame": "15m",
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "declared file metadata",
+      "rowCount": 13326,
+      "timestampCount": 13326,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2024-07-05T12:30:00Z",
+      "lastIsoInSuppliedOrder": "2026-07-02T19:45:00Z",
+      "minTimestampMs": 1720182600000,
+      "maxTimestampMs": 1783021500000,
+      "firstImpliedCloseIso": "2024-07-05T12:45:00Z",
+      "lastImpliedCloseIso": "2026-07-02T20:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          12602
+        ],
+        [
+          63900000,
+          221
+        ],
+        [
+          1800000,
+          103
+        ],
+        [
+          2700000,
+          58
+        ],
+        [
+          236700000,
+          47
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 13326,
+        "o": 13326,
+        "h": 13326,
+        "l": 13326,
+        "c": 13326,
+        "v": 13326
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/alpaca-mara-15m-2y.json",
+      "sha256": "0437a29d47862bbce688825041efa33d244c430665f972ec67f9230a64311616",
+      "bytes": 1897605,
+      "unchangedDuringRead": true,
+      "container": "candles",
+      "replayContainerCompatible": true,
+      "metadata": {
+        "symbol": "MARA",
+        "timeframe": "15m",
+        "alpacaTimeframe": "15Min",
+        "provider": "alpaca",
+        "feed": "iex",
+        "feedType": "single-exchange",
+        "adjustment": "raw",
+        "sessionProfile": "alpaca_bars_no_session_filter",
+        "timestampConvention": "bar_start_ms_aligned",
+        "source": "scripts/fetch-stock-data.js",
+        "requestedStart": "2024-07-03T18:13:56.176Z",
+        "requestedEnd": "2026-07-03T18:13:56.176Z",
+        "generatedAt": "2026-07-03T18:14:42.254Z",
+        "candleCount": 14820
+      },
+      "topLevelIdentity": {},
+      "declaredFrame": "15m",
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "declared file metadata",
+      "rowCount": 14820,
+      "timestampCount": 14820,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2024-07-05T13:30:00Z",
+      "lastIsoInSuppliedOrder": "2026-07-02T19:45:00Z",
+      "minTimestampMs": 1720186200000,
+      "maxTimestampMs": 1783021500000,
+      "firstImpliedCloseIso": "2024-07-05T13:45:00Z",
+      "lastImpliedCloseIso": "2026-07-02T20:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          14126
+        ],
+        [
+          58500000,
+          120
+        ],
+        [
+          63900000,
+          113
+        ],
+        [
+          1800000,
+          100
+        ],
+        [
+          2700000,
+          53
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 14820,
+        "o": 14820,
+        "h": 14820,
+        "l": 14820,
+        "c": 14820,
+        "v": 14820
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/alpaca-nvda-15m-2y.json",
+      "sha256": "024a7d3d6b5f3404dfca803365ef40c906da5d440f746b1eeff1e55970b2c4da",
+      "bytes": 1990889,
+      "unchangedDuringRead": true,
+      "container": "candles",
+      "replayContainerCompatible": true,
+      "metadata": {
+        "symbol": "NVDA",
+        "timeframe": "15m",
+        "alpacaTimeframe": "15Min",
+        "provider": "alpaca",
+        "feed": "iex",
+        "feedType": "single-exchange",
+        "adjustment": "raw",
+        "sessionProfile": "alpaca_bars_no_session_filter",
+        "timestampConvention": "bar_start_ms_aligned",
+        "source": "scripts/fetch-stock-data.js",
+        "requestedStart": "2024-07-03T18:13:56.176Z",
+        "requestedEnd": "2026-07-03T18:13:56.176Z",
+        "generatedAt": "2026-07-03T18:14:27.136Z",
+        "candleCount": 15009
+      },
+      "topLevelIdentity": {},
+      "declaredFrame": "15m",
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "declared file metadata",
+      "rowCount": 15009,
+      "timestampCount": 15009,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2024-07-05T12:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-07-02T19:45:00Z",
+      "minTimestampMs": 1720180800000,
+      "maxTimestampMs": 1783021500000,
+      "firstImpliedCloseIso": "2024-07-05T12:15:00Z",
+      "lastImpliedCloseIso": "2026-07-02T20:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          14068
+        ],
+        [
+          1800000,
+          283
+        ],
+        [
+          2700000,
+          98
+        ],
+        [
+          58500000,
+          94
+        ],
+        [
+          3600000,
+          47
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 15009,
+        "o": 15009,
+        "h": 15009,
+        "l": 15009,
+        "c": 15009,
+        "v": 15009
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/alpaca-qqq-15m-2y.json",
+      "sha256": "c77c7c06b5c4452f47723ac5d55ad338f1ec56d2d59bdbb085d1b67e6380e4a4",
+      "bytes": 2107951,
+      "unchangedDuringRead": true,
+      "container": "candles",
+      "replayContainerCompatible": true,
+      "metadata": {
+        "symbol": "QQQ",
+        "timeframe": "15m",
+        "alpacaTimeframe": "15Min",
+        "provider": "alpaca",
+        "feed": "iex",
+        "feedType": "single-exchange",
+        "adjustment": "raw",
+        "sessionProfile": "alpaca_bars_no_session_filter",
+        "timestampConvention": "bar_start_ms_aligned",
+        "source": "scripts/fetch-stock-data.js",
+        "requestedStart": "2024-07-03T18:13:56.176Z",
+        "requestedEnd": "2026-07-03T18:13:56.176Z",
+        "generatedAt": "2026-07-03T18:14:19.426Z",
+        "candleCount": 16030
+      },
+      "topLevelIdentity": {},
+      "declaredFrame": "15m",
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "declared file metadata",
+      "rowCount": 16030,
+      "timestampCount": 16030,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2024-07-05T12:30:00Z",
+      "lastIsoInSuppliedOrder": "2026-07-02T19:45:00Z",
+      "minTimestampMs": 1720182600000,
+      "maxTimestampMs": 1783021500000,
+      "firstImpliedCloseIso": "2024-07-05T12:45:00Z",
+      "lastImpliedCloseIso": "2026-07-02T20:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          15171
+        ],
+        [
+          1800000,
+          268
+        ],
+        [
+          56700000,
+          77
+        ],
+        [
+          55800000,
+          70
+        ],
+        [
+          54900000,
+          69
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 16030,
+        "o": 16030,
+        "h": 16030,
+        "l": 16030,
+        "c": 16030,
+        "v": 16030
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/alpaca-riot-15m-2y.json",
+      "sha256": "129a985b4de1912ab3da22ed5ff70b3d7ba413e1117dded2cc013f81a2ae9c45",
+      "bytes": 1746409,
+      "unchangedDuringRead": true,
+      "container": "candles",
+      "replayContainerCompatible": true,
+      "metadata": {
+        "symbol": "RIOT",
+        "timeframe": "15m",
+        "alpacaTimeframe": "15Min",
+        "provider": "alpaca",
+        "feed": "iex",
+        "feedType": "single-exchange",
+        "adjustment": "raw",
+        "sessionProfile": "alpaca_bars_no_session_filter",
+        "timestampConvention": "bar_start_ms_aligned",
+        "source": "scripts/fetch-stock-data.js",
+        "requestedStart": "2024-07-03T18:13:56.176Z",
+        "requestedEnd": "2026-07-03T18:13:56.176Z",
+        "generatedAt": "2026-07-03T18:14:34.669Z",
+        "candleCount": 13690
+      },
+      "topLevelIdentity": {},
+      "declaredFrame": "15m",
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "declared file metadata",
+      "rowCount": 13690,
+      "timestampCount": 13690,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2024-07-05T13:30:00Z",
+      "lastIsoInSuppliedOrder": "2026-07-02T19:45:00Z",
+      "minTimestampMs": 1720186200000,
+      "maxTimestampMs": 1783021500000,
+      "firstImpliedCloseIso": "2024-07-05T13:45:00Z",
+      "lastImpliedCloseIso": "2026-07-02T20:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          13061
+        ],
+        [
+          63900000,
+          207
+        ],
+        [
+          58500000,
+          82
+        ],
+        [
+          1800000,
+          66
+        ],
+        [
+          236700000,
+          45
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 13690,
+        "o": 13690,
+        "h": 13690,
+        "l": 13690,
+        "c": 13690,
+        "v": 13690
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/alpaca-spy-15m-2y.json",
+      "sha256": "b1917d38e23257c4528e47e174fc068475acb083e2c61c63b7970d8fefc885d1",
+      "bytes": 1942417,
+      "unchangedDuringRead": true,
+      "container": "candles",
+      "replayContainerCompatible": true,
+      "metadata": {
+        "symbol": "SPY",
+        "timeframe": "15m",
+        "alpacaTimeframe": "15Min",
+        "provider": "alpaca",
+        "feed": "iex",
+        "feedType": "single-exchange",
+        "adjustment": "raw",
+        "sessionProfile": "alpaca_bars_no_session_filter",
+        "timestampConvention": "bar_start_ms_aligned",
+        "source": "scripts/fetch-stock-data.js",
+        "requestedStart": "2024-07-03T18:13:56.176Z",
+        "requestedEnd": "2026-07-03T18:13:56.176Z",
+        "generatedAt": "2026-07-03T18:14:11.658Z",
+        "candleCount": 14704
+      },
+      "topLevelIdentity": {},
+      "declaredFrame": "15m",
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "declared file metadata",
+      "rowCount": 14704,
+      "timestampCount": 14704,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2024-07-05T13:30:00Z",
+      "lastIsoInSuppliedOrder": "2026-07-02T20:30:00Z",
+      "minTimestampMs": 1720186200000,
+      "maxTimestampMs": 1783024200000,
+      "firstImpliedCloseIso": "2024-07-05T13:45:00Z",
+      "lastImpliedCloseIso": "2026-07-02T20:45:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          13758
+        ],
+        [
+          1800000,
+          304
+        ],
+        [
+          2700000,
+          82
+        ],
+        [
+          63000000,
+          51
+        ],
+        [
+          3600000,
+          43
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 14704,
+        "o": 14704,
+        "h": 14704,
+        "l": 14704,
+        "c": 14704,
+        "v": 14704
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/alpaca-tsla-15m-2y.json",
+      "sha256": "1bf200ffa744984209415b67b4e141e7443b8f5863bdad2efbfbc7b1a328797e",
+      "bytes": 1876363,
+      "unchangedDuringRead": true,
+      "container": "candles",
+      "replayContainerCompatible": true,
+      "metadata": {
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "alpacaTimeframe": "15Min",
+        "provider": "alpaca",
+        "feed": "iex",
+        "feedType": "single-exchange",
+        "adjustment": "raw",
+        "sessionProfile": "alpaca_bars_no_session_filter",
+        "timestampConvention": "bar_start_ms_aligned",
+        "source": "scripts/fetch-stock-data.js",
+        "requestedStart": "2024-07-03T18:13:56.176Z",
+        "requestedEnd": "2026-07-03T18:13:56.176Z",
+        "generatedAt": "2026-07-03T18:14:03.730Z",
+        "candleCount": 14214
+      },
+      "topLevelIdentity": {},
+      "declaredFrame": "15m",
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "declared file metadata",
+      "rowCount": 14214,
+      "timestampCount": 14214,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2024-07-05T12:15:00Z",
+      "lastIsoInSuppliedOrder": "2026-07-02T20:15:00Z",
+      "minTimestampMs": 1720181700000,
+      "maxTimestampMs": 1783023300000,
+      "firstImpliedCloseIso": "2024-07-05T12:30:00Z",
+      "lastImpliedCloseIso": "2026-07-02T20:30:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          13325
+        ],
+        [
+          1800000,
+          240
+        ],
+        [
+          63900000,
+          86
+        ],
+        [
+          2700000,
+          67
+        ],
+        [
+          3600000,
+          54
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 14214,
+        "o": 14214,
+        "h": 14214,
+        "l": 14214,
+        "c": 14214,
+        "v": 14214
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/amd-15m-2y.json",
+      "sha256": "545505c24355dbcf409ecec9a148d42b33bfe9df7ef6c8379811c8886368d47c",
+      "bytes": 1371909,
+      "unchangedDuringRead": true,
+      "container": "array",
+      "replayContainerCompatible": true,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 18399,
+      "timestampCount": 18399,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2024-03-19T08:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-02-04T20:30:00Z",
+      "minTimestampMs": 1710835200000,
+      "maxTimestampMs": 1770237000000,
+      "firstImpliedCloseIso": "2024-03-19T08:15:00Z",
+      "lastImpliedCloseIso": "2026-02-04T20:45:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          18053
+        ],
+        [
+          29700000,
+          213
+        ],
+        [
+          202500000,
+          47
+        ],
+        [
+          1800000,
+          41
+        ],
+        [
+          288900000,
+          5
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 18399,
+        "o": 18399,
+        "h": 18399,
+        "l": 18399,
+        "c": 18399,
+        "v": 18399
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/amzn-15m-10mo.json",
+      "sha256": "e2ebc8226cacf4f6cf7bf0dc09e092b7d995804e7b5c44f1d1958a0ea441ae96",
+      "bytes": 377183,
+      "unchangedDuringRead": true,
+      "container": "array",
+      "replayContainerCompatible": true,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 4340,
+      "timestampCount": 4340,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2025-06-02T08:00:00Z",
+      "lastIsoInSuppliedOrder": "2025-09-09T13:45:00Z",
+      "minTimestampMs": 1748851200000,
+      "maxTimestampMs": 1757425500000,
+      "firstImpliedCloseIso": "2025-06-02T08:15:00Z",
+      "lastImpliedCloseIso": "2025-09-09T14:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          4257
+        ],
+        [
+          29700000,
+          53
+        ],
+        [
+          1800000,
+          13
+        ],
+        [
+          202500000,
+          12
+        ],
+        [
+          116100000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 4340,
+        "o": 4340,
+        "h": 4340,
+        "l": 4340,
+        "c": 4340,
+        "v": 4340
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/coin-15m-2y.json",
+      "sha256": "290c9fcdaf730098f3eeb3efdc3f0a32903249877aece723af98a60446c38d38",
+      "bytes": 1595388,
+      "unchangedDuringRead": true,
+      "container": "array",
+      "replayContainerCompatible": true,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 21711,
+      "timestampCount": 21711,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2024-03-19T08:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-02-06T12:30:00Z",
+      "minTimestampMs": 1710835200000,
+      "maxTimestampMs": 1770381000000,
+      "firstImpliedCloseIso": "2024-03-19T08:15:00Z",
+      "lastImpliedCloseIso": "2026-02-06T12:45:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          21136
+        ],
+        [
+          29700000,
+          254
+        ],
+        [
+          1800000,
+          199
+        ],
+        [
+          202500000,
+          57
+        ],
+        [
+          2700000,
+          19
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 21711,
+        "o": 21711,
+        "h": 21711,
+        "l": 21711,
+        "c": 21711,
+        "v": 21711
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/full-45k.json",
+      "sha256": "dfbe950764d339805174c24765da1167ba9066b4ece8e1d816efa23be925a55e",
+      "bytes": 5143617,
+      "unchangedDuringRead": true,
+      "container": "array",
+      "replayContainerCompatible": true,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": null,
+      "frameUsedForIntervalArithmetic": null,
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 45812,
+      "timestampCount": 45812,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2024-01-01T00:00:00Z",
+      "lastIsoInSuppliedOrder": "2025-04-22T16:45:00Z",
+      "minTimestampMs": 1704067200000,
+      "maxTimestampMs": 1745340300000,
+      "firstImpliedCloseIso": null,
+      "lastImpliedCloseIso": null,
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": null,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          45776
+        ],
+        [
+          1800000,
+          32
+        ],
+        [
+          2700000,
+          2
+        ],
+        [
+          11700000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "open": 45812,
+        "high": 45812,
+        "low": 45812,
+        "close": 45812,
+        "volume": 45812,
+        "timestamp": 45812
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/mara-15m-2y.json",
+      "sha256": "81d3d79d65bbf18b888b872077a5faa816039fde2dd2b6ad75742a8a44ca3bb1",
+      "bytes": 1301168,
+      "unchangedDuringRead": true,
+      "container": "array",
+      "replayContainerCompatible": true,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 18243,
+      "timestampCount": 18243,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2024-03-19T08:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-02-06T10:00:00Z",
+      "minTimestampMs": 1710835200000,
+      "maxTimestampMs": 1770372000000,
+      "firstImpliedCloseIso": "2024-03-19T08:15:00Z",
+      "lastImpliedCloseIso": "2026-02-06T10:15:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          17937
+        ],
+        [
+          29700000,
+          212
+        ],
+        [
+          202500000,
+          46
+        ],
+        [
+          1800000,
+          6
+        ],
+        [
+          288900000,
+          5
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 18243,
+        "o": 18243,
+        "h": 18243,
+        "l": 18243,
+        "c": 18243,
+        "v": 18243
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/nflx-15m-10mo.json",
+      "sha256": "ccc51177159c53a7a0921d686b6c76af21d6aa5f322d5be30403684dcfefedbc",
+      "bytes": 455098,
+      "unchangedDuringRead": true,
+      "container": "array",
+      "replayContainerCompatible": true,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 5068,
+      "timestampCount": 5068,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2025-06-02T08:00:00Z",
+      "lastIsoInSuppliedOrder": "2025-11-06T20:15:00Z",
+      "minTimestampMs": 1748851200000,
+      "maxTimestampMs": 1762460100000,
+      "firstImpliedCloseIso": "2025-06-02T08:15:00Z",
+      "lastImpliedCloseIso": "2025-11-06T20:30:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          4423
+        ],
+        [
+          1800000,
+          266
+        ],
+        [
+          2700000,
+          111
+        ],
+        [
+          3600000,
+          63
+        ],
+        [
+          4500000,
+          28
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 5068,
+        "o": 5068,
+        "h": 5068,
+        "l": 5068,
+        "c": 5068,
+        "v": 5068
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/nvda-15m-10mo.json",
+      "sha256": "1034f4df6d2b9c6811015aa34bb7eeaa0b3097a189205d8c9052c40fa23624df",
+      "bytes": 297816,
+      "unchangedDuringRead": true,
+      "container": "array",
+      "replayContainerCompatible": true,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 3357,
+      "timestampCount": 3357,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2025-06-02T08:00:00Z",
+      "lastIsoInSuppliedOrder": "2025-08-15T20:45:00Z",
+      "minTimestampMs": 1748851200000,
+      "maxTimestampMs": 1755290700000,
+      "firstImpliedCloseIso": "2025-06-02T08:15:00Z",
+      "lastImpliedCloseIso": "2025-08-15T21:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          3303
+        ],
+        [
+          29700000,
+          41
+        ],
+        [
+          202500000,
+          9
+        ],
+        [
+          116100000,
+          1
+        ],
+        [
+          10800000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 3357,
+        "o": 3357,
+        "h": 3357,
+        "l": 3357,
+        "c": 3357,
+        "v": 3357
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/nvda-15m-2y.json",
+      "sha256": "e65519fd68385e87d58c72e658889cf76e785d23f08f9a7987e537f76c850982",
+      "bytes": 1176697,
+      "unchangedDuringRead": true,
+      "container": "array",
+      "replayContainerCompatible": true,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 15648,
+      "timestampCount": 15648,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2024-03-19T08:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-02-03T17:45:00Z",
+      "minTimestampMs": 1710835200000,
+      "maxTimestampMs": 1770140700000,
+      "firstImpliedCloseIso": "2024-03-19T08:15:00Z",
+      "lastImpliedCloseIso": "2026-02-03T18:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          15387
+        ],
+        [
+          29700000,
+          177
+        ],
+        [
+          202500000,
+          40
+        ],
+        [
+          288900000,
+          5
+        ],
+        [
+          116100000,
+          4
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 15648,
+        "o": 15648,
+        "h": 15648,
+        "l": 15648,
+        "c": 15648,
+        "v": 15648
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/nvda-1m-2y.json",
+      "sha256": "c388d095c8634243089d795708194151fdda486b38faf80521934cc91a575a29",
+      "bytes": 26379626,
+      "unchangedDuringRead": true,
+      "container": "candles",
+      "replayContainerCompatible": true,
+      "metadata": {
+        "symbol": "NVDA",
+        "timeframe": "1m",
+        "alpacaTimeframe": "1Min",
+        "provider": "alpaca",
+        "feed": "iex",
+        "feedType": "single-exchange",
+        "adjustment": "raw",
+        "sessionProfile": "alpaca_bars_no_session_filter",
+        "timestampConvention": "bar_start_ms_aligned",
+        "source": "scripts/fetch-stock-data.js",
+        "requestedStart": "2024-07-14T02:23:50.323Z",
+        "requestedEnd": "2026-07-14T02:23:50.323Z",
+        "generatedAt": "2026-07-14T02:23:57.862Z",
+        "candleCount": 200083
+      },
+      "topLevelIdentity": {},
+      "declaredFrame": "1m",
+      "filenameFrameLead": "1m",
+      "frameUsedForIntervalArithmetic": "1m",
+      "frameArithmeticBasis": "declared file metadata",
+      "rowCount": 200083,
+      "timestampCount": 200083,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2024-07-15T13:30:00Z",
+      "lastIsoInSuppliedOrder": "2026-07-13T19:59:00Z",
+      "minTimestampMs": 1721050200000,
+      "maxTimestampMs": 1783972740000,
+      "firstImpliedCloseIso": "2024-07-15T13:31:00Z",
+      "lastImpliedCloseIso": "2026-07-13T20:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          60000,
+          196043
+        ],
+        [
+          120000,
+          794
+        ],
+        [
+          180000,
+          412
+        ],
+        [
+          240000,
+          279
+        ],
+        [
+          300000,
+          233
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 200083,
+        "o": 200083,
+        "h": 200083,
+        "l": 200083,
+        "c": 200083,
+        "v": 200083
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/pltr-15m-2y.json",
+      "sha256": "994f482bc63ebc73273cd80db9c93293b7c7564207d97f414d535f3ca874b3bc",
+      "bytes": 1253977,
+      "unchangedDuringRead": true,
+      "container": "array",
+      "replayContainerCompatible": true,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 17175,
+      "timestampCount": 17175,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2024-03-19T08:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-02-04T20:45:00Z",
+      "minTimestampMs": 1710835200000,
+      "maxTimestampMs": 1770237900000,
+      "firstImpliedCloseIso": "2024-03-19T08:15:00Z",
+      "lastImpliedCloseIso": "2026-02-04T21:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          16889
+        ],
+        [
+          29700000,
+          196
+        ],
+        [
+          202500000,
+          44
+        ],
+        [
+          288900000,
+          5
+        ],
+        [
+          1800000,
+          4
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 17175,
+        "o": 17175,
+        "h": 17175,
+        "l": 17175,
+        "c": 17175,
+        "v": 17175
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/qqq-15m-2y.json",
+      "sha256": "deae0725684b63d45a3a45dcd56404031cd2de4bd76b5bf9eab4e6f5ba78d398",
+      "bytes": 1266197,
+      "unchangedDuringRead": true,
+      "container": "array",
+      "replayContainerCompatible": true,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 16967,
+      "timestampCount": 16967,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2024-03-19T08:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-02-03T19:00:00Z",
+      "minTimestampMs": 1710835200000,
+      "maxTimestampMs": 1770145200000,
+      "firstImpliedCloseIso": "2024-03-19T08:15:00Z",
+      "lastImpliedCloseIso": "2026-02-03T19:15:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          16685
+        ],
+        [
+          29700000,
+          195
+        ],
+        [
+          202500000,
+          43
+        ],
+        [
+          288900000,
+          5
+        ],
+        [
+          116100000,
+          4
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 16967,
+        "o": 16967,
+        "h": 16967,
+        "l": 16967,
+        "c": 16967,
+        "v": 16967
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/qqq-1h-2y.json",
+      "sha256": "1a0315139e61873531597e03c7cc777ce708f29dc97e804e2a194ba40d7b0aae",
+      "bytes": 409841,
+      "unchangedDuringRead": true,
+      "container": "array",
+      "replayContainerCompatible": true,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "1h",
+      "frameUsedForIntervalArithmetic": "1h",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 3477,
+      "timestampCount": 3477,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2024-03-18T13:30:00Z",
+      "lastIsoInSuppliedOrder": "2026-03-17T15:55:41Z",
+      "minTimestampMs": 1710768600000,
+      "maxTimestampMs": 1773762941000,
+      "firstImpliedCloseIso": "2024-03-18T14:30:00Z",
+      "lastImpliedCloseIso": "2026-03-17T16:55:41Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 1,
+      "cadenceStepCountsMs": [
+        [
+          3600000,
+          2969
+        ],
+        [
+          64800000,
+          386
+        ],
+        [
+          237600000,
+          86
+        ],
+        [
+          324000000,
+          10
+        ],
+        [
+          151200000,
+          7
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 3477,
+        "o": 3477,
+        "h": 3477,
+        "l": 3477,
+        "c": 3477,
+        "v": 3477
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/qqq-1m-2y.json",
+      "sha256": "f88aaa8d72a32fdbf94624cec604d438873be2a01bb2e1fc48fbfab843f8b8c1",
+      "bytes": 24946077,
+      "unchangedDuringRead": true,
+      "container": "candles",
+      "replayContainerCompatible": true,
+      "metadata": {
+        "symbol": "QQQ",
+        "timeframe": "1m",
+        "alpacaTimeframe": "1Min",
+        "provider": "alpaca",
+        "feed": "iex",
+        "feedType": "single-exchange",
+        "adjustment": "raw",
+        "sessionProfile": "alpaca_bars_no_session_filter",
+        "timestampConvention": "bar_start_ms_aligned",
+        "source": "scripts/fetch-stock-data.js",
+        "requestedStart": "2024-07-14T02:24:06.299Z",
+        "requestedEnd": "2026-07-14T02:24:06.299Z",
+        "generatedAt": "2026-07-14T02:24:13.479Z",
+        "candleCount": 191046
+      },
+      "topLevelIdentity": {},
+      "declaredFrame": "1m",
+      "filenameFrameLead": "1m",
+      "frameUsedForIntervalArithmetic": "1m",
+      "frameArithmeticBasis": "declared file metadata",
+      "rowCount": 191046,
+      "timestampCount": 191046,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2024-07-15T13:30:00Z",
+      "lastIsoInSuppliedOrder": "2026-07-13T20:59:00Z",
+      "minTimestampMs": 1721050200000,
+      "maxTimestampMs": 1783976340000,
+      "firstImpliedCloseIso": "2024-07-15T13:31:00Z",
+      "lastImpliedCloseIso": "2026-07-13T21:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          60000,
+          175212
+        ],
+        [
+          120000,
+          8663
+        ],
+        [
+          180000,
+          2314
+        ],
+        [
+          240000,
+          1103
+        ],
+        [
+          300000,
+          616
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 191046,
+        "o": 191046,
+        "h": 191046,
+        "l": 191046,
+        "c": 191046,
+        "v": 191046
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/riot-15m-2y.json",
+      "sha256": "3d27d06c908acceadd922fb9f33d9b687e31494b628e5314f5f3dfd5489ae686",
+      "bytes": 1483051,
+      "unchangedDuringRead": true,
+      "container": "array",
+      "replayContainerCompatible": true,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 21264,
+      "timestampCount": 21264,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2024-03-19T08:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-02-11T16:30:00Z",
+      "minTimestampMs": 1710835200000,
+      "maxTimestampMs": 1770827400000,
+      "firstImpliedCloseIso": "2024-03-19T08:15:00Z",
+      "lastImpliedCloseIso": "2026-02-11T16:45:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          20763
+        ],
+        [
+          29700000,
+          246
+        ],
+        [
+          1800000,
+          143
+        ],
+        [
+          202500000,
+          54
+        ],
+        [
+          2700000,
+          11
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 21264,
+        "o": 21264,
+        "h": 21264,
+        "l": 21264,
+        "c": 21264,
+        "v": 21264
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/seg_16_uptrend.json",
+      "sha256": "b36153f99db10f30cf363f7224b0f48b625de85e610d0dabed7b2ea5cc130822",
+      "bytes": 176493,
+      "unchangedDuringRead": true,
+      "container": "array",
+      "replayContainerCompatible": true,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": null,
+      "frameUsedForIntervalArithmetic": null,
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 2000,
+      "timestampCount": 2000,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2024-11-08T19:45:00Z",
+      "lastIsoInSuppliedOrder": "2024-11-29T15:30:00Z",
+      "minTimestampMs": 1731095100000,
+      "maxTimestampMs": 1732894200000,
+      "firstImpliedCloseIso": null,
+      "lastImpliedCloseIso": null,
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": null,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          1999
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 2000,
+        "o": 2000,
+        "h": 2000,
+        "l": 2000,
+        "c": 2000,
+        "v": 2000
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/seg_1_range.json",
+      "sha256": "ece2d2864cbafa2ec746e1f2d764f7936c446bd2ab11409bdd9ea66ea7c8f9ec",
+      "bytes": 175174,
+      "unchangedDuringRead": true,
+      "container": "array",
+      "replayContainerCompatible": true,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": null,
+      "frameUsedForIntervalArithmetic": null,
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 2000,
+      "timestampCount": 2000,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2024-01-01T00:00:00Z",
+      "lastIsoInSuppliedOrder": "2024-01-21T19:45:00Z",
+      "minTimestampMs": 1704067200000,
+      "maxTimestampMs": 1705866300000,
+      "firstImpliedCloseIso": null,
+      "lastImpliedCloseIso": null,
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": null,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          1999
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 2000,
+        "o": 2000,
+        "h": 2000,
+        "l": 2000,
+        "c": 2000,
+        "v": 2000
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/seg_5_range.json",
+      "sha256": "731941f5fa9b09cd3afe853028b9d6a8cb45811d67c50311d14b53d128385914",
+      "bytes": 173584,
+      "unchangedDuringRead": true,
+      "container": "array",
+      "replayContainerCompatible": true,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": null,
+      "frameUsedForIntervalArithmetic": null,
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 2000,
+      "timestampCount": 2000,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2024-03-24T08:15:00Z",
+      "lastIsoInSuppliedOrder": "2024-04-14T04:30:00Z",
+      "minTimestampMs": 1711268100000,
+      "maxTimestampMs": 1713069000000,
+      "firstImpliedCloseIso": null,
+      "lastImpliedCloseIso": null,
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": null,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          1998
+        ],
+        [
+          2700000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 2000,
+        "o": 2000,
+        "h": 2000,
+        "l": 2000,
+        "c": 2000,
+        "v": 2000
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/spy-15m-2y.json",
+      "sha256": "bdf5f827dc665392b3e096ab2c94e9d41d9ee0a399055c62fbf1a4bbefa14649",
+      "bytes": 1340835,
+      "unchangedDuringRead": true,
+      "container": "array",
+      "replayContainerCompatible": true,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 17960,
+      "timestampCount": 17960,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2024-03-19T08:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-02-03T21:15:00Z",
+      "minTimestampMs": 1710835200000,
+      "maxTimestampMs": 1770153300000,
+      "firstImpliedCloseIso": "2024-03-19T08:15:00Z",
+      "lastImpliedCloseIso": "2026-02-03T21:30:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          17662
+        ],
+        [
+          29700000,
+          199
+        ],
+        [
+          202500000,
+          45
+        ],
+        [
+          28800000,
+          8
+        ],
+        [
+          288900000,
+          5
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 17960,
+        "o": 17960,
+        "h": 17960,
+        "l": 17960,
+        "c": 17960,
+        "v": 17960
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/spy-1h-2y.json",
+      "sha256": "28724158663fe9f7da487f61c5a8f391da1c805abb4904e6a0952a464ee8fdbf",
+      "bytes": 406663,
+      "unchangedDuringRead": true,
+      "container": "array",
+      "replayContainerCompatible": true,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "1h",
+      "frameUsedForIntervalArithmetic": "1h",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 3476,
+      "timestampCount": 3476,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2024-03-18T13:30:00Z",
+      "lastIsoInSuppliedOrder": "2026-03-17T15:55:39Z",
+      "minTimestampMs": 1710768600000,
+      "maxTimestampMs": 1773762939000,
+      "firstImpliedCloseIso": "2024-03-18T14:30:00Z",
+      "lastImpliedCloseIso": "2026-03-17T16:55:39Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 1,
+      "cadenceStepCountsMs": [
+        [
+          3600000,
+          2968
+        ],
+        [
+          64800000,
+          386
+        ],
+        [
+          237600000,
+          86
+        ],
+        [
+          324000000,
+          10
+        ],
+        [
+          151200000,
+          7
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 3476,
+        "o": 3476,
+        "h": 3476,
+        "l": 3476,
+        "c": 3476,
+        "v": 3476
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/spy-1m-2y.json",
+      "sha256": "53982b7ef763a8a0deeb15679f5ef6f1b670d30c298c164a08c59d2d89a49384",
+      "bytes": 25597636,
+      "unchangedDuringRead": true,
+      "container": "candles",
+      "replayContainerCompatible": true,
+      "metadata": {
+        "symbol": "SPY",
+        "timeframe": "1m",
+        "alpacaTimeframe": "1Min",
+        "provider": "alpaca",
+        "feed": "iex",
+        "feedType": "single-exchange",
+        "adjustment": "raw",
+        "sessionProfile": "alpaca_bars_no_session_filter",
+        "timestampConvention": "bar_start_ms_aligned",
+        "source": "scripts/fetch-stock-data.js",
+        "requestedStart": "2024-07-14T02:23:58.337Z",
+        "requestedEnd": "2026-07-14T02:23:58.337Z",
+        "generatedAt": "2026-07-14T02:24:05.777Z",
+        "candleCount": 195133
+      },
+      "topLevelIdentity": {},
+      "declaredFrame": "1m",
+      "filenameFrameLead": "1m",
+      "frameUsedForIntervalArithmetic": "1m",
+      "frameArithmeticBasis": "declared file metadata",
+      "rowCount": 195133,
+      "timestampCount": 195133,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2024-07-15T13:30:00Z",
+      "lastIsoInSuppliedOrder": "2026-07-13T19:59:00Z",
+      "minTimestampMs": 1721050200000,
+      "maxTimestampMs": 1783972740000,
+      "firstImpliedCloseIso": "2024-07-15T13:31:00Z",
+      "lastImpliedCloseIso": "2026-07-13T20:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          60000,
+          189102
+        ],
+        [
+          120000,
+          2830
+        ],
+        [
+          180000,
+          585
+        ],
+        [
+          240000,
+          336
+        ],
+        [
+          300000,
+          203
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 195133,
+        "o": 195133,
+        "h": 195133,
+        "l": 195133,
+        "c": 195133,
+        "v": 195133
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/tsla-15m-10mo.json",
+      "sha256": "ce56865e226ad27dcba07eaae33ba5885072d2574fae3bc6b48dc83331939e4b",
+      "bytes": 767880,
+      "unchangedDuringRead": true,
+      "container": "array",
+      "replayContainerCompatible": true,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 10240,
+      "timestampCount": 10240,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2025-06-02T08:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-02-18T17:45:00Z",
+      "minTimestampMs": 1748851200000,
+      "maxTimestampMs": 1771436700000,
+      "firstImpliedCloseIso": "2025-06-02T08:15:00Z",
+      "lastImpliedCloseIso": "2026-02-18T18:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          10076
+        ],
+        [
+          29700000,
+          124
+        ],
+        [
+          202500000,
+          28
+        ],
+        [
+          116100000,
+          2
+        ],
+        [
+          10800000,
+          2
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 10240,
+        "o": 10240,
+        "h": 10240,
+        "l": 10240,
+        "c": 10240,
+        "v": 10240
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/tsla-15m-18mo.json",
+      "sha256": "400610dca8a086238b6c9f5c0e3dac0d05b1824af476454ca42c43cbccf9c28f",
+      "bytes": 1890442,
+      "unchangedDuringRead": true,
+      "container": "array",
+      "replayContainerCompatible": true,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 25037,
+      "timestampCount": 25037,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2024-09-03T08:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-03-27T23:45:00Z",
+      "minTimestampMs": 1725350400000,
+      "maxTimestampMs": 1774655100000,
+      "firstImpliedCloseIso": "2024-09-03T08:15:00Z",
+      "lastImpliedCloseIso": "2026-03-28T00:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          24639
+        ],
+        [
+          29700000,
+          303
+        ],
+        [
+          202500000,
+          67
+        ],
+        [
+          288900000,
+          7
+        ],
+        [
+          116100000,
+          6
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 25037,
+        "o": 25037,
+        "h": 25037,
+        "l": 25037,
+        "c": 25037,
+        "v": 25037
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/tsla-15m-2y.json",
+      "sha256": "1c4f7288987b576e81a2fff2695e80c8fb0692af224849899e613d1ed3de3d20",
+      "bytes": 1193437,
+      "unchangedDuringRead": true,
+      "container": "array",
+      "replayContainerCompatible": true,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 15889,
+      "timestampCount": 15889,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2024-03-19T08:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-02-03T18:00:00Z",
+      "minTimestampMs": 1710835200000,
+      "maxTimestampMs": 1770141600000,
+      "firstImpliedCloseIso": "2024-03-19T08:15:00Z",
+      "lastImpliedCloseIso": "2026-02-03T18:15:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          15629
+        ],
+        [
+          29700000,
+          179
+        ],
+        [
+          202500000,
+          40
+        ],
+        [
+          288900000,
+          5
+        ],
+        [
+          116100000,
+          4
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 15889,
+        "o": 15889,
+        "h": 15889,
+        "l": 15889,
+        "c": 15889,
+        "v": 15889
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/tsla-15m-500.json",
+      "sha256": "ac3ffcf7235db4951c00a1f208b963844dbc48e9988d4d8283eb7db76e9da2b3",
+      "bytes": 37504,
+      "unchangedDuringRead": true,
+      "container": "array",
+      "replayContainerCompatible": true,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 500,
+      "timestampCount": 500,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2024-03-19T08:00:00Z",
+      "lastIsoInSuppliedOrder": "2024-03-28T20:45:00Z",
+      "minTimestampMs": 1710835200000,
+      "maxTimestampMs": 1711658700000,
+      "firstImpliedCloseIso": "2024-03-19T08:15:00Z",
+      "lastImpliedCloseIso": "2024-03-28T21:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          492
+        ],
+        [
+          29700000,
+          6
+        ],
+        [
+          202500000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 500,
+        "o": 500,
+        "h": 500,
+        "l": 500,
+        "c": 500,
+        "v": 500
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/tsla-15m-tiny.json",
+      "sha256": "f14fb9a20a51e32f2588fe544c5563f28a45ac427e8bdbfe63687548180561c1",
+      "bytes": 37582,
+      "unchangedDuringRead": true,
+      "container": "candles",
+      "replayContainerCompatible": true,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 500,
+      "timestampCount": 500,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2024-09-03T08:00:00Z",
+      "lastIsoInSuppliedOrder": "2024-09-12T20:45:00Z",
+      "minTimestampMs": 1725350400000,
+      "maxTimestampMs": 1726173900000,
+      "firstImpliedCloseIso": "2024-09-03T08:15:00Z",
+      "lastImpliedCloseIso": "2024-09-12T21:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          492
+        ],
+        [
+          29700000,
+          6
+        ],
+        [
+          202500000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 500,
+        "o": 500,
+        "h": 500,
+        "l": 500,
+        "c": 500,
+        "v": 500
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/tsla-15m-unseen.json",
+      "sha256": "da6da94ff04b053d98a39843d90fa26272306ff86a15d873d1ef4d0b27d1d906",
+      "bytes": 290254,
+      "unchangedDuringRead": true,
+      "container": "array",
+      "replayContainerCompatible": true,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 3584,
+      "timestampCount": 3584,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-02-04T09:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-04-24T23:45:00Z",
+      "minTimestampMs": 1770195600000,
+      "maxTimestampMs": 1777074300000,
+      "firstImpliedCloseIso": "2026-02-04T09:15:00Z",
+      "lastImpliedCloseIso": "2026-04-25T00:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          3528
+        ],
+        [
+          29700000,
+          44
+        ],
+        [
+          202500000,
+          8
+        ],
+        [
+          288900000,
+          2
+        ],
+        [
+          198900000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 3584,
+        "o": 3584,
+        "h": 3584,
+        "l": 3584,
+        "c": 3584,
+        "v": 3584
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/tsla-15m-year1.json",
+      "sha256": "9d858e827c7299290a36b365fdbc66888d521aa4b429bcf27b7a8859a4b7a9a0",
+      "bytes": 597179,
+      "unchangedDuringRead": true,
+      "container": "array",
+      "replayContainerCompatible": true,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 7944,
+      "timestampCount": 7944,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2024-03-19T08:00:00Z",
+      "lastIsoInSuppliedOrder": "2025-02-24T18:15:00Z",
+      "minTimestampMs": 1710835200000,
+      "maxTimestampMs": 1740420900000,
+      "firstImpliedCloseIso": "2024-03-19T08:15:00Z",
+      "lastImpliedCloseIso": "2025-02-24T18:30:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          7813
+        ],
+        [
+          29700000,
+          89
+        ],
+        [
+          202500000,
+          20
+        ],
+        [
+          288900000,
+          3
+        ],
+        [
+          1256400000,
+          2
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 7944,
+        "o": 7944,
+        "h": 7944,
+        "l": 7944,
+        "c": 7944,
+        "v": 7944
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/tsla-15m-year2.json",
+      "sha256": "8f2640538603178b7f849a55150ea70e6148df693723204a5bcca5d8202718bd",
+      "bytes": 596259,
+      "unchangedDuringRead": true,
+      "container": "array",
+      "replayContainerCompatible": true,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 7945,
+      "timestampCount": 7945,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2025-02-24T18:30:00Z",
+      "lastIsoInSuppliedOrder": "2026-02-03T18:00:00Z",
+      "minTimestampMs": 1740421800000,
+      "maxTimestampMs": 1770141600000,
+      "firstImpliedCloseIso": "2025-02-24T18:45:00Z",
+      "lastImpliedCloseIso": "2026-02-03T18:15:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          7815
+        ],
+        [
+          29700000,
+          90
+        ],
+        [
+          202500000,
+          20
+        ],
+        [
+          288900000,
+          2
+        ],
+        [
+          116100000,
+          2
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 7945,
+        "o": 7945,
+        "h": 7945,
+        "l": 7945,
+        "c": 7945,
+        "v": 7945
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/tsla-1h-2y.json",
+      "sha256": "89af257e20c1a82c8d89fa78030746cefccb8fd915358a4c9ff43b92df8bad56",
+      "bytes": 413773,
+      "unchangedDuringRead": true,
+      "container": "array",
+      "replayContainerCompatible": true,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "1h",
+      "frameUsedForIntervalArithmetic": "1h",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 3477,
+      "timestampCount": 3477,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2024-03-18T13:30:00Z",
+      "lastIsoInSuppliedOrder": "2026-03-17T15:55:42Z",
+      "minTimestampMs": 1710768600000,
+      "maxTimestampMs": 1773762942000,
+      "firstImpliedCloseIso": "2024-03-18T14:30:00Z",
+      "lastImpliedCloseIso": "2026-03-17T16:55:42Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 1,
+      "cadenceStepCountsMs": [
+        [
+          3600000,
+          2969
+        ],
+        [
+          64800000,
+          386
+        ],
+        [
+          237600000,
+          86
+        ],
+        [
+          324000000,
+          10
+        ],
+        [
+          151200000,
+          7
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 3477,
+        "o": 3477,
+        "h": 3477,
+        "l": 3477,
+        "c": 3477,
+        "v": 3477
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/tsla-1m-2y-months-1-18.json",
+      "sha256": "8ac308ffc250fff0dba3bbefdbc468e341ba1ca456b4a12d5911b9a1eaaaaaf2",
+      "bytes": 10598605,
+      "unchangedDuringRead": true,
+      "container": "candles",
+      "replayContainerCompatible": true,
+      "metadata": {
+        "symbol": "TSLA",
+        "timeframe": "1m",
+        "alpacaTimeframe": "1Min",
+        "provider": "alpaca",
+        "feed": "iex",
+        "feedType": "single-exchange",
+        "adjustment": "raw",
+        "sessionProfile": "alpaca_bars_no_session_filter",
+        "timestampConvention": "bar_start_ms_aligned",
+        "source": "scripts/fetch-stock-data.js",
+        "requestedStart": "2024-07-14T02:23:42.443Z",
+        "requestedEnd": "2026-07-14T02:23:42.443Z",
+        "generatedAt": "2026-07-14T02:23:49.865Z",
+        "candleCount": 193766
+      },
+      "topLevelIdentity": {},
+      "declaredFrame": "1m",
+      "filenameFrameLead": "1m",
+      "frameUsedForIntervalArithmetic": "1m",
+      "frameArithmeticBasis": "declared file metadata",
+      "rowCount": 145207,
+      "timestampCount": 145207,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2024-07-15T13:28:00Z",
+      "lastIsoInSuppliedOrder": "2026-01-15T13:23:00Z",
+      "minTimestampMs": 1721050080000,
+      "maxTimestampMs": 1768483380000,
+      "firstImpliedCloseIso": "2024-07-15T13:29:00Z",
+      "lastImpliedCloseIso": "2026-01-15T13:24:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          60000,
+          141383
+        ],
+        [
+          120000,
+          2158
+        ],
+        [
+          180000,
+          327
+        ],
+        [
+          240000,
+          145
+        ],
+        [
+          300000,
+          95
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 145207,
+        "o": 145207,
+        "h": 145207,
+        "l": 145207,
+        "c": 145207,
+        "v": 145207
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/tsla-1m-2y.json",
+      "sha256": "5c1ee4e1d6c04b76671f1ba43de8b6008093f4fda41b148e110176d925d5dea5",
+      "bytes": 25385347,
+      "unchangedDuringRead": true,
+      "container": "candles",
+      "replayContainerCompatible": true,
+      "metadata": {
+        "symbol": "TSLA",
+        "timeframe": "1m",
+        "alpacaTimeframe": "1Min",
+        "provider": "alpaca",
+        "feed": "iex",
+        "feedType": "single-exchange",
+        "adjustment": "raw",
+        "sessionProfile": "alpaca_bars_no_session_filter",
+        "timestampConvention": "bar_start_ms_aligned",
+        "source": "scripts/fetch-stock-data.js",
+        "requestedStart": "2024-07-14T02:23:42.443Z",
+        "requestedEnd": "2026-07-14T02:23:42.443Z",
+        "generatedAt": "2026-07-14T02:23:49.865Z",
+        "candleCount": 193766
+      },
+      "topLevelIdentity": {},
+      "declaredFrame": "1m",
+      "filenameFrameLead": "1m",
+      "frameUsedForIntervalArithmetic": "1m",
+      "frameArithmeticBasis": "declared file metadata",
+      "rowCount": 193766,
+      "timestampCount": 193766,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2024-07-15T13:28:00Z",
+      "lastIsoInSuppliedOrder": "2026-07-13T19:59:00Z",
+      "minTimestampMs": 1721050080000,
+      "maxTimestampMs": 1783972740000,
+      "firstImpliedCloseIso": "2024-07-15T13:29:00Z",
+      "lastImpliedCloseIso": "2026-07-13T20:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          60000,
+          189045
+        ],
+        [
+          120000,
+          2314
+        ],
+        [
+          180000,
+          408
+        ],
+        [
+          240000,
+          201
+        ],
+        [
+          300000,
+          134
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 193766,
+        "o": 193766,
+        "h": 193766,
+        "l": 193766,
+        "c": 193766,
+        "v": 193766
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/tsla-1m-4y.json",
+      "sha256": "d156d68fa530a1cbff0a34e9e86be33b08fcfe8f77e9e4ef67d8e2b126e4db07",
+      "bytes": 50425019,
+      "unchangedDuringRead": true,
+      "container": "candles",
+      "replayContainerCompatible": true,
+      "metadata": {
+        "symbol": "TSLA",
+        "timeframe": "1m",
+        "alpacaTimeframe": "1Min",
+        "provider": "alpaca",
+        "feed": "iex",
+        "feedType": "single-exchange",
+        "adjustment": "raw",
+        "sessionProfile": "alpaca_bars_no_session_filter",
+        "timestampConvention": "bar_start_ms_aligned",
+        "source": "scripts/fetch-stock-data.js",
+        "requestedStart": "2022-07-16T10:31:42.463Z",
+        "requestedEnd": "2026-07-16T10:31:42.463Z",
+        "generatedAt": "2026-07-16T10:31:56.972Z",
+        "candleCount": 385377
+      },
+      "topLevelIdentity": {},
+      "declaredFrame": "1m",
+      "filenameFrameLead": "1m",
+      "frameUsedForIntervalArithmetic": "1m",
+      "frameArithmeticBasis": "declared file metadata",
+      "rowCount": 385377,
+      "timestampCount": 385377,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2022-07-18T13:01:00Z",
+      "lastIsoInSuppliedOrder": "2026-07-15T19:59:00Z",
+      "minTimestampMs": 1658149260000,
+      "maxTimestampMs": 1784145540000,
+      "firstImpliedCloseIso": "2022-07-18T13:02:00Z",
+      "lastImpliedCloseIso": "2026-07-15T20:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          60000,
+          375249
+        ],
+        [
+          120000,
+          6263
+        ],
+        [
+          180000,
+          860
+        ],
+        [
+          240000,
+          298
+        ],
+        [
+          63060000,
+          272
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "t": 385377,
+        "o": 385377,
+        "h": 385377,
+        "l": 385377,
+        "c": 385377,
+        "v": 385377
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "tuning/validation-2023.json",
+      "sha256": "be058a68bf01d88789a42ee145b8a398c1762bb07be92617a34594503239b2de",
+      "bytes": 457885,
+      "unchangedDuringRead": true,
+      "container": "array",
+      "replayContainerCompatible": true,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": null,
+      "frameUsedForIntervalArithmetic": null,
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 4000,
+      "timestampCount": 4000,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2023-01-01T00:00:00Z",
+      "lastIsoInSuppliedOrder": "2023-12-04T11:05:00Z",
+      "minTimestampMs": 1672531200000,
+      "maxTimestampMs": 1701687900000,
+      "firstImpliedCloseIso": null,
+      "lastImpliedCloseIso": null,
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": null,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          3988
+        ],
+        [
+          2379300000,
+          6
+        ],
+        [
+          2292900000,
+          4
+        ],
+        [
+          2120100000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "open": 4000,
+        "close": 4000,
+        "high": 4000,
+        "low": 4000,
+        "volume": 4000,
+        "timestamp": 4000
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "data/btc-15m-2025.json",
+      "sha256": "9d28c3e349a960ab3b183c1c94edd680a4d60f9625cce2434979916f4b5715c9",
+      "bytes": 75047,
+      "unchangedDuringRead": true,
+      "container": "array",
+      "replayContainerCompatible": true,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 670,
+      "timestampCount": 670,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-02-15T08:15:00Z",
+      "lastIsoInSuppliedOrder": "2026-02-22T07:30:00Z",
+      "minTimestampMs": 1771143300000,
+      "maxTimestampMs": 1771745400000,
+      "firstImpliedCloseIso": "2026-02-15T08:30:00Z",
+      "lastImpliedCloseIso": "2026-02-22T07:45:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          669
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "open": 670,
+        "high": 670,
+        "low": 670,
+        "close": 670,
+        "volume": 670,
+        "timestamp": 670
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "data/kraken-btc-15m-recent.json",
+      "sha256": "8b4be8997bcd91a0db893f9cce1effe7b2843f42650e16e95931fb6b45b03324",
+      "bytes": 106928,
+      "unchangedDuringRead": true,
+      "container": "array",
+      "replayContainerCompatible": true,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 721,
+      "timestampCount": 721,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-02-14T19:30:00Z",
+      "lastIsoInSuppliedOrder": "2026-02-22T07:30:00Z",
+      "minTimestampMs": 1771097400000,
+      "maxTimestampMs": 1771745400000,
+      "firstImpliedCloseIso": "2026-02-14T19:45:00Z",
+      "lastImpliedCloseIso": "2026-02-22T07:45:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          720
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "open": 721,
+        "high": 721,
+        "low": 721,
+        "close": 721,
+        "volume": 721,
+        "timestamp": 721
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-23/stop2-configured-stock-history/private/COIN-15m-0.json",
+      "sha256": "2c070af31924724729045aee1490c61bd2844b7885e0a5d06341b8eecb920830",
+      "bytes": 6375,
+      "unchangedDuringRead": true,
+      "container": "bars (raw API wrapper)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {
+        "symbol": "COIN"
+      },
+      "declaredFrame": null,
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-11-18T20:30:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-23T13:15:00Z",
+      "minTimestampMs": 1795033800000,
+      "maxTimestampMs": 1795439700000,
+      "firstImpliedCloseIso": "2026-11-18T20:45:00Z",
+      "lastImpliedCloseIso": "2026-11-23T13:30:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          53
+        ],
+        [
+          2700000,
+          2
+        ],
+        [
+          60300000,
+          1
+        ],
+        [
+          61200000,
+          1
+        ],
+        [
+          1800000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "c": 60,
+        "h": 60,
+        "l": 60,
+        "n": 60,
+        "o": 60,
+        "t": 60,
+        "v": 60,
+        "vw": 60
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-23/stop2-configured-stock-history/private/COIN-1d-0.json",
+      "sha256": "d135e1213902ae3ce1c42bba2ed766c0218ad1b4f2f3f12386be4dd82d2c1c3e",
+      "bytes": 6610,
+      "unchangedDuringRead": true,
+      "container": "bars (raw API wrapper)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {
+        "symbol": "COIN"
+      },
+      "declaredFrame": null,
+      "filenameFrameLead": "1d",
+      "frameUsedForIntervalArithmetic": "1d",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-08-28T04:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-20T05:00:00Z",
+      "minTimestampMs": 1787889600000,
+      "maxTimestampMs": 1795150800000,
+      "firstImpliedCloseIso": "2026-08-29T04:00:00Z",
+      "lastImpliedCloseIso": "2026-11-21T05:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          86400000,
+          47
+        ],
+        [
+          259200000,
+          10
+        ],
+        [
+          345600000,
+          1
+        ],
+        [
+          262800000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "c": 60,
+        "h": 60,
+        "l": 60,
+        "n": 60,
+        "o": 60,
+        "t": 60,
+        "v": 60,
+        "vw": 60
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-23/stop2-configured-stock-history/private/COIN-1h-0.json",
+      "sha256": "6b3b7e54993cfc48d04951b2348fb1b46f619739059805ef83cd322191c2d9c2",
+      "bytes": 6439,
+      "unchangedDuringRead": true,
+      "container": "bars (raw API wrapper)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {
+        "symbol": "COIN"
+      },
+      "declaredFrame": null,
+      "filenameFrameLead": "1h",
+      "frameUsedForIntervalArithmetic": "1h",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-11-11T16:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-23T13:00:00Z",
+      "minTimestampMs": 1794412800000,
+      "maxTimestampMs": 1795438800000,
+      "firstImpliedCloseIso": "2026-11-11T17:00:00Z",
+      "lastImpliedCloseIso": "2026-11-23T14:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          3600000,
+          51
+        ],
+        [
+          64800000,
+          3
+        ],
+        [
+          61200000,
+          3
+        ],
+        [
+          234000000,
+          1
+        ],
+        [
+          230400000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "c": 60,
+        "h": 60,
+        "l": 60,
+        "n": 60,
+        "o": 60,
+        "t": 60,
+        "v": 60,
+        "vw": 60
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-23/stop2-configured-stock-history/private/COIN-1m-0.json",
+      "sha256": "aa49989cb68f117b959f9e98f590d5dffc333d460b83c194406813bc1778e0e3",
+      "bytes": 6264,
+      "unchangedDuringRead": true,
+      "container": "bars (raw API wrapper)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {
+        "symbol": "COIN"
+      },
+      "declaredFrame": null,
+      "filenameFrameLead": "1m",
+      "frameUsedForIntervalArithmetic": "1m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-11-20T20:02:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-23T13:23:00Z",
+      "minTimestampMs": 1795204920000,
+      "maxTimestampMs": 1795440180000,
+      "firstImpliedCloseIso": "2026-11-20T20:03:00Z",
+      "lastImpliedCloseIso": "2026-11-23T13:24:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          60000,
+          54
+        ],
+        [
+          180000,
+          1
+        ],
+        [
+          1380000,
+          1
+        ],
+        [
+          240000,
+          1
+        ],
+        [
+          228960000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "c": 60,
+        "h": 60,
+        "l": 60,
+        "n": 60,
+        "o": 60,
+        "t": 60,
+        "v": 60,
+        "vw": 60
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-23/stop2-configured-stock-history/private/COIN-30m-0.json",
+      "sha256": "6e4685a05727cf384e0eadaf795cb5da9a696fd601658d5dc377a2cad37c51f0",
+      "bytes": 6410,
+      "unchangedDuringRead": true,
+      "container": "bars (raw API wrapper)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {
+        "symbol": "COIN"
+      },
+      "declaredFrame": null,
+      "filenameFrameLead": "30m",
+      "frameUsedForIntervalArithmetic": "30m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-11-16T20:30:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-23T13:00:00Z",
+      "minTimestampMs": 1794861000000,
+      "maxTimestampMs": 1795438800000,
+      "firstImpliedCloseIso": "2026-11-16T21:00:00Z",
+      "lastImpliedCloseIso": "2026-11-23T13:30:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          1800000,
+          52
+        ],
+        [
+          3600000,
+          2
+        ],
+        [
+          61200000,
+          2
+        ],
+        [
+          59400000,
+          1
+        ],
+        [
+          64800000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "c": 60,
+        "h": 60,
+        "l": 60,
+        "n": 60,
+        "o": 60,
+        "t": 60,
+        "v": 60,
+        "vw": 60
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-23/stop2-configured-stock-history/private/COIN-4h-0.json",
+      "sha256": "9d4cacd91b50e192d6352dd3bd1acfe621b8c3bc09615ef0262b3f14affdf381",
+      "bytes": 6525,
+      "unchangedDuringRead": true,
+      "container": "bars (raw API wrapper)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {
+        "symbol": "COIN"
+      },
+      "declaredFrame": null,
+      "filenameFrameLead": "4h",
+      "frameUsedForIntervalArithmetic": "4h",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-10-22T16:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-23T12:00:00Z",
+      "minTimestampMs": 1792684800000,
+      "maxTimestampMs": 1795435200000,
+      "firstImpliedCloseIso": "2026-10-22T20:00:00Z",
+      "lastImpliedCloseIso": "2026-11-23T16:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          14400000,
+          37
+        ],
+        [
+          57600000,
+          13
+        ],
+        [
+          72000000,
+          4
+        ],
+        [
+          230400000,
+          3
+        ],
+        [
+          244800000,
+          2
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "c": 60,
+        "h": 60,
+        "l": 60,
+        "n": 60,
+        "o": 60,
+        "t": 60,
+        "v": 60,
+        "vw": 60
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-23/stop2-configured-stock-history/private/COIN-5m-0.json",
+      "sha256": "10a59c724ab3f098c5da4784e69f7cdf607dce047df365d745cc81f7893681ff",
+      "bytes": 6320,
+      "unchangedDuringRead": true,
+      "container": "bars (raw API wrapper)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {
+        "symbol": "COIN"
+      },
+      "declaredFrame": null,
+      "filenameFrameLead": "5m",
+      "frameUsedForIntervalArithmetic": "5m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-11-20T16:20:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-23T13:20:00Z",
+      "minTimestampMs": 1795191600000,
+      "maxTimestampMs": 1795440000000,
+      "firstImpliedCloseIso": "2026-11-20T16:25:00Z",
+      "lastImpliedCloseIso": "2026-11-23T13:25:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          300000,
+          56
+        ],
+        [
+          1500000,
+          1
+        ],
+        [
+          228900000,
+          1
+        ],
+        [
+          1200000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "c": 60,
+        "h": 60,
+        "l": 60,
+        "n": 60,
+        "o": 60,
+        "t": 60,
+        "v": 60,
+        "vw": 60
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-23/stop2-configured-stock-history/private/MARA-15m-0.json",
+      "sha256": "53e0ff54ba3941c3bed03f87a3994652df811945bfd4b9529206b3bb2b93cbb9",
+      "bytes": 5893,
+      "unchangedDuringRead": true,
+      "container": "bars (raw API wrapper)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {
+        "symbol": "MARA"
+      },
+      "declaredFrame": null,
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-11-18T20:15:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-23T13:15:00Z",
+      "minTimestampMs": 1795032900000,
+      "maxTimestampMs": 1795439700000,
+      "firstImpliedCloseIso": "2026-11-18T20:30:00Z",
+      "lastImpliedCloseIso": "2026-11-23T13:30:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          56
+        ],
+        [
+          62100000,
+          2
+        ],
+        [
+          232200000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "c": 60,
+        "h": 60,
+        "l": 60,
+        "n": 60,
+        "o": 60,
+        "t": 60,
+        "v": 60,
+        "vw": 60
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-23/stop2-configured-stock-history/private/MARA-1d-0.json",
+      "sha256": "1d2c85a41beccbe3cc2b37275dbe1d5d6bc649d1e262d8fbfd514575fa9baa85",
+      "bytes": 6236,
+      "unchangedDuringRead": true,
+      "container": "bars (raw API wrapper)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {
+        "symbol": "MARA"
+      },
+      "declaredFrame": null,
+      "filenameFrameLead": "1d",
+      "frameUsedForIntervalArithmetic": "1d",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-08-28T04:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-20T05:00:00Z",
+      "minTimestampMs": 1787889600000,
+      "maxTimestampMs": 1795150800000,
+      "firstImpliedCloseIso": "2026-08-29T04:00:00Z",
+      "lastImpliedCloseIso": "2026-11-21T05:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          86400000,
+          47
+        ],
+        [
+          259200000,
+          10
+        ],
+        [
+          345600000,
+          1
+        ],
+        [
+          262800000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "c": 60,
+        "h": 60,
+        "l": 60,
+        "n": 60,
+        "o": 60,
+        "t": 60,
+        "v": 60,
+        "vw": 60
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-23/stop2-configured-stock-history/private/MARA-1h-0.json",
+      "sha256": "8950db7402676f707cbf099dc34b195a47b85fa3a10e5d4531d6a800395142b2",
+      "bytes": 5964,
+      "unchangedDuringRead": true,
+      "container": "bars (raw API wrapper)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {
+        "symbol": "MARA"
+      },
+      "declaredFrame": null,
+      "filenameFrameLead": "1h",
+      "frameUsedForIntervalArithmetic": "1h",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-11-11T14:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-23T13:00:00Z",
+      "minTimestampMs": 1794405600000,
+      "maxTimestampMs": 1795438800000,
+      "firstImpliedCloseIso": "2026-11-11T15:00:00Z",
+      "lastImpliedCloseIso": "2026-11-23T14:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          3600000,
+          51
+        ],
+        [
+          64800000,
+          4
+        ],
+        [
+          61200000,
+          2
+        ],
+        [
+          234000000,
+          2
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "c": 60,
+        "h": 60,
+        "l": 60,
+        "n": 60,
+        "o": 60,
+        "t": 60,
+        "v": 60,
+        "vw": 60
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-23/stop2-configured-stock-history/private/MARA-1m-0.json",
+      "sha256": "e0bf136a14fca40683509d4335a030896b18ce620435538a34599f56273c7225",
+      "bytes": 5805,
+      "unchangedDuringRead": true,
+      "container": "bars (raw API wrapper)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {
+        "symbol": "MARA"
+      },
+      "declaredFrame": null,
+      "filenameFrameLead": "1m",
+      "frameUsedForIntervalArithmetic": "1m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-11-20T19:59:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-23T13:20:00Z",
+      "minTimestampMs": 1795204740000,
+      "maxTimestampMs": 1795440000000,
+      "firstImpliedCloseIso": "2026-11-20T20:00:00Z",
+      "lastImpliedCloseIso": "2026-11-23T13:21:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          60000,
+          56
+        ],
+        [
+          120000,
+          2
+        ],
+        [
+          231660000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "c": 60,
+        "h": 60,
+        "l": 60,
+        "n": 60,
+        "o": 60,
+        "t": 60,
+        "v": 60,
+        "vw": 60
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-23/stop2-configured-stock-history/private/MARA-30m-0.json",
+      "sha256": "76e7bdf5badb9e1b8ae15e995d81c49fc29709d4fa71b48518c03d154b8598ff",
+      "bytes": 5915,
+      "unchangedDuringRead": true,
+      "container": "bars (raw API wrapper)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {
+        "symbol": "MARA"
+      },
+      "declaredFrame": null,
+      "filenameFrameLead": "30m",
+      "frameUsedForIntervalArithmetic": "30m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-11-16T19:30:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-23T13:00:00Z",
+      "minTimestampMs": 1794857400000,
+      "maxTimestampMs": 1795438800000,
+      "firstImpliedCloseIso": "2026-11-16T20:00:00Z",
+      "lastImpliedCloseIso": "2026-11-23T13:30:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          1800000,
+          53
+        ],
+        [
+          63000000,
+          2
+        ],
+        [
+          59400000,
+          1
+        ],
+        [
+          3600000,
+          1
+        ],
+        [
+          64800000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "c": 60,
+        "h": 60,
+        "l": 60,
+        "n": 60,
+        "o": 60,
+        "t": 60,
+        "v": 60,
+        "vw": 60
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-23/stop2-configured-stock-history/private/MARA-4h-0.json",
+      "sha256": "e784b0e9e1126f08f8faa139a4ce108fe363be36ba723db7565b1ebfa2b41ec3",
+      "bytes": 6025,
+      "unchangedDuringRead": true,
+      "container": "bars (raw API wrapper)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {
+        "symbol": "MARA"
+      },
+      "declaredFrame": null,
+      "filenameFrameLead": "4h",
+      "frameUsedForIntervalArithmetic": "4h",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-10-22T12:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-23T12:00:00Z",
+      "minTimestampMs": 1792670400000,
+      "maxTimestampMs": 1795435200000,
+      "firstImpliedCloseIso": "2026-10-22T16:00:00Z",
+      "lastImpliedCloseIso": "2026-11-23T16:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          14400000,
+          37
+        ],
+        [
+          57600000,
+          12
+        ],
+        [
+          72000000,
+          5
+        ],
+        [
+          230400000,
+          3
+        ],
+        [
+          244800000,
+          2
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "c": 60,
+        "h": 60,
+        "l": 60,
+        "n": 60,
+        "o": 60,
+        "t": 60,
+        "v": 60,
+        "vw": 60
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-23/stop2-configured-stock-history/private/MARA-5m-0.json",
+      "sha256": "88cd38659c13aca55bf33b5a5a57e9cf2203b12b45cf33b4cadaffe36acea948",
+      "bytes": 5895,
+      "unchangedDuringRead": true,
+      "container": "bars (raw API wrapper)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {
+        "symbol": "MARA"
+      },
+      "declaredFrame": null,
+      "filenameFrameLead": "5m",
+      "frameUsedForIntervalArithmetic": "5m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-11-20T16:05:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-23T13:20:00Z",
+      "minTimestampMs": 1795190700000,
+      "maxTimestampMs": 1795440000000,
+      "firstImpliedCloseIso": "2026-11-20T16:10:00Z",
+      "lastImpliedCloseIso": "2026-11-23T13:25:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          300000,
+          58
+        ],
+        [
+          231900000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "c": 60,
+        "h": 60,
+        "l": 60,
+        "n": 60,
+        "o": 60,
+        "t": 60,
+        "v": 60,
+        "vw": 60
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-23/stop2-configured-stock-history/private/NVDA-15m-0.json",
+      "sha256": "0acebe9b8db8f54c4203c5b9512cae5a883bda656a3b0670539b9bec027ca337",
+      "bytes": 6505,
+      "unchangedDuringRead": true,
+      "container": "bars (raw API wrapper)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {
+        "symbol": "NVDA"
+      },
+      "declaredFrame": null,
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-11-19T16:45:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-23T13:45:00Z",
+      "minTimestampMs": 1795106700000,
+      "maxTimestampMs": 1795441500000,
+      "firstImpliedCloseIso": "2026-11-19T17:00:00Z",
+      "lastImpliedCloseIso": "2026-11-23T14:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          56
+        ],
+        [
+          54900000,
+          1
+        ],
+        [
+          1800000,
+          1
+        ],
+        [
+          227700000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "c": 60,
+        "h": 60,
+        "l": 60,
+        "n": 60,
+        "o": 60,
+        "t": 60,
+        "v": 60,
+        "vw": 60
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-23/stop2-configured-stock-history/private/NVDA-1d-0.json",
+      "sha256": "fca180849c59bcc7119d792918acaebb76289bc4bd2dca50666fd237db4ff2c8",
+      "bytes": 6744,
+      "unchangedDuringRead": true,
+      "container": "bars (raw API wrapper)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {
+        "symbol": "NVDA"
+      },
+      "declaredFrame": null,
+      "filenameFrameLead": "1d",
+      "frameUsedForIntervalArithmetic": "1d",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-08-28T04:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-20T05:00:00Z",
+      "minTimestampMs": 1787889600000,
+      "maxTimestampMs": 1795150800000,
+      "firstImpliedCloseIso": "2026-08-29T04:00:00Z",
+      "lastImpliedCloseIso": "2026-11-21T05:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          86400000,
+          47
+        ],
+        [
+          259200000,
+          10
+        ],
+        [
+          345600000,
+          1
+        ],
+        [
+          262800000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "c": 60,
+        "h": 60,
+        "l": 60,
+        "n": 60,
+        "o": 60,
+        "t": 60,
+        "v": 60,
+        "vw": 60
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-23/stop2-configured-stock-history/private/NVDA-1h-0.json",
+      "sha256": "e86b168080a7f7713454cf9009a57eb6b87d72b63aea4bd1c3b4c1297a6e84e6",
+      "bytes": 6606,
+      "unchangedDuringRead": true,
+      "container": "bars (raw API wrapper)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {
+        "symbol": "NVDA"
+      },
+      "declaredFrame": null,
+      "filenameFrameLead": "1h",
+      "frameUsedForIntervalArithmetic": "1h",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-11-12T17:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-23T13:00:00Z",
+      "minTimestampMs": 1794502800000,
+      "maxTimestampMs": 1795438800000,
+      "firstImpliedCloseIso": "2026-11-12T18:00:00Z",
+      "lastImpliedCloseIso": "2026-11-23T14:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          3600000,
+          52
+        ],
+        [
+          57600000,
+          5
+        ],
+        [
+          230400000,
+          2
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "c": 60,
+        "h": 60,
+        "l": 60,
+        "n": 60,
+        "o": 60,
+        "t": 60,
+        "v": 60,
+        "vw": 60
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-23/stop2-configured-stock-history/private/NVDA-1m-0.json",
+      "sha256": "b2c6f487553b9206e57b418613f5c257f62179e743f03138a41cc38d97658c33",
+      "bytes": 6114,
+      "unchangedDuringRead": true,
+      "container": "bars (raw API wrapper)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {
+        "symbol": "NVDA"
+      },
+      "declaredFrame": null,
+      "filenameFrameLead": "1m",
+      "frameUsedForIntervalArithmetic": "1m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-11-20T21:01:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-23T13:51:00Z",
+      "minTimestampMs": 1795208460000,
+      "maxTimestampMs": 1795441860000,
+      "firstImpliedCloseIso": "2026-11-20T21:02:00Z",
+      "lastImpliedCloseIso": "2026-11-23T13:52:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          60000,
+          49
+        ],
+        [
+          120000,
+          4
+        ],
+        [
+          300000,
+          2
+        ],
+        [
+          420000,
+          1
+        ],
+        [
+          1740000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "c": 60,
+        "h": 60,
+        "l": 60,
+        "n": 60,
+        "o": 60,
+        "t": 60,
+        "v": 60,
+        "vw": 60
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-23/stop2-configured-stock-history/private/NVDA-30m-0.json",
+      "sha256": "e285ed999556794193539acd5131f61f988048cec2133a1a7ef92175f308a481",
+      "bytes": 6534,
+      "unchangedDuringRead": true,
+      "container": "bars (raw API wrapper)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {
+        "symbol": "NVDA"
+      },
+      "declaredFrame": null,
+      "filenameFrameLead": "30m",
+      "frameUsedForIntervalArithmetic": "30m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-11-17T20:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-23T13:30:00Z",
+      "minTimestampMs": 1794945600000,
+      "maxTimestampMs": 1795440600000,
+      "firstImpliedCloseIso": "2026-11-17T20:30:00Z",
+      "lastImpliedCloseIso": "2026-11-23T14:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          1800000,
+          55
+        ],
+        [
+          55800000,
+          3
+        ],
+        [
+          228600000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "c": 60,
+        "h": 60,
+        "l": 60,
+        "n": 60,
+        "o": 60,
+        "t": 60,
+        "v": 60,
+        "vw": 60
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-23/stop2-configured-stock-history/private/NVDA-4h-0.json",
+      "sha256": "c7010b330e2e85c9714dae561551e9ec26a6ab4da8a8861201c4fadcb2ee4dcd",
+      "bytes": 6663,
+      "unchangedDuringRead": true,
+      "container": "bars (raw API wrapper)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {
+        "symbol": "NVDA"
+      },
+      "declaredFrame": null,
+      "filenameFrameLead": "4h",
+      "frameUsedForIntervalArithmetic": "4h",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-10-26T16:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-23T12:00:00Z",
+      "minTimestampMs": 1793030400000,
+      "maxTimestampMs": 1795435200000,
+      "firstImpliedCloseIso": "2026-10-26T20:00:00Z",
+      "lastImpliedCloseIso": "2026-11-23T16:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          14400000,
+          39
+        ],
+        [
+          57600000,
+          16
+        ],
+        [
+          230400000,
+          4
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "c": 60,
+        "h": 60,
+        "l": 60,
+        "n": 60,
+        "o": 60,
+        "t": 60,
+        "v": 60,
+        "vw": 60
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-23/stop2-configured-stock-history/private/NVDA-5m-0.json",
+      "sha256": "9a9c3040c44f55bad4446d0aecee1b12aeb0dddbb91ea11311ba879f23f4bab4",
+      "bytes": 6463,
+      "unchangedDuringRead": true,
+      "container": "bars (raw API wrapper)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {
+        "symbol": "NVDA"
+      },
+      "declaredFrame": null,
+      "filenameFrameLead": "5m",
+      "frameUsedForIntervalArithmetic": "5m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-11-20T17:25:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-23T13:50:00Z",
+      "minTimestampMs": 1795195500000,
+      "maxTimestampMs": 1795441800000,
+      "firstImpliedCloseIso": "2026-11-20T17:30:00Z",
+      "lastImpliedCloseIso": "2026-11-23T13:55:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          300000,
+          56
+        ],
+        [
+          600000,
+          1
+        ],
+        [
+          1800000,
+          1
+        ],
+        [
+          227100000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "c": 60,
+        "h": 60,
+        "l": 60,
+        "n": 60,
+        "o": 60,
+        "t": 60,
+        "v": 60,
+        "vw": 60
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-23/stop2-configured-stock-history/private/RIOT-15m-0.json",
+      "sha256": "70ac20f1fdf8a0e395bb451f6ac54e6e64e864a3f99dc2f561896d44d528f77f",
+      "bytes": 6245,
+      "unchangedDuringRead": true,
+      "container": "bars (raw API wrapper)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {
+        "symbol": "RIOT"
+      },
+      "declaredFrame": null,
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-11-18T19:30:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-20T21:15:00Z",
+      "minTimestampMs": 1795030200000,
+      "maxTimestampMs": 1795209300000,
+      "firstImpliedCloseIso": "2026-11-18T19:45:00Z",
+      "lastImpliedCloseIso": "2026-11-20T21:30:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          56
+        ],
+        [
+          63000000,
+          1
+        ],
+        [
+          63900000,
+          1
+        ],
+        [
+          1800000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "c": 60,
+        "h": 60,
+        "l": 60,
+        "n": 60,
+        "o": 60,
+        "t": 60,
+        "v": 60,
+        "vw": 60
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-23/stop2-configured-stock-history/private/RIOT-1d-0.json",
+      "sha256": "d566c4ce344c16abac76e29154a9af4fd7129458eaeac569b9ec7c250cfe554f",
+      "bytes": 6397,
+      "unchangedDuringRead": true,
+      "container": "bars (raw API wrapper)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {
+        "symbol": "RIOT"
+      },
+      "declaredFrame": null,
+      "filenameFrameLead": "1d",
+      "frameUsedForIntervalArithmetic": "1d",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-08-28T04:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-20T05:00:00Z",
+      "minTimestampMs": 1787889600000,
+      "maxTimestampMs": 1795150800000,
+      "firstImpliedCloseIso": "2026-08-29T04:00:00Z",
+      "lastImpliedCloseIso": "2026-11-21T05:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          86400000,
+          47
+        ],
+        [
+          259200000,
+          10
+        ],
+        [
+          345600000,
+          1
+        ],
+        [
+          262800000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "c": 60,
+        "h": 60,
+        "l": 60,
+        "n": 60,
+        "o": 60,
+        "t": 60,
+        "v": 60,
+        "vw": 60
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-23/stop2-configured-stock-history/private/RIOT-1h-0.json",
+      "sha256": "2c936d601293195cb52cc2fa1b26e1e10d58b64a03bc542702f4706720da5e2c",
+      "bytes": 6321,
+      "unchangedDuringRead": true,
+      "container": "bars (raw API wrapper)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {
+        "symbol": "RIOT"
+      },
+      "declaredFrame": null,
+      "filenameFrameLead": "1h",
+      "frameUsedForIntervalArithmetic": "1h",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-11-10T19:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-20T21:00:00Z",
+      "minTimestampMs": 1794337200000,
+      "maxTimestampMs": 1795208400000,
+      "firstImpliedCloseIso": "2026-11-10T20:00:00Z",
+      "lastImpliedCloseIso": "2026-11-20T22:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          3600000,
+          51
+        ],
+        [
+          64800000,
+          6
+        ],
+        [
+          61200000,
+          1
+        ],
+        [
+          237600000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "c": 60,
+        "h": 60,
+        "l": 60,
+        "n": 60,
+        "o": 60,
+        "t": 60,
+        "v": 60,
+        "vw": 60
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-23/stop2-configured-stock-history/private/RIOT-1m-0.json",
+      "sha256": "75cb7b1b2161bb3d1b6284a833cd1c81b8be36c9f450e6fcf6f17a7dbbbb9654",
+      "bytes": 6191,
+      "unchangedDuringRead": true,
+      "container": "bars (raw API wrapper)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {
+        "symbol": "RIOT"
+      },
+      "declaredFrame": null,
+      "filenameFrameLead": "1m",
+      "frameUsedForIntervalArithmetic": "1m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-11-20T20:01:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-20T21:15:00Z",
+      "minTimestampMs": 1795204860000,
+      "maxTimestampMs": 1795209300000,
+      "firstImpliedCloseIso": "2026-11-20T20:02:00Z",
+      "lastImpliedCloseIso": "2026-11-20T21:16:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          60000,
+          58
+        ],
+        [
+          960000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "c": 60,
+        "h": 60,
+        "l": 60,
+        "n": 60,
+        "o": 60,
+        "t": 60,
+        "v": 60,
+        "vw": 60
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-23/stop2-configured-stock-history/private/RIOT-30m-0.json",
+      "sha256": "71dc40bfd1c7b651f0de982f610c37e79c8b5ee3cc5a1d5f5bc3d61ec3747979",
+      "bytes": 6267,
+      "unchangedDuringRead": true,
+      "container": "bars (raw API wrapper)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {
+        "symbol": "RIOT"
+      },
+      "declaredFrame": null,
+      "filenameFrameLead": "30m",
+      "frameUsedForIntervalArithmetic": "30m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-11-16T18:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-20T21:00:00Z",
+      "minTimestampMs": 1794852000000,
+      "maxTimestampMs": 1795208400000,
+      "firstImpliedCloseIso": "2026-11-16T18:30:00Z",
+      "lastImpliedCloseIso": "2026-11-20T21:30:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          1800000,
+          55
+        ],
+        [
+          64800000,
+          3
+        ],
+        [
+          63000000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "c": 60,
+        "h": 60,
+        "l": 60,
+        "n": 60,
+        "o": 60,
+        "t": 60,
+        "v": 60,
+        "vw": 60
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-23/stop2-configured-stock-history/private/RIOT-4h-0.json",
+      "sha256": "dfc79e9f91ceee255a97985f86cb0ba83ebbd99eaa005b3968832c1879c7de4b",
+      "bytes": 6362,
+      "unchangedDuringRead": true,
+      "container": "bars (raw API wrapper)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {
+        "symbol": "RIOT"
+      },
+      "declaredFrame": null,
+      "filenameFrameLead": "4h",
+      "frameUsedForIntervalArithmetic": "4h",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-10-21T16:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-20T20:00:00Z",
+      "minTimestampMs": 1792598400000,
+      "maxTimestampMs": 1795204800000,
+      "firstImpliedCloseIso": "2026-10-21T20:00:00Z",
+      "lastImpliedCloseIso": "2026-11-21T00:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          14400000,
+          37
+        ],
+        [
+          57600000,
+          12
+        ],
+        [
+          72000000,
+          6
+        ],
+        [
+          244800000,
+          2
+        ],
+        [
+          230400000,
+          2
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "c": 60,
+        "h": 60,
+        "l": 60,
+        "n": 60,
+        "o": 60,
+        "t": 60,
+        "v": 60,
+        "vw": 60
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-23/stop2-configured-stock-history/private/RIOT-5m-0.json",
+      "sha256": "e636da61bc756d05785a0e87a82e6eee01980332efb356b7b6f54676dd013533",
+      "bytes": 6211,
+      "unchangedDuringRead": true,
+      "container": "bars (raw API wrapper)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {
+        "symbol": "RIOT"
+      },
+      "declaredFrame": null,
+      "filenameFrameLead": "5m",
+      "frameUsedForIntervalArithmetic": "5m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-11-20T16:05:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-20T21:15:00Z",
+      "minTimestampMs": 1795190700000,
+      "maxTimestampMs": 1795209300000,
+      "firstImpliedCloseIso": "2026-11-20T16:10:00Z",
+      "lastImpliedCloseIso": "2026-11-20T21:20:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          300000,
+          58
+        ],
+        [
+          1200000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "c": 60,
+        "h": 60,
+        "l": 60,
+        "n": 60,
+        "o": 60,
+        "t": 60,
+        "v": 60,
+        "vw": 60
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-23/stop2-configured-stock-history/private/TSLA-15m-0.json",
+      "sha256": "df07c2103487c37f9c10f9cd24a19faeaee51c51f647f6748f0e85d42ec844af",
+      "bytes": 6389,
+      "unchangedDuringRead": true,
+      "container": "bars (raw API wrapper)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {
+        "symbol": "TSLA"
+      },
+      "declaredFrame": null,
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-11-19T15:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-23T13:45:00Z",
+      "minTimestampMs": 1795100400000,
+      "maxTimestampMs": 1795441500000,
+      "firstImpliedCloseIso": "2026-11-19T15:15:00Z",
+      "lastImpliedCloseIso": "2026-11-23T14:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          55
+        ],
+        [
+          58500000,
+          1
+        ],
+        [
+          1800000,
+          1
+        ],
+        [
+          228600000,
+          1
+        ],
+        [
+          2700000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "c": 60,
+        "h": 60,
+        "l": 60,
+        "n": 60,
+        "o": 60,
+        "t": 60,
+        "v": 60,
+        "vw": 60
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-23/stop2-configured-stock-history/private/TSLA-1d-0.json",
+      "sha256": "aaa2f69af6ad0021fba1523debc171756cab7d4f419a3e3dc6842bfe031a10dc",
+      "bytes": 6681,
+      "unchangedDuringRead": true,
+      "container": "bars (raw API wrapper)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {
+        "symbol": "TSLA"
+      },
+      "declaredFrame": null,
+      "filenameFrameLead": "1d",
+      "frameUsedForIntervalArithmetic": "1d",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-08-28T04:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-20T05:00:00Z",
+      "minTimestampMs": 1787889600000,
+      "maxTimestampMs": 1795150800000,
+      "firstImpliedCloseIso": "2026-08-29T04:00:00Z",
+      "lastImpliedCloseIso": "2026-11-21T05:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          86400000,
+          47
+        ],
+        [
+          259200000,
+          10
+        ],
+        [
+          345600000,
+          1
+        ],
+        [
+          262800000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "c": 60,
+        "h": 60,
+        "l": 60,
+        "n": 60,
+        "o": 60,
+        "t": 60,
+        "v": 60,
+        "vw": 60
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-23/stop2-configured-stock-history/private/TSLA-1h-0.json",
+      "sha256": "82064e5e87fad4c5254526551af6f873bcb71ad1d660089bff3989b98077cc62",
+      "bytes": 6485,
+      "unchangedDuringRead": true,
+      "container": "bars (raw API wrapper)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {
+        "symbol": "TSLA"
+      },
+      "declaredFrame": null,
+      "filenameFrameLead": "1h",
+      "frameUsedForIntervalArithmetic": "1h",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-11-12T14:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-23T13:00:00Z",
+      "minTimestampMs": 1794492000000,
+      "maxTimestampMs": 1795438800000,
+      "firstImpliedCloseIso": "2026-11-12T15:00:00Z",
+      "lastImpliedCloseIso": "2026-11-23T14:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          3600000,
+          52
+        ],
+        [
+          57600000,
+          3
+        ],
+        [
+          61200000,
+          2
+        ],
+        [
+          234000000,
+          1
+        ],
+        [
+          230400000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "c": 60,
+        "h": 60,
+        "l": 60,
+        "n": 60,
+        "o": 60,
+        "t": 60,
+        "v": 60,
+        "vw": 60
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-23/stop2-configured-stock-history/private/TSLA-1m-0.json",
+      "sha256": "1b23af7c4d3bedf2f6d5041c6d918c11cf87e273d87562e83be5f98551869537",
+      "bytes": 6341,
+      "unchangedDuringRead": true,
+      "container": "bars (raw API wrapper)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {
+        "symbol": "TSLA"
+      },
+      "declaredFrame": null,
+      "filenameFrameLead": "1m",
+      "frameUsedForIntervalArithmetic": "1m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-11-20T20:04:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-23T13:45:00Z",
+      "minTimestampMs": 1795205040000,
+      "maxTimestampMs": 1795441500000,
+      "firstImpliedCloseIso": "2026-11-20T20:05:00Z",
+      "lastImpliedCloseIso": "2026-11-23T13:46:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          60000,
+          55
+        ],
+        [
+          540000,
+          1
+        ],
+        [
+          2040000,
+          1
+        ],
+        [
+          228060000,
+          1
+        ],
+        [
+          2520000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "c": 60,
+        "h": 60,
+        "l": 60,
+        "n": 60,
+        "o": 60,
+        "t": 60,
+        "v": 60,
+        "vw": 60
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-23/stop2-configured-stock-history/private/TSLA-30m-0.json",
+      "sha256": "d424e6a9b740d161054fb75fccd863881af1389b0b03b81c8d4be455051cc92c",
+      "bytes": 6401,
+      "unchangedDuringRead": true,
+      "container": "bars (raw API wrapper)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {
+        "symbol": "TSLA"
+      },
+      "declaredFrame": null,
+      "filenameFrameLead": "30m",
+      "frameUsedForIntervalArithmetic": "30m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-11-17T18:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-23T13:30:00Z",
+      "minTimestampMs": 1794938400000,
+      "maxTimestampMs": 1795440600000,
+      "firstImpliedCloseIso": "2026-11-17T18:30:00Z",
+      "lastImpliedCloseIso": "2026-11-23T14:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          1800000,
+          54
+        ],
+        [
+          3600000,
+          1
+        ],
+        [
+          55800000,
+          1
+        ],
+        [
+          57600000,
+          1
+        ],
+        [
+          59400000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "c": 60,
+        "h": 60,
+        "l": 60,
+        "n": 60,
+        "o": 60,
+        "t": 60,
+        "v": 60,
+        "vw": 60
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-23/stop2-configured-stock-history/private/TSLA-4h-0.json",
+      "sha256": "c26c17e59ecd56b21fddb99d334bc8472dc90c6e823edfb94d7b746ac42c10c5",
+      "bytes": 6570,
+      "unchangedDuringRead": true,
+      "container": "bars (raw API wrapper)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {
+        "symbol": "TSLA"
+      },
+      "declaredFrame": null,
+      "filenameFrameLead": "4h",
+      "frameUsedForIntervalArithmetic": "4h",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-10-23T20:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-23T12:00:00Z",
+      "minTimestampMs": 1792785600000,
+      "maxTimestampMs": 1795435200000,
+      "firstImpliedCloseIso": "2026-10-24T00:00:00Z",
+      "lastImpliedCloseIso": "2026-11-23T16:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          14400000,
+          38
+        ],
+        [
+          57600000,
+          14
+        ],
+        [
+          230400000,
+          5
+        ],
+        [
+          72000000,
+          2
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "c": 60,
+        "h": 60,
+        "l": 60,
+        "n": 60,
+        "o": 60,
+        "t": 60,
+        "v": 60,
+        "vw": 60
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-23/stop2-configured-stock-history/private/TSLA-5m-0.json",
+      "sha256": "23b3ba4c4a65e47e047cf20545288d35a03bd4f6531e6ef8501794bd49712956",
+      "bytes": 6391,
+      "unchangedDuringRead": true,
+      "container": "bars (raw API wrapper)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {
+        "symbol": "TSLA"
+      },
+      "declaredFrame": null,
+      "filenameFrameLead": "5m",
+      "frameUsedForIntervalArithmetic": "5m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2026-11-20T16:20:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-23T13:45:00Z",
+      "minTimestampMs": 1795191600000,
+      "maxTimestampMs": 1795441500000,
+      "firstImpliedCloseIso": "2026-11-20T16:25:00Z",
+      "lastImpliedCloseIso": "2026-11-23T13:50:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          300000,
+          55
+        ],
+        [
+          600000,
+          1
+        ],
+        [
+          2100000,
+          1
+        ],
+        [
+          228000000,
+          1
+        ],
+        [
+          2700000,
+          1
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {
+        "c": 60,
+        "h": 60,
+        "l": 60,
+        "n": 60,
+        "o": 60,
+        "t": 60,
+        "v": 60,
+        "vw": 60
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-19/stop2-paper-activation/private/kraken-rest-15m.json",
+      "sha256": "7ce367c0cb019dbed556dcc531f188a71be1351e964afc58a3fab34572953c83",
+      "bytes": 5060,
+      "unchangedDuringRead": true,
+      "container": "result.XXBTZUSD (raw API row arrays)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 61,
+      "timestampCount": 61,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": null,
+      "firstIsoInSuppliedOrder": "2026-11-18T13:45:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-19T04:45:00Z",
+      "minTimestampMs": 1795009500000,
+      "maxTimestampMs": 1795063500000,
+      "firstImpliedCloseIso": "2026-11-18T14:00:00Z",
+      "lastImpliedCloseIso": "2026-11-19T05:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          60
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {},
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-19/stop2-paper-activation/private/kraken-rest-1d.json",
+      "sha256": "87567a9457847deb7ed40be0f0b54400998a9818264c6f373d48d0013adbab83",
+      "bytes": 5189,
+      "unchangedDuringRead": true,
+      "container": "result.XXBTZUSD (raw API row arrays)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "1d",
+      "frameUsedForIntervalArithmetic": "1d",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": null,
+      "firstIsoInSuppliedOrder": "2026-09-21T00:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-19T00:00:00Z",
+      "minTimestampMs": 1789948800000,
+      "maxTimestampMs": 1795046400000,
+      "firstImpliedCloseIso": "2026-09-22T00:00:00Z",
+      "lastImpliedCloseIso": "2026-11-20T00:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          86400000,
+          59
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {},
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-19/stop2-paper-activation/private/kraken-rest-1h.json",
+      "sha256": "93740c69f4b0dc4773e6bdcd667942fe9a888053c2b1bb755e3efc86b4b0d093",
+      "bytes": 5022,
+      "unchangedDuringRead": true,
+      "container": "result.XXBTZUSD (raw API row arrays)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "1h",
+      "frameUsedForIntervalArithmetic": "1h",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": null,
+      "firstIsoInSuppliedOrder": "2026-11-16T17:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-19T04:00:00Z",
+      "minTimestampMs": 1794848400000,
+      "maxTimestampMs": 1795060800000,
+      "firstImpliedCloseIso": "2026-11-16T18:00:00Z",
+      "lastImpliedCloseIso": "2026-11-19T05:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          3600000,
+          59
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {},
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-19/stop2-paper-activation/private/kraken-rest-1m.json",
+      "sha256": "17d2eab97a5376bc06a9d5d79d264c70553561ce41a12338fdfe43ce9ad953df",
+      "bytes": 5133,
+      "unchangedDuringRead": true,
+      "container": "result.XXBTZUSD (raw API row arrays)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "1m",
+      "frameUsedForIntervalArithmetic": "1m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 64,
+      "timestampCount": 64,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": null,
+      "firstIsoInSuppliedOrder": "2026-11-19T03:45:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-19T04:48:00Z",
+      "minTimestampMs": 1795059900000,
+      "maxTimestampMs": 1795063680000,
+      "firstImpliedCloseIso": "2026-11-19T03:46:00Z",
+      "lastImpliedCloseIso": "2026-11-19T04:49:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          60000,
+          63
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {},
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-19/stop2-paper-activation/private/kraken-rest-30m.json",
+      "sha256": "739d2c402d2ba82cda4bc9dd98a96758c6ac6b24fa9168b3b263c15df4050ef2",
+      "bytes": 4992,
+      "unchangedDuringRead": true,
+      "container": "result.XXBTZUSD (raw API row arrays)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "30m",
+      "frameUsedForIntervalArithmetic": "30m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": null,
+      "firstIsoInSuppliedOrder": "2026-11-17T23:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-19T04:30:00Z",
+      "minTimestampMs": 1794956400000,
+      "maxTimestampMs": 1795062600000,
+      "firstImpliedCloseIso": "2026-11-17T23:30:00Z",
+      "lastImpliedCloseIso": "2026-11-19T05:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          1800000,
+          59
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {},
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-19/stop2-paper-activation/private/kraken-rest-4h.json",
+      "sha256": "ac490f32e43b54f37bbe2e0a77c9b19d2ef5010578512af21d04f9d68fee36f9",
+      "bytes": 5105,
+      "unchangedDuringRead": true,
+      "container": "result.XXBTZUSD (raw API row arrays)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "4h",
+      "frameUsedForIntervalArithmetic": "4h",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 60,
+      "timestampCount": 60,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": null,
+      "firstIsoInSuppliedOrder": "2026-11-09T08:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-19T04:00:00Z",
+      "minTimestampMs": 1794211200000,
+      "maxTimestampMs": 1795060800000,
+      "firstImpliedCloseIso": "2026-11-09T12:00:00Z",
+      "lastImpliedCloseIso": "2026-11-19T08:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          14400000,
+          59
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {},
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-19/stop2-paper-activation/private/kraken-rest-5m.json",
+      "sha256": "36e05993841366a355f8a8596d9134e82784181d588318e8831cdfe41253ee71",
+      "bytes": 4967,
+      "unchangedDuringRead": true,
+      "container": "result.XXBTZUSD (raw API row arrays)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "5m",
+      "frameUsedForIntervalArithmetic": "5m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 61,
+      "timestampCount": 61,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": null,
+      "firstIsoInSuppliedOrder": "2026-11-18T23:45:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-19T04:45:00Z",
+      "minTimestampMs": 1795045500000,
+      "maxTimestampMs": 1795063500000,
+      "firstImpliedCloseIso": "2026-11-18T23:50:00Z",
+      "lastImpliedCloseIso": "2026-11-19T04:50:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          300000,
+          60
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {},
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-19/stop2-cleanup-activation/private/kraken-rest-15m.json",
+      "sha256": "4143fe32f45c994e38ceab8afc9ba994acfd4fa3b5affd4e5c37aebbdd7ade6c",
+      "bytes": 59122,
+      "unchangedDuringRead": true,
+      "container": "result.XXBTZUSD (raw API row arrays)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 721,
+      "timestampCount": 721,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": null,
+      "firstIsoInSuppliedOrder": "2026-11-12T04:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-19T16:00:00Z",
+      "minTimestampMs": 1794456000000,
+      "maxTimestampMs": 1795104000000,
+      "firstImpliedCloseIso": "2026-11-12T04:15:00Z",
+      "lastImpliedCloseIso": "2026-11-19T16:15:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          720
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {},
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-19/stop2-cleanup-activation/private/kraken-rest-1d.json",
+      "sha256": "3c06f17005c26986a0be783de9dcb7d3dc6c00b4b449936bd15ca570acaaf8c7",
+      "bytes": 62329,
+      "unchangedDuringRead": true,
+      "container": "result.XXBTZUSD (raw API row arrays)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "1d",
+      "frameUsedForIntervalArithmetic": "1d",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 721,
+      "timestampCount": 721,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": null,
+      "firstIsoInSuppliedOrder": "2024-11-29T00:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-19T00:00:00Z",
+      "minTimestampMs": 1732838400000,
+      "maxTimestampMs": 1795046400000,
+      "firstImpliedCloseIso": "2024-11-30T00:00:00Z",
+      "lastImpliedCloseIso": "2026-11-20T00:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          86400000,
+          720
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {},
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-19/stop2-cleanup-activation/private/kraken-rest-1h.json",
+      "sha256": "e56fc87bd60adda2944a524412fffb75957459f89877020b258d8b117eca0eda",
+      "bytes": 59562,
+      "unchangedDuringRead": true,
+      "container": "result.XXBTZUSD (raw API row arrays)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "1h",
+      "frameUsedForIntervalArithmetic": "1h",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 721,
+      "timestampCount": 721,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": null,
+      "firstIsoInSuppliedOrder": "2026-10-20T16:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-19T16:00:00Z",
+      "minTimestampMs": 1792512000000,
+      "maxTimestampMs": 1795104000000,
+      "firstImpliedCloseIso": "2026-10-20T17:00:00Z",
+      "lastImpliedCloseIso": "2026-11-19T17:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          3600000,
+          720
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {},
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-19/stop2-cleanup-activation/private/kraken-rest-1m.json",
+      "sha256": "b6bf3caa1be0755799f4ac7aeb988faa4dbcab59be8225f0f6b1f0efb1feed8b",
+      "bytes": 57172,
+      "unchangedDuringRead": true,
+      "container": "result.XXBTZUSD (raw API row arrays)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "1m",
+      "frameUsedForIntervalArithmetic": "1m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 721,
+      "timestampCount": 721,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": null,
+      "firstIsoInSuppliedOrder": "2026-11-19T04:10:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-19T16:10:00Z",
+      "minTimestampMs": 1795061400000,
+      "maxTimestampMs": 1795104600000,
+      "firstImpliedCloseIso": "2026-11-19T04:11:00Z",
+      "lastImpliedCloseIso": "2026-11-19T16:11:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          60000,
+          720
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {},
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-19/stop2-cleanup-activation/private/kraken-rest-30m.json",
+      "sha256": "f6fad786b7fb0a0f1f920c99558b29162ebe136bbfd30bc153ef2e2d5b7b789f",
+      "bytes": 59270,
+      "unchangedDuringRead": true,
+      "container": "result.XXBTZUSD (raw API row arrays)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "30m",
+      "frameUsedForIntervalArithmetic": "30m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 721,
+      "timestampCount": 721,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": null,
+      "firstIsoInSuppliedOrder": "2026-11-04T16:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-19T16:00:00Z",
+      "minTimestampMs": 1793808000000,
+      "maxTimestampMs": 1795104000000,
+      "firstImpliedCloseIso": "2026-11-04T16:30:00Z",
+      "lastImpliedCloseIso": "2026-11-19T16:30:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          1800000,
+          720
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {},
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-19/stop2-cleanup-activation/private/kraken-rest-4h.json",
+      "sha256": "aa675072dd507370bbda0a5278b6d3c1d4484a6c61604d5956e926a6273fc9fe",
+      "bytes": 60356,
+      "unchangedDuringRead": true,
+      "container": "result.XXBTZUSD (raw API row arrays)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "4h",
+      "frameUsedForIntervalArithmetic": "4h",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 721,
+      "timestampCount": 721,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": null,
+      "firstIsoInSuppliedOrder": "2026-07-22T16:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-19T16:00:00Z",
+      "minTimestampMs": 1784736000000,
+      "maxTimestampMs": 1795104000000,
+      "firstImpliedCloseIso": "2026-07-22T20:00:00Z",
+      "lastImpliedCloseIso": "2026-11-19T20:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          14400000,
+          720
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {},
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-19/stop2-cleanup-activation/private/kraken-rest-5m.json",
+      "sha256": "05327100802670107e7dc387354c4c94d7295dc8239fc833421fc0d6b1837c93",
+      "bytes": 58065,
+      "unchangedDuringRead": true,
+      "container": "result.XXBTZUSD (raw API row arrays)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "5m",
+      "frameUsedForIntervalArithmetic": "5m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 721,
+      "timestampCount": 721,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": null,
+      "firstIsoInSuppliedOrder": "2026-11-17T04:10:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-19T16:10:00Z",
+      "minTimestampMs": 1794888600000,
+      "maxTimestampMs": 1795104600000,
+      "firstImpliedCloseIso": "2026-11-17T04:15:00Z",
+      "lastImpliedCloseIso": "2026-11-19T16:15:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          300000,
+          720
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {},
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-19/stop2-cleanup-activation/private/kraken-rest-compare-15m.json",
+      "sha256": "c4fd4782b29986326c64f286c218f95d8c98da963a45fb2be70f0eefa71e2b68",
+      "bytes": 59121,
+      "unchangedDuringRead": true,
+      "container": "result.XXBTZUSD (raw API row arrays)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "15m",
+      "frameUsedForIntervalArithmetic": "15m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 721,
+      "timestampCount": 721,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": null,
+      "firstIsoInSuppliedOrder": "2026-11-12T04:15:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-19T16:15:00Z",
+      "minTimestampMs": 1794456900000,
+      "maxTimestampMs": 1795104900000,
+      "firstImpliedCloseIso": "2026-11-12T04:30:00Z",
+      "lastImpliedCloseIso": "2026-11-19T16:30:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          720
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {},
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-19/stop2-cleanup-activation/private/kraken-rest-compare-1d.json",
+      "sha256": "071b294f84f28a957629b8d021f8ceff2fe8967d5bbbd3644a3497044e05e784",
+      "bytes": 62329,
+      "unchangedDuringRead": true,
+      "container": "result.XXBTZUSD (raw API row arrays)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "1d",
+      "frameUsedForIntervalArithmetic": "1d",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 721,
+      "timestampCount": 721,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": null,
+      "firstIsoInSuppliedOrder": "2024-11-29T00:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-19T00:00:00Z",
+      "minTimestampMs": 1732838400000,
+      "maxTimestampMs": 1795046400000,
+      "firstImpliedCloseIso": "2024-11-30T00:00:00Z",
+      "lastImpliedCloseIso": "2026-11-20T00:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          86400000,
+          720
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {},
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-19/stop2-cleanup-activation/private/kraken-rest-compare-1h.json",
+      "sha256": "0012727049c713e2e0048a1f800bd740eb9fb8b45b5345a2abad3876a089ce49",
+      "bytes": 59562,
+      "unchangedDuringRead": true,
+      "container": "result.XXBTZUSD (raw API row arrays)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "1h",
+      "frameUsedForIntervalArithmetic": "1h",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 721,
+      "timestampCount": 721,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": null,
+      "firstIsoInSuppliedOrder": "2026-10-20T16:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-19T16:00:00Z",
+      "minTimestampMs": 1792512000000,
+      "maxTimestampMs": 1795104000000,
+      "firstImpliedCloseIso": "2026-10-20T17:00:00Z",
+      "lastImpliedCloseIso": "2026-11-19T17:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          3600000,
+          720
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {},
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-19/stop2-cleanup-activation/private/kraken-rest-compare-1m.json",
+      "sha256": "759bde863d726f8ed196fa332577865aea64b9c0fa21f0456e212a7a91e847fa",
+      "bytes": 57172,
+      "unchangedDuringRead": true,
+      "container": "result.XXBTZUSD (raw API row arrays)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "1m",
+      "frameUsedForIntervalArithmetic": "1m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 721,
+      "timestampCount": 721,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": null,
+      "firstIsoInSuppliedOrder": "2026-11-19T04:15:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-19T16:15:00Z",
+      "minTimestampMs": 1795061700000,
+      "maxTimestampMs": 1795104900000,
+      "firstImpliedCloseIso": "2026-11-19T04:16:00Z",
+      "lastImpliedCloseIso": "2026-11-19T16:16:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          60000,
+          720
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {},
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-19/stop2-cleanup-activation/private/kraken-rest-compare-30m.json",
+      "sha256": "5227ccaaf21c55cdae8fce96cb4631c3a9c50866f1bc1d4f881fc0dc89a65637",
+      "bytes": 59270,
+      "unchangedDuringRead": true,
+      "container": "result.XXBTZUSD (raw API row arrays)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "30m",
+      "frameUsedForIntervalArithmetic": "30m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 721,
+      "timestampCount": 721,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": null,
+      "firstIsoInSuppliedOrder": "2026-11-04T16:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-19T16:00:00Z",
+      "minTimestampMs": 1793808000000,
+      "maxTimestampMs": 1795104000000,
+      "firstImpliedCloseIso": "2026-11-04T16:30:00Z",
+      "lastImpliedCloseIso": "2026-11-19T16:30:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          1800000,
+          720
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {},
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-19/stop2-cleanup-activation/private/kraken-rest-compare-4h.json",
+      "sha256": "ee1b5ea9768c353a0cc353f64ceb8a7340c4aa17b2a68b4a233ba8a3b2011672",
+      "bytes": 60356,
+      "unchangedDuringRead": true,
+      "container": "result.XXBTZUSD (raw API row arrays)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "4h",
+      "frameUsedForIntervalArithmetic": "4h",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 721,
+      "timestampCount": 721,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": null,
+      "firstIsoInSuppliedOrder": "2026-07-22T16:00:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-19T16:00:00Z",
+      "minTimestampMs": 1784736000000,
+      "maxTimestampMs": 1795104000000,
+      "firstImpliedCloseIso": "2026-07-22T20:00:00Z",
+      "lastImpliedCloseIso": "2026-11-19T20:00:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          14400000,
+          720
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {},
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-19/stop2-cleanup-activation/private/kraken-rest-compare-5m.json",
+      "sha256": "7082f7e8220ee25716f6d5e615d1c2b7d218e8fe0fa3d124c9add6e50972a7a3",
+      "bytes": 58066,
+      "unchangedDuringRead": true,
+      "container": "result.XXBTZUSD (raw API row arrays)",
+      "replayContainerCompatible": false,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": "5m",
+      "frameUsedForIntervalArithmetic": "5m",
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 721,
+      "timestampCount": 721,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": null,
+      "firstIsoInSuppliedOrder": "2026-11-17T04:15:00Z",
+      "lastIsoInSuppliedOrder": "2026-11-19T16:15:00Z",
+      "minTimestampMs": 1794888900000,
+      "maxTimestampMs": 1795104900000,
+      "firstImpliedCloseIso": "2026-11-17T04:20:00Z",
+      "lastImpliedCloseIso": "2026-11-19T16:20:00Z",
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": 0,
+      "cadenceStepCountsMs": [
+        [
+          300000,
+          720
+        ]
+      ],
+      "suppliedCompletionFlags": {},
+      "rowFieldOccurrenceCounts": {},
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-11-11/backtest-rest-review/live-bitstamp/candles.json",
+      "sha256": "e2128dcf77342c59effffc8eaf663d9f9d26c67ae535aa771d546fb034ca8ed3",
+      "bytes": 17422,
+      "unchangedDuringRead": true,
+      "container": "array",
+      "replayContainerCompatible": true,
+      "metadata": {},
+      "topLevelIdentity": {},
+      "declaredFrame": null,
+      "filenameFrameLead": null,
+      "frameUsedForIntervalArithmetic": null,
+      "frameArithmeticBasis": "filename lead only; not an authenticated identity declaration",
+      "rowCount": 96,
+      "timestampCount": 96,
+      "invalidRowsOrFields": 0,
+      "objectOhlcvGeometryFailures": 0,
+      "firstIsoInSuppliedOrder": "2020-01-01T00:00:00Z",
+      "lastIsoInSuppliedOrder": "2020-01-01T23:45:00Z",
+      "minTimestampMs": 1577836800000,
+      "maxTimestampMs": 1577922300000,
+      "firstImpliedCloseIso": null,
+      "lastImpliedCloseIso": null,
+      "duplicateTimestamps": 0,
+      "nonIncreasingSteps": 0,
+      "overlapStepsAtNamedFrameDuration": null,
+      "cadenceStepCountsMs": [
+        [
+          900000,
+          95
+        ]
+      ],
+      "suppliedCompletionFlags": {
+        "complete=True": 96
+      },
+      "rowFieldOccurrenceCounts": {
+        "open": 96,
+        "high": 96,
+        "low": 96,
+        "close": 96,
+        "volume": 96,
+        "timestamp": 96,
+        "symbol": 96,
+        "timeframe": 96,
+        "source": 96,
+        "complete": 96
+      },
+      "custodyQualifier": "In-place existing file read; provenance metadata is recorded as declared, without independent provider verification. No candle payload copied to this packet."
+    }
+  ],
+  "excludedContents": [
+    "data/candle-history.json and other runtime/state/journal/bank files",
+    "live-wire, live-settings, transition, account and activation records",
+    "private HTTP headers and request credentials",
+    "archived review ledgers, source snapshots and prior technical findings"
+  ]
+}

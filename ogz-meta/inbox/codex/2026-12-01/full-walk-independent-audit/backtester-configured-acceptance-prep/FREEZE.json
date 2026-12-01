@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "createdUtc": "2026-12-01T22:25:19.387513+00:00",
+  "sourceBasis": "b945efe24bd871c379488f3dcc0df92a95c0c8e9",
+  "headAtFreeze": "b945efe24bd871c379488f3dcc0df92a95c0c8e9",
+  "branchAtFreeze": "codex/archive-legacy-env",
+  "scope": "Read-only preparation for configured native historical replay. No admission or execution acceptance; existing stock data gap and separate conditional crypto window remain explicit.",
+  "deliveryInstruction": "Publish only deliverableArtifacts and this FREEZE.json. Preserve localOnlySupportingArtifacts locally; do not recursively stage the directory. No private source payloads are copied or authorized for publication.",
+  "deliverableArtifacts": [
+    {
+      "path": "ALIGNMENT-CONTINUITY.json",
+      "bytes": 5078,
+      "sha256": "28eef4a51ed8dc59811bdd178a87be62d1438874059991d1bbc5f40271dab6e8"
+    },
+    {
+      "path": "CAUSAL-WINDOWS.json",
+      "bytes": 11227,
+      "sha256": "2214147d9912662ac799a5b41a28b1ce5a7880535053a7dfd53de3a544723579"
+    },
+    {
+      "path": "CONFIG-CONTRACT.json",
+      "bytes": 10257,
+      "sha256": "1b6ce88dc5c7991a52879c537209f2a44a40b5422ea3ec1042a6d8f16046b8fc"
+    },
+    {
+      "path": "FINAL-BOUNDARY.json",
+      "bytes": 7029,
+      "sha256": "458d9fa66172eaa239159638d76cf28c4ee4c28e64e1d592ebe888696f4407f4"
+    },
+    {
+      "path": "HISTORICAL-INVENTORY.json",
+      "bytes": 181642,
+      "sha256": "44b56706e916217c3630ab4e651454418cdf15053b14fc566018a61eae2948f6"
+    },
+    {
+      "path": "INVENTORY.csv",
+      "bytes": 34053,
+      "sha256": "9cec08f1c8f6fb9cbd18ea3420b01766f996e42aa371f5a063f9982f40d56890"
+    },
+    {
+      "path": "MANIFEST.md",
+      "bytes": 3998,
+      "sha256": "6eafc140e46d4fbc783598a33f8aeb37376b7e9d9ade5f7429cbc2af37f4e673"
+    },
+    {
+      "path": "READ-OPERATIONS.json",
+      "bytes": 2585,
+      "sha256": "98d6287b5544582784f1aaf85da9a96c3c0662df7f9a3bd224e04047ac2e00b5"
+    },
+    {
+      "path": "READ-RECOVERY-ADDENDUM.json",
+      "bytes": 1837,
+      "sha256": "c6ee0e309cd14f9d910c87869e302779a20e8c7f7f9bfe6fcde5976af5d5c1e2"
+    },
+    {
+      "path": "README.md",
+      "bytes": 14474,
+      "sha256": "2ea53d9a7ce9ef9a8c001b252938d02bb9d57a7b61fde828ac56d10d2e52db20"
+    },
+    {
+      "path": "SOURCE-READ-LEDGER.json",
+      "bytes": 9964,
+      "sha256": "addd021a923ce3ccd9edf21b939589cdd87ec98a410be8ccca0a790c4479293c"
+    },
+    {
+      "path": "analyze-windows.py",
+      "bytes": 5806,
+      "sha256": "508aa550eb6ee0d38f8e49e5a9f964a7c2b91bb28cf3b03c04c2ca1aae53bca3"
+    },
+    {
+      "path": "inspect-history.py",
+      "bytes": 8297,
+      "sha256": "e7768399a9aa81ac8f7e508780736204a9400f8d23ce23162d121eec4b0298e0"
+    },
+    {
+      "path": "inventory-read.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "inventory-read.stdout.log",
+      "bytes": 34853,
+      "sha256": "778dbdb54cc7f2bbf957694ac625872623a5504c3e005be4e97ab0c0fa009c7e"
+    },
+    {
+      "path": "window-read.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "window-read.stdout.log",
+      "bytes": 11227,
+      "sha256": "2214147d9912662ac799a5b41a28b1ce5a7880535053a7dfd53de3a544723579"
+    }
+  ],
+  "localOnlySupportingArtifacts": [
+    {
+      "path": "DISCOVERY-PATHS.json",
+      "bytes": 6472659,
+      "sha256": "6dcd5a83c6cd2125064fbcaa118be199be4b630cd60cc0e1270e3adcbe83b9c5",
+      "reason": "Broad repository filename/stat catalog includes unrelated/private and archived paths; preserved locally, not for publication."
+    },
+    {
+      "path": "DISCOVERY-CANDIDATES.json",
+      "bytes": 79055,
+      "sha256": "1138633609b3545e1e87a459712652fbc1143c0a1dcb8dffad620f0f8ff9a89b",
+      "reason": "Intermediate broad path selection; relevant inspected paths are separately inventoried."
+    },
+    {
+      "path": "DISCOVERY-HISTORY-LOCATIONS.json",
+      "bytes": 30129,
+      "sha256": "d2e5fd79bd8af3de806715b9467741513d98b259e9c4aae841cba791db0b7635",
+      "reason": "Complementary location discovery includes unrelated runtime/private path leads; no need to publish it."
+    },
+    {
+      "path": "READ-ATTEMPT-01.json",
+      "bytes": 3883,
+      "sha256": "4fe24b492c987e2136faa18f1270c45a509d0a725e36aa24c38b8961dc68cbe9",
+      "reason": "Original unsuccessful config display; failure and recovery disclosed in delivered read operations."
+    },
+    {
+      "path": "READ-ATTEMPT-02.json",
+      "bytes": 31136,
+      "sha256": "0b8ae3af6f47acc5032b63a7c39be008e64f473f608011c523360a0b6343c70d",
+      "reason": "Original oversized/truncated config display; recovered relevant values are in delivered CONFIG-CONTRACT.json."
+    }
+  ],
+  "historicalInputs": "Exact 102 input paths and SHA-256 identities are recorded in HISTORICAL-INVENTORY.json at their read time. Private payloads remain in place.",
+  "verification": "Checked metadata JSON structure, 102 unique inventory identities, existing Markdown link targets, and original script/raw-log hashes. This is document integrity checking, not a trading test or replay.",
+  "executionLimits": "No production/config/input edits, trading imports/tests, providers, state/credentials/PM2, dataset generation/aggregation, or git mutations during preparation. Parent owns review and any scoped delivery."
+}

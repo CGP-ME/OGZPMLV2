@@ -1,0 +1,297 @@
+{
+  "createdUtc": "2026-12-01T22:17:03.562066+00:00",
+  "committedReviewBasis": "b945efe24bd871c379488f3dcc0df92a95c0c8e9",
+  "headAtLedger": "b945efe24bd871c379488f3dcc0df92a95c0c8e9",
+  "branch": "codex/archive-legacy-env",
+  "sources": [
+    {
+      "path": "config/settings.json",
+      "ref": "b945efe24bd871c379488f3dcc0df92a95c0c8e9",
+      "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+      "bytes": 137656,
+      "lines": 3964,
+      "reading": {
+        "mode": "Complete JSON parse and semantic comparison; selected execution, frames, backtest-all profile and history inputs read in structured output. Broad profile display was truncated; no full manual read of all profiles claimed."
+      },
+      "workingSha256AtLedger": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae",
+      "workingMatchesCommitted": false
+    },
+    {
+      "path": "config/internals.json",
+      "ref": "b945efe24bd871c379488f3dcc0df92a95c0c8e9",
+      "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "bytes": 104109,
+      "lines": 2949,
+      "reading": {
+        "mode": "Complete JSON parse and semantic comparison; selected backtest defaults, frame retention, matrix input shortcuts and data parity fields read in structured output."
+      },
+      "workingSha256AtLedger": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "workingMatchesCommitted": false
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "ref": "b945efe24bd871c379488f3dcc0df92a95c0c8e9",
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "bytes": 45234,
+      "lines": 830,
+      "reading": {
+        "ranges": [
+          [
+            1,
+            245
+          ],
+          [
+            286,
+            398
+          ],
+          [
+            420,
+            543
+          ]
+        ]
+      },
+      "workingSha256AtLedger": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "workingMatchesCommitted": true
+    },
+    {
+      "path": "core/ReplayClosedCandleBoundary.js",
+      "ref": "b945efe24bd871c379488f3dcc0df92a95c0c8e9",
+      "sha256": "dae0b940c1f11321326472449cdb78fa2271ea00e8af5dea0e9943d8d292657e",
+      "bytes": 1482,
+      "lines": 32,
+      "reading": {
+        "ranges": [
+          [
+            1,
+            32
+          ]
+        ]
+      },
+      "workingSha256AtLedger": "dae0b940c1f11321326472449cdb78fa2271ea00e8af5dea0e9943d8d292657e",
+      "workingMatchesCommitted": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "ref": "b945efe24bd871c379488f3dcc0df92a95c0c8e9",
+      "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+      "bytes": 270380,
+      "lines": 4706,
+      "reading": {
+        "ranges": [
+          [
+            1795,
+            1885
+          ]
+        ]
+      },
+      "workingSha256AtLedger": "9b6c17b32d32b958b1832704fb96788e471d9f8e1aa9ddb60493fc51048f50eb",
+      "workingMatchesCommitted": false
+    },
+    {
+      "path": "modules/MultiTimeframeAdapter.js",
+      "ref": "b945efe24bd871c379488f3dcc0df92a95c0c8e9",
+      "sha256": "18fb966ad5e34782e24e7bc86e9b020f5a7cc647f2937ef57ec6c54a00f36e0a",
+      "bytes": 21525,
+      "lines": 519,
+      "reading": {
+        "ranges": [
+          [
+            1,
+            305
+          ]
+        ]
+      },
+      "workingSha256AtLedger": "18fb966ad5e34782e24e7bc86e9b020f5a7cc647f2937ef57ec6c54a00f36e0a",
+      "workingMatchesCommitted": true
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "ref": "b945efe24bd871c379488f3dcc0df92a95c0c8e9",
+      "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+      "bytes": 136508,
+      "lines": 3119,
+      "reading": {
+        "search": "minCandles|warmupBars|minimumHistory|minimumCandles; matching lines only, not a full reread"
+      },
+      "workingSha256AtLedger": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+      "workingMatchesCommitted": false
+    },
+    {
+      "path": "modules/EMATrendRetest.js",
+      "ref": "b945efe24bd871c379488f3dcc0df92a95c0c8e9",
+      "sha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+      "bytes": 12569,
+      "lines": 346,
+      "reading": {
+        "ranges": [
+          [
+            1,
+            80
+          ],
+          [
+            160,
+            205
+          ]
+        ],
+        "additionalSearch": "candles.length/history.length/priceHistory.length/warmup; matching lines with one preceding and two following lines"
+      },
+      "workingSha256AtLedger": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3",
+      "workingMatchesCommitted": false
+    },
+    {
+      "path": "modules/TimeSeriesMomentum.js",
+      "ref": "b945efe24bd871c379488f3dcc0df92a95c0c8e9",
+      "sha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+      "bytes": 7525,
+      "lines": 176,
+      "reading": {
+        "ranges": [
+          [
+            1,
+            103
+          ]
+        ]
+      },
+      "workingSha256AtLedger": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+      "workingMatchesCommitted": false
+    },
+    {
+      "path": "modules/RSI2MeanReversion.js",
+      "ref": "b945efe24bd871c379488f3dcc0df92a95c0c8e9",
+      "sha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+      "bytes": 6912,
+      "lines": 189,
+      "reading": {
+        "ranges": [
+          [
+            97,
+            120
+          ]
+        ]
+      },
+      "workingSha256AtLedger": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+      "workingMatchesCommitted": false
+    },
+    {
+      "path": "modules/MADynamicSR.js",
+      "ref": "b945efe24bd871c379488f3dcc0df92a95c0c8e9",
+      "sha256": "3ffcd8c3eb4b06520f2567848b42bdd9d50cc4d8852bcf0230e8519d354cee1a",
+      "bytes": 39770,
+      "lines": 1171,
+      "reading": {
+        "ranges": [
+          [
+            297,
+            309
+          ],
+          [
+            443,
+            450
+          ],
+          [
+            648,
+            657
+          ],
+          [
+            1031,
+            1036
+          ],
+          [
+            1093,
+            1100
+          ]
+        ],
+        "qualification": "Search-derived fragments around maturity/history checks"
+      },
+      "workingSha256AtLedger": "3ffcd8c3eb4b06520f2567848b42bdd9d50cc4d8852bcf0230e8519d354cee1a",
+      "workingMatchesCommitted": true
+    },
+    {
+      "path": "modules/PropSafeEMAPullback.js",
+      "ref": "b945efe24bd871c379488f3dcc0df92a95c0c8e9",
+      "sha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+      "bytes": 13948,
+      "lines": 363,
+      "reading": {
+        "ranges": [
+          [
+            169,
+            174
+          ],
+          [
+            182,
+            188
+          ],
+          [
+            216,
+            232
+          ],
+          [
+            238,
+            243
+          ]
+        ],
+        "qualification": "Search-derived fragments around maturity/history checks"
+      },
+      "workingSha256AtLedger": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1",
+      "workingMatchesCommitted": false
+    },
+    {
+      "path": "scripts/fetch-stock-data.js",
+      "ref": "b945efe24bd871c379488f3dcc0df92a95c0c8e9",
+      "sha256": "5623f30bdafad8a3f1989b2cd0e8661c9d88f75abdbb50302a86508d501d7f14",
+      "bytes": 9240,
+      "lines": 262,
+      "reading": {
+        "ranges": [
+          [
+            65,
+            119
+          ],
+          [
+            130,
+            185
+          ]
+        ],
+        "additionalSearch": "feed/adjustment/sessionProfile/timestampConvention/provider/rows endpoints; matching lines with surrounding lines"
+      },
+      "workingSha256AtLedger": "5623f30bdafad8a3f1989b2cd0e8661c9d88f75abdbb50302a86508d501d7f14",
+      "workingMatchesCommitted": true
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "ref": "b945efe24bd871c379488f3dcc0df92a95c0c8e9",
+      "sha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+      "bytes": 102611,
+      "lines": 2328,
+      "reading": {
+        "search": "warmupCandles|warmup|_checkExitsOnly; matching lines only"
+      },
+      "workingSha256AtLedger": "80b2458a86a02685ff6206b981fde1cf5576699fbed3fd4d15ff75ae2488f5e7",
+      "workingMatchesCommitted": false
+    },
+    {
+      "path": "tools/backtest-worker-env.js",
+      "ref": "b945efe24bd871c379488f3dcc0df92a95c0c8e9",
+      "sha256": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+      "bytes": 10136,
+      "lines": 240,
+      "reading": {
+        "ranges": [
+          [
+            1,
+            180
+          ]
+        ]
+      },
+      "workingSha256AtLedger": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+      "workingMatchesCommitted": true
+    }
+  ],
+  "workingSourceSearchDisclosure": "Initial bounded rg across core/tools/config/run-empire-v2 and ConfigLoader returned matching lines, including moving working Matrix lines. No claim about those current candidate changes is made; all replay-contract conclusions use the committed pin.",
+  "failedFilenameGuesses": [
+    "modules/EMASMACrossover.js and modules/BreakRetest.js do not exist at the pin; git show failure was observed and no contents claimed."
+  ],
+  "directoryExposure": "Root/data filename and size discovery exposed runtime, learned-bank and credential-file names. Their contents were not opened. Broad historical discovery also exposed archived review/source-copy paths; no archived findings were read.",
+  "privateDataCustody": "Only the explicitly inventoried candle payloads were read in place; outputs retain identities, counts, time bounds and necessary schema/provenance metadata. No private raw payload/header/account/credential content copied."
+}

@@ -1,0 +1,86 @@
+{
+  "createdUtc": "2026-12-01T22:23:44.881243+00:00",
+  "ref": "b945efe24bd871c379488f3dcc0df92a95c0c8e9",
+  "additionalCompleteRanges": {
+    "foundation/ConfigLoader.js": [
+      [
+        1815,
+        1878
+      ]
+    ],
+    "modules/MADynamicSR.js": [
+      [
+        297,
+        309
+      ]
+    ],
+    "modules/MultiTimeframeAdapter.js": [
+      [
+        210,
+        227
+      ],
+      [
+        268,
+        299
+      ]
+    ],
+    "core/TradingLoop.js": [
+      [
+        1320,
+        1354
+      ]
+    ],
+    "tools/backtest-worker-env.js": [
+      [
+        82,
+        118
+      ],
+      [
+        140,
+        160
+      ]
+    ],
+    "modules/EMATrendRetest.js": [
+      [
+        180,
+        204
+      ]
+    ],
+    "modules/RSI2MeanReversion.js": [
+      [
+        100,
+        119
+      ]
+    ],
+    "modules/TimeSeriesMomentum.js": [
+      [
+        84,
+        100
+      ]
+    ],
+    "modules/PropSafeEMAPullback.js": [
+      [
+        169,
+        188
+      ]
+    ]
+  },
+  "additionalConfigSearches": {
+    "config/settings.json": [
+      "symbols",
+      "mtfTimeframes",
+      "entryTimeframes",
+      "warmupCandles",
+      "backtest-all",
+      "smaSlow",
+      "entryMaPeriod",
+      "srMaPeriod",
+      "slopeLookback"
+    ],
+    "config/internals.json": [
+      "historyPadding"
+    ]
+  },
+  "displayRecovery": "An aggregate follow-up output was truncated within CONFIG-CONTRACT.json. The remaining strategyHistoryInputs and semanticWorkingDifferences were recovered in bounded projections. An initial projection used the wrong optional key workingSemanticDifferences and returned null; the correct saved key semanticWorkingDifferences was then read. No source or input change resulted.",
+  "unchangedOriginalRecords": "All earlier read-attempt records, inventory outputs and source ledger remain unchanged."
+}

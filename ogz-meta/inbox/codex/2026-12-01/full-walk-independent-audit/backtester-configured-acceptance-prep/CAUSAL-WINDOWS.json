@@ -1,0 +1,402 @@
+{
+  "createdUtc": "2026-12-01T22:13:45.236016+00:00",
+  "method": "Count supplied native rows whose implied fixed-duration close is no later than each candidate decision cutoff. Do not use future higher-frame rows as warmup. No aggregation, relabeling, dataset creation, imports or tests.",
+  "maturityLowerBoundBasis": "MADynamicSR requires max(entryMaPeriod=20,srMaPeriod=200)+slopeLookback=5+historyPadding=20 => 225 entry-frame bars. MTF slow SMA requires 50 closed bars, although readiness starts at 30. These are source-backed lower bounds, not exhaustive proof that every feature is mature.",
+  "stockResponses": {
+    "analysis": {
+      "commonOneMinuteCloseStart": "2026-11-20T21:02:00Z",
+      "commonOneMinuteCloseEnd": "2026-11-20T21:16:00Z",
+      "commonMinuteIntervalExists": true,
+      "closedHistoryCountsByCommonMinuteEnd": {
+        "TSLA": {
+          "1m": 57,
+          "5m": 57,
+          "15m": 57,
+          "30m": 56,
+          "1h": 58,
+          "4h": 58,
+          "1d": 59
+        },
+        "NVDA": {
+          "1m": 7,
+          "5m": 45,
+          "15m": 54,
+          "30m": 56,
+          "1h": 58,
+          "4h": 58,
+          "1d": 59
+        },
+        "COIN": {
+          "1m": 56,
+          "5m": 56,
+          "15m": 57,
+          "30m": 58,
+          "1h": 58,
+          "4h": 58,
+          "1d": 59
+        },
+        "MARA": {
+          "1m": 59,
+          "5m": 59,
+          "15m": 59,
+          "30m": 59,
+          "1h": 59,
+          "4h": 58,
+          "1d": 59
+        },
+        "RIOT": {
+          "1m": 60,
+          "5m": 59,
+          "15m": 59,
+          "30m": 59,
+          "1h": 59,
+          "4h": 59,
+          "1d": 59
+        }
+      },
+      "thresholdsUsed": {
+        "1m": 225,
+        "5m": 225,
+        "15m": 225,
+        "30m": 50,
+        "1h": 225,
+        "4h": 225,
+        "1d": 50
+      },
+      "deficientStreams": [
+        {
+          "symbol": "TSLA",
+          "timeframe": "1m",
+          "availableTotal": 60,
+          "requiredForThisAnalysis": 225
+        },
+        {
+          "symbol": "TSLA",
+          "timeframe": "5m",
+          "availableTotal": 60,
+          "requiredForThisAnalysis": 225
+        },
+        {
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "availableTotal": 60,
+          "requiredForThisAnalysis": 225
+        },
+        {
+          "symbol": "TSLA",
+          "timeframe": "1h",
+          "availableTotal": 60,
+          "requiredForThisAnalysis": 225
+        },
+        {
+          "symbol": "TSLA",
+          "timeframe": "4h",
+          "availableTotal": 60,
+          "requiredForThisAnalysis": 225
+        },
+        {
+          "symbol": "NVDA",
+          "timeframe": "1m",
+          "availableTotal": 60,
+          "requiredForThisAnalysis": 225
+        },
+        {
+          "symbol": "NVDA",
+          "timeframe": "5m",
+          "availableTotal": 60,
+          "requiredForThisAnalysis": 225
+        },
+        {
+          "symbol": "NVDA",
+          "timeframe": "15m",
+          "availableTotal": 60,
+          "requiredForThisAnalysis": 225
+        },
+        {
+          "symbol": "NVDA",
+          "timeframe": "1h",
+          "availableTotal": 60,
+          "requiredForThisAnalysis": 225
+        },
+        {
+          "symbol": "NVDA",
+          "timeframe": "4h",
+          "availableTotal": 60,
+          "requiredForThisAnalysis": 225
+        },
+        {
+          "symbol": "COIN",
+          "timeframe": "1m",
+          "availableTotal": 60,
+          "requiredForThisAnalysis": 225
+        },
+        {
+          "symbol": "COIN",
+          "timeframe": "5m",
+          "availableTotal": 60,
+          "requiredForThisAnalysis": 225
+        },
+        {
+          "symbol": "COIN",
+          "timeframe": "15m",
+          "availableTotal": 60,
+          "requiredForThisAnalysis": 225
+        },
+        {
+          "symbol": "COIN",
+          "timeframe": "1h",
+          "availableTotal": 60,
+          "requiredForThisAnalysis": 225
+        },
+        {
+          "symbol": "COIN",
+          "timeframe": "4h",
+          "availableTotal": 60,
+          "requiredForThisAnalysis": 225
+        },
+        {
+          "symbol": "MARA",
+          "timeframe": "1m",
+          "availableTotal": 60,
+          "requiredForThisAnalysis": 225
+        },
+        {
+          "symbol": "MARA",
+          "timeframe": "5m",
+          "availableTotal": 60,
+          "requiredForThisAnalysis": 225
+        },
+        {
+          "symbol": "MARA",
+          "timeframe": "15m",
+          "availableTotal": 60,
+          "requiredForThisAnalysis": 225
+        },
+        {
+          "symbol": "MARA",
+          "timeframe": "1h",
+          "availableTotal": 60,
+          "requiredForThisAnalysis": 225
+        },
+        {
+          "symbol": "MARA",
+          "timeframe": "4h",
+          "availableTotal": 60,
+          "requiredForThisAnalysis": 225
+        },
+        {
+          "symbol": "RIOT",
+          "timeframe": "1m",
+          "availableTotal": 60,
+          "requiredForThisAnalysis": 225
+        },
+        {
+          "symbol": "RIOT",
+          "timeframe": "5m",
+          "availableTotal": 60,
+          "requiredForThisAnalysis": 225
+        },
+        {
+          "symbol": "RIOT",
+          "timeframe": "15m",
+          "availableTotal": 60,
+          "requiredForThisAnalysis": 225
+        },
+        {
+          "symbol": "RIOT",
+          "timeframe": "1h",
+          "availableTotal": 60,
+          "requiredForThisAnalysis": 225
+        },
+        {
+          "symbol": "RIOT",
+          "timeframe": "4h",
+          "availableTotal": 60,
+          "requiredForThisAnalysis": 225
+        }
+      ],
+      "allRequiredHistoriesAvailableAt": null,
+      "matureCommonIntervalStart": null,
+      "matureCommonIntervalEnd": null
+    },
+    "allFramesAtFiftyBars": {
+      "commonOneMinuteCloseStart": "2026-11-20T21:02:00Z",
+      "commonOneMinuteCloseEnd": "2026-11-20T21:16:00Z",
+      "commonMinuteIntervalExists": true,
+      "closedHistoryCountsByCommonMinuteEnd": {
+        "TSLA": {
+          "1m": 57,
+          "5m": 57,
+          "15m": 57,
+          "30m": 56,
+          "1h": 58,
+          "4h": 58,
+          "1d": 59
+        },
+        "NVDA": {
+          "1m": 7,
+          "5m": 45,
+          "15m": 54,
+          "30m": 56,
+          "1h": 58,
+          "4h": 58,
+          "1d": 59
+        },
+        "COIN": {
+          "1m": 56,
+          "5m": 56,
+          "15m": 57,
+          "30m": 58,
+          "1h": 58,
+          "4h": 58,
+          "1d": 59
+        },
+        "MARA": {
+          "1m": 59,
+          "5m": 59,
+          "15m": 59,
+          "30m": 59,
+          "1h": 59,
+          "4h": 58,
+          "1d": 59
+        },
+        "RIOT": {
+          "1m": 60,
+          "5m": 59,
+          "15m": 59,
+          "30m": 59,
+          "1h": 59,
+          "4h": 59,
+          "1d": 59
+        }
+      },
+      "thresholdsUsed": {
+        "1m": 50,
+        "5m": 50,
+        "15m": 50,
+        "30m": 50,
+        "1h": 50,
+        "4h": 50,
+        "1d": 50
+      },
+      "deficientStreams": [],
+      "allRequiredHistoriesAvailableAt": "2026-11-23T13:42:00Z",
+      "matureCommonIntervalStart": null,
+      "matureCommonIntervalEnd": null
+    },
+    "perSymbolMinuteBounds": {
+      "TSLA": [
+        "2026-11-20T20:05:00Z",
+        "2026-11-23T13:46:00Z"
+      ],
+      "NVDA": [
+        "2026-11-20T21:02:00Z",
+        "2026-11-23T13:52:00Z"
+      ],
+      "COIN": [
+        "2026-11-20T20:03:00Z",
+        "2026-11-23T13:24:00Z"
+      ],
+      "MARA": [
+        "2026-11-20T20:00:00Z",
+        "2026-11-23T13:21:00Z"
+      ],
+      "RIOT": [
+        "2026-11-20T20:02:00Z",
+        "2026-11-20T21:16:00Z"
+      ]
+    },
+    "qualification": "Fixed-duration closes follow the delivered replay contract, conditional on the frame named in each raw-response filename. The responses themselves omit feed/frame/capture-completion metadata; this is not an admission or provenance certification."
+  },
+  "krakenResponses": {
+    "kraken-rest-": {
+      "rawResultPairKeys": [
+        "XXBTZUSD"
+      ],
+      "rowsPerFrameConsidered": {
+        "1m": 720,
+        "5m": 720,
+        "15m": 720,
+        "30m": 720,
+        "1h": 720,
+        "4h": 720,
+        "1d": 720
+      },
+      "analysisExcludingLastRawRowPerFrame": {
+        "commonOneMinuteCloseStart": "2026-11-19T04:11:00Z",
+        "commonOneMinuteCloseEnd": "2026-11-19T16:10:00Z",
+        "commonMinuteIntervalExists": true,
+        "closedHistoryCountsByCommonMinuteEnd": {
+          "response-pair:XXBTZUSD": {
+            "1m": 720,
+            "5m": 720,
+            "15m": 720,
+            "30m": 720,
+            "1h": 720,
+            "4h": 720,
+            "1d": 720
+          }
+        },
+        "thresholdsUsed": {
+          "1m": 225,
+          "5m": 225,
+          "15m": 225,
+          "30m": 50,
+          "1h": 225,
+          "4h": 225,
+          "1d": 50
+        },
+        "deficientStreams": [],
+        "allRequiredHistoriesAvailableAt": "2026-11-19T07:55:00Z",
+        "matureCommonIntervalStart": "2026-11-19T07:55:00Z",
+        "matureCommonIntervalEnd": "2026-11-19T16:10:00Z"
+      },
+      "qualification": "Conditional metadata calculation excludes the final raw row per frame without changing files. It does not certify provider completion, identity provenance, raw-wrapper admission, crypto configuration or trade execution. Daily context can be available before the minute window; a daily close inside that short window is not required for causal observation."
+    },
+    "kraken-rest-compare-": {
+      "rawResultPairKeys": [
+        "XXBTZUSD"
+      ],
+      "rowsPerFrameConsidered": {
+        "1m": 720,
+        "5m": 720,
+        "15m": 720,
+        "30m": 720,
+        "1h": 720,
+        "4h": 720,
+        "1d": 720
+      },
+      "analysisExcludingLastRawRowPerFrame": {
+        "commonOneMinuteCloseStart": "2026-11-19T04:16:00Z",
+        "commonOneMinuteCloseEnd": "2026-11-19T16:15:00Z",
+        "commonMinuteIntervalExists": true,
+        "closedHistoryCountsByCommonMinuteEnd": {
+          "response-pair:XXBTZUSD": {
+            "1m": 720,
+            "5m": 720,
+            "15m": 720,
+            "30m": 720,
+            "1h": 720,
+            "4h": 720,
+            "1d": 720
+          }
+        },
+        "thresholdsUsed": {
+          "1m": 225,
+          "5m": 225,
+          "15m": 225,
+          "30m": 50,
+          "1h": 225,
+          "4h": 225,
+          "1d": 50
+        },
+        "deficientStreams": [],
+        "allRequiredHistoriesAvailableAt": "2026-11-19T08:00:00Z",
+        "matureCommonIntervalStart": "2026-11-19T08:00:00Z",
+        "matureCommonIntervalEnd": "2026-11-19T16:15:00Z"
+      },
+      "qualification": "Conditional metadata calculation excludes the final raw row per frame without changing files. It does not certify provider completion, identity provenance, raw-wrapper admission, crypto configuration or trade execution. Daily context can be available before the minute window; a daily close inside that short window is not required for causal observation."
+    }
+  },
+  "inputIdentityBasis": "HISTORICAL-INVENTORY.json; all input hashes rechecked before this arithmetic."
+}

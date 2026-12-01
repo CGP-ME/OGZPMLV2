@@ -1,0 +1,97 @@
+{
+  "atUtc": "2026-12-01T22:28:23.642166+00:00",
+  "basis": "b945efe24bd871c379488f3dcc0df92a95c0c8e9",
+  "freezeSha256": "af9e29666fede11bcda694ca4609454fb2c19163a20af89c245777551bd3b80a",
+  "sourceChecks": [
+    {
+      "path": "config/settings.json",
+      "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+      "matchedPinnedCommit": true
+    },
+    {
+      "path": "config/internals.json",
+      "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "matchedPinnedCommit": true
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "matchedPinnedCommit": true
+    },
+    {
+      "path": "core/ReplayClosedCandleBoundary.js",
+      "sha256": "dae0b940c1f11321326472449cdb78fa2271ea00e8af5dea0e9943d8d292657e",
+      "matchedPinnedCommit": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+      "matchedPinnedCommit": true
+    },
+    {
+      "path": "modules/MultiTimeframeAdapter.js",
+      "sha256": "18fb966ad5e34782e24e7bc86e9b020f5a7cc647f2937ef57ec6c54a00f36e0a",
+      "matchedPinnedCommit": true
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+      "matchedPinnedCommit": true
+    },
+    {
+      "path": "modules/EMATrendRetest.js",
+      "sha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+      "matchedPinnedCommit": true
+    },
+    {
+      "path": "modules/TimeSeriesMomentum.js",
+      "sha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+      "matchedPinnedCommit": true
+    },
+    {
+      "path": "modules/RSI2MeanReversion.js",
+      "sha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+      "matchedPinnedCommit": true
+    },
+    {
+      "path": "modules/MADynamicSR.js",
+      "sha256": "3ffcd8c3eb4b06520f2567848b42bdd9d50cc4d8852bcf0230e8519d354cee1a",
+      "matchedPinnedCommit": true
+    },
+    {
+      "path": "modules/PropSafeEMAPullback.js",
+      "sha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+      "matchedPinnedCommit": true
+    },
+    {
+      "path": "scripts/fetch-stock-data.js",
+      "sha256": "5623f30bdafad8a3f1989b2cd0e8661c9d88f75abdbb50302a86508d501d7f14",
+      "matchedPinnedCommit": true
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "sha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+      "matchedPinnedCommit": true
+    },
+    {
+      "path": "tools/backtest-worker-env.js",
+      "sha256": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+      "matchedPinnedCommit": true
+    }
+  ],
+  "historicalPayloadHashesVerified": 102,
+  "savedStockStreams": 35,
+  "rowsPerSavedStockStream": 60,
+  "independentMinuteCalculation": {
+    "start": "2026-11-20T21:02:00+00:00",
+    "end": "2026-11-20T21:16:00+00:00",
+    "nvdaClosedRowsByEnd": 7,
+    "latestFiftiethMinuteClose": "2026-11-23T13:42:00+00:00"
+  },
+  "scope": "Parent byte verification and independent one-minute history calculation. Inputs read in place; no copied payload, native admission, replay, market/provider authenticity, live feed observation or complete consumer maturity proof.",
+  "csvLineEndingCheck": {
+    "recordedLineEndings": "103 CRLF terminators, preserved byte-for-byte",
+    "initialGitDiffCheck": "Default Git whitespace check reports CR as trailing whitespace on all 103 CSV lines; original evidence is unchanged.",
+    "followup": "One-command core.whitespace adds cr-at-eol to the standard whitespace checks; no repository setting is changed."
+  }
+}
