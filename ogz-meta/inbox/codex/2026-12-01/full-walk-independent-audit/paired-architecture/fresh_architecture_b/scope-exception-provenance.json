@@ -1,0 +1,77 @@
+{
+  "utc": "2026-12-01T06:11:58.201285+00:00",
+  "method": "Read only retained receipt metadata/results. Did not reopen excluded inputs.",
+  "affected_paths": [
+    "backtest/results/7dcf4a74-23fb-4608-b21c-cffabd800938.json",
+    "backtest/results/fe2296d2-a8f1-4bd2-9024-41b6c6eed55d.json",
+    "public/performance/equity_2025-11-08T13-04-33-291Z.json",
+    "public/performance/equity_2025-11-08T14-13-53-873Z.json",
+    "public/performance/equity_2025-11-08T22-33-56-969Z.json",
+    "public/performance/equity_2025-11-08T22-58-52-879Z.json",
+    "public/performance/equity_2025-11-08T23-03-52-879Z.json",
+    "public/performance/equity_2025-11-09T09-43-57-915Z.json",
+    "public/performance/metrics_2025-11-08T13-04-33-291Z.json",
+    "public/performance/metrics_2025-11-08T14-13-53-873Z.json",
+    "public/performance/metrics_2025-11-08T22-33-56-969Z.json",
+    "public/performance/metrics_2025-11-08T22-58-52-879Z.json",
+    "public/performance/metrics_2025-11-08T23-03-52-879Z.json",
+    "public/performance/metrics_2025-11-09T09-43-57-915Z.json",
+    "public/performance/trades_2025-11-08T13-04-33-291Z.json",
+    "public/performance/trades_2025-11-08T14-13-53-873Z.json",
+    "public/performance/trades_2025-11-08T22-33-56-969Z.json",
+    "public/performance/trades_2025-11-08T22-58-52-879Z.json",
+    "public/performance/trades_2025-11-08T23-03-52-879Z.json",
+    "public/performance/trades_2025-11-09T09-43-57-915Z.json"
+  ],
+  "original_operations": [
+    "read_bytes",
+    "sha256",
+    "UTF-8 decode",
+    "line splitting",
+    "lexical require regex",
+    "caller regex scan"
+  ],
+  "retained_artifact_provenance": [
+    {
+      "artifact": "source-inventory.json",
+      "excluded_input_metadata_records": 20,
+      "retained_fields": [
+        "bytes",
+        "coverage",
+        "lines",
+        "path",
+        "sha256"
+      ],
+      "excluded_input_content_records": 0
+    },
+    {
+      "artifact": "caller-searches.json",
+      "excluded_input_metadata_records": 20,
+      "retained_fields": [
+        "path",
+        "sha256",
+        "total_lines"
+      ],
+      "excluded_input_content_records": 0
+    },
+    {
+      "artifact": "expanded-caller-searches.json",
+      "excluded_input_metadata_records": 20,
+      "retained_fields": [
+        "bytes",
+        "coverage",
+        "lines",
+        "path",
+        "sha256"
+      ],
+      "excluded_input_content_records": 0
+    },
+    {
+      "artifact": "lexical-imports.json",
+      "excluded_input_metadata_records": 0,
+      "excluded_input_content_records": 0
+    }
+  ],
+  "data_contents_retained_from_excluded_inputs": false,
+  "note": "Input values, account identifiers and trade-record contents were not retained by these receipts. Filenames/digests/counts remain. Original receipts were not rewritten."
+}

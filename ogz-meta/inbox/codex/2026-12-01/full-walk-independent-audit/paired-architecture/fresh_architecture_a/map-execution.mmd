@@ -1,0 +1,49 @@
+flowchart LR
+  BOT["Empire bot composition"]
+  SESSION["SessionRouter and calendar"]
+  TRANS["TransitionStore"]
+  BROKER["Alpaca and Kraken adapters"]
+  ROUTER["OrderRouter"]
+  CTX["Symbol and frame contexts"]
+  CANDLE["CandleProcessor and CandleStore"]
+  IND["IndicatorEngine and MTF adapter"]
+  LOOP["TradingLoop"]
+  ORCH["StrategyOrchestrator"]
+  STRAT["Sixteen registered strategy implementations"]
+  POLICY["Exit contracts and PolicyBuilder"]
+  EXIT["Exit monitor and ProfitExitPlanner"]
+  EXEC["OrderExecutor"]
+  EVAL["EvalRuleEngine and TtpCutoffEnforcer"]
+  STATE["StateManager"]
+  FEE["FeeModel"]
+  RISK["PnL and drawdown reporting"]
+  JOURNAL["TradeJournalBridge and TradeJournal"]
+  REPLAY["TradeReplayCapture"]
+  TRACE["Trace, decision ledger, audit and notifications"]
+  BOT -->|"E12 construct and start SessionRouter"| SESSION
+  SESSION -->|"E13 persist transition and intent"| TRANS
+  SESSION -->|"E14 REST snapshots and active subscriptions"| BROKER
+  SESSION -->|"E15 force-close bot-owned trades before switching"| EXEC
+  BROKER -->|"E16 native OHLC callback"| CTX
+  CTX -->|"E17 processNewCandle"| CANDLE
+  CANDLE -->|"E18 indicator update and native-frame snapshot"| IND
+  CANDLE -->|"E19 closed candle analysis dispatch"| LOOP
+  LOOP -->|"E20 evaluate strategy candidates"| ORCH
+  ORCH -->|"E21 registered strategy evaluate callbacks"| STRAT
+  STRAT -->|"E22 candidate DTO"| ORCH
+  ORCH -->|"E23 winning strategy contract"| POLICY
+  LOOP -->|"E24 executeTrade with winner receipt"| EXEC
+  POLICY -->|"E25 frozenExitPolicy"| EXEC
+  EXEC -.->|"E26 pre-order entry gate"| EVAL
+  EXEC -->|"E27 reserve, persist intent, apply fill"| STATE
+  EXEC -.->|"E28 live provider submit/read"| ROUTER
+  ROUTER -.->|"E29 owned adapter request"| BROKER
+  EXEC -->|"E30 simulation fee/slippage calculation"| FEE
+  STATE -->|"E31 active trade snapshot and current market"| EXIT
+  EXIT -->|"E32 exit plan execution"| EXEC
+  EXEC -->|"E33 confirmed own-fill result"| RISK
+  EXEC -->|"E34 entry/exit facts"| JOURNAL
+  JOURNAL -->|"E35 entry/exit context capture"| REPLAY
+  BOT -->|"E36 runtime trace/ledger/audit"| TRACE
+  EXEC -.->|"E74 conditional webhook execution bridge"| BROKER
+  EVAL -.->|"E75 conditional cutoff broker reconciliation"| ROUTER

@@ -1,0 +1,550 @@
+{
+  "prepared_at_utc": "2026-12-01T05:42:33.994759+00:00",
+  "head": "08e61038ee7bed1f58b41869e7a8ef4f705af701",
+  "scope": "Parent-only original claim inventory for comparison after both independent submissions freeze. Original headings are attributed claims, including historical overstatements corrected by parent reviews; counts are not distinct confirmed defect counts.",
+  "reports": [
+    {
+      "topic": "decisions",
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/REPORT.md",
+      "sha256": "ff33f98e0fa7e092b23f2a60b8aaff23ddec45dc86ce3d4affc007f7cc184d6d",
+      "parent_review_path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/PARENT-REVIEW.md",
+      "parent_review_sha256": "5473a9b68d3919cdcc047d1f824ee6fa83970b1ee9e3688996dd3ad4753be2ec",
+      "claims": [
+        {
+          "id": "D01",
+          "report_line": 87,
+          "original_heading": "Entry order semantics are lost between strategy and order executor. High priority; observed transport plus source-reachable execution."
+        },
+        {
+          "id": "D02",
+          "report_line": 89,
+          "original_heading": "Ties use registration order, not confluence or upside; no cross-timeframe contest. High priority; observed and source-reachable."
+        },
+        {
+          "id": "D03",
+          "report_line": 91,
+          "original_heading": "Learned trade success is converted into market direction without preserving the trade's direction. High priority; observed."
+        },
+        {
+          "id": "D04",
+          "report_line": 93,
+          "original_heading": "Incompatible feature schemas share one pattern store; learning attribution can belong to a different signal than the winner. High priority; observed vectors plus source-reachable writer."
+        },
+        {
+          "id": "D05",
+          "report_line": 95,
+          "original_heading": "SmartMoneySweep's regular 1m/5m history requirement exceeds the main retained history. High priority; observed."
+        },
+        {
+          "id": "D06",
+          "report_line": 97,
+          "original_heading": "SmartMoneySweep uses the sliding-array index as durable sweep identity. High priority; observed at an explicit detector boundary."
+        },
+        {
+          "id": "D07",
+          "report_line": 99,
+          "original_heading": "Session and opening-window consumers disagree with native time/DST. High priority; observed and source-reachable."
+        },
+        {
+          "id": "D08",
+          "report_line": 101,
+          "original_heading": "BreakRetest counts its first battle candle twice and compares flag breakout against a flag already extended by the current candle. High priority; observed count and source proof."
+        },
+        {
+          "id": "D09",
+          "report_line": 103,
+          "original_heading": "Canonical SuperTrend bands can cross and alternate direction on unchanged prices. High priority; observed input defect."
+        },
+        {
+          "id": "D10",
+          "report_line": 105,
+          "original_heading": "Closed MTF bars have no recency/continuity eligibility rule. Medium-to-high priority; observed inclusion, unmeasured trade effect."
+        },
+        {
+          "id": "D11",
+          "report_line": 107,
+          "original_heading": "One-shot setups are consumed before winner/risk/order acceptance. Medium-to-high priority; source-reachable."
+        },
+        {
+          "id": "D12",
+          "report_line": 109,
+          "original_heading": "NoWick twin fanout conflicts with the correct one-position-per-symbol consumer. High priority; source-reachable on the dirty worktree."
+        },
+        {
+          "id": "D13",
+          "report_line": 111,
+          "original_heading": "The callable MarketRegime strategy cannot recognize its normal producer's directional names. Medium priority; currently disabled."
+        },
+        {
+          "id": "D14",
+          "report_line": 113,
+          "original_heading": "TPO's inner comparison oscillator retains unbounded history even when comparison is disabled. Medium priority; observed growth and source reachability."
+        },
+        {
+          "id": "D15",
+          "report_line": 115,
+          "original_heading": "Learning retention can prefer neutral patterns over promoted ones. Medium priority; observed with a reduced synthetic cap."
+        },
+        {
+          "id": "D16",
+          "report_line": 117,
+          "original_heading": "The main learning outcome is a fill-level gross result with wall-clock dating, not an explicitly defined completed-trade label. Medium-to-high priority; source-reachable conditional cases."
+        },
+        {
+          "id": "D17",
+          "report_line": 119,
+          "original_heading": "Enabled learning/PID labels overstate what reaches entry sizing; the boosted size cap cannot be reached in the current paper profile. Policy/connection gap, medium priority."
+        },
+        {
+          "id": "D18",
+          "report_line": 121,
+          "original_heading": "Decision receipts lose important distinctions before the visible display. Medium priority; source-reachable."
+        },
+        {
+          "id": "D19",
+          "report_line": 123,
+          "original_heading": "Retained IndicatorEngine pivot indices stop advancing at its candle cap. Medium priority for structure and exit context; observed with smaller retention."
+        },
+        {
+          "id": "D20",
+          "report_line": 125,
+          "original_heading": "The alternate optimized EMA/MACD path has reversed chronology and shared cross-input MACD history. Medium priority, alternate/fallback reachability."
+        },
+        {
+          "id": "D21",
+          "report_line": 127,
+          "original_heading": "TRAI opinion receipts have separate score/unit and persistence mismatches. Medium priority for records; no current entry authority."
+        },
+        {
+          "id": "D22",
+          "report_line": 129,
+          "original_heading": "Persistent unfilled broker entry orders are absent from the global position-count gate after submission returns. Medium-to-high priority for the callable native broker route; source-only, inactive in the inspected paper profile."
+        },
+        {
+          "id": "D23",
+          "report_line": 131,
+          "original_heading": "The optional learned-pattern fast path reads fields its statistics producer does not return. Medium priority; dormant callable branch, source-only."
+        }
+      ]
+    },
+    {
+      "topic": "sizing",
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/REPORT.md",
+      "sha256": "67f7897aa6d8a9084e75b05f33ba727f8be9131faa61a3111c5a6ba2984b3484",
+      "parent_review_path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/PARENT-REVIEW.md",
+      "parent_review_sha256": "cc48a3dfb01e2c82b7fb99ad3859a4999c2bd51ceffb1c0ba4311acf8dcb7333",
+      "claims": [
+        {
+          "id": "S01",
+          "report_line": 61,
+          "original_heading": "A lower per-order ceiling masks the configured boosted range (current paper/backtest and retained live; policy significance depends on the approved boost-selection rule)."
+        },
+        {
+          "id": "S02",
+          "report_line": 65,
+          "original_heading": "ORB LIMIT intent is discarded (high; current paper/backtest, retained broker/webhook)."
+        },
+        {
+          "id": "S03",
+          "report_line": 69,
+          "original_heading": "Production stock guards leak into its crypto session (high; current production profile in paper mode)."
+        },
+        {
+          "id": "S04",
+          "report_line": 73,
+          "original_heading": "Volume fallback can use an arbitrarily old positive-volume candle (medium; current production guard)."
+        },
+        {
+          "id": "S05",
+          "report_line": 75,
+          "original_heading": "Sizing equity substitutes another asset’s price and accepts stale marks (high if triggered; observed method defect with a traced recovery/data-failure boundary)."
+        },
+        {
+          "id": "S06",
+          "report_line": 81,
+          "original_heading": "Durable pending entries consume dollars but disappear from the maximum-position count (medium/high; retained normal broker route)."
+        },
+        {
+          "id": "S07",
+          "report_line": 85,
+          "original_heading": "Broker fee evidence is retained but not applied to capital (high; retained normal broker route)."
+        },
+        {
+          "id": "S08",
+          "report_line": 89,
+          "original_heading": "A webhook acknowledgment creates a local position without fill evidence (high; retained webhook route)."
+        },
+        {
+          "id": "S09",
+          "report_line": 93,
+          "original_heading": "An ambiguous webhook transport failure releases ownership and permits another submission (high; retained webhook route)."
+        },
+        {
+          "id": "S10",
+          "report_line": 97,
+          "original_heading": "Kraken `SELL_SHORT` is constructed as an unleveraged spot sell (high; retained normal Kraken route)."
+        },
+        {
+          "id": "S11",
+          "report_line": 101,
+          "original_heading": "Market fill notional can exceed the entry caps without an exposure response (high; retained normal broker route)."
+        },
+        {
+          "id": "S12",
+          "report_line": 105,
+          "original_heading": "Kraken quantity minimum is enforced, but minimum cost and limit-price precision are not (medium; retained Kraken route; paper parity limitation)."
+        },
+        {
+          "id": "S13",
+          "report_line": 109,
+          "original_heading": "Volume allowances are consumed by orders that never execute (medium; retained rejection path)."
+        }
+      ]
+    },
+    {
+      "topic": "accounting",
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/REPORT.md",
+      "sha256": "c7223db59d89d3244e18724a55cc273e42434eba5819b1652f4653ce806f37f3",
+      "parent_review_path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/PARENT-REVIEW.md",
+      "parent_review_sha256": "51f0f34ae1fc09814cfda2a33ea75055b87e8347b8f11ad6a71955e0df118fa7",
+      "claims": [
+        {
+          "id": "AC01",
+          "report_line": 74,
+          "original_heading": "Completed-trade facts contain only the last exit slice"
+        },
+        {
+          "id": "AC02",
+          "report_line": 88,
+          "original_heading": "Historical execution time becomes wall-clock confirmation in final state"
+        },
+        {
+          "id": "AC03",
+          "report_line": 98,
+          "original_heading": "Terminal canceled partial strands a profit tier; later cancellation changes retry target"
+        },
+        {
+          "id": "AC04",
+          "report_line": 110,
+          "original_heading": "State execution and downstream delivery are not one recoverable event"
+        },
+        {
+          "id": "AC05",
+          "report_line": 124,
+          "original_heading": "Backtest window-end closure changes state but is omitted from trade totals"
+        },
+        {
+          "id": "AC06",
+          "report_line": 134,
+          "original_heading": "Minimum entry fee is charged again for each recorded exit slice"
+        },
+        {
+          "id": "AC07",
+          "report_line": 146,
+          "original_heading": "Percentage exit fees use wrong notional in alternate close/report paths"
+        },
+        {
+          "id": "AC08",
+          "report_line": 156,
+          "original_heading": "Broker-supplied fees remain metadata; books charge configured estimate"
+        },
+        {
+          "id": "AC09",
+          "report_line": 168,
+          "original_heading": "Learning treats gross-percentage exit legs as separate trade outcomes"
+        },
+        {
+          "id": "AC10",
+          "report_line": 178,
+          "original_heading": "Canonical learning-off does not stop exit-outcome writes"
+        },
+        {
+          "id": "AC11",
+          "report_line": 186,
+          "original_heading": "Analytics and display disagree about trade count and P&L units"
+        },
+        {
+          "id": "AC12",
+          "report_line": 198,
+          "original_heading": "Webhook acknowledgement becomes entry execution; ambiguous receipt loses ownership"
+        },
+        {
+          "id": "AC13",
+          "report_line": 208,
+          "original_heading": "Conditional Kraken short sends an ordinary spot sell"
+        },
+        {
+          "id": "AC14",
+          "report_line": 218,
+          "original_heading": "Paper TTP cutoff requires real-broker corroboration of simulated exposure"
+        },
+        {
+          "id": "AC15",
+          "report_line": 228,
+          "original_heading": "Unexpected-crash flattening has no demonstrated surviving owner"
+        },
+        {
+          "id": "AC16",
+          "report_line": 240,
+          "original_heading": "Disabled public-proof projection loses scope, net result and partial truth"
+        },
+        {
+          "id": "AC17",
+          "report_line": 250,
+          "original_heading": "Public All Accounts curve sums only exact timestamp matches"
+        }
+      ]
+    },
+    {
+      "topic": "exits",
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/REPORT.md",
+      "sha256": "7a051277f064a494fd7cf37b82dbd5fa059e6b0fbf6870e84bfeb82b8719ff23",
+      "parent_review_path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/PARENT-REVIEW.md",
+      "parent_review_sha256": "2ad3d5b3600fead12f4f4e769fd28c26bd559d247cbaf5ac6dc76cb03fa8fbfe",
+      "claims": [
+        {
+          "id": "EX01",
+          "report_line": 51,
+          "original_heading": "Rendered legacy close-half / close-all buttons have no matching execution command"
+        },
+        {
+          "id": "EX02",
+          "report_line": 63,
+          "original_heading": "regime_change invalidation is configured but its required fields are not produced"
+        },
+        {
+          "id": "EX03",
+          "report_line": 77,
+          "original_heading": "closedTrades and whole-trade outcome record only the final fill's gross result"
+        },
+        {
+          "id": "EX04",
+          "report_line": 91,
+          "original_heading": "A terminal partial cancellation changes feature behavior according to observation timing"
+        },
+        {
+          "id": "EX05",
+          "report_line": 105,
+          "original_heading": "Cutoff orphan liquidation resubmits without a durable terminal order owner"
+        },
+        {
+          "id": "EX06",
+          "report_line": 119,
+          "original_heading": "Webhook flatness is “verified” using a different execution venue/account surface"
+        },
+        {
+          "id": "EX07",
+          "report_line": 133,
+          "original_heading": "Webhook fill extraction discards actual fill price and completion records the quote"
+        },
+        {
+          "id": "EX08",
+          "report_line": 147,
+          "original_heading": "Managed trailing / break-even ratchets are mutated without committing their state"
+        },
+        {
+          "id": "EX09",
+          "report_line": 161,
+          "original_heading": "Unexpected process failure has no confirmed owned-exposure flatten handoff in the configured recovery path"
+        }
+      ]
+    },
+    {
+      "topic": "learning",
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/learning/REPORT.md",
+      "sha256": "6026dd3fcc386eb3429e2f0d4200b11685dc8dac21119f6ca430df15f7c88da8",
+      "parent_review_path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/learning/PARENT-REVIEW.md",
+      "parent_review_sha256": "861d282bb684f685bd151a24d81e6be90efc31bc729b16f957be11152ff8f0cb",
+      "claims": [
+        {
+          "id": "L1",
+          "report_line": 58,
+          "original_heading": "incompatible features and outcome directions can control an entry"
+        },
+        {
+          "id": "L2",
+          "report_line": 68,
+          "original_heading": "the primary learning label is a close event's gross percentage, not a unique final net outcome"
+        },
+        {
+          "id": "L3",
+          "report_line": 78,
+          "original_heading": "backtest non-consumption and the learning switch are not enforced at the memory boundary"
+        },
+        {
+          "id": "L4",
+          "report_line": 102,
+          "original_heading": "record scope is checked for internal consistency, but not authorized against the open bank"
+        },
+        {
+          "id": "L5",
+          "report_line": 108,
+          "original_heading": "persistence accepts invalid record bodies and eviction can prefer neutral over promoted"
+        },
+        {
+          "id": "L6",
+          "report_line": 118,
+          "original_heading": "harvested report packs do not satisfy their consumer's matching contract"
+        },
+        {
+          "id": "L7",
+          "report_line": 126,
+          "original_heading": "harvest/promotion statistics do not establish independent positive-expectancy evidence"
+        },
+        {
+          "id": "L8",
+          "report_line": 148,
+          "original_heading": "settings and public metrics need to describe the implemented behavior truthfully"
+        }
+      ]
+    },
+    {
+      "topic": "reconciliation",
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation/REPORT.md",
+      "sha256": "dd2d9eee09874aece06b053cfa7489e88855c61947e30e53a4fa75e6cfb86622",
+      "parent_review_path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation/PARENT-REVIEW.md",
+      "parent_review_sha256": "c4caef18ae5d43dbd0bad0360d08233b1831901774797fce9999ef94bc48f07f",
+      "claims": [
+        {
+          "id": "R01",
+          "report_line": 52,
+          "original_heading": "Unexpected crash has no surviving, authorized flatten owner"
+        },
+        {
+          "id": "R02",
+          "report_line": 64,
+          "original_heading": "Startup can block before its own pending-order and exit recovery runs"
+        },
+        {
+          "id": "R03",
+          "report_line": 78,
+          "original_heading": "Prior live order completion can enter a paper runtime; later exits select simulation from current mode"
+        },
+        {
+          "id": "R04",
+          "report_line": 90,
+          "original_heading": "Paper cutoff compares simulated positions with the broker book and can retain an uncleared quarantine"
+        },
+        {
+          "id": "R05",
+          "report_line": 100,
+          "original_heading": "Conditional broker cutoff can cancel and liquidate unrelated account exposure outside the durable executor"
+        },
+        {
+          "id": "R06",
+          "report_line": 112,
+          "original_heading": "Incomplete or malformed broker truth can be reported as an empty/flat book"
+        },
+        {
+          "id": "R07",
+          "report_line": 122,
+          "original_heading": "Session wind-down does not start flattening at fifteen minutes"
+        },
+        {
+          "id": "R08",
+          "report_line": 132,
+          "original_heading": "Protective close routes disagree about price freshness"
+        },
+        {
+          "id": "R09",
+          "report_line": 142,
+          "original_heading": "The specified 50% daily-loss entry halt has no located producer"
+        },
+        {
+          "id": "R10",
+          "report_line": 152,
+          "original_heading": "Pause/resume and legacy kill controls do not form a working end-to-end control path"
+        },
+        {
+          "id": "R11",
+          "report_line": 164,
+          "original_heading": "Displayed mode, health and recovery do not faithfully represent all holds or exposure"
+        },
+        {
+          "id": "R12",
+          "report_line": 176,
+          "original_heading": "Broker-truth failure events and report-only reconciliation do not constitute an owned-exposure recovery service"
+        }
+      ]
+    },
+    {
+      "topic": "trai",
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/REPORT.md",
+      "sha256": "a4f04b9dd96df7aae0cac07d4d4d5bd490cde3e6064d67f429a7db1c336a906e",
+      "parent_review_path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/PARENT-REVIEW.md",
+      "parent_review_sha256": "35a0cfdce4d903fd9e9e8d79836d724bf85bf319135b009f48689673022e7e24",
+      "claims": [
+        {
+          "id": "T01",
+          "report_line": 50,
+          "original_heading": "Authenticated bot chat fails before reaching the core"
+        },
+        {
+          "id": "T02",
+          "report_line": 56,
+          "original_heading": "TRAI HTTP routes lack the application access checks used by other dashboard routes"
+        },
+        {
+          "id": "T03",
+          "report_line": 62,
+          "original_heading": "Resource limits and provider completion are weaker than their displayed contracts"
+        },
+        {
+          "id": "T04",
+          "report_line": 70,
+          "original_heading": "Market explanations can be built from fabricated, stale or unrelated context"
+        },
+        {
+          "id": "T05",
+          "report_line": 78,
+          "original_heading": "External/model strings reach raw dashboard HTML"
+        },
+        {
+          "id": "T06",
+          "report_line": 84,
+          "original_heading": "Backtest reads are not disabled by write/learning flags"
+        },
+        {
+          "id": "T07",
+          "report_line": 90,
+          "original_heading": "Feature vectors have multiple incompatible meanings without a schema identity"
+        },
+        {
+          "id": "T08",
+          "report_line": 96,
+          "original_heading": "The current harvester's packs do not match the consumer's dimension contract"
+        },
+        {
+          "id": "T09",
+          "report_line": 102,
+          "original_heading": "Outcome attribution, logs and summary readers are disconnected"
+        },
+        {
+          "id": "T10",
+          "report_line": 110,
+          "original_heading": "Failure recovery and configuration updates can leave stale or misleading service state"
+        },
+        {
+          "id": "T11",
+          "report_line": 118,
+          "original_heading": "Explanation and status outputs overstate what was actually known"
+        },
+        {
+          "id": "T12",
+          "report_line": 128,
+          "original_heading": "Core retrieval/learning does not provide the claimed scoped knowledge"
+        },
+        {
+          "id": "T13",
+          "report_line": 136,
+          "original_heading": "Tool and alternate-service capabilities exist without active application wiring"
+        },
+        {
+          "id": "T14",
+          "report_line": 152,
+          "original_heading": "Standalone ingestion and package export have privacy boundaries that need separate acceptance"
+        }
+      ]
+    }
+  ]
+}

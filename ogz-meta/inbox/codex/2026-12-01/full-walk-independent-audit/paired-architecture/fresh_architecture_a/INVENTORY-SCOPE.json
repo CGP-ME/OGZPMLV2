@@ -1,0 +1,275 @@
+{
+  "created_at": "2026-12-01T06:25:05.865932+00:00",
+  "source": "source-inventory.json",
+  "derivation": "Filtered existing retained inventory records only; affected paths were not reopened.",
+  "retained_fields": [
+    "path",
+    "bytes",
+    "lines",
+    "sha256",
+    "kind"
+  ],
+  "interpretation": "Bytes had been accessed for hash and line-count metadata. Content was not displayed or interpreted; no source-read credit.",
+  "affected_count": 37,
+  "affected_entries": [
+    {
+      "path": "public/_ds/ogzprime-design-system-802711b8-5fec-4a65-9ea6-0c4f5160d99c/_adherence.oxlintrc.json",
+      "bytes": 14113,
+      "lines": 439,
+      "sha256": "1306fa514d32a27aefc3ce6153a2bfa668f5e9c32151d137f3694b5291d414a5",
+      "kind": "inventory_only"
+    },
+    {
+      "path": "public/_ds/ogzprime-design-system-802711b8-5fec-4a65-9ea6-0c4f5160d99c/_ds_bundle.js",
+      "bytes": 1006043,
+      "lines": 27256,
+      "sha256": "d5ff8be603ad482d08f093dc5deec49e15d2fb5b8eb68850b9a3df2f34019ce0",
+      "kind": "inventory_only"
+    },
+    {
+      "path": "public/_ds/ogzprime-design-system-802711b8-5fec-4a65-9ea6-0c4f5160d99c/_ds_manifest.json",
+      "bytes": 19466,
+      "lines": 1,
+      "sha256": "f174ee304cae81b93f2576b14eeddaab9cca2079959e69230a449a85e871693f",
+      "kind": "inventory_only"
+    },
+    {
+      "path": "public/_ds/ogzprime-design-system-802711b8-5fec-4a65-9ea6-0c4f5160d99c/styles.css",
+      "bytes": 527,
+      "lines": 11,
+      "sha256": "bb8e4431baef5aad3eb7f43ce2ec0bb6b4a75ad340d6c1abe77e1d07041e4b60",
+      "kind": "inventory_only"
+    },
+    {
+      "path": "public/_ds/ogzprime-design-system-802711b8-5fec-4a65-9ea6-0c4f5160d99c/tokens/colors.css",
+      "bytes": 4564,
+      "lines": 86,
+      "sha256": "9125b100469e909279391781a7b1e0ffc3b2441991e67c296deaba4ebf363a0b",
+      "kind": "inventory_only"
+    },
+    {
+      "path": "public/_ds/ogzprime-design-system-802711b8-5fec-4a65-9ea6-0c4f5160d99c/tokens/effects.css",
+      "bytes": 3457,
+      "lines": 78,
+      "sha256": "995da4cb8795aa1d5c80ded5f19f39d5272f3844429230d86accf476e06387de",
+      "kind": "inventory_only"
+    },
+    {
+      "path": "public/_ds/ogzprime-design-system-802711b8-5fec-4a65-9ea6-0c4f5160d99c/tokens/fonts.css",
+      "bytes": 855,
+      "lines": 12,
+      "sha256": "d42c2475ae32d7bbe080a11edf59002872a22ef7e41131b865a4ab7560b438c3",
+      "kind": "inventory_only"
+    },
+    {
+      "path": "public/_ds/ogzprime-design-system-802711b8-5fec-4a65-9ea6-0c4f5160d99c/tokens/spacing.css",
+      "bytes": 1691,
+      "lines": 40,
+      "sha256": "fb53ad01f6ac1764bf456e09d1ae9ab001773d7634495ba7919c60e80b610cf6",
+      "kind": "inventory_only"
+    },
+    {
+      "path": "public/_ds/ogzprime-design-system-802711b8-5fec-4a65-9ea6-0c4f5160d99c/tokens/typography.css",
+      "bytes": 2586,
+      "lines": 56,
+      "sha256": "f589718dc28bf5c2df306708ee6cf93a994c060e5bb19ce54e0b71875bffcf58",
+      "kind": "inventory_only"
+    },
+    {
+      "path": "public/performance/equity_2025-11-08T13-04-33-291Z.json",
+      "bytes": 284,
+      "lines": 1,
+      "sha256": "bd03953fb6229e270a4efbd5c686c8696aba1c2255d99781b62bf8fa99ef35d0",
+      "kind": "inventory_only"
+    },
+    {
+      "path": "public/performance/equity_2025-11-08T14-13-53-873Z.json",
+      "bytes": 282,
+      "lines": 1,
+      "sha256": "5758c085814060f7a1856def8687c3bd61bf6530421482b70251cbdc89440fb9",
+      "kind": "inventory_only"
+    },
+    {
+      "path": "public/performance/equity_2025-11-08T22-33-56-969Z.json",
+      "bytes": 275,
+      "lines": 1,
+      "sha256": "1677f8cd52608d6170ce7decc84f6ec5e20fd4707ce187a97322583097a73d84",
+      "kind": "inventory_only"
+    },
+    {
+      "path": "public/performance/equity_2025-11-08T22-58-52-879Z.json",
+      "bytes": 290,
+      "lines": 1,
+      "sha256": "fb83d4a425251e6eb2b15bb90e2151d382f2e0e6ab51fbc43b2452103777632f",
+      "kind": "inventory_only"
+    },
+    {
+      "path": "public/performance/equity_2025-11-08T23-03-52-879Z.json",
+      "bytes": 587,
+      "lines": 1,
+      "sha256": "ea9df57a6b08eb67dea30959d3e05e9c8274b82febe54a6ea1e7402a9536632f",
+      "kind": "inventory_only"
+    },
+    {
+      "path": "public/performance/equity_2025-11-09T09-43-57-915Z.json",
+      "bytes": 279,
+      "lines": 1,
+      "sha256": "12ed84fb3800f636aade1968298e3b755191173f924c755646e74c2386c0fb97",
+      "kind": "inventory_only"
+    },
+    {
+      "path": "public/performance/metrics_2025-11-08T13-04-33-291Z.json",
+      "bytes": 217,
+      "lines": 1,
+      "sha256": "3a396fb8bebea2902e22c6494d58edc8e235f90f3f02af548ecadac8e39587d9",
+      "kind": "inventory_only"
+    },
+    {
+      "path": "public/performance/metrics_2025-11-08T14-13-53-873Z.json",
+      "bytes": 217,
+      "lines": 1,
+      "sha256": "10f57ac780a5775df280a4f991e1e8a27f31e3a0e01cf26267a19fd5092e6de6",
+      "kind": "inventory_only"
+    },
+    {
+      "path": "public/performance/metrics_2025-11-08T22-33-56-969Z.json",
+      "bytes": 218,
+      "lines": 1,
+      "sha256": "1ded2d5f76609ba5ae73db369696b9499cf9f3956ff97aeb9f36f4aad032f418",
+      "kind": "inventory_only"
+    },
+    {
+      "path": "public/performance/metrics_2025-11-08T22-58-52-879Z.json",
+      "bytes": 217,
+      "lines": 1,
+      "sha256": "f63f96ff2e1af0bd6781bd0481fa78e14841c6ee7abbaecdea430dc4b9af246e",
+      "kind": "inventory_only"
+    },
+    {
+      "path": "public/performance/metrics_2025-11-08T23-03-52-879Z.json",
+      "bytes": 218,
+      "lines": 1,
+      "sha256": "fcb05a61050c131ad95e46f179564607439964b404faad407a26e6e145fe542a",
+      "kind": "inventory_only"
+    },
+    {
+      "path": "public/performance/metrics_2025-11-09T09-43-57-915Z.json",
+      "bytes": 216,
+      "lines": 1,
+      "sha256": "6f9c9ec6b9f5c1671c010e104c76470cedef1baf50afb6d8089fd50aa1e0aa7c",
+      "kind": "inventory_only"
+    },
+    {
+      "path": "public/performance/trades_2025-11-08T13-04-33-291Z.json",
+      "bytes": 1639,
+      "lines": 1,
+      "sha256": "d4efc3af935897bc64971eea937ce19b7c322e6cbd10e9a3052b2d9d6540ffd5",
+      "kind": "inventory_only"
+    },
+    {
+      "path": "public/performance/trades_2025-11-08T14-13-53-873Z.json",
+      "bytes": 1624,
+      "lines": 1,
+      "sha256": "548f98b74e21c5b6cfc0c63a20ccd7fbfb6d0bb1ffbcf8ebe11b90ad0bdd242f",
+      "kind": "inventory_only"
+    },
+    {
+      "path": "public/performance/trades_2025-11-08T22-33-56-969Z.json",
+      "bytes": 1611,
+      "lines": 1,
+      "sha256": "3eff2da4cbc7d2f61a53b9d78c7030957aec9cf4a41d181074ff51655903aef3",
+      "kind": "inventory_only"
+    },
+    {
+      "path": "public/performance/trades_2025-11-08T22-58-52-879Z.json",
+      "bytes": 1664,
+      "lines": 1,
+      "sha256": "3b17110dcbe595220a3a90c8ed4ddeaf2b63da6e38c715c014c45bcc1c7d7fdd",
+      "kind": "inventory_only"
+    },
+    {
+      "path": "public/performance/trades_2025-11-08T23-03-52-879Z.json",
+      "bytes": 3334,
+      "lines": 1,
+      "sha256": "7cbe34062f4d55265e8bc5dd08ccfc4e9715237aedd00ebd66e305414e7307bf",
+      "kind": "inventory_only"
+    },
+    {
+      "path": "public/performance/trades_2025-11-09T09-43-57-915Z.json",
+      "bytes": 1629,
+      "lines": 1,
+      "sha256": "5588b5ee22eb4d1ac54b5bc46be2a49113fa3e86f6b709cbebd3555514547876",
+      "kind": "inventory_only"
+    },
+    {
+      "path": "public/restore-reference/dashboard-upgrade-ADDITIONS.html",
+      "bytes": 27138,
+      "lines": 873,
+      "sha256": "f36e5dac16298b4f6a99c82486fd7d8a3a6682f8a7bc92c9690861269ec7f87b",
+      "kind": "inventory_only"
+    },
+    {
+      "path": "public/restore-reference/index-BLENDED-DRAFT.html",
+      "bytes": 16013,
+      "lines": 354,
+      "sha256": "1f374cae50362e40c717ff8d576638a9074679d3267fc7c47217d52b8e1a478d",
+      "kind": "inventory_only"
+    },
+    {
+      "path": "public/restore-reference/index-CURRENT.html",
+      "bytes": 12783,
+      "lines": 310,
+      "sha256": "1192b8cb829ccbabecf329a9b61d8f8f4586f2efb6076928239a39f4d591e130",
+      "kind": "inventory_only"
+    },
+    {
+      "path": "public/restore-reference/index-ORIGINAL.html",
+      "bytes": 13271,
+      "lines": 316,
+      "sha256": "560b8481ef3945042a9383e4dcfaa86d3b9cf52eab993b4aa77707cc5fcf2e1d",
+      "kind": "inventory_only"
+    },
+    {
+      "path": "public/restore-reference/manifest.json",
+      "bytes": 1097,
+      "lines": 46,
+      "sha256": "7b739128c6b505b1eca9d888d978c3c08fc99d8e9f075abcecfeb634137a55c8",
+      "kind": "inventory_only"
+    },
+    {
+      "path": "public/restore-reference/service-worker.js",
+      "bytes": 4718,
+      "lines": 162,
+      "sha256": "fbf997da0c9fd5cd9d4bbb6b4eb74857dc956b0b2dec7ff52790f21a126fca08",
+      "kind": "inventory_only"
+    },
+    {
+      "path": "public/restore-reference/unified-dashboard-CURRENT-FOR-GROK.html",
+      "bytes": 154381,
+      "lines": 4290,
+      "sha256": "eaa65f7b8e958516c8fac1d63246fe98af1e3106a81957e18dd12dc98998aa73",
+      "kind": "inventory_only"
+    },
+    {
+      "path": "public/restore-reference/why-ogzp-BLENDED-DRAFT.html",
+      "bytes": 12718,
+      "lines": 410,
+      "sha256": "5cbe146dc820fe703c8a9409083454997988ca1b255aab6f06702c0bfb0a13fa",
+      "kind": "inventory_only"
+    },
+    {
+      "path": "public/restore-reference/why-ogzp-CURRENT.html",
+      "bytes": 12510,
+      "lines": 405,
+      "sha256": "cc42b6b95a9d1c39e1cd27c739d2b01514e8c1d6ca926c823041217aaaa6d071",
+      "kind": "inventory_only"
+    },
+    {
+      "path": "public/restore-reference/why-ogzp-ORIGINAL.html",
+      "bytes": 12232,
+      "lines": 405,
+      "sha256": "e67c12357cdac0731e98cd6e2355beeec59453dd77be7b3f30917e166a00544c",
+      "kind": "inventory_only"
+    }
+  ]
+}

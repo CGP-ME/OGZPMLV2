@@ -1,0 +1,3 @@
+📊 TRAI Pattern Pack loaded: 1 patterns, 0 anti-patterns
+   Source: synthetic-fixture | Generated: 2026-12-01T05:54:24.555Z
+EXPERIMENT_RESULT {"experiment":"harvest-consumer-v1","producerDimensions":{"strategy":"RSI2MeanReversion","session":"morning","dayOfWeek":"Tue","holdBucket":"scalp","confidenceTier":"high","exitType":"take_profit"},"consumerDimensions":{"direction":"buy","session":"morning","dayOfWeek":"Tue","confTier":"high","holdBucket":"scalp","priceBucket":"low"},"result":{"confidenceMultiplier":1,"matchedPatterns":[],"matchedAntiPatterns":[],"patternBoost":1,"patternPenalty":1,"recommendation":"neutral","adjustedConfidence":80},"mockedProductionMethods":[],"scope":"actual pack builder/load/evaluate; synthetic aggregate; no runner, broker or model"}

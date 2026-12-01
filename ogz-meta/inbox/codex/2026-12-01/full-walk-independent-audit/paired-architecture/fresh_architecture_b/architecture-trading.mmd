@@ -1,0 +1,67 @@
+flowchart LR
+  bot["Trading runner and singleton owner"]
+  autoload["Module auto-loader"]
+  session["SessionRouter and native-feed recovery"]
+  transition["TransitionStore"]
+  alpaca["Alpaca adapter"]
+  kraken["Kraken wrapper and native adapter"]
+  providers["Broker REST and WebSocket services"]
+  ingress["CandleProcessor and closed-bar boundary"]
+  candles["CandleStore and symbol/timeframe contexts"]
+  indicators["IndicatorEngine and native MTF adapter"]
+  loop["TradingLoop"]
+  strategies["Native strategy modules"]
+  orchestrator["StrategyOrchestrator"]
+  executor["OrderExecutor"]
+  router["OrderRouter"]
+  simulation["Paper/backtest execution simulation"]
+  state["StateManager"]
+  policy["ExitContractManager, PolicyBuilder and ProfitExitPlanner"]
+  fees["FeeModel"]
+  ttp["TtpCutoffEnforcer and evaluation gates"]
+  journalbridge["TradeJournalBridge"]
+  journal["TradeJournal / JournalReport"]
+  replay["TradeReplayCapture"]
+  telemetry["TraceSpine and DecisionLedgerLogger"]
+  performance["RiskManager, PnLTracker, PerformanceAnalyzer"]
+  backtestrunner["BacktestRunner"]
+  recorder["BacktestRecorder and report artifacts"]
+  bot -->|"E008 loadAll"| autoload
+  bot -->|"E009 construct and start router"| session
+  session -->|"E010 record events / readStatus"| transition
+  session -->|"E011 connect, REST snapshot, native subscribe"| alpaca
+  session -->|"E012 connect / subscribe configured crypto frames"| kraken
+  alpaca -.->|"E013 native stock bars/account/order requests"| providers
+  kraken -.->|"E014 native crypto OHLC and order calls"| providers
+  alpaca -->|"E016 native closed/revision OHLC callback"| ingress
+  kraken -->|"E017 OHLC callback and REST backfill"| ingress
+  ingress -->|"E018 store/update and per-frame context"| candles
+  candles -->|"E019 context engines / native decision snapshot"| indicators
+  ingress -->|"E020 runTradingCycle and queued analysis"| loop
+  loop -->|"E021 evaluate scoped strategies"| orchestrator
+  strategies -->|"E022 evaluate result and exit contract hints"| orchestrator
+  indicators -->|"E023 native MTF score and strategy inputs"| orchestrator
+  orchestrator -->|"E024 winner, confidence, sizing multiplier, exitContract"| loop
+  loop -->|"E025 executeTrade"| executor
+  executor -->|"E026 same-asset guard and pending reservations"| state
+  executor -->|"E028 freeze exit policy at entry"| policy
+  state -->|"E029 trade snapshot for exit checks"| policy
+  policy -->|"E030 exit plan / reserved intent"| executor
+  executor -->|"E031 paper/backtest execution route"| simulation
+  executor -.->|"E032 broker execution and durable intent"| router
+  router -.->|"E033 adapter.placeBuyOrder/placeSellOrder"| providers
+  simulation -->|"E034 common execution completion"| state
+  fees -->|"E035 fee estimate and fee receipt"| executor
+  executor -->|"E036 completed entry/exit execution facts"| journalbridge
+  journalbridge -->|"E037 recordEntryFill / recordExit"| journal
+  journalbridge -->|"E038 capture entry / final exit / post-exit candle"| replay
+  executor -->|"E039 confirmed trade outcome"| performance
+  loop -->|"E040 decision and trace events"| telemetry
+  session -->|"E041 flatten affected source trade"| executor
+  ttp -.->|"E042 cutoff quarantine and scoped halt"| state
+  bot -.->|"E055 loadHistoricalDataAndBacktest context"| backtestrunner
+  executor -.->|"E057 record executed closed trade"| recorder
+  classDef external fill:#e8eef8,stroke:#446688
+  classDef inactive fill:#eeeeee,stroke:#777777
+  classDef broken fill:#ffe4df,stroke:#b54332
+  class providers external

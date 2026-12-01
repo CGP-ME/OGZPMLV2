@@ -1,0 +1,2 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[UnifiedPatternMemory] No primary or backup pattern bank found; initializing empty bank at /opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-architecture/fresh_architecture_a/fixtures/generated-bank-read-v1/unified-patterns.backtest.TSLA.json

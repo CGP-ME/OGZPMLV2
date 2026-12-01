@@ -1,0 +1,23 @@
+flowchart LR
+  LOAD["ConfigLoader roles and receipts"]
+  BOT["Empire bot composition"]
+  CANDLE["CandleProcessor and CandleStore"]
+  LOOP["TradingLoop"]
+  EXEC["OrderExecutor"]
+  STATE["StateManager"]
+  BT["BacktestRunner"]
+  DESC["Backtest CLI and descriptors"]
+  REC["BacktestRecorder and output paths"]
+  CC["Command Center"]
+  HARVEST["Pattern pack harvester"]
+  ALTBT["Standalone backtest API"]
+  DESC -->|"E59 typed backtest run descriptor"| LOAD
+  DESC -->|"E60 spawn same runner"| BOT
+  BOT -->|"E61 file-backed backtest route"| BT
+  BT -->|"E62 feed actual production processor"| CANDLE
+  BT -->|"E63 invoke actual production analysis"| LOOP
+  EXEC -->|"E64 closed simulation fill record"| REC
+  BT -->|"E65 end-window direct close"| STATE
+  REC -->|"E66 CSV upload analysis"| CC
+  REC -->|"E67 report trade/dimension aggregation"| HARVEST
+  ALTBT -.->|"E69 runSimpleBacktest HTTP path"| ALTBT

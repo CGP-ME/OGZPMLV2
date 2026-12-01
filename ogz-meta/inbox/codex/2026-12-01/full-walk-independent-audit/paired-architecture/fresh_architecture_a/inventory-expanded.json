@@ -1,0 +1,1638 @@
+{
+  "captured_at": "2026-12-01T06:14:55.389902+00:00",
+  "command": [
+    "rg",
+    "--files",
+    "core",
+    "foundation",
+    "modules",
+    "brokers",
+    "server",
+    "utils",
+    "pine-transpiler",
+    "pinescript",
+    "src",
+    "public",
+    "tools",
+    "scripts",
+    "deploy",
+    ".github",
+    "-g",
+    "*.js",
+    "-g",
+    "*.cjs",
+    "-g",
+    "*.mjs",
+    "-g",
+    "*.py",
+    "-g",
+    "*.sh",
+    "-g",
+    "*.html",
+    "-g",
+    "*.pine",
+    "-g",
+    "*.yml",
+    "-g",
+    "*.yaml",
+    "-g",
+    "!**/*audit*",
+    "-g",
+    "!**/*review*",
+    "-g",
+    "!**/*backup*",
+    "-g",
+    "!**/*restore*",
+    "-g",
+    "!**/_ds/**",
+    "-g",
+    "!**/data/**",
+    "-g",
+    "!**/logs/**",
+    "-g",
+    "!**/archive/**",
+    "-g",
+    "!**/inbox/**",
+    "-g",
+    "!**/fixtures/**",
+    "-g",
+    "!**/*.test.*"
+  ],
+  "exit_status": 0,
+  "stderr": "",
+  "interpretation": "Filename inventory only. No content-read credit, no correctness implication. Actual read files appended to census; code in excluded historical/private/vendor trees is intentionally not searched. Initial hashed inventory is preserved separately.",
+  "files": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": ".github/workflows/claude.yml",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": ".github/workflows/deploy.yml",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": ".github/workflows/protected-paths.yml",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "TradingProfileManager.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "backtest.sh",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "backtest/backtest-api.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "brokers/AlpacaAdapter.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "brokers/BinanceAdapter.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "brokers/BrokerFactory.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "brokers/BrokerRegistry.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "brokers/CMEAdapter.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "brokers/CoinbaseAdapter.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "brokers/GeminiAdapter.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "brokers/IBrokerAdapter.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "brokers/InteractiveBrokersAdapter.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "brokers/KrakenIBrokerAdapter.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "brokers/OandaAdapter.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "brokers/SchwabAdapter.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "brokers/TastyworksAdapter.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "brokers/UpholdAdapter.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "config/internals.json",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "config/settings.json",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/AdaptiveTimeframeSelector.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/AssetConfigManager.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/AssetRegistry.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/AtomicWrite.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/AuthFailureGuard.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/BotStateFrame.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/CandleAggregator.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/CandleHelper.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/CandlePatternDetector.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/CandleProcessor.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/CandleStore.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/ContractValidator.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/CryptoMarketFeed.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/DashboardBroadcaster.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/DashboardDepthCoalescer.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/DataFileInstrument.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/DecisionAutopsyLogger.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/DecisionLedgerLogger.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/DrawdownTracker.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/DynamicPositionSizer.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/EMACalibrator.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/EnhancedPatternRecognition.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/ErrorHandler.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/EvalRuleEngine.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/EventLoopMonitor.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/ExitContractManager.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/FeatureExtractor.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/FeatureFlagManager.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/FeeModel.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/FibonacciDetector.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/IndicatorCalculator.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/KillSwitch.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/KrakenAdapterV2.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/MAExtensionFilter.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/MarketRegimeDetector.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/MemoryManager.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/MessageQueue.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/ModuleAutoLoader.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/ModuleInitializer.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/MultiAssetManager.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/NewsSearchProvider.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/NtfyTraceNotifier.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/OgzTpoIntegration.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/OptimizedIndicators.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/OrderRouter.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/OutputPaths.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/PIDController.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/PatternBasedExitModel.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/PatternMaturity.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/PatternMemoryBank.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/PatternQualityScoring.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/PatternScope.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/PerformanceAnalyzer.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/PerformanceDashboardIntegration.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/PerformanceValidator.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/PerformanceVisualizer.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/PipelineSnapshot.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/PnLCalculator.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/PnLTracker.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/PolicyBuilder.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/PositionEffect.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/PositionSizer.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/PositionTracker.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/ProfitExitPlanner.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/RegimeDetector.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/ReplayClosedCandleBoundary.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/RiskManager.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/RuntimeAuditSink.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/RuntimeConfigProof.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/SessionRouter.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/SingletonLock.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/StateManager.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/Supervisor.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/SupportResistanceDetector.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/SymbolTradingContext.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/TRAIDecisionModule.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/TRAIPatternIntegration.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/TRAIWebContext.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/Telemetry.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/TimeFrameManager.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/TimeframeEngine.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/TraceSpine.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/TradeIntelligenceEngine.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/TradeJournal.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/TradeJournalBridge.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/TradeNarrator.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/TradeReplayCapture.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/TtpCutoffEnforcer.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/TwoPoleOscillator.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/VolumeProfile.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/WebSocketManager.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/WebhookOrderAdapter.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/WhaleFilings.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/dto/DecisionLedgerSchema.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/dto/ExitContractOwnership.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/dto/FrozenExitPolicy.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/dto/IndicatorSnapshotDTO.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/exit/BreakEvenManager.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/exit/DynamicTrailingStop.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/exit/MaxHoldChecker.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/exit/StopLossChecker.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/exit/TakeProfitChecker.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/exit/TrailingStopChecker.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/indicators/IndicatorEngine.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/indicators/TwoPoleOscillator.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/invariants.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/ogzTwoPoleOscillator.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/persistent_llm_client.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/session-router/TransitionStore.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/tradeLogger.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/trai_core.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "core/trai_llm_config.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "core/trai_symbol_extractor.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "deploy/create-package.sh",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "ecosystem.config.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "ecosystem.watch.config.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "foundation/IBrokerAdapter.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "foundation/Instrument.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "foundation/MarketCalendar.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "foundation/ResilientWebSocket.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "foundation/ohlc-normalize.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "instrument.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "kraken_adapter_simple.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "modules/BreakAndRetest.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "modules/DonchianBreakout.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "modules/EMASMACrossoverSignal.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "modules/EMATrendRetest.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "modules/FairValueGapDetector.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "modules/LiquiditySweepDetector.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "modules/MADynamicSR.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "modules/MultiTimeframeAdapter.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "modules/NoWickImbalance.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "modules/OpeningRangeBreakout.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "modules/PropSafeEMAPullback.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "modules/RSI2MeanReversion.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "modules/SmartMoneySweep.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "modules/TimeSeriesMomentum.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "ogz-meta/claudito-logger.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "package.json",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "pine-transpiler/core/PineArray.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "pine-transpiler/core/PineFeatureScanner.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "pine-transpiler/core/PineLexer.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "pine-transpiler/core/PineParityHarness.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "pine-transpiler/core/PineParser.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "pine-transpiler/core/PineRuntime.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "pine-transpiler/core/PineStrategyBridge.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "pine-transpiler/core/PineTALib.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "pine-transpiler/corpus/01-squeeze-momentum.pine",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "pine-transpiler/corpus/02-wavetrend.pine",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "pine-transpiler/corpus/03-supertrend.pine",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "pine-transpiler/corpus/04-ssl-channel.pine",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "pine-transpiler/corpus/05-hull-suite.pine",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "pine-transpiler/corpus/06-qqe-mod.pine",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "pine-transpiler/corpus/07-vumanchu-cipher-b.pine",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "pine-transpiler/corpus/09-madrid-ribbon.pine",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "pine-transpiler/corpus/10-macd-strategy.pine",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "pine-transpiler/corpus/11-chandelier-exit.pine",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "pine-transpiler/corpus/12-range-filter.pine",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "pine-transpiler/corpus/13-waddah-attar-explosion.pine",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "pine-transpiler/corpus/14-traders-dynamic-index.pine",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "pine-transpiler/corpus/15-fisher-transform.pine",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "pine-transpiler/corpus/16-mavilimw.pine",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "pine-transpiler/corpus/17-braid-filter.pine",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "pine-transpiler/corpus/18-supertrend-strategy.pine",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "pine-transpiler/corpus/19-cm-williams-vix-fix.pine",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "pine-transpiler/corpus/20-rsi-strategy.pine",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "pine-transpiler/corpus/21-ichimoku-cloud.pine",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "pine-transpiler/corpus/22-bollinger-bands-strategy.pine",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "pine-transpiler/corpus/23-adx-and-di.pine",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "pine-transpiler/corpus/24-stochastic-rsi.pine",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "pine-transpiler/corpus/25-parabolic-sar-strategy.pine",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "pine-transpiler/helpers/SessionTracker.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "pine-transpiler/modules/SmartMoneySweep-v4.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "pine-transpiler/probes/tv-semantics-probe.pine",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "pine-transpiler/tools/pine-import.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "pinescript/SmartMoneySweep-v4.pine",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/404.html",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/TimeframeManager.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/command-center.html",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "public/communityMilestone.html",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/complete-integration.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/control-panel.html",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/convert-modules.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/customer-control-panel.html",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/customer-gui-mockup.html",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/dashboard-mockup-v1.html",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/demo.html",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/distribution-portal.html",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "public/ds-base.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/features.html",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "public/final-dashboard.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/index.html",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "public/js/ChartManager.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/IndicatorAdapter.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/chart.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/command-palette.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/core.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/drawing-tools.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/indicators.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/operator/trade-manager.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "public/js/panels/ambient-fx.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/panels/asset-tf-card.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/panels/bot-intelligence.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/panels/candle-countdown.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/panels/celebration.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/panels/chain-of-thought.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/panels/chart-panel.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/panels/confidence-heatbar.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/panels/configuration-settings.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "public/js/panels/custom-alerts.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/panels/edge-analytics-panel.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/panels/edge-analytics.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/panels/equity-curve.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/panels/gate-meter.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/panels/goal-tracker.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/panels/header-strip.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/panels/layout-switcher.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/panels/live-readouts.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/panels/live-report.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/panels/loss-recovery.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/panels/milestone-effects.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/panels/news-ticker.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/panels/open-positions.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "public/js/panels/pattern-card.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/panels/pattern-sparkline.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/panels/rail-resize.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/panels/risk-gauge.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/panels/session-phase.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/panels/spoofing-detector.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/panels/strategy-leaderboard.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/panels/supervisor-recovery.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/panels/system-health.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/panels/system-snapshot.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/panels/trade-log.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/panels/trade-replay.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "public/js/panels/trai-brain.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "public/js/panels/victory-animations.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/panels/voice-fx.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/panels/voice-manager.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/panels/watchlist-strip.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/posthog-init.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/run-frontend-empire-v2.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/theme-customizer.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/js/websocket.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "public/launch.html",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/launcher.html",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/learn/backtest-crypto-strategy-real-fees.html",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/learn/build-vs-buy-crypto-trading-bot.html",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/learn/crypto-trading-bot-risk-management.html",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/learn/crypto-trading-bot-strategies.html",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/learn/index.html",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/learn/kraken-trading-bot.html",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/legal-final.html",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/legal.html",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/module-integrator.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/modules/fibOverlay.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/modules/goalTracker.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/modules/leaderboardUploader.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/modules/sparkleEffects.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/modules/stochasticOverlay.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/modules/supportResistance.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/modules/trendLines.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/ogz-core-config.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/ogz-fx-engine.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/ogzp-core-mind.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/payment-portal.html",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/practicingGUItrading.html",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/pricing.html",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "public/prime-bootstorm.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/proof.html",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/proof/index.html",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/proof/track-record/app.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "public/proof/track-record/index.html",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/settings.html",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "public/snapshot.html",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/stripe-checkout.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "public/success.html",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "public/support.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/tailscale.html",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/trade-journal.html",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/trade-replay.html",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/trai-widget.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "public/unified-dashboard-legacy.html",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "public/unified-dashboard-v2.html",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "public/unified-dashboard.html",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "public/why-ogzp.html",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "run-empire-v2.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "scripts/build-ogz-rag-index.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "scripts/candle-interpolator.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "scripts/check-config-boundary.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "scripts/check-dashboard-token-containment.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "scripts/check-protected-paths.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "scripts/cleanup-patterns.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "scripts/cpu-vps-setup.sh",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "scripts/download-tsla-polygon.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "scripts/download-tsla-walkback.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "scripts/download-tsla-walkforward.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "scripts/fetch-cryptocompare.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "scripts/fetch-historical-candles.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "scripts/fetch-stock-data.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "scripts/generate-live-proof.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "scripts/lint-dto.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "scripts/mercury-analyze.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "scripts/mercury-substrate-digest.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "scripts/publish-gates-proof.sh",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "scripts/scan-secrets.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "scripts/search-ogz-rag-index.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "scripts/session-handoff-rehearsal/executor-context.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "scripts/session-handoff-rehearsal/run.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "scripts/session-handoff-rehearsal/worker.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "scripts/smoke-test.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "scripts/supervisor-daemon.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "scripts/telemetry-report.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "scripts/test-isolated.py",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "scripts/test-patterns.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "scripts/update-repo-history.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "scripts/vps-disk-alarm.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "server/dashboard-market-scope.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "server/dashboard-pattern-contract.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "server/dashboard-session-auth.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "server/dashboard-stock-stream-config.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "server/dashboard-ticker-frame.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "server/emitter-bridge.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "server/kraken-depth-adapter.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "server/stock-data-adapter.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "src/indicators/ogzTwoPoleOscillator.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "start-ogzprime.sh",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "test/helpers/require-isolation.cjs",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "tools/backfill-mercury-costs.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "tools/backtest-matrix.py",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "tools/backtest-worker-env.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "tools/cachebust.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "tools/campaign-integrity.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "tools/data-parity-check.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "tools/decision-autopsy-report.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "tools/dep-scanner.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "tools/eval-trade-inspector.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "tools/fee-profiles.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "tools/fetch-candles.py",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "tools/grid-search-confidence.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "tools/harvest-pattern-pack.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "tools/instrument-env.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "tools/kill-switch.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "tools/lint-fallbacks.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "tools/parallel-backtest.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "tools/probe-tfe-alive.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "tools/regression-test.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "tools/repodumpforgpt.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "tools/serena-bridge.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "tools/serena-symbol-scanner.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "tools/single-backtest.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "tools/strategy-lab.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "tools/strategy-parity.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "tools/trade-validator.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "tools/tuning-profiles.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "tools/weekend-campaign-gauntlet.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "trai_brain/memory_store.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "trai_brain/read_only_tools.js",
+      "actual_source_read_recorded": true
+    },
+    {
+      "path": "utils/discordNotifier.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "utils/telegramNotifier.js",
+      "actual_source_read_recorded": false
+    },
+    {
+      "path": "utils/tradeLogger.js",
+      "actual_source_read_recorded": false
+    }
+  ]
+}

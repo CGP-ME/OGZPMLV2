@@ -1,0 +1,2746 @@
+{
+  "schema_version": 1,
+  "investigator": "/root/fresh_architecture_a",
+  "source_root": "/opt/ogzprime/OGZPMLV2",
+  "created_at": "2026-12-01T06:26:32.353445+00:00",
+  "interpretation": "Static source connectivity unless explicitly isolated_observed. No current service/process/provider proof. Source hashes identify examined working bytes, not only HEAD. No peer comparison.",
+  "nodes": [
+    {
+      "id": "LAUNCH",
+      "label": "Launcher and PM2 topology",
+      "process_owner": "operator shell / PM2",
+      "implementation_status": "source_connected",
+      "authority": "Starts configured processes only when invoked; not invoked here",
+      "anchors": [
+        {
+          "path": "start-ogzprime.sh",
+          "line": 25,
+          "sha256": "d4af8a3e48dbd13a18b79f022ede0f7dbbb237d36339d3259675999d4cbded1c"
+        }
+      ]
+    },
+    {
+      "id": "CONF",
+      "label": "Canonical settings and internals",
+      "process_owner": "files",
+      "implementation_status": "current_configuration",
+      "authority": "Settings revision 24, internals revision 15; inspected bytes, no credential values",
+      "anchors": [
+        {
+          "path": "config/settings.json",
+          "line": 1589,
+          "sha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f"
+        }
+      ]
+    },
+    {
+      "id": "LOAD",
+      "label": "ConfigLoader roles and receipts",
+      "process_owner": "each service process",
+      "implementation_status": "source_connected",
+      "authority": "Resolve, validate, identify sources; bot role owns permitted settings saves",
+      "anchors": [
+        {
+          "path": "foundation/ConfigLoader.js",
+          "line": 2244,
+          "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b"
+        }
+      ]
+    },
+    {
+      "id": "BOT",
+      "label": "Empire bot composition",
+      "process_owner": "ogz-prime-v2",
+      "implementation_status": "source_connected",
+      "authority": "Own trading loop, execution, state, session switching and recovery while alive",
+      "anchors": [
+        {
+          "path": "run-empire-v2.js",
+          "line": 1334,
+          "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8"
+        }
+      ]
+    },
+    {
+      "id": "RELAY",
+      "label": "HTTP and WebSocket relay",
+      "process_owner": "ogz-dashboard",
+      "implementation_status": "source_connected",
+      "authority": "Serve UI, authenticate WS, route receipts, provide market and model HTTP routes",
+      "anchors": [
+        {
+          "path": "ogzprime-ssl-server.js",
+          "line": 140,
+          "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159"
+        }
+      ]
+    },
+    {
+      "id": "CHECKOUT",
+      "label": "Checkout server",
+      "process_owner": "ogz-stripe",
+      "implementation_status": "source_connected",
+      "authority": "Create/retrieve Stripe sessions; no observed entitlement writer",
+      "anchors": [
+        {
+          "path": "public/stripe-checkout.js",
+          "line": 72,
+          "sha256": "262a7b9a515f51539b71f13c6f53dfbcc102121800b591ac5641e199519203ef"
+        }
+      ]
+    },
+    {
+      "id": "SUP",
+      "label": "Supervisor daemon",
+      "process_owner": "ogz-supervisor",
+      "implementation_status": "source_connected",
+      "authority": "Read PM2/health, restart relay, issue bot recovery advisories; no broker order owner",
+      "anchors": [
+        {
+          "path": "scripts/supervisor-daemon.js",
+          "line": 122,
+          "sha256": "4da0a416174ab0aa9e4ef496215a4980db04cc5c82f91ab2a469e20e4cf4048c"
+        }
+      ]
+    },
+    {
+      "id": "SESSION",
+      "label": "SessionRouter and calendar",
+      "process_owner": "bot",
+      "implementation_status": "source_connected",
+      "authority": "Pause/drain/flatten/reconcile/handoff/switch; epoch and scope fencing",
+      "anchors": [
+        {
+          "path": "core/SessionRouter.js",
+          "line": 293,
+          "sha256": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563"
+        }
+      ]
+    },
+    {
+      "id": "TRANS",
+      "label": "TransitionStore",
+      "process_owner": "bot / transition files",
+      "implementation_status": "source_connected",
+      "authority": "Persist transitions and idempotent intents; recovery holds on incomplete truth",
+      "anchors": [
+        {
+          "path": "core/session-router/TransitionStore.js",
+          "line": 202,
+          "sha256": "534cd8b626287720feaa9d44fa403ca5e07d238127ba12758e2b175674fec524"
+        }
+      ]
+    },
+    {
+      "id": "BROKER",
+      "label": "Alpaca and Kraken adapters",
+      "process_owner": "bot / external broker boundary",
+      "implementation_status": "source_connected",
+      "authority": "Provider requests; actual account and fills externally unverified",
+      "anchors": [
+        {
+          "path": "brokers/AlpacaAdapter.js",
+          "line": 495,
+          "sha256": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d"
+        }
+      ]
+    },
+    {
+      "id": "ROUTER",
+      "label": "OrderRouter",
+      "process_owner": "bot",
+      "implementation_status": "source_connected",
+      "authority": "Select explicit symbol/broker owner; submit/read/cancel scoped orders",
+      "anchors": [
+        {
+          "path": "core/OrderRouter.js",
+          "line": 149,
+          "sha256": "2413addbfeb41edce08d11096c5a98d1b08d4a389519c7195bd3b2259cb6bf2b"
+        }
+      ]
+    },
+    {
+      "id": "CTX",
+      "label": "Symbol and frame contexts",
+      "process_owner": "bot",
+      "implementation_status": "source_connected",
+      "authority": "Isolate per-symbol/frame state and native histories",
+      "anchors": [
+        {
+          "path": "core/SymbolTradingContext.js",
+          "line": 1,
+          "sha256": "b51a97564d335c1d1687f58de52abeadf80603ecc93def6f9d4792c7c73e117f"
+        }
+      ]
+    },
+    {
+      "id": "CANDLE",
+      "label": "CandleProcessor and CandleStore",
+      "process_owner": "bot",
+      "implementation_status": "source_connected",
+      "authority": "Normalize/deduplicate native bars, update owned context and source clocks",
+      "anchors": [
+        {
+          "path": "core/CandleProcessor.js",
+          "line": 435,
+          "sha256": "ee750ecee3ea9bffea57687ba3470a9c9b336b4677c2fc7ffda0cab39f88ddd9"
+        }
+      ]
+    },
+    {
+      "id": "IND",
+      "label": "IndicatorEngine and MTF adapter",
+      "process_owner": "bot",
+      "implementation_status": "source_connected",
+      "authority": "Calculate indicators; closed native-frame evidence for decision instant",
+      "anchors": [
+        {
+          "path": "core/indicators/IndicatorEngine.js",
+          "line": 194,
+          "sha256": "1d144ca06465809b222295d2fa7239f85442fbbdced854f9b2e4c57106392bf9"
+        }
+      ]
+    },
+    {
+      "id": "LOOP",
+      "label": "TradingLoop",
+      "process_owner": "bot",
+      "implementation_status": "source_connected",
+      "authority": "Queue symbol work, freeze analysis inputs, evaluate exits and entries",
+      "anchors": [
+        {
+          "path": "core/TradingLoop.js",
+          "line": 1250,
+          "sha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e"
+        }
+      ]
+    },
+    {
+      "id": "ORCH",
+      "label": "StrategyOrchestrator",
+      "process_owner": "bot",
+      "implementation_status": "source_connected",
+      "authority": "Rank eligible strategy signals and retain winning exit ownership",
+      "anchors": [
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "line": 2823,
+          "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c"
+        }
+      ]
+    },
+    {
+      "id": "STRAT",
+      "label": "Sixteen registered strategy implementations",
+      "process_owner": "bot",
+      "implementation_status": "source_connected",
+      "authority": "Generate scoped entry signals and strategy exit hints; 15 enabled in current selection",
+      "anchors": [
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "line": 1543,
+          "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c"
+        }
+      ]
+    },
+    {
+      "id": "POLICY",
+      "label": "Exit contracts and PolicyBuilder",
+      "process_owner": "bot",
+      "implementation_status": "source_connected",
+      "authority": "Construct immutable strategy policy and receipt at entry",
+      "anchors": [
+        {
+          "path": "core/PolicyBuilder.js",
+          "line": 524,
+          "sha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6"
+        }
+      ]
+    },
+    {
+      "id": "EXIT",
+      "label": "Exit monitor and ProfitExitPlanner",
+      "process_owner": "bot",
+      "implementation_status": "source_connected",
+      "authority": "Produce exit intents from owned trade/policy/current price; no direct state mutation",
+      "anchors": [
+        {
+          "path": "core/ProfitExitPlanner.js",
+          "line": 314,
+          "sha256": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3"
+        }
+      ]
+    },
+    {
+      "id": "EXEC",
+      "label": "OrderExecutor",
+      "process_owner": "bot",
+      "implementation_status": "source_connected",
+      "authority": "Reserve asset and budget; plan size; simulate or submit; consume confirmed fills",
+      "anchors": [
+        {
+          "path": "core/OrderExecutor.js",
+          "line": 3023,
+          "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76"
+        }
+      ]
+    },
+    {
+      "id": "EVAL",
+      "label": "EvalRuleEngine and TtpCutoffEnforcer",
+      "process_owner": "bot",
+      "implementation_status": "conditional",
+      "authority": "Configured TTP entry checks and cutoff management; disabled in default paper profile",
+      "anchors": [
+        {
+          "path": "core/EvalRuleEngine.js",
+          "line": 15,
+          "sha256": "4d6c6418914f9da34212333750e2a3955ccbd836d1c9dadf27b61f7a5b7a0413"
+        }
+      ]
+    },
+    {
+      "id": "STATE",
+      "label": "StateManager",
+      "process_owner": "bot / state files",
+      "implementation_status": "source_connected",
+      "authority": "Own active trades, fill deltas, pending intents, scope, pauses, halts and revisions",
+      "anchors": [
+        {
+          "path": "core/StateManager.js",
+          "line": 1375,
+          "sha256": "9eb964c9622d1b4ec899b70fb4c84202e165d2a228dc65e3d047bd2d84ecccaf"
+        }
+      ]
+    },
+    {
+      "id": "FEE",
+      "label": "FeeModel",
+      "process_owner": "bot / historical recorder",
+      "implementation_status": "source_connected",
+      "authority": "Calculate configured percent or per-share fees; not provider fee verification",
+      "anchors": [
+        {
+          "path": "core/FeeModel.js",
+          "line": 113,
+          "sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a"
+        }
+      ]
+    },
+    {
+      "id": "RISK",
+      "label": "PnL and drawdown reporting",
+      "process_owner": "bot",
+      "implementation_status": "source_connected",
+      "authority": "Record own fills and external reconciliation reports; no general risk veto method",
+      "anchors": [
+        {
+          "path": "core/RiskManager.js",
+          "line": 114,
+          "sha256": "4b7ba8b85de938eb410e2053764eb92f4799ffea8fd08e571afbaf48c19b23f0"
+        }
+      ]
+    },
+    {
+      "id": "JOURNAL",
+      "label": "TradeJournalBridge and TradeJournal",
+      "process_owner": "bot / journal files",
+      "implementation_status": "source_connected",
+      "authority": "Append scoped fill facts and aggregate partial/full close reporting",
+      "anchors": [
+        {
+          "path": "core/TradeJournalBridge.js",
+          "line": 1009,
+          "sha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5"
+        }
+      ]
+    },
+    {
+      "id": "REPLAY",
+      "label": "TradeReplayCapture",
+      "process_owner": "bot / replay files",
+      "implementation_status": "source_connected",
+      "authority": "Persist entry/exit/post-exit context; explicit unavailable results",
+      "anchors": [
+        {
+          "path": "core/TradeReplayCapture.js",
+          "line": 135,
+          "sha256": "9486de296e800801415d41c752edbcccdf98646905d8e9fb15beef5eafef879a"
+        }
+      ]
+    },
+    {
+      "id": "TRACE",
+      "label": "Trace, decision ledger, audit and notifications",
+      "process_owner": "bot and services",
+      "implementation_status": "source_connected",
+      "authority": "Observation and alerts; not order authority or guaranteed persistence",
+      "anchors": [
+        {
+          "path": "core/TraceSpine.js",
+          "line": 1,
+          "sha256": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5"
+        }
+      ]
+    },
+    {
+      "id": "PATTERN",
+      "label": "EnhancedPatternRecognition and features",
+      "process_owner": "bot",
+      "implementation_status": "source_connected",
+      "authority": "Generate nine finite features or unavailable; scoped observations/outcomes",
+      "anchors": [
+        {
+          "path": "core/FeatureExtractor.js",
+          "line": 1,
+          "sha256": "b5be346ab3c8d62be1c42b2ca81b7161ff1c26f7b9bbd918e1cdab352ae7daf4"
+        }
+      ]
+    },
+    {
+      "id": "BANK",
+      "label": "UnifiedPatternMemory",
+      "process_owner": "bot / bank files",
+      "implementation_status": "source_connected",
+      "authority": "Class and mode storage; scoped matching/promotion/decay; constructor reads banks",
+      "anchors": [
+        {
+          "path": "core/UnifiedPatternMemory.js",
+          "line": 205,
+          "sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712"
+        }
+      ]
+    },
+    {
+      "id": "PID",
+      "label": "PIDController",
+      "process_owner": "unconnected class in bot source",
+      "implementation_status": "dormant",
+      "authority": "Would compute parameter suggestions if instantiated; no active caller found",
+      "anchors": [
+        {
+          "path": "core/PIDController.js",
+          "line": 365,
+          "sha256": "0547d70f57b72b1a6f44ea5562a4d21036c4b31bdd4bb24711e7959ac93213d4"
+        }
+      ]
+    },
+    {
+      "id": "TRAI",
+      "label": "TRAIDecisionModule and TRAI core",
+      "process_owner": "bot",
+      "implementation_status": "source_connected",
+      "authority": "Asynchronous opinion/reasoning/learning observer, no current trade veto",
+      "anchors": [
+        {
+          "path": "core/TradingLoop.js",
+          "line": 1460,
+          "sha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e"
+        }
+      ]
+    },
+    {
+      "id": "PACK",
+      "label": "TRAIPatternIntegration",
+      "process_owner": "bot / supplied pack",
+      "implementation_status": "source_connected",
+      "authority": "Match pack dimensions and adjust observer confidence; producer mismatch observed",
+      "anchors": [
+        {
+          "path": "core/TRAIPatternIntegration.js",
+          "line": 75,
+          "sha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e"
+        }
+      ]
+    },
+    {
+      "id": "LLM",
+      "label": "PersistentLLMClient",
+      "process_owner": "bot or relay / provider boundary",
+      "implementation_status": "conditional",
+      "authority": "Issue configured model requests; no execution authority",
+      "anchors": [
+        {
+          "path": "core/persistent_llm_client.js",
+          "line": 607,
+          "sha256": "fe775717cd69489036a244d890d5c50ec5daf2d27f75a2b8f228234a9e5b6039"
+        }
+      ]
+    },
+    {
+      "id": "TOOLS",
+      "label": "TRAI toolbox and conversation store",
+      "process_owner": "bot / repo and memory files",
+      "implementation_status": "conditional",
+      "authority": "Explicit read-only tools and JSONL context; autonomous tool-call loop not established",
+      "anchors": [
+        {
+          "path": "core/trai_core.js",
+          "line": 873,
+          "sha256": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810"
+        }
+      ]
+    },
+    {
+      "id": "NEWS",
+      "label": "Market and news context",
+      "process_owner": "relay or TRAI / external providers",
+      "implementation_status": "conditional",
+      "authority": "Read provider data for display/reasoning; no proved strategy guard feedback",
+      "anchors": [
+        {
+          "path": "core/NewsSearchProvider.js",
+          "line": 561,
+          "sha256": "332d4015b794b16b5b561293b6d793f8fa9d3bb539035f703582e917b413b324"
+        }
+      ]
+    },
+    {
+      "id": "AUTH",
+      "label": "Dashboard session and ticket service",
+      "process_owner": "relay",
+      "implementation_status": "source_connected",
+      "authority": "Exchange configured secret for cookie/session and one-use WS ticket",
+      "anchors": [
+        {
+          "path": "server/dashboard-session-auth.js",
+          "line": 1,
+          "sha256": "75db263f518c07ae28ec9f84331daa60f7f791b92dd9388e8493ce0709722b23"
+        }
+      ]
+    },
+    {
+      "id": "UI",
+      "label": "Dashboard and control panel",
+      "process_owner": "browser",
+      "implementation_status": "source_connected",
+      "authority": "Display scoped data, request settings/stop edits/replays; server validates authority",
+      "anchors": [
+        {
+          "path": "public/unified-dashboard-v2.html",
+          "line": 1085,
+          "sha256": "44ca3bb384237163220cdca0b92d6d4bd1082c571b260ded73c0e8be4e9c4f2f"
+        }
+      ]
+    },
+    {
+      "id": "PUBLIC",
+      "label": "Marketing, pricing and success pages",
+      "process_owner": "browser",
+      "implementation_status": "source_connected",
+      "authority": "Advertise product and request checkout; static success page is not an entitlement receipt",
+      "anchors": [
+        {
+          "path": "public/pricing.html",
+          "line": 162,
+          "sha256": "4cae45f5dec39868c14f04f1f7478c9bfdaeaae6aad7b2d82113c2a1afc38dbe"
+        }
+      ]
+    },
+    {
+      "id": "STRIPE",
+      "label": "Stripe subscription service",
+      "process_owner": "external",
+      "implementation_status": "external_unverified",
+      "authority": "External checkout/payment truth; not contacted",
+      "anchors": [
+        {
+          "path": "public/stripe-checkout.js",
+          "line": 83,
+          "sha256": "262a7b9a515f51539b71f13c6f53dfbcc102121800b591ac5641e199519203ef"
+        }
+      ]
+    },
+    {
+      "id": "DIST",
+      "label": "Distribution portal and package script",
+      "process_owner": "browser / operator build shell",
+      "implementation_status": "conditional",
+      "authority": "Source packaging exists; portal download/customer flow contains placeholders",
+      "anchors": [
+        {
+          "path": "deploy/create-package.sh",
+          "line": 17,
+          "sha256": "b40a8e666f22d08f18a69ef525fbd671bbf90fa6a637999d7ad53188917c69ea"
+        }
+      ]
+    },
+    {
+      "id": "FEED",
+      "label": "Independent dashboard data feed",
+      "process_owner": "relay",
+      "implementation_status": "source_connected",
+      "authority": "Public Kraken and Alpaca reads independent of bot health; display only",
+      "anchors": [
+        {
+          "path": "core/CryptoMarketFeed.js",
+          "line": 253,
+          "sha256": "62cf9a4840c9ea8519c752ac09bd6854aba0b4887c5bb336cec50194dd74b489"
+        }
+      ]
+    },
+    {
+      "id": "BT",
+      "label": "BacktestRunner",
+      "process_owner": "isolated bot worker",
+      "implementation_status": "source_connected",
+      "authority": "Replay file bars through production candle/loop methods; separate end-window closure",
+      "anchors": [
+        {
+          "path": "core/BacktestRunner.js",
+          "line": 212,
+          "sha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e"
+        }
+      ]
+    },
+    {
+      "id": "DESC",
+      "label": "Backtest CLI and descriptors",
+      "process_owner": "operator / worker controller",
+      "implementation_status": "source_connected",
+      "authority": "Typed source/config/identity/path overrides; worker launch needs isolation",
+      "anchors": [
+        {
+          "path": "tools/backtest-worker-env.js",
+          "line": 82,
+          "sha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473"
+        }
+      ]
+    },
+    {
+      "id": "REC",
+      "label": "BacktestRecorder and output paths",
+      "process_owner": "bot worker / report files",
+      "implementation_status": "source_connected",
+      "authority": "Persist completed fill rows and derived summary/CSV",
+      "anchors": [
+        {
+          "path": "core/BacktestRecorder.js",
+          "line": 170,
+          "sha256": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6"
+        }
+      ]
+    },
+    {
+      "id": "CC",
+      "label": "Command Center",
+      "process_owner": "browser",
+      "implementation_status": "source_connected",
+      "authority": "Read CSV and perform browser-only analysis; no production run submission found",
+      "anchors": [
+        {
+          "path": "public/command-center.html",
+          "line": 262,
+          "sha256": "6bcaf43a6bf873c085a53851be362d6e7bc570fffd7e547e1481d0a9c7114fd2"
+        }
+      ]
+    },
+    {
+      "id": "HARVEST",
+      "label": "Pattern pack harvester",
+      "process_owner": "offline tool",
+      "implementation_status": "source_connected",
+      "authority": "Read report dimensions and write pattern pack; not an execution service",
+      "anchors": [
+        {
+          "path": "tools/harvest-pattern-pack.js",
+          "line": 247,
+          "sha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa"
+        }
+      ]
+    },
+    {
+      "id": "ALTBT",
+      "label": "Standalone backtest API",
+      "process_owner": "optional separate Node process",
+      "implementation_status": "conditional",
+      "authority": "Runs its own simple backtester; absent from PM2 topology",
+      "anchors": [
+        {
+          "path": "backtest/backtest-api.js",
+          "line": 395,
+          "sha256": "42e709f3f9daabdb8bbdbc52bc44f490d7065f64c57879d9c2f8a6548be27b97"
+        }
+      ]
+    },
+    {
+      "id": "PINE",
+      "label": "Pine import and AST runtime",
+      "process_owner": "offline tooling",
+      "implementation_status": "conditional",
+      "authority": "Generate wrapper module; no discovered automatic registration into runner",
+      "anchors": [
+        {
+          "path": "pine-transpiler/tools/pine-import.js",
+          "line": 38,
+          "sha256": "341ad22a8681d1ae320683631ff16bec8f288bbbd4ac757eed36b95ed77371a2"
+        }
+      ]
+    },
+    {
+      "id": "PROOF",
+      "label": "Public proof writer and app",
+      "process_owner": "bot optional writer / browser reader",
+      "implementation_status": "conditional",
+      "authority": "Build public summaries only with publication flag; current flag false",
+      "anchors": [
+        {
+          "path": "ogz-meta/claudito-logger.js",
+          "line": 601,
+          "sha256": "94f42d5a5968baacfd2ed8f6601381330d28f1cc8a0267c8bbbfd0e42d426c7d"
+        }
+      ]
+    },
+    {
+      "id": "DEPLOY",
+      "label": "CI and deploy workflow",
+      "process_owner": "GitHub Actions / SSH host",
+      "implementation_status": "conditional",
+      "authority": "Copies source and invokes launcher on configured deployment ref; actual workflow state unknown",
+      "anchors": [
+        {
+          "path": ".github/workflows/deploy.yml",
+          "line": 26,
+          "sha256": "3e40ab82322288897d1516996e646b57154f0c9880e57d14e5cc6daf8cb17537"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "E01",
+      "producer": "LAUNCH",
+      "consumer": "BOT",
+      "interface": "PM2 bot definition",
+      "identity_scope": "process name / cwd",
+      "units": "process",
+      "time_semantics": "launch time",
+      "authority": "operator launch invokes bot",
+      "observable_side_effect": "process creation",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "ecosystem.config.js",
+          "line": 49,
+          "sha256": "26a2a68118ea16c2e3c06b75b51c3aed1fe89fc56fcb0912e5095fea9716b555"
+        }
+      ],
+      "map_group": "services",
+      "producer_process": "operator shell / PM2",
+      "consumer_process": "ogz-prime-v2"
+    },
+    {
+      "id": "E02",
+      "producer": "LAUNCH",
+      "consumer": "RELAY",
+      "interface": "PM2 dashboard definition",
+      "identity_scope": "process name / cwd",
+      "units": "process",
+      "time_semantics": "launch time",
+      "authority": "operator launch invokes relay",
+      "observable_side_effect": "HTTP/WS listener",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "ecosystem.config.js",
+          "line": 12,
+          "sha256": "26a2a68118ea16c2e3c06b75b51c3aed1fe89fc56fcb0912e5095fea9716b555"
+        }
+      ],
+      "map_group": "services",
+      "producer_process": "operator shell / PM2",
+      "consumer_process": "ogz-dashboard"
+    },
+    {
+      "id": "E03",
+      "producer": "LAUNCH",
+      "consumer": "CHECKOUT",
+      "interface": "PM2 checkout definition",
+      "identity_scope": "process name / cwd",
+      "units": "process",
+      "time_semantics": "launch time",
+      "authority": "operator launch invokes checkout",
+      "observable_side_effect": "HTTP listener",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "ecosystem.config.js",
+          "line": 30,
+          "sha256": "26a2a68118ea16c2e3c06b75b51c3aed1fe89fc56fcb0912e5095fea9716b555"
+        }
+      ],
+      "map_group": "services",
+      "producer_process": "operator shell / PM2",
+      "consumer_process": "ogz-stripe"
+    },
+    {
+      "id": "E04",
+      "producer": "LAUNCH",
+      "consumer": "SUP",
+      "interface": "PM2 supervisor definition",
+      "identity_scope": "process name / cwd",
+      "units": "process",
+      "time_semantics": "launch time",
+      "authority": "operator launch invokes supervisor",
+      "observable_side_effect": "health polling and Unix socket",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "ecosystem.config.js",
+          "line": 81,
+          "sha256": "26a2a68118ea16c2e3c06b75b51c3aed1fe89fc56fcb0912e5095fea9716b555"
+        }
+      ],
+      "map_group": "services",
+      "producer_process": "operator shell / PM2",
+      "consumer_process": "ogz-supervisor"
+    },
+    {
+      "id": "E05",
+      "producer": "CONF",
+      "consumer": "LOAD",
+      "interface": "canonical file load and fingerprint",
+      "identity_scope": "settings/internals revisions and source hashes",
+      "units": "typed settings",
+      "time_semantics": "snapshot load and validated save",
+      "authority": "configuration source ownership",
+      "observable_side_effect": "none",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "foundation/ConfigLoader.js",
+          "line": 53,
+          "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b"
+        },
+        {
+          "path": "foundation/ConfigLoader.js",
+          "line": 2244,
+          "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b"
+        }
+      ],
+      "map_group": "services",
+      "producer_process": "files",
+      "consumer_process": "each service process"
+    },
+    {
+      "id": "E06",
+      "producer": "LOAD",
+      "consumer": "BOT",
+      "interface": "role-scoped runtime configuration",
+      "identity_scope": "bot role and canonical source receipt",
+      "units": "typed values / credential references only",
+      "time_semantics": "per-process cache",
+      "authority": "credentials restricted by role; no values inspected",
+      "observable_side_effect": "none",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "foundation/ConfigLoader.js",
+          "line": 353,
+          "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b"
+        },
+        {
+          "path": "foundation/ConfigLoader.js",
+          "line": 2498,
+          "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b"
+        }
+      ],
+      "map_group": "services",
+      "producer_process": "each service process",
+      "consumer_process": "ogz-prime-v2"
+    },
+    {
+      "id": "E07",
+      "producer": "LOAD",
+      "consumer": "RELAY",
+      "interface": "role-scoped runtime configuration",
+      "identity_scope": "dashboard role and canonical source receipt",
+      "units": "typed values / credential references only",
+      "time_semantics": "per-process cache",
+      "authority": "credentials restricted by role; no values inspected",
+      "observable_side_effect": "none",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "foundation/ConfigLoader.js",
+          "line": 353,
+          "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b"
+        },
+        {
+          "path": "foundation/ConfigLoader.js",
+          "line": 2498,
+          "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b"
+        }
+      ],
+      "map_group": "services",
+      "producer_process": "each service process",
+      "consumer_process": "ogz-dashboard"
+    },
+    {
+      "id": "E08",
+      "producer": "LOAD",
+      "consumer": "CHECKOUT",
+      "interface": "role-scoped runtime configuration",
+      "identity_scope": "stripe role and canonical source receipt",
+      "units": "typed values / credential references only",
+      "time_semantics": "per-process cache",
+      "authority": "credentials restricted by role; no values inspected",
+      "observable_side_effect": "none",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "foundation/ConfigLoader.js",
+          "line": 353,
+          "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b"
+        },
+        {
+          "path": "foundation/ConfigLoader.js",
+          "line": 2498,
+          "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b"
+        }
+      ],
+      "map_group": "services",
+      "producer_process": "each service process",
+      "consumer_process": "ogz-stripe"
+    },
+    {
+      "id": "E09",
+      "producer": "LOAD",
+      "consumer": "SUP",
+      "interface": "role-scoped runtime configuration",
+      "identity_scope": "supervisor role and canonical source receipt",
+      "units": "typed values / credential references only",
+      "time_semantics": "per-process cache",
+      "authority": "credentials restricted by role; no values inspected",
+      "observable_side_effect": "none",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "foundation/ConfigLoader.js",
+          "line": 353,
+          "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b"
+        },
+        {
+          "path": "foundation/ConfigLoader.js",
+          "line": 2498,
+          "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b"
+        }
+      ],
+      "map_group": "services",
+      "producer_process": "each service process",
+      "consumer_process": "ogz-supervisor"
+    },
+    {
+      "id": "E10",
+      "producer": "SUP",
+      "consumer": "RELAY",
+      "interface": "health check and bounded restart",
+      "identity_scope": "PM2 process identity",
+      "units": "HTTP status and process state",
+      "time_semantics": "periodic checks",
+      "authority": "relay restart only in read path examined",
+      "observable_side_effect": "conditional PM2 relay restart",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "scripts/supervisor-daemon.js",
+          "line": 132,
+          "sha256": "4da0a416174ab0aa9e4ef496215a4980db04cc5c82f91ab2a469e20e4cf4048c"
+        }
+      ],
+      "map_group": "services",
+      "producer_process": "ogz-supervisor",
+      "consumer_process": "ogz-dashboard"
+    },
+    {
+      "id": "E11",
+      "producer": "SUP",
+      "consumer": "BOT",
+      "interface": "bot-start recovery advisory",
+      "identity_scope": "process-generation/recovery request identity",
+      "units": "status receipt",
+      "time_semantics": "generation-scoped request and acknowledgement",
+      "authority": "advisory; no automatic broker flatten authority",
+      "observable_side_effect": "request ledger and optional alert",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "scripts/supervisor-daemon.js",
+          "line": 309,
+          "sha256": "4da0a416174ab0aa9e4ef496215a4980db04cc5c82f91ab2a469e20e4cf4048c"
+        }
+      ],
+      "map_group": "services",
+      "producer_process": "ogz-supervisor",
+      "consumer_process": "ogz-prime-v2"
+    },
+    {
+      "id": "E12",
+      "producer": "BOT",
+      "consumer": "SESSION",
+      "interface": "construct and start SessionRouter",
+      "identity_scope": "active scope / configured stock and crypto routes",
+      "units": "epoch / transition id",
+      "time_semantics": "startup and scheduled session boundaries",
+      "authority": "bot retains trading authority",
+      "observable_side_effect": "none",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "run-empire-v2.js",
+          "line": 846,
+          "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8"
+        },
+        {
+          "path": "run-empire-v2.js",
+          "line": 2010,
+          "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8"
+        }
+      ],
+      "map_group": "execution",
+      "producer_process": "ogz-prime-v2",
+      "consumer_process": "bot"
+    },
+    {
+      "id": "E13",
+      "producer": "SESSION",
+      "consumer": "TRANS",
+      "interface": "persist transition and intent",
+      "identity_scope": "transition epoch/from/to/broker/account/action",
+      "units": "JSON state and events",
+      "time_semantics": "before/after transition effects",
+      "authority": "pending/committed state and recovery hold",
+      "observable_side_effect": "atomic state and append event files",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/session-router/TransitionStore.js",
+          "line": 202,
+          "sha256": "534cd8b626287720feaa9d44fa403ca5e07d238127ba12758e2b175674fec524"
+        }
+      ],
+      "map_group": "execution",
+      "producer_process": "bot",
+      "consumer_process": "bot / transition files"
+    },
+    {
+      "id": "E14",
+      "producer": "SESSION",
+      "consumer": "BROKER",
+      "interface": "REST snapshots and active subscriptions",
+      "identity_scope": "broker/account/symbol/native frame",
+      "units": "balances, positions, quantities, bars",
+      "time_semantics": "REST observation time plus callback epoch",
+      "authority": "verify flatness and account before activation",
+      "observable_side_effect": "provider reads and subscription changes",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/SessionRouter.js",
+          "line": 1327,
+          "sha256": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563"
+        },
+        {
+          "path": "core/SessionRouter.js",
+          "line": 1702,
+          "sha256": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563"
+        }
+      ],
+      "map_group": "execution",
+      "producer_process": "bot",
+      "consumer_process": "bot / external broker boundary"
+    },
+    {
+      "id": "E15",
+      "producer": "SESSION",
+      "consumer": "EXEC",
+      "interface": "force-close bot-owned trades before switching",
+      "identity_scope": "executionMode:brokerId:accountId:assetClass:symbol:timeframe plus trade id and direction",
+      "units": "remaining shares/base quantity",
+      "time_semantics": "transition drain boundary",
+      "authority": "executor closes; failure retains hold",
+      "observable_side_effect": "exit orders or simulated closes",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/SessionRouter.js",
+          "line": 184,
+          "sha256": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563"
+        },
+        {
+          "path": "core/SessionRouter.js",
+          "line": 230,
+          "sha256": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563"
+        }
+      ],
+      "map_group": "execution",
+      "producer_process": "bot",
+      "consumer_process": "bot"
+    },
+    {
+      "id": "E16",
+      "producer": "BROKER",
+      "consumer": "CTX",
+      "interface": "native OHLC callback",
+      "identity_scope": "symbol / native timeframe / active epoch",
+      "units": "OHLC price, volume, ms bar time",
+      "time_semantics": "Kraken forming versus Alpaca completed bar semantics",
+      "authority": "source establishes market facts; no order authority",
+      "observable_side_effect": "none",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "run-empire-v2.js",
+          "line": 865,
+          "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8"
+        },
+        {
+          "path": "brokers/KrakenIBrokerAdapter.js",
+          "line": 363,
+          "sha256": "8f7f045d5d7e6ec24088dc696601c8ee41522839878c3d3e7f6d9166262e6a52"
+        }
+      ],
+      "map_group": "execution",
+      "producer_process": "bot / external broker boundary",
+      "consumer_process": "bot"
+    },
+    {
+      "id": "E17",
+      "producer": "CTX",
+      "consumer": "CANDLE",
+      "interface": "processNewCandle",
+      "identity_scope": "symbol / frame / broker scope",
+      "units": "normalized OHLCV",
+      "time_semantics": "source bar time and receipt clock kept distinct",
+      "authority": "owned context ingestion",
+      "observable_side_effect": "memory history and configured candle persistence",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/CandleProcessor.js",
+          "line": 435,
+          "sha256": "ee750ecee3ea9bffea57687ba3470a9c9b336b4677c2fc7ffda0cab39f88ddd9"
+        },
+        {
+          "path": "core/CandleStore.js",
+          "line": 42,
+          "sha256": "4dfcd6b8af14c02f2f7c95e5967f5d6bd327f751b86a1b1c42923ec65e7cdfe0"
+        }
+      ],
+      "map_group": "execution",
+      "producer_process": "bot",
+      "consumer_process": "bot"
+    },
+    {
+      "id": "E18",
+      "producer": "CANDLE",
+      "consumer": "IND",
+      "interface": "indicator update and native-frame snapshot",
+      "identity_scope": "symbol/frame plus decision cutoff",
+      "units": "RSI 0..100, ATR percent, prices; features normalized separately",
+      "time_semantics": "same-candle restore; older-revision rebuild; closed-frame fence",
+      "authority": "derived evidence only",
+      "observable_side_effect": "none",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/indicators/IndicatorEngine.js",
+          "line": 216,
+          "sha256": "1d144ca06465809b222295d2fa7239f85442fbbdced854f9b2e4c57106392bf9"
+        },
+        {
+          "path": "modules/MultiTimeframeAdapter.js",
+          "line": 137,
+          "sha256": "18fb966ad5e34782e24e7bc86e9b020f5a7cc647f2937ef57ec6c54a00f36e0a"
+        }
+      ],
+      "map_group": "execution",
+      "producer_process": "bot",
+      "consumer_process": "bot"
+    },
+    {
+      "id": "E19",
+      "producer": "CANDLE",
+      "consumer": "LOOP",
+      "interface": "closed candle analysis dispatch",
+      "identity_scope": "executionMode:brokerId:accountId:assetClass:symbol:timeframe epoch",
+      "units": "OHLCV and indicator snapshot",
+      "time_semantics": "per-symbol queue; frame-owned decision instant",
+      "authority": "bot decision scheduling",
+      "observable_side_effect": "none",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "run-empire-v2.js",
+          "line": 968,
+          "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8"
+        },
+        {
+          "path": "core/TradingLoop.js",
+          "line": 1250,
+          "sha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e"
+        }
+      ],
+      "map_group": "execution",
+      "producer_process": "bot",
+      "consumer_process": "bot"
+    },
+    {
+      "id": "E20",
+      "producer": "LOOP",
+      "consumer": "ORCH",
+      "interface": "evaluate strategy candidates",
+      "identity_scope": "executionMode:brokerId:accountId:assetClass:symbol:timeframe",
+      "units": "confidence input fraction; outward percent",
+      "time_semantics": "captured immutable decision context",
+      "authority": "winner selection delegated to orchestrator",
+      "observable_side_effect": "none",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/TradingLoop.js",
+          "line": 1348,
+          "sha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e"
+        },
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "line": 2823,
+          "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c"
+        }
+      ],
+      "map_group": "execution",
+      "producer_process": "bot",
+      "consumer_process": "bot"
+    },
+    {
+      "id": "E21",
+      "producer": "ORCH",
+      "consumer": "STRAT",
+      "interface": "registered strategy evaluate callbacks",
+      "identity_scope": "strategy/symbol/frame instance",
+      "units": "signal direction, confidence fraction, exit hints",
+      "time_semantics": "same captured candle context; native MTF where available",
+      "authority": "strategy owns signal and exit hints",
+      "observable_side_effect": "none",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "line": 1543,
+          "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c"
+        },
+        {
+          "path": "modules/DonchianBreakout.js",
+          "line": 102,
+          "sha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2"
+        }
+      ],
+      "map_group": "execution",
+      "producer_process": "bot",
+      "consumer_process": "bot"
+    },
+    {
+      "id": "E22",
+      "producer": "STRAT",
+      "consumer": "ORCH",
+      "interface": "candidate DTO",
+      "identity_scope": "strategyName/direction/signal metadata",
+      "units": "confidence 0..1, rankingScore separate",
+      "time_semantics": "current decision instant",
+      "authority": "no direct orders from registered strategy callbacks",
+      "observable_side_effect": "none",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "line": 2433,
+          "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c"
+        },
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "line": 2823,
+          "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c"
+        }
+      ],
+      "map_group": "execution",
+      "producer_process": "bot",
+      "consumer_process": "bot"
+    },
+    {
+      "id": "E23",
+      "producer": "ORCH",
+      "consumer": "POLICY",
+      "interface": "winning strategy contract",
+      "identity_scope": "winner name and frame; entry config receipt",
+      "units": "stop percent, target fractions, hold minutes",
+      "time_semantics": "frozen at entry",
+      "authority": "winning strategy retains exit ownership",
+      "observable_side_effect": "none",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "line": 2886,
+          "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c"
+        },
+        {
+          "path": "core/PolicyBuilder.js",
+          "line": 552,
+          "sha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6"
+        }
+      ],
+      "map_group": "execution",
+      "producer_process": "bot",
+      "consumer_process": "bot"
+    },
+    {
+      "id": "E24",
+      "producer": "LOOP",
+      "consumer": "EXEC",
+      "interface": "executeTrade with winner receipt",
+      "identity_scope": "executionMode:brokerId:accountId:assetClass:symbol:timeframe trace/signal/trade identifiers",
+      "units": "action, price, confidence percent, sizing multiplier",
+      "time_semantics": "decision context; live current price or historical close",
+      "authority": "executor final admission/order authority",
+      "observable_side_effect": "none",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/TradingLoop.js",
+          "line": 1907,
+          "sha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e"
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "line": 3023,
+          "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76"
+        }
+      ],
+      "map_group": "execution",
+      "producer_process": "bot",
+      "consumer_process": "bot"
+    },
+    {
+      "id": "E25",
+      "producer": "POLICY",
+      "consumer": "EXEC",
+      "interface": "frozenExitPolicy",
+      "identity_scope": "trade/strategy/configuration hash",
+      "units": "fractions versus percent explicit in policy",
+      "time_semantics": "captured at entry; stable after entry",
+      "authority": "policy controls exits, not new selection",
+      "observable_side_effect": "none",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/OrderExecutor.js",
+          "line": 2588,
+          "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76"
+        },
+        {
+          "path": "core/PolicyBuilder.js",
+          "line": 552,
+          "sha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6"
+        }
+      ],
+      "map_group": "execution",
+      "producer_process": "bot",
+      "consumer_process": "bot"
+    },
+    {
+      "id": "E26",
+      "producer": "EXEC",
+      "consumer": "EVAL",
+      "interface": "pre-order entry gate",
+      "identity_scope": "executionMode:brokerId:accountId:assetClass:symbol:timeframe proposed quantity and equity",
+      "units": "USD / shares / account thresholds",
+      "time_semantics": "before provider/webhook/state side effects",
+      "authority": "conditional veto when eval/TTP enabled",
+      "observable_side_effect": "none",
+      "implementation_status": "conditional",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/OrderExecutor.js",
+          "line": 3445,
+          "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76"
+        },
+        {
+          "path": "core/EvalRuleEngine.js",
+          "line": 22,
+          "sha256": "4d6c6418914f9da34212333750e2a3955ccbd836d1c9dadf27b61f7a5b7a0413"
+        }
+      ],
+      "map_group": "execution",
+      "producer_process": "bot",
+      "consumer_process": "bot"
+    },
+    {
+      "id": "E27",
+      "producer": "EXEC",
+      "consumer": "STATE",
+      "interface": "reserve, persist intent, apply fill",
+      "identity_scope": "executionMode:brokerId:accountId:assetClass:symbol:timeframe clientOrderId/fillId/tradeRevision",
+      "units": "USD notional, shares/base qty, net fees/PnL",
+      "time_semantics": "reservation before awaits; cumulative provider fills become deltas",
+      "authority": "single-asset and state mutation owner",
+      "observable_side_effect": "active/pending state and durable order intent",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/OrderExecutor.js",
+          "line": 3023,
+          "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76"
+        },
+        {
+          "path": "core/StateManager.js",
+          "line": 3444,
+          "sha256": "9eb964c9622d1b4ec899b70fb4c84202e165d2a228dc65e3d047bd2d84ecccaf"
+        }
+      ],
+      "map_group": "execution",
+      "producer_process": "bot",
+      "consumer_process": "bot / state files"
+    },
+    {
+      "id": "E28",
+      "producer": "EXEC",
+      "consumer": "ROUTER",
+      "interface": "live provider submit/read",
+      "identity_scope": "executionMode:brokerId:accountId:assetClass:symbol:timeframe client order identity",
+      "units": "shares/base quantity and price",
+      "time_semantics": "submit once; reconcile unknown receipt before another order",
+      "authority": "only live route; current boot config is paper",
+      "observable_side_effect": "broker request",
+      "implementation_status": "conditional",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/OrderExecutor.js",
+          "line": 56,
+          "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76"
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "line": 3839,
+          "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76"
+        }
+      ],
+      "map_group": "execution",
+      "producer_process": "bot",
+      "consumer_process": "bot"
+    },
+    {
+      "id": "E29",
+      "producer": "ROUTER",
+      "consumer": "BROKER",
+      "interface": "owned adapter request",
+      "identity_scope": "explicit symbol and broker/account identity",
+      "units": "quantityUnit and cumulative provider evidence",
+      "time_semantics": "acknowledgement differs from confirmed fills",
+      "authority": "no default-symbol fallback routing",
+      "observable_side_effect": "provider order/read/cancel",
+      "implementation_status": "conditional",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/OrderRouter.js",
+          "line": 149,
+          "sha256": "2413addbfeb41edce08d11096c5a98d1b08d4a389519c7195bd3b2259cb6bf2b"
+        },
+        {
+          "path": "kraken_adapter_simple.js",
+          "line": 500,
+          "sha256": "4078a049b53a52ec7b235dacf857b47ca92ef5bcff5d3617fb566cd25e7fc5bf"
+        }
+      ],
+      "map_group": "execution",
+      "producer_process": "bot",
+      "consumer_process": "bot / external broker boundary"
+    },
+    {
+      "id": "E30",
+      "producer": "EXEC",
+      "consumer": "FEE",
+      "interface": "simulation fee/slippage calculation",
+      "identity_scope": "trade leg / fee model",
+      "units": "USD fee; percent fraction; per-share minimum",
+      "time_semantics": "fill time, same configuration owner",
+      "authority": "configured estimates distinct from broker fees",
+      "observable_side_effect": "none",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/OrderExecutor.js",
+          "line": 3806,
+          "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76"
+        },
+        {
+          "path": "core/FeeModel.js",
+          "line": 113,
+          "sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a"
+        }
+      ],
+      "map_group": "execution",
+      "producer_process": "bot",
+      "consumer_process": "bot / historical recorder"
+    },
+    {
+      "id": "E31",
+      "producer": "STATE",
+      "consumer": "EXIT",
+      "interface": "active trade snapshot and current market",
+      "identity_scope": "tradeId, own symbol/frame, policyHash",
+      "units": "remaining quantity, current price, profit fraction",
+      "time_semantics": "per-candle plus live exit monitor; pending intent suppresses duplication",
+      "authority": "strategy policy decides exit intent",
+      "observable_side_effect": "none",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/ProfitExitPlanner.js",
+          "line": 314,
+          "sha256": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3"
+        },
+        {
+          "path": "run-empire-v2.js",
+          "line": 2655,
+          "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8"
+        }
+      ],
+      "map_group": "execution",
+      "producer_process": "bot / state files",
+      "consumer_process": "bot"
+    },
+    {
+      "id": "E32",
+      "producer": "EXIT",
+      "consumer": "EXEC",
+      "interface": "exit plan execution",
+      "identity_scope": "tradeId/expected revision/own frame",
+      "units": "exit fraction of remaining quantity",
+      "time_semantics": "only after owned exit evaluation",
+      "authority": "executor records actual result",
+      "observable_side_effect": "exit request and fill application",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/TradingLoop.js",
+          "line": 1496,
+          "sha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e"
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "line": 3536,
+          "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76"
+        }
+      ],
+      "map_group": "execution",
+      "producer_process": "bot",
+      "consumer_process": "bot"
+    },
+    {
+      "id": "E33",
+      "producer": "EXEC",
+      "consumer": "RISK",
+      "interface": "confirmed own-fill result",
+      "identity_scope": "executionMode:brokerId:accountId:assetClass:symbol:timeframe fill id",
+      "units": "realized net USD",
+      "time_semantics": "after accepted fill",
+      "authority": "reporting/reconciliation only",
+      "observable_side_effect": "in-memory PnL and drawdown state",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/OrderExecutor.js",
+          "line": 5044,
+          "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76"
+        },
+        {
+          "path": "core/RiskManager.js",
+          "line": 114,
+          "sha256": "4b7ba8b85de938eb410e2053764eb92f4799ffea8fd08e571afbaf48c19b23f0"
+        }
+      ],
+      "map_group": "execution",
+      "producer_process": "bot",
+      "consumer_process": "bot"
+    },
+    {
+      "id": "E34",
+      "producer": "EXEC",
+      "consumer": "JOURNAL",
+      "interface": "entry/exit facts",
+      "identity_scope": "immutable account scope plus fill identity",
+      "units": "gross/net USD, allocated entry fee, remaining qty",
+      "time_semantics": "fill event time; partial/full explicit",
+      "authority": "journal reports accepted execution facts",
+      "observable_side_effect": "append ledger",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/OrderExecutor.js",
+          "line": 4899,
+          "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76"
+        },
+        {
+          "path": "core/TradeJournal.js",
+          "line": 911,
+          "sha256": "b44734bdbc0db3f415c8a6da94b2472e03fa87f413bd3eeacdb21a79e7c51e97"
+        }
+      ],
+      "map_group": "execution",
+      "producer_process": "bot",
+      "consumer_process": "bot / journal files"
+    },
+    {
+      "id": "E35",
+      "producer": "JOURNAL",
+      "consumer": "REPLAY",
+      "interface": "entry/exit context capture",
+      "identity_scope": "orderId and complete scope",
+      "units": "OHLC and immutable recorded reasoning",
+      "time_semantics": "entry/exit ms; post-exit closed bars separately",
+      "authority": "replay is observer; gaps visible",
+      "observable_side_effect": "atomic replay files",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/TradeJournalBridge.js",
+          "line": 1102,
+          "sha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5"
+        },
+        {
+          "path": "core/TradeReplayCapture.js",
+          "line": 217,
+          "sha256": "9486de296e800801415d41c752edbcccdf98646905d8e9fb15beef5eafef879a"
+        }
+      ],
+      "map_group": "execution",
+      "producer_process": "bot / journal files",
+      "consumer_process": "bot / replay files"
+    },
+    {
+      "id": "E36",
+      "producer": "BOT",
+      "consumer": "TRACE",
+      "interface": "runtime trace/ledger/audit",
+      "identity_scope": "scope plus trace/signal/order ids",
+      "units": "typed event facts; redacted errors",
+      "time_semantics": "source event time and wall-clock log time",
+      "authority": "observation only; persistence failure possible",
+      "observable_side_effect": "WS/log/alert writes as configured",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/TraceSpine.js",
+          "line": 315,
+          "sha256": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5"
+        },
+        {
+          "path": "core/RuntimeAuditSink.js",
+          "line": 416,
+          "sha256": "66b08094c50cad8179b75f138fe0bd4689cc35bd66720629ef93d19196cb1704"
+        }
+      ],
+      "map_group": "execution",
+      "producer_process": "ogz-prime-v2",
+      "consumer_process": "bot and services"
+    },
+    {
+      "id": "E37",
+      "producer": "LOOP",
+      "consumer": "PATTERN",
+      "interface": "analyzePatterns with captured indicators",
+      "identity_scope": "executionMode:brokerId:accountId:assetClass:symbol:timeframe",
+      "units": "native candles and indicators; nine normalized features inside pattern producer",
+      "time_semantics": "current captured market context",
+      "authority": "unavailable features remain unavailable",
+      "observable_side_effect": "none",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/TradingLoop.js",
+          "line": 1994,
+          "sha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e"
+        },
+        {
+          "path": "core/FeatureExtractor.js",
+          "line": 98,
+          "sha256": "b5be346ab3c8d62be1c42b2ca81b7161ff1c26f7b9bbd918e1cdab352ae7daf4"
+        }
+      ],
+      "map_group": "learning",
+      "producer_process": "bot",
+      "consumer_process": "bot"
+    },
+    {
+      "id": "E38",
+      "producer": "PATTERN",
+      "consumer": "BANK",
+      "interface": "recordObservation and scoped confidence",
+      "identity_scope": "executionMode:brokerId:accountId:assetClass:symbol:timeframe",
+      "units": "features / sample counts / learned confidence fraction",
+      "time_semantics": "observation timestamp and decay age",
+      "authority": "learned matching, no direct broker authority",
+      "observable_side_effect": "memory observation and conditional bank persistence",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/EnhancedPatternRecognition.js",
+          "line": 594,
+          "sha256": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e"
+        },
+        {
+          "path": "core/UnifiedPatternMemory.js",
+          "line": 283,
+          "sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712"
+        }
+      ],
+      "map_group": "learning",
+      "producer_process": "bot",
+      "consumer_process": "bot / bank files"
+    },
+    {
+      "id": "E39",
+      "producer": "EXEC",
+      "consumer": "BANK",
+      "interface": "record trade outcome",
+      "identity_scope": "executionMode:brokerId:accountId:assetClass:symbol:timeframe entry feature vector",
+      "units": "net USD, return fraction, hold ms",
+      "time_semantics": "confirmed outcome time",
+      "authority": "learn only accepted outcomes",
+      "observable_side_effect": "learned outcome history",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/OrderExecutor.js",
+          "line": 5035,
+          "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76"
+        },
+        {
+          "path": "core/UnifiedPatternMemory.js",
+          "line": 315,
+          "sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712"
+        }
+      ],
+      "map_group": "learning",
+      "producer_process": "bot",
+      "consumer_process": "bot / bank files"
+    },
+    {
+      "id": "E40",
+      "producer": "BANK",
+      "consumer": "BANK",
+      "interface": "load existing backtest bank",
+      "identity_scope": "executionMode:brokerId:accountId:assetClass:symbol:timeframe backtest ticker storage bucket",
+      "units": "version-2 records / confidence fraction",
+      "time_semantics": "constructor before analysis; freshStart does not block read",
+      "authority": "actual production constructor read observed with synthetic bank",
+      "observable_side_effect": "in-memory learned records loaded; fixture observed confidence 1",
+      "implementation_status": "source_connected",
+      "evidence_level": "isolated_observed",
+      "anchors": [
+        {
+          "path": "core/UnifiedPatternMemory.js",
+          "line": 233,
+          "sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712"
+        },
+        {
+          "path": "core/UnifiedPatternMemory.js",
+          "line": 724,
+          "sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712"
+        }
+      ],
+      "map_group": "learning",
+      "producer_process": "bot / bank files",
+      "consumer_process": "bot / bank files"
+    },
+    {
+      "id": "E41",
+      "producer": "LOOP",
+      "consumer": "TRAI",
+      "interface": "async observer request",
+      "identity_scope": "executionMode:brokerId:accountId:assetClass:symbol:timeframe captured decision context",
+      "units": "confidence and market features",
+      "time_semantics": "not awaited for trade execution",
+      "authority": "TRAI opinion does not veto current trade path",
+      "observable_side_effect": "none",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/TradingLoop.js",
+          "line": 1460,
+          "sha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e"
+        },
+        {
+          "path": "core/TRAIDecisionModule.js",
+          "line": 289,
+          "sha256": "b0f50bb1a43f353ce8608812815a24dc5a35f335bf69a08500b508b32209d701"
+        }
+      ],
+      "map_group": "learning",
+      "producer_process": "bot",
+      "consumer_process": "bot"
+    },
+    {
+      "id": "E42",
+      "producer": "TRAI",
+      "consumer": "PACK",
+      "interface": "harvested pack evaluate",
+      "identity_scope": "dimensions from signal/context; no full account scope",
+      "units": "confidence multiplier",
+      "time_semantics": "per observer decision",
+      "authority": "adjust observer confidence only",
+      "observable_side_effect": "none",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/TRAIDecisionModule.js",
+          "line": 231,
+          "sha256": "b0f50bb1a43f353ce8608812815a24dc5a35f335bf69a08500b508b32209d701"
+        },
+        {
+          "path": "core/TRAIPatternIntegration.js",
+          "line": 75,
+          "sha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e"
+        }
+      ],
+      "map_group": "learning",
+      "producer_process": "bot",
+      "consumer_process": "bot / supplied pack"
+    },
+    {
+      "id": "E43",
+      "producer": "TRAI",
+      "consumer": "LLM",
+      "interface": "reasoning or query generation",
+      "identity_scope": "provider/model and selected context",
+      "units": "tokens/text",
+      "time_semantics": "conditional borderline/query request",
+      "authority": "model returns text, not broker commands",
+      "observable_side_effect": "provider/model request when configured",
+      "implementation_status": "conditional",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/TRAIDecisionModule.js",
+          "line": 298,
+          "sha256": "b0f50bb1a43f353ce8608812815a24dc5a35f335bf69a08500b508b32209d701"
+        },
+        {
+          "path": "core/trai_core.js",
+          "line": 478,
+          "sha256": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810"
+        }
+      ],
+      "map_group": "learning",
+      "producer_process": "bot",
+      "consumer_process": "bot or relay / provider boundary"
+    },
+    {
+      "id": "E44",
+      "producer": "TRAI",
+      "consumer": "TOOLS",
+      "interface": "conversation retrieval and explicit toolbox capability",
+      "identity_scope": "configured repo root and JSONL memory path",
+      "units": "text records / search result lines",
+      "time_semantics": "recent history and explicit calls",
+      "authority": "no automatic tool invocation proved",
+      "observable_side_effect": "conversation store append/read; explicit file reads only",
+      "implementation_status": "conditional",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/trai_core.js",
+          "line": 873,
+          "sha256": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810"
+        },
+        {
+          "path": "trai_brain/memory_store.js",
+          "line": 157,
+          "sha256": "6516ce04653475b4b71595c78ee7fbfe0e15e8c7ed77db6a7016edcea3afff96"
+        }
+      ],
+      "map_group": "learning",
+      "producer_process": "bot",
+      "consumer_process": "bot / repo and memory files"
+    },
+    {
+      "id": "E45",
+      "producer": "RELAY",
+      "consumer": "LLM",
+      "interface": "HTTP analyze to configured model",
+      "identity_scope": "request prompt/maxTokens; no route session gate",
+      "units": "text and requested token count",
+      "time_semantics": "per HTTP request",
+      "authority": "relay can incur provider calls without WS authentication",
+      "observable_side_effect": "model request and HTTP response",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "ogzprime-ssl-server.js",
+          "line": 505,
+          "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159"
+        },
+        {
+          "path": "ogzprime-ssl-server.js",
+          "line": 616,
+          "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159"
+        }
+      ],
+      "map_group": "services",
+      "producer_process": "ogz-dashboard",
+      "consumer_process": "bot or relay / provider boundary"
+    },
+    {
+      "id": "E46",
+      "producer": "RELAY",
+      "consumer": "NEWS",
+      "interface": "market/news enrichment",
+      "identity_scope": "resolved symbol and configured provider",
+      "units": "price/news/filing facts plus timestamps",
+      "time_semantics": "request/cache TTL; SEC lag and ARK daily snapshots",
+      "authority": "display/reasoning only in traced path",
+      "observable_side_effect": "external reads",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "ogzprime-ssl-server.js",
+          "line": 523,
+          "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159"
+        },
+        {
+          "path": "core/NewsSearchProvider.js",
+          "line": 510,
+          "sha256": "332d4015b794b16b5b561293b6d793f8fa9d3bb539035f703582e917b413b324"
+        }
+      ],
+      "map_group": "services",
+      "producer_process": "ogz-dashboard",
+      "consumer_process": "relay or TRAI / external providers"
+    },
+    {
+      "id": "E47",
+      "producer": "UI",
+      "consumer": "AUTH",
+      "interface": "session then one-use WS ticket",
+      "identity_scope": "session cookie / ephemeral ticket",
+      "units": "opaque authentication tokens",
+      "time_semantics": "TTL and one-time consumption",
+      "authority": "configured secret authenticates session; no customer subscription binding observed",
+      "observable_side_effect": "session/ticket memory and secure cookie",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "public/js/websocket.js",
+          "line": 200,
+          "sha256": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532"
+        },
+        {
+          "path": "server/dashboard-session-auth.js",
+          "line": 1,
+          "sha256": "75db263f518c07ae28ec9f84331daa60f7f791b92dd9388e8493ce0709722b23"
+        }
+      ],
+      "map_group": "services",
+      "producer_process": "browser",
+      "consumer_process": "relay"
+    },
+    {
+      "id": "E48",
+      "producer": "AUTH",
+      "consumer": "RELAY",
+      "interface": "WS authenticate and identify",
+      "identity_scope": "connectionId and bot/dashboard role",
+      "units": "opaque ticket or server-side bot secret",
+      "time_semantics": "connection lifetime",
+      "authority": "bot ownership requires raw bot authentication; dashboard restricted",
+      "observable_side_effect": "none",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "ogzprime-ssl-server.js",
+          "line": 1913,
+          "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159"
+        },
+        {
+          "path": "ogzprime-ssl-server.js",
+          "line": 1959,
+          "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159"
+        }
+      ],
+      "map_group": "services",
+      "producer_process": "relay",
+      "consumer_process": "ogz-dashboard"
+    },
+    {
+      "id": "E49",
+      "producer": "BOT",
+      "consumer": "RELAY",
+      "interface": "state/trade/receipt broadcast",
+      "identity_scope": "executionMode:brokerId:accountId:assetClass:symbol:timeframe owner connection id",
+      "units": "prices, quantities, net USD, configuration revisions",
+      "time_semantics": "live event and snapshot timestamps",
+      "authority": "bot owns trading facts; relay attaches connection owner",
+      "observable_side_effect": "cached frames and fan-out",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "ogzprime-ssl-server.js",
+          "line": 2190,
+          "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159"
+        },
+        {
+          "path": "core/BotStateFrame.js",
+          "line": 85,
+          "sha256": "873a02e9ee1ed1d0e484b05db41190dfabdaaaa35d614bc940770fd019aefb4e"
+        }
+      ],
+      "map_group": "services",
+      "producer_process": "ogz-prime-v2",
+      "consumer_process": "ogz-dashboard"
+    },
+    {
+      "id": "E50",
+      "producer": "RELAY",
+      "consumer": "UI",
+      "interface": "authenticated data delivery",
+      "identity_scope": "selected symbol/frame and message owner",
+      "units": "dashboard DTOs",
+      "time_semantics": "message time and source time; no live health proof here",
+      "authority": "display only unless explicit command",
+      "observable_side_effect": "none",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "ogzprime-ssl-server.js",
+          "line": 2206,
+          "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159"
+        },
+        {
+          "path": "public/js/websocket.js",
+          "line": 420,
+          "sha256": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532"
+        }
+      ],
+      "map_group": "services",
+      "producer_process": "ogz-dashboard",
+      "consumer_process": "browser"
+    },
+    {
+      "id": "E51",
+      "producer": "UI",
+      "consumer": "LOAD",
+      "interface": "get/save settings routed through owning bot",
+      "identity_scope": "ownerId/requestId/expectedRevision/sourceHash",
+      "units": "validated field values",
+      "time_semantics": "optimistic concurrency receipt",
+      "authority": "bot ConfigLoader sole settings writer",
+      "observable_side_effect": "canonical settings atomic save if accepted",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "public/js/panels/configuration-settings.js",
+          "line": 542,
+          "sha256": "cc187751605195eae2a9afbd69e56c90061bf59259a50413f15a300ca0ea6c43"
+        },
+        {
+          "path": "foundation/ConfigLoader.js",
+          "line": 4267,
+          "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b"
+        }
+      ],
+      "map_group": "services",
+      "producer_process": "browser",
+      "consumer_process": "each service process"
+    },
+    {
+      "id": "E52",
+      "producer": "UI",
+      "consumer": "STATE",
+      "interface": "update_trade_stop routed through owning bot",
+      "identity_scope": "tradeId/scopeKey/ownerId/expectedTradeRevision",
+      "units": "positive absolute stop price",
+      "time_semantics": "idempotent request; receipt says effective next exit evaluation",
+      "authority": "trade-specific operator stop update; frozen entry policy preserved",
+      "observable_side_effect": "trade revision and operator stop persistence",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "public/js/panels/open-positions.js",
+          "line": 820,
+          "sha256": "028e61b2d6ef3024705ec84eb4f7e0c91b861305a7c452bbb45851fe6df3b19f"
+        },
+        {
+          "path": "core/StateManager.js",
+          "line": 3054,
+          "sha256": "9eb964c9622d1b4ec899b70fb4c84202e165d2a228dc65e3d047bd2d84ecccaf"
+        }
+      ],
+      "map_group": "services",
+      "producer_process": "browser",
+      "consumer_process": "bot / state files"
+    },
+    {
+      "id": "E53",
+      "producer": "UI",
+      "consumer": "REPLAY",
+      "interface": "request_replay through relay and journal bridge",
+      "identity_scope": "orderId and scopeKey",
+      "units": "persisted candles and recorded rationale",
+      "time_semantics": "recorded event times, not synthesized explanation",
+      "authority": "authenticated read only",
+      "observable_side_effect": "none",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "public/js/panels/trade-replay.js",
+          "line": 778,
+          "sha256": "559caca221a5fff324534ac7e4b617674b792211b533f18ca3c3671ba540480f"
+        },
+        {
+          "path": "core/TradeJournalBridge.js",
+          "line": 1545,
+          "sha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5"
+        }
+      ],
+      "map_group": "services",
+      "producer_process": "browser",
+      "consumer_process": "bot / replay files"
+    },
+    {
+      "id": "E54",
+      "producer": "FEED",
+      "consumer": "RELAY",
+      "interface": "independent market data events",
+      "identity_scope": "symbol; provider source",
+      "units": "price, base qty, USD CVD",
+      "time_semantics": "provider event ms and receipt/cache time",
+      "authority": "does not require bot availability; no order authority",
+      "observable_side_effect": "public-feed subscription and display events",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/CryptoMarketFeed.js",
+          "line": 163,
+          "sha256": "62cf9a4840c9ea8519c752ac09bd6854aba0b4887c5bb336cec50194dd74b489"
+        },
+        {
+          "path": "ogzprime-ssl-server.js",
+          "line": 2272,
+          "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159"
+        }
+      ],
+      "map_group": "services",
+      "producer_process": "relay",
+      "consumer_process": "ogz-dashboard"
+    },
+    {
+      "id": "E55",
+      "producer": "PUBLIC",
+      "consumer": "CHECKOUT",
+      "interface": "tier checkout POST",
+      "identity_scope": "starter/core/pro browser tier",
+      "units": "subscription price id",
+      "time_semantics": "button request",
+      "authority": "checkout resolves configured tier mapping",
+      "observable_side_effect": "none",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "public/pricing.html",
+          "line": 162,
+          "sha256": "4cae45f5dec39868c14f04f1f7478c9bfdaeaae6aad7b2d82113c2a1afc38dbe"
+        },
+        {
+          "path": "public/stripe-checkout.js",
+          "line": 77,
+          "sha256": "262a7b9a515f51539b71f13c6f53dfbcc102121800b591ac5641e199519203ef"
+        }
+      ],
+      "map_group": "product",
+      "producer_process": "browser",
+      "consumer_process": "ogz-stripe"
+    },
+    {
+      "id": "E56",
+      "producer": "CHECKOUT",
+      "consumer": "STRIPE",
+      "interface": "create subscription checkout",
+      "identity_scope": "configured price id and trial days",
+      "units": "currency/price managed by Stripe",
+      "time_semantics": "trial begins according to external service",
+      "authority": "external payment truth; not contacted",
+      "observable_side_effect": "external checkout session",
+      "implementation_status": "external_unverified",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "public/stripe-checkout.js",
+          "line": 83,
+          "sha256": "262a7b9a515f51539b71f13c6f53dfbcc102121800b591ac5641e199519203ef"
+        }
+      ],
+      "map_group": "product",
+      "producer_process": "ogz-stripe",
+      "consumer_process": "external"
+    },
+    {
+      "id": "E57",
+      "producer": "STRIPE",
+      "consumer": "PUBLIC",
+      "interface": "redirect to success URL",
+      "identity_scope": "session id in configured URL; page does not verify it",
+      "units": "static success claims",
+      "time_semantics": "after redirect or direct page access",
+      "authority": "redirect is not entitlement proof",
+      "observable_side_effect": "none",
+      "implementation_status": "external_unverified",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "public/stripe-checkout.js",
+          "line": 93,
+          "sha256": "262a7b9a515f51539b71f13c6f53dfbcc102121800b591ac5641e199519203ef"
+        },
+        {
+          "path": "public/success.html",
+          "line": 24,
+          "sha256": "cf5279e475c72ed39f12e7c2207de5244cdda8f2df1e5a5312de21220c3b4f18"
+        }
+      ],
+      "map_group": "product",
+      "producer_process": "external",
+      "consumer_process": "browser"
+    },
+    {
+      "id": "E58",
+      "producer": "PUBLIC",
+      "consumer": "DIST",
+      "interface": "package/download presentation",
+      "identity_scope": "customer/license placeholders versus build output",
+      "units": "zip artifact",
+      "time_semantics": "manual build; portal simulated delay",
+      "authority": "no proved payment-to-provisioning edge",
+      "observable_side_effect": "none",
+      "implementation_status": "conditional",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "public/distribution-portal.html",
+          "line": 800,
+          "sha256": "0c001f0f072205de0c993ec80fba036b19577e2f28f4b1f429df3b6729ca1b1b"
+        },
+        {
+          "path": "deploy/create-package.sh",
+          "line": 17,
+          "sha256": "b40a8e666f22d08f18a69ef525fbd671bbf90fa6a637999d7ad53188917c69ea"
+        }
+      ],
+      "map_group": "product",
+      "producer_process": "browser",
+      "consumer_process": "browser / operator build shell"
+    },
+    {
+      "id": "E59",
+      "producer": "DESC",
+      "consumer": "LOAD",
+      "interface": "typed backtest run descriptor",
+      "identity_scope": "broker/asset/symbol/frame/report/state paths",
+      "units": "JSON schemaVersion 1",
+      "time_semantics": "worker startup",
+      "authority": "allowlisted overrides; isolated caller required",
+      "observable_side_effect": "none",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "tools/backtest-worker-env.js",
+          "line": 82,
+          "sha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473"
+        },
+        {
+          "path": "foundation/ConfigLoader.js",
+          "line": 772,
+          "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b"
+        }
+      ],
+      "map_group": "historical",
+      "producer_process": "operator / worker controller",
+      "consumer_process": "each service process"
+    },
+    {
+      "id": "E60",
+      "producer": "DESC",
+      "consumer": "BOT",
+      "interface": "spawn same runner",
+      "identity_scope": "unique report/state id; legacy shared data directory",
+      "units": "process plus descriptor",
+      "time_semantics": "single/parallel worker lifetime",
+      "authority": "actual production entry point; external services false",
+      "observable_side_effect": "child worker and report files",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "tools/parallel-backtest.js",
+          "line": 366,
+          "sha256": "07dbefc865903c5100e93119015656d839c953ec877ce5ef73dc5c0833a73e72"
+        },
+        {
+          "path": "tools/single-backtest.js",
+          "line": 149,
+          "sha256": "5417027ed2cb97420f8638408cc086978ec72d1ed9827f8167cadefdd406ccc4"
+        }
+      ],
+      "map_group": "historical",
+      "producer_process": "operator / worker controller",
+      "consumer_process": "ogz-prime-v2"
+    },
+    {
+      "id": "E61",
+      "producer": "BOT",
+      "consumer": "BT",
+      "interface": "file-backed backtest route",
+      "identity_scope": "descriptor-selected native symbol/frame",
+      "units": "OHLCV ms timestamps",
+      "time_semantics": "historical input order",
+      "authority": "same bot composition; no runtime observation made",
+      "observable_side_effect": "none",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "run-empire-v2.js",
+          "line": 2077,
+          "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8"
+        },
+        {
+          "path": "core/BacktestRunner.js",
+          "line": 78,
+          "sha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e"
+        }
+      ],
+      "map_group": "historical",
+      "producer_process": "ogz-prime-v2",
+      "consumer_process": "isolated bot worker"
+    },
+    {
+      "id": "E62",
+      "producer": "BT",
+      "consumer": "CANDLE",
+      "interface": "feed actual production processor",
+      "identity_scope": "validated file symbol/frame",
+      "units": "native OHLCV",
+      "time_semantics": "one historical bar at a time; no local native-frame fabrication",
+      "authority": "historical event producer",
+      "observable_side_effect": "none",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/BacktestRunner.js",
+          "line": 212,
+          "sha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e"
+        }
+      ],
+      "map_group": "historical",
+      "producer_process": "isolated bot worker",
+      "consumer_process": "bot"
+    },
+    {
+      "id": "E63",
+      "producer": "BT",
+      "consumer": "LOOP",
+      "interface": "invoke actual production analysis",
+      "identity_scope": "same single-symbol/native-frame scope",
+      "units": "same decision inputs",
+      "time_semantics": "historical candle time",
+      "authority": "production strategy/executor path reused",
+      "observable_side_effect": "none",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/BacktestRunner.js",
+          "line": 212,
+          "sha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e"
+        }
+      ],
+      "map_group": "historical",
+      "producer_process": "isolated bot worker",
+      "consumer_process": "bot"
+    },
+    {
+      "id": "E64",
+      "producer": "EXEC",
+      "consumer": "REC",
+      "interface": "closed simulation fill record",
+      "identity_scope": "executionMode:brokerId:accountId:assetClass:symbol:timeframe trade identity",
+      "units": "quantity, price, configured fees, net USD",
+      "time_semantics": "entry/exit historical times",
+      "authority": "recorder is called before StateManager.applyFill on the examined simulated exit branches; atomic agreement not proved",
+      "observable_side_effect": "in-memory rows and CSV/report output",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/OrderExecutor.js",
+          "line": 4711,
+          "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76"
+        },
+        {
+          "path": "core/BacktestRecorder.js",
+          "line": 170,
+          "sha256": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6"
+        }
+      ],
+      "map_group": "historical",
+      "producer_process": "bot",
+      "consumer_process": "bot worker / report files"
+    },
+    {
+      "id": "E65",
+      "producer": "BT",
+      "consumer": "STATE",
+      "interface": "end-window direct close",
+      "identity_scope": "active trade id",
+      "units": "last candle price / remaining quantity",
+      "time_semantics": "last input candle; bypasses ordinary recorder route",
+      "authority": "separate bookkeeping close, windowEndPositions metadata",
+      "observable_side_effect": "state closed without equivalent recorder row",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/BacktestRunner.js",
+          "line": 295,
+          "sha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e"
+        }
+      ],
+      "map_group": "historical",
+      "producer_process": "isolated bot worker",
+      "consumer_process": "bot / state files"
+    },
+    {
+      "id": "E66",
+      "producer": "REC",
+      "consumer": "CC",
+      "interface": "CSV upload analysis",
+      "identity_scope": "uploaded rows and trade columns",
+      "units": "PnL USD and CSV entry/exit times",
+      "time_semantics": "browser FileReader; no backend run request",
+      "authority": "analysis only",
+      "observable_side_effect": "browser charts/localStorage",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/BacktestRecorder.js",
+          "line": 435,
+          "sha256": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6"
+        },
+        {
+          "path": "public/command-center.html",
+          "line": 262,
+          "sha256": "6bcaf43a6bf873c085a53851be362d6e7bc570fffd7e547e1481d0a9c7114fd2"
+        }
+      ],
+      "map_group": "historical",
+      "producer_process": "bot worker / report files",
+      "consumer_process": "browser"
+    },
+    {
+      "id": "E67",
+      "producer": "REC",
+      "consumer": "HARVEST",
+      "interface": "report trade/dimension aggregation",
+      "identity_scope": "strategy/day/session/hold/confidenceTier/exitType",
+      "units": "counts, wins/losses, net USD",
+      "time_semantics": "offline report history",
+      "authority": "harvest output, not direct live-bank mutation",
+      "observable_side_effect": "none",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "tools/harvest-pattern-pack.js",
+          "line": 138,
+          "sha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa"
+        }
+      ],
+      "map_group": "historical",
+      "producer_process": "bot worker / report files",
+      "consumer_process": "offline tool"
+    },
+    {
+      "id": "E68",
+      "producer": "HARVEST",
+      "consumer": "PACK",
+      "interface": "version-2 harvested dimension pack",
+      "identity_scope": "producer strategy/confidenceTier/exitType absent or renamed at consumer",
+      "units": "confidence multiplier / empirical rates",
+      "time_semantics": "offline pack load then observer evaluation",
+      "authority": "actual producer/consumer mismatch observed with synthetic aggregate",
+      "observable_side_effect": "pack loads but produced dimensions cannot match",
+      "implementation_status": "source_connected",
+      "evidence_level": "isolated_observed",
+      "anchors": [
+        {
+          "path": "tools/harvest-pattern-pack.js",
+          "line": 202,
+          "sha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa"
+        },
+        {
+          "path": "core/TRAIPatternIntegration.js",
+          "line": 148,
+          "sha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e"
+        }
+      ],
+      "map_group": "learning",
+      "producer_process": "offline tool",
+      "consumer_process": "bot / supplied pack"
+    },
+    {
+      "id": "E69",
+      "producer": "ALTBT",
+      "consumer": "ALTBT",
+      "interface": "runSimpleBacktest HTTP path",
+      "identity_scope": "job id and request parameters",
+      "units": "own simplified signal/SLTP result",
+      "time_semantics": "separate async server job",
+      "authority": "not the production runner or configured PM2 service",
+      "observable_side_effect": "separate result files and WS updates",
+      "implementation_status": "conditional",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "backtest/backtest-api.js",
+          "line": 406,
+          "sha256": "42e709f3f9daabdb8bbdbc52bc44f490d7065f64c57879d9c2f8a6548be27b97"
+        },
+        {
+          "path": "backtest/backtest-api.js",
+          "line": 785,
+          "sha256": "42e709f3f9daabdb8bbdbc52bc44f490d7065f64c57879d9c2f8a6548be27b97"
+        }
+      ],
+      "map_group": "historical",
+      "producer_process": "optional separate Node process",
+      "consumer_process": "optional separate Node process"
+    },
+    {
+      "id": "E70",
+      "producer": "PINE",
+      "consumer": "PINE",
+      "interface": "generate wrapper and evaluate AST",
+      "identity_scope": "Pine source / generated module",
+      "units": "signal direction/confidence and entry/exit levels",
+      "time_semantics": "separate runtime session per generated module",
+      "authority": "no automatic runner registration found",
+      "observable_side_effect": "generated JavaScript module",
+      "implementation_status": "conditional",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "pine-transpiler/tools/pine-import.js",
+          "line": 38,
+          "sha256": "341ad22a8681d1ae320683631ff16bec8f288bbbd4ac757eed36b95ed77371a2"
+        },
+        {
+          "path": "pine-transpiler/core/PineRuntime.js",
+          "line": 871,
+          "sha256": "129939e8794fb661f0a4ec0718259a653f75192ca11649df7e4b1e258d379a52"
+        }
+      ],
+      "map_group": "product",
+      "producer_process": "offline tooling",
+      "consumer_process": "offline tooling"
+    },
+    {
+      "id": "E71",
+      "producer": "EXEC",
+      "consumer": "PROOF",
+      "interface": "optional public proof log/publication",
+      "identity_scope": "proof logger omits complete runtime account scope",
+      "units": "price/PnL/fee/partial flags",
+      "time_semantics": "wall-clock log timestamp; configured start cutoff",
+      "authority": "publication disabled in examined config; conditional mixed-account risk",
+      "observable_side_effect": "proof log and optional public JSON",
+      "implementation_status": "conditional",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "ogz-meta/claudito-logger.js",
+          "line": 601,
+          "sha256": "94f42d5a5968baacfd2ed8f6601381330d28f1cc8a0267c8bbbfd0e42d426c7d"
+        },
+        {
+          "path": "ogz-meta/claudito-logger.js",
+          "line": 427,
+          "sha256": "94f42d5a5968baacfd2ed8f6601381330d28f1cc8a0267c8bbbfd0e42d426c7d"
+        }
+      ],
+      "map_group": "product",
+      "producer_process": "bot",
+      "consumer_process": "bot optional writer / browser reader"
+    },
+    {
+      "id": "E72",
+      "producer": "PROOF",
+      "consumer": "PUBLIC",
+      "interface": "static track-record data fetch",
+      "identity_scope": "configured proof account labels and JSON files",
+      "units": "trade rows, balance, drawdown",
+      "time_semantics": "published data timestamp; not live broker truth",
+      "authority": "display only",
+      "observable_side_effect": "none",
+      "implementation_status": "source_connected",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "public/proof/track-record/app.js",
+          "line": 48,
+          "sha256": "a0cfa41b06e16dc4c46b8a690558933f8487695671091d8b683a12cb1f10833e"
+        }
+      ],
+      "map_group": "product",
+      "producer_process": "bot optional writer / browser reader",
+      "consumer_process": "browser"
+    },
+    {
+      "id": "E73",
+      "producer": "DEPLOY",
+      "consumer": "LAUNCH",
+      "interface": "SSH deployment invokes launcher",
+      "identity_scope": "workflow master ref / rsync target",
+      "units": "source files and dependency install",
+      "time_semantics": "workflow trigger",
+      "authority": "external deploy authority; not executed here",
+      "observable_side_effect": "host source replacement and process reload",
+      "implementation_status": "conditional",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": ".github/workflows/deploy.yml",
+          "line": 26,
+          "sha256": "3e40ab82322288897d1516996e646b57154f0c9880e57d14e5cc6daf8cb17537"
+        },
+        {
+          "path": ".github/workflows/deploy.yml",
+          "line": 42,
+          "sha256": "3e40ab82322288897d1516996e646b57154f0c9880e57d14e5cc6daf8cb17537"
+        }
+      ],
+      "map_group": "services",
+      "producer_process": "GitHub Actions / SSH host",
+      "consumer_process": "operator shell / PM2"
+    },
+    {
+      "id": "E74",
+      "producer": "EXEC",
+      "consumer": "BROKER",
+      "interface": "conditional webhook execution bridge",
+      "identity_scope": "symbol/action/quantity; endpoint credential reference only",
+      "units": "shares/base quantity; HTTP acknowledgement is not fill evidence",
+      "time_semantics": "await emit and reconcile before state updates",
+      "authority": "SignalStack/TTP route disabled in current config",
+      "observable_side_effect": "external HTTPS order signal",
+      "implementation_status": "conditional",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/WebhookOrderAdapter.js",
+          "line": 97,
+          "sha256": "7c15d70259bd1a502ece9fccd9dbf26bc5e4512d9ddf862399b8d4a91b7c5ec2"
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "line": 3493,
+          "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76"
+        }
+      ],
+      "map_group": "execution",
+      "producer_process": "bot",
+      "consumer_process": "bot / external broker boundary"
+    },
+    {
+      "id": "E75",
+      "producer": "EVAL",
+      "consumer": "ROUTER",
+      "interface": "conditional cutoff broker reconciliation",
+      "identity_scope": "selected broker scope; may include orphan broker stock positions",
+      "units": "absolute shares",
+      "time_semantics": "cutoff/recovery clock",
+      "authority": "bot process only; not a surviving crash flattener",
+      "observable_side_effect": "conditional cancel/close orders",
+      "implementation_status": "conditional",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/TtpCutoffEnforcer.js",
+          "line": 681,
+          "sha256": "8f9fbdc66d6818c50916511c89e8346c14f420f065097f2cd3362cfc13256876"
+        },
+        {
+          "path": "run-empire-v2.js",
+          "line": 1406,
+          "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8"
+        }
+      ],
+      "map_group": "execution",
+      "producer_process": "bot",
+      "consumer_process": "bot"
+    }
+  ]
+}

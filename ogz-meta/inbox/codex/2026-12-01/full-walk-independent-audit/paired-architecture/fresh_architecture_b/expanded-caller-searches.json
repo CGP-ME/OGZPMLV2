@@ -1,0 +1,3859 @@
+{
+  "utc": "2026-12-01T05:47:42.823271+00:00",
+  "reason": "Expand initial rg discovery after a directly imported tracked PatternBasedExitModel was omitted by rg file listing. Include explicit lexical local dependencies and application module paths. No private data or history.",
+  "rules": {
+    "pid_consumers": "getPIDController|new PIDController|onTradeClose\\(|getPositionMultiplier\\(|getRegimeBoostAdjustment\\(|getTrailMultiplier\\(",
+    "pattern_exit_evaluation": "patternExitModel|PatternBasedExitModel|\\.evaluateExit\\(",
+    "ml_connections": "MLPredictor|MLConfidence|tensorflow|NeuralNetwork|machineLearning|enableML|dynamicPositionSizer",
+    "news_execution_authority": "whale|newsSearch|/api/trai/events|NewsGuard|newsGuard|catalyst",
+    "aggregation_calls": "\\.aggregate\\(",
+    "trai_tool_calls": "runReadOnlyTool\\("
+  },
+  "files": [
+    {
+      "path": "Dockerfile",
+      "sha256": "e2d0c06f46d0b388565902d512d5c432f224a48fc0b5f5db22ec69cddcf32a4f",
+      "bytes": 2536,
+      "lines": 87,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "TierFeatureFlags.js",
+      "sha256": "273c3be752a94d47244596c8b0cc0961d291c53a3390d305813abb81d01f3d55",
+      "bytes": 8118,
+      "lines": 258,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "TradingProfileManager.js",
+      "sha256": "5a1299332b02700d9d42f377886acfcbe432d23ff2c83de96e62020e0a20e350",
+      "bytes": 595,
+      "lines": 23,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "backtest.ps1",
+      "sha256": "0b815589e2cc8dea9ea488f58c23138f2a6ec88ec9d3b8340f95318dfe492d07",
+      "bytes": 4690,
+      "lines": 106,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "backtest.sh",
+      "sha256": "9ab864e542adec22b82f534faea826a3e58c47a14f3ada942bd1080405ed900b",
+      "bytes": 4272,
+      "lines": 121,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "backtest/OptimizedBacktestEngine.js",
+      "sha256": "054de1f67f48ecf5a29b202370fb89e0593cb0a6a219114eef32fa075d6d4199",
+      "bytes": 13353,
+      "lines": 386,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "backtest/backtest-api.js",
+      "sha256": "42e709f3f9daabdb8bbdbc52bc44f490d7065f64c57879d9c2f8a6548be27b97",
+      "bytes": 21974,
+      "lines": 798,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "backtest/results/7dcf4a74-23fb-4608-b21c-cffabd800938.json",
+      "sha256": "a9ac26d42e39011663db1226ab01ca44b27a517b03cb1c6c5878de33f1e02257",
+      "bytes": 7371,
+      "lines": 293,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "backtest/results/fe2296d2-a8f1-4bd2-9024-41b6c6eed55d.json",
+      "sha256": "f9005c03f0265d533f11d0db497f0bd0a5f87ea7775101040a027af2d881d976",
+      "bytes": 484,
+      "lines": 23,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "brokers/AlpacaAdapter.js",
+      "sha256": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+      "bytes": 61647,
+      "lines": 1364,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "brokers/BinanceAdapter.js",
+      "sha256": "17e49eb1b427a9e01e4218d7d2fee497ddf98199fa8b13964a37160da1c23ec5",
+      "bytes": 19981,
+      "lines": 607,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "brokers/BrokerFactory.js",
+      "sha256": "3a5172db5d0b5b6deab3aedc494d6d289038a39b1ef5c6dc44015e582f988e6c",
+      "bytes": 2114,
+      "lines": 65,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "brokers/BrokerRegistry.js",
+      "sha256": "2533590a406e3cc1572e4dc7734e9d1502a5c23bdaa658ad326e1e74ff5d5da2",
+      "bytes": 8650,
+      "lines": 275,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "brokers/CMEAdapter.js",
+      "sha256": "7ecdaa48c48771b98ccd06fd6b4b013e13af9764a38bb7a24b6a1f42c6b641c4",
+      "bytes": 13972,
+      "lines": 443,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "brokers/CoinbaseAdapter.js",
+      "sha256": "215001f1479be30eeec43cc7507812ece939d77a91f6914ba1a29dd367ba7f79",
+      "bytes": 17638,
+      "lines": 528,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "brokers/GeminiAdapter.js",
+      "sha256": "311c25bb5733ab2fd9a0a7523b0b1eb69232c912b37a2ce4bd169f539bb5e72f",
+      "bytes": 14392,
+      "lines": 568,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "brokers/IBrokerAdapter.js",
+      "sha256": "ee21c31e3f6a11915ad9a5430fe0b906f4f09bff4dad6f4a46a07783e2cae0cb",
+      "bytes": 10399,
+      "lines": 307,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "brokers/InteractiveBrokersAdapter.js",
+      "sha256": "1f52939cac50fd97bb3b552b14b8cdae86bd198aa5e749113799f4c41f9c9f60",
+      "bytes": 15605,
+      "lines": 463,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "brokers/KrakenIBrokerAdapter.js",
+      "sha256": "8f7f045d5d7e6ec24088dc696601c8ee41522839878c3d3e7f6d9166262e6a52",
+      "bytes": 20012,
+      "lines": 586,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "brokers/OandaAdapter.js",
+      "sha256": "40a7f2aeb10136df153878c362750e0be14c3878eca50491cfdffa7c6ff6cdef",
+      "bytes": 16657,
+      "lines": 499,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "brokers/SchwabAdapter.js",
+      "sha256": "14e79b0cad51bf7d8bfcc0afa70973cfb207f9fa350c383c990de52f9a890675",
+      "bytes": 15607,
+      "lines": 584,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "brokers/TastyworksAdapter.js",
+      "sha256": "ac3dc2a9e570c1d2caa4d979dc1eae701213a44bd8f635e35d7d32d4454c929c",
+      "bytes": 15982,
+      "lines": 477,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "brokers/UpholdAdapter.js",
+      "sha256": "2aa1dd1a15ad1b7caad99e50c31820e2163614c1fadccd1de9db02cb6d47bf87",
+      "bytes": 11983,
+      "lines": 440,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "config/internals.json",
+      "sha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "bytes": 104035,
+      "lines": 2939,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+      "bytes": 136721,
+      "lines": 3931,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/AdaptiveTimeframeSelector.js",
+      "sha256": "bf899c9e1ab9a29cbabc54f464589066bf2cb6db71cfdd2c4cbdbf51217dc2ef",
+      "bytes": 9163,
+      "lines": 256,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/AssetConfigManager.js",
+      "sha256": "801919412b92a17f6a95098e4fabd4ee70be0f001241b7cf50e02ba4f19b37c1",
+      "bytes": 20534,
+      "lines": 575,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/AssetRegistry.js",
+      "sha256": "cd3041e6ed5c8e23d9fae27fafc15cc33ee001c6972426a8bad862b13e92a0d7",
+      "bytes": 5756,
+      "lines": 74,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/AtomicWrite.js",
+      "sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+      "bytes": 1724,
+      "lines": 57,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/AuthFailureGuard.js",
+      "sha256": "279a0c9a2a90512c0f241388c683c696e1da9e092de643e9f88a78aa131fcc3a",
+      "bytes": 5804,
+      "lines": 133,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "sha256": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6",
+      "bytes": 34726,
+      "lines": 807,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "sha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e",
+      "bytes": 27598,
+      "lines": 580,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/BotStateFrame.js",
+      "sha256": "873a02e9ee1ed1d0e484b05db41190dfabdaaaa35d614bc940770fd019aefb4e",
+      "bytes": 6379,
+      "lines": 181,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/CandleAggregator.js",
+      "sha256": "905ebcd54e300cf3679d250e2e4c3ba93114f62ccf0325a47bc2177807f91a8a",
+      "bytes": 6600,
+      "lines": 230,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/CandleHelper.js",
+      "sha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+      "bytes": 3845,
+      "lines": 104,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/CandlePatternDetector.js",
+      "sha256": "ccabedf2e3f2f744137a9bc0c2da14b2a3b6fedf10a92cff3a6151326f7914a8",
+      "bytes": 29749,
+      "lines": 599,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/CandleProcessor.js",
+      "sha256": "ee750ecee3ea9bffea57687ba3470a9c9b336b4677c2fc7ffda0cab39f88ddd9",
+      "bytes": 56356,
+      "lines": 1266,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/CandleStore.js",
+      "sha256": "4dfcd6b8af14c02f2f7c95e5967f5d6bd327f751b86a1b1c42923ec65e7cdfe0",
+      "bytes": 14621,
+      "lines": 363,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/ContractValidator.js",
+      "sha256": "d18f2e5f7cfae85fbaef6e943263f3408b09cd7c408a36bbc77f05fae6462b09",
+      "bytes": 15266,
+      "lines": 374,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/CryptoMarketFeed.js",
+      "sha256": "62cf9a4840c9ea8519c752ac09bd6854aba0b4887c5bb336cec50194dd74b489",
+      "bytes": 12398,
+      "lines": 322,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/DashboardBroadcaster.js",
+      "sha256": "bb3c6543e1de4a156617e65bf86b6dcce8d23b1f3fefe5f2d642592076542b0b",
+      "bytes": 7390,
+      "lines": 197,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/DashboardDepthCoalescer.js",
+      "sha256": "594026ccdfd6ce2697da4a979dfda99e6c6ba94cfa2e2a3a14b47663d519c925",
+      "bytes": 3550,
+      "lines": 118,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/DataFileInstrument.js",
+      "sha256": "f0695f028b6a16ede82c2f91781da668141900a62688c35f7e00c7a49defe4b9",
+      "bytes": 4709,
+      "lines": 129,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/DecisionAutopsyLogger.js",
+      "sha256": "bfc8289809490d509e0ddf2ab651fdac40ac3f23b89810ad204ebceea807f9ca",
+      "bytes": 2678,
+      "lines": 81,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/DecisionLedgerLogger.js",
+      "sha256": "367aa42bc0d6f2be49129b61190e446fe6b7ef806c8f6175227d36d6d0476fb1",
+      "bytes": 3932,
+      "lines": 134,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/DrawdownTracker.js",
+      "sha256": "3417b5fd6260338bae821bffd4b6728fb67f6815b5cae283289d3e8783ae5f9a",
+      "bytes": 1856,
+      "lines": 63,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/DynamicPositionSizer.js",
+      "sha256": "14f5141e872b2ff74b7c2e0cd3a245a322f065fc99905c4c77ef80f5e6bc7f29",
+      "bytes": 16498,
+      "lines": 387,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/EMACalibrator.js",
+      "sha256": "d78e50e80a3760534c45ddb4bb003405351a6e844736ca7e85c1d39aacde28c5",
+      "bytes": 6675,
+      "lines": 211,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/EnhancedPatternRecognition.js",
+      "sha256": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+      "bytes": 28324,
+      "lines": 785,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/ErrorHandler.js",
+      "sha256": "7ab8076eff5cb3264d4982f1418f0a633ff3525d212a0b61f27694c473f8e547",
+      "bytes": 4878,
+      "lines": 159,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/EvalRuleEngine.js",
+      "sha256": "4d6c6418914f9da34212333750e2a3955ccbd836d1c9dadf27b61f7a5b7a0413",
+      "bytes": 26552,
+      "lines": 752,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/EventLoopMonitor.js",
+      "sha256": "39675e75a298272cfd65ac78b6e446fed6f75acff5fb8f7cbcb093bac0580072",
+      "bytes": 7436,
+      "lines": 306,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/ExitContractManager.js",
+      "sha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+      "bytes": 47411,
+      "lines": 1111,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/FeatureExtractor.js",
+      "sha256": "b5be346ab3c8d62be1c42b2ca81b7161ff1c26f7b9bbd918e1cdab352ae7daf4",
+      "bytes": 11695,
+      "lines": 319,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/FeatureFlagManager.js",
+      "sha256": "38d64b660fe2a4e93efa6cd2c402c07d3596d641cd08ccf0fb01ed7806569efd",
+      "bytes": 9170,
+      "lines": 323,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/FeeModel.js",
+      "sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "bytes": 5238,
+      "lines": 174,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/FibonacciDetector.js",
+      "sha256": "c8973ba0b14ae27a1e7dca771b6189d72bf01cca5b28d5a1a4d42d98e4330330",
+      "bytes": 14002,
+      "lines": 372,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/IndicatorCalculator.js",
+      "sha256": "6f6f7c813740a5f02839584f87bf8dcf0b01fb57e9acee70377fe5a52e0ba155",
+      "bytes": 19723,
+      "lines": 518,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/KillSwitch.js",
+      "sha256": "92eff1dc3f5b3ddf1441b2f75c965143215be9fefee3d8043920e18e1fa81bd6",
+      "bytes": 5806,
+      "lines": 184,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/KrakenAdapterV2.js",
+      "sha256": "86d98ed9583d7e7feb3f696225142e68aeed327f8fc70e44b9a663333f6d396c",
+      "bytes": 10678,
+      "lines": 357,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/MAExtensionFilter.js",
+      "sha256": "a4244d38b06c494d0a9d2a5a628991f76514469b934ef6dd1ba4e84452c7654a",
+      "bytes": 14948,
+      "lines": 421,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/MarketRegimeDetector.js",
+      "sha256": "7e6bb22acd5f9afd75a11d72561d108a04eadfe0865aeca0adc197aafa9bc7ab",
+      "bytes": 26528,
+      "lines": 797,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/MemoryManager.js",
+      "sha256": "8a0e4790b85c378e0fc54524e8c5bebb19c28d7534eaf03996b86116ab8d082d",
+      "bytes": 5309,
+      "lines": 254,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/MessageQueue.js",
+      "sha256": "d584c8d8b13ba3f1b444128a727a67c5d9dc20c58a52d1ea8673ab09e7ae6883",
+      "bytes": 3081,
+      "lines": 119,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/ModuleAutoLoader.js",
+      "sha256": "182e0df810fd622767b0aa0ddda326210865b0ea8cc06185b25e08c35c716b78",
+      "bytes": 14212,
+      "lines": 452,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/ModuleInitializer.js",
+      "sha256": "bda4267081c6b13cf64ce3d42be79bdb12e6f1161f98a47ac1f50e7b39d45beb",
+      "bytes": 1154,
+      "lines": 39,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/MultiAssetManager.js",
+      "sha256": "9fb0f1d5fc75d7aeb5c4248d70e1e258696ea1044fcc2ad2f8efced4159d6763",
+      "bytes": 9895,
+      "lines": 277,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/NewsSearchProvider.js",
+      "sha256": "332d4015b794b16b5b561293b6d793f8fa9d3bb539035f703582e917b413b324",
+      "bytes": 24279,
+      "lines": 579,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/NtfyTraceNotifier.js",
+      "sha256": "5622808576607c3420f0cc8afca2118d5d50fd4d65f9f661e5d5100455d9946b",
+      "bytes": 6774,
+      "lines": 214,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/OgzTpoIntegration.js",
+      "sha256": "3c25f1f3463d0ddac84fa934401bab2b95a69511c01aace2547a6f2160001f35",
+      "bytes": 22375,
+      "lines": 583,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/OptimizedIndicators.js",
+      "sha256": "4d267fd3fc955b05e42732e02f679bb34cbfe91627b0078dcf784c5058df7c76",
+      "bytes": 19053,
+      "lines": 592,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+      "bytes": 267123,
+      "lines": 5835,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/OrderRouter.js",
+      "sha256": "2413addbfeb41edce08d11096c5a98d1b08d4a389519c7195bd3b2259cb6bf2b",
+      "bytes": 23257,
+      "lines": 663,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/OutputPaths.js",
+      "sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "bytes": 2815,
+      "lines": 95,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/PIDController.js",
+      "sha256": "0547d70f57b72b1a6f44ea5562a4d21036c4b31bdd4bb24711e7959ac93213d4",
+      "bytes": 12470,
+      "lines": 378,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/PatternBasedExitModel.js",
+      "sha256": "ab3976d2905f489c0d1d130fe310330cca78546c04906e8cd24998fe69dcba52",
+      "bytes": 18011,
+      "lines": 529,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/PatternMaturity.js",
+      "sha256": "4900b8a6e23206d305a5a9767d8d05ed5c15e283236f7c59f527057bd72ab878",
+      "bytes": 2970,
+      "lines": 95,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/PatternMemoryBank.js",
+      "sha256": "02a9d1c60dce0b2736d9993d008f05ed8ce85b48d8410a31449c5d9447a27707",
+      "bytes": 47488,
+      "lines": 1181,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/PatternQualityScoring.js",
+      "sha256": "7aef5d7033cc2f24dae3c31449764cb53ae8e9c9dc738f2455b761db6b0aff93",
+      "bytes": 6559,
+      "lines": 209,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/PatternScope.js",
+      "sha256": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+      "bytes": 3091,
+      "lines": 93,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/PerformanceAnalyzer.js",
+      "sha256": "c7c39eca75304124e1f9f197d0cd885759115dc7b3ade45c1ba0c5a5b8214ab2",
+      "bytes": 43881,
+      "lines": 1175,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/PerformanceDashboardIntegration.js",
+      "sha256": "ea526c5d71d26ee45d5ffa8d1197f37097727b8988524aa6c3b76761a3bde57e",
+      "bytes": 6000,
+      "lines": 205,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/PerformanceValidator.js",
+      "sha256": "a5d5b551330a5d28c6a9b218db672ae6c309d0f92620fe72cd9eb8243fffd47e",
+      "bytes": 16082,
+      "lines": 419,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/PerformanceVisualizer.js",
+      "sha256": "80014fb993ba729a067b4e2918e9de4b7cc2d9329204b8d2464a8409cd64de22",
+      "bytes": 31422,
+      "lines": 911,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/PipelineSnapshot.js",
+      "sha256": "138d289b9b45129b455f81037fe37bdbe89a914532ecfb877032cbc61348db47",
+      "bytes": 14713,
+      "lines": 492,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/PnLCalculator.js",
+      "sha256": "1179fca7b3abc8f9f4c895d0002d5d9e85f25d6634fb33fc7237aa817c688f0b",
+      "bytes": 5102,
+      "lines": 175,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/PnLTracker.js",
+      "sha256": "93d1dbd9d98e2f156e7a0dc65bb54d987cd37518c725a5c58b0fb085f04e407c",
+      "bytes": 2960,
+      "lines": 90,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/PolicyBuilder.js",
+      "sha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+      "bytes": 23884,
+      "lines": 574,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/PositionEffect.js",
+      "sha256": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0",
+      "bytes": 1250,
+      "lines": 50,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/PositionSizer.js",
+      "sha256": "e98e07537ffcf3d857871f6aff518eddd0d06c071d979620afa8a609a5dffcba",
+      "bytes": 6304,
+      "lines": 188,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/PositionTracker.js",
+      "sha256": "3ec7bcbee8f23e700a6a84985b6524e8ef708ecd10bf7b2a1160ac76fbf0f4ea",
+      "bytes": 17493,
+      "lines": 566,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/ProfitExitPlanner.js",
+      "sha256": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3",
+      "bytes": 12233,
+      "lines": 338,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/RegimeDetector.js",
+      "sha256": "f719e946821e818fbe40c2f20eaf7dda42e8bc15e6b68c664574d93f78835a48",
+      "bytes": 12458,
+      "lines": 311,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/ReplayClosedCandleBoundary.js",
+      "sha256": "dae0b940c1f11321326472449cdb78fa2271ea00e8af5dea0e9943d8d292657e",
+      "bytes": 1482,
+      "lines": 32,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/RiskManager.js",
+      "sha256": "4b7ba8b85de938eb410e2053764eb92f4799ffea8fd08e571afbaf48c19b23f0",
+      "bytes": 6150,
+      "lines": 145,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/RuntimeAuditSink.js",
+      "sha256": "66b08094c50cad8179b75f138fe0bd4689cc35bd66720629ef93d19196cb1704",
+      "bytes": 16766,
+      "lines": 469,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/RuntimeConfigProof.js",
+      "sha256": "10c053c65ceaa9787de5d936baf202bf757d2e8d82b4c5f014d850ddb8bdd790",
+      "bytes": 7356,
+      "lines": 188,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/SessionRouter.js",
+      "sha256": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563",
+      "bytes": 84696,
+      "lines": 2032,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/SingletonLock.js",
+      "sha256": "b6e89a882656150397c35e58f0b6772c582ba638f398296fc9074434961f3c84",
+      "bytes": 15479,
+      "lines": 503,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/StateManager.js",
+      "sha256": "9eb964c9622d1b4ec899b70fb4c84202e165d2a228dc65e3d047bd2d84ecccaf",
+      "bytes": 208898,
+      "lines": 5114,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+      "bytes": 136510,
+      "lines": 3121,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/Supervisor.js",
+      "sha256": "42b3891f7685e496d7899a67ad077c740b0e72babfd93fd5be9370160c88a8ac",
+      "bytes": 47360,
+      "lines": 1066,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/SupportResistanceDetector.js",
+      "sha256": "1edb5b485b880f06ac34f7c90c3d6bee4b75c421a0aecd75f9b2dc8adc06d26a",
+      "bytes": 15894,
+      "lines": 528,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/SymbolTradingContext.js",
+      "sha256": "b51a97564d335c1d1687f58de52abeadf80603ecc93def6f9d4792c7c73e117f",
+      "bytes": 7557,
+      "lines": 135,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/TRAIDecisionModule.js",
+      "sha256": "b0f50bb1a43f353ce8608812815a24dc5a35f335bf69a08500b508b32209d701",
+      "bytes": 48851,
+      "lines": 1195,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/TRAIPatternIntegration.js",
+      "sha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+      "bytes": 7940,
+      "lines": 243,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/TRAIWebContext.js",
+      "sha256": "001d8c6ce77fdd352adebed714f5d8e0f003c8c871de00ea602cc18b532d81d8",
+      "bytes": 11177,
+      "lines": 303,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/Telemetry.js",
+      "sha256": "9571ec6091e19c09a5501a67fe695b3b53ef968c6f81d79905475be448e6045a",
+      "bytes": 5773,
+      "lines": 232,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/TimeFrameManager.js",
+      "sha256": "7cf1b2a22c606c5fb831abae4d160868c40fb6862cf42dbd0a375bc7e78c7ba6",
+      "bytes": 33770,
+      "lines": 1040,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/TimeframeEngine.js",
+      "sha256": "43ce0bdd3f71d107105436ceee6f42fe61194ff40a237e0cd631f71fb99f52af",
+      "bytes": 13496,
+      "lines": 421,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/TraceSpine.js",
+      "sha256": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5",
+      "bytes": 12247,
+      "lines": 335,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/TradeIntelligenceEngine.js",
+      "sha256": "29d9e341738cf900ebda0498a639881a865081aef31880181ff5ab87fe2c28d0",
+      "bytes": 56872,
+      "lines": 1378,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/TradeJournal.js",
+      "sha256": "b44734bdbc0db3f415c8a6da94b2472e03fa87f413bd3eeacdb21a79e7c51e97",
+      "bytes": 66712,
+      "lines": 1512,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/TradeJournalBridge.js",
+      "sha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+      "bytes": 80566,
+      "lines": 1767,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/TradeNarrator.js",
+      "sha256": "47b14c6a487eb8c78cdf8f1cad0764f7fe46fd248ca916f8c21cd6dae423cae0",
+      "bytes": 35878,
+      "lines": 958,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/TradeReplayCapture.js",
+      "sha256": "9486de296e800801415d41c752edbcccdf98646905d8e9fb15beef5eafef879a",
+      "bytes": 18812,
+      "lines": 436,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "sha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e",
+      "bytes": 101360,
+      "lines": 2312,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/TtpCutoffEnforcer.js",
+      "sha256": "8f9fbdc66d6818c50916511c89e8346c14f420f065097f2cd3362cfc13256876",
+      "bytes": 37425,
+      "lines": 989,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/TwoPoleOscillator.js",
+      "sha256": "4a13da74535c91332a7bc1cbe16deb1382e1376e9576303366d2a2e46ffafba1",
+      "bytes": 20651,
+      "lines": 472,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+      "bytes": 48335,
+      "lines": 1210,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/VolumeProfile.js",
+      "sha256": "6aa7a3068825e53644623e43606582069207771e2ffe23ffb3c4963f18966c51",
+      "bytes": 15127,
+      "lines": 428,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/WebSocketManager.js",
+      "sha256": "318df3b733589c19862a36edd4e19189120e780e88ae8b8b8fe1a8777df7e98b",
+      "bytes": 19913,
+      "lines": 527,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/WebhookOrderAdapter.js",
+      "sha256": "7c15d70259bd1a502ece9fccd9dbf26bc5e4512d9ddf862399b8d4a91b7c5ec2",
+      "bytes": 11162,
+      "lines": 236,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/WhaleFilings.js",
+      "sha256": "0227af520fb17f59091d5a28466316fc0089616c0f81307fd383a35162713272",
+      "bytes": 12246,
+      "lines": 282,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/dto/DecisionLedgerSchema.js",
+      "sha256": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+      "bytes": 8013,
+      "lines": 254,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/dto/ExitContractOwnership.js",
+      "sha256": "5574b18d725b7ce0c544ccc47e39d1bd33d84cd82b6e402808a137b55ba0e3aa",
+      "bytes": 661,
+      "lines": 17,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/dto/FrozenExitPolicy.js",
+      "sha256": "76300ec0b959d5964fa14a49cefbf9614718a35b723e22e7062bb8fe84f359f4",
+      "bytes": 1475,
+      "lines": 70,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/dto/IndicatorSnapshotDTO.js",
+      "sha256": "77e2e0d313aedff1bf606fb39b4e4e802e658d0cedcf022b6994cd9c8f98b00e",
+      "bytes": 3180,
+      "lines": 85,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/exit/BreakEvenManager.js",
+      "sha256": "f2dbe9294f5b8d7d0c6d3e6eba35af76f4e825f344fbe5cd8da7dc87ebbb72b7",
+      "bytes": 2726,
+      "lines": 90,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/exit/DynamicTrailingStop.js",
+      "sha256": "736607dcf9b6a2db83e058713cf7891d43b0a1d2e299dd6003a75301bf49d52f",
+      "bytes": 10932,
+      "lines": 261,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/exit/MaxHoldChecker.js",
+      "sha256": "84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b",
+      "bytes": 1830,
+      "lines": 55,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/exit/StopLossChecker.js",
+      "sha256": "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d",
+      "bytes": 3244,
+      "lines": 86,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/exit/TakeProfitChecker.js",
+      "sha256": "cf599d44caf1f985409857a3a2d7671640a1607861e5f3a3cc617777683fbf6b",
+      "bytes": 1130,
+      "lines": 38,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/exit/TrailingStopChecker.js",
+      "sha256": "0f1347d006a512aaa42c9406d53be519d6936a533ccb5aa55085b9caf616b3c0",
+      "bytes": 3563,
+      "lines": 89,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/indicators/IndicatorEngine.js",
+      "sha256": "1d144ca06465809b222295d2fa7239f85442fbbdced854f9b2e4c57106392bf9",
+      "bytes": 57706,
+      "lines": 1680,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/indicators/TwoPoleOscillator.js",
+      "sha256": "495301abddc08bd79b4489fc0775c9862cae256f2656e3ec5c93e27dd3b56a5e",
+      "bytes": 12020,
+      "lines": 361,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/invariants.js",
+      "sha256": "30b80f035651e754ac1e737cf250ae4292a1c2e305a389999d041672058d89b5",
+      "bytes": 1230,
+      "lines": 33,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/ogzTwoPoleOscillator.js",
+      "sha256": "de3d5d551f310630558a1864e5b73ecf603a69aad63e9944b4a6f51c0adfe1a1",
+      "bytes": 12327,
+      "lines": 349,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/persistent_llm_client.js",
+      "sha256": "fe775717cd69489036a244d890d5c50ec5daf2d27f75a2b8f228234a9e5b6039",
+      "bytes": 30014,
+      "lines": 828,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/session-router/TransitionStore.js",
+      "sha256": "534cd8b626287720feaa9d44fa403ca5e07d238127ba12758e2b175674fec524",
+      "bytes": 18361,
+      "lines": 629,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/tradeLogger.js",
+      "sha256": "a3ec58eed9e334f49878eb7ba7a3d3cd825e69f7650fc22c223a3cdc9c6a8829",
+      "bytes": 21819,
+      "lines": 574,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/trai_core.js",
+      "sha256": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810",
+      "bytes": 46423,
+      "lines": 1132,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/trai_llm_config.js",
+      "sha256": "f4e38657aa260078b9a5f2c22b7476e1bc8998f3bcf26a16b4f9bea5046a5df2",
+      "bytes": 3523,
+      "lines": 85,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "core/trai_symbol_extractor.js",
+      "sha256": "0b3f8dbf1f1f9ef6169348d7f98eaf605457ee396ff353ee5fcbfcf15e530c9b",
+      "bytes": 1105,
+      "lines": 35,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "deploy/create-package.sh",
+      "sha256": "b40a8e666f22d08f18a69ef525fbd671bbf90fa6a637999d7ad53188917c69ea",
+      "bytes": 2568,
+      "lines": 86,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "ecosystem.config.js",
+      "sha256": "26a2a68118ea16c2e3c06b75b51c3aed1fe89fc56fcb0912e5095fea9716b555",
+      "bytes": 4560,
+      "lines": 103,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "bytes": 267123,
+      "lines": 4658,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "foundation/IBrokerAdapter.js",
+      "sha256": "6823e26424624ca856e503630c5326793e43d6b4fbdf20587aec96b65e83f617",
+      "bytes": 14663,
+      "lines": 467,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "foundation/Instrument.js",
+      "sha256": "c1182391d7a49d3e556e2dcab079e4a922ac9c0091f9507b0c0532a06602ffc3",
+      "bytes": 12859,
+      "lines": 447,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "foundation/MarketCalendar.js",
+      "sha256": "a8696a6efceb8607e137748c974967c74c64cb489baf0c3f8f6735294d8563a6",
+      "bytes": 16240,
+      "lines": 536,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "foundation/ResilientWebSocket.js",
+      "sha256": "aa3ceb00c034dd43496f6c62d3aa541cc7058459eae6f70bb5ff6d1751612d72",
+      "bytes": 20892,
+      "lines": 556,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "foundation/ohlc-normalize.js",
+      "sha256": "d2e36fa331c19c859efb60b00b34e276a5bc4b9caa9e8d073808832b3390d0df",
+      "bytes": 4546,
+      "lines": 112,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "instrument.js",
+      "sha256": "2cd89f545e9fc21a13ad03f0a14aa6fbad8b53812b28cc09c5e7d1073e86acb7",
+      "bytes": 2167,
+      "lines": 68,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "modules/BreakAndRetest.js",
+      "sha256": "7fdc3f2144be8ae34de5cad9e640a0222486f52118a613221912eca23fdf7fb0",
+      "bytes": 26967,
+      "lines": 664,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "modules/DonchianBreakout.js",
+      "sha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+      "bytes": 6696,
+      "lines": 190,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "modules/EMASMACrossoverSignal.js",
+      "sha256": "1165fea5ed6b505b518c10be20752418d6bf4373eb1fdf39c73e1575ce7fddc0",
+      "bytes": 24349,
+      "lines": 651,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "modules/EMATrendRetest.js",
+      "sha256": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3",
+      "bytes": 12638,
+      "lines": 348,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "modules/FairValueGapDetector.js",
+      "sha256": "c59c640bbedc6fa1d7ea1ac67c01dfa4e31f0edea957221cdca094a2fe8ee6bd",
+      "bytes": 6684,
+      "lines": 233,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "modules/LiquiditySweepDetector.js",
+      "sha256": "91f353ccd60991a2e943d434f9fdc7ef4cd2070d9f4bad7998b9b32474df5f40",
+      "bytes": 24300,
+      "lines": 553,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "modules/MADynamicSR.js",
+      "sha256": "3ffcd8c3eb4b06520f2567848b42bdd9d50cc4d8852bcf0230e8519d354cee1a",
+      "bytes": 39770,
+      "lines": 1171,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "modules/MultiTimeframeAdapter.js",
+      "sha256": "18fb966ad5e34782e24e7bc86e9b020f5a7cc647f2937ef57ec6c54a00f36e0a",
+      "bytes": 21525,
+      "lines": 519,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "modules/NoWickImbalance.js",
+      "sha256": "d838e1f44cae20a3e98a175bc08c5e95f6b2fa1787e01baa5927c2471bcd341e",
+      "bytes": 24126,
+      "lines": 632,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "modules/OpeningRangeBreakout.js",
+      "sha256": "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042",
+      "bytes": 20376,
+      "lines": 581,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "modules/PropSafeEMAPullback.js",
+      "sha256": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1",
+      "bytes": 14012,
+      "lines": 365,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "modules/RSI2MeanReversion.js",
+      "sha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+      "bytes": 6981,
+      "lines": 191,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "modules/SmartMoneySweep.js",
+      "sha256": "777dfbd28beaebd5a88286e0173f227804554bbf232f6d81d35084819f2bca7e",
+      "bytes": 45471,
+      "lines": 1052,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "modules/TimeSeriesMomentum.js",
+      "sha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+      "bytes": 7594,
+      "lines": 178,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "ogz-meta/claudito-logger.js",
+      "sha256": "94f42d5a5968baacfd2ed8f6601381330d28f1cc8a0267c8bbbfd0e42d426c7d",
+      "bytes": 33254,
+      "lines": 935,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "bytes": 97289,
+      "lines": 2393,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "package.json",
+      "sha256": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d",
+      "bytes": 3014,
+      "lines": 85,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "pine-transpiler/core/PineArray.js",
+      "sha256": "0b159a05274a25b5581ca68d262413bf72b165681d156b097d00cb39a44e2901",
+      "bytes": 1253,
+      "lines": 76,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "pine-transpiler/core/PineFeatureScanner.js",
+      "sha256": "b2e56f4025f41ee7882fa91a5c524c3085a530d26dea1390b66e0c7161fe3aab",
+      "bytes": 5367,
+      "lines": 153,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "pine-transpiler/core/PineLexer.js",
+      "sha256": "9d2472ab0d9e803a9882f3955f0a82e6dfb7294e400de9a743b641b0bb6eba80",
+      "bytes": 8009,
+      "lines": 239,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "pine-transpiler/core/PineParityHarness.js",
+      "sha256": "fe0ed9c016fd94c734ccb219aefd6c64a009118a4d8ecb75417a53588d0307bb",
+      "bytes": 11537,
+      "lines": 378,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "pine-transpiler/core/PineParser.js",
+      "sha256": "4a70e93981118f6ed923765b1bf78f45e9272b1a78ce426239b6df5c7712ac4d",
+      "bytes": 27034,
+      "lines": 739,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "pine-transpiler/core/PineRuntime.js",
+      "sha256": "129939e8794fb661f0a4ec0718259a653f75192ca11649df7e4b1e258d379a52",
+      "bytes": 82823,
+      "lines": 2026,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "pine-transpiler/core/PineStrategyBridge.js",
+      "sha256": "f3cee47a117158d2840b1e7601aff85c0cbb32c59ecdd429bdcc5670d98e33a6",
+      "bytes": 5350,
+      "lines": 174,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "pine-transpiler/core/PineTALib.js",
+      "sha256": "a0222c949e560c499a78e8762b22594599eed87785c9fb887542eb463f13e2bb",
+      "bytes": 9803,
+      "lines": 257,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "pine-transpiler/helpers/SessionTracker.js",
+      "sha256": "438e65a48758231de8a122b1acaec19af5b7fa83843c9309d930e7d600ecd82a",
+      "bytes": 2249,
+      "lines": 77,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "pine-transpiler/modules/SmartMoneySweep-v4.js",
+      "sha256": "37d840c7f199293d190cde43f10e40462ce34d4cca69e72dd36bd3eead3087dd",
+      "bytes": 35675,
+      "lines": 730,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "pine-transpiler/tools/pine-import.js",
+      "sha256": "341ad22a8681d1ae320683631ff16bec8f288bbbd4ac757eed36b95ed77371a2",
+      "bytes": 2264,
+      "lines": 73,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/404.html",
+      "sha256": "cd892cd7ed96da97c2c0343e9ae43a4ebe9b19dd315e5f4c4203f80080cf0199",
+      "bytes": 1362,
+      "lines": 28,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/TimeframeManager.js",
+      "sha256": "b1c1e0ff760bebe07ca079587ae7a2c5a454e8f17c0699a6386c508e646a43ae",
+      "bytes": 14022,
+      "lines": 416,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/command-center.html",
+      "sha256": "6bcaf43a6bf873c085a53851be362d6e7bc570fffd7e547e1481d0a9c7114fd2",
+      "bytes": 42739,
+      "lines": 705,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/communityMilestone.html",
+      "sha256": "bd5aa14104d5f461c52e164ed3b15a8c32fc6aef2d00be5ce0d57619ed996e6b",
+      "bytes": 2938,
+      "lines": 71,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/complete-integration.js",
+      "sha256": "27eea272e994a4443789c4b43013333dd3467fbc7d9b723a8eb633cd90a69ada",
+      "bytes": 14096,
+      "lines": 374,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/control-panel.html",
+      "sha256": "74488f13ea39e65935712b660934675aa37919a528d3cc859dd524d0da621dcd",
+      "bytes": 6989,
+      "lines": 118,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/convert-modules.js",
+      "sha256": "fa67ed00cc834db45790b47c58f8785e98516217fee396a2b1c16fcfde1296aa",
+      "bytes": 947,
+      "lines": 30,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/customer-control-panel.html",
+      "sha256": "2864d9863f41c2295473fc7e7f927cd117138487ce047dd331bdf10b75e777c7",
+      "bytes": 21906,
+      "lines": 674,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/customer-gui-mockup.html",
+      "sha256": "0d13cb60df2ef6202958d1edc5f9f63c55d623f3d4815a9875ea3e3b938d0bce",
+      "bytes": 9494,
+      "lines": 317,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/dashboard-mockup-v1.html",
+      "sha256": "724f90e1a5b2bfa992f397ccd078f072d687b8374b568da3e8b73087d6dbd4a3",
+      "bytes": 66037,
+      "lines": 2068,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/demo.html",
+      "sha256": "b1be99c13f0008a9349434e7b825d2ecdef0a1c758e2d4ed8f6d0846320ca48e",
+      "bytes": 64459,
+      "lines": 1596,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/distribution-portal.html",
+      "sha256": "0c001f0f072205de0c993ec80fba036b19577e2f28f4b1f429df3b6729ca1b1b",
+      "bytes": 30213,
+      "lines": 878,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/ds-base.js",
+      "sha256": "8522e0a9c697c28962130b5e8852a47afd6afd5f4d608823934a799520401d86",
+      "bytes": 1067,
+      "lines": 15,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/features.html",
+      "sha256": "a3d6cc09451c88195cfe26f73810f30359ba35d41a53e9e98370a87b12c616a5",
+      "bytes": 29023,
+      "lines": 302,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/final-dashboard.js",
+      "sha256": "3797c067aad4f299c7796590fe17b9b23a6587cd3e8e011a3c03cf4a86d02358",
+      "bytes": 1721,
+      "lines": 48,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/index.html",
+      "sha256": "9e8938d7f4c92577d7ddbdf581b5b474a169677d44024986a093cf3ea92981b5",
+      "bytes": 24758,
+      "lines": 286,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/ChartManager.js",
+      "sha256": "2dc031c05b4aa30ae5bc37360cf0bbedc98394800a798df06cb3c2b9876ebe28",
+      "bytes": 4333,
+      "lines": 154,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/IndicatorAdapter.js",
+      "sha256": "b0b291df14cdc166e75d0fc2138db04a9d648552bc6f1c0953ebbb861438b109",
+      "bytes": 7503,
+      "lines": 285,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/chart.js",
+      "sha256": "b68f05a6242f73f414b1122091e5be2215f677b64af7fa23194597ce46f93b36",
+      "bytes": 61606,
+      "lines": 1102,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/command-palette.js",
+      "sha256": "a7bfebc57c0a9c17f624aa6de51e893f17c3ccc0f483d944110163688e5dcbd5",
+      "bytes": 40572,
+      "lines": 1067,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/core.js",
+      "sha256": "0470d22842d84762d4c117d8484f817dbd9819d5a6f4e9bbe515570a66942c90",
+      "bytes": 18275,
+      "lines": 361,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/drawing-tools.js",
+      "sha256": "766db7112d12bda85c9310e0b05a65a572922cfe6f752a382da51d417d582f42",
+      "bytes": 1340,
+      "lines": 43,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/indicators.js",
+      "sha256": "0a6fbda2e5597ea36c35c61a58e9f10a35a25dddf43e93cf3a007dc45c357e1f",
+      "bytes": 9419,
+      "lines": 205,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/operator/trade-manager.js",
+      "sha256": "8a0cf7ddd86ecde4ac3f79a962fe312b0e9a0d5a456949f7364614a4d535248f",
+      "bytes": 7536,
+      "lines": 167,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/ambient-fx.js",
+      "sha256": "9fc85b09fe549849132122e8d2405d6fbc83b554341975ae63ac72823d8ce8f2",
+      "bytes": 14364,
+      "lines": 309,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/asset-tf-card.js",
+      "sha256": "4c9c8171184eaeb43350e5e601e42728f364e197f41587b4014a6b37d6e1f140",
+      "bytes": 4724,
+      "lines": 120,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/bot-intelligence.js",
+      "sha256": "3d44341559e046d4479f14831e122b7a8f896a38b435c063647a845459792010",
+      "bytes": 3487,
+      "lines": 65,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/candle-countdown.js",
+      "sha256": "dadd5b93e6f2502ee504e7bbe9641304cd585d6f93186cc4ab1cd4b0d92b47a0",
+      "bytes": 10086,
+      "lines": 256,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/celebration.js",
+      "sha256": "205d8d4f484a7c52a1c53ed17b715e7ddc8a9574a43d70f714120e1837d8c2f0",
+      "bytes": 19953,
+      "lines": 551,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/chain-of-thought.js",
+      "sha256": "28dd8a467348f2a4127c5944c10eede369a87980225360d8602361d0b2f1d8a3",
+      "bytes": 24618,
+      "lines": 732,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/chart-panel.js",
+      "sha256": "9fdef0b1418f0713af349dad2b8b5cda9bbd927ff521e1f4e6463809134a3ae6",
+      "bytes": 127698,
+      "lines": 2685,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/confidence-heatbar.js",
+      "sha256": "9cf6137f810bebab5413cfc61b11162ba1427ec6dcfa8d4e3333640c53fb9d4f",
+      "bytes": 15204,
+      "lines": 383,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/configuration-settings.js",
+      "sha256": "cc187751605195eae2a9afbd69e56c90061bf59259a50413f15a300ca0ea6c43",
+      "bytes": 39861,
+      "lines": 657,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/custom-alerts.js",
+      "sha256": "251406acf7fa98134973e9c610cf6ccdbec46acca3fe6aa7a1c6a93f85ebbf1e",
+      "bytes": 19698,
+      "lines": 482,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/edge-analytics-panel.js",
+      "sha256": "5a72ee8a817539fbeace18eb61d480f4b494352beaff58d495951b3b6e2e9ee2",
+      "bytes": 23479,
+      "lines": 495,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/edge-analytics.js",
+      "sha256": "64b92db0f958ed406a70e5926aa268261899bc9c845b64139a332145148b3837",
+      "bytes": 4553,
+      "lines": 90,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/equity-curve.js",
+      "sha256": "345fe83a9874fad4e18406ff5fe63b70b13724e2233c168409e6b02730bf332e",
+      "bytes": 35164,
+      "lines": 987,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/gate-meter.js",
+      "sha256": "95e05ad9e5ef6e6db58d8bf520dd43805a8f20ec4ff03b553d64e089585b6722",
+      "bytes": 16326,
+      "lines": 422,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/goal-tracker.js",
+      "sha256": "84b2b63fda16fc4367baac051bf9ea23a8745cf435ba52910dfec4d50453f050",
+      "bytes": 15922,
+      "lines": 385,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/header-strip.js",
+      "sha256": "5e93ca609b16898f0ca482eb3c543524d5df0f8b15b82dab02e96d46856301bb",
+      "bytes": 44901,
+      "lines": 1096,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/layout-switcher.js",
+      "sha256": "77cc618bb47fe9e55d296f8cce9e3d514280425839600c0531fab420ec80d7c2",
+      "bytes": 18063,
+      "lines": 452,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/live-readouts.js",
+      "sha256": "e88bdcf1ffbe6b056944b71c68ac44d91762e98ef146486487dca2b1f3aeddc9",
+      "bytes": 31056,
+      "lines": 825,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/live-report.js",
+      "sha256": "7d6e930c37d439ada3f25c5ca2c96ef917673178abbf1aafce7578ba42f9d242",
+      "bytes": 54946,
+      "lines": 1219,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/loss-recovery.js",
+      "sha256": "8887591880c37a3fe537a2686eacd0135b990853ad6dcfebaaf3020f30dfbb5b",
+      "bytes": 10044,
+      "lines": 217,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/milestone-effects.js",
+      "sha256": "3df4a2bfad9d00ed079451b31a4cf1332703becd6cd9833969727b99f1f3d843",
+      "bytes": 19888,
+      "lines": 480,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/news-ticker.js",
+      "sha256": "0a459e09316d8f530ab5bbecacc4295376a2d237b99ad0560702b3b443fd5cd4",
+      "bytes": 30921,
+      "lines": 783,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/open-positions.js",
+      "sha256": "028e61b2d6ef3024705ec84eb4f7e0c91b861305a7c452bbb45851fe6df3b19f",
+      "bytes": 48313,
+      "lines": 1172,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/pattern-card.js",
+      "sha256": "46c17424f943e691fa30178c4a4b657ae3cf01e533ed9576c11f8022f253d09a",
+      "bytes": 60980,
+      "lines": 1195,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/pattern-sparkline.js",
+      "sha256": "e226df50234636ae95301855945b96a3b6f37064bdbafc3248a9c8fdca2dd858",
+      "bytes": 8252,
+      "lines": 210,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/rail-resize.js",
+      "sha256": "626f94c82d3d2b689471200d2468c6513f43d1573d27ef48ddf75445fd39b059",
+      "bytes": 4542,
+      "lines": 121,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/risk-gauge.js",
+      "sha256": "7d60e17480c6460d4fe0bfe423f7bb80867022add942d5acb8ade8f926b83226",
+      "bytes": 21724,
+      "lines": 521,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/session-phase.js",
+      "sha256": "22816099f829e8701108c56a24472661c16d338a9b1e01c4a97b014d8f31c07f",
+      "bytes": 10379,
+      "lines": 263,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/size-preview.js",
+      "sha256": "69c43583facebfe06862546efee72302f912de30f4aa67b14b785400406d2036",
+      "bytes": 12905,
+      "lines": 311,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/spoofing-detector.js",
+      "sha256": "522256dc9557e08c1eb3d62827780d2a5a37155d0f87f593fe46b2cc8578bb16",
+      "bytes": 2145,
+      "lines": 53,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/strategy-leaderboard.js",
+      "sha256": "444c9d7cc6840c64225c0353621d1f8565a7f240700307fbba1c173f392910c0",
+      "bytes": 14885,
+      "lines": 366,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/supervisor-recovery.js",
+      "sha256": "2ccf9a2ead86f5ebb7ed0200be7481dd1f5b80473c441593a5eec3b63000d4ca",
+      "bytes": 5350,
+      "lines": 109,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/system-health.js",
+      "sha256": "ea0d5412c442c6852962298a476acee8506ad201f2f590d6630868ea82e04b18",
+      "bytes": 34082,
+      "lines": 827,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/system-snapshot.js",
+      "sha256": "fe429dd7f3c59db6643f979ebb88209243d88f55ee3e08ce8e4b38cee494ed54",
+      "bytes": 1611,
+      "lines": 34,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/trade-log.js",
+      "sha256": "174ca880fad7d57b7878323d39c5eba11adf2833ba0801ae0eb56a3d0ac8ccfc",
+      "bytes": 6303,
+      "lines": 152,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/trade-replay.js",
+      "sha256": "559caca221a5fff324534ac7e4b617674b792211b533f18ca3c3671ba540480f",
+      "bytes": 39610,
+      "lines": 1006,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/trai-brain.js",
+      "sha256": "4514158fa830b5b363bb1c8a94e660126ac2688b575babd5e6e4e7f0a411bab8",
+      "bytes": 41984,
+      "lines": 1079,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/victory-animations.js",
+      "sha256": "70e8ed7c3985051b770b92e9144e05df5269a256182f967b912f51bad4bfc1b5",
+      "bytes": 10160,
+      "lines": 245,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/voice-fx.js",
+      "sha256": "a3846f0d0894a5acb8ac563bf2a262f7c188f1aa07d45d19eac84c869f47d187",
+      "bytes": 10066,
+      "lines": 236,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/voice-manager.js",
+      "sha256": "a7d46a0ef0368f20ac88906af4329884de3d75209ff070d73b2d030af6ab3175",
+      "bytes": 11407,
+      "lines": 240,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/panels/watchlist-strip.js",
+      "sha256": "81151b6452c8096df030f232a7d84b8ec013f1233d98bb21e29b86a2b463ed9d",
+      "bytes": 35035,
+      "lines": 862,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/posthog-init.js",
+      "sha256": "83cc4a555be7aa946eb55370dc281c87a213c971852f9c35cbf321c9ef9df19b",
+      "bytes": 1394,
+      "lines": 37,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/run-frontend-empire-v2.js",
+      "sha256": "ea7891f80af511f6affad18a8e76af11493bed8ab94682283ee12aa102700c19",
+      "bytes": 27540,
+      "lines": 709,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/theme-customizer.js",
+      "sha256": "5627ad3c06306ab35a111e0c92602ad1045814dd44905c88d3ddaa8447274b7c",
+      "bytes": 5002,
+      "lines": 110,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/js/websocket.js",
+      "sha256": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+      "bytes": 19769,
+      "lines": 541,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/launch.html",
+      "sha256": "ee3760c5df812dbd0b3a07037a7cb118f69a0f780f0855e2ca91242814bdb801",
+      "bytes": 998,
+      "lines": 42,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/launcher.html",
+      "sha256": "e37a268980944559a485bd36abeb3c68dcc9db229ca43da3cb4a5c2d5a49a4f8",
+      "bytes": 8718,
+      "lines": 253,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/learn/backtest-crypto-strategy-real-fees.html",
+      "sha256": "14c54d9ea1548973cd95c95bebec6e9552152668219af26cb63f8c34fe178505",
+      "bytes": 13836,
+      "lines": 129,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/learn/build-vs-buy-crypto-trading-bot.html",
+      "sha256": "a589f16cb38fb156ad19190b09120017d21813a9dc2dd8cece9ff2ed3cba0adf",
+      "bytes": 14431,
+      "lines": 132,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/learn/crypto-trading-bot-risk-management.html",
+      "sha256": "537171531ca094efd27fc7c3b97757ae07696920180e41fa1ec47a03fb5b3199",
+      "bytes": 14445,
+      "lines": 129,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/learn/crypto-trading-bot-strategies.html",
+      "sha256": "243a0520a0f5e9b6a516f30fe02c2e2f75f5dc1bbbc5689b03c6a8e63f3137ef",
+      "bytes": 14831,
+      "lines": 126,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/learn/index.html",
+      "sha256": "44b5524682d04c21a972cc4139d56250fff50cab3b92ebb6a356aba3cf05462e",
+      "bytes": 5258,
+      "lines": 76,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/learn/kraken-trading-bot.html",
+      "sha256": "676c0dc1afa829d11896509273de2b8f09348190e5fed1867cd990600221f4b7",
+      "bytes": 13865,
+      "lines": 130,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/legal-final.html",
+      "sha256": "eaecf840cdba2b29347c851b9d8fa6ec649788521848f45049c9edba8846e2b4",
+      "bytes": 22816,
+      "lines": 557,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/legal.html",
+      "sha256": "4b2702d3d20397684aa402a15266045417e82a70eb43da6a062b3aaf3f70f49b",
+      "bytes": 24552,
+      "lines": 559,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/module-integrator.js",
+      "sha256": "345202d7a545704c94c6e21e1f740971c02ecc5386209bbc6402b27cd43b2f40",
+      "bytes": 8005,
+      "lines": 217,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/modules/fibOverlay.js",
+      "sha256": "7907cdf0d1fdea6a69c6aa8c8a7fe1d00e39ed599d06edf8b706b2bee1940676",
+      "bytes": 1507,
+      "lines": 39,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/modules/goalTracker.js",
+      "sha256": "555aa396f4257ca5ee6c8df113cb5a15ce428f9bb00b2750f751d84a832e6f6a",
+      "bytes": 9813,
+      "lines": 312,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/modules/leaderboardUploader.js",
+      "sha256": "47b9d8a398accdeb1a12c07d5209b5546941c04f0db85cca42e2aacfd73eacde",
+      "bytes": 883,
+      "lines": 33,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/modules/sparkleEffects.js",
+      "sha256": "696ba5191ecaeddf2119f17d17b8f630b157585ed286ca0d044a459174c0996a",
+      "bytes": 2833,
+      "lines": 71,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/modules/stochasticOverlay.js",
+      "sha256": "91df2acde113602ce2068cc541284d0c6ca4e18e076a8220de86cc421a26d630",
+      "bytes": 4132,
+      "lines": 113,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/modules/supportResistance.js",
+      "sha256": "682a866255b420c713aeab995f7c21075fe05e0595694430c19e3ef1878b5a5a",
+      "bytes": 3749,
+      "lines": 107,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/modules/trendLines.js",
+      "sha256": "4cd5fb712dae94ff9357908e50f92ccab9f6aa96a12486a3eca09454c149f7be",
+      "bytes": 2281,
+      "lines": 53,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/ogz-core-config.js",
+      "sha256": "e4d282379da54ea008dbf2b1b3d02404f1655ddb0a7638aec0055ece18c73152",
+      "bytes": 139,
+      "lines": 4,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/ogz-fx-engine.js",
+      "sha256": "195e28f1ceea2e23ee51119f1024a50a7f6077a5e10763ba00e451c69d52e209",
+      "bytes": 116,
+      "lines": 1,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/ogzp-core-mind.js",
+      "sha256": "8d6796dcc95b5d90bb839c3e9038baabb52bd8ef730e227b1c900d9a69044cea",
+      "bytes": 1948,
+      "lines": 52,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/payment-portal.html",
+      "sha256": "87a8b24a1a264408789dc288bad43f9081efac66f37c3f952ab80d6c08f53a48",
+      "bytes": 25543,
+      "lines": 732,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/performance/equity_2025-11-08T13-04-33-291Z.json",
+      "sha256": "bd03953fb6229e270a4efbd5c686c8696aba1c2255d99781b62bf8fa99ef35d0",
+      "bytes": 284,
+      "lines": 1,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/performance/equity_2025-11-08T14-13-53-873Z.json",
+      "sha256": "5758c085814060f7a1856def8687c3bd61bf6530421482b70251cbdc89440fb9",
+      "bytes": 282,
+      "lines": 1,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/performance/equity_2025-11-08T22-33-56-969Z.json",
+      "sha256": "1677f8cd52608d6170ce7decc84f6ec5e20fd4707ce187a97322583097a73d84",
+      "bytes": 275,
+      "lines": 1,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/performance/equity_2025-11-08T22-58-52-879Z.json",
+      "sha256": "fb83d4a425251e6eb2b15bb90e2151d382f2e0e6ab51fbc43b2452103777632f",
+      "bytes": 290,
+      "lines": 1,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/performance/equity_2025-11-08T23-03-52-879Z.json",
+      "sha256": "ea9df57a6b08eb67dea30959d3e05e9c8274b82febe54a6ea1e7402a9536632f",
+      "bytes": 587,
+      "lines": 1,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/performance/equity_2025-11-09T09-43-57-915Z.json",
+      "sha256": "12ed84fb3800f636aade1968298e3b755191173f924c755646e74c2386c0fb97",
+      "bytes": 279,
+      "lines": 1,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/performance/metrics_2025-11-08T13-04-33-291Z.json",
+      "sha256": "3a396fb8bebea2902e22c6494d58edc8e235f90f3f02af548ecadac8e39587d9",
+      "bytes": 217,
+      "lines": 1,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/performance/metrics_2025-11-08T14-13-53-873Z.json",
+      "sha256": "10f57ac780a5775df280a4f991e1e8a27f31e3a0e01cf26267a19fd5092e6de6",
+      "bytes": 217,
+      "lines": 1,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/performance/metrics_2025-11-08T22-33-56-969Z.json",
+      "sha256": "1ded2d5f76609ba5ae73db369696b9499cf9f3956ff97aeb9f36f4aad032f418",
+      "bytes": 218,
+      "lines": 1,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/performance/metrics_2025-11-08T22-58-52-879Z.json",
+      "sha256": "f63f96ff2e1af0bd6781bd0481fa78e14841c6ee7abbaecdea430dc4b9af246e",
+      "bytes": 217,
+      "lines": 1,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/performance/metrics_2025-11-08T23-03-52-879Z.json",
+      "sha256": "fcb05a61050c131ad95e46f179564607439964b404faad407a26e6e145fe542a",
+      "bytes": 218,
+      "lines": 1,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/performance/metrics_2025-11-09T09-43-57-915Z.json",
+      "sha256": "6f9c9ec6b9f5c1671c010e104c76470cedef1baf50afb6d8089fd50aa1e0aa7c",
+      "bytes": 216,
+      "lines": 1,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/performance/trades_2025-11-08T13-04-33-291Z.json",
+      "sha256": "d4efc3af935897bc64971eea937ce19b7c322e6cbd10e9a3052b2d9d6540ffd5",
+      "bytes": 1639,
+      "lines": 1,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/performance/trades_2025-11-08T14-13-53-873Z.json",
+      "sha256": "548f98b74e21c5b6cfc0c63a20ccd7fbfb6d0bb1ffbcf8ebe11b90ad0bdd242f",
+      "bytes": 1624,
+      "lines": 1,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/performance/trades_2025-11-08T22-33-56-969Z.json",
+      "sha256": "3eff2da4cbc7d2f61a53b9d78c7030957aec9cf4a41d181074ff51655903aef3",
+      "bytes": 1611,
+      "lines": 1,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/performance/trades_2025-11-08T22-58-52-879Z.json",
+      "sha256": "3b17110dcbe595220a3a90c8ed4ddeaf2b63da6e38c715c014c45bcc1c7d7fdd",
+      "bytes": 1664,
+      "lines": 1,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/performance/trades_2025-11-08T23-03-52-879Z.json",
+      "sha256": "7cbe34062f4d55265e8bc5dd08ccfc4e9715237aedd00ebd66e305414e7307bf",
+      "bytes": 3334,
+      "lines": 1,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/performance/trades_2025-11-09T09-43-57-915Z.json",
+      "sha256": "5588b5ee22eb4d1ac54b5bc46be2a49113fa3e86f6b709cbebd3555514547876",
+      "bytes": 1629,
+      "lines": 1,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/practicingGUItrading.html",
+      "sha256": "0502f46060e1d5054ac9f96bc9fdf4a9095ce2216026bfde6fa78c2fcdf7008d",
+      "bytes": 7623,
+      "lines": 238,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/pricing.html",
+      "sha256": "4cae45f5dec39868c14f04f1f7478c9bfdaeaae6aad7b2d82113c2a1afc38dbe",
+      "bytes": 16065,
+      "lines": 181,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/prime-bootstorm.js",
+      "sha256": "cb45722573e91edae22ecd9921525e9f994dcd78dfbbcf982c6383284822334b",
+      "bytes": 10311,
+      "lines": 267,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/proof.html",
+      "sha256": "4bd16809e6284830b7aae38b32d32ec29727c3f56da48d5db7512e23765fafc8",
+      "bytes": 15734,
+      "lines": 178,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/proof/index.html",
+      "sha256": "4777d0f7586a6eb160eaa621c1aabfa31ca3802d9f826c3f905716b64235aa8a",
+      "bytes": 8169,
+      "lines": 299,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/proof/track-record/app.js",
+      "sha256": "a0cfa41b06e16dc4c46b8a690558933f8487695671091d8b683a12cb1f10833e",
+      "bytes": 20991,
+      "lines": 554,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/proof/track-record/index.html",
+      "sha256": "b1a2f42b143758a1dff7030cc45eec453bcf88d133ae0b8c512ff30cbb929336",
+      "bytes": 10553,
+      "lines": 345,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/settings.html",
+      "sha256": "151c2d767051c48bfdfdb4e76b5b99d7ee08b94108d1872e0c3ee2f85b44bf7c",
+      "bytes": 3036167,
+      "lines": 385,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/snapshot.html",
+      "sha256": "cf2198f626547917aa97bf430b822685bb579ff3eb5edf63fd249e88671242ca",
+      "bytes": 14718,
+      "lines": 565,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/stripe-checkout.js",
+      "sha256": "262a7b9a515f51539b71f13c6f53dfbcc102121800b591ac5641e199519203ef",
+      "bytes": 4307,
+      "lines": 131,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/success.html",
+      "sha256": "cf5279e475c72ed39f12e7c2207de5244cdda8f2df1e5a5312de21220c3b4f18",
+      "bytes": 1547,
+      "lines": 30,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/support.js",
+      "sha256": "fab925b9a2ecd39654935eff0cf72691465750f4dd5fe2f836e5c5e18659979b",
+      "bytes": 57767,
+      "lines": 1595,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/tailscale.html",
+      "sha256": "336c43f759dbd7c03b76f9674034ca88eebb4669b6446539b8373fa0e9ef51f8",
+      "bytes": 28522,
+      "lines": 907,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/trade-journal.html",
+      "sha256": "621e5ec59afdca45c0eb5791de63950ae5c64fac7bd7143a64748c96deb158e8",
+      "bytes": 53477,
+      "lines": 1148,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/trade-replay.html",
+      "sha256": "ab27aee4eac04e578f7872900b3b659d64da212785178fbf2e30b7402178f8c1",
+      "bytes": 36782,
+      "lines": 821,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/trai-widget.js",
+      "sha256": "654e172fd5839eeff0807047a24aaffc6b4b4f0e95f4177914a8007ddb735ebc",
+      "bytes": 19556,
+      "lines": 641,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/unified-dashboard-legacy.html",
+      "sha256": "e46617938ccd329dd9feb801f6b02273cc7cd00ae23ded6da0ece7aeefb84b30",
+      "bytes": 227892,
+      "lines": 5693,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/unified-dashboard-v2.html",
+      "sha256": "44ca3bb384237163220cdca0b92d6d4bd1082c571b260ded73c0e8be4e9c4f2f",
+      "bytes": 47625,
+      "lines": 1221,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/unified-dashboard.html",
+      "sha256": "9e81c19183d0d0b01464768f1abb5c78f61ac7945920ed2a1eaacbdcfbc3fcd4",
+      "bytes": 126877,
+      "lines": 3467,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "public/why-ogzp.html",
+      "sha256": "4772a4fd48c7f7f9690fd80f1478f1441013fdf3c6d5812acc299ce1af747125",
+      "bytes": 12564,
+      "lines": 406,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+      "bytes": 190935,
+      "lines": 4050,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "scripts/build-ogz-rag-index.js",
+      "sha256": "5ef62c8744e985522bde6e73bd76427aef661651daa121f0f2e05c90c43ba1b3",
+      "bytes": 1756,
+      "lines": 66,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "scripts/candle-interpolator.js",
+      "sha256": "6aa97c8f363f1f0b060770eaf332fb0c47a4eca4768a3545b4b4eda65d95bed9",
+      "bytes": 6407,
+      "lines": 191,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "scripts/check-config-boundary.js",
+      "sha256": "c56e94cdaba9a16f092f8d3ca73fecc1a00fa369e8f032cd8481d0532e382f57",
+      "bytes": 17998,
+      "lines": 511,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "scripts/check-dashboard-token-containment.js",
+      "sha256": "89ee13dae6f90ccb796993bbe6b322b992a4dd08aa0bb41c14b6b504eade447d",
+      "bytes": 3209,
+      "lines": 98,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "scripts/check-protected-paths.js",
+      "sha256": "98f3b9dbebcb03d13cb00e205c45422e909ea9c79513fee17474995dd44a8f81",
+      "bytes": 6684,
+      "lines": 222,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "scripts/cleanup-patterns.js",
+      "sha256": "5dc224af6a83f2273e5e6ed99a7211e3ffc386c4700b13bf472b039b84fb25f4",
+      "bytes": 1834,
+      "lines": 61,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "scripts/cpu-vps-setup.sh",
+      "sha256": "062951849921f68892690366550fcc90534a6f114351bf8fab92ba561cfef246",
+      "bytes": 999,
+      "lines": 31,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "scripts/download-tsla-polygon.js",
+      "sha256": "1d54f86e9d7f5d5f9c1a9d40502d72b3391811062ad0841e5ee371d2edb4e711",
+      "bytes": 3557,
+      "lines": 127,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "scripts/download-tsla-walkback.js",
+      "sha256": "07e9731abc42b33735b187c749126b89a9daba37cb3c38309276fc83adba7906",
+      "bytes": 3400,
+      "lines": 122,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "scripts/download-tsla-walkforward.js",
+      "sha256": "c0112313fa0fa4256e63847df960f21cac8bd224552d62cf863e739b4f9cad3c",
+      "bytes": 3506,
+      "lines": 123,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "scripts/fetch-cryptocompare.js",
+      "sha256": "edfc42ec96de93439b7da7f252c38054fc911fef5ccc84d4b7eb2bede97eadd3",
+      "bytes": 3887,
+      "lines": 126,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "scripts/fetch-historical-candles.js",
+      "sha256": "ccd2ec52d7b46adc0cc311b415be812844ad50fefdd704d706c2e3a38888c1f7",
+      "bytes": 4488,
+      "lines": 140,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "scripts/fetch-stock-data.js",
+      "sha256": "5623f30bdafad8a3f1989b2cd0e8661c9d88f75abdbb50302a86508d501d7f14",
+      "bytes": 9240,
+      "lines": 262,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "scripts/generate-live-proof.js",
+      "sha256": "56fad11f0553539baaa4ccf78681417cf8729b0f5e9ea9b9af4d3d82585c2eac",
+      "bytes": 10469,
+      "lines": 344,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "scripts/lint-dto.js",
+      "sha256": "fac861a55edeaf54c734980001a1dc292993bb7e3a873b4d8b6588bbd33d89e3",
+      "bytes": 1987,
+      "lines": 57,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "scripts/mercury-analyze.js",
+      "sha256": "2c11706fcaa202e7363efa8609b9b3d0201e08b19c18d6fbdb8a3f25b2fc0215",
+      "bytes": 3686,
+      "lines": 136,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "scripts/mercury-substrate-digest.js",
+      "sha256": "1166e0bcad236644b4c69a1d71d1daf8aa131a206fca49948639612697b1f7ff",
+      "bytes": 530,
+      "lines": 22,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "scripts/publish-gates-proof.sh",
+      "sha256": "7667f8c28e32e56717e2585c980ce48762d8a8cfb5b2218810796eaf408f5708",
+      "bytes": 452,
+      "lines": 22,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "scripts/scan-secrets.js",
+      "sha256": "e053d02e8989339f3f3398a6a4999a572b3f399b6773d8d60c55567c089ca12b",
+      "bytes": 16023,
+      "lines": 531,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "scripts/search-ogz-rag-index.js",
+      "sha256": "151caccfbd301896f7380b33fe39db3628793e6adfcd8e89344104a7c50fca7e",
+      "bytes": 1445,
+      "lines": 55,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "scripts/session-handoff-rehearsal/executor-context.js",
+      "sha256": "e5668f0ba3a909e8edb20c24dd553269d09e563df38b746aa624a366700a8cf4",
+      "bytes": 6633,
+      "lines": 164,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "scripts/session-handoff-rehearsal/run.js",
+      "sha256": "f85ce9a9d01960d2df753c21c003aba2c85ba1f743b38dba310dbd82b411c904",
+      "bytes": 3036,
+      "lines": 43,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "scripts/session-handoff-rehearsal/worker.js",
+      "sha256": "8cad6b4ba3ef272af02d1550cde81fddc52ebea7d6db7f1f078591531f47cccd",
+      "bytes": 13279,
+      "lines": 161,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "scripts/smoke-test.js",
+      "sha256": "e3328d8cc32630935b3653fda06cc75c78bf517e31ade24a91dfe312f809647b",
+      "bytes": 20976,
+      "lines": 485,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "scripts/supervisor-daemon.js",
+      "sha256": "4da0a416174ab0aa9e4ef496215a4980db04cc5c82f91ab2a469e20e4cf4048c",
+      "bytes": 24816,
+      "lines": 575,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "scripts/telemetry-report.js",
+      "sha256": "b99716e7f489b80120e5bf1bf7ad79793db1c9606bb29af92d78ce971a3bcb1b",
+      "bytes": 6614,
+      "lines": 197,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "scripts/test-isolated.py",
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "bytes": 6207,
+      "lines": 114,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "scripts/test-patterns.js",
+      "sha256": "8966e4ec8a8c156438109e2ec762d47b3ba2fda1f90e0bfbe96f33037b5e3d17",
+      "bytes": 1654,
+      "lines": 70,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "scripts/update-repo-history.js",
+      "sha256": "96d1ce2b1d98162002ce9bb09c8b8ddfaa7341d3f74c64a030d031da22a4eea9",
+      "bytes": 3516,
+      "lines": 126,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "scripts/vps-disk-alarm.js",
+      "sha256": "f2279251dc7088e73c35a7617b4871ea2af9064ab750ab2752f1be309c79d9f3",
+      "bytes": 7960,
+      "lines": 174,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "server/dashboard-market-scope.js",
+      "sha256": "3c3386c3844a92680038d489b2eb3dad38223cfdeedf42ce03ad35eb6c07f20c",
+      "bytes": 6734,
+      "lines": 207,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "server/dashboard-pattern-contract.js",
+      "sha256": "d9c381e9219624390803cbcce816bad8a2fb38df11d1ea40a69397450b05015b",
+      "bytes": 3853,
+      "lines": 120,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "server/dashboard-session-auth.js",
+      "sha256": "75db263f518c07ae28ec9f84331daa60f7f791b92dd9388e8493ce0709722b23",
+      "bytes": 3957,
+      "lines": 135,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "server/dashboard-stock-stream-config.js",
+      "sha256": "b2c14ce7b2267a4d00bc687cd8cba7f4198f8e653672eae7a14bd23dba7d4533",
+      "bytes": 3367,
+      "lines": 70,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "server/dashboard-ticker-frame.js",
+      "sha256": "fc6ee2525e4512ef971830df7937746e55980516fed2f13c73ab3ebdbeb9bedd",
+      "bytes": 3686,
+      "lines": 132,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "server/emitter-bridge.js",
+      "sha256": "3fb13b7e5f1f1814714ea6e803598fa4395dd4bd1533c61dd2daaf4af45c9c01",
+      "bytes": 1260,
+      "lines": 43,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "server/kraken-depth-adapter.js",
+      "sha256": "b7e89e1236a1d0784a93e143f92abee8f8476623369db6f3255fe770b90aeb56",
+      "bytes": 3283,
+      "lines": 85,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "server/stock-data-adapter.js",
+      "sha256": "e35b6de160938660a8288daa6c5b675955fe37a7284195953341aac2029e13a6",
+      "bytes": 10003,
+      "lines": 269,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "src/indicators/ogzTwoPoleOscillator.js",
+      "sha256": "a0e62233882e4a24c475e0ac6767871591fd1f18459edd8098b29da410734906",
+      "bytes": 12614,
+      "lines": 354,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "start-ogzprime.sh",
+      "sha256": "d4af8a3e48dbd13a18b79f022ede0f7dbbb237d36339d3259675999d4cbded1c",
+      "bytes": 2033,
+      "lines": 49,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "tools/backfill-mercury-costs.js",
+      "sha256": "85bbc509109e019e952bbabec6f2d10200db263bce464c1171b02f93238802ac",
+      "bytes": 7854,
+      "lines": 181,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "tools/backtest-matrix.example.json",
+      "sha256": "d0d72adcf8ebfb4fa22c5b14df7501b685e6b5a81bcd399c2de1909558c04d7f",
+      "bytes": 442,
+      "lines": 19,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "tools/backtest-matrix.py",
+      "sha256": "6fc4d360cdbe4e3749b9fe7e7bbef5a187509c2ed35f36e4b9df94ec48d09ad8",
+      "bytes": 44582,
+      "lines": 745,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "tools/backtest-worker-env.js",
+      "sha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+      "bytes": 9580,
+      "lines": 235,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "tools/cachebust.js",
+      "sha256": "30a1c6c6eabffa3edd3d45c9afc695ffef2eb124d1ffb3c64a764e757c187fd2",
+      "bytes": 4875,
+      "lines": 148,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "tools/campaign-integrity.js",
+      "sha256": "43480f6a456ec9bcd4d2f0ebeef7fc6f22fd9c403743518ba8e3a48fe76f9bbf",
+      "bytes": 21411,
+      "lines": 541,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "tools/data-parity-check.js",
+      "sha256": "e4b8dbe9295c8402297b359a54c59bf0b4b2f380ad62f70e03988e173f084f31",
+      "bytes": 20260,
+      "lines": 573,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "tools/decision-autopsy-report.js",
+      "sha256": "353613d2cc7bacd42ebe7b8b10a17f5bb204ccd5c392d8a60560f9e0aae261fc",
+      "bytes": 14674,
+      "lines": 409,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "tools/dep-scanner.js",
+      "sha256": "1c5a47b77d74fb6e8b3c209b84044e35d73f26b0f36641ae7c94f7efa4c53c3f",
+      "bytes": 18663,
+      "lines": 500,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "tools/eval-trade-inspector.js",
+      "sha256": "60fc7b3c7ec1524423e562a32765e1774c1c565c9f57db2864d3b09bdb216bbd",
+      "bytes": 6387,
+      "lines": 219,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "tools/fee-profiles.js",
+      "sha256": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283",
+      "bytes": 1456,
+      "lines": 50,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "tools/fetch-candles.py",
+      "sha256": "18aa669f7f32f38d0e3ee4d2c530e65c06eba72d5522ad88c8fe4dc455306bba",
+      "bytes": 40098,
+      "lines": 785,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "tools/grid-search-confidence.js",
+      "sha256": "6ffb79ede57f3b672f5293a4de8e63f6bf4b96b9df5f4cf3fc90f102e987534f",
+      "bytes": 9510,
+      "lines": 256,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "tools/harvest-pattern-pack.js",
+      "sha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+      "bytes": 11531,
+      "lines": 333,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "tools/instrument-env.js",
+      "sha256": "d5875a4050f36d91c551d24698ce5ef2ef03229cdfb83053e9f8ecc6956c7375",
+      "bytes": 325,
+      "lines": 15,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "tools/kill-switch.js",
+      "sha256": "f55850063f7e09e2a7ccadaa8d6922ca4b147c478bd79a41f411f7246fa73ff5",
+      "bytes": 2613,
+      "lines": 77,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "tools/lint-fallbacks.js",
+      "sha256": "4a53b531c44731141ce305c38f04dcb2d275b93ab13dba343346bef017ed1f2f",
+      "bytes": 11287,
+      "lines": 308,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "sha256": "461b95e9f4cd4be243edbe4d21a988efab008a6691de8afe2b2add11b034a0c0",
+      "bytes": 50400,
+      "lines": 1199,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "tools/parallel-backtest.js",
+      "sha256": "07dbefc865903c5100e93119015656d839c953ec877ce5ef73dc5c0833a73e72",
+      "bytes": 38464,
+      "lines": 910,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "tools/probe-tfe-alive.js",
+      "sha256": "8672f00d2fa6afcef6805465f8b3b0fc690772847fafb1a763c3892137b594d0",
+      "bytes": 5058,
+      "lines": 148,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "tools/regression-test.js",
+      "sha256": "c8ad11c0f640cc3904f16c2b613b1574b82123517f88c39bf8843ca3771202b1",
+      "bytes": 14826,
+      "lines": 394,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "tools/repodumpforgpt.js",
+      "sha256": "b3fe0687029d9a749ce75cfd5f8a6ab63970b84e22fc0c00937657f5939ef256",
+      "bytes": 3007,
+      "lines": 142,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "tools/serena-bridge.js",
+      "sha256": "7d9cf87206ef8fcb920b5023a78e9f409f2b0329964c7ff780efcb9d9b29ff67",
+      "bytes": 11637,
+      "lines": 376,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "tools/serena-symbol-scanner.js",
+      "sha256": "20b8d04dec805d4f4d4640a4db6b36ee973f76ec48d226b70a7d3fa304712de8",
+      "bytes": 23742,
+      "lines": 667,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "tools/single-backtest.js",
+      "sha256": "5417027ed2cb97420f8638408cc086978ec72d1ed9827f8167cadefdd406ccc4",
+      "bytes": 5774,
+      "lines": 187,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "tools/strategy-lab.js",
+      "sha256": "9801d7d4fb7f9241e4878d04350a066d72a7a6bb509c02415181be6799409191",
+      "bytes": 19287,
+      "lines": 552,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "tools/strategy-parity.js",
+      "sha256": "59db5f1e200fcfb620bed76fe84b8e7a17695fa4b55ad3067822cab90bec158a",
+      "bytes": 8026,
+      "lines": 240,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "tools/trade-validator.js",
+      "sha256": "c35e4058fb1ddbdb870fa8dca0217e4c4a6ea870056e98ac76e3a852de4367f9",
+      "bytes": 20738,
+      "lines": 552,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "tools/tuning-profiles.js",
+      "sha256": "0dfd1d884d7e317f08bf785474769a9d7a96dbd292ce682bee909b0f0a3d813d",
+      "bytes": 1239,
+      "lines": 39,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "tools/weekend-campaign-gauntlet.js",
+      "sha256": "dfe1968f3e838b86477df090c64b1394f5754ee6d7502401d88c6f95d3e14494",
+      "bytes": 42450,
+      "lines": 1207,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "trai_brain/data_ingestion.py",
+      "sha256": "609a5c33e1c56d0b48493161aee1ca4a868b55432450b51d448795171b251c0d",
+      "bytes": 39423,
+      "lines": 867,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "trai_brain/inference.py",
+      "sha256": "a148987be5b7e635b2b037339f1fb04f419e1e39a8f6edd5aae797f6850eb401",
+      "bytes": 2094,
+      "lines": 61,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "trai_brain/inference_server.py",
+      "sha256": "623a882151e84ce4a9ccd5b75b0feed907196868f7961f426b75145ec430c1cf",
+      "bytes": 7815,
+      "lines": 211,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "trai_brain/inference_server_gguf.py",
+      "sha256": "272d61baa1b58e1ed6144abba6cfa4cc752d989895b52a28dc1a4dcc5e8726d0",
+      "bytes": 5203,
+      "lines": 134,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "trai_brain/memory_store.js",
+      "sha256": "6516ce04653475b4b71595c78ee7fbfe0e15e8c7ed77db6a7016edcea3afff96",
+      "bytes": 7639,
+      "lines": 243,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "trai_brain/mock_inference_server.py",
+      "sha256": "365ddfa8181a371919dd9996158907f9cf11012a3e7066f8efae2235bcea9d94",
+      "bytes": 1239,
+      "lines": 43,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "trai_brain/persistent_llm_client.js",
+      "sha256": "b6237d26ae3f598d0bcbe3b7cf71d67b4e366cae04b2d96d03fa95bd23dbaeae",
+      "bytes": 190,
+      "lines": 5,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "trai_brain/prompt_schemas.js",
+      "sha256": "6c964f6e70e7e7efa47faa5d14ee49e0e9069fae6ad46ca843c96d5bcb3cd619",
+      "bytes": 1879,
+      "lines": 52,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "trai_brain/read_only_tools.js",
+      "sha256": "281e849c3d7384de7bda7f804e1b6e5e7df8d82d691f8bfc81d9c9038441d143",
+      "bytes": 4537,
+      "lines": 127,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "trai_brain/repository-policy.js",
+      "sha256": "89ae0b79aecfe6e9bd5d23c95bb048a91935f3a668f697d7bd5e3907d6c2abde",
+      "bytes": 3014,
+      "lines": 90,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "trai_brain/research_mode.js",
+      "sha256": "76a7d97cce1e866305a507d8c73300462f9796d2225052ea0b190881e10ef61a",
+      "bytes": 5973,
+      "lines": 187,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "trai_brain/shared/mercury-question.js",
+      "sha256": "8e5955177176003ad340193e30e522d74850f5bde553646a3d669356c91682f1",
+      "bytes": 968,
+      "lines": 24,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "trai_brain/trai_core.js",
+      "sha256": "e6932156b3cac221eb134df55af716316299b7b319ae5750ed9a93d19d462f55",
+      "bytes": 476,
+      "lines": 9,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "utils/discordNotifier.js",
+      "sha256": "4a84d98a383b1eaaeda861d15256cedb7f56a2ddabccfd6bddee4778b29aebb7",
+      "bytes": 21687,
+      "lines": 554,
+      "coverage": "caller_search_and_inventory_only"
+    },
+    {
+      "path": "utils/telegramNotifier.js",
+      "sha256": "62532b02dc961a2fae8c28e972ba6c0d8bf57ac973aa1c2580ba76f750ab0efe",
+      "bytes": 8177,
+      "lines": 254,
+      "coverage": "caller_search_and_inventory_only"
+    }
+  ],
+  "results": {
+    "pid_consumers": [
+      {
+        "path": "core/PIDController.js",
+        "line": 193,
+        "text": "  onTradeClose(trade) {"
+      },
+      {
+        "path": "core/PIDController.js",
+        "line": 291,
+        "text": "  getPositionMultiplier() {"
+      },
+      {
+        "path": "core/PIDController.js",
+        "line": 301,
+        "text": "  getRegimeBoostAdjustment(strategyName) {"
+      },
+      {
+        "path": "core/PIDController.js",
+        "line": 311,
+        "text": "  getTrailMultiplier() {"
+      },
+      {
+        "path": "core/PIDController.js",
+        "line": 365,
+        "text": "function getPIDController() {"
+      },
+      {
+        "path": "core/PIDController.js",
+        "line": 367,
+        "text": "    instance = new PIDController();"
+      },
+      {
+        "path": "core/PIDController.js",
+        "line": 378,
+        "text": "module.exports = { PIDController, PIDLoop, getPIDController, resetPIDController };"
+      }
+    ],
+    "pattern_exit_evaluation": [
+      {
+        "path": "core/OrderExecutor.js",
+        "line": 4267,
+        "text": "          if (this.ctx.patternExitModel) {"
+      },
+      {
+        "path": "core/OrderExecutor.js",
+        "line": 4268,
+        "text": "            const exitTracking = this.ctx.patternExitModel.startTracking({"
+      },
+      {
+        "path": "core/OrderExecutor.js",
+        "line": 4534,
+        "text": "          if (this.ctx.patternExitModel) {"
+      },
+      {
+        "path": "core/OrderExecutor.js",
+        "line": 4535,
+        "text": "            const exitTracking = this.ctx.patternExitModel.startTracking({"
+      },
+      {
+        "path": "core/OrderExecutor.js",
+        "line": 5225,
+        "text": "          if (this.ctx.patternExitModel) {"
+      },
+      {
+        "path": "core/OrderExecutor.js",
+        "line": 5226,
+        "text": "            this.ctx.patternExitModel.stopTracking({"
+      },
+      {
+        "path": "core/OrderExecutor.js",
+        "line": 5754,
+        "text": "          if (this.ctx.patternExitModel && typeof this.ctx.patternExitModel.stopTracking === 'function') {"
+      },
+      {
+        "path": "core/OrderExecutor.js",
+        "line": 5755,
+        "text": "            this.ctx.patternExitModel.stopTracking({"
+      },
+      {
+        "path": "core/PatternBasedExitModel.js",
+        "line": 2,
+        "text": " * PatternBasedExitModel.js - Pattern-Driven Exit Decision Engine"
+      },
+      {
+        "path": "core/PatternBasedExitModel.js",
+        "line": 17,
+        "text": "class PatternBasedExitModel {"
+      },
+      {
+        "path": "core/PatternBasedExitModel.js",
+        "line": 36,
+        "text": "    console.log('[PatternBasedExitModel] initialized');"
+      },
+      {
+        "path": "core/PatternBasedExitModel.js",
+        "line": 50,
+        "text": "      throw new Error(`PatternBasedExitModel.startTracking: position.confidence missing/invalid (got ${position.confidence}) \u2014 refusing to default to phantom 50% entry confidence`);"
+      },
+      {
+        "path": "core/PatternBasedExitModel.js",
+        "line": 70,
+        "text": "    console.log(`[PatternBasedExitModel] Exit tracking: ${position.direction?.toUpperCase()} @ ${position.entryPrice}`);"
+      },
+      {
+        "path": "core/PatternBasedExitModel.js",
+        "line": 433,
+        "text": "        throw new Error(`PatternBasedExitModel.assessContinuationStrength: pattern.confidence missing/non-finite (got ${pattern.confidence}, type=${patternType}) \u2014 refusing to default to phantom 50%`);"
+      },
+      {
+        "path": "core/PatternBasedExitModel.js",
+        "line": 494,
+        "text": "      console.log(`[PatternBasedExitModel] Exit tracking stopped. P&L: ${(result.pnl || 0).toFixed(2)}`);"
+      },
+      {
+        "path": "core/PatternBasedExitModel.js",
+        "line": 529,
+        "text": "module.exports = PatternBasedExitModel;"
+      },
+      {
+        "path": "run-empire-v2.js",
+        "line": 709,
+        "text": "    this.patternExitModel = null;"
+      },
+      {
+        "path": "run-empire-v2.js",
+        "line": 711,
+        "text": "      const PatternBasedExitModel = require('./core/PatternBasedExitModel');"
+      },
+      {
+        "path": "run-empire-v2.js",
+        "line": 712,
+        "text": "      this.patternExitModel = new PatternBasedExitModel(featureFlags.features.PATTERN_EXIT_MODEL.settings);"
+      },
+      {
+        "path": "run-empire-v2.js",
+        "line": 1337,
+        "text": "      patternExitModel: this.patternExitModel,"
+      },
+      {
+        "path": "scripts/session-handoff-rehearsal/executor-context.js",
+        "line": 125,
+        "text": "    patternExitModel: null,"
+      }
+    ],
+    "ml_connections": [
+      {
+        "path": "core/DynamicPositionSizer.js",
+        "line": 35,
+        "text": " *     const sizing = this.ctx.dynamicPositionSizer.calculate({ ... });"
+      },
+      {
+        "path": "run-empire-v2.js",
+        "line": 1068,
+        "text": "    this.dynamicPositionSizer = null;"
+      }
+    ],
+    "news_execution_authority": [
+      {
+        "path": "config/internals.json",
+        "line": 1301,
+        "text": "      \"whaleTradeMinUsd\": 250000,"
+      },
+      {
+        "path": "config/internals.json",
+        "line": 1344,
+        "text": "      \"whalesSearchResults\": 5"
+      },
+      {
+        "path": "config/internals.json",
+        "line": 1354,
+        "text": "      \"whaleCount\": 20,"
+      },
+      {
+        "path": "config/internals.json",
+        "line": 1355,
+        "text": "      \"whaleActorChars\": 120,"
+      },
+      {
+        "path": "config/internals.json",
+        "line": 1356,
+        "text": "      \"whaleDetailChars\": 240,"
+      },
+      {
+        "path": "config/internals.json",
+        "line": 1357,
+        "text": "      \"whaleDateChars\": 12,"
+      },
+      {
+        "path": "config/internals.json",
+        "line": 1358,
+        "text": "      \"whaleSourceChars\": 80,"
+      },
+      {
+        "path": "config/internals.json",
+        "line": 2792,
+        "text": "    \"newsSearchPolicy\": {"
+      },
+      {
+        "path": "config/internals.json",
+        "line": 2803,
+        "text": "      \"whaleMaxRows\": 3,"
+      },
+      {
+        "path": "core/CryptoMarketFeed.js",
+        "line": 23,
+        "text": " *     >= whaleTradeMinUsd."
+      },
+      {
+        "path": "core/CryptoMarketFeed.js",
+        "line": 190,
+        "text": "      if (onWhaleTrade && notional >= feedConfig.whaleTradeMinUsd) {"
+      },
+      {
+        "path": "core/NewsSearchProvider.js",
+        "line": 61,
+        "text": "const { whaleActivityForSymbol } = require('./WhaleFilings');"
+      },
+      {
+        "path": "core/NewsSearchProvider.js",
+        "line": 118,
+        "text": "  if (!Number.isInteger(n) || n < 1 || n > ConfigLoader.getInternalsFileValue('services.newsSearchPolicy.maximumResults')) {"
+      },
+      {
+        "path": "core/NewsSearchProvider.js",
+        "line": 139,
+        "text": "      search_depth: ConfigLoader.getInternalsFileValue('services.newsSearchPolicy.tavilySearchDepth'),"
+      },
+      {
+        "path": "core/NewsSearchProvider.js",
+        "line": 141,
+        "text": "      include_answer: ConfigLoader.getInternalsFileValue('services.newsSearchPolicy.tavilyIncludeAnswer'),"
+      },
+      {
+        "path": "core/NewsSearchProvider.js",
+        "line": 142,
+        "text": "      include_raw_content: ConfigLoader.getInternalsFileValue('services.newsSearchPolicy.tavilyIncludeRawContent'),"
+      },
+      {
+        "path": "core/NewsSearchProvider.js",
+        "line": 160,
+        "text": "      snippet: cleanString(r && r.content).substring(0, ConfigLoader.getInternalsFileValue('services.newsSearchPolicy.tavilySnippetLength')),"
+      },
+      {
+        "path": "core/NewsSearchProvider.js",
+        "line": 203,
+        "text": "    snippet: cleanString(r && r.description).substring(0, ConfigLoader.getInternalsFileValue('services.newsSearchPolicy.brightDataSnippetLength')),"
+      },
+      {
+        "path": "core/NewsSearchProvider.js",
+        "line": 256,
+        "text": "      snippet: cleanString(n && (n.summary || n.headline)).substring(0, ConfigLoader.getInternalsFileValue('services.newsSearchPolicy.alpacaSnippetLength')),"
+      },
+      {
+        "path": "core/NewsSearchProvider.js",
+        "line": 386,
+        "text": "  const parts = txns.slice(0, ConfigLoader.getInternalsFileValue('services.newsSearchPolicy.form4SummaryTransactions')).map(t => {"
+      },
+      {
+        "path": "core/NewsSearchProvider.js",
+        "line": 395,
+        "text": "    snippet: `SEC EDGAR primary source. ${owner}${role}, ${filingDate}: ${parts.join('; ')}${txns.length > ConfigLoader.getInternalsFileValue('services.newsSearchPolicy.form4SummaryTransactions') ? `; +${txns.length - ConfigLoader.getInternalsFileValue('services.newsSearchPolicy.form4SummaryTransactions')} more transactions` : ''}.`,"
+      },
+      {
+        "path": "core/NewsSearchProvider.js",
+        "line": 455,
+        "text": "  const collectMax = maxResults * ConfigLoader.getInternalsFileValue('services.newsSearchPolicy.filingCollectionMultiplier');"
+      },
+      {
+        "path": "core/NewsSearchProvider.js",
+        "line": 480,
+        "text": "      snippet: snippet.substring(0, ConfigLoader.getInternalsFileValue('services.newsSearchPolicy.edgarSnippetLength')),"
+      },
+      {
+        "path": "core/NewsSearchProvider.js",
+        "line": 494,
+        "text": "// Insider/ownership-intent queries (the whales endpoint's phrasing) want"
+      },
+      {
+        "path": "core/NewsSearchProvider.js",
+        "line": 518,
+        "text": "  // The named-whale leg (ARK daily holdings + 13F) is additive decoration"
+      },
+      {
+        "path": "core/NewsSearchProvider.js",
+        "line": 522,
+        "text": "  const [newsResult, rawFilings, whaleRows] = await Promise.all(["
+      },
+      {
+        "path": "core/NewsSearchProvider.js",
+        "line": 526,
+        "text": "      ? whaleActivityForSymbol(symbol, { userAgent: config.edgarUserAgent, maxRows: ConfigLoader.getInternalsFileValue('services.newsSearchPolicy.whaleMaxRows') }).catch(() => [])"
+      },
+      {
+        "path": "core/NewsSearchProvider.js",
+        "line": 534,
+        "text": "  const merged = whaleRows.slice(0, Math.max(0, maxResults - ConfigLoader.getInternalsFileValue('services.newsSearchPolicy.minimumNonWhaleSlots')));"
+      },
+      {
+        "path": "core/NewsSearchProvider.js",
+        "line": 535,
+        "text": "  const filingSlots = Math.min(filings.length, Math.ceil((maxResults - merged.length) / ConfigLoader.getInternalsFileValue('services.newsSearchPolicy.filingSlotsDivisor')));"
+      },
+      {
+        "path": "core/TradeIntelligenceEngine.js",
+        "line": 136,
+        "text": "            const whaleScore = this.evaluateWhaleActivity(context, trade);"
+      },
+      {
+        "path": "core/TradeIntelligenceEngine.js",
+        "line": 153,
+        "text": "                whale: whaleScore,"
+      },
+      {
+        "path": "core/TradeIntelligenceEngine.js",
+        "line": 172,
+        "text": "                ...whaleScore.signals,"
+      },
+      {
+        "path": "core/TradeIntelligenceEngine.js",
+        "line": 804,
+        "text": "     * Evaluate whale activity and smart money flow"
+      },
+      {
+        "path": "core/TradeIntelligenceEngine.js",
+        "line": 807,
+        "text": "        const result = { score: 0, signals: [], whaleAlert: false };"
+      },
+      {
+        "path": "core/TradeIntelligenceEngine.js",
+        "line": 811,
+        "text": "            const whaleData = context.whaleActivity;"
+      },
+      {
+        "path": "core/TradeIntelligenceEngine.js",
+        "line": 812,
+        "text": "            if (!whaleData) return result;"
+      },
+      {
+        "path": "core/TradeIntelligenceEngine.js",
+        "line": 815,
+        "text": "            if (whaleData.largeBuys > whaleData.largeSells * 1.5) {"
+      },
+      {
+        "path": "core/TradeIntelligenceEngine.js",
+        "line": 818,
+        "text": "                result.whaleAlert = true;"
+      },
+      {
+        "path": "core/TradeIntelligenceEngine.js",
+        "line": 822,
+        "text": "            if (whaleData.largeSells > whaleData.largeBuys * 1.5) {"
+      },
+      {
+        "path": "core/TradeIntelligenceEngine.js",
+        "line": 825,
+        "text": "                result.whaleAlert = true;"
+      },
+      {
+        "path": "core/TradeIntelligenceEngine.js",
+        "line": 829,
+        "text": "            if (whaleData.exchangeInflow > whaleData.avgInflow * 2) {"
+      },
+      {
+        "path": "core/TradeIntelligenceEngine.js",
+        "line": 835,
+        "text": "            if (whaleData.exchangeOutflow > whaleData.avgOutflow * 2) {"
+      },
+      {
+        "path": "core/TradeIntelligenceEngine.js",
+        "line": 841,
+        "text": "            if (whaleData.smartMoneyFlow !== undefined) {"
+      },
+      {
+        "path": "core/TradeIntelligenceEngine.js",
+        "line": 842,
+        "text": "                if (whaleData.smartMoneyFlow > 0 && isLong) {"
+      },
+      {
+        "path": "core/TradeIntelligenceEngine.js",
+        "line": 845,
+        "text": "                } else if (whaleData.smartMoneyFlow < 0 && !isLong) {"
+      },
+      {
+        "path": "core/TradeIntelligenceEngine.js",
+        "line": 1113,
+        "text": "            (scores.whale?.score || 0) +"
+      },
+      {
+        "path": "core/TradeIntelligenceEngine.js",
+        "line": 1126,
+        "text": "        if (scores.whale?.whaleAlert) {"
+      },
+      {
+        "path": "core/TradeIntelligenceEngine.js",
+        "line": 1127,
+        "text": "            const whaleAgainst = (isLong && scores.whale.signals.some(s => s.type === 'WHALE_DISTRIBUTING')) ||"
+      },
+      {
+        "path": "core/TradeIntelligenceEngine.js",
+        "line": 1128,
+        "text": "                                (!isLong && scores.whale.signals.some(s => s.type === 'WHALE_ACCUMULATING'));"
+      },
+      {
+        "path": "core/TradeIntelligenceEngine.js",
+        "line": 1129,
+        "text": "            if (whaleAgainst && pnlPercent < 0.5) {"
+      },
+      {
+        "path": "core/WhaleFilings.js",
+        "line": 2,
+        "text": " * WhaleFilings - Named-whale position intelligence from free primary sources."
+      },
+      {
+        "path": "core/WhaleFilings.js",
+        "line": 6,
+        "text": " * dashboard intelligence. NO trade mirroring: the scaffold's whale-pool"
+      },
+      {
+        "path": "core/WhaleFilings.js",
+        "line": 18,
+        "text": " * Failure semantics: each whale/fund source is independent decoration \u2014"
+      },
+      {
+        "path": "core/WhaleFilings.js",
+        "line": 20,
+        "text": " * return is the honest \"no whale activity found\" state. (The strict"
+      },
+      {
+        "path": "core/WhaleFilings.js",
+        "line": 52,
+        "text": "const _whaleSubmissions = new Map();  // cik -> { at, latest: {accession, filingDate} | null }"
+      },
+      {
+        "path": "core/WhaleFilings.js",
+        "line": 181,
+        "text": "async function _latest13F(whale, userAgent) {"
+      },
+      {
+        "path": "core/WhaleFilings.js",
+        "line": 182,
+        "text": "  let cached = _whaleSubmissions.get(whale.cik);"
+      },
+      {
+        "path": "core/WhaleFilings.js",
+        "line": 184,
+        "text": "    const d = JSON.parse(await _fetchText(`https://data.sec.gov/submissions/CIK${whale.cik}.json`, userAgent));"
+      },
+      {
+        "path": "core/WhaleFilings.js",
+        "line": 193,
+        "text": "            entity: _clean(d.name) || whale.key,"
+      },
+      {
+        "path": "core/WhaleFilings.js",
+        "line": 200,
+        "text": "    _whaleSubmissions.set(whale.cik, cached);"
+      },
+      {
+        "path": "core/WhaleFilings.js",
+        "line": 205,
+        "text": "async function _thirteenFHoldings(whale, latest, userAgent) {"
+      },
+      {
+        "path": "core/WhaleFilings.js",
+        "line": 208,
+        "text": "  const cikNumeric = String(Number(whale.cik));"
+      },
+      {
+        "path": "core/WhaleFilings.js",
+        "line": 246,
+        "text": "  for (const whale of WHALES) {"
+      },
+      {
+        "path": "core/WhaleFilings.js",
+        "line": 248,
+        "text": "      const latest = await _latest13F(whale, userAgent);"
+      },
+      {
+        "path": "core/WhaleFilings.js",
+        "line": 250,
+        "text": "      const holdings = await _thirteenFHoldings(whale, latest, userAgent);"
+      },
+      {
+        "path": "core/WhaleFilings.js",
+        "line": 255,
+        "text": "        title: `Whale 13F \u2014 ${latest.entity} (${whale.person}) holds ${pos.shares.toLocaleString('en-US')} shares of ${pos.issuer}${valueStr}`,"
+      },
+      {
+        "path": "core/WhaleFilings.js",
+        "line": 256,
+        "text": "        url: `https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=${whale.cik}&type=13F&dateb=&owner=include&count=10`,"
+      },
+      {
+        "path": "core/WhaleFilings.js",
+        "line": 268,
+        "text": " * shape ({title, url, snippet}). Returns [] when no tracked whale touches"
+      },
+      {
+        "path": "core/WhaleFilings.js",
+        "line": 271,
+        "text": "async function whaleActivityForSymbol(symbol, { userAgent, maxRows = 3 } = {}) {"
+      },
+      {
+        "path": "core/WhaleFilings.js",
+        "line": 282,
+        "text": "module.exports = { whaleActivityForSymbol };"
+      },
+      {
+        "path": "foundation/ConfigLoader.js",
+        "line": 1526,
+        "text": "        'nearMidBandFraction', 'wallMinUsd', 'whaleTradeMinUsd', 'densityWeightCap',"
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "line": 374,
+        "text": "const newsSearchClient = NEWS_SEARCH_CONFIG.provider ? createNewsSearchClient(NEWS_SEARCH_CONFIG) : null;"
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "line": 375,
+        "text": "const NEWS_SEARCH_CONFIGURED = Boolean(newsSearchClient);"
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "line": 378,
+        "text": "async function newsSearch(query, maxResults = ConfigLoader.getInternalsFileValue('dashboard.traiRequests.searchDefaultResults')) {"
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "line": 379,
+        "text": "  if (!newsSearchClient) {"
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "line": 384,
+        "text": "    return await newsSearchClient.search(query, maxResults);"
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "line": 557,
+        "text": "      const searchResults = await newsSearch(newsQuery, ConfigLoader.getInternalsFileValue('dashboard.traiRequests.analyzeSearchResults'));"
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "line": 591,
+        "text": "Answer using the live market data and recent news above. Explain what's happening with this name today \u2014 price action, volume, any news catalyst \u2014 and what the indicators are showing. Be conversational, not a bulleted list.`;"
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "line": 661,
+        "text": "    const results = await newsSearch(query, maxResults === undefined ? ConfigLoader.getInternalsFileValue('dashboard.traiRequests.searchRouteDefaultResults') : maxResults);"
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "line": 734,
+        "text": "const _EVENT_TYPES = new Set(['earnings','fomc','fda','macro','catalyst','other']);"
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "line": 767,
+        "text": "  return arr.slice(0, ConfigLoader.getInternalsFileValue('dashboard.traiResponseBounds.whaleCount')).map(a => {"
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "line": 772,
+        "text": "      actor: _str(a.actor, ConfigLoader.getInternalsFileValue('dashboard.traiResponseBounds.whaleActorChars')),"
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "line": 773,
+        "text": "      detail: _str(a.detail, ConfigLoader.getInternalsFileValue('dashboard.traiResponseBounds.whaleDetailChars')),"
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "line": 774,
+        "text": "      date: _str(a.date, ConfigLoader.getInternalsFileValue('dashboard.traiResponseBounds.whaleDateChars')),"
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "line": 775,
+        "text": "      source: _str(a.source, ConfigLoader.getInternalsFileValue('dashboard.traiResponseBounds.whaleSourceChars')),"
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "line": 824,
+        "text": "// \u2500\u2500 Endpoint 1: /api/trai/events \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500"
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "line": 825,
+        "text": "// Upcoming earnings / FOMC / FDA / catalysts per symbol. Cache 30 min."
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "line": 826,
+        "text": "app.get('/api/trai/events', async (req, res) => {"
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "line": 856,
+        "text": "        const results = await newsSearch("
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "line": 857,
+        "text": "          `${symbol} stock upcoming earnings date FOMC FDA catalyst 2026`,"
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "line": 880,
+        "text": "{\"type\":\"earnings|fomc|fda|macro|catalyst|other\",\"date\":\"YYYY-MM-DD or 'TBD'\",\"title\":\"short title\",\"summary\":\"1 sentence\",\"source\":\"domain\"}"
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "line": 966,
+        "text": "      const news = await newsSearch(`${symbol} stock market trend today`, ConfigLoader.getInternalsFileValue('dashboard.traiRequests.regimeSearchResults'));"
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "line": 1038,
+        "text": "        const news = await newsSearch(`${symbol} stock what to watch market open`, ConfigLoader.getInternalsFileValue('dashboard.traiRequests.sessionSearchResults'));"
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "line": 1157,
+        "text": "// \u2500\u2500 Endpoint 5: /api/trai/whales \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500"
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "line": 1159,
+        "text": "app.get('/api/trai/whales', async (req, res) => {"
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "line": 1162,
+        "text": "    const data = await cachedFetch(`whales:${symbol}`, dashboardRuntimeConfig.dashboard.traiWhalesCacheTtlMs, async () => {"
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "line": 1163,
+        "text": "      const results = await newsSearch("
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "line": 1165,
+        "text": "        ConfigLoader.getInternalsFileValue('dashboard.traiRequests.whalesSearchResults')"
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "line": 1191,
+        "text": "      // Schema-enforce: unknown whale activity types collapse to"
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "line": 1199,
+        "text": "    res.status(500).json({ error: 'Failed to fetch whale activity', details: error.message });"
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "line": 1283,
+        "text": "// /api/trai/events fetch \u2014 real provider events, never synthetic."
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "line": 1291,
+        "text": "  catalyst: 'bullish',"
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "line": 2329,
+        "text": "  onWhaleTrade: (frame) => broadcastCryptoFrame({ type: 'whale_trade', ...frame }),"
+      },
+      {
+        "path": "public/features.html",
+        "line": 204,
+        "text": "        <p style=\"color:#a0a0a0; font-size:13.5px; margin:0;\">Liquidation levels, CVD, funding rates, whale flow, market internals, smart money, fear &amp; greed, divergences.</p>"
+      },
+      {
+        "path": "public/js/panels/edge-analytics-panel.js",
+        "line": 5,
+        "text": " * CVD and whale prints come from Kraken trades, internals from its book/trades,"
+      },
+      {
+        "path": "public/js/panels/edge-analytics-panel.js",
+        "line": 28,
+        "text": "    const WHALE_ALERTS_MAX = 5;        // most-recent N real whale_trade events kept on screen"
+      },
+      {
+        "path": "public/js/panels/edge-analytics-panel.js",
+        "line": 103,
+        "text": "        const whaleSection = document.createElement('div');"
+      },
+      {
+        "path": "public/js/panels/edge-analytics-panel.js",
+        "line": 104,
+        "text": "        whaleSection.className = 'eap-section edge-section';"
+      },
+      {
+        "path": "public/js/panels/edge-analytics-panel.js",
+        "line": 105,
+        "text": "        whaleSection.innerHTML = `"
+      },
+      {
+        "path": "public/js/panels/edge-analytics-panel.js",
+        "line": 107,
+        "text": "            <div class=\"whale-alerts\" id=\"whaleAlerts\">"
+      },
+      {
+        "path": "public/js/panels/edge-analytics-panel.js",
+        "line": 108,
+        "text": "                <div class=\"whale-item eap-empty\">Awaiting whale events...</div>"
+      },
+      {
+        "path": "public/js/panels/edge-analytics-panel.js",
+        "line": 111,
+        "text": "        root.appendChild(whaleSection);"
+      },
+      {
+        "path": "public/js/panels/edge-analytics-panel.js",
+        "line": 277,
+        "text": "            const container = document.getElementById('whaleAlerts');"
+      },
+      {
+        "path": "public/js/panels/edge-analytics-panel.js",
+        "line": 290,
+        "text": "            item.className = 'whale-item';"
+      },
+      {
+        "path": "public/js/panels/edge-analytics-panel.js",
+        "line": 295,
+        "text": "        } catch (error) { console.error('[EdgeAnalyticsPanel] whale trade failed:', error); }"
+      },
+      {
+        "path": "public/js/panels/edge-analytics-panel.js",
+        "line": 402,
+        "text": "                    subscribe(socket, 'whale_trade',      onWhaleTrade);"
+      },
+      {
+        "path": "public/js/panels/edge-analytics-panel.js",
+        "line": 447,
+        "text": "                const wa = document.getElementById('whaleAlerts');"
+      },
+      {
+        "path": "public/js/panels/edge-analytics-panel.js",
+        "line": 448,
+        "text": "                if (wa) wa.innerHTML = '<div class=\"whale-item eap-empty\">Awaiting whale events...</div>';"
+      },
+      {
+        "path": "public/js/panels/edge-analytics.js",
+        "line": 62,
+        "text": "            const container = document.getElementById('whaleAlerts');"
+      },
+      {
+        "path": "public/js/panels/news-ticker.js",
+        "line": 5,
+        "text": " * market-altering events: FOMC announcements, earnings surprises, whale wallet"
+      },
+      {
+        "path": "public/js/panels/news-ticker.js",
+        "line": 8,
+        "text": " * /css/panels/news-ticker.css. Polls /api/trai/events and also listens for"
+      },
+      {
+        "path": "public/js/panels/news-ticker.js",
+        "line": 25,
+        "text": " *   REST /api/trai/events?symbol=X returns real Tavily + TRAI extracted events"
+      },
+      {
+        "path": "public/js/panels/news-ticker.js",
+        "line": 53,
+        "text": "    // TRAI events REST poll \u2014 /api/trai/events?symbol=X returns Tavily-searched +"
+      },
+      {
+        "path": "public/js/panels/news-ticker.js",
+        "line": 54,
+        "text": "    // LLM-extracted upcoming earnings/FOMC/FDA/macro/catalysts (per symbol, 30min cache)."
+      },
+      {
+        "path": "public/js/panels/news-ticker.js",
+        "line": 57,
+        "text": "    const TRAI_EVENTS_ENDPOINT = '/api/trai/events';"
+      },
+      {
+        "path": "public/js/panels/news-ticker.js",
+        "line": 514,
+        "text": "        // catalyst leans bullish (positive trigger). Operator can refine later."
+      },
+      {
+        "path": "public/js/panels/news-ticker.js",
+        "line": 520,
+        "text": "            catalyst: 'bullish',"
+      },
+      {
+        "path": "public/js/panels/news-ticker.js",
+        "line": 682,
+        "text": "                // Start REST poll loop against /api/trai/events"
+      },
+      {
+        "path": "public/js/panels/trade-replay.js",
+        "line": 36,
+        "text": " * @property {string} [whaleContext] - whale activity or 'None detected'"
+      },
+      {
+        "path": "public/js/panels/trade-replay.js",
+        "line": 695,
+        "text": "                        <div class=\"tr-reasoning-value\">${trade.whaleContext || 'Not recorded'}</div>"
+      },
+      {
+        "path": "public/js/panels/trade-replay.js",
+        "line": 799,
+        "text": "            newsContext: data.entry?.newsContext, whaleContext: data.entry?.whaleContext,"
+      },
+      {
+        "path": "public/js/panels/trai-brain.js",
+        "line": 6,
+        "text": " * customers see exactly what the AI is processing: flagged news, whale activity,"
+      },
+      {
+        "path": "public/js/panels/trai-brain.js",
+        "line": 23,
+        "text": " *   - 'whale_trade'    \u2192 DashboardBroadcaster.broadcastEdgeAnalytics line 133."
+      },
+      {
+        "path": "public/js/panels/trai-brain.js",
+        "line": 24,
+        "text": " *                        Real shape: { type:'whale_trade', size, price, side, timestamp }"
+      },
+      {
+        "path": "public/js/panels/trai-brain.js",
+        "line": 40,
+        "text": " *   - watchlist:select (re-scope news/whale to selected ticker once those exist)"
+      },
+      {
+        "path": "public/js/panels/trai-brain.js",
+        "line": 47,
+        "text": " * State is minimal: in-memory buffers (news, whales, narrator, escalations)."
+      },
+      {
+        "path": "public/js/panels/trai-brain.js",
+        "line": 55,
+        "text": " *   clearAll() \u2014 Reset all buffers (news, whales, narrator, escalations)"
+      },
+      {
+        "path": "public/js/panels/trai-brain.js",
+        "line": 92,
+        "text": "    const WHALE_VISIBLE_COUNT = 1;          // Show 1 whale alert"
+      },
+      {
+        "path": "public/js/panels/trai-brain.js",
+        "line": 105,
+        "text": "        whales: [],                 // Array of WhaleAlert"
+      },
+      {
+        "path": "public/js/panels/trai-brain.js",
+        "line": 120,
+        "text": "            whaleSection: null,"
+      },
+      {
+        "path": "public/js/panels/trai-brain.js",
+        "line": 277,
+        "text": "            .tb-whale-item {"
+      },
+      {
+        "path": "public/js/panels/trai-brain.js",
+        "line": 287,
+        "text": "            .tb-whale-muted {"
+      },
+      {
+        "path": "public/js/panels/trai-brain.js",
+        "line": 537,
+        "text": "        const whaleSection = document.createElement('div');"
+      },
+      {
+        "path": "public/js/panels/trai-brain.js",
+        "line": 538,
+        "text": "        whaleSection.className = 'tb-section';"
+      },
+      {
+        "path": "public/js/panels/trai-brain.js",
+        "line": 539,
+        "text": "        whaleSection.innerHTML = '<div class=\"tb-section-title\">Whale Alert</div>';"
+      },
+      {
+        "path": "public/js/panels/trai-brain.js",
+        "line": 540,
+        "text": "        state.domRefs.whaleSection = whaleSection;"
+      },
+      {
+        "path": "public/js/panels/trai-brain.js",
+        "line": 541,
+        "text": "        sections.appendChild(whaleSection);"
+      },
+      {
+        "path": "public/js/panels/trai-brain.js",
+        "line": 643,
+        "text": "        if (!state.domRefs.whaleSection) return;"
+      },
+      {
+        "path": "public/js/panels/trai-brain.js",
+        "line": 644,
+        "text": "        resetSection(state.domRefs.whaleSection, 'Whale Alert');"
+      },
+      {
+        "path": "public/js/panels/trai-brain.js",
+        "line": 646,
+        "text": "        const filtered = state.whales.filter(w => !state.selectedTicker || w.ticker === state.selectedTicker);"
+      },
+      {
+        "path": "public/js/panels/trai-brain.js",
+        "line": 651,
+        "text": "            muted.className = 'tb-whale-muted';"
+      },
+      {
+        "path": "public/js/panels/trai-brain.js",
+        "line": 652,
+        "text": "            muted.textContent = 'Watching for whales...';"
+      },
+      {
+        "path": "public/js/panels/trai-brain.js",
+        "line": 653,
+        "text": "            state.domRefs.whaleSection.appendChild(muted);"
+      },
+      {
+        "path": "public/js/panels/trai-brain.js",
+        "line": 658,
+        "text": "        el.className = 'tb-whale-item';"
+      },
+      {
+        "path": "public/js/panels/trai-brain.js",
+        "line": 664,
+        "text": "        state.domRefs.whaleSection.appendChild(el);"
+      },
+      {
+        "path": "public/js/panels/trai-brain.js",
+        "line": 673,
+        "text": "            muted.className = 'tb-whale-muted';"
+      },
+      {
+        "path": "public/js/panels/trai-brain.js",
+        "line": 764,
+        "text": "    // Bot's whale_trade event shape:"
+      },
+      {
+        "path": "public/js/panels/trai-brain.js",
+        "line": 765,
+        "text": "    //   { type:'whale_trade', size, price, side:'BUY'|'SELL', timestamp }"
+      },
+      {
+        "path": "public/js/panels/trai-brain.js",
+        "line": 796,
+        "text": "            state.whales.unshift(event);"
+      },
+      {
+        "path": "public/js/panels/trai-brain.js",
+        "line": 797,
+        "text": "            if (state.whales.length > 20) state.whales.pop();"
+      },
+      {
+        "path": "public/js/panels/trai-brain.js",
+        "line": 956,
+        "text": "        state.whales = [];"
+      },
+      {
+        "path": "public/js/panels/trai-brain.js",
+        "line": 985,
+        "text": "                    socket.registerHandler('whale_trade',    (e) => { try { onWhaleEvent(e); } catch (_) {} });"
+      },
+      {
+        "path": "public/js/panels/trai-brain.js",
+        "line": 1047,
+        "text": "                state.whales = [];"
+      },
+      {
+        "path": "public/js/panels/trai-brain.js",
+        "line": 1058,
+        "text": "                whalesCount: state.whales.length,"
+      },
+      {
+        "path": "public/js/websocket.js",
+        "line": 62,
+        "text": "        'whale_trade',"
+      },
+      {
+        "path": "public/unified-dashboard-legacy.html",
+        "line": 1497,
+        "text": "        .whale-alerts {"
+      },
+      {
+        "path": "public/unified-dashboard-legacy.html",
+        "line": 1503,
+        "text": "        .whale-item {"
+      },
+      {
+        "path": "public/unified-dashboard-legacy.html",
+        "line": 2166,
+        "text": "            <div class=\"whale-alerts\" id=\"whaleAlerts\">"
+      },
+      {
+        "path": "public/unified-dashboard-legacy.html",
+        "line": 2167,
+        "text": "                <div class=\"whale-item\">Waiting for whales...</div>"
+      },
+      {
+        "path": "public/unified-dashboard-legacy.html",
+        "line": 4177,
+        "text": "            else if (data.type === 'whale_trade' || data.type === 'large_trade') {"
+      },
+      {
+        "path": "public/unified-dashboard-legacy.html",
+        "line": 5346,
+        "text": "        // Process whale alerts with real trade data"
+      },
+      {
+        "path": "public/unified-dashboard-legacy.html",
+        "line": 5555,
+        "text": "                // Simulate whale activity (in production, monitor actual large trades)"
+      },
+      {
+        "path": "public/unified-dashboard-legacy.html",
+        "line": 5568,
+        "text": "            const container = document.getElementById('whaleAlerts');"
+      },
+      {
+        "path": "public/unified-dashboard-legacy.html",
+        "line": 5570,
+        "text": "            alert.className = 'whale-item';"
+      },
+      {
+        "path": "public/unified-dashboard.html",
+        "line": 1689,
+        "text": "        .whale-alerts {"
+      },
+      {
+        "path": "public/unified-dashboard.html",
+        "line": 1695,
+        "text": "        .whale-item {"
+      },
+      {
+        "path": "public/unified-dashboard.html",
+        "line": 2771,
+        "text": "            <div class=\"whale-alerts\" id=\"whaleAlerts\">"
+      },
+      {
+        "path": "public/unified-dashboard.html",
+        "line": 2772,
+        "text": "                <div class=\"whale-item\">Waiting for whales...</div>"
+      },
+      {
+        "path": "server/kraken-depth-adapter.js",
+        "line": 3,
+        "text": " * Processes raw Kraken depth data for whale wall detection and TPO density."
+      },
+      {
+        "path": "server/kraken-depth-adapter.js",
+        "line": 14,
+        "text": "    WALL_MIN_USD: ConfigLoader.getInternalsFileValue('dashboard.krakenDepthHelper.wallMinUsd'), // $2M+ qualifies as whale wall"
+      }
+    ],
+    "aggregation_calls": [],
+    "trai_tool_calls": [
+      {
+        "path": "core/trai_core.js",
+        "line": 33,
+        "text": " *   - runReadOnlyTool(name, args): Repo search, log tail, bot status"
+      },
+      {
+        "path": "core/trai_core.js",
+        "line": 873,
+        "text": "  runReadOnlyTool(name, args = {}) {"
+      }
+    ]
+  }
+}

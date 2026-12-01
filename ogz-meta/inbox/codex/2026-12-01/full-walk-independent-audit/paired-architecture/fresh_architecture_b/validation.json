@@ -1,0 +1,41 @@
+{
+  "utc": "2026-12-01T06:11:58.201285+00:00",
+  "scope": "Pure metadata/text/graph checks; no application imports or provider calls.",
+  "graph_nodes": 58,
+  "graph_edges": 86,
+  "anchor_read_coverage_gaps": [],
+  "report_citation_read_gaps": [],
+  "examined_source_hash_drift": [],
+  "all_alignment_hashes_match_accepted_receipt": true,
+  "maps": [
+    {
+      "artifact": "architecture-all.mmd",
+      "nodes": 58,
+      "edges": 86,
+      "structural_check": "pass",
+      "rendered": false
+    },
+    {
+      "artifact": "architecture-learning-research.mmd",
+      "nodes": 22,
+      "edges": 19,
+      "structural_check": "pass",
+      "rendered": false
+    },
+    {
+      "artifact": "architecture-product.mmd",
+      "nodes": 22,
+      "edges": 30,
+      "structural_check": "pass",
+      "rendered": false
+    },
+    {
+      "artifact": "architecture-trading.mmd",
+      "nodes": 27,
+      "edges": 35,
+      "structural_check": "pass",
+      "rendered": false
+    }
+  ],
+  "mermaid_limit": "Flowchart text and graph references validated structurally; no Mermaid renderer installed or invoked."
+}

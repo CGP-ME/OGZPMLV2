@@ -1,0 +1,3647 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-01T06:14:55.390739+00:00",
+  "source_root": "/opt/ogzprime/OGZPMLV2",
+  "phase1_receipt": "ALIGNMENT.md",
+  "read_method": "Numbered source displays recorded by read_source.py; known output truncations recovered. Search-only hits and inventory hashes are not full reads.",
+  "coverage_summary": {
+    "actual_source_files": 115,
+    "source_versions": 115,
+    "full_read_versions": 43,
+    "partial_read_versions": 72,
+    "unique_read_lines_across_versions": 33278,
+    "raw_display_events": 329,
+    "invalid_empty_events_excluded": 1,
+    "source_drift_files": [],
+    "inventory_filename_count": 393
+  },
+  "invalid_empty_display_events": [
+    {
+      "path": "public/success.html",
+      "sha256": "cf5279e475c72ed39f12e7c2207de5244cdda8f2df1e5a5312de21220c3b4f18",
+      "bytes": 1547,
+      "total_lines": 30,
+      "read_start": 40,
+      "read_end": 30,
+      "at": "2026-12-01T05:34:31.053946+00:00"
+    }
+  ],
+  "files": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "sha256": "b3a52f0eddcc8aaff29fb8b6553737fb49944859db2e6f7f53cfc5b9eac518b2",
+      "bytes": 2008,
+      "total_lines": 68,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          68
+        ]
+      ],
+      "unique_lines_read": 68,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:44:04.237759+00:00",
+      "last_read_at": "2026-12-01T05:44:04.237759+00:00",
+      "display_events": 1,
+      "current_sha256": "b3a52f0eddcc8aaff29fb8b6553737fb49944859db2e6f7f53cfc5b9eac518b2",
+      "source_drift_since_read": false
+    },
+    {
+      "path": ".github/workflows/deploy.yml",
+      "sha256": "3e40ab82322288897d1516996e646b57154f0c9880e57d14e5cc6daf8cb17537",
+      "bytes": 1430,
+      "total_lines": 50,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          50
+        ]
+      ],
+      "unique_lines_read": 50,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:44:04.237427+00:00",
+      "last_read_at": "2026-12-01T05:44:04.237427+00:00",
+      "display_events": 1,
+      "current_sha256": "3e40ab82322288897d1516996e646b57154f0c9880e57d14e5cc6daf8cb17537",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "TradingProfileManager.js",
+      "sha256": "5a1299332b02700d9d42f377886acfcbe432d23ff2c83de96e62020e0a20e350",
+      "bytes": 595,
+      "total_lines": 23,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          23
+        ]
+      ],
+      "unique_lines_read": 23,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:24:56.341450+00:00",
+      "last_read_at": "2026-12-01T05:24:56.341450+00:00",
+      "display_events": 1,
+      "current_sha256": "5a1299332b02700d9d42f377886acfcbe432d23ff2c83de96e62020e0a20e350",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "backtest.sh",
+      "sha256": "9ab864e542adec22b82f534faea826a3e58c47a14f3ada942bd1080405ed900b",
+      "bytes": 4272,
+      "total_lines": 121,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          121
+        ]
+      ],
+      "unique_lines_read": 121,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:34:24.922811+00:00",
+      "last_read_at": "2026-12-01T05:34:24.922811+00:00",
+      "display_events": 1,
+      "current_sha256": "9ab864e542adec22b82f534faea826a3e58c47a14f3ada942bd1080405ed900b",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "backtest/backtest-api.js",
+      "sha256": "42e709f3f9daabdb8bbdbc52bc44f490d7065f64c57879d9c2f8a6548be27b97",
+      "bytes": 21974,
+      "total_lines": 798,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          1,
+          280
+        ],
+        [
+          395,
+          450
+        ],
+        [
+          562,
+          605
+        ],
+        [
+          780,
+          798
+        ]
+      ],
+      "unique_lines_read": 399,
+      "unread_spans": [
+        [
+          281,
+          394
+        ],
+        [
+          451,
+          561
+        ],
+        [
+          606,
+          779
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:34:24.922218+00:00",
+      "last_read_at": "2026-12-01T05:52:07.972591+00:00",
+      "display_events": 4,
+      "current_sha256": "42e709f3f9daabdb8bbdbc52bc44f490d7065f64c57879d9c2f8a6548be27b97",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "brokers/AlpacaAdapter.js",
+      "sha256": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+      "bytes": 61647,
+      "total_lines": 1364,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          36,
+          143
+        ],
+        [
+          267,
+          305
+        ],
+        [
+          406,
+          778
+        ],
+        [
+          806,
+          844
+        ],
+        [
+          1180,
+          1364
+        ]
+      ],
+      "unique_lines_read": 744,
+      "unread_spans": [
+        [
+          1,
+          35
+        ],
+        [
+          144,
+          266
+        ],
+        [
+          306,
+          405
+        ],
+        [
+          779,
+          805
+        ],
+        [
+          845,
+          1179
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:27:14.840724+00:00",
+      "last_read_at": "2026-12-01T05:42:40.632412+00:00",
+      "display_events": 7,
+      "current_sha256": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "brokers/BrokerFactory.js",
+      "sha256": "3a5172db5d0b5b6deab3aedc494d6d289038a39b1ef5c6dc44015e582f988e6c",
+      "bytes": 2114,
+      "total_lines": 65,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          65
+        ]
+      ],
+      "unique_lines_read": 65,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:26:31.586867+00:00",
+      "last_read_at": "2026-12-01T05:26:31.586867+00:00",
+      "display_events": 1,
+      "current_sha256": "3a5172db5d0b5b6deab3aedc494d6d289038a39b1ef5c6dc44015e582f988e6c",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "brokers/BrokerRegistry.js",
+      "sha256": "2533590a406e3cc1572e4dc7734e9d1502a5c23bdaa658ad326e1e74ff5d5da2",
+      "bytes": 8650,
+      "total_lines": 275,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          275
+        ]
+      ],
+      "unique_lines_read": 275,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:34:36.573348+00:00",
+      "last_read_at": "2026-12-01T05:42:40.632709+00:00",
+      "display_events": 2,
+      "current_sha256": "2533590a406e3cc1572e4dc7734e9d1502a5c23bdaa658ad326e1e74ff5d5da2",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "brokers/KrakenIBrokerAdapter.js",
+      "sha256": "8f7f045d5d7e6ec24088dc696601c8ee41522839878c3d3e7f6d9166262e6a52",
+      "bytes": 20012,
+      "total_lines": 586,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          23,
+          54
+        ],
+        [
+          136,
+          218
+        ],
+        [
+          274,
+          298
+        ],
+        [
+          317,
+          437
+        ]
+      ],
+      "unique_lines_read": 261,
+      "unread_spans": [
+        [
+          1,
+          22
+        ],
+        [
+          55,
+          135
+        ],
+        [
+          219,
+          273
+        ],
+        [
+          299,
+          316
+        ],
+        [
+          438,
+          586
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:27:14.839451+00:00",
+      "last_read_at": "2026-12-01T05:51:41.679322+00:00",
+      "display_events": 4,
+      "current_sha256": "8f7f045d5d7e6ec24088dc696601c8ee41522839878c3d3e7f6d9166262e6a52",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "config/internals.json",
+      "sha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "bytes": 104035,
+      "total_lines": 2939,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          1,
+          14
+        ],
+        [
+          976,
+          998
+        ],
+        [
+          1405,
+          1419
+        ],
+        [
+          1840,
+          1860
+        ],
+        [
+          2070,
+          2105
+        ],
+        [
+          2678,
+          2765
+        ]
+      ],
+      "unique_lines_read": 197,
+      "unread_spans": [
+        [
+          15,
+          975
+        ],
+        [
+          999,
+          1404
+        ],
+        [
+          1420,
+          1839
+        ],
+        [
+          1861,
+          2069
+        ],
+        [
+          2106,
+          2677
+        ],
+        [
+          2766,
+          2939
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:26:31.586451+00:00",
+      "last_read_at": "2026-12-01T05:54:42.611781+00:00",
+      "display_events": 6,
+      "current_sha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+      "bytes": 136721,
+      "total_lines": 3931,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          169,
+          195
+        ],
+        [
+          302,
+          452
+        ],
+        [
+          1525,
+          1695
+        ],
+        [
+          3153,
+          3168
+        ],
+        [
+          3634,
+          3662
+        ],
+        [
+          3687,
+          3704
+        ],
+        [
+          3817,
+          3931
+        ]
+      ],
+      "unique_lines_read": 527,
+      "unread_spans": [
+        [
+          1,
+          168
+        ],
+        [
+          196,
+          301
+        ],
+        [
+          453,
+          1524
+        ],
+        [
+          1696,
+          3152
+        ],
+        [
+          3169,
+          3633
+        ],
+        [
+          3663,
+          3686
+        ],
+        [
+          3705,
+          3816
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:26:11.446152+00:00",
+      "last_read_at": "2026-12-01T06:13:21.794251+00:00",
+      "display_events": 12,
+      "current_sha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/AtomicWrite.js",
+      "sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+      "bytes": 1724,
+      "total_lines": 57,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          57
+        ]
+      ],
+      "unique_lines_read": 57,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:43:25.950610+00:00",
+      "last_read_at": "2026-12-01T05:43:35.180348+00:00",
+      "display_events": 2,
+      "current_sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "sha256": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6",
+      "bytes": 34726,
+      "total_lines": 807,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          807
+        ]
+      ],
+      "unique_lines_read": 807,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:40:54.534452+00:00",
+      "last_read_at": "2026-12-01T05:41:04.388006+00:00",
+      "display_events": 2,
+      "current_sha256": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "sha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e",
+      "bytes": 27598,
+      "total_lines": 580,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          580
+        ]
+      ],
+      "unique_lines_read": 580,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:32:41.868354+00:00",
+      "last_read_at": "2026-12-01T06:13:02.326466+00:00",
+      "display_events": 5,
+      "current_sha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/BotStateFrame.js",
+      "sha256": "873a02e9ee1ed1d0e484b05db41190dfabdaaaa35d614bc940770fd019aefb4e",
+      "bytes": 6379,
+      "total_lines": 181,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          85,
+          175
+        ]
+      ],
+      "unique_lines_read": 91,
+      "unread_spans": [
+        [
+          1,
+          84
+        ],
+        [
+          176,
+          181
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:41:19.647234+00:00",
+      "last_read_at": "2026-12-01T05:41:19.647234+00:00",
+      "display_events": 1,
+      "current_sha256": "873a02e9ee1ed1d0e484b05db41190dfabdaaaa35d614bc940770fd019aefb4e",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/CandleProcessor.js",
+      "sha256": "ee750ecee3ea9bffea57687ba3470a9c9b336b4677c2fc7ffda0cab39f88ddd9",
+      "bytes": 56356,
+      "total_lines": 1266,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          435,
+          625
+        ],
+        [
+          929,
+          1130
+        ]
+      ],
+      "unique_lines_read": 393,
+      "unread_spans": [
+        [
+          1,
+          434
+        ],
+        [
+          626,
+          928
+        ],
+        [
+          1131,
+          1266
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:27:23.212072+00:00",
+      "last_read_at": "2026-12-01T05:27:23.213020+00:00",
+      "display_events": 2,
+      "current_sha256": "ee750ecee3ea9bffea57687ba3470a9c9b336b4677c2fc7ffda0cab39f88ddd9",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/CandleStore.js",
+      "sha256": "4dfcd6b8af14c02f2f7c95e5967f5d6bd327f751b86a1b1c42923ec65e7cdfe0",
+      "bytes": 14621,
+      "total_lines": 363,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          17,
+          245
+        ]
+      ],
+      "unique_lines_read": 229,
+      "unread_spans": [
+        [
+          1,
+          16
+        ],
+        [
+          246,
+          363
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:42:34.334461+00:00",
+      "last_read_at": "2026-12-01T05:42:34.334461+00:00",
+      "display_events": 1,
+      "current_sha256": "4dfcd6b8af14c02f2f7c95e5967f5d6bd327f751b86a1b1c42923ec65e7cdfe0",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/CryptoMarketFeed.js",
+      "sha256": "62cf9a4840c9ea8519c752ac09bd6854aba0b4887c5bb336cec50194dd74b489",
+      "bytes": 12398,
+      "total_lines": 322,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          163,
+          215
+        ],
+        [
+          253,
+          322
+        ]
+      ],
+      "unique_lines_read": 123,
+      "unread_spans": [
+        [
+          1,
+          162
+        ],
+        [
+          216,
+          252
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:52:23.104512+00:00",
+      "last_read_at": "2026-12-01T05:52:23.105036+00:00",
+      "display_events": 2,
+      "current_sha256": "62cf9a4840c9ea8519c752ac09bd6854aba0b4887c5bb336cec50194dd74b489",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/DecisionLedgerLogger.js",
+      "sha256": "367aa42bc0d6f2be49129b61190e446fe6b7ef806c8f6175227d36d6d0476fb1",
+      "bytes": 3932,
+      "total_lines": 134,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          134
+        ]
+      ],
+      "unique_lines_read": 134,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:43:25.951149+00:00",
+      "last_read_at": "2026-12-01T05:43:25.951149+00:00",
+      "display_events": 1,
+      "current_sha256": "367aa42bc0d6f2be49129b61190e446fe6b7ef806c8f6175227d36d6d0476fb1",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/DrawdownTracker.js",
+      "sha256": "3417b5fd6260338bae821bffd4b6728fb67f6815b5cae283289d3e8783ae5f9a",
+      "bytes": 1856,
+      "total_lines": 63,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          63
+        ]
+      ],
+      "unique_lines_read": 63,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:43:20.857566+00:00",
+      "last_read_at": "2026-12-01T05:43:20.857566+00:00",
+      "display_events": 1,
+      "current_sha256": "3417b5fd6260338bae821bffd4b6728fb67f6815b5cae283289d3e8783ae5f9a",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/EnhancedPatternRecognition.js",
+      "sha256": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+      "bytes": 28324,
+      "total_lines": 785,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          378,
+          475
+        ],
+        [
+          594,
+          713
+        ]
+      ],
+      "unique_lines_read": 218,
+      "unread_spans": [
+        [
+          1,
+          377
+        ],
+        [
+          476,
+          593
+        ],
+        [
+          714,
+          785
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:33:11.929796+00:00",
+      "last_read_at": "2026-12-01T05:33:11.930325+00:00",
+      "display_events": 2,
+      "current_sha256": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/EvalRuleEngine.js",
+      "sha256": "4d6c6418914f9da34212333750e2a3955ccbd836d1c9dadf27b61f7a5b7a0413",
+      "bytes": 26552,
+      "total_lines": 752,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          1,
+          100
+        ],
+        [
+          359,
+          515
+        ]
+      ],
+      "unique_lines_read": 257,
+      "unread_spans": [
+        [
+          101,
+          358
+        ],
+        [
+          516,
+          752
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:52:43.356668+00:00",
+      "last_read_at": "2026-12-01T05:52:54.578661+00:00",
+      "display_events": 2,
+      "current_sha256": "4d6c6418914f9da34212333750e2a3955ccbd836d1c9dadf27b61f7a5b7a0413",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/ExitContractManager.js",
+      "sha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+      "bytes": 47411,
+      "total_lines": 1111,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          256,
+          439
+        ],
+        [
+          910,
+          984
+        ]
+      ],
+      "unique_lines_read": 259,
+      "unread_spans": [
+        [
+          1,
+          255
+        ],
+        [
+          440,
+          909
+        ],
+        [
+          985,
+          1111
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:32:13.583292+00:00",
+      "last_read_at": "2026-12-01T05:32:13.583854+00:00",
+      "display_events": 2,
+      "current_sha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/FeatureExtractor.js",
+      "sha256": "b5be346ab3c8d62be1c42b2ca81b7161ff1c26f7b9bbd918e1cdab352ae7daf4",
+      "bytes": 11695,
+      "total_lines": 319,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          319
+        ]
+      ],
+      "unique_lines_read": 319,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:43:57.054003+00:00",
+      "last_read_at": "2026-12-01T05:43:57.054003+00:00",
+      "display_events": 1,
+      "current_sha256": "b5be346ab3c8d62be1c42b2ca81b7161ff1c26f7b9bbd918e1cdab352ae7daf4",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/FeeModel.js",
+      "sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "bytes": 5238,
+      "total_lines": 174,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          174
+        ]
+      ],
+      "unique_lines_read": 174,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:40:54.532671+00:00",
+      "last_read_at": "2026-12-01T05:40:54.532671+00:00",
+      "display_events": 1,
+      "current_sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/KillSwitch.js",
+      "sha256": "92eff1dc3f5b3ddf1441b2f75c965143215be9fefee3d8043920e18e1fa81bd6",
+      "bytes": 5806,
+      "total_lines": 184,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          56,
+          105
+        ],
+        [
+          166,
+          184
+        ]
+      ],
+      "unique_lines_read": 69,
+      "unread_spans": [
+        [
+          1,
+          55
+        ],
+        [
+          106,
+          165
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:52:43.357266+00:00",
+      "last_read_at": "2026-12-01T05:52:43.357531+00:00",
+      "display_events": 2,
+      "current_sha256": "92eff1dc3f5b3ddf1441b2f75c965143215be9fefee3d8043920e18e1fa81bd6",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/ModuleAutoLoader.js",
+      "sha256": "182e0df810fd622767b0aa0ddda326210865b0ea8cc06185b25e08c35c716b78",
+      "bytes": 14212,
+      "total_lines": 452,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          30,
+          190
+        ],
+        [
+          305,
+          345
+        ]
+      ],
+      "unique_lines_read": 202,
+      "unread_spans": [
+        [
+          1,
+          29
+        ],
+        [
+          191,
+          304
+        ],
+        [
+          346,
+          452
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:33:02.959615+00:00",
+      "last_read_at": "2026-12-01T05:52:54.579948+00:00",
+      "display_events": 3,
+      "current_sha256": "182e0df810fd622767b0aa0ddda326210865b0ea8cc06185b25e08c35c716b78",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/NewsSearchProvider.js",
+      "sha256": "332d4015b794b16b5b561293b6d793f8fa9d3bb539035f703582e917b413b324",
+      "bytes": 24279,
+      "total_lines": 579,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          69,
+          115
+        ],
+        [
+          501,
+          579
+        ]
+      ],
+      "unique_lines_read": 126,
+      "unread_spans": [
+        [
+          1,
+          68
+        ],
+        [
+          116,
+          500
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:51:48.981250+00:00",
+      "last_read_at": "2026-12-01T05:52:23.105474+00:00",
+      "display_events": 2,
+      "current_sha256": "332d4015b794b16b5b561293b6d793f8fa9d3bb539035f703582e917b413b324",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/NtfyTraceNotifier.js",
+      "sha256": "5622808576607c3420f0cc8afca2118d5d50fd4d65f9f661e5d5100455d9946b",
+      "bytes": 6774,
+      "total_lines": 214,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          1,
+          145
+        ]
+      ],
+      "unique_lines_read": 145,
+      "unread_spans": [
+        [
+          146,
+          214
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:53:13.519368+00:00",
+      "last_read_at": "2026-12-01T05:53:13.519368+00:00",
+      "display_events": 1,
+      "current_sha256": "5622808576607c3420f0cc8afca2118d5d50fd4d65f9f661e5d5100455d9946b",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+      "bytes": 267123,
+      "total_lines": 5835,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          56,
+          170
+        ],
+        [
+          447,
+          478
+        ],
+        [
+          1616,
+          1769
+        ],
+        [
+          2578,
+          2695
+        ],
+        [
+          3023,
+          3765
+        ],
+        [
+          3785,
+          3926
+        ],
+        [
+          4090,
+          4155
+        ],
+        [
+          4705,
+          4741
+        ],
+        [
+          4890,
+          4919
+        ],
+        [
+          4973,
+          5077
+        ],
+        [
+          5325,
+          5360
+        ]
+      ],
+      "unique_lines_read": 1578,
+      "unread_spans": [
+        [
+          1,
+          55
+        ],
+        [
+          171,
+          446
+        ],
+        [
+          479,
+          1615
+        ],
+        [
+          1770,
+          2577
+        ],
+        [
+          2696,
+          3022
+        ],
+        [
+          3766,
+          3784
+        ],
+        [
+          3927,
+          4089
+        ],
+        [
+          4156,
+          4704
+        ],
+        [
+          4742,
+          4889
+        ],
+        [
+          4920,
+          4972
+        ],
+        [
+          5078,
+          5324
+        ],
+        [
+          5361,
+          5835
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:31:50.355054+00:00",
+      "last_read_at": "2026-12-01T06:04:04.141674+00:00",
+      "display_events": 19,
+      "current_sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/OrderRouter.js",
+      "sha256": "2413addbfeb41edce08d11096c5a98d1b08d4a389519c7195bd3b2259cb6bf2b",
+      "bytes": 23257,
+      "total_lines": 663,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          663
+        ]
+      ],
+      "unique_lines_read": 663,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:40:54.533350+00:00",
+      "last_read_at": "2026-12-01T05:40:59.659899+00:00",
+      "display_events": 2,
+      "current_sha256": "2413addbfeb41edce08d11096c5a98d1b08d4a389519c7195bd3b2259cb6bf2b",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/OutputPaths.js",
+      "sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "bytes": 2815,
+      "total_lines": 95,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          95
+        ]
+      ],
+      "unique_lines_read": 95,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:52:14.346897+00:00",
+      "last_read_at": "2026-12-01T05:52:14.346897+00:00",
+      "display_events": 1,
+      "current_sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/PIDController.js",
+      "sha256": "0547d70f57b72b1a6f44ea5562a4d21036c4b31bdd4bb24711e7959ac93213d4",
+      "bytes": 12470,
+      "total_lines": 378,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          124,
+          265
+        ],
+        [
+          343,
+          378
+        ]
+      ],
+      "unique_lines_read": 178,
+      "unread_spans": [
+        [
+          1,
+          123
+        ],
+        [
+          266,
+          342
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:33:02.959305+00:00",
+      "last_read_at": "2026-12-01T05:42:03.760901+00:00",
+      "display_events": 2,
+      "current_sha256": "0547d70f57b72b1a6f44ea5562a4d21036c4b31bdd4bb24711e7959ac93213d4",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/PatternScope.js",
+      "sha256": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+      "bytes": 3091,
+      "total_lines": 93,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          93
+        ]
+      ],
+      "unique_lines_read": 93,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:50:32.809775+00:00",
+      "last_read_at": "2026-12-01T05:50:32.809775+00:00",
+      "display_events": 1,
+      "current_sha256": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/PnLTracker.js",
+      "sha256": "93d1dbd9d98e2f156e7a0dc65bb54d987cd37518c725a5c58b0fb085f04e407c",
+      "bytes": 2960,
+      "total_lines": 90,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          90
+        ]
+      ],
+      "unique_lines_read": 90,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:43:20.857316+00:00",
+      "last_read_at": "2026-12-01T05:43:20.857316+00:00",
+      "display_events": 1,
+      "current_sha256": "93d1dbd9d98e2f156e7a0dc65bb54d987cd37518c725a5c58b0fb085f04e407c",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/PolicyBuilder.js",
+      "sha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+      "bytes": 23884,
+      "total_lines": 574,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          1,
+          185
+        ],
+        [
+          421,
+          574
+        ]
+      ],
+      "unique_lines_read": 339,
+      "unread_spans": [
+        [
+          186,
+          420
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:34:50.248029+00:00",
+      "last_read_at": "2026-12-01T05:51:33.433185+00:00",
+      "display_events": 2,
+      "current_sha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/ProfitExitPlanner.js",
+      "sha256": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3",
+      "bytes": 12233,
+      "total_lines": 338,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          1,
+          180
+        ],
+        [
+          258,
+          338
+        ]
+      ],
+      "unique_lines_read": 261,
+      "unread_spans": [
+        [
+          181,
+          257
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:34:50.248339+00:00",
+      "last_read_at": "2026-12-01T05:51:33.433699+00:00",
+      "display_events": 2,
+      "current_sha256": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/ReplayClosedCandleBoundary.js",
+      "sha256": "dae0b940c1f11321326472449cdb78fa2271ea00e8af5dea0e9943d8d292657e",
+      "bytes": 1482,
+      "total_lines": 32,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          32
+        ]
+      ],
+      "unique_lines_read": 32,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:27:01.641340+00:00",
+      "last_read_at": "2026-12-01T05:27:01.641340+00:00",
+      "display_events": 1,
+      "current_sha256": "dae0b940c1f11321326472449cdb78fa2271ea00e8af5dea0e9943d8d292657e",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/RiskManager.js",
+      "sha256": "4b7ba8b85de938eb410e2053764eb92f4799ffea8fd08e571afbaf48c19b23f0",
+      "bytes": 6150,
+      "total_lines": 145,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          145
+        ]
+      ],
+      "unique_lines_read": 145,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:33:11.930568+00:00",
+      "last_read_at": "2026-12-01T05:52:31.286991+00:00",
+      "display_events": 2,
+      "current_sha256": "4b7ba8b85de938eb410e2053764eb92f4799ffea8fd08e571afbaf48c19b23f0",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/RuntimeAuditSink.js",
+      "sha256": "66b08094c50cad8179b75f138fe0bd4689cc35bd66720629ef93d19196cb1704",
+      "bytes": 16766,
+      "total_lines": 469,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          469
+        ]
+      ],
+      "unique_lines_read": 469,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:43:25.949800+00:00",
+      "last_read_at": "2026-12-01T05:43:35.180042+00:00",
+      "display_events": 2,
+      "current_sha256": "66b08094c50cad8179b75f138fe0bd4689cc35bd66720629ef93d19196cb1704",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/SessionRouter.js",
+      "sha256": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563",
+      "bytes": 84696,
+      "total_lines": 2032,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          53,
+          154
+        ],
+        [
+          157,
+          552
+        ],
+        [
+          1033,
+          1126
+        ],
+        [
+          1169,
+          1244
+        ],
+        [
+          1327,
+          1970
+        ]
+      ],
+      "unique_lines_read": 1312,
+      "unread_spans": [
+        [
+          1,
+          52
+        ],
+        [
+          155,
+          156
+        ],
+        [
+          553,
+          1032
+        ],
+        [
+          1127,
+          1168
+        ],
+        [
+          1245,
+          1326
+        ],
+        [
+          1971,
+          2032
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:26:56.551770+00:00",
+      "last_read_at": "2026-12-01T05:42:34.334197+00:00",
+      "display_events": 11,
+      "current_sha256": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/StateManager.js",
+      "sha256": "9eb964c9622d1b4ec899b70fb4c84202e165d2a228dc65e3d047bd2d84ecccaf",
+      "bytes": 208898,
+      "total_lines": 5114,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          660,
+          820
+        ],
+        [
+          1219,
+          1329
+        ],
+        [
+          1375,
+          1525
+        ],
+        [
+          3054,
+          3236
+        ],
+        [
+          3444,
+          3600
+        ],
+        [
+          3740,
+          3825
+        ],
+        [
+          4220,
+          4355
+        ]
+      ],
+      "unique_lines_read": 985,
+      "unread_spans": [
+        [
+          1,
+          659
+        ],
+        [
+          821,
+          1218
+        ],
+        [
+          1330,
+          1374
+        ],
+        [
+          1526,
+          3053
+        ],
+        [
+          3237,
+          3443
+        ],
+        [
+          3601,
+          3739
+        ],
+        [
+          3826,
+          4219
+        ],
+        [
+          4356,
+          5114
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:33:11.932346+00:00",
+      "last_read_at": "2026-12-01T05:41:33.423339+00:00",
+      "display_events": 8,
+      "current_sha256": "9eb964c9622d1b4ec899b70fb4c84202e165d2a228dc65e3d047bd2d84ecccaf",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+      "bytes": 136510,
+      "total_lines": 3121,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          817,
+          1000
+        ],
+        [
+          1201,
+          1284
+        ],
+        [
+          1543,
+          3065
+        ],
+        [
+          3084,
+          3121
+        ]
+      ],
+      "unique_lines_read": 1829,
+      "unread_spans": [
+        [
+          1,
+          816
+        ],
+        [
+          1001,
+          1200
+        ],
+        [
+          1285,
+          1542
+        ],
+        [
+          3066,
+          3083
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:31:39.638804+00:00",
+      "last_read_at": "2026-12-01T05:53:37.089946+00:00",
+      "display_events": 10,
+      "current_sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/Supervisor.js",
+      "sha256": "42b3891f7685e496d7899a67ad077c740b0e72babfd93fd5be9370160c88a8ac",
+      "bytes": 47360,
+      "total_lines": 1066,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          143,
+          200
+        ],
+        [
+          435,
+          610
+        ],
+        [
+          651,
+          755
+        ]
+      ],
+      "unique_lines_read": 339,
+      "unread_spans": [
+        [
+          1,
+          142
+        ],
+        [
+          201,
+          434
+        ],
+        [
+          611,
+          650
+        ],
+        [
+          756,
+          1066
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:42:16.834402+00:00",
+      "last_read_at": "2026-12-01T05:42:16.836157+00:00",
+      "display_events": 3,
+      "current_sha256": "42b3891f7685e496d7899a67ad077c740b0e72babfd93fd5be9370160c88a8ac",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/SymbolTradingContext.js",
+      "sha256": "b51a97564d335c1d1687f58de52abeadf80603ecc93def6f9d4792c7c73e117f",
+      "bytes": 7557,
+      "total_lines": 135,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          135
+        ]
+      ],
+      "unique_lines_read": 135,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:27:23.213468+00:00",
+      "last_read_at": "2026-12-01T05:27:23.213468+00:00",
+      "display_events": 1,
+      "current_sha256": "b51a97564d335c1d1687f58de52abeadf80603ecc93def6f9d4792c7c73e117f",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/TRAIDecisionModule.js",
+      "sha256": "b0f50bb1a43f353ce8608812815a24dc5a35f335bf69a08500b508b32209d701",
+      "bytes": 48851,
+      "total_lines": 1195,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          34,
+          174
+        ],
+        [
+          190,
+          338
+        ]
+      ],
+      "unique_lines_read": 290,
+      "unread_spans": [
+        [
+          1,
+          33
+        ],
+        [
+          175,
+          189
+        ],
+        [
+          339,
+          1195
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:33:26.843246+00:00",
+      "last_read_at": "2026-12-01T05:53:43.001293+00:00",
+      "display_events": 4,
+      "current_sha256": "b0f50bb1a43f353ce8608812815a24dc5a35f335bf69a08500b508b32209d701",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/TRAIPatternIntegration.js",
+      "sha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+      "bytes": 7940,
+      "total_lines": 243,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          1,
+          215
+        ]
+      ],
+      "unique_lines_read": 215,
+      "unread_spans": [
+        [
+          216,
+          243
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:34:36.573702+00:00",
+      "last_read_at": "2026-12-01T05:53:50.100798+00:00",
+      "display_events": 4,
+      "current_sha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/TRAIWebContext.js",
+      "sha256": "001d8c6ce77fdd352adebed714f5d8e0f003c8c871de00ea602cc18b532d81d8",
+      "bytes": 11177,
+      "total_lines": 303,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          170,
+          294
+        ]
+      ],
+      "unique_lines_read": 125,
+      "unread_spans": [
+        [
+          1,
+          169
+        ],
+        [
+          295,
+          303
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:51:48.980922+00:00",
+      "last_read_at": "2026-12-01T05:51:48.980922+00:00",
+      "display_events": 1,
+      "current_sha256": "001d8c6ce77fdd352adebed714f5d8e0f003c8c871de00ea602cc18b532d81d8",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/TraceSpine.js",
+      "sha256": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5",
+      "bytes": 12247,
+      "total_lines": 335,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          335
+        ]
+      ],
+      "unique_lines_read": 335,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:43:25.950846+00:00",
+      "last_read_at": "2026-12-01T06:03:51.268299+00:00",
+      "display_events": 4,
+      "current_sha256": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/TradeJournal.js",
+      "sha256": "b44734bdbc0db3f415c8a6da94b2472e03fa87f413bd3eeacdb21a79e7c51e97",
+      "bytes": 66712,
+      "total_lines": 1512,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          847,
+          1013
+        ]
+      ],
+      "unique_lines_read": 167,
+      "unread_spans": [
+        [
+          1,
+          846
+        ],
+        [
+          1014,
+          1512
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:43:20.856112+00:00",
+      "last_read_at": "2026-12-01T05:43:20.856112+00:00",
+      "display_events": 1,
+      "current_sha256": "b44734bdbc0db3f415c8a6da94b2472e03fa87f413bd3eeacdb21a79e7c51e97",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/TradeJournalBridge.js",
+      "sha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+      "bytes": 80566,
+      "total_lines": 1767,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          445,
+          483
+        ],
+        [
+          527,
+          652
+        ],
+        [
+          1009,
+          1153
+        ],
+        [
+          1545,
+          1570
+        ],
+        [
+          1643,
+          1736
+        ]
+      ],
+      "unique_lines_read": 430,
+      "unread_spans": [
+        [
+          1,
+          444
+        ],
+        [
+          484,
+          526
+        ],
+        [
+          653,
+          1008
+        ],
+        [
+          1154,
+          1544
+        ],
+        [
+          1571,
+          1642
+        ],
+        [
+          1737,
+          1767
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:43:12.142158+00:00",
+      "last_read_at": "2026-12-01T05:43:20.857061+00:00",
+      "display_events": 6,
+      "current_sha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/TradeReplayCapture.js",
+      "sha256": "9486de296e800801415d41c752edbcccdf98646905d8e9fb15beef5eafef879a",
+      "bytes": 18812,
+      "total_lines": 436,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          1,
+          98
+        ],
+        [
+          135,
+          252
+        ],
+        [
+          309,
+          436
+        ]
+      ],
+      "unique_lines_read": 344,
+      "unread_spans": [
+        [
+          99,
+          134
+        ],
+        [
+          253,
+          308
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:43:35.180890+00:00",
+      "last_read_at": "2026-12-01T05:51:33.434466+00:00",
+      "display_events": 3,
+      "current_sha256": "9486de296e800801415d41c752edbcccdf98646905d8e9fb15beef5eafef879a",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "sha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e",
+      "bytes": 101360,
+      "total_lines": 2312,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          977,
+          1104
+        ],
+        [
+          1250,
+          2118
+        ],
+        [
+          2157,
+          2180
+        ]
+      ],
+      "unique_lines_read": 1021,
+      "unread_spans": [
+        [
+          1,
+          976
+        ],
+        [
+          1105,
+          1249
+        ],
+        [
+          2119,
+          2156
+        ],
+        [
+          2181,
+          2312
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:27:29.349027+00:00",
+      "last_read_at": "2026-12-01T05:53:37.119979+00:00",
+      "display_events": 8,
+      "current_sha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/TtpCutoffEnforcer.js",
+      "sha256": "8f9fbdc66d6818c50916511c89e8346c14f420f065097f2cd3362cfc13256876",
+      "bytes": 37425,
+      "total_lines": 989,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          41,
+          110
+        ],
+        [
+          681,
+          714
+        ]
+      ],
+      "unique_lines_read": 104,
+      "unread_spans": [
+        [
+          1,
+          40
+        ],
+        [
+          111,
+          680
+        ],
+        [
+          715,
+          989
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:52:54.579172+00:00",
+      "last_read_at": "2026-12-01T05:52:54.579583+00:00",
+      "display_events": 2,
+      "current_sha256": "8f9fbdc66d6818c50916511c89e8346c14f420f065097f2cd3362cfc13256876",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+      "bytes": 48335,
+      "total_lines": 1210,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          1,
+          586
+        ],
+        [
+          652,
+          870
+        ],
+        [
+          890,
+          1014
+        ],
+        [
+          1100,
+          1210
+        ]
+      ],
+      "unique_lines_read": 1041,
+      "unread_spans": [
+        [
+          587,
+          651
+        ],
+        [
+          871,
+          889
+        ],
+        [
+          1015,
+          1099
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:32:49.169866+00:00",
+      "last_read_at": "2026-12-01T05:50:28.773268+00:00",
+      "display_events": 16,
+      "current_sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/WebSocketManager.js",
+      "sha256": "318df3b733589c19862a36edd4e19189120e780e88ae8b8b8fe1a8777df7e98b",
+      "bytes": 19913,
+      "total_lines": 527,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          1,
+          380
+        ]
+      ],
+      "unique_lines_read": 380,
+      "unread_spans": [
+        [
+          381,
+          527
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:41:19.646447+00:00",
+      "last_read_at": "2026-12-01T05:52:00.101956+00:00",
+      "display_events": 2,
+      "current_sha256": "318df3b733589c19862a36edd4e19189120e780e88ae8b8b8fe1a8777df7e98b",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/WebhookOrderAdapter.js",
+      "sha256": "7c15d70259bd1a502ece9fccd9dbf26bc5e4512d9ddf862399b8d4a91b7c5ec2",
+      "bytes": 11162,
+      "total_lines": 236,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          1,
+          180
+        ]
+      ],
+      "unique_lines_read": 180,
+      "unread_spans": [
+        [
+          181,
+          236
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:53:13.518807+00:00",
+      "last_read_at": "2026-12-01T05:53:13.518807+00:00",
+      "display_events": 1,
+      "current_sha256": "7c15d70259bd1a502ece9fccd9dbf26bc5e4512d9ddf862399b8d4a91b7c5ec2",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/WhaleFilings.js",
+      "sha256": "0227af520fb17f59091d5a28466316fc0089616c0f81307fd383a35162713272",
+      "bytes": 12246,
+      "total_lines": 282,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          1,
+          100
+        ]
+      ],
+      "unique_lines_read": 100,
+      "unread_spans": [
+        [
+          101,
+          282
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:52:23.105770+00:00",
+      "last_read_at": "2026-12-01T05:52:31.279247+00:00",
+      "display_events": 2,
+      "current_sha256": "0227af520fb17f59091d5a28466316fc0089616c0f81307fd383a35162713272",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/exit/StopLossChecker.js",
+      "sha256": "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d",
+      "bytes": 3244,
+      "total_lines": 86,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          86
+        ]
+      ],
+      "unique_lines_read": 86,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:41:46.370628+00:00",
+      "last_read_at": "2026-12-01T05:41:46.370628+00:00",
+      "display_events": 1,
+      "current_sha256": "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/indicators/IndicatorEngine.js",
+      "sha256": "1d144ca06465809b222295d2fa7239f85442fbbdced854f9b2e4c57106392bf9",
+      "bytes": 57706,
+      "total_lines": 1680,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          194,
+          432
+        ]
+      ],
+      "unique_lines_read": 239,
+      "unread_spans": [
+        [
+          1,
+          193
+        ],
+        [
+          433,
+          1680
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:44:41.651969+00:00",
+      "last_read_at": "2026-12-01T05:44:41.651969+00:00",
+      "display_events": 1,
+      "current_sha256": "1d144ca06465809b222295d2fa7239f85442fbbdced854f9b2e4c57106392bf9",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/persistent_llm_client.js",
+      "sha256": "fe775717cd69489036a244d890d5c50ec5daf2d27f75a2b8f228234a9e5b6039",
+      "bytes": 30014,
+      "total_lines": 828,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          100,
+          241
+        ],
+        [
+          380,
+          431
+        ],
+        [
+          607,
+          729
+        ]
+      ],
+      "unique_lines_read": 317,
+      "unread_spans": [
+        [
+          1,
+          99
+        ],
+        [
+          242,
+          379
+        ],
+        [
+          432,
+          606
+        ],
+        [
+          730,
+          828
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:41:56.004102+00:00",
+      "last_read_at": "2026-12-01T06:13:21.792775+00:00",
+      "display_events": 5,
+      "current_sha256": "fe775717cd69489036a244d890d5c50ec5daf2d27f75a2b8f228234a9e5b6039",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/session-router/TransitionStore.js",
+      "sha256": "534cd8b626287720feaa9d44fa403ca5e07d238127ba12758e2b175674fec524",
+      "bytes": 18361,
+      "total_lines": 629,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          121,
+          174
+        ],
+        [
+          202,
+          334
+        ],
+        [
+          557,
+          629
+        ]
+      ],
+      "unique_lines_read": 260,
+      "unread_spans": [
+        [
+          1,
+          120
+        ],
+        [
+          175,
+          201
+        ],
+        [
+          335,
+          556
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:42:16.836647+00:00",
+      "last_read_at": "2026-12-01T05:42:16.837476+00:00",
+      "display_events": 3,
+      "current_sha256": "534cd8b626287720feaa9d44fa403ca5e07d238127ba12758e2b175674fec524",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "core/trai_core.js",
+      "sha256": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810",
+      "bytes": 46423,
+      "total_lines": 1132,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          75,
+          218
+        ],
+        [
+          355,
+          526
+        ],
+        [
+          850,
+          920
+        ]
+      ],
+      "unique_lines_read": 387,
+      "unread_spans": [
+        [
+          1,
+          74
+        ],
+        [
+          219,
+          354
+        ],
+        [
+          527,
+          849
+        ],
+        [
+          921,
+          1132
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:33:26.845570+00:00",
+      "last_read_at": "2026-12-01T05:42:03.759945+00:00",
+      "display_events": 4,
+      "current_sha256": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "deploy/create-package.sh",
+      "sha256": "b40a8e666f22d08f18a69ef525fbd671bbf90fa6a637999d7ad53188917c69ea",
+      "bytes": 2568,
+      "total_lines": 86,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          86
+        ]
+      ],
+      "unique_lines_read": 86,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:34:36.573046+00:00",
+      "last_read_at": "2026-12-01T05:34:36.573046+00:00",
+      "display_events": 1,
+      "current_sha256": "b40a8e666f22d08f18a69ef525fbd671bbf90fa6a637999d7ad53188917c69ea",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "ecosystem.config.js",
+      "sha256": "26a2a68118ea16c2e3c06b75b51c3aed1fe89fc56fcb0912e5095fea9716b555",
+      "bytes": 4560,
+      "total_lines": 103,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          103
+        ]
+      ],
+      "unique_lines_read": 103,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:24:26.290478+00:00",
+      "last_read_at": "2026-12-01T05:24:26.290478+00:00",
+      "display_events": 1,
+      "current_sha256": "26a2a68118ea16c2e3c06b75b51c3aed1fe89fc56fcb0912e5095fea9716b555",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "ecosystem.watch.config.js",
+      "sha256": "bfe66e3341ec964df7b5c0cfed525bd344238c27d4b2a3fa064a8a9df8a55cda",
+      "bytes": 215,
+      "total_lines": 5,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          5
+        ]
+      ],
+      "unique_lines_read": 5,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:24:56.341293+00:00",
+      "last_read_at": "2026-12-01T05:24:56.341293+00:00",
+      "display_events": 1,
+      "current_sha256": "bfe66e3341ec964df7b5c0cfed525bd344238c27d4b2a3fa064a8a9df8a55cda",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "bytes": 267123,
+      "total_lines": 4658,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          24,
+          66
+        ],
+        [
+          338,
+          680
+        ],
+        [
+          770,
+          865
+        ],
+        [
+          900,
+          1180
+        ],
+        [
+          2159,
+          2358
+        ],
+        [
+          2498,
+          2571
+        ],
+        [
+          4188,
+          4402
+        ]
+      ],
+      "unique_lines_read": 1252,
+      "unread_spans": [
+        [
+          1,
+          23
+        ],
+        [
+          67,
+          337
+        ],
+        [
+          681,
+          769
+        ],
+        [
+          866,
+          899
+        ],
+        [
+          1181,
+          2158
+        ],
+        [
+          2359,
+          2497
+        ],
+        [
+          2572,
+          4187
+        ],
+        [
+          4403,
+          4658
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:25:48.146802+00:00",
+      "last_read_at": "2026-12-01T05:50:28.778821+00:00",
+      "display_events": 14,
+      "current_sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "foundation/MarketCalendar.js",
+      "sha256": "a8696a6efceb8607e137748c974967c74c64cb489baf0c3f8f6735294d8563a6",
+      "bytes": 16240,
+      "total_lines": 536,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          1,
+          150
+        ]
+      ],
+      "unique_lines_read": 150,
+      "unread_spans": [
+        [
+          151,
+          536
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:52:23.106101+00:00",
+      "last_read_at": "2026-12-01T05:52:23.106101+00:00",
+      "display_events": 1,
+      "current_sha256": "a8696a6efceb8607e137748c974967c74c64cb489baf0c3f8f6735294d8563a6",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "foundation/ohlc-normalize.js",
+      "sha256": "d2e36fa331c19c859efb60b00b34e276a5bc4b9caa9e8d073808832b3390d0df",
+      "bytes": 4546,
+      "total_lines": 112,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          112
+        ]
+      ],
+      "unique_lines_read": 112,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:27:01.640981+00:00",
+      "last_read_at": "2026-12-01T05:27:01.640981+00:00",
+      "display_events": 1,
+      "current_sha256": "d2e36fa331c19c859efb60b00b34e276a5bc4b9caa9e8d073808832b3390d0df",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "instrument.js",
+      "sha256": "2cd89f545e9fc21a13ad03f0a14aa6fbad8b53812b28cc09c5e7d1073e86acb7",
+      "bytes": 2167,
+      "total_lines": 68,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          68
+        ]
+      ],
+      "unique_lines_read": 68,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:24:56.341685+00:00",
+      "last_read_at": "2026-12-01T05:24:56.341685+00:00",
+      "display_events": 1,
+      "current_sha256": "2cd89f545e9fc21a13ad03f0a14aa6fbad8b53812b28cc09c5e7d1073e86acb7",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "kraken_adapter_simple.js",
+      "sha256": "4078a049b53a52ec7b235dacf857b47ca92ef5bcff5d3617fb566cd25e7fc5bf",
+      "bytes": 57523,
+      "total_lines": 1480,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          198,
+          242
+        ],
+        [
+          500,
+          580
+        ],
+        [
+          882,
+          937
+        ],
+        [
+          1059,
+          1245
+        ]
+      ],
+      "unique_lines_read": 369,
+      "unread_spans": [
+        [
+          1,
+          197
+        ],
+        [
+          243,
+          499
+        ],
+        [
+          581,
+          881
+        ],
+        [
+          938,
+          1058
+        ],
+        [
+          1246,
+          1480
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:27:14.840172+00:00",
+      "last_read_at": "2026-12-01T05:51:48.948496+00:00",
+      "display_events": 5,
+      "current_sha256": "4078a049b53a52ec7b235dacf857b47ca92ef5bcff5d3617fb566cd25e7fc5bf",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "modules/DonchianBreakout.js",
+      "sha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+      "bytes": 6696,
+      "total_lines": 190,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          73,
+          186
+        ]
+      ],
+      "unique_lines_read": 114,
+      "unread_spans": [
+        [
+          1,
+          72
+        ],
+        [
+          187,
+          190
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:51:41.679511+00:00",
+      "last_read_at": "2026-12-01T05:51:41.679511+00:00",
+      "display_events": 1,
+      "current_sha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "modules/MultiTimeframeAdapter.js",
+      "sha256": "18fb966ad5e34782e24e7bc86e9b020f5a7cc647f2937ef57ec6c54a00f36e0a",
+      "bytes": 21525,
+      "total_lines": 519,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          137,
+          305
+        ]
+      ],
+      "unique_lines_read": 169,
+      "unread_spans": [
+        [
+          1,
+          136
+        ],
+        [
+          306,
+          519
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:34:50.247664+00:00",
+      "last_read_at": "2026-12-01T05:34:50.247664+00:00",
+      "display_events": 1,
+      "current_sha256": "18fb966ad5e34782e24e7bc86e9b020f5a7cc647f2937ef57ec6c54a00f36e0a",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "modules/RSI2MeanReversion.js",
+      "sha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+      "bytes": 6981,
+      "total_lines": 191,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          99,
+          186
+        ]
+      ],
+      "unique_lines_read": 88,
+      "unread_spans": [
+        [
+          1,
+          98
+        ],
+        [
+          187,
+          191
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:51:41.679780+00:00",
+      "last_read_at": "2026-12-01T05:51:41.679780+00:00",
+      "display_events": 1,
+      "current_sha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "ogz-meta/claudito-logger.js",
+      "sha256": "94f42d5a5968baacfd2ed8f6601381330d28f1cc8a0267c8bbbfd0e42d426c7d",
+      "bytes": 33254,
+      "total_lines": 935,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          169,
+          238
+        ],
+        [
+          250,
+          596
+        ],
+        [
+          601,
+          650
+        ]
+      ],
+      "unique_lines_read": 467,
+      "unread_spans": [
+        [
+          1,
+          168
+        ],
+        [
+          239,
+          249
+        ],
+        [
+          597,
+          600
+        ],
+        [
+          651,
+          935
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:43:05.671243+00:00",
+      "last_read_at": "2026-12-01T05:43:12.141453+00:00",
+      "display_events": 5,
+      "current_sha256": "94f42d5a5968baacfd2ed8f6601381330d28f1cc8a0267c8bbbfd0e42d426c7d",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "bytes": 97289,
+      "total_lines": 2393,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          1,
+          393
+        ],
+        [
+          505,
+          647
+        ],
+        [
+          1830,
+          2315
+        ]
+      ],
+      "unique_lines_read": 1022,
+      "unread_spans": [
+        [
+          394,
+          504
+        ],
+        [
+          648,
+          1829
+        ],
+        [
+          2316,
+          2393
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:32:26.339198+00:00",
+      "last_read_at": "2026-12-01T05:54:42.616770+00:00",
+      "display_events": 9,
+      "current_sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "package.json",
+      "sha256": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d",
+      "bytes": 3014,
+      "total_lines": 85,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          85
+        ]
+      ],
+      "unique_lines_read": 85,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:24:26.289961+00:00",
+      "last_read_at": "2026-12-01T05:24:26.289961+00:00",
+      "display_events": 1,
+      "current_sha256": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "pine-transpiler/core/PineFeatureScanner.js",
+      "sha256": "b2e56f4025f41ee7882fa91a5c524c3085a530d26dea1390b66e0c7161fe3aab",
+      "bytes": 5367,
+      "total_lines": 153,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          51,
+          153
+        ]
+      ],
+      "unique_lines_read": 103,
+      "unread_spans": [
+        [
+          1,
+          50
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:44:41.651499+00:00",
+      "last_read_at": "2026-12-01T05:44:41.651499+00:00",
+      "display_events": 1,
+      "current_sha256": "b2e56f4025f41ee7882fa91a5c524c3085a530d26dea1390b66e0c7161fe3aab",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "pine-transpiler/core/PineRuntime.js",
+      "sha256": "129939e8794fb661f0a4ec0718259a653f75192ca11649df7e4b1e258d379a52",
+      "bytes": 82823,
+      "total_lines": 2026,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          205,
+          254
+        ],
+        [
+          871,
+          906
+        ]
+      ],
+      "unique_lines_read": 86,
+      "unread_spans": [
+        [
+          1,
+          204
+        ],
+        [
+          255,
+          870
+        ],
+        [
+          907,
+          2026
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:44:41.650566+00:00",
+      "last_read_at": "2026-12-01T05:44:41.651270+00:00",
+      "display_events": 2,
+      "current_sha256": "129939e8794fb661f0a4ec0718259a653f75192ca11649df7e4b1e258d379a52",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "pine-transpiler/core/PineStrategyBridge.js",
+      "sha256": "f3cee47a117158d2840b1e7601aff85c0cbb32c59ecdd429bdcc5670d98e33a6",
+      "bytes": 5350,
+      "total_lines": 174,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          122,
+          174
+        ]
+      ],
+      "unique_lines_read": 53,
+      "unread_spans": [
+        [
+          1,
+          121
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:44:16.165781+00:00",
+      "last_read_at": "2026-12-01T05:44:16.165781+00:00",
+      "display_events": 1,
+      "current_sha256": "f3cee47a117158d2840b1e7601aff85c0cbb32c59ecdd429bdcc5670d98e33a6",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "pine-transpiler/tools/pine-import.js",
+      "sha256": "341ad22a8681d1ae320683631ff16bec8f288bbbd4ac757eed36b95ed77371a2",
+      "bytes": 2264,
+      "total_lines": 73,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          73
+        ]
+      ],
+      "unique_lines_read": 73,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:44:16.165596+00:00",
+      "last_read_at": "2026-12-01T05:44:16.165596+00:00",
+      "display_events": 1,
+      "current_sha256": "341ad22a8681d1ae320683631ff16bec8f288bbbd4ac757eed36b95ed77371a2",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "public/command-center.html",
+      "sha256": "6bcaf43a6bf873c085a53851be362d6e7bc570fffd7e547e1481d0a9c7114fd2",
+      "bytes": 42739,
+      "total_lines": 705,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          87,
+          380
+        ],
+        [
+          625,
+          705
+        ]
+      ],
+      "unique_lines_read": 375,
+      "unread_spans": [
+        [
+          1,
+          86
+        ],
+        [
+          381,
+          624
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:34:24.921351+00:00",
+      "last_read_at": "2026-12-01T05:34:31.053694+00:00",
+      "display_events": 3,
+      "current_sha256": "6bcaf43a6bf873c085a53851be362d6e7bc570fffd7e547e1481d0a9c7114fd2",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "public/distribution-portal.html",
+      "sha256": "0c001f0f072205de0c993ec80fba036b19577e2f28f4b1f429df3b6729ca1b1b",
+      "bytes": 30213,
+      "total_lines": 878,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          690,
+          833
+        ]
+      ],
+      "unique_lines_read": 144,
+      "unread_spans": [
+        [
+          1,
+          689
+        ],
+        [
+          834,
+          878
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:41:46.370270+00:00",
+      "last_read_at": "2026-12-01T05:41:46.370270+00:00",
+      "display_events": 1,
+      "current_sha256": "0c001f0f072205de0c993ec80fba036b19577e2f28f4b1f429df3b6729ca1b1b",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "public/features.html",
+      "sha256": "a3d6cc09451c88195cfe26f73810f30359ba35d41a53e9e98370a87b12c616a5",
+      "bytes": 29023,
+      "total_lines": 302,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          108,
+          140
+        ],
+        [
+          158,
+          214
+        ]
+      ],
+      "unique_lines_read": 90,
+      "unread_spans": [
+        [
+          1,
+          107
+        ],
+        [
+          141,
+          157
+        ],
+        [
+          215,
+          302
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:52:07.970763+00:00",
+      "last_read_at": "2026-12-01T05:52:14.346497+00:00",
+      "display_events": 3,
+      "current_sha256": "a3d6cc09451c88195cfe26f73810f30359ba35d41a53e9e98370a87b12c616a5",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "public/index.html",
+      "sha256": "9e8938d7f4c92577d7ddbdf581b5b474a169677d44024986a093cf3ea92981b5",
+      "bytes": 24758,
+      "total_lines": 286,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          69,
+          83
+        ],
+        [
+          98,
+          145
+        ]
+      ],
+      "unique_lines_read": 63,
+      "unread_spans": [
+        [
+          1,
+          68
+        ],
+        [
+          84,
+          97
+        ],
+        [
+          146,
+          286
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:52:07.971469+00:00",
+      "last_read_at": "2026-12-01T05:52:14.346069+00:00",
+      "display_events": 4,
+      "current_sha256": "9e8938d7f4c92577d7ddbdf581b5b474a169677d44024986a093cf3ea92981b5",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "public/js/operator/trade-manager.js",
+      "sha256": "8a0cf7ddd86ecde4ac3f79a962fe312b0e9a0d5a456949f7364614a4d535248f",
+      "bytes": 7536,
+      "total_lines": 167,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          167
+        ]
+      ],
+      "unique_lines_read": 167,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:41:46.349932+00:00",
+      "last_read_at": "2026-12-01T05:41:46.349932+00:00",
+      "display_events": 1,
+      "current_sha256": "8a0cf7ddd86ecde4ac3f79a962fe312b0e9a0d5a456949f7364614a4d535248f",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "public/js/panels/configuration-settings.js",
+      "sha256": "cc187751605195eae2a9afbd69e56c90061bf59259a50413f15a300ca0ea6c43",
+      "bytes": 39861,
+      "total_lines": 657,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          376,
+          441
+        ],
+        [
+          513,
+          581
+        ]
+      ],
+      "unique_lines_read": 135,
+      "unread_spans": [
+        [
+          1,
+          375
+        ],
+        [
+          442,
+          512
+        ],
+        [
+          582,
+          657
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:41:33.420747+00:00",
+      "last_read_at": "2026-12-01T05:41:33.421325+00:00",
+      "display_events": 2,
+      "current_sha256": "cc187751605195eae2a9afbd69e56c90061bf59259a50413f15a300ca0ea6c43",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "public/js/panels/open-positions.js",
+      "sha256": "028e61b2d6ef3024705ec84eb4f7e0c91b861305a7c452bbb45851fe6df3b19f",
+      "bytes": 48313,
+      "total_lines": 1172,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          802,
+          851
+        ]
+      ],
+      "unique_lines_read": 50,
+      "unread_spans": [
+        [
+          1,
+          801
+        ],
+        [
+          852,
+          1172
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:52:14.348391+00:00",
+      "last_read_at": "2026-12-01T05:52:14.348391+00:00",
+      "display_events": 1,
+      "current_sha256": "028e61b2d6ef3024705ec84eb4f7e0c91b861305a7c452bbb45851fe6df3b19f",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "public/js/panels/trade-replay.js",
+      "sha256": "559caca221a5fff324534ac7e4b617674b792211b533f18ca3c3671ba540480f",
+      "bytes": 39610,
+      "total_lines": 1006,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          771,
+          804
+        ]
+      ],
+      "unique_lines_read": 34,
+      "unread_spans": [
+        [
+          1,
+          770
+        ],
+        [
+          805,
+          1006
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:52:14.347628+00:00",
+      "last_read_at": "2026-12-01T05:52:14.347628+00:00",
+      "display_events": 1,
+      "current_sha256": "559caca221a5fff324534ac7e4b617674b792211b533f18ca3c3671ba540480f",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "public/js/panels/trai-brain.js",
+      "sha256": "4514158fa830b5b363bb1c8a94e660126ac2688b575babd5e6e4e7f0a411bab8",
+      "bytes": 41984,
+      "total_lines": 1079,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          852,
+          923
+        ]
+      ],
+      "unique_lines_read": 72,
+      "unread_spans": [
+        [
+          1,
+          851
+        ],
+        [
+          924,
+          1079
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:52:00.102373+00:00",
+      "last_read_at": "2026-12-01T05:52:00.102373+00:00",
+      "display_events": 1,
+      "current_sha256": "4514158fa830b5b363bb1c8a94e660126ac2688b575babd5e6e4e7f0a411bab8",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "public/js/websocket.js",
+      "sha256": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+      "bytes": 19769,
+      "total_lines": 541,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          200,
+          470
+        ]
+      ],
+      "unique_lines_read": 271,
+      "unread_spans": [
+        [
+          1,
+          199
+        ],
+        [
+          471,
+          541
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:41:33.419822+00:00",
+      "last_read_at": "2026-12-01T05:41:33.419822+00:00",
+      "display_events": 1,
+      "current_sha256": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "public/pricing.html",
+      "sha256": "4cae45f5dec39868c14f04f1f7478c9bfdaeaae6aad7b2d82113c2a1afc38dbe",
+      "bytes": 16065,
+      "total_lines": 181,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          181
+        ]
+      ],
+      "unique_lines_read": 181,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:34:31.054108+00:00",
+      "last_read_at": "2026-12-01T05:54:42.614886+00:00",
+      "display_events": 3,
+      "current_sha256": "4cae45f5dec39868c14f04f1f7478c9bfdaeaae6aad7b2d82113c2a1afc38dbe",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "public/proof/track-record/app.js",
+      "sha256": "a0cfa41b06e16dc4c46b8a690558933f8487695671091d8b683a12cb1f10833e",
+      "bytes": 20991,
+      "total_lines": 554,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          48,
+          94
+        ]
+      ],
+      "unique_lines_read": 47,
+      "unread_spans": [
+        [
+          1,
+          47
+        ],
+        [
+          95,
+          554
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:43:05.673175+00:00",
+      "last_read_at": "2026-12-01T05:43:05.673175+00:00",
+      "display_events": 1,
+      "current_sha256": "a0cfa41b06e16dc4c46b8a690558933f8487695671091d8b683a12cb1f10833e",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "public/settings.html",
+      "sha256": "151c2d767051c48bfdfdb4e76b5b99d7ee08b94108d1872e0c3ee2f85b44bf7c",
+      "bytes": 3036167,
+      "total_lines": 385,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          1,
+          90
+        ]
+      ],
+      "unique_lines_read": 90,
+      "unread_spans": [
+        [
+          91,
+          385
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:41:46.368687+00:00",
+      "last_read_at": "2026-12-01T05:41:46.368687+00:00",
+      "display_events": 1,
+      "current_sha256": "151c2d767051c48bfdfdb4e76b5b99d7ee08b94108d1872e0c3ee2f85b44bf7c",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "public/stripe-checkout.js",
+      "sha256": "262a7b9a515f51539b71f13c6f53dfbcc102121800b591ac5641e199519203ef",
+      "bytes": 4307,
+      "total_lines": 131,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          131
+        ]
+      ],
+      "unique_lines_read": 131,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:32:34.686803+00:00",
+      "last_read_at": "2026-12-01T05:54:42.614550+00:00",
+      "display_events": 2,
+      "current_sha256": "262a7b9a515f51539b71f13c6f53dfbcc102121800b591ac5641e199519203ef",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "public/success.html",
+      "sha256": "cf5279e475c72ed39f12e7c2207de5244cdda8f2df1e5a5312de21220c3b4f18",
+      "bytes": 1547,
+      "total_lines": 30,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          30
+        ]
+      ],
+      "unique_lines_read": 30,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:34:36.572299+00:00",
+      "last_read_at": "2026-12-01T05:34:36.572299+00:00",
+      "display_events": 1,
+      "current_sha256": "cf5279e475c72ed39f12e7c2207de5244cdda8f2df1e5a5312de21220c3b4f18",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "public/trai-widget.js",
+      "sha256": "654e172fd5839eeff0807047a24aaffc6b4b4f0e95f4177914a8007ddb735ebc",
+      "bytes": 19556,
+      "total_lines": 641,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          458,
+          502
+        ]
+      ],
+      "unique_lines_read": 45,
+      "unread_spans": [
+        [
+          1,
+          457
+        ],
+        [
+          503,
+          641
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:52:00.102753+00:00",
+      "last_read_at": "2026-12-01T05:52:00.102753+00:00",
+      "display_events": 1,
+      "current_sha256": "654e172fd5839eeff0807047a24aaffc6b4b4f0e95f4177914a8007ddb735ebc",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "public/unified-dashboard-v2.html",
+      "sha256": "44ca3bb384237163220cdca0b92d6d4bd1082c571b260ded73c0e8be4e9c4f2f",
+      "bytes": 47625,
+      "total_lines": 1221,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          1067,
+          1148
+        ]
+      ],
+      "unique_lines_read": 82,
+      "unread_spans": [
+        [
+          1,
+          1066
+        ],
+        [
+          1149,
+          1221
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:52:00.100770+00:00",
+      "last_read_at": "2026-12-01T05:52:00.100770+00:00",
+      "display_events": 1,
+      "current_sha256": "44ca3bb384237163220cdca0b92d6d4bd1082c571b260ded73c0e8be4e9c4f2f",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "public/unified-dashboard.html",
+      "sha256": "9e81c19183d0d0b01464768f1abb5c78f61ac7945920ed2a1eaacbdcfbc3fcd4",
+      "bytes": 126877,
+      "total_lines": 3467,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          1815,
+          1830
+        ],
+        [
+          3189,
+          3233
+        ]
+      ],
+      "unique_lines_read": 61,
+      "unread_spans": [
+        [
+          1,
+          1814
+        ],
+        [
+          1831,
+          3188
+        ],
+        [
+          3234,
+          3467
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:52:00.097942+00:00",
+      "last_read_at": "2026-12-01T05:52:00.100214+00:00",
+      "display_events": 2,
+      "current_sha256": "9e81c19183d0d0b01464768f1abb5c78f61ac7945920ed2a1eaacbdcfbc3fcd4",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "run-empire-v2.js",
+      "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+      "bytes": 190935,
+      "total_lines": 4050,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          1,
+          2164
+        ],
+        [
+          2577,
+          2775
+        ],
+        [
+          2854,
+          3193
+        ],
+        [
+          3800,
+          4050
+        ]
+      ],
+      "unique_lines_read": 2954,
+      "unread_spans": [
+        [
+          2165,
+          2576
+        ],
+        [
+          2776,
+          2853
+        ],
+        [
+          3194,
+          3799
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:24:56.343797+00:00",
+      "last_read_at": "2026-12-01T05:52:31.281642+00:00",
+      "display_events": 13,
+      "current_sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "scripts/supervisor-daemon.js",
+      "sha256": "4da0a416174ab0aa9e4ef496215a4980db04cc5c82f91ab2a469e20e4cf4048c",
+      "bytes": 24816,
+      "total_lines": 575,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          575
+        ]
+      ],
+      "unique_lines_read": 575,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:26:21.306663+00:00",
+      "last_read_at": "2026-12-01T05:26:31.585651+00:00",
+      "display_events": 3,
+      "current_sha256": "4da0a416174ab0aa9e4ef496215a4980db04cc5c82f91ab2a469e20e4cf4048c",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "scripts/test-isolated.py",
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "bytes": 6207,
+      "total_lines": 114,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          114
+        ]
+      ],
+      "unique_lines_read": 114,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:44:16.165392+00:00",
+      "last_read_at": "2026-12-01T05:44:16.165392+00:00",
+      "display_events": 1,
+      "current_sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "server/dashboard-session-auth.js",
+      "sha256": "75db263f518c07ae28ec9f84331daa60f7f791b92dd9388e8493ce0709722b23",
+      "bytes": 3957,
+      "total_lines": 135,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          135
+        ]
+      ],
+      "unique_lines_read": 135,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:32:34.687060+00:00",
+      "last_read_at": "2026-12-01T05:32:34.687060+00:00",
+      "display_events": 1,
+      "current_sha256": "75db263f518c07ae28ec9f84331daa60f7f791b92dd9388e8493ce0709722b23",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "server/stock-data-adapter.js",
+      "sha256": "e35b6de160938660a8288daa6c5b675955fe37a7284195953341aac2029e13a6",
+      "bytes": 10003,
+      "total_lines": 269,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          1,
+          125
+        ]
+      ],
+      "unique_lines_read": 125,
+      "unread_spans": [
+        [
+          126,
+          269
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:52:43.357731+00:00",
+      "last_read_at": "2026-12-01T05:52:43.357731+00:00",
+      "display_events": 1,
+      "current_sha256": "e35b6de160938660a8288daa6c5b675955fe37a7284195953341aac2029e13a6",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "start-ogzprime.sh",
+      "sha256": "d4af8a3e48dbd13a18b79f022ede0f7dbbb237d36339d3259675999d4cbded1c",
+      "bytes": 2033,
+      "total_lines": 49,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          49
+        ]
+      ],
+      "unique_lines_read": 49,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:24:56.340983+00:00",
+      "last_read_at": "2026-12-01T05:24:56.340983+00:00",
+      "display_events": 1,
+      "current_sha256": "d4af8a3e48dbd13a18b79f022ede0f7dbbb237d36339d3259675999d4cbded1c",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "test/helpers/require-isolation.cjs",
+      "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "bytes": 853,
+      "total_lines": 17,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          17
+        ]
+      ],
+      "unique_lines_read": 17,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:44:41.568493+00:00",
+      "last_read_at": "2026-12-01T05:50:24.408977+00:00",
+      "display_events": 2,
+      "current_sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "tools/backtest-matrix.py",
+      "sha256": "6fc4d360cdbe4e3749b9fe7e7bbef5a187509c2ed35f36e4b9df94ec48d09ad8",
+      "bytes": 44582,
+      "total_lines": 745,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          156,
+          198
+        ],
+        [
+          356,
+          420
+        ],
+        [
+          531,
+          575
+        ]
+      ],
+      "unique_lines_read": 153,
+      "unread_spans": [
+        [
+          1,
+          155
+        ],
+        [
+          199,
+          355
+        ],
+        [
+          421,
+          530
+        ],
+        [
+          576,
+          745
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:51:48.949348+00:00",
+      "last_read_at": "2026-12-01T06:13:02.325386+00:00",
+      "display_events": 3,
+      "current_sha256": "6fc4d360cdbe4e3749b9fe7e7bbef5a187509c2ed35f36e4b9df94ec48d09ad8",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "tools/backtest-worker-env.js",
+      "sha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+      "bytes": 9580,
+      "total_lines": 235,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          235
+        ]
+      ],
+      "unique_lines_read": 235,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:34:31.052354+00:00",
+      "last_read_at": "2026-12-01T06:13:21.794528+00:00",
+      "display_events": 3,
+      "current_sha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "tools/fee-profiles.js",
+      "sha256": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283",
+      "bytes": 1456,
+      "total_lines": 50,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          50
+        ]
+      ],
+      "unique_lines_read": 50,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:44:33.889750+00:00",
+      "last_read_at": "2026-12-01T06:13:07.770669+00:00",
+      "display_events": 2,
+      "current_sha256": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "tools/harvest-pattern-pack.js",
+      "sha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+      "bytes": 11531,
+      "total_lines": 333,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          1,
+          56
+        ],
+        [
+          82,
+          333
+        ]
+      ],
+      "unique_lines_read": 308,
+      "unread_spans": [
+        [
+          57,
+          81
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:51:48.980345+00:00",
+      "last_read_at": "2026-12-01T05:53:50.101542+00:00",
+      "display_events": 5,
+      "current_sha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "tools/parallel-backtest.js",
+      "sha256": "07dbefc865903c5100e93119015656d839c953ec877ce5ef73dc5c0833a73e72",
+      "bytes": 38464,
+      "total_lines": 910,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          359,
+          462
+        ]
+      ],
+      "unique_lines_read": 104,
+      "unread_spans": [
+        [
+          1,
+          358
+        ],
+        [
+          463,
+          910
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:51:48.949005+00:00",
+      "last_read_at": "2026-12-01T05:51:48.949005+00:00",
+      "display_events": 1,
+      "current_sha256": "07dbefc865903c5100e93119015656d839c953ec877ce5ef73dc5c0833a73e72",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "tools/single-backtest.js",
+      "sha256": "5417027ed2cb97420f8638408cc086978ec72d1ed9827f8167cadefdd406ccc4",
+      "bytes": 5774,
+      "total_lines": 187,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          95,
+          181
+        ]
+      ],
+      "unique_lines_read": 87,
+      "unread_spans": [
+        [
+          1,
+          94
+        ],
+        [
+          182,
+          187
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:34:31.051895+00:00",
+      "last_read_at": "2026-12-01T05:34:31.051895+00:00",
+      "display_events": 1,
+      "current_sha256": "5417027ed2cb97420f8638408cc086978ec72d1ed9827f8167cadefdd406ccc4",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "tools/tuning-profiles.js",
+      "sha256": "0dfd1d884d7e317f08bf785474769a9d7a96dbd292ce682bee909b0f0a3d813d",
+      "bytes": 1239,
+      "total_lines": 39,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          39
+        ]
+      ],
+      "unique_lines_read": 39,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:44:33.889917+00:00",
+      "last_read_at": "2026-12-01T05:44:33.889917+00:00",
+      "display_events": 1,
+      "current_sha256": "0dfd1d884d7e317f08bf785474769a9d7a96dbd292ce682bee909b0f0a3d813d",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "trai_brain/memory_store.js",
+      "sha256": "6516ce04653475b4b71595c78ee7fbfe0e15e8c7ed77db6a7016edcea3afff96",
+      "bytes": 7639,
+      "total_lines": 243,
+      "read_classification": "partial",
+      "read_spans": [
+        [
+          1,
+          108
+        ],
+        [
+          157,
+          241
+        ]
+      ],
+      "unique_lines_read": 193,
+      "unread_spans": [
+        [
+          109,
+          156
+        ],
+        [
+          242,
+          243
+        ]
+      ],
+      "first_read_at": "2026-12-01T05:42:03.760276+00:00",
+      "last_read_at": "2026-12-01T05:42:03.760583+00:00",
+      "display_events": 2,
+      "current_sha256": "6516ce04653475b4b71595c78ee7fbfe0e15e8c7ed77db6a7016edcea3afff96",
+      "source_drift_since_read": false
+    },
+    {
+      "path": "trai_brain/read_only_tools.js",
+      "sha256": "281e849c3d7384de7bda7f804e1b6e5e7df8d82d691f8bfc81d9c9038441d143",
+      "bytes": 4537,
+      "total_lines": 127,
+      "read_classification": "full",
+      "read_spans": [
+        [
+          1,
+          127
+        ]
+      ],
+      "unique_lines_read": 127,
+      "unread_spans": [],
+      "first_read_at": "2026-12-01T05:41:56.006663+00:00",
+      "last_read_at": "2026-12-01T05:41:56.006663+00:00",
+      "display_events": 1,
+      "current_sha256": "281e849c3d7384de7bda7f804e1b6e5e7df8d82d691f8bfc81d9c9038441d143",
+      "source_drift_since_read": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+flowchart LR
+  LAUNCH["Launcher and PM2 topology"]
+  CONF["Canonical settings and internals"]
+  LOAD["ConfigLoader roles and receipts"]
+  BOT["Empire bot composition"]
+  RELAY["HTTP and WebSocket relay"]
+  CHECKOUT["Checkout server"]
+  SUP["Supervisor daemon"]
+  STATE["StateManager"]
+  REPLAY["TradeReplayCapture"]
+  LLM["PersistentLLMClient"]
+  NEWS["Market and news context"]
+  AUTH["Dashboard session and ticket service"]
+  UI["Dashboard and control panel"]
+  FEED["Independent dashboard data feed"]
+  DEPLOY["CI and deploy workflow"]
+  LAUNCH -->|"E01 PM2 bot definition"| BOT
+  LAUNCH -->|"E02 PM2 dashboard definition"| RELAY
+  LAUNCH -->|"E03 PM2 checkout definition"| CHECKOUT
+  LAUNCH -->|"E04 PM2 supervisor definition"| SUP
+  CONF -->|"E05 canonical file load and fingerprint"| LOAD
+  LOAD -->|"E06 role-scoped runtime configuration"| BOT
+  LOAD -->|"E07 role-scoped runtime configuration"| RELAY
+  LOAD -->|"E08 role-scoped runtime configuration"| CHECKOUT
+  LOAD -->|"E09 role-scoped runtime configuration"| SUP
+  SUP -->|"E10 health check and bounded restart"| RELAY
+  SUP -->|"E11 bot-start recovery advisory"| BOT
+  RELAY -->|"E45 HTTP analyze to configured model"| LLM
+  RELAY -->|"E46 market/news enrichment"| NEWS
+  UI -->|"E47 session then one-use WS ticket"| AUTH
+  AUTH -->|"E48 WS authenticate and identify"| RELAY
+  BOT -->|"E49 state/trade/receipt broadcast"| RELAY
+  RELAY -->|"E50 authenticated data delivery"| UI
+  UI -->|"E51 get/save settings routed through owning bot"| LOAD
+  UI -->|"E52 update_trade_stop routed through owning bot"| STATE
+  UI -->|"E53 request_replay through relay and journal bridge"| REPLAY
+  FEED -->|"E54 independent market data events"| RELAY
+  DEPLOY -.->|"E73 SSH deployment invokes launcher"| LAUNCH

@@ -1,0 +1,5756 @@
+[
+  {
+    "source": "TierFeatureFlags.js",
+    "line": 13,
+    "specifier": "./core/FeatureFlagManager",
+    "resolved": "core/FeatureFlagManager.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "TierFeatureFlags.js",
+    "line": 14,
+    "specifier": "./foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "TierFeatureFlags.js",
+    "line": 203,
+    "specifier": "./core/EnhancedPatternRecognition.js",
+    "resolved": "core/EnhancedPatternRecognition.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "TierFeatureFlags.js",
+    "line": 213,
+    "specifier": "./core/EnhancedPatternRecognition.js",
+    "resolved": "core/EnhancedPatternRecognition.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "backtest/OptimizedBacktestEngine.js",
+    "line": 7,
+    "specifier": "../core/FeatureFlagManager",
+    "resolved": "core/FeatureFlagManager.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "backtest/OptimizedBacktestEngine.js",
+    "line": 8,
+    "specifier": "../core/OptimizedIndicators",
+    "resolved": "core/OptimizedIndicators.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "backtest/OptimizedBacktestEngine.js",
+    "line": 9,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "backtest/OptimizedBacktestEngine.js",
+    "line": 10,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "backtest/backtest-api.js",
+    "line": 15,
+    "specifier": "express",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "backtest/backtest-api.js",
+    "line": 16,
+    "specifier": "cors",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "backtest/backtest-api.js",
+    "line": 17,
+    "specifier": "body-parser",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "backtest/backtest-api.js",
+    "line": 18,
+    "specifier": "ws",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "backtest/backtest-api.js",
+    "line": 19,
+    "specifier": "http",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "backtest/backtest-api.js",
+    "line": 20,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "backtest/backtest-api.js",
+    "line": 21,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "backtest/backtest-api.js",
+    "line": 22,
+    "specifier": "uuid",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "backtest/backtest-api.js",
+    "line": 25,
+    "specifier": "../core/OptimizedIndicators.js",
+    "resolved": "core/OptimizedIndicators.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "backtest/backtest-api.js",
+    "line": 26,
+    "specifier": "../core/FeatureFlagManager.js",
+    "resolved": "core/FeatureFlagManager.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "backtest/backtest-api.js",
+    "line": 129,
+    "specifier": "node-fetch",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/AlpacaAdapter.js",
+    "line": 17,
+    "specifier": "../foundation/IBrokerAdapter",
+    "resolved": "foundation/IBrokerAdapter.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/AlpacaAdapter.js",
+    "line": 18,
+    "specifier": "axios",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/AlpacaAdapter.js",
+    "line": 19,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/AlpacaAdapter.js",
+    "line": 20,
+    "specifier": "ws",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/AlpacaAdapter.js",
+    "line": 21,
+    "specifier": "../foundation/ResilientWebSocket",
+    "resolved": "foundation/ResilientWebSocket.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/AlpacaAdapter.js",
+    "line": 22,
+    "specifier": "../core/AuthFailureGuard",
+    "resolved": "core/AuthFailureGuard.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/AlpacaAdapter.js",
+    "line": 23,
+    "specifier": "../core/TraceSpine",
+    "resolved": "core/TraceSpine.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/BinanceAdapter.js",
+    "line": 14,
+    "specifier": "../foundation/IBrokerAdapter",
+    "resolved": "foundation/IBrokerAdapter.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/BinanceAdapter.js",
+    "line": 15,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/BinanceAdapter.js",
+    "line": 16,
+    "specifier": "axios",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/BinanceAdapter.js",
+    "line": 17,
+    "specifier": "crypto",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/BinanceAdapter.js",
+    "line": 18,
+    "specifier": "ws",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/BrokerFactory.js",
+    "line": 16,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/BrokerFactory.js",
+    "line": 17,
+    "specifier": "./BrokerRegistry",
+    "resolved": "brokers/BrokerRegistry.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/BrokerRegistry.js",
+    "line": 254,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/CMEAdapter.js",
+    "line": 16,
+    "specifier": "../foundation/IBrokerAdapter",
+    "resolved": "foundation/IBrokerAdapter.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/CMEAdapter.js",
+    "line": 17,
+    "specifier": "axios",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/CoinbaseAdapter.js",
+    "line": 14,
+    "specifier": "../foundation/IBrokerAdapter",
+    "resolved": "foundation/IBrokerAdapter.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/CoinbaseAdapter.js",
+    "line": 15,
+    "specifier": "axios",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/CoinbaseAdapter.js",
+    "line": 16,
+    "specifier": "crypto",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/CoinbaseAdapter.js",
+    "line": 17,
+    "specifier": "ws",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/GeminiAdapter.js",
+    "line": 12,
+    "specifier": "./IBrokerAdapter",
+    "resolved": "brokers/IBrokerAdapter.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/GeminiAdapter.js",
+    "line": 13,
+    "specifier": "crypto",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/GeminiAdapter.js",
+    "line": 14,
+    "specifier": "axios",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/GeminiAdapter.js",
+    "line": 15,
+    "specifier": "ws",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/IBrokerAdapter.js",
+    "line": 17,
+    "specifier": "events",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/InteractiveBrokersAdapter.js",
+    "line": 16,
+    "specifier": "../foundation/IBrokerAdapter",
+    "resolved": "foundation/IBrokerAdapter.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/InteractiveBrokersAdapter.js",
+    "line": 17,
+    "specifier": "axios",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/KrakenIBrokerAdapter.js",
+    "line": 1,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/KrakenIBrokerAdapter.js",
+    "line": 17,
+    "specifier": "./IBrokerAdapter",
+    "resolved": "brokers/IBrokerAdapter.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/KrakenIBrokerAdapter.js",
+    "line": 18,
+    "specifier": "../kraken_adapter_simple",
+    "resolved": "kraken_adapter_simple.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/KrakenIBrokerAdapter.js",
+    "line": 19,
+    "specifier": "ws",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/KrakenIBrokerAdapter.js",
+    "line": 20,
+    "specifier": "../core/AssetRegistry",
+    "resolved": "core/AssetRegistry.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/OandaAdapter.js",
+    "line": 14,
+    "specifier": "../foundation/IBrokerAdapter",
+    "resolved": "foundation/IBrokerAdapter.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/OandaAdapter.js",
+    "line": 15,
+    "specifier": "axios",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/OandaAdapter.js",
+    "line": 16,
+    "specifier": "ws",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/SchwabAdapter.js",
+    "line": 15,
+    "specifier": "./IBrokerAdapter",
+    "resolved": "brokers/IBrokerAdapter.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/SchwabAdapter.js",
+    "line": 16,
+    "specifier": "../foundation/MarketCalendar",
+    "resolved": "foundation/MarketCalendar.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/SchwabAdapter.js",
+    "line": 17,
+    "specifier": "axios",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/SchwabAdapter.js",
+    "line": 18,
+    "specifier": "ws",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/SchwabAdapter.js",
+    "line": 19,
+    "specifier": "crypto",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/TastyworksAdapter.js",
+    "line": 14,
+    "specifier": "../foundation/IBrokerAdapter",
+    "resolved": "foundation/IBrokerAdapter.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/TastyworksAdapter.js",
+    "line": 15,
+    "specifier": "axios",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/UpholdAdapter.js",
+    "line": 14,
+    "specifier": "./IBrokerAdapter",
+    "resolved": "brokers/IBrokerAdapter.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/UpholdAdapter.js",
+    "line": 15,
+    "specifier": "axios",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "brokers/UpholdAdapter.js",
+    "line": 16,
+    "specifier": "crypto",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/AtomicWrite.js",
+    "line": 19,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/AuthFailureGuard.js",
+    "line": 34,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/AuthFailureGuard.js",
+    "line": 35,
+    "specifier": "./TraceSpine",
+    "resolved": "core/TraceSpine.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/BacktestRecorder.js",
+    "line": 15,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/BacktestRecorder.js",
+    "line": 16,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/BacktestRecorder.js",
+    "line": 17,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/BacktestRecorder.js",
+    "line": 18,
+    "specifier": "./FeeModel",
+    "resolved": "core/FeeModel.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/BacktestRecorder.js",
+    "line": 19,
+    "specifier": "./PositionEffect",
+    "resolved": "core/PositionEffect.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/BacktestRecorder.js",
+    "line": 559,
+    "specifier": "./AtomicWrite",
+    "resolved": "core/AtomicWrite.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/BacktestRunner.js",
+    "line": 14,
+    "specifier": "./StateManager",
+    "resolved": "core/StateManager.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/BacktestRunner.js",
+    "line": 15,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/BacktestRunner.js",
+    "line": 16,
+    "specifier": "./TraceSpine",
+    "resolved": "core/TraceSpine.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/BacktestRunner.js",
+    "line": 17,
+    "specifier": "../foundation/ohlc-normalize",
+    "resolved": "foundation/ohlc-normalize.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/BacktestRunner.js",
+    "line": 18,
+    "specifier": "crypto",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/BacktestRunner.js",
+    "line": 19,
+    "specifier": "./BacktestRecorder",
+    "resolved": "core/BacktestRecorder.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/BacktestRunner.js",
+    "line": 23,
+    "specifier": "./DataFileInstrument",
+    "resolved": "core/DataFileInstrument.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/BacktestRunner.js",
+    "line": 24,
+    "specifier": "./AssetRegistry",
+    "resolved": "core/AssetRegistry.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/BacktestRunner.js",
+    "line": 155,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/BacktestRunner.js",
+    "line": 160,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/BacktestRunner.js",
+    "line": 376,
+    "specifier": "./DecisionLedgerLogger",
+    "resolved": "core/DecisionLedgerLogger.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/BacktestRunner.js",
+    "line": 407,
+    "specifier": "./OutputPaths",
+    "resolved": "core/OutputPaths.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/BacktestRunner.js",
+    "line": 432,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/BacktestRunner.js",
+    "line": 505,
+    "specifier": "./AtomicWrite",
+    "resolved": "core/AtomicWrite.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/BacktestRunner.js",
+    "line": 527,
+    "specifier": "./AtomicWrite",
+    "resolved": "core/AtomicWrite.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/CandleAggregator.js",
+    "line": 12,
+    "specifier": "./CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/CandleHelper.js",
+    "line": 15,
+    "specifier": "./CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/CandlePatternDetector.js",
+    "line": 17,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/CandlePatternDetector.js",
+    "line": 19,
+    "specifier": "./CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/CandleProcessor.js",
+    "line": 18,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/CandleProcessor.js",
+    "line": 19,
+    "specifier": "./StateManager",
+    "resolved": "core/StateManager.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/CandleProcessor.js",
+    "line": 20,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/CandleProcessor.js",
+    "line": 21,
+    "specifier": "../foundation/ohlc-normalize",
+    "resolved": "foundation/ohlc-normalize.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/CandleProcessor.js",
+    "line": 22,
+    "specifier": "../foundation/MarketCalendar",
+    "resolved": "foundation/MarketCalendar.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/CandleProcessor.js",
+    "line": 23,
+    "specifier": "./TraceSpine",
+    "resolved": "core/TraceSpine.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/CandleStore.js",
+    "line": 13,
+    "specifier": "./ContractValidator",
+    "resolved": "core/ContractValidator.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/CandleStore.js",
+    "line": 14,
+    "specifier": "./CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/CandleStore.js",
+    "line": 270,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/CandleStore.js",
+    "line": 325,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/CandleStore.js",
+    "line": 355,
+    "specifier": "./AtomicWrite",
+    "resolved": "core/AtomicWrite.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/ContractValidator.js",
+    "line": 14,
+    "specifier": "./CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/CryptoMarketFeed.js",
+    "line": 36,
+    "specifier": "ws",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/DashboardBroadcaster.js",
+    "line": 15,
+    "specifier": "./CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/DashboardDepthCoalescer.js",
+    "line": 3,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/DataFileInstrument.js",
+    "line": 3,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/DataFileInstrument.js",
+    "line": 4,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/DecisionAutopsyLogger.js",
+    "line": 3,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/DecisionAutopsyLogger.js",
+    "line": 4,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/DecisionAutopsyLogger.js",
+    "line": 6,
+    "specifier": "./OutputPaths",
+    "resolved": "core/OutputPaths.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/DecisionAutopsyLogger.js",
+    "line": 7,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/DecisionLedgerLogger.js",
+    "line": 3,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/DecisionLedgerLogger.js",
+    "line": 4,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/DecisionLedgerLogger.js",
+    "line": 7,
+    "specifier": "./OutputPaths",
+    "resolved": "core/OutputPaths.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/DecisionLedgerLogger.js",
+    "line": 8,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/DecisionLedgerLogger.js",
+    "line": 43,
+    "specifier": "./dto/DecisionLedgerSchema",
+    "resolved": "core/dto/DecisionLedgerSchema.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/DynamicPositionSizer.js",
+    "line": 45,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/DynamicPositionSizer.js",
+    "line": 46,
+    "specifier": "./TradeNarrator",
+    "resolved": "core/TradeNarrator.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/EnhancedPatternRecognition.js",
+    "line": 31,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/EnhancedPatternRecognition.js",
+    "line": 32,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/EnhancedPatternRecognition.js",
+    "line": 33,
+    "specifier": "./OptimizedIndicators",
+    "resolved": "core/OptimizedIndicators.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/EnhancedPatternRecognition.js",
+    "line": 34,
+    "specifier": "./CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/EnhancedPatternRecognition.js",
+    "line": 35,
+    "specifier": "./UnifiedPatternMemory",
+    "resolved": "core/UnifiedPatternMemory.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/EnhancedPatternRecognition.js",
+    "line": 36,
+    "specifier": "./TraceSpine",
+    "resolved": "core/TraceSpine.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/EnhancedPatternRecognition.js",
+    "line": 37,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/ErrorHandler.js",
+    "line": 27,
+    "specifier": "./core/ErrorHandler",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/EvalRuleEngine.js",
+    "line": 3,
+    "specifier": "../foundation/MarketCalendar",
+    "resolved": "foundation/MarketCalendar.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/ExitContractManager.js",
+    "line": 20,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/ExitContractManager.js",
+    "line": 21,
+    "specifier": "./dto/ExitContractOwnership",
+    "resolved": "core/dto/ExitContractOwnership.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/ExitContractManager.js",
+    "line": 22,
+    "specifier": "./IndicatorCalculator",
+    "resolved": "core/IndicatorCalculator.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/ExitContractManager.js",
+    "line": 23,
+    "specifier": "./PolicyBuilder",
+    "resolved": "core/PolicyBuilder.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/ExitContractManager.js",
+    "line": 24,
+    "specifier": "./ProfitExitPlanner",
+    "resolved": "core/ProfitExitPlanner.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/ExitContractManager.js",
+    "line": 25,
+    "specifier": "./TraceSpine",
+    "resolved": "core/TraceSpine.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/ExitContractManager.js",
+    "line": 28,
+    "specifier": "./exit/StopLossChecker",
+    "resolved": "core/exit/StopLossChecker.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/ExitContractManager.js",
+    "line": 29,
+    "specifier": "./exit/MaxHoldChecker",
+    "resolved": "core/exit/MaxHoldChecker.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/FeatureExtractor.js",
+    "line": 14,
+    "specifier": "./CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/FeatureExtractor.js",
+    "line": 15,
+    "specifier": "./ContractValidator",
+    "resolved": "core/ContractValidator.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/FeatureExtractor.js",
+    "line": 16,
+    "specifier": "./TraceSpine",
+    "resolved": "core/TraceSpine.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/FeatureExtractor.js",
+    "line": 17,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/FeatureFlagManager.js",
+    "line": 36,
+    "specifier": "./core/FeatureFlagManager",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/FeatureFlagManager.js",
+    "line": 53,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/FeeModel.js",
+    "line": 3,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/FibonacciDetector.js",
+    "line": 5,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/FibonacciDetector.js",
+    "line": 6,
+    "specifier": "./CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/IndicatorCalculator.js",
+    "line": 1,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/IndicatorCalculator.js",
+    "line": 15,
+    "specifier": "./CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/KillSwitch.js",
+    "line": 34,
+    "specifier": "./core/KillSwitch",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/KillSwitch.js",
+    "line": 50,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/KillSwitch.js",
+    "line": 51,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/KillSwitch.js",
+    "line": 90,
+    "specifier": "./AtomicWrite",
+    "resolved": "core/AtomicWrite.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/KrakenAdapterV2.js",
+    "line": 39,
+    "specifier": "./core/KrakenAdapterV2",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/KrakenAdapterV2.js",
+    "line": 47,
+    "specifier": "../brokers/IBrokerAdapter",
+    "resolved": "brokers/IBrokerAdapter.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/KrakenAdapterV2.js",
+    "line": 48,
+    "specifier": "../kraken_adapter_simple",
+    "resolved": "kraken_adapter_simple.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/KrakenAdapterV2.js",
+    "line": 49,
+    "specifier": "./StateManager",
+    "resolved": "core/StateManager.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/KrakenAdapterV2.js",
+    "line": 50,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/MarketRegimeDetector.js",
+    "line": 29,
+    "specifier": "events",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/MarketRegimeDetector.js",
+    "line": 30,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/MarketRegimeDetector.js",
+    "line": 33,
+    "specifier": "./CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/MemoryManager.js",
+    "line": 26,
+    "specifier": "./core/MemoryManager",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/ModuleAutoLoader.js",
+    "line": 10,
+    "specifier": "../../utils/tradeLogger",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/ModuleAutoLoader.js",
+    "line": 38,
+    "specifier": "./core/ModuleAutoLoader",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/ModuleAutoLoader.js",
+    "line": 54,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/ModuleAutoLoader.js",
+    "line": 55,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/ModuleAutoLoader.js",
+    "line": 424,
+    "specifier": "./core/ModuleAutoLoader",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/ModuleAutoLoader.js",
+    "line": 438,
+    "specifier": "@core/MyModule",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/ModuleAutoLoader.js",
+    "line": 439,
+    "specifier": "@utils/helpers",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/ModuleInitializer.js",
+    "line": 13,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/MultiAssetManager.js",
+    "line": 3,
+    "specifier": "./AssetRegistry",
+    "resolved": "core/AssetRegistry.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/MultiAssetManager.js",
+    "line": 19,
+    "specifier": "./core/MultiAssetManager",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/NewsSearchProvider.js",
+    "line": 60,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/NewsSearchProvider.js",
+    "line": 61,
+    "specifier": "./WhaleFilings",
+    "resolved": "core/WhaleFilings.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/NtfyTraceNotifier.js",
+    "line": 3,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/NtfyTraceNotifier.js",
+    "line": 4,
+    "specifier": "http",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/NtfyTraceNotifier.js",
+    "line": 5,
+    "specifier": "https",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/OgzTpoIntegration.js",
+    "line": 27,
+    "specifier": "events",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/OgzTpoIntegration.js",
+    "line": 28,
+    "specifier": "./FeatureFlagManager",
+    "resolved": "core/FeatureFlagManager.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/OgzTpoIntegration.js",
+    "line": 29,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/OgzTpoIntegration.js",
+    "line": 32,
+    "specifier": "./CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/OgzTpoIntegration.js",
+    "line": 38,
+    "specifier": "../src/indicators/ogzTwoPoleOscillator",
+    "resolved": "src/indicators/ogzTwoPoleOscillator.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/OgzTpoIntegration.js",
+    "line": 39,
+    "specifier": "./indicators/TwoPoleOscillator",
+    "resolved": "core/indicators/TwoPoleOscillator.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/OptimizedIndicators.js",
+    "line": 30,
+    "specifier": "./CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/OptimizedIndicators.js",
+    "line": 31,
+    "specifier": "./IndicatorCalculator",
+    "resolved": "core/IndicatorCalculator.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/OptimizedIndicators.js",
+    "line": 32,
+    "specifier": "node:crypto",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/OptimizedIndicators.js",
+    "line": 33,
+    "specifier": "./TraceSpine",
+    "resolved": "core/TraceSpine.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/OptimizedIndicators.js",
+    "line": 34,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/OptimizedIndicators.js",
+    "line": 60,
+    "specifier": "./TwoPoleOscillator",
+    "resolved": "core/TwoPoleOscillator.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/OptimizedIndicators.js",
+    "line": 86,
+    "specifier": "./TwoPoleOscillator",
+    "resolved": "core/TwoPoleOscillator.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/OrderExecutor.js",
+    "line": 14,
+    "specifier": "crypto",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/OrderExecutor.js",
+    "line": 15,
+    "specifier": "./StateManager",
+    "resolved": "core/StateManager.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/OrderExecutor.js",
+    "line": 16,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/OrderExecutor.js",
+    "line": 17,
+    "specifier": "./ExitContractManager",
+    "resolved": "core/ExitContractManager.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/OrderExecutor.js",
+    "line": 18,
+    "specifier": "../brokers/BrokerRegistry",
+    "resolved": "brokers/BrokerRegistry.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/OrderExecutor.js",
+    "line": 20,
+    "specifier": "../ogz-meta/claudito-logger",
+    "resolved": "ogz-meta/claudito-logger.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/OrderExecutor.js",
+    "line": 21,
+    "specifier": "./UnifiedPatternMemory",
+    "resolved": "core/UnifiedPatternMemory.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/OrderExecutor.js",
+    "line": 23,
+    "specifier": "./TraceSpine",
+    "resolved": "core/TraceSpine.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/OrderExecutor.js",
+    "line": 24,
+    "specifier": "./TradeNarrator",
+    "resolved": "core/TradeNarrator.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/OrderExecutor.js",
+    "line": 25,
+    "specifier": "./FeeModel",
+    "resolved": "core/FeeModel.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/OrderExecutor.js",
+    "line": 26,
+    "specifier": "./dto/ExitContractOwnership",
+    "resolved": "core/dto/ExitContractOwnership.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/OrderExecutor.js",
+    "line": 27,
+    "specifier": "./PolicyBuilder",
+    "resolved": "core/PolicyBuilder.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/OrderExecutor.js",
+    "line": 28,
+    "specifier": "./IndicatorCalculator",
+    "resolved": "core/IndicatorCalculator.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/OrderExecutor.js",
+    "line": 29,
+    "specifier": "./PositionEffect",
+    "resolved": "core/PositionEffect.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/OrderRouter.js",
+    "line": 21,
+    "specifier": "events",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/OrderRouter.js",
+    "line": 22,
+    "specifier": "./TraceSpine",
+    "resolved": "core/TraceSpine.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/OutputPaths.js",
+    "line": 3,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/OutputPaths.js",
+    "line": 4,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/OutputPaths.js",
+    "line": 5,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PIDController.js",
+    "line": 29,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PatternBasedExitModel.js",
+    "line": 15,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PatternMemoryBank.js",
+    "line": 40,
+    "specifier": "./core/PatternMemoryBank",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PatternMemoryBank.js",
+    "line": 53,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PatternMemoryBank.js",
+    "line": 54,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PatternMemoryBank.js",
+    "line": 55,
+    "specifier": "crypto",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PatternMemoryBank.js",
+    "line": 56,
+    "specifier": "./PatternScope",
+    "resolved": "core/PatternScope.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PatternMemoryBank.js",
+    "line": 57,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PatternMemoryBank.js",
+    "line": 1065,
+    "specifier": "./AtomicWrite",
+    "resolved": "core/AtomicWrite.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PerformanceAnalyzer.js",
+    "line": 1,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PerformanceAnalyzer.js",
+    "line": 1020,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PerformanceAnalyzer.js",
+    "line": 1021,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PerformanceAnalyzer.js",
+    "line": 1038,
+    "specifier": "./AtomicWrite",
+    "resolved": "core/AtomicWrite.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PerformanceAnalyzer.js",
+    "line": 1055,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PerformanceAnalyzer.js",
+    "line": 1121,
+    "specifier": "./core/PerformanceAnalyzer",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PerformanceDashboardIntegration.js",
+    "line": 8,
+    "specifier": "events",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PerformanceDashboardIntegration.js",
+    "line": 9,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PerformanceDashboardIntegration.js",
+    "line": 12,
+    "specifier": "./PerformanceVisualizer",
+    "resolved": "core/PerformanceVisualizer.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PerformanceDashboardIntegration.js",
+    "line": 13,
+    "specifier": "./PerformanceValidator",
+    "resolved": "core/PerformanceValidator.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PerformanceVisualizer.js",
+    "line": 33,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PerformanceVisualizer.js",
+    "line": 34,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PerformanceVisualizer.js",
+    "line": 489,
+    "specifier": "./AtomicWrite",
+    "resolved": "core/AtomicWrite.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PerformanceVisualizer.js",
+    "line": 752,
+    "specifier": "./AtomicWrite",
+    "resolved": "core/AtomicWrite.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PerformanceVisualizer.js",
+    "line": 846,
+    "specifier": "./AtomicWrite",
+    "resolved": "core/AtomicWrite.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PerformanceVisualizer.js",
+    "line": 865,
+    "specifier": "./core/PerformanceVisualizer",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PipelineSnapshot.js",
+    "line": 18,
+    "specifier": "./core/PipelineSnapshot",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PipelineSnapshot.js",
+    "line": 25,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PipelineSnapshot.js",
+    "line": 26,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PipelineSnapshot.js",
+    "line": 27,
+    "specifier": "./CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PipelineSnapshot.js",
+    "line": 431,
+    "specifier": "./StateManager",
+    "resolved": "core/StateManager.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PnLCalculator.js",
+    "line": 17,
+    "specifier": "./FeeModel",
+    "resolved": "core/FeeModel.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PolicyBuilder.js",
+    "line": 3,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PolicyBuilder.js",
+    "line": 4,
+    "specifier": "./dto/FrozenExitPolicy",
+    "resolved": "core/dto/FrozenExitPolicy.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PositionSizer.js",
+    "line": 17,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PositionSizer.js",
+    "line": 18,
+    "specifier": "./FeatureFlagManager",
+    "resolved": "core/FeatureFlagManager.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PositionTracker.js",
+    "line": 20,
+    "specifier": "./StateManager",
+    "resolved": "core/StateManager.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PositionTracker.js",
+    "line": 21,
+    "specifier": "./PnLCalculator",
+    "resolved": "core/PnLCalculator.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/PositionTracker.js",
+    "line": 22,
+    "specifier": "./dto/ExitContractOwnership",
+    "resolved": "core/dto/ExitContractOwnership.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/ProfitExitPlanner.js",
+    "line": 3,
+    "specifier": "./exit/TakeProfitChecker",
+    "resolved": "core/exit/TakeProfitChecker.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/RegimeDetector.js",
+    "line": 1,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/RegimeDetector.js",
+    "line": 33,
+    "specifier": "./CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/RiskManager.js",
+    "line": 3,
+    "specifier": "./PnLTracker",
+    "resolved": "core/PnLTracker.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/RiskManager.js",
+    "line": 4,
+    "specifier": "./DrawdownTracker",
+    "resolved": "core/DrawdownTracker.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/SessionRouter.js",
+    "line": 3,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/SessionRouter.js",
+    "line": 22,
+    "specifier": "events",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/SessionRouter.js",
+    "line": 23,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/SessionRouter.js",
+    "line": 24,
+    "specifier": "../foundation/MarketCalendar",
+    "resolved": "foundation/MarketCalendar.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/SessionRouter.js",
+    "line": 25,
+    "specifier": "./StateManager",
+    "resolved": "core/StateManager.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/SessionRouter.js",
+    "line": 26,
+    "specifier": "./TraceSpine",
+    "resolved": "core/TraceSpine.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/SessionRouter.js",
+    "line": 27,
+    "specifier": "./session-router/TransitionStore",
+    "resolved": "core/session-router/TransitionStore.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/SingletonLock.js",
+    "line": 5,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/SingletonLock.js",
+    "line": 6,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/SingletonLock.js",
+    "line": 7,
+    "specifier": "crypto",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/SingletonLock.js",
+    "line": 8,
+    "specifier": "os",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/SingletonLock.js",
+    "line": 9,
+    "specifier": "child_process",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/SingletonLock.js",
+    "line": 10,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/SingletonLock.js",
+    "line": 426,
+    "specifier": "net",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/SingletonLock.js",
+    "line": 479,
+    "specifier": "./core/SingletonLock",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StateManager.js",
+    "line": 33,
+    "specifier": "./core/StateManager",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StateManager.js",
+    "line": 76,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StateManager.js",
+    "line": 77,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StateManager.js",
+    "line": 78,
+    "specifier": "./TradeNarrator",
+    "resolved": "core/TradeNarrator.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StateManager.js",
+    "line": 79,
+    "specifier": "./FeeModel",
+    "resolved": "core/FeeModel.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StateManager.js",
+    "line": 80,
+    "specifier": "./dto/ExitContractOwnership",
+    "resolved": "core/dto/ExitContractOwnership.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StateManager.js",
+    "line": 81,
+    "specifier": "./dto/FrozenExitPolicy",
+    "resolved": "core/dto/FrozenExitPolicy.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StateManager.js",
+    "line": 82,
+    "specifier": "./PositionEffect",
+    "resolved": "core/PositionEffect.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StateManager.js",
+    "line": 83,
+    "specifier": "./TraceSpine",
+    "resolved": "core/TraceSpine.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StateManager.js",
+    "line": 1350,
+    "specifier": "./dto/DecisionLedgerSchema",
+    "resolved": "core/dto/DecisionLedgerSchema.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StateManager.js",
+    "line": 1827,
+    "specifier": "./DecisionLedgerLogger",
+    "resolved": "core/DecisionLedgerLogger.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StateManager.js",
+    "line": 3886,
+    "specifier": "./DecisionLedgerLogger",
+    "resolved": "core/DecisionLedgerLogger.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StateManager.js",
+    "line": 4228,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StateManager.js",
+    "line": 4229,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StateManager.js",
+    "line": 4265,
+    "specifier": "./AtomicWrite",
+    "resolved": "core/AtomicWrite.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StateManager.js",
+    "line": 4326,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StateManager.js",
+    "line": 4327,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StateManager.js",
+    "line": 5101,
+    "specifier": "./core/StateManager",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StrategyOrchestrator.js",
+    "line": 31,
+    "specifier": "./ExitContractManager",
+    "resolved": "core/ExitContractManager.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StrategyOrchestrator.js",
+    "line": 32,
+    "specifier": "./TradeNarrator",
+    "resolved": "core/TradeNarrator.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StrategyOrchestrator.js",
+    "line": 38,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StrategyOrchestrator.js",
+    "line": 39,
+    "specifier": "./TimeframeEngine",
+    "resolved": "core/TimeframeEngine.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StrategyOrchestrator.js",
+    "line": 41,
+    "specifier": "./IndicatorCalculator",
+    "resolved": "core/IndicatorCalculator.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StrategyOrchestrator.js",
+    "line": 42,
+    "specifier": "./CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StrategyOrchestrator.js",
+    "line": 43,
+    "specifier": "./TraceSpine",
+    "resolved": "core/TraceSpine.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StrategyOrchestrator.js",
+    "line": 44,
+    "specifier": "../modules/OpeningRangeBreakout",
+    "resolved": "modules/OpeningRangeBreakout.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StrategyOrchestrator.js",
+    "line": 45,
+    "specifier": "../modules/BreakAndRetest",
+    "resolved": "modules/BreakAndRetest.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StrategyOrchestrator.js",
+    "line": 50,
+    "specifier": "../modules/EMASMACrossoverSignal",
+    "resolved": "modules/EMASMACrossoverSignal.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StrategyOrchestrator.js",
+    "line": 51,
+    "specifier": "../modules/MADynamicSR",
+    "resolved": "modules/MADynamicSR.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StrategyOrchestrator.js",
+    "line": 52,
+    "specifier": "../modules/LiquiditySweepDetector",
+    "resolved": "modules/LiquiditySweepDetector.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StrategyOrchestrator.js",
+    "line": 53,
+    "specifier": "../modules/MultiTimeframeAdapter",
+    "resolved": "modules/MultiTimeframeAdapter.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StrategyOrchestrator.js",
+    "line": 54,
+    "specifier": "./OgzTpoIntegration",
+    "resolved": "core/OgzTpoIntegration.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StrategyOrchestrator.js",
+    "line": 55,
+    "specifier": "../modules/SmartMoneySweep",
+    "resolved": "modules/SmartMoneySweep.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StrategyOrchestrator.js",
+    "line": 56,
+    "specifier": "../modules/DonchianBreakout",
+    "resolved": "modules/DonchianBreakout.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StrategyOrchestrator.js",
+    "line": 57,
+    "specifier": "../modules/PropSafeEMAPullback",
+    "resolved": "modules/PropSafeEMAPullback.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StrategyOrchestrator.js",
+    "line": 58,
+    "specifier": "../modules/EMATrendRetest",
+    "resolved": "modules/EMATrendRetest.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StrategyOrchestrator.js",
+    "line": 59,
+    "specifier": "../modules/RSI2MeanReversion",
+    "resolved": "modules/RSI2MeanReversion.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StrategyOrchestrator.js",
+    "line": 60,
+    "specifier": "../modules/TimeSeriesMomentum",
+    "resolved": "modules/TimeSeriesMomentum.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/StrategyOrchestrator.js",
+    "line": 860,
+    "specifier": "../modules/NoWickImbalance",
+    "resolved": "modules/NoWickImbalance.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/Supervisor.js",
+    "line": 47,
+    "specifier": "events",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/Supervisor.js",
+    "line": 48,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/Supervisor.js",
+    "line": 49,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/Supervisor.js",
+    "line": 50,
+    "specifier": "crypto",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/Supervisor.js",
+    "line": 760,
+    "specifier": "https",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/Supervisor.js",
+    "line": 760,
+    "specifier": "http",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/Supervisor.js",
+    "line": 857,
+    "specifier": "./AtomicWrite",
+    "resolved": "core/AtomicWrite.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/SupportResistanceDetector.js",
+    "line": 5,
+    "specifier": "./CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/SymbolTradingContext.js",
+    "line": 20,
+    "specifier": "./AssetRegistry",
+    "resolved": "core/AssetRegistry.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/SymbolTradingContext.js",
+    "line": 21,
+    "specifier": "./indicators/IndicatorEngine",
+    "resolved": "core/indicators/IndicatorEngine.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/SymbolTradingContext.js",
+    "line": 22,
+    "specifier": "../modules/EMASMACrossoverSignal",
+    "resolved": "modules/EMASMACrossoverSignal.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/SymbolTradingContext.js",
+    "line": 23,
+    "specifier": "../modules/MADynamicSR",
+    "resolved": "modules/MADynamicSR.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/SymbolTradingContext.js",
+    "line": 24,
+    "specifier": "./VolumeProfile",
+    "resolved": "core/VolumeProfile.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/SymbolTradingContext.js",
+    "line": 25,
+    "specifier": "./FibonacciDetector",
+    "resolved": "core/FibonacciDetector.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TRAIDecisionModule.js",
+    "line": 23,
+    "specifier": "events",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TRAIDecisionModule.js",
+    "line": 24,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TRAIDecisionModule.js",
+    "line": 25,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TRAIDecisionModule.js",
+    "line": 26,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TRAIDecisionModule.js",
+    "line": 27,
+    "specifier": "./UnifiedPatternMemory",
+    "resolved": "core/UnifiedPatternMemory.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TRAIDecisionModule.js",
+    "line": 28,
+    "specifier": "./TRAIPatternIntegration",
+    "resolved": "core/TRAIPatternIntegration.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TRAIDecisionModule.js",
+    "line": 29,
+    "specifier": "./PatternScope",
+    "resolved": "core/PatternScope.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TRAIDecisionModule.js",
+    "line": 143,
+    "specifier": "./trai_core.js",
+    "resolved": "core/trai_core.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TRAIPatternIntegration.js",
+    "line": 19,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TRAIPatternIntegration.js",
+    "line": 20,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TRAIWebContext.js",
+    "line": 1,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TRAIWebContext.js",
+    "line": 14,
+    "specifier": "axios",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/Telemetry.js",
+    "line": 6,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/Telemetry.js",
+    "line": 7,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/Telemetry.js",
+    "line": 8,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TimeFrameManager.js",
+    "line": 6,
+    "specifier": "perf_hooks",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TimeFrameManager.js",
+    "line": 7,
+    "specifier": "./CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TimeframeEngine.js",
+    "line": 3,
+    "specifier": "events",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TimeframeEngine.js",
+    "line": 4,
+    "specifier": "./CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradeIntelligenceEngine.js",
+    "line": 41,
+    "specifier": "events",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradeIntelligenceEngine.js",
+    "line": 44,
+    "specifier": "./CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradeJournal.js",
+    "line": 1,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradeJournal.js",
+    "line": 10,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradeJournal.js",
+    "line": 11,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradeJournal.js",
+    "line": 12,
+    "specifier": "./PatternScope",
+    "resolved": "core/PatternScope.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradeJournalBridge.js",
+    "line": 8,
+    "specifier": "./TradeJournal",
+    "resolved": "core/TradeJournal.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradeJournalBridge.js",
+    "line": 9,
+    "specifier": "./TradeReplayCapture",
+    "resolved": "core/TradeReplayCapture.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradeJournalBridge.js",
+    "line": 10,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradeJournalBridge.js",
+    "line": 11,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradeJournalBridge.js",
+    "line": 12,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradeJournalBridge.js",
+    "line": 13,
+    "specifier": "./PatternScope",
+    "resolved": "core/PatternScope.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradeJournalBridge.js",
+    "line": 1725,
+    "specifier": "./AtomicWrite",
+    "resolved": "core/AtomicWrite.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradeNarrator.js",
+    "line": 42,
+    "specifier": "./TradeNarrator",
+    "resolved": "core/TradeNarrator.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradeNarrator.js",
+    "line": 54,
+    "specifier": "crypto",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradeNarrator.js",
+    "line": 55,
+    "specifier": "./PatternMaturity",
+    "resolved": "core/PatternMaturity.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradeNarrator.js",
+    "line": 56,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradeReplayCapture.js",
+    "line": 1,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradeReplayCapture.js",
+    "line": 31,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradeReplayCapture.js",
+    "line": 32,
+    "specifier": "./CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradeReplayCapture.js",
+    "line": 33,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradeReplayCapture.js",
+    "line": 34,
+    "specifier": "./PatternScope",
+    "resolved": "core/PatternScope.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradeReplayCapture.js",
+    "line": 149,
+    "specifier": "./AtomicWrite",
+    "resolved": "core/AtomicWrite.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradeReplayCapture.js",
+    "line": 206,
+    "specifier": "./AtomicWrite",
+    "resolved": "core/AtomicWrite.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradeReplayCapture.js",
+    "line": 325,
+    "specifier": "./AtomicWrite",
+    "resolved": "core/AtomicWrite.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradeReplayCapture.js",
+    "line": 372,
+    "specifier": "./AtomicWrite",
+    "resolved": "core/AtomicWrite.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradingLoop.js",
+    "line": 23,
+    "specifier": "./CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradingLoop.js",
+    "line": 24,
+    "specifier": "./StateManager",
+    "resolved": "core/StateManager.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradingLoop.js",
+    "line": 25,
+    "specifier": "./RegimeDetector",
+    "resolved": "core/RegimeDetector.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradingLoop.js",
+    "line": 26,
+    "specifier": "./FeatureExtractor",
+    "resolved": "core/FeatureExtractor.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradingLoop.js",
+    "line": 27,
+    "specifier": "./FeatureFlagManager",
+    "resolved": "core/FeatureFlagManager.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradingLoop.js",
+    "line": 28,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradingLoop.js",
+    "line": 29,
+    "specifier": "./ExitContractManager",
+    "resolved": "core/ExitContractManager.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradingLoop.js",
+    "line": 30,
+    "specifier": "./CandlePatternDetector",
+    "resolved": "core/CandlePatternDetector.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradingLoop.js",
+    "line": 31,
+    "specifier": "./TradeNarrator",
+    "resolved": "core/TradeNarrator.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradingLoop.js",
+    "line": 32,
+    "specifier": "./TraceSpine",
+    "resolved": "core/TraceSpine.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradingLoop.js",
+    "line": 36,
+    "specifier": "./PositionEffect",
+    "resolved": "core/PositionEffect.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradingLoop.js",
+    "line": 37,
+    "specifier": "./PatternMaturity",
+    "resolved": "core/PatternMaturity.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradingLoop.js",
+    "line": 38,
+    "specifier": "./DecisionAutopsyLogger",
+    "resolved": "core/DecisionAutopsyLogger.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/TradingLoop.js",
+    "line": 2020,
+    "specifier": "./Telemetry",
+    "resolved": "core/Telemetry.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/UnifiedPatternMemory.js",
+    "line": 61,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/UnifiedPatternMemory.js",
+    "line": 62,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/UnifiedPatternMemory.js",
+    "line": 63,
+    "specifier": "crypto",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/UnifiedPatternMemory.js",
+    "line": 64,
+    "specifier": "./PatternScope",
+    "resolved": "core/PatternScope.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/UnifiedPatternMemory.js",
+    "line": 65,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/UnifiedPatternMemory.js",
+    "line": 884,
+    "specifier": "zlib",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/VolumeProfile.js",
+    "line": 37,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/VolumeProfile.js",
+    "line": 39,
+    "specifier": "./CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/WebSocketManager.js",
+    "line": 14,
+    "specifier": "ws",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/WebSocketManager.js",
+    "line": 15,
+    "specifier": "./StateManager",
+    "resolved": "core/StateManager.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/WebSocketManager.js",
+    "line": 16,
+    "specifier": "./TradeNarrator",
+    "resolved": "core/TradeNarrator.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/WebSocketManager.js",
+    "line": 17,
+    "specifier": "./BotStateFrame",
+    "resolved": "core/BotStateFrame.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/WebSocketManager.js",
+    "line": 18,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/WebhookOrderAdapter.js",
+    "line": 7,
+    "specifier": "https",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/dto/DecisionLedgerSchema.js",
+    "line": 3,
+    "specifier": "zod",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/dto/FrozenExitPolicy.js",
+    "line": 3,
+    "specifier": "crypto",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/dto/IndicatorSnapshotDTO.js",
+    "line": 2,
+    "specifier": "zod",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/exit/BreakEvenManager.js",
+    "line": 11,
+    "specifier": "../FeeModel",
+    "resolved": "core/FeeModel.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/exit/DynamicTrailingStop.js",
+    "line": 30,
+    "specifier": "../FeeModel",
+    "resolved": "core/FeeModel.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/exit/MaxHoldChecker.js",
+    "line": 14,
+    "specifier": "../FeeModel",
+    "resolved": "core/FeeModel.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/exit/StopLossChecker.js",
+    "line": 12,
+    "specifier": "./BreakEvenManager",
+    "resolved": "core/exit/BreakEvenManager.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/exit/TrailingStopChecker.js",
+    "line": 15,
+    "specifier": "./BreakEvenManager",
+    "resolved": "core/exit/BreakEvenManager.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/indicators/IndicatorEngine.js",
+    "line": 1,
+    "specifier": "../../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/indicators/IndicatorEngine.js",
+    "line": 19,
+    "specifier": "../CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/indicators/IndicatorEngine.js",
+    "line": 22,
+    "specifier": "../dto/IndicatorSnapshotDTO",
+    "resolved": "core/dto/IndicatorSnapshotDTO.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/indicators/IndicatorEngine.js",
+    "line": 27,
+    "specifier": "../ogzTwoPoleOscillator",
+    "resolved": "core/ogzTwoPoleOscillator.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/indicators/TwoPoleOscillator.js",
+    "line": 1,
+    "specifier": "../../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/indicators/TwoPoleOscillator.js",
+    "line": 17,
+    "specifier": "../CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/ogzTwoPoleOscillator.js",
+    "line": 1,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/persistent_llm_client.js",
+    "line": 18,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/persistent_llm_client.js",
+    "line": 19,
+    "specifier": "https",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/persistent_llm_client.js",
+    "line": 20,
+    "specifier": "http",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/session-router/TransitionStore.js",
+    "line": 3,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/session-router/TransitionStore.js",
+    "line": 4,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/session-router/TransitionStore.js",
+    "line": 5,
+    "specifier": "crypto",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/session-router/TransitionStore.js",
+    "line": 6,
+    "specifier": "../AtomicWrite",
+    "resolved": "core/AtomicWrite.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/tradeLogger.js",
+    "line": 42,
+    "specifier": "./utils/tradeLogger",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/tradeLogger.js",
+    "line": 54,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/tradeLogger.js",
+    "line": 55,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/tradeLogger.js",
+    "line": 56,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/tradeLogger.js",
+    "line": 149,
+    "specifier": "./AtomicWrite",
+    "resolved": "core/AtomicWrite.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/trai_core.js",
+    "line": 52,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/trai_core.js",
+    "line": 53,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/trai_core.js",
+    "line": 54,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/trai_core.js",
+    "line": 55,
+    "specifier": "events",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/trai_core.js",
+    "line": 56,
+    "specifier": "./UnifiedPatternMemory",
+    "resolved": "core/UnifiedPatternMemory.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/trai_core.js",
+    "line": 57,
+    "specifier": "./persistent_llm_client",
+    "resolved": "core/persistent_llm_client.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/trai_core.js",
+    "line": 65,
+    "specifier": "../trai_brain/memory_store",
+    "resolved": "trai_brain/memory_store.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/trai_core.js",
+    "line": 69,
+    "specifier": "../trai_brain/read_only_tools",
+    "resolved": "trai_brain/read_only_tools.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/trai_core.js",
+    "line": 73,
+    "specifier": "../trai_brain/prompt_schemas",
+    "resolved": "trai_brain/prompt_schemas.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/trai_core.js",
+    "line": 729,
+    "specifier": "./AtomicWrite",
+    "resolved": "core/AtomicWrite.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/trai_llm_config.js",
+    "line": 3,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "core/trai_symbol_extractor.js",
+    "line": 3,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "ecosystem.config.js",
+    "line": 3,
+    "specifier": "./foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "ecosystem.config.js",
+    "line": 4,
+    "specifier": "./foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "foundation/ConfigLoader.js",
+    "line": 13,
+    "specifier": "./foundation/ConfigLoader",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "foundation/ConfigLoader.js",
+    "line": 24,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "foundation/ConfigLoader.js",
+    "line": 25,
+    "specifier": "crypto",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "foundation/ConfigLoader.js",
+    "line": 26,
+    "specifier": "dotenv",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "foundation/ConfigLoader.js",
+    "line": 27,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "foundation/ConfigLoader.js",
+    "line": 28,
+    "specifier": "../core/AtomicWrite",
+    "resolved": "core/AtomicWrite.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "foundation/IBrokerAdapter.js",
+    "line": 45,
+    "specifier": "events",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "foundation/MarketCalendar.js",
+    "line": 39,
+    "specifier": "./ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "foundation/ResilientWebSocket.js",
+    "line": 37,
+    "specifier": "./ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "foundation/ResilientWebSocket.js",
+    "line": 38,
+    "specifier": "events",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "foundation/ResilientWebSocket.js",
+    "line": 39,
+    "specifier": "ws",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "instrument.js",
+    "line": 30,
+    "specifier": "./instrument.js",
+    "resolved": "instrument.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "instrument.js",
+    "line": 33,
+    "specifier": "./instrument.js",
+    "resolved": "instrument.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "instrument.js",
+    "line": 37,
+    "specifier": "@sentry/node",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "instrument.js",
+    "line": 38,
+    "specifier": "./foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "modules/BreakAndRetest.js",
+    "line": 38,
+    "specifier": "../core/CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "modules/DonchianBreakout.js",
+    "line": 3,
+    "specifier": "../core/CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "modules/DonchianBreakout.js",
+    "line": 4,
+    "specifier": "../core/IndicatorCalculator",
+    "resolved": "core/IndicatorCalculator.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "modules/DonchianBreakout.js",
+    "line": 5,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "modules/EMASMACrossoverSignal.js",
+    "line": 26,
+    "specifier": "../core/CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "modules/EMASMACrossoverSignal.js",
+    "line": 27,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "modules/EMATrendRetest.js",
+    "line": 3,
+    "specifier": "../core/CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "modules/EMATrendRetest.js",
+    "line": 4,
+    "specifier": "../core/IndicatorCalculator",
+    "resolved": "core/IndicatorCalculator.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "modules/FairValueGapDetector.js",
+    "line": 4,
+    "specifier": "../core/CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "modules/LiquiditySweepDetector.js",
+    "line": 21,
+    "specifier": "../core/CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "modules/LiquiditySweepDetector.js",
+    "line": 22,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "modules/MADynamicSR.js",
+    "line": 26,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "modules/MADynamicSR.js",
+    "line": 28,
+    "specifier": "../core/CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "modules/MultiTimeframeAdapter.js",
+    "line": 3,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "modules/MultiTimeframeAdapter.js",
+    "line": 30,
+    "specifier": "events",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "modules/MultiTimeframeAdapter.js",
+    "line": 33,
+    "specifier": "../core/CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "modules/MultiTimeframeAdapter.js",
+    "line": 34,
+    "specifier": "../core/IndicatorCalculator",
+    "resolved": "core/IndicatorCalculator.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "modules/OpeningRangeBreakout.js",
+    "line": 4,
+    "specifier": "../core/CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "modules/OpeningRangeBreakout.js",
+    "line": 5,
+    "specifier": "./FairValueGapDetector",
+    "resolved": "modules/FairValueGapDetector.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "modules/OpeningRangeBreakout.js",
+    "line": 6,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "modules/PropSafeEMAPullback.js",
+    "line": 3,
+    "specifier": "../core/CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "modules/PropSafeEMAPullback.js",
+    "line": 4,
+    "specifier": "../core/IndicatorCalculator",
+    "resolved": "core/IndicatorCalculator.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "modules/RSI2MeanReversion.js",
+    "line": 3,
+    "specifier": "../core/CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "modules/RSI2MeanReversion.js",
+    "line": 4,
+    "specifier": "../core/IndicatorCalculator",
+    "resolved": "core/IndicatorCalculator.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "modules/SmartMoneySweep.js",
+    "line": 23,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "modules/SmartMoneySweep.js",
+    "line": 25,
+    "specifier": "../core/CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "modules/TimeSeriesMomentum.js",
+    "line": 3,
+    "specifier": "../core/CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "modules/TimeSeriesMomentum.js",
+    "line": 4,
+    "specifier": "../core/IndicatorCalculator",
+    "resolved": "core/IndicatorCalculator.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "ogzprime-ssl-server.js",
+    "line": 1,
+    "specifier": "./foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "ogzprime-ssl-server.js",
+    "line": 47,
+    "specifier": "./core/RuntimeAuditSink",
+    "resolved": "core/RuntimeAuditSink.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "ogzprime-ssl-server.js",
+    "line": 80,
+    "specifier": "./foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "ogzprime-ssl-server.js",
+    "line": 86,
+    "specifier": "express",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "ogzprime-ssl-server.js",
+    "line": 87,
+    "specifier": "ws",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "ogzprime-ssl-server.js",
+    "line": 88,
+    "specifier": "http",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "ogzprime-ssl-server.js",
+    "line": 89,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "ogzprime-ssl-server.js",
+    "line": 90,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "ogzprime-ssl-server.js",
+    "line": 91,
+    "specifier": "./pine-transpiler/core/PineTALib",
+    "resolved": "pine-transpiler/core/PineTALib.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "ogzprime-ssl-server.js",
+    "line": 92,
+    "specifier": "node-fetch",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "ogzprime-ssl-server.js",
+    "line": 93,
+    "specifier": "./server/stock-data-adapter",
+    "resolved": "server/stock-data-adapter.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "ogzprime-ssl-server.js",
+    "line": 97,
+    "specifier": "./server/dashboard-market-scope",
+    "resolved": "server/dashboard-market-scope.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "ogzprime-ssl-server.js",
+    "line": 98,
+    "specifier": "./server/dashboard-ticker-frame",
+    "resolved": "server/dashboard-ticker-frame.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "ogzprime-ssl-server.js",
+    "line": 99,
+    "specifier": "./server/dashboard-stock-stream-config",
+    "resolved": "server/dashboard-stock-stream-config.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "ogzprime-ssl-server.js",
+    "line": 100,
+    "specifier": "./server/dashboard-session-auth",
+    "resolved": "server/dashboard-session-auth.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "ogzprime-ssl-server.js",
+    "line": 101,
+    "specifier": "./core/AssetRegistry",
+    "resolved": "core/AssetRegistry.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "ogzprime-ssl-server.js",
+    "line": 351,
+    "specifier": "./core/persistent_llm_client",
+    "resolved": "core/persistent_llm_client.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "ogzprime-ssl-server.js",
+    "line": 352,
+    "specifier": "./core/trai_llm_config",
+    "resolved": "core/trai_llm_config.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "ogzprime-ssl-server.js",
+    "line": 353,
+    "specifier": "./core/trai_symbol_extractor",
+    "resolved": "core/trai_symbol_extractor.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "ogzprime-ssl-server.js",
+    "line": 372,
+    "specifier": "./core/NewsSearchProvider",
+    "resolved": "core/NewsSearchProvider.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "ogzprime-ssl-server.js",
+    "line": 1071,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "ogzprime-ssl-server.js",
+    "line": 1072,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "ogzprime-ssl-server.js",
+    "line": 1073,
+    "specifier": "readline",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "ogzprime-ssl-server.js",
+    "line": 2034,
+    "specifier": "./server/stock-data-adapter",
+    "resolved": "server/stock-data-adapter.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "ogzprime-ssl-server.js",
+    "line": 2254,
+    "specifier": "./core/CryptoMarketFeed",
+    "resolved": "core/CryptoMarketFeed.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "ogzprime-ssl-server.js",
+    "line": 2383,
+    "specifier": "os",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "pine-transpiler/core/PineParityHarness.js",
+    "line": 1,
+    "specifier": "crypto",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "pine-transpiler/core/PineParityHarness.js",
+    "line": 2,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "pine-transpiler/core/PineParityHarness.js",
+    "line": 3,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "pine-transpiler/core/PineParityHarness.js",
+    "line": 4,
+    "specifier": "./PineRuntime",
+    "resolved": "pine-transpiler/core/PineRuntime.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "pine-transpiler/core/PineRuntime.js",
+    "line": 2,
+    "specifier": "./PineArray",
+    "resolved": "pine-transpiler/core/PineArray.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "pine-transpiler/core/PineRuntime.js",
+    "line": 3,
+    "specifier": "./PineTALib",
+    "resolved": "pine-transpiler/core/PineTALib.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "pine-transpiler/core/PineRuntime.js",
+    "line": 4,
+    "specifier": "../helpers/SessionTracker",
+    "resolved": "pine-transpiler/helpers/SessionTracker.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "pine-transpiler/core/PineRuntime.js",
+    "line": 5,
+    "specifier": "./PineStrategyBridge",
+    "resolved": "pine-transpiler/core/PineStrategyBridge.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "pine-transpiler/core/PineRuntime.js",
+    "line": 6,
+    "specifier": "../../core/TraceSpine",
+    "resolved": "core/TraceSpine.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "pine-transpiler/core/PineRuntime.js",
+    "line": 206,
+    "specifier": "./PineLexer",
+    "resolved": "pine-transpiler/core/PineLexer.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "pine-transpiler/core/PineRuntime.js",
+    "line": 207,
+    "specifier": "./PineParser",
+    "resolved": "pine-transpiler/core/PineParser.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "pine-transpiler/core/PineTALib.js",
+    "line": 2,
+    "specifier": "../../core/IndicatorCalculator",
+    "resolved": "core/IndicatorCalculator.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "pine-transpiler/modules/SmartMoneySweep-v4.js",
+    "line": 5,
+    "specifier": "../core/PineRuntime",
+    "resolved": "pine-transpiler/core/PineRuntime.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "pine-transpiler/tools/pine-import.js",
+    "line": 3,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "pine-transpiler/tools/pine-import.js",
+    "line": 4,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "pine-transpiler/tools/pine-import.js",
+    "line": 5,
+    "specifier": "../core/PineFeatureScanner",
+    "resolved": "pine-transpiler/core/PineFeatureScanner.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "pine-transpiler/tools/pine-import.js",
+    "line": 34,
+    "specifier": "../core/PineRuntime",
+    "resolved": "pine-transpiler/core/PineRuntime.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "public/convert-modules.js",
+    "line": 1,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "public/convert-modules.js",
+    "line": 2,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "public/stripe-checkout.js",
+    "line": 1,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "public/stripe-checkout.js",
+    "line": 12,
+    "specifier": "../core/RuntimeAuditSink",
+    "resolved": "core/RuntimeAuditSink.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "public/stripe-checkout.js",
+    "line": 51,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "public/stripe-checkout.js",
+    "line": 56,
+    "specifier": "express",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "public/stripe-checkout.js",
+    "line": 57,
+    "specifier": "cors",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "public/stripe-checkout.js",
+    "line": 59,
+    "specifier": "stripe",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 3,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 7,
+    "specifier": "./core/RuntimeAuditSink",
+    "resolved": "core/RuntimeAuditSink.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 119,
+    "specifier": "./foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 126,
+    "specifier": "./core/trai_llm_config",
+    "resolved": "core/trai_llm_config.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 159,
+    "specifier": "./instrument.js",
+    "resolved": "instrument.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 235,
+    "specifier": "./core/TraceSpine",
+    "resolved": "core/TraceSpine.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 236,
+    "specifier": "./core/NtfyTraceNotifier",
+    "resolved": "core/NtfyTraceNotifier.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 240,
+    "specifier": "./core/DashboardDepthCoalescer",
+    "resolved": "core/DashboardDepthCoalescer.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 241,
+    "specifier": "./core/PatternMaturity",
+    "resolved": "core/PatternMaturity.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 242,
+    "specifier": "./server/stock-data-adapter",
+    "resolved": "server/stock-data-adapter.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 243,
+    "specifier": "./server/dashboard-stock-stream-config",
+    "resolved": "server/dashboard-stock-stream-config.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 247,
+    "specifier": "./server/dashboard-pattern-contract",
+    "resolved": "server/dashboard-pattern-contract.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 309,
+    "specifier": "./core/FeatureFlagManager",
+    "resolved": "core/FeatureFlagManager.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 312,
+    "specifier": "./core/CandleHelper",
+    "resolved": "core/CandleHelper.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 317,
+    "specifier": "./core/ContractValidator",
+    "resolved": "core/ContractValidator.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 324,
+    "specifier": "./core/CandleStore",
+    "resolved": "core/CandleStore.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 325,
+    "specifier": "./core/IndicatorCalculator",
+    "resolved": "core/IndicatorCalculator.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 326,
+    "specifier": "./core/TRAIWebContext",
+    "resolved": "core/TRAIWebContext.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 327,
+    "specifier": "./config/pattern-descriptions.json",
+    "resolved": "config/pattern-descriptions.json",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 336,
+    "specifier": "./core/CandleAggregator",
+    "resolved": "core/CandleAggregator.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 337,
+    "specifier": "./core/ReplayClosedCandleBoundary",
+    "resolved": "core/ReplayClosedCandleBoundary.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 338,
+    "specifier": "./core/RegimeDetector",
+    "resolved": "core/RegimeDetector.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 339,
+    "specifier": "./foundation/MarketCalendar",
+    "resolved": "foundation/MarketCalendar.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 342,
+    "specifier": "./core/FeatureExtractor",
+    "resolved": "core/FeatureExtractor.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 346,
+    "specifier": "./core/OrderRouter",
+    "resolved": "core/OrderRouter.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 349,
+    "specifier": "./core/OrderExecutor",
+    "resolved": "core/OrderExecutor.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 351,
+    "specifier": "./core/WebhookOrderAdapter",
+    "resolved": "core/WebhookOrderAdapter.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 353,
+    "specifier": "./core/SymbolTradingContext",
+    "resolved": "core/SymbolTradingContext.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 356,
+    "specifier": "./core/TradingLoop",
+    "resolved": "core/TradingLoop.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 359,
+    "specifier": "./core/SessionRouter",
+    "resolved": "core/SessionRouter.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 362,
+    "specifier": "./core/DashboardBroadcaster",
+    "resolved": "core/DashboardBroadcaster.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 365,
+    "specifier": "./core/BacktestRunner",
+    "resolved": "core/BacktestRunner.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 368,
+    "specifier": "./core/CandleProcessor",
+    "resolved": "core/CandleProcessor.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 371,
+    "specifier": "./core/WebSocketManager",
+    "resolved": "core/WebSocketManager.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 374,
+    "specifier": "./core/ModuleInitializer",
+    "resolved": "core/ModuleInitializer.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 387,
+    "specifier": "./core/ModuleAutoLoader",
+    "resolved": "core/ModuleAutoLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 402,
+    "specifier": "./core/StateManager",
+    "resolved": "core/StateManager.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 406,
+    "specifier": "./core/ExitContractManager",
+    "resolved": "core/ExitContractManager.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 412,
+    "specifier": "./core/RuntimeConfigProof",
+    "resolved": "core/RuntimeConfigProof.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 414,
+    "specifier": "./core/EvalRuleEngine",
+    "resolved": "core/EvalRuleEngine.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 415,
+    "specifier": "./core/TtpCutoffEnforcer",
+    "resolved": "core/TtpCutoffEnforcer.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 418,
+    "specifier": "./core/MessageQueue",
+    "resolved": "core/MessageQueue.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 421,
+    "specifier": "./core/indicators/IndicatorEngine",
+    "resolved": "core/indicators/IndicatorEngine.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 434,
+    "specifier": "./ogz-meta/claudito-logger",
+    "resolved": "ogz-meta/claudito-logger.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 437,
+    "specifier": "axios",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 440,
+    "specifier": "./utils/telegramNotifier",
+    "resolved": "utils/telegramNotifier.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 444,
+    "specifier": "./utils/discordNotifier",
+    "resolved": "utils/discordNotifier.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 447,
+    "specifier": "./modules/EMASMACrossoverSignal",
+    "resolved": "modules/EMASMACrossoverSignal.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 448,
+    "specifier": "./modules/MADynamicSR",
+    "resolved": "modules/MADynamicSR.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 449,
+    "specifier": "./modules/BreakAndRetest",
+    "resolved": "modules/BreakAndRetest.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 450,
+    "specifier": "./modules/LiquiditySweepDetector",
+    "resolved": "modules/LiquiditySweepDetector.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 453,
+    "specifier": "./core/MultiAssetManager",
+    "resolved": "core/MultiAssetManager.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 456,
+    "specifier": "./core/TradeJournalBridge",
+    "resolved": "core/TradeJournalBridge.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 459,
+    "specifier": "./core/PipelineSnapshot",
+    "resolved": "core/PipelineSnapshot.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 463,
+    "specifier": "./core/VolumeProfile",
+    "resolved": "core/VolumeProfile.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 466,
+    "specifier": "./core/StrategyOrchestrator",
+    "resolved": "core/StrategyOrchestrator.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 469,
+    "specifier": "./core/PnLCalculator",
+    "resolved": "core/PnLCalculator.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 470,
+    "specifier": "./core/PositionTracker",
+    "resolved": "core/PositionTracker.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 473,
+    "specifier": "./core/BacktestRecorder",
+    "resolved": "core/BacktestRecorder.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 477,
+    "specifier": "./core/SingletonLock",
+    "resolved": "core/SingletonLock.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 510,
+    "specifier": "ws",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 531,
+    "specifier": "./core/TradingSafetyNet",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 533,
+    "specifier": "./core/tradeLogger",
+    "resolved": "core/tradeLogger.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 540,
+    "specifier": "./brokers/BrokerFactory",
+    "resolved": "brokers/BrokerFactory.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 541,
+    "specifier": "./foundation/ohlc-normalize",
+    "resolved": "foundation/ohlc-normalize.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 542,
+    "specifier": "./TierFeatureFlags",
+    "resolved": "TierFeatureFlags.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 692,
+    "specifier": "./core/FibonacciDetector",
+    "resolved": "core/FibonacciDetector.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 711,
+    "specifier": "./core/PatternBasedExitModel",
+    "resolved": "core/PatternBasedExitModel.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 1075,
+    "specifier": "./core/EventLoopMonitor",
+    "resolved": "core/EventLoopMonitor.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 1542,
+    "specifier": "child_process",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 1576,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "run-empire-v2.js",
+    "line": 1605,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/build-ogz-rag-index.js",
+    "line": 4,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/build-ogz-rag-index.js",
+    "line": 5,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/candle-interpolator.js",
+    "line": 11,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/candle-interpolator.js",
+    "line": 12,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/check-config-boundary.js",
+    "line": 3,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/check-config-boundary.js",
+    "line": 4,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/check-config-boundary.js",
+    "line": 5,
+    "specifier": "@babel/parser",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/check-dashboard-token-containment.js",
+    "line": 16,
+    "specifier": "node-fetch",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/check-protected-paths.js",
+    "line": 3,
+    "specifier": "child_process",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/check-protected-paths.js",
+    "line": 4,
+    "specifier": "https",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/cleanup-patterns.js",
+    "line": 7,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/cleanup-patterns.js",
+    "line": 8,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/download-tsla-polygon.js",
+    "line": 7,
+    "specifier": "dotenv",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/download-tsla-polygon.js",
+    "line": 8,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/download-tsla-polygon.js",
+    "line": 9,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/download-tsla-walkback.js",
+    "line": 9,
+    "specifier": "dotenv",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/download-tsla-walkback.js",
+    "line": 10,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/download-tsla-walkback.js",
+    "line": 11,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/download-tsla-walkforward.js",
+    "line": 10,
+    "specifier": "dotenv",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/download-tsla-walkforward.js",
+    "line": 11,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/download-tsla-walkforward.js",
+    "line": 12,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/fetch-cryptocompare.js",
+    "line": 7,
+    "specifier": "axios",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/fetch-cryptocompare.js",
+    "line": 8,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/fetch-cryptocompare.js",
+    "line": 9,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/fetch-historical-candles.js",
+    "line": 7,
+    "specifier": "axios",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/fetch-historical-candles.js",
+    "line": 8,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/fetch-historical-candles.js",
+    "line": 9,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/fetch-stock-data.js",
+    "line": 8,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/fetch-stock-data.js",
+    "line": 9,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/fetch-stock-data.js",
+    "line": 10,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/generate-live-proof.js",
+    "line": 18,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/generate-live-proof.js",
+    "line": 19,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/generate-live-proof.js",
+    "line": 20,
+    "specifier": "child_process",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/generate-live-proof.js",
+    "line": 21,
+    "specifier": "https",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/generate-live-proof.js",
+    "line": 22,
+    "specifier": "http",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/lint-dto.js",
+    "line": 3,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/lint-dto.js",
+    "line": 4,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/mercury-analyze.js",
+    "line": 7,
+    "specifier": "dotenv",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/mercury-analyze.js",
+    "line": 8,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/mercury-analyze.js",
+    "line": 9,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/mercury-substrate-digest.js",
+    "line": 4,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/mercury-substrate-digest.js",
+    "line": 11,
+    "specifier": "../trai_brain/mercury-bridge/substrate-digest",
+    "resolved": "trai_brain/mercury-bridge/substrate-digest.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/scan-secrets.js",
+    "line": 4,
+    "specifier": "child_process",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/scan-secrets.js",
+    "line": 5,
+    "specifier": "crypto",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/scan-secrets.js",
+    "line": 6,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/scan-secrets.js",
+    "line": 7,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/scan-secrets.js",
+    "line": 8,
+    "specifier": "readline",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/search-ogz-rag-index.js",
+    "line": 4,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/search-ogz-rag-index.js",
+    "line": 5,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/session-handoff-rehearsal/executor-context.js",
+    "line": 3,
+    "specifier": "../../core/RiskManager",
+    "resolved": "core/RiskManager.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/session-handoff-rehearsal/run.js",
+    "line": 3,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/session-handoff-rehearsal/run.js",
+    "line": 4,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/session-handoff-rehearsal/run.js",
+    "line": 5,
+    "specifier": "child_process",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/session-handoff-rehearsal/run.js",
+    "line": 6,
+    "specifier": "crypto",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/session-handoff-rehearsal/run.js",
+    "line": 7,
+    "specifier": "assert/strict",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/session-handoff-rehearsal/worker.js",
+    "line": 2,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/session-handoff-rehearsal/worker.js",
+    "line": 3,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/session-handoff-rehearsal/worker.js",
+    "line": 4,
+    "specifier": "assert/strict",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/session-handoff-rehearsal/worker.js",
+    "line": 5,
+    "specifier": "module",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/session-handoff-rehearsal/worker.js",
+    "line": 6,
+    "specifier": "events",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/session-handoff-rehearsal/worker.js",
+    "line": 21,
+    "specifier": "net",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/session-handoff-rehearsal/worker.js",
+    "line": 21,
+    "specifier": "net",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/session-handoff-rehearsal/worker.js",
+    "line": 56,
+    "specifier": "./executor-context.js",
+    "resolved": "scripts/session-handoff-rehearsal/executor-context.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/smoke-test.js",
+    "line": 13,
+    "specifier": "../test/helpers/require-isolation.cjs",
+    "resolved": "test/helpers/require-isolation.cjs",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/smoke-test.js",
+    "line": 15,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/smoke-test.js",
+    "line": 16,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/supervisor-daemon.js",
+    "line": 31,
+    "specifier": "../core/RuntimeAuditSink",
+    "resolved": "core/RuntimeAuditSink.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/supervisor-daemon.js",
+    "line": 65,
+    "specifier": "child_process",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/supervisor-daemon.js",
+    "line": 66,
+    "specifier": "https",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/supervisor-daemon.js",
+    "line": 67,
+    "specifier": "http",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/supervisor-daemon.js",
+    "line": 68,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/supervisor-daemon.js",
+    "line": 69,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/supervisor-daemon.js",
+    "line": 70,
+    "specifier": "crypto",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/supervisor-daemon.js",
+    "line": 71,
+    "specifier": "net",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/supervisor-daemon.js",
+    "line": 72,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/supervisor-daemon.js",
+    "line": 78,
+    "specifier": "../core/Supervisor",
+    "resolved": "core/Supervisor.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/telemetry-report.js",
+    "line": 8,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/telemetry-report.js",
+    "line": 9,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/telemetry-report.js",
+    "line": 10,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/test-patterns.js",
+    "line": 11,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/update-repo-history.js",
+    "line": 4,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/update-repo-history.js",
+    "line": 5,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/update-repo-history.js",
+    "line": 6,
+    "specifier": "child_process",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/vps-disk-alarm.js",
+    "line": 4,
+    "specifier": "node:fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/vps-disk-alarm.js",
+    "line": 5,
+    "specifier": "node:https",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/vps-disk-alarm.js",
+    "line": 6,
+    "specifier": "node:os",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/vps-disk-alarm.js",
+    "line": 7,
+    "specifier": "node:path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "scripts/vps-disk-alarm.js",
+    "line": 136,
+    "specifier": "dotenv",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "server/dashboard-market-scope.js",
+    "line": 3,
+    "specifier": "../core/PatternScope",
+    "resolved": "core/PatternScope.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "server/dashboard-session-auth.js",
+    "line": 1,
+    "specifier": "crypto",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "server/dashboard-ticker-frame.js",
+    "line": 3,
+    "specifier": "../core/AssetRegistry",
+    "resolved": "core/AssetRegistry.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "server/kraken-depth-adapter.js",
+    "line": 12,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "server/stock-data-adapter.js",
+    "line": 8,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "start-ogzprime.sh",
+    "line": 15,
+    "specifier": "./foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/backfill-mercury-costs.js",
+    "line": 4,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/backfill-mercury-costs.js",
+    "line": 5,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/backfill-mercury-costs.js",
+    "line": 8,
+    "specifier": "dotenv",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/backfill-mercury-costs.js",
+    "line": 9,
+    "specifier": "../trai_brain/mercury-bridge/config",
+    "resolved": "trai_brain/mercury-bridge/config.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/backfill-mercury-costs.js",
+    "line": 10,
+    "specifier": "../trai_brain/mercury-bridge/cost-accounting",
+    "resolved": "trai_brain/mercury-bridge/cost-accounting.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/backtest-matrix.py",
+    "line": 418,
+    "specifier": "./foundation/ConfigLoader",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/backtest-matrix.py",
+    "line": 424,
+    "specifier": "./core/StrategyOrchestrator",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/backtest-matrix.py",
+    "line": 425,
+    "specifier": "./core/CandleAggregator",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/backtest-worker-env.js",
+    "line": 3,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/backtest-worker-env.js",
+    "line": 4,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/backtest-worker-env.js",
+    "line": 5,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/backtest-worker-env.js",
+    "line": 6,
+    "specifier": "./instrument-env",
+    "resolved": "tools/instrument-env.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/backtest-worker-env.js",
+    "line": 7,
+    "specifier": "./tuning-profiles",
+    "resolved": "tools/tuning-profiles.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/backtest-worker-env.js",
+    "line": 8,
+    "specifier": "./fee-profiles",
+    "resolved": "tools/fee-profiles.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/cachebust.js",
+    "line": 44,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/cachebust.js",
+    "line": 45,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/campaign-integrity.js",
+    "line": 3,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/campaign-integrity.js",
+    "line": 4,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/campaign-integrity.js",
+    "line": 5,
+    "specifier": "crypto",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/data-parity-check.js",
+    "line": 4,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/data-parity-check.js",
+    "line": 5,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/data-parity-check.js",
+    "line": 6,
+    "specifier": "crypto",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/data-parity-check.js",
+    "line": 7,
+    "specifier": "axios",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/data-parity-check.js",
+    "line": 8,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/decision-autopsy-report.js",
+    "line": 4,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/decision-autopsy-report.js",
+    "line": 5,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/decision-autopsy-report.js",
+    "line": 6,
+    "specifier": "readline",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/dep-scanner.js",
+    "line": 20,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/dep-scanner.js",
+    "line": 21,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/dep-scanner.js",
+    "line": 22,
+    "specifier": "../trai_brain/repository-policy",
+    "resolved": "trai_brain/repository-policy.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/dep-scanner.js",
+    "line": 23,
+    "specifier": "./serena-symbol-scanner",
+    "resolved": "tools/serena-symbol-scanner.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/dep-scanner.js",
+    "line": 57,
+    "specifier": "./path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/dep-scanner.js",
+    "line": 57,
+    "specifier": "../path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/eval-trade-inspector.js",
+    "line": 4,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/eval-trade-inspector.js",
+    "line": 5,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/fee-profiles.js",
+    "line": 3,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/grid-search-confidence.js",
+    "line": 12,
+    "specifier": "child_process",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/grid-search-confidence.js",
+    "line": 13,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/grid-search-confidence.js",
+    "line": 14,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/grid-search-confidence.js",
+    "line": 15,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/grid-search-confidence.js",
+    "line": 16,
+    "specifier": "./instrument-env",
+    "resolved": "tools/instrument-env.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/grid-search-confidence.js",
+    "line": 21,
+    "specifier": "./backtest-worker-env",
+    "resolved": "tools/backtest-worker-env.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/grid-search-confidence.js",
+    "line": 25,
+    "specifier": "./fee-profiles",
+    "resolved": "tools/fee-profiles.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/harvest-pattern-pack.js",
+    "line": 23,
+    "specifier": "./tools/harvest-pattern-pack",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/harvest-pattern-pack.js",
+    "line": 42,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/harvest-pattern-pack.js",
+    "line": 43,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/harvest-pattern-pack.js",
+    "line": 44,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/instrument-env.js",
+    "line": 8,
+    "specifier": "../core/DataFileInstrument",
+    "resolved": "core/DataFileInstrument.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/kill-switch.js",
+    "line": 13,
+    "specifier": "../core/KillSwitch",
+    "resolved": "core/KillSwitch.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/lint-fallbacks.js",
+    "line": 54,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/lint-fallbacks.js",
+    "line": 55,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/matrix-sweep.js",
+    "line": 54,
+    "specifier": "child_process",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/matrix-sweep.js",
+    "line": 55,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/matrix-sweep.js",
+    "line": 56,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/matrix-sweep.js",
+    "line": 57,
+    "specifier": "os",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/matrix-sweep.js",
+    "line": 58,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/matrix-sweep.js",
+    "line": 74,
+    "specifier": "../core/OutputPaths",
+    "resolved": "core/OutputPaths.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/matrix-sweep.js",
+    "line": 75,
+    "specifier": "./instrument-env",
+    "resolved": "tools/instrument-env.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/matrix-sweep.js",
+    "line": 80,
+    "specifier": "./backtest-worker-env",
+    "resolved": "tools/backtest-worker-env.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/matrix-sweep.js",
+    "line": 86,
+    "specifier": "./tuning-profiles",
+    "resolved": "tools/tuning-profiles.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/matrix-sweep.js",
+    "line": 91,
+    "specifier": "./fee-profiles",
+    "resolved": "tools/fee-profiles.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/matrix-sweep.js",
+    "line": 979,
+    "specifier": "./harvest-pattern-pack",
+    "resolved": "tools/harvest-pattern-pack.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/parallel-backtest.js",
+    "line": 26,
+    "specifier": "child_process",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/parallel-backtest.js",
+    "line": 27,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/parallel-backtest.js",
+    "line": 28,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/parallel-backtest.js",
+    "line": 29,
+    "specifier": "os",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/parallel-backtest.js",
+    "line": 30,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/parallel-backtest.js",
+    "line": 31,
+    "specifier": "../core/OutputPaths",
+    "resolved": "core/OutputPaths.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/parallel-backtest.js",
+    "line": 32,
+    "specifier": "./instrument-env",
+    "resolved": "tools/instrument-env.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/parallel-backtest.js",
+    "line": 37,
+    "specifier": "./backtest-worker-env",
+    "resolved": "tools/backtest-worker-env.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/parallel-backtest.js",
+    "line": 43,
+    "specifier": "./tuning-profiles",
+    "resolved": "tools/tuning-profiles.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/parallel-backtest.js",
+    "line": 48,
+    "specifier": "./fee-profiles",
+    "resolved": "tools/fee-profiles.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/probe-tfe-alive.js",
+    "line": 3,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/probe-tfe-alive.js",
+    "line": 4,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/probe-tfe-alive.js",
+    "line": 5,
+    "specifier": "../core/TimeframeEngine",
+    "resolved": "core/TimeframeEngine.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/regression-test.js",
+    "line": 33,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/regression-test.js",
+    "line": 34,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/regression-test.js",
+    "line": 35,
+    "specifier": "child_process",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/serena-bridge.js",
+    "line": 22,
+    "specifier": "./dep-scanner",
+    "resolved": "tools/dep-scanner.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/serena-bridge.js",
+    "line": 23,
+    "specifier": "../trai_brain/repository-policy",
+    "resolved": "trai_brain/repository-policy.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/serena-symbol-scanner.js",
+    "line": 3,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/serena-symbol-scanner.js",
+    "line": 4,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/serena-symbol-scanner.js",
+    "line": 5,
+    "specifier": "crypto",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/serena-symbol-scanner.js",
+    "line": 6,
+    "specifier": "../trai_brain/repository-policy",
+    "resolved": "trai_brain/repository-policy.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/serena-symbol-scanner.js",
+    "line": 15,
+    "specifier": "tree-sitter",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/serena-symbol-scanner.js",
+    "line": 16,
+    "specifier": "tree-sitter-javascript",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/serena-symbol-scanner.js",
+    "line": 22,
+    "specifier": "@babel/parser",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/single-backtest.js",
+    "line": 4,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/single-backtest.js",
+    "line": 5,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/single-backtest.js",
+    "line": 6,
+    "specifier": "child_process",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/single-backtest.js",
+    "line": 11,
+    "specifier": "./backtest-worker-env",
+    "resolved": "tools/backtest-worker-env.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/strategy-lab.js",
+    "line": 3,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/strategy-lab.js",
+    "line": 4,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/strategy-lab.js",
+    "line": 7,
+    "specifier": "./matrix-sweep",
+    "resolved": "tools/matrix-sweep.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/strategy-lab.js",
+    "line": 10,
+    "specifier": "./campaign-integrity",
+    "resolved": "tools/campaign-integrity.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/strategy-lab.js",
+    "line": 11,
+    "specifier": "./fee-profiles",
+    "resolved": "tools/fee-profiles.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/strategy-parity.js",
+    "line": 18,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/strategy-parity.js",
+    "line": 19,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/trade-validator.js",
+    "line": 31,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/trade-validator.js",
+    "line": 32,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/tuning-profiles.js",
+    "line": 3,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/weekend-campaign-gauntlet.js",
+    "line": 4,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/weekend-campaign-gauntlet.js",
+    "line": 5,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/weekend-campaign-gauntlet.js",
+    "line": 6,
+    "specifier": "child_process",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/weekend-campaign-gauntlet.js",
+    "line": 7,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/weekend-campaign-gauntlet.js",
+    "line": 18,
+    "specifier": "./matrix-sweep",
+    "resolved": "tools/matrix-sweep.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/weekend-campaign-gauntlet.js",
+    "line": 19,
+    "specifier": "./instrument-env",
+    "resolved": "tools/instrument-env.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/weekend-campaign-gauntlet.js",
+    "line": 25,
+    "specifier": "./backtest-worker-env",
+    "resolved": "tools/backtest-worker-env.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/weekend-campaign-gauntlet.js",
+    "line": 26,
+    "specifier": "./tuning-profiles",
+    "resolved": "tools/tuning-profiles.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/weekend-campaign-gauntlet.js",
+    "line": 27,
+    "specifier": "./fee-profiles",
+    "resolved": "tools/fee-profiles.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/weekend-campaign-gauntlet.js",
+    "line": 31,
+    "specifier": "./campaign-integrity",
+    "resolved": "tools/campaign-integrity.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "tools/weekend-campaign-gauntlet.js",
+    "line": 35,
+    "specifier": "./data-parity-check",
+    "resolved": "tools/data-parity-check.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "trai_brain/memory_store.js",
+    "line": 1,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "trai_brain/memory_store.js",
+    "line": 10,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "trai_brain/memory_store.js",
+    "line": 11,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "trai_brain/persistent_llm_client.js",
+    "line": 5,
+    "specifier": "../core/persistent_llm_client",
+    "resolved": "core/persistent_llm_client.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "trai_brain/prompt_schemas.js",
+    "line": 1,
+    "specifier": "../foundation/ConfigLoader",
+    "resolved": "foundation/ConfigLoader.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "trai_brain/read_only_tools.js",
+    "line": 1,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "trai_brain/read_only_tools.js",
+    "line": 2,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "trai_brain/read_only_tools.js",
+    "line": 3,
+    "specifier": "child_process",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "trai_brain/read_only_tools.js",
+    "line": 4,
+    "specifier": "./repository-policy",
+    "resolved": "trai_brain/repository-policy.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "trai_brain/repository-policy.js",
+    "line": 3,
+    "specifier": "fs",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "trai_brain/repository-policy.js",
+    "line": 4,
+    "specifier": "path",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "trai_brain/research_mode.js",
+    "line": 13,
+    "specifier": "http",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "trai_brain/research_mode.js",
+    "line": 14,
+    "specifier": "https",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "trai_brain/research_mode.js",
+    "line": 15,
+    "specifier": "url",
+    "resolved": null,
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "trai_brain/trai_core.js",
+    "line": 5,
+    "specifier": "../trai_brain/trai_core",
+    "resolved": "trai_brain/trai_core.js",
+    "evidence": "lexical_require_match_unverified_call"
+  },
+  {
+    "source": "trai_brain/trai_core.js",
+    "line": 9,
+    "specifier": "../core/trai_core",
+    "resolved": "core/trai_core.js",
+    "evidence": "lexical_require_match_unverified_call"
+  }
+]

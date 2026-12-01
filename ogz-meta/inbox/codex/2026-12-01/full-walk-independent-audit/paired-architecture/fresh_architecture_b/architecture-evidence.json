@@ -1,0 +1,3844 @@
+{
+  "schema_version": 1,
+  "author": "fresh_architecture_b",
+  "source_identity": "See source-manifest.json and source-identity.json; working-tree hashes outrank HEAD",
+  "evidence_legend": {
+    "active_source_path": "connected in examined source, not a claim it is running",
+    "conditional": "requires configuration/mode/operator/consumer",
+    "external_unverified": "provider/deployment/customer behavior not contacted",
+    "inactive_unwired": "implementation or configuration with no discovered active caller",
+    "tracking_only": "tracking callbacks without evaluation consumer",
+    "broken_connection": "producer and intended consumer exist but inspected transport lacks edge",
+    "broken_requirement": "current behavior cannot satisfy explicit requirement"
+  },
+  "nodes": [
+    {
+      "id": "launcher",
+      "label": "Canonical launcher and PM2 definition",
+      "process": "operator shell / PM2",
+      "status": "active_source_path",
+      "authority": "Start or stop configured processes when operator invokes launcher",
+      "anchors": [
+        {
+          "path": "start-ogzprime.sh",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/start-ogzprime.sh",
+          "start_line": 14,
+          "end_line": 35
+        },
+        {
+          "path": "ecosystem.config.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/ecosystem.config.js",
+          "start_line": 9,
+          "end_line": 103
+        }
+      ]
+    },
+    {
+      "id": "config",
+      "label": "ConfigLoader and two canonical JSON sources",
+      "process": "each Node process",
+      "status": "active_source_path",
+      "authority": "Resolve frozen role snapshot; bot alone owns settings writes",
+      "anchors": [
+        {
+          "path": "foundation/ConfigLoader.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/foundation/ConfigLoader.js",
+          "start_line": 24,
+          "end_line": 66
+        },
+        {
+          "path": "foundation/ConfigLoader.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/foundation/ConfigLoader.js",
+          "start_line": 4222,
+          "end_line": 4402
+        }
+      ]
+    },
+    {
+      "id": "secrets",
+      "label": "Role-specific credential resolution",
+      "process": "deployment environment / dotenv",
+      "status": "external_unverified",
+      "authority": "Credential inputs; actual values and deployed environment not inspected",
+      "anchors": [
+        {
+          "path": "foundation/ConfigLoader.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/foundation/ConfigLoader.js",
+          "start_line": 335,
+          "end_line": 417
+        }
+      ]
+    },
+    {
+      "id": "bot",
+      "label": "Trading runner and singleton owner",
+      "process": "bot Node process",
+      "status": "active_source_path",
+      "authority": "Compose services, manage lifecycle, trigger decisions",
+      "anchors": [
+        {
+          "path": "run-empire-v2.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/run-empire-v2.js",
+          "start_line": 611,
+          "end_line": 862
+        },
+        {
+          "path": "run-empire-v2.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/run-empire-v2.js",
+          "start_line": 1976,
+          "end_line": 2164
+        },
+        {
+          "path": "core/SingletonLock.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/SingletonLock.js",
+          "start_line": 44,
+          "end_line": 110
+        }
+      ]
+    },
+    {
+      "id": "autoload",
+      "label": "Module auto-loader",
+      "process": "bot Node process",
+      "status": "active_source_path",
+      "authority": "Import/cache modules; import is not feature activation",
+      "anchors": [
+        {
+          "path": "core/ModuleAutoLoader.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/ModuleAutoLoader.js",
+          "start_line": 167,
+          "end_line": 246
+        },
+        {
+          "path": "core/ModuleAutoLoader.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/ModuleAutoLoader.js",
+          "start_line": 306,
+          "end_line": 358
+        }
+      ]
+    },
+    {
+      "id": "session",
+      "label": "SessionRouter and native-feed recovery",
+      "process": "bot Node process",
+      "status": "active_source_path",
+      "authority": "Freeze entries; reconcile broker scope; flatten scoped exposure through executor; activate session",
+      "anchors": [
+        {
+          "path": "core/SessionRouter.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/SessionRouter.js",
+          "start_line": 288,
+          "end_line": 366
+        },
+        {
+          "path": "core/SessionRouter.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/SessionRouter.js",
+          "start_line": 1577,
+          "end_line": 1701
+        },
+        {
+          "path": "run-empire-v2.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/run-empire-v2.js",
+          "start_line": 1679,
+          "end_line": 1827
+        }
+      ]
+    },
+    {
+      "id": "transition",
+      "label": "TransitionStore",
+      "process": "bot filesystem owner",
+      "status": "active_source_path",
+      "authority": "Persist transition epoch, lock, event and broker intent state",
+      "anchors": [
+        {
+          "path": "core/session-router/TransitionStore.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/session-router/TransitionStore.js",
+          "start_line": 55,
+          "end_line": 66
+        },
+        {
+          "path": "core/session-router/TransitionStore.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/session-router/TransitionStore.js",
+          "start_line": 392,
+          "end_line": 435
+        },
+        {
+          "path": "core/session-router/TransitionStore.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/session-router/TransitionStore.js",
+          "start_line": 557,
+          "end_line": 625
+        }
+      ]
+    },
+    {
+      "id": "alpaca",
+      "label": "Alpaca adapter",
+      "process": "bot Node process",
+      "status": "active_source_path",
+      "authority": "Native stock data and conditional broker execution",
+      "anchors": [
+        {
+          "path": "brokers/AlpacaAdapter.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/brokers/AlpacaAdapter.js",
+          "start_line": 36,
+          "end_line": 83
+        },
+        {
+          "path": "brokers/AlpacaAdapter.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/brokers/AlpacaAdapter.js",
+          "start_line": 703,
+          "end_line": 763
+        },
+        {
+          "path": "brokers/AlpacaAdapter.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/brokers/AlpacaAdapter.js",
+          "start_line": 1220,
+          "end_line": 1339
+        }
+      ]
+    },
+    {
+      "id": "kraken",
+      "label": "Kraken wrapper and native adapter",
+      "process": "bot Node process",
+      "status": "active_source_path",
+      "authority": "Native crypto data and conditional broker execution",
+      "anchors": [
+        {
+          "path": "brokers/KrakenIBrokerAdapter.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/brokers/KrakenIBrokerAdapter.js",
+          "start_line": 14,
+          "end_line": 76
+        },
+        {
+          "path": "brokers/KrakenIBrokerAdapter.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/brokers/KrakenIBrokerAdapter.js",
+          "start_line": 159,
+          "end_line": 285
+        },
+        {
+          "path": "kraken_adapter_simple.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/kraken_adapter_simple.js",
+          "start_line": 1059,
+          "end_line": 1158
+        }
+      ]
+    },
+    {
+      "id": "providers",
+      "label": "Broker REST and WebSocket services",
+      "process": "external broker processes",
+      "status": "external_unverified",
+      "authority": "External prices, accounts, positions and fills",
+      "anchors": [
+        {
+          "path": "brokers/AlpacaAdapter.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/brokers/AlpacaAdapter.js",
+          "start_line": 703,
+          "end_line": 763
+        },
+        {
+          "path": "kraken_adapter_simple.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/kraken_adapter_simple.js",
+          "start_line": 333,
+          "end_line": 410
+        }
+      ]
+    },
+    {
+      "id": "otherbrokers",
+      "label": "Broker registry and alternate adapters",
+      "process": "optional caller-owned processes",
+      "status": "conditional",
+      "authority": "Factories expose additional adapter names; production integration not established for every adapter",
+      "anchors": [
+        {
+          "path": "brokers/BrokerRegistry.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/brokers/BrokerRegistry.js",
+          "start_line": 18,
+          "end_line": 155
+        },
+        {
+          "path": "brokers/BrokerFactory.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/brokers/BrokerFactory.js",
+          "start_line": 1,
+          "end_line": 65
+        }
+      ]
+    },
+    {
+      "id": "ingress",
+      "label": "CandleProcessor and closed-bar boundary",
+      "process": "bot Node process",
+      "status": "active_source_path",
+      "authority": "Normalize, scope, fence and store market input; dispatch completed decisions",
+      "anchors": [
+        {
+          "path": "run-empire-v2.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/run-empire-v2.js",
+          "start_line": 865,
+          "end_line": 1035
+        },
+        {
+          "path": "core/CandleProcessor.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/CandleProcessor.js",
+          "start_line": 362,
+          "end_line": 580
+        },
+        {
+          "path": "core/ReplayClosedCandleBoundary.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/ReplayClosedCandleBoundary.js",
+          "start_line": 1,
+          "end_line": 32
+        }
+      ]
+    },
+    {
+      "id": "candles",
+      "label": "CandleStore and symbol/timeframe contexts",
+      "process": "bot memory",
+      "status": "active_source_path",
+      "authority": "Keep independent ordered history and indicator state per symbol/frame",
+      "anchors": [
+        {
+          "path": "core/CandleStore.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/CandleStore.js",
+          "start_line": 16,
+          "end_line": 101
+        },
+        {
+          "path": "core/SymbolTradingContext.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/SymbolTradingContext.js",
+          "start_line": 45,
+          "end_line": 116
+        }
+      ]
+    },
+    {
+      "id": "indicators",
+      "label": "IndicatorEngine and native MTF adapter",
+      "process": "bot Node process",
+      "status": "active_source_path",
+      "authority": "Produce scoped indicator snapshots; no execution authority",
+      "anchors": [
+        {
+          "path": "core/indicators/IndicatorEngine.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/indicators/IndicatorEngine.js",
+          "start_line": 211,
+          "end_line": 248
+        },
+        {
+          "path": "core/indicators/IndicatorEngine.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/indicators/IndicatorEngine.js",
+          "start_line": 372,
+          "end_line": 410
+        },
+        {
+          "path": "modules/MultiTimeframeAdapter.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/modules/MultiTimeframeAdapter.js",
+          "start_line": 270,
+          "end_line": 287
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "label": "TradingLoop",
+      "process": "bot Node process",
+      "status": "active_source_path",
+      "authority": "Serialize symbol work, evaluate existing exits and entry gates, dispatch execution",
+      "anchors": [
+        {
+          "path": "core/TradingLoop.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TradingLoop.js",
+          "start_line": 977,
+          "end_line": 1104
+        },
+        {
+          "path": "core/TradingLoop.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TradingLoop.js",
+          "start_line": 1460,
+          "end_line": 1505
+        },
+        {
+          "path": "core/TradingLoop.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TradingLoop.js",
+          "start_line": 1907,
+          "end_line": 1918
+        }
+      ]
+    },
+    {
+      "id": "strategies",
+      "label": "Native strategy modules",
+      "process": "bot Node process",
+      "status": "active_source_path",
+      "authority": "Produce signals, strategy-owned exit hints and eligibility evidence",
+      "anchors": [
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/StrategyOrchestrator.js",
+          "start_line": 1540,
+          "end_line": 1630
+        },
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/StrategyOrchestrator.js",
+          "start_line": 2130,
+          "end_line": 2218
+        }
+      ]
+    },
+    {
+      "id": "orchestrator",
+      "label": "StrategyOrchestrator",
+      "process": "bot Node process",
+      "status": "active_source_path",
+      "authority": "Rank candidates; choose one winner and freeze entry exit contract",
+      "anchors": [
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/StrategyOrchestrator.js",
+          "start_line": 2270,
+          "end_line": 2410
+        },
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/StrategyOrchestrator.js",
+          "start_line": 2778,
+          "end_line": 2990
+        }
+      ]
+    },
+    {
+      "id": "executor",
+      "label": "OrderExecutor",
+      "process": "bot Node process",
+      "status": "active_source_path",
+      "authority": "Reserve entries/exits, size, submit, reconcile, settle and emit receipts",
+      "anchors": [
+        {
+          "path": "core/OrderExecutor.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/OrderExecutor.js",
+          "start_line": 3023,
+          "end_line": 3206
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/OrderExecutor.js",
+          "start_line": 2578,
+          "end_line": 2640
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/OrderExecutor.js",
+          "start_line": 3708,
+          "end_line": 3910
+        }
+      ]
+    },
+    {
+      "id": "router",
+      "label": "OrderRouter",
+      "process": "bot Node process",
+      "status": "conditional",
+      "authority": "Route live orders to explicitly registered broker/account owner",
+      "anchors": [
+        {
+          "path": "core/OrderRouter.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/OrderRouter.js",
+          "start_line": 54,
+          "end_line": 106
+        },
+        {
+          "path": "core/OrderRouter.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/OrderRouter.js",
+          "start_line": 150,
+          "end_line": 218
+        }
+      ]
+    },
+    {
+      "id": "simulation",
+      "label": "Paper/backtest execution simulation",
+      "process": "bot Node process",
+      "status": "active_source_path",
+      "authority": "Synthesize execution with configured slippage/fees; no broker-order fill proof",
+      "anchors": [
+        {
+          "path": "core/OrderExecutor.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/OrderExecutor.js",
+          "start_line": 3806,
+          "end_line": 3843
+        }
+      ]
+    },
+    {
+      "id": "state",
+      "label": "StateManager",
+      "process": "bot Node process and state file",
+      "status": "active_source_path",
+      "authority": "Own active trades, capital, fills, revisions, exit intent, halts and runtime scope",
+      "anchors": [
+        {
+          "path": "core/StateManager.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/StateManager.js",
+          "start_line": 522,
+          "end_line": 620
+        },
+        {
+          "path": "core/StateManager.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/StateManager.js",
+          "start_line": 3116,
+          "end_line": 3265
+        },
+        {
+          "path": "core/StateManager.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/StateManager.js",
+          "start_line": 3444,
+          "end_line": 3560
+        },
+        {
+          "path": "core/StateManager.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/StateManager.js",
+          "start_line": 4220,
+          "end_line": 4355
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "label": "ExitContractManager, PolicyBuilder and ProfitExitPlanner",
+      "process": "bot Node process",
+      "status": "active_source_path",
+      "authority": "Compute trade-owned stop/invalidation/time/profit exits and immutable exit intent",
+      "anchors": [
+        {
+          "path": "core/ExitContractManager.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/ExitContractManager.js",
+          "start_line": 327,
+          "end_line": 426
+        },
+        {
+          "path": "core/PolicyBuilder.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/PolicyBuilder.js",
+          "start_line": 532,
+          "end_line": 567
+        },
+        {
+          "path": "core/ProfitExitPlanner.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/ProfitExitPlanner.js",
+          "start_line": 314,
+          "end_line": 333
+        }
+      ]
+    },
+    {
+      "id": "fees",
+      "label": "FeeModel",
+      "process": "bot / backtest Node process",
+      "status": "active_source_path",
+      "authority": "Compute configured percentage or per-share minimum fees; estimated fees remain distinguishable",
+      "anchors": [
+        {
+          "path": "core/FeeModel.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/FeeModel.js",
+          "start_line": 31,
+          "end_line": 57
+        },
+        {
+          "path": "core/FeeModel.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/FeeModel.js",
+          "start_line": 119,
+          "end_line": 170
+        }
+      ]
+    },
+    {
+      "id": "ttp",
+      "label": "TtpCutoffEnforcer and evaluation gates",
+      "process": "bot Node process",
+      "status": "conditional",
+      "authority": "Enforce configured stock evaluation constraints and scoped reconciliation/quarantine",
+      "anchors": [
+        {
+          "path": "run-empire-v2.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/run-empire-v2.js",
+          "start_line": 1391,
+          "end_line": 1413
+        },
+        {
+          "path": "core/TtpCutoffEnforcer.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TtpCutoffEnforcer.js",
+          "start_line": 510,
+          "end_line": 640
+        },
+        {
+          "path": "core/TtpCutoffEnforcer.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TtpCutoffEnforcer.js",
+          "start_line": 782,
+          "end_line": 845
+        }
+      ]
+    },
+    {
+      "id": "journalbridge",
+      "label": "TradeJournalBridge",
+      "process": "bot Node process",
+      "status": "active_source_path",
+      "authority": "Translate execution facts into scoped journal/replay records and visibility receipts",
+      "anchors": [
+        {
+          "path": "core/TradeJournalBridge.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TradeJournalBridge.js",
+          "start_line": 445,
+          "end_line": 483
+        },
+        {
+          "path": "core/TradeJournalBridge.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TradeJournalBridge.js",
+          "start_line": 701,
+          "end_line": 789
+        },
+        {
+          "path": "core/TradeJournalBridge.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TradeJournalBridge.js",
+          "start_line": 1009,
+          "end_line": 1093
+        }
+      ]
+    },
+    {
+      "id": "journal",
+      "label": "TradeJournal / JournalReport",
+      "process": "bot filesystem owner",
+      "status": "active_source_path",
+      "authority": "Append fill records and rebuild reports under immutable account scope",
+      "anchors": [
+        {
+          "path": "core/TradeJournal.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TradeJournal.js",
+          "start_line": 649,
+          "end_line": 691
+        },
+        {
+          "path": "core/TradeJournal.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TradeJournal.js",
+          "start_line": 847,
+          "end_line": 903
+        },
+        {
+          "path": "core/TradeJournal.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TradeJournal.js",
+          "start_line": 1270,
+          "end_line": 1305
+        }
+      ]
+    },
+    {
+      "id": "replay",
+      "label": "TradeReplayCapture",
+      "process": "bot filesystem owner",
+      "status": "active_source_path",
+      "authority": "Persist entry/exit windows and separately scoped post-exit closed candles",
+      "anchors": [
+        {
+          "path": "core/TradeReplayCapture.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TradeReplayCapture.js",
+          "start_line": 96,
+          "end_line": 156
+        },
+        {
+          "path": "core/TradeReplayCapture.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TradeReplayCapture.js",
+          "start_line": 217,
+          "end_line": 259
+        },
+        {
+          "path": "core/TradeReplayCapture.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TradeReplayCapture.js",
+          "start_line": 285,
+          "end_line": 345
+        }
+      ]
+    },
+    {
+      "id": "telemetry",
+      "label": "TraceSpine and DecisionLedgerLogger",
+      "process": "bot Node process / output files",
+      "status": "active_source_path",
+      "authority": "Trace and record decisions; does not itself prove durable execution",
+      "anchors": [
+        {
+          "path": "core/TraceSpine.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TraceSpine.js",
+          "start_line": 315,
+          "end_line": 335
+        },
+        {
+          "path": "core/DecisionLedgerLogger.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/DecisionLedgerLogger.js",
+          "start_line": 37,
+          "end_line": 134
+        }
+      ]
+    },
+    {
+      "id": "performance",
+      "label": "RiskManager, PnLTracker, PerformanceAnalyzer",
+      "process": "bot Node process",
+      "status": "active_source_path",
+      "authority": "Own-fill reporting and diagnostics, not an independent execution supervisor",
+      "anchors": [
+        {
+          "path": "core/RiskManager.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/RiskManager.js",
+          "start_line": 1,
+          "end_line": 145
+        },
+        {
+          "path": "core/PnLTracker.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/PnLTracker.js",
+          "start_line": 20,
+          "end_line": 75
+        },
+        {
+          "path": "core/PerformanceAnalyzer.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/PerformanceAnalyzer.js",
+          "start_line": 177,
+          "end_line": 251
+        }
+      ]
+    },
+    {
+      "id": "features",
+      "label": "FeatureExtractor and EnhancedPatternRecognition",
+      "process": "bot Node process",
+      "status": "active_source_path",
+      "authority": "Extract bounded features, query/record pattern outcomes with immutable scope",
+      "anchors": [
+        {
+          "path": "core/FeatureExtractor.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/FeatureExtractor.js",
+          "start_line": 67,
+          "end_line": 159
+        },
+        {
+          "path": "core/EnhancedPatternRecognition.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/EnhancedPatternRecognition.js",
+          "start_line": 378,
+          "end_line": 455
+        },
+        {
+          "path": "core/EnhancedPatternRecognition.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/EnhancedPatternRecognition.js",
+          "start_line": 678,
+          "end_line": 721
+        }
+      ]
+    },
+    {
+      "id": "banks",
+      "label": "UnifiedPatternMemory and five bank categories",
+      "process": "bot memory and filesystem",
+      "status": "active_source_path",
+      "authority": "Read learned matches and store outcomes by execution mode/class or backtest symbol",
+      "anchors": [
+        {
+          "path": "core/UnifiedPatternMemory.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/UnifiedPatternMemory.js",
+          "start_line": 168,
+          "end_line": 260
+        },
+        {
+          "path": "core/UnifiedPatternMemory.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/UnifiedPatternMemory.js",
+          "start_line": 315,
+          "end_line": 460
+        },
+        {
+          "path": "core/UnifiedPatternMemory.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/UnifiedPatternMemory.js",
+          "start_line": 724,
+          "end_line": 801
+        }
+      ]
+    },
+    {
+      "id": "pid",
+      "label": "PIDController",
+      "process": "unwired module",
+      "status": "inactive_unwired",
+      "authority": "Can compute position/regime/trail adjustments if invoked; no caller established",
+      "anchors": [
+        {
+          "path": "core/PIDController.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/PIDController.js",
+          "start_line": 193,
+          "end_line": 260
+        },
+        {
+          "path": "core/PIDController.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/PIDController.js",
+          "start_line": 291,
+          "end_line": 378
+        }
+      ]
+    },
+    {
+      "id": "dynamic",
+      "label": "DynamicPositionSizer",
+      "process": "unwired module",
+      "status": "inactive_unwired",
+      "authority": "Runner sets handle null; executor has its own confidence sizing",
+      "anchors": [
+        {
+          "path": "run-empire-v2.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/run-empire-v2.js",
+          "start_line": 1068,
+          "end_line": 1081
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/OrderExecutor.js",
+          "start_line": 3287,
+          "end_line": 3321
+        }
+      ]
+    },
+    {
+      "id": "patternexit",
+      "label": "PatternBasedExitModel",
+      "process": "bot Node process",
+      "status": "tracking_only",
+      "authority": "Entry/exit tracking connected; evaluateExit has no discovered caller",
+      "anchors": [
+        {
+          "path": "run-empire-v2.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/run-empire-v2.js",
+          "start_line": 709,
+          "end_line": 715
+        },
+        {
+          "path": "core/PatternBasedExitModel.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/PatternBasedExitModel.js",
+          "start_line": 42,
+          "end_line": 144
+        },
+        {
+          "path": "core/PatternBasedExitModel.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/PatternBasedExitModel.js",
+          "start_line": 492,
+          "end_line": 529
+        }
+      ]
+    },
+    {
+      "id": "trai",
+      "label": "TRAIDecisionModule and TRAI core",
+      "process": "bot Node process",
+      "status": "conditional",
+      "authority": "Async opinion/chat; execution does not consume its decision on main path",
+      "anchors": [
+        {
+          "path": "core/TradingLoop.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TradingLoop.js",
+          "start_line": 2157,
+          "end_line": 2169
+        },
+        {
+          "path": "core/TRAIDecisionModule.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TRAIDecisionModule.js",
+          "start_line": 186,
+          "end_line": 358
+        },
+        {
+          "path": "core/trai_core.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/trai_core.js",
+          "start_line": 265,
+          "end_line": 325
+        }
+      ]
+    },
+    {
+      "id": "brain",
+      "label": "TRAI pattern pack, semantic memory and static brain",
+      "process": "bot files and advisory memory",
+      "status": "conditional",
+      "authority": "Advisory context and learned narrative storage; no direct broker authority",
+      "anchors": [
+        {
+          "path": "core/TRAIPatternIntegration.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TRAIPatternIntegration.js",
+          "start_line": 23,
+          "end_line": 147
+        },
+        {
+          "path": "core/trai_core.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/trai_core.js",
+          "start_line": 65,
+          "end_line": 181
+        }
+      ]
+    },
+    {
+      "id": "readtools",
+      "label": "TRAI read-only toolbox",
+      "process": "bot callable module",
+      "status": "inactive_unwired",
+      "authority": "Repository/log/status reads are exposed as methods; no LLM tool dispatch caller found",
+      "anchors": [
+        {
+          "path": "trai_brain/read_only_tools.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/trai_brain/read_only_tools.js",
+          "start_line": 1,
+          "end_line": 127
+        },
+        {
+          "path": "core/trai_core.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/trai_core.js",
+          "start_line": 873,
+          "end_line": 886
+        }
+      ]
+    },
+    {
+      "id": "llm",
+      "label": "PersistentLLMClient and external LLM/search providers",
+      "process": "bot / relay -> external services",
+      "status": "external_unverified",
+      "authority": "Provider requests only when called/configured; no calls made in this investigation",
+      "anchors": [
+        {
+          "path": "core/persistent_llm_client.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/persistent_llm_client.js",
+          "start_line": 99,
+          "end_line": 120
+        },
+        {
+          "path": "core/persistent_llm_client.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/persistent_llm_client.js",
+          "start_line": 187,
+          "end_line": 239
+        },
+        {
+          "path": "ogzprime-ssl-server.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/ogzprime-ssl-server.js",
+          "start_line": 505,
+          "end_line": 616
+        }
+      ]
+    },
+    {
+      "id": "backtestentry",
+      "label": "CLI and typed backtest run descriptor",
+      "process": "operator child process launcher",
+      "status": "conditional",
+      "authority": "Choose synthetic/research execution identity, input and output paths",
+      "anchors": [
+        {
+          "path": "tools/single-backtest.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/tools/single-backtest.js",
+          "start_line": 100,
+          "end_line": 163
+        },
+        {
+          "path": "foundation/ConfigLoader.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/foundation/ConfigLoader.js",
+          "start_line": 772,
+          "end_line": 1012
+        }
+      ]
+    },
+    {
+      "id": "backtestrunner",
+      "label": "BacktestRunner",
+      "process": "bot process in backtest mode",
+      "status": "conditional",
+      "authority": "Replay file candles through production callbacks and finalize report",
+      "anchors": [
+        {
+          "path": "core/BacktestRunner.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/BacktestRunner.js",
+          "start_line": 152,
+          "end_line": 270
+        },
+        {
+          "path": "core/BacktestRunner.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/BacktestRunner.js",
+          "start_line": 273,
+          "end_line": 379
+        }
+      ]
+    },
+    {
+      "id": "recorder",
+      "label": "BacktestRecorder and report artifacts",
+      "process": "backtest process",
+      "status": "conditional",
+      "authority": "Compute trade metrics/CSV from recorded closed fills",
+      "anchors": [
+        {
+          "path": "core/BacktestRecorder.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/BacktestRecorder.js",
+          "start_line": 140,
+          "end_line": 250
+        },
+        {
+          "path": "core/BacktestRecorder.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/BacktestRecorder.js",
+          "start_line": 568,
+          "end_line": 683
+        },
+        {
+          "path": "core/BacktestRunner.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/BacktestRunner.js",
+          "start_line": 445,
+          "end_line": 563
+        }
+      ]
+    },
+    {
+      "id": "oldbacktest",
+      "label": "Standalone backtest API / other engines",
+      "process": "alternate standalone process",
+      "status": "inactive_not_launched",
+      "authority": "Different engine path, outside canonical PM2/production replay wiring",
+      "anchors": [
+        {
+          "path": "backtest/backtest-api.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/backtest/backtest-api.js",
+          "start_line": 28,
+          "end_line": 95
+        },
+        {
+          "path": "backtest/backtest-api.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/backtest/backtest-api.js",
+          "start_line": 160,
+          "end_line": 236
+        },
+        {
+          "path": "backtest/backtest-api.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/backtest/backtest-api.js",
+          "start_line": 779,
+          "end_line": 798
+        }
+      ]
+    },
+    {
+      "id": "pine",
+      "label": "Pine importer, runtime, strategy bridge and parity tools",
+      "process": "offline import / optional tool process",
+      "status": "conditional",
+      "authority": "Translate/evaluate supported Pine surface; not registered in active orchestrator",
+      "anchors": [
+        {
+          "path": "pine-transpiler/tools/pine-import.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/pine-transpiler/tools/pine-import.js",
+          "start_line": 1,
+          "end_line": 73
+        },
+        {
+          "path": "pine-transpiler/core/PineRuntime.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/pine-transpiler/core/PineRuntime.js",
+          "start_line": 205,
+          "end_line": 249
+        },
+        {
+          "path": "pine-transpiler/modules/SmartMoneySweep-v4.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/pine-transpiler/modules/SmartMoneySweep-v4.js",
+          "start_line": 716,
+          "end_line": 730
+        }
+      ]
+    },
+    {
+      "id": "relay",
+      "label": "HTTP/WS dashboard relay",
+      "process": "separate relay Node process",
+      "status": "active_source_path",
+      "authority": "Serve pages, authenticate sockets, forward selected requests; no broker liquidation authority",
+      "anchors": [
+        {
+          "path": "ogzprime-ssl-server.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/ogzprime-ssl-server.js",
+          "start_line": 80,
+          "end_line": 350
+        },
+        {
+          "path": "ogzprime-ssl-server.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/ogzprime-ssl-server.js",
+          "start_line": 1885,
+          "end_line": 2225
+        }
+      ]
+    },
+    {
+      "id": "auth",
+      "label": "Dashboard session and one-use ticket store",
+      "process": "relay memory",
+      "status": "active_source_path",
+      "authority": "Shared dashboard token login, cookie session and WS ticket validation",
+      "anchors": [
+        {
+          "path": "server/dashboard-session-auth.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/server/dashboard-session-auth.js",
+          "start_line": 1,
+          "end_line": 135
+        },
+        {
+          "path": "ogzprime-ssl-server.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/ogzprime-ssl-server.js",
+          "start_line": 214,
+          "end_line": 253
+        }
+      ]
+    },
+    {
+      "id": "botws",
+      "label": "Bot WebSocketManager",
+      "process": "bot Node process",
+      "status": "active_source_path",
+      "authority": "Receive routed bot controls, settings and chat; publish bot state",
+      "anchors": [
+        {
+          "path": "core/WebSocketManager.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/WebSocketManager.js",
+          "start_line": 22,
+          "end_line": 208
+        },
+        {
+          "path": "core/WebSocketManager.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/WebSocketManager.js",
+          "start_line": 289,
+          "end_line": 368
+        }
+      ]
+    },
+    {
+      "id": "browser",
+      "label": "Current dashboard and settings/control browser",
+      "process": "browser",
+      "status": "active_source_path",
+      "authority": "Display scoped facts and submit requests; lacks independent trading authority",
+      "anchors": [
+        {
+          "path": "public/js/websocket.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/js/websocket.js",
+          "start_line": 228,
+          "end_line": 267
+        },
+        {
+          "path": "public/js/panels/configuration-settings.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/js/panels/configuration-settings.js",
+          "start_line": 430,
+          "end_line": 474
+        },
+        {
+          "path": "public/js/panels/configuration-settings.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/js/panels/configuration-settings.js",
+          "start_line": 500,
+          "end_line": 550
+        },
+        {
+          "path": "public/js/panels/live-report.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/js/panels/live-report.js",
+          "start_line": 929,
+          "end_line": 1000
+        }
+      ]
+    },
+    {
+      "id": "displayfeeds",
+      "label": "Relay-owned display market feeds",
+      "process": "relay Node process",
+      "status": "active_source_path",
+      "authority": "Fetch chart prices/candles/depth independently of the trading bot",
+      "anchors": [
+        {
+          "path": "server/stock-data-adapter.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/server/stock-data-adapter.js",
+          "start_line": 62,
+          "end_line": 115
+        },
+        {
+          "path": "core/CryptoMarketFeed.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/CryptoMarketFeed.js",
+          "start_line": 50,
+          "end_line": 76
+        },
+        {
+          "path": "core/CryptoMarketFeed.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/CryptoMarketFeed.js",
+          "start_line": 253,
+          "end_line": 284
+        }
+      ]
+    },
+    {
+      "id": "webtrai",
+      "label": "HTTP TRAI/news/whale routes",
+      "process": "relay Node process",
+      "status": "conditional",
+      "authority": "Generate answers and display context; route handlers lack app session requirement",
+      "anchors": [
+        {
+          "path": "ogzprime-ssl-server.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/ogzprime-ssl-server.js",
+          "start_line": 505,
+          "end_line": 688
+        },
+        {
+          "path": "ogzprime-ssl-server.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/ogzprime-ssl-server.js",
+          "start_line": 825,
+          "end_line": 870
+        },
+        {
+          "path": "ogzprime-ssl-server.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/ogzprime-ssl-server.js",
+          "start_line": 1157,
+          "end_line": 1201
+        }
+      ]
+    },
+    {
+      "id": "csv",
+      "label": "Command Center CSV report viewer",
+      "process": "browser",
+      "status": "active_source_path",
+      "authority": "Parse imports and calculate browser-local metrics; no production backtest launch",
+      "anchors": [
+        {
+          "path": "public/command-center.html",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/command-center.html",
+          "start_line": 167,
+          "end_line": 198
+        },
+        {
+          "path": "public/command-center.html",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/command-center.html",
+          "start_line": 324,
+          "end_line": 390
+        },
+        {
+          "path": "public/command-center.html",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/command-center.html",
+          "start_line": 668,
+          "end_line": 678
+        }
+      ]
+    },
+    {
+      "id": "pricing",
+      "label": "Marketing and pricing pages",
+      "process": "browser",
+      "status": "active_source_path",
+      "authority": "Advertise capabilities and initiate checkout",
+      "anchors": [
+        {
+          "path": "public/index.html",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/index.html",
+          "start_line": 118,
+          "end_line": 181
+        },
+        {
+          "path": "public/pricing.html",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/pricing.html",
+          "start_line": 40,
+          "end_line": 130
+        },
+        {
+          "path": "public/pricing.html",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/pricing.html",
+          "start_line": 150,
+          "end_line": 181
+        }
+      ]
+    },
+    {
+      "id": "checkout",
+      "label": "Stripe checkout service",
+      "process": "separate checkout Node process",
+      "status": "active_source_path",
+      "authority": "Create/retrieve Stripe checkout session; no inspected entitlement writer",
+      "anchors": [
+        {
+          "path": "public/stripe-checkout.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/stripe-checkout.js",
+          "start_line": 1,
+          "end_line": 131
+        }
+      ]
+    },
+    {
+      "id": "stripe",
+      "label": "Stripe and external fulfillment boundary",
+      "process": "external services",
+      "status": "external_unverified",
+      "authority": "Payment, subscription and any external fulfillment behavior unverified",
+      "anchors": [
+        {
+          "path": "public/stripe-checkout.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/stripe-checkout.js",
+          "start_line": 72,
+          "end_line": 123
+        }
+      ]
+    },
+    {
+      "id": "success",
+      "label": "Static success and legacy customer/distribution pages",
+      "process": "browser",
+      "status": "active_source_path",
+      "authority": "Display activation/control/download claims; legacy actions can be local-only",
+      "anchors": [
+        {
+          "path": "public/success.html",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/success.html",
+          "start_line": 1,
+          "end_line": 30
+        },
+        {
+          "path": "public/customer-control-panel.html",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/customer-control-panel.html",
+          "start_line": 609,
+          "end_line": 659
+        },
+        {
+          "path": "public/distribution-portal.html",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/distribution-portal.html",
+          "start_line": 695,
+          "end_line": 735
+        },
+        {
+          "path": "public/distribution-portal.html",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/distribution-portal.html",
+          "start_line": 793,
+          "end_line": 832
+        }
+      ]
+    },
+    {
+      "id": "tiers",
+      "label": "TierFeatureFlags and FeatureFlagManager",
+      "process": "bot local config",
+      "status": "active_source_path",
+      "authority": "Local feature/tier policy; no established Stripe entitlement input",
+      "anchors": [
+        {
+          "path": "TierFeatureFlags.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/TierFeatureFlags.js",
+          "start_line": 16,
+          "end_line": 108
+        },
+        {
+          "path": "core/FeatureFlagManager.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/FeatureFlagManager.js",
+          "start_line": 59,
+          "end_line": 161
+        }
+      ]
+    },
+    {
+      "id": "proof",
+      "label": "TradingProofLogger and public proof renderers",
+      "process": "bot writer / static browser consumer",
+      "status": "conditional",
+      "authority": "Optional public JSON publication; active journal truth remains separate",
+      "anchors": [
+        {
+          "path": "ogz-meta/claudito-logger.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/ogz-meta/claudito-logger.js",
+          "start_line": 391,
+          "end_line": 402
+        },
+        {
+          "path": "ogz-meta/claudito-logger.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/ogz-meta/claudito-logger.js",
+          "start_line": 595,
+          "end_line": 646
+        },
+        {
+          "path": "public/proof/index.html",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/proof/index.html",
+          "start_line": 179,
+          "end_line": 218
+        },
+        {
+          "path": "public/proof/track-record/app.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/proof/track-record/app.js",
+          "start_line": 1,
+          "end_line": 50
+        }
+      ]
+    },
+    {
+      "id": "supervisor",
+      "label": "Supervisor daemon",
+      "process": "separate supervisor Node process",
+      "status": "active_source_path",
+      "authority": "Poll health/PM2, restart relay, issue stopped-bot notices; no broker liquidation",
+      "anchors": [
+        {
+          "path": "scripts/supervisor-daemon.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/scripts/supervisor-daemon.js",
+          "start_line": 146,
+          "end_line": 256
+        },
+        {
+          "path": "scripts/supervisor-daemon.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/scripts/supervisor-daemon.js",
+          "start_line": 395,
+          "end_line": 448
+        },
+        {
+          "path": "scripts/supervisor-daemon.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/scripts/supervisor-daemon.js",
+          "start_line": 505,
+          "end_line": 539
+        }
+      ]
+    },
+    {
+      "id": "deployment",
+      "label": "Dockerfile and packaging script",
+      "process": "build/install tooling",
+      "status": "conditional",
+      "authority": "Copy/package sources and select launch command; Docker entrypoint missing in examined tree",
+      "anchors": [
+        {
+          "path": "Dockerfile",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/Dockerfile",
+          "start_line": 1,
+          "end_line": 87
+        },
+        {
+          "path": "deploy/create-package.sh",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/deploy/create-package.sh",
+          "start_line": 1,
+          "end_line": 86
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "E001",
+      "producer": "launcher",
+      "consumer": "config",
+      "interface": "resolve launch environment",
+      "identity_scope": "role=launcher, named profile; canonical JSON revisions",
+      "units_time": "mode/profile strings; no credential values recorded",
+      "authority": "shell asks resolver for role environment",
+      "side_effects": "construct minimized PM2 launch environment",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "start-ogzprime.sh",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/start-ogzprime.sh",
+          "start_line": 14,
+          "end_line": 28
+        },
+        {
+          "path": "ecosystem.config.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/ecosystem.config.js",
+          "start_line": 3,
+          "end_line": 7
+        }
+      ]
+    },
+    {
+      "id": "E002",
+      "producer": "config",
+      "consumer": "bot",
+      "interface": "frozen runtime snapshot and receipt",
+      "identity_scope": "bot role, broker/account/mode/assets/frame; settings/internals revision+hash",
+      "units_time": "fractions and percent-form fields retain schema-specific units",
+      "authority": "validated role resolver owns configuration",
+      "side_effects": "construct bot modules",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "run-empire-v2.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/run-empire-v2.js",
+          "start_line": 121,
+          "end_line": 126
+        },
+        {
+          "path": "foundation/ConfigLoader.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/foundation/ConfigLoader.js",
+          "start_line": 2185,
+          "end_line": 2358
+        }
+      ]
+    },
+    {
+      "id": "E003",
+      "producer": "secrets",
+      "consumer": "config",
+      "interface": "role dotenv/bootstrap resolution",
+      "identity_scope": "allowed credential names per bot/dashboard/checkout/supervisor",
+      "units_time": "strings; actual deployed values unknown",
+      "authority": "resolver admits role-specific credentials",
+      "side_effects": "secrets reach configured services without this research reading them",
+      "status": "external_unverified",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "foundation/ConfigLoader.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/foundation/ConfigLoader.js",
+          "start_line": 335,
+          "end_line": 417
+        }
+      ]
+    },
+    {
+      "id": "E004",
+      "producer": "launcher",
+      "consumer": "bot",
+      "interface": "PM2 bot app",
+      "identity_scope": "configured bot process and paper launch profile",
+      "units_time": "restart delay/uptime ms",
+      "authority": "PM2 launches process",
+      "side_effects": "new Node process; restart is separate from git source state",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "ecosystem.config.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/ecosystem.config.js",
+          "start_line": 48,
+          "end_line": 78
+        },
+        {
+          "path": "config/internals.json",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/config/internals.json",
+          "start_line": 2703,
+          "end_line": 2710
+        }
+      ]
+    },
+    {
+      "id": "E005",
+      "producer": "launcher",
+      "consumer": "relay",
+      "interface": "PM2 relay app",
+      "identity_scope": "dashboard role and local HTTP bind",
+      "units_time": "port/timeouts config",
+      "authority": "PM2 launches relay",
+      "side_effects": "HTTP/WS listener independent of bot",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "ecosystem.config.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/ecosystem.config.js",
+          "start_line": 12,
+          "end_line": 28
+        },
+        {
+          "path": "ogzprime-ssl-server.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/ogzprime-ssl-server.js",
+          "start_line": 80,
+          "end_line": 103
+        }
+      ]
+    },
+    {
+      "id": "E006",
+      "producer": "launcher",
+      "consumer": "checkout",
+      "interface": "PM2 checkout app",
+      "identity_scope": "checkout role",
+      "units_time": "configured port 3001",
+      "authority": "PM2 launches checkout",
+      "side_effects": "Stripe client setup",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "ecosystem.config.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/ecosystem.config.js",
+          "start_line": 30,
+          "end_line": 46
+        },
+        {
+          "path": "public/stripe-checkout.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/stripe-checkout.js",
+          "start_line": 52,
+          "end_line": 70
+        }
+      ]
+    },
+    {
+      "id": "E007",
+      "producer": "launcher",
+      "consumer": "supervisor",
+      "interface": "PM2 supervisor app",
+      "identity_scope": "supervisor role and named bot/relay processes",
+      "units_time": "poll ms; health age",
+      "authority": "PM2 launches supervisor",
+      "side_effects": "independent monitoring process",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "ecosystem.config.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/ecosystem.config.js",
+          "start_line": 80,
+          "end_line": 101
+        },
+        {
+          "path": "scripts/supervisor-daemon.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/scripts/supervisor-daemon.js",
+          "start_line": 505,
+          "end_line": 539
+        }
+      ]
+    },
+    {
+      "id": "E008",
+      "producer": "bot",
+      "consumer": "autoload",
+      "interface": "loadAll",
+      "identity_scope": "current source tree and loader directories",
+      "units_time": "module import time",
+      "authority": "module loader owns imports",
+      "side_effects": "requires/cache modules; optional failures recorded",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "run-empire-v2.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/run-empire-v2.js",
+          "start_line": 385,
+          "end_line": 397
+        },
+        {
+          "path": "core/ModuleAutoLoader.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/ModuleAutoLoader.js",
+          "start_line": 306,
+          "end_line": 358
+        }
+      ]
+    },
+    {
+      "id": "E009",
+      "producer": "bot",
+      "consumer": "session",
+      "interface": "construct and start router",
+      "identity_scope": "scheduled/static mode, stocks/crypto; active epoch",
+      "units_time": "market schedule America/New_York; monotonic/current event clocks differ",
+      "authority": "runner delegates session ownership",
+      "side_effects": "connect, reconcile, hydrate, register and subscribe target",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "run-empire-v2.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/run-empire-v2.js",
+          "start_line": 776,
+          "end_line": 862
+        },
+        {
+          "path": "core/SessionRouter.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/SessionRouter.js",
+          "start_line": 288,
+          "end_line": 366
+        }
+      ]
+    },
+    {
+      "id": "E010",
+      "producer": "session",
+      "consumer": "transition",
+      "interface": "record events / readStatus",
+      "identity_scope": "transitionId,epoch,owner lock,broker intent ID",
+      "units_time": "ISO event at; epoch integer",
+      "authority": "router records durable transition state",
+      "side_effects": "append JSONL; atomic state; freeze on stale/corrupt state",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/session-router/TransitionStore.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/session-router/TransitionStore.js",
+          "start_line": 121,
+          "end_line": 174
+        },
+        {
+          "path": "core/session-router/TransitionStore.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/session-router/TransitionStore.js",
+          "start_line": 392,
+          "end_line": 435
+        },
+        {
+          "path": "core/session-router/TransitionStore.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/session-router/TransitionStore.js",
+          "start_line": 557,
+          "end_line": 625
+        }
+      ]
+    },
+    {
+      "id": "E011",
+      "producer": "session",
+      "consumer": "alpaca",
+      "interface": "connect, REST snapshot, native subscribe",
+      "identity_scope": "stocks watchlist; broker-verified account; callback epoch",
+      "units_time": "native frame t/etime ms",
+      "authority": "router activates/reconciles adapter",
+      "side_effects": "broker REST/WS calls; source fences",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/SessionRouter.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/SessionRouter.js",
+          "start_line": 1327,
+          "end_line": 1450
+        },
+        {
+          "path": "core/SessionRouter.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/SessionRouter.js",
+          "start_line": 1577,
+          "end_line": 1701
+        }
+      ]
+    },
+    {
+      "id": "E012",
+      "producer": "session",
+      "consumer": "kraken",
+      "interface": "connect / subscribe configured crypto frames",
+      "identity_scope": "crypto symbol list, active session and epoch",
+      "units_time": "native interval minutes -> ms",
+      "authority": "router activates adapter",
+      "side_effects": "crypto REST/WS calls",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/SessionRouter.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/SessionRouter.js",
+          "start_line": 1830,
+          "end_line": 1881
+        },
+        {
+          "path": "kraken_adapter_simple.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/kraken_adapter_simple.js",
+          "start_line": 1059,
+          "end_line": 1158
+        }
+      ]
+    },
+    {
+      "id": "E013",
+      "producer": "alpaca",
+      "consumer": "providers",
+      "interface": "native stock bars/account/order requests",
+      "identity_scope": "Alpaca symbol/account/feed; paper/live adapter selection",
+      "units_time": "share quantity; USD price; REST bar open timestamps",
+      "authority": "adapter has provider API authority if credentials/route enabled",
+      "side_effects": "external network and conditional orders",
+      "status": "external_unverified",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "brokers/AlpacaAdapter.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/brokers/AlpacaAdapter.js",
+          "start_line": 36,
+          "end_line": 83
+        },
+        {
+          "path": "brokers/AlpacaAdapter.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/brokers/AlpacaAdapter.js",
+          "start_line": 703,
+          "end_line": 763
+        }
+      ]
+    },
+    {
+      "id": "E014",
+      "producer": "kraken",
+      "consumer": "providers",
+      "interface": "native crypto OHLC and order calls",
+      "identity_scope": "Kraken pair/account; wrapper canonicalizes symbol",
+      "units_time": "coin quantity; USD notional; provider seconds -> ms",
+      "authority": "adapter has provider authority if enabled",
+      "side_effects": "external network and conditional orders",
+      "status": "external_unverified",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "brokers/KrakenIBrokerAdapter.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/brokers/KrakenIBrokerAdapter.js",
+          "start_line": 159,
+          "end_line": 285
+        },
+        {
+          "path": "kraken_adapter_simple.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/kraken_adapter_simple.js",
+          "start_line": 333,
+          "end_line": 410
+        }
+      ]
+    },
+    {
+      "id": "E015",
+      "producer": "otherbrokers",
+      "consumer": "router",
+      "interface": "factory-created alternate adapters",
+      "identity_scope": "registry names and caller-registered symbols",
+      "units_time": "adapter-specific order units unverified",
+      "authority": "registration required; registry metadata alone insufficient",
+      "side_effects": "conditional adapter construction; missing registry files possible",
+      "status": "conditional",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "brokers/BrokerFactory.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/brokers/BrokerFactory.js",
+          "start_line": 1,
+          "end_line": 65
+        },
+        {
+          "path": "brokers/BrokerRegistry.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/brokers/BrokerRegistry.js",
+          "start_line": 66,
+          "end_line": 155
+        },
+        {
+          "path": "core/OrderRouter.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/OrderRouter.js",
+          "start_line": 54,
+          "end_line": 106
+        }
+      ]
+    },
+    {
+      "id": "E016",
+      "producer": "alpaca",
+      "consumer": "ingress",
+      "interface": "native closed/revision OHLC callback",
+      "identity_scope": "symbol,timeframe,broker,account,mode,epoch",
+      "units_time": "t=bar start ms; etime=end ms; 1m closed/revised events",
+      "authority": "data input only",
+      "side_effects": "update native scope; enqueue eligible closed candles",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "brokers/AlpacaAdapter.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/brokers/AlpacaAdapter.js",
+          "start_line": 1220,
+          "end_line": 1339
+        },
+        {
+          "path": "run-empire-v2.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/run-empire-v2.js",
+          "start_line": 865,
+          "end_line": 1035
+        }
+      ]
+    },
+    {
+      "id": "E017",
+      "producer": "kraken",
+      "consumer": "ingress",
+      "interface": "OHLC callback and REST backfill",
+      "identity_scope": "same immutable runtime scope",
+      "units_time": "native interval/end; last-update time distinct from bar start",
+      "authority": "data input only",
+      "side_effects": "OHLC revisions close via observed boundary rather than local aggregate",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "brokers/KrakenIBrokerAdapter.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/brokers/KrakenIBrokerAdapter.js",
+          "start_line": 363,
+          "end_line": 435
+        },
+        {
+          "path": "kraken_adapter_simple.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/kraken_adapter_simple.js",
+          "start_line": 1245,
+          "end_line": 1295
+        },
+        {
+          "path": "run-empire-v2.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/run-empire-v2.js",
+          "start_line": 865,
+          "end_line": 1035
+        }
+      ]
+    },
+    {
+      "id": "E018",
+      "producer": "ingress",
+      "consumer": "candles",
+      "interface": "store/update and per-frame context",
+      "identity_scope": "symbol + timeframe plus incoming account/broker/epoch scope",
+      "units_time": "t/etime integer ms, OHLC prices, volume",
+      "authority": "processor validates and fences",
+      "side_effects": "new bar or revision replaces matching bar; no duplicate entry on same-bar update",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/CandleProcessor.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/CandleProcessor.js",
+          "start_line": 362,
+          "end_line": 580
+        },
+        {
+          "path": "core/CandleStore.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/CandleStore.js",
+          "start_line": 40,
+          "end_line": 101
+        }
+      ]
+    },
+    {
+      "id": "E019",
+      "producer": "candles",
+      "consumer": "indicators",
+      "interface": "context engines / native decision snapshot",
+      "identity_scope": "independent symbol/frame; closed bars <= decision end and identical scope",
+      "units_time": "ATR price; atrPercent percent; BB flat percent normalized downstream",
+      "authority": "indicator calculators have no order authority",
+      "side_effects": "update/replay indicator state and capture immutable MTF evidence",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/SymbolTradingContext.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/SymbolTradingContext.js",
+          "start_line": 83,
+          "end_line": 106
+        },
+        {
+          "path": "core/indicators/IndicatorEngine.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/indicators/IndicatorEngine.js",
+          "start_line": 211,
+          "end_line": 248
+        },
+        {
+          "path": "modules/MultiTimeframeAdapter.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/modules/MultiTimeframeAdapter.js",
+          "start_line": 270,
+          "end_line": 287
+        }
+      ]
+    },
+    {
+      "id": "E020",
+      "producer": "ingress",
+      "consumer": "loop",
+      "interface": "runTradingCycle and queued analysis",
+      "identity_scope": "symbol/frame decision input; broker/account/mode epoch",
+      "units_time": "closed-candle decision time; live price timestamps distinct",
+      "authority": "runner dispatches; per-symbol queue serializes",
+      "side_effects": "evaluate exit/entry once eligible",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "run-empire-v2.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/run-empire-v2.js",
+          "start_line": 968,
+          "end_line": 1035
+        },
+        {
+          "path": "core/TradingLoop.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TradingLoop.js",
+          "start_line": 977,
+          "end_line": 1104
+        }
+      ]
+    },
+    {
+      "id": "E021",
+      "producer": "loop",
+      "consumer": "orchestrator",
+      "interface": "evaluate scoped strategies",
+      "identity_scope": "symbol/frame captured context and configured strategy filters",
+      "units_time": "candidate confidence 0..1; public result percent",
+      "authority": "orchestrator selects; loop gates",
+      "side_effects": "rank candidates and retain rejection evidence",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/TradingLoop.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TradingLoop.js",
+          "start_line": 1250,
+          "end_line": 1385
+        },
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/StrategyOrchestrator.js",
+          "start_line": 2270,
+          "end_line": 2410
+        }
+      ]
+    },
+    {
+      "id": "E022",
+      "producer": "strategies",
+      "consumer": "orchestrator",
+      "interface": "evaluate result and exit contract hints",
+      "identity_scope": "strategy name, side, symbol/frame module instance",
+      "units_time": "confidence fraction; explicit stop/target geometry units",
+      "authority": "strategy owns entry/exit semantics",
+      "side_effects": "candidate signal, invalid/unavailable records",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/StrategyOrchestrator.js",
+          "start_line": 1540,
+          "end_line": 1630
+        },
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/StrategyOrchestrator.js",
+          "start_line": 2130,
+          "end_line": 2218
+        },
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/StrategyOrchestrator.js",
+          "start_line": 2337,
+          "end_line": 2410
+        }
+      ]
+    },
+    {
+      "id": "E023",
+      "producer": "indicators",
+      "consumer": "orchestrator",
+      "interface": "native MTF score and strategy inputs",
+      "identity_scope": "closed same-scope native histories; unavailable != agreement",
+      "units_time": "direction score, confidence fraction, etime fence",
+      "authority": "rank contribution only",
+      "side_effects": "confidence/ranking boosts; frozen confluence snapshot",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/StrategyOrchestrator.js",
+          "start_line": 975,
+          "end_line": 1025
+        },
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/StrategyOrchestrator.js",
+          "start_line": 1216,
+          "end_line": 1282
+        },
+        {
+          "path": "modules/MultiTimeframeAdapter.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/modules/MultiTimeframeAdapter.js",
+          "start_line": 270,
+          "end_line": 287
+        }
+      ]
+    },
+    {
+      "id": "E024",
+      "producer": "orchestrator",
+      "consumer": "loop",
+      "interface": "winner, confidence, sizing multiplier, exitContract",
+      "identity_scope": "winning strategy and direction; full candidate/rejection receipt",
+      "units_time": "public confidence 0..100; sizing multiplier dimensionless",
+      "authority": "one winning candidate sent to gates",
+      "side_effects": "main loop receives trade-owned plan",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/StrategyOrchestrator.js",
+          "start_line": 2823,
+          "end_line": 2884
+        },
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/StrategyOrchestrator.js",
+          "start_line": 2890,
+          "end_line": 3065
+        }
+      ]
+    },
+    {
+      "id": "E025",
+      "producer": "loop",
+      "consumer": "executor",
+      "interface": "executeTrade",
+      "identity_scope": "symbol/frame, decisionInput, traceId; TRAI decision argument null",
+      "units_time": "USD executionPrice; confidence percent/fraction normalized",
+      "authority": "executor rechecks gates and owns effects",
+      "side_effects": "reserve entry/exit and dispatch settlement",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/TradingLoop.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TradingLoop.js",
+          "start_line": 1907,
+          "end_line": 1918
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/OrderExecutor.js",
+          "start_line": 3023,
+          "end_line": 3206
+        }
+      ]
+    },
+    {
+      "id": "E026",
+      "producer": "executor",
+      "consumer": "state",
+      "interface": "same-asset guard and pending reservations",
+      "identity_scope": "asset across all strategies/directions/frames; trade/order/intent IDs",
+      "units_time": "capital USD, order quantity explicit unit",
+      "authority": "executor admission; StateManager atomic mutation",
+      "side_effects": "block asset already open; reserve capital and exit revisions",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/OrderExecutor.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/OrderExecutor.js",
+          "start_line": 1769,
+          "end_line": 1802
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/OrderExecutor.js",
+          "start_line": 3023,
+          "end_line": 3044
+        },
+        {
+          "path": "core/StateManager.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/StateManager.js",
+          "start_line": 3116,
+          "end_line": 3265
+        }
+      ]
+    },
+    {
+      "id": "E027",
+      "producer": "config",
+      "consumer": "executor",
+      "interface": "entry sizing policy",
+      "identity_scope": "base/max/absolute/aggregate caps and confluence",
+      "units_time": "fractions of equity vs available balance; shares/coin final quantity",
+      "authority": "configured caps constrain entry",
+      "side_effects": "current base .01; max .05 available; absolute .075; aggregate .25",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "config/settings.json",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/config/settings.json",
+          "start_line": 1589,
+          "end_line": 1599
+        },
+        {
+          "path": "config/settings.json",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/config/settings.json",
+          "start_line": 3156,
+          "end_line": 3167
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/OrderExecutor.js",
+          "start_line": 2578,
+          "end_line": 2640
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/OrderExecutor.js",
+          "start_line": 3287,
+          "end_line": 3321
+        }
+      ]
+    },
+    {
+      "id": "E028",
+      "producer": "executor",
+      "consumer": "policy",
+      "interface": "freeze exit policy at entry",
+      "identity_scope": "strategy identity, configuration receipt, direction, trade revision",
+      "units_time": "stop percent/ATR price; frozen quantities; nowMs",
+      "authority": "strategy contract -> policy builder",
+      "side_effects": "immutable policy hash and strategy-owned exits",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/OrderExecutor.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/OrderExecutor.js",
+          "start_line": 2578,
+          "end_line": 2598
+        },
+        {
+          "path": "core/PolicyBuilder.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/PolicyBuilder.js",
+          "start_line": 532,
+          "end_line": 567
+        }
+      ]
+    },
+    {
+      "id": "E029",
+      "producer": "state",
+      "consumer": "policy",
+      "interface": "trade snapshot for exit checks",
+      "identity_scope": "tradeId, own frame, frozen policy, pending intent, revision",
+      "units_time": "profit in percent; prices USD; holding ms/min explicit",
+      "authority": "planner proposes only; state settles",
+      "side_effects": "stop/max-hold/invalidation/profit/partial exit decision",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/ExitContractManager.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/ExitContractManager.js",
+          "start_line": 327,
+          "end_line": 426
+        },
+        {
+          "path": "core/ExitContractManager.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/ExitContractManager.js",
+          "start_line": 910,
+          "end_line": 1060
+        },
+        {
+          "path": "core/ProfitExitPlanner.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/ProfitExitPlanner.js",
+          "start_line": 314,
+          "end_line": 333
+        }
+      ]
+    },
+    {
+      "id": "E030",
+      "producer": "policy",
+      "consumer": "executor",
+      "interface": "exit plan / reserved intent",
+      "identity_scope": "one trade and intent/revision/tier identity",
+      "units_time": "fraction of remaining/original quantity tracked explicitly",
+      "authority": "executor converts proposal to execution request",
+      "side_effects": "submit once and mark only confirmed fill progress",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/ExitContractManager.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/ExitContractManager.js",
+          "start_line": 395,
+          "end_line": 426
+        },
+        {
+          "path": "core/StateManager.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/StateManager.js",
+          "start_line": 3116,
+          "end_line": 3265
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/OrderExecutor.js",
+          "start_line": 3708,
+          "end_line": 3910
+        }
+      ]
+    },
+    {
+      "id": "E031",
+      "producer": "executor",
+      "consumer": "simulation",
+      "interface": "paper/backtest execution route",
+      "identity_scope": "executionMode=paper/backtest; simulated marker",
+      "units_time": "configured slippage fraction and fee model",
+      "authority": "local simulator only",
+      "side_effects": "synthetic fill followed by common completion path",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/OrderExecutor.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/OrderExecutor.js",
+          "start_line": 3806,
+          "end_line": 3843
+        }
+      ]
+    },
+    {
+      "id": "E032",
+      "producer": "executor",
+      "consumer": "router",
+      "interface": "broker execution and durable intent",
+      "identity_scope": "clientOrderId,brokerId,accountId,symbol; no resubmit of unknown receipt",
+      "units_time": "quantity shares/coin; cumulative fill quantity/notional/fees",
+      "authority": "live route only",
+      "side_effects": "persist before submit; reconcile ambiguous responses",
+      "status": "conditional",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/OrderExecutor.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/OrderExecutor.js",
+          "start_line": 39,
+          "end_line": 111
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/OrderExecutor.js",
+          "start_line": 177,
+          "end_line": 286
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/OrderExecutor.js",
+          "start_line": 3839,
+          "end_line": 3843
+        }
+      ]
+    },
+    {
+      "id": "E033",
+      "producer": "router",
+      "consumer": "providers",
+      "interface": "adapter.placeBuyOrder/placeSellOrder",
+      "identity_scope": "explicit symbol owner and matching account identity",
+      "units_time": "order amount quantity, optional limit price",
+      "authority": "registered adapter submits broker order",
+      "side_effects": "unknown receipts preserved as unknown",
+      "status": "external_unverified",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/OrderRouter.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/OrderRouter.js",
+          "start_line": 150,
+          "end_line": 218
+        }
+      ]
+    },
+    {
+      "id": "E034",
+      "producer": "simulation",
+      "consumer": "state",
+      "interface": "common execution completion",
+      "identity_scope": "tradeId, scope, simulated route, exit fill identity",
+      "units_time": "quantity*price=notional; fees nonnegative; fill time",
+      "authority": "StateManager owns local ledger",
+      "side_effects": "open/reduce/close local positions and update realized capital",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/OrderExecutor.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/OrderExecutor.js",
+          "start_line": 3843,
+          "end_line": 3910
+        },
+        {
+          "path": "core/StateManager.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/StateManager.js",
+          "start_line": 1219,
+          "end_line": 1475
+        },
+        {
+          "path": "core/StateManager.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/StateManager.js",
+          "start_line": 3444,
+          "end_line": 3560
+        }
+      ]
+    },
+    {
+      "id": "E035",
+      "producer": "fees",
+      "consumer": "executor",
+      "interface": "fee estimate and fee receipt",
+      "identity_scope": "configured model, entry/exit side, confirmed/estimated label",
+      "units_time": "rate fraction * USD or max(shares*perShare,minFee)",
+      "authority": "fee calculator no broker authority",
+      "side_effects": "execution cost accounting with explicit provenance",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/FeeModel.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/FeeModel.js",
+          "start_line": 119,
+          "end_line": 170
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/OrderExecutor.js",
+          "start_line": 177,
+          "end_line": 286
+        }
+      ]
+    },
+    {
+      "id": "E036",
+      "producer": "executor",
+      "consumer": "journalbridge",
+      "interface": "completed entry/exit execution facts",
+      "identity_scope": "orderId,fillId,scopeKey,account and immutable trade facts",
+      "units_time": "gross/net USD, percent, holdTimeMs, partial/full flag",
+      "authority": "bridge is reporting writer",
+      "side_effects": "journal/replay rows or explicit visibility failures",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/TradeJournalBridge.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TradeJournalBridge.js",
+          "start_line": 701,
+          "end_line": 789
+        },
+        {
+          "path": "core/TradeJournalBridge.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TradeJournalBridge.js",
+          "start_line": 1009,
+          "end_line": 1093
+        }
+      ]
+    },
+    {
+      "id": "E037",
+      "producer": "journalbridge",
+      "consumer": "journal",
+      "interface": "recordEntryFill / recordExit",
+      "identity_scope": "per-account/broker/mode/class/symbol/frame ledger",
+      "units_time": "quantity/notional/fees validated; exit timestamp",
+      "authority": "append-only ledger writer",
+      "side_effects": "durable JSONL; reconstruct open/closed state",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/TradeJournalBridge.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TradeJournalBridge.js",
+          "start_line": 733,
+          "end_line": 789
+        },
+        {
+          "path": "core/TradeJournal.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TradeJournal.js",
+          "start_line": 649,
+          "end_line": 691
+        },
+        {
+          "path": "core/TradeJournal.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TradeJournal.js",
+          "start_line": 847,
+          "end_line": 903
+        },
+        {
+          "path": "core/TradeJournal.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TradeJournal.js",
+          "start_line": 1278,
+          "end_line": 1305
+        }
+      ]
+    },
+    {
+      "id": "E038",
+      "producer": "journalbridge",
+      "consumer": "replay",
+      "interface": "capture entry / final exit / post-exit candle",
+      "identity_scope": "orderId + scope; refuses absent entry capture",
+      "units_time": "native candle t/etime; exit timestamp ms",
+      "authority": "capture is evidence, not execution",
+      "side_effects": "atomic replay JSON and pending scoped capture",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/TradeReplayCapture.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TradeReplayCapture.js",
+          "start_line": 135,
+          "end_line": 156
+        },
+        {
+          "path": "core/TradeReplayCapture.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TradeReplayCapture.js",
+          "start_line": 217,
+          "end_line": 259
+        },
+        {
+          "path": "core/TradeReplayCapture.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TradeReplayCapture.js",
+          "start_line": 285,
+          "end_line": 345
+        }
+      ]
+    },
+    {
+      "id": "E039",
+      "producer": "executor",
+      "consumer": "performance",
+      "interface": "confirmed trade outcome",
+      "identity_scope": "own trade/broker/account, simulated vs live",
+      "units_time": "PnL USD distinct from percent",
+      "authority": "reporting only",
+      "side_effects": "drawdown/equity diagnostics and performance summaries",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/OrderExecutor.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/OrderExecutor.js",
+          "start_line": 5040,
+          "end_line": 5052
+        },
+        {
+          "path": "core/RiskManager.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/RiskManager.js",
+          "start_line": 23,
+          "end_line": 110
+        },
+        {
+          "path": "core/PnLTracker.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/PnLTracker.js",
+          "start_line": 20,
+          "end_line": 75
+        }
+      ]
+    },
+    {
+      "id": "E040",
+      "producer": "loop",
+      "consumer": "telemetry",
+      "interface": "decision and trace events",
+      "identity_scope": "traceId/signalId/symbol/frame; exact winner and rejected candidates",
+      "units_time": "event timestamps; configuration and price facts",
+      "authority": "observability only",
+      "side_effects": "console/WS traces and decision JSONL",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/TradingLoop.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TradingLoop.js",
+          "start_line": 1900,
+          "end_line": 1928
+        },
+        {
+          "path": "core/TraceSpine.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TraceSpine.js",
+          "start_line": 315,
+          "end_line": 325
+        },
+        {
+          "path": "core/DecisionLedgerLogger.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/DecisionLedgerLogger.js",
+          "start_line": 37,
+          "end_line": 134
+        }
+      ]
+    },
+    {
+      "id": "E041",
+      "producer": "session",
+      "consumer": "executor",
+      "interface": "flatten affected source trade",
+      "identity_scope": "tradeId and symbol; current price and source broker owner",
+      "units_time": "current executable price, fill quantity",
+      "authority": "router calls existing execution path",
+      "side_effects": "confirmed close or unresolved halt; no blind local clear",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "run-empire-v2.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/run-empire-v2.js",
+          "start_line": 1726,
+          "end_line": 1764
+        },
+        {
+          "path": "core/SessionRouter.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/SessionRouter.js",
+          "start_line": 415,
+          "end_line": 527
+        }
+      ]
+    },
+    {
+      "id": "E042",
+      "producer": "ttp",
+      "consumer": "state",
+      "interface": "cutoff quarantine and scoped halt",
+      "identity_scope": "affected stock symbols and broker verification integrity",
+      "units_time": "configured schedule minutes; broker snapshot observation time",
+      "authority": "enforcer halts entry and persists integrity state",
+      "side_effects": "quarantine on unavailable/failed reconciliation",
+      "status": "conditional",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/TtpCutoffEnforcer.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TtpCutoffEnforcer.js",
+          "start_line": 510,
+          "end_line": 640
+        },
+        {
+          "path": "core/TtpCutoffEnforcer.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TtpCutoffEnforcer.js",
+          "start_line": 782,
+          "end_line": 845
+        }
+      ]
+    },
+    {
+      "id": "E043",
+      "producer": "indicators",
+      "consumer": "features",
+      "interface": "normalized feature vector input",
+      "identity_scope": "same symbol/frame immutable scope and entry features",
+      "units_time": "nine bounded features; unknown inputs marked unavailable",
+      "authority": "extractor has no order authority",
+      "side_effects": "finite feature vector or named refusal",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/FeatureExtractor.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/FeatureExtractor.js",
+          "start_line": 67,
+          "end_line": 159
+        },
+        {
+          "path": "core/EnhancedPatternRecognition.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/EnhancedPatternRecognition.js",
+          "start_line": 407,
+          "end_line": 455
+        }
+      ]
+    },
+    {
+      "id": "E044",
+      "producer": "features",
+      "consumer": "banks",
+      "interface": "getConfidence / recordObservation / recordPattern",
+      "identity_scope": "executionMode:broker:account:class:symbol:frame key",
+      "units_time": "confidence 0..1; outcome metadata and recent sample windows",
+      "authority": "memory owns learned bank reads/writes",
+      "side_effects": "exact/DTW match and promotion/quarantine statistics",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/UnifiedPatternMemory.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/UnifiedPatternMemory.js",
+          "start_line": 283,
+          "end_line": 460
+        },
+        {
+          "path": "core/EnhancedPatternRecognition.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/EnhancedPatternRecognition.js",
+          "start_line": 594,
+          "end_line": 620
+        }
+      ]
+    },
+    {
+      "id": "E045",
+      "producer": "executor",
+      "consumer": "features",
+      "interface": "closed trade feature outcome",
+      "identity_scope": "entry-captured vector and immutable completed-trade scope",
+      "units_time": "pnl supplied percent-form on compatibility path; hold ms",
+      "authority": "outcome recorder, not execution admission",
+      "side_effects": "record learning or named rejection",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/OrderExecutor.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/OrderExecutor.js",
+          "start_line": 2077,
+          "end_line": 2130
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/OrderExecutor.js",
+          "start_line": 5030,
+          "end_line": 5038
+        },
+        {
+          "path": "core/EnhancedPatternRecognition.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/EnhancedPatternRecognition.js",
+          "start_line": 683,
+          "end_line": 686
+        }
+      ]
+    },
+    {
+      "id": "E046",
+      "producer": "banks",
+      "consumer": "backtestrunner",
+      "interface": "learned bank available to production pattern checker",
+      "identity_scope": "backtest bank per ticker in reused dataDir; same backtest account/frame",
+      "units_time": "learned confidence fraction; writes-disabled does not imply reads-disabled",
+      "authority": "constructor always loads existing bank",
+      "side_effects": "historical run may consume prior harvested learning",
+      "status": "conditional",
+      "evidence_level": "static_source_and_isolated_component",
+      "anchors": [
+        {
+          "path": "core/UnifiedPatternMemory.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/UnifiedPatternMemory.js",
+          "start_line": 176,
+          "end_line": 250
+        },
+        {
+          "path": "core/UnifiedPatternMemory.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/UnifiedPatternMemory.js",
+          "start_line": 724,
+          "end_line": 801
+        },
+        {
+          "path": "tools/single-backtest.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/tools/single-backtest.js",
+          "start_line": 111,
+          "end_line": 131
+        }
+      ]
+    },
+    {
+      "id": "E047",
+      "producer": "config",
+      "consumer": "pid",
+      "interface": "pid.enabled configuration only",
+      "identity_scope": "controller singleton API has no discovered consumer",
+      "units_time": "trade-count warmup and dimensionless outputs",
+      "authority": "no connected update/consumer authority",
+      "side_effects": "configured feature remains unexercised on traced path",
+      "status": "inactive_unwired",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "config/settings.json",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/config/settings.json",
+          "start_line": 1666,
+          "end_line": 1695
+        },
+        {
+          "path": "core/PIDController.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/PIDController.js",
+          "start_line": 193,
+          "end_line": 260
+        },
+        {
+          "path": "core/PIDController.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/PIDController.js",
+          "start_line": 291,
+          "end_line": 378
+        }
+      ]
+    },
+    {
+      "id": "E048",
+      "producer": "bot",
+      "consumer": "dynamic",
+      "interface": "dynamicPositionSizer = null",
+      "identity_scope": "runner-owned handle",
+      "units_time": "no calculation",
+      "authority": "no runtime sizing authority",
+      "side_effects": "executor uses separate inlined sizing path",
+      "status": "inactive_unwired",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "run-empire-v2.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/run-empire-v2.js",
+          "start_line": 1068,
+          "end_line": 1081
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/OrderExecutor.js",
+          "start_line": 3287,
+          "end_line": 3321
+        }
+      ]
+    },
+    {
+      "id": "E049",
+      "producer": "executor",
+      "consumer": "patternexit",
+      "interface": "startTracking / stopTracking only",
+      "identity_scope": "single tracker; lacks trade-scoped evaluate caller",
+      "units_time": "entry confidence fraction, price and final outcome",
+      "authority": "tracking/shadow object only",
+      "side_effects": "activePosition replaced/cleared; no exit evaluation connected",
+      "status": "tracking_only",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/OrderExecutor.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/OrderExecutor.js",
+          "start_line": 4267,
+          "end_line": 4277
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/OrderExecutor.js",
+          "start_line": 5225,
+          "end_line": 5230
+        },
+        {
+          "path": "core/PatternBasedExitModel.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/PatternBasedExitModel.js",
+          "start_line": 42,
+          "end_line": 83
+        },
+        {
+          "path": "core/PatternBasedExitModel.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/PatternBasedExitModel.js",
+          "start_line": 492,
+          "end_line": 500
+        }
+      ]
+    },
+    {
+      "id": "E050",
+      "producer": "loop",
+      "consumer": "trai",
+      "interface": "async processDecision",
+      "identity_scope": "scoped original signal and market context",
+      "units_time": "confidence percent normalized in advisor; timestamp wall clock",
+      "authority": "advisory asynchronous consumer; main execute receives null TRAI",
+      "side_effects": "stores last opinion and broadcasts; cannot veto main entry",
+      "status": "conditional",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/TradingLoop.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TradingLoop.js",
+          "start_line": 2157,
+          "end_line": 2169
+        },
+        {
+          "path": "core/TradingLoop.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TradingLoop.js",
+          "start_line": 1907,
+          "end_line": 1918
+        },
+        {
+          "path": "core/TRAIDecisionModule.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TRAIDecisionModule.js",
+          "start_line": 186,
+          "end_line": 358
+        }
+      ]
+    },
+    {
+      "id": "E051",
+      "producer": "brain",
+      "consumer": "trai",
+      "interface": "pattern pack and semantic/static context",
+      "identity_scope": "TRAI-specific configured paths; not same as five bank filenames",
+      "units_time": "matching confidence multipliers; text retrieval",
+      "authority": "advisory context only",
+      "side_effects": "pattern-pack file reads; optional journal/memory context",
+      "status": "conditional",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/TRAIPatternIntegration.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TRAIPatternIntegration.js",
+          "start_line": 23,
+          "end_line": 147
+        },
+        {
+          "path": "core/trai_core.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/trai_core.js",
+          "start_line": 65,
+          "end_line": 181
+        }
+      ]
+    },
+    {
+      "id": "E052",
+      "producer": "trai",
+      "consumer": "llm",
+      "interface": "processQuery / generateResponse",
+      "identity_scope": "configured provider/model and requested prompt/context",
+      "units_time": "tokens,timeout ms,temperature",
+      "authority": "LLM client makes external call; no direct broker action",
+      "side_effects": "external request and narrative response",
+      "status": "conditional",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/trai_core.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/trai_core.js",
+          "start_line": 265,
+          "end_line": 325
+        },
+        {
+          "path": "core/trai_core.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/trai_core.js",
+          "start_line": 433,
+          "end_line": 494
+        },
+        {
+          "path": "core/persistent_llm_client.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/persistent_llm_client.js",
+          "start_line": 187,
+          "end_line": 239
+        }
+      ]
+    },
+    {
+      "id": "E053",
+      "producer": "trai",
+      "consumer": "readtools",
+      "interface": "runReadOnlyTool method exists",
+      "identity_scope": "explicit method name and args; repo/log root policy",
+      "units_time": "bounded text reads",
+      "authority": "callable read-only API, no found model dispatch loop",
+      "side_effects": "no dynamic tool call observed; inactive method wiring",
+      "status": "inactive_unwired",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/trai_core.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/trai_core.js",
+          "start_line": 873,
+          "end_line": 886
+        },
+        {
+          "path": "trai_brain/read_only_tools.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/trai_brain/read_only_tools.js",
+          "start_line": 1,
+          "end_line": 127
+        }
+      ]
+    },
+    {
+      "id": "E054",
+      "producer": "backtestentry",
+      "consumer": "config",
+      "interface": "BACKTEST_RUN_DESCRIPTOR_PATH",
+      "identity_scope": "explicit broker/class/symbol/frame,fee/tuning profile,paths",
+      "units_time": "freshStart boolean, service booleans, typed overrides",
+      "authority": "resolver validates; worker receives minimal env",
+      "side_effects": "worker snapshot selected before runner modules import",
+      "status": "conditional",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "tools/single-backtest.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/tools/single-backtest.js",
+          "start_line": 100,
+          "end_line": 163
+        },
+        {
+          "path": "foundation/ConfigLoader.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/foundation/ConfigLoader.js",
+          "start_line": 772,
+          "end_line": 1012
+        }
+      ]
+    },
+    {
+      "id": "E055",
+      "producer": "bot",
+      "consumer": "backtestrunner",
+      "interface": "loadHistoricalDataAndBacktest context",
+      "identity_scope": "same runner symbol/frame and production callbacks",
+      "units_time": "JSON native OHLC input; t converted ms",
+      "authority": "backtest mode delegates replay",
+      "side_effects": "finite file iteration then terminal settlement/report",
+      "status": "conditional",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "run-empire-v2.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/run-empire-v2.js",
+          "start_line": 3633,
+          "end_line": 3661
+        },
+        {
+          "path": "core/BacktestRunner.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/BacktestRunner.js",
+          "start_line": 152,
+          "end_line": 270
+        }
+      ]
+    },
+    {
+      "id": "E056",
+      "producer": "backtestrunner",
+      "consumer": "ingress",
+      "interface": "handleMarketData + runTradingCycle",
+      "identity_scope": "synthetic account=backtest and descriptor identity",
+      "units_time": "native frame seconds packet derived from ms input",
+      "authority": "same callback boundary as runtime",
+      "side_effects": "run production ingestion and strategy code if acceptedAsNew",
+      "status": "conditional",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/BacktestRunner.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/BacktestRunner.js",
+          "start_line": 191,
+          "end_line": 253
+        }
+      ]
+    },
+    {
+      "id": "E057",
+      "producer": "executor",
+      "consumer": "recorder",
+      "interface": "record executed closed trade",
+      "identity_scope": "full immutable scope required",
+      "units_time": "net USD and fee USD; win rate percent",
+      "authority": "recorder derives research metrics",
+      "side_effects": "trade rows, balance, drawdown and CSV",
+      "status": "conditional",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/BacktestRecorder.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/BacktestRecorder.js",
+          "start_line": 170,
+          "end_line": 250
+        },
+        {
+          "path": "core/BacktestRecorder.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/BacktestRecorder.js",
+          "start_line": 568,
+          "end_line": 683
+        }
+      ]
+    },
+    {
+      "id": "E058",
+      "producer": "backtestrunner",
+      "consumer": "state",
+      "interface": "terminal closePosition bypass",
+      "identity_scope": "one active tradeId at final candle",
+      "units_time": "final close price; direct local state close",
+      "authority": "backtest runner directly closes state",
+      "side_effects": "windowEndPositions row; no BacktestRecorder recordTrade in this path",
+      "status": "conditional",
+      "evidence_level": "static_source_and_isolated_component",
+      "anchors": [
+        {
+          "path": "core/BacktestRunner.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/BacktestRunner.js",
+          "start_line": 273,
+          "end_line": 345
+        }
+      ]
+    },
+    {
+      "id": "E059",
+      "producer": "recorder",
+      "consumer": "backtestrunner",
+      "interface": "trades array -> final headline report",
+      "identity_scope": "recorded closed-trade rows only",
+      "units_time": "sum netPnlDollars; startingBalance + sum",
+      "authority": "report generator trusts recorder entries",
+      "side_effects": "terminal direct closes excluded from headline metrics despite success",
+      "status": "conditional",
+      "evidence_level": "static_source_and_isolated_component",
+      "anchors": [
+        {
+          "path": "core/BacktestRunner.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/BacktestRunner.js",
+          "start_line": 354,
+          "end_line": 379
+        },
+        {
+          "path": "core/BacktestRunner.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/BacktestRunner.js",
+          "start_line": 445,
+          "end_line": 488
+        }
+      ]
+    },
+    {
+      "id": "E060",
+      "producer": "oldbacktest",
+      "consumer": "recorder",
+      "interface": "no canonical connection established",
+      "identity_scope": "standalone API owns its own engine and results",
+      "units_time": "separate input/trading formulas",
+      "authority": "not current production authority",
+      "side_effects": "alternate server would need separate validation",
+      "status": "inactive_not_launched",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "backtest/backtest-api.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/backtest/backtest-api.js",
+          "start_line": 28,
+          "end_line": 95
+        },
+        {
+          "path": "backtest/backtest-api.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/backtest/backtest-api.js",
+          "start_line": 160,
+          "end_line": 236
+        }
+      ]
+    },
+    {
+      "id": "E061",
+      "producer": "pine",
+      "consumer": "strategies",
+      "interface": "generated evaluate interface; no active registration found",
+      "identity_scope": "Pine host context and bridge state; native module separate",
+      "units_time": "Pine series/candle semantics; bridge confidence defaults",
+      "authority": "optional import/parity tools only",
+      "side_effects": "no active engine call established; unsupported runtime features refused",
+      "status": "conditional",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "pine-transpiler/modules/SmartMoneySweep-v4.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/pine-transpiler/modules/SmartMoneySweep-v4.js",
+          "start_line": 716,
+          "end_line": 730
+        },
+        {
+          "path": "pine-transpiler/core/PineRuntime.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/pine-transpiler/core/PineRuntime.js",
+          "start_line": 205,
+          "end_line": 249
+        },
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/StrategyOrchestrator.js",
+          "start_line": 1540,
+          "end_line": 1630
+        }
+      ]
+    },
+    {
+      "id": "E062",
+      "producer": "browser",
+      "consumer": "auth",
+      "interface": "login and one-use WS ticket",
+      "identity_scope": "shared dashboard secret -> HTTP-only session cookie -> ticket",
+      "units_time": "TTL ms; one-use ticket",
+      "authority": "relay session authority",
+      "side_effects": "authenticate browser socket; missing/invalid credential fails closed",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "ogzprime-ssl-server.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/ogzprime-ssl-server.js",
+          "start_line": 214,
+          "end_line": 253
+        },
+        {
+          "path": "server/dashboard-session-auth.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/server/dashboard-session-auth.js",
+          "start_line": 45,
+          "end_line": 104
+        },
+        {
+          "path": "public/js/websocket.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/js/websocket.js",
+          "start_line": 228,
+          "end_line": 267
+        }
+      ]
+    },
+    {
+      "id": "E063",
+      "producer": "auth",
+      "consumer": "relay",
+      "interface": "validate WS authentication",
+      "identity_scope": "cookie/origin/ticket for dashboard; raw token marks bot capability",
+      "units_time": "ticket TTL and auth timeout",
+      "authority": "server controls connection identity",
+      "side_effects": "disconnect unauthenticated sockets",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "ogzprime-ssl-server.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/ogzprime-ssl-server.js",
+          "start_line": 1885,
+          "end_line": 1964
+        }
+      ]
+    },
+    {
+      "id": "E064",
+      "producer": "browser",
+      "consumer": "relay",
+      "interface": "save_settings and update_trade_stop",
+      "identity_scope": "requestId,ownerId,expectedRevision/hash or tradeId/scopeKey",
+      "units_time": "typed setting units; stop price",
+      "authority": "browser submits only",
+      "side_effects": "relay selects exact authenticated bot owner",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "public/js/panels/configuration-settings.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/js/panels/configuration-settings.js",
+          "start_line": 500,
+          "end_line": 550
+        },
+        {
+          "path": "ogzprime-ssl-server.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/ogzprime-ssl-server.js",
+          "start_line": 2101,
+          "end_line": 2164
+        }
+      ]
+    },
+    {
+      "id": "E065",
+      "producer": "relay",
+      "consumer": "botws",
+      "interface": "forward settings/stop/chat/journal requests",
+      "identity_scope": "relay-owned bot connection identity",
+      "units_time": "JSON frames, no trade-size transformation",
+      "authority": "relay forwards whitelisted message types",
+      "side_effects": "bot receives selected requests; command pause/resume type has no relay branch",
+      "status": "active_source_path",
+      "evidence_level": "static_source_and_isolated_component",
+      "anchors": [
+        {
+          "path": "ogzprime-ssl-server.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/ogzprime-ssl-server.js",
+          "start_line": 2009,
+          "end_line": 2184
+        },
+        {
+          "path": "core/WebSocketManager.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/WebSocketManager.js",
+          "start_line": 289,
+          "end_line": 368
+        }
+      ]
+    },
+    {
+      "id": "E066",
+      "producer": "browser",
+      "consumer": "botws",
+      "interface": "pause/resume command intended connection",
+      "identity_scope": "type=command,command=pause_trading or resume_trading",
+      "units_time": "no price/quantity",
+      "authority": "bot handlers exist but relay drops this message type",
+      "side_effects": "UI says sent; no forwarded control or acknowledgement in fixture",
+      "status": "broken_connection",
+      "evidence_level": "static_source_and_isolated_component",
+      "anchors": [
+        {
+          "path": "public/js/command-palette.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/js/command-palette.js",
+          "start_line": 410,
+          "end_line": 470
+        },
+        {
+          "path": "ogzprime-ssl-server.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/ogzprime-ssl-server.js",
+          "start_line": 1885,
+          "end_line": 2225
+        },
+        {
+          "path": "core/WebSocketManager.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/WebSocketManager.js",
+          "start_line": 327,
+          "end_line": 368
+        }
+      ]
+    },
+    {
+      "id": "E067",
+      "producer": "botws",
+      "consumer": "config",
+      "interface": "saveSettings",
+      "identity_scope": "bot role; owner requestId; prior revision/hash",
+      "units_time": "typed fields, per-field effect timing",
+      "authority": "bot is sole settings writer",
+      "side_effects": "validate entire candidate; atomic disk write then publish new snapshot",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/WebSocketManager.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/WebSocketManager.js",
+          "start_line": 124,
+          "end_line": 164
+        },
+        {
+          "path": "foundation/ConfigLoader.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/foundation/ConfigLoader.js",
+          "start_line": 4222,
+          "end_line": 4402
+        }
+      ]
+    },
+    {
+      "id": "E068",
+      "producer": "config",
+      "consumer": "browser",
+      "interface": "settings_result receipt via bot/relay",
+      "identity_scope": "same owner+request and newer revision/hash",
+      "units_time": "saved/applied booleans and value equality",
+      "authority": "browser confirms only matching receipt",
+      "side_effects": "drafts preserved on timeout/conflict; no blind retry",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "ogzprime-ssl-server.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/ogzprime-ssl-server.js",
+          "start_line": 2125,
+          "end_line": 2148
+        },
+        {
+          "path": "public/js/panels/configuration-settings.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/js/panels/configuration-settings.js",
+          "start_line": 436,
+          "end_line": 469
+        }
+      ]
+    },
+    {
+      "id": "E069",
+      "producer": "state",
+      "consumer": "relay",
+      "interface": "state_update via bot socket",
+      "identity_scope": "runtimeScope,position trade identities; relay stamps owner",
+      "units_time": "equity/PnL USD; prices missing => unavailable; ms timestamp",
+      "authority": "state owns account truth",
+      "side_effects": "cache/fanout current state, never substitutes display price as account truth",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/StateManager.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/StateManager.js",
+          "start_line": 4964,
+          "end_line": 5062
+        },
+        {
+          "path": "ogzprime-ssl-server.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/ogzprime-ssl-server.js",
+          "start_line": 2186,
+          "end_line": 2214
+        }
+      ]
+    },
+    {
+      "id": "E070",
+      "producer": "relay",
+      "consumer": "browser",
+      "interface": "socket snapshots/events",
+      "identity_scope": "authenticated dashboard; immutable row scope plus owner",
+      "units_time": "JSON timestamps; stale/absent evidence distinct",
+      "authority": "display only",
+      "side_effects": "render account, trades, journal, gate and thinking panels",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "public/unified-dashboard-v2.html",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/unified-dashboard-v2.html",
+          "start_line": 1114,
+          "end_line": 1147
+        },
+        {
+          "path": "public/js/panels/live-report.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/js/panels/live-report.js",
+          "start_line": 929,
+          "end_line": 1000
+        },
+        {
+          "path": "ogzprime-ssl-server.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/ogzprime-ssl-server.js",
+          "start_line": 2186,
+          "end_line": 2214
+        }
+      ]
+    },
+    {
+      "id": "E071",
+      "producer": "journalbridge",
+      "consumer": "browser",
+      "interface": "journal_snapshot / replay responses through relay",
+      "identity_scope": "active-account report across persisted scoped fills; replay orderId+scope",
+      "units_time": "realized USD; event and replay timestamps",
+      "authority": "report-only projection",
+      "side_effects": "closed trades and replay evidence rendered",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/TradeJournalBridge.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TradeJournalBridge.js",
+          "start_line": 1548,
+          "end_line": 1558
+        },
+        {
+          "path": "core/TradeJournalBridge.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/TradeJournalBridge.js",
+          "start_line": 1627,
+          "end_line": 1660
+        },
+        {
+          "path": "public/js/panels/live-report.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/js/panels/live-report.js",
+          "start_line": 965,
+          "end_line": 1000
+        }
+      ]
+    },
+    {
+      "id": "E072",
+      "producer": "displayfeeds",
+      "consumer": "browser",
+      "interface": "relay display prices/history/depth",
+      "identity_scope": "selected display asset/frame, provider scope",
+      "units_time": "native OHLC, USD depth/notional; display clock",
+      "authority": "market display has no execution authority",
+      "side_effects": "charts can update independently while bot absent",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "server/stock-data-adapter.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/server/stock-data-adapter.js",
+          "start_line": 62,
+          "end_line": 115
+        },
+        {
+          "path": "core/CryptoMarketFeed.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/CryptoMarketFeed.js",
+          "start_line": 253,
+          "end_line": 284
+        },
+        {
+          "path": "ogzprime-ssl-server.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/ogzprime-ssl-server.js",
+          "start_line": 2254,
+          "end_line": 2305
+        }
+      ]
+    },
+    {
+      "id": "E073",
+      "producer": "relay",
+      "consumer": "webtrai",
+      "interface": "HTTP analyze/search/events/whales",
+      "identity_scope": "request symbol/prompt; route does not require dashboard session",
+      "units_time": "maxTokens/request timeout/cache TTL",
+      "authority": "relay may spend provider quota",
+      "side_effects": "external request even for unauthenticated HTTP caller if route reachable",
+      "status": "conditional",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "ogzprime-ssl-server.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/ogzprime-ssl-server.js",
+          "start_line": 505,
+          "end_line": 688
+        },
+        {
+          "path": "ogzprime-ssl-server.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/ogzprime-ssl-server.js",
+          "start_line": 825,
+          "end_line": 870
+        },
+        {
+          "path": "ogzprime-ssl-server.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/ogzprime-ssl-server.js",
+          "start_line": 1157,
+          "end_line": 1201
+        }
+      ]
+    },
+    {
+      "id": "E074",
+      "producer": "webtrai",
+      "consumer": "llm",
+      "interface": "news extraction and answer generation",
+      "identity_scope": "configured news/provider clients; user symbol/prompt",
+      "units_time": "tokens, cache TTL; not trading-clock authority",
+      "authority": "HTTP route requests providers",
+      "side_effects": "advisory JSON/text; no mapped path into trade admission",
+      "status": "conditional",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "ogzprime-ssl-server.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/ogzprime-ssl-server.js",
+          "start_line": 505,
+          "end_line": 616
+        },
+        {
+          "path": "ogzprime-ssl-server.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/ogzprime-ssl-server.js",
+          "start_line": 1159,
+          "end_line": 1196
+        }
+      ]
+    },
+    {
+      "id": "E075",
+      "producer": "browser",
+      "consumer": "csv",
+      "interface": "open Command Center/import CSV",
+      "identity_scope": "browser local file and localStorage run key",
+      "units_time": "header-dependent import; arbitrary OHLCV not executed",
+      "authority": "browser computes import summaries",
+      "side_effects": "generic OHLCV rows become zero-PnL long trade rows in fixture",
+      "status": "active_source_path",
+      "evidence_level": "static_source_and_isolated_component",
+      "anchors": [
+        {
+          "path": "public/js/command-palette.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/js/command-palette.js",
+          "start_line": 590,
+          "end_line": 607
+        },
+        {
+          "path": "public/command-center.html",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/command-center.html",
+          "start_line": 167,
+          "end_line": 198
+        },
+        {
+          "path": "public/command-center.html",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/command-center.html",
+          "start_line": 324,
+          "end_line": 390
+        },
+        {
+          "path": "public/command-center.html",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/command-center.html",
+          "start_line": 635,
+          "end_line": 678
+        }
+      ]
+    },
+    {
+      "id": "E076",
+      "producer": "pricing",
+      "consumer": "checkout",
+      "interface": "POST create-checkout-session",
+      "identity_scope": "tier or raw priceId; no authenticated customer identity required by handler",
+      "units_time": "trial period days; Stripe prices external",
+      "authority": "checkout creates session",
+      "side_effects": "starter tier lacks current map; core/pro configured",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "public/pricing.html",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/pricing.html",
+          "start_line": 150,
+          "end_line": 181
+        },
+        {
+          "path": "public/stripe-checkout.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/stripe-checkout.js",
+          "start_line": 72,
+          "end_line": 100
+        },
+        {
+          "path": "config/settings.json",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/config/settings.json",
+          "start_line": 3877,
+          "end_line": 3885
+        }
+      ]
+    },
+    {
+      "id": "E077",
+      "producer": "checkout",
+      "consumer": "stripe",
+      "interface": "checkout.sessions.create/retrieve",
+      "identity_scope": "price ID and session_id; payment identity external",
+      "units_time": "trial7 days configured; currency/price external",
+      "authority": "Stripe performs payment/subscription",
+      "side_effects": "redirect URL/status; no inspected automatic license provisioner",
+      "status": "external_unverified",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "public/stripe-checkout.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/stripe-checkout.js",
+          "start_line": 72,
+          "end_line": 123
+        }
+      ]
+    },
+    {
+      "id": "E078",
+      "producer": "stripe",
+      "consumer": "success",
+      "interface": "success URL navigation",
+      "identity_scope": "static success page has no session validation request",
+      "units_time": "no freshness/settlement check",
+      "authority": "page has no entitlement authority",
+      "side_effects": "claims active account/email without checking payment state",
+      "status": "conditional",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "public/stripe-checkout.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/stripe-checkout.js",
+          "start_line": 90,
+          "end_line": 99
+        },
+        {
+          "path": "public/success.html",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/success.html",
+          "start_line": 1,
+          "end_line": 30
+        }
+      ]
+    },
+    {
+      "id": "E079",
+      "producer": "config",
+      "consumer": "tiers",
+      "interface": "local misc.botTier / featureCatalog / tierPolicy",
+      "identity_scope": "local process settings, no mapped customer entitlement",
+      "units_time": "feature booleans and tier multipliers",
+      "authority": "ConfigLoader controls feature policy",
+      "side_effects": "features enabled independent of inspected checkout status",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/FeatureFlagManager.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/FeatureFlagManager.js",
+          "start_line": 59,
+          "end_line": 161
+        },
+        {
+          "path": "TierFeatureFlags.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/TierFeatureFlags.js",
+          "start_line": 16,
+          "end_line": 108
+        }
+      ]
+    },
+    {
+      "id": "E080",
+      "producer": "relay",
+      "consumer": "success",
+      "interface": "express static public files",
+      "identity_scope": "direct filename URL including legacy pages",
+      "units_time": "HTTP browser state only",
+      "authority": "server makes files reachable; proxy exposure unverified",
+      "side_effects": "legacy stop/close/download claims execute local DOM changes only",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "ogzprime-ssl-server.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/ogzprime-ssl-server.js",
+          "start_line": 317,
+          "end_line": 324
+        },
+        {
+          "path": "public/customer-control-panel.html",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/customer-control-panel.html",
+          "start_line": 609,
+          "end_line": 659
+        },
+        {
+          "path": "public/distribution-portal.html",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/distribution-portal.html",
+          "start_line": 793,
+          "end_line": 832
+        }
+      ]
+    },
+    {
+      "id": "E081",
+      "producer": "executor",
+      "consumer": "proof",
+      "interface": "TradingProofLogger.trade",
+      "identity_scope": "tradeId/orderId,partial flag,price,PnL and fees",
+      "units_time": "USD and percent fields explicit",
+      "authority": "optional public writer; mode gates",
+      "side_effects": "private proof log in nonbacktest; public publish only configured enabled",
+      "status": "conditional",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "core/OrderExecutor.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/OrderExecutor.js",
+          "start_line": 4986,
+          "end_line": 5016
+        },
+        {
+          "path": "ogz-meta/claudito-logger.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/ogz-meta/claudito-logger.js",
+          "start_line": 599,
+          "end_line": 646
+        }
+      ]
+    },
+    {
+      "id": "E082",
+      "producer": "proof",
+      "consumer": "browser",
+      "interface": "public proof JSON rendering",
+      "identity_scope": "published accounts and gate files; raw data not inspected",
+      "units_time": "display verification timestamp may use relay health time",
+      "authority": "read-only public projection",
+      "side_effects": "no runtime/account truth established by page text",
+      "status": "conditional",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "public/proof/index.html",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/proof/index.html",
+          "start_line": 179,
+          "end_line": 218
+        },
+        {
+          "path": "public/proof/track-record/app.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/public/proof/track-record/app.js",
+          "start_line": 1,
+          "end_line": 50
+        }
+      ]
+    },
+    {
+      "id": "E083",
+      "producer": "supervisor",
+      "consumer": "relay",
+      "interface": "health poll / PM2 restart",
+      "identity_scope": "exact relay process selector and configured health URL",
+      "units_time": "poll/timeout/cooldown ms",
+      "authority": "supervisor can restart relay",
+      "side_effects": "monitor and conditional restart, not bot liquidation",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "scripts/supervisor-daemon.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/scripts/supervisor-daemon.js",
+          "start_line": 120,
+          "end_line": 183
+        },
+        {
+          "path": "core/Supervisor.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/core/Supervisor.js",
+          "start_line": 651,
+          "end_line": 734
+        }
+      ]
+    },
+    {
+      "id": "E084",
+      "producer": "supervisor",
+      "consumer": "browser",
+      "interface": "stopped-bot notice and acknowledgment",
+      "identity_scope": "durable advisory request UUID, PM2 process identity",
+      "units_time": "observed wall-clock timestamps; notice polling",
+      "authority": "notice authority only",
+      "side_effects": "dashboard/telegram/ntfy notices; acknowledgment does not start or flatten bot",
+      "status": "active_source_path",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "scripts/supervisor-daemon.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/scripts/supervisor-daemon.js",
+          "start_line": 395,
+          "end_line": 448
+        },
+        {
+          "path": "scripts/supervisor-daemon.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/scripts/supervisor-daemon.js",
+          "start_line": 451,
+          "end_line": 500
+        }
+      ]
+    },
+    {
+      "id": "E085",
+      "producer": "bot",
+      "consumer": "supervisor",
+      "interface": "process crash observation boundary",
+      "identity_scope": "dead/missing bot observed by PM2 query",
+      "units_time": "poll interval; intentional stop vs crash not equivalent",
+      "authority": "survivor has no broker credentials/liquidation path in traced implementation",
+      "side_effects": "notice; PM2 autorestart separately may start new bot; no crash flatten guarantee",
+      "status": "broken_requirement",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "run-empire-v2.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/run-empire-v2.js",
+          "start_line": 3868,
+          "end_line": 4022
+        },
+        {
+          "path": "scripts/supervisor-daemon.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/scripts/supervisor-daemon.js",
+          "start_line": 186,
+          "end_line": 249
+        },
+        {
+          "path": "scripts/supervisor-daemon.js",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/scripts/supervisor-daemon.js",
+          "start_line": 423,
+          "end_line": 437
+        }
+      ]
+    },
+    {
+      "id": "E086",
+      "producer": "deployment",
+      "consumer": "launcher",
+      "interface": "container/package launch surfaces",
+      "identity_scope": "Docker CMD absent file versus package start-ogzprime.sh",
+      "units_time": "container health port3000 vs configured relay local3010",
+      "authority": "build tooling selects entrypoint",
+      "side_effects": "Docker standalone image cannot execute missing script; package helper uses canonical launcher",
+      "status": "conditional",
+      "evidence_level": "static_source",
+      "anchors": [
+        {
+          "path": "Dockerfile",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/Dockerfile",
+          "start_line": 49,
+          "end_line": 62
+        },
+        {
+          "path": "deploy/create-package.sh",
+          "absolute_path": "/opt/ogzprime/OGZPMLV2/deploy/create-package.sh",
+          "start_line": 45,
+          "end_line": 68
+        }
+      ]
+    }
+  ]
+}

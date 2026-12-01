@@ -1,0 +1,51 @@
+flowchart LR
+  config["ConfigLoader and two canonical JSON sources"]
+  bot["Trading runner and singleton owner"]
+  ingress["CandleProcessor and closed-bar boundary"]
+  indicators["IndicatorEngine and native MTF adapter"]
+  loop["TradingLoop"]
+  strategies["Native strategy modules"]
+  executor["OrderExecutor"]
+  state["StateManager"]
+  features["FeatureExtractor and EnhancedPatternRecognition"]
+  banks["UnifiedPatternMemory and five bank categories"]
+  pid["PIDController"]
+  dynamic["DynamicPositionSizer"]
+  patternexit["PatternBasedExitModel"]
+  trai["TRAIDecisionModule and TRAI core"]
+  brain["TRAI pattern pack, semantic memory and static brain"]
+  readtools["TRAI read-only toolbox"]
+  llm["PersistentLLMClient and external LLM/search providers"]
+  backtestentry["CLI and typed backtest run descriptor"]
+  backtestrunner["BacktestRunner"]
+  recorder["BacktestRecorder and report artifacts"]
+  oldbacktest["Standalone backtest API / other engines"]
+  pine["Pine importer, runtime, strategy bridge and parity tools"]
+  indicators -->|"E043 normalized feature vector input"| features
+  features -->|"E044 getConfidence / recordObservation / recordPattern"| banks
+  executor -->|"E045 closed trade feature outcome"| features
+  banks -.->|"E046 learned bank available to production pattern checker"| backtestrunner
+  config -.->|"E047 pid.enabled configuration only"| pid
+  bot -.->|"E048 dynamicPositionSizer = null"| dynamic
+  executor -.->|"E049 startTracking / stopTracking only"| patternexit
+  loop -.->|"E050 async processDecision"| trai
+  brain -.->|"E051 pattern pack and semantic/static context"| trai
+  trai -.->|"E052 processQuery / generateResponse"| llm
+  trai -.->|"E053 runReadOnlyTool method exists"| readtools
+  backtestentry -.->|"E054 BACKTEST_RUN_DESCRIPTOR_PATH"| config
+  bot -.->|"E055 loadHistoricalDataAndBacktest context"| backtestrunner
+  backtestrunner -.->|"E056 handleMarketData + runTradingCycle"| ingress
+  executor -.->|"E057 record executed closed trade"| recorder
+  backtestrunner -.->|"E058 terminal closePosition bypass"| state
+  recorder -.->|"E059 trades array -> final headline report"| backtestrunner
+  oldbacktest -.->|"E060 no canonical connection established"| recorder
+  pine -.->|"E061 generated evaluate interface; no active registration found"| strategies
+  classDef external fill:#e8eef8,stroke:#446688
+  classDef inactive fill:#eeeeee,stroke:#777777
+  classDef broken fill:#ffe4df,stroke:#b54332
+  class pid inactive
+  class dynamic inactive
+  class patternexit inactive
+  class readtools inactive
+  class llm external
+  class oldbacktest inactive

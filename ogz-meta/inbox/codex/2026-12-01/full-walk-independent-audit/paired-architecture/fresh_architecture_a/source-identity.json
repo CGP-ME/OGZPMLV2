@@ -1,0 +1,82 @@
+{
+  "captured_at": "2026-12-01T06:14:55.371441+00:00",
+  "commands": [
+    {
+      "command": [
+        "git",
+        "branch",
+        "--show-current"
+      ],
+      "exit_status": 0,
+      "stdout": "codex/archive-legacy-env\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit_status": 0,
+      "stdout": "08e61038ee7bed1f58b41869e7a8ef4f705af701\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD^{tree}"
+      ],
+      "exit_status": 0,
+      "stdout": "1fd8040a11a33d9fae9195861f3af7e9dc892dea\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "status",
+        "--short",
+        "--branch",
+        "--untracked-files=no"
+      ],
+      "exit_status": 0,
+      "stdout": "## codex/archive-legacy-env...origin/codex/archive-legacy-env\n M CHANGELOG.md\n M config/internals.json\n M config/settings.json\n M core/ExitContractManager.js\n M core/OrderExecutor.js\n M core/StateManager.js\n M core/StrategyOrchestrator.js\n M core/TradingLoop.js\n M core/dto/DecisionLedgerSchema.js\n M foundation/ConfigLoader.js\n M modules/DonchianBreakout.js\n M modules/EMATrendRetest.js\n M modules/PropSafeEMAPullback.js\n M modules/RSI2MeanReversion.js\n M modules/TimeSeriesMomentum.js\n M ogzprime-ssl-server.js\n M test/mercury-astra-challenger.test.js\n M test/session-router-fail-safe.test.js\n M test/trade-replay-capture-contract.test.js\n M trai_brain/mercury-bridge/react-loop.js\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--cached",
+        "--quiet"
+      ],
+      "exit_status": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--cached",
+        "--stat"
+      ],
+      "exit_status": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "index": {
+    "bytes": 1373493,
+    "sha256": "96083b1736755d9a099993ff710a45a19ebdc14648106716f55d6befd6a8444d"
+  },
+  "initial_identity": {
+    "at": "2026-12-01T05:18:18Z",
+    "branch": "codex/archive-legacy-env",
+    "head": "7cca10cd515bd3163c62a885b45a021504646657",
+    "head_tree": "c4cc687a96885f3bf3b1626e5fc6049dc39eea48",
+    "index_sha256": "58f460874fb0dc271aaea8696601b82528fd4bf83da7c100d5866e313eb9ba09"
+  },
+  "remote_checked": false,
+  "git_mutations_by_investigator": false
+}

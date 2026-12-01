@@ -1,0 +1,20 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-architecture/fresh_architecture_a/fixtures/harvest-consumer-v1.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-architecture/fresh_architecture_a/fixtures/harvest-consumer-v1.cjs"
+  ],
+  "cwd": "/opt/ogzprime/OGZPMLV2",
+  "started_at": "2026-12-01T05:54:23.992602+00:00",
+  "completed_at": "2026-12-01T05:54:24.605288+00:00",
+  "exit_status": 0,
+  "fixture": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-architecture/fresh_architecture_a/fixtures/harvest-consumer-v1.cjs",
+  "fixture_sha256": "6ad96590d1cb1461d61ee2de7acbe5659cb987afcaf915aec1cd73fb85dfd58d",
+  "stdout_sha256": "7c5e6f27c25989c4463073ca649507d19bc358f7a22f19f134cbaf2321517211",
+  "stderr_sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+  "mocked_production_methods": []
+}

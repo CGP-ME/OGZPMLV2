@@ -1,0 +1,88 @@
+{
+  "utc": "2026-12-01T06:11:58.201285+00:00",
+  "root": "/opt/ogzprime/OGZPMLV2",
+  "author": "fresh_architecture_b",
+  "initial_head": "7cca10cd515bd3163c62a885b45a021504646657",
+  "initial_head_tree": "c4cc687a96885f3bf3b1626e5fc6049dc39eea48",
+  "initial_branch": "codex/archive-legacy-env",
+  "initial_metadata_evidence": "ALIGNMENT-RECEIPT.md",
+  "final_read_only_git_commands": [
+    {
+      "argv": [
+        "pwd"
+      ],
+      "exit_code": 0,
+      "stdout": "/opt/ogzprime/OGZPMLV2\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "git",
+        "branch",
+        "--show-current"
+      ],
+      "exit_code": 0,
+      "stdout": "codex/archive-legacy-env\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit_code": 0,
+      "stdout": "08e61038ee7bed1f58b41869e7a8ef4f705af701\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD^{tree}"
+      ],
+      "exit_code": 0,
+      "stdout": "1fd8040a11a33d9fae9195861f3af7e9dc892dea\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "git",
+        "status",
+        "--short",
+        "--branch",
+        "--untracked-files=no"
+      ],
+      "exit_code": 0,
+      "stdout": "## codex/archive-legacy-env...origin/codex/archive-legacy-env\n M CHANGELOG.md\n M config/internals.json\n M config/settings.json\n M core/ExitContractManager.js\n M core/OrderExecutor.js\n M core/StateManager.js\n M core/StrategyOrchestrator.js\n M core/TradingLoop.js\n M core/dto/DecisionLedgerSchema.js\n M foundation/ConfigLoader.js\n M modules/DonchianBreakout.js\n M modules/EMATrendRetest.js\n M modules/PropSafeEMAPullback.js\n M modules/RSI2MeanReversion.js\n M modules/TimeSeriesMomentum.js\n M ogzprime-ssl-server.js\n M test/mercury-astra-challenger.test.js\n M test/session-router-fail-safe.test.js\n M test/trade-replay-capture-contract.test.js\n M trai_brain/mercury-bridge/react-loop.js\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "git",
+        "diff",
+        "--cached",
+        "--stat"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "git",
+        "diff",
+        "--cached",
+        "--quiet"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "working_tree_source_identity_rule": "Hashes of actual examined working-tree bytes outrank HEAD and include inherited modifications.",
+  "examined_source_drift_paths": [],
+  "head_movement_limit": "Parent warned that research commits may advance HEAD. Commit contents were not read; no attribution of every commit is inferred. All actually examined source hashes were checked independently.",
+  "runtime_remote_index_status": "No running process, environment, broker, remote SHA, provider, RAG index or index freshness was checked.",
+  "mutations": "No application, configuration, runtime or Git mutation. Own evidence directory only."
+}

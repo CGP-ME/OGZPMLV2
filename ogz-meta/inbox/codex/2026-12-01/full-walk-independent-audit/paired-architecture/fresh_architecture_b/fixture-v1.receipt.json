@@ -1,0 +1,19 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-architecture/fresh_architecture_b/fixtures/product-boundaries-v1.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-architecture/fresh_architecture_b/fixtures/product-boundaries-v1.cjs"
+  ],
+  "started_utc": "2026-12-01T05:44:31.520541+00:00",
+  "finished_utc": "2026-12-01T05:44:32.085550+00:00",
+  "fixture": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-architecture/fresh_architecture_b/fixtures/product-boundaries-v1.cjs",
+  "fixture_sha256": "2e87b39ce770c3c27d5ce5fa81556d9c9aae4f9074124adae49238efec5d301b",
+  "launcher_sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+  "exit_code": 1,
+  "stdout": "fixture-v1.stdout.txt",
+  "stderr": "fixture-v1.stderr.txt"
+}

@@ -1,0 +1,20 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-architecture/fresh_architecture_a/fixtures/backtest-bank-read-v1.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-architecture/fresh_architecture_a/fixtures/backtest-bank-read-v1.cjs"
+  ],
+  "cwd": "/opt/ogzprime/OGZPMLV2",
+  "started_at": "2026-12-01T05:51:09.258796+00:00",
+  "completed_at": "2026-12-01T05:51:10.054358+00:00",
+  "exit_status": 0,
+  "fixture": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-architecture/fresh_architecture_a/fixtures/backtest-bank-read-v1.cjs",
+  "fixture_sha256": "f37dc1b96c0de2535905b9c5b7842cb80e518054cb6f38568f59fbe397e1bd29",
+  "stdout_sha256": "7192eb8de071149ea6398819428ccd4244572fc155ab9aaaa24bff83263f87e1",
+  "stderr_sha256": "32fd769378876ba919b46e2da872c822e0a8ae49ad3ecbd3dfd02cf193112244",
+  "mocked_production_methods": []
+}

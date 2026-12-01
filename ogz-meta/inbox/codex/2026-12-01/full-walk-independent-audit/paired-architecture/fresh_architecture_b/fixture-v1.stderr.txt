@@ -1,0 +1,6 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[UnifiedPatternMemory] No primary or backup pattern bank found; initializing empty bank at /tmp/architecture-b-pRYVyh/unified-patterns.backtest.TSLA.json
+TypeError: Cannot read properties of undefined (reading 'totalTrades')
+    at csvInput (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-architecture/fresh_architecture_b/fixtures/product-boundaries-v1.cjs:84:31)
+    at /opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-architecture/fresh_architecture_b/fixtures/product-boundaries-v1.cjs:117:44
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)

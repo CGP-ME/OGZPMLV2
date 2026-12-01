@@ -1,0 +1,3487 @@
+{
+  "recorded_at_utc": "2026-12-01T06:31:26.181112+00:00",
+  "head": "08e61038ee7bed1f58b41869e7a8ef4f705af701",
+  "scope": "Parent static evidence integrity and claim comparison; no application execution, provider call, browser or runtime proof. Excluded data originals were not re-opened.",
+  "seats": {
+    "a": {
+      "freeze_sha256": "efc82bec23e93cce4675c1c5075be8b41b0827335165135b55d8bbd993209e5a",
+      "artifacts_checked": 35,
+      "artifact_mismatches": [],
+      "implementation_files": 115,
+      "implementation_unique_lines": 33278,
+      "graph_nodes": 50,
+      "graph_edges": 75,
+      "graph_anchors_checked": 187,
+      "graph_anchor_errors": [],
+      "sources": [
+        {
+          "path": ".github/workflows/ci.yml",
+          "sha256": "b3a52f0eddcc8aaff29fb8b6553737fb49944859db2e6f7f53cfc5b9eac518b2",
+          "ranges": [
+            [
+              1,
+              68
+            ]
+          ],
+          "unique_lines": 68
+        },
+        {
+          "path": ".github/workflows/deploy.yml",
+          "sha256": "3e40ab82322288897d1516996e646b57154f0c9880e57d14e5cc6daf8cb17537",
+          "ranges": [
+            [
+              1,
+              50
+            ]
+          ],
+          "unique_lines": 50
+        },
+        {
+          "path": "TradingProfileManager.js",
+          "sha256": "5a1299332b02700d9d42f377886acfcbe432d23ff2c83de96e62020e0a20e350",
+          "ranges": [
+            [
+              1,
+              23
+            ]
+          ],
+          "unique_lines": 23
+        },
+        {
+          "path": "backtest.sh",
+          "sha256": "9ab864e542adec22b82f534faea826a3e58c47a14f3ada942bd1080405ed900b",
+          "ranges": [
+            [
+              1,
+              121
+            ]
+          ],
+          "unique_lines": 121
+        },
+        {
+          "path": "backtest/backtest-api.js",
+          "sha256": "42e709f3f9daabdb8bbdbc52bc44f490d7065f64c57879d9c2f8a6548be27b97",
+          "ranges": [
+            [
+              1,
+              280
+            ],
+            [
+              395,
+              450
+            ],
+            [
+              562,
+              605
+            ],
+            [
+              780,
+              798
+            ]
+          ],
+          "unique_lines": 399
+        },
+        {
+          "path": "brokers/AlpacaAdapter.js",
+          "sha256": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+          "ranges": [
+            [
+              36,
+              143
+            ],
+            [
+              267,
+              305
+            ],
+            [
+              406,
+              778
+            ],
+            [
+              806,
+              844
+            ],
+            [
+              1180,
+              1364
+            ]
+          ],
+          "unique_lines": 744
+        },
+        {
+          "path": "brokers/BrokerFactory.js",
+          "sha256": "3a5172db5d0b5b6deab3aedc494d6d289038a39b1ef5c6dc44015e582f988e6c",
+          "ranges": [
+            [
+              1,
+              65
+            ]
+          ],
+          "unique_lines": 65
+        },
+        {
+          "path": "brokers/BrokerRegistry.js",
+          "sha256": "2533590a406e3cc1572e4dc7734e9d1502a5c23bdaa658ad326e1e74ff5d5da2",
+          "ranges": [
+            [
+              1,
+              275
+            ]
+          ],
+          "unique_lines": 275
+        },
+        {
+          "path": "brokers/KrakenIBrokerAdapter.js",
+          "sha256": "8f7f045d5d7e6ec24088dc696601c8ee41522839878c3d3e7f6d9166262e6a52",
+          "ranges": [
+            [
+              23,
+              54
+            ],
+            [
+              136,
+              218
+            ],
+            [
+              274,
+              298
+            ],
+            [
+              317,
+              437
+            ]
+          ],
+          "unique_lines": 261
+        },
+        {
+          "path": "config/internals.json",
+          "sha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+          "ranges": [
+            [
+              1,
+              14
+            ],
+            [
+              976,
+              998
+            ],
+            [
+              1405,
+              1419
+            ],
+            [
+              1840,
+              1860
+            ],
+            [
+              2070,
+              2105
+            ],
+            [
+              2678,
+              2765
+            ]
+          ],
+          "unique_lines": 197
+        },
+        {
+          "path": "config/settings.json",
+          "sha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+          "ranges": [
+            [
+              169,
+              195
+            ],
+            [
+              302,
+              452
+            ],
+            [
+              1525,
+              1695
+            ],
+            [
+              3153,
+              3168
+            ],
+            [
+              3634,
+              3662
+            ],
+            [
+              3687,
+              3704
+            ],
+            [
+              3817,
+              3931
+            ]
+          ],
+          "unique_lines": 527
+        },
+        {
+          "path": "core/AtomicWrite.js",
+          "sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+          "ranges": [
+            [
+              1,
+              57
+            ]
+          ],
+          "unique_lines": 57
+        },
+        {
+          "path": "core/BacktestRecorder.js",
+          "sha256": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6",
+          "ranges": [
+            [
+              1,
+              807
+            ]
+          ],
+          "unique_lines": 807
+        },
+        {
+          "path": "core/BacktestRunner.js",
+          "sha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e",
+          "ranges": [
+            [
+              1,
+              580
+            ]
+          ],
+          "unique_lines": 580
+        },
+        {
+          "path": "core/BotStateFrame.js",
+          "sha256": "873a02e9ee1ed1d0e484b05db41190dfabdaaaa35d614bc940770fd019aefb4e",
+          "ranges": [
+            [
+              85,
+              175
+            ]
+          ],
+          "unique_lines": 91
+        },
+        {
+          "path": "core/CandleProcessor.js",
+          "sha256": "ee750ecee3ea9bffea57687ba3470a9c9b336b4677c2fc7ffda0cab39f88ddd9",
+          "ranges": [
+            [
+              435,
+              625
+            ],
+            [
+              929,
+              1130
+            ]
+          ],
+          "unique_lines": 393
+        },
+        {
+          "path": "core/CandleStore.js",
+          "sha256": "4dfcd6b8af14c02f2f7c95e5967f5d6bd327f751b86a1b1c42923ec65e7cdfe0",
+          "ranges": [
+            [
+              17,
+              245
+            ]
+          ],
+          "unique_lines": 229
+        },
+        {
+          "path": "core/CryptoMarketFeed.js",
+          "sha256": "62cf9a4840c9ea8519c752ac09bd6854aba0b4887c5bb336cec50194dd74b489",
+          "ranges": [
+            [
+              163,
+              215
+            ],
+            [
+              253,
+              322
+            ]
+          ],
+          "unique_lines": 123
+        },
+        {
+          "path": "core/DecisionLedgerLogger.js",
+          "sha256": "367aa42bc0d6f2be49129b61190e446fe6b7ef806c8f6175227d36d6d0476fb1",
+          "ranges": [
+            [
+              1,
+              134
+            ]
+          ],
+          "unique_lines": 134
+        },
+        {
+          "path": "core/DrawdownTracker.js",
+          "sha256": "3417b5fd6260338bae821bffd4b6728fb67f6815b5cae283289d3e8783ae5f9a",
+          "ranges": [
+            [
+              1,
+              63
+            ]
+          ],
+          "unique_lines": 63
+        },
+        {
+          "path": "core/EnhancedPatternRecognition.js",
+          "sha256": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+          "ranges": [
+            [
+              378,
+              475
+            ],
+            [
+              594,
+              713
+            ]
+          ],
+          "unique_lines": 218
+        },
+        {
+          "path": "core/EvalRuleEngine.js",
+          "sha256": "4d6c6418914f9da34212333750e2a3955ccbd836d1c9dadf27b61f7a5b7a0413",
+          "ranges": [
+            [
+              1,
+              100
+            ],
+            [
+              359,
+              515
+            ]
+          ],
+          "unique_lines": 257
+        },
+        {
+          "path": "core/ExitContractManager.js",
+          "sha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+          "ranges": [
+            [
+              256,
+              439
+            ],
+            [
+              910,
+              984
+            ]
+          ],
+          "unique_lines": 259
+        },
+        {
+          "path": "core/FeatureExtractor.js",
+          "sha256": "b5be346ab3c8d62be1c42b2ca81b7161ff1c26f7b9bbd918e1cdab352ae7daf4",
+          "ranges": [
+            [
+              1,
+              319
+            ]
+          ],
+          "unique_lines": 319
+        },
+        {
+          "path": "core/FeeModel.js",
+          "sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+          "ranges": [
+            [
+              1,
+              174
+            ]
+          ],
+          "unique_lines": 174
+        },
+        {
+          "path": "core/KillSwitch.js",
+          "sha256": "92eff1dc3f5b3ddf1441b2f75c965143215be9fefee3d8043920e18e1fa81bd6",
+          "ranges": [
+            [
+              56,
+              105
+            ],
+            [
+              166,
+              184
+            ]
+          ],
+          "unique_lines": 69
+        },
+        {
+          "path": "core/ModuleAutoLoader.js",
+          "sha256": "182e0df810fd622767b0aa0ddda326210865b0ea8cc06185b25e08c35c716b78",
+          "ranges": [
+            [
+              30,
+              190
+            ],
+            [
+              305,
+              345
+            ]
+          ],
+          "unique_lines": 202
+        },
+        {
+          "path": "core/NewsSearchProvider.js",
+          "sha256": "332d4015b794b16b5b561293b6d793f8fa9d3bb539035f703582e917b413b324",
+          "ranges": [
+            [
+              69,
+              115
+            ],
+            [
+              501,
+              579
+            ]
+          ],
+          "unique_lines": 126
+        },
+        {
+          "path": "core/NtfyTraceNotifier.js",
+          "sha256": "5622808576607c3420f0cc8afca2118d5d50fd4d65f9f661e5d5100455d9946b",
+          "ranges": [
+            [
+              1,
+              145
+            ]
+          ],
+          "unique_lines": 145
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+          "ranges": [
+            [
+              56,
+              170
+            ],
+            [
+              447,
+              478
+            ],
+            [
+              1616,
+              1769
+            ],
+            [
+              2578,
+              2695
+            ],
+            [
+              3023,
+              3765
+            ],
+            [
+              3785,
+              3926
+            ],
+            [
+              4090,
+              4155
+            ],
+            [
+              4705,
+              4741
+            ],
+            [
+              4890,
+              4919
+            ],
+            [
+              4973,
+              5077
+            ],
+            [
+              5325,
+              5360
+            ]
+          ],
+          "unique_lines": 1578
+        },
+        {
+          "path": "core/OrderRouter.js",
+          "sha256": "2413addbfeb41edce08d11096c5a98d1b08d4a389519c7195bd3b2259cb6bf2b",
+          "ranges": [
+            [
+              1,
+              663
+            ]
+          ],
+          "unique_lines": 663
+        },
+        {
+          "path": "core/OutputPaths.js",
+          "sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+          "ranges": [
+            [
+              1,
+              95
+            ]
+          ],
+          "unique_lines": 95
+        },
+        {
+          "path": "core/PIDController.js",
+          "sha256": "0547d70f57b72b1a6f44ea5562a4d21036c4b31bdd4bb24711e7959ac93213d4",
+          "ranges": [
+            [
+              124,
+              265
+            ],
+            [
+              343,
+              378
+            ]
+          ],
+          "unique_lines": 178
+        },
+        {
+          "path": "core/PatternScope.js",
+          "sha256": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+          "ranges": [
+            [
+              1,
+              93
+            ]
+          ],
+          "unique_lines": 93
+        },
+        {
+          "path": "core/PnLTracker.js",
+          "sha256": "93d1dbd9d98e2f156e7a0dc65bb54d987cd37518c725a5c58b0fb085f04e407c",
+          "ranges": [
+            [
+              1,
+              90
+            ]
+          ],
+          "unique_lines": 90
+        },
+        {
+          "path": "core/PolicyBuilder.js",
+          "sha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+          "ranges": [
+            [
+              1,
+              185
+            ],
+            [
+              421,
+              574
+            ]
+          ],
+          "unique_lines": 339
+        },
+        {
+          "path": "core/ProfitExitPlanner.js",
+          "sha256": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3",
+          "ranges": [
+            [
+              1,
+              180
+            ],
+            [
+              258,
+              338
+            ]
+          ],
+          "unique_lines": 261
+        },
+        {
+          "path": "core/ReplayClosedCandleBoundary.js",
+          "sha256": "dae0b940c1f11321326472449cdb78fa2271ea00e8af5dea0e9943d8d292657e",
+          "ranges": [
+            [
+              1,
+              32
+            ]
+          ],
+          "unique_lines": 32
+        },
+        {
+          "path": "core/RiskManager.js",
+          "sha256": "4b7ba8b85de938eb410e2053764eb92f4799ffea8fd08e571afbaf48c19b23f0",
+          "ranges": [
+            [
+              1,
+              145
+            ]
+          ],
+          "unique_lines": 145
+        },
+        {
+          "path": "core/RuntimeAuditSink.js",
+          "sha256": "66b08094c50cad8179b75f138fe0bd4689cc35bd66720629ef93d19196cb1704",
+          "ranges": [
+            [
+              1,
+              469
+            ]
+          ],
+          "unique_lines": 469
+        },
+        {
+          "path": "core/SessionRouter.js",
+          "sha256": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563",
+          "ranges": [
+            [
+              53,
+              154
+            ],
+            [
+              157,
+              552
+            ],
+            [
+              1033,
+              1126
+            ],
+            [
+              1169,
+              1244
+            ],
+            [
+              1327,
+              1970
+            ]
+          ],
+          "unique_lines": 1312
+        },
+        {
+          "path": "core/StateManager.js",
+          "sha256": "9eb964c9622d1b4ec899b70fb4c84202e165d2a228dc65e3d047bd2d84ecccaf",
+          "ranges": [
+            [
+              660,
+              820
+            ],
+            [
+              1219,
+              1329
+            ],
+            [
+              1375,
+              1525
+            ],
+            [
+              3054,
+              3236
+            ],
+            [
+              3444,
+              3600
+            ],
+            [
+              3740,
+              3825
+            ],
+            [
+              4220,
+              4355
+            ]
+          ],
+          "unique_lines": 985
+        },
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+          "ranges": [
+            [
+              817,
+              1000
+            ],
+            [
+              1201,
+              1284
+            ],
+            [
+              1543,
+              3065
+            ],
+            [
+              3084,
+              3121
+            ]
+          ],
+          "unique_lines": 1829
+        },
+        {
+          "path": "core/Supervisor.js",
+          "sha256": "42b3891f7685e496d7899a67ad077c740b0e72babfd93fd5be9370160c88a8ac",
+          "ranges": [
+            [
+              143,
+              200
+            ],
+            [
+              435,
+              610
+            ],
+            [
+              651,
+              755
+            ]
+          ],
+          "unique_lines": 339
+        },
+        {
+          "path": "core/SymbolTradingContext.js",
+          "sha256": "b51a97564d335c1d1687f58de52abeadf80603ecc93def6f9d4792c7c73e117f",
+          "ranges": [
+            [
+              1,
+              135
+            ]
+          ],
+          "unique_lines": 135
+        },
+        {
+          "path": "core/TRAIDecisionModule.js",
+          "sha256": "b0f50bb1a43f353ce8608812815a24dc5a35f335bf69a08500b508b32209d701",
+          "ranges": [
+            [
+              34,
+              174
+            ],
+            [
+              190,
+              338
+            ]
+          ],
+          "unique_lines": 290
+        },
+        {
+          "path": "core/TRAIPatternIntegration.js",
+          "sha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+          "ranges": [
+            [
+              1,
+              215
+            ]
+          ],
+          "unique_lines": 215
+        },
+        {
+          "path": "core/TRAIWebContext.js",
+          "sha256": "001d8c6ce77fdd352adebed714f5d8e0f003c8c871de00ea602cc18b532d81d8",
+          "ranges": [
+            [
+              170,
+              294
+            ]
+          ],
+          "unique_lines": 125
+        },
+        {
+          "path": "core/TraceSpine.js",
+          "sha256": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5",
+          "ranges": [
+            [
+              1,
+              335
+            ]
+          ],
+          "unique_lines": 335
+        },
+        {
+          "path": "core/TradeJournal.js",
+          "sha256": "b44734bdbc0db3f415c8a6da94b2472e03fa87f413bd3eeacdb21a79e7c51e97",
+          "ranges": [
+            [
+              847,
+              1013
+            ]
+          ],
+          "unique_lines": 167
+        },
+        {
+          "path": "core/TradeJournalBridge.js",
+          "sha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+          "ranges": [
+            [
+              445,
+              483
+            ],
+            [
+              527,
+              652
+            ],
+            [
+              1009,
+              1153
+            ],
+            [
+              1545,
+              1570
+            ],
+            [
+              1643,
+              1736
+            ]
+          ],
+          "unique_lines": 430
+        },
+        {
+          "path": "core/TradeReplayCapture.js",
+          "sha256": "9486de296e800801415d41c752edbcccdf98646905d8e9fb15beef5eafef879a",
+          "ranges": [
+            [
+              1,
+              98
+            ],
+            [
+              135,
+              252
+            ],
+            [
+              309,
+              436
+            ]
+          ],
+          "unique_lines": 344
+        },
+        {
+          "path": "core/TradingLoop.js",
+          "sha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e",
+          "ranges": [
+            [
+              977,
+              1104
+            ],
+            [
+              1250,
+              2118
+            ],
+            [
+              2157,
+              2180
+            ]
+          ],
+          "unique_lines": 1021
+        },
+        {
+          "path": "core/TtpCutoffEnforcer.js",
+          "sha256": "8f9fbdc66d6818c50916511c89e8346c14f420f065097f2cd3362cfc13256876",
+          "ranges": [
+            [
+              41,
+              110
+            ],
+            [
+              681,
+              714
+            ]
+          ],
+          "unique_lines": 104
+        },
+        {
+          "path": "core/UnifiedPatternMemory.js",
+          "sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+          "ranges": [
+            [
+              1,
+              586
+            ],
+            [
+              652,
+              870
+            ],
+            [
+              890,
+              1014
+            ],
+            [
+              1100,
+              1210
+            ]
+          ],
+          "unique_lines": 1041
+        },
+        {
+          "path": "core/WebSocketManager.js",
+          "sha256": "318df3b733589c19862a36edd4e19189120e780e88ae8b8b8fe1a8777df7e98b",
+          "ranges": [
+            [
+              1,
+              380
+            ]
+          ],
+          "unique_lines": 380
+        },
+        {
+          "path": "core/WebhookOrderAdapter.js",
+          "sha256": "7c15d70259bd1a502ece9fccd9dbf26bc5e4512d9ddf862399b8d4a91b7c5ec2",
+          "ranges": [
+            [
+              1,
+              180
+            ]
+          ],
+          "unique_lines": 180
+        },
+        {
+          "path": "core/WhaleFilings.js",
+          "sha256": "0227af520fb17f59091d5a28466316fc0089616c0f81307fd383a35162713272",
+          "ranges": [
+            [
+              1,
+              100
+            ]
+          ],
+          "unique_lines": 100
+        },
+        {
+          "path": "core/exit/StopLossChecker.js",
+          "sha256": "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d",
+          "ranges": [
+            [
+              1,
+              86
+            ]
+          ],
+          "unique_lines": 86
+        },
+        {
+          "path": "core/indicators/IndicatorEngine.js",
+          "sha256": "1d144ca06465809b222295d2fa7239f85442fbbdced854f9b2e4c57106392bf9",
+          "ranges": [
+            [
+              194,
+              432
+            ]
+          ],
+          "unique_lines": 239
+        },
+        {
+          "path": "core/persistent_llm_client.js",
+          "sha256": "fe775717cd69489036a244d890d5c50ec5daf2d27f75a2b8f228234a9e5b6039",
+          "ranges": [
+            [
+              100,
+              241
+            ],
+            [
+              380,
+              431
+            ],
+            [
+              607,
+              729
+            ]
+          ],
+          "unique_lines": 317
+        },
+        {
+          "path": "core/session-router/TransitionStore.js",
+          "sha256": "534cd8b626287720feaa9d44fa403ca5e07d238127ba12758e2b175674fec524",
+          "ranges": [
+            [
+              121,
+              174
+            ],
+            [
+              202,
+              334
+            ],
+            [
+              557,
+              629
+            ]
+          ],
+          "unique_lines": 260
+        },
+        {
+          "path": "core/trai_core.js",
+          "sha256": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810",
+          "ranges": [
+            [
+              75,
+              218
+            ],
+            [
+              355,
+              526
+            ],
+            [
+              850,
+              920
+            ]
+          ],
+          "unique_lines": 387
+        },
+        {
+          "path": "deploy/create-package.sh",
+          "sha256": "b40a8e666f22d08f18a69ef525fbd671bbf90fa6a637999d7ad53188917c69ea",
+          "ranges": [
+            [
+              1,
+              86
+            ]
+          ],
+          "unique_lines": 86
+        },
+        {
+          "path": "ecosystem.config.js",
+          "sha256": "26a2a68118ea16c2e3c06b75b51c3aed1fe89fc56fcb0912e5095fea9716b555",
+          "ranges": [
+            [
+              1,
+              103
+            ]
+          ],
+          "unique_lines": 103
+        },
+        {
+          "path": "ecosystem.watch.config.js",
+          "sha256": "bfe66e3341ec964df7b5c0cfed525bd344238c27d4b2a3fa064a8a9df8a55cda",
+          "ranges": [
+            [
+              1,
+              5
+            ]
+          ],
+          "unique_lines": 5
+        },
+        {
+          "path": "foundation/ConfigLoader.js",
+          "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+          "ranges": [
+            [
+              24,
+              66
+            ],
+            [
+              338,
+              680
+            ],
+            [
+              770,
+              865
+            ],
+            [
+              900,
+              1180
+            ],
+            [
+              2159,
+              2358
+            ],
+            [
+              2498,
+              2571
+            ],
+            [
+              4188,
+              4402
+            ]
+          ],
+          "unique_lines": 1252
+        },
+        {
+          "path": "foundation/MarketCalendar.js",
+          "sha256": "a8696a6efceb8607e137748c974967c74c64cb489baf0c3f8f6735294d8563a6",
+          "ranges": [
+            [
+              1,
+              150
+            ]
+          ],
+          "unique_lines": 150
+        },
+        {
+          "path": "foundation/ohlc-normalize.js",
+          "sha256": "d2e36fa331c19c859efb60b00b34e276a5bc4b9caa9e8d073808832b3390d0df",
+          "ranges": [
+            [
+              1,
+              112
+            ]
+          ],
+          "unique_lines": 112
+        },
+        {
+          "path": "instrument.js",
+          "sha256": "2cd89f545e9fc21a13ad03f0a14aa6fbad8b53812b28cc09c5e7d1073e86acb7",
+          "ranges": [
+            [
+              1,
+              68
+            ]
+          ],
+          "unique_lines": 68
+        },
+        {
+          "path": "kraken_adapter_simple.js",
+          "sha256": "4078a049b53a52ec7b235dacf857b47ca92ef5bcff5d3617fb566cd25e7fc5bf",
+          "ranges": [
+            [
+              198,
+              242
+            ],
+            [
+              500,
+              580
+            ],
+            [
+              882,
+              937
+            ],
+            [
+              1059,
+              1245
+            ]
+          ],
+          "unique_lines": 369
+        },
+        {
+          "path": "modules/DonchianBreakout.js",
+          "sha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+          "ranges": [
+            [
+              73,
+              186
+            ]
+          ],
+          "unique_lines": 114
+        },
+        {
+          "path": "modules/MultiTimeframeAdapter.js",
+          "sha256": "18fb966ad5e34782e24e7bc86e9b020f5a7cc647f2937ef57ec6c54a00f36e0a",
+          "ranges": [
+            [
+              137,
+              305
+            ]
+          ],
+          "unique_lines": 169
+        },
+        {
+          "path": "modules/RSI2MeanReversion.js",
+          "sha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+          "ranges": [
+            [
+              99,
+              186
+            ]
+          ],
+          "unique_lines": 88
+        },
+        {
+          "path": "ogz-meta/claudito-logger.js",
+          "sha256": "94f42d5a5968baacfd2ed8f6601381330d28f1cc8a0267c8bbbfd0e42d426c7d",
+          "ranges": [
+            [
+              169,
+              238
+            ],
+            [
+              250,
+              596
+            ],
+            [
+              601,
+              650
+            ]
+          ],
+          "unique_lines": 467
+        },
+        {
+          "path": "ogzprime-ssl-server.js",
+          "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+          "ranges": [
+            [
+              1,
+              393
+            ],
+            [
+              505,
+              647
+            ],
+            [
+              1830,
+              2315
+            ]
+          ],
+          "unique_lines": 1022
+        },
+        {
+          "path": "package.json",
+          "sha256": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d",
+          "ranges": [
+            [
+              1,
+              85
+            ]
+          ],
+          "unique_lines": 85
+        },
+        {
+          "path": "pine-transpiler/core/PineFeatureScanner.js",
+          "sha256": "b2e56f4025f41ee7882fa91a5c524c3085a530d26dea1390b66e0c7161fe3aab",
+          "ranges": [
+            [
+              51,
+              153
+            ]
+          ],
+          "unique_lines": 103
+        },
+        {
+          "path": "pine-transpiler/core/PineRuntime.js",
+          "sha256": "129939e8794fb661f0a4ec0718259a653f75192ca11649df7e4b1e258d379a52",
+          "ranges": [
+            [
+              205,
+              254
+            ],
+            [
+              871,
+              906
+            ]
+          ],
+          "unique_lines": 86
+        },
+        {
+          "path": "pine-transpiler/core/PineStrategyBridge.js",
+          "sha256": "f3cee47a117158d2840b1e7601aff85c0cbb32c59ecdd429bdcc5670d98e33a6",
+          "ranges": [
+            [
+              122,
+              174
+            ]
+          ],
+          "unique_lines": 53
+        },
+        {
+          "path": "pine-transpiler/tools/pine-import.js",
+          "sha256": "341ad22a8681d1ae320683631ff16bec8f288bbbd4ac757eed36b95ed77371a2",
+          "ranges": [
+            [
+              1,
+              73
+            ]
+          ],
+          "unique_lines": 73
+        },
+        {
+          "path": "public/command-center.html",
+          "sha256": "6bcaf43a6bf873c085a53851be362d6e7bc570fffd7e547e1481d0a9c7114fd2",
+          "ranges": [
+            [
+              87,
+              380
+            ],
+            [
+              625,
+              705
+            ]
+          ],
+          "unique_lines": 375
+        },
+        {
+          "path": "public/distribution-portal.html",
+          "sha256": "0c001f0f072205de0c993ec80fba036b19577e2f28f4b1f429df3b6729ca1b1b",
+          "ranges": [
+            [
+              690,
+              833
+            ]
+          ],
+          "unique_lines": 144
+        },
+        {
+          "path": "public/features.html",
+          "sha256": "a3d6cc09451c88195cfe26f73810f30359ba35d41a53e9e98370a87b12c616a5",
+          "ranges": [
+            [
+              108,
+              140
+            ],
+            [
+              158,
+              214
+            ]
+          ],
+          "unique_lines": 90
+        },
+        {
+          "path": "public/index.html",
+          "sha256": "9e8938d7f4c92577d7ddbdf581b5b474a169677d44024986a093cf3ea92981b5",
+          "ranges": [
+            [
+              69,
+              83
+            ],
+            [
+              98,
+              145
+            ]
+          ],
+          "unique_lines": 63
+        },
+        {
+          "path": "public/js/operator/trade-manager.js",
+          "sha256": "8a0cf7ddd86ecde4ac3f79a962fe312b0e9a0d5a456949f7364614a4d535248f",
+          "ranges": [
+            [
+              1,
+              167
+            ]
+          ],
+          "unique_lines": 167
+        },
+        {
+          "path": "public/js/panels/configuration-settings.js",
+          "sha256": "cc187751605195eae2a9afbd69e56c90061bf59259a50413f15a300ca0ea6c43",
+          "ranges": [
+            [
+              376,
+              441
+            ],
+            [
+              513,
+              581
+            ]
+          ],
+          "unique_lines": 135
+        },
+        {
+          "path": "public/js/panels/open-positions.js",
+          "sha256": "028e61b2d6ef3024705ec84eb4f7e0c91b861305a7c452bbb45851fe6df3b19f",
+          "ranges": [
+            [
+              802,
+              851
+            ]
+          ],
+          "unique_lines": 50
+        },
+        {
+          "path": "public/js/panels/trade-replay.js",
+          "sha256": "559caca221a5fff324534ac7e4b617674b792211b533f18ca3c3671ba540480f",
+          "ranges": [
+            [
+              771,
+              804
+            ]
+          ],
+          "unique_lines": 34
+        },
+        {
+          "path": "public/js/panels/trai-brain.js",
+          "sha256": "4514158fa830b5b363bb1c8a94e660126ac2688b575babd5e6e4e7f0a411bab8",
+          "ranges": [
+            [
+              852,
+              923
+            ]
+          ],
+          "unique_lines": 72
+        },
+        {
+          "path": "public/js/websocket.js",
+          "sha256": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+          "ranges": [
+            [
+              200,
+              470
+            ]
+          ],
+          "unique_lines": 271
+        },
+        {
+          "path": "public/pricing.html",
+          "sha256": "4cae45f5dec39868c14f04f1f7478c9bfdaeaae6aad7b2d82113c2a1afc38dbe",
+          "ranges": [
+            [
+              1,
+              181
+            ]
+          ],
+          "unique_lines": 181
+        },
+        {
+          "path": "public/proof/track-record/app.js",
+          "sha256": "a0cfa41b06e16dc4c46b8a690558933f8487695671091d8b683a12cb1f10833e",
+          "ranges": [
+            [
+              48,
+              94
+            ]
+          ],
+          "unique_lines": 47
+        },
+        {
+          "path": "public/settings.html",
+          "sha256": "151c2d767051c48bfdfdb4e76b5b99d7ee08b94108d1872e0c3ee2f85b44bf7c",
+          "ranges": [
+            [
+              1,
+              90
+            ]
+          ],
+          "unique_lines": 90
+        },
+        {
+          "path": "public/stripe-checkout.js",
+          "sha256": "262a7b9a515f51539b71f13c6f53dfbcc102121800b591ac5641e199519203ef",
+          "ranges": [
+            [
+              1,
+              131
+            ]
+          ],
+          "unique_lines": 131
+        },
+        {
+          "path": "public/success.html",
+          "sha256": "cf5279e475c72ed39f12e7c2207de5244cdda8f2df1e5a5312de21220c3b4f18",
+          "ranges": [
+            [
+              1,
+              30
+            ]
+          ],
+          "unique_lines": 30
+        },
+        {
+          "path": "public/trai-widget.js",
+          "sha256": "654e172fd5839eeff0807047a24aaffc6b4b4f0e95f4177914a8007ddb735ebc",
+          "ranges": [
+            [
+              458,
+              502
+            ]
+          ],
+          "unique_lines": 45
+        },
+        {
+          "path": "public/unified-dashboard-v2.html",
+          "sha256": "44ca3bb384237163220cdca0b92d6d4bd1082c571b260ded73c0e8be4e9c4f2f",
+          "ranges": [
+            [
+              1067,
+              1148
+            ]
+          ],
+          "unique_lines": 82
+        },
+        {
+          "path": "public/unified-dashboard.html",
+          "sha256": "9e81c19183d0d0b01464768f1abb5c78f61ac7945920ed2a1eaacbdcfbc3fcd4",
+          "ranges": [
+            [
+              1815,
+              1830
+            ],
+            [
+              3189,
+              3233
+            ]
+          ],
+          "unique_lines": 61
+        },
+        {
+          "path": "run-empire-v2.js",
+          "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+          "ranges": [
+            [
+              1,
+              2164
+            ],
+            [
+              2577,
+              2775
+            ],
+            [
+              2854,
+              3193
+            ],
+            [
+              3800,
+              4050
+            ]
+          ],
+          "unique_lines": 2954
+        },
+        {
+          "path": "scripts/supervisor-daemon.js",
+          "sha256": "4da0a416174ab0aa9e4ef496215a4980db04cc5c82f91ab2a469e20e4cf4048c",
+          "ranges": [
+            [
+              1,
+              575
+            ]
+          ],
+          "unique_lines": 575
+        },
+        {
+          "path": "scripts/test-isolated.py",
+          "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+          "ranges": [
+            [
+              1,
+              114
+            ]
+          ],
+          "unique_lines": 114
+        },
+        {
+          "path": "server/dashboard-session-auth.js",
+          "sha256": "75db263f518c07ae28ec9f84331daa60f7f791b92dd9388e8493ce0709722b23",
+          "ranges": [
+            [
+              1,
+              135
+            ]
+          ],
+          "unique_lines": 135
+        },
+        {
+          "path": "server/stock-data-adapter.js",
+          "sha256": "e35b6de160938660a8288daa6c5b675955fe37a7284195953341aac2029e13a6",
+          "ranges": [
+            [
+              1,
+              125
+            ]
+          ],
+          "unique_lines": 125
+        },
+        {
+          "path": "start-ogzprime.sh",
+          "sha256": "d4af8a3e48dbd13a18b79f022ede0f7dbbb237d36339d3259675999d4cbded1c",
+          "ranges": [
+            [
+              1,
+              49
+            ]
+          ],
+          "unique_lines": 49
+        },
+        {
+          "path": "test/helpers/require-isolation.cjs",
+          "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+          "ranges": [
+            [
+              1,
+              17
+            ]
+          ],
+          "unique_lines": 17
+        },
+        {
+          "path": "tools/backtest-matrix.py",
+          "sha256": "6fc4d360cdbe4e3749b9fe7e7bbef5a187509c2ed35f36e4b9df94ec48d09ad8",
+          "ranges": [
+            [
+              156,
+              198
+            ],
+            [
+              356,
+              420
+            ],
+            [
+              531,
+              575
+            ]
+          ],
+          "unique_lines": 153
+        },
+        {
+          "path": "tools/backtest-worker-env.js",
+          "sha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+          "ranges": [
+            [
+              1,
+              235
+            ]
+          ],
+          "unique_lines": 235
+        },
+        {
+          "path": "tools/fee-profiles.js",
+          "sha256": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283",
+          "ranges": [
+            [
+              1,
+              50
+            ]
+          ],
+          "unique_lines": 50
+        },
+        {
+          "path": "tools/harvest-pattern-pack.js",
+          "sha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+          "ranges": [
+            [
+              1,
+              56
+            ],
+            [
+              82,
+              333
+            ]
+          ],
+          "unique_lines": 308
+        },
+        {
+          "path": "tools/parallel-backtest.js",
+          "sha256": "07dbefc865903c5100e93119015656d839c953ec877ce5ef73dc5c0833a73e72",
+          "ranges": [
+            [
+              359,
+              462
+            ]
+          ],
+          "unique_lines": 104
+        },
+        {
+          "path": "tools/single-backtest.js",
+          "sha256": "5417027ed2cb97420f8638408cc086978ec72d1ed9827f8167cadefdd406ccc4",
+          "ranges": [
+            [
+              95,
+              181
+            ]
+          ],
+          "unique_lines": 87
+        },
+        {
+          "path": "tools/tuning-profiles.js",
+          "sha256": "0dfd1d884d7e317f08bf785474769a9d7a96dbd292ce682bee909b0f0a3d813d",
+          "ranges": [
+            [
+              1,
+              39
+            ]
+          ],
+          "unique_lines": 39
+        },
+        {
+          "path": "trai_brain/memory_store.js",
+          "sha256": "6516ce04653475b4b71595c78ee7fbfe0e15e8c7ed77db6a7016edcea3afff96",
+          "ranges": [
+            [
+              1,
+              108
+            ],
+            [
+              157,
+              241
+            ]
+          ],
+          "unique_lines": 193
+        },
+        {
+          "path": "trai_brain/read_only_tools.js",
+          "sha256": "281e849c3d7384de7bda7f804e1b6e5e7df8d82d691f8bfc81d9c9038441d143",
+          "ranges": [
+            [
+              1,
+              127
+            ]
+          ],
+          "unique_lines": 127
+        }
+      ]
+    },
+    "b": {
+      "freeze_sha256": "bb3c177d0c3f379d0499482c191d7566f79c3473ea61b3e1f16730250ffdcc85",
+      "artifacts_checked": 33,
+      "artifact_mismatches": [],
+      "implementation_files": 95,
+      "implementation_unique_lines": 25768,
+      "graph_nodes": 58,
+      "graph_edges": 86,
+      "graph_anchors_checked": 350,
+      "graph_anchor_errors": [],
+      "sources": [
+        {
+          "path": "Dockerfile",
+          "sha256": "e2d0c06f46d0b388565902d512d5c432f224a48fc0b5f5db22ec69cddcf32a4f",
+          "ranges": [
+            [
+              1,
+              87
+            ]
+          ],
+          "unique_lines": 87
+        },
+        {
+          "path": "TierFeatureFlags.js",
+          "sha256": "273c3be752a94d47244596c8b0cc0961d291c53a3390d305813abb81d01f3d55",
+          "ranges": [
+            [
+              1,
+              258
+            ]
+          ],
+          "unique_lines": 258
+        },
+        {
+          "path": "backtest.sh",
+          "sha256": "9ab864e542adec22b82f534faea826a3e58c47a14f3ada942bd1080405ed900b",
+          "ranges": [
+            [
+              1,
+              121
+            ]
+          ],
+          "unique_lines": 121
+        },
+        {
+          "path": "backtest/backtest-api.js",
+          "sha256": "42e709f3f9daabdb8bbdbc52bc44f490d7065f64c57879d9c2f8a6548be27b97",
+          "ranges": [
+            [
+              28,
+              95
+            ],
+            [
+              160,
+              236
+            ],
+            [
+              395,
+              422
+            ],
+            [
+              779,
+              798
+            ]
+          ],
+          "unique_lines": 193
+        },
+        {
+          "path": "brokers/AlpacaAdapter.js",
+          "sha256": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+          "ranges": [
+            [
+              36,
+              83
+            ],
+            [
+              703,
+              763
+            ],
+            [
+              806,
+              843
+            ],
+            [
+              1220,
+              1339
+            ]
+          ],
+          "unique_lines": 267
+        },
+        {
+          "path": "brokers/BrokerFactory.js",
+          "sha256": "3a5172db5d0b5b6deab3aedc494d6d289038a39b1ef5c6dc44015e582f988e6c",
+          "ranges": [
+            [
+              1,
+              65
+            ]
+          ],
+          "unique_lines": 65
+        },
+        {
+          "path": "brokers/BrokerRegistry.js",
+          "sha256": "2533590a406e3cc1572e4dc7734e9d1502a5c23bdaa658ad326e1e74ff5d5da2",
+          "ranges": [
+            [
+              1,
+              155
+            ]
+          ],
+          "unique_lines": 155
+        },
+        {
+          "path": "brokers/KrakenIBrokerAdapter.js",
+          "sha256": "8f7f045d5d7e6ec24088dc696601c8ee41522839878c3d3e7f6d9166262e6a52",
+          "ranges": [
+            [
+              14,
+              76
+            ],
+            [
+              159,
+              285
+            ],
+            [
+              317,
+              330
+            ],
+            [
+              363,
+              435
+            ]
+          ],
+          "unique_lines": 277
+        },
+        {
+          "path": "config/internals.json",
+          "sha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+          "ranges": [
+            [
+              11,
+              57
+            ],
+            [
+              208,
+              310
+            ],
+            [
+              1404,
+              1422
+            ],
+            [
+              2679,
+              2815
+            ]
+          ],
+          "unique_lines": 306
+        },
+        {
+          "path": "config/settings.json",
+          "sha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+          "ranges": [
+            [
+              169,
+              419
+            ],
+            [
+              1540,
+              1650
+            ],
+            [
+              1655,
+              1695
+            ],
+            [
+              3152,
+              3167
+            ],
+            [
+              3568,
+              3750
+            ],
+            [
+              3817,
+              3931
+            ]
+          ],
+          "unique_lines": 717
+        },
+        {
+          "path": "core/BacktestRecorder.js",
+          "sha256": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6",
+          "ranges": [
+            [
+              140,
+              250
+            ],
+            [
+              568,
+              688
+            ]
+          ],
+          "unique_lines": 232
+        },
+        {
+          "path": "core/BacktestRunner.js",
+          "sha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e",
+          "ranges": [
+            [
+              1,
+              580
+            ]
+          ],
+          "unique_lines": 580
+        },
+        {
+          "path": "core/BotStateFrame.js",
+          "sha256": "873a02e9ee1ed1d0e484b05db41190dfabdaaaa35d614bc940770fd019aefb4e",
+          "ranges": [
+            [
+              1,
+              181
+            ]
+          ],
+          "unique_lines": 181
+        },
+        {
+          "path": "core/CandleAggregator.js",
+          "sha256": "905ebcd54e300cf3679d250e2e4c3ba93114f62ccf0325a47bc2177807f91a8a",
+          "ranges": [
+            [
+              1,
+              180
+            ]
+          ],
+          "unique_lines": 180
+        },
+        {
+          "path": "core/CandleProcessor.js",
+          "sha256": "ee750ecee3ea9bffea57687ba3470a9c9b336b4677c2fc7ffda0cab39f88ddd9",
+          "ranges": [
+            [
+              362,
+              580
+            ],
+            [
+              929,
+              1047
+            ]
+          ],
+          "unique_lines": 338
+        },
+        {
+          "path": "core/CandleStore.js",
+          "sha256": "4dfcd6b8af14c02f2f7c95e5967f5d6bd327f751b86a1b1c42923ec65e7cdfe0",
+          "ranges": [
+            [
+              16,
+              104
+            ]
+          ],
+          "unique_lines": 89
+        },
+        {
+          "path": "core/CryptoMarketFeed.js",
+          "sha256": "62cf9a4840c9ea8519c752ac09bd6854aba0b4887c5bb336cec50194dd74b489",
+          "ranges": [
+            [
+              50,
+              76
+            ],
+            [
+              253,
+              284
+            ]
+          ],
+          "unique_lines": 59
+        },
+        {
+          "path": "core/DashboardBroadcaster.js",
+          "sha256": "bb3c6543e1de4a156617e65bf86b6dcce8d23b1f3fefe5f2d642592076542b0b",
+          "ranges": [
+            [
+              18,
+              148
+            ]
+          ],
+          "unique_lines": 131
+        },
+        {
+          "path": "core/DecisionLedgerLogger.js",
+          "sha256": "367aa42bc0d6f2be49129b61190e446fe6b7ef806c8f6175227d36d6d0476fb1",
+          "ranges": [
+            [
+              1,
+              134
+            ]
+          ],
+          "unique_lines": 134
+        },
+        {
+          "path": "core/EnhancedPatternRecognition.js",
+          "sha256": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+          "ranges": [
+            [
+              163,
+              250
+            ],
+            [
+              378,
+              455
+            ],
+            [
+              594,
+              620
+            ],
+            [
+              678,
+              728
+            ]
+          ],
+          "unique_lines": 244
+        },
+        {
+          "path": "core/ExitContractManager.js",
+          "sha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+          "ranges": [
+            [
+              256,
+              426
+            ],
+            [
+              676,
+              800
+            ],
+            [
+              910,
+              1060
+            ]
+          ],
+          "unique_lines": 447
+        },
+        {
+          "path": "core/FeatureExtractor.js",
+          "sha256": "b5be346ab3c8d62be1c42b2ca81b7161ff1c26f7b9bbd918e1cdab352ae7daf4",
+          "ranges": [
+            [
+              22,
+              168
+            ]
+          ],
+          "unique_lines": 147
+        },
+        {
+          "path": "core/FeatureFlagManager.js",
+          "sha256": "38d64b660fe2a4e93efa6cd2c402c07d3596d641cd08ccf0fb01ed7806569efd",
+          "ranges": [
+            [
+              59,
+              164
+            ],
+            [
+              212,
+              223
+            ],
+            [
+              278,
+              303
+            ]
+          ],
+          "unique_lines": 144
+        },
+        {
+          "path": "core/FeeModel.js",
+          "sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+          "ranges": [
+            [
+              1,
+              174
+            ]
+          ],
+          "unique_lines": 174
+        },
+        {
+          "path": "core/ModuleAutoLoader.js",
+          "sha256": "182e0df810fd622767b0aa0ddda326210865b0ea8cc06185b25e08c35c716b78",
+          "ranges": [
+            [
+              59,
+              120
+            ],
+            [
+              167,
+              246
+            ],
+            [
+              306,
+              358
+            ]
+          ],
+          "unique_lines": 195
+        },
+        {
+          "path": "core/ModuleInitializer.js",
+          "sha256": "bda4267081c6b13cf64ce3d42be79bdb12e6f1161f98a47ac1f50e7b39d45beb",
+          "ranges": [
+            [
+              1,
+              39
+            ]
+          ],
+          "unique_lines": 39
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+          "ranges": [
+            [
+              39,
+              111
+            ],
+            [
+              177,
+              286
+            ],
+            [
+              405,
+              455
+            ],
+            [
+              1745,
+              1835
+            ],
+            [
+              1837,
+              1898
+            ],
+            [
+              2056,
+              2130
+            ],
+            [
+              2578,
+              2695
+            ],
+            [
+              3023,
+              3525
+            ],
+            [
+              3708,
+              3910
+            ],
+            [
+              4267,
+              4278
+            ],
+            [
+              4930,
+              4958
+            ],
+            [
+              4986,
+              5022
+            ],
+            [
+              5028,
+              5205
+            ],
+            [
+              5225,
+              5233
+            ],
+            [
+              5535,
+              5565
+            ],
+            [
+              5658,
+              5760
+            ]
+          ],
+          "unique_lines": 1685
+        },
+        {
+          "path": "core/OrderRouter.js",
+          "sha256": "2413addbfeb41edce08d11096c5a98d1b08d4a389519c7195bd3b2259cb6bf2b",
+          "ranges": [
+            [
+              31,
+              252
+            ]
+          ],
+          "unique_lines": 222
+        },
+        {
+          "path": "core/PIDController.js",
+          "sha256": "0547d70f57b72b1a6f44ea5562a4d21036c4b31bdd4bb24711e7959ac93213d4",
+          "ranges": [
+            [
+              1,
+              378
+            ]
+          ],
+          "unique_lines": 378
+        },
+        {
+          "path": "core/PatternBasedExitModel.js",
+          "sha256": "ab3976d2905f489c0d1d130fe310330cca78546c04906e8cd24998fe69dcba52",
+          "ranges": [
+            [
+              1,
+              144
+            ],
+            [
+              492,
+              529
+            ]
+          ],
+          "unique_lines": 182
+        },
+        {
+          "path": "core/PatternScope.js",
+          "sha256": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+          "ranges": [
+            [
+              1,
+              93
+            ]
+          ],
+          "unique_lines": 93
+        },
+        {
+          "path": "core/PerformanceAnalyzer.js",
+          "sha256": "c7c39eca75304124e1f9f197d0cd885759115dc7b3ade45c1ba0c5a5b8214ab2",
+          "ranges": [
+            [
+              55,
+              92
+            ],
+            [
+              177,
+              251
+            ],
+            [
+              1018,
+              1083
+            ]
+          ],
+          "unique_lines": 179
+        },
+        {
+          "path": "core/PnLTracker.js",
+          "sha256": "93d1dbd9d98e2f156e7a0dc65bb54d987cd37518c725a5c58b0fb085f04e407c",
+          "ranges": [
+            [
+              1,
+              90
+            ]
+          ],
+          "unique_lines": 90
+        },
+        {
+          "path": "core/PolicyBuilder.js",
+          "sha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+          "ranges": [
+            [
+              532,
+              574
+            ]
+          ],
+          "unique_lines": 43
+        },
+        {
+          "path": "core/ProfitExitPlanner.js",
+          "sha256": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3",
+          "ranges": [
+            [
+              298,
+              338
+            ]
+          ],
+          "unique_lines": 41
+        },
+        {
+          "path": "core/ReplayClosedCandleBoundary.js",
+          "sha256": "dae0b940c1f11321326472449cdb78fa2271ea00e8af5dea0e9943d8d292657e",
+          "ranges": [
+            [
+              1,
+              32
+            ]
+          ],
+          "unique_lines": 32
+        },
+        {
+          "path": "core/RiskManager.js",
+          "sha256": "4b7ba8b85de938eb410e2053764eb92f4799ffea8fd08e571afbaf48c19b23f0",
+          "ranges": [
+            [
+              1,
+              145
+            ]
+          ],
+          "unique_lines": 145
+        },
+        {
+          "path": "core/SessionRouter.js",
+          "sha256": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563",
+          "ranges": [
+            [
+              54,
+              153
+            ],
+            [
+              288,
+              366
+            ],
+            [
+              415,
+              527
+            ],
+            [
+              870,
+              900
+            ],
+            [
+              1063,
+              1126
+            ],
+            [
+              1169,
+              1244
+            ],
+            [
+              1327,
+              1701
+            ],
+            [
+              1830,
+              1951
+            ]
+          ],
+          "unique_lines": 960
+        },
+        {
+          "path": "core/SingletonLock.js",
+          "sha256": "b6e89a882656150397c35e58f0b6772c582ba638f398296fc9074434961f3c84",
+          "ranges": [
+            [
+              13,
+              163
+            ],
+            [
+              316,
+              380
+            ]
+          ],
+          "unique_lines": 216
+        },
+        {
+          "path": "core/StateManager.js",
+          "sha256": "9eb964c9622d1b4ec899b70fb4c84202e165d2a228dc65e3d047bd2d84ecccaf",
+          "ranges": [
+            [
+              522,
+              620
+            ],
+            [
+              698,
+              738
+            ],
+            [
+              810,
+              854
+            ],
+            [
+              926,
+              953
+            ],
+            [
+              1219,
+              1475
+            ],
+            [
+              1648,
+              1750
+            ],
+            [
+              1916,
+              2000
+            ],
+            [
+              3116,
+              3265
+            ],
+            [
+              3444,
+              3560
+            ],
+            [
+              4220,
+              4355
+            ],
+            [
+              4964,
+              5080
+            ]
+          ],
+          "unique_lines": 1178
+        },
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+          "ranges": [
+            [
+              817,
+              924
+            ],
+            [
+              975,
+              1025
+            ],
+            [
+              1216,
+              1305
+            ],
+            [
+              1540,
+              1630
+            ],
+            [
+              1710,
+              1785
+            ],
+            [
+              2075,
+              2125
+            ],
+            [
+              2130,
+              2218
+            ],
+            [
+              2270,
+              2410
+            ],
+            [
+              2600,
+              2630
+            ],
+            [
+              2778,
+              3065
+            ]
+          ],
+          "unique_lines": 1016
+        },
+        {
+          "path": "core/Supervisor.js",
+          "sha256": "42b3891f7685e496d7899a67ad077c740b0e72babfd93fd5be9370160c88a8ac",
+          "ranges": [
+            [
+              435,
+              541
+            ],
+            [
+              651,
+              754
+            ]
+          ],
+          "unique_lines": 211
+        },
+        {
+          "path": "core/SymbolTradingContext.js",
+          "sha256": "b51a97564d335c1d1687f58de52abeadf80603ecc93def6f9d4792c7c73e117f",
+          "ranges": [
+            [
+              45,
+              116
+            ]
+          ],
+          "unique_lines": 72
+        },
+        {
+          "path": "core/TRAIDecisionModule.js",
+          "sha256": "b0f50bb1a43f353ce8608812815a24dc5a35f335bf69a08500b508b32209d701",
+          "ranges": [
+            [
+              39,
+              171
+            ],
+            [
+              186,
+              358
+            ]
+          ],
+          "unique_lines": 306
+        },
+        {
+          "path": "core/TRAIPatternIntegration.js",
+          "sha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+          "ranges": [
+            [
+              23,
+              147
+            ]
+          ],
+          "unique_lines": 125
+        },
+        {
+          "path": "core/TraceSpine.js",
+          "sha256": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5",
+          "ranges": [
+            [
+              315,
+              335
+            ]
+          ],
+          "unique_lines": 21
+        },
+        {
+          "path": "core/TradeJournal.js",
+          "sha256": "b44734bdbc0db3f415c8a6da94b2472e03fa87f413bd3eeacdb21a79e7c51e97",
+          "ranges": [
+            [
+              649,
+              715
+            ],
+            [
+              847,
+              903
+            ],
+            [
+              1270,
+              1305
+            ]
+          ],
+          "unique_lines": 160
+        },
+        {
+          "path": "core/TradeJournalBridge.js",
+          "sha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+          "ranges": [
+            [
+              445,
+              483
+            ],
+            [
+              580,
+              681
+            ],
+            [
+              701,
+              789
+            ],
+            [
+              1009,
+              1093
+            ],
+            [
+              1545,
+              1661
+            ]
+          ],
+          "unique_lines": 432
+        },
+        {
+          "path": "core/TradeReplayCapture.js",
+          "sha256": "9486de296e800801415d41c752edbcccdf98646905d8e9fb15beef5eafef879a",
+          "ranges": [
+            [
+              96,
+              156
+            ],
+            [
+              217,
+              259
+            ],
+            [
+              285,
+              350
+            ]
+          ],
+          "unique_lines": 170
+        },
+        {
+          "path": "core/TradingLoop.js",
+          "sha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e",
+          "ranges": [
+            [
+              977,
+              1104
+            ],
+            [
+              1250,
+              1385
+            ],
+            [
+              1460,
+              1505
+            ],
+            [
+              1590,
+              1660
+            ],
+            [
+              1848,
+              1938
+            ],
+            [
+              1983,
+              2118
+            ],
+            [
+              2157,
+              2178
+            ]
+          ],
+          "unique_lines": 630
+        },
+        {
+          "path": "core/TtpCutoffEnforcer.js",
+          "sha256": "8f9fbdc66d6818c50916511c89e8346c14f420f065097f2cd3362cfc13256876",
+          "ranges": [
+            [
+              1,
+              94
+            ],
+            [
+              510,
+              640
+            ],
+            [
+              782,
+              845
+            ]
+          ],
+          "unique_lines": 289
+        },
+        {
+          "path": "core/UnifiedPatternMemory.js",
+          "sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+          "ranges": [
+            [
+              1,
+              464
+            ],
+            [
+              652,
+              972
+            ],
+            [
+              1033,
+              1142
+            ],
+            [
+              1145,
+              1210
+            ]
+          ],
+          "unique_lines": 961
+        },
+        {
+          "path": "core/WebSocketManager.js",
+          "sha256": "318df3b733589c19862a36edd4e19189120e780e88ae8b8b8fe1a8777df7e98b",
+          "ranges": [
+            [
+              22,
+              208
+            ],
+            [
+              289,
+              368
+            ]
+          ],
+          "unique_lines": 267
+        },
+        {
+          "path": "core/exit/StopLossChecker.js",
+          "sha256": "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d",
+          "ranges": [
+            [
+              1,
+              86
+            ]
+          ],
+          "unique_lines": 86
+        },
+        {
+          "path": "core/indicators/IndicatorEngine.js",
+          "sha256": "1d144ca06465809b222295d2fa7239f85442fbbdced854f9b2e4c57106392bf9",
+          "ranges": [
+            [
+              211,
+              248
+            ],
+            [
+              372,
+              410
+            ]
+          ],
+          "unique_lines": 77
+        },
+        {
+          "path": "core/persistent_llm_client.js",
+          "sha256": "fe775717cd69489036a244d890d5c50ec5daf2d27f75a2b8f228234a9e5b6039",
+          "ranges": [
+            [
+              1,
+              120
+            ],
+            [
+              180,
+              240
+            ]
+          ],
+          "unique_lines": 181
+        },
+        {
+          "path": "core/session-router/TransitionStore.js",
+          "sha256": "534cd8b626287720feaa9d44fa403ca5e07d238127ba12758e2b175674fec524",
+          "ranges": [
+            [
+              55,
+              66
+            ],
+            [
+              121,
+              174
+            ],
+            [
+              392,
+              435
+            ],
+            [
+              557,
+              629
+            ]
+          ],
+          "unique_lines": 183
+        },
+        {
+          "path": "core/trai_core.js",
+          "sha256": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810",
+          "ranges": [
+            [
+              40,
+              181
+            ],
+            [
+              265,
+              325
+            ],
+            [
+              372,
+              494
+            ],
+            [
+              780,
+              886
+            ]
+          ],
+          "unique_lines": 433
+        },
+        {
+          "path": "deploy/create-package.sh",
+          "sha256": "b40a8e666f22d08f18a69ef525fbd671bbf90fa6a637999d7ad53188917c69ea",
+          "ranges": [
+            [
+              1,
+              86
+            ]
+          ],
+          "unique_lines": 86
+        },
+        {
+          "path": "ecosystem.config.js",
+          "sha256": "26a2a68118ea16c2e3c06b75b51c3aed1fe89fc56fcb0912e5095fea9716b555",
+          "ranges": [
+            [
+              1,
+              103
+            ]
+          ],
+          "unique_lines": 103
+        },
+        {
+          "path": "foundation/ConfigLoader.js",
+          "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+          "ranges": [
+            [
+              24,
+              66
+            ],
+            [
+              335,
+              417
+            ],
+            [
+              435,
+              1080
+            ],
+            [
+              2185,
+              2358
+            ],
+            [
+              2498,
+              2571
+            ],
+            [
+              4222,
+              4402
+            ]
+          ],
+          "unique_lines": 1201
+        },
+        {
+          "path": "kraken_adapter_simple.js",
+          "sha256": "4078a049b53a52ec7b235dacf857b47ca92ef5bcff5d3617fb566cd25e7fc5bf",
+          "ranges": [
+            [
+              75,
+              150
+            ],
+            [
+              333,
+              410
+            ],
+            [
+              1059,
+              1158
+            ],
+            [
+              1245,
+              1295
+            ]
+          ],
+          "unique_lines": 305
+        },
+        {
+          "path": "modules/MultiTimeframeAdapter.js",
+          "sha256": "18fb966ad5e34782e24e7bc86e9b020f5a7cc647f2937ef57ec6c54a00f36e0a",
+          "ranges": [
+            [
+              60,
+              294
+            ]
+          ],
+          "unique_lines": 235
+        },
+        {
+          "path": "ogz-meta/claudito-logger.js",
+          "sha256": "94f42d5a5968baacfd2ed8f6601381330d28f1cc8a0267c8bbbfd0e42d426c7d",
+          "ranges": [
+            [
+              1,
+              170
+            ],
+            [
+              388,
+              402
+            ],
+            [
+              595,
+              680
+            ]
+          ],
+          "unique_lines": 271
+        },
+        {
+          "path": "ogzprime-ssl-server.js",
+          "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+          "ranges": [
+            [
+              80,
+              350
+            ],
+            [
+              505,
+              688
+            ],
+            [
+              825,
+              870
+            ],
+            [
+              1157,
+              1205
+            ],
+            [
+              1208,
+              1271
+            ],
+            [
+              1874,
+              2305
+            ],
+            [
+              2376,
+              2390
+            ]
+          ],
+          "unique_lines": 1061
+        },
+        {
+          "path": "package.json",
+          "sha256": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d",
+          "ranges": [
+            [
+              1,
+              85
+            ]
+          ],
+          "unique_lines": 85
+        },
+        {
+          "path": "pine-transpiler/core/PineRuntime.js",
+          "sha256": "129939e8794fb661f0a4ec0718259a653f75192ca11649df7e4b1e258d379a52",
+          "ranges": [
+            [
+              1,
+              175
+            ],
+            [
+              205,
+              254
+            ],
+            [
+              805,
+              866
+            ]
+          ],
+          "unique_lines": 287
+        },
+        {
+          "path": "pine-transpiler/core/PineStrategyBridge.js",
+          "sha256": "f3cee47a117158d2840b1e7601aff85c0cbb32c59ecdd429bdcc5670d98e33a6",
+          "ranges": [
+            [
+              1,
+              174
+            ]
+          ],
+          "unique_lines": 174
+        },
+        {
+          "path": "pine-transpiler/modules/SmartMoneySweep-v4.js",
+          "sha256": "37d840c7f199293d190cde43f10e40462ce34d4cca69e72dd36bd3eead3087dd",
+          "ranges": [
+            [
+              716,
+              730
+            ]
+          ],
+          "unique_lines": 15
+        },
+        {
+          "path": "pine-transpiler/tools/pine-import.js",
+          "sha256": "341ad22a8681d1ae320683631ff16bec8f288bbbd4ac757eed36b95ed77371a2",
+          "ranges": [
+            [
+              1,
+              73
+            ]
+          ],
+          "unique_lines": 73
+        },
+        {
+          "path": "public/command-center.html",
+          "sha256": "6bcaf43a6bf873c085a53851be362d6e7bc570fffd7e547e1481d0a9c7114fd2",
+          "ranges": [
+            [
+              90,
+              260
+            ],
+            [
+              320,
+              440
+            ],
+            [
+              620,
+              705
+            ]
+          ],
+          "unique_lines": 378
+        },
+        {
+          "path": "public/control-panel.html",
+          "sha256": "74488f13ea39e65935712b660934675aa37919a528d3cc859dd524d0da621dcd",
+          "ranges": [
+            [
+              34,
+              116
+            ]
+          ],
+          "unique_lines": 83
+        },
+        {
+          "path": "public/customer-control-panel.html",
+          "sha256": "2864d9863f41c2295473fc7e7f927cd117138487ce047dd331bdf10b75e777c7",
+          "ranges": [
+            [
+              582,
+              674
+            ]
+          ],
+          "unique_lines": 93
+        },
+        {
+          "path": "public/distribution-portal.html",
+          "sha256": "0c001f0f072205de0c993ec80fba036b19577e2f28f4b1f429df3b6729ca1b1b",
+          "ranges": [
+            [
+              691,
+              735
+            ],
+            [
+              789,
+              832
+            ]
+          ],
+          "unique_lines": 89
+        },
+        {
+          "path": "public/index.html",
+          "sha256": "9e8938d7f4c92577d7ddbdf581b5b474a169677d44024986a093cf3ea92981b5",
+          "ranges": [
+            [
+              118,
+              185
+            ]
+          ],
+          "unique_lines": 68
+        },
+        {
+          "path": "public/js/command-palette.js",
+          "sha256": "a7bfebc57c0a9c17f624aa6de51e893f17c3ccc0f483d944110163688e5dcbd5",
+          "ranges": [
+            [
+              410,
+              470
+            ],
+            [
+              590,
+              607
+            ]
+          ],
+          "unique_lines": 79
+        },
+        {
+          "path": "public/js/panels/configuration-settings.js",
+          "sha256": "cc187751605195eae2a9afbd69e56c90061bf59259a50413f15a300ca0ea6c43",
+          "ranges": [
+            [
+              430,
+              474
+            ],
+            [
+              500,
+              550
+            ]
+          ],
+          "unique_lines": 96
+        },
+        {
+          "path": "public/js/panels/live-report.js",
+          "sha256": "7d6e930c37d439ada3f25c5ca2c96ef917673178abbf1aafce7578ba42f9d242",
+          "ranges": [
+            [
+              929,
+              1000
+            ]
+          ],
+          "unique_lines": 72
+        },
+        {
+          "path": "public/js/run-frontend-empire-v2.js",
+          "sha256": "ea7891f80af511f6affad18a8e76af11493bed8ab94682283ee12aa102700c19",
+          "ranges": [
+            [
+              1,
+              110
+            ]
+          ],
+          "unique_lines": 110
+        },
+        {
+          "path": "public/js/websocket.js",
+          "sha256": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+          "ranges": [
+            [
+              228,
+              267
+            ],
+            [
+              355,
+              452
+            ]
+          ],
+          "unique_lines": 138
+        },
+        {
+          "path": "public/pricing.html",
+          "sha256": "4cae45f5dec39868c14f04f1f7478c9bfdaeaae6aad7b2d82113c2a1afc38dbe",
+          "ranges": [
+            [
+              40,
+              130
+            ],
+            [
+              150,
+              181
+            ]
+          ],
+          "unique_lines": 123
+        },
+        {
+          "path": "public/proof/index.html",
+          "sha256": "4777d0f7586a6eb160eaa621c1aabfa31ca3802d9f826c3f905716b64235aa8a",
+          "ranges": [
+            [
+              176,
+              220
+            ]
+          ],
+          "unique_lines": 45
+        },
+        {
+          "path": "public/proof/track-record/app.js",
+          "sha256": "a0cfa41b06e16dc4c46b8a690558933f8487695671091d8b683a12cb1f10833e",
+          "ranges": [
+            [
+              1,
+              50
+            ]
+          ],
+          "unique_lines": 50
+        },
+        {
+          "path": "public/stripe-checkout.js",
+          "sha256": "262a7b9a515f51539b71f13c6f53dfbcc102121800b591ac5641e199519203ef",
+          "ranges": [
+            [
+              1,
+              131
+            ]
+          ],
+          "unique_lines": 131
+        },
+        {
+          "path": "public/success.html",
+          "sha256": "cf5279e475c72ed39f12e7c2207de5244cdda8f2df1e5a5312de21220c3b4f18",
+          "ranges": [
+            [
+              1,
+              30
+            ]
+          ],
+          "unique_lines": 30
+        },
+        {
+          "path": "public/unified-dashboard-v2.html",
+          "sha256": "44ca3bb384237163220cdca0b92d6d4bd1082c571b260ded73c0e8be4e9c4f2f",
+          "ranges": [
+            [
+              1110,
+              1160
+            ]
+          ],
+          "unique_lines": 51
+        },
+        {
+          "path": "run-empire-v2.js",
+          "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+          "ranges": [
+            [
+              1,
+              240
+            ],
+            [
+              249,
+              309
+            ],
+            [
+              374,
+              413
+            ],
+            [
+              477,
+              507
+            ],
+            [
+              611,
+              1558
+            ],
+            [
+              1679,
+              1827
+            ],
+            [
+              1976,
+              2164
+            ],
+            [
+              3097,
+              3179
+            ],
+            [
+              3303,
+              3430
+            ],
+            [
+              3480,
+              3614
+            ],
+            [
+              3633,
+              3661
+            ],
+            [
+              3868,
+              4050
+            ]
+          ],
+          "unique_lines": 2216
+        },
+        {
+          "path": "scripts/supervisor-daemon.js",
+          "sha256": "4da0a416174ab0aa9e4ef496215a4980db04cc5c82f91ab2a469e20e4cf4048c",
+          "ranges": [
+            [
+              31,
+              95
+            ],
+            [
+              120,
+              575
+            ]
+          ],
+          "unique_lines": 521
+        },
+        {
+          "path": "scripts/test-isolated.py",
+          "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+          "ranges": [
+            [
+              1,
+              114
+            ]
+          ],
+          "unique_lines": 114
+        },
+        {
+          "path": "server/dashboard-session-auth.js",
+          "sha256": "75db263f518c07ae28ec9f84331daa60f7f791b92dd9388e8493ce0709722b23",
+          "ranges": [
+            [
+              1,
+              135
+            ]
+          ],
+          "unique_lines": 135
+        },
+        {
+          "path": "server/stock-data-adapter.js",
+          "sha256": "e35b6de160938660a8288daa6c5b675955fe37a7284195953341aac2029e13a6",
+          "ranges": [
+            [
+              62,
+              115
+            ]
+          ],
+          "unique_lines": 54
+        },
+        {
+          "path": "start-ogzprime.sh",
+          "sha256": "d4af8a3e48dbd13a18b79f022ede0f7dbbb237d36339d3259675999d4cbded1c",
+          "ranges": [
+            [
+              1,
+              49
+            ]
+          ],
+          "unique_lines": 49
+        },
+        {
+          "path": "tools/single-backtest.js",
+          "sha256": "5417027ed2cb97420f8638408cc086978ec72d1ed9827f8167cadefdd406ccc4",
+          "ranges": [
+            [
+              1,
+              187
+            ]
+          ],
+          "unique_lines": 187
+        },
+        {
+          "path": "trai_brain/read_only_tools.js",
+          "sha256": "281e849c3d7384de7bda7f804e1b6e5e7df8d82d691f8bfc81d9c9038441d143",
+          "ranges": [
+            [
+              1,
+              127
+            ]
+          ],
+          "unique_lines": 127
+        },
+        {
+          "path": "trai_brain/trai_core.js",
+          "sha256": "e6932156b3cac221eb134df55af716316299b7b319ae5750ed9a93d19d462f55",
+          "ranges": [
+            [
+              1,
+              9
+            ]
+          ],
+          "unique_lines": 9
+        }
+      ],
+      "separately_checked_requirement_reread": [
+        {
+          "path": "ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md",
+          "sha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+          "ranges": [
+            [
+              1,
+              168
+            ],
+            [
+              234,
+              252
+            ]
+          ],
+          "unique_lines": 187
+        }
+      ]
+    }
+  },
+  "source_comparison": {
+    "pair_common_files": 78,
+    "a_only_files": 37,
+    "b_only_files": 17,
+    "pair_union_files": 132,
+    "first_round_unique_files": 197,
+    "all_rounds_unique_files": 228,
+    "pair_files_not_in_first_round_identity_set": [
+      ".github/workflows/ci.yml",
+      ".github/workflows/deploy.yml",
+      "Dockerfile",
+      "TierFeatureFlags.js",
+      "TradingProfileManager.js",
+      "backtest.sh",
+      "backtest/backtest-api.js",
+      "core/CandleAggregator.js",
+      "core/CryptoMarketFeed.js",
+      "core/RuntimeAuditSink.js",
+      "foundation/MarketCalendar.js",
+      "foundation/ohlc-normalize.js",
+      "instrument.js",
+      "pine-transpiler/core/PineFeatureScanner.js",
+      "pine-transpiler/core/PineRuntime.js",
+      "pine-transpiler/core/PineStrategyBridge.js",
+      "pine-transpiler/modules/SmartMoneySweep-v4.js",
+      "pine-transpiler/tools/pine-import.js",
+      "public/command-center.html",
+      "public/customer-control-panel.html",
+      "public/distribution-portal.html",
+      "public/features.html",
+      "public/index.html",
+      "public/pricing.html",
+      "public/proof/index.html",
+      "public/settings.html",
+      "public/stripe-checkout.js",
+      "public/success.html",
+      "server/stock-data-adapter.js",
+      "tools/fee-profiles.js",
+      "tools/tuning-profiles.js"
+    ],
+    "identity_conflicts": [],
+    "current_hash_drift": []
+  },
+  "inherited_work": [
+    {
+      "path": "CHANGELOG.md",
+      "matches_baseline": true
+    },
+    {
+      "path": "config/internals.json",
+      "matches_baseline": true
+    },
+    {
+      "path": "config/settings.json",
+      "matches_baseline": true
+    },
+    {
+      "path": "core/ExitContractManager.js",
+      "matches_baseline": true
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "matches_baseline": true
+    },
+    {
+      "path": "core/StateManager.js",
+      "matches_baseline": true
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "matches_baseline": true
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "matches_baseline": true
+    },
+    {
+      "path": "core/dto/DecisionLedgerSchema.js",
+      "matches_baseline": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "matches_baseline": true
+    },
+    {
+      "path": "modules/DonchianBreakout.js",
+      "matches_baseline": true
+    },
+    {
+      "path": "modules/EMATrendRetest.js",
+      "matches_baseline": true
+    },
+    {
+      "path": "modules/PropSafeEMAPullback.js",
+      "matches_baseline": true
+    },
+    {
+      "path": "modules/RSI2MeanReversion.js",
+      "matches_baseline": true
+    },
+    {
+      "path": "modules/TimeSeriesMomentum.js",
+      "matches_baseline": true
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "matches_baseline": true
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "matches_baseline": true
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "matches_baseline": true
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "matches_baseline": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "matches_baseline": true
+    }
+  ],
+  "bounded_secret_pattern_scan": {
+    "packet_files_with_hits": [],
+    "limits": "Finite patterns are not a comprehensive secret audit. Synthetic input provenance and absence of copied data content were separately reviewed.",
+    "additional_patterns": [
+      "automation webhook URLs",
+      "Stripe public or private key-shaped literals",
+      "long assigned API or authentication tokens"
+    ],
+    "additional_pattern_hits": []
+  },
+  "runtime_activation": "none; research only",
+  "authority_recheck": {
+    "trigger": "Trey asked whether DeepSeek was needed or the answer already existed",
+    "path": "ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md",
+    "sha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+    "directly_reread_lines": [
+      34,
+      50,
+      51,
+      52,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96
+    ],
+    "finding": "Part A specifies up to 5% normal, with later boosted 7.5 and aggregate 25. Smaller normal allocations are not intrinsically violations. Exact boost/cap interaction not settled by this comparison."
+  }
+}

@@ -1,0 +1,1406 @@
+{
+  "scope": "Manual parent comparison after both originals froze. References identify overlaps, not a vote or exhaustive re-verification. Original headings and identities are in FIRST-ROUND-CLAIMS.json.",
+  "first_round_claim_count": 96,
+  "first_round_claims": [
+    {
+      "id": "D01",
+      "topic": "decisions",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/REPORT.md:87",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "D02",
+      "topic": "decisions",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/REPORT.md:89",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/PARENT-REVIEW.md",
+      "status": "corroborated_with_wording_correction",
+      "a": [
+        "F03"
+      ],
+      "b": [
+        "B06"
+      ],
+      "note": "Equal scores use existing candidate order. Earlier priority sorting can affect it; registration order is not the universal explanation. No confluence/upside comparator."
+    },
+    {
+      "id": "D03",
+      "topic": "decisions",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/REPORT.md:91",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "D04",
+      "topic": "decisions",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/REPORT.md:93",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "D05",
+      "topic": "decisions",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/REPORT.md:95",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "D06",
+      "topic": "decisions",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/REPORT.md:97",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "D07",
+      "topic": "decisions",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/REPORT.md:99",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "D08",
+      "topic": "decisions",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/REPORT.md:101",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "D09",
+      "topic": "decisions",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/REPORT.md:103",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "D10",
+      "topic": "decisions",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/REPORT.md:105",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "D11",
+      "topic": "decisions",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/REPORT.md:107",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "D12",
+      "topic": "decisions",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/REPORT.md:109",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "D13",
+      "topic": "decisions",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/REPORT.md:111",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "D14",
+      "topic": "decisions",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/REPORT.md:113",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "D15",
+      "topic": "decisions",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/REPORT.md:115",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "D16",
+      "topic": "decisions",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/REPORT.md:117",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "D17",
+      "topic": "decisions",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/REPORT.md:119",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/PARENT-REVIEW.md",
+      "status": "partially_corroborated_policy_qualified",
+      "a": [
+        "F04",
+        "F05"
+      ],
+      "b": [
+        "B05",
+        "B07"
+      ],
+      "note": "PID connectivity and cap mechanics recur. Base allocation alone does not resolve the normal/boosted policy. Direct Part A reread confirms up to 5% normal; that upper bound is already decided."
+    },
+    {
+      "id": "D18",
+      "topic": "decisions",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/REPORT.md:121",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "D19",
+      "topic": "decisions",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/REPORT.md:123",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "D20",
+      "topic": "decisions",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/REPORT.md:125",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "D21",
+      "topic": "decisions",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/REPORT.md:127",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/PARENT-REVIEW.md",
+      "status": "partial_architecture_overlap_only",
+      "a": [
+        "ARCHITECTURE.md:65"
+      ],
+      "b": [
+        "ARCHITECTURE.md:89"
+      ],
+      "note": "Passive observer authority agrees; score units and persistence mismatches were not independently reproduced."
+    },
+    {
+      "id": "D22",
+      "topic": "decisions",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/REPORT.md:129",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/PARENT-REVIEW.md",
+      "status": "different_guarantee_not_reestablished",
+      "a": [
+        "ARCHITECTURE.md:35"
+      ],
+      "b": [
+        "ARCHITECTURE.md:63"
+      ],
+      "note": "Pending capital and per-asset exclusion do not establish correct global position counts."
+    },
+    {
+      "id": "D23",
+      "topic": "decisions",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/REPORT.md:131",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "S01",
+      "topic": "sizing",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/REPORT.md:61",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/PARENT-REVIEW.md",
+      "status": "corroborated_mechanics_policy_qualified",
+      "a": [
+        "F04"
+      ],
+      "b": [
+        "B05"
+      ],
+      "note": "Same denominators/caps; no authority to infer a new sizing curve or remove permitted limits. Direct Part A reread confirms up to 5% normal; that upper bound is already decided."
+    },
+    {
+      "id": "S02",
+      "topic": "sizing",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/REPORT.md:65",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "S03",
+      "topic": "sizing",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/REPORT.md:69",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "S04",
+      "topic": "sizing",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/REPORT.md:73",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "S05",
+      "topic": "sizing",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/REPORT.md:75",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "S06",
+      "topic": "sizing",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/REPORT.md:81",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/PARENT-REVIEW.md",
+      "status": "different_guarantee_not_reestablished",
+      "a": [
+        "ARCHITECTURE.md:35"
+      ],
+      "b": [
+        "ARCHITECTURE.md:63"
+      ],
+      "note": "Both map reservations; neither re-establishes this durable-pending global-count defect."
+    },
+    {
+      "id": "S07",
+      "topic": "sizing",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/REPORT.md:85",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "S08",
+      "topic": "sizing",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/REPORT.md:89",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/PARENT-REVIEW.md",
+      "status": "different_route_not_reestablished",
+      "a": [
+        "ARCHITECTURE.md:37"
+      ],
+      "b": [
+        "ARCHITECTURE.md:67"
+      ],
+      "note": "Native broker reconciliation is separate from the conditional webhook acknowledgement route."
+    },
+    {
+      "id": "S09",
+      "topic": "sizing",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/REPORT.md:93",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/PARENT-REVIEW.md",
+      "status": "different_route_not_reestablished",
+      "a": [
+        "ARCHITECTURE.md:37"
+      ],
+      "b": [
+        "ARCHITECTURE.md:67"
+      ],
+      "note": "Native broker unknown-receipt ownership does not prove the separate webhook retry boundary."
+    },
+    {
+      "id": "S10",
+      "topic": "sizing",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/REPORT.md:97",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "S11",
+      "topic": "sizing",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/REPORT.md:101",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "S12",
+      "topic": "sizing",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/REPORT.md:105",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "S13",
+      "topic": "sizing",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/REPORT.md:109",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "AC01",
+      "topic": "accounting",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/REPORT.md:74",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "AC02",
+      "topic": "accounting",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/REPORT.md:88",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "AC03",
+      "topic": "accounting",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/REPORT.md:98",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "AC04",
+      "topic": "accounting",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/REPORT.md:110",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "AC05",
+      "topic": "accounting",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/REPORT.md:124",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/PARENT-REVIEW.md",
+      "status": "corroborated_with_fixture_limits",
+      "a": [
+        "F06"
+      ],
+      "b": [
+        "B02"
+      ],
+      "note": "Same omitted window-end recorder projection. First actual-state +79 example and B's fake-state +10 are different experiments, not conflicting financial measurements."
+    },
+    {
+      "id": "AC06",
+      "topic": "accounting",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/REPORT.md:134",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "AC07",
+      "topic": "accounting",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/REPORT.md:146",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "AC08",
+      "topic": "accounting",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/REPORT.md:156",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "AC09",
+      "topic": "accounting",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/REPORT.md:168",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "AC10",
+      "topic": "accounting",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/REPORT.md:178",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "AC11",
+      "topic": "accounting",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/REPORT.md:186",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "AC12",
+      "topic": "accounting",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/REPORT.md:198",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/PARENT-REVIEW.md",
+      "status": "different_route_not_reestablished",
+      "a": [
+        "ARCHITECTURE.md:37"
+      ],
+      "b": [
+        "ARCHITECTURE.md:67"
+      ],
+      "note": "No new pair execution of the separate webhook path."
+    },
+    {
+      "id": "AC13",
+      "topic": "accounting",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/REPORT.md:208",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "AC14",
+      "topic": "accounting",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/REPORT.md:218",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "AC15",
+      "topic": "accounting",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/REPORT.md:228",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/PARENT-REVIEW.md",
+      "status": "corroborated_static_owner_gap",
+      "a": [
+        "F09"
+      ],
+      "b": [
+        "B04"
+      ],
+      "note": "No established surviving crash-flatten owner; no crash/account observation."
+    },
+    {
+      "id": "AC16",
+      "topic": "accounting",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/REPORT.md:240",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/PARENT-REVIEW.md",
+      "status": "partially_corroborated",
+      "a": [
+        "F14"
+      ],
+      "b": [
+        "ARCHITECTURE.md:111"
+      ],
+      "note": "A repeats missing publication scope; both find actual writer and disabled gate. Other net/partial projection details remain first-round evidence."
+    },
+    {
+      "id": "AC17",
+      "topic": "accounting",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/REPORT.md:250",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "EX01",
+      "topic": "exits",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/REPORT.md:51",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/PARENT-REVIEW.md",
+      "status": "reachability_premise_corrected",
+      "a": [
+        "ARCHITECTURE.md:83"
+      ],
+      "b": [],
+      "note": "Named legacy manager is hidden by CSS and inline styling. Unsupported handler remains, but visible clickable failure premise is withdrawn. B13 is a different page."
+    },
+    {
+      "id": "EX02",
+      "topic": "exits",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/REPORT.md:63",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "EX03",
+      "topic": "exits",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/REPORT.md:77",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "EX04",
+      "topic": "exits",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/REPORT.md:91",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "EX05",
+      "topic": "exits",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/REPORT.md:105",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "EX06",
+      "topic": "exits",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/REPORT.md:119",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/PARENT-REVIEW.md",
+      "status": "different_route_not_reestablished",
+      "a": [
+        "ARCHITECTURE.md:37"
+      ],
+      "b": [
+        "ARCHITECTURE.md:67"
+      ],
+      "note": "Scoped native broker truth does not clear separate webhook account/venue ownership."
+    },
+    {
+      "id": "EX07",
+      "topic": "exits",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/REPORT.md:133",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/PARENT-REVIEW.md",
+      "status": "different_route_not_reestablished",
+      "a": [
+        "ARCHITECTURE.md:37"
+      ],
+      "b": [
+        "ARCHITECTURE.md:67"
+      ],
+      "note": "Native fill evidence does not clear webhook actual-price extraction."
+    },
+    {
+      "id": "EX08",
+      "topic": "exits",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/REPORT.md:147",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "EX09",
+      "topic": "exits",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/REPORT.md:161",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/PARENT-REVIEW.md",
+      "status": "corroborated_static_owner_gap",
+      "a": [
+        "F09"
+      ],
+      "b": [
+        "B04"
+      ],
+      "note": "Same required surviving-owner gap; no real flatten or crash."
+    },
+    {
+      "id": "L1",
+      "topic": "learning",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/learning/REPORT.md:58",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/learning/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "L2",
+      "topic": "learning",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/learning/REPORT.md:68",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/learning/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "L3",
+      "topic": "learning",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/learning/REPORT.md:78",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/learning/PARENT-REVIEW.md",
+      "status": "partially_corroborated_actual_component",
+      "a": [
+        "F01"
+      ],
+      "b": [
+        "B01"
+      ],
+      "note": "Both reproduce learned input loading with persistence false. Learning-off outcome writes are a separate first-round subclaim."
+    },
+    {
+      "id": "L4",
+      "topic": "learning",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/learning/REPORT.md:102",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/learning/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "L5",
+      "topic": "learning",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/learning/REPORT.md:108",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/learning/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "L6",
+      "topic": "learning",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/learning/REPORT.md:118",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/learning/PARENT-REVIEW.md",
+      "status": "corroborated_actual_producer_consumer",
+      "a": [
+        "F02"
+      ],
+      "b": [],
+      "note": "A actual pack builder/load/evaluate reproduces incompatible dimension keys. B does not independently re-establish the mismatch."
+    },
+    {
+      "id": "L7",
+      "topic": "learning",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/learning/REPORT.md:126",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/learning/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "L8",
+      "topic": "learning",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/learning/REPORT.md:148",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/learning/PARENT-REVIEW.md",
+      "status": "partially_corroborated",
+      "a": [
+        "F05",
+        "ARCHITECTURE.md:65"
+      ],
+      "b": [
+        "B07",
+        "B08",
+        "ARCHITECTURE.md:89"
+      ],
+      "note": "PID and optional model/tool wiring recur; not every metric, flag or statistical claim was rechecked."
+    },
+    {
+      "id": "R01",
+      "topic": "reconciliation",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation/REPORT.md:52",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation/PARENT-REVIEW.md",
+      "status": "corroborated_static_owner_gap",
+      "a": [
+        "F09"
+      ],
+      "b": [
+        "B04"
+      ],
+      "note": "Same owner requirement; live account presence remains unknown."
+    },
+    {
+      "id": "R02",
+      "topic": "reconciliation",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation/REPORT.md:64",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "R03",
+      "topic": "reconciliation",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation/REPORT.md:78",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "R04",
+      "topic": "reconciliation",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation/REPORT.md:90",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "R05",
+      "topic": "reconciliation",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation/REPORT.md:100",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "R06",
+      "topic": "reconciliation",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation/REPORT.md:112",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "R07",
+      "topic": "reconciliation",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation/REPORT.md:122",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "R08",
+      "topic": "reconciliation",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation/REPORT.md:132",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "R09",
+      "topic": "reconciliation",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation/REPORT.md:142",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation/PARENT-REVIEW.md",
+      "status": "related_map_not_exact_policy_recheck",
+      "a": [
+        "FINDINGS.md:191"
+      ],
+      "b": [],
+      "note": "General reporting-only risk/kill-switch mapping is compatible; explicit 50% daily threshold and denominator remain the first report's bounded finding."
+    },
+    {
+      "id": "R10",
+      "topic": "reconciliation",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation/REPORT.md:152",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation/PARENT-REVIEW.md",
+      "status": "partially_corroborated_actual_transport",
+      "a": [
+        "FINDINGS.md:191"
+      ],
+      "b": [
+        "B03"
+      ],
+      "note": "B actual relay callback confirms pause/resume omission with a settings positive control. Legacy CLI KillSwitch portion remains separate; B13 is another page."
+    },
+    {
+      "id": "R11",
+      "topic": "reconciliation",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation/REPORT.md:164",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "R12",
+      "topic": "reconciliation",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation/REPORT.md:176",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "T01",
+      "topic": "trai",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/REPORT.md:50",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "T02",
+      "topic": "trai",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/REPORT.md:56",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/PARENT-REVIEW.md",
+      "status": "corroborated_static_boundary",
+      "a": [
+        "F10"
+      ],
+      "b": [
+        "B09"
+      ],
+      "note": "Provider-backed HTTP is outside app session gate. External proxy exposure and actual cost remain unknown."
+    },
+    {
+      "id": "T03",
+      "topic": "trai",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/REPORT.md:62",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/PARENT-REVIEW.md",
+      "status": "partially_corroborated",
+      "a": [
+        "F10"
+      ],
+      "b": [],
+      "note": "A traces caller budget handoff; concurrency, completion and timeout subclaims were not independently re-established."
+    },
+    {
+      "id": "T04",
+      "topic": "trai",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/REPORT.md:70",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "T05",
+      "topic": "trai",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/REPORT.md:78",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "T06",
+      "topic": "trai",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/REPORT.md:84",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/PARENT-REVIEW.md",
+      "status": "partially_corroborated_actual_component",
+      "a": [
+        "F01"
+      ],
+      "b": [
+        "B01"
+      ],
+      "note": "Both reproduce UPM backtest read; separate TRAI learning flag and pack getter branches remain first evidence."
+    },
+    {
+      "id": "T07",
+      "topic": "trai",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/REPORT.md:90",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "T08",
+      "topic": "trai",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/REPORT.md:96",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/PARENT-REVIEW.md",
+      "status": "corroborated_actual_producer_consumer",
+      "a": [
+        "F02"
+      ],
+      "b": [],
+      "note": "Same generated-dimension mismatch, with fresh actual producer/consumer evidence."
+    },
+    {
+      "id": "T09",
+      "topic": "trai",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/REPORT.md:102",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/PARENT-REVIEW.md",
+      "status": "partially_corroborated",
+      "a": [
+        "ARCHITECTURE.md:65"
+      ],
+      "b": [
+        "ARCHITECTURE.md:89"
+      ],
+      "note": "Async observer/null execution handoff corroborated as source wiring; log/summary-path mismatches not independently reproduced."
+    },
+    {
+      "id": "T10",
+      "topic": "trai",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/REPORT.md:110",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "T11",
+      "topic": "trai",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/REPORT.md:118",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    },
+    {
+      "id": "T12",
+      "topic": "trai",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/REPORT.md:128",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/PARENT-REVIEW.md",
+      "status": "pair_wording_qualified_not_overturned",
+      "a": [
+        "ARCHITECTURE.md:65"
+      ],
+      "b": [
+        "ARCHITECTURE.md:89"
+      ],
+      "note": "B's semantic/static-context phrase overstates prompt proof. Current builder includes category name and journal memory, not loaded category body. Cross-scope and object-stringification subclaims remain first evidence."
+    },
+    {
+      "id": "T13",
+      "topic": "trai",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/REPORT.md:136",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/PARENT-REVIEW.md",
+      "status": "partially_corroborated",
+      "a": [
+        "ARCHITECTURE.md:65"
+      ],
+      "b": [
+        "ARCHITECTURE.md:89"
+      ],
+      "note": "Named tools without an executing loop recur. Other alternate/Python/voice/video branches were not all re-established."
+    },
+    {
+      "id": "T14",
+      "topic": "trai",
+      "original_reference": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/REPORT.md:152",
+      "parent_review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/PARENT-REVIEW.md",
+      "status": "not_independently_reestablished_by_pair",
+      "a": [],
+      "b": [],
+      "note": "No comparable claim-level result in the fresh pair; preserve original evidence and parent limitations. Omission does not overturn or clear this claim."
+    }
+  ],
+  "pair_findings": [
+    {
+      "seat": "a",
+      "id": "F01",
+      "first_round_ids": [
+        "L3",
+        "T06"
+      ],
+      "other_seat_references": [
+        "B01"
+      ],
+      "relation": "same_actual_read_mechanism",
+      "limit": "Different synthetic configuration setups; no real bank observed."
+    },
+    {
+      "seat": "a",
+      "id": "F02",
+      "first_round_ids": [
+        "L6",
+        "T08"
+      ],
+      "other_seat_references": [],
+      "relation": "same_actual_contract",
+      "limit": "B mapping does not independently establish dimension compatibility."
+    },
+    {
+      "seat": "a",
+      "id": "F03",
+      "first_round_ids": [
+        "D02"
+      ],
+      "other_seat_references": [
+        "B06"
+      ],
+      "relation": "same_selection_mechanics",
+      "limit": "Use existing candidate order wording."
+    },
+    {
+      "seat": "a",
+      "id": "F04",
+      "first_round_ids": [
+        "S01",
+        "D17"
+      ],
+      "other_seat_references": [
+        "B05"
+      ],
+      "relation": "mechanics_agree_normal_upper_bound_set_boost_interaction_unestablished",
+      "limit": "Permitted caps and dynamic allocation require interpretation; not a vote. Both fixed-normal-size inferences are qualified by Trey's explicit up-to wording."
+    },
+    {
+      "seat": "a",
+      "id": "F05",
+      "first_round_ids": [
+        "D17",
+        "L8"
+      ],
+      "other_seat_references": [
+        "B07"
+      ],
+      "relation": "same_bounded_caller_gap",
+      "limit": "Search absence is bounded; not all learning is missing."
+    },
+    {
+      "seat": "a",
+      "id": "F06",
+      "first_round_ids": [
+        "AC05"
+      ],
+      "other_seat_references": [
+        "B02"
+      ],
+      "relation": "same_projection_gap",
+      "limit": "A static; B actual runner with fake state; first actual StateManager."
+    },
+    {
+      "seat": "a",
+      "id": "F07",
+      "first_round_ids": [],
+      "other_seat_references": [
+        "B10"
+      ],
+      "relation": "overlapping_product_path",
+      "limit": "A missing production submission; B adds generic OHLC-to-trade result."
+    },
+    {
+      "seat": "a",
+      "id": "F08",
+      "first_round_ids": [],
+      "other_seat_references": [
+        "ARCHITECTURE.md:97"
+      ],
+      "relation": "compatible_mapping",
+      "limit": "B maps Pine registration limit; no automatic installation or full parity proven."
+    },
+    {
+      "seat": "a",
+      "id": "F09",
+      "first_round_ids": [
+        "AC15",
+        "EX09",
+        "R01"
+      ],
+      "other_seat_references": [
+        "B04"
+      ],
+      "relation": "same_static_owner_gap",
+      "limit": "No actual exposed account or crash observed."
+    },
+    {
+      "seat": "a",
+      "id": "F10",
+      "first_round_ids": [
+        "T02",
+        "T03"
+      ],
+      "other_seat_references": [
+        "B09"
+      ],
+      "relation": "same_http_boundary_partial_budget_overlap",
+      "limit": "Access and budget evidence are distinct; external exposure unknown."
+    },
+    {
+      "seat": "a",
+      "id": "F11",
+      "first_round_ids": [],
+      "other_seat_references": [
+        "B11"
+      ],
+      "relation": "same_checkout_mapping",
+      "limit": "Earlier parent customer-path report also found it; outside first seven topic finding IDs."
+    },
+    {
+      "seat": "a",
+      "id": "F12",
+      "first_round_ids": [],
+      "other_seat_references": [
+        "B11"
+      ],
+      "relation": "same_offer_mismatch",
+      "limit": "No actual Stripe session or charge inspected."
+    },
+    {
+      "seat": "a",
+      "id": "F13",
+      "first_round_ids": [],
+      "other_seat_references": [
+        "B12"
+      ],
+      "relation": "same_fulfillment_boundary",
+      "limit": "External automation is unknown, not declared absent."
+    },
+    {
+      "seat": "a",
+      "id": "F14",
+      "first_round_ids": [
+        "AC16"
+      ],
+      "other_seat_references": [
+        "ARCHITECTURE.md:111"
+      ],
+      "relation": "partial_corroboration",
+      "limit": "B proves writer/gate only; A adds scope projection. Corrects earlier Exits absence narrative."
+    },
+    {
+      "seat": "a",
+      "id": "F15",
+      "first_round_ids": [],
+      "other_seat_references": [],
+      "relation": "additional_pair_coverage",
+      "limit": "Stock-only named typed fee profiles; no crypto schedule invented."
+    },
+    {
+      "seat": "b",
+      "id": "B01",
+      "first_round_ids": [
+        "L3",
+        "T06"
+      ],
+      "other_seat_references": [
+        "F01"
+      ],
+      "relation": "same_actual_read_mechanism",
+      "limit": "Fixture config differs; read behavior agrees."
+    },
+    {
+      "seat": "b",
+      "id": "B02",
+      "first_round_ids": [
+        "AC05"
+      ],
+      "other_seat_references": [
+        "F06"
+      ],
+      "relation": "same_projection_gap",
+      "limit": "Synthetic close amount is not independently measured actual StateManager PnL."
+    },
+    {
+      "seat": "b",
+      "id": "B03",
+      "first_round_ids": [
+        "R10"
+      ],
+      "other_seat_references": [],
+      "relation": "additional_pair_component_proof",
+      "limit": "Actual relay callback; zero pause/resume forward, settings positive control."
+    },
+    {
+      "seat": "b",
+      "id": "B04",
+      "first_round_ids": [
+        "AC15",
+        "EX09",
+        "R01"
+      ],
+      "other_seat_references": [
+        "F09"
+      ],
+      "relation": "same_static_owner_gap",
+      "limit": "Surviving authority not established."
+    },
+    {
+      "seat": "b",
+      "id": "B05",
+      "first_round_ids": [
+        "S01",
+        "D17"
+      ],
+      "other_seat_references": [
+        "F04"
+      ],
+      "relation": "mechanics_agree_normal_upper_bound_set_boost_interaction_unestablished",
+      "limit": "Cap masking is real; lower base alone is not policy proof. Both fixed-normal-size inferences are qualified by Trey's explicit up-to wording."
+    },
+    {
+      "seat": "b",
+      "id": "B06",
+      "first_round_ids": [
+        "D02"
+      ],
+      "other_seat_references": [
+        "F03"
+      ],
+      "relation": "same_selection_mechanics",
+      "limit": "No required confluence/upside tie-break."
+    },
+    {
+      "seat": "b",
+      "id": "B07",
+      "first_round_ids": [
+        "D17",
+        "L8"
+      ],
+      "other_seat_references": [
+        "F05"
+      ],
+      "relation": "same_bounded_caller_gap",
+      "limit": "Enabled PID is not an established active feedback edge."
+    },
+    {
+      "seat": "b",
+      "id": "B08",
+      "first_round_ids": [
+        "L8"
+      ],
+      "other_seat_references": [],
+      "relation": "related_optional_path_detail",
+      "limit": "Tracking callbacks do not establish evaluation; no new authority authorized."
+    },
+    {
+      "seat": "b",
+      "id": "B09",
+      "first_round_ids": [
+        "T02"
+      ],
+      "other_seat_references": [
+        "F10"
+      ],
+      "relation": "same_http_boundary",
+      "limit": "Bind/proxy/provider availability limits remain."
+    },
+    {
+      "seat": "b",
+      "id": "B10",
+      "first_round_ids": [],
+      "other_seat_references": [
+        "F07"
+      ],
+      "relation": "overlapping_path_additional_component_result",
+      "limit": "Generic OHLC input becomes invented trade metrics; legitimate imports remain separate."
+    },
+    {
+      "seat": "b",
+      "id": "B11",
+      "first_round_ids": [],
+      "other_seat_references": [
+        "F11",
+        "F12"
+      ],
+      "relation": "same_checkout_and_offer_mismatch",
+      "limit": "Matches prior parent customer-path inspection, not seven-topic ID duplication."
+    },
+    {
+      "seat": "b",
+      "id": "B12",
+      "first_round_ids": [],
+      "other_seat_references": [
+        "F13"
+      ],
+      "relation": "same_fulfillment_boundary",
+      "limit": "Local tier config and static success are not verified entitlement."
+    },
+    {
+      "seat": "b",
+      "id": "B13",
+      "first_round_ids": [],
+      "other_seat_references": [],
+      "relation": "additional_page_coverage",
+      "limit": "Customer-control-panel is separate from hidden legacy manager and modern scoped stop editor."
+    },
+    {
+      "seat": "b",
+      "id": "B14",
+      "first_round_ids": [],
+      "other_seat_references": [],
+      "relation": "additional_deployment_coverage",
+      "limit": "Missing launcher is also a Docker RUN chmod obstacle; no build performed."
+    }
+  ]
+}

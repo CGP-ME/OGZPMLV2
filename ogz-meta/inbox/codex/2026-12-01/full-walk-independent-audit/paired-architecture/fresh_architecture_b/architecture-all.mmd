@@ -1,0 +1,157 @@
+flowchart LR
+  launcher["Canonical launcher and PM2 definition"]
+  config["ConfigLoader and two canonical JSON sources"]
+  secrets["Role-specific credential resolution"]
+  bot["Trading runner and singleton owner"]
+  autoload["Module auto-loader"]
+  session["SessionRouter and native-feed recovery"]
+  transition["TransitionStore"]
+  alpaca["Alpaca adapter"]
+  kraken["Kraken wrapper and native adapter"]
+  providers["Broker REST and WebSocket services"]
+  otherbrokers["Broker registry and alternate adapters"]
+  ingress["CandleProcessor and closed-bar boundary"]
+  candles["CandleStore and symbol/timeframe contexts"]
+  indicators["IndicatorEngine and native MTF adapter"]
+  loop["TradingLoop"]
+  strategies["Native strategy modules"]
+  orchestrator["StrategyOrchestrator"]
+  executor["OrderExecutor"]
+  router["OrderRouter"]
+  simulation["Paper/backtest execution simulation"]
+  state["StateManager"]
+  policy["ExitContractManager, PolicyBuilder and ProfitExitPlanner"]
+  fees["FeeModel"]
+  ttp["TtpCutoffEnforcer and evaluation gates"]
+  journalbridge["TradeJournalBridge"]
+  journal["TradeJournal / JournalReport"]
+  replay["TradeReplayCapture"]
+  telemetry["TraceSpine and DecisionLedgerLogger"]
+  performance["RiskManager, PnLTracker, PerformanceAnalyzer"]
+  features["FeatureExtractor and EnhancedPatternRecognition"]
+  banks["UnifiedPatternMemory and five bank categories"]
+  pid["PIDController"]
+  dynamic["DynamicPositionSizer"]
+  patternexit["PatternBasedExitModel"]
+  trai["TRAIDecisionModule and TRAI core"]
+  brain["TRAI pattern pack, semantic memory and static brain"]
+  readtools["TRAI read-only toolbox"]
+  llm["PersistentLLMClient and external LLM/search providers"]
+  backtestentry["CLI and typed backtest run descriptor"]
+  backtestrunner["BacktestRunner"]
+  recorder["BacktestRecorder and report artifacts"]
+  oldbacktest["Standalone backtest API / other engines"]
+  pine["Pine importer, runtime, strategy bridge and parity tools"]
+  relay["HTTP/WS dashboard relay"]
+  auth["Dashboard session and one-use ticket store"]
+  botws["Bot WebSocketManager"]
+  browser["Current dashboard and settings/control browser"]
+  displayfeeds["Relay-owned display market feeds"]
+  webtrai["HTTP TRAI/news/whale routes"]
+  csv["Command Center CSV report viewer"]
+  pricing["Marketing and pricing pages"]
+  checkout["Stripe checkout service"]
+  stripe["Stripe and external fulfillment boundary"]
+  success["Static success and legacy customer/distribution pages"]
+  tiers["TierFeatureFlags and FeatureFlagManager"]
+  proof["TradingProofLogger and public proof renderers"]
+  supervisor["Supervisor daemon"]
+  deployment["Dockerfile and packaging script"]
+  launcher -->|"E001 resolve launch environment"| config
+  config -->|"E002 frozen runtime snapshot and receipt"| bot
+  secrets -.->|"E003 role dotenv/bootstrap resolution"| config
+  launcher -->|"E004 PM2 bot app"| bot
+  launcher -->|"E005 PM2 relay app"| relay
+  launcher -->|"E006 PM2 checkout app"| checkout
+  launcher -->|"E007 PM2 supervisor app"| supervisor
+  bot -->|"E008 loadAll"| autoload
+  bot -->|"E009 construct and start router"| session
+  session -->|"E010 record events / readStatus"| transition
+  session -->|"E011 connect, REST snapshot, native subscribe"| alpaca
+  session -->|"E012 connect / subscribe configured crypto frames"| kraken
+  alpaca -.->|"E013 native stock bars/account/order requests"| providers
+  kraken -.->|"E014 native crypto OHLC and order calls"| providers
+  otherbrokers -.->|"E015 factory-created alternate adapters"| router
+  alpaca -->|"E016 native closed/revision OHLC callback"| ingress
+  kraken -->|"E017 OHLC callback and REST backfill"| ingress
+  ingress -->|"E018 store/update and per-frame context"| candles
+  candles -->|"E019 context engines / native decision snapshot"| indicators
+  ingress -->|"E020 runTradingCycle and queued analysis"| loop
+  loop -->|"E021 evaluate scoped strategies"| orchestrator
+  strategies -->|"E022 evaluate result and exit contract hints"| orchestrator
+  indicators -->|"E023 native MTF score and strategy inputs"| orchestrator
+  orchestrator -->|"E024 winner, confidence, sizing multiplier, exitContract"| loop
+  loop -->|"E025 executeTrade"| executor
+  executor -->|"E026 same-asset guard and pending reservations"| state
+  config -->|"E027 entry sizing policy"| executor
+  executor -->|"E028 freeze exit policy at entry"| policy
+  state -->|"E029 trade snapshot for exit checks"| policy
+  policy -->|"E030 exit plan / reserved intent"| executor
+  executor -->|"E031 paper/backtest execution route"| simulation
+  executor -.->|"E032 broker execution and durable intent"| router
+  router -.->|"E033 adapter.placeBuyOrder/placeSellOrder"| providers
+  simulation -->|"E034 common execution completion"| state
+  fees -->|"E035 fee estimate and fee receipt"| executor
+  executor -->|"E036 completed entry/exit execution facts"| journalbridge
+  journalbridge -->|"E037 recordEntryFill / recordExit"| journal
+  journalbridge -->|"E038 capture entry / final exit / post-exit candle"| replay
+  executor -->|"E039 confirmed trade outcome"| performance
+  loop -->|"E040 decision and trace events"| telemetry
+  session -->|"E041 flatten affected source trade"| executor
+  ttp -.->|"E042 cutoff quarantine and scoped halt"| state
+  indicators -->|"E043 normalized feature vector input"| features
+  features -->|"E044 getConfidence / recordObservation / recordPattern"| banks
+  executor -->|"E045 closed trade feature outcome"| features
+  banks -.->|"E046 learned bank available to production pattern checker"| backtestrunner
+  config -.->|"E047 pid.enabled configuration only"| pid
+  bot -.->|"E048 dynamicPositionSizer = null"| dynamic
+  executor -.->|"E049 startTracking / stopTracking only"| patternexit
+  loop -.->|"E050 async processDecision"| trai
+  brain -.->|"E051 pattern pack and semantic/static context"| trai
+  trai -.->|"E052 processQuery / generateResponse"| llm
+  trai -.->|"E053 runReadOnlyTool method exists"| readtools
+  backtestentry -.->|"E054 BACKTEST_RUN_DESCRIPTOR_PATH"| config
+  bot -.->|"E055 loadHistoricalDataAndBacktest context"| backtestrunner
+  backtestrunner -.->|"E056 handleMarketData + runTradingCycle"| ingress
+  executor -.->|"E057 record executed closed trade"| recorder
+  backtestrunner -.->|"E058 terminal closePosition bypass"| state
+  recorder -.->|"E059 trades array -> final headline report"| backtestrunner
+  oldbacktest -.->|"E060 no canonical connection established"| recorder
+  pine -.->|"E061 generated evaluate interface; no active registration found"| strategies
+  browser -->|"E062 login and one-use WS ticket"| auth
+  auth -->|"E063 validate WS authentication"| relay
+  browser -->|"E064 save_settings and update_trade_stop"| relay
+  relay -->|"E065 forward settings/stop/chat/journal requests"| botws
+  browser -.->|"E066 pause/resume command intended connection"| botws
+  botws -->|"E067 saveSettings"| config
+  config -->|"E068 settings_result receipt via bot/relay"| browser
+  state -->|"E069 state_update via bot socket"| relay
+  relay -->|"E070 socket snapshots/events"| browser
+  journalbridge -->|"E071 journal_snapshot / replay responses through relay"| browser
+  displayfeeds -->|"E072 relay display prices/history/depth"| browser
+  relay -.->|"E073 HTTP analyze/search/events/whales"| webtrai
+  webtrai -.->|"E074 news extraction and answer generation"| llm
+  browser -->|"E075 open Command Center/import CSV"| csv
+  pricing -->|"E076 POST create-checkout-session"| checkout
+  checkout -.->|"E077 checkout.sessions.create/retrieve"| stripe
+  stripe -.->|"E078 success URL navigation"| success
+  config -->|"E079 local misc.botTier / featureCatalog / tierPolicy"| tiers
+  relay -->|"E080 express static public files"| success
+  executor -.->|"E081 TradingProofLogger.trade"| proof
+  proof -.->|"E082 public proof JSON rendering"| browser
+  supervisor -->|"E083 health poll / PM2 restart"| relay
+  supervisor -->|"E084 stopped-bot notice and acknowledgment"| browser
+  bot -.->|"E085 process crash observation boundary"| supervisor
+  deployment -.->|"E086 container/package launch surfaces"| launcher
+  classDef external fill:#e8eef8,stroke:#446688
+  classDef inactive fill:#eeeeee,stroke:#777777
+  classDef broken fill:#ffe4df,stroke:#b54332
+  class secrets external
+  class providers external
+  class pid inactive
+  class dynamic inactive
+  class patternexit inactive
+  class readtools inactive
+  class llm external
+  class oldbacktest inactive
+  class stripe external

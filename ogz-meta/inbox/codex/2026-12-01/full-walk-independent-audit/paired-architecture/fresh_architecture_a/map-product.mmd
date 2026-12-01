@@ -1,0 +1,15 @@
+flowchart LR
+  CHECKOUT["Checkout server"]
+  EXEC["OrderExecutor"]
+  PUBLIC["Marketing, pricing and success pages"]
+  STRIPE["Stripe subscription service"]
+  DIST["Distribution portal and package script"]
+  PINE["Pine import and AST runtime"]
+  PROOF["Public proof writer and app"]
+  PUBLIC -->|"E55 tier checkout POST"| CHECKOUT
+  CHECKOUT -.->|"E56 create subscription checkout"| STRIPE
+  STRIPE -.->|"E57 redirect to success URL"| PUBLIC
+  PUBLIC -.->|"E58 package/download presentation"| DIST
+  PINE -.->|"E70 generate wrapper and evaluate AST"| PINE
+  EXEC -.->|"E71 optional public proof log/publication"| PROOF
+  PROOF -->|"E72 static track-record data fetch"| PUBLIC

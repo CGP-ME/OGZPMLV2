@@ -1,0 +1,7 @@
+[UnifiedPatternMemory] Initialized: 0 patterns, mode=backtest, persist=false
+🏆 [PATTERN PROMOTED] backtest:alpaca:synthetic-account:stocks:TSLA:15m:5fc40d3e153e: 100.0% WR over 10 trades
+[UnifiedPatternMemory] Cleanup complete. Persistence disabled; 1 patterns retained in memory.
+[UnifiedPatternMemory] Loaded 1 patterns from disk
+[UnifiedPatternMemory] Initialized: 1 patterns, mode=backtest, persist=false
+[UnifiedPatternMemory] Cleanup complete. Persistence disabled; 1 patterns retained in memory.
+EXPERIMENT_RESULT {"experiment":"backtest-bank-read-v1","freshStart":true,"mode":"backtest","persistenceEnabled":false,"loadedPatterns":1,"confidence":{"confidence":1,"source":"learned_success","status":"promoted","stats":{"symbol":"TSLA","brokerId":"alpaca","accountId":"synthetic-account","assetClass":"stocks","executionMode":"backtest","timeframe":"15m","scopeKey":"backtest:alpaca:synthetic-account:stocks:TSLA:15m","totalTrades":10,"wins":10,"losses":0,"winRate":1,"avgPnL":1,"timesSeen":1,"status":"promoted","firstSeen":1796104269992,"lastSeen":1796104269992,"age":5}},"mockedProductionMethods":[],"syntheticInputs":["run descriptor","empty candle input (not consumed by a runner)","ten winning pattern outcomes","version 2 learned-bank JSON"],"boundaries":["isolated namespaces","no broker constructed","no model client constructed","no real state or banks"]}

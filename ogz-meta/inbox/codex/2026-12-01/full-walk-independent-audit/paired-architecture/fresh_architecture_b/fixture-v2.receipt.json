@@ -1,0 +1,20 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-architecture/fresh_architecture_b/fixtures/product-boundaries-v2.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-architecture/fresh_architecture_b/fixtures/product-boundaries-v2.cjs"
+  ],
+  "started_utc": "2026-12-01T05:44:56.049523+00:00",
+  "finished_utc": "2026-12-01T05:44:56.756435+00:00",
+  "fixture": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-architecture/fresh_architecture_b/fixtures/product-boundaries-v2.cjs",
+  "fixture_sha256": "ba319cb2645ac444122533cad78b99317a52b42e15034d31c82339b43ca74750",
+  "launcher_sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+  "exit_code": 0,
+  "stdout": "fixture-v2.stdout.txt",
+  "stderr": "fixture-v2.stderr.txt",
+  "rerun_reason": "v1 used parseCSV output as finished metrics; v2 follows actual processData(parseCSV(csv)) caller at command-center.html:671-675"
+}

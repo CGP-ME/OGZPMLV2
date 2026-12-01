@@ -1,0 +1,185 @@
+{"source":"core/UnifiedPatternMemory.js","sha256":"25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712"}
+[UnifiedPatternMemory] Initialized: 0 patterns, mode=backtest, persist=false
+🏆 [PATTERN PROMOTED] backtest:alpaca:backtest:stocks:TSLA:15m:b9b3fa2f1f55: 100.0% WR over 10 trades
+[UnifiedPatternMemory] Loaded 1 patterns from disk
+[UnifiedPatternMemory] Initialized: 1 patterns, mode=backtest, persist=false
+[UnifiedPatternMemory] Cleanup complete. Persistence disabled; 1 patterns retained in memory.
+[UnifiedPatternMemory] Cleanup complete. Persistence disabled; 1 patterns retained in memory.
+{"source":"ogzprime-ssl-server.js","sha256":"0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159"}
+{"source":"public/command-center.html","sha256":"6bcaf43a6bf873c085a53851be362d6e7bc570fffd7e547e1481d0a9c7114fd2"}
+{"source":"core/BacktestRunner.js","sha256":"251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e"}
+[BacktestRunner] Initialized (Phase 18 - exact copy)
+📊 BACKTEST MODE: Loading historical data...
+[BacktestRunner] Using descriptor data file: /tmp/architecture-b-W72puo/TSLA-15m.json
+✅ Loaded 1 historical candles
+📅 Date range: 1/2/2027 → 1/2/2027
+⏱️  Starting backtest simulation...
+
+
+BACKTEST_END_CLOSE: Force-closing LONG trade synthetic-trade at $110.00
+
+BACKTEST PROCESSING COMPLETE: 1/1 candles, 0 candle errors, 0 state mutation failures, 0 window-close failures
+   📊 Candles processed: 1
+   ⏱️  Duration: 0.0s
+   ⚡ Rate: Infinity candles/sec
+   ❌ Errors: 0
+   💰 Final Balance: $10000.00
+   📈 Total P&L: $0.00 (0.00%)
+   📊 Trades: 0 (0W / 0L)
+
+Report saved: /tmp/architecture-b-W72puo/report-tsla.json
+
+BACKTEST COMPLETE - exiting...
+FIXTURE_OBSERVATIONS_BEGIN
+{
+  "fixture": "product-boundaries-v2",
+  "observations": [
+    {
+      "check": "backtest_bank_read",
+      "persistenceEnabled": false,
+      "source": "learned_success",
+      "confidence": 1,
+      "loadedPatterns": 1,
+      "syntheticOutcomeCount": 10
+    },
+    {
+      "check": "relay_pause_resume",
+      "commandMessagesForwarded": 0,
+      "settingsPositiveControlForwarded": 1,
+      "commandReplies": 0,
+      "errors": []
+    },
+    {
+      "check": "ohlcv_csv",
+      "source": "Imported Strategy",
+      "summary": {
+        "strategyName": "Imported",
+        "startDate": "2026-01-02T14:30:00Z",
+        "endDate": "2026-01-02T14:45:00Z",
+        "startBalance": 10000,
+        "finalBalance": 10000,
+        "netPnL": 0,
+        "netPnLPct": 0,
+        "totalTrades": 2,
+        "winners": 0,
+        "losers": 2,
+        "winRate": 0,
+        "profitFactor": 0,
+        "avgWin": 0,
+        "avgLoss": 0,
+        "maxDrawdownPct": 0,
+        "losingStreak": 2,
+        "winningStreak": 0,
+        "totalFees": 0
+      },
+      "trades": [
+        {
+          "id": 1,
+          "date": "2026-01-02T14:30:00Z",
+          "direction": "long",
+          "entry": 100,
+          "exit": 110,
+          "pnl": 0,
+          "pnlPct": 0,
+          "fees": 0,
+          "strategy": "Imported",
+          "confidence": 0,
+          "exitReason": "unknown",
+          "balance": 10000,
+          "holdMins": 0
+        },
+        {
+          "id": 2,
+          "date": "2026-01-02T14:45:00Z",
+          "direction": "long",
+          "entry": 110,
+          "exit": 120,
+          "pnl": 0,
+          "pnlPct": 0,
+          "fees": 0,
+          "strategy": "Imported",
+          "confidence": 0,
+          "exitReason": "unknown",
+          "balance": 10000,
+          "holdMins": 0
+        }
+      ]
+    },
+    {
+      "check": "terminal_backtest_close",
+      "result": {
+        "success": true,
+        "exitCode": 0,
+        "errors": 0,
+        "executionErrors": 0,
+        "windowEndErrors": 0,
+        "reportSaved": true,
+        "candlesProcessed": 1,
+        "expectedCandles": 1
+      },
+      "closeCalls": [
+        {
+          "price": 110,
+          "options": {
+            "tradeId": "synthetic-trade",
+            "reason": "BACKTEST_END_CLOSE"
+          }
+        }
+      ],
+      "syntheticRealized": 10,
+      "summary": {
+        "totalTrades": 0,
+        "initialBalance": 10000,
+        "finalBalance": 10000,
+        "totalReturn": 0,
+        "totalPnL": 0,
+        "duration": "0.0s",
+        "candlesProcessed": 1,
+        "errors": 0,
+        "executionErrors": 0,
+        "windowEndErrors": 0,
+        "executionComplete": true
+      },
+      "metrics": {
+        "totalTrades": 0,
+        "winningTrades": 0,
+        "losingTrades": 0,
+        "winRate": 0,
+        "totalPnL": 0
+      },
+      "windowEndPositions": [
+        {
+          "tradeId": "synthetic-trade",
+          "entryTime": "2027-01-02T06:30:00.000Z",
+          "exitTime": "2027-01-02T06:30:00.000Z",
+          "status": "closed_at_window_end",
+          "exitReason": "BACKTEST_END_CLOSE",
+          "direction": "long",
+          "entryPrice": 100,
+          "exitPrice": 110,
+          "size": 100,
+          "entryOrderQuantity": 1,
+          "entryOrderQuantityUnit": "shares",
+          "remainingOrderQuantityBeforeExit": 1,
+          "remainingOrderQuantityUnit": "shares",
+          "exitOrderQuantity": 1,
+          "exitOrderQuantityUnit": "shares",
+          "quantityUnit": "shares",
+          "strategyName": "synthetic",
+          "maxFavorableExcursionPercent": null,
+          "maxAdverseExcursionPercent": null,
+          "symbol": "TSLA",
+          "brokerId": "alpaca",
+          "accountId": "backtest",
+          "accountIdSource": "backtest",
+          "assetClass": "stocks",
+          "executionMode": "backtest",
+          "timeframe": "15m",
+          "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+          "scopeKeyVersion": 2
+        }
+      ]
+    }
+  ]
+}
+FIXTURE_OBSERVATIONS_END

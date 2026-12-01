@@ -1,0 +1,91 @@
+{
+  "validated_at": "2026-12-01T06:24:37.191238+00:00",
+  "scope": "submission structural consistency and read-only source identity; no application execution or runtime acceptance",
+  "result": "issues_require_resolution",
+  "counts": {
+    "json_files": 8,
+    "assertions": 2945,
+    "source_versions": 115,
+    "graph_anchors": 187,
+    "mermaid_maps": 5,
+    "markdown_file_links": 180,
+    "experiment_receipts": 2
+  },
+  "graph_nodes": 50,
+  "graph_edges": 75,
+  "errors": [
+    "map edge set/multiplicity differs from GRAPH.json"
+  ],
+  "mermaid_validation": "constrained standard flowchart syntax, endpoint/edge consistency and exact embedded text; no installed parser/browser render invoked",
+  "git_metadata": [
+    {
+      "command": [
+        "git",
+        "branch",
+        "--show-current"
+      ],
+      "exit_status": 0,
+      "stdout": "codex/archive-legacy-env\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit_status": 0,
+      "stdout": "08e61038ee7bed1f58b41869e7a8ef4f705af701\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD^{tree}"
+      ],
+      "exit_status": 0,
+      "stdout": "1fd8040a11a33d9fae9195861f3af7e9dc892dea\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "status",
+        "--short",
+        "--branch",
+        "--untracked-files=no"
+      ],
+      "exit_status": 0,
+      "stdout": "## codex/archive-legacy-env...origin/codex/archive-legacy-env\n M CHANGELOG.md\n M config/internals.json\n M config/settings.json\n M core/ExitContractManager.js\n M core/OrderExecutor.js\n M core/StateManager.js\n M core/StrategyOrchestrator.js\n M core/TradingLoop.js\n M core/dto/DecisionLedgerSchema.js\n M foundation/ConfigLoader.js\n M modules/DonchianBreakout.js\n M modules/EMATrendRetest.js\n M modules/PropSafeEMAPullback.js\n M modules/RSI2MeanReversion.js\n M modules/TimeSeriesMomentum.js\n M ogzprime-ssl-server.js\n M test/mercury-astra-challenger.test.js\n M test/session-router-fail-safe.test.js\n M test/trade-replay-capture-contract.test.js\n M trai_brain/mercury-bridge/react-loop.js\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--cached",
+        "--quiet"
+      ],
+      "exit_status": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--cached",
+        "--stat"
+      ],
+      "exit_status": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "index": {
+    "bytes": 1373493,
+    "sha256": "96083b1736755d9a099993ff710a45a19ebdc14648106716f55d6befd6a8444d"
+  },
+  "no_source_drift": true
+}

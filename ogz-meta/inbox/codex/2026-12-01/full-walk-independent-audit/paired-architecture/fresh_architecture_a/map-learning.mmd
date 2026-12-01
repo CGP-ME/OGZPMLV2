@@ -1,0 +1,19 @@
+flowchart LR
+  LOOP["TradingLoop"]
+  EXEC["OrderExecutor"]
+  PATTERN["EnhancedPatternRecognition and features"]
+  BANK["UnifiedPatternMemory"]
+  TRAI["TRAIDecisionModule and TRAI core"]
+  PACK["TRAIPatternIntegration"]
+  LLM["PersistentLLMClient"]
+  TOOLS["TRAI toolbox and conversation store"]
+  HARVEST["Pattern pack harvester"]
+  LOOP -->|"E37 analyzePatterns with captured indicators"| PATTERN
+  PATTERN -->|"E38 recordObservation and scoped confidence"| BANK
+  EXEC -->|"E39 record trade outcome"| BANK
+  BANK -->|"E40 load existing backtest bank"| BANK
+  LOOP -->|"E41 async observer request"| TRAI
+  TRAI -->|"E42 harvested pack evaluate"| PACK
+  TRAI -.->|"E43 reasoning or query generation"| LLM
+  TRAI -.->|"E44 conversation retrieval and explicit toolbox capability"| TOOLS
+  HARVEST -->|"E68 version-2 harvested dimension pack"| PACK

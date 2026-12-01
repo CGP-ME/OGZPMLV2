@@ -1,0 +1,9 @@
+{"source":"core/UnifiedPatternMemory.js","sha256":"25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712"}
+[UnifiedPatternMemory] Initialized: 0 patterns, mode=backtest, persist=false
+🏆 [PATTERN PROMOTED] backtest:alpaca:backtest:stocks:TSLA:15m:b9b3fa2f1f55: 100.0% WR over 10 trades
+[UnifiedPatternMemory] Loaded 1 patterns from disk
+[UnifiedPatternMemory] Initialized: 1 patterns, mode=backtest, persist=false
+[UnifiedPatternMemory] Cleanup complete. Persistence disabled; 1 patterns retained in memory.
+[UnifiedPatternMemory] Cleanup complete. Persistence disabled; 1 patterns retained in memory.
+{"source":"ogzprime-ssl-server.js","sha256":"0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159"}
+{"source":"public/command-center.html","sha256":"6bcaf43a6bf873c085a53851be362d6e7bc570fffd7e547e1481d0a9c7114fd2"}

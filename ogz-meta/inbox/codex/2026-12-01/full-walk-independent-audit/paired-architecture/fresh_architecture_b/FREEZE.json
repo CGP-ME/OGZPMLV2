@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "submission": "original_independent_whole_product_first_pass",
+  "author": "/root/fresh_architecture_b",
+  "frozen_utc": "2026-12-01T06:12:54.096463+00:00",
+  "absolute_output_directory": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-architecture/fresh_architecture_b",
+  "prompt_sha256": "c884fb30e3d191f65fc2832b632304432fbd3ffaafa997686e923dd9039e82c9",
+  "comparison_exposure_before_freeze": false,
+  "immutability_rule": "Preserve all listed original bytes and this receipt. Any correction must be an explicitly identified addendum; no rewriting originals.",
+  "source_identity": {
+    "initial_head": "7cca10cd515bd3163c62a885b45a021504646657",
+    "metadata_head_at_final_check": "08e61038ee7bed1f58b41869e7a8ef4f705af701",
+    "metadata_head_tree_at_final_check": "1fd8040a11a33d9fae9195861f3af7e9dc892dea",
+    "examined_working_tree_hash_manifest": "source-manifest.json",
+    "source_identity_receipt": "source-identity.json",
+    "examined_source_hash_drift": []
+  },
+  "coverage_statistics": {
+    "line_numbered_read_records": 172,
+    "line_numbered_files_including_requirement_reread": 96,
+    "implementation_and_tooling_files_actually_read": 95,
+    "implementation_full_files": 28,
+    "implementation_partial_files": 67,
+    "implementation_unique_lines_read": 25768,
+    "requirement_reread_unique_lines": 187,
+    "initial_inventory_files_including_scope_exception": 391,
+    "initial_lexical_require_matches_not_verified_edges": 822,
+    "expanded_inventory_search_files_including_scope_exception": 396,
+    "accidental_generated_artifact_scans": 20,
+    "union_inventory_and_read_paths": 398,
+    "examined_source_files_with_hash_drift": 0
+  },
+  "graph": {
+    "nodes": 58,
+    "edges": 86,
+    "evidence": "architecture-evidence.json",
+    "maps": [
+      "architecture-all.mmd",
+      "architecture-trading.mmd",
+      "architecture-learning-research.mmd",
+      "architecture-product.mmd"
+    ]
+  },
+  "findings_count": 14,
+  "execution": {
+    "versions_preserved": 2,
+    "v1_exit_code": 1,
+    "v1_failure": "Fixture caller mistake before remaining checks; see full original receipt",
+    "v2_exit_code": 0,
+    "v2_component_observations": 4,
+    "whole_bot_or_live_proof": false
+  },
+  "scope_exception": {
+    "affected_generated_json_inputs": 20,
+    "provenance": "scope-exception-provenance.json",
+    "limitations": "LIMITATIONS.md",
+    "excluded_input_content_records_retained": 0,
+    "original_receipts_preserved": true
+  },
+  "authorization_boundary": "No app/config/runtime/Git changes, child agents, provider calls, repair, vote, activation or peer exchange. Parent owns comparison and delivery.",
+  "artifact_count_excluding_this_freeze": 33,
+  "artifacts": [
+    {
+      "path": "ALIGNMENT-RECEIPT.md",
+      "bytes": 9556,
+      "sha256": "3987493462428e5dd16db0e59b04d11a6594b5c3ed07ea83bbde54db72428df0"
+    },
+    {
+      "path": "ARCHITECTURE.md",
+      "bytes": 29943,
+      "sha256": "4d9de3ea94c1e995beb81388329c3c05ffc590a6079af8eb78ed0ba523ca106e"
+    },
+    {
+      "path": "COVERAGE.md",
+      "bytes": 28046,
+      "sha256": "5b70431e4e70131c9b0c9f78fef00a64796303d0ae8d448639b79e4dbe82239c"
+    },
+    {
+      "path": "FINDINGS.md",
+      "bytes": 29243,
+      "sha256": "fab6817f01ced0b4c403d2da360152650d2c6e25e77b9d47fd7f4b9635d9df0c"
+    },
+    {
+      "path": "LIMITATIONS.md",
+      "bytes": 14851,
+      "sha256": "76f3ea6d5afdbe13b531c94ab7c52096cbd7c69d1f6d7f66ae9b2c382c037ef3"
+    },
+    {
+      "path": "architecture-all.mmd",
+      "bytes": 8460,
+      "sha256": "32c1c0e4a22a4fc9cc787daaad018094d024cdb8597b6f6fd34adb04a7e913ba"
+    },
+    {
+      "path": "architecture-evidence.json",
+      "bytes": 133468,
+      "sha256": "6dd04927607be1338ad44fe44a1ac394944679588db603738a0754958c27208f"
+    },
+    {
+      "path": "architecture-learning-research.mmd",
+      "bytes": 2603,
+      "sha256": "b81a441fd85e79d48aa346deeeda0b796547eeed1e8efac80863b56cee8e286a"
+    },
+    {
+      "path": "architecture-product.mmd",
+      "bytes": 2998,
+      "sha256": "0ba27ba4b0b763b00e21d29dcc6a04441d7a2742afe4a308cbed8470f1759426"
+    },
+    {
+      "path": "architecture-trading.mmd",
+      "bytes": 3555,
+      "sha256": "dcc139973944d7f281c943441d8a0c74a4eef4d1c930534c88cd512a5323adf7"
+    },
+    {
+      "path": "build_graph.py",
+      "bytes": 48923,
+      "sha256": "c8ab7d98c873ca9396d4cbe4be2396b9840691ff586a9ae9fc6dce94bc18e4ec"
+    },
+    {
+      "path": "caller-searches.json",
+      "bytes": 94598,
+      "sha256": "356ebbeb6cd5058f475fc2eabb6b7e85396a8d2a0fa643d4598e2c496b501900"
+    },
+    {
+      "path": "coverage-table.md",
+      "bytes": 13933,
+      "sha256": "4b34bc3027d4c508ebab36bc51378641deb842de51c5322f4af6068690e72a8b"
+    },
+    {
+      "path": "expanded-caller-searches.json",
+      "bytes": 133420,
+      "sha256": "9b4c194a978babd258bc73e95e924117fcb888a3c68118dc4ae1cfeea396ce9a"
+    },
+    {
+      "path": "finalize_evidence.py",
+      "bytes": 13910,
+      "sha256": "e20667c8c6dee1234de427429b4f45b43134ef968d5ac12bfba7c3103f2ba503"
+    },
+    {
+      "path": "fixture-v1.receipt.json",
+      "bytes": 922,
+      "sha256": "19e3596d3f1da7d3d692e357acd332953af82fe2d055da72ef97c8bcd80115ac"
+    },
+    {
+      "path": "fixture-v1.stderr.txt",
+      "bytes": 758,
+      "sha256": "a327a3e51cb63e381c939fddd4e49f310fc75f1de2b715ff835a81321e249337"
+    },
+    {
+      "path": "fixture-v1.stdout.txt",
+      "bytes": 843,
+      "sha256": "865ac649cc41dcd7d13cdd7101f52a9490a13ea288221eb46c6071d81038b6cf"
+    },
+    {
+      "path": "fixture-v2.receipt.json",
+      "bytes": 1071,
+      "sha256": "0d58379ad72bf4b688ced754eae520c7d51e7d5e979a63facb5f85b3a1ffce0a"
+    },
+    {
+      "path": "fixture-v2.stderr.txt",
+      "bytes": 248,
+      "sha256": "ffbcd9b6d271b6826e0471fb70a289e6904d2c52d4ed3cef9ad64a0e3bba49e4"
+    },
+    {
+      "path": "fixture-v2.stdout.txt",
+      "bytes": 5786,
+      "sha256": "f942bfc504a07e9da647d679d06e861119c0c320d358ebd726b1b6c66204b7e2"
+    },
+    {
+      "path": "fixtures/product-boundaries-v1.cjs",
+      "bytes": 9435,
+      "sha256": "2e87b39ce770c3c27d5ce5fa81556d9c9aae4f9074124adae49238efec5d301b"
+    },
+    {
+      "path": "fixtures/product-boundaries-v2.cjs",
+      "bytes": 9500,
+      "sha256": "ba319cb2645ac444122533cad78b99317a52b42e15034d31c82339b43ca74750"
+    },
+    {
+      "path": "inventory_source.py",
+      "bytes": 2482,
+      "sha256": "5ee72604c8ef78de0c9328fc5db4bf8f7e806ae031b4ff028d719549355c65f1"
+    },
+    {
+      "path": "lexical-imports.json",
+      "bytes": 160557,
+      "sha256": "f1afc24bbc67ccc34155321b0c6e48962ba9ddafa92a660bf9f3276d0c40d014"
+    },
+    {
+      "path": "read_source.py",
+      "bytes": 1021,
+      "sha256": "acfbef2513a6b7ee05ec0d3b25c97a5e34f54913dd65b648351f9f8cdc02069a"
+    },
+    {
+      "path": "scope-exception-provenance.json",
+      "bytes": 2789,
+      "sha256": "422ae63221b314d16d21fe0ad4647f9ece4111ee2e2e6a3194ee83643c7f0c41"
+    },
+    {
+      "path": "search_source.py",
+      "bytes": 2014,
+      "sha256": "f51f00faa2ce5b92d5786d6b6b72bdfbf9036f8911de849b048df98740104d06"
+    },
+    {
+      "path": "source-identity.json",
+      "bytes": 2984,
+      "sha256": "f2583c20d483f270bb5ce76548c568ad5badde5d16b4079f6aba5aa518037fa1"
+    },
+    {
+      "path": "source-inventory.json",
+      "bytes": 89992,
+      "sha256": "fc08cfb35cf3e265b23a6660fd03fbb5ae3479af2aa5b6df2e3801f3a6bca580"
+    },
+    {
+      "path": "source-manifest.json",
+      "bytes": 419189,
+      "sha256": "4ffcee8e56d65e3533418f03f89842efd02623eb5bb8c1134398b277463cc139"
+    },
+    {
+      "path": "source-reads.jsonl",
+      "bytes": 40629,
+      "sha256": "59f3e26420bc3c7256f1693bfd19d673a300c4e01ecdba1239b94b8c355318e6"
+    },
+    {
+      "path": "validation.json",
+      "bytes": 1106,
+      "sha256": "3d0a88963a2a986691f8203fb60b2b3c112736c0a9a6060a2fef7879f6fb1b25"
+    }
+  ]
+}

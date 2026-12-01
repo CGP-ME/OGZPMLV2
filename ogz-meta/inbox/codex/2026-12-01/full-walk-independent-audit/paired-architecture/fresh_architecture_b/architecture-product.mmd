@@ -1,0 +1,58 @@
+flowchart LR
+  launcher["Canonical launcher and PM2 definition"]
+  config["ConfigLoader and two canonical JSON sources"]
+  bot["Trading runner and singleton owner"]
+  executor["OrderExecutor"]
+  state["StateManager"]
+  journalbridge["TradeJournalBridge"]
+  llm["PersistentLLMClient and external LLM/search providers"]
+  relay["HTTP/WS dashboard relay"]
+  auth["Dashboard session and one-use ticket store"]
+  botws["Bot WebSocketManager"]
+  browser["Current dashboard and settings/control browser"]
+  displayfeeds["Relay-owned display market feeds"]
+  webtrai["HTTP TRAI/news/whale routes"]
+  csv["Command Center CSV report viewer"]
+  pricing["Marketing and pricing pages"]
+  checkout["Stripe checkout service"]
+  stripe["Stripe and external fulfillment boundary"]
+  success["Static success and legacy customer/distribution pages"]
+  tiers["TierFeatureFlags and FeatureFlagManager"]
+  proof["TradingProofLogger and public proof renderers"]
+  supervisor["Supervisor daemon"]
+  deployment["Dockerfile and packaging script"]
+  launcher -->|"E001 resolve launch environment"| config
+  launcher -->|"E004 PM2 bot app"| bot
+  launcher -->|"E005 PM2 relay app"| relay
+  launcher -->|"E006 PM2 checkout app"| checkout
+  launcher -->|"E007 PM2 supervisor app"| supervisor
+  browser -->|"E062 login and one-use WS ticket"| auth
+  auth -->|"E063 validate WS authentication"| relay
+  browser -->|"E064 save_settings and update_trade_stop"| relay
+  relay -->|"E065 forward settings/stop/chat/journal requests"| botws
+  browser -.->|"E066 pause/resume command intended connection"| botws
+  botws -->|"E067 saveSettings"| config
+  config -->|"E068 settings_result receipt via bot/relay"| browser
+  state -->|"E069 state_update via bot socket"| relay
+  relay -->|"E070 socket snapshots/events"| browser
+  journalbridge -->|"E071 journal_snapshot / replay responses through relay"| browser
+  displayfeeds -->|"E072 relay display prices/history/depth"| browser
+  relay -.->|"E073 HTTP analyze/search/events/whales"| webtrai
+  webtrai -.->|"E074 news extraction and answer generation"| llm
+  browser -->|"E075 open Command Center/import CSV"| csv
+  pricing -->|"E076 POST create-checkout-session"| checkout
+  checkout -.->|"E077 checkout.sessions.create/retrieve"| stripe
+  stripe -.->|"E078 success URL navigation"| success
+  config -->|"E079 local misc.botTier / featureCatalog / tierPolicy"| tiers
+  relay -->|"E080 express static public files"| success
+  executor -.->|"E081 TradingProofLogger.trade"| proof
+  proof -.->|"E082 public proof JSON rendering"| browser
+  supervisor -->|"E083 health poll / PM2 restart"| relay
+  supervisor -->|"E084 stopped-bot notice and acknowledgment"| browser
+  bot -.->|"E085 process crash observation boundary"| supervisor
+  deployment -.->|"E086 container/package launch surfaces"| launcher
+  classDef external fill:#e8eef8,stroke:#446688
+  classDef inactive fill:#eeeeee,stroke:#777777
+  classDef broken fill:#ffe4df,stroke:#b54332
+  class llm external
+  class stripe external
