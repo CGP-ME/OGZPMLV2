@@ -1,0 +1,662 @@
+core/StrategyOrchestrator.js:19: *   // result = { action, direction, confidence, winnerStrategy, exitContract, sizingMultiplier, ... }
+core/StrategyOrchestrator.js:24: *   Then use orchResult.direction, orchResult.confidence, orchResult.exitContract, orchResult.sizingMultiplier
+core/StrategyOrchestrator.js:140:  const exitContractHint = result.exitContractHint || result.signalData?.exitContractHint;
+core/StrategyOrchestrator.js:141:  if (exitContractHint || strategyName === 'OpeningRangeBreakout') {
+core/StrategyOrchestrator.js:292:  refreshDecisionAttribution(result);
+core/StrategyOrchestrator.js:299:  addDecisionContributor(result, {
+core/StrategyOrchestrator.js:611:    const timeframeValue = ConfigLoader.get(`exitContracts.${strategyName}.timeframes.${normalizedTimeframe}.${key}`, MISSING_EXIT_CONTRACT_VALUE);
+core/StrategyOrchestrator.js:616:  const strategyValue = ConfigLoader.get(`exitContracts.${strategyName}.${key}`, MISSING_EXIT_CONTRACT_VALUE);
+core/StrategyOrchestrator.js:620:  const strategyContract = ConfigLoader.get(`exitContracts.${strategyName}`, MISSING_EXIT_CONTRACT_VALUE);
+core/StrategyOrchestrator.js:625:    const defaultTimeframeValue = ConfigLoader.get(`exitContracts.default.timeframes.${normalizedTimeframe}.${key}`, MISSING_EXIT_CONTRACT_VALUE);
+core/StrategyOrchestrator.js:631:    value: ConfigLoader.get(`exitContracts.default.${key}`, null),
+core/StrategyOrchestrator.js:658:    throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.${key} must be one of ${allowed.join(', ')} (got ${hint[key]})`);
+core/StrategyOrchestrator.js:671:      throw new Error('[EXIT-HINT] DonchianBreakout exitContractHint must remain structural/channel/tp-off/maxHold-off');
+core/StrategyOrchestrator.js:676:      throw new Error('[EXIT-HINT] TimeSeriesMomentum exitContractHint must keep tpMode/maxHoldMode off');
+core/StrategyOrchestrator.js:684:    throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.partialExit must be an object when provided`);
+core/StrategyOrchestrator.js:688:    throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.partialExit.triggerR must be positive when provided (got ${partialExit.triggerR})`);
+core/StrategyOrchestrator.js:692:    throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.partialExit.fraction must be between 0 and 1 when provided (got ${partialExit.fraction})`);
+core/StrategyOrchestrator.js:695:    throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.partialExit.enabled must be boolean when provided`);
+core/StrategyOrchestrator.js:698:    throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.partialExit.remainderTrail must be terrain or atr when provided`);
+core/StrategyOrchestrator.js:710:    throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint must be an object`);
+core/StrategyOrchestrator.js:715:    throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.stopLossPercent must be a negative finite risk distance (got ${hint.stopLossPercent})`);
+core/StrategyOrchestrator.js:722:  validateExitHintFamilyShape({
+core/StrategyOrchestrator.js:735:    throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.takeProfitPercent must be a positive finite target distance (got ${hint.takeProfitPercent})`);
+core/StrategyOrchestrator.js:763:      throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.${key} must be numeric when provided (got null)`);
+core/StrategyOrchestrator.js:767:      throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.${key} must be finite when provided (got ${hint[key]})`);
+core/StrategyOrchestrator.js:770:      throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.${key} must be positive when provided (got ${hint[key]})`);
+core/StrategyOrchestrator.js:773:      throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.${key} must be non-negative when provided (got ${hint[key]})`);
+core/StrategyOrchestrator.js:782:      throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.${key} must be finite when provided (got ${hint[key]})`);
+core/StrategyOrchestrator.js:787:    throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.tpAtrMultiple is required when tpMode is atrMultiple`);
+core/StrategyOrchestrator.js:796:      throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.invalidationConditions must be an array when provided`);
+core/StrategyOrchestrator.js:800:        throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.invalidationConditions entries must be non-empty strings`);
+core/StrategyOrchestrator.js:808:      throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.rsiExitLong must be between 1 and 99 when provided (got ${hint.rsiExitLong})`);
+core/StrategyOrchestrator.js:817:  constructor(config = {}) {
+core/StrategyOrchestrator.js:835:    this.openingRangeBreakoutExitConfigProvider = () => ConfigLoader.get('exitContracts.OpeningRangeBreakout');
+core/StrategyOrchestrator.js:858:    this.breakAndRetestExitConfigProvider = () => ConfigLoader.get('exitContracts.BreakRetest');
+core/StrategyOrchestrator.js:862:    const noWickExitConfig = () => ConfigLoader.get('exitContracts.NoWickImbalance');
+core/StrategyOrchestrator.js:875:    this.donchianExitConfigProvider = () => ConfigLoader.get('exitContracts.DonchianBreakout');
+core/StrategyOrchestrator.js:925:  _buildMtfAdapterConfig() {
+core/StrategyOrchestrator.js:936:  _getSymbolStrategyModule(strategyName, symbol, timeframe, fallbackModule, factory) {
+core/StrategyOrchestrator.js:958:  _resolveStrategyStateSymbol(ctx, latestCandle = null) {
+core/StrategyOrchestrator.js:975:  _getMtfConfluenceAdapter(symbol) {
+core/StrategyOrchestrator.js:985:  ingestMarketCandle(symbol, candle) {
+core/StrategyOrchestrator.js:992:  captureDecisionMtf(symbol, closedCandle) {
+core/StrategyOrchestrator.js:996:  _getMtfConfluenceForEvaluation(ctx) {
+core/StrategyOrchestrator.js:1016:  _getMtfIndicatorsForEvaluation(ctx, timeframe) {
+core/StrategyOrchestrator.js:1021:  _getMtfCandlesForEvaluation(ctx, timeframe) {
+core/StrategyOrchestrator.js:1026:  _resolveRsiRegimeMa(ctx, filter) {
+core/StrategyOrchestrator.js:1075:  _buildMtfUnavailableSnapshot(reason = null) {
+core/StrategyOrchestrator.js:1090:  _buildMtfConfluenceSnapshot(confluence) {
+core/StrategyOrchestrator.js:1125:  _getCachedMtfConfluenceSnapshot() {
+core/StrategyOrchestrator.js:1132:  _recordLatestCandleTimeframeAbsence(ctx) {
+core/StrategyOrchestrator.js:1150:  _recordStrategyUnavailable({
+core/StrategyOrchestrator.js:1195:  _shouldObserveMtfConfluence() {
+core/StrategyOrchestrator.js:1201:  _applyMtfConfluenceBooster(results, ctx) {
+core/StrategyOrchestrator.js:1285:  _applyStrategyMtfConfluence(result, ctx) {
+core/StrategyOrchestrator.js:1499:  printDiagnosticFunnel() {
+core/StrategyOrchestrator.js:1518:  _logNoSignalSummary(ctx, noSignalStrategies, thrownStrategies) {
+core/StrategyOrchestrator.js:1543:  _registerBuiltinStrategies() {
+core/StrategyOrchestrator.js:1829:          exitContractHint: {
+core/StrategyOrchestrator.js:2010:          exitContractHint: signal.exitContractHint,
+core/StrategyOrchestrator.js:2117:        ConfigLoader.get('exitContracts.PropSafeEMAPullback')
+core/StrategyOrchestrator.js:2128:            ConfigLoader.get('exitContracts.PropSafeEMAPullback')
+core/StrategyOrchestrator.js:2133:          ConfigLoader.get('exitContracts.PropSafeEMAPullback')
+core/StrategyOrchestrator.js:2141:        ConfigLoader.get('exitContracts.EMATrendRetest')
+core/StrategyOrchestrator.js:2152:            ConfigLoader.get('exitContracts.EMATrendRetest')
+core/StrategyOrchestrator.js:2157:          ConfigLoader.get('exitContracts.EMATrendRetest')
+core/StrategyOrchestrator.js:2165:        ConfigLoader.get('exitContracts.RSI2MeanReversion')
+core/StrategyOrchestrator.js:2176:            ConfigLoader.get('exitContracts.RSI2MeanReversion')
+core/StrategyOrchestrator.js:2181:          ConfigLoader.get('exitContracts.RSI2MeanReversion')
+core/StrategyOrchestrator.js:2188:      const timeSeriesMomentumExitConfigProvider = () => ConfigLoader.get('exitContracts.TimeSeriesMomentum');
+core/StrategyOrchestrator.js:2219:  _applyPipelineToggles() {
+core/StrategyOrchestrator.js:2268:   * @returns {Object} { action, direction, confidence, winnerStrategy, exitContract, sizingMultiplier, confluence, allResults }
+core/StrategyOrchestrator.js:2270:  evaluate(indicators, patterns = [], regime = null, priceHistory = [], extras = {}) {
+core/StrategyOrchestrator.js:2544:    // ATR filter: Per-strategy threshold via effective exitContracts.{strategy}.atrMinPercent
+core/StrategyOrchestrator.js:2860:        exitContract: null,
+core/StrategyOrchestrator.js:2887:    let exitContract = null;
+core/StrategyOrchestrator.js:2896:    const exitContractHint = winner.exitContractHint || winner.signalData?.exitContractHint;
+core/StrategyOrchestrator.js:2897:    if (exitContractHint) {
+core/StrategyOrchestrator.js:2898:      Object.assign(signalOverrides, normalizeExitContractHint(exitContractHint, winner.strategyName));
+core/StrategyOrchestrator.js:2902:      console.log(`[EXIT-DEBUG] ${winner.strategyName} using exitContractHint SL%=${signalOverrides.stopLossPercent.toFixed(2)} TP%=${tpLog}`);
+core/StrategyOrchestrator.js:2904:      console.warn('[EXIT-HINT] OpeningRangeBreakout overrideLevels ignored without entry-based exitContractHint');
+core/StrategyOrchestrator.js:2951:    exitContract = ecm.createExitContract(
+core/StrategyOrchestrator.js:2971:          exitContract: entryExitContract,
+core/StrategyOrchestrator.js:3013:      exitContract,
+core/StrategyOrchestrator.js:3066:  resetNoWickState(scope = null) {
+core/StrategyOrchestrator.js:3076:  getLastEvaluation() {
+core/StrategyOrchestrator.js:3084:  registerStrategy(strategy) {
+core/StrategyOrchestrator.js:3096:  removeStrategy(name) {
+core/StrategyOrchestrator.js:3108:  getStats() {
+core/TradingLoop.js:43:const exitContractManager = getExitContractManager();
+core/TradingLoop.js:53:  constructor(ctx) {
+core/TradingLoop.js:62:  _setSymbolAnalyzing(symbol, analyzing) {
+core/TradingLoop.js:71:  _isSymbolAnalyzing(symbol) {
+core/TradingLoop.js:75:  _diag(stage, fields = {}) {
+core/TradingLoop.js:95:  _resolveSymbolMarketData(symbol, symCtx = null) {
+core/TradingLoop.js:106:  _alertMarketDataFallback(symbol, stage, traceId, symCtx = null, marketData = null) {
+core/TradingLoop.js:134:  _ledgerText(value, label) {
+core/TradingLoop.js:141:  _ledgerConfidence01(value, label) {
+core/TradingLoop.js:149:  _exitConfidenceOrNull(exitCheck) {
+core/TradingLoop.js:156:  _dashboardStrategyDirection(fired) {
+core/TradingLoop.js:171:  _ledgerDirection(direction, label) {
+core/TradingLoop.js:179:  _ledgerStrategyName(result, index) {
+core/TradingLoop.js:183:  _ledgerSignalMetadata(result, index) {
+core/TradingLoop.js:201:  _ledgerAllResults(orchResult) {
+core/TradingLoop.js:211:  _autopsyAllResults(orchResult) {
+core/TradingLoop.js:215:  _autopsyRaw(value) {
+core/TradingLoop.js:223:  _autopsyText(value) {
+core/TradingLoop.js:228:  _ledgerWinnerName(orchResult) {
+core/TradingLoop.js:232:  _ledgerWinnerAttribution(allResults, winnerName) {
+core/TradingLoop.js:255:  _ledgerLearningSnapshot(result, candidateRole) {
+core/TradingLoop.js:263:  _ledgerDecisionAttribution(result, index) {
+core/TradingLoop.js:314:  _ledgerStrategySignal(result, index, indicators) {
+core/TradingLoop.js:333:  _ledgerCompetingStrategy(result, index, winnerIndex) {
+core/TradingLoop.js:346:  _ledgerFilteredStrategy(result, index) {
+core/TradingLoop.js:360:  _autopsyStrategySignals(orchResult, indicators = {}) {
+core/TradingLoop.js:385:  _autopsyWinnerAttribution(allResults, winnerName) {
+core/TradingLoop.js:399:  _autopsyCompetingStrategies(orchResult) {
+core/TradingLoop.js:421:  _autopsyFilteredStrategies(orchResult) {
+core/TradingLoop.js:442:  _autopsyDecisionStatus(decision, skipReason) {
+core/TradingLoop.js:448:  _activeTradePositionSide(activeTrade) {
+core/TradingLoop.js:462:  _entryDecisionInstantKey(source) {
+core/TradingLoop.js:475:  _oppositePositionStatus(finalDirection, activeTrades, decisionInstantKey = null) {
+core/TradingLoop.js:501:  _entryRiskGates(finalDirection, directionFilter, priceHistory, activeTrades, maxPositions, minConfidence, confidence, riskGates = [], decisionInstantKey = null) {
+core/TradingLoop.js:522:  _writeDecisionAutopsy({
+core/TradingLoop.js:609:        exitContract: orchResult?.exitContract || null,
+core/TradingLoop.js:631:          return { ...evaluation, entryConfiguration: trade?.frozenExitPolicy?.configuration ?? null,
+core/TradingLoop.js:632:            entryPolicyHash: trade?.frozenExitPolicy?.policyHash ?? null };
+core/TradingLoop.js:693:  _directionGateStatus(direction, directionFilter) {
+core/TradingLoop.js:717:  _entryPositionEffect(direction) {
+core/TradingLoop.js:724:  _runnerScope(timeframe) {
+core/TradingLoop.js:730:  _patternScope(symbol, timeframe) {
+core/TradingLoop.js:759:  _dashboardScope(symbol, timeframe) {
+core/TradingLoop.js:789:  _missingDashboardScopeFields(frame) {
+core/TradingLoop.js:799:  _sendDashboardFrame(frame) {
+core/TradingLoop.js:818:  _broadcastGateEvent({ traceId, signalId, symbol, action, kind, decision, riskGates, reason, timeframe }) {
+core/TradingLoop.js:859:  _isClosingShort(activeTrade) {
+core/TradingLoop.js:867:  _checkTtpConsistencyProfitCap(activeTrade, price, timeframe) {
+core/TradingLoop.js:937:  _buildTtpConsistencyExitDecision(activeTrade, price, symbol, traceId, source, timeframe) {
+core/TradingLoop.js:977:  _enqueueSymbolOperation(symbol, operation) {
+core/TradingLoop.js:993:  async waitForPendingOperations() {
+core/TradingLoop.js:999:  async _drainSymbolOperations(symbol, queue) {
+core/TradingLoop.js:1017:  captureDecisionInput(symbol, timeframe) {
+core/TradingLoop.js:1045:  async analyzeAndTrade(symbol, traceId = createTraceId('trace'), timeframe, decisionInput) {
+core/TradingLoop.js:1058:  async checkExitsOnly(symbol) {
+core/TradingLoop.js:1074:  _getTradeExitContext(symbol, activeTrade) {
+core/TradingLoop.js:1105:  async _checkExitsOnly(symbol) {
+core/TradingLoop.js:1156:      exitContractManager.updateMaxProfit(activeTrade, price);
+core/TradingLoop.js:1158:      const exitCheck = exitContractManager.checkExitConditions(activeTrade, price, {
+core/TradingLoop.js:1190:          exitIntent: exitCheck.exitIntent,
+core/TradingLoop.js:1250:  async _analyze(symbol, traceId = createTraceId('trace'), timeframe, decisionInput) {
+core/TradingLoop.js:1390:      exitContract: !!orchResult.exitContract
+core/TradingLoop.js:1400:      hasExitContract: !!orchResult.exitContract,
+core/TradingLoop.js:1525:        exitContractManager.updateMaxProfit(activeTrade, tradeExit.price);
+core/TradingLoop.js:1527:        const exitCheck = exitContractManager.checkExitConditions(activeTrade, tradeExit.price, {
+core/TradingLoop.js:1571:            exitIntent: exitCheck.exitIntent,
+core/TradingLoop.js:1763:        exitContract: !!orchResult.exitContract
+core/TradingLoop.js:1830:          exitContract: orchResult.exitContract || null,
+core/TradingLoop.js:1860:              exitContract: entry.exitContract || decision.ledgerData.exitContract,
+core/TradingLoop.js:1953:  _checkRiskAndBuildDecision(direction, orchResult, minConfidence, confidence) {
+core/TradingLoop.js:1983:  _gatherData(price, symCtx = null, symbol = null, marketData = null, timeframe, decisionInput) {
+core/TradingLoop.js:2119:  _nearestStructure(price, nearestFibLevel = null, sr = null) {
+core/TradingLoop.js:2157:  _runTRAI(direction, orchResult, indicators, patterns, regime, price, symbol, marketData = null, timeframe) {
+core/TradingLoop.js:2177:  _broadcastAndReturn(symbol, price, indicators, patterns, regime, orchResult, confidenceData, marketData = null, timeframe) {
+core/TradingLoop.js:2181:  _finiteDashboardNumber(...values) {
+core/TradingLoop.js:2189:  _dashboardIndicatorsPayload(indicators, marketData = null) {
+core/TradingLoop.js:2201:  _broadcastDecision(symbol, price, indicators, patterns, regime, orchResult, decision, confidenceData, minConfidence, marketData = null, timeframe) {
+run-empire-v2.js:92:  captureRuntimeFatal('uncaughtException', error, runtimeAuditSink.phase);
+run-empire-v2.js:94:  requestRuntimeShutdown(1);
+run-empire-v2.js:98:  captureRuntimeFatal('unhandledRejection', reason, runtimeAuditSink.phase, {
+run-empire-v2.js:106:  requestRuntimeShutdown(1);
+run-empire-v2.js:389:  captureRuntimeFatal(eventType, error, 'module_autoload', extra)
+run-empire-v2.js:407:const exitContractManager = getExitContractManager();
+run-empire-v2.js:507:  captureRuntimeFatal('singletonAcquisitionFailed', error, 'singleton_acquisition');
+run-empire-v2.js:508:  requestRuntimeShutdown(1);
+run-empire-v2.js:612:  constructor() {
+run-empire-v2.js:1508:  verifyTradingMode() {
+run-empire-v2.js:1559:  initializeDashboardWebSocket() {
+run-empire-v2.js:1567:  startHeartbeatPing() {
+run-empire-v2.js:1575:  loadCandleHistory() {
+run-empire-v2.js:1603:  saveCandleHistory() {
+run-empire-v2.js:1623:  _getBootHydrationSymbols() {
+run-empire-v2.js:1633:  _normalizeHydrationCandle(raw, symbol, timeframe, timeframeMs) {
+run-empire-v2.js:1658:  _getRestRecoveryScopeEnvelope(source, symbol, timeframe, overrides = {}) {
+run-empire-v2.js:1678:  async _quarantineCandleDataSymbol(symbol, timeframe, reason, scopeEnvelope, status = 'unavailable',
+run-empire-v2.js:1767:  async _resolveCandleDataHalt(symbol, frames, broker, scopeIsCurrent, code, { signal } = {}) {
+run-empire-v2.js:1786:    // Finish the original symbol's flatten obligation before releasing its halt.
+run-empire-v2.js:1788:      recovery.flatten = await this._quarantineCandleDataSymbol(symbol, this.candleTimeframe,
+run-empire-v2.js:1830:  async hydrateActiveTimeframeFromRest(requestedSymbols, { signal } = {}) {
+run-empire-v2.js:1976:  async start() {
+run-empire-v2.js:2165:  attachDashboardDepthUpdates(adapter, isActive, allowedSymbols = []) {
+run-empire-v2.js:2225:  queueDashboardDepthFrame(symbol, frame, canSend) {
+run-empire-v2.js:2232:  sendDashboardDepthFrame(symbol, frame, sentAt = Date.now()) {
+run-empire-v2.js:2254:  subscribeToMarketData() {
+run-empire-v2.js:2259:  isSessionRoutingActive() {
+run-empire-v2.js:2263:  _brokerIdForSession(session) {
+run-empire-v2.js:2269:  _assetClassForSession(session) {
+run-empire-v2.js:2275:  getCandleScopeEnvelope(overrides = {}) {
+run-empire-v2.js:2336:  cleanRuntimeAccountId(value) {
+run-empire-v2.js:2342:  normalizeBrokerId(value) {
+run-empire-v2.js:2348:  brokerIdFromAdapter(adapter, fallback = null) {
+run-empire-v2.js:2353:  promoteBrokerAccountIdentity(adapter, context = {}) {
+run-empire-v2.js:2379:  resolveBrokerAccountScope(brokerId, overrides = {}) {
+run-empire-v2.js:2409:  syncDashboardRuntimeScope(symbol = this.tradingPair, overrides = {}) {
+run-empire-v2.js:2422:  handleMarketData(ohlcData, traceContext = null) {
+run-empire-v2.js:2426:  _stampDashboardHistoricalCandles(candles, symbol, timeframe) {
+run-empire-v2.js:2454:  async fetchAndSendHistoricalCandles(timeframe, limit = ConfigLoader.get('internals.runner.dashboard.historicalRequestDefaultLimit'), requestedAsset = null) {
+run-empire-v2.js:2577:  startTradingCycle() {
+run-empire-v2.js:2594:  async _runExitMonitorCycle() {
+run-empire-v2.js:2623:  _exitMonitorSymbolsFromState() {
+run-empire-v2.js:2643:  _syncExitMonitorTradingLoopContext() {
+run-empire-v2.js:2653:  async _runExitMonitorForSymbol(symbol) {
+run-empire-v2.js:2661:  async _routeExitMonitorSymbolFailure(symbol, error) {
+run-empire-v2.js:2738:  async _routeTtpCutoffIntervalFailure(error) {
+run-empire-v2.js:2821:  getTtpExitPrice(symbol, trade, brokerPositions = []) {
+run-empire-v2.js:2854:  _activeTimeframeSilenceLimitMs(timeframeMs) {
+run-empire-v2.js:2868:  _getSilentNativeFrames(symbol, requireObserved = false) {
+run-empire-v2.js:2883:  async _inspectNativeSilence(symbol, timeframe, broker, signal) {
+run-empire-v2.js:2928:  async _recoverDataFeedPauseIfFresh(symbol, timeframe) {
+run-empire-v2.js:2956:  _isExpectedMarketQuiet() {
+run-empire-v2.js:2990:  async _attemptLivenessBackfill(symbol, timeframe, signal) {
+run-empire-v2.js:3097:  startLivenessWatchdog() {
+run-empire-v2.js:3193:  _sessionRouterEntryBlock(symbol, traceId = null, action = null) {
+run-empire-v2.js:3224:  _registerRoutableSymbolContexts(rawSymbols, metadata = {}) {
+run-empire-v2.js:3259:  getSymbolTimeframeContext(symbol, timeframe) {
+run-empire-v2.js:3263:  _recordSymbolContextRegistrationFailure(symbol, error, metadata = {}) {
+run-empire-v2.js:3303:  async runTradingCycle(symbol, traceId, timeframe, decisionInput) {
+run-empire-v2.js:3330:  async analyzeAndTrade(symbol, traceId = null, timeframe, decisionInput) {
+run-empire-v2.js:3366:  async readJournalBrokerSnapshot() {
+run-empire-v2.js:3395:  async executeTrade(decision, confidenceData, price, indicators, patterns, traiDecision = null, orchResult = null, symbol, timeframe, decisionInput) {
+run-empire-v2.js:3431:  broadcastPatternAnalysis(patterns, indicators, symbol) {
+run-empire-v2.js:3547:  readPatternAnalysisIndicatorState(scope) {
+run-empire-v2.js:3558:  emitDashboardErrorEvent(source, error, context = {}) {
+run-empire-v2.js:3589:  buildDashboardPatternGeometry(symbol) {
+run-empire-v2.js:3594:  normalizePatternForDashboard(pattern, geometry = null, asset = null) {
+run-empire-v2.js:3618:  resolvePatternDisplayName(pattern) {
+run-empire-v2.js:3633:  async loadHistoricalDataAndBacktest() {
+run-empire-v2.js:3662:  getPatternDescription(pattern) {
+run-empire-v2.js:3677:  async fetchWebMarketContext(query = '') {
+run-empire-v2.js:3691:  async handleTraiQuery(msg) {
+run-empire-v2.js:3800:  _trackRuntimeOperation(label, operation, options = {}) {
+run-empire-v2.js:3824:  async _settleRuntimeOperations() {
+run-empire-v2.js:3849:  async _closeSocketForShutdown(socket, code) {
+run-empire-v2.js:3868:  shutdown(exitCode = 0) {
+run-empire-v2.js:3879:  async _performShutdown() {
+run-empire-v2.js:3996:  broadcastEdgeAnalytics(candle) {
+run-empire-v2.js:4028:  installRuntimeLifecycleHandlers(bot);
+run-empire-v2.js:4037:  main().catch(error => {
+core/StateManager.js:47: * await stateManager.closePosition(101);
+core/StateManager.js:85:// Both hook sites (openPosition / closePosition) check cached narrator.enabled
+core/StateManager.js:278:function initialProfitStopPrice(entryPrice, direction, exitContract) {
+core/StateManager.js:284:  const rawStopPercent = Number(exitContract?.stopLossPercent);
+core/StateManager.js:522:  constructor() {
+core/StateManager.js:610:    this.closePosition = this.closePosition.bind(this);
+core/StateManager.js:620:  getState() {
+core/StateManager.js:627:  get(key) {
+core/StateManager.js:636:  initializeFreshState(initialBalance, context = {}) {
+core/StateManager.js:681:  set(key, value) {
+core/StateManager.js:698:  getEquity(currentPrice) {
+core/StateManager.js:810:  getAvailableCapital(currentPrice) {
+core/StateManager.js:831:  _getActiveTradeExposureUsd(activeTrades = this.state.activeTrades) {
+core/StateManager.js:875:  _getActiveTradeSignedExposureUsd(activeTrades = this.state.activeTrades) {
+core/StateManager.js:926:  updateLastPrice(symbol, price, eventTimeMs = Date.now()) {
+core/StateManager.js:945:  getLastPrice(symbol) {
+core/StateManager.js:954:  async updateState(updates, context = {}) {
+core/StateManager.js:965:  _statePersistenceFailureResult(saveResult = {}, context = {}, snapshot = null) {
+core/StateManager.js:1023:  _recordStatePersistenceBoundaryFailure(saveResult = {}, source = 'StateManager.save', metadata = {}) {
+core/StateManager.js:1043:  _applyStateUpdatesLocked(updates, context = {}, options = {}) {
+core/StateManager.js:1175:  getBrokerOrders() {
+core/StateManager.js:1179:  async saveBrokerOrder(order) {
+core/StateManager.js:1192:  async updateBrokerOrder(clientOrderId, changes) {
+core/StateManager.js:1206:  _brokerExecutionUpdates(execution, receipt) {
+core/StateManager.js:1219:  async openPosition(size, price, context = {}) {
+core/StateManager.js:1268:      assertExplicitExitOwnership(context.exitContract, 'StateManager.openPosition');
+core/StateManager.js:1269:      if (context.ledgerData?.exitContract !== undefined && context.ledgerData.exitContract !== null) {
+core/StateManager.js:1270:        assertExplicitExitOwnership(context.ledgerData.exitContract, 'StateManager.openPosition ledgerData');
+core/StateManager.js:1293:    const baseStateContext = context.frozenExitPolicy !== undefined
+core/StateManager.js:1294:      ? { ...context, frozenExitPolicy: freezePolicy(context.frozenExitPolicy) }
+core/StateManager.js:1301:    const profitStopPrice = initialProfitStopPrice(price, tradeDirection, stateContext.exitContract);
+core/StateManager.js:1319:      ...initialExitLifecycleFields(stateContext.frozenExitPolicy || null),
+core/StateManager.js:1355:          entryConfiguration: stateContext.frozenExitPolicy?.configuration ?? null,
+core/StateManager.js:1356:          entryPolicyHash: stateContext.frozenExitPolicy?.policyHash ?? null,
+core/StateManager.js:1368:          exitContract: context.ledgerData.exitContract,
+core/StateManager.js:1514:          exitContract: context.exitContract || null,
+core/StateManager.js:1526:  _rejectOpenPositionScope(err, context = {}) {
+core/StateManager.js:1550:  _rejectOpenPositionIdentity(message, missingFields = [], context = {}) {
+core/StateManager.js:1563:  _rejectOpenPositionExitContract(err, context = {}) {
+core/StateManager.js:1568:      exitContractRejected: true,
+core/StateManager.js:1569:      missingFields: ['exitContract.useStructuralExits'],
+core/StateManager.js:1576:  _rejectOpenPositionQuantity(quantityIssues, context = {}) {
+core/StateManager.js:1590:  _rejectOpenPositionLedger(err, context = {}) {
+core/StateManager.js:1607:  _routeDecisionLedgerWriteFailure(err, ledgerToWrite, source) {
+core/StateManager.js:1638:   * await stateManager.closePosition(101, false, null, { tradeId: 'TRADE_123' });
+core/StateManager.js:1648:  async closePosition(price, partial = false, size = null, context = {}) {
+core/StateManager.js:1651:      console.error('[StateManager] closePosition does not support partial closes; use reducePosition.');
+core/StateManager.js:1652:      return { success: false, error: 'closePosition does not support partial closes; use reducePosition' };
+core/StateManager.js:1671:        console.error('[StateManager] closePosition called without tradeId!');
+core/StateManager.js:1672:        return { success: false, error: 'tradeId required for closePosition' };
+core/StateManager.js:1686:        return activeTradeDirectionRefusal(tradeId, trade, 'StateManager.closePosition');
+core/StateManager.js:1830:        this._routeDecisionLedgerWriteFailure(e, ledgerToWrite, 'closePosition');
+core/StateManager.js:1844:  async reconcileBrokerFlat(tradeId, context = {}) {
+core/StateManager.js:1916:  async reducePosition(tradeId, fraction, price, context = {}) {
+core/StateManager.js:2037:  async resetDaily() {
+core/StateManager.js:2045:  _activeTradeQuantityIssuesForTrade(trade, fallbackTradeId = '<unknown>') {
+core/StateManager.js:2094:  _activeTradeIdentityIssuesForTrade(trade, fallbackTradeId = '<unknown>') {
+core/StateManager.js:2098:  _normalizeActiveTradesInput(value, caller = 'StateManager.activeTrades', { resetLifecycle = false } = {}) {
+core/StateManager.js:2129:  _activeTradeQuantityIssues() {
+core/StateManager.js:2144:  _activeTradeIdentityIssues() {
+core/StateManager.js:2159:  _normalizeQuarantinedTrades(value) {
+core/StateManager.js:2165:  _recordDirectionIntegritySymbolHalt(symbol, reason, metadata = {}) {
+core/StateManager.js:2206:  _activeTradeExposureSummary(activeTrades = this.state.activeTrades) {
+core/StateManager.js:2228:  _reconcileOpenPositionFromActiveTrades() {
+core/StateManager.js:2240:  _quarantineActiveTrade(tradeId, trade, issues, source) {
+core/StateManager.js:2302:  quarantineActiveTradesForSymbol(symbol, issues = [], source = 'StateManager.quarantineActiveTradesForSymbol') {
+core/StateManager.js:2394:  _alpacaCredentialMismatchForExecutionMode(executionMode) {
+core/StateManager.js:2433:  _brokerUnverifiableLaneForTrade(trade) {
+core/StateManager.js:2454:  _recordBrokerUnverifiableActiveTradeLanes() {
+core/StateManager.js:2521:  _stateSnapshotForPersistence(state = this.state) {
+core/StateManager.js:2538:  validateState() {
+core/StateManager.js:2576:  async emergencyReset(safeBalance = null) {
+core/StateManager.js:2597:  isPaused() {
+core/StateManager.js:2601:  async pauseTrading(reason, options = {}) {
+core/StateManager.js:2653:  async resumeTrading(context = {}) {
+core/StateManager.js:2677:  _pauseScopeMatches(expectedScope = {}) {
+core/StateManager.js:2698:  _isLegacyTtpFlatnessPause() {
+core/StateManager.js:2708:  _legacyTtpFlatnessReason() {
+core/StateManager.js:2713:  _isDataFeedLivenessPause() {
+core/StateManager.js:2721:  _clearPersistedDataFeedLivenessPause() {
+core/StateManager.js:2738:  _migrateLegacyTtpFlatnessPause(activeTradeCount) {
+core/StateManager.js:2783:  async resumeTradingIfPausedBy(source, options = {}) {
+core/StateManager.js:2862:  updateActiveTrade(orderId, tradeData) {
+core/StateManager.js:2907:    let normalizedFrozenExitPolicy = existingTrade?.frozenExitPolicy;
+core/StateManager.js:2908:    if (tradeData && typeof tradeData === 'object' && tradeData.frozenExitPolicy !== undefined) {
+core/StateManager.js:2909:      normalizedFrozenExitPolicy = freezePolicy(tradeData.frozenExitPolicy);
+core/StateManager.js:2910:      const existingHash = existingTrade?.frozenExitPolicy?.policyHash;
+core/StateManager.js:2913:        throw new Error(`[StateManager.updateActiveTrade] frozenExitPolicy is immutable for active trade ${orderId}; existing policyHash ${existingHash} does not match incoming ${incomingHash}`);
+core/StateManager.js:2922:          ...(normalizedFrozenExitPolicy !== undefined ? { frozenExitPolicy: normalizedFrozenExitPolicy } : {}),
+core/StateManager.js:2943:  markActiveTradeJournalFailure(orderId, failure = {}) {
+core/StateManager.js:3005:  removeActiveTrade(orderId) {
+core/StateManager.js:3011:      // closePosition() saves AFTER updating BOTH activeTrades AND position atomically
+core/StateManager.js:3012:      console.log(`[StateManager] Removed trade ${orderId} (no save - closePosition will save)`);
+core/StateManager.js:3023:  getAllTrades() {
+core/StateManager.js:3033:  getActiveTrade(tradeId) {
+core/StateManager.js:3054:  async updateTradeStop(request = {}) {
+core/StateManager.js:3059:      || value.trim() !== value || value.length === 0 || value.length > ConfigLoader.getInternalsFileValue('singleton.stateManagerPolicy.operatorStopIdentityMaxLength'))) {
+core/StateManager.js:3072:      if (trade.operatorStop?.requestId === requestId) {
+core/StateManager.js:3073:        if (trade.operatorStop.price !== stopPrice) return reject('request_id_conflict');
+core/StateManager.js:3075:          tradeRevision: trade.tradeRevision, operatorStop: clonePlain(trade.operatorStop),
+core/StateManager.js:3076:          entryPolicyHash: trade.frozenExitPolicy?.policyHash ?? null,
+core/StateManager.js:3084:      const operatorStop = {
+core/StateManager.js:3086:        previousPrice: trade.operatorStop?.price ?? null,
+core/StateManager.js:3090:      trades.set(tradeId, { ...trade, operatorStop, tradeRevision: operatorStop.tradeRevision });
+core/StateManager.js:3093:        symbol: trade.symbol, scopeKey, operatorStop,
+core/StateManager.js:3094:        entryPolicyHash: trade.frozenExitPolicy?.policyHash ?? null,
+core/StateManager.js:3099:        tradeRevision: operatorStop.tradeRevision, operatorStop,
+core/StateManager.js:3100:        entryPolicyHash: trade.frozenExitPolicy?.policyHash ?? null,
+core/StateManager.js:3116:  async reserveExitSlot(tradeId, intentId, options = {}) {
+core/StateManager.js:3247:  async markExitSlotAccepted(tradeId, intentId, options = {}) {
+core/StateManager.js:3353:  async releaseExitSlot(tradeId, intentId, options = {}) {
+core/StateManager.js:3444:  async applyFill(fill = {}) {
+core/StateManager.js:3911:  normalizeSymbol(symbol, caller = 'StateManager.normalizeSymbol') {
+core/StateManager.js:3920:  buildTradeScope(context, symbol, caller = 'StateManager.buildTradeScope') {
+core/StateManager.js:4002:  setDashboardRuntimeScope(context = {}) {
+core/StateManager.js:4028:  getDashboardRuntimeScope() {
+core/StateManager.js:4032:  clearDashboardRuntimeScope() {
+core/StateManager.js:4043:  getTradesBySymbol(symbol) {
+core/StateManager.js:4061:  isInSync() {
+core/StateManager.js:4074:  getBypassViolations() {
+core/StateManager.js:4081:  clearBypassViolations() {
+core/StateManager.js:4087:  _normalizeSymbolEntryHaltsCollection(symbolEntryHalts, source = 'StateManager.symbolEntryHalts') {
+core/StateManager.js:4102:  _normalizeSymbolEntryHaltsMutation(symbolEntryHalts, context = {}) {
+core/StateManager.js:4120:  _symbolHaltRecord(symbol, now = Date.now()) {
+core/StateManager.js:4125:  async haltSymbol(symbol, reason, metadata = {}) {
+core/StateManager.js:4160:  isSymbolHalted(symbol, code = null) {
+core/StateManager.js:4165:  getSymbolHaltReason(symbol) {
+core/StateManager.js:4169:  getSymbolHaltCode(symbol) {
+core/StateManager.js:4173:  async resetSymbolHalt(symbol, code = null, expectedTraceId = null) {
+core/StateManager.js:4201:  resetHalt() {
+core/StateManager.js:4210:  onAlert(callback) {
+core/StateManager.js:4220:  save(options = {}) {
+core/StateManager.js:4294:  load() {
+core/StateManager.js:4654:  validateUpdates(updates) {
+core/StateManager.js:4673:  logTransaction(transaction) {
+core/StateManager.js:4688:  async acquireLock() {
+core/StateManager.js:4701:  releaseLock() {
+core/StateManager.js:4713:  addListener(callback) {
+core/StateManager.js:4717:  removeListener(callback) {
+core/StateManager.js:4721:  notifyListeners(updates, context) {
+core/StateManager.js:4742:  setDashboardWs(ws) {
+core/StateManager.js:4759:  _dashboardStateHeartbeatMs() {
+core/StateManager.js:4767:  _startDashboardStateHeartbeat(ws, heartbeatMs = this._dashboardStateHeartbeatMs()) {
+core/StateManager.js:4787:  _clearDashboardStateHeartbeat() {
+core/StateManager.js:4794:  _dashboardSocketCloseMethod(ws) {
+core/StateManager.js:4804:  _assertDashboardSocketCanSend(ws) {
+core/StateManager.js:4810:  _assertDashboardSocketOpen(ws) {
+core/StateManager.js:4816:  _bindDashboardSocketClose(ws, closeMethod = this._dashboardSocketCloseMethod(ws)) {
+core/StateManager.js:4833:  _getActiveTradesForProjection(state = this.state) {
+core/StateManager.js:4849:  _buildScopedDashboardPositions(state = this.state) {
+core/StateManager.js:4924:        operatorStop: trade.operatorStop ? clonePlain(trade.operatorStop) : null,
+core/StateManager.js:4925:        entryConfiguration: trade.frozenExitPolicy?.configuration ?? null,
+core/StateManager.js:4926:        entryPolicyHash: trade.frozenExitPolicy?.policyHash ?? null,
+core/StateManager.js:4927:        strategyStopLossPercent: trade.exitContract?.stopLossPercent ?? null
+core/StateManager.js:4932:  _getDashboardPricingStatus(state = this.state) {
+core/StateManager.js:4964:  broadcastToDashboard(updates, context) {
+core/StateManager.js:5072:  getTransactionLog() {
+core/StateManager.js:5076:  printState() {
+core/OrderExecutor.js:17:const exitContractManager = require('./ExitContractManager');
+core/OrderExecutor.js:39:  constructor(ctx) {
+core/OrderExecutor.js:52:  _isEntryAction(action) {
+core/OrderExecutor.js:56:  async _submitBrokerExecution(context, plan) {
+core/OrderExecutor.js:57:    const { symbol, executionScope, exitIntent, exitPlan, decision } = context;
+core/OrderExecutor.js:60:      if (exitIntent) await stateManager.releaseExitSlot(exitPlan.tradeId, exitIntent.intentId, { reason: owner.reason });
+core/OrderExecutor.js:75:      if (exitIntent) await stateManager.releaseExitSlot(exitPlan.tradeId, exitIntent.intentId, { reason: saved.reason || saved.error });
+core/OrderExecutor.js:95:        if (exitIntent) await stateManager.releaseExitSlot(exitPlan.tradeId, exitIntent.intentId, { reason: acknowledgment.reason || acknowledgment.error });
+core/OrderExecutor.js:102:        if (exitIntent) await stateManager.markExitSlotAccepted(exitPlan.tradeId, exitIntent.intentId, { brokerOrderId: orderId, acceptedAtMs: Date.now() });
+core/OrderExecutor.js:112:  async reconcileBrokerOrders({ symbol = null, cancelEntry = false } = {}) {
+core/OrderExecutor.js:135:  async _recordBrokerExecutionUnavailable(order, evidence) {
+core/OrderExecutor.js:153:  _executionEvidenceIssue(order, evidence) {
+core/OrderExecutor.js:177:  async _recordBrokerExecutionReceipts(order) {
+core/OrderExecutor.js:203:  async _reconcileBrokerExecution(clientOrderId, { afterCancellation = false } = {}) {
+core/OrderExecutor.js:222:        if (!trade?.pendingExitIntent || trade.pendingExitIntent.intentId !== context.exitIntent.intentId
+core/OrderExecutor.js:226:        context.exitIntent = trade.pendingExitIntent;
+core/OrderExecutor.js:259:        if (trade?.pendingExitIntent?.intentId === order.context.exitIntent.intentId) {
+core/OrderExecutor.js:287:  _isExitAction(action) {
+core/OrderExecutor.js:291:  _activeTradeDirection(trade) {
+core/OrderExecutor.js:304:  async _haltDirectionIntegrityExitRefusal({ symbol, reason, traceId, signalId, decisionId, tradeId, action, metadata = {} }) {
+core/OrderExecutor.js:370:  async _haltBrokerOrderReconciliationRequired({ symbol, reason, traceId, signalId, decisionId, tradeId = null, action, positionEffect, brokerOrderId = null, brokerName = null, orderAccepted = null, metadata = {} }) {
+core/OrderExecutor.js:428:  _shouldStoreTraiDecisionForOrder(traiDecision, decision, symbol, nowMs = Date.now()) {
+core/OrderExecutor.js:445:  _firstFiniteNumber(...values) {
+core/OrderExecutor.js:454:  _firstNonEmptyString(...values) {
+core/OrderExecutor.js:463:  _recordBacktestTrade(tradeRecord, context = {}) {
+core/OrderExecutor.js:503:  _normalizePatternFeatureVector(features) {
+core/OrderExecutor.js:513:  _entryPatternFeaturesForTrai(trade) {
+core/OrderExecutor.js:518:  _resolveStoredSizeUsd(trade, label) {
+core/OrderExecutor.js:527:  _buildTraiLearningIndicators(trade) {
+core/OrderExecutor.js:573:  _entrySide(action) {
+core/OrderExecutor.js:579:  _exitSide(action) {
+core/OrderExecutor.js:585:  _sessionRouterEntryBlock(symbol, decision, positionEffect) {
+core/OrderExecutor.js:618:  _runtimeScope(symbol = null, overrides = {}, options = {}) {
+core/OrderExecutor.js:664:  _buildEvalQuarantineRiskGates(gateResult) {
+core/OrderExecutor.js:687:  _buildOperationalQuarantine(gateResult, riskGates) {
+core/OrderExecutor.js:704:  _emitTtpQuarantineGateEvent({ traceId, signalId, symbol, action, riskGates, executionScope }) {
+core/OrderExecutor.js:765:  _orderQuantityUnit(scope = null) {
+core/OrderExecutor.js:776:  _supportsFractionalOrderQuantity(scope = null) {
+core/OrderExecutor.js:809:  _brokerNameMatchesBrokerId(adapterBrokerName, brokerId, brokerInfo = null) {
+core/OrderExecutor.js:822:  _normalizeOrderQuantity(rawQuantity, scope = null, options = {}) {
+core/OrderExecutor.js:840:  _orderQuantityFromSizeUsd(sizeUsd, price, scope = null, options = {}) {
+core/OrderExecutor.js:852:  _acceptedOrderQuantity(orderResult, plannedQuantity) {
+core/OrderExecutor.js:875:  _acceptedOrderSizeUsd(orderPlan, acceptedQuantity) {
+core/OrderExecutor.js:890:  _tradeRemainingOrderQuantity(trade) {
+core/OrderExecutor.js:895:  _webhookQuantityBlockReason(quantity, quantityUnit) {
+core/OrderExecutor.js:905:  _webhookExecutionBlockReason(orderPlan, action = null) {
+core/OrderExecutor.js:916:  _webhookSignalForOrderPlan(action, orderPlan) {
+core/OrderExecutor.js:931:  _expectedWebhookAction(action) {
+core/OrderExecutor.js:938:  _extractWebhookOrderId(result = {}) {
+core/OrderExecutor.js:965:  _webhookCorrelationOrderId(action, orderPlan, decisionId) {
+core/OrderExecutor.js:972:  _webhookResponseBody(result = {}) {
+core/OrderExecutor.js:977:  _webhookResponseJson(result = {}) {
+core/OrderExecutor.js:987:  _isWebhookBrokerFlatResult(action, result = {}) {
+core/OrderExecutor.js:994:  _extractWebhookFillProof(action, result = {}) {
+core/OrderExecutor.js:1045:  _isFullExitExecution(executedExitPlan) {
+core/OrderExecutor.js:1055:  _normalizeBrokerPositionSymbol(symbol) {
+core/OrderExecutor.js:1059:  _brokerPositionSize(position) {
+core/OrderExecutor.js:1076:  _matchingBrokerPositionForExit(exitPlan, positions = []) {
+core/OrderExecutor.js:1086:  _unparseableBrokerPositionForExit(exitPlan, positions = []) {
+core/OrderExecutor.js:1095:  _normalizeBrokerPositionReadResult(result) {
+core/OrderExecutor.js:1129:  _exitIntentTtlMs() {
+core/OrderExecutor.js:1131:    return webhookTimeout * ConfigLoader.getInternalsFileValue('executionPolicy.orderExecutor.exitIntentTimeoutMultiplier');
+core/OrderExecutor.js:1134:  _exitIntentAgeMs(pendingExitIntent, nowMs = Date.now()) {
+core/OrderExecutor.js:1139:  _exitIntentOrigin(pendingExitIntent) {
+core/OrderExecutor.js:1150:  _isWebhookOrderStatusRoute() {
+core/OrderExecutor.js:1154:  _isLiveWebhookExecutionRoute() {
+core/OrderExecutor.js:1158:  _isWebhookExecutionPlan(exitPlan) {
+core/OrderExecutor.js:1162:  _exitIntentTruthSource(exitPlan) {
+core/OrderExecutor.js:1179:  _openOrderId(order) {
+core/OrderExecutor.js:1183:  _openOrderSide(order) {
+core/OrderExecutor.js:1192:  _openOrderIsPending(order) {
+core/OrderExecutor.js:1198:  _matchingOpenExitOrderForIntent(exitPlan, pendingExitIntent, orders = []) {
+core/OrderExecutor.js:1215:  _unmatchableOpenExitOrderForIntent(exitPlan, pendingExitIntent, orders = []) {
+core/OrderExecutor.js:1231:  async _readBrokerOpenOrdersForExit(exitPlan) {
+core/OrderExecutor.js:1232:    const truthSource = this._exitIntentTruthSource(exitPlan);
+core/OrderExecutor.js:1318:  _recordBrokerOpenOrdersTruthUnavailable(exitPlan, unavailable) {
+core/OrderExecutor.js:1328:      truthSource: this._exitIntentTruthSource(exitPlan),
+core/OrderExecutor.js:1336:  async _releaseExitIntentWithTrace({ exitPlan, pendingExitIntent, reason, traceId, signalId, decisionId, symbol, action }) {
+core/OrderExecutor.js:1337:    const ageMs = this._exitIntentAgeMs(pendingExitIntent);
+core/OrderExecutor.js:1338:    const origin = this._exitIntentOrigin(pendingExitIntent);
+core/OrderExecutor.js:1376:  async _haltExitIntentReconciliationRequired({ exitPlan, pendingExitIntent, reason, traceId, signalId, decisionId, symbol, action, truthSource }) {
+core/OrderExecutor.js:1377:    const ageMs = this._exitIntentAgeMs(pendingExitIntent);
+core/OrderExecutor.js:1378:    const origin = this._exitIntentOrigin(pendingExitIntent);
+core/OrderExecutor.js:1396:        truthSource: truthSource || this._exitIntentTruthSource(exitPlan),
+core/OrderExecutor.js:1411:      truthSource: truthSource || this._exitIntentTruthSource(exitPlan),
+core/OrderExecutor.js:1423:      truthSource: truthSource || this._exitIntentTruthSource(exitPlan),
+core/OrderExecutor.js:1427:  async _reconcilePendingExitIntentForReservation({ exitPlan, pendingExitIntent, traceId, signalId, decisionId, symbol, action }) {
+core/OrderExecutor.js:1429:      && order.context.exitIntent?.intentId === pendingExitIntent?.intentId);
+core/OrderExecutor.js:1432:    const ageMs = this._exitIntentAgeMs(pendingExitIntent, nowMs);
+core/OrderExecutor.js:1433:    const ttlMs = this._exitIntentTtlMs();
+core/OrderExecutor.js:1447:        truthSource: openOrderState.truthSource || this._exitIntentTruthSource(exitPlan),
+core/OrderExecutor.js:1456:          truthSource: openOrderState.truthSource || this._exitIntentTruthSource(exitPlan),
+core/OrderExecutor.js:1484:        truthSource: openOrderState.truthSource || this._exitIntentTruthSource(exitPlan),
+core/OrderExecutor.js:1499:      truthSource: openOrderState.truthSource || this._exitIntentTruthSource(exitPlan),
+core/OrderExecutor.js:1504:  _exitPlanFromActiveTrade(trade, tradeKey) {
+core/OrderExecutor.js:1524:  async reconcilePersistedExitIntents(context = {}) {
+core/OrderExecutor.js:1574:  async _readBrokerPositionForExit(exitPlan) {
+core/OrderExecutor.js:1616:  async _flattenAndHaltExitDesync({ exitPlan, matchingPosition, traceId, signalId, decisionId, reason }) {
+core/OrderExecutor.js:1618:    let flattenAttempted = false;
+core/OrderExecutor.js:1619:    let flattenOrderId = null;
+core/OrderExecutor.js:1620:    let flattenError = null;
+core/OrderExecutor.js:1623:      flattenAttempted = true;
+core/OrderExecutor.js:1625:        const flattenResult = await this.ctx.orderRouter.sendOrder({
+core/OrderExecutor.js:1635:            exitReason: 'exit_rail_desync_flatten',
+core/OrderExecutor.js:1639:        flattenOrderId = flattenResult?.orderId || flattenResult?.id || null;
+core/OrderExecutor.js:1641:        flattenError = err.message;
+core/OrderExecutor.js:1657:      flattenAttempted,
+core/OrderExecutor.js:1658:      flattenOrderId,
+core/OrderExecutor.js:1659:      flattenError,
+core/OrderExecutor.js:1672:      flattenAttempted,
+core/OrderExecutor.js:1673:      flattenOrderId,
+core/OrderExecutor.js:1674:      flattenError,
+core/OrderExecutor.js:1680:      reason: 'exit_broker_desync_flatten_halt',
+core/OrderExecutor.js:1687:      flattenAttempted,
+core/OrderExecutor.js:1688:      flattenOrderId,
+core/OrderExecutor.js:1689:      flattenError,
+core/OrderExecutor.js:1694:  async _verifyWebhookFullExitBrokerFlat({ executedExitPlan, tradeResult, traceId, signalId, decisionId }) {
+core/OrderExecutor.js:1735:      return this._flattenAndHaltExitDesync({
+core/OrderExecutor.js:1748:  _getActiveTradeById(orderId) {
+core/OrderExecutor.js:1769:  _sameSymbolHedgeBlock(action, symbol) {
+core/OrderExecutor.js:1804:  _activeTradeStrategy(trade) {
+core/OrderExecutor.js:1808:      || trade?.exitContract?.strategyName
+core/OrderExecutor.js:1809:      || trade?.decisionLedger?.exitContract?.strategyName
+core/OrderExecutor.js:1813:  _activeTradesForSymbol(symbol) {
+core/OrderExecutor.js:1820:  _sameStrategyDirectionTrades(entryPlan, activeTrades = this._activeTradesForSymbol(entryPlan.symbol)) {
+core/OrderExecutor.js:1829:  _riskIfStoppedUsd(sizeUsd, exitContract) {
+core/OrderExecutor.js:1830:    const stopPercent = Math.abs(Number(exitContract?.stopLossPercent));
+core/OrderExecutor.js:1837:  _entryConcurrencyBlock(entryPlan) {
+core/OrderExecutor.js:1840:    const contract = entryPlan.exitContract || {};
+core/OrderExecutor.js:1954:      const risk = this._riskIfStoppedUsd(Number(trade.sizeUsd ?? trade.size), trade.exitContract || contract);
+core/OrderExecutor.js:1978:  _dashboardTradePayload(payload, trade = {}) {
+core/OrderExecutor.js:2036:  _sendDashboardFrame(frame) {
+core/OrderExecutor.js:2058:  _shouldLogMissingDashboardSocket() {
+core/OrderExecutor.js:2062:  _firstPatternWithOutcomeFeatures(trade) {
+core/OrderExecutor.js:2073:  _patternOutcomeRecordingDisabled() {
+core/OrderExecutor.js:2077:  _recordClosedTradePatternOutcome(trade, completeTradeResult, pnl, holdDuration) {
+core/OrderExecutor.js:2132:  _checkPatternOutcomeHealth() {
+core/OrderExecutor.js:2167:  _broadcastDashboardTrade(payload, trade = {}) {
+core/OrderExecutor.js:2176:  _broadcastBrokerOrderResult(baseFields, result = {}) {
+core/OrderExecutor.js:2248:  _resolveAbsolutePositionCap() {
+core/OrderExecutor.js:2256:  _feeModel() {
+core/OrderExecutor.js:2260:  _calculateOrderFee({ notionalUsd, orderQuantity, side }) {
+core/OrderExecutor.js:2268:  _calculateRoundTripFees({ entryNotionalUsd, exitNotionalUsd, entryQuantity, exitQuantity }) {
+core/OrderExecutor.js:2277:  _ledgerDataWithEntryAnnotations(ledgerData, { riskGates = null, positionSizing = null, operationalQuarantine = null } = {}) {
+core/OrderExecutor.js:2296:  _buildExitIntentId(exitPlan, decision) {
+core/OrderExecutor.js:2308:  _resolveContractStopPercent(exitContract) {
+core/OrderExecutor.js:2309:    if (typeof exitContract !== 'object' || exitContract === null) {
+core/OrderExecutor.js:2310:      throw new Error(`[ORDER-CONTRACT] exitContract invalid (got ${typeof exitContract}) - refusing entry without contracted stop`);
+core/OrderExecutor.js:2312:    assertExplicitExitOwnership(exitContract, 'OrderExecutor._resolveContractStopPercent');
+core/OrderExecutor.js:2314:    const rawStopLossPercent = Number(exitContract.stopLossPercent);
+core/OrderExecutor.js:2316:      throw new Error(`[ORDER-CONTRACT] exitContract.stopLossPercent missing/invalid (got ${exitContract.stopLossPercent}) - refusing entry without contracted stop`);
+core/OrderExecutor.js:2319:      throw new Error(`[ORDER-CONTRACT] exitContract.stopLossPercent must be negative risk distance (got ${exitContract.stopLossPercent})`);
+core/OrderExecutor.js:2324:      throw new Error(`[ORDER-CONTRACT] exitContract.stopLossPercent out of range (got ${exitContract.stopLossPercent})`);
+core/OrderExecutor.js:2330:  _buildExecutionFill({ exitPlan, executedExitPlan, tradeResult, fillPrice, fee, exitIntent, lifecycleState, confirmedAtMs, eventTimeMs, simulated, recordingFailure }) {
+core/OrderExecutor.js:2332:    const intentId = this._firstNonEmptyString(exitIntent?.intentId);
+core/OrderExecutor.js:2334:    const sourceEventId = this._firstNonEmptyString(exitIntent?.sourceEventId);
+core/OrderExecutor.js:2379:      submittedAtMs: exitIntent.submittedAtMs,
+core/OrderExecutor.js:2382:      expectedTradeRevision: exitIntent.tradeRevision,
+core/OrderExecutor.js:2389:  _percentDistanceDecimal(value, label) {
+core/OrderExecutor.js:2397:  _positiveConfigNumber(path) {
+core/OrderExecutor.js:2402:  _entryProfitDistanceDecimal(exitContract) {
+core/OrderExecutor.js:2403:    const tieredExit = exitContract?.profitManagement?.tieredExit;
+core/OrderExecutor.js:2409:    if (exitContract && exitContract.takeProfitPercent !== undefined && exitContract.takeProfitPercent !== null) {
+core/OrderExecutor.js:2410:      distances.push(this._percentDistanceDecimal(exitContract.takeProfitPercent, 'exitContract.takeProfitPercent'));
+core/OrderExecutor.js:2419:  _entryStopDistanceDecimal(exitContract) {
+core/OrderExecutor.js:2420:    if (!exitContract || exitContract.stopLossPercent === undefined) {
+core/OrderExecutor.js:2423:    return this._percentDistanceDecimal(exitContract.stopLossPercent, 'exitContract.stopLossPercent');
+core/OrderExecutor.js:2426:  _applyStockShareRange({ orderQuantity, price, exitContract, entryBudgetUsd, absoluteCapSizeUsd, capReason }) {
+core/OrderExecutor.js:2487:      const profitDistance = this._entryProfitDistanceDecimal(exitContract);
+core/OrderExecutor.js:2500:    const stopDistance = this._entryStopDistanceDecimal(exitContract);
+core/OrderExecutor.js:2537:  _stockShareRangeFillViolation(entryPlan, executedEntryPlan) {
+core/OrderExecutor.js:2556:  async _handleStockShareRangeFillViolation({ entryPlan, executedEntryPlan, traceId, signalId, symbol, action }) {
+core/OrderExecutor.js:2578:  _buildEntryPlan({ decision, symbol, timeframe, price, priceHistory, positionSize, currentBalance, currentEquity, tradeConfidence, confidenceMultiplier, orchResult, entryVolatility, absoluteCapPercent, forceWholeShares = false }) {
+core/OrderExecutor.js:2583:    const exitContract = orchResult.exitContract;
+core/OrderExecutor.js:2584:    assertExplicitExitOwnership(exitContract, 'OrderExecutor._buildEntryPlan');
+core/OrderExecutor.js:2586:      priceHistory, exitContract.profitManagement.volatilityAdjustment.lookbackPeriods + 1
+core/OrderExecutor.js:2588:    const frozenExitPolicy = PolicyBuilder.buildForTrade({
+core/OrderExecutor.js:2591:      exitContract,
+core/OrderExecutor.js:2631:        exitContract,
+core/OrderExecutor.js:2690:      exitContract,
+core/OrderExecutor.js:2691:      frozenExitPolicy
+core/OrderExecutor.js:2696:  _findExitTrade(decision, symbol) {
+core/OrderExecutor.js:2727:  _buildExitPlan({ decision, symbol, price, forceWholeShares = false }) {
+core/OrderExecutor.js:2834:  _resolveExecutedExitPlan(exitPlan, tradeResult) {
+core/OrderExecutor.js:2867:  _resolveExecutedEntryPlan(entryPlan, tradeResult) {
+core/OrderExecutor.js:2888:  async _runPreOrderEntryGate(entryPlan) {
+core/OrderExecutor.js:2905:  _emitWebhookOrderWithResult(action, signal, traceFields = {}) {
+core/OrderExecutor.js:3009:  _emitWebhookOrder(action, signal, traceFields = {}) {
+core/OrderExecutor.js:3023:  async executeTrade(decision, confidenceData, price, indicators, patterns, traiDecision = null, orchResult = null, symbol, timeframe, decisionInput) {
+core/OrderExecutor.js:3044:  async _executeTrade(decision, confidenceData, price, indicators, patterns, traiDecision = null, orchResult = null, symbol, timeframe, decisionInput) {
+core/OrderExecutor.js:3344:      if (!orchResult.exitContract) {
+core/OrderExecutor.js:3345:        throw new Error('[HIGH-08] BUY entry: orchResult.exitContract missing — Fix 7 regression or orchestrator upstream bug');
+core/OrderExecutor.js:3357:      if (!orchResult.exitContract) {
+core/OrderExecutor.js:3358:        throw new Error('[HIGH-08] SHORT entry: orchResult.exitContract missing — Fix 7 regression or orchestrator upstream bug');
+core/OrderExecutor.js:3362:      this._resolveContractStopPercent(orchResult.exitContract);
+core/OrderExecutor.js:3438:        configuration: entryPlan.frozenExitPolicy.configuration,
+core/OrderExecutor.js:3526:    let exitIntent = null;
+core/OrderExecutor.js:3541:        stateKey: decision.exitIntent?.stateKey || null,
+core/OrderExecutor.js:3542:        tierIndex: decision.exitIntent?.tierIndex,
+core/OrderExecutor.js:3561:            stateKey: decision.exitIntent?.stateKey || null,
+core/OrderExecutor.js:3562:            tierIndex: decision.exitIntent?.tierIndex,
+core/OrderExecutor.js:3593:      exitIntent = {
+core/OrderExecutor.js:3710:          const acceptedIntent = exitIntent && typeof stateManager.markExitSlotAccepted === 'function'
+core/OrderExecutor.js:3711:            ? await stateManager.markExitSlotAccepted(exitPlan.tradeId, exitIntent.intentId, {
+core/OrderExecutor.js:3717:            exitIntent = {
+core/OrderExecutor.js:3719:              intentId: exitIntent.intentId,
+core/OrderExecutor.js:3720:              sourceEventId: exitIntent.sourceEventId,
+core/OrderExecutor.js:3734:            pendingExitIntent: exitIntent || null,
+core/OrderExecutor.js:3839:        const brokerResult = await this._submitBrokerExecution({ replayTimestamp, decision, symbol, exitPlan, entryPlan, positionEffect, traceId, signalId, price, positionSize, patterns, indicators, traiDecision, currentEquity, tradeConfidence, confidenceMultiplier, currentBalance, orchResult, executionRoute, executionVenue, marketDataBrokerId, isWebhookExecutionRoute, exitIntent, executionScope }, brokerOrderPlan);
+core/OrderExecutor.js:3843:      return await this._completeTradeExecution({ replayTimestamp, decision, symbol, exitPlan, entryPlan, positionEffect, traceId, signalId, price, positionSize, patterns, indicators, traiDecision, currentEquity, tradeConfidence, confidenceMultiplier, currentBalance, orchResult, executionRoute, executionVenue, marketDataBrokerId, isWebhookExecutionRoute, exitIntent, executionScope }, tradeResult);
+core/OrderExecutor.js:3876:      if (exitIntent) {
+core/OrderExecutor.js:3879:          pendingExitIntent: exitIntent,
+core/OrderExecutor.js:3926:  async _completeTradeExecution(context, tradeResult) {
+core/OrderExecutor.js:3927:    const { replayTimestamp, decision, symbol, exitPlan, entryPlan, positionEffect, traceId, signalId, price, positionSize, patterns, indicators, traiDecision, currentEquity, tradeConfidence, confidenceMultiplier, currentBalance, orchResult, executionRoute, executionVenue, marketDataBrokerId, isWebhookExecutionRoute, exitIntent, executionScope } = context;
+core/OrderExecutor.js:4067:          const exitContract = entryPlan.exitContract;
+core/OrderExecutor.js:4068:          const frozenExitPolicy = entryPlan.frozenExitPolicy;
+core/OrderExecutor.js:4077:          console.log(`[ORCHESTRATOR-ENTRY] Winner: ${entryStrategy} | Sizing: ${sizingMultiplier}x | SL=${exitContract.stopLossPercent}%, TP=${exitContract.takeProfitPercent}%`);
+core/OrderExecutor.js:4118:            exitContract: exitContract,
+core/OrderExecutor.js:4119:            frozenExitPolicy,
+core/OrderExecutor.js:4342:          const exitContract = entryPlan.exitContract;
+core/OrderExecutor.js:4343:          const frozenExitPolicy = entryPlan.frozenExitPolicy;
+core/OrderExecutor.js:4351:          console.log(`[ORCHESTRATOR-ENTRY] SHORT Winner: ${entryStrategy} | Sizing: ${sizingMultiplier}x | SL=${exitContract.stopLossPercent}%, TP=${exitContract.takeProfitPercent}%`);
+core/OrderExecutor.js:4392:            exitContract: exitContract,
+core/OrderExecutor.js:4393:            frozenExitPolicy,
+core/OrderExecutor.js:4719:                stopLoss: this._firstFiniteNumber(buyTrade.exitContract?.stopLossPercent),
+core/OrderExecutor.js:4720:                takeProfit: this._firstFiniteNumber(buyTrade.exitContract?.takeProfitPercent),
+core/OrderExecutor.js:4740:                mtfConfluenceSnapshot: buyTrade.frozenExitPolicy?.mtfConfluenceSnapshot ?? null,
+core/OrderExecutor.js:4752:                exitContract: buyTrade.exitContract,
+core/OrderExecutor.js:4753:                frozenExitPolicy: buyTrade.frozenExitPolicy ?? null,
+core/OrderExecutor.js:4807:              exitIntent,
+core/OrderExecutor.js:4833:                    intentId: exitIntent?.intentId || null,
+core/OrderExecutor.js:4846:                  intentId: exitIntent?.intentId || null,
+core/OrderExecutor.js:4853:                  intentId: exitIntent?.intentId || null,
+core/OrderExecutor.js:4861:              if (exitIntent) {
+core/OrderExecutor.js:4864:                  pendingExitIntent: exitIntent,
+core/OrderExecutor.js:4883:                intentId: exitIntent?.intentId || null,
+core/OrderExecutor.js:4889:                intentId: exitIntent?.intentId || null,
+core/OrderExecutor.js:4919:              intentId: exitIntent?.intentId || null,
+core/OrderExecutor.js:5338:              stopLoss: this._firstFiniteNumber(shortTrade.exitContract?.stopLossPercent),
+core/OrderExecutor.js:5339:              takeProfit: this._firstFiniteNumber(shortTrade.exitContract?.takeProfitPercent),
+core/OrderExecutor.js:5357:              mtfConfluenceSnapshot: shortTrade.frozenExitPolicy?.mtfConfluenceSnapshot ?? null,
+core/OrderExecutor.js:5369:              exitContract: shortTrade.exitContract,
+core/OrderExecutor.js:5370:              frozenExitPolicy: shortTrade.frozenExitPolicy ?? null,
+core/OrderExecutor.js:5419:            exitIntent,
+core/OrderExecutor.js:5444:                  intentId: exitIntent?.intentId || null,
+core/OrderExecutor.js:5457:                intentId: exitIntent?.intentId || null,
+core/OrderExecutor.js:5464:                intentId: exitIntent?.intentId || null,
+core/OrderExecutor.js:5472:            if (exitIntent) {
+core/OrderExecutor.js:5475:                pendingExitIntent: exitIntent,
+core/OrderExecutor.js:5494:              intentId: exitIntent?.intentId || null,
+core/OrderExecutor.js:5500:              intentId: exitIntent?.intentId || null,
+core/OrderExecutor.js:5528:            intentId: exitIntent?.intentId || null,
+core/OrderExecutor.js:5785:        if (exitIntent && tradeResult?.brokerFlatReconciled !== true) {
+core/OrderExecutor.js:5786:          const released = await stateManager.releaseExitSlot(exitPlan.tradeId, exitIntent.intentId, {
+core/OrderExecutor.js:5791:            console.error(`[EXECUTION-FILL] Failed to release exit intent ${exitIntent.intentId} after unaccepted ${decision.action}: ${releaseReason}`);
+core/OrderExecutor.js:5801:              intentId: exitIntent.intentId,
+core/OrderExecutor.js:5807:              intentId: exitIntent.intentId,

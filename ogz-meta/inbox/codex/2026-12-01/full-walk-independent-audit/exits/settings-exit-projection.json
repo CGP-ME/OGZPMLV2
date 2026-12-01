@@ -1,0 +1,547 @@
+{
+  "source": "config/settings.json",
+  "sha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+  "kind": "JSON field projection, not full-file read",
+  "rows": [
+    {
+      "strategy": "EMASMACrossover",
+      "stopType": "percent",
+      "stopLossPercent": -0.5,
+      "tpMode": "percent",
+      "takeProfitPercent": 1,
+      "trailType": "percent",
+      "trailingStopPercent": 0.8,
+      "trailingActivation": 1,
+      "maxHoldMode": "minutes",
+      "maxHoldTimeMinutes": 300,
+      "invalidationConditions": [
+        "ema_cross_reversal"
+      ],
+      "partialExit": {
+        "enabled": false,
+        "triggerR": 1,
+        "fraction": 0.5,
+        "remainderTrail": "atr"
+      },
+      "atrPeriod": null,
+      "beScaleOut": {
+        "enabled": false,
+        "triggerType": "one_to_one_r",
+        "fixedPercentTrigger": 0.5,
+        "scaleOutFraction": 0.5
+      },
+      "tieredEnabled": false,
+      "breakEven": {
+        "enabled": false,
+        "triggerPercent": 0.2
+      }
+    },
+    {
+      "strategy": "LiquiditySweep",
+      "stopType": "percent",
+      "stopLossPercent": -2,
+      "tpMode": "percent",
+      "takeProfitPercent": 2.5,
+      "trailType": "percent",
+      "trailingStopPercent": 0.5,
+      "trailingActivation": 0.7,
+      "maxHoldMode": "minutes",
+      "maxHoldTimeMinutes": 180,
+      "invalidationConditions": [],
+      "partialExit": {
+        "enabled": false,
+        "triggerR": 1,
+        "fraction": 0.5,
+        "remainderTrail": "atr"
+      },
+      "atrPeriod": null,
+      "beScaleOut": {
+        "enabled": false,
+        "triggerType": "one_to_one_r",
+        "fixedPercentTrigger": 0.5,
+        "scaleOutFraction": 0.5
+      },
+      "tieredEnabled": false,
+      "breakEven": {
+        "enabled": false,
+        "triggerPercent": 0.2
+      }
+    },
+    {
+      "strategy": "BreakRetest",
+      "stopType": "percent",
+      "stopLossPercent": -2,
+      "tpMode": "percent",
+      "takeProfitPercent": 2.5,
+      "trailType": "percent",
+      "trailingStopPercent": 0.6,
+      "trailingActivation": 0.8,
+      "maxHoldMode": "minutes",
+      "maxHoldTimeMinutes": 240,
+      "invalidationConditions": [],
+      "partialExit": {
+        "enabled": false,
+        "triggerR": 1,
+        "fraction": 0.5,
+        "remainderTrail": "atr"
+      },
+      "atrPeriod": null,
+      "beScaleOut": {
+        "enabled": false,
+        "triggerType": "one_to_one_r",
+        "fixedPercentTrigger": 0.5,
+        "scaleOutFraction": 0.5
+      },
+      "tieredEnabled": false,
+      "breakEven": {
+        "enabled": false,
+        "triggerPercent": 0.2
+      }
+    },
+    {
+      "strategy": "RSI",
+      "stopType": "percent",
+      "stopLossPercent": -0.8,
+      "tpMode": "percent",
+      "takeProfitPercent": 1,
+      "trailType": "percent",
+      "trailingStopPercent": 0.6,
+      "trailingActivation": 0.8,
+      "maxHoldMode": "minutes",
+      "maxHoldTimeMinutes": 240,
+      "invalidationConditions": [
+        "rsi_exit_long"
+      ],
+      "partialExit": {
+        "enabled": false,
+        "triggerR": 1,
+        "fraction": 0.5,
+        "remainderTrail": "atr"
+      },
+      "atrPeriod": null,
+      "beScaleOut": {
+        "enabled": false,
+        "triggerType": "one_to_one_r",
+        "fixedPercentTrigger": 0.5,
+        "scaleOutFraction": 0.5
+      },
+      "tieredEnabled": false,
+      "breakEven": {
+        "enabled": false,
+        "triggerPercent": 0.2
+      }
+    },
+    {
+      "strategy": "MADynamicSR",
+      "stopType": "percent",
+      "stopLossPercent": -0.8,
+      "tpMode": "percent",
+      "takeProfitPercent": 1,
+      "trailType": "percent",
+      "trailingStopPercent": 0.5,
+      "trailingActivation": 0.7,
+      "maxHoldMode": "minutes",
+      "maxHoldTimeMinutes": 180,
+      "invalidationConditions": [],
+      "partialExit": {
+        "enabled": false,
+        "triggerR": 1,
+        "fraction": 0.5,
+        "remainderTrail": "atr"
+      },
+      "atrPeriod": null,
+      "beScaleOut": {
+        "enabled": false,
+        "triggerType": "one_to_one_r",
+        "fixedPercentTrigger": 0.5,
+        "scaleOutFraction": 0.5
+      },
+      "tieredEnabled": false,
+      "breakEven": {
+        "enabled": false,
+        "triggerPercent": 0.2
+      }
+    },
+    {
+      "strategy": "CandlePattern",
+      "stopType": "percent",
+      "stopLossPercent": -0.8,
+      "tpMode": "percent",
+      "takeProfitPercent": 1,
+      "trailType": "percent",
+      "trailingStopPercent": 0.5,
+      "trailingActivation": 0.7,
+      "maxHoldMode": "minutes",
+      "maxHoldTimeMinutes": 150,
+      "invalidationConditions": [],
+      "partialExit": {
+        "enabled": false,
+        "triggerR": 1,
+        "fraction": 0.5,
+        "remainderTrail": "atr"
+      },
+      "atrPeriod": null,
+      "beScaleOut": {
+        "enabled": false,
+        "triggerType": "one_to_one_r",
+        "fixedPercentTrigger": 0.5,
+        "scaleOutFraction": 0.5
+      },
+      "tieredEnabled": false,
+      "breakEven": {
+        "enabled": false,
+        "triggerPercent": 0.2
+      }
+    },
+    {
+      "strategy": "MarketRegime",
+      "stopType": "percent",
+      "stopLossPercent": -0.8,
+      "tpMode": "percent",
+      "takeProfitPercent": 1,
+      "trailType": "percent",
+      "trailingStopPercent": 0.6,
+      "trailingActivation": 0.8,
+      "maxHoldMode": "minutes",
+      "maxHoldTimeMinutes": 360,
+      "invalidationConditions": [
+        "regime_change"
+      ],
+      "partialExit": {
+        "enabled": false,
+        "triggerR": 1,
+        "fraction": 0.5,
+        "remainderTrail": "atr"
+      },
+      "atrPeriod": null,
+      "beScaleOut": {
+        "enabled": false,
+        "triggerType": "one_to_one_r",
+        "fixedPercentTrigger": 0.5,
+        "scaleOutFraction": 0.5
+      },
+      "tieredEnabled": false,
+      "breakEven": {
+        "enabled": false,
+        "triggerPercent": 0.2
+      }
+    },
+    {
+      "strategy": "OGZTPO",
+      "stopType": "percent",
+      "stopLossPercent": -2,
+      "tpMode": "percent",
+      "takeProfitPercent": 2.5,
+      "trailType": "percent",
+      "trailingStopPercent": 0.6,
+      "trailingActivation": 0.8,
+      "maxHoldMode": "minutes",
+      "maxHoldTimeMinutes": 240,
+      "invalidationConditions": [],
+      "partialExit": {
+        "enabled": false,
+        "triggerR": 1,
+        "fraction": 0.5,
+        "remainderTrail": "atr"
+      },
+      "atrPeriod": null,
+      "beScaleOut": {
+        "enabled": false,
+        "triggerType": "one_to_one_r",
+        "fixedPercentTrigger": 0.5,
+        "scaleOutFraction": 0.5
+      },
+      "tieredEnabled": false,
+      "breakEven": {
+        "enabled": false,
+        "triggerPercent": 0.2
+      }
+    },
+    {
+      "strategy": "OpeningRangeBreakout",
+      "stopType": "percent",
+      "stopLossPercent": -2,
+      "tpMode": "percent",
+      "takeProfitPercent": 2.5,
+      "trailType": "percent",
+      "trailingStopPercent": 0.6,
+      "trailingActivation": 0.8,
+      "maxHoldMode": "minutes",
+      "maxHoldTimeMinutes": 180,
+      "invalidationConditions": [],
+      "partialExit": {
+        "enabled": false,
+        "triggerR": 1,
+        "fraction": 0.5,
+        "remainderTrail": "atr"
+      },
+      "atrPeriod": null,
+      "beScaleOut": {
+        "enabled": false,
+        "triggerType": "one_to_one_r",
+        "fixedPercentTrigger": 0.5,
+        "scaleOutFraction": 0.5
+      },
+      "tieredEnabled": false,
+      "breakEven": {
+        "enabled": false,
+        "triggerPercent": 0.2
+      }
+    },
+    {
+      "strategy": "SmartMoneySweep",
+      "stopType": "percent",
+      "stopLossPercent": -0.3,
+      "tpMode": "percent",
+      "takeProfitPercent": 1.5,
+      "trailType": "percent",
+      "trailingStopPercent": 0.5,
+      "trailingActivation": 0.5,
+      "maxHoldMode": "minutes",
+      "maxHoldTimeMinutes": 900,
+      "invalidationConditions": [],
+      "partialExit": {
+        "enabled": false,
+        "triggerR": 1,
+        "fraction": 0.5,
+        "remainderTrail": "atr"
+      },
+      "atrPeriod": null,
+      "beScaleOut": {
+        "enabled": false,
+        "triggerType": "one_to_one_r",
+        "fixedPercentTrigger": 0.5,
+        "scaleOutFraction": 0.5
+      },
+      "tieredEnabled": false,
+      "breakEven": {
+        "enabled": false,
+        "triggerPercent": 0.2
+      }
+    },
+    {
+      "strategy": "DonchianBreakout",
+      "stopType": null,
+      "stopLossPercent": -2.5,
+      "tpMode": null,
+      "takeProfitPercent": null,
+      "trailType": null,
+      "trailingStopPercent": null,
+      "trailingActivation": null,
+      "maxHoldMode": null,
+      "maxHoldTimeMinutes": null,
+      "invalidationConditions": [
+        "donchian_channel_reentry"
+      ],
+      "partialExit": {
+        "enabled": false,
+        "triggerR": 1,
+        "fraction": 0.5,
+        "remainderTrail": "terrain"
+      },
+      "atrPeriod": null,
+      "beScaleOut": {
+        "enabled": false,
+        "triggerType": "one_to_one_r",
+        "fixedPercentTrigger": 0.5,
+        "scaleOutFraction": 0.5
+      },
+      "tieredEnabled": false,
+      "breakEven": {
+        "enabled": false,
+        "triggerPercent": 0.2
+      }
+    },
+    {
+      "strategy": "PropSafeEMAPullback",
+      "stopType": "percent",
+      "stopLossPercent": -1.1,
+      "tpMode": "percent",
+      "takeProfitPercent": 3.3,
+      "trailType": "percent",
+      "trailingStopPercent": 1.1,
+      "trailingActivation": 1.65,
+      "maxHoldMode": "minutes",
+      "maxHoldTimeMinutes": 240,
+      "invalidationConditions": [],
+      "partialExit": {
+        "enabled": false,
+        "triggerR": 1,
+        "fraction": 0.5,
+        "remainderTrail": "atr"
+      },
+      "atrPeriod": null,
+      "beScaleOut": {
+        "enabled": false,
+        "triggerType": "one_to_one_r",
+        "fixedPercentTrigger": 0.5,
+        "scaleOutFraction": 0.5
+      },
+      "tieredEnabled": false,
+      "breakEven": {
+        "enabled": false,
+        "triggerPercent": 0.2
+      }
+    },
+    {
+      "strategy": "EMATrendRetest",
+      "stopType": "percent",
+      "stopLossPercent": -1,
+      "tpMode": "percent",
+      "takeProfitPercent": 3,
+      "trailType": "percent",
+      "trailingStopPercent": 1,
+      "trailingActivation": 1.5,
+      "maxHoldMode": "minutes",
+      "maxHoldTimeMinutes": 240,
+      "invalidationConditions": [],
+      "partialExit": {
+        "enabled": false,
+        "triggerR": 1,
+        "fraction": 0.5,
+        "remainderTrail": "atr"
+      },
+      "atrPeriod": null,
+      "beScaleOut": {
+        "enabled": false,
+        "triggerType": "one_to_one_r",
+        "fixedPercentTrigger": 0.5,
+        "scaleOutFraction": 0.5
+      },
+      "tieredEnabled": false,
+      "breakEven": {
+        "enabled": false,
+        "triggerPercent": 0.2
+      }
+    },
+    {
+      "strategy": "RSI2MeanReversion",
+      "stopType": "percent",
+      "stopLossPercent": -1,
+      "tpMode": "percent",
+      "takeProfitPercent": 1.5,
+      "trailType": "percent",
+      "trailingStopPercent": 0.6,
+      "trailingActivation": 0.8,
+      "maxHoldMode": "minutes",
+      "maxHoldTimeMinutes": 240,
+      "invalidationConditions": [
+        "rsi2_exit_long",
+        "regime_change"
+      ],
+      "partialExit": {
+        "enabled": false,
+        "triggerR": 1,
+        "fraction": 0.5,
+        "remainderTrail": "atr"
+      },
+      "atrPeriod": null,
+      "beScaleOut": {
+        "enabled": false,
+        "triggerType": "one_to_one_r",
+        "fixedPercentTrigger": 0.5,
+        "scaleOutFraction": 0.5
+      },
+      "tieredEnabled": false,
+      "breakEven": {
+        "enabled": false,
+        "triggerPercent": 0.2
+      }
+    },
+    {
+      "strategy": "TimeSeriesMomentum",
+      "stopType": "atr",
+      "stopLossPercent": -2,
+      "tpMode": null,
+      "takeProfitPercent": null,
+      "trailType": null,
+      "trailingStopPercent": null,
+      "trailingActivation": null,
+      "maxHoldMode": null,
+      "maxHoldTimeMinutes": null,
+      "invalidationConditions": [
+        "tsm_return_flip"
+      ],
+      "partialExit": {
+        "enabled": false,
+        "triggerR": 1,
+        "fraction": 0.5,
+        "remainderTrail": "atr"
+      },
+      "atrPeriod": null,
+      "beScaleOut": {
+        "enabled": false,
+        "triggerType": "one_to_one_r",
+        "fixedPercentTrigger": 0.5,
+        "scaleOutFraction": 0.5
+      },
+      "tieredEnabled": false,
+      "breakEven": {
+        "enabled": false,
+        "triggerPercent": 0.2
+      }
+    },
+    {
+      "strategy": "NoWickImbalance",
+      "stopType": "percent",
+      "stopLossPercent": -1.5,
+      "tpMode": "percent",
+      "takeProfitPercent": 1.5,
+      "trailType": "percent",
+      "trailingStopPercent": null,
+      "trailingActivation": null,
+      "maxHoldMode": "minutes",
+      "maxHoldTimeMinutes": 240,
+      "invalidationConditions": [],
+      "partialExit": {
+        "enabled": false,
+        "triggerR": 1,
+        "fraction": 0.5,
+        "remainderTrail": "terrain"
+      },
+      "atrPeriod": null,
+      "beScaleOut": {
+        "enabled": false,
+        "triggerType": "one_to_one_r",
+        "fixedPercentTrigger": 0.5,
+        "scaleOutFraction": 0.5
+      },
+      "tieredEnabled": false,
+      "breakEven": {
+        "enabled": false,
+        "triggerPercent": 0.2
+      }
+    },
+    {
+      "strategy": "default",
+      "stopType": "percent",
+      "stopLossPercent": -2,
+      "tpMode": "percent",
+      "takeProfitPercent": 2.5,
+      "trailType": "percent",
+      "trailingStopPercent": 0.6,
+      "trailingActivation": 0.8,
+      "maxHoldMode": "minutes",
+      "maxHoldTimeMinutes": 240,
+      "invalidationConditions": [],
+      "partialExit": {
+        "enabled": false,
+        "triggerR": 1,
+        "fraction": 0.5,
+        "remainderTrail": "atr"
+      },
+      "atrPeriod": null,
+      "beScaleOut": {
+        "enabled": false,
+        "triggerType": "one_to_one_r",
+        "fixedPercentTrigger": 0.5,
+        "scaleOutFraction": 0.5
+      },
+      "tieredEnabled": false,
+      "breakEven": {
+        "enabled": false,
+        "triggerPercent": 0.2
+      }
+    }
+  ]
+}

@@ -1,0 +1,528 @@
+{
+  "kind": "JSON field projection, not complete file read",
+  "source": "config/settings.json",
+  "sha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+  "launchProfiles": [
+    {
+      "name": "production",
+      "mode": "paper",
+      "confirmLive": false,
+      "sessionRouter": {
+        "mode": "scheduled",
+        "cryptoSymbols": [
+          "BTC-USD"
+        ],
+        "checkIntervalMs": 60000,
+        "forceCloseOnSessionEnd": true,
+        "fast": false
+      },
+      "directionFilter": "both",
+      "ttp": {
+        "enabled": true,
+        "volumeCap": {
+          "enabled": true,
+          "percent": 0.05,
+          "timeframe": "1m",
+          "fallbackToMostRecentVolume": true,
+          "maxReferenceAgeMs": 180000
+        },
+        "marketTime": {
+          "enabled": true,
+          "blockEntriesAfterCutoff": true,
+          "liquidationEnabled": true,
+          "cutoffMinutesBeforeClose": 10,
+          "entryBufferMinutesBeforeCutoff": 30
+        },
+        "accountLimits": {
+          "enabled": true,
+          "enforceDailyLossPause": true,
+          "enforceMaxLoss": true,
+          "accountStartOfDayDate": "",
+          "accountStartOfDayEquity": 5000,
+          "dailyLossDollars": 50,
+          "maxLossThresholdEquity": 4850
+        },
+        "earningsRestriction": {
+          "enabled": true,
+          "blockEntries": true,
+          "manualStatus": null
+        },
+        "consistency": {
+          "enabled": true,
+          "maxPositionProfitRatio": 0.3,
+          "profitTargetDollars": 300,
+          "maxProfitTargetInitialBalanceRatio": 0.06
+        }
+      }
+    },
+    {
+      "name": "paper",
+      "mode": "paper",
+      "confirmLive": false,
+      "sessionRouter": {
+        "mode": "scheduled",
+        "cryptoSymbols": [
+          "BTC-USD"
+        ],
+        "checkIntervalMs": 60000,
+        "forceCloseOnSessionEnd": true,
+        "fast": false
+      },
+      "directionFilter": "both",
+      "ttp": {
+        "enabled": false,
+        "volumeCap": {
+          "enabled": true,
+          "percent": 0.05,
+          "timeframe": "1m",
+          "fallbackToMostRecentVolume": true,
+          "maxReferenceAgeMs": 180000
+        },
+        "marketTime": {
+          "enabled": true,
+          "blockEntriesAfterCutoff": true,
+          "liquidationEnabled": true,
+          "cutoffMinutesBeforeClose": 10,
+          "entryBufferMinutesBeforeCutoff": 30
+        },
+        "accountLimits": {
+          "enabled": true,
+          "enforceDailyLossPause": true,
+          "enforceMaxLoss": true,
+          "accountStartOfDayDate": "",
+          "accountStartOfDayEquity": 5000,
+          "dailyLossDollars": 50,
+          "maxLossThresholdEquity": 4850
+        },
+        "earningsRestriction": {
+          "enabled": true,
+          "blockEntries": true,
+          "manualStatus": null
+        },
+        "consistency": {
+          "enabled": true,
+          "maxPositionProfitRatio": 0.3,
+          "profitTargetDollars": 300,
+          "maxProfitTargetInitialBalanceRatio": 0.06
+        }
+      }
+    },
+    {
+      "name": "backtest-all",
+      "mode": "backtest",
+      "confirmLive": false,
+      "sessionRouter": {
+        "mode": "static",
+        "staticSession": "stocks",
+        "cryptoSymbols": [
+          "BTC-USD"
+        ],
+        "checkIntervalMs": 60000,
+        "forceCloseOnSessionEnd": true,
+        "fast": false
+      },
+      "directionFilter": "both",
+      "ttp": {
+        "enabled": false,
+        "volumeCap": {
+          "enabled": true,
+          "percent": 0.05,
+          "timeframe": "1m",
+          "fallbackToMostRecentVolume": true,
+          "maxReferenceAgeMs": 180000
+        },
+        "marketTime": {
+          "enabled": true,
+          "blockEntriesAfterCutoff": true,
+          "liquidationEnabled": true,
+          "cutoffMinutesBeforeClose": 10,
+          "entryBufferMinutesBeforeCutoff": 0
+        },
+        "accountLimits": {
+          "enabled": true,
+          "enforceDailyLossPause": true,
+          "enforceMaxLoss": true,
+          "accountStartOfDayDate": "",
+          "accountStartOfDayEquity": 5000,
+          "dailyLossDollars": 50,
+          "maxLossThresholdEquity": 4850
+        },
+        "earningsRestriction": {
+          "enabled": true,
+          "blockEntries": true,
+          "manualStatus": null
+        },
+        "consistency": {
+          "enabled": true,
+          "maxPositionProfitRatio": 0.3,
+          "profitTargetDollars": 300,
+          "maxProfitTargetInitialBalanceRatio": 0.06
+        }
+      }
+    },
+    {
+      "name": "backtest-masr",
+      "mode": "backtest",
+      "confirmLive": false,
+      "sessionRouter": {
+        "mode": "static",
+        "staticSession": "stocks",
+        "cryptoSymbols": [
+          "BTC-USD"
+        ],
+        "checkIntervalMs": 60000,
+        "forceCloseOnSessionEnd": true,
+        "fast": false
+      },
+      "directionFilter": "both",
+      "ttp": {
+        "enabled": false,
+        "volumeCap": {
+          "enabled": true,
+          "percent": 0.05,
+          "timeframe": "1m",
+          "fallbackToMostRecentVolume": true,
+          "maxReferenceAgeMs": 180000
+        },
+        "marketTime": {
+          "enabled": true,
+          "blockEntriesAfterCutoff": true,
+          "liquidationEnabled": true,
+          "cutoffMinutesBeforeClose": 10,
+          "entryBufferMinutesBeforeCutoff": 0
+        },
+        "accountLimits": {
+          "enabled": true,
+          "enforceDailyLossPause": true,
+          "enforceMaxLoss": true,
+          "accountStartOfDayDate": "",
+          "accountStartOfDayEquity": 5000,
+          "dailyLossDollars": 50,
+          "maxLossThresholdEquity": 4850
+        },
+        "earningsRestriction": {
+          "enabled": true,
+          "blockEntries": true,
+          "manualStatus": null
+        },
+        "consistency": {
+          "enabled": true,
+          "maxPositionProfitRatio": 0.3,
+          "profitTargetDollars": 300,
+          "maxProfitTargetInitialBalanceRatio": 0.06
+        }
+      }
+    },
+    {
+      "name": "backtest-rsi",
+      "mode": "backtest",
+      "confirmLive": false,
+      "sessionRouter": {
+        "mode": "static",
+        "staticSession": "stocks",
+        "cryptoSymbols": [
+          "BTC-USD"
+        ],
+        "checkIntervalMs": 60000,
+        "forceCloseOnSessionEnd": true,
+        "fast": false
+      },
+      "directionFilter": "both",
+      "ttp": {
+        "enabled": false,
+        "volumeCap": {
+          "enabled": true,
+          "percent": 0.05,
+          "timeframe": "1m",
+          "fallbackToMostRecentVolume": true,
+          "maxReferenceAgeMs": 180000
+        },
+        "marketTime": {
+          "enabled": true,
+          "blockEntriesAfterCutoff": true,
+          "liquidationEnabled": true,
+          "cutoffMinutesBeforeClose": 10,
+          "entryBufferMinutesBeforeCutoff": 0
+        },
+        "accountLimits": {
+          "enabled": true,
+          "enforceDailyLossPause": true,
+          "enforceMaxLoss": true,
+          "accountStartOfDayDate": "",
+          "accountStartOfDayEquity": 5000,
+          "dailyLossDollars": 50,
+          "maxLossThresholdEquity": 4850
+        },
+        "earningsRestriction": {
+          "enabled": true,
+          "blockEntries": true,
+          "manualStatus": null
+        },
+        "consistency": {
+          "enabled": true,
+          "maxPositionProfitRatio": 0.3,
+          "profitTargetDollars": 300,
+          "maxProfitTargetInitialBalanceRatio": 0.06
+        }
+      }
+    },
+    {
+      "name": "backtest-ttp-5k-max",
+      "mode": "backtest",
+      "confirmLive": false,
+      "sessionRouter": {
+        "mode": "static",
+        "staticSession": "stocks",
+        "cryptoSymbols": [
+          "BTC-USD"
+        ],
+        "checkIntervalMs": 60000,
+        "forceCloseOnSessionEnd": true,
+        "fast": false
+      },
+      "directionFilter": "both",
+      "ttp": {
+        "enabled": false,
+        "volumeCap": {
+          "enabled": true,
+          "percent": 0.05,
+          "timeframe": "1m",
+          "fallbackToMostRecentVolume": true,
+          "maxReferenceAgeMs": 180000
+        },
+        "marketTime": {
+          "enabled": true,
+          "blockEntriesAfterCutoff": true,
+          "liquidationEnabled": true,
+          "cutoffMinutesBeforeClose": 10,
+          "entryBufferMinutesBeforeCutoff": 0
+        },
+        "accountLimits": {
+          "enabled": true,
+          "enforceDailyLossPause": true,
+          "enforceMaxLoss": true,
+          "accountStartOfDayDate": "",
+          "accountStartOfDayEquity": 5000,
+          "dailyLossDollars": 50,
+          "maxLossThresholdEquity": 4850
+        },
+        "earningsRestriction": {
+          "enabled": true,
+          "blockEntries": true,
+          "manualStatus": null
+        },
+        "consistency": {
+          "enabled": true,
+          "maxPositionProfitRatio": 0.3,
+          "profitTargetDollars": 300,
+          "maxProfitTargetInitialBalanceRatio": 0.06
+        }
+      }
+    },
+    {
+      "name": "backtest-trey-spec",
+      "mode": "backtest",
+      "confirmLive": false,
+      "sessionRouter": {
+        "mode": "static",
+        "staticSession": "stocks",
+        "cryptoSymbols": [
+          "BTC-USD"
+        ],
+        "checkIntervalMs": 60000,
+        "forceCloseOnSessionEnd": true,
+        "fast": false
+      },
+      "directionFilter": "both",
+      "ttp": {
+        "enabled": false,
+        "volumeCap": {
+          "enabled": true,
+          "percent": 0.05,
+          "timeframe": "1m",
+          "fallbackToMostRecentVolume": true,
+          "maxReferenceAgeMs": 180000
+        },
+        "marketTime": {
+          "enabled": true,
+          "blockEntriesAfterCutoff": true,
+          "liquidationEnabled": true,
+          "cutoffMinutesBeforeClose": 10,
+          "entryBufferMinutesBeforeCutoff": 30
+        },
+        "accountLimits": {
+          "enabled": true,
+          "enforceDailyLossPause": true,
+          "enforceMaxLoss": true,
+          "accountStartOfDayDate": "",
+          "accountStartOfDayEquity": 5000,
+          "dailyLossDollars": 50,
+          "maxLossThresholdEquity": 4850
+        },
+        "earningsRestriction": {
+          "enabled": true,
+          "blockEntries": true,
+          "manualStatus": null
+        },
+        "consistency": {
+          "enabled": true,
+          "maxPositionProfitRatio": 0.3,
+          "profitTargetDollars": 300,
+          "maxProfitTargetInitialBalanceRatio": 0.06
+        }
+      }
+    }
+  ],
+  "tuningProfiles": [
+    {
+      "name": "current-eval",
+      "launchProfile": "backtest-all",
+      "overrideCount": 119,
+      "featureEnableOverrides": {},
+      "exitContractLeafNames": [
+        "profitManagement.tieredExit.profitTiers.final",
+        "profitManagement.tieredExit.profitTiers.tier1",
+        "profitManagement.tieredExit.profitTiers.tier2",
+        "profitManagement.tieredExit.profitTiers.tier3",
+        "profitManagement.tieredExit.tier1ExitFraction",
+        "profitManagement.tieredExit.tier2ExitFraction",
+        "profitManagement.tieredExit.tier3ExitFraction"
+      ]
+    },
+    {
+      "name": "backtest-masr",
+      "launchProfile": "backtest-masr",
+      "overrideCount": 0,
+      "featureEnableOverrides": {},
+      "exitContractLeafNames": []
+    },
+    {
+      "name": "backtest-rsi",
+      "launchProfile": "backtest-rsi",
+      "overrideCount": 0,
+      "featureEnableOverrides": {},
+      "exitContractLeafNames": []
+    },
+    {
+      "name": "ttp-5k-max",
+      "launchProfile": "backtest-ttp-5k-max",
+      "overrideCount": 129,
+      "featureEnableOverrides": {
+        "entryLogic.sizing.stockShareRange.enabled": true
+      },
+      "exitContractLeafNames": [
+        "profitManagement.tieredExit.profitTiers.final",
+        "profitManagement.tieredExit.profitTiers.tier1",
+        "profitManagement.tieredExit.profitTiers.tier2",
+        "profitManagement.tieredExit.profitTiers.tier3",
+        "profitManagement.tieredExit.tier1ExitFraction",
+        "profitManagement.tieredExit.tier2ExitFraction",
+        "profitManagement.tieredExit.tier3ExitFraction"
+      ]
+    },
+    {
+      "name": "trey-spec",
+      "launchProfile": "backtest-trey-spec",
+      "overrideCount": 72,
+      "featureEnableOverrides": {
+        "entryLogic.sizing.stockShareRange.enabled": true,
+        "strategyBehavior.trendRegimeGate.enabled": true,
+        "strategyBehavior.atrContracts.enabled": true,
+        "exitContracts.EMASMACrossover.profitManagement.beScaleOut.enabled": true,
+        "exitContracts.LiquiditySweep.profitManagement.beScaleOut.enabled": true,
+        "exitContracts.BreakRetest.profitManagement.beScaleOut.enabled": true,
+        "exitContracts.RSI.profitManagement.beScaleOut.enabled": true,
+        "exitContracts.MADynamicSR.profitManagement.beScaleOut.enabled": true,
+        "exitContracts.CandlePattern.profitManagement.beScaleOut.enabled": true,
+        "exitContracts.MarketRegime.profitManagement.beScaleOut.enabled": true,
+        "exitContracts.OGZTPO.profitManagement.beScaleOut.enabled": true,
+        "exitContracts.OpeningRangeBreakout.profitManagement.beScaleOut.enabled": true,
+        "exitContracts.SmartMoneySweep.profitManagement.beScaleOut.enabled": true,
+        "exitContracts.DonchianBreakout.profitManagement.beScaleOut.enabled": true,
+        "exitContracts.PropSafeEMAPullback.profitManagement.beScaleOut.enabled": true,
+        "exitContracts.EMATrendRetest.profitManagement.beScaleOut.enabled": true,
+        "exitContracts.RSI2MeanReversion.profitManagement.beScaleOut.enabled": true,
+        "exitContracts.TimeSeriesMomentum.profitManagement.beScaleOut.enabled": true,
+        "exitContracts.NoWickImbalance.profitManagement.beScaleOut.enabled": true,
+        "exitContracts.EMASMACrossover.profitManagement.tieredExit.enabled": false,
+        "exitContracts.LiquiditySweep.profitManagement.tieredExit.enabled": false,
+        "exitContracts.BreakRetest.profitManagement.tieredExit.enabled": false,
+        "exitContracts.RSI.profitManagement.tieredExit.enabled": false,
+        "exitContracts.MADynamicSR.profitManagement.tieredExit.enabled": false,
+        "exitContracts.CandlePattern.profitManagement.tieredExit.enabled": false,
+        "exitContracts.MarketRegime.profitManagement.tieredExit.enabled": false,
+        "exitContracts.OGZTPO.profitManagement.tieredExit.enabled": false,
+        "exitContracts.OpeningRangeBreakout.profitManagement.tieredExit.enabled": false,
+        "exitContracts.SmartMoneySweep.profitManagement.tieredExit.enabled": false,
+        "exitContracts.DonchianBreakout.profitManagement.tieredExit.enabled": false,
+        "exitContracts.PropSafeEMAPullback.profitManagement.tieredExit.enabled": false,
+        "exitContracts.EMATrendRetest.profitManagement.tieredExit.enabled": false,
+        "exitContracts.RSI2MeanReversion.profitManagement.tieredExit.enabled": false,
+        "exitContracts.TimeSeriesMomentum.profitManagement.tieredExit.enabled": false,
+        "exitContracts.NoWickImbalance.profitManagement.tieredExit.enabled": false
+      },
+      "exitContractLeafNames": [
+        "profitManagement.beScaleOut.enabled",
+        "profitManagement.beScaleOut.scaleOutFraction",
+        "profitManagement.tieredExit.enabled"
+      ]
+    },
+    {
+      "name": "legacy-wide",
+      "launchProfile": "backtest-all",
+      "overrideCount": 117,
+      "featureEnableOverrides": {},
+      "exitContractLeafNames": [
+        "profitManagement.tieredExit.profitTiers.final",
+        "profitManagement.tieredExit.profitTiers.tier1",
+        "profitManagement.tieredExit.profitTiers.tier2",
+        "profitManagement.tieredExit.profitTiers.tier3",
+        "profitManagement.tieredExit.tier1ExitFraction",
+        "profitManagement.tieredExit.tier2ExitFraction",
+        "profitManagement.tieredExit.tier3ExitFraction"
+      ]
+    }
+  ],
+  "feeProfiles": {
+    "ttp_real": {
+      "assetClasses": [
+        "stocks"
+      ],
+      "overrides": {
+        "fees.model": "per_share_minimum",
+        "fees.makerFee": 0,
+        "fees.takerFee": 0,
+        "fees.totalRoundTrip": 0,
+        "fees.safetyBuffer": 0,
+        "fees.perShare": 0.005,
+        "fees.minOrderFee": 0.75,
+        "fees.slippage": 0.0005
+      }
+    },
+    "zero": {
+      "assetClasses": [
+        "stocks"
+      ],
+      "overrides": {
+        "fees.model": "percent",
+        "fees.makerFee": 0,
+        "fees.takerFee": 0,
+        "fees.totalRoundTrip": 0,
+        "fees.safetyBuffer": 0,
+        "fees.perShare": 0,
+        "fees.minOrderFee": 0,
+        "fees.slippage": 0.0005
+      }
+    }
+  },
+  "fees": {
+    "model": "percent",
+    "makerFee": 0,
+    "takerFee": 0,
+    "perShare": 0,
+    "minOrderFee": 0,
+    "slippage": 0.0005,
+    "totalRoundTrip": 0,
+    "safetyBuffer": 0
+  }
+}

@@ -1,0 +1,4 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+TypeError: Cannot read properties of null (reading 'brokerFlatVerified')
+    at main (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/fixtures/alternate-exit-probe-v1.cjs:58:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)

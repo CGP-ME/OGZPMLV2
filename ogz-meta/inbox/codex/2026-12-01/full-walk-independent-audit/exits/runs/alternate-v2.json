@@ -1,0 +1,18 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/fixtures/alternate-exit-probe-v2.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/fixtures/alternate-exit-probe-v2.cjs"
+  ],
+  "start_utc": "2026-12-01T02:52:59.698442+00:00",
+  "end_utc": "2026-12-01T02:53:00.298564+00:00",
+  "exit_code": 0,
+  "fixture_sha256": "031266d61b1d11f57933051377ff63884728b8279cd252b9e46e703f9bf655d9",
+  "stdout_sha256": "79c7dbcae8635859925a79d4db0d281a9db64a46b3b8e3b62df745a6e176739d",
+  "stderr_sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+  "timeout": null
+}

@@ -1,0 +1,394 @@
+public/js/panels/open-positions.js:55: *   closePosition(symbol, broker) — Manual close
+public/js/panels/open-positions.js:68: * @property {number} takeProfit - Take-profit price
+public/js/panels/open-positions.js:618:            <div class="op-cell op-price" id="opTP-${position.symbol}-${position.broker}-${position.openedAt}">${fmtPrice(position.takeProfit)}</div>
+public/js/panels/open-positions.js:789:            takeProfit: Number(raw.takeProfit ?? raw.tp ?? 0) || 0,
+public/js/panels/open-positions.js:968:                    takeProfit: 0,              // backend doesn't broadcast yet
+public/js/panels/open-positions.js:1091:                takeProfit: position.takeProfit || 0,
+public/js/panels/open-positions.js:1101:        closePosition(symbol, broker) {
+run-empire-v2.js:221: * - TradingLoop.checkExitsOnly(symbol): Handles exits/trailing stops (ECM stack)
+run-empire-v2.js:405:// FIX 2026-02-17: ExitContractManager - Strategy-owned exit conditions
+run-empire-v2.js:406:const { getInstance: getExitContractManager } = require('./core/ExitContractManager');
+run-empire-v2.js:407:const exitContractManager = getExitContractManager();
+run-empire-v2.js:698:    // Gate checks and exit logic now in TradingLoop + ExitContractManager
+run-empire-v2.js:1786:    // Finish the original symbol's flatten obligation before releasing its halt.
+run-empire-v2.js:1788:      recovery.flatten = await this._quarantineCandleDataSymbol(symbol, this.candleTimeframe,
+run-empire-v2.js:2655:      await this.tradingLoop.checkExitsOnly(symbol);
+brokers/SchwabAdapter.js:343:  async cancelOrder(orderId) {
+brokers/CMEAdapter.js:131:    async cancelOrder(orderId) {
+brokers/UpholdAdapter.js:239:  async cancelOrder(orderId) {
+brokers/GeminiAdapter.js:317:  async cancelOrder(orderId) {
+brokers/TastyworksAdapter.js:223:    async cancelOrder(orderId) {
+brokers/KrakenIBrokerAdapter.js:282:  async cancelOrder(orderId, options = {}) {
+brokers/KrakenIBrokerAdapter.js:283:    return await this.kraken.cancelOrder(orderId, options);
+brokers/CoinbaseAdapter.js:174:            order.order_configuration.stop_loss = {
+brokers/CoinbaseAdapter.js:222:    async cancelOrder(orderId) {
+brokers/CoinbaseAdapter.js:238:        await this.cancelOrder(orderId);
+brokers/IBrokerAdapter.js:96:     * @param {Object} options - Additional options { stopLoss, takeProfit, etc. }
+brokers/IBrokerAdapter.js:108:     * @param {Object} options - Additional options { stopLoss, takeProfit, etc. }
+brokers/IBrokerAdapter.js:120:    async cancelOrder(orderId) {
+brokers/IBrokerAdapter.js:121:        throw new Error('cancelOrder() must be implemented');
+brokers/IBrokerAdapter.js:127:     * @param {Object} modifications - { price, amount, stopLoss, takeProfit }
+brokers/InteractiveBrokersAdapter.js:197:            if (options.takeProfit) {
+brokers/InteractiveBrokersAdapter.js:218:    async cancelOrder(orderId) {
+brokers/BinanceAdapter.js:260:    async cancelOrder(symbol, orderId) {
+brokers/BinanceAdapter.js:287:        await this.cancelOrder(symbol, orderId);
+brokers/AlpacaAdapter.js:512:            if (options.stopLoss && options.takeProfit) {
+brokers/AlpacaAdapter.js:514:                orderData.stop_loss = { stop_price: options.stopLoss.toString() };
+brokers/AlpacaAdapter.js:515:                orderData.take_profit = { limit_price: options.takeProfit.toString() };
+brokers/AlpacaAdapter.js:518:                orderData.stop_loss = { stop_price: options.stopLoss.toString() };
+brokers/AlpacaAdapter.js:543:    async cancelOrder(orderId, options = {}) {
+brokers/AlpacaAdapter.js:560:                operation: 'cancelOrder',
+brokers/OandaAdapter.js:187:            if (options.takeProfit) {
+brokers/OandaAdapter.js:188:                orderBody.order.takeProfitOnFill = {
+brokers/OandaAdapter.js:189:                    price: options.takeProfit
+brokers/OandaAdapter.js:208:    async cancelOrder(orderId) {
+public/js/operator/trade-manager.js:53:                    type: 'update_stop_loss',
+modules/BreakAndRetest.js:27: *   // signal = { direction, confidence, reason, stopLoss, takeProfit, ... }
+modules/BreakAndRetest.js:44:function hasValidExitGeometry(direction, entry, stopLoss, takeProfit) {
+modules/BreakAndRetest.js:45:  if (![entry, stopLoss, takeProfit].every(isFinitePositivePrice)) return false;
+modules/BreakAndRetest.js:46:  if (direction === 'buy') return stopLoss < entry && takeProfit > entry;
+modules/BreakAndRetest.js:47:  if (direction === 'sell') return stopLoss > entry && takeProfit < entry;
+modules/BreakAndRetest.js:415:        const takeProfit = price + (risk * exitConfig.rewardRiskRatio);
+modules/BreakAndRetest.js:417:        if (!hasValidExitGeometry('buy', price, stopLoss, takeProfit)) {
+modules/BreakAndRetest.js:418:          this._logSignal('INVALID_EXIT_GEOMETRY', `Long setup produced invalid exits: entry=${price}, stop=${stopLoss}, target=${takeProfit}`);
+modules/BreakAndRetest.js:449:          takeProfit,
+modules/BreakAndRetest.js:451:          overrideLevels: { stopLoss, takeProfit, pt2 },
+modules/BreakAndRetest.js:452:          riskReward: risk > 0 ? (takeProfit - price) / risk : 0,
+modules/BreakAndRetest.js:477:        const takeProfit = price - (risk * exitConfig.rewardRiskRatio);
+modules/BreakAndRetest.js:479:        if (!hasValidExitGeometry('sell', price, stopLoss, takeProfit)) {
+modules/BreakAndRetest.js:480:          this._logSignal('INVALID_EXIT_GEOMETRY', `Short setup produced invalid exits: entry=${price}, stop=${stopLoss}, target=${takeProfit}`);
+modules/BreakAndRetest.js:510:          takeProfit,
+modules/BreakAndRetest.js:512:          overrideLevels: { stopLoss, takeProfit, pt2 },
+modules/BreakAndRetest.js:513:          riskReward: risk > 0 ? (price - takeProfit) / risk : 0,
+modules/BreakAndRetest.js:624:      takeProfit: null,
+modules/PropSafeEMAPullback.js:344:        takeProfitPercent: Math.abs(stopPct) * this.exitCfg.targetRR,
+modules/PropSafeEMAPullback.js:345:        trailingStopPercent: Math.abs(stopPct) * this.exitCfg.trailDistanceR,
+modules/EMASMACrossoverSignal.js:381:      stopLoss: null,        // Let ExitContractManager use strategy defaults
+modules/EMASMACrossoverSignal.js:382:      takeProfit: null,      // Let ExitContractManager use strategy defaults
+modules/EMASMACrossoverSignal.js:601:      takeProfit: null,    // FIX 2026-02-25: Add for consistency
+modules/DonchianBreakout.js:95:      partialExit: { ...exit.partialExit },
+modules/DonchianBreakout.js:158:        takeProfitPercent: null,
+modules/DonchianBreakout.js:160:        trailingStopPercent: null,
+modules/DonchianBreakout.js:166:        partialExit: { ...this.exit.partialExit },
+modules/LiquiditySweepDetector.js:52:function buildKnownEntryOverrideLevels(direction, entry, stopLoss, takeProfit) {
+modules/LiquiditySweepDetector.js:53:  if (![entry, stopLoss, takeProfit].every(isFinitePositivePrice)) return null;
+modules/LiquiditySweepDetector.js:54:  if (direction === 'bullish' && stopLoss < entry && takeProfit > entry) {
+modules/LiquiditySweepDetector.js:55:    return { stopLoss, takeProfit };
+modules/LiquiditySweepDetector.js:57:  if (direction === 'bearish' && stopLoss > entry && takeProfit < entry) {
+modules/LiquiditySweepDetector.js:58:    return { stopLoss, takeProfit };
+modules/LiquiditySweepDetector.js:453:    let entry, stopLoss, takeProfit, direction;
+modules/LiquiditySweepDetector.js:454:    if (pattern.type === 'hammer') { direction = 'bullish'; entry = null; stopLoss = pattern.wickExtreme * bufDn; takeProfit = box.high; }
+modules/LiquiditySweepDetector.js:455:    else if (pattern.type === 'inverted_hammer') { direction = 'bearish'; entry = null; stopLoss = pattern.wickExtreme * bufUp; takeProfit = box.low; }
+modules/LiquiditySweepDetector.js:456:    else if (pattern.type === 'bullish_engulfing') { direction = 'bullish'; entry = pattern.entryLevel; stopLoss = pattern.stopLevel * bufDn; takeProfit = box.high; }
+modules/LiquiditySweepDetector.js:457:    else if (pattern.type === 'bearish_engulfing') { direction = 'bearish'; entry = pattern.entryLevel; stopLoss = pattern.stopLevel * bufUp; takeProfit = box.low; }
+modules/LiquiditySweepDetector.js:458:    const overrideLevels = buildKnownEntryOverrideLevels(direction, entry, stopLoss, takeProfit);
+modules/LiquiditySweepDetector.js:462:      console.warn(`[LiquiditySweep] Ignoring ${pattern.type} with invalid exit geometry: entry=${entry}, stop=${stopLoss}, target=${takeProfit}`);
+modules/LiquiditySweepDetector.js:472:      const reward = Math.abs(takeProfit - entry);
+modules/LiquiditySweepDetector.js:486:      stopLoss, takeProfit, overrideLevels,
+modules/TimeSeriesMomentum.js:79:    partialExit: Object.freeze({ ...cfg.partialExit }), invalidationConditions: Object.freeze([...cfg.invalidationConditions]) };
+modules/TimeSeriesMomentum.js:151:        takeProfitPercent: null,
+modules/TimeSeriesMomentum.js:153:        trailingStopPercent: null,
+modules/TimeSeriesMomentum.js:159:        partialExit: { ...this.cfg.exit.partialExit },
+modules/NoWickImbalance.js:335:      const { direction, stopLoss, takeProfit, structuralLevel, stopBuffer, risk, targetRR } = exit;
+modules/NoWickImbalance.js:338:      if (!Number.isFinite(takeProfit) || stopLoss <= 0 || takeProfit <= 0) {
+modules/NoWickImbalance.js:342:      if (direction === 'buy' && !(stopLoss < currentPrice && takeProfit > currentPrice)) {
+modules/NoWickImbalance.js:346:      if (direction === 'sell' && !(stopLoss > currentPrice && takeProfit < currentPrice)) {
+modules/NoWickImbalance.js:391:              takeProfit: legExit.takeProfit,
+modules/NoWickImbalance.js:398:        Number.isFinite(leg.overrideLevels.takeProfit)
+modules/NoWickImbalance.js:411:        console.log(`[NoWick] SIGNAL ${direction.toUpperCase()} @ ${level.level.toFixed(2)} | SL=${stopLoss.toFixed(2)} TP=${takeProfit.toFixed(2)} | age=${age} candles | trend=${currentTrend}`);
+modules/NoWickImbalance.js:446:          takeProfit
+modules/NoWickImbalance.js:540:        takeProfit: currentPrice + risk * exitConfig.targetRR,
+modules/NoWickImbalance.js:555:      takeProfit: currentPrice - risk * exitConfig.targetRR,
+modules/OpeningRangeBreakout.js:495:      // Exit contract hint for ExitContractManager
+modules/OpeningRangeBreakout.js:499:        takeProfitPercent: Math.abs((levels.target - levels.entry) / levels.entry * 100),
+modules/OpeningRangeBreakout.js:500:        trailingStopPercent: this.exitConfig.trailingStopPercent,
+modules/MADynamicSR.js:923:    let takeProfit;
+modules/MADynamicSR.js:928:      takeProfit = price + (risk * structuralConfig.rewardRiskTarget);
+modules/MADynamicSR.js:931:        return { valid: false, failure: 'sl_invalid', stopLoss, takeProfit, risk };
+modules/MADynamicSR.js:933:      if (takeProfit <= price) {
+modules/MADynamicSR.js:935:        return { valid: false, failure: 'tp_invalid', stopLoss, takeProfit, risk };
+modules/MADynamicSR.js:937:      const tpDistance = (takeProfit - price) / price;
+modules/MADynamicSR.js:938:      const actualRR = risk > 0 ? (takeProfit - price) / risk : 0;
+modules/MADynamicSR.js:941:        return { valid: false, failure: 'rr_too_low', stopLoss, takeProfit, risk, actualRR, tpDistance };
+modules/MADynamicSR.js:945:        return { valid: false, failure: 'tp_too_small', stopLoss, takeProfit, risk, actualRR, tpDistance };
+modules/MADynamicSR.js:947:      return { valid: true, stopLoss, takeProfit, risk, actualRR, tpDistance };
+modules/MADynamicSR.js:952:    takeProfit = price - (risk * structuralConfig.rewardRiskTarget);
+modules/MADynamicSR.js:955:      return { valid: false, failure: 'sl_invalid', stopLoss, takeProfit, risk };
+modules/MADynamicSR.js:957:    if (takeProfit >= price) {
+modules/MADynamicSR.js:959:      return { valid: false, failure: 'tp_invalid', stopLoss, takeProfit, risk };
+modules/MADynamicSR.js:961:    const tpDistance = (price - takeProfit) / price;
+modules/MADynamicSR.js:962:    const actualRR = risk > 0 ? (price - takeProfit) / risk : 0;
+modules/MADynamicSR.js:965:      return { valid: false, failure: 'rr_too_low', stopLoss, takeProfit, risk, actualRR, tpDistance };
+modules/MADynamicSR.js:969:      return { valid: false, failure: 'tp_too_small', stopLoss, takeProfit, risk, actualRR, tpDistance };
+modules/MADynamicSR.js:971:    return { valid: true, stopLoss, takeProfit, risk, actualRR, tpDistance };
+modules/RSI2MeanReversion.js:19:  'takeProfitPercent',
+modules/RSI2MeanReversion.js:20:  'trailingStopPercent',
+modules/RSI2MeanReversion.js:82:  for (const key of ['takeProfitPercent', 'trailingStopPercent', 'trailingActivation', 'maxHoldTimeMinutes']) {
+modules/RSI2MeanReversion.js:90:    takeProfitPercent: Number(cfg.takeProfitPercent),
+modules/RSI2MeanReversion.js:91:    trailingStopPercent: Number(cfg.trailingStopPercent),
+modules/RSI2MeanReversion.js:167:        takeProfitPercent: this.exitCfg.takeProfitPercent,
+modules/RSI2MeanReversion.js:168:        trailingStopPercent: this.exitCfg.trailingStopPercent,
+modules/EMATrendRetest.js:329:        takeProfitPercent: Math.abs(stopPct) * this.exitCfg.targetRR,
+modules/EMATrendRetest.js:330:        trailingStopPercent: Math.abs(stopPct) * this.exitCfg.trailDistanceR,
+core/TRAIDecisionModule.js:773:      assessment.factors.push('missing_stop_loss');
+core/TRAIDecisionModule.js:923:        type: 'stop_loss',
+core/StateManager.js:47: * await stateManager.closePosition(101);
+core/StateManager.js:80:const { assertExplicitExitOwnership } = require('./dto/ExitContractOwnership');
+core/StateManager.js:85:// Both hook sites (openPosition / closePosition) check cached narrator.enabled
+core/StateManager.js:450:  if (value === 'operator_stop' || value === 'hard_stop' || value === 'break_even' || value === 'stop_loss' || value === 'stoploss') return 'stop_loss';
+core/StateManager.js:610:    this.closePosition = this.closePosition.bind(this);
+core/StateManager.js:1273:      return this._rejectOpenPositionExitContract(err, context);
+core/StateManager.js:1563:  _rejectOpenPositionExitContract(err, context = {}) {
+core/StateManager.js:1638:   * await stateManager.closePosition(101, false, null, { tradeId: 'TRADE_123' });
+core/StateManager.js:1648:  async closePosition(price, partial = false, size = null, context = {}) {
+core/StateManager.js:1651:      console.error('[StateManager] closePosition does not support partial closes; use reducePosition.');
+core/StateManager.js:1652:      return { success: false, error: 'closePosition does not support partial closes; use reducePosition' };
+core/StateManager.js:1671:        console.error('[StateManager] closePosition called without tradeId!');
+core/StateManager.js:1672:        return { success: false, error: 'tradeId required for closePosition' };
+core/StateManager.js:1686:        return activeTradeDirectionRefusal(tradeId, trade, 'StateManager.closePosition');
+core/StateManager.js:1830:        this._routeDecisionLedgerWriteFailure(e, ledgerToWrite, 'closePosition');
+core/StateManager.js:3011:      // closePosition() saves AFTER updating BOTH activeTrades AND position atomically
+core/StateManager.js:3012:      console.log(`[StateManager] Removed trade ${orderId} (no save - closePosition will save)`);
+core/ogzTwoPoleOscillator.js:316:            takeProfit: entryPrice + tpDistance,
+core/ogzTwoPoleOscillator.js:324:            takeProfit: entryPrice - tpDistance,
+core/dto/DecisionLedgerSchema.js:79:const ExitContractSchema = z.object({
+core/dto/DecisionLedgerSchema.js:83:  takeProfitPercent: z.number().nullable(),
+core/dto/DecisionLedgerSchema.js:84:  trailingStopPercent: z.number().nullable().optional(),
+core/dto/DecisionLedgerSchema.js:114:  exitContract: ExitContractSchema,
+core/dto/DecisionLedgerSchema.js:250:  ExitContractSchema,
+core/KrakenAdapterV2.js:200:  async cancelOrder(orderId) {
+core/KrakenAdapterV2.js:202:      return await this.simple.cancelOrder(orderId);
+core/TradeJournalBridge.js:1091:      let replayTerminal = journalExit?.partialExit === true;
+core/TradeJournalBridge.js:1093:      if (journalExit && !journalExit.partialExit) {
+core/TradeJournalBridge.js:1127:      if (journalExit?.partialExit) this._sendJournalSnapshot();
+core/TradeJournalBridge.js:1707:    const fields = ['timestamp', 'orderId', 'fillId', 'brokerId', 'accountId', 'executionMode', 'symbol', 'timeframe', 'direction', 'entryPrice', 'exitPrice', 'usdValue', 'grossPnl', 'fees', 'netPnl', 'partialExit', 'holdTimeMs', 'exitReason'];
+core/ContractValidator.js:114:      valid = this.assertPositive('takeProfit', signal.takeProfit) && valid;
+core/ContractValidator.js:182:   * Validates ExitContract objects
+core/ContractValidator.js:184:  validateExitContract(exitContract) {
+core/ContractValidator.js:193:    valid = this.assertRange('takeProfitPercent', exitContract.takeProfitPercent, 0, 100) && valid;
+core/ContractValidator.js:194:    valid = this.assertRange('trailingStopPercent', exitContract.trailingStopPercent, 0, 100) && valid;
+core/TradeNarrator.js:528:            takeProfitPercent: exitContract.takeProfitPercent,
+core/TradeNarrator.js:537:        const tp = exitContract && exitContract.takeProfitPercent != null
+core/TradeNarrator.js:538:          ? fmtPct(exitContract.takeProfitPercent, 2)
+core/TradeNarrator.js:560:        const tpBucket = exitContract && exitContract.takeProfitPercent != null
+core/TradeNarrator.js:561:          ? slTpBucket(exitContract.takeProfitPercent)
+core/PositionTracker.js:7: * Wraps StateManager.openPosition/closePosition.
+core/PositionTracker.js:12: * 3. Mutable fields: maxProfitPercent, currentPnL, trailingStop, partialFills, exitReason, exitTime, exitPrice
+core/PositionTracker.js:22:const { assertExplicitExitOwnership } = require('./dto/ExitContractOwnership');
+core/PositionTracker.js:49:  'trailingStop',
+core/PositionTracker.js:211:      trailingStop: null,
+core/PositionTracker.js:318:      'PositionTracker.closePosition scope'
+core/PositionTracker.js:322:      throw new Error('scopeKey does not match exact closePosition scope');
+core/PositionTracker.js:355:      if (!trade) return { success: false, error: `Trade ${requestedTradeId} not found for closePosition` };
+core/PositionTracker.js:370:      return { success: false, error: 'tradeId or exact scope required for closePosition' };
+core/PositionTracker.js:393:   * @param {string} params.exitReason - Reason for exit (from ExitContractManager)
+core/PositionTracker.js:399:  async closePosition(params) {
+core/PositionTracker.js:424:    const result = await this.stateManager.closePosition(
+core/MarketRegimeDetector.js:155:        takeProfitMultiplier: 2.0,   // Let winners run
+core/MarketRegimeDetector.js:167:        takeProfitMultiplier: 1.5,   
+core/MarketRegimeDetector.js:179:        takeProfitMultiplier: 1.0,   // Quick profits
+core/MarketRegimeDetector.js:191:        takeProfitMultiplier: 1.5,   
+core/MarketRegimeDetector.js:203:        takeProfitMultiplier: 0.8,   // Small targets
+core/MarketRegimeDetector.js:215:        takeProfitMultiplier: 3.0,   // Big targets on breakouts
+core/MarketRegimeDetector.js:227:        takeProfitMultiplier: 2.0,   
+core/MarketRegimeDetector.js:724:   * @returns {Object|null} Regime parameters including stopLossMultiplier, takeProfitMultiplier, etc.
+modules/SmartMoneySweep.js:33:  const { stopLoss, takeProfit } = levels;
+modules/SmartMoneySweep.js:34:  if (![stopLoss, takeProfit].every(isFinitePositivePrice)) return false;
+modules/SmartMoneySweep.js:35:  if (direction === 'buy') return stopLoss < entry && takeProfit > entry;
+modules/SmartMoneySweep.js:36:  if (direction === 'sell') return stopLoss > entry && takeProfit < entry;
+modules/SmartMoneySweep.js:285:    console.log(`[SMS-LEVELS] price=$${price?.toFixed(2)} SL=$${levels?.stopLoss?.toFixed(2)} TP=$${levels?.takeProfit?.toFixed(2)}`);
+modules/SmartMoneySweep.js:919:      const takeProfit = conditionsMet >= ConfigLoader.getInternalsFileValue('strategies.SmartMoneySweep.tpHighConditions') ? highTarget : conditionsMet >= ConfigLoader.getInternalsFileValue('strategies.SmartMoneySweep.tpMidConditions') ? midTarget : atrTPLow;
+modules/SmartMoneySweep.js:921:      const levels = { stopLoss, takeProfit };
+modules/SmartMoneySweep.js:948:      const takeProfit = conditionsMet >= ConfigLoader.getInternalsFileValue('strategies.SmartMoneySweep.tpHighConditions') ? highTarget : conditionsMet >= ConfigLoader.getInternalsFileValue('strategies.SmartMoneySweep.tpMidConditions') ? midTarget : atrTPLow;
+modules/SmartMoneySweep.js:950:      const levels = { stopLoss, takeProfit };
+core/TradingLoop.js:29:const { getInstance: getExitContractManager } = require('./ExitContractManager');
+core/TradingLoop.js:43:const exitContractManager = getExitContractManager();
+core/TradingLoop.js:1058:  async checkExitsOnly(symbol) {
+core/TradingLoop.js:1061:        `TradingLoop.checkExitsOnly requires explicit non-empty string symbol; got ${JSON.stringify(symbol)}`
+core/TradingLoop.js:1065:    const completion = this._enqueueSymbolOperation(symbol, () => this._checkExitsOnly(symbol));
+core/TradingLoop.js:1105:  async _checkExitsOnly(symbol) {
+core/TradingLoop.js:1158:      const exitCheck = exitContractManager.checkExitConditions(activeTrade, price, {
+core/TradingLoop.js:1400:      hasExitContract: !!orchResult.exitContract,
+core/TradingLoop.js:1527:        const exitCheck = exitContractManager.checkExitConditions(activeTrade, tradeExit.price, {
+core/ExitContractManager.js:2: * ExitContractManager.js - Strategy-Owned Exit System
+core/ExitContractManager.js:14: * @module core/ExitContractManager
+core/ExitContractManager.js:21:const { assertExplicitExitOwnership } = require('./dto/ExitContractOwnership');
+core/ExitContractManager.js:64:  const details = `[ExitContractManager] ${caller}: active trade ${tradeId} missing valid direction; refusing direction-dependent exit math`;
+core/ExitContractManager.js:110:function cloneExitContract(contract) {
+core/ExitContractManager.js:116:  const baseContract = cloneExitContract(contract);
+core/ExitContractManager.js:124:    ...cloneExitContract(timeframeContract),
+core/ExitContractManager.js:132:  'takeProfitPercent',
+core/ExitContractManager.js:133:  'trailingStopPercent',
+core/ExitContractManager.js:145:  'partialExit',
+core/ExitContractManager.js:174:function applyRuntimeExitContractOverrides(contract, strategyName, timeframe) {
+core/ExitContractManager.js:206:      throw new Error('[ExitContractManager] DonchianBreakout contract must remain structural/channel/tp-off/maxHold-off');
+core/ExitContractManager.js:211:      throw new Error('[ExitContractManager] TimeSeriesMomentum contract must keep tpMode/maxHoldMode off');
+core/ExitContractManager.js:221:  return normalizeRuntimeContract(applyRuntimeExitContractOverrides(
+core/ExitContractManager.js:255:class ExitContractManager {
+core/ExitContractManager.js:329:  checkExitConditions(trade, currentPrice, context = {}) {
+core/ExitContractManager.js:337:      return activeTradeDirectionRefusalExitResult(trade, 'checkExitConditions');
+core/ExitContractManager.js:349:      throw new Error(`[EXIT-MED-01] checkExitConditions: context.currentTime non-finite (got ${context.currentTime}) — caller must supply marketData.timestamp`);
+core/ExitContractManager.js:354:      assertExplicitExitOwnership(trade.exitContract, 'ExitContractManager.checkExitConditions');
+core/ExitContractManager.js:357:    assertExplicitExitOwnership(contract, 'ExitContractManager.checkExitConditions');
+core/ExitContractManager.js:362:    // ExitContractManager is the single exit coordinator. ProfitExitPlanner is
+core/ExitContractManager.js:774:      ? contract.trailingStopPercent / 100
+core/ExitContractManager.js:984:  createExitContract(strategyName, signal = {}, context = {}) {
+core/ExitContractManager.js:1004:      contract.takeProfitPercent = tfConfig.tpPct * 100;       // 0.025 → 2.5
+core/ExitContractManager.js:1005:      contract.trailingStopPercent = tfConfig.trailPct * 100;  // 0.010 → 1.0
+core/ExitContractManager.js:1007:      console.log(`[EXIT] Using ${timeframe} config: SL=${contract.stopLossPercent}%, TP=${contract.takeProfitPercent}%, Trail=${contract.trailingStopPercent}%`);
+core/ExitContractManager.js:1014:    if (signal.takeProfitPercent !== undefined) {
+core/ExitContractManager.js:1015:      contract.takeProfitPercent = signal.takeProfitPercent;
+core/ExitContractManager.js:1017:    if (signal.trailingStopPercent !== undefined) {
+core/ExitContractManager.js:1018:      contract.trailingStopPercent = signal.trailingStopPercent;
+core/ExitContractManager.js:1051:      'partialExit',
+core/ExitContractManager.js:1074:      if (contract.tpMode !== 'off' && Number.isFinite(Number(contract.takeProfitPercent))) {
+core/ExitContractManager.js:1075:        contract.takeProfitPercent *= volTpMult;
+core/ExitContractManager.js:1088:    const finalTp = Number.isFinite(Number(normalizedContract.takeProfitPercent)) ? Number(normalizedContract.takeProfitPercent).toFixed(2) : String(normalizedContract.takeProfitPercent);
+core/ExitContractManager.js:1089:    const finalTrail = Number.isFinite(Number(normalizedContract.trailingStopPercent)) ? Number(normalizedContract.trailingStopPercent).toFixed(2) : String(normalizedContract.trailingStopPercent);
+core/ExitContractManager.js:1091:    const signalTp = Number.isFinite(Number(signal.takeProfitPercent)) ? Number(signal.takeProfitPercent).toFixed(2) : String(signal.takeProfitPercent);
+core/ExitContractManager.js:1103:    instance = new ExitContractManager();
+core/ExitContractManager.js:1109:  ExitContractManager,
+core/ProfitExitPlanner.js:4:const takeProfitChecker = new TakeProfitChecker();
+core/ProfitExitPlanner.js:157:  const result = takeProfitChecker.check({
+core/ProfitExitPlanner.js:171:      targetProfitPercent: policy.contract.takeProfitPercent,
+core/ProfitExitPlanner.js:179:  const contractPartial = policy.contract.partialExit;
+core/ProfitExitPlanner.js:195:    trigger = riskPercent * requirePositiveNumber(config.triggerR, 'policy.contract.partialExit.triggerR');
+core/ProfitExitPlanner.js:215:      usesContractPartial ? 'policy.contract.partialExit.fraction' : 'policy.profitManagement.beScaleOut.scaleOutFraction'
+core/DecisionLedgerLogger.js:35: * Called from StateManager.closePosition on full close.
+core/StrategyOrchestrator.js:31:const { getInstance: getExitContractManager } = require('./ExitContractManager');
+core/StrategyOrchestrator.js:131:      Object.prototype.hasOwnProperty.call(levels, 'takeProfit')
+core/StrategyOrchestrator.js:147:  const hasTakeProfitLevel = Object.prototype.hasOwnProperty.call(result.overrideLevels, 'takeProfit');
+core/StrategyOrchestrator.js:155:  let takeProfitLevel;
+core/StrategyOrchestrator.js:172:    const parsedTarget = parseStructuralPrice(result.overrideLevels.takeProfit, 'takeProfit', strategyName);
+core/StrategyOrchestrator.js:174:    takeProfitLevel = parsedTarget.value;
+core/StrategyOrchestrator.js:175:    const rawTP = ((takeProfitLevel - entryPrice) / entryPrice) * 100;
+core/StrategyOrchestrator.js:179:        reason: `[EXIT-GEOMETRY] ${strategyName} takeProfit ${takeProfitLevel} is on the wrong side of entry ${entryPrice} for ${result.direction}`,
+core/StrategyOrchestrator.js:182:    signalOverrides.takeProfitPercent = isShort ? -rawTP : rawTP;
+core/StrategyOrchestrator.js:189:    takeProfitLevel,
+core/StrategyOrchestrator.js:221:        takeProfit: validation.takeProfitLevel,
+core/StrategyOrchestrator.js:498:  const trailingStopPercent = Math.abs(atrPercent * cfg.trailMultiplier);
+core/StrategyOrchestrator.js:501:    trailingStopPercent,
+core/StrategyOrchestrator.js:608:function getEffectiveExitContractValue(strategyName, key, timeframe = null) {
+core/StrategyOrchestrator.js:638:  const { value: minConfidence } = getEffectiveExitContractValue(strategyName, 'minConfidence', timeframe);
+core/StrategyOrchestrator.js:647:  const contractAtrMin = getEffectiveExitContractValue(strategyName, 'atrMinPercent', timeframe);
+core/StrategyOrchestrator.js:681:function normalizeExitHintPartialExit(partialExit, strategyName) {
+core/StrategyOrchestrator.js:682:  if (partialExit === undefined) return undefined;
+core/StrategyOrchestrator.js:683:  if (!partialExit || typeof partialExit !== 'object' || Array.isArray(partialExit)) {
+core/StrategyOrchestrator.js:684:    throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.partialExit must be an object when provided`);
+core/StrategyOrchestrator.js:686:  const triggerR = Number(partialExit.triggerR);
+core/StrategyOrchestrator.js:688:    throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.partialExit.triggerR must be positive when provided (got ${partialExit.triggerR})`);
+core/StrategyOrchestrator.js:690:  const fraction = Number(partialExit.fraction);
+core/StrategyOrchestrator.js:692:    throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.partialExit.fraction must be between 0 and 1 when provided (got ${partialExit.fraction})`);
+core/StrategyOrchestrator.js:694:  if (typeof partialExit.enabled !== 'boolean') {
+core/StrategyOrchestrator.js:695:    throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.partialExit.enabled must be boolean when provided`);
+core/StrategyOrchestrator.js:697:  if (!['terrain', 'atr'].includes(partialExit.remainderTrail)) {
+core/StrategyOrchestrator.js:698:    throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.partialExit.remainderTrail must be terrain or atr when provided`);
+core/StrategyOrchestrator.js:701:    enabled: partialExit.enabled,
+core/StrategyOrchestrator.js:704:    remainderTrail: partialExit.remainderTrail,
+core/StrategyOrchestrator.js:708:function normalizeExitContractHint(hint, strategyName) {
+core/StrategyOrchestrator.js:731:  const takeProfitPercent = hint.takeProfitPercent === null && tpMode === 'off'
+core/StrategyOrchestrator.js:733:    : Number(hint.takeProfitPercent);
+core/StrategyOrchestrator.js:734:  if (tpMode !== 'off' && (!Number.isFinite(takeProfitPercent) || takeProfitPercent <= 0)) {
+core/StrategyOrchestrator.js:735:    throw new Error(`[EXIT-HINT] ${strategyName}.exitContractHint.takeProfitPercent must be a positive finite target distance (got ${hint.takeProfitPercent})`);
+core/StrategyOrchestrator.js:741:    takeProfitPercent,
+core/StrategyOrchestrator.js:749:  const optionalNonNegativeFields = new Set(['trailingStopPercent', 'trailingActivation']);
+core/StrategyOrchestrator.js:753:    if (hint[key] === null && (key === 'trailingStopPercent' || key === 'trailingActivation')
+core/StrategyOrchestrator.js:789:  const partialExit = normalizeExitHintPartialExit(hint.partialExit, strategyName);
+core/StrategyOrchestrator.js:790:  if (partialExit !== undefined) {
+core/StrategyOrchestrator.js:791:    normalized.partialExit = partialExit;
+core/StrategyOrchestrator.js:1540:   *   - name: identifier (matches ExitContractManager DEFAULT_CONTRACTS keys)
+core/StrategyOrchestrator.js:1830:            ...getExitContractManager().getDefaultContract('RSI', { timeframe: ctx.extras?.timeframe }),
+core/StrategyOrchestrator.js:1961:            takeProfit: tpo.signal.levels.takeProfit,
+core/StrategyOrchestrator.js:2424:              takeProfit: structuralValidation.takeProfitLevel,
+core/StrategyOrchestrator.js:2888:    const ecm = getExitContractManager();
+core/StrategyOrchestrator.js:2898:      Object.assign(signalOverrides, normalizeExitContractHint(exitContractHint, winner.strategyName));
+core/StrategyOrchestrator.js:2899:      const tpLog = Number.isFinite(Number(signalOverrides.takeProfitPercent))
+core/StrategyOrchestrator.js:2900:        ? Number(signalOverrides.takeProfitPercent).toFixed(2)
+core/StrategyOrchestrator.js:2901:        : String(signalOverrides.takeProfitPercent);
+core/StrategyOrchestrator.js:2908:      const takeProfitLevel = winner.structuralExitLevels?.takeProfit;
+core/StrategyOrchestrator.js:2910:      console.log(`[EXIT-DEBUG] ${winner.strategyName} overrideLevels → Price=$${formatStructuralPriceForLog(price)} SL=$${formatStructuralPriceForLog(stopLossLevel)} TP=$${formatStructuralPriceForLog(takeProfitLevel)} → SL%=${signalOverrides.stopLossPercent?.toFixed(2)}% TP%=${signalOverrides.takeProfitPercent?.toFixed(2)}%`);
+core/StrategyOrchestrator.js:2947:        trailingStopPercent: signalOverrides.trailingStopPercent,
+core/StrategyOrchestrator.js:2951:    exitContract = ecm.createExitContract(
+core/StrategyOrchestrator.js:2959:        const entryExitContract = ecm.createExitContract(
+core/StrategyOrchestrator.js:2971:          exitContract: entryExitContract,
+core/PolicyBuilder.js:8:  'takeProfitPercent',
+core/PolicyBuilder.js:9:  'trailingStopPercent',
+core/PolicyBuilder.js:152:  assertPlainObject(value, 'exitContract.partialExit');
+core/PolicyBuilder.js:154:    enabled: requireBoolean(value.enabled, 'exitContract.partialExit.enabled'),
+core/PolicyBuilder.js:155:    triggerR: requirePositiveNumber(value.triggerR, 'exitContract.partialExit.triggerR'),
+core/PolicyBuilder.js:156:    fraction: requireFraction(value.fraction, 'exitContract.partialExit.fraction'),
+core/PolicyBuilder.js:157:    remainderTrail: requireEnum(value.remainderTrail, 'exitContract.partialExit.remainderTrail', ['terrain', 'atr']),
+core/PolicyBuilder.js:200:    takeProfitPercent: tpMode === 'off' || tpMode === 'atrMultiple'
+core/PolicyBuilder.js:202:      : requirePositiveNumber(contract.takeProfitPercent, 'exitContract.takeProfitPercent'),
+core/PolicyBuilder.js:205:    trailingStopPercent: requireNullablePercent(contract.trailingStopPercent, 'exitContract.trailingStopPercent'),
+core/PolicyBuilder.js:218:    partialExit: normalizePartialExit(contract.partialExit),
+core/OrderRouter.js:252:      return { available: true, cancellation: await owner.adapter.cancelOrder(order.orderId, options) };
+core/OrderRouter.js:352:      if (typeof adapter.getOpenOrders !== 'function' || typeof adapter.cancelOrder !== 'function') {
+core/OrderRouter.js:368:          const cancelResult = await adapter.cancelOrder(orderId);
+core/TradeIntelligenceEngine.js:1363:                    closePosition: true
+core/TradeIntelligenceEngine.js:1368:                    closePosition: true,
+core/BacktestRunner.js:295:            const closed = await stateManager.closePosition(lastPrice, false, null, { tradeId, reason: 'BACKTEST_END_CLOSE' });
+core/TwoPoleOscillator.js:292:            levels.takeProfit = entryPrice + (risk * this.rewardRiskRatio);
+core/TwoPoleOscillator.js:298:            console.log(`   Target: $${levels.takeProfit.toFixed(this.priceLogDigits)} (${this.rewardRiskRatio}:1 RR)`);
+core/TwoPoleOscillator.js:303:            levels.takeProfit = entryPrice - (risk * this.rewardRiskRatio);
+core/TwoPoleOscillator.js:309:            console.log(`   Target: $${levels.takeProfit.toFixed(this.priceLogDigits)} (${this.rewardRiskRatio}:1 RR)`);
+core/TwoPoleOscillator.js:447:                type: 'stop_loss',
+core/TwoPoleOscillator.js:459:                type: 'stop_loss',
+core/OgzTpoIntegration.js:367:                console.log(`   Dynamic TP: $${finalSignal.levels.takeProfit.toFixed(2)}`);
+core/BacktestRecorder.js:277:            takeProfit: trade.takeProfit || trade.exitContract?.takeProfit || 0,
+core/BacktestRecorder.js:406:        if (er.includes('stop_loss') || er.includes('stoploss')) record.exitType = 'stop_loss';
+core/BacktestRecorder.js:443:            'stop_loss',
+core/BacktestRecorder.js:505:            t.takeProfit,
+core/BacktestRecorder.js:763:        console.log(`   Take Profit:  ${trade.takeProfit}%`);
+core/SessionRouter.js:450:      ? 'force_flatten'
+core/SessionRouter.js:483:    if (phaseName === 'force_flatten' && !this.windDownFlattenComplete) {
+core/SessionRouter.js:491:      reason: 'wind_down_force_flatten',
+core/SessionRouter.js:2011:        flattenComplete: this.windDownFlattenComplete,
+core/SessionRouter.js:2012:        flattenFailures: this.windDownFlattenFailures
+core/tradeLogger.js:301:                    takeProfitPrice: this.finiteOrNull(tradeData.takeProfitPrice),
+core/tradeLogger.js:302:                    trailingStopPrice: this.finiteOrNull(tradeData.trailingStopPrice),
+core/TradeJournal.js:378:        fillId: t.fillId, partialExit: t.partialExit,
+core/TradeJournal.js:835:   * Call this from RiskManager.closePosition() or ExecutionLayer.
+core/TradeJournal.js:940:      partialExit: isPartialExit,
+core/TradeJournal.js:994:        partialExitCount: (nonNegativeIntegerOrNull(entry.partialExitCount) ?? 0) + 1,
+core/TradeJournal.js:1370:                partialExitCount: (nonNegativeIntegerOrNull(entry.partialExitCount) ?? 0) + 1,
+core/exit/TrailingStopChecker.js:54:    if (!contract.trailingStopPercent || !trade.maxProfitPercent) {
+core/exit/TrailingStopChecker.js:70:    const trailTrigger = breakEvenTriggered ? 0 : contract.trailingStopPercent;
+core/exit/TrailingStopChecker.js:72:      const trailStop = trade.maxProfitPercent - contract.trailingStopPercent;
+core/exit/TakeProfitChecker.js:21:    if (contract.tpMode === 'off' || contract.takeProfitPercent === null) {
+core/exit/TakeProfitChecker.js:25:    if (contract.takeProfitPercent !== undefined && pnlPercent >= contract.takeProfitPercent) {
+core/exit/TakeProfitChecker.js:29:        details: `${trade.entryStrategy || 'Strategy'} TP: ${pnlPercent.toFixed(2)}% >= ${contract.takeProfitPercent}%`,
+core/AdaptiveTimeframeSelector.js:91:      takeProfitPercent: profile.tpPct,
+core/AdaptiveTimeframeSelector.js:92:      trailingStopPercent: profile.trailPct,
+core/AdaptiveTimeframeSelector.js:223:        takeProfitPercent: profile.tpPct,
+core/AdaptiveTimeframeSelector.js:224:        trailingStopPercent: profile.trailPct,
+core/exit/StopLossChecker.js:57:        const exitReason = breakEvenTriggered ? 'break_even' : 'stop_loss';
+core/PatternBasedExitModel.js:12: * Works with the ExitContractManager profit planner path; does not own fills.
+core/OrderExecutor.js:17:const exitContractManager = require('./ExitContractManager');
+core/OrderExecutor.js:26:const { assertExplicitExitOwnership } = require('./dto/ExitContractOwnership');
+core/OrderExecutor.js:1616:  async _flattenAndHaltExitDesync({ exitPlan, matchingPosition, traceId, signalId, decisionId, reason }) {
+core/OrderExecutor.js:1618:    let flattenAttempted = false;
+core/OrderExecutor.js:1619:    let flattenOrderId = null;
+core/OrderExecutor.js:1620:    let flattenError = null;
+core/OrderExecutor.js:1623:      flattenAttempted = true;
+core/OrderExecutor.js:1625:        const flattenResult = await this.ctx.orderRouter.sendOrder({
+core/OrderExecutor.js:1635:            exitReason: 'exit_rail_desync_flatten',
+core/OrderExecutor.js:1639:        flattenOrderId = flattenResult?.orderId || flattenResult?.id || null;
+core/OrderExecutor.js:1641:        flattenError = err.message;
+core/OrderExecutor.js:1657:      flattenAttempted,
+core/OrderExecutor.js:1658:      flattenOrderId,
+core/OrderExecutor.js:1659:      flattenError,
+core/OrderExecutor.js:1672:      flattenAttempted,
+core/OrderExecutor.js:1673:      flattenOrderId,
+core/OrderExecutor.js:1674:      flattenError,
+core/OrderExecutor.js:1680:      reason: 'exit_broker_desync_flatten_halt',
+core/OrderExecutor.js:1687:      flattenAttempted,
+core/OrderExecutor.js:1688:      flattenOrderId,
+core/OrderExecutor.js:1689:      flattenError,
+core/OrderExecutor.js:1735:      return this._flattenAndHaltExitDesync({
+core/OrderExecutor.js:2409:    if (exitContract && exitContract.takeProfitPercent !== undefined && exitContract.takeProfitPercent !== null) {
+core/OrderExecutor.js:2410:      distances.push(this._percentDistanceDecimal(exitContract.takeProfitPercent, 'exitContract.takeProfitPercent'));
+core/OrderExecutor.js:4077:          console.log(`[ORCHESTRATOR-ENTRY] Winner: ${entryStrategy} | Sizing: ${sizingMultiplier}x | SL=${exitContract.stopLossPercent}%, TP=${exitContract.takeProfitPercent}%`);
+core/OrderExecutor.js:4351:          console.log(`[ORCHESTRATOR-ENTRY] SHORT Winner: ${entryStrategy} | Sizing: ${sizingMultiplier}x | SL=${exitContract.stopLossPercent}%, TP=${exitContract.takeProfitPercent}%`);
+core/OrderExecutor.js:4720:                takeProfit: this._firstFiniteNumber(buyTrade.exitContract?.takeProfitPercent),
+core/OrderExecutor.js:5339:              takeProfit: this._firstFiniteNumber(shortTrade.exitContract?.takeProfitPercent),

@@ -1,0 +1,1 @@
+{"name":"webhook_fill_proof_discards_price","submittedMarketQuote":100,"receivedBrokerFillPrice":92,"extractedProof":{"orderId":"synthetic-signalstack-order","filledQuantity":10,"status":"filled"}}

@@ -1,0 +1,147 @@
+{
+  "frozen_utc": "2026-12-01T03:16:20.862720+00:00",
+  "phase": "independent first pass before peer evidence exchange",
+  "agent": "/root/walk_exits_independent",
+  "source_branch": "codex/archive-legacy-env",
+  "source_HEAD": "2dfce5a38777eadc74fc2c3003d5371c9bc9aaa8",
+  "source_tree": "4478456b9c1dab3f08ffbb01c4b7b288c0930dc7",
+  "source_capture_utc": "2026-12-01T03:16:20.713376+00:00",
+  "source_baseline_changed_files": [],
+  "report_sha256": "7a051277f064a494fd7cf37b82dbd5fa059e6b0fbf6870e84bfeb82b8719ff23",
+  "finding_ids": [
+    "EX01",
+    "EX02",
+    "EX03",
+    "EX04",
+    "EX05",
+    "EX06",
+    "EX07",
+    "EX08",
+    "EX09"
+  ],
+  "dormant_ids": [
+    "D01",
+    "D02",
+    "D03",
+    "D04"
+  ],
+  "artifacts": {
+    "ALIGNMENT-RECEIPT.md": {
+      "bytes": 24057,
+      "sha256": "15e30d6a733d24b3087e8667bff5b69aba9c89ca7c9028ffd62f34bf998c8837"
+    },
+    "EVIDENCE.md": {
+      "bytes": 5374,
+      "sha256": "69f3521b9db8071f4bd9198e05e976c72ae7c20cc7fad82efb2dd24189273551"
+    },
+    "MANIFEST.md": {
+      "bytes": 3356,
+      "sha256": "32eba957657678afb04f32ca4b9f2ab677e3ac275fa7e82853017840560cec31"
+    },
+    "READ-COVERAGE-NOTES.md": {
+      "bytes": 5319,
+      "sha256": "658a8fd0b17f4c834ac3057129a9e8705d7af1c61a69a41ecd45f964dc5b77d9"
+    },
+    "REPORT.md": {
+      "bytes": 55254,
+      "sha256": "7a051277f064a494fd7cf37b82dbd5fa059e6b0fbf6870e84bfeb82b8719ff23"
+    },
+    "SOURCE-BASELINE.json": {
+      "bytes": 118122,
+      "sha256": "260bf5d32c81e2c61f635df633c09284480c509de0e5d755d6c0d7eb47419f3d"
+    },
+    "SOURCE-MANIFEST.json": {
+      "bytes": 155194,
+      "sha256": "24b1e5c637a1e4059c93e026a1470b81cb7f7d3ef5ec7ac1dd92d0cc828bc57e"
+    },
+    "SOURCE-MANIFEST.md": {
+      "bytes": 11986,
+      "sha256": "631e3d659e436fe3768eafbe71e1f68e896a158e3cd141f9f94f9e4b8a678049"
+    },
+    "SOURCE-READS.jsonl": {
+      "bytes": 70470,
+      "sha256": "aeef6d94fe58b393945a9d46b0890e267652f45faf1e61748c71062d4ffa19af"
+    },
+    "VALIDATION.json": {
+      "bytes": 1353,
+      "sha256": "ad503d6dc58ba75165d29697a1185b77ce9770974a2fe81a239704a3784c4720"
+    },
+    "WORKING-NOTES.md": {
+      "bytes": 5790,
+      "sha256": "711e0715bc7d1771f38b4ace31ec8a93fade14e0cd23e3c64d05e9848bda0b74"
+    },
+    "build_manifest.py": {
+      "bytes": 6191,
+      "sha256": "4d75711b3c6b4e3d20ab059b640cda32fb17ca9c76b494983c783d6cb433176d"
+    },
+    "core-call-inventory.txt": {
+      "bytes": 59410,
+      "sha256": "16a5067f4b5b9767ed714b0df0903b1f23726728b2723957a1cfb33fe561fdc0"
+    },
+    "exit-symbol-census.txt": {
+      "bytes": 40144,
+      "sha256": "b949e5c7b3f225ab4ee7b73509768441b6dff5d334fb71bf0a439da3e425e253"
+    },
+    "fixtures/alternate-exit-probe-v1.cjs": {
+      "bytes": 5662,
+      "sha256": "203b12471b9203034eb2cc82cbfdfd99cc6cf19844ecb518ab11930edfffc92e"
+    },
+    "fixtures/alternate-exit-probe-v2.cjs": {
+      "bytes": 5690,
+      "sha256": "031266d61b1d11f57933051377ff63884728b8279cd252b9e46e703f9bf655d9"
+    },
+    "fixtures/exit-probe-v1.cjs": {
+      "bytes": 12905,
+      "sha256": "caed0bf41d87cb8447158bd2289ce3d429482bf36255025984b709882c5e2490"
+    },
+    "profile-exit-projection.json": {
+      "bytes": 16817,
+      "sha256": "a69062266f4bc797c1097126fbd57501a3a5e14229db1827a87f41f26e2c7d01"
+    },
+    "read_source.py": {
+      "bytes": 1029,
+      "sha256": "929dee48bb539e44109831f3bbf9ef184f87c0230b588c5435ffa21eaf9c2fcb"
+    },
+    "runs/alternate-v1.json": {
+      "bytes": 727,
+      "sha256": "25359099ec71a04d65afdb6d4123b1d0c239fc4f07c99cd19b726dc466be27dc"
+    },
+    "runs/alternate-v1.stderr": {
+      "bytes": 396,
+      "sha256": "beec1a939a0d90deb15643d8a32d21f415b63420815a0b6e3a6c73dcce747787"
+    },
+    "runs/alternate-v1.stdout": {
+      "bytes": 198,
+      "sha256": "8f0c1c9b0eb4315c8b43eacf9e1fcab911e0f4942f2678bc84c7112e9d91565c"
+    },
+    "runs/alternate-v2.json": {
+      "bytes": 727,
+      "sha256": "3887ba640c28515a988885b20ba16070079c0f0bb5d91fe02a54f079f83146e5"
+    },
+    "runs/alternate-v2.stderr": {
+      "bytes": 94,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    },
+    "runs/alternate-v2.stdout": {
+      "bytes": 2748,
+      "sha256": "79c7dbcae8635859925a79d4db0d281a9db64a46b3b8e3b62df745a6e176739d"
+    },
+    "runs/run-v1.json": {
+      "bytes": 707,
+      "sha256": "c7049165cb699ba4399981e46c22fbd4f28ec2613371c352ca93dcbbd42f989f"
+    },
+    "runs/run-v1.stderr": {
+      "bytes": 94,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    },
+    "runs/run-v1.stdout": {
+      "bytes": 7704,
+      "sha256": "390b61089eb76b367460c929ee8ff664c6e9eaaf3f9a42b94973183cb9d513d6"
+    },
+    "settings-exit-projection.json": {
+      "bytes": 14092,
+      "sha256": "9677a464ba0ef302f52e1f8a86715b7474963b38b13d94e5dfc6b8a17c9480f6"
+    }
+  },
+  "boundary": "No edits to frozen artifacts after this point. Subsequent review/corrections require a separate addendum. Parent owns review/changelog/commit/push."
+}

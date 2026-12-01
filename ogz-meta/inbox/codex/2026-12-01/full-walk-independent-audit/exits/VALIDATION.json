@@ -1,0 +1,57 @@
+{
+  "captured_utc": "2026-12-01T03:16:20.855436+00:00",
+  "type": "read-only artifact/source metadata validation, not behavior execution",
+  "runs": [
+    {
+      "run": "run-v1",
+      "recorded_exit_code": 0,
+      "fixture_hash_matches": true,
+      "stdout_hash_matches": true,
+      "stderr_hash_matches": true
+    },
+    {
+      "run": "alternate-v1",
+      "recorded_exit_code": 1,
+      "fixture_hash_matches": true,
+      "stdout_hash_matches": true,
+      "stderr_hash_matches": true
+    },
+    {
+      "run": "alternate-v2",
+      "recorded_exit_code": 0,
+      "fixture_hash_matches": true,
+      "stdout_hash_matches": true,
+      "stderr_hash_matches": true
+    }
+  ],
+  "unchanged_baseline_source_count": 657,
+  "source_hash_changes": [],
+  "isolated_imports_match_current_source": true,
+  "read_records_per_file_have_single_source_hash": true,
+  "report_lines": 252,
+  "report_words": 7349,
+  "finding_ids": [
+    "EX01",
+    "EX02",
+    "EX03",
+    "EX04",
+    "EX05",
+    "EX06",
+    "EX07",
+    "EX08",
+    "EX09"
+  ],
+  "dormant_ids": [
+    "D01",
+    "D02",
+    "D03",
+    "D04"
+  ],
+  "alignment_document_full_reads": 29,
+  "archive_member_full_reads": 54,
+  "archive_member_postponed": 3,
+  "source_full_reads": 19,
+  "source_files_with_ranges": 56,
+  "no_peer_findings_read_before_freeze": true,
+  "runtime_activation": "none"
+}
