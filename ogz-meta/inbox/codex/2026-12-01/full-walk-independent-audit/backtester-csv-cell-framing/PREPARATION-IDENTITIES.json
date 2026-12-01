@@ -1,0 +1,236 @@
+{
+  "preparedAtUtc": "2026-12-01T22:47:13.351112+00:00",
+  "branch": "codex/archive-legacy-env",
+  "head": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+  "targetTrackedStatus": "",
+  "operatingContinuity": [
+    {
+      "path": "AGENTS.md",
+      "lines": 233,
+      "sha256": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e",
+      "requiredReadRanges": [
+        [
+          1,
+          233
+        ]
+      ],
+      "actualSha256": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e",
+      "actualLines": 233,
+      "matches": true
+    },
+    {
+      "path": "ogz-meta/AGENTS.md",
+      "lines": 529,
+      "sha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+      "requiredReadRanges": [
+        [
+          1,
+          529
+        ]
+      ],
+      "actualSha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+      "actualLines": 529,
+      "matches": true
+    },
+    {
+      "path": "ogz-meta/Alignment/README.md",
+      "lines": 175,
+      "sha256": "191391b82c7c5711cef7a2e443c64fc4e54b13258b4a7c736af2f82126cb7d15",
+      "requiredReadRanges": [
+        [
+          1,
+          175
+        ]
+      ],
+      "actualSha256": "191391b82c7c5711cef7a2e443c64fc4e54b13258b4a7c736af2f82126cb7d15",
+      "actualLines": 175,
+      "matches": true
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-DOCTRINE-FABLE-LANE.md",
+      "lines": 81,
+      "sha256": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209",
+      "requiredReadRanges": [
+        [
+          1,
+          81
+        ]
+      ],
+      "actualSha256": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209",
+      "actualLines": 81,
+      "matches": true
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-RULINGS.md",
+      "lines": 49,
+      "sha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2",
+      "requiredReadRanges": [
+        [
+          1,
+          49
+        ]
+      ],
+      "actualSha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2",
+      "actualLines": 49,
+      "matches": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/README.md",
+      "lines": 287,
+      "sha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a",
+      "requiredReadRanges": [
+        [
+          1,
+          287
+        ]
+      ],
+      "actualSha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a",
+      "actualLines": 287,
+      "matches": true
+    },
+    {
+      "path": "mercury.ignore",
+      "lines": 53,
+      "sha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840",
+      "requiredReadRanges": [
+        [
+          1,
+          53
+        ]
+      ],
+      "actualSha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840",
+      "actualLines": 53,
+      "matches": true
+    },
+    {
+      "path": "ogz-meta/ROUTING.md",
+      "lines": 24,
+      "sha256": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647",
+      "requiredReadRanges": [
+        [
+          1,
+          24
+        ]
+      ],
+      "actualSha256": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647",
+      "actualLines": 24,
+      "matches": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/ALIGNMENT-DISPATCH.md",
+      "lines": 57,
+      "sha256": "f9e19b4fa2fea84547ae963f8303faa5de7466981557cc1c0f6725a3500a4c02",
+      "requiredReadRanges": [
+        [
+          1,
+          57
+        ]
+      ],
+      "actualSha256": "f9e19b4fa2fea84547ae963f8303faa5de7466981557cc1c0f6725a3500a4c02",
+      "actualLines": 57,
+      "matches": true
+    },
+    {
+      "path": "ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md",
+      "lines": 266,
+      "sha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+      "requiredReadRanges": [
+        [
+          1,
+          168
+        ],
+        [
+          234,
+          252
+        ]
+      ],
+      "actualSha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+      "actualLines": 266,
+      "matches": true
+    }
+  ],
+  "readingContinuity": "Unchanged parent-accepted complete/ranged operating reads reused. Page was fully read 1-806 in preceding current-source lane and is unchanged; listed ranges were reread in this continuation.",
+  "sources": [
+    {
+      "path": "public/command-center.html",
+      "sha256": "f04a5c2a895fc07b4861bc0d179782443c7dfcea477958eecf8d90bc8a8f5021",
+      "bytes": 48345,
+      "lines": 806,
+      "readRangesThisContinuation": [
+        [
+          187,
+          225
+        ],
+        [
+          732,
+          796
+        ]
+      ]
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "bytes": 34825,
+      "lines": 806,
+      "readRangesThisContinuation": [
+        [
+          421,
+          565
+        ]
+      ]
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "sha256": "df9016ea62a5faf74907867007bdba9022f0ee013efb2c6f1c7a611e9f7e0579",
+      "bytes": 61015,
+      "lines": 1347,
+      "readRangesThisContinuation": [
+        [
+          1035,
+          1085
+        ]
+      ]
+    },
+    {
+      "path": "pinescript/SmartMoneySweep-v4.pine",
+      "sha256": "e6ba157b99e39e2701098bee227bc9396fbb0058f54f6066c9fc9909593a4a90",
+      "bytes": 35030,
+      "lines": 707,
+      "readRangesThisContinuation": [
+        [
+          626,
+          690
+        ]
+      ]
+    }
+  ],
+  "genuineSyntheticControls": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/nonzero-01/artifacts/results/runs/1796162663036-17-matrix-1796162660667-segv-56d3cd09-f52a-4f55-a78d-a1343d6d88ea/trades.csv",
+      "sha256": "1e74ac88a3fbb92625315d9a0c5a49aadd7d9016010e4a6be18c26d65b11bde6",
+      "bytes": 3815,
+      "provenance": "Exact preserved CSV from earlier actual synthetic native Matrix replay, not new runtime execution."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/nonzero-01/artifacts/results/matrix-native-streams-ec4e92dfacfa-RSI-conf-2026-12-01-1796162663263.csv",
+      "sha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37",
+      "bytes": 594,
+      "provenance": "Exact preserved CSV from earlier actual synthetic native Matrix replay, not new runtime execution."
+    }
+  ],
+  "priorFreezesVerified": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-money-contract/FREEZE.json",
+      "sha256": "689176be1456e12feb56d859b5b684931aafa14e2a3fcd6303e250b547c1139e",
+      "verifiedArtifactCount": 6
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-money-contract/behavior/FREEZE.json",
+      "sha256": "6ecb798b716aaea7f4556eabdfcf6d601cec4c467887cee87d8b864d7d5d509d",
+      "verifiedArtifactCount": 14
+    }
+  ],
+  "searchLimits": "Tracked current Pine labels and bounded tools/core/scripts JS plus public HTML MT4/export search. One public/index.html marketing line was exposed as a search match only; no claim of an exhaustive external MT4 producer search.",
+  "authoringStatus": "No production source edit or helper execution; exact compatibility choices await parent verification.",
+  "proposalSha256": "ee2bb0c133e5d052cdd2a1db0be754762b2374445ca2eb472bf75def82c243b4"
+}

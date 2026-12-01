@@ -1,0 +1,164 @@
+{
+  "atUtc": "2026-12-01T23:20:51.730377+00:00",
+  "reviewBase": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+  "reviewTree": "1d6d220d404d4f59159f739335d80b1615c09651",
+  "sourceSha256": "ebe1634ed6905d02d23a383df017b0bf3cbeb01c4fdcd37e45e281d266a5ef58",
+  "sourceMatchesReviewedWorkingAndStaged": true,
+  "freezesVerified": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-cell-framing/AUTHOR-FREEZE.json",
+      "sha256": "e7cee343620cdf7630eef06a7df564a320aa2ee5b018ba5765b15419a2b63de7",
+      "verifiedArtifacts": 35
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-cell-framing/review/independent-b/baseline/FREEZE.json",
+      "sha256": "7bfaf5e744fda4a7dc490eb9f984cf48d12795220f7c8f64ca0e01b02c9dd7dc",
+      "verifiedArtifacts": 12
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-cell-framing/review/independent-b/candidate/FREEZE.json",
+      "sha256": "7c89a7637968997ecd3299ea039d13db033b667f6b6b6c92aa70903927e72f5d",
+      "verifiedArtifacts": 9
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-cell-framing/review/independent-b/evidence/FREEZE.json",
+      "sha256": "4263e17fd994a6133edc54ebc91d576b3ade29a07d50c2e21f5beb39f1276327",
+      "verifiedArtifacts": 7
+    }
+  ],
+  "stdoutMatchesObservationBytesExactly": true,
+  "nativeMatrixCompleteObjectEquality": {
+    "native-control": {
+      "completeDataEqualBeforeAfterReopen": true,
+      "dataSha256": "af59c18c17a1c02b337652535873ade2e209e753d6de21be3255e4360f17acf3"
+    },
+    "matrix-control": {
+      "completeDataEqualBeforeAfterReopen": true,
+      "dataSha256": "3ee012710717b56d1426d7c0bf47464745c204470debd48cfb2e0bc2fdd1f87d"
+    }
+  },
+  "malformedCasesWithVisibleErrorAndNoSave": [
+    "empty-file",
+    "unterminated-quote",
+    "quote-inside-unquoted",
+    "content-after-closing-quote",
+    "space-before-opening-quote",
+    "space-after-closing-quote",
+    "too-many-cells",
+    "too-few-cells",
+    "duplicate-header",
+    "empty-header",
+    "ambiguous-header",
+    "apostrophes-do-not-frame-delimiters"
+  ],
+  "priorStoredBytesPreserved": true,
+  "executionCount": 1,
+  "actualLauncherExit": 0,
+  "actualChildExit": 0,
+  "parentOrReviewerReruns": 0,
+  "sourceChecks": [
+    {
+      "path": "config/internals.json",
+      "sha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "matchesInheritedSource": true
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae",
+      "matchesInheritedSource": true
+    },
+    {
+      "path": "core/ExitContractManager.js",
+      "sha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+      "matchesInheritedSource": true
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "522df41fd0ec9aef33b551ffce097dd764251edb51ada42fb41c14ec6418be91",
+      "matchesInheritedSource": true
+    },
+    {
+      "path": "core/StateManager.js",
+      "sha256": "94d1c878d1f1dc1e72f4474b344428faf405ac130aa88bb2022818b485a1fd28",
+      "matchesInheritedSource": true
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+      "matchesInheritedSource": true
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "sha256": "80b2458a86a02685ff6206b981fde1cf5576699fbed3fd4d15ff75ae2488f5e7",
+      "matchesInheritedSource": true
+    },
+    {
+      "path": "core/dto/DecisionLedgerSchema.js",
+      "sha256": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+      "matchesInheritedSource": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "9b6c17b32d32b958b1832704fb96788e471d9f8e1aa9ddb60493fc51048f50eb",
+      "matchesInheritedSource": true
+    },
+    {
+      "path": "modules/DonchianBreakout.js",
+      "sha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+      "matchesInheritedSource": true
+    },
+    {
+      "path": "modules/EMATrendRetest.js",
+      "sha256": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3",
+      "matchesInheritedSource": true
+    },
+    {
+      "path": "modules/PropSafeEMAPullback.js",
+      "sha256": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1",
+      "matchesInheritedSource": true
+    },
+    {
+      "path": "modules/RSI2MeanReversion.js",
+      "sha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+      "matchesInheritedSource": true
+    },
+    {
+      "path": "modules/TimeSeriesMomentum.js",
+      "sha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+      "matchesInheritedSource": true
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "matchesInheritedSource": true
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "sha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "matchesInheritedSource": true
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "sha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "matchesInheritedSource": true
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "sha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "matchesInheritedSource": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "sha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+      "matchesInheritedSource": true
+    }
+  ],
+  "inheritedChangelogTailSha256": "2f7c94972bcff87dc0233b36f99eb3b971e11522e5f16d7d97ef906322bebf99",
+  "stagedChangelogEqualsNewEntryPlusHead": true,
+  "runtimeActions": [],
+  "limitations": [
+    "Synthetic synchronous browser I/O, no actual browser acceptance",
+    "Generic money/date/header-case semantics remain open",
+    "Reviewer evidence phase frozen after independent source review; author hash traversal correction preserved"
+  ]
+}

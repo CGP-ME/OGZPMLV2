@@ -1,0 +1,87 @@
+{
+  "frozenAtUtc": "2026-12-01T22:55:03.244792+00:00",
+  "phase": "Independent source-only existing CSV cell/row baseline before author packets or candidate delta",
+  "sourceCommit": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+  "sourceHtmlSha256": "f04a5c2a895fc07b4861bc0d179782443c7dfcea477958eecf8d90bc8a8f5021",
+  "artifactCount": 12,
+  "artifacts": [
+    {
+      "path": "ALIGNMENT-CONTINUITY.json",
+      "sha256": "27361b4ae83bdff2d13fde7ee5f9fa8cfe265861d301e50a86b4c4970ffaf42c",
+      "bytes": 5908,
+      "lines": 165
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "57d0c3303ea98333edcbfb6a70b90bc0cb9eb364f66dd5180e1d8651a8871ea1",
+      "bytes": 1644,
+      "lines": 18
+    },
+    {
+      "path": "SEARCH-RECEIPTS.json",
+      "sha256": "eed6b0bf8eb1a787962690c129740d29fa6cfc91f81ee790e7301e9f0cf52a66",
+      "bytes": 15738,
+      "lines": 124
+    },
+    {
+      "path": "SOURCE-CONCLUSION.md",
+      "sha256": "c92e0660519ca6d2f35f0d0c9c60c6b7d8561a27883903f3975d6f350523c286",
+      "bytes": 9923,
+      "lines": 43
+    },
+    {
+      "path": "SOURCE-EXAMPLES.md",
+      "sha256": "5866a6eaa02a714492649c264710007b86d1cfdf48d87e906b6561410fcca31e",
+      "bytes": 3428,
+      "lines": 52
+    },
+    {
+      "path": "SOURCE-IDENTITIES.json",
+      "sha256": "df620f4d0f9818ae1650dec10650b7147f8cb3de4768748ba7f23e24cfdfa32e",
+      "bytes": 1421,
+      "lines": 42
+    },
+    {
+      "path": "SOURCE-READ-MANIFEST.json",
+      "sha256": "60016c36f964008fe273d0826ae9f33bfc63a408f883411c7dcb7a72d53d14cc",
+      "bytes": 4834,
+      "lines": 138
+    },
+    {
+      "path": "source/core/BacktestRecorder.js",
+      "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "bytes": 34825,
+      "lines": 806
+    },
+    {
+      "path": "source/core/BacktestRunner.js",
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "bytes": 45234,
+      "lines": 830
+    },
+    {
+      "path": "source/pinescript/SmartMoneySweep-v4.pine",
+      "sha256": "e6ba157b99e39e2701098bee227bc9396fbb0058f54f6066c9fc9909593a4a90",
+      "bytes": 35030,
+      "lines": 707
+    },
+    {
+      "path": "source/public/command-center.html",
+      "sha256": "f04a5c2a895fc07b4861bc0d179782443c7dfcea477958eecf8d90bc8a8f5021",
+      "bytes": 48345,
+      "lines": 806
+    },
+    {
+      "path": "source/tools/matrix-sweep.js",
+      "sha256": "df9016ea62a5faf74907867007bdba9022f0ee013efb2c6f1c7a611e9f7e0579",
+      "bytes": 61015,
+      "lines": 1347
+    }
+  ],
+  "authorPacketsRead": false,
+  "laterCandidateReadOrApproved": false,
+  "targetExecutionOrImports": false,
+  "productionOrGitMutations": false,
+  "examples": "Unexecuted source-reasoned text only",
+  "immutable": true
+}

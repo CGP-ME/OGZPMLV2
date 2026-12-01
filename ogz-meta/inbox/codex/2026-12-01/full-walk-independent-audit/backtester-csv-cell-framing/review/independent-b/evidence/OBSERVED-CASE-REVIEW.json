@@ -1,0 +1,4133 @@
+{
+  "readAtUtc": "2026-12-01T23:15:20.046450+00:00",
+  "method": "All raw stdout bytes and complete observations decoded; every case inspected with full-object comparisons of imported, stored and reopened data. Repeated HTML strings compared in full; no graphical browser or target execution.",
+  "rawFileSha256": "57bcebdbe44ab8ba28cabdce5f7dd1c261cab9d0ef9581109cd273a7c1bd331e",
+  "caseCount": 37,
+  "nonFiniteDiagnosticMarkers": [],
+  "cases": [
+    {
+      "index": 0,
+      "name": "ordinary-csv",
+      "rawObservationCanonicalSha256": "05dc3692f40aa8e296693c0bbabf930ff41448144cd424a4d8ec54f19b2043a0",
+      "inputSha256": "2166470f62fd24fb00afe9777bb2c38cbbd37c3628fe53c072d0e0bc127936af",
+      "inputHashMatches": true,
+      "versions": {
+        "before": {
+          "format": "generic",
+          "parsedRowCount": 2,
+          "parsedSha256": "a551c7b2d01a9c20993cf948964a5a1adedd9fd6267c3f2e52567080f3ed6c35",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10020,
+            "netPnL": 20,
+            "netPnLPct": 0.2,
+            "totalTrades": 2,
+            "winners": 1,
+            "losers": 1,
+            "winRate": 50,
+            "profitFactor": 5,
+            "avgWin": 25,
+            "avgLoss": -5,
+            "maxDrawdownPct": 0.04987531172069825,
+            "losingStreak": 1,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "d3c5aa57e2c9f18ed707217354c2cb69b91ccb262fdb31a5e9efbc0b047dbe45",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 117,
+              "sha256": "5d1210ae5a1e4ec95e0283e566a7452f6c0af0d15fa13ad620fd346b4844a6bd"
+            },
+            {
+              "key": "run:1796166110548",
+              "bytes": 906,
+              "sha256": "c7908d9654b4728c5f75307540ceb86c5d5e6ffcf1b32ef85181ba37fdc5421e"
+            }
+          ],
+          "fileReaderInputMatches": true
+        },
+        "candidate": {
+          "format": "generic",
+          "parsedRowCount": 2,
+          "parsedSha256": "a551c7b2d01a9c20993cf948964a5a1adedd9fd6267c3f2e52567080f3ed6c35",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10020,
+            "netPnL": 20,
+            "netPnLPct": 0.2,
+            "totalTrades": 2,
+            "winners": 1,
+            "losers": 1,
+            "winRate": 50,
+            "profitFactor": 5,
+            "avgWin": 25,
+            "avgLoss": -5,
+            "maxDrawdownPct": 0.04987531172069825,
+            "losingStreak": 1,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "d3c5aa57e2c9f18ed707217354c2cb69b91ccb262fdb31a5e9efbc0b047dbe45",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 117,
+              "sha256": "f7ffcbb6f246b187b1b3555351a0b5b51997d111ae5cc5a5971fe45c488636fb"
+            },
+            {
+              "key": "run:1796166110581",
+              "bytes": 906,
+              "sha256": "c7908d9654b4728c5f75307540ceb86c5d5e6ffcf1b32ef85181ba37fdc5421e"
+            }
+          ],
+          "fileReaderInputMatches": true
+        }
+      },
+      "fullImportedDataBeforeAfterEqual": true,
+      "fullParsedBeforeAfterEqual": true,
+      "fullRenderedDataViewsBeforeAfterEqual": true
+    },
+    {
+      "index": 1,
+      "name": "ordinary-tsv",
+      "rawObservationCanonicalSha256": "9b645e139adcdb65c0cdacf5a85def9ee21995099c4a47e720676cb0ec5c3761",
+      "inputSha256": "adce7e91db9f671b4a5793af7cb208b56cf3898f83ca9a3e32380446d8bcfcc2",
+      "inputHashMatches": true,
+      "versions": {
+        "before": {
+          "format": "generic",
+          "parsedRowCount": 2,
+          "parsedSha256": "0c173f740076655a5af149c67ccd3649c1f411dc5496ab25c86af93f50f187e8",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10020,
+            "netPnL": 20,
+            "netPnLPct": 0.2,
+            "totalTrades": 2,
+            "winners": 1,
+            "losers": 1,
+            "winRate": 50,
+            "profitFactor": 5,
+            "avgWin": 25,
+            "avgLoss": -5,
+            "maxDrawdownPct": 0.04987531172069825,
+            "losingStreak": 1,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "63d93fd576e147715b9cf00418742c3769d2071e7b423fc9c809b94f3e5eb2ee",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 117,
+              "sha256": "c713c05fd1bae5e057e11f9fb9c0f55a503f041f3291266d11f86f9d45225517"
+            },
+            {
+              "key": "run:1796166110591",
+              "bytes": 898,
+              "sha256": "1486280fc2ddfe732fb4f37cad454a39a852a9b29e7e0bceded699ce58ac5089"
+            }
+          ],
+          "fileReaderInputMatches": true
+        },
+        "candidate": {
+          "format": "generic",
+          "parsedRowCount": 2,
+          "parsedSha256": "0c173f740076655a5af149c67ccd3649c1f411dc5496ab25c86af93f50f187e8",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10020,
+            "netPnL": 20,
+            "netPnLPct": 0.2,
+            "totalTrades": 2,
+            "winners": 1,
+            "losers": 1,
+            "winRate": 50,
+            "profitFactor": 5,
+            "avgWin": 25,
+            "avgLoss": -5,
+            "maxDrawdownPct": 0.04987531172069825,
+            "losingStreak": 1,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "63d93fd576e147715b9cf00418742c3769d2071e7b423fc9c809b94f3e5eb2ee",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 117,
+              "sha256": "4e16ce96f676a3092b2ee253297ababc53913d45fe43d5d1dfe2463e0ebcacf8"
+            },
+            {
+              "key": "run:1796166110596",
+              "bytes": 898,
+              "sha256": "1486280fc2ddfe732fb4f37cad454a39a852a9b29e7e0bceded699ce58ac5089"
+            }
+          ],
+          "fileReaderInputMatches": true
+        }
+      },
+      "fullImportedDataBeforeAfterEqual": true,
+      "fullParsedBeforeAfterEqual": true,
+      "fullRenderedDataViewsBeforeAfterEqual": true
+    },
+    {
+      "index": 2,
+      "name": "tsv-data-comma",
+      "rawObservationCanonicalSha256": "3645dc3db39b65ca80b4f85893e3ff221ee0b4cdc63ca9f1551edd99a39392cb",
+      "inputSha256": "4eaf8db15db0a78e656e042317054cb85155f1cb5a79df9b9215825208446909",
+      "inputHashMatches": true,
+      "versions": {
+        "before": {
+          "format": "generic",
+          "parsedRowCount": 1,
+          "parsedSha256": "dea5e338e93b657f0231cc7994803d45dcd1bef9dbda7cd24bc8329a2fc58d18",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10000,
+            "netPnL": 0,
+            "netPnLPct": 0,
+            "totalTrades": 1,
+            "winners": 0,
+            "losers": 1,
+            "winRate": 0,
+            "profitFactor": null,
+            "avgWin": 0,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 1,
+            "winningStreak": 0,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "686bbcec0ff7a8297a9fe6c7760c1f87410624f1f0273fd196c18049ff5c6780",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 119,
+              "sha256": "763f11a783b41869058a4cd8bcb8fac4581697d4b499d3a9309e800e64b5f16d"
+            },
+            {
+              "key": "run:1796166110601",
+              "bytes": 663,
+              "sha256": "d2ad73539220ff5adab037697749f1dc9a999c437f325f076aaa32d64141a989"
+            }
+          ],
+          "fileReaderInputMatches": true
+        },
+        "candidate": {
+          "format": "generic",
+          "parsedRowCount": 1,
+          "parsedSha256": "8ea2c6364bb27717f7211fe0ddef5e894f37c67f99a11249eda046020f3b2670",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10025,
+            "netPnL": 25,
+            "netPnLPct": 0.25,
+            "totalTrades": 1,
+            "winners": 1,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": "unbounded",
+            "avgWin": 25,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "6b648fd560186981686fc6b59d21d6ebbf8c5686eaa2cb56720e82e46714d63c",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 127,
+              "sha256": "9377af2545b50baa72dbaa87ddc4aa2d362422f57f829732990667232cfbdf59"
+            },
+            {
+              "key": "run:1796166110606",
+              "bytes": 680,
+              "sha256": "1628e8e0019e0d5c368c5f0ce0216aa62133d26db67f48c12ca88249824631b5"
+            }
+          ],
+          "fileReaderInputMatches": true
+        }
+      },
+      "fullImportedDataBeforeAfterEqual": false,
+      "fullParsedBeforeAfterEqual": false,
+      "fullRenderedDataViewsBeforeAfterEqual": false
+    },
+    {
+      "index": 3,
+      "name": "csv-data-tab",
+      "rawObservationCanonicalSha256": "5b9ba8b801cd2ac513c5f4b5520d7e98000d940f2a90091957fba9e101462317",
+      "inputSha256": "5e1a6f2e59dd515a7d651520b9cc286ee80877e65e1dec21ff99606c8d3ff6f6",
+      "inputHashMatches": true,
+      "versions": {
+        "before": {
+          "format": "generic",
+          "parsedRowCount": 1,
+          "parsedSha256": "235eb881e705ea2253eabde3ba98c21198abca2e8d044c409fe0fd88bb0b9091",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10025,
+            "netPnL": 25,
+            "netPnLPct": 0.25,
+            "totalTrades": 1,
+            "winners": 1,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": "unbounded",
+            "avgWin": 25,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "6b648fd560186981686fc6b59d21d6ebbf8c5686eaa2cb56720e82e46714d63c",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 127,
+              "sha256": "16512d67100741e6fbaff4c6b6af641a328b2e6aafdc93952a1775844deb480a"
+            },
+            {
+              "key": "run:1796166110609",
+              "bytes": 680,
+              "sha256": "1628e8e0019e0d5c368c5f0ce0216aa62133d26db67f48c12ca88249824631b5"
+            }
+          ],
+          "fileReaderInputMatches": true
+        },
+        "candidate": {
+          "format": "generic",
+          "parsedRowCount": 1,
+          "parsedSha256": "235eb881e705ea2253eabde3ba98c21198abca2e8d044c409fe0fd88bb0b9091",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10025,
+            "netPnL": 25,
+            "netPnLPct": 0.25,
+            "totalTrades": 1,
+            "winners": 1,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": "unbounded",
+            "avgWin": 25,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "6b648fd560186981686fc6b59d21d6ebbf8c5686eaa2cb56720e82e46714d63c",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 127,
+              "sha256": "8469f1df5b68bc8fb9f6436086295cd3d82205ed84abdeda5b380bdff7f87460"
+            },
+            {
+              "key": "run:1796166110614",
+              "bytes": 680,
+              "sha256": "1628e8e0019e0d5c368c5f0ce0216aa62133d26db67f48c12ca88249824631b5"
+            }
+          ],
+          "fileReaderInputMatches": true
+        }
+      },
+      "fullImportedDataBeforeAfterEqual": true,
+      "fullParsedBeforeAfterEqual": true,
+      "fullRenderedDataViewsBeforeAfterEqual": true
+    },
+    {
+      "index": 4,
+      "name": "quoted-crlf-escaped-quotes",
+      "rawObservationCanonicalSha256": "e048988b7a41aa9ea76f0177c5a00491ad7b166ffa0596824724ffbc34c156eb",
+      "inputSha256": "31cdb8ec4bff5262af416e49583346a940339ffdcede96a4ce2608a5053983b2",
+      "inputHashMatches": true,
+      "versions": {
+        "before": {
+          "format": "generic",
+          "parsedRowCount": 2,
+          "parsedSha256": "3678b85825997f71c3377ec9517ab6011ed9bbede3f491b6b9d96f24de1058bf",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10025,
+            "netPnL": 25,
+            "netPnLPct": 0.25,
+            "totalTrades": 2,
+            "winners": 1,
+            "losers": 1,
+            "winRate": 50,
+            "profitFactor": "unbounded",
+            "avgWin": 25,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 1,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "2fdeb56139ecc34ef9ed778a355794b5b30085f6e9344741c7e2237cd4dda105",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 127,
+              "sha256": "bb224fca6c8d820a0afaebd46373e443a7db740e5cf40b8ce06d7a814492a29b"
+            },
+            {
+              "key": "run:1796166110618",
+              "bytes": 888,
+              "sha256": "cc60f77c8de906f76e60763939022850a1114125dd7a33f8264a370dd02b2ef1"
+            }
+          ],
+          "fileReaderInputMatches": true
+        },
+        "candidate": {
+          "format": "generic",
+          "parsedRowCount": 1,
+          "parsedSha256": "b8e7710ba39fb2d694962807fa0b5e4ef78fbeb8d660bd877006d01ce77ad89e",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10025,
+            "netPnL": 25,
+            "netPnLPct": 0.25,
+            "totalTrades": 1,
+            "winners": 1,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": "unbounded",
+            "avgWin": 25,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "6b648fd560186981686fc6b59d21d6ebbf8c5686eaa2cb56720e82e46714d63c",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 127,
+              "sha256": "b7447abe50876c562c71ec3f43c2316f205df65695828e69e659e9c9f89f8893"
+            },
+            {
+              "key": "run:1796166110622",
+              "bytes": 680,
+              "sha256": "1628e8e0019e0d5c368c5f0ce0216aa62133d26db67f48c12ca88249824631b5"
+            }
+          ],
+          "fileReaderInputMatches": true
+        }
+      },
+      "fullImportedDataBeforeAfterEqual": false,
+      "fullParsedBeforeAfterEqual": false,
+      "fullRenderedDataViewsBeforeAfterEqual": false
+    },
+    {
+      "index": 5,
+      "name": "quoted-tsv-lf",
+      "rawObservationCanonicalSha256": "c2407c4c05255d0add99fb59c789ea9ada62361257b0d76e1a1eb2edae0f5790",
+      "inputSha256": "55702e93273ecccb4b38b35e1a9351aacd4b169883d0cd2c55bfe414726dbc0b",
+      "inputHashMatches": true,
+      "versions": {
+        "before": {
+          "format": "generic",
+          "parsedRowCount": 2,
+          "parsedSha256": "096fb2440ed77e42c82a1464658f017bc400a23de17fa6d313bd14028fe862bb",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10000,
+            "netPnL": 0,
+            "netPnLPct": 0,
+            "totalTrades": 2,
+            "winners": 0,
+            "losers": 2,
+            "winRate": 0,
+            "profitFactor": null,
+            "avgWin": 0,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 2,
+            "winningStreak": 0,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "1471bd8802f9d0b084a65584388a9bc81c4a884441d7cd5679ad7b1e92811102",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 119,
+              "sha256": "d70a1e4a84a89174f0c2e14eac88369d79aae82243db74e40e9cf0043d8fcfee"
+            },
+            {
+              "key": "run:1796166110626",
+              "bytes": 872,
+              "sha256": "90fd8785384c35f2fc27227087152d81870fb25f69fbc12164e09c4025b1dc8e"
+            }
+          ],
+          "fileReaderInputMatches": true
+        },
+        "candidate": {
+          "format": "generic",
+          "parsedRowCount": 1,
+          "parsedSha256": "b0facc06ad17a7ffd258a19038ea21797e7993cc0e9023b4bc34315efbcdf7b2",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10025,
+            "netPnL": 25,
+            "netPnLPct": 0.25,
+            "totalTrades": 1,
+            "winners": 1,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": "unbounded",
+            "avgWin": 25,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "6b648fd560186981686fc6b59d21d6ebbf8c5686eaa2cb56720e82e46714d63c",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 127,
+              "sha256": "e3cff8c23df72f59774941b7a20f1ab71f8a2d211b1bf64fe0ed85669a8f0391"
+            },
+            {
+              "key": "run:1796166110632",
+              "bytes": 680,
+              "sha256": "1628e8e0019e0d5c368c5f0ce0216aa62133d26db67f48c12ca88249824631b5"
+            }
+          ],
+          "fileReaderInputMatches": true
+        }
+      },
+      "fullImportedDataBeforeAfterEqual": false,
+      "fullParsedBeforeAfterEqual": false,
+      "fullRenderedDataViewsBeforeAfterEqual": false
+    },
+    {
+      "index": 6,
+      "name": "empty-trailing-cells",
+      "rawObservationCanonicalSha256": "b153a799f6c26518cc145576a52b335c1b68975e04f88729134333feae0ef9fa",
+      "inputSha256": "856616b7620e74910b51dc2f81a0fc21d86eec9e4b79956791b4d64a0df2b2f9",
+      "inputHashMatches": true,
+      "versions": {
+        "before": {
+          "format": "generic",
+          "parsedRowCount": 2,
+          "parsedSha256": "288e67ce779b52cfadfc55cf43990629b7b9992a459d842764b5812bacf15a87",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10020,
+            "netPnL": 20,
+            "netPnLPct": 0.2,
+            "totalTrades": 2,
+            "winners": 1,
+            "losers": 1,
+            "winRate": 50,
+            "profitFactor": 5,
+            "avgWin": 25,
+            "avgLoss": -5,
+            "maxDrawdownPct": 0.04987531172069825,
+            "losingStreak": 1,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "63d93fd576e147715b9cf00418742c3769d2071e7b423fc9c809b94f3e5eb2ee",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 117,
+              "sha256": "ca191d2a331477b605f4f112811f09d21a9cf19ee9503f3c6e3284b5ab8be978"
+            },
+            {
+              "key": "run:1796166110635",
+              "bytes": 898,
+              "sha256": "1486280fc2ddfe732fb4f37cad454a39a852a9b29e7e0bceded699ce58ac5089"
+            }
+          ],
+          "fileReaderInputMatches": true
+        },
+        "candidate": {
+          "format": "generic",
+          "parsedRowCount": 2,
+          "parsedSha256": "288e67ce779b52cfadfc55cf43990629b7b9992a459d842764b5812bacf15a87",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10020,
+            "netPnL": 20,
+            "netPnLPct": 0.2,
+            "totalTrades": 2,
+            "winners": 1,
+            "losers": 1,
+            "winRate": 50,
+            "profitFactor": 5,
+            "avgWin": 25,
+            "avgLoss": -5,
+            "maxDrawdownPct": 0.04987531172069825,
+            "losingStreak": 1,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "63d93fd576e147715b9cf00418742c3769d2071e7b423fc9c809b94f3e5eb2ee",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 117,
+              "sha256": "8e7f39ef8145a43ad7ecfe5c4dd2afb457a8b9de15141224bb1ef95f5b2dcec2"
+            },
+            {
+              "key": "run:1796166110638",
+              "bytes": 898,
+              "sha256": "1486280fc2ddfe732fb4f37cad454a39a852a9b29e7e0bceded699ce58ac5089"
+            }
+          ],
+          "fileReaderInputMatches": true
+        }
+      },
+      "fullImportedDataBeforeAfterEqual": true,
+      "fullParsedBeforeAfterEqual": true,
+      "fullRenderedDataViewsBeforeAfterEqual": true
+    },
+    {
+      "index": 7,
+      "name": "bom-crlf-no-final-newline",
+      "rawObservationCanonicalSha256": "11a09e57aa24c6f2ac64ece5de6eb2e0f7c80febeebfda590ead94a9b9da6c42",
+      "inputSha256": "a4a046ccc6db5f39f57f100aa02b76ddf3a613abd78bfeeeff8d7a4d42c0108b",
+      "inputHashMatches": true,
+      "versions": {
+        "before": {
+          "format": "generic",
+          "parsedRowCount": 1,
+          "parsedSha256": "04cb3c00010244f06ef6c79939464d2b18c79ea17456fdee6a456d7a0559e328",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10025,
+            "netPnL": 25,
+            "netPnLPct": 0.25,
+            "totalTrades": 1,
+            "winners": 1,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": "unbounded",
+            "avgWin": 25,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "6b648fd560186981686fc6b59d21d6ebbf8c5686eaa2cb56720e82e46714d63c",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 127,
+              "sha256": "efd0e8a3afd8b50ef5037ccf6386a01d44bda9ecf158a1334a31df1afbe6a204"
+            },
+            {
+              "key": "run:1796166110641",
+              "bytes": 680,
+              "sha256": "1628e8e0019e0d5c368c5f0ce0216aa62133d26db67f48c12ca88249824631b5"
+            }
+          ],
+          "fileReaderInputMatches": true
+        },
+        "candidate": {
+          "format": "generic",
+          "parsedRowCount": 1,
+          "parsedSha256": "04cb3c00010244f06ef6c79939464d2b18c79ea17456fdee6a456d7a0559e328",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10025,
+            "netPnL": 25,
+            "netPnLPct": 0.25,
+            "totalTrades": 1,
+            "winners": 1,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": "unbounded",
+            "avgWin": 25,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "6b648fd560186981686fc6b59d21d6ebbf8c5686eaa2cb56720e82e46714d63c",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 127,
+              "sha256": "b8a962c1e203b78138cf233786f28c6c1827c1032e989f53a862578ad6a06290"
+            },
+            {
+              "key": "run:1796166110644",
+              "bytes": 680,
+              "sha256": "1628e8e0019e0d5c368c5f0ce0216aa62133d26db67f48c12ca88249824631b5"
+            }
+          ],
+          "fileReaderInputMatches": true
+        }
+      },
+      "fullImportedDataBeforeAfterEqual": true,
+      "fullParsedBeforeAfterEqual": true,
+      "fullRenderedDataViewsBeforeAfterEqual": true
+    },
+    {
+      "index": 8,
+      "name": "lone-cr-records",
+      "rawObservationCanonicalSha256": "14866573e26ad05f736801c9531990318eaddfeb8676550a87ff1efdd613b892",
+      "inputSha256": "458549a659e9ac2b63d997fecd20c207c2a199383f9c1ad49f22f9e7e24e629f",
+      "inputHashMatches": true,
+      "versions": {
+        "before": {
+          "format": "generic",
+          "parsedRowCount": 0,
+          "parsedSha256": "efd8394b9085519e02528344717eab9d59a7e83d1b55045842310b889fa421e6",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": true,
+          "summary": null,
+          "storedWriteCount": 0,
+          "otherStoragePreserved": true,
+          "storedListCount": 0,
+          "storedDataExactlyEqualsImported": null,
+          "reopenedDataExactlyEqualsImported": null,
+          "reopenedWrites": null,
+          "importedHtmlSha256": "32495599320227ed1d29a1788ccc9d0de769be0d1000e84b1f5b5db80b172ae7",
+          "reopenedHtmlExactlyEqualsImported": null,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "block",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            }
+          ],
+          "fileReaderInputMatches": true
+        },
+        "candidate": {
+          "format": "generic",
+          "parsedRowCount": 2,
+          "parsedSha256": "8f5fe6eb97f20df18674ccb47419ed74d0e5cebb0d1d66536c5b3c197afce2b4",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10020,
+            "netPnL": 20,
+            "netPnLPct": 0.2,
+            "totalTrades": 2,
+            "winners": 1,
+            "losers": 1,
+            "winRate": 50,
+            "profitFactor": 5,
+            "avgWin": 25,
+            "avgLoss": -5,
+            "maxDrawdownPct": 0.04987531172069825,
+            "losingStreak": 1,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "63d93fd576e147715b9cf00418742c3769d2071e7b423fc9c809b94f3e5eb2ee",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 117,
+              "sha256": "77c12705b0adfa92653fbd9ca2a8ec189286f7e28558058357443850522efa0f"
+            },
+            {
+              "key": "run:1796166110648",
+              "bytes": 898,
+              "sha256": "1486280fc2ddfe732fb4f37cad454a39a852a9b29e7e0bceded699ce58ac5089"
+            }
+          ],
+          "fileReaderInputMatches": true
+        }
+      },
+      "fullImportedDataBeforeAfterEqual": false,
+      "fullParsedBeforeAfterEqual": false,
+      "fullRenderedDataViewsBeforeAfterEqual": false
+    },
+    {
+      "index": 9,
+      "name": "legacy-apostrophe-trim",
+      "rawObservationCanonicalSha256": "8ad796b192b0b520939385dbe975b3151fbe14536908df848fea859ca1d48053",
+      "inputSha256": "db02ec9a31074e5e9c55485b404f36132b3366a3bf487a58ede737db29a2e93c",
+      "inputHashMatches": true,
+      "versions": {
+        "before": {
+          "format": "generic",
+          "parsedRowCount": 1,
+          "parsedSha256": "aa22781c7894f0a2c36b895c3afc17b9fb264d166441fac2928ef9a37e035d37",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10025,
+            "netPnL": 25,
+            "netPnLPct": 0.25,
+            "totalTrades": 1,
+            "winners": 1,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": "unbounded",
+            "avgWin": 25,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "6be78b2ef0c7d940f0ba77d29059bbd794385aaf2c602f3bd5434e2d843a2743",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 127,
+              "sha256": "08319128869bf29cc0a8daec8811e345221fae03f50d41e0d2e44fd0aaadefdb"
+            },
+            {
+              "key": "run:1796166110651",
+              "bytes": 684,
+              "sha256": "07d4eac2c61d6be6644a974ce7907cf6419d90f41ccbd691d569dc7c3cc3c524"
+            }
+          ],
+          "fileReaderInputMatches": true
+        },
+        "candidate": {
+          "format": "generic",
+          "parsedRowCount": 1,
+          "parsedSha256": "aa22781c7894f0a2c36b895c3afc17b9fb264d166441fac2928ef9a37e035d37",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10025,
+            "netPnL": 25,
+            "netPnLPct": 0.25,
+            "totalTrades": 1,
+            "winners": 1,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": "unbounded",
+            "avgWin": 25,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "6be78b2ef0c7d940f0ba77d29059bbd794385aaf2c602f3bd5434e2d843a2743",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 127,
+              "sha256": "e59435403e1cefc577e5102f6a463da32fcc03d8410854ed68bedcdcbabf89f7"
+            },
+            {
+              "key": "run:1796166110656",
+              "bytes": 684,
+              "sha256": "07d4eac2c61d6be6644a974ce7907cf6419d90f41ccbd691d569dc7c3cc3c524"
+            }
+          ],
+          "fileReaderInputMatches": true
+        }
+      },
+      "fullImportedDataBeforeAfterEqual": true,
+      "fullParsedBeforeAfterEqual": true,
+      "fullRenderedDataViewsBeforeAfterEqual": true
+    },
+    {
+      "index": 10,
+      "name": "legacy-single-edge-apostrophes",
+      "rawObservationCanonicalSha256": "0e821d31e74d9c27e5748cf571260638163062011a63b7a82c1216c7c24cd276",
+      "inputSha256": "c12e63b8f924285512a29d34b4cec25b9347e5825979f77dc153256cacbe61cf",
+      "inputHashMatches": true,
+      "versions": {
+        "before": {
+          "format": "generic",
+          "parsedRowCount": 2,
+          "parsedSha256": "281e1bd817f86917f4027a59c41fdb20db247879a21565e2cb0e706d25b6bb63",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10050,
+            "netPnL": 50,
+            "netPnLPct": 0.5,
+            "totalTrades": 2,
+            "winners": 2,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": "unbounded",
+            "avgWin": 25,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 2,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "df3f78d37ada64e3f4bfe6e6c1a1bb18f10dca7fa4c088c15effc1b3371bafaa",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 127,
+              "sha256": "32a0ee0c9b97b7260768634928ecfff4f888e70d951a1766eae14d2a4e2beb23"
+            },
+            {
+              "key": "run:1796166110659",
+              "bytes": 890,
+              "sha256": "cbdec0f2c7e7fda467398d17d6d912ee5b1e3129676ed59dd40077a510bb961c"
+            }
+          ],
+          "fileReaderInputMatches": true
+        },
+        "candidate": {
+          "format": "generic",
+          "parsedRowCount": 2,
+          "parsedSha256": "281e1bd817f86917f4027a59c41fdb20db247879a21565e2cb0e706d25b6bb63",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10050,
+            "netPnL": 50,
+            "netPnLPct": 0.5,
+            "totalTrades": 2,
+            "winners": 2,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": "unbounded",
+            "avgWin": 25,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 2,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "df3f78d37ada64e3f4bfe6e6c1a1bb18f10dca7fa4c088c15effc1b3371bafaa",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 127,
+              "sha256": "e4766ab376111dc1f2bc4fb3f5c36e60d6da12a8e5d8622b6b79e0fe56c1d1c9"
+            },
+            {
+              "key": "run:1796166110662",
+              "bytes": 890,
+              "sha256": "cbdec0f2c7e7fda467398d17d6d912ee5b1e3129676ed59dd40077a510bb961c"
+            }
+          ],
+          "fileReaderInputMatches": true
+        }
+      },
+      "fullImportedDataBeforeAfterEqual": true,
+      "fullParsedBeforeAfterEqual": true,
+      "fullRenderedDataViewsBeforeAfterEqual": true
+    },
+    {
+      "index": 11,
+      "name": "quoted-whitespace-apostrophes",
+      "rawObservationCanonicalSha256": "74b08bedc955364920f72494eb58e7067e2ada1683faf4fbee5802e2dcf2fb74",
+      "inputSha256": "5d8da35ee1a85e1509d8990464ba7e5c3f56181300ed7172d65da36d0be51402",
+      "inputHashMatches": true,
+      "versions": {
+        "before": {
+          "format": "generic",
+          "parsedRowCount": 1,
+          "parsedSha256": "3e9e6e43f3bbcc7666cddf980dfbb086892159ae028cf2d9988e6a8128c70ca8",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10025,
+            "netPnL": 25,
+            "netPnLPct": 0.25,
+            "totalTrades": 1,
+            "winners": 1,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": "unbounded",
+            "avgWin": 25,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "6b648fd560186981686fc6b59d21d6ebbf8c5686eaa2cb56720e82e46714d63c",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 127,
+              "sha256": "a74f2489cab2b8566cc35d296ba01a3f4446876f3369b1249d76241a580941e5"
+            },
+            {
+              "key": "run:1796166110666",
+              "bytes": 680,
+              "sha256": "1628e8e0019e0d5c368c5f0ce0216aa62133d26db67f48c12ca88249824631b5"
+            }
+          ],
+          "fileReaderInputMatches": true
+        },
+        "candidate": {
+          "format": "generic",
+          "parsedRowCount": 1,
+          "parsedSha256": "3e9e6e43f3bbcc7666cddf980dfbb086892159ae028cf2d9988e6a8128c70ca8",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10025,
+            "netPnL": 25,
+            "netPnLPct": 0.25,
+            "totalTrades": 1,
+            "winners": 1,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": "unbounded",
+            "avgWin": 25,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "6b648fd560186981686fc6b59d21d6ebbf8c5686eaa2cb56720e82e46714d63c",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 127,
+              "sha256": "84c2b01693a6479f1bb0d741ba404efc36c4fa5408501586e44b2ec4edb94de6"
+            },
+            {
+              "key": "run:1796166110669",
+              "bytes": 680,
+              "sha256": "1628e8e0019e0d5c368c5f0ce0216aa62133d26db67f48c12ca88249824631b5"
+            }
+          ],
+          "fileReaderInputMatches": true
+        }
+      },
+      "fullImportedDataBeforeAfterEqual": true,
+      "fullParsedBeforeAfterEqual": true,
+      "fullRenderedDataViewsBeforeAfterEqual": true
+    },
+    {
+      "index": 12,
+      "name": "blank-tsv-generic",
+      "rawObservationCanonicalSha256": "dabfdada02986dc0d9850dbeee9970acb1ac2591254a3941b0b668406d55cba6",
+      "inputSha256": "5d7500e27acb5ccf45d56ac915d1318d3f8bada291d36c64682d4920cce7dd26",
+      "inputHashMatches": true,
+      "versions": {
+        "before": {
+          "format": "generic",
+          "parsedRowCount": 2,
+          "parsedSha256": "61bd96a7c4ca9e56168f0fb23ee30b8400211e3b7a9e25659f62a79f43f467fc",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10020,
+            "netPnL": 20,
+            "netPnLPct": 0.2,
+            "totalTrades": 2,
+            "winners": 1,
+            "losers": 1,
+            "winRate": 50,
+            "profitFactor": 5,
+            "avgWin": 25,
+            "avgLoss": -5,
+            "maxDrawdownPct": 0.04987531172069825,
+            "losingStreak": 1,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "63d93fd576e147715b9cf00418742c3769d2071e7b423fc9c809b94f3e5eb2ee",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 117,
+              "sha256": "fc78b6ab4d2b3895585aad1ca02e30ab5ba303e50466593399c0c621d20cf0cf"
+            },
+            {
+              "key": "run:1796166110673",
+              "bytes": 898,
+              "sha256": "1486280fc2ddfe732fb4f37cad454a39a852a9b29e7e0bceded699ce58ac5089"
+            }
+          ],
+          "fileReaderInputMatches": true
+        },
+        "candidate": {
+          "format": "generic",
+          "parsedRowCount": 2,
+          "parsedSha256": "61bd96a7c4ca9e56168f0fb23ee30b8400211e3b7a9e25659f62a79f43f467fc",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10020,
+            "netPnL": 20,
+            "netPnLPct": 0.2,
+            "totalTrades": 2,
+            "winners": 1,
+            "losers": 1,
+            "winRate": 50,
+            "profitFactor": 5,
+            "avgWin": 25,
+            "avgLoss": -5,
+            "maxDrawdownPct": 0.04987531172069825,
+            "losingStreak": 1,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "63d93fd576e147715b9cf00418742c3769d2071e7b423fc9c809b94f3e5eb2ee",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 117,
+              "sha256": "2bcd7d0916b35dca54b6287a4434f8fe6c24cf9bab962cd6c67db406e2d68d02"
+            },
+            {
+              "key": "run:1796166110677",
+              "bytes": 898,
+              "sha256": "1486280fc2ddfe732fb4f37cad454a39a852a9b29e7e0bceded699ce58ac5089"
+            }
+          ],
+          "fileReaderInputMatches": true
+        }
+      },
+      "fullImportedDataBeforeAfterEqual": true,
+      "fullParsedBeforeAfterEqual": true,
+      "fullRenderedDataViewsBeforeAfterEqual": true
+    },
+    {
+      "index": 13,
+      "name": "explicit-quoted-empty-tsv",
+      "rawObservationCanonicalSha256": "7652eaa85221def16a852eca224e1797b168f77820deae7a983e412dbffe8037",
+      "inputSha256": "457bc043f7d191840a0b7724ccab626d38ad004e811ef23f77088886508dc5ab",
+      "inputHashMatches": true,
+      "versions": {
+        "before": {
+          "format": "generic",
+          "parsedRowCount": 1,
+          "parsedSha256": "0011d192ca5360207b6d934a22d0d329b441add2cde008aa0ccf968b7771aaf5",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10000,
+            "netPnL": 0,
+            "netPnLPct": 0,
+            "totalTrades": 1,
+            "winners": 0,
+            "losers": 1,
+            "winRate": 0,
+            "profitFactor": null,
+            "avgWin": 0,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 1,
+            "winningStreak": 0,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "686bbcec0ff7a8297a9fe6c7760c1f87410624f1f0273fd196c18049ff5c6780",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 119,
+              "sha256": "4c2231b5204bdb7e1bd3a84b385e08f753007a93286b7696b3966cd38b4cc0da"
+            },
+            {
+              "key": "run:1796166110682",
+              "bytes": 663,
+              "sha256": "d2ad73539220ff5adab037697749f1dc9a999c437f325f076aaa32d64141a989"
+            }
+          ],
+          "fileReaderInputMatches": true
+        },
+        "candidate": {
+          "format": "generic",
+          "parsedRowCount": 1,
+          "parsedSha256": "0011d192ca5360207b6d934a22d0d329b441add2cde008aa0ccf968b7771aaf5",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10000,
+            "netPnL": 0,
+            "netPnLPct": 0,
+            "totalTrades": 1,
+            "winners": 0,
+            "losers": 1,
+            "winRate": 0,
+            "profitFactor": null,
+            "avgWin": 0,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 1,
+            "winningStreak": 0,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "686bbcec0ff7a8297a9fe6c7760c1f87410624f1f0273fd196c18049ff5c6780",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 119,
+              "sha256": "ccc557025a3e86e55c6d594e95de2cf754b7de25bf8e46364a72a36140fe40fc"
+            },
+            {
+              "key": "run:1796166110699",
+              "bytes": 663,
+              "sha256": "d2ad73539220ff5adab037697749f1dc9a999c437f325f076aaa32d64141a989"
+            }
+          ],
+          "fileReaderInputMatches": true
+        }
+      },
+      "fullImportedDataBeforeAfterEqual": true,
+      "fullParsedBeforeAfterEqual": true,
+      "fullRenderedDataViewsBeforeAfterEqual": true
+    },
+    {
+      "index": 14,
+      "name": "own-property-headers",
+      "rawObservationCanonicalSha256": "08ad9d9c795311e3ba430fd56a837d1736c3bf753421d95a0d9914ef1f92b0a4",
+      "inputSha256": "e02a0127d3d1607cad92e751c4bfdf7871796676bca23c0f8ba64354a9280bd0",
+      "inputHashMatches": true,
+      "versions": {
+        "before": {
+          "format": "generic",
+          "parsedRowCount": 1,
+          "parsedSha256": "f542697e91cd14fbf539fddddc782bc1056d1b81aad51bff3ec4ab72f154e67e",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10025,
+            "netPnL": 25,
+            "netPnLPct": 0.25,
+            "totalTrades": 1,
+            "winners": 1,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": "unbounded",
+            "avgWin": 25,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "6b648fd560186981686fc6b59d21d6ebbf8c5686eaa2cb56720e82e46714d63c",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 127,
+              "sha256": "0b3bdb6da2931ed9a426d75f23396dbc5788a591a572731a8b68eafee7d188ef"
+            },
+            {
+              "key": "run:1796166110703",
+              "bytes": 680,
+              "sha256": "1628e8e0019e0d5c368c5f0ce0216aa62133d26db67f48c12ca88249824631b5"
+            }
+          ],
+          "fileReaderInputMatches": true
+        },
+        "candidate": {
+          "format": "generic",
+          "parsedRowCount": 1,
+          "parsedSha256": "5170856177e178a43ee620a0abe3621f594854d8a13c24dadea6901699e8761e",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10025,
+            "netPnL": 25,
+            "netPnLPct": 0.25,
+            "totalTrades": 1,
+            "winners": 1,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": "unbounded",
+            "avgWin": 25,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "6b648fd560186981686fc6b59d21d6ebbf8c5686eaa2cb56720e82e46714d63c",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 127,
+              "sha256": "6612ecd16298b18b76550aaeb22e85fee6913974eaeefd83775d9e44b78593ce"
+            },
+            {
+              "key": "run:1796166110706",
+              "bytes": 680,
+              "sha256": "1628e8e0019e0d5c368c5f0ce0216aa62133d26db67f48c12ca88249824631b5"
+            }
+          ],
+          "fileReaderInputMatches": true
+        }
+      },
+      "fullImportedDataBeforeAfterEqual": true,
+      "fullParsedBeforeAfterEqual": false,
+      "fullRenderedDataViewsBeforeAfterEqual": true
+    },
+    {
+      "index": 15,
+      "name": "native-control",
+      "rawObservationCanonicalSha256": "77d3c08a353eb6a0a28991fbe16ed9625a689d0c040145db1f04ca81d684eeef",
+      "inputSha256": "1e74ac88a3fbb92625315d9a0c5a49aadd7d9016010e4a6be18c26d65b11bde6",
+      "inputHashMatches": true,
+      "versions": {
+        "before": {
+          "format": "ogzprime",
+          "parsedRowCount": 4,
+          "parsedSha256": "379db5b0c0f19648a620efa5195bbacaa13c4c31eca32987de5e2af236a97c53",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "RSI",
+            "startDate": "2025-01-06",
+            "endDate": "2025-01-06",
+            "startBalance": 10000,
+            "finalBalance": 10003.712100000002,
+            "netPnL": 3.7121000000005893,
+            "netPnLPct": 0.03712100000000589,
+            "totalTrades": 4,
+            "winners": 4,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": "unbounded",
+            "avgWin": 0.9280250000001473,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 4,
+            "totalFees": 4.5
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "07b50caf28f5995f97233b80f04764f408a5702ba87ff8648b8a61e79c1b7b22",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 143,
+              "sha256": "84323a078ee5c1e25aa2b2f95f763e98b679bc6abb9c7e832abc707cd8397ce5"
+            },
+            {
+              "key": "run:1796166110711",
+              "bytes": 5721,
+              "sha256": "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646"
+            }
+          ],
+          "fileReaderInputMatches": true
+        },
+        "candidate": {
+          "format": "ogzprime",
+          "parsedRowCount": 4,
+          "parsedSha256": "379db5b0c0f19648a620efa5195bbacaa13c4c31eca32987de5e2af236a97c53",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "RSI",
+            "startDate": "2025-01-06",
+            "endDate": "2025-01-06",
+            "startBalance": 10000,
+            "finalBalance": 10003.712100000002,
+            "netPnL": 3.7121000000005893,
+            "netPnLPct": 0.03712100000000589,
+            "totalTrades": 4,
+            "winners": 4,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": "unbounded",
+            "avgWin": 0.9280250000001473,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 4,
+            "totalFees": 4.5
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "07b50caf28f5995f97233b80f04764f408a5702ba87ff8648b8a61e79c1b7b22",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 143,
+              "sha256": "063d4951991ecbab60311ad12491ad2c834b353b0126417b859387f2b8142931"
+            },
+            {
+              "key": "run:1796166110716",
+              "bytes": 5721,
+              "sha256": "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646"
+            }
+          ],
+          "fileReaderInputMatches": true
+        }
+      },
+      "fullImportedDataBeforeAfterEqual": true,
+      "fullParsedBeforeAfterEqual": true,
+      "fullRenderedDataViewsBeforeAfterEqual": true
+    },
+    {
+      "index": 16,
+      "name": "matrix-control",
+      "rawObservationCanonicalSha256": "f2c4da93d434d5969025b35f1ff8cef148b6a9503ee1d6a72de215bf9996bb3c",
+      "inputSha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37",
+      "inputHashMatches": true,
+      "versions": {
+        "before": {
+          "format": "matrix",
+          "parsedRowCount": 1,
+          "parsedSha256": "3abf3d4d6384a16fc97da4603dca29531622c4692701051934d26a84b7a7c222",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "RSI",
+            "startDate": "\u2014",
+            "endDate": "\u2014",
+            "startBalance": 0,
+            "finalBalance": 0,
+            "netPnL": 3.71,
+            "netPnLPct": 0,
+            "totalTrades": 4,
+            "winners": 1,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": null,
+            "avgWin": 0.93,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 0,
+            "totalFees": 0,
+            "configCount": 1,
+            "bestNetPnl": 3.71,
+            "bestStrategy": "RSI",
+            "bestParams": "Config RSI_lockedsl0.8_def_c10 \u00b7 TF N/A \u00b7 Stop setting 10% \u00b7 Locked SL 0.8% \u00b7 Tiers default (N/A / N/A / N/A) \u00b7 conf 10%",
+            "worstNetPnl": 3.71,
+            "avgProfitFactor": null,
+            "profitableConfigs": 1
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "63934a93adc02d23ab6668b8199be1f21e1d62feb462ce90dcd292799bba56f4",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 124,
+              "sha256": "bff4d569369c85f33ba54309bc250c65b74fae5cc6b80fd9e864db0cb8d0bd9d"
+            },
+            {
+              "key": "run:1796166110721",
+              "bytes": 1098,
+              "sha256": "cedbcca11fc8b7e45513f50b6cfcdcd58353bb196f11164e2f2b1b003a72b891"
+            }
+          ],
+          "fileReaderInputMatches": true
+        },
+        "candidate": {
+          "format": "matrix",
+          "parsedRowCount": 1,
+          "parsedSha256": "3abf3d4d6384a16fc97da4603dca29531622c4692701051934d26a84b7a7c222",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "RSI",
+            "startDate": "\u2014",
+            "endDate": "\u2014",
+            "startBalance": 0,
+            "finalBalance": 0,
+            "netPnL": 3.71,
+            "netPnLPct": 0,
+            "totalTrades": 4,
+            "winners": 1,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": null,
+            "avgWin": 0.93,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 0,
+            "totalFees": 0,
+            "configCount": 1,
+            "bestNetPnl": 3.71,
+            "bestStrategy": "RSI",
+            "bestParams": "Config RSI_lockedsl0.8_def_c10 \u00b7 TF N/A \u00b7 Stop setting 10% \u00b7 Locked SL 0.8% \u00b7 Tiers default (N/A / N/A / N/A) \u00b7 conf 10%",
+            "worstNetPnl": 3.71,
+            "avgProfitFactor": null,
+            "profitableConfigs": 1
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "63934a93adc02d23ab6668b8199be1f21e1d62feb462ce90dcd292799bba56f4",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 124,
+              "sha256": "fd13ccb294e96b2135e0f6bced8a6e058c22a0095e1009f7a422a20eadcd4d08"
+            },
+            {
+              "key": "run:1796166110730",
+              "bytes": 1098,
+              "sha256": "cedbcca11fc8b7e45513f50b6cfcdcd58353bb196f11164e2f2b1b003a72b891"
+            }
+          ],
+          "fileReaderInputMatches": true
+        }
+      },
+      "fullImportedDataBeforeAfterEqual": true,
+      "fullParsedBeforeAfterEqual": true,
+      "fullRenderedDataViewsBeforeAfterEqual": true
+    },
+    {
+      "index": 17,
+      "name": "blank-tsv-native",
+      "rawObservationCanonicalSha256": "3fe57207620fe9fcc4deca8a5aa84b71b8564ee4c3e31ecf6b0a46631fbfe289",
+      "inputSha256": "ad3b078e1c0eb57df1f17f3a8bd79116cf792a34142b7be8fbab51369780a413",
+      "inputHashMatches": true,
+      "versions": {
+        "before": {
+          "format": "ogzprime",
+          "parsedRowCount": 4,
+          "parsedSha256": "379db5b0c0f19648a620efa5195bbacaa13c4c31eca32987de5e2af236a97c53",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "RSI",
+            "startDate": "2025-01-06",
+            "endDate": "2025-01-06",
+            "startBalance": 10000,
+            "finalBalance": 10003.712100000002,
+            "netPnL": 3.7121000000005893,
+            "netPnLPct": 0.03712100000000589,
+            "totalTrades": 4,
+            "winners": 4,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": "unbounded",
+            "avgWin": 0.9280250000001473,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 4,
+            "totalFees": 4.5
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "07b50caf28f5995f97233b80f04764f408a5702ba87ff8648b8a61e79c1b7b22",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 143,
+              "sha256": "fe3de21902a27b6206835ed305af9edbcede1cfae01f95b089a299639ed15c3e"
+            },
+            {
+              "key": "run:1796166110735",
+              "bytes": 5721,
+              "sha256": "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646"
+            }
+          ],
+          "fileReaderInputMatches": true
+        },
+        "candidate": {
+          "format": "ogzprime",
+          "parsedRowCount": 4,
+          "parsedSha256": "379db5b0c0f19648a620efa5195bbacaa13c4c31eca32987de5e2af236a97c53",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "RSI",
+            "startDate": "2025-01-06",
+            "endDate": "2025-01-06",
+            "startBalance": 10000,
+            "finalBalance": 10003.712100000002,
+            "netPnL": 3.7121000000005893,
+            "netPnLPct": 0.03712100000000589,
+            "totalTrades": 4,
+            "winners": 4,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": "unbounded",
+            "avgWin": 0.9280250000001473,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 4,
+            "totalFees": 4.5
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "07b50caf28f5995f97233b80f04764f408a5702ba87ff8648b8a61e79c1b7b22",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 143,
+              "sha256": "2a2ec2ca47460877c9b43aa6373416c732972cc1ea8202da804208740da76daf"
+            },
+            {
+              "key": "run:1796166110741",
+              "bytes": 5721,
+              "sha256": "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646"
+            }
+          ],
+          "fileReaderInputMatches": true
+        }
+      },
+      "fullImportedDataBeforeAfterEqual": true,
+      "fullParsedBeforeAfterEqual": true,
+      "fullRenderedDataViewsBeforeAfterEqual": true
+    },
+    {
+      "index": 18,
+      "name": "blank-tsv-matrix",
+      "rawObservationCanonicalSha256": "d84bf1d1697c2ba3a025936549c2e91aa57fb7de686a1815fb00b1b594f5d4d8",
+      "inputSha256": "0923d6d2592c6d7a4a1fbb159b22946c3dd003b5573f22bddb81e36306dc0fd2",
+      "inputHashMatches": true,
+      "versions": {
+        "before": {
+          "format": "matrix",
+          "parsedRowCount": 1,
+          "parsedSha256": "3abf3d4d6384a16fc97da4603dca29531622c4692701051934d26a84b7a7c222",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "RSI",
+            "startDate": "\u2014",
+            "endDate": "\u2014",
+            "startBalance": 0,
+            "finalBalance": 0,
+            "netPnL": 3.71,
+            "netPnLPct": 0,
+            "totalTrades": 4,
+            "winners": 1,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": null,
+            "avgWin": 0.93,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 0,
+            "totalFees": 0,
+            "configCount": 1,
+            "bestNetPnl": 3.71,
+            "bestStrategy": "RSI",
+            "bestParams": "Config RSI_lockedsl0.8_def_c10 \u00b7 TF N/A \u00b7 Stop setting 10% \u00b7 Locked SL 0.8% \u00b7 Tiers default (N/A / N/A / N/A) \u00b7 conf 10%",
+            "worstNetPnl": 3.71,
+            "avgProfitFactor": null,
+            "profitableConfigs": 1
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "63934a93adc02d23ab6668b8199be1f21e1d62feb462ce90dcd292799bba56f4",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 124,
+              "sha256": "0a9564bac712bc050abbed433d66fb18a3f4cfa461bc1061202df23464bb8560"
+            },
+            {
+              "key": "run:1796166110746",
+              "bytes": 1098,
+              "sha256": "cedbcca11fc8b7e45513f50b6cfcdcd58353bb196f11164e2f2b1b003a72b891"
+            }
+          ],
+          "fileReaderInputMatches": true
+        },
+        "candidate": {
+          "format": "matrix",
+          "parsedRowCount": 1,
+          "parsedSha256": "3abf3d4d6384a16fc97da4603dca29531622c4692701051934d26a84b7a7c222",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "RSI",
+            "startDate": "\u2014",
+            "endDate": "\u2014",
+            "startBalance": 0,
+            "finalBalance": 0,
+            "netPnL": 3.71,
+            "netPnLPct": 0,
+            "totalTrades": 4,
+            "winners": 1,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": null,
+            "avgWin": 0.93,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 0,
+            "totalFees": 0,
+            "configCount": 1,
+            "bestNetPnl": 3.71,
+            "bestStrategy": "RSI",
+            "bestParams": "Config RSI_lockedsl0.8_def_c10 \u00b7 TF N/A \u00b7 Stop setting 10% \u00b7 Locked SL 0.8% \u00b7 Tiers default (N/A / N/A / N/A) \u00b7 conf 10%",
+            "worstNetPnl": 3.71,
+            "avgProfitFactor": null,
+            "profitableConfigs": 1
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "63934a93adc02d23ab6668b8199be1f21e1d62feb462ce90dcd292799bba56f4",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 124,
+              "sha256": "ba2931dc611b48023c7296acc7a9d4d87ac3ab9e4a00242a500305cb2ab35597"
+            },
+            {
+              "key": "run:1796166110749",
+              "bytes": 1098,
+              "sha256": "cedbcca11fc8b7e45513f50b6cfcdcd58353bb196f11164e2f2b1b003a72b891"
+            }
+          ],
+          "fileReaderInputMatches": true
+        }
+      },
+      "fullImportedDataBeforeAfterEqual": true,
+      "fullParsedBeforeAfterEqual": true,
+      "fullRenderedDataViewsBeforeAfterEqual": true
+    },
+    {
+      "index": 19,
+      "name": "tradingview-shape",
+      "rawObservationCanonicalSha256": "32ced6e24cba174460279341e2fa14aca7ff4d89093da9d2d77f8700f4469e7c",
+      "inputSha256": "a7f6ecd8db46d7043d13b089ca9a90ef9942473cef202afbb0e06509bb541ac2",
+      "inputHashMatches": true,
+      "versions": {
+        "before": {
+          "format": "tradingview",
+          "parsedRowCount": 2,
+          "parsedSha256": "6041d9918149af1b597b67e149bdc436dd8a5fbd5f5a75b85d423a62a74bcbef",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "TradingView Signal",
+            "startDate": "2024-01-01",
+            "endDate": "2024-01-01",
+            "startBalance": 10000,
+            "finalBalance": 10010,
+            "netPnL": 10,
+            "netPnLPct": 0.1,
+            "totalTrades": 1,
+            "winners": 1,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": "unbounded",
+            "avgWin": 10,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "f28591d24d8c08faae1541c1575f7a60780e8dc985da28919a5bc19410c3b573",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 129,
+              "sha256": "60b9d2400563f59a5d28c93b269026487ff7b3736baeb98c7375283f985bd2fa"
+            },
+            {
+              "key": "run:1796166110753",
+              "bytes": 761,
+              "sha256": "b762ba69875336d0ab8f03370bfa857d703500d4769968a62446c897d081da92"
+            }
+          ],
+          "fileReaderInputMatches": true
+        },
+        "candidate": {
+          "format": "tradingview",
+          "parsedRowCount": 2,
+          "parsedSha256": "6041d9918149af1b597b67e149bdc436dd8a5fbd5f5a75b85d423a62a74bcbef",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "TradingView Signal",
+            "startDate": "2024-01-01",
+            "endDate": "2024-01-01",
+            "startBalance": 10000,
+            "finalBalance": 10010,
+            "netPnL": 10,
+            "netPnLPct": 0.1,
+            "totalTrades": 1,
+            "winners": 1,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": "unbounded",
+            "avgWin": 10,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "f28591d24d8c08faae1541c1575f7a60780e8dc985da28919a5bc19410c3b573",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 129,
+              "sha256": "fea895aa18b0e16142e2bad2eb89c589ca641601abef6db8294b6a71ae49bf43"
+            },
+            {
+              "key": "run:1796166110756",
+              "bytes": 761,
+              "sha256": "b762ba69875336d0ab8f03370bfa857d703500d4769968a62446c897d081da92"
+            }
+          ],
+          "fileReaderInputMatches": true
+        }
+      },
+      "fullImportedDataBeforeAfterEqual": true,
+      "fullParsedBeforeAfterEqual": true,
+      "fullRenderedDataViewsBeforeAfterEqual": true
+    },
+    {
+      "index": 20,
+      "name": "mt4-detection-shape",
+      "rawObservationCanonicalSha256": "b047f444ef5cc69ff25aa8319dd4e2ba26f45e7d45fccf9d46d96d048c1ddbf2",
+      "inputSha256": "ca89b1236753cedc8cc0d79bd576a3557189ecd4192ca3492c883dda612cb717",
+      "inputHashMatches": true,
+      "versions": {
+        "before": {
+          "format": "mt4",
+          "parsedRowCount": 2,
+          "parsedSha256": "4f9355d4829b9fc37cad3262becdb85b4d91f92adc48c282b0e6a24023b7bb82",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10020,
+            "netPnL": 20,
+            "netPnLPct": 0.2,
+            "totalTrades": 2,
+            "winners": 1,
+            "losers": 1,
+            "winRate": 50,
+            "profitFactor": 5,
+            "avgWin": 25,
+            "avgLoss": -5,
+            "maxDrawdownPct": 0.04987531172069825,
+            "losingStreak": 1,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "79fbf3986ca2f3e37bcab2aee4c0a70bcb09bc34785cf42acee3128a83b86117",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 117,
+              "sha256": "84dbf618aca34fd66b7974c947b3708b71f9f37f7f55f022433bbfb0cc5a39ea"
+            },
+            {
+              "key": "run:1796166110759",
+              "bytes": 899,
+              "sha256": "29425eb89ff5dce0d8188d9b5982fd93741df0d192b862fab14ba39d239ac02a"
+            }
+          ],
+          "fileReaderInputMatches": true
+        },
+        "candidate": {
+          "format": "mt4",
+          "parsedRowCount": 2,
+          "parsedSha256": "4f9355d4829b9fc37cad3262becdb85b4d91f92adc48c282b0e6a24023b7bb82",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10020,
+            "netPnL": 20,
+            "netPnLPct": 0.2,
+            "totalTrades": 2,
+            "winners": 1,
+            "losers": 1,
+            "winRate": 50,
+            "profitFactor": 5,
+            "avgWin": 25,
+            "avgLoss": -5,
+            "maxDrawdownPct": 0.04987531172069825,
+            "losingStreak": 1,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "79fbf3986ca2f3e37bcab2aee4c0a70bcb09bc34785cf42acee3128a83b86117",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 117,
+              "sha256": "475a052670243e49c9333daa04cbcc3e6a6c56755556efbecf442e7a6071feef"
+            },
+            {
+              "key": "run:1796166110764",
+              "bytes": 899,
+              "sha256": "29425eb89ff5dce0d8188d9b5982fd93741df0d192b862fab14ba39d239ac02a"
+            }
+          ],
+          "fileReaderInputMatches": true
+        }
+      },
+      "fullImportedDataBeforeAfterEqual": true,
+      "fullParsedBeforeAfterEqual": true,
+      "fullRenderedDataViewsBeforeAfterEqual": true
+    },
+    {
+      "index": 21,
+      "name": "financial-semantics-still-unchanged",
+      "rawObservationCanonicalSha256": "4af1b6c3e4a9c27ad0537614386472916345fde343fe95a2002f206712779114",
+      "inputSha256": "af31d7bc35180a444d92486bb18f5dcfc66506c65feab0e50ef085a7063800c2",
+      "inputHashMatches": true,
+      "versions": {
+        "before": {
+          "format": "generic",
+          "parsedRowCount": 1,
+          "parsedSha256": "3333d6344082ffda9ec82d5770d1aa91316a07d28641cd1365e4a34c9db16615",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10002,
+            "netPnL": 2,
+            "netPnLPct": 0.02,
+            "totalTrades": 1,
+            "winners": 1,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": "unbounded",
+            "avgWin": 2,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "593258dd6f0439d2a3426003444ecf9c3a5dd9337d1110c1590dc1a855cb64d6",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 126,
+              "sha256": "be6a7dbeb7c26e2a3801016ce1f3bee1a06ec4239b57829369d3a782137c7826"
+            },
+            {
+              "key": "run:1796166110767",
+              "bytes": 675,
+              "sha256": "ae9e26fe680bfded7840e6bb8151e9aabbd47c0ab5600ce3289483c381049824"
+            }
+          ],
+          "fileReaderInputMatches": true
+        },
+        "candidate": {
+          "format": "generic",
+          "parsedRowCount": 1,
+          "parsedSha256": "3333d6344082ffda9ec82d5770d1aa91316a07d28641cd1365e4a34c9db16615",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10002,
+            "netPnL": 2,
+            "netPnLPct": 0.02,
+            "totalTrades": 1,
+            "winners": 1,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": "unbounded",
+            "avgWin": 2,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "593258dd6f0439d2a3426003444ecf9c3a5dd9337d1110c1590dc1a855cb64d6",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 126,
+              "sha256": "e4246614d02b9151f7514e2e02927d65b9f777f26cf874f2f3d5afe24d846ab4"
+            },
+            {
+              "key": "run:1796166110770",
+              "bytes": 675,
+              "sha256": "ae9e26fe680bfded7840e6bb8151e9aabbd47c0ab5600ce3289483c381049824"
+            }
+          ],
+          "fileReaderInputMatches": true
+        }
+      },
+      "fullImportedDataBeforeAfterEqual": true,
+      "fullParsedBeforeAfterEqual": true,
+      "fullRenderedDataViewsBeforeAfterEqual": true
+    },
+    {
+      "index": 22,
+      "name": "quoted-grouped-money-remains-nonnumeric",
+      "rawObservationCanonicalSha256": "5b7281f3c5ef8d8b492484f6c15d57d017b060a6bd2ef2658e776f83ba6e4f1a",
+      "inputSha256": "5d3b3cd8161787eb9c7c8884fbed55049e1d852773cc008933a2c25018ab8998",
+      "inputHashMatches": true,
+      "versions": {
+        "before": {
+          "format": "generic",
+          "parsedRowCount": 1,
+          "parsedSha256": "d9219369ea439ac2eb640c9ea04681a7438cec424bc0c15f5cfe02743c4da7cc",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10001,
+            "netPnL": 1,
+            "netPnLPct": 0.01,
+            "totalTrades": 1,
+            "winners": 1,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": "unbounded",
+            "avgWin": 1,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "e9c41028289719a1a6f838c060abff987a2ff7f36c3bb28937ac8e2c0ca4286d",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 126,
+              "sha256": "06ba98e43b8d64e6cb582fde316e095bb3924cdf04c8e41c4de8b5320ff0873f"
+            },
+            {
+              "key": "run:1796166110773",
+              "bytes": 675,
+              "sha256": "a193767eba477b70010dcda7dac655a1dac64e109e3d8f35554654de6b00cbcf"
+            }
+          ],
+          "fileReaderInputMatches": true
+        },
+        "candidate": {
+          "format": "generic",
+          "parsedRowCount": 1,
+          "parsedSha256": "56617efdc90a6c1b2e40538d0604cf09e9ac57088ecf3a4c82d704fa57813fbf",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10000,
+            "netPnL": 0,
+            "netPnLPct": 0,
+            "totalTrades": 1,
+            "winners": 0,
+            "losers": 1,
+            "winRate": 0,
+            "profitFactor": null,
+            "avgWin": 0,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 1,
+            "winningStreak": 0,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "686bbcec0ff7a8297a9fe6c7760c1f87410624f1f0273fd196c18049ff5c6780",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 119,
+              "sha256": "8c66792924b223e22b2b63608a929aee05fb2ced2a8bf65a5ae0417de86a9926"
+            },
+            {
+              "key": "run:1796166110776",
+              "bytes": 663,
+              "sha256": "d2ad73539220ff5adab037697749f1dc9a999c437f325f076aaa32d64141a989"
+            }
+          ],
+          "fileReaderInputMatches": true
+        }
+      },
+      "fullImportedDataBeforeAfterEqual": false,
+      "fullParsedBeforeAfterEqual": false,
+      "fullRenderedDataViewsBeforeAfterEqual": false
+    },
+    {
+      "index": 23,
+      "name": "empty-file",
+      "rawObservationCanonicalSha256": "1c09a61d47444da4cb133da874779105602085b53e588e35953a0dad3b5280f8",
+      "inputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "inputHashMatches": true,
+      "versions": {
+        "before": {
+          "format": "unsupported",
+          "parsedRowCount": 0,
+          "parsedSha256": "393cd13c4c0bd3d43aca74ee647fd9a63e938f75ff371a290c7fadaaab70de0d",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": true,
+          "summary": null,
+          "storedWriteCount": 0,
+          "otherStoragePreserved": true,
+          "storedListCount": 0,
+          "storedDataExactlyEqualsImported": null,
+          "reopenedDataExactlyEqualsImported": null,
+          "reopenedWrites": null,
+          "importedHtmlSha256": "32495599320227ed1d29a1788ccc9d0de769be0d1000e84b1f5b5db80b172ae7",
+          "reopenedHtmlExactlyEqualsImported": null,
+          "formatInfoText": "This CSV is not a recognized trade-result or signal export. Raw OHLCV candles are market history, not trade results; replay them through the backtester before importing its results.",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "block",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            }
+          ],
+          "fileReaderInputMatches": true
+        },
+        "candidate": {
+          "format": null,
+          "parsedRowCount": null,
+          "parsedSha256": "8bc0854eed87bcf91dc525d25d88db1271fc02d1e296a52037b7098e8660cade",
+          "parserError": "CSV/TSV import error: the file has no header record.",
+          "callbackError": null,
+          "stateNull": true,
+          "summary": null,
+          "storedWriteCount": 0,
+          "otherStoragePreserved": true,
+          "storedListCount": 0,
+          "storedDataExactlyEqualsImported": null,
+          "reopenedDataExactlyEqualsImported": null,
+          "reopenedWrites": null,
+          "importedHtmlSha256": "32495599320227ed1d29a1788ccc9d0de769be0d1000e84b1f5b5db80b172ae7",
+          "reopenedHtmlExactlyEqualsImported": null,
+          "formatInfoText": "CSV/TSV import error: the file has no header record.",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "block",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            }
+          ],
+          "fileReaderInputMatches": true
+        }
+      },
+      "fullImportedDataBeforeAfterEqual": true,
+      "fullParsedBeforeAfterEqual": false,
+      "fullRenderedDataViewsBeforeAfterEqual": true
+    },
+    {
+      "index": 24,
+      "name": "unterminated-quote",
+      "rawObservationCanonicalSha256": "687338dd3ebaaea84a898e8ba3e31cad73265e7e45ae1fc5f728866c8a5b05b7",
+      "inputSha256": "b9d10518b93ad5abe1298819a39d03ee13a0eaa753bcc51a7bc583c3c31f76c0",
+      "inputHashMatches": true,
+      "versions": {
+        "before": {
+          "format": "generic",
+          "parsedRowCount": 1,
+          "parsedSha256": "814bac63626698b2d854700e0ce99e47fe28f3d4b1cae9a8bbf7dd984ca03397",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10025,
+            "netPnL": 25,
+            "netPnLPct": 0.25,
+            "totalTrades": 1,
+            "winners": 1,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": "unbounded",
+            "avgWin": 25,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "6b648fd560186981686fc6b59d21d6ebbf8c5686eaa2cb56720e82e46714d63c",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 127,
+              "sha256": "56bd859d90c6d985ee0339446b1b3fbd7ca14420d8a888ddcd6b01b6d640a639"
+            },
+            {
+              "key": "run:1796166110781",
+              "bytes": 680,
+              "sha256": "1628e8e0019e0d5c368c5f0ce0216aa62133d26db67f48c12ca88249824631b5"
+            }
+          ],
+          "fileReaderInputMatches": true
+        },
+        "candidate": {
+          "format": null,
+          "parsedRowCount": null,
+          "parsedSha256": "b81e7278a6746bff295e9288e2681e6aa4d47a0332f5edbdf92ebc403f20f1a4",
+          "parserError": "CSV/TSV import error at record 2, field 2: A double-quoted cell is not closed.",
+          "callbackError": null,
+          "stateNull": true,
+          "summary": null,
+          "storedWriteCount": 0,
+          "otherStoragePreserved": true,
+          "storedListCount": 0,
+          "storedDataExactlyEqualsImported": null,
+          "reopenedDataExactlyEqualsImported": null,
+          "reopenedWrites": null,
+          "importedHtmlSha256": "32495599320227ed1d29a1788ccc9d0de769be0d1000e84b1f5b5db80b172ae7",
+          "reopenedHtmlExactlyEqualsImported": null,
+          "formatInfoText": "CSV/TSV import error at record 2, field 2: A double-quoted cell is not closed.",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "block",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            }
+          ],
+          "fileReaderInputMatches": true
+        }
+      },
+      "fullImportedDataBeforeAfterEqual": false,
+      "fullParsedBeforeAfterEqual": false,
+      "fullRenderedDataViewsBeforeAfterEqual": false
+    },
+    {
+      "index": 25,
+      "name": "quote-inside-unquoted",
+      "rawObservationCanonicalSha256": "c55f9558ada74617b9647ed49e4115556e5b2c2403a36954a3411c036b13d8ca",
+      "inputSha256": "d1da47b697800c7396f843d4a7cd76dc51ac3cb85952f0598dca85d048148218",
+      "inputHashMatches": true,
+      "versions": {
+        "before": {
+          "format": "generic",
+          "parsedRowCount": 1,
+          "parsedSha256": "b3a1c45c542df51670bd8af77f432e3ef3047ca6a24965fd8d34aa60a6458ec1",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10025,
+            "netPnL": 25,
+            "netPnLPct": 0.25,
+            "totalTrades": 1,
+            "winners": 1,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": "unbounded",
+            "avgWin": 25,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "6b648fd560186981686fc6b59d21d6ebbf8c5686eaa2cb56720e82e46714d63c",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 127,
+              "sha256": "ebde9f639949280d5f500e4ab48e3c84d57793dd64afe34251e38c7152ba6a72"
+            },
+            {
+              "key": "run:1796166110785",
+              "bytes": 680,
+              "sha256": "1628e8e0019e0d5c368c5f0ce0216aa62133d26db67f48c12ca88249824631b5"
+            }
+          ],
+          "fileReaderInputMatches": true
+        },
+        "candidate": {
+          "format": null,
+          "parsedRowCount": null,
+          "parsedSha256": "2e380979ea240998cddc4573b6108ad655c8381168ffe008755e9598cb7c6ddd",
+          "parserError": "CSV/TSV import error at record 2, field 2: A double-quoted cell must begin with its opening quote.",
+          "callbackError": null,
+          "stateNull": true,
+          "summary": null,
+          "storedWriteCount": 0,
+          "otherStoragePreserved": true,
+          "storedListCount": 0,
+          "storedDataExactlyEqualsImported": null,
+          "reopenedDataExactlyEqualsImported": null,
+          "reopenedWrites": null,
+          "importedHtmlSha256": "32495599320227ed1d29a1788ccc9d0de769be0d1000e84b1f5b5db80b172ae7",
+          "reopenedHtmlExactlyEqualsImported": null,
+          "formatInfoText": "CSV/TSV import error at record 2, field 2: A double-quoted cell must begin with its opening quote.",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "block",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            }
+          ],
+          "fileReaderInputMatches": true
+        }
+      },
+      "fullImportedDataBeforeAfterEqual": false,
+      "fullParsedBeforeAfterEqual": false,
+      "fullRenderedDataViewsBeforeAfterEqual": false
+    },
+    {
+      "index": 26,
+      "name": "content-after-closing-quote",
+      "rawObservationCanonicalSha256": "03e347ade3f7f06d993cdd2fc063f331f74880c3587efd432bcb7c15581ac957",
+      "inputSha256": "c8665e9be2ccc6efbafb66ec2bf17f10d505957597b7c5bed882b838a3a8d9c4",
+      "inputHashMatches": true,
+      "versions": {
+        "before": {
+          "format": "generic",
+          "parsedRowCount": 1,
+          "parsedSha256": "90313cfa8ca9f41264681fd994ff4b17eb1575c07be4caf4bfb43700145eb51a",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10025,
+            "netPnL": 25,
+            "netPnLPct": 0.25,
+            "totalTrades": 1,
+            "winners": 1,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": "unbounded",
+            "avgWin": 25,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "6b648fd560186981686fc6b59d21d6ebbf8c5686eaa2cb56720e82e46714d63c",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 127,
+              "sha256": "9c88d95f980e8b48fa55dcc944fe57d8e067fc136bc8884a6cbb8e0e5c1d60a6"
+            },
+            {
+              "key": "run:1796166110789",
+              "bytes": 680,
+              "sha256": "1628e8e0019e0d5c368c5f0ce0216aa62133d26db67f48c12ca88249824631b5"
+            }
+          ],
+          "fileReaderInputMatches": true
+        },
+        "candidate": {
+          "format": null,
+          "parsedRowCount": null,
+          "parsedSha256": "e3cf00c5502fd0d102f457bc310a5508a16276929965d679cf84bf85a77f83ff",
+          "parserError": "CSV/TSV import error at record 2, field 2: Only a separator or record ending may follow a closing double quote.",
+          "callbackError": null,
+          "stateNull": true,
+          "summary": null,
+          "storedWriteCount": 0,
+          "otherStoragePreserved": true,
+          "storedListCount": 0,
+          "storedDataExactlyEqualsImported": null,
+          "reopenedDataExactlyEqualsImported": null,
+          "reopenedWrites": null,
+          "importedHtmlSha256": "32495599320227ed1d29a1788ccc9d0de769be0d1000e84b1f5b5db80b172ae7",
+          "reopenedHtmlExactlyEqualsImported": null,
+          "formatInfoText": "CSV/TSV import error at record 2, field 2: Only a separator or record ending may follow a closing double quote.",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "block",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            }
+          ],
+          "fileReaderInputMatches": true
+        }
+      },
+      "fullImportedDataBeforeAfterEqual": false,
+      "fullParsedBeforeAfterEqual": false,
+      "fullRenderedDataViewsBeforeAfterEqual": false
+    },
+    {
+      "index": 27,
+      "name": "space-before-opening-quote",
+      "rawObservationCanonicalSha256": "939da0bb8290df9afcf349610616eaed35fbfb55d42425ff1f46d683da1844a7",
+      "inputSha256": "c73f8c8a0e1308e4bfb276bac654697809a99ed6fd102303d140408ccd62800f",
+      "inputHashMatches": true,
+      "versions": {
+        "before": {
+          "format": "generic",
+          "parsedRowCount": 1,
+          "parsedSha256": "f9d845117d215492b015d90fd88a59d5e3bf786ffc00b264646b3c7257a5b1af",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10025,
+            "netPnL": 25,
+            "netPnLPct": 0.25,
+            "totalTrades": 1,
+            "winners": 1,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": "unbounded",
+            "avgWin": 25,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "6b648fd560186981686fc6b59d21d6ebbf8c5686eaa2cb56720e82e46714d63c",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 127,
+              "sha256": "b0990f79933bc19b765524ae4e315f8d150b4b0075cf98133a51f117af21bf9d"
+            },
+            {
+              "key": "run:1796166110794",
+              "bytes": 680,
+              "sha256": "1628e8e0019e0d5c368c5f0ce0216aa62133d26db67f48c12ca88249824631b5"
+            }
+          ],
+          "fileReaderInputMatches": true
+        },
+        "candidate": {
+          "format": null,
+          "parsedRowCount": null,
+          "parsedSha256": "2e380979ea240998cddc4573b6108ad655c8381168ffe008755e9598cb7c6ddd",
+          "parserError": "CSV/TSV import error at record 2, field 2: A double-quoted cell must begin with its opening quote.",
+          "callbackError": null,
+          "stateNull": true,
+          "summary": null,
+          "storedWriteCount": 0,
+          "otherStoragePreserved": true,
+          "storedListCount": 0,
+          "storedDataExactlyEqualsImported": null,
+          "reopenedDataExactlyEqualsImported": null,
+          "reopenedWrites": null,
+          "importedHtmlSha256": "32495599320227ed1d29a1788ccc9d0de769be0d1000e84b1f5b5db80b172ae7",
+          "reopenedHtmlExactlyEqualsImported": null,
+          "formatInfoText": "CSV/TSV import error at record 2, field 2: A double-quoted cell must begin with its opening quote.",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "block",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            }
+          ],
+          "fileReaderInputMatches": true
+        }
+      },
+      "fullImportedDataBeforeAfterEqual": false,
+      "fullParsedBeforeAfterEqual": false,
+      "fullRenderedDataViewsBeforeAfterEqual": false
+    },
+    {
+      "index": 28,
+      "name": "space-after-closing-quote",
+      "rawObservationCanonicalSha256": "e979bf9ce42070ae3af91ab114a60a5ab06cbca5dfcbeb452e2b564174e7e252",
+      "inputSha256": "ed58fa81181b635e3e94e5afd9a5e2c52ff668799203c7cc394cbd9264972d05",
+      "inputHashMatches": true,
+      "versions": {
+        "before": {
+          "format": "generic",
+          "parsedRowCount": 1,
+          "parsedSha256": "f9d845117d215492b015d90fd88a59d5e3bf786ffc00b264646b3c7257a5b1af",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10025,
+            "netPnL": 25,
+            "netPnLPct": 0.25,
+            "totalTrades": 1,
+            "winners": 1,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": "unbounded",
+            "avgWin": 25,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "6b648fd560186981686fc6b59d21d6ebbf8c5686eaa2cb56720e82e46714d63c",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 127,
+              "sha256": "a0e5b7e450b7cd63ea13a3547e4b2cc5f7f43ed20e0dbb00bccf14c6a19a8734"
+            },
+            {
+              "key": "run:1796166110798",
+              "bytes": 680,
+              "sha256": "1628e8e0019e0d5c368c5f0ce0216aa62133d26db67f48c12ca88249824631b5"
+            }
+          ],
+          "fileReaderInputMatches": true
+        },
+        "candidate": {
+          "format": null,
+          "parsedRowCount": null,
+          "parsedSha256": "e3cf00c5502fd0d102f457bc310a5508a16276929965d679cf84bf85a77f83ff",
+          "parserError": "CSV/TSV import error at record 2, field 2: Only a separator or record ending may follow a closing double quote.",
+          "callbackError": null,
+          "stateNull": true,
+          "summary": null,
+          "storedWriteCount": 0,
+          "otherStoragePreserved": true,
+          "storedListCount": 0,
+          "storedDataExactlyEqualsImported": null,
+          "reopenedDataExactlyEqualsImported": null,
+          "reopenedWrites": null,
+          "importedHtmlSha256": "32495599320227ed1d29a1788ccc9d0de769be0d1000e84b1f5b5db80b172ae7",
+          "reopenedHtmlExactlyEqualsImported": null,
+          "formatInfoText": "CSV/TSV import error at record 2, field 2: Only a separator or record ending may follow a closing double quote.",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "block",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            }
+          ],
+          "fileReaderInputMatches": true
+        }
+      },
+      "fullImportedDataBeforeAfterEqual": false,
+      "fullParsedBeforeAfterEqual": false,
+      "fullRenderedDataViewsBeforeAfterEqual": false
+    },
+    {
+      "index": 29,
+      "name": "too-many-cells",
+      "rawObservationCanonicalSha256": "02b8c5f403dda3347fa9e1e0be3d4e72717e1aec2d640771ed8dbb337cc07be1",
+      "inputSha256": "4c2c3a317932fe9e4fd162a968aa06f109ef858237054d7a58090075202a542c",
+      "inputHashMatches": true,
+      "versions": {
+        "before": {
+          "format": "generic",
+          "parsedRowCount": 1,
+          "parsedSha256": "04cb3c00010244f06ef6c79939464d2b18c79ea17456fdee6a456d7a0559e328",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10025,
+            "netPnL": 25,
+            "netPnLPct": 0.25,
+            "totalTrades": 1,
+            "winners": 1,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": "unbounded",
+            "avgWin": 25,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "6b648fd560186981686fc6b59d21d6ebbf8c5686eaa2cb56720e82e46714d63c",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 127,
+              "sha256": "1bb0caaa77a254cd64d768f8d67965c03bbb577786aa026043f19d7c9083f203"
+            },
+            {
+              "key": "run:1796166110805",
+              "bytes": 680,
+              "sha256": "1628e8e0019e0d5c368c5f0ce0216aa62133d26db67f48c12ca88249824631b5"
+            }
+          ],
+          "fileReaderInputMatches": true
+        },
+        "candidate": {
+          "format": null,
+          "parsedRowCount": null,
+          "parsedSha256": "c564a985a6c9bb2003b515768644a28f631b0e45d025156756fae6f55ec29505",
+          "parserError": "CSV/TSV import error at record 2, field 3: Expected 2 cells but found 3; no rows were imported.",
+          "callbackError": null,
+          "stateNull": true,
+          "summary": null,
+          "storedWriteCount": 0,
+          "otherStoragePreserved": true,
+          "storedListCount": 0,
+          "storedDataExactlyEqualsImported": null,
+          "reopenedDataExactlyEqualsImported": null,
+          "reopenedWrites": null,
+          "importedHtmlSha256": "32495599320227ed1d29a1788ccc9d0de769be0d1000e84b1f5b5db80b172ae7",
+          "reopenedHtmlExactlyEqualsImported": null,
+          "formatInfoText": "CSV/TSV import error at record 2, field 3: Expected 2 cells but found 3; no rows were imported.",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "block",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            }
+          ],
+          "fileReaderInputMatches": true
+        }
+      },
+      "fullImportedDataBeforeAfterEqual": false,
+      "fullParsedBeforeAfterEqual": false,
+      "fullRenderedDataViewsBeforeAfterEqual": false
+    },
+    {
+      "index": 30,
+      "name": "too-few-cells",
+      "rawObservationCanonicalSha256": "1176fd232d71b18afa5231301f18a080f587559da94a63fb130066ece5a8acbc",
+      "inputSha256": "5738b0e821ea207aa27afe4fac1aa6acc14c01866e7d80f7ea2120304be3fe41",
+      "inputHashMatches": true,
+      "versions": {
+        "before": {
+          "format": "generic",
+          "parsedRowCount": 1,
+          "parsedSha256": "cd3ccc808b17d1c86d5788e5f3e530c18c0629c6a2a63d4ab3286ca4a2d03214",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10025,
+            "netPnL": 25,
+            "netPnLPct": 0.25,
+            "totalTrades": 1,
+            "winners": 1,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": "unbounded",
+            "avgWin": 25,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "6b648fd560186981686fc6b59d21d6ebbf8c5686eaa2cb56720e82e46714d63c",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 127,
+              "sha256": "83fea0909a0740136b91684fa212ac503580cf16ca9933113a07c3ddd8827d85"
+            },
+            {
+              "key": "run:1796166110809",
+              "bytes": 680,
+              "sha256": "1628e8e0019e0d5c368c5f0ce0216aa62133d26db67f48c12ca88249824631b5"
+            }
+          ],
+          "fileReaderInputMatches": true
+        },
+        "candidate": {
+          "format": null,
+          "parsedRowCount": null,
+          "parsedSha256": "5ad8d2d4c00ce0eb1beb30e2a912cb1ac0bb3ec41057e4d8e99700636b37c064",
+          "parserError": "CSV/TSV import error at record 2, field 2: Expected 2 cells but found 1; no rows were imported.",
+          "callbackError": null,
+          "stateNull": true,
+          "summary": null,
+          "storedWriteCount": 0,
+          "otherStoragePreserved": true,
+          "storedListCount": 0,
+          "storedDataExactlyEqualsImported": null,
+          "reopenedDataExactlyEqualsImported": null,
+          "reopenedWrites": null,
+          "importedHtmlSha256": "32495599320227ed1d29a1788ccc9d0de769be0d1000e84b1f5b5db80b172ae7",
+          "reopenedHtmlExactlyEqualsImported": null,
+          "formatInfoText": "CSV/TSV import error at record 2, field 2: Expected 2 cells but found 1; no rows were imported.",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "block",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            }
+          ],
+          "fileReaderInputMatches": true
+        }
+      },
+      "fullImportedDataBeforeAfterEqual": false,
+      "fullParsedBeforeAfterEqual": false,
+      "fullRenderedDataViewsBeforeAfterEqual": false
+    },
+    {
+      "index": 31,
+      "name": "duplicate-header",
+      "rawObservationCanonicalSha256": "405d12dcea4e3d9de4378189f9f8ff0a6c335eb712090676f9edf28b1e41d48b",
+      "inputSha256": "487946a8e0ca2afbf9a006c09c76e0156e0b551ad07ea8312bdb42c873d151d7",
+      "inputHashMatches": true,
+      "versions": {
+        "before": {
+          "format": "generic",
+          "parsedRowCount": 1,
+          "parsedSha256": "1341e2de68c553f82904c133a190bd5c94647050e8b3dd7f99096715c027c16b",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10030,
+            "netPnL": 30,
+            "netPnLPct": 0.3,
+            "totalTrades": 1,
+            "winners": 1,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": "unbounded",
+            "avgWin": 30,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "0708e57733818c41f32393bf318c424cde5c897f73c4258a56806984ceca49ca",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 127,
+              "sha256": "531b2213fead7ef36ba361e1dad9d79ef8ff148c4779ddf89e9b1a0fc5a5d475"
+            },
+            {
+              "key": "run:1796166110812",
+              "bytes": 679,
+              "sha256": "762305efd10cddd9cd54c9c01be2885c1fb2b23074e6cf039dbaafd16438b82d"
+            }
+          ],
+          "fileReaderInputMatches": true
+        },
+        "candidate": {
+          "format": null,
+          "parsedRowCount": null,
+          "parsedSha256": "68463a2af92804cb030268148f278fddc7cfae7d46fe097c5d75f9570305ce78",
+          "parserError": "CSV/TSV import error at record 1, field 2: Header names must not be duplicated.",
+          "callbackError": null,
+          "stateNull": true,
+          "summary": null,
+          "storedWriteCount": 0,
+          "otherStoragePreserved": true,
+          "storedListCount": 0,
+          "storedDataExactlyEqualsImported": null,
+          "reopenedDataExactlyEqualsImported": null,
+          "reopenedWrites": null,
+          "importedHtmlSha256": "32495599320227ed1d29a1788ccc9d0de769be0d1000e84b1f5b5db80b172ae7",
+          "reopenedHtmlExactlyEqualsImported": null,
+          "formatInfoText": "CSV/TSV import error at record 1, field 2: Header names must not be duplicated.",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "block",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            }
+          ],
+          "fileReaderInputMatches": true
+        }
+      },
+      "fullImportedDataBeforeAfterEqual": false,
+      "fullParsedBeforeAfterEqual": false,
+      "fullRenderedDataViewsBeforeAfterEqual": false
+    },
+    {
+      "index": 32,
+      "name": "empty-header",
+      "rawObservationCanonicalSha256": "b999dc27c62ce59fea45bdde00d0eb3c75ba95616ed6433f0b2ce26d4cc7d183",
+      "inputSha256": "086afd9d4efa8bb4b894ed873caea83c98bb87faf57d15ff23bc6a79b35ebd7f",
+      "inputHashMatches": true,
+      "versions": {
+        "before": {
+          "format": "generic",
+          "parsedRowCount": 1,
+          "parsedSha256": "8c1355b300c6d85837d035ac31523040acb404500fcf10802cd55a9c999ca29c",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10025,
+            "netPnL": 25,
+            "netPnLPct": 0.25,
+            "totalTrades": 1,
+            "winners": 1,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": "unbounded",
+            "avgWin": 25,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "6b648fd560186981686fc6b59d21d6ebbf8c5686eaa2cb56720e82e46714d63c",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 127,
+              "sha256": "6b7349c2748a47c00f295491c0f13082fd427aaf41f5fd8ed454e1165677bfdb"
+            },
+            {
+              "key": "run:1796166110817",
+              "bytes": 680,
+              "sha256": "1628e8e0019e0d5c368c5f0ce0216aa62133d26db67f48c12ca88249824631b5"
+            }
+          ],
+          "fileReaderInputMatches": true
+        },
+        "candidate": {
+          "format": null,
+          "parsedRowCount": null,
+          "parsedSha256": "533055ed62fbd6c2c0da24a1220bf4d129b884a3530b8294be2d35d91b4fe872",
+          "parserError": "CSV/TSV import error at record 1, field 2: Header names must not be empty.",
+          "callbackError": null,
+          "stateNull": true,
+          "summary": null,
+          "storedWriteCount": 0,
+          "otherStoragePreserved": true,
+          "storedListCount": 0,
+          "storedDataExactlyEqualsImported": null,
+          "reopenedDataExactlyEqualsImported": null,
+          "reopenedWrites": null,
+          "importedHtmlSha256": "32495599320227ed1d29a1788ccc9d0de769be0d1000e84b1f5b5db80b172ae7",
+          "reopenedHtmlExactlyEqualsImported": null,
+          "formatInfoText": "CSV/TSV import error at record 1, field 2: Header names must not be empty.",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "block",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            }
+          ],
+          "fileReaderInputMatches": true
+        }
+      },
+      "fullImportedDataBeforeAfterEqual": false,
+      "fullParsedBeforeAfterEqual": false,
+      "fullRenderedDataViewsBeforeAfterEqual": false
+    },
+    {
+      "index": 33,
+      "name": "ambiguous-header",
+      "rawObservationCanonicalSha256": "da8497eb9b482fc278c34bffbf8130a0066ea152619a9e34aae0a0d5adf21e84",
+      "inputSha256": "1afce501e147c675bb3c203a1b93c0bbdf5b5ad781d7645f8f9bfbf66c78ecc7",
+      "inputHashMatches": true,
+      "versions": {
+        "before": {
+          "format": "generic",
+          "parsedRowCount": 1,
+          "parsedSha256": "6deab642605c37651a5d4b6819fcb1174d75c6925fe0a3402f2be3fc31b5fd32",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10025,
+            "netPnL": 25,
+            "netPnLPct": 0.25,
+            "totalTrades": 1,
+            "winners": 1,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": "unbounded",
+            "avgWin": 25,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "6b648fd560186981686fc6b59d21d6ebbf8c5686eaa2cb56720e82e46714d63c",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 127,
+              "sha256": "20c6f2f36717d7d82b73e8a7c919b50316ac34811d1119546317aba532aa3ccc"
+            },
+            {
+              "key": "run:1796166110821",
+              "bytes": 680,
+              "sha256": "1628e8e0019e0d5c368c5f0ce0216aa62133d26db67f48c12ca88249824631b5"
+            }
+          ],
+          "fileReaderInputMatches": true
+        },
+        "candidate": {
+          "format": null,
+          "parsedRowCount": null,
+          "parsedSha256": "f05f575564272e06dcd7808a0f32bf9f350f40a3a1706d33399634b814935650",
+          "parserError": "CSV/TSV import error at record 1, field 4: The header contains both comma and tab separators; quote literal separators to make the format unambiguous.",
+          "callbackError": null,
+          "stateNull": true,
+          "summary": null,
+          "storedWriteCount": 0,
+          "otherStoragePreserved": true,
+          "storedListCount": 0,
+          "storedDataExactlyEqualsImported": null,
+          "reopenedDataExactlyEqualsImported": null,
+          "reopenedWrites": null,
+          "importedHtmlSha256": "32495599320227ed1d29a1788ccc9d0de769be0d1000e84b1f5b5db80b172ae7",
+          "reopenedHtmlExactlyEqualsImported": null,
+          "formatInfoText": "CSV/TSV import error at record 1, field 4: The header contains both comma and tab separators; quote literal separators to make the format unambiguous.",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "block",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            }
+          ],
+          "fileReaderInputMatches": true
+        }
+      },
+      "fullImportedDataBeforeAfterEqual": false,
+      "fullParsedBeforeAfterEqual": false,
+      "fullRenderedDataViewsBeforeAfterEqual": false
+    },
+    {
+      "index": 34,
+      "name": "apostrophes-do-not-frame-delimiters",
+      "rawObservationCanonicalSha256": "0e8b5364c202444c56f95ee9e12e075ac3dba3adcf43503a4dc2df9accf474c8",
+      "inputSha256": "571c4a7904ccf2fd1afc7b11b4c216c031347a81c2b34acfd11e11256b4c6d7c",
+      "inputHashMatches": true,
+      "versions": {
+        "before": {
+          "format": "generic",
+          "parsedRowCount": 1,
+          "parsedSha256": "36980a16d8112b9e8c8d76de7c4487134e7bbd8d0f908ae50ae796e7b47d4819",
+          "parserError": null,
+          "callbackError": null,
+          "stateNull": false,
+          "summary": {
+            "strategyName": "Imported",
+            "startDate": "",
+            "endDate": "",
+            "startBalance": 10000,
+            "finalBalance": 10001,
+            "netPnL": 1,
+            "netPnLPct": 0.01,
+            "totalTrades": 1,
+            "winners": 1,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": "unbounded",
+            "avgWin": 1,
+            "avgLoss": 0,
+            "maxDrawdownPct": 0,
+            "losingStreak": 0,
+            "winningStreak": 1,
+            "totalFees": 0
+          },
+          "storedWriteCount": 2,
+          "otherStoragePreserved": true,
+          "storedListCount": 1,
+          "storedDataExactlyEqualsImported": true,
+          "reopenedDataExactlyEqualsImported": true,
+          "reopenedWrites": 0,
+          "importedHtmlSha256": "e9c41028289719a1a6f838c060abff987a2ff7f36c3bb28937ac8e2c0ca4286d",
+          "reopenedHtmlExactlyEqualsImported": true,
+          "formatInfoText": "",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "none",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            },
+            {
+              "key": "ogz-run-list",
+              "bytes": 126,
+              "sha256": "769c9a42724ac4393589991978196508bbde329228562a206648f2ab52f29c83"
+            },
+            {
+              "key": "run:1796166110825",
+              "bytes": 675,
+              "sha256": "a193767eba477b70010dcda7dac655a1dac64e109e3d8f35554654de6b00cbcf"
+            }
+          ],
+          "fileReaderInputMatches": true
+        },
+        "candidate": {
+          "format": null,
+          "parsedRowCount": null,
+          "parsedSha256": "c564a985a6c9bb2003b515768644a28f631b0e45d025156756fae6f55ec29505",
+          "parserError": "CSV/TSV import error at record 2, field 3: Expected 2 cells but found 3; no rows were imported.",
+          "callbackError": null,
+          "stateNull": true,
+          "summary": null,
+          "storedWriteCount": 0,
+          "otherStoragePreserved": true,
+          "storedListCount": 0,
+          "storedDataExactlyEqualsImported": null,
+          "reopenedDataExactlyEqualsImported": null,
+          "reopenedWrites": null,
+          "importedHtmlSha256": "32495599320227ed1d29a1788ccc9d0de769be0d1000e84b1f5b5db80b172ae7",
+          "reopenedHtmlExactlyEqualsImported": null,
+          "formatInfoText": "CSV/TSV import error at record 2, field 3: Expected 2 cells but found 3; no rows were imported.",
+          "formatInfoDisplay": "block",
+          "landingDisplay": "block",
+          "savedStrings": [
+            {
+              "key": "fixture:unrelated",
+              "bytes": 11,
+              "sha256": "4818de1c16b9b00826d42fd3cd59dce4bfd85a82bb43911bcba6d9a0be0f09e6"
+            }
+          ],
+          "fileReaderInputMatches": true
+        }
+      },
+      "fullImportedDataBeforeAfterEqual": false,
+      "fullParsedBeforeAfterEqual": false,
+      "fullRenderedDataViewsBeforeAfterEqual": false
+    },
+    {
+      "index": 35,
+      "name": "invalid-after-return-to-import",
+      "rawObservationCanonicalSha256": "b871160ab83ddf8507dfadf1620f51dfb13f1bfffa5b780132f03774ddc2d11a",
+      "priorStoredStringsExactlyPreserved": true,
+      "allSetItemCalls": 2,
+      "previousSavedData": {
+        "source": "Imported Strategy",
+        "summary": {
+          "strategyName": "Imported",
+          "startDate": "",
+          "endDate": "",
+          "startBalance": 10000,
+          "finalBalance": 10007,
+          "netPnL": 7,
+          "netPnLPct": 0.06999999999999999,
+          "totalTrades": 1,
+          "winners": 1,
+          "losers": 0,
+          "winRate": 100,
+          "profitFactor": "unbounded",
+          "avgWin": 7,
+          "avgLoss": 0,
+          "maxDrawdownPct": 0,
+          "losingStreak": 0,
+          "winningStreak": 1,
+          "totalFees": 0
+        },
+        "equityCurve": [
+          {
+            "trade": 0,
+            "equity": 10000
+          },
+          {
+            "trade": 1,
+            "equity": 10007,
+            "pnl": 7
+          }
+        ],
+        "exitBreakdown": [
+          {
+            "reason": "unknown",
+            "count": 1,
+            "pnl": 7,
+            "color": "#665E45"
+          }
+        ],
+        "trades": [
+          {
+            "id": 1,
+            "date": "",
+            "direction": "long",
+            "entry": 0,
+            "exit": 0,
+            "pnl": 7,
+            "pnlPct": 0,
+            "fees": 0,
+            "strategy": "Imported",
+            "confidence": 0,
+            "exitReason": "unknown",
+            "balance": 10007,
+            "holdMins": 0
+          }
+        ]
+      },
+      "stateNullAfterFailure": true,
+      "visibleErrorText": "CSV/TSV import error at record 2, field 3: Expected 2 cells but found 3; no rows were imported.",
+      "note": "Two setItem calls belong to first valid import; exact stored strings remain after Back then failed import. Browser stub records textContent and innerHTML independently."
+    },
+    {
+      "index": 36,
+      "name": "header-only",
+      "rawObservationCanonicalSha256": "25c6a029d9bc6580e5070c8f4a263ef5624a349aa031faa07c55bfc088a5b2a9",
+      "parsed": {
+        "format": "generic",
+        "headers": [
+          "profit"
+        ],
+        "rows": []
+      },
+      "state": {
+        "data": null,
+        "metricsHtml": "",
+        "overviewHtml": "",
+        "tradesHtml": "",
+        "analysisHtml": "",
+        "formatInfoHtml": "Detected: <span style=\"color:#FFB800\">generic</span> \u00b7 0 rows \u00b7 1 columns",
+        "formatInfoText": ""
+      },
+      "stored": [],
+      "scope": "Generic profit header only; not every recognized format."
+    }
+  ]
+}

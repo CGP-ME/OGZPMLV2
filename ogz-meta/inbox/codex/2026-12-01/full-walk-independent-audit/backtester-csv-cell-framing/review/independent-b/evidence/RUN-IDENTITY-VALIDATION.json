@@ -1,0 +1,113 @@
+{
+  "sourceTree": "1d6d220d404d4f59159f739335d80b1615c09651",
+  "baseCommit": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+  "rawStdoutSha256": "5815d7fccab9f1491fdcbf287d0f2e8d2a02ebadc9a02f66cee4ed4b28ed5af2",
+  "rawStdoutBytes": 1466777,
+  "observationsSha256": "57bcebdbe44ab8ba28cabdce5f7dd1c261cab9d0ef9581109cd273a7c1bd331e",
+  "observationsBytes": 1466741,
+  "stdoutContainsExactlyOnePayload": true,
+  "payloadExactlyEqualsObservationsFile": true,
+  "stdoutPrefix": "",
+  "stdoutSuffix": "\n",
+  "stderr": "[helper isolation] disposable source snapshot; host runtime, credentials and network excluded\n",
+  "stderrSha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+  "statusLogsMatchBytes": true,
+  "timeout": null,
+  "launcherExit": 0,
+  "recordedChildExit": 0,
+  "statusChildExit": 0,
+  "failure": null,
+  "sourceBeforeAfterEqual": true,
+  "fixtures": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-cell-framing/fixtures/cell-framing.cjs",
+      "sha256": "a065f27b26667276329ec7d54b7c9defebc5dda571045c3bc3f2ced66b1a5904",
+      "matchesInvocation": true,
+      "retainedRunCopyMatches": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-cell-framing/fixtures/browser-harness.cjs",
+      "sha256": "ef8d737699c746f507bd509fbe34ec4b6a5d9fd00531bb63eafdd3151f52fda0",
+      "matchesInvocation": true,
+      "retainedRunCopyMatches": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-cell-framing/fixtures/controls.json",
+      "sha256": "0c1bc45758b67a11f7b528ca9c57722dd698476f93261af5b3f2187e08fc659e",
+      "matchesInvocation": true,
+      "retainedRunCopyMatches": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-cell-framing/fixtures/identities.json",
+      "sha256": "ac19c32b18a77629b3ee27cb35d601f448504b512a5b9cb17955d7a0872e2369",
+      "matchesInvocation": true,
+      "retainedRunCopyMatches": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-cell-framing/fixtures/before-command-center.html",
+      "sha256": "f04a5c2a895fc07b4861bc0d179782443c7dfcea477958eecf8d90bc8a8f5021",
+      "matchesInvocation": true,
+      "retainedRunCopyMatches": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-cell-framing/fixtures/candidate-command-center.html",
+      "sha256": "ebe1634ed6905d02d23a383df017b0bf3cbeb01c4fdcd37e45e281d266a5ef58",
+      "matchesInvocation": true,
+      "retainedRunCopyMatches": true
+    }
+  ],
+  "pageSources": [
+    {
+      "version": "before",
+      "sha256": "f04a5c2a895fc07b4861bc0d179782443c7dfcea477958eecf8d90bc8a8f5021",
+      "matchesPinnedGitBytes": true,
+      "matchesObservationPageIdentity": true,
+      "inlineScriptCount": 1,
+      "inlineSha256": "0733eabf1d468a051188eead77d9599aad70b484a5246bcb700dd21ade07dfe8",
+      "matchesObservedInlineIdentity": true
+    },
+    {
+      "version": "candidate",
+      "sha256": "ebe1634ed6905d02d23a383df017b0bf3cbeb01c4fdcd37e45e281d266a5ef58",
+      "matchesPinnedGitBytes": true,
+      "matchesObservationPageIdentity": true,
+      "inlineScriptCount": 1,
+      "inlineSha256": "487bf77e098b804c52439f71bae401cf7d65e1c395534c8345f55a6e7fa4ed92",
+      "matchesObservedInlineIdentity": true
+    }
+  ],
+  "syntheticControls": [
+    {
+      "kind": "native",
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/nonzero-01/artifacts/results/runs/1796162663036-17-matrix-1796162660667-segv-56d3cd09-f52a-4f55-a78d-a1343d6d88ea/trades.csv",
+      "sha256": "1e74ac88a3fbb92625315d9a0c5a49aadd7d9016010e4a6be18c26d65b11bde6",
+      "matchesDeclaredHash": true,
+      "matchesOriginalSavedSyntheticBytes": true,
+      "matchesActualRunInput": true,
+      "rowWidths": [
+        61,
+        61,
+        61,
+        61,
+        61
+      ],
+      "allParsedFieldsEqualExactSimpleCsvInput": true
+    },
+    {
+      "kind": "matrix",
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/nonzero-01/artifacts/results/matrix-native-streams-ec4e92dfacfa-RSI-conf-2026-12-01-1796162663263.csv",
+      "sha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37",
+      "matchesDeclaredHash": true,
+      "matchesOriginalSavedSyntheticBytes": true,
+      "matchesActualRunInput": true,
+      "rowWidths": [
+        25,
+        25
+      ],
+      "allParsedFieldsEqualExactSimpleCsvInput": true
+    }
+  ],
+  "reportedFixtureShaMatches": true,
+  "launcherPinnedMatch": true,
+  "method": "Static reading and comparison of preserved bytes only. No diagnostic, target JavaScript, import or worker was executed by the reviewer."
+}

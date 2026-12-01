@@ -1,0 +1,124 @@
+[
+  {
+    "name": "import-parser-navigation",
+    "argv": [
+      "git",
+      "grep",
+      "-n",
+      "-E",
+      "parseCSV|parseCsv|parseDelimited|readAsText|FileReader|importResults|csvFile|CSV|TSV|\\.csv|\\.tsv",
+      "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+      "--",
+      "public/command-center.html"
+    ],
+    "exitCode": 0,
+    "stdout": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:public/command-center.html:110:      <div class=\"dropzone-title\">Drop CSV here</div>\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:public/command-center.html:187:    // CSV Parser\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:public/command-center.html:203:    function parseCSV(text) {\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:public/command-center.html:219:        importError: 'This CSV is not a recognized trade-result or signal export. Raw OHLCV candles are market history, not trade results; replay them through the backtester before importing its results.'\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:public/command-center.html:518:    // CHANGE 2026-04-22: leaderboard view for matrix-sweep CSVs\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:public/command-center.html:766:      const reader = new FileReader();\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:public/command-center.html:768:        const parsed = parseCSV(e.target.result);\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:public/command-center.html:778:      reader.readAsText(file);\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:public/command-center.html:789:      dz.addEventListener('click', () => { const inp = document.createElement('input'); inp.type = 'file'; inp.accept = '.csv,.tsv,.txt'; inp.onchange = e => { if (e.target.files[0]) handleFile(e.target.files[0]); }; inp.click(); });\n",
+    "stderr": ""
+  },
+  {
+    "name": "native-field-producers",
+    "argv": [
+      "git",
+      "grep",
+      "-n",
+      "-E",
+      "confidenceContributors|confidence_contributors|mtfConfluenceSnapshot",
+      "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+      "--",
+      "core/BacktestRecorder.js",
+      "core/TradingLoop.js",
+      "core/OrderExecutor.js",
+      "core/StrategyOrchestrator.js",
+      "run-empire-v2.js"
+    ],
+    "exitCode": 0,
+    "stdout": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:core/BacktestRecorder.js:233:            trade.mtfConfluenceSnapshot ?? trade.frozenExitPolicy?.mtfConfluenceSnapshot\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:core/BacktestRecorder.js:296:            confidenceContributors: BacktestRecorder.contributorNames(winnerDecisionAttribution),\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:core/BacktestRecorder.js:297:            mtfConfluenceSnapshot: rawMtfConfluenceSnapshot,\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:core/BacktestRecorder.js:480:            'confidence_contributors',\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:core/BacktestRecorder.js:546:            t.confidenceContributors ?? '',\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:core/BacktestRecorder.js:547:            t.mtfConfluenceSnapshot?.direction ?? '',\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:core/BacktestRecorder.js:548:            t.mtfConfluenceSnapshot?.confluenceScore ?? t.mtfConfluenceSnapshot?.score ?? '',\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:core/BacktestRecorder.js:549:            t.mtfConfluenceSnapshot?.confidence ?? '',\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:core/BacktestRecorder.js:550:            Array.isArray(t.mtfConfluenceSnapshot?.readyTimeframes) ? t.mtfConfluenceSnapshot.readyTimeframes.join('|') : '',\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:core/OrderExecutor.js:2598:      mtfConfluenceSnapshot: orchResult.mtfConfluenceSnapshot || null,\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:core/OrderExecutor.js:4717:                mtfConfluenceSnapshot: buyTrade.frozenExitPolicy?.mtfConfluenceSnapshot ?? null,\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:core/OrderExecutor.js:5332:              mtfConfluenceSnapshot: shortTrade.frozenExitPolicy?.mtfConfluenceSnapshot ?? null,\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:core/StrategyOrchestrator.js:2785:    const mtfConfluenceSnapshot = this._getCachedMtfConfluenceSnapshot();\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:core/StrategyOrchestrator.js:2861:        mtfConfluenceSnapshot,\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:core/StrategyOrchestrator.js:3022:      mtfConfluenceSnapshot,\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:core/TradingLoop.js:608:        mtfConfluenceSnapshot: orchResult?.mtfConfluenceSnapshot || null,\n",
+    "stderr": ""
+  },
+  {
+    "name": "export-callers",
+    "argv": [
+      "git",
+      "grep",
+      "-n",
+      "-E",
+      "Long SL|Short SL|MT4 reports|TradingView Signals|exportCSV|exportToCSV",
+      "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+      "--",
+      "public/command-center.html",
+      "core/BacktestRecorder.js",
+      "core/BacktestRunner.js",
+      "run-empire-v2.js",
+      "tools"
+    ],
+    "exitCode": 0,
+    "stdout": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:core/BacktestRecorder.js:424:    exportCSV(filepath = './backtest-trades.csv') {\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:core/BacktestRunner.js:786:        this.ctx.backtestRecorder.exportCSV(csvPath);\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:public/command-center.html:111:      <div class=\"dropzone-sub\">OGZPrime results \u00b7 TradingView signals \u00b7 MT4 reports</div>\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:public/command-center.html:410:          sl: isLong ? (Number(r['Long SL']) || 0) : (Number(r['Short SL']) || 0),\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:public/command-center.html:416:      return buildMetrics(trades.filter(t => t.exit > 0), 'TradingView Signals');\n",
+    "stderr": ""
+  },
+  {
+    "name": "named-pine-outputs",
+    "argv": [
+      "git",
+      "grep",
+      "-n",
+      "-E",
+      "VAH|VAL|Long SL|Short SL|plot\\(|export",
+      "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+      "--",
+      "pinescript/SmartMoneySweep-v4.pine"
+    ],
+    "exitCode": 0,
+    "stdout": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:pinescript/SmartMoneySweep-v4.pine:59:showVPLines     = input.bool(true, \"Show VAH/VAL/POC\")\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:pinescript/SmartMoneySweep-v4.pine:69:// STEP 1: VOLUME PROFILE \u2014 VAH / VAL / POC\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:pinescript/SmartMoneySweep-v4.pine:308:nearVAH = math.abs(close[1] - vahPrice) / vahPrice * 100 < 0.5\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:pinescript/SmartMoneySweep-v4.pine:309:nearVAL = math.abs(close[1] - valPrice) / valPrice * 100 < 0.5\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:pinescript/SmartMoneySweep-v4.pine:310:priorInsideProgress = (nearVAH or nearVAL) and not priorInsideMet\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:pinescript/SmartMoneySweep-v4.pine:337:// Sweeps at VAH, VAL, IVB levels, AND LVN levels\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:pinescript/SmartMoneySweep-v4.pine:492:// High conviction = ATR high or VAH/VWAP, whichever is closer\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:pinescript/SmartMoneySweep-v4.pine:631:plot(showVPLines ? vahPrice : na, \"VAH\", color=color.new(color.red, 30), linewidth=2, style=plot.style_stepline)\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:pinescript/SmartMoneySweep-v4.pine:632:plot(showVPLines ? valPrice : na, \"VAL\", color=color.new(color.green, 30), linewidth=2, style=plot.style_stepline)\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:pinescript/SmartMoneySweep-v4.pine:633:plot(showVPLines ? pocPrice : na, \"POC\", color=color.new(color.orange, 30), linewidth=2, style=plot.style_stepline)\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:pinescript/SmartMoneySweep-v4.pine:636:plot(showVPLines and array.size(lvnLevels) > 0 ? array.get(lvnLevels, 0) : na, \"LVN 1\", color=color.new(color.gray, 50), linewidth=1, style=plot.style_cross)\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:pinescript/SmartMoneySweep-v4.pine:637:plot(showVPLines and array.size(lvnLevels) > 1 ? array.get(lvnLevels, 1) : na, \"LVN 2\", color=color.new(color.gray, 50), linewidth=1, style=plot.style_cross)\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:pinescript/SmartMoneySweep-v4.pine:638:plot(showVPLines and array.size(lvnLevels) > 2 ? array.get(lvnLevels, 2) : na, \"LVN 3\", color=color.new(color.gray, 50), linewidth=1, style=plot.style_cross)\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:pinescript/SmartMoneySweep-v4.pine:639:plot(showVPLines and array.size(lvnLevels) > 3 ? array.get(lvnLevels, 3) : na, \"LVN 4\", color=color.new(color.gray, 50), linewidth=1, style=plot.style_cross)\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:pinescript/SmartMoneySweep-v4.pine:640:plot(showVPLines and array.size(lvnLevels) > 4 ? array.get(lvnLevels, 4) : na, \"LVN 5\", color=color.new(color.gray, 50), linewidth=1, style=plot.style_cross)\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:pinescript/SmartMoneySweep-v4.pine:643:plot(showIVB and ivbLocked ? ivbHigh : na, \"IVB High\", color=color.new(color.blue, 30), linewidth=2, style=plot.style_stepline)\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:pinescript/SmartMoneySweep-v4.pine:644:plot(showIVB and ivbLocked ? ivbLow : na, \"IVB Low\", color=color.new(color.blue, 30), linewidth=2, style=plot.style_stepline)\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:pinescript/SmartMoneySweep-v4.pine:645:plot(showIVB and ivbLocked ? ivbMid : na, \"IVB Mid\", color=color.new(color.blue, 60), linewidth=1, style=plot.style_cross)\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:pinescript/SmartMoneySweep-v4.pine:648:plot(showVWAP ? vwapVal : na, \"VWAP\", color=color.new(color.purple, 30), linewidth=1)\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:pinescript/SmartMoneySweep-v4.pine:649:plot(showVWAP ? vwapUpper : na, \"VWAP+1\u03c3\", color=color.new(color.purple, 60), linewidth=1, style=plot.style_cross)\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:pinescript/SmartMoneySweep-v4.pine:650:plot(showVWAP ? vwapLower : na, \"VWAP-1\u03c3\", color=color.new(color.purple, 60), linewidth=1, style=plot.style_cross)\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:pinescript/SmartMoneySweep-v4.pine:666:plot(showSLTP and strategy.position_size > 0 ? activeSL : na, \"Long SL\", color=color.red, linewidth=1, style=plot.style_linebr)\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:pinescript/SmartMoneySweep-v4.pine:667:plot(showSLTP and strategy.position_size > 0 ? takeProfit : na, \"Long TP\", color=color.green, linewidth=1, style=plot.style_linebr)\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:pinescript/SmartMoneySweep-v4.pine:668:plot(showSLTP and strategy.position_size < 0 ? activeSL : na, \"Short SL\", color=color.red, linewidth=1, style=plot.style_linebr)\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:pinescript/SmartMoneySweep-v4.pine:669:plot(showSLTP and strategy.position_size < 0 ? takeProfit : na, \"Short TP\", color=color.green, linewidth=1, style=plot.style_linebr)\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:pinescript/SmartMoneySweep-v4.pine:674:    table.cell(cTable, 0, 0, \"VAH\", text_color=color.red, text_size=size.small)\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:pinescript/SmartMoneySweep-v4.pine:678:    table.cell(cTable, 0, 2, \"VAL\", text_color=color.green, text_size=size.small)\n",
+    "stderr": ""
+  },
+  {
+    "name": "ui-links",
+    "argv": [
+      "git",
+      "grep",
+      "-n",
+      "-E",
+      "command-center\\.html|/command-center",
+      "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+      "--",
+      "ogzprime-ssl-server.js",
+      "package.json",
+      "public"
+    ],
+    "exitCode": 0,
+    "stdout": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:public/_ds/ogzprime-design-system-802711b8-5fec-4a65-9ea6-0c4f5160d99c/_ds_bundle.js:1647:      subtitle: 'Navigate to /command-center for backtest CSVs',\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:public/_ds/ogzprime-design-system-802711b8-5fec-4a65-9ea6-0c4f5160d99c/_ds_bundle.js:1651:        window.location.href = '/command-center';\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:public/_ds/ogzprime-design-system-802711b8-5fec-4a65-9ea6-0c4f5160d99c/readme.md:37:| Command Center (`command-center.html`) | backtest analysis tool | Outfit + JetBrains Mono, gold-forward variant |\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:public/_ds/ogzprime-design-system-802711b8-5fec-4a65-9ea6-0c4f5160d99c/readme.md:53:  - `public/command-center.html` \u2014 backtest analysis tool (gold variant)\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:public/_ds/ogzprime-design-system-802711b8-5fec-4a65-9ea6-0c4f5160d99c/tokens/colors.css:4:   the v2 trading dashboard (unified-dashboard-v2.html), and command-center.html.\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:public/features.html:215:        <a href=\"command-center.html\" style=\"font-family:'JetBrains Mono',monospace; font-size:12px; color:#ffd700; text-decoration:none;\">Try it now \u2192</a>\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:public/features.html:291:    <a href=\"command-center.html\" style=\"color:#f87171; text-decoration:none;\">Command Center</a>\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:public/index.html:88:      <a href=\"command-center.html\" style=\"font-family:'JetBrains Mono',monospace; font-size:13px; color:#ffd700; text-decoration:none;\">Analyze your backtest \u2192</a>\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:public/index.html:206:    <a href=\"command-center.html\" style=\"color:#f87171; text-decoration:none;\">Command Center</a>\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:public/js/command-palette.js:599:            subtitle: 'Navigate to /command-center for backtest CSVs',\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:public/js/command-palette.js:602:            run: () => { window.location.href = '/command-center'; }\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:public/pricing.html:147:    <a href=\"command-center.html\" style=\"color:#f87171; text-decoration:none;\">Command Center</a>\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:public/proof.html:171:    <a href=\"command-center.html\" style=\"color:#f87171; text-decoration:none;\">Command Center</a>\nc62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3:public/robots.txt:4:Disallow: /command-center.html\n",
+    "stderr": ""
+  },
+  {
+    "name": "named-language-producer-candidate-names",
+    "scope": "Tracked names at pinned commit only; .pine/.mq4/.mq5 suffixes outside ogz-meta/node_modules/.git; contents not read by this enumeration.",
+    "paths": [
+      "pine-transpiler/corpus/01-squeeze-momentum.pine",
+      "pine-transpiler/corpus/02-wavetrend.pine",
+      "pine-transpiler/corpus/03-supertrend.pine",
+      "pine-transpiler/corpus/04-ssl-channel.pine",
+      "pine-transpiler/corpus/05-hull-suite.pine",
+      "pine-transpiler/corpus/06-qqe-mod.pine",
+      "pine-transpiler/corpus/07-vumanchu-cipher-b.pine",
+      "pine-transpiler/corpus/09-madrid-ribbon.pine",
+      "pine-transpiler/corpus/10-macd-strategy.pine",
+      "pine-transpiler/corpus/11-chandelier-exit.pine",
+      "pine-transpiler/corpus/12-range-filter.pine",
+      "pine-transpiler/corpus/13-waddah-attar-explosion.pine",
+      "pine-transpiler/corpus/14-traders-dynamic-index.pine",
+      "pine-transpiler/corpus/15-fisher-transform.pine",
+      "pine-transpiler/corpus/16-mavilimw.pine",
+      "pine-transpiler/corpus/17-braid-filter.pine",
+      "pine-transpiler/corpus/18-supertrend-strategy.pine",
+      "pine-transpiler/corpus/19-cm-williams-vix-fix.pine",
+      "pine-transpiler/corpus/20-rsi-strategy.pine",
+      "pine-transpiler/corpus/21-ichimoku-cloud.pine",
+      "pine-transpiler/corpus/22-bollinger-bands-strategy.pine",
+      "pine-transpiler/corpus/23-adx-and-di.pine",
+      "pine-transpiler/corpus/24-stochastic-rsi.pine",
+      "pine-transpiler/corpus/25-parabolic-sar-strategy.pine",
+      "pine-transpiler/probes/tv-semantics-probe.pine",
+      "pinescript/SmartMoneySweep-v4.pine"
+    ]
+  }
+]

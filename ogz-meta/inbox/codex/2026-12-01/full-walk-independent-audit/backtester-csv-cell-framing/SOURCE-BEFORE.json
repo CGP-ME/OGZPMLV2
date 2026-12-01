@@ -1,0 +1,12 @@
+{
+  "capturedAtUtc": "2026-12-01T22:51:34.274825+00:00",
+  "path": "public/command-center.html",
+  "sha256": "f04a5c2a895fc07b4861bc0d179782443c7dfcea477958eecf8d90bc8a8f5021",
+  "bytes": 48345,
+  "lines": 806,
+  "branch": "codex/archive-legacy-env",
+  "head": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+  "trackedStatus": "clean",
+  "proposalSha256": "ee2bb0c133e5d052cdd2a1db0be754762b2374445ca2eb472bf75def82c243b4",
+  "acceptedAddendumSha256": "0574e5ccbb1204c5b18aaa00af0bcee0c11a995d719b15b12f9827ac768d3696"
+}

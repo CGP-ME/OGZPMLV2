@@ -1,0 +1,138 @@
+{
+  "createdAtUtc": "2026-12-01T22:51:58.063498+00:00",
+  "question": "How can CSV/TSV cell and row handling corrupt an imported result or fail before saving it?",
+  "phase": "Independent existing-source baseline; no candidate or author evidence review",
+  "commit": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+  "sources": [
+    {
+      "commit": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+      "path": "public/command-center.html",
+      "sha256": "f04a5c2a895fc07b4861bc0d179782443c7dfcea477958eecf8d90bc8a8f5021",
+      "bytes": 48345,
+      "lines": 806,
+      "blob": "98831be8ed9e9a7d6be0bcca5e35da162d25a75a"
+    },
+    {
+      "commit": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+      "path": "core/BacktestRecorder.js",
+      "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "bytes": 34825,
+      "lines": 806,
+      "blob": "081ba492a6fc60e44f6f98df5a3ef2a1eb404e44"
+    },
+    {
+      "commit": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+      "path": "core/BacktestRunner.js",
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "bytes": 45234,
+      "lines": 830,
+      "blob": "2b59675f4243dacec8d8ae5d0d0dbc1aedd93df5"
+    },
+    {
+      "commit": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+      "path": "tools/matrix-sweep.js",
+      "sha256": "df9016ea62a5faf74907867007bdba9022f0ee013efb2c6f1c7a611e9f7e0579",
+      "bytes": 61015,
+      "lines": 1347,
+      "blob": "b85a183aaa1529e8b8b71bcf2547b0078f1b1ef5"
+    },
+    {
+      "commit": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+      "path": "pinescript/SmartMoneySweep-v4.pine",
+      "sha256": "e6ba157b99e39e2701098bee227bc9396fbb0058f54f6066c9fc9909593a4a90",
+      "bytes": 35030,
+      "lines": 707,
+      "blob": "0e198584e2b33826a63e52a4752fdff880ee16b4"
+    }
+  ],
+  "readRanges": [
+    {
+      "path": "public/command-center.html",
+      "ranges": [
+        [
+          100,
+          806
+        ]
+      ],
+      "coverage": "All embedded script, UI import controls and save/render/event callers; CSS/head 1-99 not read."
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "ranges": [
+        [
+          1,
+          115
+        ],
+        [
+          220,
+          307
+        ],
+        [
+          416,
+          565
+        ]
+      ],
+      "coverage": "Text field origins and export header/cell/row encoding; no trading-engine audit."
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "ranges": [
+        [
+          766,
+          795
+        ]
+      ],
+      "coverage": "Actual recorder CSV export call only."
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "ranges": [
+        [
+          350,
+          397
+        ],
+        [
+          470,
+          569
+        ],
+        [
+          571,
+          604
+        ],
+        [
+          1064,
+          1080
+        ]
+      ],
+      "coverage": "Generated labels and aggregate CSV writer only; other matching grep lines are navigation evidence."
+    },
+    {
+      "path": "pinescript/SmartMoneySweep-v4.pine",
+      "ranges": [
+        [
+          625,
+          670
+        ]
+      ],
+      "coverage": "Named local plot/shape outputs only; no Pine strategy or third-party exporter semantics review."
+    }
+  ],
+  "alignmentContinuityFile": "ALIGNMENT-CONTINUITY.json",
+  "alignmentContinuitySha256": "27361b4ae83bdff2d13fde7ee5f9fa8cfe265861d301e50a86b4c4970ffaf42c",
+  "returningExposure": "Prior independent Pine/native/Phase10/Matrix work and original bundle/R1/R2/Lab reviews are known; their findings were not read for this baseline. Current source was independently read at the released commit. No backtester-csv-money-contract or backtester-csv-cell-framing author packet opened.",
+  "incidentalNavigationExposure": "Bounded public caller grep returned generated design-system bundle/readme link references and navigation links; no such document was opened and these matches do not support parser findings.",
+  "notRead": [
+    "Author proposals/results/fixtures for CSV money or cell framing",
+    "Any later candidate or changing working command-center file",
+    "Real imported files, account/state/journals/credentials/banks/PM2",
+    "External TradingView/MT4 export specifications or third-party monetary semantics",
+    "Whole execution engines or historical research packets"
+  ],
+  "method": "Static source reading and SHA/Git-object identity capture only; examples are reasoned text, not executed fixtures.",
+  "truncation": "No output truncated in this baseline review.",
+  "newTargetExecutionOrImports": false,
+  "providersOrRuntimeCalls": false,
+  "newTestsOrExtraAgents": false,
+  "sourceOrGitMutations": false,
+  "writeBoundary": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-cell-framing/review/independent-b/baseline"
+}

@@ -1,0 +1,10 @@
+{
+  "beforeSha256": "f04a5c2a895fc07b4861bc0d179782443c7dfcea477958eecf8d90bc8a8f5021",
+  "candidateSha256": "ebe1634ed6905d02d23a383df017b0bf3cbeb01c4fdcd37e45e281d266a5ef58",
+  "harnessReuse": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-money-contract/fixtures/page-money-current.cjs",
+    "sha256": "63221c354ea5994eb032ad9f82a04f058e06561d8a20e0d47d01ece59bb41b31",
+    "adaptation": "Reuse element, boot, inspect, reopen functions with script supplied as an argument instead of a global inline body. No page function replaced."
+  },
+  "candidate01NotExecuted": true
+}

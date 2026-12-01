@@ -1,0 +1,253 @@
+{
+  "authorFreezeSha256": "e7cee343620cdf7630eef06a7df564a320aa2ee5b018ba5765b15419a2b63de7",
+  "artifactCount": 35,
+  "totalBytes": 3357843,
+  "allMatched": true,
+  "artifacts": [
+    {
+      "path": "ACCEPTED-ADDENDUM.md",
+      "expectedSha256": "0574e5ccbb1204c5b18aaa00af0bcee0c11a995d719b15b12f9827ac768d3696",
+      "actualSha256": "0574e5ccbb1204c5b18aaa00af0bcee0c11a995d719b15b12f9827ac768d3696",
+      "bytes": 1728,
+      "matched": true
+    },
+    {
+      "path": "ATTEMPTS.json",
+      "expectedSha256": "7b0f5c512c05a088fe7fa191262f154ab0af93325703a9269a4e85b768f7fac1",
+      "actualSha256": "7b0f5c512c05a088fe7fa191262f154ab0af93325703a9269a4e85b768f7fac1",
+      "bytes": 700,
+      "matched": true
+    },
+    {
+      "path": "BASELINE-CLARIFICATION.md",
+      "expectedSha256": "a3f847d9351c77da18fc152e7e3eb681ffe04fa2e4b2ee3be3fd0ba03a0074ea",
+      "actualSha256": "a3f847d9351c77da18fc152e7e3eb681ffe04fa2e4b2ee3be3fd0ba03a0074ea",
+      "bytes": 887,
+      "matched": true
+    },
+    {
+      "path": "BLANK-RECORD-REFINEMENT.md",
+      "expectedSha256": "07180d320a546f781c57de5be865f3a224a2b48336935f3dc69c40b41fcfa5a5",
+      "actualSha256": "07180d320a546f781c57de5be865f3a224a2b48336935f3dc69c40b41fcfa5a5",
+      "bytes": 1059,
+      "matched": true
+    },
+    {
+      "path": "CANDIDATE-01.patch",
+      "expectedSha256": "a5f961c82836c9ac2b1938fcfa5e51ecd16ea29d594b9b6b50ed171a7c9aeed9",
+      "actualSha256": "a5f961c82836c9ac2b1938fcfa5e51ecd16ea29d594b9b6b50ed171a7c9aeed9",
+      "bytes": 5624,
+      "matched": true
+    },
+    {
+      "path": "CANDIDATE.patch",
+      "expectedSha256": "916e1f9bd7b6cfaff8b14b34014fd08b01cad052dea4866e6fa15813a3a9c15e",
+      "actualSha256": "916e1f9bd7b6cfaff8b14b34014fd08b01cad052dea4866e6fa15813a3a9c15e",
+      "bytes": 5668,
+      "matched": true
+    },
+    {
+      "path": "CASE-SUMMARY.json",
+      "expectedSha256": "e926ac3296c064b7547c1520b8c5c645c71ea72d7078a91a74a530e178447d55",
+      "actualSha256": "e926ac3296c064b7547c1520b8c5c645c71ea72d7078a91a74a530e178447d55",
+      "bytes": 58232,
+      "matched": true
+    },
+    {
+      "path": "FINAL-MANIFEST.md",
+      "expectedSha256": "75dcd473920a4ed2f9dc400019cc55f8eed6a4bf9a4ecb3f1b01c6393a9e676e",
+      "actualSha256": "75dcd473920a4ed2f9dc400019cc55f8eed6a4bf9a4ecb3f1b01c6393a9e676e",
+      "bytes": 1447,
+      "matched": true
+    },
+    {
+      "path": "FREEZE-SCOPE-CORRECTION.md",
+      "expectedSha256": "c1d1092d1e3b8bd67c0aa0a164dbabace9d9ced4953503982ff755b1fc7d66ad",
+      "actualSha256": "c1d1092d1e3b8bd67c0aa0a164dbabace9d9ced4953503982ff755b1fc7d66ad",
+      "bytes": 1691,
+      "matched": true
+    },
+    {
+      "path": "FREEZE.json",
+      "expectedSha256": "1ca1c62439459ec23b690b6eeada9bba866acfb50e9be12151a870e5e24511e9",
+      "actualSha256": "1ca1c62439459ec23b690b6eeada9bba866acfb50e9be12151a870e5e24511e9",
+      "bytes": 9555,
+      "matched": true
+    },
+    {
+      "path": "MANIFEST.md",
+      "expectedSha256": "8720acac9d34dd44cf45f8cff60cd8ace0ab24a1ac21bc9fb92d3dcddb76f8c1",
+      "actualSha256": "8720acac9d34dd44cf45f8cff60cd8ace0ab24a1ac21bc9fb92d3dcddb76f8c1",
+      "bytes": 961,
+      "matched": true
+    },
+    {
+      "path": "PREPARATION-IDENTITIES.json",
+      "expectedSha256": "e6f00a61f4e153c3139d296446fc77a0164b280548b8e1771130c96ac8a7cc64",
+      "actualSha256": "e6f00a61f4e153c3139d296446fc77a0164b280548b8e1771130c96ac8a7cc64",
+      "bytes": 7582,
+      "matched": true
+    },
+    {
+      "path": "PROPOSED-SCOPE.md",
+      "expectedSha256": "ee2bb0c133e5d052cdd2a1db0be754762b2374445ca2eb472bf75def82c243b4",
+      "actualSha256": "ee2bb0c133e5d052cdd2a1db0be754762b2374445ca2eb472bf75def82c243b4",
+      "bytes": 9039,
+      "matched": true
+    },
+    {
+      "path": "RESULTS.md",
+      "expectedSha256": "ee1ac9518492d5677546e97d915d9262855de1785d849fe78eab7cfbd9fe0840",
+      "actualSha256": "ee1ac9518492d5677546e97d915d9262855de1785d849fe78eab7cfbd9fe0840",
+      "bytes": 8599,
+      "matched": true
+    },
+    {
+      "path": "SOURCE-BEFORE.json",
+      "expectedSha256": "5a509d02986aad7f4e8dddfbd9cfa0de28da6f7cd8aecb833c83edc24c959197",
+      "actualSha256": "5a509d02986aad7f4e8dddfbd9cfa0de28da6f7cd8aecb833c83edc24c959197",
+      "bytes": 518,
+      "matched": true
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "expectedSha256": "39e0fc566d96e4b2d6dccfb930685a8c7738854e94f31e16b526d408c3b57228",
+      "actualSha256": "39e0fc566d96e4b2d6dccfb930685a8c7738854e94f31e16b526d408c3b57228",
+      "bytes": 10045,
+      "matched": true
+    },
+    {
+      "path": "capture-run.py",
+      "expectedSha256": "0fd068fd1aca61cc30097b74b0a10cccf9e7dfec82a74a29b98e4fab38291480",
+      "actualSha256": "0fd068fd1aca61cc30097b74b0a10cccf9e7dfec82a74a29b98e4fab38291480",
+      "bytes": 2873,
+      "matched": true
+    },
+    {
+      "path": "fixtures/before-command-center.html",
+      "expectedSha256": "f04a5c2a895fc07b4861bc0d179782443c7dfcea477958eecf8d90bc8a8f5021",
+      "actualSha256": "f04a5c2a895fc07b4861bc0d179782443c7dfcea477958eecf8d90bc8a8f5021",
+      "bytes": 48345,
+      "matched": true
+    },
+    {
+      "path": "fixtures/browser-harness.cjs",
+      "expectedSha256": "ef8d737699c746f507bd509fbe34ec4b6a5d9fd00531bb63eafdd3151f52fda0",
+      "actualSha256": "ef8d737699c746f507bd509fbe34ec4b6a5d9fd00531bb63eafdd3151f52fda0",
+      "bytes": 3967,
+      "matched": true
+    },
+    {
+      "path": "fixtures/candidate-01-command-center.html",
+      "expectedSha256": "78579db83948755518e868c1cd0a06b122594522357285f4d54d4d1fb1231420",
+      "actualSha256": "78579db83948755518e868c1cd0a06b122594522357285f4d54d4d1fb1231420",
+      "bytes": 51325,
+      "matched": true
+    },
+    {
+      "path": "fixtures/candidate-command-center.html",
+      "expectedSha256": "ebe1634ed6905d02d23a383df017b0bf3cbeb01c4fdcd37e45e281d266a5ef58",
+      "actualSha256": "ebe1634ed6905d02d23a383df017b0bf3cbeb01c4fdcd37e45e281d266a5ef58",
+      "bytes": 51369,
+      "matched": true
+    },
+    {
+      "path": "fixtures/cell-framing.cjs",
+      "expectedSha256": "a065f27b26667276329ec7d54b7c9defebc5dda571045c3bc3f2ced66b1a5904",
+      "actualSha256": "a065f27b26667276329ec7d54b7c9defebc5dda571045c3bc3f2ced66b1a5904",
+      "bytes": 11672,
+      "matched": true
+    },
+    {
+      "path": "fixtures/controls.json",
+      "expectedSha256": "0c1bc45758b67a11f7b528ca9c57722dd698476f93261af5b3f2187e08fc659e",
+      "actualSha256": "0c1bc45758b67a11f7b528ca9c57722dd698476f93261af5b3f2187e08fc659e",
+      "bytes": 5298,
+      "matched": true
+    },
+    {
+      "path": "fixtures/identities.json",
+      "expectedSha256": "ac19c32b18a77629b3ee27cb35d601f448504b512a5b9cb17955d7a0872e2369",
+      "actualSha256": "ac19c32b18a77629b3ee27cb35d601f448504b512a5b9cb17955d7a0872e2369",
+      "bytes": 619,
+      "matched": true
+    },
+    {
+      "path": "runs/before-after-01/INVOCATION.json",
+      "expectedSha256": "42e781f7d38b99016e7bb759d98878be32f398495b50d9634f5fb313338ba18f",
+      "actualSha256": "42e781f7d38b99016e7bb759d98878be32f398495b50d9634f5fb313338ba18f",
+      "bytes": 3271,
+      "matched": true
+    },
+    {
+      "path": "runs/before-after-01/OBSERVATIONS.json",
+      "expectedSha256": "57bcebdbe44ab8ba28cabdce5f7dd1c261cab9d0ef9581109cd273a7c1bd331e",
+      "actualSha256": "57bcebdbe44ab8ba28cabdce5f7dd1c261cab9d0ef9581109cd273a7c1bd331e",
+      "bytes": 1466741,
+      "matched": true
+    },
+    {
+      "path": "runs/before-after-01/STATUS.json",
+      "expectedSha256": "36107f0e8f393ff9114ce65569c0c070e8e7e4c594c01ed962dab7c1dcccad10",
+      "actualSha256": "36107f0e8f393ff9114ce65569c0c070e8e7e4c594c01ed962dab7c1dcccad10",
+      "bytes": 887,
+      "matched": true
+    },
+    {
+      "path": "runs/before-after-01/fixtures/before-command-center.html",
+      "expectedSha256": "f04a5c2a895fc07b4861bc0d179782443c7dfcea477958eecf8d90bc8a8f5021",
+      "actualSha256": "f04a5c2a895fc07b4861bc0d179782443c7dfcea477958eecf8d90bc8a8f5021",
+      "bytes": 48345,
+      "matched": true
+    },
+    {
+      "path": "runs/before-after-01/fixtures/browser-harness.cjs",
+      "expectedSha256": "ef8d737699c746f507bd509fbe34ec4b6a5d9fd00531bb63eafdd3151f52fda0",
+      "actualSha256": "ef8d737699c746f507bd509fbe34ec4b6a5d9fd00531bb63eafdd3151f52fda0",
+      "bytes": 3967,
+      "matched": true
+    },
+    {
+      "path": "runs/before-after-01/fixtures/candidate-command-center.html",
+      "expectedSha256": "ebe1634ed6905d02d23a383df017b0bf3cbeb01c4fdcd37e45e281d266a5ef58",
+      "actualSha256": "ebe1634ed6905d02d23a383df017b0bf3cbeb01c4fdcd37e45e281d266a5ef58",
+      "bytes": 51369,
+      "matched": true
+    },
+    {
+      "path": "runs/before-after-01/fixtures/cell-framing.cjs",
+      "expectedSha256": "a065f27b26667276329ec7d54b7c9defebc5dda571045c3bc3f2ced66b1a5904",
+      "actualSha256": "a065f27b26667276329ec7d54b7c9defebc5dda571045c3bc3f2ced66b1a5904",
+      "bytes": 11672,
+      "matched": true
+    },
+    {
+      "path": "runs/before-after-01/fixtures/controls.json",
+      "expectedSha256": "0c1bc45758b67a11f7b528ca9c57722dd698476f93261af5b3f2187e08fc659e",
+      "actualSha256": "0c1bc45758b67a11f7b528ca9c57722dd698476f93261af5b3f2187e08fc659e",
+      "bytes": 5298,
+      "matched": true
+    },
+    {
+      "path": "runs/before-after-01/fixtures/identities.json",
+      "expectedSha256": "ac19c32b18a77629b3ee27cb35d601f448504b512a5b9cb17955d7a0872e2369",
+      "actualSha256": "ac19c32b18a77629b3ee27cb35d601f448504b512a5b9cb17955d7a0872e2369",
+      "bytes": 619,
+      "matched": true
+    },
+    {
+      "path": "runs/before-after-01/stderr.log",
+      "expectedSha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "actualSha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "matched": true
+    },
+    {
+      "path": "runs/before-after-01/stdout.log",
+      "expectedSha256": "5815d7fccab9f1491fdcbf287d0f2e8d2a02ebadc9a02f66cee4ed4b28ed5af2",
+      "actualSha256": "5815d7fccab9f1491fdcbf287d0f2e8d2a02ebadc9a02f66cee4ed4b28ed5af2",
+      "bytes": 1466777,
+      "matched": true
+    }
+  ]
+}

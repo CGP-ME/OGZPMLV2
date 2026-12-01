@@ -1,0 +1,284 @@
+{
+  "createdAtUtc": "2026-12-01T23:19:04.186827+00:00",
+  "phase": "Evidence review released after immutable independent candidate source freeze",
+  "reviewTree": "1d6d220d404d4f59159f739335d80b1615c09651",
+  "reviewBase": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+  "authorFreeze": {
+    "path": "../../../AUTHOR-FREEZE.json",
+    "sha256": "e7cee343620cdf7630eef06a7df564a320aa2ee5b018ba5765b15419a2b63de7",
+    "membersVerified": 35
+  },
+  "fullRelevantReads": [
+    {
+      "path": "AUTHOR-FREEZE.json",
+      "sha256": "e7cee343620cdf7630eef06a7df564a320aa2ee5b018ba5765b15419a2b63de7",
+      "bytes": 6566,
+      "lines": 196,
+      "readCoverage": "Full text/source/structured metadata read, lines 1-196"
+    },
+    {
+      "path": "FREEZE-SCOPE-CORRECTION.md",
+      "sha256": "c1d1092d1e3b8bd67c0aa0a164dbabace9d9ced4953503982ff755b1fc7d66ad",
+      "bytes": 1691,
+      "lines": 9,
+      "readCoverage": "Full text/source/structured metadata read, lines 1-9"
+    },
+    {
+      "path": "RESULTS.md",
+      "sha256": "ee1ac9518492d5677546e97d915d9262855de1785d849fe78eab7cfbd9fe0840",
+      "bytes": 8599,
+      "lines": 45,
+      "readCoverage": "Full text/source/structured metadata read, lines 1-45"
+    },
+    {
+      "path": "capture-run.py",
+      "sha256": "0fd068fd1aca61cc30097b74b0a10cccf9e7dfec82a74a29b98e4fab38291480",
+      "bytes": 2873,
+      "lines": 66,
+      "readCoverage": "Full text/source/structured metadata read, lines 1-66"
+    },
+    {
+      "path": "fixtures/browser-harness.cjs",
+      "sha256": "ef8d737699c746f507bd509fbe34ec4b6a5d9fd00531bb63eafdd3151f52fda0",
+      "bytes": 3967,
+      "lines": 94,
+      "readCoverage": "Full text/source/structured metadata read, lines 1-94"
+    },
+    {
+      "path": "fixtures/cell-framing.cjs",
+      "sha256": "a065f27b26667276329ec7d54b7c9defebc5dda571045c3bc3f2ced66b1a5904",
+      "bytes": 11672,
+      "lines": 156,
+      "readCoverage": "Full text/source/structured metadata read, lines 1-156"
+    },
+    {
+      "path": "fixtures/controls.json",
+      "sha256": "0c1bc45758b67a11f7b528ca9c57722dd698476f93261af5b3f2187e08fc659e",
+      "bytes": 5298,
+      "lines": 14,
+      "readCoverage": "Full text/source/structured metadata read, lines 1-14"
+    },
+    {
+      "path": "fixtures/identities.json",
+      "sha256": "ac19c32b18a77629b3ee27cb35d601f448504b512a5b9cb17955d7a0872e2369",
+      "bytes": 619,
+      "lines": 10,
+      "readCoverage": "Full text/source/structured metadata read, lines 1-10"
+    },
+    {
+      "path": "runs/before-after-01/INVOCATION.json",
+      "sha256": "42e781f7d38b99016e7bb759d98878be32f398495b50d9634f5fb313338ba18f",
+      "bytes": 3271,
+      "lines": 71,
+      "readCoverage": "Full text/source/structured metadata read, lines 1-71"
+    },
+    {
+      "path": "runs/before-after-01/STATUS.json",
+      "sha256": "36107f0e8f393ff9114ce65569c0c070e8e7e4c594c01ed962dab7c1dcccad10",
+      "bytes": 887,
+      "lines": 24,
+      "readCoverage": "Full text/source/structured metadata read, lines 1-24"
+    },
+    {
+      "path": "runs/before-after-01/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "lines": 1,
+      "readCoverage": "Full text/source/structured metadata read, lines 1-1"
+    },
+    {
+      "path": "ATTEMPTS.json",
+      "sha256": "7b0f5c512c05a088fe7fa191262f154ab0af93325703a9269a4e85b768f7fac1",
+      "bytes": 700,
+      "lines": 23,
+      "readCoverage": "Full text/source/structured metadata read, lines 1-23"
+    },
+    {
+      "path": "SOURCE-BEFORE.json",
+      "sha256": "5a509d02986aad7f4e8dddfbd9cfa0de28da6f7cd8aecb833c83edc24c959197",
+      "bytes": 518,
+      "lines": 12,
+      "readCoverage": "Full text/source/structured metadata read, lines 1-12"
+    },
+    {
+      "path": "ACCEPTED-ADDENDUM.md",
+      "sha256": "0574e5ccbb1204c5b18aaa00af0bcee0c11a995d719b15b12f9827ac768d3696",
+      "bytes": 1728,
+      "lines": 12,
+      "readCoverage": "Full text/source/structured metadata read, lines 1-12"
+    },
+    {
+      "path": "BLANK-RECORD-REFINEMENT.md",
+      "sha256": "07180d320a546f781c57de5be865f3a224a2b48336935f3dc69c40b41fcfa5a5",
+      "bytes": 1059,
+      "lines": 7,
+      "readCoverage": "Full text/source/structured metadata read, lines 1-7"
+    },
+    {
+      "path": "BASELINE-CLARIFICATION.md",
+      "sha256": "a3f847d9351c77da18fc152e7e3eb681ffe04fa2e4b2ee3be3fd0ba03a0074ea",
+      "bytes": 887,
+      "lines": 5,
+      "readCoverage": "Full text/source/structured metadata read, lines 1-5"
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "sha256": "39e0fc566d96e4b2d6dccfb930685a8c7738854e94f31e16b526d408c3b57228",
+      "bytes": 10045,
+      "lines": 313,
+      "readCoverage": "Full text/source/structured metadata read, lines 1-313"
+    },
+    {
+      "path": "FINAL-MANIFEST.md",
+      "sha256": "75dcd473920a4ed2f9dc400019cc55f8eed6a4bf9a4ecb3f1b01c6393a9e676e",
+      "bytes": 1447,
+      "lines": 9,
+      "readCoverage": "Full text/source/structured metadata read, lines 1-9"
+    },
+    {
+      "path": "runs/before-after-01/stdout.log",
+      "sha256": "5815d7fccab9f1491fdcbf287d0f2e8d2a02ebadc9a02f66cee4ed4b28ed5af2",
+      "bytes": 1466777,
+      "lines": 16275,
+      "readCoverage": "Complete file decoded. Exact stdout payload/observation byte equality; all 37 cases inspected using bounded input/parsed/data/error reads and full-object saved/reopened comparisons; repeated HTML strings compared in full. Not graphical/browser visual acceptance."
+    },
+    {
+      "path": "runs/before-after-01/OBSERVATIONS.json",
+      "sha256": "57bcebdbe44ab8ba28cabdce5f7dd1c261cab9d0ef9581109cd273a7c1bd331e",
+      "bytes": 1466741,
+      "lines": 16273,
+      "readCoverage": "Complete file decoded. Exact stdout payload/observation byte equality; all 37 cases inspected using bounded input/parsed/data/error reads and full-object saved/reopened comparisons; repeated HTML strings compared in full. Not graphical/browser visual acceptance."
+    }
+  ],
+  "additionalPinnedSourceReads": [
+    {
+      "path": "scripts/test-isolated.py",
+      "tree": "1d6d220d404d4f59159f739335d80b1615c09651",
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "bytes": 6207,
+      "lines": 114,
+      "readRanges": [
+        [
+          1,
+          114
+        ]
+      ]
+    },
+    {
+      "path": "test/helpers/require-isolation.cjs",
+      "tree": "1d6d220d404d4f59159f739335d80b1615c09651",
+      "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "bytes": 853,
+      "lines": 17,
+      "readRanges": [
+        [
+          1,
+          17
+        ]
+      ]
+    }
+  ],
+  "productionPageReadBasis": {
+    "path": "../candidate/SOURCE-READ-MANIFEST.json",
+    "sha256": "68b18dae337fbbea7f388a4fb4c9542dedf7aa3d749acfbeb303ef1d98afe9f7",
+    "candidateFullPageAndInlineComparedToAuthorRun": true
+  },
+  "allAuthorArtifacts": {
+    "manifest": "AUTHOR-IDENTITY-VALIDATION.json",
+    "mode": "All 35 complete byte hashes/sizes checked; files not in fullRelevantReads are identity/custody-only unless their use is described in RUN-IDENTITY-VALIDATION.json. No claim to semantic reading of superseded proposals or historical narrative."
+  },
+  "exactSavedSyntheticCsvProvenance": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/nonzero-01/artifacts/results/runs/1796162663036-17-matrix-1796162660667-segv-56d3cd09-f52a-4f55-a78d-a1343d6d88ea/trades.csv",
+      "sha256": "1e74ac88a3fbb92625315d9a0c5a49aadd7d9016010e4a6be18c26d65b11bde6",
+      "mode": "Complete byte equality against copied csvText and actual run input; no new trading execution."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/nonzero-01/artifacts/results/matrix-native-streams-ec4e92dfacfa-RSI-conf-2026-12-01-1796162663263.csv",
+      "sha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37",
+      "mode": "Complete byte equality against copied csvText and actual run input; no new trading execution."
+    }
+  ],
+  "priorFreezes": [
+    {
+      "path": "../baseline/FREEZE.json",
+      "sha256": "7bfaf5e744fda4a7dc490eb9f984cf48d12795220f7c8f64ca0e01b02c9dd7dc",
+      "artifactCount": 12,
+      "allMembersUnchanged": true
+    },
+    {
+      "path": "../candidate/FREEZE.json",
+      "sha256": "7c89a7637968997ecd3299ea039d13db033b667f6b6b6c92aa70903927e72f5d",
+      "artifactCount": 9,
+      "allMembersUnchanged": true
+    }
+  ],
+  "operatingContinuity": {
+    "basis": "../candidate/ALIGNMENT-CONTINUITY.json",
+    "basisSha256": "dbace689021ef116a3e1e338ce349725ef32c5c09a4dee0fb45d669e5da11431",
+    "currentAllTenUnchanged": true,
+    "currentIdentities": [
+      {
+        "path": "AGENTS.md",
+        "sameHash": true
+      },
+      {
+        "path": "ogz-meta/AGENTS.md",
+        "sameHash": true
+      },
+      {
+        "path": "ogz-meta/Alignment/README.md",
+        "sameHash": true
+      },
+      {
+        "path": "ogz-meta/Alignment/TREY-DOCTRINE-FABLE-LANE.md",
+        "sameHash": true
+      },
+      {
+        "path": "ogz-meta/Alignment/TREY-RULINGS.md",
+        "sameHash": true
+      },
+      {
+        "path": "trai_brain/mercury-bridge/README.md",
+        "sameHash": true
+      },
+      {
+        "path": "mercury.ignore",
+        "sameHash": true
+      },
+      {
+        "path": "ogz-meta/ROUTING.md",
+        "sameHash": true
+      },
+      {
+        "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/ALIGNMENT-DISPATCH.md",
+        "sameHash": true
+      },
+      {
+        "path": "ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md",
+        "sameHash": true
+      }
+    ]
+  },
+  "truncationRecovery": {
+    "initialObservationDisplayTruncated": true,
+    "detail": "Initial combined metadata/observation display exceeded output budget. No source or evidence file was altered. Recovered cases 0-14, complete native/Matrix parsed and normalized data (15-16), exact blank-TSV transformations/full-object equivalence (17-18), complete named/monetary cases (19-22), all malformed cases (23-34) and special save/header-only cases (35-36); all raw fields additionally decoded and whole objects/HTML strings compared. No final conclusion relies on truncated fragments."
+  },
+  "notPerformed": [
+    "Target JavaScript imports or execution",
+    "New isolated helper/probe/test or worker rerun",
+    "Graphical browser or actual FileReader/storage operation",
+    "Provider, broker, PM2 or real/private runtime data access",
+    "Production/configuration edits, staging, commit, push or git mutation",
+    "Additional agents or panel/Mercury invocation"
+  ],
+  "namedUnexercisedBranches": [
+    "Invalid native/TradingView timestamp cases from source freeze",
+    "Case-variant recognized-header conversion",
+    "A malformed later row following valid rows in one input",
+    "Exact quoted native trade-id source example",
+    "Matrix-header-only behavior",
+    "Real asynchronous FileReader, DOM layout, storage failure/quotas and third-party export dialects"
+  ],
+  "scope": "Only additive independent evidence review and bounded final delivery verdict; original baseline/candidate/author files remain immutable."
+}

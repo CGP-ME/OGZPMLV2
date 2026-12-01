@@ -1,0 +1,72 @@
+{
+  "frozenAtUtc": "2026-12-01T23:09:55.967409+00:00",
+  "phase": "Independent candidate source conclusion before author evidence",
+  "reviewTree": "1d6d220d404d4f59159f739335d80b1615c09651",
+  "reviewBase": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+  "sourceHtmlSha256": "ebe1634ed6905d02d23a383df017b0bf3cbeb01c4fdcd37e45e281d266a5ef58",
+  "artifactCount": 9,
+  "artifacts": [
+    {
+      "path": "ALIGNMENT-CONTINUITY.json",
+      "sha256": "dbace689021ef116a3e1e338ce349725ef32c5c09a4dee0fb45d669e5da11431",
+      "bytes": 6367,
+      "lines": 169
+    },
+    {
+      "path": "CANDIDATE-PIN-01.json",
+      "sha256": "6c3dd4594ffb310dee9c88a35433f8da86a4a337fda5bc5e910715b3ae7e9ab5",
+      "bytes": 879,
+      "lines": 17
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "e84fd59e8607613e7f2de82d05adfbc3dfde60570ebec5ea061cb46d080a0d1a",
+      "bytes": 1910,
+      "lines": 11
+    },
+    {
+      "path": "SOURCE-CONCLUSION.md",
+      "sha256": "01cf63e71f6357dbeb2c3f401bb094cc48cc9bdc5be7b02815a051b9a2a6a830",
+      "bytes": 10346,
+      "lines": 32
+    },
+    {
+      "path": "SOURCE-READ-MANIFEST.json",
+      "sha256": "68b18dae337fbbea7f388a4fb4c9542dedf7aa3d749acfbeb303ef1d98afe9f7",
+      "bytes": 5423,
+      "lines": 149
+    },
+    {
+      "path": "STATIC-IDENTITY-CHECKS.json",
+      "sha256": "7ea8a0520956b524572b80fdf97411bc9247d9343a74f00242a18091bfaeb55e",
+      "bytes": 1353,
+      "lines": 32
+    },
+    {
+      "path": "candidate.diff",
+      "sha256": "916e1f9bd7b6cfaff8b14b34014fd08b01cad052dea4866e6fa15813a3a9c15e",
+      "bytes": 5668,
+      "lines": 109
+    },
+    {
+      "path": "source/base/public/command-center.html",
+      "sha256": "f04a5c2a895fc07b4861bc0d179782443c7dfcea477958eecf8d90bc8a8f5021",
+      "bytes": 48345,
+      "lines": 806
+    },
+    {
+      "path": "source/current/public/command-center.html",
+      "sha256": "ebe1634ed6905d02d23a383df017b0bf3cbeb01c4fdcd37e45e281d266a5ef58",
+      "bytes": 51369,
+      "lines": 865
+    }
+  ],
+  "baselineFreezeSha256": "7bfaf5e744fda4a7dc490eb9f984cf48d12795220f7c8f64ca0e01b02c9dd7dc",
+  "baselineArtifactsVerifiedUnchanged": 12,
+  "authorPacketsRead": false,
+  "targetExecutionOrImports": false,
+  "sourceOrGitMutations": false,
+  "runtimeOrProviders": false,
+  "immutable": true,
+  "deliveryVerdict": "Deferred until separately released behavior evidence is assessed; no candidate execution acceptance claimed."
+}

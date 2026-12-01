@@ -1,0 +1,32 @@
+{
+  "method": "Byte/string extraction and hashing only; no HTML/JavaScript target execution or imports.",
+  "sections": {
+    "detectFormat": {
+      "baseSha256": "e0f55b6f08f363782bd4ad443aa3b1adbc7d7fbeed59b1d7a8152483b9871f74",
+      "candidateSha256": "e0f55b6f08f363782bd4ad443aa3b1adbc7d7fbeed59b1d7a8152483b9871f74",
+      "equal": true,
+      "baseBytes": 960,
+      "candidateBytes": 960,
+      "startBoundary": "    function detectFormat(headers) {",
+      "endBoundaryExclusive": "    function parseCSV(text) {"
+    },
+    "converters-renderers-storage": {
+      "baseSha256": "06f13c38e74911d7682fed5fc91d1bfe6b909ee01d18c525c602657eed00254e",
+      "candidateSha256": "06f13c38e74911d7682fed5fc91d1bfe6b909ee01d18c525c602657eed00254e",
+      "equal": true,
+      "baseBytes": 32278,
+      "candidateBytes": 32278,
+      "startBoundary": "    // CHANGE 2026-04-22: matrix-sweep leaderboard format.",
+      "endBoundaryExclusive": "    // Event handlers"
+    },
+    "event-registration": {
+      "baseSha256": "df991cd014e4d6cb80412350c08a1c27383d79d22f085bc944e5af92179f970a",
+      "candidateSha256": "df991cd014e4d6cb80412350c08a1c27383d79d22f085bc944e5af92179f970a",
+      "equal": true,
+      "baseBytes": 1772,
+      "candidateBytes": 1772,
+      "startBoundary": "    // Init",
+      "endBoundaryExclusive": "  </script>"
+    }
+  }
+}

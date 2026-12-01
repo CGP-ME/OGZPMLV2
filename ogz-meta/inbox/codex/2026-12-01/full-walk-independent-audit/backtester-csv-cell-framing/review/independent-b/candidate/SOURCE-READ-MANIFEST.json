@@ -1,0 +1,149 @@
+{
+  "createdAtUtc": "2026-12-01T23:07:36.573380+00:00",
+  "phase": "Independent candidate source review, frozen before author-evidence release",
+  "question": "How can CSV/TSV cell and row handling in this candidate corrupt an imported result or fail before saving it?",
+  "reviewTree": "1d6d220d404d4f59159f739335d80b1615c09651",
+  "reviewBase": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+  "changePaths": [
+    "public/command-center.html"
+  ],
+  "sources": [
+    {
+      "tree": "1d6d220d404d4f59159f739335d80b1615c09651",
+      "path": "public/command-center.html",
+      "sha256": "ebe1634ed6905d02d23a383df017b0bf3cbeb01c4fdcd37e45e281d266a5ef58",
+      "bytes": 51369,
+      "lines": 865,
+      "blob": "936aef4f329ebcaaa2a5c0f41839d92b78b58ff6",
+      "readRangesThisPhase": [
+        [
+          100,
+          865
+        ]
+      ],
+      "sameBytesAsBase": false,
+      "retainedCopy": "source/current/public/command-center.html"
+    },
+    {
+      "tree": "1d6d220d404d4f59159f739335d80b1615c09651",
+      "path": "core/BacktestRecorder.js",
+      "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "bytes": 34825,
+      "lines": 806,
+      "blob": "081ba492a6fc60e44f6f98df5a3ef2a1eb404e44",
+      "readRangesThisPhase": [
+        [
+          1,
+          75
+        ],
+        [
+          220,
+          307
+        ],
+        [
+          416,
+          565
+        ]
+      ],
+      "sameBytesAsBase": true,
+      "retainedCopy": "../baseline/source/core/BacktestRecorder.js"
+    },
+    {
+      "tree": "1d6d220d404d4f59159f739335d80b1615c09651",
+      "path": "core/BacktestRunner.js",
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "bytes": 45234,
+      "lines": 830,
+      "blob": "2b59675f4243dacec8d8ae5d0d0dbc1aedd93df5",
+      "readRangesThisPhase": [
+        [
+          766,
+          795
+        ]
+      ],
+      "sameBytesAsBase": true,
+      "retainedCopy": "../baseline/source/core/BacktestRunner.js"
+    },
+    {
+      "tree": "1d6d220d404d4f59159f739335d80b1615c09651",
+      "path": "tools/matrix-sweep.js",
+      "sha256": "df9016ea62a5faf74907867007bdba9022f0ee013efb2c6f1c7a611e9f7e0579",
+      "bytes": 61015,
+      "lines": 1347,
+      "blob": "b85a183aaa1529e8b8b71bcf2547b0078f1b1ef5",
+      "readRangesThisPhase": [
+        [
+          470,
+          495
+        ],
+        [
+          571,
+          604
+        ],
+        [
+          1064,
+          1080
+        ]
+      ],
+      "sameBytesAsBase": true,
+      "retainedCopy": "../baseline/source/tools/matrix-sweep.js"
+    },
+    {
+      "tree": "1d6d220d404d4f59159f739335d80b1615c09651",
+      "path": "pinescript/SmartMoneySweep-v4.pine",
+      "sha256": "e6ba157b99e39e2701098bee227bc9396fbb0058f54f6066c9fc9909593a4a90",
+      "bytes": 35030,
+      "lines": 707,
+      "blob": "0e198584e2b33826a63e52a4752fdff880ee16b4",
+      "readRangesThisPhase": [
+        [
+          625,
+          670
+        ]
+      ],
+      "sameBytesAsBase": true,
+      "retainedCopy": "../baseline/source/pinescript/SmartMoneySweep-v4.pine"
+    }
+  ],
+  "basePage": {
+    "path": "public/command-center.html",
+    "commit": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+    "sha256": "f04a5c2a895fc07b4861bc0d179782443c7dfcea477958eecf8d90bc8a8f5021",
+    "bytes": 48345,
+    "lines": 806,
+    "retainedCopy": "source/base/public/command-center.html",
+    "readBasis": "Previously fully read script/UI range 100-806 in accepted baseline; complete base/candidate diff read this phase."
+  },
+  "diff": {
+    "file": "candidate.diff",
+    "sha256": "916e1f9bd7b6cfaff8b14b34014fd08b01cad052dea4866e6fa15813a3a9c15e",
+    "completeDiffRead": true
+  },
+  "alignment": {
+    "file": "ALIGNMENT-CONTINUITY.json",
+    "sha256": "dbace689021ef116a3e1e338ce349725ef32c5c09a4dee0fb45d669e5da11431",
+    "allTenUnchanged": true
+  },
+  "priorReadManifest": {
+    "file": "../baseline/SOURCE-READ-MANIFEST.json",
+    "sha256": "60016c36f964008fe273d0826ae9f33bfc63a408f883411c7dcb7a72d53d14cc"
+  },
+  "coverage": "Entire current embedded script and UI/save/import event context, lines 100-865; changed diff complete; exact relevant producer ranges reread as listed. No claim to full producer-file or trading-engine review.",
+  "exposures": [
+    "Returning reviewer: completed and parent-accepted baseline review and earlier bundle/Phase10/Matrix research.",
+    "Required memory-registry lookup returned alignment/scope guidance plus metadata for earlier runner/reconciliation work, including historical unresolved ownership/feature-input wording. No memory rollout was opened; none of those claims is evidence for this parser review."
+  ],
+  "notRead": [
+    "CSV money-contract or cell-framing author implementation/proposal/report/fixtures/results",
+    "Any later candidate or changing working page contents",
+    "Real input files, browser storage, private state, credentials, account/journal/bank/PM2 data",
+    "External TradingView/MT4 export specifications or monetary definitions"
+  ],
+  "truncation": "No source, diff, or metadata read output was truncated in this candidate phase.",
+  "targetExecution": false,
+  "newTestsOrProbes": false,
+  "providersOrRuntimeCalls": false,
+  "sourceOrGitMutations": false,
+  "extraAgents": false,
+  "writeBoundary": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-cell-framing/review/independent-b/candidate"
+}

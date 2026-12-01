@@ -1,0 +1,72 @@
+{
+  "frozenAtUtc": "2026-12-01T23:19:04.189702+00:00",
+  "phase": "Independent evidence assessment and bounded final delivery verdict",
+  "reviewTree": "1d6d220d404d4f59159f739335d80b1615c09651",
+  "reviewBase": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+  "sourcePageSha256": "ebe1634ed6905d02d23a383df017b0bf3cbeb01c4fdcd37e45e281d266a5ef58",
+  "authorFreezeSha256": "e7cee343620cdf7630eef06a7df564a320aa2ee5b018ba5765b15419a2b63de7",
+  "artifactCount": 7,
+  "artifacts": [
+    {
+      "path": "AUTHOR-IDENTITY-VALIDATION.json",
+      "sha256": "3903356055812f648701ef20d2ac17121995fad8e6f3fdea138955d589993c4b",
+      "bytes": 10136,
+      "lines": 253
+    },
+    {
+      "path": "EVIDENCE-ASSESSMENT.md",
+      "sha256": "54bcafde9404711efa41a9e6d46880bb9ad58910f8b9537c7305fe3da9e62fff",
+      "bytes": 11661,
+      "lines": 35
+    },
+    {
+      "path": "EVIDENCE-READ-MANIFEST.json",
+      "sha256": "235a1252beaa1b9f597d8e042c6e41167380ca58fe4ebe08eba52049c405ea35",
+      "bytes": 11372,
+      "lines": 284
+    },
+    {
+      "path": "FINAL-DELIVERY-VERDICT.md",
+      "sha256": "c19a56c91398f3769a20de43ab310c4be5f4c96410a0bf84d7d36a271932e38a",
+      "bytes": 3471,
+      "lines": 16
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "f58b482f3499efc0bdeb0d7f7638c62f49df578e4989366505e4fe77806cbfd5",
+      "bytes": 1889,
+      "lines": 9
+    },
+    {
+      "path": "OBSERVED-CASE-REVIEW.json",
+      "sha256": "9722892fdb93b1d7e5c056a98b3760212147521cc17c2b7d942c1aaa63ff91a7",
+      "bytes": 151796,
+      "lines": 4133
+    },
+    {
+      "path": "RUN-IDENTITY-VALIDATION.json",
+      "sha256": "7bd17448792a2885c85a1228e978d6e0e0d373f4dff5f795fa4ee32be20c44d1",
+      "bytes": 4927,
+      "lines": 113
+    }
+  ],
+  "priorFreezes": [
+    {
+      "path": "../baseline/FREEZE.json",
+      "sha256": "7bfaf5e744fda4a7dc490eb9f984cf48d12795220f7c8f64ca0e01b02c9dd7dc",
+      "artifactCount": 12,
+      "allMembersUnchanged": true
+    },
+    {
+      "path": "../candidate/FREEZE.json",
+      "sha256": "7c89a7637968997ecd3299ea039d13db033b667f6b6b6c92aa70903927e72f5d",
+      "artifactCount": 9,
+      "allMembersUnchanged": true
+    }
+  ],
+  "verdict": "Supported for bounded parser/caller delivery, with explicit inherited semantic and synthetic-browser limits.",
+  "reviewMechanism": "Trey-authorized returning independent reviewer exception; no Mercury/panel consensus.",
+  "newTargetExecutions": 0,
+  "sourceRuntimeProviderOrGitMutations": false,
+  "immutable": true
+}

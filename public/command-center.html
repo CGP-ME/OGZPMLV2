@@ -201,20 +201,79 @@
     }
 
     function parseCSV(text) {
-      const sep = text.indexOf('\t') > -1 && text.indexOf(',') === -1 ? '\t' : ',';
-      const lines = text.trim().split('\n');
-      const headers = lines[0].split(sep).map(h => h.trim().replace(/^["']|["']$/g, ''));
-      const format = detectFormat(headers);
-      const rows = lines.slice(1).filter(l => l.trim()).map(line => {
-        const vals = line.split(sep).map(v => v.trim().replace(/^["']|["']$/g, ''));
-        const obj = {};
-        headers.forEach((h, i) => obj[h] = vals[i] || '');
-        return obj;
-      });
-      return { format, headers, rows };
+      const input = text.charCodeAt(0) === 0xFEFF ? text.slice(1) : text;
+      const rows = [], headerSeparators = new Set();
+      let headers = null, separator = null, record = [], cell = '';
+      let mode = 'unquoted', quoted = false, recordHasContent = false, recordNumber = 1;
+      const error = (message, field = record.length + 1) => ({ importError: `CSV/TSV import error at record ${recordNumber}, field ${field}: ${message}` });
+      const finishCell = () => {
+        // Retain legacy cleanup only for unquoted cells; apostrophes are not framing.
+        record.push(quoted ? cell : cell.trim().replace(/^'|'$/g, ''));
+        cell = ''; mode = 'unquoted'; quoted = false;
+      };
+      const finishRecord = () => {
+        finishCell();
+        if (recordHasContent) {
+          if (headers === null) {
+            if (headerSeparators.size > 1) return error('The header contains both comma and tab separators; quote literal separators to make the format unambiguous.');
+            separator = headerSeparators.has('\t') ? '\t' : ',';
+            headers = record.map(header => header.trim());
+            const seen = new Set();
+            for (let index = 0; index < headers.length; index++) {
+              if (headers[index] === '') return error('Header names must not be empty.', index + 1);
+              if (seen.has(headers[index])) return error('Header names must not be duplicated.', index + 1);
+              seen.add(headers[index]);
+            }
+          } else {
+            if (record.length !== headers.length) return error(`Expected ${headers.length} cells but found ${record.length}; no rows were imported.`, Math.min(record.length, headers.length) + 1);
+            const row = Object.create(null);
+            headers.forEach((header, index) => { row[header] = record[index]; });
+            rows.push(row);
+          }
+        }
+        record = []; recordHasContent = false; headerSeparators.clear(); recordNumber++;
+        return null;
+      };
+      for (let i = 0; i < input.length; i++) {
+        const char = input[i];
+        if (mode === 'quoted') {
+          if (char === '"') {
+            if (input[i + 1] === '"') { cell += '"'; i++; }
+            else mode = 'closed';
+          } else cell += char;
+          continue;
+        }
+        const isSeparator = headers === null ? char === ',' || char === '\t' : char === separator;
+        if (isSeparator) {
+          if (headers === null) headerSeparators.add(char);
+          if (char === ',') recordHasContent = true;
+          finishCell();
+          continue;
+        }
+        if (char === '\r' || char === '\n') {
+          const failure = finishRecord();
+          if (failure) return failure;
+          if (char === '\r' && input[i + 1] === '\n') i++;
+          continue;
+        }
+        if (mode === 'closed') return error('Only a separator or record ending may follow a closing double quote.');
+        if (char === '"') {
+          if (cell !== '') return error('A double-quoted cell must begin with its opening quote.');
+          mode = 'quoted'; quoted = true; recordHasContent = true;
+        } else {
+          cell += char;
+          if (char.trim() !== '') recordHasContent = true;
+        }
+      }
+      if (mode === 'quoted') return error('A double-quoted cell is not closed.');
+      const failure = finishRecord();
+      if (failure) return failure;
+      if (headers === null) return { importError: 'CSV/TSV import error: the file has no header record.' };
+      return { format: detectFormat(headers), headers, rows };
     }
 
     function processData(parsed) {
+      if (parsed.importError) return parsed;
       if (parsed.format === 'unsupported') return {
         importError: 'This CSV is not a recognized trade-result or signal export. Raw OHLCV candles are market history, not trade results; replay them through the backtester before importing its results.'
       };
@@ -767,12 +826,12 @@
       reader.onload = e => {
         const parsed = parseCSV(e.target.result);
         document.getElementById('format-info').style.display = 'block';
-        document.getElementById('format-info').innerHTML = `Detected: <span style="color:${C.gold}">${parsed.format}</span> · ${parsed.rows.length} rows · ${parsed.headers.length} columns`;
         const metrics = processData(parsed);
         if (metrics?.importError) {
           document.getElementById('format-info').textContent = metrics.importError;
           return;
         }
+        document.getElementById('format-info').innerHTML = `Detected: <span style="color:${C.gold}">${parsed.format}</span> · ${parsed.rows.length} rows · ${parsed.headers.length} columns`;
         if (metrics) { state.data = metrics; saveRun(metrics); render(); }
       };
       reader.readAsText(file);

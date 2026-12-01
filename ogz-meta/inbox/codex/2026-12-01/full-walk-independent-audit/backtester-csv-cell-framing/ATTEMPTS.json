@@ -1,0 +1,23 @@
+{
+  "unexecutedSourceRevision": {
+    "path": "fixtures/candidate-01-command-center.html",
+    "sha256": "78579db83948755518e868c1cd0a06b122594522357285f4d54d4d1fb1231420",
+    "reason": "Parent identified tab-only blank-record compatibility before first execution; corrected before running."
+  },
+  "attempts": [
+    {
+      "id": "before-after-01",
+      "invocation": "runs/before-after-01/INVOCATION.json",
+      "status": "runs/before-after-01/STATUS.json",
+      "launcherExit": 0,
+      "actualChildExit": 0,
+      "observations": 37,
+      "completedChecks": 37,
+      "failure": null,
+      "timeout": null
+    }
+  ],
+  "executionCount": 1,
+  "failedExecutionCount": 0,
+  "noReruns": true
+}

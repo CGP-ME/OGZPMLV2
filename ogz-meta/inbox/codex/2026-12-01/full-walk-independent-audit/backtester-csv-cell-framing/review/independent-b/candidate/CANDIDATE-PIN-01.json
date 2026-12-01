@@ -1,0 +1,17 @@
+{
+  "recordedAtUtc": "2026-12-01T23:03:28.345444+00:00",
+  "reviewBase": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+  "reviewTree": "1d6d220d404d4f59159f739335d80b1615c09651",
+  "changePaths": [
+    "public/command-center.html"
+  ],
+  "source": {
+    "path": "public/command-center.html",
+    "sha256": "ebe1634ed6905d02d23a383df017b0bf3cbeb01c4fdcd37e45e281d266a5ef58",
+    "bytes": 51369,
+    "gitBlob": "936aef4f329ebcaaa2a5c0f41839d92b78b58ff6"
+  },
+  "question": "How can CSV/TSV cell and row handling in this candidate corrupt an imported result or fail before saving it? Identify reachable triggers, consequences, current source evidence and named limits.",
+  "sourceBoundary": "Only the page is staged. Inherited dirty production files are excluded. Source review precedes author-evidence assessment.",
+  "runtime": "No PM2 operation or graphical browser acceptance."
+}

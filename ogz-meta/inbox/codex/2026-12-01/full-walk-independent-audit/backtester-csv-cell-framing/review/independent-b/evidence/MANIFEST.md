@@ -1,0 +1,9 @@
+# Evidence-review provenance
+
+Date: 2026-12-01 UTC. Author: independent investigator B (`/root/pine_complete_b`), returning reviewer under the parent's released evidence phase. Why kept: auditable assessment of the exact saved execution against the independently frozen parser/caller source conclusion, followed by a bounded delivery verdict.
+
+Author evidence is rooted at the enclosing `backtester-csv-cell-framing/` packet. Its authoritative corrected boundary is `AUTHOR-FREEZE.json`; the earlier root freeze is preserved superseded metadata. This review's `AUTHOR-IDENTITY-VALIDATION.json` lists all 35 identity checks. `RUN-IDENTITY-VALIDATION.json` ties the complete raw stdout/observations, invocation, fixture copies, source/inline scripts, isolation launcher and two genuine previously saved synthetic CSV controls together. `OBSERVED-CASE-REVIEW.json` records every case's full-object comparison results, raw-observation digest, actual error/write/save/reopen outcome and diagnostic limitations. These JSON files analyze existing receipts; they are not new target executions or tests.
+
+`EVIDENCE-READ-MANIFEST.json` distinguishes full relevant text/source reads, full structured-file decoding and comparisons, identity-only artifact checks, earlier accepted source reads and explicit gaps. One oversized observation display was truncated and recovered with bounded case reads and complete-object comparisons. The originals remain complete and immutable.
+
+`EVIDENCE-ASSESSMENT.md` explains the observed behavior, custody correction and limits. `FINAL-DELIVERY-VERDICT.md` joins the independent source phase with this evidence phase for the exact one-page candidate. `FREEZE.json` records this additive packet's hashes and the unchanged prior freezes. This packet contains no production edit, configuration/state change, provider/runtime operation, new diagnostic or git mutation.
