@@ -9,13 +9,12 @@
  * this records everything in memory and exports at the end.
  *
  * Starting balance: $10,000
- * Fees: 0.52% round trip (0.26% each way - Kraken taker)
+ * Fees: executed entry-order fee allocated by closed quantity, plus exit-fill fee
  */
 
 const fs = require('fs');
 const path = require('path');
 const ConfigLoader = require('../foundation/ConfigLoader');
-const FeeModel = require('./FeeModel');
 const { exitPositionEffectForDirection } = require('./PositionEffect');
 
 class BacktestRecorder {
@@ -146,21 +145,11 @@ class BacktestRecorder {
           throw new Error(`[MIRROR-RECORDER-BALANCE] BacktestRecorder requires positive finite startingBalance (got ${rawBalance}) — refusing $10K phantom`);
         }
         this.startingBalance = numericBalance;
-        this.explicitFeeModel = config.feeModel || (
-            config.feePerSide !== undefined
-                ? FeeModel.percent({ makerFee: config.feePerSide, takerFee: config.feePerSide })
-                : null
-        );
-
         this.balance = this.startingBalance;
         this.trades = [];
         this.peakBalance = this.startingBalance;
         this.maxDrawdown = 0;
         this.maxDrawdownDollars = 0;
-    }
-
-    _feeModel() {
-        return this.explicitFeeModel || FeeModel.fromTradingConfig();
     }
 
     /**
@@ -211,15 +200,13 @@ class BacktestRecorder {
             ?? trade.exitOrderQuantity
             ?? trade.orderQuantity
         ) ?? (positionSizeUsd / exitPrice);
-        const exitNotionalUsd = Number.isFinite(Number(trade.exitSizeUsd))
-            ? Number(trade.exitSizeUsd)
-            : positionSizeUsd * (exitPrice / entryPrice);
-        const totalFees = this._feeModel().calculateRoundTripFees({
-            entryNotionalUsd: positionSizeUsd,
-            exitNotionalUsd,
-            entryQuantity: entryFeeQuantity,
-            exitQuantity: exitFeeQuantity,
-        });
+        // OrderExecutor supplies the entry fee already charged by StateManager
+        // and the same exit fee consumed by applyFill. Allocate the entry order
+        // once across its closed quantity; never reapply an order minimum here.
+        const entryOrderFeeDollars = trade.entryOrderFeeDollars;
+        const entryFeeDollars = entryOrderFeeDollars * closedOrderQuantity / trade.entryOrderQuantity;
+        const exitFeeDollars = trade.exitFeeDollars;
+        const totalFees = entryFeeDollars + exitFeeDollars;
 
         // Net P&L after fees
         const netPnlDollars = rawPnlDollars - totalFees;
@@ -293,6 +280,9 @@ class BacktestRecorder {
 
             // P&L
             rawPnlDollars,
+            entryOrderFeeDollars,
+            entryFeeDollars,
+            exitFeeDollars,
             feesDollars: totalFees,
             netPnlDollars,
             netPnlPercent,
@@ -454,6 +444,9 @@ class BacktestRecorder {
             'entry_fee_quantity',
             'exit_fee_quantity',
             'raw_pnl_dollars',
+            'entry_order_fee_dollars',
+            'entry_fee_dollars',
+            'exit_fee_dollars',
             'fees_dollars',
             'net_pnl_dollars',
             'net_pnl_percent',
@@ -515,7 +508,10 @@ class BacktestRecorder {
             t.entryFeeQuantity ?? '',
             t.exitFeeQuantity ?? '',
             t.rawPnlDollars.toFixed(2),
-            t.feesDollars.toFixed(2),
+            t.entryOrderFeeDollars,
+            t.entryFeeDollars,
+            t.exitFeeDollars,
+            t.feesDollars,
             t.netPnlDollars.toFixed(2),
             t.netPnlPercent.toFixed(2),
             t.strategyName,

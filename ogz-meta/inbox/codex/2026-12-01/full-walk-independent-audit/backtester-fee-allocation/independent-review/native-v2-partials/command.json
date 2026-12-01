@@ -1,0 +1,13 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-fee-allocation/independent-review/fixtures/native_v2_partials.py",
+    "--",
+    "python3",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-fee-allocation/independent-review/fixtures/native_v2_partials.py"
+  ],
+  "fixtureSha256": "0ea78d19a588a28e09c481566a3f7b0eb322769e1917ce15ef203ff434f0de4f",
+  "exitCode": 0
+}

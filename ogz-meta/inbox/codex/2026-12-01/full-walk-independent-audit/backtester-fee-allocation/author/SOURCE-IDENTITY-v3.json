@@ -1,0 +1,126 @@
+{
+  "createdUtc": "2026-12-01T09:29:09.088271+00:00",
+  "baseRef": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+  "terminalIntegrationTree": "47d509c85989910d559a33c051b098d0667db4cb",
+  "baseSources": [
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "be3751e7bf8293ef96dad8f763103b0e0d3abc029bec9c1148e29dd698a8a0b1",
+      "bytes": 263500,
+      "lines": 5777,
+      "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912"
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "sha256": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6",
+      "bytes": 34726,
+      "lines": 807,
+      "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912"
+    },
+    {
+      "path": "core/StateManager.js",
+      "sha256": "40cec7abc39a913522140c23e1ba1e9c58d0ff733d8ad7ca6bd368b0f8e8c2b6",
+      "bytes": 208820,
+      "lines": 5113,
+      "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912"
+    },
+    {
+      "path": "core/FeeModel.js",
+      "sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "bytes": 5238,
+      "lines": 174,
+      "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912"
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "sha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e",
+      "bytes": 27598,
+      "lines": 580,
+      "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+      "bytes": 190935,
+      "lines": 4050,
+      "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912"
+    },
+    {
+      "path": "tools/backtest-matrix.py",
+      "sha256": "6fc4d360cdbe4e3749b9fe7e7bbef5a187509c2ed35f36e4b9df94ec48d09ad8",
+      "bytes": 44582,
+      "lines": 745,
+      "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912"
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "41d46c6d9f9f098022464c091520dfbfdac9f8312fda51178eaadd7ba565f484",
+      "bytes": 137022,
+      "lines": 3947,
+      "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912"
+    },
+    {
+      "path": "config/internals.json",
+      "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "bytes": 104109,
+      "lines": 2949,
+      "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912"
+    },
+    {
+      "path": "test/backtest-recorder-scope.test.js",
+      "sha256": "d6df9dae2a717994805269ef6c200ed70fa73fcb8852222b781fa092ae8dd052",
+      "bytes": 11421,
+      "lines": 306,
+      "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912"
+    },
+    {
+      "path": "test/fee-model.test.js",
+      "sha256": "c77bf0d36939db2f5054e60ff98e0e866fd32e8fe43d718538fd3ca31ab9b2e7",
+      "bytes": 5798,
+      "lines": 174,
+      "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912"
+    },
+    {
+      "path": "test/position-effect-trace-contract.test.js",
+      "sha256": "3fe1679b1f7ae4fd3ede0ca4eaaf10186c375d18dffd98e0e6460b641f490a21",
+      "bytes": 12454,
+      "lines": 387,
+      "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912"
+    }
+  ],
+  "candidate": [
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "ea295f5be98567b25128891f137990aa39153ac9a1e615ad6188e47586b8f1e0",
+      "bytes": 263703
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "sha256": "dfbc6d3ceb29cd6429b930a75925a922bc403d132fae13beea0ba6495de7ee9f",
+      "bytes": 34774
+    },
+    {
+      "path": "test/backtest-recorder-scope.test.js",
+      "sha256": "31259c9abd1c99146d157d24d5eed3cbddd7844844d6bda45b0d9524f336759a",
+      "bytes": 11455
+    },
+    {
+      "path": "test/fee-model.test.js",
+      "sha256": "d9d30b4a4e24807bc21658014404eeba02f90c9a5263906f4bcce5beb6a3a38b",
+      "bytes": 6050
+    },
+    {
+      "path": "test/position-effect-trace-contract.test.js",
+      "sha256": "319406fcbb7fe162d701ba799d3a2123b7109e23fbf3f4abc5c3e1d58cd3d60b",
+      "bytes": 12908
+    }
+  ],
+  "candidatePatchSha256": "dc97f39c8a2b0c5964a3a02fb2925b571623e54903c8498496f6d7c4718a7734",
+  "hostApplicationWrites": false,
+  "lifecycleClockEdits": false,
+  "newThrows": false,
+  "feeDefaultOrRecalculationFallback": false,
+  "changeFromV1": "Preserve fees_dollars full numeric precision in CSV; allocation and execution unchanged.",
+  "changeFromV2": "Same two runtime files; update only three existing direct Recorder fixture consumers to supply execution-owned fee facts and original/closed quantities. No new Jest suite or guard/default fee path.",
+  "runtimeFilesIdenticalToV2": true
+}

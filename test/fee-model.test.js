@@ -96,13 +96,13 @@ describe('FeeModel', () => {
     expect(calculator.calculateBreakEven(100)).toBeCloseTo(100.3);
   });
 
-  test('BacktestRecorder records minimum order fees for scoped stock trades', () => {
+  test('BacktestRecorder records supplied execution fees for scoped stock trades', () => {
     const model = new FeeModel({
       model: 'per_share_minimum',
       perShare: 0.005,
       minOrderFee: 0.75,
     });
-    const recorder = new BacktestRecorder({ startingBalance: 5000, feeModel: model });
+    const recorder = new BacktestRecorder({ startingBalance: 5000 });
 
     const record = recorder.recordTrade({
       symbol: 'TSLA',
@@ -117,6 +117,10 @@ describe('FeeModel', () => {
       entryPrice: 409.95,
       exitPrice: 410.95,
       size: 409.95,
+      entryOrderQuantity: 1,
+      closedOrderQuantity: 1,
+      entryOrderFeeDollars: model.calculateOrderFee({ notionalUsd: 409.95, quantity: 1, side: 'entry' }),
+      exitFeeDollars: model.calculateOrderFee({ notionalUsd: 410.95, quantity: 1, side: 'exit' }),
       strategyName: 'FeeModelProbe',
     });
 

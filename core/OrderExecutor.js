@@ -4654,6 +4654,11 @@ class OrderExecutor {
             };
 
             // CHANGE 2026-02-23: Record trade in BacktestRecorder (with fees, running balance)
+            const longFillFee = tradeResult.brokerExecution ? tradeResult.brokerExecution.fee : this._calculateOrderFee({
+              notionalUsd: longExitOrderQuantity * price,
+              orderQuantity: longExitOrderQuantity,
+              side: 'exit',
+            });
             let backtestRecordResult = null;
             if (this.ctx.backtestRecorder) {
               backtestRecordResult = this._recordBacktestTrade({
@@ -4677,6 +4682,8 @@ class OrderExecutor {
                 quantityUnit: longExitQuantityUnit,
                 entryFeeQuantity: longEntryFeeQuantity,
                 exitFeeQuantity: longExitFeeQuantity,
+                entryOrderFeeDollars: buyTrade.entryFee,
+                exitFeeDollars: longFillFee,
                 // MED-03: throw when buyTrade.entryStrategy missing at exit time.
                 // Set at trade open from orchResult.winnerStrategy (HIGH-08 covers
                 // missing-at-open). Missing AT EXIT means the trade record lost
@@ -4740,11 +4747,6 @@ class OrderExecutor {
             console.log(`Trade closed: ${pnl >= 0 ? 'PASS' : 'FAIL'} ${pnl.toFixed(2)}% | Hold: ${(holdDuration/60000).toFixed(1)}min`);
 
             isPartialClose = statePartialClose;
-            const longFillFee = tradeResult.brokerExecution ? tradeResult.brokerExecution.fee : this._calculateOrderFee({
-              notionalUsd: longExitOrderQuantity * price,
-              orderQuantity: longExitOrderQuantity,
-              side: 'exit',
-            });
             const confirmedAtMs = Date.now();
             const closeResult = await stateManager.applyFill(this._buildExecutionFill({
               exitPlan,
@@ -5266,6 +5268,11 @@ class OrderExecutor {
           const shortResultStrategy = this._firstNonEmptyString(shortTrade.entryStrategy, shortTrade.strategy);
 
           // Record trade
+          const coverFillFee = tradeResult.brokerExecution ? tradeResult.brokerExecution.fee : this._calculateOrderFee({
+            notionalUsd: coverExitOrderQuantity * price,
+            orderQuantity: coverExitOrderQuantity,
+            side: 'exit',
+          });
           let backtestRecordResult = null;
           if (this.ctx.backtestRecorder) {
             backtestRecordResult = this._recordBacktestTrade({
@@ -5289,6 +5296,8 @@ class OrderExecutor {
               quantityUnit: coverExitQuantityUnit,
               entryFeeQuantity: shortEntryFeeQuantity,
               exitFeeQuantity: shortExitFeeQuantity,
+              entryOrderFeeDollars: shortTrade.entryFee,
+              exitFeeDollars: coverFillFee,
               // MED-03: SHORT exit symmetric warn — same state-persistence
               // concern as BUY exit at :669-675.
               ...(shortTrade.entryStrategy ? {} : (() => { throw new Error(`[MED-03] SHORT exit: trade record missing entryStrategy (orderId=${shortTrade.orderId}) — state corruption between open and close`); })()),
@@ -5345,11 +5354,6 @@ class OrderExecutor {
           console.log(`SHORT closed: ${pnl >= 0 ? 'PASS' : 'FAIL'} ${pnl.toFixed(2)}% | Hold: ${(holdDuration/60000).toFixed(1)}min`);
 
           const shortSize = coverExitSizeUsd;
-          const coverFillFee = tradeResult.brokerExecution ? tradeResult.brokerExecution.fee : this._calculateOrderFee({
-            notionalUsd: coverExitOrderQuantity * price,
-            orderQuantity: coverExitOrderQuantity,
-            side: 'exit',
-          });
           const coverConfirmedAtMs = Date.now();
           const closeResult = await stateManager.applyFill(this._buildExecutionFill({
             exitPlan,

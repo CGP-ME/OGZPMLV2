@@ -1,0 +1,207 @@
+{
+  "recordedAt": "2026-12-01T09:49:24.395494+00:00",
+  "baseCommit": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+  "candidateTree": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+  "HEAD": "b9132e70171cf82055a238ac831e1482a3201ba7",
+  "indexSha256": "0022ef51a5dae5124c55f07ab876d7279f0e4ff43c0a3eb99ce3ea2ddb71cc93",
+  "sources": [
+    {
+      "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+      "label": "base",
+      "path": "core/BacktestRecorder.js",
+      "bytes": 34726,
+      "lines": 807,
+      "sha256": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6",
+      "hostSha256": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6"
+    },
+    {
+      "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+      "label": "base",
+      "path": "core/OrderExecutor.js",
+      "bytes": 263500,
+      "lines": 5777,
+      "sha256": "be3751e7bf8293ef96dad8f763103b0e0d3abc029bec9c1148e29dd698a8a0b1",
+      "hostSha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76"
+    },
+    {
+      "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+      "label": "base",
+      "path": "core/StateManager.js",
+      "bytes": 208820,
+      "lines": 5113,
+      "sha256": "40cec7abc39a913522140c23e1ba1e9c58d0ff733d8ad7ca6bd368b0f8e8c2b6",
+      "hostSha256": "9eb964c9622d1b4ec899b70fb4c84202e165d2a228dc65e3d047bd2d84ecccaf"
+    },
+    {
+      "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+      "label": "base",
+      "path": "core/FeeModel.js",
+      "bytes": 5238,
+      "lines": 174,
+      "sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "hostSha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a"
+    },
+    {
+      "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+      "label": "base",
+      "path": "core/BacktestRunner.js",
+      "bytes": 27598,
+      "lines": 580,
+      "sha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e",
+      "hostSha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e"
+    },
+    {
+      "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+      "label": "base",
+      "path": "core/PositionEffect.js",
+      "bytes": 1250,
+      "lines": 50,
+      "sha256": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0",
+      "hostSha256": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0"
+    },
+    {
+      "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+      "label": "base",
+      "path": "run-empire-v2.js",
+      "bytes": 190935,
+      "lines": 4050,
+      "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+      "hostSha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8"
+    },
+    {
+      "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+      "label": "base",
+      "path": "foundation/ConfigLoader.js",
+      "bytes": 267638,
+      "lines": 4668,
+      "sha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+      "hostSha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b"
+    },
+    {
+      "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+      "label": "base",
+      "path": "test/backtest-recorder-scope.test.js",
+      "bytes": 11421,
+      "lines": 306,
+      "sha256": "d6df9dae2a717994805269ef6c200ed70fa73fcb8852222b781fa092ae8dd052",
+      "hostSha256": "d6df9dae2a717994805269ef6c200ed70fa73fcb8852222b781fa092ae8dd052"
+    },
+    {
+      "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+      "label": "base",
+      "path": "test/fee-model.test.js",
+      "bytes": 5798,
+      "lines": 174,
+      "sha256": "c77bf0d36939db2f5054e60ff98e0e866fd32e8fe43d718538fd3ca31ab9b2e7",
+      "hostSha256": "c77bf0d36939db2f5054e60ff98e0e866fd32e8fe43d718538fd3ca31ab9b2e7"
+    },
+    {
+      "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+      "label": "base",
+      "path": "test/position-effect-trace-contract.test.js",
+      "bytes": 12454,
+      "lines": 387,
+      "sha256": "3fe1679b1f7ae4fd3ede0ca4eaaf10186c375d18dffd98e0e6460b641f490a21",
+      "hostSha256": "3fe1679b1f7ae4fd3ede0ca4eaaf10186c375d18dffd98e0e6460b641f490a21"
+    },
+    {
+      "ref": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+      "label": "candidate",
+      "path": "core/BacktestRecorder.js",
+      "bytes": 34774,
+      "lines": 803,
+      "sha256": "dfbc6d3ceb29cd6429b930a75925a922bc403d132fae13beea0ba6495de7ee9f",
+      "hostSha256": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6"
+    },
+    {
+      "ref": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+      "label": "candidate",
+      "path": "core/OrderExecutor.js",
+      "bytes": 263703,
+      "lines": 5781,
+      "sha256": "ea295f5be98567b25128891f137990aa39153ac9a1e615ad6188e47586b8f1e0",
+      "hostSha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76"
+    },
+    {
+      "ref": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+      "label": "candidate",
+      "path": "core/StateManager.js",
+      "bytes": 208820,
+      "lines": 5113,
+      "sha256": "40cec7abc39a913522140c23e1ba1e9c58d0ff733d8ad7ca6bd368b0f8e8c2b6",
+      "hostSha256": "9eb964c9622d1b4ec899b70fb4c84202e165d2a228dc65e3d047bd2d84ecccaf"
+    },
+    {
+      "ref": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+      "label": "candidate",
+      "path": "core/FeeModel.js",
+      "bytes": 5238,
+      "lines": 174,
+      "sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "hostSha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a"
+    },
+    {
+      "ref": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+      "label": "candidate",
+      "path": "core/BacktestRunner.js",
+      "bytes": 27598,
+      "lines": 580,
+      "sha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e",
+      "hostSha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e"
+    },
+    {
+      "ref": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+      "label": "candidate",
+      "path": "core/PositionEffect.js",
+      "bytes": 1250,
+      "lines": 50,
+      "sha256": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0",
+      "hostSha256": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0"
+    },
+    {
+      "ref": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+      "label": "candidate",
+      "path": "run-empire-v2.js",
+      "bytes": 190935,
+      "lines": 4050,
+      "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+      "hostSha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8"
+    },
+    {
+      "ref": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+      "label": "candidate",
+      "path": "foundation/ConfigLoader.js",
+      "bytes": 267638,
+      "lines": 4668,
+      "sha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+      "hostSha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b"
+    },
+    {
+      "ref": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+      "label": "candidate",
+      "path": "test/backtest-recorder-scope.test.js",
+      "bytes": 11455,
+      "lines": 312,
+      "sha256": "31259c9abd1c99146d157d24d5eed3cbddd7844844d6bda45b0d9524f336759a",
+      "hostSha256": "d6df9dae2a717994805269ef6c200ed70fa73fcb8852222b781fa092ae8dd052"
+    },
+    {
+      "ref": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+      "label": "candidate",
+      "path": "test/fee-model.test.js",
+      "bytes": 6050,
+      "lines": 178,
+      "sha256": "d9d30b4a4e24807bc21658014404eeba02f90c9a5263906f4bcce5beb6a3a38b",
+      "hostSha256": "c77bf0d36939db2f5054e60ff98e0e866fd32e8fe43d718538fd3ca31ab9b2e7"
+    },
+    {
+      "ref": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+      "label": "candidate",
+      "path": "test/position-effect-trace-contract.test.js",
+      "bytes": 12908,
+      "lines": 404,
+      "sha256": "319406fcbb7fe162d701ba799d3a2123b7109e23fbf3f4abc5c3e1d58cd3d60b",
+      "hostSha256": "3fe1679b1f7ae4fd3ede0ca4eaaf10186c375d18dffd98e0e6460b641f490a21"
+    }
+  ]
+}

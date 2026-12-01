@@ -1,0 +1,169 @@
+{
+  "dateUtc": "2026-12-01T10:15:39.827774+00:00",
+  "source": "Pinned fee author and independent review packets",
+  "whyKept": "Actual fee-allocation and native state/report/CSV reconciliation evidence",
+  "files": [
+    {
+      "path": "DELIVERY-SOURCE-PRESERVATION.json",
+      "bytes": 3270,
+      "sha256": "40d8c700c2bbe4bbe86d2b996697d7d407d49c988fb35b743725534fa24df501"
+    },
+    {
+      "path": "DELIVERY-CHANGELOG-PRESERVATION.json",
+      "bytes": 248,
+      "sha256": "8b124f24d377865196736a035ce6a0df609d6cd7659adc5a4bbe63ff5ea5e086"
+    },
+    {
+      "path": "PARENT-CANDIDATE-v3.json",
+      "bytes": 1334,
+      "sha256": "37e7ddb1be6067a073cdf59d682dbced42c05fa9c649e3fc5acba97bb5531ef1"
+    },
+    {
+      "path": "author/AUTHOR-RECEIPT.md",
+      "bytes": 9437,
+      "sha256": "bc435c04ba41f77650e6b80cd9fc98fb5ec69e2e4780d14ba255ab7cf1882227"
+    },
+    {
+      "path": "author/PRODUCER-TRACE.md",
+      "bytes": 9511,
+      "sha256": "c653aa98a1756bc08273cb1c05d5fadaa55aa33b17f205d920eae2da58da3d6e"
+    },
+    {
+      "path": "author/CALLER-SEARCH.json",
+      "bytes": 4894,
+      "sha256": "9c731cb162ffe34347f8751fd0d5b7f580e0d3885c168485beb3627fdb471749"
+    },
+    {
+      "path": "author/SOURCE-IDENTITY-v3.json",
+      "bytes": 4498,
+      "sha256": "52f7b721288e2f138ab2aa6ed8623035f0351d397ae5aed966894cbcf8a4781a"
+    },
+    {
+      "path": "author/ARTIFACT-MANIFEST.json",
+      "bytes": 27935,
+      "sha256": "16028a513810dc59b845be9438bf95ac25140d309cfcf4b2154355504060892d"
+    },
+    {
+      "path": "author/VERIFICATION.json",
+      "bytes": 3033,
+      "sha256": "430ac05967357513cb750f5239958a12588eb6f8141e191e66b043433eb26dda"
+    },
+    {
+      "path": "author/BEHAVIOR-COMPARISON.json",
+      "bytes": 48009,
+      "sha256": "d9ee4971445fbf74954f44c926ab1022819c28fef90650597a359370f08f8e68"
+    },
+    {
+      "path": "author/MANIFEST.md",
+      "bytes": 1924,
+      "sha256": "c28c2f9965312be344faba3fb39dca3ecb5d39ffc5eba8bcef9bba27f5e55c3e"
+    },
+    {
+      "path": "author/verify-evidence.py",
+      "bytes": 8447,
+      "sha256": "bf75c67adbf58673c082a99d549fed819267c023ee160c318b1635a9fabf0b43"
+    },
+    {
+      "path": "author/fixtures/fees-component-v1.cjs",
+      "bytes": 2864,
+      "sha256": "3299692937c2b81078fa7bde4d16f054419e32d29db024506043d02eeed0f57b"
+    },
+    {
+      "path": "author/fixtures/natural-partials-v1.py",
+      "bytes": 3956,
+      "sha256": "415faabe5eb0edc33614beee71872ccf19cf52bbc146689a7d1f154361a9f8d9"
+    },
+    {
+      "path": "author/fixtures/observe-state-v1.cjs",
+      "bytes": 579,
+      "sha256": "bae9eefeb00fdeb02e5c7cbabacbd76495ab33651f7cd99227046088a4ea4d42"
+    },
+    {
+      "path": "author/fixtures/restore-and-run-v2.py",
+      "bytes": 1852,
+      "sha256": "06feee390842677d09f426bc9a4af5956df66e3add403c8e1e54a6458eee4343"
+    },
+    {
+      "path": "independent-review/REVIEW.md",
+      "bytes": 13139,
+      "sha256": "21397d84576ac662a1c2f44faf877350df82e83bd34e7ce4cd585854f19d4d77"
+    },
+    {
+      "path": "independent-review/REVIEW-FREEZE.json",
+      "bytes": 27144,
+      "sha256": "f70e56aa2a370b0dea596348c06c348b7463673ea7ce8bdd0cc544d1ad1a661e"
+    },
+    {
+      "path": "independent-review/SOURCE-BEFORE.json",
+      "bytes": 8063,
+      "sha256": "23a0de57ca3e14f4b2bd5fc71724c5af44751215f92643675fccff8793c42786"
+    },
+    {
+      "path": "independent-review/SUPPLEMENTAL-SOURCE.json",
+      "bytes": 675,
+      "sha256": "fc19852afbcfe3d0799e0fcec3b61daf186482ebf223734ea56d6e157355d706"
+    },
+    {
+      "path": "independent-review/RESTORATION.json",
+      "bytes": 9245,
+      "sha256": "e562761e2580453f83d3c9532a9f2d28dac0203fcbd5e04dbb3195c284bd3e91"
+    },
+    {
+      "path": "independent-review/SOURCE-DRIFT.json",
+      "bytes": 10616,
+      "sha256": "b1950bef454c936eb33c9511c0b6fe9114e1a4fc87ebd6842f67a06fcc30fd9c"
+    },
+    {
+      "path": "independent-review/CALLER-CONSUMER-SEARCH.json",
+      "bytes": 3057,
+      "sha256": "b51296ad7fd57a4171cf48940b729dcbfa30ba24c59a6721519b371585b3cfc0"
+    },
+    {
+      "path": "independent-review/MANIFEST.md",
+      "bytes": 2372,
+      "sha256": "7847e0d9b1a8c7794b51740a3bee7ecdfb03943f124cf7e705b0328a26c12ec0"
+    },
+    {
+      "path": "independent-review/RECONCILIATION.json",
+      "bytes": 242419,
+      "sha256": "88d93bde142aa1d0bcbbe0b005bf0d34517a725c3207aec516fb446d13685c8b"
+    },
+    {
+      "path": "independent-review/reconcile_artifacts.py",
+      "bytes": 7495,
+      "sha256": "2d3c5ceaddf1d142f8452a6cfd18b71f128502df4221826f9855767c2f8e6288"
+    },
+    {
+      "path": "independent-review/execute_probe.py",
+      "bytes": 1495,
+      "sha256": "0b8496a08be6e217a0eae582f5bb65dc6777d9be2875bf67a36d4f226477444f"
+    },
+    {
+      "path": "independent-review/native-template.py",
+      "bytes": 4546,
+      "sha256": "5cd779a81175bd39cd4298f4ca9c2e6ef581dbd64e80bfa5540f5bcec1cfbdce"
+    },
+    {
+      "path": "independent-review/native-v1/command.json",
+      "bytes": 483,
+      "sha256": "72fbf58101ae37923a83b057333f8c5ff59d514b19f9350fcdc1f361929709b5"
+    },
+    {
+      "path": "independent-review/native-v2-partials/command.json",
+      "bytes": 501,
+      "sha256": "6103f4967c624fb47141322056eae5f92d6303c00f7027fba8656e50eca77d37"
+    },
+    {
+      "path": "independent-review/focused-tests-v1/command.json",
+      "bytes": 497,
+      "sha256": "c1c32cf5971b55e9d25748a8d17550e3a9fdd1966ff5b443c6d1635c1421008c"
+    },
+    {
+      "path": "independent-review/focused-tests-base-v1/command.json",
+      "bytes": 507,
+      "sha256": "7553de334fd16d34e2c58762a4e60170368967b88296d57fbdde513ff815892a"
+    }
+  ],
+  "rawEvidence": "Full raw logs, source overlays and artifacts remain locally sealed in the author and reviewer manifests; not all raw files are published",
+  "runtimeActivated": false
+}

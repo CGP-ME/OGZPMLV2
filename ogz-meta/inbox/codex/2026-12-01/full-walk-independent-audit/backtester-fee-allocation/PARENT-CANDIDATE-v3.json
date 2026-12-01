@@ -1,0 +1,33 @@
+{
+  "baseCommit": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+  "candidateTree": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+  "sources": {
+    "core/OrderExecutor.js": {
+      "sha256": "ea295f5be98567b25128891f137990aa39153ac9a1e615ad6188e47586b8f1e0",
+      "gitBlob": "b72f162ce621dcdb25f2e5d154b6b387ab760a27"
+    },
+    "core/BacktestRecorder.js": {
+      "sha256": "dfbc6d3ceb29cd6429b930a75925a922bc403d132fae13beea0ba6495de7ee9f",
+      "gitBlob": "4f2b2fe8a3522e30d9f7ecca7e2008e90ca78b17"
+    },
+    "test/backtest-recorder-scope.test.js": {
+      "sha256": "31259c9abd1c99146d157d24d5eed3cbddd7844844d6bda45b0d9524f336759a",
+      "gitBlob": "9782c521ce983e7c2d9afed5dc074e86546739e0"
+    },
+    "test/fee-model.test.js": {
+      "sha256": "d9d30b4a4e24807bc21658014404eeba02f90c9a5263906f4bcce5beb6a3a38b",
+      "gitBlob": "3fed00503e995a14b571386980238b5fd3800650"
+    },
+    "test/position-effect-trace-contract.test.js": {
+      "sha256": "319406fcbb7fe162d701ba799d3a2123b7109e23fbf3f4abc5c3e1d58cd3d60b",
+      "gitBlob": "eb5665d552ca31417372610d1bede0311fe0f3a8"
+    }
+  },
+  "parentVerifiedAuthorArtifacts": {
+    "count": 147,
+    "bytes": 60319218,
+    "manifestSha256": "16028a513810dc59b845be9438bf95ac25140d309cfcf4b2154355504060892d"
+  },
+  "sharedIndexChanged": false,
+  "hostApplicationChanged": false
+}

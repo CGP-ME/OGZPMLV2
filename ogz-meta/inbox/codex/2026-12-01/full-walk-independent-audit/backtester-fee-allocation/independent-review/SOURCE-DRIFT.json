@@ -1,0 +1,255 @@
+{
+  "recordedAtUtc": "2026-12-01T10:06:56.378708+00:00",
+  "baseCommit": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+  "candidateTree": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+  "initialHead": "b9132e70171cf82055a238ac831e1482a3201ba7",
+  "currentHead": "d1e246eee66aac7653cdf5c54dbfb493445f6f10",
+  "branch": "codex/archive-legacy-env",
+  "initialIndexSha256": "0022ef51a5dae5124c55f07ab876d7279f0e4ff43c0a3eb99ce3ea2ddb71cc93",
+  "currentIndexSha256": "0a61c923d2db95763738d7091074e5aef648f10283011cd94cb34f7eb6c09812",
+  "stagedPaths": "",
+  "hostSourceChecks": [
+    {
+      "path": "core/BacktestRecorder.js",
+      "beforeSha256": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6",
+      "afterSha256": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6",
+      "unchanged": true
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "beforeSha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+      "afterSha256": "80b1df2e462a8c43b1cd181daf257ff3330c4fbbeddafad6096c2645d73e6d74",
+      "unchanged": false
+    },
+    {
+      "path": "core/StateManager.js",
+      "beforeSha256": "9eb964c9622d1b4ec899b70fb4c84202e165d2a228dc65e3d047bd2d84ecccaf",
+      "afterSha256": "94d1c878d1f1dc1e72f4474b344428faf405ac130aa88bb2022818b485a1fd28",
+      "unchanged": false
+    },
+    {
+      "path": "core/FeeModel.js",
+      "beforeSha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "afterSha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "unchanged": true
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "beforeSha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e",
+      "afterSha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e",
+      "unchanged": true
+    },
+    {
+      "path": "core/PositionEffect.js",
+      "beforeSha256": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0",
+      "afterSha256": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0",
+      "unchanged": true
+    },
+    {
+      "path": "run-empire-v2.js",
+      "beforeSha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+      "afterSha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+      "unchanged": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "beforeSha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "afterSha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "unchanged": true
+    },
+    {
+      "path": "test/backtest-recorder-scope.test.js",
+      "beforeSha256": "d6df9dae2a717994805269ef6c200ed70fa73fcb8852222b781fa092ae8dd052",
+      "afterSha256": "d6df9dae2a717994805269ef6c200ed70fa73fcb8852222b781fa092ae8dd052",
+      "unchanged": true
+    },
+    {
+      "path": "test/fee-model.test.js",
+      "beforeSha256": "c77bf0d36939db2f5054e60ff98e0e866fd32e8fe43d718538fd3ca31ab9b2e7",
+      "afterSha256": "c77bf0d36939db2f5054e60ff98e0e866fd32e8fe43d718538fd3ca31ab9b2e7",
+      "unchanged": true
+    },
+    {
+      "path": "test/position-effect-trace-contract.test.js",
+      "beforeSha256": "3fe1679b1f7ae4fd3ede0ca4eaaf10186c375d18dffd98e0e6460b641f490a21",
+      "afterSha256": "3fe1679b1f7ae4fd3ede0ca4eaaf10186c375d18dffd98e0e6460b641f490a21",
+      "unchanged": true
+    }
+  ],
+  "knownParentCustodyChange": "Parent notified at 09:49:54 UTC that its independently reviewed fill-time candidate was applied/staged in core/StateManager.js; review source remains pinned to candidate c605cb3f and base dd4e7cce. Parent delivery may advance HEAD independently. No parent review narrative was opened. Parent subsequently announced zero-duration delivery d1e246eee66aac7653cdf5c54dbfb493445f6f10 following e6859fa6 clock delivery; neither parent review nor author narrative opened. Review source stayed pinned.",
+  "priorFrozenPackets": [
+    {
+      "freezePath": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-backtester/backtester_independent_b/FREEZE.json",
+      "freezeSha256": "f1b2b9bbdb4bebaa877f5b618bd108e47bb8f278bc85b7c141c28039bbff975c",
+      "files": 96,
+      "mismatches": []
+    },
+    {
+      "freezePath": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-window-end/independent-review/backtester_independent_b/REVIEW-FREEZE.json",
+      "freezeSha256": "383e510296bdb8961b46b63a705ddad840ace84a184b48a420cbc9adbac7a7d9",
+      "files": 50,
+      "mismatches": []
+    },
+    {
+      "freezePath": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-input-admission/author/FREEZE.json",
+      "freezeSha256": "8d84a53132621245bf3102c9c0e86f6a585457c8eab36fbf2375a5a5804b2117",
+      "files": 562,
+      "mismatches": []
+    }
+  ],
+  "ownHostApplicationConfigIndexProviderMutations": false,
+  "ownAllowedWrites": "Only this independent-review directory. Native source restorations happen only inside disposable launcher snapshots.",
+  "trackedModifiedPaths": "CHANGELOG.md\nconfig/internals.json\nconfig/settings.json\ncore/ExitContractManager.js\ncore/OrderExecutor.js\ncore/StateManager.js\ncore/StrategyOrchestrator.js\ncore/TradingLoop.js\ncore/dto/DecisionLedgerSchema.js\nfoundation/ConfigLoader.js\nmodules/DonchianBreakout.js\nmodules/EMATrendRetest.js\nmodules/PropSafeEMAPullback.js\nmodules/RSI2MeanReversion.js\nmodules/TimeSeriesMomentum.js\nogzprime-ssl-server.js\ntest/mercury-astra-challenger.test.js\ntest/session-router-fail-safe.test.js\ntest/trade-replay-capture-contract.test.js\ntrai_brain/mercury-bridge/react-loop.js",
+  "savedSourceChecks": [
+    {
+      "label": "base",
+      "path": "core/BacktestRecorder.js",
+      "sha256": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6",
+      "matchesPinnedBlob": true
+    },
+    {
+      "label": "base",
+      "path": "core/BacktestRunner.js",
+      "sha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e",
+      "matchesPinnedBlob": true
+    },
+    {
+      "label": "base",
+      "path": "core/FeeModel.js",
+      "sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "matchesPinnedBlob": true
+    },
+    {
+      "label": "base",
+      "path": "core/OrderExecutor.js",
+      "sha256": "be3751e7bf8293ef96dad8f763103b0e0d3abc029bec9c1148e29dd698a8a0b1",
+      "matchesPinnedBlob": true
+    },
+    {
+      "label": "base",
+      "path": "core/PositionEffect.js",
+      "sha256": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0",
+      "matchesPinnedBlob": true
+    },
+    {
+      "label": "base",
+      "path": "core/StateManager.js",
+      "sha256": "40cec7abc39a913522140c23e1ba1e9c58d0ff733d8ad7ca6bd368b0f8e8c2b6",
+      "matchesPinnedBlob": true
+    },
+    {
+      "label": "base",
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+      "matchesPinnedBlob": true
+    },
+    {
+      "label": "base",
+      "path": "run-empire-v2.js",
+      "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+      "matchesPinnedBlob": true
+    },
+    {
+      "label": "base",
+      "path": "test/backtest-recorder-scope.test.js",
+      "sha256": "d6df9dae2a717994805269ef6c200ed70fa73fcb8852222b781fa092ae8dd052",
+      "matchesPinnedBlob": true
+    },
+    {
+      "label": "base",
+      "path": "test/fee-model.test.js",
+      "sha256": "c77bf0d36939db2f5054e60ff98e0e866fd32e8fe43d718538fd3ca31ab9b2e7",
+      "matchesPinnedBlob": true
+    },
+    {
+      "label": "base",
+      "path": "test/position-effect-trace-contract.test.js",
+      "sha256": "3fe1679b1f7ae4fd3ede0ca4eaaf10186c375d18dffd98e0e6460b641f490a21",
+      "matchesPinnedBlob": true
+    },
+    {
+      "label": "candidate",
+      "path": "config/settings.json",
+      "sha256": "41d46c6d9f9f098022464c091520dfbfdac9f8312fda51178eaadd7ba565f484",
+      "matchesPinnedBlob": true
+    },
+    {
+      "label": "candidate",
+      "path": "core/BacktestRecorder.js",
+      "sha256": "dfbc6d3ceb29cd6429b930a75925a922bc403d132fae13beea0ba6495de7ee9f",
+      "matchesPinnedBlob": true
+    },
+    {
+      "label": "candidate",
+      "path": "core/BacktestRunner.js",
+      "sha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e",
+      "matchesPinnedBlob": true
+    },
+    {
+      "label": "candidate",
+      "path": "core/ExitContractManager.js",
+      "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+      "matchesPinnedBlob": true
+    },
+    {
+      "label": "candidate",
+      "path": "core/FeeModel.js",
+      "sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "matchesPinnedBlob": true
+    },
+    {
+      "label": "candidate",
+      "path": "core/OrderExecutor.js",
+      "sha256": "ea295f5be98567b25128891f137990aa39153ac9a1e615ad6188e47586b8f1e0",
+      "matchesPinnedBlob": true
+    },
+    {
+      "label": "candidate",
+      "path": "core/PositionEffect.js",
+      "sha256": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0",
+      "matchesPinnedBlob": true
+    },
+    {
+      "label": "candidate",
+      "path": "core/ProfitExitPlanner.js",
+      "sha256": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3",
+      "matchesPinnedBlob": true
+    },
+    {
+      "label": "candidate",
+      "path": "core/StateManager.js",
+      "sha256": "40cec7abc39a913522140c23e1ba1e9c58d0ff733d8ad7ca6bd368b0f8e8c2b6",
+      "matchesPinnedBlob": true
+    },
+    {
+      "label": "candidate",
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+      "matchesPinnedBlob": true
+    },
+    {
+      "label": "candidate",
+      "path": "run-empire-v2.js",
+      "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+      "matchesPinnedBlob": true
+    },
+    {
+      "label": "candidate",
+      "path": "test/backtest-recorder-scope.test.js",
+      "sha256": "31259c9abd1c99146d157d24d5eed3cbddd7844844d6bda45b0d9524f336759a",
+      "matchesPinnedBlob": true
+    },
+    {
+      "label": "candidate",
+      "path": "test/fee-model.test.js",
+      "sha256": "d9d30b4a4e24807bc21658014404eeba02f90c9a5263906f4bcce5beb6a3a38b",
+      "matchesPinnedBlob": true
+    },
+    {
+      "label": "candidate",
+      "path": "test/position-effect-trace-contract.test.js",
+      "sha256": "319406fcbb7fe162d701ba799d3a2123b7109e23fbf3f4abc5c3e1d58cd3d60b",
+      "matchesPinnedBlob": true
+    }
+  ]
+}

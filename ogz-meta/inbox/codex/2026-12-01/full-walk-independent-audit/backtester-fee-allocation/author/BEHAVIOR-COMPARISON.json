@@ -1,0 +1,1583 @@
+{
+  "baseRef": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+  "feeOnly320": {
+    "rowCountBase": 96,
+    "rowCountCandidate": 96,
+    "economicExecutionProjectionFields": [
+      "entryTime",
+      "exitTime",
+      "direction",
+      "entryPrice",
+      "exitPrice",
+      "entryOrderQuantity",
+      "closedOrderQuantity",
+      "isPartialClose",
+      "exitReason",
+      "rawPnlDollars"
+    ],
+    "economicExecutionProjectionEqual": true,
+    "feeDelta": 18.75,
+    "feeBase": 144,
+    "feeCandidate": 125.25,
+    "baseReportNet": -223.5627845899174,
+    "candidateReportNet": -204.81278458991747,
+    "groupCount": 71,
+    "partialGroupCount": 25,
+    "partialGroupDirections": {
+      "short": 8,
+      "long": 17
+    },
+    "allClosedGroupsReconcileEntryFee": true,
+    "groups": [
+      {
+        "direction": "long",
+        "rows": 1,
+        "originalQuantity": 19,
+        "closedQuantity": 19,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "long",
+        "rows": 1,
+        "originalQuantity": 6,
+        "closedQuantity": 6,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "short",
+        "rows": 1,
+        "originalQuantity": 24,
+        "closedQuantity": 24,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "short",
+        "rows": 2,
+        "originalQuantity": 25,
+        "closedQuantity": 25.0,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 1.5,
+        "totalFees": 2.25
+      },
+      {
+        "direction": "short",
+        "rows": 2,
+        "originalQuantity": 25,
+        "closedQuantity": 25.0,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 1.5,
+        "totalFees": 2.25
+      },
+      {
+        "direction": "short",
+        "rows": 2,
+        "originalQuantity": 26,
+        "closedQuantity": 26,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 1.5,
+        "totalFees": 2.25
+      },
+      {
+        "direction": "short",
+        "rows": 1,
+        "originalQuantity": 20,
+        "closedQuantity": 20,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "short",
+        "rows": 1,
+        "originalQuantity": 20,
+        "closedQuantity": 20,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "short",
+        "rows": 1,
+        "originalQuantity": 14,
+        "closedQuantity": 14,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "short",
+        "rows": 1,
+        "originalQuantity": 14,
+        "closedQuantity": 14,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "short",
+        "rows": 1,
+        "originalQuantity": 21,
+        "closedQuantity": 21,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "long",
+        "rows": 2,
+        "originalQuantity": 20,
+        "closedQuantity": 20,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 1.5,
+        "totalFees": 2.25
+      },
+      {
+        "direction": "long",
+        "rows": 1,
+        "originalQuantity": 18,
+        "closedQuantity": 18,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "long",
+        "rows": 1,
+        "originalQuantity": 19,
+        "closedQuantity": 19,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "long",
+        "rows": 1,
+        "originalQuantity": 14,
+        "closedQuantity": 14,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "short",
+        "rows": 2,
+        "originalQuantity": 25,
+        "closedQuantity": 25.0,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 1.5,
+        "totalFees": 2.25
+      },
+      {
+        "direction": "short",
+        "rows": 2,
+        "originalQuantity": 22,
+        "closedQuantity": 22,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 1.5,
+        "totalFees": 2.25
+      },
+      {
+        "direction": "short",
+        "rows": 1,
+        "originalQuantity": 25,
+        "closedQuantity": 25,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "short",
+        "rows": 1,
+        "originalQuantity": 20,
+        "closedQuantity": 20,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "short",
+        "rows": 1,
+        "originalQuantity": 3,
+        "closedQuantity": 3,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "short",
+        "rows": 1,
+        "originalQuantity": 14,
+        "closedQuantity": 14,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "short",
+        "rows": 1,
+        "originalQuantity": 13,
+        "closedQuantity": 13,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "long",
+        "rows": 2,
+        "originalQuantity": 19,
+        "closedQuantity": 19.0,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 1.5,
+        "totalFees": 2.25
+      },
+      {
+        "direction": "long",
+        "rows": 2,
+        "originalQuantity": 13,
+        "closedQuantity": 13.0,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 1.5,
+        "totalFees": 2.25
+      },
+      {
+        "direction": "long",
+        "rows": 1,
+        "originalQuantity": 23,
+        "closedQuantity": 23,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "long",
+        "rows": 1,
+        "originalQuantity": 23,
+        "closedQuantity": 23,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "long",
+        "rows": 1,
+        "originalQuantity": 3,
+        "closedQuantity": 3,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "long",
+        "rows": 1,
+        "originalQuantity": 14,
+        "closedQuantity": 14,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "long",
+        "rows": 1,
+        "originalQuantity": 18,
+        "closedQuantity": 18,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "short",
+        "rows": 2,
+        "originalQuantity": 16,
+        "closedQuantity": 16,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 1.5,
+        "totalFees": 2.25
+      },
+      {
+        "direction": "short",
+        "rows": 2,
+        "originalQuantity": 25,
+        "closedQuantity": 25.0,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 1.5,
+        "totalFees": 2.25
+      },
+      {
+        "direction": "short",
+        "rows": 1,
+        "originalQuantity": 19,
+        "closedQuantity": 19,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "short",
+        "rows": 1,
+        "originalQuantity": 19,
+        "closedQuantity": 19,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "short",
+        "rows": 1,
+        "originalQuantity": 20,
+        "closedQuantity": 20,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "long",
+        "rows": 2,
+        "originalQuantity": 19,
+        "closedQuantity": 19.0,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 1.5,
+        "totalFees": 2.25
+      },
+      {
+        "direction": "long",
+        "rows": 2,
+        "originalQuantity": 10,
+        "closedQuantity": 10,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 1.5,
+        "totalFees": 2.25
+      },
+      {
+        "direction": "long",
+        "rows": 2,
+        "originalQuantity": 22,
+        "closedQuantity": 22,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 1.5,
+        "totalFees": 2.25
+      },
+      {
+        "direction": "long",
+        "rows": 1,
+        "originalQuantity": 23,
+        "closedQuantity": 23,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "long",
+        "rows": 1,
+        "originalQuantity": 18,
+        "closedQuantity": 18,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "long",
+        "rows": 1,
+        "originalQuantity": 18,
+        "closedQuantity": 18,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "long",
+        "rows": 1,
+        "originalQuantity": 18,
+        "closedQuantity": 18,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "short",
+        "rows": 2,
+        "originalQuantity": 14,
+        "closedQuantity": 14,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 1.5,
+        "totalFees": 2.25
+      },
+      {
+        "direction": "short",
+        "rows": 1,
+        "originalQuantity": 25,
+        "closedQuantity": 25,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "short",
+        "rows": 1,
+        "originalQuantity": 24,
+        "closedQuantity": 24,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "short",
+        "rows": 1,
+        "originalQuantity": 23,
+        "closedQuantity": 23,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "short",
+        "rows": 1,
+        "originalQuantity": 16,
+        "closedQuantity": 16,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "long",
+        "rows": 2,
+        "originalQuantity": 12,
+        "closedQuantity": 12,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 1.5,
+        "totalFees": 2.25
+      },
+      {
+        "direction": "long",
+        "rows": 2,
+        "originalQuantity": 15,
+        "closedQuantity": 15.0,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 1.5,
+        "totalFees": 2.25
+      },
+      {
+        "direction": "long",
+        "rows": 2,
+        "originalQuantity": 22,
+        "closedQuantity": 22,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 1.5,
+        "totalFees": 2.25
+      },
+      {
+        "direction": "long",
+        "rows": 1,
+        "originalQuantity": 22,
+        "closedQuantity": 22,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "long",
+        "rows": 1,
+        "originalQuantity": 22,
+        "closedQuantity": 22,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "long",
+        "rows": 1,
+        "originalQuantity": 20,
+        "closedQuantity": 20,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "long",
+        "rows": 1,
+        "originalQuantity": 20,
+        "closedQuantity": 20,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "long",
+        "rows": 2,
+        "originalQuantity": 24,
+        "closedQuantity": 24,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 1.5,
+        "totalFees": 2.25
+      },
+      {
+        "direction": "short",
+        "rows": 1,
+        "originalQuantity": 21,
+        "closedQuantity": 21,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "long",
+        "rows": 2,
+        "originalQuantity": 21,
+        "closedQuantity": 21.0,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 1.5,
+        "totalFees": 2.25
+      },
+      {
+        "direction": "long",
+        "rows": 2,
+        "originalQuantity": 12,
+        "closedQuantity": 12,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 1.5,
+        "totalFees": 2.25
+      },
+      {
+        "direction": "long",
+        "rows": 2,
+        "originalQuantity": 19,
+        "closedQuantity": 19.0,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 1.5,
+        "totalFees": 2.25
+      },
+      {
+        "direction": "long",
+        "rows": 2,
+        "originalQuantity": 22,
+        "closedQuantity": 22,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 1.5,
+        "totalFees": 2.25
+      },
+      {
+        "direction": "long",
+        "rows": 1,
+        "originalQuantity": 22,
+        "closedQuantity": 22,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "long",
+        "rows": 1,
+        "originalQuantity": 23,
+        "closedQuantity": 23,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "long",
+        "rows": 1,
+        "originalQuantity": 20,
+        "closedQuantity": 20,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "long",
+        "rows": 1,
+        "originalQuantity": 20,
+        "closedQuantity": 20,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "long",
+        "rows": 1,
+        "originalQuantity": 24,
+        "closedQuantity": 24,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "short",
+        "rows": 1,
+        "originalQuantity": 24,
+        "closedQuantity": 24,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "short",
+        "rows": 1,
+        "originalQuantity": 15,
+        "closedQuantity": 15,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "short",
+        "rows": 1,
+        "originalQuantity": 4,
+        "closedQuantity": 4,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      },
+      {
+        "direction": "long",
+        "rows": 2,
+        "originalQuantity": 12,
+        "closedQuantity": 12,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 1.5,
+        "totalFees": 2.25
+      },
+      {
+        "direction": "long",
+        "rows": 2,
+        "originalQuantity": 12,
+        "closedQuantity": 12,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 1.5,
+        "totalFees": 2.25
+      },
+      {
+        "direction": "long",
+        "rows": 2,
+        "originalQuantity": 22,
+        "closedQuantity": 22,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 1.5,
+        "totalFees": 2.25
+      },
+      {
+        "direction": "long",
+        "rows": 1,
+        "originalQuantity": 22,
+        "closedQuantity": 22,
+        "originalEntryFee": 0.75,
+        "allocatedEntryFee": 0.75,
+        "exitFees": 0.75,
+        "totalFees": 1.5
+      }
+    ],
+    "stateAccountingUnchanged": true,
+    "stateRealizedPnL": -208.10772254497914,
+    "remainingTerminalReportGap": 3.2949379550616698,
+    "terminalWindowRows": [
+      {
+        "tradeId": "SIM_1796116998110_0uli9a",
+        "entryTime": "2026-11-18T14:45:00.000Z",
+        "exitTime": "2026-11-18T16:15:00.000Z",
+        "status": "closed_at_window_end",
+        "exitReason": "BACKTEST_END_CLOSE",
+        "direction": "long",
+        "entryPrice": 11.175820661524046,
+        "exitPrice": 11.09034742556874,
+        "size": 234.69223389200496,
+        "entryOrderQuantity": 21,
+        "entryOrderQuantityUnit": "shares",
+        "remainingOrderQuantityBeforeExit": 21,
+        "remainingOrderQuantityUnit": "shares",
+        "exitOrderQuantity": 21,
+        "exitOrderQuantityUnit": "shares",
+        "quantityUnit": "shares",
+        "strategyName": "EMASMACrossover",
+        "confidence": 100,
+        "maxFavorableExcursionPercent": 0.01852526047784833,
+        "maxAdverseExcursionPercent": -0.7648050066656085,
+        "symbol": "TSLA",
+        "brokerId": "alpaca",
+        "accountId": "backtest",
+        "accountIdSource": "backtest",
+        "assetClass": "stocks",
+        "executionMode": "backtest",
+        "timeframe": "15m",
+        "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+        "scopeKeyVersion": 2
+      }
+    ]
+  },
+  "combined29": {
+    "terminalTree": "47d509c85989910d559a33c051b098d0667db4cb",
+    "baseFees": 7.5,
+    "candidateFees": 6.75,
+    "csvFeeSum": 6.75,
+    "csvAllocationFieldsMatchJson": true,
+    "reportNet": -7.08525496263459,
+    "stateRealized": -7.0852549626346075,
+    "stateFeeTotal": 6.75,
+    "activePositions": 0,
+    "targetRows": [
+      {
+        "tradeNumber": 4,
+        "tradeId": "SIM_1796117125341_15h4fg",
+        "entryTime": "2026-11-03T14:45:00.000Z",
+        "exitTime": "2026-11-03T15:00:00.000Z",
+        "direction": "short",
+        "positionEffect": "close_short",
+        "entryPrice": 9.921825008977299,
+        "exitPrice": 9.868000759383094,
+        "stopLoss": -1,
+        "takeProfit": 1,
+        "size": 124.02281261221624,
+        "entryOrderQuantity": 25,
+        "entryOrderQuantityUnit": "shares",
+        "remainingOrderQuantityBeforeExit": 25,
+        "remainingOrderQuantityUnit": "shares",
+        "exitOrderQuantity": 12.5,
+        "exitOrderQuantityUnit": "shares",
+        "closedOrderQuantity": 12.5,
+        "quantityUnit": "shares",
+        "entryFeeQuantity": 12.5,
+        "exitFeeQuantity": 12.5,
+        "rawPnlDollars": 0.6728031199275675,
+        "entryOrderFeeDollars": 0.75,
+        "entryFeeDollars": 0.375,
+        "exitFeeDollars": 0.75,
+        "feesDollars": 1.125,
+        "netPnlDollars": -0.4521968800724325,
+        "netPnlPercent": -0.364607825405736,
+        "strategyName": "EMASMACrossover",
+        "confidence": 100,
+        "exitReason": "partial_exit_1r",
+        "signalBreakdown": {
+          "winnerStrategy": "EMASMACrossover",
+          "timeframe": "15m",
+          "winnerConfidence": 1,
+          "confluenceCount": 1,
+          "sizingMultiplier": 1,
+          "fanoutCount": 0,
+          "unavailableStrategies": [],
+          "signals": [
+            {
+              "name": "EMASMACrossover",
+              "direction": "sell",
+              "timeframe": "15m",
+              "confidence": 1,
+              "reason": "EMA/SMA Alignment sell (no fresh crosses)",
+              "decisionAttribution": {
+                "strategyName": "EMASMACrossover",
+                "baseConfidence": 0.8,
+                "confidenceScale": "0..1",
+                "selectionScore": {
+                  "scale": "nonnegative_selector",
+                  "initial": 0.8,
+                  "final": 1.1039999999999999
+                },
+                "finalConfidence": 1,
+                "publicConfidence": 1,
+                "contributors": [
+                  {
+                    "name": "strategy_signal",
+                    "type": "base",
+                    "confidence": 0.8,
+                    "score": 0.8
+                  },
+                  {
+                    "name": "exit_contract_confidence_gate",
+                    "type": "gate",
+                    "minConfidence": 0.4,
+                    "actualConfidence": 0.8,
+                    "timeframe": "15m",
+                    "passed": true
+                  },
+                  {
+                    "name": "atr_pre_entry_filter",
+                    "type": "gate",
+                    "atrPercent": 1.6294228802609771,
+                    "threshold": 0.1,
+                    "thresholdSource": "strategy",
+                    "timeframe": "15m",
+                    "passed": true
+                  },
+                  {
+                    "name": "regime_boost",
+                    "type": "multiplier",
+                    "regimeType": "trending",
+                    "rawRegime": "trending_down",
+                    "regimeConfidence": 0.8421052631578947,
+                    "positionMultiplier": 1,
+                    "configuredMultiplier": 1.15,
+                    "previousSelectionScore": 0.8,
+                    "nextSelectionScore": 0.9199999999999999,
+                    "selectionMultiplier": 1.15
+                  },
+                  {
+                    "name": "volume_profile_boost",
+                    "type": "multiplier",
+                    "zone": "belowVAL",
+                    "currentPrice": 9.926788403178888,
+                    "poc": 10.517009556956433,
+                    "vah": 10.62128839255097,
+                    "val": 10.259788429156576,
+                    "configuredMultiplier": 1.2,
+                    "previousSelectionScore": 0.9199999999999999,
+                    "nextSelectionScore": 1.1039999999999999,
+                    "selectionMultiplier": 1.2
+                  }
+                ]
+              },
+              "signalBasis": "ma_alignment",
+              "crossoverCount": 0
+            }
+          ]
+        },
+        "winnerDecisionAttribution": {
+          "strategyName": "EMASMACrossover",
+          "baseConfidence": 0.8,
+          "confidenceScale": "0..1",
+          "selectionScore": {
+            "scale": "nonnegative_selector",
+            "initial": 0.8,
+            "final": 1.1039999999999999
+          },
+          "finalConfidence": 1,
+          "publicConfidence": 1,
+          "contributors": [
+            {
+              "name": "strategy_signal",
+              "type": "base",
+              "confidence": 0.8,
+              "score": 0.8
+            },
+            {
+              "name": "exit_contract_confidence_gate",
+              "type": "gate",
+              "minConfidence": 0.4,
+              "actualConfidence": 0.8,
+              "timeframe": "15m",
+              "passed": true
+            },
+            {
+              "name": "atr_pre_entry_filter",
+              "type": "gate",
+              "atrPercent": 1.6294228802609771,
+              "threshold": 0.1,
+              "thresholdSource": "strategy",
+              "timeframe": "15m",
+              "passed": true
+            },
+            {
+              "name": "regime_boost",
+              "type": "multiplier",
+              "regimeType": "trending",
+              "rawRegime": "trending_down",
+              "regimeConfidence": 0.8421052631578947,
+              "positionMultiplier": 1,
+              "configuredMultiplier": 1.15,
+              "previousSelectionScore": 0.8,
+              "nextSelectionScore": 0.9199999999999999,
+              "selectionMultiplier": 1.15
+            },
+            {
+              "name": "volume_profile_boost",
+              "type": "multiplier",
+              "zone": "belowVAL",
+              "currentPrice": 9.926788403178888,
+              "poc": 10.517009556956433,
+              "vah": 10.62128839255097,
+              "val": 10.259788429156576,
+              "configuredMultiplier": 1.2,
+              "previousSelectionScore": 0.9199999999999999,
+              "nextSelectionScore": 1.1039999999999999,
+              "selectionMultiplier": 1.2
+            }
+          ]
+        },
+        "confidenceContributors": "strategy_signal|exit_contract_confidence_gate|atr_pre_entry_filter|regime_boost|volume_profile_boost",
+        "mtfConfluenceSnapshot": {
+          "available": false,
+          "source": "StrategyOrchestrator.mtfConfluence",
+          "entryDirection": "short",
+          "direction": "neutral",
+          "alignment": "unknown",
+          "score": 0,
+          "magnitude": 0,
+          "confidence": 0,
+          "readyTimeframes": [],
+          "totalTimeframes": null,
+          "shouldTrade": null,
+          "overallBias": null
+        },
+        "frozenExitPolicy": {
+          "version": 1,
+          "source": "PolicyBuilder.buildForTrade",
+          "strategyName": "EMASMACrossover",
+          "builtAtMs": 1796117125340,
+          "configuration": {
+            "fingerprint": "7e6b0e2eaa2a0f9d64de26fb2bc6719ef21a19756ca6a6daa876975743e06477",
+            "role": "bot",
+            "settings": 24,
+            "internals": 15,
+            "settingsHash": "8051f314f6cb2a0cd3ce59902616d9639edba397c6246961ccd2a6f5c294d24c",
+            "internalsHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf"
+          },
+          "contract": {
+            "strategyName": "EMASMACrossover",
+            "stopLossPercent": -1,
+            "stopType": "percent",
+            "atrStopMult": null,
+            "takeProfitPercent": 1,
+            "tpMode": "percent",
+            "tpAtrMultiple": null,
+            "trailingStopPercent": 0.8,
+            "trailingActivation": 1,
+            "trailType": "percent",
+            "trailAtrMult": null,
+            "trailChannelBars": null,
+            "maxHoldMode": "minutes",
+            "maxHoldTimeMinutes": 300,
+            "partialExit": {
+              "enabled": true,
+              "triggerR": 0.2,
+              "fraction": 0.5,
+              "remainderTrail": "atr"
+            },
+            "minConfidence": 0.4,
+            "atrMinPercent": 0.1,
+            "timeframe": "15m",
+            "useStructuralExits": false,
+            "invalidationConditions": [
+              "ema_cross_reversal"
+            ],
+            "donchianChannelUpper": null,
+            "donchianChannelLower": null,
+            "tsmLookback": null,
+            "tsmEntryTrailingReturn": null,
+            "validatedAt": "2026-03-20"
+          },
+          "mtfConfluenceSnapshot": {
+            "available": false,
+            "source": "StrategyOrchestrator.mtfConfluence",
+            "entryDirection": "short",
+            "direction": "neutral",
+            "alignment": "unknown",
+            "score": 0,
+            "magnitude": 0,
+            "confidence": 0,
+            "readyTimeframes": [],
+            "totalTimeframes": null,
+            "shouldTrade": null,
+            "overallBias": null
+          },
+          "profitManagement": {
+            "beScaleOut": {
+              "enabled": false,
+              "triggerType": "one_to_one_r",
+              "fixedPercentTrigger": 0.5,
+              "scaleOutFraction": 0.5
+            },
+            "breakEvenStop": {
+              "enabled": false,
+              "triggerPercent": 0.2
+            },
+            "trail": {
+              "enabled": true,
+              "minActivationPercent": 0.5,
+              "atrMultiplier": 2,
+              "trendWidenMultiplier": 1,
+              "structureTightenMultiplier": 1,
+              "structureDistanceThreshold": 1,
+              "profitRatchetThreshold": 3,
+              "profitRatchetRate": 0,
+              "profitRatchetFloor": 0.6,
+              "minTrailPercent": 0,
+              "maxTrailPercent": 100,
+              "feeBufferPercent": 0.65,
+              "roundNumberProximity": 0.5,
+              "roundNumberTighten": 0.7
+            },
+            "tieredExit": {
+              "enabled": false,
+              "enableMarketAdaptation": true,
+              "trendingTargetMultiplier": 1.3,
+              "rangingTargetMultiplier": 0.8,
+              "highConfidenceThreshold": 0.8,
+              "highConfidenceMultiplier": 1.2,
+              "lowConfidenceThreshold": 0.6,
+              "lowConfidenceMultiplier": 0.8,
+              "allocationBasis": "open_tier_weight",
+              "adjustment": {
+                "volatilityTargetFactor": 1,
+                "marketCondition": "trending",
+                "marketMultiplier": 1.3,
+                "confidence": 1,
+                "confidenceMultiplier": 1.2,
+                "combinedTargetMultiplier": 1.56
+              },
+              "tiers": [
+                {
+                  "name": "tier1",
+                  "targetProfitMove": 0.010920000000000001,
+                  "baseTargetProfitMove": 0.007,
+                  "exitFraction": 0.3
+                },
+                {
+                  "name": "tier2",
+                  "targetProfitMove": 0.015600000000000001,
+                  "baseTargetProfitMove": 0.01,
+                  "exitFraction": 0.3
+                },
+                {
+                  "name": "tier3",
+                  "targetProfitMove": 0.0234,
+                  "baseTargetProfitMove": 0.015,
+                  "exitFraction": 0.2
+                },
+                {
+                  "name": "final",
+                  "targetProfitMove": 0.03900000000000001,
+                  "baseTargetProfitMove": 0.025,
+                  "exitFraction": 0.19999999999999996
+                }
+              ]
+            }
+          },
+          "fees": {
+            "model": "per_share_minimum",
+            "makerFee": 0,
+            "takerFee": 0,
+            "slippage": 0.0005,
+            "totalRoundTrip": 0,
+            "safetyBuffer": 0,
+            "perShare": 0.005,
+            "minOrderFee": 0.75
+          },
+          "policyHash": "965d50d0967193142a0a52e7819efa35eb8341bf1f115724d62cb655a2d7f462"
+        },
+        "riskGates": [],
+        "maxFavorableExcursionPercent": 0.5921872654821917,
+        "maxAdverseExcursionPercent": 0,
+        "mfePercent": 0.5921872654821917,
+        "maePercent": 0,
+        "isPartialClose": true,
+        "partialFraction": 0.5,
+        "balanceBefore": 9993.819138797511,
+        "balanceAfter": 9993.366941917438,
+        "reason": "",
+        "holdTimeMinutes": 15,
+        "entryCandle": null,
+        "exitCandle": null,
+        "signalDetails": null,
+        "symbol": "TSLA",
+        "brokerId": "alpaca",
+        "accountId": "backtest",
+        "accountIdSource": "backtest",
+        "assetClass": "stocks",
+        "executionMode": "backtest",
+        "timeframe": "15m",
+        "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+        "scopeKeyVersion": 2,
+        "scopeComplete": true,
+        "dayOfWeek": "Tue",
+        "hourET": 9,
+        "minuteET": 45,
+        "session": "morning_open",
+        "holdBucket": "short_swing",
+        "confidenceTier": "very_high",
+        "pnlPerShare": -0.0361757504057946,
+        "exitType": "partial_exit_1r",
+        "atrAtEntry": 0.16174936151649008,
+        "regimeAtEntry": "trending_down",
+        "rsiAtEntry": 31.949421103114446
+      },
+      {
+        "tradeNumber": 5,
+        "tradeId": "SIM_1796117125341_15h4fg",
+        "entryTime": "2026-11-03T14:45:00.000Z",
+        "exitTime": "2026-11-03T15:00:00.000Z",
+        "direction": "short",
+        "positionEffect": "close_short",
+        "entryPrice": 9.921825008977299,
+        "exitPrice": 9.868000759383094,
+        "stopLoss": -1,
+        "takeProfit": 1,
+        "size": 124.02281261221624,
+        "entryOrderQuantity": 25,
+        "entryOrderQuantityUnit": "shares",
+        "remainingOrderQuantityBeforeExit": 12.5,
+        "remainingOrderQuantityUnit": "shares",
+        "exitOrderQuantity": 12.5,
+        "exitOrderQuantityUnit": "shares",
+        "closedOrderQuantity": 12.5,
+        "quantityUnit": "shares",
+        "entryFeeQuantity": 12.5,
+        "exitFeeQuantity": 12.5,
+        "rawPnlDollars": 0.6728031199275675,
+        "entryOrderFeeDollars": 0.75,
+        "entryFeeDollars": 0.375,
+        "exitFeeDollars": 0.75,
+        "feesDollars": 1.125,
+        "netPnlDollars": -0.4521968800724325,
+        "netPnlPercent": -0.364607825405736,
+        "strategyName": "EMASMACrossover",
+        "confidence": 100,
+        "exitReason": "BACKTEST_END_CLOSE",
+        "signalBreakdown": {
+          "winnerStrategy": "EMASMACrossover",
+          "timeframe": "15m",
+          "winnerConfidence": 1,
+          "confluenceCount": 1,
+          "sizingMultiplier": 1,
+          "fanoutCount": 0,
+          "unavailableStrategies": [],
+          "signals": [
+            {
+              "name": "EMASMACrossover",
+              "direction": "sell",
+              "timeframe": "15m",
+              "confidence": 1,
+              "reason": "EMA/SMA Alignment sell (no fresh crosses)",
+              "decisionAttribution": {
+                "strategyName": "EMASMACrossover",
+                "baseConfidence": 0.8,
+                "confidenceScale": "0..1",
+                "selectionScore": {
+                  "scale": "nonnegative_selector",
+                  "initial": 0.8,
+                  "final": 1.1039999999999999
+                },
+                "finalConfidence": 1,
+                "publicConfidence": 1,
+                "contributors": [
+                  {
+                    "name": "strategy_signal",
+                    "type": "base",
+                    "confidence": 0.8,
+                    "score": 0.8
+                  },
+                  {
+                    "name": "exit_contract_confidence_gate",
+                    "type": "gate",
+                    "minConfidence": 0.4,
+                    "actualConfidence": 0.8,
+                    "timeframe": "15m",
+                    "passed": true
+                  },
+                  {
+                    "name": "atr_pre_entry_filter",
+                    "type": "gate",
+                    "atrPercent": 1.6294228802609771,
+                    "threshold": 0.1,
+                    "thresholdSource": "strategy",
+                    "timeframe": "15m",
+                    "passed": true
+                  },
+                  {
+                    "name": "regime_boost",
+                    "type": "multiplier",
+                    "regimeType": "trending",
+                    "rawRegime": "trending_down",
+                    "regimeConfidence": 0.8421052631578947,
+                    "positionMultiplier": 1,
+                    "configuredMultiplier": 1.15,
+                    "previousSelectionScore": 0.8,
+                    "nextSelectionScore": 0.9199999999999999,
+                    "selectionMultiplier": 1.15
+                  },
+                  {
+                    "name": "volume_profile_boost",
+                    "type": "multiplier",
+                    "zone": "belowVAL",
+                    "currentPrice": 9.926788403178888,
+                    "poc": 10.517009556956433,
+                    "vah": 10.62128839255097,
+                    "val": 10.259788429156576,
+                    "configuredMultiplier": 1.2,
+                    "previousSelectionScore": 0.9199999999999999,
+                    "nextSelectionScore": 1.1039999999999999,
+                    "selectionMultiplier": 1.2
+                  }
+                ]
+              },
+              "signalBasis": "ma_alignment",
+              "crossoverCount": 0
+            }
+          ]
+        },
+        "winnerDecisionAttribution": {
+          "strategyName": "EMASMACrossover",
+          "baseConfidence": 0.8,
+          "confidenceScale": "0..1",
+          "selectionScore": {
+            "scale": "nonnegative_selector",
+            "initial": 0.8,
+            "final": 1.1039999999999999
+          },
+          "finalConfidence": 1,
+          "publicConfidence": 1,
+          "contributors": [
+            {
+              "name": "strategy_signal",
+              "type": "base",
+              "confidence": 0.8,
+              "score": 0.8
+            },
+            {
+              "name": "exit_contract_confidence_gate",
+              "type": "gate",
+              "minConfidence": 0.4,
+              "actualConfidence": 0.8,
+              "timeframe": "15m",
+              "passed": true
+            },
+            {
+              "name": "atr_pre_entry_filter",
+              "type": "gate",
+              "atrPercent": 1.6294228802609771,
+              "threshold": 0.1,
+              "thresholdSource": "strategy",
+              "timeframe": "15m",
+              "passed": true
+            },
+            {
+              "name": "regime_boost",
+              "type": "multiplier",
+              "regimeType": "trending",
+              "rawRegime": "trending_down",
+              "regimeConfidence": 0.8421052631578947,
+              "positionMultiplier": 1,
+              "configuredMultiplier": 1.15,
+              "previousSelectionScore": 0.8,
+              "nextSelectionScore": 0.9199999999999999,
+              "selectionMultiplier": 1.15
+            },
+            {
+              "name": "volume_profile_boost",
+              "type": "multiplier",
+              "zone": "belowVAL",
+              "currentPrice": 9.926788403178888,
+              "poc": 10.517009556956433,
+              "vah": 10.62128839255097,
+              "val": 10.259788429156576,
+              "configuredMultiplier": 1.2,
+              "previousSelectionScore": 0.9199999999999999,
+              "nextSelectionScore": 1.1039999999999999,
+              "selectionMultiplier": 1.2
+            }
+          ]
+        },
+        "confidenceContributors": "strategy_signal|exit_contract_confidence_gate|atr_pre_entry_filter|regime_boost|volume_profile_boost",
+        "mtfConfluenceSnapshot": {
+          "available": false,
+          "source": "StrategyOrchestrator.mtfConfluence",
+          "entryDirection": "short",
+          "direction": "neutral",
+          "alignment": "unknown",
+          "score": 0,
+          "magnitude": 0,
+          "confidence": 0,
+          "readyTimeframes": [],
+          "totalTimeframes": null,
+          "shouldTrade": null,
+          "overallBias": null
+        },
+        "frozenExitPolicy": {
+          "version": 1,
+          "source": "PolicyBuilder.buildForTrade",
+          "strategyName": "EMASMACrossover",
+          "builtAtMs": 1796117125340,
+          "configuration": {
+            "fingerprint": "7e6b0e2eaa2a0f9d64de26fb2bc6719ef21a19756ca6a6daa876975743e06477",
+            "role": "bot",
+            "settings": 24,
+            "internals": 15,
+            "settingsHash": "8051f314f6cb2a0cd3ce59902616d9639edba397c6246961ccd2a6f5c294d24c",
+            "internalsHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf"
+          },
+          "contract": {
+            "strategyName": "EMASMACrossover",
+            "stopLossPercent": -1,
+            "stopType": "percent",
+            "atrStopMult": null,
+            "takeProfitPercent": 1,
+            "tpMode": "percent",
+            "tpAtrMultiple": null,
+            "trailingStopPercent": 0.8,
+            "trailingActivation": 1,
+            "trailType": "percent",
+            "trailAtrMult": null,
+            "trailChannelBars": null,
+            "maxHoldMode": "minutes",
+            "maxHoldTimeMinutes": 300,
+            "partialExit": {
+              "enabled": true,
+              "triggerR": 0.2,
+              "fraction": 0.5,
+              "remainderTrail": "atr"
+            },
+            "minConfidence": 0.4,
+            "atrMinPercent": 0.1,
+            "timeframe": "15m",
+            "useStructuralExits": false,
+            "invalidationConditions": [
+              "ema_cross_reversal"
+            ],
+            "donchianChannelUpper": null,
+            "donchianChannelLower": null,
+            "tsmLookback": null,
+            "tsmEntryTrailingReturn": null,
+            "validatedAt": "2026-03-20"
+          },
+          "mtfConfluenceSnapshot": {
+            "available": false,
+            "source": "StrategyOrchestrator.mtfConfluence",
+            "entryDirection": "short",
+            "direction": "neutral",
+            "alignment": "unknown",
+            "score": 0,
+            "magnitude": 0,
+            "confidence": 0,
+            "readyTimeframes": [],
+            "totalTimeframes": null,
+            "shouldTrade": null,
+            "overallBias": null
+          },
+          "profitManagement": {
+            "beScaleOut": {
+              "enabled": false,
+              "triggerType": "one_to_one_r",
+              "fixedPercentTrigger": 0.5,
+              "scaleOutFraction": 0.5
+            },
+            "breakEvenStop": {
+              "enabled": false,
+              "triggerPercent": 0.2
+            },
+            "trail": {
+              "enabled": true,
+              "minActivationPercent": 0.5,
+              "atrMultiplier": 2,
+              "trendWidenMultiplier": 1,
+              "structureTightenMultiplier": 1,
+              "structureDistanceThreshold": 1,
+              "profitRatchetThreshold": 3,
+              "profitRatchetRate": 0,
+              "profitRatchetFloor": 0.6,
+              "minTrailPercent": 0,
+              "maxTrailPercent": 100,
+              "feeBufferPercent": 0.65,
+              "roundNumberProximity": 0.5,
+              "roundNumberTighten": 0.7
+            },
+            "tieredExit": {
+              "enabled": false,
+              "enableMarketAdaptation": true,
+              "trendingTargetMultiplier": 1.3,
+              "rangingTargetMultiplier": 0.8,
+              "highConfidenceThreshold": 0.8,
+              "highConfidenceMultiplier": 1.2,
+              "lowConfidenceThreshold": 0.6,
+              "lowConfidenceMultiplier": 0.8,
+              "allocationBasis": "open_tier_weight",
+              "adjustment": {
+                "volatilityTargetFactor": 1,
+                "marketCondition": "trending",
+                "marketMultiplier": 1.3,
+                "confidence": 1,
+                "confidenceMultiplier": 1.2,
+                "combinedTargetMultiplier": 1.56
+              },
+              "tiers": [
+                {
+                  "name": "tier1",
+                  "targetProfitMove": 0.010920000000000001,
+                  "baseTargetProfitMove": 0.007,
+                  "exitFraction": 0.3
+                },
+                {
+                  "name": "tier2",
+                  "targetProfitMove": 0.015600000000000001,
+                  "baseTargetProfitMove": 0.01,
+                  "exitFraction": 0.3
+                },
+                {
+                  "name": "tier3",
+                  "targetProfitMove": 0.0234,
+                  "baseTargetProfitMove": 0.015,
+                  "exitFraction": 0.2
+                },
+                {
+                  "name": "final",
+                  "targetProfitMove": 0.03900000000000001,
+                  "baseTargetProfitMove": 0.025,
+                  "exitFraction": 0.19999999999999996
+                }
+              ]
+            }
+          },
+          "fees": {
+            "model": "per_share_minimum",
+            "makerFee": 0,
+            "takerFee": 0,
+            "slippage": 0.0005,
+            "totalRoundTrip": 0,
+            "safetyBuffer": 0,
+            "perShare": 0.005,
+            "minOrderFee": 0.75
+          },
+          "policyHash": "965d50d0967193142a0a52e7819efa35eb8341bf1f115724d62cb655a2d7f462"
+        },
+        "riskGates": [],
+        "maxFavorableExcursionPercent": 0.5921872654821917,
+        "maxAdverseExcursionPercent": 0,
+        "mfePercent": 0.5921872654821917,
+        "maePercent": 0,
+        "isPartialClose": false,
+        "partialFraction": 0,
+        "balanceBefore": 9993.366941917438,
+        "balanceAfter": 9992.914745037366,
+        "reason": "",
+        "holdTimeMinutes": 15,
+        "entryCandle": null,
+        "exitCandle": null,
+        "signalDetails": null,
+        "symbol": "TSLA",
+        "brokerId": "alpaca",
+        "accountId": "backtest",
+        "accountIdSource": "backtest",
+        "assetClass": "stocks",
+        "executionMode": "backtest",
+        "timeframe": "15m",
+        "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+        "scopeKeyVersion": 2,
+        "scopeComplete": true,
+        "dayOfWeek": "Tue",
+        "hourET": 9,
+        "minuteET": 45,
+        "session": "morning_open",
+        "holdBucket": "short_swing",
+        "confidenceTier": "very_high",
+        "pnlPerShare": -0.0361757504057946,
+        "exitType": "backtest_end_close",
+        "atrAtEntry": 0.16174936151649008,
+        "regimeAtEntry": "trending_down",
+        "rsiAtEntry": 31.949421103114446
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "long_minimum_split",
+      "expectedFees": 2.25,
+      "actualFees": 2.25,
+      "net": -2.25,
+      "expectedNet": -2.25
+    },
+    {
+      "name": "short_fractional_half",
+      "expectedFees": 2.25,
+      "actualFees": 2.25,
+      "net": 1.4999999999999867,
+      "expectedNet": 1.4999999999999867
+    },
+    {
+      "name": "quantity_crosses_minimum",
+      "expectedFees": 4.5,
+      "actualFees": 4.5,
+      "net": -4.5,
+      "expectedNet": -4.5
+    },
+    {
+      "name": "asymmetric_percentage",
+      "expectedFees": 4.03,
+      "actualFees": 4.03,
+      "net": 5.969999999999999,
+      "expectedNet": 5.97
+    },
+    {
+      "name": "zero_fee_short",
+      "expectedFees": 0,
+      "actualFees": 0,
+      "net": -11,
+      "expectedNet": -11
+    },
+    {
+      "name": "single_close",
+      "expectedFees": 1.5,
+      "actualFees": 1.5,
+      "net": 8.5,
+      "expectedNet": 8.5
+    }
+  ]
+}

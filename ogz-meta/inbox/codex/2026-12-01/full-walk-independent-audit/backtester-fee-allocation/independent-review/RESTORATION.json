@@ -1,0 +1,266 @@
+[
+  {
+    "label": "base",
+    "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+    "path": "config/internals.json",
+    "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7"
+  },
+  {
+    "label": "base",
+    "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+    "path": "config/settings.json",
+    "sha256": "41d46c6d9f9f098022464c091520dfbfdac9f8312fda51178eaadd7ba565f484"
+  },
+  {
+    "label": "base",
+    "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+    "path": "core/BacktestRunner.js",
+    "sha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e"
+  },
+  {
+    "label": "base",
+    "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+    "path": "core/BacktestRecorder.js",
+    "sha256": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6"
+  },
+  {
+    "label": "base",
+    "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+    "path": "core/ExitContractManager.js",
+    "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb"
+  },
+  {
+    "label": "base",
+    "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+    "path": "core/OrderExecutor.js",
+    "sha256": "be3751e7bf8293ef96dad8f763103b0e0d3abc029bec9c1148e29dd698a8a0b1"
+  },
+  {
+    "label": "base",
+    "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+    "path": "core/StateManager.js",
+    "sha256": "40cec7abc39a913522140c23e1ba1e9c58d0ff733d8ad7ca6bd368b0f8e8c2b6"
+  },
+  {
+    "label": "base",
+    "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+    "path": "core/StrategyOrchestrator.js",
+    "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739"
+  },
+  {
+    "label": "base",
+    "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+    "path": "core/TradingLoop.js",
+    "sha256": "058976900c1ce09257fd6eb994b327226bd12d74aca00c62688cc4b858231927"
+  },
+  {
+    "label": "base",
+    "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+    "path": "core/dto/DecisionLedgerSchema.js",
+    "sha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf"
+  },
+  {
+    "label": "base",
+    "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+    "path": "foundation/ConfigLoader.js",
+    "sha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869"
+  },
+  {
+    "label": "base",
+    "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+    "path": "modules/DonchianBreakout.js",
+    "sha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9"
+  },
+  {
+    "label": "base",
+    "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+    "path": "modules/EMATrendRetest.js",
+    "sha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba"
+  },
+  {
+    "label": "base",
+    "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+    "path": "modules/PropSafeEMAPullback.js",
+    "sha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393"
+  },
+  {
+    "label": "base",
+    "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+    "path": "modules/RSI2MeanReversion.js",
+    "sha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611"
+  },
+  {
+    "label": "base",
+    "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+    "path": "modules/TimeSeriesMomentum.js",
+    "sha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900"
+  },
+  {
+    "label": "base",
+    "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+    "path": "ogzprime-ssl-server.js",
+    "sha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2"
+  },
+  {
+    "label": "base",
+    "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+    "path": "run-empire-v2.js",
+    "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8"
+  },
+  {
+    "label": "base",
+    "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+    "path": "tools/backtest-matrix.py",
+    "sha256": "6fc4d360cdbe4e3749b9fe7e7bbef5a187509c2ed35f36e4b9df94ec48d09ad8"
+  },
+  {
+    "label": "base",
+    "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+    "path": "test/backtest-recorder-scope.test.js",
+    "sha256": "d6df9dae2a717994805269ef6c200ed70fa73fcb8852222b781fa092ae8dd052"
+  },
+  {
+    "label": "base",
+    "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+    "path": "test/fee-model.test.js",
+    "sha256": "c77bf0d36939db2f5054e60ff98e0e866fd32e8fe43d718538fd3ca31ab9b2e7"
+  },
+  {
+    "label": "base",
+    "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+    "path": "test/position-effect-trace-contract.test.js",
+    "sha256": "3fe1679b1f7ae4fd3ede0ca4eaaf10186c375d18dffd98e0e6460b641f490a21"
+  },
+  {
+    "label": "candidate",
+    "ref": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+    "path": "config/internals.json",
+    "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7"
+  },
+  {
+    "label": "candidate",
+    "ref": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+    "path": "config/settings.json",
+    "sha256": "41d46c6d9f9f098022464c091520dfbfdac9f8312fda51178eaadd7ba565f484"
+  },
+  {
+    "label": "candidate",
+    "ref": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+    "path": "core/BacktestRunner.js",
+    "sha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e"
+  },
+  {
+    "label": "candidate",
+    "ref": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+    "path": "core/BacktestRecorder.js",
+    "sha256": "dfbc6d3ceb29cd6429b930a75925a922bc403d132fae13beea0ba6495de7ee9f"
+  },
+  {
+    "label": "candidate",
+    "ref": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+    "path": "core/ExitContractManager.js",
+    "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb"
+  },
+  {
+    "label": "candidate",
+    "ref": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+    "path": "core/OrderExecutor.js",
+    "sha256": "ea295f5be98567b25128891f137990aa39153ac9a1e615ad6188e47586b8f1e0"
+  },
+  {
+    "label": "candidate",
+    "ref": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+    "path": "core/StateManager.js",
+    "sha256": "40cec7abc39a913522140c23e1ba1e9c58d0ff733d8ad7ca6bd368b0f8e8c2b6"
+  },
+  {
+    "label": "candidate",
+    "ref": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+    "path": "core/StrategyOrchestrator.js",
+    "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739"
+  },
+  {
+    "label": "candidate",
+    "ref": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+    "path": "core/TradingLoop.js",
+    "sha256": "058976900c1ce09257fd6eb994b327226bd12d74aca00c62688cc4b858231927"
+  },
+  {
+    "label": "candidate",
+    "ref": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+    "path": "core/dto/DecisionLedgerSchema.js",
+    "sha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf"
+  },
+  {
+    "label": "candidate",
+    "ref": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+    "path": "foundation/ConfigLoader.js",
+    "sha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869"
+  },
+  {
+    "label": "candidate",
+    "ref": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+    "path": "modules/DonchianBreakout.js",
+    "sha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9"
+  },
+  {
+    "label": "candidate",
+    "ref": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+    "path": "modules/EMATrendRetest.js",
+    "sha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba"
+  },
+  {
+    "label": "candidate",
+    "ref": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+    "path": "modules/PropSafeEMAPullback.js",
+    "sha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393"
+  },
+  {
+    "label": "candidate",
+    "ref": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+    "path": "modules/RSI2MeanReversion.js",
+    "sha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611"
+  },
+  {
+    "label": "candidate",
+    "ref": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+    "path": "modules/TimeSeriesMomentum.js",
+    "sha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900"
+  },
+  {
+    "label": "candidate",
+    "ref": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+    "path": "ogzprime-ssl-server.js",
+    "sha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2"
+  },
+  {
+    "label": "candidate",
+    "ref": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+    "path": "run-empire-v2.js",
+    "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8"
+  },
+  {
+    "label": "candidate",
+    "ref": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+    "path": "tools/backtest-matrix.py",
+    "sha256": "6fc4d360cdbe4e3749b9fe7e7bbef5a187509c2ed35f36e4b9df94ec48d09ad8"
+  },
+  {
+    "label": "candidate",
+    "ref": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+    "path": "test/backtest-recorder-scope.test.js",
+    "sha256": "31259c9abd1c99146d157d24d5eed3cbddd7844844d6bda45b0d9524f336759a"
+  },
+  {
+    "label": "candidate",
+    "ref": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+    "path": "test/fee-model.test.js",
+    "sha256": "d9d30b4a4e24807bc21658014404eeba02f90c9a5263906f4bcce5beb6a3a38b"
+  },
+  {
+    "label": "candidate",
+    "ref": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+    "path": "test/position-effect-trace-contract.test.js",
+    "sha256": "319406fcbb7fe162d701ba799d3a2123b7109e23fbf3f4abc5c3e1d58cd3d60b"
+  }
+]

@@ -1,0 +1,69 @@
+[
+  {
+    "command": [
+      "git",
+      "--no-optional-locks",
+      "grep",
+      "-n",
+      "-E",
+      "backtest-trades\\.csv|fees_dollars|net_pnl_dollars|entry_fee_quantity",
+      "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+      "--",
+      "core",
+      "tools",
+      "scripts",
+      "backtest",
+      "run-empire-v2.js",
+      "modules",
+      "foundation"
+    ],
+    "exitCode": 0,
+    "stdout": "c605cb3f175c7a195d4838ee10e01be4c29d7be6:core/BacktestRecorder.js:424:    exportCSV(filepath = './backtest-trades.csv') {\nc605cb3f175c7a195d4838ee10e01be4c29d7be6:core/BacktestRecorder.js:444:            'entry_fee_quantity',\nc605cb3f175c7a195d4838ee10e01be4c29d7be6:core/BacktestRecorder.js:450:            'fees_dollars',\nc605cb3f175c7a195d4838ee10e01be4c29d7be6:core/BacktestRecorder.js:451:            'net_pnl_dollars',\nc605cb3f175c7a195d4838ee10e01be4c29d7be6:core/BacktestRunner.js:539:          : './backtest-trades.csv';\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "git",
+      "--no-optional-locks",
+      "grep",
+      "-n",
+      "-E",
+      "trades\\.csv|csv-parse|csvParse|csv\\.DictReader",
+      "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+      "--",
+      "core",
+      "tools",
+      "scripts",
+      "backtest",
+      "run-empire-v2.js",
+      "modules",
+      "foundation",
+      "public"
+    ],
+    "exitCode": 0,
+    "stdout": "c605cb3f175c7a195d4838ee10e01be4c29d7be6:core/BacktestRecorder.js:424:    exportCSV(filepath = './backtest-trades.csv') {\nc605cb3f175c7a195d4838ee10e01be4c29d7be6:core/BacktestRunner.js:538:          ? path.join(runDir, 'trades.csv')\nc605cb3f175c7a195d4838ee10e01be4c29d7be6:core/BacktestRunner.js:539:          : './backtest-trades.csv';\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "git",
+      "--no-optional-locks",
+      "grep",
+      "-n",
+      "-E",
+      "new BacktestRecorder|\\.recordTrade\\(|_recordBacktestTrade\\(",
+      "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+      "--",
+      "core",
+      "tools",
+      "scripts",
+      "backtest",
+      "run-empire-v2.js",
+      "modules",
+      "foundation"
+    ],
+    "exitCode": 0,
+    "stdout": "c605cb3f175c7a195d4838ee10e01be4c29d7be6:core/OrderExecutor.js:461:  _recordBacktestTrade(tradeRecord, context = {}) {\nc605cb3f175c7a195d4838ee10e01be4c29d7be6:core/OrderExecutor.js:464:      return this.ctx.backtestRecorder.recordTrade(tradeRecord);\nc605cb3f175c7a195d4838ee10e01be4c29d7be6:core/OrderExecutor.js:4664:              backtestRecordResult = this._recordBacktestTrade({\nc605cb3f175c7a195d4838ee10e01be4c29d7be6:core/OrderExecutor.js:5278:            backtestRecordResult = this._recordBacktestTrade({\nc605cb3f175c7a195d4838ee10e01be4c29d7be6:core/PerformanceDashboardIntegration.js:70:      this.validator.recordTrade(tradeData);\nc605cb3f175c7a195d4838ee10e01be4c29d7be6:core/RiskManager.js:24:    const recorded = this.pnlTracker.recordTrade(trade);\nc605cb3f175c7a195d4838ee10e01be4c29d7be6:run-empire-v2.js:738:      this.backtestRecorder = new BacktestRecorder({\n",
+    "stderr": ""
+  }
+]

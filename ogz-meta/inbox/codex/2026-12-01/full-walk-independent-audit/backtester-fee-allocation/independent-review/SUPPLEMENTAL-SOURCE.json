@@ -1,0 +1,23 @@
+[
+  {
+    "ref": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+    "path": "config/settings.json",
+    "bytes": 137022,
+    "lines": 3947,
+    "sha256": "41d46c6d9f9f098022464c091520dfbfdac9f8312fda51178eaadd7ba565f484"
+  },
+  {
+    "ref": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+    "path": "core/ProfitExitPlanner.js",
+    "bytes": 12233,
+    "lines": 338,
+    "sha256": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3"
+  },
+  {
+    "ref": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+    "path": "core/ExitContractManager.js",
+    "bytes": 47331,
+    "lines": 1110,
+    "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb"
+  }
+]

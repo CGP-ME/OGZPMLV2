@@ -4,7 +4,6 @@ const fs = require('fs');
 const os = require('os');
 const path = require('path');
 
-const FeeModel = require('../core/FeeModel');
 const {
   positionEffectFromAction,
   exitPositionEffectForDirection,
@@ -63,8 +62,6 @@ describe('positionEffect trace contract', () => {
   test('BacktestRecorder keeps positionEffect while preserving long and short P&L math', () => {
     const recorder = new BacktestRecorder({
       startingBalance: 10000,
-      feePerSide: 0,
-      feeModel: FeeModel.percent({ makerFee: 0, takerFee: 0 }),
     });
 
     recorder.recordTrade({
@@ -74,6 +71,10 @@ describe('positionEffect trace contract', () => {
       entryPrice: 100,
       exitPrice: 110,
       size: 1000,
+      entryOrderQuantity: 10,
+      closedOrderQuantity: 10,
+      entryOrderFeeDollars: 0,
+      exitFeeDollars: 0,
       strategyName: 'Witness',
       symbol: 'TSLA',
       brokerId: 'alpaca',
@@ -91,6 +92,10 @@ describe('positionEffect trace contract', () => {
       entryPrice: 100,
       exitPrice: 90,
       size: 1000,
+      entryOrderQuantity: 10,
+      closedOrderQuantity: 10,
+      entryOrderFeeDollars: 0,
+      exitFeeDollars: 0,
       strategyName: 'Witness',
       symbol: 'TSLA',
       brokerId: 'alpaca',
@@ -109,6 +114,10 @@ describe('positionEffect trace contract', () => {
       entryPrice: 100,
       exitPrice: 110,
       size: 1000,
+      entryOrderQuantity: 10,
+      closedOrderQuantity: 10,
+      entryOrderFeeDollars: 0,
+      exitFeeDollars: 0,
       strategyName: 'Witness',
       symbol: 'TSLA',
       brokerId: 'alpaca',
@@ -141,6 +150,10 @@ describe('positionEffect trace contract', () => {
       entryPrice: 100,
       exitPrice: 90,
       size: 1000,
+      entryOrderQuantity: 10,
+      closedOrderQuantity: 10,
+      entryOrderFeeDollars: 0,
+      exitFeeDollars: 0,
       strategyName: 'Witness',
       symbol: 'TSLA',
       brokerId: 'alpaca',
@@ -160,6 +173,10 @@ describe('positionEffect trace contract', () => {
       entryPrice: 100,
       exitPrice: 90,
       size: 1000,
+      entryOrderQuantity: 10,
+      closedOrderQuantity: 10,
+      entryOrderFeeDollars: 0,
+      exitFeeDollars: 0,
       strategyName: 'Witness',
       symbol: 'TSLA',
       brokerId: 'alpaca',

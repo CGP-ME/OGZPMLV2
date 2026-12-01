@@ -1,0 +1,92 @@
+{
+  "verifiedUtc": "2026-12-01T09:39:22.727728+00:00",
+  "verificationKind": "Preserved artifact checks only; no application imports or new trading execution",
+  "candidatePatchSha256": "dc97f39c8a2b0c5964a3a02fb2925b571623e54903c8498496f6d7c4718a7734",
+  "candidatePathCount": 5,
+  "runtimeV3IdenticalToExecutedV2": true,
+  "runs": [
+    {
+      "name": "component-base-v1",
+      "scenario": "components",
+      "exitCode": 0,
+      "sourceOverrideCount": 22
+    },
+    {
+      "name": "component-fee-v1",
+      "scenario": "components",
+      "exitCode": 0,
+      "sourceOverrideCount": 22
+    },
+    {
+      "name": "existing-tests-base-v1",
+      "scenario": "existing-tests",
+      "exitCode": 1,
+      "sourceOverrideCount": 22
+    },
+    {
+      "name": "existing-tests-fee-v3",
+      "scenario": "existing-tests",
+      "exitCode": 1,
+      "sourceOverrideCount": 25
+    },
+    {
+      "name": "natural-base-320-v1",
+      "scenario": "natural",
+      "exitCode": 0,
+      "sourceOverrideCount": 22
+    },
+    {
+      "name": "natural-combined-29-v1",
+      "scenario": "natural",
+      "exitCode": 0,
+      "sourceOverrideCount": 22
+    },
+    {
+      "name": "natural-combined-29-v2",
+      "scenario": "natural",
+      "exitCode": 0,
+      "sourceOverrideCount": 22
+    },
+    {
+      "name": "natural-fee-320-v1",
+      "scenario": "natural",
+      "exitCode": 0,
+      "sourceOverrideCount": 22
+    },
+    {
+      "name": "natural-terminal-29-v1",
+      "scenario": "natural",
+      "exitCode": 0,
+      "sourceOverrideCount": 22
+    }
+  ],
+  "feeOnlyEconomicExecutionUnchanged": true,
+  "feeOnlyCompletedGroups": 71,
+  "feeOnlyPartialGroups": 25,
+  "feeOnlyPartialDirections": {
+    "long": 17,
+    "short": 8
+  },
+  "feeOnlyStateAccountingUnchanged": true,
+  "combinedTerminalLifecycleReportStateMatch": true,
+  "combinedCsvFeePrecisionMatch": true,
+  "componentCasesReconciled": 6,
+  "existingTestsBaseAndCandidate": {
+    "passed": 18,
+    "failed": 5,
+    "failures": [
+      "Backtest report scope contract \u203a BacktestRunner refuses to write reports with unscoped trade rows",
+      "FeeModel \u203a uses the entry-frozen strategy fee buffer for managed break-even while preserving per-share fee exit checks",
+      "StateManager positionEffect lifecycle \u203a closePosition derives close_long from trade direction instead of caller context",
+      "StateManager positionEffect lifecycle \u203a openPosition derives ledger positionEffect instead of trusting caller ledgerData",
+      "StateManager positionEffect lifecycle \u203a short lifecycle stamps open_short at birth and derives close_short on confirmed fill"
+    ]
+  },
+  "firstPassArtifactCountVerifiedUnchanged": 72,
+  "limitations": [
+    "The fee-only run retains the separate terminal report gap.",
+    "The 29-bar integration uses terminal tree 47d509c85989910d559a33c051b098d0667db4cb.",
+    "Existing suites are not all green; matching base setup/API failures remain.",
+    "No provider, broker, PM2, live-runtime or full-matrix proof."
+  ]
+}

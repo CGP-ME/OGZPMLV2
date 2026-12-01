@@ -13,6 +13,10 @@ describe('Backtest report scope contract', () => {
     entryPrice: 100,
     exitPrice: 105,
     size: 500,
+    entryOrderQuantity: 5,
+    closedOrderQuantity: 5,
+    entryOrderFeeDollars: 0,
+    exitFeeDollars: 0,
     strategyName: 'GateStrategy',
     confidence: 0.72,
     exitReason: 'take_profit',
@@ -66,7 +70,7 @@ describe('Backtest report scope contract', () => {
   });
 
   test('records immutable scope on every backtest trade row', () => {
-    const recorder = new BacktestRecorder({ startingBalance: 10000, feePerSide: 0 });
+    const recorder = new BacktestRecorder({ startingBalance: 10000 });
 
     const record = recorder.recordTrade(scopedTrade());
 
@@ -85,7 +89,7 @@ describe('Backtest report scope contract', () => {
   });
 
   test('records broker quantity fields on every backtest trade row', () => {
-    const recorder = new BacktestRecorder({ startingBalance: 10000, feePerSide: 0 });
+    const recorder = new BacktestRecorder({ startingBalance: 10000 });
 
     const record = recorder.recordTrade(scopedTrade({
       entryOrderQuantity: 7,
@@ -113,7 +117,7 @@ describe('Backtest report scope contract', () => {
   });
 
   test('records MFE and MAE on every backtest trade row when supplied by the active trade lifecycle', () => {
-    const recorder = new BacktestRecorder({ startingBalance: 10000, feePerSide: 0 });
+    const recorder = new BacktestRecorder({ startingBalance: 10000 });
 
     const record = recorder.recordTrade(scopedTrade({
       maxFavorableExcursionPercent: 2.25,
@@ -127,7 +131,7 @@ describe('Backtest report scope contract', () => {
   });
 
   test('preserves generic risk gate evidence on backtest trade rows', () => {
-    const recorder = new BacktestRecorder({ startingBalance: 10000, feePerSide: 0 });
+    const recorder = new BacktestRecorder({ startingBalance: 10000 });
     const riskGate = {
       gate: 'direction_filter',
       threshold: 'both',
@@ -144,7 +148,7 @@ describe('Backtest report scope contract', () => {
   });
 
   test('uses executed closed quantity as source of truth for stock notional and PnL', () => {
-    const recorder = new BacktestRecorder({ startingBalance: 10000, feePerSide: 0 });
+    const recorder = new BacktestRecorder({ startingBalance: 10000 });
     const entryPrice = 173.296605;
     const exitPrice = 172.21385;
     const closedOrderQuantity = 4.503204202990589;
@@ -175,7 +179,7 @@ describe('Backtest report scope contract', () => {
   });
 
   test('preserves profit-tier exits as profit_tier instead of take_profit', () => {
-    const recorder = new BacktestRecorder({ startingBalance: 10000, feePerSide: 0 });
+    const recorder = new BacktestRecorder({ startingBalance: 10000 });
 
     const tierRecord = recorder.recordTrade(scopedTrade({ exitReason: 'profit_tier_1' }));
     const takeProfitRecord = recorder.recordTrade(scopedTrade({
@@ -231,7 +235,7 @@ describe('Backtest report scope contract', () => {
   });
 
   test('preserves trade-birth confidence attribution and MTF snapshot on backtest rows', () => {
-    const recorder = new BacktestRecorder({ startingBalance: 10000, feePerSide: 0 });
+    const recorder = new BacktestRecorder({ startingBalance: 10000 });
 
     const signalBreakdown = {
       winnerStrategy: 'GateStrategy',
@@ -260,6 +264,8 @@ describe('Backtest report scope contract', () => {
     const record = recorder.recordTrade(scopedTrade({
       signalBreakdown,
       frozenExitPolicy,
+      closedOrderQuantity: 1.5,
+      exitOrderQuantity: 1.5,
       isPartialClose: true,
       partialFraction: 0.3,
     }));
@@ -274,7 +280,7 @@ describe('Backtest report scope contract', () => {
   });
 
   test('rejects missing scope before mutating backtest balance or rows', () => {
-    const recorder = new BacktestRecorder({ startingBalance: 10000, feePerSide: 0 });
+    const recorder = new BacktestRecorder({ startingBalance: 10000 });
 
     expect(() => recorder.recordTrade(scopedTrade({ brokerId: null })))
       .toThrow(/missing immutable backtest trade scope field\(s\): brokerId/);
@@ -284,7 +290,7 @@ describe('Backtest report scope contract', () => {
   });
 
   test('rejects mismatched scopeKey before mutating backtest balance or rows', () => {
-    const recorder = new BacktestRecorder({ startingBalance: 10000, feePerSide: 0 });
+    const recorder = new BacktestRecorder({ startingBalance: 10000 });
 
     expect(() => recorder.recordTrade(scopedTrade({
       scopeKey: 'backtest:alpaca:acct-main:stocks:SPY:15m',

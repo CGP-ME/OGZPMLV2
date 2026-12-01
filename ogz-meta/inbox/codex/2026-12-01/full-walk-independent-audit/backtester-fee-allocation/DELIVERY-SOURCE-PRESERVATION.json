@@ -1,0 +1,45 @@
+{
+  "headBefore": "d1e246eee66aac7653cdf5c54dbfb493445f6f10",
+  "reviewBase": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+  "reviewTree": "c605cb3f175c7a195d4838ee10e01be4c29d7be6",
+  "files": [
+    {
+      "path": "core/OrderExecutor.js",
+      "knownBeforeSha256": "80b1df2e462a8c43b1cd181daf257ff3330c4fbbeddafad6096c2645d73e6d74",
+      "reversedSha256": "80b1df2e462a8c43b1cd181daf257ff3330c4fbbeddafad6096c2645d73e6d74",
+      "afterWorktreeSha256": "599cc7a3badbff5c700a2be649cd1ae52b28f9119da579582326b70ff38a7e4b",
+      "stagedSha256": "f6bae8e02cde1e0a68cea5385c99ecdff9fef5fefd202206f63a0753cbc03804"
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "knownBeforeSha256": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6",
+      "reversedSha256": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6",
+      "afterWorktreeSha256": "dfbc6d3ceb29cd6429b930a75925a922bc403d132fae13beea0ba6495de7ee9f",
+      "stagedSha256": "dfbc6d3ceb29cd6429b930a75925a922bc403d132fae13beea0ba6495de7ee9f"
+    },
+    {
+      "path": "test/backtest-recorder-scope.test.js",
+      "knownBeforeSha256": "d6df9dae2a717994805269ef6c200ed70fa73fcb8852222b781fa092ae8dd052",
+      "reversedSha256": "d6df9dae2a717994805269ef6c200ed70fa73fcb8852222b781fa092ae8dd052",
+      "afterWorktreeSha256": "31259c9abd1c99146d157d24d5eed3cbddd7844844d6bda45b0d9524f336759a",
+      "stagedSha256": "31259c9abd1c99146d157d24d5eed3cbddd7844844d6bda45b0d9524f336759a"
+    },
+    {
+      "path": "test/fee-model.test.js",
+      "knownBeforeSha256": "c77bf0d36939db2f5054e60ff98e0e866fd32e8fe43d718538fd3ca31ab9b2e7",
+      "reversedSha256": "c77bf0d36939db2f5054e60ff98e0e866fd32e8fe43d718538fd3ca31ab9b2e7",
+      "afterWorktreeSha256": "d9d30b4a4e24807bc21658014404eeba02f90c9a5263906f4bcce5beb6a3a38b",
+      "stagedSha256": "d9d30b4a4e24807bc21658014404eeba02f90c9a5263906f4bcce5beb6a3a38b"
+    },
+    {
+      "path": "test/position-effect-trace-contract.test.js",
+      "knownBeforeSha256": "3fe1679b1f7ae4fd3ede0ca4eaaf10186c375d18dffd98e0e6460b641f490a21",
+      "reversedSha256": "3fe1679b1f7ae4fd3ede0ca4eaaf10186c375d18dffd98e0e6460b641f490a21",
+      "afterWorktreeSha256": "319406fcbb7fe162d701ba799d3a2123b7109e23fbf3f4abc5c3e1d58cd3d60b",
+      "stagedSha256": "319406fcbb7fe162d701ba799d3a2123b7109e23fbf3f4abc5c3e1d58cd3d60b"
+    }
+  ],
+  "reverseOnlyOwnPatchRestoresAllKnownPreexistingBytes": true,
+  "firstCustodyAttempt": "git apply --no-index from a subdirectory of the shared repository did not reverse the plain-copy files; the equality assertion stopped delivery. No original source was reverted. Repeated using patch --reverse --fuzz=0 in the disposable copy, with exact recorded pre-change hashes.",
+  "reverseCommandOutput": "patching file core/BacktestRecorder.js\npatching file core/OrderExecutor.js\nHunk #1 succeeded at 4706 (offset 52 lines).\nHunk #2 succeeded at 4729 (offset 52 lines).\nHunk #3 succeeded at 4792 (offset 52 lines).\nHunk #4 succeeded at 5325 (offset 59 lines).\nHunk #5 succeeded at 5348 (offset 59 lines).\nHunk #6 succeeded at 5404 (offset 59 lines).\npatching file test/backtest-recorder-scope.test.js\npatching file test/fee-model.test.js\npatching file test/position-effect-trace-contract.test.js\n"
+}
