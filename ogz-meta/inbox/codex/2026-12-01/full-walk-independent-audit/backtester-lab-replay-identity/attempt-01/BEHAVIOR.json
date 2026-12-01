@@ -1,0 +1,107 @@
+{
+  "boundary": "Actual generator, descriptor/config receipt, full Lab CLI admission, multi-input import, worker reads, best/median/worst selection and JSON/Markdown persistence. Outcomes and integrity stamps are explicit synthetic fixtures; no engine replay or financial acceptance.",
+  "observations": {
+    "base": [
+      {
+        "rank": "best",
+        "name": "RSI_sl0.5_tight_c40",
+        "timeframe": null,
+        "sourceFile": null,
+        "reportPath": "worker.json",
+        "configRetained": false,
+        "workerReceiptRetained": false,
+        "netPnl": 30,
+        "trades": 1
+      },
+      {
+        "rank": "median",
+        "name": "RSI_sl0.5_tight_c40",
+        "timeframe": null,
+        "sourceFile": null,
+        "reportPath": "worker.json",
+        "configRetained": false,
+        "workerReceiptRetained": false,
+        "netPnl": 20,
+        "trades": 1
+      },
+      {
+        "rank": "worst",
+        "name": "RSI_sl0.5_tight_c40",
+        "timeframe": null,
+        "sourceFile": null,
+        "reportPath": "worker.json",
+        "configRetained": false,
+        "workerReceiptRetained": false,
+        "netPnl": 10,
+        "trades": 1
+      }
+    ],
+    "candidate": [
+      {
+        "rank": "best",
+        "name": "RSI_sl0.5_tight_c40",
+        "timeframe": "5m",
+        "sourceFile": "/tmp/ogz-lab-replay-identity/5m/matrix.json",
+        "reportPath": "worker.json",
+        "configRetained": true,
+        "workerReceiptRetained": true,
+        "netPnl": 30,
+        "trades": 1
+      },
+      {
+        "rank": "median",
+        "name": "RSI_sl0.5_tight_c40",
+        "timeframe": "15m",
+        "sourceFile": "/tmp/ogz-lab-replay-identity/15m/matrix.json",
+        "reportPath": "worker.json",
+        "configRetained": true,
+        "workerReceiptRetained": true,
+        "netPnl": 20,
+        "trades": 1
+      },
+      {
+        "rank": "worst",
+        "name": "RSI_sl0.5_tight_c40",
+        "timeframe": "1h",
+        "sourceFile": "/tmp/ogz-lab-replay-identity/1h/matrix.json",
+        "reportPath": "worker.json",
+        "configRetained": true,
+        "workerReceiptRetained": true,
+        "netPnl": 10,
+        "trades": 1
+      }
+    ]
+  },
+  "financialSummaryUnchanged": true,
+  "legacyMissingIdentityRemainsNull": true,
+  "inputs": [
+    {
+      "path": "/tmp/ogz-lab-replay-identity/5m/matrix.json",
+      "sha256": "fb212084d7d8ccb552206a7fb2c5cdb58d0669e471f045e76f61edc613e03e84"
+    },
+    {
+      "path": "/tmp/ogz-lab-replay-identity/15m/matrix.json",
+      "sha256": "06d6b909b71d7b4fde713891705e4d1db7538aac91b927c97b7a65668805f6e5"
+    },
+    {
+      "path": "/tmp/ogz-lab-replay-identity/1h/matrix.json",
+      "sha256": "92af3acc0dbf6a2fd22b88cd118974cfaff2062b7ad04bb3395c716bbaf5d28c"
+    },
+    {
+      "path": "/tmp/ogz-lab-replay-identity/legacy-matrix.json",
+      "sha256": "df7e4b82ba5bdcfdc97b80b4df2cb8fd588991bbb53f4c7d29e4ce9d3bacd1ef"
+    }
+  ],
+  "observedImports": {
+    "foundation/ConfigLoader.js": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+    "core/AtomicWrite.js": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+    "core/OutputPaths.js": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+    "tools/instrument-env.js": "d5875a4050f36d91c551d24698ce5ef2ef03229cdfb83053e9f8ecc6956c7375",
+    "core/DataFileInstrument.js": "f0695f028b6a16ede82c2f91781da668141900a62688c35f7e00c7a49defe4b9",
+    "tools/backtest-worker-env.js": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+    "tools/tuning-profiles.js": "0dfd1d884d7e317f08bf785474769a9d7a96dbd292ce682bee909b0f0a3d813d",
+    "tools/fee-profiles.js": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283",
+    "tools/matrix-sweep.js": "66fd5987c21e7c3dda5f3fd20b5888b193f3b1be30e5f7e871a0d77db27e043b"
+  },
+  "sourceBase": "4e85443e853a76d7688591d58e1728e436fdf2cf"
+}

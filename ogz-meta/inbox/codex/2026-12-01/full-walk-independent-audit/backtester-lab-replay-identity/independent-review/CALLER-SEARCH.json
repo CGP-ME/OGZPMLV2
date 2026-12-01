@@ -1,0 +1,43 @@
+[
+  {
+    "argv": [
+      "git",
+      "--no-pager",
+      "grep",
+      "-n",
+      "-E",
+      "strategy-lab|buildStrategyLab|writeStrategyLab",
+      "20a09209aaa660528c4908b5f6802b562e52fb6e",
+      "--",
+      ":(glob)tools/**/*.js",
+      ":(glob)scripts/**/*.js",
+      ":(glob)scripts/**/*.py",
+      "package.json"
+    ],
+    "exitCode": 0,
+    "stdout": "20a09209aaa660528c4908b5f6802b562e52fb6e:tools/strategy-lab.js:373:function buildStrategyLab(inputPaths, options = {}) {\n20a09209aaa660528c4908b5f6802b562e52fb6e:tools/strategy-lab.js:490:function writeStrategyLab(report, outDir) {\n20a09209aaa660528c4908b5f6802b562e52fb6e:tools/strategy-lab.js:493:  const jsonPath = path.join(outDir, `strategy-lab-${stamp}.json`);\n20a09209aaa660528c4908b5f6802b562e52fb6e:tools/strategy-lab.js:494:  const mdPath = path.join(outDir, `strategy-lab-${stamp}.md`);\n20a09209aaa660528c4908b5f6802b562e52fb6e:tools/strategy-lab.js:519:      console.log('Usage: node tools/strategy-lab.js --input <matrix-report> --fee-profile=<canonical-profile> --out-dir=<directory>');\n20a09209aaa660528c4908b5f6802b562e52fb6e:tools/strategy-lab.js:539:  const report = buildStrategyLab(args.inputs, {\n20a09209aaa660528c4908b5f6802b562e52fb6e:tools/strategy-lab.js:543:  const written = writeStrategyLab(report, args.outDir);\n20a09209aaa660528c4908b5f6802b562e52fb6e:tools/strategy-lab.js:557:  buildStrategyLab,\n20a09209aaa660528c4908b5f6802b562e52fb6e:tools/strategy-lab.js:559:  writeStrategyLab,\n",
+    "stderr": ""
+  },
+  {
+    "argv": [
+      "git",
+      "--no-pager",
+      "grep",
+      "-n",
+      "-E",
+      "strategy-lab|buildStrategyLab|writeStrategyLab",
+      "20a09209aaa660528c4908b5f6802b562e52fb6e",
+      "--",
+      ":(top,glob)*.js",
+      ":(glob)core/**/*.js",
+      ":(glob)foundation/**/*.js",
+      ":(glob)modules/**/*.js",
+      ":(glob)public/**/*.js",
+      ":(glob)public/**/*.html",
+      ":(glob)bin/**/*.js"
+    ],
+    "exitCode": 1,
+    "stdout": "",
+    "stderr": ""
+  }
+]

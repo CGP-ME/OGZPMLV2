@@ -1,0 +1,15 @@
+{
+  "startedAtUtc": "2026-12-01T19:36:06.685976+00:00",
+  "finishedAtUtc": "2026-12-01T19:36:08.856610+00:00",
+  "exitCode": 0,
+  "outputs": {
+    "stdout.log": {
+      "sha256": "4c7d5dc5e02f9fc38c9d53ec1ee20d18ac87a146afa61528c5e48482acb2153c",
+      "bytes": 187617
+    },
+    "stderr.log": {
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    }
+  }
+}

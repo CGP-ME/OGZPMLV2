@@ -1,0 +1,73 @@
+{
+  "utc": "2026-12-01T19:44:54.942582+00:00",
+  "raw_stdout_sha256": "a0ab05f4a95314039a7607aea0efada47dd0d7856805d7b1c63dc50a07516042",
+  "raw_bytes": 196792,
+  "parse": "Complete JSON payload parsed; nested best/median/worst config and workerEnv compared in full against original result objects. Markdown inspected separately. Repeated resolved exit-contract metadata is compared as data, not reprinted in full.",
+  "comparison": [
+    {
+      "rank": "best",
+      "checks": {
+        "timeframe": true,
+        "full_config": true,
+        "full_workerEnv": true,
+        "sourceFile": true,
+        "relative_reportPath": true,
+        "unchanged_old_fields": true
+      }
+    },
+    {
+      "rank": "median",
+      "checks": {
+        "timeframe": true,
+        "full_config": true,
+        "full_workerEnv": true,
+        "sourceFile": true,
+        "relative_reportPath": true,
+        "unchanged_old_fields": true
+      }
+    },
+    {
+      "rank": "worst",
+      "checks": {
+        "timeframe": true,
+        "full_config": true,
+        "full_workerEnv": true,
+        "sourceFile": true,
+        "relative_reportPath": true,
+        "unchanged_old_fields": true
+      }
+    }
+  ],
+  "imports": {
+    "foundation/ConfigLoader.js": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+    "core/AtomicWrite.js": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+    "core/OutputPaths.js": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+    "tools/instrument-env.js": "d5875a4050f36d91c551d24698ce5ef2ef03229cdfb83053e9f8ecc6956c7375",
+    "core/DataFileInstrument.js": "f0695f028b6a16ede82c2f91781da668141900a62688c35f7e00c7a49defe4b9",
+    "tools/backtest-worker-env.js": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+    "tools/tuning-profiles.js": "0dfd1d884d7e317f08bf785474769a9d7a96dbd292ce682bee909b0f0a3d813d",
+    "tools/fee-profiles.js": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283",
+    "tools/matrix-sweep.js": "66fd5987c21e7c3dda5f3fd20b5888b193f3b1be30e5f7e871a0d77db27e043b",
+    "tools/strategy-lab.js": "d3a9d6dd1de8003d92bc1e775634062386fa87b97847bfff645ba4cf6b146e31",
+    "tools/campaign-integrity.js": "43480f6a456ec9bcd4d2f0ebeef7fc6f22fd9c403743518ba8e3a48fe76f9bbf"
+  },
+  "sourceRefs": {
+    "base": "f0b842185bc0f3c78adc2df9eb1fbeea58cbc50f0a8bceb92a33e660dc3025a0",
+    "candidate": "d3a9d6dd1de8003d92bc1e775634062386fa87b97847bfff645ba4cf6b146e31"
+  },
+  "exitCodes": {
+    "base": 0,
+    "candidate": 0
+  },
+  "childStderr": {
+    "base": "",
+    "candidate": ""
+  },
+  "dossierCount": 15,
+  "sampleGate": {
+    "minTrades": 100,
+    "observedTrades": 3,
+    "passed": false
+  },
+  "boundary": "Actual generator, descriptor/config receipt, full Lab CLI admission, multi-input import, worker reads, best/median/worst selection and JSON/Markdown persistence. Outcomes and integrity stamps are explicit synthetic fixtures; no engine replay or financial acceptance."
+}

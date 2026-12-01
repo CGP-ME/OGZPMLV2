@@ -1,0 +1,183 @@
+diff --git a/tools/strategy-lab.js b/tools/strategy-lab.js
+index 44063308..2427452f 100644
+--- a/tools/strategy-lab.js
++++ b/tools/strategy-lab.js
+@@ -198,104 +198,110 @@ function resolveReportPath(baseFilePath, reportPath) {
+ }
+ 
+ function emptyDossier(strategy) {
+   return {
+     strategy,
+     verdict: 'NO_DATA',
+     requiredNextAction: 'Run Strategy Lab sweep under ttp_real fee profile.',
+     sampleGate: {
+       minTrades: DEFAULT_MIN_TRADES,
+       observedTrades: 0,
+       passed: false,
+     },
+     matrix: {
+       configsTested: 0,
+       profitableConfigs: 0,
+       profitableConfigRate: 0,
+       best: null,
+       median: null,
+       worst: null,
+     },
+     trades: summarizeTrades([]),
+     evidence: [],
+   };
+ }
+ 
+-function normalizeMatrixResult(result) {
++function normalizeMatrixResult(result, sourceFile) {
+   const hasWorkerReportPointer = typeof result.reportPath === 'string' && result.reportPath.trim().length > 0;
+   return {
+     name: result.name || null,
+     strategy: result.strategy || 'unknown',
++    timeframe: result.timeframe ?? null,
++    config: result.config ?? null,
++    workerEnv: result.workerEnv ?? null,
++    sourceFile,
+     netPnl: finiteNumber(result.netPnl),
+     trades: finiteNumber(result.trades),
+     winRate: finiteNumber(result.winRate),
+     profitFactor: finiteNumber(result.profitFactor),
+     expectancy: finiteNumber(result.expectancy),
+     maxDrawdown: result.maxDrawdown == null ? null : finiteNumber(result.maxDrawdown),
+     fees: finiteNumber(result.fees),
+     confidence: result.conf ?? null,
+     lockedStopLoss: result.lockedSL ?? null,
+     stopLossPercent: result.stopLossPercent ?? null,
+     tiers: result.tiers || null,
+     reportPath: result.reportPath || null,
+     hasWorkerReportPointer,
+     countsTowardSampleGate: false,
+   };
+ }
+ 
+ function applyMatrixReport(dossiers, report, filePath, requiredFeeProfile, loadedWorkerReports) {
+   assertLabIntegrity(filePath, report);
+   assertFeeProfile(filePath, report, null, requiredFeeProfile);
+   for (const result of ensureArray(report.results)) {
+     assertFeeProfile(filePath, report, result, requiredFeeProfile);
+     validateFeeEvidence(filePath, result, requiredFeeProfile);
+     if (finiteNumber(result.trades) > 0) {
+       const workerReportPath = resolveReportPath(filePath, result.reportPath);
+       if (!workerReportPath) {
+         throw new Error(`Strategy Lab matrix result ${result.name || 'unknown'} requires reportPath for ${result.trades} reported trades`);
+       }
+       if (!fs.existsSync(workerReportPath)) {
+         throw new Error(`Strategy Lab matrix result ${result.name || 'unknown'} reportPath not found: ${workerReportPath}`);
+       }
+       const workerReportKey = path.resolve(workerReportPath);
+       if (!loadedWorkerReports.has(workerReportKey)) {
+         applyWorkerReport(dossiers, readJson(workerReportPath), workerReportPath, requiredFeeProfile, {
+           allowMissingFeeProfile: true,
+         });
+         loadedWorkerReports.add(workerReportKey);
+       }
+     }
+     const strategy = result.strategy || 'unknown';
+     if (!dossiers[strategy]) dossiers[strategy] = emptyDossier(strategy);
+     const dossier = dossiers[strategy];
+-    const normalized = normalizeMatrixResult(result);
++    const normalized = normalizeMatrixResult(result, path.resolve(filePath));
+     if (!dossier._matrixResults) dossier._matrixResults = [];
+     dossier._matrixResults.push(normalized);
+     dossier.evidence.push({
+       type: 'matrix_result',
+       path: filePath,
+       config: normalized.name,
++      timeframe: normalized.timeframe,
++      reportPath: normalized.reportPath,
+       trades: normalized.trades,
+       netPnl: normalized.netPnl,
+       fees: normalized.fees,
+     });
+   }
+ }
+ 
+ function applyWorkerReport(dossiers, report, filePath, requiredFeeProfile, options = {}) {
+   assertLabIntegrity(filePath, report);
+   if (!options.allowMissingFeeProfile) {
+     assertFeeProfile(filePath, report, null, requiredFeeProfile);
+   } else {
+     assertOptionalFeeProfile(filePath, report, requiredFeeProfile);
+   }
+   if (!Array.isArray(report.trades) || report.trades.length === 0) {
+     throw new Error(`Strategy Lab worker report requires non-empty trades array: ${filePath}`);
+   }
+   validateWorkerFeeEvidence(filePath, ensureArray(report.trades), requiredFeeProfile);
+   const tradesByStrategy = {};
+   for (const trade of ensureArray(report.trades)) {
+     const strategy = trade.strategyName || trade.strategy || 'unknown';
+     if (!tradesByStrategy[strategy]) tradesByStrategy[strategy] = [];
+     tradesByStrategy[strategy].push(trade);
+   }
+ 
+@@ -429,59 +435,64 @@ function renderMarkdown(report) {
+   lines.push('| Strategy | Verdict | Sample | Best Net P&L | Median Net P&L | Profitable Configs | Trade Net P&L | WR |');
+   lines.push('| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |');
+   for (const dossier of Object.values(report.dossiers)) {
+     const best = dossier.matrix.best;
+     const median = dossier.matrix.median;
+     lines.push([
+       `| ${dossier.strategy}`,
+       dossier.verdict,
+       `${dossier.sampleGate.observedTrades}/${dossier.sampleGate.minTrades}`,
+       best ? best.netPnl.toFixed(2) : '',
+       median ? median.netPnl.toFixed(2) : '',
+       `${dossier.matrix.profitableConfigs}/${dossier.matrix.configsTested}`,
+       dossier.trades.netPnl.toFixed(2),
+       `${dossier.trades.winRate.toFixed(1)}% |`,
+     ].join(' | '));
+   }
+ 
+   for (const dossier of Object.values(report.dossiers)) {
+     lines.push('');
+     lines.push(`## ${dossier.strategy}`);
+     lines.push('');
+     lines.push(`Verdict: ${dossier.verdict}`);
+     lines.push(`Required next action: ${dossier.requiredNextAction}`);
+     lines.push(`Sample gate: ${dossier.sampleGate.observedTrades}/${dossier.sampleGate.minTrades} trades`);
+     if (dossier.matrix.best) {
+-      lines.push(`Best config: ${dossier.matrix.best.name || 'unknown'} netPnl=${dossier.matrix.best.netPnl.toFixed(2)} trades=${dossier.matrix.best.trades}`);
++      const best = dossier.matrix.best;
++      lines.push(`Best config: ${best.name || 'unknown'} timeframe=${best.timeframe ?? 'unavailable'} netPnl=${best.netPnl.toFixed(2)} trades=${best.trades}`);
++      lines.push(`Best config source: ${best.sourceFile ?? 'unavailable'}`);
++      lines.push(`Best config worker report: ${best.reportPath ?? 'unavailable'}`);
+     }
+     lines.push(`Trades: ${dossier.trades.totalTrades}, WR=${dossier.trades.winRate.toFixed(1)}%, netPnl=${dossier.trades.netPnl.toFixed(2)}, fees=${dossier.trades.fees.toFixed(2)}`);
+     lines.push(`Hold asymmetry: winners=${dossier.trades.avgHoldWinnerMinutes.toFixed(1)}m, losers=${dossier.trades.avgHoldLoserMinutes.toFixed(1)}m`);
+     lines.push('');
+     lines.push('Evidence:');
+     for (const item of dossier.evidence) {
+       const details = [
+         item.config ? `config=${item.config}` : null,
++        item.type === 'matrix_result' ? `timeframe=${item.timeframe ?? 'unavailable'}` : null,
++        item.reportPath ? `workerReport=${item.reportPath}` : null,
+         item.trades != null ? `trades=${item.trades}` : null,
+         item.netPnl != null ? `netPnl=${Number(item.netPnl).toFixed(2)}` : null,
+         item.fees != null ? `fees=${Number(item.fees).toFixed(2)}` : null,
+       ].filter(Boolean).join(', ');
+       lines.push(`- ${item.type}: ${item.path}${details ? ` (${details})` : ''}`);
+     }
+     lines.push('');
+     lines.push('Exit reasons:');
+     lines.push('| Exit | Count | Wins | Losses | Net P&L | Fees |');
+     lines.push('| --- | ---: | ---: | ---: | ---: | ---: |');
+     lines.push(tableRowsFromBuckets(dossier.trades.byExitReason) || '| none | 0 | 0 | 0 | 0.00 | 0.00 |');
+   }
+ 
+   return lines.join('\n') + '\n';
+ }
+ 
+ function writeStrategyLab(report, outDir) {
+   fs.mkdirSync(outDir, { recursive: true });
+   const stamp = report.generatedAt.replace(/[:.]/g, '-');
+   const jsonPath = path.join(outDir, `strategy-lab-${stamp}.json`);
+   const mdPath = path.join(outDir, `strategy-lab-${stamp}.md`);
+   fs.writeFileSync(jsonPath, JSON.stringify(report, null, 2));
+   fs.writeFileSync(mdPath, renderMarkdown(report));
+   return { jsonPath, mdPath };
+ }

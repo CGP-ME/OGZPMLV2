@@ -1,0 +1,22 @@
+{
+  "startedAtUtc": "2026-12-01T19:36:06.685976+00:00",
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/fixtures/flow.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/fixtures/base-strategy-lab.js",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/fixtures/flow.cjs"
+  ],
+  "fixtureSha256": {
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/fixtures/flow.cjs": "56733d0e0c3f15dd3bf5263c0e7804c62cd04f4ac3d4541af20baf22b461229f",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/fixtures/base-strategy-lab.js": "f0b842185bc0f3c78adc2df9eb1fbeea58cbc50f0a8bceb92a33e660dc3025a0"
+  },
+  "sourceSha256": {
+    "tools/strategy-lab.js": "68ca51d885e310c69905ac052293a740ff84c12d82d1877f91091a8ecd48d491"
+  },
+  "boundary": "Synthetic reports and integrity stamps; actual generator/descriptor and complete Lab CLI. No engine or runtime acceptance."
+}

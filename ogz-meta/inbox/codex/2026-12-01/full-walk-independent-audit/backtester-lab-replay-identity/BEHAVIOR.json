@@ -1,0 +1,131 @@
+{
+  "boundary": "Actual generator, descriptor/config receipt, full Lab CLI admission, multi-input import, worker reads, best/median/worst selection and JSON/Markdown persistence. Outcomes and integrity stamps are explicit synthetic fixtures; no engine replay or financial acceptance.",
+  "rawEvidence": "attempt-02/stdout.log",
+  "rawSha256": "a0ab05f4a95314039a7607aea0efada47dd0d7856805d7b1c63dc50a07516042",
+  "sources": {
+    "base": "f0b842185bc0f3c78adc2df9eb1fbeea58cbc50f0a8bceb92a33e660dc3025a0",
+    "candidate": "d3a9d6dd1de8003d92bc1e775634062386fa87b97847bfff645ba4cf6b146e31"
+  },
+  "cli": {
+    "base": {
+      "exitCode": 0,
+      "stdout": "Strategy Lab JSON: /tmp/ogz-lab-replay-identity/base/strategy-lab-2026-12-01T19-40-06-899Z.json\nStrategy Lab Markdown: /tmp/ogz-lab-replay-identity/base/strategy-lab-2026-12-01T19-40-06-899Z.md\n",
+      "stderr": ""
+    },
+    "candidate": {
+      "exitCode": 0,
+      "stdout": "Strategy Lab JSON: /tmp/ogz-lab-replay-identity/candidate/strategy-lab-2026-12-01T19-40-07-283Z.json\nStrategy Lab Markdown: /tmp/ogz-lab-replay-identity/candidate/strategy-lab-2026-12-01T19-40-07-283Z.md\n",
+      "stderr": ""
+    }
+  },
+  "ranks": [
+    {
+      "rank": "best",
+      "name": "RSI_sl0.5_tight_c40",
+      "baseTimeframePresent": false,
+      "candidateTimeframe": "5m",
+      "netPnl": 30,
+      "sourceFile": "/tmp/ogz-lab-replay-identity/5m/matrix.json",
+      "reportPath": "worker.json",
+      "configEqualsProducer": true,
+      "workerReceiptEqualsProducer": true
+    },
+    {
+      "rank": "median",
+      "name": "RSI_sl0.5_tight_c40",
+      "baseTimeframePresent": false,
+      "candidateTimeframe": "15m",
+      "netPnl": 20,
+      "sourceFile": "/tmp/ogz-lab-replay-identity/15m/matrix.json",
+      "reportPath": "worker.json",
+      "configEqualsProducer": true,
+      "workerReceiptEqualsProducer": true
+    },
+    {
+      "rank": "worst",
+      "name": "RSI_sl0.5_tight_c40",
+      "baseTimeframePresent": false,
+      "candidateTimeframe": "1h",
+      "netPnl": 10,
+      "sourceFile": "/tmp/ogz-lab-replay-identity/1h/matrix.json",
+      "reportPath": "worker.json",
+      "configEqualsProducer": true,
+      "workerReceiptEqualsProducer": true
+    }
+  ],
+  "financialSummaryUnchanged": true,
+  "legacyUnavailable": true,
+  "olderSavedReportRendering": "Completed; missing source/timeframe are explicitly unavailable, original worker pointer retained.",
+  "inputHashes": [
+    {
+      "path": "/tmp/ogz-lab-replay-identity/5m/matrix.json",
+      "sha256": "fb212084d7d8ccb552206a7fb2c5cdb58d0669e471f045e76f61edc613e03e84"
+    },
+    {
+      "path": "/tmp/ogz-lab-replay-identity/15m/matrix.json",
+      "sha256": "06d6b909b71d7b4fde713891705e4d1db7538aac91b927c97b7a65668805f6e5"
+    },
+    {
+      "path": "/tmp/ogz-lab-replay-identity/1h/matrix.json",
+      "sha256": "92af3acc0dbf6a2fd22b88cd118974cfaff2062b7ad04bb3395c716bbaf5d28c"
+    },
+    {
+      "path": "/tmp/ogz-lab-replay-identity/legacy-matrix.json",
+      "sha256": "df7e4b82ba5bdcfdc97b80b4df2cb8fd588991bbb53f4c7d29e4ce9d3bacd1ef"
+    }
+  ],
+  "financialSummary": {
+    "totalTrades": 3,
+    "wins": 3,
+    "losses": 0,
+    "netPnl": 60,
+    "fees": 6,
+    "avgWin": 20,
+    "avgLoss": 0,
+    "avgHoldWinnerMinutes": 1,
+    "avgHoldLoserMinutes": 0,
+    "byExitReason": {
+      "fixture": {
+        "count": 3,
+        "wins": 3,
+        "losses": 0,
+        "netPnl": 60,
+        "fees": 6
+      }
+    },
+    "bySession": {
+      "fixture": {
+        "count": 3,
+        "wins": 3,
+        "losses": 0,
+        "netPnl": 60,
+        "fees": 6
+      }
+    },
+    "byConfidenceTier": {
+      "fixture": {
+        "count": 3,
+        "wins": 3,
+        "losses": 0,
+        "netPnl": 60,
+        "fees": 6
+      }
+    },
+    "byDirection": {
+      "long": {
+        "count": 3,
+        "wins": 3,
+        "losses": 0,
+        "netPnl": 60,
+        "fees": 6
+      }
+    },
+    "winRate": 100
+  },
+  "sampleGate": {
+    "minTrades": 100,
+    "observedTrades": 3,
+    "passed": false
+  },
+  "verdict": "INSUFFICIENT_SAMPLE"
+}

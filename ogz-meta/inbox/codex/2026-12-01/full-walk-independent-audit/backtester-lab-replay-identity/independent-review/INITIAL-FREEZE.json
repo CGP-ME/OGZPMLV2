@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-01T19:43:40.286182+00:00",
+  "phase": "independent source conclusion before author attempt-02 evidence",
+  "source_conclusion_sha256": "aa71a9d135c8ad0d6bb716002095a98c583b7e3bdff9997444b4400f9d9b2e92",
+  "candidate_tree": "20a09209aaa660528c4908b5f6802b562e52fb6e",
+  "base": "4e85443e853a76d7688591d58e1728e436fdf2cf",
+  "source_identity_sha256": "a401673c22beced2620815ab539030e423bae921d88959f0d9f3b956bc7fccc0",
+  "reads_sha256": "c9f8ff690c5523b691029fe76e721fc5cce47e927cab7de5dfa3939795763df7",
+  "diff_sha256": "6b37d3b3230c320559ebe5b5c94f13306046ed240a415fd90966b26429cbb3aa",
+  "caller_search_sha256": "8179d44043609b17f9d7c629f5d31243c2d652dddb80bee936b19eb8a54a98b6"
+}

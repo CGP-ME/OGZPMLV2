@@ -220,11 +220,15 @@ function emptyDossier(strategy) {
   };
 }
 
-function normalizeMatrixResult(result) {
+function normalizeMatrixResult(result, sourceFile) {
   const hasWorkerReportPointer = typeof result.reportPath === 'string' && result.reportPath.trim().length > 0;
   return {
     name: result.name || null,
     strategy: result.strategy || 'unknown',
+    timeframe: result.timeframe ?? null,
+    config: result.config ?? null,
+    workerEnv: result.workerEnv ?? null,
+    sourceFile,
     netPnl: finiteNumber(result.netPnl),
     trades: finiteNumber(result.trades),
     winRate: finiteNumber(result.winRate),
@@ -267,13 +271,15 @@ function applyMatrixReport(dossiers, report, filePath, requiredFeeProfile, loade
     const strategy = result.strategy || 'unknown';
     if (!dossiers[strategy]) dossiers[strategy] = emptyDossier(strategy);
     const dossier = dossiers[strategy];
-    const normalized = normalizeMatrixResult(result);
+    const normalized = normalizeMatrixResult(result, path.resolve(filePath));
     if (!dossier._matrixResults) dossier._matrixResults = [];
     dossier._matrixResults.push(normalized);
     dossier.evidence.push({
       type: 'matrix_result',
       path: filePath,
       config: normalized.name,
+      timeframe: normalized.timeframe,
+      reportPath: normalized.reportPath,
       trades: normalized.trades,
       netPnl: normalized.netPnl,
       fees: normalized.fees,
@@ -451,7 +457,10 @@ function renderMarkdown(report) {
     lines.push(`Required next action: ${dossier.requiredNextAction}`);
     lines.push(`Sample gate: ${dossier.sampleGate.observedTrades}/${dossier.sampleGate.minTrades} trades`);
     if (dossier.matrix.best) {
-      lines.push(`Best config: ${dossier.matrix.best.name || 'unknown'} netPnl=${dossier.matrix.best.netPnl.toFixed(2)} trades=${dossier.matrix.best.trades}`);
+      const best = dossier.matrix.best;
+      lines.push(`Best config: ${best.name || 'unknown'} timeframe=${best.timeframe ?? 'unavailable'} netPnl=${best.netPnl.toFixed(2)} trades=${best.trades}`);
+      lines.push(`Best config source: ${best.sourceFile ?? 'unavailable'}`);
+      lines.push(`Best config worker report: ${best.reportPath ?? 'unavailable'}`);
     }
     lines.push(`Trades: ${dossier.trades.totalTrades}, WR=${dossier.trades.winRate.toFixed(1)}%, netPnl=${dossier.trades.netPnl.toFixed(2)}, fees=${dossier.trades.fees.toFixed(2)}`);
     lines.push(`Hold asymmetry: winners=${dossier.trades.avgHoldWinnerMinutes.toFixed(1)}m, losers=${dossier.trades.avgHoldLoserMinutes.toFixed(1)}m`);
@@ -460,6 +469,8 @@ function renderMarkdown(report) {
     for (const item of dossier.evidence) {
       const details = [
         item.config ? `config=${item.config}` : null,
+        item.type === 'matrix_result' ? `timeframe=${item.timeframe ?? 'unavailable'}` : null,
+        item.reportPath ? `workerReport=${item.reportPath}` : null,
         item.trades != null ? `trades=${item.trades}` : null,
         item.netPnl != null ? `netPnl=${Number(item.netPnl).toFixed(2)}` : null,
         item.fees != null ? `fees=${Number(item.fees).toFixed(2)}` : null,

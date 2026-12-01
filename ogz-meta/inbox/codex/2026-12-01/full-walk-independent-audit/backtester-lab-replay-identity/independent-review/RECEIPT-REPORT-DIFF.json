@@ -1,0 +1,134 @@
+[
+  {
+    "path": "/dossiers/MADynamicSR/evidence/0/reportPath",
+    "kind": "added"
+  },
+  {
+    "path": "/dossiers/MADynamicSR/evidence/0/timeframe",
+    "kind": "added"
+  },
+  {
+    "path": "/dossiers/MADynamicSR/matrix/best/config",
+    "kind": "added"
+  },
+  {
+    "path": "/dossiers/MADynamicSR/matrix/best/sourceFile",
+    "kind": "added"
+  },
+  {
+    "path": "/dossiers/MADynamicSR/matrix/best/timeframe",
+    "kind": "added"
+  },
+  {
+    "path": "/dossiers/MADynamicSR/matrix/best/workerEnv",
+    "kind": "added"
+  },
+  {
+    "path": "/dossiers/MADynamicSR/matrix/median/config",
+    "kind": "added"
+  },
+  {
+    "path": "/dossiers/MADynamicSR/matrix/median/sourceFile",
+    "kind": "added"
+  },
+  {
+    "path": "/dossiers/MADynamicSR/matrix/median/timeframe",
+    "kind": "added"
+  },
+  {
+    "path": "/dossiers/MADynamicSR/matrix/median/workerEnv",
+    "kind": "added"
+  },
+  {
+    "path": "/dossiers/MADynamicSR/matrix/worst/config",
+    "kind": "added"
+  },
+  {
+    "path": "/dossiers/MADynamicSR/matrix/worst/sourceFile",
+    "kind": "added"
+  },
+  {
+    "path": "/dossiers/MADynamicSR/matrix/worst/timeframe",
+    "kind": "added"
+  },
+  {
+    "path": "/dossiers/MADynamicSR/matrix/worst/workerEnv",
+    "kind": "added"
+  },
+  {
+    "path": "/dossiers/RSI/evidence/1/reportPath",
+    "kind": "added"
+  },
+  {
+    "path": "/dossiers/RSI/evidence/1/timeframe",
+    "kind": "added"
+  },
+  {
+    "path": "/dossiers/RSI/evidence/3/reportPath",
+    "kind": "added"
+  },
+  {
+    "path": "/dossiers/RSI/evidence/3/timeframe",
+    "kind": "added"
+  },
+  {
+    "path": "/dossiers/RSI/evidence/5/reportPath",
+    "kind": "added"
+  },
+  {
+    "path": "/dossiers/RSI/evidence/5/timeframe",
+    "kind": "added"
+  },
+  {
+    "path": "/dossiers/RSI/matrix/best/config",
+    "kind": "added"
+  },
+  {
+    "path": "/dossiers/RSI/matrix/best/sourceFile",
+    "kind": "added"
+  },
+  {
+    "path": "/dossiers/RSI/matrix/best/timeframe",
+    "kind": "added"
+  },
+  {
+    "path": "/dossiers/RSI/matrix/best/workerEnv",
+    "kind": "added"
+  },
+  {
+    "path": "/dossiers/RSI/matrix/median/config",
+    "kind": "added"
+  },
+  {
+    "path": "/dossiers/RSI/matrix/median/sourceFile",
+    "kind": "added"
+  },
+  {
+    "path": "/dossiers/RSI/matrix/median/timeframe",
+    "kind": "added"
+  },
+  {
+    "path": "/dossiers/RSI/matrix/median/workerEnv",
+    "kind": "added"
+  },
+  {
+    "path": "/dossiers/RSI/matrix/worst/config",
+    "kind": "added"
+  },
+  {
+    "path": "/dossiers/RSI/matrix/worst/sourceFile",
+    "kind": "added"
+  },
+  {
+    "path": "/dossiers/RSI/matrix/worst/timeframe",
+    "kind": "added"
+  },
+  {
+    "path": "/dossiers/RSI/matrix/worst/workerEnv",
+    "kind": "added"
+  },
+  {
+    "path": "/generatedAt",
+    "kind": "changed"
+  }
+]

@@ -1,0 +1,155 @@
+{
+  "createdAtUtc": "2026-12-01T19:48:44.200479+00:00",
+  "branch": "codex/archive-legacy-env",
+  "baseHead": "4e85443e853a76d7688591d58e1728e436fdf2cf",
+  "reviewTree": "20a09209aaa660528c4908b5f6802b562e52fb6e",
+  "productionFiles": {
+    "tools/strategy-lab.js": "d3a9d6dd1de8003d92bc1e775634062386fa87b97847bfff645ba4cf6b146e31"
+  },
+  "reviewSha256": "73cc7520b2069b4546f45d127160932471dcc7964255ce9cf708dc0148f15b57",
+  "behaviorAttempt": "attempt-02",
+  "changelogPrefixSha256": "bac75cb802572aaf3873d96123b7add387307bb2518419db599e1f1dcfaf839e",
+  "inheritedChangesPreserved": 20,
+  "runtimeActivation": "none",
+  "reviewAuthority": "Direct Trey clean-Astra exception; Mercury not called.",
+  "publicationFiles": {
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/BASELINE.json": {
+      "sha256": "a12a9d694f50e0b2064848ebe6d8bfb869d209f42746b4f96b551f5d0ca326a5",
+      "bytes": 2759
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/BEHAVIOR.json": {
+      "sha256": "bb017106d6e4d41a2e656830dcfa742c62f7e82bc7115db64b421cc2076793bd",
+      "bytes": 4064
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/README.md": {
+      "sha256": "d34b89ca41a91ff10051821fe13dbb69c7164d41b87090185051e88a68b366db",
+      "bytes": 5912
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/REVIEW-SOURCE.json": {
+      "sha256": "c7e3124b3f993150a027cae57c22010f3b8eb3ed290c0aaf38deb49fe5588d07",
+      "bytes": 1718
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/SOURCE-MANIFEST.json": {
+      "sha256": "c23392f23a4965f3bc1de210af01b98796d608f8d65d3341db6f33a11ceda6fe",
+      "bytes": 1904
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/SOURCE.patch": {
+      "sha256": "4943530cde635bc3d69c26c55fa96c7f40cf1c35ccd2e8e4b5a6f1e84edb6ca0",
+      "bytes": 3286
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/attempt-01/BEHAVIOR.json": {
+      "sha256": "5501dde82369edc6374d0f673f053d14c3104783156deac0976f21964f50237a",
+      "bytes": 3913
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/attempt-01/COMMAND.json": {
+      "sha256": "699fc8073534995460d2a130e61db691390147c3b57701e08b9356add7031acb",
+      "bytes": 1205
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/attempt-01/RESULT.json": {
+      "sha256": "a82058491c5bfa5fccaafae965cf990d28fba5918ba0e6accae1e59f8419e857",
+      "bytes": 410
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/attempt-01/REVIEW-SOURCE.json": {
+      "sha256": "0352bf3f129a5066de242e8845e19717db59cd1059a84d9f5535102ae18e4e61",
+      "bytes": 1525
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/attempt-01/SOURCE-MANIFEST.json": {
+      "sha256": "db3e98e849317f0584410ac758435979518eb7c921d8a7343cc020771f698b31",
+      "bytes": 1687
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/attempt-01/SOURCE.patch": {
+      "sha256": "2f1a45eeb67ec02635a0316b573ded9bbbf60f7c44a068a1fde1b4e147370925",
+      "bytes": 3305
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/attempt-01/source-strategy-lab.js": {
+      "sha256": "68ca51d885e310c69905ac052293a740ff84c12d82d1877f91091a8ecd48d491",
+      "bytes": 19972
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/attempt-01/stderr.log": {
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/attempt-01/stdout.log": {
+      "sha256": "4c7d5dc5e02f9fc38c9d53ec1ee20d18ac87a146afa61528c5e48482acb2153c",
+      "bytes": 187617
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/attempt-02/COMMAND.json": {
+      "sha256": "9cbd248de1391bc31d3c3b07e64af2e1b1e0aebee132c3dee46089cc41a71f0a",
+      "bytes": 1255
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/attempt-02/RESULT.json": {
+      "sha256": "606b35a74fb74671ad9812a8e0dd0625b9a15ddff9cca647fadddb8d72593f20",
+      "bytes": 410
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/attempt-02/stderr.log": {
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/attempt-02/stdout.log": {
+      "sha256": "a0ab05f4a95314039a7607aea0efada47dd0d7856805d7b1c63dc50a07516042",
+      "bytes": 196792
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/fixtures/base-strategy-lab.js": {
+      "sha256": "f0b842185bc0f3c78adc2df9eb1fbeea58cbc50f0a8bceb92a33e660dc3025a0",
+      "bytes": 19340
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/fixtures/flow-v2.cjs": {
+      "sha256": "94ff570750ce83c7503a730eb3842ceb88dfeb1783aaca0aa929a78d96b810b2",
+      "bytes": 7906
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/fixtures/flow.cjs": {
+      "sha256": "56733d0e0c3f15dd3bf5263c0e7804c62cd04f4ac3d4541af20baf22b461229f",
+      "bytes": 7725
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/independent-review/AUTHOR-EVIDENCE-ASSESSMENT.json": {
+      "sha256": "bb43a0b228a042ab4160c953515f48518ae5162ad29ea59596e0ba220f9a3568",
+      "bytes": 3005
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/independent-review/AUTHOR-EVIDENCE-READS.jsonl": {
+      "sha256": "3b1d6c5578d785a092014b850821bc1966c25a3b93d464588cbfd5798cc825a1",
+      "bytes": 2270
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/independent-review/CALLER-SEARCH.json": {
+      "sha256": "8179d44043609b17f9d7c629f5d31243c2d652dddb80bee936b19eb8a54a98b6",
+      "bytes": 2000
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/independent-review/FINAL-FREEZE.json": {
+      "sha256": "971d726625dccd02e6eadb0b3b688ab6a425c842859f7bc039259df95ecace17",
+      "bytes": 7625
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/independent-review/INITIAL-FREEZE.json": {
+      "sha256": "b5fd9f49dbc2eba44bcc930dc21ca3c16e62c971b87777d2e49b7eabb4004511",
+      "bytes": 703
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/independent-review/INITIAL-SOURCE-CONCLUSION.md": {
+      "sha256": "aa71a9d135c8ad0d6bb716002095a98c583b7e3bdff9997444b4400f9d9b2e92",
+      "bytes": 7138
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/independent-review/MANIFEST.sha256": {
+      "sha256": "5cdf0929c0f4a03ee01124656723474cada56624b1efa3137f08fcf83def9f3f",
+      "bytes": 958
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/independent-review/READS.jsonl": {
+      "sha256": "c9f8ff690c5523b691029fe76e721fc5cce47e927cab7de5dfa3939795763df7",
+      "bytes": 1713
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/independent-review/RECEIPT-REPORT-DIFF.json": {
+      "sha256": "7db10502c8c5f9213eb64e19daf9832cf42a775f0b0e293e5a67600af4115c6e",
+      "bytes": 2742
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/independent-review/REVIEW.md": {
+      "sha256": "73cc7520b2069b4546f45d127160932471dcc7964255ce9cf708dc0148f15b57",
+      "bytes": 9532
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/independent-review/SOURCE-DIFF.patch": {
+      "sha256": "6b37d3b3230c320559ebe5b5c94f13306046ed240a415fd90966b26429cbb3aa",
+      "bytes": 8224
+    },
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/independent-review/SOURCE-IDENTITY.json": {
+      "sha256": "a401673c22beced2620815ab539030e423bae921d88959f0d9f3b956bc7fccc0",
+      "bytes": 5948
+    }
+  },
+  "scope": "One Lab identity-projection change, isolated synthetic CLI proof, independent review, changelog and central navigation. Engine/financial/live acceptance not claimed.",
+  "deliveryIdentity": "The atomic commit containing this manifest is the source delivery; remote SHA is confirmed separately after push."
+}

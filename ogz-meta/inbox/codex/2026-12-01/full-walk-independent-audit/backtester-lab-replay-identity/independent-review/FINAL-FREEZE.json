@@ -1,0 +1,139 @@
+{
+  "utc": "2026-12-01T19:46:45.535509+00:00",
+  "sourceOutcome": "No introduced defect or open material source concern established for the pinned preservation/presentation change",
+  "verificationCompleteness": "Attempt-02 inspected after source freeze; full Lab CLI with real generator/descriptor helpers and synthetic reports/stamps. No reviewer test execution or engine/runtime proof.",
+  "candidateTree": "20a09209aaa660528c4908b5f6802b562e52fb6e",
+  "base": "4e85443e853a76d7688591d58e1728e436fdf2cf",
+  "branch": "codex/archive-legacy-env",
+  "head": "4e85443e853a76d7688591d58e1728e436fdf2cf",
+  "index_sha256": "5d18820fa6c2bb5d66b89457f9374b877d99832b49ea80d96f4769a9af7e9b00",
+  "tracked_status": " M CHANGELOG.md\n M config/internals.json\n M config/settings.json\n M core/ExitContractManager.js\n M core/OrderExecutor.js\n M core/StateManager.js\n M core/StrategyOrchestrator.js\n M core/TradingLoop.js\n M core/dto/DecisionLedgerSchema.js\n M foundation/ConfigLoader.js\n M modules/DonchianBreakout.js\n M modules/EMATrendRetest.js\n M modules/PropSafeEMAPullback.js\n M modules/RSI2MeanReversion.js\n M modules/TimeSeriesMomentum.js\n M ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/README.md\n M ogzprime-ssl-server.js\n M test/mercury-astra-challenger.test.js\n M test/session-router-fail-safe.test.js\n M test/trade-replay-capture-contract.test.js\nM  tools/strategy-lab.js\n M trai_brain/mercury-bridge/react-loop.js\n",
+  "sourceChecks": [
+    {
+      "path": "config/internals.json",
+      "expected": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "current_working_sha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "unchanged": true
+    },
+    {
+      "path": "config/settings.json",
+      "expected": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae",
+      "current_working_sha256": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae",
+      "unchanged": true
+    },
+    {
+      "path": "core/AtomicWrite.js",
+      "expected": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+      "current_working_sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+      "unchanged": true
+    },
+    {
+      "path": "core/DataFileInstrument.js",
+      "expected": "f0695f028b6a16ede82c2f91781da668141900a62688c35f7e00c7a49defe4b9",
+      "current_working_sha256": "f0695f028b6a16ede82c2f91781da668141900a62688c35f7e00c7a49defe4b9",
+      "unchanged": true
+    },
+    {
+      "path": "core/OutputPaths.js",
+      "expected": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "current_working_sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "unchanged": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "expected": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "current_working_sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "unchanged": true
+    },
+    {
+      "path": "scripts/test-isolated.py",
+      "expected": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "current_working_sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "unchanged": true
+    },
+    {
+      "path": "tools/backtest-worker-env.js",
+      "expected": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+      "current_working_sha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+      "unchanged": true
+    },
+    {
+      "path": "tools/campaign-integrity.js",
+      "expected": "43480f6a456ec9bcd4d2f0ebeef7fc6f22fd9c403743518ba8e3a48fe76f9bbf",
+      "current_working_sha256": "43480f6a456ec9bcd4d2f0ebeef7fc6f22fd9c403743518ba8e3a48fe76f9bbf",
+      "unchanged": true
+    },
+    {
+      "path": "tools/fee-profiles.js",
+      "expected": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283",
+      "current_working_sha256": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283",
+      "unchanged": true
+    },
+    {
+      "path": "tools/instrument-env.js",
+      "expected": "d5875a4050f36d91c551d24698ce5ef2ef03229cdfb83053e9f8ecc6956c7375",
+      "current_working_sha256": "d5875a4050f36d91c551d24698ce5ef2ef03229cdfb83053e9f8ecc6956c7375",
+      "unchanged": true
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "expected": "66fd5987c21e7c3dda5f3fd20b5888b193f3b1be30e5f7e871a0d77db27e043b",
+      "current_working_sha256": "66fd5987c21e7c3dda5f3fd20b5888b193f3b1be30e5f7e871a0d77db27e043b",
+      "unchanged": true
+    },
+    {
+      "path": "tools/strategy-lab.js",
+      "expected": "d3a9d6dd1de8003d92bc1e775634062386fa87b97847bfff645ba4cf6b146e31",
+      "current_working_sha256": "d3a9d6dd1de8003d92bc1e775634062386fa87b97847bfff645ba4cf6b146e31",
+      "unchanged": true
+    },
+    {
+      "path": "tools/tuning-profiles.js",
+      "expected": "0dfd1d884d7e317f08bf785474769a9d7a96dbd292ce682bee909b0f0a3d813d",
+      "current_working_sha256": "0dfd1d884d7e317f08bf785474769a9d7a96dbd292ce682bee909b0f0a3d813d",
+      "unchanged": true
+    }
+  ],
+  "authorArtifactChecks": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/fixtures/flow-v2.cjs",
+      "actual": "94ff570750ce83c7503a730eb3842ceb88dfeb1783aaca0aa929a78d96b810b2",
+      "expected": "94ff570750ce83c7503a730eb3842ceb88dfeb1783aaca0aa929a78d96b810b2",
+      "match": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/fixtures/base-strategy-lab.js",
+      "actual": "f0b842185bc0f3c78adc2df9eb1fbeea58cbc50f0a8bceb92a33e660dc3025a0",
+      "expected": "f0b842185bc0f3c78adc2df9eb1fbeea58cbc50f0a8bceb92a33e660dc3025a0",
+      "match": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/attempt-02/stdout.log",
+      "actual": "a0ab05f4a95314039a7607aea0efada47dd0d7856805d7b1c63dc50a07516042",
+      "expected": "a0ab05f4a95314039a7607aea0efada47dd0d7856805d7b1c63dc50a07516042",
+      "bytes": 196792,
+      "expectedBytes": 196792,
+      "match": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-lab-replay-identity/attempt-02/stderr.log",
+      "actual": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "expected": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "expectedBytes": 94,
+      "match": true
+    }
+  ],
+  "files": {
+    "AUTHOR-EVIDENCE-ASSESSMENT.json": "bb43a0b228a042ab4160c953515f48518ae5162ad29ea59596e0ba220f9a3568",
+    "AUTHOR-EVIDENCE-READS.jsonl": "3b1d6c5578d785a092014b850821bc1966c25a3b93d464588cbfd5798cc825a1",
+    "CALLER-SEARCH.json": "8179d44043609b17f9d7c629f5d31243c2d652dddb80bee936b19eb8a54a98b6",
+    "INITIAL-FREEZE.json": "b5fd9f49dbc2eba44bcc930dc21ca3c16e62c971b87777d2e49b7eabb4004511",
+    "INITIAL-SOURCE-CONCLUSION.md": "aa71a9d135c8ad0d6bb716002095a98c583b7e3bdff9997444b4400f9d9b2e92",
+    "READS.jsonl": "c9f8ff690c5523b691029fe76e721fc5cce47e927cab7de5dfa3939795763df7",
+    "RECEIPT-REPORT-DIFF.json": "7db10502c8c5f9213eb64e19daf9832cf42a775f0b0e293e5a67600af4115c6e",
+    "REVIEW.md": "73cc7520b2069b4546f45d127160932471dcc7964255ce9cf708dc0148f15b57",
+    "SOURCE-DIFF.patch": "6b37d3b3230c320559ebe5b5c94f13306046ed240a415fd90966b26429cbb3aa",
+    "SOURCE-IDENTITY.json": "a401673c22beced2620815ab539030e423bae921d88959f0d9f3b956bc7fccc0"
+  }
+}
