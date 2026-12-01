@@ -1,0 +1,18 @@
+# 02B / 03A parent acceptance — execution facts and exit intent
+
+Read all five returned checkpoints in full (02B01/02/03,03A01/02), not only summaries. Accepted bounded increments. No full-system completion. HEAD reconfirmed fcb1667b04dc148e31ebf53c0d2cea214988cfb5; actual working files inspected. Delegation low reasoning reconfirmed, inherited model/provider. No runtime exercise or project mutations.
+
+## Personally verified source
+
+OrderExecutor619–660,751–795,3593–3687,3885–3911,3510–3561; ProfitExitPlanner150–234; ExitContractManager329–433; StateManager1338–1422; AlpacaAdapter494–545; kraken_adapter_simple767–828; FeeModel103–134; whole historical intent spec ogz-meta/inbox/fable/2026-07-16/session-doctrine/TREY-PARTIAL-EXIT-INTENT-SPEC.md1–69.
+
+1. Live sendOrder is market type. Executor admits an ID-bearing result absent explicit known rejection, derives accepted quantity from qty/quantity or amount (else planned quantity), scales planned dollars, and sets success without a filled-status predicate. Kraken producer returns status pending with validated requested quantity. Alpaca returns requested response.qty, not filled_qty. This establishes acknowledgement-based local entry booking in the inspected synchronous path, not that eventual fills never reconcile elsewhere. Async reconciliation remains open.
+2. BUY openPosition uses outer caller price while tradeResult stores adapter price. The sampled price consumer confirms the worker's live entry-price split. SHORT corresponding consumer remains worker-cited, not separately sampled here.
+3. Webhook fill proof is exit-only: entry always returns null. Entry can reach success with a local correlation ID and planned quantity. Transport sent semantics are not yet verified, so do not translate sent into confirmed broker acceptance or fill.
+4. State open accounting inserts trade and USD exposure and deducts entry fee from realizedPnL; no principal balance movement in that update. FeeModel percent entry uses makerFee even though live request type is market. Actual configured rates/real commissions were not read; this is a rule mismatch risk, not a measured fee discrepancy.
+5. Parent read the original intent spec directly: half sale must cover remaining-stop loss including entry and both exit fees; remainder trail must react to structure. Current planner triggers by gross return versus SL-derived R or fixed percent and configured fraction; no realized-net/remaining-risk comparison in planBeScaleOut. This is a confirmed decision-layer mismatch against that recorded intent. Whether executor adds a stronger constraint/remainder update remains next boundary; no claim universal removal is warranted.
+6. ECM actual priority: SL, max hold, invalidation, channel trail, existing managed stop, profit planner; managed stop update only when planner emits no exit. The read confirms two representations (mutable contract for earlier checks; frozen planner input downstream). Source comment claiming confirmed-execution-only mutations is not enough to certify downstream facts.
+
+## Limits and next integration
+
+Worker-reviewed persistence rollback/disk durability, full trail implementation and post-open hooks were not all independently resampled. Their detailed evidence is saved. No live-state/broker-history inspection. Need03B exit reservation/receipt/partial-or-full mutation/fee-PnL/learning acceptance, and parent entry async reconciliation and transport closure. Next independent04A establishes complete active strategy registry and selection ownership, then bounded per-strategy bodies; census must reconcile names/counts programmatically. Preserve all prior checkpoints and append corrections rather than rewriting accepted history.

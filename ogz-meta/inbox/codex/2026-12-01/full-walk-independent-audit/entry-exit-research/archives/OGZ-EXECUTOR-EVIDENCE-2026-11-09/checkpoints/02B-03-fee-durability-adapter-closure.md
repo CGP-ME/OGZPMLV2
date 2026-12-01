@@ -1,0 +1,20 @@
+# 02B-03 — bounded closure of fee/durability/Kraken seams
+
+Same read-only identity/safety/runtime limits as 02B-01/02. Additional reads: OrderExecutor137–236; FeeModel1–174 (whole); AtomicWrite1–57 (whole); KrakenIBrokerAdapter1–42; kraken_adapter_simple767–828 and bounded location search; runner1320–1384,860–909 and targeted constructor search. Budget expanded to close these coherent edges; remaining seams below are explicitly not complete.
+
+## Fee authority closed
+StateManager's FeeModel.fromTradingConfig uses current ConfigLoader fees fields (FeeModel49–57), not the venue receipt. Percent model entry fee = booked USD notional * makerFee because side='entry' maps to makerFee (113–124), EVEN THOUGH executor submits market orders. Per-share minimum model = max(entry quantity * perShare, minOrderFee) (126–130). Both long and short use this entry rule. No actual resolved rates or live commissions read. Invalid model/nonfinite/negative configuration throws; quantity must be positive for per-share mode. EntryFee is therefore a locally configured accounting charge, not confirmed exchange commission.
+
+## Disk-write claim bounded
+AtomicWrite25–31 writes JSON to sibling .tmp then renameSync to target; StateManager supplies no mode options. No fsync/file or directory durability call is present. Successful save means synchronous write/rename returned, not independently verified recovery after power failure. Backtest skips this per prior checkpoint. No state file was opened.
+
+## Kraken actual submission producer
+KrakenIBrokerAdapter18,25 imports/constructs ../kraken_adapter_simple. Its placeOrder767–817 validates order and uses validation.quantity, constructs pair/side/type/volume, dispatches AddOrder through makePrivateRequest, returns response.result.txid[0], status='pending', validated quantity and order.price. For executor's market submission order.price is null. This confirms accepted-quantity provenance is validated REQUEST quantity, not executed volume or VWAP. Errors after queue submission mark request attempted unless underlying error explicitly says false; even response.error causes this conservative unknown-receipt routing. Validation/lot normalization and transport queue internals are not inspected, so exact rounding remains open.
+
+## Halt owner closed
+OrderExecutor137–192 calls StateManager.haltSymbol with code broker_order_reconciliation_required, financial_integrity authority and entryBlockScope='symbol', logs/emits manual/operator reconciliation and returns halt result. This is a request to block that symbol's entries, not a cancel, flatten, process kill or completed venue reconciliation. Missing symbol/unavailable halt reports unsuccessful halt. Delivery of any external operator notification beyond trace/console was not proven.
+
+## Wiring evidence and still-uncovered seams
+runner876–888 constructs Kraken/Alpaca via createBrokerAdapter conditionally on session crypto/stocks selection,890 creates OrderRouter,894+ passes into SessionRouter context (full constructor tail not read). Concrete registration/factory selection is not yet closed. Runner1347–1355 constructs WebhookOrderAdapter with resolved config and live flag; its emit transport and meaning of sent=true still require source body. Runner1379–1381 injects ConfigLoader backtest/paper/execution flags into executor, narrowing config-vs-context mismatch possibility; no runtime values checked.
+
+Exact next reads: runner import location of createBrokerAdapter/WebhookOrderAdapter, SessionRouter registerBroker calls, factory mapping; WebhookOrderAdapter.emit success/error bodies; kraken_adapter_simple.validateOrder; OrderExecutor executionReturn constructor,5670–5680, post-open observers4030–4120/4305+ and stock-share-range violation helper. StateManager transaction/listener helper failure semantics, quantity validators, persistence snapshot serializer and asynchronous fill/reconciliation consumers remain untraced. Other adapters are outside this bounded review. No actual broker fill, current position, real balance, live fee, successful disk write or deployed behavior claimed.

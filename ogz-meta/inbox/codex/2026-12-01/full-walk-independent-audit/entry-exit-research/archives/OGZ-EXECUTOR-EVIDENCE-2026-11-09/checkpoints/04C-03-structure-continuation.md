@@ -1,0 +1,24 @@
+# 04C-03 — structure continuation (immutable)
+
+Static source identity/authority/runtime limits as 04C-01. Additional full bodies read: modules/NoWickImbalance.js:1–632; modules/DonchianBreakout.js:1–190. Consumer read: core/StrategyOrchestrator.js:2015–2212. Four of six producer bodies now read; ORB/TPO wrapper read is NOT producer completion.
+
+## NoWickImbalance
+Raw short-key candles only. Forms bullish low / bearish high level when body fraction and entry-side wick percentage pass; requires latest two local swing highs AND lows agree with direction. Trend runs on supplied history, despite comments saying 15m; no internal 15m enforcement (135–226). Rejects formation at lookback lowest low/highest high including current candle (473–483).
+
+Own map keyed uppercase trimmed symbol:timeframe from extras then candle; missing keys throw STRATEGY-SCOPE. Every eligible evaluate/observe call increments candleCount, expires age > maxCandleAge, and can add same formation again: no timestamp deduplication. New formation has age zero and main loop skips it; old levels checked newest first. Low<=level / high>=level is tap; rejection additionally requires close beyond level in favorable direction. Near-but-not-touch invalidates without requiring reversal, despite reason almost_touch_reversal. Touch without rejection invalidates in rejection mode; changed trend invalidates only at touch. Observe still forms/expires/invalidates but leaves valid touched entries unconsumed (244–334,454–523).
+
+Entry price is current close, not stored level. Structural stop is current lookback low/high plus ATR buffer; missing/nonpositive ATR becomes zero buffer, not refusal. Target is risk*targetRR; invalid geometry removes setup (329–353,525–561). Confidence is provider value, no evidence-weighted calculation. Valid emitted levels removed before downstream selection, so no retry solely because candidate loses.
+
+Twin groups connect same-type pending levels within call-count proximity; touched siblings in same group all emit, no explicit two-member cap. Sibling helper does not perform main-loop age>0 check, so a newly formed age-zero sibling can join an older active setup. Each leg gets sizingMultiplier 0.5 even if group exceeds two; metadata does not establish total executed size. Per-leg structural exits recomputed using same current price/history. Producer removes all emitted siblings and returns entryFanout only for split (355–448,563–590). **Fanout is candidate emission, not multiple fills**; inherited executor finding is all-existing-symbol admission guard. Executor body not independently re-read here.
+
+reset(scope) deletes that symbol/timeframe; reset() clears map (595–628). Header claim SessionRouter invokes reset is not caller-verified. Wrapper directly returns evaluate result or observe when disabled; catches ordinary errors into named unavailability but rethrows STRATEGY-SCOPE (2176–2198). Downstream shared selection/contracts already covered by 04A, not duplicated.
+
+## DonchianBreakout
+Stateless signal computation except config snapshot; config reload only on input object identity changes. Required history max(entryPeriod+2,atrPeriod+2). Prior-only channel (slice excluding current candle), own-period ATR on all supplied candles; current close strictly beyond upper -> buy, below lower -> sell only allowShorts. No crossover requirement, timestamp dedupe, consumed setup, expiry/session reset or cooldown: qualifying reevaluations can repeat (79–145).
+
+Confidence clamps base+min(extensionCap, breakout-distance-in-ATR*extensionScale) to 0..1 (174–177). Emits exitContractHint, not absolute levels: negative stop percent from atrStopMult*ATR/current price; structural stop type, channel trail with trailChannelBars, fixed TP off, max-hold off, partialExit/invalidation copies, original channel bounds (147–170). Actual channel movement/invalidation is downstream ExitContractManager/monitor ownership, not producer action. Config validator permits absent invalidationConditions but configure spreads it; absent array can throw rather than default (66–68,96).
+
+Wrapper uses scoped module and live providers, no special observe path (2201–2212); shared pipeline owns whether disabled candidate proceeds. IndicatorCalculator.calculateDonchian and calculateATR bodies remain necessary supporting read.
+
+## Consumer updates / outstanding
+Personally confirmed SMS wrapper uses min history, per-symbol/frame module, observe when disabled, minimum-confidence before optional fib boost and passes structural overrides (2122–2173). OGZTPO wrapper strength multiplier and absolute levels, and ORB consume-before-selection/hint/order metadata confirmed (2015–2116); bodies next. Unread common dependencies: provider resolution/live configuration values, CandleHelper; downstream executor and exit manager remain inherited separate worker scope. No runtime effectiveness/performance claims.

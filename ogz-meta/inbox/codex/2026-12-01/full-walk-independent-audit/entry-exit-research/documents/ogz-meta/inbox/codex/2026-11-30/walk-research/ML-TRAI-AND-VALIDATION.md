@@ -1,0 +1,67 @@
+# ML, TRAI and validation: research for the remaining walk
+
+Research date: 2026-11-30. Source baseline: `078e83edc38015e0cab58f7945c9324ee17829f2`, branch `codex/archive-legacy-env`, with inherited working-tree changes. This is source research and a proposed proof plan, not a runtime acceptance receipt or permission to change trading policy. File/line references below describe the working tree recorded in the accompanying source manifest. Where checked, the same behavior exists in committed HEAD despite shifted line numbers.
+
+## Intended behavior and authority
+
+Trey's original walk requires the same production modules for backtesting, five separated categories of learned knowledge (live/paper stocks, live/paper crypto, and isolated backtest harvesting), and no reading learned banks during backtests. It also requires the dashboard and TRAI to explain what actually happened. Sources: the original `ogz-meta/inbox/trey/2026-09-03/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md:42-78`.
+
+The expanded September 9 document records retaining and wiring PID alongside pattern learning at `ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md:124-127`, and the no-deferral instruction at lines 161-164. Its later Stop 11 addition covers functional backtesting UI and production-module parity at lines 234-252. Those requirements justify planning these parts now. They do not authorize guessed PID gains, invented confidence meanings, changing exposure caps, or installing new runtime controllers. Part B's earlier census-only interpretation is not a blanket rule to defer Stops 9 and 10.
+
+## What the current source actually connects
+
+| Area | Verified source behavior | What is still unproved |
+| --- | --- | --- |
+| Backtest execution | `core/BacktestRunner.js:189-253` supplies explicit symbol, timeframe and backtest account scope to `handleMarketData`; an accepted candle triggers `runTradingCycle`. | Equivalent event timing, all native higher frames, realistic costs/fills, output completeness and no learned-bank reads are separate checks. Calling the same methods does not prove those properties. |
+| Learned memory | `core/EnhancedPatternRecognition.js:378-382` constructs the unified store. `core/UnifiedPatternMemory.js:205-233` selects mode/bucket and loads disk state. `:245-250` restricts persistence in backtest mode, not reads. `:724-727` loads the selected path. | A same-scope saved backtest bank can influence matching. This is source reachability, not a claim that a particular historical run consumed a contaminated bank. |
+| Pattern consumer | `core/TradingLoop.js:1993-2002` calls pattern analysis before the later recording controls. `core/EnhancedPatternRecognition.js:594-610` delegates to memory; the optional fast path also reads stored stats at `:626-628`. | Disabling saving or observations does not itself remove the read. The no-read requirement needs proof at the producer/consumer boundary. |
+| Bank separation | `core/UnifiedPatternMemory.js:168-185,804-815` separates execution mode and asset bucket; backtests use ticker buckets. `core/PatternScope.js:20-75` additionally carries broker/account/symbol/timeframe scope. | Five bank categories do not necessarily mean five physical files. Actual reads, writes, scope switches and harvest promotion need independent receipts. The historical April specification is not current proof. |
+| PID | The raw settings file says `pid.enabled: true` at `config/settings.json:1666-1694`. The production JS/CJS caller search found no import or consumer outside `core/PIDController.js` itself. | A setting is not wiring. No claim is made that PID is presently controlling trades. Selecting the actual feedback signal and permitted actuator needs an explicit design tied to truthful completed outcomes. |
+| Dynamic sizing | `run-empire-v2.js:1066-1067,1358,1466` labels `DynamicPositionSizer` unwired. Actual sizing is inline in `core/OrderExecutor.js:3233-3307`, using capital, confidence and canonical settings. | A separate sizing module's existence does not establish that it is used or calibrated. The raw base settings are not a resolved active-profile receipt. |
+| TRAI decision observation | `core/TradingLoop.js:2157-2167` dispatches TRAI asynchronously and stores its response. `core/TRAIDecisionModule.js:684-690` preserves original confidence in passive mode. Raw settings specify passive at `config/settings.json:3817-3846`; committed HEAD has the same setting at shifted lines. | This is not proof of live provider availability or every downstream consumer. Modes and available code do not automatically grant execution authority. |
+| TRAI outcome correlation | `core/OrderExecutor.js:4027-4045` stores an explicitly supplied decision when an order ID exists. Its check at `:428-442` requires an ID, non-passive mode, matching symbol/action and valid age. `core/TradingLoop.js:1907-1917` currently passes no TRAI decision to execution; asynchronous observer responses are skipped. | These checks do not compare order/trade/account correlation IDs. Full correlation remains unproved. A future learning repair must bind the actual trade/account/strategy explicitly, rather than attach the latest async response to a later close. |
+| TRAI chat truth | `run-empire-v2.js:3710` creates an empty `stats` object; `:3748-3750` supplies zero trades, zero win rate and zero balance from it. `:3711,3752-3754` also uses a singular position view. These statements are unchanged in HEAD. | This is a concrete context-producer defect: an answer can receive fabricated zero account statistics. No live provider call or observed incorrect answer was produced in this research. Symbol/account completeness also needs tracing before claiming a multi-asset account view. |
+| TRAI retrieval | `core/trai_core.js:265-277,316-322` retrieves from `trai_brain/memory_store` before generation; retrieval errors become an empty result plus a log. | Engineering Mercury's repository RAG and TRAI's conversational memory are different paths. A successful repository index rebuild does not prove TRAI chat retrieval. No paid inference or index rebuild ran here. |
+
+The PID search covered production `.js`/`.cjs` files outside evidence, dependencies, tests, data and archives, looking for imports, construction and `getPIDController`. It found only the module's own factory and a documentation example for `DynamicPositionSizer`. That establishes the absence of an ordinary named caller in that searched tree, not the impossibility of every dynamic loader. Existing runner comments corroborate the sizing result.
+
+## Repairs to prepare at the source
+
+1. **Truthful completed outcomes first.** Use the execution/outcome research in this packet to establish one completed trade's net result and its strategy, direction, account, symbol and policy. A learned win rate cannot become trustworthy by changing its scoring formula while its input labels are wrong.
+2. **Enforce backtest no-read behavior in the existing memory owner.** Keep harvesting separate from retrieval. Inventory both exact and similarity lookups, construction and session switching, plus TRAI's pattern-pack consumer. A proof should run identical history with an empty and a deliberately contradictory synthetic prior bank; the decisions must remain identical. Backtests may produce isolated harvest output. Do not delete existing banks or pretend a write-disable flag implements this requirement.
+3. **Make TRAI context truthful at its producer.** Supply actual scoped account/trade statistics where available and explicit unavailable/error information otherwise. Preserve the source timestamp and symbol/account identity. Do not infer zero from a missing value, and do not solve this by asking the language model to guess better.
+4. **Decide PID's permitted job before wiring it.** The existing file is a candidate, not an approved controller. Identify the measured result, target and specific control it may adjust; show that existing exposure caps and strategy-owned exits remain authoritative. Compare fixed-policy and PID behavior on unseen periods before giving it any influence. Do not fill in gains or targets from generic examples.
+5. **Keep explanatory and trading authority explicit.** TRAI may describe the actual winning setup and dissenting signals without becoming a second strategy selector. A future change in its authority requires a separate agreed policy and proof. Preserve the current async correlation safeguards.
+
+These are proposed work units. No production files, modes, banks, runtime processes or trade records were changed for this report.
+
+## Practical validation, informed by primary sources
+
+The relevant lesson from established quantitative tooling is an evidence discipline, not one universal confidence equation:
+
+- Define the hypothesis and retain an untouched evaluation period. QuantConnect documents both hypothesis-led research and held-out evaluation. The application here is to record the expected effect before tuning and retain every attempted configuration, not only the winner. [QuantConnect research guide](https://www.quantconnect.com/docs/v2/cloud-platform/backtesting/research-guide).
+- Respect time order. Scikit-learn's `TimeSeriesSplit` explicitly avoids training on future observations and testing on earlier ones, but assumes equally spaced samples for comparable fold durations. OGZ trade events are irregular; use actual event/label intervals when defining splits. The library's `gap` parameter alone does not prove that overlapping trade outcomes cannot leak across a boundary. [TimeSeriesSplit documentation](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html).
+- Record repeated trials. Bailey, Borwein, Lopez de Prado and Zhu explain how selecting among many backtests creates false discoveries and why ordinary holdout arguments can be insufficient. A small practical first step is a complete trial register and genuinely unused evaluation data; this report does not propose implementing their entire statistical framework before repairing the bot's inputs. [The Probability of Backtest Overfitting](https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf).
+- Separate code parity from execution realism. QuantConnect documents differences from fees, slippage, fills, timing and market impact even when a strategy uses one engine. OGZ should record which costs and fills were modeled and compare paper receipts with those assumptions. Passing a synthetic fill example establishes accounting behavior, not a profitable strategy or a live execution model. [QuantConnect reconciliation guide](https://www.quantconnect.com/docs/v2/writing-algorithms/live-trading/reconciliation).
+
+The proposed minimum useful experiment record is: source/config identity; data source and time coverage; when each input became available; strategy/exit policy; bank read/write mode; all attempted parameters; fill and fee assumptions; completed net outcomes; and the unseen evaluation period. No magic trade-count threshold or profitability promise follows from these sources.
+
+## Receipts that would close these requirements
+
+| Requirement | Observable proof |
+| --- | --- |
+| No look-ahead from MTF | Each decision references native candle close/availability times no later than that decision. A later higher-frame value cannot alter an earlier replay decision. |
+| Backtests do not read learned banks | Identical decisions with empty and contradictory same-scope synthetic banks; observed bank reads absent from the decision path; isolated harvest output recorded separately. |
+| Outcome truth | A partial winner followed by a losing final leg produces exactly one correct completed net result, including costs, with unchanged direction/strategy/account attribution. |
+| Mode isolation | Synthetic live/paper stocks/crypto and backtest scopes cannot contaminate each other's queries; backtest harvesting cannot silently promote itself. |
+| TRAI truth | A known scoped balance/position/trade history reaches chat exactly; missing context is visibly unavailable rather than zero. Concurrent symbols cannot exchange responses or learning labels. |
+| PID/sizing behavior | The actual caller and consumed control output are visible, caps remain effective, and the complete before/after trade records establish what changed. |
+| Functional walk display | Browser-visible decision, order, fills, position, partial/final outcome and explanation agree with stored receipts. HTTP 200, PM2 online or a module name does not close this requirement. |
+
+These probes belong in the required isolated helper environment with synthetic credentials/data. Live activation and natural paper receipts are separate. No Jest suite was added or run.
+
+## Packet intake and limitations
+
+The inbox inventory found the November 18 Hermes Stop 3 trace, November 9 executor handoff/evidence, November 10 Mercury diagnosis/evidence, candle follow-up, and existing walk documents. The newer Sol/Hermes ML/TRAI reports mentioned in chat were not identified in the searched named inboxes. Their absence from this inventory is not proof that they do not exist elsewhere; they remain an intake gap. No report was silently substituted for them.
+
+This pass did not audit the full ML implementation, prove current runtime configuration, measure prediction quality, call a model provider, run a new backtest, or certify the backtest UI. Its deliverable is a verified source map and a bounded plan for obtaining those receipts.

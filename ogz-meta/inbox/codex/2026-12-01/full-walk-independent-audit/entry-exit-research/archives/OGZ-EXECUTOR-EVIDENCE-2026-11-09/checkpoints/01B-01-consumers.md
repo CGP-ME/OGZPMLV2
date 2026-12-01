@@ -1,0 +1,16 @@
+# 01B-01 — early consumer checkpoint
+
+Static working-source inspection only; root /opt/ogzprime/OGZPMLV2, host/HEAD inherited from parent ogzprime-prod-001 / fcb1667b04dc148e31ebf53c0d2cea214988cfb5 plus unstaged work, not freshly checked. No project writes/execution/private-state reads. Loaded codebase-inspection, rules, recovered findings, 01A handoff and parent acceptance; doctrine/rulings read. Hedged coexistence vs one-position documentary conflict remains unresolved; no policy judgment.
+
+First source group: core/StrategyOrchestrator.js 920–1109 and 2370–2634; exact-file search core/TradingLoop.js for queue/clock/resolvers. Prior full-history call and separate runner trigger-buffer facts are reused from parent verification.
+
+## Confirmed actual consumers
+- ingestMarketCandle (1001–1005) resolves symbol-specific MTF adapter, calls ingestCandle(candle, candle.timeframe), then invalidates shared evaluation cache. No selection/copy/closed check in this wrapper. Direct ingest exceptions are not caught here. Adapter is the next actual filtering owner, still unread at this early save.
+- Module state is nested strategy -> uppercased symbol -> timeframe (952–971); missing/nonstring symbol uses fallback module. MTF uses null as module-map timeframe, i.e. one adapter per symbol containing its own frames. Missing factory throws STRATEGY-SCOPE. No broker/account/epoch in this map key.
+- evaluate constructs ctx with original indicators/patterns/regime/priceHistory/extras references (2375), not a sliced or cloned history. It calls each selected strategy with this ctx (2437); entry-disabled stateful strategies receive only a shallow outer ctx copy. No closed-bar selection before dispatch. This establishes dispatcher contract, not every strategy's actual bar choice.
+- Malformed entry-sizing configuration can remove all entryStrategies (2425); otherwise retained stateful modules still run while their entries are disabled. Ordinary strategy exceptions are recorded as unavailable and iteration continues; EXIT-CONTRACT/STRATEGY-SCOPE/TIMEFRAME-CONTRACT prefixed errors rethrow (2563–2579). Later consumer behavior not fully read.
+- MTF evaluation uses ctx.priceHistory's last candle (1037), re-ingests with its own timeframe, then calls crossFrameScore (1056). Missing frame/short history return null through cache; ingest/score errors record named unavailability. Its cache is evalCount-scoped, not independently symbol/frame keyed, and ingestion invalidates it. Synchronous evaluate is visible; runtime concurrency not exercised.
+- Structural validation and later filter price use extras.price or final history candle.c (2501/2611); invalid price clears candidate results, not process death. This is a direct latest-candle consumer, but does not establish adapter bars are forming in production.
+
+## Next bounded reads
+TradingLoop.js _enqueueSymbolOperation at 977, public analyze at 1017, resolver at 95, _analyze at 1221, time consumers around 1503/1574 and gather tail 2051+. StrategyOrchestrator import for actual MultiTimeframeAdapter; inspect its ingest/getCandles/score selection rather than infer closed semantics from names. Frame-absence helper and signal-frame resolution remain unread. No all-strategy census planned.

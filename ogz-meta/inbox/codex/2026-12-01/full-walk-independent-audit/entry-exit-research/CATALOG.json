@@ -1,0 +1,1481 @@
+{
+  "collectionDateUtc": "2026-12-01T19:10:53.746417+00:00",
+  "scope": "Historical research collection only; no new runtime audit or policy promotion.",
+  "selectedSourceCount": 44,
+  "uniqueDocumentCount": 44,
+  "deduplication": "SHA-256 across all selected source bytes; identical selected versions share one preserved copy and sourceAliases. No duplicate selected bytes found unless aliases are listed.",
+  "records": [
+    {
+      "id": "D001",
+      "source": "ogz-meta/cognition-history/strategy-forensics/2026-07-01-entry-exit-tuning-audit.md",
+      "sourceDate": "2026-07-01; includes 2026-07-02 addendum",
+      "dateBasis": "Document title and dated addendum",
+      "recordedAuthor": "Not stated in document.",
+      "category": "Historical audit / implementation receipt / empirical claims",
+      "whyKept": "Preserves the earlier entry-versus-exit tuning distinction and reported sweep work. Its performance/test claims were not rerun or independently validated here.",
+      "title": "Strategy Entry/Exit Tuning Audit - 2026-07-01",
+      "sha256": "35be39ca16f8af745c8f72495b8ecd8ab44f6388cdfba9de3794e01d3d84fbe8",
+      "bytes": 5866,
+      "lines": 102,
+      "readRanges": [
+        [
+          1,
+          102
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "filesystemMtimeUtc": "2026-08-20T01:30:29.216699+00:00"
+      },
+      "destination": "documents/ogz-meta/cognition-history/strategy-forensics/2026-07-01-entry-exit-tuning-audit.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D002",
+      "source": "ogz-meta/inbox/astra/OGZ-EXECUTOR-EVIDENCE-2026-11-09.zip::00-INDEX.md",
+      "sourceDate": "2026-11-09 source-era packet",
+      "dateBasis": "Archive/index name and source-era references; member packaging timestamp recorded separately.",
+      "recordedAuthor": "Individual author not named; archive index identifies parent Hermes and delegated Astra workers.",
+      "category": "Provenance/index",
+      "whyKept": "Preserves the archive owner, source-era and in-progress coverage qualifications.",
+      "title": "OGZ system review \u2014 durable index",
+      "sha256": "158058e47c5f5b9599d1e55c733caa435570e834c9c02a6a80afd096aff3824a",
+      "bytes": 4647,
+      "lines": 39,
+      "readRanges": [
+        [
+          1,
+          39
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "archiveSha256": "5f64d9f3456274999fd26615fdb0980164de99ed8677ec5ac8e5704e360adebe",
+        "archiveMember": "00-INDEX.md",
+        "zipEntryTimestamp": [
+          2026,
+          11,
+          9,
+          16,
+          58,
+          8
+        ],
+        "zipTimestampMeaning": "Packaging metadata; timezone unspecified; not asserted as original authorship time."
+      },
+      "destination": "archives/OGZ-EXECUTOR-EVIDENCE-2026-11-09/00-INDEX.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D003",
+      "source": "ogz-meta/inbox/astra/OGZ-EXECUTOR-EVIDENCE-2026-11-09.zip::04-STRATEGIES-SYNTHESIS.md",
+      "sourceDate": "2026-11-09 source-era packet",
+      "dateBasis": "Archive/index name and source-era references; member packaging timestamp recorded separately.",
+      "recordedAuthor": "Individual author not named; archive index identifies parent Hermes and delegated Astra workers.",
+      "category": "Historical source research",
+      "whyKept": "Joins sixteen strategy producers to selection, sizing and exit-hint boundaries; retained with its cited family reports.",
+      "title": "Strategy system \u2014 plain-English synthesis (source review, integration still open)",
+      "sha256": "5650329259b5e4b688fc6c67468d711f3d7058320d0da56635649a8341474240",
+      "bytes": 8384,
+      "lines": 44,
+      "readRanges": [
+        [
+          1,
+          44
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "archiveSha256": "5f64d9f3456274999fd26615fdb0980164de99ed8677ec5ac8e5704e360adebe",
+        "archiveMember": "04-STRATEGIES-SYNTHESIS.md",
+        "zipEntryTimestamp": [
+          2026,
+          11,
+          9,
+          16,
+          58,
+          8
+        ],
+        "zipTimestampMeaning": "Packaging metadata; timezone unspecified; not asserted as original authorship time."
+      },
+      "destination": "archives/OGZ-EXECUTOR-EVIDENCE-2026-11-09/04-STRATEGIES-SYNTHESIS.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D004",
+      "source": "ogz-meta/inbox/astra/OGZ-EXECUTOR-EVIDENCE-2026-11-09.zip::checkpoints/01B-01-consumers.md",
+      "sourceDate": "2026-11-09 source-era packet",
+      "dateBasis": "Archive/index name and source-era references; member packaging timestamp recorded separately.",
+      "recordedAuthor": "Individual author not named; archive index identifies parent Hermes and delegated Astra workers.",
+      "category": "Early research checkpoint",
+      "whyKept": "Records the earlier dispatcher and higher-frame consumer boundary before the follow-up.",
+      "title": "01B-01 \u2014 early consumer checkpoint",
+      "sha256": "e9e7834df5bd8d2dda25e51020de9b2abaa2ee83a158b093890068cf02d238f2",
+      "bytes": 3264,
+      "lines": 16,
+      "readRanges": [
+        [
+          1,
+          16
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "archiveSha256": "5f64d9f3456274999fd26615fdb0980164de99ed8677ec5ac8e5704e360adebe",
+        "archiveMember": "checkpoints/01B-01-consumers.md",
+        "zipEntryTimestamp": [
+          2026,
+          11,
+          9,
+          16,
+          58,
+          8
+        ],
+        "zipTimestampMeaning": "Packaging metadata; timezone unspecified; not asserted as original authorship time."
+      },
+      "destination": "archives/OGZ-EXECUTOR-EVIDENCE-2026-11-09/checkpoints/01B-01-consumers.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D005",
+      "source": "ogz-meta/inbox/astra/OGZ-EXECUTOR-EVIDENCE-2026-11-09.zip::checkpoints/01B-02-queue-clock.md",
+      "sourceDate": "2026-11-09 source-era packet",
+      "dateBasis": "Archive/index name and source-era references; member packaging timestamp recorded separately.",
+      "recordedAuthor": "Individual author not named; archive index identifies parent Hermes and delegated Astra workers.",
+      "category": "Historical source research",
+      "whyKept": "Follows queue timing, higher-timeframe inputs and closed/as-of evidence limits relevant to confidence and exits.",
+      "title": "01B-02 \u2014 queue, clocks, identity and actual MTF consumer",
+      "sha256": "ea0e31544941b554823ed09545a8ba2598b0db36fb0e08128b5e9bc8ce63e41a",
+      "bytes": 10695,
+      "lines": 51,
+      "readRanges": [
+        [
+          1,
+          51
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "archiveSha256": "5f64d9f3456274999fd26615fdb0980164de99ed8677ec5ac8e5704e360adebe",
+        "archiveMember": "checkpoints/01B-02-queue-clock.md",
+        "zipEntryTimestamp": [
+          2026,
+          11,
+          9,
+          16,
+          58,
+          8
+        ],
+        "zipTimestampMeaning": "Packaging metadata; timezone unspecified; not asserted as original authorship time."
+      },
+      "destination": "archives/OGZ-EXECUTOR-EVIDENCE-2026-11-09/checkpoints/01B-02-queue-clock.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D006",
+      "source": "ogz-meta/inbox/astra/OGZ-EXECUTOR-EVIDENCE-2026-11-09.zip::checkpoints/02A-01-admission.md",
+      "sourceDate": "2026-11-09 source-era packet",
+      "dateBasis": "Archive/index name and source-era references; member packaging timestamp recorded separately.",
+      "recordedAuthor": "Individual author not named; archive index identifies parent Hermes and delegated Astra workers.",
+      "category": "Early research checkpoint",
+      "whyKept": "Retains the original admission finding and its limited coverage before sizing continuation.",
+      "title": "02A admission \u2014 bounded source checkpoint",
+      "sha256": "9756032aa1ce0762499b38b4efba948248ebc56aaf9bc3610d04af231809e6d4",
+      "bytes": 3590,
+      "lines": 18,
+      "readRanges": [
+        [
+          1,
+          18
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "archiveSha256": "5f64d9f3456274999fd26615fdb0980164de99ed8677ec5ac8e5704e360adebe",
+        "archiveMember": "checkpoints/02A-01-admission.md",
+        "zipEntryTimestamp": [
+          2026,
+          11,
+          9,
+          16,
+          58,
+          8
+        ],
+        "zipTimestampMeaning": "Packaging metadata; timezone unspecified; not asserted as original authorship time."
+      },
+      "destination": "archives/OGZ-EXECUTOR-EVIDENCE-2026-11-09/checkpoints/02A-01-admission.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D007",
+      "source": "ogz-meta/inbox/astra/OGZ-EXECUTOR-EVIDENCE-2026-11-09.zip::checkpoints/02A-02-sizing-plan.md",
+      "sourceDate": "2026-11-09 source-era packet",
+      "dateBasis": "Archive/index name and source-era references; member packaging timestamp recorded separately.",
+      "recordedAuthor": "Individual author not named; archive index identifies parent Hermes and delegated Astra workers.",
+      "category": "Historical source research",
+      "whyKept": "Traces entry admission, confidence/confluence sizing and planned quantity without claiming actual fills.",
+      "title": "02A sizing and pre-submission plan \u2014 bounded continuation",
+      "sha256": "cae5037a3ef66e0258243aa19e91f92afc30651d5ea029c680042783fdc37099",
+      "bytes": 10170,
+      "lines": 41,
+      "readRanges": [
+        [
+          1,
+          41
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "archiveSha256": "5f64d9f3456274999fd26615fdb0980164de99ed8677ec5ac8e5704e360adebe",
+        "archiveMember": "checkpoints/02A-02-sizing-plan.md",
+        "zipEntryTimestamp": [
+          2026,
+          11,
+          9,
+          16,
+          58,
+          8
+        ],
+        "zipTimestampMeaning": "Packaging metadata; timezone unspecified; not asserted as original authorship time."
+      },
+      "destination": "archives/OGZ-EXECUTOR-EVIDENCE-2026-11-09/checkpoints/02A-02-sizing-plan.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D008",
+      "source": "ogz-meta/inbox/astra/OGZ-EXECUTOR-EVIDENCE-2026-11-09.zip::checkpoints/02B-01-submission-fill.md",
+      "sourceDate": "2026-11-09 source-era packet",
+      "dateBasis": "Archive/index name and source-era references; member packaging timestamp recorded separately.",
+      "recordedAuthor": "Individual author not named; archive index identifies parent Hermes and delegated Astra workers.",
+      "category": "Early research checkpoint",
+      "whyKept": "Preserves initial entry submission versus fill distinctions before the accounting continuation.",
+      "title": "02B-01 \u2014 entry submission / acceptance boundary (early checkpoint)",
+      "sha256": "5cc00a945919d08fcacdd41f51564c87b78fc1e65f9b529f6ca223657da4c33e",
+      "bytes": 3995,
+      "lines": 23,
+      "readRanges": [
+        [
+          1,
+          23
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "archiveSha256": "5f64d9f3456274999fd26615fdb0980164de99ed8677ec5ac8e5704e360adebe",
+        "archiveMember": "checkpoints/02B-01-submission-fill.md",
+        "zipEntryTimestamp": [
+          2026,
+          11,
+          9,
+          16,
+          58,
+          8
+        ],
+        "zipTimestampMeaning": "Packaging metadata; timezone unspecified; not asserted as original authorship time."
+      },
+      "destination": "archives/OGZ-EXECUTOR-EVIDENCE-2026-11-09/checkpoints/02B-01-submission-fill.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D009",
+      "source": "ogz-meta/inbox/astra/OGZ-EXECUTOR-EVIDENCE-2026-11-09.zip::checkpoints/02B-02-state-accounting.md",
+      "sourceDate": "2026-11-09 source-era packet",
+      "dateBasis": "Archive/index name and source-era references; member packaging timestamp recorded separately.",
+      "recordedAuthor": "Individual author not named; archive index identifies parent Hermes and delegated Astra workers.",
+      "category": "Historical source research / qualification",
+      "whyKept": "Follows entry acknowledgement, accounting and persistence, including the webhook fill-proof qualification.",
+      "title": "02B-02 \u2014 integrated entry booking / persistence",
+      "sha256": "a91c0e6e691d6dfd364b2024ab4f99c208b4e0b1ad840e450674186b6ceebed1",
+      "bytes": 8447,
+      "lines": 34,
+      "readRanges": [
+        [
+          1,
+          34
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "archiveSha256": "5f64d9f3456274999fd26615fdb0980164de99ed8677ec5ac8e5704e360adebe",
+        "archiveMember": "checkpoints/02B-02-state-accounting.md",
+        "zipEntryTimestamp": [
+          2026,
+          11,
+          9,
+          16,
+          58,
+          8
+        ],
+        "zipTimestampMeaning": "Packaging metadata; timezone unspecified; not asserted as original authorship time."
+      },
+      "destination": "archives/OGZ-EXECUTOR-EVIDENCE-2026-11-09/checkpoints/02B-02-state-accounting.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D010",
+      "source": "ogz-meta/inbox/astra/OGZ-EXECUTOR-EVIDENCE-2026-11-09.zip::checkpoints/02B-03-fee-durability-adapter-closure.md",
+      "sourceDate": "2026-11-09 source-era packet",
+      "dateBasis": "Archive/index name and source-era references; member packaging timestamp recorded separately.",
+      "recordedAuthor": "Individual author not named; archive index identifies parent Hermes and delegated Astra workers.",
+      "category": "Historical source research",
+      "whyKept": "Closes cited entry fee, storage-durability and adapter boundaries; records remaining gaps.",
+      "title": "02B-03 \u2014 bounded closure of fee/durability/Kraken seams",
+      "sha256": "76ddff3fbd777abad2be2b9eb4787b67b751aec1132eb8c5f0876adcfac24a12",
+      "bytes": 4143,
+      "lines": 20,
+      "readRanges": [
+        [
+          1,
+          20
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "archiveSha256": "5f64d9f3456274999fd26615fdb0980164de99ed8677ec5ac8e5704e360adebe",
+        "archiveMember": "checkpoints/02B-03-fee-durability-adapter-closure.md",
+        "zipEntryTimestamp": [
+          2026,
+          11,
+          9,
+          16,
+          58,
+          8
+        ],
+        "zipTimestampMeaning": "Packaging metadata; timezone unspecified; not asserted as original authorship time."
+      },
+      "destination": "archives/OGZ-EXECUTOR-EVIDENCE-2026-11-09/checkpoints/02B-03-fee-durability-adapter-closure.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D011",
+      "source": "ogz-meta/inbox/astra/OGZ-EXECUTOR-EVIDENCE-2026-11-09.zip::checkpoints/02C-PARENT-transport-observers.md",
+      "sourceDate": "2026-11-09 source-era packet",
+      "dateBasis": "Archive/index name and source-era references; member packaging timestamp recorded separately.",
+      "recordedAuthor": "Parent checkpoint; archive index identifies parent Hermes.",
+      "category": "Parent continuation",
+      "whyKept": "Adds the entry transport and observer boundaries to the worker entry reports.",
+      "title": "02C parent continuation \u2014 transport truth and post-open observers",
+      "sha256": "119faa559badd8a5a032cc9ac1bdcbecc7f9bc004ad9dea710e02bb16549c8ac",
+      "bytes": 3877,
+      "lines": 23,
+      "readRanges": [
+        [
+          1,
+          23
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "archiveSha256": "5f64d9f3456274999fd26615fdb0980164de99ed8677ec5ac8e5704e360adebe",
+        "archiveMember": "checkpoints/02C-PARENT-transport-observers.md",
+        "zipEntryTimestamp": [
+          2026,
+          11,
+          9,
+          16,
+          58,
+          8
+        ],
+        "zipTimestampMeaning": "Packaging metadata; timezone unspecified; not asserted as original authorship time."
+      },
+      "destination": "archives/OGZ-EXECUTOR-EVIDENCE-2026-11-09/checkpoints/02C-PARENT-transport-observers.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D012",
+      "source": "ogz-meta/inbox/astra/OGZ-EXECUTOR-EVIDENCE-2026-11-09.zip::checkpoints/03A-01-ownership-precedence.md",
+      "sourceDate": "2026-11-09 source-era packet",
+      "dateBasis": "Archive/index name and source-era references; member packaging timestamp recorded separately.",
+      "recordedAuthor": "Individual author not named; archive index identifies parent Hermes and delegated Astra workers.",
+      "category": "Early research checkpoint",
+      "whyKept": "Preserves the original exit ownership and precedence map before partial/trailing continuation.",
+      "title": "03A early checkpoint \u2014 exit ownership / precedence",
+      "sha256": "c0a74774eabe71ae166fe668bd565d55fa9bd974d4860bc43a890878bb604524",
+      "bytes": 3983,
+      "lines": 19,
+      "readRanges": [
+        [
+          1,
+          19
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "archiveSha256": "5f64d9f3456274999fd26615fdb0980164de99ed8677ec5ac8e5704e360adebe",
+        "archiveMember": "checkpoints/03A-01-ownership-precedence.md",
+        "zipEntryTimestamp": [
+          2026,
+          11,
+          9,
+          16,
+          58,
+          8
+        ],
+        "zipTimestampMeaning": "Packaging metadata; timezone unspecified; not asserted as original authorship time."
+      },
+      "destination": "archives/OGZ-EXECUTOR-EVIDENCE-2026-11-09/checkpoints/03A-01-ownership-precedence.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D013",
+      "source": "ogz-meta/inbox/astra/OGZ-EXECUTOR-EVIDENCE-2026-11-09.zip::checkpoints/03A-02-partial-trailing.md",
+      "sourceDate": "2026-11-09 source-era packet",
+      "dateBasis": "Archive/index name and source-era references; member packaging timestamp recorded separately.",
+      "recordedAuthor": "Individual author not named; archive index identifies parent Hermes and delegated Astra workers.",
+      "category": "Historical source research",
+      "whyKept": "Directly studies partials, stops, targets, trailing and their relationship to recorded Trey intent.",
+      "title": "03A continuation \u2014 partial, trailing, and execution handoff",
+      "sha256": "cc2edb8d3e23b2721366ca052badfc5628b08803d714015d6cfe717ddeaf06fd",
+      "bytes": 12069,
+      "lines": 63,
+      "readRanges": [
+        [
+          1,
+          63
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "archiveSha256": "5f64d9f3456274999fd26615fdb0980164de99ed8677ec5ac8e5704e360adebe",
+        "archiveMember": "checkpoints/03A-02-partial-trailing.md",
+        "zipEntryTimestamp": [
+          2026,
+          11,
+          9,
+          16,
+          58,
+          8
+        ],
+        "zipTimestampMeaning": "Packaging metadata; timezone unspecified; not asserted as original authorship time."
+      },
+      "destination": "archives/OGZ-EXECUTOR-EVIDENCE-2026-11-09/checkpoints/03A-02-partial-trailing.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D014",
+      "source": "ogz-meta/inbox/astra/OGZ-EXECUTOR-EVIDENCE-2026-11-09.zip::checkpoints/03B-01-reservation-receipt.md",
+      "sourceDate": "2026-11-09 source-era packet",
+      "dateBasis": "Archive/index name and source-era references; member packaging timestamp recorded separately.",
+      "recordedAuthor": "Individual author not named; archive index identifies parent Hermes and delegated Astra workers.",
+      "category": "Early research checkpoint",
+      "whyKept": "Records exit reservation and receipt boundaries before financial-accounting continuation.",
+      "title": "03B-01 \u2014 reservation and receipt (early checkpoint)",
+      "sha256": "6791c047c90388244035e028b1c298a879ab3d7678273bad4ee1c5f8c696dd12",
+      "bytes": 2969,
+      "lines": 15,
+      "readRanges": [
+        [
+          1,
+          15
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "archiveSha256": "5f64d9f3456274999fd26615fdb0980164de99ed8677ec5ac8e5704e360adebe",
+        "archiveMember": "checkpoints/03B-01-reservation-receipt.md",
+        "zipEntryTimestamp": [
+          2026,
+          11,
+          9,
+          16,
+          58,
+          8
+        ],
+        "zipTimestampMeaning": "Packaging metadata; timezone unspecified; not asserted as original authorship time."
+      },
+      "destination": "archives/OGZ-EXECUTOR-EVIDENCE-2026-11-09/checkpoints/03B-01-reservation-receipt.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D015",
+      "source": "ogz-meta/inbox/astra/OGZ-EXECUTOR-EVIDENCE-2026-11-09.zip::checkpoints/03B-02-accounting-outcomes.md",
+      "sourceDate": "2026-11-09 source-era packet",
+      "dateBasis": "Archive/index name and source-era references; member packaging timestamp recorded separately.",
+      "recordedAuthor": "Individual author not named; archive index identifies parent Hermes and delegated Astra workers.",
+      "category": "Historical source research",
+      "whyKept": "Traces exit acknowledgement, partial/final accounting and outcome labels without claiming runtime proof.",
+      "title": "03B-02 \u2014 actual exit accounting and outcome handoff",
+      "sha256": "b45a0a154c50adf392f1a6cb0798ea0e60afc48fedbe2240bae64ca8c35d9791",
+      "bytes": 13157,
+      "lines": 52,
+      "readRanges": [
+        [
+          1,
+          52
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "archiveSha256": "5f64d9f3456274999fd26615fdb0980164de99ed8677ec5ac8e5704e360adebe",
+        "archiveMember": "checkpoints/03B-02-accounting-outcomes.md",
+        "zipEntryTimestamp": [
+          2026,
+          11,
+          9,
+          16,
+          58,
+          8
+        ],
+        "zipTimestampMeaning": "Packaging metadata; timezone unspecified; not asserted as original authorship time."
+      },
+      "destination": "archives/OGZ-EXECUTOR-EVIDENCE-2026-11-09/checkpoints/03B-02-accounting-outcomes.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D016",
+      "source": "ogz-meta/inbox/astra/OGZ-EXECUTOR-EVIDENCE-2026-11-09.zip::checkpoints/04A-01-registry-selection.md",
+      "sourceDate": "2026-11-09 source-era packet",
+      "dateBasis": "Archive/index name and source-era references; member packaging timestamp recorded separately.",
+      "recordedAuthor": "Individual author not named; archive index identifies parent Hermes and delegated Astra workers.",
+      "category": "Historical source research",
+      "whyKept": "Maps registered strategy selection, confidence units, confluence ranking and candidate exit ownership.",
+      "title": "04A-01 Registry/selection \u2014 early checkpoint",
+      "sha256": "54549f9450a10c47bd2801d5d7dee0c516e27b223a78843eff6905c6e74491a9",
+      "bytes": 5710,
+      "lines": 24,
+      "readRanges": [
+        [
+          1,
+          24
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "archiveSha256": "5f64d9f3456274999fd26615fdb0980164de99ed8677ec5ac8e5704e360adebe",
+        "archiveMember": "checkpoints/04A-01-registry-selection.md",
+        "zipEntryTimestamp": [
+          2026,
+          11,
+          9,
+          16,
+          58,
+          8
+        ],
+        "zipTimestampMeaning": "Packaging metadata; timezone unspecified; not asserted as original authorship time."
+      },
+      "destination": "archives/OGZ-EXECUTOR-EVIDENCE-2026-11-09/checkpoints/04A-01-registry-selection.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D017",
+      "source": "ogz-meta/inbox/astra/OGZ-EXECUTOR-EVIDENCE-2026-11-09.zip::checkpoints/04A-02-strategy-bodies.md",
+      "sourceDate": "2026-11-09 source-era packet",
+      "dateBasis": "Archive/index name and source-era references; member packaging timestamp recorded separately.",
+      "recordedAuthor": "Individual author not named; archive index identifies parent Hermes and delegated Astra workers.",
+      "category": "Early research checkpoint",
+      "whyKept": "Preserves BreakRetest plus the partial EMA/MA reads that later family reports complete.",
+      "title": "04A-02 First strategy-body family (partial checkpoint)",
+      "sha256": "ea99f049b5b2499d962c5cec8f5ba24262be5a05a5df600773e6518ca50d28cc",
+      "bytes": 4358,
+      "lines": 20,
+      "readRanges": [
+        [
+          1,
+          20
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "archiveSha256": "5f64d9f3456274999fd26615fdb0980164de99ed8677ec5ac8e5704e360adebe",
+        "archiveMember": "checkpoints/04A-02-strategy-bodies.md",
+        "zipEntryTimestamp": [
+          2026,
+          11,
+          9,
+          16,
+          58,
+          8
+        ],
+        "zipTimestampMeaning": "Packaging metadata; timezone unspecified; not asserted as original authorship time."
+      },
+      "destination": "archives/OGZ-EXECUTOR-EVIDENCE-2026-11-09/checkpoints/04A-02-strategy-bodies.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D018",
+      "source": "ogz-meta/inbox/astra/OGZ-EXECUTOR-EVIDENCE-2026-11-09.zip::checkpoints/04B-01-ma-completion.md",
+      "sourceDate": "2026-11-09 source-era packet",
+      "dateBasis": "Archive/index name and source-era references; member packaging timestamp recorded separately.",
+      "recordedAuthor": "Individual author not named; archive index identifies parent Hermes and delegated Astra workers.",
+      "category": "Research continuation",
+      "whyKept": "Completes the cited EMA/MA entry and confidence research; distinguishes candidate geometry from active exits.",
+      "title": "04B-01 MA completion \u2014 incremental checkpoint",
+      "sha256": "93d122bca8e4425578aded8132f323535b4cbc75dbbcf8774402435e9a7cf1ad",
+      "bytes": 6017,
+      "lines": 23,
+      "readRanges": [
+        [
+          1,
+          23
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "archiveSha256": "5f64d9f3456274999fd26615fdb0980164de99ed8677ec5ac8e5704e360adebe",
+        "archiveMember": "checkpoints/04B-01-ma-completion.md",
+        "zipEntryTimestamp": [
+          2026,
+          11,
+          9,
+          16,
+          58,
+          8
+        ],
+        "zipTimestampMeaning": "Packaging metadata; timezone unspecified; not asserted as original authorship time."
+      },
+      "destination": "archives/OGZ-EXECUTOR-EVIDENCE-2026-11-09/checkpoints/04B-01-ma-completion.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D019",
+      "source": "ogz-meta/inbox/astra/OGZ-EXECUTOR-EVIDENCE-2026-11-09.zip::checkpoints/04B-02-trend-family.md",
+      "sourceDate": "2026-11-09 source-era packet",
+      "dateBasis": "Archive/index name and source-era references; member packaging timestamp recorded separately.",
+      "recordedAuthor": "Individual author not named; archive index identifies parent Hermes and delegated Astra workers.",
+      "category": "Historical source research",
+      "whyKept": "Covers PropSafe, EMA retest, RSI2 and TSM entry predicates, confidence and exit hints.",
+      "title": "04B-02 Trend-family producer completion",
+      "sha256": "ad4ccbcc3b7b23dea1c08949cc1051931599dab38a5302e9e1081124aac39a02",
+      "bytes": 11943,
+      "lines": 52,
+      "readRanges": [
+        [
+          1,
+          52
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "archiveSha256": "5f64d9f3456274999fd26615fdb0980164de99ed8677ec5ac8e5704e360adebe",
+        "archiveMember": "checkpoints/04B-02-trend-family.md",
+        "zipEntryTimestamp": [
+          2026,
+          11,
+          9,
+          16,
+          58,
+          8
+        ],
+        "zipTimestampMeaning": "Packaging metadata; timezone unspecified; not asserted as original authorship time."
+      },
+      "destination": "archives/OGZ-EXECUTOR-EVIDENCE-2026-11-09/checkpoints/04B-02-trend-family.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D020",
+      "source": "ogz-meta/inbox/astra/OGZ-EXECUTOR-EVIDENCE-2026-11-09.zip::checkpoints/04C-01-structure-family.md",
+      "sourceDate": "2026-11-09 source-era packet",
+      "dateBasis": "Archive/index name and source-era references; member packaging timestamp recorded separately.",
+      "recordedAuthor": "Individual author not named; archive index identifies parent Hermes and delegated Astra workers.",
+      "category": "Early research checkpoint",
+      "whyKept": "Covers LiquiditySweep and SmartMoneySweep entry state, confidence and structural stop/target proposals.",
+      "title": "04C-01 \u2014 structure family, immutable early checkpoint",
+      "sha256": "a079f871b7a66ad3c6c6f50b2576ca52239b5350d3c3673c26129927fa651a66",
+      "bytes": 6271,
+      "lines": 21,
+      "readRanges": [
+        [
+          1,
+          21
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "archiveSha256": "5f64d9f3456274999fd26615fdb0980164de99ed8677ec5ac8e5704e360adebe",
+        "archiveMember": "checkpoints/04C-01-structure-family.md",
+        "zipEntryTimestamp": [
+          2026,
+          11,
+          9,
+          16,
+          58,
+          8
+        ],
+        "zipTimestampMeaning": "Packaging metadata; timezone unspecified; not asserted as original authorship time."
+      },
+      "destination": "archives/OGZ-EXECUTOR-EVIDENCE-2026-11-09/checkpoints/04C-01-structure-family.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D021",
+      "source": "ogz-meta/inbox/astra/OGZ-EXECUTOR-EVIDENCE-2026-11-09.zip::checkpoints/04C-02-session-tpo-family.md",
+      "sourceDate": "2026-11-09 source-era packet",
+      "dateBasis": "Archive/index name and source-era references; member packaging timestamp recorded separately.",
+      "recordedAuthor": "Individual author not named; archive index identifies parent Hermes and delegated Astra workers.",
+      "category": "Historical source research, later corrected",
+      "whyKept": "Covers ORB/TPO entry and exit geometry; keep the separate 04C-05 timestamp correction beside it.",
+      "title": "04C-02 \u2014 session / TPO family (immutable)",
+      "sha256": "a95427035a0ba60d61d56fb91929da47ddad897559ca22551004584d7e14d484",
+      "bytes": 6540,
+      "lines": 26,
+      "readRanges": [
+        [
+          1,
+          26
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "archiveSha256": "5f64d9f3456274999fd26615fdb0980164de99ed8677ec5ac8e5704e360adebe",
+        "archiveMember": "checkpoints/04C-02-session-tpo-family.md",
+        "zipEntryTimestamp": [
+          2026,
+          11,
+          9,
+          16,
+          58,
+          8
+        ],
+        "zipTimestampMeaning": "Packaging metadata; timezone unspecified; not asserted as original authorship time."
+      },
+      "destination": "archives/OGZ-EXECUTOR-EVIDENCE-2026-11-09/checkpoints/04C-02-session-tpo-family.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D022",
+      "source": "ogz-meta/inbox/astra/OGZ-EXECUTOR-EVIDENCE-2026-11-09.zip::checkpoints/04C-03-structure-continuation.md",
+      "sourceDate": "2026-11-09 source-era packet",
+      "dateBasis": "Archive/index name and source-era references; member packaging timestamp recorded separately.",
+      "recordedAuthor": "Individual author not named; archive index identifies parent Hermes and delegated Astra workers.",
+      "category": "Research continuation",
+      "whyKept": "Covers NoWick and Donchian entries, fanout, confidence and structural/channel exit hints.",
+      "title": "04C-03 \u2014 structure continuation (immutable)",
+      "sha256": "39d1a97d27e6007d97c140f59ed0474bde0c6a510602779a9db915810f24405f",
+      "bytes": 4952,
+      "lines": 24,
+      "readRanges": [
+        [
+          1,
+          24
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "archiveSha256": "5f64d9f3456274999fd26615fdb0980164de99ed8677ec5ac8e5704e360adebe",
+        "archiveMember": "checkpoints/04C-03-structure-continuation.md",
+        "zipEntryTimestamp": [
+          2026,
+          11,
+          9,
+          16,
+          58,
+          8
+        ],
+        "zipTimestampMeaning": "Packaging metadata; timezone unspecified; not asserted as original authorship time."
+      },
+      "destination": "archives/OGZ-EXECUTOR-EVIDENCE-2026-11-09/checkpoints/04C-03-structure-continuation.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D023",
+      "source": "ogz-meta/inbox/astra/OGZ-EXECUTOR-EVIDENCE-2026-11-09.zip::checkpoints/04C-04-delegated-producers.md",
+      "sourceDate": "2026-11-09 source-era packet",
+      "dateBasis": "Archive/index name and source-era references; member packaging timestamp recorded separately.",
+      "recordedAuthor": "Individual author not named; archive index identifies parent Hermes and delegated Astra workers.",
+      "category": "Research continuation",
+      "whyKept": "Follows the ORB gap and TPO confirmation producers cited by the earlier family report.",
+      "title": "04C-04 \u2014 delegated producer dependencies (immutable)",
+      "sha256": "309eaf0ca996f2522d99dff2f6558d1885374cc30b518dbdb055de6718399cd8",
+      "bytes": 2397,
+      "lines": 9,
+      "readRanges": [
+        [
+          1,
+          9
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "archiveSha256": "5f64d9f3456274999fd26615fdb0980164de99ed8677ec5ac8e5704e360adebe",
+        "archiveMember": "checkpoints/04C-04-delegated-producers.md",
+        "zipEntryTimestamp": [
+          2026,
+          11,
+          9,
+          16,
+          58,
+          8
+        ],
+        "zipTimestampMeaning": "Packaging metadata; timezone unspecified; not asserted as original authorship time."
+      },
+      "destination": "archives/OGZ-EXECUTOR-EVIDENCE-2026-11-09/checkpoints/04C-04-delegated-producers.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D024",
+      "source": "ogz-meta/inbox/astra/OGZ-EXECUTOR-EVIDENCE-2026-11-09.zip::checkpoints/04C-05-helper-validation.md",
+      "sourceDate": "2026-11-09 source-era packet",
+      "dateBasis": "Archive/index name and source-era references; member packaging timestamp recorded separately.",
+      "recordedAuthor": "Individual author not named; archive index identifies parent Hermes and delegated Astra workers.",
+      "category": "Later correction / qualification",
+      "whyKept": "Explicitly corrects the effective TPO timestamp priority in 04C-02 and closes direct helper gaps.",
+      "title": "04C-05 \u2014 final helper and wrapper validation (immutable)",
+      "sha256": "802d6782379096ce5b3d0cf17260716c60d8b977d7e50e9092342dc64cd329ca",
+      "bytes": 2744,
+      "lines": 13,
+      "readRanges": [
+        [
+          1,
+          13
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "archiveSha256": "5f64d9f3456274999fd26615fdb0980164de99ed8677ec5ac8e5704e360adebe",
+        "archiveMember": "checkpoints/04C-05-helper-validation.md",
+        "zipEntryTimestamp": [
+          2026,
+          11,
+          9,
+          16,
+          58,
+          8
+        ],
+        "zipTimestampMeaning": "Packaging metadata; timezone unspecified; not asserted as original authorship time."
+      },
+      "destination": "archives/OGZ-EXECUTOR-EVIDENCE-2026-11-09/checkpoints/04C-05-helper-validation.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D025",
+      "source": "ogz-meta/inbox/astra/OGZ-EXECUTOR-EVIDENCE-2026-11-09.zip::checkpoints/04D-PARENT-inline-regime-risk.md",
+      "sourceDate": "2026-11-09 source-era packet",
+      "dateBasis": "Archive/index name and source-era references; member packaging timestamp recorded separately.",
+      "recordedAuthor": "Parent checkpoint; archive index identifies parent Hermes.",
+      "category": "Parent continuation",
+      "whyKept": "Records RSI/CandlePattern/regime selection seams and limits of risk-reporter authority.",
+      "title": "04D / 05 parent seam checkpoint \u2014 inline strategies and reconciliation consumer",
+      "sha256": "34875f8c9fa7baa8660b83b41dc53fb86b5fb84d729b74d4e82ac2799232bb13",
+      "bytes": 4833,
+      "lines": 31,
+      "readRanges": [
+        [
+          1,
+          31
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "archiveSha256": "5f64d9f3456274999fd26615fdb0980164de99ed8677ec5ac8e5704e360adebe",
+        "archiveMember": "checkpoints/04D-PARENT-inline-regime-risk.md",
+        "zipEntryTimestamp": [
+          2026,
+          11,
+          9,
+          16,
+          58,
+          8
+        ],
+        "zipTimestampMeaning": "Packaging metadata; timezone unspecified; not asserted as original authorship time."
+      },
+      "destination": "archives/OGZ-EXECUTOR-EVIDENCE-2026-11-09/checkpoints/04D-PARENT-inline-regime-risk.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D026",
+      "source": "ogz-meta/inbox/astra/OGZ-EXECUTOR-EVIDENCE-2026-11-09.zip::checkpoints/04E-PARENT-config-order-hints.md",
+      "sourceDate": "2026-11-09 source-era packet",
+      "dateBasis": "Archive/index name and source-era references; member packaging timestamp recorded separately.",
+      "recordedAuthor": "Parent checkpoint; archive index identifies parent Hermes.",
+      "category": "Parent continuation / qualification",
+      "whyKept": "Qualifies hypothetical config-refresh concerns and traces ORB limit intent to historical market submission.",
+      "title": "04E parent continuation \u2014 configuration ownership and discarded limit intent",
+      "sha256": "e205248bb6173e5aedaf57fad5dbb33b5da0893aa65a6314c0e60ce12a016ec1",
+      "bytes": 4989,
+      "lines": 25,
+      "readRanges": [
+        [
+          1,
+          25
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "archiveSha256": "5f64d9f3456274999fd26615fdb0980164de99ed8677ec5ac8e5704e360adebe",
+        "archiveMember": "checkpoints/04E-PARENT-config-order-hints.md",
+        "zipEntryTimestamp": [
+          2026,
+          11,
+          9,
+          16,
+          58,
+          8
+        ],
+        "zipTimestampMeaning": "Packaging metadata; timezone unspecified; not asserted as original authorship time."
+      },
+      "destination": "archives/OGZ-EXECUTOR-EVIDENCE-2026-11-09/checkpoints/04E-PARENT-config-order-hints.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D027",
+      "source": "ogz-meta/inbox/astra/OGZ-EXECUTOR-EVIDENCE-2026-11-09.zip::verification/01B-02A-PARENT-CHECK.md",
+      "sourceDate": "2026-11-09 source-era packet",
+      "dateBasis": "Archive/index name and source-era references; member packaging timestamp recorded separately.",
+      "recordedAuthor": "Parent checkpoint; archive index identifies parent Hermes.",
+      "category": "Historical review receipt",
+      "whyKept": "Preserves bounded parent acceptance of the higher-frame and entry-admission research.",
+      "title": "01B and 02A \u2014 parent verification, bounded acceptance",
+      "sha256": "8208abbdce665cf43070f9bc3d1ffb24e0611a06203580ec2b5d7f72068e12cd",
+      "bytes": 3380,
+      "lines": 26,
+      "readRanges": [
+        [
+          1,
+          26
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "archiveSha256": "5f64d9f3456274999fd26615fdb0980164de99ed8677ec5ac8e5704e360adebe",
+        "archiveMember": "verification/01B-02A-PARENT-CHECK.md",
+        "zipEntryTimestamp": [
+          2026,
+          11,
+          9,
+          16,
+          58,
+          8
+        ],
+        "zipTimestampMeaning": "Packaging metadata; timezone unspecified; not asserted as original authorship time."
+      },
+      "destination": "archives/OGZ-EXECUTOR-EVIDENCE-2026-11-09/verification/01B-02A-PARENT-CHECK.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D028",
+      "source": "ogz-meta/inbox/astra/OGZ-EXECUTOR-EVIDENCE-2026-11-09.zip::verification/02B-03A-PARENT-CHECK.md",
+      "sourceDate": "2026-11-09 source-era packet",
+      "dateBasis": "Archive/index name and source-era references; member packaging timestamp recorded separately.",
+      "recordedAuthor": "Parent checkpoint; archive index identifies parent Hermes.",
+      "category": "Historical review receipt",
+      "whyKept": "Preserves the parent check of entry accounting and partial/trailing research against recorded intent.",
+      "title": "02B / 03A parent acceptance \u2014 execution facts and exit intent",
+      "sha256": "7643dcee56f535aa0c3474a88d818eeae428afa988577991cb36dae2dd99bd21",
+      "bytes": 3748,
+      "lines": 18,
+      "readRanges": [
+        [
+          1,
+          18
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "archiveSha256": "5f64d9f3456274999fd26615fdb0980164de99ed8677ec5ac8e5704e360adebe",
+        "archiveMember": "verification/02B-03A-PARENT-CHECK.md",
+        "zipEntryTimestamp": [
+          2026,
+          11,
+          9,
+          16,
+          58,
+          8
+        ],
+        "zipTimestampMeaning": "Packaging metadata; timezone unspecified; not asserted as original authorship time."
+      },
+      "destination": "archives/OGZ-EXECUTOR-EVIDENCE-2026-11-09/verification/02B-03A-PARENT-CHECK.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D029",
+      "source": "ogz-meta/inbox/astra/OGZ-EXECUTOR-EVIDENCE-2026-11-09.zip::verification/03B-04A-PARENT-CHECK.md",
+      "sourceDate": "2026-11-09 source-era packet",
+      "dateBasis": "Archive/index name and source-era references; member packaging timestamp recorded separately.",
+      "recordedAuthor": "Parent checkpoint; archive index identifies parent Hermes.",
+      "category": "Historical review receipt",
+      "whyKept": "Retains the bounded exit accounting/registry check and its unfinished strategy scope.",
+      "title": "03B / 04A \u2014 parent bounded acceptance",
+      "sha256": "7d9be8040a586f0ea06ab1bda7195c77c838a282fd09dcdd0d7dc23b79b22ae9",
+      "bytes": 3262,
+      "lines": 20,
+      "readRanges": [
+        [
+          1,
+          20
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "archiveSha256": "5f64d9f3456274999fd26615fdb0980164de99ed8677ec5ac8e5704e360adebe",
+        "archiveMember": "verification/03B-04A-PARENT-CHECK.md",
+        "zipEntryTimestamp": [
+          2026,
+          11,
+          9,
+          16,
+          58,
+          8
+        ],
+        "zipTimestampMeaning": "Packaging metadata; timezone unspecified; not asserted as original authorship time."
+      },
+      "destination": "archives/OGZ-EXECUTOR-EVIDENCE-2026-11-09/verification/03B-04A-PARENT-CHECK.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D030",
+      "source": "ogz-meta/inbox/astra/OGZ-EXECUTOR-EVIDENCE-2026-11-09.zip::verification/04B-04C-PARENT-CHECK.md",
+      "sourceDate": "2026-11-09 source-era packet",
+      "dateBasis": "Archive/index name and source-era references; member packaging timestamp recorded separately.",
+      "recordedAuthor": "Parent checkpoint; archive index identifies parent Hermes.",
+      "category": "Historical review receipt",
+      "whyKept": "Preserves family-report checks and explicitly carries the 04C-05 correction.",
+      "title": "04B/04C parent acceptance \u2014 producer bodies, not runtime certification",
+      "sha256": "0e125c62fc977f2ba6a77f58e19ad41b449eeeb557cff1b4579ed686acdd722f",
+      "bytes": 2993,
+      "lines": 21,
+      "readRanges": [
+        [
+          1,
+          21
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "archiveSha256": "5f64d9f3456274999fd26615fdb0980164de99ed8677ec5ac8e5704e360adebe",
+        "archiveMember": "verification/04B-04C-PARENT-CHECK.md",
+        "zipEntryTimestamp": [
+          2026,
+          11,
+          9,
+          16,
+          58,
+          8
+        ],
+        "zipTimestampMeaning": "Packaging metadata; timezone unspecified; not asserted as original authorship time."
+      },
+      "destination": "archives/OGZ-EXECUTOR-EVIDENCE-2026-11-09/verification/04B-04C-PARENT-CHECK.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D031",
+      "source": "ogz-meta/inbox/codex/2026-09-29/next-confidence-controls/RECOMMENDATIONS.md",
+      "sourceDate": "2026-09-29",
+      "dateBasis": "Document dated read-only map",
+      "recordedAuthor": "Individual author not stated; codex is the source lane.",
+      "category": "Implementation proposal",
+      "whyKept": "Preserves RSI2, EMA-retest and PropSafe confidence formula/config ownership recommendations, with no calibration or tuning claim.",
+      "title": "Next existing confidence controls",
+      "sha256": "0c20edba8cb4d807bf28eee7fa713d4db932f5e6c16335f77a0617a7b8fa6cf6",
+      "bytes": 8343,
+      "lines": 61,
+      "readRanges": [
+        [
+          1,
+          61
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "filesystemMtimeUtc": "2026-09-29T13:16:40.783142+00:00"
+      },
+      "destination": "documents/ogz-meta/inbox/codex/2026-09-29/next-confidence-controls/RECOMMENDATIONS.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D032",
+      "source": "ogz-meta/inbox/codex/2026-09-29/next-tsm-confidence-scope/PROPOSAL.md",
+      "sourceDate": "2026-09-29",
+      "dateBasis": "Document dated read-only recommendation",
+      "recordedAuthor": "Individual author not stated; codex is the source lane.",
+      "category": "Implementation proposal",
+      "whyKept": "Preserves the bounded TSM confidence-controls proposal and distinction between confidence, entry eligibility and open-trade exits.",
+      "title": "Next bounded Stop1 lane: TimeSeriesMomentum confidence controls",
+      "sha256": "db7d7f135cef32d3aba9bcba15ea046c3d92c168c92f39c0b71986ee1f553acf",
+      "bytes": 6525,
+      "lines": 46,
+      "readRanges": [
+        [
+          1,
+          46
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "filesystemMtimeUtc": "2026-09-29T13:09:59.026823+00:00"
+      },
+      "destination": "documents/ogz-meta/inbox/codex/2026-09-29/next-tsm-confidence-scope/PROPOSAL.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D033",
+      "source": "ogz-meta/inbox/codex/2026-10-06/donchian-tsm-exit-ownership-map.md",
+      "sourceDate": "2026-10-06 (source path)",
+      "dateBasis": "Date from source directory; text pins committed 3e5411a50e086551ccb2577cd889c6e479398a80.",
+      "recordedAuthor": "Individual author not stated; codex is the source lane.",
+      "category": "Historical source map / implementation proposal",
+      "whyKept": "Preserves strategy versus contract ownership for ATR/channel exits and the proposed migration, without claiming it was implemented.",
+      "title": "Donchian / TSM exit-ownership map",
+      "sha256": "fdf965cb0301f341c70ff6976ba18fb95083007777c5e568746ef7f941ce921b",
+      "bytes": 5049,
+      "lines": 30,
+      "readRanges": [
+        [
+          1,
+          30
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "filesystemMtimeUtc": "2026-10-06T15:52:38.443285+00:00"
+      },
+      "destination": "documents/ogz-meta/inbox/codex/2026-10-06/donchian-tsm-exit-ownership-map.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D034",
+      "source": "ogz-meta/inbox/codex/2026-10-12/exit-research/MANIFEST.md",
+      "sourceDate": "2026-10-12",
+      "dateBasis": "Document date",
+      "recordedAuthor": "Individual author not stated.",
+      "category": "Original provenance manifest",
+      "whyKept": "Preserves the original request, source boundary and non-canonical/non-implementation status of the exit proposal.",
+      "title": "Exit research sources",
+      "sha256": "e45dab90f91458d302242f67a313589a8f6b58413fba4c65eb5c69b547db1145",
+      "bytes": 633,
+      "lines": 3,
+      "readRanges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "filesystemMtimeUtc": "2026-10-12T18:44:32.163949+00:00"
+      },
+      "destination": "documents/ogz-meta/inbox/codex/2026-10-12/exit-research/MANIFEST.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D035",
+      "source": "ogz-meta/inbox/codex/2026-10-12/exit-research/research.md",
+      "sourceDate": "2026-10-12",
+      "dateBasis": "Document preparation date",
+      "recordedAuthor": "Individual author not stated; prepared for Trey in codex lane.",
+      "category": "Original research proposal / unapproved numerical candidates",
+      "whyKept": "Retains the actual exit/stop/target/break-even/trailing literature research and proposed strategy-specific experiments, explicitly unapproved and untested for profitability.",
+      "title": "Exit methods and numerical candidates for OGZPrime",
+      "sha256": "67211b7e656539a7f6df36268e3b25515b897db451429926a7bb4db49ca45d5a",
+      "bytes": 22314,
+      "lines": 110,
+      "readRanges": [
+        [
+          1,
+          60
+        ],
+        [
+          61,
+          110
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "filesystemMtimeUtc": "2026-10-12T18:46:24.722316+00:00"
+      },
+      "destination": "documents/ogz-meta/inbox/codex/2026-10-12/exit-research/research.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D036",
+      "source": "ogz-meta/inbox/codex/2026-10-12/exit-research/review.txt",
+      "sourceDate": "2026-10-12",
+      "dateBasis": "Review receipt date",
+      "recordedAuthor": "Review seats exit_primary_numbers and exit_strategy_map, recorded as gpt-5.6-terra; receipt writer not stated.",
+      "category": "Historical review / correction receipt",
+      "whyKept": "Preserves the two recorded draft corrections and the distinction between literature arithmetic review and profitable behavior verification.",
+      "title": "2026-10-12 \u2014 documentation-only independent reviews",
+      "sha256": "c752d3cd06e6f32472339dbc47b6edd49fdfd41a3e45d7168a11ce220e500091",
+      "bytes": 1036,
+      "lines": 7,
+      "readRanges": [
+        [
+          1,
+          7
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "filesystemMtimeUtc": "2026-10-12T18:47:27.819584+00:00"
+      },
+      "destination": "documents/ogz-meta/inbox/codex/2026-10-12/exit-research/review.txt",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D037",
+      "source": "ogz-meta/inbox/codex/2026-11-30/walk-research/CONFIDENCE.md",
+      "sourceDate": "2026-11-30",
+      "dateBasis": "Document and parent packet date",
+      "recordedAuthor": "Parent synthesis; packet records newly dispatched Astra/max researchers, not an individually named author.",
+      "category": "Research / unapproved decision-contract proposal",
+      "whyKept": "Retains confidence, confluence, HTF and upside semantics, calibration limits and proposed evidence requirements.",
+      "title": "Confidence and selection: repair the producing strategies",
+      "sha256": "bcadb1db0a558e26ac41108b19dd4fb584167a713677fe1e26467e3b5dcc35f1",
+      "bytes": 11955,
+      "lines": 83,
+      "readRanges": [
+        [
+          1,
+          83
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "filesystemMtimeUtc": "2026-11-30T16:12:02.675091+00:00"
+      },
+      "destination": "documents/ogz-meta/inbox/codex/2026-11-30/walk-research/CONFIDENCE.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D038",
+      "source": "ogz-meta/inbox/codex/2026-11-30/walk-research/ML-TRAI-AND-VALIDATION.md",
+      "sourceDate": "2026-11-30",
+      "dateBasis": "Document research date",
+      "recordedAuthor": "Individual author not stated; parent packet describes source checking and synthesis.",
+      "category": "Research / proposed validation plan",
+      "whyKept": "Follows the confidence report companion on HTF timing, outcome labels, unseen evaluation and confidence evidence. Broader ML/TRAI portions remain verbatim context.",
+      "title": "ML, TRAI and validation: research for the remaining walk",
+      "sha256": "1dd4f57e269aada949f289e62dfca45650bf631731ecd06eafcf8fabf4a5dcb2",
+      "bytes": 13516,
+      "lines": 67,
+      "readRanges": [
+        [
+          1,
+          67
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "filesystemMtimeUtc": "2026-11-30T16:15:27.543529+00:00"
+      },
+      "destination": "documents/ogz-meta/inbox/codex/2026-11-30/walk-research/ML-TRAI-AND-VALIDATION.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D039",
+      "source": "ogz-meta/inbox/codex/2026-11-30/walk-research/OUTCOMES.md",
+      "sourceDate": "2026-11-30",
+      "dateBasis": "Document date",
+      "recordedAuthor": "Existing independent reviewer, exact continuation model/effort unverified; parent checked and synthesized.",
+      "category": "Historical source research / proposed accounting repairs",
+      "whyKept": "Preserves the companion exit-leg versus completed-trade outcome research and its limits; no prior synthetic observations were rerun.",
+      "title": "Completed outcomes, attribution and learning",
+      "sha256": "790a1366fcf73f7c839ea400e49aaf83e89458ed7beed5dd327a311bceaec74e",
+      "bytes": 13122,
+      "lines": 90,
+      "readRanges": [
+        [
+          1,
+          90
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "filesystemMtimeUtc": "2026-11-30T16:16:33.016988+00:00"
+      },
+      "destination": "documents/ogz-meta/inbox/codex/2026-11-30/walk-research/OUTCOMES.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D040",
+      "source": "ogz-meta/inbox/codex/2026-11-30/walk-research/README.md",
+      "sourceDate": "2026-11-30",
+      "dateBasis": "Document date",
+      "recordedAuthor": "Parent writer, not individually named; describes delegated researchers.",
+      "category": "Original packet index / proposed dependency plan",
+      "whyKept": "Preserves source baseline, research boundaries and the links connecting confidence to complete outcomes and validation.",
+      "title": "Research plan for the remaining bot walk",
+      "sha256": "7b1bfa9c9fa72ae8fb6fb4f0f582e37c7302b6b8f6948c5d68bdba88bb9a4489",
+      "bytes": 9352,
+      "lines": 58,
+      "readRanges": [
+        [
+          1,
+          58
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "filesystemMtimeUtc": "2026-11-30T16:16:33.018988+00:00"
+      },
+      "destination": "documents/ogz-meta/inbox/codex/2026-11-30/walk-research/README.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D041",
+      "source": "ogz-meta/inbox/fable/2026-07-16/session-doctrine/FABIO-ENTRIES-SPEC.md",
+      "sourceDate": "Extracted 2026-07-13; source lane 2026-07-16",
+      "dateBasis": "Document source line",
+      "recordedAuthor": "Attributes research to Fabio (Deep Charts) via Trey archive; extractor not named.",
+      "category": "Extracted research/design proposal",
+      "whyKept": "Preserves entry-zone, orderflow confirmation, structural stop and target ideas, expressly banked as design intent rather than a build order.",
+      "title": "FABIO-ENTRIES-SPEC \u2014 delta-print entry zones (source doc 1 of 5)",
+      "sha256": "8bace47503aa360d9ff4bc57ad7382d6f3b30e565edbb48c050697ea8cf14956",
+      "bytes": 3212,
+      "lines": 51,
+      "readRanges": [
+        [
+          1,
+          51
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "filesystemMtimeUtc": "2026-08-20T01:30:29.246627+00:00"
+      },
+      "destination": "documents/ogz-meta/inbox/fable/2026-07-16/session-doctrine/FABIO-ENTRIES-SPEC.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D042",
+      "source": "ogz-meta/inbox/fable/2026-07-16/session-doctrine/ORDERFLOW-CONFIRMATION-SPEC.md",
+      "sourceDate": "Extracted 2026-07-13; source lane 2026-07-16",
+      "dateBasis": "Document source line",
+      "recordedAuthor": "Attributes method to an unnamed funded-trader interview via Trey archive; extractor not named.",
+      "category": "Extracted research/design proposal",
+      "whyKept": "Follows the cited Fabio companion on HTF location, entry confirmation and stop/target mechanics. The source claim about improved win rate is not validated by this collection.",
+      "title": "ORDERFLOW-CONFIRMATION-SPEC \u2014 canonical rules from source",
+      "sha256": "61920df39fd9d40606b6970643771306cb454e58d55d8f7d155404eb2d0789bc",
+      "bytes": 4029,
+      "lines": 68,
+      "readRanges": [
+        [
+          1,
+          68
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "filesystemMtimeUtc": "2026-08-20T01:30:29.246699+00:00"
+      },
+      "destination": "documents/ogz-meta/inbox/fable/2026-07-16/session-doctrine/ORDERFLOW-CONFIRMATION-SPEC.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D043",
+      "source": "ogz-meta/inbox/fable/2026-07-16/session-doctrine/TREY-PARTIAL-EXIT-INTENT-SPEC.md",
+      "sourceDate": "Dictated 2026-07-13; source lane 2026-07-16",
+      "dateBasis": "Document title/source attribution; recorder not named.",
+      "recordedAuthor": "Attributes intent to Trey; formatted recorder not explicitly named, source lane fable.",
+      "category": "Recorded user intent with agent mapping and open upgrade choice",
+      "whyKept": "Preserves the cited fee-aware 50% partial and structure-modulated remainder design. It is a formatted record, not a newly recovered original chat transcript or a new policy ruling.",
+      "title": "TREY-PARTIAL-EXIT-INTENT-SPEC \u2014 the original design, dictated 2026-07-13",
+      "sha256": "e7c7a3aef6020dc4401030856f83843124ce4820ac59057b6851adfe2b3e4fc0",
+      "bytes": 4011,
+      "lines": 69,
+      "readRanges": [
+        [
+          1,
+          69
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "filesystemMtimeUtc": "2026-08-20T01:30:29.247699+00:00"
+      },
+      "destination": "documents/ogz-meta/inbox/fable/2026-07-16/session-doctrine/TREY-PARTIAL-EXIT-INTENT-SPEC.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    },
+    {
+      "id": "D044",
+      "source": "ogz-meta/ledger/entryexit.md",
+      "sourceDate": "Undated",
+      "dateBasis": "No reliable authored date in text; filesystem mtime is recorded separately, not treated as authorship.",
+      "recordedAuthor": "Mixed unlabeled dialogue; user passages and assistant passages are not uniformly attributed.",
+      "category": "Mixed historical transcript / unverified claims",
+      "whyKept": "Retains early entry/exit intent and corrections with the surrounding speculative assistant claims instead of silently extracting them as policy.",
+      "title": "You're right to call that out. I was describing \"THE exit pipeline\" as if there's one and I actually don't know that for sure. I've been bullshitting.",
+      "sha256": "665c4a6547350048ca5aa853c5b35f8b05a4a378ad6a6b8e3b0db1ed0280a562",
+      "bytes": 49007,
+      "lines": 339,
+      "readRanges": [
+        [
+          1,
+          80
+        ],
+        [
+          40,
+          44
+        ],
+        [
+          81,
+          160
+        ],
+        [
+          161,
+          240
+        ],
+        [
+          241,
+          300
+        ],
+        [
+          301,
+          339
+        ]
+      ],
+      "completeTextRead": true,
+      "sourceMetadata": {
+        "filesystemMtimeUtc": "2026-08-20T01:30:29.308699+00:00"
+      },
+      "destination": "documents/ogz-meta/ledger/entryexit.md",
+      "sourceAliases": [],
+      "claimsStatus": "Preserved historical claims only; no new code/runtime/performance verification."
+    }
+  ],
+  "readButExcluded": [
+    {
+      "source": "ogz-meta/inbox/astra/11-CANDLE-FOLLOWUP-HANDOFF.md",
+      "reason": "Read completely; Mercury seat/context delivery follow-up, not entry/exit research."
+    },
+    {
+      "source": "ogz-meta/inbox/astra/OGZ-HANDOFF-2026-09-02-FABLE-WALK.md",
+      "reason": "Read completely; broad historical walk bootstrap rather than the selected research chain."
+    },
+    {
+      "source": "ogz-meta/inbox/astra/OGZ-EXECUTOR-EVIDENCE-2026-11-09.zip::evidence/EXECUTOR-UPDATE-2026-11-09.md",
+      "reason": "Read completely, then excluded: attributed operational summary containing historical paper-activity counts, position symbols and process IDs. No underlying state, journals, credentials or process environment was opened; original remains untouched."
+    }
+  ]
+}

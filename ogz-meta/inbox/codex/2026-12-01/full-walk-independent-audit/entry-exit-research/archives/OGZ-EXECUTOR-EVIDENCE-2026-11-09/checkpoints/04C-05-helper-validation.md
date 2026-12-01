@@ -1,0 +1,13 @@
+# 04C-05 — final helper and wrapper validation (immutable)
+
+Static read-only source, inherited dirty HEAD fcb1667b04dc148e31ebf53c0d2cea214988cfb5. Additional reads: core/CandleHelper.js:1–104 complete; core/IndicatorCalculator.js:230–379 (ATR, Wilder ATR incidental, ATR percent, highest/lowest/Donchian); core/StrategyOrchestrator.js:1785–1839. No runtime/source execution or repository writes.
+
+CandleHelper gives long field names priority over short; timestamp > time > t, no milliseconds conversion (29–64). Volume absent becomes zero. LiquiditySweep and ORB pass timestamp directly to Date expecting milliseconds. SMS converts seconds-or-ms for dates but timeframe detection divides raw timestamp differences by 60000, so unit handling differs within that module. NoWick uses short keys directly rather than helper.
+
+Correction/qualification to 04C-02 timestamp wording: orchestrator sets t from etime first, but spreads original candle including timestamp/time; integration candleBarTimestamp calls CandleHelper.t first. If original timestamp/time exists it wins over new t, so effective identity is NOT necessarily etime despite wrapper assignment. No normalization from numeric seconds to ms in integration timestamp identity; numeric identity alone controls replacement/counting.
+
+Donchian supporting math resolved: highest/lowest scan last period of prior-only history and throw on nonfinite high/low; insufficient history returns null. ATR is simple mean of last period true ranges, not Wilder smoothing, with zero for insufficient history (IndicatorCalculator241–267,326–378). Other IndicatorCalculator functions not required by this producer remain unreviewed.
+
+Liquidity wrapper personally confirmed per-symbol/timeframe factory receives TIMEFRAME_MS[extras.timeframe]; consume occurs before direction/min-confidence, optional fib boost afterward, and only overrideLevels plus full signalData survives wrapper (1785–1839). No explicit limitPrice/orderTypeHint extraction for this strategy: producer entryType labels stay nested signalData. ORB wrapper does extract these fields. No executor scheduling behavior inferred.
+
+All six primary producers and their direct signal-math dependencies are now read. Remaining gaps are configuration/provider resolution and numeric source values, generic scoped-module helper already parent-reviewed (not duplicated), SessionRouter reset callers, downstream order hint handling/exit contract enforcement, optional OGZTPO getVotes/event consumers outside assigned wrapper, and upstream candle delivery/closure guarantees. No private state was inspected. 04A registry/selector and executor all-existing-symbol guard remain inherited supporting findings, not newly audited code.

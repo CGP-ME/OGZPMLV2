@@ -1,0 +1,19 @@
+# 03A early checkpoint — exit ownership / precedence
+
+Scope: static reads of working source /opt/ogzprime/OGZPMLV2, parent-provided HEAD fcb1667b04dc148e31ebf53c0d2cea214988cfb5 plus dirty source; no independent runtime verification, imports, tests, config/private-state access or project writes. Read WORKER-RULES, RECOVERED-FINDINGS, doctrine 1–77 and rulings 1–43. Their hedged-coexistence versus one-position conflict remains unresolved; no policy change inferred.
+
+Read coverage so far: core/ExitContractManager.js 1–730; core/PolicyBuilder.js 1–574; core/dto/FrozenExitPolicy.js 1–70; core/dto/ExitContractOwnership.js 1–17. StrategyOrchestrator search was truncated and is a locator ONLY, not coverage.
+
+## Confirmed ownership and path
+- ECM getDefaultContract 267–318 selects exact strategy, then name-family or default; 110–225 merges timeframe contract then runtime strategy and timeframe overrides and normalizes. Donchian must retain structural/channel/TP-off/maxHold-off; TSM TP/maxHold off, otherwise throws (197–212).
+- Explicit ownership assertion only proves `useStructuralExits` is present and boolean (DTO 3–12); it does not prove executor ownership or structural logic is actually selected.
+- PolicyBuilder buildForTrade 524–567 snapshots normalized contract, entry MTF context, profit management and fees. Percent-form SL is negative, trailing/TP percent-form; partial fractions are 0..1; hold minutes. Tier targets are adjusted at build time by volatility, market condition and confidence (421–508), not current exit confidence.
+- FrozenExitPolicy clones recursively, hashes canonical payload excluding builtAtMs and contract.validatedAt, then deep-freezes (43–64). This proves DTO construction only; entryPlan transport/storage is parent-confirmed, not re-read here.
+- ECM `checkExitConditions` 329–430 requires valid long/short and finite currentTime; missing direction produces a named non-exit refusal, invalid time throws. It installs a default contract on legacy trade if absent (353–359), so not all per-trade state is immutable.
+- Actual precedence: StopLossChecker → MaxHoldChecker → first triggered strategy invalidation → channel trail → existing managed profit stop → ProfitExitPlanner → only if no exit, update trailing/break-even stop. Profit planner snapshot skip returns before updates. Planner exit intent transports exitFraction and exitIntent without filling anything (398–429).
+- Invalidation 440–574: Donchian entry-channel reentry, TSM lookback sign flip, entry-relative EMA reversal, regime change, RSI threshold, SR level, MTF alignment. Missing required evidence mostly falls through. `pattern_negated` is explicitly a no-op. `sweep_invalidated` checks direction `buy` although the outer evaluator accepts only long/short, so that branch cannot trigger for accepted canonical directions in this method (551–558).
+- Channel trail 576–618 excludes latest history element, uses preceding bars' max highs (short)/min lows (long); missing history/price declines only that check.
+- Before any fill, `updateMaxProfit` 628–674 mutates MFE/MAE, high/low watermark, and initializes currentStop/initialStop from contract percent if absent. Existing managed stop check 676–705 needs trailingActive or breakevenActive; trailing reason wins when both true. No fill/accounting conclusions yet.
+
+## Remaining exact boundaries
+Read ECM 731–1111, ProfitExitPlanner, core/exit checker bodies, DynamicTrailingStop and BreakEvenManager wiring; locate StrategyOrchestrator contract creation body and TradingLoop both exit paths/result applications. Do not infer behavior from manager header claiming immutable contract or comment claiming all mutations wait for confirmed facts: observed market-state mutations occur before execution. Executor fill/accounting/learning deliberately left for another owner. Recovered historical exit/direction-filter leads still unverified pending TradingLoop source.
