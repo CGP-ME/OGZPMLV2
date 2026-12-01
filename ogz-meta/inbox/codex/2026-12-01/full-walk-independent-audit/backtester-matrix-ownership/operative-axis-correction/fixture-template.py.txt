@@ -1,0 +1,68 @@
+from pathlib import Path
+import base64, copy, hashlib, json, math, os, subprocess
+
+assert Path('/run/ogz-helper-isolation.json').is_file(), 'mandatory isolation missing'
+VERSION=__VERSION__
+BLOBS=__BLOBS__
+for name,encoded in BLOBS.items():
+    p=Path(name);p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(base64.b64decode(encoded))
+root=Path.cwd(); evidence=root/'matrix-review-artifacts';evidence.mkdir()
+restored=[{'path':n,'sha256':hashlib.sha256(Path(n).read_bytes()).hexdigest()} for n in BLOBS]
+(evidence/'restored-source.json').write_text(json.dumps(restored,indent=2))
+settings=json.loads(Path('config/settings.json').read_text())
+internals=json.loads(Path('config/internals.json').read_text())
+settings['trai']['enabled']=False
+# Synthetic offline fixture setting only; retain production launch/profile and risk settings.
+Path('config/settings.json').write_text(json.dumps(settings,indent=2)+'\n')
+keys=['ALPACA_API_KEY','ALPACA_API_SECRET','KRAKEN_API_KEY','KRAKEN_API_SECRET','WEBSOCKET_AUTH_TOKEN',settings['trai']['llm']['apiKeyEnv']]
+Path('.env').write_text('\n'.join(k+'=synthetic-offline-unusable' for k in keys)+'\n')
+rows=[]
+for i in range(500):
+    o=100+0.06*i+0.6*math.sin(2*math.pi*i/8)
+    c=100+0.06*(i+1)+0.6*math.sin(2*math.pi*(i+1)/8)
+    h=max(o,c)+(0.14 if c>=o else 0)
+    l=min(o,c)-(0 if c>=o else 0.14)
+    rows.append(dict(timestamp=1736173800000+i*900000,open=o,high=h,low=l,close=c,volume=100000,symbol='TSLA',timeframe='15m',complete=True))
+data=root/'fixtures'/'tsla-15m-matrix-synthetic.json';data.parent.mkdir(exist_ok=True);data.write_text(json.dumps(rows))
+(evidence/'synthetic-candles.json').write_text(json.dumps(rows))
+basegrid={'stopLoss':None,'tierPresets':None,'confidence':[0.25], 'globalParams':{'orchestrator.mtfConfluenceService.minReadyTimeframes':[2]}}
+cases=[]
+for label,mode,rr in [('canonical-tap-rr1','tap',1),('canonical-rejection-rr2','rejection',2)]:
+    grid=copy.deepcopy(basegrid)
+    grid['strategyParams']={'NoWickImbalance':{'strategies.NoWickImbalance.entryMode':[mode],'exitContracts.NoWickImbalance.targetRR':[rr]}}
+    cases.append((label,'NoWickImbalance','conf',grid))
+grid=copy.deepcopy(basegrid)
+grid['strategyParams']={'NoWickImbalance':{'strategies.NoWickImbalance.entryMode':['tap'],'exitContracts.NoWickImbalance.stopLossPercent':[-0.5,-0.8]}}
+cases.append(('structural-percent-stop','NoWickImbalance','conf',grid))
+for label,strategy,phase,params,extra in [
+    ('other-owned-exit','NoWickImbalance','conf',{'exitContracts.NoWickImbalance.takeProfitPercent':[2]},{}),
+    ('foreign-target','RSI','conf',{'exitContracts.NoWickImbalance.targetRR':[2]},{}),
+    ('target-lookalike','NoWickImbalance','conf',{'exitContracts.NoWickImbalance.targetRR.extra':[2]},{}),
+    ('duplicate-stop','RSI','quick',{'exitContracts.RSI.stopLossPercent':[-0.8]},{'stopLoss':[0.5]}),
+    ('duplicate-tier','RSI','quick',{'exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier1':[0.009]},{'tierPresets':[{'t1':0.005,'t2':0.01,'t3':0.015,'label':'synthetic'}]}),
+    ('duplicate-global','NoWickImbalance','conf',{'strategies.NoWickImbalance.confluenceBoost.weight':[0.1]},{'globalParams':{'strategies.NoWickImbalance.confluenceBoost.weight':[0.2]}}),
+]:
+    g=copy.deepcopy(basegrid);g['strategyParams']={strategy:params};g.update(extra);cases.append((label,strategy,phase,g))
+
+results=[]
+for label,strategy,phase,grid in cases:
+    casedir=evidence/label;casedir.mkdir()
+    fixtureconfig=copy.deepcopy(internals);fixtureconfig['tooling']['matrixSweep']['grid'][phase]=grid
+    Path('config/internals.json').write_text(json.dumps(fixtureconfig,indent=2)+'\n')
+    (casedir/'fixture-grid.json').write_text(json.dumps(grid,indent=2))
+    command=['node','tools/matrix-sweep.js','--data',str(data),'--solo='+strategy,'--phase='+phase,'--fee-profile=ttp_real','--output-dir='+str(casedir/'output')]
+    (casedir/'command.json').write_text(json.dumps(command))
+    with (casedir/'stdout').open('w') as stdout,(casedir/'stderr').open('w') as stderr:
+        try:
+            proc=subprocess.run(command,stdout=stdout,stderr=stderr,timeout=180)
+            result={'case':label,'exitCode':proc.returncode}
+        except subprocess.TimeoutExpired:
+            result={'case':label,'timeoutSeconds':180}
+    (casedir/'result.json').write_text(json.dumps(result));results.append(result)
+    print('CASE_RESULT '+json.dumps(result),flush=True)
+
+(evidence/'fixture-settings-delta.json').write_text(json.dumps({'trai.enabled':False,'credentials':'synthetic-offline-unusable','sourceEdits':'none','internalGrid':'per-case fixture-grid.json'}))
+(evidence/'results.json').write_text(json.dumps(results,indent=2))
+for p in sorted(evidence.rglob('*')):
+    if not p.is_file():continue
+    raw=p.read_bytes();print('SYNTHETIC_ARTIFACT '+json.dumps({'path':str(p.relative_to(evidence)),'sha256':hashlib.sha256(raw).hexdigest(),'base64':base64.b64encode(raw).decode()}),flush=True)

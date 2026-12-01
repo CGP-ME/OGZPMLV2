@@ -1,0 +1,804 @@
+[
+  {
+    "run": "canonical-no-wick-base",
+    "matrixExit": 1,
+    "artifactCount": 0,
+    "failureFirstLine": "Fatal error: Error: Matrix strategy param override must stay under strategies.NoWickImbalance., got exitContracts.NoWickImbalance.targetRR",
+    "reports": [],
+    "consumer": null
+  },
+  {
+    "run": "canonical-no-wick-candidate",
+    "matrixExit": 0,
+    "artifactCount": 9,
+    "failureFirstLine": null,
+    "reports": [
+      {
+        "path": "runs/canonical-no-wick-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-ownership/corrected-independent-review/fixtures/native-output/runs/1796122734988-10-matrix-1796122733239-me6n-c7370314-39cc-4df4-ae1c-e58c7017d72a/report-TSLA.json",
+        "summary": {
+          "totalTrades": 0,
+          "message": "No trades recorded",
+          "initialBalance": 10000,
+          "finalBalance": 10000,
+          "totalReturn": 0,
+          "totalPnL": 0,
+          "duration": "0.2s",
+          "candlesProcessed": 24,
+          "errors": 0,
+          "executionErrors": 0,
+          "windowEndErrors": 0,
+          "executionComplete": true
+        },
+        "tradeCount": 0,
+        "windowEndPositions": []
+      },
+      {
+        "path": "runs/canonical-no-wick-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-ownership/corrected-independent-review/fixtures/native-output/runs/1796122734937-17-matrix-1796122733373-l7vc-152808b9-c38b-4a70-a164-889bd1a1af05/report-TSLA.json",
+        "summary": {
+          "totalTrades": 0,
+          "message": "No trades recorded",
+          "initialBalance": 10000,
+          "finalBalance": 10000,
+          "totalReturn": 0,
+          "totalPnL": 0,
+          "duration": "0.2s",
+          "candlesProcessed": 24,
+          "errors": 0,
+          "executionErrors": 0,
+          "windowEndErrors": 0,
+          "executionComplete": true
+        },
+        "tradeCount": 0,
+        "windowEndPositions": []
+      }
+    ],
+    "consumer": {
+      "exitCode": 0,
+      "records": [
+        {
+          "requestedRR": 1.5,
+          "actualRR": 1.5,
+          "entryMode": "rejection",
+          "bullish": {
+            "direction": "buy",
+            "stopLoss": 98.9,
+            "takeProfit": 101.64999999999999,
+            "targetRR": 1.5,
+            "structuralLevel": 99,
+            "stopBuffer": 0.1,
+            "risk": 1.0999999999999943
+          },
+          "bearish": {
+            "direction": "sell",
+            "stopLoss": 101.1,
+            "takeProfit": 98.35000000000001,
+            "targetRR": 1.5,
+            "structuralLevel": 101,
+            "stopBuffer": 0.1,
+            "risk": 1.0999999999999943
+          },
+          "descriptor": {
+            "schemaVersion": 1,
+            "launchProfile": "backtest-all",
+            "identity": {
+              "broker": "alpaca",
+              "assetClass": "stocks",
+              "tradingPair": "TSLA",
+              "candleTimeframe": "15m",
+              "symbols": [
+                "TSLA"
+              ]
+            },
+            "data": {
+              "candleFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-ownership/corrected-independent-review/fixtures/alpaca-tsla-15m-matrix-review.json"
+            },
+            "report": {
+              "tag": "matrix-independent-consumer-0",
+              "outputDir": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-ownership/corrected-independent-review/fixtures/consumer-output-0"
+            },
+            "state": {
+              "stateFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-ownership/corrected-independent-review/fixtures/consumer-state-0.json",
+              "dataDir": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-ownership/corrected-independent-review/fixtures/consumer-data-0",
+              "freshStart": true
+            },
+            "services": {
+              "dashboard": false,
+              "notifications": false,
+              "sentry": false,
+              "webhookOrders": false
+            },
+            "tuningProfile": "current-eval",
+            "feeProfile": "ttp_real",
+            "overrides": {
+              "strategies.soloFilter": [
+                "NoWickImbalance"
+              ],
+              "confidence.minTradeConfidence": 0.6,
+              "strategies.NoWickImbalance.entryMode": "rejection",
+              "exitContracts.NoWickImbalance.targetRR": 1.5,
+              "orchestrator.mtfConfluenceService.minReadyTimeframes": 2
+            }
+          }
+        },
+        {
+          "requestedRR": 2,
+          "actualRR": 2,
+          "entryMode": "rejection",
+          "bullish": {
+            "direction": "buy",
+            "stopLoss": 98.9,
+            "takeProfit": 102.19999999999999,
+            "targetRR": 2,
+            "structuralLevel": 99,
+            "stopBuffer": 0.1,
+            "risk": 1.0999999999999943
+          },
+          "bearish": {
+            "direction": "sell",
+            "stopLoss": 101.1,
+            "takeProfit": 97.80000000000001,
+            "targetRR": 2,
+            "structuralLevel": 101,
+            "stopBuffer": 0.1,
+            "risk": 1.0999999999999943
+          },
+          "descriptor": {
+            "schemaVersion": 1,
+            "launchProfile": "backtest-all",
+            "identity": {
+              "broker": "alpaca",
+              "assetClass": "stocks",
+              "tradingPair": "TSLA",
+              "candleTimeframe": "15m",
+              "symbols": [
+                "TSLA"
+              ]
+            },
+            "data": {
+              "candleFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-ownership/corrected-independent-review/fixtures/alpaca-tsla-15m-matrix-review.json"
+            },
+            "report": {
+              "tag": "matrix-independent-consumer-1",
+              "outputDir": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-ownership/corrected-independent-review/fixtures/consumer-output-1"
+            },
+            "state": {
+              "stateFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-ownership/corrected-independent-review/fixtures/consumer-state-1.json",
+              "dataDir": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-ownership/corrected-independent-review/fixtures/consumer-data-1",
+              "freshStart": true
+            },
+            "services": {
+              "dashboard": false,
+              "notifications": false,
+              "sentry": false,
+              "webhookOrders": false
+            },
+            "tuningProfile": "current-eval",
+            "feeProfile": "ttp_real",
+            "overrides": {
+              "strategies.soloFilter": [
+                "NoWickImbalance"
+              ],
+              "confidence.minTradeConfidence": 0.6,
+              "strategies.NoWickImbalance.entryMode": "rejection",
+              "exitContracts.NoWickImbalance.targetRR": 2,
+              "orchestrator.mtfConfluenceService.minReadyTimeframes": 2
+            }
+          }
+        }
+      ],
+      "stderr": ""
+    },
+    "matrixReport": "runs/canonical-no-wick-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-ownership/corrected-independent-review/fixtures/native-output/matrix-tsla-matrix-review-NoWickImbalance-conf-2026-12-01-1796122735397.json",
+    "matrixCounts": {
+      "totalConfigs": 2,
+      "parsedConfigs": 2,
+      "erroredConfigs": 0
+    },
+    "results": [
+      {
+        "name": "NoWi_lockedsl1.5_def_entryModerejection_targetRR1.5_minReadyTimeframes2_c60",
+        "strategy": "NoWickImbalance",
+        "exitCode": 0,
+        "workerErrors": 0,
+        "requestedConfig": {
+          "name": "NoWi_lockedsl1.5_def_entryModerejection_targetRR1.5_minReadyTimeframes2_c60",
+          "strategy": "NoWickImbalance",
+          "timeframe": "15m",
+          "strategyParams": {
+            "strategies.NoWickImbalance.entryMode": "rejection",
+            "exitContracts.NoWickImbalance.targetRR": 1.5
+          },
+          "globalParams": {
+            "orchestrator.mtfConfluenceService.minReadyTimeframes": 2
+          },
+          "lockedSL": 1.5,
+          "sl": 1.5,
+          "tiers": null,
+          "conf": 0.6,
+          "overrides": {
+            "strategies.soloFilter": [
+              "NoWickImbalance"
+            ],
+            "confidence.minTradeConfidence": 0.6,
+            "strategies.NoWickImbalance.entryMode": "rejection",
+            "exitContracts.NoWickImbalance.targetRR": 1.5,
+            "orchestrator.mtfConfluenceService.minReadyTimeframes": 2
+          }
+        },
+        "requestedOverrides": {
+          "strategies.soloFilter": [
+            "NoWickImbalance"
+          ],
+          "confidence.minTradeConfidence": 0.6,
+          "strategies.NoWickImbalance.entryMode": "rejection",
+          "exitContracts.NoWickImbalance.targetRR": 1.5,
+          "orchestrator.mtfConfluenceService.minReadyTimeframes": 2
+        },
+        "actualOverrides": {
+          "strategies.soloFilter": [
+            "NoWickImbalance"
+          ],
+          "confidence.minTradeConfidence": 0.6,
+          "strategies.NoWickImbalance.entryMode": "rejection",
+          "exitContracts.NoWickImbalance.targetRR": 1.5,
+          "orchestrator.mtfConfluenceService.minReadyTimeframes": 2
+        },
+        "validation": {
+          "errors": [],
+          "warnings": [
+            "tier fee threshold cannot be statically validated for FEE_MODEL=per_share_minimum; runtime fee checks require order quantity/notional"
+          ]
+        },
+        "resolvedMinConfidence": 0.6,
+        "resolvedSoloFilter": [
+          "NoWickImbalance"
+        ],
+        "resolvedSelectedExitContract": {
+          "profitManagement": {
+            "beScaleOut": {
+              "enabled": false,
+              "triggerType": "one_to_one_r",
+              "fixedPercentTrigger": 0.5,
+              "scaleOutFraction": 0.5
+            },
+            "breakEvenStop": {
+              "enabled": false,
+              "triggerPercent": 0.2
+            },
+            "tieredExit": {
+              "enabled": false,
+              "tier1ExitFraction": 0.3,
+              "tier2ExitFraction": 0.3,
+              "tier3ExitFraction": 0.2,
+              "enableMarketAdaptation": true,
+              "trendingTargetMultiplier": 1.3,
+              "rangingTargetMultiplier": 0.8,
+              "highConfidenceThreshold": 0.8,
+              "highConfidenceMultiplier": 1.2,
+              "lowConfidenceThreshold": 0.6,
+              "lowConfidenceMultiplier": 0.8,
+              "profitTiers": {
+                "tier1": 0.007,
+                "tier2": 0.01,
+                "tier3": 0.015,
+                "final": 0.025
+              }
+            },
+            "trail": {
+              "enabled": true,
+              "minActivationPercent": 0.5,
+              "atrMultiplier": 2,
+              "trendWidenMultiplier": 1,
+              "structureTightenMultiplier": 1,
+              "structureDistanceThreshold": 1,
+              "profitRatchetThreshold": 3,
+              "profitRatchetRate": 0,
+              "profitRatchetFloor": 0.6,
+              "minTrailPercent": 0,
+              "maxTrailPercent": 100,
+              "feeBufferPercent": 0.65,
+              "roundNumberProximity": 0.5,
+              "roundNumberTighten": 0.7
+            },
+            "volatilityAdjustment": {
+              "enabled": false,
+              "lowThresholdPercent": 0.5,
+              "highThresholdPercent": 2,
+              "lookbackPeriods": 20,
+              "lowTargetMultiplier": 0.8,
+              "highTargetMultiplier": 1.4
+            },
+            "contractVolatilityAdjustment": {
+              "threshold": 5,
+              "stopMultiplier": 1.15,
+              "targetMultiplier": 1.2
+            }
+          }
+        },
+        "reportPath": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-ownership/corrected-independent-review/fixtures/native-output/runs/1796122734988-10-matrix-1796122733239-me6n-c7370314-39cc-4df4-ae1c-e58c7017d72a/report-TSLA.json"
+      },
+      {
+        "name": "NoWi_lockedsl1.5_def_entryModerejection_targetRR2_minReadyTimeframes2_c60",
+        "strategy": "NoWickImbalance",
+        "exitCode": 0,
+        "workerErrors": 0,
+        "requestedConfig": {
+          "name": "NoWi_lockedsl1.5_def_entryModerejection_targetRR2_minReadyTimeframes2_c60",
+          "strategy": "NoWickImbalance",
+          "timeframe": "15m",
+          "strategyParams": {
+            "strategies.NoWickImbalance.entryMode": "rejection",
+            "exitContracts.NoWickImbalance.targetRR": 2
+          },
+          "globalParams": {
+            "orchestrator.mtfConfluenceService.minReadyTimeframes": 2
+          },
+          "lockedSL": 1.5,
+          "sl": 1.5,
+          "tiers": null,
+          "conf": 0.6,
+          "overrides": {
+            "strategies.soloFilter": [
+              "NoWickImbalance"
+            ],
+            "confidence.minTradeConfidence": 0.6,
+            "strategies.NoWickImbalance.entryMode": "rejection",
+            "exitContracts.NoWickImbalance.targetRR": 2,
+            "orchestrator.mtfConfluenceService.minReadyTimeframes": 2
+          }
+        },
+        "requestedOverrides": {
+          "strategies.soloFilter": [
+            "NoWickImbalance"
+          ],
+          "confidence.minTradeConfidence": 0.6,
+          "strategies.NoWickImbalance.entryMode": "rejection",
+          "exitContracts.NoWickImbalance.targetRR": 2,
+          "orchestrator.mtfConfluenceService.minReadyTimeframes": 2
+        },
+        "actualOverrides": {
+          "strategies.soloFilter": [
+            "NoWickImbalance"
+          ],
+          "confidence.minTradeConfidence": 0.6,
+          "strategies.NoWickImbalance.entryMode": "rejection",
+          "exitContracts.NoWickImbalance.targetRR": 2,
+          "orchestrator.mtfConfluenceService.minReadyTimeframes": 2
+        },
+        "validation": {
+          "errors": [],
+          "warnings": [
+            "tier fee threshold cannot be statically validated for FEE_MODEL=per_share_minimum; runtime fee checks require order quantity/notional"
+          ]
+        },
+        "resolvedMinConfidence": 0.6,
+        "resolvedSoloFilter": [
+          "NoWickImbalance"
+        ],
+        "resolvedSelectedExitContract": {
+          "profitManagement": {
+            "beScaleOut": {
+              "enabled": false,
+              "triggerType": "one_to_one_r",
+              "fixedPercentTrigger": 0.5,
+              "scaleOutFraction": 0.5
+            },
+            "breakEvenStop": {
+              "enabled": false,
+              "triggerPercent": 0.2
+            },
+            "tieredExit": {
+              "enabled": false,
+              "tier1ExitFraction": 0.3,
+              "tier2ExitFraction": 0.3,
+              "tier3ExitFraction": 0.2,
+              "enableMarketAdaptation": true,
+              "trendingTargetMultiplier": 1.3,
+              "rangingTargetMultiplier": 0.8,
+              "highConfidenceThreshold": 0.8,
+              "highConfidenceMultiplier": 1.2,
+              "lowConfidenceThreshold": 0.6,
+              "lowConfidenceMultiplier": 0.8,
+              "profitTiers": {
+                "tier1": 0.007,
+                "tier2": 0.01,
+                "tier3": 0.015,
+                "final": 0.025
+              }
+            },
+            "trail": {
+              "enabled": true,
+              "minActivationPercent": 0.5,
+              "atrMultiplier": 2,
+              "trendWidenMultiplier": 1,
+              "structureTightenMultiplier": 1,
+              "structureDistanceThreshold": 1,
+              "profitRatchetThreshold": 3,
+              "profitRatchetRate": 0,
+              "profitRatchetFloor": 0.6,
+              "minTrailPercent": 0,
+              "maxTrailPercent": 100,
+              "feeBufferPercent": 0.65,
+              "roundNumberProximity": 0.5,
+              "roundNumberTighten": 0.7
+            },
+            "volatilityAdjustment": {
+              "enabled": false,
+              "lowThresholdPercent": 0.5,
+              "highThresholdPercent": 2,
+              "lookbackPeriods": 20,
+              "lowTargetMultiplier": 0.8,
+              "highTargetMultiplier": 1.4
+            },
+            "contractVolatilityAdjustment": {
+              "threshold": 5,
+              "stopMultiplier": 1.15,
+              "targetMultiplier": 1.2
+            }
+          }
+        },
+        "reportPath": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-ownership/corrected-independent-review/fixtures/native-output/runs/1796122734937-17-matrix-1796122733373-l7vc-152808b9-c38b-4a70-a164-889bd1a1af05/report-TSLA.json"
+      }
+    ]
+  },
+  {
+    "run": "cross-owner-candidate",
+    "matrixExit": 1,
+    "artifactCount": 0,
+    "failureFirstLine": "Fatal error: Error: Matrix strategy param override must stay under strategies.NoWickImbalance. or equal exitContracts.NoWickImbalance.targetRR, got exitContracts.OpeningRangeBreakout.targetRR",
+    "reports": [],
+    "consumer": null
+  },
+  {
+    "run": "duplicate-stop-candidate",
+    "matrixExit": 1,
+    "artifactCount": 0,
+    "failureFirstLine": "Fatal error: Error: Matrix strategy param override must stay under strategies.RSI., got exitContracts.RSI.stopLossPercent",
+    "reports": [],
+    "consumer": null
+  },
+  {
+    "run": "normal-quick-base",
+    "matrixExit": 0,
+    "artifactCount": 7,
+    "failureFirstLine": null,
+    "reports": [
+      {
+        "path": "runs/normal-quick-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-ownership/corrected-independent-review/fixtures/native-output/runs/1796122738862-10-matrix-1796122737038-qhod-dbb9e1f6-fd02-48f8-a62d-8412dc3ac719/report-TSLA.json",
+        "summary": {
+          "totalTrades": 0,
+          "message": "No trades recorded",
+          "initialBalance": 10000,
+          "finalBalance": 10000,
+          "totalReturn": 0,
+          "totalPnL": 0,
+          "duration": "0.2s",
+          "candlesProcessed": 24,
+          "errors": 0,
+          "executionErrors": 0,
+          "windowEndErrors": 0,
+          "executionComplete": true
+        },
+        "tradeCount": 0,
+        "windowEndPositions": []
+      }
+    ],
+    "consumer": null,
+    "matrixReport": "runs/normal-quick-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-ownership/corrected-independent-review/fixtures/native-output/matrix-tsla-matrix-review-RSI-quick-2026-12-01-1796122739120.json",
+    "matrixCounts": {
+      "totalConfigs": 1,
+      "parsedConfigs": 1,
+      "erroredConfigs": 0
+    },
+    "results": [
+      {
+        "name": "RSI_sl0.8_tight_c55",
+        "strategy": "RSI",
+        "exitCode": 0,
+        "workerErrors": 0,
+        "requestedConfig": {
+          "name": "RSI_sl0.8_tight_c55",
+          "strategy": "RSI",
+          "timeframe": "15m",
+          "strategyParams": null,
+          "globalParams": null,
+          "lockedSL": 0.8,
+          "sl": 0.8,
+          "tiers": {
+            "t1": 0.005,
+            "t2": 0.01,
+            "t3": 0.015,
+            "label": "tight"
+          },
+          "conf": 0.55,
+          "overrides": {
+            "strategies.soloFilter": [
+              "RSI"
+            ],
+            "confidence.minTradeConfidence": 0.55,
+            "exitContracts.RSI.stopLossPercent": -0.8,
+            "exitContracts.RSI.profitManagement.tieredExit.enabled": true,
+            "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier1": 0.005,
+            "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier2": 0.01,
+            "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier3": 0.015
+          }
+        },
+        "requestedOverrides": {
+          "strategies.soloFilter": [
+            "RSI"
+          ],
+          "confidence.minTradeConfidence": 0.55,
+          "exitContracts.RSI.stopLossPercent": -0.8,
+          "exitContracts.RSI.profitManagement.tieredExit.enabled": true,
+          "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier1": 0.005,
+          "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier2": 0.01,
+          "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier3": 0.015
+        },
+        "actualOverrides": {
+          "strategies.soloFilter": [
+            "RSI"
+          ],
+          "confidence.minTradeConfidence": 0.55,
+          "exitContracts.RSI.stopLossPercent": -0.8,
+          "exitContracts.RSI.profitManagement.tieredExit.enabled": true,
+          "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier1": 0.005,
+          "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier2": 0.01,
+          "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier3": 0.015
+        },
+        "validation": {
+          "errors": [],
+          "warnings": [
+            "tier fee threshold cannot be statically validated for FEE_MODEL=per_share_minimum; runtime fee checks require order quantity/notional"
+          ]
+        },
+        "resolvedMinConfidence": 0.55,
+        "resolvedSoloFilter": [
+          "RSI"
+        ],
+        "resolvedSelectedExitContract": {
+          "profitManagement": {
+            "beScaleOut": {
+              "enabled": false,
+              "triggerType": "one_to_one_r",
+              "fixedPercentTrigger": 0.5,
+              "scaleOutFraction": 0.5
+            },
+            "breakEvenStop": {
+              "enabled": false,
+              "triggerPercent": 0.2
+            },
+            "tieredExit": {
+              "enabled": true,
+              "tier1ExitFraction": 0.3,
+              "tier2ExitFraction": 0.3,
+              "tier3ExitFraction": 0.2,
+              "enableMarketAdaptation": true,
+              "trendingTargetMultiplier": 1.3,
+              "rangingTargetMultiplier": 0.8,
+              "highConfidenceThreshold": 0.8,
+              "highConfidenceMultiplier": 1.2,
+              "lowConfidenceThreshold": 0.6,
+              "lowConfidenceMultiplier": 0.8,
+              "profitTiers": {
+                "tier1": 0.005,
+                "tier2": 0.01,
+                "tier3": 0.015,
+                "final": 0.025
+              }
+            },
+            "trail": {
+              "enabled": true,
+              "minActivationPercent": 0.5,
+              "atrMultiplier": 2,
+              "trendWidenMultiplier": 1,
+              "structureTightenMultiplier": 1,
+              "structureDistanceThreshold": 1,
+              "profitRatchetThreshold": 3,
+              "profitRatchetRate": 0,
+              "profitRatchetFloor": 0.6,
+              "minTrailPercent": 0,
+              "maxTrailPercent": 100,
+              "feeBufferPercent": 0.65,
+              "roundNumberProximity": 0.5,
+              "roundNumberTighten": 0.7
+            },
+            "volatilityAdjustment": {
+              "enabled": false,
+              "lowThresholdPercent": 0.5,
+              "highThresholdPercent": 2,
+              "lookbackPeriods": 20,
+              "lowTargetMultiplier": 0.8,
+              "highTargetMultiplier": 1.4
+            },
+            "contractVolatilityAdjustment": {
+              "threshold": 5,
+              "stopMultiplier": 1.15,
+              "targetMultiplier": 1.2
+            }
+          }
+        },
+        "reportPath": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-ownership/corrected-independent-review/fixtures/native-output/runs/1796122738862-10-matrix-1796122737038-qhod-dbb9e1f6-fd02-48f8-a62d-8412dc3ac719/report-TSLA.json"
+      }
+    ]
+  },
+  {
+    "run": "normal-quick-candidate",
+    "matrixExit": 0,
+    "artifactCount": 7,
+    "failureFirstLine": null,
+    "reports": [
+      {
+        "path": "runs/normal-quick-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-ownership/corrected-independent-review/fixtures/native-output/runs/1796122742195-10-matrix-1796122740028-hc8p-c28923aa-7cbf-46ac-aa06-103340e1a115/report-TSLA.json",
+        "summary": {
+          "totalTrades": 0,
+          "message": "No trades recorded",
+          "initialBalance": 10000,
+          "finalBalance": 10000,
+          "totalReturn": 0,
+          "totalPnL": 0,
+          "duration": "0.3s",
+          "candlesProcessed": 24,
+          "errors": 0,
+          "executionErrors": 0,
+          "windowEndErrors": 0,
+          "executionComplete": true
+        },
+        "tradeCount": 0,
+        "windowEndPositions": []
+      }
+    ],
+    "consumer": null,
+    "matrixReport": "runs/normal-quick-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-ownership/corrected-independent-review/fixtures/native-output/matrix-tsla-matrix-review-RSI-quick-2026-12-01-1796122742524.json",
+    "matrixCounts": {
+      "totalConfigs": 1,
+      "parsedConfigs": 1,
+      "erroredConfigs": 0
+    },
+    "results": [
+      {
+        "name": "RSI_sl0.8_tight_c55",
+        "strategy": "RSI",
+        "exitCode": 0,
+        "workerErrors": 0,
+        "requestedConfig": {
+          "name": "RSI_sl0.8_tight_c55",
+          "strategy": "RSI",
+          "timeframe": "15m",
+          "strategyParams": null,
+          "globalParams": null,
+          "lockedSL": 0.8,
+          "sl": 0.8,
+          "tiers": {
+            "t1": 0.005,
+            "t2": 0.01,
+            "t3": 0.015,
+            "label": "tight"
+          },
+          "conf": 0.55,
+          "overrides": {
+            "strategies.soloFilter": [
+              "RSI"
+            ],
+            "confidence.minTradeConfidence": 0.55,
+            "exitContracts.RSI.stopLossPercent": -0.8,
+            "exitContracts.RSI.profitManagement.tieredExit.enabled": true,
+            "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier1": 0.005,
+            "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier2": 0.01,
+            "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier3": 0.015
+          }
+        },
+        "requestedOverrides": {
+          "strategies.soloFilter": [
+            "RSI"
+          ],
+          "confidence.minTradeConfidence": 0.55,
+          "exitContracts.RSI.stopLossPercent": -0.8,
+          "exitContracts.RSI.profitManagement.tieredExit.enabled": true,
+          "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier1": 0.005,
+          "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier2": 0.01,
+          "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier3": 0.015
+        },
+        "actualOverrides": {
+          "strategies.soloFilter": [
+            "RSI"
+          ],
+          "confidence.minTradeConfidence": 0.55,
+          "exitContracts.RSI.stopLossPercent": -0.8,
+          "exitContracts.RSI.profitManagement.tieredExit.enabled": true,
+          "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier1": 0.005,
+          "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier2": 0.01,
+          "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier3": 0.015
+        },
+        "validation": {
+          "errors": [],
+          "warnings": [
+            "tier fee threshold cannot be statically validated for FEE_MODEL=per_share_minimum; runtime fee checks require order quantity/notional"
+          ]
+        },
+        "resolvedMinConfidence": 0.55,
+        "resolvedSoloFilter": [
+          "RSI"
+        ],
+        "resolvedSelectedExitContract": {
+          "profitManagement": {
+            "beScaleOut": {
+              "enabled": false,
+              "triggerType": "one_to_one_r",
+              "fixedPercentTrigger": 0.5,
+              "scaleOutFraction": 0.5
+            },
+            "breakEvenStop": {
+              "enabled": false,
+              "triggerPercent": 0.2
+            },
+            "tieredExit": {
+              "enabled": true,
+              "tier1ExitFraction": 0.3,
+              "tier2ExitFraction": 0.3,
+              "tier3ExitFraction": 0.2,
+              "enableMarketAdaptation": true,
+              "trendingTargetMultiplier": 1.3,
+              "rangingTargetMultiplier": 0.8,
+              "highConfidenceThreshold": 0.8,
+              "highConfidenceMultiplier": 1.2,
+              "lowConfidenceThreshold": 0.6,
+              "lowConfidenceMultiplier": 0.8,
+              "profitTiers": {
+                "tier1": 0.005,
+                "tier2": 0.01,
+                "tier3": 0.015,
+                "final": 0.025
+              }
+            },
+            "trail": {
+              "enabled": true,
+              "minActivationPercent": 0.5,
+              "atrMultiplier": 2,
+              "trendWidenMultiplier": 1,
+              "structureTightenMultiplier": 1,
+              "structureDistanceThreshold": 1,
+              "profitRatchetThreshold": 3,
+              "profitRatchetRate": 0,
+              "profitRatchetFloor": 0.6,
+              "minTrailPercent": 0,
+              "maxTrailPercent": 100,
+              "feeBufferPercent": 0.65,
+              "roundNumberProximity": 0.5,
+              "roundNumberTighten": 0.7
+            },
+            "volatilityAdjustment": {
+              "enabled": false,
+              "lowThresholdPercent": 0.5,
+              "highThresholdPercent": 2,
+              "lookbackPeriods": 20,
+              "lowTargetMultiplier": 0.8,
+              "highTargetMultiplier": 1.4
+            },
+            "contractVolatilityAdjustment": {
+              "threshold": 5,
+              "stopMultiplier": 1.15,
+              "targetMultiplier": 1.2
+            }
+          }
+        },
+        "reportPath": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-ownership/corrected-independent-review/fixtures/native-output/runs/1796122742195-10-matrix-1796122740028-hc8p-c28923aa-7cbf-46ac-aa06-103340e1a115/report-TSLA.json"
+      }
+    ]
+  },
+  {
+    "run": "unsupported-own-exit-candidate",
+    "matrixExit": 1,
+    "artifactCount": 0,
+    "failureFirstLine": "Fatal error: Error: Matrix strategy param override must stay under strategies.NoWickImbalance. or equal exitContracts.NoWickImbalance.targetRR, got exitContracts.NoWickImbalance.takeProfitPercent",
+    "reports": [],
+    "consumer": null
+  },
+  {
+    "run": "wrong-type-candidate",
+    "matrixExit": 1,
+    "artifactCount": 0,
+    "failureFirstLine": "Fatal error: Error: [ConfigLoader] Backtest descriptor exitContracts.NoWickImbalance.targetRR must be number, matching the canonical leaf",
+    "reports": [],
+    "consumer": null
+  }
+]

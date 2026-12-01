@@ -1,0 +1,482 @@
+{
+  "cases": [
+    {
+      "case": "canonical-rejection-rr2",
+      "entryMode": "rejection",
+      "targetRR": 2,
+      "closeRows": 20,
+      "netPnl": 3.7518294372519847,
+      "processed": 500,
+      "errors": 0,
+      "windowEndPositions": 0,
+      "requested": {
+        "strategies.soloFilter": [
+          "NoWickImbalance"
+        ],
+        "confidence.minTradeConfidence": 0.25,
+        "strategies.NoWickImbalance.entryMode": "rejection",
+        "exitContracts.NoWickImbalance.targetRR": 2,
+        "orchestrator.mtfConfluenceService.minReadyTimeframes": 2
+      },
+      "resolved": {
+        "strategies.soloFilter": [
+          "NoWickImbalance"
+        ],
+        "confidence.minTradeConfidence": 0.25,
+        "strategies.NoWickImbalance.entryMode": "rejection",
+        "exitContracts.NoWickImbalance.targetRR": 2,
+        "orchestrator.mtfConfluenceService.minReadyTimeframes": 2
+      },
+      "beforeReport": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-ownership/final-independent-review/run-candidate-v1/artifacts/configured-owners/output/runs/1796121392824-44-matrix-1796121384170-9di1-76870be2-ea4f-40e7-a041-9d9d915a2081/report-TSLA.json",
+      "afterReport": "run-operative-v1/artifacts/canonical-rejection-rr2/output/runs/1796122049445-28-matrix-1796122041935-76wh-da021470-dc2a-4c79-bd92-7e48afebbaa2/report-TSLA.json"
+    },
+    {
+      "case": "canonical-tap-rr1",
+      "entryMode": "tap",
+      "targetRR": 1,
+      "closeRows": 39,
+      "netPnl": 12.216258659358772,
+      "processed": 500,
+      "errors": 0,
+      "windowEndPositions": 0,
+      "requested": {
+        "strategies.soloFilter": [
+          "NoWickImbalance"
+        ],
+        "confidence.minTradeConfidence": 0.25,
+        "strategies.NoWickImbalance.entryMode": "tap",
+        "exitContracts.NoWickImbalance.targetRR": 1,
+        "orchestrator.mtfConfluenceService.minReadyTimeframes": 2
+      },
+      "resolved": {
+        "strategies.soloFilter": [
+          "NoWickImbalance"
+        ],
+        "confidence.minTradeConfidence": 0.25,
+        "strategies.NoWickImbalance.entryMode": "tap",
+        "exitContracts.NoWickImbalance.targetRR": 1,
+        "orchestrator.mtfConfluenceService.minReadyTimeframes": 2
+      },
+      "beforeReport": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-ownership/final-independent-review/run-candidate-v1/artifacts/configured-owners/output/runs/1796121393927-10-matrix-1796121383591-g8gp-5fce3d75-f911-4c81-a19e-7e9a4019d127/report-TSLA.json",
+      "afterReport": "run-operative-v1/artifacts/canonical-tap-rr1/output/runs/1796122041194-10-matrix-1796122033398-3v5i-b829d76f-686d-4409-826c-3dbfe4088cac/report-TSLA.json"
+    },
+    {
+      "case": "duplicate-global",
+      "exitCode": 1,
+      "firstError": "Fatal error: Error: Matrix global param override duplicates strategies.NoWickImbalance.confluenceBoost.weight"
+    },
+    {
+      "case": "duplicate-stop",
+      "exitCode": 1,
+      "firstError": "Fatal error: Error: Matrix strategy param override must stay under strategies.RSI., got exitContracts.RSI.stopLossPercent"
+    },
+    {
+      "case": "duplicate-tier",
+      "exitCode": 1,
+      "firstError": "Fatal error: Error: Matrix strategy param override must stay under strategies.RSI., got exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier1"
+    },
+    {
+      "case": "foreign-target",
+      "exitCode": 1,
+      "firstError": "Fatal error: Error: Matrix strategy param override must stay under strategies.RSI., got exitContracts.NoWickImbalance.targetRR"
+    },
+    {
+      "case": "other-owned-exit",
+      "exitCode": 1,
+      "firstError": "Fatal error: Error: Matrix strategy param override must stay under strategies.NoWickImbalance. or equal exitContracts.NoWickImbalance.targetRR, got exitContracts.NoWickImbalance.takeProfitPercent"
+    },
+    {
+      "case": "structural-percent-stop",
+      "exitCode": 1,
+      "firstError": "Fatal error: Error: Matrix strategy param override must stay under strategies.NoWickImbalance. or equal exitContracts.NoWickImbalance.targetRR, got exitContracts.NoWickImbalance.stopLossPercent"
+    },
+    {
+      "case": "target-lookalike",
+      "exitCode": 1,
+      "firstError": "Fatal error: Error: Matrix strategy param override must stay under strategies.NoWickImbalance. or equal exitContracts.NoWickImbalance.targetRR, got exitContracts.NoWickImbalance.targetRR.extra"
+    }
+  ],
+  "checks": [
+    {
+      "name": "canonical-rejection-rr2:expected-exit",
+      "ok": true
+    },
+    {
+      "name": "canonical-rejection-rr2:requested-resolved",
+      "ok": true
+    },
+    {
+      "name": "canonical-rejection-rr2:all-frozen-RR",
+      "ok": true
+    },
+    {
+      "name": "canonical-rejection-rr2:all-entry-mode",
+      "ok": true
+    },
+    {
+      "name": "canonical-rejection-rr2:500-no-errors",
+      "ok": true
+    },
+    {
+      "name": "canonical-rejection-rr2:natural-closes",
+      "ok": true
+    },
+    {
+      "name": "canonical-rejection-rr2:ten-stable-fields-identical",
+      "ok": true
+    },
+    {
+      "name": "canonical-rejection-rr2:no-terminal-position",
+      "ok": true
+    },
+    {
+      "name": "canonical-tap-rr1:expected-exit",
+      "ok": true
+    },
+    {
+      "name": "canonical-tap-rr1:requested-resolved",
+      "ok": true
+    },
+    {
+      "name": "canonical-tap-rr1:all-frozen-RR",
+      "ok": true
+    },
+    {
+      "name": "canonical-tap-rr1:all-entry-mode",
+      "ok": true
+    },
+    {
+      "name": "canonical-tap-rr1:500-no-errors",
+      "ok": true
+    },
+    {
+      "name": "canonical-tap-rr1:natural-closes",
+      "ok": true
+    },
+    {
+      "name": "canonical-tap-rr1:ten-stable-fields-identical",
+      "ok": true
+    },
+    {
+      "name": "canonical-tap-rr1:no-terminal-position",
+      "ok": true
+    },
+    {
+      "name": "duplicate-global:expected-exit",
+      "ok": true
+    },
+    {
+      "name": "duplicate-global:no-worker-report",
+      "ok": true
+    },
+    {
+      "name": "duplicate-stop:expected-exit",
+      "ok": true
+    },
+    {
+      "name": "duplicate-stop:no-worker-report",
+      "ok": true
+    },
+    {
+      "name": "duplicate-tier:expected-exit",
+      "ok": true
+    },
+    {
+      "name": "duplicate-tier:no-worker-report",
+      "ok": true
+    },
+    {
+      "name": "foreign-target:expected-exit",
+      "ok": true
+    },
+    {
+      "name": "foreign-target:no-worker-report",
+      "ok": true
+    },
+    {
+      "name": "other-owned-exit:expected-exit",
+      "ok": true
+    },
+    {
+      "name": "other-owned-exit:no-worker-report",
+      "ok": true
+    },
+    {
+      "name": "structural-percent-stop:expected-exit",
+      "ok": true
+    },
+    {
+      "name": "structural-percent-stop:no-worker-report",
+      "ok": true
+    },
+    {
+      "name": "target-lookalike:expected-exit",
+      "ok": true
+    },
+    {
+      "name": "target-lookalike:no-worker-report",
+      "ok": true
+    },
+    {
+      "name": "artifact:canonical-rejection-rr2/command.json",
+      "ok": true
+    },
+    {
+      "name": "artifact:canonical-rejection-rr2/fixture-grid.json",
+      "ok": true
+    },
+    {
+      "name": "artifact:canonical-rejection-rr2/output/ledger/autopsy_2026-12-01.jsonl",
+      "ok": true
+    },
+    {
+      "name": "artifact:canonical-rejection-rr2/output/ledger/decisions_2026-12-01.jsonl",
+      "ok": true
+    },
+    {
+      "name": "artifact:canonical-rejection-rr2/output/matrix-tsla-matrix-synthetic-NoWickImbalance-conf-2026-12-01-1796122049751.csv",
+      "ok": true
+    },
+    {
+      "name": "artifact:canonical-rejection-rr2/output/matrix-tsla-matrix-synthetic-NoWickImbalance-conf-2026-12-01-1796122049751.json",
+      "ok": true
+    },
+    {
+      "name": "artifact:canonical-rejection-rr2/output/runs/1796122049445-28-matrix-1796122041935-76wh-da021470-dc2a-4c79-bd92-7e48afebbaa2/report-TSLA.json",
+      "ok": true
+    },
+    {
+      "name": "artifact:canonical-rejection-rr2/output/runs/1796122049445-28-matrix-1796122041935-76wh-da021470-dc2a-4c79-bd92-7e48afebbaa2/trades.csv",
+      "ok": true
+    },
+    {
+      "name": "artifact:canonical-rejection-rr2/result.json",
+      "ok": true
+    },
+    {
+      "name": "artifact:canonical-rejection-rr2/stderr",
+      "ok": true
+    },
+    {
+      "name": "artifact:canonical-rejection-rr2/stdout",
+      "ok": true
+    },
+    {
+      "name": "artifact:canonical-tap-rr1/command.json",
+      "ok": true
+    },
+    {
+      "name": "artifact:canonical-tap-rr1/fixture-grid.json",
+      "ok": true
+    },
+    {
+      "name": "artifact:canonical-tap-rr1/output/ledger/autopsy_2026-12-01.jsonl",
+      "ok": true
+    },
+    {
+      "name": "artifact:canonical-tap-rr1/output/ledger/decisions_2026-12-01.jsonl",
+      "ok": true
+    },
+    {
+      "name": "artifact:canonical-tap-rr1/output/matrix-tsla-matrix-synthetic-NoWickImbalance-conf-2026-12-01-1796122041473.csv",
+      "ok": true
+    },
+    {
+      "name": "artifact:canonical-tap-rr1/output/matrix-tsla-matrix-synthetic-NoWickImbalance-conf-2026-12-01-1796122041473.json",
+      "ok": true
+    },
+    {
+      "name": "artifact:canonical-tap-rr1/output/runs/1796122041194-10-matrix-1796122033398-3v5i-b829d76f-686d-4409-826c-3dbfe4088cac/report-TSLA.json",
+      "ok": true
+    },
+    {
+      "name": "artifact:canonical-tap-rr1/output/runs/1796122041194-10-matrix-1796122033398-3v5i-b829d76f-686d-4409-826c-3dbfe4088cac/trades.csv",
+      "ok": true
+    },
+    {
+      "name": "artifact:canonical-tap-rr1/result.json",
+      "ok": true
+    },
+    {
+      "name": "artifact:canonical-tap-rr1/stderr",
+      "ok": true
+    },
+    {
+      "name": "artifact:canonical-tap-rr1/stdout",
+      "ok": true
+    },
+    {
+      "name": "artifact:duplicate-global/command.json",
+      "ok": true
+    },
+    {
+      "name": "artifact:duplicate-global/fixture-grid.json",
+      "ok": true
+    },
+    {
+      "name": "artifact:duplicate-global/result.json",
+      "ok": true
+    },
+    {
+      "name": "artifact:duplicate-global/stderr",
+      "ok": true
+    },
+    {
+      "name": "artifact:duplicate-global/stdout",
+      "ok": true
+    },
+    {
+      "name": "artifact:duplicate-stop/command.json",
+      "ok": true
+    },
+    {
+      "name": "artifact:duplicate-stop/fixture-grid.json",
+      "ok": true
+    },
+    {
+      "name": "artifact:duplicate-stop/result.json",
+      "ok": true
+    },
+    {
+      "name": "artifact:duplicate-stop/stderr",
+      "ok": true
+    },
+    {
+      "name": "artifact:duplicate-stop/stdout",
+      "ok": true
+    },
+    {
+      "name": "artifact:duplicate-tier/command.json",
+      "ok": true
+    },
+    {
+      "name": "artifact:duplicate-tier/fixture-grid.json",
+      "ok": true
+    },
+    {
+      "name": "artifact:duplicate-tier/result.json",
+      "ok": true
+    },
+    {
+      "name": "artifact:duplicate-tier/stderr",
+      "ok": true
+    },
+    {
+      "name": "artifact:duplicate-tier/stdout",
+      "ok": true
+    },
+    {
+      "name": "artifact:fixture-settings-delta.json",
+      "ok": true
+    },
+    {
+      "name": "artifact:foreign-target/command.json",
+      "ok": true
+    },
+    {
+      "name": "artifact:foreign-target/fixture-grid.json",
+      "ok": true
+    },
+    {
+      "name": "artifact:foreign-target/result.json",
+      "ok": true
+    },
+    {
+      "name": "artifact:foreign-target/stderr",
+      "ok": true
+    },
+    {
+      "name": "artifact:foreign-target/stdout",
+      "ok": true
+    },
+    {
+      "name": "artifact:other-owned-exit/command.json",
+      "ok": true
+    },
+    {
+      "name": "artifact:other-owned-exit/fixture-grid.json",
+      "ok": true
+    },
+    {
+      "name": "artifact:other-owned-exit/result.json",
+      "ok": true
+    },
+    {
+      "name": "artifact:other-owned-exit/stderr",
+      "ok": true
+    },
+    {
+      "name": "artifact:other-owned-exit/stdout",
+      "ok": true
+    },
+    {
+      "name": "artifact:restored-source.json",
+      "ok": true
+    },
+    {
+      "name": "artifact:results.json",
+      "ok": true
+    },
+    {
+      "name": "artifact:structural-percent-stop/command.json",
+      "ok": true
+    },
+    {
+      "name": "artifact:structural-percent-stop/fixture-grid.json",
+      "ok": true
+    },
+    {
+      "name": "artifact:structural-percent-stop/result.json",
+      "ok": true
+    },
+    {
+      "name": "artifact:structural-percent-stop/stderr",
+      "ok": true
+    },
+    {
+      "name": "artifact:structural-percent-stop/stdout",
+      "ok": true
+    },
+    {
+      "name": "artifact:synthetic-candles.json",
+      "ok": true
+    },
+    {
+      "name": "artifact:target-lookalike/command.json",
+      "ok": true
+    },
+    {
+      "name": "artifact:target-lookalike/fixture-grid.json",
+      "ok": true
+    },
+    {
+      "name": "artifact:target-lookalike/result.json",
+      "ok": true
+    },
+    {
+      "name": "artifact:target-lookalike/stderr",
+      "ok": true
+    },
+    {
+      "name": "artifact:target-lookalike/stdout",
+      "ok": true
+    },
+    {
+      "name": "exact-restored-source",
+      "ok": true
+    },
+    {
+      "name": "prior-176-artifacts-immutable",
+      "ok": true
+    },
+    {
+      "name": "input-source-equals-prior-reviewed-source",
+      "ok": true
+    }
+  ],
+  "passed": 94,
+  "total": 94,
+  "failures": [],
+  "priorSealVerified": 176,
+  "executedLimit": "Two after-correction native workers; 500 synthetic TSLA 15m rows each; 59 natural long close rows total. Other four canonical combinations reuse frozen pre-correction evidence plus exact unchanged source for their worker/consumer path."
+}

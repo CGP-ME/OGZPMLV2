@@ -1,0 +1,97 @@
+{
+  "preparedUtc": "2026-12-01T11:09:53.125900+00:00",
+  "base": "627831b783d43ef3a18fd031760f04e4f04667af",
+  "reviewedCandidate": "59c78c2befdb66c86d46858f2ae25fd926302e49",
+  "sourceFiles": [
+    "tools/matrix-sweep.js"
+  ],
+  "activation": "not performed",
+  "publishedSupportingFiles": [
+    {
+      "path": "DELIVERY-SOURCE-PRESERVATION.json",
+      "bytes": 2333,
+      "sha256": "c00dc30c584ee230b0e33b0f295316ea1d702a6b1551d47be9c76171fb4222fd"
+    },
+    {
+      "path": "final-candidate/SOURCE.json",
+      "bytes": 455,
+      "sha256": "a45af541c83bb1086f5cb677d80d6582cfb28f7269fe9dbe5cb7cd0ca00828f3"
+    },
+    {
+      "path": "operative-axis-correction/RECEIPT.md",
+      "bytes": 6320,
+      "sha256": "69f85f6c2ee893c6d0b48c8244610f7d2a0cd530e8c0f5e505ca2f1013e23a54"
+    },
+    {
+      "path": "operative-axis-correction/MANIFEST.md",
+      "bytes": 1027,
+      "sha256": "5cfdd678fd8021c558b2b530fc272c6e83bb2bfebeaa1b98efa40b956153e242"
+    },
+    {
+      "path": "operative-axis-correction/SOURCE.json",
+      "bytes": 634,
+      "sha256": "eccaacff974b269de565fb943d800fe8dc00d06e01d3516e1978ebc410d43a39"
+    },
+    {
+      "path": "operative-axis-correction/FREEZE.json",
+      "bytes": 16316,
+      "sha256": "b872a651a47e38e2b6b5506d04218ed03a94db2cf9914406eee576916c0e9ece"
+    },
+    {
+      "path": "operative-axis-correction/BEHAVIOR-RECEIPT.json",
+      "bytes": 13590,
+      "sha256": "62721be42305260b3b0f509da11dd9ae89a6702bf157cb6c8d5a99cd8cd54ff8"
+    },
+    {
+      "path": "operative-axis-correction/RESTORE-MANIFEST.json",
+      "bytes": 4773,
+      "sha256": "3214be5077cfb2357f89d5876069beff9de5ddd9552fd843303d42772687f0e3"
+    },
+    {
+      "path": "operative-axis-correction/fixture-template.py.txt",
+      "bytes": 4940,
+      "sha256": "9cd8c6c7dbad4c4e592830bd50af0693b9b620b063cd0eb27e7e76887df0723a"
+    },
+    {
+      "path": "operative-axis-correction/execute_probe.py",
+      "bytes": 1495,
+      "sha256": "0b8496a08be6e217a0eae582f5bb65dc6777d9be2875bf67a36d4f226477444f"
+    },
+    {
+      "path": "corrected-independent-review/REVIEW.md",
+      "bytes": 8598,
+      "sha256": "402901cfedf74e674eaab4aa894e4916a59cbe4bcf4ab49c9f6c45fe79af94d0"
+    },
+    {
+      "path": "corrected-independent-review/MANIFEST.md",
+      "bytes": 1310,
+      "sha256": "f119a185c10f4678716cec65521e0e0df85a16264700337c9528d608173af120"
+    },
+    {
+      "path": "corrected-independent-review/FREEZE.json",
+      "bytes": 20396,
+      "sha256": "84cf7773465098ce116b477e846c2027b50c22aa3f47703da8fb1dbce5780239"
+    },
+    {
+      "path": "corrected-independent-review/SOURCE-MANIFEST.json",
+      "bytes": 6402,
+      "sha256": "031465cfbe1f7d5bb44d70e568bc1542f377b742e427ae34dd8f755d30e50412"
+    },
+    {
+      "path": "corrected-independent-review/RESULTS.json",
+      "bytes": 31094,
+      "sha256": "89cc1394a13dd51efa5859c25734d90b07f17e2fe38b151992464d3c3c499e20"
+    },
+    {
+      "path": "corrected-independent-review/PROOF-CHECK.json",
+      "bytes": 11688,
+      "sha256": "95aa59cb4f99dcac07b346f504fa3ef5c399fa30a222a898d0424bf553eef0e0"
+    },
+    {
+      "path": "corrected-independent-review/SOURCE-DRIFT.json",
+      "bytes": 5955,
+      "sha256": "e34c7f7a233df7cedb975df6c77b25e8ca8881bb9a0a69de5e8ac5410ad16263"
+    }
+  ],
+  "localOnly": "Full synthetic payloads, copied source and native raw artifacts remain local under the published source manifests/freezes."
+}

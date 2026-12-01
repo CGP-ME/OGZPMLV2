@@ -331,7 +331,7 @@ function isAllowedGlobalParamOverride(configPath, strategyName) {
   return path.startsWith(boostPrefix);
 }
 
-function buildBacktestOverrides(strategyName, stopLoss, confidence, strategyParamOverrides, globalParamOverrides) {
+function buildBacktestOverrides(strategyName, stopLoss, confidence, strategyParamOverrides, globalParamOverrides, tiers) {
   const numericConfidence = Number(confidence);
   if (!Number.isFinite(numericConfidence) || numericConfidence < 0 || numericConfidence > 1) {
     throw new Error('Matrix confidence must be a finite 0-1 value, got ' + confidence);
@@ -341,11 +341,30 @@ function buildBacktestOverrides(strategyName, stopLoss, confidence, strategyPara
     'confidence.minTradeConfidence': numericConfidence,
   };
 
+  // Establish generated leaves before validating additional parameter owners.
+  if (stopLoss != null) {
+    const numericStop = Number(stopLoss);
+    if (!Number.isFinite(numericStop) || numericStop <= 0) {
+      throw new Error('Matrix stopLoss must be a positive finite percentage, got ' + stopLoss);
+    }
+    overrides[`exitContracts.${strategyName}.stopLossPercent`] = -Math.abs(numericStop);
+  }
+
+  if (tiers) {
+    const tierPath = `exitContracts.${strategyName}.profitManagement.tieredExit`;
+    overrides[`${tierPath}.enabled`] = true;
+    overrides[`${tierPath}.profitTiers.tier1`] = tiers.t1;
+    overrides[`${tierPath}.profitTiers.tier2`] = tiers.t2;
+    overrides[`${tierPath}.profitTiers.tier3`] = tiers.t3;
+  }
+
   if (strategyParamOverrides) {
-    const allowedPrefix = 'strategies.' + strategyName + '.';
+    const entryPrefix = 'strategies.' + strategyName + '.';
+    // The canonical NoWick grid tunes the structural target consumed by its module.
+    const exitLeaf = strategyName === 'NoWickImbalance' ? 'exitContracts.NoWickImbalance.targetRR' : null;
     for (const [configPath, value] of Object.entries(strategyParamOverrides)) {
-      if (!String(configPath).startsWith(allowedPrefix)) {
-        throw new Error('Matrix strategy param override must stay under ' + allowedPrefix + ', got ' + configPath);
+      if (!String(configPath).startsWith(entryPrefix) && configPath !== exitLeaf) {
+        throw new Error('Matrix strategy param override must stay under ' + entryPrefix + (exitLeaf ? ' or equal ' + exitLeaf : '') + ', got ' + configPath);
       }
       if (Object.prototype.hasOwnProperty.call(overrides, configPath)) {
         throw new Error('Matrix strategy param override duplicates ' + configPath);
@@ -365,16 +384,6 @@ function buildBacktestOverrides(strategyName, stopLoss, confidence, strategyPara
       overrides[configPath] = value;
     }
   }
-
-  if (stopLoss == null) {
-    return overrides;
-  }
-
-  const numericStop = Number(stopLoss);
-  if (!Number.isFinite(numericStop) || numericStop <= 0) {
-    throw new Error('Matrix stopLoss must be a positive finite percentage, got ' + stopLoss);
-  }
-  overrides[`exitContracts.${strategyName}.stopLossPercent`] = -Math.abs(numericStop);
 
   return overrides;
 }
@@ -494,17 +503,8 @@ function generateMatrix(strategies, grid, phase, candleTimeframe) {
 
               const overrides = {
                 'strategies.soloFilter': [strat],
-                ...buildBacktestOverrides(strat, sl, conf, paramCombo.overrides, globalCombo.overrides),
+                ...buildBacktestOverrides(strat, sl, conf, paramCombo.overrides, globalCombo.overrides, tiers),
               };
-
-              // A tier sweep explicitly enables the selected strategy's optional tiers.
-              if (tiers) {
-                const tierPath = `exitContracts.${strat}.profitManagement.tieredExit`;
-                overrides[`${tierPath}.enabled`] = true;
-                overrides[`${tierPath}.profitTiers.tier1`] = tiers.t1;
-                overrides[`${tierPath}.profitTiers.tier2`] = tiers.t2;
-                overrides[`${tierPath}.profitTiers.tier3`] = tiers.t3;
-              }
 
               configs.push({
                 name,

@@ -1,0 +1,31 @@
+# Narrow operative-axis correction
+
+The matrix override builder now admits the existing selected strategy's entry subtree and, specifically for NoWickImbalance, the exact `exitContracts.NoWickImbalance.targetRR` leaf. It no longer admits arbitrary same-strategy exit leaves. This keeps the canonical NoWick entryMode/targetRR grid working without accepting a percentage-stop dimension that NoWick's structural signal would replace.
+
+The correction starts from proposed tree `70e589a01276fca6e4f6e6827d0ea5159ab9948c`, whose committed base is `1ae7abbb67e530be9ceedfe47da0f8ba7ebe22e6`. Only `tools/matrix-sweep.js` changes. Corrected source SHA-256: `f071b9525c5cfc3a004df614cb8a068a95c18a09974f6bbdbc7875ecd63acd90`; computed Git blob identity: `90707dd629857b98b2f9bf4f40a6ac9ce4f68f59`. This identity was computed without writing a Git object or changing the index. `correction.patch` is the incremental diff against the proposed tree; `final.patch` is the complete diff against the committed base. Both were displayed/read before freezing.
+
+The source justification is the existing canonical grid (`config/internals.json:2471-2481` in the pinned tree), the orchestrator's actual entry/exit configuration providers (`core/StrategyOrchestrator.js:859-867`) and NoWick's consumption of `entryMode` and structural `targetRR` (`modules/NoWickImbalance.js:299-309`, `:525-560`). These unchanged files are pinned in the previously frozen independent review and the new restoration manifest. No NoWick trading rule, configuration schema, worker consumer, learned-bank behavior, fee policy or runtime service changes. No general parameter capability framework was added. The existing ownership-error guard is reused; no new throw site was introduced.
+
+`UNCHANGED-BEHAVIOR-SOURCE.json` verifies byte equality for generated stop/tier construction, strategy/global duplicate guards and the worker-consumer block. Selected-strategy entry prefix support remains unchanged. Explicit own-exit stop and tier requests now reject at the narrowed ownership check, before reaching the duplicate check; the generated dimensions themselves remain supported and are established in the same corrected order.
+
+Actual verification used one mandatory `scripts/test-isolated.py` invocation, with 23 exact restored source/configuration paths and the packet's corrected matrix source, before any application import. Nine actual matrix CLI cases ran: two native positive workers and seven expected pre-worker rejections. Synthetic TSLA 15m data, inert constructor credentials and the existing `trai.enabled=false` setting were used only inside the disposable snapshot. No methods, signals or subprocesses were mocked. Full exposed output, return codes, fixtures and reports are preserved under `run-operative-v1/`.
+
+| Actual corrected-source case | Result |
+|---|---|
+| NoWick `entryMode=tap`, `targetRR=1` | 500 rows processed, zero errors, 39 natural long close rows; every frozen target/stop ratio equals 1 |
+| NoWick `entryMode=rejection`, `targetRR=2` | 500 rows processed, zero errors, 20 natural long close rows; every frozen target/stop ratio equals 2 |
+| Exact custom-stop counterexample `[-0.5,-0.8]` | Ownership rejection before worker spawn; no worker report |
+| Other own-exit leaf `takeProfitPercent` | Ownership rejection before worker spawn |
+| NoWick target requested for RSI | Ownership rejection before worker spawn |
+| `targetRR.extra` lookalike | Ownership rejection before worker spawn |
+| Custom stop colliding with a generated stop | Ownership rejection before worker spawn |
+| Custom tier colliding with a generated tier | Ownership rejection before worker spawn |
+| Strategy/global entry-leaf duplicate | Existing duplicate rejection before worker spawn |
+
+The positive runs had no terminal diagnostic positions. Their requested and resolved descriptor values matched, and all recorded signal reasons reflected their requested entry modes. Ten stable fields in every close row matched the corresponding frozen pre-correction run exactly: entry/exit times, direction, entry/exit prices, stop, target, close reason, P&L and entry quantity. The exact report paths and 94 passing evidence assertions are in `BEHAVIOR-RECEIPT.json`.
+
+The earlier frozen independent review supplies the before evidence: the now-rejected custom-stop grid previously launched two workers and recorded identical 39-trade outcomes despite different requested stop values, and all six canonical entryMode/targetRR combinations reached their real consumers. `FROZEN-EVIDENCE-REFERENCES.json` pins those artifacts. All 176 artifacts in that prior review's seal were checked again and remained unchanged. The two positive after runs exercise both entry modes and two distinct target ratios; the other four canonical combinations were not rerun. Their earlier evidence is reused because the new guard allows the same exact targetRR path regardless of value and no downstream implementation changed. This is a bounded verification claim, not a new six-worker after campaign.
+
+Limits: executed trades were long only, on one synthetic symbol/timeframe, with TRAI disabled to prevent provider initialization. No claim is made about live execution, strategy profitability, every strategy-entry leaf or all possible exit dimensions. The earlier generated-RSI regression had zero natural RSI trades and remains transport-only evidence. Successful worker stdout is captured internally by the production matrix launcher but not separately persisted; complete exposed CLI output and persisted worker journals/reports are retained. No failed attempt was discarded; all seven negative cases are intentional rejection evidence.
+
+This is author-side work following the frozen independent review, not a second independent verdict. A different seat must review the corrected source. All host writes stayed inside this assigned packet; source restoration and fixture writes occurred only inside the mandatory disposable snapshot. No host application/configuration/index/runtime edits, providers, PM2, commits or pushes. `START-CUSTODY.json` and `END-CUSTODY.json` record the unchanged host source/index/governing identities. Previous packets remain immutable; the earlier thread-wide `git write-tree` disclosure is not retracted by this phase's read-only Git operations.

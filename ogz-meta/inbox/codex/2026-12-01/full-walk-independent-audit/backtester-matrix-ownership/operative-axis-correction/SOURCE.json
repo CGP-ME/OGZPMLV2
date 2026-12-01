@@ -1,0 +1,12 @@
+{
+  "baseCommit": "1ae7abbb67e530be9ceedfe47da0f8ba7ebe22e6",
+  "inputCandidateTree": "70e589a01276fca6e4f6e6827d0ea5159ab9948c",
+  "path": "tools/matrix-sweep.js",
+  "correctedSource": "source/corrected/tools/matrix-sweep.js",
+  "correctedSha256": "f071b9525c5cfc3a004df614cb8a068a95c18a09974f6bbdbc7875ecd63acd90",
+  "computedGitBlob": "90707dd629857b98b2f9bf4f40a6ac9ce4f68f59",
+  "incrementalDiff": "correction.patch",
+  "completeDiffAgainstBase": "final.patch",
+  "diffSha256": "4b49b058a6da6ee6e6c7eeddf7681fd4924134c9316ab7c0d7fb16e926493016",
+  "noTreeWritten": "Parent will create pinned candidate for independent review."
+}

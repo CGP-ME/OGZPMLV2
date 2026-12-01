@@ -1,0 +1,140 @@
+[
+  {
+    "path": "config/internals.json",
+    "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+    "bytes": 104109,
+    "source": "70e589a01276fca6e4f6e6827d0ea5159ab9948c"
+  },
+  {
+    "path": "config/settings.json",
+    "sha256": "41d46c6d9f9f098022464c091520dfbfdac9f8312fda51178eaadd7ba565f484",
+    "bytes": 137022,
+    "source": "70e589a01276fca6e4f6e6827d0ea5159ab9948c"
+  },
+  {
+    "path": "core/BacktestRunner.js",
+    "sha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e",
+    "bytes": 27598,
+    "source": "70e589a01276fca6e4f6e6827d0ea5159ab9948c"
+  },
+  {
+    "path": "core/ExitContractManager.js",
+    "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+    "bytes": 47331,
+    "source": "70e589a01276fca6e4f6e6827d0ea5159ab9948c"
+  },
+  {
+    "path": "core/OrderExecutor.js",
+    "sha256": "f6bae8e02cde1e0a68cea5385c99ecdff9fef5fefd202206f63a0753cbc03804",
+    "bytes": 263702,
+    "source": "70e589a01276fca6e4f6e6827d0ea5159ab9948c"
+  },
+  {
+    "path": "core/StateManager.js",
+    "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+    "bytes": 208949,
+    "source": "70e589a01276fca6e4f6e6827d0ea5159ab9948c"
+  },
+  {
+    "path": "core/StrategyOrchestrator.js",
+    "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+    "bytes": 136508,
+    "source": "70e589a01276fca6e4f6e6827d0ea5159ab9948c"
+  },
+  {
+    "path": "core/TradingLoop.js",
+    "sha256": "058976900c1ce09257fd6eb994b327226bd12d74aca00c62688cc4b858231927",
+    "bytes": 101042,
+    "source": "70e589a01276fca6e4f6e6827d0ea5159ab9948c"
+  },
+  {
+    "path": "core/dto/DecisionLedgerSchema.js",
+    "sha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+    "bytes": 7860,
+    "source": "70e589a01276fca6e4f6e6827d0ea5159ab9948c"
+  },
+  {
+    "path": "foundation/ConfigLoader.js",
+    "sha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+    "bytes": 267638,
+    "source": "70e589a01276fca6e4f6e6827d0ea5159ab9948c"
+  },
+  {
+    "path": "modules/DonchianBreakout.js",
+    "sha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+    "bytes": 6627,
+    "source": "70e589a01276fca6e4f6e6827d0ea5159ab9948c"
+  },
+  {
+    "path": "modules/EMATrendRetest.js",
+    "sha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+    "bytes": 12569,
+    "source": "70e589a01276fca6e4f6e6827d0ea5159ab9948c"
+  },
+  {
+    "path": "modules/NoWickImbalance.js",
+    "sha256": "d838e1f44cae20a3e98a175bc08c5e95f6b2fa1787e01baa5927c2471bcd341e",
+    "bytes": 24126,
+    "source": "70e589a01276fca6e4f6e6827d0ea5159ab9948c"
+  },
+  {
+    "path": "modules/PropSafeEMAPullback.js",
+    "sha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+    "bytes": 13948,
+    "source": "70e589a01276fca6e4f6e6827d0ea5159ab9948c"
+  },
+  {
+    "path": "modules/RSI2MeanReversion.js",
+    "sha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+    "bytes": 6912,
+    "source": "70e589a01276fca6e4f6e6827d0ea5159ab9948c"
+  },
+  {
+    "path": "modules/TimeSeriesMomentum.js",
+    "sha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+    "bytes": 7525,
+    "source": "70e589a01276fca6e4f6e6827d0ea5159ab9948c"
+  },
+  {
+    "path": "ogzprime-ssl-server.js",
+    "sha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+    "bytes": 97137,
+    "source": "70e589a01276fca6e4f6e6827d0ea5159ab9948c"
+  },
+  {
+    "path": "run-empire-v2.js",
+    "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+    "bytes": 190935,
+    "source": "70e589a01276fca6e4f6e6827d0ea5159ab9948c"
+  },
+  {
+    "path": "tools/backtest-worker-env.js",
+    "sha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+    "bytes": 9580,
+    "source": "70e589a01276fca6e4f6e6827d0ea5159ab9948c"
+  },
+  {
+    "path": "tools/fee-profiles.js",
+    "sha256": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283",
+    "bytes": 1456,
+    "source": "70e589a01276fca6e4f6e6827d0ea5159ab9948c"
+  },
+  {
+    "path": "tools/instrument-env.js",
+    "sha256": "d5875a4050f36d91c551d24698ce5ef2ef03229cdfb83053e9f8ecc6956c7375",
+    "bytes": 325,
+    "source": "70e589a01276fca6e4f6e6827d0ea5159ab9948c"
+  },
+  {
+    "path": "tools/matrix-sweep.js",
+    "sha256": "f071b9525c5cfc3a004df614cb8a068a95c18a09974f6bbdbc7875ecd63acd90",
+    "bytes": 50571,
+    "source": "packet corrected source"
+  },
+  {
+    "path": "tools/tuning-profiles.js",
+    "sha256": "0dfd1d884d7e317f08bf785474769a9d7a96dbd292ce682bee909b0f0a3d813d",
+    "bytes": 1239,
+    "source": "70e589a01276fca6e4f6e6827d0ea5159ab9948c"
+  }
+]

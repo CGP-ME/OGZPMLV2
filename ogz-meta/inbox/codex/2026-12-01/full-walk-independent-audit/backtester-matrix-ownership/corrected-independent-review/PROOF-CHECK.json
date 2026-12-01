@@ -1,0 +1,295 @@
+{
+  "checks": [
+    {
+      "name": "eight isolated invocations retained",
+      "passed": true,
+      "evidence": [
+        "canonical-no-wick-base",
+        "canonical-no-wick-candidate",
+        "cross-owner-candidate",
+        "duplicate-stop-candidate",
+        "normal-quick-base",
+        "normal-quick-candidate",
+        "unsupported-own-exit-candidate",
+        "wrong-type-candidate"
+      ]
+    },
+    {
+      "name": "canonical-no-wick-base: mandatory isolation and exact 28-path restoration",
+      "passed": true,
+      "evidence": {
+        "launch": "runs/canonical-no-wick-base/launch.json",
+        "receipt": "runs/canonical-no-wick-base/receipt.json"
+      }
+    },
+    {
+      "name": "canonical-no-wick-base: extracted artifacts match execution hashes",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "name": "canonical-no-wick-candidate: mandatory isolation and exact 28-path restoration",
+      "passed": true,
+      "evidence": {
+        "launch": "runs/canonical-no-wick-candidate/launch.json",
+        "receipt": "runs/canonical-no-wick-candidate/receipt.json"
+      }
+    },
+    {
+      "name": "canonical-no-wick-candidate: extracted artifacts match execution hashes",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "name": "cross-owner-candidate: mandatory isolation and exact 28-path restoration",
+      "passed": true,
+      "evidence": {
+        "launch": "runs/cross-owner-candidate/launch.json",
+        "receipt": "runs/cross-owner-candidate/receipt.json"
+      }
+    },
+    {
+      "name": "cross-owner-candidate: extracted artifacts match execution hashes",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "name": "duplicate-stop-candidate: mandatory isolation and exact 28-path restoration",
+      "passed": true,
+      "evidence": {
+        "launch": "runs/duplicate-stop-candidate/launch.json",
+        "receipt": "runs/duplicate-stop-candidate/receipt.json"
+      }
+    },
+    {
+      "name": "duplicate-stop-candidate: extracted artifacts match execution hashes",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "name": "normal-quick-base: mandatory isolation and exact 28-path restoration",
+      "passed": true,
+      "evidence": {
+        "launch": "runs/normal-quick-base/launch.json",
+        "receipt": "runs/normal-quick-base/receipt.json"
+      }
+    },
+    {
+      "name": "normal-quick-base: extracted artifacts match execution hashes",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "name": "normal-quick-candidate: mandatory isolation and exact 28-path restoration",
+      "passed": true,
+      "evidence": {
+        "launch": "runs/normal-quick-candidate/launch.json",
+        "receipt": "runs/normal-quick-candidate/receipt.json"
+      }
+    },
+    {
+      "name": "normal-quick-candidate: extracted artifacts match execution hashes",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "name": "unsupported-own-exit-candidate: mandatory isolation and exact 28-path restoration",
+      "passed": true,
+      "evidence": {
+        "launch": "runs/unsupported-own-exit-candidate/launch.json",
+        "receipt": "runs/unsupported-own-exit-candidate/receipt.json"
+      }
+    },
+    {
+      "name": "unsupported-own-exit-candidate: extracted artifacts match execution hashes",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "name": "wrong-type-candidate: mandatory isolation and exact 28-path restoration",
+      "passed": true,
+      "evidence": {
+        "launch": "runs/wrong-type-candidate/launch.json",
+        "receipt": "runs/wrong-type-candidate/receipt.json"
+      }
+    },
+    {
+      "name": "wrong-type-candidate: extracted artifacts match execution hashes",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "name": "canonical NoWick targetRR jobs become launchable",
+      "passed": true,
+      "evidence": {
+        "baseFailure": "Fatal error: Error: Matrix strategy param override must stay under strategies.NoWickImbalance., got exitContracts.NoWickImbalance.targetRR",
+        "candidateReport": "runs/canonical-no-wick-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-ownership/corrected-independent-review/fixtures/native-output/matrix-tsla-matrix-review-NoWickImbalance-conf-2026-12-01-1796122735397.json"
+      }
+    },
+    {
+      "name": "four actual workers complete 24 candles without errors or trades",
+      "passed": true,
+      "evidence": [
+        "runs/canonical-no-wick-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-ownership/corrected-independent-review/fixtures/native-output/runs/1796122734988-10-matrix-1796122733239-me6n-c7370314-39cc-4df4-ae1c-e58c7017d72a/report-TSLA.json",
+        "runs/canonical-no-wick-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-ownership/corrected-independent-review/fixtures/native-output/runs/1796122734937-17-matrix-1796122733373-l7vc-152808b9-c38b-4a70-a164-889bd1a1af05/report-TSLA.json",
+        "runs/normal-quick-base/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-ownership/corrected-independent-review/fixtures/native-output/runs/1796122738862-10-matrix-1796122737038-qhod-dbb9e1f6-fd02-48f8-a62d-8412dc3ac719/report-TSLA.json",
+        "runs/normal-quick-candidate/artifacts/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-ownership/corrected-independent-review/fixtures/native-output/runs/1796122742195-10-matrix-1796122740028-hc8p-c28923aa-7cbf-46ac-aa06-103340e1a115/report-TSLA.json"
+      ]
+    },
+    {
+      "name": "each generated override equals the descriptor request and resolved config leaf",
+      "passed": true,
+      "evidence": [
+        {
+          "name": "NoWi_lockedsl1.5_def_entryModerejection_targetRR1.5_minReadyTimeframes2_c60",
+          "resolvedOverrides": {
+            "strategies.soloFilter": [
+              "NoWickImbalance"
+            ],
+            "confidence.minTradeConfidence": 0.6,
+            "strategies.NoWickImbalance.entryMode": "rejection",
+            "exitContracts.NoWickImbalance.targetRR": 1.5,
+            "orchestrator.mtfConfluenceService.minReadyTimeframes": 2
+          }
+        },
+        {
+          "name": "NoWi_lockedsl1.5_def_entryModerejection_targetRR2_minReadyTimeframes2_c60",
+          "resolvedOverrides": {
+            "strategies.soloFilter": [
+              "NoWickImbalance"
+            ],
+            "confidence.minTradeConfidence": 0.6,
+            "strategies.NoWickImbalance.entryMode": "rejection",
+            "exitContracts.NoWickImbalance.targetRR": 2,
+            "orchestrator.mtfConfluenceService.minReadyTimeframes": 2
+          }
+        },
+        {
+          "name": "RSI_sl0.8_tight_c55",
+          "resolvedOverrides": {
+            "strategies.soloFilter": [
+              "RSI"
+            ],
+            "confidence.minTradeConfidence": 0.55,
+            "exitContracts.RSI.stopLossPercent": -0.8,
+            "exitContracts.RSI.profitManagement.tieredExit.enabled": true,
+            "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier1": 0.005,
+            "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier2": 0.01,
+            "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier3": 0.015
+          }
+        },
+        {
+          "name": "RSI_sl0.8_tight_c55",
+          "resolvedOverrides": {
+            "strategies.soloFilter": [
+              "RSI"
+            ],
+            "confidence.minTradeConfidence": 0.55,
+            "exitContracts.RSI.stopLossPercent": -0.8,
+            "exitContracts.RSI.profitManagement.tieredExit.enabled": true,
+            "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier1": 0.005,
+            "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier2": 0.01,
+            "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier3": 0.015
+          }
+        }
+      ]
+    },
+    {
+      "name": "generated RSI stop and tier values preserved against base",
+      "passed": true,
+      "evidence": {
+        "strategies.soloFilter": [
+          "RSI"
+        ],
+        "confidence.minTradeConfidence": 0.55,
+        "exitContracts.RSI.stopLossPercent": -0.8,
+        "exitContracts.RSI.profitManagement.tieredExit.enabled": true,
+        "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier1": 0.005,
+        "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier2": 0.01,
+        "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier3": 0.015
+      }
+    },
+    {
+      "name": "unsupported-own-exit: native rejection before worker artifacts",
+      "passed": true,
+      "evidence": {
+        "failure": "Fatal error: Error: Matrix strategy param override must stay under strategies.NoWickImbalance. or equal exitContracts.NoWickImbalance.targetRR, got exitContracts.NoWickImbalance.takeProfitPercent",
+        "stderr": "runs/unsupported-own-exit-candidate/matrix.stderr"
+      }
+    },
+    {
+      "name": "cross-owner: native rejection before worker artifacts",
+      "passed": true,
+      "evidence": {
+        "failure": "Fatal error: Error: Matrix strategy param override must stay under strategies.NoWickImbalance. or equal exitContracts.NoWickImbalance.targetRR, got exitContracts.OpeningRangeBreakout.targetRR",
+        "stderr": "runs/cross-owner-candidate/matrix.stderr"
+      }
+    },
+    {
+      "name": "duplicate-stop: native rejection before worker artifacts",
+      "passed": true,
+      "evidence": {
+        "failure": "Fatal error: Error: Matrix strategy param override must stay under strategies.RSI., got exitContracts.RSI.stopLossPercent",
+        "stderr": "runs/duplicate-stop-candidate/matrix.stderr"
+      }
+    },
+    {
+      "name": "wrong-type: native rejection before worker artifacts",
+      "passed": true,
+      "evidence": {
+        "failure": "Fatal error: Error: [ConfigLoader] Backtest descriptor exitContracts.NoWickImbalance.targetRR must be number, matching the canonical leaf",
+        "stderr": "runs/wrong-type-candidate/matrix.stderr"
+      }
+    },
+    {
+      "name": "actual NoWick structural exits consume both ratios in both directions",
+      "passed": true,
+      "evidence": [
+        {
+          "requestedRR": 1.5,
+          "bullish": {
+            "direction": "buy",
+            "stopLoss": 98.9,
+            "takeProfit": 101.64999999999999,
+            "targetRR": 1.5,
+            "structuralLevel": 99,
+            "stopBuffer": 0.1,
+            "risk": 1.0999999999999943
+          },
+          "bearish": {
+            "direction": "sell",
+            "stopLoss": 101.1,
+            "takeProfit": 98.35000000000001,
+            "targetRR": 1.5,
+            "structuralLevel": 101,
+            "stopBuffer": 0.1,
+            "risk": 1.0999999999999943
+          }
+        },
+        {
+          "requestedRR": 2,
+          "bullish": {
+            "direction": "buy",
+            "stopLoss": 98.9,
+            "takeProfit": 102.19999999999999,
+            "targetRR": 2,
+            "structuralLevel": 99,
+            "stopBuffer": 0.1,
+            "risk": 1.0999999999999943
+          },
+          "bearish": {
+            "direction": "sell",
+            "stopLoss": 101.1,
+            "takeProfit": 97.80000000000001,
+            "targetRR": 2,
+            "structuralLevel": 101,
+            "stopBuffer": 0.1,
+            "risk": 1.0999999999999943
+          }
+        }
+      ]
+    }
+  ],
+  "passed": true,
+  "scope": "Saved behavior/source verification; runtime code executed only through the mandatory launcher."
+}

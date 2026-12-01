@@ -1,0 +1,11 @@
+{
+  "base": "1ae7abbb67e530be9ceedfe47da0f8ba7ebe22e6",
+  "candidateTree": "59c78c2befdb66c86d46858f2ae25fd926302e49",
+  "files": {
+    "tools/matrix-sweep.js": {
+      "blob": "90707dd629857b98b2f9bf4f40a6ac9ce4f68f59",
+      "sha256": "f071b9525c5cfc3a004df614cb8a068a95c18a09974f6bbdbc7875ecd63acd90"
+    }
+  },
+  "correctionPacket": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-ownership/operative-axis-correction"
+}
