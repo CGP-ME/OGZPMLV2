@@ -1,3 +1,10 @@
+## 2026-12-01 — Trace the existing customer checkout boundary
+
+- Problem: launch readiness includes whether offered products, checkout terms and confirmation messages agree with their actual producers. A bounded parent source inspection found a Starter caller without a configured mapping, free-month copy versus a seven-day subscription request, and an unconditional success page that does not consume the available status endpoint.
+- Evidence: read the complete checkout service, pricing page and success page, then follow the selected ConfigLoader/settings/ecosystem/static-serving consumers. [The report](ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/customer-path/REPORT.md) records reachable source conditions and ten source identities/read scopes. The unknown-tier route correctly rejects before provider submission; Core/Pro mappings exist. This is not an observed failed purchase or charge.
+- Review: source identities and ranges match, report identity checked, and bounded credential scan clear. The simulated distribution-page data is not treated as a working activation backend. A targeted negative fulfilment search is explicitly insufficient to rule out external automation. Intended product mappings, commercial terms and fulfilment ownership remain decisions/evidence to establish; no values or service architecture were invented.
+- Limits/delivery: research only; the future frontend first pass has not received these observations. No browser/provider/account/customer request, production module execution, new fixture/Jest suite, source/config/state edit, dependency update or PM2 operation occurred. Inherited work and changelog bytes are preserved. No Mercury call is required for this documentation delivery, and no launch requirement is closed.
+
 ## 2026-12-01 — Make launch boundaries explicit in the research assignments
 
 - Request: Trey reinforced that the independent audit must cover everything needed to make the bot correct and launch, including complete topics and their connections rather than a narrow selection of files.

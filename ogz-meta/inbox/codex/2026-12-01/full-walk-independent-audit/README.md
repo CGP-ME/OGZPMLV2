@@ -57,6 +57,8 @@ The [first-wave comparison](FIRST-WAVE-COMPARISON.md) reconciles only the frozen
 
 The [earlier Hermes comparison](PRIOR-HERMES-COMPARISON.md) checks the complete November 18 Stop 3 report against current source after the first independent wave froze. It identifies repairs that have landed, remaining observations and route-specific limits, so historical findings do not become duplicate repair requests. It does not certify runtime activation or a complete exit lifecycle.
 
+The parent also recorded a [bounded customer checkout inspection](customer-path/REPORT.md), covering the offered tier/mapping contract, displayed trial terms and confirmation/fulfilment evidence. The future frontend seat has not received those findings; its complete independent review remains queued. This source inspection includes no purchase, customer-data access or live public-route verification.
+
 ## Delivery
 
 The parent owns staging, changelog entries, scoped diff review, atomic commits and pushes. Reports and supporting non-secret evidence are delivered as completed logical units. Inherited production changes, raw private records and unrelated intake are excluded. No paid provider review or RAG rebuild is authorized by this research plan.

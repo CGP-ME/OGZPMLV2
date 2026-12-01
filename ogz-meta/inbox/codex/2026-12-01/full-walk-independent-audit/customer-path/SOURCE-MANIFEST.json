@@ -1,0 +1,163 @@
+{
+  "recorded_at_utc": "2026-12-01T03:07:56.746728+00:00",
+  "head": "9b80c60f802b7bb2d26ca4046f23ca5ec271d440",
+  "branch": "codex/archive-legacy-env",
+  "report_sha256": "d9260b90278ef6c86de514c7b56994231d51c5060dc9a6fcb4fc7172ab1f6a61",
+  "files": [
+    {
+      "path": "public/stripe-checkout.js",
+      "bytes": 4307,
+      "sha256": "262a7b9a515f51539b71f13c6f53dfbcc102121800b591ac5641e199519203ef",
+      "head_sha256": "262a7b9a515f51539b71f13c6f53dfbcc102121800b591ac5641e199519203ef",
+      "read_ranges": [
+        [
+          1,
+          131
+        ]
+      ],
+      "scope": "full"
+    },
+    {
+      "path": "public/pricing.html",
+      "bytes": 16065,
+      "sha256": "4cae45f5dec39868c14f04f1f7478c9bfdaeaae6aad7b2d82113c2a1afc38dbe",
+      "head_sha256": "4cae45f5dec39868c14f04f1f7478c9bfdaeaae6aad7b2d82113c2a1afc38dbe",
+      "read_ranges": [
+        [
+          1,
+          181
+        ]
+      ],
+      "scope": "full"
+    },
+    {
+      "path": "public/success.html",
+      "bytes": 1547,
+      "sha256": "cf5279e475c72ed39f12e7c2207de5244cdda8f2df1e5a5312de21220c3b4f18",
+      "head_sha256": "cf5279e475c72ed39f12e7c2207de5244cdda8f2df1e5a5312de21220c3b4f18",
+      "read_ranges": [
+        [
+          1,
+          30
+        ]
+      ],
+      "scope": "full"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "bytes": 267123,
+      "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "head_sha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+      "read_ranges": [
+        [
+          593,
+          613
+        ],
+        [
+          1547,
+          1570
+        ]
+      ],
+      "scope": "targeted"
+    },
+    {
+      "path": "config/settings.json",
+      "bytes": 136721,
+      "sha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+      "head_sha256": "41d46c6d9f9f098022464c091520dfbfdac9f8312fda51178eaadd7ba565f484",
+      "read_ranges": [
+        [
+          3873,
+          3893
+        ]
+      ],
+      "scope": "targeted"
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "bytes": 97289,
+      "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "head_sha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+      "read_ranges": [
+        [
+          125,
+          144
+        ],
+        [
+          145,
+          216
+        ],
+        [
+          253,
+          265
+        ],
+        [
+          306,
+          322
+        ],
+        [
+          1250,
+          1295
+        ]
+      ],
+      "scope": "targeted"
+    },
+    {
+      "path": "ecosystem.config.js",
+      "bytes": 4560,
+      "sha256": "26a2a68118ea16c2e3c06b75b51c3aed1fe89fc56fcb0912e5095fea9716b555",
+      "head_sha256": "26a2a68118ea16c2e3c06b75b51c3aed1fe89fc56fcb0912e5095fea9716b555",
+      "read_ranges": [
+        [
+          1,
+          80
+        ]
+      ],
+      "scope": "targeted"
+    },
+    {
+      "path": "public/distribution-portal.html",
+      "bytes": 30213,
+      "sha256": "0c001f0f072205de0c993ec80fba036b19577e2f28f4b1f429df3b6729ca1b1b",
+      "head_sha256": "0c001f0f072205de0c993ec80fba036b19577e2f28f4b1f429df3b6729ca1b1b",
+      "read_ranges": [
+        [
+          681,
+          718
+        ]
+      ],
+      "scope": "targeted"
+    },
+    {
+      "path": "public/index.html",
+      "bytes": 24758,
+      "sha256": "9e8938d7f4c92577d7ddbdf581b5b474a169677d44024986a093cf3ea92981b5",
+      "head_sha256": "9e8938d7f4c92577d7ddbdf581b5b474a169677d44024986a093cf3ea92981b5",
+      "search_hit_lines": [
+        45,
+        48,
+        64,
+        181,
+        192,
+        202
+      ],
+      "scope": "named_search_hits_only"
+    },
+    {
+      "path": "public/features.html",
+      "bytes": 29023,
+      "sha256": "a3d6cc09451c88195cfe26f73810f30359ba35d41a53e9e98370a87b12c616a5",
+      "head_sha256": "a3d6cc09451c88195cfe26f73810f30359ba35d41a53e9e98370a87b12c616a5",
+      "search_hit_lines": [
+        270
+      ],
+      "scope": "named_search_hits_only"
+    }
+  ],
+  "limits": [
+    "Current working bytes include inherited source/config edits.",
+    "No installed process or provider state was inspected.",
+    "Targeted negative search does not prove global absence.",
+    "No peer frontend report was available or supplied."
+  ]
+}
