@@ -1,0 +1,96 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[Narrator] Enabled mode=USER seed=ogzprime…
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[StateManager] No persisted state; initialized configured starting balance $10000
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[StateManager] Opening LONG position:
+   Size: $1000.00 USD
+   Price: $100
+   USD Cost: $1000.00
+   Direction: long
+   Current Balance: $10000
+[StateManager] Added trade partial-trade to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=long entryFee=10.0000 realizedPnL=0
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-E - LONG, conviction Low, Wide/Wide risk frame.
+[TradeJournal] No existing ledger found, starting fresh
+[TradeJournal] initialized | 0 historical trades loaded | Balance: $10000.00
+[TradeJournal] ENTRY logged: BUY size=1000.000000 @ $100.00 | Conf: 70% | Regime: null
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[TradeJournal] EXIT logged: WIN BUY | P&L: $71.00 (+8.88%) | Reason: manual_close | Hold: 1m 0s
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[TradeJournal] EXIT logged: LOSS BUY | P&L: $-23.00 (-11.50%) | Reason: manual_close | Hold: 2m 0s
+Trade #1: unknown LONG | +$78.00 (+9.75%) | Balance: $10078.00 UP
+Trade #2: unknown LONG | $-22.00 (-11.00%) | Balance: $10056.00 DOWN
+[StateManager] State loaded from disk
+[StateManager] Active trades restored: 0 trades
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[StateManager] Opening SHORT position:
+   Size: $1000.00 USD
+   Price: $100
+   USD Cost: $1000.00
+   Direction: short
+   Current Balance: $10000
+[StateManager] Added trade short-trade to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=short entryFee=10.0000 realizedPnL=0
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-E - SHORT, conviction Low, Wide/Wide risk frame.
+[StateManager] Removed trade short-trade (SELL_SHORT) from activeTrades
+[StateManager] 0 active trades remaining
+[EQUITY-DEBUG] CLOSE isShort=true pnl=100.00 exitFee=11.0000 netResult=89.00
+Position closed: PnL +$100.00 (10.00%)
+[StateManager] State saved to disk
+[USER] Strategy-E closed SHORT - WIN 10.00% ($100.00) held 0s.
+[StateManager] State loaded from disk
+[StateManager] Active trades restored: 0 trades
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[StateManager] Opening LONG position:
+   Size: $1000.00 USD
+   Price: $100
+   USD Cost: $1000.00
+   Direction: long
+   Current Balance: $10000
+[StateManager] Added trade unmarked-trade to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=long entryFee=10.0000 realizedPnL=0
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-E - LONG, conviction Low, Wide/Wide risk frame.
+[StateManager] State loaded from disk
+[StateManager] Active trades restored: 1 trades
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[StateManager] Opening LONG position:
+   Size: $1000.00 USD
+   Price: $100
+   USD Cost: $1000.00
+   Direction: long
+   Current Balance: $10000
+[StateManager] Added trade terminal-partial to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=long entryFee=10.0000 realizedPnL=0
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-E - LONG, conviction Low, Wide/Wide risk frame.
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State loaded from disk
+[StateManager] Active trades restored: 1 trades
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[StateManager] Opening LONG position:
+   Size: $1000.00 USD
+   Price: $100
+   USD Cost: $1000.00
+   Direction: long
+   Current Balance: $10000
+[StateManager] Added trade cancel-retry to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=long entryFee=10.0000 realizedPnL=0
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-E - LONG, conviction Low, Wide/Wide risk frame.
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+ACCOUNTING_RECEIPT_JSON=[{"case":"partial_then_full_closure","entryFee":10,"expectedTradeGross":60,"expectedTradeNet":48,"stateRealizedPnL":48,"stateClosedTrade":{"tradeId":"partial-trade","symbol":"TEST","pnl":-20,"pnlPercent":-10,"direction":"long","positionEffect":"close_long","entryPrice":100,"exitPrice":90,"strategy":"synthetic-strategy","holdMs":218113147009,"closedAt":1796090347009,"fillId":"slice-2-fill-1577977320000","brokerOrderId":"slice-2-broker","intentId":"slice-2","sourceEventId":"slice-2-event","lifecycleState":"full_fill","executionMode":"paper","simulated":true},"dashboard":[{"type":"state_update","source":"StateManager","updates":{},"context":{"source":"synthetic-fixture"},"balance":10000,"totalBalance":10000,"initialBalance":10000,"equity":10048,"realizedPnL":48,"unrealizedPnL":0,"totalPnL":48,"pnlStatus":"priced","pnlMissingPriceSymbols":[],"equityIntegrity":{"status":"trusted","excludedTrades":[]},"tradeCount":1,"dailyTradeCount":1,"quarantinedTrades":[],"ttpCutoffQuarantine":null,"brokerVerificationIntegrity":{"status":"trusted","lanes":[]},"symbolEntryHalts":{},"runtimeScope":null,"runtimeScopeStatus":"unset","runtimeScopeMissing":["runtimeScope"],"positions":[],"scopedPositionCount":0,"state":{"pauseReason":null,"pauseSource":null,"pauseRecoverable":false,"pauseScope":null,"position":0,"balance":10000,"totalBalance":10000,"initialBalance":10000,"equity":10048,"realizedPnL":48,"unrealizedPnL":0,"totalPnL":48,"pnlStatus":"priced","pnlMissingPriceSymbols":[],"equityIntegrity":{"status":"trusted","excludedTrades":[]},"tradeCount":1,"closedTradeCount":1,"winningTrades":0,"losingTrades":1,"dailyTradeCount":1,"quarantinedTrades":[],"ttpCutoffQuarantine":null,"brokerVerificationIntegrity":{"status":"trusted","lanes":[]},"symbolEntryHalts":{},"runtimeScope":null,"runtimeScopeStatus":"unset","runtimeScopeMissing":["runtimeScope"],"positions":[],"scopedPositionCount":0},"timestamp":1796090347014}],"journalNet":48,"journalCount":2,"journalRows":[{"orderId":"partial-trade","fillId":"slice-2-fill-1577977320000","partialExit":false,"scopeKey":"paper:alpaca:synthetic-account:stocks:TEST:1m","timeframe":"1m","accountId":"synthetic-account","brokerId":"alpaca","executionMode":"paper","symbol":"TEST","direction":"BUY","entryPrice":100,"exitPrice":90,"netPnl":-23,"pnlPercent":-11.5,"outcome":"loss","holdTime":"2m 0s","exitReason":"manual_close","confidence":70,"regime":null,"timestamp":1577977320000},{"orderId":"partial-trade","fillId":"slice-1-fill-1577977260000","partialExit":true,"scopeKey":"paper:alpaca:synthetic-account:stocks:TEST:1m","timeframe":"1m","accountId":"synthetic-account","brokerId":"alpaca","executionMode":"paper","symbol":"TEST","direction":"BUY","entryPrice":100,"exitPrice":110,"netPnl":71,"pnlPercent":8.88,"outcome":"win","holdTime":"1m 0s","exitReason":"manual_close","confidence":70,"regime":null,"timestamp":1577977260000}],"expectedHistoricalClose":1577977320000,"actualLastTradeTime":1796090347009},{"case":"recorder_minimum_entry_fee_allocation","correctTotalFees":3,"recordedTotalFees":4,"recordedNet":56,"rows":[{"tradeNumber":1,"tradeId":"one-entry-two-exits","entryTime":"","exitTime":"","direction":"long","positionEffect":"close_long","entryPrice":100,"exitPrice":110,"stopLoss":0,"takeProfit":0,"size":800,"entryOrderQuantity":10,"entryOrderQuantityUnit":null,"remainingOrderQuantityBeforeExit":null,"remainingOrderQuantityUnit":null,"exitOrderQuantity":null,"exitOrderQuantityUnit":"shares","closedOrderQuantity":8,"quantityUnit":"shares","entryFeeQuantity":8,"exitFeeQuantity":8,"rawPnlDollars":80,"feesDollars":2,"netPnlDollars":78,"netPnlPercent":9.75,"strategyName":"unknown","confidence":0,"exitReason":"unknown","signalBreakdown":null,"winnerDecisionAttribution":null,"confidenceContributors":"","mtfConfluenceSnapshot":null,"frozenExitPolicy":null,"riskGates":null,"maxFavorableExcursionPercent":null,"maxAdverseExcursionPercent":null,"mfePercent":null,"maePercent":null,"isPartialClose":true,"partialFraction":null,"balanceBefore":10000,"balanceAfter":10078,"reason":"","holdTimeMinutes":0,"entryCandle":null,"exitCandle":null,"signalDetails":null,"symbol":"TEST","brokerId":"alpaca","accountId":"synthetic-account","accountIdSource":"broker","assetClass":"stocks","executionMode":"backtest","timeframe":"1m","scopeKey":"backtest:alpaca:synthetic-account:stocks:TEST:1m","scopeKeyVersion":2,"scopeComplete":true,"dayOfWeek":"unknown","hourET":null,"minuteET":null,"session":"unknown","holdBucket":"scalp","confidenceTier":"low","pnlPerShare":9.75,"exitType":"unknown","atrAtEntry":null,"regimeAtEntry":null,"rsiAtEntry":null},{"tradeNumber":2,"tradeId":"one-entry-two-exits","entryTime":"","exitTime":"","direction":"long","positionEffect":"close_long","entryPrice":100,"exitPrice":90,"stopLoss":0,"takeProfit":0,"size":200,"entryOrderQuantity":10,"entryOrderQuantityUnit":null,"remainingOrderQuantityBeforeExit":null,"remainingOrderQuantityUnit":null,"exitOrderQuantity":null,"exitOrderQuantityUnit":"shares","closedOrderQuantity":2,"quantityUnit":"shares","entryFeeQuantity":2,"exitFeeQuantity":2,"rawPnlDollars":-20,"feesDollars":2,"netPnlDollars":-22,"netPnlPercent":-11,"strategyName":"unknown","confidence":0,"exitReason":"unknown","signalBreakdown":null,"winnerDecisionAttribution":null,"confidenceContributors":"","mtfConfluenceSnapshot":null,"frozenExitPolicy":null,"riskGates":null,"maxFavorableExcursionPercent":null,"maxAdverseExcursionPercent":null,"mfePercent":null,"maePercent":null,"isPartialClose":false,"partialFraction":null,"balanceBefore":10078,"balanceAfter":10056,"reason":"","holdTimeMinutes":0,"entryCandle":null,"exitCandle":null,"signalDetails":null,"symbol":"TEST","brokerId":"alpaca","accountId":"synthetic-account","accountIdSource":"broker","assetClass":"stocks","executionMode":"backtest","timeframe":"1m","scopeKey":"backtest:alpaca:synthetic-account:stocks:TEST:1m","scopeKeyVersion":2,"scopeComplete":true,"dayOfWeek":"unknown","hourET":null,"minuteET":null,"session":"unknown","holdBucket":"scalp","confidenceTier":"low","pnlPerShare":-11,"exitType":"unknown","atrAtEntry":null,"regimeAtEntry":null,"rsiAtEntry":null}]},{"case":"legacy_short_close_fee","configuredFeeModel":{"model":"percent","makerFee":0.01,"takerFee":0.01,"totalRoundTrip":0.02,"perShare":0,"minOrderFee":0},"expectedExitNotional":900,"usedExitNotional":1100,"expectedExitFee":9,"observedExitFee":11,"closed":{"success":true,"state":{"position":0,"positionCount":0,"entryPrice":0,"entryTime":null,"balance":10000,"totalBalance":10000,"initialBalance":10000,"inPosition":0,"activeTrades":{},"brokerOrders":{},"quarantinedTrades":[],"symbolEntryHalts":{},"ttpCutoffQuarantine":null,"lastPrices":{},"lastPriceTimes":{},"lastTradeTime":1796090347024,"tradeCount":1,"dailyTradeCount":1,"realizedPnL":79,"unrealizedPnL":0,"equityIntegrity":{"status":"trusted","excludedTrades":[]},"totalPnL":100,"closedTrades":[{"tradeId":"short-trade","symbol":"TEST","pnl":100,"pnlPercent":10,"direction":"short","positionEffect":"close_short","entryPrice":100,"exitPrice":90,"strategy":"synthetic-strategy","holdMs":218113147024,"closedAt":1796090347024}],"reconciledTrades":[],"brokerVerificationIntegrity":{"status":"trusted","lanes":[]},"brokerUnverifiableEvidenceRecords":[],"lastError":null,"pauseReason":null,"pauseSource":null,"pauseRecoverable":false,"pauseScope":null,"lastUpdate":1796090347024}},"illustrativeOnePercentFees":{"correct":9,"actualFormula":11}},{"case":"cross_symbol_equity_fallback","callerPriceForOtherAsset":50000,"targetEntryPrice":100,"equity":508990,"integrity":{"status":"trusted","excludedTrades":[]}},{"case":"tier_partial_cancel","terminalOnFirstObservation":true,"firstPlan":{"action":"exit_partial","reason":"profit_tier_1","exitFraction":0.5,"exitRole":"profit","stateKey":"tierStates","tierIndex":0,"intentId":"tier-attempt-1","expectedTradeRevision":0,"expectedRemainingQuantity":5,"evidence":{"profitPercent":0.1,"targetProfitMove":0.01,"policyHash":"d575effd3ff9aa7d1f93f12b176bd7496b579ef8d3908295e2fd4035981fcc91"}},"released":{"success":true,"released":false,"reason":"no_exit_pending","tradeId":"terminal-partial","intentId":"tier-attempt-1"},"remainingQuantity":8,"tierState":{"tierIndex":0,"name":"tier1","status":"partial","intentId":"tier-attempt-1","targetQuantity":5,"filledQuantity":2,"brokerOrderIds":["tier-attempt-1-broker"],"completedAtMs":null},"retryPlan":{"action":"none","reason":"no_profit_exit","exitFraction":null,"exitRole":null,"stateKey":null,"tierIndex":null,"intentId":null,"expectedTradeRevision":null,"evidence":{"profitPercent":0.1,"policyHash":"d575effd3ff9aa7d1f93f12b176bd7496b579ef8d3908295e2fd4035981fcc91"}},"retryOrderQuantity":null,"originalTargetQuantity":5,"alreadyFilledQuantity":2,"unfilledOriginalTarget":3},{"case":"tier_partial_cancel","terminalOnFirstObservation":false,"firstPlan":{"action":"exit_partial","reason":"profit_tier_1","exitFraction":0.5,"exitRole":"profit","stateKey":"tierStates","tierIndex":0,"intentId":"tier-attempt-1","expectedTradeRevision":0,"expectedRemainingQuantity":5,"evidence":{"profitPercent":0.1,"targetProfitMove":0.01,"policyHash":"d575effd3ff9aa7d1f93f12b176bd7496b579ef8d3908295e2fd4035981fcc91"}},"released":{"success":true,"state":{"position":800,"positionCount":1,"entryPrice":100,"entryTime":1796090347043,"balance":10000,"totalBalance":10000,"initialBalance":10000,"inPosition":800,"activeTrades":{},"brokerOrders":{},"quarantinedTrades":[],"symbolEntryHalts":{},"ttpCutoffQuarantine":null,"lastPrices":{},"lastPriceTimes":{},"lastTradeTime":1796090347046,"tradeCount":1,"dailyTradeCount":1,"realizedPnL":10,"unrealizedPnL":0,"equityIntegrity":{"status":"trusted","excludedTrades":[]},"totalPnL":20,"closedTrades":[],"reconciledTrades":[],"brokerVerificationIntegrity":{"status":"trusted","lanes":[]},"brokerUnverifiableEvidenceRecords":[],"lastError":null,"pauseReason":null,"pauseSource":null,"pauseRecoverable":false,"pauseScope":null,"lastUpdate":1796090347053},"released":true,"reason":"released","tradeId":"cancel-retry","intentId":"tier-attempt-1"},"remainingQuantity":8,"tierState":{"tierIndex":0,"name":"tier1","status":"idle","intentId":null,"targetQuantity":null,"filledQuantity":2,"brokerOrderIds":[],"completedAtMs":null},"retryPlan":{"action":"exit_partial","reason":"profit_tier_1","exitFraction":0.5,"exitRole":"profit","stateKey":"tierStates","tierIndex":0,"intentId":"tier-attempt-2","expectedTradeRevision":3,"expectedRemainingQuantity":4,"evidence":{"profitPercent":0.1,"targetProfitMove":0.01,"policyHash":"d575effd3ff9aa7d1f93f12b176bd7496b579ef8d3908295e2fd4035981fcc91"}},"retryOrderQuantity":4,"originalTargetQuantity":5,"alreadyFilledQuantity":2,"unfilledOriginalTarget":3}]

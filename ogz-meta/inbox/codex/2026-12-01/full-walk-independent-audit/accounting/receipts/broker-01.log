@@ -1,0 +1,55 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[Narrator] Enabled mode=USER seed=ogzprime…
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[StateManager] No persisted state; initialized configured starting balance $10000
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+[StateManager] Opening LONG position:
+   Size: $1000.00 USD
+   Price: $100
+   USD Cost: $1000.00
+   Direction: long
+   Current Balance: $10000
+[StateManager] Added trade broker-terminal-partial to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=long entryFee=10.0000 realizedPnL=0
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-E - LONG, conviction Low, Wide/Wide risk frame.
+*** EXECUTE_TRADE_REACHED ***
+
+SELL SIGNAL @ $110.00 | Confidence: 100.0%
+CP1: executeTrade ENTRY - Balance: $10000, Position: 1000
+[StateManager] State saved to disk
+CP3: Calling ExecutionLayer.executeTrade with USD=$0.00
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: broker-order-1
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for SELL
+CP7: SELL PATH - Position: 1000, Balance: $10000
+Trade closed: PASS 10.00% | Hold: 1.0min
+[StateManager] State saved to disk
+CP8: SELL COMPLETE - New Balance: $10000 (received $200.00, P&L: $20.00)
+[OrderExecutor] dashboard trade broadcast skipped: socket missing
+[2026-12-01 02:04:44] TRADE: SELL 200 TEST @ $110
+   └─ Value: $200.00 | Fees: $2.2000
+   └─ Reason: profit_tier_1
+   └─ Confidence: 100%
+[2026-12-01 02:04:44] 💭 DECISION EXPLANATION:
+   └─ Decision: SELL
+   └─ Why: Closed position at $110.00 after 1.0 minutes. Profit of 10.00% ($20.00).
+   └─ Factors:
+      • Entry: $100.00
+      • Exit: $110.00
+      • Hold time: 1.0 min
+      • RSI at exit: 50.0
+Pattern learning skipped: synthetic-strategy -> 10.00% (no entry features)
+[BROKER-EXECUTION] TEST 43df52f2-dd89-4da4-9fe7-aedd0d213d79: broker_execution_processing_failed (Cannot read properties of undefined (reading 'processTrade')); original order remains reserved for reconciliation
+[StateManager] State saved to disk
+AssertionError [ERR_ASSERTION]: {"success":false,"reason":"broker_execution_processing_failed","traceId":"trace_1796090684855_n7hkgg","signalId":"trace_1796090684855_n7hkgg:signal","decisionId":"dec_1796090684855_bavhiq","symbol":"TEST","action":"SELL","positionEffect":"close_long","brokerId":"alpaca","accountId":"synthetic-account","assetClass":"stocks","executionMode":"live","timeframe":"1m","executionRoute":"broker","executionVenue":"alpaca","marketDataBrokerId":"alpaca","pending":true,"error":"Cannot read properties of undefined (reading 'processTrade')","orderAccepted":false,"stateMutationSucceeded":false}
+    at /opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/fixtures/broker-boundaries.js:81:10
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)

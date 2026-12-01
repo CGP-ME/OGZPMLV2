@@ -1,0 +1,93 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[Narrator] Enabled mode=USER seed=ogzprime…
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[StateManager] No persisted state; initialized configured starting balance $10000
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[PerformanceAnalyzer] initialized with configuration:
+   Alert thresholds configured
+   Min trades for analysis: 20
+   Edge decay lookback: 50 trades
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+[StateManager] Opening LONG position:
+   Size: $1000.00 USD
+   Price: $100
+   USD Cost: $1000.00
+   Direction: long
+   Current Balance: $10000
+[StateManager] Added trade broker-terminal-partial to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=long entryFee=10.0000 realizedPnL=0
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-E - LONG, conviction Low, Wide/Wide risk frame.
+*** EXECUTE_TRADE_REACHED ***
+
+SELL SIGNAL @ $110.00 | Confidence: 100.0%
+CP1: executeTrade ENTRY - Balance: $10000, Position: 1000
+[StateManager] State saved to disk
+CP3: Calling ExecutionLayer.executeTrade with USD=$0.00
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: broker-order-1
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for SELL
+CP7: SELL PATH - Position: 1000, Balance: $10000
+Trade closed: PASS 10.00% | Hold: 1.0min
+[StateManager] State saved to disk
+CP8: SELL COMPLETE - New Balance: $10000 (received $200.00, P&L: $20.00)
+[OrderExecutor] dashboard trade broadcast skipped: socket missing
+[2026-12-01 02:05:03] TRADE: SELL 200 TEST @ $110
+   └─ Value: $200.00 | Fees: $2.2000
+   └─ Reason: profit_tier_1
+   └─ Confidence: 100%
+[2026-12-01 02:05:03] 💭 DECISION EXPLANATION:
+   └─ Decision: SELL
+   └─ Why: Closed position at $110.00 after 1.0 minutes. Profit of 10.00% ($20.00).
+   └─ Factors:
+      • Entry: $100.00
+      • Exit: $110.00
+      • Hold time: 1.0 min
+      • RSI at exit: 50.0
+Pattern learning skipped: synthetic-strategy -> 10.00% (no entry features)
+[WARNING] [PerformanceAnalyzer] Low quality trade detected (58.0/100)
+TradeLogger error: this.ctx.logTrade is not a function
+SELL executed: broker-order-1 | Size: $200.00
+
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+*** EXECUTE_TRADE_REACHED ***
+
+SELL SIGNAL @ $110.00 | Confidence: 100.0%
+CP1: executeTrade ENTRY - Balance: $10000, Position: 800
+[StateManager] State saved to disk
+CP3: Calling ExecutionLayer.executeTrade with USD=$0.00
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[StateManager] State saved to disk
+[BROKER-EXECUTION] TEST cd4ff269-e7ba-4444-8062-e0305452640b: synthetic_rest_unavailable; original order remains reserved for reconciliation
+[StateManager] State saved to disk
+[BROKER-EXECUTION] TEST cd4ff269-e7ba-4444-8062-e0305452640b: synthetic_rest_unavailable; original order remains reserved for reconciliation
+[StateManager] State loaded from disk
+[StateManager] BROKER_UNVERIFIABLE: alpaca:live:PK->AK
+[StateManager] State saved to disk
+[StateManager] Active trades restored: 1 trades
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[StateManager] Opening LONG position:
+   Size: $1000.00 USD
+   Price: $100
+   USD Cost: $1000.00
+   Direction: long
+   Current Balance: $10000
+[StateManager] Added trade cutoff-paper to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=long entryFee=10.0000 realizedPnL=0
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-E - LONG, conviction Low, Wide/Wide risk frame.
+[StateManager] State saved to disk
+[StateManager] SYMBOL ENTRY HALT: TEST - [TTP_MARKET_TIME] broker flatness unverified after cutoff date=2026-12-01; cutoff reconciliation quarantined; entries blocked for affected symbols until manual reconciliation
+[StateManager] State saved to disk
+[TTP_MARKET_TIME] BROKER FLATNESS QUARANTINED date=2026-12-01 closed=0 orphanClosed=0 brokerFlatVerified=false entryBlocking=true manualReconciliationRequired=true affectedSymbols=TEST
+ACCOUNTING_RECEIPT_JSON=[{"case":"broker_terminal_partial_actual_producer","savedBeforeSubmit":true,"sends":1,"returned":{"success":true,"reason":null,"traceId":"trace_1796090703479_q9e7ow","signalId":"trace_1796090703479_q9e7ow:signal","decisionId":"dec_1796090703480_oz59gb","symbol":"TEST","action":"SELL","positionEffect":"close_long","brokerId":"alpaca","accountId":"synthetic-account","assetClass":"stocks","executionMode":"live","timeframe":"1m","executionRoute":"broker","executionVenue":"alpaca","marketDataBrokerId":"alpaca","orderId":"broker-order-1","brokerOrderId":"broker-order-1","webhookOrderIdMissing":false,"webhookAcceptedWithoutOrderId":false,"brokerFillConfirmed":true,"brokerFillStatus":"canceled","brokerFlatVerified":false,"orderAccepted":true,"stateMutationSucceeded":true,"price":110,"amount":200,"orderQuantity":2,"quantityUnit":"shares","stockShareRangeFillViolation":null},"remainingQuantity":8,"pendingExitIntent":null,"tierState":{"tierIndex":0,"name":"tier1","status":"partial","intentId":"exit:broker-terminal-partial:dec_1796090703480_oz59gb","targetQuantity":5,"filledQuantity":2,"brokerOrderIds":["broker-order-1"],"completedAtMs":null},"retryPlan":{"action":"none","reason":"no_profit_exit","exitFraction":null,"exitRole":null,"stateKey":null,"tierIndex":null,"intentId":null,"expectedTradeRevision":null,"evidence":{"profitPercent":0.1,"policyHash":"d575effd3ff9aa7d1f93f12b176bd7496b579ef8d3908295e2fd4035981fcc91"}},"journalExit":{"sizeUsd":200,"size":200,"price":100,"entryPrice":100,"entryFee":10,"entryTime":1577977200000,"timestamp":1796090703309,"status":"open","brokerId":"alpaca","accountId":"synthetic-account","accountIdSource":"broker","assetClass":"stocks","executionMode":"live","symbol":"TEST","timeframe":"1m","orderId":"broker-terminal-partial","action":"SELL","direction":"long","entryStrategy":"synthetic-strategy","exitContract":{"strategyName":"synthetic-strategy","useStructuralExits":false,"stopLossPercent":-2,"takeProfitPercent":3},"entryOrderQuantity":10,"remainingOrderQuantity":10,"entryOrderQuantityUnit":"shares","remainingOrderQuantityUnit":"shares","ledgerData":{"candleTimestamp":1577977200000,"strategySignals":[],"orchestratorDecision":{"winnerStrategy":"synthetic-strategy","finalConfidence":0.7,"reason":"synthetic"},"positionSizing":{"basePercent":10,"confidenceMultiplier":1,"confluenceMultiplier":1,"finalPercent":10,"finalSizeUsd":1000,"formula":"synthetic quantity times price"},"exitContract":{"strategyName":"synthetic-strategy","useStructuralExits":false,"stopLossPercent":-2,"takeProfitPercent":3}},"frozenExitPolicy":{"contract":{"strategyName":"synthetic-strategy","useStructuralExits":false,"stopLossPercent":-2,"takeProfitPercent":3,"tpMode":"off"},"profitManagement":{"beScaleOut":{"enabled":false},"tieredExit":{"enabled":true,"allocationBasis":"open_tier_weight","tiers":[{"name":"tier1","exitFraction":0.5,"targetProfitMove":0.01},{"name":"final","exitFraction":0.5,"targetProfitMove":0.2}]}},"policyHash":"d575effd3ff9aa7d1f93f12b176bd7496b579ef8d3908295e2fd4035981fcc91"},"id":"broker-terminal-partial","type":"SELL","positionEffect":"open_long","tradeRevision":1,"pendingExitIntent":{"intentId":"exit:broker-terminal-partial:dec_1796090703480_oz59gb","sourceEventId":"dec_1796090703480_oz59gb","brokerOrderId":"broker-order-1","lifecycleState":"accepted","submittedAtMs":1796090703484,"exitFraction":0.5,"expectedRemainingQuantity":5,"tradeRevision":0,"acceptedAtMs":1796090703495},"beScaleOutState":{"status":"idle","intentId":null,"targetQuantity":null,"filledQuantity":0,"brokerOrderIds":[]},"tierStates":[{"tierIndex":0,"name":"tier1","status":"pending","intentId":"exit:broker-terminal-partial:dec_1796090703480_oz59gb","targetQuantity":5,"filledQuantity":0,"brokerOrderIds":["broker-order-1"],"completedAtMs":null},{"tierIndex":1,"name":"final","status":"idle","intentId":null,"targetQuantity":null,"filledQuantity":0,"brokerOrderIds":[],"completedAtMs":null}],"maxProfitPercent":0,"maxFavorableExcursionPercent":0,"maxAdverseExcursionPercent":0,"highestPrice":100,"lowestPrice":null,"currentStop":98,"initialStop":98,"trailingActive":false,"breakevenActive":false,"scopeKey":"live:alpaca:synthetic-account:stocks:TEST:1m","scopeKeyVersion":2,"decisionLedger":{"tradeId":"broker-terminal-partial","decisionConfiguration":null,"entryConfiguration":null,"entryPolicyHash":"d575effd3ff9aa7d1f93f12b176bd7496b579ef8d3908295e2fd4035981fcc91","candleTimestamp":1577977200000,"symbol":"TEST","timeframe":"1m","executionMode":"live","entryPrice":100,"direction":"long","positionEffect":"open_long","strategySignals":[],"orchestratorDecision":{"winnerStrategy":"synthetic-strategy","finalConfidence":0.7,"reason":"synthetic"},"positionSizing":{"basePercent":10,"confidenceMultiplier":1,"confluenceMultiplier":1,"finalPercent":10,"finalSizeUsd":1000,"formula":"synthetic quantity times price"},"exitContract":{"strategyName":"synthetic-strategy","useStructuralExits":false,"stopLossPercent":-2,"takeProfitPercent":3},"confidenceModifiers":[],"exits":[],"outcome":null},"tradeId":"broker-terminal-partial","usdValue":200,"exitPrice":110,"pnl":20,"exitFee":2.2,"exitTimestamp":1577977260000,"holdTime":60000,"reason":"profit_tier_1","exitReason":"profit_tier_1","balance":10000,"fillId":"broker-order-1:2:220","brokerExecution":{"clientOrderId":"2b5d905d-810d-4b9a-a800-d670c02dba02","orderId":"broker-order-1","fillId":"broker-order-1:2:220","previousQuantity":0,"cumulativeQuantity":2,"cumulativeNotional":220,"cumulativeFee":2.2,"fee":2.2,"feeBasis":"configured_fee_estimate","feeConfiguration":{"model":"percent","makerFee":0.01,"takerFee":0.01,"totalRoundTrip":0.02,"perShare":0,"minOrderFee":0},"brokerFee":0.23,"brokerFeeSource":"synthetic_broker_actual","terminal":true,"eventTimeMs":1577977260000,"observedAtMs":1796090703498,"evidenceSource":"synthetic_rest"}},"stateRealizedPnL":7.800000000000001,"brokerFee":0.23,"configuredExpectedFee":2.2},{"case":"ambiguous_broker_evidence_keeps_reservation","unresolved":{"success":false,"reason":"synthetic_rest_unavailable","traceId":"trace_1796090703528_4mlqri","signalId":"trace_1796090703528_4mlqri:signal","decisionId":"dec_1796090703528_yzrgih","symbol":"TEST","action":"SELL","positionEffect":"close_long","brokerId":"alpaca","accountId":"synthetic-account","assetClass":"stocks","executionMode":"live","timeframe":"1m","executionRoute":"broker","executionVenue":"alpaca","marketDataBrokerId":"alpaca","pending":true,"error":null,"orderAccepted":true,"stateMutationSucceeded":false},"retry":{"success":false,"reason":"broker_order_reconciliation_in_progress","pending":true,"clientOrderId":"cd4ff269-e7ba-4444-8062-e0305452640b","orderAccepted":true,"stateMutationSucceeded":false,"traceId":"trace_1796090703534_t09cub","signalId":"trace_1796090703534_t09cub:signal","decisionId":"dec_1796090703534_21b8lu"},"sendsBeforeRetry":2,"sendsAfterRetry":2,"pendingExitIntent":{"intentId":"exit:broker-terminal-partial:dec_1796090703528_yzrgih","sourceEventId":"dec_1796090703528_yzrgih","brokerOrderId":"broker-order-2","lifecycleState":"accepted","submittedAtMs":1796090703528,"exitFraction":1,"expectedRemainingQuantity":0,"tradeRevision":2,"acceptedAtMs":1796090703531},"persistedBrokerOrders":[{"clientOrderId":"cd4ff269-e7ba-4444-8062-e0305452640b","orderId":"broker-order-2","symbol":"TEST","side":"sell","brokerId":"alpaca","accountId":"synthetic-account","requestedQuantity":8,"quantityUnit":"shares","context":{"replayTimestamp":null,"decision":{"action":"SELL","confidence":100,"tradeId":"broker-terminal-partial","exitFraction":1,"exitReason":"manual_close","traceId":"trace_1796090703528_4mlqri","signalId":"trace_1796090703528_4mlqri:signal","decisionId":"dec_1796090703528_yzrgih","positionEffect":"close_long"},"symbol":"TEST","exitPlan":{"traceId":"trace_1796090703528_4mlqri","signalId":"trace_1796090703528_4mlqri:signal","decisionId":"dec_1796090703528_yzrgih","action":"SELL","side":"sell","positionEffect":"close_long","symbol":"TEST","brokerId":"alpaca","executionRoute":null,"executionVenue":"alpaca","marketDataBrokerId":"alpaca","accountId":"synthetic-account","accountIdSource":"broker","assetClass":"stocks","executionMode":"live","timeframe":"1m","price":110,"sizeUsd":800,"orderQuantity":8,"quantityUnit":"shares","remainingOrderQuantity":8,"tradeId":"broker-terminal-partial","exitFraction":1,"stateExitFraction":1,"exitReason":"manual_close"},"entryPlan":null,"positionEffect":"close_long","traceId":"trace_1796090703528_4mlqri","signalId":"trace_1796090703528_4mlqri:signal","price":110,"positionSize":0,"patterns":[],"indicators":{"rsi":50},"traiDecision":null,"currentEquity":10087.8,"tradeConfidence":1,"confidenceMultiplier":1,"currentBalance":9287.8,"orchResult":null,"executionRoute":"broker","executionVenue":"alpaca","marketDataBrokerId":"alpaca","isWebhookExecutionRoute":false,"exitIntent":{"intentId":"exit:broker-terminal-partial:dec_1796090703528_yzrgih","sourceEventId":"dec_1796090703528_yzrgih","brokerOrderId":null,"lifecycleState":"submitted","submittedAtMs":1796090703528,"exitFraction":1,"expectedRemainingQuantity":0,"tradeRevision":2},"executionScope":{"brokerId":"alpaca","accountId":"synthetic-account","accountIdSource":"broker","assetClass":"stocks","executionMode":"live","timeframe":"1m"}},"feeModel":{"model":"percent","makerFee":0.01,"takerFee":0.01,"totalRoundTrip":0.02,"perShare":0,"minOrderFee":0},"createdAtMs":1796090703530,"status":"accepted","settled":false,"appliedQuantity":0,"appliedNotional":0,"appliedFee":0,"receipts":[],"lastEvidenceIssue":"synthetic_rest_unavailable","lastEvidenceError":null}]},{"case":"paper_cutoff_uses_real_broker_position_truth","result":{"enforced":true,"alreadyCompleted":false,"state":{"enabled":true,"liquidationEnabled":true,"currentDateET":"2026-12-01","cutoffMinute":950,"currentMinuteET":951,"phase":"regular","blocksNewEntries":true,"inLiquidationWindow":true},"cancelResult":{"success":true,"skipped":true,"reason":"broker_order_management_disabled","cancelled":0,"failed":0,"results":[]},"closed":[],"orphanClosed":[],"brokerFlatVerified":false,"requiresManualReconciliation":true,"failures":[{"tradeId":"cutoff-paper","symbol":"TEST","reason":"state_trade_open_without_broker_position"}],"quarantine":{"source":"ttp_cutoff_unverified_broker_flatness","status":"quarantined","entryBlocking":true,"manualReconciliationRequired":true,"requiresManualReconciliation":true,"brokerFlatVerified":false,"reason":"[TTP_MARKET_TIME] broker flatness unverified after cutoff date=2026-12-01; cutoff reconciliation quarantined; entries blocked for affected symbols until manual reconciliation","currentDateET":"2026-12-01","cutoffMinute":950,"currentMinuteET":951,"phase":"regular","marketTimeBlocksNewEntries":true,"inLiquidationWindow":true,"assetClass":"stocks","scope":{"symbol":null,"timeframe":null,"brokerId":null,"accountId":null,"assetClass":"stocks","executionMode":null},"closedCount":0,"orphanClosedCount":0,"cancelled":0,"closed":[],"orphanClosed":[],"failures":[{"tradeId":"cutoff-paper","symbol":"TEST","reason":"state_trade_open_without_broker_position"}],"affectedSymbols":["TEST"],"createdAt":"2026-12-01T02:05:03.545Z","persistenceStatus":"persisted"}},"exitCalls":0,"positionRemains":true,"quarantine":{"source":"ttp_cutoff_unverified_broker_flatness","status":"quarantined","entryBlocking":true,"manualReconciliationRequired":true,"requiresManualReconciliation":true,"brokerFlatVerified":false,"reason":"[TTP_MARKET_TIME] broker flatness unverified after cutoff date=2026-12-01; cutoff reconciliation quarantined; entries blocked for affected symbols until manual reconciliation","currentDateET":"2026-12-01","cutoffMinute":950,"currentMinuteET":951,"phase":"regular","marketTimeBlocksNewEntries":true,"inLiquidationWindow":true,"assetClass":"stocks","scope":{"symbol":null,"timeframe":null,"brokerId":null,"accountId":null,"assetClass":"stocks","executionMode":null},"closedCount":0,"orphanClosedCount":0,"cancelled":0,"closed":[],"orphanClosed":[],"failures":[{"tradeId":"cutoff-paper","symbol":"TEST","reason":"state_trade_open_without_broker_position"}],"affectedSymbols":["TEST"],"createdAt":"2026-12-01T02:05:03.545Z","persistenceStatus":"persisted"}}]

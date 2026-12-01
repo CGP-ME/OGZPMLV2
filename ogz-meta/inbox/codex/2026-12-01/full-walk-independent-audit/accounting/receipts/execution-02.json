@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/fixtures/execution-consumers.js",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/fixtures/execution-consumers.js"
+  ],
+  "exitStatus": 0,
+  "startedUtc": "2026-12-01T02:07:17.659842+00:00",
+  "fixtureSha256": "247f8654a6fb53550ae34e4d86fd091e5cf934b2a894591a20c08941307f33b5"
+}

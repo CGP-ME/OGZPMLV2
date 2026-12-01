@@ -1,0 +1,16 @@
+{
+  "frozenAtUtc": "2026-12-01T02:31:39.028915+00:00",
+  "branch": "codex/archive-legacy-env",
+  "metadataHead": "d4a294f59aeef22bc2361cf104cd1b8e8c027196",
+  "baselineHead": "136f7617907dd9deebda53e71f2af2cc749430b4",
+  "fullReadFileCount": 63,
+  "fullReadLines": 52605,
+  "findings": 17,
+  "reportSha256": "c7223db59d89d3244e18724a55cc273e42434eba5819b1652f4653ce806f37f3",
+  "sourceManifestSha256": "ffdcf1ccd362f86609b88dc33aaeb67bcd123823452bad5f3802b96bafa2e73c",
+  "alignmentReceiptSha256": "dc0205f2dec6a17ee70d5ed4d1d35b7bf912b0ea0d0637663833ae0635db16b0",
+  "independentFirstPass": true,
+  "scope": "Stops 5 and 7; research only; acceptance requirements are not executed runtime proof",
+  "unexaminedBoundaries": "See REPORT.md and SOURCE-MANIFEST.json",
+  "deliveryOwner": "parent; subagent did not stage, commit or push"
+}

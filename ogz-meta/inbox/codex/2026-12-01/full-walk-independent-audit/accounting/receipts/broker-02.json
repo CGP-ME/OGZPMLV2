@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/fixtures/broker-boundaries.js",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/fixtures/broker-boundaries.js"
+  ],
+  "exitStatus": 0,
+  "startedUtc": "2026-12-01T02:05:02.453346+00:00",
+  "fixtureSha256": "55ba5b958302be3495d01a389c2a7440545d620d81f5fbde6a225bd6bf68d870"
+}

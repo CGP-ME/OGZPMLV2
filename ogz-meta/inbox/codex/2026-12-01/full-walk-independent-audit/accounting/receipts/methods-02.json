@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/fixtures/accounting-methods.js",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/fixtures/accounting-methods.js"
+  ],
+  "exitStatus": 0,
+  "atUtc": "2026-12-01T01:55:51.823640+00:00",
+  "fixtureSha256": "abefe1fd452f108c8ace3cf0f789664ceb2cca288c9743ffe3d1b0fe0fcb947a",
+  "fullOutput": "methods-02.log"
+}

@@ -1,0 +1,149 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[Narrator] Enabled mode=USER seed=ogzprime…
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[StateManager] No persisted state; initialized configured starting balance $10000
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[TwoPoleOscillator] initialized [BigBeluga]
+   SMA Length: 25
+   Filter Length: 20
+   Thresholds: -0.5 to 0.5
+[OptimizedIndicators] initialized with scalper caching
+[UnifiedPatternMemory] No primary or backup pattern bank found; initializing empty bank at data/unified-patterns.paper.stocks.json
+[UnifiedPatternMemory] Initialized: 0 patterns, mode=paper, persist=true
+[PerformanceAnalyzer] initialized with configuration:
+   Alert thresholds configured
+   Min trades for analysis: 20
+   Edge decay lookback: 50 trades
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+[StateManager] Opening LONG position:
+   Size: $1000.00 USD
+   Price: $100
+   USD Cost: $1000.00
+   Direction: long
+   Current Balance: $10000
+[StateManager] Added trade executor-trade to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=long entryFee=10.0000 realizedPnL=0
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-E - LONG, conviction High, Wide/Wide risk frame.
+*** EXECUTE_TRADE_REACHED ***
+
+SELL SIGNAL @ $110.00 | Confidence: 100.0%
+CP1: executeTrade ENTRY - Balance: $10000, Position: 1000
+[StateManager] State saved to disk
+CP3: Calling ExecutionLayer.executeTrade with USD=$0.00
+PAPER MODE: Simulating order (no real execution)
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: SIM_1796090838451_h8r1yr
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for SELL
+CP7: SELL PATH - Position: 1000, Balance: $10000
+Trade #1: synthetic-strategy LONG | +$62.76 (+7.85%) | Balance: $10062.76 UP
+[TRADE-LOG] Strategy: synthetic-strategy | Conf: 70.0% | Size: 800 | Exit: profit_tier_1
+Trade closed: PASS 9.95% | Hold: 3635227.3min
+[StateManager] State saved to disk
+CP8: SELL COMPLETE - New Balance: $10000 (received $800.00, P&L: $79.56)
+Broadcast SELL trade to dashboard at $109.95 (P&L: $79.56)
+[2026-12-01 02:07:18] TRADE: SELL 800 TEST @ $109.94500000000001
+   └─ Value: $800.00 | Fees: $8.0000
+   └─ Reason: profit_tier_1
+   └─ Confidence: 100%
+[2026-12-01 02:07:18] 💭 DECISION EXPLANATION:
+   └─ Decision: SELL
+   └─ Why: Closed position at $109.95 after 3635227.3 minutes. Profit of 9.95% ($79.56).
+   └─ Factors:
+      • Entry: $100.00
+      • Exit: $109.95
+      • Hold time: 3635227.3 min
+      • RSI at exit: 50.0
+Pattern RECORDED: features[9], pnl=9.95%, total=1
+Pattern learning: synthetic-pattern -> 9.95%
+[WARNING] [PerformanceAnalyzer] Low quality trade detected (54.0/100)
+TradeLogger error: this.ctx.logTrade is not a function
+SELL executed: SIM_1796090838451_h8r1yr | Size: $800.00
+
+*** EXECUTE_TRADE_REACHED ***
+
+SELL SIGNAL @ $90.00 | Confidence: 100.0%
+CP1: executeTrade ENTRY - Balance: $10000, Position: 200
+[StateManager] State saved to disk
+CP3: Calling ExecutionLayer.executeTrade with USD=$0.00
+PAPER MODE: Simulating order (no real execution)
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: SIM_1796090838475_utgld9
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for SELL
+CP7: SELL PATH - Position: 200, Balance: $10000
+Trade #2: synthetic-strategy LONG | $-23.89 (-11.94%) | Balance: $10038.88 DOWN
+[TRADE-LOG] Strategy: synthetic-strategy | Conf: 70.0% | Size: 200 | Exit: stop_loss
+Trade closed: FAIL -10.05% | Hold: 3635227.3min
+[StateManager] State saved to disk
+CP8: SELL COMPLETE - New Balance: $10000 (received $200.00, P&L: $-20.09)
+Broadcast SELL trade to dashboard at $89.95 (P&L: $-20.09)
+[2026-12-01 02:07:18] TRADE: SELL 200 TEST @ $89.955
+   └─ Value: $200.00 | Fees: $2.0000
+   └─ Reason: stop_loss
+   └─ Confidence: 100%
+[2026-12-01 02:07:18] 💭 DECISION EXPLANATION:
+   └─ Decision: SELL
+   └─ Why: Closed position at $89.95 after 3635227.3 minutes. Loss of -10.05% ($-20.09).
+   └─ Factors:
+      • Entry: $100.00
+      • Exit: $89.95
+      • Hold time: 3635227.3 min
+      • RSI at exit: 50.0
+Pattern RECORDED: features[9], pnl=-10.05%, total=2
+Pattern learning: synthetic-pattern -> -10.05%
+[WARNING] [PerformanceAnalyzer] Low quality trade detected (54.0/100)
+TradeLogger error: this.ctx.logTrade is not a function
+SELL executed: SIM_1796090838475_utgld9 | Size: $200.00
+
+[StateManager] Opening LONG position:
+   Size: $1000.00 USD
+   Price: $100
+   USD Cost: $1000.00
+   Direction: long
+   Current Balance: $10000
+[StateManager] Added trade proof-write-failure to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=long entryFee=10.0000 realizedPnL=38.87530000000005
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-E - LONG, conviction Low, Wide/Wide risk frame.
+*** EXECUTE_TRADE_REACHED ***
+
+SELL SIGNAL @ $110.00 | Confidence: 100.0%
+CP1: executeTrade ENTRY - Balance: $10000, Position: 1000
+[StateManager] State saved to disk
+CP3: Calling ExecutionLayer.executeTrade with USD=$0.00
+PAPER MODE: Simulating order (no real execution)
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: SIM_1796090838490_27simq
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for SELL
+CP7: SELL PATH - Position: 1000, Balance: $10000
+Trade #3: synthetic-strategy LONG | +$78.46 (+7.85%) | Balance: $10117.33 UP
+[TRADE-LOG] Strategy: synthetic-strategy | Conf: missing | Size: 1000 | Exit: manual_close
+Trade closed: PASS 9.95% | Hold: 1.0min
+[StateManager] State saved to disk
+CP8: SELL COMPLETE - New Balance: $10000 (received $1000.00, P&L: $99.45)
+Broadcast SELL trade to dashboard at $109.95 (P&L: $99.45)
+[2026-12-01 02:07:18] TRADE: SELL 1000 TEST @ $109.94500000000001
+   └─ Value: $1000.00 | Fees: $10.0000
+   └─ Reason: manual_close
+   └─ Confidence: 100%
+[EXECUTION-FILL] Failed to release exit intent exit:proof-write-failure:dec_1796090838489_w0hygz for TEST reason=order_exception ageMs=4 origin={"intentId":"exit:proof-write-failure:dec_1796090838489_w0hygz","lifecycleState":"submitted","submittedAtMs":1796090838490,"acceptedAtMs":null,"brokerOrderId":null,"sourceEventId":"dec_1796090838489_w0hygz"}
+Trade execution failed at checkpoint between CP3 and CP4
+   Error message: ENOSPC synthetic proof log fault
+   Stack trace: Error: ENOSPC synthetic proof log fault
+    at fs.appendFileSync (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/fixtures/execution-consumers.js:89:102)
+    at Object.trade (/opt/ogzprime/OGZPMLV2/ogz-meta/claudito-logger.js:634:8)
+    at OrderExecutor._completeTradeExecution (/opt/ogzprime/OGZPMLV2/core/OrderExecutor.js:4986:32)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async OrderExecutor._executeTrade (/opt/ogzprime/OGZPMLV2/core/OrderExecutor.js:3843:14)
+    at async /opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/fixtures/execution-consumers.js:91:15
+   Decision: SELL, Confidence: 100
+   Position size: 0
+[WebhookOrder] SENT: buy 10 TEST → 202
+[WebhookOrder] FAILED: synthetic response lost after delivery
+[UnifiedPatternMemory] Cleanup complete. 1 patterns saved.
+ACCOUNTING_RECEIPT_JSON=[{"case":"executor_simulated_partial_full","partial":{"success":true,"reason":null,"traceId":"trace_1796090838447_7al48b","signalId":"trace_1796090838447_7al48b:signal","decisionId":"dec_1796090838447_pb1c67","symbol":"TEST","action":"SELL","positionEffect":"close_long","brokerId":"alpaca","accountId":"synthetic-account","assetClass":"stocks","executionMode":"paper","timeframe":"1m","executionRoute":"simulated","executionVenue":"alpaca","marketDataBrokerId":"alpaca","orderId":"SIM_1796090838451_h8r1yr","brokerOrderId":"SIM_1796090838451_h8r1yr","webhookOrderIdMissing":false,"webhookAcceptedWithoutOrderId":false,"brokerFillConfirmed":false,"brokerFillStatus":null,"brokerFlatVerified":false,"orderAccepted":true,"stateMutationSucceeded":true,"price":109.94500000000001,"amount":800,"orderQuantity":8,"quantityUnit":"shares","stockShareRangeFillViolation":null},"final":{"success":true,"reason":null,"traceId":"trace_1796090838474_2ay9me","signalId":"trace_1796090838474_2ay9me:signal","decisionId":"dec_1796090838474_zdww89","symbol":"TEST","action":"SELL","positionEffect":"close_long","brokerId":"alpaca","accountId":"synthetic-account","assetClass":"stocks","executionMode":"paper","timeframe":"1m","executionRoute":"simulated","executionVenue":"alpaca","marketDataBrokerId":"alpaca","orderId":"SIM_1796090838475_utgld9","brokerOrderId":"SIM_1796090838475_utgld9","webhookOrderIdMissing":false,"webhookAcceptedWithoutOrderId":false,"brokerFillConfirmed":false,"brokerFillStatus":null,"brokerFlatVerified":false,"orderAccepted":true,"stateMutationSucceeded":true,"price":89.955,"amount":200,"orderQuantity":2,"quantityUnit":"shares","stockShareRangeFillViolation":null},"realizedPnL":38.87530000000005,"closedTrades":[{"tradeId":"executor-trade","symbol":"TEST","pnl":-20.090000000000003,"pnlPercent":-10.045000000000002,"direction":"long","positionEffect":"close_long","entryPrice":100,"exitPrice":89.955,"strategy":"synthetic-strategy","holdMs":218113638477,"closedAt":1796090838477,"fillId":"SIM_1796090838475_utgld9:exit:executor-trade:dec_1796090838474_zdww89:2","brokerOrderId":"SIM_1796090838475_utgld9","intentId":"exit:executor-trade:dec_1796090838474_zdww89","sourceEventId":"dec_1796090838474_zdww89","lifecycleState":"full_fill","executionMode":"paper","simulated":true}],"tradeFrames":[{"action":"SELL","direction":"long","positionEffect":"close_long","symbol":"TEST","price":109.94500000000001,"pnl":79.56000000000006,"timestamp":1796090838464,"duration":"3635227.3m","confidence":100,"type":"trade","tradeId":"executor-trade","orderId":"executor-trade","broker":"alpaca","brokerId":"alpaca","accountId":"synthetic-account","accountIdSource":"broker","assetClass":"stocks","executionMode":"paper","timeframe":"1m","scopeKey":"paper:alpaca:synthetic-account:stocks:TEST:1m","scopeKeyVersion":2,"scopeComplete":true,"exitReason":"profit_tier_1","strategy":"synthetic-strategy","strategyName":"synthetic-strategy","sizeUsd":800,"entryPrice":100},{"action":"SELL","direction":"long","positionEffect":"close_long","symbol":"TEST","price":89.955,"pnl":-20.090000000000003,"timestamp":1796090838482,"duration":"3635227.3m","confidence":100,"type":"trade","tradeId":"executor-trade","orderId":"executor-trade","broker":"alpaca","brokerId":"alpaca","accountId":"synthetic-account","accountIdSource":"broker","assetClass":"stocks","executionMode":"paper","timeframe":"1m","scopeKey":"paper:alpaca:synthetic-account:stocks:TEST:1m","scopeKeyVersion":2,"scopeComplete":true,"exitReason":"stop_loss","strategy":"synthetic-strategy","strategyName":"synthetic-strategy","sizeUsd":200,"entryPrice":100}],"performance":{"tradeHistory":[{"id":1,"timestamp":"2026-12-01T02:07:18.469Z","entryTime":"2020-01-02T15:00:00.000Z","exitTime":"2026-12-01T02:07:18.455Z","entryPrice":100,"exitPrice":109.94500000000001,"direction":"long","pnl":9.945000000000007,"holdTimeMin":3635227.3075833335,"profitable":true,"exitReason":"profit_tier_1","pattern":null,"qualityScore":54},{"id":2,"timestamp":"2026-12-01T02:07:18.483Z","entryTime":"2020-01-02T15:00:00.000Z","exitTime":"2026-12-01T02:07:18.476Z","entryPrice":100,"exitPrice":89.955,"direction":"long","pnl":-10.045000000000002,"holdTimeMin":3635227.3079333333,"profitable":false,"exitReason":"stop_loss","pattern":null,"qualityScore":54}],"totalTrades":2,"winningTrades":1,"losingTrades":1,"totalPnL":-0.09999999999999432,"patternPerformance":{},"qualityScores":[54,54],"averageQuality":54,"edgeMetrics":{"historicalWinRate":0,"recentWinRate":0,"edgeDecay":0,"edgeDecayDetected":false},"parameterSensitivity":{},"abTestResults":[],"currentABTest":null,"recommendations":[],"lastAnalysisTime":0,"dailyStats":{},"weeklyStats":{},"monthlyStats":{}},"bankAfterPartial":{"timesSeen":0,"wins":1,"losses":0,"totalPnL":9.945000000000007,"results":[{"timestamp":1796090838468,"pnl":9.945000000000007,"success":true}],"firstSeen":1796090838468,"lastSeen":1796090838468},"bankAfterFull":{"timesSeen":0,"wins":1,"losses":1,"totalPnL":-0.09999999999999432,"results":[{"timestamp":1796090838468,"pnl":9.945000000000007,"success":true},{"timestamp":1796090838483,"pnl":-10.045000000000002,"success":false}],"firstSeen":1796090838468,"lastSeen":1796090838468},"learningConfigurationInContext":false,"canonicalLearningConfiguration":false,"journalRefusals":2,"brokerOrderReceipts":[],"recorder":[{"tradeNumber":1,"tradeId":"executor-trade","entryTime":"2020-01-02T15:00:00.000Z","exitTime":"2026-12-01T02:07:18.455Z","direction":"long","positionEffect":"close_long","entryPrice":100,"exitPrice":109.94500000000001,"stopLoss":-2,"takeProfit":3,"size":800,"entryOrderQuantity":10,"entryOrderQuantityUnit":"shares","remainingOrderQuantityBeforeExit":10,"remainingOrderQuantityUnit":"shares","exitOrderQuantity":8,"exitOrderQuantityUnit":"shares","closedOrderQuantity":8,"quantityUnit":"shares","entryFeeQuantity":8,"exitFeeQuantity":8,"rawPnlDollars":79.56000000000006,"feesDollars":16.7956,"netPnlDollars":62.76440000000006,"netPnlPercent":7.8455500000000065,"strategyName":"synthetic-strategy","confidence":70,"exitReason":"profit_tier_1","signalBreakdown":null,"winnerDecisionAttribution":null,"confidenceContributors":"","mtfConfluenceSnapshot":null,"frozenExitPolicy":null,"riskGates":null,"maxFavorableExcursionPercent":0,"maxAdverseExcursionPercent":0,"mfePercent":0,"maePercent":0,"isPartialClose":true,"partialFraction":0.8,"balanceBefore":10000,"balanceAfter":10062.7644,"reason":"","holdTimeMinutes":3635227.3075833335,"entryCandle":null,"exitCandle":null,"signalDetails":null,"symbol":"TEST","brokerId":"alpaca","accountId":"synthetic-account","accountIdSource":"broker","assetClass":"stocks","executionMode":"paper","timeframe":"1m","scopeKey":"paper:alpaca:synthetic-account:stocks:TEST:1m","scopeKeyVersion":2,"scopeComplete":true,"dayOfWeek":"Thu","hourET":10,"minuteET":0,"session":"morning_open","holdBucket":"position","confidenceTier":"very_high","pnlPerShare":7.845550000000007,"exitType":"profit_tier","atrAtEntry":null,"regimeAtEntry":null,"rsiAtEntry":null},{"tradeNumber":2,"tradeId":"executor-trade","entryTime":"2020-01-02T15:00:00.000Z","exitTime":"2026-12-01T02:07:18.476Z","direction":"long","positionEffect":"close_long","entryPrice":100,"exitPrice":89.955,"stopLoss":-2,"takeProfit":3,"size":200,"entryOrderQuantity":10,"entryOrderQuantityUnit":"shares","remainingOrderQuantityBeforeExit":2,"remainingOrderQuantityUnit":"shares","exitOrderQuantity":2,"exitOrderQuantityUnit":"shares","closedOrderQuantity":2,"quantityUnit":"shares","entryFeeQuantity":2,"exitFeeQuantity":2,"rawPnlDollars":-20.090000000000003,"feesDollars":3.7991,"netPnlDollars":-23.889100000000003,"netPnlPercent":-11.944550000000001,"strategyName":"synthetic-strategy","confidence":70,"exitReason":"stop_loss","signalBreakdown":null,"winnerDecisionAttribution":null,"confidenceContributors":"","mtfConfluenceSnapshot":null,"frozenExitPolicy":null,"riskGates":null,"maxFavorableExcursionPercent":0,"maxAdverseExcursionPercent":0,"mfePercent":0,"maePercent":0,"isPartialClose":false,"partialFraction":0,"balanceBefore":10062.7644,"balanceAfter":10038.8753,"reason":"","holdTimeMinutes":3635227.3079333333,"entryCandle":null,"exitCandle":null,"signalDetails":null,"symbol":"TEST","brokerId":"alpaca","accountId":"synthetic-account","accountIdSource":"broker","assetClass":"stocks","executionMode":"paper","timeframe":"1m","scopeKey":"paper:alpaca:synthetic-account:stocks:TEST:1m","scopeKeyVersion":2,"scopeComplete":true,"dayOfWeek":"Thu","hourET":10,"minuteET":0,"session":"morning_open","holdBucket":"position","confidenceTier":"very_high","pnlPerShare":-11.944550000000001,"exitType":"stop_loss","atrAtEntry":null,"regimeAtEntry":null,"rsiAtEntry":null}]},{"case":"proof_write_failure_after_state_commit","returned":{"success":false,"reason":"order_exception","traceId":"trace_1796090838489_2ctem7","signalId":"trace_1796090838489_2ctem7:signal","decisionId":"dec_1796090838489_w0hygz","symbol":"TEST","action":"SELL","positionEffect":"close_long","brokerId":"alpaca","accountId":"synthetic-account","assetClass":"stocks","executionMode":"paper","timeframe":"1m","executionRoute":"simulated","executionVenue":"alpaca","marketDataBrokerId":"alpaca","message":"ENOSPC synthetic proof log fault","orderAccepted":false},"positionStillOpen":false,"closedTrade":{"tradeId":"proof-write-failure","symbol":"TEST","pnl":99.45000000000005,"pnlPercent":9.945000000000006,"direction":"long","positionEffect":"close_long","entryPrice":100,"exitPrice":109.94500000000001,"strategy":"synthetic-strategy","holdMs":60006,"closedAt":1796090838492,"fillId":"SIM_1796090838490_27simq:exit:proof-write-failure:dec_1796090838489_w0hygz:10","brokerOrderId":"SIM_1796090838490_27simq","intentId":"exit:proof-write-failure:dec_1796090838489_w0hygz","sourceEventId":"dec_1796090838489_w0hygz","lifecycleState":"full_fill","executionMode":"paper","simulated":true},"performanceTradeCount":2,"brokerOrderReceipts":[]},{"case":"webhook_ack_and_ambiguity","posted":[{"symbol":"TEST","quantity":10,"action":"buy"},{"symbol":"TEST","quantity":10,"action":"buy"}],"ack":{"sent":true,"response":{"status":202,"body":"{\"accepted\":true}"}},"ambiguous":{"sent":false,"reason":"synthetic response lost after delivery"}}]

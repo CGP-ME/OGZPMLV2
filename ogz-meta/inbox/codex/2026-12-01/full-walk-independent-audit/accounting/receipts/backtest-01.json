@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/fixtures/backtest-boundary.js",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/fixtures/backtest-boundary.js"
+  ],
+  "exitStatus": 0,
+  "startedUtc": "2026-12-01T02:08:24.299246+00:00",
+  "fixtureSha256": "96320d3c78e7549b273e0c8304d48503c8253cb5ac5178771f255fada3adb90f"
+}
