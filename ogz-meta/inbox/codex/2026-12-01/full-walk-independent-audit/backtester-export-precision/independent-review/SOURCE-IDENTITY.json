@@ -1,0 +1,52 @@
+{
+  "at": "2026-12-01T13:17:25.049340+00:00",
+  "refs": {
+    "base": "975d51b2f7908a06a39bf75270cc774cd27d137a",
+    "candidate": "a2edb45b96ce8a320caede3ef1c17b7f72b83f3a"
+  },
+  "changedPaths": [
+    "core/BacktestRecorder.js"
+  ],
+  "diffCheckExitCode": 0,
+  "diffCheckStdout": "",
+  "diffCheckStderr": "",
+  "sources": [
+    {
+      "path": "core/BacktestRecorder.js",
+      "variant": "base",
+      "ref": "975d51b2f7908a06a39bf75270cc774cd27d137a",
+      "sha256": "4d473582d0e3cf6e4e3e3cb08b18e3bc4c3fe434cf77ffd9a33f4b060cca2dbb",
+      "blob": "a5b6f6409e220cd42e95fd474bedcd825a452d68",
+      "bytes": 34821,
+      "lines": 805
+    },
+    {
+      "path": "public/command-center.html",
+      "variant": "base",
+      "ref": "975d51b2f7908a06a39bf75270cc774cd27d137a",
+      "sha256": "8456ad85e095e3166079615b7858ef60492617f70fe6d42153695afb3817a2a5",
+      "blob": "c7cdf65a44ad19be1f59b5f9efaf6baef2a93900",
+      "bytes": 46171,
+      "lines": 774
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "variant": "candidate",
+      "ref": "a2edb45b96ce8a320caede3ef1c17b7f72b83f3a",
+      "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "blob": "081ba492a6fc60e44f6f98df5a3ef2a1eb404e44",
+      "bytes": 34825,
+      "lines": 806
+    },
+    {
+      "path": "public/command-center.html",
+      "variant": "candidate",
+      "ref": "a2edb45b96ce8a320caede3ef1c17b7f72b83f3a",
+      "sha256": "8456ad85e095e3166079615b7858ef60492617f70fe6d42153695afb3817a2a5",
+      "blob": "c7cdf65a44ad19be1f59b5f9efaf6baef2a93900",
+      "bytes": 46171,
+      "lines": 774
+    }
+  ],
+  "custodyRecovery": "Parent reports importing three exact private Git objects with object IDs unchanged. All source reads below succeed through ordinary shared Git access; original failed access remains preserved."
+}

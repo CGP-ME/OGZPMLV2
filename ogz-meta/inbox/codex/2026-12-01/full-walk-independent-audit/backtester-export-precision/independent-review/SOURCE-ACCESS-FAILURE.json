@@ -1,0 +1,52 @@
+{
+  "purpose": "Exact repeated narrow source-access receipts after initial extraction failed. These are Git object reads, not application probes. No source substituted.",
+  "initialObservation": "Initial Python source-copy process wrote base Recorder/page then git show candidate:core/BacktestRecorder.js returned128. Python also printed an apport error while reporting that subprocess failure. First full tool output remains in session transcript; these later receipts are not claimed to be that original invocation.",
+  "commands": [
+    {
+      "at": "2026-12-01T13:16:21.804579+00:00",
+      "command": [
+        "git",
+        "cat-file",
+        "-t",
+        "a2edb45b96ce8a320caede3ef1c17b7f72b83f3a"
+      ],
+      "exitCode": 0,
+      "stdout": "tree\n",
+      "stderr": ""
+    },
+    {
+      "at": "2026-12-01T13:16:21.809638+00:00",
+      "command": [
+        "git",
+        "cat-file",
+        "-t",
+        "4819418a0195cf734a3cc9a5a120c2233a707910"
+      ],
+      "exitCode": 128,
+      "stdout": "",
+      "stderr": "fatal: git cat-file: could not get object info\n"
+    },
+    {
+      "at": "2026-12-01T13:16:21.814502+00:00",
+      "command": [
+        "git",
+        "ls-tree",
+        "a2edb45b96ce8a320caede3ef1c17b7f72b83f3a:core"
+      ],
+      "exitCode": 128,
+      "stdout": "",
+      "stderr": "fatal: not a tree object\n"
+    },
+    {
+      "at": "2026-12-01T13:16:21.820314+00:00",
+      "command": [
+        "git",
+        "show",
+        "a2edb45b96ce8a320caede3ef1c17b7f72b83f3a:core/BacktestRecorder.js"
+      ],
+      "exitCode": 128,
+      "stdout": "",
+      "stderr": "fatal: path 'core/BacktestRecorder.js' exists on disk, but not in 'a2edb45b96ce8a320caede3ef1c17b7f72b83f3a'\n"
+    }
+  ]
+}

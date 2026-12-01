@@ -1,0 +1,217 @@
+{
+  "at": "2026-12-01T13:23:40.807725+00:00",
+  "source": "Postprocessing only the two saved native observation receipts; no new application execution.",
+  "comparisons": [
+    {
+      "name": "subcent-long-partial-and-short-close",
+      "identicalInputs": true,
+      "identicalRecordedValues": true,
+      "identicalRecorderSummary": true,
+      "baseCsvNumericMismatches": [
+        {
+          "row": 1,
+          "column": "entry_price",
+          "recorded": 2500.12345678,
+          "csvText": "2500.12",
+          "parsed": 2500.12,
+          "equal": false
+        },
+        {
+          "row": 1,
+          "column": "exit_price",
+          "recorded": 2500.52345678,
+          "csvText": "2500.52",
+          "parsed": 2500.52,
+          "equal": false
+        },
+        {
+          "row": 1,
+          "column": "raw_pnl_dollars",
+          "recorded": 0.007999999999992723,
+          "csvText": "0.01",
+          "parsed": 0.01,
+          "equal": false
+        },
+        {
+          "row": 1,
+          "column": "net_pnl_dollars",
+          "recorded": 0.003906899999992723,
+          "csvText": "0.00",
+          "parsed": 0,
+          "equal": false
+        },
+        {
+          "row": 1,
+          "column": "net_pnl_percent",
+          "recorded": 0.007813414152404621,
+          "csvText": "0.01",
+          "parsed": 0.01,
+          "equal": false
+        },
+        {
+          "row": 1,
+          "column": "balance_after",
+          "recorded": 10000.0039069,
+          "csvText": "10000.00",
+          "parsed": 10000,
+          "equal": false
+        },
+        {
+          "row": 1,
+          "column": "pnl_per_share",
+          "recorded": 0.19534499999963617,
+          "csvText": "0.1953",
+          "parsed": 0.1953,
+          "equal": false
+        },
+        {
+          "row": 2,
+          "column": "entry_price",
+          "recorded": 2500.12345678,
+          "csvText": "2500.12",
+          "parsed": 2500.12,
+          "equal": false
+        },
+        {
+          "row": 2,
+          "column": "exit_price",
+          "recorded": 2500.22345678,
+          "csvText": "2500.22",
+          "parsed": 2500.22,
+          "equal": false
+        },
+        {
+          "row": 2,
+          "column": "raw_pnl_dollars",
+          "recorded": -0.0009999999999990904,
+          "csvText": "-0.00",
+          "parsed": 0,
+          "equal": false
+        },
+        {
+          "row": 2,
+          "column": "net_pnl_dollars",
+          "recorded": -0.00306999999999909,
+          "csvText": "-0.00",
+          "parsed": 0,
+          "equal": false
+        },
+        {
+          "row": 2,
+          "column": "net_pnl_percent",
+          "recorded": -0.01227939361023817,
+          "csvText": "-0.01",
+          "parsed": -0.01,
+          "equal": false
+        },
+        {
+          "row": 2,
+          "column": "balance_after",
+          "recorded": 10000.000836899999,
+          "csvText": "10000.00",
+          "parsed": 10000,
+          "equal": false
+        },
+        {
+          "row": 2,
+          "column": "pnl_per_share",
+          "recorded": -0.306999999999909,
+          "csvText": "-0.3070",
+          "parsed": -0.307,
+          "equal": false
+        }
+      ],
+      "candidateCsvNumericMismatches": [],
+      "basePageSummary": {
+        "strategyName": "SyntheticPrecision",
+        "startDate": "2026-01-05",
+        "endDate": "2026-01-05",
+        "startBalance": 10000,
+        "finalBalance": 10000,
+        "netPnL": 0,
+        "netPnLPct": 0,
+        "totalTrades": 2,
+        "winners": 0,
+        "losers": 2,
+        "winRate": 0,
+        "profitFactor": null,
+        "avgWin": 0,
+        "avgLoss": 0,
+        "maxDrawdownPct": 0,
+        "losingStreak": 2,
+        "winningStreak": 0,
+        "totalFees": 0.0061630999999999995
+      },
+      "candidatePageSummary": {
+        "strategyName": "SyntheticPrecision",
+        "startDate": "2026-01-05",
+        "endDate": "2026-01-05",
+        "startBalance": 10000,
+        "finalBalance": 10000.000836899999,
+        "netPnL": 0.0008368999999936334,
+        "netPnLPct": 8.368999999936334e-06,
+        "totalTrades": 2,
+        "winners": 1,
+        "losers": 1,
+        "winRate": 50,
+        "profitFactor": 1.2726058631901893,
+        "avgWin": 0.003906899999992723,
+        "avgLoss": -0.00306999999999909,
+        "maxDrawdownPct": 3.069998801243989e-05,
+        "losingStreak": 1,
+        "winningStreak": 1,
+        "totalFees": 0.0061630999999999995
+      },
+      "candidateSavedReopenedDataIdentical": true
+    },
+    {
+      "name": "exact-cent-long-short-control",
+      "identicalInputs": true,
+      "identicalRecordedValues": true,
+      "identicalRecorderSummary": true,
+      "baseCsvNumericMismatches": [],
+      "candidateCsvNumericMismatches": [],
+      "basePageSummary": {
+        "strategyName": "SyntheticPrecision",
+        "startDate": "2026-01-05",
+        "endDate": "2026-01-05",
+        "startBalance": 10000,
+        "finalBalance": 9998.5,
+        "netPnL": -1.5,
+        "netPnLPct": -0.015,
+        "totalTrades": 2,
+        "winners": 1,
+        "losers": 1,
+        "winRate": 50,
+        "profitFactor": 0.6842105263157895,
+        "avgWin": 3.25,
+        "avgLoss": -4.75,
+        "maxDrawdownPct": 0.04748456751555745,
+        "losingStreak": 1,
+        "winningStreak": 1,
+        "totalFees": 1.5
+      },
+      "candidatePageSummary": {
+        "strategyName": "SyntheticPrecision",
+        "startDate": "2026-01-05",
+        "endDate": "2026-01-05",
+        "startBalance": 10000,
+        "finalBalance": 9998.5,
+        "netPnL": -1.5,
+        "netPnLPct": -0.015,
+        "totalTrades": 2,
+        "winners": 1,
+        "losers": 1,
+        "winRate": 50,
+        "profitFactor": 0.6842105263157895,
+        "avgWin": 3.25,
+        "avgLoss": -4.75,
+        "maxDrawdownPct": 0.04748456751555745,
+        "losingStreak": 1,
+        "winningStreak": 1,
+        "totalFees": 1.5
+      },
+      "candidateSavedReopenedDataIdentical": true
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "frozenAt": "2026-12-01T13:26:24.220887+00:00",
+  "baseCommit": "975d51b2f7908a06a39bf75270cc774cd27d137a",
+  "candidateTree": "a2edb45b96ce8a320caede3ef1c17b7f72b83f3a",
+  "disposition": "no introduced blocker established within focused native CSV financial precision/import/reopen scope",
+  "artifactCount": 31,
+  "artifactBytes": 1920817,
+  "files": [
+    {
+      "path": "COMPARISON.json",
+      "sha256": "7507a5ea66a5899c95344986432f608beb20eef04fcbc39ef1409fadf61f92de",
+      "bytes": 6013
+    },
+    {
+      "path": "END.json",
+      "sha256": "efda599aa61377ed8d6b4f4cfd0bbda384b9305dc490ba2fc862082f3a5ef262",
+      "bytes": 9324
+    },
+    {
+      "path": "REPORT.md",
+      "sha256": "69d45c08585e84033053b4d2ec14c36178392830517b0a28652b0ee715a5f467",
+      "bytes": 9121
+    },
+    {
+      "path": "SOURCE-ACCESS-FAILURE.json",
+      "sha256": "048f9f1b84bf82e83efbea60a5a3385fb29fbd6646f47ac826ec3a178ae40666",
+      "bytes": 1730
+    },
+    {
+      "path": "SOURCE-IDENTITY.json",
+      "sha256": "5b99c26e58646ece01c2fc7ad6ffc5179a12157898782d695a7df3c5bf6c0844",
+      "bytes": 1842
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "sha256": "c5070827c1e1d61ad80a010a646374a98aec6b21af98f62ae6ccb56704856017",
+      "bytes": 16465
+    },
+    {
+      "path": "START.json",
+      "sha256": "84007fdff0a69d53fd39474a5d87f6a8e0158da6e85485da5533407577992ef9",
+      "bytes": 6333
+    },
+    {
+      "path": "fixtures/browser-adapter-v1.cjs",
+      "sha256": "d9dde25cd048979d25e6d4e70821e04b5ce2430394c3f47f24af487e0b96fe7d",
+      "bytes": 2641
+    },
+    {
+      "path": "fixtures/recorder-flow-v1.cjs",
+      "sha256": "2b9dfefecdf05e2453eed168aad64d773e38f14c74479955f26128884ebda4f0",
+      "bytes": 7930
+    },
+    {
+      "path": "fixtures/run-isolated-v1.py",
+      "sha256": "c8997b53e9bb3c9d58718aafe731c7a6a6ddb70f3cfe3692b5ce3466db314cb5",
+      "bytes": 1116
+    },
+    {
+      "path": "fixtures/source-bundle-v1.json",
+      "sha256": "30c889c7058be5056359141690a674af46b029ff7efd88ed9276424093d1b31f",
+      "bytes": 840312
+    },
+    {
+      "path": "runs/01-base/command.json",
+      "sha256": "1f4b7851d4fd55512bd64946f52a0272205cc859a7530113189d7f4228815c61",
+      "bytes": 1906
+    },
+    {
+      "path": "runs/01-base/observations.json",
+      "sha256": "48fdca8f576d18c1f89ced5b11d7402f96fdb44e0df469331c0b61111caee284",
+      "bytes": 99506
+    },
+    {
+      "path": "runs/01-base/status.json",
+      "sha256": "8309a948a65898e0f18b4915443b7525fa6fde7a7c8819e98b39f6abaab26e27",
+      "bytes": 2020
+    },
+    {
+      "path": "runs/01-base/stderr.txt",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "runs/01-base/stdout.txt",
+      "sha256": "11fd97b3918053b49b7737080314b7262ac22607743161108e4b8785abce806a",
+      "bytes": 74107
+    },
+    {
+      "path": "runs/01-candidate/command.json",
+      "sha256": "d98e197323698afed3fcb749ae351423013bec4a5eb90856d9538d66edb1a652",
+      "bytes": 1911
+    },
+    {
+      "path": "runs/01-candidate/observations.json",
+      "sha256": "fa5aa38d212157842e233d576e547f108829706cbd2ab8007116759f82556329",
+      "bytes": 101780
+    },
+    {
+      "path": "runs/01-candidate/status.json",
+      "sha256": "117220ec9abc2a7d5f4a0bf574272b80b961b9129d7cecc1f4c08001a847a46c",
+      "bytes": 2025
+    },
+    {
+      "path": "runs/01-candidate/stderr.txt",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "runs/01-candidate/stdout.txt",
+      "sha256": "451cce09b2995bc88f0d58d3974c9627d1e5ecdad55e92b1fe31609ef755821c",
+      "bytes": 76402
+    },
+    {
+      "path": "source/base/core/BacktestRecorder.js",
+      "sha256": "4d473582d0e3cf6e4e3e3cb08b18e3bc4c3fe434cf77ffd9a33f4b060cca2dbb",
+      "bytes": 34821
+    },
+    {
+      "path": "source/base/public/command-center.html",
+      "sha256": "8456ad85e095e3166079615b7858ef60492617f70fe6d42153695afb3817a2a5",
+      "bytes": 46171
+    },
+    {
+      "path": "source/candidate/core/BacktestRecorder.js",
+      "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "bytes": 34825
+    },
+    {
+      "path": "source/candidate/public/command-center.html",
+      "sha256": "8456ad85e095e3166079615b7858ef60492617f70fe6d42153695afb3817a2a5",
+      "bytes": 46171
+    },
+    {
+      "path": "source/common/core/AtomicWrite.js",
+      "sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+      "bytes": 1724
+    },
+    {
+      "path": "source/common/core/BacktestRunner.js",
+      "sha256": "2d9ee034496f7bc571f0f2f9f876c068e3207650e722e94e6d38c8564d3ec24f",
+      "bytes": 36439
+    },
+    {
+      "path": "source/common/core/OrderExecutor.js",
+      "sha256": "f6bae8e02cde1e0a68cea5385c99ecdff9fef5fefd202206f63a0753cbc03804",
+      "bytes": 263702
+    },
+    {
+      "path": "source/common/core/PositionEffect.js",
+      "sha256": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0",
+      "bytes": 1250
+    },
+    {
+      "path": "source/common/run-empire-v2.js",
+      "sha256": "d8b46386f3963305367b032e5eeb24c60e2fb4c3fb8bdc7c04b96e2e3948c437",
+      "bytes": 191069
+    },
+    {
+      "path": "source.diff",
+      "sha256": "b673026d2b88b098af9b354af51e5380917791d7217855ba501a4a62f1bab1e0",
+      "bytes": 1973
+    }
+  ],
+  "exclusions": [
+    "FREEZE.json self-hash supplied in parent message. No author/integration packet read before this seal."
+  ]
+}

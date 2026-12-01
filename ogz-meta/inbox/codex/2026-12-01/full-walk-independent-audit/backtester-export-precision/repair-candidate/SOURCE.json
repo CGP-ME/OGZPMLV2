@@ -1,0 +1,96 @@
+{
+  "createdUtc": "2026-12-01T12:50:12.825310+00:00",
+  "phase": "authorship, not independent review",
+  "baseCommit": "74060433a4bd68f245b8f6b3a8fd5b39199e49ea",
+  "baseTree": "5871621f5d5fee03a8abf6d3b2a9fb14e73b6191",
+  "candidateTree": "90edbdc2d112fff7dae432dadea2e958f5cc7846",
+  "changedPaths": [
+    "core/BacktestRecorder.js"
+  ],
+  "baseSources": {
+    "core/BacktestRecorder.js": {
+      "blob": "a5b6f6409e220cd42e95fd474bedcd825a452d68",
+      "sha256": "4d473582d0e3cf6e4e3e3cb08b18e3bc4c3fe434cf77ffd9a33f4b060cca2dbb",
+      "bytes": 34821
+    },
+    "core/AtomicWrite.js": {
+      "blob": "0b6703368ccd36c0bea6b8e221309ef7cc856950",
+      "sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+      "bytes": 1724
+    },
+    "core/PositionEffect.js": {
+      "blob": "a37c22375049178cfd8abadbd071c235adc42bcf",
+      "sha256": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0",
+      "bytes": 1250
+    },
+    "foundation/ConfigLoader.js": {
+      "blob": "07be7cbb7247cecf92a0ee28e4aad15d8288930b",
+      "sha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+      "bytes": 267638
+    },
+    "public/command-center.html": {
+      "blob": "fe7610ecb72b2f7757108789e959c24fbf82a02f",
+      "sha256": "92673dbbb35f835a92f19482ecbec9c1924aa7da17eb53140ec595178fc72884",
+      "bytes": 44978
+    },
+    "core/BacktestRunner.js": {
+      "blob": "0c36c445354ee7d1dd88427a8e5d08a7bcd67461",
+      "sha256": "2d9ee034496f7bc571f0f2f9f876c068e3207650e722e94e6d38c8564d3ec24f",
+      "bytes": 36439
+    }
+  },
+  "candidateSources": {
+    "core/BacktestRecorder.js": {
+      "blob": "081ba492a6fc60e44f6f98df5a3ef2a1eb404e44",
+      "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "bytes": 34825
+    }
+  },
+  "privateObjectsDirectory": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-export-precision/repair-candidate/git-objects",
+  "privateObjectCount": 3,
+  "sharedGitObjectOrIndexWrites": false,
+  "sourceIdentityNote": "Three loose Git objects were written only inside the assigned packet; use GIT_ALTERNATE_OBJECT_DIRECTORIES to inspect the candidate. No index/worktree build.",
+  "priorFrozenNativeSource": {
+    "candidateTree": "a7e7591b7a18ca3680b50ace8cdae997f0d903e5",
+    "fileBytesIdenticalToNewBase": {
+      "core/BacktestRecorder.js": true,
+      "public/command-center.html": true
+    }
+  },
+  "diffSha256": "b673026d2b88b098af9b354af51e5380917791d7217855ba501a4a62f1bab1e0",
+  "staticCallerSources": {
+    "core/OrderExecutor.js": {
+      "blob": "f0a2d84404d4b4310ae026057ec241a19d480d0e",
+      "sha256": "f6bae8e02cde1e0a68cea5385c99ecdff9fef5fefd202206f63a0753cbc03804",
+      "bytes": 263702,
+      "readRanges": [
+        [
+          461,
+          468
+        ]
+      ]
+    },
+    "run-empire-v2.js": {
+      "blob": "1d74c9acd830cbff8914eaf5cf39092309e69188",
+      "sha256": "d8b46386f3963305367b032e5eeb24c60e2fb4c3fb8bdc7c04b96e2e3948c437",
+      "bytes": 191069,
+      "readRanges": [
+        [
+          738,
+          744
+        ]
+      ]
+    },
+    "tools/matrix-sweep.js": {
+      "blob": "e713f6561bf248dc629fe3df709bd44b535c1c7c",
+      "sha256": "7b282ded9859dfe5f974f622b80b0ef2ea6de6f972a5974b08e9d420638b0c08",
+      "bytes": 47930,
+      "readRanges": [
+        [
+          678,
+          700
+        ]
+      ]
+    }
+  }
+}

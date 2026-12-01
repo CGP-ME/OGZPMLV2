@@ -1,0 +1,12 @@
+{
+  "firstFixtureBuild": {
+    "exitCode": 1,
+    "reason": "Assumed prior seal key artifacts; actual key is files. The builder stopped before writing fixture/provenance or running any target methods. Complete observed failure output retained in setup-failure.txt.",
+    "resolution": "Read the sealed files entries and rehashed the two reused native artifacts against those entries; corrected builder completed."
+  },
+  "scopedSearchNoMatch": [
+    "Explicit pattern-pack candidate files did not contain native CSV filename/field readers (git grep exit 1).",
+    "Root-level JS files did not contain native CSV filenames/financial column readers (git grep exit 1)."
+  ],
+  "noProductionExecutionFailureOccurredDuringSetup": true
+}

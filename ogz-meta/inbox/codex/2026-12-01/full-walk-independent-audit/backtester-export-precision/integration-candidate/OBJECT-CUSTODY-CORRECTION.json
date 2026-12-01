@@ -1,0 +1,20 @@
+{
+  "time": "2026-12-01T13:17:00.545994+00:00",
+  "candidateTreeUnchanged": "a2edb45b96ce8a320caede3ef1c17b7f72b83f3a",
+  "cause": "Alternate-index write-tree reused the author-private core tree. Root tree existed in shared objects but the core tree remained reachable only through author alternate objects.",
+  "correction": "Imported the three exact private objects using cat-file plus hash-object; no source/index/ref change. Candidate Recorder now resolves without alternate-object environment.",
+  "objects": [
+    {
+      "object": "081ba492a6fc60e44f6f98df5a3ef2a1eb404e44",
+      "type": "blob"
+    },
+    {
+      "object": "4819418a0195cf734a3cc9a5a120c2233a707910",
+      "type": "tree"
+    },
+    {
+      "object": "90edbdc2d112fff7dae432dadea2e958f5cc7846",
+      "type": "tree"
+    }
+  ]
+}

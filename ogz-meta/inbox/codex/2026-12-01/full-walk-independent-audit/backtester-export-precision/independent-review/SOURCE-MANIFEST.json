@@ -1,0 +1,419 @@
+{
+  "createdAt": "2026-12-01T13:26:05.247211+00:00",
+  "question": "How can native CSV export misstate a recorded close financial values when an operator imports and reopens that result?",
+  "refs": {
+    "base": "975d51b2f7908a06a39bf75270cc774cd27d137a",
+    "candidate": "a2edb45b96ce8a320caede3ef1c17b7f72b83f3a"
+  },
+  "changedPaths": [
+    "core/BacktestRecorder.js"
+  ],
+  "sourceIdentityReceipt": "SOURCE-IDENTITY.json",
+  "sourceAccessCustodyReceipt": "SOURCE-ACCESS-FAILURE.json",
+  "diff": {
+    "sha256": "b673026d2b88b098af9b354af51e5380917791d7217855ba501a4a62f1bab1e0",
+    "bytes": 1973,
+    "lines": 54
+  },
+  "coverage": [
+    {
+      "path": "core/BacktestRecorder.js",
+      "ref": "975d51b2f7908a06a39bf75270cc774cd27d137a",
+      "sha256": "4d473582d0e3cf6e4e3e3cb08b18e3bc4c3fe434cf77ffd9a33f4b060cca2dbb",
+      "blob": "a5b6f6409e220cd42e95fd474bedcd825a452d68",
+      "bytes": 34821,
+      "lines": 805,
+      "variant": "base",
+      "currentReadRanges": [
+        [
+          1,
+          220
+        ],
+        [
+          221,
+          440
+        ],
+        [
+          441,
+          620
+        ],
+        [
+          621,
+          805
+        ]
+      ],
+      "fullReadThisAssignment": true,
+      "completeDiffRead": true,
+      "effectiveCoverage": "Full base plus complete candidate diff covers changed implementation. Candidate export method fully read; no separate linear reread of unchanged candidate sections claimed."
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "ref": "a2edb45b96ce8a320caede3ef1c17b7f72b83f3a",
+      "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "blob": "081ba492a6fc60e44f6f98df5a3ef2a1eb404e44",
+      "bytes": 34825,
+      "lines": 806,
+      "variant": "candidate",
+      "currentReadRanges": [
+        [
+          420,
+          562
+        ]
+      ],
+      "fullReadThisAssignment": false,
+      "completeDiffRead": true,
+      "effectiveCoverage": "Full base plus complete candidate diff covers changed implementation. Candidate export method fully read; no separate linear reread of unchanged candidate sections claimed."
+    },
+    {
+      "path": "public/command-center.html",
+      "ref": "975d51b2f7908a06a39bf75270cc774cd27d137a",
+      "sha256": "8456ad85e095e3166079615b7858ef60492617f70fe6d42153695afb3817a2a5",
+      "blob": "c7cdf65a44ad19be1f59b5f9efaf6baef2a93900",
+      "bytes": 46171,
+      "lines": 774,
+      "identicalAtCandidate": true,
+      "currentReadRanges": [
+        [
+          145,
+          220
+        ],
+        [
+          289,
+          498
+        ],
+        [
+          615,
+          645
+        ],
+        [
+          697,
+          774
+        ]
+      ],
+      "fullReadThisAssignment": false,
+      "priorFullReadReceipt": "backtester-saved-metrics/independent-review/SOURCE-MANIFEST.json",
+      "priorFullReadSha256": "8456ad85e095e3166079615b7858ef60492617f70fe6d42153695afb3817a2a5",
+      "role": "Actual native CSV parser, financial aggregation, display, save/list/reload. Complete page source previously read at this same identity."
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "ref": "975d51b2f7908a06a39bf75270cc774cd27d137a",
+      "sha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+      "blob": "07be7cbb7247cecf92a0ee28e4aad15d8288930b",
+      "bytes": 267638,
+      "lines": 4668,
+      "identicalAtCandidate": true,
+      "currentReadRanges": [],
+      "fullReadThisAssignment": false,
+      "role": "Exact isolated import/config dependency. Import search/identity verified; no full semantic re-audit in this question."
+    },
+    {
+      "path": "core/AtomicWrite.js",
+      "ref": "975d51b2f7908a06a39bf75270cc774cd27d137a",
+      "sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+      "blob": "0b6703368ccd36c0bea6b8e221309ef7cc856950",
+      "bytes": 1724,
+      "lines": 57,
+      "identicalAtCandidate": true,
+      "currentReadRanges": [
+        [
+          1,
+          57
+        ]
+      ],
+      "fullReadThisAssignment": true,
+      "role": "Actual exporter filesystem write helper."
+    },
+    {
+      "path": "core/PositionEffect.js",
+      "ref": "975d51b2f7908a06a39bf75270cc774cd27d137a",
+      "sha256": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0",
+      "blob": "a37c22375049178cfd8abadbd071c235adc42bcf",
+      "bytes": 1250,
+      "lines": 50,
+      "identicalAtCandidate": true,
+      "currentReadRanges": [
+        [
+          1,
+          50
+        ]
+      ],
+      "fullReadThisAssignment": true,
+      "role": "Actual direction/effect dependency."
+    },
+    {
+      "path": "config/internals.json",
+      "ref": "975d51b2f7908a06a39bf75270cc774cd27d137a",
+      "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "blob": "3b23b6faff2587f105ab7968475ab888b281e689",
+      "bytes": 104109,
+      "lines": 2949,
+      "identicalAtCandidate": true,
+      "currentReadRanges": [],
+      "fullReadThisAssignment": false,
+      "role": "Exact isolated import/config dependency. Import search/identity verified; no full semantic re-audit in this question."
+    },
+    {
+      "path": "config/settings.json",
+      "ref": "975d51b2f7908a06a39bf75270cc774cd27d137a",
+      "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+      "blob": "e99e9eb31779c1bf5d34270ae7475af39cb48e39",
+      "bytes": 137656,
+      "lines": 3964,
+      "identicalAtCandidate": true,
+      "currentReadRanges": [],
+      "fullReadThisAssignment": false,
+      "role": "Exact isolated import/config dependency. Import search/identity verified; no full semantic re-audit in this question."
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "ref": "975d51b2f7908a06a39bf75270cc774cd27d137a",
+      "blob": "f0a2d84404d4b4310ae026057ec241a19d480d0e",
+      "sha256": "f6bae8e02cde1e0a68cea5385c99ecdff9fef5fefd202206f63a0753cbc03804",
+      "bytes": 263702,
+      "lines": 5781,
+      "currentReadRanges": [
+        [
+          420,
+          480
+        ],
+        [
+          4655,
+          4738
+        ],
+        [
+          5270,
+          5358
+        ]
+      ],
+      "fullReadThisAssignment": false,
+      "identicalAtCandidate": true,
+      "role": "Source-only actual close-payload, Recorder construction or CSV-completion caller. Not executed in fixture."
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "ref": "975d51b2f7908a06a39bf75270cc774cd27d137a",
+      "blob": "0c36c445354ee7d1dd88427a8e5d08a7bcd67461",
+      "sha256": "2d9ee034496f7bc571f0f2f9f876c068e3207650e722e94e6d38c8564d3ec24f",
+      "bytes": 36439,
+      "lines": 742,
+      "currentReadRanges": [
+        [
+          675,
+          711
+        ]
+      ],
+      "fullReadThisAssignment": false,
+      "identicalAtCandidate": true,
+      "role": "Source-only actual close-payload, Recorder construction or CSV-completion caller. Not executed in fixture."
+    },
+    {
+      "path": "run-empire-v2.js",
+      "ref": "975d51b2f7908a06a39bf75270cc774cd27d137a",
+      "blob": "1d74c9acd830cbff8914eaf5cf39092309e69188",
+      "sha256": "d8b46386f3963305367b032e5eeb24c60e2fb4c3fb8bdc7c04b96e2e3948c437",
+      "bytes": 191069,
+      "lines": 4054,
+      "currentReadRanges": [
+        [
+          728,
+          752
+        ]
+      ],
+      "fullReadThisAssignment": false,
+      "identicalAtCandidate": true,
+      "role": "Source-only actual close-payload, Recorder construction or CSV-completion caller. Not executed in fixture."
+    }
+  ],
+  "fixtures": {
+    "browser-adapter-v1.cjs": {
+      "sha256": "d9dde25cd048979d25e6d4e70821e04b5ce2430394c3f47f24af487e0b96fe7d",
+      "bytes": 2641,
+      "lines": 57
+    },
+    "recorder-flow-v1.cjs": {
+      "sha256": "2b9dfefecdf05e2453eed168aad64d773e38f14c74479955f26128884ebda4f0",
+      "bytes": 7930,
+      "lines": 146
+    },
+    "run-isolated-v1.py": {
+      "sha256": "c8997b53e9bb3c9d58718aafe731c7a6a6ddb70f3cfe3692b5ce3466db314cb5",
+      "bytes": 1116,
+      "lines": 25
+    },
+    "source-bundle-v1.json": {
+      "sha256": "30c889c7058be5056359141690a674af46b029ff7efd88ed9276424093d1b31f",
+      "bytes": 840312,
+      "lines": 82
+    }
+  },
+  "launcher": {
+    "path": "scripts/test-isolated.py",
+    "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+    "bytes": 6207,
+    "lines": 114,
+    "fullReadPreviously": true,
+    "matchesExecutedIdentity": true
+  },
+  "executions": [
+    {
+      "variant": "base",
+      "path": "runs/01-base",
+      "startedAt": "2026-12-01T13:21:39.244809+00:00",
+      "command": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-export-precision/independent-review/fixtures/source-bundle-v1.json",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-export-precision/independent-review/fixtures/run-isolated-v1.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-export-precision/independent-review/fixtures/browser-adapter-v1.cjs",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-export-precision/independent-review/fixtures/recorder-flow-v1.cjs",
+        "--",
+        "python3",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-export-precision/independent-review/fixtures/run-isolated-v1.py",
+        "base"
+      ],
+      "fixtureHashes": {
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-export-precision/independent-review/fixtures/source-bundle-v1.json": "30c889c7058be5056359141690a674af46b029ff7efd88ed9276424093d1b31f",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-export-precision/independent-review/fixtures/run-isolated-v1.py": "c8997b53e9bb3c9d58718aafe731c7a6a6ddb70f3cfe3692b5ce3466db314cb5",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-export-precision/independent-review/fixtures/browser-adapter-v1.cjs": "d9dde25cd048979d25e6d4e70821e04b5ce2430394c3f47f24af487e0b96fe7d",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-export-precision/independent-review/fixtures/recorder-flow-v1.cjs": "2b9dfefecdf05e2453eed168aad64d773e38f14c74479955f26128884ebda4f0"
+      },
+      "launcherSha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "finishedAt": "2026-12-01T13:21:40.098035+00:00",
+      "exitCode": 0,
+      "stdoutBytes": 74107,
+      "stderrBytes": 94,
+      "artifacts": {
+        "command.json": {
+          "sha256": "1f4b7851d4fd55512bd64946f52a0272205cc859a7530113189d7f4228815c61",
+          "bytes": 1906,
+          "lines": 26
+        },
+        "observations.json": {
+          "sha256": "48fdca8f576d18c1f89ced5b11d7402f96fdb44e0df469331c0b61111caee284",
+          "bytes": 99506,
+          "lines": 1988
+        },
+        "status.json": {
+          "sha256": "8309a948a65898e0f18b4915443b7525fa6fde7a7c8819e98b39f6abaab26e27",
+          "bytes": 2020,
+          "lines": 30
+        },
+        "stderr.txt": {
+          "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+          "bytes": 94,
+          "lines": 1
+        },
+        "stdout.txt": {
+          "sha256": "11fd97b3918053b49b7737080314b7262ac22607743161108e4b8785abce806a",
+          "bytes": 74107,
+          "lines": 12
+        }
+      }
+    },
+    {
+      "variant": "candidate",
+      "path": "runs/01-candidate",
+      "startedAt": "2026-12-01T13:21:54.350522+00:00",
+      "command": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-export-precision/independent-review/fixtures/source-bundle-v1.json",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-export-precision/independent-review/fixtures/run-isolated-v1.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-export-precision/independent-review/fixtures/browser-adapter-v1.cjs",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-export-precision/independent-review/fixtures/recorder-flow-v1.cjs",
+        "--",
+        "python3",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-export-precision/independent-review/fixtures/run-isolated-v1.py",
+        "candidate"
+      ],
+      "fixtureHashes": {
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-export-precision/independent-review/fixtures/source-bundle-v1.json": "30c889c7058be5056359141690a674af46b029ff7efd88ed9276424093d1b31f",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-export-precision/independent-review/fixtures/run-isolated-v1.py": "c8997b53e9bb3c9d58718aafe731c7a6a6ddb70f3cfe3692b5ce3466db314cb5",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-export-precision/independent-review/fixtures/browser-adapter-v1.cjs": "d9dde25cd048979d25e6d4e70821e04b5ce2430394c3f47f24af487e0b96fe7d",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-export-precision/independent-review/fixtures/recorder-flow-v1.cjs": "2b9dfefecdf05e2453eed168aad64d773e38f14c74479955f26128884ebda4f0"
+      },
+      "launcherSha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "finishedAt": "2026-12-01T13:21:55.217942+00:00",
+      "exitCode": 0,
+      "stdoutBytes": 76402,
+      "stderrBytes": 94,
+      "artifacts": {
+        "command.json": {
+          "sha256": "d98e197323698afed3fcb749ae351423013bec4a5eb90856d9538d66edb1a652",
+          "bytes": 1911,
+          "lines": 26
+        },
+        "observations.json": {
+          "sha256": "fa5aa38d212157842e233d576e547f108829706cbd2ab8007116759f82556329",
+          "bytes": 101780,
+          "lines": 1988
+        },
+        "status.json": {
+          "sha256": "117220ec9abc2a7d5f4a0bf574272b80b961b9129d7cecc1f4c08001a847a46c",
+          "bytes": 2025,
+          "lines": 30
+        },
+        "stderr.txt": {
+          "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+          "bytes": 94,
+          "lines": 1
+        },
+        "stdout.txt": {
+          "sha256": "451cce09b2995bc88f0d58d3974c9627d1e5ecdad55e92b1fe31609ef755821c",
+          "bytes": 76402,
+          "lines": 12
+        }
+      }
+    }
+  ],
+  "comparisonReceipt": {
+    "sha256": "7507a5ea66a5899c95344986432f608beb20eef04fcbc39ef1409fadf61f92de",
+    "bytes": 6013,
+    "lines": 217
+  },
+  "governanceStart": "START.json",
+  "governanceEnd": "END.json",
+  "sourceSearches": [
+    {
+      "ref": "975d51b2f7908a06a39bf75270cc774cd27d137a",
+      "paths": [
+        "core/OrderExecutor.js",
+        "core/BacktestRunner.js",
+        "run-empire-v2.js"
+      ],
+      "purpose": "Recorder construction, recordTrade and exportCSV producers/callers."
+    },
+    {
+      "ref": "975d51b2f7908a06a39bf75270cc774cd27d137a",
+      "paths": [
+        "core",
+        "tools",
+        "modules",
+        "foundation",
+        "server",
+        "src",
+        "run-empire-v2.js"
+      ],
+      "pattern": ".exportCSV(",
+      "result": "core/BacktestRunner.js:698 was the scoped production caller."
+    }
+  ],
+  "methodLimits": [
+    "Actual Recorder/AtomicWrite methods not replaced. Synthetic declared close payloads do not prove live broker quantities/fees or order admission.",
+    "Actual complete page script; in-memory DOM/FileReader/localStorage adapters. Native JSON preserved; no browser layout/profile/security/quota or spreadsheet test.",
+    "No OrderExecutor/BacktestRunner/candle replay/provider/PM2 execution.",
+    "Seven changed CSV numeric fields compared with actual recorded values; page does not ingest pnl_per_share so that field is CSV-only evidence.",
+    "Prior page review familiarity disclosed; current precision author/integration evidence not read.",
+    "Git object child was initially unavailable and later restored at same IDs by parent; failure receipts retained.",
+    "Memory registry lines230-231 used only as standing scope/correctness guidance; no memory technical findings used."
+  ]
+}

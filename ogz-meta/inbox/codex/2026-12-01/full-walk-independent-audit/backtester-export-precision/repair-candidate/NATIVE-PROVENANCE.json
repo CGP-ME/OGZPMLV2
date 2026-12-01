@@ -1,0 +1,22 @@
+{
+  "nativeReport": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-export-contract/independent-review/run-v1/artifacts/native/reports/runs/1796127089107-10-csv-review-1796127085636-3-c78fd3bf-0079-4389-8a94-8224773b602d/report-TSLA.json",
+  "nativeReportSha256": "4f717f42b18a28a1628a438bc8f687a1e16ea3a8a6050f100931aa29a84bf1e8",
+  "nativeCsv": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-export-contract/independent-review/run-v1/artifacts/candidate/native-replay.csv",
+  "nativeCsvSha256": "9f9d44db2d07bb704f67aa17aa88eddfcb22fc6e6c32431d002b79d85e3973b4",
+  "priorFreeze": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-export-contract/independent-review/REVIEW-FREEZE.json",
+  "priorFreezeSha256": "08d45a09d99c138201a24ca9adf66cf74c9d8f71b3390fc1c0fb1115f4cdf0e2",
+  "reusedArtifactHashesAndLengthsMatchedPriorSeal": true,
+  "priorNativeTrades": 11,
+  "priorNativeDirections": {
+    "long": 6,
+    "short": 5
+  },
+  "priorNativePartialCloses": 0,
+  "sourceEquivalence": {
+    "candidateTree": "a7e7591b7a18ca3680b50ace8cdae997f0d903e5",
+    "fileBytesIdenticalToNewBase": {
+      "core/BacktestRecorder.js": true,
+      "public/command-center.html": true
+    }
+  }
+}

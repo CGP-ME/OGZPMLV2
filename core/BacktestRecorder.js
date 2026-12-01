@@ -487,6 +487,7 @@ class BacktestRecorder {
             'frozen_exit_policy_hash'
         ];
 
+        // Preserve recorded numeric facts; consumers format values for display.
         const rows = this.trades.map(t => [
             t.tradeNumber,
             t.tradeId,
@@ -494,8 +495,8 @@ class BacktestRecorder {
             t.exitTime,
             t.direction,
             t.positionEffect ?? '',
-            t.entryPrice.toFixed(2),
-            t.exitPrice.toFixed(2),
+            t.entryPrice,
+            t.exitPrice,
             t.stopLoss,
             t.takeProfit,
             t.size,
@@ -509,17 +510,17 @@ class BacktestRecorder {
             t.quantityUnit ?? '',
             t.entryFeeQuantity ?? '',
             t.exitFeeQuantity ?? '',
-            t.rawPnlDollars.toFixed(2),
+            t.rawPnlDollars,
             t.entryOrderFeeDollars,
             t.entryFeeDollars,
             t.exitFeeDollars,
             t.feesDollars,
-            t.netPnlDollars.toFixed(2),
-            t.netPnlPercent.toFixed(2),
+            t.netPnlDollars,
+            t.netPnlPercent,
             t.strategyName,
             t.confidence.toFixed(1),
             t.exitReason,
-            t.balanceAfter.toFixed(2),
+            t.balanceAfter,
             t.holdTimeMinutes.toFixed(1),
             // CC-A: pattern-pack dimensions
             t.dayOfWeek ?? '',
@@ -537,7 +538,7 @@ class BacktestRecorder {
             t.scopeKey ?? '',
             t.scopeKeyVersion ?? '',
             t.scopeComplete === true ? 'true' : 'false',
-            t.pnlPerShare != null ? t.pnlPerShare.toFixed(4) : '',
+            t.pnlPerShare != null ? t.pnlPerShare : '',
             t.exitType ?? '',
             t.atrAtEntry != null ? t.atrAtEntry : '',
             t.regimeAtEntry ?? '',
