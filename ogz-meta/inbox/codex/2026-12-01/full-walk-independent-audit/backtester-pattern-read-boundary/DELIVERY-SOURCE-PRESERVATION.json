@@ -1,0 +1,34 @@
+{
+  "base": "1ae7abbb67e530be9ceedfe47da0f8ba7ebe22e6",
+  "candidate": "54476bb41cee8bb4571a9a1b4dbe3518eb33a85f",
+  "files": {
+    "core/BacktestRunner.js": {
+      "beforeWorktreeSha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e",
+      "reviewedStagedSha256": "e820a6787c1b52764882485f7222252f49b4c78f110b4107049d1d9160668fe8",
+      "afterWorktreeSha256": "e820a6787c1b52764882485f7222252f49b4c78f110b4107049d1d9160668fe8"
+    },
+    "core/EnhancedPatternRecognition.js": {
+      "beforeWorktreeSha256": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+      "reviewedStagedSha256": "3358f596a02c93fd2f468c5160e44493d2db38013e3f0f1d77c8e4bf5bfb9d39",
+      "afterWorktreeSha256": "3358f596a02c93fd2f468c5160e44493d2db38013e3f0f1d77c8e4bf5bfb9d39"
+    },
+    "core/TRAIDecisionModule.js": {
+      "beforeWorktreeSha256": "b0f50bb1a43f353ce8608812815a24dc5a35f335bf69a08500b508b32209d701",
+      "reviewedStagedSha256": "8fe62ee8f07d9456cfe2bd3b7b0a8008358846f09fb245dc7c5bc05eb28f1a97",
+      "afterWorktreeSha256": "8fe62ee8f07d9456cfe2bd3b7b0a8008358846f09fb245dc7c5bc05eb28f1a97"
+    },
+    "core/TradingLoop.js": {
+      "beforeWorktreeSha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e",
+      "reviewedStagedSha256": "476b5cc1070e976fbffeab41345f6395652e5cc5e625c3c6b755097145dd84ff",
+      "afterWorktreeSha256": "b22380af3e28e1085a9dd490bed9fd6f201b46adb778408e2b312f806e98d200"
+    },
+    "core/UnifiedPatternMemory.js": {
+      "beforeWorktreeSha256": "4b097815f60dc7b86400babd89eb34ca6faabf3370bfb90e73c86e0df29ecf73",
+      "reviewedStagedSha256": "5cb8fd7cf79f3f2b7b47872f21fb733ab5dc769f78dc540518794c26d1017fb5",
+      "afterWorktreeSha256": "5cb8fd7cf79f3f2b7b47872f21fb733ab5dc769f78dc540518794c26d1017fb5"
+    }
+  },
+  "allUnrelatedTrackedBytesPreserved": true,
+  "ownPatchReverseMatchesEveryPriorWorktreeHash": true,
+  "inheritedChangelogSuffixPreserved": true
+}

@@ -1,0 +1,2046 @@
+{
+  "source": "run-3/stdout.txt",
+  "derivedAfterExecution": true,
+  "cases": [
+    {
+      "variant": "base",
+      "scenario": "backtest_default",
+      "mode": {
+        "launchProfile": "backtest-all",
+        "execution": "backtest",
+        "confirmLive": false,
+        "backtest": true,
+        "paperTrading": false,
+        "liveTrading": false,
+        "confirmLiveTrading": false,
+        "testMode": false,
+        "candleSource": "file"
+      },
+      "harvestEnabled": false,
+      "scope": {
+        "symbol": "SYNTH",
+        "timeframe": "1m",
+        "brokerId": "alpaca",
+        "accountId": "synthetic-account",
+        "accountIdSource": "fixture",
+        "assetClass": "stocks",
+        "executionMode": "backtest"
+      },
+      "initialStats": {
+        "total": 1,
+        "learning": 0,
+        "neutral": 0,
+        "promoted": 1,
+        "quarantined": 0,
+        "totalObservations": 10,
+        "totalOutcomes": 10,
+        "exactMatches": 0,
+        "dtwMatches": 0
+      },
+      "initialReads": [
+        {
+          "phase": "construct",
+          "path": "/tmp/pattern-read-review-kLGEwx/state/unified-patterns.backtest.SYNTH.json"
+        }
+      ],
+      "mapBefore": 0.41500000000000004,
+      "mapAfter": 0.5905,
+      "mapSampleThreshold": 100,
+      "outcomeResults": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "afterOutcomesStats": {
+        "total": 2,
+        "learning": 0,
+        "neutral": 0,
+        "promoted": 2,
+        "quarantined": 0,
+        "totalObservations": 20,
+        "totalOutcomes": 20,
+        "exactMatches": 9,
+        "dtwMatches": 0
+      },
+      "saveResult": {
+        "success": true,
+        "skipped": true,
+        "reason": "pattern persistence disabled"
+      },
+      "savedStats": {
+        "total": 2,
+        "learning": 0,
+        "neutral": 0,
+        "promoted": 2,
+        "quarantined": 0,
+        "totalObservations": 20,
+        "totalOutcomes": 20,
+        "exactMatches": 9,
+        "dtwMatches": 1
+      },
+      "nextStats": {
+        "total": 1,
+        "learning": 0,
+        "neutral": 0,
+        "promoted": 1,
+        "quarantined": 0,
+        "totalObservations": 10,
+        "totalOutcomes": 10,
+        "exactMatches": 0,
+        "dtwMatches": 0
+      },
+      "reads": [
+        {
+          "phase": "construct",
+          "path": "/tmp/pattern-read-review-kLGEwx/state/unified-patterns.backtest.SYNTH.json"
+        },
+        {
+          "phase": "old_decision_queries",
+          "path": "/tmp/pattern-read-review-kLGEwx/synthetic-pack.json"
+        },
+        {
+          "phase": "next_instance",
+          "path": "/tmp/pattern-read-review-kLGEwx/state/unified-patterns.backtest.SYNTH.json"
+        }
+      ],
+      "loadedSources": [
+        "brokers/BrokerRegistry.js",
+        "core/AssetRegistry.js",
+        "core/AtomicWrite.js",
+        "core/BacktestRecorder.js",
+        "core/BacktestRunner.js",
+        "core/CandleHelper.js",
+        "core/CandlePatternDetector.js",
+        "core/CandleProcessor.js",
+        "core/CandleStore.js",
+        "core/ContractValidator.js",
+        "core/DataFileInstrument.js",
+        "core/DecisionAutopsyLogger.js",
+        "core/DecisionLedgerLogger.js",
+        "core/EnhancedPatternRecognition.js",
+        "core/ExitContractManager.js",
+        "core/FeatureExtractor.js",
+        "core/FeatureFlagManager.js",
+        "core/FeeModel.js",
+        "core/IndicatorCalculator.js",
+        "core/OptimizedIndicators.js",
+        "core/OrderExecutor.js",
+        "core/OutputPaths.js",
+        "core/PatternMaturity.js",
+        "core/PatternScope.js",
+        "core/PolicyBuilder.js",
+        "core/PositionEffect.js",
+        "core/ProfitExitPlanner.js",
+        "core/RegimeDetector.js",
+        "core/StateManager.js",
+        "core/TRAIDecisionModule.js",
+        "core/TRAIPatternIntegration.js",
+        "core/Telemetry.js",
+        "core/TraceSpine.js",
+        "core/TradeNarrator.js",
+        "core/TradingLoop.js",
+        "core/TwoPoleOscillator.js",
+        "core/UnifiedPatternMemory.js",
+        "core/dto/ExitContractOwnership.js",
+        "core/dto/FrozenExitPolicy.js",
+        "core/exit/BreakEvenManager.js",
+        "core/exit/MaxHoldChecker.js",
+        "core/exit/StopLossChecker.js",
+        "core/exit/TakeProfitChecker.js",
+        "foundation/ConfigLoader.js",
+        "foundation/MarketCalendar.js",
+        "foundation/ohlc-normalize.js",
+        "ogz-meta/claudito-logger.js"
+      ],
+      "queries": {
+        "oldQueries": {
+          "confidence": {
+            "confidence": 1,
+            "source": "learned_success",
+            "status": "promoted",
+            "stats": {
+              "symbol": "SYNTH",
+              "brokerId": "alpaca",
+              "accountId": "synthetic-account",
+              "assetClass": "stocks",
+              "executionMode": "backtest",
+              "timeframe": "1m",
+              "scopeKey": "backtest:alpaca:synthetic-account:stocks:SYNTH:1m",
+              "totalTrades": 10,
+              "wins": 10,
+              "losses": 0,
+              "winRate": 1,
+              "avgPnL": 2,
+              "timesSeen": 10,
+              "status": "promoted",
+              "firstSeen": 1796122133444,
+              "lastSeen": 1796122133446,
+              "age": 13
+            }
+          },
+          "similar": 1,
+          "evaluation": {
+            "confidence": 1,
+            "direction": "buy",
+            "reason": "learned_success",
+            "quality": 1,
+            "bestMatch": {
+              "pattern": "DTW_MATCH",
+              "symbol": "SYNTH",
+              "brokerId": "alpaca",
+              "accountId": "synthetic-account",
+              "assetClass": "stocks",
+              "executionMode": "backtest",
+              "timeframe": "1m",
+              "scopeKey": "backtest:alpaca:synthetic-account:stocks:SYNTH:1m",
+              "totalTrades": 10,
+              "wins": 10,
+              "losses": 0,
+              "winRate": 1,
+              "avgPnL": 2,
+              "timesSeen": 10,
+              "status": "promoted",
+              "firstSeen": 1796122133444,
+              "lastSeen": 1796122133446,
+              "age": 14
+            },
+            "timesSeen": 10,
+            "winRate": 1,
+            "avgPnL": 2
+          },
+          "fast": {
+            "confidence": 1,
+            "direction": "buy",
+            "exactMatch": true,
+            "timesSeen": 10,
+            "winRate": 1,
+            "avgPnL": 2,
+            "reason": "FAST: Exact match, 10 trades, 100.0% WR",
+            "fastPath": true
+          },
+          "avoid": false,
+          "promoted": true
+        },
+        "ownQueries": {
+          "confidence": {
+            "confidence": 1,
+            "source": "learned_success",
+            "status": "promoted",
+            "stats": {
+              "symbol": "SYNTH",
+              "brokerId": "alpaca",
+              "accountId": "synthetic-account",
+              "assetClass": "stocks",
+              "executionMode": "backtest",
+              "timeframe": "1m",
+              "scopeKey": "backtest:alpaca:synthetic-account:stocks:SYNTH:1m",
+              "totalTrades": 10,
+              "wins": 10,
+              "losses": 0,
+              "winRate": 1,
+              "avgPnL": 1,
+              "timesSeen": 10,
+              "status": "promoted",
+              "firstSeen": 1796122133495,
+              "lastSeen": 1796122133498,
+              "age": 3
+            }
+          },
+          "similar": 2,
+          "evaluation": {
+            "confidence": 1,
+            "direction": "buy",
+            "reason": "learned_success",
+            "quality": 1,
+            "bestMatch": {
+              "pattern": "DTW_MATCH",
+              "symbol": "SYNTH",
+              "brokerId": "alpaca",
+              "accountId": "synthetic-account",
+              "assetClass": "stocks",
+              "executionMode": "backtest",
+              "timeframe": "1m",
+              "scopeKey": "backtest:alpaca:synthetic-account:stocks:SYNTH:1m",
+              "totalTrades": 10,
+              "wins": 10,
+              "losses": 0,
+              "winRate": 1,
+              "avgPnL": 1,
+              "timesSeen": 10,
+              "status": "promoted",
+              "firstSeen": 1796122133495,
+              "lastSeen": 1796122133498,
+              "age": 4
+            },
+            "timesSeen": 10,
+            "winRate": 1,
+            "avgPnL": 1
+          },
+          "fast": {
+            "confidence": 1,
+            "direction": "buy",
+            "exactMatch": true,
+            "timesSeen": 10,
+            "winRate": 1,
+            "avgPnL": 1,
+            "reason": "FAST: Exact match, 10 trades, 100.0% WR",
+            "fastPath": true
+          },
+          "avoid": false,
+          "promoted": true
+        }
+      },
+      "traiDecision": {
+        "mode": "passive",
+        "originalConfidence": 0.4,
+        "traiConfidence": 0.95,
+        "finalConfidence": 0.4,
+        "patternEval": {
+          "confidenceMultiplier": 1.6,
+          "matchedPatterns": [
+            {
+              "id": "SYNTHETIC-PACK",
+              "dimensions": {
+                "direction": "BUY"
+              },
+              "stats": {
+                "trades": 10
+              },
+              "boost": 1.6
+            }
+          ],
+          "matchedAntiPatterns": [],
+          "patternBoost": 1.6,
+          "patternPenalty": 1,
+          "recommendation": "boost",
+          "adjustedConfidence": 0.6
+        },
+        "patternMemoryPolicy": null,
+        "reasoning": "Buy signal: 40.0% base -> 40.0% final (TRAI observed 95.0%). Risk: 25.0%. Favorable conditions detected. Market: RSI 50.0, sideways trend, 0.010 volatility."
+      },
+      "disk": {
+        "containsSeed": true,
+        "patternCount": 1,
+        "stats": {
+          "observations": 10,
+          "outcomes": 10,
+          "promoted": 1,
+          "quarantined": 0,
+          "dtwMatches": 0,
+          "exactMatches": 0,
+          "lastPruneTime": 0
+        }
+      },
+      "gathered": {
+        "patterns": [
+          {
+            "name": "DTW_MATCH",
+            "confidence": 0.9556400091417129,
+            "direction": "buy",
+            "signature": "[0.5,0.1,1,2.15,0,0.2,0.1,0,0]",
+            "features": [
+              0.5,
+              0.1,
+              1,
+              2.148591074927033,
+              9.515157092363311e-05,
+              0.20000000000000284,
+              0.09242144177449957,
+              0.00561797752808979,
+              0
+            ],
+            "quality": 1,
+            "isNew": true,
+            "reason": "dtw_success"
+          }
+        ],
+        "broadcasts": 1
+      },
+      "replay": {
+        "result": {
+          "success": true,
+          "exitCode": 0,
+          "errors": 0,
+          "executionErrors": 0,
+          "windowEndErrors": 0,
+          "reportSaved": true,
+          "candlesProcessed": 3,
+          "expectedCandles": 3
+        },
+        "cycles": 3,
+        "stored": 3,
+        "reports": [
+          {
+            "path": "/tmp/pattern-read-review-kLGEwx/reports/runs/1796122133553-3-independent-pattern-read-01812b23-eda4-4e9e-8c3e-0f485c01041f/report-SYNTH.json",
+            "patternMemory": null
+          }
+        ]
+      }
+    },
+    {
+      "variant": "base",
+      "scenario": "backtest_harvest",
+      "mode": {
+        "launchProfile": "backtest-all",
+        "execution": "backtest",
+        "confirmLive": false,
+        "backtest": true,
+        "paperTrading": false,
+        "liveTrading": false,
+        "confirmLiveTrading": false,
+        "testMode": false,
+        "candleSource": "file"
+      },
+      "harvestEnabled": true,
+      "scope": {
+        "symbol": "SYNTH",
+        "timeframe": "1m",
+        "brokerId": "alpaca",
+        "accountId": "synthetic-account",
+        "accountIdSource": "fixture",
+        "assetClass": "stocks",
+        "executionMode": "backtest"
+      },
+      "initialStats": {
+        "total": 1,
+        "learning": 0,
+        "neutral": 0,
+        "promoted": 1,
+        "quarantined": 0,
+        "totalObservations": 10,
+        "totalOutcomes": 10,
+        "exactMatches": 0,
+        "dtwMatches": 0
+      },
+      "initialReads": [
+        {
+          "phase": "construct",
+          "path": "/tmp/pattern-read-review-IGwzyI/state/unified-patterns.backtest.SYNTH.json"
+        }
+      ],
+      "mapBefore": 0.41500000000000004,
+      "mapAfter": 0.5905,
+      "mapSampleThreshold": 100,
+      "outcomeResults": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "afterOutcomesStats": {
+        "total": 2,
+        "learning": 0,
+        "neutral": 0,
+        "promoted": 2,
+        "quarantined": 0,
+        "totalObservations": 20,
+        "totalOutcomes": 20,
+        "exactMatches": 9,
+        "dtwMatches": 0
+      },
+      "saveResult": {
+        "success": true,
+        "result": "/tmp/pattern-read-review-IGwzyI/state/unified-patterns.backtest.SYNTH.json"
+      },
+      "savedStats": {
+        "total": 3,
+        "learning": 1,
+        "neutral": 0,
+        "promoted": 2,
+        "quarantined": 0,
+        "totalObservations": 21,
+        "totalOutcomes": 20,
+        "exactMatches": 9,
+        "dtwMatches": 1
+      },
+      "nextStats": {
+        "total": 3,
+        "learning": 1,
+        "neutral": 0,
+        "promoted": 2,
+        "quarantined": 0,
+        "totalObservations": 21,
+        "totalOutcomes": 20,
+        "exactMatches": 9,
+        "dtwMatches": 1
+      },
+      "reads": [
+        {
+          "phase": "construct",
+          "path": "/tmp/pattern-read-review-IGwzyI/state/unified-patterns.backtest.SYNTH.json"
+        },
+        {
+          "phase": "old_decision_queries",
+          "path": "/tmp/pattern-read-review-IGwzyI/synthetic-pack.json"
+        },
+        {
+          "phase": "save",
+          "path": "/tmp/pattern-read-review-IGwzyI/state/unified-patterns.backtest.SYNTH.json"
+        },
+        {
+          "phase": "next_instance",
+          "path": "/tmp/pattern-read-review-IGwzyI/state/unified-patterns.backtest.SYNTH.json"
+        }
+      ],
+      "loadedSources": [
+        "brokers/BrokerRegistry.js",
+        "core/AssetRegistry.js",
+        "core/AtomicWrite.js",
+        "core/BacktestRecorder.js",
+        "core/BacktestRunner.js",
+        "core/CandleHelper.js",
+        "core/CandlePatternDetector.js",
+        "core/CandleProcessor.js",
+        "core/CandleStore.js",
+        "core/ContractValidator.js",
+        "core/DataFileInstrument.js",
+        "core/DecisionAutopsyLogger.js",
+        "core/DecisionLedgerLogger.js",
+        "core/EnhancedPatternRecognition.js",
+        "core/ExitContractManager.js",
+        "core/FeatureExtractor.js",
+        "core/FeatureFlagManager.js",
+        "core/FeeModel.js",
+        "core/IndicatorCalculator.js",
+        "core/OptimizedIndicators.js",
+        "core/OrderExecutor.js",
+        "core/OutputPaths.js",
+        "core/PatternMaturity.js",
+        "core/PatternScope.js",
+        "core/PolicyBuilder.js",
+        "core/PositionEffect.js",
+        "core/ProfitExitPlanner.js",
+        "core/RegimeDetector.js",
+        "core/StateManager.js",
+        "core/TRAIDecisionModule.js",
+        "core/TRAIPatternIntegration.js",
+        "core/Telemetry.js",
+        "core/TraceSpine.js",
+        "core/TradeNarrator.js",
+        "core/TradingLoop.js",
+        "core/TwoPoleOscillator.js",
+        "core/UnifiedPatternMemory.js",
+        "core/dto/ExitContractOwnership.js",
+        "core/dto/FrozenExitPolicy.js",
+        "core/exit/BreakEvenManager.js",
+        "core/exit/MaxHoldChecker.js",
+        "core/exit/StopLossChecker.js",
+        "core/exit/TakeProfitChecker.js",
+        "foundation/ConfigLoader.js",
+        "foundation/MarketCalendar.js",
+        "foundation/ohlc-normalize.js",
+        "ogz-meta/claudito-logger.js"
+      ],
+      "queries": {
+        "oldQueries": {
+          "confidence": {
+            "confidence": 1,
+            "source": "learned_success",
+            "status": "promoted",
+            "stats": {
+              "symbol": "SYNTH",
+              "brokerId": "alpaca",
+              "accountId": "synthetic-account",
+              "assetClass": "stocks",
+              "executionMode": "backtest",
+              "timeframe": "1m",
+              "scopeKey": "backtest:alpaca:synthetic-account:stocks:SYNTH:1m",
+              "totalTrades": 10,
+              "wins": 10,
+              "losses": 0,
+              "winRate": 1,
+              "avgPnL": 2,
+              "timesSeen": 10,
+              "status": "promoted",
+              "firstSeen": 1796122134016,
+              "lastSeen": 1796122134018,
+              "age": 12
+            }
+          },
+          "similar": 1,
+          "evaluation": {
+            "confidence": 1,
+            "direction": "buy",
+            "reason": "learned_success",
+            "quality": 1,
+            "bestMatch": {
+              "pattern": "DTW_MATCH",
+              "symbol": "SYNTH",
+              "brokerId": "alpaca",
+              "accountId": "synthetic-account",
+              "assetClass": "stocks",
+              "executionMode": "backtest",
+              "timeframe": "1m",
+              "scopeKey": "backtest:alpaca:synthetic-account:stocks:SYNTH:1m",
+              "totalTrades": 10,
+              "wins": 10,
+              "losses": 0,
+              "winRate": 1,
+              "avgPnL": 2,
+              "timesSeen": 10,
+              "status": "promoted",
+              "firstSeen": 1796122134016,
+              "lastSeen": 1796122134018,
+              "age": 13
+            },
+            "timesSeen": 10,
+            "winRate": 1,
+            "avgPnL": 2
+          },
+          "fast": {
+            "confidence": 1,
+            "direction": "buy",
+            "exactMatch": true,
+            "timesSeen": 10,
+            "winRate": 1,
+            "avgPnL": 2,
+            "reason": "FAST: Exact match, 10 trades, 100.0% WR",
+            "fastPath": true
+          },
+          "avoid": false,
+          "promoted": true
+        },
+        "ownQueries": {
+          "confidence": {
+            "confidence": 1,
+            "source": "learned_success",
+            "status": "promoted",
+            "stats": {
+              "symbol": "SYNTH",
+              "brokerId": "alpaca",
+              "accountId": "synthetic-account",
+              "assetClass": "stocks",
+              "executionMode": "backtest",
+              "timeframe": "1m",
+              "scopeKey": "backtest:alpaca:synthetic-account:stocks:SYNTH:1m",
+              "totalTrades": 10,
+              "wins": 10,
+              "losses": 0,
+              "winRate": 1,
+              "avgPnL": 1,
+              "timesSeen": 10,
+              "status": "promoted",
+              "firstSeen": 1796122134074,
+              "lastSeen": 1796122134077,
+              "age": 4
+            }
+          },
+          "similar": 2,
+          "evaluation": {
+            "confidence": 1,
+            "direction": "buy",
+            "reason": "learned_success",
+            "quality": 1,
+            "bestMatch": {
+              "pattern": "DTW_MATCH",
+              "symbol": "SYNTH",
+              "brokerId": "alpaca",
+              "accountId": "synthetic-account",
+              "assetClass": "stocks",
+              "executionMode": "backtest",
+              "timeframe": "1m",
+              "scopeKey": "backtest:alpaca:synthetic-account:stocks:SYNTH:1m",
+              "totalTrades": 10,
+              "wins": 10,
+              "losses": 0,
+              "winRate": 1,
+              "avgPnL": 1,
+              "timesSeen": 10,
+              "status": "promoted",
+              "firstSeen": 1796122134074,
+              "lastSeen": 1796122134077,
+              "age": 4
+            },
+            "timesSeen": 10,
+            "winRate": 1,
+            "avgPnL": 1
+          },
+          "fast": {
+            "confidence": 1,
+            "direction": "buy",
+            "exactMatch": true,
+            "timesSeen": 10,
+            "winRate": 1,
+            "avgPnL": 1,
+            "reason": "FAST: Exact match, 10 trades, 100.0% WR",
+            "fastPath": true
+          },
+          "avoid": false,
+          "promoted": true
+        }
+      },
+      "traiDecision": {
+        "mode": "passive",
+        "originalConfidence": 0.4,
+        "traiConfidence": 0.95,
+        "finalConfidence": 0.4,
+        "patternEval": {
+          "confidenceMultiplier": 1.6,
+          "matchedPatterns": [
+            {
+              "id": "SYNTHETIC-PACK",
+              "dimensions": {
+                "direction": "BUY"
+              },
+              "stats": {
+                "trades": 10
+              },
+              "boost": 1.6
+            }
+          ],
+          "matchedAntiPatterns": [],
+          "patternBoost": 1.6,
+          "patternPenalty": 1,
+          "recommendation": "boost",
+          "adjustedConfidence": 0.6
+        },
+        "patternMemoryPolicy": null,
+        "reasoning": "Buy signal: 40.0% base -> 40.0% final (TRAI observed 95.0%). Risk: 25.0%. Favorable conditions detected. Market: RSI 50.0, sideways trend, 0.010 volatility."
+      },
+      "disk": {
+        "containsSeed": true,
+        "patternCount": 3,
+        "stats": {
+          "observations": 21,
+          "outcomes": 20,
+          "promoted": 2,
+          "quarantined": 0,
+          "dtwMatches": 1,
+          "exactMatches": 9,
+          "lastPruneTime": 0
+        }
+      },
+      "gathered": {
+        "patterns": [
+          {
+            "name": "DTW_MATCH",
+            "confidence": 0.9556400091417129,
+            "direction": "buy",
+            "signature": "[0.5,0.1,1,2.15,0,0.2,0.1,0,0]",
+            "features": [
+              0.5,
+              0.1,
+              1,
+              2.148591074927033,
+              9.515157092363311e-05,
+              0.20000000000000284,
+              0.09242144177449957,
+              0.00561797752808979,
+              0
+            ],
+            "quality": 1,
+            "isNew": true,
+            "reason": "dtw_success",
+            "sampleCount": 1,
+            "samples": 1,
+            "maturity": "New"
+          }
+        ],
+        "broadcasts": 1
+      },
+      "replay": {
+        "result": {
+          "success": true,
+          "exitCode": 0,
+          "errors": 0,
+          "executionErrors": 0,
+          "windowEndErrors": 0,
+          "reportSaved": true,
+          "candlesProcessed": 3,
+          "expectedCandles": 3
+        },
+        "cycles": 3,
+        "stored": 3,
+        "reports": [
+          {
+            "path": "/tmp/pattern-read-review-IGwzyI/reports/runs/1796122134140-14-independent-pattern-read-b09c7fb5-0b5d-4b90-9c0e-24e29766a9ba/report-SYNTH.json",
+            "patternMemory": null
+          }
+        ]
+      }
+    },
+    {
+      "variant": "base",
+      "scenario": "paper",
+      "mode": {
+        "launchProfile": "paper",
+        "execution": "paper",
+        "confirmLive": false,
+        "backtest": false,
+        "paperTrading": true,
+        "liveTrading": false,
+        "confirmLiveTrading": false,
+        "testMode": false,
+        "candleSource": "live"
+      },
+      "harvestEnabled": false,
+      "scope": {
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": "alpaca",
+        "accountId": "synthetic-account",
+        "accountIdSource": "fixture",
+        "assetClass": "stocks",
+        "executionMode": "paper"
+      },
+      "initialStats": {
+        "total": 1,
+        "learning": 0,
+        "neutral": 0,
+        "promoted": 1,
+        "quarantined": 0,
+        "totalObservations": 10,
+        "totalOutcomes": 10,
+        "exactMatches": 0,
+        "dtwMatches": 0
+      },
+      "initialReads": [
+        {
+          "phase": "construct",
+          "path": "/tmp/pattern-read-review-s2x7Dn/state/unified-patterns.paper.stocks.json"
+        }
+      ],
+      "mapBefore": 0.41500000000000004,
+      "mapAfter": 0.5905,
+      "mapSampleThreshold": 100,
+      "outcomeResults": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "afterOutcomesStats": {
+        "total": 2,
+        "learning": 0,
+        "neutral": 0,
+        "promoted": 2,
+        "quarantined": 0,
+        "totalObservations": 20,
+        "totalOutcomes": 20,
+        "exactMatches": 9,
+        "dtwMatches": 0
+      },
+      "saveResult": {
+        "success": true,
+        "result": "/tmp/pattern-read-review-s2x7Dn/state/unified-patterns.paper.stocks.json"
+      },
+      "savedStats": {
+        "total": 3,
+        "learning": 1,
+        "neutral": 0,
+        "promoted": 2,
+        "quarantined": 0,
+        "totalObservations": 21,
+        "totalOutcomes": 20,
+        "exactMatches": 9,
+        "dtwMatches": 1
+      },
+      "nextStats": {
+        "total": 3,
+        "learning": 1,
+        "neutral": 0,
+        "promoted": 2,
+        "quarantined": 0,
+        "totalObservations": 21,
+        "totalOutcomes": 20,
+        "exactMatches": 9,
+        "dtwMatches": 1
+      },
+      "reads": [
+        {
+          "phase": "construct",
+          "path": "/tmp/pattern-read-review-s2x7Dn/state/unified-patterns.paper.stocks.json"
+        },
+        {
+          "phase": "old_decision_queries",
+          "path": "/tmp/pattern-read-review-s2x7Dn/synthetic-pack.json"
+        },
+        {
+          "phase": "save",
+          "path": "/tmp/pattern-read-review-s2x7Dn/state/unified-patterns.paper.stocks.json"
+        },
+        {
+          "phase": "next_instance",
+          "path": "/tmp/pattern-read-review-s2x7Dn/state/unified-patterns.paper.stocks.json"
+        }
+      ],
+      "loadedSources": [
+        "brokers/BrokerRegistry.js",
+        "core/AtomicWrite.js",
+        "core/CandleHelper.js",
+        "core/CandlePatternDetector.js",
+        "core/ContractValidator.js",
+        "core/DecisionAutopsyLogger.js",
+        "core/EnhancedPatternRecognition.js",
+        "core/ExitContractManager.js",
+        "core/FeatureExtractor.js",
+        "core/FeatureFlagManager.js",
+        "core/FeeModel.js",
+        "core/IndicatorCalculator.js",
+        "core/OptimizedIndicators.js",
+        "core/OrderExecutor.js",
+        "core/OutputPaths.js",
+        "core/PatternMaturity.js",
+        "core/PatternScope.js",
+        "core/PolicyBuilder.js",
+        "core/PositionEffect.js",
+        "core/ProfitExitPlanner.js",
+        "core/RegimeDetector.js",
+        "core/StateManager.js",
+        "core/TRAIDecisionModule.js",
+        "core/TRAIPatternIntegration.js",
+        "core/Telemetry.js",
+        "core/TraceSpine.js",
+        "core/TradeNarrator.js",
+        "core/TradingLoop.js",
+        "core/TwoPoleOscillator.js",
+        "core/UnifiedPatternMemory.js",
+        "core/dto/ExitContractOwnership.js",
+        "core/dto/FrozenExitPolicy.js",
+        "core/exit/BreakEvenManager.js",
+        "core/exit/MaxHoldChecker.js",
+        "core/exit/StopLossChecker.js",
+        "core/exit/TakeProfitChecker.js",
+        "foundation/ConfigLoader.js",
+        "ogz-meta/claudito-logger.js"
+      ],
+      "queries": {
+        "oldQueries": {
+          "confidence": {
+            "confidence": 1,
+            "source": "learned_success",
+            "status": "promoted",
+            "stats": {
+              "symbol": "TSLA",
+              "brokerId": "alpaca",
+              "accountId": "synthetic-account",
+              "assetClass": "stocks",
+              "executionMode": "paper",
+              "timeframe": "15m",
+              "scopeKey": "paper:alpaca:synthetic-account:stocks:TSLA:15m",
+              "totalTrades": 10,
+              "wins": 10,
+              "losses": 0,
+              "winRate": 1,
+              "avgPnL": 2,
+              "timesSeen": 10,
+              "status": "promoted",
+              "firstSeen": 1796122134615,
+              "lastSeen": 1796122134617,
+              "age": 12
+            }
+          },
+          "similar": 1,
+          "evaluation": {
+            "confidence": 1,
+            "direction": "buy",
+            "reason": "learned_success",
+            "quality": 1,
+            "bestMatch": {
+              "pattern": "DTW_MATCH",
+              "symbol": "TSLA",
+              "brokerId": "alpaca",
+              "accountId": "synthetic-account",
+              "assetClass": "stocks",
+              "executionMode": "paper",
+              "timeframe": "15m",
+              "scopeKey": "paper:alpaca:synthetic-account:stocks:TSLA:15m",
+              "totalTrades": 10,
+              "wins": 10,
+              "losses": 0,
+              "winRate": 1,
+              "avgPnL": 2,
+              "timesSeen": 10,
+              "status": "promoted",
+              "firstSeen": 1796122134615,
+              "lastSeen": 1796122134617,
+              "age": 13
+            },
+            "timesSeen": 10,
+            "winRate": 1,
+            "avgPnL": 2
+          },
+          "fast": {
+            "confidence": 1,
+            "direction": "buy",
+            "exactMatch": true,
+            "timesSeen": 10,
+            "winRate": 1,
+            "avgPnL": 2,
+            "reason": "FAST: Exact match, 10 trades, 100.0% WR",
+            "fastPath": true
+          },
+          "avoid": false,
+          "promoted": true
+        },
+        "ownQueries": {
+          "confidence": {
+            "confidence": 1,
+            "source": "learned_success",
+            "status": "promoted",
+            "stats": {
+              "symbol": "TSLA",
+              "brokerId": "alpaca",
+              "accountId": "synthetic-account",
+              "assetClass": "stocks",
+              "executionMode": "paper",
+              "timeframe": "15m",
+              "scopeKey": "paper:alpaca:synthetic-account:stocks:TSLA:15m",
+              "totalTrades": 10,
+              "wins": 10,
+              "losses": 0,
+              "winRate": 1,
+              "avgPnL": 1,
+              "timesSeen": 10,
+              "status": "promoted",
+              "firstSeen": 1796122134671,
+              "lastSeen": 1796122134674,
+              "age": 3
+            }
+          },
+          "similar": 2,
+          "evaluation": {
+            "confidence": 1,
+            "direction": "buy",
+            "reason": "learned_success",
+            "quality": 1,
+            "bestMatch": {
+              "pattern": "DTW_MATCH",
+              "symbol": "TSLA",
+              "brokerId": "alpaca",
+              "accountId": "synthetic-account",
+              "assetClass": "stocks",
+              "executionMode": "paper",
+              "timeframe": "15m",
+              "scopeKey": "paper:alpaca:synthetic-account:stocks:TSLA:15m",
+              "totalTrades": 10,
+              "wins": 10,
+              "losses": 0,
+              "winRate": 1,
+              "avgPnL": 1,
+              "timesSeen": 10,
+              "status": "promoted",
+              "firstSeen": 1796122134671,
+              "lastSeen": 1796122134674,
+              "age": 4
+            },
+            "timesSeen": 10,
+            "winRate": 1,
+            "avgPnL": 1
+          },
+          "fast": {
+            "confidence": 1,
+            "direction": "buy",
+            "exactMatch": true,
+            "timesSeen": 10,
+            "winRate": 1,
+            "avgPnL": 1,
+            "reason": "FAST: Exact match, 10 trades, 100.0% WR",
+            "fastPath": true
+          },
+          "avoid": false,
+          "promoted": true
+        }
+      },
+      "traiDecision": {
+        "mode": "passive",
+        "originalConfidence": 0.4,
+        "traiConfidence": 0.95,
+        "finalConfidence": 0.4,
+        "patternEval": {
+          "confidenceMultiplier": 1.6,
+          "matchedPatterns": [
+            {
+              "id": "SYNTHETIC-PACK",
+              "dimensions": {
+                "direction": "BUY"
+              },
+              "stats": {
+                "trades": 10
+              },
+              "boost": 1.6
+            }
+          ],
+          "matchedAntiPatterns": [],
+          "patternBoost": 1.6,
+          "patternPenalty": 1,
+          "recommendation": "boost",
+          "adjustedConfidence": 0.6
+        },
+        "patternMemoryPolicy": null,
+        "reasoning": "Buy signal: 40.0% base -> 40.0% final (TRAI observed 95.0%). Risk: 25.0%. Favorable conditions detected. Market: RSI 50.0, sideways trend, 0.010 volatility."
+      },
+      "disk": {
+        "containsSeed": true,
+        "patternCount": 3,
+        "stats": {
+          "observations": 21,
+          "outcomes": 20,
+          "promoted": 2,
+          "quarantined": 0,
+          "dtwMatches": 1,
+          "exactMatches": 9,
+          "lastPruneTime": 0
+        }
+      },
+      "gathered": {
+        "patterns": [
+          {
+            "name": "DTW_MATCH",
+            "confidence": 0.9556400091417129,
+            "direction": "buy",
+            "signature": "[0.5,0.1,1,2.15,0,0.2,0.1,0,0]",
+            "features": [
+              0.5,
+              0.1,
+              1,
+              2.148591074927033,
+              9.515157092363311e-05,
+              0.20000000000000284,
+              0.09242144177449957,
+              0.00561797752808979,
+              0
+            ],
+            "quality": 1,
+            "isNew": true,
+            "reason": "dtw_success",
+            "sampleCount": 1,
+            "samples": 1,
+            "maturity": "New"
+          }
+        ],
+        "broadcasts": 1
+      },
+      "replay": null
+    },
+    {
+      "variant": "candidate",
+      "scenario": "backtest_default",
+      "mode": {
+        "launchProfile": "backtest-all",
+        "execution": "backtest",
+        "confirmLive": false,
+        "backtest": true,
+        "paperTrading": false,
+        "liveTrading": false,
+        "confirmLiveTrading": false,
+        "testMode": false,
+        "candleSource": "file"
+      },
+      "harvestEnabled": false,
+      "scope": {
+        "symbol": "SYNTH",
+        "timeframe": "1m",
+        "brokerId": "alpaca",
+        "accountId": "synthetic-account",
+        "accountIdSource": "fixture",
+        "assetClass": "stocks",
+        "executionMode": "backtest"
+      },
+      "initialStats": {
+        "decisionReadsEnabled": false,
+        "policy": "backtest_harvest_only",
+        "total": 0,
+        "learning": 0,
+        "neutral": 0,
+        "promoted": 0,
+        "quarantined": 0,
+        "totalObservations": 0,
+        "totalOutcomes": 0,
+        "exactMatches": 0,
+        "dtwMatches": 0
+      },
+      "initialReads": [],
+      "mapBefore": 0.41500000000000004,
+      "mapAfter": 0.41500000000000004,
+      "mapSampleThreshold": 100,
+      "outcomeResults": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "afterOutcomesStats": {
+        "decisionReadsEnabled": false,
+        "policy": "backtest_harvest_only",
+        "total": 1,
+        "learning": 0,
+        "neutral": 0,
+        "promoted": 1,
+        "quarantined": 0,
+        "totalObservations": 10,
+        "totalOutcomes": 10,
+        "exactMatches": 0,
+        "dtwMatches": 0
+      },
+      "saveResult": {
+        "success": true,
+        "skipped": true,
+        "reason": "pattern persistence disabled"
+      },
+      "savedStats": {
+        "decisionReadsEnabled": false,
+        "policy": "backtest_harvest_only",
+        "total": 1,
+        "learning": 0,
+        "neutral": 0,
+        "promoted": 1,
+        "quarantined": 0,
+        "totalObservations": 10,
+        "totalOutcomes": 10,
+        "exactMatches": 0,
+        "dtwMatches": 0
+      },
+      "nextStats": {
+        "decisionReadsEnabled": false,
+        "policy": "backtest_harvest_only",
+        "total": 0,
+        "learning": 0,
+        "neutral": 0,
+        "promoted": 0,
+        "quarantined": 0,
+        "totalObservations": 0,
+        "totalOutcomes": 0,
+        "exactMatches": 0,
+        "dtwMatches": 0
+      },
+      "reads": [],
+      "loadedSources": [
+        "brokers/BrokerRegistry.js",
+        "core/AssetRegistry.js",
+        "core/AtomicWrite.js",
+        "core/BacktestRecorder.js",
+        "core/BacktestRunner.js",
+        "core/CandleHelper.js",
+        "core/CandlePatternDetector.js",
+        "core/CandleProcessor.js",
+        "core/CandleStore.js",
+        "core/ContractValidator.js",
+        "core/DataFileInstrument.js",
+        "core/DecisionAutopsyLogger.js",
+        "core/DecisionLedgerLogger.js",
+        "core/EnhancedPatternRecognition.js",
+        "core/ExitContractManager.js",
+        "core/FeatureExtractor.js",
+        "core/FeatureFlagManager.js",
+        "core/FeeModel.js",
+        "core/IndicatorCalculator.js",
+        "core/OptimizedIndicators.js",
+        "core/OrderExecutor.js",
+        "core/OutputPaths.js",
+        "core/PatternMaturity.js",
+        "core/PatternScope.js",
+        "core/PolicyBuilder.js",
+        "core/PositionEffect.js",
+        "core/ProfitExitPlanner.js",
+        "core/RegimeDetector.js",
+        "core/StateManager.js",
+        "core/TRAIDecisionModule.js",
+        "core/TRAIPatternIntegration.js",
+        "core/Telemetry.js",
+        "core/TraceSpine.js",
+        "core/TradeNarrator.js",
+        "core/TradingLoop.js",
+        "core/TwoPoleOscillator.js",
+        "core/UnifiedPatternMemory.js",
+        "core/dto/ExitContractOwnership.js",
+        "core/dto/FrozenExitPolicy.js",
+        "core/exit/BreakEvenManager.js",
+        "core/exit/MaxHoldChecker.js",
+        "core/exit/StopLossChecker.js",
+        "core/exit/TakeProfitChecker.js",
+        "foundation/ConfigLoader.js",
+        "foundation/MarketCalendar.js",
+        "foundation/ohlc-normalize.js",
+        "ogz-meta/claudito-logger.js"
+      ],
+      "queries": {
+        "oldQueries": {
+          "confidence": null,
+          "similar": 0,
+          "evaluation": {
+            "confidence": 0,
+            "direction": "hold",
+            "reason": "Backtest harvest-only: learned pattern decisions disabled",
+            "bestMatch": null
+          },
+          "fast": {
+            "confidence": 0,
+            "direction": "hold",
+            "reason": "Backtest harvest-only: learned pattern decisions disabled",
+            "bestMatch": null
+          },
+          "avoid": false,
+          "promoted": false
+        },
+        "ownQueries": {
+          "confidence": null,
+          "similar": 0,
+          "evaluation": {
+            "confidence": 0,
+            "direction": "hold",
+            "reason": "Backtest harvest-only: learned pattern decisions disabled",
+            "bestMatch": null
+          },
+          "fast": {
+            "confidence": 0,
+            "direction": "hold",
+            "reason": "Backtest harvest-only: learned pattern decisions disabled",
+            "bestMatch": null
+          },
+          "avoid": false,
+          "promoted": false
+        }
+      },
+      "traiDecision": {
+        "mode": "passive",
+        "originalConfidence": 0.4,
+        "traiConfidence": 0.4600000000000001,
+        "finalConfidence": 0.4,
+        "patternEval": null,
+        "patternMemoryPolicy": "backtest_harvest_only",
+        "reasoning": "Buy signal: 40.0% base -> 40.0% final (TRAI observed 46.0%). Risk: 25.0%. Favorable conditions detected. Market: RSI 50.0, sideways trend, 0.010 volatility."
+      },
+      "disk": {
+        "containsSeed": true,
+        "patternCount": 1,
+        "stats": {
+          "observations": 10,
+          "outcomes": 10,
+          "promoted": 1,
+          "quarantined": 0,
+          "dtwMatches": 0,
+          "exactMatches": 0,
+          "lastPruneTime": 0
+        }
+      },
+      "gathered": {
+        "patterns": [
+          {
+            "name": "Learning Pattern",
+            "confidence": 0,
+            "direction": "hold",
+            "signature": "[0.5,0.1,1,2.15,0,0.2,0.1,0,0]",
+            "features": [
+              0.5,
+              0.1,
+              1,
+              2.148591074927033,
+              9.515157092363311e-05,
+              0.20000000000000284,
+              0.09242144177449957,
+              0.00561797752808979,
+              0
+            ],
+            "quality": 0.3,
+            "isNew": true,
+            "reason": "Backtest harvest-only: learned pattern decisions disabled"
+          }
+        ],
+        "broadcasts": 1
+      },
+      "replay": {
+        "result": {
+          "success": true,
+          "exitCode": 0,
+          "errors": 0,
+          "executionErrors": 0,
+          "windowEndErrors": 0,
+          "reportSaved": true,
+          "candlesProcessed": 3,
+          "expectedCandles": 3
+        },
+        "cycles": 3,
+        "stored": 3,
+        "reports": [
+          {
+            "path": "/tmp/pattern-read-review-VDI38D/reports/runs/1796122135326-36-independent-pattern-read-eb958e5b-3431-40a7-b4df-3fc4a54d458e/report-SYNTH.json",
+            "patternMemory": {
+              "decisionReadsEnabled": false,
+              "policy": "backtest_harvest_only",
+              "total": 1,
+              "learning": 0,
+              "neutral": 0,
+              "promoted": 1,
+              "quarantined": 0,
+              "totalObservations": 10,
+              "totalOutcomes": 10,
+              "exactMatches": 0,
+              "dtwMatches": 0,
+              "evaluations": 3,
+              "highConfidenceSignals": 0,
+              "tradeResults": 10,
+              "signalRatio": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "variant": "candidate",
+      "scenario": "backtest_harvest",
+      "mode": {
+        "launchProfile": "backtest-all",
+        "execution": "backtest",
+        "confirmLive": false,
+        "backtest": true,
+        "paperTrading": false,
+        "liveTrading": false,
+        "confirmLiveTrading": false,
+        "testMode": false,
+        "candleSource": "file"
+      },
+      "harvestEnabled": true,
+      "scope": {
+        "symbol": "SYNTH",
+        "timeframe": "1m",
+        "brokerId": "alpaca",
+        "accountId": "synthetic-account",
+        "accountIdSource": "fixture",
+        "assetClass": "stocks",
+        "executionMode": "backtest"
+      },
+      "initialStats": {
+        "decisionReadsEnabled": false,
+        "policy": "backtest_harvest_only",
+        "total": 0,
+        "learning": 0,
+        "neutral": 0,
+        "promoted": 0,
+        "quarantined": 0,
+        "totalObservations": 0,
+        "totalOutcomes": 0,
+        "exactMatches": 0,
+        "dtwMatches": 0
+      },
+      "initialReads": [],
+      "mapBefore": 0.41500000000000004,
+      "mapAfter": 0.41500000000000004,
+      "mapSampleThreshold": 100,
+      "outcomeResults": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "afterOutcomesStats": {
+        "decisionReadsEnabled": false,
+        "policy": "backtest_harvest_only",
+        "total": 1,
+        "learning": 0,
+        "neutral": 0,
+        "promoted": 1,
+        "quarantined": 0,
+        "totalObservations": 10,
+        "totalOutcomes": 10,
+        "exactMatches": 0,
+        "dtwMatches": 0
+      },
+      "saveResult": {
+        "success": true,
+        "result": "/tmp/pattern-read-review-v0S4ff/state/unified-patterns.backtest.SYNTH.json"
+      },
+      "savedStats": {
+        "decisionReadsEnabled": false,
+        "policy": "backtest_harvest_only",
+        "total": 2,
+        "learning": 1,
+        "neutral": 0,
+        "promoted": 1,
+        "quarantined": 0,
+        "totalObservations": 11,
+        "totalOutcomes": 10,
+        "exactMatches": 0,
+        "dtwMatches": 0
+      },
+      "nextStats": {
+        "decisionReadsEnabled": false,
+        "policy": "backtest_harvest_only",
+        "total": 0,
+        "learning": 0,
+        "neutral": 0,
+        "promoted": 0,
+        "quarantined": 0,
+        "totalObservations": 0,
+        "totalOutcomes": 0,
+        "exactMatches": 0,
+        "dtwMatches": 0
+      },
+      "reads": [
+        {
+          "phase": "save",
+          "path": "/tmp/pattern-read-review-v0S4ff/state/unified-patterns.backtest.SYNTH.json"
+        }
+      ],
+      "loadedSources": [
+        "brokers/BrokerRegistry.js",
+        "core/AssetRegistry.js",
+        "core/AtomicWrite.js",
+        "core/BacktestRecorder.js",
+        "core/BacktestRunner.js",
+        "core/CandleHelper.js",
+        "core/CandlePatternDetector.js",
+        "core/CandleProcessor.js",
+        "core/CandleStore.js",
+        "core/ContractValidator.js",
+        "core/DataFileInstrument.js",
+        "core/DecisionAutopsyLogger.js",
+        "core/DecisionLedgerLogger.js",
+        "core/EnhancedPatternRecognition.js",
+        "core/ExitContractManager.js",
+        "core/FeatureExtractor.js",
+        "core/FeatureFlagManager.js",
+        "core/FeeModel.js",
+        "core/IndicatorCalculator.js",
+        "core/OptimizedIndicators.js",
+        "core/OrderExecutor.js",
+        "core/OutputPaths.js",
+        "core/PatternMaturity.js",
+        "core/PatternScope.js",
+        "core/PolicyBuilder.js",
+        "core/PositionEffect.js",
+        "core/ProfitExitPlanner.js",
+        "core/RegimeDetector.js",
+        "core/StateManager.js",
+        "core/TRAIDecisionModule.js",
+        "core/TRAIPatternIntegration.js",
+        "core/Telemetry.js",
+        "core/TraceSpine.js",
+        "core/TradeNarrator.js",
+        "core/TradingLoop.js",
+        "core/TwoPoleOscillator.js",
+        "core/UnifiedPatternMemory.js",
+        "core/dto/ExitContractOwnership.js",
+        "core/dto/FrozenExitPolicy.js",
+        "core/exit/BreakEvenManager.js",
+        "core/exit/MaxHoldChecker.js",
+        "core/exit/StopLossChecker.js",
+        "core/exit/TakeProfitChecker.js",
+        "foundation/ConfigLoader.js",
+        "foundation/MarketCalendar.js",
+        "foundation/ohlc-normalize.js",
+        "ogz-meta/claudito-logger.js"
+      ],
+      "queries": {
+        "oldQueries": {
+          "confidence": null,
+          "similar": 0,
+          "evaluation": {
+            "confidence": 0,
+            "direction": "hold",
+            "reason": "Backtest harvest-only: learned pattern decisions disabled",
+            "bestMatch": null
+          },
+          "fast": {
+            "confidence": 0,
+            "direction": "hold",
+            "reason": "Backtest harvest-only: learned pattern decisions disabled",
+            "bestMatch": null
+          },
+          "avoid": false,
+          "promoted": false
+        },
+        "ownQueries": {
+          "confidence": null,
+          "similar": 0,
+          "evaluation": {
+            "confidence": 0,
+            "direction": "hold",
+            "reason": "Backtest harvest-only: learned pattern decisions disabled",
+            "bestMatch": null
+          },
+          "fast": {
+            "confidence": 0,
+            "direction": "hold",
+            "reason": "Backtest harvest-only: learned pattern decisions disabled",
+            "bestMatch": null
+          },
+          "avoid": false,
+          "promoted": false
+        }
+      },
+      "traiDecision": {
+        "mode": "passive",
+        "originalConfidence": 0.4,
+        "traiConfidence": 0.4600000000000001,
+        "finalConfidence": 0.4,
+        "patternEval": null,
+        "patternMemoryPolicy": "backtest_harvest_only",
+        "reasoning": "Buy signal: 40.0% base -> 40.0% final (TRAI observed 46.0%). Risk: 25.0%. Favorable conditions detected. Market: RSI 50.0, sideways trend, 0.010 volatility."
+      },
+      "disk": {
+        "containsSeed": false,
+        "patternCount": 2,
+        "stats": {
+          "observations": 11,
+          "outcomes": 10,
+          "promoted": 1,
+          "quarantined": 0,
+          "dtwMatches": 0,
+          "exactMatches": 0,
+          "lastPruneTime": 0
+        }
+      },
+      "gathered": {
+        "patterns": [
+          {
+            "name": "Learning Pattern",
+            "confidence": 0,
+            "direction": "hold",
+            "signature": "[0.5,0.1,1,2.15,0,0.2,0.1,0,0]",
+            "features": [
+              0.5,
+              0.1,
+              1,
+              2.148591074927033,
+              9.515157092363311e-05,
+              0.20000000000000284,
+              0.09242144177449957,
+              0.00561797752808979,
+              0
+            ],
+            "quality": 0.3,
+            "isNew": true,
+            "reason": "Backtest harvest-only: learned pattern decisions disabled"
+          }
+        ],
+        "broadcasts": 1
+      },
+      "replay": {
+        "result": {
+          "success": true,
+          "exitCode": 0,
+          "errors": 0,
+          "executionErrors": 0,
+          "windowEndErrors": 0,
+          "reportSaved": true,
+          "candlesProcessed": 3,
+          "expectedCandles": 3
+        },
+        "cycles": 3,
+        "stored": 3,
+        "reports": [
+          {
+            "path": "/tmp/pattern-read-review-v0S4ff/reports/runs/1796122136081-47-independent-pattern-read-2afc18ea-3619-45d7-9542-32a12913d495/report-SYNTH.json",
+            "patternMemory": {
+              "decisionReadsEnabled": false,
+              "policy": "backtest_harvest_only",
+              "total": 2,
+              "learning": 1,
+              "neutral": 0,
+              "promoted": 1,
+              "quarantined": 0,
+              "totalObservations": 11,
+              "totalOutcomes": 10,
+              "exactMatches": 0,
+              "dtwMatches": 0,
+              "evaluations": 3,
+              "highConfidenceSignals": 0,
+              "tradeResults": 10,
+              "signalRatio": 0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "variant": "candidate",
+      "scenario": "paper",
+      "mode": {
+        "launchProfile": "paper",
+        "execution": "paper",
+        "confirmLive": false,
+        "backtest": false,
+        "paperTrading": true,
+        "liveTrading": false,
+        "confirmLiveTrading": false,
+        "testMode": false,
+        "candleSource": "live"
+      },
+      "harvestEnabled": false,
+      "scope": {
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "brokerId": "alpaca",
+        "accountId": "synthetic-account",
+        "accountIdSource": "fixture",
+        "assetClass": "stocks",
+        "executionMode": "paper"
+      },
+      "initialStats": {
+        "decisionReadsEnabled": true,
+        "policy": "learned_decisions",
+        "total": 1,
+        "learning": 0,
+        "neutral": 0,
+        "promoted": 1,
+        "quarantined": 0,
+        "totalObservations": 10,
+        "totalOutcomes": 10,
+        "exactMatches": 0,
+        "dtwMatches": 0
+      },
+      "initialReads": [
+        {
+          "phase": "construct",
+          "path": "/tmp/pattern-read-review-Ecjcnl/state/unified-patterns.paper.stocks.json"
+        }
+      ],
+      "mapBefore": 0.41500000000000004,
+      "mapAfter": 0.5905,
+      "mapSampleThreshold": 100,
+      "outcomeResults": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "afterOutcomesStats": {
+        "decisionReadsEnabled": true,
+        "policy": "learned_decisions",
+        "total": 2,
+        "learning": 0,
+        "neutral": 0,
+        "promoted": 2,
+        "quarantined": 0,
+        "totalObservations": 20,
+        "totalOutcomes": 20,
+        "exactMatches": 9,
+        "dtwMatches": 0
+      },
+      "saveResult": {
+        "success": true,
+        "result": "/tmp/pattern-read-review-Ecjcnl/state/unified-patterns.paper.stocks.json"
+      },
+      "savedStats": {
+        "decisionReadsEnabled": true,
+        "policy": "learned_decisions",
+        "total": 3,
+        "learning": 1,
+        "neutral": 0,
+        "promoted": 2,
+        "quarantined": 0,
+        "totalObservations": 21,
+        "totalOutcomes": 20,
+        "exactMatches": 9,
+        "dtwMatches": 1
+      },
+      "nextStats": {
+        "decisionReadsEnabled": true,
+        "policy": "learned_decisions",
+        "total": 3,
+        "learning": 1,
+        "neutral": 0,
+        "promoted": 2,
+        "quarantined": 0,
+        "totalObservations": 21,
+        "totalOutcomes": 20,
+        "exactMatches": 9,
+        "dtwMatches": 1
+      },
+      "reads": [
+        {
+          "phase": "construct",
+          "path": "/tmp/pattern-read-review-Ecjcnl/state/unified-patterns.paper.stocks.json"
+        },
+        {
+          "phase": "old_decision_queries",
+          "path": "/tmp/pattern-read-review-Ecjcnl/synthetic-pack.json"
+        },
+        {
+          "phase": "save",
+          "path": "/tmp/pattern-read-review-Ecjcnl/state/unified-patterns.paper.stocks.json"
+        },
+        {
+          "phase": "next_instance",
+          "path": "/tmp/pattern-read-review-Ecjcnl/state/unified-patterns.paper.stocks.json"
+        }
+      ],
+      "loadedSources": [
+        "brokers/BrokerRegistry.js",
+        "core/AtomicWrite.js",
+        "core/CandleHelper.js",
+        "core/CandlePatternDetector.js",
+        "core/ContractValidator.js",
+        "core/DecisionAutopsyLogger.js",
+        "core/EnhancedPatternRecognition.js",
+        "core/ExitContractManager.js",
+        "core/FeatureExtractor.js",
+        "core/FeatureFlagManager.js",
+        "core/FeeModel.js",
+        "core/IndicatorCalculator.js",
+        "core/OptimizedIndicators.js",
+        "core/OrderExecutor.js",
+        "core/OutputPaths.js",
+        "core/PatternMaturity.js",
+        "core/PatternScope.js",
+        "core/PolicyBuilder.js",
+        "core/PositionEffect.js",
+        "core/ProfitExitPlanner.js",
+        "core/RegimeDetector.js",
+        "core/StateManager.js",
+        "core/TRAIDecisionModule.js",
+        "core/TRAIPatternIntegration.js",
+        "core/Telemetry.js",
+        "core/TraceSpine.js",
+        "core/TradeNarrator.js",
+        "core/TradingLoop.js",
+        "core/TwoPoleOscillator.js",
+        "core/UnifiedPatternMemory.js",
+        "core/dto/ExitContractOwnership.js",
+        "core/dto/FrozenExitPolicy.js",
+        "core/exit/BreakEvenManager.js",
+        "core/exit/MaxHoldChecker.js",
+        "core/exit/StopLossChecker.js",
+        "core/exit/TakeProfitChecker.js",
+        "foundation/ConfigLoader.js",
+        "ogz-meta/claudito-logger.js"
+      ],
+      "queries": {
+        "oldQueries": {
+          "confidence": {
+            "confidence": 1,
+            "source": "learned_success",
+            "status": "promoted",
+            "stats": {
+              "symbol": "TSLA",
+              "brokerId": "alpaca",
+              "accountId": "synthetic-account",
+              "assetClass": "stocks",
+              "executionMode": "paper",
+              "timeframe": "15m",
+              "scopeKey": "paper:alpaca:synthetic-account:stocks:TSLA:15m",
+              "totalTrades": 10,
+              "wins": 10,
+              "losses": 0,
+              "winRate": 1,
+              "avgPnL": 2,
+              "timesSeen": 10,
+              "status": "promoted",
+              "firstSeen": 1796122136562,
+              "lastSeen": 1796122136564,
+              "age": 13
+            }
+          },
+          "similar": 1,
+          "evaluation": {
+            "confidence": 1,
+            "direction": "buy",
+            "reason": "learned_success",
+            "quality": 1,
+            "bestMatch": {
+              "pattern": "DTW_MATCH",
+              "symbol": "TSLA",
+              "brokerId": "alpaca",
+              "accountId": "synthetic-account",
+              "assetClass": "stocks",
+              "executionMode": "paper",
+              "timeframe": "15m",
+              "scopeKey": "paper:alpaca:synthetic-account:stocks:TSLA:15m",
+              "totalTrades": 10,
+              "wins": 10,
+              "losses": 0,
+              "winRate": 1,
+              "avgPnL": 2,
+              "timesSeen": 10,
+              "status": "promoted",
+              "firstSeen": 1796122136562,
+              "lastSeen": 1796122136564,
+              "age": 15
+            },
+            "timesSeen": 10,
+            "winRate": 1,
+            "avgPnL": 2
+          },
+          "fast": {
+            "confidence": 1,
+            "direction": "buy",
+            "exactMatch": true,
+            "timesSeen": 10,
+            "winRate": 1,
+            "avgPnL": 2,
+            "reason": "FAST: Exact match, 10 trades, 100.0% WR",
+            "fastPath": true
+          },
+          "avoid": false,
+          "promoted": true
+        },
+        "ownQueries": {
+          "confidence": {
+            "confidence": 1,
+            "source": "learned_success",
+            "status": "promoted",
+            "stats": {
+              "symbol": "TSLA",
+              "brokerId": "alpaca",
+              "accountId": "synthetic-account",
+              "assetClass": "stocks",
+              "executionMode": "paper",
+              "timeframe": "15m",
+              "scopeKey": "paper:alpaca:synthetic-account:stocks:TSLA:15m",
+              "totalTrades": 10,
+              "wins": 10,
+              "losses": 0,
+              "winRate": 1,
+              "avgPnL": 1,
+              "timesSeen": 10,
+              "status": "promoted",
+              "firstSeen": 1796122136620,
+              "lastSeen": 1796122136623,
+              "age": 3
+            }
+          },
+          "similar": 2,
+          "evaluation": {
+            "confidence": 1,
+            "direction": "buy",
+            "reason": "learned_success",
+            "quality": 1,
+            "bestMatch": {
+              "pattern": "DTW_MATCH",
+              "symbol": "TSLA",
+              "brokerId": "alpaca",
+              "accountId": "synthetic-account",
+              "assetClass": "stocks",
+              "executionMode": "paper",
+              "timeframe": "15m",
+              "scopeKey": "paper:alpaca:synthetic-account:stocks:TSLA:15m",
+              "totalTrades": 10,
+              "wins": 10,
+              "losses": 0,
+              "winRate": 1,
+              "avgPnL": 1,
+              "timesSeen": 10,
+              "status": "promoted",
+              "firstSeen": 1796122136620,
+              "lastSeen": 1796122136623,
+              "age": 3
+            },
+            "timesSeen": 10,
+            "winRate": 1,
+            "avgPnL": 1
+          },
+          "fast": {
+            "confidence": 1,
+            "direction": "buy",
+            "exactMatch": true,
+            "timesSeen": 10,
+            "winRate": 1,
+            "avgPnL": 1,
+            "reason": "FAST: Exact match, 10 trades, 100.0% WR",
+            "fastPath": true
+          },
+          "avoid": false,
+          "promoted": true
+        }
+      },
+      "traiDecision": {
+        "mode": "passive",
+        "originalConfidence": 0.4,
+        "traiConfidence": 0.95,
+        "finalConfidence": 0.4,
+        "patternEval": {
+          "confidenceMultiplier": 1.6,
+          "matchedPatterns": [
+            {
+              "id": "SYNTHETIC-PACK",
+              "dimensions": {
+                "direction": "BUY"
+              },
+              "stats": {
+                "trades": 10
+              },
+              "boost": 1.6
+            }
+          ],
+          "matchedAntiPatterns": [],
+          "patternBoost": 1.6,
+          "patternPenalty": 1,
+          "recommendation": "boost",
+          "adjustedConfidence": 0.6
+        },
+        "patternMemoryPolicy": "learned_decisions",
+        "reasoning": "Buy signal: 40.0% base -> 40.0% final (TRAI observed 95.0%). Risk: 25.0%. Favorable conditions detected. Market: RSI 50.0, sideways trend, 0.010 volatility."
+      },
+      "disk": {
+        "containsSeed": true,
+        "patternCount": 3,
+        "stats": {
+          "observations": 21,
+          "outcomes": 20,
+          "promoted": 2,
+          "quarantined": 0,
+          "dtwMatches": 1,
+          "exactMatches": 9,
+          "lastPruneTime": 0
+        }
+      },
+      "gathered": {
+        "patterns": [
+          {
+            "name": "DTW_MATCH",
+            "confidence": 0.9556400091417129,
+            "direction": "buy",
+            "signature": "[0.5,0.1,1,2.15,0,0.2,0.1,0,0]",
+            "features": [
+              0.5,
+              0.1,
+              1,
+              2.148591074927033,
+              9.515157092363311e-05,
+              0.20000000000000284,
+              0.09242144177449957,
+              0.00561797752808979,
+              0
+            ],
+            "quality": 1,
+            "isNew": true,
+            "reason": "dtw_success",
+            "sampleCount": 1,
+            "samples": 1,
+            "maturity": "New"
+          }
+        ],
+        "broadcasts": 1
+      },
+      "replay": null
+    }
+  ]
+}

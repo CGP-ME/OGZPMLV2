@@ -261,6 +261,10 @@ class UnifiedPatternMemory {
     this._saveSchedule = { persistToDisk, saveIntervalMs };
   }
 
+  get decisionReadsEnabled() {
+    return this.storageMode !== 'backtest' && ConfigLoader.get('mode.backtest') !== true;
+  }
+
   get patterns() {
     if (typeof structuredClone === 'function') {
       return structuredClone(this.#patterns);
@@ -393,6 +397,7 @@ class UnifiedPatternMemory {
    * @returns {Object|null} { confidence, source, status, stats } or null
    */
   getConfidence(features, scopeInput = {}) {
+    if (!this.decisionReadsEnabled) return null;
     if (!this._validateFeatures(features)) return null;
 
     const scope = this._normalizeScope(scopeInput, 'UnifiedPatternMemory.getConfidence');
@@ -722,7 +727,8 @@ class UnifiedPatternMemory {
   }
 
   _load() {
-    // Disabling disk writes must not discard knowledge already in this bank.
+    // Disk-write policy and decision-read policy are separate. Backtests harvest
+    // current-run outcomes without loading or consulting an existing bank.
     try {
       this._loadWithRollbackOrThrow(this.storagePath);
     } catch (err) {
@@ -732,6 +738,12 @@ class UnifiedPatternMemory {
   }
 
   _loadWithRollbackOrThrow(storagePath) {
+    if (!this.decisionReadsEnabled) {
+      this.#patterns = {};
+      this.stats = buildDefaultStats();
+      console.log('[UnifiedPatternMemory] Backtest harvest-only policy: bank loading and learned decision reads disabled');
+      return { loaded: false, exists: null, patternCount: 0, policy: 'backtest_harvest_only' };
+    }
     if (!fs.existsSync(storagePath)) {
       const backupPath = backupPathForStoragePath(storagePath);
       if (fs.existsSync(backupPath)) {
@@ -993,6 +1005,8 @@ class UnifiedPatternMemory {
   getStats() {
     const patterns = Object.values(this.#patterns);
     return {
+      decisionReadsEnabled: this.decisionReadsEnabled,
+      policy: this.decisionReadsEnabled ? 'learned_decisions' : 'backtest_harvest_only',
       total: patterns.length,
       learning: patterns.filter(p => p.status === 'learning').length,
       neutral: patterns.filter(p => p.status === 'neutral').length,
@@ -1081,6 +1095,7 @@ class UnifiedPatternMemory {
    * @returns {Object|null}
    */
   getPatternStats(features, scopeInput = {}) {
+    if (!this.decisionReadsEnabled) return null;
     if (!this._validateFeatures(features)) return null;
     const scope = this._normalizeScope(scopeInput, 'UnifiedPatternMemory.getPatternStats');
     if (!scope) return null;
@@ -1105,6 +1120,9 @@ class UnifiedPatternMemory {
    * @returns {Object}
    */
   evaluatePattern(features, options = {}) {
+    if (!this.decisionReadsEnabled) {
+      return { confidence: 0, direction: 'hold', reason: 'Backtest harvest-only: learned pattern decisions disabled', bestMatch: null };
+    }
     const result = this.getConfidence(features, options);
 
     if (!result) {
@@ -1139,6 +1157,7 @@ class UnifiedPatternMemory {
    * @returns {Array}
    */
   findSimilarPatterns(featuresOrQuery, threshold = ConfigLoader.get('patternMemory.querySimilarityThreshold'), limit = ConfigLoader.get('internals.patternMemory.matching.similarityLimitDefault')) {
+    if (!this.decisionReadsEnabled) return [];
     // Handle both array and object input
     const features = Array.isArray(featuresOrQuery)
       ? featuresOrQuery

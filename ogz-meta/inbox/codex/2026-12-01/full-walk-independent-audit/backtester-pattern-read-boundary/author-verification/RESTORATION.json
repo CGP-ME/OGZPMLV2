@@ -1,0 +1,366 @@
+[
+  {
+    "label": "base",
+    "ref": "d1e246eee66aac7653cdf5c54dbfb493445f6f10",
+    "path": "config/internals.json",
+    "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+    "bytes": 104109
+  },
+  {
+    "label": "base",
+    "ref": "d1e246eee66aac7653cdf5c54dbfb493445f6f10",
+    "path": "config/settings.json",
+    "sha256": "41d46c6d9f9f098022464c091520dfbfdac9f8312fda51178eaadd7ba565f484",
+    "bytes": 137022
+  },
+  {
+    "label": "base",
+    "ref": "d1e246eee66aac7653cdf5c54dbfb493445f6f10",
+    "path": "core/BacktestRecorder.js",
+    "sha256": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6",
+    "bytes": 34726
+  },
+  {
+    "label": "base",
+    "ref": "d1e246eee66aac7653cdf5c54dbfb493445f6f10",
+    "path": "core/BacktestRunner.js",
+    "sha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e",
+    "bytes": 27598
+  },
+  {
+    "label": "base",
+    "ref": "d1e246eee66aac7653cdf5c54dbfb493445f6f10",
+    "path": "core/DynamicPositionSizer.js",
+    "sha256": "14f5141e872b2ff74b7c2e0cd3a245a322f065fc99905c4c77ef80f5e6bc7f29",
+    "bytes": 16498
+  },
+  {
+    "label": "base",
+    "ref": "d1e246eee66aac7653cdf5c54dbfb493445f6f10",
+    "path": "core/EnhancedPatternRecognition.js",
+    "sha256": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+    "bytes": 28324
+  },
+  {
+    "label": "base",
+    "ref": "d1e246eee66aac7653cdf5c54dbfb493445f6f10",
+    "path": "core/ExitContractManager.js",
+    "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+    "bytes": 47331
+  },
+  {
+    "label": "base",
+    "ref": "d1e246eee66aac7653cdf5c54dbfb493445f6f10",
+    "path": "core/OrderExecutor.js",
+    "sha256": "8826e7867076aaa3194b1a22c75884cdde40e9f96cb9179c721b8f0c729b813a",
+    "bytes": 263499
+  },
+  {
+    "label": "base",
+    "ref": "d1e246eee66aac7653cdf5c54dbfb493445f6f10",
+    "path": "core/PatternMaturity.js",
+    "sha256": "4900b8a6e23206d305a5a9767d8d05ed5c15e283236f7c59f527057bd72ab878",
+    "bytes": 2970
+  },
+  {
+    "label": "base",
+    "ref": "d1e246eee66aac7653cdf5c54dbfb493445f6f10",
+    "path": "core/PatternScope.js",
+    "sha256": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+    "bytes": 3091
+  },
+  {
+    "label": "base",
+    "ref": "d1e246eee66aac7653cdf5c54dbfb493445f6f10",
+    "path": "core/StateManager.js",
+    "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+    "bytes": 208949
+  },
+  {
+    "label": "base",
+    "ref": "d1e246eee66aac7653cdf5c54dbfb493445f6f10",
+    "path": "core/StrategyOrchestrator.js",
+    "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+    "bytes": 136508
+  },
+  {
+    "label": "base",
+    "ref": "d1e246eee66aac7653cdf5c54dbfb493445f6f10",
+    "path": "core/TRAIDecisionModule.js",
+    "sha256": "b0f50bb1a43f353ce8608812815a24dc5a35f335bf69a08500b508b32209d701",
+    "bytes": 48851
+  },
+  {
+    "label": "base",
+    "ref": "d1e246eee66aac7653cdf5c54dbfb493445f6f10",
+    "path": "core/TRAIPatternIntegration.js",
+    "sha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+    "bytes": 7940
+  },
+  {
+    "label": "base",
+    "ref": "d1e246eee66aac7653cdf5c54dbfb493445f6f10",
+    "path": "core/TradingLoop.js",
+    "sha256": "058976900c1ce09257fd6eb994b327226bd12d74aca00c62688cc4b858231927",
+    "bytes": 101042
+  },
+  {
+    "label": "base",
+    "ref": "d1e246eee66aac7653cdf5c54dbfb493445f6f10",
+    "path": "core/UnifiedPatternMemory.js",
+    "sha256": "4b097815f60dc7b86400babd89eb34ca6faabf3370bfb90e73c86e0df29ecf73",
+    "bytes": 48334
+  },
+  {
+    "label": "base",
+    "ref": "d1e246eee66aac7653cdf5c54dbfb493445f6f10",
+    "path": "core/dto/DecisionLedgerSchema.js",
+    "sha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+    "bytes": 7860
+  },
+  {
+    "label": "base",
+    "ref": "d1e246eee66aac7653cdf5c54dbfb493445f6f10",
+    "path": "core/trai_core.js",
+    "sha256": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810",
+    "bytes": 46423
+  },
+  {
+    "label": "base",
+    "ref": "d1e246eee66aac7653cdf5c54dbfb493445f6f10",
+    "path": "foundation/ConfigLoader.js",
+    "sha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+    "bytes": 267638
+  },
+  {
+    "label": "base",
+    "ref": "d1e246eee66aac7653cdf5c54dbfb493445f6f10",
+    "path": "modules/DonchianBreakout.js",
+    "sha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+    "bytes": 6627
+  },
+  {
+    "label": "base",
+    "ref": "d1e246eee66aac7653cdf5c54dbfb493445f6f10",
+    "path": "modules/EMATrendRetest.js",
+    "sha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+    "bytes": 12569
+  },
+  {
+    "label": "base",
+    "ref": "d1e246eee66aac7653cdf5c54dbfb493445f6f10",
+    "path": "modules/PropSafeEMAPullback.js",
+    "sha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+    "bytes": 13948
+  },
+  {
+    "label": "base",
+    "ref": "d1e246eee66aac7653cdf5c54dbfb493445f6f10",
+    "path": "modules/RSI2MeanReversion.js",
+    "sha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+    "bytes": 6912
+  },
+  {
+    "label": "base",
+    "ref": "d1e246eee66aac7653cdf5c54dbfb493445f6f10",
+    "path": "modules/TimeSeriesMomentum.js",
+    "sha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+    "bytes": 7525
+  },
+  {
+    "label": "base",
+    "ref": "d1e246eee66aac7653cdf5c54dbfb493445f6f10",
+    "path": "ogzprime-ssl-server.js",
+    "sha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+    "bytes": 97137
+  },
+  {
+    "label": "base",
+    "ref": "d1e246eee66aac7653cdf5c54dbfb493445f6f10",
+    "path": "run-empire-v2.js",
+    "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+    "bytes": 190935
+  },
+  {
+    "label": "proposed",
+    "ref": "acd7c6d4d613df363d278938636bb1f8574348cc",
+    "path": "config/internals.json",
+    "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+    "bytes": 104109
+  },
+  {
+    "label": "proposed",
+    "ref": "acd7c6d4d613df363d278938636bb1f8574348cc",
+    "path": "config/settings.json",
+    "sha256": "41d46c6d9f9f098022464c091520dfbfdac9f8312fda51178eaadd7ba565f484",
+    "bytes": 137022
+  },
+  {
+    "label": "proposed",
+    "ref": "acd7c6d4d613df363d278938636bb1f8574348cc",
+    "path": "core/BacktestRecorder.js",
+    "sha256": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6",
+    "bytes": 34726
+  },
+  {
+    "label": "proposed",
+    "ref": "acd7c6d4d613df363d278938636bb1f8574348cc",
+    "path": "core/BacktestRunner.js",
+    "sha256": "e820a6787c1b52764882485f7222252f49b4c78f110b4107049d1d9160668fe8",
+    "bytes": 27712
+  },
+  {
+    "label": "proposed",
+    "ref": "acd7c6d4d613df363d278938636bb1f8574348cc",
+    "path": "core/DynamicPositionSizer.js",
+    "sha256": "14f5141e872b2ff74b7c2e0cd3a245a322f065fc99905c4c77ef80f5e6bc7f29",
+    "bytes": 16498
+  },
+  {
+    "label": "proposed",
+    "ref": "acd7c6d4d613df363d278938636bb1f8574348cc",
+    "path": "core/EnhancedPatternRecognition.js",
+    "sha256": "3358f596a02c93fd2f468c5160e44493d2db38013e3f0f1d77c8e4bf5bfb9d39",
+    "bytes": 28422
+  },
+  {
+    "label": "proposed",
+    "ref": "acd7c6d4d613df363d278938636bb1f8574348cc",
+    "path": "core/ExitContractManager.js",
+    "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+    "bytes": 47331
+  },
+  {
+    "label": "proposed",
+    "ref": "acd7c6d4d613df363d278938636bb1f8574348cc",
+    "path": "core/OrderExecutor.js",
+    "sha256": "8826e7867076aaa3194b1a22c75884cdde40e9f96cb9179c721b8f0c729b813a",
+    "bytes": 263499
+  },
+  {
+    "label": "proposed",
+    "ref": "acd7c6d4d613df363d278938636bb1f8574348cc",
+    "path": "core/PatternMaturity.js",
+    "sha256": "4900b8a6e23206d305a5a9767d8d05ed5c15e283236f7c59f527057bd72ab878",
+    "bytes": 2970
+  },
+  {
+    "label": "proposed",
+    "ref": "acd7c6d4d613df363d278938636bb1f8574348cc",
+    "path": "core/PatternScope.js",
+    "sha256": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+    "bytes": 3091
+  },
+  {
+    "label": "proposed",
+    "ref": "acd7c6d4d613df363d278938636bb1f8574348cc",
+    "path": "core/StateManager.js",
+    "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+    "bytes": 208949
+  },
+  {
+    "label": "proposed",
+    "ref": "acd7c6d4d613df363d278938636bb1f8574348cc",
+    "path": "core/StrategyOrchestrator.js",
+    "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+    "bytes": 136508
+  },
+  {
+    "label": "proposed",
+    "ref": "acd7c6d4d613df363d278938636bb1f8574348cc",
+    "path": "core/TRAIDecisionModule.js",
+    "sha256": "8fe62ee8f07d9456cfe2bd3b7b0a8008358846f09fb245dc7c5bc05eb28f1a97",
+    "bytes": 49137
+  },
+  {
+    "label": "proposed",
+    "ref": "acd7c6d4d613df363d278938636bb1f8574348cc",
+    "path": "core/TRAIPatternIntegration.js",
+    "sha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+    "bytes": 7940
+  },
+  {
+    "label": "proposed",
+    "ref": "acd7c6d4d613df363d278938636bb1f8574348cc",
+    "path": "core/TradingLoop.js",
+    "sha256": "476b5cc1070e976fbffeab41345f6395652e5cc5e625c3c6b755097145dd84ff",
+    "bytes": 101090
+  },
+  {
+    "label": "proposed",
+    "ref": "acd7c6d4d613df363d278938636bb1f8574348cc",
+    "path": "core/UnifiedPatternMemory.js",
+    "sha256": "5cb8fd7cf79f3f2b7b47872f21fb733ab5dc769f78dc540518794c26d1017fb5",
+    "bytes": 49341
+  },
+  {
+    "label": "proposed",
+    "ref": "acd7c6d4d613df363d278938636bb1f8574348cc",
+    "path": "core/dto/DecisionLedgerSchema.js",
+    "sha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+    "bytes": 7860
+  },
+  {
+    "label": "proposed",
+    "ref": "acd7c6d4d613df363d278938636bb1f8574348cc",
+    "path": "core/trai_core.js",
+    "sha256": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810",
+    "bytes": 46423
+  },
+  {
+    "label": "proposed",
+    "ref": "acd7c6d4d613df363d278938636bb1f8574348cc",
+    "path": "foundation/ConfigLoader.js",
+    "sha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+    "bytes": 267638
+  },
+  {
+    "label": "proposed",
+    "ref": "acd7c6d4d613df363d278938636bb1f8574348cc",
+    "path": "modules/DonchianBreakout.js",
+    "sha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+    "bytes": 6627
+  },
+  {
+    "label": "proposed",
+    "ref": "acd7c6d4d613df363d278938636bb1f8574348cc",
+    "path": "modules/EMATrendRetest.js",
+    "sha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+    "bytes": 12569
+  },
+  {
+    "label": "proposed",
+    "ref": "acd7c6d4d613df363d278938636bb1f8574348cc",
+    "path": "modules/PropSafeEMAPullback.js",
+    "sha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+    "bytes": 13948
+  },
+  {
+    "label": "proposed",
+    "ref": "acd7c6d4d613df363d278938636bb1f8574348cc",
+    "path": "modules/RSI2MeanReversion.js",
+    "sha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+    "bytes": 6912
+  },
+  {
+    "label": "proposed",
+    "ref": "acd7c6d4d613df363d278938636bb1f8574348cc",
+    "path": "modules/TimeSeriesMomentum.js",
+    "sha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+    "bytes": 7525
+  },
+  {
+    "label": "proposed",
+    "ref": "acd7c6d4d613df363d278938636bb1f8574348cc",
+    "path": "ogzprime-ssl-server.js",
+    "sha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+    "bytes": 97137
+  },
+  {
+    "label": "proposed",
+    "ref": "acd7c6d4d613df363d278938636bb1f8574348cc",
+    "path": "run-empire-v2.js",
+    "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+    "bytes": 190935
+  }
+]

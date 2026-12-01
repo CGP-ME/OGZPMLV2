@@ -2024,9 +2024,9 @@ class TradingLoop {
       const canRecordPatternObservations =
         patternModeAllowsRecording &&
         typeof this.ctx.patternChecker?.memory?.recordObservation === 'function';
-      const canReadPatternStats =
-        typeof this.ctx.patternChecker?.memory?.getPatternStats === 'function';
-      if (canRecordPatternObservations && !canReadPatternStats) {
+      const canReadPatternStats = !runtimeBacktestMode
+        && typeof this.ctx.patternChecker?.memory?.getPatternStats === 'function';
+      if (canRecordPatternObservations && !runtimeBacktestMode && !canReadPatternStats) {
         throw new Error('[PATTERN][OBSERVE] pattern memory records observations but exposes no getPatternStats readback');
       }
       let recordedObservations = 0;

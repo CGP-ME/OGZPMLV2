@@ -624,6 +624,7 @@ class EnhancedPatternChecker {
    * @returns {Object} Fast evaluation result
    */
   evaluatePatternFastPath(features, options = {}) {
+    if (!this.memory.decisionReadsEnabled) return this.memory.evaluatePattern(features, options);
     // Check for exact match first (O(1) lookup)
     const exactStats = this.memory.getPatternStats(features, options);
 

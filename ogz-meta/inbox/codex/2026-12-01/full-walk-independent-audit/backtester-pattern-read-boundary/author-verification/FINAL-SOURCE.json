@@ -1,0 +1,37 @@
+{
+  "baseCommit": "d1e246eee66aac7653cdf5c54dbfb493445f6f10",
+  "candidateTree": "acd7c6d4d613df363d278938636bb1f8574348cc",
+  "refinement": "None: proposed production bytes retained after bounded verification. Fixture corrections are excluded.",
+  "files": [
+    {
+      "path": "core/BacktestRunner.js",
+      "sha256": "e820a6787c1b52764882485f7222252f49b4c78f110b4107049d1d9160668fe8",
+      "bytes": 27712,
+      "candidateBlob": "52b63980cae5db6c99ce42dbc3f558df5c8c4f6c"
+    },
+    {
+      "path": "core/EnhancedPatternRecognition.js",
+      "sha256": "3358f596a02c93fd2f468c5160e44493d2db38013e3f0f1d77c8e4bf5bfb9d39",
+      "bytes": 28422,
+      "candidateBlob": "b6c605e97d6e6ffb7820bb87861461b459788c13"
+    },
+    {
+      "path": "core/TRAIDecisionModule.js",
+      "sha256": "8fe62ee8f07d9456cfe2bd3b7b0a8008358846f09fb245dc7c5bc05eb28f1a97",
+      "bytes": 49137,
+      "candidateBlob": "38ed64de0a1eff9bf6ef1352744e4ae5795f1a49"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "sha256": "476b5cc1070e976fbffeab41345f6395652e5cc5e625c3c6b755097145dd84ff",
+      "bytes": 101090,
+      "candidateBlob": "95573b5dbc230df9dc26b47bbb55e909613d61a8"
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "sha256": "5cb8fd7cf79f3f2b7b47872f21fb733ab5dc769f78dc540518794c26d1017fb5",
+      "bytes": 49341,
+      "candidateBlob": "60e9e24164e88d67be253e64dd769f93a8b7a3ed"
+    }
+  ]
+}

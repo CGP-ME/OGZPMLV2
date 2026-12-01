@@ -1,0 +1,1779 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-12-01T10:54:45.481903+00:00",
+  "agent": "/root/walk_decisions_independent",
+  "question": "How does candidate 54476bb41cee8bb4571a9a1b4dbe3518eb33a85f handle learned-pattern evidence during backtest decisions and harvesting, and how can that behavior fail or cost me money in production?",
+  "baseCommit": "1ae7abbb67e530be9ceedfe47da0f8ba7ebe22e6",
+  "baseTree": "83e35f29a952a37e35f13716171dac06649c6d93",
+  "candidateTree": "54476bb41cee8bb4571a9a1b4dbe3518eb33a85f",
+  "changedPaths": [
+    "core/BacktestRunner.js",
+    "core/EnhancedPatternRecognition.js",
+    "core/TRAIDecisionModule.js",
+    "core/TradingLoop.js",
+    "core/UnifiedPatternMemory.js"
+  ],
+  "diffArtifact": "PINNED-DIFF.patch",
+  "reportSha256": "a43e2a7e9cb06cd30bb2cef5ef0d84fc7b593550c2b506afab0c53b300d61585",
+  "disposition": "NO_BLOCKER_IDENTIFIED_FOR_BOUNDED_LEARNED_DECISION_READ_BEHAVIOR",
+  "alignment": {
+    "acceptedManifestPath": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-repair-reviewer/ALIGNMENT-MANIFEST.json",
+    "acceptedManifestSha256": "d95405b7722eb2df30392e859492cbd061c652a6b00ef443e88042b2af9051a7",
+    "governingRefresh": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e",
+        "lineCount": 233,
+        "matchesAcceptedIdentity": true,
+        "priorCoverage": [
+          [
+            1,
+            233
+          ]
+        ],
+        "currentFreshReads": []
+      },
+      {
+        "path": "ogz-meta/AGENTS.md",
+        "sha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+        "lineCount": 529,
+        "matchesAcceptedIdentity": true,
+        "priorCoverage": [
+          [
+            1,
+            529
+          ]
+        ],
+        "currentFreshReads": []
+      },
+      {
+        "path": "ogz-meta/Alignment/README.md",
+        "sha256": "191391b82c7c5711cef7a2e443c64fc4e54b13258b4a7c736af2f82126cb7d15",
+        "lineCount": 175,
+        "matchesAcceptedIdentity": true,
+        "priorCoverage": [
+          [
+            1,
+            175
+          ]
+        ],
+        "currentFreshReads": []
+      },
+      {
+        "path": "ogz-meta/Alignment/TREY-DOCTRINE-FABLE-LANE.md",
+        "sha256": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209",
+        "lineCount": 81,
+        "matchesAcceptedIdentity": true,
+        "priorCoverage": [
+          [
+            1,
+            81
+          ]
+        ],
+        "currentFreshReads": []
+      },
+      {
+        "path": "ogz-meta/Alignment/TREY-RULINGS.md",
+        "sha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2",
+        "lineCount": 49,
+        "matchesAcceptedIdentity": true,
+        "priorCoverage": [
+          [
+            1,
+            49
+          ]
+        ],
+        "currentFreshReads": []
+      },
+      {
+        "path": "trai_brain/mercury-bridge/README.md",
+        "sha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a",
+        "lineCount": 287,
+        "matchesAcceptedIdentity": true,
+        "priorCoverage": [
+          [
+            1,
+            287
+          ]
+        ],
+        "currentFreshReads": []
+      },
+      {
+        "path": "mercury.ignore",
+        "sha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840",
+        "lineCount": 53,
+        "matchesAcceptedIdentity": true,
+        "priorCoverage": [
+          [
+            1,
+            53
+          ]
+        ],
+        "currentFreshReads": []
+      },
+      {
+        "path": "ogz-meta/ROUTING.md",
+        "sha256": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647",
+        "lineCount": 24,
+        "matchesAcceptedIdentity": true,
+        "priorCoverage": [
+          [
+            1,
+            24
+          ]
+        ],
+        "currentFreshReads": []
+      },
+      {
+        "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/ALIGNMENT-DISPATCH.md",
+        "sha256": "f9e19b4fa2fea84547ae963f8303faa5de7466981557cc1c0f6725a3500a4c02",
+        "lineCount": 57,
+        "matchesAcceptedIdentity": true,
+        "priorCoverage": [
+          [
+            1,
+            57
+          ]
+        ],
+        "currentFreshReads": []
+      },
+      {
+        "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-backtester/PAIR-PROMPT.md",
+        "sha256": "c37c38135c8347602efa3e82436ad712e82d6b9a8b9f5afd2d57ec01bf331695",
+        "lineCount": 49,
+        "matchesAcceptedIdentity": true,
+        "priorCoverage": [
+          [
+            1,
+            49
+          ]
+        ],
+        "currentFreshReads": []
+      },
+      {
+        "path": "ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md",
+        "sha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+        "lineCount": 266,
+        "matchesAcceptedIdentity": true,
+        "priorCoverage": [
+          [
+            1,
+            168
+          ],
+          [
+            234,
+            252
+          ]
+        ],
+        "currentFreshReads": [
+          [
+            1,
+            168
+          ],
+          [
+            234,
+            252
+          ]
+        ]
+      }
+    ],
+    "ruleSourceLines": [
+      74,
+      78
+    ],
+    "ruleInterpretation": "No learned-pattern evidence consumed for backtest decisions; operational backup file reads and physical erasure are separately disclosed.",
+    "walkRecoveredReadRanges": [
+      [
+        40,
+        65
+      ]
+    ],
+    "technicalNarrativesUsedAsEvidence": false
+  },
+  "sourceFiles": {
+    "brokers/BrokerRegistry.js": {
+      "candidateBlob": "718b08a38b218d00694fb8ccfac3df13a1cf6ef6",
+      "candidateSha256": "2533590a406e3cc1572e4dc7734e9d1502a5c23bdaa658ad326e1e74ff5d5da2",
+      "baseBlob": "718b08a38b218d00694fb8ccfac3df13a1cf6ef6",
+      "baseSha256": "2533590a406e3cc1572e4dc7734e9d1502a5c23bdaa658ad326e1e74ff5d5da2",
+      "candidateLineCount": 275,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "2533590a406e3cc1572e4dc7734e9d1502a5c23bdaa658ad326e1e74ff5d5da2",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "config/internals.json": {
+      "candidateBlob": "3b23b6faff2587f105ab7968475ab888b281e689",
+      "candidateSha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "baseBlob": "3b23b6faff2587f105ab7968475ab888b281e689",
+      "baseSha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "candidateLineCount": 2949,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "hostMatchesCandidate": false,
+      "hostChangedSinceStart": false
+    },
+    "config/pattern-descriptions.json": {
+      "candidateBlob": "cee3a2284b653c94fc6bff01aa63e27aa107e6d9",
+      "candidateSha256": "b5fea381a7b84994161f9d2d5c1834bb1262cd78b4be4363249efe804dcb5562",
+      "baseBlob": "cee3a2284b653c94fc6bff01aa63e27aa107e6d9",
+      "baseSha256": "b5fea381a7b84994161f9d2d5c1834bb1262cd78b4be4363249efe804dcb5562",
+      "candidateLineCount": 18,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "b5fea381a7b84994161f9d2d5c1834bb1262cd78b4be4363249efe804dcb5562",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "config/settings.json": {
+      "candidateBlob": "937df125f754f8372d63ae77364f76cd36c5b3df",
+      "candidateSha256": "41d46c6d9f9f098022464c091520dfbfdac9f8312fda51178eaadd7ba565f484",
+      "baseBlob": "937df125f754f8372d63ae77364f76cd36c5b3df",
+      "baseSha256": "41d46c6d9f9f098022464c091520dfbfdac9f8312fda51178eaadd7ba565f484",
+      "candidateLineCount": 3947,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+      "hostMatchesCandidate": false,
+      "hostChangedSinceStart": false
+    },
+    "core/AssetRegistry.js": {
+      "candidateBlob": "208cc01a6c405be45e1b5e22850cfd6f94dd7de8",
+      "candidateSha256": "cd3041e6ed5c8e23d9fae27fafc15cc33ee001c6972426a8bad862b13e92a0d7",
+      "baseBlob": "208cc01a6c405be45e1b5e22850cfd6f94dd7de8",
+      "baseSha256": "cd3041e6ed5c8e23d9fae27fafc15cc33ee001c6972426a8bad862b13e92a0d7",
+      "candidateLineCount": 74,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "cd3041e6ed5c8e23d9fae27fafc15cc33ee001c6972426a8bad862b13e92a0d7",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "core/AtomicWrite.js": {
+      "candidateBlob": "0b6703368ccd36c0bea6b8e221309ef7cc856950",
+      "candidateSha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+      "baseBlob": "0b6703368ccd36c0bea6b8e221309ef7cc856950",
+      "baseSha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+      "candidateLineCount": 57,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "core/BacktestRecorder.js": {
+      "candidateBlob": "4f2b2fe8a3522e30d9f7ecca7e2008e90ca78b17",
+      "candidateSha256": "dfbc6d3ceb29cd6429b930a75925a922bc403d132fae13beea0ba6495de7ee9f",
+      "baseBlob": "4f2b2fe8a3522e30d9f7ecca7e2008e90ca78b17",
+      "baseSha256": "dfbc6d3ceb29cd6429b930a75925a922bc403d132fae13beea0ba6495de7ee9f",
+      "candidateLineCount": 803,
+      "changedInCandidate": false,
+      "semanticReadRanges": [
+        [
+          320,
+          390
+        ]
+      ],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "dfbc6d3ceb29cd6429b930a75925a922bc403d132fae13beea0ba6495de7ee9f",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "core/BacktestRunner.js": {
+      "candidateBlob": "52b63980cae5db6c99ce42dbc3f558df5c8c4f6c",
+      "candidateSha256": "e820a6787c1b52764882485f7222252f49b4c78f110b4107049d1d9160668fe8",
+      "baseBlob": "306b2dfbde7ed2498cc2ef2783dc906e33650039",
+      "baseSha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e",
+      "candidateLineCount": 581,
+      "changedInCandidate": true,
+      "semanticReadRanges": [
+        [
+          398,
+          490
+        ]
+      ],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e",
+      "hostMatchesCandidate": false,
+      "hostChangedSinceStart": false
+    },
+    "core/CandleHelper.js": {
+      "candidateBlob": "56dbc05a3bcb40037cc0a6432b0abfc0d477d843",
+      "candidateSha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+      "baseBlob": "56dbc05a3bcb40037cc0a6432b0abfc0d477d843",
+      "baseSha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+      "candidateLineCount": 104,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "core/CandlePatternDetector.js": {
+      "candidateBlob": "3e23169c0792874a0e299f71ab87caaf3adbd153",
+      "candidateSha256": "ccabedf2e3f2f744137a9bc0c2da14b2a3b6fedf10a92cff3a6151326f7914a8",
+      "baseBlob": "3e23169c0792874a0e299f71ab87caaf3adbd153",
+      "baseSha256": "ccabedf2e3f2f744137a9bc0c2da14b2a3b6fedf10a92cff3a6151326f7914a8",
+      "candidateLineCount": 599,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "ccabedf2e3f2f744137a9bc0c2da14b2a3b6fedf10a92cff3a6151326f7914a8",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "core/CandleProcessor.js": {
+      "candidateBlob": "59074f92ab3fcd96f213da8b4ac6f790a2f2b3a6",
+      "candidateSha256": "ee750ecee3ea9bffea57687ba3470a9c9b336b4677c2fc7ffda0cab39f88ddd9",
+      "baseBlob": "59074f92ab3fcd96f213da8b4ac6f790a2f2b3a6",
+      "baseSha256": "ee750ecee3ea9bffea57687ba3470a9c9b336b4677c2fc7ffda0cab39f88ddd9",
+      "candidateLineCount": 1266,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "ee750ecee3ea9bffea57687ba3470a9c9b336b4677c2fc7ffda0cab39f88ddd9",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "core/CandleStore.js": {
+      "candidateBlob": "a45f5734500c485b695207a2621f4821fb71782e",
+      "candidateSha256": "4dfcd6b8af14c02f2f7c95e5967f5d6bd327f751b86a1b1c42923ec65e7cdfe0",
+      "baseBlob": "a45f5734500c485b695207a2621f4821fb71782e",
+      "baseSha256": "4dfcd6b8af14c02f2f7c95e5967f5d6bd327f751b86a1b1c42923ec65e7cdfe0",
+      "candidateLineCount": 363,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "4dfcd6b8af14c02f2f7c95e5967f5d6bd327f751b86a1b1c42923ec65e7cdfe0",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "core/ContractValidator.js": {
+      "candidateBlob": "8616c475c4108b83998565f388e8095738a87b5e",
+      "candidateSha256": "d18f2e5f7cfae85fbaef6e943263f3408b09cd7c408a36bbc77f05fae6462b09",
+      "baseBlob": "8616c475c4108b83998565f388e8095738a87b5e",
+      "baseSha256": "d18f2e5f7cfae85fbaef6e943263f3408b09cd7c408a36bbc77f05fae6462b09",
+      "candidateLineCount": 374,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "d18f2e5f7cfae85fbaef6e943263f3408b09cd7c408a36bbc77f05fae6462b09",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "core/DataFileInstrument.js": {
+      "candidateBlob": "070cbf7a1367f3d436f3f0c0b4c5026a38c89a93",
+      "candidateSha256": "f0695f028b6a16ede82c2f91781da668141900a62688c35f7e00c7a49defe4b9",
+      "baseBlob": "070cbf7a1367f3d436f3f0c0b4c5026a38c89a93",
+      "baseSha256": "f0695f028b6a16ede82c2f91781da668141900a62688c35f7e00c7a49defe4b9",
+      "candidateLineCount": 129,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "f0695f028b6a16ede82c2f91781da668141900a62688c35f7e00c7a49defe4b9",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "core/DecisionAutopsyLogger.js": {
+      "candidateBlob": "321e00474e68dad85d5b02946f4df01db6c31d2f",
+      "candidateSha256": "bfc8289809490d509e0ddf2ab651fdac40ac3f23b89810ad204ebceea807f9ca",
+      "baseBlob": "321e00474e68dad85d5b02946f4df01db6c31d2f",
+      "baseSha256": "bfc8289809490d509e0ddf2ab651fdac40ac3f23b89810ad204ebceea807f9ca",
+      "candidateLineCount": 81,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "bfc8289809490d509e0ddf2ab651fdac40ac3f23b89810ad204ebceea807f9ca",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "core/DecisionLedgerLogger.js": {
+      "candidateBlob": "62318054a639ce5f1e0a24da8ecd990141962ed1",
+      "candidateSha256": "367aa42bc0d6f2be49129b61190e446fe6b7ef806c8f6175227d36d6d0476fb1",
+      "baseBlob": "62318054a639ce5f1e0a24da8ecd990141962ed1",
+      "baseSha256": "367aa42bc0d6f2be49129b61190e446fe6b7ef806c8f6175227d36d6d0476fb1",
+      "candidateLineCount": 134,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "367aa42bc0d6f2be49129b61190e446fe6b7ef806c8f6175227d36d6d0476fb1",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "core/DynamicPositionSizer.js": {
+      "candidateBlob": "9b20e1c56a3b50b026cef384e3448b1203846601",
+      "candidateSha256": "14f5141e872b2ff74b7c2e0cd3a245a322f065fc99905c4c77ef80f5e6bc7f29",
+      "baseBlob": "9b20e1c56a3b50b026cef384e3448b1203846601",
+      "baseSha256": "14f5141e872b2ff74b7c2e0cd3a245a322f065fc99905c4c77ef80f5e6bc7f29",
+      "candidateLineCount": 387,
+      "changedInCandidate": false,
+      "semanticReadRanges": [
+        [
+          185,
+          230
+        ]
+      ],
+      "restoredInFinalFixture": false,
+      "hostSha256AtEnd": "14f5141e872b2ff74b7c2e0cd3a245a322f065fc99905c4c77ef80f5e6bc7f29",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": null
+    },
+    "core/EnhancedPatternRecognition.js": {
+      "candidateBlob": "b6c605e97d6e6ffb7820bb87861461b459788c13",
+      "candidateSha256": "3358f596a02c93fd2f468c5160e44493d2db38013e3f0f1d77c8e4bf5bfb9d39",
+      "baseBlob": "9ac1cf7f3237ce3325149896e00fbbf3e3af736f",
+      "baseSha256": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+      "candidateLineCount": 786,
+      "changedInCandidate": true,
+      "semanticReadRanges": [
+        [
+          1,
+          786
+        ]
+      ],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+      "hostMatchesCandidate": false,
+      "hostChangedSinceStart": false
+    },
+    "core/ExitContractManager.js": {
+      "candidateBlob": "20e302fc6349d6d8ae959c47ba527da0edd21bb9",
+      "candidateSha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+      "baseBlob": "20e302fc6349d6d8ae959c47ba527da0edd21bb9",
+      "baseSha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+      "candidateLineCount": 1110,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+      "hostMatchesCandidate": false,
+      "hostChangedSinceStart": false
+    },
+    "core/FeatureExtractor.js": {
+      "candidateBlob": "171582007f383da63389b773ad78bb6b8e9e534e",
+      "candidateSha256": "b5be346ab3c8d62be1c42b2ca81b7161ff1c26f7b9bbd918e1cdab352ae7daf4",
+      "baseBlob": "171582007f383da63389b773ad78bb6b8e9e534e",
+      "baseSha256": "b5be346ab3c8d62be1c42b2ca81b7161ff1c26f7b9bbd918e1cdab352ae7daf4",
+      "candidateLineCount": 319,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "b5be346ab3c8d62be1c42b2ca81b7161ff1c26f7b9bbd918e1cdab352ae7daf4",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "core/FeatureFlagManager.js": {
+      "candidateBlob": "35c4238c0cd8d027d81415271a5385ce5cdfd910",
+      "candidateSha256": "38d64b660fe2a4e93efa6cd2c402c07d3596d641cd08ccf0fb01ed7806569efd",
+      "baseBlob": "35c4238c0cd8d027d81415271a5385ce5cdfd910",
+      "baseSha256": "38d64b660fe2a4e93efa6cd2c402c07d3596d641cd08ccf0fb01ed7806569efd",
+      "candidateLineCount": 323,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "38d64b660fe2a4e93efa6cd2c402c07d3596d641cd08ccf0fb01ed7806569efd",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "core/FeeModel.js": {
+      "candidateBlob": "7fd28afa389811f7849277d85a9344261bb49130",
+      "candidateSha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "baseBlob": "7fd28afa389811f7849277d85a9344261bb49130",
+      "baseSha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "candidateLineCount": 174,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "core/IndicatorCalculator.js": {
+      "candidateBlob": "2aab7d9a3017912c6dba8420866a060a9eaa27fb",
+      "candidateSha256": "6f6f7c813740a5f02839584f87bf8dcf0b01fb57e9acee70377fe5a52e0ba155",
+      "baseBlob": "2aab7d9a3017912c6dba8420866a060a9eaa27fb",
+      "baseSha256": "6f6f7c813740a5f02839584f87bf8dcf0b01fb57e9acee70377fe5a52e0ba155",
+      "candidateLineCount": 518,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "6f6f7c813740a5f02839584f87bf8dcf0b01fb57e9acee70377fe5a52e0ba155",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "core/OptimizedIndicators.js": {
+      "candidateBlob": "933a3dbfefcd5e0e074675b8c78f459c3ac16a76",
+      "candidateSha256": "4d267fd3fc955b05e42732e02f679bb34cbfe91627b0078dcf784c5058df7c76",
+      "baseBlob": "933a3dbfefcd5e0e074675b8c78f459c3ac16a76",
+      "baseSha256": "4d267fd3fc955b05e42732e02f679bb34cbfe91627b0078dcf784c5058df7c76",
+      "candidateLineCount": 592,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "4d267fd3fc955b05e42732e02f679bb34cbfe91627b0078dcf784c5058df7c76",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "core/OrderExecutor.js": {
+      "candidateBlob": "f0a2d84404d4b4310ae026057ec241a19d480d0e",
+      "candidateSha256": "f6bae8e02cde1e0a68cea5385c99ecdff9fef5fefd202206f63a0753cbc03804",
+      "baseBlob": "f0a2d84404d4b4310ae026057ec241a19d480d0e",
+      "baseSha256": "f6bae8e02cde1e0a68cea5385c99ecdff9fef5fefd202206f63a0753cbc03804",
+      "candidateLineCount": 5781,
+      "changedInCandidate": false,
+      "semanticReadRanges": [
+        [
+          2050,
+          2168
+        ],
+        [
+          4975,
+          4992
+        ],
+        [
+          5050,
+          5150
+        ],
+        [
+          5595,
+          5680
+        ]
+      ],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "599cc7a3badbff5c700a2be649cd1ae52b28f9119da579582326b70ff38a7e4b",
+      "hostMatchesCandidate": false,
+      "hostChangedSinceStart": false
+    },
+    "core/OutputPaths.js": {
+      "candidateBlob": "d0817a2e029a1546cd763ab2cff336fda6aca6a6",
+      "candidateSha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "baseBlob": "d0817a2e029a1546cd763ab2cff336fda6aca6a6",
+      "baseSha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "candidateLineCount": 95,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "core/PatternBasedExitModel.js": {
+      "candidateBlob": "e23c00f16ed4057e7fe9010a3f3d261c1bf9b950",
+      "candidateSha256": "ab3976d2905f489c0d1d130fe310330cca78546c04906e8cd24998fe69dcba52",
+      "baseBlob": "e23c00f16ed4057e7fe9010a3f3d261c1bf9b950",
+      "baseSha256": "ab3976d2905f489c0d1d130fe310330cca78546c04906e8cd24998fe69dcba52",
+      "candidateLineCount": 529,
+      "changedInCandidate": false,
+      "semanticReadRanges": [
+        [
+          1,
+          95
+        ],
+        [
+          416,
+          450
+        ],
+        [
+          479,
+          529
+        ]
+      ],
+      "restoredInFinalFixture": false,
+      "hostSha256AtEnd": "ab3976d2905f489c0d1d130fe310330cca78546c04906e8cd24998fe69dcba52",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": null
+    },
+    "core/PatternMaturity.js": {
+      "candidateBlob": "96551d9c50f4d989f30b6cdcf24306779821f0de",
+      "candidateSha256": "4900b8a6e23206d305a5a9767d8d05ed5c15e283236f7c59f527057bd72ab878",
+      "baseBlob": "96551d9c50f4d989f30b6cdcf24306779821f0de",
+      "baseSha256": "4900b8a6e23206d305a5a9767d8d05ed5c15e283236f7c59f527057bd72ab878",
+      "candidateLineCount": 95,
+      "changedInCandidate": false,
+      "semanticReadRanges": [
+        [
+          1,
+          95
+        ]
+      ],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "4900b8a6e23206d305a5a9767d8d05ed5c15e283236f7c59f527057bd72ab878",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "core/PatternScope.js": {
+      "candidateBlob": "54aa0ba33805dc2cdb2c182c51730e7ca366dbcd",
+      "candidateSha256": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+      "baseBlob": "54aa0ba33805dc2cdb2c182c51730e7ca366dbcd",
+      "baseSha256": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+      "candidateLineCount": 93,
+      "changedInCandidate": false,
+      "semanticReadRanges": [
+        [
+          1,
+          93
+        ]
+      ],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "core/PolicyBuilder.js": {
+      "candidateBlob": "2800ba69e3a7d8dd9dfde0f8741ca2af3c0e5777",
+      "candidateSha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+      "baseBlob": "2800ba69e3a7d8dd9dfde0f8741ca2af3c0e5777",
+      "baseSha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+      "candidateLineCount": 574,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "core/PositionEffect.js": {
+      "candidateBlob": "a37c22375049178cfd8abadbd071c235adc42bcf",
+      "candidateSha256": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0",
+      "baseBlob": "a37c22375049178cfd8abadbd071c235adc42bcf",
+      "baseSha256": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0",
+      "candidateLineCount": 50,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "core/ProfitExitPlanner.js": {
+      "candidateBlob": "45266da6c09ddea7a5e05b3630cf5970c6513cbb",
+      "candidateSha256": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3",
+      "baseBlob": "45266da6c09ddea7a5e05b3630cf5970c6513cbb",
+      "baseSha256": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3",
+      "candidateLineCount": 338,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "core/RegimeDetector.js": {
+      "candidateBlob": "cb5c5286545705c0654fe364d04a7677d0d885e9",
+      "candidateSha256": "f719e946821e818fbe40c2f20eaf7dda42e8bc15e6b68c664574d93f78835a48",
+      "baseBlob": "cb5c5286545705c0654fe364d04a7677d0d885e9",
+      "baseSha256": "f719e946821e818fbe40c2f20eaf7dda42e8bc15e6b68c664574d93f78835a48",
+      "candidateLineCount": 311,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "f719e946821e818fbe40c2f20eaf7dda42e8bc15e6b68c664574d93f78835a48",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "core/StateManager.js": {
+      "candidateBlob": "809d3825c1ec3cc5503de33856f0da7c9ff6cea7",
+      "candidateSha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+      "baseBlob": "809d3825c1ec3cc5503de33856f0da7c9ff6cea7",
+      "baseSha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+      "candidateLineCount": 5115,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "94d1c878d1f1dc1e72f4474b344428faf405ac130aa88bb2022818b485a1fd28",
+      "hostMatchesCandidate": false,
+      "hostChangedSinceStart": false
+    },
+    "core/StrategyOrchestrator.js": {
+      "candidateBlob": "196d163f2530b9c19262e4d9b62bf33d6f419833",
+      "candidateSha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+      "baseBlob": "196d163f2530b9c19262e4d9b62bf33d6f419833",
+      "baseSha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+      "candidateLineCount": 3119,
+      "changedInCandidate": false,
+      "semanticReadRanges": [
+        [
+          515,
+          620
+        ]
+      ],
+      "restoredInFinalFixture": false,
+      "hostSha256AtEnd": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+      "hostMatchesCandidate": false,
+      "hostChangedSinceStart": null
+    },
+    "core/TRAIDecisionModule.js": {
+      "candidateBlob": "38ed64de0a1eff9bf6ef1352744e4ae5795f1a49",
+      "candidateSha256": "8fe62ee8f07d9456cfe2bd3b7b0a8008358846f09fb245dc7c5bc05eb28f1a97",
+      "baseBlob": "b35cac1dd6ab08c235ae0dfd0695b4e9d5ac72b7",
+      "baseSha256": "b0f50bb1a43f353ce8608812815a24dc5a35f335bf69a08500b508b32209d701",
+      "candidateLineCount": 1195,
+      "changedInCandidate": true,
+      "semanticReadRanges": [
+        [
+          1,
+          1195
+        ]
+      ],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "b0f50bb1a43f353ce8608812815a24dc5a35f335bf69a08500b508b32209d701",
+      "hostMatchesCandidate": false,
+      "hostChangedSinceStart": false
+    },
+    "core/TRAIPatternIntegration.js": {
+      "candidateBlob": "20043b992ffe0c258476c35e9c774df38253bc8b",
+      "candidateSha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+      "baseBlob": "20043b992ffe0c258476c35e9c774df38253bc8b",
+      "baseSha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+      "candidateLineCount": 243,
+      "changedInCandidate": false,
+      "semanticReadRanges": [
+        [
+          1,
+          243
+        ]
+      ],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "core/Telemetry.js": {
+      "candidateBlob": "25fb65e1bd5f78ce3175757e7d1a8612874f5de0",
+      "candidateSha256": "9571ec6091e19c09a5501a67fe695b3b53ef968c6f81d79905475be448e6045a",
+      "baseBlob": "25fb65e1bd5f78ce3175757e7d1a8612874f5de0",
+      "baseSha256": "9571ec6091e19c09a5501a67fe695b3b53ef968c6f81d79905475be448e6045a",
+      "candidateLineCount": 232,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "9571ec6091e19c09a5501a67fe695b3b53ef968c6f81d79905475be448e6045a",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "core/TraceSpine.js": {
+      "candidateBlob": "32b749a1296dd5936451887e70d58730be096fb5",
+      "candidateSha256": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5",
+      "baseBlob": "32b749a1296dd5936451887e70d58730be096fb5",
+      "baseSha256": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5",
+      "candidateLineCount": 335,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "core/TradeNarrator.js": {
+      "candidateBlob": "15c51a3a261a318b8ba9c36a2873562822f4b6db",
+      "candidateSha256": "47b14c6a487eb8c78cdf8f1cad0764f7fe46fd248ca916f8c21cd6dae423cae0",
+      "baseBlob": "15c51a3a261a318b8ba9c36a2873562822f4b6db",
+      "baseSha256": "47b14c6a487eb8c78cdf8f1cad0764f7fe46fd248ca916f8c21cd6dae423cae0",
+      "candidateLineCount": 958,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "47b14c6a487eb8c78cdf8f1cad0764f7fe46fd248ca916f8c21cd6dae423cae0",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "core/TradingLoop.js": {
+      "candidateBlob": "95573b5dbc230df9dc26b47bbb55e909613d61a8",
+      "candidateSha256": "476b5cc1070e976fbffeab41345f6395652e5cc5e625c3c6b755097145dd84ff",
+      "baseBlob": "4f6b346a680d6c1407ef825dd2148c0254f5733f",
+      "baseSha256": "058976900c1ce09257fd6eb994b327226bd12d74aca00c62688cc4b858231927",
+      "candidateLineCount": 2310,
+      "changedInCandidate": true,
+      "semanticReadRanges": [
+        [
+          1,
+          95
+        ],
+        [
+          400,
+          450
+        ],
+        [
+          680,
+          760
+        ],
+        [
+          1320,
+          1385
+        ],
+        [
+          1960,
+          2145
+        ],
+        [
+          2150,
+          2228
+        ]
+      ],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e",
+      "hostMatchesCandidate": false,
+      "hostChangedSinceStart": false
+    },
+    "core/TwoPoleOscillator.js": {
+      "candidateBlob": "a64b461d41e8b8c358ef9336de66fb65e0051b03",
+      "candidateSha256": "4a13da74535c91332a7bc1cbe16deb1382e1376e9576303366d2a2e46ffafba1",
+      "baseBlob": "a64b461d41e8b8c358ef9336de66fb65e0051b03",
+      "baseSha256": "4a13da74535c91332a7bc1cbe16deb1382e1376e9576303366d2a2e46ffafba1",
+      "candidateLineCount": 472,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "4a13da74535c91332a7bc1cbe16deb1382e1376e9576303366d2a2e46ffafba1",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "core/UnifiedPatternMemory.js": {
+      "candidateBlob": "60e9e24164e88d67be253e64dd769f93a8b7a3ed",
+      "candidateSha256": "5cb8fd7cf79f3f2b7b47872f21fb733ab5dc769f78dc540518794c26d1017fb5",
+      "baseBlob": "77b9f16601e21d92d41dce4c3b8b2c393b254d19",
+      "baseSha256": "4b097815f60dc7b86400babd89eb34ca6faabf3370bfb90e73c86e0df29ecf73",
+      "candidateLineCount": 1229,
+      "changedInCandidate": true,
+      "semanticReadRanges": [
+        [
+          1,
+          1229
+        ]
+      ],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "4b097815f60dc7b86400babd89eb34ca6faabf3370bfb90e73c86e0df29ecf73",
+      "hostMatchesCandidate": false,
+      "hostChangedSinceStart": false
+    },
+    "core/dto/DecisionLedgerSchema.js": {
+      "candidateBlob": "7196e9d38040b3b57d1e31539ec5efedfd861afc",
+      "candidateSha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+      "baseBlob": "7196e9d38040b3b57d1e31539ec5efedfd861afc",
+      "baseSha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+      "candidateLineCount": 252,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+      "hostMatchesCandidate": false,
+      "hostChangedSinceStart": false
+    },
+    "core/dto/ExitContractOwnership.js": {
+      "candidateBlob": "f6954522a2b16d92edee3893e9c601ecefca2ad0",
+      "candidateSha256": "5574b18d725b7ce0c544ccc47e39d1bd33d84cd82b6e402808a137b55ba0e3aa",
+      "baseBlob": "f6954522a2b16d92edee3893e9c601ecefca2ad0",
+      "baseSha256": "5574b18d725b7ce0c544ccc47e39d1bd33d84cd82b6e402808a137b55ba0e3aa",
+      "candidateLineCount": 17,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "5574b18d725b7ce0c544ccc47e39d1bd33d84cd82b6e402808a137b55ba0e3aa",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "core/dto/FrozenExitPolicy.js": {
+      "candidateBlob": "d9e46ad4525800c9b2df6df5210ec93783eb66e7",
+      "candidateSha256": "76300ec0b959d5964fa14a49cefbf9614718a35b723e22e7062bb8fe84f359f4",
+      "baseBlob": "d9e46ad4525800c9b2df6df5210ec93783eb66e7",
+      "baseSha256": "76300ec0b959d5964fa14a49cefbf9614718a35b723e22e7062bb8fe84f359f4",
+      "candidateLineCount": 70,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "76300ec0b959d5964fa14a49cefbf9614718a35b723e22e7062bb8fe84f359f4",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "core/exit/BreakEvenManager.js": {
+      "candidateBlob": "d22602f350ceae2e105d852939752d861c5716a2",
+      "candidateSha256": "f2dbe9294f5b8d7d0c6d3e6eba35af76f4e825f344fbe5cd8da7dc87ebbb72b7",
+      "baseBlob": "d22602f350ceae2e105d852939752d861c5716a2",
+      "baseSha256": "f2dbe9294f5b8d7d0c6d3e6eba35af76f4e825f344fbe5cd8da7dc87ebbb72b7",
+      "candidateLineCount": 90,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "f2dbe9294f5b8d7d0c6d3e6eba35af76f4e825f344fbe5cd8da7dc87ebbb72b7",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "core/exit/MaxHoldChecker.js": {
+      "candidateBlob": "89d8ba4e05e0a8205eb533a558f642ad94b2d3e8",
+      "candidateSha256": "84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b",
+      "baseBlob": "89d8ba4e05e0a8205eb533a558f642ad94b2d3e8",
+      "baseSha256": "84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b",
+      "candidateLineCount": 55,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "core/exit/StopLossChecker.js": {
+      "candidateBlob": "6ef0cea65325ad2290f7051c11b69e34e72ab7e5",
+      "candidateSha256": "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d",
+      "baseBlob": "6ef0cea65325ad2290f7051c11b69e34e72ab7e5",
+      "baseSha256": "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d",
+      "candidateLineCount": 86,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "core/exit/TakeProfitChecker.js": {
+      "candidateBlob": "1255b1285523e10977075562f5475e25cfe902a5",
+      "candidateSha256": "cf599d44caf1f985409857a3a2d7671640a1607861e5f3a3cc617777683fbf6b",
+      "baseBlob": "1255b1285523e10977075562f5475e25cfe902a5",
+      "baseSha256": "cf599d44caf1f985409857a3a2d7671640a1607861e5f3a3cc617777683fbf6b",
+      "candidateLineCount": 38,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "cf599d44caf1f985409857a3a2d7671640a1607861e5f3a3cc617777683fbf6b",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "core/persistent_llm_client.js": {
+      "candidateBlob": "deb351c140703f31d3d5505817fe773cae3eebec",
+      "candidateSha256": "fe775717cd69489036a244d890d5c50ec5daf2d27f75a2b8f228234a9e5b6039",
+      "baseBlob": "deb351c140703f31d3d5505817fe773cae3eebec",
+      "baseSha256": "fe775717cd69489036a244d890d5c50ec5daf2d27f75a2b8f228234a9e5b6039",
+      "candidateLineCount": 828,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "fe775717cd69489036a244d890d5c50ec5daf2d27f75a2b8f228234a9e5b6039",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "core/trai_core.js": {
+      "candidateBlob": "5a0539cf895c2a16ee1630e1610b205916f9b2f4",
+      "candidateSha256": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810",
+      "baseBlob": "5a0539cf895c2a16ee1630e1610b205916f9b2f4",
+      "baseSha256": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810",
+      "candidateLineCount": 1132,
+      "changedInCandidate": false,
+      "semanticReadRanges": [
+        [
+          138,
+          153
+        ],
+        [
+          735,
+          865
+        ]
+      ],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "foundation/ConfigLoader.js": {
+      "candidateBlob": "07be7cbb7247cecf92a0ee28e4aad15d8288930b",
+      "candidateSha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+      "baseBlob": "07be7cbb7247cecf92a0ee28e4aad15d8288930b",
+      "baseSha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+      "candidateLineCount": 4668,
+      "changedInCandidate": false,
+      "semanticReadRanges": [
+        [
+          425,
+          454
+        ],
+        [
+          550,
+          580
+        ],
+        [
+          1180,
+          1201
+        ],
+        [
+          2500,
+          2535
+        ]
+      ],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "hostMatchesCandidate": false,
+      "hostChangedSinceStart": false
+    },
+    "foundation/MarketCalendar.js": {
+      "candidateBlob": "39a89e503ac079fbdb16e62377daa341a4d717cb",
+      "candidateSha256": "a8696a6efceb8607e137748c974967c74c64cb489baf0c3f8f6735294d8563a6",
+      "baseBlob": "39a89e503ac079fbdb16e62377daa341a4d717cb",
+      "baseSha256": "a8696a6efceb8607e137748c974967c74c64cb489baf0c3f8f6735294d8563a6",
+      "candidateLineCount": 536,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "a8696a6efceb8607e137748c974967c74c64cb489baf0c3f8f6735294d8563a6",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "foundation/ohlc-normalize.js": {
+      "candidateBlob": "f9326d08c9e7a15d44e5a502c9fd97e6c7238d69",
+      "candidateSha256": "d2e36fa331c19c859efb60b00b34e276a5bc4b9caa9e8d073808832b3390d0df",
+      "baseBlob": "f9326d08c9e7a15d44e5a502c9fd97e6c7238d69",
+      "baseSha256": "d2e36fa331c19c859efb60b00b34e276a5bc4b9caa9e8d073808832b3390d0df",
+      "candidateLineCount": 112,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "d2e36fa331c19c859efb60b00b34e276a5bc4b9caa9e8d073808832b3390d0df",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "ogz-meta/claudito-logger.js": {
+      "candidateBlob": "58104b5b970fad6a25d270820a8786c53510e299",
+      "candidateSha256": "94f42d5a5968baacfd2ed8f6601381330d28f1cc8a0267c8bbbfd0e42d426c7d",
+      "baseBlob": "58104b5b970fad6a25d270820a8786c53510e299",
+      "baseSha256": "94f42d5a5968baacfd2ed8f6601381330d28f1cc8a0267c8bbbfd0e42d426c7d",
+      "candidateLineCount": 935,
+      "changedInCandidate": false,
+      "semanticReadRanges": [
+        [
+          1,
+          200
+        ]
+      ],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "94f42d5a5968baacfd2ed8f6601381330d28f1cc8a0267c8bbbfd0e42d426c7d",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": null
+    },
+    "package.json": {
+      "candidateBlob": "6cd9347a240ff18f65aec9ebeef8f1bd3a277281",
+      "candidateSha256": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d",
+      "baseBlob": "6cd9347a240ff18f65aec9ebeef8f1bd3a277281",
+      "baseSha256": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d",
+      "candidateLineCount": 85,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "run-empire-v2.js": {
+      "candidateBlob": "eaf9e58a8ab87e247db9dbe33221df830a3d0ab2",
+      "candidateSha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+      "baseBlob": "eaf9e58a8ab87e247db9dbe33221df830a3d0ab2",
+      "baseSha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+      "candidateLineCount": 4050,
+      "changedInCandidate": false,
+      "semanticReadRanges": [
+        [
+          625,
+          665
+        ],
+        [
+          700,
+          720
+        ],
+        [
+          1058,
+          1074
+        ],
+        [
+          1310,
+          1358
+        ],
+        [
+          1408,
+          1443
+        ],
+        [
+          1450,
+          1470
+        ],
+        [
+          1475,
+          1503
+        ],
+        [
+          3635,
+          3676
+        ],
+        [
+          3950,
+          3973
+        ]
+      ],
+      "restoredInFinalFixture": false,
+      "hostSha256AtEnd": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": null
+    },
+    "scripts/test-isolated.py": {
+      "candidateBlob": "a8cecbf24b5ab53620ffca2c3d5cc67c2974b5f6",
+      "candidateSha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "baseBlob": "a8cecbf24b5ab53620ffca2c3d5cc67c2974b5f6",
+      "baseSha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "candidateLineCount": 114,
+      "changedInCandidate": false,
+      "semanticReadRanges": [
+        [
+          1,
+          114
+        ]
+      ],
+      "restoredInFinalFixture": false,
+      "hostSha256AtEnd": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": null
+    },
+    "test/helpers/require-isolation.cjs": {
+      "candidateBlob": "ea1811be60656a348d346961bab8bc9b9c4ff5eb",
+      "candidateSha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "baseBlob": "ea1811be60656a348d346961bab8bc9b9c4ff5eb",
+      "baseSha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "candidateLineCount": 17,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "tools/harvest-pattern-pack.js": {
+      "candidateBlob": "99fc9e819a317ee1e365c4881e2396bf1386df9b",
+      "candidateSha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+      "baseBlob": "99fc9e819a317ee1e365c4881e2396bf1386df9b",
+      "baseSha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+      "candidateLineCount": 333,
+      "changedInCandidate": false,
+      "semanticReadRanges": [
+        [
+          1,
+          333
+        ]
+      ],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "tools/matrix-sweep.js": {
+      "candidateBlob": "adf2373d76c5130af94771164819bdb15cf315dd",
+      "candidateSha256": "461b95e9f4cd4be243edbe4d21a988efab008a6691de8afe2b2add11b034a0c0",
+      "baseBlob": "adf2373d76c5130af94771164819bdb15cf315dd",
+      "baseSha256": "461b95e9f4cd4be243edbe4d21a988efab008a6691de8afe2b2add11b034a0c0",
+      "candidateLineCount": 1199,
+      "changedInCandidate": false,
+      "semanticReadRanges": [
+        [
+          945,
+          1010
+        ]
+      ],
+      "restoredInFinalFixture": false,
+      "hostSha256AtEnd": "461b95e9f4cd4be243edbe4d21a988efab008a6691de8afe2b2add11b034a0c0",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": null
+    },
+    "trai_brain/memory_store.js": {
+      "candidateBlob": "c6badc2f70cafd5dfe90f3e8804d11d7742c13c3",
+      "candidateSha256": "6516ce04653475b4b71595c78ee7fbfe0e15e8c7ed77db6a7016edcea3afff96",
+      "baseBlob": "c6badc2f70cafd5dfe90f3e8804d11d7742c13c3",
+      "baseSha256": "6516ce04653475b4b71595c78ee7fbfe0e15e8c7ed77db6a7016edcea3afff96",
+      "candidateLineCount": 243,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "6516ce04653475b4b71595c78ee7fbfe0e15e8c7ed77db6a7016edcea3afff96",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "trai_brain/prompt_schemas.js": {
+      "candidateBlob": "350cec705d8fb72d9b3130947f68cfe3112913b4",
+      "candidateSha256": "6c964f6e70e7e7efa47faa5d14ee49e0e9069fae6ad46ca843c96d5bcb3cd619",
+      "baseBlob": "350cec705d8fb72d9b3130947f68cfe3112913b4",
+      "baseSha256": "6c964f6e70e7e7efa47faa5d14ee49e0e9069fae6ad46ca843c96d5bcb3cd619",
+      "candidateLineCount": 52,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "6c964f6e70e7e7efa47faa5d14ee49e0e9069fae6ad46ca843c96d5bcb3cd619",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "trai_brain/read_only_tools.js": {
+      "candidateBlob": "23ad59b19d9549a93212cf057b4e42faf6814e64",
+      "candidateSha256": "281e849c3d7384de7bda7f804e1b6e5e7df8d82d691f8bfc81d9c9038441d143",
+      "baseBlob": "23ad59b19d9549a93212cf057b4e42faf6814e64",
+      "baseSha256": "281e849c3d7384de7bda7f804e1b6e5e7df8d82d691f8bfc81d9c9038441d143",
+      "candidateLineCount": 127,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "281e849c3d7384de7bda7f804e1b6e5e7df8d82d691f8bfc81d9c9038441d143",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    },
+    "trai_brain/repository-policy.js": {
+      "candidateBlob": "350a35868655e26fb6d788f6191e375d9d8f0e7b",
+      "candidateSha256": "89ae0b79aecfe6e9bd5d23c95bb048a91935f3a668f697d7bd5e3907d6c2abde",
+      "baseBlob": "350a35868655e26fb6d788f6191e375d9d8f0e7b",
+      "baseSha256": "89ae0b79aecfe6e9bd5d23c95bb048a91935f3a668f697d7bd5e3907d6c2abde",
+      "candidateLineCount": 90,
+      "changedInCandidate": false,
+      "semanticReadRanges": [],
+      "restoredInFinalFixture": true,
+      "hostSha256AtEnd": "89ae0b79aecfe6e9bd5d23c95bb048a91935f3a668f697d7bd5e3907d6c2abde",
+      "hostMatchesCandidate": true,
+      "hostChangedSinceStart": false
+    }
+  },
+  "coverageNotes": [
+    "Seven primary/contract files were read completely. The remaining semantic ranges are explicitly partial; dependency restoration/import does not mean semantic full-file review.",
+    "The complete candidate/base five-file diff was read; truncated unified-context output was recovered using the complete unified-3 diff.",
+    "TradingLoop omitted ranges 62-95, 1320-1347 and 2219-2228 were explicitly recovered; matrix-sweep 965-972 was recovered.",
+    "Configuration was inspected through selected JSON fields, not claimed as complete line-by-line semantic reads: mode profiles, patternMemory, internals.patternMemory.saveInBacktest, features.enableLearning, trai, internals.backtest.fast, paths.",
+    "test/helpers/require-isolation.cjs has unchanged identity from earlier complete verification.",
+    "Initial broader source search exposed old audit question strings and backup-file search hits; no investigation output was opened or used as a lead."
+  ],
+  "proof": {
+    "runs": [
+      {
+        "command": [
+          "python3",
+          "scripts/test-isolated.py",
+          "--fixture",
+          "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-pattern-read-boundary/final-independent-review/fixtures/run-v1.py",
+          "--fixture",
+          "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-pattern-read-boundary/final-independent-review/fixtures/probe-v1.cjs",
+          "--fixture",
+          "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-pattern-read-boundary/final-independent-review/fixtures/source-bundle-v1.json",
+          "--",
+          "python3",
+          "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-pattern-read-boundary/final-independent-review/fixtures/run-v1.py"
+        ],
+        "cwd": "/opt/ogzprime/OGZPMLV2",
+        "startedAt": "2026-12-01T10:47:24.438869+00:00",
+        "fixtures": [
+          {
+            "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-pattern-read-boundary/final-independent-review/fixtures/run-v1.py",
+            "sha256": "79584adff3e570a343f76e8e298fd8d175815c12737e828a38f29f92057a9ab3",
+            "bytes": 4038
+          },
+          {
+            "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-pattern-read-boundary/final-independent-review/fixtures/probe-v1.cjs",
+            "sha256": "eeb9e40cedf81c835d833aa3e3703994150c7e41969866ee1a481f8aaef0d726",
+            "bytes": 11491
+          },
+          {
+            "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-pattern-read-boundary/final-independent-review/fixtures/source-bundle-v1.json",
+            "sha256": "1d53a4aa3a86917cd3be6735885a066b947cedf5b75c7d3175603407816e7afe",
+            "bytes": 2777691
+          }
+        ],
+        "exitCode": 1,
+        "elapsedSeconds": 1.1874349266290665,
+        "endedAt": "2026-12-01T10:47:25.631386+00:00"
+      },
+      {
+        "command": [
+          "python3",
+          "scripts/test-isolated.py",
+          "--fixture",
+          "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-pattern-read-boundary/final-independent-review/fixtures/run-v2.py",
+          "--fixture",
+          "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-pattern-read-boundary/final-independent-review/fixtures/probe-v2.cjs",
+          "--fixture",
+          "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-pattern-read-boundary/final-independent-review/fixtures/source-bundle-v2.json",
+          "--",
+          "python3",
+          "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-pattern-read-boundary/final-independent-review/fixtures/run-v2.py"
+        ],
+        "cwd": "/opt/ogzprime/OGZPMLV2",
+        "startedAt": "2026-12-01T10:48:14.835432+00:00",
+        "fixtures": [
+          {
+            "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-pattern-read-boundary/final-independent-review/fixtures/run-v2.py",
+            "sha256": "6000799d6353684d121f3233f9bb53a98cac2f17e15caeb46ddd8584262a3301",
+            "bytes": 4038
+          },
+          {
+            "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-pattern-read-boundary/final-independent-review/fixtures/probe-v2.cjs",
+            "sha256": "49d2bc6dd0342c2f9145c5ace4ed1ae7d383eff365ee85f3d183d6493e7d2d60",
+            "bytes": 11608
+          },
+          {
+            "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-pattern-read-boundary/final-independent-review/fixtures/source-bundle-v2.json",
+            "sha256": "eb73e55b1915c753d138531a0789acbd550142170fcd4174d844dab9da678a95",
+            "bytes": 2822151
+          }
+        ],
+        "exitCode": 1,
+        "elapsedSeconds": 2.4112289883196354,
+        "endedAt": "2026-12-01T10:48:17.251975+00:00"
+      },
+      {
+        "command": [
+          "python3",
+          "scripts/test-isolated.py",
+          "--fixture",
+          "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-pattern-read-boundary/final-independent-review/fixtures/run-v3.py",
+          "--fixture",
+          "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-pattern-read-boundary/final-independent-review/fixtures/probe-v3.cjs",
+          "--fixture",
+          "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-pattern-read-boundary/final-independent-review/fixtures/source-bundle-v2.json",
+          "--",
+          "python3",
+          "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-pattern-read-boundary/final-independent-review/fixtures/run-v3.py"
+        ],
+        "cwd": "/opt/ogzprime/OGZPMLV2",
+        "startedAt": "2026-12-01T10:48:52.568851+00:00",
+        "fixtures": [
+          {
+            "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-pattern-read-boundary/final-independent-review/fixtures/run-v3.py",
+            "sha256": "dc13c7a19dd7ec40b64373a8cb6a64af7b0f74aef5196575ba23eaa172e2edbf",
+            "bytes": 4038
+          },
+          {
+            "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-pattern-read-boundary/final-independent-review/fixtures/probe-v3.cjs",
+            "sha256": "d6e8e2e94c886dd6873a7024dc2b286a7731a5159fc59fe08ef890fbd1d0ef1b",
+            "bytes": 11734
+          },
+          {
+            "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-pattern-read-boundary/final-independent-review/fixtures/source-bundle-v2.json",
+            "sha256": "eb73e55b1915c753d138531a0789acbd550142170fcd4174d844dab9da678a95",
+            "bytes": 2822151
+          }
+        ],
+        "exitCode": 0,
+        "elapsedSeconds": 4.154463393613696,
+        "endedAt": "2026-12-01T10:48:56.728988+00:00"
+      }
+    ],
+    "finalCaseCount": 6,
+    "restoredSourceCount": 60,
+    "exactBaseComparison": true,
+    "allUnchangedDependencyBlobsEqualBase": true,
+    "configFixtureChanges": [
+      {
+        "variant": "base",
+        "scenario": "backtest_default",
+        "changes": [
+          {
+            "path": "config/settings.json",
+            "pinnedSha256": "41d46c6d9f9f098022464c091520dfbfdac9f8312fda51178eaadd7ba565f484",
+            "fixtureSha256": "3d8d42bde996be8a223279fc6134c65e1482edcf7fd9f81c07993c4de61ad0c7"
+          },
+          {
+            "path": "config/internals.json",
+            "pinnedSha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+            "fixtureSha256": "ccb23f0a119b4f7d2fa7e42393cddeeed6079fde9fda25a06e2a0a3fcad2840a"
+          }
+        ]
+      },
+      {
+        "variant": "base",
+        "scenario": "backtest_harvest",
+        "changes": [
+          {
+            "path": "config/settings.json",
+            "pinnedSha256": "41d46c6d9f9f098022464c091520dfbfdac9f8312fda51178eaadd7ba565f484",
+            "fixtureSha256": "8a115453a805ed94b9b194783e272a5992c36725d4274f467cb20307c2fce7b3"
+          },
+          {
+            "path": "config/internals.json",
+            "pinnedSha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+            "fixtureSha256": "b270e907cda2939d5f8d30688fb46e4f35d3392d566275147f1a49a3d1ca25b5"
+          }
+        ]
+      },
+      {
+        "variant": "base",
+        "scenario": "paper",
+        "changes": [
+          {
+            "path": "config/settings.json",
+            "pinnedSha256": "41d46c6d9f9f098022464c091520dfbfdac9f8312fda51178eaadd7ba565f484",
+            "fixtureSha256": "b59562698014ea7f77c41c60e179eba490ae1e5008945adcd190b2ec5ec4dda1"
+          },
+          {
+            "path": "config/internals.json",
+            "pinnedSha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+            "fixtureSha256": "b09257191f2ff20e1276ffe8c0ffc2ea4ad018ef2cfc4ecad50f03099af43e71"
+          }
+        ]
+      },
+      {
+        "variant": "candidate",
+        "scenario": "backtest_default",
+        "changes": [
+          {
+            "path": "config/settings.json",
+            "pinnedSha256": "41d46c6d9f9f098022464c091520dfbfdac9f8312fda51178eaadd7ba565f484",
+            "fixtureSha256": "bdef320197ddefe2d09ce3461269b4cd0fbbce41503dfb25fb5342f9f9444aa7"
+          },
+          {
+            "path": "config/internals.json",
+            "pinnedSha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+            "fixtureSha256": "d4fdf0ef2c7fdeecab9bb87e47bcbe3bca134f3be9caeefa246b7c2f2c4e38dd"
+          }
+        ]
+      },
+      {
+        "variant": "candidate",
+        "scenario": "backtest_harvest",
+        "changes": [
+          {
+            "path": "config/settings.json",
+            "pinnedSha256": "41d46c6d9f9f098022464c091520dfbfdac9f8312fda51178eaadd7ba565f484",
+            "fixtureSha256": "acf72a73de73148fe671e2a60a6c5cbad1618308d1019f7ea63b3aaba877d37c"
+          },
+          {
+            "path": "config/internals.json",
+            "pinnedSha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+            "fixtureSha256": "06283a94cb3b689f28aa670d7986101751df73bc6db5536d8b22f1cac52c211f"
+          }
+        ]
+      },
+      {
+        "variant": "candidate",
+        "scenario": "paper",
+        "changes": [
+          {
+            "path": "config/settings.json",
+            "pinnedSha256": "41d46c6d9f9f098022464c091520dfbfdac9f8312fda51178eaadd7ba565f484",
+            "fixtureSha256": "9c450ac1abf6a13f5648600378c707f16c436bad753bba72109340421c9b1211"
+          },
+          {
+            "path": "config/internals.json",
+            "pinnedSha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+            "fixtureSha256": "f5f5fbea0d8efb424e65bcadc330090d06f11682ab7ce0e728b23964091a7be8"
+          }
+        ]
+      }
+    ],
+    "executedImports": [
+      {
+        "variant": "base",
+        "scenario": "backtest_default",
+        "paths": [
+          "brokers/BrokerRegistry.js",
+          "core/AssetRegistry.js",
+          "core/AtomicWrite.js",
+          "core/BacktestRecorder.js",
+          "core/BacktestRunner.js",
+          "core/CandleHelper.js",
+          "core/CandlePatternDetector.js",
+          "core/CandleProcessor.js",
+          "core/CandleStore.js",
+          "core/ContractValidator.js",
+          "core/DataFileInstrument.js",
+          "core/DecisionAutopsyLogger.js",
+          "core/DecisionLedgerLogger.js",
+          "core/EnhancedPatternRecognition.js",
+          "core/ExitContractManager.js",
+          "core/FeatureExtractor.js",
+          "core/FeatureFlagManager.js",
+          "core/FeeModel.js",
+          "core/IndicatorCalculator.js",
+          "core/OptimizedIndicators.js",
+          "core/OrderExecutor.js",
+          "core/OutputPaths.js",
+          "core/PatternMaturity.js",
+          "core/PatternScope.js",
+          "core/PolicyBuilder.js",
+          "core/PositionEffect.js",
+          "core/ProfitExitPlanner.js",
+          "core/RegimeDetector.js",
+          "core/StateManager.js",
+          "core/TRAIDecisionModule.js",
+          "core/TRAIPatternIntegration.js",
+          "core/Telemetry.js",
+          "core/TraceSpine.js",
+          "core/TradeNarrator.js",
+          "core/TradingLoop.js",
+          "core/TwoPoleOscillator.js",
+          "core/UnifiedPatternMemory.js",
+          "core/dto/ExitContractOwnership.js",
+          "core/dto/FrozenExitPolicy.js",
+          "core/exit/BreakEvenManager.js",
+          "core/exit/MaxHoldChecker.js",
+          "core/exit/StopLossChecker.js",
+          "core/exit/TakeProfitChecker.js",
+          "foundation/ConfigLoader.js",
+          "foundation/MarketCalendar.js",
+          "foundation/ohlc-normalize.js",
+          "ogz-meta/claudito-logger.js"
+        ]
+      },
+      {
+        "variant": "base",
+        "scenario": "backtest_harvest",
+        "paths": [
+          "brokers/BrokerRegistry.js",
+          "core/AssetRegistry.js",
+          "core/AtomicWrite.js",
+          "core/BacktestRecorder.js",
+          "core/BacktestRunner.js",
+          "core/CandleHelper.js",
+          "core/CandlePatternDetector.js",
+          "core/CandleProcessor.js",
+          "core/CandleStore.js",
+          "core/ContractValidator.js",
+          "core/DataFileInstrument.js",
+          "core/DecisionAutopsyLogger.js",
+          "core/DecisionLedgerLogger.js",
+          "core/EnhancedPatternRecognition.js",
+          "core/ExitContractManager.js",
+          "core/FeatureExtractor.js",
+          "core/FeatureFlagManager.js",
+          "core/FeeModel.js",
+          "core/IndicatorCalculator.js",
+          "core/OptimizedIndicators.js",
+          "core/OrderExecutor.js",
+          "core/OutputPaths.js",
+          "core/PatternMaturity.js",
+          "core/PatternScope.js",
+          "core/PolicyBuilder.js",
+          "core/PositionEffect.js",
+          "core/ProfitExitPlanner.js",
+          "core/RegimeDetector.js",
+          "core/StateManager.js",
+          "core/TRAIDecisionModule.js",
+          "core/TRAIPatternIntegration.js",
+          "core/Telemetry.js",
+          "core/TraceSpine.js",
+          "core/TradeNarrator.js",
+          "core/TradingLoop.js",
+          "core/TwoPoleOscillator.js",
+          "core/UnifiedPatternMemory.js",
+          "core/dto/ExitContractOwnership.js",
+          "core/dto/FrozenExitPolicy.js",
+          "core/exit/BreakEvenManager.js",
+          "core/exit/MaxHoldChecker.js",
+          "core/exit/StopLossChecker.js",
+          "core/exit/TakeProfitChecker.js",
+          "foundation/ConfigLoader.js",
+          "foundation/MarketCalendar.js",
+          "foundation/ohlc-normalize.js",
+          "ogz-meta/claudito-logger.js"
+        ]
+      },
+      {
+        "variant": "base",
+        "scenario": "paper",
+        "paths": [
+          "brokers/BrokerRegistry.js",
+          "core/AtomicWrite.js",
+          "core/CandleHelper.js",
+          "core/CandlePatternDetector.js",
+          "core/ContractValidator.js",
+          "core/DecisionAutopsyLogger.js",
+          "core/EnhancedPatternRecognition.js",
+          "core/ExitContractManager.js",
+          "core/FeatureExtractor.js",
+          "core/FeatureFlagManager.js",
+          "core/FeeModel.js",
+          "core/IndicatorCalculator.js",
+          "core/OptimizedIndicators.js",
+          "core/OrderExecutor.js",
+          "core/OutputPaths.js",
+          "core/PatternMaturity.js",
+          "core/PatternScope.js",
+          "core/PolicyBuilder.js",
+          "core/PositionEffect.js",
+          "core/ProfitExitPlanner.js",
+          "core/RegimeDetector.js",
+          "core/StateManager.js",
+          "core/TRAIDecisionModule.js",
+          "core/TRAIPatternIntegration.js",
+          "core/Telemetry.js",
+          "core/TraceSpine.js",
+          "core/TradeNarrator.js",
+          "core/TradingLoop.js",
+          "core/TwoPoleOscillator.js",
+          "core/UnifiedPatternMemory.js",
+          "core/dto/ExitContractOwnership.js",
+          "core/dto/FrozenExitPolicy.js",
+          "core/exit/BreakEvenManager.js",
+          "core/exit/MaxHoldChecker.js",
+          "core/exit/StopLossChecker.js",
+          "core/exit/TakeProfitChecker.js",
+          "foundation/ConfigLoader.js",
+          "ogz-meta/claudito-logger.js"
+        ]
+      },
+      {
+        "variant": "candidate",
+        "scenario": "backtest_default",
+        "paths": [
+          "brokers/BrokerRegistry.js",
+          "core/AssetRegistry.js",
+          "core/AtomicWrite.js",
+          "core/BacktestRecorder.js",
+          "core/BacktestRunner.js",
+          "core/CandleHelper.js",
+          "core/CandlePatternDetector.js",
+          "core/CandleProcessor.js",
+          "core/CandleStore.js",
+          "core/ContractValidator.js",
+          "core/DataFileInstrument.js",
+          "core/DecisionAutopsyLogger.js",
+          "core/DecisionLedgerLogger.js",
+          "core/EnhancedPatternRecognition.js",
+          "core/ExitContractManager.js",
+          "core/FeatureExtractor.js",
+          "core/FeatureFlagManager.js",
+          "core/FeeModel.js",
+          "core/IndicatorCalculator.js",
+          "core/OptimizedIndicators.js",
+          "core/OrderExecutor.js",
+          "core/OutputPaths.js",
+          "core/PatternMaturity.js",
+          "core/PatternScope.js",
+          "core/PolicyBuilder.js",
+          "core/PositionEffect.js",
+          "core/ProfitExitPlanner.js",
+          "core/RegimeDetector.js",
+          "core/StateManager.js",
+          "core/TRAIDecisionModule.js",
+          "core/TRAIPatternIntegration.js",
+          "core/Telemetry.js",
+          "core/TraceSpine.js",
+          "core/TradeNarrator.js",
+          "core/TradingLoop.js",
+          "core/TwoPoleOscillator.js",
+          "core/UnifiedPatternMemory.js",
+          "core/dto/ExitContractOwnership.js",
+          "core/dto/FrozenExitPolicy.js",
+          "core/exit/BreakEvenManager.js",
+          "core/exit/MaxHoldChecker.js",
+          "core/exit/StopLossChecker.js",
+          "core/exit/TakeProfitChecker.js",
+          "foundation/ConfigLoader.js",
+          "foundation/MarketCalendar.js",
+          "foundation/ohlc-normalize.js",
+          "ogz-meta/claudito-logger.js"
+        ]
+      },
+      {
+        "variant": "candidate",
+        "scenario": "backtest_harvest",
+        "paths": [
+          "brokers/BrokerRegistry.js",
+          "core/AssetRegistry.js",
+          "core/AtomicWrite.js",
+          "core/BacktestRecorder.js",
+          "core/BacktestRunner.js",
+          "core/CandleHelper.js",
+          "core/CandlePatternDetector.js",
+          "core/CandleProcessor.js",
+          "core/CandleStore.js",
+          "core/ContractValidator.js",
+          "core/DataFileInstrument.js",
+          "core/DecisionAutopsyLogger.js",
+          "core/DecisionLedgerLogger.js",
+          "core/EnhancedPatternRecognition.js",
+          "core/ExitContractManager.js",
+          "core/FeatureExtractor.js",
+          "core/FeatureFlagManager.js",
+          "core/FeeModel.js",
+          "core/IndicatorCalculator.js",
+          "core/OptimizedIndicators.js",
+          "core/OrderExecutor.js",
+          "core/OutputPaths.js",
+          "core/PatternMaturity.js",
+          "core/PatternScope.js",
+          "core/PolicyBuilder.js",
+          "core/PositionEffect.js",
+          "core/ProfitExitPlanner.js",
+          "core/RegimeDetector.js",
+          "core/StateManager.js",
+          "core/TRAIDecisionModule.js",
+          "core/TRAIPatternIntegration.js",
+          "core/Telemetry.js",
+          "core/TraceSpine.js",
+          "core/TradeNarrator.js",
+          "core/TradingLoop.js",
+          "core/TwoPoleOscillator.js",
+          "core/UnifiedPatternMemory.js",
+          "core/dto/ExitContractOwnership.js",
+          "core/dto/FrozenExitPolicy.js",
+          "core/exit/BreakEvenManager.js",
+          "core/exit/MaxHoldChecker.js",
+          "core/exit/StopLossChecker.js",
+          "core/exit/TakeProfitChecker.js",
+          "foundation/ConfigLoader.js",
+          "foundation/MarketCalendar.js",
+          "foundation/ohlc-normalize.js",
+          "ogz-meta/claudito-logger.js"
+        ]
+      },
+      {
+        "variant": "candidate",
+        "scenario": "paper",
+        "paths": [
+          "brokers/BrokerRegistry.js",
+          "core/AtomicWrite.js",
+          "core/CandleHelper.js",
+          "core/CandlePatternDetector.js",
+          "core/ContractValidator.js",
+          "core/DecisionAutopsyLogger.js",
+          "core/EnhancedPatternRecognition.js",
+          "core/ExitContractManager.js",
+          "core/FeatureExtractor.js",
+          "core/FeatureFlagManager.js",
+          "core/FeeModel.js",
+          "core/IndicatorCalculator.js",
+          "core/OptimizedIndicators.js",
+          "core/OrderExecutor.js",
+          "core/OutputPaths.js",
+          "core/PatternMaturity.js",
+          "core/PatternScope.js",
+          "core/PolicyBuilder.js",
+          "core/PositionEffect.js",
+          "core/ProfitExitPlanner.js",
+          "core/RegimeDetector.js",
+          "core/StateManager.js",
+          "core/TRAIDecisionModule.js",
+          "core/TRAIPatternIntegration.js",
+          "core/Telemetry.js",
+          "core/TraceSpine.js",
+          "core/TradeNarrator.js",
+          "core/TradingLoop.js",
+          "core/TwoPoleOscillator.js",
+          "core/UnifiedPatternMemory.js",
+          "core/dto/ExitContractOwnership.js",
+          "core/dto/FrozenExitPolicy.js",
+          "core/exit/BreakEvenManager.js",
+          "core/exit/MaxHoldChecker.js",
+          "core/exit/StopLossChecker.js",
+          "core/exit/TakeProfitChecker.js",
+          "foundation/ConfigLoader.js",
+          "ogz-meta/claudito-logger.js"
+        ]
+      }
+    ],
+    "limitations": "Actual close-outcome method writes and three-candle native replay with observation sinks; no strategy-generated fills, broker/provider requests, full CLI run, live operations or pack harvester execution."
+  },
+  "workspace": {
+    "startReceipt": "WORKSPACE-START.json",
+    "endReceipt": "WORKSPACE-END.json",
+    "branch": "codex/archive-legacy-env",
+    "headAtEnd": "1ae7abbb67e530be9ceedfe47da0f8ba7ebe22e6",
+    "indexEmpty": true,
+    "hostSourceChangesSinceStart": [],
+    "trackedStatusUnchanged": true
+  },
+  "mutations": "Assigned review/evidence directory only. Exact source/config fixture restoration occurred only inside required disposable isolation. No app/index/config/runtime host edits, commit/push or child agent."
+}

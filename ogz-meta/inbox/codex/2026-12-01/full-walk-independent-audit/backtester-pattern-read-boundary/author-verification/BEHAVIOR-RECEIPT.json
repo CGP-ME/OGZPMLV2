@@ -1,0 +1,1422 @@
+{
+  "passed": true,
+  "failures": [],
+  "checks": [
+    {
+      "check": "base-backtest: actual methods completed",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "check": "base-backtest: stored bank admission",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "check": "base-backtest: current outcomes retained",
+      "actual": 60,
+      "expected": 60,
+      "passed": true
+    },
+    {
+      "check": "base-backtest: old bank absent from current harvest",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "check": "base-backtest: original bank backup preserved",
+      "actual": 20,
+      "expected": 20,
+      "passed": true
+    },
+    {
+      "check": "base-backtest: legacy history effect",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "check": "base-backtest: separate pack skipped",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "check": "base-backtest: exact success consumed",
+      "actual": "learned_success",
+      "expected": "learned_success",
+      "passed": true
+    },
+    {
+      "check": "base-backtest: exact failure consumed",
+      "actual": "learned_failure",
+      "expected": "learned_failure",
+      "passed": true
+    },
+    {
+      "check": "base-backtest: fuzzy success consumed",
+      "actual": "dtw_success",
+      "expected": "dtw_success",
+      "passed": true
+    },
+    {
+      "check": "base-backtest: fast exact consumed",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "check": "base-paper: actual methods completed",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "check": "base-paper: stored bank admission",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "check": "base-paper: current outcomes retained",
+      "actual": 60,
+      "expected": 60,
+      "passed": true
+    },
+    {
+      "check": "base-paper: old bank absent from current harvest",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "check": "base-paper: original bank backup preserved",
+      "actual": 20,
+      "expected": 20,
+      "passed": true
+    },
+    {
+      "check": "base-paper: legacy history effect",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "check": "base-paper: separate pack skipped",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "check": "base-paper: exact success consumed",
+      "actual": "learned_success",
+      "expected": "learned_success",
+      "passed": true
+    },
+    {
+      "check": "base-paper: exact failure consumed",
+      "actual": "learned_failure",
+      "expected": "learned_failure",
+      "passed": true
+    },
+    {
+      "check": "base-paper: fuzzy success consumed",
+      "actual": "dtw_success",
+      "expected": "dtw_success",
+      "passed": true
+    },
+    {
+      "check": "base-paper: fast exact consumed",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "check": "proposed-backtest: actual methods completed",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "check": "proposed-backtest: stored bank admission",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "check": "proposed-backtest: current outcomes retained",
+      "actual": 40,
+      "expected": 40,
+      "passed": true
+    },
+    {
+      "check": "proposed-backtest: old bank absent from current harvest",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "check": "proposed-backtest: original bank backup preserved",
+      "actual": 20,
+      "expected": 20,
+      "passed": true
+    },
+    {
+      "check": "proposed-backtest: legacy history effect",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "check": "proposed-backtest: separate pack skipped",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "check": "proposed-backtest: current winner blocked",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "check": "proposed-backtest: current loser blocked",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "check": "proposed-backtest: DTW blocked",
+      "actual": null,
+      "expected": null,
+      "passed": true
+    },
+    {
+      "check": "proposed-backtest: fast blocked",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "check": "proposed-backtest: regular blocked",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "check": "proposed-backtest: similarity blocked",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "check": "proposed-paper: actual methods completed",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "check": "proposed-paper: stored bank admission",
+      "actual": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "check": "proposed-paper: current outcomes retained",
+      "actual": 60,
+      "expected": 60,
+      "passed": true
+    },
+    {
+      "check": "proposed-paper: old bank absent from current harvest",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "check": "proposed-paper: original bank backup preserved",
+      "actual": 20,
+      "expected": 20,
+      "passed": true
+    },
+    {
+      "check": "proposed-paper: legacy history effect",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "check": "proposed-paper: separate pack skipped",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "check": "proposed-paper: exact success consumed",
+      "actual": "learned_success",
+      "expected": "learned_success",
+      "passed": true
+    },
+    {
+      "check": "proposed-paper: exact failure consumed",
+      "actual": "learned_failure",
+      "expected": "learned_failure",
+      "passed": true
+    },
+    {
+      "check": "proposed-paper: fuzzy success consumed",
+      "actual": "dtw_success",
+      "expected": "dtw_success",
+      "passed": true
+    },
+    {
+      "check": "proposed-paper: fast exact consumed",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "check": "harvest-off: native exit",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "check": "harvest-off: complete coverage",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "check": "harvest-off: candles processed",
+      "actual": 360,
+      "expected": 360,
+      "passed": true
+    },
+    {
+      "check": "harvest-off: execution failures",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "check": "harvest-off: initial bank ignored",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "check": "harvest-off: old outcomes not merged",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "check": "harvest-off: learned reads disabled",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "check": "harvest-off: exact learned hits",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "check": "harvest-off: fuzzy learned hits",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "check": "harvest-off: real outcomes retained",
+      "actual": 49,
+      "expected": 49,
+      "passed": true
+    },
+    {
+      "check": "harvest-off: recorder outcomes agree",
+      "actual": 49,
+      "expected": 49,
+      "passed": true
+    },
+    {
+      "check": "harvest-off: report pattern counters agree",
+      "actual": 49,
+      "expected": 49,
+      "passed": true
+    },
+    {
+      "check": "harvest-off: native observation count",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "check": "harvest-off: maturity invariant not thrown",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "check": "harvest-off: persistence-off leaves disk fixture intact",
+      "actual": {
+        "version": 2,
+        "savedAt": "2026-12-01T10:22:49.910Z",
+        "stats": {
+          "observations": 20,
+          "outcomes": 20,
+          "promoted": 1,
+          "quarantined": 0,
+          "dtwMatches": 0,
+          "exactMatches": 0,
+          "lastPruneTime": 0
+        },
+        "config": {
+          "minSamples": 10,
+          "successThreshold": 0.65,
+          "failureThreshold": 0.35
+        },
+        "patternCount": 1,
+        "patterns": {
+          "backtest:alpaca:backtest:stocks:TSLA:15m:1a5f872d3dea": {
+            "signature": "backtest:alpaca:backtest:stocks:TSLA:15m:1a5f872d3dea",
+            "features": [
+              0.91,
+              0.61,
+              0.31,
+              0.11,
+              0.81,
+              0.51,
+              0.21,
+              0.01,
+              0.71
+            ],
+            "symbol": "TSLA",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "accountIdSource": "synthetic-fixture",
+            "assetClass": "stocks",
+            "executionMode": "backtest",
+            "timeframe": "15m",
+            "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+            "scopeKeyVersion": 2,
+            "scopeComplete": true,
+            "status": "promoted",
+            "timesSeen": 20,
+            "wins": 20,
+            "losses": 0,
+            "totalPnL": 40,
+            "winRate": 1,
+            "avgPnL": 2,
+            "firstSeen": 1796120569907,
+            "lastSeen": 1796120569909,
+            "lastOutcome": 1796120569909,
+            "promotedAt": 1796120569909,
+            "quarantinedAt": null,
+            "outcomes": [
+              {
+                "timestamp": 1796120569907,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569907,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569908,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569908,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569908,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569908,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569908,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569908,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569908,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569908,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569909,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569909,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569909,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569909,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569909,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569909,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569909,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569909,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569909,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569909,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              }
+            ]
+          }
+        }
+      },
+      "expected": {
+        "version": 2,
+        "savedAt": "2026-12-01T10:22:49.910Z",
+        "stats": {
+          "observations": 20,
+          "outcomes": 20,
+          "promoted": 1,
+          "quarantined": 0,
+          "dtwMatches": 0,
+          "exactMatches": 0,
+          "lastPruneTime": 0
+        },
+        "config": {
+          "minSamples": 10,
+          "successThreshold": 0.65,
+          "failureThreshold": 0.35
+        },
+        "patternCount": 1,
+        "patterns": {
+          "backtest:alpaca:backtest:stocks:TSLA:15m:1a5f872d3dea": {
+            "signature": "backtest:alpaca:backtest:stocks:TSLA:15m:1a5f872d3dea",
+            "features": [
+              0.91,
+              0.61,
+              0.31,
+              0.11,
+              0.81,
+              0.51,
+              0.21,
+              0.01,
+              0.71
+            ],
+            "symbol": "TSLA",
+            "brokerId": "alpaca",
+            "accountId": "backtest",
+            "accountIdSource": "synthetic-fixture",
+            "assetClass": "stocks",
+            "executionMode": "backtest",
+            "timeframe": "15m",
+            "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+            "scopeKeyVersion": 2,
+            "scopeComplete": true,
+            "status": "promoted",
+            "timesSeen": 20,
+            "wins": 20,
+            "losses": 0,
+            "totalPnL": 40,
+            "winRate": 1,
+            "avgPnL": 2,
+            "firstSeen": 1796120569907,
+            "lastSeen": 1796120569909,
+            "lastOutcome": 1796120569909,
+            "promotedAt": 1796120569909,
+            "quarantinedAt": null,
+            "outcomes": [
+              {
+                "timestamp": 1796120569907,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569907,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569908,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569908,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569908,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569908,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569908,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569908,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569908,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569908,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569909,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569909,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569909,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569909,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569909,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569909,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569909,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569909,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569909,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              },
+              {
+                "timestamp": 1796120569909,
+                "pnl": 2,
+                "pnlPercent": 2,
+                "holdTimeMs": 900000,
+                "exitReason": "SYNTHETIC_CLOSE",
+                "strategy": "Synthetic",
+                "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+                "symbol": "TSLA",
+                "brokerId": "alpaca",
+                "accountId": "backtest",
+                "assetClass": "stocks",
+                "executionMode": "backtest",
+                "timeframe": "15m",
+                "isWin": true
+              }
+            ]
+          }
+        }
+      },
+      "passed": true
+    },
+    {
+      "check": "harvest-on: native exit",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "check": "harvest-on: complete coverage",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "check": "harvest-on: candles processed",
+      "actual": 360,
+      "expected": 360,
+      "passed": true
+    },
+    {
+      "check": "harvest-on: execution failures",
+      "actual": [],
+      "expected": [],
+      "passed": true
+    },
+    {
+      "check": "harvest-on: initial bank ignored",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "check": "harvest-on: old outcomes not merged",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "check": "harvest-on: learned reads disabled",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "check": "harvest-on: exact learned hits",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "check": "harvest-on: fuzzy learned hits",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "check": "harvest-on: real outcomes retained",
+      "actual": 49,
+      "expected": 49,
+      "passed": true
+    },
+    {
+      "check": "harvest-on: recorder outcomes agree",
+      "actual": 49,
+      "expected": 49,
+      "passed": true
+    },
+    {
+      "check": "harvest-on: report pattern counters agree",
+      "actual": 49,
+      "expected": 49,
+      "passed": true
+    },
+    {
+      "check": "harvest-on: native observation count",
+      "actual": 361,
+      "expected": 361,
+      "passed": true
+    },
+    {
+      "check": "harvest-on: maturity invariant not thrown",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "check": "harvest-on: persisted outcomes",
+      "actual": 49,
+      "expected": 49,
+      "passed": true
+    },
+    {
+      "check": "harvest-on: persisted observations",
+      "actual": 361,
+      "expected": 361,
+      "passed": true
+    },
+    {
+      "check": "harvest-on: persisted old bank excluded",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "check": "harvest-on: backup protects old harvest",
+      "actual": 20,
+      "expected": 20,
+      "passed": true
+    },
+    {
+      "check": "harvest toggle preserves compared native close fields",
+      "actual": {
+        "rows": 49,
+        "fields": [
+          "entryTime",
+          "exitTime",
+          "direction",
+          "positionEffect",
+          "entryPrice",
+          "exitPrice",
+          "size",
+          "entryOrderQuantity",
+          "closedOrderQuantity",
+          "remainingOrderQuantityBeforeExit",
+          "rawPnlDollars",
+          "netPnlDollars",
+          "feesDollars",
+          "isPartialClose",
+          "partialFraction",
+          "exitReason",
+          "strategyName",
+          "timeframe",
+          "symbol"
+        ]
+      },
+      "expected": {
+        "rows": 49,
+        "fields": [
+          "entryTime",
+          "exitTime",
+          "direction",
+          "positionEffect",
+          "entryPrice",
+          "exitPrice",
+          "size",
+          "entryOrderQuantity",
+          "closedOrderQuantity",
+          "remainingOrderQuantityBeforeExit",
+          "rawPnlDollars",
+          "netPnlDollars",
+          "feesDollars",
+          "isPartialClose",
+          "partialFraction",
+          "exitReason",
+          "strategyName",
+          "timeframe",
+          "symbol"
+        ]
+      },
+      "passed": true
+    }
+  ],
+  "methodCases": [
+    {
+      "case": "base-backtest",
+      "receipt": "methods-v3/artifacts/base-backtest/probe-receipt.json",
+      "sha256": "bafc56ee25181f9d1720175e53e5e595438ea37e0f8c0f8cd959b9ab79e984b8",
+      "storedOutcomes": 20,
+      "finalOutcomes": 60,
+      "mapBefore": 0.515,
+      "mapAfter": 0.6605,
+      "packMultiplier": 1.8,
+      "historyReturned": null
+    },
+    {
+      "case": "base-paper",
+      "receipt": "methods-v3/artifacts/base-paper/probe-receipt.json",
+      "sha256": "fe1fc9cfcc38878e2090894448603bdde43de37f63c62b77d8e6fe0bcfb913b7",
+      "storedOutcomes": 20,
+      "finalOutcomes": 60,
+      "mapBefore": 0.515,
+      "mapAfter": 0.6605,
+      "packMultiplier": 1.8,
+      "historyReturned": null
+    },
+    {
+      "case": "proposed-backtest",
+      "receipt": "methods-v3/artifacts/proposed-backtest/probe-receipt.json",
+      "sha256": "fd69a7fb7817e992e5bda50fdd17fbdccdeb53f9a8ffc8cb7e284f6006820199",
+      "storedOutcomes": 0,
+      "finalOutcomes": 40,
+      "mapBefore": 0.515,
+      "mapAfter": 0.515,
+      "packMultiplier": null,
+      "historyReturned": null
+    },
+    {
+      "case": "proposed-paper",
+      "receipt": "methods-v3/artifacts/proposed-paper/probe-receipt.json",
+      "sha256": "6968ebef473506fb048f32dfd04e8bca32e30a03ef6401bf3479aa3dffa0e4cd",
+      "storedOutcomes": 20,
+      "finalOutcomes": 60,
+      "mapBefore": 0.515,
+      "mapAfter": 0.6605,
+      "packMultiplier": 1.8,
+      "historyReturned": null
+    }
+  ],
+  "nativeCases": [
+    {
+      "case": "harvest-off",
+      "reportPath": "native-v1/artifacts/harvest-off/reports/runs/1796120576173-10-pattern-harvest-off-07d5b14a-6335-4baa-87b2-d7812a451baf/report-TSLA.json",
+      "reportSha256": "c3bc086664067d07fa5b9b755f17a4dc670859796f3230143456f6dd73aabfc1",
+      "coverage": {
+        "dataFile": "/tmp/pattern-author-native/harvest-off/tsla-15m-synthetic.json",
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "expectedCandles": 360,
+        "candlesProcessed": 360,
+        "startTimestamp": 1736173800000,
+        "endTimestamp": 1736496900000,
+        "startIso": "2025-01-06T14:30:00.000Z",
+        "endIso": "2025-01-10T08:15:00.000Z",
+        "complete": true
+      },
+      "patternMemory": {
+        "decisionReadsEnabled": false,
+        "policy": "backtest_harvest_only",
+        "total": 49,
+        "learning": 49,
+        "neutral": 0,
+        "promoted": 0,
+        "quarantined": 0,
+        "totalObservations": 0,
+        "totalOutcomes": 49,
+        "exactMatches": 0,
+        "dtwMatches": 0,
+        "evaluations": 341,
+        "highConfidenceSignals": 0,
+        "tradeResults": 49,
+        "signalRatio": 0
+      },
+      "ordinaryCloseRows": 49,
+      "terminalPositions": 1,
+      "warnings": {
+        "featureUnavailable": 5,
+        "concurrency": 38
+      }
+    },
+    {
+      "case": "harvest-on",
+      "reportPath": "native-v1/artifacts/harvest-on/reports/runs/1796120582704-28-pattern-harvest-on-9549ae3d-2af9-4f02-9d98-9504a697082c/report-TSLA.json",
+      "reportSha256": "73e4c6e6578f8cd6e09eaee6ad09cee9b8172fdce4492e76e0fcaaca1e498b2a",
+      "coverage": {
+        "dataFile": "/tmp/pattern-author-native/harvest-on/tsla-15m-synthetic.json",
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "expectedCandles": 360,
+        "candlesProcessed": 360,
+        "startTimestamp": 1736173800000,
+        "endTimestamp": 1736496900000,
+        "startIso": "2025-01-06T14:30:00.000Z",
+        "endIso": "2025-01-10T08:15:00.000Z",
+        "complete": true
+      },
+      "patternMemory": {
+        "decisionReadsEnabled": false,
+        "policy": "backtest_harvest_only",
+        "total": 357,
+        "learning": 357,
+        "neutral": 0,
+        "promoted": 0,
+        "quarantined": 0,
+        "totalObservations": 361,
+        "totalOutcomes": 49,
+        "exactMatches": 0,
+        "dtwMatches": 0,
+        "evaluations": 341,
+        "highConfidenceSignals": 0,
+        "tradeResults": 49,
+        "signalRatio": 0
+      },
+      "ordinaryCloseRows": 49,
+      "terminalPositions": 1,
+      "warnings": {
+        "featureUnavailable": 5,
+        "concurrency": 38
+      }
+    }
+  ],
+  "limits": [
+    "getPatternHistory returns null on base paper too: its signature-only input lacks required features/scope.",
+    "Native replay used supported trai.enabled=false; actual TRAI pack and Map checks ran separately with enableLLM=false and synthetic constructor resources.",
+    "Existing saveInBacktest knob was changed only inside disposable config fixtures to exercise harvesting; no production configuration change proposed.",
+    "Terminal closure remains a separate base dependency: one terminal position is absent from ordinary close/outcome rows in each native run."
+  ]
+}

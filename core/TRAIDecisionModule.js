@@ -64,9 +64,8 @@ class TRAIDecisionModule extends EventEmitter {
     this._initializationFailed = false;
 
     // Pattern pack integration (loads harvested patterns for confidence adjustment)
-    this.patternIntegration = new TRAIPatternIntegration(
-      ConfigLoader.get('trai.patternPackPath')
-    );
+    this.patternIntegration = ConfigLoader.get('mode.backtest') === true
+      ? null : new TRAIPatternIntegration(ConfigLoader.get('trai.patternPackPath'));
 
     // WebSocket client for dashboard broadcasts
     this.wsClient = null;
@@ -228,15 +227,16 @@ class TRAIDecisionModule extends EventEmitter {
       console.log(`[TRAI-CHECKPOINT-5] Market analysis - volatility: ${marketAnalysis.volatility}, trend: ${marketAnalysis.trend}`);
 
       // Step 1.5: Evaluate against harvested pattern pack
-      const patternEval = this.patternIntegration.evaluate(normalizedSignal, {
+      const patternEval = this.patternIntegration ? this.patternIntegration.evaluate(normalizedSignal, {
         entryPrice: context.price,
         timestamp: Date.now(),
         direction: signal.action,
         confidence: normalizedSignal.confidence,
         ...context
-      });
+      }) : null;
       decision.patternEval = patternEval;
-      if (patternEval.matchedPatterns.length > 0 || patternEval.matchedAntiPatterns.length > 0) {
+      decision.patternMemoryPolicy = ConfigLoader.get('mode.backtest') === true ? 'backtest_harvest_only' : 'learned_decisions';
+      if (patternEval && (patternEval.matchedPatterns.length > 0 || patternEval.matchedAntiPatterns.length > 0)) {
         console.log(`[TRAI] Pattern eval: ${patternEval.recommendation} (${patternEval.confidenceMultiplier.toFixed(2)}x) - ${patternEval.matchedPatterns.length} patterns, ${patternEval.matchedAntiPatterns.length} anti-patterns`);
       }
 
@@ -246,7 +246,7 @@ class TRAIDecisionModule extends EventEmitter {
       console.log(`[TRAI-CHECKPOINT-7] TRAI confidence calculated: ${decision.traiConfidence}`);
 
       // Step 2.5: Apply pattern pack multiplier to TRAI confidence
-      if (patternEval.confidenceMultiplier !== 1.0) {
+      if (patternEval && patternEval.confidenceMultiplier !== 1.0) {
         const adjustedConf = decision.traiConfidence * patternEval.confidenceMultiplier;
         console.log(`[TRAI] Pattern multiplier ${patternEval.confidenceMultiplier.toFixed(2)}x: ${(decision.traiConfidence * 100).toFixed(1)}% -> ${(adjustedConf * 100).toFixed(1)}%`);
         decision.traiConfidence = Math.max(0, Math.min(1, adjustedConf));
@@ -614,7 +614,7 @@ class TRAIDecisionModule extends EventEmitter {
 
       // Legacy historical pattern success rate (old Map-based memory)
       const patternKey = this.generatePatternKey(signal, context);
-      if (patternKey && this.patternMemory.has(patternKey)) {
+      if (ConfigLoader.get('mode.backtest') !== true && patternKey && this.patternMemory.has(patternKey)) {
         const history = this.patternMemory.get(patternKey);
         if (history.samples >= config.minSampleSize) {
           const successRate = history.successes / history.samples;

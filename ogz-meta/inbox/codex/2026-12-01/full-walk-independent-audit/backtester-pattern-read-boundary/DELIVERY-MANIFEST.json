@@ -1,0 +1,112 @@
+{
+  "preparedUtc": "2026-12-01T10:57:55.938555+00:00",
+  "base": "1ae7abbb67e530be9ceedfe47da0f8ba7ebe22e6",
+  "reviewedCandidate": "54476bb41cee8bb4571a9a1b4dbe3518eb33a85f",
+  "sourceFiles": [
+    "core/BacktestRunner.js",
+    "core/EnhancedPatternRecognition.js",
+    "core/TRAIDecisionModule.js",
+    "core/TradingLoop.js",
+    "core/UnifiedPatternMemory.js"
+  ],
+  "productionBlobEqualityVerified": true,
+  "activation": "not performed",
+  "publishedSupportingFiles": [
+    {
+      "path": "delivery-candidate/SOURCE.json",
+      "sha256": "f4806e1dea67211747c61b9d3306a6e31cd0a0a7f56b9dd092419c496a5236d7",
+      "bytes": 211
+    },
+    {
+      "path": "author-verification/REPORT.md",
+      "sha256": "9bda3b5322c34696e57d8880c97148e5e1d7a7a8259991153ac89a9b4dac5933",
+      "bytes": 12396
+    },
+    {
+      "path": "author-verification/MANIFEST.md",
+      "sha256": "320e0c70c99d7621d5d47a0bbdabcc27bb82f6b222351dda43da52b218635e5a",
+      "bytes": 2145
+    },
+    {
+      "path": "author-verification/BEHAVIOR-RECEIPT.json",
+      "sha256": "c653c98c28a9b573f982fb25d2b8fde3abd93cef30b466bb92f68f390b2e62a2",
+      "bytes": 44243
+    },
+    {
+      "path": "author-verification/FINAL-SOURCE.json",
+      "sha256": "b6fcd468dfc13f9ab9c9db50d6cea0f323d54046ef355c0ac7f063ab0865b7b3",
+      "bytes": 1410
+    },
+    {
+      "path": "author-verification/FREEZE.json",
+      "sha256": "4d9b8db56ab97558f87bbfa1c2db0b8b88431a75b68635aae18be97f4689f645",
+      "bytes": 59123
+    },
+    {
+      "path": "author-verification/RESTORATION.json",
+      "sha256": "0a1beef23edce3d88e4c952577f7c01b55433c4175e936e0f15fd7ebc6c4302f",
+      "bytes": 11899
+    },
+    {
+      "path": "author-verification/READER-SEARCH.json",
+      "sha256": "b1ccfcf568a6307352adf589a4e84d140284e93cc2969c904cc2eeaf301ea485",
+      "bytes": 5428
+    },
+    {
+      "path": "author-verification/methods-template.py",
+      "sha256": "7157b31f0ba2ad5aa66cc321547fcaae264e02f13d9ea75d7286cbd0969aa368",
+      "bytes": 4069
+    },
+    {
+      "path": "author-verification/native-template.py",
+      "sha256": "3512590703613f4c3d01305d5069a436378b6e6538bb99594bc276370635b629",
+      "bytes": 5149
+    },
+    {
+      "path": "author-verification/execute_probe.py",
+      "sha256": "0b8496a08be6e217a0eae582f5bb65dc6777d9be2875bf67a36d4f226477444f",
+      "bytes": 1495
+    },
+    {
+      "path": "author-verification/build_fixtures.py",
+      "sha256": "76d7f5c828e2bcae7541281c4ffabe3010965591cde3414c8ce0db09d64cb6eb",
+      "bytes": 2111
+    },
+    {
+      "path": "author-verification/reconcile.py",
+      "sha256": "ff33f4525e23bcd0a7f155561329b758a6cfa1280262acb94855f8d2da276001",
+      "bytes": 7045
+    },
+    {
+      "path": "final-independent-review/REPORT.md",
+      "sha256": "a43e2a7e9cb06cd30bb2cef5ef0d84fc7b593550c2b506afab0c53b300d61585",
+      "bytes": 18078
+    },
+    {
+      "path": "final-independent-review/OBSERVATIONS.json",
+      "sha256": "44d9c23846b9327d63064a81452e970f7e40cbb3d1cf4727799031f844fb17fb",
+      "bytes": 60688
+    },
+    {
+      "path": "final-independent-review/SOURCE-MANIFEST.json",
+      "sha256": "c53e8a9b3e98ed785343d67da16f1fcc1debadcab2726b142e1d5bf7321645f5",
+      "bytes": 73841
+    },
+    {
+      "path": "final-independent-review/FREEZE.json",
+      "sha256": "0945edfa483c96aaa35744208e102f913f8ce03f59e9018ee71301e34b27e1b2",
+      "bytes": 5759
+    },
+    {
+      "path": "final-independent-review/WORKSPACE-END.json",
+      "sha256": "ae1d31f10038ce7b5fa92078dbfbb82f570f41c787a9cec90dc2f6edff19c896",
+      "bytes": 7617
+    },
+    {
+      "path": "DELIVERY-SOURCE-PRESERVATION.json",
+      "sha256": "d5f64142c6f5332f22ee52dac47edc9f90de27f625822d78b4c2e909819f3c9b",
+      "bytes": 1953
+    }
+  ],
+  "localOnly": "Full synthetic payloads, raw outputs and copied source; all frozen by the published author/reviewer seals. No real state or secrets were included."
+}

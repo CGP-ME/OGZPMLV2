@@ -462,6 +462,7 @@ class BacktestRunner {
         },
         executionFailures,
         windowEndFailures,
+        patternMemory: this.ctx.patternChecker?.getMemoryStats ? this.ctx.patternChecker.getMemoryStats() : null,
         dataCoverage: {
           dataFile: dataPath,
           symbol,
