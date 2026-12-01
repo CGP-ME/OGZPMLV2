@@ -20,7 +20,7 @@ Each topic is examined in full, including its own producers, callers, consumers,
 | Seat | Complete topic | Walk coverage | Initial state |
 | --- | --- | --- | --- |
 | Decisions | Signal generation, score meanings, confidence contributions, candidate-specific confluence, selection and rejection receipts | Stop 3 | Alignment dispatched |
-| Sizing | Capital and reservations, sizing, exposure limits, entry eligibility, quantity/units and order construction | Stop 4 | Alignment dispatched |
+| Sizing | Capital and reservations, sizing, exposure limits, entry eligibility, quantity/units and order construction | Stop 4 | [Research complete; parent reviewed](sizing/PARENT-REVIEW.md). Original first pass and authority correction preserved. Stop 4 is not closed. |
 | Accounting | Order acknowledgements/fills, position creation, partial/final execution, fees, persistence and complete trade outcomes | Stops 5 and 7 | Alignment dispatched |
 | Exits | Strategy-owned position management, stop/target/trailing behavior, partials, manual flattening and per-trade changes | Stop 6 | Queued |
 | Reconciliation | Broker truth, known/unknown exposure, account/mode authority, fault recovery/clearance, crashes and session switching | Stop 8 and recovery boundaries | Queued |

@@ -1,0 +1,87 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[Narrator] Enabled mode=USER seed=ogzprime…
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[StateManager] No persisted state; initialized configured starting balance $10000
+[ECM-FINAL] RSI → SL%=-0.80 TP%=1.00 Trail%=0.60 (signal had SL%=undefined TP%=undefined)
+OBSERVATION {"label":"canonical_config","fingerprint":"7610facd45c44a93c155143aee3d425b355402f30859b58068f745e33216dfbe","errors":[],"mode":{"launchProfile":"paper","execution":"paper","confirmLive":false,"backtest":false,"paperTrading":true,"liveTrading":false,"confirmLiveTrading":false,"testMode":false,"candleSource":"live"},"positionSizing":{"basePositionSize":0.01,"maxPositionSize":0.05,"maxTotalExposure":0.25,"maxPositions":3,"confluenceMultipliers":{"1":1,"2":1.5,"3":2,"4":2.5}},"entrySizing":{"absoluteCapPercent":0.075,"stockShareRange":{"enabled":true,"minShares":2,"maxShares":0,"maxNotionalUsd":5000,"consistencyCapBuffer":0.98,"dailyLossRiskFraction":1}},"dynamicSizing":true,"confidenceSizing":{"minMultiplier":0.5,"maxMultiplier":2.5,"baseMultiplier":0.5,"confidencePivot":0.5,"multiplierSlope":4},"sources":{"positionSizing.basePositionSize":"config:settings.json:positionSizing","positionSizing.maxPositionSize":"config:settings.json:positionSizing","positionSizing.maxTotalExposure":"config:settings.json:positionSizing"}}
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+*** EXECUTE_TRADE_REACHED ***
+
+BUY SIGNAL @ $10.00 | Confidence: 50.0%
+CP1: executeTrade ENTRY - Balance: $10000, Position: 0
+Confidence sizing: 50% -> 0.5x -> 0.50% of balance
+Position sizing: Equity=$10000.00, Available=$10000.00, Percent=0.5%, USD=$50.00
+[CP2] Position size calculated: $50.00 USD
+[ENTRY-GATE] BLOCKED BUY TEST before broker/webhook/state side effects: synthetic_capture_boundary
+OBSERVATION {"label":"sizing_curve","confidence":50,"result":{"success":false,"reason":"eval_rule_gate","traceId":"trace_1796089372332_but6h9","signalId":"trace_1796089372332_but6h9:signal","decisionId":"dec_1796089372332_ljsnx4","symbol":"TEST","action":"BUY","positionEffect":"open_long","brokerId":"alpaca","accountId":"alpaca:synthetic","assetClass":"stocks","executionMode":"paper","timeframe":"1m","executionRoute":"simulated","executionVenue":"alpaca","marketDataBrokerId":"alpaca","failedRules":"synthetic_capture_boundary"},"plan":[{"baseSizeUsd":50,"sizeUsd":40.019999999999996,"quantity":4,"confidenceMultiplier":0.5,"maxPositionSizeUsd":500,"requestedSizeUsd":50}]}
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+*** EXECUTE_TRADE_REACHED ***
+
+BUY SIGNAL @ $10.00 | Confidence: 62.5%
+CP1: executeTrade ENTRY - Balance: $10000, Position: 0
+Confidence sizing: 63% -> 1.0x -> 1.00% of balance
+Position sizing: Equity=$10000.00, Available=$10000.00, Percent=1.0%, USD=$100.00
+[CP2] Position size calculated: $100.00 USD
+[ENTRY-GATE] BLOCKED BUY TEST before broker/webhook/state side effects: synthetic_capture_boundary
+OBSERVATION {"label":"sizing_curve","confidence":62.5,"result":{"success":false,"reason":"eval_rule_gate","traceId":"trace_1796089372340_9j5npp","signalId":"trace_1796089372340_9j5npp:signal","decisionId":"dec_1796089372340_v22xqi","symbol":"TEST","action":"BUY","positionEffect":"open_long","brokerId":"alpaca","accountId":"alpaca:synthetic","assetClass":"stocks","executionMode":"paper","timeframe":"1m","executionRoute":"simulated","executionVenue":"alpaca","marketDataBrokerId":"alpaca","failedRules":"synthetic_capture_boundary"},"plan":[{"baseSizeUsd":100,"sizeUsd":90.04499999999999,"quantity":9,"confidenceMultiplier":1,"maxPositionSizeUsd":500,"requestedSizeUsd":100}]}
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+*** EXECUTE_TRADE_REACHED ***
+
+BUY SIGNAL @ $10.00 | Confidence: 75.0%
+CP1: executeTrade ENTRY - Balance: $10000, Position: 0
+Confidence sizing: 75% -> 1.5x -> 1.50% of balance
+Position sizing: Equity=$10000.00, Available=$10000.00, Percent=1.5%, USD=$150.00
+[CP2] Position size calculated: $150.00 USD
+[ENTRY-GATE] BLOCKED BUY TEST before broker/webhook/state side effects: synthetic_capture_boundary
+OBSERVATION {"label":"sizing_curve","confidence":75,"result":{"success":false,"reason":"eval_rule_gate","traceId":"trace_1796089372342_l6ehtz","signalId":"trace_1796089372342_l6ehtz:signal","decisionId":"dec_1796089372342_xiuq0q","symbol":"TEST","action":"BUY","positionEffect":"open_long","brokerId":"alpaca","accountId":"alpaca:synthetic","assetClass":"stocks","executionMode":"paper","timeframe":"1m","executionRoute":"simulated","executionVenue":"alpaca","marketDataBrokerId":"alpaca","failedRules":"synthetic_capture_boundary"},"plan":[{"baseSizeUsd":150,"sizeUsd":140.07,"quantity":14,"confidenceMultiplier":1.5,"maxPositionSizeUsd":500,"requestedSizeUsd":150}]}
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+*** EXECUTE_TRADE_REACHED ***
+
+BUY SIGNAL @ $10.00 | Confidence: 90.0%
+CP1: executeTrade ENTRY - Balance: $10000, Position: 0
+Confidence sizing: 90% -> 2.1x -> 2.10% of balance
+Position sizing: Equity=$10000.00, Available=$10000.00, Percent=2.1%, USD=$210.00
+[CP2] Position size calculated: $210.00 USD
+[ENTRY-GATE] BLOCKED BUY TEST before broker/webhook/state side effects: synthetic_capture_boundary
+OBSERVATION {"label":"sizing_curve","confidence":90,"result":{"success":false,"reason":"eval_rule_gate","traceId":"trace_1796089372343_zqujbt","signalId":"trace_1796089372343_zqujbt:signal","decisionId":"dec_1796089372343_ftum1i","symbol":"TEST","action":"BUY","positionEffect":"open_long","brokerId":"alpaca","accountId":"alpaca:synthetic","assetClass":"stocks","executionMode":"paper","timeframe":"1m","executionRoute":"simulated","executionVenue":"alpaca","marketDataBrokerId":"alpaca","failedRules":"synthetic_capture_boundary"},"plan":[{"baseSizeUsd":210,"sizeUsd":200.09999999999997,"quantity":20,"confidenceMultiplier":2.1,"maxPositionSizeUsd":500,"requestedSizeUsd":210}]}
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+*** EXECUTE_TRADE_REACHED ***
+
+BUY SIGNAL @ $10.00 | Confidence: 100.0%
+CP1: executeTrade ENTRY - Balance: $10000, Position: 0
+Confidence sizing: 100% -> 2.5x -> 2.50% of balance
+Position sizing: Equity=$10000.00, Available=$10000.00, Percent=2.5%, USD=$250.00
+[CP2] Position size calculated: $250.00 USD
+[ENTRY-GATE] BLOCKED BUY TEST before broker/webhook/state side effects: synthetic_capture_boundary
+OBSERVATION {"label":"sizing_curve","confidence":100,"result":{"success":false,"reason":"eval_rule_gate","traceId":"trace_1796089372344_osvz0b","signalId":"trace_1796089372344_osvz0b:signal","decisionId":"dec_1796089372344_tzl830","symbol":"TEST","action":"BUY","positionEffect":"open_long","brokerId":"alpaca","accountId":"alpaca:synthetic","assetClass":"stocks","executionMode":"paper","timeframe":"1m","executionRoute":"simulated","executionVenue":"alpaca","marketDataBrokerId":"alpaca","failedRules":"synthetic_capture_boundary"},"plan":[{"baseSizeUsd":250,"sizeUsd":240.11999999999998,"quantity":24,"confidenceMultiplier":2.5,"maxPositionSizeUsd":500,"requestedSizeUsd":250}]}
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+*** EXECUTE_TRADE_REACHED ***
+
+BUY SIGNAL @ $10.00 | Confidence: 100.0%
+CP1: executeTrade ENTRY - Balance: $10000, Position: 0
+Confidence sizing: 100% -> 2.5x -> 2.50% of balance
+Position sizing: Equity=$10000.00, Available=$10000.00, Percent=2.5%, USD=$250.00
+[CP2] Position size calculated: $250.00 USD
+[POSITION_MAXIMUM] Requested $625.00, configured ceiling $500.00, planned $500.00
+[ENTRY-GATE] BLOCKED BUY TEST before broker/webhook/state side effects: pre_order_entry_gate
+OBSERVATION {"label":"boosted_ceiling","sizeUsd":490.24499999999995,"requestedSizeUsd":625,"absoluteCapSizeUsd":750,"maxPositionSizeUsd":500}
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[OrderRouter] Initialized
+TypeError: symbols is not iterable
+    at OrderRouter.registerBroker (/opt/ogzprime/OGZPMLV2/core/OrderRouter.js:60:26)
+    at main (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/entry-contract-probe.cjs:57:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)

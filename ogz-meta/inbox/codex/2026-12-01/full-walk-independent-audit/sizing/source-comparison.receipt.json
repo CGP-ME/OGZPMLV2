@@ -1,0 +1,119 @@
+{
+  "checkedUTC": "2026-12-01T02:03:29.279022+00:00",
+  "head": "c12314cccf496bcca779df0bf7ed43fa92c6f392",
+  "method": "read-only git show HEAD:path segment comparison, no HEAD execution",
+  "segments": [
+    {
+      "path": "core/OrderExecutor.js",
+      "startMarker": "  async _submitBrokerExecution(",
+      "endMarker": "  async reconcileBrokerOrders(",
+      "currentRange": [
+        56,
+        111
+      ],
+      "headRange": [
+        54,
+        109
+      ],
+      "byteIdentical": true,
+      "currentSegmentSha256": "f1de8b9469b3bd0c99cbb3c903c2fa8727ddeb43da9b1292de4f4c5361327d6b",
+      "headSegmentSha256": "f1de8b9469b3bd0c99cbb3c903c2fa8727ddeb43da9b1292de4f4c5361327d6b"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "startMarker": "  _executionEvidenceIssue(",
+      "endMarker": "  async _recordBrokerExecutionReceipts(",
+      "currentRange": [
+        153,
+        176
+      ],
+      "headRange": [
+        151,
+        174
+      ],
+      "byteIdentical": true,
+      "currentSegmentSha256": "586237616446981feab855642fc9c6f6a35e5cb3aa45941460ffd3587346bed1",
+      "headSegmentSha256": "586237616446981feab855642fc9c6f6a35e5cb3aa45941460ffd3587346bed1"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "startMarker": "  async _reconcileBrokerExecution(",
+      "endMarker": "  _isExitAction(",
+      "currentRange": [
+        203,
+        286
+      ],
+      "headRange": [
+        201,
+        284
+      ],
+      "byteIdentical": true,
+      "currentSegmentSha256": "52e39518be9fb1405cf2819373ecba68bc2dfd2ddce0d717b828f8c92512b13c",
+      "headSegmentSha256": "52e39518be9fb1405cf2819373ecba68bc2dfd2ddce0d717b828f8c92512b13c"
+    },
+    {
+      "path": "core/StateManager.js",
+      "startMarker": "  getEquity(currentPrice)",
+      "endMarker": "  _getActiveTradeExposureUsd(",
+      "currentRange": [
+        698,
+        830
+      ],
+      "headRange": [
+        698,
+        830
+      ],
+      "byteIdentical": true,
+      "currentSegmentSha256": "d6756219161034cf96df0216d91e98fe0578fb347cb4722339e3685463defe4a",
+      "headSegmentSha256": "d6756219161034cf96df0216d91e98fe0578fb347cb4722339e3685463defe4a"
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "startMarker": "    const output = {\n      action: winner.direction",
+      "endMarker": "    this.lastEvaluation = output;",
+      "currentRange": [
+        3006,
+        3054
+      ],
+      "headRange": [
+        3004,
+        3052
+      ],
+      "byteIdentical": true,
+      "currentSegmentSha256": "f3d568a8d258febdd6608c96143f4cce86674e91b0280ef4e0614dbbc4223917",
+      "headSegmentSha256": "f3d568a8d258febdd6608c96143f4cce86674e91b0280ef4e0614dbbc4223917"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "startMarker": "        } else if (!webhookOrderId) {",
+      "endMarker": "      } else if (this.ctx.backtestMode || this.ctx.paperTrading) {",
+      "currentRange": [
+        3763,
+        3805
+      ],
+      "headRange": [
+        3712,
+        3754
+      ],
+      "byteIdentical": true,
+      "currentSegmentSha256": "9aa9721b580888f02e49e1c0483c2a7b7e4f3b506f7e83f86bc9e2f0b0adf2da",
+      "headSegmentSha256": "9aa9721b580888f02e49e1c0483c2a7b7e4f3b506f7e83f86bc9e2f0b0adf2da"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "startMarker": "  async _runPreOrderEntryGate(entryPlan)",
+      "endMarker": "  _emitWebhookOrderWithResult(",
+      "currentRange": [
+        2888,
+        2904
+      ],
+      "headRange": [
+        2875,
+        2891
+      ],
+      "byteIdentical": true,
+      "currentSegmentSha256": "a1f87780ad56fe8f5d95d46a9a0bf1b4c9e051caaca680ae50b922e9847813df",
+      "headSegmentSha256": "a1f87780ad56fe8f5d95d46a9a0bf1b4c9e051caaca680ae50b922e9847813df"
+    }
+  ]
+}

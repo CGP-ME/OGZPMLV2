@@ -1,0 +1,19 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/signal-gate-probe.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/signal-gate-probe.cjs"
+  ],
+  "startedUTC": "2026-12-01T01:56:37.159534+00:00",
+  "finishedUTC": "2026-12-01T01:56:38.040578+00:00",
+  "exitStatus": 1,
+  "fixtureSha256": "d933c97677af50ca26358f033014ccffe0485a4eb9fb3c41cada1cf6c5ec9f60",
+  "output": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/signal-gate-probe-01.log",
+  "outputSha256": "c8370851fd178ba558032155cce7879a07be12300d43c7b2c5c0c02badc8a2e8",
+  "preservedFixture": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/signal-gate-probe-v1.cjs",
+  "failureClassification": "fixture module export destructuring error before tested production behavior"
+}

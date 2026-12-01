@@ -1,0 +1,17 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/venue-contract-probe.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/venue-contract-probe.cjs"
+  ],
+  "startedAt": "2026-12-01T01:45:37.814492+00:00",
+  "exitStatus": 0,
+  "fixtureSha256": "2f4d1820f1c62ccba36f7b9c12c4c45c964073baf194975a1b9dedea8b28e44c",
+  "output": "venue-contract-probe-01.log",
+  "outputSha256": "320ccbf4761a3e23ec3a7dd89cb630cf74d068e1529f33c88ec1cc227c80db63",
+  "outputHashVerifiedUTC": "2026-12-01T02:15:33.505260+00:00"
+}

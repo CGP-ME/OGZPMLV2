@@ -1,0 +1,165 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[Narrator] Enabled mode=USER seed=ogzprime…
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[StateManager] No persisted state; initialized configured starting balance $10000
+[ECM-FINAL] RSI → SL%=-0.80 TP%=1.00 Trail%=0.60 (signal had SL%=undefined TP%=undefined)
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[ORB] Initialized: session=09:30 America/New_York, OR=15min, entry=top
+[EMASMACrossover][CONFIG] {"module":"EMASMACrossover","entryEventsOnly":false,"confirmBars":0,"warmupBars":10,"baseConfidence":0.4,"confluenceWeight":0.4,"freshCrossoverBonusPerCross":0.05,"freshCrossoverBonusMax":0.15,"maxConfidence":1,"velocityWindowBars":5,"velocityScale":0.12,"elasticityBandAtr":[0.5,2.5],"decayBars":10,"decayMinMultiplier":0.6}
+[MADynamicSR] initialized (Trader DNA CORRECTED)
+[OGZTPO] OgzTpoIntegration initialized
+   Mode: standard
+   Dynamic SL: YES
+   Confluence: DISABLED
+   Vote Weight: 0.25
+[PIPELINE] Disabled 1 strategies: MarketRegime
+[PIPELINE] Active strategies: EMASMACrossover, MADynamicSR, LiquiditySweep, BreakRetest, RSI, CandlePattern, OGZTPO, OpeningRangeBreakout, SmartMoneySweep, NoWickImbalance, DonchianBreakout, PropSafeEMAPullback, EMATrendRetest, RSI2MeanReversion, TimeSeriesMomentum (15/16)
+[ORB] Initialized: session=09:30 America/New_York, OR=15min, entry=top
+[ORB] Opening Range collection started: high=10.05, low=9.95
+[ORCH] 0 strategies returned signals (all returned null or conf=0)
+[ORCH][NO_SIGNAL] eval=1 candles=1 patterns=0 rsi=50.0 trend=n/a regime=n/a minStrategy=35% returnedNull=1/1 nullStrategies=OpeningRangeBreakout
+[ORCH] 0 strategies returned signals (all returned null or conf=0)
+[ORCH][NO_SIGNAL] eval=2 candles=2 patterns=0 rsi=50.0 trend=n/a regime=n/a minStrategy=35% returnedNull=1/1 nullStrategies=OpeningRangeBreakout
+[ORCH] 0 strategies returned signals (all returned null or conf=0)
+[ORCH][NO_SIGNAL] eval=3 candles=3 patterns=0 rsi=50.0 trend=n/a regime=n/a minStrategy=35% returnedNull=1/1 nullStrategies=OpeningRangeBreakout
+[ORCH] 0 strategies returned signals (all returned null or conf=0)
+[ORCH] 0 strategies returned signals (all returned null or conf=0)
+[ORCH] 0 strategies returned signals (all returned null or conf=0)
+[ORCH] 0 strategies returned signals (all returned null or conf=0)
+[ORCH] 0 strategies returned signals (all returned null or conf=0)
+[ORCH] 0 strategies returned signals (all returned null or conf=0)
+[ORCH] 0 strategies returned signals (all returned null or conf=0)
+[ORCH] 0 strategies returned signals (all returned null or conf=0)
+[ORCH] 0 strategies returned signals (all returned null or conf=0)
+[ORCH] 0 strategies returned signals (all returned null or conf=0)
+[ORCH] 0 strategies returned signals (all returned null or conf=0)
+[ORCH] 0 strategies returned signals (all returned null or conf=0)
+[ORB] Opening Range set: high=10.05, low=9.95, width=0.10
+[ORB] BULLISH breakout! Close 10.10 > OR high 10.05
+[ORCH] 0 strategies returned signals (all returned null or conf=0)
+[ORCH] 0 strategies returned signals (all returned null or conf=0)
+[ORB] FVG found: bullish gap 10.15-10.25
+[ORCH] 1 strategies returned signals:
+   - OpeningRangeBreakout: 65.0% buy
+[USER] Field evaluated (1 strategies) — Strategy-I leads with a buy bias.
+[EXIT-DEBUG] Winner "OpeningRangeBreakout" keys: direction, confidence, reason, signalData, exitContractHint, orderTypeHint, limitPrice, rankingScore, strategyName, timeframe, decisionAttribution, learningSnapshot, rejected, rejectReason
+[EXIT-DEBUG] Winner overrideLevels type: undefined, value: undefined
+[EXIT-DEBUG] OpeningRangeBreakout using exitContractHint SL%=-2.49 TP%=4.98
+[ECM-FINAL] OpeningRangeBreakout → SL%=-2.49 TP%=4.98 Trail%=0.60 (signal had SL%=-2.49 TP%=4.98)
+
+[ORCHESTRATOR] BUY | OpeningRangeBreakout @ 65% | Confluence: 1x (sizing: 1x)
+OBSERVATION {"label":"orb_winner_contract","action":"BUY","winner":"OpeningRangeBreakout","confidence":65,"hasOrderTypeHint":false,"hasLimitPrice":false,"candidates":[{"direction":"buy","confidence":0.65,"reason":"ORB bullish | OR 10-10 | FVG 10-10","signalData":{"strategy":"OpeningRangeBreakout","direction":"buy","confidence":0.65,"entry":10.25,"stop":9.995000000000001,"target":10.759999999999998,"risk":0.254999999999999,"fvg":{"gapHigh":10.25,"gapLow":10.15,"midpoint":10.2,"gapPercent":0.9708737864077635},"openingRange":{"high":10.05,"low":9.95,"timestamp":1796136240000,"windowStart":1796135400000,"windowEnd":1796136300000,"width":0.10000000000000142},"orderType":"LIMIT","limitPrice":10.25,"exitContractHint":{"strategyName":"OpeningRangeBreakout","stopLossPercent":-2.4878048780487707,"takeProfitPercent":4.975609756097541,"trailingStopPercent":0.6,"trailingActivation":0.8,"maxHoldTimeMinutes":180,"invalidationConditions":[]},"timestamp":1796136420000,"reason":"ORB bullish | OR 10-10 | FVG 10-10"},"exitContractHint":{"strategyName":"OpeningRangeBreakout","stopLossPercent":-2.4878048780487707,"takeProfitPercent":4.975609756097541,"trailingStopPercent":0.6,"trailingActivation":0.8,"maxHoldTimeMinutes":180,"invalidationConditions":[]},"orderTypeHint":"LIMIT","limitPrice":10.25,"strategyName":"OpeningRangeBreakout","timeframe":"1m","decisionAttribution":{"strategyName":"OpeningRangeBreakout","baseConfidence":0.65,"confidenceScale":"0..1","selectionScore":{"scale":"nonnegative_selector","initial":0.65,"final":0.65},"finalConfidence":0.65,"publicConfidence":0.65,"contributors":[{"name":"strategy_signal","type":"base","confidence":0.65,"score":0.65},{"name":"atr_pre_entry_filter","type":"gate","atrPercent":0.9569377990430623,"threshold":0.4,"thresholdSource":"global","timeframe":"1m","passed":true}]},"learningSnapshot":null,"rejected":false,"rejectReason":null}],"exitContract":{"stopLossPercent":-2.4878048780487707,"takeProfitPercent":4.975609756097541,"trailingStopPercent":0.6,"trailingActivation":0.8,"maxHoldTimeMinutes":180,"useStructuralExits":true,"minConfidence":null,"atrMinPercent":null,"stopType":"percent","trailType":"percent","tpMode":"percent","maxHoldMode":"minutes","partialExit":{"enabled":false,"triggerR":1,"fraction":0.5,"remainderTrail":"atr"},"invalidationConditions":[],"stopBufferPct":0.05,"targetRR":2,"profitManagement":{"beScaleOut":{"enabled":false,"triggerType":"one_to_one_r","fixedPercentTrigger":0.5,"scaleOutFraction":0.5},"breakEvenStop":{"enabled":false,"triggerPercent":0.2},"tieredExit":{"enabled":false,"tier1ExitFraction":0.3,"tier2ExitFraction":0.3,"tier3ExitFraction":0.2,"enableMarketAdaptation":true,"trendingTargetMultiplier":1.3,"rangingTargetMultiplier":0.8,"highConfidenceThreshold":0.8,"highConfidenceMultiplier":1.2,"lowConfidenceThreshold":0.6,"lowConfidenceMultiplier":0.8,"profitTiers":{"tier1":0.007,"tier2":0.01,"tier3":0.015,"final":0.025}},"trail":{"enabled":true,"minActivationPercent":0.5,"atrMultiplier":2,"trendWidenMultiplier":1,"structureTightenMultiplier":1,"structureDistanceThreshold":1,"profitRatchetThreshold":3,"profitRatchetRate":0,"profitRatchetFloor":0.6,"minTrailPercent":0,"maxTrailPercent":100,"feeBufferPercent":0.65,"roundNumberProximity":0.5,"roundNumberTighten":0.7},"volatilityAdjustment":{"enabled":false,"lowThresholdPercent":0.5,"highThresholdPercent":2,"lookbackPeriods":20,"lowTargetMultiplier":0.8,"highTargetMultiplier":1.4},"contractVolatilityAdjustment":{"threshold":5,"stopMultiplier":1.15,"targetMultiplier":1.2}},"strategyName":"OpeningRangeBreakout","atrStopMult":null,"tpAtrMultiple":null,"trailAtrMult":null,"trailChannelBars":null,"timeframe":"1m","donchianChannelUpper":null,"donchianChannelLower":null,"tsmLookback":null,"tsmEntryTrailingReturn":null,"validatedAt":null,"maxConcurrentEntries":1,"scaleIn":{"enabled":false,"maxAdds":0,"addTriggerClass":"none","requireProfitConfirmation":true,"aggregateRiskCap":1,"addSizingLadder":[]},"createdAt":1796090214261,"signalConfidence":0.65}}
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+*** EXECUTE_TRADE_REACHED ***
+
+BUY SIGNAL @ $10.45 | Confidence: 65.0%
+CP1: executeTrade ENTRY - Balance: $10000, Position: 0
+Confidence sizing: 65% -> 1.1x -> 1.10% of balance
+Position sizing: Equity=$10000.00, Available=$10000.00, Percent=1.1%, USD=$110.00
+[CP2] Position size calculated: $110.00 USD
+CP3: Calling ExecutionLayer.executeTrade with USD=$110.00
+PAPER MODE: Simulating order (no real execution)
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: SIM_1796090214274_v8v3ud
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for BUY
+CP5: BEFORE BUY - Position: 0, Balance: $10000
+[TRADE-RECEIPT] $104.55 / $10000.00 = 1.0% of account equity | Conf: 65% | Confluence: 1x | Strategy: OpeningRangeBreakout
+[ORCHESTRATOR-ENTRY] Winner: OpeningRangeBreakout | Sizing: 1x | SL=-2.4878048780487707%, TP=4.975609756097541%
+[StateManager] Opening LONG position:
+   Size: $104.55 USD
+   Price: $10.455224999999999
+   USD Cost: $104.55
+   Direction: long
+   Current Balance: $10000
+[StateManager] Added trade SIM_1796090214274_v8v3ud to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=long entryFee=0.0000 realizedPnL=0
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-I - LONG, conviction High, Wide/Generous risk frame.
+CP6: AFTER BUY - Position: 104.55224999999999, Balance: $10000 (spent $104.55224999999999)
+[OrderExecutor] dashboard trade broadcast skipped: socket missing
+[2026-12-01 01:56:54] TRADE: BUY 104.55224999999999 TEST @ $10.455224999999999
+   └─ Value: $104.55 | Fees: $0.0000
+   └─ Reason: Signal-based entry
+   └─ Confidence: 65%
+BUY executed: SIM_1796090214274_v8v3ud | Size: $104.55
+
+OBSERVATION {"label":"orb_paper_execution","execution":{"success":true,"reason":null,"traceId":"trace_1796090214264_uocma5","signalId":"trace_1796090214264_uocma5:signal","decisionId":"dec_1796090214264_z3xmdj","symbol":"TEST","action":"BUY","positionEffect":"open_long","brokerId":"alpaca","accountId":"alpaca:synthetic","assetClass":"stocks","executionMode":"paper","timeframe":"1m","executionRoute":"simulated","executionVenue":"alpaca","marketDataBrokerId":"alpaca","orderId":"SIM_1796090214274_v8v3ud","brokerOrderId":"SIM_1796090214274_v8v3ud","webhookOrderIdMissing":false,"webhookAcceptedWithoutOrderId":false,"brokerFillConfirmed":false,"brokerFillStatus":null,"brokerFlatVerified":false,"orderAccepted":true,"stateMutationSucceeded":true,"price":10.455224999999999,"amount":104.55224999999999,"orderQuantity":10,"quantityUnit":"shares","stockShareRangeFillViolation":null},"trades":[{"entryPrice":10.455224999999999,"size":104.55224999999999,"entryStrategy":"OpeningRangeBreakout","stopLossPercent":-2.4878048780487707}],"requestedLimit":10.25}
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[OrderRouter] Initialized
+[OrderRouter] TEST -> alpaca
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+*** EXECUTE_TRADE_REACHED ***
+
+BUY SIGNAL @ $10.00 | Confidence: 75.0%
+CP1: executeTrade ENTRY - Balance: $10000, Position: 0
+Confidence sizing: 75% -> 1.5x -> 1.50% of balance
+Position sizing: Equity=$10000.00, Available=$10000.00, Percent=1.5%, USD=$150.00
+[CP2] Position size calculated: $150.00 USD
+CP3: Calling ExecutionLayer.executeTrade with USD=$150.00
+*** EXECUTE_TRADE_REACHED ***
+
+BUY SIGNAL @ $10.00 | Confidence: 75.0%
+CP1: executeTrade ENTRY - Balance: $10000, Position: 0
+Confidence sizing: 75% -> 1.5x -> 1.50% of balance
+Position sizing: Equity=$10000.00, Available=$10000.00, Percent=1.5%, USD=$150.00
+[CP2] Position size calculated: $150.00 USD
+CP3: Calling ExecutionLayer.executeTrade with USD=$150.00
+*** EXECUTE_TRADE_REACHED ***
+
+BUY SIGNAL @ $10.00 | Confidence: 75.0%
+CP1: executeTrade ENTRY - Balance: $10000, Position: 0
+Confidence sizing: 75% -> 1.5x -> 1.50% of balance
+Position sizing: Equity=$10000.00, Available=$10000.00, Percent=1.5%, USD=$150.00
+[CP2] Position size calculated: $150.00 USD
+[ENTRY-GATE] BLOCKED BUY TEST before broker/webhook/state side effects: TTP_VOLUME_5_PERCENT
+OBSERVATION {"label":"rejected_orders_volume_reservation","attempts":[{"success":false,"reason":"broker_order_evidence_unsupported","traceId":"trace_1796090214289_ilj072","signalId":"trace_1796090214289_ilj072:signal","decisionId":"dec_1796090214289_c1vofd","symbol":"TEST","action":"BUY","positionEffect":"open_long","brokerId":"alpaca","accountId":"alpaca:synthetic","assetClass":"stocks","executionMode":"live","timeframe":"1m","executionRoute":"broker","executionVenue":"alpaca","marketDataBrokerId":"alpaca","orderAccepted":false,"stateMutationSucceeded":false},{"success":false,"reason":"broker_order_evidence_unsupported","traceId":"trace_1796090214289_ilj072","signalId":"trace_1796090214289_ilj072:signal","decisionId":"dec_1796090214289_c1vofd","symbol":"TEST","action":"BUY","positionEffect":"open_long","brokerId":"alpaca","accountId":"alpaca:synthetic","assetClass":"stocks","executionMode":"live","timeframe":"1m","executionRoute":"broker","executionVenue":"alpaca","marketDataBrokerId":"alpaca","orderAccepted":false,"stateMutationSucceeded":false},{"success":false,"reason":"eval_rule_gate","traceId":"trace_1796090214289_ilj072","signalId":"trace_1796090214289_ilj072:signal","decisionId":"dec_1796090214289_c1vofd","symbol":"TEST","action":"BUY","positionEffect":"open_long","brokerId":"alpaca","accountId":"alpaca:synthetic","assetClass":"stocks","executionMode":"live","timeframe":"1m","executionRoute":"broker","executionVenue":"alpaca","marketDataBrokerId":"alpaca","failedRules":"TTP_VOLUME_5_PERCENT"}],"submissions":0,"reservations":[["TEST:1796137140000",30]],"active":0,"pendingBrokerOrders":0}
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+*** EXECUTE_TRADE_REACHED ***
+
+BUY SIGNAL @ $10.00 | Confidence: 75.0%
+CP1: executeTrade ENTRY - Balance: $10000, Position: 0
+Confidence sizing: 75% -> 1.5x -> 1.50% of balance
+Position sizing: Equity=$10000.00, Available=$10000.00, Percent=1.5%, USD=$150.00
+[CP2] Position size calculated: $150.00 USD
+[StateManager] PAUSING TRADING: synthetic dashboard pause while earnings check pending
+[StateManager] State saved to disk
+═══════════════════════════════════════════════════════
+TRADING PAUSED - SAFETY STOP
+   Reason: synthetic dashboard pause while earnings check pending
+   Time: 2026-12-01T01:56:54.304Z
+   Action Required: Review logs and resume manually
+═══════════════════════════════════════════════════════
+CP3: Calling ExecutionLayer.executeTrade with USD=$150.00
+PAPER MODE: Simulating order (no real execution)
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: SIM_1796090214304_smu00o
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for BUY
+CP5: BEFORE BUY - Position: 0, Balance: $10000
+[TRADE-RECEIPT] $140.07 / $10000.00 = 1.4% of account equity | Conf: 75% | Confluence: 1x | Strategy: RSI
+[ORCHESTRATOR-ENTRY] Winner: RSI | Sizing: 1x | SL=-0.8%, TP=1%
+[StateManager] Opening LONG position:
+   Size: $140.07 USD
+   Price: $10.004999999999999
+   USD Cost: $140.07
+   Direction: long
+   Current Balance: $10000
+[StateManager] Added trade SIM_1796090214304_smu00o to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=long entryFee=0.0000 realizedPnL=0
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-J - LONG, conviction High, Standard/Standard risk frame.
+CP6: AFTER BUY - Position: 140.07, Balance: $10000 (spent $140.07)
+[OrderExecutor] dashboard trade broadcast skipped: socket missing
+[2026-12-01 01:56:54] TRADE: BUY 140.07 TEST @ $10.004999999999999
+   └─ Value: $140.07 | Fees: $0.0000
+   └─ Reason: Signal-based entry
+   └─ Confidence: 75%
+BUY executed: SIM_1796090214304_smu00o | Size: $140.07
+
+OBSERVATION {"label":"pause_during_gate","pauseReceipt":{"success":true,"message":"Trading paused: synthetic dashboard pause while earnings check pending"},"pausedEntry":{"success":true,"reason":null,"traceId":"trace_1796090214289_ilj072","signalId":"trace_1796090214289_ilj072:signal","decisionId":"dec_1796090214289_c1vofd","symbol":"TEST","action":"BUY","positionEffect":"open_long","brokerId":"alpaca","accountId":"alpaca:synthetic","assetClass":"stocks","executionMode":"paper","timeframe":"1m","executionRoute":"simulated","executionVenue":"alpaca","marketDataBrokerId":"alpaca","orderId":"SIM_1796090214304_smu00o","brokerOrderId":"SIM_1796090214304_smu00o","webhookOrderIdMissing":false,"webhookAcceptedWithoutOrderId":false,"brokerFillConfirmed":false,"brokerFillStatus":null,"brokerFlatVerified":false,"orderAccepted":true,"stateMutationSucceeded":true,"price":10.004999999999999,"amount":140.07,"orderQuantity":14,"quantityUnit":"shares","stockShareRangeFillViolation":null},"paused":true,"active":1,"pauseSource":"dashboard_manual"}

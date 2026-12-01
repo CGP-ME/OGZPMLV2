@@ -1,0 +1,18 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/entry-contract-probe.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/entry-contract-probe.cjs"
+  ],
+  "startedAt": "2026-12-01T01:42:51.574090+00:00",
+  "exitStatus": 1,
+  "output": "entry-contract-probe-01.log",
+  "fixtureSha256": "e6467b8981aaf1e385887a271f60c443e897f70c4975d58fc9cc4d1275107934",
+  "preservedFixture": "fixtures/entry-contract-probe-v1.cjs",
+  "outputSha256": "3edfbc8878959e1520d41749ee9cdc1390656a3af6b2069e0b00669ea59248a3",
+  "outputHashVerifiedUTC": "2026-12-01T02:15:33.505260+00:00"
+}

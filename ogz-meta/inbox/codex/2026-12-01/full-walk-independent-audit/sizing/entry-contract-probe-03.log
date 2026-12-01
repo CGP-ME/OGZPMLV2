@@ -1,0 +1,277 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[Narrator] Enabled mode=USER seed=ogzprime…
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[StateManager] No persisted state; initialized configured starting balance $10000
+[ECM-FINAL] RSI → SL%=-0.80 TP%=1.00 Trail%=0.60 (signal had SL%=undefined TP%=undefined)
+OBSERVATION {"label":"canonical_config","fingerprint":"7610facd45c44a93c155143aee3d425b355402f30859b58068f745e33216dfbe","errors":[],"mode":{"launchProfile":"paper","execution":"paper","confirmLive":false,"backtest":false,"paperTrading":true,"liveTrading":false,"confirmLiveTrading":false,"testMode":false,"candleSource":"live"},"positionSizing":{"basePositionSize":0.01,"maxPositionSize":0.05,"maxTotalExposure":0.25,"maxPositions":3,"confluenceMultipliers":{"1":1,"2":1.5,"3":2,"4":2.5}},"entrySizing":{"absoluteCapPercent":0.075,"stockShareRange":{"enabled":true,"minShares":2,"maxShares":0,"maxNotionalUsd":5000,"consistencyCapBuffer":0.98,"dailyLossRiskFraction":1}},"dynamicSizing":true,"confidenceSizing":{"minMultiplier":0.5,"maxMultiplier":2.5,"baseMultiplier":0.5,"confidencePivot":0.5,"multiplierSlope":4},"sources":{"positionSizing.basePositionSize":"config:settings.json:positionSizing","positionSizing.maxPositionSize":"config:settings.json:positionSizing","positionSizing.maxTotalExposure":"config:settings.json:positionSizing"}}
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+*** EXECUTE_TRADE_REACHED ***
+
+BUY SIGNAL @ $10.00 | Confidence: 50.0%
+CP1: executeTrade ENTRY - Balance: $10000, Position: 0
+Confidence sizing: 50% -> 0.5x -> 0.50% of balance
+Position sizing: Equity=$10000.00, Available=$10000.00, Percent=0.5%, USD=$50.00
+[CP2] Position size calculated: $50.00 USD
+[ENTRY-GATE] BLOCKED BUY TEST before broker/webhook/state side effects: synthetic_capture_boundary
+OBSERVATION {"label":"sizing_curve","confidence":50,"result":{"success":false,"reason":"eval_rule_gate","traceId":"trace_1796089453596_slefvj","signalId":"trace_1796089453596_slefvj:signal","decisionId":"dec_1796089453596_f2xaru","symbol":"TEST","action":"BUY","positionEffect":"open_long","brokerId":"alpaca","accountId":"alpaca:synthetic","assetClass":"stocks","executionMode":"paper","timeframe":"1m","executionRoute":"simulated","executionVenue":"alpaca","marketDataBrokerId":"alpaca","failedRules":"synthetic_capture_boundary"},"plan":[{"baseSizeUsd":50,"sizeUsd":40.019999999999996,"quantity":4,"confidenceMultiplier":0.5,"maxPositionSizeUsd":500,"requestedSizeUsd":50}]}
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+*** EXECUTE_TRADE_REACHED ***
+
+BUY SIGNAL @ $10.00 | Confidence: 62.5%
+CP1: executeTrade ENTRY - Balance: $10000, Position: 0
+Confidence sizing: 63% -> 1.0x -> 1.00% of balance
+Position sizing: Equity=$10000.00, Available=$10000.00, Percent=1.0%, USD=$100.00
+[CP2] Position size calculated: $100.00 USD
+[ENTRY-GATE] BLOCKED BUY TEST before broker/webhook/state side effects: synthetic_capture_boundary
+OBSERVATION {"label":"sizing_curve","confidence":62.5,"result":{"success":false,"reason":"eval_rule_gate","traceId":"trace_1796089453605_8nhk17","signalId":"trace_1796089453605_8nhk17:signal","decisionId":"dec_1796089453605_r9sn8j","symbol":"TEST","action":"BUY","positionEffect":"open_long","brokerId":"alpaca","accountId":"alpaca:synthetic","assetClass":"stocks","executionMode":"paper","timeframe":"1m","executionRoute":"simulated","executionVenue":"alpaca","marketDataBrokerId":"alpaca","failedRules":"synthetic_capture_boundary"},"plan":[{"baseSizeUsd":100,"sizeUsd":90.04499999999999,"quantity":9,"confidenceMultiplier":1,"maxPositionSizeUsd":500,"requestedSizeUsd":100}]}
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+*** EXECUTE_TRADE_REACHED ***
+
+BUY SIGNAL @ $10.00 | Confidence: 75.0%
+CP1: executeTrade ENTRY - Balance: $10000, Position: 0
+Confidence sizing: 75% -> 1.5x -> 1.50% of balance
+Position sizing: Equity=$10000.00, Available=$10000.00, Percent=1.5%, USD=$150.00
+[CP2] Position size calculated: $150.00 USD
+[ENTRY-GATE] BLOCKED BUY TEST before broker/webhook/state side effects: synthetic_capture_boundary
+OBSERVATION {"label":"sizing_curve","confidence":75,"result":{"success":false,"reason":"eval_rule_gate","traceId":"trace_1796089453607_p7tc1g","signalId":"trace_1796089453607_p7tc1g:signal","decisionId":"dec_1796089453607_vbtyx3","symbol":"TEST","action":"BUY","positionEffect":"open_long","brokerId":"alpaca","accountId":"alpaca:synthetic","assetClass":"stocks","executionMode":"paper","timeframe":"1m","executionRoute":"simulated","executionVenue":"alpaca","marketDataBrokerId":"alpaca","failedRules":"synthetic_capture_boundary"},"plan":[{"baseSizeUsd":150,"sizeUsd":140.07,"quantity":14,"confidenceMultiplier":1.5,"maxPositionSizeUsd":500,"requestedSizeUsd":150}]}
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+*** EXECUTE_TRADE_REACHED ***
+
+BUY SIGNAL @ $10.00 | Confidence: 90.0%
+CP1: executeTrade ENTRY - Balance: $10000, Position: 0
+Confidence sizing: 90% -> 2.1x -> 2.10% of balance
+Position sizing: Equity=$10000.00, Available=$10000.00, Percent=2.1%, USD=$210.00
+[CP2] Position size calculated: $210.00 USD
+[ENTRY-GATE] BLOCKED BUY TEST before broker/webhook/state side effects: synthetic_capture_boundary
+OBSERVATION {"label":"sizing_curve","confidence":90,"result":{"success":false,"reason":"eval_rule_gate","traceId":"trace_1796089453609_24xax5","signalId":"trace_1796089453609_24xax5:signal","decisionId":"dec_1796089453609_1ktpfm","symbol":"TEST","action":"BUY","positionEffect":"open_long","brokerId":"alpaca","accountId":"alpaca:synthetic","assetClass":"stocks","executionMode":"paper","timeframe":"1m","executionRoute":"simulated","executionVenue":"alpaca","marketDataBrokerId":"alpaca","failedRules":"synthetic_capture_boundary"},"plan":[{"baseSizeUsd":210,"sizeUsd":200.09999999999997,"quantity":20,"confidenceMultiplier":2.1,"maxPositionSizeUsd":500,"requestedSizeUsd":210}]}
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+*** EXECUTE_TRADE_REACHED ***
+
+BUY SIGNAL @ $10.00 | Confidence: 100.0%
+CP1: executeTrade ENTRY - Balance: $10000, Position: 0
+Confidence sizing: 100% -> 2.5x -> 2.50% of balance
+Position sizing: Equity=$10000.00, Available=$10000.00, Percent=2.5%, USD=$250.00
+[CP2] Position size calculated: $250.00 USD
+[ENTRY-GATE] BLOCKED BUY TEST before broker/webhook/state side effects: synthetic_capture_boundary
+OBSERVATION {"label":"sizing_curve","confidence":100,"result":{"success":false,"reason":"eval_rule_gate","traceId":"trace_1796089453610_l8h7dg","signalId":"trace_1796089453610_l8h7dg:signal","decisionId":"dec_1796089453610_b26t7i","symbol":"TEST","action":"BUY","positionEffect":"open_long","brokerId":"alpaca","accountId":"alpaca:synthetic","assetClass":"stocks","executionMode":"paper","timeframe":"1m","executionRoute":"simulated","executionVenue":"alpaca","marketDataBrokerId":"alpaca","failedRules":"synthetic_capture_boundary"},"plan":[{"baseSizeUsd":250,"sizeUsd":240.11999999999998,"quantity":24,"confidenceMultiplier":2.5,"maxPositionSizeUsd":500,"requestedSizeUsd":250}]}
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+*** EXECUTE_TRADE_REACHED ***
+
+BUY SIGNAL @ $10.00 | Confidence: 100.0%
+CP1: executeTrade ENTRY - Balance: $10000, Position: 0
+Confidence sizing: 100% -> 2.5x -> 2.50% of balance
+Position sizing: Equity=$10000.00, Available=$10000.00, Percent=2.5%, USD=$250.00
+[CP2] Position size calculated: $250.00 USD
+[POSITION_MAXIMUM] Requested $625.00, configured ceiling $500.00, planned $500.00
+[ENTRY-GATE] BLOCKED BUY TEST before broker/webhook/state side effects: pre_order_entry_gate
+OBSERVATION {"label":"boosted_ceiling","sizeUsd":490.24499999999995,"requestedSizeUsd":625,"absoluteCapSizeUsd":750,"maxPositionSizeUsd":500}
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[OrderRouter] Initialized
+[OrderRouter] AAA -> alpaca
+[OrderRouter] BBB -> alpaca
+[OrderRouter] CCC -> alpaca
+[OrderRouter] DDD -> alpaca
+[OrderRouter] EEE -> alpaca
+[OrderRouter] FFF -> alpaca
+[OrderRouter] GGG -> alpaca
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+*** EXECUTE_TRADE_REACHED ***
+
+BUY SIGNAL @ $10.00 | Confidence: 100.0%
+CP1: executeTrade ENTRY - Balance: $10000, Position: 0
+Confidence sizing: 100% -> 2.5x -> 2.50% of balance
+Position sizing: Equity=$10000.00, Available=$10000.00, Percent=2.5%, USD=$250.00
+[CP2] Position size calculated: $250.00 USD
+[POSITION_MAXIMUM] Requested $625.00, configured ceiling $500.00, planned $500.00
+CP3: Calling ExecutionLayer.executeTrade with USD=$250.00
+[StateManager] State saved to disk
+[OrderRouter] Routing buy 50 AAA -> alpaca traceId=trace_1796089453614_z3l3nl
+[StateManager] State saved to disk
+[BROKER-EXECUTION] AAA 88f3c55f-50d6-479f-8f48-d45b21b71601: synthetic_transport_unavailable; original order remains reserved for reconciliation
+[StateManager] State saved to disk
+OBSERVATION {"label":"pending_order","symbol":"AAA","result":{"success":false,"reason":"synthetic_transport_unavailable","traceId":"trace_1796089453614_z3l3nl","signalId":"trace_1796089453614_z3l3nl:signal","decisionId":"dec_1796089453614_x814lm","symbol":"AAA","action":"BUY","positionEffect":"open_long","brokerId":"alpaca","accountId":"alpaca:synthetic","assetClass":"stocks","executionMode":"live","timeframe":"1m","executionRoute":"broker","executionVenue":"alpaca","marketDataBrokerId":"alpaca","pending":true,"error":null,"orderAccepted":true,"stateMutationSucceeded":false},"submitted":1,"active":0,"pending":1,"available":9500}
+*** EXECUTE_TRADE_REACHED ***
+
+BUY SIGNAL @ $10.00 | Confidence: 100.0%
+CP1: executeTrade ENTRY - Balance: $10000, Position: 0
+Confidence sizing: 100% -> 2.5x -> 2.50% of balance
+Position sizing: Equity=$10000.00, Available=$9500.00, Percent=2.5%, USD=$250.00
+[CP2] Position size calculated: $250.00 USD
+[POSITION_MAXIMUM] Requested $625.00, configured ceiling $475.00, planned $475.00
+CP3: Calling ExecutionLayer.executeTrade with USD=$250.00
+[StateManager] State saved to disk
+[OrderRouter] Routing buy 47 BBB -> alpaca traceId=trace_1796089453627_rjytjx
+[StateManager] State saved to disk
+[BROKER-EXECUTION] BBB e3700124-f015-47c5-b3ae-788ad3fd47f0: synthetic_transport_unavailable; original order remains reserved for reconciliation
+[StateManager] State saved to disk
+OBSERVATION {"label":"pending_order","symbol":"BBB","result":{"success":false,"reason":"synthetic_transport_unavailable","traceId":"trace_1796089453627_rjytjx","signalId":"trace_1796089453627_rjytjx:signal","decisionId":"dec_1796089453627_8xt4ly","symbol":"BBB","action":"BUY","positionEffect":"open_long","brokerId":"alpaca","accountId":"alpaca:synthetic","assetClass":"stocks","executionMode":"live","timeframe":"1m","executionRoute":"broker","executionVenue":"alpaca","marketDataBrokerId":"alpaca","pending":true,"error":null,"orderAccepted":true,"stateMutationSucceeded":false},"submitted":2,"active":0,"pending":2,"available":9030}
+*** EXECUTE_TRADE_REACHED ***
+
+BUY SIGNAL @ $10.00 | Confidence: 100.0%
+CP1: executeTrade ENTRY - Balance: $10000, Position: 0
+Confidence sizing: 100% -> 2.5x -> 2.50% of balance
+Position sizing: Equity=$10000.00, Available=$9030.00, Percent=2.5%, USD=$250.00
+[CP2] Position size calculated: $250.00 USD
+[POSITION_MAXIMUM] Requested $625.00, configured ceiling $451.50, planned $451.50
+CP3: Calling ExecutionLayer.executeTrade with USD=$250.00
+[StateManager] State saved to disk
+[OrderRouter] Routing buy 45 CCC -> alpaca traceId=trace_1796089453631_kwvzee
+[StateManager] State saved to disk
+[BROKER-EXECUTION] CCC 7f00e25a-d884-4b39-af89-8a4f996a29f9: synthetic_transport_unavailable; original order remains reserved for reconciliation
+[StateManager] State saved to disk
+OBSERVATION {"label":"pending_order","symbol":"CCC","result":{"success":false,"reason":"synthetic_transport_unavailable","traceId":"trace_1796089453631_kwvzee","signalId":"trace_1796089453631_kwvzee:signal","decisionId":"dec_1796089453631_2xxhzp","symbol":"CCC","action":"BUY","positionEffect":"open_long","brokerId":"alpaca","accountId":"alpaca:synthetic","assetClass":"stocks","executionMode":"live","timeframe":"1m","executionRoute":"broker","executionVenue":"alpaca","marketDataBrokerId":"alpaca","pending":true,"error":null,"orderAccepted":true,"stateMutationSucceeded":false},"submitted":3,"active":0,"pending":3,"available":8580}
+*** EXECUTE_TRADE_REACHED ***
+
+BUY SIGNAL @ $10.00 | Confidence: 100.0%
+CP1: executeTrade ENTRY - Balance: $10000, Position: 0
+Confidence sizing: 100% -> 2.5x -> 2.50% of balance
+Position sizing: Equity=$10000.00, Available=$8580.00, Percent=2.5%, USD=$250.00
+[CP2] Position size calculated: $250.00 USD
+[POSITION_MAXIMUM] Requested $625.00, configured ceiling $429.00, planned $429.00
+CP3: Calling ExecutionLayer.executeTrade with USD=$250.00
+[StateManager] State saved to disk
+[OrderRouter] Routing buy 42 DDD -> alpaca traceId=trace_1796089453639_s93kdn
+[StateManager] State saved to disk
+[BROKER-EXECUTION] DDD 11d7c103-2306-4ee5-9057-6be405310a6b: synthetic_transport_unavailable; original order remains reserved for reconciliation
+[StateManager] State saved to disk
+OBSERVATION {"label":"pending_order","symbol":"DDD","result":{"success":false,"reason":"synthetic_transport_unavailable","traceId":"trace_1796089453639_s93kdn","signalId":"trace_1796089453639_s93kdn:signal","decisionId":"dec_1796089453639_fzh94o","symbol":"DDD","action":"BUY","positionEffect":"open_long","brokerId":"alpaca","accountId":"alpaca:synthetic","assetClass":"stocks","executionMode":"live","timeframe":"1m","executionRoute":"broker","executionVenue":"alpaca","marketDataBrokerId":"alpaca","pending":true,"error":null,"orderAccepted":true,"stateMutationSucceeded":false},"submitted":4,"active":0,"pending":4,"available":8160}
+*** EXECUTE_TRADE_REACHED ***
+
+BUY SIGNAL @ $10.00 | Confidence: 100.0%
+CP1: executeTrade ENTRY - Balance: $10000, Position: 0
+Confidence sizing: 100% -> 2.5x -> 2.50% of balance
+Position sizing: Equity=$10000.00, Available=$8160.00, Percent=2.5%, USD=$250.00
+[CP2] Position size calculated: $250.00 USD
+[POSITION_MAXIMUM] Requested $625.00, configured ceiling $408.00, planned $408.00
+CP3: Calling ExecutionLayer.executeTrade with USD=$250.00
+[StateManager] State saved to disk
+[OrderRouter] Routing buy 40 EEE -> alpaca traceId=trace_1796089453645_7ftcl0
+[StateManager] State saved to disk
+[BROKER-EXECUTION] EEE 10cb7909-8a07-4dad-922b-bf1fff338344: synthetic_transport_unavailable; original order remains reserved for reconciliation
+[StateManager] State saved to disk
+OBSERVATION {"label":"pending_order","symbol":"EEE","result":{"success":false,"reason":"synthetic_transport_unavailable","traceId":"trace_1796089453645_7ftcl0","signalId":"trace_1796089453645_7ftcl0:signal","decisionId":"dec_1796089453645_yb3jx6","symbol":"EEE","action":"BUY","positionEffect":"open_long","brokerId":"alpaca","accountId":"alpaca:synthetic","assetClass":"stocks","executionMode":"live","timeframe":"1m","executionRoute":"broker","executionVenue":"alpaca","marketDataBrokerId":"alpaca","pending":true,"error":null,"orderAccepted":true,"stateMutationSucceeded":false},"submitted":5,"active":0,"pending":5,"available":7760}
+*** EXECUTE_TRADE_REACHED ***
+
+BUY SIGNAL @ $10.00 | Confidence: 100.0%
+CP1: executeTrade ENTRY - Balance: $10000, Position: 0
+Confidence sizing: 100% -> 2.5x -> 2.50% of balance
+Position sizing: Equity=$10000.00, Available=$7760.00, Percent=2.5%, USD=$250.00
+[CP2] Position size calculated: $250.00 USD
+[POSITION_MAXIMUM] Requested $625.00, configured ceiling $388.00, planned $260.00
+CP3: Calling ExecutionLayer.executeTrade with USD=$250.00
+[StateManager] State saved to disk
+[OrderRouter] Routing buy 26 FFF -> alpaca traceId=trace_1796089453651_ya6i2t
+[StateManager] State saved to disk
+[BROKER-EXECUTION] FFF 7b80d5b2-12b8-4468-a71d-dda9b8638ca8: synthetic_transport_unavailable; original order remains reserved for reconciliation
+[StateManager] State saved to disk
+OBSERVATION {"label":"pending_order","symbol":"FFF","result":{"success":false,"reason":"synthetic_transport_unavailable","traceId":"trace_1796089453651_ya6i2t","signalId":"trace_1796089453651_ya6i2t:signal","decisionId":"dec_1796089453651_d8y28m","symbol":"FFF","action":"BUY","positionEffect":"open_long","brokerId":"alpaca","accountId":"alpaca:synthetic","assetClass":"stocks","executionMode":"live","timeframe":"1m","executionRoute":"broker","executionVenue":"alpaca","marketDataBrokerId":"alpaca","pending":true,"error":null,"orderAccepted":true,"stateMutationSucceeded":false},"submitted":6,"active":0,"pending":6,"available":7500}
+*** EXECUTE_TRADE_REACHED ***
+
+BUY SIGNAL @ $10.00 | Confidence: 100.0%
+CP1: executeTrade ENTRY - Balance: $10000, Position: 0
+Confidence sizing: 100% -> 2.5x -> 2.50% of balance
+Position sizing: Equity=$10000.00, Available=$7500.00, Percent=2.5%, USD=$250.00
+[CP2] Position size calculated: $250.00 USD
+[POSITION_MAXIMUM] Requested $625.00, configured ceiling $375.00, planned $0.00
+[ENTRY-PLAN] Refusing BUY for GGG: planned shares quantity=0 from sizeUsd=$0.00 at price=$10.00 (max_total_exposure)
+OBSERVATION {"label":"pending_order","symbol":"GGG","result":{"success":false,"reason":"max_total_exposure","traceId":"trace_1796089453659_qgn8it","signalId":"trace_1796089453659_qgn8it:signal","decisionId":"dec_1796089453659_us45lw","symbol":"GGG","action":"BUY","positionEffect":"open_long","brokerId":"alpaca","accountId":"alpaca:synthetic","assetClass":"stocks","executionMode":"live","timeframe":"1m","executionRoute":"broker","executionVenue":"alpaca","marketDataBrokerId":"alpaca","quantityUnit":"shares","orderQuantity":0,"sizeUsd":0,"stockShareRange":{"minShares":2,"maxShares":0,"reasons":["entry_sizing_budget","configured_position_maximum","config_max_notional"]}},"submitted":6,"active":0,"pending":6,"available":7500}
+[BROKER-EXECUTION] AAA 88f3c55f-50d6-479f-8f48-d45b21b71601: synthetic_transport_unavailable; original order remains reserved for reconciliation
+OBSERVATION {"label":"same_asset_pending","duplicate":{"success":false,"reason":"broker_order_reconciliation_in_progress","pending":true,"clientOrderId":"88f3c55f-50d6-479f-8f48-d45b21b71601","orderAccepted":true,"stateMutationSucceeded":false,"traceId":"trace_1796089453659_bkpbqx","signalId":"trace_1796089453659_bkpbqx:signal","decisionId":"dec_1796089453659_kvn6x7"},"submitted":6}
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+*** EXECUTE_TRADE_REACHED ***
+
+BUY SIGNAL @ $10.00 | Confidence: 75.0%
+CP1: executeTrade ENTRY - Balance: $10000, Position: 0
+Confidence sizing: 75% -> 1.5x -> 1.50% of balance
+Position sizing: Equity=$10000.00, Available=$10000.00, Percent=1.5%, USD=$150.00
+[CP2] Position size calculated: $150.00 USD
+CP3: Calling ExecutionLayer.executeTrade with USD=$150.00
+[WebhookOrder] SENT: buy 15 TEST → 200
+[OrderExecutor] dashboard broker_ack broadcast skipped: socket missing
+[USER] Broker accepted. Order is in the pipe.
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: WEBHOOK_PENDING_BUY_TEST_dec_1796089453661_690an1
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for BUY
+CP5: BEFORE BUY - Position: 0, Balance: $10000
+[TRADE-RECEIPT] $150.00 / $10000.00 = 1.5% of account equity | Conf: 75% | Confluence: 1x | Strategy: RSI
+[ORCHESTRATOR-ENTRY] Winner: RSI | Sizing: 1x | SL=-0.8%, TP=1%
+[StateManager] Opening LONG position:
+   Size: $150.00 USD
+   Price: $10
+   USD Cost: $150.00
+   Direction: long
+   Current Balance: $10000
+[StateManager] Added trade WEBHOOK_PENDING_BUY_TEST_dec_1796089453661_690an1 to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=long entryFee=0.0000 realizedPnL=0
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-I - LONG, conviction High, Standard/Standard risk frame.
+CP6: AFTER BUY - Position: 150, Balance: $10000 (spent $150)
+[OrderExecutor] dashboard trade broadcast skipped: socket missing
+[2026-12-01 01:44:13] TRADE: BUY 150 TEST @ $10
+   └─ Value: $150.00 | Fees: $0.0000
+   └─ Reason: Signal-based entry
+   └─ Confidence: 75%
+BUY executed: WEBHOOK_PENDING_BUY_TEST_dec_1796089453661_690an1 | Size: $150.00
+
+OBSERVATION {"label":"webhook_ack_without_fill","result":{"success":true,"reason":null,"traceId":"trace_1796089453661_1h83cy","signalId":"trace_1796089453661_1h83cy:signal","decisionId":"dec_1796089453661_690an1","symbol":"TEST","action":"BUY","positionEffect":"open_long","brokerId":"alpaca","accountId":"alpaca:synthetic","assetClass":"stocks","executionMode":"live","timeframe":"1m","executionRoute":"webhook","executionVenue":"signalstack_ttp","marketDataBrokerId":"alpaca","orderId":"WEBHOOK_PENDING_BUY_TEST_dec_1796089453661_690an1","brokerOrderId":null,"webhookOrderIdMissing":true,"webhookAcceptedWithoutOrderId":true,"brokerFillConfirmed":false,"brokerFillStatus":null,"brokerFlatVerified":false,"orderAccepted":true,"stateMutationSucceeded":true,"price":10,"amount":150,"orderQuantity":15,"quantityUnit":"shares","stockShareRangeFillViolation":null},"activeTrades":[{"orderId":"WEBHOOK_PENDING_BUY_TEST_dec_1796089453661_690an1","symbol":"TEST","size":150,"sizeUsd":150,"entryPrice":10,"direction":"long","accountId":"alpaca:synthetic","brokerId":"alpaca","executionRoute":"webhook"}],"equity":10000,"brokerOrders":0}
+OBSERVATION {"label":"production_profile","mode":{"launchProfile":"production","execution":"paper","confirmLive":false,"backtest":false,"paperTrading":true,"liveTrading":false,"confirmLiveTrading":false,"testMode":false,"candleSource":"live"},"evalEnabled":true}
+OBSERVATION {"label":"production_crypto_gate","result":{"allowed":false,"failedRules":[{"quantityUnit":"base","assetClass":"crypto","ruleId":"TTP_VOLUME_5_PERCENT","reason":"non_share_quantity","action":"BLOCK_ORDER"}],"passedRules":["TTP_MAX_LOSS"],"inputs":{"traceId":null,"signalId":null,"symbol":"BTC-USD","ruleId":"TTP_VOLUME_5_PERCENT","enabled":false,"venueScope":"non_ttp_stock_session","sessionRouterSession":null,"assetClass":"crypto","brokerId":"kraken","currentDateET":"2026-12-01","statusSource":null,"hasEarningsTonight":null,"blockEntries":true,"statusKnown":false,"reason":"stale_start_of_day_equity","calendarLaneStatus":"quarantined","calendarContributed":false,"calendarMemoryWriteAllowed":false,"policy":"stale_ttp_data_quarantined_trading_continues","currentEquity":10000,"accountStartOfDayDate":null,"accountStartOfDayEquity":5000,"dailyLossDollars":50,"dailyPauseThreshold":4950,"maxLossThresholdEquity":4850,"enforceDailyLossPause":true,"enforceMaxLoss":true,"dailyLossPauseStatus":"quarantined","dailyLossPauseContributed":false,"staleDataQuarantine":true,"quarantineStatus":"quarantined","staleFields":[{"field":"TTP_ACCOUNT_START_OF_DAY_DATE","value":null,"expected":"2026-12-01","reason":"stale_start_of_day_equity","ageDays":null,"message":"TTP_ACCOUNT_START_OF_DAY_DATE is stale; trading continues with this input quarantined"},{"field":"TTP_ACCOUNT_START_OF_DAY_EQUITY","value":5000,"expected":null,"reason":"anchored_to_stale_start_of_day_date","ageDays":null,"message":"TTP_ACCOUNT_START_OF_DAY_EQUITY is stale; trading continues with this input quarantined","anchorField":"TTP_ACCOUNT_START_OF_DAY_DATE"}],"quarantineAlerts":[{"gate":"ttp_operational_data_quarantine","field":"TTP_ACCOUNT_START_OF_DAY_DATE","ageDays":null,"reason":"stale_start_of_day_equity","severity":"critical","message":"TTP_ACCOUNT_START_OF_DAY_DATE is stale; trading continues with daily loss anchor quarantined"},{"gate":"ttp_operational_data_quarantine","field":"TTP_ACCOUNT_START_OF_DAY_EQUITY","ageDays":null,"reason":"anchored_to_stale_start_of_day_date","severity":"critical","message":"TTP_ACCOUNT_START_OF_DAY_EQUITY is anchored to a stale start date; trading continues with daily loss anchor quarantined"}],"quantityUnit":"base"},"traceId":null,"signalId":null,"symbol":"BTC-USD"}}
+OBSERVATION {"label":"volume_fallback_age","nowMs":1796137200000,"configuredMaxAge":180000,"result":{"allowed":true,"failedRules":[],"passedRules":["TTP_VOLUME_5_PERCENT"],"inputs":{"traceId":null,"signalId":null,"symbol":"TEST","ruleId":"TTP_VOLUME_5_PERCENT","enabled":false,"currentDateET":"2026-12-01","reason":"earnings_restriction_disabled","statusKnown":false,"calendarLaneStatus":"quarantined","calendarContributed":false,"calendarMemoryWriteAllowed":false,"policy":"calendar_lane_quarantined_does_not_block_bot","timeframe":"1m","percent":0.05,"referenceCandleTimeMs":1796133600000,"previousOneMinuteVolume":100000,"maxAllowedShares":5000,"proposedShares":100,"alreadyReservedShares":0,"projectedShares":100},"traceId":null,"signalId":null,"symbol":"TEST"}}
+[StateManager] Balance update: 10000 -> 10000
+[StateManager] State saved to disk
+[OrderExecutor] Initialized (Phase 14 - exact copy)
+*** EXECUTE_TRADE_REACHED ***
+
+BUY SIGNAL @ $10.00 | Confidence: 75.0%
+CP1: executeTrade ENTRY - Balance: $10000, Position: 0
+Confidence sizing: 75% -> 1.5x -> 1.50% of balance
+Position sizing: Equity=$10000.00, Available=$10000.00, Percent=1.5%, USD=$150.00
+[CP2] Position size calculated: $150.00 USD
+CP3: Calling ExecutionLayer.executeTrade with USD=$150.00
+PAPER MODE: Simulating order (no real execution)
+CP4: Order result: success=true
+CP4.5: Trade SUCCESS confirmed, creating unified result
+CP4.6: Unified result created with orderId: SIM_1796089453745_84syqs
+CP4.7: updateActiveTrade disabled - openPosition() handles activeTrades storage for BUY
+CP5: BEFORE BUY - Position: 0, Balance: $10000
+[TRADE-RECEIPT] $140.07 / $10000.00 = 1.4% of account equity | Conf: 75% | Confluence: 1x | Strategy: RSI
+[ORCHESTRATOR-ENTRY] Winner: RSI | Sizing: 1x | SL=-0.8%, TP=1%
+[StateManager] Opening LONG position:
+   Size: $140.07 USD
+   Price: $10.004999999999999
+   USD Cost: $140.07
+   Direction: long
+   Current Balance: $10000
+[StateManager] Added trade SIM_1796089453745_84syqs to activeTrades (now 1 trades)
+[EQUITY-DEBUG] OPEN direction=long entryFee=0.0000 realizedPnL=0
+[StateManager] State saved to disk
+[USER] Entry taken by Strategy-I - LONG, conviction High, Standard/Standard risk frame.
+CP6: AFTER BUY - Position: 140.07, Balance: $10000 (spent $140.07)
+[OrderExecutor] dashboard trade broadcast skipped: socket missing
+[2026-12-01 01:44:13] TRADE: BUY 140.07 AAA @ $10.004999999999999
+   └─ Value: $140.07 | Fees: $0.0000
+   └─ Reason: Signal-based entry
+   └─ Confidence: 75%
+BUY executed: SIM_1796089453745_84syqs | Size: $140.07
+
+[StateManager] State loaded from disk
+[StateManager] Active trades restored: 1 trades
+OBSERVATION {"label":"missing_symbol_mark","equityAtOtherPrice100":11259.93,"availableAtOtherPrice100":11119.86,"equityAtOwnPrice10":9999.93,"markCount":0}
+OBSERVATION {"label":"old_symbol_mark","equity":9999.93,"markTime":1796050800000,"nowMs":1796137200000}

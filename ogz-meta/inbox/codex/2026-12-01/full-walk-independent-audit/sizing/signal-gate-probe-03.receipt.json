@@ -1,0 +1,17 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/signal-gate-probe.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/signal-gate-probe.cjs"
+  ],
+  "startedUTC": "2026-12-01T01:57:14.727084+00:00",
+  "finishedUTC": "2026-12-01T01:57:15.588597+00:00",
+  "exitStatus": 0,
+  "fixtureSha256": "f769b7d61185389e901c49ced01839ce2f0fd533a2d6fcf7ad20c04d194b3200",
+  "output": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/signal-gate-probe-03.log",
+  "outputSha256": "88971b6b33a0011194187f80158f02ff91247d9cac1f0f3b51ed46728707a8fe"
+}

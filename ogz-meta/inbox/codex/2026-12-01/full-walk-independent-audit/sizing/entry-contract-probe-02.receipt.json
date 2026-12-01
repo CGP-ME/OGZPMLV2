@@ -1,0 +1,19 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/entry-contract-probe.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/entry-contract-probe.cjs"
+  ],
+  "startedAt": "2026-12-01T01:43:16.960373+00:00",
+  "exitStatus": 1,
+  "fixtureSha256": "105896b6dd7d2f34b296978626186ffacaa17454a6d4aabf688dfff5e72ed608",
+  "output": "entry-contract-probe-02.log",
+  "preservedFixture": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/entry-contract-probe-v2.cjs",
+  "failureClassification": "synthetic active-trade fixture did not satisfy StateManager persistence invariant; first-pass observations before that failure remain in full log; corrected run 03 uses actual openPosition via executor",
+  "outputSha256": "dbf48d0f9232b541feb4176c7b92c27d9f2ec5aef8e3afef1f465993b95f94cf",
+  "outputHashVerifiedUTC": "2026-12-01T02:15:33.505260+00:00"
+}

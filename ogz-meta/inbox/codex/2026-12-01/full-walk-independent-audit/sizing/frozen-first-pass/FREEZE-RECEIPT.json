@@ -1,0 +1,22 @@
+{
+  "status": "independent_first_pass_frozen",
+  "frozenUTC": "2026-12-01T02:15:33.505260+00:00",
+  "headAtFreeze": "c12314cccf496bcca779df0bf7ed43fa92c6f392",
+  "branch": "codex/archive-legacy-env",
+  "outsideComparisonRead": false,
+  "sourceHashCheckCount": 43,
+  "fullFileReadCount": 33,
+  "fullFileReadLines": 31523,
+  "artifactIdentity": {
+    "REPORT.md": "b50ca90ecc6e71fb73ec3206676efecbd2a995dfd58be7bb6874fc99c4119c63",
+    "SOURCE-MANIFEST.json": "a05901690651dbdd996cf19253c5b3ddf8252da75f5f11dc89cb2e9139726b52",
+    "source-comparison.receipt.json": "857062ad30482be49479e00315176bd341b56cdf5eaf7cc85bbe9927f03eb94f",
+    "ALIGNMENT-RECEIPT.md": "d74bf1cdc5ce68c1b0700cdc59461f8ab48802402e3b544749f45560a72db24c"
+  },
+  "notes": [
+    "No production/config/source edits, Git mutations, provider or broker API calls, runtime activation, real state/journal/bank/credential reads, or child agents.",
+    "Canonical current launch profiles are paper/backtest; retained live-route observations do not establish current activation.",
+    "Historical alignment and bootstrap memory exposure is disclosed in the alignment receipt and report; no prior findings or other workers outputs were consulted for this first pass.",
+    "Earlier failing/incomplete fixture attempts remain preserved with their exact commands, child statuses, fixture versions and full output."
+  ]
+}

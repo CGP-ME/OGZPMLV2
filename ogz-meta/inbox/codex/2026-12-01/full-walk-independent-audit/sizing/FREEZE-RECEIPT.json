@@ -1,0 +1,42 @@
+{
+  "status": "delivery_frozen_with_explicit_post_freeze_authority_correction",
+  "deliveryFrozenUTC": "2026-12-01T02:17:32.047779+00:00",
+  "headAtDelivery": "c12314cccf496bcca779df0bf7ed43fa92c6f392",
+  "branch": "codex/archive-legacy-env",
+  "independentFirstPass": {
+    "frozenUTC": "2026-12-01T02:15:33.505260+00:00",
+    "report": "frozen-first-pass/REPORT.md",
+    "reportSha256": "b50ca90ecc6e71fb73ec3206676efecbd2a995dfd58be7bb6874fc99c4119c63",
+    "sourceManifest": "frozen-first-pass/SOURCE-MANIFEST.json",
+    "sourceManifestSha256": "a05901690651dbdd996cf19253c5b3ddf8252da75f5f11dc89cb2e9139726b52",
+    "freezeReceipt": "frozen-first-pass/FREEZE-RECEIPT.json",
+    "freezeReceiptSha256": "4c553c533246ce0a5f6a997bb2e8636fe8ba2dac6a59387e476d2685b4fea707"
+  },
+  "authorityCorrection": {
+    "path": "AUTHORITY-CORRECTION.md",
+    "sha256": "9345cb3ea8760b5046979a7cc336741b7f573e9e440a04be6dc82ea75f0d3a16",
+    "parentReviewAfterOriginalFreeze": true,
+    "otherWorkerFindingsRead": false,
+    "numericalProbeObservationsChanged": false
+  },
+  "sourceHashCheckCount": 43,
+  "coverageSummary": {
+    "fullFiles": 33,
+    "fullFileLines": 31523,
+    "supportingRangeFiles": 7,
+    "inventoryOnlyFiles": 3
+  },
+  "artifactIdentity": {
+    "REPORT.md": "67f7897aa6d8a9084e75b05f33ba727f8be9131faa61a3111c5a6ba2984b3484",
+    "SOURCE-MANIFEST.json": "d7d850e8821c093feb41222a26c3ab61ce6afd1d4ed02a72868774201400b9d6",
+    "source-comparison.receipt.json": "857062ad30482be49479e00315176bd341b56cdf5eaf7cc85bbe9927f03eb94f",
+    "ALIGNMENT-RECEIPT.md": "10c63f41c55e0c234c04739fe46dc5e11dec31e3e39a3ab8fb5d15cf15fb0a3d",
+    "AUTHORITY-CORRECTION.md": "9345cb3ea8760b5046979a7cc336741b7f573e9e440a04be6dc82ea75f0d3a16"
+  },
+  "notes": [
+    "No production/config/source edits, Git mutations, provider or broker API calls, runtime activation, real state/journal/bank/credential reads, or child agents.",
+    "Canonical current launch profiles are paper/backtest; retained live-route observations do not establish current activation.",
+    "Historical alignment and bootstrap memory exposure is disclosed in the alignment receipt and report; no prior findings or other workers outputs were consulted for this first pass.",
+    "Earlier failing/incomplete fixture attempts remain preserved with their exact commands, child statuses, fixture versions and full output."
+  ]
+}

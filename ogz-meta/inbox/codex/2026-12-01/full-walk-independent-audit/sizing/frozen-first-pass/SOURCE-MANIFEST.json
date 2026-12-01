@@ -1,0 +1,968 @@
+{
+  "head": "c12314cccf496bcca779df0bf7ed43fa92c6f392",
+  "branch": "codex/archive-legacy-env",
+  "files": [
+    {
+      "path": "core/OrderExecutor.js",
+      "lines": 5835,
+      "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+      "headSha256": "be3751e7bf8293ef96dad8f763103b0e0d3abc029bec9c1148e29dd698a8a0b1",
+      "dirty": true,
+      "readRanges": [
+        [
+          1,
+          5835
+        ]
+      ],
+      "coverage": "full_file"
+    },
+    {
+      "path": "core/OrderRouter.js",
+      "lines": 663,
+      "sha256": "2413addbfeb41edce08d11096c5a98d1b08d4a389519c7195bd3b2259cb6bf2b",
+      "headSha256": "2413addbfeb41edce08d11096c5a98d1b08d4a389519c7195bd3b2259cb6bf2b",
+      "dirty": false,
+      "readRanges": [
+        [
+          1,
+          663
+        ]
+      ],
+      "coverage": "full_file"
+    },
+    {
+      "path": "core/PositionSizer.js",
+      "lines": 188,
+      "sha256": "e98e07537ffcf3d857871f6aff518eddd0d06c071d979620afa8a609a5dffcba",
+      "headSha256": "e98e07537ffcf3d857871f6aff518eddd0d06c071d979620afa8a609a5dffcba",
+      "dirty": false,
+      "readRanges": [
+        [
+          1,
+          188
+        ]
+      ],
+      "coverage": "full_file"
+    },
+    {
+      "path": "core/DynamicPositionSizer.js",
+      "lines": 387,
+      "sha256": "14f5141e872b2ff74b7c2e0cd3a245a322f065fc99905c4c77ef80f5e6bc7f29",
+      "headSha256": "14f5141e872b2ff74b7c2e0cd3a245a322f065fc99905c4c77ef80f5e6bc7f29",
+      "dirty": false,
+      "readRanges": [
+        [
+          1,
+          387
+        ]
+      ],
+      "coverage": "full_file"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "lines": 2312,
+      "sha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e",
+      "headSha256": "058976900c1ce09257fd6eb994b327226bd12d74aca00c62688cc4b858231927",
+      "dirty": true,
+      "readRanges": [
+        [
+          1,
+          2312
+        ]
+      ],
+      "coverage": "full_file"
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "lines": 3121,
+      "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+      "headSha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+      "dirty": true,
+      "readRanges": [
+        [
+          1,
+          3121
+        ]
+      ],
+      "coverage": "full_file"
+    },
+    {
+      "path": "core/RiskManager.js",
+      "lines": 145,
+      "sha256": "4b7ba8b85de938eb410e2053764eb92f4799ffea8fd08e571afbaf48c19b23f0",
+      "headSha256": "4b7ba8b85de938eb410e2053764eb92f4799ffea8fd08e571afbaf48c19b23f0",
+      "dirty": false,
+      "readRanges": [
+        [
+          1,
+          145
+        ]
+      ],
+      "coverage": "full_file"
+    },
+    {
+      "path": "core/StateManager.js",
+      "lines": 5114,
+      "sha256": "9eb964c9622d1b4ec899b70fb4c84202e165d2a228dc65e3d047bd2d84ecccaf",
+      "headSha256": "40cec7abc39a913522140c23e1ba1e9c58d0ff733d8ad7ca6bd368b0f8e8c2b6",
+      "dirty": true,
+      "readRanges": [
+        [
+          1,
+          5114
+        ]
+      ],
+      "coverage": "full_file"
+    },
+    {
+      "path": "core/PositionEffect.js",
+      "lines": 50,
+      "sha256": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0",
+      "headSha256": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0",
+      "dirty": false,
+      "readRanges": [
+        [
+          1,
+          50
+        ]
+      ],
+      "coverage": "full_file"
+    },
+    {
+      "path": "core/FeeModel.js",
+      "lines": 174,
+      "sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "headSha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "dirty": false,
+      "readRanges": [
+        [
+          1,
+          174
+        ]
+      ],
+      "coverage": "full_file"
+    },
+    {
+      "path": "core/PolicyBuilder.js",
+      "lines": 574,
+      "sha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+      "headSha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+      "dirty": false,
+      "readRanges": [
+        [
+          1,
+          574
+        ]
+      ],
+      "coverage": "full_file"
+    },
+    {
+      "path": "core/PIDController.js",
+      "lines": 378,
+      "sha256": "0547d70f57b72b1a6f44ea5562a4d21036c4b31bdd4bb24711e7959ac93213d4",
+      "headSha256": "0547d70f57b72b1a6f44ea5562a4d21036c4b31bdd4bb24711e7959ac93213d4",
+      "dirty": false,
+      "readRanges": [],
+      "coverage": "inventory_and_caller_search_only",
+      "qualification": "Candidate retained in initial inventory; not a primary active owner. No production entry caller found in scoped core/foundation/brokers/modules/runner search. Implementation not claimed fully read."
+    },
+    {
+      "path": "core/AssetRegistry.js",
+      "lines": 74,
+      "sha256": "cd3041e6ed5c8e23d9fae27fafc15cc33ee001c6972426a8bad862b13e92a0d7",
+      "headSha256": "cd3041e6ed5c8e23d9fae27fafc15cc33ee001c6972426a8bad862b13e92a0d7",
+      "dirty": false,
+      "readRanges": [
+        [
+          1,
+          74
+        ]
+      ],
+      "coverage": "full_file"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "lines": 4658,
+      "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "headSha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+      "dirty": true,
+      "readRanges": [
+        [
+          1,
+          4658
+        ]
+      ],
+      "coverage": "full_file"
+    },
+    {
+      "path": "foundation/Instrument.js",
+      "lines": 447,
+      "sha256": "c1182391d7a49d3e556e2dcab079e4a922ac9c0091f9507b0c0532a06602ffc3",
+      "headSha256": "c1182391d7a49d3e556e2dcab079e4a922ac9c0091f9507b0c0532a06602ffc3",
+      "dirty": false,
+      "readRanges": [],
+      "coverage": "inventory_and_caller_search_only",
+      "qualification": "Candidate retained in initial inventory; not a primary active owner. No production entry caller found in scoped core/foundation/brokers/modules/runner search. Implementation not claimed fully read."
+    },
+    {
+      "path": "brokers/BrokerFactory.js",
+      "lines": 65,
+      "sha256": "3a5172db5d0b5b6deab3aedc494d6d289038a39b1ef5c6dc44015e582f988e6c",
+      "headSha256": "3a5172db5d0b5b6deab3aedc494d6d289038a39b1ef5c6dc44015e582f988e6c",
+      "dirty": false,
+      "readRanges": [
+        [
+          1,
+          65
+        ]
+      ],
+      "coverage": "full_file"
+    },
+    {
+      "path": "brokers/BrokerRegistry.js",
+      "lines": 275,
+      "sha256": "2533590a406e3cc1572e4dc7734e9d1502a5c23bdaa658ad326e1e74ff5d5da2",
+      "headSha256": "2533590a406e3cc1572e4dc7734e9d1502a5c23bdaa658ad326e1e74ff5d5da2",
+      "dirty": false,
+      "readRanges": [
+        [
+          1,
+          275
+        ]
+      ],
+      "coverage": "full_file"
+    },
+    {
+      "path": "brokers/IBrokerAdapter.js",
+      "lines": 307,
+      "sha256": "ee21c31e3f6a11915ad9a5430fe0b906f4f09bff4dad6f4a46a07783e2cae0cb",
+      "headSha256": "ee21c31e3f6a11915ad9a5430fe0b906f4f09bff4dad6f4a46a07783e2cae0cb",
+      "dirty": false,
+      "readRanges": [
+        [
+          1,
+          307
+        ]
+      ],
+      "coverage": "full_file"
+    },
+    {
+      "path": "brokers/AlpacaAdapter.js",
+      "lines": 1364,
+      "sha256": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+      "headSha256": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+      "dirty": false,
+      "readRanges": [
+        [
+          1,
+          1364
+        ]
+      ],
+      "coverage": "full_file"
+    },
+    {
+      "path": "brokers/KrakenIBrokerAdapter.js",
+      "lines": 586,
+      "sha256": "8f7f045d5d7e6ec24088dc696601c8ee41522839878c3d3e7f6d9166262e6a52",
+      "headSha256": "8f7f045d5d7e6ec24088dc696601c8ee41522839878c3d3e7f6d9166262e6a52",
+      "dirty": false,
+      "readRanges": [
+        [
+          1,
+          586
+        ]
+      ],
+      "coverage": "full_file"
+    },
+    {
+      "path": "core/KrakenAdapterV2.js",
+      "lines": 357,
+      "sha256": "86d98ed9583d7e7feb3f696225142e68aeed327f8fc70e44b9a663333f6d396c",
+      "headSha256": "86d98ed9583d7e7feb3f696225142e68aeed327f8fc70e44b9a663333f6d396c",
+      "dirty": false,
+      "readRanges": [],
+      "coverage": "inventory_and_caller_search_only",
+      "qualification": "Candidate retained in initial inventory; not a primary active owner. No production entry caller found in scoped core/foundation/brokers/modules/runner search. Implementation not claimed fully read."
+    },
+    {
+      "path": "core/WebhookOrderAdapter.js",
+      "lines": 236,
+      "sha256": "7c15d70259bd1a502ece9fccd9dbf26bc5e4512d9ddf862399b8d4a91b7c5ec2",
+      "headSha256": "7c15d70259bd1a502ece9fccd9dbf26bc5e4512d9ddf862399b8d4a91b7c5ec2",
+      "dirty": false,
+      "readRanges": [
+        [
+          1,
+          236
+        ]
+      ],
+      "coverage": "full_file"
+    },
+    {
+      "path": "core/ContractValidator.js",
+      "lines": 374,
+      "sha256": "d18f2e5f7cfae85fbaef6e943263f3408b09cd7c408a36bbc77f05fae6462b09",
+      "headSha256": "d18f2e5f7cfae85fbaef6e943263f3408b09cd7c408a36bbc77f05fae6462b09",
+      "dirty": false,
+      "readRanges": [
+        [
+          1,
+          374
+        ]
+      ],
+      "coverage": "full_file"
+    },
+    {
+      "path": "core/dto/DecisionLedgerSchema.js",
+      "lines": 254,
+      "sha256": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+      "headSha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+      "dirty": true,
+      "readRanges": [
+        [
+          1,
+          254
+        ]
+      ],
+      "coverage": "full_file"
+    },
+    {
+      "path": "core/dto/FrozenExitPolicy.js",
+      "lines": 70,
+      "sha256": "76300ec0b959d5964fa14a49cefbf9614718a35b723e22e7062bb8fe84f359f4",
+      "headSha256": "76300ec0b959d5964fa14a49cefbf9614718a35b723e22e7062bb8fe84f359f4",
+      "dirty": false,
+      "readRanges": [
+        [
+          1,
+          70
+        ]
+      ],
+      "coverage": "full_file"
+    },
+    {
+      "path": "core/SymbolTradingContext.js",
+      "lines": 135,
+      "sha256": "b51a97564d335c1d1687f58de52abeadf80603ecc93def6f9d4792c7c73e117f",
+      "headSha256": "b51a97564d335c1d1687f58de52abeadf80603ecc93def6f9d4792c7c73e117f",
+      "dirty": false,
+      "readRanges": [
+        [
+          1,
+          135
+        ]
+      ],
+      "coverage": "full_file"
+    },
+    {
+      "path": "core/TraceSpine.js",
+      "lines": 335,
+      "sha256": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5",
+      "headSha256": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5",
+      "dirty": false,
+      "readRanges": [
+        [
+          1,
+          335
+        ]
+      ],
+      "coverage": "full_file"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "lines": 4050,
+      "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+      "headSha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+      "dirty": false,
+      "readRanges": [
+        [
+          1,
+          100
+        ],
+        [
+          661,
+          2200
+        ],
+        [
+          3408,
+          3455
+        ]
+      ],
+      "coverage": "supporting_ranges"
+    },
+    {
+      "path": "config/settings.json",
+      "lines": 3931,
+      "sha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+      "headSha256": "41d46c6d9f9f098022464c091520dfbfdac9f8312fda51178eaadd7ba565f484",
+      "dirty": true,
+      "readRanges": [
+        [
+          183,
+          419
+        ],
+        [
+          1571,
+          1700
+        ],
+        [
+          3136,
+          3195
+        ],
+        [
+          3634,
+          3648
+        ],
+        [
+          3685,
+          3700
+        ]
+      ],
+      "coverage": "supporting_ranges",
+      "semanticSectionsRead": [
+        "launchProfiles (complete object, read before this continuation)",
+        "positionSizing",
+        "entryLogic.sizing",
+        "fees",
+        "webhookOrders",
+        "pipeline",
+        "strategies.OpeningRangeBreakout",
+        "exitContracts for DonchianBreakout,PropSafeEMAPullback,EMATrendRetest,RSI2MeanReversion,TimeSeriesMomentum"
+      ]
+    },
+    {
+      "path": "config/internals.json",
+      "lines": 2939,
+      "sha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "headSha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "dirty": true,
+      "readRanges": [
+        [
+          1,
+          40
+        ]
+      ],
+      "coverage": "supporting_ranges",
+      "semanticSectionsRead": [
+        "confidenceSizing",
+        "executionPolicy.orderExecutor"
+      ]
+    },
+    {
+      "path": "scripts/test-isolated.py",
+      "lines": 114,
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "headSha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "dirty": false,
+      "readRanges": [
+        [
+          1,
+          114
+        ]
+      ],
+      "coverage": "full_file"
+    },
+    {
+      "path": "foundation/IBrokerAdapter.js",
+      "lines": 467,
+      "sha256": "6823e26424624ca856e503630c5326793e43d6b4fbdf20587aec96b65e83f617",
+      "headSha256": "6823e26424624ca856e503630c5326793e43d6b4fbdf20587aec96b65e83f617",
+      "dirty": false,
+      "readRanges": [
+        [
+          1,
+          467
+        ]
+      ],
+      "coverage": "full_file"
+    },
+    {
+      "path": "core/dto/ExitContractOwnership.js",
+      "lines": 17,
+      "sha256": "5574b18d725b7ce0c544ccc47e39d1bd33d84cd82b6e402808a137b55ba0e3aa",
+      "headSha256": "5574b18d725b7ce0c544ccc47e39d1bd33d84cd82b6e402808a137b55ba0e3aa",
+      "dirty": false,
+      "readRanges": [
+        [
+          1,
+          17
+        ]
+      ],
+      "coverage": "full_file"
+    },
+    {
+      "path": "test/helpers/require-isolation.cjs",
+      "lines": 17,
+      "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "headSha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "dirty": false,
+      "readRanges": [
+        [
+          1,
+          17
+        ]
+      ],
+      "coverage": "full_file"
+    },
+    {
+      "path": "kraken_adapter_simple.js",
+      "lines": 1480,
+      "sha256": "4078a049b53a52ec7b235dacf857b47ca92ef5bcff5d3617fb566cd25e7fc5bf",
+      "headSha256": "4078a049b53a52ec7b235dacf857b47ca92ef5bcff5d3617fb566cd25e7fc5bf",
+      "dirty": false,
+      "readRanges": [
+        [
+          1,
+          1480
+        ]
+      ],
+      "coverage": "full_file"
+    },
+    {
+      "path": "core/EvalRuleEngine.js",
+      "lines": 752,
+      "sha256": "4d6c6418914f9da34212333750e2a3955ccbd836d1c9dadf27b61f7a5b7a0413",
+      "headSha256": "4d6c6418914f9da34212333750e2a3955ccbd836d1c9dadf27b61f7a5b7a0413",
+      "dirty": false,
+      "readRanges": [
+        [
+          1,
+          752
+        ]
+      ],
+      "coverage": "full_file"
+    },
+    {
+      "path": "modules/OpeningRangeBreakout.js",
+      "lines": 581,
+      "sha256": "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042",
+      "headSha256": "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042",
+      "dirty": false,
+      "readRanges": [
+        [
+          1,
+          581
+        ]
+      ],
+      "coverage": "full_file"
+    },
+    {
+      "path": "modules/FairValueGapDetector.js",
+      "lines": 233,
+      "sha256": "c59c640bbedc6fa1d7ea1ac67c01dfa4e31f0edea957221cdca094a2fe8ee6bd",
+      "headSha256": "c59c640bbedc6fa1d7ea1ac67c01dfa4e31f0edea957221cdca094a2fe8ee6bd",
+      "dirty": false,
+      "readRanges": [
+        [
+          1,
+          233
+        ]
+      ],
+      "coverage": "full_file"
+    },
+    {
+      "path": "core/PositionTracker.js",
+      "lines": 566,
+      "sha256": "3ec7bcbee8f23e700a6a84985b6524e8ef708ecd10bf7b2a1160ac76fbf0f4ea",
+      "headSha256": "3ec7bcbee8f23e700a6a84985b6524e8ef708ecd10bf7b2a1160ac76fbf0f4ea",
+      "dirty": false,
+      "readRanges": [
+        [
+          1,
+          566
+        ]
+      ],
+      "coverage": "full_file"
+    },
+    {
+      "path": "core/SessionRouter.js",
+      "lines": 2032,
+      "sha256": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563",
+      "headSha256": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563",
+      "dirty": false,
+      "readRanges": [
+        [
+          168,
+          220
+        ],
+        [
+          294,
+          438
+        ],
+        [
+          1295,
+          1435
+        ]
+      ],
+      "coverage": "supporting_ranges"
+    },
+    {
+      "path": "core/ExitContractManager.js",
+      "lines": 1111,
+      "sha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+      "headSha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+      "dirty": true,
+      "readRanges": [
+        [
+          984,
+          1111
+        ]
+      ],
+      "coverage": "supporting_ranges"
+    },
+    {
+      "path": "core/TtpCutoffEnforcer.js",
+      "lines": 989,
+      "sha256": "8f9fbdc66d6818c50916511c89e8346c14f420f065097f2cd3362cfc13256876",
+      "headSha256": "8f9fbdc66d6818c50916511c89e8346c14f420f065097f2cd3362cfc13256876",
+      "dirty": false,
+      "readRanges": [
+        [
+          680,
+          715
+        ]
+      ],
+      "coverage": "supporting_ranges"
+    },
+    {
+      "path": "core/WebSocketManager.js",
+      "lines": 527,
+      "sha256": "318df3b733589c19862a36edd4e19189120e780e88ae8b8b8fe1a8777df7e98b",
+      "headSha256": "318df3b733589c19862a36edd4e19189120e780e88ae8b8b8fe1a8777df7e98b",
+      "dirty": false,
+      "readRanges": [
+        [
+          45,
+          90
+        ]
+      ],
+      "coverage": "supporting_ranges"
+    }
+  ],
+  "notes": [
+    "All full-file reads used bounded chunks; merged coverage records their union, not a claim that every file was emitted in one tool call.",
+    "Supporting entry interfaces into SessionRouter, ExitContractManager, runner and cutoff close paths are explicitly partial. Other workers and prior investigations were not consulted.",
+    "No real state, journals, credentials or learned banks were read. Synthetic fixture writes from isolated helpers were confined to their disposable source snapshots.",
+    "Parent documentation commits advanced HEAD; all 31 initially pinned candidate source hashes match the initial manifest.",
+    "Instrument, PIDController and KrakenAdapterV2 remained inventory-only alternatives. PositionSizer and DynamicPositionSizer were fully read but have no active entry caller; PositionTracker is constructed but its open/close methods have no active caller in the scoped search."
+  ],
+  "status": "independent_first_pass_frozen",
+  "releaseHead": "136f7617907dd9deebda53e71f2af2cc749430b4",
+  "sourceCheckedUTC": "2026-12-01T02:15:33.505260+00:00",
+  "coverageSummary": {
+    "fullFiles": 33,
+    "fullFileLines": 31523,
+    "supportingRangeFiles": 7,
+    "inventoryOnlyFiles": 3
+  },
+  "recoveredReadRanges": {
+    "core/DynamicPositionSizer.js": [
+      [
+        65,
+        146
+      ]
+    ],
+    "foundation/ConfigLoader.js": [
+      [
+        2740,
+        2935
+      ],
+      [
+        3400,
+        3475
+      ]
+    ],
+    "core/StateManager.js": [
+      [
+        301,
+        520
+      ],
+      [
+        1526,
+        2039
+      ],
+      [
+        2126,
+        4293
+      ],
+      [
+        4421,
+        4559
+      ],
+      [
+        4666,
+        5114
+      ]
+    ],
+    "core/StrategyOrchestrator.js": [
+      [
+        1,
+        39
+      ],
+      [
+        126,
+        529
+      ],
+      [
+        611,
+        2269
+      ]
+    ]
+  },
+  "headComparisonReceipt": "source-comparison.receipt.json",
+  "frozenUTC": "2026-12-01T02:15:33.505260+00:00",
+  "reportSha256": "b50ca90ecc6e71fb73ec3206676efecbd2a995dfd58be7bb6874fc99c4119c63",
+  "finalVerification": {
+    "workingTreeSourceHashesMatched": 43,
+    "headSourceHashesMatched": 43,
+    "reportLocalLinksValidated": 104,
+    "probeReceiptFixtureHashesValidated": 7,
+    "probeOutputHashesValidated": 7,
+    "sourceMutation": false,
+    "headExecuted": false,
+    "outsideComparisonRead": false
+  },
+  "probeRuns": [
+    {
+      "receipt": "entry-contract-probe-01.receipt.json",
+      "command": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/entry-contract-probe.cjs",
+        "--",
+        "node",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/entry-contract-probe.cjs"
+      ],
+      "exitStatus": 1,
+      "fixture": "fixtures/entry-contract-probe-v1.cjs",
+      "fixtureSha256": "e6467b8981aaf1e385887a271f60c443e897f70c4975d58fc9cc4d1275107934",
+      "output": "entry-contract-probe-01.log",
+      "outputSha256": "3edfbc8878959e1520d41749ee9cdc1390656a3af6b2069e0b00669ea59248a3"
+    },
+    {
+      "receipt": "entry-contract-probe-02.receipt.json",
+      "command": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/entry-contract-probe.cjs",
+        "--",
+        "node",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/entry-contract-probe.cjs"
+      ],
+      "exitStatus": 1,
+      "fixture": "fixtures/entry-contract-probe-v2.cjs",
+      "fixtureSha256": "105896b6dd7d2f34b296978626186ffacaa17454a6d4aabf688dfff5e72ed608",
+      "output": "entry-contract-probe-02.log",
+      "outputSha256": "dbf48d0f9232b541feb4176c7b92c27d9f2ec5aef8e3afef1f465993b95f94cf"
+    },
+    {
+      "receipt": "entry-contract-probe-03.receipt.json",
+      "command": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/entry-contract-probe.cjs",
+        "--",
+        "node",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/entry-contract-probe.cjs"
+      ],
+      "exitStatus": 0,
+      "fixture": "fixtures/entry-contract-probe.cjs",
+      "fixtureSha256": "5c3405eeaa781e9e8851296c10fe58c010811248e1cb21f1acc4c930caa60900",
+      "output": "entry-contract-probe-03.log",
+      "outputSha256": "63fbce6033a636a8de9e7a145b0a86628de7ef5fc7ce18045973d2761c1285b7"
+    },
+    {
+      "receipt": "signal-gate-probe-01.receipt.json",
+      "command": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/signal-gate-probe.cjs",
+        "--",
+        "node",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/signal-gate-probe.cjs"
+      ],
+      "exitStatus": 1,
+      "fixture": "fixtures/signal-gate-probe-v1.cjs",
+      "fixtureSha256": "d933c97677af50ca26358f033014ccffe0485a4eb9fb3c41cada1cf6c5ec9f60",
+      "output": "signal-gate-probe-01.log",
+      "outputSha256": "c8370851fd178ba558032155cce7879a07be12300d43c7b2c5c0c02badc8a2e8"
+    },
+    {
+      "receipt": "signal-gate-probe-02.receipt.json",
+      "command": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/signal-gate-probe.cjs",
+        "--",
+        "node",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/signal-gate-probe.cjs"
+      ],
+      "exitStatus": 0,
+      "fixture": "fixtures/signal-gate-probe-v2.cjs",
+      "fixtureSha256": "f9631487fd640c49210f61eb8cd112f123e4c2a8c0428462a538f8dbda9c420e",
+      "output": "signal-gate-probe-02.log",
+      "outputSha256": "12941b8e7961aca3dc214284289ef4736c5018217d6fd6753aa8a7529ff2dce4"
+    },
+    {
+      "receipt": "signal-gate-probe-03.receipt.json",
+      "command": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/signal-gate-probe.cjs",
+        "--",
+        "node",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/signal-gate-probe.cjs"
+      ],
+      "exitStatus": 0,
+      "fixture": "fixtures/signal-gate-probe.cjs",
+      "fixtureSha256": "f769b7d61185389e901c49ced01839ce2f0fd533a2d6fcf7ad20c04d194b3200",
+      "output": "signal-gate-probe-03.log",
+      "outputSha256": "88971b6b33a0011194187f80158f02ff91247d9cac1f0f3b51ed46728707a8fe"
+    },
+    {
+      "receipt": "venue-contract-probe-01.receipt.json",
+      "command": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/venue-contract-probe.cjs",
+        "--",
+        "node",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/venue-contract-probe.cjs"
+      ],
+      "exitStatus": 0,
+      "fixture": "fixtures/venue-contract-probe.cjs",
+      "fixtureSha256": "2f4d1820f1c62ccba36f7b9c12c4c45c964073baf194975a1b9dedea8b28e44c",
+      "output": "venue-contract-probe-01.log",
+      "outputSha256": "320ccbf4761a3e23ec3a7dd89cb630cf74d068e1529f33c88ec1cc227c80db63"
+    }
+  ],
+  "artifactHashes": [
+    {
+      "path": "ALIGNMENT-RECEIPT.md",
+      "bytes": 21975,
+      "sha256": "d74bf1cdc5ce68c1b0700cdc59461f8ab48802402e3b544749f45560a72db24c"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 55284,
+      "sha256": "b50ca90ecc6e71fb73ec3206676efecbd2a995dfd58be7bb6874fc99c4119c63"
+    },
+    {
+      "path": "entry-contract-probe-01.log",
+      "bytes": 8713,
+      "sha256": "3edfbc8878959e1520d41749ee9cdc1390656a3af6b2069e0b00669ea59248a3"
+    },
+    {
+      "path": "entry-contract-probe-01.receipt.json",
+      "bytes": 735,
+      "sha256": "c53ecd5b47b45f7c2bf9e1f194f8ccb83c62854f949ef32778024adb44ad8957"
+    },
+    {
+      "path": "entry-contract-probe-02.log",
+      "bytes": 25814,
+      "sha256": "dbf48d0f9232b541feb4176c7b92c27d9f2ec5aef8e3afef1f465993b95f94cf"
+    },
+    {
+      "path": "entry-contract-probe-02.receipt.json",
+      "bytes": 1034,
+      "sha256": "dabf84b02db927968cf976da508fac9e08dbbb7525a8dde898f7d03974aaaaec"
+    },
+    {
+      "path": "entry-contract-probe-03.log",
+      "bytes": 27363,
+      "sha256": "63fbce6033a636a8de9e7a145b0a86628de7ef5fc7ce18045973d2761c1285b7"
+    },
+    {
+      "path": "entry-contract-probe-03.receipt.json",
+      "bytes": 673,
+      "sha256": "f4b5f243db0431942a3e4ec75fe634eab5611e7018b0a8c6a754382570ca4ee1"
+    },
+    {
+      "path": "fixtures/entry-contract-probe-v1.cjs",
+      "bytes": 7601,
+      "sha256": "e6467b8981aaf1e385887a271f60c443e897f70c4975d58fc9cc4d1275107934"
+    },
+    {
+      "path": "fixtures/entry-contract-probe-v2.cjs",
+      "bytes": 7620,
+      "sha256": "105896b6dd7d2f34b296978626186ffacaa17454a6d4aabf688dfff5e72ed608"
+    },
+    {
+      "path": "fixtures/entry-contract-probe.cjs",
+      "bytes": 7509,
+      "sha256": "5c3405eeaa781e9e8851296c10fe58c010811248e1cb21f1acc4c930caa60900"
+    },
+    {
+      "path": "fixtures/signal-gate-probe-v1.cjs",
+      "bytes": 5858,
+      "sha256": "d933c97677af50ca26358f033014ccffe0485a4eb9fb3c41cada1cf6c5ec9f60"
+    },
+    {
+      "path": "fixtures/signal-gate-probe-v2.cjs",
+      "bytes": 5884,
+      "sha256": "f9631487fd640c49210f61eb8cd112f123e4c2a8c0428462a538f8dbda9c420e"
+    },
+    {
+      "path": "fixtures/signal-gate-probe.cjs",
+      "bytes": 5985,
+      "sha256": "f769b7d61185389e901c49ced01839ce2f0fd533a2d6fcf7ad20c04d194b3200"
+    },
+    {
+      "path": "fixtures/venue-contract-probe.cjs",
+      "bytes": 6320,
+      "sha256": "2f4d1820f1c62ccba36f7b9c12c4c45c964073baf194975a1b9dedea8b28e44c"
+    },
+    {
+      "path": "signal-gate-probe-01.log",
+      "bytes": 1348,
+      "sha256": "c8370851fd178ba558032155cce7879a07be12300d43c7b2c5c0c02badc8a2e8"
+    },
+    {
+      "path": "signal-gate-probe-01.receipt.json",
+      "bytes": 954,
+      "sha256": "48225b14556a450586b92574724b8fcd42ae39dee3b8326d220bf189cf05c7d8"
+    },
+    {
+      "path": "signal-gate-probe-02.log",
+      "bytes": 17235,
+      "sha256": "12941b8e7961aca3dc214284289ef4736c5018217d6fd6753aa8a7529ff2dce4"
+    },
+    {
+      "path": "signal-gate-probe-02.receipt.json",
+      "bytes": 1039,
+      "sha256": "4e063c3972b30d581c620400899ccbf85244ca04ca6edd74346e6ac804873069"
+    },
+    {
+      "path": "signal-gate-probe-03.log",
+      "bytes": 17527,
+      "sha256": "88971b6b33a0011194187f80158f02ff91247d9cac1f0f3b51ed46728707a8fe"
+    },
+    {
+      "path": "signal-gate-probe-03.receipt.json",
+      "bytes": 722,
+      "sha256": "b9af62a9b93fde53d40f587dfa96cd54467c8ff81488d4c9ba20b8732ca2700d"
+    },
+    {
+      "path": "source-comparison.receipt.json",
+      "bytes": 3753,
+      "sha256": "857062ad30482be49479e00315176bd341b56cdf5eaf7cc85bbe9927f03eb94f"
+    },
+    {
+      "path": "venue-contract-probe-01.log",
+      "bytes": 11807,
+      "sha256": "320ccbf4761a3e23ec3a7dd89cb630cf74d068e1529f33c88ec1cc227c80db63"
+    },
+    {
+      "path": "venue-contract-probe-01.receipt.json",
+      "bytes": 673,
+      "sha256": "6582b8a214d792dc2df2ee621048fcfba6f918807ab08d122e29f3fd7325d985"
+    }
+  ]
+}

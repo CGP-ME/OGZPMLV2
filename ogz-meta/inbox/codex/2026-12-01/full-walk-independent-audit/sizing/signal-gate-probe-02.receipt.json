@@ -1,0 +1,19 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/signal-gate-probe.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/signal-gate-probe.cjs"
+  ],
+  "startedUTC": "2026-12-01T01:56:53.518554+00:00",
+  "finishedUTC": "2026-12-01T01:56:54.353705+00:00",
+  "exitStatus": 0,
+  "fixtureSha256": "f9631487fd640c49210f61eb8cd112f123e4c2a8c0428462a538f8dbda9c420e",
+  "output": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/signal-gate-probe-02.log",
+  "outputSha256": "12941b8e7961aca3dc214284289ef4736c5018217d6fd6753aa8a7529ff2dce4",
+  "preservedFixture": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/signal-gate-probe-v2.cjs",
+  "qualification": "ORB and pause observations exercised intended methods; volume case stopped at adapter evidence-interface check, corrected in run 03 to reach definitive broker rejection"
+}
