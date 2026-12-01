@@ -53,6 +53,8 @@ The parent checks evidence and source drift, compares independent results with e
 
 The [first-wave comparison](FIRST-WAVE-COMPARISON.md) reconciles only the frozen Decisions, Sizing and Accounting reports with earlier confidence/outcome research. It distinguishes shared causes, independent observations, conditional routes and policy gaps, and corrects an overly broad registration-order description. Later topic reports remain independent until their own freezes.
 
+The [earlier Hermes comparison](PRIOR-HERMES-COMPARISON.md) checks the complete November 18 Stop 3 report against current source after the first independent wave froze. It identifies repairs that have landed, remaining observations and route-specific limits, so historical findings do not become duplicate repair requests. It does not certify runtime activation or a complete exit lifecycle.
+
 ## Delivery
 
 The parent owns staging, changelog entries, scoped diff review, atomic commits and pushes. Reports and supporting non-secret evidence are delivered as completed logical units. Inherited production changes, raw private records and unrelated intake are excluded. No paid provider review or RAG rebuild is authorized by this research plan.

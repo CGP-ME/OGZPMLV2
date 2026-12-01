@@ -1,3 +1,11 @@
+## 2026-12-01 — Reconcile the earlier Hermes trace with current source
+
+- Problem: the November 18 Stop 3 report contains historical observations that must be checked before being treated as current defects or duplicate repair requests. Read its complete 332 lines and preserve its source identity and original limits.
+- Change/evidence: add [PRIOR-HERMES-COMPARISON.md](ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/PRIOR-HERMES-COMPARISON.md) and index it. Confirm current source for the landed original-confidence receipt, accurate selection reasons, seven-frame MTF configuration and direct-broker confirmed-fill path. Keep remaining entry-instruction, tie-policy, risk-receipt and setup-lifecycle observations separate from optional webhook behavior and complete outcome findings.
+- Review: compare only after the first independent reports froze; check the three repair commit identities and current producer/consumer methods, including the symbol-scoped risk receipt versus the global capacity guard. A configuration or source improvement is not live activation proof. Do not generalize direct-broker handling to webhook execution or an old paper entry to a full exit lifecycle. No diagnostics were repeated merely for this comparison.
+- Limits: the later named Sol/Hermes ML/TRAI packet was not identified in the bounded inbox inventory; this is not a claim of repository-wide absence. The first-wave alignment supplement remains separately pending. No trading policy was selected and no station was closed.
+- Delivery/runtime: documentation only, with inherited source and changelog bytes preserved. No production/config/state edit, private journal read, broker/provider request, RAG rebuild, dependency update, Jest suite or PM2 operation. This non-production comparison requires no Mercury call.
+
 ## 2026-12-01 — Qualify dependency alerts against the current WebSocket path
 
 - Problem: push output reports default-branch dependency alerts, which do not establish this branch's versions, affected behavior or runtime reachability. A bounded parent investigation compared selected direct runtime packages with maintainer advisories and current application consumers.
