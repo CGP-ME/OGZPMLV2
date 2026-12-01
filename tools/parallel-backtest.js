@@ -143,6 +143,7 @@ function summarizeFailedResult(result) {
     name: result.name,
     elapsed: result.elapsed,
     exitCode: result.exitCode,
+    exitSignal: result.exitSignal || null,
     workerErrors: normalizeWorkerErrors(result.workerErrors),
     error: error || null,
     netPnl: result.netPnl ?? null,
@@ -158,7 +159,9 @@ function summarizeFailedResult(result) {
 function buildWorkerProcessErrorResult(config, env, reportTag, output, err, elapsed, workerLogDir) {
   const workerLogPath = writeWorkerOutputLog(reportTag, output, workerLogDir);
   return {
-    name: config.name,
+    ...buildWorkerResult(config.name),
+    exitCode: null,
+    exitSignal: null,
     config: config,
     workerEnv: summarizeWorkerEnv(env),
     error: err.message,
@@ -397,7 +400,7 @@ function runSingleBacktest(config, dataFile, stockMode = false, profileName = DE
     child.stdout.on('data', (data) => { output += data.toString(); });
     child.stderr.on('data', (data) => { output += data.toString(); });
 
-    child.on('close', (code) => {
+    child.on('close', (code, signal) => {
       if (settled) return;
       const elapsed = ((Date.now() - startTime) / 1000).toFixed(1);
 
@@ -410,19 +413,16 @@ function runSingleBacktest(config, dataFile, stockMode = false, profileName = DE
         }
       }
 
-      // Try parsing from console output first
-      let result = parseBacktestOutput(output, config.name);
-
-      // If console parsing failed, try reading the report JSON
-      if (result.trades == null) {
-      const reportResult = tryReadReport(PROJECT_ROOT, reportTag, RESULTS_DIR);
-        if (reportResult) {
-          result = { ...result, ...reportResult };
-        }
-      }
+      const result = buildWorkerResult(config.name);
+      const reportResult = code === 0 ? tryReadReport(PROJECT_ROOT, reportTag, RESULTS_DIR) : null;
+      if (reportResult) Object.assign(result, reportResult);
+      else result.error = code === 0
+        ? 'No completed worker report with required financial metrics'
+        : (signal ? `Worker terminated by ${signal}` : `Worker exited with code ${code}`);
 
       result.elapsed = elapsed;
       result.exitCode = code;
+      result.exitSignal = signal || null;
       result.config = config;
       result.workerEnv = summarizeWorkerEnv(env);
       result.workerErrors = normalizeWorkerErrors(result.workerErrors);
@@ -487,46 +487,28 @@ function tryReadReport(projectRoot, tag, outputRoot) {
 
     // FIX 2026-04-22: removed unlinkSync — reports retained for postmortem.
 
-    const trades = data.trades || [];
     const summary = data.summary || {};
+    if (summary.executionComplete !== true) return null;
+    const totalTrades = finiteNumber(data.metrics && data.metrics.totalTrades);
+    const reportedWinRate = finiteNumber(data.metrics && data.metrics.winRate);
+    const netPnl = finiteNumber(summary.totalPnL);
+    if (totalTrades == null || reportedWinRate == null || netPnl == null) return null;
 
-    const finalBalance = finiteNumber(summary.finalBalance);
-    const startingBalance = firstFiniteNumber(
-      summary.startingBalance,
-      summary.initialBalance,
-      data.config && data.config.initialBalance
-    );
-
-    if (trades.length === 0 && finalBalance == null) return null;
-
-    const winners = trades.filter(t => (t.netPnlDollars || t.pnl || 0) > 0);
-    const totalFees = trades.reduce((s, t) => s + (t.feesDollars || 0), 0);
-    let netPnl = firstFiniteNumber(summary.netPnlDollars, summary.totalPnL);
-    if (netPnl == null && finalBalance != null && startingBalance != null) {
-      netPnl = finalBalance - startingBalance;
-    }
-    if (netPnl == null && trades.length > 0) {
-      netPnl = trades.reduce((s, t) => s + (t.netPnlDollars || 0), 0);
-    }
-
-    // FIX 2026-04-22: expanded return shape — BacktestRunner now spreads the full
-    // BacktestRecorder.getSummary() into report.summary, so these extra fields are
-    // available and downstream leaderboard can render Trades/WR/DD/PF columns.
+    // Financial fields come from the completed runner report, never console text.
     return {
-      finalBalance,
-      startingBalance,
-      trades: trades.length > 0 ? trades.length : (summary.totalTrades || null),
-      winRate: trades.length > 0 ? (winners.length / trades.length) * 100 :
-               (summary.winRate != null ? parseFloat(summary.winRate) : null),
-      netPnl: netPnl,
-      fees: summary.totalFeesPaid != null ? summary.totalFeesPaid : totalFees,
-      maxDrawdown: summary.maxDrawdownPercent != null ? parseFloat(summary.maxDrawdownPercent) : null,
-      profitFactor: summary.profitFactor != null && summary.profitFactor !== 'N/A'
-                    ? parseFloat(summary.profitFactor) : null,
-      expectancy: summary.expectancy != null ? parseFloat(summary.expectancy) : null,
-      avgWin: summary.avgWinnerDollars != null ? summary.avgWinnerDollars : null,
-      avgLoss: summary.avgLoserDollars != null ? summary.avgLoserDollars : null,
+      finalBalance: finiteNumber(summary.finalBalance),
+      startingBalance: finiteNumber(summary.initialBalance),
+      trades: totalTrades,
+      winRate: reportedWinRate * 100,
+      netPnl,
+      fees: finiteNumber(summary.totalFeesPaid),
+      maxDrawdown: finiteNumber(summary.maxDrawdownPercent),
+      profitFactor: finiteNumber(summary.profitFactor),
+      expectancy: finiteNumber(summary.expectancy),
+      avgWin: finiteNumber(summary.avgWinnerDollars),
+      avgLoss: finiteNumber(summary.avgLoserDollars),
       workerErrors: normalizeWorkerErrors(summary.errors),
+      executionComplete: true,
       reportPath,
     };
   } catch(e) {
@@ -535,54 +517,27 @@ function tryReadReport(projectRoot, tag, outputRoot) {
 }
 
 function finiteNumber(value) {
+  if (value == null || (typeof value !== 'number' && typeof value !== 'string') || String(value).trim() === '') return null;
   const number = Number(value);
   return Number.isFinite(number) ? number : null;
 }
 
-function firstFiniteNumber(...values) {
-  for (const value of values) {
-    const number = finiteNumber(value);
-    if (number != null) return number;
-  }
-  return null;
-}
-
-function parseBacktestOutput(output, name) {
-  const result = { name };
-
-  // Parse BacktestRecorder summary block
-  const balanceMatch = output.match(/Final Balance:\s*\$?([\d,.]+)/);
-  const startingBalanceMatch = output.match(/Starting Balance:\s*\$?([\d,.]+)/);
-  const tradesMatch = output.match(/Total Trades:\s*(\d+)/);
-  const winRateMatch = output.match(/Win Rate:\s*([\d.]+)%/);
-  const pnlMatch = output.match(/Net P&L:\s*\$?([-\d,.]+)/);
-  const feesMatch = output.match(/Total Fees.*?:\s*\$?([\d,.]+)/);
-  const drawdownMatch = output.match(/Max Drawdown:\s*([\d.]+)%/);
-  const profitFactorMatch = output.match(/Profit Factor:\s*([\d.]+)/);
-  const errorMatches = Array.from(output.matchAll(/Errors:\s*(\d+)/g));
-  
-  // Also try the console dump format (when EMFILE prevents file write)
-  const consolePnlMatch = output.match(/Total P&L:\s*\$?([-\d,.]+)\s*\(([-\d,.]+)%\)/);
-  const consoleBalMatch = output.match(/Final Balance:\s*\$?([\d,.]+)/);
-
-  result.finalBalance = balanceMatch ? parseFloat(balanceMatch[1].replace(',', '')) : null;
-  result.startingBalance = startingBalanceMatch ? parseFloat(startingBalanceMatch[1].replace(',', '')) : null;
-  result.trades = tradesMatch ? parseInt(tradesMatch[1]) : null;
-  result.winRate = winRateMatch ? parseFloat(winRateMatch[1]) : null;
-  result.netPnl = pnlMatch ? parseFloat(pnlMatch[1].replace(',', '')) : 
-                  (consolePnlMatch ? parseFloat(consolePnlMatch[1].replace(',', '')) : null);
-  result.fees = feesMatch ? parseFloat(feesMatch[1].replace(',', '')) : null;
-  result.maxDrawdown = drawdownMatch ? parseFloat(drawdownMatch[1]) : null;
-  result.profitFactor = profitFactorMatch ? parseFloat(profitFactorMatch[1]) : null;
-  result.workerErrors = errorMatches.length > 0
-    ? normalizeWorkerErrors(errorMatches[errorMatches.length - 1][1])
-    : 0;
-
-  if (result.finalBalance != null && result.startingBalance != null && result.netPnl == null) {
-    result.netPnl = result.finalBalance - result.startingBalance;
-  }
-
-  return result;
+function buildWorkerResult(name) {
+  return {
+    name,
+    finalBalance: null,
+    startingBalance: null,
+    trades: null,
+    winRate: null,
+    netPnl: null,
+    fees: null,
+    maxDrawdown: null,
+    profitFactor: null,
+    expectancy: null,
+    avgWin: null,
+    avgLoss: null,
+    workerErrors: 0,
+  };
 }
 
 function describeFeePosture(profile, stockMode) {
@@ -640,7 +595,7 @@ async function runParallelSweep(configs, dataFile, stockMode = false, profileNam
       results.push(r);
       const status = r.error ? '[ERR]' : (r.netPnl > 0 ? '[WIN]' : (r.netPnl != null ? '[LOSS]' : '[MISS]'));
       const pnl = r.netPnl != null ? `$${r.netPnl.toFixed(2)}` : 'PARSE FAIL';
-      const trades = r.trades || '?';
+      const trades = r.trades ?? '?';
       const wr = r.winRate != null ? `${r.winRate.toFixed(1)}%` : '?';
       console.log(`  ${status} ${r.name.padEnd(25)} | P&L: ${pnl.padEnd(14)} | Trades: ${String(trades).padEnd(5)} | WR: ${wr.padEnd(7)} | ${r.elapsed}s`);
     });
@@ -660,7 +615,7 @@ async function runParallelSweep(configs, dataFile, stockMode = false, profileNam
 
   ranked.forEach((r, i) => {
     const pnl = `$${r.netPnl.toFixed(2)}`;
-    const trades = r.trades || '-';
+    const trades = r.trades ?? '-';
     const wr = r.winRate != null ? `${r.winRate.toFixed(1)}%` : '-';
     const dd = r.maxDrawdown != null ? `${r.maxDrawdown.toFixed(1)}%` : '-';
     const pf = r.profitFactor != null ? r.profitFactor.toFixed(2) : '-';
@@ -698,7 +653,7 @@ async function runParallelSweep(configs, dataFile, stockMode = false, profileNam
 
   if (ranked[0]) {
     console.log(`\nTop ranked result: ${ranked[0].name}`);
-    console.log(`   P&L: $${ranked[0].netPnl.toFixed(2)} | WR: ${ranked[0].winRate?.toFixed(1) || '?'}% | Trades: ${ranked[0].trades || '?'}`);
+    console.log(`   P&L: $${ranked[0].netPnl.toFixed(2)} | WR: ${ranked[0].winRate?.toFixed(1) || '?'}% | Trades: ${ranked[0].trades ?? '?'}`);
     if (ranked[0].config.overrides && Object.keys(ranked[0].config.overrides).length > 0) {
       console.log(`   Config: ${JSON.stringify(ranked[0].config.overrides)}`);
     }
@@ -885,7 +840,6 @@ module.exports = {
   parseSoloStrategies,
   applySoloStrategyToConfigs,
   filterConfigsByName,
-  parseBacktestOutput,
   describeFeePosture,
   tryReadReport,
   isCleanParsedResult,

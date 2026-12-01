@@ -1,0 +1,232 @@
+{
+  "base": "c83988b122cdb7d0d4116f8013ce58c00c0f8d33",
+  "candidate": "f015c43f0734a116ebc981a58a664a6c8e33f100",
+  "changedPaths": [
+    "test/matrix-sweep-surface.test.js",
+    "test/parallel-backtest-solo-env.test.js",
+    "tools/grid-search-confidence.js",
+    "tools/matrix-sweep.js",
+    "tools/parallel-backtest.js"
+  ],
+  "sources": [
+    {
+      "version": "base",
+      "path": "test/matrix-sweep-surface.test.js",
+      "blob": "0b060e43d97230f12df9f8f194bb493f1a7afd00",
+      "sha256": "3e49a21f3b695b069124e150e8e22fe4e1f784a951d7cf9b7e993000207e041a",
+      "lines": 656
+    },
+    {
+      "version": "base",
+      "path": "test/parallel-backtest-solo-env.test.js",
+      "blob": "32b2bff7590dd2a61c967a1c68cb0bacb06d7391",
+      "sha256": "a67de199f0f71c673decc40b920fba0b40e02f13c4e6164cedcf7cff210c846c",
+      "lines": 535
+    },
+    {
+      "version": "base",
+      "path": "tools/grid-search-confidence.js",
+      "blob": "37cecdf67a5b883181f7bd42ebcf2327e96f13c9",
+      "sha256": "e89d1c3afca9dabb5cbb2f08354aec32cbd284f7173f62c9dd5bfaf1fc9d18fd",
+      "lines": 256
+    },
+    {
+      "version": "base",
+      "path": "tools/matrix-sweep.js",
+      "blob": "0625bd7249cad703bd9c64c7f863d63bd4853d2a",
+      "sha256": "c2d2ae5114e3ea947e29f091ebbb044ae672a4d39178877b29ad7af4ac629af8",
+      "lines": 1200
+    },
+    {
+      "version": "base",
+      "path": "tools/parallel-backtest.js",
+      "blob": "dd7b727cf6ae8359e71112d7e5fb3335a7709118",
+      "sha256": "94912200344bc146569ecba69806c40a6da075adf574077e76fb804a1d2f095d",
+      "lines": 898
+    },
+    {
+      "version": "base",
+      "path": "core/BacktestRunner.js",
+      "blob": "0c36c445354ee7d1dd88427a8e5d08a7bcd67461",
+      "sha256": "2d9ee034496f7bc571f0f2f9f876c068e3207650e722e94e6d38c8564d3ec24f",
+      "lines": 742
+    },
+    {
+      "version": "base",
+      "path": "core/BacktestRecorder.js",
+      "blob": "4f2b2fe8a3522e30d9f7ecca7e2008e90ca78b17",
+      "sha256": "dfbc6d3ceb29cd6429b930a75925a922bc403d132fae13beea0ba6495de7ee9f",
+      "lines": 803
+    },
+    {
+      "version": "base",
+      "path": "tools/backtest-worker-env.js",
+      "blob": "7e20694c8fbb35d25b59b72f6773b30e88a5d99e",
+      "sha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+      "lines": 235
+    },
+    {
+      "version": "base",
+      "path": "tools/tuning-profiles.js",
+      "blob": "8dee480e5e3aa51197208291ecbc24b0ec6127de",
+      "sha256": "0dfd1d884d7e317f08bf785474769a9d7a96dbd292ce682bee909b0f0a3d813d",
+      "lines": 39
+    },
+    {
+      "version": "base",
+      "path": "tools/fee-profiles.js",
+      "blob": "c3ff91497ed4741ddc1f99fe869f2cf8f3d4f2d4",
+      "sha256": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283",
+      "lines": 50
+    },
+    {
+      "version": "base",
+      "path": "foundation/ConfigLoader.js",
+      "blob": "07be7cbb7247cecf92a0ee28e4aad15d8288930b",
+      "sha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+      "lines": 4668
+    },
+    {
+      "version": "base",
+      "path": "config/settings.json",
+      "blob": "e99e9eb31779c1bf5d34270ae7475af39cb48e39",
+      "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+      "lines": 3964
+    },
+    {
+      "version": "base",
+      "path": "config/internals.json",
+      "blob": "3b23b6faff2587f105ab7968475ab888b281e689",
+      "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "lines": 2949
+    },
+    {
+      "version": "base",
+      "path": "scripts/test-isolated.py",
+      "blob": "a8cecbf24b5ab53620ffca2c3d5cc67c2974b5f6",
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "lines": 114
+    },
+    {
+      "version": "base",
+      "path": "package.json",
+      "blob": "6cd9347a240ff18f65aec9ebeef8f1bd3a277281",
+      "sha256": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d",
+      "lines": 85
+    },
+    {
+      "version": "candidate",
+      "path": "test/matrix-sweep-surface.test.js",
+      "blob": "3f8995e6ec07f7450f27ef6cc77547ee7f126a65",
+      "sha256": "42cd010c9f90f9bc3d5fdef75a88e94651593d1ec1e48c4ccb62b9265c3fe142",
+      "lines": 615
+    },
+    {
+      "version": "candidate",
+      "path": "test/parallel-backtest-solo-env.test.js",
+      "blob": "4917b7fa10ca8a5312e1f302eedbca6bc7d27d41",
+      "sha256": "3947a7af7fc33b0283298705469081205e8d9da04980db6236f58960ba31f30e",
+      "lines": 521
+    },
+    {
+      "version": "candidate",
+      "path": "tools/grid-search-confidence.js",
+      "blob": "a949fe6f973d82cafc30a061a2d9d5dc7001da99",
+      "sha256": "82ef627be966e672db8d113937fa5dac59b648e16b9bcf600fac09c12dabc3d7",
+      "lines": 261
+    },
+    {
+      "version": "candidate",
+      "path": "tools/matrix-sweep.js",
+      "blob": "c8a1ff9c712b7203d5fb2d607b9a45e2bf7b2069",
+      "sha256": "ac2f9e2c5adf18dbc55df5c7f1f918060dd9e52edfdd58580d5757ab3e1b896d",
+      "lines": 1154
+    },
+    {
+      "version": "candidate",
+      "path": "tools/parallel-backtest.js",
+      "blob": "3cc1d01108251d55d6778a42f684ed89dbbad202",
+      "sha256": "289d3d3275affe58ff3e9b54e73a1cc6fa9e80b78ad8dd6dcdfb99950c145af4",
+      "lines": 852
+    },
+    {
+      "version": "candidate",
+      "path": "core/BacktestRunner.js",
+      "blob": "0c36c445354ee7d1dd88427a8e5d08a7bcd67461",
+      "sha256": "2d9ee034496f7bc571f0f2f9f876c068e3207650e722e94e6d38c8564d3ec24f",
+      "lines": 742
+    },
+    {
+      "version": "candidate",
+      "path": "core/BacktestRecorder.js",
+      "blob": "4f2b2fe8a3522e30d9f7ecca7e2008e90ca78b17",
+      "sha256": "dfbc6d3ceb29cd6429b930a75925a922bc403d132fae13beea0ba6495de7ee9f",
+      "lines": 803
+    },
+    {
+      "version": "candidate",
+      "path": "tools/backtest-worker-env.js",
+      "blob": "7e20694c8fbb35d25b59b72f6773b30e88a5d99e",
+      "sha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+      "lines": 235
+    },
+    {
+      "version": "candidate",
+      "path": "tools/tuning-profiles.js",
+      "blob": "8dee480e5e3aa51197208291ecbc24b0ec6127de",
+      "sha256": "0dfd1d884d7e317f08bf785474769a9d7a96dbd292ce682bee909b0f0a3d813d",
+      "lines": 39
+    },
+    {
+      "version": "candidate",
+      "path": "tools/fee-profiles.js",
+      "blob": "c3ff91497ed4741ddc1f99fe869f2cf8f3d4f2d4",
+      "sha256": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283",
+      "lines": 50
+    },
+    {
+      "version": "candidate",
+      "path": "foundation/ConfigLoader.js",
+      "blob": "07be7cbb7247cecf92a0ee28e4aad15d8288930b",
+      "sha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+      "lines": 4668
+    },
+    {
+      "version": "candidate",
+      "path": "config/settings.json",
+      "blob": "e99e9eb31779c1bf5d34270ae7475af39cb48e39",
+      "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+      "lines": 3964
+    },
+    {
+      "version": "candidate",
+      "path": "config/internals.json",
+      "blob": "3b23b6faff2587f105ab7968475ab888b281e689",
+      "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "lines": 2949
+    },
+    {
+      "version": "candidate",
+      "path": "scripts/test-isolated.py",
+      "blob": "a8cecbf24b5ab53620ffca2c3d5cc67c2974b5f6",
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "lines": 114
+    },
+    {
+      "version": "candidate",
+      "path": "package.json",
+      "blob": "6cd9347a240ff18f65aec9ebeef8f1bd3a277281",
+      "sha256": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d",
+      "lines": 85
+    }
+  ],
+  "baseObjectType": "tree",
+  "baseTree": "c83988b122cdb7d0d4116f8013ce58c00c0f8d33",
+  "candidateObjectType": "tree",
+  "candidateTree": "f015c43f0734a116ebc981a58a664a6c8e33f100",
+  "runtimeRestorationManifest": "artifacts/output/restored.json",
+  "embeddedRestorationSources": "fixtures/pinned-source.json",
+  "baselineFixtureRestoration": "isolation-02.stdout",
+  "hostStartHead": "60a3467de07f4b4110dd7595ba37a0ac0adb78f6",
+  "hostEndHead": "f505b4e1449d814639dd5ee04f4c91f5950db11a"
+}

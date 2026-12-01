@@ -1,0 +1,426 @@
+{
+  "checks": [
+    {
+      "name": "restored:config/internals.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "restored:config/settings.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "restored:core/BacktestRecorder.js",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "restored:core/BacktestRunner.js",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "restored:core/ExitContractManager.js",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "restored:core/OrderExecutor.js",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "restored:core/OutputPaths.js",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "restored:core/StateManager.js",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "restored:core/StrategyOrchestrator.js",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "restored:core/TradingLoop.js",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "restored:core/dto/DecisionLedgerSchema.js",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "restored:foundation/ConfigLoader.js",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "restored:modules/DonchianBreakout.js",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "restored:modules/EMATrendRetest.js",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "restored:modules/PropSafeEMAPullback.js",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "restored:modules/RSI2MeanReversion.js",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "restored:modules/TimeSeriesMomentum.js",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "restored:ogzprime-ssl-server.js",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "restored:package.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "restored:run-empire-v2.js",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "restored:scripts/test-isolated.py",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "restored:test/helpers/canonical-test-env.js",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "restored:test/helpers/require-isolation.cjs",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "restored:test/matrix-sweep-surface.test.js",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "restored:test/mercury-astra-challenger.test.js",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "restored:test/parallel-backtest-solo-env.test.js",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "restored:test/session-router-fail-safe.test.js",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "restored:test/trade-replay-capture-contract.test.js",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "restored:tools/backtest-worker-env.js",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "restored:tools/grid-search-confidence.js",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "restored:tools/matrix-sweep.js",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "restored:tools/parallel-backtest.js",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "restored:trai_brain/mercury-bridge/react-loop.js",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "process:native-partial",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "process:native-zero",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "process:native-breakeven",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "process:readers",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "native:partial",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "native:zero",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "native:breakeven",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "native:breakeven-exact",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "native:partial-fees",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "worker:matrix-sweep.js:partial",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "worker:matrix-sweep.js:zero",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "worker:matrix-sweep.js:breakeven",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "worker:matrix-sweep.js:missing",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "worker:matrix-sweep.js:incomplete",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "worker:matrix-sweep.js:missing-pnl",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "worker:matrix-sweep.js:nonzero",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "worker:matrix-sweep.js:signal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "worker:matrix-sweep.js:spawn-error",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "worker:parallel-backtest.js:partial",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "worker:parallel-backtest.js:zero",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "worker:parallel-backtest.js:breakeven",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "worker:parallel-backtest.js:missing",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "worker:parallel-backtest.js:incomplete",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "worker:parallel-backtest.js:missing-pnl",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "worker:parallel-backtest.js:nonzero",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "worker:parallel-backtest.js:signal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "worker:parallel-backtest.js:spawn-error",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "worker:grid-search-confidence.js:partial",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "worker:grid-search-confidence.js:zero",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "worker:grid-search-confidence.js:breakeven",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "worker:grid-search-confidence.js:missing",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "worker:grid-search-confidence.js:incomplete",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "worker:grid-search-confidence.js:missing-pnl",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "worker:grid-search-confidence.js:nonzero",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "worker:grid-search-confidence.js:signal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "worker:grid-search-confidence.js:spawn-error",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "direct:matrix-sweep.js:incomplete",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "direct:matrix-sweep.js:missing-pnl",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "direct:matrix-sweep.js:malformed",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "direct:matrix-sweep.js:missing",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "direct:parallel-backtest.js:incomplete",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "direct:parallel-backtest.js:missing-pnl",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "direct:parallel-backtest.js:malformed",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "direct:parallel-backtest.js:missing",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "aggregate:matrix",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "aggregate:parallel",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "aggregate:grid",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fixture-failure-present-in-base:Cannot find module '../core/BacktestConfigOverrides'",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "fixture-failure-present-in-base:Worker environment has no BACKTEST_RUN_DESCRIPTOR_PATH",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "inherited-zero-label-observed",
+      "ok": true,
+      "detail": null
+    }
+  ],
+  "passed": 83,
+  "failed": 0,
+  "notes": [
+    "Base grid worker rankable fields in raw READER-RECEIPTS use the candidate predicate for instrumentation; no baseline ranking conclusion relies on those fields. Actual candidate aggregate main was executed separately.",
+    "Focused existing Jest: 11 passed, one selected parallel fixture failed, matrix suite failed before loading tests, 24 skipped. Both failure causes were independently reproduced with base source/fixtures.",
+    "Three full native producer runs use synthetic config; break-even case explicitly sets the isolated zero-fee profile slippage to zero. Worker callback probes substitute process completion events; they do not represent full natural campaign launch."
+  ]
+}

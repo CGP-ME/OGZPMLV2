@@ -15,7 +15,6 @@ const {
   buildWorkerBaseEnv,
   applySoloStrategyToConfigs,
   filterConfigsByName,
-  parseBacktestOutput,
   describeFeePosture,
   tryReadReport,
   isCleanParsedResult,
@@ -333,99 +332,86 @@ describe('parallel-backtest solo strategy env wiring', () => {
     }
   });
 
-  test('report fallback preserves worker errors, report path, and zero stock fees', () => {
+  test('completed report preserves producer counts, win rate, report path, and zero fees', () => {
     withProjectRoot((projectRoot) => {
-      writeWorkerReport(projectRoot, 'parallel-abc', {
-        summary: {
-          finalBalance: 10005,
-          totalFeesPaid: 0,
-          errors: 2,
-          maxDrawdownPercent: '0.10',
-          profitFactor: '1.20',
-          expectancy: '0.50',
-        },
+      writeWorkerReport(projectRoot, 'parallel-complete', {
+        summary: { executionComplete: true, initialBalance: 5000, finalBalance: 5005,
+          totalPnL: 5, totalFeesPaid: 0, errors: 0, profitFactor: 'N/A' },
+        metrics: { totalTrades: 2, winningTrades: 1, losingTrades: 0, winRate: 0.5 },
         trades: [
-          { netPnlDollars: 5, feesDollars: 0 },
+          { strategyName: 'RSI', netPnlDollars: 5, feesDollars: 0 },
+          { strategyName: 'RSI', netPnlDollars: 0, feesDollars: 0 },
         ],
       });
-
-      const result = tryReadReport(projectRoot, 'parallel-abc');
-
+      const result = tryReadReport(projectRoot, 'parallel-complete');
       expect(result.netPnl).toBe(5);
       expect(result.fees).toBe(0);
-      expect(result.workerErrors).toBe(2);
-      expect(result.reportPath).toMatch(/backtest-report-123-parallel-abc\.json$/);
-      expect(isCleanParsedResult({ ...result, exitCode: 0 })).toBe(false);
+      expect(result.trades).toBe(2);
+      expect(result.winRate).toBe(50);
+      expect(result.profitFactor).toBeNull();
+      expect(result.reportPath).toMatch(/backtest-report-123-parallel-complete\.json$/);
+      expect(isCleanParsedResult({ ...result, exitCode: 0 })).toBe(true);
     });
   });
 
-  test('report fallback derives pnl from explicit non-10k starting balance', () => {
+  test('completed report retains explicit non-10k capital and producer net pnl', () => {
     withProjectRoot((projectRoot) => {
       writeWorkerReport(projectRoot, 'parallel-5k', {
-        summary: {
-          finalBalance: 4979.57,
-          startingBalance: 5000,
-          totalTrades: 6,
-          winRate: '0.0',
-          errors: 0,
-        },
-        trades: [],
+        summary: { executionComplete: true, initialBalance: 5000, finalBalance: 4979.57,
+          totalPnL: -20.43, totalFeesPaid: 0, errors: 0 },
+        metrics: { totalTrades: 1, winningTrades: 0, losingTrades: 1, winRate: 0 },
+        trades: [{ strategyName: 'RSI', netPnlDollars: -20.43, feesDollars: 0 }],
       });
-
       const result = tryReadReport(projectRoot, 'parallel-5k');
-
-      expect(result.finalBalance).toBe(4979.57);
       expect(result.startingBalance).toBe(5000);
-      expect(result.netPnl).toBeCloseTo(-20.43, 10);
+      expect(result.finalBalance).toBe(4979.57);
+      expect(result.netPnl).toBe(-20.43);
+      expect(result.winRate).toBe(0);
     });
   });
 
-  test('report fallback does not invent pnl when starting balance is missing', () => {
+  test('completed report preserves zero trades and leaves absent optional metrics unavailable', () => {
     withProjectRoot((projectRoot) => {
-      writeWorkerReport(projectRoot, 'parallel-no-start', {
-        summary: {
-          finalBalance: 4979.57,
-          totalTrades: 6,
-          winRate: '0.0',
-          errors: 0,
-        },
+      writeWorkerReport(projectRoot, 'parallel-zero', {
+        summary: { executionComplete: true, totalTrades: 0, message: 'No trades recorded',
+          initialBalance: 5000, finalBalance: 5000, totalPnL: 0, errors: 0 },
+        metrics: { totalTrades: 0, winningTrades: 0, losingTrades: 0, winRate: 0 },
         trades: [],
       });
-
-      const result = tryReadReport(projectRoot, 'parallel-no-start');
-
-      expect(result.finalBalance).toBe(4979.57);
-      expect(result.startingBalance).toBeNull();
-      expect(result.netPnl).toBeNull();
-      expect(isCleanParsedResult({ ...result, exitCode: 0 })).toBe(false);
+      const result = tryReadReport(projectRoot, 'parallel-zero');
+      expect(result.startingBalance).toBe(5000);
+      expect(result.finalBalance).toBe(5000);
+      expect(result.netPnl).toBe(0);
+      expect(result.trades).toBe(0);
+      expect(result.winRate).toBe(0);
+      expect(result.fees).toBeNull();
+      expect(result.expectancy).toBeNull();
+      expect(isCleanParsedResult({ ...result, exitCode: 0 })).toBe(true);
     });
   });
 
-  test('stdout parser uses the final worker error count', () => {
-    const parsed = parseBacktestOutput([
-      'Progress: 5000/10000 candles | Errors: 0',
-      'Final Balance: $10010.00',
-      'Total Trades: 4',
-      'Win Rate: 50.0%',
-      'Net P&L: $10.00',
-      'Errors: 3',
-    ].join('\n'), 'atr-off');
-
-    expect(parsed.workerErrors).toBe(3);
-    expect(isCleanParsedResult({ ...parsed, exitCode: 0 })).toBe(false);
+  test('report reader rejects incomplete execution even when financial fields exist', () => {
+    withProjectRoot((projectRoot) => {
+      writeWorkerReport(projectRoot, 'parallel-incomplete', {
+        summary: { executionComplete: false, initialBalance: 5000, finalBalance: 5010,
+          totalPnL: 10, errors: 3 },
+        metrics: { totalTrades: 1, winningTrades: 1, losingTrades: 0, winRate: 1 },
+        trades: [{ netPnlDollars: 10 }],
+      });
+      expect(tryReadReport(projectRoot, 'parallel-incomplete')).toBeNull();
+    });
   });
 
-  test('stdout parser derives pnl from explicit non-10k starting balance', () => {
-    const parsed = parseBacktestOutput([
-      'Starting Balance: $5000.00',
-      'Final Balance: $4979.57',
-      'Total Trades: 6',
-      'Win Rate: 0.0%',
-      'Errors: 0',
-    ].join('\n'), 'ttp-5k');
-
-    expect(parsed.startingBalance).toBe(5000);
-    expect(parsed.netPnl).toBeCloseTo(-20.43, 10);
+  test('report reader does not convert missing dollar pnl into zero or reconstruct it', () => {
+    withProjectRoot((projectRoot) => {
+      writeWorkerReport(projectRoot, 'parallel-missing-pnl', {
+        summary: { executionComplete: true, initialBalance: 5000, finalBalance: 5010,
+          totalPnL: null, errors: 0 },
+        metrics: { totalTrades: 1, winningTrades: 1, losingTrades: 0, winRate: 1 },
+        trades: [{ netPnlDollars: 10 }],
+      });
+      expect(tryReadReport(projectRoot, 'parallel-missing-pnl')).toBeNull();
+    });
   });
 
   test('nonzero worker exit remains an explicit failed result even with parsed pnl', () => {

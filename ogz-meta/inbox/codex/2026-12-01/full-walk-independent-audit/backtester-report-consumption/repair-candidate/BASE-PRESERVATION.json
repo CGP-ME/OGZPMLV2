@@ -1,0 +1,55 @@
+{
+  "baseTree": "c83988b122cdb7d0d4116f8013ce58c00c0f8d33",
+  "candidateTree": "f015c43f0734a116ebc981a58a664a6c8e33f100",
+  "parentDelivery": "60a3467de07f4b4110dd7595ba37a0ac0adb78f6",
+  "checks": [
+    {
+      "path": "core/RuntimeAuditSink.js",
+      "scope": "complete file",
+      "baseSha256": "7ea463b9c37952e07fb57290eccb44c202c034a7003a784fd26f3d77faa587df",
+      "candidateSha256": "7ea463b9c37952e07fb57290eccb44c202c034a7003a784fd26f3d77faa587df",
+      "identical": true
+    },
+    {
+      "path": "run-empire-v2.js",
+      "scope": "complete file",
+      "baseSha256": "d8b46386f3963305367b032e5eeb24c60e2fb4c3fb8bdc7c04b96e2e3948c437",
+      "candidateSha256": "d8b46386f3963305367b032e5eeb24c60e2fb4c3fb8bdc7c04b96e2e3948c437",
+      "identical": true
+    },
+    {
+      "path": "tools/single-backtest.js",
+      "scope": "complete file",
+      "baseSha256": "70330b0565221ac268e2072f02ccf9f0f1753cffc40f5a5aed5dda2a28e5c494",
+      "candidateSha256": "70330b0565221ac268e2072f02ccf9f0f1753cffc40f5a5aed5dda2a28e5c494",
+      "identical": true
+    },
+    {
+      "path": "tools/grid-search-confidence.js",
+      "scope": "worker descriptor/state ownership construction",
+      "fromMarker": "function buildGridSearchEnv(",
+      "untilExclusiveMarker": "\nfunction runBacktest(",
+      "baseSha256": "e6d28fa54f4cf7f59d45fcb6387509b053eb249b6ca8b4d3ba88c7eb4b142b1b",
+      "candidateSha256": "e6d28fa54f4cf7f59d45fcb6387509b053eb249b6ca8b4d3ba88c7eb4b142b1b",
+      "identical": true
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "scope": "worker descriptor/state ownership construction",
+      "fromMarker": "function runWorker(",
+      "untilExclusiveMarker": "    var output = '';",
+      "baseSha256": "e30d7121057559d007db017c59f55ccaa9a22b70b4100a7da00908094aa198bd",
+      "candidateSha256": "e30d7121057559d007db017c59f55ccaa9a22b70b4100a7da00908094aa198bd",
+      "identical": true
+    },
+    {
+      "path": "tools/parallel-backtest.js",
+      "scope": "worker descriptor/state ownership construction",
+      "fromMarker": "function runSingleBacktest(",
+      "untilExclusiveMarker": "    let output = '';",
+      "baseSha256": "589de115fa9c5f3da3a13c553814d8522bba8ab5a99741803a8ab28478048c0d",
+      "candidateSha256": "589de115fa9c5f3da3a13c553814d8522bba8ab5a99741803a8ab28478048c0d",
+      "identical": true
+    }
+  ]
+}

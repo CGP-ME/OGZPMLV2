@@ -1,0 +1,98 @@
+[
+  {
+    "command": [
+      "git",
+      "diff",
+      "--name-status",
+      "c83988b122cdb7d0d4116f8013ce58c00c0f8d33",
+      "f015c43f0734a116ebc981a58a664a6c8e33f100"
+    ],
+    "exitCode": 0,
+    "stdout": "M\ttest/matrix-sweep-surface.test.js\nM\ttest/parallel-backtest-solo-env.test.js\nM\ttools/grid-search-confidence.js\nM\ttools/matrix-sweep.js\nM\ttools/parallel-backtest.js\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "git",
+      "diff",
+      "--check",
+      "c83988b122cdb7d0d4116f8013ce58c00c0f8d33",
+      "f015c43f0734a116ebc981a58a664a6c8e33f100"
+    ],
+    "exitCode": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "git",
+      "diff",
+      "--name-status",
+      "c83988b122cdb7d0d4116f8013ce58c00c0f8d33",
+      "60a3467de07f4b4110dd7595ba37a0ac0adb78f6"
+    ],
+    "exitCode": 0,
+    "stdout": "M\tCHANGELOG.md\nM\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/README.md\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/DELIVERY-MANIFEST.json\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/DELIVERY-SOURCE-PRESERVATION.json\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/FINAL-VERIFICATION.json\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/SOURCE.json\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/audit-routing-correction/FREEZE.json\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/audit-routing-correction/RECEIPT.md\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/audit-routing-correction/SOURCE.json\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/audit-routing-correction/VERIFICATION.json\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/audit-routing-correction/VERIFIER-ATTEMPTS.json\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/audit-routing-independent-review/BEHAVIOR-RECEIPT.json\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/audit-routing-independent-review/CALLER-TRACE.json\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/audit-routing-independent-review/RECONCILIATION-ATTEMPTS.json\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/audit-routing-independent-review/REVIEW-FREEZE.json\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/audit-routing-independent-review/REVIEW.md\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/audit-routing-independent-review/SOURCE-MANIFEST.json\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/current-integration/FREEZE.json\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/current-integration/RECEIPT.md\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/current-integration/SOURCE.json\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/current-integration/VERIFICATION.json\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/independent-review/BEHAVIOR-RECEIPT.json\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/independent-review/PROBE-ATTEMPTS.json\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/independent-review/REVIEW-FREEZE.json\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/independent-review/REVIEW.md\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/independent-review/SOURCE-MANIFEST.json\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "git",
+      "grep",
+      "-n",
+      "-E",
+      "parseOutput|parseBacktestOutput",
+      "f015c43f0734a116ebc981a58a664a6c8e33f100",
+      "--",
+      "*.js",
+      "*.cjs",
+      "*.mjs",
+      ":(exclude)ogz-meta/**",
+      ":(exclude).pipeline-backup/**"
+    ],
+    "exitCode": 0,
+    "stdout": "f015c43f0734a116ebc981a58a664a6c8e33f100:tools/regression-test.js:43:function parseBacktestOutput(output) {\nf015c43f0734a116ebc981a58a664a6c8e33f100:tools/regression-test.js:139:    return { output, parsed: parseBacktestOutput(output) };\nf015c43f0734a116ebc981a58a664a6c8e33f100:tools/regression-test.js:142:      return { output: err.stdout, parsed: parseBacktestOutput(err.stdout) };\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "git",
+      "grep",
+      "-n",
+      "-E",
+      "require\\(['\\\"].*(matrix-sweep|parallel-backtest)",
+      "c83988b122cdb7d0d4116f8013ce58c00c0f8d33",
+      "--",
+      "*.js",
+      "*.cjs",
+      "*.mjs",
+      ":(exclude)ogz-meta/**",
+      ":(exclude).pipeline-backup/**"
+    ],
+    "exitCode": 0,
+    "stdout": "c83988b122cdb7d0d4116f8013ce58c00c0f8d33:test/matrix-sweep-surface.test.js:24:} = require('../tools/matrix-sweep');\nc83988b122cdb7d0d4116f8013ce58c00c0f8d33:test/parallel-backtest-solo-env.test.js:25:} = require('../tools/parallel-backtest');\nc83988b122cdb7d0d4116f8013ce58c00c0f8d33:tools/strategy-lab.js:7:} = require('./matrix-sweep');\nc83988b122cdb7d0d4116f8013ce58c00c0f8d33:tools/weekend-campaign-gauntlet.js:18:} = require('./matrix-sweep');\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "git",
+      "cat-file",
+      "-e",
+      "c83988b122cdb7d0d4116f8013ce58c00c0f8d33:core/BacktestConfigOverrides.js"
+    ],
+    "exitCode": 128,
+    "stdout": "",
+    "stderr": "fatal: path 'core/BacktestConfigOverrides.js' does not exist in 'c83988b122cdb7d0d4116f8013ce58c00c0f8d33'\n"
+  },
+  {
+    "command": [
+      "git",
+      "cat-file",
+      "-e",
+      "f015c43f0734a116ebc981a58a664a6c8e33f100:core/BacktestConfigOverrides.js"
+    ],
+    "exitCode": 128,
+    "stdout": "",
+    "stderr": "fatal: path 'core/BacktestConfigOverrides.js' does not exist in 'f015c43f0734a116ebc981a58a664a6c8e33f100'\n"
+  }
+]

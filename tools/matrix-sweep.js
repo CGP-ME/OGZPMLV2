@@ -163,6 +163,7 @@ function summarizeFailedResult(result) {
     strategy: result.strategy,
     elapsed: result.elapsed,
     exitCode: result.exitCode,
+    exitSignal: result.exitSignal || null,
     workerErrors: normalizeWorkerErrors(result.workerErrors),
     error: error || null,
     netPnl: result.netPnl != null ? result.netPnl : null,
@@ -178,12 +179,9 @@ function summarizeFailedResult(result) {
 function buildWorkerProcessErrorResult(config, env, reportTag, output, err, elapsed, workerLogDir) {
   var workerLogPath = writeWorkerOutputLog(reportTag, output, workerLogDir);
   return {
-    name: config.name,
-    strategy: config.strategy,
-    timeframe: config.timeframe || null,
-    lockedSL: config.lockedSL,
-    tiers: config.tiers,
-    conf: config.conf,
+    ...buildWorkerResult(config),
+    exitCode: null,
+    exitSignal: null,
     config: config,
     workerEnv: summarizeWorkerEnv(env),
     error: err.message,
@@ -576,19 +574,19 @@ function runWorker(config, dataFile, stockMode, profileName, feeProfileName, res
       resolve(result);
     }
 
-    child.on('close', function(code) {
+    child.on('close', function(code, signal) {
       if (settled) return;
       var elapsed = ((Date.now() - startTime) / 1000).toFixed(1);
-      var result = parseOutput(output, config);
-
-      // Try reading report JSON as fallback
-      if (result.trades == null) {
-        var reportResult = tryReadReport(PROJECT_ROOT, uid, resultsDir);
-        if (reportResult) Object.assign(result, reportResult);
-      }
+      var result = buildWorkerResult(config);
+      var reportResult = code === 0 ? tryReadReport(PROJECT_ROOT, uid, resultsDir) : null;
+      if (reportResult) Object.assign(result, reportResult);
+      else result.error = code === 0
+        ? 'No completed worker report with required financial metrics'
+        : (signal ? 'Worker terminated by ' + signal : 'Worker exited with code ' + code);
 
       result.elapsed = elapsed;
       result.exitCode = code;
+      result.exitSignal = signal || null;
       result.config = config;
       result.workerEnv = summarizeWorkerEnv(env);
       result.workerErrors = normalizeWorkerErrors(result.workerErrors);
@@ -615,60 +613,31 @@ function runWorker(config, dataFile, stockMode, profileName, feeProfileName, res
   });
 }
 
-function parseOutput(output, config) {
-  var r = {
+function buildWorkerResult(config) {
+  return {
     name: config.name,
     strategy: config.strategy,
     timeframe: config.timeframe || null,
     lockedSL: config.lockedSL,
     tiers: config.tiers,
     conf: config.conf,
+    finalBalance: null,
+    startingBalance: null,
+    trades: null,
+    winRate: null,
+    netPnl: null,
+    fees: null,
+    maxDrawdown: null,
+    profitFactor: null,
+    expectancy: null,
+    avgWin: null,
+    avgLoss: null,
+    workerErrors: 0,
   };
-
-  // FIX 2026-04-21: regex patterns aligned with BacktestRecorder.printSummary actual format
-  //   - "Net P&L:" prints with "+$" prefix on positive values → allow optional +
-  //   - "Avg Winner:" / "Avg Loser:" (not "Win" / "Loss") → match Winner/Loser
-  //   - "Expectancy:" is now emitted by BacktestRecorder (was missing entirely before)
-  var bal = output.match(/Final Balance:\s*\$?([\d,.]+)/);
-  var startingBal = output.match(/Starting Balance:\s*\$?([\d,.]+)/);
-  var trades = output.match(/Total Trades:\s*(\d+)/);
-  var wr = output.match(/Win Rate:\s*([\d.]+)%/);
-  var pnl = output.match(/Net P&L:\s*\+?\$?([-\d,.]+)/);
-  var fees = output.match(/Total Fees.*?:\s*\$?([\d,.]+)/);
-  var dd = output.match(/Max Drawdown:\s*([\d.]+)%/);
-  var pf = output.match(/Profit Factor:\s*([\d.]+)/);
-  var exp = output.match(/Expectancy:\s*\+?\$?([-\d,.]+)/);
-  var avgWin = output.match(/Avg Winner:\s*\+?\$?([-\d,.]+)/);
-  var avgLoss = output.match(/Avg Loser:\s*\$?([-\d,.]+)/);
-  var errorMatches = Array.from(output.matchAll(/Errors:\s*(\d+)/g));
-
-  r.finalBalance = bal ? parseFloat(bal[1].replace(',', '')) : null;
-  r.startingBalance = startingBal ? parseFloat(startingBal[1].replace(',', '')) : null;
-  r.trades = trades ? parseInt(trades[1]) : null;
-  r.winRate = wr ? parseFloat(wr[1]) : null;
-  r.netPnl = pnl ? parseFloat(pnl[1].replace(',', '')) : null;
-  r.fees = fees ? parseFloat(fees[1].replace(',', '')) : null;
-  r.maxDrawdown = dd ? parseFloat(dd[1]) : null;
-  r.profitFactor = pf ? parseFloat(pf[1]) : null;
-  r.expectancy = exp ? parseFloat(exp[1].replace(',', '')) : null;
-  r.avgWin = avgWin ? parseFloat(avgWin[1].replace(',', '')) : null;
-  r.avgLoss = avgLoss ? parseFloat(avgLoss[1].replace(',', '')) : null;
-  r.workerErrors = errorMatches.length > 0
-    ? normalizeWorkerErrors(errorMatches[errorMatches.length - 1][1])
-    : 0;
-
-  if (
-    Number.isFinite(r.finalBalance) &&
-    Number.isFinite(r.startingBalance) &&
-    r.netPnl == null
-  ) {
-    r.netPnl = r.finalBalance - r.startingBalance;
-  }
-
-  return r;
 }
 
 function finiteNumber(value) {
+  if (value == null || (typeof value !== 'number' && typeof value !== 'string') || String(value).trim() === '') return null;
   var number = Number(value);
   return Number.isFinite(number) ? number : null;
 }
@@ -713,24 +682,13 @@ function tryReadReport(projectRoot, tag, outputRoot) {
     // Race fix (2026-04-22, commit 747909d): workers route to backtest-results/worker-reports/
     // via BACKTEST_REPORT_TAG uid, and tryReadReport filters by tag (scanDir logic above).
 
-    var tradeList = data.trades || [];
     var summary = data.summary || {};
-    var finalBalance = finiteNumber(summary.finalBalance);
-    var startingBalance = finiteNumber(summary.startingBalance);
-    if (startingBalance == null) startingBalance = finiteNumber(summary.initialBalance);
-    if (startingBalance == null && data.config) startingBalance = finiteNumber(data.config.initialBalance);
-    if (tradeList.length === 0 && finalBalance == null) return null;
-
-    var winners = tradeList.filter(function(t) { return (t.netPnlDollars || t.pnl || 0) > 0; });
-    var totalFees = tradeList.reduce(function(s, t) { return s + (t.feesDollars || 0); }, 0);
-    var netPnl = finiteNumber(summary.netPnlDollars);
-    if (netPnl == null) netPnl = finiteNumber(summary.totalPnL);
-    if (netPnl == null && finalBalance != null && startingBalance != null) {
-      netPnl = finalBalance - startingBalance;
-    }
-    if (netPnl == null) {
-      netPnl = tradeList.reduce(function(s, t) { return s + (t.netPnlDollars || 0); }, 0);
-    }
+    if (summary.executionComplete !== true) return null;
+    var totalTrades = finiteNumber(data.metrics && data.metrics.totalTrades);
+    var reportedWinRate = finiteNumber(data.metrics && data.metrics.winRate);
+    var netPnl = finiteNumber(summary.totalPnL);
+    if (totalTrades == null || reportedWinRate == null || netPnl == null) return null;
+    var tradeList = data.trades || [];
 
     // CC-A Change 3 (Option B): aggregate pattern dimensions per (strategy,
     // dayOfWeek, session, holdBucket, confidenceTier, exitType) instead of
@@ -765,24 +723,21 @@ function tryReadReport(projectRoot, tag, outputRoot) {
       dimensionAgg[key].totalPnl += pnl;
     });
 
-    // FIX 2026-04-21: expanded return shape — BacktestRunner.js now merges BacktestRecorder.getSummary()
-    // into report.summary, so these fields are available on JSON read (fallback path still returns null
-    // for absent values). Matches parseOutput() return shape for downstream consumers.
+    // Financial fields come from the completed runner report, never console text.
     return {
-      finalBalance: finalBalance,
-      startingBalance: startingBalance,
-      trades: tradeList.length || (summary.totalTrades || null),
-      winRate: tradeList.length > 0 ? (winners.length / tradeList.length) * 100 :
-               (summary.winRate != null ? parseFloat(summary.winRate) : null),
+      finalBalance: finiteNumber(summary.finalBalance),
+      startingBalance: finiteNumber(summary.initialBalance),
+      trades: totalTrades,
+      winRate: reportedWinRate * 100,
       netPnl: netPnl,
-      fees: summary.totalFeesPaid != null ? summary.totalFeesPaid : totalFees,
-      maxDrawdown: summary.maxDrawdownPercent != null ? parseFloat(summary.maxDrawdownPercent) : null,
-      profitFactor: summary.profitFactor != null && summary.profitFactor !== 'N/A'
-                    ? parseFloat(summary.profitFactor) : null,
-      expectancy: summary.expectancy != null ? parseFloat(summary.expectancy) : null,
-      avgWin: summary.avgWinnerDollars != null ? summary.avgWinnerDollars : null,
-      avgLoss: summary.avgLoserDollars != null ? summary.avgLoserDollars : null,
+      fees: finiteNumber(summary.totalFeesPaid),
+      maxDrawdown: finiteNumber(summary.maxDrawdownPercent),
+      profitFactor: finiteNumber(summary.profitFactor),
+      expectancy: finiteNumber(summary.expectancy),
+      avgWin: finiteNumber(summary.avgWinnerDollars),
+      avgLoss: finiteNumber(summary.avgLoserDollars),
       workerErrors: normalizeWorkerErrors(summary.errors),
+      executionComplete: true,
       reportPath: reportPath,
       // CC-A Change 3: aggregated pattern dimensions for harvester
       dimensionAgg: Object.values(dimensionAgg),
@@ -880,7 +835,7 @@ async function runMatrix(configs, dataFile, stockMode, soloStrategy, phase, prof
     console.log('\n  +-- ' + strat + ' (' + stratResults.length + ' configs tested) -----');
     console.log('  |');
     console.log('  |  BEST:   LockedSL=' + best.lockedSL + '% Tiers=' + formatTiers(best.tiers) + ' Conf=' + (best.conf * 100).toFixed(0) + '%');
-    console.log('  |          P&L: $' + best.netPnl.toFixed(2) + ' | ' + (best.trades || '?') + ' trades | WR: ' + (best.winRate != null ? best.winRate.toFixed(1) : '?') + '%');
+    console.log('  |          P&L: $' + best.netPnl.toFixed(2) + ' | ' + (best.trades != null ? best.trades : '?') + ' trades | WR: ' + (best.winRate != null ? best.winRate.toFixed(1) : '?') + '%');
     if (best.maxDrawdown != null) {
       console.log('  |          DD: ' + best.maxDrawdown.toFixed(1) + '% | PF: ' + (best.profitFactor != null ? best.profitFactor.toFixed(2) : '?'));
     }
@@ -892,7 +847,7 @@ async function runMatrix(configs, dataFile, stockMode, soloStrategy, phase, prof
     // Show top 5
     console.log('  |  Top 5:');
     stratResults.slice(0, 5).forEach(function(r, idx) {
-      console.log('  |   #' + (idx + 1) + ' TF=' + (r.timeframe || 'default') + ' LockedSL=' + r.lockedSL + ' Tiers=' + formatTiers(r.tiers) + ' C=' + (r.conf * 100).toFixed(0) + '%  ->  $' + r.netPnl.toFixed(2) + ' | ' + (r.trades || '?') + ' trades | WR ' + (r.winRate != null ? r.winRate.toFixed(1) : '?') + '%');
+      console.log('  |   #' + (idx + 1) + ' TF=' + (r.timeframe || 'default') + ' LockedSL=' + r.lockedSL + ' Tiers=' + formatTiers(r.tiers) + ' C=' + (r.conf * 100).toFixed(0) + '%  ->  $' + r.netPnl.toFixed(2) + ' | ' + (r.trades != null ? r.trades : '?') + ' trades | WR ' + (r.winRate != null ? r.winRate.toFixed(1) : '?') + '%');
     });
 
     // Report the measured top-three profitability without turning it into an
@@ -955,7 +910,7 @@ async function runMatrix(configs, dataFile, stockMode, soloStrategy, phase, prof
     var tiers = r.tiers || {};
     return [r.strategy, r.timeframe || '', r.lockedSL, tiers.label || 'default', tiers.t1 || '', tiers.t2 || '', tiers.t3 || '', r.conf,
       r.netPnl != null ? r.netPnl.toFixed(2) : '',
-      r.trades || '', r.winRate != null ? r.winRate.toFixed(2) : '',
+      r.trades != null ? r.trades : '', r.winRate != null ? r.winRate.toFixed(2) : '',
       r.maxDrawdown != null ? r.maxDrawdown.toFixed(2) : '',
       r.profitFactor != null ? r.profitFactor.toFixed(2) : '',
       r.expectancy != null ? r.expectancy.toFixed(2) : '',
@@ -1188,7 +1143,6 @@ module.exports = {
   filterStrategiesForPhase,
   getDataLabel,
   buildMonotonicTierCube,
-  parseOutput,
   tryReadReport,
   isCleanParsedResult,
   getWorkerFailureReason,

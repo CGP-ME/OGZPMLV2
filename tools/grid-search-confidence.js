@@ -32,6 +32,12 @@ const PARALLEL = process.argv.includes('--parallel') || process.argv.includes('-
 const feeProfileArg = process.argv.find(arg => arg.startsWith('--fee-profile='));
 const FEE_PROFILE = feeProfileArg ? feeProfileArg.split('=')[1] : null;
 
+function finiteNumber(value) {
+  if (value == null || (typeof value !== 'number' && typeof value !== 'string') || String(value).trim() === '') return null;
+  const number = Number(value);
+  return Number.isFinite(number) ? number : null;
+}
+
 function buildGridSearchEnv(threshold, reportTag, stateFile, dataFile, sourceEnv = process.env, feeProfileName = FEE_PROFILE) {
   return buildBacktestWorkerEnv({
     sourceEnv,
@@ -81,59 +87,55 @@ function runBacktest(threshold, dataFile) {
     child.stdout.on('data', (data) => { stdout += data.toString(); });
     child.stderr.on('data', (data) => { stderr += data.toString(); });
 
-    child.on('close', (code) => {
+    child.on('close', (code, signal) => {
       if (settled) return;
       const log = stdout + stderr;
       fs.writeFileSync(logFile, log);
 
       const duration = ((Date.now() - startTime) / 1000).toFixed(1);
-      let metrics = { trades: 0, wins: 0, losses: 0, pnl: 0 };
-
-      // Parse from report file
-      const reportMatch = log.match(/Report saved: ([^\s]+\.json)/);
-      if (reportMatch) {
+      const reportMatch = log.match(/Report saved: ([^\r\n]+\.json)/);
+      const reportPath = reportMatch ? reportMatch[1] : null;
+      let report = null;
+      let reportError = 'Worker did not save a structured report';
+      if (reportPath) {
         try {
-          const report = JSON.parse(fs.readFileSync(reportMatch[1], 'utf8'));
-          metrics.trades = report.metrics?.totalTrades || 0;
-          metrics.wins = report.metrics?.winningTrades || 0;
-          metrics.losses = report.metrics?.losingTrades || 0;
-          metrics.pnl = report.summary?.totalReturn || 0;
-        } catch (e) { /* ignore */ }
+          report = JSON.parse(fs.readFileSync(reportPath, 'utf8'));
+          reportError = 'Worker report is incomplete or missing required financial metrics';
+        } catch (error) {
+          reportError = `Worker report could not be read: ${error.message}`;
+        }
       }
-
-      // Fallback parsing
-      if (metrics.trades === 0) {
-        const pnlMatch = log.match(/Total P&L: \$[+-]?\d+\.?\d* \(([+-]?\d+\.?\d*)%\)/);
-        if (pnlMatch) metrics.pnl = parseFloat(pnlMatch[1]);
-        metrics.trades = (log.match(/BUY DECISION:/g) || []).length;
-      }
-
-      // Parse pattern learning stats (more accurate trade count)
-      const winsMatch = log.match(/Wins: (\d+)/);
-      const lossesMatch = log.match(/Losses: (\d+)/);
-      if (winsMatch) metrics.wins = parseInt(winsMatch[1]);
-      if (lossesMatch) metrics.losses = parseInt(lossesMatch[1]);
-
-      const winRate = (metrics.wins + metrics.losses) > 0
-        ? (metrics.wins / (metrics.wins + metrics.losses)) * 100
-        : 0;
-
+      const trades = finiteNumber(report?.metrics?.totalTrades);
+      const wins = finiteNumber(report?.metrics?.winningTrades);
+      const losses = finiteNumber(report?.metrics?.losingTrades);
+      const winRate = finiteNumber(report?.metrics?.winRate);
+      const pnl = finiteNumber(report?.summary?.totalReturn);
+      const complete = code === 0 && report?.summary?.executionComplete === true
+        && [trades, wins, losses, winRate, pnl].every(value => value != null);
+      const error = complete ? null : (code === 0 ? reportError
+        : (signal ? `Worker terminated by ${signal}` : `Worker exited with code ${code}`));
       const result = {
         threshold: pct + '%',
         thresholdNum: threshold,
-        trades: metrics.wins + metrics.losses,
-        wins: metrics.wins,
-        losses: metrics.losses,
-        winRate: winRate.toFixed(1) + '%',
-        winRateNum: winRate,
-        pnl: metrics.pnl.toFixed(2) + '%',
-        pnlNum: metrics.pnl,
+        status: complete ? 'complete' : (code === 0 ? 'unavailable' : 'failed'),
+        trades: complete ? trades : null,
+        wins: complete ? wins : null,
+        losses: complete ? losses : null,
+        winRate: complete ? (winRate * 100).toFixed(1) + '%' : 'N/A',
+        winRateNum: complete ? winRate * 100 : null,
+        pnl: complete ? pnl.toFixed(2) + '%' : 'N/A',
+        pnlNum: complete ? pnl : null,
         duration: duration + 's',
         exitCode: code,
+        exitSignal: signal || null,
+        reportPath,
+        error,
         workerEnv: summarizeWorkerEnv(env)
       };
 
-      console.log(`[${pct}%] Done: ${result.trades} trades, ${result.winRate} win rate, ${result.pnl} P&L (${duration}s)`);
+      console.log(complete
+        ? `[${pct}%] Done: ${result.trades} trades, ${result.winRate} win rate, ${result.pnl} P&L (${duration}s)`
+        : `[${pct}%] ${result.status}: ${error} (exit ${code}${signal ? `, ${signal}` : ''}; financial metrics unavailable)`);
       finish(result);
     });
 
@@ -141,15 +143,18 @@ function runBacktest(threshold, dataFile) {
       finish({
         threshold: pct + '%',
         thresholdNum: threshold,
-        trades: 0,
-        wins: 0,
-        losses: 0,
-        winRate: '0.0%',
-        winRateNum: 0,
-        pnl: '0.00%',
-        pnlNum: 0,
+        status: 'failed',
+        trades: null,
+        wins: null,
+        losses: null,
+        winRate: 'N/A',
+        winRateNum: null,
+        pnl: 'N/A',
+        pnlNum: null,
         duration: ((Date.now() - startTime) / 1000).toFixed(1) + 's',
         exitCode: null,
+        exitSignal: null,
+        reportPath: null,
         error: error.message,
         workerEnv: summarizeWorkerEnv(env),
       });
@@ -205,18 +210,18 @@ async function main() {
   console.log('GRID SEARCH RESULTS');
   console.log('═'.repeat(70));
   console.log('');
-  console.log('| Threshold | Trades | Wins | Losses | Win Rate | P&L      |');
-  console.log('|-----------|--------|------|--------|----------|----------|');
+  console.log('| Threshold | Status      | Trades | Wins | Losses | Win Rate | P&L      |');
+  console.log('|-----------|-------------|--------|------|--------|----------|----------|');
 
   for (const r of results) {
-    console.log(`| ${r.threshold.padEnd(9)} | ${String(r.trades).padEnd(6)} | ${String(r.wins).padEnd(4)} | ${String(r.losses).padEnd(6)} | ${r.winRate.padEnd(8)} | ${r.pnl.padEnd(8)} |`);
+    console.log(`| ${r.threshold.padEnd(9)} | ${r.status.padEnd(11)} | ${String(r.trades ?? 'N/A').padEnd(6)} | ${String(r.wins ?? 'N/A').padEnd(4)} | ${String(r.losses ?? 'N/A').padEnd(6)} | ${r.winRate.padEnd(8)} | ${r.pnl.padEnd(8)} |`);
   }
 
   console.log('');
   console.log(`Total duration: ${totalDuration} minutes`);
 
   // Find sweet spot - score balances trades, win rate, and P&L
-  const validResults = results.filter(r => r.exitCode === 0 && r.trades > 0);
+  const validResults = results.filter(r => r.status === 'complete' && r.exitCode === 0 && r.trades > 0);
   if (validResults.length > 0) {
     // Score formula: trades * winRate * (1 + pnl/10)
     // Rewards: more trades, higher win rate, positive P&L

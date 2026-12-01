@@ -1,0 +1,87 @@
+{
+  "preparedUtc": "2026-12-01T12:32:52.224651+00:00",
+  "base": "43037e191cbfe8b649f363914784d4a9a19e6735",
+  "reviewBase": "c83988b122cdb7d0d4116f8013ce58c00c0f8d33",
+  "candidate": "f015c43f0734a116ebc981a58a664a6c8e33f100",
+  "sourceFiles": [
+    {
+      "path": "tools/grid-search-confidence.js",
+      "sha256": "82ef627be966e672db8d113937fa5dac59b648e16b9bcf600fac09c12dabc3d7"
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "sha256": "ac2f9e2c5adf18dbc55df5c7f1f918060dd9e52edfdd58580d5757ab3e1b896d"
+    },
+    {
+      "path": "tools/parallel-backtest.js",
+      "sha256": "289d3d3275affe58ff3e9b54e73a1cc6fa9e80b78ad8dd6dcdfb99950c145af4"
+    },
+    {
+      "path": "test/matrix-sweep-surface.test.js",
+      "sha256": "42cd010c9f90f9bc3d5fdef75a88e94651593d1ec1e48c4ccb62b9265c3fe142"
+    },
+    {
+      "path": "test/parallel-backtest-solo-env.test.js",
+      "sha256": "3947a7af7fc33b0283298705469081205e8d9da04980db6236f58960ba31f30e"
+    }
+  ],
+  "supportingFiles": [
+    {
+      "path": "repair-candidate/AUTHOR-RECEIPT.md",
+      "bytes": 15412,
+      "sha256": "ad11d65e136a770a136e64eb41bde907bd7778946a51aba47f5fd073badcb9f1"
+    },
+    {
+      "path": "repair-candidate/candidate-v1.json",
+      "bytes": 1468,
+      "sha256": "a39f7fe6b897c46b30c639b46f4ab58971a167179018b2be11b47baf38e346ef"
+    },
+    {
+      "path": "repair-candidate/COMPARISON.json",
+      "bytes": 28775,
+      "sha256": "7c65fe99e2fee38fb7ff73753195956c04caf3d707ce05536e328759cfecdf09"
+    },
+    {
+      "path": "repair-candidate/STATIC-RECEIPTS.json",
+      "bytes": 6226,
+      "sha256": "ca3419244d16bfe3d97dc42ebe03ef59e11ad8e00fe6bfc5cd12334362553ac0"
+    },
+    {
+      "path": "repair-candidate/BASE-PRESERVATION.json",
+      "bytes": 2366,
+      "sha256": "946e99ff1aac40d5d0abadfecf7d521fe0db710f1aa3bfb31f3a596cc281758d"
+    },
+    {
+      "path": "repair-candidate/FREEZE.json",
+      "bytes": 9486,
+      "sha256": "47645fab279d931e7c990d7a8de9e754821f575e76389b55be8a2dbdcbf38064"
+    },
+    {
+      "path": "independent-review/REVIEW.md",
+      "bytes": 10955,
+      "sha256": "7123442c7f8e6ba3989cf9f424c8cae8712cd929d7084aa271df761f96b1bcd0"
+    },
+    {
+      "path": "independent-review/SOURCE.json",
+      "bytes": 8170,
+      "sha256": "fa94d52ad856c112c2de57ba7fad6bb7fcf4bdab9945d5a3d8aa8c15038b8b88"
+    },
+    {
+      "path": "independent-review/PROOF-CHECK.json",
+      "bytes": 9416,
+      "sha256": "c262e231a2d20d85fd32ac28cf83a066712bbad41e73b40078f3536092d46b26"
+    },
+    {
+      "path": "independent-review/FREEZE.json",
+      "bytes": 45551,
+      "sha256": "cd2439423dbc9caddaf4fef41d15767a8709105fe9ca654f6c87a6dcb1021d9a"
+    },
+    {
+      "path": "DELIVERY-SOURCE-PRESERVATION.json",
+      "bytes": 4195,
+      "sha256": "209fb1850172b5f72d4e1db851d2600a3a031d98eea82aa130959d2fe24f8cfa"
+    }
+  ],
+  "localOnly": "Raw synthetic fixtures, source restores, outputs and full transitive source manifests remain local and hash-sealed in published freezes.",
+  "activation": "No PM2 restart or live runtime activation."
+}
