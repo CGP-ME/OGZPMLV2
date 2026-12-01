@@ -1,3 +1,11 @@
+## 2026-12-01 — Compare the first independent research wave
+
+Recorded the [post-freeze comparison](ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/FIRST-WAVE-COMPARISON.md) of Decisions, Sizing and Accounting against the earlier confidence/outcome research. The reports and earlier inputs are pinned by SHA-256; no outside findings were fed to the workers' independent first pass. Related findings are grouped without treating 53 report entries as 53 separate bugs or current incidents. Source, executed synthetic observations, dormant routes and policy gaps retain their distinct evidentiary status.
+
+Parent review found one wording correction: final exact ties use existing candidate order, which earlier score sorts may already have changed; registration order explains the diagnostic setup but is not the universal tie mechanism. Rechecked StrategyOrchestrator's sort/selection/receipt lines and unchanged source hash. The missing confluence/upside comparison remains supported. Historical Part B scheduling does not override Trey's current confidence research. Repair dependencies use existing authoritative owners; no new controller, journal or confidence-conversion subsystem is approved.
+
+Verification: read the three frozen reports and both earlier comparison documents, checked referenced paths/source identities and the scoped prose diff. No new diagnostic, production/configuration edit, provider call, runtime operation or stop acceptance. The other topics are still independent/in progress. This completed synthesis is one atomic documentation commit and push; inherited work and changelog content remain preserved.
+
 ## 2026-12-01 — Deliver independent execution and accounting research
 
 **Problem and scope:** Trey requested a complete independent walk of each topic. Stops 5 and 7 needed submission/fill/state/fee/closure tracing through every relevant recording and display consumer. This delivery preserves the [independent accounting report](ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/REPORT.md), source manifest, alignment and freeze records, synthetic fixtures and all nine diagnostic attempts. No production repair or stop acceptance is claimed.

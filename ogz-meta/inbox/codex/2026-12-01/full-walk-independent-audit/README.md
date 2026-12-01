@@ -49,6 +49,8 @@ For each assigned topic:
 
 The parent checks evidence and source drift, compares independent results with existing records afterward, records unresolved disagreements, and asks Trey one policy question at a time when necessary. Research findings do not authorize implementation, new controllers, trading actions or PM2 restarts.
 
+The [first-wave comparison](FIRST-WAVE-COMPARISON.md) reconciles only the frozen Decisions, Sizing and Accounting reports with earlier confidence/outcome research. It distinguishes shared causes, independent observations, conditional routes and policy gaps, and corrects an overly broad registration-order description. Later topic reports remain independent until their own freezes.
+
 ## Delivery
 
 The parent owns staging, changelog entries, scoped diff review, atomic commits and pushes. Reports and supporting non-secret evidence are delivered as completed logical units. Inherited production changes, raw private records and unrelated intake are excluded. No paid provider review or RAG rebuild is authorized by this research plan.
