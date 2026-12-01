@@ -1,3 +1,11 @@
+## 2026-12-01 — Record primary broker contracts for walk evidence review
+
+Problem: source findings can be overstated when order acceptance, cancellation, fills, margin positions, spot balances, fees and paper simulation are treated as interchangeable broker concepts.
+
+Change: added `ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/VENUE-CONTRACT-REFERENCES.md` with ten narrow contract distinctions supported by current official Alpaca/Kraken documentation, access date and direct sources. Kept inferred audit implications separate from documented semantics, and explicitly distinguished Alpaca Broker API references from the bot's still-to-be-verified Trading API path. No fee rate or new recovery mechanism was adopted.
+
+Verification/review: public documentation was read and the scoped prose diff reviewed. Retrieval limitations and redirected documentation routes are recorded. These are public API facts, not findings against this bot or observations from Trey's accounts; first-pass agents were not given this collection. No production/config/state edits, authenticated API calls, paid model calls or runtime activation occurred. Prose-only research needs no Mercury review. Topic-specific code and behavior evidence remains outstanding.
+
 ## 2026-12-01 — Map the full walk to explicit research evidence
 
 Problem: the expanded walk contains later settings, recovery and frontend requirements, and historical agent notes conflict with later user instructions. A topic assignment alone cannot establish that the whole requirement was examined.
