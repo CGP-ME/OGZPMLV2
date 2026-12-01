@@ -1,0 +1,94 @@
+{
+  "atUtc": "2026-12-01T22:43:27.870727+00:00",
+  "sourceFreezeSha256": "689176be1456e12feb56d859b5b684931aafa14e2a3fcd6303e250b547c1139e",
+  "behaviorFreezeSha256": "6ecb798b716aaea7f4556eabdfcf6d601cec4c467887cee87d8b864d7d5d509d",
+  "originalSourceArtifactsVerified": 6,
+  "behaviorArtifactsVerified": 14,
+  "capturedStdoutMatchesSavedObservations": true,
+  "parentReadCompleteSourceReportResultsAndFixture": true,
+  "cases": [
+    {
+      "name": "plain-money",
+      "importedNet": 20,
+      "reopenedNet": 20,
+      "reopenedFees": 0,
+      "reopenedFinalBalance": 10020,
+      "reopenedCount": 2
+    },
+    {
+      "name": "percent-labelled",
+      "importedNet": 2,
+      "reopenedNet": 2,
+      "reopenedFees": 0,
+      "reopenedFinalBalance": 10002,
+      "reopenedCount": 1
+    },
+    {
+      "name": "malformed-currency",
+      "importedNet": 0,
+      "reopenedNet": 0,
+      "reopenedFees": 0,
+      "reopenedFinalBalance": 10000,
+      "reopenedCount": 1
+    },
+    {
+      "name": "quoted-amount",
+      "importedNet": 1,
+      "reopenedNet": 1,
+      "reopenedFees": 0,
+      "reopenedFinalBalance": 10001,
+      "reopenedCount": 1
+    },
+    {
+      "name": "entry-exit-events",
+      "importedNet": 25,
+      "reopenedNet": 25,
+      "reopenedFees": 0,
+      "reopenedFinalBalance": 10025,
+      "reopenedCount": 2
+    },
+    {
+      "name": "gross-fee-balance",
+      "importedNet": 100,
+      "reopenedNet": 100,
+      "reopenedFees": 0,
+      "reopenedFinalBalance": 10100,
+      "reopenedCount": 1
+    },
+    {
+      "name": "net-fee-balance",
+      "importedNet": 97,
+      "reopenedNet": 97,
+      "reopenedFees": 0,
+      "reopenedFinalBalance": 10097,
+      "reopenedCount": 1
+    },
+    {
+      "name": "non-finite",
+      "importedNet": {
+        "nonFiniteNumber": "Infinity"
+      },
+      "reopenedNet": null,
+      "reopenedFees": 0,
+      "reopenedFinalBalance": null,
+      "reopenedCount": 1
+    },
+    {
+      "name": "genuine-native-control",
+      "importedNet": 3.7121000000005893,
+      "reopenedNet": 3.7121000000005893,
+      "reopenedFees": 4.5,
+      "reopenedFinalBalance": 10003.712100000002,
+      "reopenedCount": 4
+    },
+    {
+      "name": "synthetic-legacy-null",
+      "importedNet": null,
+      "reopenedNet": null,
+      "reopenedFees": 0,
+      "reopenedFinalBalance": 10020,
+      "reopenedCount": 2
+    }
+  ],
+  "limits": "Inspection/reconciliation of saved actual page-script output; no new execution or graphical browser. Monetary format choice remains pending; original freezes unchanged."
+}

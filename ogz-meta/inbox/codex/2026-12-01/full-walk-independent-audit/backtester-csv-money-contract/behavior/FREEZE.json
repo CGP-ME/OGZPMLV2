@@ -1,0 +1,85 @@
+{
+  "frozenAtUtc": "2026-12-01T22:39:54.883460+00:00",
+  "phase": "ACTUAL_PAGE_SCRIPT_DIAGNOSTIC_WITH_SYNTHETIC_BROWSER_IO",
+  "sourceFreezeSha256": "689176be1456e12feb56d859b5b684931aafa14e2a3fcd6303e250b547c1139e",
+  "originalArtifactsUnchanged": true,
+  "artifactBase": "backtester-csv-money-contract/",
+  "artifactCount": 14,
+  "totalBytes": 522898,
+  "artifacts": [
+    {
+      "path": "behavior/ATTEMPTS.json",
+      "bytes": 793,
+      "sha256": "5b323506ae3c8d5d4f5c4e0474aa43194e08ea8445543124ac79c160fe4475a6"
+    },
+    {
+      "path": "behavior/PLAN.md",
+      "bytes": 2793,
+      "sha256": "e6ed10357700b369c0c46b35a684918b3d41d2b7eb15ec8c4b263252eb3264a2"
+    },
+    {
+      "path": "behavior/RESULTS.md",
+      "bytes": 4961,
+      "sha256": "a081e203a777f492778804aec59e63e1bc3641621246f56aa44afbaf8f40c431"
+    },
+    {
+      "path": "behavior/SOURCE-MANIFEST.json",
+      "bytes": 2325,
+      "sha256": "c93ddb1149565a44fa00dfc6405369d6da9d5c992107b39a7bdabd732874f7c6"
+    },
+    {
+      "path": "behavior/capture-run.py",
+      "bytes": 2516,
+      "sha256": "db101fea6313ca81809e25c439bbba6573220d3ab2ee8f8bc2a9cc3b22df6608"
+    },
+    {
+      "path": "behavior/runs/current-01/COMMAND.json",
+      "bytes": 1391,
+      "sha256": "33c7e32870f4b254cb3337b7d1151c74818a562dc4de23cdb21e0d74c4cb7182"
+    },
+    {
+      "path": "behavior/runs/current-01/OBSERVATIONS.json",
+      "bytes": 241830,
+      "sha256": "507eda76c3280c3c8249f8477b07a81ae92b0892c6c237e38e0e97aa5b4d5e37"
+    },
+    {
+      "path": "behavior/runs/current-01/STATUS.json",
+      "bytes": 1676,
+      "sha256": "9f621024a48e3cedce5309ac32529b09aac511b6a38dce775be1a2d2c5b2e847"
+    },
+    {
+      "path": "behavior/runs/current-01/stderr.log",
+      "bytes": 94,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    },
+    {
+      "path": "behavior/runs/current-01/stdout.log",
+      "bytes": 241452,
+      "sha256": "c82e13a642a2e016950a6c35cdef80e5c24d9c3a4293c756f6aaf063e8b777e3"
+    },
+    {
+      "path": "behavior/source/require-isolation.cjs",
+      "bytes": 853,
+      "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee"
+    },
+    {
+      "path": "behavior/source/test-isolated.py",
+      "bytes": 6207,
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+    },
+    {
+      "path": "fixtures/native-control.json",
+      "bytes": 4340,
+      "sha256": "4fd5b9ecb81a4cf2c5f907095db487945b560a8142bc396014db77ccc695fb64"
+    },
+    {
+      "path": "fixtures/page-money-current.cjs",
+      "bytes": 11667,
+      "sha256": "63221c354ea5994eb032ad9f82a04f058e06561d8a20e0d47d01ece59bb41b31"
+    }
+  ],
+  "productionPageUnchanged": true,
+  "observedCases": 10,
+  "matchedPredictionChecks": 9,
+  "noContractDecision": true
+}

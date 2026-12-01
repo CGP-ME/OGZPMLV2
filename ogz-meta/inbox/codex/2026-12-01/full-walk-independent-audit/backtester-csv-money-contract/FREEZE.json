@@ -1,0 +1,41 @@
+{
+  "frozenAtUtc": "2026-12-01T22:33:21.905677+00:00",
+  "phase": "SOURCE_ONLY_BEFORE_BEHAVIOR_DIAGNOSTIC",
+  "artifactCount": 6,
+  "totalBytes": 73545,
+  "sourceSha256": "f04a5c2a895fc07b4861bc0d179782443c7dfcea477958eecf8d90bc8a8f5021",
+  "artifacts": [
+    {
+      "path": "CONTINUITY.json",
+      "bytes": 6573,
+      "sha256": "5a01590bd8b9c02198997d083304a17b54c09fdd73c24622438d8dc2b4747ec7"
+    },
+    {
+      "path": "MANIFEST.md",
+      "bytes": 1500,
+      "sha256": "b6f35126e29cfe3d35e9d71c922f4b206c63bd19b69ab97c4a8eed2745279774"
+    },
+    {
+      "path": "REACHABLE-EXAMPLES.md",
+      "bytes": 4807,
+      "sha256": "9dca11251f886b1a3d14409073b513b20410f036180f1de13f860cb26c635993"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 9945,
+      "sha256": "d1e23d5d7e3d8183c85d19c1bfcb6abd239bdb0f1496f56a16968a5e0d6327a3"
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "bytes": 2375,
+      "sha256": "c09dff3128b4e11c3885bf9b22b6931e8a89f7bc055092b0bb7c36d0cb61464e"
+    },
+    {
+      "path": "source/command-center.html",
+      "bytes": 48345,
+      "sha256": "f04a5c2a895fc07b4861bc0d179782443c7dfcea477958eecf8d90bc8a8f5021"
+    }
+  ],
+  "immutable": true,
+  "limits": "No source execution, real storage or browser proof. Subsequent authorized diagnostic artifacts must be additive and must not alter these files."
+}

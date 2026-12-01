@@ -1,0 +1,59 @@
+{
+  "capturedAtUtc": "2026-12-01T22:39:54.883460+00:00",
+  "sourceFreezeSha256": "689176be1456e12feb56d859b5b684931aafa14e2a3fcd6303e250b547c1139e",
+  "originalSourceArtifactsVerified": 6,
+  "sources": [
+    {
+      "path": "public/command-center.html",
+      "sha256": "f04a5c2a895fc07b4861bc0d179782443c7dfcea477958eecf8d90bc8a8f5021",
+      "bytes": 48345,
+      "lines": 806,
+      "readRanges": [
+        [
+          1,
+          806
+        ]
+      ]
+    },
+    {
+      "path": "scripts/test-isolated.py",
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "bytes": 6207,
+      "lines": 114,
+      "readRanges": [
+        [
+          1,
+          114
+        ]
+      ]
+    },
+    {
+      "path": "test/helpers/require-isolation.cjs",
+      "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "bytes": 853,
+      "lines": 17,
+      "readRanges": [
+        [
+          1,
+          17
+        ]
+      ]
+    }
+  ],
+  "inlineScriptSha256": "0733eabf1d468a051188eead77d9599aad70b484a5246bcb700dd21ade07dfe8",
+  "fixtureSha256": "63221c354ea5994eb032ad9f82a04f058e06561d8a20e0d47d01ece59bb41b31",
+  "nativeControl": {
+    "source": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/nonzero-01/artifacts/results/runs/1796162663036-17-matrix-1796162660667-segv-56d3cd09-f52a-4f55-a78d-a1343d6d88ea/trades.csv",
+    "csvSha256": "1e74ac88a3fbb92625315d9a0c5a49aadd7d9016010e4a6be18c26d65b11bde6"
+  },
+  "nodeVersion": "v22.22.1",
+  "headAtClose": "b945efe24bd871c379488f3dcc0df92a95c0c8e9",
+  "targetTrackedStatus": "",
+  "scaffoldingExposure": "No prior page fixture read; own minimal browser-I/O shim. Exact previously frozen synthetic native CSV reused after independent source freeze. Tracked filename glob accidentally matched reviewer paths; no file contents opened from those results.",
+  "limits": [
+    "No production edits or imported trading modules.",
+    "No real browser, localStorage, user CSV, network or external scripts.",
+    "FileReader and DOM are synchronous fixture interfaces; page parser/calculations/render/save/reopen bodies are unchanged.",
+    "Predictions matched describes current observed behavior, not a valid monetary contract or preferred replacement schema."
+  ]
+}

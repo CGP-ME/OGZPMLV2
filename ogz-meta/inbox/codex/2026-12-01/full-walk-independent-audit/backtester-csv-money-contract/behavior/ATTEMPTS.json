@@ -1,0 +1,22 @@
+{
+  "attempts": [
+    {
+      "id": "current-01",
+      "supervisorEntry": "behavior/capture-run.py",
+      "supervisorSha256": "db101fea6313ca81809e25c439bbba6573220d3ab2ee8f8bc2a9cc3b22df6608",
+      "commandReceipt": "behavior/runs/current-01/COMMAND.json",
+      "statusReceipt": "behavior/runs/current-01/STATUS.json",
+      "stdout": "behavior/runs/current-01/stdout.log",
+      "stderr": "behavior/runs/current-01/stderr.log",
+      "launcherExit": 0,
+      "actualChildExit": 0,
+      "captureSupervisorExit": 0,
+      "caseCount": 10,
+      "predictionCheckCount": 9,
+      "timeoutConfigured": false,
+      "failure": null
+    }
+  ],
+  "noOtherExecutions": true,
+  "meaning": "Successful diagnostic completion and matched current-source predictions; not a monetary-validity PASS."
+}

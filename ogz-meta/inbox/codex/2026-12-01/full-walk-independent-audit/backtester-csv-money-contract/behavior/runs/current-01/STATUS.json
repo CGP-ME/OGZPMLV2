@@ -1,0 +1,41 @@
+{
+  "startedAtUtc": "2026-12-01T22:38:06.395930+00:00",
+  "cwd": "/opt/ogzprime/OGZPMLV2",
+  "argv": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-money-contract/fixtures/page-money-current.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-money-contract/fixtures/native-control.json",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-money-contract/fixtures/page-money-current.cjs"
+  ],
+  "timeoutConfigured": false,
+  "sourceBefore": {
+    "path": "public/command-center.html",
+    "sha256": "f04a5c2a895fc07b4861bc0d179782443c7dfcea477958eecf8d90bc8a8f5021"
+  },
+  "launcherSha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+  "fixtures": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-money-contract/fixtures/page-money-current.cjs",
+      "bytes": 11667,
+      "sha256": "63221c354ea5994eb032ad9f82a04f058e06561d8a20e0d47d01ece59bb41b31"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-money-contract/fixtures/native-control.json",
+      "bytes": 4340,
+      "sha256": "4fd5b9ecb81a4cf2c5f907095db487945b560a8142bc396014db77ccc695fb64"
+    }
+  ],
+  "finishedAtUtc": "2026-12-01T22:38:07.085741+00:00",
+  "launcherExit": 0,
+  "sourceAfterSha256": "f04a5c2a895fc07b4861bc0d179782443c7dfcea477958eecf8d90bc8a8f5021",
+  "sourceUnchanged": true,
+  "actualChildExit": 0,
+  "caseCount": 10,
+  "predictionCheckCount": 9,
+  "failure": null
+}

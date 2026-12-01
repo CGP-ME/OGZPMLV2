@@ -1,0 +1,68 @@
+{
+  "capturedAtUtc": "2026-12-01T22:33:21.905677+00:00",
+  "branch": "codex/archive-legacy-env",
+  "head": "b945efe24bd871c379488f3dcc0df92a95c0c8e9",
+  "target": {
+    "path": "public/command-center.html",
+    "sha256": "f04a5c2a895fc07b4861bc0d179782443c7dfcea477958eecf8d90bc8a8f5021",
+    "bytes": 48345,
+    "lines": 806,
+    "headBlob": "98831be8ed9e9a7d6be0bcca5e35da162d25a75a",
+    "indexBlob": "98831be8ed9e9a7d6be0bcca5e35da162d25a75a",
+    "trackedStatus": "",
+    "readRanges": [
+      [
+        1,
+        806
+      ]
+    ],
+    "readingNote": "Complete source read. Initial combined output was clipped; recovered 419-519 and 520-603, with 604-806 visible in original tail and 1-100 read separately. No missing source ranges.",
+    "copy": "source/command-center.html"
+  },
+  "trackedStateSummary": {
+    "countsByXY": {
+      " M": 20,
+      "A ": 108,
+      "M ": 4
+    },
+    "stagedPathCount": 112,
+    "stagedNonInboxPaths": [
+      "tools/campaign-integrity.js",
+      "tools/matrix-sweep.js",
+      "tools/strategy-lab.js",
+      "tools/weekend-campaign-gauntlet.js"
+    ],
+    "unstagedNonInboxPaths": [
+      "CHANGELOG.md",
+      "config/internals.json",
+      "config/settings.json",
+      "core/ExitContractManager.js",
+      "core/OrderExecutor.js",
+      "core/StateManager.js",
+      "core/StrategyOrchestrator.js",
+      "core/TradingLoop.js",
+      "core/dto/DecisionLedgerSchema.js",
+      "foundation/ConfigLoader.js",
+      "modules/DonchianBreakout.js",
+      "modules/EMATrendRetest.js",
+      "modules/PropSafeEMAPullback.js",
+      "modules/RSI2MeanReversion.js",
+      "modules/TimeSeriesMomentum.js",
+      "ogzprime-ssl-server.js",
+      "test/mercury-astra-challenger.test.js",
+      "test/session-router-fail-safe.test.js",
+      "test/trade-replay-capture-contract.test.js",
+      "trai_brain/mercury-bridge/react-loop.js"
+    ]
+  },
+  "disclosure": "Tracked status exposed parent packaging filenames only, not their contents. Untracked inventory was not enumerated. Parent delivery can advance HEAD/index concurrently; the page content hash is the evidence pin.",
+  "checks": {
+    "productionEdited": false,
+    "sourceExecuted": false,
+    "helpersRun": false,
+    "browserOrActualStorageRead": false,
+    "providersCalled": false,
+    "gitMutated": false
+  },
+  "examples": "Manual source predictions only; no runtime PASS."
+}
