@@ -1,3 +1,9 @@
+## 2026-12-01 — Collect bounded quantitative validation references
+
+Change and purpose: added `ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/VALIDATION-RESEARCH.md` for the later confidence/learning/backtest discussion. It separates a setup score, a calibrated probability and net trade economics; links primary calibration/scoring/selection-bias research and official platform execution-model documentation; and labels the parent application as inference rather than an industry-wide standard or approved bot policy.
+
+Verification/review: read the cited abstracts/introductions and official documentation sections for the narrow claims, checked the links, and reviewed the scoped prose diff. The note explicitly is not an exhaustive literature review, fitted model, chosen coefficient, backtest result or profitability claim. First-pass workers were not supplied this synthesis. No production/config/state change, paid research/model call, broker action or runtime activation occurred. Prose-only research does not require Mercury; independent source evidence and Trey agreement on any later scoring change remain necessary.
+
 ## 2026-12-01 — Record primary broker contracts for walk evidence review
 
 Problem: source findings can be overstated when order acceptance, cancellation, fills, margin positions, spot balances, fees and paper simulation are treated as interchangeable broker concepts.
