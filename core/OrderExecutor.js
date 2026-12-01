@@ -2097,7 +2097,7 @@ class OrderExecutor {
     const outcomeStrategy = this._firstNonEmptyString(trade.entryStrategy, trade.strategy);
     const missing = [];
     if (outcomePnl === null) missing.push('pnl');
-    if (outcomeHoldTimeMs === null || outcomeHoldTimeMs <= 0) missing.push('holdTimeMs');
+    if (outcomeHoldTimeMs === null || outcomeHoldTimeMs < 0) missing.push('holdTimeMs');
     if (!outcomeExitReason) missing.push('exitReason');
     if (!outcomeStrategy) missing.push('strategy');
 

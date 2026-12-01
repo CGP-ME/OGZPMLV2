@@ -1,0 +1,128 @@
+{
+  "verifiedUtc": "2026-12-01T09:57:31.757314+00:00",
+  "baseRef": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+  "candidateTree": "b75ad0f66a30802a94b410a3b96ffacadc5b11e3",
+  "copiedSources": [
+    {
+      "path": "core/OrderExecutor.js",
+      "variant": "base",
+      "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+      "savedPath": "source/base/core/OrderExecutor.js",
+      "sha256": "be3751e7bf8293ef96dad8f763103b0e0d3abc029bec9c1148e29dd698a8a0b1",
+      "bytes": 263500,
+      "lines": 5777
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "variant": "base",
+      "ref": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+      "savedPath": "source/base/core/UnifiedPatternMemory.js",
+      "sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+      "bytes": 48335,
+      "lines": 1210
+    },
+    {
+      "path": "brokers/AlpacaAdapter.js",
+      "variant": "candidate",
+      "ref": "b75ad0f66a30802a94b410a3b96ffacadc5b11e3",
+      "savedPath": "source/candidate/brokers/AlpacaAdapter.js",
+      "sha256": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+      "bytes": 61647,
+      "lines": 1364
+    },
+    {
+      "path": "core/EnhancedPatternRecognition.js",
+      "variant": "candidate",
+      "ref": "b75ad0f66a30802a94b410a3b96ffacadc5b11e3",
+      "savedPath": "source/candidate/core/EnhancedPatternRecognition.js",
+      "sha256": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+      "bytes": 28324,
+      "lines": 785
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "variant": "candidate",
+      "ref": "b75ad0f66a30802a94b410a3b96ffacadc5b11e3",
+      "savedPath": "source/candidate/core/OrderExecutor.js",
+      "sha256": "8826e7867076aaa3194b1a22c75884cdde40e9f96cb9179c721b8f0c729b813a",
+      "bytes": 263499,
+      "lines": 5777
+    },
+    {
+      "path": "core/TradeJournalBridge.js",
+      "variant": "candidate",
+      "ref": "b75ad0f66a30802a94b410a3b96ffacadc5b11e3",
+      "savedPath": "source/candidate/core/TradeJournalBridge.js",
+      "sha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+      "bytes": 80566,
+      "lines": 1767
+    },
+    {
+      "path": "core/TradeReplayCapture.js",
+      "variant": "candidate",
+      "ref": "b75ad0f66a30802a94b410a3b96ffacadc5b11e3",
+      "savedPath": "source/candidate/core/TradeReplayCapture.js",
+      "sha256": "9486de296e800801415d41c752edbcccdf98646905d8e9fb15beef5eafef879a",
+      "bytes": 18812,
+      "lines": 436
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "variant": "candidate",
+      "ref": "b75ad0f66a30802a94b410a3b96ffacadc5b11e3",
+      "savedPath": "source/candidate/core/UnifiedPatternMemory.js",
+      "sha256": "4b097815f60dc7b86400babd89eb34ca6faabf3370bfb90e73c86e0df29ecf73",
+      "bytes": 48334,
+      "lines": 1210
+    }
+  ],
+  "restoredDependencyHashes": {
+    "base": {
+      "config/internals.json": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "config/settings.json": "41d46c6d9f9f098022464c091520dfbfdac9f8312fda51178eaadd7ba565f484",
+      "core/EnhancedPatternRecognition.js": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+      "core/ExitContractManager.js": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+      "core/OrderExecutor.js": "be3751e7bf8293ef96dad8f763103b0e0d3abc029bec9c1148e29dd698a8a0b1",
+      "core/StateManager.js": "40cec7abc39a913522140c23e1ba1e9c58d0ff733d8ad7ca6bd368b0f8e8c2b6",
+      "core/StrategyOrchestrator.js": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+      "core/TradingLoop.js": "058976900c1ce09257fd6eb994b327226bd12d74aca00c62688cc4b858231927",
+      "core/UnifiedPatternMemory.js": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+      "core/dto/DecisionLedgerSchema.js": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+      "foundation/ConfigLoader.js": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+      "modules/DonchianBreakout.js": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+      "modules/EMATrendRetest.js": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+      "modules/PropSafeEMAPullback.js": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+      "modules/RSI2MeanReversion.js": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+      "modules/TimeSeriesMomentum.js": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+      "ogzprime-ssl-server.js": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+      "test/mercury-astra-challenger.test.js": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689",
+      "test/session-router-fail-safe.test.js": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a",
+      "test/trade-replay-capture-contract.test.js": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43",
+      "trai_brain/mercury-bridge/react-loop.js": "00d124bbf097343878fd163b15f3ca817595393a67f5691f9e1326b1dfab9644"
+    },
+    "candidate": {
+      "config/internals.json": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "config/settings.json": "41d46c6d9f9f098022464c091520dfbfdac9f8312fda51178eaadd7ba565f484",
+      "core/EnhancedPatternRecognition.js": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+      "core/ExitContractManager.js": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+      "core/OrderExecutor.js": "8826e7867076aaa3194b1a22c75884cdde40e9f96cb9179c721b8f0c729b813a",
+      "core/StateManager.js": "40cec7abc39a913522140c23e1ba1e9c58d0ff733d8ad7ca6bd368b0f8e8c2b6",
+      "core/StrategyOrchestrator.js": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+      "core/TradingLoop.js": "058976900c1ce09257fd6eb994b327226bd12d74aca00c62688cc4b858231927",
+      "core/UnifiedPatternMemory.js": "4b097815f60dc7b86400babd89eb34ca6faabf3370bfb90e73c86e0df29ecf73",
+      "core/dto/DecisionLedgerSchema.js": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+      "foundation/ConfigLoader.js": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+      "modules/DonchianBreakout.js": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+      "modules/EMATrendRetest.js": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+      "modules/PropSafeEMAPullback.js": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+      "modules/RSI2MeanReversion.js": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+      "modules/TimeSeriesMomentum.js": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+      "ogzprime-ssl-server.js": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+      "test/mercury-astra-challenger.test.js": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689",
+      "test/session-router-fail-safe.test.js": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a",
+      "test/trade-replay-capture-contract.test.js": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43",
+      "trai_brain/mercury-bridge/react-loop.js": "00d124bbf097343878fd163b15f3ca817595393a67f5691f9e1326b1dfab9644"
+    }
+  },
+  "coverageMeaning": "Selected source spans and exact diff reviewed; complete saved file bytes do not imply every line was inspected. The source snapshot restored all inherited modified executable/config/test paths, plus the changed memory module and actual checker; remaining tracked snapshot files matched the documentation-only HEAD advance."
+}

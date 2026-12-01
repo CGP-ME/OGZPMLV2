@@ -1,0 +1,134 @@
+{
+  "dateUtc": "2026-12-01T10:02:37.969280+00:00",
+  "purpose": "Deliver two reviewed zero-duration outcome admission changes with bounded native evidence",
+  "files": [
+    {
+      "path": "SOURCE.json",
+      "bytes": 777,
+      "sha256": "d2bf3410e88b939d18a6cea7ae3f51c4e01df1ede182b2c39fefa735f26eccd3"
+    },
+    {
+      "path": "VERIFICATION.json",
+      "bytes": 618,
+      "sha256": "4ff324dc919e0cd0f9a8a5ac7350201970963f8657e305aeed3cfb5ee0c318e1"
+    },
+    {
+      "path": "fixtures/native-zero-duration.py",
+      "bytes": 2807,
+      "sha256": "de5a8f04d91d8ffd6ebcf17035d6dd356a56fbf4fc3187cc5cb17ab351674e70"
+    },
+    {
+      "path": "terminal-control.execution.json",
+      "bytes": 782,
+      "sha256": "fd43717ad2aa2b0ecd0c3ee911e9540409f561c6e8e7b779a022821bc12fa79d"
+    },
+    {
+      "path": "terminal-with-zero-duration.execution.json",
+      "bytes": 783,
+      "sha256": "77153abfc70165cf2b2981854002af8e1658e0fde6e56f9e016ac0656c806485"
+    },
+    {
+      "path": "DELIVERY-SOURCE-PRESERVATION.json",
+      "bytes": 952,
+      "sha256": "c6a26d9666a51f67f5c40041e50849e8c13bbff74d63bb3087edadc5042062b4"
+    },
+    {
+      "path": "DELIVERY-CHANGELOG-PRESERVATION.json",
+      "bytes": 346,
+      "sha256": "269ef5421706e34434ab9dbd75d40439e8fa36a426574325c7ed9fafd744a58b"
+    },
+    {
+      "path": "independent-review/REVIEW.md",
+      "bytes": 10051,
+      "sha256": "85b9d2cabf771c4e142c1169dbb747f449236da92d0f5ad2356305ad8ee4ebeb"
+    },
+    {
+      "path": "independent-review/REVIEW.json",
+      "bytes": 1322,
+      "sha256": "acd3a49237d178452d2b7c04b956b5923f18669015ec821b4739f0eac765fd47"
+    },
+    {
+      "path": "independent-review/VERIFICATION.json",
+      "bytes": 476,
+      "sha256": "5129826980731264740724627e24b63e6ea815df0bbcb5ad520fa4f552176366"
+    },
+    {
+      "path": "independent-review/SOURCE-MANIFEST.json",
+      "bytes": 7757,
+      "sha256": "c7c85d4042da4a08d2efcaa8bfcbcd559e37eb9dfd65476dc369a8d42f2938f4"
+    },
+    {
+      "path": "independent-review/FREEZE.json",
+      "bytes": 7850,
+      "sha256": "756718d1b0346afa814d02273ff4f14b4f606f14f1f54a0d7a0997b69aaf4e48"
+    },
+    {
+      "path": "independent-review/MANIFEST.md",
+      "bytes": 823,
+      "sha256": "e9805f71528ef97a20e54ef2d6410f4c0ce5984fbe19e97782bddb232684626b"
+    },
+    {
+      "path": "independent-review/ALIGNMENT.json",
+      "bytes": 5535,
+      "sha256": "72aa53fa45368d1672448989d3005132722767ab39f12feeab60e156e8170267"
+    },
+    {
+      "path": "independent-review/SOURCE-SEARCHES.json",
+      "bytes": 9517,
+      "sha256": "227605e0e6c7f6bea274fb0b0a681b4fe5dc94957d956eee4a0f3eba98ee1334"
+    },
+    {
+      "path": "independent-review/WORKSPACE-DRIFT.json",
+      "bytes": 900,
+      "sha256": "cb128d89412e714793992872ed9e1ffd915fa913ab6f5de18752ddcfbc15553b"
+    },
+    {
+      "path": "independent-review/run-probe-v2.py",
+      "bytes": 1869,
+      "sha256": "a0d015423528de2ce522932a823a339875ae19fa7161ab9091698e3086c1235a"
+    },
+    {
+      "path": "independent-review/fixtures/actual-outcome-chain.cjs",
+      "bytes": 4784,
+      "sha256": "b5b33723d75d811fa5bed3213f9c125cd89292a79d19c21b351cf9fbd02f5594"
+    },
+    {
+      "path": "independent-review/fixtures/restore-and-probe-v2.py",
+      "bytes": 2430,
+      "sha256": "f035389603974f2532768291ec756d25e295d7a31802f3e57c96cf96e2cadbd8"
+    },
+    {
+      "path": "independent-review/runs/base/receipt.json",
+      "bytes": 1276,
+      "sha256": "d5daf4a19dedc785910d92d3a07e11fda4c37003e76e90551014254f787d0f44"
+    },
+    {
+      "path": "independent-review/runs/candidate/receipt.json",
+      "bytes": 1281,
+      "sha256": "4e129d186f62b35019b39b6f7db54c8b4d111e989252f4411d23f2333fa6a9eb"
+    },
+    {
+      "path": "independent-review/runs/base-v2/receipt.json",
+      "bytes": 1285,
+      "sha256": "cb7f3265ead7f05e7eb638de506627f3ccd897031cd37a6a3d6cab501ebd9df4"
+    },
+    {
+      "path": "independent-review/runs/base-v2/result.json",
+      "bytes": 6046,
+      "sha256": "2b893a43d0cbaa2db2c94cd220c456bf5f779a7598b176ad3cb2f1fef46429d9"
+    },
+    {
+      "path": "independent-review/runs/candidate-v2/receipt.json",
+      "bytes": 1291,
+      "sha256": "9b18048884efadbf5b724da7088b7c554e5d77d8f293128eef4b0d21eaad7db8"
+    },
+    {
+      "path": "independent-review/runs/candidate-v2/result.json",
+      "bytes": 26337,
+      "sha256": "76ce9093b478c5c524ada8f943c287619c5a55db4d4e62b131010d3c6b099048"
+    }
+  ],
+  "rawEvidence": "Full reviewer freeze retains hashes of all 43 local files; source overlays and full raw replay output remain local, not published",
+  "runtimeActivated": false,
+  "rawPatchRetention": "Original patch files remain local and hash-pinned; their blank context lines contain the required unified-diff space. They are not staged as documentation, avoiding whitespace-check false positives without altering frozen evidence."
+}

@@ -1,0 +1,20 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-zero-duration/fixtures/native-zero-duration.py",
+    "--",
+    "python3",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-zero-duration/fixtures/native-zero-duration.py"
+  ],
+  "source": {
+    "base": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+    "terminal": "47d509c85989910d559a33c051b098d0667db4cb",
+    "duration": "b75ad0f66a30802a94b410a3b96ffacadc5b11e3"
+  },
+  "exitCode": 0,
+  "elapsedSeconds": 5.882567882537842,
+  "stdoutSha256": "70670e3a1917a1d9638fe5c3d9232b5506413916347d3bedda423491f1885714",
+  "stderrSha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+}

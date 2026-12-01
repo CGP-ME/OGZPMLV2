@@ -1,0 +1,15 @@
+{
+  "verifiedUtc": "2026-12-01T09:57:31.829750+00:00",
+  "sourceAndFixtureHashesMatch": true,
+  "chainMethodsReplaced": false,
+  "baseOutcomes": 2,
+  "candidateOutcomes": 26,
+  "chainCasesPerVariant": 14,
+  "directCompatibilityCasesPerVariant": 4,
+  "zeroDurationTrainingSamplesPerVariant": 20,
+  "candidateZeroWinsConfidence": 1,
+  "candidateZeroLossesConfidence": 0,
+  "setupFailuresPreserved": 2,
+  "successfulIsolatedMethodRuns": 2,
+  "fullExecutionLifecycleRun": false
+}

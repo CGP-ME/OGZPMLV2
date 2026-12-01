@@ -1,0 +1,17 @@
+{
+  "baseCommit": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+  "candidateTree": "b75ad0f66a30802a94b410a3b96ffacadc5b11e3",
+  "files": {
+    "core/OrderExecutor.js": {
+      "baseSha256": "be3751e7bf8293ef96dad8f763103b0e0d3abc029bec9c1148e29dd698a8a0b1",
+      "candidateSha256": "8826e7867076aaa3194b1a22c75884cdde40e9f96cb9179c721b8f0c729b813a"
+    },
+    "core/UnifiedPatternMemory.js": {
+      "baseSha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+      "candidateSha256": "4b097815f60dc7b86400babd89eb34ca6faabf3370bfb90e73c86e0df29ecf73"
+    }
+  },
+  "scope": "Retain actual zero elapsed holding duration; do not classify it as missing outcome data or invent positive duration",
+  "hostSourceChanged": false,
+  "sharedIndexChanged": false
+}

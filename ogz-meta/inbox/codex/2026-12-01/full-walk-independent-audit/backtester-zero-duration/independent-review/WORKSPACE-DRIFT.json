@@ -1,0 +1,16 @@
+{
+  "observedUtc": "2026-12-01T09:57:31.760141+00:00",
+  "currentHead": "e6859fa6637ccec31575fd6172c895a77f19b5cf",
+  "currentBranch": "codex/archive-legacy-env",
+  "cachedDiffNames": [],
+  "observedSourceChanges": [
+    {
+      "path": "core/StateManager.js",
+      "before": "9eb964c9622d1b4ec899b70fb4c84202e165d2a228dc65e3d047bd2d84ecccaf",
+      "after": "94d1c878d1f1dc1e72f4474b344428faf405ac130aa88bb2022818b485a1fd28"
+    }
+  ],
+  "parentCustodyNotice": "Parent reported applying/staging its independently reviewed fill-time candidate in core/StateManager.js at 09:49:54 UTC. Both completed probes ended at 09:49:17 UTC and explicitly restored the pinned StateManager dependency. No unrelated clock-review content was read.",
+  "hostApplicationConfigurationIndexOrGitWritesByThisSeat": false,
+  "feeAuthorManifestSha256": "16028a513810dc59b845be9438bf95ac25140d309cfcf4b2154355504060892d"
+}

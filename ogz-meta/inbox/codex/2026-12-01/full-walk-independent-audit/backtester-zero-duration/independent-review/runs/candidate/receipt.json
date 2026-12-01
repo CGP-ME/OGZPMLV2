@@ -1,0 +1,24 @@
+{
+  "variant": "candidate",
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-zero-duration/independent-review/fixtures/restore-and-probe.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-zero-duration/independent-review/fixtures/actual-outcome-chain.cjs",
+    "--",
+    "python3",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-zero-duration/independent-review/fixtures/restore-and-probe.py"
+  ],
+  "startedUtc": "2026-12-01T09:48:41.540214+00:00",
+  "finishedUtc": "2026-12-01T09:48:42.398104+00:00",
+  "exitCode": 1,
+  "stdinSha256": "5918e97a94de643c12c16a081639f4f17dff46c0a9e8592cc32f4ea958a72304",
+  "fixtureHashes": {
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-zero-duration/independent-review/fixtures/restore-and-probe.py": "4b51efc34ddc8b50f1a2c420eaebaab7fae9928b0cd1a4aefd8cc528c0cf2fa2",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-zero-duration/independent-review/fixtures/actual-outcome-chain.cjs": "b5b33723d75d811fa5bed3213f9c125cd89292a79d19c21b351cf9fbd02f5594"
+  },
+  "stdoutBytes": 2934,
+  "stderrBytes": 1226
+}

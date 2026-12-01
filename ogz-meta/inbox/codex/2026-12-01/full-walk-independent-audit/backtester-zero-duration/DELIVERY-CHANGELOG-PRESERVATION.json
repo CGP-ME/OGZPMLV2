@@ -1,0 +1,7 @@
+{
+  "headBefore": "e6859fa6637ccec31575fd6172c895a77f19b5cf",
+  "beforeWorktreeSha256": "c2e3f17db2c81609e8008bdac1a5448d6746ca6bc111802b288fc5d3b7d8e329",
+  "afterWorktreeSha256": "9a8c9ce49e067e10b4e4a1185419daeb8b9cabfd76e112ff7e7bbdd3beaa696c",
+  "preexistingWorktreeIsExactSuffix": true,
+  "stagedOnlyOwnEntryPlusCommittedChangelog": true
+}

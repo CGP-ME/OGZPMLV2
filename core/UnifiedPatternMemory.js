@@ -1040,7 +1040,7 @@ class UnifiedPatternMemory {
       const exitReason = typeof result.exitReason === 'string' ? result.exitReason.trim() : '';
       const strategy = typeof result.strategy === 'string' ? result.strategy.trim() : '';
       if (!Number.isFinite(result.pnl) || !Number.isFinite(result.holdTimeMs) ||
-          result.holdTimeMs <= 0 || !exitReason || !strategy) {
+          result.holdTimeMs < 0 || !exitReason || !strategy) {
         return false;
       }
       return this.recordOutcome(features, {

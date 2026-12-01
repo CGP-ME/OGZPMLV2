@@ -1,0 +1,269 @@
+{
+  "variant": "base",
+  "methodsUnmodified": true,
+  "sourceRef": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+  "scope": {
+    "symbol": "TSLA",
+    "brokerId": "alpaca",
+    "accountId": "backtest",
+    "accountIdSource": "backtest",
+    "assetClass": "stocks",
+    "executionMode": "backtest",
+    "timeframe": "15m",
+    "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m"
+  },
+  "cases": [
+    {
+      "name": "zero_profit",
+      "accepted": false,
+      "outcomeDelta": 0,
+      "stats": null
+    },
+    {
+      "name": "zero_loss",
+      "accepted": false,
+      "outcomeDelta": 0,
+      "stats": null
+    },
+    {
+      "name": "zero_flat",
+      "accepted": false,
+      "outcomeDelta": 0,
+      "stats": null
+    },
+    {
+      "name": "positive_one_ms",
+      "accepted": true,
+      "outcomeDelta": 1,
+      "stats": {
+        "timesSeen": 0,
+        "wins": 1,
+        "losses": 0,
+        "totalPnL": 0.5,
+        "results": [
+          {
+            "timestamp": 1796118557768,
+            "pnl": 0.5,
+            "success": true
+          }
+        ],
+        "firstSeen": 1796118557768,
+        "lastSeen": 1796118557768
+      }
+    },
+    {
+      "name": "negative",
+      "accepted": false,
+      "outcomeDelta": 0,
+      "stats": null
+    },
+    {
+      "name": "null",
+      "accepted": false,
+      "outcomeDelta": 0,
+      "stats": null
+    },
+    {
+      "name": "undefined",
+      "accepted": false,
+      "outcomeDelta": 0,
+      "stats": null
+    },
+    {
+      "name": "nan",
+      "accepted": false,
+      "outcomeDelta": 0,
+      "stats": null
+    },
+    {
+      "name": "infinity",
+      "accepted": false,
+      "outcomeDelta": 0,
+      "stats": null
+    },
+    {
+      "name": "numeric_string",
+      "accepted": false,
+      "outcomeDelta": 0,
+      "stats": null
+    },
+    {
+      "name": "missing_strategy",
+      "accepted": false,
+      "outcomeDelta": 0,
+      "stats": null
+    },
+    {
+      "name": "missing_scope",
+      "accepted": false,
+      "outcomeDelta": 0,
+      "stats": null
+    },
+    {
+      "name": "missing_features",
+      "accepted": false,
+      "outcomeDelta": 0,
+      "stats": null
+    },
+    {
+      "name": "nonfinite_pnl",
+      "accepted": false,
+      "outcomeDelta": 0,
+      "stats": null
+    }
+  ],
+  "direct": [
+    {
+      "name": "zero",
+      "accepted": false
+    },
+    {
+      "name": "positive",
+      "accepted": true
+    },
+    {
+      "name": "negative",
+      "accepted": false
+    },
+    {
+      "name": "nan",
+      "accepted": false
+    }
+  ],
+  "confidence": [
+    {
+      "label": "wins",
+      "samples": 10,
+      "learned": null
+    },
+    {
+      "label": "losses",
+      "samples": 10,
+      "learned": null
+    }
+  ],
+  "stats": {
+    "total": 2,
+    "learning": 2,
+    "neutral": 0,
+    "promoted": 0,
+    "quarantined": 0,
+    "totalObservations": 0,
+    "totalOutcomes": 2,
+    "exactMatches": 0,
+    "dtwMatches": 0
+  },
+  "rejectedSinceHealth": 32,
+  "patternCheckerTradeResults": 1,
+  "patterns": {
+    "backtest:alpaca:backtest:stocks:TSLA:15m:80e41b1aa6c7": {
+      "signature": "backtest:alpaca:backtest:stocks:TSLA:15m:80e41b1aa6c7",
+      "features": [
+        4,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9
+      ],
+      "symbol": "TSLA",
+      "brokerId": "alpaca",
+      "accountId": "backtest",
+      "accountIdSource": "backtest",
+      "assetClass": "stocks",
+      "executionMode": "backtest",
+      "timeframe": "15m",
+      "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+      "scopeKeyVersion": 2,
+      "scopeComplete": true,
+      "status": "learning",
+      "timesSeen": 0,
+      "wins": 1,
+      "losses": 0,
+      "totalPnL": 0.5,
+      "winRate": 1,
+      "avgPnL": 0.5,
+      "firstSeen": 1796118557768,
+      "lastSeen": 1796118557768,
+      "lastOutcome": 1796118557768,
+      "promotedAt": null,
+      "quarantinedAt": null,
+      "outcomes": [
+        {
+          "timestamp": 1796118557768,
+          "pnl": 0.5,
+          "pnlPercent": 0.5,
+          "holdTimeMs": 1,
+          "exitReason": "synthetic_exit",
+          "strategy": "SyntheticStrategy",
+          "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+          "symbol": "TSLA",
+          "brokerId": "alpaca",
+          "accountId": "backtest",
+          "assetClass": "stocks",
+          "executionMode": "backtest",
+          "timeframe": "15m",
+          "isWin": true
+        }
+      ]
+    },
+    "backtest:alpaca:backtest:stocks:TSLA:15m:44f3d1e50716": {
+      "signature": "backtest:alpaca:backtest:stocks:TSLA:15m:44f3d1e50716",
+      "features": [
+        51,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9
+      ],
+      "symbol": "TSLA",
+      "brokerId": "alpaca",
+      "accountId": "backtest",
+      "accountIdSource": "backtest",
+      "assetClass": "stocks",
+      "executionMode": "backtest",
+      "timeframe": "15m",
+      "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+      "scopeKeyVersion": 2,
+      "scopeComplete": true,
+      "status": "learning",
+      "timesSeen": 0,
+      "wins": 1,
+      "losses": 0,
+      "totalPnL": 0.5,
+      "winRate": 1,
+      "avgPnL": 0.5,
+      "firstSeen": 1796118557771,
+      "lastSeen": 1796118557771,
+      "lastOutcome": 1796118557771,
+      "promotedAt": null,
+      "quarantinedAt": null,
+      "outcomes": [
+        {
+          "timestamp": 1796118557771,
+          "pnl": 0.5,
+          "pnlPercent": 0.5,
+          "holdTimeMs": 1,
+          "exitReason": "synthetic_exit",
+          "strategy": "SyntheticStrategy",
+          "scopeKey": "backtest:alpaca:backtest:stocks:TSLA:15m",
+          "symbol": "TSLA",
+          "brokerId": "alpaca",
+          "accountId": "backtest",
+          "assetClass": "stocks",
+          "executionMode": "backtest",
+          "timeframe": "15m",
+          "isWin": true
+        }
+      ]
+    }
+  },
+  "limitation": "Actual outcome methods with synthetic DTOs; no full broker or replay close was executed."
+}

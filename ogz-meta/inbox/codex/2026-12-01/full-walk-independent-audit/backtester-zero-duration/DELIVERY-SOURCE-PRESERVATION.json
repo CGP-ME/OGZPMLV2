@@ -1,0 +1,20 @@
+{
+  "headBefore": "e6859fa6637ccec31575fd6172c895a77f19b5cf",
+  "candidateTree": "b75ad0f66a30802a94b410a3b96ffacadc5b11e3",
+  "files": [
+    {
+      "path": "core/OrderExecutor.js",
+      "beforeWorktreeSha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+      "afterWorktreeSha256": "80b1df2e462a8c43b1cd181daf257ff3330c4fbbeddafad6096c2645d73e6d74",
+      "stagedReviewedSha256": "8826e7867076aaa3194b1a22c75884cdde40e9f96cb9179c721b8f0c729b813a",
+      "reversingOnlyOwnEditRestoresExactWorktree": true
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "beforeWorktreeSha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+      "afterWorktreeSha256": "4b097815f60dc7b86400babd89eb34ca6faabf3370bfb90e73c86e0df29ecf73",
+      "stagedReviewedSha256": "4b097815f60dc7b86400babd89eb34ca6faabf3370bfb90e73c86e0df29ecf73",
+      "reversingOnlyOwnEditRestoresExactWorktree": true
+    }
+  ]
+}

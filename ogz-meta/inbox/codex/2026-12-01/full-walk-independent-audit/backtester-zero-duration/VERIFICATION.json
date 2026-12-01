@@ -1,0 +1,23 @@
+{
+  "tradeEconomicsUnchanged": true,
+  "trades": 50,
+  "terminalTrades": [
+    {
+      "entryTime": "2025-01-10T08:15:00.000Z",
+      "exitTime": "2025-01-10T08:15:00.000Z",
+      "direction": "long",
+      "entryPrice": 105.63124625426062,
+      "exitPrice": 105.52566779723489,
+      "rawPnlDollars": -0.21115691405145756,
+      "feesDollars": 1.5,
+      "netPnlDollars": -1.7111569140514575,
+      "exitOrderQuantity": 2,
+      "holdTimeMinutes": 0,
+      "exitReason": "BACKTEST_END_CLOSE"
+    }
+  ],
+  "beforePatternStats": [],
+  "afterPatternStats": [],
+  "beforeHoldRejections": 1,
+  "afterHoldRejections": 0
+}
