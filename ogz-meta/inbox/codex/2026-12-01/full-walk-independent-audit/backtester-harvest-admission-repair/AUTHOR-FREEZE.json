@@ -1,0 +1,331 @@
+{
+  "frozenAtUtc": "2026-12-01T23:43:32.410707+00:00",
+  "kind": "Author source/evidence freeze; independent review and delivery not claimed",
+  "head": "6d969a192b11816d86e24eb311cf5f0fd7c8afec",
+  "branch": "codex/archive-legacy-env",
+  "artifacts": [
+    {
+      "path": "BASELINE-AND-CONTINUITY.json",
+      "bytes": 4102,
+      "sha256": "17a2ec89a33f52e31e7b6c17adf1067d8d66ef9c7244e15df8965c035e5f772f",
+      "localOnly": false
+    },
+    {
+      "path": "CANDIDATE-01.patch",
+      "bytes": 13844,
+      "sha256": "34a410632f7c2678aecfe098bfa44459fe9c435c1d79514394067cffd3341a19",
+      "localOnly": false
+    },
+    {
+      "path": "CANDIDATE-01-SOURCE.json",
+      "bytes": 908,
+      "sha256": "f5c3b1f9d0cf7061d47dae0d25f7eb5c0710b8557f7295b11c99070955f0fa80",
+      "localOnly": false
+    },
+    {
+      "path": "CANDIDATE-AND-PROOF-PLAN.md",
+      "bytes": 5779,
+      "sha256": "66a4c890def22ec7720e16be0d6d05d98a1f8fef6e71a205e249b66509a49a93",
+      "localOnly": false
+    },
+    {
+      "path": "FIXTURE-DEPENDENCIES.json",
+      "bytes": 2195,
+      "sha256": "0adb1865e1480d17d999e50348990df11eccd7386cc683ad8d01d409293ecd5d",
+      "localOnly": false
+    },
+    {
+      "path": "capture-run.py",
+      "bytes": 4093,
+      "sha256": "f737649e4053524d33caa36c485f4c2308d06435184dc9e24d91a93304d6b9ad",
+      "localOnly": false
+    },
+    {
+      "path": "RESULTS.md",
+      "bytes": 6252,
+      "sha256": "122f3dfd712d836f81f7603e6b45bb13ddeb886de24cc4c18805eefdfc24431e",
+      "localOnly": false
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "bytes": 2301,
+      "sha256": "e850b62fb44dc3d81a381b45e5cc23df5eeb85dc60a123330d25429905f6c9a2",
+      "localOnly": false
+    },
+    {
+      "path": "ATTEMPTS.json",
+      "bytes": 491,
+      "sha256": "519ef2633243e0e37436d77983145058fbb275b162e8a96d4ec91192fac8f34d",
+      "localOnly": false
+    },
+    {
+      "path": "EVIDENCE-INDEX.json",
+      "bytes": 2046,
+      "sha256": "f31043a2b6c5d398ef568749df8b4898aa6853d919ce70e08d2e1388b2c5d375",
+      "localOnly": false
+    },
+    {
+      "path": "MANIFEST.md",
+      "bytes": 1426,
+      "sha256": "3b5cf9a32d2dd4bb3409c8642a0f5a04b489cdf6191c0c71c53db76557d643cc",
+      "localOnly": false
+    },
+    {
+      "path": "DELIVERY-ALLOWLIST.json",
+      "bytes": 3380,
+      "sha256": "f1557013b67fd17367d8e2ac7f647600d2bba4fe2477df6e99704334839db070",
+      "localOnly": false
+    },
+    {
+      "path": "fixtures/admission.cjs",
+      "bytes": 12765,
+      "sha256": "4378fa5dca59d34d76e64fef9c9f1d6f396c3f66f4c1ac958fea92fd0e967780",
+      "localOnly": false
+    },
+    {
+      "path": "fixtures/inputs.json",
+      "bytes": 1081218,
+      "sha256": "b83bdc1a194f8b123cbb72d12546c2e727de67fccc1ffb3e9046c62764cb4a8d",
+      "localOnly": false
+    },
+    {
+      "path": "baseline/tools/matrix-sweep.js",
+      "bytes": 61015,
+      "sha256": "df9016ea62a5faf74907867007bdba9022f0ee013efb2c6f1c7a611e9f7e0579",
+      "localOnly": true
+    },
+    {
+      "path": "baseline/tools/harvest-pattern-pack.js",
+      "bytes": 11531,
+      "sha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+      "localOnly": true
+    },
+    {
+      "path": "runs/behavior-01/command.json",
+      "bytes": 1320,
+      "sha256": "f8f7ff1de4ab2654688d839aed9bc5a8b767369b5c6e2553f300ff5b8199f0c6",
+      "localOnly": false
+    },
+    {
+      "path": "runs/behavior-01/receipt.json",
+      "bytes": 1858,
+      "sha256": "655346ced082e0710c9043a968432e37630b53fa3be1d8254da62831760c3aec",
+      "localOnly": false
+    },
+    {
+      "path": "runs/behavior-01/stdout.log",
+      "bytes": 1045757,
+      "sha256": "6eb6e905f3d35eb3a14747952d8852fc7239a6ff057a9ccc2d8466a0468f931c",
+      "localOnly": false
+    },
+    {
+      "path": "runs/behavior-01/stderr.log",
+      "bytes": 219,
+      "sha256": "04e1122e035d1c47133378df8c9e695ca10e3c19f31a246ec470c05b4f50861e",
+      "localOnly": false
+    },
+    {
+      "path": "runs/behavior-01/admission.cjs",
+      "bytes": 12765,
+      "sha256": "4378fa5dca59d34d76e64fef9c9f1d6f396c3f66f4c1ac958fea92fd0e967780",
+      "localOnly": false
+    },
+    {
+      "path": "runs/behavior-01/capture-run.py",
+      "bytes": 4093,
+      "sha256": "f737649e4053524d33caa36c485f4c2308d06435184dc9e24d91a93304d6b9ad",
+      "localOnly": false
+    },
+    {
+      "path": "runs/behavior-01/EXPORTS.json",
+      "bytes": 5134,
+      "sha256": "c5d0b1ea133ed31a2a499ff11a1074f862fe06977cf53f998a807336c3b2ee0f",
+      "localOnly": false
+    },
+    {
+      "path": "runs/behavior-01/artifacts/accepted-zero/harvest/matrix/pattern-harvest-report.json",
+      "bytes": 598,
+      "sha256": "3b911ed530d0b7b324c8f5dcc89a649ba426b2c666017a0dab5dc0a55dd1e075",
+      "localOnly": false
+    },
+    {
+      "path": "runs/behavior-01/artifacts/accepted-zero/harvest/matrix/pattern-pack.json",
+      "bytes": 280,
+      "sha256": "3038065b66dbc0dcc25bfb2729764b9dd1c1ea1ca3586aacde952a1b52918791",
+      "localOnly": false
+    },
+    {
+      "path": "runs/behavior-01/artifacts/accepted-zero/matrix.json",
+      "bytes": 1171,
+      "sha256": "735ad51747dedb012312e606304a1b7da472b1537c34c74e832be4e9f239201f",
+      "localOnly": false
+    },
+    {
+      "path": "runs/behavior-01/artifacts/below-minimum/harvest/matrix/pattern-harvest-report.json",
+      "bytes": 1758,
+      "sha256": "9d819e97af39b782e841f62d515b0a5fc87b020bd98df7ecbc3e595a616a915d",
+      "localOnly": false
+    },
+    {
+      "path": "runs/behavior-01/artifacts/below-minimum/harvest/matrix/pattern-pack.json",
+      "bytes": 281,
+      "sha256": "a22c0a58aab4d914be41d051126d1597fdf717973352a8dd24c34b113d826f62",
+      "localOnly": false
+    },
+    {
+      "path": "runs/behavior-01/artifacts/below-minimum/matrix.json",
+      "bytes": 68561,
+      "sha256": "d9eab2d96932188caa2feecdd0a556e62cd81cff2a13c53e9cbf60f81f3d9bf8",
+      "localOnly": false
+    },
+    {
+      "path": "runs/behavior-01/artifacts/distinct-identities/harvest/matrix/pattern-harvest-report.json",
+      "bytes": 2190,
+      "sha256": "6a2610805256752a417d9ce1a2b19b9d631f470f08596c304e8faf6b2e5e9436",
+      "localOnly": false
+    },
+    {
+      "path": "runs/behavior-01/artifacts/distinct-identities/harvest/matrix/pattern-pack.json",
+      "bytes": 1651,
+      "sha256": "e8270ccfc8ea2f2ceb00bfe7184f35ea2f44b278ddda97662ac7ba64b3d0026a",
+      "localOnly": false
+    },
+    {
+      "path": "runs/behavior-01/artifacts/distinct-identities/matrix.json",
+      "bytes": 136189,
+      "sha256": "dd8d195768c96f2416f1fe4bb79e6a3b85c625469de8937a8d38bfc3ab7c3506",
+      "localOnly": false
+    },
+    {
+      "path": "runs/behavior-01/artifacts/duplicate-reference/harvest/matrix/pattern-harvest-report.json",
+      "bytes": 2268,
+      "sha256": "029e2176881ec4310eac9c8dd0fe1454de2d1bed3e77317e5de34a039131c244",
+      "localOnly": false
+    },
+    {
+      "path": "runs/behavior-01/artifacts/duplicate-reference/harvest/matrix/pattern-pack.json",
+      "bytes": 1651,
+      "sha256": "df9f8f2628ac84576b47a9e09a97b819343b6e43c20c194458721f6cd7bf57d4",
+      "localOnly": false
+    },
+    {
+      "path": "runs/behavior-01/artifacts/duplicate-reference/matrix.json",
+      "bytes": 136406,
+      "sha256": "7ffdf05911fd85c5a15f43bd5f67e0cfa6e00a94f255f5497f8bc281bf03f3ff",
+      "localOnly": false
+    },
+    {
+      "path": "runs/behavior-01/artifacts/filesystem-failure/matrix.json",
+      "bytes": 67770,
+      "sha256": "ab6a13563abd75feb3558ddc64d940e6e4cd4c1d48f1374b0fa59f0448b2b30e",
+      "localOnly": false
+    },
+    {
+      "path": "runs/behavior-01/artifacts/genuine/harvest/matrix/pattern-harvest-report.json",
+      "bytes": 1758,
+      "sha256": "ce945e2b950ec3245a89e22072f4f4a4af3c3a081e32ae681f2c2c72f312792f",
+      "localOnly": false
+    },
+    {
+      "path": "runs/behavior-01/artifacts/genuine/harvest/matrix/pattern-pack.json",
+      "bytes": 1651,
+      "sha256": "2b05e1cf3c44356acd87bc566432c0067b35b0007952b82ce2351e63776ba565",
+      "localOnly": false
+    },
+    {
+      "path": "runs/behavior-01/artifacts/genuine/matrix.json",
+      "bytes": 68549,
+      "sha256": "a64ab81fe8a00e24b278e1e26d32597effb841d5feac64fe2ceff74c38ff5d1d",
+      "localOnly": false
+    },
+    {
+      "path": "runs/behavior-01/artifacts/manual-after/pack.json",
+      "bytes": 1651,
+      "sha256": "0ac32df47e9bce398e89e447f0562fafbe155683344a73a4996b8064d3611104",
+      "localOnly": false
+    },
+    {
+      "path": "runs/behavior-01/artifacts/manual-after/pattern-harvest-report.json",
+      "bytes": 1151,
+      "sha256": "c63241ff5aef4bb5688e5edbbe5b6751bc6f9d6bec816ed5e825421a997bf20f",
+      "localOnly": false
+    },
+    {
+      "path": "runs/behavior-01/artifacts/manual-before/pack.json",
+      "bytes": 1651,
+      "sha256": "63e2008e5b67b6ea41da086917dd9f459e43c17f984579a4417ee5821632f66b",
+      "localOnly": false
+    },
+    {
+      "path": "runs/behavior-01/artifacts/manual-before/pattern-harvest-report.json",
+      "bytes": 1078,
+      "sha256": "b0c857fbae3f6480add46c793b1fb4f8036d21ab20b562d2ad79ce2336f59ec0",
+      "localOnly": false
+    },
+    {
+      "path": "runs/behavior-01/artifacts/mixed-after/harvest/matrix/pattern-harvest-report.json",
+      "bytes": 2413,
+      "sha256": "cf798ac00e0f0068015303d7aac9653632b3374124b086f57f0c99d9e2b2ce2c",
+      "localOnly": false
+    },
+    {
+      "path": "runs/behavior-01/artifacts/mixed-after/harvest/matrix/pattern-pack.json",
+      "bytes": 1651,
+      "sha256": "89046cd322309af22217db1b0976ab7c24cc84194eec1c0a3f2351b964fb4c71",
+      "localOnly": false
+    },
+    {
+      "path": "runs/behavior-01/artifacts/mixed-after/matrix.json",
+      "bytes": 136541,
+      "sha256": "dfe7c985d86c67bd75145252dca92fab5e411af3a5598ac3d87db1d047e5954f",
+      "localOnly": false
+    },
+    {
+      "path": "runs/behavior-01/artifacts/mixed-before/pack.json",
+      "bytes": 1652,
+      "sha256": "41de03eac53785558ffaf7153f821b122817793f3b48d488ef5c8f56cae65342",
+      "localOnly": false
+    },
+    {
+      "path": "runs/behavior-01/artifacts/mixed-before/pattern-harvest-report.json",
+      "bytes": 1078,
+      "sha256": "d9a48614cfef4c2dbc17a4952d9e43aadfe9ee9e79a097121502a38e7aa60eb9",
+      "localOnly": false
+    },
+    {
+      "path": "runs/behavior-01/artifacts/mixed-input/run-synthetic-failed-worker-retained-outcomes/report-native-streams.json",
+      "bytes": 52709,
+      "sha256": "0e0257af826ff2d857bda1868b6436eb9617beeea4b02e9d1170608fea13257d",
+      "localOnly": false
+    },
+    {
+      "path": "runs/behavior-01/artifacts/no-eligible/harvest/matrix/pattern-harvest-report.json",
+      "bytes": 1054,
+      "sha256": "ee98e57d2dac6997d6bd473a0c35ef8c2d52aa58fd12deaa2e7ee9b9d76868b8",
+      "localOnly": false
+    },
+    {
+      "path": "runs/behavior-01/artifacts/no-eligible/matrix.json",
+      "bytes": 68662,
+      "sha256": "f637ade5d894dbe3c3f63d5165cdf385d5a36f2c4dc33c105cb73f9f65be1b38",
+      "localOnly": false
+    },
+    {
+      "path": "runs/behavior-01/artifacts/observations.json",
+      "bytes": 14559,
+      "sha256": "ad70d2da3ae0bc8a55f12687e8bf4516887f15d4c368e86b1270af5387b1aff8",
+      "localOnly": false
+    }
+  ],
+  "artifactCount": 52,
+  "totalBytes": 3063074,
+  "deliveryAllowlist": "DELIVERY-ALLOWLIST.json",
+  "sourcePins": {
+    "tools/matrix-sweep.js": "351d772933d723ca6c1310562ec465e2874c6ecc55007594e6eee84d06b743bb",
+    "tools/harvest-pattern-pack.js": "d443accfbea693ad062a30a04a1d46b65712aaac6d6c39f5b4a79822ab272804"
+  },
+  "execution": "One isolated fixture attempt, actual launcher/fixture exit 0, 29 exported artifacts, no new native workers; synthetic metadata and source-only CLI behavior labelled.",
+  "priorPreparationArtifactsVerifiedUnchanged": 24,
+  "comparisonStatus": "Independent reviewer packet not read; parent-owned candidate pin and all reviewer files excluded.",
+  "exclusions": "The freeze does not hash itself or any unlisted file."
+}

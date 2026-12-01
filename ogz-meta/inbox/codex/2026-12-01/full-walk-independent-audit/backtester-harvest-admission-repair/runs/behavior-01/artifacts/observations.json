@@ -1,0 +1,306 @@
+{
+  "checks": [
+    "manual evidence basis is explicitly unvetted",
+    "genuine four close outcomes retained",
+    "genuine net reconciles",
+    "genuine identity preserved",
+    "accepted handoff does not scan files",
+    "real predicate excludes synthetic failed metadata",
+    "baseline includes failed and copied rows",
+    "selected handoff excludes failed and arbitrary copied rows",
+    "original failed reason preserved",
+    "failed summary retains worker tag identity",
+    "same normalized report reference counted once",
+    "separate supplied identities with equal outcomes both counted",
+    "no eligible input skips pack",
+    "eligible zero is completed with an empty pack",
+    "below minimum retains accepted outcomes and writes empty patterns",
+    "actual filesystem refusal persists failed status",
+    "synthetic bank sentinels unchanged"
+  ],
+  "cases": [
+    {
+      "name": "genuine-and-manual-compatibility",
+      "evidenceKind": "Actual saved native outcomes; actual production function replay only",
+      "value": {
+        "result": {
+          "patterns": 3,
+          "antiPatterns": 0,
+          "totalTrades": 4,
+          "scannedFiles": 0,
+          "skippedFiles": 0,
+          "dimensionCount": 3,
+          "outputPath": "/tmp/harvest-admission-proof/genuine/harvest/matrix/pattern-pack.json",
+          "reportPath": "/tmp/harvest-admission-proof/genuine/harvest/matrix/pattern-harvest-report.json",
+          "status": "completed",
+          "evidenceBasis": "matrix_accepted_results",
+          "eligibleReportCount": 1,
+          "contributedCloseOutcomes": 4,
+          "selectedReports": [
+            {
+              "reportPath": "/tmp/matrix-nonzero/results/runs/1796161359465-17-matrix-1796161357072-pbgm-1a95e9e1-3a14-4036-a47d-be9643913ddf/report-native-streams.json",
+              "reportTag": "matrix-1796161357072-pbgm",
+              "datasetSha256": "bfe1be6ed60794b7869b1df4cc91ee8ca57cad76236a7c0c38b376504ee39837",
+              "configurationFingerprint": "c3126d1cbcb8a038d6d12b3de7c81ad8f982137dcde22ee0a5d4deb68ac6bfaa",
+              "descriptorHash": "a4c038e980bc638d932947b561b0dd6c3467ddda1cf605de85038917ef24ed1f"
+            }
+          ],
+          "duplicateReports": [],
+          "excludedReports": []
+        },
+        "rawNet": 3.7121000000005893,
+        "aggregateNet": 3.7121000000005893,
+        "originalFees": 4.5
+      }
+    },
+    {
+      "name": "failed-and-arbitrary-copy",
+      "evidenceKind": "Synthetic failure metadata and copied genuine rows; admission proof only",
+      "value": {
+        "before": {
+          "patterns": 3,
+          "antiPatterns": 0,
+          "totalTrades": 12,
+          "scannedFiles": 3,
+          "skippedFiles": 0,
+          "dimensionCount": 3,
+          "outputPath": "/tmp/harvest-admission-proof/mixed-before/pack.json",
+          "reportPath": "/tmp/harvest-admission-proof/mixed-before/pattern-harvest-report.json"
+        },
+        "after": {
+          "patterns": 3,
+          "antiPatterns": 0,
+          "totalTrades": 4,
+          "scannedFiles": 0,
+          "skippedFiles": 0,
+          "dimensionCount": 3,
+          "outputPath": "/tmp/harvest-admission-proof/mixed-after/harvest/matrix/pattern-pack.json",
+          "reportPath": "/tmp/harvest-admission-proof/mixed-after/harvest/matrix/pattern-harvest-report.json",
+          "status": "completed",
+          "evidenceBasis": "matrix_accepted_results",
+          "eligibleReportCount": 1,
+          "contributedCloseOutcomes": 4,
+          "selectedReports": [
+            {
+              "reportPath": "/tmp/matrix-nonzero/results/runs/1796161359465-17-matrix-1796161357072-pbgm-1a95e9e1-3a14-4036-a47d-be9643913ddf/report-native-streams.json",
+              "reportTag": "matrix-1796161357072-pbgm",
+              "datasetSha256": "bfe1be6ed60794b7869b1df4cc91ee8ca57cad76236a7c0c38b376504ee39837",
+              "configurationFingerprint": "c3126d1cbcb8a038d6d12b3de7c81ad8f982137dcde22ee0a5d4deb68ac6bfaa",
+              "descriptorHash": "a4c038e980bc638d932947b561b0dd6c3467ddda1cf605de85038917ef24ed1f"
+            }
+          ],
+          "duplicateReports": [],
+          "excludedReports": [
+            {
+              "reportPath": "/tmp/harvest-admission-proof/mixed-input/run-synthetic-failed-worker-retained-outcomes/report-native-streams.json",
+              "reportTag": "synthetic-failed-worker",
+              "datasetSha256": "bfe1be6ed60794b7869b1df4cc91ee8ca57cad76236a7c0c38b376504ee39837",
+              "configurationFingerprint": "c3126d1cbcb8a038d6d12b3de7c81ad8f982137dcde22ee0a5d4deb68ac6bfaa",
+              "descriptorHash": "a4c038e980bc638d932947b561b0dd6c3467ddda1cf605de85038917ef24ed1f",
+              "error": "Synthetic later processing failure; no worker executed",
+              "exitCode": 1,
+              "exitSignal": null,
+              "workerErrors": 1,
+              "failureStage": null
+            }
+          ]
+        },
+        "failedPath": "/tmp/harvest-admission-proof/mixed-input/run-synthetic-failed-worker-retained-outcomes/report-native-streams.json"
+      }
+    },
+    {
+      "name": "report-identity",
+      "evidenceKind": "Synthetic identity controls; no additional grid worker claimed",
+      "value": {
+        "duplicate": {
+          "patterns": 3,
+          "antiPatterns": 0,
+          "totalTrades": 4,
+          "scannedFiles": 0,
+          "skippedFiles": 0,
+          "dimensionCount": 3,
+          "outputPath": "/tmp/harvest-admission-proof/duplicate-reference/harvest/matrix/pattern-pack.json",
+          "reportPath": "/tmp/harvest-admission-proof/duplicate-reference/harvest/matrix/pattern-harvest-report.json",
+          "status": "completed",
+          "evidenceBasis": "matrix_accepted_results",
+          "eligibleReportCount": 1,
+          "contributedCloseOutcomes": 4,
+          "selectedReports": [
+            {
+              "reportPath": "/tmp/matrix-nonzero/results/runs/1796161359465-17-matrix-1796161357072-pbgm-1a95e9e1-3a14-4036-a47d-be9643913ddf/report-native-streams.json",
+              "reportTag": "matrix-1796161357072-pbgm",
+              "datasetSha256": "bfe1be6ed60794b7869b1df4cc91ee8ca57cad76236a7c0c38b376504ee39837",
+              "configurationFingerprint": "c3126d1cbcb8a038d6d12b3de7c81ad8f982137dcde22ee0a5d4deb68ac6bfaa",
+              "descriptorHash": "a4c038e980bc638d932947b561b0dd6c3467ddda1cf605de85038917ef24ed1f"
+            }
+          ],
+          "duplicateReports": [
+            {
+              "reportPath": "/tmp/matrix-nonzero/results/runs/1796161359465-17-matrix-1796161357072-pbgm-1a95e9e1-3a14-4036-a47d-be9643913ddf/report-native-streams.json",
+              "reportTag": "matrix-1796161357072-pbgm",
+              "datasetSha256": "bfe1be6ed60794b7869b1df4cc91ee8ca57cad76236a7c0c38b376504ee39837",
+              "configurationFingerprint": "c3126d1cbcb8a038d6d12b3de7c81ad8f982137dcde22ee0a5d4deb68ac6bfaa",
+              "descriptorHash": "a4c038e980bc638d932947b561b0dd6c3467ddda1cf605de85038917ef24ed1f"
+            }
+          ],
+          "excludedReports": []
+        },
+        "distinct": {
+          "patterns": 3,
+          "antiPatterns": 0,
+          "totalTrades": 8,
+          "scannedFiles": 0,
+          "skippedFiles": 0,
+          "dimensionCount": 3,
+          "outputPath": "/tmp/harvest-admission-proof/distinct-identities/harvest/matrix/pattern-pack.json",
+          "reportPath": "/tmp/harvest-admission-proof/distinct-identities/harvest/matrix/pattern-harvest-report.json",
+          "status": "completed",
+          "evidenceBasis": "matrix_accepted_results",
+          "eligibleReportCount": 2,
+          "contributedCloseOutcomes": 8,
+          "selectedReports": [
+            {
+              "reportPath": "/tmp/matrix-nonzero/results/runs/1796161359465-17-matrix-1796161357072-pbgm-1a95e9e1-3a14-4036-a47d-be9643913ddf/report-native-streams.json",
+              "reportTag": "matrix-1796161357072-pbgm",
+              "datasetSha256": "bfe1be6ed60794b7869b1df4cc91ee8ca57cad76236a7c0c38b376504ee39837",
+              "configurationFingerprint": "c3126d1cbcb8a038d6d12b3de7c81ad8f982137dcde22ee0a5d4deb68ac6bfaa",
+              "descriptorHash": "a4c038e980bc638d932947b561b0dd6c3467ddda1cf605de85038917ef24ed1f"
+            },
+            {
+              "reportPath": "/tmp/harvest-admission-proof/synthetic-distinct-trial/report.json",
+              "reportTag": "synthetic-distinct-trial",
+              "datasetSha256": "bfe1be6ed60794b7869b1df4cc91ee8ca57cad76236a7c0c38b376504ee39837",
+              "configurationFingerprint": "c3126d1cbcb8a038d6d12b3de7c81ad8f982137dcde22ee0a5d4deb68ac6bfaa",
+              "descriptorHash": "a4c038e980bc638d932947b561b0dd6c3467ddda1cf605de85038917ef24ed1f"
+            }
+          ],
+          "duplicateReports": [],
+          "excludedReports": []
+        }
+      }
+    },
+    {
+      "name": "empty-distinction",
+      "evidenceKind": "Synthetic failed/zero input contracts; genuine rows below an explicit fixture threshold",
+      "value": {
+        "noEligible": {
+          "patterns": 0,
+          "antiPatterns": 0,
+          "totalTrades": 0,
+          "scannedFiles": 0,
+          "skippedFiles": 0,
+          "dimensionCount": 0,
+          "outputPath": null,
+          "reportPath": "/tmp/harvest-admission-proof/no-eligible/harvest/matrix/pattern-harvest-report.json",
+          "status": "skipped_no_eligible_reports",
+          "evidenceBasis": "matrix_accepted_results",
+          "eligibleReportCount": 0,
+          "contributedCloseOutcomes": 0,
+          "selectedReports": [],
+          "duplicateReports": [],
+          "excludedReports": [
+            {
+              "reportPath": "/tmp/harvest-admission-proof/mixed-input/run-synthetic-failed-worker-retained-outcomes/report-native-streams.json",
+              "reportTag": "synthetic-failed-worker",
+              "datasetSha256": "bfe1be6ed60794b7869b1df4cc91ee8ca57cad76236a7c0c38b376504ee39837",
+              "configurationFingerprint": "c3126d1cbcb8a038d6d12b3de7c81ad8f982137dcde22ee0a5d4deb68ac6bfaa",
+              "descriptorHash": "a4c038e980bc638d932947b561b0dd6c3467ddda1cf605de85038917ef24ed1f",
+              "error": "Synthetic later processing failure; no worker executed",
+              "exitCode": 1,
+              "exitSignal": null,
+              "workerErrors": 1,
+              "failureStage": null
+            }
+          ]
+        },
+        "acceptedZero": {
+          "patterns": 0,
+          "antiPatterns": 0,
+          "totalTrades": 0,
+          "scannedFiles": 0,
+          "skippedFiles": 0,
+          "dimensionCount": 0,
+          "outputPath": "/tmp/harvest-admission-proof/accepted-zero/harvest/matrix/pattern-pack.json",
+          "reportPath": "/tmp/harvest-admission-proof/accepted-zero/harvest/matrix/pattern-harvest-report.json",
+          "status": "completed",
+          "evidenceBasis": "matrix_accepted_results",
+          "eligibleReportCount": 1,
+          "contributedCloseOutcomes": 0,
+          "selectedReports": [
+            {
+              "reportPath": "/tmp/harvest-admission-proof/synthetic-zero/report.json",
+              "reportTag": null,
+              "datasetSha256": null,
+              "configurationFingerprint": null,
+              "descriptorHash": null
+            }
+          ],
+          "duplicateReports": [],
+          "excludedReports": []
+        },
+        "belowMinimum": {
+          "patterns": 0,
+          "antiPatterns": 0,
+          "totalTrades": 4,
+          "scannedFiles": 0,
+          "skippedFiles": 0,
+          "dimensionCount": 3,
+          "outputPath": "/tmp/harvest-admission-proof/below-minimum/harvest/matrix/pattern-pack.json",
+          "reportPath": "/tmp/harvest-admission-proof/below-minimum/harvest/matrix/pattern-harvest-report.json",
+          "status": "completed",
+          "evidenceBasis": "matrix_accepted_results",
+          "eligibleReportCount": 1,
+          "contributedCloseOutcomes": 4,
+          "selectedReports": [
+            {
+              "reportPath": "/tmp/matrix-nonzero/results/runs/1796161359465-17-matrix-1796161357072-pbgm-1a95e9e1-3a14-4036-a47d-be9643913ddf/report-native-streams.json",
+              "reportTag": "matrix-1796161357072-pbgm",
+              "datasetSha256": "bfe1be6ed60794b7869b1df4cc91ee8ca57cad76236a7c0c38b376504ee39837",
+              "configurationFingerprint": "c3126d1cbcb8a038d6d12b3de7c81ad8f982137dcde22ee0a5d4deb68ac6bfaa",
+              "descriptorHash": "a4c038e980bc638d932947b561b0dd6c3467ddda1cf605de85038917ef24ed1f"
+            }
+          ],
+          "duplicateReports": [],
+          "excludedReports": []
+        }
+      }
+    },
+    {
+      "name": "filesystem-failure",
+      "evidenceKind": "Actual isolated filesystem refusal; no trading worker failure",
+      "value": {
+        "status": "failed",
+        "evidenceBasis": "matrix_accepted_results",
+        "requestedOutputPath": "/tmp/harvest-admission-proof/filesystem-failure/harvest/matrix/pattern-pack.json",
+        "error": "ENOTDIR: not a directory, mkdir '/tmp/harvest-admission-proof/filesystem-failure/harvest/matrix'"
+      }
+    }
+  ],
+  "options": {
+    "minTrades": 1,
+    "boostThreshold": 0.55,
+    "penaltyThreshold": 0.4,
+    "source": "synthetic-harvest-admission-proof"
+  },
+  "genuineSources": {
+    "actualMatrixReport": {
+      "sha256": "643ab8659fda49b43ffd377dbe8dbfb52beabd7389183aef9d21019624f1e69e",
+      "originalEvidencePath": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/runs/acceptance-01/artifacts/results/matrix-native-streams-bfe1be6ed607-RSI-conf-2026-12-01-1796161359684.json"
+    },
+    "actualNativeReport": {
+      "sha256": "d4063d805b1904cd089d043aa9e8f6449bf42d8b13c147169b0cc4dee87d4d10",
+      "originalEvidencePath": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/runs/acceptance-01/artifacts/results/runs/1796161359465-17-matrix-1796161357072-pbgm-1a95e9e1-3a14-4036-a47d-be9643913ddf/report-native-streams.json"
+    }
+  },
+  "candidateSources": {
+    "tools/matrix-sweep.js": "351d772933d723ca6c1310562ec465e2874c6ecc55007594e6eee84d06b743bb",
+    "tools/harvest-pattern-pack.js": "d443accfbea693ad062a30a04a1d46b65712aaac6d6c39f5b4a79822ab272804"
+  },
+  "restoredCommittedBase": "6d969a192b11816d86e24eb311cf5f0fd7c8afec",
+  "restoredCommittedPaths": [
+    "foundation/ConfigLoader.js",
+    "config/settings.json",
+    "config/internals.json"
+  ],
+  "nativeWorkersExecuted": 0
+}

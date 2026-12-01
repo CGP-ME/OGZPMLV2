@@ -1,0 +1,24 @@
+{
+  "generated": "2026-12-01T23:39:55.770Z",
+  "inputDir": null,
+  "scannedFiles": 0,
+  "skippedFiles": 0,
+  "totalTrades": 0,
+  "dimensionCount": 0,
+  "rawDimensions": [],
+  "status": "completed",
+  "evidenceBasis": "matrix_accepted_results",
+  "eligibleReportCount": 1,
+  "contributedCloseOutcomes": 0,
+  "selectedReports": [
+    {
+      "reportPath": "/tmp/harvest-admission-proof/synthetic-zero/report.json",
+      "reportTag": null,
+      "datasetSha256": null,
+      "configurationFingerprint": null,
+      "descriptorHash": null
+    }
+  ],
+  "duplicateReports": [],
+  "excludedReports": []
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "phase": "independent baseline source conclusion, before author comparison",
+  "frozenAtUtc": "2026-12-01T23:29:36.036834+00:00",
+  "sourceCommit": "f4f92ee6cdd515f8bec2ef5ba63de33e9d2b3b56",
+  "sourceTree": "03c863bacd90accc67759c54a0f98892889bc270",
+  "authorEvidenceRead": false,
+  "targetExecuted": false,
+  "sourceCopiesCreated": false,
+  "artifacts": [
+    {
+      "path": "SOURCE-CONCLUSION.md",
+      "sha256": "1a6e75b32963aa2d5abba830b45debf6439fc719a5656c0cb6ff7850c230ce66",
+      "bytes": 9821,
+      "lines": 19
+    },
+    {
+      "path": "SOURCE-READ-MANIFEST.json",
+      "sha256": "a69bae0b3ee6d48ed2d73a951f506e563e83581a8f71611a736dc8139b7c8100",
+      "bytes": 14620,
+      "lines": 371
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "eb094271408b4c63bf89ace00abeec68e9a77828977643b1650fd4de8753a0aa",
+      "bytes": 1250,
+      "lines": 9
+    }
+  ]
+}

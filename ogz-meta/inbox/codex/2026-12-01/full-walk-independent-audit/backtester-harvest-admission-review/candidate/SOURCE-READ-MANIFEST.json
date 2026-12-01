@@ -1,0 +1,575 @@
+{
+  "schemaVersion": 1,
+  "phase": "independent candidate source conclusion before author evidence",
+  "writtenAtUtc": "2026-12-01T23:42:17.224761+00:00",
+  "candidateTree": "b9c424a217a8ffc6a77dd31d1503979906f14575",
+  "baseCommit": "6d969a192b11816d86e24eb311cf5f0fd7c8afec",
+  "resolvedCandidateTree": "b9c424a217a8ffc6a77dd31d1503979906f14575",
+  "changedPaths": [
+    "tools/harvest-pattern-pack.js",
+    "tools/matrix-sweep.js"
+  ],
+  "alignmentContinuity": {
+    "initialVerificationUtc": "2026-12-01T23:37:30.541277+00:00",
+    "acceptedRecord": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-cell-framing/review/independent-b/candidate/ALIGNMENT-CONTINUITY.json",
+    "acceptedRecordSha256": "dbace689021ef116a3e1e338ce349725ef32c5c09a4dee0fb45d669e5da11431",
+    "allTenUnchangedBeforeCandidateReadingAndAtFreeze": true,
+    "documents": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e",
+        "lines": 233,
+        "acceptedCompleteReadRanges": [
+          [
+            1,
+            233
+          ]
+        ],
+        "unchanged": true
+      },
+      {
+        "path": "ogz-meta/AGENTS.md",
+        "sha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+        "lines": 529,
+        "acceptedCompleteReadRanges": [
+          [
+            1,
+            529
+          ]
+        ],
+        "unchanged": true
+      },
+      {
+        "path": "ogz-meta/Alignment/README.md",
+        "sha256": "191391b82c7c5711cef7a2e443c64fc4e54b13258b4a7c736af2f82126cb7d15",
+        "lines": 175,
+        "acceptedCompleteReadRanges": [
+          [
+            1,
+            175
+          ]
+        ],
+        "unchanged": true
+      },
+      {
+        "path": "ogz-meta/Alignment/TREY-DOCTRINE-FABLE-LANE.md",
+        "sha256": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209",
+        "lines": 81,
+        "acceptedCompleteReadRanges": [
+          [
+            1,
+            81
+          ]
+        ],
+        "unchanged": true
+      },
+      {
+        "path": "ogz-meta/Alignment/TREY-RULINGS.md",
+        "sha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2",
+        "lines": 49,
+        "acceptedCompleteReadRanges": [
+          [
+            1,
+            49
+          ]
+        ],
+        "unchanged": true
+      },
+      {
+        "path": "trai_brain/mercury-bridge/README.md",
+        "sha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a",
+        "lines": 287,
+        "acceptedCompleteReadRanges": [
+          [
+            1,
+            287
+          ]
+        ],
+        "unchanged": true
+      },
+      {
+        "path": "mercury.ignore",
+        "sha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840",
+        "lines": 53,
+        "acceptedCompleteReadRanges": [
+          [
+            1,
+            53
+          ]
+        ],
+        "unchanged": true
+      },
+      {
+        "path": "ogz-meta/ROUTING.md",
+        "sha256": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647",
+        "lines": 24,
+        "acceptedCompleteReadRanges": [
+          [
+            1,
+            24
+          ]
+        ],
+        "unchanged": true
+      },
+      {
+        "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/ALIGNMENT-DISPATCH.md",
+        "sha256": "f9e19b4fa2fea84547ae963f8303faa5de7466981557cc1c0f6725a3500a4c02",
+        "lines": 57,
+        "acceptedCompleteReadRanges": [
+          [
+            1,
+            57
+          ]
+        ],
+        "unchanged": true
+      },
+      {
+        "path": "ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md",
+        "sha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+        "lines": 266,
+        "acceptedCompleteReadRanges": [
+          [
+            1,
+            168
+          ],
+          [
+            234,
+            252
+          ]
+        ],
+        "unchanged": true
+      }
+    ],
+    "rereadRequired": false,
+    "operatingRuleGaps": [],
+    "boundaries": [
+      "Fourth Shape and producer evidence remain binding; no policy invention",
+      "Independent neutral source-first review of one behavior; author evidence withheld until source freeze",
+      "Mercury guide/rules and canonical exclusions remain current; clean-Astra exception does not imply Mercury or a panel",
+      "Assigned review documents only; no source/config/git/provider/paid/runtime/state/bank changes or reads",
+      "No target imports/helpers/tests/new agents; no worktree or branch actions; inherited dirty work preserved"
+    ]
+  },
+  "baselineReadReuse": {
+    "manifest": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-review/baseline/SOURCE-READ-MANIFEST.json",
+    "sha256": "a69bae0b3ee6d48ed2d73a951f506e563e83581a8f71611a736dc8139b7c8100",
+    "basis": "Only twelve unchanged companion source identities reuse already completed source reads; changed Matrix and harvester source/diffs were read anew. Campaign command-builder context is a new pinned read.",
+    "baselineFreezeSha256": "8c76bb25049af8670285b82c6501d8e3513a554c575dc65e7337b4fac4f84657"
+  },
+  "sources": [
+    {
+      "path": "tools/harvest-pattern-pack.js",
+      "blob": "5601342265f4a2ec3056eea07f8903708d63a174",
+      "sha256": "d443accfbea693ad062a30a04a1d46b65712aaac6d6c39f5b4a79822ab272804",
+      "bytes": 14083,
+      "lineCount": 401,
+      "unchangedFromFrozenBaseline": false,
+      "readBasis": "fresh candidate full-context ranges",
+      "fullContextReadRanges": [
+        {
+          "start": 1,
+          "end": 401,
+          "sha256": "d443accfbea693ad062a30a04a1d46b65712aaac6d6c39f5b4a79822ab272804"
+        }
+      ],
+      "baseIdentity": {
+        "blob": "99fc9e819a317ee1e365c4881e2396bf1386df9b",
+        "sha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+        "bytes": 11531,
+        "lines": 333
+      },
+      "fullDiffRead": {
+        "base": "6d969a192b11816d86e24eb311cf5f0fd7c8afec",
+        "candidate": "b9c424a217a8ffc6a77dd31d1503979906f14575",
+        "sha256": "828b0e7c8e21c11e4ea4fdba4b8d52ed2604deb154532f59032f55c85a3076f0",
+        "bytes": 9136,
+        "truncated": false
+      }
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "blob": "213b0dad99319d9fd16655c5af5f697dd1b47b21",
+      "sha256": "351d772933d723ca6c1310562ec465e2874c6ecc55007594e6eee84d06b743bb",
+      "bytes": 61337,
+      "lineCount": 1356,
+      "unchangedFromFrozenBaseline": false,
+      "readBasis": "fresh candidate full-context ranges",
+      "fullContextReadRanges": [
+        {
+          "start": 120,
+          "end": 139,
+          "sha256": "2b50ff0ecccb21ed7934264302e5b79a700e224351da6f14c6a7fb6323600981"
+        },
+        {
+          "start": 161,
+          "end": 204,
+          "sha256": "b475076639178f87ac61cf510ef3eb06a09985538ff90a2546419f4330a3cbfb"
+        },
+        {
+          "start": 621,
+          "end": 733,
+          "sha256": "333d0446d2b7ae17754c529003a6107a498365ab4c611d45ef7e97ea25154518"
+        },
+        {
+          "start": 785,
+          "end": 902,
+          "sha256": "6e1c1f0e3ab17aadf6c6e797be98d406dcca517a85ea8e6858eb359ea693b725"
+        },
+        {
+          "start": 904,
+          "end": 963,
+          "sha256": "409f688f41ab13a2b7de8ca0dbec837285ffb58b31096a664c3a32f74eb0685e"
+        },
+        {
+          "start": 1030,
+          "end": 1146,
+          "sha256": "d4d0eef344cda3b48e536bfb940f496e9004d5dc78cd2313f675eab46899939f"
+        },
+        {
+          "start": 1177,
+          "end": 1197,
+          "sha256": "ecf8f2438c16baa36a8aeb6ce1a069f3e538866d6ab29e971a58d60cba6b22b6"
+        },
+        {
+          "start": 1318,
+          "end": 1356,
+          "sha256": "808a7b7dd5140982b86f5bb46b39269b31d40244724d50396e677ae5ce311ad0"
+        }
+      ],
+      "baseIdentity": {
+        "blob": "b85a183aaa1529e8b8b71bcf2547b0078f1b1ef5",
+        "sha256": "df9016ea62a5faf74907867007bdba9022f0ee013efb2c6f1c7a611e9f7e0579",
+        "bytes": 61015,
+        "lines": 1347
+      },
+      "fullDiffRead": {
+        "base": "6d969a192b11816d86e24eb311cf5f0fd7c8afec",
+        "candidate": "b9c424a217a8ffc6a77dd31d1503979906f14575",
+        "sha256": "e5515e5c3964d1e120a2b80a61ae5f3870e3199e82ad1c02f160632a5a897fc6",
+        "bytes": 4708,
+        "truncated": false
+      }
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "blob": "2b59675f4243dacec8d8ae5d0d0dbc1aedd93df5",
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "bytes": 45234,
+      "lineCount": 830,
+      "unchangedFromFrozenBaseline": true,
+      "readBasis": "unchanged candidate identity; reuse completed independent baseline source reads",
+      "fullContextReadRanges": [
+        {
+          "start": 530,
+          "end": 830,
+          "sha256": "9607501ac8e54b9e2b14324699671aa210695b554c9d2166a9450ecbd1b30cfb"
+        }
+      ]
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "blob": "081ba492a6fc60e44f6f98df5a3ef2a1eb404e44",
+      "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "bytes": 34825,
+      "lineCount": 806,
+      "unchangedFromFrozenBaseline": true,
+      "readBasis": "unchanged candidate identity; reuse completed independent baseline source reads",
+      "fullContextReadRanges": [
+        {
+          "start": 145,
+          "end": 425,
+          "sha256": "fa83c37b6d0d76a08368e661a3d1fa800fb8bbb7549a49a446503b9e338051cb"
+        }
+      ]
+    },
+    {
+      "path": "core/TRAIPatternIntegration.js",
+      "blob": "20043b992ffe0c258476c35e9c774df38253bc8b",
+      "sha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+      "bytes": 7940,
+      "lineCount": 243,
+      "unchangedFromFrozenBaseline": true,
+      "readBasis": "unchanged candidate identity; reuse completed independent baseline source reads",
+      "fullContextReadRanges": [
+        {
+          "start": 1,
+          "end": 243,
+          "sha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e"
+        }
+      ]
+    },
+    {
+      "path": "core/TRAIDecisionModule.js",
+      "blob": "38ed64de0a1eff9bf6ef1352744e4ae5795f1a49",
+      "sha256": "8fe62ee8f07d9456cfe2bd3b7b0a8008358846f09fb245dc7c5bc05eb28f1a97",
+      "bytes": 49137,
+      "lineCount": 1195,
+      "unchangedFromFrozenBaseline": true,
+      "readBasis": "unchanged candidate identity; reuse completed independent baseline source reads",
+      "fullContextReadRanges": [
+        {
+          "start": 1,
+          "end": 95,
+          "sha256": "696833d4c2da43d7184524659d03544b62039073dafba1fde11fa9b4d3549f85"
+        },
+        {
+          "start": 180,
+          "end": 285,
+          "sha256": "69c8ff170823e318f4eb0b06f26bf6c0082285a7c34241de13632133b94e02ff"
+        }
+      ]
+    },
+    {
+      "path": "core/OutputPaths.js",
+      "blob": "d0817a2e029a1546cd763ab2cff336fda6aca6a6",
+      "sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "bytes": 2815,
+      "lineCount": 95,
+      "unchangedFromFrozenBaseline": true,
+      "readBasis": "unchanged candidate identity; reuse completed independent baseline source reads",
+      "fullContextReadRanges": [
+        {
+          "start": 1,
+          "end": 95,
+          "sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237"
+        }
+      ]
+    },
+    {
+      "path": "tools/backtest-worker-env.js",
+      "blob": "fa221d837b69763ab89983e8735d1f5140799c19",
+      "sha256": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+      "bytes": 10136,
+      "lineCount": 240,
+      "unchangedFromFrozenBaseline": true,
+      "readBasis": "unchanged candidate identity; reuse completed independent baseline source reads",
+      "fullContextReadRanges": [
+        {
+          "start": 80,
+          "end": 141,
+          "sha256": "87d04d56d4af81b9b8ba21cc14c9c73d398f77ad57b0044209d73068840f6764"
+        },
+        {
+          "start": 176,
+          "end": 204,
+          "sha256": "1b290a5ae9d6040ab5843745b31f66d78b68de9dcee57e22e7c71b6d4346c55b"
+        }
+      ]
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "blob": "96c06af3ef4f6f7920a24437ef780f6edfe1a528",
+      "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+      "bytes": 270380,
+      "lineCount": 4706,
+      "unchangedFromFrozenBaseline": true,
+      "readBasis": "unchanged candidate identity; reuse completed independent baseline source reads",
+      "fullContextReadRanges": [
+        {
+          "start": 946,
+          "end": 969,
+          "sha256": "8a9d6e96e3255140d290d38579e0641a5ccd52e031d1298eca03347e495fbfa4"
+        },
+        {
+          "start": 4590,
+          "end": 4615,
+          "sha256": "af0a23f984b24b1e748b309ce91f667008ff434a1ecc501bac34d5a25b2051da"
+        }
+      ]
+    },
+    {
+      "path": "config/internals.json",
+      "blob": "3b23b6faff2587f105ab7968475ab888b281e689",
+      "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "bytes": 104109,
+      "lineCount": 2949,
+      "unchangedFromFrozenBaseline": true,
+      "readBasis": "unchanged candidate identity; reuse completed independent baseline source reads",
+      "fullContextReadRanges": [
+        {
+          "start": 2260,
+          "end": 2295,
+          "sha256": "6f022ebedd7b08ae1ea697f4d95986ed17e5083f36368476cf9c8e6eab02994f"
+        }
+      ]
+    },
+    {
+      "path": "config/settings.json",
+      "blob": "e99e9eb31779c1bf5d34270ae7475af39cb48e39",
+      "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+      "bytes": 137656,
+      "lineCount": 3964,
+      "unchangedFromFrozenBaseline": true,
+      "readBasis": "unchanged candidate identity; reuse completed independent baseline source reads",
+      "fullContextReadRanges": [
+        {
+          "start": 3840,
+          "end": 3874,
+          "sha256": "76f0b035a61996542d4d5cbb70be6d1506c30cd74a8252a363657de6882a8537"
+        }
+      ]
+    },
+    {
+      "path": "tools/campaign-integrity.js",
+      "blob": "3206f014b194efb71a2775387db27e7071e1d539",
+      "sha256": "c139a0e6cfc16078ce6e492cdc69dd5d5e4f9f207199ae77f0c706b1a38f7029",
+      "bytes": 34345,
+      "lineCount": 715,
+      "unchangedFromFrozenBaseline": true,
+      "readBasis": "unchanged candidate identity; reuse completed independent baseline source reads",
+      "fullContextReadRanges": [
+        {
+          "start": 72,
+          "end": 137,
+          "sha256": "05f87fa502ac198b0661424fba2a9f5f8e432de2f5acf1abeca69835583c300a"
+        }
+      ]
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "blob": "803ba8006c9256e1fb541d9b6b95d06a5d39df55",
+      "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+      "bytes": 265206,
+      "lineCount": 5811,
+      "unchangedFromFrozenBaseline": true,
+      "readBasis": "unchanged candidate identity; reuse completed independent baseline source reads",
+      "fullContextReadRanges": [
+        {
+          "start": 437,
+          "end": 472,
+          "sha256": "2d24f4c2555ef019d6d3bb521a0627c9f652a30b558b0fd408edf8e9e227e5d4"
+        },
+        {
+          "start": 4668,
+          "end": 4743,
+          "sha256": "2725b00e85cee490f0d9428df0d8e0dc28dbd2c357d24b7b4335df96eac5c80b"
+        }
+      ]
+    },
+    {
+      "path": "run-empire-v2.js",
+      "blob": "1ff130fbd5b2ed71b5193c41dd58c729846a8462",
+      "sha256": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+      "bytes": 190903,
+      "lineCount": 4049,
+      "unchangedFromFrozenBaseline": true,
+      "readBasis": "unchanged candidate identity; reuse completed independent baseline source reads",
+      "fullContextReadRanges": [
+        {
+          "start": 1460,
+          "end": 1496,
+          "sha256": "311de589cd7e9c29409c8fa541ea04c2fda7ebab244658fc2f080bdaa790a9b3"
+        },
+        {
+          "start": 3633,
+          "end": 3658,
+          "sha256": "e12f728590f2e0e3c158c6fd1811b1156cc6d6a0e1200f7348e444df7a72e8dc"
+        }
+      ]
+    },
+    {
+      "path": "tools/weekend-campaign-gauntlet.js",
+      "blob": "3742c9edb79b55b52984e725a7f943af1645d267",
+      "sha256": "1db8c9b0a318fa3601a46400fdb51a2375b650d6336483e93299a453d7c0bf00",
+      "bytes": 42516,
+      "lineCount": 1209,
+      "unchangedFromFrozenBaseline": false,
+      "readBasis": "fresh candidate full-context ranges",
+      "fullContextReadRanges": [
+        {
+          "start": 622,
+          "end": 695,
+          "sha256": "12bb911573e8d72bf65d918e975853ae9695b1c0c3677a53dbb4ac885ffb1fee"
+        }
+      ]
+    }
+  ],
+  "callerDiscovery": [
+    {
+      "method": "git grep of harvestAcceptedReports|harvestMatrixResults|harvest-pattern-pack|pattern-harvest-report|harvest status access",
+      "scope": "tracked *.js/*.cjs/package.json at candidate",
+      "exclusions": [
+        "ogz-meta/**",
+        "tests/**",
+        "test/**",
+        "backtest-results/**",
+        "tools/run-audit*",
+        "node_modules/**",
+        "data/**",
+        "archive/**",
+        "**/backup*/**",
+        "public/backups/**"
+      ],
+      "result": "Only the Matrix caller, new helper definitions/exports and manual harvester CLI matched implementation calls. No author/test packet was opened."
+    },
+    {
+      "method": "git grep of explicit harvest CLI switches and matrix-sweep.js invocation",
+      "scope": [
+        "tools",
+        "scripts",
+        "package.json",
+        "ogzprime-ssl-server.js",
+        "public/command-center.html"
+      ],
+      "exclusions": [
+        "tools/run-audit*",
+        "tools/archive/**",
+        "scripts/archive/**"
+      ],
+      "result": "Located Matrix CLI flags and the campaign command builder; one public/command-center.html comment names Matrix. Campaign command range read; no browser/engine audit opened."
+    }
+  ],
+  "exposureDisclosure": [
+    "Returning reviewer knows its independent immutable harvest baseline and previous Matrix/native replay, Pine, Phase10 and CSV work. No author harvest proposal/fixture/result or another investigator finding was read.",
+    "The old audit question and operating-memory-registry exposure recorded in the baseline remain historical exposure; no new audit/memory packet was opened.",
+    "Prior baseline source conclusion informs this delta comparison; changed behavior was independently traced from pinned source, not an author narrative."
+  ],
+  "truncationReceipt": {
+    "candidatePhaseTruncations": false,
+    "unrecoveredClaimedReads": false,
+    "baselinePriorTruncation": "Disclosed and fully recovered in immutable baseline; not relabeled as never occurring."
+  },
+  "boundary": {
+    "branch": "codex/archive-legacy-env",
+    "head": "6d969a192b11816d86e24eb311cf5f0fd7c8afec",
+    "indexStagedPaths": [
+      "M\ttools/harvest-pattern-pack.js",
+      "M\ttools/matrix-sweep.js"
+    ],
+    "indexOwnership": "Parent-owned candidate only; reviewer performed no staging or other git writes.",
+    "trackedDirty": [
+      " M CHANGELOG.md",
+      " M config/internals.json",
+      " M config/settings.json",
+      " M core/ExitContractManager.js",
+      " M core/OrderExecutor.js",
+      " M core/StateManager.js",
+      " M core/StrategyOrchestrator.js",
+      " M core/TradingLoop.js",
+      " M core/dto/DecisionLedgerSchema.js",
+      " M foundation/ConfigLoader.js",
+      " M modules/DonchianBreakout.js",
+      " M modules/EMATrendRetest.js",
+      " M modules/PropSafeEMAPullback.js",
+      " M modules/RSI2MeanReversion.js",
+      " M modules/TimeSeriesMomentum.js",
+      " M ogzprime-ssl-server.js",
+      " M test/mercury-astra-challenger.test.js",
+      " M test/session-router-fail-safe.test.js",
+      " M test/trade-replay-capture-contract.test.js",
+      "M  tools/harvest-pattern-pack.js",
+      "M  tools/matrix-sweep.js",
+      " M trai_brain/mercury-bridge/react-loop.js"
+    ],
+    "untrackedTreeEnumerated": false,
+    "baselineModified": false,
+    "sourceCopiesCreated": false
+  },
+  "limits": [
+    "Static source/diff/metadata reads only; no observed runtime result",
+    "No invalid helper inputs treated as proof of production reachability without an actual producer",
+    "No raw report byte attestation, transactional write/crash recovery or historical weighting policy certified",
+    "Manual-directory vetting, current pack-consumer mismatch and learning activation remain outside the bounded candidate repair",
+    "Author behavior evidence and exact loaded-source/child-status assessment are still pending"
+  ]
+}

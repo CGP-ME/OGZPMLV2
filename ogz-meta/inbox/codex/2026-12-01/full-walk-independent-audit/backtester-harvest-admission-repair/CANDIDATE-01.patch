@@ -1,0 +1,309 @@
+diff --git a/tools/harvest-pattern-pack.js b/tools/harvest-pattern-pack.js
+index 99fc9e81..56013422 100644
+--- a/tools/harvest-pattern-pack.js
++++ b/tools/harvest-pattern-pack.js
+@@ -3,15 +3,14 @@
+  * tools/harvest-pattern-pack.js — Auto-harvest pattern-pack.json from sweep results
+  *
+  * When matrix-sweep finishes with the canonical harvest setting enabled, this
+- * module scans worker reports and aggregates trade dimensions into a
+- * pattern-pack.json that TRAIPatternIntegration consumes for confidence
+- * boost/penalty matching. The mechanics come from ConfigLoader's canonical
++ * module aggregates the exact accepted Matrix results into a research
++ * pattern-pack.json. The mechanics come from ConfigLoader's canonical
+  * matrix-sweep configuration, not ambient environment variables.
+  *
+  * Pure statistical aggregation — no Mercury, no LLM, no live-data dependency.
+- * Reads enriched trade records (CC-A Change 1) from per-worker JSON reports,
+- * preferring the dimensionAgg shape produced by matrix-sweep.js (CC-A Change 3)
+- * and falling back to raw trade arrays when only the legacy shape is available.
++ * Matrix supplies its existing dimensionAgg arrays without rescanning files.
++ * The manual directory entry retains aggregate/raw-trade parsing, but does
++ * not establish Matrix eligibility or runtime feature compatibility.
+  *
+  * Usage (CLI):
+  *   node tools/harvest-pattern-pack.js \
+@@ -29,7 +28,11 @@
+  *     source: 'tsla-2y-exits-sweep',
+  *   });
+  *
+- * Output schema matches TRAIPatternIntegration v2.0-harvested:
++ * Matrix entry: harvestAcceptedReports(acceptedResults, outputPath, opts),
++ * where acceptedResults have already passed Matrix's worker/report checks.
++ * opts.excludedReports retains Matrix's rejected-result summaries.
++ *
++ * Existing research output schema (no automatic runtime promotion):
+  *   { version, generated, source, totalTrades, filters,
+  *     patterns: [{ id, dimensions, confidenceBoost, stats }],
+  *     antiPatterns: [{ id, dimensions, confidencePenalty, stats }] }
+@@ -75,6 +78,27 @@ function matchesReportTag(inputDir, filePath, reportTags) {
+   ));
+ }
+ 
++function addDimensionAggregates(agg, dimensions) {
++  let totalTrades = 0;
++  for (const a of dimensions) {
++    const key = [a.strategy, a.dayOfWeek, a.session, a.holdBucket, a.confidenceTier, a.exitType].join('|');
++    if (!agg.has(key)) {
++      agg.set(key, {
++        strategy: a.strategy, dayOfWeek: a.dayOfWeek, session: a.session,
++        holdBucket: a.holdBucket, confidenceTier: a.confidenceTier, exitType: a.exitType,
++        count: 0, wins: 0, losses: 0, totalPnl: 0
++      });
++    }
++    const slot = agg.get(key);
++    slot.count += a.count || 0;
++    slot.wins += a.wins || 0;
++    slot.losses += a.losses || 0;
++    slot.totalPnl += a.totalPnl || 0;
++    totalTrades += a.count || 0;
++  }
++  return totalTrades;
++}
++
+ /**
+  * Walk inputDir, parse each JSON, accumulate dimension aggregates across all
+  * worker reports. Honors afterTimestamp filter for THIS-SWEEP-ONLY harvest.
+@@ -115,22 +139,7 @@ function aggregateReports(inputDir, opts) {
+     // Two read paths: prefer aggregated dimensionAgg from matrix-sweep
+     // (CC-A Change 3, smaller files); fall back to raw trades array.
+     if (Array.isArray(data.dimensionAgg) && data.dimensionAgg.length > 0) {
+-      for (const a of data.dimensionAgg) {
+-        const key = [a.strategy, a.dayOfWeek, a.session, a.holdBucket, a.confidenceTier, a.exitType].join('|');
+-        if (!agg.has(key)) {
+-          agg.set(key, {
+-            strategy: a.strategy, dayOfWeek: a.dayOfWeek, session: a.session,
+-            holdBucket: a.holdBucket, confidenceTier: a.confidenceTier, exitType: a.exitType,
+-            count: 0, wins: 0, losses: 0, totalPnl: 0
+-          });
+-        }
+-        const slot = agg.get(key);
+-        slot.count += a.count || 0;
+-        slot.wins += a.wins || 0;
+-        slot.losses += a.losses || 0;
+-        slot.totalPnl += a.totalPnl || 0;
+-        totalTrades += a.count || 0;
+-      }
++      totalTrades += addDimensionAggregates(agg, data.dimensionAgg);
+       scannedFiles++;
+       continue;
+     }
+@@ -240,11 +249,7 @@ function buildPatternPack(agg, opts, totalTrades) {
+   };
+ }
+ 
+-/**
+- * Main entry — read worker reports, aggregate, write pattern-pack.json,
+- * and a sibling pattern-harvest-report.json with raw aggregation data.
+- */
+-function harvest(inputDir, outputPath, opts = {}) {
++function resolveHarvestOptions(opts) {
+   const merged = { ...DEFAULT_OPTS, ...opts };
+   if (!Number.isInteger(merged.minTrades) || merged.minTrades < 0) {
+     throw new Error('[harvest] minTrades must be a non-negative integer');
+@@ -254,12 +259,17 @@ function harvest(inputDir, outputPath, opts = {}) {
+       throw new Error(`[harvest] ${optionName} must be a finite 0-1 value`);
+     }
+   }
+-  const { agg, totalTrades, scannedFiles, skippedFiles } = aggregateReports(inputDir, merged);
+-  const pack = buildPatternPack(agg, merged, totalTrades);
++  return merged;
++}
++
++function writeHarvest(inputDir, outputPath, opts, aggregation, evidence) {
++  const { agg, totalTrades, scannedFiles, skippedFiles } = aggregation;
++  const pack = buildPatternPack(agg, opts, totalTrades);
++  const writePack = evidence.status !== 'skipped_no_eligible_reports';
+ 
+   // Write main pattern-pack.json
+   fs.mkdirSync(path.dirname(outputPath), { recursive: true });
+-  fs.writeFileSync(outputPath, JSON.stringify(pack, null, 2));
++  if (writePack) fs.writeFileSync(outputPath, JSON.stringify(pack, null, 2));
+ 
+   // Write companion harvest report with raw aggregation data
+   const reportPath = path.join(path.dirname(outputPath), 'pattern-harvest-report.json');
+@@ -271,6 +281,7 @@ function harvest(inputDir, outputPath, opts = {}) {
+     totalTrades,
+     dimensionCount: agg.size,
+     rawDimensions: Array.from(agg.values()),
++    ...evidence,
+   }, null, 2));
+ 
+   return {
+@@ -280,12 +291,68 @@ function harvest(inputDir, outputPath, opts = {}) {
+     scannedFiles,
+     skippedFiles,
+     dimensionCount: agg.size,
+-    outputPath,
++    outputPath: writePack ? outputPath : null,
+     reportPath,
++    ...evidence,
++  };
++}
++
++/** Manual directory input is not a Matrix worker-admission verdict. */
++function harvest(inputDir, outputPath, opts = {}) {
++  const merged = resolveHarvestOptions(opts);
++  return writeHarvest(inputDir, outputPath, merged, aggregateReports(inputDir, merged), {
++    status: 'completed', evidenceBasis: 'manual_directory_unvetted',
++  });
++}
++
++function reportIdentity(result) {
++  const workerEnv = result.workerEnv || result.resolvedWorkerConfig;
++  return {
++    reportPath: result.reportPath ? path.resolve(result.reportPath) : null,
++    reportTag: workerEnv?.report?.tag ?? null,
++    datasetSha256: result.dataset?.sha256 ?? null,
++    configurationFingerprint: result.configuration?.fingerprint ?? null,
++    descriptorHash: workerEnv?.runtimeConfiguration?.descriptorHash ?? null,
+   };
+ }
+ 
+-module.exports = { harvest, aggregateReports, buildPatternPack };
++/** Matrix owns admission; consume its already-read aggregates, never a scan. */
++function harvestAcceptedReports(acceptedReports, outputPath, opts = {}) {
++  const merged = resolveHarvestOptions(opts);
++  const agg = new Map();
++  const seen = new Set();
++  const selectedReports = [];
++  const duplicateReports = [];
++  let totalTrades = 0;
++  for (const result of acceptedReports) {
++    const identity = reportIdentity(result);
++    if (seen.has(identity.reportPath)) {
++      duplicateReports.push(identity);
++      continue;
++    }
++    seen.add(identity.reportPath);
++    selectedReports.push(identity);
++    totalTrades += addDimensionAggregates(agg, result.dimensionAgg);
++  }
++  const excludedReports = (opts.excludedReports || []).map(result => ({
++    ...reportIdentity(result),
++    error: result.error ?? null,
++    exitCode: result.exitCode ?? null,
++    exitSignal: result.exitSignal ?? null,
++    workerErrors: result.workerErrors ?? null,
++    failureStage: result.failureStage ?? null,
++  }));
++  return writeHarvest(null, outputPath, merged,
++    { agg, totalTrades, scannedFiles: 0, skippedFiles: 0 }, {
++      status: selectedReports.length ? 'completed' : 'skipped_no_eligible_reports',
++      evidenceBasis: 'matrix_accepted_results',
++      eligibleReportCount: selectedReports.length,
++      contributedCloseOutcomes: totalTrades,
++      selectedReports, duplicateReports, excludedReports,
++    });
++}
++
++module.exports = { harvest, harvestAcceptedReports, aggregateReports, buildPatternPack };
+ 
+ // CLI entrypoint
+ if (require.main === module) {
+@@ -322,6 +389,7 @@ if (require.main === module) {
+       throw new Error('--input and --output are required');
+     }
+     const r = harvest(inputDir, outputPath, opts);
++    console.log(`[harvest] evidence basis=${r.evidenceBasis}`);
+     console.log(`[harvest] scanned=${r.scannedFiles} skipped=${r.skippedFiles} dimensions=${r.dimensionCount} trades=${r.totalTrades}`);
+     console.log(`[harvest] patterns=${r.patterns} antiPatterns=${r.antiPatterns}`);
+     console.log(`[harvest] pack written to ${r.outputPath}`);
+diff --git a/tools/matrix-sweep.js b/tools/matrix-sweep.js
+index b85a183a..213b0dad 100644
+--- a/tools/matrix-sweep.js
++++ b/tools/matrix-sweep.js
+@@ -845,8 +845,7 @@ function tryReadReport(projectRoot, tag, outputRoot, expected = null) {
+     // CC-A Change 3 (Option B): aggregate pattern dimensions per (strategy,
+     // dayOfWeek, session, holdBucket, confidenceTier, exitType) instead of
+     // carrying raw trades through (Option A bloats sweep JSON to GBs).
+-    // Pattern-pack harvester (tools/harvest-pattern-pack.js, Change 4) reads
+-    // these aggregates from per-worker reports — matrix sweep results stay slim.
++    // The pattern-pack harvester consumes these exact accepted result aggregates.
+     var dimensionAgg = {};
+     tradeList.forEach(function(t) {
+       var key = [
+@@ -1087,34 +1086,43 @@ async function runMatrix(configs, dataset, stockMode, soloStrategy, phase, profi
+   }
+ 
+   if (harvestOptions.enabled === true) {
+-    console.log('\n[TRAI] Auto-harvesting pattern pack from sweep results...');
+-    try {
+-      var harvestModule = require('./harvest-pattern-pack');
+-      var runReportTags = Array.from(new Set(results
+-        .map(function(result) { return result.workerEnv && result.workerEnv.report && result.workerEnv.report.tag; })
+-        .filter(Boolean)));
+-      var packOutputPath = path.join(resultsDir, 'harvest', path.basename(reportPath, '.json'), 'pattern-pack.json');
+-      var harvestResult = harvestModule.harvest(resultsDir, packOutputPath, {
+-        minTrades: harvestOptions.minTrades,
+-        boostThreshold: harvestOptions.boostThreshold,
+-        penaltyThreshold: harvestOptions.penaltyThreshold,
+-        afterTimestamp: totalStart,
+-        reportTags: runReportTags,
+-        source: 'matrix-sweep:' + (soloStrategy || 'all') + ':' + phase,
+-      });
+-      console.log('[TRAI] Pattern pack: ' + harvestResult.patterns + ' patterns, ' +
+-        harvestResult.antiPatterns + ' anti-patterns from ' +
+-        harvestResult.totalTrades.toLocaleString() + ' trades (' +
+-        harvestResult.dimensionCount + ' dimensions)');
+-      console.log('[TRAI] Output: ' + harvestResult.outputPath);
+-    } catch (e) {
+-      console.error('[TRAI] Auto-harvest failed (non-fatal): ' + e.message);
+-    }
++    harvestMatrixResults(report, reportPath, {
++      minTrades: harvestOptions.minTrades,
++      boostThreshold: harvestOptions.boostThreshold,
++      penaltyThreshold: harvestOptions.penaltyThreshold,
++      source: 'matrix-sweep:' + (soloStrategy || 'all') + ':' + phase,
++    });
+   }
+ 
+   return report;
+ }
+ 
++function harvestMatrixResults(report, reportPath, options) {
++  var packOutputPath = path.join(path.dirname(reportPath), 'harvest', path.basename(reportPath, '.json'), 'pattern-pack.json');
++  console.log('\n[TRAI] Auto-harvesting from accepted Matrix results...');
++  try {
++    report.harvest = require('./harvest-pattern-pack').harvestAcceptedReports(report.results, packOutputPath, {
++      ...options, excludedReports: report.failed,
++    });
++    if (report.harvest.status === 'skipped_no_eligible_reports') {
++      console.log('[TRAI] No eligible worker reports; pattern pack not written.');
++    } else {
++      console.log('[TRAI] Pattern pack: ' + report.harvest.patterns + ' patterns, ' +
++        report.harvest.antiPatterns + ' anti-patterns from ' +
++        report.harvest.totalTrades.toLocaleString() + ' close outcomes (' +
++        report.harvest.dimensionCount + ' dimensions)');
++      console.log('[TRAI] Output: ' + report.harvest.outputPath);
++    }
++    console.log('[TRAI] Harvest receipt: ' + report.harvest.reportPath);
++  } catch (e) {
++    report.harvest = { status: 'failed', evidenceBasis: 'matrix_accepted_results',
++      requestedOutputPath: packOutputPath, error: e.message };
++    console.error('[TRAI] Auto-harvest failed: ' + e.message);
++  }
++  fs.writeFileSync(reportPath, JSON.stringify(report, null, 2));
++  return report.harvest;
++}
++
+ // ===================================================================
+ // CLI
+ // ===================================================================
+@@ -1315,7 +1323,7 @@ async function main() {
+     }
+   }
+   var report = await runMatrix(configs, dataset, stockMode, soloStrategy, phase, profileName, feeProfileName, resultsDir, harvestOptions);
+-  if (report.erroredConfigs > 0) process.exitCode = 1;
++  if (report.erroredConfigs > 0 || report.harvest?.status === 'failed') process.exitCode = 1;
+ }
+ 
+ if (require.main === module) {
+@@ -1337,6 +1345,7 @@ module.exports = {
+   getDataLabel,
+   buildMonotonicTierCube,
+   tryReadReport,
++  harvestMatrixResults,
+   isCleanParsedResult,
+   getWorkerFailureReason,
+   writeWorkerOutputLog,

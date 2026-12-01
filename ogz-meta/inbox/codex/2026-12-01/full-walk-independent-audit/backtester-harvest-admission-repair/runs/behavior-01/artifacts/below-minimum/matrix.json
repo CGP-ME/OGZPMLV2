@@ -1,0 +1,1747 @@
+{
+  "fixtureEvidence": "Admission/writing fixture; no new worker execution",
+  "parsedConfigs": 1,
+  "erroredConfigs": 0,
+  "results": [
+    {
+      "name": "RSI_lockedsl0.8_def_c10",
+      "strategy": "RSI",
+      "timeframe": null,
+      "lockedSL": 0.8,
+      "stopLossPercent": 0.8,
+      "tiers": null,
+      "conf": 0.1,
+      "finalBalance": 10003.7121,
+      "startingBalance": 10000,
+      "trades": 4,
+      "winRate": 100,
+      "netPnl": 3.7121000000005893,
+      "fees": 4.5,
+      "maxDrawdown": 0,
+      "profitFactor": null,
+      "expectancy": 0.93,
+      "avgWin": 0.9280250000001473,
+      "avgLoss": 0,
+      "workerErrors": 0,
+      "reportPath": "/tmp/matrix-nonzero/results/runs/1796161359465-17-matrix-1796161357072-pbgm-1a95e9e1-3a14-4036-a47d-be9643913ddf/report-native-streams.json",
+      "dataset": {
+        "serialization": "JSON.stringify(receipt)",
+        "sha256": "bfe1be6ed60794b7869b1df4cc91ee8ca57cad76236a7c0c38b376504ee39837",
+        "receipt": {
+          "schemaVersion": 1,
+          "source": {
+            "kind": "dataset_descriptor",
+            "path": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/dataset.json",
+            "sha256": "81b5ab47578a4ca34fbcafb6cc3e1fa53c6e41947008b4e3809d346c51fdfca9"
+          },
+          "identity": {
+            "broker": "alpaca",
+            "assetClass": "stocks",
+            "tradingPair": "TSLA",
+            "candleTimeframe": "15m",
+            "symbols": [
+              "TSLA",
+              "MSFT"
+            ]
+          },
+          "data": {
+            "streams": [
+              {
+                "candleFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/MSFT-15m.json",
+                "symbol": "MSFT",
+                "timeframe": "15m",
+                "provider": "alpaca",
+                "feed": "iex",
+                "adjustment": "all",
+                "sessionProfile": "extended"
+              },
+              {
+                "candleFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/MSFT-1m.json",
+                "symbol": "MSFT",
+                "timeframe": "1m",
+                "provider": "alpaca",
+                "feed": "iex",
+                "adjustment": "all",
+                "sessionProfile": "extended"
+              },
+              {
+                "candleFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/TSLA-15m.json",
+                "symbol": "TSLA",
+                "timeframe": "15m",
+                "provider": "alpaca",
+                "feed": "iex",
+                "adjustment": "all",
+                "sessionProfile": "extended"
+              },
+              {
+                "candleFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/TSLA-1m.json",
+                "symbol": "TSLA",
+                "timeframe": "1m",
+                "provider": "alpaca",
+                "feed": "iex",
+                "adjustment": "all",
+                "sessionProfile": "extended"
+              }
+            ]
+          },
+          "declaredOverrides": {
+            "strategies.soloFilter": [
+              "RSI"
+            ],
+            "strategies.RSI.regimeMaFilter.enabled": false,
+            "strategies.RSI.exitAbove": 99,
+            "confidence.minTradeConfidence": 0.1,
+            "positionSizing.maxPositionSize": 0.25,
+            "exitContracts.RSI.stopLossPercent": -10,
+            "exitContracts.RSI.takeProfitPercent": 50,
+            "exitContracts.RSI.profitManagement.trail.enabled": false,
+            "exitContracts.RSI.profitManagement.tieredExit.enabled": true,
+            "exitContracts.RSI.profitManagement.tieredExit.enableMarketAdaptation": false,
+            "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier1": 0.002,
+            "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier2": 0.5,
+            "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier3": 0.7,
+            "exitContracts.RSI.profitManagement.tieredExit.profitTiers.final": 1,
+            "exitContracts.RSI.profitManagement.tieredExit.tier1ExitFraction": 0.5
+          },
+          "files": [
+            {
+              "candleFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/MSFT-15m.json",
+              "symbol": "MSFT",
+              "timeframe": "15m",
+              "provider": "alpaca",
+              "feed": "iex",
+              "adjustment": "all",
+              "sessionProfile": "extended",
+              "sha256": "2a2c236ccb1bc5647587bd4f8b3fe7a9fdaa088012464e534d512aafa06357f7"
+            },
+            {
+              "candleFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/MSFT-1m.json",
+              "symbol": "MSFT",
+              "timeframe": "1m",
+              "provider": "alpaca",
+              "feed": "iex",
+              "adjustment": "all",
+              "sessionProfile": "extended",
+              "sha256": "1f34ad95ccac2d34a7c34cb606a0d2ed8715e921c7da9689e200d1d23d42c553"
+            },
+            {
+              "candleFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/TSLA-15m.json",
+              "symbol": "TSLA",
+              "timeframe": "15m",
+              "provider": "alpaca",
+              "feed": "iex",
+              "adjustment": "all",
+              "sessionProfile": "extended",
+              "sha256": "9a2b00671fcc6215ceb4d8e19c01471c1d8179dcac3b49485dd4c09b1cca9b24"
+            },
+            {
+              "candleFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/TSLA-1m.json",
+              "symbol": "TSLA",
+              "timeframe": "1m",
+              "provider": "alpaca",
+              "feed": "iex",
+              "adjustment": "all",
+              "sessionProfile": "extended",
+              "sha256": "bd369c6639c8e1c5a600f5c0e04afffd65d5c53e8d777292fc928d0a4b85e961"
+            }
+          ]
+        }
+      },
+      "inputAdmission": {
+        "status": "accepted",
+        "expectedCandles": 114,
+        "validatedCandles": 114,
+        "fileScopeAccepted": true,
+        "failures": []
+      },
+      "dataCoverage": {
+        "dataFile": null,
+        "symbol": null,
+        "timeframe": null,
+        "expectedCandles": 114,
+        "validatedCandles": 114,
+        "attemptedCandles": 114,
+        "acceptedCandles": 114,
+        "rejectedCandles": 0,
+        "candlesProcessed": 114,
+        "startTimestamp": 1736173800000,
+        "endTimestamp": 1736199840000,
+        "startIso": "2025-01-06T14:30:00.000Z",
+        "endIso": "2025-01-06T21:44:00.000Z",
+        "lastAcceptedTimestamp": 1736199000000,
+        "lastAvailableTimeMs": 1736199900000,
+        "finalMarks": {
+          "TSLA": {
+            "price": 99.9,
+            "eventTimeMs": 1736199900000,
+            "timeframe": "15m",
+            "candleStartMs": 1736199000000
+          },
+          "MSFT": {
+            "price": 199.6,
+            "eventTimeMs": 1736199000000,
+            "timeframe": "15m",
+            "candleStartMs": 1736198100000
+          }
+        },
+        "coverageMode": "configured_native_streams",
+        "coverageBasis": "provided_rows",
+        "batchCount": 29,
+        "entryEvaluationCount": 114,
+        "scheduling": {
+          "availability": "native_interval_end",
+          "sameClose": "ingest_all_then_capture_all_then_evaluate",
+          "symbolOrder": [
+            "TSLA",
+            "MSFT"
+          ],
+          "observationOrder": [
+            "1m",
+            "15m"
+          ],
+          "entryOrder": [
+            "1m",
+            "15m"
+          ],
+          "equalTimeMarkOwner": "last_supplied_frame_in_configured_observation_order",
+          "observationOnlyClose": "production_exit_monitor_for_open_symbol_without_entry_cycle",
+          "exhaustion": "close_symbol_after_all_normal_cycles_at_its_last_supplied_close"
+        },
+        "streams": [
+          {
+            "dataFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/TSLA-1m.json",
+            "sha256": "bd369c6639c8e1c5a600f5c0e04afffd65d5c53e8d777292fc928d0a4b85e961",
+            "symbol": "TSLA",
+            "declaredSymbol": "TSLA",
+            "timeframe": "1m",
+            "declaredProvenance": {
+              "provider": "alpaca",
+              "feed": "iex",
+              "adjustment": "all",
+              "sessionProfile": "extended"
+            },
+            "suppliedMetadata": null,
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 29,
+              "validatedCandles": 29,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 29,
+            "validatedCandles": 29,
+            "attemptedCandles": 29,
+            "acceptedCandles": 29,
+            "rejectedCandles": 0,
+            "candlesProcessed": 29,
+            "firstStartMs": 1736174640000,
+            "lastStartMs": 1736199840000,
+            "lastEndMs": 1736199900000,
+            "lastAcceptedStartMs": 1736199840000
+          },
+          {
+            "dataFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/TSLA-15m.json",
+            "sha256": "9a2b00671fcc6215ceb4d8e19c01471c1d8179dcac3b49485dd4c09b1cca9b24",
+            "symbol": "TSLA",
+            "declaredSymbol": "TSLA",
+            "timeframe": "15m",
+            "declaredProvenance": {
+              "provider": "alpaca",
+              "feed": "iex",
+              "adjustment": "all",
+              "sessionProfile": "extended"
+            },
+            "suppliedMetadata": null,
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 29,
+              "validatedCandles": 29,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 29,
+            "validatedCandles": 29,
+            "attemptedCandles": 29,
+            "acceptedCandles": 29,
+            "rejectedCandles": 0,
+            "candlesProcessed": 29,
+            "firstStartMs": 1736173800000,
+            "lastStartMs": 1736199000000,
+            "lastEndMs": 1736199900000,
+            "lastAcceptedStartMs": 1736199000000
+          },
+          {
+            "dataFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/MSFT-1m.json",
+            "sha256": "1f34ad95ccac2d34a7c34cb606a0d2ed8715e921c7da9689e200d1d23d42c553",
+            "symbol": "MSFT",
+            "declaredSymbol": "MSFT",
+            "timeframe": "1m",
+            "declaredProvenance": {
+              "provider": "alpaca",
+              "feed": "iex",
+              "adjustment": "all",
+              "sessionProfile": "extended"
+            },
+            "suppliedMetadata": null,
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 28,
+              "validatedCandles": 28,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 28,
+            "validatedCandles": 28,
+            "attemptedCandles": 28,
+            "acceptedCandles": 28,
+            "rejectedCandles": 0,
+            "candlesProcessed": 28,
+            "firstStartMs": 1736174640000,
+            "lastStartMs": 1736198940000,
+            "lastEndMs": 1736199000000,
+            "lastAcceptedStartMs": 1736198940000
+          },
+          {
+            "dataFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/MSFT-15m.json",
+            "sha256": "2a2c236ccb1bc5647587bd4f8b3fe7a9fdaa088012464e534d512aafa06357f7",
+            "symbol": "MSFT",
+            "declaredSymbol": "MSFT",
+            "timeframe": "15m",
+            "declaredProvenance": {
+              "provider": "alpaca",
+              "feed": "iex",
+              "adjustment": "all",
+              "sessionProfile": "extended"
+            },
+            "suppliedMetadata": null,
+            "inputAdmission": {
+              "status": "accepted",
+              "expectedCandles": 28,
+              "validatedCandles": 28,
+              "failures": [],
+              "fileScopeAccepted": true
+            },
+            "expectedCandles": 28,
+            "validatedCandles": 28,
+            "attemptedCandles": 28,
+            "acceptedCandles": 28,
+            "rejectedCandles": 0,
+            "candlesProcessed": 28,
+            "firstStartMs": 1736173800000,
+            "lastStartMs": 1736198100000,
+            "lastEndMs": 1736199000000,
+            "lastAcceptedStartMs": 1736198100000
+          }
+        ],
+        "complete": true
+      },
+      "configuration": {
+        "fingerprint": "c3126d1cbcb8a038d6d12b3de7c81ad8f982137dcde22ee0a5d4deb68ac6bfaa",
+        "role": "bot",
+        "settings": 24,
+        "internals": 15,
+        "settingsHash": "4a286410466f8060cec819dfd9761f4757eef7cc1834e657edf06b44fc29e997",
+        "internalsHash": "9e08d70e3dce6513fb6904bbbf79d844962b4dc15b27b463d98f90f20ed7b612"
+      },
+      "executionComplete": true,
+      "frameScope": {
+        "observationTimeframes": [
+          "1m",
+          "15m"
+        ],
+        "entryTimeframes": [
+          "1m",
+          "15m"
+        ]
+      },
+      "dimensionAgg": [
+        {
+          "strategy": "RSI",
+          "dayOfWeek": "Mon",
+          "session": "close",
+          "holdBucket": "short_swing",
+          "confidenceTier": "very_high",
+          "exitType": "profit_tier",
+          "count": 2,
+          "wins": 2,
+          "losses": 0,
+          "totalPnl": 1.35630000000026
+        },
+        {
+          "strategy": "RSI",
+          "dayOfWeek": "Mon",
+          "session": "close",
+          "holdBucket": "short_swing",
+          "confidenceTier": "very_high",
+          "exitType": "backtest_end_close",
+          "count": 1,
+          "wins": 1,
+          "losses": 0,
+          "totalPnl": 0.47780000000011547
+        },
+        {
+          "strategy": "RSI",
+          "dayOfWeek": "Mon",
+          "session": "close",
+          "holdBucket": "swing",
+          "confidenceTier": "very_high",
+          "exitType": "backtest_end_close",
+          "count": 1,
+          "wins": 1,
+          "losses": 0,
+          "totalPnl": 1.8780000000002137
+        }
+      ],
+      "elapsed": "2.4",
+      "exitCode": 0,
+      "exitSignal": null,
+      "config": {
+        "name": "RSI_lockedsl0.8_def_c10",
+        "strategy": "RSI",
+        "timeframe": null,
+        "strategyParams": null,
+        "globalParams": null,
+        "lockedSL": 0.8,
+        "sl": 0.8,
+        "tiers": null,
+        "conf": 0.1,
+        "overrides": {
+          "strategies.soloFilter": [
+            "RSI"
+          ],
+          "confidence.minTradeConfidence": 0.1
+        }
+      },
+      "workerEnv": {
+        "descriptorPath": "/tmp/matrix-nonzero/results/worker-state/matrix-1796161357072-pbgm/account.json.run.json",
+        "descriptorHash": "a4c038e980bc638d932947b561b0dd6c3467ddda1cf605de85038917ef24ed1f",
+        "fingerprint": "7d1928223d513da2b354acae101969a1b05782873287f03ca76f007e546aaa48",
+        "revisions": {
+          "settings": 24,
+          "internals": 15,
+          "settingsHash": "4a286410466f8060cec819dfd9761f4757eef7cc1834e657edf06b44fc29e997",
+          "internalsHash": "9e08d70e3dce6513fb6904bbbf79d844962b4dc15b27b463d98f90f20ed7b612"
+        },
+        "validation": {
+          "errors": [],
+          "warnings": [
+            "tier fee threshold cannot be statically validated for FEE_MODEL=per_share_minimum; runtime fee checks require order quantity/notional"
+          ]
+        },
+        "launchProfile": "backtest-all",
+        "identity": {
+          "broker": "alpaca",
+          "assetClass": "stocks",
+          "tradingPair": "TSLA",
+          "symbols": [
+            "TSLA",
+            "MSFT"
+          ],
+          "candleTimeframe": "15m"
+        },
+        "data": {
+          "streams": [
+            {
+              "candleFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/MSFT-15m.json",
+              "symbol": "MSFT",
+              "timeframe": "15m",
+              "provider": "alpaca",
+              "feed": "iex",
+              "adjustment": "all",
+              "sessionProfile": "extended"
+            },
+            {
+              "candleFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/MSFT-1m.json",
+              "symbol": "MSFT",
+              "timeframe": "1m",
+              "provider": "alpaca",
+              "feed": "iex",
+              "adjustment": "all",
+              "sessionProfile": "extended"
+            },
+            {
+              "candleFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/TSLA-15m.json",
+              "symbol": "TSLA",
+              "timeframe": "15m",
+              "provider": "alpaca",
+              "feed": "iex",
+              "adjustment": "all",
+              "sessionProfile": "extended"
+            },
+            {
+              "candleFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/TSLA-1m.json",
+              "symbol": "TSLA",
+              "timeframe": "1m",
+              "provider": "alpaca",
+              "feed": "iex",
+              "adjustment": "all",
+              "sessionProfile": "extended"
+            }
+          ]
+        },
+        "report": {
+          "tag": "matrix-1796161357072-pbgm",
+          "outputDir": "/tmp/matrix-nonzero/results"
+        },
+        "state": {
+          "stateFile": "/tmp/matrix-nonzero/results/worker-state/matrix-1796161357072-pbgm/account.json",
+          "dataDir": "/tmp/matrix-nonzero/results/worker-state/matrix-1796161357072-pbgm",
+          "freshStart": true
+        },
+        "profiles": {
+          "tuning": "native-probe",
+          "fee": "ttp_real"
+        },
+        "services": {
+          "dashboard": false,
+          "notifications": false,
+          "sentry": false,
+          "webhookOrders": false
+        },
+        "resolved": {
+          "minTradeConfidence": 0.1,
+          "directionFilter": "both",
+          "soloFilter": [
+            "RSI"
+          ],
+          "maxPositionSize": 0.25,
+          "atrEnabled": true,
+          "atrMinPercent": 0.4,
+          "minCandlesEMA": 20,
+          "atrContractsEnabled": false,
+          "exitContracts": {
+            "EMASMACrossover": {
+              "profitManagement": {
+                "beScaleOut": {
+                  "enabled": false,
+                  "triggerType": "one_to_one_r",
+                  "fixedPercentTrigger": 0.5,
+                  "scaleOutFraction": 0.5
+                },
+                "breakEvenStop": {
+                  "enabled": false,
+                  "triggerPercent": 0.2
+                },
+                "tieredExit": {
+                  "enabled": false,
+                  "tier1ExitFraction": 0.3,
+                  "tier2ExitFraction": 0.3,
+                  "tier3ExitFraction": 0.2,
+                  "enableMarketAdaptation": true,
+                  "trendingTargetMultiplier": 1.3,
+                  "rangingTargetMultiplier": 0.8,
+                  "highConfidenceThreshold": 0.8,
+                  "highConfidenceMultiplier": 1.2,
+                  "lowConfidenceThreshold": 0.6,
+                  "lowConfidenceMultiplier": 0.8,
+                  "profitTiers": {
+                    "tier1": 0.007,
+                    "tier2": 0.01,
+                    "tier3": 0.015,
+                    "final": 0.025
+                  }
+                },
+                "trail": {
+                  "enabled": true,
+                  "minActivationPercent": 0.5,
+                  "atrMultiplier": 2,
+                  "trendWidenMultiplier": 1,
+                  "structureTightenMultiplier": 1,
+                  "structureDistanceThreshold": 1,
+                  "profitRatchetThreshold": 3,
+                  "profitRatchetRate": 0,
+                  "profitRatchetFloor": 0.6,
+                  "minTrailPercent": 0,
+                  "maxTrailPercent": 100,
+                  "feeBufferPercent": 0.65,
+                  "roundNumberProximity": 0.5,
+                  "roundNumberTighten": 0.7
+                },
+                "volatilityAdjustment": {
+                  "enabled": false,
+                  "lowThresholdPercent": 0.5,
+                  "highThresholdPercent": 2,
+                  "lookbackPeriods": 20,
+                  "lowTargetMultiplier": 0.8,
+                  "highTargetMultiplier": 1.4
+                },
+                "contractVolatilityAdjustment": {
+                  "threshold": 5,
+                  "stopMultiplier": 1.15,
+                  "targetMultiplier": 1.2
+                }
+              }
+            },
+            "LiquiditySweep": {
+              "profitManagement": {
+                "beScaleOut": {
+                  "enabled": false,
+                  "triggerType": "one_to_one_r",
+                  "fixedPercentTrigger": 0.5,
+                  "scaleOutFraction": 0.5
+                },
+                "breakEvenStop": {
+                  "enabled": false,
+                  "triggerPercent": 0.2
+                },
+                "tieredExit": {
+                  "enabled": false,
+                  "tier1ExitFraction": 0.3,
+                  "tier2ExitFraction": 0.3,
+                  "tier3ExitFraction": 0.2,
+                  "enableMarketAdaptation": true,
+                  "trendingTargetMultiplier": 1.3,
+                  "rangingTargetMultiplier": 0.8,
+                  "highConfidenceThreshold": 0.8,
+                  "highConfidenceMultiplier": 1.2,
+                  "lowConfidenceThreshold": 0.6,
+                  "lowConfidenceMultiplier": 0.8,
+                  "profitTiers": {
+                    "tier1": 0.007,
+                    "tier2": 0.01,
+                    "tier3": 0.015,
+                    "final": 0.025
+                  }
+                },
+                "trail": {
+                  "enabled": true,
+                  "minActivationPercent": 0.5,
+                  "atrMultiplier": 2,
+                  "trendWidenMultiplier": 1,
+                  "structureTightenMultiplier": 1,
+                  "structureDistanceThreshold": 1,
+                  "profitRatchetThreshold": 3,
+                  "profitRatchetRate": 0,
+                  "profitRatchetFloor": 0.6,
+                  "minTrailPercent": 0,
+                  "maxTrailPercent": 100,
+                  "feeBufferPercent": 0.65,
+                  "roundNumberProximity": 0.5,
+                  "roundNumberTighten": 0.7
+                },
+                "volatilityAdjustment": {
+                  "enabled": false,
+                  "lowThresholdPercent": 0.5,
+                  "highThresholdPercent": 2,
+                  "lookbackPeriods": 20,
+                  "lowTargetMultiplier": 0.8,
+                  "highTargetMultiplier": 1.4
+                },
+                "contractVolatilityAdjustment": {
+                  "threshold": 5,
+                  "stopMultiplier": 1.15,
+                  "targetMultiplier": 1.2
+                }
+              }
+            },
+            "BreakRetest": {
+              "profitManagement": {
+                "beScaleOut": {
+                  "enabled": false,
+                  "triggerType": "one_to_one_r",
+                  "fixedPercentTrigger": 0.5,
+                  "scaleOutFraction": 0.5
+                },
+                "breakEvenStop": {
+                  "enabled": false,
+                  "triggerPercent": 0.2
+                },
+                "tieredExit": {
+                  "enabled": false,
+                  "tier1ExitFraction": 0.3,
+                  "tier2ExitFraction": 0.3,
+                  "tier3ExitFraction": 0.2,
+                  "enableMarketAdaptation": true,
+                  "trendingTargetMultiplier": 1.3,
+                  "rangingTargetMultiplier": 0.8,
+                  "highConfidenceThreshold": 0.8,
+                  "highConfidenceMultiplier": 1.2,
+                  "lowConfidenceThreshold": 0.6,
+                  "lowConfidenceMultiplier": 0.8,
+                  "profitTiers": {
+                    "tier1": 0.007,
+                    "tier2": 0.01,
+                    "tier3": 0.015,
+                    "final": 0.025
+                  }
+                },
+                "trail": {
+                  "enabled": true,
+                  "minActivationPercent": 0.5,
+                  "atrMultiplier": 2,
+                  "trendWidenMultiplier": 1,
+                  "structureTightenMultiplier": 1,
+                  "structureDistanceThreshold": 1,
+                  "profitRatchetThreshold": 3,
+                  "profitRatchetRate": 0,
+                  "profitRatchetFloor": 0.6,
+                  "minTrailPercent": 0,
+                  "maxTrailPercent": 100,
+                  "feeBufferPercent": 0.65,
+                  "roundNumberProximity": 0.5,
+                  "roundNumberTighten": 0.7
+                },
+                "volatilityAdjustment": {
+                  "enabled": false,
+                  "lowThresholdPercent": 0.5,
+                  "highThresholdPercent": 2,
+                  "lookbackPeriods": 20,
+                  "lowTargetMultiplier": 0.8,
+                  "highTargetMultiplier": 1.4
+                },
+                "contractVolatilityAdjustment": {
+                  "threshold": 5,
+                  "stopMultiplier": 1.15,
+                  "targetMultiplier": 1.2
+                }
+              }
+            },
+            "RSI": {
+              "profitManagement": {
+                "beScaleOut": {
+                  "enabled": false,
+                  "triggerType": "one_to_one_r",
+                  "fixedPercentTrigger": 0.5,
+                  "scaleOutFraction": 0.5
+                },
+                "breakEvenStop": {
+                  "enabled": false,
+                  "triggerPercent": 0.2
+                },
+                "tieredExit": {
+                  "enabled": true,
+                  "tier1ExitFraction": 0.5,
+                  "tier2ExitFraction": 0.3,
+                  "tier3ExitFraction": 0.2,
+                  "enableMarketAdaptation": false,
+                  "trendingTargetMultiplier": 1.3,
+                  "rangingTargetMultiplier": 0.8,
+                  "highConfidenceThreshold": 0.8,
+                  "highConfidenceMultiplier": 1.2,
+                  "lowConfidenceThreshold": 0.6,
+                  "lowConfidenceMultiplier": 0.8,
+                  "profitTiers": {
+                    "tier1": 0.002,
+                    "tier2": 0.5,
+                    "tier3": 0.7,
+                    "final": 1
+                  }
+                },
+                "trail": {
+                  "enabled": false,
+                  "minActivationPercent": 0.5,
+                  "atrMultiplier": 2,
+                  "trendWidenMultiplier": 1,
+                  "structureTightenMultiplier": 1,
+                  "structureDistanceThreshold": 1,
+                  "profitRatchetThreshold": 3,
+                  "profitRatchetRate": 0,
+                  "profitRatchetFloor": 0.6,
+                  "minTrailPercent": 0,
+                  "maxTrailPercent": 100,
+                  "feeBufferPercent": 0.65,
+                  "roundNumberProximity": 0.5,
+                  "roundNumberTighten": 0.7
+                },
+                "volatilityAdjustment": {
+                  "enabled": false,
+                  "lowThresholdPercent": 0.5,
+                  "highThresholdPercent": 2,
+                  "lookbackPeriods": 20,
+                  "lowTargetMultiplier": 0.8,
+                  "highTargetMultiplier": 1.4
+                },
+                "contractVolatilityAdjustment": {
+                  "threshold": 5,
+                  "stopMultiplier": 1.15,
+                  "targetMultiplier": 1.2
+                }
+              }
+            },
+            "MADynamicSR": {
+              "profitManagement": {
+                "beScaleOut": {
+                  "enabled": false,
+                  "triggerType": "one_to_one_r",
+                  "fixedPercentTrigger": 0.5,
+                  "scaleOutFraction": 0.5
+                },
+                "breakEvenStop": {
+                  "enabled": false,
+                  "triggerPercent": 0.2
+                },
+                "tieredExit": {
+                  "enabled": false,
+                  "tier1ExitFraction": 0.3,
+                  "tier2ExitFraction": 0.3,
+                  "tier3ExitFraction": 0.2,
+                  "enableMarketAdaptation": true,
+                  "trendingTargetMultiplier": 1.3,
+                  "rangingTargetMultiplier": 0.8,
+                  "highConfidenceThreshold": 0.8,
+                  "highConfidenceMultiplier": 1.2,
+                  "lowConfidenceThreshold": 0.6,
+                  "lowConfidenceMultiplier": 0.8,
+                  "profitTiers": {
+                    "tier1": 0.007,
+                    "tier2": 0.01,
+                    "tier3": 0.015,
+                    "final": 0.025
+                  }
+                },
+                "trail": {
+                  "enabled": true,
+                  "minActivationPercent": 0.5,
+                  "atrMultiplier": 2,
+                  "trendWidenMultiplier": 1,
+                  "structureTightenMultiplier": 1,
+                  "structureDistanceThreshold": 1,
+                  "profitRatchetThreshold": 3,
+                  "profitRatchetRate": 0,
+                  "profitRatchetFloor": 0.6,
+                  "minTrailPercent": 0,
+                  "maxTrailPercent": 100,
+                  "feeBufferPercent": 0.65,
+                  "roundNumberProximity": 0.5,
+                  "roundNumberTighten": 0.7
+                },
+                "volatilityAdjustment": {
+                  "enabled": false,
+                  "lowThresholdPercent": 0.5,
+                  "highThresholdPercent": 2,
+                  "lookbackPeriods": 20,
+                  "lowTargetMultiplier": 0.8,
+                  "highTargetMultiplier": 1.4
+                },
+                "contractVolatilityAdjustment": {
+                  "threshold": 5,
+                  "stopMultiplier": 1.15,
+                  "targetMultiplier": 1.2
+                }
+              }
+            },
+            "CandlePattern": {
+              "profitManagement": {
+                "beScaleOut": {
+                  "enabled": false,
+                  "triggerType": "one_to_one_r",
+                  "fixedPercentTrigger": 0.5,
+                  "scaleOutFraction": 0.5
+                },
+                "breakEvenStop": {
+                  "enabled": false,
+                  "triggerPercent": 0.2
+                },
+                "tieredExit": {
+                  "enabled": false,
+                  "tier1ExitFraction": 0.3,
+                  "tier2ExitFraction": 0.3,
+                  "tier3ExitFraction": 0.2,
+                  "enableMarketAdaptation": true,
+                  "trendingTargetMultiplier": 1.3,
+                  "rangingTargetMultiplier": 0.8,
+                  "highConfidenceThreshold": 0.8,
+                  "highConfidenceMultiplier": 1.2,
+                  "lowConfidenceThreshold": 0.6,
+                  "lowConfidenceMultiplier": 0.8,
+                  "profitTiers": {
+                    "tier1": 0.007,
+                    "tier2": 0.01,
+                    "tier3": 0.015,
+                    "final": 0.025
+                  }
+                },
+                "trail": {
+                  "enabled": true,
+                  "minActivationPercent": 0.5,
+                  "atrMultiplier": 2,
+                  "trendWidenMultiplier": 1,
+                  "structureTightenMultiplier": 1,
+                  "structureDistanceThreshold": 1,
+                  "profitRatchetThreshold": 3,
+                  "profitRatchetRate": 0,
+                  "profitRatchetFloor": 0.6,
+                  "minTrailPercent": 0,
+                  "maxTrailPercent": 100,
+                  "feeBufferPercent": 0.65,
+                  "roundNumberProximity": 0.5,
+                  "roundNumberTighten": 0.7
+                },
+                "volatilityAdjustment": {
+                  "enabled": false,
+                  "lowThresholdPercent": 0.5,
+                  "highThresholdPercent": 2,
+                  "lookbackPeriods": 20,
+                  "lowTargetMultiplier": 0.8,
+                  "highTargetMultiplier": 1.4
+                },
+                "contractVolatilityAdjustment": {
+                  "threshold": 5,
+                  "stopMultiplier": 1.15,
+                  "targetMultiplier": 1.2
+                }
+              }
+            },
+            "MarketRegime": {
+              "profitManagement": {
+                "beScaleOut": {
+                  "enabled": false,
+                  "triggerType": "one_to_one_r",
+                  "fixedPercentTrigger": 0.5,
+                  "scaleOutFraction": 0.5
+                },
+                "breakEvenStop": {
+                  "enabled": false,
+                  "triggerPercent": 0.2
+                },
+                "tieredExit": {
+                  "enabled": false,
+                  "tier1ExitFraction": 0.3,
+                  "tier2ExitFraction": 0.3,
+                  "tier3ExitFraction": 0.2,
+                  "enableMarketAdaptation": true,
+                  "trendingTargetMultiplier": 1.3,
+                  "rangingTargetMultiplier": 0.8,
+                  "highConfidenceThreshold": 0.8,
+                  "highConfidenceMultiplier": 1.2,
+                  "lowConfidenceThreshold": 0.6,
+                  "lowConfidenceMultiplier": 0.8,
+                  "profitTiers": {
+                    "tier1": 0.007,
+                    "tier2": 0.01,
+                    "tier3": 0.015,
+                    "final": 0.025
+                  }
+                },
+                "trail": {
+                  "enabled": true,
+                  "minActivationPercent": 0.5,
+                  "atrMultiplier": 2,
+                  "trendWidenMultiplier": 1,
+                  "structureTightenMultiplier": 1,
+                  "structureDistanceThreshold": 1,
+                  "profitRatchetThreshold": 3,
+                  "profitRatchetRate": 0,
+                  "profitRatchetFloor": 0.6,
+                  "minTrailPercent": 0,
+                  "maxTrailPercent": 100,
+                  "feeBufferPercent": 0.65,
+                  "roundNumberProximity": 0.5,
+                  "roundNumberTighten": 0.7
+                },
+                "volatilityAdjustment": {
+                  "enabled": false,
+                  "lowThresholdPercent": 0.5,
+                  "highThresholdPercent": 2,
+                  "lookbackPeriods": 20,
+                  "lowTargetMultiplier": 0.8,
+                  "highTargetMultiplier": 1.4
+                },
+                "contractVolatilityAdjustment": {
+                  "threshold": 5,
+                  "stopMultiplier": 1.15,
+                  "targetMultiplier": 1.2
+                }
+              }
+            },
+            "OGZTPO": {
+              "profitManagement": {
+                "beScaleOut": {
+                  "enabled": false,
+                  "triggerType": "one_to_one_r",
+                  "fixedPercentTrigger": 0.5,
+                  "scaleOutFraction": 0.5
+                },
+                "breakEvenStop": {
+                  "enabled": false,
+                  "triggerPercent": 0.2
+                },
+                "tieredExit": {
+                  "enabled": false,
+                  "tier1ExitFraction": 0.3,
+                  "tier2ExitFraction": 0.3,
+                  "tier3ExitFraction": 0.2,
+                  "enableMarketAdaptation": true,
+                  "trendingTargetMultiplier": 1.3,
+                  "rangingTargetMultiplier": 0.8,
+                  "highConfidenceThreshold": 0.8,
+                  "highConfidenceMultiplier": 1.2,
+                  "lowConfidenceThreshold": 0.6,
+                  "lowConfidenceMultiplier": 0.8,
+                  "profitTiers": {
+                    "tier1": 0.007,
+                    "tier2": 0.01,
+                    "tier3": 0.015,
+                    "final": 0.025
+                  }
+                },
+                "trail": {
+                  "enabled": true,
+                  "minActivationPercent": 0.5,
+                  "atrMultiplier": 2,
+                  "trendWidenMultiplier": 1,
+                  "structureTightenMultiplier": 1,
+                  "structureDistanceThreshold": 1,
+                  "profitRatchetThreshold": 3,
+                  "profitRatchetRate": 0,
+                  "profitRatchetFloor": 0.6,
+                  "minTrailPercent": 0,
+                  "maxTrailPercent": 100,
+                  "feeBufferPercent": 0.65,
+                  "roundNumberProximity": 0.5,
+                  "roundNumberTighten": 0.7
+                },
+                "volatilityAdjustment": {
+                  "enabled": false,
+                  "lowThresholdPercent": 0.5,
+                  "highThresholdPercent": 2,
+                  "lookbackPeriods": 20,
+                  "lowTargetMultiplier": 0.8,
+                  "highTargetMultiplier": 1.4
+                },
+                "contractVolatilityAdjustment": {
+                  "threshold": 5,
+                  "stopMultiplier": 1.15,
+                  "targetMultiplier": 1.2
+                }
+              }
+            },
+            "OpeningRangeBreakout": {
+              "profitManagement": {
+                "beScaleOut": {
+                  "enabled": false,
+                  "triggerType": "one_to_one_r",
+                  "fixedPercentTrigger": 0.5,
+                  "scaleOutFraction": 0.5
+                },
+                "breakEvenStop": {
+                  "enabled": false,
+                  "triggerPercent": 0.2
+                },
+                "tieredExit": {
+                  "enabled": false,
+                  "tier1ExitFraction": 0.3,
+                  "tier2ExitFraction": 0.3,
+                  "tier3ExitFraction": 0.2,
+                  "enableMarketAdaptation": true,
+                  "trendingTargetMultiplier": 1.3,
+                  "rangingTargetMultiplier": 0.8,
+                  "highConfidenceThreshold": 0.8,
+                  "highConfidenceMultiplier": 1.2,
+                  "lowConfidenceThreshold": 0.6,
+                  "lowConfidenceMultiplier": 0.8,
+                  "profitTiers": {
+                    "tier1": 0.007,
+                    "tier2": 0.01,
+                    "tier3": 0.015,
+                    "final": 0.025
+                  }
+                },
+                "trail": {
+                  "enabled": true,
+                  "minActivationPercent": 0.5,
+                  "atrMultiplier": 2,
+                  "trendWidenMultiplier": 1,
+                  "structureTightenMultiplier": 1,
+                  "structureDistanceThreshold": 1,
+                  "profitRatchetThreshold": 3,
+                  "profitRatchetRate": 0,
+                  "profitRatchetFloor": 0.6,
+                  "minTrailPercent": 0,
+                  "maxTrailPercent": 100,
+                  "feeBufferPercent": 0.65,
+                  "roundNumberProximity": 0.5,
+                  "roundNumberTighten": 0.7
+                },
+                "volatilityAdjustment": {
+                  "enabled": false,
+                  "lowThresholdPercent": 0.5,
+                  "highThresholdPercent": 2,
+                  "lookbackPeriods": 20,
+                  "lowTargetMultiplier": 0.8,
+                  "highTargetMultiplier": 1.4
+                },
+                "contractVolatilityAdjustment": {
+                  "threshold": 5,
+                  "stopMultiplier": 1.15,
+                  "targetMultiplier": 1.2
+                }
+              }
+            },
+            "SmartMoneySweep": {
+              "profitManagement": {
+                "beScaleOut": {
+                  "enabled": false,
+                  "triggerType": "one_to_one_r",
+                  "fixedPercentTrigger": 0.5,
+                  "scaleOutFraction": 0.5
+                },
+                "breakEvenStop": {
+                  "enabled": false,
+                  "triggerPercent": 0.2
+                },
+                "tieredExit": {
+                  "enabled": false,
+                  "tier1ExitFraction": 0.3,
+                  "tier2ExitFraction": 0.3,
+                  "tier3ExitFraction": 0.2,
+                  "enableMarketAdaptation": true,
+                  "trendingTargetMultiplier": 1.3,
+                  "rangingTargetMultiplier": 0.8,
+                  "highConfidenceThreshold": 0.8,
+                  "highConfidenceMultiplier": 1.2,
+                  "lowConfidenceThreshold": 0.6,
+                  "lowConfidenceMultiplier": 0.8,
+                  "profitTiers": {
+                    "tier1": 0.007,
+                    "tier2": 0.01,
+                    "tier3": 0.015,
+                    "final": 0.025
+                  }
+                },
+                "trail": {
+                  "enabled": true,
+                  "minActivationPercent": 0.5,
+                  "atrMultiplier": 2,
+                  "trendWidenMultiplier": 1,
+                  "structureTightenMultiplier": 1,
+                  "structureDistanceThreshold": 1,
+                  "profitRatchetThreshold": 3,
+                  "profitRatchetRate": 0,
+                  "profitRatchetFloor": 0.6,
+                  "minTrailPercent": 0,
+                  "maxTrailPercent": 100,
+                  "feeBufferPercent": 0.65,
+                  "roundNumberProximity": 0.5,
+                  "roundNumberTighten": 0.7
+                },
+                "volatilityAdjustment": {
+                  "enabled": false,
+                  "lowThresholdPercent": 0.5,
+                  "highThresholdPercent": 2,
+                  "lookbackPeriods": 20,
+                  "lowTargetMultiplier": 0.8,
+                  "highTargetMultiplier": 1.4
+                },
+                "contractVolatilityAdjustment": {
+                  "threshold": 5,
+                  "stopMultiplier": 1.15,
+                  "targetMultiplier": 1.2
+                }
+              }
+            },
+            "DonchianBreakout": {
+              "profitManagement": {
+                "beScaleOut": {
+                  "enabled": false,
+                  "triggerType": "one_to_one_r",
+                  "fixedPercentTrigger": 0.5,
+                  "scaleOutFraction": 0.5
+                },
+                "breakEvenStop": {
+                  "enabled": false,
+                  "triggerPercent": 0.2
+                },
+                "tieredExit": {
+                  "enabled": false,
+                  "tier1ExitFraction": 0.3,
+                  "tier2ExitFraction": 0.3,
+                  "tier3ExitFraction": 0.2,
+                  "enableMarketAdaptation": true,
+                  "trendingTargetMultiplier": 1.3,
+                  "rangingTargetMultiplier": 0.8,
+                  "highConfidenceThreshold": 0.8,
+                  "highConfidenceMultiplier": 1.2,
+                  "lowConfidenceThreshold": 0.6,
+                  "lowConfidenceMultiplier": 0.8,
+                  "profitTiers": {
+                    "tier1": 0.007,
+                    "tier2": 0.01,
+                    "tier3": 0.015,
+                    "final": 0.025
+                  }
+                },
+                "trail": {
+                  "enabled": true,
+                  "minActivationPercent": 0.5,
+                  "atrMultiplier": 2,
+                  "trendWidenMultiplier": 1,
+                  "structureTightenMultiplier": 1,
+                  "structureDistanceThreshold": 1,
+                  "profitRatchetThreshold": 3,
+                  "profitRatchetRate": 0,
+                  "profitRatchetFloor": 0.6,
+                  "minTrailPercent": 0,
+                  "maxTrailPercent": 100,
+                  "feeBufferPercent": 0.65,
+                  "roundNumberProximity": 0.5,
+                  "roundNumberTighten": 0.7
+                },
+                "volatilityAdjustment": {
+                  "enabled": false,
+                  "lowThresholdPercent": 0.5,
+                  "highThresholdPercent": 2,
+                  "lookbackPeriods": 20,
+                  "lowTargetMultiplier": 0.8,
+                  "highTargetMultiplier": 1.4
+                },
+                "contractVolatilityAdjustment": {
+                  "threshold": 5,
+                  "stopMultiplier": 1.15,
+                  "targetMultiplier": 1.2
+                }
+              }
+            },
+            "PropSafeEMAPullback": {
+              "profitManagement": {
+                "beScaleOut": {
+                  "enabled": false,
+                  "triggerType": "one_to_one_r",
+                  "fixedPercentTrigger": 0.5,
+                  "scaleOutFraction": 0.5
+                },
+                "breakEvenStop": {
+                  "enabled": false,
+                  "triggerPercent": 0.2
+                },
+                "tieredExit": {
+                  "enabled": false,
+                  "tier1ExitFraction": 0.3,
+                  "tier2ExitFraction": 0.3,
+                  "tier3ExitFraction": 0.2,
+                  "enableMarketAdaptation": true,
+                  "trendingTargetMultiplier": 1.3,
+                  "rangingTargetMultiplier": 0.8,
+                  "highConfidenceThreshold": 0.8,
+                  "highConfidenceMultiplier": 1.2,
+                  "lowConfidenceThreshold": 0.6,
+                  "lowConfidenceMultiplier": 0.8,
+                  "profitTiers": {
+                    "tier1": 0.007,
+                    "tier2": 0.01,
+                    "tier3": 0.015,
+                    "final": 0.025
+                  }
+                },
+                "trail": {
+                  "enabled": true,
+                  "minActivationPercent": 0.5,
+                  "atrMultiplier": 2,
+                  "trendWidenMultiplier": 1,
+                  "structureTightenMultiplier": 1,
+                  "structureDistanceThreshold": 1,
+                  "profitRatchetThreshold": 3,
+                  "profitRatchetRate": 0,
+                  "profitRatchetFloor": 0.6,
+                  "minTrailPercent": 0,
+                  "maxTrailPercent": 100,
+                  "feeBufferPercent": 0.65,
+                  "roundNumberProximity": 0.5,
+                  "roundNumberTighten": 0.7
+                },
+                "volatilityAdjustment": {
+                  "enabled": false,
+                  "lowThresholdPercent": 0.5,
+                  "highThresholdPercent": 2,
+                  "lookbackPeriods": 20,
+                  "lowTargetMultiplier": 0.8,
+                  "highTargetMultiplier": 1.4
+                },
+                "contractVolatilityAdjustment": {
+                  "threshold": 5,
+                  "stopMultiplier": 1.15,
+                  "targetMultiplier": 1.2
+                }
+              }
+            },
+            "EMATrendRetest": {
+              "profitManagement": {
+                "beScaleOut": {
+                  "enabled": false,
+                  "triggerType": "one_to_one_r",
+                  "fixedPercentTrigger": 0.5,
+                  "scaleOutFraction": 0.5
+                },
+                "breakEvenStop": {
+                  "enabled": false,
+                  "triggerPercent": 0.2
+                },
+                "tieredExit": {
+                  "enabled": false,
+                  "tier1ExitFraction": 0.3,
+                  "tier2ExitFraction": 0.3,
+                  "tier3ExitFraction": 0.2,
+                  "enableMarketAdaptation": true,
+                  "trendingTargetMultiplier": 1.3,
+                  "rangingTargetMultiplier": 0.8,
+                  "highConfidenceThreshold": 0.8,
+                  "highConfidenceMultiplier": 1.2,
+                  "lowConfidenceThreshold": 0.6,
+                  "lowConfidenceMultiplier": 0.8,
+                  "profitTiers": {
+                    "tier1": 0.007,
+                    "tier2": 0.01,
+                    "tier3": 0.015,
+                    "final": 0.025
+                  }
+                },
+                "trail": {
+                  "enabled": true,
+                  "minActivationPercent": 0.5,
+                  "atrMultiplier": 2,
+                  "trendWidenMultiplier": 1,
+                  "structureTightenMultiplier": 1,
+                  "structureDistanceThreshold": 1,
+                  "profitRatchetThreshold": 3,
+                  "profitRatchetRate": 0,
+                  "profitRatchetFloor": 0.6,
+                  "minTrailPercent": 0,
+                  "maxTrailPercent": 100,
+                  "feeBufferPercent": 0.65,
+                  "roundNumberProximity": 0.5,
+                  "roundNumberTighten": 0.7
+                },
+                "volatilityAdjustment": {
+                  "enabled": false,
+                  "lowThresholdPercent": 0.5,
+                  "highThresholdPercent": 2,
+                  "lookbackPeriods": 20,
+                  "lowTargetMultiplier": 0.8,
+                  "highTargetMultiplier": 1.4
+                },
+                "contractVolatilityAdjustment": {
+                  "threshold": 5,
+                  "stopMultiplier": 1.15,
+                  "targetMultiplier": 1.2
+                }
+              }
+            },
+            "RSI2MeanReversion": {
+              "profitManagement": {
+                "beScaleOut": {
+                  "enabled": false,
+                  "triggerType": "one_to_one_r",
+                  "fixedPercentTrigger": 0.5,
+                  "scaleOutFraction": 0.5
+                },
+                "breakEvenStop": {
+                  "enabled": false,
+                  "triggerPercent": 0.2
+                },
+                "tieredExit": {
+                  "enabled": false,
+                  "tier1ExitFraction": 0.3,
+                  "tier2ExitFraction": 0.3,
+                  "tier3ExitFraction": 0.2,
+                  "enableMarketAdaptation": true,
+                  "trendingTargetMultiplier": 1.3,
+                  "rangingTargetMultiplier": 0.8,
+                  "highConfidenceThreshold": 0.8,
+                  "highConfidenceMultiplier": 1.2,
+                  "lowConfidenceThreshold": 0.6,
+                  "lowConfidenceMultiplier": 0.8,
+                  "profitTiers": {
+                    "tier1": 0.007,
+                    "tier2": 0.01,
+                    "tier3": 0.015,
+                    "final": 0.025
+                  }
+                },
+                "trail": {
+                  "enabled": true,
+                  "minActivationPercent": 0.5,
+                  "atrMultiplier": 2,
+                  "trendWidenMultiplier": 1,
+                  "structureTightenMultiplier": 1,
+                  "structureDistanceThreshold": 1,
+                  "profitRatchetThreshold": 3,
+                  "profitRatchetRate": 0,
+                  "profitRatchetFloor": 0.6,
+                  "minTrailPercent": 0,
+                  "maxTrailPercent": 100,
+                  "feeBufferPercent": 0.65,
+                  "roundNumberProximity": 0.5,
+                  "roundNumberTighten": 0.7
+                },
+                "volatilityAdjustment": {
+                  "enabled": false,
+                  "lowThresholdPercent": 0.5,
+                  "highThresholdPercent": 2,
+                  "lookbackPeriods": 20,
+                  "lowTargetMultiplier": 0.8,
+                  "highTargetMultiplier": 1.4
+                },
+                "contractVolatilityAdjustment": {
+                  "threshold": 5,
+                  "stopMultiplier": 1.15,
+                  "targetMultiplier": 1.2
+                }
+              }
+            },
+            "TimeSeriesMomentum": {
+              "profitManagement": {
+                "beScaleOut": {
+                  "enabled": false,
+                  "triggerType": "one_to_one_r",
+                  "fixedPercentTrigger": 0.5,
+                  "scaleOutFraction": 0.5
+                },
+                "breakEvenStop": {
+                  "enabled": false,
+                  "triggerPercent": 0.2
+                },
+                "tieredExit": {
+                  "enabled": false,
+                  "tier1ExitFraction": 0.3,
+                  "tier2ExitFraction": 0.3,
+                  "tier3ExitFraction": 0.2,
+                  "enableMarketAdaptation": true,
+                  "trendingTargetMultiplier": 1.3,
+                  "rangingTargetMultiplier": 0.8,
+                  "highConfidenceThreshold": 0.8,
+                  "highConfidenceMultiplier": 1.2,
+                  "lowConfidenceThreshold": 0.6,
+                  "lowConfidenceMultiplier": 0.8,
+                  "profitTiers": {
+                    "tier1": 0.007,
+                    "tier2": 0.01,
+                    "tier3": 0.015,
+                    "final": 0.025
+                  }
+                },
+                "trail": {
+                  "enabled": true,
+                  "minActivationPercent": 0.5,
+                  "atrMultiplier": 2,
+                  "trendWidenMultiplier": 1,
+                  "structureTightenMultiplier": 1,
+                  "structureDistanceThreshold": 1,
+                  "profitRatchetThreshold": 3,
+                  "profitRatchetRate": 0,
+                  "profitRatchetFloor": 0.6,
+                  "minTrailPercent": 0,
+                  "maxTrailPercent": 100,
+                  "feeBufferPercent": 0.65,
+                  "roundNumberProximity": 0.5,
+                  "roundNumberTighten": 0.7
+                },
+                "volatilityAdjustment": {
+                  "enabled": false,
+                  "lowThresholdPercent": 0.5,
+                  "highThresholdPercent": 2,
+                  "lookbackPeriods": 20,
+                  "lowTargetMultiplier": 0.8,
+                  "highTargetMultiplier": 1.4
+                },
+                "contractVolatilityAdjustment": {
+                  "threshold": 5,
+                  "stopMultiplier": 1.15,
+                  "targetMultiplier": 1.2
+                }
+              }
+            },
+            "NoWickImbalance": {
+              "profitManagement": {
+                "beScaleOut": {
+                  "enabled": false,
+                  "triggerType": "one_to_one_r",
+                  "fixedPercentTrigger": 0.5,
+                  "scaleOutFraction": 0.5
+                },
+                "breakEvenStop": {
+                  "enabled": false,
+                  "triggerPercent": 0.2
+                },
+                "tieredExit": {
+                  "enabled": false,
+                  "tier1ExitFraction": 0.3,
+                  "tier2ExitFraction": 0.3,
+                  "tier3ExitFraction": 0.2,
+                  "enableMarketAdaptation": true,
+                  "trendingTargetMultiplier": 1.3,
+                  "rangingTargetMultiplier": 0.8,
+                  "highConfidenceThreshold": 0.8,
+                  "highConfidenceMultiplier": 1.2,
+                  "lowConfidenceThreshold": 0.6,
+                  "lowConfidenceMultiplier": 0.8,
+                  "profitTiers": {
+                    "tier1": 0.007,
+                    "tier2": 0.01,
+                    "tier3": 0.015,
+                    "final": 0.025
+                  }
+                },
+                "trail": {
+                  "enabled": true,
+                  "minActivationPercent": 0.5,
+                  "atrMultiplier": 2,
+                  "trendWidenMultiplier": 1,
+                  "structureTightenMultiplier": 1,
+                  "structureDistanceThreshold": 1,
+                  "profitRatchetThreshold": 3,
+                  "profitRatchetRate": 0,
+                  "profitRatchetFloor": 0.6,
+                  "minTrailPercent": 0,
+                  "maxTrailPercent": 100,
+                  "feeBufferPercent": 0.65,
+                  "roundNumberProximity": 0.5,
+                  "roundNumberTighten": 0.7
+                },
+                "volatilityAdjustment": {
+                  "enabled": false,
+                  "lowThresholdPercent": 0.5,
+                  "highThresholdPercent": 2,
+                  "lookbackPeriods": 20,
+                  "lowTargetMultiplier": 0.8,
+                  "highTargetMultiplier": 1.4
+                },
+                "contractVolatilityAdjustment": {
+                  "threshold": 5,
+                  "stopMultiplier": 1.15,
+                  "targetMultiplier": 1.2
+                }
+              }
+            },
+            "default": {
+              "profitManagement": {
+                "beScaleOut": {
+                  "enabled": false,
+                  "triggerType": "one_to_one_r",
+                  "fixedPercentTrigger": 0.5,
+                  "scaleOutFraction": 0.5
+                },
+                "breakEvenStop": {
+                  "enabled": false,
+                  "triggerPercent": 0.2
+                },
+                "tieredExit": {
+                  "enabled": false,
+                  "tier1ExitFraction": 0.3,
+                  "tier2ExitFraction": 0.3,
+                  "tier3ExitFraction": 0.2,
+                  "enableMarketAdaptation": true,
+                  "trendingTargetMultiplier": 1.3,
+                  "rangingTargetMultiplier": 0.8,
+                  "highConfidenceThreshold": 0.8,
+                  "highConfidenceMultiplier": 1.2,
+                  "lowConfidenceThreshold": 0.6,
+                  "lowConfidenceMultiplier": 0.8,
+                  "profitTiers": {
+                    "tier1": 0.007,
+                    "tier2": 0.01,
+                    "tier3": 0.015,
+                    "final": 0.025
+                  }
+                },
+                "trail": {
+                  "enabled": true,
+                  "minActivationPercent": 0.5,
+                  "atrMultiplier": 2,
+                  "trendWidenMultiplier": 1,
+                  "structureTightenMultiplier": 1,
+                  "structureDistanceThreshold": 1,
+                  "profitRatchetThreshold": 3,
+                  "profitRatchetRate": 0,
+                  "profitRatchetFloor": 0.6,
+                  "minTrailPercent": 0,
+                  "maxTrailPercent": 100,
+                  "feeBufferPercent": 0.65,
+                  "roundNumberProximity": 0.5,
+                  "roundNumberTighten": 0.7
+                },
+                "volatilityAdjustment": {
+                  "enabled": false,
+                  "lowThresholdPercent": 0.5,
+                  "highThresholdPercent": 2,
+                  "lookbackPeriods": 20,
+                  "lowTargetMultiplier": 0.8,
+                  "highTargetMultiplier": 1.4
+                },
+                "contractVolatilityAdjustment": {
+                  "threshold": 5,
+                  "stopMultiplier": 1.15,
+                  "targetMultiplier": 1.2
+                }
+              }
+            }
+          },
+          "fees": {
+            "model": "per_share_minimum",
+            "makerFee": 0,
+            "takerFee": 0,
+            "perShare": 0.005,
+            "minOrderFee": 0.75,
+            "slippage": 0.0005,
+            "totalRoundTrip": 0,
+            "safetyBuffer": 0
+          }
+        },
+        "requestedOverrides": {
+          "strategies.soloFilter": [
+            "RSI"
+          ],
+          "strategies.RSI.regimeMaFilter.enabled": false,
+          "strategies.RSI.exitAbove": 99,
+          "confidence.minTradeConfidence": 0.1,
+          "positionSizing.maxPositionSize": 0.25,
+          "exitContracts.RSI.stopLossPercent": -10,
+          "exitContracts.RSI.takeProfitPercent": 50,
+          "exitContracts.RSI.profitManagement.trail.enabled": false,
+          "exitContracts.RSI.profitManagement.tieredExit.enabled": true,
+          "exitContracts.RSI.profitManagement.tieredExit.enableMarketAdaptation": false,
+          "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier1": 0.002,
+          "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier2": 0.5,
+          "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier3": 0.7,
+          "exitContracts.RSI.profitManagement.tieredExit.profitTiers.final": 1,
+          "exitContracts.RSI.profitManagement.tieredExit.tier1ExitFraction": 0.5
+        },
+        "overrides": {
+          "strategies.soloFilter": [
+            "RSI"
+          ],
+          "strategies.RSI.regimeMaFilter.enabled": false,
+          "strategies.RSI.exitAbove": 99,
+          "confidence.minTradeConfidence": 0.1,
+          "positionSizing.maxPositionSize": 0.25,
+          "exitContracts.RSI.stopLossPercent": -10,
+          "exitContracts.RSI.takeProfitPercent": 50,
+          "exitContracts.RSI.profitManagement.trail.enabled": false,
+          "exitContracts.RSI.profitManagement.tieredExit.enabled": true,
+          "exitContracts.RSI.profitManagement.tieredExit.enableMarketAdaptation": false,
+          "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier1": 0.002,
+          "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier2": 0.5,
+          "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier3": 0.7,
+          "exitContracts.RSI.profitManagement.tieredExit.profitTiers.final": 1,
+          "exitContracts.RSI.profitManagement.tieredExit.tier1ExitFraction": 0.5
+        },
+        "fingerprintScope": "descriptor_preflight_without_dotenv",
+        "runtimeConfiguration": {
+          "fingerprint": "c3126d1cbcb8a038d6d12b3de7c81ad8f982137dcde22ee0a5d4deb68ac6bfaa",
+          "role": "bot",
+          "revisions": {
+            "settings": 24,
+            "internals": 15,
+            "settingsHash": "4a286410466f8060cec819dfd9761f4757eef7cc1834e657edf06b44fc29e997",
+            "internalsHash": "9e08d70e3dce6513fb6904bbbf79d844962b4dc15b27b463d98f90f20ed7b612"
+          },
+          "descriptorPath": "/tmp/matrix-nonzero/results/worker-state/matrix-1796161357072-pbgm/account.json.run.json",
+          "descriptorHash": "a4c038e980bc638d932947b561b0dd6c3467ddda1cf605de85038917ef24ed1f",
+          "validation": {
+            "errors": [],
+            "warnings": [
+              "tier fee threshold cannot be statically validated for FEE_MODEL=per_share_minimum; runtime fee checks require order quantity/notional"
+            ]
+          }
+        }
+      },
+      "overrideReceipt": {
+        "declared": {
+          "strategies.soloFilter": [
+            "RSI"
+          ],
+          "strategies.RSI.regimeMaFilter.enabled": false,
+          "strategies.RSI.exitAbove": 99,
+          "confidence.minTradeConfidence": 0.1,
+          "positionSizing.maxPositionSize": 0.25,
+          "exitContracts.RSI.stopLossPercent": -10,
+          "exitContracts.RSI.takeProfitPercent": 50,
+          "exitContracts.RSI.profitManagement.trail.enabled": false,
+          "exitContracts.RSI.profitManagement.tieredExit.enabled": true,
+          "exitContracts.RSI.profitManagement.tieredExit.enableMarketAdaptation": false,
+          "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier1": 0.002,
+          "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier2": 0.5,
+          "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier3": 0.7,
+          "exitContracts.RSI.profitManagement.tieredExit.profitTiers.final": 1,
+          "exitContracts.RSI.profitManagement.tieredExit.tier1ExitFraction": 0.5
+        },
+        "generated": {
+          "strategies.soloFilter": [
+            "RSI"
+          ],
+          "confidence.minTradeConfidence": 0.1
+        },
+        "effective": {
+          "strategies.soloFilter": [
+            "RSI"
+          ],
+          "strategies.RSI.regimeMaFilter.enabled": false,
+          "strategies.RSI.exitAbove": 99,
+          "confidence.minTradeConfidence": 0.1,
+          "positionSizing.maxPositionSize": 0.25,
+          "exitContracts.RSI.stopLossPercent": -10,
+          "exitContracts.RSI.takeProfitPercent": 50,
+          "exitContracts.RSI.profitManagement.trail.enabled": false,
+          "exitContracts.RSI.profitManagement.tieredExit.enabled": true,
+          "exitContracts.RSI.profitManagement.tieredExit.enableMarketAdaptation": false,
+          "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier1": 0.002,
+          "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier2": 0.5,
+          "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier3": 0.7,
+          "exitContracts.RSI.profitManagement.tieredExit.profitTiers.final": 1,
+          "exitContracts.RSI.profitManagement.tieredExit.tier1ExitFraction": 0.5
+        },
+        "replacedDeclared": [
+          {
+            "path": "strategies.soloFilter",
+            "declaredValue": [
+              "RSI"
+            ],
+            "generatedValue": [
+              "RSI"
+            ]
+          },
+          {
+            "path": "confidence.minTradeConfidence",
+            "declaredValue": 0.1,
+            "generatedValue": 0.1
+          }
+        ],
+        "resolved": {
+          "strategies.soloFilter": [
+            "RSI"
+          ],
+          "strategies.RSI.regimeMaFilter.enabled": false,
+          "strategies.RSI.exitAbove": 99,
+          "confidence.minTradeConfidence": 0.1,
+          "positionSizing.maxPositionSize": 0.25,
+          "exitContracts.RSI.stopLossPercent": -10,
+          "exitContracts.RSI.takeProfitPercent": 50,
+          "exitContracts.RSI.profitManagement.trail.enabled": false,
+          "exitContracts.RSI.profitManagement.tieredExit.enabled": true,
+          "exitContracts.RSI.profitManagement.tieredExit.enableMarketAdaptation": false,
+          "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier1": 0.002,
+          "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier2": 0.5,
+          "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier3": 0.7,
+          "exitContracts.RSI.profitManagement.tieredExit.profitTiers.final": 1,
+          "exitContracts.RSI.profitManagement.tieredExit.tier1ExitFraction": 0.5
+        }
+      },
+      "workerLogPath": "/tmp/matrix-nonzero/results/worker-logs/matrix-1796161357072-pbgm.log"
+    }
+  ],
+  "failed": [],
+  "harvest": {
+    "patterns": 0,
+    "antiPatterns": 0,
+    "totalTrades": 4,
+    "scannedFiles": 0,
+    "skippedFiles": 0,
+    "dimensionCount": 3,
+    "outputPath": "/tmp/harvest-admission-proof/below-minimum/harvest/matrix/pattern-pack.json",
+    "reportPath": "/tmp/harvest-admission-proof/below-minimum/harvest/matrix/pattern-harvest-report.json",
+    "status": "completed",
+    "evidenceBasis": "matrix_accepted_results",
+    "eligibleReportCount": 1,
+    "contributedCloseOutcomes": 4,
+    "selectedReports": [
+      {
+        "reportPath": "/tmp/matrix-nonzero/results/runs/1796161359465-17-matrix-1796161357072-pbgm-1a95e9e1-3a14-4036-a47d-be9643913ddf/report-native-streams.json",
+        "reportTag": "matrix-1796161357072-pbgm",
+        "datasetSha256": "bfe1be6ed60794b7869b1df4cc91ee8ca57cad76236a7c0c38b376504ee39837",
+        "configurationFingerprint": "c3126d1cbcb8a038d6d12b3de7c81ad8f982137dcde22ee0a5d4deb68ac6bfaa",
+        "descriptorHash": "a4c038e980bc638d932947b561b0dd6c3467ddda1cf605de85038917ef24ed1f"
+      }
+    ],
+    "duplicateReports": [],
+    "excludedReports": []
+  }
+}

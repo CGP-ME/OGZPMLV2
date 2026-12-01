@@ -1,0 +1,68 @@
+{
+  "version": "2.0-harvested",
+  "generated": "2026-12-01T23:39:55.694Z",
+  "source": "synthetic-harvest-admission-proof",
+  "totalTrades": 4,
+  "filters": {
+    "minTrades": 1,
+    "boostThreshold": 0.55,
+    "penaltyThreshold": 0.4
+  },
+  "patterns": [
+    {
+      "id": "PAT-RSI-CLOSE-MON-SHORT",
+      "dimensions": {
+        "strategy": "RSI",
+        "session": "close",
+        "dayOfWeek": "Mon",
+        "holdBucket": "short_swing",
+        "confidenceTier": "very_high",
+        "exitType": "profit_tier"
+      },
+      "confidenceBoost": 1.2,
+      "stats": {
+        "trades": 2,
+        "winRate": 1,
+        "avgPnl": 0.6782,
+        "source": "synthetic-harvest-admission-proof"
+      }
+    },
+    {
+      "id": "PAT-RSI-CLOSE-MON-SHORT",
+      "dimensions": {
+        "strategy": "RSI",
+        "session": "close",
+        "dayOfWeek": "Mon",
+        "holdBucket": "short_swing",
+        "confidenceTier": "very_high",
+        "exitType": "backtest_end_close"
+      },
+      "confidenceBoost": 1.2,
+      "stats": {
+        "trades": 1,
+        "winRate": 1,
+        "avgPnl": 0.4778,
+        "source": "synthetic-harvest-admission-proof"
+      }
+    },
+    {
+      "id": "PAT-RSI-CLOSE-MON-SWING",
+      "dimensions": {
+        "strategy": "RSI",
+        "session": "close",
+        "dayOfWeek": "Mon",
+        "holdBucket": "swing",
+        "confidenceTier": "very_high",
+        "exitType": "backtest_end_close"
+      },
+      "confidenceBoost": 1.2,
+      "stats": {
+        "trades": 1,
+        "winRate": 1,
+        "avgPnl": 1.878,
+        "source": "synthetic-harvest-admission-proof"
+      }
+    }
+  ],
+  "antiPatterns": []
+}

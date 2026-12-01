@@ -1,0 +1,7 @@
+# Harvest preparation routing
+
+Source/date: current Matrix/Strategy Lab, harvester, native report producer and runtime pack/bank boundary code; 2026-12-01 UTC. Why kept: a bounded source-first conclusion and concrete admission-repair proposal for the remaining backtester harvest item.
+
+`REPORT.md` contains the observed source contract and distinctions. `MINIMAL-REPAIR-AND-PROOF.md` proposes one eligibility handoff correction and its future isolated evidence. `OPERATING-CONTINUITY.json` records the ten accepted operating identities. `EXPOSURE-AND-LIMITS.md` discloses prior author context, search mistakes, incidental exposure and unresolved facts. `CALLER-SEARCH.json` preserves the bounded current caller search. `SOURCE-MANIFEST.json` pins source/read coverage and inherited dirty status; `source/` holds the exact source bytes consulted. `FREEZE.json` uses an explicit author-only path list and does not encompass future parent/reviewer material. `DELIVERY-ALLOWLIST.json` identifies the compact documents for parent delivery. Full `source/` copies are preserved and hashed for local verification only; they are excluded from delivery.
+
+This packet is read-only preparation: no production/config changes, helpers/tests, providers, real data/state/banks, git mutation, runtime activation, review verdict or delivery. It must freeze before comparison. Separate feature-schema/entry-known meaning remains a separate decision.

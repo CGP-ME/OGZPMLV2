@@ -1,0 +1,150 @@
+{
+  "artifacts": [
+    {
+      "path": "accepted-zero/harvest/matrix/pattern-harvest-report.json",
+      "sha256": "3b911ed530d0b7b324c8f5dcc89a649ba426b2c666017a0dab5dc0a55dd1e075",
+      "bytes": 598
+    },
+    {
+      "path": "accepted-zero/harvest/matrix/pattern-pack.json",
+      "sha256": "3038065b66dbc0dcc25bfb2729764b9dd1c1ea1ca3586aacde952a1b52918791",
+      "bytes": 280
+    },
+    {
+      "path": "accepted-zero/matrix.json",
+      "sha256": "735ad51747dedb012312e606304a1b7da472b1537c34c74e832be4e9f239201f",
+      "bytes": 1171
+    },
+    {
+      "path": "below-minimum/harvest/matrix/pattern-harvest-report.json",
+      "sha256": "9d819e97af39b782e841f62d515b0a5fc87b020bd98df7ecbc3e595a616a915d",
+      "bytes": 1758
+    },
+    {
+      "path": "below-minimum/harvest/matrix/pattern-pack.json",
+      "sha256": "a22c0a58aab4d914be41d051126d1597fdf717973352a8dd24c34b113d826f62",
+      "bytes": 281
+    },
+    {
+      "path": "below-minimum/matrix.json",
+      "sha256": "d9eab2d96932188caa2feecdd0a556e62cd81cff2a13c53e9cbf60f81f3d9bf8",
+      "bytes": 68561
+    },
+    {
+      "path": "distinct-identities/harvest/matrix/pattern-harvest-report.json",
+      "sha256": "6a2610805256752a417d9ce1a2b19b9d631f470f08596c304e8faf6b2e5e9436",
+      "bytes": 2190
+    },
+    {
+      "path": "distinct-identities/harvest/matrix/pattern-pack.json",
+      "sha256": "e8270ccfc8ea2f2ceb00bfe7184f35ea2f44b278ddda97662ac7ba64b3d0026a",
+      "bytes": 1651
+    },
+    {
+      "path": "distinct-identities/matrix.json",
+      "sha256": "dd8d195768c96f2416f1fe4bb79e6a3b85c625469de8937a8d38bfc3ab7c3506",
+      "bytes": 136189
+    },
+    {
+      "path": "duplicate-reference/harvest/matrix/pattern-harvest-report.json",
+      "sha256": "029e2176881ec4310eac9c8dd0fe1454de2d1bed3e77317e5de34a039131c244",
+      "bytes": 2268
+    },
+    {
+      "path": "duplicate-reference/harvest/matrix/pattern-pack.json",
+      "sha256": "df9f8f2628ac84576b47a9e09a97b819343b6e43c20c194458721f6cd7bf57d4",
+      "bytes": 1651
+    },
+    {
+      "path": "duplicate-reference/matrix.json",
+      "sha256": "7ffdf05911fd85c5a15f43bd5f67e0cfa6e00a94f255f5497f8bc281bf03f3ff",
+      "bytes": 136406
+    },
+    {
+      "path": "filesystem-failure/matrix.json",
+      "sha256": "ab6a13563abd75feb3558ddc64d940e6e4cd4c1d48f1374b0fa59f0448b2b30e",
+      "bytes": 67770
+    },
+    {
+      "path": "genuine/harvest/matrix/pattern-harvest-report.json",
+      "sha256": "ce945e2b950ec3245a89e22072f4f4a4af3c3a081e32ae681f2c2c72f312792f",
+      "bytes": 1758
+    },
+    {
+      "path": "genuine/harvest/matrix/pattern-pack.json",
+      "sha256": "2b05e1cf3c44356acd87bc566432c0067b35b0007952b82ce2351e63776ba565",
+      "bytes": 1651
+    },
+    {
+      "path": "genuine/matrix.json",
+      "sha256": "a64ab81fe8a00e24b278e1e26d32597effb841d5feac64fe2ceff74c38ff5d1d",
+      "bytes": 68549
+    },
+    {
+      "path": "manual-after/pack.json",
+      "sha256": "0ac32df47e9bce398e89e447f0562fafbe155683344a73a4996b8064d3611104",
+      "bytes": 1651
+    },
+    {
+      "path": "manual-after/pattern-harvest-report.json",
+      "sha256": "c63241ff5aef4bb5688e5edbbe5b6751bc6f9d6bec816ed5e825421a997bf20f",
+      "bytes": 1151
+    },
+    {
+      "path": "manual-before/pack.json",
+      "sha256": "63e2008e5b67b6ea41da086917dd9f459e43c17f984579a4417ee5821632f66b",
+      "bytes": 1651
+    },
+    {
+      "path": "manual-before/pattern-harvest-report.json",
+      "sha256": "b0c857fbae3f6480add46c793b1fb4f8036d21ab20b562d2ad79ce2336f59ec0",
+      "bytes": 1078
+    },
+    {
+      "path": "mixed-after/harvest/matrix/pattern-harvest-report.json",
+      "sha256": "cf798ac00e0f0068015303d7aac9653632b3374124b086f57f0c99d9e2b2ce2c",
+      "bytes": 2413
+    },
+    {
+      "path": "mixed-after/harvest/matrix/pattern-pack.json",
+      "sha256": "89046cd322309af22217db1b0976ab7c24cc84194eec1c0a3f2351b964fb4c71",
+      "bytes": 1651
+    },
+    {
+      "path": "mixed-after/matrix.json",
+      "sha256": "dfe7c985d86c67bd75145252dca92fab5e411af3a5598ac3d87db1d047e5954f",
+      "bytes": 136541
+    },
+    {
+      "path": "mixed-before/pack.json",
+      "sha256": "41de03eac53785558ffaf7153f821b122817793f3b48d488ef5c8f56cae65342",
+      "bytes": 1652
+    },
+    {
+      "path": "mixed-before/pattern-harvest-report.json",
+      "sha256": "d9a48614cfef4c2dbc17a4952d9e43aadfe9ee9e79a097121502a38e7aa60eb9",
+      "bytes": 1078
+    },
+    {
+      "path": "mixed-input/run-synthetic-failed-worker-retained-outcomes/report-native-streams.json",
+      "sha256": "0e0257af826ff2d857bda1868b6436eb9617beeea4b02e9d1170608fea13257d",
+      "bytes": 52709
+    },
+    {
+      "path": "no-eligible/harvest/matrix/pattern-harvest-report.json",
+      "sha256": "ee98e57d2dac6997d6bd473a0c35ef8c2d52aa58fd12deaa2e7ee9b9d76868b8",
+      "bytes": 1054
+    },
+    {
+      "path": "no-eligible/matrix.json",
+      "sha256": "f637ade5d894dbe3c3f63d5165cdf385d5a36f2c4dc33c105cb73f9f65be1b38",
+      "bytes": 68662
+    },
+    {
+      "path": "observations.json",
+      "sha256": "ad70d2da3ae0bc8a55f12687e8bf4516887f15d4c368e86b1270af5387b1aff8",
+      "bytes": 14559
+    }
+  ],
+  "errors": []
+}

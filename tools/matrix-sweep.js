@@ -845,8 +845,7 @@ function tryReadReport(projectRoot, tag, outputRoot, expected = null) {
     // CC-A Change 3 (Option B): aggregate pattern dimensions per (strategy,
     // dayOfWeek, session, holdBucket, confidenceTier, exitType) instead of
     // carrying raw trades through (Option A bloats sweep JSON to GBs).
-    // Pattern-pack harvester (tools/harvest-pattern-pack.js, Change 4) reads
-    // these aggregates from per-worker reports — matrix sweep results stay slim.
+    // The pattern-pack harvester consumes these exact accepted result aggregates.
     var dimensionAgg = {};
     tradeList.forEach(function(t) {
       var key = [
@@ -1087,32 +1086,41 @@ async function runMatrix(configs, dataset, stockMode, soloStrategy, phase, profi
   }
 
   if (harvestOptions.enabled === true) {
-    console.log('\n[TRAI] Auto-harvesting pattern pack from sweep results...');
-    try {
-      var harvestModule = require('./harvest-pattern-pack');
-      var runReportTags = Array.from(new Set(results
-        .map(function(result) { return result.workerEnv && result.workerEnv.report && result.workerEnv.report.tag; })
-        .filter(Boolean)));
-      var packOutputPath = path.join(resultsDir, 'harvest', path.basename(reportPath, '.json'), 'pattern-pack.json');
-      var harvestResult = harvestModule.harvest(resultsDir, packOutputPath, {
-        minTrades: harvestOptions.minTrades,
-        boostThreshold: harvestOptions.boostThreshold,
-        penaltyThreshold: harvestOptions.penaltyThreshold,
-        afterTimestamp: totalStart,
-        reportTags: runReportTags,
-        source: 'matrix-sweep:' + (soloStrategy || 'all') + ':' + phase,
-      });
-      console.log('[TRAI] Pattern pack: ' + harvestResult.patterns + ' patterns, ' +
-        harvestResult.antiPatterns + ' anti-patterns from ' +
-        harvestResult.totalTrades.toLocaleString() + ' trades (' +
-        harvestResult.dimensionCount + ' dimensions)');
-      console.log('[TRAI] Output: ' + harvestResult.outputPath);
-    } catch (e) {
-      console.error('[TRAI] Auto-harvest failed (non-fatal): ' + e.message);
-    }
+    harvestMatrixResults(report, reportPath, {
+      minTrades: harvestOptions.minTrades,
+      boostThreshold: harvestOptions.boostThreshold,
+      penaltyThreshold: harvestOptions.penaltyThreshold,
+      source: 'matrix-sweep:' + (soloStrategy || 'all') + ':' + phase,
+    });
   }
 
   return report;
+}
+
+function harvestMatrixResults(report, reportPath, options) {
+  var packOutputPath = path.join(path.dirname(reportPath), 'harvest', path.basename(reportPath, '.json'), 'pattern-pack.json');
+  console.log('\n[TRAI] Auto-harvesting from accepted Matrix results...');
+  try {
+    report.harvest = require('./harvest-pattern-pack').harvestAcceptedReports(report.results, packOutputPath, {
+      ...options, excludedReports: report.failed,
+    });
+    if (report.harvest.status === 'skipped_no_eligible_reports') {
+      console.log('[TRAI] No eligible worker reports; pattern pack not written.');
+    } else {
+      console.log('[TRAI] Pattern pack: ' + report.harvest.patterns + ' patterns, ' +
+        report.harvest.antiPatterns + ' anti-patterns from ' +
+        report.harvest.totalTrades.toLocaleString() + ' close outcomes (' +
+        report.harvest.dimensionCount + ' dimensions)');
+      console.log('[TRAI] Output: ' + report.harvest.outputPath);
+    }
+    console.log('[TRAI] Harvest receipt: ' + report.harvest.reportPath);
+  } catch (e) {
+    report.harvest = { status: 'failed', evidenceBasis: 'matrix_accepted_results',
+      requestedOutputPath: packOutputPath, error: e.message };
+    console.error('[TRAI] Auto-harvest failed: ' + e.message);
+  }
+  fs.writeFileSync(reportPath, JSON.stringify(report, null, 2));
+  return report.harvest;
 }
 
 // ===================================================================
@@ -1315,7 +1323,7 @@ async function main() {
     }
   }
   var report = await runMatrix(configs, dataset, stockMode, soloStrategy, phase, profileName, feeProfileName, resultsDir, harvestOptions);
-  if (report.erroredConfigs > 0) process.exitCode = 1;
+  if (report.erroredConfigs > 0 || report.harvest?.status === 'failed') process.exitCode = 1;
 }
 
 if (require.main === module) {
@@ -1337,6 +1345,7 @@ module.exports = {
   getDataLabel,
   buildMonotonicTierCube,
   tryReadReport,
+  harvestMatrixResults,
   isCleanParsedResult,
   getWorkerFailureReason,
   writeWorkerOutputLog,

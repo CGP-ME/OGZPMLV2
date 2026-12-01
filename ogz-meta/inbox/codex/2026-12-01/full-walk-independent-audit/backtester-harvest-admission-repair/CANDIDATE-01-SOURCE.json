@@ -1,0 +1,23 @@
+{
+  "candidate": "01",
+  "atUtc": "2026-12-01T23:33:21.193557+00:00",
+  "base": "6d969a192b11816d86e24eb311cf5f0fd7c8afec",
+  "branch": "codex/archive-legacy-env",
+  "sources": [
+    {
+      "path": "tools/matrix-sweep.js",
+      "sha256": "351d772933d723ca6c1310562ec465e2874c6ecc55007594e6eee84d06b743bb",
+      "bytes": 61337,
+      "lines": 1356
+    },
+    {
+      "path": "tools/harvest-pattern-pack.js",
+      "sha256": "d443accfbea693ad062a30a04a1d46b65712aaac6d6c39f5b4a79822ab272804",
+      "bytes": 14083,
+      "lines": 401
+    }
+  ],
+  "execution": "Not executed: candidate and fixture plan await parent review.",
+  "scope": "Only accepted-report handoff, harvest provenance/empty cases and requested-harvest failure reporting. No configuration, feature schema, observation unit, reader or promotion change.",
+  "patchSha256": "34a410632f7c2678aecfe098bfa44459fe9c435c1d79514394067cffd3341a19"
+}

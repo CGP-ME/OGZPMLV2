@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Independent source-first historical backtest report admission review; no author comparison or execution",
+  "recordedAtUtc": "2026-12-01T23:29:19.181224+00:00",
+  "sourceCommit": "f4f92ee6cdd515f8bec2ef5ba63de33e9d2b3b56",
+  "sourceTree": "03c863bacd90accc67759c54a0f98892889bc270",
+  "sourceIdentityMethod": "Read-only git show of the pinned commit, SHA-256 of original bytes; source retained in Git, no redundant source copies",
+  "operatingContinuity": {
+    "acceptedRecord": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-cell-framing/review/independent-b/candidate/ALIGNMENT-CONTINUITY.json",
+    "recordSha256": "dbace689021ef116a3e1e338ce349725ef32c5c09a4dee0fb45d669e5da11431",
+    "parentReverifiedTenOperatingIdentitiesBeforeRelease": true,
+    "governingTextChanged": false,
+    "newOperatingRuleGap": null,
+    "substantiveBoundaries": [
+      "source-only baseline, freeze before author or peer harvest evidence",
+      "Fourth Shape: producer correctness, no invented policy or internal-invariant guard patch",
+      "canonical Mercury exclusions and neutral one-behavior review framing; current clean-Astra exception, no Mercury/panel claim",
+      "no target imports/tests/helpers/providers/paid calls/real state/banks/journals/credentials/PM2 or learning activation",
+      "no source/config/git mutation or child agents; assigned inbox output only; preserve inherited work"
+    ]
+  },
+  "sources": [
+    {
+      "path": "tools/harvest-pattern-pack.js",
+      "blob": "99fc9e819a317ee1e365c4881e2396bf1386df9b",
+      "sha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+      "bytes": 11531,
+      "lineCount": 333,
+      "fullContextReadRanges": [
+        {
+          "start": 1,
+          "end": 333,
+          "sha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa"
+        }
+      ],
+      "wholeFileRead": true
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "blob": "b85a183aaa1529e8b8b71bcf2547b0078f1b1ef5",
+      "sha256": "df9016ea62a5faf74907867007bdba9022f0ee013efb2c6f1c7a611e9f7e0579",
+      "bytes": 61015,
+      "lineCount": 1347,
+      "fullContextReadRanges": [
+        {
+          "start": 75,
+          "end": 212,
+          "sha256": "adbb5cd32ce68f28cbabc9157ea1c7c2d6dfc96d0b0199dd488aff71fa3963a9"
+        },
+        {
+          "start": 620,
+          "end": 1118,
+          "sha256": "afce2884b1dffe598bb6f469598810e76227d3b9a027f0ced725ffe82dda5180"
+        },
+        {
+          "start": 1125,
+          "end": 1186,
+          "sha256": "6e771a49be4ebd26df97847458637c81dd58bcdd54a8f6aae68ab18fc8406032"
+        },
+        {
+          "start": 1300,
+          "end": 1347,
+          "sha256": "fd22331fed3da46fdbc8ddcb458fe5064fd5e2f004fb5561dd07ffb377c8b55e"
+        }
+      ],
+      "wholeFileRead": false
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "blob": "2b59675f4243dacec8d8ae5d0d0dbc1aedd93df5",
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "bytes": 45234,
+      "lineCount": 830,
+      "fullContextReadRanges": [
+        {
+          "start": 530,
+          "end": 830,
+          "sha256": "9607501ac8e54b9e2b14324699671aa210695b554c9d2166a9450ecbd1b30cfb"
+        }
+      ],
+      "wholeFileRead": false
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "blob": "081ba492a6fc60e44f6f98df5a3ef2a1eb404e44",
+      "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "bytes": 34825,
+      "lineCount": 806,
+      "fullContextReadRanges": [
+        {
+          "start": 145,
+          "end": 425,
+          "sha256": "fa83c37b6d0d76a08368e661a3d1fa800fb8bbb7549a49a446503b9e338051cb"
+        }
+      ],
+      "wholeFileRead": false
+    },
+    {
+      "path": "core/TRAIPatternIntegration.js",
+      "blob": "20043b992ffe0c258476c35e9c774df38253bc8b",
+      "sha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+      "bytes": 7940,
+      "lineCount": 243,
+      "fullContextReadRanges": [
+        {
+          "start": 1,
+          "end": 243,
+          "sha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e"
+        }
+      ],
+      "wholeFileRead": true
+    },
+    {
+      "path": "core/TRAIDecisionModule.js",
+      "blob": "38ed64de0a1eff9bf6ef1352744e4ae5795f1a49",
+      "sha256": "8fe62ee8f07d9456cfe2bd3b7b0a8008358846f09fb245dc7c5bc05eb28f1a97",
+      "bytes": 49137,
+      "lineCount": 1195,
+      "fullContextReadRanges": [
+        {
+          "start": 1,
+          "end": 95,
+          "sha256": "696833d4c2da43d7184524659d03544b62039073dafba1fde11fa9b4d3549f85"
+        },
+        {
+          "start": 180,
+          "end": 285,
+          "sha256": "69c8ff170823e318f4eb0b06f26bf6c0082285a7c34241de13632133b94e02ff"
+        }
+      ],
+      "wholeFileRead": false
+    },
+    {
+      "path": "core/OutputPaths.js",
+      "blob": "d0817a2e029a1546cd763ab2cff336fda6aca6a6",
+      "sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "bytes": 2815,
+      "lineCount": 95,
+      "fullContextReadRanges": [
+        {
+          "start": 1,
+          "end": 95,
+          "sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237"
+        }
+      ],
+      "wholeFileRead": true
+    },
+    {
+      "path": "tools/backtest-worker-env.js",
+      "blob": "fa221d837b69763ab89983e8735d1f5140799c19",
+      "sha256": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+      "bytes": 10136,
+      "lineCount": 240,
+      "fullContextReadRanges": [
+        {
+          "start": 80,
+          "end": 141,
+          "sha256": "87d04d56d4af81b9b8ba21cc14c9c73d398f77ad57b0044209d73068840f6764"
+        },
+        {
+          "start": 176,
+          "end": 204,
+          "sha256": "1b290a5ae9d6040ab5843745b31f66d78b68de9dcee57e22e7c71b6d4346c55b"
+        }
+      ],
+      "wholeFileRead": false
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "blob": "96c06af3ef4f6f7920a24437ef780f6edfe1a528",
+      "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+      "bytes": 270380,
+      "lineCount": 4706,
+      "fullContextReadRanges": [
+        {
+          "start": 946,
+          "end": 969,
+          "sha256": "8a9d6e96e3255140d290d38579e0641a5ccd52e031d1298eca03347e495fbfa4"
+        },
+        {
+          "start": 4590,
+          "end": 4615,
+          "sha256": "af0a23f984b24b1e748b309ce91f667008ff434a1ecc501bac34d5a25b2051da"
+        }
+      ],
+      "wholeFileRead": false
+    },
+    {
+      "path": "config/internals.json",
+      "blob": "3b23b6faff2587f105ab7968475ab888b281e689",
+      "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "bytes": 104109,
+      "lineCount": 2949,
+      "fullContextReadRanges": [
+        {
+          "start": 2260,
+          "end": 2295,
+          "sha256": "6f022ebedd7b08ae1ea697f4d95986ed17e5083f36368476cf9c8e6eab02994f"
+        }
+      ],
+      "wholeFileRead": false
+    },
+    {
+      "path": "config/settings.json",
+      "blob": "e99e9eb31779c1bf5d34270ae7475af39cb48e39",
+      "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+      "bytes": 137656,
+      "lineCount": 3964,
+      "fullContextReadRanges": [
+        {
+          "start": 3840,
+          "end": 3874,
+          "sha256": "76f0b035a61996542d4d5cbb70be6d1506c30cd74a8252a363657de6882a8537"
+        }
+      ],
+      "wholeFileRead": false
+    },
+    {
+      "path": "tools/campaign-integrity.js",
+      "blob": "3206f014b194efb71a2775387db27e7071e1d539",
+      "sha256": "c139a0e6cfc16078ce6e492cdc69dd5d5e4f9f207199ae77f0c706b1a38f7029",
+      "bytes": 34345,
+      "lineCount": 715,
+      "fullContextReadRanges": [
+        {
+          "start": 72,
+          "end": 137,
+          "sha256": "05f87fa502ac198b0661424fba2a9f5f8e432de2f5acf1abeca69835583c300a"
+        }
+      ],
+      "wholeFileRead": false
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "blob": "803ba8006c9256e1fb541d9b6b95d06a5d39df55",
+      "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+      "bytes": 265206,
+      "lineCount": 5811,
+      "fullContextReadRanges": [
+        {
+          "start": 437,
+          "end": 472,
+          "sha256": "2d24f4c2555ef019d6d3bb521a0627c9f652a30b558b0fd408edf8e9e227e5d4"
+        },
+        {
+          "start": 4668,
+          "end": 4743,
+          "sha256": "2725b00e85cee490f0d9428df0d8e0dc28dbd2c357d24b7b4335df96eac5c80b"
+        }
+      ],
+      "wholeFileRead": false
+    },
+    {
+      "path": "run-empire-v2.js",
+      "blob": "1ff130fbd5b2ed71b5193c41dd58c729846a8462",
+      "sha256": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+      "bytes": 190903,
+      "lineCount": 4049,
+      "fullContextReadRanges": [
+        {
+          "start": 1460,
+          "end": 1496,
+          "sha256": "311de589cd7e9c29409c8fa541ea04c2fda7ebab244658fc2f080bdaa790a9b3"
+        },
+        {
+          "start": 3633,
+          "end": 3658,
+          "sha256": "e12f728590f2e0e3c158c6fd1811b1156cc6d6a0e1200f7348e444df7a72e8dc"
+        }
+      ],
+      "wholeFileRead": false
+    }
+  ],
+  "boundedDiscovery": [
+    {
+      "method": "git ls-tree -r --name-only at the pinned commit, filename filtering for harvest",
+      "exclusions": [
+        "ogz-meta/inbox",
+        "archive",
+        "sessions",
+        "evidence",
+        "specs",
+        "data",
+        "logs",
+        "backups",
+        "backtest-results",
+        "proof"
+      ],
+      "result": "Only tools/harvest-pattern-pack.js among the relevant retained implementation names; not a claim about untracked files or excluded historical material"
+    },
+    {
+      "method": "git grep harvest|build.*pack in package.json/tools/scripts/core/foundation/backtest/server/public/command-center.html",
+      "result": "Located harvester, Matrix caller, recorder dimension producer, TRAI consumer and unrelated source matches; no historical report files opened"
+    },
+    {
+      "method": "git grep harvest-pattern-pack|aggregateReports(|.harvest(|patternPackPath|patternIntegration.refresh in tracked *.js/*.cjs/package.json",
+      "exclusions": [
+        "ogz-meta/**",
+        "tests/**",
+        "backtest-results/**",
+        "tools/run-audit*",
+        "node_modules/**",
+        "data/**",
+        "archive/**",
+        "**/backup*/**",
+        "public/backups/**"
+      ],
+      "result": "Executable harvest caller found in tools/matrix-sweep.js plus own CLI/export; configured pack use found in TRAIDecisionModule; no automatic pack promotion found in this bounded search"
+    },
+    {
+      "method": "Targeted producer/consumer greps in the listed source files for report paths/status, native validation, descriptor report projection, recordTrade/partial close, runner binding",
+      "result": "All conclusion claims are supported by full-context ranges above; grep-only other matches are navigation, not complete-file coverage"
+    }
+  ],
+  "exposures": [
+    "Returning investigator: earlier Matrix/native replay, trace/Phase10, Pine and CSV source/evidence work; own earlier frozen axis and bundle work known. This baseline independently re-read the pinned relevant source. No assertion of fresh ignorance of the repository.",
+    "Initial broad source search surfaced tools/run-audit-revised-part2.js:66, an old question asking whether the harvester exists and what it exports. No answer/finding or full audit file was opened; excluded from subsequent caller search.",
+    "Previously required memory registry lookup exposed operating guidance and old runner metadata; no memory rollout or prior harvest findings consulted for this task.",
+    "Current source contains historical comment narratives. Those comments were not treated as verified behavior or as author acceptance evidence."
+  ],
+  "truncationReceipt": {
+    "initialDiscoveryComplete": true,
+    "oneCombinedToolOutputTruncated": true,
+    "affected": "Combined batch containing BacktestRunner, BacktestRecorder grep, TRAIDecisionModule, internals and caller search; the BacktestRecorder navigation grep was clipped by the aggregate output budget. Other four outputs were visible completely.",
+    "recovery": "Repeated the complete BacktestRecorder navigation grep separately within the next bounded batch (tool chunk 6a1a8e), and fully read recorder lines 145-425 (chunk 6b76f3). No source conclusion relies on clipped text.",
+    "unrecoveredClaimedRead": false
+  },
+  "boundary": {
+    "technicalStartHead": "f4f92ee6cdd515f8bec2ef5ba63de33e9d2b3b56",
+    "currentHead": "6d969a192b11816d86e24eb311cf5f0fd7c8afec",
+    "branch": "codex/archive-legacy-env",
+    "indexStagedNames": "",
+    "trackedDirty": [
+      " M CHANGELOG.md",
+      " M config/internals.json",
+      " M config/settings.json",
+      " M core/ExitContractManager.js",
+      " M core/OrderExecutor.js",
+      " M core/StateManager.js",
+      " M core/StrategyOrchestrator.js",
+      " M core/TradingLoop.js",
+      " M core/dto/DecisionLedgerSchema.js",
+      " M foundation/ConfigLoader.js",
+      " M modules/DonchianBreakout.js",
+      " M modules/EMATrendRetest.js",
+      " M modules/PropSafeEMAPullback.js",
+      " M modules/RSI2MeanReversion.js",
+      " M modules/TimeSeriesMomentum.js",
+      " M ogzprime-ssl-server.js",
+      " M test/mercury-astra-challenger.test.js",
+      " M test/session-router-fail-safe.test.js",
+      " M test/trade-replay-capture-contract.test.js",
+      " M trai_brain/mercury-bridge/react-loop.js"
+    ],
+    "untrackedTreeEnumerated": false,
+    "pinnedReadSourceChangesFromC62d": [],
+    "pinnedReadSourceChangesThroughCurrentHead": [],
+    "interveningCommitSubjects": [
+      "6d969a192b11816d86e24eb311cf5f0fd7c8afec docs(backtest): prepare native history acceptance"
+    ],
+    "inheritedDirtyFilesPreserved": true
+  },
+  "coverageLimits": [
+    "No real run report, pattern pack, bank, state, journal, credential or provider data inspected",
+    "No target/helper/fixture execution; analytical examples are unexecuted",
+    "No whole trading-engine or strategy-weighting audit; producer/consumer reads limited to the report admission path",
+    "No proof of existing duplicate files, affected historical packs, active loading, matching trading signals or money loss",
+    "No verdict on intended weighting of different trials or unique-entry versus close-outcome sample policy",
+    "Only this baseline output lane was created; prior immutable evidence was not rewritten"
+  ]
+}

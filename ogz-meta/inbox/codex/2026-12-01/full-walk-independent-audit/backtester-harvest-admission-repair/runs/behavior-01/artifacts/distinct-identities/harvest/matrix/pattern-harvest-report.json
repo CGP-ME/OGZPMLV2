@@ -1,0 +1,68 @@
+{
+  "generated": "2026-12-01T23:39:55.761Z",
+  "inputDir": null,
+  "scannedFiles": 0,
+  "skippedFiles": 0,
+  "totalTrades": 8,
+  "dimensionCount": 3,
+  "rawDimensions": [
+    {
+      "strategy": "RSI",
+      "dayOfWeek": "Mon",
+      "session": "close",
+      "holdBucket": "short_swing",
+      "confidenceTier": "very_high",
+      "exitType": "profit_tier",
+      "count": 4,
+      "wins": 4,
+      "losses": 0,
+      "totalPnl": 2.71260000000052
+    },
+    {
+      "strategy": "RSI",
+      "dayOfWeek": "Mon",
+      "session": "close",
+      "holdBucket": "short_swing",
+      "confidenceTier": "very_high",
+      "exitType": "backtest_end_close",
+      "count": 2,
+      "wins": 2,
+      "losses": 0,
+      "totalPnl": 0.9556000000002309
+    },
+    {
+      "strategy": "RSI",
+      "dayOfWeek": "Mon",
+      "session": "close",
+      "holdBucket": "swing",
+      "confidenceTier": "very_high",
+      "exitType": "backtest_end_close",
+      "count": 2,
+      "wins": 2,
+      "losses": 0,
+      "totalPnl": 3.7560000000004274
+    }
+  ],
+  "status": "completed",
+  "evidenceBasis": "matrix_accepted_results",
+  "eligibleReportCount": 2,
+  "contributedCloseOutcomes": 8,
+  "selectedReports": [
+    {
+      "reportPath": "/tmp/matrix-nonzero/results/runs/1796161359465-17-matrix-1796161357072-pbgm-1a95e9e1-3a14-4036-a47d-be9643913ddf/report-native-streams.json",
+      "reportTag": "matrix-1796161357072-pbgm",
+      "datasetSha256": "bfe1be6ed60794b7869b1df4cc91ee8ca57cad76236a7c0c38b376504ee39837",
+      "configurationFingerprint": "c3126d1cbcb8a038d6d12b3de7c81ad8f982137dcde22ee0a5d4deb68ac6bfaa",
+      "descriptorHash": "a4c038e980bc638d932947b561b0dd6c3467ddda1cf605de85038917ef24ed1f"
+    },
+    {
+      "reportPath": "/tmp/harvest-admission-proof/synthetic-distinct-trial/report.json",
+      "reportTag": "synthetic-distinct-trial",
+      "datasetSha256": "bfe1be6ed60794b7869b1df4cc91ee8ca57cad76236a7c0c38b376504ee39837",
+      "configurationFingerprint": "c3126d1cbcb8a038d6d12b3de7c81ad8f982137dcde22ee0a5d4deb68ac6bfaa",
+      "descriptorHash": "a4c038e980bc638d932947b561b0dd6c3467ddda1cf605de85038917ef24ed1f"
+    }
+  ],
+  "duplicateReports": [],
+  "excludedReports": []
+}

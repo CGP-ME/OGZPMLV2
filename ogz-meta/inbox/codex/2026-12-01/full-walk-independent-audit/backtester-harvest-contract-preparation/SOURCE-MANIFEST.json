@@ -1,0 +1,459 @@
+{
+  "snapshotAtUtc": "2026-12-01T23:21:46.006769+00:00",
+  "branch": "codex/archive-legacy-env",
+  "head": "f4f92ee6cdd515f8bec2ef5ba63de33e9d2b3b56",
+  "stagedNameStatus": "",
+  "sources": [
+    {
+      "path": "tools/harvest-pattern-pack.js",
+      "sha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+      "bytes": 11531,
+      "lines": 333,
+      "actualReadRanges": [
+        [
+          1,
+          333
+        ]
+      ],
+      "readType": "full",
+      "snapshot": "source/tools/harvest-pattern-pack.js",
+      "headSourceSha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+      "differsFromHead": false,
+      "snapshotDelivery": "local-only; preserved unchanged",
+      "committedSourceRecoverableAtPin": true
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "sha256": "df9016ea62a5faf74907867007bdba9022f0ee013efb2c6f1c7a611e9f7e0579",
+      "bytes": 61015,
+      "lines": 1347,
+      "actualReadRanges": [
+        [
+          1,
+          222
+        ],
+        [
+          620,
+          903
+        ],
+        [
+          905,
+          1119
+        ],
+        [
+          1122,
+          1187
+        ],
+        [
+          1295,
+          1347
+        ]
+      ],
+      "readType": "ranged; other text-search hits recorded separately",
+      "snapshot": "source/tools/matrix-sweep.js",
+      "headSourceSha256": "df9016ea62a5faf74907867007bdba9022f0ee013efb2c6f1c7a611e9f7e0579",
+      "differsFromHead": false,
+      "snapshotDelivery": "local-only; preserved unchanged",
+      "committedSourceRecoverableAtPin": true
+    },
+    {
+      "path": "tools/strategy-lab.js",
+      "sha256": "752ee957474375f4060e43348abab18f6352a755c79400da1ed0851f920e330d",
+      "bytes": 22489,
+      "lines": 600,
+      "actualReadRanges": [
+        [
+          1,
+          191
+        ],
+        [
+          194,
+          450
+        ],
+        [
+          522,
+          600
+        ]
+      ],
+      "readType": "ranged; other text-search hits recorded separately",
+      "snapshot": "source/tools/strategy-lab.js",
+      "headSourceSha256": "752ee957474375f4060e43348abab18f6352a755c79400da1ed0851f920e330d",
+      "differsFromHead": false,
+      "snapshotDelivery": "local-only; preserved unchanged",
+      "committedSourceRecoverableAtPin": true
+    },
+    {
+      "path": "tools/campaign-integrity.js",
+      "sha256": "c139a0e6cfc16078ce6e492cdc69dd5d5e4f9f207199ae77f0c706b1a38f7029",
+      "bytes": 34345,
+      "lines": 715,
+      "actualReadRanges": [
+        [
+          72,
+          105
+        ],
+        [
+          498,
+          535
+        ],
+        [
+          568,
+          585
+        ],
+        [
+          666,
+          702
+        ]
+      ],
+      "readType": "ranged; other text-search hits recorded separately",
+      "snapshot": "source/tools/campaign-integrity.js",
+      "headSourceSha256": "c139a0e6cfc16078ce6e492cdc69dd5d5e4f9f207199ae77f0c706b1a38f7029",
+      "differsFromHead": false,
+      "snapshotDelivery": "local-only; preserved unchanged",
+      "committedSourceRecoverableAtPin": true
+    },
+    {
+      "path": "tools/backtest-worker-env.js",
+      "sha256": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+      "bytes": 10136,
+      "lines": 240,
+      "actualReadRanges": [
+        [
+          1,
+          61
+        ],
+        [
+          72,
+          146
+        ],
+        [
+          178,
+          214
+        ]
+      ],
+      "readType": "ranged; other text-search hits recorded separately",
+      "snapshot": "source/tools/backtest-worker-env.js",
+      "headSourceSha256": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+      "differsFromHead": false,
+      "snapshotDelivery": "local-only; preserved unchanged",
+      "committedSourceRecoverableAtPin": true
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "bytes": 34825,
+      "lines": 806,
+      "actualReadRanges": [
+        [
+          159,
+          185
+        ],
+        [
+          223,
+          414
+        ]
+      ],
+      "readType": "ranged; other text-search hits recorded separately",
+      "snapshot": "source/core/BacktestRecorder.js",
+      "headSourceSha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "differsFromHead": false,
+      "snapshotDelivery": "local-only; preserved unchanged",
+      "committedSourceRecoverableAtPin": true
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "bytes": 45234,
+      "lines": 830,
+      "actualReadRanges": [
+        [
+          1,
+          80
+        ],
+        [
+          430,
+          459
+        ],
+        [
+          495,
+          615
+        ],
+        [
+          620,
+          811
+        ],
+        [
+          610,
+          622
+        ]
+      ],
+      "readType": "ranged; other text-search hits recorded separately",
+      "snapshot": "source/core/BacktestRunner.js",
+      "headSourceSha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "differsFromHead": false,
+      "snapshotDelivery": "local-only; preserved unchanged",
+      "committedSourceRecoverableAtPin": true
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "522df41fd0ec9aef33b551ffce097dd764251edb51ada42fb41c14ec6418be91",
+      "bytes": 268829,
+      "lines": 5869,
+      "actualReadRanges": [
+        [
+          452,
+          477
+        ],
+        [
+          4116,
+          4125
+        ],
+        [
+          4128,
+          4155
+        ],
+        [
+          4389,
+          4402
+        ],
+        [
+          4408,
+          4433
+        ],
+        [
+          4668,
+          4676
+        ],
+        [
+          4732,
+          4788
+        ],
+        [
+          5293,
+          5301
+        ],
+        [
+          5357,
+          5410
+        ]
+      ],
+      "readType": "ranged; other text-search hits recorded separately",
+      "snapshot": "source/core/OrderExecutor.js",
+      "headSourceSha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+      "differsFromHead": true,
+      "snapshotDelivery": "local-only; preserved unchanged",
+      "committedSourceRecoverableAtPin": false
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "sha256": "80b2458a86a02685ff6206b981fde1cf5576699fbed3fd4d15ff75ae2488f5e7",
+      "bytes": 102929,
+      "lines": 2330,
+      "actualReadRanges": [
+        [
+          1654,
+          1674
+        ],
+        [
+          2138,
+          2226
+        ]
+      ],
+      "readType": "ranged; other text-search hits recorded separately",
+      "snapshot": "source/core/TradingLoop.js",
+      "headSourceSha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+      "differsFromHead": true,
+      "snapshotDelivery": "local-only; preserved unchanged",
+      "committedSourceRecoverableAtPin": false
+    },
+    {
+      "path": "core/TRAIDecisionModule.js",
+      "sha256": "8fe62ee8f07d9456cfe2bd3b7b0a8008358846f09fb245dc7c5bc05eb28f1a97",
+      "bytes": 49137,
+      "lines": 1195,
+      "actualReadRanges": [
+        [
+          22,
+          94
+        ],
+        [
+          100,
+          124
+        ],
+        [
+          172,
+          263
+        ],
+        [
+          512,
+          557
+        ],
+        [
+          1116,
+          1167
+        ]
+      ],
+      "readType": "ranged; other text-search hits recorded separately",
+      "snapshot": "source/core/TRAIDecisionModule.js",
+      "headSourceSha256": "8fe62ee8f07d9456cfe2bd3b7b0a8008358846f09fb245dc7c5bc05eb28f1a97",
+      "differsFromHead": false,
+      "snapshotDelivery": "local-only; preserved unchanged",
+      "committedSourceRecoverableAtPin": true
+    },
+    {
+      "path": "core/TRAIPatternIntegration.js",
+      "sha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+      "bytes": 7940,
+      "lines": 243,
+      "actualReadRanges": [
+        [
+          1,
+          243
+        ]
+      ],
+      "readType": "full",
+      "snapshot": "source/core/TRAIPatternIntegration.js",
+      "headSourceSha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+      "differsFromHead": false,
+      "snapshotDelivery": "local-only; preserved unchanged",
+      "committedSourceRecoverableAtPin": true
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "sha256": "5cb8fd7cf79f3f2b7b47872f21fb733ab5dc769f78dc540518794c26d1017fb5",
+      "bytes": 49341,
+      "lines": 1229,
+      "actualReadRanges": [
+        [
+          155,
+          189
+        ],
+        [
+          198,
+          270
+        ],
+        [
+          657,
+          681
+        ],
+        [
+          735,
+          765
+        ]
+      ],
+      "readType": "ranged; other text-search hits recorded separately",
+      "snapshot": "source/core/UnifiedPatternMemory.js",
+      "headSourceSha256": "5cb8fd7cf79f3f2b7b47872f21fb733ab5dc769f78dc540518794c26d1017fb5",
+      "differsFromHead": false,
+      "snapshotDelivery": "local-only; preserved unchanged",
+      "committedSourceRecoverableAtPin": true
+    },
+    {
+      "path": "core/PatternMemoryBank.js",
+      "sha256": "02a9d1c60dce0b2736d9993d008f05ed8ce85b48d8410a31449c5d9447a27707",
+      "bytes": 47488,
+      "lines": 1181,
+      "actualReadRanges": [
+        [
+          180,
+          243
+        ],
+        [
+          262,
+          289
+        ],
+        [
+          1050,
+          1068
+        ]
+      ],
+      "readType": "ranged; other text-search hits recorded separately",
+      "snapshot": "source/core/PatternMemoryBank.js",
+      "headSourceSha256": "02a9d1c60dce0b2736d9993d008f05ed8ce85b48d8410a31449c5d9447a27707",
+      "differsFromHead": false,
+      "snapshotDelivery": "local-only; preserved unchanged",
+      "committedSourceRecoverableAtPin": true
+    },
+    {
+      "path": "core/OutputPaths.js",
+      "sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "bytes": 2815,
+      "lines": 95,
+      "actualReadRanges": [
+        [
+          1,
+          95
+        ]
+      ],
+      "readType": "full",
+      "snapshot": "source/core/OutputPaths.js",
+      "headSourceSha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "differsFromHead": false,
+      "snapshotDelivery": "local-only; preserved unchanged",
+      "committedSourceRecoverableAtPin": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "9b6c17b32d32b958b1832704fb96788e471d9f8e1aa9ddb60493fc51048f50eb",
+      "bytes": 269865,
+      "lines": 4696,
+      "actualReadRanges": [
+        [
+          4584,
+          4597
+        ]
+      ],
+      "readType": "ranged; other text-search hits recorded separately",
+      "snapshot": "source/foundation/ConfigLoader.js",
+      "headSourceSha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+      "differsFromHead": true,
+      "snapshotDelivery": "local-only; preserved unchanged",
+      "committedSourceRecoverableAtPin": false
+    },
+    {
+      "path": "run-empire-v2.js",
+      "sha256": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+      "bytes": 190903,
+      "lines": 4049,
+      "actualReadRanges": [
+        [
+          1474,
+          1518
+        ]
+      ],
+      "readType": "ranged; other text-search hits recorded separately",
+      "snapshot": "source/run-empire-v2.js",
+      "headSourceSha256": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+      "differsFromHead": false,
+      "snapshotDelivery": "local-only; preserved unchanged",
+      "committedSourceRecoverableAtPin": true
+    }
+  ],
+  "sourceCoverageLimits": "Full reads are claimed only for harvest-pattern-pack, TRAIPatternIntegration and OutputPaths. Other source files were read in the specified current-source ranges plus bounded search hits. Full-byte snapshots pin source identity; they do not claim semantic full reading. Required operating documents reuse accepted full/ranged reads after 10/10 identities/counts were checked twice.",
+  "callerSearch": "CALLER-SEARCH.json",
+  "allSourcesMatchSnapshots": true,
+  "operatingIdentitiesStillUnchanged": true,
+  "priorCsvAuthorFreeze": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-cell-framing/AUTHOR-FREEZE.json",
+    "sha256": "e7cee343620cdf7630eef06a7df564a320aa2ee5b018ba5765b15419a2b63de7",
+    "explicitArtifactsVerified": 35,
+    "pageSha256": "ebe1634ed6905d02d23a383df017b0bf3cbeb01c4fdcd37e45e281d266a5ef58"
+  },
+  "execution": "None: no source module import, helper/test, provider or runtime operation. Python was used only for source/metadata reads and writing this assigned packet.",
+  "inheritedDirtySources": [
+    "core/OrderExecutor.js",
+    "core/TradingLoop.js",
+    "foundation/ConfigLoader.js"
+  ],
+  "noProductionOrGitMutation": true,
+  "comparisonStatus": "Independent source conclusion; no prior harvest/learning/peer conclusions consumed. Exposure details are in EXPOSURE-AND-LIMITS.md.",
+  "finalIdentityCheck": {
+    "atUtc": "2026-12-01T23:24:48.555390+00:00",
+    "head": "6d969a192b11816d86e24eb311cf5f0fd7c8afec",
+    "branch": "codex/archive-legacy-env",
+    "stagedNameStatus": "",
+    "allSixteenSourcesStillMatch": true,
+    "headAdvance": "Parent deliveries occurred in parallel; this agent made no git mutation."
+  },
+  "sourceDelivery": "Full source copies remain local-only. Committed source can be recovered from the recorded HEAD and headSourceSha256. The three identified inherited dirty sources are pinned by current SHA256 and preserved local snapshots; do not describe those bytes as recoverable from HEAD."
+}

@@ -1,0 +1,14 @@
+Date: 2026-12-01T23:53:36.774392+00:00. Author: independent reviewer `/root/pine_complete_b`. Scope: separate evidence assessment after the parent accepted the immutable source conclusion; no target execution or production/configuration/git/provider/runtime action by this reviewer.
+
+| Retained artifact | Source and why kept |
+| --- | --- |
+| `VERDICT.md` | Independent comparison of the frozen candidate source conclusion with the released author observations; delivery conclusion and material limits. |
+| `IDENTITY-VALIDATION.json` | Read-only SHA-256/byte comparisons of the 52 author freeze members, two candidate sources, 11 dependency pins, seven decoded inputs and 29 saved exports; exact source and capture custody. |
+| `SAVED-OUTPUT-ASSESSMENT.json` | Read-only reconciliation of actual saved native rows, aggregate buckets, pattern statistics, eight persisted Matrix cases and retained manual output; behavior evidence independent of assertion totals. |
+| `FREEZE.json` | Explicit membership and SHA-256 identities for this additive assessment. The freeze does not hash itself. |
+
+Author evidence source: `../../backtester-harvest-admission-repair/AUTHOR-FREEZE.json`, SHA-256 `36c8257aa76d72ca5bf7f2ad4a5b9cbeb96cb95460085d3ba4e26553e7be61de`; the single attempt is `runs/behavior-01/` (2026-12-01 23:39:54–23:39:55 UTC). All 52 members were byte-verified; this is not a claim that every author narrative was semantically read. No author proposal or peer harvest conclusion was needed.
+
+Completed read basis: full `RESULTS.md` (1–32), `EVIDENCE-INDEX.json` (1–60), `fixtures/admission.cjs` (1–193), `capture-run.py` (1–72), source/dependency/attempt identity records, command and receipt, complete non-artifact stdout and stderr, observations and saved report/pack/companion JSON. All 29 encoded stdout artifact payloads were decoded and compared to retained bytes. Pinned isolation launcher (1–114) and marker helper (1–17) were read completely. Embedded baseline/configuration and historical report bytes were checked against their stated sources. Exact identities are in `IDENTITY-VALIDATION.json`; the prior source/read manifest retains implementation coverage. The finalization turn displayed metadata excerpts from these already-completed JSON checks; those excerpts add no coverage claim.
+
+Chronology: baseline freeze `8c76bb25049af8670285b82c6501d8e3513a554c575dc65e7337b4fac4f84657` and candidate source freeze `d7040196177c629ed651012855e15b314b1f9f29239bd1a249d18d1a1001796b` precede the author's evidence release. Both freezes and all their members were reverified unchanged when this assessment was written. Returning-reviewer Matrix/native and other prior exposure remains disclosed in those source records. All ten operating identities were unchanged at the accepted continuity and evidence-phase checks; unchanged complete reads were reused. No Mercury call or panel vote occurred.

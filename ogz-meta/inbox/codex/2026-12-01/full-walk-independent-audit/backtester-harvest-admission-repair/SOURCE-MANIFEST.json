@@ -1,0 +1,37 @@
+{
+  "atUtc": "2026-12-01T23:42:33.378056+00:00",
+  "branch": "codex/archive-legacy-env",
+  "head": "6d969a192b11816d86e24eb311cf5f0fd7c8afec",
+  "stagedNameStatusByParent": "M\ttools/harvest-pattern-pack.js\nM\ttools/matrix-sweep.js",
+  "sources": [
+    {
+      "path": "tools/matrix-sweep.js",
+      "sha256": "351d772933d723ca6c1310562ec465e2874c6ecc55007594e6eee84d06b743bb",
+      "bytes": 61337,
+      "lines": 1356,
+      "baseSha256": "df9016ea62a5faf74907867007bdba9022f0ee013efb2c6f1c7a611e9f7e0579",
+      "indexSha256": "351d772933d723ca6c1310562ec465e2874c6ecc55007594e6eee84d06b743bb",
+      "workingTreeMatchesCandidate": true
+    },
+    {
+      "path": "tools/harvest-pattern-pack.js",
+      "sha256": "d443accfbea693ad062a30a04a1d46b65712aaac6d6c39f5b4a79822ab272804",
+      "bytes": 14083,
+      "lines": 401,
+      "baseSha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+      "indexSha256": "d443accfbea693ad062a30a04a1d46b65712aaac6d6c39f5b4a79822ab272804",
+      "workingTreeMatchesCandidate": true
+    }
+  ],
+  "operatingIdentitiesUnchanged": 10,
+  "preparationFreezePreserved": "7e1ba49484e3724a5dc08f6784b8f275e2a07f214bbc33a1630eea80baab6dc7",
+  "fixtureAndCapture": {
+    "fixtures/admission.cjs": "4378fa5dca59d34d76e64fef9c9f1d6f396c3f66f4c1ac958fea92fd0e967780",
+    "fixtures/inputs.json": "b83bdc1a194f8b123cbb72d12546c2e727de67fccc1ffb3e9046c62764cb4a8d",
+    "capture-run.py": "f737649e4053524d33caa36c485f4c2308d06435184dc9e24d91a93304d6b9ad",
+    "FIXTURE-DEPENDENCIES.json": "0adb1865e1480d17d999e50348990df11eccd7386cc683ad8d01d409293ecd5d"
+  },
+  "sourceReview": "Author diff reviewed; independent source review not read or claimed. Parent owns staged candidate/review/delivery.",
+  "readCoverage": "Accepted preparation read manifest retained unchanged. Author refreshed complete baseline harvester, Matrix entry/imports, eligibility, report/harvest/CLI paths and reviewed the complete two-file candidate diff. ConfigLoader import/canonical-file paths and launcher isolation/fixture paths were read for dependency containment.",
+  "limits": "Historical genuine reports reused; no new worker or full CLI execution. Known direct dependency pins are in FIXTURE-DEPENDENCIES.json; no claim of auditing every read-only node_modules byte."
+}

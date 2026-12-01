@@ -1,0 +1,41 @@
+{
+  "fixtureEvidence": "Admission/writing fixture; no new worker execution",
+  "parsedConfigs": 1,
+  "erroredConfigs": 0,
+  "results": [
+    {
+      "reportPath": "/tmp/harvest-admission-proof/synthetic-zero/report.json",
+      "netPnl": 0,
+      "trades": 0,
+      "workerErrors": 0,
+      "exitCode": 0,
+      "dimensionAgg": []
+    }
+  ],
+  "failed": [],
+  "harvest": {
+    "patterns": 0,
+    "antiPatterns": 0,
+    "totalTrades": 0,
+    "scannedFiles": 0,
+    "skippedFiles": 0,
+    "dimensionCount": 0,
+    "outputPath": "/tmp/harvest-admission-proof/accepted-zero/harvest/matrix/pattern-pack.json",
+    "reportPath": "/tmp/harvest-admission-proof/accepted-zero/harvest/matrix/pattern-harvest-report.json",
+    "status": "completed",
+    "evidenceBasis": "matrix_accepted_results",
+    "eligibleReportCount": 1,
+    "contributedCloseOutcomes": 0,
+    "selectedReports": [
+      {
+        "reportPath": "/tmp/harvest-admission-proof/synthetic-zero/report.json",
+        "reportTag": null,
+        "datasetSha256": null,
+        "configurationFingerprint": null,
+        "descriptorHash": null
+      }
+    ],
+    "duplicateReports": [],
+    "excludedReports": []
+  }
+}

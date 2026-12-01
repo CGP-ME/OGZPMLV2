@@ -1,0 +1,177 @@
+{
+  "recordedAtUtc": "2026-12-01T23:55:01.485208+00:00",
+  "baseCommit": "6d969a192b11816d86e24eb311cf5f0fd7c8afec",
+  "candidateTree": "b9c424a217a8ffc6a77dd31d1503979906f14575",
+  "sourceHashesMatchWorktreeIndexAndExecutedReview": {
+    "tools/matrix-sweep.js": "351d772933d723ca6c1310562ec465e2874c6ecc55007594e6eee84d06b743bb",
+    "tools/harvest-pattern-pack.js": "d443accfbea693ad062a30a04a1d46b65712aaac6d6c39f5b4a79822ab272804"
+  },
+  "frozenPacketsVerified": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-contract-preparation/FREEZE.json",
+      "sha256": "7e1ba49484e3724a5dc08f6784b8f275e2a07f214bbc33a1630eea80baab6dc7",
+      "membersVerified": 24
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/AUTHOR-FREEZE.json",
+      "sha256": "36c8257aa76d72ca5bf7f2ad4a5b9cbeb96cb95460085d3ba4e26553e7be61de",
+      "membersVerified": 52
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-review/baseline/FREEZE.json",
+      "sha256": "8c76bb25049af8670285b82c6501d8e3513a554c575dc65e7337b4fac4f84657",
+      "membersVerified": 3
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-review/candidate/FREEZE.json",
+      "sha256": "d7040196177c629ed651012855e15b314b1f9f29239bd1a249d18d1a1001796b",
+      "membersVerified": 3
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-review/behavior/FREEZE.json",
+      "sha256": "695adfe2ab68a257ceb97c9c420e1d39164fca1e7a34be6399f5b99e0b2752de",
+      "membersVerified": 4
+    }
+  ],
+  "candidateReviewPinnedSourcesVerified": 15,
+  "unchangedOperatingDocumentsVerified": 10,
+  "stdoutEmbeddedExportsMatchedToSavedBytes": 29,
+  "launcherAndFixtureExitStatus": 0,
+  "independentNumericReconciliation": {
+    "rawCloseOutcomes": 4,
+    "aggregateCloseOutcomes": 4,
+    "rawWins": 4,
+    "aggregateWins": 4,
+    "rawLosses": 0,
+    "aggregateLosses": 0,
+    "rawNet": 3.7121000000005893,
+    "aggregateNet": 3.7121000000005893,
+    "historicalFeeProvenance": 4.5
+  },
+  "inheritedSourceChecks": [
+    {
+      "path": "config/internals.json",
+      "currentSha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "matchesInheritedBaselineAfterRemovingOnlyPriorDeliveredNativeDelta": true,
+      "baselineSha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b"
+    },
+    {
+      "path": "config/settings.json",
+      "currentSha256": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae",
+      "matchesInheritedBaselineAfterRemovingOnlyPriorDeliveredNativeDelta": true,
+      "baselineSha256": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae"
+    },
+    {
+      "path": "core/ExitContractManager.js",
+      "currentSha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+      "matchesInheritedBaselineAfterRemovingOnlyPriorDeliveredNativeDelta": true,
+      "baselineSha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "currentSha256": "522df41fd0ec9aef33b551ffce097dd764251edb51ada42fb41c14ec6418be91",
+      "matchesInheritedBaselineAfterRemovingOnlyPriorDeliveredNativeDelta": true,
+      "baselineSha256": "599cc7a3badbff5c700a2be649cd1ae52b28f9119da579582326b70ff38a7e4b"
+    },
+    {
+      "path": "core/StateManager.js",
+      "currentSha256": "94d1c878d1f1dc1e72f4474b344428faf405ac130aa88bb2022818b485a1fd28",
+      "matchesInheritedBaselineAfterRemovingOnlyPriorDeliveredNativeDelta": true,
+      "baselineSha256": "94d1c878d1f1dc1e72f4474b344428faf405ac130aa88bb2022818b485a1fd28"
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "currentSha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+      "matchesInheritedBaselineAfterRemovingOnlyPriorDeliveredNativeDelta": true,
+      "baselineSha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "currentSha256": "80b2458a86a02685ff6206b981fde1cf5576699fbed3fd4d15ff75ae2488f5e7",
+      "matchesInheritedBaselineAfterRemovingOnlyPriorDeliveredNativeDelta": true,
+      "baselineSha256": "b22380af3e28e1085a9dd490bed9fd6f201b46adb778408e2b312f806e98d200"
+    },
+    {
+      "path": "core/dto/DecisionLedgerSchema.js",
+      "currentSha256": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+      "matchesInheritedBaselineAfterRemovingOnlyPriorDeliveredNativeDelta": true,
+      "baselineSha256": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "currentSha256": "9b6c17b32d32b958b1832704fb96788e471d9f8e1aa9ddb60493fc51048f50eb",
+      "matchesInheritedBaselineAfterRemovingOnlyPriorDeliveredNativeDelta": true,
+      "baselineSha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b"
+    },
+    {
+      "path": "modules/DonchianBreakout.js",
+      "currentSha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+      "matchesInheritedBaselineAfterRemovingOnlyPriorDeliveredNativeDelta": true,
+      "baselineSha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2"
+    },
+    {
+      "path": "modules/EMATrendRetest.js",
+      "currentSha256": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3",
+      "matchesInheritedBaselineAfterRemovingOnlyPriorDeliveredNativeDelta": true,
+      "baselineSha256": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3"
+    },
+    {
+      "path": "modules/PropSafeEMAPullback.js",
+      "currentSha256": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1",
+      "matchesInheritedBaselineAfterRemovingOnlyPriorDeliveredNativeDelta": true,
+      "baselineSha256": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1"
+    },
+    {
+      "path": "modules/RSI2MeanReversion.js",
+      "currentSha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+      "matchesInheritedBaselineAfterRemovingOnlyPriorDeliveredNativeDelta": true,
+      "baselineSha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f"
+    },
+    {
+      "path": "modules/TimeSeriesMomentum.js",
+      "currentSha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+      "matchesInheritedBaselineAfterRemovingOnlyPriorDeliveredNativeDelta": true,
+      "baselineSha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367"
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "currentSha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "matchesInheritedBaselineAfterRemovingOnlyPriorDeliveredNativeDelta": true,
+      "baselineSha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159"
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "currentSha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "matchesInheritedBaselineAfterRemovingOnlyPriorDeliveredNativeDelta": true,
+      "baselineSha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3"
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "currentSha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "matchesInheritedBaselineAfterRemovingOnlyPriorDeliveredNativeDelta": true,
+      "baselineSha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e"
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "currentSha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "matchesInheritedBaselineAfterRemovingOnlyPriorDeliveredNativeDelta": true,
+      "baselineSha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d"
+    },
+    {
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "currentSha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+      "matchesInheritedBaselineAfterRemovingOnlyPriorDeliveredNativeDelta": true,
+      "baselineSha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c"
+    }
+  ],
+  "inheritedWorkingChangelogTailSha256": "2f7c94972bcff87dc0233b36f99eb3b971e11522e5f16d7d97ef906322bebf99",
+  "stagedChangelogContainsOnlyOwnEntryPlusHead": true,
+  "reviewVerdict": "Supports bounded delivery; full independent source and evidence verdicts read by parent.",
+  "limitations": [
+    "No new native worker or full CLI run; exit policy/source admission traced",
+    "No transactional multi-file publication or later write-failure proof",
+    "Manual input vetting, feature/consumer compatibility, weighting and promotion remain open",
+    "No live runtime or provider acceptance"
+  ],
+  "runtimeActions": []
+}

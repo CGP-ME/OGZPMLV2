@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "phase": "independent behavior evidence assessment after immutable source review",
+  "frozenAtUtc": "2026-12-01T23:53:36.774392+00:00",
+  "candidateTree": "b9c424a217a8ffc6a77dd31d1503979906f14575",
+  "baseCommit": "6d969a192b11816d86e24eb311cf5f0fd7c8afec",
+  "authorFreezeSha256": "36c8257aa76d72ca5bf7f2ad4a5b9cbeb96cb95460085d3ba4e26553e7be61de",
+  "verdict": "supports bounded two-file delivery; no material blocking evidence gap or contradiction found",
+  "authorEvidenceRead": true,
+  "reviewerTargetExecution": false,
+  "reviewerProductionOrGitMutations": false,
+  "priorFreezes": {
+    "baseline": {
+      "freezeSha256": "8c76bb25049af8670285b82c6501d8e3513a554c575dc65e7337b4fac4f84657",
+      "allMembersUnchanged": true
+    },
+    "candidate": {
+      "freezeSha256": "d7040196177c629ed651012855e15b314b1f9f29239bd1a249d18d1a1001796b",
+      "allMembersUnchanged": true
+    }
+  },
+  "artifacts": [
+    {
+      "path": "IDENTITY-VALIDATION.json",
+      "sha256": "9ab67f60a24c54af05a1731337d8b7c607ef653ab4b514122402a35210b80171",
+      "bytes": 21521,
+      "lines": 635
+    },
+    {
+      "path": "SAVED-OUTPUT-ASSESSMENT.json",
+      "sha256": "47ea674baabcbfc04c1ba271534e6b1e9fd1f3a7c78e76ea8c1aedd60ee4dbe8",
+      "bytes": 8629,
+      "lines": 325
+    },
+    {
+      "path": "VERDICT.md",
+      "sha256": "d9cd3299787c6cbecce7bce21ea74482f1878a777927528658f0ee563ac48dc9",
+      "bytes": 3966,
+      "lines": 11
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "8a0fa0562a4b6e9e0c5e9869fa3c93180e55055de2af3783f5878f2b94826810",
+      "bytes": 2924,
+      "lines": 14
+    }
+  ]
+}

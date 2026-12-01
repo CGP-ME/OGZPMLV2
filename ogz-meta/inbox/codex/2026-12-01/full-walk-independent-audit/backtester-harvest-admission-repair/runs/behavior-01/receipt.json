@@ -1,0 +1,35 @@
+{
+  "startedAtUtc": "2026-12-01T23:39:54.766066+00:00",
+  "cwd": "/opt/ogzprime/OGZPMLV2",
+  "argv": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/fixtures/admission.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/fixtures/inputs.json",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/fixtures/admission.cjs"
+  ],
+  "timeout": null,
+  "sourcesBefore": {
+    "tools/matrix-sweep.js": "351d772933d723ca6c1310562ec465e2874c6ecc55007594e6eee84d06b743bb",
+    "tools/harvest-pattern-pack.js": "d443accfbea693ad062a30a04a1d46b65712aaac6d6c39f5b4a79822ab272804"
+  },
+  "fixtureSha256": "4378fa5dca59d34d76e64fef9c9f1d6f396c3f66f4c1ac958fea92fd0e967780",
+  "inputsSha256": "b83bdc1a194f8b123cbb72d12546c2e727de67fccc1ffb3e9046c62764cb4a8d",
+  "captureSha256": "f737649e4053524d33caa36c485f4c2308d06435184dc9e24d91a93304d6b9ad",
+  "dependenciesSha256": "0adb1865e1480d17d999e50348990df11eccd7386cc683ad8d01d409293ecd5d",
+  "meaning": "Actual isolated production functions on saved genuine rows and labelled synthetic metadata; no native worker campaign.",
+  "finishedAtUtc": "2026-12-01T23:39:55.853314+00:00",
+  "launcherAndFixtureExitStatus": 0,
+  "sourcesAfter": {
+    "tools/matrix-sweep.js": "351d772933d723ca6c1310562ec465e2874c6ecc55007594e6eee84d06b743bb",
+    "tools/harvest-pattern-pack.js": "d443accfbea693ad062a30a04a1d46b65712aaac6d6c39f5b4a79822ab272804"
+  },
+  "stdoutSha256": "6eb6e905f3d35eb3a14747952d8852fc7239a6ff057a9ccc2d8466a0468f931c",
+  "stderrSha256": "04e1122e035d1c47133378df8c9e695ca10e3c19f31a246ec470c05b4f50861e",
+  "stdoutBytes": 1045757,
+  "stderrBytes": 219
+}

@@ -1,0 +1,325 @@
+{
+  "basis": "Read-only comparison of saved JSON artifacts, decoded preserved inputs and complete fixture; no target execution",
+  "nativeSource": "d4063d805b1904cd089d043aa9e8f6449bf42d8b13c147169b0cc4dee87d4d10",
+  "matrixSource": "643ab8659fda49b43ffd377dbe8dbfb52beabd7389183aef9d21019624f1e69e",
+  "nativeRows": [
+    {
+      "tradeId": "SIM_1796161359246_dnaca1",
+      "symbol": "TSLA",
+      "timeframe": "1m",
+      "isPartialClose": true,
+      "netPnlDollars": 0.8785000000001446,
+      "feesDollars": 1.125,
+      "exitType": "profit_tier"
+    },
+    {
+      "tradeId": "SIM_1796161359302_bkrwqc",
+      "symbol": "MSFT",
+      "timeframe": "1m",
+      "isPartialClose": true,
+      "netPnlDollars": 0.47780000000011547,
+      "feesDollars": 1.125,
+      "exitType": "profit_tier"
+    },
+    {
+      "tradeId": "SIM_1796161359302_bkrwqc",
+      "symbol": "MSFT",
+      "timeframe": "1m",
+      "isPartialClose": false,
+      "netPnlDollars": 0.47780000000011547,
+      "feesDollars": 1.125,
+      "exitType": "backtest_end_close"
+    },
+    {
+      "tradeId": "SIM_1796161359246_dnaca1",
+      "symbol": "TSLA",
+      "timeframe": "1m",
+      "isPartialClose": false,
+      "netPnlDollars": 1.8780000000002137,
+      "feesDollars": 1.125,
+      "exitType": "backtest_end_close"
+    }
+  ],
+  "nativeTotalRows": 4,
+  "distinctTradeIds": 2,
+  "partialRows": 2,
+  "wins": 4,
+  "losses": 0,
+  "rawNet": 3.7121000000005893,
+  "rawFees": 4.5,
+  "nativeSummaryFees": 4.5,
+  "rawBuckets": [
+    {
+      "strategy": "RSI",
+      "dayOfWeek": "Mon",
+      "session": "close",
+      "holdBucket": "short_swing",
+      "confidenceTier": "very_high",
+      "exitType": "profit_tier",
+      "count": 2,
+      "wins": 2,
+      "losses": 0,
+      "totalPnl": 1.35630000000026
+    },
+    {
+      "strategy": "RSI",
+      "dayOfWeek": "Mon",
+      "session": "close",
+      "holdBucket": "short_swing",
+      "confidenceTier": "very_high",
+      "exitType": "backtest_end_close",
+      "count": 1,
+      "wins": 1,
+      "losses": 0,
+      "totalPnl": 0.47780000000011547
+    },
+    {
+      "strategy": "RSI",
+      "dayOfWeek": "Mon",
+      "session": "close",
+      "holdBucket": "swing",
+      "confidenceTier": "very_high",
+      "exitType": "backtest_end_close",
+      "count": 1,
+      "wins": 1,
+      "losses": 0,
+      "totalPnl": 1.8780000000002137
+    }
+  ],
+  "patternChecks": [
+    {
+      "dimensions": {
+        "strategy": "RSI",
+        "session": "close",
+        "dayOfWeek": "Mon",
+        "holdBucket": "short_swing",
+        "confidenceTier": "very_high",
+        "exitType": "profit_tier"
+      },
+      "stats": {
+        "trades": 2,
+        "winRate": 1,
+        "avgPnl": 0.6782,
+        "source": "synthetic-harvest-admission-proof"
+      },
+      "confidenceBoost": 1.2,
+      "matchesRawBucket": true
+    },
+    {
+      "dimensions": {
+        "strategy": "RSI",
+        "session": "close",
+        "dayOfWeek": "Mon",
+        "holdBucket": "short_swing",
+        "confidenceTier": "very_high",
+        "exitType": "backtest_end_close"
+      },
+      "stats": {
+        "trades": 1,
+        "winRate": 1,
+        "avgPnl": 0.4778,
+        "source": "synthetic-harvest-admission-proof"
+      },
+      "confidenceBoost": 1.2,
+      "matchesRawBucket": true
+    },
+    {
+      "dimensions": {
+        "strategy": "RSI",
+        "session": "close",
+        "dayOfWeek": "Mon",
+        "holdBucket": "swing",
+        "confidenceTier": "very_high",
+        "exitType": "backtest_end_close"
+      },
+      "stats": {
+        "trades": 1,
+        "winRate": 1,
+        "avgPnl": 1.878,
+        "source": "synthetic-harvest-admission-proof"
+      },
+      "confidenceBoost": 1.2,
+      "matchesRawBucket": true
+    }
+  ],
+  "cases": [
+    {
+      "name": "genuine",
+      "status": "completed",
+      "completeInputArraysPreserved": true,
+      "persistedHarvestMatchesObservation": true,
+      "companionCommonFieldsMatch": true,
+      "eligibleReports": 1,
+      "closeOutcomes": 4,
+      "selected": 1,
+      "duplicates": 0,
+      "excluded": 0,
+      "retainedPack": true,
+      "patterns": 3,
+      "antiPatterns": 0,
+      "error": null
+    },
+    {
+      "name": "mixed-after",
+      "status": "completed",
+      "completeInputArraysPreserved": true,
+      "persistedHarvestMatchesObservation": true,
+      "companionCommonFieldsMatch": true,
+      "eligibleReports": 1,
+      "closeOutcomes": 4,
+      "selected": 1,
+      "duplicates": 0,
+      "excluded": 1,
+      "retainedPack": true,
+      "patterns": 3,
+      "antiPatterns": 0,
+      "error": null
+    },
+    {
+      "name": "duplicate-reference",
+      "status": "completed",
+      "completeInputArraysPreserved": true,
+      "persistedHarvestMatchesObservation": true,
+      "companionCommonFieldsMatch": true,
+      "eligibleReports": 1,
+      "closeOutcomes": 4,
+      "selected": 1,
+      "duplicates": 1,
+      "excluded": 0,
+      "retainedPack": true,
+      "patterns": 3,
+      "antiPatterns": 0,
+      "error": null
+    },
+    {
+      "name": "distinct-identities",
+      "status": "completed",
+      "completeInputArraysPreserved": true,
+      "persistedHarvestMatchesObservation": true,
+      "companionCommonFieldsMatch": true,
+      "eligibleReports": 2,
+      "closeOutcomes": 8,
+      "selected": 2,
+      "duplicates": 0,
+      "excluded": 0,
+      "retainedPack": true,
+      "patterns": 3,
+      "antiPatterns": 0,
+      "error": null
+    },
+    {
+      "name": "no-eligible",
+      "status": "skipped_no_eligible_reports",
+      "completeInputArraysPreserved": true,
+      "persistedHarvestMatchesObservation": true,
+      "companionCommonFieldsMatch": true,
+      "eligibleReports": 0,
+      "closeOutcomes": 0,
+      "selected": 0,
+      "duplicates": 0,
+      "excluded": 1,
+      "retainedPack": false,
+      "patterns": null,
+      "antiPatterns": null,
+      "error": null
+    },
+    {
+      "name": "accepted-zero",
+      "status": "completed",
+      "completeInputArraysPreserved": true,
+      "persistedHarvestMatchesObservation": true,
+      "companionCommonFieldsMatch": true,
+      "eligibleReports": 1,
+      "closeOutcomes": 0,
+      "selected": 1,
+      "duplicates": 0,
+      "excluded": 0,
+      "retainedPack": true,
+      "patterns": 0,
+      "antiPatterns": 0,
+      "error": null
+    },
+    {
+      "name": "below-minimum",
+      "status": "completed",
+      "completeInputArraysPreserved": true,
+      "persistedHarvestMatchesObservation": true,
+      "companionCommonFieldsMatch": true,
+      "eligibleReports": 1,
+      "closeOutcomes": 4,
+      "selected": 1,
+      "duplicates": 0,
+      "excluded": 0,
+      "retainedPack": true,
+      "patterns": 0,
+      "antiPatterns": 0,
+      "error": null
+    },
+    {
+      "name": "filesystem-failure",
+      "status": "failed",
+      "completeInputArraysPreserved": true,
+      "persistedHarvestMatchesObservation": true,
+      "companionCommonFieldsMatch": true,
+      "eligibleReports": null,
+      "closeOutcomes": null,
+      "selected": 0,
+      "duplicates": 0,
+      "excluded": 0,
+      "retainedPack": false,
+      "patterns": null,
+      "antiPatterns": null,
+      "error": "ENOTDIR: not a directory, mkdir '/tmp/harvest-admission-proof/filesystem-failure/harvest/matrix'"
+    }
+  ],
+  "baselineMixed": {
+    "generated": "2026-12-01T23:39:55.742Z",
+    "inputDir": "/tmp/harvest-admission-proof/mixed-input",
+    "scannedFiles": 3,
+    "skippedFiles": 0,
+    "totalTrades": 12,
+    "dimensionCount": 3,
+    "rawDimensions": [
+      {
+        "strategy": "RSI",
+        "dayOfWeek": "Mon",
+        "session": "close",
+        "holdBucket": "short_swing",
+        "confidenceTier": "very_high",
+        "exitType": "profit_tier",
+        "count": 6,
+        "wins": 6,
+        "losses": 0,
+        "totalPnl": 4.068900000000781
+      },
+      {
+        "strategy": "RSI",
+        "dayOfWeek": "Mon",
+        "session": "close",
+        "holdBucket": "short_swing",
+        "confidenceTier": "very_high",
+        "exitType": "backtest_end_close",
+        "count": 3,
+        "wins": 3,
+        "losses": 0,
+        "totalPnl": 1.4334000000003464
+      },
+      {
+        "strategy": "RSI",
+        "dayOfWeek": "Mon",
+        "session": "close",
+        "holdBucket": "swing",
+        "confidenceTier": "very_high",
+        "exitType": "backtest_end_close",
+        "count": 3,
+        "wins": 3,
+        "losses": 0,
+        "totalPnl": 5.634000000000642
+      }
+    ]
+  },
+  "manualEqualExceptGenerated": true,
+  "manualAfterEvidenceBasis": "manual_directory_unvetted",
+  "syntheticFailureOnlyChangesDisclosedSummaryFields": true,
+  "issues": []
+}

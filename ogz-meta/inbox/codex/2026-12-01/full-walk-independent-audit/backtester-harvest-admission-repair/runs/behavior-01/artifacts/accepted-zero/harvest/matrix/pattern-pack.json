@@ -1,0 +1,13 @@
+{
+  "version": "2.0-harvested",
+  "generated": "2026-12-01T23:39:55.770Z",
+  "source": "synthetic-harvest-admission-proof",
+  "totalTrades": 0,
+  "filters": {
+    "minTrades": 1,
+    "boostThreshold": 0.55,
+    "penaltyThreshold": 0.4
+  },
+  "patterns": [],
+  "antiPatterns": []
+}

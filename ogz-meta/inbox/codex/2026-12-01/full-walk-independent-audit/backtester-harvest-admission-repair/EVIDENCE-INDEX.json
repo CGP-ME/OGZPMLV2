@@ -1,0 +1,60 @@
+{
+  "artifacts": [
+    {
+      "path": "runs/behavior-01/command.json",
+      "bytes": 1320,
+      "sha256": "f8f7ff1de4ab2654688d839aed9bc5a8b767369b5c6e2553f300ff5b8199f0c6"
+    },
+    {
+      "path": "runs/behavior-01/receipt.json",
+      "bytes": 1858,
+      "sha256": "655346ced082e0710c9043a968432e37630b53fa3be1d8254da62831760c3aec"
+    },
+    {
+      "path": "runs/behavior-01/stdout.log",
+      "bytes": 1045757,
+      "sha256": "6eb6e905f3d35eb3a14747952d8852fc7239a6ff057a9ccc2d8466a0468f931c"
+    },
+    {
+      "path": "runs/behavior-01/stderr.log",
+      "bytes": 219,
+      "sha256": "04e1122e035d1c47133378df8c9e695ca10e3c19f31a246ec470c05b4f50861e"
+    },
+    {
+      "path": "runs/behavior-01/EXPORTS.json",
+      "bytes": 5134,
+      "sha256": "c5d0b1ea133ed31a2a499ff11a1074f862fe06977cf53f998a807336c3b2ee0f"
+    },
+    {
+      "path": "runs/behavior-01/artifacts/observations.json",
+      "bytes": 14559,
+      "sha256": "ad70d2da3ae0bc8a55f12687e8bf4516887f15d4c368e86b1270af5387b1aff8"
+    },
+    {
+      "path": "runs/behavior-01/artifacts/genuine/harvest/matrix/pattern-harvest-report.json",
+      "bytes": 1758,
+      "sha256": "ce945e2b950ec3245a89e22072f4f4a4af3c3a081e32ae681f2c2c72f312792f"
+    },
+    {
+      "path": "runs/behavior-01/artifacts/mixed-after/matrix.json",
+      "bytes": 136541,
+      "sha256": "dfe7c985d86c67bd75145252dca92fab5e411af3a5598ac3d87db1d047e5954f"
+    },
+    {
+      "path": "runs/behavior-01/artifacts/no-eligible/matrix.json",
+      "bytes": 68662,
+      "sha256": "f637ade5d894dbe3c3f63d5165cdf385d5a36f2c4dc33c105cb73f9f65be1b38"
+    },
+    {
+      "path": "runs/behavior-01/artifacts/accepted-zero/matrix.json",
+      "bytes": 1171,
+      "sha256": "735ad51747dedb012312e606304a1b7da472b1537c34c74e832be4e9f239201f"
+    },
+    {
+      "path": "runs/behavior-01/artifacts/filesystem-failure/matrix.json",
+      "bytes": 67770,
+      "sha256": "ab6a13563abd75feb3558ddc64d940e6e4cd4c1d48f1374b0fa59f0448b2b30e"
+    }
+  ],
+  "allExportedArtifacts": "runs/behavior-01/EXPORTS.json"
+}

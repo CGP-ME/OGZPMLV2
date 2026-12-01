@@ -1,0 +1,17 @@
+{
+  "attempts": [
+    {
+      "id": "behavior-01",
+      "command": "runs/behavior-01/command.json",
+      "receipt": "runs/behavior-01/receipt.json",
+      "exitStatus": 0,
+      "nativeWorkersExecuted": 0,
+      "fixtureChecks": 17,
+      "caseGroups": 5,
+      "exportedArtifacts": 29,
+      "failedAttempts": 0,
+      "reruns": 0
+    }
+  ],
+  "scope": "Actual production function execution in isolation; synthetic negative metadata is admission proof, CLI exit branch is source-only."
+}

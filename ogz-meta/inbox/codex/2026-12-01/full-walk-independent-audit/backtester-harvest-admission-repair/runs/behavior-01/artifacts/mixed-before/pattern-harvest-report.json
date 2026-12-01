@@ -1,0 +1,46 @@
+{
+  "generated": "2026-12-01T23:39:55.742Z",
+  "inputDir": "/tmp/harvest-admission-proof/mixed-input",
+  "scannedFiles": 3,
+  "skippedFiles": 0,
+  "totalTrades": 12,
+  "dimensionCount": 3,
+  "rawDimensions": [
+    {
+      "strategy": "RSI",
+      "dayOfWeek": "Mon",
+      "session": "close",
+      "holdBucket": "short_swing",
+      "confidenceTier": "very_high",
+      "exitType": "profit_tier",
+      "count": 6,
+      "wins": 6,
+      "losses": 0,
+      "totalPnl": 4.068900000000781
+    },
+    {
+      "strategy": "RSI",
+      "dayOfWeek": "Mon",
+      "session": "close",
+      "holdBucket": "short_swing",
+      "confidenceTier": "very_high",
+      "exitType": "backtest_end_close",
+      "count": 3,
+      "wins": 3,
+      "losses": 0,
+      "totalPnl": 1.4334000000003464
+    },
+    {
+      "strategy": "RSI",
+      "dayOfWeek": "Mon",
+      "session": "close",
+      "holdBucket": "swing",
+      "confidenceTier": "very_high",
+      "exitType": "backtest_end_close",
+      "count": 3,
+      "wins": 3,
+      "losses": 0,
+      "totalPnl": 5.634000000000642
+    }
+  ]
+}

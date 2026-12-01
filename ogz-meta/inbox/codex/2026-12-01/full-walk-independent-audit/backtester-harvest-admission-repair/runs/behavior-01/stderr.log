@@ -1,0 +1,2 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[TRAI] Auto-harvest failed: ENOTDIR: not a directory, mkdir '/tmp/harvest-admission-proof/filesystem-failure/harvest/matrix'

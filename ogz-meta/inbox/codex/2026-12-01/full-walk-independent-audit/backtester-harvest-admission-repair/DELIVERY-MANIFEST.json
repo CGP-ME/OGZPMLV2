@@ -1,0 +1,419 @@
+{
+  "baseCommit": "6d969a192b11816d86e24eb311cf5f0fd7c8afec",
+  "candidateTree": "b9c424a217a8ffc6a77dd31d1503979906f14575",
+  "branch": "codex/archive-legacy-env",
+  "scope": "One Matrix accepted-result harvest handoff, operation receipt and completion repair",
+  "artifacts": [
+    {
+      "path": "tools/matrix-sweep.js",
+      "sha256": "351d772933d723ca6c1310562ec465e2874c6ecc55007594e6eee84d06b743bb",
+      "bytes": 61337
+    },
+    {
+      "path": "tools/harvest-pattern-pack.js",
+      "sha256": "d443accfbea693ad062a30a04a1d46b65712aaac6d6c39f5b4a79822ab272804",
+      "bytes": 14083
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/README.md",
+      "sha256": "d1d42c27653d5a743d28d9c29ebd6b7d7cd7af2ec5cf22704fd291763c05f9e8",
+      "bytes": 35506
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-contract-preparation/REPORT.md",
+      "sha256": "79386e2424bbf5d729e1ca4da7c1d76127c3b733e03f95ba411960cba1ae243d",
+      "bytes": 12529
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-contract-preparation/MINIMAL-REPAIR-AND-PROOF.md",
+      "sha256": "6e37e271775b7ddadae704327e8338a5dfcbdccff9770629b03983a1d27d3bfd",
+      "bytes": 6258
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-contract-preparation/OPERATING-CONTINUITY.json",
+      "sha256": "f3eb347e257e4bfbeac225f8b248b30725d226b719e050d20d893a6fc4b321dd",
+      "bytes": 4813
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-contract-preparation/EXPOSURE-AND-LIMITS.md",
+      "sha256": "0a5ea93e8216420158b09711270993b171a7231b346d975f732a54c2d9b13adf",
+      "bytes": 3653
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-contract-preparation/MANIFEST.md",
+      "sha256": "476371e1cb801a820a1f4fe138c70f0293b41bd373a84ebe63f2ae3187fe0791",
+      "bytes": 1432
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-contract-preparation/CALLER-SEARCH.json",
+      "sha256": "f528d89ad9a0dd56df7c0f0762d3609b3e9ebcb27250e71730f221478cd7f63d",
+      "bytes": 12540
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-contract-preparation/SOURCE-MANIFEST.json",
+      "sha256": "3e24ab11d4eb6df426c72e4b826029d03838a457c1c2b08dba2a60fc99d8e473",
+      "bytes": 13798
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-contract-preparation/DELIVERY-ALLOWLIST.json",
+      "sha256": "7143ffc39fde0e461c4863a595efd7835c4d90aedd66a7eac80e2cc3f893da1a",
+      "bytes": 1406
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-contract-preparation/FREEZE.json",
+      "sha256": "7e1ba49484e3724a5dc08f6784b8f275e2a07f214bbc33a1630eea80baab6dc7",
+      "bytes": 5327
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/BASELINE-AND-CONTINUITY.json",
+      "sha256": "17a2ec89a33f52e31e7b6c17adf1067d8d66ef9c7244e15df8965c035e5f772f",
+      "bytes": 4102
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/CANDIDATE-01.patch",
+      "sha256": "34a410632f7c2678aecfe098bfa44459fe9c435c1d79514394067cffd3341a19",
+      "bytes": 13844
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/CANDIDATE-01-SOURCE.json",
+      "sha256": "f5c3b1f9d0cf7061d47dae0d25f7eb5c0710b8557f7295b11c99070955f0fa80",
+      "bytes": 908
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/CANDIDATE-AND-PROOF-PLAN.md",
+      "sha256": "66a4c890def22ec7720e16be0d6d05d98a1f8fef6e71a205e249b66509a49a93",
+      "bytes": 5779
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/FIXTURE-DEPENDENCIES.json",
+      "sha256": "0adb1865e1480d17d999e50348990df11eccd7386cc683ad8d01d409293ecd5d",
+      "bytes": 2195
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/capture-run.py",
+      "sha256": "f737649e4053524d33caa36c485f4c2308d06435184dc9e24d91a93304d6b9ad",
+      "bytes": 4093
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/RESULTS.md",
+      "sha256": "122f3dfd712d836f81f7603e6b45bb13ddeb886de24cc4c18805eefdfc24431e",
+      "bytes": 6252
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/SOURCE-MANIFEST.json",
+      "sha256": "e850b62fb44dc3d81a381b45e5cc23df5eeb85dc60a123330d25429905f6c9a2",
+      "bytes": 2301
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/ATTEMPTS.json",
+      "sha256": "519ef2633243e0e37436d77983145058fbb275b162e8a96d4ec91192fac8f34d",
+      "bytes": 491
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/EVIDENCE-INDEX.json",
+      "sha256": "f31043a2b6c5d398ef568749df8b4898aa6853d919ce70e08d2e1388b2c5d375",
+      "bytes": 2046
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/MANIFEST.md",
+      "sha256": "3b5cf9a32d2dd4bb3409c8642a0f5a04b489cdf6191c0c71c53db76557d643cc",
+      "bytes": 1426
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/DELIVERY-ALLOWLIST.json",
+      "sha256": "f1557013b67fd17367d8e2ac7f647600d2bba4fe2477df6e99704334839db070",
+      "bytes": 3380
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/fixtures/admission.cjs",
+      "sha256": "4378fa5dca59d34d76e64fef9c9f1d6f396c3f66f4c1ac958fea92fd0e967780",
+      "bytes": 12765
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/fixtures/inputs.json",
+      "sha256": "b83bdc1a194f8b123cbb72d12546c2e727de67fccc1ffb3e9046c62764cb4a8d",
+      "bytes": 1081218
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/runs/behavior-01/command.json",
+      "sha256": "f8f7ff1de4ab2654688d839aed9bc5a8b767369b5c6e2553f300ff5b8199f0c6",
+      "bytes": 1320
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/runs/behavior-01/receipt.json",
+      "sha256": "655346ced082e0710c9043a968432e37630b53fa3be1d8254da62831760c3aec",
+      "bytes": 1858
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/runs/behavior-01/stdout.log",
+      "sha256": "6eb6e905f3d35eb3a14747952d8852fc7239a6ff057a9ccc2d8466a0468f931c",
+      "bytes": 1045757
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/runs/behavior-01/stderr.log",
+      "sha256": "04e1122e035d1c47133378df8c9e695ca10e3c19f31a246ec470c05b4f50861e",
+      "bytes": 219
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/runs/behavior-01/admission.cjs",
+      "sha256": "4378fa5dca59d34d76e64fef9c9f1d6f396c3f66f4c1ac958fea92fd0e967780",
+      "bytes": 12765
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/runs/behavior-01/capture-run.py",
+      "sha256": "f737649e4053524d33caa36c485f4c2308d06435184dc9e24d91a93304d6b9ad",
+      "bytes": 4093
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/runs/behavior-01/EXPORTS.json",
+      "sha256": "c5d0b1ea133ed31a2a499ff11a1074f862fe06977cf53f998a807336c3b2ee0f",
+      "bytes": 5134
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/runs/behavior-01/artifacts/accepted-zero/harvest/matrix/pattern-harvest-report.json",
+      "sha256": "3b911ed530d0b7b324c8f5dcc89a649ba426b2c666017a0dab5dc0a55dd1e075",
+      "bytes": 598
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/runs/behavior-01/artifacts/accepted-zero/harvest/matrix/pattern-pack.json",
+      "sha256": "3038065b66dbc0dcc25bfb2729764b9dd1c1ea1ca3586aacde952a1b52918791",
+      "bytes": 280
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/runs/behavior-01/artifacts/accepted-zero/matrix.json",
+      "sha256": "735ad51747dedb012312e606304a1b7da472b1537c34c74e832be4e9f239201f",
+      "bytes": 1171
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/runs/behavior-01/artifacts/below-minimum/harvest/matrix/pattern-harvest-report.json",
+      "sha256": "9d819e97af39b782e841f62d515b0a5fc87b020bd98df7ecbc3e595a616a915d",
+      "bytes": 1758
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/runs/behavior-01/artifacts/below-minimum/harvest/matrix/pattern-pack.json",
+      "sha256": "a22c0a58aab4d914be41d051126d1597fdf717973352a8dd24c34b113d826f62",
+      "bytes": 281
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/runs/behavior-01/artifacts/below-minimum/matrix.json",
+      "sha256": "d9eab2d96932188caa2feecdd0a556e62cd81cff2a13c53e9cbf60f81f3d9bf8",
+      "bytes": 68561
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/runs/behavior-01/artifacts/distinct-identities/harvest/matrix/pattern-harvest-report.json",
+      "sha256": "6a2610805256752a417d9ce1a2b19b9d631f470f08596c304e8faf6b2e5e9436",
+      "bytes": 2190
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/runs/behavior-01/artifacts/distinct-identities/harvest/matrix/pattern-pack.json",
+      "sha256": "e8270ccfc8ea2f2ceb00bfe7184f35ea2f44b278ddda97662ac7ba64b3d0026a",
+      "bytes": 1651
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/runs/behavior-01/artifacts/distinct-identities/matrix.json",
+      "sha256": "dd8d195768c96f2416f1fe4bb79e6a3b85c625469de8937a8d38bfc3ab7c3506",
+      "bytes": 136189
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/runs/behavior-01/artifacts/duplicate-reference/harvest/matrix/pattern-harvest-report.json",
+      "sha256": "029e2176881ec4310eac9c8dd0fe1454de2d1bed3e77317e5de34a039131c244",
+      "bytes": 2268
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/runs/behavior-01/artifacts/duplicate-reference/harvest/matrix/pattern-pack.json",
+      "sha256": "df9f8f2628ac84576b47a9e09a97b819343b6e43c20c194458721f6cd7bf57d4",
+      "bytes": 1651
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/runs/behavior-01/artifacts/duplicate-reference/matrix.json",
+      "sha256": "7ffdf05911fd85c5a15f43bd5f67e0cfa6e00a94f255f5497f8bc281bf03f3ff",
+      "bytes": 136406
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/runs/behavior-01/artifacts/filesystem-failure/matrix.json",
+      "sha256": "ab6a13563abd75feb3558ddc64d940e6e4cd4c1d48f1374b0fa59f0448b2b30e",
+      "bytes": 67770
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/runs/behavior-01/artifacts/genuine/harvest/matrix/pattern-harvest-report.json",
+      "sha256": "ce945e2b950ec3245a89e22072f4f4a4af3c3a081e32ae681f2c2c72f312792f",
+      "bytes": 1758
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/runs/behavior-01/artifacts/genuine/harvest/matrix/pattern-pack.json",
+      "sha256": "2b05e1cf3c44356acd87bc566432c0067b35b0007952b82ce2351e63776ba565",
+      "bytes": 1651
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/runs/behavior-01/artifacts/genuine/matrix.json",
+      "sha256": "a64ab81fe8a00e24b278e1e26d32597effb841d5feac64fe2ceff74c38ff5d1d",
+      "bytes": 68549
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/runs/behavior-01/artifacts/manual-after/pack.json",
+      "sha256": "0ac32df47e9bce398e89e447f0562fafbe155683344a73a4996b8064d3611104",
+      "bytes": 1651
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/runs/behavior-01/artifacts/manual-after/pattern-harvest-report.json",
+      "sha256": "c63241ff5aef4bb5688e5edbbe5b6751bc6f9d6bec816ed5e825421a997bf20f",
+      "bytes": 1151
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/runs/behavior-01/artifacts/manual-before/pack.json",
+      "sha256": "63e2008e5b67b6ea41da086917dd9f459e43c17f984579a4417ee5821632f66b",
+      "bytes": 1651
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/runs/behavior-01/artifacts/manual-before/pattern-harvest-report.json",
+      "sha256": "b0c857fbae3f6480add46c793b1fb4f8036d21ab20b562d2ad79ce2336f59ec0",
+      "bytes": 1078
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/runs/behavior-01/artifacts/mixed-after/harvest/matrix/pattern-harvest-report.json",
+      "sha256": "cf798ac00e0f0068015303d7aac9653632b3374124b086f57f0c99d9e2b2ce2c",
+      "bytes": 2413
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/runs/behavior-01/artifacts/mixed-after/harvest/matrix/pattern-pack.json",
+      "sha256": "89046cd322309af22217db1b0976ab7c24cc84194eec1c0a3f2351b964fb4c71",
+      "bytes": 1651
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/runs/behavior-01/artifacts/mixed-after/matrix.json",
+      "sha256": "dfe7c985d86c67bd75145252dca92fab5e411af3a5598ac3d87db1d047e5954f",
+      "bytes": 136541
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/runs/behavior-01/artifacts/mixed-before/pack.json",
+      "sha256": "41de03eac53785558ffaf7153f821b122817793f3b48d488ef5c8f56cae65342",
+      "bytes": 1652
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/runs/behavior-01/artifacts/mixed-before/pattern-harvest-report.json",
+      "sha256": "d9a48614cfef4c2dbc17a4952d9e43aadfe9ee9e79a097121502a38e7aa60eb9",
+      "bytes": 1078
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/runs/behavior-01/artifacts/mixed-input/run-synthetic-failed-worker-retained-outcomes/report-native-streams.json",
+      "sha256": "0e0257af826ff2d857bda1868b6436eb9617beeea4b02e9d1170608fea13257d",
+      "bytes": 52709
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/runs/behavior-01/artifacts/no-eligible/harvest/matrix/pattern-harvest-report.json",
+      "sha256": "ee98e57d2dac6997d6bd473a0c35ef8c2d52aa58fd12deaa2e7ee9b9d76868b8",
+      "bytes": 1054
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/runs/behavior-01/artifacts/no-eligible/matrix.json",
+      "sha256": "f637ade5d894dbe3c3f63d5165cdf385d5a36f2c4dc33c105cb73f9f65be1b38",
+      "bytes": 68662
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/runs/behavior-01/artifacts/observations.json",
+      "sha256": "ad70d2da3ae0bc8a55f12687e8bf4516887f15d4c368e86b1270af5387b1aff8",
+      "bytes": 14559
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/AUTHOR-FREEZE.json",
+      "sha256": "36c8257aa76d72ca5bf7f2ad4a5b9cbeb96cb95460085d3ba4e26553e7be61de",
+      "bytes": 11897
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-review/baseline/SOURCE-CONCLUSION.md",
+      "sha256": "1a6e75b32963aa2d5abba830b45debf6439fc719a5656c0cb6ff7850c230ce66",
+      "bytes": 9821
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-review/baseline/SOURCE-READ-MANIFEST.json",
+      "sha256": "a69bae0b3ee6d48ed2d73a951f506e563e83581a8f71611a736dc8139b7c8100",
+      "bytes": 14620
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-review/baseline/MANIFEST.md",
+      "sha256": "eb094271408b4c63bf89ace00abeec68e9a77828977643b1650fd4de8753a0aa",
+      "bytes": 1250
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-review/baseline/FREEZE.json",
+      "sha256": "8c76bb25049af8670285b82c6501d8e3513a554c575dc65e7337b4fac4f84657",
+      "bytes": 909
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-review/candidate/SOURCE-CONCLUSION.md",
+      "sha256": "c00ae327d5a08f163ecea9ff874b8c3a8ce799a28e9fb19b517f595c65e99957",
+      "bytes": 8484
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-review/candidate/SOURCE-READ-MANIFEST.json",
+      "sha256": "9a58a23d1d0a0cbd0a6e52b5c32340007de3003b7df6a3e155ab531a8b59868a",
+      "bytes": 20719
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-review/candidate/MANIFEST.md",
+      "sha256": "96bffd2f1d13353ea4aebfb89a9b0985de0ba3cafd3cb1cbb336dbc4cf4020ac",
+      "bytes": 972
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-review/candidate/FREEZE.json",
+      "sha256": "d7040196177c629ed651012855e15b314b1f9f29239bd1a249d18d1a1001796b",
+      "bytes": 910
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-review/behavior/IDENTITY-VALIDATION.json",
+      "sha256": "9ab67f60a24c54af05a1731337d8b7c607ef653ab4b514122402a35210b80171",
+      "bytes": 21521
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-review/behavior/SAVED-OUTPUT-ASSESSMENT.json",
+      "sha256": "47ea674baabcbfc04c1ba271534e6b1e9fd1f3a7c78e76ea8c1aedd60ee4dbe8",
+      "bytes": 8629
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-review/behavior/VERDICT.md",
+      "sha256": "d9cd3299787c6cbecce7bce21ea74482f1878a777927528658f0ee563ac48dc9",
+      "bytes": 3966
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-review/behavior/MANIFEST.md",
+      "sha256": "8a0fa0562a4b6e9e0c5e9869fa3c93180e55055de2af3783f5878f2b94826810",
+      "bytes": 2924
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-review/behavior/FREEZE.json",
+      "sha256": "695adfe2ab68a257ceb97c9c420e1d39164fca1e7a34be6399f5b99e0b2752de",
+      "bytes": 1634
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/PARENT-CANDIDATE-PIN.json",
+      "sha256": "f3185a1e912ad484bdbb115fea77c5b346cd4cec806d700752148005b41afb32",
+      "bytes": 604
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/PARENT-VALIDATION.json",
+      "sha256": "c41309ba27104fbe9ea35ca4ed7728bff49a67dad7b87d700fbff04bd971e599",
+      "bytes": 9031
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-repair/README.md",
+      "sha256": "905262be68b866a0b96d1fd79172851e980c9848832b1048a534a81f11e62366",
+      "bytes": 7151
+    }
+  ],
+  "changelog": {
+    "stagedSha256": "82872bc1644ddf3a8fa9b4f5fc9a0d37779eed9c890bdb1b7a886a2901302969",
+    "ownership": "Own entry plus committed history only; inherited working tail excluded"
+  },
+  "localOnlyPreserved": [
+    "preparation/source: 16 explicit files in its allowlist",
+    "repair/baseline: two redundant source copies"
+  ],
+  "excluded": [
+    "Unrelated inherited dirty sources/configs/tests",
+    "CSV field-identity preparation and other unrelated research",
+    "Host credentials, state, journals and real learned banks"
+  ],
+  "review": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-admission-review/behavior/VERDICT.md",
+  "delivery": "Enclosing commit owns these exact bytes; push and remote SHA verification occur after commit.",
+  "activation": "No PM2 or live-state action; CLI source loads on next invocation."
+}

@@ -1,0 +1,160 @@
+{
+  "frozenAtUtc": "2026-12-01T23:25:09.625002+00:00",
+  "kind": "Independent read-only harvest source conclusion; not implementation, behavior proof or independent review",
+  "headAtFinalSourceCheck": "6d969a192b11816d86e24eb311cf5f0fd7c8afec",
+  "branch": "codex/archive-legacy-env",
+  "artifacts": [
+    {
+      "path": "REPORT.md",
+      "bytes": 12529,
+      "sha256": "79386e2424bbf5d729e1ca4da7c1d76127c3b733e03f95ba411960cba1ae243d",
+      "localOnly": false
+    },
+    {
+      "path": "MINIMAL-REPAIR-AND-PROOF.md",
+      "bytes": 6258,
+      "sha256": "6e37e271775b7ddadae704327e8338a5dfcbdccff9770629b03983a1d27d3bfd",
+      "localOnly": false
+    },
+    {
+      "path": "OPERATING-CONTINUITY.json",
+      "bytes": 4813,
+      "sha256": "f3eb347e257e4bfbeac225f8b248b30725d226b719e050d20d893a6fc4b321dd",
+      "localOnly": false
+    },
+    {
+      "path": "EXPOSURE-AND-LIMITS.md",
+      "bytes": 3653,
+      "sha256": "0a5ea93e8216420158b09711270993b171a7231b346d975f732a54c2d9b13adf",
+      "localOnly": false
+    },
+    {
+      "path": "MANIFEST.md",
+      "bytes": 1432,
+      "sha256": "476371e1cb801a820a1f4fe138c70f0293b41bd373a84ebe63f2ae3187fe0791",
+      "localOnly": false
+    },
+    {
+      "path": "CALLER-SEARCH.json",
+      "bytes": 12540,
+      "sha256": "f528d89ad9a0dd56df7c0f0762d3609b3e9ebcb27250e71730f221478cd7f63d",
+      "localOnly": false
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "bytes": 13798,
+      "sha256": "3e24ab11d4eb6df426c72e4b826029d03838a457c1c2b08dba2a60fc99d8e473",
+      "localOnly": false
+    },
+    {
+      "path": "DELIVERY-ALLOWLIST.json",
+      "bytes": 1406,
+      "sha256": "7143ffc39fde0e461c4863a595efd7835c4d90aedd66a7eac80e2cc3f893da1a",
+      "localOnly": false
+    },
+    {
+      "path": "source/tools/harvest-pattern-pack.js",
+      "bytes": 11531,
+      "sha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+      "localOnly": true
+    },
+    {
+      "path": "source/tools/matrix-sweep.js",
+      "bytes": 61015,
+      "sha256": "df9016ea62a5faf74907867007bdba9022f0ee013efb2c6f1c7a611e9f7e0579",
+      "localOnly": true
+    },
+    {
+      "path": "source/tools/strategy-lab.js",
+      "bytes": 22489,
+      "sha256": "752ee957474375f4060e43348abab18f6352a755c79400da1ed0851f920e330d",
+      "localOnly": true
+    },
+    {
+      "path": "source/tools/campaign-integrity.js",
+      "bytes": 34345,
+      "sha256": "c139a0e6cfc16078ce6e492cdc69dd5d5e4f9f207199ae77f0c706b1a38f7029",
+      "localOnly": true
+    },
+    {
+      "path": "source/tools/backtest-worker-env.js",
+      "bytes": 10136,
+      "sha256": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+      "localOnly": true
+    },
+    {
+      "path": "source/core/BacktestRecorder.js",
+      "bytes": 34825,
+      "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "localOnly": true
+    },
+    {
+      "path": "source/core/BacktestRunner.js",
+      "bytes": 45234,
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "localOnly": true
+    },
+    {
+      "path": "source/core/OrderExecutor.js",
+      "bytes": 268829,
+      "sha256": "522df41fd0ec9aef33b551ffce097dd764251edb51ada42fb41c14ec6418be91",
+      "localOnly": true
+    },
+    {
+      "path": "source/core/TradingLoop.js",
+      "bytes": 102929,
+      "sha256": "80b2458a86a02685ff6206b981fde1cf5576699fbed3fd4d15ff75ae2488f5e7",
+      "localOnly": true
+    },
+    {
+      "path": "source/core/TRAIDecisionModule.js",
+      "bytes": 49137,
+      "sha256": "8fe62ee8f07d9456cfe2bd3b7b0a8008358846f09fb245dc7c5bc05eb28f1a97",
+      "localOnly": true
+    },
+    {
+      "path": "source/core/TRAIPatternIntegration.js",
+      "bytes": 7940,
+      "sha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+      "localOnly": true
+    },
+    {
+      "path": "source/core/UnifiedPatternMemory.js",
+      "bytes": 49341,
+      "sha256": "5cb8fd7cf79f3f2b7b47872f21fb733ab5dc769f78dc540518794c26d1017fb5",
+      "localOnly": true
+    },
+    {
+      "path": "source/core/PatternMemoryBank.js",
+      "bytes": 47488,
+      "sha256": "02a9d1c60dce0b2736d9993d008f05ed8ce85b48d8410a31449c5d9447a27707",
+      "localOnly": true
+    },
+    {
+      "path": "source/core/OutputPaths.js",
+      "bytes": 2815,
+      "sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "localOnly": true
+    },
+    {
+      "path": "source/foundation/ConfigLoader.js",
+      "bytes": 269865,
+      "sha256": "9b6c17b32d32b958b1832704fb96788e471d9f8e1aa9ddb60493fc51048f50eb",
+      "localOnly": true
+    },
+    {
+      "path": "source/run-empire-v2.js",
+      "bytes": 190903,
+      "sha256": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+      "localOnly": true
+    }
+  ],
+  "artifactCount": 24,
+  "totalBytes": 1265251,
+  "deliveryAllowlist": "DELIVERY-ALLOWLIST.json",
+  "operatingIdentitiesVerified": 10,
+  "sourcePinsVerified": 16,
+  "comparisonStatus": "Frozen before reading prior harvest/learning/peer conclusions",
+  "execution": "No helper/test/import/provider/runtime execution. No production/configuration/git mutation.",
+  "excluded": "Future parent/reviewer files and the freeze file itself are outside artifact hashing. Full source snapshots are local-only."
+}

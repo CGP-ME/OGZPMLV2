@@ -1,0 +1,34 @@
+{
+  "purpose": "Compact parent delivery only; no staging or delivery performed by this agent.",
+  "deliver": [
+    "REPORT.md",
+    "MINIMAL-REPAIR-AND-PROOF.md",
+    "OPERATING-CONTINUITY.json",
+    "EXPOSURE-AND-LIMITS.md",
+    "MANIFEST.md",
+    "CALLER-SEARCH.json",
+    "SOURCE-MANIFEST.json",
+    "DELIVERY-ALLOWLIST.json",
+    "FREEZE.json"
+  ],
+  "localOnlyPreserved": [
+    "source/tools/harvest-pattern-pack.js",
+    "source/tools/matrix-sweep.js",
+    "source/tools/strategy-lab.js",
+    "source/tools/campaign-integrity.js",
+    "source/tools/backtest-worker-env.js",
+    "source/core/BacktestRecorder.js",
+    "source/core/BacktestRunner.js",
+    "source/core/OrderExecutor.js",
+    "source/core/TradingLoop.js",
+    "source/core/TRAIDecisionModule.js",
+    "source/core/TRAIPatternIntegration.js",
+    "source/core/UnifiedPatternMemory.js",
+    "source/core/PatternMemoryBank.js",
+    "source/core/OutputPaths.js",
+    "source/foundation/ConfigLoader.js",
+    "source/run-empire-v2.js"
+  ],
+  "localOnlyReason": "Full source copies are recoverable from pinned committed source except the three explicitly identified inherited dirty sources, which remain preserved locally; source manifest retains exact identities.",
+  "freezeScope": "All eight named document artifacts and sixteen explicit source snapshots are frozen; source entries are marked localOnly. FREEZE.json is not self-hashed."
+}

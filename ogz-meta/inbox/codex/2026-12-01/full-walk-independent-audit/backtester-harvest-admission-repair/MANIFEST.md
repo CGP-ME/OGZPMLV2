@@ -1,0 +1,7 @@
+# Harvest admission repair routing
+
+Source/date: the two named current producer/consumer files, pinned committed dependencies and this agent's preserved synthetic native evidence; 2026-12-01 UTC. Why kept: source diff and actual isolated admission/aggregation/writing proof for the authorized remaining backtester repair.
+
+RESULTS.md distinguishes observed function behavior, historical genuine trade provenance, synthetic input controls and source-only CLI behavior. CANDIDATE-01.patch and source manifests pin the exact candidate; parent owns its separate staging/review/delivery. BASELINE-AND-CONTINUITY.json retains the unchanged operating identities and original source hashes. CANDIDATE-AND-PROOF-PLAN.md is the pre-execution scope/plan; its pending-execution wording is historical and superseded by RESULTS.md, not rewritten. ATTEMPTS.json and EVIDENCE-INDEX.json route the one actual run and complete logs/artifacts. The fixture payload preserves exact baseline/dependency/genuine input bytes.
+
+AUTHOR-FREEZE.json uses explicit author paths. DELIVERY-ALLOWLIST.json excludes the redundant baseline full-source copies from delivery while keeping them local and frozen. PARENT-CANDIDATE-PIN.json and every reviewer packet are excluded from this author's collection. No recursive whole-lane freeze is used. No shared CHANGELOG/index, migration, promotion, production runtime or git operation was performed by this agent.
