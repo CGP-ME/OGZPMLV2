@@ -1,3 +1,10 @@
+## 2026-12-01 — Record settled replay order and refresh visible delivery status
+
+- **Clarification:** Trey had already accepted completed native candles before production decisions and objected to repeating the implementation question. Recorded same-close batching followed by the existing configured asset/entry-frame order, visible in the eventual replay receipt. No cross-frame score contest, altered strategy ranking or invented capital rule is authorized by this clarification.
+- **Status:** moved completed-report readers (`71d71da3`) and harvest ownership (`74060433`) into the delivered table. Kept saved profit factor, CSV precision, native multi-frame replay and the other remaining requirements visibly open with current owners. Full strategy/TRAI/learning and launch-topic coverage remains present.
+- **Verification/review:** checked both complete prose diffs, all local Markdown links in the changed index/policy, and confirmed the remote branch at `74060433a4bd68f245b8f6b3a8fd5b39199e49ea`. This documentation-only change does not require Mercury; no new behavior or runtime proof is claimed. Inherited source and changelog content are preserved.
+- **Delivery/activation:** atomic documentation commit and push; no production edits, provider/broker calls, PM2 restart or release of the broader research pair. [Central index](ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/README.md), [settled replay convention](ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/POLICY.md).
+
 ## 2026-12-01 — Keep optional backtest harvest output with its owning sweep
 
 - **Problem:** matrix auto-harvest wrote to `data/pattern-pack.json`, the default configured TRAI pack. A research sweep could replace that pack and its companion report; a newly constructed production pattern reader could then load the replacement. This does not establish an immediate change to cached readers, live orders or realized P&L.
