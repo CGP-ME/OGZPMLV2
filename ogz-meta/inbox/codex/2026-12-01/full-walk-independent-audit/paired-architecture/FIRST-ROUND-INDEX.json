@@ -1,0 +1,118 @@
+{
+  "recorded_at_utc": "2026-12-01T05:18:44.452705+00:00",
+  "purpose": "Parent-only prior-round identities for comparison after both fresh submissions freeze; not supplied to fresh agents.",
+  "limits": "Earlier reports are claims with their own method/fixture limits. Parent reviews and exposure/errata must accompany the original claims. Unreviewed packets are not silently endorsed.",
+  "reports": [
+    {
+      "topic": "decisions",
+      "report_path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/REPORT.md",
+      "report_sha256": "ff33f98e0fa7e092b23f2a60b8aaff23ddec45dc86ce3d4affc007f7cc184d6d",
+      "report_bytes": 86165,
+      "parent_review_completed_before_pair": true,
+      "associated_records": [
+        {
+          "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/PARENT-REVIEW.md",
+          "sha256": "5473a9b68d3919cdcc047d1f824ee6fa83970b1ee9e3688996dd3ad4753be2ec"
+        }
+      ]
+    },
+    {
+      "topic": "sizing",
+      "report_path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/REPORT.md",
+      "report_sha256": "67f7897aa6d8a9084e75b05f33ba727f8be9131faa61a3111c5a6ba2984b3484",
+      "report_bytes": 56584,
+      "parent_review_completed_before_pair": true,
+      "associated_records": [
+        {
+          "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/PARENT-REVIEW.md",
+          "sha256": "cc48a3dfb01e2c82b7fb99ad3859a4999c2bd51ceffb1c0ba4311acf8dcb7333"
+        }
+      ]
+    },
+    {
+      "topic": "accounting",
+      "report_path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/REPORT.md",
+      "report_sha256": "c7223db59d89d3244e18724a55cc273e42434eba5819b1652f4653ce806f37f3",
+      "report_bytes": 58210,
+      "parent_review_completed_before_pair": true,
+      "associated_records": [
+        {
+          "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/PARENT-REVIEW.md",
+          "sha256": "51f0f34ae1fc09814cfda2a33ea75055b87e8347b8f11ad6a71955e0df118fa7"
+        },
+        {
+          "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/FREEZE.json",
+          "sha256": "61655738578c270c3c8976aaeb6f8d22a2416450f30af6b9bbfabf7bc8833df9"
+        }
+      ]
+    },
+    {
+      "topic": "exits",
+      "report_path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/REPORT.md",
+      "report_sha256": "7a051277f064a494fd7cf37b82dbd5fa059e6b0fbf6870e84bfeb82b8719ff23",
+      "report_bytes": 55254,
+      "parent_review_completed_before_pair": true,
+      "associated_records": [
+        {
+          "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/PARENT-REVIEW.md",
+          "sha256": "2ad3d5b3600fead12f4f4e769fd28c26bd559d247cbaf5ac6dc76cb03fa8fbfe"
+        },
+        {
+          "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/FIRST-PASS-FREEZE.json",
+          "sha256": "6a59494a9ce764662da3144dcef13330564e9f0617df2514ade0810ac462dc1e"
+        }
+      ]
+    },
+    {
+      "topic": "learning",
+      "report_path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/learning/REPORT.md",
+      "report_sha256": "6026dd3fcc386eb3429e2f0d4200b11685dc8dac21119f6ca430df15f7c88da8",
+      "report_bytes": 57087,
+      "parent_review_completed_before_pair": false,
+      "associated_records": [
+        {
+          "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/learning/FREEZE.json",
+          "sha256": "1f912a65e229dd3f645a4b541991e9e19dfb5ddae43a78502694e6b35594d6ae"
+        },
+        {
+          "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/learning/METHOD-EXPOSURE-ADDENDUM.md",
+          "sha256": "f6ccfaec6547ab6043295b3be70d42e658bf5dcbb081087cfa927e17027abe36"
+        }
+      ]
+    },
+    {
+      "topic": "reconciliation",
+      "report_path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation/REPORT.md",
+      "report_sha256": "dd2d9eee09874aece06b053cfa7489e88855c61947e30e53a4fa75e6cfb86622",
+      "report_bytes": 65816,
+      "parent_review_completed_before_pair": false,
+      "associated_records": [
+        {
+          "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation/FREEZE.json",
+          "sha256": "7d05621cd1eabedc8f997e33bcc9b187f77dd99172a5cb94dcf51889723c443c"
+        },
+        {
+          "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation/METHODOLOGY-EXPOSURE.md",
+          "sha256": "5445128091be56c62b6e2d3463387ad822741bb41edd584e023f20aa633edb44"
+        },
+        {
+          "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation/POST-FREEZE-ERRATA.md",
+          "sha256": "7f123cd42abc343c86cefd128c676bd067729bfdcd26bca8aa7a5f17af50fe0e"
+        }
+      ]
+    },
+    {
+      "topic": "trai",
+      "report_path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/REPORT.md",
+      "report_sha256": "a4f04b9dd96df7aae0cac07d4d4d5bd490cde3e6064d67f429a7db1c336a906e",
+      "report_bytes": 48507,
+      "parent_review_completed_before_pair": false,
+      "associated_records": [
+        {
+          "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/trai/FIRST-PASS-FREEZE.json",
+          "sha256": "134c7fe1f4306bc2f864988ef4cea168a42fa3abe378fe9c785645f98b4e96f3"
+        }
+      ]
+    }
+  ]
+}

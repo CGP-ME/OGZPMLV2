@@ -4,6 +4,8 @@ Trey authorized fresh Astra Max agents to examine complete walk topics independe
 
 The requested subscription reset is December 1 at 14:26 PST / 22:26 UTC. The first clock check was December 1 at 01:19:33 UTC. This is a research window, not a promise to consume a particular token quantity or to claim completion at a deadline.
 
+Trey subsequently authorized a [fresh paired architecture-discovery round](paired-architecture/README.md): two Astra Max agents receive the same prompt, discover the whole implementation and build their own maps, then submit before any comparison. The next decision follows a comparison between those two reports and the first round. Earlier topic packets and the coverage queue below remain preserved; they are not supplied as architecture or findings to the fresh pair.
+
 ## Source and authority
 
 - Selected branch: `codex/archive-legacy-env`.
@@ -23,9 +25,9 @@ Each topic is examined in full, including its own producers, callers, consumers,
 | Sizing | Capital and reservations, sizing, exposure limits, entry eligibility, quantity/units and order construction | Stop 4 | [Research complete; parent reviewed](sizing/PARENT-REVIEW.md). Original first pass and authority correction preserved. Stop 4 is not closed. |
 | Accounting | Order acknowledgements/fills, position creation, partial/final execution, fees, persistence and complete trade outcomes | Stops 5 and 7 | [Research complete; parent reviewed](accounting/PARENT-REVIEW.md). Independent report and synthetic receipts preserved. Stops 5 and 7 are not closed. |
 | Exits | Strategy-owned position management, stop/target/trailing behavior, partials, manual flattening and per-trade changes | Stop 6 | [Research complete; parent reviewed](exits/PARENT-REVIEW.md). Historical exposure and the public-writer inventory correction are explicit. Stop 6 remains open. |
-| Reconciliation | Broker truth, known/unknown exposure, account/mode authority, fault recovery/clearance, crashes and session switching | Stop 8 and recovery boundaries | Alignment and supplemental references parent-verified; independent topic research released |
-| Learning | Pattern production/retrieval/outcomes, five bank categories, harvesting, PID and actual decision influence | Stop 9 | Alignment and supplemental references parent-verified; independent topic research released |
-| TRAI | Context production, retrieval/tools, model path, decision correlation, learning and truthful explanations | Stop 10 | Queued |
+| Reconciliation | Broker truth, known/unknown exposure, account/mode authority, fault recovery/clearance, crashes and session switching | Stop 8 and recovery boundaries | First report frozen; parent evidence review pending. Preserved with method exposure and post-freeze metadata erratum. |
+| Learning | Pattern production/retrieval/outcomes, five bank categories, harvesting, PID and actual decision influence | Stop 9 | First report frozen; parent evidence review pending. Original and method-exposure correction preserved. |
+| TRAI | Context production, retrieval/tools, model path, decision correlation, learning and truthful explanations | Stop 10 | First report frozen under corrected discovery method; parent evidence review pending. |
 | Backtest | Historical execution parity, event time, execution assumptions, input/run/results, job ownership and isolation | Stop 11 historical execution | Queued |
 | Frontend | Main website, dashboard, command center, authentication/settings, controls, backtest UI, existing purchase/access routes and truthful public surfaces | Stop 11 application surfaces and launch boundaries | Queued |
 | Boot and configuration | Startup/process ownership, canonical configuration provenance, settings activation, profile/scope, paper-on-boot and deployment/service ownership | Stop 1 and launch operations | Queued |
@@ -33,7 +35,7 @@ Each topic is examined in full, including its own producers, callers, consumers,
 | Custom strategies | Pine import/translation/runtime, indicator semantics, strategy bridge, entry/exit and configuration contracts, actual product integration | Stops 3, 6 and 11 extension boundaries | Queued |
 | Broker compatibility | Every retained broker implementation and factory route, capabilities, account/symbol/quantity/order/fill/cancel semantics and actual support claims | Stops 2, 4, 5, 6 and 8 broker boundaries | Queued |
 
-Three fresh agents can work concurrently alongside the parent. Queued topics receive fresh independent seats as slots become available. Required alignment is completed before each topic is released. A subsequent evidence challenge may reuse an aligned seat after the independent report is fixed in the record.
+The earlier topic queue is retained as a coverage record. Further topic dispatches are paused while the two newly authorized whole-system investigators independently build their maps. Both completed operating alignment and received the identical technical release; they do not receive this earlier queue or its findings. Further dispatches, evidence exchanges and repair decisions follow Trey's review of the comparison rather than occurring automatically.
 
 Trey reinforced that the audit must cover what is needed to make the bot correct and launch, rather than narrowly selected modules. Every seat must identify its examined and unexamined boundaries, including alternate paths, customer/account/profile differences, interruptions and recording/display consumers. Frontend owns existing purchase/access routes and public authentication/secret boundaries; Boot owns actual deployment/service/dependency ownership; Reconciliation owns actionable fault/recovery reporting. Shared interfaces receive comparison after independent freezes. The parent's requirements checklist now names these launch boundaries. An absent product capability is recorded with the promise or caller requiring it, not silently turned into a new feature request.
 

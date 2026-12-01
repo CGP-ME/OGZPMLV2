@@ -1,0 +1,160 @@
+{
+  "recorded_at_utc": "2026-12-01T05:18:44.452705+00:00",
+  "operator_local_time": "2026-11-30T21:18:44.452705-08:00",
+  "phase": "both operating alignment receipts verified; identical Phase 2 releases accepted",
+  "repo_root": "/opt/ogzprime/OGZPMLV2",
+  "branch": "codex/archive-legacy-env",
+  "source_head": "7cca10cd515bd3163c62a885b45a021504646657",
+  "head_tree": "c4cc687a96885f3bf3b1626e5fc6049dc39eea48",
+  "index_empty": true,
+  "common_dispatch": "Read /opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-architecture/PAIR-PROMPT.md completely and follow it. Begin Phase 1 operating alignment only. Do not start technical investigation or write files until the parent verifies your actual read receipt and explicitly releases Phase 2. Do not read other research files or earlier technical narratives. Your canonical task basename determines your later individual output directory. Return your complete required-read coverage, substantive constraints, source/index metadata and historical-exposure disclosure. No prior findings or architecture map are supplied in this assignment.",
+  "common_dispatch_sha256": "8df92917722a7c2c611fdcb9f93bf329e143312b63d4728b5070361abd83dd14",
+  "common_prompt_path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-architecture/PAIR-PROMPT.md",
+  "common_prompt_sha256": "c884fb30e3d191f65fc2832b632304432fbd3ffaafa997686e923dd9039e82c9",
+  "seats": [
+    {
+      "task": "/root/fresh_architecture_a",
+      "requested_model": "gpt-6-astra",
+      "requested_effort": "max",
+      "fork_turns": "none",
+      "dispatch_accepted": true,
+      "operating_alignment_verified": true,
+      "topic_released": true,
+      "phase_2_release_accepted": true
+    },
+    {
+      "task": "/root/fresh_architecture_b",
+      "requested_model": "gpt-6-astra",
+      "requested_effort": "max",
+      "fork_turns": "none",
+      "dispatch_accepted": true,
+      "operating_alignment_verified": true,
+      "topic_released": true,
+      "phase_2_release_accepted": true
+    }
+  ],
+  "inherited_non_changelog_tracked_files": [
+    {
+      "path": "config/internals.json",
+      "bytes": 104035,
+      "sha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b"
+    },
+    {
+      "path": "config/settings.json",
+      "bytes": 136721,
+      "sha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f"
+    },
+    {
+      "path": "core/ExitContractManager.js",
+      "bytes": 47411,
+      "sha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "bytes": 267123,
+      "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76"
+    },
+    {
+      "path": "core/StateManager.js",
+      "bytes": 208898,
+      "sha256": "9eb964c9622d1b4ec899b70fb4c84202e165d2a228dc65e3d047bd2d84ecccaf"
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "bytes": 136510,
+      "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "bytes": 101360,
+      "sha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e"
+    },
+    {
+      "path": "core/dto/DecisionLedgerSchema.js",
+      "bytes": 8013,
+      "sha256": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "bytes": 267123,
+      "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b"
+    },
+    {
+      "path": "modules/DonchianBreakout.js",
+      "bytes": 6696,
+      "sha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2"
+    },
+    {
+      "path": "modules/EMATrendRetest.js",
+      "bytes": 12638,
+      "sha256": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3"
+    },
+    {
+      "path": "modules/PropSafeEMAPullback.js",
+      "bytes": 14012,
+      "sha256": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1"
+    },
+    {
+      "path": "modules/RSI2MeanReversion.js",
+      "bytes": 6981,
+      "sha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f"
+    },
+    {
+      "path": "modules/TimeSeriesMomentum.js",
+      "bytes": 7594,
+      "sha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367"
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "bytes": 97289,
+      "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159"
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "bytes": 23185,
+      "sha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3"
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "bytes": 31470,
+      "sha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e"
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "bytes": 9715,
+      "sha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d"
+    },
+    {
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "bytes": 55088,
+      "sha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c"
+    }
+  ],
+  "source_identity_limit": "HEAD and inherited tracked modifications identify the common starting point. Each agent must hash its actual source reads, including any untracked implementation. This is not a filesystem snapshot or proof of complete source coverage.",
+  "authority": "Research/maps and comparison only; further action follows Trey discussion.",
+  "phase_2_recorded_at_utc": "2026-12-01T05:23:23.495344+00:00",
+  "phase_2_operator_local_time": "2026-11-30T21:23:23.495344-08:00",
+  "common_phase_2_release": "Phase 1 verified. Your complete required-read coverage, unchanged document hashes, substantive operating/Mercury/isolation constraints, source/index metadata and historical-exposure disclosure satisfy the shared assignment. Phase 2 is now released under the unchanged PAIR-PROMPT.md (SHA-256 c884fb30e3d191f65fc2832b632304432fbd3ffaafa997686e923dd9039e82c9). First preserve your full accepted alignment receipt in your individual output directory, then independently discover and map the complete implemented product as instructed. Choose your own examination order and architecture; do not read prior reports, peer work or parent comparison material. Preserve exact source identity, actual read coverage, evidence and limits, and freeze your complete original submission before comparison. No application edits, runtime actions, paid calls or child agents. Parent research-only commits may advance HEAD; track actual examined source bytes separately. Do not stop at a few findings. No repair, vote or follow-up investigation is automatically authorized by a disagreement; Trey will decide after seeing the comparison.",
+  "common_phase_2_release_sha256": "436374ed5eaafb3a378123baafa344402fa1a155243630278c68cb7c97ab4409",
+  "parent_alignment_verification": {
+    "full_files": 9,
+    "full_file_lines": 1485,
+    "walk_authority_lines": 187,
+    "extra_boundary_only_line": 173,
+    "total_required_lines": 1672,
+    "hashes_checked_current": true,
+    "truncation_reported": false,
+    "app_supplied_memory_exposure_disclosed_by_both": true,
+    "technical_investigation_not_started_before_release": true,
+    "understanding_checked": [
+      "current user requirements supersede historical policy conflicts",
+      "no technical historical narratives or peer output before freeze",
+      "read-only application/runtime and individual output boundaries",
+      "Fourth Shape and no new execution authority",
+      "full Mercury neutral sequential evidence and exclusion rules; no calls here",
+      "synthetic helper isolation and exact-version preservation",
+      "source/component/runtime proof distinguished",
+      "parent owns review and delivery; Trey decides after discrepancies"
+    ]
+  }
+}
