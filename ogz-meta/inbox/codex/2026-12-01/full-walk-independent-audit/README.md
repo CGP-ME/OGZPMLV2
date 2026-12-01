@@ -1,0 +1,53 @@
+# Independent full-walk audit
+
+Trey authorized fresh Astra Max agents to examine complete walk topics independently on December 1, 2026. Agents receive current governing requirements and source access. Their first-pass conclusions must precede access to previous investigation findings or other agents' answers. The parent's later comparison is a separate phase.
+
+The requested subscription reset is December 1 at 14:26 PST / 22:26 UTC. The first clock check was December 1 at 01:19:33 UTC. This is a research window, not a promise to consume a particular token quantity or to claim completion at a deadline.
+
+## Source and authority
+
+- Selected branch: `codex/archive-legacy-env`.
+- Starting HEAD: `01fc657227143083779f0da3eae89b32e043bc40`.
+- The index was empty at start. Twenty inherited tracked modifications are recorded by current-byte hash in [BASELINE.json](BASELINE.json); no authorship or correctness is inferred.
+- Main walk text: `ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md`, including its later Stop 11 addition. This is the largest dated walk-spec copy located in the repository, not a claim that all later requirements were merged into it.
+- Current user instructions and governing rulings resolve conflicts with historical prose. Stops 9 and 10 have no blanket deferral. Crash flattening is a requested outcome whose implementation and feasibility must be traced.
+- This research does not declare a stop complete or reopen a closed stop without evidence. Existing implementation is not presumed correct, and defects are not presumed to exist.
+
+## Assignment coverage
+
+Each topic is examined in full, including its own producers, callers, consumers, configuration, identity, error handling, recovery and displayed/recorded facts. Adjacent-topic boundaries must be followed far enough to verify the contract, and any unfinished dependency must be named.
+
+| Seat | Complete topic | Walk coverage | Initial state |
+| --- | --- | --- | --- |
+| Decisions | Signal generation, score meanings, confidence contributions, candidate-specific confluence, selection and rejection receipts | Stop 3 | Alignment dispatched |
+| Sizing | Capital and reservations, sizing, exposure limits, entry eligibility, quantity/units and order construction | Stop 4 | Alignment dispatched |
+| Accounting | Order acknowledgements/fills, position creation, partial/final execution, fees, persistence and complete trade outcomes | Stops 5 and 7 | Alignment dispatched |
+| Exits | Strategy-owned position management, stop/target/trailing behavior, partials, manual flattening and per-trade changes | Stop 6 | Queued |
+| Reconciliation | Broker truth, known/unknown exposure, account/mode authority, fault recovery/clearance, crashes and session switching | Stop 8 and recovery boundaries | Queued |
+| Learning | Pattern production/retrieval/outcomes, five bank categories, harvesting, PID and actual decision influence | Stop 9 | Queued |
+| TRAI | Context production, retrieval/tools, model path, decision correlation, learning and truthful explanations | Stop 10 | Queued |
+| Backtest and frontend | Historical execution parity, event time, execution assumptions, input/run/results and functioning public/authenticated surfaces | Stop 11 | Queued |
+| Boot and configuration | Startup/process ownership, canonical configuration provenance, settings activation, profile/scope and paper-on-boot | Stop 1 | Queued |
+| Market data | Broker-native timeframe intake, symbol/scope, history/live ownership, timing/completeness, recovery and dashboard delivery | Stop 2 | Queued |
+
+Three fresh agents can work concurrently alongside the parent. Queued topics receive fresh independent seats as slots become available. Required alignment is completed before each topic is released. A subsequent evidence challenge may reuse an aligned seat after the independent report is fixed in the record.
+
+## Research deliverables
+
+For each assigned topic:
+
+1. Trace its complete active path and distinguish inactive/orphaned code from actual callers. State the inventory examined and what remains unexamined.
+2. Compare the current behavior with user-authored requirements and current rulings. Identify genuine policy ambiguity rather than making up a trading rule.
+3. For each finding, show the reachable trigger, producer, consumer, money/runtime/record consequence, exact source identity and file:line evidence. Separate observed behavior, source-supported reachability and an unproved hypothesis.
+4. Include contrary evidence and correct behavior. Re-check surprising findings and inspect surrounding control flow before reporting them as defects.
+5. Propose the smallest coherent producer-level correction and identify its necessary consumers, without editing production. Name the exact observable proof required.
+6. When useful, exercise real production methods only through the required isolated launcher using synthetic inputs and credentials. State what was mocked and what the result does not establish. No new Jest suite, raw host module imports, real broker requests or runtime activation.
+7. Save the report, source manifest and any isolated receipts only in the assigned topic directory. Do not inspect another seat's report before submitting the first independent result.
+
+The parent checks evidence and source drift, compares independent results with existing records afterward, records unresolved disagreements, and asks Trey one policy question at a time when necessary. Research findings do not authorize implementation, new controllers, trading actions or PM2 restarts.
+
+## Delivery
+
+The parent owns staging, changelog entries, scoped diff review, atomic commits and pushes. Reports and supporting non-secret evidence are delivered as completed logical units. Inherited production changes, raw private records and unrelated intake are excluded. No paid provider review or RAG rebuild is authorized by this research plan.
+
+See [ALIGNMENT-DISPATCH.md](ALIGNMENT-DISPATCH.md) for the initial assignment and the explicitly recorded user-directed postponement of finding-bearing narratives during the independent first pass.
