@@ -1,0 +1,31 @@
+{
+  "schema": "independent-research-freeze-v1",
+  "frozen_at": "2026-12-01T03:33:08.195246+00:00",
+  "agent": "/root/walk_reconciliation_independent",
+  "branch": "codex/archive-legacy-env",
+  "head": "07888543b910aefe82c0a33b0e4a2d8e4608a3a1",
+  "head_tree": "aade5bc1da1b5776a527a3f2d3be74e2559a8dfd",
+  "source_identity_sha256": "eb0a0642b9820ab7eb6eecc306ea079afc23d6b76741afbcd47b4ce32816971a",
+  "report": {
+    "path": "REPORT.md",
+    "bytes": 65816,
+    "sha256": "dd2d9eee09874aece06b053cfa7489e88855c61947e30e53a4fa75e6cfb86622"
+  },
+  "manifest": {
+    "path": "MANIFEST.json",
+    "bytes": 87416,
+    "sha256": "d65aad501bf9936958e6184c22e89198cc5a751b8cafb27cad0664930d91393c"
+  },
+  "alignment": {
+    "path": "ALIGNMENT.md",
+    "bytes": 29178,
+    "sha256": "a5d907ef89f6c7dfc9368e8f56a34d85380a7f6a96a08488d397a7ad6d7119ee"
+  },
+  "methodology_exposure": {
+    "path": "METHODOLOGY-EXPOSURE.md",
+    "bytes": 4837,
+    "sha256": "5445128091be56c62b6e2d3463387ad822741bb41edd584e023f20aa633edb44"
+  },
+  "independence": "First pass frozen before peer/prior findings or comparison. Mandatory historical alignment exposure is explicitly retained; no conclusion relies solely on those descriptions.",
+  "permission_boundary": "Research only; parent handles review, changelog and Git delivery; no runtime activation."
+}

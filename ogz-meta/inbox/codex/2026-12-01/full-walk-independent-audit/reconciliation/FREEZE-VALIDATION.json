@@ -1,0 +1,22 @@
+{
+  "validated_at": "2026-12-01T03:34:07.736604+00:00",
+  "frozen_report_sha256": "dd2d9eee09874aece06b053cfa7489e88855c61947e30e53a4fa75e6cfb86622",
+  "frozen_manifest_sha256": "d65aad501bf9936958e6184c22e89198cc5a751b8cafb27cad0664930d91393c",
+  "freeze_sha256": "7d05621cd1eabedc8f997e33bcc9b187f77dd99172a5cb94dcf51889723c443c",
+  "source_identity_sha256": "eb0a0642b9820ab7eb6eecc306ea079afc23d6b76741afbcd47b4ce32816971a",
+  "source_count": 77,
+  "coverage_counts": {
+    "full": 36,
+    "inventory-only": 17,
+    "partial": 24
+  },
+  "artifact_count": 17,
+  "errors": [],
+  "validation": "hash/coverage/receipt consistency only; not an additional behavior test or launch approval",
+  "post_freeze_erratum": {
+    "path": "POST-FREEZE-ERRATA.md",
+    "sha256": "7f123cd42abc343c86cefd128c676bd067729bfdcd26bca8aa7a5f17af50fe0e"
+  },
+  "peer_comparison_read": false,
+  "current_head": "7cca10cd515bd3163c62a885b45a021504646657"
+}

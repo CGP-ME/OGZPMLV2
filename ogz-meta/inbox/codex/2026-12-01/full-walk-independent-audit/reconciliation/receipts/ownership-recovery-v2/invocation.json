@@ -1,0 +1,27 @@
+{
+  "argv": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation/fixtures/ownership-recovery-v2.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation/fixtures/ownership-recovery-v2.cjs"
+  ],
+  "cwd": "/opt/ogzprime/OGZPMLV2",
+  "fixture_sha256": "aebbcdab204761616b7e55a9349adc718f7eebe379f91862ce031d05fdaf91dd",
+  "started_at": "2026-12-01T03:11:34.938790+00:00",
+  "timeout": null,
+  "exit_status": 0,
+  "finished_at": "2026-12-01T03:11:35.765067+00:00",
+  "outputs": {
+    "stdout.txt": {
+      "bytes": 18421,
+      "sha256": "e5ea99fd8019b66c95c7001b31686024b764ad085332b98b8b7679f6a93e9fe1"
+    },
+    "stderr.txt": {
+      "bytes": 1132,
+      "sha256": "b1c21efedafb41d95678cebf49f9ea77ab4531816f24749433795b646a7e3b3f"
+    }
+  }
+}

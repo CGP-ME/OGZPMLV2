@@ -1,0 +1,2521 @@
+{
+  "schema": "independent-research-manifest-v1",
+  "created_at": "2026-12-01T03:33:08.194096+00:00",
+  "agent": "/root/walk_reconciliation_independent",
+  "repo_root": "/opt/ogzprime/OGZPMLV2",
+  "artifact_root": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation",
+  "git": {
+    "captured_at": "2026-12-01T03:33:08.132060+00:00",
+    "branch": "codex/archive-legacy-env",
+    "head": "07888543b910aefe82c0a33b0e4a2d8e4608a3a1",
+    "head_tree": "aade5bc1da1b5776a527a3f2d3be74e2559a8dfd",
+    "local_origin_ref": "07888543b910aefe82c0a33b0e4a2d8e4608a3a1",
+    "remote_contacted": false,
+    "tracked_status": [
+      "MM CHANGELOG.md",
+      " M config/internals.json",
+      " M config/settings.json",
+      " M core/ExitContractManager.js",
+      " M core/OrderExecutor.js",
+      " M core/StateManager.js",
+      " M core/StrategyOrchestrator.js",
+      " M core/TradingLoop.js",
+      " M core/dto/DecisionLedgerSchema.js",
+      " M foundation/ConfigLoader.js",
+      " M modules/DonchianBreakout.js",
+      " M modules/EMATrendRetest.js",
+      " M modules/PropSafeEMAPullback.js",
+      " M modules/RSI2MeanReversion.js",
+      " M modules/TimeSeriesMomentum.js",
+      "M  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/README.md",
+      "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/ALIGNMENT-RECEIPT.md",
+      "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/EVIDENCE.md",
+      "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/FIRST-PASS-FREEZE.json",
+      "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/MANIFEST.md",
+      "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/PARENT-REVIEW.md",
+      "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/READ-COVERAGE-NOTES.md",
+      "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/REPORT.md",
+      "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/SOURCE-BASELINE.json",
+      "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/SOURCE-MANIFEST.json",
+      "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/SOURCE-MANIFEST.md",
+      "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/SOURCE-READS.jsonl",
+      "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/VALIDATION.json",
+      "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/WORKING-NOTES.md",
+      "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/build_manifest.py",
+      "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/core-call-inventory.txt",
+      "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/exit-symbol-census.txt",
+      "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/fixtures/alternate-exit-probe-v1.cjs",
+      "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/fixtures/alternate-exit-probe-v2.cjs",
+      "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/fixtures/exit-probe-v1.cjs",
+      "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/profile-exit-projection.json",
+      "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/read_source.py",
+      "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/runs/alternate-v1.json",
+      "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/runs/alternate-v1.stderr",
+      "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/runs/alternate-v1.stdout",
+      "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/runs/alternate-v2.json",
+      "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/runs/alternate-v2.stderr",
+      "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/runs/alternate-v2.stdout",
+      "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/runs/run-v1.json",
+      "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/runs/run-v1.stderr",
+      "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/runs/run-v1.stdout",
+      "A  ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/settings-exit-projection.json",
+      " M ogzprime-ssl-server.js",
+      " M test/mercury-astra-challenger.test.js",
+      " M test/session-router-fail-safe.test.js",
+      " M test/trade-replay-capture-contract.test.js",
+      " M trai_brain/mercury-bridge/react-loop.js"
+    ],
+    "staged_paths": [
+      "CHANGELOG.md",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/README.md",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/ALIGNMENT-RECEIPT.md",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/EVIDENCE.md",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/FIRST-PASS-FREEZE.json",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/MANIFEST.md",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/PARENT-REVIEW.md",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/READ-COVERAGE-NOTES.md",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/REPORT.md",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/SOURCE-BASELINE.json",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/SOURCE-MANIFEST.json",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/SOURCE-MANIFEST.md",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/SOURCE-READS.jsonl",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/VALIDATION.json",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/WORKING-NOTES.md",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/build_manifest.py",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/core-call-inventory.txt",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/exit-symbol-census.txt",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/fixtures/alternate-exit-probe-v1.cjs",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/fixtures/alternate-exit-probe-v2.cjs",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/fixtures/exit-probe-v1.cjs",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/profile-exit-projection.json",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/read_source.py",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/runs/alternate-v1.json",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/runs/alternate-v1.stderr",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/runs/alternate-v1.stdout",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/runs/alternate-v2.json",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/runs/alternate-v2.stderr",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/runs/alternate-v2.stdout",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/runs/run-v1.json",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/runs/run-v1.stderr",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/runs/run-v1.stdout",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/exits/settings-exit-projection.json"
+    ],
+    "scope_note": "Shared source inherited. Agent wrote only assigned research folder. No Git mutation. Source hashes identify application independently of parent documentation commits."
+  },
+  "source_identity_sha256": "eb0a0642b9820ab7eb6eecc306ea079afc23d6b76741afbcd47b4ce32816971a",
+  "source_identity_algorithm": "SHA-256 of UTF-8 sorted path TAB sha256 records joined by newline; all listed source/inventory identities",
+  "coverage_counts": {
+    "full": 36,
+    "inventory-only": 17,
+    "partial": 24
+  },
+  "sources": [
+    {
+      "path": "brokers/AlpacaAdapter.js",
+      "sha256": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+      "bytes": 61647,
+      "line_count": 1364,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          1364
+        ]
+      ],
+      "individual_read_count": 5,
+      "first_read_at": "2026-12-01T03:00:20.950301+00:00",
+      "last_read_at": "2026-12-01T03:01:23.633778+00:00",
+      "head_blob_oid": "cee6df91d7370d9e58b32e4f456447dd2289ec83",
+      "head_sha256": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "brokers/BinanceAdapter.js",
+      "sha256": "17e49eb1b427a9e01e4218d7d2fee497ddf98199fa8b13964a37160da1c23ec5",
+      "bytes": 19981,
+      "line_count": 607,
+      "coverage": "inventory-only",
+      "read_ranges_inclusive": [],
+      "notes": [
+        "Path and/or bounded search hits only; metadata hashing is not a content read. No whole-file correctness conclusion."
+      ]
+    },
+    {
+      "path": "brokers/BrokerFactory.js",
+      "sha256": "3a5172db5d0b5b6deab3aedc494d6d289038a39b1ef5c6dc44015e582f988e6c",
+      "bytes": 2114,
+      "line_count": 65,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          65
+        ]
+      ],
+      "individual_read_count": 1,
+      "first_read_at": "2026-12-01T03:18:56.693082+00:00",
+      "last_read_at": "2026-12-01T03:18:56.693082+00:00",
+      "head_blob_oid": "9902aa6369ca0843702d115cb4939d5a08b77d77",
+      "head_sha256": "3a5172db5d0b5b6deab3aedc494d6d289038a39b1ef5c6dc44015e582f988e6c",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "brokers/BrokerRegistry.js",
+      "sha256": "2533590a406e3cc1572e4dc7734e9d1502a5c23bdaa658ad326e1e74ff5d5da2",
+      "bytes": 8650,
+      "line_count": 275,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          1,
+          88
+        ],
+        [
+          218,
+          275
+        ]
+      ],
+      "individual_read_count": 2,
+      "first_read_at": "2026-12-01T03:19:17.604317+00:00",
+      "last_read_at": "2026-12-01T03:19:17.604588+00:00",
+      "head_blob_oid": "718b08a38b218d00694fb8ccfac3df13a1cf6ef6",
+      "head_sha256": "2533590a406e3cc1572e4dc7734e9d1502a5c23bdaa658ad326e1e74ff5d5da2",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "brokers/CMEAdapter.js",
+      "sha256": "7ecdaa48c48771b98ccd06fd6b4b013e13af9764a38bb7a24b6a1f42c6b641c4",
+      "bytes": 13972,
+      "line_count": 443,
+      "coverage": "inventory-only",
+      "read_ranges_inclusive": [],
+      "notes": [
+        "Path and/or bounded search hits only; metadata hashing is not a content read. No whole-file correctness conclusion."
+      ]
+    },
+    {
+      "path": "brokers/CoinbaseAdapter.js",
+      "sha256": "215001f1479be30eeec43cc7507812ece939d77a91f6914ba1a29dd367ba7f79",
+      "bytes": 17638,
+      "line_count": 528,
+      "coverage": "inventory-only",
+      "read_ranges_inclusive": [],
+      "notes": [
+        "Path and/or bounded search hits only; metadata hashing is not a content read. No whole-file correctness conclusion."
+      ]
+    },
+    {
+      "path": "brokers/InteractiveBrokersAdapter.js",
+      "sha256": "1f52939cac50fd97bb3b552b14b8cdae86bd198aa5e749113799f4c41f9c9f60",
+      "bytes": 15605,
+      "line_count": 463,
+      "coverage": "inventory-only",
+      "read_ranges_inclusive": [],
+      "notes": [
+        "Path and/or bounded search hits only; metadata hashing is not a content read. No whole-file correctness conclusion."
+      ]
+    },
+    {
+      "path": "brokers/KrakenIBrokerAdapter.js",
+      "sha256": "8f7f045d5d7e6ec24088dc696601c8ee41522839878c3d3e7f6d9166262e6a52",
+      "bytes": 20012,
+      "line_count": 586,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          586
+        ]
+      ],
+      "individual_read_count": 2,
+      "first_read_at": "2026-12-01T03:01:12.126762+00:00",
+      "last_read_at": "2026-12-01T03:01:23.634513+00:00",
+      "head_blob_oid": "d03ef6f2c50e3361d8a33ed9a27e4b3c2f940711",
+      "head_sha256": "8f7f045d5d7e6ec24088dc696601c8ee41522839878c3d3e7f6d9166262e6a52",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "brokers/OandaAdapter.js",
+      "sha256": "40a7f2aeb10136df153878c362750e0be14c3878eca50491cfdffa7c6ff6cdef",
+      "bytes": 16657,
+      "line_count": 499,
+      "coverage": "inventory-only",
+      "read_ranges_inclusive": [],
+      "notes": [
+        "Path and/or bounded search hits only; metadata hashing is not a content read. No whole-file correctness conclusion."
+      ]
+    },
+    {
+      "path": "brokers/TastyworksAdapter.js",
+      "sha256": "ac3dc2a9e570c1d2caa4d979dc1eae701213a44bd8f635e35d7d32d4454c929c",
+      "bytes": 15982,
+      "line_count": 477,
+      "coverage": "inventory-only",
+      "read_ranges_inclusive": [],
+      "notes": [
+        "Path and/or bounded search hits only; metadata hashing is not a content read. No whole-file correctness conclusion."
+      ]
+    },
+    {
+      "path": "config/internals.json",
+      "sha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "bytes": 104035,
+      "line_count": 2939,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          197,
+          277
+        ],
+        [
+          2670,
+          2786
+        ]
+      ],
+      "individual_read_count": 3,
+      "first_read_at": "2026-12-01T02:52:43.963168+00:00",
+      "last_read_at": "2026-12-01T03:01:49.187572+00:00",
+      "head_blob_oid": "3b23b6faff2587f105ab7968475ab888b281e689",
+      "head_sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "differs_from_head": true,
+      "notes": []
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+      "bytes": 136721,
+      "line_count": 3931,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          170,
+          360
+        ],
+        [
+          3895,
+          3931
+        ]
+      ],
+      "individual_read_count": 4,
+      "first_read_at": "2026-12-01T02:52:43.965234+00:00",
+      "last_read_at": "2026-12-01T03:01:49.187032+00:00",
+      "head_blob_oid": "937df125f754f8372d63ae77364f76cd36c5b3df",
+      "head_sha256": "41d46c6d9f9f098022464c091520dfbfdac9f8312fda51178eaadd7ba565f484",
+      "differs_from_head": true,
+      "notes": []
+    },
+    {
+      "path": "core/AtomicWrite.js",
+      "sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+      "bytes": 1724,
+      "line_count": 57,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          57
+        ]
+      ],
+      "individual_read_count": 1,
+      "first_read_at": "2026-12-01T03:02:38.927928+00:00",
+      "last_read_at": "2026-12-01T03:02:38.927928+00:00",
+      "head_blob_oid": "0b6703368ccd36c0bea6b8e221309ef7cc856950",
+      "head_sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "core/AuthFailureGuard.js",
+      "sha256": "279a0c9a2a90512c0f241388c683c696e1da9e092de643e9f88a78aa131fcc3a",
+      "bytes": 5804,
+      "line_count": 133,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          133
+        ]
+      ],
+      "individual_read_count": 3,
+      "first_read_at": "2026-12-01T03:01:12.152053+00:00",
+      "last_read_at": "2026-12-01T03:13:11.432291+00:00",
+      "head_blob_oid": "720e6fada2b83ddf5a3609716d828f02a74c6f30",
+      "head_sha256": "279a0c9a2a90512c0f241388c683c696e1da9e092de643e9f88a78aa131fcc3a",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "core/BotStateFrame.js",
+      "sha256": "873a02e9ee1ed1d0e484b05db41190dfabdaaaa35d614bc940770fd019aefb4e",
+      "bytes": 6379,
+      "line_count": 181,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          181
+        ]
+      ],
+      "individual_read_count": 2,
+      "first_read_at": "2026-12-01T03:01:32.165788+00:00",
+      "last_read_at": "2026-12-01T03:08:19.682147+00:00",
+      "head_blob_oid": "d8f6310dec0729b7a43a5c83eacfc918e8c501c0",
+      "head_sha256": "873a02e9ee1ed1d0e484b05db41190dfabdaaaa35d614bc940770fd019aefb4e",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "core/DashboardBroadcaster.js",
+      "sha256": "bb3c6543e1de4a156617e65bf86b6dcce8d23b1f3fefe5f2d642592076542b0b",
+      "bytes": 7390,
+      "line_count": 197,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          197
+        ]
+      ],
+      "individual_read_count": 1,
+      "first_read_at": "2026-12-01T03:01:41.608209+00:00",
+      "last_read_at": "2026-12-01T03:01:41.608209+00:00",
+      "head_blob_oid": "55292e6f0169f05917c1c1faa7fb398d9ef3e8ab",
+      "head_sha256": "bb3c6543e1de4a156617e65bf86b6dcce8d23b1f3fefe5f2d642592076542b0b",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "core/DrawdownTracker.js",
+      "sha256": "3417b5fd6260338bae821bffd4b6728fb67f6815b5cae283289d3e8783ae5f9a",
+      "bytes": 1856,
+      "line_count": 63,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          63
+        ]
+      ],
+      "individual_read_count": 1,
+      "first_read_at": "2026-12-01T03:01:49.142186+00:00",
+      "last_read_at": "2026-12-01T03:01:49.142186+00:00",
+      "head_blob_oid": "17141f131b2f4e2b053ee31ebb208b6a6b0ef489",
+      "head_sha256": "3417b5fd6260338bae821bffd4b6728fb67f6815b5cae283289d3e8783ae5f9a",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "core/DynamicPositionSizer.js",
+      "sha256": "14f5141e872b2ff74b7c2e0cd3a245a322f065fc99905c4c77ef80f5e6bc7f29",
+      "bytes": 16498,
+      "line_count": 387,
+      "coverage": "inventory-only",
+      "read_ranges_inclusive": [],
+      "notes": [
+        "Path and/or bounded search hits only; metadata hashing is not a content read. No whole-file correctness conclusion."
+      ]
+    },
+    {
+      "path": "core/EnhancedPatternRecognition.js",
+      "sha256": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+      "bytes": 28324,
+      "line_count": 785,
+      "coverage": "inventory-only",
+      "read_ranges_inclusive": [],
+      "notes": [
+        "Path and/or bounded search hits only; metadata hashing is not a content read. No whole-file correctness conclusion."
+      ]
+    },
+    {
+      "path": "core/EvalRuleEngine.js",
+      "sha256": "4d6c6418914f9da34212333750e2a3955ccbd836d1c9dadf27b61f7a5b7a0413",
+      "bytes": 26552,
+      "line_count": 752,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          1,
+          190
+        ],
+        [
+          380,
+          501
+        ]
+      ],
+      "individual_read_count": 2,
+      "first_read_at": "2026-12-01T03:02:38.928687+00:00",
+      "last_read_at": "2026-12-01T03:03:05.111673+00:00",
+      "head_blob_oid": "92eaea8b2bd52880b3d174b0275229249f38756a",
+      "head_sha256": "4d6c6418914f9da34212333750e2a3955ccbd836d1c9dadf27b61f7a5b7a0413",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "core/FeeModel.js",
+      "sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "bytes": 5238,
+      "line_count": 174,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          1,
+          110
+        ]
+      ],
+      "individual_read_count": 1,
+      "first_read_at": "2026-12-01T03:08:33.860506+00:00",
+      "last_read_at": "2026-12-01T03:08:33.860506+00:00",
+      "head_blob_oid": "7fd28afa389811f7849277d85a9344261bb49130",
+      "head_sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "core/KillSwitch.js",
+      "sha256": "92eff1dc3f5b3ddf1441b2f75c965143215be9fefee3d8043920e18e1fa81bd6",
+      "bytes": 5806,
+      "line_count": 184,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          184
+        ]
+      ],
+      "individual_read_count": 1,
+      "first_read_at": "2026-12-01T02:52:29.892264+00:00",
+      "last_read_at": "2026-12-01T02:52:29.892264+00:00",
+      "head_blob_oid": "d06ca010710d27898ea08285c926cfe1d1f629c3",
+      "head_sha256": "92eff1dc3f5b3ddf1441b2f75c965143215be9fefee3d8043920e18e1fa81bd6",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "core/KrakenAdapterV2.js",
+      "sha256": "86d98ed9583d7e7feb3f696225142e68aeed327f8fc70e44b9a663333f6d396c",
+      "bytes": 10678,
+      "line_count": 357,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          45,
+          140
+        ],
+        [
+          195,
+          222
+        ],
+        [
+          265,
+          286
+        ]
+      ],
+      "individual_read_count": 3,
+      "first_read_at": "2026-12-01T03:18:49.803382+00:00",
+      "last_read_at": "2026-12-01T03:18:49.803703+00:00",
+      "head_blob_oid": "14230ad2d3510c6684a80d8eb7b7969b89db599f",
+      "head_sha256": "86d98ed9583d7e7feb3f696225142e68aeed327f8fc70e44b9a663333f6d396c",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "core/ModuleInitializer.js",
+      "sha256": "bda4267081c6b13cf64ce3d42be79bdb12e6f1161f98a47ac1f50e7b39d45beb",
+      "bytes": 1154,
+      "line_count": 39,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          39
+        ]
+      ],
+      "individual_read_count": 1,
+      "first_read_at": "2026-12-01T03:18:56.693264+00:00",
+      "last_read_at": "2026-12-01T03:18:56.693264+00:00",
+      "head_blob_oid": "fe2c11d60360622fe0506d9ff89473e19c25178e",
+      "head_sha256": "bda4267081c6b13cf64ce3d42be79bdb12e6f1161f98a47ac1f50e7b39d45beb",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "core/NtfyTraceNotifier.js",
+      "sha256": "5622808576607c3420f0cc8afca2118d5d50fd4d65f9f661e5d5100455d9946b",
+      "bytes": 6774,
+      "line_count": 214,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          214
+        ]
+      ],
+      "individual_read_count": 1,
+      "first_read_at": "2026-12-01T03:12:05.380970+00:00",
+      "last_read_at": "2026-12-01T03:12:05.380970+00:00",
+      "head_blob_oid": "cfeaef1858664cf626a86fee86dcf7c10d12b66b",
+      "head_sha256": "5622808576607c3420f0cc8afca2118d5d50fd4d65f9f661e5d5100455d9946b",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+      "bytes": 267123,
+      "line_count": 5835,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          1,
+          427
+        ],
+        [
+          894,
+          937
+        ],
+        [
+          1120,
+          1920
+        ],
+        [
+          2670,
+          2845
+        ],
+        [
+          2880,
+          4040
+        ],
+        [
+          4050,
+          4222
+        ],
+        [
+          4335,
+          4500
+        ],
+        [
+          4610,
+          4830
+        ],
+        [
+          4895,
+          4935
+        ],
+        [
+          5044,
+          5080
+        ],
+        [
+          5160,
+          5205
+        ],
+        [
+          5235,
+          5305
+        ],
+        [
+          5400,
+          5435
+        ],
+        [
+          5505,
+          5545
+        ],
+        [
+          5660,
+          5748
+        ],
+        [
+          5750,
+          5835
+        ]
+      ],
+      "individual_read_count": 34,
+      "first_read_at": "2026-12-01T02:53:06.214707+00:00",
+      "last_read_at": "2026-12-01T03:21:08.604005+00:00",
+      "head_blob_oid": "ef40d46d071a7f02154cf78614c971641859e564",
+      "head_sha256": "be3751e7bf8293ef96dad8f763103b0e0d3abc029bec9c1148e29dd698a8a0b1",
+      "differs_from_head": true,
+      "notes": []
+    },
+    {
+      "path": "core/OrderRouter.js",
+      "sha256": "2413addbfeb41edce08d11096c5a98d1b08d4a389519c7195bd3b2259cb6bf2b",
+      "bytes": 23257,
+      "line_count": 663,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          663
+        ]
+      ],
+      "individual_read_count": 10,
+      "first_read_at": "2026-12-01T02:53:22.155033+00:00",
+      "last_read_at": "2026-12-01T03:11:24.191385+00:00",
+      "head_blob_oid": "4ecbabe1039010ecb0ae0d7d9071f65f83892abe",
+      "head_sha256": "2413addbfeb41edce08d11096c5a98d1b08d4a389519c7195bd3b2259cb6bf2b",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "core/PatternMemoryBank.js",
+      "sha256": "02a9d1c60dce0b2736d9993d008f05ed8ce85b48d8410a31449c5d9447a27707",
+      "bytes": 47488,
+      "line_count": 1181,
+      "coverage": "inventory-only",
+      "read_ranges_inclusive": [],
+      "notes": [
+        "Path and/or bounded search hits only; metadata hashing is not a content read. No whole-file correctness conclusion."
+      ]
+    },
+    {
+      "path": "core/PatternScope.js",
+      "sha256": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+      "bytes": 3091,
+      "line_count": 93,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          93
+        ]
+      ],
+      "individual_read_count": 1,
+      "first_read_at": "2026-12-01T03:01:32.165415+00:00",
+      "last_read_at": "2026-12-01T03:01:32.165415+00:00",
+      "head_blob_oid": "54aa0ba33805dc2cdb2c182c51730e7ca366dbcd",
+      "head_sha256": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "core/PnLTracker.js",
+      "sha256": "93d1dbd9d98e2f156e7a0dc65bb54d987cd37518c725a5c58b0fb085f04e407c",
+      "bytes": 2960,
+      "line_count": 90,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          90
+        ]
+      ],
+      "individual_read_count": 1,
+      "first_read_at": "2026-12-01T03:01:49.142481+00:00",
+      "last_read_at": "2026-12-01T03:01:49.142481+00:00",
+      "head_blob_oid": "16481ffd983c830ed194642ed7be9e2986691707",
+      "head_sha256": "93d1dbd9d98e2f156e7a0dc65bb54d987cd37518c725a5c58b0fb085f04e407c",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "core/PositionTracker.js",
+      "sha256": "3ec7bcbee8f23e700a6a84985b6524e8ef708ecd10bf7b2a1160ac76fbf0f4ea",
+      "bytes": 17493,
+      "line_count": 566,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          566
+        ]
+      ],
+      "individual_read_count": 2,
+      "first_read_at": "2026-12-01T03:19:31.426917+00:00",
+      "last_read_at": "2026-12-01T03:19:37.666556+00:00",
+      "head_blob_oid": "c02662a04adcef657fd64667d13a551ca61a80fb",
+      "head_sha256": "3ec7bcbee8f23e700a6a84985b6524e8ef708ecd10bf7b2a1160ac76fbf0f4ea",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "core/RiskManager.js",
+      "sha256": "4b7ba8b85de938eb410e2053764eb92f4799ffea8fd08e571afbaf48c19b23f0",
+      "bytes": 6150,
+      "line_count": 145,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          145
+        ]
+      ],
+      "individual_read_count": 4,
+      "first_read_at": "2026-12-01T02:52:29.891805+00:00",
+      "last_read_at": "2026-12-01T03:20:45.562957+00:00",
+      "head_blob_oid": "95ff77ab2973566a4522752dbe184fe5129bac5e",
+      "head_sha256": "4b7ba8b85de938eb410e2053764eb92f4799ffea8fd08e571afbaf48c19b23f0",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "core/SessionRouter.js",
+      "sha256": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563",
+      "bytes": 84696,
+      "line_count": 2032,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          2032
+        ]
+      ],
+      "individual_read_count": 24,
+      "first_read_at": "2026-12-01T02:51:45.272765+00:00",
+      "last_read_at": "2026-12-01T03:20:45.565998+00:00",
+      "head_blob_oid": "5722c368bdf9b07bccd1183afac523feb386028e",
+      "head_sha256": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "core/SingletonLock.js",
+      "sha256": "b6e89a882656150397c35e58f0b6772c582ba638f398296fc9074434961f3c84",
+      "bytes": 15479,
+      "line_count": 503,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          503
+        ]
+      ],
+      "individual_read_count": 2,
+      "first_read_at": "2026-12-01T03:01:49.142965+00:00",
+      "last_read_at": "2026-12-01T03:01:59.634411+00:00",
+      "head_blob_oid": "9a8d11d6da48254ae4b8fe0789c0a2e6893dc525",
+      "head_sha256": "b6e89a882656150397c35e58f0b6772c582ba638f398296fc9074434961f3c84",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "core/StateManager.js",
+      "sha256": "9eb964c9622d1b4ec899b70fb4c84202e165d2a228dc65e3d047bd2d84ecccaf",
+      "bytes": 208898,
+      "line_count": 5114,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          1,
+          340
+        ],
+        [
+          395,
+          485
+        ],
+        [
+          522,
+          697
+        ],
+        [
+          780,
+          850
+        ],
+        [
+          954,
+          1436
+        ],
+        [
+          1840,
+          1915
+        ],
+        [
+          2159,
+          2905
+        ],
+        [
+          3035,
+          3105
+        ],
+        [
+          3470,
+          4007
+        ],
+        [
+          4087,
+          4653
+        ],
+        [
+          4830,
+          5075
+        ]
+      ],
+      "individual_read_count": 27,
+      "first_read_at": "2026-12-01T02:52:29.833096+00:00",
+      "last_read_at": "2026-12-01T03:30:05.749164+00:00",
+      "head_blob_oid": "f9d96239b847b87c3c9628772cf6374ab8c4ad0e",
+      "head_sha256": "40cec7abc39a913522140c23e1ba1e9c58d0ff733d8ad7ca6bd368b0f8e8c2b6",
+      "differs_from_head": true,
+      "notes": []
+    },
+    {
+      "path": "core/Supervisor.js",
+      "sha256": "42b3891f7685e496d7899a67ad077c740b0e72babfd93fd5be9370160c88a8ac",
+      "bytes": 47360,
+      "line_count": 1066,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          1066
+        ]
+      ],
+      "individual_read_count": 4,
+      "first_read_at": "2026-12-01T03:00:20.921153+00:00",
+      "last_read_at": "2026-12-01T03:01:12.151714+00:00",
+      "head_blob_oid": "2cd7588f5faca495bcda71cd95ab18d0597b4e83",
+      "head_sha256": "42b3891f7685e496d7899a67ad077c740b0e72babfd93fd5be9370160c88a8ac",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "core/TRAIDecisionModule.js",
+      "sha256": "b0f50bb1a43f353ce8608812815a24dc5a35f335bf69a08500b508b32209d701",
+      "bytes": 48851,
+      "line_count": 1195,
+      "coverage": "inventory-only",
+      "read_ranges_inclusive": [],
+      "notes": [
+        "Path and/or bounded search hits only; metadata hashing is not a content read. No whole-file correctness conclusion."
+      ]
+    },
+    {
+      "path": "core/TraceSpine.js",
+      "sha256": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5",
+      "bytes": 12247,
+      "line_count": 335,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          335
+        ]
+      ],
+      "individual_read_count": 2,
+      "first_read_at": "2026-12-01T03:13:03.959858+00:00",
+      "last_read_at": "2026-12-01T03:13:11.432530+00:00",
+      "head_blob_oid": "32b749a1296dd5936451887e70d58730be096fb5",
+      "head_sha256": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "core/TradeJournal.js",
+      "sha256": "b44734bdbc0db3f415c8a6da94b2472e03fa87f413bd3eeacdb21a79e7c51e97",
+      "bytes": 66712,
+      "line_count": 1512,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          715,
+          847
+        ],
+        [
+          982,
+          1099
+        ],
+        [
+          1278,
+          1350
+        ]
+      ],
+      "individual_read_count": 3,
+      "first_read_at": "2026-12-01T03:12:28.146367+00:00",
+      "last_read_at": "2026-12-01T03:12:54.429236+00:00",
+      "head_blob_oid": "ad887d930ea86129c87de28c7a92ac63d6dce111",
+      "head_sha256": "b44734bdbc0db3f415c8a6da94b2472e03fa87f413bd3eeacdb21a79e7c51e97",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "core/TradeJournalBridge.js",
+      "sha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+      "bytes": 80566,
+      "line_count": 1767,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          450,
+          485
+        ],
+        [
+          732,
+          1160
+        ],
+        [
+          1242,
+          1310
+        ]
+      ],
+      "individual_read_count": 5,
+      "first_read_at": "2026-12-01T03:02:13.119166+00:00",
+      "last_read_at": "2026-12-01T03:12:28.145888+00:00",
+      "head_blob_oid": "240998548cfe9e0fc74fff9eec0b674666c6911e",
+      "head_sha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "sha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e",
+      "bytes": 101360,
+      "line_count": 2312,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          1540,
+          1805
+        ],
+        [
+          1935,
+          2075
+        ]
+      ],
+      "individual_read_count": 2,
+      "first_read_at": "2026-12-01T03:01:59.637235+00:00",
+      "last_read_at": "2026-12-01T03:02:13.083580+00:00",
+      "head_blob_oid": "4f6b346a680d6c1407ef825dd2148c0254f5733f",
+      "head_sha256": "058976900c1ce09257fd6eb994b327226bd12d74aca00c62688cc4b858231927",
+      "differs_from_head": true,
+      "notes": []
+    },
+    {
+      "path": "core/TtpCutoffEnforcer.js",
+      "sha256": "8f9fbdc66d6818c50916511c89e8346c14f420f065097f2cd3362cfc13256876",
+      "bytes": 37425,
+      "line_count": 989,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          989
+        ]
+      ],
+      "individual_read_count": 15,
+      "first_read_at": "2026-12-01T02:54:28.812141+00:00",
+      "last_read_at": "2026-12-01T03:20:45.565472+00:00",
+      "head_blob_oid": "23908c1e196a2ff79b4421255b3c2d5d7331c655",
+      "head_sha256": "8f9fbdc66d6818c50916511c89e8346c14f420f065097f2cd3362cfc13256876",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+      "bytes": 48335,
+      "line_count": 1210,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          1,
+          355
+        ],
+        [
+          727,
+          893
+        ],
+        [
+          900,
+          946
+        ]
+      ],
+      "individual_read_count": 6,
+      "first_read_at": "2026-12-01T03:01:41.609036+00:00",
+      "last_read_at": "2026-12-01T03:12:54.431330+00:00",
+      "head_blob_oid": "3dbe5608ec74bc1391f4fcd2d65349fccc2cfd62",
+      "head_sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "core/WebSocketManager.js",
+      "sha256": "318df3b733589c19862a36edd4e19189120e780e88ae8b8b8fe1a8777df7e98b",
+      "bytes": 19913,
+      "line_count": 527,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          527
+        ]
+      ],
+      "individual_read_count": 7,
+      "first_read_at": "2026-12-01T02:54:04.256784+00:00",
+      "last_read_at": "2026-12-01T03:17:51.329791+00:00",
+      "head_blob_oid": "28aee4030d563b8965bb81167fe45a023b3cb4d6",
+      "head_sha256": "318df3b733589c19862a36edd4e19189120e780e88ae8b8b8fe1a8777df7e98b",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "core/WebhookOrderAdapter.js",
+      "sha256": "7c15d70259bd1a502ece9fccd9dbf26bc5e4512d9ddf862399b8d4a91b7c5ec2",
+      "bytes": 11162,
+      "line_count": 236,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          236
+        ]
+      ],
+      "individual_read_count": 1,
+      "first_read_at": "2026-12-01T03:12:05.380431+00:00",
+      "last_read_at": "2026-12-01T03:12:05.380431+00:00",
+      "head_blob_oid": "b0e8551c3cda5c58062d7211630a1264ce656416",
+      "head_sha256": "7c15d70259bd1a502ece9fccd9dbf26bc5e4512d9ddf862399b8d4a91b7c5ec2",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "core/session-router/TransitionStore.js",
+      "sha256": "534cd8b626287720feaa9d44fa403ca5e07d238127ba12758e2b175674fec524",
+      "bytes": 18361,
+      "line_count": 629,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          629
+        ]
+      ],
+      "individual_read_count": 6,
+      "first_read_at": "2026-12-01T02:52:09.579798+00:00",
+      "last_read_at": "2026-12-01T03:13:23.231696+00:00",
+      "head_blob_oid": "3ccde02aedab2a4a45a873d8ad5f9d4722d1f591",
+      "head_sha256": "534cd8b626287720feaa9d44fa403ca5e07d238127ba12758e2b175674fec524",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "core/trai_core.js",
+      "sha256": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810",
+      "bytes": 46423,
+      "line_count": 1132,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          720,
+          840
+        ]
+      ],
+      "individual_read_count": 1,
+      "first_read_at": "2026-12-01T03:19:37.667160+00:00",
+      "last_read_at": "2026-12-01T03:19:37.667160+00:00",
+      "head_blob_oid": "5a0539cf895c2a16ee1630e1610b205916f9b2f4",
+      "head_sha256": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "ecosystem.config.js",
+      "sha256": "26a2a68118ea16c2e3c06b75b51c3aed1fe89fc56fcb0912e5095fea9716b555",
+      "bytes": 4560,
+      "line_count": 103,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          103
+        ]
+      ],
+      "individual_read_count": 1,
+      "first_read_at": "2026-12-01T02:51:29.290054+00:00",
+      "last_read_at": "2026-12-01T02:51:29.290054+00:00",
+      "head_blob_oid": "4dd676ffbf2e6c53ec66669722a60bb7ba7b4cbe",
+      "head_sha256": "26a2a68118ea16c2e3c06b75b51c3aed1fe89fc56fcb0912e5095fea9716b555",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "ecosystem.watch.config.js",
+      "sha256": "bfe66e3341ec964df7b5c0cfed525bd344238c27d4b2a3fa064a8a9df8a55cda",
+      "bytes": 215,
+      "line_count": 5,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          5
+        ]
+      ],
+      "individual_read_count": 1,
+      "first_read_at": "2026-12-01T02:51:29.290245+00:00",
+      "last_read_at": "2026-12-01T02:51:29.290245+00:00",
+      "head_blob_oid": "7191fec8d30d4749325cdba16c77d1ea905f51af",
+      "head_sha256": "bfe66e3341ec964df7b5c0cfed525bd344238c27d4b2a3fa064a8a9df8a55cda",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "bytes": 267123,
+      "line_count": 4658,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          45,
+          78
+        ],
+        [
+          420,
+          510
+        ],
+        [
+          760,
+          1265
+        ],
+        [
+          4180,
+          4325
+        ]
+      ],
+      "individual_read_count": 5,
+      "first_read_at": "2026-12-01T03:01:32.161151+00:00",
+      "last_read_at": "2026-12-01T03:19:04.041908+00:00",
+      "head_blob_oid": "07be7cbb7247cecf92a0ee28e4aad15d8288930b",
+      "head_sha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+      "differs_from_head": true,
+      "notes": []
+    },
+    {
+      "path": "kraken_adapter_simple.js",
+      "sha256": "4078a049b53a52ec7b235dacf857b47ca92ef5bcff5d3617fb566cd25e7fc5bf",
+      "bytes": 57523,
+      "line_count": 1480,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          1,
+          274
+        ],
+        [
+          410,
+          622
+        ],
+        [
+          882,
+          1016
+        ]
+      ],
+      "individual_read_count": 6,
+      "first_read_at": "2026-12-01T03:01:41.587021+00:00",
+      "last_read_at": "2026-12-01T03:08:42.544868+00:00",
+      "head_blob_oid": "cdee22524bbe010fa11f615f5ce34403664af57f",
+      "head_sha256": "4078a049b53a52ec7b235dacf857b47ca92ef5bcff5d3617fb566cd25e7fc5bf",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md",
+      "sha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+      "bytes": 27171,
+      "line_count": 266,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          266
+        ]
+      ],
+      "individual_read_count": 2,
+      "first_read_at": "2026-12-01T02:51:29.289576+00:00",
+      "last_read_at": "2026-12-01T03:18:17.942656+00:00",
+      "head_blob_oid": "6162a54707e6c9760ef24c8bbd78d188fe251f48",
+      "head_sha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+      "differs_from_head": false,
+      "notes": [
+        "Full 1-140,141-266 alignment read predates READS.jsonl; receipt ALIGNMENT.md:38. Only Part A is user specification; Part B is historical exposure, not evidence."
+      ]
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "bytes": 97289,
+      "line_count": 2393,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          80,
+          175
+        ],
+        [
+          250,
+          318
+        ],
+        [
+          1218,
+          1240
+        ],
+        [
+          1810,
+          2393
+        ]
+      ],
+      "individual_read_count": 7,
+      "first_read_at": "2026-12-01T03:02:13.085389+00:00",
+      "last_read_at": "2026-12-01T03:18:49.802933+00:00",
+      "head_blob_oid": "8d144d831f86fe5a8f6063f15f2e909ef2213b85",
+      "head_sha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+      "differs_from_head": true,
+      "notes": []
+    },
+    {
+      "path": "package.json",
+      "sha256": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d",
+      "bytes": 3014,
+      "line_count": 85,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          85
+        ]
+      ],
+      "individual_read_count": 1,
+      "first_read_at": "2026-12-01T03:11:58.963495+00:00",
+      "last_read_at": "2026-12-01T03:11:58.963495+00:00",
+      "head_blob_oid": "6cd9347a240ff18f65aec9ebeef8f1bd3a277281",
+      "head_sha256": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "public/control-panel.html",
+      "sha256": "74488f13ea39e65935712b660934675aa37919a528d3cc859dd524d0da621dcd",
+      "bytes": 6989,
+      "line_count": 118,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          118
+        ]
+      ],
+      "individual_read_count": 1,
+      "first_read_at": "2026-12-01T03:18:56.692887+00:00",
+      "last_read_at": "2026-12-01T03:18:56.692887+00:00",
+      "head_blob_oid": "2fdc2c0571a094813f68c49e8cf48ce76a00c8c5",
+      "head_sha256": "74488f13ea39e65935712b660934675aa37919a528d3cc859dd524d0da621dcd",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "public/js/command-palette.js",
+      "sha256": "a7bfebc57c0a9c17f624aa6de51e893f17c3ccc0f483d944110163688e5dcbd5",
+      "bytes": 40572,
+      "line_count": 1067,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          1,
+          120
+        ],
+        [
+          370,
+          480
+        ],
+        [
+          700,
+          755
+        ]
+      ],
+      "individual_read_count": 3,
+      "first_read_at": "2026-12-01T03:17:40.275095+00:00",
+      "last_read_at": "2026-12-01T03:17:51.329199+00:00",
+      "head_blob_oid": "743212daab5e3f11e0cc57a7eb32fbd47d31bba4",
+      "head_sha256": "a7bfebc57c0a9c17f624aa6de51e893f17c3ccc0f483d944110163688e5dcbd5",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "public/js/panels/live-report.js",
+      "sha256": "7d6e930c37d439ada3f25c5ca2c96ef917673178abbf1aafce7578ba42f9d242",
+      "bytes": 54946,
+      "line_count": 1219,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          290,
+          381
+        ]
+      ],
+      "individual_read_count": 1,
+      "first_read_at": "2026-12-01T03:12:16.356924+00:00",
+      "last_read_at": "2026-12-01T03:12:16.356924+00:00",
+      "head_blob_oid": "74b46aba091414fb596478d098bf24b9688539c8",
+      "head_sha256": "7d6e930c37d439ada3f25c5ca2c96ef917673178abbf1aafce7578ba42f9d242",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "public/js/panels/open-positions.js",
+      "sha256": "028e61b2d6ef3024705ec84eb4f7e0c91b861305a7c452bbb45851fe6df3b19f",
+      "bytes": 48313,
+      "line_count": 1172,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          751,
+          958
+        ]
+      ],
+      "individual_read_count": 2,
+      "first_read_at": "2026-12-01T03:12:16.356415+00:00",
+      "last_read_at": "2026-12-01T03:12:28.142773+00:00",
+      "head_blob_oid": "c5f752b25fb7a315db3d05e0c857ebcfa9b1b340",
+      "head_sha256": "028e61b2d6ef3024705ec84eb4f7e0c91b861305a7c452bbb45851fe6df3b19f",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "public/js/panels/supervisor-recovery.js",
+      "sha256": "2ccf9a2ead86f5ebb7ed0200be7481dd1f5b80473c441593a5eec3b63000d4ca",
+      "bytes": 5350,
+      "line_count": 109,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          109
+        ]
+      ],
+      "individual_read_count": 2,
+      "first_read_at": "2026-12-01T03:02:13.084555+00:00",
+      "last_read_at": "2026-12-01T03:02:23.384500+00:00",
+      "head_blob_oid": "41f7b810bfae171737e837cbcc938fdd026f4562",
+      "head_sha256": "2ccf9a2ead86f5ebb7ed0200be7481dd1f5b80473c441593a5eec3b63000d4ca",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "public/js/panels/system-health.js",
+      "sha256": "ea0d5412c442c6852962298a476acee8506ad201f2f590d6630868ea82e04b18",
+      "bytes": 34082,
+      "line_count": 827,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          652,
+          772
+        ]
+      ],
+      "individual_read_count": 1,
+      "first_read_at": "2026-12-01T03:12:16.357532+00:00",
+      "last_read_at": "2026-12-01T03:12:16.357532+00:00",
+      "head_blob_oid": "3c2826784f5d3fc296be8eca792844fffbbb0b84",
+      "head_sha256": "ea0d5412c442c6852962298a476acee8506ad201f2f590d6630868ea82e04b18",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "public/js/websocket.js",
+      "sha256": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+      "bytes": 19769,
+      "line_count": 541,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          1,
+          80
+        ],
+        [
+          265,
+          305
+        ],
+        [
+          375,
+          450
+        ],
+        [
+          510,
+          541
+        ]
+      ],
+      "individual_read_count": 4,
+      "first_read_at": "2026-12-01T03:18:29.482661+00:00",
+      "last_read_at": "2026-12-01T03:18:29.483639+00:00",
+      "head_blob_oid": "6b569605e09554f8b4ca81a85fedfc3571f94eb5",
+      "head_sha256": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "public/unified-dashboard-v2.html",
+      "sha256": "44ca3bb384237163220cdca0b92d6d4bd1082c571b260ded73c0e8be4e9c4f2f",
+      "bytes": 47625,
+      "line_count": 1221,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          1080,
+          1102
+        ],
+        [
+          1135,
+          1150
+        ]
+      ],
+      "individual_read_count": 2,
+      "first_read_at": "2026-12-01T03:18:56.691845+00:00",
+      "last_read_at": "2026-12-01T03:18:56.692521+00:00",
+      "head_blob_oid": "545cc9ee3c667807c2d762dad8042cdcea1b1d0e",
+      "head_sha256": "44ca3bb384237163220cdca0b92d6d4bd1082c571b260ded73c0e8be4e9c4f2f",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "public/unified-dashboard.html",
+      "sha256": "9e81c19183d0d0b01464768f1abb5c78f61ac7945920ed2a1eaacbdcfbc3fcd4",
+      "bytes": 126877,
+      "line_count": 3467,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          3350,
+          3395
+        ]
+      ],
+      "individual_read_count": 1,
+      "first_read_at": "2026-12-01T03:18:29.486531+00:00",
+      "last_read_at": "2026-12-01T03:18:29.486531+00:00",
+      "head_blob_oid": "5f8edacd599b9fc8938bd1c3f21b053b326924e7",
+      "head_sha256": "9e81c19183d0d0b01464768f1abb5c78f61ac7945920ed2a1eaacbdcfbc3fcd4",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "run-empire-v2.js",
+      "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+      "bytes": 190935,
+      "line_count": 4050,
+      "coverage": "partial",
+      "read_ranges_inclusive": [
+        [
+          1,
+          153
+        ],
+        [
+          610,
+          870
+        ],
+        [
+          1010,
+          1435
+        ],
+        [
+          1679,
+          2164
+        ],
+        [
+          2336,
+          2422
+        ],
+        [
+          2570,
+          2740
+        ],
+        [
+          2821,
+          2858
+        ],
+        [
+          3105,
+          3208
+        ],
+        [
+          3350,
+          3445
+        ],
+        [
+          3800,
+          4050
+        ]
+      ],
+      "individual_read_count": 19,
+      "first_read_at": "2026-12-01T02:52:20.119236+00:00",
+      "last_read_at": "2026-12-01T03:30:05.747241+00:00",
+      "head_blob_oid": "eaf9e58a8ab87e247db9dbe33221df830a3d0ab2",
+      "head_sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "scripts/backup-state.sh",
+      "sha256": "4ffdd8e29945df2c68a493a66fe84df7172cdb4571be9f0ee8be6e0db8b0fc40",
+      "bytes": 1180,
+      "line_count": 36,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          36
+        ]
+      ],
+      "individual_read_count": 1,
+      "first_read_at": "2026-12-01T03:19:24.550217+00:00",
+      "last_read_at": "2026-12-01T03:19:24.550217+00:00",
+      "head_blob_oid": "22093b96cdf025dd191d41b03b9215a9ba9fc6f3",
+      "head_sha256": "4ffdd8e29945df2c68a493a66fe84df7172cdb4571be9f0ee8be6e0db8b0fc40",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "scripts/cleanup-patterns.js",
+      "sha256": "5dc224af6a83f2273e5e6ed99a7211e3ffc386c4700b13bf472b039b84fb25f4",
+      "bytes": 1834,
+      "line_count": 61,
+      "coverage": "inventory-only",
+      "read_ranges_inclusive": [],
+      "notes": [
+        "Path and/or bounded search hits only; metadata hashing is not a content read. No whole-file correctness conclusion."
+      ]
+    },
+    {
+      "path": "scripts/session-handoff-rehearsal/executor-context.js",
+      "sha256": "e5668f0ba3a909e8edb20c24dd553269d09e563df38b746aa624a366700a8cf4",
+      "bytes": 6633,
+      "line_count": 164,
+      "coverage": "inventory-only",
+      "read_ranges_inclusive": [],
+      "notes": [
+        "Path and/or bounded search hits only; metadata hashing is not a content read. No whole-file correctness conclusion."
+      ]
+    },
+    {
+      "path": "scripts/session-handoff-rehearsal/run.js",
+      "sha256": "f85ce9a9d01960d2df753c21c003aba2c85ba1f743b38dba310dbd82b411c904",
+      "bytes": 3036,
+      "line_count": 43,
+      "coverage": "inventory-only",
+      "read_ranges_inclusive": [],
+      "notes": [
+        "Path and/or bounded search hits only; metadata hashing is not a content read. No whole-file correctness conclusion."
+      ]
+    },
+    {
+      "path": "scripts/session-handoff-rehearsal/worker.js",
+      "sha256": "8cad6b4ba3ef272af02d1550cde81fddc52ebea7d6db7f1f078591531f47cccd",
+      "bytes": 13279,
+      "line_count": 161,
+      "coverage": "inventory-only",
+      "read_ranges_inclusive": [],
+      "notes": [
+        "Path and/or bounded search hits only; metadata hashing is not a content read. No whole-file correctness conclusion."
+      ]
+    },
+    {
+      "path": "scripts/supervisor-daemon.js",
+      "sha256": "4da0a416174ab0aa9e4ef496215a4980db04cc5c82f91ab2a469e20e4cf4048c",
+      "bytes": 24816,
+      "line_count": 575,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          575
+        ]
+      ],
+      "individual_read_count": 2,
+      "first_read_at": "2026-12-01T02:52:20.198299+00:00",
+      "last_read_at": "2026-12-01T02:52:29.891259+00:00",
+      "head_blob_oid": "07e046e02168ad83291d46da3b289b75e3b516c9",
+      "head_sha256": "4da0a416174ab0aa9e4ef496215a4980db04cc5c82f91ab2a469e20e4cf4048c",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "scripts/test-isolated.py",
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "bytes": 6207,
+      "line_count": 114,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          114
+        ]
+      ],
+      "individual_read_count": 2,
+      "first_read_at": "2026-12-01T03:00:13.319649+00:00",
+      "last_read_at": "2026-12-01T03:08:19.683325+00:00",
+      "head_blob_oid": "a8cecbf24b5ab53620ffca2c3d5cc67c2974b5f6",
+      "head_sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "scripts/test-patterns.js",
+      "sha256": "8966e4ec8a8c156438109e2ec762d47b3ba2fda1f90e0bfbe96f33037b5e3d17",
+      "bytes": 1654,
+      "line_count": 70,
+      "coverage": "inventory-only",
+      "read_ranges_inclusive": [],
+      "notes": [
+        "Path and/or bounded search hits only; metadata hashing is not a content read. No whole-file correctness conclusion."
+      ]
+    },
+    {
+      "path": "server/dashboard-session-auth.js",
+      "sha256": "75db263f518c07ae28ec9f84331daa60f7f791b92dd9388e8493ce0709722b23",
+      "bytes": 3957,
+      "line_count": 135,
+      "coverage": "inventory-only",
+      "read_ranges_inclusive": [],
+      "notes": [
+        "Path and/or bounded search hits only; metadata hashing is not a content read. No whole-file correctness conclusion."
+      ]
+    },
+    {
+      "path": "start-ogzprime.sh",
+      "sha256": "d4af8a3e48dbd13a18b79f022ede0f7dbbb237d36339d3259675999d4cbded1c",
+      "bytes": 2033,
+      "line_count": 49,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          49
+        ]
+      ],
+      "individual_read_count": 1,
+      "first_read_at": "2026-12-01T03:12:05.422809+00:00",
+      "last_read_at": "2026-12-01T03:12:05.422809+00:00",
+      "head_blob_oid": "fc33c21bf8751e5f95f672540e4c23897b06a942",
+      "head_sha256": "d4af8a3e48dbd13a18b79f022ede0f7dbbb237d36339d3259675999d4cbded1c",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "test/helpers/require-isolation.cjs",
+      "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "bytes": 853,
+      "line_count": 17,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          17
+        ]
+      ],
+      "individual_read_count": 1,
+      "first_read_at": "2026-12-01T03:03:05.111858+00:00",
+      "last_read_at": "2026-12-01T03:03:05.111858+00:00",
+      "head_blob_oid": "ea1811be60656a348d346961bab8bc9b9c4ff5eb",
+      "head_sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "differs_from_head": false,
+      "notes": []
+    },
+    {
+      "path": "tools/harvest-pattern-pack.js",
+      "sha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+      "bytes": 11531,
+      "line_count": 333,
+      "coverage": "inventory-only",
+      "read_ranges_inclusive": [],
+      "notes": [
+        "Path and/or bounded search hits only; metadata hashing is not a content read. No whole-file correctness conclusion."
+      ]
+    },
+    {
+      "path": "tools/kill-switch.js",
+      "sha256": "f55850063f7e09e2a7ccadaa8d6922ca4b147c478bd79a41f411f7246fa73ff5",
+      "bytes": 2613,
+      "line_count": 77,
+      "coverage": "full",
+      "read_ranges_inclusive": [
+        [
+          1,
+          77
+        ]
+      ],
+      "individual_read_count": 1,
+      "first_read_at": "2026-12-01T03:01:41.609290+00:00",
+      "last_read_at": "2026-12-01T03:01:41.609290+00:00",
+      "head_blob_oid": "696e71e21b3fe2110b291b89813ef64dbae53697",
+      "head_sha256": "f55850063f7e09e2a7ccadaa8d6922ca4b147c478bd79a41f411f7246fa73ff5",
+      "differs_from_head": false,
+      "notes": []
+    }
+  ],
+  "alignment": {
+    "receipt": "ALIGNMENT.md",
+    "repository_reads": [
+      {
+        "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/ALIGNMENT-DISPATCH.md",
+        "version_note": "original",
+        "line_count": 54,
+        "sha256": "b83413f31bcccf4646b1b63645f54a41f3b1e0eb41402a5de6fce987303797fb",
+        "read_receipt": "1-54; reread 1-54 immediately after release"
+      },
+      {
+        "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/ALIGNMENT-DISPATCH.md",
+        "version_note": "clarified",
+        "line_count": 56,
+        "sha256": "7f196ce9fc2df217f5f066393ebcc653f6f9292a78edb06ec8d3f7a365f917da",
+        "read_receipt": "1-56 after release and before application investigation"
+      },
+      {
+        "path": "AGENTS.md",
+        "version_note": "",
+        "line_count": 233,
+        "sha256": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e",
+        "read_receipt": "1-233"
+      },
+      {
+        "path": "ogz-meta/AGENTS.md",
+        "version_note": "",
+        "line_count": 529,
+        "sha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+        "read_receipt": "1-270,271-529; outer truncation recovered 212-319"
+      },
+      {
+        "path": "ogz-meta/Alignment/README.md",
+        "version_note": "",
+        "line_count": 175,
+        "sha256": "191391b82c7c5711cef7a2e443c64fc4e54b13258b4a7c736af2f82126cb7d15",
+        "read_receipt": "1-175"
+      },
+      {
+        "path": "ogz-meta/Alignment/OGZ-MASTER-ALIGNMENT.md",
+        "version_note": "",
+        "line_count": 539,
+        "sha256": "61f703c455bab1c3561e1a07735c4f01e82e2b12147458b8edda78ccb04d9533",
+        "read_receipt": "initial 1-280 truncated; replaced with full 1-160,161-360,361-539"
+      },
+      {
+        "path": "ogz-meta/Alignment/TREY-DOCTRINE-FABLE-LANE.md",
+        "version_note": "",
+        "line_count": 81,
+        "sha256": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209",
+        "read_receipt": "1-81"
+      },
+      {
+        "path": "ogz-meta/Alignment/TREY-RULINGS.md",
+        "version_note": "",
+        "line_count": 49,
+        "sha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2",
+        "read_receipt": "1-49"
+      },
+      {
+        "path": "ogz-meta/Alignment/OGZ-MASTER-ALIGNMENT-2026-05-19.md",
+        "version_note": "",
+        "line_count": 405,
+        "sha256": "e060ebca40c7d6d3cddda57a7753a6c6d88604d399f81cb1914b76d01ad18b88",
+        "read_receipt": "1-405"
+      },
+      {
+        "path": "ogz-meta/Alignment/OGZ-DIGEST-2026-05-19-VERIFIED.md",
+        "version_note": "",
+        "line_count": 452,
+        "sha256": "1bd4b67b2de06bc38c53dcfacc76163101d19d4494edc25d9eb776738dab94b7",
+        "read_receipt": "1-452; truncation recovered 200-260"
+      },
+      {
+        "path": "claude.md",
+        "version_note": "",
+        "line_count": 39,
+        "sha256": "d66123861188bde6d4cbf2d85c8e9222b6b31506a6c94c1b0c8281e2ce1e642d",
+        "read_receipt": "1-39"
+      },
+      {
+        "path": "CLAUDE.md",
+        "version_note": "",
+        "line_count": 304,
+        "sha256": "f41f25ebd8b3d512a93c69cf20b072f3c3646ef52a8f6f42576d47a91df206ee",
+        "read_receipt": "1-304"
+      },
+      {
+        "path": "ogz-meta/04_guardrails-and-rules.md",
+        "version_note": "",
+        "line_count": 152,
+        "sha256": "719b924ab0ec4439b539e909415100ce5586378ce9e17a483c4160e9b19f736b",
+        "read_receipt": "1-152"
+      },
+      {
+        "path": "ogz-meta/05_landmines-and-gotchas.md",
+        "version_note": "",
+        "line_count": 521,
+        "sha256": "41c65a30837f43be26f2da52b21f16a13d5f11105054aac79de4b5fd8fdc2002",
+        "read_receipt": "1-260,261-521"
+      },
+      {
+        "path": "ogz-meta/claudito_context.md",
+        "version_note": "",
+        "line_count": 1300,
+        "sha256": "ba169d1924d3f99d1ee2e3d1d5f294478822c238ed8221d904e257785da83f63",
+        "read_receipt": "1-330,331-660,661-990,991-1300"
+      },
+      {
+        "path": "ogz-meta/GRAND-SCHEME.md",
+        "version_note": "",
+        "line_count": 157,
+        "sha256": "0f45f935861020c731d5a25b68b36086455c3e506507b2cae40d0686fc053cfe",
+        "read_receipt": "1-157; truncation recovered 48-96"
+      },
+      {
+        "path": "ogz-meta/MASTER-ROLLOUT.md",
+        "version_note": "",
+        "line_count": 511,
+        "sha256": "414c70114846d738e58e38faac2ed9e131f88621b9072c8910cd84beab07bcc4",
+        "read_receipt": "1-260,261-511"
+      },
+      {
+        "path": "ogz-meta/recent-changes.md",
+        "version_note": "",
+        "line_count": 357,
+        "sha256": "ff2c1136b67ffd5cbf65bdcbbc3a5a248794d5c5c2474134722e651b82e0d0e5",
+        "read_receipt": "1-180,181-357"
+      },
+      {
+        "path": "ogz-meta/ROUTING.md",
+        "version_note": "",
+        "line_count": 24,
+        "sha256": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647",
+        "read_receipt": "1-24"
+      },
+      {
+        "path": "ogz-meta/sessions/session-2026-08-20-session-recording-resumed.md",
+        "version_note": "",
+        "line_count": 165,
+        "sha256": "96ba6eec3859d2e915ac53c34a695c4d9d23e1011dde46a3355593140cf20fe9",
+        "read_receipt": "1-165"
+      },
+      {
+        "path": "ogz-meta/sessions/session-2026-08-03-06-posthog-p0-removal-directional-audit.md",
+        "version_note": "",
+        "line_count": 108,
+        "sha256": "b3f900acd534338f84133da444a0346ba5e4aeb4247f9c35b8cbaf5581e946a0",
+        "read_receipt": "1-108"
+      },
+      {
+        "path": "ogz-meta/sessions/session-2026-07-07-proof-honesty-and-marketing-lanes.md",
+        "version_note": "",
+        "line_count": 64,
+        "sha256": "de41107704e83fe9c73cb72fd67681ba93d55b8784d5631b7a2f0947dc1dabc6",
+        "read_receipt": "1-64"
+      },
+      {
+        "path": "trai_brain/mercury-bridge/README.md",
+        "version_note": "",
+        "line_count": 287,
+        "sha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a",
+        "read_receipt": "1-150,151-287"
+      },
+      {
+        "path": "mercury.config.json",
+        "version_note": "",
+        "line_count": 318,
+        "sha256": "220bf31139090e7b16012aaff6c40c617a8e39bd4a63c62941f62909344e964b",
+        "read_receipt": "1-318"
+      },
+      {
+        "path": "mercury.ignore",
+        "version_note": "",
+        "line_count": 53,
+        "sha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840",
+        "read_receipt": "1-53"
+      },
+      {
+        "path": "ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md",
+        "version_note": "",
+        "line_count": 266,
+        "sha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+        "read_receipt": "1-140,141-266"
+      },
+      {
+        "path": "ogz-meta/ledger/ogzprime-architecture.mermaid",
+        "version_note": "",
+        "line_count": 175,
+        "sha256": "14f2eba5e629a9b3087953ca11bc4d6b2054787dbd0c11ebd4113c90425e4bcf",
+        "read_receipt": "1-175"
+      },
+      {
+        "path": "ogz-meta/ledger/ogzprime-broker-chain.mermaid",
+        "version_note": "",
+        "line_count": 87,
+        "sha256": "f938c8f583e66dc2f4544e4831d937545b022e464d785d3af5a5fdb8b64a0c05",
+        "read_receipt": "1-87"
+      },
+      {
+        "path": "ogz-meta/ledger/ogzprime-data-structures.mermaid",
+        "version_note": "",
+        "line_count": 89,
+        "sha256": "02d34580b8d52a50bd2070f0d9b66161fbd69853d771b6eb897923d6d962e838",
+        "read_receipt": "1-89"
+      },
+      {
+        "path": "ogz-meta/BACKTEST-OPS.md",
+        "version_note": "",
+        "line_count": 434,
+        "sha256": "0368cc89e522c01bea0d8d9bc616ca9426899bc481ccd4cd1529861b0bfc9d4a",
+        "read_receipt": "1-220,221-434"
+      }
+    ],
+    "archive_path": "ogz-meta/claudememories.zip",
+    "archive_sha256": "903dc7bd2172932b9ab158a2b19ea714a3ed3d2b27dabeec2b8041973ba7be6f",
+    "archive_members": [
+      {
+        "path": "claudememories/architecture-asset-bank-isolation.md",
+        "version_note": "",
+        "line_count": 32,
+        "sha256": "baedc28d9a956213c5e6beb96b21586453b4510b37f4dc0580e874dff04fbe15",
+        "read_receipt": "FULL 1-32"
+      },
+      {
+        "path": "claudememories/architecture-invariants.md",
+        "version_note": "",
+        "line_count": 43,
+        "sha256": "a01c66b80729bc97d25a200ead1a04a95df67a04d143517d80a8185fa9b3dad6",
+        "read_receipt": "FULL 1-43"
+      },
+      {
+        "path": "claudememories/architecture-notes.md",
+        "version_note": "",
+        "line_count": 48,
+        "sha256": "55e8420cc800a572dd455e072414d79629980e83677306192fdc3257d186d913",
+        "read_receipt": "FULL 1-48"
+      },
+      {
+        "path": "claudememories/branch-strategy.md",
+        "version_note": "",
+        "line_count": 11,
+        "sha256": "d2d5479fbec7f6ce818dac922f6ad72db30ce6fe55e336b459679a5afe1c0d60",
+        "read_receipt": "POSTPONED; metadata only; content ranges none"
+      },
+      {
+        "path": "claudememories/dashboard-known-issues.md",
+        "version_note": "",
+        "line_count": 19,
+        "sha256": "4c530d7da64b633c1998d6cd994e112da998fa9b6d51a179d7f46e73e210173f",
+        "read_receipt": "POSTPONED; metadata only; content ranges none"
+      },
+      {
+        "path": "claudememories/feedback-bandaid-vs-fix.md",
+        "version_note": "",
+        "line_count": 35,
+        "sha256": "1b8b52161183b9e08d6530d427575cd75bddd89289cd80d2696c31d6cb2b011e",
+        "read_receipt": "FULL 1-35"
+      },
+      {
+        "path": "claudememories/feedback-build-tool-not-workaround.md",
+        "version_note": "",
+        "line_count": 30,
+        "sha256": "7d165673493856e4c1b89e9c50c4e6fddde4ecf89204d6311fbfbd6bc5498bed",
+        "read_receipt": "FULL 1-30"
+      },
+      {
+        "path": "claudememories/feedback-commit-hygiene.md",
+        "version_note": "",
+        "line_count": 13,
+        "sha256": "8694a138f55748fc3442b7d2736b6b4a7b300413eaebd0a3472fc64f246694f9",
+        "read_receipt": "FULL 1-13"
+      },
+      {
+        "path": "claudememories/feedback-default-to-hard-path.md",
+        "version_note": "",
+        "line_count": 28,
+        "sha256": "27066e0524072f2a0da64991fa3442d0205f06831dd1a00e51469f60fd01308b",
+        "read_receipt": "FULL 1-28; initial combined output truncated, entire member 1-28 reread"
+      },
+      {
+        "path": "claudememories/feedback-git-status-before-commit.md",
+        "version_note": "",
+        "line_count": 20,
+        "sha256": "80d2a5c1c50b490bc8966d849966bddd08ec87c68d4ae0a88fe6dbb91785cc67",
+        "read_receipt": "FULL 1-20; initial combined output truncated, entire member 1-20 reread"
+      },
+      {
+        "path": "claudememories/feedback-just-do-it-right.md",
+        "version_note": "",
+        "line_count": 16,
+        "sha256": "bec0a2486d0326b7245facc46ca981459136a6d8f76a3d62e09f564ba84285f2",
+        "read_receipt": "FULL 1-16; initial combined output truncated, entire member 1-16 reread"
+      },
+      {
+        "path": "claudememories/feedback-listen-first.md",
+        "version_note": "",
+        "line_count": 17,
+        "sha256": "be43e4480037fb347d2c049db9c02e1d8b72d0fe4218d741dda4b15636887f0d",
+        "read_receipt": "FULL 1-17"
+      },
+      {
+        "path": "claudememories/feedback-mercury-attack-not-verify.md",
+        "version_note": "",
+        "line_count": 46,
+        "sha256": "564d2b77eaf3fc81d7bb1a76618d0599f1e41e05d1fea2c92e365d71a68a78e1",
+        "read_receipt": "FULL 1-46"
+      },
+      {
+        "path": "claudememories/feedback-mercury-before-delete.md",
+        "version_note": "",
+        "line_count": 21,
+        "sha256": "120d994928b335358793f21cf57b813e2b62e0b3ee8d6f334f7a9bf83b86dd86",
+        "read_receipt": "FULL 1-21"
+      },
+      {
+        "path": "claudememories/feedback-mercury-dispatch-law.md",
+        "version_note": "",
+        "line_count": 40,
+        "sha256": "75ef036a9f3912fb3b6bdecb87682c92aae646da81b1cba297027f37b51cc798",
+        "read_receipt": "FULL 1-40"
+      },
+      {
+        "path": "claudememories/feedback-mercury-exact-line-ranges.md",
+        "version_note": "",
+        "line_count": 20,
+        "sha256": "7d20d3519ad41cee14861545bedef4e193251d1a422b0444d865e2e26024bcaf",
+        "read_receipt": "FULL 1-20"
+      },
+      {
+        "path": "claudememories/feedback-mercury-max-tokens.md",
+        "version_note": "",
+        "line_count": 15,
+        "sha256": "452925be80507c45192fb6ce2659ac04f5ffb86fbc39317855b17a45c54338a2",
+        "read_receipt": "FULL 1-15"
+      },
+      {
+        "path": "claudememories/feedback-mercury-one-at-a-time.md",
+        "version_note": "",
+        "line_count": 24,
+        "sha256": "5efe5a94be31e0904a52096b7549ab381d3ddd10fd61a9c7364c3566f26132e3",
+        "read_receipt": "FULL 1-24"
+      },
+      {
+        "path": "claudememories/feedback-mercury-scope-hot-path.md",
+        "version_note": "",
+        "line_count": 17,
+        "sha256": "d7e4569a4c96fc61b270cbecf71bc1a03cc9460a8ca2b70dde70a2e0868794c9",
+        "read_receipt": "FULL 1-17"
+      },
+      {
+        "path": "claudememories/feedback-no-backtest-timeout.md",
+        "version_note": "",
+        "line_count": 24,
+        "sha256": "88cc377248cfea2e783868292bc3f6c72ca5d38066a6c57c17a193cda095ba5f",
+        "read_receipt": "FULL 1-24"
+      },
+      {
+        "path": "claudememories/feedback-no-deferred.md",
+        "version_note": "",
+        "line_count": 19,
+        "sha256": "8a3610a682e0b6acf502eab6fd416698280aee01e41ff7e59ce822b8b3580928",
+        "read_receipt": "FULL 1-19"
+      },
+      {
+        "path": "claudememories/feedback-no-emojis.md",
+        "version_note": "",
+        "line_count": 19,
+        "sha256": "e23ee7523e824df7a2c90b783184b617ab2a225990698f9b1dfd899591edc742",
+        "read_receipt": "FULL 1-19"
+      },
+      {
+        "path": "claudememories/feedback-no-exits.md",
+        "version_note": "",
+        "line_count": 17,
+        "sha256": "6f8eab3bc3991f99230b3aad30d3c3ae11503f9f266ed3a4240782a470c56f5c",
+        "read_receipt": "FULL 1-17"
+      },
+      {
+        "path": "claudememories/feedback-no-fake-data.md",
+        "version_note": "",
+        "line_count": 11,
+        "sha256": "9708712c2e723f7e0674da23c44b79bb778b0fa9e8f324be2371cf410deac0dc",
+        "read_receipt": "FULL 1-11"
+      },
+      {
+        "path": "claudememories/feedback-no-false-positive-cope.md",
+        "version_note": "",
+        "line_count": 41,
+        "sha256": "e783405f6693b4fae9e68643bd1722238ff633dbdf7221f5ad256cb779f9aad0",
+        "read_receipt": "FULL 1-41"
+      },
+      {
+        "path": "claudememories/feedback-no-sed-scrub.md",
+        "version_note": "",
+        "line_count": 16,
+        "sha256": "0cadd34a639fa4d0e3f8941d67eb50579face851ac6b0f93690c4764277f8db0",
+        "read_receipt": "FULL 1-16"
+      },
+      {
+        "path": "claudememories/feedback-no-stamina-questions.md",
+        "version_note": "",
+        "line_count": 16,
+        "sha256": "866a4de1541c5f575498776ea3aa05c73f5876fa87e2fde724cf51fabedd4eb8",
+        "read_receipt": "FULL 1-16"
+      },
+      {
+        "path": "claudememories/feedback-no-tmp-for-cognition.md",
+        "version_note": "",
+        "line_count": 26,
+        "sha256": "67f0f6ce95374d573be0db3ed063a2eeea63379cdf87686dade22126c4a90324",
+        "read_receipt": "FULL 1-26"
+      },
+      {
+        "path": "claudememories/feedback-no-trading-jargon.md",
+        "version_note": "",
+        "line_count": 24,
+        "sha256": "14b375eeecea3fb02a1acd47b250b6d9f432250db6afa281af82d8ade6f437dd",
+        "read_receipt": "FULL 1-24"
+      },
+      {
+        "path": "claudememories/feedback-prophylactic-bugclass-grep.md",
+        "version_note": "",
+        "line_count": 22,
+        "sha256": "005b5653f9ffa525614e2304e8e1f85579231763f0bf0e2aff127e9e642c2b48",
+        "read_receipt": "FULL 1-22"
+      },
+      {
+        "path": "claudememories/feedback-read-and-internalize.md",
+        "version_note": "",
+        "line_count": 15,
+        "sha256": "30386af3c998246516f93fcf69f8b1f3bf6ecc10c699a5283e6a58230577e14f",
+        "read_receipt": "FULL 1-15"
+      },
+      {
+        "path": "claudememories/feedback-reverify-before-alarms.md",
+        "version_note": "",
+        "line_count": 16,
+        "sha256": "b157538c2dd274acba8b36a57d206be3dfff92479db137008ca92f1976d421b1",
+        "read_receipt": "FULL 1-16"
+      },
+      {
+        "path": "claudememories/feedback-revert-first-default.md",
+        "version_note": "",
+        "line_count": 13,
+        "sha256": "40798fdd8e8ba80477051f1848b5962cc6fd4254713d6d591096d99b6f39acbd",
+        "read_receipt": "FULL 1-13"
+      },
+      {
+        "path": "claudememories/feedback-role-division.md",
+        "version_note": "",
+        "line_count": 15,
+        "sha256": "0474400aea9d0e3e5b141ecc2494348dfb9d470a86c6dbafc75b4c0080c8b032",
+        "read_receipt": "FULL 1-15"
+      },
+      {
+        "path": "claudememories/feedback-rule-letter-vs-rule-spirit.md",
+        "version_note": "",
+        "line_count": 53,
+        "sha256": "d614dea92f1be527329ded6ca60bc730a33b3ced6bb44c7c10f9f9775b9621ba",
+        "read_receipt": "FULL 1-53"
+      },
+      {
+        "path": "claudememories/feedback-session-doc-pattern.md",
+        "version_note": "",
+        "line_count": 17,
+        "sha256": "aebff22e7e609cd7288040610357ac00ff82dcf3d9372cc8daa7197b390963db",
+        "read_receipt": "FULL 1-17"
+      },
+      {
+        "path": "claudememories/feedback-ship-when-told.md",
+        "version_note": "",
+        "line_count": 27,
+        "sha256": "09d2d9b66a800fdc745b5b0106cd572aab2b45f346516b7bad3d5585fa2671a2",
+        "read_receipt": "FULL 1-27"
+      },
+      {
+        "path": "claudememories/feedback-stop-creating-options.md",
+        "version_note": "",
+        "line_count": 16,
+        "sha256": "c68261331fd918d50a4c41594c8ef6a84d5a0ae9097e4aa50c9a4b6ad5eefe7b",
+        "read_receipt": "FULL 1-16"
+      },
+      {
+        "path": "claudememories/feedback-suggest-not-do-proactive.md",
+        "version_note": "",
+        "line_count": 24,
+        "sha256": "812930580c153b98a3656857c5cd87355bf259ebdc3f0d164a8122c82fc662cd",
+        "read_receipt": "FULL 1-24"
+      },
+      {
+        "path": "claudememories/feedback-teammates-not-targets.md",
+        "version_note": "",
+        "line_count": 17,
+        "sha256": "6815076672c723e164e82d9e24303288513725e5e887b2026c4cb53611a735c4",
+        "read_receipt": "FULL 1-17"
+      },
+      {
+        "path": "claudememories/feedback-trade-path-p0-law.md",
+        "version_note": "",
+        "line_count": 28,
+        "sha256": "c0970c784724a69c5cf864fc0d170ea57ef7064fec4ff5af7782b4369b4d65b9",
+        "read_receipt": "FULL 1-28"
+      },
+      {
+        "path": "claudememories/feedback-transparent-audit-categorization.md",
+        "version_note": "",
+        "line_count": 22,
+        "sha256": "f1a8635688e5a2ae051a04e95e23f22ff08e0a8b32fbf878b1176945a77ce397",
+        "read_receipt": "FULL 1-22"
+      },
+      {
+        "path": "claudememories/feedback-trey-gut-is-stop-signal.md",
+        "version_note": "",
+        "line_count": 21,
+        "sha256": "a093bde30b78974992f36c769df2afe780452bddba83c255b4d9b45cb27e454d",
+        "read_receipt": "FULL 1-21"
+      },
+      {
+        "path": "claudememories/feedback-verify-before-citing.md",
+        "version_note": "",
+        "line_count": 16,
+        "sha256": "60d2a90c56919c7d85d8c19b6266109eba9b9c958d32cdf424503a4c041e32a5",
+        "read_receipt": "FULL 1-16"
+      },
+      {
+        "path": "claudememories/feedback-verify-before-claiming.md",
+        "version_note": "",
+        "line_count": 18,
+        "sha256": "0d64676d2cc2558661125f7e6f5d31bdcbda1170a00068f4b6b37d56ef2c4eef",
+        "read_receipt": "FULL 1-18"
+      },
+      {
+        "path": "claudememories/feedback-verify-questions-are-correct.md",
+        "version_note": "",
+        "line_count": 17,
+        "sha256": "8c7f954afb9cdf2db4caa4dad3a08711b4b9fad92a33cf950fcc04e313fff04e",
+        "read_receipt": "FULL 1-17"
+      },
+      {
+        "path": "claudememories/feedback-working-vs-correct.md",
+        "version_note": "",
+        "line_count": 26,
+        "sha256": "bd7bd23aa87620ec43d07a62963f44371f3b6eab200767a63eb029226329d877",
+        "read_receipt": "FULL 1-26"
+      },
+      {
+        "path": "claudememories/grand-scheme-vision.md",
+        "version_note": "",
+        "line_count": 18,
+        "sha256": "fa9fc0137919cbf8e793d0f88e76a66b4842e245b79492924a96bf73d7a55a09",
+        "read_receipt": "FULL 1-18"
+      },
+      {
+        "path": "claudememories/MEMORY.md",
+        "version_note": "",
+        "line_count": 85,
+        "sha256": "96e643d45dc8d6d884bb12611c1c3805d5a0c88223d2ab750e0327e008b291e7",
+        "read_receipt": "FULL 1-85"
+      },
+      {
+        "path": "claudememories/mercury-dispatch-playbook.md",
+        "version_note": "",
+        "line_count": 17,
+        "sha256": "ab2a22337cefe96dcc7b112d2140b8a3b46a0a55b1cec505bf34f6975ac78ca4",
+        "read_receipt": "FULL 1-17"
+      },
+      {
+        "path": "claudememories/mercury-multi-pass-adversarial-dynamics.md",
+        "version_note": "",
+        "line_count": 41,
+        "sha256": "5483e3b948598576b6ccc332dc0b773084825874bc672d457b50f3e2b8cb543e",
+        "read_receipt": "FULL 1-41"
+      },
+      {
+        "path": "claudememories/ollama-cloud.md",
+        "version_note": "",
+        "line_count": 29,
+        "sha256": "7effdb057ebd92104a66e1fa05e40b1882bbe3f0568f02504efdf3dced0d8dec",
+        "read_receipt": "FULL 1-29"
+      },
+      {
+        "path": "claudememories/project-single-symbol-guardrails.md",
+        "version_note": "",
+        "line_count": 15,
+        "sha256": "44cc95cafa752519ed03ea40cf0e41b93f56ec9534c387b0bc6b9b36ca3e8300",
+        "read_receipt": "FULL 1-15"
+      },
+      {
+        "path": "claudememories/reference-sourcegraph-vps-local.md",
+        "version_note": "",
+        "line_count": 23,
+        "sha256": "a05752390b37a3634a80f4977067d7b81239e9d29b1f5bf21be0af3d23f3f881",
+        "read_receipt": "FULL 1-23"
+      },
+      {
+        "path": "claudememories/regime-filter-spec.md",
+        "version_note": "",
+        "line_count": 30,
+        "sha256": "8108141b6ae97df1bebb9ccf6e1fec7b250090ea86110491dc682a5d1f328061",
+        "read_receipt": "POSTPONED; metadata only; content ranges none"
+      },
+      {
+        "path": "claudememories/trading-journey.md",
+        "version_note": "",
+        "line_count": 46,
+        "sha256": "df6e73772bb0412d6434e35fab70af0e80a1547b6993b444ee57ec8b592035b2",
+        "read_receipt": "POSTPONED; metadata only; content ranges none"
+      },
+      {
+        "path": "claudememories/workflow-trey-delivery-channel.md",
+        "version_note": "",
+        "line_count": 30,
+        "sha256": "8057a53b1255a35e841a46821e1712a7a9bb41737284aef22a52ea94a0429589",
+        "read_receipt": "FULL 1-30"
+      }
+    ],
+    "method_correction": "METHODOLOGY-EXPOSURE.md",
+    "note": "Alignment identities transcribed from the complete accepted receipt; historical documents were not reopened for this freeze."
+  },
+  "diagnostic_runs": [
+    {
+      "receipt": "receipts/ownership-recovery-v1/invocation.json",
+      "argv": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation/fixtures/ownership-recovery-v1.cjs",
+        "--",
+        "node",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation/fixtures/ownership-recovery-v1.cjs"
+      ],
+      "cwd": "/opt/ogzprime/OGZPMLV2",
+      "fixture_sha256": "b9eb9bd99dc642c4dd4b2a2efeb2d6f2f94cc74bca091a6b0e2c46cce3b5feb4",
+      "started_at": "2026-12-01T03:11:02.981896+00:00",
+      "timeout": null,
+      "exit_status": 1,
+      "finished_at": "2026-12-01T03:11:03.878369+00:00",
+      "outputs": {
+        "stdout.txt": {
+          "bytes": 16147,
+          "sha256": "a48a96827aef008a52385ef84e6d2a2fde7315b16443addd12763f4e10082a19"
+        },
+        "stderr.txt": {
+          "bytes": 2689,
+          "sha256": "a0bfa91ca0f0affb8a5b2c66b048bf8d39c1865650d27b95fac05a64d2b1c0bf"
+        }
+      }
+    },
+    {
+      "receipt": "receipts/ownership-recovery-v2/invocation.json",
+      "argv": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation/fixtures/ownership-recovery-v2.cjs",
+        "--",
+        "node",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/reconciliation/fixtures/ownership-recovery-v2.cjs"
+      ],
+      "cwd": "/opt/ogzprime/OGZPMLV2",
+      "fixture_sha256": "aebbcdab204761616b7e55a9349adc718f7eebe379f91862ce031d05fdaf91dd",
+      "started_at": "2026-12-01T03:11:34.938790+00:00",
+      "timeout": null,
+      "exit_status": 0,
+      "finished_at": "2026-12-01T03:11:35.765067+00:00",
+      "outputs": {
+        "stdout.txt": {
+          "bytes": 18421,
+          "sha256": "e5ea99fd8019b66c95c7001b31686024b764ad085332b98b8b7679f6a93e9fe1"
+        },
+        "stderr.txt": {
+          "bytes": 1132,
+          "sha256": "b1c21efedafb41d95678cebf49f9ea77ab4531816f24749433795b646a7e3b3f"
+        }
+      }
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "ALIGNMENT.md",
+      "bytes": 29178,
+      "sha256": "a5d907ef89f6c7dfc9368e8f56a34d85380a7f6a96a08488d397a7ad6d7119ee"
+    },
+    {
+      "path": "GIT-IDENTITY.json",
+      "bytes": 7442,
+      "sha256": "11f9ce09298dde73820490e78b258aa93275f1dd4fd740eac9281af749eb199e"
+    },
+    {
+      "path": "INHERITED-SOURCE-DIFFERENCES.patch",
+      "bytes": 40684,
+      "sha256": "92495dea9ad0bc9c0479db3b9d9f3da682777f5f637465a8b6f365802b6580a1"
+    },
+    {
+      "path": "METHODOLOGY-EXPOSURE.md",
+      "bytes": 4837,
+      "sha256": "5445128091be56c62b6e2d3463387ad822741bb41edd584e023f20aa633edb44"
+    },
+    {
+      "path": "READS.jsonl",
+      "bytes": 50710,
+      "sha256": "a1d62266cc23014d3b3058d6349607b48518851598773700d79116e644b43fac"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 65816,
+      "sha256": "dd2d9eee09874aece06b053cfa7489e88855c61947e30e53a4fa75e6cfb86622"
+    },
+    {
+      "path": "build_manifest.py",
+      "bytes": 9727,
+      "sha256": "cf690c3fd30dc152700b206fa458c2377b018efb2cb723b308fb9cbc998c2ff7"
+    },
+    {
+      "path": "fixtures/ownership-recovery-v1.cjs",
+      "bytes": 18744,
+      "sha256": "b9eb9bd99dc642c4dd4b2a2efeb2d6f2f94cc74bca091a6b0e2c46cce3b5feb4"
+    },
+    {
+      "path": "fixtures/ownership-recovery-v2.cjs",
+      "bytes": 18820,
+      "sha256": "aebbcdab204761616b7e55a9349adc718f7eebe379f91862ce031d05fdaf91dd"
+    },
+    {
+      "path": "read_source.py",
+      "bytes": 1224,
+      "sha256": "6d8b605fbeeaff7c55dc341e47b8d426ac9d612bfaa558fee1e92ce0f676f561"
+    },
+    {
+      "path": "receipts/ownership-recovery-v1/invocation.json",
+      "bytes": 888,
+      "sha256": "6f8ce10ed4859e32016aff6c7f81b102a3a03b002d8a524f0e346283654dbe80"
+    },
+    {
+      "path": "receipts/ownership-recovery-v1/stderr.txt",
+      "bytes": 2689,
+      "sha256": "a0bfa91ca0f0affb8a5b2c66b048bf8d39c1865650d27b95fac05a64d2b1c0bf"
+    },
+    {
+      "path": "receipts/ownership-recovery-v1/stdout.txt",
+      "bytes": 16147,
+      "sha256": "a48a96827aef008a52385ef84e6d2a2fde7315b16443addd12763f4e10082a19"
+    },
+    {
+      "path": "receipts/ownership-recovery-v2/invocation.json",
+      "bytes": 888,
+      "sha256": "d651ddca7bc040bdd75c1b68905920c05482d936c9395d1a20e46b512d464fb2"
+    },
+    {
+      "path": "receipts/ownership-recovery-v2/stderr.txt",
+      "bytes": 1132,
+      "sha256": "b1c21efedafb41d95678cebf49f9ea77ab4531816f24749433795b646a7e3b3f"
+    },
+    {
+      "path": "receipts/ownership-recovery-v2/stdout.txt",
+      "bytes": 18421,
+      "sha256": "e5ea99fd8019b66c95c7001b31686024b764ad085332b98b8b7679f6a93e9fe1"
+    },
+    {
+      "path": "run_probe.py",
+      "bytes": 1629,
+      "sha256": "1ed2c4b6e55be2b9450ec1b5b63dc31c19a97ed5bd2cb061390bba8db1c6c93a"
+    }
+  ],
+  "limitations": [
+    "Full/partial source coverage is explicit; inventory-only hashing/search is not a read.",
+    "READS.jsonl records requested ranges. Known tool truncations were recovered during the pass; complete alignment truncations are recorded in ALIGNMENT.md.",
+    "Synthetic component fixtures; no actual StateManager/full bot/PM2/broker/browser rehearsal.",
+    "Prior technical narratives in mandatory alignment were read before research; exposure and correction preserved.",
+    "No peer/prior finding comparison before freeze.",
+    "No application/config/state edit, real state/bank/credentials read, provider/PM2 call, dependency install, paid review, RAG operation or Git mutation.",
+    "MANIFEST.json and FREEZE.json excluded from artifact list to avoid self-reference; FREEZE binds report and manifest."
+  ]
+}

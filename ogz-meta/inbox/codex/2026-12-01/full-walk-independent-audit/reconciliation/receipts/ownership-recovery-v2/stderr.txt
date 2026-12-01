@@ -1,0 +1,9 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[SessionRouter] Initial activation FAILED: SessionRouter broker REST reconciliation blocked activation: target alpaca open orders=1
+[SessionRouter] SESSION_FAILED_SAFE: startup -> stocks: SessionRouter broker REST reconciliation blocked activation: target alpaca open orders=1
+[SessionRouter] Failed-safe pause was not confirmed by StateManager pauseTrading
+[TTP_MARKET_TIME] BROKER FLATNESS QUARANTINED date=2026-12-01 closed=0 orphanClosed=0 brokerFlatVerified=false entryBlocking=true manualReconciliationRequired=true affectedSymbols=TSLA
+[Kraken] Order evidence unavailable: open_order_response_incomplete
+[BROKER-EXECUTION] BTC-USD 563cc706-6d06-491c-86f4-2f5b1af27925: synthetic_unknown_order; original order remains reserved for reconciliation
+[BROKER-EXECUTION] BTC-USD 563cc706-6d06-491c-86f4-2f5b1af27925: synthetic_unknown_order; original order remains reserved for reconciliation
+[BROKER-EXECUTION] BTC-USD 563cc706-6d06-491c-86f4-2f5b1af27925: broker_order_scope_mismatch; original order remains reserved for reconciliation
