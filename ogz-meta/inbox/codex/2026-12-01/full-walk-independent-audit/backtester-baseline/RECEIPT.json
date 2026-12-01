@@ -1,0 +1,168 @@
+{
+  "status": "complete",
+  "runner_exit_code": 0,
+  "coverage": {
+    "dataFile": "/tmp/matrix-cell-cny9aisl/tsla-15m.json",
+    "symbol": "TSLA",
+    "timeframe": "15m",
+    "expectedCandles": 320,
+    "candlesProcessed": 320,
+    "startTimestamp": 1793629800000,
+    "endTimestamp": 1795018500000,
+    "startIso": "2026-11-02T14:30:00.000Z",
+    "endIso": "2026-11-18T16:15:00.000Z",
+    "complete": true
+  },
+  "recorded_trade_rows": 96,
+  "distinct_trade_ids": 96,
+  "strategies": {
+    "EMASMACrossover": 96
+  },
+  "identities": [
+    [
+      "TSLA",
+      "alpaca",
+      "backtest",
+      "stocks",
+      "backtest",
+      "15m"
+    ]
+  ],
+  "trade_row_sums": {
+    "rawPnlDollars": -47.961044151651556,
+    "feesDollars": 144.0,
+    "netPnlDollars": -191.96104415165155
+  },
+  "row_vs_summary_net_difference": 0.0,
+  "row_vs_summary_fee_difference": 0.0,
+  "final_balance_arithmetic_difference": 0.0,
+  "timestamps_outside_input_window": [],
+  "window_end_positions": [],
+  "consumer_evidence": {
+    "status": "partially_verified",
+    "observedTrades": 96,
+    "mismatches": [],
+    "strategies": {
+      "EMASMACrossover": {
+        "confidenceFloors": [
+          0.4
+        ],
+        "atrMinimums": [
+          0.1
+        ],
+        "stopDistances": [
+          -0.5
+        ]
+      }
+    }
+  },
+  "stop_check_statuses": {
+    "compatible_trigger_unverified": 96
+  },
+  "configuration_warnings": [
+    "tier fee threshold cannot be statically validated for FEE_MODEL=per_share_minimum; runtime fee checks require order quantity/notional"
+  ],
+  "strategySelection": {
+    "requested": [
+      "EMASMACrossover"
+    ],
+    "active": [
+      "EMASMACrossover"
+    ],
+    "inactive": []
+  },
+  "limitations": [
+    "Synthetic input: not market performance or profitability.",
+    "One selected strategy, one symbol and one timeframe; not whole-bot feature or MTF parity.",
+    "No persisted account snapshot or file-write inventory exported from this fixture; report arithmetic is not proof of state/bank ownership.",
+    "Stop-policy values agree, but widening trigger remains unverified in producer receipt.",
+    "No terminal open position in this run, so terminal close accounting was not exercised."
+  ],
+  "scope": "Actual isolated synthetic run of the current working-tree bot, not full parity or market-performance acceptance.",
+  "recorded_at_utc": "2026-12-01T08:11:44.476603+00:00",
+  "execution": {
+    "started_at_utc": "2026-12-01T07:52:46.836412+00:00",
+    "finished_at_utc": "2026-12-01T07:52:54.625608+00:00",
+    "command": [
+      "python3",
+      "scripts/test-isolated.py",
+      "--",
+      "python3",
+      "test/fixtures/backtest-matrix-observation.py",
+      "--integration"
+    ],
+    "exit_code": 0,
+    "stdout": {
+      "path": "native-replay.stdout.log",
+      "bytes": 903950,
+      "sha256": "b4fe9b0f4b972cfa9ffada0376f44ab72328b4b778cb24d952d7e626f9c082e2"
+    },
+    "stderr": {
+      "path": "native-replay.stderr.log",
+      "bytes": 94,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    },
+    "input": "Existing fixture: 320 explicitly synthetic 15-minute TSLA bars; no performance claim.",
+    "pre_execution_error": "The first host-side capture command had an unmatched parenthesis and did not execute. Corrected before this run."
+  },
+  "summary": {
+    "totalTrades": 96,
+    "startingBalance": 10000,
+    "finalBalance": 9808.038955848348,
+    "netPnlDollars": -191.96104415165155,
+    "totalFeesPaid": 144,
+    "candlesProcessed": 320,
+    "errors": 0,
+    "executionErrors": 0,
+    "windowEndErrors": 0,
+    "executionComplete": true
+  },
+  "executionFailures": [],
+  "windowEndFailures": [],
+  "diagnostic_message_counts": {
+    "[TRAI] LLM initialization failed: getaddrinfo EAI_AGAIN api.inceptionlabs.ai": 2,
+    "Failed to start LLM client: getaddrinfo EAI_AGAIN api.inceptionlabs.ai": 1,
+    "TRAI initialization failed: Error: getaddrinfo EAI_AGAIN api.inceptionlabs.ai": 1,
+    "[TRAI] Initialization failed: getaddrinfo EAI_AGAIN api.inceptionlabs.ai": 1,
+    "[WARNING] TRAI initialization failed: getaddrinfo EAI_AGAIN api.inceptionlabs.ai": 1,
+    "[PatternRecognition] PATTERN_FEATURES_UNAVAILABLE: indicator_feature_unavailable": 5,
+    "[FeatureExtractor] FEATURE_VECTOR_UNAVAILABLE: feature_input_unavailable": 1,
+    "[TRAI] Error: getaddrinfo EAI_AGAIN api.inceptionlabs.ai": 306,
+    "[WARNING] [PerformanceAnalyzer] Low quality trade detected (56.0/100)": 88,
+    "[WARNING] [PerformanceAnalyzer] Low quality trade detected (54.0/100)": 6,
+    "[WARNING] [PerformanceAnalyzer] Low quality trade detected (48.0/100)": 2,
+    "BACKTEST PROCESSING COMPLETE: 320/320 candles, 0 candle errors, 0 state mutation failures, 0 window-close failures": 1
+  },
+  "diagnostic_limits": [
+    "Counts cover the error/warning/complete lines selected in native-replay-summary.json, not a universal log audit.",
+    "TRAI DNS errors occurred inside a deliberately network-isolated run; they do not prove a live provider outage.",
+    "Feature-unavailable producers were not diagnosed by this baseline.",
+    "Low-quality messages concern synthetic fixture trades; no investment-performance inference."
+  ],
+  "local_raw_artifacts": {
+    "native-replay.report.json": {
+      "bytes": 1234959,
+      "sha256": "712d67dcb2ad994aef0b809ce342e8b704d0d06c6ad1a440bb7ae75d4affe027",
+      "publication": "retained locally; not included in this scoped delivery"
+    },
+    "native-replay-summary.json": {
+      "bytes": 48940,
+      "sha256": "73193bda60a39b6b2b27aa25c5aeb35f41c8b6910aec79b0f30e8b0c6309c460",
+      "publication": "retained locally; not included in this scoped delivery"
+    },
+    "native-replay.log.log": {
+      "bytes": 37700,
+      "sha256": "60c29069b17ad28565ca52760f9347d08c973c0df8f07772d258477dfb7e447b",
+      "publication": "retained locally; not included in this scoped delivery"
+    }
+  },
+  "published_trade_projection": {
+    "path": "synthetic-trade-rows.csv",
+    "sha256": "ef8da6b8157d341eeae55f6048a82a6105666c75d70359a15529177a32390fcf",
+    "purpose": "Exact selected synthetic report fields; supports row-to-summary arithmetic, not persisted-state truth."
+  },
+  "source_manifest": {
+    "path": "BASELINE.json",
+    "sha256": "337667e552eca02e8a9c5e83a8a3224c06d17c5c48e5edb9c8562a835217f5bc"
+  }
+}

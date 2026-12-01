@@ -1,0 +1,179 @@
+{
+  "recorded_at_utc": "2026-12-01T07:52:46.811662+00:00",
+  "head": "d82db7e8903313f67f20aa18a65bc209fc609979",
+  "branch": "codex/archive-legacy-env",
+  "index_tree": "9d97ddc680c126a572555cd0b293b67aa70d3b3b",
+  "inherited_tracked_paths": [
+    "CHANGELOG.md",
+    "config/internals.json",
+    "config/settings.json",
+    "core/ExitContractManager.js",
+    "core/OrderExecutor.js",
+    "core/StateManager.js",
+    "core/StrategyOrchestrator.js",
+    "core/TradingLoop.js",
+    "core/dto/DecisionLedgerSchema.js",
+    "foundation/ConfigLoader.js",
+    "modules/DonchianBreakout.js",
+    "modules/EMATrendRetest.js",
+    "modules/PropSafeEMAPullback.js",
+    "modules/RSI2MeanReversion.js",
+    "modules/TimeSeriesMomentum.js",
+    "ogzprime-ssl-server.js",
+    "test/mercury-astra-challenger.test.js",
+    "test/session-router-fail-safe.test.js",
+    "test/trade-replay-capture-contract.test.js",
+    "trai_brain/mercury-bridge/react-loop.js"
+  ],
+  "files": {
+    "AGENTS.md": {
+      "sha256": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e",
+      "bytes": 15088
+    },
+    "CHANGELOG.md": {
+      "sha256": "ac3cc3f977b1f06857bbc25798cb11a943331ffc5a9048ac7a7ecfbaa323c397",
+      "bytes": 2168989
+    },
+    "config/internals.json": {
+      "sha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "bytes": 104035
+    },
+    "config/settings.json": {
+      "sha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+      "bytes": 136721
+    },
+    "core/BacktestRecorder.js": {
+      "sha256": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6",
+      "bytes": 34726
+    },
+    "core/BacktestRunner.js": {
+      "sha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e",
+      "bytes": 27598
+    },
+    "core/CandleProcessor.js": {
+      "sha256": "ee750ecee3ea9bffea57687ba3470a9c9b336b4677c2fc7ffda0cab39f88ddd9",
+      "bytes": 56356
+    },
+    "core/ExitContractManager.js": {
+      "sha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+      "bytes": 47411
+    },
+    "core/OrderExecutor.js": {
+      "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+      "bytes": 267123
+    },
+    "core/StateManager.js": {
+      "sha256": "9eb964c9622d1b4ec899b70fb4c84202e165d2a228dc65e3d047bd2d84ecccaf",
+      "bytes": 208898
+    },
+    "core/StrategyOrchestrator.js": {
+      "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+      "bytes": 136510
+    },
+    "core/TradingLoop.js": {
+      "sha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e",
+      "bytes": 101360
+    },
+    "core/dto/DecisionLedgerSchema.js": {
+      "sha256": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+      "bytes": 8013
+    },
+    "foundation/ConfigLoader.js": {
+      "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "bytes": 267123
+    },
+    "modules/DonchianBreakout.js": {
+      "sha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+      "bytes": 6696
+    },
+    "modules/EMATrendRetest.js": {
+      "sha256": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3",
+      "bytes": 12638
+    },
+    "modules/PropSafeEMAPullback.js": {
+      "sha256": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1",
+      "bytes": 14012
+    },
+    "modules/RSI2MeanReversion.js": {
+      "sha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+      "bytes": 6981
+    },
+    "modules/TimeSeriesMomentum.js": {
+      "sha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+      "bytes": 7594
+    },
+    "ogz-meta/AGENTS.md": {
+      "sha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+      "bytes": 43669
+    },
+    "ogz-meta/BACKTEST-OPS.md": {
+      "sha256": "0368cc89e522c01bea0d8d9bc616ca9426899bc481ccd4cd1529861b0bfc9d4a",
+      "bytes": 17999
+    },
+    "ogzprime-ssl-server.js": {
+      "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "bytes": 97289
+    },
+    "run-empire-v2.js": {
+      "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+      "bytes": 190935
+    },
+    "scripts/test-isolated.py": {
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "bytes": 6207
+    },
+    "test/fixtures/backtest-matrix-observation.py": {
+      "sha256": "3b18e1a4b318061c2ae6e99758adc33fa8420e63d28af007ba5c92af2ea25eb3",
+      "bytes": 12331
+    },
+    "test/mercury-astra-challenger.test.js": {
+      "sha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "bytes": 23185
+    },
+    "test/session-router-fail-safe.test.js": {
+      "sha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "bytes": 31470
+    },
+    "test/trade-replay-capture-contract.test.js": {
+      "sha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "bytes": 9715
+    },
+    "tools/BACKTEST-MATRIX.md": {
+      "sha256": "c69fc68d376ae6d1f2210f1d1ec73256b56e06ada16cfc195dd393fccc7c8a9f",
+      "bytes": 11187
+    },
+    "tools/backtest-matrix.example.json": {
+      "sha256": "d0d72adcf8ebfb4fa22c5b14df7501b685e6b5a81bcd399c2de1909558c04d7f",
+      "bytes": 442
+    },
+    "tools/backtest-matrix.py": {
+      "sha256": "6fc4d360cdbe4e3749b9fe7e7bbef5a187509c2ed35f36e4b9df94ec48d09ad8",
+      "bytes": 44582
+    },
+    "tools/backtest-worker-env.js": {
+      "sha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+      "bytes": 9580
+    },
+    "tools/fee-profiles.js": {
+      "sha256": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283",
+      "bytes": 1456
+    },
+    "tools/matrix-sweep.js": {
+      "sha256": "461b95e9f4cd4be243edbe4d21a988efab008a6691de8afe2b2add11b034a0c0",
+      "bytes": 50400
+    },
+    "tools/parallel-backtest.js": {
+      "sha256": "07dbefc865903c5100e93119015656d839c953ec877ce5ef73dc5c0833a73e72",
+      "bytes": 38464
+    },
+    "tools/tuning-profiles.js": {
+      "sha256": "0dfd1d884d7e317f08bf785474769a9d7a96dbd292ce682bee909b0f0a3d813d",
+      "bytes": 1239
+    },
+    "trai_brain/mercury-bridge/react-loop.js": {
+      "sha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+      "bytes": 55088
+    }
+  },
+  "scope": "Backtester baseline investigation; no production edits or runtime activation. Source observations are not full parity proof."
+}

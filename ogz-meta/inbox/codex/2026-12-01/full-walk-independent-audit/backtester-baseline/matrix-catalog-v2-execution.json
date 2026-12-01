@@ -1,0 +1,26 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-baseline/fixtures/matrix-catalog-v2.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-baseline/fixtures/matrix-catalog-v2.cjs"
+  ],
+  "started_at_utc": "2026-12-01T08:01:25.098548+00:00",
+  "finished_at_utc": "2026-12-01T08:01:25.771401+00:00",
+  "exit_code": 0,
+  "fixture_sha256": "aaf20af0014b7f8e7c974b253f5e23e3b10d11a946716aac2d6a75ea6727998f",
+  "change_from_v1": "Explicit inert credential inputs for config-only observation. No app/profile change; isolation remains in force.",
+  "stdout": {
+    "path": "matrix-catalog-v2.stdout.log",
+    "sha256": "0749f26d4c3e298852c622c08496d4d50b784ccf841512cc9a16653da7dc5fe8",
+    "bytes": 146207
+  },
+  "stderr": {
+    "path": "matrix-catalog-v2.stderr.log",
+    "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "bytes": 94
+  }
+}

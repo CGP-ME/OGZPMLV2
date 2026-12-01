@@ -1,0 +1,25 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-baseline/fixtures/matrix-catalog.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-baseline/fixtures/matrix-catalog.cjs"
+  ],
+  "started_at_utc": "2026-12-01T08:00:12.474847+00:00",
+  "finished_at_utc": "2026-12-01T08:00:13.197981+00:00",
+  "exit_code": 1,
+  "fixture_sha256": "26a6c08f89070fca76b2aa34ad9def719b22ab09fed49a8947e1089658320481",
+  "stdout": {
+    "path": "matrix-catalog.stdout.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "stderr": {
+    "path": "matrix-catalog.stderr.log",
+    "sha256": "1586e94c0a65a2c816c67106c2309c10cfd8ad220fdcb18f570d428cf45a82da",
+    "bytes": 1539
+  }
+}

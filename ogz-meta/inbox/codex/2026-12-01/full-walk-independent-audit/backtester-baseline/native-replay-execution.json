@@ -1,0 +1,25 @@
+{
+  "started_at_utc": "2026-12-01T07:52:46.836412+00:00",
+  "finished_at_utc": "2026-12-01T07:52:54.625608+00:00",
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--",
+    "python3",
+    "test/fixtures/backtest-matrix-observation.py",
+    "--integration"
+  ],
+  "exit_code": 0,
+  "stdout": {
+    "path": "native-replay.stdout.log",
+    "bytes": 903950,
+    "sha256": "b4fe9b0f4b972cfa9ffada0376f44ab72328b4b778cb24d952d7e626f9c082e2"
+  },
+  "stderr": {
+    "path": "native-replay.stderr.log",
+    "bytes": 94,
+    "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+  },
+  "input": "Existing fixture: 320 explicitly synthetic 15-minute TSLA bars; no performance claim.",
+  "pre_execution_error": "The first host-side capture command had an unmatched parenthesis and did not execute. Corrected before this run."
+}

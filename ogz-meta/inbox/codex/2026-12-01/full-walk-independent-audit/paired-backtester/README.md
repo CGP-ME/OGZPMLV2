@@ -1,0 +1,14 @@
+# Independent backtester pair
+
+Trey requested the complete backtester using actual production code, including its full matrix and components. Both fresh Astra Max seats received the same [prompt](PAIR-PROMPT.md), SHA-256 `c37c38135c8347602efa3e82436ad712e82d6b9a8b9f5afd2d57ec01bf331695`, and the identical technical release after separate operating alignment.
+
+- `backtester_independent_a`: Phase 1 accepted; Phase 2 released.
+- `backtester_independent_b`: Phase 1 accepted; Phase 2 released.
+
+The initial second-seat launch failed with `agent thread limit reached`; a later attempt succeeded. It is not an outstanding blocker. Each seat returned complete required read spans, line counts, hashes, constraints and exposure disclosures. The parent compared those against the current documents: nine full operating documents plus the operator's specified 187-line walk sections, 1,667 lines total. Every identity matched. This acceptance is based on their detailed read receipts, substantive understanding and the parent's identity checks; it does not claim an independent replay of every child tool output.
+
+Trey explicitly requested fresh code discovery rather than conditioning these investigations on past technical narratives. Accordingly, operating rules, doctrine, rulings and Mercury usage were mandatory; historical masters/maps/digests, technical handoffs, old audit fixtures and previous findings are postponed until each first pass freezes. Mandatory documents and app-supplied memory already contain historical claims. Both agents disclosed this exposure and initial Git metadata/path-name exposure. Both later disclosed source searches that exposed a few historical audit-question strings; they were told to preserve the disclosure, narrow searches and avoid following those scripts. These are independent investigations with declared exposure limits, not a claim of perfect blindness.
+
+Each seat writes only beneath its own directory here. Neither receives the parent baseline or the peer's findings before freeze. Application source, configuration, runtime, Git delivery and provider calls remain outside their authority. The previously exposed `fresh_architecture_a` seat completed an alignment refresh for a separate baseline accuracy review, but its technical release was rejected by the tool with `agent thread limit reached`. That review has not run; this delivery uses the parent's source, arithmetic and artifact-identity checks. That experienced reviewer is not counted as a fresh backtester investigator.
+
+First-pass reports and comparison are pending. The baseline execution does not close this investigation or certify full parity. Repair decisions follow verified producer/consumer evidence and Trey's current rules; no implementation change is included merely by launching the pair.

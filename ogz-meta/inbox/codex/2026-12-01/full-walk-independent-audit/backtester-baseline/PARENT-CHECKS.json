@@ -1,0 +1,17 @@
+{
+  "recorded_at_utc": "2026-12-01T08:15:50.297082+00:00",
+  "checks": {
+    "trade_row_count": true,
+    "distinct_trade_ids": true,
+    "sum_rawPnlDollars": true,
+    "sum_feesDollars": true,
+    "sum_netPnlDollars": true,
+    "final_balance": true,
+    "trade_projection_hash": true,
+    "source_manifest_hash": true,
+    "full_command_outputs": true,
+    "all_37_baseline_files_unchanged": true,
+    "index_empty": true
+  },
+  "limits": "File identity and arithmetic review, no additional application execution or full parity verification."
+}

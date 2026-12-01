@@ -1,0 +1,580 @@
+{
+  "matrixStrategies": [
+    "RSI",
+    "EMASMACrossover",
+    "MADynamicSR",
+    "LiquiditySweep",
+    "SmartMoneySweep",
+    "OGZTPO",
+    "OpeningRangeBreakout",
+    "CandlePattern",
+    "NoWickImbalance",
+    "BreakRetest",
+    "DonchianBreakout",
+    "PropSafeEMAPullback",
+    "EMATrendRetest",
+    "RSI2MeanReversion",
+    "TimeSeriesMomentum"
+  ],
+  "parallelStrategies": [
+    "RSI",
+    "EMASMACrossover",
+    "MADynamicSR",
+    "LiquiditySweep",
+    "SmartMoneySweep",
+    "OGZTPO",
+    "OpeningRangeBreakout",
+    "CandlePattern",
+    "NoWickImbalance",
+    "BreakRetest",
+    "DonchianBreakout",
+    "PropSafeEMAPullback",
+    "EMATrendRetest",
+    "RSI2MeanReversion",
+    "TimeSeriesMomentum"
+  ],
+  "phases": {
+    "full": {
+      "confidence": [
+        0.3,
+        0.4,
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75
+      ],
+      "stopLoss": [
+        0.5,
+        0.75,
+        1,
+        1.25,
+        1.5,
+        1.75,
+        2,
+        2.25,
+        2.5,
+        3,
+        3.5,
+        4,
+        5
+      ],
+      "targetPresetCount": 4,
+      "strategyParameters": {},
+      "globalParameters": {},
+      "strategyAdmission": {
+        "runnable": [
+          "RSI",
+          "EMASMACrossover",
+          "MADynamicSR",
+          "OGZTPO",
+          "CandlePattern",
+          "PropSafeEMAPullback",
+          "EMATrendRetest",
+          "RSI2MeanReversion",
+          "TimeSeriesMomentum"
+        ],
+        "skipped": [
+          "LiquiditySweep",
+          "SmartMoneySweep",
+          "OpeningRangeBreakout",
+          "NoWickImbalance",
+          "BreakRetest",
+          "DonchianBreakout"
+        ]
+      }
+    },
+    "quick": {
+      "confidence": [
+        0.4,
+        0.55,
+        0.7
+      ],
+      "stopLoss": [
+        0.5,
+        0.8,
+        1.5
+      ],
+      "targetPresetCount": 3,
+      "strategyParameters": {},
+      "globalParameters": {},
+      "strategyAdmission": {
+        "runnable": [
+          "RSI",
+          "EMASMACrossover",
+          "MADynamicSR",
+          "OGZTPO",
+          "CandlePattern",
+          "PropSafeEMAPullback",
+          "EMATrendRetest",
+          "RSI2MeanReversion",
+          "TimeSeriesMomentum"
+        ],
+        "skipped": [
+          "LiquiditySweep",
+          "SmartMoneySweep",
+          "OpeningRangeBreakout",
+          "NoWickImbalance",
+          "BreakRetest",
+          "DonchianBreakout"
+        ]
+      }
+    },
+    "exits": {
+      "confidence": [
+        0.6
+      ],
+      "stopLoss": [
+        0.3,
+        0.5,
+        0.8,
+        1,
+        1.5,
+        2,
+        2.5,
+        3
+      ],
+      "targetPresetCount": 120,
+      "strategyParameters": {},
+      "globalParameters": {},
+      "strategyAdmission": {
+        "runnable": [
+          "RSI",
+          "EMASMACrossover",
+          "MADynamicSR",
+          "OGZTPO",
+          "CandlePattern",
+          "PropSafeEMAPullback",
+          "EMATrendRetest",
+          "RSI2MeanReversion",
+          "TimeSeriesMomentum"
+        ],
+        "skipped": [
+          "LiquiditySweep",
+          "SmartMoneySweep",
+          "OpeningRangeBreakout",
+          "NoWickImbalance",
+          "BreakRetest",
+          "DonchianBreakout"
+        ]
+      }
+    },
+    "conf": {
+      "confidence": [
+        0.25,
+        0.3,
+        0.35,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.8
+      ],
+      "stopLoss": null,
+      "targetPresetCount": null,
+      "strategyParameters": {
+        "PropSafeEMAPullback": {
+          "strategies.PropSafeEMAPullback.pullbackLookbackBars": [
+            3,
+            5,
+            8
+          ]
+        },
+        "NoWickImbalance": {
+          "strategies.NoWickImbalance.entryMode": [
+            "tap",
+            "rejection"
+          ],
+          "exitContracts.NoWickImbalance.targetRR": [
+            1,
+            1.5,
+            2
+          ]
+        },
+        "SmartMoneySweep": {
+          "strategies.SmartMoneySweep.minConditionsGate": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "strategies.SmartMoneySweep.confidenceMode": [
+            "tiered",
+            "continuous"
+          ]
+        },
+        "OpeningRangeBreakout": {
+          "strategies.OpeningRangeBreakout.orDurationMinutes": [
+            5,
+            15,
+            30
+          ],
+          "strategies.OpeningRangeBreakout.orMinWidthAtr": [
+            0,
+            0.5,
+            1
+          ]
+        }
+      },
+      "globalParameters": {
+        "orchestrator.mtfConfluenceService.minReadyTimeframes": [
+          2,
+          3
+        ]
+      },
+      "strategyAdmission": {
+        "runnable": [
+          "RSI",
+          "EMASMACrossover",
+          "MADynamicSR",
+          "LiquiditySweep",
+          "SmartMoneySweep",
+          "OGZTPO",
+          "OpeningRangeBreakout",
+          "CandlePattern",
+          "NoWickImbalance",
+          "BreakRetest",
+          "DonchianBreakout",
+          "PropSafeEMAPullback",
+          "EMATrendRetest",
+          "RSI2MeanReversion",
+          "TimeSeriesMomentum"
+        ],
+        "skipped": []
+      }
+    }
+  },
+  "sweeps": {
+    "real": {
+      "count": 9,
+      "config_names": [
+        "baseline",
+        "atr-off",
+        "atr-015",
+        "atr-025",
+        "size-3pct",
+        "size-5pct",
+        "size-7pct",
+        "tiers-tight",
+        "tiers-wide"
+      ]
+    },
+    "quick": {
+      "count": 9,
+      "config_names": [
+        "baseline",
+        "atr-off",
+        "atr-015",
+        "atr-025",
+        "size-3pct",
+        "size-5pct",
+        "size-7pct",
+        "tiers-tight",
+        "tiers-wide"
+      ]
+    },
+    "atr": {
+      "count": 8,
+      "config_names": [
+        "atr-off",
+        "atr-010",
+        "atr-015",
+        "atr-020",
+        "atr-025",
+        "atr-030",
+        "atr-035",
+        "atr-040"
+      ]
+    },
+    "sizing": {
+      "count": 6,
+      "config_names": [
+        "size-2pct",
+        "size-3pct",
+        "size-4pct",
+        "size-5pct",
+        "size-7pct",
+        "size-10pct"
+      ]
+    },
+    "tiers": {
+      "count": 5,
+      "config_names": [
+        "tiers-tight",
+        "tiers-configD",
+        "tiers-above-fees",
+        "tiers-wide",
+        "tiers-no-early"
+      ]
+    },
+    "strategy-sweep": {
+      "count": 15,
+      "config_names": [
+        "RSI-only",
+        "EMA-only",
+        "MASR-only",
+        "Sweep-only",
+        "SMS-only",
+        "TPO-only",
+        "ORB-only",
+        "Candle-only",
+        "NoWick-only",
+        "BreakRetest-only",
+        "Donchian-only",
+        "PropEMA-only",
+        "EMARetest-only",
+        "RSI2MR-only",
+        "TSMOM-only"
+      ]
+    },
+    "exit-geometry": {
+      "count": 17,
+      "config_names": [
+        "donchian-current",
+        "donchian-fee-tight",
+        "donchian-balanced",
+        "donchian-runner",
+        "tsmom-current",
+        "tsmom-fee-tight",
+        "tsmom-balanced",
+        "tsmom-selective",
+        "rsi2mr-current",
+        "rsi2mr-scalp",
+        "rsi2mr-balanced",
+        "propema-current",
+        "propema-tight-r",
+        "propema-balanced-r",
+        "emaretest-current",
+        "emaretest-tight-r",
+        "emaretest-balanced-r"
+      ]
+    },
+    "rsi": {
+      "count": 15,
+      "config_names": [
+        "rsi-b25-x45",
+        "rsi-b25-x50",
+        "rsi-b25-x55",
+        "rsi-b25-x60",
+        "rsi-b30-x45",
+        "rsi-b30-x50",
+        "rsi-b30-x55",
+        "rsi-b30-x60",
+        "rsi-b35-x45",
+        "rsi-b35-x50",
+        "rsi-b35-x55",
+        "rsi-b35-x60",
+        "rsi-b40-x50",
+        "rsi-b40-x55",
+        "rsi-b40-x60"
+      ]
+    },
+    "gauntlet-atr": {
+      "count": 120,
+      "config_names": [
+        "RSI-atr-off",
+        "RSI-atr10",
+        "RSI-atr15",
+        "RSI-atr20",
+        "RSI-atr25",
+        "RSI-atr30",
+        "RSI-atr35",
+        "RSI-atr40",
+        "EMAS-atr-off",
+        "EMAS-atr10",
+        "EMAS-atr15",
+        "EMAS-atr20",
+        "EMAS-atr25",
+        "EMAS-atr30",
+        "EMAS-atr35",
+        "EMAS-atr40",
+        "MADy-atr-off",
+        "MADy-atr10",
+        "MADy-atr15",
+        "MADy-atr20",
+        "MADy-atr25",
+        "MADy-atr30",
+        "MADy-atr35",
+        "MADy-atr40",
+        "Liqu-atr-off",
+        "Liqu-atr10",
+        "Liqu-atr15",
+        "Liqu-atr20",
+        "Liqu-atr25",
+        "Liqu-atr30",
+        "Liqu-atr35",
+        "Liqu-atr40",
+        "Smar-atr-off",
+        "Smar-atr10",
+        "Smar-atr15",
+        "Smar-atr20",
+        "Smar-atr25",
+        "Smar-atr30",
+        "Smar-atr35",
+        "Smar-atr40",
+        "OGZT-atr-off",
+        "OGZT-atr10",
+        "OGZT-atr15",
+        "OGZT-atr20",
+        "OGZT-atr25",
+        "OGZT-atr30",
+        "OGZT-atr35",
+        "OGZT-atr40",
+        "Open-atr-off",
+        "Open-atr10",
+        "Open-atr15",
+        "Open-atr20",
+        "Open-atr25",
+        "Open-atr30",
+        "Open-atr35",
+        "Open-atr40",
+        "Cand-atr-off",
+        "Cand-atr10",
+        "Cand-atr15",
+        "Cand-atr20",
+        "Cand-atr25",
+        "Cand-atr30",
+        "Cand-atr35",
+        "Cand-atr40",
+        "NoWi-atr-off",
+        "NoWi-atr10",
+        "NoWi-atr15",
+        "NoWi-atr20",
+        "NoWi-atr25",
+        "NoWi-atr30",
+        "NoWi-atr35",
+        "NoWi-atr40",
+        "Brea-atr-off",
+        "Brea-atr10",
+        "Brea-atr15",
+        "Brea-atr20",
+        "Brea-atr25",
+        "Brea-atr30",
+        "Brea-atr35",
+        "Brea-atr40",
+        "Donc-atr-off",
+        "Donc-atr10",
+        "Donc-atr15",
+        "Donc-atr20",
+        "Donc-atr25",
+        "Donc-atr30",
+        "Donc-atr35",
+        "Donc-atr40",
+        "Prop-atr-off",
+        "Prop-atr10",
+        "Prop-atr15",
+        "Prop-atr20",
+        "Prop-atr25",
+        "Prop-atr30",
+        "Prop-atr35",
+        "Prop-atr40",
+        "EMAT-atr-off",
+        "EMAT-atr10",
+        "EMAT-atr15",
+        "EMAT-atr20",
+        "EMAT-atr25",
+        "EMAT-atr30",
+        "EMAT-atr35",
+        "EMAT-atr40",
+        "RSI2-atr-off",
+        "RSI2-atr10",
+        "RSI2-atr15",
+        "RSI2-atr20",
+        "RSI2-atr25",
+        "RSI2-atr30",
+        "RSI2-atr35",
+        "RSI2-atr40",
+        "Time-atr-off",
+        "Time-atr10",
+        "Time-atr15",
+        "Time-atr20",
+        "Time-atr25",
+        "Time-atr30",
+        "Time-atr35",
+        "Time-atr40"
+      ]
+    },
+    "full": {
+      "count": 28,
+      "config_names": [
+        "baseline",
+        "atr-off",
+        "atr-015",
+        "atr-025",
+        "size-3pct",
+        "size-5pct",
+        "size-7pct",
+        "tiers-tight",
+        "tiers-wide",
+        "atr-off",
+        "atr-010",
+        "atr-015",
+        "atr-020",
+        "atr-025",
+        "atr-030",
+        "atr-035",
+        "atr-040",
+        "size-2pct",
+        "size-3pct",
+        "size-4pct",
+        "size-5pct",
+        "size-7pct",
+        "size-10pct",
+        "tiers-tight",
+        "tiers-configD",
+        "tiers-above-fees",
+        "tiers-wide",
+        "tiers-no-early"
+      ]
+    }
+  },
+  "limits": [
+    "Actual exported catalog and phase admission were called in isolation.",
+    "No matrix worker or trading run was dispatched by this observation.",
+    "Presence of a configuration value does not prove its final consumer honors it."
+  ],
+  "tuningProfiles": [
+    {
+      "name": "current-eval",
+      "launchProfile": "backtest-all",
+      "overrideCount": 119
+    },
+    {
+      "name": "backtest-masr",
+      "launchProfile": "backtest-masr",
+      "overrideCount": 0
+    },
+    {
+      "name": "backtest-rsi",
+      "launchProfile": "backtest-rsi",
+      "overrideCount": 0
+    },
+    {
+      "name": "ttp-5k-max",
+      "launchProfile": "backtest-ttp-5k-max",
+      "overrideCount": 129
+    },
+    {
+      "name": "trey-spec",
+      "launchProfile": "backtest-trey-spec",
+      "overrideCount": 72
+    },
+    {
+      "name": "legacy-wide",
+      "launchProfile": "backtest-all",
+      "overrideCount": 117
+    }
+  ],
+  "executionReceipt": "matrix-catalog-v2-execution.json",
+  "rawCatalog": {
+    "path": "MATRIX-CATALOG.json",
+    "sha256": "24f0fd582b1c0de4a2436972ff441dc59afe31cffe117fd5b2c1c3f814da7beb",
+    "publication": "retained locally; compact projection delivered"
+  },
+  "scope": "Catalog functions and admission filters executed; worker sweeps and their consuming behavior not exercised by this probe."
+}
