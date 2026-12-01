@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "status": "FAILED-DATA-PARITY",
+  "stampedAt": "2026-12-01T22:08:29.229Z",
+  "symbol": "MSFT",
+  "timeframe": "15m",
+  "dataFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/fixtures/MSFT-15m.json",
+  "dataFileSha256": "2a2c236ccb1bc5647587bd4f8b3fe7a9fdaa088012464e534d512aafa06357f7",
+  "checks": {
+    "provenance": false,
+    "sameWindow": true,
+    "groundTruth": true
+  },
+  "campaignProvenance": {
+    "ok": false,
+    "filePath": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/fixtures/MSFT-15m.json",
+    "candleCount": 28,
+    "firstIso": "2025-01-06T14:30:00.000Z",
+    "lastIso": "2025-01-06T21:15:00.000Z",
+    "provider": "unknown",
+    "feed": "unknown",
+    "session": "includes_pre_post_or_overnight",
+    "timestampConvention": "bar_start_ms_aligned",
+    "sessionStats": {
+      "rthBars": 26,
+      "extendedBars": 2,
+      "inferred": "includes_pre_post_or_overnight"
+    },
+    "errors": [
+      "campaign data provider unknown",
+      "campaign feed/consolidation source unknown",
+      "campaign session handling inferred only (includes_pre_post_or_overnight)",
+      "campaign timestamp convention inferred only (bar_start_ms_aligned)"
+    ]
+  },
+  "liveProvenance": {
+    "provider": "alpaca",
+    "feed": "iex",
+    "feedType": "single-exchange",
+    "adjustment": "raw",
+    "restEndpoint": "/v2/stocks/{symbol}/bars",
+    "websocketUrl": "wss://stream.data.alpaca.markets/v2/iex",
+    "sessionHandling": "adapter requests bars without a session filter; trading availability is RTH-gated by AlpacaAdapter.isTradeableNow",
+    "timestampConvention": "Alpaca bar start time converted to epoch ms",
+    "symbol": "MSFT",
+    "timeframe": "15m",
+    "codeEvidence": [
+      "brokers/AlpacaAdapter.js:48",
+      "brokers/AlpacaAdapter.js:513",
+      "brokers/AlpacaAdapter.js:519-526",
+      "brokers/AlpacaAdapter.js:723-732"
+    ]
+  },
+  "sameWindow": {
+    "ok": true,
+    "range": {
+      "start": 1736173800000,
+      "startIso": "2025-01-06T14:30:00.000Z",
+      "end": 1736198100000,
+      "endIso": "2025-01-06T21:15:00.000Z"
+    },
+    "campaignBars": 28,
+    "referenceBars": 28,
+    "matchedBars": 28,
+    "closeDeltaBps": {
+      "count": 28,
+      "min": 0,
+      "p50": 0,
+      "p95": 0,
+      "max": 0
+    },
+    "volumeRatio": {
+      "count": 28,
+      "min": 1,
+      "p50": 1,
+      "p95": 1,
+      "max": 1
+    },
+    "missingInCampaign": [],
+    "missingInReference": [],
+    "errors": [],
+    "referenceSource": "/tmp/matrix-stop-controls/synthetic-comparison-only/MSFT-15m.json"
+  },
+  "groundTruth": {
+    "ok": true,
+    "status": "not_applicable",
+    "range": {
+      "start": 1736173800000,
+      "startIso": "2025-01-06T14:30:00.000Z",
+      "end": 1736198100000,
+      "endIso": "2025-01-06T21:15:00.000Z"
+    },
+    "journalPath": null,
+    "fillsChecked": 0,
+    "samples": [],
+    "maxOutsideBps": 10,
+    "warnings": [
+      "no live journal fill rows found for ground-truth spot-check window; same-window live candle parity is the source check for this symbol"
+    ],
+    "errors": []
+  },
+  "requiredAction": "Regenerate campaign data from the same Alpaca IEX/session/timestamp profile the bot trades before launching the campaign."
+}

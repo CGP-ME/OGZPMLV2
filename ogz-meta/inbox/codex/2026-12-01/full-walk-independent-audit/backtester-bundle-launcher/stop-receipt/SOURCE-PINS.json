@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-01",
+  "task": "stop receipt proposal only",
+  "branch": "codex/archive-legacy-env",
+  "head": "b945efe24bd871c379488f3dcc0df92a95c0c8e9",
+  "dependencyBase": "5da3ecd139df610e742ac90569fdc143f16a1ea6",
+  "stagedPaths": [],
+  "trackedStatus": [
+    "M CHANGELOG.md",
+    " M config/internals.json",
+    " M config/settings.json",
+    " M core/ExitContractManager.js",
+    " M core/OrderExecutor.js",
+    " M core/StateManager.js",
+    " M core/StrategyOrchestrator.js",
+    " M core/TradingLoop.js",
+    " M core/dto/DecisionLedgerSchema.js",
+    " M foundation/ConfigLoader.js",
+    " M modules/DonchianBreakout.js",
+    " M modules/EMATrendRetest.js",
+    " M modules/PropSafeEMAPullback.js",
+    " M modules/RSI2MeanReversion.js",
+    " M modules/TimeSeriesMomentum.js",
+    " M ogzprime-ssl-server.js",
+    " M test/mercury-astra-challenger.test.js",
+    " M test/session-router-fail-safe.test.js",
+    " M test/trade-replay-capture-contract.test.js",
+    " M tools/campaign-integrity.js",
+    " M tools/matrix-sweep.js",
+    " M tools/strategy-lab.js",
+    " M tools/weekend-campaign-gauntlet.js",
+    " M trai_brain/mercury-bridge/react-loop.js"
+  ],
+  "sources": [
+    {
+      "path": "tools/matrix-sweep.js",
+      "source": "WORKTREE",
+      "sha256": "a20614982e10254e5e0ed4c6ecb6e30a8252c7bbdbe4e6258a44c83af1a12d5c",
+      "bytes": 58990,
+      "lines": 1318,
+      "readRanges": [
+        [
+          96,
+          98
+        ],
+        [
+          155,
+          200
+        ],
+        [
+          398,
+          438
+        ],
+        [
+          527,
+          750
+        ],
+        [
+          775,
+          870
+        ],
+        [
+          950,
+          1068
+        ],
+        [
+          1299,
+          1318
+        ]
+      ],
+      "role": "current author candidate; only proposed production edit"
+    },
+    {
+      "path": "tools/strategy-lab.js",
+      "source": "WORKTREE",
+      "sha256": "57f7dac582243a0225b3310c345c5c71eb52dab77a01fcd14e2a1942973c7582",
+      "bytes": 21416,
+      "lines": 589,
+      "readRanges": [
+        [
+          223,
+          304
+        ],
+        [
+          449,
+          500
+        ]
+      ],
+      "role": "current consumer; copies scalar, config, worker receipt"
+    },
+    {
+      "path": "tools/campaign-integrity.js",
+      "source": "WORKTREE",
+      "sha256": "c139a0e6cfc16078ce6e492cdc69dd5d5e4f9f207199ae77f0c706b1a38f7029",
+      "bytes": 34345,
+      "lines": 715,
+      "readRanges": [
+        [
+          494,
+          530
+        ],
+        [
+          566,
+          580
+        ]
+      ],
+      "role": "current consumer; bounded name/stop search, native admission unchanged"
+    },
+    {
+      "path": "tools/harvest-pattern-pack.js",
+      "source": "WORKTREE",
+      "sha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+      "bytes": 11531,
+      "lines": 333,
+      "readRanges": [],
+      "role": "bounded tracked stop/name consumer search; no stop parser found"
+    },
+    {
+      "path": "tools/backtest-worker-env.js",
+      "source": "5da3ecd139df610e742ac90569fdc143f16a1ea6",
+      "sha256": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+      "bytes": 10136,
+      "lines": 240,
+      "readRanges": [],
+      "role": "clean committed dependency retained; no proposed edit"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "source": "5da3ecd139df610e742ac90569fdc143f16a1ea6",
+      "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+      "bytes": 270380,
+      "lines": 4706,
+      "readRanges": [
+        [
+          833,
+          920
+        ],
+        [
+          920,
+          1055
+        ],
+        [
+          1115,
+          1135
+        ],
+        [
+          1292,
+          1306
+        ],
+        [
+          2206,
+          2219
+        ],
+        [
+          2300,
+          2355
+        ],
+        [
+          2380,
+          2405
+        ]
+      ],
+      "role": "committed owner; dirty host copy excluded"
+    },
+    {
+      "path": "core/ExitContractManager.js",
+      "source": "5da3ecd139df610e742ac90569fdc143f16a1ea6",
+      "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+      "bytes": 47331,
+      "lines": 1110,
+      "readRanges": [
+        [
+          987,
+          1022
+        ],
+        [
+          1060,
+          1095
+        ]
+      ],
+      "role": "committed per-trade contract scope evidence"
+    },
+    {
+      "path": "core/PolicyBuilder.js",
+      "source": "5da3ecd139df610e742ac90569fdc143f16a1ea6",
+      "sha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+      "bytes": 23884,
+      "lines": 574,
+      "readRanges": [
+        [
+          180,
+          205
+        ]
+      ],
+      "role": "committed signed contract input evidence"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/SOURCE-MANIFEST.json",
+      "sha256": "62bc85245227f11f2ea009cc1d42c06aac75e5520290928ecbbb380311d1931e",
+      "bytes": 11016
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/FREEZE.json",
+      "sha256": "20b49615f0c552ba9d86c3c0512f207dd98b9bb5ce3e1ad695dd4ae483eac2bd",
+      "bytes": 25772
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/EVIDENCE-INDEX.json",
+      "sha256": "a92755b2d3673a39fbf31602ddd43b2c02b5d4fe6aefe8779d16d432de5347fb",
+      "bytes": 3591
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/UNRESOLVED-PRESENTATION.json",
+      "sha256": "87a7641f343eb71721500ea0ede0222abcc7e5fc4b6487e7bd12beb9989a9d7b",
+      "bytes": 972
+    }
+  ],
+  "notes": [
+    "Current three-file candidate hashes match the frozen implementation. No production edit, module import, test, provider call, runtime action or git mutation performed.",
+    "Read ranges include completed immediately prior context retained through compaction. The initial broad ConfigLoader grep output clipped; pertinent owner ranges were then read directly in full. No claim to a full new technical-source read.",
+    "Inherited dirty foundation/ConfigLoader.js and trading source were excluded from owner interpretation; pinned committed bytes were read with git show.",
+    "Existing parent-verified complete operating reads remain applicable; no duplicate alignment packet created.",
+    "Name/stop consumer discovery was confined to tracked files in tools, core and scripts plus the relevant existing Matrix test surface; no untracked inventory or new axis audit."
+  ]
+}

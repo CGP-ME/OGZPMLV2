@@ -35,6 +35,138 @@ function sha256File(filePath) {
   return crypto.createHash('sha256').update(fs.readFileSync(filePath)).digest('hex');
 }
 
+function validateDatasetReceipt(dataset) {
+  const errors = [];
+  const receipt = dataset?.receipt;
+  if (!receipt || dataset.serialization !== 'JSON.stringify(receipt)'
+      || dataset.sha256 !== crypto.createHash('sha256').update(JSON.stringify(receipt)).digest('hex')) {
+    return { ok: false, errors: ['dataset receipt/hash missing or mismatched'], files: [] };
+  }
+  if (receipt.schemaVersion !== 1 || !receipt.identity || !Array.isArray(receipt.identity.symbols)
+      || !receipt.identity.symbols.length || ['broker', 'assetClass', 'tradingPair', 'candleTimeframe'].some(key => typeof receipt.identity[key] !== 'string' || !receipt.identity[key].trim())
+      || !receipt.data || Object.keys(receipt.data).length !== 1) errors.push('dataset identity/data schema incomplete');
+  const declarations = Array.isArray(receipt.data?.streams) ? receipt.data.streams
+    : receipt.data?.candleFile ? [{ candleFile: receipt.data.candleFile, symbol: receipt.identity?.tradingPair,
+      timeframe: receipt.identity?.candleTimeframe, broker: receipt.identity?.broker }] : [];
+  const files = Array.isArray(receipt.files) ? receipt.files : [];
+  const keys = new Set();
+  if (!declarations.length || declarations.length !== files.length) errors.push('dataset declarations/file receipts do not match');
+  for (const declared of declarations) {
+    if (!declared || typeof declared !== 'object') { errors.push('dataset stream declaration must be an object'); continue; }
+    const key = `${declared.symbol}:${declared.timeframe}`;
+    if (keys.has(key)) errors.push(`duplicate dataset stream ${key}`);
+    keys.add(key);
+    const matches = files.filter(file => file && file.symbol === declared.symbol && file.timeframe === declared.timeframe);
+    if (matches.length !== 1) { errors.push(`dataset file receipt missing/duplicated for ${key}`); continue; }
+    const file = matches[0];
+    for (const field of ['candleFile', 'symbol', 'timeframe', 'broker', 'provider', 'feed', 'adjustment', 'sessionProfile']) {
+      if (file[field] !== declared[field]) errors.push(`dataset ${key} ${field} differs from declaration`);
+    }
+    if (typeof file.candleFile !== 'string' || !path.isAbsolute(file.candleFile)
+        || !/^[a-f0-9]{64}$/.test(file.sha256 || '')) errors.push(`dataset ${key} requires absolute path and byte hash`);
+  }
+  return { ok: errors.length === 0, errors, files };
+}
+
+// Report admission only: native execution and candle admission remain their owners.
+function validateNativeDatasetReport(report, expected) {
+  const checked = validateDatasetReceipt(expected?.dataset);
+  const errors = [...checked.errors];
+  const coverage = report?.dataCoverage;
+  const bundle = Array.isArray(expected?.dataset?.receipt?.data?.streams);
+  const streams = Array.isArray(coverage?.streams) ? coverage.streams : [];
+  for (const field of ['broker', 'assetClass', 'tradingPair', 'symbols', 'candleTimeframe']) {
+    if (JSON.stringify(expected?.workerEnv?.identity?.[field]) !== JSON.stringify(expected?.dataset?.receipt?.identity?.[field])) errors.push(`worker identity ${field} differs from dataset`);
+  }
+  if (report?.summary?.executionComplete !== true || coverage?.complete !== true
+      || report?.inputAdmission?.status !== 'accepted') errors.push('native execution/admission/coverage incomplete');
+  if (coverage?.coverageMode !== (bundle ? 'configured_native_streams' : 'single_stream')
+      || coverage?.coverageBasis !== 'provided_rows') errors.push('native coverage mode/basis differs from dataset');
+  const runtimeConfiguration = expected?.workerEnv?.runtimeConfiguration;
+  if (!runtimeConfiguration?.fingerprint || report?.configuration?.fingerprint !== runtimeConfiguration.fingerprint
+      || runtimeConfiguration.descriptorHash !== expected.workerEnv.descriptorHash) {
+    errors.push('native configuration fingerprint does not match worker receipt');
+  }
+  if (runtimeConfiguration?.role !== report?.configuration?.role
+      || !Array.isArray(runtimeConfiguration?.validation?.errors) || runtimeConfiguration.validation.errors.length) errors.push('runtime configuration receipt missing or invalid');
+  for (const field of ['settings', 'internals', 'settingsHash', 'internalsHash']) {
+    if (runtimeConfiguration?.revisions?.[field] === undefined
+        || report?.configuration?.[field] !== runtimeConfiguration.revisions[field]) errors.push(`native configuration ${field} differs from worker receipt`);
+  }
+  if (streams.length !== checked.files.length) errors.push('native coverage stream count differs from dataset');
+  for (const file of checked.files) {
+    if (!file || typeof file !== 'object') { errors.push('dataset file receipt must be an object'); continue; }
+    const key = `${file.symbol}:${file.timeframe}`;
+    const matches = streams.filter(stream => stream && stream.declaredSymbol === file.symbol && stream.timeframe === file.timeframe);
+    if (matches.length !== 1) { errors.push(`native stream missing/duplicated for ${key}`); continue; }
+    const stream = matches[0];
+    if (stream.dataFile !== file.candleFile || stream.sha256 !== file.sha256) errors.push(`native bytes/path differ for ${key}`);
+    if (bundle) {
+      for (const field of ['provider', 'feed', 'adjustment', 'sessionProfile']) {
+        if (stream.declaredProvenance?.[field] !== file[field]) errors.push(`native ${key} ${field} differs from declaration`);
+      }
+    }
+    if (stream.inputAdmission?.status !== 'accepted' || !Number.isInteger(stream.expectedCandles)
+        || stream.expectedCandles <= 0 || stream.acceptedCandles !== stream.expectedCandles
+        || stream.validatedCandles !== stream.expectedCandles || stream.attemptedCandles !== stream.expectedCandles
+        || stream.rejectedCandles !== 0 || stream.candlesProcessed !== stream.expectedCandles) errors.push(`native supplied-row coverage incomplete for ${key}`);
+  }
+  for (const field of ['expectedCandles', 'validatedCandles', 'attemptedCandles', 'acceptedCandles', 'rejectedCandles', 'candlesProcessed']) {
+    if (streams.some(stream => !Number.isInteger(stream?.[field]) || stream[field] < 0)
+        || coverage?.[field] !== streams.reduce((sum, stream) => sum + (stream?.[field] ?? NaN), 0)) {
+      errors.push(`native aggregate ${field} does not reconcile with streams`);
+    }
+  }
+  return { ok: errors.length === 0, errors, coverage, dataset: expected?.dataset };
+}
+
+function validateNativeStreamParity(supplied, dataset) {
+  const checked = validateDatasetReceipt(dataset);
+  const errors = [...checked.errors];
+  const entries = Array.isArray(supplied?.streams) ? supplied.streams : [];
+  if (supplied?.kind !== 'native_streams' || entries.length !== checked.files.length) errors.push('per-stream parity evidence missing or wrong count');
+  const streams = checked.files.map(file => {
+    const failures = [];
+    if (!file || typeof file !== 'object') return { ok: false, errors: ['dataset file receipt must be an object'] };
+    const matches = entries.filter(entry => entry && entry.symbol === file.symbol && entry.timeframe === file.timeframe && entry.provider === file.provider);
+    let stamp = null;
+    let stampPath = null;
+    let stampSha256 = null;
+    if (matches.length !== 1) failures.push('parity reference missing/duplicated');
+    else {
+      const entry = matches[0];
+      try {
+        if (typeof entry.stampPath === 'string' && entry.stampPath.trim()) {
+          stampPath = path.resolve(PROJECT_ROOT, entry.stampPath);
+          const bytes = fs.readFileSync(stampPath);
+          stampSha256 = crypto.createHash('sha256').update(bytes).digest('hex');
+          stamp = JSON.parse(bytes);
+          if (entry.stampSha256 && entry.stampSha256 !== stampSha256) failures.push('parity artifact hash changed');
+        } else failures.push('parity artifact path missing');
+        if (sha256File(file.candleFile) !== file.sha256) failures.push('dataset bytes changed since receipt');
+      } catch (error) { failures.push(`parity/input evidence unreadable: ${error.message}`); }
+      if (stamp?.status !== 'PASS') failures.push('supplied parity status is not PASS');
+      for (const key of ['provenance', 'sameWindow', 'groundTruth']) {
+        if (stamp?.checks?.[key] !== true) failures.push(`supplied parity ${key} is not green`);
+      }
+      if (stamp?.symbol !== file.symbol || stamp?.timeframe !== file.timeframe
+          || stamp?.dataFile !== file.candleFile || stamp?.dataFileSha256 !== file.sha256
+          || stamp?.campaignProvenance?.provider !== file.provider) failures.push('parity stream identity/bytes mismatch');
+      for (const [declared, recorded] of [['feed', 'feed'], ['sessionProfile', 'session']]) {
+        if (file[declared] !== undefined && stamp?.campaignProvenance?.[recorded] !== file[declared]) failures.push(`parity ${declared} mismatch`);
+      }
+      if (!stamp?.stampedAt || Number.isNaN(Date.parse(stamp.stampedAt))) failures.push('parity timestamp missing/invalid');
+    }
+    return { symbol: file.symbol, timeframe: file.timeframe, provider: file.provider, candleFile: file.candleFile,
+      dataFileSha256: file.sha256, stampPath, stampSha256, stamp, ok: failures.length === 0, errors: failures };
+  });
+  for (const stream of streams) errors.push(...stream.errors.map(error => `${stream.symbol}:${stream.timeframe}: ${error}`));
+  const checks = Object.fromEntries(['provenance', 'sameWindow', 'groundTruth'].map(key => [key,
+    streams.length > 0 && streams.every(stream => stream.ok && stream.stamp?.checks?.[key] === true)]));
+  const ok = errors.length === 0 && streams.length > 0 && Object.values(checks).every(Boolean);
+  return { kind: 'native_streams', ok, status: ok ? 'PASS' : 'FAILED-DATA-PARITY', checks, streams, errors };
+}
+
 function listFilesRecursive(root, predicate, results = []) {
   if (!fs.existsSync(root)) return results;
   for (const entry of fs.readdirSync(root, { withFileTypes: true })) {
@@ -265,7 +397,7 @@ function validateCoverage(report, expectedCoverage) {
   return { ok: errors.length === 0, errors, coverage, expectedCoverage };
 }
 
-function validateWorkerReport(reportPath, expectedCoverage = null) {
+function validateWorkerReport(reportPath, expectedCoverage = null, expectedDataset = null) {
   const report = readJson(reportPath);
   const trades = Array.isArray(report.trades) ? report.trades : [];
   const reportTradeCount = finiteNumber(report.summary?.totalTrades ?? report.metrics?.totalTrades);
@@ -275,7 +407,7 @@ function validateWorkerReport(reportPath, expectedCoverage = null) {
   }
   const accounting = validateAccounting(report);
   const fields = validateFields(report);
-  const coverage = validateCoverage(report, expectedCoverage);
+  const coverage = expectedDataset ? validateNativeDatasetReport(report, expectedDataset) : validateCoverage(report, expectedCoverage);
   const lifecycle = { ok: lifecycleErrors.length === 0, errors: lifecycleErrors, reportTrades: reportTradeCount, tradeRows: trades.length };
   const checks = {
     accounting,
@@ -303,6 +435,7 @@ function integrityBooleans(checks) {
 }
 
 function validateDataParityStamp(dataParityStamp, matrix) {
+  if (Array.isArray(matrix?.dataset?.receipt?.data?.streams)) return validateNativeStreamParity(dataParityStamp, matrix.dataset);
   const errors = [];
   if (!dataParityStamp || dataParityStamp.status !== 'PASS') {
     errors.push('data parity stamp missing or not PASS');
@@ -332,6 +465,16 @@ function validateDataParityStamp(dataParityStamp, matrix) {
   if (!dataParityStamp?.stampedAt || Number.isNaN(Date.parse(dataParityStamp.stampedAt))) {
     errors.push('data parity stamp missing stampedAt');
   }
+  if (matrix?.dataset) {
+    const dataset = validateDatasetReceipt(matrix.dataset);
+    errors.push(...dataset.errors);
+    const file = dataset.files.length === 1 ? dataset.files[0] : null;
+    if (!file || stampDataFile !== file.candleFile || dataParityStamp?.dataFileSha256 !== file.sha256
+        || dataParityStamp?.symbol !== file.symbol || dataParityStamp?.timeframe !== file.timeframe) {
+      errors.push('single-file parity identity/bytes differ from consumed dataset receipt');
+    }
+    if (file && !fs.existsSync(file.candleFile)) errors.push('single-file dataset input is unavailable');
+  }
   return {
     ok: errors.length === 0,
     status: dataParityStamp?.status || null,
@@ -340,6 +483,8 @@ function validateDataParityStamp(dataParityStamp, matrix) {
     dataFileSha256: dataParityStamp?.dataFileSha256 || null,
     stampedAt: dataParityStamp?.stampedAt || null,
     checks: stampChecks,
+    ...(matrix?.dataset ? { symbol: dataParityStamp?.symbol || null, timeframe: dataParityStamp?.timeframe || null,
+      campaignProvenance: dataParityStamp?.campaignProvenance || null } : {}),
     errors,
   };
 }
@@ -356,11 +501,14 @@ function validateMatrixRun({ matrixReportPath, outputDir = null, dataParityStamp
   const expectedCoverage = matrix.dataFile ? dataFileCandleCount(matrix.dataFile) : null;
   const workerReports = [];
   const errors = [];
+  const bundle = Array.isArray(matrix.dataset?.receipt?.data?.streams);
+  if (matrix.dataset) errors.push(...validateDatasetReceipt(matrix.dataset).errors);
+  if (matrix.dataset && (!Array.isArray(matrix.results) || matrix.results.length === 0)) errors.push('dataset has no completed worker results');
   let totalTradesFromWorkers = 0;
 
   for (const result of matrix.results || []) {
     if (!result.reportPath) {
-      if (Number(result.trades) > 0) errors.push(`${result.name || result.strategy} missing reportPath`);
+      if (matrix.dataset || Number(result.trades) > 0) errors.push(`${result.name || result.strategy} missing reportPath`);
       continue;
     }
     const reportPath = path.isAbsolute(result.reportPath)
@@ -370,7 +518,16 @@ function validateMatrixRun({ matrixReportPath, outputDir = null, dataParityStamp
       errors.push(`${result.name || result.strategy} reportPath not found: ${reportPath}`);
       continue;
     }
-    const worker = validateWorkerReport(reportPath, expectedCoverage);
+    const worker = validateWorkerReport(reportPath, expectedCoverage,
+      matrix.dataset ? { dataset: matrix.dataset, workerEnv: result.workerEnv } : null);
+    if (matrix.dataset) {
+      const native = readJson(reportPath);
+      if (result.dataset?.sha256 !== matrix.dataset.sha256 || !validateDatasetReceipt(result.dataset).ok) errors.push(`${result.name} dataset differs from Matrix receipt`);
+      for (const field of ['inputAdmission', 'dataCoverage', 'configuration']) {
+        if (JSON.stringify(result[field]) !== JSON.stringify(native[field])) errors.push(`${result.name} ${field} differs from native report`);
+      }
+    }
+    worker.workerEnv = result.workerEnv;
     workerReports.push(worker);
     totalTradesFromWorkers += worker.trades;
   }
@@ -455,7 +612,7 @@ function validateMatrixRun({ matrixReportPath, outputDir = null, dataParityStamp
   const booleans = integrityBooleans(checks);
   const status = errors.length === 0 && Object.values(booleans).every(Boolean) ? 'PASS' : 'FAILED-INTEGRITY';
   const stamp = {
-    version: 1,
+    version: bundle ? 2 : 1,
     status,
     stampedAt: new Date().toISOString(),
     matrixReportPath,
@@ -487,13 +644,14 @@ function validateMatrixRun({ matrixReportPath, outputDir = null, dataParityStamp
       dataParity: checks.dataParity,
     });
     stampReport(worker.reportPath, {
-      version: 1,
+      version: bundle ? 2 : 1,
       status: worker.status === 'PASS' && Object.values(workerStampChecks).every(Boolean) ? 'PASS' : 'FAILED-INTEGRITY',
       stampedAt: stamp.stampedAt,
       parentMatrixReportPath: matrixReportPath,
       checks: workerStampChecks,
       details: {
         dataParity,
+        ...(matrix.dataset ? { dataset: matrix.dataset, workerEnv: worker.workerEnv, coverage: worker.checks.coverage } : {}),
       },
     });
   }
@@ -527,7 +685,21 @@ function assertLabIntegrity(filePath, report) {
       throw new Error(`Strategy Lab refuses ${filePath}: data parity ${key} is not green`);
     }
   }
-  if (!dataParity.dataFileSha256 || !dataParity.stampedAt) {
+  const dataset = report.dataset || stamp.details?.dataset;
+  const bundle = Array.isArray(dataset?.receipt?.data?.streams);
+  const nativeEvidenceComplete = !dataset || (Array.isArray(report.results)
+    ? report.results.length > 0 && report.results.every(result => result.dataset?.sha256 === dataset.sha256
+      && validateDatasetReceipt(result.dataset).ok
+      && validateNativeDatasetReport({ summary: { executionComplete: result.executionComplete },
+        inputAdmission: result.inputAdmission, dataCoverage: result.dataCoverage, configuration: result.configuration },
+      { dataset, workerEnv: result.workerEnv }).ok)
+    : validateNativeDatasetReport(report, { dataset, workerEnv: stamp.details?.workerEnv }).ok);
+  const provenanceComplete = bundle
+    ? stamp.version === 2 && validateNativeStreamParity(dataParity, dataset).ok
+    : dataset ? stamp.version === 1 && validateDataParityStamp(dataParity,
+      { dataset, dataFile: dataset.receipt?.data?.candleFile }).ok
+      : Boolean(dataParity.dataFileSha256 && dataParity.stampedAt);
+  if (!nativeEvidenceComplete || !provenanceComplete) {
     throw new Error(`Strategy Lab refuses ${filePath}: data parity provenance detail incomplete`);
   }
 }
@@ -538,4 +710,6 @@ module.exports = {
   findLatestMatrixReport,
   validateMatrixRun,
   validateWorkerReport,
+  validateDatasetReceipt,
+  validateNativeDatasetReport,
 };

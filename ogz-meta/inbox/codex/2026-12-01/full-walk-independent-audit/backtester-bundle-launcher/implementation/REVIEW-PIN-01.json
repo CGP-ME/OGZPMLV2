@@ -1,0 +1,11 @@
+{
+  "baseCommit": "cbd102c8cf1d114942a49f08e66f9479961269f8",
+  "candidateTree": "3b54c0e2e1b483469876a19d4928411a8a8be6cf",
+  "paths": [
+    "tools/matrix-sweep.js",
+    "tools/campaign-integrity.js",
+    "tools/strategy-lab.js"
+  ],
+  "sourceManifestSha256": "80de7178d4f7b3c98de2a5dba3da3004fe37888409d621c28326af6215e7422d",
+  "operatingIdentityChecks": 10
+}

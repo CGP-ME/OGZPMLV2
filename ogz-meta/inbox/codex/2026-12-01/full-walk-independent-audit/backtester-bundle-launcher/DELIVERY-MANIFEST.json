@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "preparedAtUtc": "2026-12-01T22:37:41.278975+00:00",
+  "status": "VERIFIED_REVIEWED_FOR_ATOMIC_DELIVERY",
+  "branch": "codex/archive-legacy-env",
+  "baseCommit": "b945efe24bd871c379488f3dcc0df92a95c0c8e9",
+  "reviewedSourceCandidateTree": "94d0c8a43b9ebc608b0e6455b18811974408c052",
+  "sourcePin": "review/FINAL-CANDIDATE-PIN-02.json",
+  "sources": [
+    {
+      "path": "tools/matrix-sweep.js",
+      "sha256": "df9016ea62a5faf74907867007bdba9022f0ee013efb2c6f1c7a611e9f7e0579",
+      "blob": "b85a183aaa1529e8b8b71bcf2547b0078f1b1ef5"
+    },
+    {
+      "path": "tools/campaign-integrity.js",
+      "sha256": "c139a0e6cfc16078ce6e492cdc69dd5d5e4f9f207199ae77f0c706b1a38f7029",
+      "blob": "3206f014b194efb71a2775387db27e7071e1d539"
+    },
+    {
+      "path": "tools/strategy-lab.js",
+      "sha256": "752ee957474375f4060e43348abab18f6352a755c79400da1ed0851f920e330d",
+      "blob": "92875f12fe15e7de300411ff2f80cc5275704041"
+    },
+    {
+      "path": "tools/weekend-campaign-gauntlet.js",
+      "sha256": "1db8c9b0a318fa3601a46400fdb51a2375b650d6336483e93299a453d7c0bf00",
+      "blob": "3742c9edb79b55b52984e725a7f943af1645d267"
+    }
+  ],
+  "logicalChange": "Carry declared native replay datasets and truthful result/configuration evidence through the existing Matrix launcher, campaign integrity, Lab and necessary campaign parity projection.",
+  "authorFreezes": [
+    {
+      "path": "implementation/FREEZE.json",
+      "sha256": "ecbb7420399d64c51c670cc152404fcc5019daed760df5686664eba134d877cb",
+      "artifactCount": 496
+    },
+    {
+      "path": "nonzero-acceptance/FREEZE.json",
+      "sha256": "20b49615f0c552ba9d86c3c0512f207dd98b9bb5ce3e1ad695dd4ae483eac2bd",
+      "artifactCount": 133
+    },
+    {
+      "path": "campaign-projection/AUTHOR-FREEZE.json",
+      "sha256": "05046db7612b0abfe317b82b33810971ce97408ec7e8b5653144534e4a7040ba",
+      "artifactCount": 57
+    },
+    {
+      "path": "stop-receipt/FREEZE.json",
+      "sha256": "3d105fc0a2df3da1e611e357adf95017bcb3db24c1ca71b1897e4a07de79d296",
+      "artifactCount": 252
+    },
+    {
+      "path": "lab-stop-display/FREEZE.json",
+      "sha256": "b2349bb7bdcd2d32551732f791d30f2ee9446f908d0ede13666e58c73bbe3f98",
+      "artifactCount": 56
+    }
+  ],
+  "parentCustodyChecks": [
+    "PARENT-FREEZE-CHECK-01.json",
+    "PARENT-PACKAGING-CHECK.json",
+    "stop-receipt/PARENT-RECONCILIATION.json"
+  ],
+  "observedNonzeroReplay": {
+    "suppliedSyntheticRows": 114,
+    "symbols": [
+      "TSLA",
+      "MSFT"
+    ],
+    "nativeFrames": [
+      "1m",
+      "15m"
+    ],
+    "openedPositions": 2,
+    "closeOutcomeRows": 4,
+    "fees": 4.5,
+    "netPnl": 3.7121000000005893,
+    "flatAtEnd": true,
+    "configuredStopMagnitudePercent": 10,
+    "signedResolvedStrategyInputPercent": -10,
+    "canonicalStopBaselineMagnitudePercent": 0.8,
+    "stopTriggerObserved": false
+  },
+  "review": {
+    "state": "No material correction remains open in the bounded four-source change",
+    "candidateTree": "94d0c8a43b9ebc608b0e6455b18811974408c052",
+    "verdict": "review/independent-b/lab-delta/FINAL-DELIVERY-VERDICT.md",
+    "verdictSha256": "867f944614ea91ea572d53d58f3b8991fa594131de514408fdeb1fe76721ff07",
+    "freeze": "review/independent-b/lab-delta/EVIDENCE-FREEZE.json",
+    "freezeSha256": "8ebaac00d555ee74bc87e0c1e902093305e69d61181bd692e2972799caaeaecc",
+    "parentReadFullVerdictAndAssessment": true,
+    "parentVerifiedFrozenArtifacts": 7,
+    "authority": "Trey authorized a clean independent Astra review exception to Mercury. No Mercury call or multi-model panel result."
+  },
+  "evidenceLimits": [
+    "Synthetic isolated production-method execution; no provider, live-paper or graphical-browser acceptance.",
+    "Natural nonzero raw-array inputs do not achieve green parity/full Lab admission; actual refusal retained. Lab display fixture is explicitly rendering-only.",
+    "Complete attempt/source chronology retained; earlier executions do not become final-tree reruns. Fifteen inherited dependencies restored only inside isolated snapshots to pinned committed bytes as recorded.",
+    "Same-byte synthetic parity references establish fixture mechanics, not authentic market parity.",
+    "Configured strategy input is before final trade contracts; no universal executed-stop claim.",
+    "Supplied-row coverage does not establish market-calendar completeness, mature seven-frame readiness, all strategies or profitability."
+  ],
+  "preservation": {
+    "inheritedSourcePaths": 19,
+    "workingChangelogTailSha256": "2f7c94972bcff87dc0233b36f99eb3b971e11522e5f16d7d97ef906322bebf99",
+    "unrelatedWorkingChangesExcluded": true,
+    "privateHistoricalPayloadsExcluded": true
+  },
+  "runtimeActivation": "None. No PM2 restart, live configuration/state/journal/bank operation or provider request.",
+  "deliveryIdentity": "Containing commit identifies this delivery; parent confirms the branch remote SHA after push. Source review tree is separate from the final tree containing documentation/evidence.",
+  "completedAtUtc": "2026-12-01T22:38:50.734725+00:00"
+}

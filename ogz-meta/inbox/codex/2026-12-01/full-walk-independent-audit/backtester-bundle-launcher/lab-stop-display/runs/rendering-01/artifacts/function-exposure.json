@@ -1,0 +1,7 @@
+{
+  "scope": "Rendering only. No actual strategy/worker calls, signal/result replacements, admission override, fake integrity PASS or production export edit.",
+  "beforeSha256": "57f7dac582243a0225b3310c345c5c71eb52dab77a01fcd14e2a1942973c7582",
+  "afterSha256": "752ee957474375f4060e43348abab18f6352a755c79400da1ed0851f920e330d",
+  "appendedFixtureExport": "\nmodule.exports.__renderFixture = { normalizeMatrixResult, emptyDossier };\n",
+  "appendedFixtureExportSha256": "5841b17afe60e271898fe963326a9166cf75ba7a32d95f26a6f81ca76116f3e1"
+}

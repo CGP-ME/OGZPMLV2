@@ -1,0 +1,58 @@
+[
+  {
+    "label": "isolation-guard",
+    "argv": [
+      "node",
+      "-e",
+      "require('./test/helpers/require-isolation.cjs')()"
+    ],
+    "exitCode": 0,
+    "stdoutBytes": 0,
+    "stderrBytes": 0,
+    "stdoutSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "timeout": null
+  },
+  {
+    "label": "native-input-failure",
+    "argv": [
+      "node",
+      "--require",
+      "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/fixtures/matrix-observer-preload.cjs",
+      "tools/matrix-sweep.js",
+      "--solo",
+      "RSI",
+      "--profile",
+      "native-probe",
+      "--fee-profile",
+      "ttp_real",
+      "--output-dir",
+      "/tmp/matrix-stop-controls/native-input-failure",
+      "--dataset-descriptor",
+      "/tmp/matrix-stop-controls/invalid-row-descriptor.json",
+      "--phase",
+      "conf"
+    ],
+    "exitCode": 1,
+    "stdoutBytes": 1447,
+    "stderrBytes": 0,
+    "stdoutSha256": "215ab2acee3287583afa92d95f2cf3aebfa26bf7ae996c7ee2ebb74f604fa9b8",
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "timeout": null
+  },
+  {
+    "label": "consumer-and-process-error",
+    "argv": [
+      "node",
+      "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/fixtures/receipt-controls.cjs",
+      "/tmp/matrix-stop-controls",
+      "/tmp/matrix-stop-receipt/results/matrix-native-streams-ec4e92dfacfa-RSI-conf-2026-12-01-1796162663263.json"
+    ],
+    "exitCode": 1,
+    "stdoutBytes": 0,
+    "stderrBytes": 635,
+    "stdoutSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderrSha256": "4622f4b406c23616bde8491b69ff80f274ac19d907b759a1783cef080b98073e",
+    "timeout": null
+  }
+]

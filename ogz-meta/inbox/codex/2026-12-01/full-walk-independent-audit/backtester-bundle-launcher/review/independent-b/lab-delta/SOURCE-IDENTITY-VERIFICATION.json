@@ -1,0 +1,83 @@
+{
+  "verifiedAtUtc": "2026-12-01T22:28:37.790396+00:00",
+  "candidateTree": "94d0c8a43b9ebc608b0e6455b18811974408c052",
+  "priorCandidateTree": "b538d29c316fd5ba30b70225a51197c408449358",
+  "base": "b945efe24bd871c379488f3dcc0df92a95c0c8e9",
+  "changedPathsFromPrior": [
+    "tools/strategy-lab.js"
+  ],
+  "sources": [
+    {
+      "path": "tools/matrix-sweep.js",
+      "blob": "b85a183aaa1529e8b8b71bcf2547b0078f1b1ef5",
+      "sha256": "df9016ea62a5faf74907867007bdba9022f0ee013efb2c6f1c7a611e9f7e0579",
+      "bytes": 61015,
+      "lines": 1347,
+      "matchesReleasedHash": true,
+      "matchesReleasedBlob": true,
+      "unchangedFromPrior": true
+    },
+    {
+      "path": "tools/campaign-integrity.js",
+      "blob": "3206f014b194efb71a2775387db27e7071e1d539",
+      "sha256": "c139a0e6cfc16078ce6e492cdc69dd5d5e4f9f207199ae77f0c706b1a38f7029",
+      "bytes": 34345,
+      "lines": 715,
+      "matchesReleasedHash": true,
+      "matchesReleasedBlob": true,
+      "unchangedFromPrior": true
+    },
+    {
+      "path": "tools/strategy-lab.js",
+      "blob": "92875f12fe15e7de300411ff2f80cc5275704041",
+      "sha256": "752ee957474375f4060e43348abab18f6352a755c79400da1ed0851f920e330d",
+      "bytes": 22489,
+      "lines": 600,
+      "matchesReleasedHash": true,
+      "matchesReleasedBlob": true,
+      "unchangedFromPrior": false
+    },
+    {
+      "path": "tools/weekend-campaign-gauntlet.js",
+      "blob": "3742c9edb79b55b52984e725a7f943af1645d267",
+      "sha256": "1db8c9b0a318fa3601a46400fdb51a2375b650d6336483e93299a453d7c0bf00",
+      "bytes": 42516,
+      "lines": 1209,
+      "matchesReleasedHash": true,
+      "matchesReleasedBlob": true,
+      "unchangedFromPrior": true
+    }
+  ],
+  "companion": {
+    "path": "core/ExitContractManager.js",
+    "blob": "20e302fc6349d6d8ae959c47ba527da0edd21bb9",
+    "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+    "bytes": 47331,
+    "lines": 1110,
+    "unchangedFromPrior": true
+  },
+  "priorLab": {
+    "sha256": "57f7dac582243a0225b3310c345c5c71eb52dab77a01fcd14e2a1942973c7582",
+    "bytes": 21416,
+    "lines": 589
+  },
+  "allTenOperatingIdentitiesUnchanged": true,
+  "branch": "codex/archive-legacy-env",
+  "head": "b945efe24bd871c379488f3dcc0df92a95c0c8e9",
+  "execution": "Static bytes/hash/git-show comparison only; no target imports or helper runs.",
+  "diffComparison": {
+    "initialByteAssertionFailed": true,
+    "reason": "Existing candidate.diff is a Python unified diff; git diff adds file/index headers and hunk function context. This is formatting, not source drift.",
+    "saved": {
+      "sha256": "fced627ebc55593cb313dc312b9cc8e920ff30c9817a52fcbc9249b8ed717b22",
+      "bytes": 3829,
+      "lines": 57
+    },
+    "git": {
+      "sha256": "f254c949216999526dbc9f72771d16a5d08961ba51483e5734e6813e9e58ffd0",
+      "bytes": 4097,
+      "lines": 59
+    },
+    "allAddedRemovedAndContextLinesEqual": true
+  }
+}

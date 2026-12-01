@@ -1,0 +1,77 @@
+{
+  "actualMatrixReport": {
+    "path": "runs/acceptance-01/artifacts/results/matrix-native-streams-bfe1be6ed607-RSI-conf-2026-12-01-1796161359684.json",
+    "sha256": "643ab8659fda49b43ffd377dbe8dbfb52beabd7389183aef9d21019624f1e69e",
+    "bytes": 140961
+  },
+  "actualMatrixCsv": {
+    "path": "runs/acceptance-01/artifacts/results/matrix-native-streams-bfe1be6ed607-RSI-conf-2026-12-01-1796161359684.csv",
+    "sha256": "0c17ffdbc3ac38cf20d7f6256687ae49fab13c7922838615074bda424691e5fa",
+    "bytes": 424
+  },
+  "actualNativeReport": {
+    "path": "runs/acceptance-01/artifacts/results/runs/1796161359465-17-matrix-1796161357072-pbgm-1a95e9e1-3a14-4036-a47d-be9643913ddf/report-native-streams.json",
+    "sha256": "d4063d805b1904cd089d043aa9e8f6449bf42d8b13c147169b0cc4dee87d4d10",
+    "bytes": 83849
+  },
+  "actualNativeTradesCsv": {
+    "path": "runs/acceptance-01/artifacts/results/runs/1796161359465-17-matrix-1796161357072-pbgm-1a95e9e1-3a14-4036-a47d-be9643913ddf/trades.csv",
+    "sha256": "703942ceee76d8858d08ac8804fcaa0d9b7735c712dcb0abd8f16dda8275d206",
+    "bytes": 3815
+  },
+  "actualFinalState": {
+    "path": "runs/acceptance-01/artifacts/results/worker-state/matrix-1796161357072-pbgm/final-state.json",
+    "sha256": "c1f1aa59ecd2fee839dc048006b73e60c779af01d409de07dd6f0db7e284cdc6",
+    "bytes": 1766
+  },
+  "actualChildInvocation": {
+    "path": "runs/acceptance-01/artifacts/results/worker-state/matrix-1796161357072-pbgm/observed-child-invocation.json",
+    "sha256": "f32e37590dbcc40c6998af3af98e89decabfeb039cfc8e8b5e84bb5ac9da2c16",
+    "bytes": 1141
+  },
+  "actualChildExit": {
+    "path": "runs/acceptance-01/artifacts/results/worker-state/matrix-1796161357072-pbgm/observed-child-exit.json",
+    "sha256": "15be0125d9f58c6733b6339ac9596a1f477f9815afdcf720701a0a2e9e2e9c33",
+    "bytes": 51
+  },
+  "actualChildStdout": {
+    "path": "runs/acceptance-01/artifacts/results/worker-state/matrix-1796161357072-pbgm/observed-child.stdout.log",
+    "sha256": "422c3a906039e887c0812496e471f3f40b289d9cce67de2a512ab64c83b025ba",
+    "bytes": 1695
+  },
+  "actualChildStderr": {
+    "path": "runs/acceptance-01/artifacts/results/worker-state/matrix-1796161357072-pbgm/observed-child.stderr.log",
+    "sha256": "c65e71915961844da135b50f90cda279931cd927cda539d40cc708582e656e4e",
+    "bytes": 2253
+  },
+  "actualDecisionExecutionObservations": {
+    "path": "runs/acceptance-01/artifacts/results/worker-state/matrix-1796161357072-pbgm/observed.jsonl",
+    "sha256": "8fbc03d3433bd99c240ade6d23465e1180d6498fc7e33b37ce8ddc79796040fd",
+    "bytes": 292032
+  },
+  "actualWorkerDescriptor": {
+    "path": "runs/acceptance-01/artifacts/results/worker-state/matrix-1796161357072-pbgm/observed-worker-descriptor.json",
+    "sha256": "e0d92e7a9b837fa7a629d6e6e1fc9b3f38a54668ea1a34523e45c1dfef2b255a",
+    "bytes": 3190
+  },
+  "matrixStdout": {
+    "path": "runs/acceptance-01/artifacts/matrix.stdout.log",
+    "sha256": "93b0535701e77f6d999dbcd3a99cb844f35489a6576a393021ff8d94ad5d1002",
+    "bytes": 1992
+  },
+  "matrixStderr": {
+    "path": "runs/acceptance-01/artifacts/matrix.stderr.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "reconciliation": {
+    "path": "runs/reconciliation-01/artifacts/acceptance.json",
+    "sha256": "9f2bb6a784850e6a9e419a44232e00d45b166ddd32426f8cd3fb3778ce54fe8a",
+    "bytes": 2675
+  },
+  "reconciliationChecks": {
+    "path": "runs/reconciliation-01/artifacts/checks.json",
+    "sha256": "2341048ef472cba2c99fe126599b7af791bdf0a3c1e19a7ca092d08b84e9f3dc",
+    "bytes": 11058
+  }
+}

@@ -1,0 +1,13 @@
+diff --git a/tools/weekend-campaign-gauntlet.js b/tools/weekend-campaign-gauntlet.js
+index 14f006a0..3742c9ed 100644
+--- a/tools/weekend-campaign-gauntlet.js
++++ b/tools/weekend-campaign-gauntlet.js
+@@ -953,6 +953,8 @@ async function runDataParityForManifest(options) {
+         path: output,
+         dataFile: stamp.dataFile,
+         dataFileSha256: stamp.dataFileSha256,
++        symbol: stamp.symbol,
++        timeframe: stamp.timeframe,
+         stampedAt: stamp.stampedAt,
+         selectedInputs: {
+           referenceFile,

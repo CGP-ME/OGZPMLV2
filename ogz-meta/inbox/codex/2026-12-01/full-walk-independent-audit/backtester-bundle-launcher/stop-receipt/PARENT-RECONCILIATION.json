@@ -1,0 +1,61 @@
+{
+  "atUtc": "2026-12-01T22:15:55.624401+00:00",
+  "method": "Parent recalculation from saved actual native CSV and final state; no trading module import or worker rerun.",
+  "inputCsvSha256": "1e74ac88a3fbb92625315d9a0c5a49aadd7d9016010e4a6be18c26d65b11bde6",
+  "rows": [
+    {
+      "symbol": "TSLA",
+      "closedQuantity": "10",
+      "gross": "2.00350000000010",
+      "entryFeeAllocated": "0.375",
+      "exitFee": "0.75",
+      "net": "0.87850000000010",
+      "partial": "true"
+    },
+    {
+      "symbol": "MSFT",
+      "closedQuantity": "4",
+      "gross": "1.60280000000008",
+      "entryFeeAllocated": "0.375",
+      "exitFee": "0.75",
+      "net": "0.47780000000008",
+      "partial": "true"
+    },
+    {
+      "symbol": "MSFT",
+      "closedQuantity": "4",
+      "gross": "1.60280000000008",
+      "entryFeeAllocated": "0.375",
+      "exitFee": "0.75",
+      "net": "0.47780000000008",
+      "partial": "false"
+    },
+    {
+      "symbol": "TSLA",
+      "closedQuantity": "10",
+      "gross": "3.00300000000020",
+      "entryFeeAllocated": "0.375",
+      "exitFee": "0.75",
+      "net": "1.87800000000020",
+      "partial": "false"
+    }
+  ],
+  "entryPositions": 2,
+  "fees": "4.500",
+  "net": "3.71210000000046",
+  "finalEquity": "10003.7121000000004187",
+  "finalStateFlat": true,
+  "stopReceipt": {
+    "path": "exitContracts.RSI.stopLossPercent",
+    "scope": "strategy_configuration_before_trade_contract",
+    "resolvedPercent": -10,
+    "source": "descriptor:override:exitContracts.RSI.stopLossPercent",
+    "canonicalBaselineMagnitudePercent": 0.8,
+    "generatedOverridePercent": null
+  },
+  "reportedMagnitude": 10,
+  "canonicalBaselineMagnitude": 0.8,
+  "configurationFingerprintsAgree": true,
+  "tolerance": "1E-8",
+  "limits": "Synthetic long RSI/minimum-order-fee scenario. Does not prove profitability, live behavior, an actual stop hit or full market coverage."
+}

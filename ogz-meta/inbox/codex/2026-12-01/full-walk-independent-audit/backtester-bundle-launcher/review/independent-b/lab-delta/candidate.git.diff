@@ -1,0 +1,59 @@
+diff --git a/tools/strategy-lab.js b/tools/strategy-lab.js
+index a37d865d..92875f12 100644
+--- a/tools/strategy-lab.js
++++ b/tools/strategy-lab.js
+@@ -224,6 +224,7 @@ function normalizeMatrixResult(result, sourceFile) {
+   const hasWorkerReportPointer = typeof result.reportPath === 'string' && result.reportPath.trim().length > 0;
+   return {
+     name: result.name || null,
++    nameMeaning: result.nameMeaning ?? null,
+     strategy: result.strategy || 'unknown',
+     timeframe: result.timeframe ?? null,
+     config: result.config ?? null,
+@@ -245,7 +246,9 @@ function normalizeMatrixResult(result, sourceFile) {
+     fees: finiteNumber(result.fees),
+     confidence: result.conf ?? null,
+     lockedStopLoss: result.lockedSL ?? null,
++    lockedSLMeaning: result.lockedSLMeaning ?? null,
+     stopLossPercent: result.stopLossPercent ?? null,
++    stopLossMeaning: result.stopLossMeaning ?? null,
+     tiers: result.tiers || null,
+     reportPath: result.reportPath || null,
+     hasWorkerReportPointer,
+@@ -286,6 +289,7 @@ function applyMatrixReport(dossiers, report, filePath, requiredFeeProfile, loade
+       type: 'matrix_result',
+       path: filePath,
+       config: normalized.name,
++      nameMeaning: normalized.nameMeaning,
+       timeframe: normalized.timeframe,
+       reportPath: normalized.reportPath,
+       trades: normalized.trades,
+@@ -483,9 +487,16 @@ function renderMarkdown(report) {
+       const scope = best.dataset?.receipt?.data?.streams
+         ? `symbols=${best.dataset.receipt.identity.symbols.join(',')} observationFrames=${best.frameScope?.observationTimeframes?.join(',') ?? 'unavailable'} entryFrames=${best.frameScope?.entryTimeframes?.join(',') ?? 'unavailable'} datasetSha256=${best.dataset.sha256}`
+         : `timeframe=${best.timeframe ?? 'unavailable'}`;
+-      lines.push(`Best config: ${best.name || 'unknown'} ${scope} netPnl=${best.netPnl.toFixed(2)} trades=${best.trades}`);
+-      lines.push(`Best config source: ${best.sourceFile ?? 'unavailable'}`);
+-      lines.push(`Best config worker report: ${best.reportPath ?? 'unavailable'}`);
++      const label = best.nameMeaning === 'generated_trial_request' ? 'Best generated trial' : 'Best config';
++      const knownStopInput = best.stopLossMeaning === 'strategy_configuration_magnitude_before_trade_contract'
++        && best.workerEnv?.stopInput?.scope === 'strategy_configuration_before_trade_contract'
++        && Number.isFinite(best.workerEnv.stopInput.resolvedPercent) && Number.isFinite(best.stopLossPercent);
++      const knownBaseline = best.lockedSLMeaning === 'canonical_baseline_magnitude' && Number.isFinite(best.lockedStopLoss);
++      lines.push(`${label}: ${best.name || 'unknown'} ${scope} netPnl=${best.netPnl.toFixed(2)} trades=${best.trades}`);
++      lines.push(`Configured stop input magnitude (before final trade contract): ${knownStopInput ? best.stopLossPercent + '%' : 'unavailable'}`);
++      lines.push(`Canonical stop baseline magnitude: ${knownBaseline ? best.lockedStopLoss + '%' : 'unavailable'}`);
++      lines.push(`${label} source: ${best.sourceFile ?? 'unavailable'}`);
++      lines.push(`${label} worker report: ${best.reportPath ?? 'unavailable'}`);
+     }
+     lines.push(`Trades: ${dossier.trades.totalTrades}, WR=${dossier.trades.winRate.toFixed(1)}%, netPnl=${dossier.trades.netPnl.toFixed(2)}, fees=${dossier.trades.fees.toFixed(2)}`);
+     lines.push(`Hold asymmetry: winners=${dossier.trades.avgHoldWinnerMinutes.toFixed(1)}m, losers=${dossier.trades.avgHoldLoserMinutes.toFixed(1)}m`);
+@@ -493,7 +504,7 @@ function renderMarkdown(report) {
+     lines.push('Evidence:');
+     for (const item of dossier.evidence) {
+       const details = [
+-        item.config ? `config=${item.config}` : null,
++        item.config ? `${item.nameMeaning === 'generated_trial_request' ? 'generatedTrial' : 'config'}=${item.config}` : null,
+         item.type === 'matrix_result' ? `timeframe=${item.timeframe ?? 'unavailable'}` : null,
+         item.reportPath ? `workerReport=${item.reportPath}` : null,
+         item.trades != null ? `trades=${item.trades}` : null,

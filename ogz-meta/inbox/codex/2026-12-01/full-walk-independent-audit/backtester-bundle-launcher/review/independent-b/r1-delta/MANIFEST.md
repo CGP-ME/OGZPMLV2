@@ -1,0 +1,5 @@
+# R1 independent source delta custody
+
+Date: 2026-12-01 UTC. Author: independent investigator B (`/root/pine_complete_b`). This lane preserves the focused source review requested by the parent after accepting R1. The complete new gauntlet source was copied verbatim from the working file only after verifying the requested SHA; the complete diff compares it with the original pinned candidate. Companion source files remain in the original immutable independent source packet and are referenced by exact path/hash in SOURCE-READ-MANIFEST.json. No originals were rewritten.
+
+Keep SOURCE-DELTA-CONCLUSION.md for the bounded source conclusion and residuals, SOURCE-READ-MANIFEST.json for operating continuity/current checkout boundary and exact read ranges, candidate.diff and source/tools/weekend-campaign-gauntlet.js for inspectable source evidence. SOURCE-DELTA-FREEZE.json hashes these artifacts before any campaign-projection author evidence is read; the freeze does not hash itself. No full-panel/Mercury, runtime activation, production write, source import or git mutation is claimed.

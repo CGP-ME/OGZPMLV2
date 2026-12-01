@@ -1,0 +1,1250 @@
+{
+  "createdAt": "2026-12-01T21:45:49.412696+00:00",
+  "phase": "released_author_evidence_assessment",
+  "sourceFreezeSha256": "d3761176172d0c4be7eb48f9da6aad197ad4cd738274ba4eae45d402ff2b00ec",
+  "upstreamFreeze": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/FREEZE.json",
+  "upstreamFreezeSha256": "ecbb7420399d64c51c670cc152404fcc5019daed760df5686664eba134d877cb",
+  "upstreamArtifactsChecked": 496,
+  "upstreamArtifactMismatches": [],
+  "reads": [
+    {
+      "path": "implementation/RESULTS.md",
+      "sha256": "c3a54e9658bfb796dbaa1ae47932fa4ee255b111d4f154e9872567c300ce0c92",
+      "bytes": 18684,
+      "lines": 85,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          85
+        ]
+      ]
+    },
+    {
+      "path": "implementation/SOURCE-MANIFEST.json",
+      "sha256": "62bc85245227f11f2ea009cc1d42c06aac75e5520290928ecbbb380311d1931e",
+      "bytes": 11016,
+      "lines": 316,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          316
+        ]
+      ]
+    },
+    {
+      "path": "implementation/ACCEPTED-ADDENDUM.md",
+      "sha256": "78337856f84040329b62f891bd20330875a2414724170eb0889d6cc964820c7e",
+      "bytes": 6529,
+      "lines": 28,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          28
+        ]
+      ]
+    },
+    {
+      "path": "implementation/ATTEMPTS.json",
+      "sha256": "580711a7b98cb7e5c6fc0f2a05dad509586bc0fabc4437e7544d9a3a9c91275e",
+      "bytes": 35917,
+      "lines": 941,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          941
+        ]
+      ]
+    },
+    {
+      "path": "implementation/REVIEW-PIN-02.json",
+      "sha256": "deb9c193c8e3f18546a1d51ad7318ce9e7483439ffe55fcaa2d7c54ab2a62b80",
+      "bytes": 363,
+      "lines": 11,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          11
+        ]
+      ]
+    },
+    {
+      "path": "implementation/PARENT-FREEZE-VALIDATION.json",
+      "sha256": "cdb2620eb8c1f0d8c02176fcfc1d29b9cd10215b3bf8aa23fc79e4675ae05153",
+      "bytes": 733,
+      "lines": 9,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          9
+        ]
+      ]
+    },
+    {
+      "path": "implementation/capture-run.py",
+      "sha256": "fef3c27932cec1f6ae59ddf4819423778fc69f1c83d5e846e509bb4e14bb9735",
+      "bytes": 4894,
+      "lines": 77,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          77
+        ]
+      ]
+    },
+    {
+      "path": "implementation/runs/candidate-05/matrix-native.cjs",
+      "sha256": "f81ec089d1e1a1694b2a4cf30fc5ba312eca09053dadb1181cc807aeeee68978",
+      "bytes": 18848,
+      "lines": 229,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          229
+        ]
+      ]
+    },
+    {
+      "path": "implementation/runs/consumers-05/matrix-consumers.cjs",
+      "sha256": "99312fe6eca9dffeb51b40427c6469ef1544dd3c152abfcd39947645eee0c2e6",
+      "bytes": 19460,
+      "lines": 232,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          232
+        ]
+      ]
+    },
+    {
+      "path": "implementation/runs/single-gap-after-01/single-dataset-contract.cjs",
+      "sha256": "52023bbc91be02266be4dfe2334e12d4ddddd0cb95ca21e1b0cc28f0e6a50224",
+      "bytes": 12541,
+      "lines": 146,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          146
+        ]
+      ]
+    },
+    {
+      "path": "implementation/runs/fingerprint-01/fingerprint-diff.cjs",
+      "sha256": "d5d61f8d3d59f97de278bcc024196f61db1ed64e54edcc03753dda606ea8e7dc",
+      "bytes": 5343,
+      "lines": 74,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          74
+        ]
+      ]
+    },
+    {
+      "path": "implementation/runs/fingerprint-01/stdout.log",
+      "sha256": "0905a45cc5a5874ffeb685b5b9598e0dd99fe489b4a7fd1641adc73ac216bd6f",
+      "bytes": 5690,
+      "lines": 4,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          4
+        ]
+      ]
+    },
+    {
+      "path": "implementation/runs/fingerprint-01/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "lines": 1,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "path": "implementation/runs/single-gap-before-01/single-dataset-contract.cjs",
+      "sha256": "52023bbc91be02266be4dfe2334e12d4ddddd0cb95ca21e1b0cc28f0e6a50224",
+      "bytes": 12541,
+      "lines": 146,
+      "mode": "identical_bytes_to_complete_read",
+      "note": "Byte-identical to single-gap-after-01 fixture; the attempt stage and source version differ."
+    },
+    {
+      "path": "implementation/runs/candidate-05/receipt.json",
+      "sha256": "fcadd6b6b05d787dfe74622b1ec167aaa563157193a6dbc91ae0d8ef00cdfee9",
+      "bytes": 3426,
+      "lines": 66,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          66
+        ]
+      ]
+    },
+    {
+      "path": "implementation/runs/consumers-05/receipt.json",
+      "sha256": "66ed855af5bbf7435b3e485fdd137cb56a54b093d7be6634af8be058cbffdfa5",
+      "bytes": 3797,
+      "lines": 70,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          70
+        ]
+      ]
+    },
+    {
+      "path": "implementation/runs/single-gap-before-01/receipt.json",
+      "sha256": "e2662202407601082b0ca1cc468f710d28239c2c1fa1e1a212d21da9a73abbc5",
+      "bytes": 3826,
+      "lines": 70,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          70
+        ]
+      ]
+    },
+    {
+      "path": "implementation/runs/single-gap-after-01/receipt.json",
+      "sha256": "f4fa09f55fa4a3b38b1ef5232db9c796fdb9a66d9bf23fd3386c37f2ee883d07",
+      "bytes": 3825,
+      "lines": 70,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          70
+        ]
+      ]
+    },
+    {
+      "path": "implementation/runs/fingerprint-01/receipt.json",
+      "sha256": "3a516a3c01dfc8424805d893f5ec60337739c485bc8a4ff229b4e2692993589b",
+      "bytes": 3408,
+      "lines": 65,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          65
+        ]
+      ]
+    },
+    {
+      "path": "implementation/runs/candidate-05/stdout.log",
+      "sha256": "15980c4302b6f6ea138fd615bdb82b0f08a27bfe9b980de6743c4d88a7df8a55",
+      "bytes": 5534678,
+      "lines": 403,
+      "mode": "numbered_non_ARTIFACT_lines_and_decoded_export_validation",
+      "note": "All non-ARTIFACT result/control lines examined; encoded artifact payloads independently decoded and compared with exported bytes, not represented as a complete human read of every exported file. Repeated RESTORED lists checked against git base."
+    },
+    {
+      "path": "implementation/runs/candidate-05/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "lines": 1,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "path": "implementation/runs/consumers-05/stdout.log",
+      "sha256": "17e5dd3603001322a6fa90354147e6fa3c9051d86f8b3c09879abf581c9d50c3",
+      "bytes": 4061704,
+      "lines": 77,
+      "mode": "numbered_non_ARTIFACT_lines_and_decoded_export_validation",
+      "note": "All non-ARTIFACT result/control lines examined; encoded artifact payloads independently decoded and compared with exported bytes, not represented as a complete human read of every exported file. Repeated RESTORED lists checked against git base."
+    },
+    {
+      "path": "implementation/runs/consumers-05/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "lines": 1,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "path": "implementation/runs/single-gap-before-01/stdout.log",
+      "sha256": "c65a491973f47ec7f376677be7484de06d03da00bb367bdf72a0c6cf0e249b66",
+      "bytes": 1202831,
+      "lines": 35,
+      "mode": "numbered_non_ARTIFACT_lines_and_decoded_export_validation",
+      "note": "All non-ARTIFACT result/control lines examined; encoded artifact payloads independently decoded and compared with exported bytes, not represented as a complete human read of every exported file. Repeated RESTORED lists checked against git base."
+    },
+    {
+      "path": "implementation/runs/single-gap-before-01/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "lines": 1,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "path": "implementation/runs/single-gap-after-01/stdout.log",
+      "sha256": "6d80a089f900f80ab4dfc00516feabf3e2c14487d023c1cd13f187ed4733df8f",
+      "bytes": 1208658,
+      "lines": 38,
+      "mode": "numbered_non_ARTIFACT_lines_and_decoded_export_validation",
+      "note": "All non-ARTIFACT result/control lines examined; encoded artifact payloads independently decoded and compared with exported bytes, not represented as a complete human read of every exported file. Repeated RESTORED lists checked against git base."
+    },
+    {
+      "path": "implementation/runs/single-gap-after-01/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "lines": 1,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "path": "implementation/runs/candidate-01/stderr.log",
+      "sha256": "6b93092034343a6828da9eb31c813e0091107e2db07db27768a34011bd8b05f8",
+      "bytes": 1161,
+      "lines": 13,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          13
+        ]
+      ]
+    },
+    {
+      "path": "implementation/runs/candidate-02/stderr.log",
+      "sha256": "853a06ea22122fa0f6bb8b9f955bbaa3eac1e0c5560070151494cb2e14ff7449",
+      "bytes": 1262,
+      "lines": 28,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          28
+        ]
+      ]
+    },
+    {
+      "path": "implementation/runs/candidate-03/stderr.log",
+      "sha256": "a32b004fb837277feb346564911b52567f23c566c0a5d8eec77c87cd67856aba",
+      "bytes": 1262,
+      "lines": 28,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          28
+        ]
+      ]
+    },
+    {
+      "path": "implementation/runs/candidate-04/stderr.log",
+      "sha256": "0758844c154f073448f9e988b9408cf100b75074d0863ab3263012da4e972fad",
+      "bytes": 972,
+      "lines": 9,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          9
+        ]
+      ]
+    },
+    {
+      "path": "implementation/runs/consumers-01/stderr.log",
+      "sha256": "ed3142d09e55944d56baaa051a4d914e53efba82b365d30e0ca917e2f9f5fd74",
+      "bytes": 983,
+      "lines": 9,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          9
+        ]
+      ]
+    },
+    {
+      "path": "implementation/runs/candidate-05/artifacts/single/matrix-tsla-1m-RSI-conf-2026-12-01-1796159807187.json",
+      "sha256": "e47b9e2581452230cbbd343a1550003e78cec219870a5be6c5d749da3102efba",
+      "bytes": 114281,
+      "lines": 2928,
+      "mode": "whole_JSON_parse_selected_fields",
+      "note": "Result/failure status, native pointer, dataset identity, configuration/runtime identity, overrides, counts and financial fields; projection retained in EVIDENCE-OUTCOMES.json. Repeated resolved exit-contract trees not exhaustively read."
+    },
+    {
+      "path": "implementation/runs/candidate-05/artifacts/single/runs/1796159806987-16-matrix-1796159804378-f9ob-bbfdd6ad-bde3-402d-88da-2c09d587f6a0/report-TSLA.json",
+      "sha256": "58d9c81cc7c91fec493e99daf635ea3793690e36f84bb9acb52cb4f2bb5783f7",
+      "bytes": 4196,
+      "lines": 151,
+      "mode": "whole_JSON_parse_selected_fields",
+      "note": "Summary, trade count, final positions and configuration read; selected receipt projection retained."
+    },
+    {
+      "path": "implementation/runs/candidate-05/artifacts/single/runs/1796159806987-16-matrix-1796159804378-f9ob-bbfdd6ad-bde3-402d-88da-2c09d587f6a0/trades.csv",
+      "sha256": "393a7ae02c8a5641c4f50561168c1839855ffd39813fe6444c36c4481d51d255",
+      "bytes": 966,
+      "lines": 1,
+      "mode": "byte_hash_and_line_count",
+      "note": "Header-only: zero data rows."
+    },
+    {
+      "path": "implementation/runs/candidate-05/artifacts/bundle/matrix-native-streams-35cb95e95025-RSI-conf-2026-12-01-1796159811070.json",
+      "sha256": "bcf096ab0a929a339812fe509f5684de2aaefd03f49bd34f53b7140c463e7c53",
+      "bytes": 134262,
+      "lines": 3525,
+      "mode": "whole_JSON_parse_selected_fields",
+      "note": "Result/failure status, native pointer, dataset identity, configuration/runtime identity, overrides, counts and financial fields; projection retained in EVIDENCE-OUTCOMES.json. Repeated resolved exit-contract trees not exhaustively read."
+    },
+    {
+      "path": "implementation/runs/candidate-05/artifacts/bundle/runs/1796159810871-34-matrix-1796159807578-0e0m-990f6a9c-711a-40cb-a9ca-b26ed43a0798/report-native-streams.json",
+      "sha256": "5302affee885d1eb549ce10ef72cdfbf0e58da6a8ce968f80808384a56c836c8",
+      "bytes": 7865,
+      "lines": 271,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          271
+        ]
+      ]
+    },
+    {
+      "path": "implementation/runs/candidate-05/artifacts/bundle/runs/1796159810871-34-matrix-1796159807578-0e0m-990f6a9c-711a-40cb-a9ca-b26ed43a0798/trades.csv",
+      "sha256": "393a7ae02c8a5641c4f50561168c1839855ffd39813fe6444c36c4481d51d255",
+      "bytes": 966,
+      "lines": 1,
+      "mode": "byte_hash_and_line_count",
+      "note": "Header-only: zero data rows."
+    },
+    {
+      "path": "implementation/runs/candidate-05/artifacts/single_descriptor/matrix-tsla-1m-RSI-conf-2026-12-01-1796159814383.json",
+      "sha256": "3fea803598287eb7f4009a45563bc67f5ee0f9f31a305cf7d0fa47f17b1aa4bc",
+      "bytes": 114486,
+      "lines": 2928,
+      "mode": "whole_JSON_parse_selected_fields",
+      "note": "Result/failure status, native pointer, dataset identity, configuration/runtime identity, overrides, counts and financial fields; projection retained in EVIDENCE-OUTCOMES.json. Repeated resolved exit-contract trees not exhaustively read."
+    },
+    {
+      "path": "implementation/runs/candidate-05/artifacts/single_descriptor/runs/1796159814163-52-matrix-1796159811526-xa8v-b603256a-92a8-4578-a728-2adfc85efa9e/report-TSLA.json",
+      "sha256": "5ca518f52aecd289310e21a35033424dcb46e2be5654ab5db5f161fbc75255c6",
+      "bytes": 4196,
+      "lines": 151,
+      "mode": "whole_JSON_parse_selected_fields",
+      "note": "Summary, trade count, final positions and configuration read; selected receipt projection retained."
+    },
+    {
+      "path": "implementation/runs/candidate-05/artifacts/single_descriptor/runs/1796159814163-52-matrix-1796159811526-xa8v-b603256a-92a8-4578-a728-2adfc85efa9e/trades.csv",
+      "sha256": "393a7ae02c8a5641c4f50561168c1839855ffd39813fe6444c36c4481d51d255",
+      "bytes": 966,
+      "lines": 1,
+      "mode": "byte_hash_and_line_count",
+      "note": "Header-only: zero data rows."
+    },
+    {
+      "path": "implementation/runs/candidate-05/artifacts/missing_configured_stream/matrix-native-streams-559f0124afca-RSI-conf-2026-12-01-1796159817368.json",
+      "sha256": "5e1b2ebd8c890ea586994a6f40d0980092fa9d56d7377973c4f488471131c439",
+      "bytes": 19314,
+      "lines": 416,
+      "mode": "whole_JSON_parse_selected_fields",
+      "note": "Result/failure status, native pointer, dataset identity, configuration/runtime identity, overrides, counts and financial fields; projection retained in EVIDENCE-OUTCOMES.json. Repeated resolved exit-contract trees not exhaustively read."
+    },
+    {
+      "path": "implementation/runs/candidate-05/artifacts/native_admission_failure/matrix-native-streams-d860bee25b2f-RSI-conf-2026-12-01-1796159820578.json",
+      "sha256": "2c6f17de5e088268739a611b0c6d1cb76584e16cfa8a5f763a9b31c1682c1c1d",
+      "bytes": 74388,
+      "lines": 1881,
+      "mode": "whole_JSON_parse_selected_fields",
+      "note": "Result/failure status, native pointer, dataset identity, configuration/runtime identity, overrides, counts and financial fields; projection retained in EVIDENCE-OUTCOMES.json. Repeated resolved exit-contract trees not exhaustively read."
+    },
+    {
+      "path": "implementation/runs/candidate-05/artifacts/native_admission_failure/runs/1796159820353-133-matrix-1796159818580-qwut-30ef7496-36b7-4d36-914a-6444e45b988b/report-native-streams.json",
+      "sha256": "15e93a002f76642e0c54d199440e2bd02c42306389d4bd3970455caf06ea6ff9",
+      "bytes": 7934,
+      "lines": 275,
+      "mode": "whole_JSON_parse_selected_fields",
+      "note": "Summary, trade count, final positions and configuration read; selected receipt projection retained."
+    },
+    {
+      "path": "implementation/runs/candidate-05/artifacts/native_admission_failure/runs/1796159820353-133-matrix-1796159818580-qwut-30ef7496-36b7-4d36-914a-6444e45b988b/trades.csv",
+      "sha256": "393a7ae02c8a5641c4f50561168c1839855ffd39813fe6444c36c4481d51d255",
+      "bytes": 966,
+      "lines": 1,
+      "mode": "byte_hash_and_line_count",
+      "note": "Header-only: zero data rows."
+    },
+    {
+      "path": "implementation/runs/candidate-05/artifacts/single/worker-logs/matrix-1796159804378-f9ob.log",
+      "sha256": "9cfb2a97452c65d1480ed02fa131ed0bbc22a4a0691e4e088c54d371ad3ad674",
+      "bytes": 7720,
+      "lines": 136,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          136
+        ]
+      ]
+    },
+    {
+      "path": "implementation/runs/candidate-05/artifacts/bundle/worker-logs/matrix-1796159807578-0e0m.log",
+      "sha256": "6533a4a35ccfa91ce129b5dbae60ed5610210b3c62863d6c90baea0ad41e3e6f",
+      "bytes": 14292,
+      "lines": 249,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          249
+        ]
+      ]
+    },
+    {
+      "path": "implementation/runs/candidate-05/artifacts/native_admission_failure/worker-logs/matrix-1796159818580-qwut.log",
+      "sha256": "bce52286898bff96b024dbd96c003bab3ea53969f03d3d9ef56a700bcb766082",
+      "bytes": 1616,
+      "lines": 26,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          26
+        ]
+      ]
+    },
+    {
+      "path": "implementation/runs/candidate-05/artifacts/single_descriptor/worker-state/matrix-1796159811526-xa8v/runtime-audit/fatal-events.jsonl",
+      "sha256": "9c43bbe7d2c359d06a1b635fb83f477e89e935408f4dfacf9859370e098b2905",
+      "bytes": 805,
+      "lines": 1,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "path": "implementation/runs/candidate-05/artifacts/bundle/worker-state/matrix-1796159807578-0e0m/runtime-audit/fatal-events.jsonl",
+      "sha256": "19eeb899ce419eae5e5e9b7b6c24f3489e46d5fc8285090ff50676a8fa49be59",
+      "bytes": 805,
+      "lines": 1,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "path": "implementation/runs/candidate-05/artifacts/single/worker-state/matrix-1796159804378-f9ob/runtime-audit/fatal-events.jsonl",
+      "sha256": "dd8c0e1415730abe4a446cca0b4f3e5f56a794e320fca8cfd990cb3565d807c4",
+      "bytes": 805,
+      "lines": 1,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "path": "implementation/runs/candidate-05/artifacts/native_admission_failure/worker-state/matrix-1796159818580-qwut/runtime-audit/fatal-events.jsonl",
+      "sha256": "e80a29ac761996cb75bf4a5f10cc14bcb7ff8462b3c4fdda48282cb389e0d105",
+      "bytes": 806,
+      "lines": 1,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "path": "implementation/runs/consumers-05/artifacts/consumer-evidence/legacy_receiptless_behavior_preserved/matrix-legacy_receiptless_behavior_preserved.json",
+      "sha256": "7d63d37413158d45925bb09c7f9cffc1b608dcc84344dcb6df6b41340c35c9d7",
+      "bytes": 113719,
+      "lines": 2923,
+      "mode": "whole_JSON_parse_selected_fields",
+      "note": "Integrity status/version/checks/errors inspected; EVIDENCE-CONSUMERS.json retains projection."
+    },
+    {
+      "path": "implementation/runs/consumers-05/artifacts/consumer-evidence/missing_parity_refused/matrix-missing_parity_refused.json",
+      "sha256": "e7414b9f315a8e64c00686bad55d71ef126ee5a965c10a139d4a761fb7ca5b24",
+      "bytes": 138282,
+      "lines": 3662,
+      "mode": "whole_JSON_parse_selected_fields",
+      "note": "Integrity status/version/checks/errors inspected; EVIDENCE-CONSUMERS.json retains projection."
+    },
+    {
+      "path": "implementation/runs/consumers-05/artifacts/consumer-evidence/synthetic_bundle_integrity_mechanics/matrix-synthetic_bundle_integrity_mechanics.json",
+      "sha256": "1751828f1363ecd547bcc169197d2a96c315fdd0b749d075d57310aeb6f11df3",
+      "bytes": 156066,
+      "lines": 4092,
+      "mode": "whole_JSON_parse_selected_fields",
+      "note": "Integrity status/version/checks/errors inspected; EVIDENCE-CONSUMERS.json retains projection."
+    },
+    {
+      "path": "implementation/runs/consumers-05/artifacts/consumer-evidence/missing_native_pointer_refused/matrix-missing_native_pointer_refused.json",
+      "sha256": "237047b5e067e72a9e2c5e3058e94268df2011803be5fb03668c623f41e47ef3",
+      "bytes": 155675,
+      "lines": 4081,
+      "mode": "whole_JSON_parse_selected_fields",
+      "note": "Integrity status/version/checks/errors inspected; EVIDENCE-CONSUMERS.json retains projection."
+    },
+    {
+      "path": "implementation/runs/consumers-05/artifacts/consumer-evidence/legacy_single_file_integrity_shape/matrix-legacy_single_file_integrity_shape.json",
+      "sha256": "c0720317068df9f06b9112fbcee5fd814c2f16cec04daa791301f5b336f28a59",
+      "bytes": 116869,
+      "lines": 3023,
+      "mode": "whole_JSON_parse_selected_fields",
+      "note": "Integrity status/version/checks/errors inspected; EVIDENCE-CONSUMERS.json retains projection."
+    },
+    {
+      "path": "implementation/runs/consumers-05/artifacts/consumer-evidence/one_stamp_cannot_cover_bundle/matrix-one_stamp_cannot_cover_bundle.json",
+      "sha256": "222a67a5b6a7685c43fdecb3d20a05e593969d118820342b68b02ec9e37917fa",
+      "bytes": 142774,
+      "lines": 3770,
+      "mode": "whole_JSON_parse_selected_fields",
+      "note": "Integrity status/version/checks/errors inspected; EVIDENCE-CONSUMERS.json retains projection."
+    },
+    {
+      "path": "implementation/runs/consumers-05/artifacts/consumer-evidence/empty_bundle_results_refused/matrix-empty_bundle_results_refused.json",
+      "sha256": "b79d8b75b85e681548969a7a9b017dac202b0a7b023beb420fe0139481ede784",
+      "bytes": 96204,
+      "lines": 2458,
+      "mode": "whole_JSON_parse_selected_fields",
+      "note": "Integrity status/version/checks/errors inspected; EVIDENCE-CONSUMERS.json retains projection."
+    },
+    {
+      "path": "implementation/runs/consumers-05/artifacts/consumer-evidence/copied_coverage_drift_refused/matrix-copied_coverage_drift_refused.json",
+      "sha256": "d090f663d4fd5e1470639cc49f76563e787829a8519bbb21bfa407bdd8e73dbf",
+      "bytes": 154850,
+      "lines": 4058,
+      "mode": "whole_JSON_parse_selected_fields",
+      "note": "Integrity status/version/checks/errors inspected; EVIDENCE-CONSUMERS.json retains projection."
+    },
+    {
+      "path": "implementation/runs/consumers-05/artifacts/consumer-evidence/cross_stream_stamp_refused/matrix-cross_stream_stamp_refused.json",
+      "sha256": "55d78b32a4e7ed750fb5f820a0edb6d8b0a93a07fcf6674b9a88d138c114f9f4",
+      "bytes": 156567,
+      "lines": 4105,
+      "mode": "whole_JSON_parse_selected_fields",
+      "note": "Integrity status/version/checks/errors inspected; EVIDENCE-CONSUMERS.json retains projection."
+    },
+    {
+      "path": "implementation/runs/consumers-05/artifacts/consumer-evidence/wrong_stamp_hash_refused/matrix-wrong_stamp_hash_refused.json",
+      "sha256": "47ab071f1ddbb5b4751b13b076142678d94310fd9d78d9ac10ab8ef2c39095d6",
+      "bytes": 156485,
+      "lines": 4105,
+      "mode": "whole_JSON_parse_selected_fields",
+      "note": "Integrity status/version/checks/errors inspected; EVIDENCE-CONSUMERS.json retains projection."
+    },
+    {
+      "path": "implementation/runs/consumers-05/artifacts/consumer-evidence/descriptor_single_zero_trade_accepted/matrix-descriptor_single_zero_trade_accepted.json",
+      "sha256": "5ac570b36792b098c627f21f15fe6e02434284e26f7f91dc1d6f941f99dfcafd",
+      "bytes": 117078,
+      "lines": 3023,
+      "mode": "whole_JSON_parse_selected_fields",
+      "note": "Integrity status/version/checks/errors inspected; EVIDENCE-CONSUMERS.json retains projection."
+    },
+    {
+      "path": "implementation/runs/consumers-05/artifacts/consumer-evidence/descriptor_single_empty_results_refused/matrix-descriptor_single_empty_results_refused.json",
+      "sha256": "39e5c7c073dca841bf990bfb27064d8421fda9667935c6893c5607bce4cff893",
+      "bytes": 65939,
+      "lines": 1649,
+      "mode": "whole_JSON_parse_selected_fields",
+      "note": "Integrity status/version/checks/errors inspected; EVIDENCE-CONSUMERS.json retains projection."
+    },
+    {
+      "path": "implementation/runs/consumers-05/artifacts/consumer-evidence/duplicate_stamp_reference_refused/matrix-duplicate_stamp_reference_refused.json",
+      "sha256": "4469aac71d3bd919350aaaf9f93ab95dc9d91a25821ab69bc3b757bb384e5406",
+      "bytes": 147183,
+      "lines": 3877,
+      "mode": "whole_JSON_parse_selected_fields",
+      "note": "Integrity status/version/checks/errors inspected; EVIDENCE-CONSUMERS.json retains projection."
+    },
+    {
+      "path": "implementation/runs/consumers-05/artifacts/consumer-evidence/descriptor_single_missing_pointer_refused/matrix-descriptor_single_missing_pointer_refused.json",
+      "sha256": "fdefd4c2fedc2d6b7c29b0e8f70e553fa5d135657ba7ef75b48d04d23670188f",
+      "bytes": 116715,
+      "lines": 3012,
+      "mode": "whole_JSON_parse_selected_fields",
+      "note": "Integrity status/version/checks/errors inspected; EVIDENCE-CONSUMERS.json retains projection."
+    },
+    {
+      "path": "implementation/runs/consumers-05/artifacts/consumer-evidence/synthetic-lab.json",
+      "sha256": "57df904d4a849ac8b206d1459edba8cb3d0685f5880e05abaa2bfe5859fcff66",
+      "bytes": 382227,
+      "lines": 9234,
+      "mode": "whole_JSON_parse_selected_fields",
+      "note": "RSI verdict, selected result timeframe/trades, all stream counts, parity count and override receipt examined."
+    },
+    {
+      "path": "implementation/runs/consumers-05/artifacts/synthetic-parity-only/stamp-NVDA-5m.json",
+      "sha256": "439bceda99e591463e4c9c66a9a4654c03a18c049cafb42cb6222bcde6b53bcc",
+      "bytes": 3129,
+      "lines": 112,
+      "mode": "complete_parsed_JSON_render"
+    },
+    {
+      "path": "implementation/runs/consumers-05/artifacts/synthetic-parity-only/stamp-NVDA-1m.json",
+      "sha256": "95c0cbe70c87e37d07e5a1e2157b3ff4e9800732b469cdcf0e168818aaa74bd0",
+      "bytes": 3136,
+      "lines": 112,
+      "mode": "complete_parsed_JSON_render"
+    },
+    {
+      "path": "implementation/runs/consumers-05/artifacts/synthetic-parity-only/stamp-TSLA-1m.json",
+      "sha256": "a3f65b1994eb9dcd3d88299e74087a4dca137aa917b5823579a9595a48023c73",
+      "bytes": 3135,
+      "lines": 112,
+      "mode": "complete_parsed_JSON_render"
+    },
+    {
+      "path": "implementation/runs/consumers-05/artifacts/synthetic-parity-only/stamp-TSLA-5m.json",
+      "sha256": "191a3b8be9446f2ac7f36993da97e54d1c5ac0c4fc0dce9ad91819cb479db2aa",
+      "bytes": 3128,
+      "lines": 112,
+      "mode": "complete_parsed_JSON_render"
+    },
+    {
+      "path": "nonzero-acceptance/RESULTS.md",
+      "sha256": "bd3a60cfb9a21f5042b533fe6a8453b9e799505271dd191ea0edbb8a6738acdd",
+      "bytes": 6055,
+      "lines": 41,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          41
+        ]
+      ]
+    },
+    {
+      "path": "nonzero-acceptance/SOURCE-MANIFEST.json",
+      "sha256": "d284ae39586272ee6c4dad433c5d3f615dd5caa2ff87a39c49a94f2f87668360",
+      "bytes": 9505,
+      "lines": 214,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          214
+        ]
+      ]
+    },
+    {
+      "path": "nonzero-acceptance/EVIDENCE-INDEX.json",
+      "sha256": "a92755b2d3673a39fbf31602ddd43b2c02b5d4fe6aefe8779d16d432de5347fb",
+      "bytes": 3591,
+      "lines": 77,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          77
+        ]
+      ]
+    },
+    {
+      "path": "nonzero-acceptance/MANIFEST.md",
+      "sha256": "7dcdc9121e31432a9d623f05b902c7604ed32c65aaf75466c5332a27914cbc32",
+      "bytes": 1044,
+      "lines": 7,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          7
+        ]
+      ]
+    },
+    {
+      "path": "nonzero-acceptance/UNRESOLVED-PRESENTATION.json",
+      "sha256": "87a7641f343eb71721500ea0ede0222abcc7e5fc4b6487e7bd12beb9989a9d7b",
+      "bytes": 972,
+      "lines": 30,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          30
+        ]
+      ]
+    },
+    {
+      "path": "nonzero-acceptance/fixtures/config-changes.json",
+      "sha256": "e2d3553106a9929487a683bb39487ceb34cc41ecd333efc993dc4ed4d853c6cc",
+      "bytes": 1974,
+      "lines": 99,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          99
+        ]
+      ]
+    },
+    {
+      "path": "nonzero-acceptance/runs/acceptance-01/matrix-nonzero.py",
+      "sha256": "39da364ed83a24f51bd7bb3f765be715d132c66ee857a3fbe9ab62db086d677a",
+      "bytes": 18293,
+      "lines": 321,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          321
+        ]
+      ]
+    },
+    {
+      "path": "nonzero-acceptance/runs/acceptance-01/observe.cjs",
+      "sha256": "b58f339ce9e595e2acd63cdd77f07cb8e1ec28ea84ce4c6c0f4e2438adaa8605",
+      "bytes": 3033,
+      "lines": 50,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          50
+        ]
+      ]
+    },
+    {
+      "path": "nonzero-acceptance/runs/acceptance-01/matrix-observer-preload.cjs",
+      "sha256": "64c65db58c9870c1fe0aa8f641ea236c6b2007e5db7cc56699e3565ac22dce79",
+      "bytes": 2109,
+      "lines": 32,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          32
+        ]
+      ]
+    },
+    {
+      "path": "nonzero-acceptance/runs/reconciliation-01/reconcile-saved.py",
+      "sha256": "be668aa1bce22281e32d0e9056e5d7e7676788f99abb46ff50f3b4140eb38626",
+      "bytes": 2738,
+      "lines": 55,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          55
+        ]
+      ]
+    },
+    {
+      "path": "nonzero-acceptance/runs/acceptance-01/stderr.log",
+      "sha256": "3974918a9af3aab41ee7befde1b6b4d5baf55a3364691293f37bf232bf151fcc",
+      "bytes": 1157,
+      "lines": 16,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          16
+        ]
+      ]
+    },
+    {
+      "path": "nonzero-acceptance/runs/reconciliation-01/artifacts/acceptance.json",
+      "sha256": "9f2bb6a784850e6a9e419a44232e00d45b166ddd32426f8cd3fb3778ce54fe8a",
+      "bytes": 2675,
+      "lines": 84,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          84
+        ]
+      ]
+    },
+    {
+      "path": "nonzero-acceptance/runs/reconciliation-01/matrix-nonzero.py",
+      "sha256": "6ea6f24ac59b3832b3d876fa3f25ca93579457fbc5276367b99bebf2b67441f0",
+      "bytes": 18840,
+      "lines": 329,
+      "mode": "complete_difference_against_fully_read_original",
+      "note": "Complete unified diff against acceptance-01 read; unchanged text inherited only after static exact comparison."
+    },
+    {
+      "path": "nonzero-acceptance/runs/acceptance-01/artifacts/results/runs/1796161359465-17-matrix-1796161357072-pbgm-1a95e9e1-3a14-4036-a47d-be9643913ddf/trades.csv",
+      "sha256": "703942ceee76d8858d08ac8804fcaa0d9b7735c712dcb0abd8f16dda8275d206",
+      "bytes": 3815,
+      "lines": 5,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          5
+        ]
+      ]
+    },
+    {
+      "path": "nonzero-acceptance/runs/acceptance-01/artifacts/results/worker-state/matrix-1796161357072-pbgm/final-state.json",
+      "sha256": "c1f1aa59ecd2fee839dc048006b73e60c779af01d409de07dd6f0db7e284cdc6",
+      "bytes": 1766,
+      "lines": 56,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          56
+        ]
+      ]
+    },
+    {
+      "path": "nonzero-acceptance/runs/acceptance-01/artifacts/results/worker-state/matrix-1796161357072-pbgm/observed-child-invocation.json",
+      "sha256": "f32e37590dbcc40c6998af3af98e89decabfeb039cfc8e8b5e84bb5ac9da2c16",
+      "bytes": 1141,
+      "lines": 23,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          23
+        ]
+      ]
+    },
+    {
+      "path": "nonzero-acceptance/runs/acceptance-01/artifacts/results/worker-state/matrix-1796161357072-pbgm/observed-child-exit.json",
+      "sha256": "15be0125d9f58c6733b6339ac9596a1f477f9815afdcf720701a0a2e9e2e9c33",
+      "bytes": 51,
+      "lines": 5,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          5
+        ]
+      ]
+    },
+    {
+      "path": "nonzero-acceptance/runs/acceptance-01/artifacts/results/worker-state/matrix-1796161357072-pbgm/observed-child.stdout.log",
+      "sha256": "422c3a906039e887c0812496e471f3f40b289d9cce67de2a512ab64c83b025ba",
+      "bytes": 1695,
+      "lines": 30,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          30
+        ]
+      ]
+    },
+    {
+      "path": "nonzero-acceptance/runs/acceptance-01/artifacts/results/worker-state/matrix-1796161357072-pbgm/observed-child.stderr.log",
+      "sha256": "c65e71915961844da135b50f90cda279931cd927cda539d40cc708582e656e4e",
+      "bytes": 2253,
+      "lines": 28,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          28
+        ]
+      ]
+    },
+    {
+      "path": "nonzero-acceptance/runs/acceptance-01/artifacts/matrix.stdout.log",
+      "sha256": "93b0535701e77f6d999dbcd3a99cb844f35489a6576a393021ff8d94ad5d1002",
+      "bytes": 1992,
+      "lines": 49,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          49
+        ]
+      ]
+    },
+    {
+      "path": "nonzero-acceptance/runs/acceptance-01/artifacts/results/matrix-native-streams-bfe1be6ed607-RSI-conf-2026-12-01-1796161359684.csv",
+      "sha256": "0c17ffdbc3ac38cf20d7f6256687ae49fab13c7922838615074bda424691e5fa",
+      "bytes": 424,
+      "lines": 2,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "path": "nonzero-acceptance/runs/acceptance-01/artifacts/results/worker-state/matrix-1796161357072-pbgm/observed-worker-descriptor.json",
+      "sha256": "e0d92e7a9b837fa7a629d6e6e1fc9b3f38a54668ea1a34523e45c1dfef2b255a",
+      "bytes": 3190,
+      "lines": 90,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          90
+        ]
+      ]
+    },
+    {
+      "path": "nonzero-acceptance/runs/acceptance-01/artifacts/results/matrix-native-streams-bfe1be6ed607-RSI-conf-2026-12-01-1796161359684.json",
+      "sha256": "643ab8659fda49b43ffd377dbe8dbfb52beabd7389183aef9d21019624f1e69e",
+      "bytes": 140961,
+      "lines": 3594,
+      "mode": "whole_JSON_parse_selected_fields",
+      "note": "Actual outcomes, ownership, configuration, all four stream hashes/counts, four native trade financial fields and frozen contracts/fees inspected and independently reconciled; not a complete audit of every report field."
+    },
+    {
+      "path": "nonzero-acceptance/runs/acceptance-01/artifacts/results/runs/1796161359465-17-matrix-1796161357072-pbgm-1a95e9e1-3a14-4036-a47d-be9643913ddf/report-native-streams.json",
+      "sha256": "d4063d805b1904cd089d043aa9e8f6449bf42d8b13c147169b0cc4dee87d4d10",
+      "bytes": 83849,
+      "lines": 2557,
+      "mode": "whole_JSON_parse_selected_fields",
+      "note": "Actual outcomes, ownership, configuration, all four stream hashes/counts, four native trade financial fields and frozen contracts/fees inspected and independently reconciled; not a complete audit of every report field."
+    },
+    {
+      "path": "nonzero-acceptance/runs/acceptance-01/artifacts/results/worker-state/matrix-1796161357072-pbgm/observed.jsonl",
+      "sha256": "8fbc03d3433bd99c240ade6d23465e1180d6498fc7e33b37ce8ddc79796040fd",
+      "bytes": 292032,
+      "lines": 335,
+      "mode": "whole_JSONL_parse_selected_execution_records",
+      "note": "All executeResult rows parsed; 2 successful BUY, 4 successful SELL, 6 refused attempts. Complete capture/trace corpus not individually read."
+    },
+    {
+      "path": "nonzero-acceptance/runs/acceptance-01/receipt.json",
+      "sha256": "7e23d7dcc46f25b8fe8bfca63b5e784ed5b8273ed710b3c9b9e613b86fceb67a",
+      "bytes": 6706,
+      "lines": 94,
+      "mode": "whole_parse_and_hash_validation",
+      "note": "Exact source/fixture/log identities and child statuses inspected; all artifact exports decoded and matched; base64 not rendered as prose."
+    },
+    {
+      "path": "nonzero-acceptance/runs/acceptance-01/stdout.log",
+      "sha256": "fbbb64646e62beac98b798f7fe18dd2e2f47e02cdfe3c4b956b44d013268b48b",
+      "bytes": 1482351,
+      "lines": 31,
+      "mode": "whole_parse_and_hash_validation",
+      "note": "Exact source/fixture/log identities and child statuses inspected; all artifact exports decoded and matched; base64 not rendered as prose."
+    },
+    {
+      "path": "nonzero-acceptance/runs/acceptance-01/TSLA-1m.json",
+      "sha256": "bd369c6639c8e1c5a600f5c0e04afffd65d5c53e8d777292fc928d0a4b85e961",
+      "bytes": 6839,
+      "lines": 379,
+      "mode": "byte_identity_and_candle_metadata",
+      "note": "Input byte hashes reconciled to dataset/native per-stream receipts; no external market oracle."
+    },
+    {
+      "path": "nonzero-acceptance/runs/acceptance-01/TSLA-15m.json",
+      "sha256": "9a2b00671fcc6215ceb4d8e19c01471c1d8179dcac3b49485dd4c09b1cca9b24",
+      "bytes": 6868,
+      "lines": 379,
+      "mode": "byte_identity_and_candle_metadata",
+      "note": "Input byte hashes reconciled to dataset/native per-stream receipts; no external market oracle."
+    },
+    {
+      "path": "nonzero-acceptance/runs/acceptance-01/MSFT-1m.json",
+      "sha256": "1f34ad95ccac2d34a7c34cb606a0d2ed8715e921c7da9689e200d1d23d42c553",
+      "bytes": 6643,
+      "lines": 366,
+      "mode": "byte_identity_and_candle_metadata",
+      "note": "Input byte hashes reconciled to dataset/native per-stream receipts; no external market oracle."
+    },
+    {
+      "path": "nonzero-acceptance/runs/acceptance-01/MSFT-15m.json",
+      "sha256": "2a2c236ccb1bc5647587bd4f8b3fe7a9fdaa088012464e534d512aafa06357f7",
+      "bytes": 6671,
+      "lines": 366,
+      "mode": "byte_identity_and_candle_metadata",
+      "note": "Input byte hashes reconciled to dataset/native per-stream receipts; no external market oracle."
+    },
+    {
+      "path": "nonzero-acceptance/runs/reconciliation-01/receipt.json",
+      "sha256": "f7a9591eadcfa9ef4bd3ac9e9f128c59d66488b1783b592feb96d028404c8080",
+      "bytes": 7460,
+      "lines": 100,
+      "mode": "whole_parse_and_hash_validation",
+      "note": "Exact source/fixture/log identities and child statuses inspected; all artifact exports decoded and matched; base64 not rendered as prose."
+    },
+    {
+      "path": "nonzero-acceptance/runs/reconciliation-01/stdout.log",
+      "sha256": "23ddb0779c5f05df85bcd4bb842d37b9f91797a9401580add0f9f86e60b8a59f",
+      "bytes": 1494544,
+      "lines": 34,
+      "mode": "whole_parse_and_hash_validation",
+      "note": "Exact source/fixture/log identities and child statuses inspected; all artifact exports decoded and matched; base64 not rendered as prose."
+    },
+    {
+      "path": "nonzero-acceptance/runs/reconciliation-01/TSLA-1m.json",
+      "sha256": "bd369c6639c8e1c5a600f5c0e04afffd65d5c53e8d777292fc928d0a4b85e961",
+      "bytes": 6839,
+      "lines": 379,
+      "mode": "byte_identity_and_candle_metadata",
+      "note": "Input byte hashes reconciled to dataset/native per-stream receipts; no external market oracle."
+    },
+    {
+      "path": "nonzero-acceptance/runs/reconciliation-01/TSLA-15m.json",
+      "sha256": "9a2b00671fcc6215ceb4d8e19c01471c1d8179dcac3b49485dd4c09b1cca9b24",
+      "bytes": 6868,
+      "lines": 379,
+      "mode": "byte_identity_and_candle_metadata",
+      "note": "Input byte hashes reconciled to dataset/native per-stream receipts; no external market oracle."
+    },
+    {
+      "path": "nonzero-acceptance/runs/reconciliation-01/MSFT-1m.json",
+      "sha256": "1f34ad95ccac2d34a7c34cb606a0d2ed8715e921c7da9689e200d1d23d42c553",
+      "bytes": 6643,
+      "lines": 366,
+      "mode": "byte_identity_and_candle_metadata",
+      "note": "Input byte hashes reconciled to dataset/native per-stream receipts; no external market oracle."
+    },
+    {
+      "path": "nonzero-acceptance/runs/reconciliation-01/MSFT-15m.json",
+      "sha256": "2a2c236ccb1bc5647587bd4f8b3fe7a9fdaa088012464e534d512aafa06357f7",
+      "bytes": 6671,
+      "lines": 366,
+      "mode": "byte_identity_and_candle_metadata",
+      "note": "Input byte hashes reconciled to dataset/native per-stream receipts; no external market oracle."
+    },
+    {
+      "path": "implementation/FREEZE.json",
+      "sha256": "ecbb7420399d64c51c670cc152404fcc5019daed760df5686664eba134d877cb",
+      "bytes": 105879,
+      "lines": 2532,
+      "mode": "full_manifest_parse_all_member_hashes_checked"
+    },
+    {
+      "path": "nonzero-acceptance/FREEZE.json",
+      "sha256": "20b49615f0c552ba9d86c3c0512f207dd98b9bb5ce3e1ad695dd4ae483eac2bd",
+      "bytes": 25772,
+      "lines": 680,
+      "mode": "full_manifest_parse_all_member_hashes_checked"
+    },
+    {
+      "path": "review/independent-b/EVIDENCE-SOURCE-RECONCILIATION.diff",
+      "sha256": "fdefc863dd33f22fd4a1c3a58dcdbaa6e63b448f77acc4b6e4a360381d9b87d5",
+      "bytes": 8771,
+      "lines": 186,
+      "mode": "complete_text",
+      "readRanges": [
+        [
+          1,
+          186
+        ]
+      ]
+    },
+    {
+      "path": "nonzero-acceptance/capture-run.py",
+      "sha256": "1cb923610a605fad3a0a076b93a22189742b81260767e9d361a28560c0dc9435",
+      "bytes": 4897,
+      "lines": 77,
+      "mode": "complete_difference_against_fully_read_implementation_capture",
+      "note": "Only command interpreter changes from node to python3; exact acceptance/reconciliation argv independently read from the recorded receipts."
+    }
+  ],
+  "writesConfinedTo": "review/independent-b",
+  "runtimeExecutions": false,
+  "R1": "Open; no author direct-call evidence can resolve existing campaign producer omission.",
+  "updatedAt": "2026-12-01T21:56:10.811937+00:00",
+  "upstreamNonzeroFreezeSha256": "20b49615f0c552ba9d86c3c0512f207dd98b9bb5ce3e1ad695dd4ae483eac2bd",
+  "upstreamNonzeroArtifactsChecked": 133,
+  "upstreamNonzeroArtifactMismatches": [],
+  "staticValidation": "EVIDENCE-VALIDATION.json and NONZERO-EVIDENCE-VALIDATION.json record all released attempt receipt/log hashes, restoration-base comparisons and exported artifact checks. Byte validation is distinct from substantive reading coverage.",
+  "sourceReconciliation": {
+    "candidate05Matrix": "Only indentation differs from d512 final Matrix.",
+    "candidate05Integrity": "Earlier revision; final consumers-05 and single-gap-after-01 exercise d512 integrity.",
+    "testedParityProducer": "Restored 5da3 producer differs from d512 by same-buffer hashing correction; exact diff retained.",
+    "sourceFirstFreezeUnmodified": true
+  },
+  "additionalFrozenSourceRanges": [
+    {
+      "path": "source/candidate/tools/matrix-sweep.js",
+      "sha256": "a20614982e10254e5e0ed4c6ecb6e30a8252c7bbdbe4e6258a44c83af1a12d5c",
+      "ranges": [
+        [
+          394,
+          436
+        ],
+        [
+          560,
+          610
+        ],
+        [
+          615,
+          675
+        ],
+        [
+          680,
+          749
+        ],
+        [
+          956,
+          1000
+        ],
+        [
+          1034,
+          1059
+        ]
+      ],
+      "reason": "After nonzero release, independently trace reported stop label from generator versus effective descriptor ownership."
+    }
+  ],
+  "recoveriesAndLimits": [
+    "Combined fixture display truncated at functions output boundary; recovered candidate-05 lines 210-229 and consumers-05 lines 1-110. Together with the initial displayed ranges, both fixtures were fully read.",
+    "An overbroad parsed-Matrix display expanded repeated resolved exit-contract configuration and was truncated. Recovered all relevant identity, result, override, financial and coverage fields through bounded EVIDENCE-OUTCOMES projections; no full read of repeated resolved contract trees is claimed.",
+    "The author candidate-02 stdout contains an irrecoverably truncated ARTIFACT JSON line; the attempt and decode error remain explicit, not reconstructed.",
+    "Nonzero first wrapper assertion confused raw-file and canonical descriptor hashes. Corrected reconciliation reuses exact 29 actual artifacts, without new trading execution. This review verifies raw hash and recorded canonical equality, not a fresh ConfigLoader execution.",
+    "Initial static nonzero projection looked at top-level frozenExitPolicy.stopLossPercent; the actual nested contract field is now recorded explicitly, with the initial null retained as a schema-location note.",
+    "No artifact archive extraction, production imports, test/probe runs, provider calls, source/config/runtime edits, staging, commit, push, branch or worktree actions by this reviewer."
+  ],
+  "exposureTiming": [
+    "Historical returning-investigator exposure remains in immutable SOURCE-CONCLUSION.md.",
+    "Author implementation evidence was opened only after parent verified source freeze.",
+    "Parent first reported the nonzero stop-label observation before releasing its frozen packet; that exposure is explicit. Stop finding is a later evidence-phase confirmation, not retroactively an independent source-first discovery."
+  ],
+  "remainingOpen": [
+    "R1 existing campaign parity projection discards symbol/timeframe; no supplied correction pin/receipt assessed yet.",
+    "R2 stop summary/scalar can retain unoverridden canonical value while native contract uses declared override. No correction assessed yet."
+  ]
+}

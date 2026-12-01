@@ -1,0 +1,277 @@
+[
+  {
+    "path": "implementation/runs/consumers-05/artifacts/consumer-evidence/copied_coverage_drift_refused/matrix-copied_coverage_drift_refused.json",
+    "sha256": "d090f663d4fd5e1470639cc49f76563e787829a8519bbb21bfa407bdd8e73dbf",
+    "status": "FAILED-INTEGRITY",
+    "version": 2,
+    "checks": {
+      "identity": true,
+      "lifecycle": true,
+      "fields": true,
+      "coverage": true,
+      "schema": true,
+      "dataParity": true
+    },
+    "errors": [
+      "RSI_lockedsl0.8_def_c100 dataCoverage differs from native report"
+    ]
+  },
+  {
+    "path": "implementation/runs/consumers-05/artifacts/consumer-evidence/cross_stream_stamp_refused/matrix-cross_stream_stamp_refused.json",
+    "sha256": "55d78b32a4e7ed750fb5f820a0edb6d8b0a93a07fcf6674b9a88d138c114f9f4",
+    "status": "FAILED-INTEGRITY",
+    "version": 2,
+    "checks": {
+      "identity": true,
+      "lifecycle": true,
+      "fields": true,
+      "coverage": true,
+      "schema": true,
+      "dataParity": false
+    },
+    "errors": []
+  },
+  {
+    "path": "implementation/runs/consumers-05/artifacts/consumer-evidence/descriptor_single_empty_results_refused/matrix-descriptor_single_empty_results_refused.json",
+    "sha256": "39e5c7c073dca841bf990bfb27064d8421fda9667935c6893c5607bce4cff893",
+    "status": "FAILED-INTEGRITY",
+    "version": 1,
+    "checks": {
+      "identity": true,
+      "lifecycle": true,
+      "fields": true,
+      "coverage": true,
+      "schema": true,
+      "dataParity": true
+    },
+    "errors": [
+      "dataset has no completed worker results"
+    ]
+  },
+  {
+    "path": "implementation/runs/consumers-05/artifacts/consumer-evidence/descriptor_single_missing_pointer_refused/matrix-descriptor_single_missing_pointer_refused.json",
+    "sha256": "fdefd4c2fedc2d6b7c29b0e8f70e553fa5d135657ba7ef75b48d04d23670188f",
+    "status": "FAILED-INTEGRITY",
+    "version": 1,
+    "checks": {
+      "identity": true,
+      "lifecycle": true,
+      "fields": true,
+      "coverage": true,
+      "schema": true,
+      "dataParity": true
+    },
+    "errors": [
+      "RSI_lockedsl0.8_def_c100 missing reportPath"
+    ]
+  },
+  {
+    "path": "implementation/runs/consumers-05/artifacts/consumer-evidence/descriptor_single_zero_trade_accepted/matrix-descriptor_single_zero_trade_accepted.json",
+    "sha256": "5ac570b36792b098c627f21f15fe6e02434284e26f7f91dc1d6f941f99dfcafd",
+    "status": "PASS",
+    "version": 1,
+    "checks": {
+      "identity": true,
+      "lifecycle": true,
+      "fields": true,
+      "coverage": true,
+      "schema": true,
+      "dataParity": true
+    },
+    "errors": []
+  },
+  {
+    "path": "implementation/runs/consumers-05/artifacts/consumer-evidence/duplicate_stamp_reference_refused/matrix-duplicate_stamp_reference_refused.json",
+    "sha256": "4469aac71d3bd919350aaaf9f93ab95dc9d91a25821ab69bc3b757bb384e5406",
+    "status": "FAILED-INTEGRITY",
+    "version": 2,
+    "checks": {
+      "identity": true,
+      "lifecycle": true,
+      "fields": true,
+      "coverage": true,
+      "schema": true,
+      "dataParity": false
+    },
+    "errors": []
+  },
+  {
+    "path": "implementation/runs/consumers-05/artifacts/consumer-evidence/empty_bundle_results_refused/matrix-empty_bundle_results_refused.json",
+    "sha256": "b79d8b75b85e681548969a7a9b017dac202b0a7b023beb420fe0139481ede784",
+    "status": "FAILED-INTEGRITY",
+    "version": 2,
+    "checks": {
+      "identity": true,
+      "lifecycle": true,
+      "fields": true,
+      "coverage": true,
+      "schema": true,
+      "dataParity": true
+    },
+    "errors": [
+      "dataset has no completed worker results"
+    ]
+  },
+  {
+    "path": "implementation/runs/consumers-05/artifacts/consumer-evidence/legacy_receiptless_behavior_preserved/matrix-legacy_receiptless_behavior_preserved.json",
+    "sha256": "7d63d37413158d45925bb09c7f9cffc1b608dcc84344dcb6df6b41340c35c9d7",
+    "status": "PASS",
+    "version": 1,
+    "checks": {
+      "identity": true,
+      "lifecycle": true,
+      "fields": true,
+      "coverage": true,
+      "schema": true,
+      "dataParity": true
+    },
+    "errors": []
+  },
+  {
+    "path": "implementation/runs/consumers-05/artifacts/consumer-evidence/legacy_single_file_integrity_shape/matrix-legacy_single_file_integrity_shape.json",
+    "sha256": "c0720317068df9f06b9112fbcee5fd814c2f16cec04daa791301f5b336f28a59",
+    "status": "PASS",
+    "version": 1,
+    "checks": {
+      "identity": true,
+      "lifecycle": true,
+      "fields": true,
+      "coverage": true,
+      "schema": true,
+      "dataParity": true
+    },
+    "errors": []
+  },
+  {
+    "path": "implementation/runs/consumers-05/artifacts/consumer-evidence/missing_native_pointer_refused/matrix-missing_native_pointer_refused.json",
+    "sha256": "237047b5e067e72a9e2c5e3058e94268df2011803be5fb03668c623f41e47ef3",
+    "status": "FAILED-INTEGRITY",
+    "version": 2,
+    "checks": {
+      "identity": true,
+      "lifecycle": true,
+      "fields": true,
+      "coverage": true,
+      "schema": true,
+      "dataParity": true
+    },
+    "errors": [
+      "RSI_lockedsl0.8_def_c100 missing reportPath"
+    ]
+  },
+  {
+    "path": "implementation/runs/consumers-05/artifacts/consumer-evidence/missing_parity_refused/matrix-missing_parity_refused.json",
+    "sha256": "e7414b9f315a8e64c00686bad55d71ef126ee5a965c10a139d4a761fb7ca5b24",
+    "status": "FAILED-INTEGRITY",
+    "version": 2,
+    "checks": {
+      "identity": true,
+      "lifecycle": true,
+      "fields": true,
+      "coverage": true,
+      "schema": true,
+      "dataParity": false
+    },
+    "errors": []
+  },
+  {
+    "path": "implementation/runs/consumers-05/artifacts/consumer-evidence/one_stamp_cannot_cover_bundle/matrix-one_stamp_cannot_cover_bundle.json",
+    "sha256": "222a67a5b6a7685c43fdecb3d20a05e593969d118820342b68b02ec9e37917fa",
+    "status": "FAILED-INTEGRITY",
+    "version": 2,
+    "checks": {
+      "identity": true,
+      "lifecycle": true,
+      "fields": true,
+      "coverage": true,
+      "schema": true,
+      "dataParity": false
+    },
+    "errors": []
+  },
+  {
+    "path": "implementation/runs/consumers-05/artifacts/consumer-evidence/synthetic_bundle_integrity_mechanics/matrix-synthetic_bundle_integrity_mechanics.json",
+    "sha256": "1751828f1363ecd547bcc169197d2a96c315fdd0b749d075d57310aeb6f11df3",
+    "status": "PASS",
+    "version": 2,
+    "checks": {
+      "identity": true,
+      "lifecycle": true,
+      "fields": true,
+      "coverage": true,
+      "schema": true,
+      "dataParity": true
+    },
+    "errors": []
+  },
+  {
+    "path": "implementation/runs/consumers-05/artifacts/consumer-evidence/wrong_stamp_hash_refused/matrix-wrong_stamp_hash_refused.json",
+    "sha256": "47ab071f1ddbb5b4751b13b076142678d94310fd9d78d9ac10ab8ef2c39095d6",
+    "status": "FAILED-INTEGRITY",
+    "version": 2,
+    "checks": {
+      "identity": true,
+      "lifecycle": true,
+      "fields": true,
+      "coverage": true,
+      "schema": true,
+      "dataParity": false
+    },
+    "errors": []
+  },
+  {
+    "labPath": "implementation/runs/consumers-05/artifacts/consumer-evidence/synthetic-lab.json",
+    "sha256": "57df904d4a849ac8b206d1459edba8cb3d0685f5880e05abaa2bfe5859fcff66",
+    "verdict": "INSUFFICIENT_SAMPLE",
+    "bestTimeframe": null,
+    "bestTrades": 0,
+    "streamFiles": 4,
+    "coverageStreams": 4,
+    "parityStreams": 4,
+    "overrideReceipt": {
+      "declared": {
+        "confidence.minTradeConfidence": 0.42,
+        "strategies.soloFilter": [
+          "MADynamicSR"
+        ],
+        "filters.atrMinPercent": 0.1
+      },
+      "generated": {
+        "strategies.soloFilter": [
+          "RSI"
+        ],
+        "confidence.minTradeConfidence": 1
+      },
+      "effective": {
+        "confidence.minTradeConfidence": 1,
+        "strategies.soloFilter": [
+          "RSI"
+        ],
+        "filters.atrMinPercent": 0.1
+      },
+      "replacedDeclared": [
+        {
+          "path": "strategies.soloFilter",
+          "declaredValue": [
+            "MADynamicSR"
+          ],
+          "generatedValue": [
+            "RSI"
+          ]
+        },
+        {
+          "path": "confidence.minTradeConfidence",
+          "declaredValue": 0.42,
+          "generatedValue": 1
+        }
+      ],
+      "resolved": {
+        "confidence.minTradeConfidence": 1,
+        "strategies.soloFilter": [
+          "RSI"
+        ],
+        "filters.atrMinPercent": 0.1
+      }
+    }
+  }
+]

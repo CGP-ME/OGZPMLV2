@@ -1,0 +1,190 @@
+{
+  "createdAt": "2026-12-01T21:37:35.991097+00:00",
+  "status": "prepared only; no acceptance execution yet",
+  "branch": "codex/archive-legacy-env",
+  "head": "cbd102c8cf1d114942a49f08e66f9479961269f8",
+  "baseDependencies": "5da3ecd139df610e742ac90569fdc143f16a1ea6",
+  "source": [
+    {
+      "path": "tools/matrix-sweep.js",
+      "sha256": "a20614982e10254e5e0ed4c6ecb6e30a8252c7bbdbe4e6258a44c83af1a12d5c",
+      "origin": "frozen Matrix candidate"
+    },
+    {
+      "path": "tools/campaign-integrity.js",
+      "sha256": "c139a0e6cfc16078ce6e492cdc69dd5d5e4f9f207199ae77f0c706b1a38f7029",
+      "origin": "frozen Matrix candidate"
+    },
+    {
+      "path": "tools/strategy-lab.js",
+      "sha256": "57f7dac582243a0225b3310c345c5c71eb52dab77a01fcd14e2a1942973c7582",
+      "origin": "frozen Matrix candidate"
+    },
+    {
+      "path": "tools/backtest-worker-env.js",
+      "sha256": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+      "origin": "5da3ecd139df610e742ac90569fdc143f16a1ea6"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+      "origin": "5da3ecd139df610e742ac90569fdc143f16a1ea6"
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "origin": "5da3ecd139df610e742ac90569fdc143f16a1ea6"
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "origin": "5da3ecd139df610e742ac90569fdc143f16a1ea6"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "sha256": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+      "origin": "5da3ecd139df610e742ac90569fdc143f16a1ea6"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "sha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+      "origin": "5da3ecd139df610e742ac90569fdc143f16a1ea6"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+      "origin": "5da3ecd139df610e742ac90569fdc143f16a1ea6"
+    },
+    {
+      "path": "core/StateManager.js",
+      "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+      "origin": "5da3ecd139df610e742ac90569fdc143f16a1ea6"
+    },
+    {
+      "path": "core/ExitContractManager.js",
+      "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+      "origin": "5da3ecd139df610e742ac90569fdc143f16a1ea6"
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+      "origin": "5da3ecd139df610e742ac90569fdc143f16a1ea6"
+    },
+    {
+      "path": "config/internals.json",
+      "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "origin": "5da3ecd139df610e742ac90569fdc143f16a1ea6"
+    },
+    {
+      "path": "tools/fee-profiles.js",
+      "sha256": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283",
+      "origin": "5da3ecd139df610e742ac90569fdc143f16a1ea6"
+    },
+    {
+      "path": "tools/tuning-profiles.js",
+      "sha256": "0dfd1d884d7e317f08bf785474769a9d7a96dbd292ce682bee909b0f0a3d813d",
+      "origin": "5da3ecd139df610e742ac90569fdc143f16a1ea6"
+    },
+    {
+      "path": "scripts/test-isolated.py",
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "origin": "5da3ecd139df610e742ac90569fdc143f16a1ea6"
+    },
+    {
+      "path": "test/helpers/require-isolation.cjs",
+      "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "origin": "5da3ecd139df610e742ac90569fdc143f16a1ea6"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/TSLA-1m.json",
+      "source": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/attempt-10/output/bundle-partial/TSLA-1m.json",
+      "sha256": "bd369c6639c8e1c5a600f5c0e04afffd65d5c53e8d777292fc928d0a4b85e961",
+      "bytes": 6839,
+      "rows": 29,
+      "symbol": "TSLA",
+      "timeframe": "1m",
+      "firstStartMs": 1736174640000,
+      "lastEndMs": 1736199900000
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/TSLA-15m.json",
+      "source": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/attempt-10/output/bundle-partial/TSLA-15m.json",
+      "sha256": "9a2b00671fcc6215ceb4d8e19c01471c1d8179dcac3b49485dd4c09b1cca9b24",
+      "bytes": 6868,
+      "rows": 29,
+      "symbol": "TSLA",
+      "timeframe": "15m",
+      "firstStartMs": 1736173800000,
+      "lastEndMs": 1736199900000
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/MSFT-1m.json",
+      "source": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/attempt-10/output/bundle-partial/MSFT-1m.json",
+      "sha256": "1f34ad95ccac2d34a7c34cb606a0d2ed8715e921c7da9689e200d1d23d42c553",
+      "bytes": 6643,
+      "rows": 28,
+      "symbol": "MSFT",
+      "timeframe": "1m",
+      "firstStartMs": 1736174640000,
+      "lastEndMs": 1736199000000
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/MSFT-15m.json",
+      "source": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/attempt-10/output/bundle-partial/MSFT-15m.json",
+      "sha256": "2a2c236ccb1bc5647587bd4f8b3fe7a9fdaa088012464e534d512aafa06357f7",
+      "bytes": 6671,
+      "rows": 28,
+      "symbol": "MSFT",
+      "timeframe": "15m",
+      "firstStartMs": 1736173800000,
+      "lastEndMs": 1736199000000
+    }
+  ],
+  "datasetProjectionSha256": "81b5ab47578a4ca34fbcafb6cc3e1fa53c6e41947008b4e3809d346c51fdfca9",
+  "configChangesSha256": "e2d3553106a9929487a683bb39487ceb34cc41ecd333efc993dc4ed4d853c6cc",
+  "reusedEvidence": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/verify-native.py",
+      "sha256": "c11d426624d91af4bc7f0ed1f06289b84c87c5227206949b3bb1bb24826ae0ee",
+      "bytes": 10968
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/descriptor.cjs",
+      "sha256": "1a58488613c884b616fe8447370163798e9385a56e58046dbb03589b9283789d",
+      "bytes": 1480
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/fixtures/observe.cjs",
+      "sha256": "b58f339ce9e595e2acd63cdd77f07cb8e1ec28ea84ce4c6c0f4e2438adaa8605",
+      "bytes": 3033
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/bundle-partial/report.json",
+      "sha256": "c1aef535cae19aa06249b412e0d3960bd8ed2529db8441cd68b52efb51b523d0",
+      "bytes": 83901
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/bundle-partial/trades.csv",
+      "sha256": "bb10acf6084508cddc7c721be3403a7bd31daceddc0fd406a7462aa712dacb29",
+      "bytes": 3815
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/bundle-partial/observed-final-state.json",
+      "sha256": "f0835b35fbe0dfd96eba38856dcd1e6261cd3a375a2d0275ba7ba822d34d0339",
+      "bytes": 1766
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/receipts/bundle-partial/applied-source.json",
+      "sha256": "8571ef7a343619ebe22426c24ae399647e0b3e573a2fe5ef4f7ff9a5f79fea64",
+      "bytes": 578
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-replay/integration/attempt-10/output/processes.json",
+      "sha256": "4210ce2cb903d3d98f8f3091efed4734abff04fdeeece2ea83e6dc691055a467",
+      "bytes": 3639
+    }
+  ],
+  "exposure": "Read delivered native integration fixtures and actual synthetic bundle-partial receipts at parent request. No current independent reviewer finding was read."
+}

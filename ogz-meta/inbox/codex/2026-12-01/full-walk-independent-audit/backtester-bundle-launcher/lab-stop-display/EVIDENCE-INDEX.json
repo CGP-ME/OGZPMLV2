@@ -1,0 +1,77 @@
+{
+  "rendering-summary.json": {
+    "path": "runs/rendering-01/artifacts/rendering-summary.json",
+    "sha256": "d5dc76ff834059c1f4bede8716980bd6893f97b5f1d9e98cdacaf86a9fd8c31b",
+    "bytes": 851
+  },
+  "checks.json": {
+    "path": "runs/rendering-01/artifacts/checks.json",
+    "sha256": "03811be3fa69921b36130175995ac0083fd4f16ebde4b74e0a6789b924873bac",
+    "bytes": 860
+  },
+  "function-exposure.json": {
+    "path": "runs/rendering-01/artifacts/function-exposure.json",
+    "sha256": "7e9209dece52bc7e5b54b0cc27d0d5506ff0061291f90d060d5af62559ab7579",
+    "bytes": 541
+  },
+  "child-process.json": {
+    "path": "runs/rendering-01/artifacts/child-process.json",
+    "sha256": "427bf163690f041b7ee9cd97540e45aec75dcb4fdca9f12f2c4cbe64943fe3a3",
+    "bytes": 432
+  },
+  "child.stdout.log": {
+    "path": "runs/rendering-01/artifacts/child.stdout.log",
+    "sha256": "02a8332b94f5b04b23fc075b2893713c2b183cb526f304770d2240f55f1ccc58",
+    "bytes": 783
+  },
+  "child.stderr.log": {
+    "path": "runs/rendering-01/artifacts/child.stderr.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "actual-admission-refusals.json": {
+    "path": "runs/rendering-01/artifacts/actual-admission-refusals.json",
+    "sha256": "4f7e83a8d0586b0af65138c6c244b2a7b6bcde22c0085a705bc69627b9d53a83",
+    "bytes": 530
+  },
+  "before-new-report.normalized.json": {
+    "path": "runs/rendering-01/artifacts/before-new-report.normalized.json",
+    "sha256": "507f37a22052765b2699f4484b7e1dd64818879af925e532ec936aef9b3f251d",
+    "bytes": 59830
+  },
+  "after-new-report.normalized.json": {
+    "path": "runs/rendering-01/artifacts/after-new-report.normalized.json",
+    "sha256": "dd3d7b064c4423214c7c629144a780036d59b50014d0474bf4a4a29b2aea797c",
+    "bytes": 60006
+  },
+  "before-new-report.rendering-only.md": {
+    "path": "runs/rendering-01/artifacts/before-new-report.rendering-only.md",
+    "sha256": "a3f49d997b86f288ec78e2ca410772b86766d27ac93d8ebe7a52f66a55984279",
+    "bytes": 1823
+  },
+  "after-new-report.rendering-only.md": {
+    "path": "runs/rendering-01/artifacts/after-new-report.rendering-only.md",
+    "sha256": "3fb1069628bbe312ec66f3ce3cbe04f19f49f50919267281ca68c137c93a0583",
+    "bytes": 1965
+  },
+  "after-legacy-report.normalized.json": {
+    "path": "runs/rendering-01/artifacts/after-legacy-report.normalized.json",
+    "sha256": "073127506750da8b2fd688935f9fe5c8916515634d708d67fd1551da667da34d",
+    "bytes": 59607
+  },
+  "after-legacy-report.rendering-only.md": {
+    "path": "runs/rendering-01/artifacts/after-legacy-report.rendering-only.md",
+    "sha256": "44f5e6d35361d949e3402089b7cb4bfbdc7528215999b5192bf3509258a50bd8",
+    "bytes": 1941
+  },
+  "derived-no-receipt.rendering-only.md": {
+    "path": "runs/rendering-01/artifacts/derived-no-receipt.rendering-only.md",
+    "sha256": "a5af6b4212aef451094ea16b63b57e2d76836366958206c14e5af51dc4a1440c",
+    "bytes": 1973
+  },
+  "derived-no-meanings.rendering-only.md": {
+    "path": "runs/rendering-01/artifacts/derived-no-meanings.rendering-only.md",
+    "sha256": "05f72f213e6be831f192f9769c2000e9150753f1890eb4b00cae9c7a86e57e7a",
+    "bytes": 1945
+  }
+}

@@ -1,0 +1,676 @@
+{
+  "createdUtc": "2026-12-01T21:58:38.530489+00:00",
+  "purpose": "Reconcile actual bounded campaign projection diagnostics and preserved evidence; no trading modules imported or new probe executed during reconciliation.",
+  "sourcePin": "SOURCE-PIN.json",
+  "originalCandidate05": {
+    "receipt": {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/runs/candidate-05/receipt.json",
+      "sha256": "fcadd6b6b05d787dfe74622b1ec167aaa563157193a6dbc91ae0d8ef00cdfee9",
+      "bytes": 3426,
+      "lines": 66
+    },
+    "stdout": {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/runs/candidate-05/stdout.log",
+      "sha256": "15980c4302b6f6ea138fd615bdb82b0f08a27bfe9b980de6743c4d88a7df8a55",
+      "bytes": 5534678,
+      "lines": 403
+    },
+    "stderr": {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/runs/candidate-05/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "lines": 1
+    },
+    "receiptHashesMatch": true,
+    "selectedSingleResult": {
+      "name": "single",
+      "exitCode": 0,
+      "signal": null,
+      "error": null,
+      "reportPath": "/tmp/matrix-native/single/matrix-tsla-1m-RSI-conf-2026-12-01-1796159807187.json",
+      "parsed": 1,
+      "failed": 0
+    },
+    "selectedRawArtifacts": [
+      {
+        "name": "single/matrix-tsla-1m-RSI-conf-2026-12-01-1796159807187.json",
+        "sha256": "e47b9e2581452230cbbd343a1550003e78cec219870a5be6c5d749da3102efba",
+        "bytes": 114281,
+        "rawExportMatchesOriginalAndInputPack": true
+      },
+      {
+        "name": "single/runs/1796159806987-16-matrix-1796159804378-f9ob-bbfdd6ad-bde3-402d-88da-2c09d587f6a0/report-TSLA.json",
+        "sha256": "58d9c81cc7c91fec493e99daf635ea3793690e36f84bb9acb52cb4f2bb5783f7",
+        "bytes": 4196,
+        "rawExportMatchesOriginalAndInputPack": true
+      },
+      {
+        "name": "inputs/tsla-1m.json",
+        "sha256": "0446ef0668743a9853a1a3bfc310c5e47ff97586789e106d2b0fbef4ffd7bd15",
+        "bytes": 26630,
+        "rawExportMatchesOriginalAndInputPack": true
+      },
+      {
+        "name": "synthetic-parity-only/synthetic-fill-rows.jsonl",
+        "sha256": "ff7df19b64bdb6b0b9f25a7d3815b7789b28014df017c4a704ff4a3f21359a7c",
+        "bytes": 208,
+        "rawExportMatchesOriginalAndInputPack": true
+      }
+    ],
+    "priorParityProducer": {
+      "path": "tools/data-parity-check.js",
+      "sha256": "e4b8dbe9295c8402297b359a54c59bf0b4b2f380ad62f70e03988e173f084f31",
+      "use": "offline explicitly synthetic reference files and synthetic fill rows; no provider request or market parity claim"
+    },
+    "readBoundary": "Entire stdout was read as bytes for its hash and parsed for the four reused artifact rows, single CASE_RESULT and PARITY_SOURCE. No manual complete reading or re-review of other original candidate-05 cases is claimed."
+  },
+  "currentParityProducer": {
+    "path": "tools/data-parity-check.js",
+    "sha256": "3175a4de03c084fa435af94f94a3013714bb6029a62b6e301bf021913117c069",
+    "committedRef": "cbd102c8cf1d114942a49f08e66f9479961269f8",
+    "differentFromOriginalCandidate05": true
+  },
+  "sameInputBytesForEveryConsumerCase": {
+    "matrixSha256": "e47b9e2581452230cbbd343a1550003e78cec219870a5be6c5d749da3102efba",
+    "nativeSha256": "58d9c81cc7c91fec493e99daf635ea3793690e36f84bb9acb52cb4f2bb5783f7",
+    "candlesSha256": "0446ef0668743a9853a1a3bfc310c5e47ff97586789e106d2b0fbef4ffd7bd15"
+  },
+  "savedNativeCoverage": {
+    "dataFile": "/tmp/matrix-native/tsla-1m.json",
+    "symbol": "TSLA",
+    "timeframe": "1m",
+    "expectedCandles": 120,
+    "validatedCandles": 120,
+    "attemptedCandles": 120,
+    "acceptedCandles": 120,
+    "rejectedCandles": 0,
+    "candlesProcessed": 120,
+    "startTimestamp": 1748959200000,
+    "endTimestamp": 1748966340000,
+    "startIso": "2025-06-03T14:00:00.000Z",
+    "endIso": "2025-06-03T15:59:00.000Z",
+    "lastAcceptedTimestamp": 1748966340000,
+    "lastAvailableTimeMs": 1748966400000,
+    "finalMarks": {
+      "TSLA": {
+        "price": 100,
+        "eventTimeMs": 1748966400000,
+        "timeframe": "1m",
+        "candleStartMs": 1748966340000
+      }
+    },
+    "coverageMode": "single_stream",
+    "coverageBasis": "provided_rows",
+    "batchCount": 120,
+    "entryEvaluationCount": 120,
+    "scheduling": {
+      "availability": "native_interval_end",
+      "sameClose": "ingest_all_then_capture_all_then_evaluate",
+      "symbolOrder": [
+        "TSLA"
+      ],
+      "observationOrder": [
+        "1m",
+        "5m"
+      ],
+      "entryOrder": [
+        "1m"
+      ],
+      "equalTimeMarkOwner": "last_supplied_frame_in_configured_observation_order",
+      "observationOnlyClose": "production_exit_monitor_for_open_symbol_without_entry_cycle",
+      "exhaustion": "close_symbol_after_all_normal_cycles_at_its_last_supplied_close"
+    },
+    "streams": [
+      {
+        "dataFile": "/tmp/matrix-native/tsla-1m.json",
+        "sha256": "0446ef0668743a9853a1a3bfc310c5e47ff97586789e106d2b0fbef4ffd7bd15",
+        "symbol": "TSLA",
+        "declaredSymbol": "TSLA",
+        "timeframe": "1m",
+        "declaredProvenance": null,
+        "suppliedMetadata": {
+          "provider": "alpaca",
+          "feed": "iex",
+          "adjustment": "raw",
+          "sessionProfile": "regular"
+        },
+        "inputAdmission": {
+          "status": "accepted",
+          "expectedCandles": 120,
+          "validatedCandles": 120,
+          "failures": [],
+          "fileScopeAccepted": true
+        },
+        "expectedCandles": 120,
+        "validatedCandles": 120,
+        "attemptedCandles": 120,
+        "acceptedCandles": 120,
+        "rejectedCandles": 0,
+        "candlesProcessed": 120,
+        "firstStartMs": 1748959200000,
+        "lastStartMs": 1748966340000,
+        "lastEndMs": 1748966400000,
+        "lastAcceptedStartMs": 1748966340000
+      }
+    ],
+    "complete": true
+  },
+  "savedNativeFinancialSummary": {
+    "totalTrades": 0,
+    "message": "No trades recorded",
+    "initialBalance": 10000,
+    "finalBalance": 10000,
+    "totalReturn": 0,
+    "totalPnL": 0,
+    "duration": "0.8s",
+    "candlesProcessed": 120,
+    "candlesAttempted": 120,
+    "candlesAccepted": 120,
+    "candlesRejected": 0,
+    "inputErrors": 0,
+    "errors": 0,
+    "executionErrors": 0,
+    "windowEndErrors": 0,
+    "executionComplete": true
+  },
+  "sourcePacksDifferOnlyInAssignedProjection": [
+    "tools/weekend-campaign-gauntlet.js"
+  ],
+  "attempts": [
+    {
+      "attempt": "baseline-01",
+      "receipt": {
+        "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/campaign-projection/runs/baseline-01/receipt.json",
+        "sha256": "04b6846e09cfe324a3f5026a9cbcf50adb5d5056e2041e6eedadc7d38f402494",
+        "bytes": 3108,
+        "lines": 46
+      },
+      "fixtureIdentities": {
+        "fixtures/observe-v1.cjs": "4f23fa80db4a801dd6324d368d22c0dad1277ebf3d56d3e7042d4fbd88bff6d8",
+        "fixtures/source-baseline-v1.json": "af6f08f919f15ceead1c01ca312b9c181d0f0d0d81824b47fc95326bb05fd5a6",
+        "fixtures/inputs-v1.json": "4d016dc48688756ac6dc6fff07367049538d48860c8e29de2ee341bfc47c3aac"
+      },
+      "actualLoadedSourceHashes": {
+        "config/internals.json": "b32f8e6f9a2c2706359afbb1a8edbf28e5de4f6856e83bac464086fdb6853d99",
+        "config/settings.json": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+        "core/ExitContractManager.js": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+        "core/OrderExecutor.js": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+        "core/StateManager.js": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+        "core/StrategyOrchestrator.js": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+        "core/TradingLoop.js": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+        "core/dto/DecisionLedgerSchema.js": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+        "foundation/ConfigLoader.js": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+        "modules/DonchianBreakout.js": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+        "modules/EMATrendRetest.js": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+        "modules/PropSafeEMAPullback.js": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+        "modules/RSI2MeanReversion.js": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+        "modules/TimeSeriesMomentum.js": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+        "ogz-meta/pipeline-phase10-statemachine.js": "2c47c7c5254f91c8a8b8ce2cddbb9168bafe2a5b68957e137b78f3af15625936",
+        "ogz-meta/specs/decision-ledger-schema.json": "cea623e917bf5e5a89e23b5b01b2ee3ab1b23860261d605dced1028a3b1fa0ba",
+        "ogzprime-ssl-server.js": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+        "test/mercury-astra-challenger.test.js": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689",
+        "test/session-router-fail-safe.test.js": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a",
+        "test/trade-replay-capture-contract.test.js": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43",
+        "tools/data-parity-check.js": "3175a4de03c084fa435af94f94a3013714bb6029a62b6e301bf021913117c069",
+        "trai_brain/mercury-bridge/react-loop.js": "00d124bbf097343878fd163b15f3ca817595393a67f5691f9e1326b1dfab9644",
+        "tools/weekend-campaign-gauntlet.js": "dfe1968f3e838b86477df090c64b1394f5754ee6d7502401d88c6f95d3e14494",
+        "tools/campaign-integrity.js": "c139a0e6cfc16078ce6e492cdc69dd5d5e4f9f207199ae77f0c706b1a38f7029",
+        "tools/matrix-sweep.js": "a20614982e10254e5e0ed4c6ecb6e30a8252c7bbdbe4e6258a44c83af1a12d5c",
+        "tools/strategy-lab.js": "57f7dac582243a0225b3310c345c5c71eb52dab77a01fcd14e2a1942973c7582",
+        "tools/backtest-worker-env.js": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293"
+      },
+      "stdout": {
+        "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/campaign-projection/runs/baseline-01/stdout.log",
+        "sha256": "27570f90e7e093b61199efb416cb114748f3d28059959f214826ccd73e9ebb4e",
+        "bytes": 527340,
+        "lines": 19
+      },
+      "stderr": {
+        "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/campaign-projection/runs/baseline-01/stderr.log",
+        "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+        "bytes": 94,
+        "lines": 1
+      },
+      "stderrComplete": "[helper isolation] disposable source snapshot; host runtime, credentials and network excluded\n",
+      "rawDecodedArtifactCount": 13,
+      "allRawExportsMatchSavedFiles": true,
+      "exportedArtifacts": [
+        {
+          "path": "runs/baseline-01/artifacts/campaign-projection/integrity.json",
+          "sha256": "42d15fec31a6c5bc70ddfff91b71498887a4171ab653aa8fc50e47975e218a6c",
+          "bytes": 2014
+        },
+        {
+          "path": "runs/baseline-01/artifacts/campaign-projection/matrix-stamped.json",
+          "sha256": "caaa0dd5bd11ec377f58330a84c7e2afce10445f21f7d95ed22da8f1e04351af",
+          "bytes": 116477
+        },
+        {
+          "path": "runs/baseline-01/artifacts/campaign-projection/native-stamped.json",
+          "sha256": "660f18a994322e956d06337d63741f1a05009afa2ce7214eda828fe3aaabb78e",
+          "bytes": 54989
+        },
+        {
+          "path": "runs/baseline-01/artifacts/direct-produced-stamp-control/integrity.json",
+          "sha256": "a8c0387541201d28c1e6d48a98ccb5b62da866f980d108573c9573195c05d913",
+          "bytes": 2367
+        },
+        {
+          "path": "runs/baseline-01/artifacts/direct-produced-stamp-control/matrix-stamped.json",
+          "sha256": "52119c70c5bfbc0161574c789f9febc65003e66aee91c98029842b818b4cb6aa",
+          "bytes": 116858
+        },
+        {
+          "path": "runs/baseline-01/artifacts/direct-produced-stamp-control/native-stamped.json",
+          "sha256": "5e677ea8c5f24d0f62551fbbe91319fc9721ee820d3408c271900f3b77ed1cda",
+          "bytes": 55370
+        },
+        {
+          "path": "runs/baseline-01/artifacts/manifest.json",
+          "sha256": "a2775100ce43d96df931b714882df530845ce0c17dec55f6ed0402bfba031329",
+          "bytes": 2181
+        },
+        {
+          "path": "runs/baseline-01/artifacts/produced-parity.json",
+          "sha256": "412fd9f95cba42025d5b538ad816b4b86707bb1f6247440d835d1e019db7af2a",
+          "bytes": 3088
+        },
+        {
+          "path": "runs/baseline-01/artifacts/heartbeat.json",
+          "sha256": "e2b65f7b896211037144f4d2e6dbf5a8e25dac69fb6cd210777bced32647a52b",
+          "bytes": 475
+        },
+        {
+          "path": "runs/baseline-01/artifacts/campaign-status.md",
+          "sha256": "299868cc4ac8ea74993289fdade368842f5cc446b707d5e63679623de0b6a6e3",
+          "bytes": 345
+        },
+        {
+          "path": "runs/baseline-01/artifacts/synthetic-reference.json",
+          "sha256": "0446ef0668743a9853a1a3bfc310c5e47ff97586789e106d2b0fbef4ffd7bd15",
+          "bytes": 26630
+        },
+        {
+          "path": "runs/baseline-01/artifacts/synthetic-fill-rows.jsonl",
+          "sha256": "ff7df19b64bdb6b0b9f25a7d3815b7789b28014df017c4a704ff4a3f21359a7c",
+          "bytes": 208
+        },
+        {
+          "path": "runs/baseline-01/artifacts/summary.json",
+          "sha256": "5bf97f95e83c8a76b1f52834129b6e38779a9b5bb8835cd9607673eed82e5b10",
+          "bytes": 6212
+        }
+      ],
+      "nonArtifactLinesCount": 6,
+      "nonArtifactLinesReadCompletely": true,
+      "sourceDriftDuringAttempt": [],
+      "producedIdentity": {
+        "symbol": "TSLA",
+        "timeframe": "1m",
+        "dataFileSha256": "0446ef0668743a9853a1a3bfc310c5e47ff97586789e106d2b0fbef4ffd7bd15"
+      },
+      "projectedRows": [
+        {
+          "id": "saved-single-report",
+          "dataParity": {
+            "status": "PASS",
+            "checks": {
+              "provenance": true,
+              "sameWindow": true,
+              "groundTruth": true
+            },
+            "path": "/tmp/campaign-projection/produced-parity.json",
+            "dataFile": "/tmp/matrix-native/tsla-1m.json",
+            "dataFileSha256": "0446ef0668743a9853a1a3bfc310c5e47ff97586789e106d2b0fbef4ffd7bd15",
+            "stampedAt": "2026-12-01T21:52:28.709Z",
+            "selectedInputs": {
+              "referenceFile": "/tmp/campaign-projection/references/tsla-1m.json",
+              "liveReference": null,
+              "journalPath": "/tmp/campaign-projection/synthetic-fill-rows.jsonl"
+            }
+          }
+        },
+        {
+          "id": "same-symbol-second-row",
+          "dataParity": {
+            "status": "PASS",
+            "checks": {
+              "provenance": true,
+              "sameWindow": true,
+              "groundTruth": true
+            },
+            "path": "/tmp/campaign-projection/produced-parity.json",
+            "dataFile": "/tmp/matrix-native/tsla-1m.json",
+            "dataFileSha256": "0446ef0668743a9853a1a3bfc310c5e47ff97586789e106d2b0fbef4ffd7bd15",
+            "stampedAt": "2026-12-01T21:52:28.709Z",
+            "selectedInputs": {
+              "referenceFile": "/tmp/campaign-projection/references/tsla-1m.json",
+              "liveReference": null,
+              "journalPath": "/tmp/campaign-projection/synthetic-fill-rows.jsonl"
+            }
+          }
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "campaign-projection",
+          "status": "FAILED-INTEGRITY",
+          "checks": {
+            "identity": true,
+            "lifecycle": true,
+            "fields": true,
+            "coverage": true,
+            "schema": true,
+            "dataParity": false
+          },
+          "parityErrors": [
+            "single-file parity identity/bytes differ from consumed dataset receipt"
+          ],
+          "before": {
+            "matrixSha256": "e47b9e2581452230cbbd343a1550003e78cec219870a5be6c5d749da3102efba",
+            "nativeSha256": "58d9c81cc7c91fec493e99daf635ea3793690e36f84bb9acb52cb4f2bb5783f7",
+            "candlesSha256": "0446ef0668743a9853a1a3bfc310c5e47ff97586789e106d2b0fbef4ffd7bd15"
+          },
+          "completedPayloadUnchanged": true,
+          "totalTrades": 0,
+          "acceptedCandles": 120
+        },
+        {
+          "name": "direct-produced-stamp-control",
+          "status": "PASS",
+          "checks": {
+            "identity": true,
+            "lifecycle": true,
+            "fields": true,
+            "coverage": true,
+            "schema": true,
+            "dataParity": true
+          },
+          "parityErrors": [],
+          "before": {
+            "matrixSha256": "e47b9e2581452230cbbd343a1550003e78cec219870a5be6c5d749da3102efba",
+            "nativeSha256": "58d9c81cc7c91fec493e99daf635ea3793690e36f84bb9acb52cb4f2bb5783f7",
+            "candlesSha256": "0446ef0668743a9853a1a3bfc310c5e47ff97586789e106d2b0fbef4ffd7bd15"
+          },
+          "completedPayloadUnchanged": true,
+          "totalTrades": 0,
+          "acceptedCandles": 120
+        }
+      ],
+      "reconciledCompletedPayloadUnchangedApartFromIntegrityStamp": true
+    },
+    {
+      "attempt": "candidate-01",
+      "receipt": {
+        "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/campaign-projection/runs/candidate-01/receipt.json",
+        "sha256": "4a36e6b6d1a86d98b9b2420e4e8c047b62cd6490470b314eb222211e1dec3883",
+        "bytes": 3112,
+        "lines": 46
+      },
+      "fixtureIdentities": {
+        "fixtures/observe-v1.cjs": "4f23fa80db4a801dd6324d368d22c0dad1277ebf3d56d3e7042d4fbd88bff6d8",
+        "fixtures/source-candidate-v1.json": "1c942dec6de12517c08816e91265d63926aa8f9006972f77856255c7ff5d7650",
+        "fixtures/inputs-v1.json": "4d016dc48688756ac6dc6fff07367049538d48860c8e29de2ee341bfc47c3aac"
+      },
+      "actualLoadedSourceHashes": {
+        "config/internals.json": "b32f8e6f9a2c2706359afbb1a8edbf28e5de4f6856e83bac464086fdb6853d99",
+        "config/settings.json": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+        "core/ExitContractManager.js": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+        "core/OrderExecutor.js": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+        "core/StateManager.js": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+        "core/StrategyOrchestrator.js": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+        "core/TradingLoop.js": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+        "core/dto/DecisionLedgerSchema.js": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+        "foundation/ConfigLoader.js": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+        "modules/DonchianBreakout.js": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+        "modules/EMATrendRetest.js": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+        "modules/PropSafeEMAPullback.js": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+        "modules/RSI2MeanReversion.js": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+        "modules/TimeSeriesMomentum.js": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+        "ogz-meta/pipeline-phase10-statemachine.js": "2c47c7c5254f91c8a8b8ce2cddbb9168bafe2a5b68957e137b78f3af15625936",
+        "ogz-meta/specs/decision-ledger-schema.json": "cea623e917bf5e5a89e23b5b01b2ee3ab1b23860261d605dced1028a3b1fa0ba",
+        "ogzprime-ssl-server.js": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+        "test/mercury-astra-challenger.test.js": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689",
+        "test/session-router-fail-safe.test.js": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a",
+        "test/trade-replay-capture-contract.test.js": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43",
+        "tools/data-parity-check.js": "3175a4de03c084fa435af94f94a3013714bb6029a62b6e301bf021913117c069",
+        "trai_brain/mercury-bridge/react-loop.js": "00d124bbf097343878fd163b15f3ca817595393a67f5691f9e1326b1dfab9644",
+        "tools/weekend-campaign-gauntlet.js": "1db8c9b0a318fa3601a46400fdb51a2375b650d6336483e93299a453d7c0bf00",
+        "tools/campaign-integrity.js": "c139a0e6cfc16078ce6e492cdc69dd5d5e4f9f207199ae77f0c706b1a38f7029",
+        "tools/matrix-sweep.js": "a20614982e10254e5e0ed4c6ecb6e30a8252c7bbdbe4e6258a44c83af1a12d5c",
+        "tools/strategy-lab.js": "57f7dac582243a0225b3310c345c5c71eb52dab77a01fcd14e2a1942973c7582",
+        "tools/backtest-worker-env.js": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293"
+      },
+      "stdout": {
+        "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/campaign-projection/runs/candidate-01/stdout.log",
+        "sha256": "d130dc09cab270f632f18ae20e581693b9fdf9c4c91cf8157ca5118672ebba73",
+        "bytes": 759424,
+        "lines": 23
+      },
+      "stderr": {
+        "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/campaign-projection/runs/candidate-01/stderr.log",
+        "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+        "bytes": 94,
+        "lines": 1
+      },
+      "stderrComplete": "[helper isolation] disposable source snapshot; host runtime, credentials and network excluded\n",
+      "rawDecodedArtifactCount": 16,
+      "allRawExportsMatchSavedFiles": true,
+      "exportedArtifacts": [
+        {
+          "path": "runs/candidate-01/artifacts/campaign-projection/integrity.json",
+          "sha256": "d49ab4e56fd7011a7d1a1ad310bf0d4aa61d82f31be4330cdbef7fcef399630f",
+          "bytes": 1914
+        },
+        {
+          "path": "runs/candidate-01/artifacts/campaign-projection/matrix-stamped.json",
+          "sha256": "41817eb96b96bbee03fba3d41ddc68c740ae37142874c3a28d23e8ff7a02ebc7",
+          "bytes": 116373
+        },
+        {
+          "path": "runs/candidate-01/artifacts/campaign-projection/native-stamped.json",
+          "sha256": "1222c702856c1ac3ad9c71f0468200e3c17835570fc242e72d8b2ac274dde4d3",
+          "bytes": 54885
+        },
+        {
+          "path": "runs/candidate-01/artifacts/wrong-symbol/integrity.json",
+          "sha256": "1efb764b51912718da97885f9496bdfee97cd284f812a71e0e12e990f3fc147c",
+          "bytes": 2016
+        },
+        {
+          "path": "runs/candidate-01/artifacts/wrong-symbol/matrix-stamped.json",
+          "sha256": "b7b9c5e5f9097e8ce19a3e7a1fd4a6156939c28be527e5083cc78d767ddd1512",
+          "bytes": 116479
+        },
+        {
+          "path": "runs/candidate-01/artifacts/wrong-symbol/native-stamped.json",
+          "sha256": "463b039d393745d50101799588edec528ebd7c336c29f316f092ffeedbef82a2",
+          "bytes": 54991
+        },
+        {
+          "path": "runs/candidate-01/artifacts/wrong-timeframe/integrity.json",
+          "sha256": "5d10a3a817331f4e1da4d9e228207b3a54697669daf08e38d0a5dd2d9e04818c",
+          "bytes": 2016
+        },
+        {
+          "path": "runs/candidate-01/artifacts/wrong-timeframe/matrix-stamped.json",
+          "sha256": "fa44cd28f45f4fb574b52942f3e54e57a42762f956169b0dbd2f470dad4f3d72",
+          "bytes": 116479
+        },
+        {
+          "path": "runs/candidate-01/artifacts/wrong-timeframe/native-stamped.json",
+          "sha256": "aa96d3cb032470318e27fdaf0391bef6715b8d7c8cc6eaef3ecdc34618d1e860",
+          "bytes": 54991
+        },
+        {
+          "path": "runs/candidate-01/artifacts/manifest.json",
+          "sha256": "815fec311d0e7c25e2a6b3ea4a67c4c712dfbde356dfa2a3be8401d7acf04501",
+          "bytes": 2287
+        },
+        {
+          "path": "runs/candidate-01/artifacts/produced-parity.json",
+          "sha256": "a64ace5424f6dfb8be90bfe3c3eba0c98541d0241ff53fc411fa815033f9164c",
+          "bytes": 3088
+        },
+        {
+          "path": "runs/candidate-01/artifacts/heartbeat.json",
+          "sha256": "f2b6522e99065e94adf5ae1725a9da5a4f59fd9dd3fa9989760d9656b638ada7",
+          "bytes": 475
+        },
+        {
+          "path": "runs/candidate-01/artifacts/campaign-status.md",
+          "sha256": "299868cc4ac8ea74993289fdade368842f5cc446b707d5e63679623de0b6a6e3",
+          "bytes": 345
+        },
+        {
+          "path": "runs/candidate-01/artifacts/synthetic-reference.json",
+          "sha256": "0446ef0668743a9853a1a3bfc310c5e47ff97586789e106d2b0fbef4ffd7bd15",
+          "bytes": 26630
+        },
+        {
+          "path": "runs/candidate-01/artifacts/synthetic-fill-rows.jsonl",
+          "sha256": "ff7df19b64bdb6b0b9f25a7d3815b7789b28014df017c4a704ff4a3f21359a7c",
+          "bytes": 208
+        },
+        {
+          "path": "runs/candidate-01/artifacts/summary.json",
+          "sha256": "f4042a7cc719fa27c9e214ee3cf9af68cae182d75666fb393d825798f76cf59e",
+          "bytes": 7077
+        }
+      ],
+      "nonArtifactLinesCount": 7,
+      "nonArtifactLinesReadCompletely": true,
+      "sourceDriftDuringAttempt": [],
+      "producedIdentity": {
+        "symbol": "TSLA",
+        "timeframe": "1m",
+        "dataFileSha256": "0446ef0668743a9853a1a3bfc310c5e47ff97586789e106d2b0fbef4ffd7bd15"
+      },
+      "projectedRows": [
+        {
+          "id": "saved-single-report",
+          "dataParity": {
+            "status": "PASS",
+            "checks": {
+              "provenance": true,
+              "sameWindow": true,
+              "groundTruth": true
+            },
+            "path": "/tmp/campaign-projection/produced-parity.json",
+            "dataFile": "/tmp/matrix-native/tsla-1m.json",
+            "dataFileSha256": "0446ef0668743a9853a1a3bfc310c5e47ff97586789e106d2b0fbef4ffd7bd15",
+            "symbol": "TSLA",
+            "timeframe": "1m",
+            "stampedAt": "2026-12-01T21:52:57.975Z",
+            "selectedInputs": {
+              "referenceFile": "/tmp/campaign-projection/references/tsla-1m.json",
+              "liveReference": null,
+              "journalPath": "/tmp/campaign-projection/synthetic-fill-rows.jsonl"
+            }
+          }
+        },
+        {
+          "id": "same-symbol-second-row",
+          "dataParity": {
+            "status": "PASS",
+            "checks": {
+              "provenance": true,
+              "sameWindow": true,
+              "groundTruth": true
+            },
+            "path": "/tmp/campaign-projection/produced-parity.json",
+            "dataFile": "/tmp/matrix-native/tsla-1m.json",
+            "dataFileSha256": "0446ef0668743a9853a1a3bfc310c5e47ff97586789e106d2b0fbef4ffd7bd15",
+            "symbol": "TSLA",
+            "timeframe": "1m",
+            "stampedAt": "2026-12-01T21:52:57.975Z",
+            "selectedInputs": {
+              "referenceFile": "/tmp/campaign-projection/references/tsla-1m.json",
+              "liveReference": null,
+              "journalPath": "/tmp/campaign-projection/synthetic-fill-rows.jsonl"
+            }
+          }
+        }
+      ],
+      "outcomes": [
+        {
+          "name": "campaign-projection",
+          "status": "PASS",
+          "checks": {
+            "identity": true,
+            "lifecycle": true,
+            "fields": true,
+            "coverage": true,
+            "schema": true,
+            "dataParity": true
+          },
+          "parityErrors": [],
+          "before": {
+            "matrixSha256": "e47b9e2581452230cbbd343a1550003e78cec219870a5be6c5d749da3102efba",
+            "nativeSha256": "58d9c81cc7c91fec493e99daf635ea3793690e36f84bb9acb52cb4f2bb5783f7",
+            "candlesSha256": "0446ef0668743a9853a1a3bfc310c5e47ff97586789e106d2b0fbef4ffd7bd15"
+          },
+          "completedPayloadUnchanged": true,
+          "totalTrades": 0,
+          "acceptedCandles": 120
+        },
+        {
+          "name": "wrong-symbol",
+          "status": "FAILED-INTEGRITY",
+          "checks": {
+            "identity": true,
+            "lifecycle": true,
+            "fields": true,
+            "coverage": true,
+            "schema": true,
+            "dataParity": false
+          },
+          "parityErrors": [
+            "single-file parity identity/bytes differ from consumed dataset receipt"
+          ],
+          "before": {
+            "matrixSha256": "e47b9e2581452230cbbd343a1550003e78cec219870a5be6c5d749da3102efba",
+            "nativeSha256": "58d9c81cc7c91fec493e99daf635ea3793690e36f84bb9acb52cb4f2bb5783f7",
+            "candlesSha256": "0446ef0668743a9853a1a3bfc310c5e47ff97586789e106d2b0fbef4ffd7bd15"
+          },
+          "completedPayloadUnchanged": true,
+          "totalTrades": 0,
+          "acceptedCandles": 120
+        },
+        {
+          "name": "wrong-timeframe",
+          "status": "FAILED-INTEGRITY",
+          "checks": {
+            "identity": true,
+            "lifecycle": true,
+            "fields": true,
+            "coverage": true,
+            "schema": true,
+            "dataParity": false
+          },
+          "parityErrors": [
+            "single-file parity identity/bytes differ from consumed dataset receipt"
+          ],
+          "before": {
+            "matrixSha256": "e47b9e2581452230cbbd343a1550003e78cec219870a5be6c5d749da3102efba",
+            "nativeSha256": "58d9c81cc7c91fec493e99daf635ea3793690e36f84bb9acb52cb4f2bb5783f7",
+            "candlesSha256": "0446ef0668743a9853a1a3bfc310c5e47ff97586789e106d2b0fbef4ffd7bd15"
+          },
+          "completedPayloadUnchanged": true,
+          "totalTrades": 0,
+          "acceptedCandles": 120
+        }
+      ],
+      "reconciledCompletedPayloadUnchangedApartFromIntegrityStamp": true
+    }
+  ],
+  "limits": [
+    "Exactly one 120-candle TSLA 1m single-file saved replay, zero trades; not evidence of trade execution or performance.",
+    "Actual production parity and integrity functions execute; references and fills are explicitly synthetic. No external truth or live market parity is established.",
+    "Both same-symbol manifest rows are projected and persisted; this does not exercise a whole campaign, provider, resumed job, multi-asset launch or new Matrix/native worker.",
+    "Integrity legitimately writes stamps; original completed Matrix/native payloads are preserved, not final stamped file bytes.",
+    "Existing persisted projections are not automatically migrated; the correction applies when parity projection is regenerated.",
+    "No new Jest, trading imports on host, real state/journal/credential/bank access, providers, PM2 or git mutation.",
+    "Author evidence and scoped change await parent/B independent review and delivery."
+  ]
+}

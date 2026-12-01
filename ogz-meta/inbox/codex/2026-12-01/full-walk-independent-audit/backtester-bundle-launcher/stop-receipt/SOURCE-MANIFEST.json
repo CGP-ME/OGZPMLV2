@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-01T22:12:34.517237+00:00",
+  "ownedProductionPaths": [
+    "tools/matrix-sweep.js"
+  ],
+  "before": {
+    "path": "before/matrix-sweep.js",
+    "sha256": "a20614982e10254e5e0ed4c6ecb6e30a8252c7bbdbe4e6258a44c83af1a12d5c",
+    "bytes": 58990
+  },
+  "candidate": {
+    "path": "candidate/matrix-sweep.js",
+    "sha256": "df9016ea62a5faf74907867007bdba9022f0ee013efb2c6f1c7a611e9f7e0579",
+    "bytes": 61015
+  },
+  "patchAgainstBefore": {
+    "path": "CANDIDATE.patch",
+    "sha256": "8a41d3c043b1018d1dfeda321135ff8fe95884e5286926a6326624ab80326d21",
+    "bytes": 10585
+  },
+  "parentPinnedTree": "b538d29c316fd5ba30b70225a51197c408449358",
+  "parentBase": "b945efe24bd871c379488f3dcc0df92a95c0c8e9",
+  "dependencyBase": "5da3ecd139df610e742ac90569fdc143f16a1ea6",
+  "sourcePins": [
+    {
+      "path": "tools/matrix-sweep.js",
+      "sha256": "df9016ea62a5faf74907867007bdba9022f0ee013efb2c6f1c7a611e9f7e0579",
+      "origin": "current Matrix receipt candidate"
+    },
+    {
+      "path": "tools/campaign-integrity.js",
+      "sha256": "c139a0e6cfc16078ce6e492cdc69dd5d5e4f9f207199ae77f0c706b1a38f7029",
+      "origin": "unchanged frozen Matrix candidate"
+    },
+    {
+      "path": "tools/strategy-lab.js",
+      "sha256": "57f7dac582243a0225b3310c345c5c71eb52dab77a01fcd14e2a1942973c7582",
+      "origin": "unchanged frozen Matrix candidate"
+    },
+    {
+      "path": "tools/backtest-worker-env.js",
+      "sha256": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+      "origin": "5da3ecd139df610e742ac90569fdc143f16a1ea6"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+      "origin": "5da3ecd139df610e742ac90569fdc143f16a1ea6"
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "origin": "5da3ecd139df610e742ac90569fdc143f16a1ea6"
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "origin": "5da3ecd139df610e742ac90569fdc143f16a1ea6"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "sha256": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+      "origin": "5da3ecd139df610e742ac90569fdc143f16a1ea6"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "sha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+      "origin": "5da3ecd139df610e742ac90569fdc143f16a1ea6"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+      "origin": "5da3ecd139df610e742ac90569fdc143f16a1ea6"
+    },
+    {
+      "path": "core/StateManager.js",
+      "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+      "origin": "5da3ecd139df610e742ac90569fdc143f16a1ea6"
+    },
+    {
+      "path": "core/ExitContractManager.js",
+      "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+      "origin": "5da3ecd139df610e742ac90569fdc143f16a1ea6"
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+      "origin": "5da3ecd139df610e742ac90569fdc143f16a1ea6"
+    },
+    {
+      "path": "config/internals.json",
+      "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "origin": "5da3ecd139df610e742ac90569fdc143f16a1ea6"
+    },
+    {
+      "path": "tools/fee-profiles.js",
+      "sha256": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283",
+      "origin": "5da3ecd139df610e742ac90569fdc143f16a1ea6"
+    },
+    {
+      "path": "tools/tuning-profiles.js",
+      "sha256": "0dfd1d884d7e317f08bf785474769a9d7a96dbd292ce682bee909b0f0a3d813d",
+      "origin": "5da3ecd139df610e742ac90569fdc143f16a1ea6"
+    },
+    {
+      "path": "scripts/test-isolated.py",
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "origin": "5da3ecd139df610e742ac90569fdc143f16a1ea6"
+    },
+    {
+      "path": "test/helpers/require-isolation.cjs",
+      "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "origin": "5da3ecd139df610e742ac90569fdc143f16a1ea6"
+    },
+    {
+      "path": "tools/data-parity-check.js",
+      "sha256": "3175a4de03c084fa435af94f94a3013714bb6029a62b6e301bf021913117c069",
+      "origin": "committed b945efe24bd871c379488f3dcc0df92a95c0c8e9; local synthetic parity mechanics only, no provider"
+    }
+  ],
+  "restoredDependencies": [
+    {
+      "path": "config/internals.json",
+      "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7"
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf"
+    },
+    {
+      "path": "core/ExitContractManager.js",
+      "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47"
+    },
+    {
+      "path": "core/StateManager.js",
+      "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff"
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "sha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9"
+    },
+    {
+      "path": "core/dto/DecisionLedgerSchema.js",
+      "sha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3"
+    },
+    {
+      "path": "modules/DonchianBreakout.js",
+      "sha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9"
+    },
+    {
+      "path": "modules/EMATrendRetest.js",
+      "sha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba"
+    },
+    {
+      "path": "modules/PropSafeEMAPullback.js",
+      "sha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393"
+    },
+    {
+      "path": "modules/RSI2MeanReversion.js",
+      "sha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611"
+    },
+    {
+      "path": "modules/TimeSeriesMomentum.js",
+      "sha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900"
+    },
+    {
+      "path": "ogz-meta/specs/decision-ledger-schema.json",
+      "sha256": "cea623e917bf5e5a89e23b5b01b2ee3ab1b23860261d605dced1028a3b1fa0ba"
+    }
+  ],
+  "constraints": "Only Matrix source authored. Parent staging/source review is separate; no author git/runtime/provider action. Earlier frozen packets and original proposal preserved."
+}

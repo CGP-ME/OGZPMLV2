@@ -1,0 +1,59 @@
+{
+  "checkedAt": "2026-12-01T20:56:28.016296+00:00",
+  "operatingIdentities": "10 unchanged; reusing completed parent-verified full/ranged reads",
+  "base": "5da3ecd139df610e742ac90569fdc143f16a1ea6",
+  "branch": "codex/archive-legacy-env",
+  "head": "5da3ecd139df610e742ac90569fdc143f16a1ea6",
+  "staged": [
+    "ogz-meta/pipeline-phase10-statemachine.js"
+  ],
+  "trackedStatus": [
+    " M CHANGELOG.md",
+    " M config/internals.json",
+    " M config/settings.json",
+    " M core/ExitContractManager.js",
+    " M core/OrderExecutor.js",
+    " M core/StateManager.js",
+    " M core/StrategyOrchestrator.js",
+    " M core/TradingLoop.js",
+    " M core/dto/DecisionLedgerSchema.js",
+    " M foundation/ConfigLoader.js",
+    " M modules/DonchianBreakout.js",
+    " M modules/EMATrendRetest.js",
+    " M modules/PropSafeEMAPullback.js",
+    " M modules/RSI2MeanReversion.js",
+    " M modules/TimeSeriesMomentum.js",
+    "M  ogz-meta/pipeline-phase10-statemachine.js",
+    " M ogzprime-ssl-server.js",
+    " M test/mercury-astra-challenger.test.js",
+    " M test/session-router-fail-safe.test.js",
+    " M test/trade-replay-capture-contract.test.js",
+    " M trai_brain/mercury-bridge/react-loop.js"
+  ],
+  "originalSources": [
+    {
+      "path": "tools/matrix-sweep.js",
+      "sha256": "66fd5987c21e7c3dda5f3fd20b5888b193f3b1be30e5f7e871a0d77db27e043b",
+      "baseSha256": "66fd5987c21e7c3dda5f3fd20b5888b193f3b1be30e5f7e871a0d77db27e043b",
+      "matchesBase": true
+    },
+    {
+      "path": "tools/campaign-integrity.js",
+      "sha256": "43480f6a456ec9bcd4d2f0ebeef7fc6f22fd9c403743518ba8e3a48fe76f9bbf",
+      "baseSha256": "43480f6a456ec9bcd4d2f0ebeef7fc6f22fd9c403743518ba8e3a48fe76f9bbf",
+      "matchesBase": true
+    },
+    {
+      "path": "tools/strategy-lab.js",
+      "sha256": "d3a9d6dd1de8003d92bc1e775634062386fa87b97847bfff645ba4cf6b146e31",
+      "baseSha256": "d3a9d6dd1de8003d92bc1e775634062386fa87b97847bfff645ba4cf6b146e31",
+      "matchesBase": true
+    },
+    {
+      "path": "tools/backtest-worker-env.js",
+      "sha256": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+      "baseSha256": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+      "matchesBase": true
+    }
+  ]
+}

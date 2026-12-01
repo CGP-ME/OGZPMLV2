@@ -1,0 +1,81 @@
+{
+  "frozenAtUtc": "2026-12-01T22:30:32.210069+00:00",
+  "phase": "Independent Lab stop-presentation source conclusion before author behavior evidence",
+  "candidateTree": "94d0c8a43b9ebc608b0e6455b18811974408c052",
+  "priorCandidateTree": "b538d29c316fd5ba30b70225a51197c408449358",
+  "base": "b945efe24bd871c379488f3dcc0df92a95c0c8e9",
+  "authorLabEvidenceRead": false,
+  "artifactCount": 14,
+  "artifacts": [
+    {
+      "path": "CALLER-SEARCH.txt",
+      "sha256": "51615b5deaa9711d042ad8e12c97a5e208577cdb89a555af7f647cfc62561731",
+      "bytes": 849
+    },
+    {
+      "path": "FINAL-CANDIDATE-PIN-02.json",
+      "sha256": "a3a2f78077a203055140701778a9b1cd66daa0998b46b5003bd49b34d02e5d29",
+      "bytes": 1247
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "fed1dc339757fe89663a51726a1ad35bcc38fcc3ffcd61d383d38a9175ffc05c",
+      "bytes": 2189
+    },
+    {
+      "path": "SOURCE-DELTA-CONCLUSION.md",
+      "sha256": "c0cbe190996bb19ddedfbe8aeaa54011e45585bc75d0685bb6964cb12789cf8b",
+      "bytes": 9114
+    },
+    {
+      "path": "SOURCE-IDENTITY-VERIFICATION.json",
+      "sha256": "edee23b99058630c7e22070b221cb04904821e9f422b8eadae7e33bd5ac68635",
+      "bytes": 2919
+    },
+    {
+      "path": "SOURCE-READ-MANIFEST.json",
+      "sha256": "18a75f6494d865b598e5963c1431e791ac30d90b8002dbd26bff8629cf553502",
+      "bytes": 9111
+    },
+    {
+      "path": "STATIC-CHECK-ATTEMPT-01.txt",
+      "sha256": "4b591e5dd5b4962111042d1b35d22f8ec15479975590de80f0d7e2e5170b30f5",
+      "bytes": 1516
+    },
+    {
+      "path": "candidate.diff",
+      "sha256": "fced627ebc55593cb313dc312b9cc8e920ff30c9817a52fcbc9249b8ed717b22",
+      "bytes": 3829
+    },
+    {
+      "path": "candidate.git.diff",
+      "sha256": "f254c949216999526dbc9f72771d16a5d08961ba51483e5734e6813e9e58ffd0",
+      "bytes": 4097
+    },
+    {
+      "path": "source/core/ExitContractManager.js",
+      "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+      "bytes": 47331
+    },
+    {
+      "path": "source/tools/campaign-integrity.js",
+      "sha256": "c139a0e6cfc16078ce6e492cdc69dd5d5e4f9f207199ae77f0c706b1a38f7029",
+      "bytes": 34345
+    },
+    {
+      "path": "source/tools/matrix-sweep.js",
+      "sha256": "df9016ea62a5faf74907867007bdba9022f0ee013efb2c6f1c7a611e9f7e0579",
+      "bytes": 61015
+    },
+    {
+      "path": "source/tools/strategy-lab.js",
+      "sha256": "752ee957474375f4060e43348abab18f6352a755c79400da1ed0851f920e330d",
+      "bytes": 22489
+    },
+    {
+      "path": "source-prior/tools/strategy-lab.js",
+      "sha256": "57f7dac582243a0225b3310c345c5c71eb52dab77a01fcd14e2a1942973c7582",
+      "bytes": 21416
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "status": "unresolved; no production correction authorized in this lane",
+  "configurationName": "RSI_lockedsl0.8_def_c10",
+  "matrixConfigLockedSL": 0.8,
+  "matrixConfigStopLoss": 0.8,
+  "matrixCsvLockedStopLoss": 0.8,
+  "matrixCsvStopLossPercent": 0.8,
+  "consoleStopSettingPercent": 0.8,
+  "effectiveDeclaredStopLossPercent": -10,
+  "actualTradeStopLoss": [
+    -10,
+    -10,
+    -10,
+    -10
+  ],
+  "actualFrozenContractStopLossPercent": [
+    -10,
+    -10,
+    -10,
+    -10
+  ],
+  "evidence": [
+    "EVIDENCE-INDEX.json:actualMatrixReport",
+    "EVIDENCE-INDEX.json:actualMatrixCsv",
+    "EVIDENCE-INDEX.json:matrixStdout",
+    "EVIDENCE-INDEX.json:actualNativeTradesCsv",
+    "EVIDENCE-INDEX.json:actualNativeReport"
+  ],
+  "interpretation": "Declared worker override and actual contract agree; Matrix label/scalar presents the unoverridden canonical locked stop instead. Financial and native ownership reconciliation does not clear this presentation defect."
+}

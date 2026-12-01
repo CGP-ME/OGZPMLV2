@@ -1,0 +1,59 @@
+{
+  "atUtc": "2026-12-01T21:51:17.757026+00:00",
+  "method": "Parent Decimal recomputation from actual exported native CSV; no production module import or rerun",
+  "csvSha256": "703942ceee76d8858d08ac8804fcaa0d9b7735c712dcb0abd8f16dda8275d206",
+  "stateSha256": "c1f1aa59ecd2fee839dc048006b73e60c779af01d409de07dd6f0db7e284cdc6",
+  "rows": [
+    {
+      "tradeId": "SIM_1796161359246_dnaca1",
+      "symbol": "TSLA",
+      "closedQuantity": "10",
+      "independentlyCalculatedRaw": "2.00350000000010",
+      "allocatedEntryFee": "0.375",
+      "exitFee": "0.75",
+      "net": "0.87850000000010",
+      "partial": "true"
+    },
+    {
+      "tradeId": "SIM_1796161359302_bkrwqc",
+      "symbol": "MSFT",
+      "closedQuantity": "4",
+      "independentlyCalculatedRaw": "1.60280000000008",
+      "allocatedEntryFee": "0.375",
+      "exitFee": "0.75",
+      "net": "0.47780000000008",
+      "partial": "true"
+    },
+    {
+      "tradeId": "SIM_1796161359302_bkrwqc",
+      "symbol": "MSFT",
+      "closedQuantity": "4",
+      "independentlyCalculatedRaw": "1.60280000000008",
+      "allocatedEntryFee": "0.375",
+      "exitFee": "0.75",
+      "net": "0.47780000000008",
+      "partial": "false"
+    },
+    {
+      "tradeId": "SIM_1796161359246_dnaca1",
+      "symbol": "TSLA",
+      "closedQuantity": "10",
+      "independentlyCalculatedRaw": "3.00300000000020",
+      "allocatedEntryFee": "0.375",
+      "exitFee": "0.75",
+      "net": "1.87800000000020",
+      "partial": "false"
+    }
+  ],
+  "positions": 2,
+  "closedQuantitiesAndEntryFeesConservedPerPosition": true,
+  "totalFees": "4.500",
+  "netPnl": "3.71210000000046",
+  "observedFinalBaseBalance": 10000,
+  "observedFinalRealizedPnl": 3.7121000000004187,
+  "observedFinalEquity": 10003.7121,
+  "observedFinalPosition": 0,
+  "observedActiveTrades": [],
+  "tolerance": "1E-8",
+  "limits": "Synthetic minimum-order-fee RSI case only; Matrix stop presentation remains unresolved; no general accounting or profitability certification."
+}

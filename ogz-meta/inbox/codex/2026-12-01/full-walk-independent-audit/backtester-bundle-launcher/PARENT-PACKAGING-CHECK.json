@@ -1,0 +1,80 @@
+{
+  "atUtc": "2026-12-01T22:25:23.019158+00:00",
+  "sourceCandidate": "94d0c8a43b9ebc608b0e6455b18811974408c052",
+  "allFourSourceBlobsMatch": true,
+  "originalReviewFreeze": {
+    "path": "review/independent-b/FREEZE.json",
+    "sha256": "d3761176172d0c4be7eb48f9da6aad197ad4cd738274ba4eae45d402ff2b00ec",
+    "artifactsVerified": 19
+  },
+  "archives": [
+    {
+      "manifest": "implementation/ARCHIVE-MANIFEST.json",
+      "atUtc": "2026-12-01T21:41:15.547806+00:00",
+      "archive": "EVIDENCE.tar.gz",
+      "sha256": "806821e9b27667041bfd0b9546e6246d8596b060b80094171e418f79d5c25068",
+      "archiveBytes": 17604562,
+      "memberCount": 500,
+      "rawBytes": 106025400,
+      "allMembersByteVerified": true,
+      "sourceFreezeSha256": "ecbb7420399d64c51c670cc152404fcc5019daed760df5686664eba134d877cb",
+      "contents": "All 496 frozen author artifacts, original freeze, both numbered source pins and parent custody correction. No raw source or evidence deleted. Synthetic isolated records only; no real state, journals, credentials or learned banks.",
+      "verifiedBytes": 17604562
+    },
+    {
+      "manifest": "nonzero-acceptance/ARCHIVE-MANIFEST.json",
+      "atUtc": "2026-12-01T21:50:54.780752+00:00",
+      "archive": "EVIDENCE.tar.gz",
+      "sha256": "e2c91647d5afebebfeee9e5a7fdb65c93bd53810d6f3fae0974d3b1133b6a618",
+      "bytes": 2924575,
+      "memberCount": 134,
+      "rawBytes": 17255404,
+      "allMembersByteVerified": true,
+      "frozenArtifactsVerified": 133,
+      "freezeSha256": "20b49615f0c552ba9d86c3c0512f207dd98b9bb5ce3e1ad695dd4ae483eac2bd",
+      "verifiedBytes": 2924575
+    },
+    {
+      "manifest": "campaign-projection/ARCHIVE-MANIFEST.json",
+      "atUtc": "2026-12-01T22:02:23.198299+00:00",
+      "archive": "EVIDENCE.tar.gz",
+      "sha256": "84a754395208d4bb597f7f89a00074dd8b218ca86d1d5f90afcb67b128a31530",
+      "bytes": 2535904,
+      "memberCount": 58,
+      "rawBytes": 12314461,
+      "allMembersByteVerified": true,
+      "frozenArtifactsVerified": 57,
+      "freezeSha256": "05046db7612b0abfe317b82b33810971ce97408ec7e8b5653144534e4a7040ba",
+      "verifiedBytes": 2535904
+    },
+    {
+      "manifest": "stop-receipt/ARCHIVE-MANIFEST.json",
+      "atUtc": "2026-12-01T22:15:27.301199+00:00",
+      "archive": "EVIDENCE.tar.gz",
+      "sha256": "7fb5fc251db24a32b85b319af98b1d5004a17e11a3292c44e9d15e80eb48d93d",
+      "bytes": 3419514,
+      "memberCount": 253,
+      "rawBytes": 21548334,
+      "allMembersByteVerified": true,
+      "frozenArtifactsVerified": 252,
+      "freezeSha256": "3d105fc0a2df3da1e611e357adf95017bcb3db24c1ca71b1897e4a07de79d296",
+      "verifiedBytes": 3419514
+    },
+    {
+      "manifest": "lab-stop-display/ARCHIVE-MANIFEST.json",
+      "atUtc": "2026-12-01T22:24:16.279975+00:00",
+      "archive": "EVIDENCE.tar.gz",
+      "sha256": "2776dbfb8a1710025b02f9013aca6e81101d98186145c730626cfdc38c069a5c",
+      "bytes": 1239687,
+      "memberCount": 57,
+      "rawBytes": 8495979,
+      "allMembersByteVerified": true,
+      "frozenArtifactsVerified": 56,
+      "freezeSha256": "b2349bb7bdcd2d32551732f791d30f2ee9446f908d0ede13666e58c73bbe3f98",
+      "verifiedBytes": 1239687
+    }
+  ],
+  "freezeCheck": "PARENT-FREEZE-CHECK-01.json",
+  "inspectionCorrection": "First metadata inspection stopped at KeyError bytes because the original implementation archive manifest names its length archiveBytes. Exact archive identity was unchanged. This corrected inspection uses the recorded field names. No verification execution or evidence rerun occurred.",
+  "note": "Byte/hash checks preserve custody; review and observed behavior have separate receipts. No new runtime or helper execution."
+}

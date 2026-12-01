@@ -953,6 +953,8 @@ async function runDataParityForManifest(options) {
         path: output,
         dataFile: stamp.dataFile,
         dataFileSha256: stamp.dataFileSha256,
+        symbol: stamp.symbol,
+        timeframe: stamp.timeframe,
         stampedAt: stamp.stampedAt,
         selectedInputs: {
           referenceFile,

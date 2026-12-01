@@ -1,0 +1,941 @@
+[
+  {
+    "name": "baseline-01",
+    "exitStatus": 0,
+    "argv": [
+      "python3",
+      "scripts/test-isolated.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/matrix-native.cjs",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/restoration-baseline-01.json",
+      "--",
+      "node",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/matrix-native.cjs",
+      "baseline",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/restoration-baseline-01.json"
+    ],
+    "isolationLaunched": true,
+    "stdoutBytes": 469559,
+    "stderrBytes": 94,
+    "stdoutSha256": "a5d45dbb80d04ed588e372be284ece093111e552caffc86cae5a53a06945b381",
+    "stderrSha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "receiptSha256": "b3999e62273d46e7d843175c42c360de78a3990cca41c6c9200c3e566de1dfba",
+    "caseResults": [
+      {
+        "name": "single",
+        "exitCode": 0,
+        "signal": null,
+        "error": null,
+        "reportPath": "/tmp/matrix-native/single/matrix-tsla-1m-RSI-conf-2026-12-01-1796158805075.json",
+        "parsed": 1,
+        "failed": 0
+      },
+      {
+        "name": "bundle",
+        "exitCode": 1,
+        "signal": null,
+        "error": null,
+        "reportPath": null,
+        "parsed": null,
+        "failed": null
+      }
+    ],
+    "fixtureResults": [
+      {
+        "stage": "baseline",
+        "results": [
+          {
+            "name": "single",
+            "exitCode": 0,
+            "signal": null,
+            "error": null,
+            "reportPath": "/tmp/matrix-native/single/matrix-tsla-1m-RSI-conf-2026-12-01-1796158805075.json",
+            "parsed": 1,
+            "failed": 0
+          },
+          {
+            "name": "bundle",
+            "exitCode": 1,
+            "signal": null,
+            "error": null,
+            "reportPath": null,
+            "parsed": null,
+            "failed": null
+          }
+        ],
+        "actualWorkers": true,
+        "parityNotClaimed": true
+      }
+    ],
+    "fixtureHash": "885802a0d6398f9d926bd536579cc91b5b438ee44528917d066a0823f127217c",
+    "fullSourceCopies": false
+  },
+  {
+    "name": "candidate-01",
+    "exitStatus": 1,
+    "argv": [
+      "python3",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/capture-run.py",
+      "candidate",
+      "candidate-01",
+      "matrix-native.cjs"
+    ],
+    "isolationLaunched": false,
+    "stdoutBytes": 0,
+    "stderrBytes": 1161,
+    "stdoutSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderrSha256": "6b93092034343a6828da9eb31c813e0091107e2db07db27768a34011bd8b05f8",
+    "receiptSha256": "2b1bd2ecec4e9caf39484a114af6366d139e64fde6b4f69d6820e1e776508c4c",
+    "caseResults": [],
+    "fixtureResults": [],
+    "fixtureHash": null,
+    "fullSourceCopies": false
+  },
+  {
+    "name": "candidate-02",
+    "exitStatus": 1,
+    "argv": [
+      "python3",
+      "scripts/test-isolated.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/matrix-native.cjs",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/restoration-candidate-02.json",
+      "--",
+      "node",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/matrix-native.cjs",
+      "candidate",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/restoration-candidate-02.json"
+    ],
+    "isolationLaunched": true,
+    "stdoutBytes": 70981,
+    "stderrBytes": 1262,
+    "stdoutSha256": "cce3864af96f0cc31a799a3dd7652bb8e39a58b3cacbd15571b6e9f37696527f",
+    "stderrSha256": "853a06ea22122fa0f6bb8b9f955bbaa3eac1e0c5560070151494cb2e14ff7449",
+    "receiptSha256": "ec8a05e72f32f4697f736bba97647c2449cdaa2bfbb6b6bf47ec7786f8094049",
+    "caseResults": [
+      {
+        "name": "single",
+        "exitCode": 1,
+        "signal": null,
+        "error": null,
+        "reportPath": "/tmp/matrix-native/single/matrix-tsla-1m-RSI-conf-2026-12-01-1796159315174.json",
+        "parsed": 0,
+        "failed": 1
+      }
+    ],
+    "fixtureResults": [],
+    "fixtureHash": "885802a0d6398f9d926bd536579cc91b5b438ee44528917d066a0823f127217c",
+    "fullSourceCopies": false
+  },
+  {
+    "name": "candidate-03",
+    "exitStatus": 1,
+    "argv": [
+      "python3",
+      "scripts/test-isolated.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/matrix-native.cjs",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/restoration-candidate-03.json",
+      "--",
+      "node",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/matrix-native.cjs",
+      "candidate",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/restoration-candidate-03.json"
+    ],
+    "isolationLaunched": true,
+    "stdoutBytes": 414846,
+    "stderrBytes": 1262,
+    "stdoutSha256": "d62bcae24dba64f32498fed073c9b4d91a0c505b6a827ec59d80764c3ec9ed30",
+    "stderrSha256": "a32b004fb837277feb346564911b52567f23c566c0a5d8eec77c87cd67856aba",
+    "receiptSha256": "9fd0cd9d6e4312f812b774f0e54d589cf00f006684cbabd07202705c09736449",
+    "caseResults": [
+      {
+        "name": "single",
+        "exitCode": 1,
+        "signal": null,
+        "error": null,
+        "reportPath": "/tmp/matrix-native/single/matrix-tsla-1m-RSI-conf-2026-12-01-1796159365150.json",
+        "parsed": 0,
+        "failed": 1
+      }
+    ],
+    "fixtureResults": [],
+    "fixtureHash": "430a0e608e623df1b4fffaa861d13f43d85fcc9a35f17541bc1de27117f3f6f3",
+    "fullSourceCopies": false
+  },
+  {
+    "name": "candidate-04",
+    "exitStatus": 1,
+    "argv": [
+      "python3",
+      "scripts/test-isolated.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/matrix-native.cjs",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/restoration-candidate-04.json",
+      "--",
+      "node",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/matrix-native.cjs",
+      "candidate",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/restoration-candidate-04.json"
+    ],
+    "isolationLaunched": true,
+    "stdoutBytes": 1989939,
+    "stderrBytes": 972,
+    "stdoutSha256": "3ab0b481c73fe4e71ba60a81cedf6aa38dc8b07dd708dae0ac720a2bbfa0b19a",
+    "stderrSha256": "0758844c154f073448f9e988b9408cf100b75074d0863ab3263012da4e972fad",
+    "receiptSha256": "2ed72114bce7bfec699369bd9c4fb0829e20591f486269e4829b3651126bd43d",
+    "caseResults": [
+      {
+        "name": "single",
+        "exitCode": 0,
+        "signal": null,
+        "error": null,
+        "reportPath": "/tmp/matrix-native/single/matrix-tsla-1m-RSI-conf-2026-12-01-1796159610465.json",
+        "parsed": 1,
+        "failed": 0
+      },
+      {
+        "name": "bundle",
+        "exitCode": 0,
+        "signal": null,
+        "error": null,
+        "reportPath": "/tmp/matrix-native/bundle/matrix-native-streams-6a58177c6786-RSI-conf-2026-12-01-1796159614194.json",
+        "parsed": 1,
+        "failed": 0
+      },
+      {
+        "name": "single_descriptor",
+        "exitCode": 0,
+        "signal": null,
+        "error": null,
+        "reportPath": "/tmp/matrix-native/single_descriptor/matrix-tsla-1m-RSI-conf-2026-12-01-1796159617656.json",
+        "parsed": 1,
+        "failed": 0
+      },
+      {
+        "name": "malformed_descriptor",
+        "exitCode": 1,
+        "signal": null,
+        "error": null,
+        "reportPath": null,
+        "parsed": null,
+        "failed": null
+      },
+      {
+        "name": "unknown_identity_field",
+        "exitCode": 1,
+        "signal": null,
+        "error": null,
+        "reportPath": null,
+        "parsed": null,
+        "failed": null
+      },
+      {
+        "name": "missing_configured_stream",
+        "exitCode": 1,
+        "signal": null,
+        "error": null,
+        "reportPath": "/tmp/matrix-native/missing_configured_stream/matrix-native-streams-559f0124afca-RSI-conf-2026-12-01-1796159620661.json",
+        "parsed": 0,
+        "failed": 1
+      },
+      {
+        "name": "duplicate_declared_stream",
+        "exitCode": 1,
+        "signal": null,
+        "error": null,
+        "reportPath": null,
+        "parsed": null,
+        "failed": null
+      },
+      {
+        "name": "unavailable_file",
+        "exitCode": 1,
+        "signal": null,
+        "error": null,
+        "reportPath": null,
+        "parsed": null,
+        "failed": null
+      },
+      {
+        "name": "native_admission_failure",
+        "exitCode": 1,
+        "signal": null,
+        "error": null,
+        "reportPath": "/tmp/matrix-native/native_admission_failure/matrix-native-streams-d860bee25b2f-RSI-conf-2026-12-01-1796159623967.json",
+        "parsed": 0,
+        "failed": 1
+      }
+    ],
+    "fixtureResults": [],
+    "fixtureHash": "56e87d563080bbd5d4a78c3b8de4ba4b0721c3898a629bae6c5c1a8baf6d7e91",
+    "fullSourceCopies": false
+  },
+  {
+    "name": "candidate-05",
+    "exitStatus": 0,
+    "argv": [
+      "python3",
+      "scripts/test-isolated.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/matrix-native.cjs",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/restoration-candidate-05.json",
+      "--",
+      "node",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/matrix-native.cjs",
+      "candidate",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/restoration-candidate-05.json"
+    ],
+    "isolationLaunched": true,
+    "stdoutBytes": 5534678,
+    "stderrBytes": 94,
+    "stdoutSha256": "15980c4302b6f6ea138fd615bdb82b0f08a27bfe9b980de6743c4d88a7df8a55",
+    "stderrSha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "receiptSha256": "fcadd6b6b05d787dfe74622b1ec167aaa563157193a6dbc91ae0d8ef00cdfee9",
+    "caseResults": [
+      {
+        "name": "single",
+        "exitCode": 0,
+        "signal": null,
+        "error": null,
+        "reportPath": "/tmp/matrix-native/single/matrix-tsla-1m-RSI-conf-2026-12-01-1796159807187.json",
+        "parsed": 1,
+        "failed": 0
+      },
+      {
+        "name": "bundle",
+        "exitCode": 0,
+        "signal": null,
+        "error": null,
+        "reportPath": "/tmp/matrix-native/bundle/matrix-native-streams-35cb95e95025-RSI-conf-2026-12-01-1796159811070.json",
+        "parsed": 1,
+        "failed": 0
+      },
+      {
+        "name": "single_descriptor",
+        "exitCode": 0,
+        "signal": null,
+        "error": null,
+        "reportPath": "/tmp/matrix-native/single_descriptor/matrix-tsla-1m-RSI-conf-2026-12-01-1796159814383.json",
+        "parsed": 1,
+        "failed": 0
+      },
+      {
+        "name": "malformed_descriptor",
+        "exitCode": 1,
+        "signal": null,
+        "error": null,
+        "reportPath": null,
+        "parsed": null,
+        "failed": null
+      },
+      {
+        "name": "unknown_identity_field",
+        "exitCode": 1,
+        "signal": null,
+        "error": null,
+        "reportPath": null,
+        "parsed": null,
+        "failed": null
+      },
+      {
+        "name": "missing_configured_stream",
+        "exitCode": 1,
+        "signal": null,
+        "error": null,
+        "reportPath": "/tmp/matrix-native/missing_configured_stream/matrix-native-streams-559f0124afca-RSI-conf-2026-12-01-1796159817368.json",
+        "parsed": 0,
+        "failed": 1
+      },
+      {
+        "name": "duplicate_declared_stream",
+        "exitCode": 1,
+        "signal": null,
+        "error": null,
+        "reportPath": null,
+        "parsed": null,
+        "failed": null
+      },
+      {
+        "name": "unavailable_file",
+        "exitCode": 1,
+        "signal": null,
+        "error": null,
+        "reportPath": null,
+        "parsed": null,
+        "failed": null
+      },
+      {
+        "name": "native_admission_failure",
+        "exitCode": 1,
+        "signal": null,
+        "error": null,
+        "reportPath": "/tmp/matrix-native/native_admission_failure/matrix-native-streams-d860bee25b2f-RSI-conf-2026-12-01-1796159820578.json",
+        "parsed": 0,
+        "failed": 1
+      }
+    ],
+    "fixtureResults": [
+      {
+        "stage": "candidate",
+        "results": [
+          {
+            "name": "single",
+            "exitCode": 0,
+            "signal": null,
+            "error": null,
+            "reportPath": "/tmp/matrix-native/single/matrix-tsla-1m-RSI-conf-2026-12-01-1796159807187.json",
+            "parsed": 1,
+            "failed": 0
+          },
+          {
+            "name": "bundle",
+            "exitCode": 0,
+            "signal": null,
+            "error": null,
+            "reportPath": "/tmp/matrix-native/bundle/matrix-native-streams-35cb95e95025-RSI-conf-2026-12-01-1796159811070.json",
+            "parsed": 1,
+            "failed": 0
+          }
+        ],
+        "checks": [
+          "conflicting_data",
+          "duplicate_descriptor",
+          "missing_descriptor_value",
+          "missing_explicit_profile",
+          "native_failure_diagnostics_persist",
+          "actual_native_bundle_receipt",
+          "missing_stream",
+          "duplicate_stream",
+          "wrong_input_hash",
+          "wrong_configuration",
+          "count_mismatch",
+          "incomplete_execution",
+          "null_stream",
+          "order_independent_matching",
+          "immutable_receipt_hash_mismatch",
+          "legacy_three_argument_report_reader",
+          "failed_native_report_evidence_retained",
+          "missing_parity_refused",
+          "lab_refuses_missing_parity",
+          "one_stamp_cannot_cover_bundle",
+          "duplicate_stamp_reference_refused",
+          "cross_stream_stamp_refused",
+          "wrong_stamp_hash_refused",
+          "copied_coverage_drift_refused",
+          "missing_native_pointer_refused",
+          "empty_bundle_results_refused",
+          "synthetic_bundle_integrity_mechanics",
+          "lab_retains_all_bundle_streams",
+          "lab_refuses_input_byte_drift",
+          "legacy_single_file_integrity_shape",
+          "legacy_lab_single_file"
+        ],
+        "actualWorkers": true,
+        "parityClaim": "synthetic offline producer/consumer mechanics only; no real market data or provider parity verified"
+      }
+    ],
+    "fixtureHash": "f81ec089d1e1a1694b2a4cf30fc5ba312eca09053dadb1181cc807aeeee68978",
+    "fullSourceCopies": true
+  },
+  {
+    "name": "consumers-01",
+    "exitStatus": 1,
+    "argv": [
+      "python3",
+      "scripts/test-isolated.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/matrix-consumers.cjs",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/restoration-consumers-01.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/consumer-inputs.json",
+      "--",
+      "node",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/matrix-consumers.cjs",
+      "candidate",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/restoration-consumers-01.json"
+    ],
+    "isolationLaunched": true,
+    "stdoutBytes": 399845,
+    "stderrBytes": 983,
+    "stdoutSha256": "cb8a3bc90b5f3d193eacaba8bee6239e05db7386d3d1f57c35b34486c87e612a",
+    "stderrSha256": "ed3142d09e55944d56baaa051a4d914e53efba82b365d30e0ca917e2f9f5fd74",
+    "receiptSha256": "265eba71bf78c83313b08e2a5731add2fd3ef542942ff4e42053414ed9ebfc69",
+    "caseResults": [],
+    "fixtureResults": [],
+    "fixtureHash": "108d62522dbc2e37f52f4312731fece2cdd46f5114a45ffd33bc01d20170bb8d",
+    "fullSourceCopies": false
+  },
+  {
+    "name": "consumers-02",
+    "exitStatus": 0,
+    "argv": [
+      "python3",
+      "scripts/test-isolated.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/matrix-consumers.cjs",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/restoration-consumers-02.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/consumer-inputs.json",
+      "--",
+      "node",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/matrix-consumers.cjs",
+      "candidate",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/restoration-consumers-02.json"
+    ],
+    "isolationLaunched": true,
+    "stdoutBytes": 3416090,
+    "stderrBytes": 94,
+    "stdoutSha256": "45e132c38040eb6872e66162cd2d0192f4fa27e0b3eefc3112877b52eeba196d",
+    "stderrSha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "receiptSha256": "9030c8be06ca4a4c58ffcc9bd4b0f87d187b9dfb5dc4519eb4d5b4bdd273fbd6",
+    "caseResults": [],
+    "fixtureResults": [
+      {
+        "checks": [
+          "actual_native_bundle_receipt",
+          "missing_stream",
+          "duplicate_stream",
+          "wrong_input_hash",
+          "wrong_configuration",
+          "count_mismatch",
+          "incomplete_execution",
+          "null_stream",
+          "order_independent_matching",
+          "immutable_receipt_hash_mismatch",
+          "legacy_three_argument_report_reader",
+          "failed_native_report_evidence_retained",
+          "missing_parity_refused",
+          "lab_refuses_missing_parity",
+          "one_stamp_cannot_cover_bundle",
+          "duplicate_stamp_reference_refused",
+          "cross_stream_stamp_refused",
+          "wrong_stamp_hash_refused",
+          "copied_coverage_drift_refused",
+          "missing_native_pointer_refused",
+          "empty_bundle_results_refused",
+          "synthetic_bundle_integrity_mechanics",
+          "lab_retains_all_bundle_streams",
+          "lab_refuses_input_byte_drift",
+          "legacy_single_file_integrity_shape",
+          "legacy_lab_single_file"
+        ],
+        "consumerOnly": true,
+        "actualWorkerEvidenceFrom": "candidate-04",
+        "parityClaim": "synthetic offline mechanics only"
+      }
+    ],
+    "fixtureHash": "1e0b4f03a568f0d745d1f5818b9930b04a9965562946905946e03a466716de34",
+    "fullSourceCopies": false
+  },
+  {
+    "name": "consumers-03",
+    "exitStatus": 0,
+    "argv": [
+      "python3",
+      "scripts/test-isolated.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/matrix-consumers.cjs",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/restoration-consumers-03.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/consumer-inputs.json",
+      "--",
+      "node",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/matrix-consumers.cjs",
+      "candidate",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/restoration-consumers-03.json"
+    ],
+    "isolationLaunched": true,
+    "stdoutBytes": 3416238,
+    "stderrBytes": 94,
+    "stdoutSha256": "cd0ef0749c1ce5aee78c36542a48783331db98c338b34a88e54fdee5ea4d12b6",
+    "stderrSha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "receiptSha256": "e19ad08592ffd7cadc815dee79af3e356054e8f7dc846b77b825befe63263535",
+    "caseResults": [],
+    "fixtureResults": [
+      {
+        "checks": [
+          "actual_native_bundle_receipt",
+          "missing_stream",
+          "duplicate_stream",
+          "wrong_input_hash",
+          "wrong_configuration",
+          "count_mismatch",
+          "internally_reconciled_but_unvalidated_rows",
+          "incomplete_execution",
+          "null_stream",
+          "order_independent_matching",
+          "malformed_dataset_file_receipt",
+          "immutable_receipt_hash_mismatch",
+          "legacy_three_argument_report_reader",
+          "failed_native_report_evidence_retained",
+          "missing_parity_refused",
+          "lab_refuses_missing_parity",
+          "one_stamp_cannot_cover_bundle",
+          "duplicate_stamp_reference_refused",
+          "cross_stream_stamp_refused",
+          "wrong_stamp_hash_refused",
+          "copied_coverage_drift_refused",
+          "missing_native_pointer_refused",
+          "empty_bundle_results_refused",
+          "synthetic_bundle_integrity_mechanics",
+          "lab_retains_all_bundle_streams",
+          "lab_refuses_input_byte_drift",
+          "legacy_single_file_integrity_shape",
+          "legacy_lab_single_file"
+        ],
+        "consumerOnly": true,
+        "actualWorkerEvidenceFrom": "candidate-05",
+        "parityClaim": "synthetic offline mechanics only"
+      }
+    ],
+    "fixtureHash": "ad923cbb5a70d5440ed8067fe1fc1616a3691c17a275a9a2a0a800f6253b33aa",
+    "fullSourceCopies": true
+  },
+  {
+    "name": "consumers-04",
+    "exitStatus": 0,
+    "argv": [
+      "python3",
+      "scripts/test-isolated.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/matrix-consumers.cjs",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/restoration-consumers-04.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/consumer-inputs.json",
+      "--",
+      "node",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/matrix-consumers.cjs",
+      "candidate",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/restoration-consumers-04.json"
+    ],
+    "isolationLaunched": true,
+    "stdoutBytes": 4056768,
+    "stderrBytes": 94,
+    "stdoutSha256": "21f980d498942e80a9d6fd183f00f3ab1c3fb4e1b23a847df553b3fcb8d37525",
+    "stderrSha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "receiptSha256": "710ca9433413dbf12e798fe8e6f06f427fa4b458047a75a1976e5cc7b92169d6",
+    "caseResults": [],
+    "fixtureResults": [
+      {
+        "checks": [
+          "actual_native_bundle_receipt",
+          "missing_stream",
+          "duplicate_stream",
+          "wrong_input_hash",
+          "wrong_configuration",
+          "count_mismatch",
+          "internally_reconciled_but_unvalidated_rows",
+          "incomplete_execution",
+          "null_stream",
+          "order_independent_matching",
+          "malformed_dataset_file_receipt",
+          "immutable_receipt_hash_mismatch",
+          "legacy_three_argument_report_reader",
+          "failed_native_report_evidence_retained",
+          "missing_parity_refused",
+          "lab_refuses_missing_parity",
+          "one_stamp_cannot_cover_bundle",
+          "duplicate_stamp_reference_refused",
+          "cross_stream_stamp_refused",
+          "wrong_stamp_hash_refused",
+          "copied_coverage_drift_refused",
+          "missing_native_pointer_refused",
+          "empty_bundle_results_refused",
+          "synthetic_bundle_integrity_mechanics",
+          "lab_retains_all_bundle_streams",
+          "lab_refuses_input_byte_drift",
+          "legacy_single_file_integrity_shape",
+          "legacy_lab_single_file",
+          "descriptor_single_zero_trade_accepted",
+          "descriptor_single_missing_pointer_refused",
+          "descriptor_single_empty_results_refused",
+          "legacy_receiptless_behavior_preserved"
+        ],
+        "consumerOnly": true,
+        "actualWorkerEvidenceFrom": "candidate-05",
+        "parityClaim": "synthetic offline mechanics only"
+      }
+    ],
+    "fixtureHash": "99312fe6eca9dffeb51b40427c6469ef1544dd3c152abfcd39947645eee0c2e6",
+    "fullSourceCopies": true
+  },
+  {
+    "name": "fingerprint-01",
+    "exitStatus": 0,
+    "argv": [
+      "python3",
+      "scripts/test-isolated.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/fingerprint-diff.cjs",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/restoration-fingerprint-01.json",
+      "--",
+      "node",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/fingerprint-diff.cjs",
+      "candidate",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/restoration-fingerprint-01.json"
+    ],
+    "isolationLaunched": true,
+    "stdoutBytes": 5690,
+    "stderrBytes": 94,
+    "stdoutSha256": "0905a45cc5a5874ffeb685b5b9598e0dd99fe489b4a7fd1641adc73ac216bd6f",
+    "stderrSha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "receiptSha256": "3a516a3c01dfc8424805d893f5ec60337739c485bc8a4ff229b4e2692993589b",
+    "caseResults": [],
+    "fixtureResults": [
+      {
+        "stage": "candidate",
+        "diagnosticOnly": true,
+        "syntheticCredentials": true,
+        "noWorkersLaunched": true
+      }
+    ],
+    "fixtureHash": "d5d61f8d3d59f97de278bcc024196f61db1ed64e54edcc03753dda606ea8e7dc",
+    "fullSourceCopies": false
+  },
+  {
+    "name": "single-gap-before-01",
+    "exitStatus": 0,
+    "argv": [
+      "python3",
+      "scripts/test-isolated.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/single-dataset-contract.cjs",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/restoration-single-gap-before-01.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/consumer-inputs.json",
+      "--",
+      "node",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/single-dataset-contract.cjs",
+      "baseline",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/restoration-single-gap-before-01.json"
+    ],
+    "isolationLaunched": true,
+    "stdoutBytes": 1202831,
+    "stderrBytes": 94,
+    "stdoutSha256": "c65a491973f47ec7f376677be7484de06d03da00bb367bdf72a0c6cf0e249b66",
+    "stderrSha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "receiptSha256": "e2662202407601082b0ca1cc468f710d28239c2c1fa1e1a212d21da9a73abbc5",
+    "caseResults": [],
+    "fixtureResults": [
+      {
+        "stage": "baseline",
+        "observations": [
+          {
+            "name": "untouched_actual_zero_trade_single",
+            "accepted": true,
+            "expected": true
+          },
+          {
+            "name": "untouched_single_lab_admission",
+            "accepted": true,
+            "expected": true
+          },
+          {
+            "name": "tampered_matrix_native_fields",
+            "accepted": true,
+            "expected": true
+          },
+          {
+            "name": "tampered_worker_native_fields",
+            "accepted": true,
+            "expected": true
+          },
+          {
+            "name": "wrong_single_parity_symbol",
+            "accepted": true,
+            "expected": true
+          },
+          {
+            "name": "new_valid_B_parity_against_consumed_A",
+            "accepted": true,
+            "expected": true
+          },
+          {
+            "name": "lab_new_valid_B_parity_against_consumed_A",
+            "accepted": true,
+            "expected": true
+          },
+          {
+            "name": "untouched_actual_zero_trade_bundle",
+            "accepted": true,
+            "expected": true
+          },
+          {
+            "name": "untouched_bundle_lab_admission",
+            "accepted": true,
+            "expected": true
+          }
+        ],
+        "workerEvidence": "saved actual candidate-05 outputs",
+        "newWorkers": false,
+        "parityClaim": "synthetic offline mechanics only"
+      }
+    ],
+    "fixtureHash": "52023bbc91be02266be4dfe2334e12d4ddddd0cb95ca21e1b0cc28f0e6a50224",
+    "fullSourceCopies": true
+  },
+  {
+    "name": "single-gap-after-01",
+    "exitStatus": 0,
+    "argv": [
+      "python3",
+      "scripts/test-isolated.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/single-dataset-contract.cjs",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/restoration-single-gap-after-01.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/consumer-inputs.json",
+      "--",
+      "node",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/single-dataset-contract.cjs",
+      "candidate",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/restoration-single-gap-after-01.json"
+    ],
+    "isolationLaunched": true,
+    "stdoutBytes": 1208658,
+    "stderrBytes": 94,
+    "stdoutSha256": "6d80a089f900f80ab4dfc00516feabf3e2c14487d023c1cd13f187ed4733df8f",
+    "stderrSha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "receiptSha256": "f4fa09f55fa4a3b38b1ef5232db9c796fdb9a66d9bf23fd3386c37f2ee883d07",
+    "caseResults": [],
+    "fixtureResults": [
+      {
+        "stage": "candidate",
+        "observations": [
+          {
+            "name": "untouched_actual_zero_trade_single",
+            "accepted": true,
+            "expected": true
+          },
+          {
+            "name": "untouched_single_lab_admission",
+            "accepted": true,
+            "expected": true
+          },
+          {
+            "name": "tampered_matrix_native_fields",
+            "accepted": false,
+            "expected": false
+          },
+          {
+            "name": "tampered_worker_native_fields",
+            "accepted": false,
+            "expected": false
+          },
+          {
+            "name": "wrong_single_parity_symbol",
+            "accepted": false,
+            "expected": false
+          },
+          {
+            "name": "new_valid_B_parity_against_consumed_A",
+            "accepted": false,
+            "expected": false
+          },
+          {
+            "name": "lab_new_valid_B_parity_against_consumed_A",
+            "accepted": false,
+            "expected": false
+          },
+          {
+            "name": "untouched_actual_zero_trade_bundle",
+            "accepted": true,
+            "expected": true
+          },
+          {
+            "name": "untouched_bundle_lab_admission",
+            "accepted": true,
+            "expected": true
+          }
+        ],
+        "workerEvidence": "saved actual candidate-05 outputs",
+        "newWorkers": false,
+        "parityClaim": "synthetic offline mechanics only"
+      }
+    ],
+    "fixtureHash": "52023bbc91be02266be4dfe2334e12d4ddddd0cb95ca21e1b0cc28f0e6a50224",
+    "fullSourceCopies": true
+  },
+  {
+    "name": "consumers-05",
+    "exitStatus": 0,
+    "argv": [
+      "python3",
+      "scripts/test-isolated.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/matrix-consumers.cjs",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/restoration-consumers-05.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/consumer-inputs.json",
+      "--",
+      "node",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/matrix-consumers.cjs",
+      "candidate",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/implementation/fixtures/restoration-consumers-05.json"
+    ],
+    "isolationLaunched": true,
+    "stdoutBytes": 4061704,
+    "stderrBytes": 94,
+    "stdoutSha256": "17e5dd3603001322a6fa90354147e6fa3c9051d86f8b3c09879abf581c9d50c3",
+    "stderrSha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "receiptSha256": "66ed855af5bbf7435b3e485fdd137cb56a54b093d7be6634af8be058cbffdfa5",
+    "caseResults": [],
+    "fixtureResults": [
+      {
+        "checks": [
+          "actual_native_bundle_receipt",
+          "missing_stream",
+          "duplicate_stream",
+          "wrong_input_hash",
+          "wrong_configuration",
+          "count_mismatch",
+          "internally_reconciled_but_unvalidated_rows",
+          "incomplete_execution",
+          "null_stream",
+          "order_independent_matching",
+          "malformed_dataset_file_receipt",
+          "immutable_receipt_hash_mismatch",
+          "legacy_three_argument_report_reader",
+          "failed_native_report_evidence_retained",
+          "missing_parity_refused",
+          "lab_refuses_missing_parity",
+          "one_stamp_cannot_cover_bundle",
+          "duplicate_stamp_reference_refused",
+          "cross_stream_stamp_refused",
+          "wrong_stamp_hash_refused",
+          "copied_coverage_drift_refused",
+          "missing_native_pointer_refused",
+          "empty_bundle_results_refused",
+          "synthetic_bundle_integrity_mechanics",
+          "lab_retains_all_bundle_streams",
+          "lab_refuses_input_byte_drift",
+          "legacy_single_file_integrity_shape",
+          "legacy_lab_single_file",
+          "descriptor_single_zero_trade_accepted",
+          "descriptor_single_missing_pointer_refused",
+          "descriptor_single_empty_results_refused",
+          "legacy_receiptless_behavior_preserved"
+        ],
+        "consumerOnly": true,
+        "actualWorkerEvidenceFrom": "candidate-05",
+        "parityClaim": "synthetic offline mechanics only"
+      }
+    ],
+    "fixtureHash": "99312fe6eca9dffeb51b40427c6469ef1544dd3c152abfcd39947645eee0c2e6",
+    "fullSourceCopies": true
+  }
+]

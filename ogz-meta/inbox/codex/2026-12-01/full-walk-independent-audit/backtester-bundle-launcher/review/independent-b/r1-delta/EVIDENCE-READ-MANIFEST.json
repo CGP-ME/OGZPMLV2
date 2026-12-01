@@ -1,0 +1,184 @@
+{
+  "createdAt": "2026-12-01T22:07:57.360243+00:00",
+  "sourceFirstFreezeSha256": "74e9b4fb534fbb616a99413d48b6422fdcd82c6acbb3609500ff0428ffa445c0",
+  "authorFreezeSha256": "05046db7612b0abfe317b82b33810971ce97408ec7e8b5653144534e4a7040ba",
+  "reads": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/campaign-projection/AUTHOR-FREEZE.json",
+      "sha256": "05046db7612b0abfe317b82b33810971ce97408ec7e8b5653144534e4a7040ba",
+      "bytes": 11302,
+      "read": "complete text",
+      "ranges": [
+        [
+          1,
+          308
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/campaign-projection/README.md",
+      "sha256": "406bc1014bafa373fd379d7050c31636a29602ef54aa46b6aa27f7a666f4d763",
+      "bytes": 5777,
+      "read": "complete text",
+      "ranges": [
+        [
+          1,
+          23
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/campaign-projection/MANIFEST.md",
+      "sha256": "7c8a5700d5c1800b715a17793d9555da3efb160b210810f4287735e44b78cb59",
+      "bytes": 2086,
+      "read": "complete text",
+      "ranges": [
+        [
+          1,
+          14
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/campaign-projection/capture.py",
+      "sha256": "6a80a667f088eecb2e852ebf11291e2ef023e70db574617f5201b2abe79fcba5",
+      "bytes": 3048,
+      "read": "complete text",
+      "ranges": [
+        [
+          1,
+          56
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/campaign-projection/fixtures/observe-v1.cjs",
+      "sha256": "4f23fa80db4a801dd6324d368d22c0dad1277ebf3d56d3e7042d4fbd88bff6d8",
+      "bytes": 8864,
+      "read": "complete text",
+      "ranges": [
+        [
+          1,
+          140
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/campaign-projection/runs/baseline-01/command.json",
+      "sha256": "3d9c569a9fe3c638dc18348a3cb21e98710781c2b254b6df9a4438781b250cf8",
+      "bytes": 2123,
+      "read": "complete text",
+      "ranges": [
+        [
+          1,
+          33
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/campaign-projection/runs/baseline-01/receipt.json",
+      "sha256": "04b6846e09cfe324a3f5026a9cbcf50adb5d5056e2041e6eedadc7d38f402494",
+      "bytes": 3108,
+      "read": "complete text",
+      "ranges": [
+        [
+          1,
+          46
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/campaign-projection/runs/candidate-01/command.json",
+      "sha256": "70a6845ed60f8bf08d8b9a5370a1c4109be4eb9dfb5006d99241cd6c1164d70e",
+      "bytes": 2127,
+      "read": "complete text",
+      "ranges": [
+        [
+          1,
+          33
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/campaign-projection/runs/candidate-01/receipt.json",
+      "sha256": "4a36e6b6d1a86d98b9b2420e4e8c047b62cd6490470b314eb222211e1dec3883",
+      "bytes": 3112,
+      "read": "complete text",
+      "ranges": [
+        [
+          1,
+          46
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/campaign-projection/runs/candidate-01/artifacts/produced-parity.json",
+      "sha256": "a64ace5424f6dfb8be90bfe3c3eba0c98541d0241ff53fc411fa815033f9164c",
+      "bytes": 3088,
+      "read": "complete text",
+      "ranges": [
+        [
+          1,
+          112
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/campaign-projection/runs/candidate-01/artifacts/manifest.json",
+      "sha256": "815fec311d0e7c25e2a6b3ea4a67c4c712dfbde356dfa2a3be8401d7acf04501",
+      "bytes": 2287,
+      "read": "complete text",
+      "ranges": [
+        [
+          1,
+          70
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/campaign-projection/fixtures/source-baseline-v1.json",
+      "sha256": "af6f08f919f15ceead1c01ca312b9c181d0f0d0d81824b47fc95326bb05fd5a6",
+      "bytes": 2342421,
+      "read": "all metadata inspected; every base64 member decoded and hashed, source-pair content compared; input bytes compared with original saved artifacts; not a full re-read of all decoded production dependencies"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/campaign-projection/fixtures/source-candidate-v1.json",
+      "sha256": "1c942dec6de12517c08816e91265d63926aa8f9006972f77856255c7ff5d7650",
+      "bytes": 2342481,
+      "read": "all metadata inspected; every base64 member decoded and hashed, source-pair content compared; input bytes compared with original saved artifacts; not a full re-read of all decoded production dependencies"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/campaign-projection/fixtures/inputs-v1.json",
+      "sha256": "4d016dc48688756ac6dc6fff07367049538d48860c8e29de2ee341bfc47c3aac",
+      "bytes": 196297,
+      "read": "all metadata inspected; every base64 member decoded and hashed, source-pair content compared; input bytes compared with original saved artifacts; not a full re-read of all decoded production dependencies"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/campaign-projection/runs/baseline-01/stdout.log",
+      "sha256": "27570f90e7e093b61199efb416cb114748f3d28059959f214826ccd73e9ebb4e",
+      "bytes": 527340,
+      "read": "all non-artifact rows inspected; every ARTIFACT base64 row decoded and compared byte-for-byte with frozen export"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/campaign-projection/runs/baseline-01/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "read": "complete text"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/campaign-projection/runs/candidate-01/stdout.log",
+      "sha256": "d130dc09cab270f632f18ae20e581693b9fdf9c4c91cf8157ca5118672ebba73",
+      "bytes": 759424,
+      "read": "all non-artifact rows inspected; every ARTIFACT base64 row decoded and compared byte-for-byte with frozen export"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/campaign-projection/runs/candidate-01/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "read": "complete text"
+    }
+  ],
+  "additionalStructuredAssessment": "All five saved integrity outcomes compared with raw summaries; all ten stamped reports compared with original report JSON after removing only integrityStamp; both persisted manifest projections matched raw summaries. All 57 frozen artifacts hashed. Other author metadata not represented as fully read.",
+  "readRecovery": "One combined source-pack/raw-output presentation exceeded the functions output cap and truncated part of candidate PROJECTION_RESULT. Its complete non-hash fields and all 27 hashes were recovered in a separate bounded read; every raw log byte and export was additionally verified. No raw evidence was truncated on disk.",
+  "executionBoundary": "Static Python byte/JSON checks only. No target imports, tests, probes, workers, providers, real data or git mutations."
+}

@@ -1,0 +1,30 @@
+
+[ConfigLoader] Fingerprint: af818e39fffc5ab92aed19749041fe691bf2aac80e57eb011377265b572e80b0
+[ConfigLoader] Source: .env
+[Narrator] Enabled mode=USER seed=ogzprime…
+[FeatureFlagManager] Initialized: mode=backtest, tier=ml
+[FeatureFlagManager] Enabled features: [ 'PATTERN_EXIT_MODEL', 'OGZ_TPO' ]
+[StateManager] BACKTEST_MODE: Starting with clean $10000 state
+[StateManager] Balance update: 10000 -> 10000
+[BOOT][SymbolContexts] registered TSLA @ 15m
+[BOOT][SymbolContexts] registered MSFT @ 15m
+[VIS][BOOT][SymbolContexts] broker=alpaca sessionRouterMode=static staticSession=stocks tradingPair=TSLA registered=TSLA,MSFT quarantined=(none)
+[BOOT][TradingLoop] first analysis cycle for TSLA via symCtx path
+[BOOT][TradingLoop] first analysis cycle for MSFT via symCtx path
+[TRADE-RECEIPT] $1990.99 / $10000.00 = 19.9% of account | Conf: 83% | Confluence: 1x | Strategy: RSI
+[TRADE-RECEIPT] $1592.80 / $8007.26 = 19.9% of account | Conf: 83% | Confluence: 1x | Strategy: RSI
+[WARNING] [PerformanceAnalyzer] Low quality trade detected (56.0/100)
+[WARNING] [PerformanceAnalyzer] Low quality trade detected (56.0/100)
+[WARNING] [PerformanceAnalyzer] Low quality trade detected (50.0/100)
+[WARNING] [PerformanceAnalyzer] Low quality trade detected (50.0/100)
+
+BACKTEST PROCESSING COMPLETE: 114/114 candles, 0 candle errors, 0 state mutation failures, 0 window-close failures
+   💰 Final Balance: $10003.71
+   📈 Total P&L: $3.71 (0.04%)
+
+   🧠 PATTERN LEARNING SUMMARY:
+
+Report saved: /tmp/matrix-stop-receipt/results/runs/1796162663036-17-matrix-1796162660667-segv-56d3cd09-f52a-4f55-a78d-a1343d6d88ea/report-native-streams.json
+   Final Balance:     $10,003.712
+
+BACKTEST COMPLETE - exiting...

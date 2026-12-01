@@ -1,0 +1,7 @@
+94d0c8a43b9ebc608b0e6455b18811974408c052:tools/strategy-lab.js:399:function buildStrategyLab(inputPaths, options = {}) {
+94d0c8a43b9ebc608b0e6455b18811974408c052:tools/strategy-lab.js:526:function writeStrategyLab(report, outDir) {
+94d0c8a43b9ebc608b0e6455b18811974408c052:tools/strategy-lab.js:555:      console.log('Usage: node tools/strategy-lab.js --input <matrix-report> --fee-profile=<canonical-profile> --out-dir=<directory>');
+94d0c8a43b9ebc608b0e6455b18811974408c052:tools/strategy-lab.js:575:  const report = buildStrategyLab(args.inputs, {
+94d0c8a43b9ebc608b0e6455b18811974408c052:tools/strategy-lab.js:579:  const written = writeStrategyLab(report, args.outDir);
+94d0c8a43b9ebc608b0e6455b18811974408c052:tools/strategy-lab.js:593:  buildStrategyLab,
+94d0c8a43b9ebc608b0e6455b18811974408c052:tools/strategy-lab.js:595:  writeStrategyLab,

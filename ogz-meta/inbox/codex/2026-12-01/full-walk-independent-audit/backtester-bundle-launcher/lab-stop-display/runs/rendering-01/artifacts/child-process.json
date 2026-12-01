@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "node",
+    "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/lab-stop-display/fixtures/display-controls.cjs",
+    "/tmp/lab-stop-display"
+  ],
+  "exitCode": 0,
+  "stdoutSha256": "02a8332b94f5b04b23fc075b2893713c2b183cb526f304770d2240f55f1ccc58",
+  "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "timeout": null
+}

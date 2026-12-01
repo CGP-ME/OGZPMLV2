@@ -1,0 +1,18 @@
+{
+  "scope": "Actual private normalizer and exported renderer, before/after, with saved genuine reports and explicitly derived missing-metadata controls. Rendering-only containers are not admitted dossiers.",
+  "checks": 17,
+  "beforeSha256": "57f7dac582243a0225b3310c345c5c71eb52dab77a01fcd14e2a1942973c7582",
+  "afterSha256": "752ee957474375f4060e43348abab18f6352a755c79400da1ed0851f920e330d",
+  "sourceInputHashes": {
+    "newMatrix": "3fc73079619eb7a5b208c7d6c9b24fb032e42df7ab2fb0f614ffa85879657d89",
+    "legacyMatrix": "643ab8659fda49b43ffd377dbe8dbfb52beabd7389183aef9d21019624f1e69e"
+  },
+  "scalar": 10,
+  "signedInput": -10,
+  "baseline": 0.8,
+  "generatedName": "RSI_lockedsl0.8_def_c10",
+  "tradingWorkersExecuted": 0,
+  "fabricatedIntegrityPasses": 0,
+  "admission": "unchanged refusal",
+  "positiveNonzeroLabAdmission": "not claimed"
+}

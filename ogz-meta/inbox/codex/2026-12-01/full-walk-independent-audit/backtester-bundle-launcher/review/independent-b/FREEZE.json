@@ -1,0 +1,128 @@
+{
+  "frozenAt": "2026-12-01T21:43:15.101489+00:00",
+  "phase": "independent_source_before_author_evidence",
+  "candidate": "d512d2ba76f065d5a717b299c32da056d75ce051",
+  "base": "cbd102c8cf1d114942a49f08e66f9479961269f8",
+  "sourceConclusion": "One reachable campaign parity-projection compatibility regression; source-only review with named limits.",
+  "sourceSnapshotsVerified": 15,
+  "artifacts": [
+    {
+      "path": "MANIFEST.md",
+      "sha256": "b04d2fb760337af67d284fe28436dec87517ced8ee556d2b1ae92770d4bfc1d0",
+      "bytes": 1767,
+      "lines": 14
+    },
+    {
+      "path": "SOURCE-CONCLUSION.md",
+      "sha256": "345b18cacaf3ec8a25f28b1a61068bba95bc5645cdcb9f3b9b5a069630ad57cc",
+      "bytes": 13630,
+      "lines": 56
+    },
+    {
+      "path": "SOURCE-READ-MANIFEST.json",
+      "sha256": "a2174f51d7fe73d7029d95faeeea980be4cb4c332d7794f4b89788a05813c1c0",
+      "bytes": 32564,
+      "lines": 1459
+    },
+    {
+      "path": "candidate.diff",
+      "sha256": "dec62418b390e9d99dafdb62d3ae8f95ccd36096a0074eaaa00a3c1a600f4488",
+      "bytes": 49510,
+      "lines": 828
+    },
+    {
+      "path": "source/base/tools/campaign-integrity.js",
+      "sha256": "43480f6a456ec9bcd4d2f0ebeef7fc6f22fd9c403743518ba8e3a48fe76f9bbf",
+      "bytes": 21411,
+      "lines": 541
+    },
+    {
+      "path": "source/base/tools/matrix-sweep.js",
+      "sha256": "66fd5987c21e7c3dda5f3fd20b5888b193f3b1be30e5f7e871a0d77db27e043b",
+      "bytes": 48326,
+      "lines": 1155
+    },
+    {
+      "path": "source/base/tools/strategy-lab.js",
+      "sha256": "d3a9d6dd1de8003d92bc1e775634062386fa87b97847bfff645ba4cf6b146e31",
+      "bytes": 19953,
+      "lines": 564
+    },
+    {
+      "path": "source/candidate/core/BacktestRunner.js",
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "bytes": 45234,
+      "lines": 830
+    },
+    {
+      "path": "source/candidate/core/DataFileInstrument.js",
+      "sha256": "f0695f028b6a16ede82c2f91781da668141900a62688c35f7e00c7a49defe4b9",
+      "bytes": 4709,
+      "lines": 129
+    },
+    {
+      "path": "source/candidate/core/OutputPaths.js",
+      "sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "bytes": 2815,
+      "lines": 95
+    },
+    {
+      "path": "source/candidate/foundation/ConfigLoader.js",
+      "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+      "bytes": 270380,
+      "lines": 4706
+    },
+    {
+      "path": "source/candidate/run-empire-v2.js",
+      "sha256": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+      "bytes": 190903,
+      "lines": 4049
+    },
+    {
+      "path": "source/candidate/tools/backtest-worker-env.js",
+      "sha256": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+      "bytes": 10136,
+      "lines": 240
+    },
+    {
+      "path": "source/candidate/tools/campaign-integrity.js",
+      "sha256": "c139a0e6cfc16078ce6e492cdc69dd5d5e4f9f207199ae77f0c706b1a38f7029",
+      "bytes": 34345,
+      "lines": 715
+    },
+    {
+      "path": "source/candidate/tools/data-parity-check.js",
+      "sha256": "3175a4de03c084fa435af94f94a3013714bb6029a62b6e301bf021913117c069",
+      "bytes": 20191,
+      "lines": 568
+    },
+    {
+      "path": "source/candidate/tools/instrument-env.js",
+      "sha256": "d5875a4050f36d91c551d24698ce5ef2ef03229cdfb83053e9f8ecc6956c7375",
+      "bytes": 325,
+      "lines": 15
+    },
+    {
+      "path": "source/candidate/tools/matrix-sweep.js",
+      "sha256": "a20614982e10254e5e0ed4c6ecb6e30a8252c7bbdbe4e6258a44c83af1a12d5c",
+      "bytes": 58990,
+      "lines": 1318
+    },
+    {
+      "path": "source/candidate/tools/strategy-lab.js",
+      "sha256": "57f7dac582243a0225b3310c345c5c71eb52dab77a01fcd14e2a1942973c7582",
+      "bytes": 21416,
+      "lines": 589
+    },
+    {
+      "path": "source/candidate/tools/weekend-campaign-gauntlet.js",
+      "sha256": "dfe1968f3e838b86477df090c64b1394f5754ee6d7502401d88c6f95d3e14494",
+      "bytes": 42450,
+      "lines": 1207
+    }
+  ],
+  "immutable": true,
+  "authorEvidenceRead": false,
+  "diagnosticsRun": false,
+  "productionOrGitMutations": false
+}

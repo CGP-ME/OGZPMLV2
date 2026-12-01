@@ -1,0 +1,23 @@
+{
+  "command": "/usr/bin/node",
+  "originalArgs": [
+    "/opt/ogzprime/OGZPMLV2/run-empire-v2.js"
+  ],
+  "effectiveArgs": [
+    "--require",
+    "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/fixtures/observe.cjs",
+    "/opt/ogzprime/OGZPMLV2/run-empire-v2.js"
+  ],
+  "cwd": "/opt/ogzprime/OGZPMLV2",
+  "environmentKeys": [
+    "BACKTEST_RUN_DESCRIPTOR_PATH",
+    "HOME",
+    "PATH"
+  ],
+  "descriptorPath": "/tmp/matrix-stop-receipt/results/worker-state/matrix-1796162660667-segv/account.json.run.json",
+  "descriptorSha256": "4cf1c8c225288d9da8a1923eb9ef671e8b354774a35455ecdc590e346004d536",
+  "observerPath": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/fixtures/observe.cjs",
+  "observerSha256": "b58f339ce9e595e2acd63cdd77f07cb8e1ec28ea84ce4c6c0f4e2438adaa8605",
+  "preloadSha256": "64c65db58c9870c1fe0aa8f641ea236c6b2007e5db7cc56699e3565ac22dce79",
+  "purpose": "actual child observation only; same environment, real spawn, unchanged production call arguments/returns"
+}

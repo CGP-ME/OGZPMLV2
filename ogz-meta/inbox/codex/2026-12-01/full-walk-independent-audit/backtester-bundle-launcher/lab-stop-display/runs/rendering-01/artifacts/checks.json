@@ -1,0 +1,19 @@
+[
+  "before-new-report:input_not_mutated",
+  "after-new-report:input_not_mutated",
+  "before_drops_meanings_and_omits_resolved_stop_display",
+  "after_preserves_all_three_producer_meanings",
+  "normalization_changes_only_meaning_metadata",
+  "resolved_magnitude_distinct_from_canonical_baseline_and_trial_name",
+  "before-legacy-report:input_not_mutated",
+  "after-legacy-report:input_not_mutated",
+  "genuine_legacy_value_preserved_without_resolved_inference",
+  "derived-no-receipt:input_not_mutated",
+  "meaning_without_receipt_does_not_infer_stop",
+  "derived-no-meanings:input_not_mutated",
+  "receipt_without_meaning_does_not_infer_stop_or_trial_type",
+  "before:actual_admission_still_refuses_unstamped_report",
+  "after:actual_admission_still_refuses_unstamped_report",
+  "admission_refusal_unchanged",
+  "production_lab_source_unchanged_by_fixture"
+]

@@ -1,0 +1,28 @@
+{
+  "capturedAtUtc": "2026-12-01T22:06:09.883371+00:00",
+  "base": "b945efe24bd871c379488f3dcc0df92a95c0c8e9",
+  "candidateTree": "b538d29c316fd5ba30b70225a51197c408449358",
+  "scope": "Four source files only; unrelated working changes excluded. Review pending; no commit or activation.",
+  "sources": [
+    {
+      "path": "tools/matrix-sweep.js",
+      "sha256": "df9016ea62a5faf74907867007bdba9022f0ee013efb2c6f1c7a611e9f7e0579",
+      "blob": "b85a183aaa1529e8b8b71bcf2547b0078f1b1ef5"
+    },
+    {
+      "path": "tools/campaign-integrity.js",
+      "sha256": "c139a0e6cfc16078ce6e492cdc69dd5d5e4f9f207199ae77f0c706b1a38f7029",
+      "blob": "3206f014b194efb71a2775387db27e7071e1d539"
+    },
+    {
+      "path": "tools/strategy-lab.js",
+      "sha256": "57f7dac582243a0225b3310c345c5c71eb52dab77a01fcd14e2a1942973c7582",
+      "blob": "a37d865dab9b6083e7d5e277ba1ccac3204df72b"
+    },
+    {
+      "path": "tools/weekend-campaign-gauntlet.js",
+      "sha256": "1db8c9b0a318fa3601a46400fdb51a2375b650d6336483e93299a453d7c0bf00",
+      "blob": "3742c9edb79b55b52984e725a7f943af1645d267"
+    }
+  ]
+}

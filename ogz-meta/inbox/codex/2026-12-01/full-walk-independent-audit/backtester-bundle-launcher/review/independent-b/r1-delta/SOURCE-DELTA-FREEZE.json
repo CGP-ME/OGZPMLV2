@@ -1,0 +1,38 @@
+{
+  "createdAt": "2026-12-01T22:04:36.716337+00:00",
+  "phase": "R1 focused source delta; frozen before campaign-projection author evidence",
+  "baseTree": "d512d2ba76f065d5a717b299c32da056d75ce051",
+  "candidateProducerSha256": "1db8c9b0a318fa3601a46400fdb51a2375b650d6336483e93299a453d7c0bf00",
+  "artifacts": [
+    {
+      "path": "SOURCE-DELTA-CONCLUSION.md",
+      "sha256": "f0f7671b5bdf4d57233ab5cd98c8cbfc0a296ebe61ac32183b4f283f45e5c980",
+      "bytes": 5741,
+      "lines": 22
+    },
+    {
+      "path": "SOURCE-READ-MANIFEST.json",
+      "sha256": "93e0ca823c275a37fcaac2209f023393c6689c605cc988887e0ffdd0f91a6bef",
+      "bytes": 8783,
+      "lines": 273
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "aa7312440deff7836a243baa84e18a68abc6ec86e663c4ee497a6ebe71232f36",
+      "bytes": 1089,
+      "lines": 5
+    },
+    {
+      "path": "candidate.diff",
+      "sha256": "3941c83e2a85ad94470c2df6081a7c88f84f2196dc5a9edd692efbe489f20988",
+      "bytes": 369,
+      "lines": 11
+    },
+    {
+      "path": "source/tools/weekend-campaign-gauntlet.js",
+      "sha256": "1db8c9b0a318fa3601a46400fdb51a2375b650d6336483e93299a453d7c0bf00",
+      "bytes": 42516,
+      "lines": 1209
+    }
+  ]
+}

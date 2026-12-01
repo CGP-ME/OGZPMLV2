@@ -1,0 +1,11 @@
+{
+  "atUtc": "2026-12-01T21:41:15.547806+00:00",
+  "archive": "EVIDENCE.tar.gz",
+  "sha256": "806821e9b27667041bfd0b9546e6246d8596b060b80094171e418f79d5c25068",
+  "archiveBytes": 17604562,
+  "memberCount": 500,
+  "rawBytes": 106025400,
+  "allMembersByteVerified": true,
+  "sourceFreezeSha256": "ecbb7420399d64c51c670cc152404fcc5019daed760df5686664eba134d877cb",
+  "contents": "All 496 frozen author artifacts, original freeze, both numbered source pins and parent custody correction. No raw source or evidence deleted. Synthetic isolated records only; no real state, journals, credentials or learned banks."
+}

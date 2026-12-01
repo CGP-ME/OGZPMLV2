@@ -1,0 +1,26 @@
+{
+  "createdAt": "2026-12-01T22:07:57.361432+00:00",
+  "scope": "R1 producer projection source/evidence assessment only",
+  "sourceFirstFreezeSha256": "74e9b4fb534fbb616a99413d48b6422fdcd82c6acbb3609500ff0428ffa445c0",
+  "authorFreezeSha256": "05046db7612b0abfe317b82b33810971ce97408ec7e8b5653144534e4a7040ba",
+  "artifacts": [
+    {
+      "path": "EVIDENCE-ASSESSMENT.md",
+      "sha256": "8fbeb0a279187519358b06c124ab546ec7c40e07f7149b0c6bcfc0f226c31e80",
+      "bytes": 6345,
+      "lines": 27
+    },
+    {
+      "path": "EVIDENCE-READ-MANIFEST.json",
+      "sha256": "70c49b6a69adeaacd6b3e3cfbd69c5b3cafbfe536cc42809903546b2b7119ede",
+      "bytes": 8060,
+      "lines": 184
+    },
+    {
+      "path": "EVIDENCE-VALIDATION.json",
+      "sha256": "990c20880dc80c53cf9512d8ab1f68915ebf6d558b97d6c559764954701e8aef",
+      "bytes": 72509,
+      "lines": 1651
+    }
+  ]
+}

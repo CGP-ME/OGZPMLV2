@@ -1,0 +1,21 @@
+Static identity-recording attempt: exit 1 at assertion comparing candidate.diff bytes with git diff bytes. No production code or target module was run. Exact source copies had already matched the released source hashes; the attempt stopped before completing the verification manifest.
+
+Failure output transcribed from the tool receipt (the original tool receipt remains in the conversation; this is not a raw process capture):
+Traceback (most recent call last):
+  File "<stdin>", line 26, in <module>
+AssertionError
+Error in sys.excepthook:
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 238, in partial_apport_excepthook
+    return apport_excepthook(binary, exc_type, exc_obj, exc_tb)
+  File "/usr/lib/python3/dist-packages/apport_python_hook.py", line 122, in apport_excepthook
+    report["ExecutableTimestamp"] = str(int(os.stat(binary).st_mtime))
+                                            ~~~~~~~^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/opt/ogzprime/OGZPMLV2/-'
+
+Original exception was:
+Traceback (most recent call last):
+  File "<stdin>", line 26, in <module>
+AssertionError
+
+Resolution: candidate.diff was a Python unified diff, with tree/path labels and no Git index header or hunk function context. Both source identities and every added/removed/context line match. Kept candidate.diff unmodified and saved the actual Git diff as candidate.git.diff. SOURCE-IDENTITY-VERIFICATION.json records both hashes and the comparison.

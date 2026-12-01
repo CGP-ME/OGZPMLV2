@@ -1,0 +1,238 @@
+{
+  "completedAtUtc": "2026-12-01T22:35:05.522724+00:00",
+  "phase": "Lab evidence and bounded final four-source verdict after frozen source phase",
+  "sourceFreezeSha256": "db0f3b034d69330ec5b5c9cdcb88cf9a7e0951821a784bc7efe22bea1faac3ba",
+  "authorFreezeSha256": "b2349bb7bdcd2d32551732f791d30f2ee9446f908d0ede13666e58c73bbe3f98",
+  "finalTree": "94d0c8a43b9ebc608b0e6455b18811974408c052",
+  "base": "b945efe24bd871c379488f3dcc0df92a95c0c8e9",
+  "fullTextReads": [
+    {
+      "path": "RESULTS.md",
+      "sha256": "a3dc28040c369057908929452748b85528ed52128748cb9df2820ac27491b558",
+      "bytes": 3569,
+      "lines": 21,
+      "method": "Complete text read"
+    },
+    {
+      "path": "FREEZE.json",
+      "sha256": "b2349bb7bdcd2d32551732f791d30f2ee9446f908d0ede13666e58c73bbe3f98",
+      "bytes": 10364,
+      "lines": 289,
+      "method": "Complete text read"
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "sha256": "bfd7b81bf5f90e31aef17f9037eec3020c73edd874fd8563c23996e7ec9ba3e3",
+      "bytes": 5796,
+      "lines": 135,
+      "method": "Complete text read"
+    },
+    {
+      "path": "EVIDENCE-INDEX.json",
+      "sha256": "1ae0a147f6c6f639a79551f20a9de156cd4906d870b58f78d9229be85a3fdd22",
+      "bytes": 3180,
+      "lines": 77,
+      "method": "Complete text read"
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "d4bfc83762fa7f8e9a882be8f7d360d56e0416a245b08633657713ab0278f6b2",
+      "bytes": 760,
+      "lines": 5,
+      "method": "Complete text read"
+    },
+    {
+      "path": "ATTEMPTS.json",
+      "sha256": "30dd88fcb5d37ac576ece7170985d345c7dda1e291cd80a1160131f7e0797bb2",
+      "bytes": 4052,
+      "lines": 59,
+      "method": "Complete text read"
+    },
+    {
+      "path": "run-attempt.py",
+      "sha256": "73009199a023ab0ba4242bf7190094b4819009eac3757de4ada56f599bba095f",
+      "bytes": 3407,
+      "lines": 65,
+      "method": "Complete text read"
+    },
+    {
+      "path": "runs/rendering-01/receipt.json",
+      "sha256": "278f5069d79e5ff94b39baaa61f5e4d14cd768d91b25d8a7841a0fccbf9c0932",
+      "bytes": 4805,
+      "lines": 67,
+      "method": "Complete text read"
+    },
+    {
+      "path": "runs/rendering-01/inputs/display-controls.cjs",
+      "sha256": "8e0b29fc8e39906f45a7a279a09ba30dffd547fcc2041a8ae1425766455702a4",
+      "bytes": 8794,
+      "lines": 141,
+      "method": "Complete text read"
+    },
+    {
+      "path": "runs/rendering-01/inputs/verify-display.py",
+      "sha256": "7819e4288eadc1507321e91e1bc4d93b680ff061619204340e96179ebf2c6465",
+      "bytes": 2616,
+      "lines": 53,
+      "method": "Complete text read"
+    },
+    {
+      "path": "runs/rendering-01/inputs/identities.json",
+      "sha256": "47468727b9a1b5f901681ae8086189a41ad12e2e8781e4f7c30636fdde49a526",
+      "bytes": 2609,
+      "lines": 48,
+      "method": "Complete text read"
+    },
+    {
+      "path": "runs/rendering-01/artifacts/scope.json",
+      "sha256": "95bf0eb9cd04d5fd78d79413351145f749d20217c7a697eb8b3255114d194568",
+      "bytes": 4253,
+      "lines": 113,
+      "method": "Complete text read"
+    },
+    {
+      "path": "runs/rendering-01/artifacts/function-exposure.json",
+      "sha256": "7e9209dece52bc7e5b54b0cc27d0d5506ff0061291f90d060d5af62559ab7579",
+      "bytes": 541,
+      "lines": 7,
+      "method": "Complete text read"
+    },
+    {
+      "path": "runs/rendering-01/artifacts/checks.json",
+      "sha256": "03811be3fa69921b36130175995ac0083fd4f16ebde4b74e0a6789b924873bac",
+      "bytes": 860,
+      "lines": 19,
+      "method": "Complete text read"
+    },
+    {
+      "path": "runs/rendering-01/artifacts/child-process.json",
+      "sha256": "427bf163690f041b7ee9cd97540e45aec75dcb4fdca9f12f2c4cbe64943fe3a3",
+      "bytes": 432,
+      "lines": 11,
+      "method": "Complete text read"
+    },
+    {
+      "path": "runs/rendering-01/artifacts/actual-admission-refusals.json",
+      "sha256": "4f7e83a8d0586b0af65138c6c244b2a7b6bcde22c0085a705bc69627b9d53a83",
+      "bytes": 530,
+      "lines": 10,
+      "method": "Complete text read"
+    },
+    {
+      "path": "runs/rendering-01/artifacts/rendering-summary.json",
+      "sha256": "d5dc76ff834059c1f4bede8716980bd6893f97b5f1d9e98cdacaf86a9fd8c31b",
+      "bytes": 851,
+      "lines": 18,
+      "method": "Complete text read"
+    },
+    {
+      "path": "runs/rendering-01/artifacts/after-legacy-report.rendering-only.md",
+      "sha256": "44f5e6d35361d949e3402089b7cb4bfbdc7528215999b5192bf3509258a50bd8",
+      "bytes": 1941,
+      "lines": 31,
+      "method": "Complete text read"
+    },
+    {
+      "path": "runs/rendering-01/artifacts/after-new-report.rendering-only.md",
+      "sha256": "3fb1069628bbe312ec66f3ce3cbe04f19f49f50919267281ca68c137c93a0583",
+      "bytes": 1965,
+      "lines": 31,
+      "method": "Complete text read"
+    },
+    {
+      "path": "runs/rendering-01/artifacts/before-legacy-report.rendering-only.md",
+      "sha256": "5f0900d57a4621fb463ca7228f7946760b770881009145c26f536d0295a6790c",
+      "bytes": 1819,
+      "lines": 29,
+      "method": "Complete text read"
+    },
+    {
+      "path": "runs/rendering-01/artifacts/before-new-report.rendering-only.md",
+      "sha256": "a3f49d997b86f288ec78e2ca410772b86766d27ac93d8ebe7a52f66a55984279",
+      "bytes": 1823,
+      "lines": 29,
+      "method": "Complete text read"
+    },
+    {
+      "path": "runs/rendering-01/artifacts/derived-no-meanings.rendering-only.md",
+      "sha256": "05f72f213e6be831f192f9769c2000e9150753f1890eb4b00cae9c7a86e57e7a",
+      "bytes": 1945,
+      "lines": 31,
+      "method": "Complete text read"
+    },
+    {
+      "path": "runs/rendering-01/artifacts/derived-no-receipt.rendering-only.md",
+      "sha256": "a5af6b4212aef451094ea16b63b57e2d76836366958206c14e5af51dc4a1440c",
+      "bytes": 1973,
+      "lines": 31,
+      "method": "Complete text read"
+    }
+  ],
+  "structuredEvidenceReads": {
+    "normalizedOutputs": "All six JSON objects parsed; full before/after equality excluding exactly three meaning keys and complete derived-control equality checked; material fields printed and recorded in EVIDENCE-OUTCOMES.json.",
+    "renderingContainers": "All six JSON objects parsed; best/median/worst compared completely to the saved normalized output; fixture verdict/sample/evidence scaffold inspected. This is not positive admission.",
+    "savedInputs": "Full-byte origin comparisons of all three genuine reports, all inputs parsed for result/meaning/receipt/stamp fields. Native source already assessed under immutable R2 evidence; not treated as newly executed.",
+    "restoration": "All fifteen base64 source files decoded and self-hashes/base/final-tree byte identities verified; dependency semantics were not reread or re-audited.",
+    "sourceCopies": "Before/current copies match independent frozen source and exact candidate; no need to reread identical full source after the source freeze.",
+    "rawLogs": "Full launcher stdout parsed: all 26 raw exports match saved artifacts; every non-ARTIFACT line and full launcher/child stderr/stdout read.",
+    "originalArtifacts": "All 56 author artifact hashes/sizes verified; hash verification is not a claim of full semantic reading of every duplicated or encoded file."
+  },
+  "previousFullConclusionsReread": [
+    "../SOURCE-CONCLUSION.md",
+    "../EVIDENCE-ASSESSMENT.md",
+    "../r1-delta/EVIDENCE-ASSESSMENT.md",
+    "../r2-delta/EVIDENCE-ASSESSMENT.md"
+  ],
+  "priorFreezeContinuity": [
+    {
+      "path": "FREEZE.json",
+      "sha256": "d3761176172d0c4be7eb48f9da6aad197ad4cd738274ba4eae45d402ff2b00ec",
+      "artifactsReverified": 19,
+      "allMatched": true
+    },
+    {
+      "path": "EVIDENCE-FREEZE.json",
+      "sha256": "b25de720a9f2023fd478f404dcbcc72e4827c7b22919ef2015d4e94068ff0572",
+      "artifactsReverified": 8,
+      "allMatched": true
+    },
+    {
+      "path": "r1-delta/SOURCE-DELTA-FREEZE.json",
+      "sha256": "74e9b4fb534fbb616a99413d48b6422fdcd82c6acbb3609500ff0428ffa445c0",
+      "artifactsReverified": 5,
+      "allMatched": true
+    },
+    {
+      "path": "r1-delta/EVIDENCE-FREEZE.json",
+      "sha256": "229b764d29367051ffffbf4f46ffa8270e7339ba215eaa4559471313edeef441",
+      "artifactsReverified": 3,
+      "allMatched": true
+    },
+    {
+      "path": "r2-delta/SOURCE-DELTA-FREEZE.json",
+      "sha256": "7ce7240381e72cb20f4bd60bdcee0d5df0b94684110e81e40ccb53decc084e5c",
+      "artifactsReverified": 14,
+      "allMatched": true
+    },
+    {
+      "path": "r2-delta/EVIDENCE-FREEZE.json",
+      "sha256": "736b06cb33854044e44df9ff0f6f9117fabd267b268b3c865458f571b6a01d9a",
+      "artifactsReverified": 6,
+      "allMatched": true
+    },
+    {
+      "path": "lab-delta/SOURCE-DELTA-FREEZE.json",
+      "sha256": "db0f3b034d69330ec5b5c9cdcb88cf9a7e0951821a784bc7efe22bea1faac3ba",
+      "artifactsReverified": 14,
+      "allMatched": true
+    }
+  ],
+  "operatingContinuity": "Reuses the unchanged, parent-verified complete reads recorded in the immutable Lab source manifest; no changed operating instruction encountered.",
+  "exposure": "Lab author packet first opened only after parent accepted the immutable source freeze and released its evidence. Returning original/R1/R2 review exposure remains disclosed.",
+  "excluded": "Additive parent archive and ARCHIVE-MANIFEST were named by file enumeration only, not opened or relied on. No peer review, broader repair, state, credentials or real data inspected.",
+  "truncatedOutputs": "None in this evidence phase.",
+  "newTargetImportsOrExecutions": 0,
+  "newHelpersOrProbes": 0,
+  "productionOrGitMutations": false,
+  "writesConfinedTo": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/review/independent-b/lab-delta"
+}

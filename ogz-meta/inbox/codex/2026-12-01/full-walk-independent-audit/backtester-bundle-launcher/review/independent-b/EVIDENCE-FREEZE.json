@@ -1,0 +1,72 @@
+{
+  "frozenAt": "2026-12-01T21:59:07.231246+00:00",
+  "phase": "released_author_evidence_assessment",
+  "candidate": "d512d2ba76f065d5a717b299c32da056d75ce051",
+  "base": "cbd102c8cf1d114942a49f08e66f9479961269f8",
+  "immutableSourceFreezeSha256": "d3761176172d0c4be7eb48f9da6aad197ad4cd738274ba4eae45d402ff2b00ec",
+  "immutableSourceArtifactsReverified": 19,
+  "implementationFreezeSha256": "ecbb7420399d64c51c670cc152404fcc5019daed760df5686664eba134d877cb",
+  "implementationArtifactsVerified": 496,
+  "nonzeroFreezeSha256": "20b49615f0c552ba9d86c3c0512f207dd98b9bb5ce3e1ad695dd4ae483eac2bd",
+  "nonzeroArtifactsVerified": 133,
+  "artifacts": [
+    {
+      "path": "EVIDENCE-ASSESSMENT.md",
+      "sha256": "429a27aa188b01fe9efd3d068537310580d37e8c50ba80cfdb2a533edc6a3896",
+      "bytes": 16156,
+      "lines": 72
+    },
+    {
+      "path": "EVIDENCE-MANIFEST.md",
+      "sha256": "27c7cca548d555459f73ebdb343c07aaddb0a268cfb0adad557c83cb37573639",
+      "bytes": 1564,
+      "lines": 7
+    },
+    {
+      "path": "EVIDENCE-READ-MANIFEST.json",
+      "sha256": "bfac69ab072074b0a3222a7c3f3a2e64468cdabd08a6e049d462a951d3a07989",
+      "bytes": 47163,
+      "lines": 1250
+    },
+    {
+      "path": "EVIDENCE-VALIDATION.json",
+      "sha256": "21d78a00dc32063d3b5525f388032ad5211b8c2c8d1095f7b0c354685cf65f4b",
+      "bytes": 130389,
+      "lines": 3571
+    },
+    {
+      "path": "EVIDENCE-OUTCOMES.json",
+      "sha256": "2311a6a8b4b104e84edbf8cdc235fbf8b48192755257cb885d44b5df460a114f",
+      "bytes": 31472,
+      "lines": 864
+    },
+    {
+      "path": "EVIDENCE-CONSUMERS.json",
+      "sha256": "4288f17242749c11667f8b4355987dbbc30c9fbd54b368d1fb083c127eec0d97",
+      "bytes": 8361,
+      "lines": 277
+    },
+    {
+      "path": "EVIDENCE-SOURCE-RECONCILIATION.diff",
+      "sha256": "fdefc863dd33f22fd4a1c3a58dcdbaa6e63b448f77acc4b6e4a360381d9b87d5",
+      "bytes": 8771,
+      "lines": 186
+    },
+    {
+      "path": "NONZERO-EVIDENCE-VALIDATION.json",
+      "sha256": "7f0c1e465442b4c36d7f4900852808a75039208d45b01e1ce49aa6aaf6910b3a",
+      "bytes": 41520,
+      "lines": 1089
+    }
+  ],
+  "openFindings": [
+    "R1: existing campaign projection omits required single-file parity symbol/timeframe.",
+    "R2: stop summary/scalars retain canonical 0.8 while declared/native effective stop is -10 in observed run."
+  ],
+  "exposure": "Original source conclusion froze before author evidence. R2 was disclosed by parent before the separate nonzero packet release, then independently confirmed from pinned source and actual evidence.",
+  "runtimeExecutionsByReviewer": false,
+  "targetModuleImportsByReviewer": false,
+  "productionOrGitMutations": false,
+  "reviewScope": "Existing saved source/evidence assessment only; no corrected source deltas or clean delivery verdict assessed.",
+  "immutable": true
+}

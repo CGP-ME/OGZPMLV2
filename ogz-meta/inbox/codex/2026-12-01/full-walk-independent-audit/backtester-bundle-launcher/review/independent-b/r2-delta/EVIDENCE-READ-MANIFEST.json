@@ -1,0 +1,426 @@
+{
+  "createdAt": "2026-12-01T22:20:15.060281+00:00",
+  "sourceFirstFreezeSha256": "7ce7240381e72cb20f4bd60bdcee0d5df0b94684110e81e40ccb53decc084e5c",
+  "authorFreezeSha256": "3d105fc0a2df3da1e611e357adf95017bcb3db24c1ca71b1897e4a07de79d296",
+  "operatingContinuity": "All ten current identities and line counts reverified unchanged before evidence; previously parent-verified complete reading basis reused.",
+  "operatingDocuments": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e",
+      "lines": 233,
+      "requiredReadRanges": [
+        [
+          1,
+          233
+        ]
+      ],
+      "unchanged": true
+    },
+    {
+      "path": "ogz-meta/AGENTS.md",
+      "sha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+      "lines": 529,
+      "requiredReadRanges": [
+        [
+          1,
+          529
+        ]
+      ],
+      "unchanged": true
+    },
+    {
+      "path": "ogz-meta/Alignment/README.md",
+      "sha256": "191391b82c7c5711cef7a2e443c64fc4e54b13258b4a7c736af2f82126cb7d15",
+      "lines": 175,
+      "requiredReadRanges": [
+        [
+          1,
+          175
+        ]
+      ],
+      "unchanged": true
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-DOCTRINE-FABLE-LANE.md",
+      "sha256": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209",
+      "lines": 81,
+      "requiredReadRanges": [
+        [
+          1,
+          81
+        ]
+      ],
+      "unchanged": true
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-RULINGS.md",
+      "sha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2",
+      "lines": 49,
+      "requiredReadRanges": [
+        [
+          1,
+          49
+        ]
+      ],
+      "unchanged": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/README.md",
+      "sha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a",
+      "lines": 287,
+      "requiredReadRanges": [
+        [
+          1,
+          287
+        ]
+      ],
+      "unchanged": true
+    },
+    {
+      "path": "mercury.ignore",
+      "sha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840",
+      "lines": 53,
+      "requiredReadRanges": [
+        [
+          1,
+          53
+        ]
+      ],
+      "unchanged": true
+    },
+    {
+      "path": "ogz-meta/ROUTING.md",
+      "sha256": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647",
+      "lines": 24,
+      "requiredReadRanges": [
+        [
+          1,
+          24
+        ]
+      ],
+      "unchanged": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/ALIGNMENT-DISPATCH.md",
+      "sha256": "f9e19b4fa2fea84547ae963f8303faa5de7466981557cc1c0f6725a3500a4c02",
+      "lines": 57,
+      "requiredReadRanges": [
+        [
+          1,
+          57
+        ]
+      ],
+      "unchanged": true
+    },
+    {
+      "path": "ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md",
+      "sha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+      "lines": 266,
+      "requiredReadRanges": [
+        [
+          1,
+          168
+        ],
+        [
+          234,
+          252
+        ]
+      ],
+      "unchanged": true
+    }
+  ],
+  "reads": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/RESULTS.md",
+      "sha256": "b975eee68add5aa74784c9ed220285dbab9525e17ffdb81f73bb3e6f520ae17f",
+      "bytes": 6984,
+      "read": "complete text",
+      "ranges": [
+        [
+          1,
+          31
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/EVIDENCE-INDEX.json",
+      "sha256": "391ddef3587c4488d8194040e61f430e374db92d4688cbfed8c2bcdaf4a49b05",
+      "bytes": 5411,
+      "read": "complete text",
+      "ranges": [
+        [
+          1,
+          117
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/SOURCE-MANIFEST.json",
+      "sha256": "b3caa26851dab98c2b429f43e969bd55a656e5c3236bf1a63eabce5b67994188",
+      "bytes": 6918,
+      "read": "complete text",
+      "ranges": [
+        [
+          1,
+          184
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/fixtures/matrix-stop-nonzero.py",
+      "sha256": "6ee0797df08fb56af71d88fcbf440db5ced2e90dbd1953b9873539108e383e33",
+      "bytes": 21366,
+      "read": "complete text",
+      "ranges": [
+        [
+          1,
+          359
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/fixtures/matrix-observer-preload.cjs",
+      "sha256": "64c65db58c9870c1fe0aa8f641ea236c6b2007e5db7cc56699e3565ac22dce79",
+      "bytes": 2109,
+      "read": "complete text",
+      "ranges": [
+        [
+          1,
+          32
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/fixtures/observe.cjs",
+      "sha256": "b58f339ce9e595e2acd63cdd77f07cb8e1ec28ea84ce4c6c0f4e2438adaa8605",
+      "bytes": 3033,
+      "read": "complete text",
+      "ranges": [
+        [
+          1,
+          50
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/fixtures/config-changes.json",
+      "sha256": "e2d3553106a9929487a683bb39487ceb34cc41ecd333efc993dc4ed4d853c6cc",
+      "bytes": 1974,
+      "read": "complete text",
+      "ranges": [
+        [
+          1,
+          99
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/fixtures/dataset.json",
+      "sha256": "b5ba7d82a44c9a572bab445ed3cd2f58d50e90f8e02d2d1ff5ac6f744551a03c",
+      "bytes": 2523,
+      "read": "complete text",
+      "ranges": [
+        [
+          1,
+          72
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/fixtures/matrix-stop-controls.py",
+      "sha256": "931d21d703da1340e63eeb26e223a3f59b419d1f8be0ac15a8c1ea5b028c45f9",
+      "bytes": 9125,
+      "read": "complete text",
+      "ranges": [
+        [
+          1,
+          187
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/fixtures/receipt-controls.cjs",
+      "sha256": "aa8529fe6fb5d572bd9764cae80bc0c72181a45dea85d8d8e0d35e1bc504c042",
+      "bytes": 6466,
+      "read": "complete text",
+      "ranges": [
+        [
+          1,
+          115
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/fixtures/receipt-admission.cjs",
+      "sha256": "a0515bb09e0a163d8bba372c6e35c42156bbd6e0dac1caaf507da7cfddd49dce",
+      "bytes": 1849,
+      "read": "complete text",
+      "ranges": [
+        [
+          1,
+          33
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/fixtures/admission-refusal.py",
+      "sha256": "de51a2e376573fd648478567f46f3ab17a02f0e4f39098b5e7f573b7744f7199",
+      "bytes": 6318,
+      "read": "complete text",
+      "ranges": [
+        [
+          1,
+          143
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/nonzero-01/artifacts/matrix.stdout.log",
+      "sha256": "bdd1fea1599c7870ac7e569d917bea2f56ed6b513a607509efe5fc55397a8fa0",
+      "bytes": 2280,
+      "read": "complete text",
+      "ranges": [
+        [
+          1,
+          50
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/nonzero-01/artifacts/matrix.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "read": "complete text",
+      "ranges": [
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/controls-02/artifacts/consumer-and-process-error.stderr.log",
+      "sha256": "4622f4b406c23616bde8491b69ff80f274ac19d907b759a1783cef080b98073e",
+      "bytes": 635,
+      "read": "complete text",
+      "ranges": [
+        [
+          1,
+          9
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/nonzero-01/artifacts/stop-input-receipt.json",
+      "sha256": "441b1baae05b691302254d577b6bc4ef90e0d4fb7337dea49b9679773dad021b",
+      "bytes": 1268,
+      "read": "complete text",
+      "ranges": [
+        [
+          1,
+          32
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/nonzero-01/artifacts/results/worker-state/matrix-1796162660667-segv/observed-child.stdout.log",
+      "sha256": "422fb2e3237580ded09908c8ef68d6bee19e337918de560922d314832ad2a683",
+      "bytes": 1700,
+      "read": "complete text",
+      "ranges": [
+        [
+          1,
+          30
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/nonzero-01/artifacts/results/worker-state/matrix-1796162660667-segv/observed-child.stderr.log",
+      "sha256": "c65e71915961844da135b50f90cda279931cd927cda539d40cc708582e656e4e",
+      "bytes": 2253,
+      "read": "complete text",
+      "ranges": [
+        [
+          1,
+          28
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/nonzero-01/receipt.json",
+      "sha256": "22922853f1e9fa23c646d3edcf24a4c02b62e7c2d7f275e5175125336bc4bebe",
+      "bytes": 6116,
+      "read": "All fields parsed; full argv, status, source/fixture and log identities checked; not every repeated hash printed."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/nonzero-01/stdout.log",
+      "sha256": "79faac52ec4eaaf99a2320bc6227db9959a17966cf8b33c37b9d9b653e78c79f",
+      "bytes": 1504797,
+      "read": "Every raw ARTIFACT row decoded and byte-compared; all non-artifact rows displayed."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/nonzero-01/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "read": "Complete text."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/controls-01/receipt.json",
+      "sha256": "70f354a867ca39e21f3afc76978e26f136ab97893ec7583b716bfeb3f50cee48",
+      "bytes": 7198,
+      "read": "All fields parsed; full argv, status, source/fixture and log identities checked; not every repeated hash printed."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/controls-01/stdout.log",
+      "sha256": "a13cbd1410d10deea14e64e2efd3314c9ff5a431d32a54f85383dfcde335283c",
+      "bytes": 1816943,
+      "read": "Every raw ARTIFACT row decoded and byte-compared; all non-artifact rows displayed."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/controls-01/stderr.log",
+      "sha256": "79956854d24943315a47a909e2a13c7f3dec232845818a54d7d94b85026c6d62",
+      "bytes": 671,
+      "read": "Complete text."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/controls-02/receipt.json",
+      "sha256": "532ea39dffcb36949b365f5866fe9ed5528f68fa389b66a7e85d51b707c2330f",
+      "bytes": 7561,
+      "read": "All fields parsed; full argv, status, source/fixture and log identities checked; not every repeated hash printed."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/controls-02/stdout.log",
+      "sha256": "07c6bb302abc9b48bd46eac0d280e4f415b12b76da44a32471318527f69b858c",
+      "bytes": 1443681,
+      "read": "Every raw ARTIFACT row decoded and byte-compared; all non-artifact rows displayed."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/controls-02/stderr.log",
+      "sha256": "2171cb6a0fe529158a02a7d7c61a6fc76c9d0916912c24667b343cc8b7f1ec2e",
+      "bytes": 966,
+      "read": "Complete text."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/admission-refusal-01/receipt.json",
+      "sha256": "0804651cd3c15196a4942d4ca4f01f61c061ea91437769ef8e0c8fa288bf5e43",
+      "bytes": 8660,
+      "read": "All fields parsed; full argv, status, source/fixture and log identities checked; not every repeated hash printed."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/admission-refusal-01/stdout.log",
+      "sha256": "6b3595ec07186f642b05744119e63581417d69bd1015bf5a4f1b1757d04774b5",
+      "bytes": 367859,
+      "read": "Every raw ARTIFACT row decoded and byte-compared; all non-artifact rows displayed."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/admission-refusal-01/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "read": "Complete text."
+    }
+  ],
+  "structuredReads": "All 252 artifact hashes; every 141 raw export; 15 restoration members; 7 saved controls and 3 saved nonzero members matched original artifact bytes; exact fixture revisions compared. Matrix/native/CSV/configuration/dataset/stop/input-admission/exit rows and synthetic final state evaluated as recorded in EVIDENCE-OUTCOMES.json. A focused 16-field financial/exit comparison with prior nonzero native report is separately saved. Large source/input packs and full observations are not represented as complete semantic re-audits.",
+  "readRecovery": "No truncated reads in this R2 evidence phase. Previous R1 output recovery remains recorded in its own immutable manifest.",
+  "excluded": "Unreleased new Lab delta/receipts; historical broader backlog; live state/credentials/provider data.",
+  "operations": "Static byte/JSON/CSV arithmetic only; no target module import, new probe/worker, provider/runtime or git mutation."
+}

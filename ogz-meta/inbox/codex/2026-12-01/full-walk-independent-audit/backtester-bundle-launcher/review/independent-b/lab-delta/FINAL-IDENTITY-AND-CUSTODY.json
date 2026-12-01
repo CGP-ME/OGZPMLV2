@@ -1,0 +1,86 @@
+{
+  "verifiedAtUtc": "2026-12-01T22:35:05.518603+00:00",
+  "finalTree": "94d0c8a43b9ebc608b0e6455b18811974408c052",
+  "base": "b945efe24bd871c379488f3dcc0df92a95c0c8e9",
+  "exactChangedPaths": [
+    "tools/campaign-integrity.js",
+    "tools/matrix-sweep.js",
+    "tools/strategy-lab.js",
+    "tools/weekend-campaign-gauntlet.js"
+  ],
+  "finalSources": [
+    {
+      "path": "tools/campaign-integrity.js",
+      "sha256": "c139a0e6cfc16078ce6e492cdc69dd5d5e4f9f207199ae77f0c706b1a38f7029",
+      "bytes": 34345,
+      "lines": 715,
+      "blob": "3206f014b194efb71a2775387db27e7071e1d539"
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "sha256": "df9016ea62a5faf74907867007bdba9022f0ee013efb2c6f1c7a611e9f7e0579",
+      "bytes": 61015,
+      "lines": 1347,
+      "blob": "b85a183aaa1529e8b8b71bcf2547b0078f1b1ef5"
+    },
+    {
+      "path": "tools/strategy-lab.js",
+      "sha256": "752ee957474375f4060e43348abab18f6352a755c79400da1ed0851f920e330d",
+      "bytes": 22489,
+      "lines": 600,
+      "blob": "92875f12fe15e7de300411ff2f80cc5275704041"
+    },
+    {
+      "path": "tools/weekend-campaign-gauntlet.js",
+      "sha256": "1db8c9b0a318fa3601a46400fdb51a2375b650d6336483e93299a453d7c0bf00",
+      "bytes": 42516,
+      "lines": 1209,
+      "blob": "3742c9edb79b55b52984e725a7f943af1645d267"
+    }
+  ],
+  "priorFreezes": [
+    {
+      "path": "FREEZE.json",
+      "sha256": "d3761176172d0c4be7eb48f9da6aad197ad4cd738274ba4eae45d402ff2b00ec",
+      "artifactsReverified": 19,
+      "allMatched": true
+    },
+    {
+      "path": "EVIDENCE-FREEZE.json",
+      "sha256": "b25de720a9f2023fd478f404dcbcc72e4827c7b22919ef2015d4e94068ff0572",
+      "artifactsReverified": 8,
+      "allMatched": true
+    },
+    {
+      "path": "r1-delta/SOURCE-DELTA-FREEZE.json",
+      "sha256": "74e9b4fb534fbb616a99413d48b6422fdcd82c6acbb3609500ff0428ffa445c0",
+      "artifactsReverified": 5,
+      "allMatched": true
+    },
+    {
+      "path": "r1-delta/EVIDENCE-FREEZE.json",
+      "sha256": "229b764d29367051ffffbf4f46ffa8270e7339ba215eaa4559471313edeef441",
+      "artifactsReverified": 3,
+      "allMatched": true
+    },
+    {
+      "path": "r2-delta/SOURCE-DELTA-FREEZE.json",
+      "sha256": "7ce7240381e72cb20f4bd60bdcee0d5df0b94684110e81e40ccb53decc084e5c",
+      "artifactsReverified": 14,
+      "allMatched": true
+    },
+    {
+      "path": "r2-delta/EVIDENCE-FREEZE.json",
+      "sha256": "736b06cb33854044e44df9ff0f6f9117fabd267b268b3c865458f571b6a01d9a",
+      "artifactsReverified": 6,
+      "allMatched": true
+    },
+    {
+      "path": "lab-delta/SOURCE-DELTA-FREEZE.json",
+      "sha256": "db0f3b034d69330ec5b5c9cdcb88cf9a7e0951821a784bc7efe22bea1faac3ba",
+      "artifactsReverified": 14,
+      "allMatched": true
+    }
+  ],
+  "scope": "Read-only final source identity and prior frozen-artifact continuity; not a new execution"
+}

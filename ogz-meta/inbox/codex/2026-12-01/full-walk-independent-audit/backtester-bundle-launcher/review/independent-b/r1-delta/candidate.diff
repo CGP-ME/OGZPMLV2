@@ -1,0 +1,11 @@
+--- d512/tools/weekend-campaign-gauntlet.js
++++ R1/tools/weekend-campaign-gauntlet.js
+@@ -953,6 +953,8 @@
+         path: output,
+         dataFile: stamp.dataFile,
+         dataFileSha256: stamp.dataFileSha256,
++        symbol: stamp.symbol,
++        timeframe: stamp.timeframe,
+         stampedAt: stamp.stampedAt,
+         selectedInputs: {
+           referenceFile,

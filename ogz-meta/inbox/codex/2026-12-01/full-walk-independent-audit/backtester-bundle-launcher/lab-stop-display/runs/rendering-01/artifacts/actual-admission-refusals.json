@@ -1,0 +1,10 @@
+[
+  {
+    "stage": "before",
+    "message": "Strategy Lab refuses /opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/lab-stop-display/fixtures/actual-new-matrix.json: missing full-green integrityStamp"
+  },
+  {
+    "stage": "after",
+    "message": "Strategy Lab refuses /opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/lab-stop-display/fixtures/actual-new-matrix.json: missing full-green integrityStamp"
+  }
+]

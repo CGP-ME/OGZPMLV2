@@ -1,0 +1,9 @@
+{
+  "atUtc": "2026-12-01T21:40:15.688821+00:00",
+  "verifiedFrozenArtifacts": 496,
+  "freezeSha256": "ecbb7420399d64c51c670cc152404fcc5019daed760df5686664eba134d877cb",
+  "pinCustody": "Parent had updated REVIEW-PIN.json after the author freeze, preserving its original bytes in REVIEW-PIN-01.json. Parent validation identified that single mismatch. Original bytes have now been restored to REVIEW-PIN.json and the newer d512 tree pin is separately preserved as REVIEW-PIN-02.json. Source and behavior artifacts did not change.",
+  "currentCandidateTree": "d512d2ba76f065d5a717b299c32da056d75ce051",
+  "currentPinFile": "REVIEW-PIN-02.json",
+  "currentPinSha256": "deb9c193c8e3f18546a1d51ad7318ce9e7483439ffe55fcaa2d7c54ab2a62b80"
+}

@@ -1,0 +1,44 @@
+{
+  "createdAt": "2026-12-01T22:20:15.063073+00:00",
+  "phase": "R2 Matrix-only source/evidence conclusion, Lab delta not yet reviewed",
+  "sourceFirstFreezeSha256": "7ce7240381e72cb20f4bd60bdcee0d5df0b94684110e81e40ccb53decc084e5c",
+  "authorFreezeSha256": "3d105fc0a2df3da1e611e357adf95017bcb3db24c1ca71b1897e4a07de79d296",
+  "artifacts": [
+    {
+      "path": "EVIDENCE-ASSESSMENT.md",
+      "sha256": "c1096d07514d0c577b8eaaf9091c06d2df0c473251b53b7bd441c5c9bef734fe",
+      "bytes": 8371,
+      "lines": 29
+    },
+    {
+      "path": "EVIDENCE-READ-MANIFEST.json",
+      "sha256": "0b7120ffce9dda5024c7581b6642df9079e4da985db3f176edaf992a82b360d1",
+      "bytes": 15286,
+      "lines": 426
+    },
+    {
+      "path": "EVIDENCE-VALIDATION.json",
+      "sha256": "8927d59b1953c275c91d9095244a61d785e1321f1a2ac521e3c83703fd9bb13d",
+      "bytes": 163495,
+      "lines": 3706
+    },
+    {
+      "path": "EVIDENCE-OUTCOMES.json",
+      "sha256": "536d05c6c664d7073440c8def8692503878ed2cdb91216086e9634003fe312b7",
+      "bytes": 25425,
+      "lines": 735
+    },
+    {
+      "path": "NATIVE-REGRESSION-COMPARISON.json",
+      "sha256": "4246e7995ceba4190d9adf28da15139ffe10d838863d1c14220302196cec195a",
+      "bytes": 1420,
+      "lines": 31
+    },
+    {
+      "path": "FIXTURE-REVISION-DIFF.txt",
+      "sha256": "ff6023c1e44c5199e0d0f8b7b416d2a043aa0d5ea702a1d1bfca89106970c833",
+      "bytes": 3903,
+      "lines": 59
+    }
+  ]
+}

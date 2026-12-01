@@ -1,0 +1,81 @@
+{
+  "actualWorkerEvidence": {
+    "origin": "this attempt",
+    "workersExecutedThisAttempt": true
+  },
+  "observedExecution": true,
+  "sourceUnchanged": true,
+  "matrixReport": "/tmp/matrix-stop-receipt/results/matrix-native-streams-ec4e92dfacfa-RSI-conf-2026-12-01-1796162663263.json",
+  "nativeReport": "/tmp/matrix-stop-receipt/results/runs/1796162663036-17-matrix-1796162660667-segv-56d3cd09-f52a-4f55-a78d-a1343d6d88ea/report-native-streams.json",
+  "csv": "/tmp/matrix-stop-receipt/results/runs/1796162663036-17-matrix-1796162660667-segv-56d3cd09-f52a-4f55-a78d-a1343d6d88ea/trades.csv",
+  "workerTag": "matrix-1796162660667-segv",
+  "datasetSha256": "ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048",
+  "nativeCsvRows": 4,
+  "distinctPositions": 2,
+  "naturalEntries": 2,
+  "successfulExits": 4,
+  "finalActivePositions": 0,
+  "suppliedRows": 114,
+  "rowCalculations": [
+    {
+      "tradeNumber": 1,
+      "tradeId": "SIM_1796162662806_m1cduh",
+      "symbol": "TSLA",
+      "quantity": 10.0,
+      "entryOrderQuantity": 20.0,
+      "raw": 2.0035000000001446,
+      "entryOrderFee": 0.75,
+      "allocatedEntryFee": 0.375,
+      "exitFee": 0.75,
+      "fees": 1.125,
+      "net": 0.8785000000001446
+    },
+    {
+      "tradeNumber": 2,
+      "tradeId": "SIM_1796162662874_pgn440",
+      "symbol": "MSFT",
+      "quantity": 4.0,
+      "entryOrderQuantity": 8.0,
+      "raw": 1.6028000000001157,
+      "entryOrderFee": 0.75,
+      "allocatedEntryFee": 0.375,
+      "exitFee": 0.75,
+      "fees": 1.125,
+      "net": 0.4778000000001157
+    },
+    {
+      "tradeNumber": 3,
+      "tradeId": "SIM_1796162662874_pgn440",
+      "symbol": "MSFT",
+      "quantity": 4.0,
+      "entryOrderQuantity": 8.0,
+      "raw": 1.6028000000001157,
+      "entryOrderFee": 0.75,
+      "allocatedEntryFee": 0.375,
+      "exitFee": 0.75,
+      "fees": 1.125,
+      "net": 0.4778000000001157
+    },
+    {
+      "tradeNumber": 4,
+      "tradeId": "SIM_1796162662806_m1cduh",
+      "symbol": "TSLA",
+      "quantity": 10.0,
+      "entryOrderQuantity": 20.0,
+      "raw": 3.0030000000002133,
+      "entryOrderFee": 0.75,
+      "allocatedEntryFee": 0.375,
+      "exitFee": 0.75,
+      "fees": 1.125,
+      "net": 1.8780000000002133
+    }
+  ],
+  "totalFees": 4.5,
+  "netPnl": 3.7121000000005893,
+  "initialBalance": 10000,
+  "finalBalance": 10003.712100000002,
+  "stateRealizedPnL": 3.7121000000004187,
+  "checks": 197,
+  "parityClaim": "none",
+  "policyChange": "none"
+}

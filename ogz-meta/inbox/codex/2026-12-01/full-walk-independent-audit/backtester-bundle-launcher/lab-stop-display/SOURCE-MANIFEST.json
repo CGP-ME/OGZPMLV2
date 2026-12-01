@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-01T22:20:39.858223+00:00",
+  "ownedProductionPath": "tools/strategy-lab.js",
+  "before": {
+    "path": "before/strategy-lab.js",
+    "sha256": "57f7dac582243a0225b3310c345c5c71eb52dab77a01fcd14e2a1942973c7582",
+    "bytes": 21416
+  },
+  "candidate": {
+    "path": "candidate/strategy-lab.js",
+    "sha256": "752ee957474375f4060e43348abab18f6352a755c79400da1ed0851f920e330d",
+    "bytes": 22489
+  },
+  "incrementalDiff": {
+    "path": "CANDIDATE.patch",
+    "sha256": "e11f14aa21d14ae8e77ed32a54b71d518dc4668fe24413574f9c55a72c6cea68",
+    "bytes": 3751
+  },
+  "sourcesAndInputs": {
+    "scope": "actual source functions, rendering-only; saved genuine reports copied byte-exact; no worker execution or integrity PASS manufacture",
+    "source": [
+      {
+        "path": "tools/strategy-lab.js",
+        "sha256": "752ee957474375f4060e43348abab18f6352a755c79400da1ed0851f920e330d"
+      },
+      {
+        "path": "tools/matrix-sweep.js",
+        "sha256": "df9016ea62a5faf74907867007bdba9022f0ee013efb2c6f1c7a611e9f7e0579"
+      },
+      {
+        "path": "tools/campaign-integrity.js",
+        "sha256": "c139a0e6cfc16078ce6e492cdc69dd5d5e4f9f207199ae77f0c706b1a38f7029"
+      },
+      {
+        "path": "tools/backtest-worker-env.js",
+        "sha256": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293"
+      },
+      {
+        "path": "scripts/test-isolated.py",
+        "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+      }
+    ],
+    "inputs": [
+      {
+        "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/lab-stop-display/fixtures/actual-new-matrix.json",
+        "sha256": "3fc73079619eb7a5b208c7d6c9b24fb032e42df7ab2fb0f614ffa85879657d89"
+      },
+      {
+        "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/lab-stop-display/fixtures/actual-native.json",
+        "sha256": "d65785e8f5142577c49125d94b6ba47d224469666afe22dd1586d11d7c903427"
+      },
+      {
+        "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/lab-stop-display/fixtures/actual-legacy-matrix.json",
+        "sha256": "643ab8659fda49b43ffd377dbe8dbfb52beabd7389183aef9d21019624f1e69e"
+      },
+      {
+        "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/lab-stop-display/fixtures/before-strategy-lab.js",
+        "sha256": "57f7dac582243a0225b3310c345c5c71eb52dab77a01fcd14e2a1942973c7582"
+      }
+    ],
+    "origins": {
+      "new": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/nonzero-01/artifacts/results/matrix-native-streams-ec4e92dfacfa-RSI-conf-2026-12-01-1796162663263.json",
+      "native": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/nonzero-01/artifacts/results/runs/1796162663036-17-matrix-1796162660667-segv-56d3cd09-f52a-4f55-a78d-a1343d6d88ea/report-native-streams.json",
+      "legacy": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/runs/acceptance-01/artifacts/results/matrix-native-streams-bfe1be6ed607-RSI-conf-2026-12-01-1796161359684.json"
+    }
+  },
+  "restorationBase": "5da3ecd139df610e742ac90569fdc143f16a1ea6",
+  "restoredDependencies": [
+    {
+      "path": "config/internals.json",
+      "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7"
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf"
+    },
+    {
+      "path": "core/ExitContractManager.js",
+      "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47"
+    },
+    {
+      "path": "core/StateManager.js",
+      "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff"
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "sha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9"
+    },
+    {
+      "path": "core/dto/DecisionLedgerSchema.js",
+      "sha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3"
+    },
+    {
+      "path": "modules/DonchianBreakout.js",
+      "sha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9"
+    },
+    {
+      "path": "modules/EMATrendRetest.js",
+      "sha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba"
+    },
+    {
+      "path": "modules/PropSafeEMAPullback.js",
+      "sha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393"
+    },
+    {
+      "path": "modules/RSI2MeanReversion.js",
+      "sha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611"
+    },
+    {
+      "path": "modules/TimeSeriesMomentum.js",
+      "sha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900"
+    },
+    {
+      "path": "ogz-meta/specs/decision-ledger-schema.json",
+      "sha256": "cea623e917bf5e5a89e23b5b01b2ee3ab1b23860261d605dced1028a3b1fa0ba"
+    }
+  ],
+  "preservedMatrixPacket": {
+    "freezeSha256": "3d105fc0a2df3da1e611e357adf95017bcb3db24c1ca71b1897e4a07de79d296",
+    "artifactsReverified": 252
+  },
+  "scope": "Rendering/normalization only, source delta separate from original Matrix freeze. Parent review and delivery not claimed."
+}

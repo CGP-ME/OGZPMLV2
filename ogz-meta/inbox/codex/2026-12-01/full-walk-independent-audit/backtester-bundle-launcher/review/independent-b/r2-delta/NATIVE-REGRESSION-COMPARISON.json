@@ -1,0 +1,31 @@
+{
+  "priorNative": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/runs/acceptance-01/artifacts/results/runs/1796161359465-17-matrix-1796161357072-pbgm-1a95e9e1-3a14-4036-a47d-be9643913ddf/report-native-streams.json",
+    "sha256": "d4063d805b1904cd089d043aa9e8f6449bf42d8b13c147169b0cc4dee87d4d10"
+  },
+  "candidateNative": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/nonzero-01/artifacts/results/runs/1796162663036-17-matrix-1796162660667-segv-56d3cd09-f52a-4f55-a78d-a1343d6d88ea/report-native-streams.json",
+    "sha256": "d65785e8f5142577c49125d94b6ba47d224469666afe22dd1586d11d7c903427"
+  },
+  "comparedTradeFields": [
+    "symbol",
+    "entryPrice",
+    "exitPrice",
+    "entryOrderQuantity",
+    "remainingOrderQuantityBeforeExit",
+    "closedOrderQuantity",
+    "rawPnlDollars",
+    "entryOrderFeeDollars",
+    "entryFeeDollars",
+    "exitFeeDollars",
+    "feesDollars",
+    "netPnlDollars",
+    "balanceBefore",
+    "balanceAfter",
+    "exitReason",
+    "isPartialClose"
+  ],
+  "fourTradeFinancialAndExitRowsIdentical": true,
+  "sameFourConsumedInputHashes": true,
+  "limits": "Run IDs, timestamps, dataset absolute paths and fingerprints differ; this is exact comparison of selected recorded financial/exit fields, not byte-identical entire native reports."
+}

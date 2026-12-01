@@ -1,0 +1,9 @@
+# Evidence manifest
+
+Source: current Matrix, campaign-integrity and StrategyLab implementation on Trey's explicitly selected `codex/archive-legacy-env`, with clean base dependencies pinned to `5da3ecd139df610e742ac90569fdc143f16a1ea6`. Date: 2026-12-01 UTC. Author: `/root/strategy_lifecycle_b` under parent-authorized continuation of Trey's backtester repair list.
+
+Why kept: preserve the exact input/report contract, original proposal, accepted corrections, source identities, real isolated worker outcomes, meaningful consumer admission checks, every failed attempt and limitations for independent review and one atomic parent-owned producer/consumer delivery. This packet is supporting inbox evidence; it does not alter canonical specs or claim promotion, review, commit, push or runtime activation.
+
+Read `RESULTS.md` for the outcome and limitations, `ACCEPTED-ADDENDUM.md` for changes to the preserved `PROPOSED-CONTRACT.md`, `SOURCE-MANIFEST.json` for final source/dependency/operating pins, `CANDIDATE.patch` for the complete scoped diff and `ATTEMPTS.json` for exact verification invocations. Numbered manifest/patch revisions 01 and 02 preserve the superseded source freezes; the final unnumbered source manifest is revision 3. `runs/candidate-05/` contains real final worker evidence; `runs/consumers-05/` contains final source bytes and consumer checks against those saved real reports. `runs/single-gap-before-01/` and `runs/single-gap-after-01/` preserve the parent-identified single-file defect reproductions and corrected outcomes. `FREEZE.json` lists every artifact's byte hash; `FREEZE.sha256` identifies that manifest.
+
+All generated candle/reference/fill material is synthetic. Any PASS inside parity/integrity fixtures is a synthetic contract-mechanics result only. No real market parity, trading profitability or sufficient StrategyLab sample is asserted.

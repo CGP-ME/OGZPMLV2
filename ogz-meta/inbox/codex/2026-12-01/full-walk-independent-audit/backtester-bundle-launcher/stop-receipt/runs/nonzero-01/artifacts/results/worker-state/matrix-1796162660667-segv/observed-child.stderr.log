@@ -1,0 +1,28 @@
+[ConfigLoader] WARNING: tier fee threshold cannot be statically validated for FEE_MODEL=per_share_minimum; runtime fee checks require order quantity/notional
+[PatternRecognition] PATTERN_FEATURES_UNAVAILABLE: indicator_feature_unavailable
+[PatternRecognition] PATTERN_FEATURES_UNAVAILABLE: indicator_feature_unavailable
+[PatternRecognition] PATTERN_FEATURES_UNAVAILABLE: indicator_feature_unavailable
+[PatternRecognition] PATTERN_FEATURES_UNAVAILABLE: indicator_feature_unavailable
+[PatternRecognition] PATTERN_FEATURES_UNAVAILABLE: indicator_feature_unavailable
+[PatternRecognition] PATTERN_FEATURES_UNAVAILABLE: indicator_feature_unavailable
+[PatternRecognition] PATTERN_FEATURES_UNAVAILABLE: indicator_feature_unavailable
+[PatternRecognition] PATTERN_FEATURES_UNAVAILABLE: indicator_feature_unavailable
+[PatternRecognition] PATTERN_FEATURES_UNAVAILABLE: indicator_feature_unavailable
+[PatternRecognition] PATTERN_FEATURES_UNAVAILABLE: indicator_feature_unavailable
+[PatternRecognition] PATTERN_FEATURES_UNAVAILABLE: indicator_feature_unavailable
+[PatternRecognition] PATTERN_FEATURES_UNAVAILABLE: indicator_feature_unavailable
+[PatternRecognition] PATTERN_FEATURES_UNAVAILABLE: indicator_feature_unavailable
+[PatternRecognition] PATTERN_FEATURES_UNAVAILABLE: indicator_feature_unavailable
+[PatternRecognition] PATTERN_FEATURES_UNAVAILABLE: indicator_feature_unavailable
+[PatternRecognition] PATTERN_FEATURES_UNAVAILABLE: indicator_feature_unavailable
+[PatternRecognition] PATTERN_FEATURES_UNAVAILABLE: indicator_feature_unavailable
+[PatternRecognition] PATTERN_FEATURES_UNAVAILABLE: indicator_feature_unavailable
+[PatternRecognition] PATTERN_FEATURES_UNAVAILABLE: indicator_feature_unavailable
+[PatternRecognition] PATTERN_FEATURES_UNAVAILABLE: indicator_feature_unavailable
+[ENTRY-CONCURRENCY] Refusing BUY TSLA: contract_max_concurrent_entries
+[StateManager] Already in position, adding to it
+[ENTRY-CONCURRENCY] Refusing BUY MSFT: contract_max_concurrent_entries
+[ENTRY-CONCURRENCY] Refusing BUY TSLA: contract_max_concurrent_entries
+[ENTRY-CONCURRENCY] Refusing BUY TSLA: contract_max_concurrent_entries
+[ENTRY-CONCURRENCY] Refusing BUY MSFT: contract_max_concurrent_entries
+[ENTRY-CONCURRENCY] Refusing BUY MSFT: contract_max_concurrent_entries

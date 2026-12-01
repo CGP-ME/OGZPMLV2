@@ -1,0 +1,32 @@
+{
+  "name": "RSI_lockedsl0.8_def_c10",
+  "nameMeaning": "generated_trial_request",
+  "publicMagnitude": 10,
+  "baselineMagnitude": 0.8,
+  "stopInput": {
+    "path": "exitContracts.RSI.stopLossPercent",
+    "scope": "strategy_configuration_before_trade_contract",
+    "resolvedPercent": -10,
+    "source": "descriptor:override:exitContracts.RSI.stopLossPercent",
+    "canonicalBaselineMagnitudePercent": 0.8,
+    "generatedOverridePercent": null
+  },
+  "runtimeConfiguration": {
+    "fingerprint": "af818e39fffc5ab92aed19749041fe691bf2aac80e57eb011377265b572e80b0",
+    "role": "bot",
+    "revisions": {
+      "settings": 24,
+      "internals": 15,
+      "settingsHash": "4a286410466f8060cec819dfd9761f4757eef7cc1834e657edf06b44fc29e997",
+      "internalsHash": "9e08d70e3dce6513fb6904bbbf79d844962b4dc15b27b463d98f90f20ed7b612"
+    },
+    "descriptorPath": "/tmp/matrix-stop-receipt/results/worker-state/matrix-1796162660667-segv/account.json.run.json",
+    "descriptorHash": "ce54dfdf846d5934bcb5b763f50d168037764ec5268664c7e4c98409dd913467",
+    "validation": {
+      "errors": [],
+      "warnings": [
+        "tier fee threshold cannot be statically validated for FEE_MODEL=per_share_minimum; runtime fee checks require order quantity/notional"
+      ]
+    }
+  }
+}

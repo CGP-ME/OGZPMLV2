@@ -1,0 +1,98 @@
+[
+  {
+    "label": "isolation-guard",
+    "argv": [
+      "node",
+      "-e",
+      "require('./test/helpers/require-isolation.cjs')()"
+    ],
+    "exitCode": 0,
+    "stdoutBytes": 0,
+    "stderrBytes": 0,
+    "stdoutSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "timeout": null
+  },
+  {
+    "label": "legacy-single",
+    "argv": [
+      "node",
+      "--require",
+      "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/fixtures/matrix-observer-preload.cjs",
+      "tools/matrix-sweep.js",
+      "--solo",
+      "RSI",
+      "--profile",
+      "native-probe",
+      "--fee-profile",
+      "ttp_real",
+      "--output-dir",
+      "/tmp/matrix-stop-controls/legacy-single",
+      "--data",
+      "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/fixtures/TSLA-1m.json",
+      "--stocks",
+      "--phase",
+      "conf"
+    ],
+    "exitCode": 0,
+    "stdoutBytes": 2249,
+    "stderrBytes": 0,
+    "stdoutSha256": "9f698c4f2e47852037214567634b5e7036084adfc748ad5bfa7915bba77b7b8b",
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "timeout": null
+  },
+  {
+    "label": "generated-precedence",
+    "argv": [
+      "node",
+      "--require",
+      "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/fixtures/matrix-observer-preload.cjs",
+      "tools/matrix-sweep.js",
+      "--solo",
+      "RSI",
+      "--profile",
+      "native-probe",
+      "--fee-profile",
+      "ttp_real",
+      "--output-dir",
+      "/tmp/matrix-stop-controls/generated-precedence",
+      "--dataset-descriptor",
+      "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/fixtures/dataset.json",
+      "--phase",
+      "full"
+    ],
+    "exitCode": 0,
+    "stdoutBytes": 2272,
+    "stderrBytes": 0,
+    "stdoutSha256": "f9126c782351e6dd79b8259658d7e9b904d53f9d89aa8cbe425efa25cf7b612c",
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "timeout": null
+  },
+  {
+    "label": "descriptor-failure",
+    "argv": [
+      "node",
+      "--require",
+      "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/fixtures/matrix-observer-preload.cjs",
+      "tools/matrix-sweep.js",
+      "--solo",
+      "RSI",
+      "--profile",
+      "native-probe",
+      "--fee-profile",
+      "ttp_real",
+      "--output-dir",
+      "/tmp/matrix-stop-controls/descriptor-failure",
+      "--dataset-descriptor",
+      "/tmp/matrix-stop-controls/invalid-stop-descriptor.json",
+      "--phase",
+      "conf"
+    ],
+    "exitCode": 1,
+    "stdoutBytes": 1443,
+    "stderrBytes": 0,
+    "stdoutSha256": "e83ab78641023f1ad8cfb0bfe87398151fd5f1e0242855dfc26fc568074a5459",
+    "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "timeout": null
+  }
+]

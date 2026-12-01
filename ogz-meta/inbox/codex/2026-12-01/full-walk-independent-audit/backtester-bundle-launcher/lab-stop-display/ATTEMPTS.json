@@ -1,0 +1,59 @@
+[
+  {
+    "name": "rendering-01",
+    "receipt": {
+      "path": "runs/rendering-01/receipt.json",
+      "sha256": "278f5069d79e5ff94b39baaa61f5e4d14cd768d91b25d8a7841a0fccbf9c0932",
+      "bytes": 4805
+    },
+    "argv": [
+      "python3",
+      "scripts/test-isolated.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/lab-stop-display/fixtures/actual-legacy-matrix.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/lab-stop-display/fixtures/actual-native.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/lab-stop-display/fixtures/actual-new-matrix.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/lab-stop-display/fixtures/before-strategy-lab.js",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/lab-stop-display/fixtures/display-controls.cjs",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/lab-stop-display/fixtures/identities.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/lab-stop-display/fixtures/restoration.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/lab-stop-display/fixtures/verify-display.py",
+      "--",
+      "python3",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/lab-stop-display/fixtures/verify-display.py",
+      "candidate",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/lab-stop-display/fixtures/restoration.json"
+    ],
+    "exitStatus": 0,
+    "timeout": null,
+    "stdout": {
+      "path": "runs/rendering-01/stdout.log",
+      "sha256": "4b3ca471601360716b6a0179bcbef907b0edc13e36786b3aa9f3b530c63e43df",
+      "bytes": 2285083
+    },
+    "stderr": {
+      "path": "runs/rendering-01/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    "fixtureHashes": {
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/lab-stop-display/fixtures/actual-legacy-matrix.json": "643ab8659fda49b43ffd377dbe8dbfb52beabd7389183aef9d21019624f1e69e",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/lab-stop-display/fixtures/actual-native.json": "d65785e8f5142577c49125d94b6ba47d224469666afe22dd1586d11d7c903427",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/lab-stop-display/fixtures/actual-new-matrix.json": "3fc73079619eb7a5b208c7d6c9b24fb032e42df7ab2fb0f614ffa85879657d89",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/lab-stop-display/fixtures/before-strategy-lab.js": "57f7dac582243a0225b3310c345c5c71eb52dab77a01fcd14e2a1942973c7582",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/lab-stop-display/fixtures/display-controls.cjs": "8e0b29fc8e39906f45a7a279a09ba30dffd547fcc2041a8ae1425766455702a4",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/lab-stop-display/fixtures/identities.json": "47468727b9a1b5f901681ae8086189a41ad12e2e8781e4f7c30636fdde49a526",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/lab-stop-display/fixtures/restoration.json": "b260d026e5c9453413a1fc3973ceabdd36841fc98d0fa6c8e5c720082f3a9bc7",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/lab-stop-display/fixtures/verify-display.py": "7819e4288eadc1507321e91e1bc4d93b680ff061619204340e96179ebf2c6465"
+    },
+    "sourceDrift": [],
+    "exportErrors": []
+  }
+]

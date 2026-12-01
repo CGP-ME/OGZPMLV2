@@ -1,0 +1,140 @@
+[
+  {
+    "name": "acceptance-01",
+    "meaning": "Actual Matrix/native worker completed; overall fixture failed an incorrect raw-file versus canonical-object hash equivalence assertion.",
+    "receipt": {
+      "path": "runs/acceptance-01/receipt.json",
+      "sha256": "7e23d7dcc46f25b8fe8bfca63b5e784ed5b8273ed710b3c9b9e613b86fceb67a",
+      "bytes": 6706
+    },
+    "argv": [
+      "python3",
+      "scripts/test-isolated.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/matrix-nonzero.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/restoration-acceptance-01.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/observe.cjs",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/matrix-observer-preload.cjs",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/plan-identities.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/dataset.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/config-changes.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/TSLA-1m.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/TSLA-15m.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/MSFT-1m.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/MSFT-15m.json",
+      "--",
+      "python3",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/matrix-nonzero.py",
+      "candidate",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/restoration-acceptance-01.json"
+    ],
+    "exitStatus": 1,
+    "timeout": null,
+    "stdout": {
+      "path": "runs/acceptance-01/stdout.log",
+      "sha256": "fbbb64646e62beac98b798f7fe18dd2e2f47e02cdfe3c4b956b44d013268b48b",
+      "bytes": 1482351
+    },
+    "stderr": {
+      "path": "runs/acceptance-01/stderr.log",
+      "sha256": "3974918a9af3aab41ee7befde1b6b4d5baf55a3364691293f37bf232bf151fcc",
+      "bytes": 1157
+    },
+    "fixtureSha256": "39da364ed83a24f51bd7bb3f765be715d132c66ee857a3fbe9ab62db086d677a",
+    "extraFixtureHashes": {
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/observe.cjs": "b58f339ce9e595e2acd63cdd77f07cb8e1ec28ea84ce4c6c0f4e2438adaa8605",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/matrix-observer-preload.cjs": "64c65db58c9870c1fe0aa8f641ea236c6b2007e5db7cc56699e3565ac22dce79",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/plan-identities.json": "3212fcd605555064d279d7087dc6dc863ece78508adce3ffe7de4f4766a6717c",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/dataset.json": "81b5ab47578a4ca34fbcafb6cc3e1fa53c6e41947008b4e3809d346c51fdfca9",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/config-changes.json": "e2d3553106a9929487a683bb39487ceb34cc41ecd333efc993dc4ed4d853c6cc",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/TSLA-1m.json": "bd369c6639c8e1c5a600f5c0e04afffd65d5c53e8d777292fc928d0a4b85e961",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/TSLA-15m.json": "9a2b00671fcc6215ceb4d8e19c01471c1d8179dcac3b49485dd4c09b1cca9b24",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/MSFT-1m.json": "1f34ad95ccac2d34a7c34cb606a0d2ed8715e921c7da9689e200d1d23d42c553",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/MSFT-15m.json": "2a2c236ccb1bc5647587bd4f8b3fe7a9fdaa088012464e534d512aafa06357f7"
+    },
+    "sourceDrift": [],
+    "exportErrors": []
+  },
+  {
+    "name": "reconciliation-01",
+    "meaning": "Corrected independent reconciliation of byte-exact saved acceptance-01 outputs; no worker regenerated.",
+    "receipt": {
+      "path": "runs/reconciliation-01/receipt.json",
+      "sha256": "f7a9591eadcfa9ef4bd3ac9e9f128c59d66488b1783b592feb96d028404c8080",
+      "bytes": 7460
+    },
+    "argv": [
+      "python3",
+      "scripts/test-isolated.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/reconcile-saved.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/restoration-reconciliation-01.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/matrix-nonzero.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/saved-acceptance-01.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/observe.cjs",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/matrix-observer-preload.cjs",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/plan-identities.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/dataset.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/config-changes.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/TSLA-1m.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/TSLA-15m.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/MSFT-1m.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/MSFT-15m.json",
+      "--",
+      "python3",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/reconcile-saved.py",
+      "candidate",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/restoration-reconciliation-01.json"
+    ],
+    "exitStatus": 0,
+    "timeout": null,
+    "stdout": {
+      "path": "runs/reconciliation-01/stdout.log",
+      "sha256": "23ddb0779c5f05df85bcd4bb842d37b9f91797a9401580add0f9f86e60b8a59f",
+      "bytes": 1494544
+    },
+    "stderr": {
+      "path": "runs/reconciliation-01/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    "fixtureSha256": "be668aa1bce22281e32d0e9056e5d7e7676788f99abb46ff50f3b4140eb38626",
+    "extraFixtureHashes": {
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/matrix-nonzero.py": "6ea6f24ac59b3832b3d876fa3f25ca93579457fbc5276367b99bebf2b67441f0",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/saved-acceptance-01.json": "e4ee6fb7a7e97cbf0ecad01466a98b8c59aa44dfaa1a3bf77dc12d81b2f0ec13",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/observe.cjs": "b58f339ce9e595e2acd63cdd77f07cb8e1ec28ea84ce4c6c0f4e2438adaa8605",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/matrix-observer-preload.cjs": "64c65db58c9870c1fe0aa8f641ea236c6b2007e5db7cc56699e3565ac22dce79",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/plan-identities.json": "3212fcd605555064d279d7087dc6dc863ece78508adce3ffe7de4f4766a6717c",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/dataset.json": "81b5ab47578a4ca34fbcafb6cc3e1fa53c6e41947008b4e3809d346c51fdfca9",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/config-changes.json": "e2d3553106a9929487a683bb39487ceb34cc41ecd333efc993dc4ed4d853c6cc",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/TSLA-1m.json": "bd369c6639c8e1c5a600f5c0e04afffd65d5c53e8d777292fc928d0a4b85e961",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/TSLA-15m.json": "9a2b00671fcc6215ceb4d8e19c01471c1d8179dcac3b49485dd4c09b1cca9b24",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/MSFT-1m.json": "1f34ad95ccac2d34a7c34cb606a0d2ed8715e921c7da9689e200d1d23d42c553",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/MSFT-15m.json": "2a2c236ccb1bc5647587bd4f8b3fe7a9fdaa088012464e534d512aafa06357f7"
+    },
+    "sourceDrift": [],
+    "exportErrors": []
+  }
+]

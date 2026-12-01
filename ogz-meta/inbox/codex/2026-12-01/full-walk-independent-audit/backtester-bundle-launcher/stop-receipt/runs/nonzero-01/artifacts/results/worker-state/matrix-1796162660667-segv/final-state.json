@@ -1,0 +1,56 @@
+{
+  "balance": 10000,
+  "realizedPnL": 3.7121000000004187,
+  "position": 0,
+  "activeTrades": [],
+  "closedTrades": [
+    {
+      "tradeId": "SIM_1796162662874_pgn440",
+      "symbol": "MSFT",
+      "pnl": 1.6028000000001157,
+      "pnlPercent": 0.20125615584169168,
+      "direction": "long",
+      "positionEffect": "close_long",
+      "entryPrice": 199.09949999999998,
+      "exitPrice": 199.5002,
+      "strategy": "RSI",
+      "holdMs": 2700000,
+      "closedAt": 1736199000000,
+      "fillId": "SIM_1796162663010_upzx7m:exit:SIM_1796162662874_pgn440:dec_1796162663008_r0e355:4",
+      "brokerOrderId": "SIM_1796162663010_upzx7m",
+      "intentId": "exit:SIM_1796162662874_pgn440:dec_1796162663008_r0e355",
+      "sourceEventId": "dec_1796162663008_r0e355",
+      "lifecycleState": "full_fill",
+      "executionMode": "backtest",
+      "simulated": true
+    },
+    {
+      "tradeId": "SIM_1796162662806_m1cduh",
+      "symbol": "TSLA",
+      "pnl": 3.0030000000001564,
+      "pnlPercent": 0.30165821611808735,
+      "direction": "long",
+      "positionEffect": "close_long",
+      "entryPrice": 99.54974999999999,
+      "exitPrice": 99.85005000000001,
+      "strategy": "RSI",
+      "holdMs": 3600000,
+      "closedAt": 1736199900000,
+      "fillId": "SIM_1796162663030_36nemz:exit:SIM_1796162662806_m1cduh:dec_1796162663029_lzb0fg:10",
+      "brokerOrderId": "SIM_1796162663030_36nemz",
+      "intentId": "exit:SIM_1796162662806_m1cduh:dec_1796162663029_lzb0fg",
+      "sourceEventId": "dec_1796162663029_lzb0fg",
+      "lifecycleState": "full_fill",
+      "executionMode": "backtest",
+      "simulated": true
+    }
+  ],
+  "lastPrices": {
+    "TSLA": 99.9,
+    "MSFT": 199.6
+  },
+  "lastPriceTimes": {
+    "TSLA": 1736199900000,
+    "MSFT": 1736199000000
+  }
+}

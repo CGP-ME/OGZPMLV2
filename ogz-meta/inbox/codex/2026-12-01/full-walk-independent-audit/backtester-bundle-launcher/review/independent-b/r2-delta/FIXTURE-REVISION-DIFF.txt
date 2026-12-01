@@ -1,0 +1,59 @@
+--- controls-01/matrix-stop-controls.py
++++ controls-02/matrix-stop-controls.py
+@@ -146,35 +146,16 @@
+         check(name + ':one_report', len(found) == 1)
+         paths[name] = str(found[0])
+         return json.loads(found[0].read_text())
+-    single = matrix_case('legacy-single', ['--data', str(HERE / 'TSLA-1m.json'), '--stocks', '--phase', 'conf'], 0)
+-    trial = single['results'][0]
+-    check('legacy_scalar_from_config', trial['stopLossPercent'] == .8
+-          and trial['workerEnv']['stopInput']['resolvedPercent'] == -.8
+-          and trial['workerEnv']['stopInput']['generatedOverridePercent'] is None
+-          and trial['overrideReceipt']['declared'] == {})
+-    generated = matrix_case('generated-precedence', ['--dataset-descriptor', str(HERE / 'dataset.json'), '--phase', 'full'], 0)
+-    trial = generated['results'][0]
+-    stop_path = 'exitContracts.RSI.stopLossPercent'
+-    check('generated_override_wins_without_policy_change', trial['stopLossPercent'] == 7
+-          and trial['workerEnv']['stopInput']['resolvedPercent'] == -7
+-          and trial['workerEnv']['stopInput']['generatedOverridePercent'] == -7
+-          and trial['overrideReceipt']['declared'][stop_path] == -10
+-          and trial['overrideReceipt']['generated'][stop_path] == -7
+-          and trial['overrideReceipt']['effective'][stop_path] == -7
+-          and {'path':stop_path,'declaredValue':-10,'generatedValue':-7} in trial['overrideReceipt']['replacedDeclared'])
+-    check('generated_trial_identity_preserved', trial['name'] == 'RSI_sl7_def_c10'
+-          and trial['config']['sl'] == 7 and trial['lockedSL'] == .8)
+-    bad = json.loads((HERE / 'dataset.json').read_text())
+-    bad['overrides'][stop_path] = 'invalid-synthetic-stop'
+-    bad_file = WORK / 'invalid-stop-descriptor.json'; write(bad_file, bad)
+-    failed = matrix_case('descriptor-failure', ['--dataset-descriptor', str(bad_file), '--phase', 'conf'], 1)
+-    check('descriptor_failure_stays_failure_without_default', failed['parsedConfigs'] == 0
+-          and failed['erroredConfigs'] == 1 and failed['failed'][0]['failureStage'] == 'worker_descriptor'
+-          and failed['failed'][0]['stopLossPercent'] is None
+-          and failed['failed'][0]['lockedSL'] == .8)
++    saved_controls = json.loads((HERE / 'saved-controls-01.json').read_text())
++    for item in saved_controls['files']:
++        raw = base64.b64decode(item['base64'])
++        check('saved_control_hash:' + item['path'], hashlib.sha256(raw).hexdigest() == item['sha256'])
++        target = Path(item['path']); target.parent.mkdir(parents=True, exist_ok=True); target.write_bytes(raw)
++    paths.update(saved_controls['reports'])
++    write(WORK / 'saved-controls-origin.json', {k:v for k,v in saved_controls.items() if k != 'files'})
+     bad = json.loads((HERE / 'dataset.json').read_text())
+     bad_data = json.loads((HERE / 'TSLA-1m.json').read_text())
+-    bad_data['candles'][0]['close'] = 'invalid-synthetic-close'
++    bad_data[0]['c'] = 'invalid-synthetic-close'
+     bad_data_file = WORK / 'invalid-TSLA-1m.json'; write(bad_data_file, bad_data)
+     for stream in bad['data']['streams']:
+         if stream['symbol'] == 'TSLA' and stream['timeframe'] == '1m':
+
+--- controls-01/receipt-controls.cjs
++++ controls-02/receipt-controls.cjs
+@@ -73,7 +73,8 @@
+   for (const stream of saved.dataset.receipt.data.streams) {
+     const referenceFile = path.join(parityDir, stream.symbol + '-' + stream.timeframe + '.json');
+     fs.copyFileSync(stream.candleFile, referenceFile);
+-    const rows = read(stream.candleFile).candles;
++    const rows = read(stream.candleFile);
++    assert.ok(Array.isArray(rows));
+     const times = rows.map(row => Number(row.timestamp ?? row.t));
+     const start = Math.min(...times), end = Math.max(...times);
+     const stampPath = path.join(parityDir, 'stamp-' + stream.symbol + '-' + stream.timeframe + '.json');

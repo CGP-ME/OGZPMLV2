@@ -1,0 +1,256 @@
+{
+  "actualIntegrity": {
+    "version": 2,
+    "status": "FAILED-INTEGRITY",
+    "stampedAt": "2026-12-01T22:10:20.791Z",
+    "matrixReportPath": "/tmp/matrix-stop-receipt/results/matrix-native-streams-ec4e92dfacfa-RSI-conf-2026-12-01-1796162663263.json",
+    "outputDir": "/tmp/matrix-stop-receipt/results",
+    "trades": 4,
+    "checks": {
+      "identity": true,
+      "lifecycle": false,
+      "fields": true,
+      "coverage": true,
+      "schema": true,
+      "dataParity": false
+    },
+    "details": {
+      "accounting": {
+        "ok": true,
+        "failed": []
+      },
+      "lifecycle": {
+        "ok": false,
+        "errors": [
+          "no isolated decision ledger files found for run",
+          "decision ledger missing 2 report trade group(s): SIM_1796162662806_m1cduh, SIM_1796162662874_pgn440"
+        ],
+        "ledgerTradeGroups": 0,
+        "reportTradeGroups": 2,
+        "strictLedgerOrphanCheck": true,
+        "skippedLedgerOrphanCheckReason": null
+      },
+      "fields": {
+        "ok": true,
+        "failed": []
+      },
+      "coverage": {
+        "ok": true,
+        "failed": []
+      },
+      "schema": {
+        "ok": true,
+        "rows": 0,
+        "files": [],
+        "scopedFiles": [],
+        "ignoredFiles": [],
+        "ignoredRows": 0,
+        "tradeIds": [],
+        "errors": []
+      },
+      "dataParity": {
+        "kind": "native_streams",
+        "ok": false,
+        "status": "FAILED-DATA-PARITY",
+        "checks": {
+          "provenance": false,
+          "sameWindow": false,
+          "groundTruth": false
+        },
+        "streams": [
+          {
+            "symbol": "MSFT",
+            "timeframe": "15m",
+            "provider": "alpaca",
+            "candleFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/fixtures/MSFT-15m.json",
+            "dataFileSha256": "2a2c236ccb1bc5647587bd4f8b3fe7a9fdaa088012464e534d512aafa06357f7",
+            "stampPath": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/fixtures/failed-synthetic-parity.json",
+            "stampSha256": "15f74017ffb2cdb87dc66d674e4a76ad0bf1cf0efb642caca941c16b88e24509",
+            "stamp": {
+              "version": 1,
+              "status": "FAILED-DATA-PARITY",
+              "stampedAt": "2026-12-01T22:08:29.229Z",
+              "symbol": "MSFT",
+              "timeframe": "15m",
+              "dataFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/fixtures/MSFT-15m.json",
+              "dataFileSha256": "2a2c236ccb1bc5647587bd4f8b3fe7a9fdaa088012464e534d512aafa06357f7",
+              "checks": {
+                "provenance": false,
+                "sameWindow": true,
+                "groundTruth": true
+              },
+              "campaignProvenance": {
+                "ok": false,
+                "filePath": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/fixtures/MSFT-15m.json",
+                "candleCount": 28,
+                "firstIso": "2025-01-06T14:30:00.000Z",
+                "lastIso": "2025-01-06T21:15:00.000Z",
+                "provider": "unknown",
+                "feed": "unknown",
+                "session": "includes_pre_post_or_overnight",
+                "timestampConvention": "bar_start_ms_aligned",
+                "sessionStats": {
+                  "rthBars": 26,
+                  "extendedBars": 2,
+                  "inferred": "includes_pre_post_or_overnight"
+                },
+                "errors": [
+                  "campaign data provider unknown",
+                  "campaign feed/consolidation source unknown",
+                  "campaign session handling inferred only (includes_pre_post_or_overnight)",
+                  "campaign timestamp convention inferred only (bar_start_ms_aligned)"
+                ]
+              },
+              "liveProvenance": {
+                "provider": "alpaca",
+                "feed": "iex",
+                "feedType": "single-exchange",
+                "adjustment": "raw",
+                "restEndpoint": "/v2/stocks/{symbol}/bars",
+                "websocketUrl": "wss://stream.data.alpaca.markets/v2/iex",
+                "sessionHandling": "adapter requests bars without a session filter; trading availability is RTH-gated by AlpacaAdapter.isTradeableNow",
+                "timestampConvention": "Alpaca bar start time converted to epoch ms",
+                "symbol": "MSFT",
+                "timeframe": "15m",
+                "codeEvidence": [
+                  "brokers/AlpacaAdapter.js:48",
+                  "brokers/AlpacaAdapter.js:513",
+                  "brokers/AlpacaAdapter.js:519-526",
+                  "brokers/AlpacaAdapter.js:723-732"
+                ]
+              },
+              "sameWindow": {
+                "ok": true,
+                "range": {
+                  "start": 1736173800000,
+                  "startIso": "2025-01-06T14:30:00.000Z",
+                  "end": 1736198100000,
+                  "endIso": "2025-01-06T21:15:00.000Z"
+                },
+                "campaignBars": 28,
+                "referenceBars": 28,
+                "matchedBars": 28,
+                "closeDeltaBps": {
+                  "count": 28,
+                  "min": 0,
+                  "p50": 0,
+                  "p95": 0,
+                  "max": 0
+                },
+                "volumeRatio": {
+                  "count": 28,
+                  "min": 1,
+                  "p50": 1,
+                  "p95": 1,
+                  "max": 1
+                },
+                "missingInCampaign": [],
+                "missingInReference": [],
+                "errors": [],
+                "referenceSource": "/tmp/matrix-stop-controls/synthetic-comparison-only/MSFT-15m.json"
+              },
+              "groundTruth": {
+                "ok": true,
+                "status": "not_applicable",
+                "range": {
+                  "start": 1736173800000,
+                  "startIso": "2025-01-06T14:30:00.000Z",
+                  "end": 1736198100000,
+                  "endIso": "2025-01-06T21:15:00.000Z"
+                },
+                "journalPath": null,
+                "fillsChecked": 0,
+                "samples": [],
+                "maxOutsideBps": 10,
+                "warnings": [
+                  "no live journal fill rows found for ground-truth spot-check window; same-window live candle parity is the source check for this symbol"
+                ],
+                "errors": []
+              },
+              "requiredAction": "Regenerate campaign data from the same Alpaca IEX/session/timestamp profile the bot trades before launching the campaign."
+            },
+            "ok": false,
+            "errors": [
+              "supplied parity status is not PASS",
+              "supplied parity provenance is not green",
+              "parity stream identity/bytes mismatch",
+              "parity feed mismatch",
+              "parity sessionProfile mismatch"
+            ]
+          },
+          {
+            "symbol": "MSFT",
+            "timeframe": "1m",
+            "provider": "alpaca",
+            "candleFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/fixtures/MSFT-1m.json",
+            "dataFileSha256": "1f34ad95ccac2d34a7c34cb606a0d2ed8715e921c7da9689e200d1d23d42c553",
+            "stampPath": null,
+            "stampSha256": null,
+            "stamp": null,
+            "ok": false,
+            "errors": [
+              "parity reference missing/duplicated"
+            ]
+          },
+          {
+            "symbol": "TSLA",
+            "timeframe": "15m",
+            "provider": "alpaca",
+            "candleFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/fixtures/TSLA-15m.json",
+            "dataFileSha256": "9a2b00671fcc6215ceb4d8e19c01471c1d8179dcac3b49485dd4c09b1cca9b24",
+            "stampPath": null,
+            "stampSha256": null,
+            "stamp": null,
+            "ok": false,
+            "errors": [
+              "parity reference missing/duplicated"
+            ]
+          },
+          {
+            "symbol": "TSLA",
+            "timeframe": "1m",
+            "provider": "alpaca",
+            "candleFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/fixtures/TSLA-1m.json",
+            "dataFileSha256": "bd369c6639c8e1c5a600f5c0e04afffd65d5c53e8d777292fc928d0a4b85e961",
+            "stampPath": null,
+            "stampSha256": null,
+            "stamp": null,
+            "ok": false,
+            "errors": [
+              "parity reference missing/duplicated"
+            ]
+          }
+        ],
+        "errors": [
+          "per-stream parity evidence missing or wrong count",
+          "MSFT:15m: supplied parity status is not PASS",
+          "MSFT:15m: supplied parity provenance is not green",
+          "MSFT:15m: parity stream identity/bytes mismatch",
+          "MSFT:15m: parity feed mismatch",
+          "MSFT:15m: parity sessionProfile mismatch",
+          "MSFT:1m: parity reference missing/duplicated",
+          "TSLA:15m: parity reference missing/duplicated",
+          "TSLA:1m: parity reference missing/duplicated"
+        ]
+      }
+    },
+    "errors": [],
+    "workerReports": [
+      {
+        "reportPath": "/tmp/matrix-stop-receipt/results/runs/1796162663036-17-matrix-1796162660667-segv-56d3cd09-f52a-4f55-a78d-a1343d6d88ea/report-native-streams.json",
+        "status": "PASS",
+        "trades": 4,
+        "checks": {
+          "identity": true,
+          "lifecycle": true,
+          "fields": true,
+          "coverage": true
+        }
+      }
+    ]
+  },
+  "actualLabRefusal": "Strategy Lab refuses /tmp/matrix-stop-receipt/results/matrix-native-streams-ec4e92dfacfa-RSI-conf-2026-12-01-1796162663263.json: missing full-green integrityStamp",
+  "scalar": 10,
+  "signedInput": -10,
+  "scope": "Exact saved actual nonzero records. Failed supplied parity and incomplete per-stream references are refused. No positive Lab propagation claim, fabricated metadata, gate relaxation or worker rerun."
+}

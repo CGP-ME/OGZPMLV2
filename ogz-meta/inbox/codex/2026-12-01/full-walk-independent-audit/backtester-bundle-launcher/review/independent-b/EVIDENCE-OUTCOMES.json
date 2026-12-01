@@ -1,0 +1,864 @@
+[
+  {
+    "case": "single",
+    "matrixPath": "implementation/runs/candidate-05/artifacts/single/matrix-tsla-1m-RSI-conf-2026-12-01-1796159807187.json",
+    "matrixSha256": "e47b9e2581452230cbbd343a1550003e78cec219870a5be6c5d749da3102efba",
+    "parsed": 1,
+    "failed": 0,
+    "datasetSha256": "f63518e98196cabab2afe5f94db0780202677b859149c90289ff25fb166443a4",
+    "records": [
+      {
+        "name": "RSI_lockedsl0.8_def_c100",
+        "strategy": "RSI",
+        "timeframe": "1m",
+        "lockedSL": 0.8,
+        "stopLossPercent": 0.8,
+        "tiers": null,
+        "conf": 1,
+        "finalBalance": 10000,
+        "startingBalance": 10000,
+        "trades": 0,
+        "winRate": 0,
+        "netPnl": 0,
+        "fees": null,
+        "workerErrors": 0,
+        "reportPath": "/tmp/matrix-native/single/runs/1796159806987-16-matrix-1796159804378-f9ob-bbfdd6ad-bde3-402d-88da-2c09d587f6a0/report-TSLA.json",
+        "inputAdmission": {
+          "status": "accepted",
+          "expectedCandles": 120,
+          "validatedCandles": 120,
+          "fileScopeAccepted": true,
+          "failures": []
+        },
+        "executionComplete": true,
+        "frameScope": {
+          "observationTimeframes": [
+            "1m",
+            "5m"
+          ],
+          "entryTimeframes": [
+            "1m"
+          ]
+        },
+        "exitCode": 0,
+        "exitSignal": null,
+        "workerLogPath": "/tmp/matrix-native/single/worker-logs/matrix-1796159804378-f9ob.log",
+        "preflightFingerprint": "51d275ab23d8f4f23e1fa1f4e7a5d8c63f8cc5c59cabc56cfdaeba2c5dfc19e0",
+        "runtimeConfiguration": {
+          "fingerprint": "b9073fa6a9b70297d15e7a2314ce89ff7673827ec26b109c5af0f5cd0c8dae89",
+          "role": "bot",
+          "revisions": {
+            "settings": 24,
+            "internals": 15,
+            "settingsHash": "2d27879d288d723ed4960d9591b1aae12161c133da3a5a96d72fd0203c730bcc",
+            "internalsHash": "8ad8f985d6f62521847accd1be54f320e3e8866ba2fc7b202c9d40e0cdf3a5e8"
+          },
+          "descriptorPath": "/tmp/matrix-native/single/worker-state/matrix-1796159804378-f9ob/account.json.run.json",
+          "descriptorHash": "116b70e11259e27defcb9feab5c3749025d9bad7848a3f8e9f04ce030baa4a9a",
+          "validation": {
+            "errors": [],
+            "warnings": [
+              "tier fee threshold cannot be statically validated for FEE_MODEL=per_share_minimum; runtime fee checks require order quantity/notional"
+            ]
+          }
+        },
+        "configuration": {
+          "fingerprint": "b9073fa6a9b70297d15e7a2314ce89ff7673827ec26b109c5af0f5cd0c8dae89",
+          "role": "bot",
+          "settings": 24,
+          "internals": 15,
+          "settingsHash": "2d27879d288d723ed4960d9591b1aae12161c133da3a5a96d72fd0203c730bcc",
+          "internalsHash": "8ad8f985d6f62521847accd1be54f320e3e8866ba2fc7b202c9d40e0cdf3a5e8"
+        },
+        "overrideReceipt": {
+          "declared": {},
+          "generated": {
+            "strategies.soloFilter": [
+              "RSI"
+            ],
+            "confidence.minTradeConfidence": 1
+          },
+          "effective": {
+            "strategies.soloFilter": [
+              "RSI"
+            ],
+            "confidence.minTradeConfidence": 1
+          },
+          "replacedDeclared": [],
+          "resolved": {
+            "strategies.soloFilter": [
+              "RSI"
+            ],
+            "confidence.minTradeConfidence": 1
+          }
+        },
+        "validation": {
+          "errors": [],
+          "warnings": [
+            "tier fee threshold cannot be statically validated for FEE_MODEL=per_share_minimum; runtime fee checks require order quantity/notional"
+          ]
+        },
+        "coverage": {
+          "dataFile": "/tmp/matrix-native/tsla-1m.json",
+          "symbol": "TSLA",
+          "timeframe": "1m",
+          "expectedCandles": 120,
+          "validatedCandles": 120,
+          "attemptedCandles": 120,
+          "acceptedCandles": 120,
+          "rejectedCandles": 0,
+          "candlesProcessed": 120,
+          "startTimestamp": 1748959200000,
+          "endTimestamp": 1748966340000,
+          "startIso": "2025-06-03T14:00:00.000Z",
+          "endIso": "2025-06-03T15:59:00.000Z",
+          "lastAcceptedTimestamp": 1748966340000,
+          "lastAvailableTimeMs": 1748966400000,
+          "coverageMode": "single_stream",
+          "coverageBasis": "provided_rows",
+          "batchCount": 120,
+          "entryEvaluationCount": 120,
+          "complete": true
+        },
+        "streams": [
+          {
+            "dataFile": "/tmp/matrix-native/tsla-1m.json",
+            "sha256": "0446ef0668743a9853a1a3bfc310c5e47ff97586789e106d2b0fbef4ffd7bd15",
+            "declaredSymbol": "TSLA",
+            "timeframe": "1m",
+            "expectedCandles": 120,
+            "validatedCandles": 120,
+            "attemptedCandles": 120,
+            "acceptedCandles": 120,
+            "rejectedCandles": 0,
+            "candlesProcessed": 120
+          }
+        ]
+      }
+    ],
+    "nativePath": "implementation/runs/candidate-05/artifacts/single/runs/1796159806987-16-matrix-1796159804378-f9ob-bbfdd6ad-bde3-402d-88da-2c09d587f6a0/report-TSLA.json",
+    "nativeSha256": "58d9c81cc7c91fec493e99daf635ea3793690e36f84bb9acb52cb4f2bb5783f7",
+    "nativeSummary": {
+      "totalTrades": 0,
+      "message": "No trades recorded",
+      "initialBalance": 10000,
+      "finalBalance": 10000,
+      "totalReturn": 0,
+      "totalPnL": 0,
+      "duration": "0.8s",
+      "candlesProcessed": 120,
+      "candlesAttempted": 120,
+      "candlesAccepted": 120,
+      "candlesRejected": 0,
+      "inputErrors": 0,
+      "errors": 0,
+      "executionErrors": 0,
+      "windowEndErrors": 0,
+      "executionComplete": true
+    },
+    "nativeFinalPositions": [],
+    "nativeTradeRows": 0,
+    "nativeConfiguration": {
+      "fingerprint": "b9073fa6a9b70297d15e7a2314ce89ff7673827ec26b109c5af0f5cd0c8dae89",
+      "role": "bot",
+      "settings": 24,
+      "internals": 15,
+      "settingsHash": "2d27879d288d723ed4960d9591b1aae12161c133da3a5a96d72fd0203c730bcc",
+      "internalsHash": "8ad8f985d6f62521847accd1be54f320e3e8866ba2fc7b202c9d40e0cdf3a5e8"
+    },
+    "tradeCsv": {
+      "path": "implementation/runs/candidate-05/artifacts/single/runs/1796159806987-16-matrix-1796159804378-f9ob-bbfdd6ad-bde3-402d-88da-2c09d587f6a0/trades.csv",
+      "sha256": "393a7ae02c8a5641c4f50561168c1839855ffd39813fe6444c36c4481d51d255",
+      "lineCount": 1
+    }
+  },
+  {
+    "case": "bundle",
+    "matrixPath": "implementation/runs/candidate-05/artifacts/bundle/matrix-native-streams-35cb95e95025-RSI-conf-2026-12-01-1796159811070.json",
+    "matrixSha256": "bcf096ab0a929a339812fe509f5684de2aaefd03f49bd34f53b7140c463e7c53",
+    "parsed": 1,
+    "failed": 0,
+    "datasetSha256": "35cb95e950257833853c83f0d328fba9138fa3235b61e953034c1aa6b67d547a",
+    "records": [
+      {
+        "name": "RSI_lockedsl0.8_def_c100",
+        "strategy": "RSI",
+        "timeframe": null,
+        "lockedSL": 0.8,
+        "stopLossPercent": 0.8,
+        "tiers": null,
+        "conf": 1,
+        "finalBalance": 10000,
+        "startingBalance": 10000,
+        "trades": 0,
+        "winRate": 0,
+        "netPnl": 0,
+        "fees": null,
+        "workerErrors": 0,
+        "reportPath": "/tmp/matrix-native/bundle/runs/1796159810871-34-matrix-1796159807578-0e0m-990f6a9c-711a-40cb-a9ca-b26ed43a0798/report-native-streams.json",
+        "inputAdmission": {
+          "status": "accepted",
+          "expectedCandles": 288,
+          "validatedCandles": 288,
+          "fileScopeAccepted": true,
+          "failures": []
+        },
+        "executionComplete": true,
+        "frameScope": {
+          "observationTimeframes": [
+            "1m",
+            "5m"
+          ],
+          "entryTimeframes": [
+            "1m"
+          ]
+        },
+        "exitCode": 0,
+        "exitSignal": null,
+        "workerLogPath": "/tmp/matrix-native/bundle/worker-logs/matrix-1796159807578-0e0m.log",
+        "preflightFingerprint": "439a294a997fbf211feedcf14aa04648b0e4021777d3e507e69e988fd8c5342d",
+        "runtimeConfiguration": {
+          "fingerprint": "68aba7faefdb5feb0b1f341c46efc73b0bc102cea2b42d3f191d26f7d757d906",
+          "role": "bot",
+          "revisions": {
+            "settings": 24,
+            "internals": 15,
+            "settingsHash": "2d27879d288d723ed4960d9591b1aae12161c133da3a5a96d72fd0203c730bcc",
+            "internalsHash": "8ad8f985d6f62521847accd1be54f320e3e8866ba2fc7b202c9d40e0cdf3a5e8"
+          },
+          "descriptorPath": "/tmp/matrix-native/bundle/worker-state/matrix-1796159807578-0e0m/account.json.run.json",
+          "descriptorHash": "166ade4c43cae7b91b9284cf4f67842257060e7543fed8ead020c8e12c32756f",
+          "validation": {
+            "errors": [],
+            "warnings": [
+              "tier fee threshold cannot be statically validated for FEE_MODEL=per_share_minimum; runtime fee checks require order quantity/notional"
+            ]
+          }
+        },
+        "configuration": {
+          "fingerprint": "68aba7faefdb5feb0b1f341c46efc73b0bc102cea2b42d3f191d26f7d757d906",
+          "role": "bot",
+          "settings": 24,
+          "internals": 15,
+          "settingsHash": "2d27879d288d723ed4960d9591b1aae12161c133da3a5a96d72fd0203c730bcc",
+          "internalsHash": "8ad8f985d6f62521847accd1be54f320e3e8866ba2fc7b202c9d40e0cdf3a5e8"
+        },
+        "overrideReceipt": {
+          "declared": {
+            "confidence.minTradeConfidence": 0.42,
+            "strategies.soloFilter": [
+              "MADynamicSR"
+            ],
+            "filters.atrMinPercent": 0.1
+          },
+          "generated": {
+            "strategies.soloFilter": [
+              "RSI"
+            ],
+            "confidence.minTradeConfidence": 1
+          },
+          "effective": {
+            "confidence.minTradeConfidence": 1,
+            "strategies.soloFilter": [
+              "RSI"
+            ],
+            "filters.atrMinPercent": 0.1
+          },
+          "replacedDeclared": [
+            {
+              "path": "strategies.soloFilter",
+              "declaredValue": [
+                "MADynamicSR"
+              ],
+              "generatedValue": [
+                "RSI"
+              ]
+            },
+            {
+              "path": "confidence.minTradeConfidence",
+              "declaredValue": 0.42,
+              "generatedValue": 1
+            }
+          ],
+          "resolved": {
+            "confidence.minTradeConfidence": 1,
+            "strategies.soloFilter": [
+              "RSI"
+            ],
+            "filters.atrMinPercent": 0.1
+          }
+        },
+        "validation": {
+          "errors": [],
+          "warnings": [
+            "tier fee threshold cannot be statically validated for FEE_MODEL=per_share_minimum; runtime fee checks require order quantity/notional"
+          ]
+        },
+        "coverage": {
+          "dataFile": null,
+          "symbol": null,
+          "timeframe": null,
+          "expectedCandles": 288,
+          "validatedCandles": 288,
+          "attemptedCandles": 288,
+          "acceptedCandles": 288,
+          "rejectedCandles": 0,
+          "candlesProcessed": 288,
+          "startTimestamp": 1748959200000,
+          "endTimestamp": 1748966340000,
+          "startIso": "2025-06-03T14:00:00.000Z",
+          "endIso": "2025-06-03T15:59:00.000Z",
+          "lastAcceptedTimestamp": 1748966100000,
+          "lastAvailableTimeMs": 1748966400000,
+          "coverageMode": "configured_native_streams",
+          "coverageBasis": "provided_rows",
+          "batchCount": 120,
+          "entryEvaluationCount": 240,
+          "complete": true
+        },
+        "streams": [
+          {
+            "dataFile": "/tmp/matrix-native/tsla-1m.json",
+            "sha256": "0446ef0668743a9853a1a3bfc310c5e47ff97586789e106d2b0fbef4ffd7bd15",
+            "declaredSymbol": "TSLA",
+            "timeframe": "1m",
+            "expectedCandles": 120,
+            "validatedCandles": 120,
+            "attemptedCandles": 120,
+            "acceptedCandles": 120,
+            "rejectedCandles": 0,
+            "candlesProcessed": 120
+          },
+          {
+            "dataFile": "/tmp/matrix-native/tsla-5m.json",
+            "sha256": "da4394f2ffea4955fd817a7ca3144cb0002b2b9c9b7399f8f52b9d4cb5ea6375",
+            "declaredSymbol": "TSLA",
+            "timeframe": "5m",
+            "expectedCandles": 24,
+            "validatedCandles": 24,
+            "attemptedCandles": 24,
+            "acceptedCandles": 24,
+            "rejectedCandles": 0,
+            "candlesProcessed": 24
+          },
+          {
+            "dataFile": "/tmp/matrix-native/nvda-1m.json",
+            "sha256": "f29917dfa6940aea401f15616193cf14169985ebfadf4c5e189b7e533109174b",
+            "declaredSymbol": "NVDA",
+            "timeframe": "1m",
+            "expectedCandles": 120,
+            "validatedCandles": 120,
+            "attemptedCandles": 120,
+            "acceptedCandles": 120,
+            "rejectedCandles": 0,
+            "candlesProcessed": 120
+          },
+          {
+            "dataFile": "/tmp/matrix-native/nvda-5m.json",
+            "sha256": "730694827f0c64ee5e2ee2dfe03c9d130ee489e35ba2aac5cdd84659005188ed",
+            "declaredSymbol": "NVDA",
+            "timeframe": "5m",
+            "expectedCandles": 24,
+            "validatedCandles": 24,
+            "attemptedCandles": 24,
+            "acceptedCandles": 24,
+            "rejectedCandles": 0,
+            "candlesProcessed": 24
+          }
+        ]
+      }
+    ],
+    "nativePath": "implementation/runs/candidate-05/artifacts/bundle/runs/1796159810871-34-matrix-1796159807578-0e0m-990f6a9c-711a-40cb-a9ca-b26ed43a0798/report-native-streams.json",
+    "nativeSha256": "5302affee885d1eb549ce10ef72cdfbf0e58da6a8ce968f80808384a56c836c8",
+    "nativeSummary": {
+      "totalTrades": 0,
+      "message": "No trades recorded",
+      "initialBalance": 10000,
+      "finalBalance": 10000,
+      "totalReturn": 0,
+      "totalPnL": 0,
+      "duration": "1.4s",
+      "candlesProcessed": 288,
+      "candlesAttempted": 288,
+      "candlesAccepted": 288,
+      "candlesRejected": 0,
+      "inputErrors": 0,
+      "errors": 0,
+      "executionErrors": 0,
+      "windowEndErrors": 0,
+      "executionComplete": true
+    },
+    "nativeFinalPositions": [],
+    "nativeTradeRows": 0,
+    "nativeConfiguration": {
+      "fingerprint": "68aba7faefdb5feb0b1f341c46efc73b0bc102cea2b42d3f191d26f7d757d906",
+      "role": "bot",
+      "settings": 24,
+      "internals": 15,
+      "settingsHash": "2d27879d288d723ed4960d9591b1aae12161c133da3a5a96d72fd0203c730bcc",
+      "internalsHash": "8ad8f985d6f62521847accd1be54f320e3e8866ba2fc7b202c9d40e0cdf3a5e8"
+    },
+    "tradeCsv": {
+      "path": "implementation/runs/candidate-05/artifacts/bundle/runs/1796159810871-34-matrix-1796159807578-0e0m-990f6a9c-711a-40cb-a9ca-b26ed43a0798/trades.csv",
+      "sha256": "393a7ae02c8a5641c4f50561168c1839855ffd39813fe6444c36c4481d51d255",
+      "lineCount": 1
+    }
+  },
+  {
+    "case": "single_descriptor",
+    "matrixPath": "implementation/runs/candidate-05/artifacts/single_descriptor/matrix-tsla-1m-RSI-conf-2026-12-01-1796159814383.json",
+    "matrixSha256": "3fea803598287eb7f4009a45563bc67f5ee0f9f31a305cf7d0fa47f17b1aa4bc",
+    "parsed": 1,
+    "failed": 0,
+    "datasetSha256": "ca7c50079437b40c16a13aad4a167c8cffc012e155a940fea2230cce346acaee",
+    "records": [
+      {
+        "name": "RSI_lockedsl0.8_def_c100",
+        "strategy": "RSI",
+        "timeframe": "1m",
+        "lockedSL": 0.8,
+        "stopLossPercent": 0.8,
+        "tiers": null,
+        "conf": 1,
+        "finalBalance": 10000,
+        "startingBalance": 10000,
+        "trades": 0,
+        "winRate": 0,
+        "netPnl": 0,
+        "fees": null,
+        "workerErrors": 0,
+        "reportPath": "/tmp/matrix-native/single_descriptor/runs/1796159814163-52-matrix-1796159811526-xa8v-b603256a-92a8-4578-a728-2adfc85efa9e/report-TSLA.json",
+        "inputAdmission": {
+          "status": "accepted",
+          "expectedCandles": 120,
+          "validatedCandles": 120,
+          "fileScopeAccepted": true,
+          "failures": []
+        },
+        "executionComplete": true,
+        "frameScope": {
+          "observationTimeframes": [
+            "1m",
+            "5m"
+          ],
+          "entryTimeframes": [
+            "1m"
+          ]
+        },
+        "exitCode": 0,
+        "exitSignal": null,
+        "workerLogPath": "/tmp/matrix-native/single_descriptor/worker-logs/matrix-1796159811526-xa8v.log",
+        "preflightFingerprint": "95ad9e391d0a77334bebf23bd4ca575f9a31f7b6cc797a5e2c9ad5493c55951e",
+        "runtimeConfiguration": {
+          "fingerprint": "ec7ae57904ba6074219e6f81907ae0a7e63b8ee8ae2c200f2b1ca133eda792eb",
+          "role": "bot",
+          "revisions": {
+            "settings": 24,
+            "internals": 15,
+            "settingsHash": "2d27879d288d723ed4960d9591b1aae12161c133da3a5a96d72fd0203c730bcc",
+            "internalsHash": "8ad8f985d6f62521847accd1be54f320e3e8866ba2fc7b202c9d40e0cdf3a5e8"
+          },
+          "descriptorPath": "/tmp/matrix-native/single_descriptor/worker-state/matrix-1796159811526-xa8v/account.json.run.json",
+          "descriptorHash": "c4a231b5b5c17a759ec436aea104ab4ee3892b3631e17041c047d1c37ee8e9ab",
+          "validation": {
+            "errors": [],
+            "warnings": [
+              "tier fee threshold cannot be statically validated for FEE_MODEL=per_share_minimum; runtime fee checks require order quantity/notional"
+            ]
+          }
+        },
+        "configuration": {
+          "fingerprint": "ec7ae57904ba6074219e6f81907ae0a7e63b8ee8ae2c200f2b1ca133eda792eb",
+          "role": "bot",
+          "settings": 24,
+          "internals": 15,
+          "settingsHash": "2d27879d288d723ed4960d9591b1aae12161c133da3a5a96d72fd0203c730bcc",
+          "internalsHash": "8ad8f985d6f62521847accd1be54f320e3e8866ba2fc7b202c9d40e0cdf3a5e8"
+        },
+        "overrideReceipt": {
+          "declared": {},
+          "generated": {
+            "strategies.soloFilter": [
+              "RSI"
+            ],
+            "confidence.minTradeConfidence": 1
+          },
+          "effective": {
+            "strategies.soloFilter": [
+              "RSI"
+            ],
+            "confidence.minTradeConfidence": 1
+          },
+          "replacedDeclared": [],
+          "resolved": {
+            "strategies.soloFilter": [
+              "RSI"
+            ],
+            "confidence.minTradeConfidence": 1
+          }
+        },
+        "validation": {
+          "errors": [],
+          "warnings": [
+            "tier fee threshold cannot be statically validated for FEE_MODEL=per_share_minimum; runtime fee checks require order quantity/notional"
+          ]
+        },
+        "coverage": {
+          "dataFile": "/tmp/matrix-native/tsla-1m.json",
+          "symbol": "TSLA",
+          "timeframe": "1m",
+          "expectedCandles": 120,
+          "validatedCandles": 120,
+          "attemptedCandles": 120,
+          "acceptedCandles": 120,
+          "rejectedCandles": 0,
+          "candlesProcessed": 120,
+          "startTimestamp": 1748959200000,
+          "endTimestamp": 1748966340000,
+          "startIso": "2025-06-03T14:00:00.000Z",
+          "endIso": "2025-06-03T15:59:00.000Z",
+          "lastAcceptedTimestamp": 1748966340000,
+          "lastAvailableTimeMs": 1748966400000,
+          "coverageMode": "single_stream",
+          "coverageBasis": "provided_rows",
+          "batchCount": 120,
+          "entryEvaluationCount": 120,
+          "complete": true
+        },
+        "streams": [
+          {
+            "dataFile": "/tmp/matrix-native/tsla-1m.json",
+            "sha256": "0446ef0668743a9853a1a3bfc310c5e47ff97586789e106d2b0fbef4ffd7bd15",
+            "declaredSymbol": "TSLA",
+            "timeframe": "1m",
+            "expectedCandles": 120,
+            "validatedCandles": 120,
+            "attemptedCandles": 120,
+            "acceptedCandles": 120,
+            "rejectedCandles": 0,
+            "candlesProcessed": 120
+          }
+        ]
+      }
+    ],
+    "nativePath": "implementation/runs/candidate-05/artifacts/single_descriptor/runs/1796159814163-52-matrix-1796159811526-xa8v-b603256a-92a8-4578-a728-2adfc85efa9e/report-TSLA.json",
+    "nativeSha256": "5ca518f52aecd289310e21a35033424dcb46e2be5654ab5db5f161fbc75255c6",
+    "nativeSummary": {
+      "totalTrades": 0,
+      "message": "No trades recorded",
+      "initialBalance": 10000,
+      "finalBalance": 10000,
+      "totalReturn": 0,
+      "totalPnL": 0,
+      "duration": "0.9s",
+      "candlesProcessed": 120,
+      "candlesAttempted": 120,
+      "candlesAccepted": 120,
+      "candlesRejected": 0,
+      "inputErrors": 0,
+      "errors": 0,
+      "executionErrors": 0,
+      "windowEndErrors": 0,
+      "executionComplete": true
+    },
+    "nativeFinalPositions": [],
+    "nativeTradeRows": 0,
+    "nativeConfiguration": {
+      "fingerprint": "ec7ae57904ba6074219e6f81907ae0a7e63b8ee8ae2c200f2b1ca133eda792eb",
+      "role": "bot",
+      "settings": 24,
+      "internals": 15,
+      "settingsHash": "2d27879d288d723ed4960d9591b1aae12161c133da3a5a96d72fd0203c730bcc",
+      "internalsHash": "8ad8f985d6f62521847accd1be54f320e3e8866ba2fc7b202c9d40e0cdf3a5e8"
+    },
+    "tradeCsv": {
+      "path": "implementation/runs/candidate-05/artifacts/single_descriptor/runs/1796159814163-52-matrix-1796159811526-xa8v-b603256a-92a8-4578-a728-2adfc85efa9e/trades.csv",
+      "sha256": "393a7ae02c8a5641c4f50561168c1839855ffd39813fe6444c36c4481d51d255",
+      "lineCount": 1
+    }
+  },
+  {
+    "case": "missing_configured_stream",
+    "matrixPath": "implementation/runs/candidate-05/artifacts/missing_configured_stream/matrix-native-streams-559f0124afca-RSI-conf-2026-12-01-1796159817368.json",
+    "matrixSha256": "5e1b2ebd8c890ea586994a6f40d0980092fa9d56d7377973c4f488471131c439",
+    "parsed": 0,
+    "failed": 1,
+    "datasetSha256": "559f0124afca4cb649716768bd8807ad9b969914cdfca0632608f724f2dc2831",
+    "records": [
+      {
+        "name": "RSI_lockedsl0.8_def_c100",
+        "strategy": "RSI",
+        "trades": null,
+        "winRate": null,
+        "netPnl": null,
+        "workerErrors": 0,
+        "reportPath": null,
+        "inputAdmission": null,
+        "frameScope": null,
+        "exitCode": null,
+        "exitSignal": null,
+        "error": "ConfigLoader: 1 validation errors: backtest.candleStreams is missing configured native stream NVDA:5m",
+        "failureStage": "worker_descriptor",
+        "workerLogPath": null,
+        "preflightFingerprint": null,
+        "runtimeConfiguration": null,
+        "configuration": null,
+        "overrideReceipt": {
+          "declared": {
+            "confidence.minTradeConfidence": 0.42,
+            "strategies.soloFilter": [
+              "MADynamicSR"
+            ],
+            "filters.atrMinPercent": 0.1
+          },
+          "generated": {
+            "strategies.soloFilter": [
+              "RSI"
+            ],
+            "confidence.minTradeConfidence": 1
+          },
+          "effective": {
+            "confidence.minTradeConfidence": 1,
+            "strategies.soloFilter": [
+              "RSI"
+            ],
+            "filters.atrMinPercent": 0.1
+          },
+          "replacedDeclared": [
+            {
+              "path": "strategies.soloFilter",
+              "declaredValue": [
+                "MADynamicSR"
+              ],
+              "generatedValue": [
+                "RSI"
+              ]
+            },
+            {
+              "path": "confidence.minTradeConfidence",
+              "declaredValue": 0.42,
+              "generatedValue": 1
+            }
+          ],
+          "resolved": null
+        },
+        "validation": null,
+        "coverage": {},
+        "streams": []
+      }
+    ]
+  },
+  {
+    "case": "native_admission_failure",
+    "matrixPath": "implementation/runs/candidate-05/artifacts/native_admission_failure/matrix-native-streams-d860bee25b2f-RSI-conf-2026-12-01-1796159820578.json",
+    "matrixSha256": "2c6f17de5e088268739a611b0c6d1cb76584e16cfa8a5f763a9b31c1682c1c1d",
+    "parsed": 0,
+    "failed": 1,
+    "datasetSha256": "d860bee25b2f49cd07ecb463ffb222e2b54b97c4d4c4bfe4a549a95bb594d891",
+    "records": [
+      {
+        "name": "RSI_lockedsl0.8_def_c100",
+        "strategy": "RSI",
+        "trades": null,
+        "winRate": null,
+        "netPnl": null,
+        "workerErrors": 0,
+        "reportPath": "/tmp/matrix-native/native_admission_failure/runs/1796159820353-133-matrix-1796159818580-qwut-30ef7496-36b7-4d36-914a-6444e45b988b/report-native-streams.json",
+        "inputAdmission": {
+          "status": "rejected",
+          "expectedCandles": 288,
+          "validatedCandles": 287,
+          "fileScopeAccepted": true,
+          "failures": [
+            {
+              "code": "invalid_field",
+              "message": "Supplied candle field is invalid",
+              "rowIndex": 0,
+              "field": "close",
+              "symbol": "TSLA",
+              "timeframe": "1m",
+              "candleFile": "/tmp/matrix-native/invalid-row-tsla-1m.json"
+            }
+          ]
+        },
+        "frameScope": {
+          "observationTimeframes": [
+            "1m",
+            "5m"
+          ],
+          "entryTimeframes": [
+            "1m"
+          ]
+        },
+        "exitCode": 1,
+        "exitSignal": null,
+        "error": "Worker exited with code 1",
+        "failureStage": "worker_report",
+        "workerLogPath": "/tmp/matrix-native/native_admission_failure/worker-logs/matrix-1796159818580-qwut.log",
+        "preflightFingerprint": null,
+        "runtimeConfiguration": null,
+        "configuration": {
+          "fingerprint": "38d6d5535289884bee639f6b0f6b488b7e93affb2c37a0f91a94dfc18678c0b5",
+          "role": "bot",
+          "settings": 24,
+          "internals": 15,
+          "settingsHash": "2d27879d288d723ed4960d9591b1aae12161c133da3a5a96d72fd0203c730bcc",
+          "internalsHash": "8ad8f985d6f62521847accd1be54f320e3e8866ba2fc7b202c9d40e0cdf3a5e8"
+        },
+        "overrideReceipt": {
+          "declared": {
+            "confidence.minTradeConfidence": 0.42,
+            "strategies.soloFilter": [
+              "MADynamicSR"
+            ],
+            "filters.atrMinPercent": 0.1
+          },
+          "generated": {
+            "strategies.soloFilter": [
+              "RSI"
+            ],
+            "confidence.minTradeConfidence": 1
+          },
+          "effective": {
+            "confidence.minTradeConfidence": 1,
+            "strategies.soloFilter": [
+              "RSI"
+            ],
+            "filters.atrMinPercent": 0.1
+          },
+          "replacedDeclared": [
+            {
+              "path": "strategies.soloFilter",
+              "declaredValue": [
+                "MADynamicSR"
+              ],
+              "generatedValue": [
+                "RSI"
+              ]
+            },
+            {
+              "path": "confidence.minTradeConfidence",
+              "declaredValue": 0.42,
+              "generatedValue": 1
+            }
+          ],
+          "resolved": {
+            "confidence.minTradeConfidence": 1,
+            "strategies.soloFilter": [
+              "RSI"
+            ],
+            "filters.atrMinPercent": 0.1
+          }
+        },
+        "validation": null,
+        "coverage": {
+          "dataFile": null,
+          "symbol": null,
+          "timeframe": null,
+          "expectedCandles": 288,
+          "validatedCandles": 287,
+          "attemptedCandles": 0,
+          "acceptedCandles": 0,
+          "rejectedCandles": 0,
+          "candlesProcessed": 0,
+          "startTimestamp": 1748959200000,
+          "endTimestamp": 1748966340000,
+          "startIso": "2025-06-03T14:00:00.000Z",
+          "endIso": "2025-06-03T15:59:00.000Z",
+          "lastAcceptedTimestamp": null,
+          "lastAvailableTimeMs": null,
+          "coverageMode": "configured_native_streams",
+          "coverageBasis": "provided_rows",
+          "batchCount": 0,
+          "entryEvaluationCount": 0,
+          "complete": false
+        },
+        "streams": [
+          {
+            "dataFile": "/tmp/matrix-native/invalid-row-tsla-1m.json",
+            "sha256": "7db3293eb5d3a1c851f2be7150975929953ef7a1831d303debe5290faed6749e",
+            "declaredSymbol": "TSLA",
+            "timeframe": "1m",
+            "expectedCandles": 120,
+            "validatedCandles": 119,
+            "attemptedCandles": 0,
+            "acceptedCandles": 0,
+            "rejectedCandles": 0,
+            "candlesProcessed": 0
+          },
+          {
+            "dataFile": "/tmp/matrix-native/tsla-5m.json",
+            "sha256": "da4394f2ffea4955fd817a7ca3144cb0002b2b9c9b7399f8f52b9d4cb5ea6375",
+            "declaredSymbol": "TSLA",
+            "timeframe": "5m",
+            "expectedCandles": 24,
+            "validatedCandles": 24,
+            "attemptedCandles": 0,
+            "acceptedCandles": 0,
+            "rejectedCandles": 0,
+            "candlesProcessed": 0
+          },
+          {
+            "dataFile": "/tmp/matrix-native/nvda-1m.json",
+            "sha256": "f29917dfa6940aea401f15616193cf14169985ebfadf4c5e189b7e533109174b",
+            "declaredSymbol": "NVDA",
+            "timeframe": "1m",
+            "expectedCandles": 120,
+            "validatedCandles": 120,
+            "attemptedCandles": 0,
+            "acceptedCandles": 0,
+            "rejectedCandles": 0,
+            "candlesProcessed": 0
+          },
+          {
+            "dataFile": "/tmp/matrix-native/nvda-5m.json",
+            "sha256": "730694827f0c64ee5e2ee2dfe03c9d130ee489e35ba2aac5cdd84659005188ed",
+            "declaredSymbol": "NVDA",
+            "timeframe": "5m",
+            "expectedCandles": 24,
+            "validatedCandles": 24,
+            "attemptedCandles": 0,
+            "acceptedCandles": 0,
+            "rejectedCandles": 0,
+            "candlesProcessed": 0
+          }
+        ]
+      }
+    ],
+    "nativePath": "implementation/runs/candidate-05/artifacts/native_admission_failure/runs/1796159820353-133-matrix-1796159818580-qwut-30ef7496-36b7-4d36-914a-6444e45b988b/report-native-streams.json",
+    "nativeSha256": "15e93a002f76642e0c54d199440e2bd02c42306389d4bd3970455caf06ea6ff9",
+    "nativeSummary": {
+      "totalTrades": 0,
+      "message": "No trades recorded",
+      "initialBalance": 10000,
+      "finalBalance": 10000,
+      "totalReturn": 0,
+      "totalPnL": 0,
+      "duration": "0.0s",
+      "candlesProcessed": 0,
+      "candlesAttempted": 0,
+      "candlesAccepted": 0,
+      "candlesRejected": 0,
+      "inputErrors": 1,
+      "errors": 1,
+      "executionErrors": 0,
+      "windowEndErrors": 0,
+      "executionComplete": false
+    },
+    "nativeFinalPositions": [],
+    "nativeTradeRows": 0,
+    "nativeConfiguration": {
+      "fingerprint": "38d6d5535289884bee639f6b0f6b488b7e93affb2c37a0f91a94dfc18678c0b5",
+      "role": "bot",
+      "settings": 24,
+      "internals": 15,
+      "settingsHash": "2d27879d288d723ed4960d9591b1aae12161c133da3a5a96d72fd0203c730bcc",
+      "internalsHash": "8ad8f985d6f62521847accd1be54f320e3e8866ba2fc7b202c9d40e0cdf3a5e8"
+    },
+    "tradeCsv": {
+      "path": "implementation/runs/candidate-05/artifacts/native_admission_failure/runs/1796159820353-133-matrix-1796159818580-qwut-30ef7496-36b7-4d36-914a-6444e45b988b/trades.csv",
+      "sha256": "393a7ae02c8a5641c4f50561168c1839855ffd39813fe6444c36c4481d51d255",
+      "lineCount": 1
+    }
+  }
+]

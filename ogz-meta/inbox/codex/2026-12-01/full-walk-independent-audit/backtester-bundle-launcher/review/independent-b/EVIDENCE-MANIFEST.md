@@ -1,0 +1,7 @@
+Source: the parent-released frozen implementation and nonzero-acceptance packets, and the previously frozen d512 source snapshots. Date: 2026-12-01 UTC. Author: `/root/pine_complete_b`.
+
+Why kept: independently assess actual native handoff, final consumer refusal/admission evidence, source identity differences, observed nonzero accounting, unsuccessful attempts, and the two unresolved campaign/stop-report issues. Preserve the earlier independent source freeze and later author-exposure timing.
+
+`EVIDENCE-ASSESSMENT.md` is the readable outcome. `EVIDENCE-READ-MANIFEST.json` records exact reading coverage and identities. `EVIDENCE-VALIDATION.json` records the 496-artifact implementation validation, attempt identities, decoded exports and restoration-base checks. `EVIDENCE-OUTCOMES.json` and `EVIDENCE-CONSUMERS.json` retain selected actual results. `EVIDENCE-SOURCE-RECONCILIATION.diff` preserves source-version differences. `NONZERO-EVIDENCE-VALIDATION.json` records the 133-artifact validation, original-byte reuse, actual statuses and independent accounting arithmetic. `EVIDENCE-FREEZE.json` hashes this separate evidence phase; it does not replace `FREEZE.json` or rewrite the source-first conclusion.
+
+All new writes remain in this assigned review directory. No source imports, new worker/test runs, providers, real state, production/configuration/runtime mutations or git writes occurred in this assessment. Supporting byte validation is distinct from complete substantive reading of every large artifact. Both R1 and R2 remain open at this freeze.

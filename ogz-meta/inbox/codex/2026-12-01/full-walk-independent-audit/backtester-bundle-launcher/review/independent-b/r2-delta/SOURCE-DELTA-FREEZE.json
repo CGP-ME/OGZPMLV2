@@ -1,0 +1,91 @@
+{
+  "createdAt": "2026-12-01T22:12:23.757312+00:00",
+  "phase": "R2 source first; no stop-receipt author packet read",
+  "candidateTree": "b538d29c316fd5ba30b70225a51197c408449358",
+  "artifacts": [
+    {
+      "path": "COMPANION-IDENTITIES.json",
+      "sha256": "7eae5ff11cb0ec369eb15d94d11506e972e0194c1d0f88b128c92569040a32f5",
+      "bytes": 1407,
+      "lines": 51
+    },
+    {
+      "path": "FINAL-CANDIDATE-PIN-01.json",
+      "sha256": "821534aabba51f304288dc434ccf5f6db6812f04e10975f9b0786d1cebf4d311",
+      "bytes": 1100,
+      "lines": 28
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "a26e5935a1f8633cff7869eaf902d58849eb353d487b6ede08ab7f3dd277ae6a",
+      "bytes": 792,
+      "lines": 3
+    },
+    {
+      "path": "SOURCE-DELTA-CONCLUSION.md",
+      "sha256": "0588cd6fc1fbce131767a908d69c0ed278b1ec668d6f1d9f7221fef79558a874",
+      "bytes": 6889,
+      "lines": 21
+    },
+    {
+      "path": "SOURCE-READ-MANIFEST.json",
+      "sha256": "6ec38676a74aae7ae8f632dbadf1daa68c48a455b380df7acc895c84cf64cd61",
+      "bytes": 9354,
+      "lines": 294
+    },
+    {
+      "path": "candidate.diff",
+      "sha256": "c0dc6df89cce35b15944b134760dd3b25a9276d965d20364fd80cb882ab2e5b5",
+      "bytes": 10631,
+      "lines": 177
+    },
+    {
+      "path": "source/core/BacktestRunner.js",
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "bytes": 45234,
+      "lines": 830
+    },
+    {
+      "path": "source/core/ExitContractManager.js",
+      "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+      "bytes": 47331,
+      "lines": 1110
+    },
+    {
+      "path": "source/foundation/ConfigLoader.js",
+      "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+      "bytes": 270380,
+      "lines": 4706
+    },
+    {
+      "path": "source/run-empire-v2.js",
+      "sha256": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+      "bytes": 190903,
+      "lines": 4049
+    },
+    {
+      "path": "source/tools/backtest-worker-env.js",
+      "sha256": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+      "bytes": 10136,
+      "lines": 240
+    },
+    {
+      "path": "source/tools/campaign-integrity.js",
+      "sha256": "c139a0e6cfc16078ce6e492cdc69dd5d5e4f9f207199ae77f0c706b1a38f7029",
+      "bytes": 34345,
+      "lines": 715
+    },
+    {
+      "path": "source/tools/matrix-sweep.js",
+      "sha256": "df9016ea62a5faf74907867007bdba9022f0ee013efb2c6f1c7a611e9f7e0579",
+      "bytes": 61015,
+      "lines": 1347
+    },
+    {
+      "path": "source/tools/strategy-lab.js",
+      "sha256": "57f7dac582243a0225b3310c345c5c71eb52dab77a01fcd14e2a1942973c7582",
+      "bytes": 21416,
+      "lines": 589
+    }
+  ]
+}

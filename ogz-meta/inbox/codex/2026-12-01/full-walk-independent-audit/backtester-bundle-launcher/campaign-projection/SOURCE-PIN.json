@@ -1,0 +1,207 @@
+{
+  "createdUtc": "2026-12-01T21:58:38.482271+00:00",
+  "branch": "codex/archive-legacy-env",
+  "headAtFinalSourceCheck": "b945efe24bd871c379488f3dcc0df92a95c0c8e9",
+  "checkoutIsClean": false,
+  "headQualification": "Inherited dirty dependencies and concurrent parent documentation/CSV delivery remain separate from this scoped source change.",
+  "assignedSource": {
+    "path": "tools/weekend-campaign-gauntlet.js",
+    "sha256": "1db8c9b0a318fa3601a46400fdb51a2375b650d6336483e93299a453d7c0bf00",
+    "bytes": 42516,
+    "lines": 1209
+  },
+  "baselineSha256": "dfe1968f3e838b86477df090c64b1394f5754ee6d7502401d88c6f95d3e14494",
+  "candidateGitBlobIdCalculatedWithoutWritingGit": "3742c9edb79b55b52984e725a7f943af1645d267",
+  "patch": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/campaign-projection/candidate.patch",
+    "sha256": "33bb7c4ac85b1c03b2dad524b9250b868a0c3a3f2541f59c2b7085dd651211d7",
+    "bytes": 533,
+    "lines": 13
+  },
+  "changedSourcesFromDiagnosticBaselineToCandidate": [
+    "tools/weekend-campaign-gauntlet.js"
+  ],
+  "exactChange": "Copy stamp.symbol and stamp.timeframe into every run.dataParity projection; no other source-byte change.",
+  "pinnedWorkingDependencies": [
+    {
+      "path": "tools/campaign-integrity.js",
+      "sha256": "c139a0e6cfc16078ce6e492cdc69dd5d5e4f9f207199ae77f0c706b1a38f7029",
+      "bytes": 34345,
+      "lines": 715
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "sha256": "a20614982e10254e5e0ed4c6ecb6e30a8252c7bbdbe4e6258a44c83af1a12d5c",
+      "bytes": 58990,
+      "lines": 1318
+    },
+    {
+      "path": "tools/strategy-lab.js",
+      "sha256": "57f7dac582243a0225b3310c345c5c71eb52dab77a01fcd14e2a1942973c7582",
+      "bytes": 21416,
+      "lines": 589
+    },
+    {
+      "path": "tools/backtest-worker-env.js",
+      "sha256": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+      "bytes": 10136,
+      "lines": 240
+    },
+    {
+      "path": "tools/data-parity-check.js",
+      "sha256": "3175a4de03c084fa435af94f94a3013714bb6029a62b6e301bf021913117c069",
+      "bytes": 20191,
+      "lines": 568
+    }
+  ],
+  "restoredCommittedDependencyRef": "cbd102c8cf1d114942a49f08e66f9479961269f8",
+  "sourcePackDependencies": [
+    {
+      "path": "config/internals.json",
+      "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "origin": "committed cbd102c8cf1d114942a49f08e66f9479961269f8"
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+      "origin": "committed cbd102c8cf1d114942a49f08e66f9479961269f8"
+    },
+    {
+      "path": "core/ExitContractManager.js",
+      "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+      "origin": "committed cbd102c8cf1d114942a49f08e66f9479961269f8"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+      "origin": "committed cbd102c8cf1d114942a49f08e66f9479961269f8"
+    },
+    {
+      "path": "core/StateManager.js",
+      "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+      "origin": "committed cbd102c8cf1d114942a49f08e66f9479961269f8"
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+      "origin": "committed cbd102c8cf1d114942a49f08e66f9479961269f8"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "sha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+      "origin": "committed cbd102c8cf1d114942a49f08e66f9479961269f8"
+    },
+    {
+      "path": "core/dto/DecisionLedgerSchema.js",
+      "sha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+      "origin": "committed cbd102c8cf1d114942a49f08e66f9479961269f8"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+      "origin": "committed cbd102c8cf1d114942a49f08e66f9479961269f8"
+    },
+    {
+      "path": "modules/DonchianBreakout.js",
+      "sha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+      "origin": "committed cbd102c8cf1d114942a49f08e66f9479961269f8"
+    },
+    {
+      "path": "modules/EMATrendRetest.js",
+      "sha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+      "origin": "committed cbd102c8cf1d114942a49f08e66f9479961269f8"
+    },
+    {
+      "path": "modules/PropSafeEMAPullback.js",
+      "sha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+      "origin": "committed cbd102c8cf1d114942a49f08e66f9479961269f8"
+    },
+    {
+      "path": "modules/RSI2MeanReversion.js",
+      "sha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+      "origin": "committed cbd102c8cf1d114942a49f08e66f9479961269f8"
+    },
+    {
+      "path": "modules/TimeSeriesMomentum.js",
+      "sha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+      "origin": "committed cbd102c8cf1d114942a49f08e66f9479961269f8"
+    },
+    {
+      "path": "ogz-meta/pipeline-phase10-statemachine.js",
+      "sha256": "2c47c7c5254f91c8a8b8ce2cddbb9168bafe2a5b68957e137b78f3af15625936",
+      "origin": "committed cbd102c8cf1d114942a49f08e66f9479961269f8"
+    },
+    {
+      "path": "ogz-meta/specs/decision-ledger-schema.json",
+      "sha256": "cea623e917bf5e5a89e23b5b01b2ee3ab1b23860261d605dced1028a3b1fa0ba",
+      "origin": "committed cbd102c8cf1d114942a49f08e66f9479961269f8"
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "sha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+      "origin": "committed cbd102c8cf1d114942a49f08e66f9479961269f8"
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "sha256": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689",
+      "origin": "committed cbd102c8cf1d114942a49f08e66f9479961269f8"
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "sha256": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a",
+      "origin": "committed cbd102c8cf1d114942a49f08e66f9479961269f8"
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "sha256": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43",
+      "origin": "committed cbd102c8cf1d114942a49f08e66f9479961269f8"
+    },
+    {
+      "path": "tools/data-parity-check.js",
+      "sha256": "3175a4de03c084fa435af94f94a3013714bb6029a62b6e301bf021913117c069",
+      "origin": "committed cbd102c8cf1d114942a49f08e66f9479961269f8"
+    },
+    {
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "sha256": "00d124bbf097343878fd163b15f3ca817595393a67f5691f9e1326b1dfab9644",
+      "origin": "committed cbd102c8cf1d114942a49f08e66f9479961269f8"
+    },
+    {
+      "path": "tools/weekend-campaign-gauntlet.js",
+      "sha256": "1db8c9b0a318fa3601a46400fdb51a2375b650d6336483e93299a453d7c0bf00",
+      "origin": "assigned two-line working source correction; exact candidate bytes preserved in source-candidate-v1.json"
+    },
+    {
+      "path": "tools/campaign-integrity.js",
+      "sha256": "c139a0e6cfc16078ce6e492cdc69dd5d5e4f9f207199ae77f0c706b1a38f7029",
+      "origin": "captured working source; immutable candidate dependencies or assigned baseline"
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "sha256": "a20614982e10254e5e0ed4c6ecb6e30a8252c7bbdbe4e6258a44c83af1a12d5c",
+      "origin": "captured working source; immutable candidate dependencies or assigned baseline"
+    },
+    {
+      "path": "tools/strategy-lab.js",
+      "sha256": "57f7dac582243a0225b3310c345c5c71eb52dab77a01fcd14e2a1942973c7582",
+      "origin": "captured working source; immutable candidate dependencies or assigned baseline"
+    },
+    {
+      "path": "tools/backtest-worker-env.js",
+      "sha256": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+      "origin": "captured working source; immutable candidate dependencies or assigned baseline"
+    }
+  ],
+  "fixtureConfigOverride": {
+    "path": "config/internals.json",
+    "field": "tooling.matrixSweep.dataShortcuts.tsla",
+    "value": "/tmp/matrix-native/tsla-1m.json",
+    "scope": "Disposable isolated source only",
+    "beforeSha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+    "afterSha256": "b32f8e6f9a2c2706359afbb1a8edbf28e5de4f6856e83bac464086fdb6853d99"
+  },
+  "sourceReadRecord": "SOURCE-BEFORE.json; additional final reads gauntlet 889-978 and 1059-1096, parity 451-524, integrity 437-489,583-606,636-660. Source-pack custody does not claim complete review of restored dependencies.",
+  "trackedStatusAtFreeze": " M CHANGELOG.md\n M config/internals.json\n M config/settings.json\n M core/ExitContractManager.js\n M core/OrderExecutor.js\n M core/StateManager.js\n M core/StrategyOrchestrator.js\n M core/TradingLoop.js\n M core/dto/DecisionLedgerSchema.js\n M foundation/ConfigLoader.js\n M modules/DonchianBreakout.js\n M modules/EMATrendRetest.js\n M modules/PropSafeEMAPullback.js\n M modules/RSI2MeanReversion.js\n M modules/TimeSeriesMomentum.js\n M ogzprime-ssl-server.js\n M test/mercury-astra-challenger.test.js\n M test/session-router-fail-safe.test.js\n M test/trade-replay-capture-contract.test.js\n M tools/campaign-integrity.js\n M tools/matrix-sweep.js\n M tools/strategy-lab.js\n M tools/weekend-campaign-gauntlet.js\n M trai_brain/mercury-bridge/react-loop.js\n",
+  "deliveryOwner": "Parent and independent B; author made no git mutations, commit, push or runtime activation.",
+  "laterSeparateSourceWork": "Parent notified this author after the attempts that C is authoring a separate Matrix stop-receipt correction. No later source revision is claimed by these attempt receipts; the saved source packs remain authoritative."
+}

@@ -1,0 +1,3571 @@
+{
+  "createdAt": "2026-12-01T21:49:53.163074+00:00",
+  "method": "Static standard-library parsing/hash checks only; no target-module execution or new runtime probe. Attempt set is fixed by released FREEZE.json, excluding later un-released work.",
+  "upstreamFreezeSha256": "ecbb7420399d64c51c670cc152404fcc5019daed760df5686664eba134d877cb",
+  "upstreamArtifactCount": 496,
+  "upstreamArtifactBytes": 105918062,
+  "upstreamMismatches": [],
+  "attempts": [
+    {
+      "name": "baseline-01",
+      "receiptSha256": "b3999e62273d46e7d843175c42c360de78a3990cca41c6c9200c3e566de1dfba",
+      "exitStatus": 0,
+      "preparationExitStatus": null,
+      "timeout": null,
+      "sourcesBefore": {
+        "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+        "test/helpers/require-isolation.cjs": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+        "tools/backtest-worker-env.js": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+        "tools/campaign-integrity.js": "43480f6a456ec9bcd4d2f0ebeef7fc6f22fd9c403743518ba8e3a48fe76f9bbf",
+        "tools/matrix-sweep.js": "66fd5987c21e7c3dda5f3fd20b5888b193f3b1be30e5f7e871a0d77db27e043b",
+        "tools/strategy-lab.js": "d3a9d6dd1de8003d92bc1e775634062386fa87b97847bfff645ba4cf6b146e31"
+      },
+      "sourcesUnchanged": true,
+      "checks": [],
+      "caseResults": [
+        {
+          "stdoutLine": 58,
+          "name": "single",
+          "exitCode": 0,
+          "signal": null,
+          "error": null,
+          "reportPath": "/tmp/matrix-native/single/matrix-tsla-1m-RSI-conf-2026-12-01-1796158805075.json",
+          "parsed": 1,
+          "failed": 0
+        },
+        {
+          "stdoutLine": 103,
+          "name": "bundle",
+          "exitCode": 1,
+          "signal": null,
+          "error": null,
+          "reportPath": null,
+          "parsed": null,
+          "failed": null
+        }
+      ],
+      "observations": [],
+      "fixtureResult": {
+        "stdoutLine": 104,
+        "stage": "baseline",
+        "results": [
+          {
+            "name": "single",
+            "exitCode": 0,
+            "signal": null,
+            "error": null,
+            "reportPath": "/tmp/matrix-native/single/matrix-tsla-1m-RSI-conf-2026-12-01-1796158805075.json",
+            "parsed": 1,
+            "failed": 0
+          },
+          {
+            "name": "bundle",
+            "exitCode": 1,
+            "signal": null,
+            "error": null,
+            "reportPath": null,
+            "parsed": null,
+            "failed": null
+          }
+        ],
+        "actualWorkers": true,
+        "parityNotClaimed": true
+      },
+      "artifactLines": 6,
+      "artifactMatches": 6,
+      "artifactErrors": [],
+      "restorationChecks": [
+        {
+          "path": "config/internals.json",
+          "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "config/settings.json",
+          "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/ExitContractManager.js",
+          "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/StateManager.js",
+          "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/TradingLoop.js",
+          "sha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/dto/DecisionLedgerSchema.js",
+          "sha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "foundation/ConfigLoader.js",
+          "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/DonchianBreakout.js",
+          "sha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/EMATrendRetest.js",
+          "sha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/PropSafeEMAPullback.js",
+          "sha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/RSI2MeanReversion.js",
+          "sha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/TimeSeriesMomentum.js",
+          "sha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogz-meta/pipeline-phase10-statemachine.js",
+          "sha256": "9a2a51c9f2f473c406534eb340dee598f61372144ea1607dbbe40d72f9cd4fa0",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogz-meta/specs/decision-ledger-schema.json",
+          "sha256": "cea623e917bf5e5a89e23b5b01b2ee3ab1b23860261d605dced1028a3b1fa0ba",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogzprime-ssl-server.js",
+          "sha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/mercury-astra-challenger.test.js",
+          "sha256": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/session-router-fail-safe.test.js",
+          "sha256": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/trade-replay-capture-contract.test.js",
+          "sha256": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "trai_brain/mercury-bridge/react-loop.js",
+          "sha256": "00d124bbf097343878fd163b15f3ca817595393a67f5691f9e1326b1dfab9644",
+          "matchesRecordedHashAndGitBase": true
+        }
+      ],
+      "consumerInputChecks": [],
+      "stdout.log": {
+        "sha256": "a5d45dbb80d04ed588e372be284ece093111e552caffc86cae5a53a06945b381",
+        "bytes": 469559,
+        "lines": 104
+      },
+      "stderr.log": {
+        "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+        "bytes": 94,
+        "lines": 1
+      },
+      "identityMismatches": []
+    },
+    {
+      "name": "candidate-01",
+      "receiptSha256": "2b1bd2ecec4e9caf39484a114af6366d139e64fde6b4f69d6820e1e776508c4c",
+      "exitStatus": 1,
+      "preparationExitStatus": null,
+      "timeout": null,
+      "sourcesBefore": null,
+      "sourcesUnchanged": true,
+      "checks": [],
+      "caseResults": [],
+      "observations": [],
+      "fixtureResult": null,
+      "artifactLines": 0,
+      "artifactMatches": 0,
+      "artifactErrors": [],
+      "restorationChecks": [],
+      "consumerInputChecks": [],
+      "stdout.log": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0,
+        "lines": 0
+      },
+      "stderr.log": {
+        "sha256": "6b93092034343a6828da9eb31c813e0091107e2db07db27768a34011bd8b05f8",
+        "bytes": 1161,
+        "lines": 13
+      },
+      "identityMismatches": []
+    },
+    {
+      "name": "candidate-02",
+      "receiptSha256": "ec8a05e72f32f4697f736bba97647c2449cdaa2bfbb6b6bf47ec7786f8094049",
+      "exitStatus": 1,
+      "preparationExitStatus": null,
+      "timeout": null,
+      "sourcesBefore": {
+        "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+        "test/helpers/require-isolation.cjs": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+        "tools/backtest-worker-env.js": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+        "tools/campaign-integrity.js": "f791df60378b17b947a6bae1862af475860ee30f30210a4ee314a090a4f250a4",
+        "tools/matrix-sweep.js": "5934cfe2e6eba7dea104a751749624f2c589e5897b5e66a403a145c92b7f34dd",
+        "tools/strategy-lab.js": "57f7dac582243a0225b3310c345c5c71eb52dab77a01fcd14e2a1942973c7582"
+      },
+      "sourcesUnchanged": true,
+      "checks": [],
+      "caseResults": [
+        {
+          "stdoutLine": 45,
+          "name": "single",
+          "exitCode": 1,
+          "signal": null,
+          "error": null,
+          "reportPath": "/tmp/matrix-native/single/matrix-tsla-1m-RSI-conf-2026-12-01-1796159315174.json",
+          "parsed": 0,
+          "failed": 1
+        }
+      ],
+      "observations": [],
+      "fixtureResult": null,
+      "artifactLines": 1,
+      "artifactMatches": 0,
+      "artifactErrors": [
+        {
+          "line": 46,
+          "error": "Unterminated string starting at: line 1 column 59 (char 58)"
+        }
+      ],
+      "restorationChecks": [
+        {
+          "path": "config/internals.json",
+          "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "config/settings.json",
+          "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/ExitContractManager.js",
+          "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/StateManager.js",
+          "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/TradingLoop.js",
+          "sha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/dto/DecisionLedgerSchema.js",
+          "sha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "foundation/ConfigLoader.js",
+          "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/DonchianBreakout.js",
+          "sha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/EMATrendRetest.js",
+          "sha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/PropSafeEMAPullback.js",
+          "sha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/RSI2MeanReversion.js",
+          "sha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/TimeSeriesMomentum.js",
+          "sha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogz-meta/pipeline-phase10-statemachine.js",
+          "sha256": "9a2a51c9f2f473c406534eb340dee598f61372144ea1607dbbe40d72f9cd4fa0",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogz-meta/specs/decision-ledger-schema.json",
+          "sha256": "cea623e917bf5e5a89e23b5b01b2ee3ab1b23860261d605dced1028a3b1fa0ba",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogzprime-ssl-server.js",
+          "sha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/mercury-astra-challenger.test.js",
+          "sha256": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/session-router-fail-safe.test.js",
+          "sha256": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/trade-replay-capture-contract.test.js",
+          "sha256": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "trai_brain/mercury-bridge/react-loop.js",
+          "sha256": "00d124bbf097343878fd163b15f3ca817595393a67f5691f9e1326b1dfab9644",
+          "matchesRecordedHashAndGitBase": true
+        }
+      ],
+      "consumerInputChecks": [],
+      "stdout.log": {
+        "sha256": "cce3864af96f0cc31a799a3dd7652bb8e39a58b3cacbd15571b6e9f37696527f",
+        "bytes": 70981,
+        "lines": 46
+      },
+      "stderr.log": {
+        "sha256": "853a06ea22122fa0f6bb8b9f955bbaa3eac1e0c5560070151494cb2e14ff7449",
+        "bytes": 1262,
+        "lines": 28
+      },
+      "identityMismatches": []
+    },
+    {
+      "name": "candidate-03",
+      "receiptSha256": "9fd0cd9d6e4312f812b774f0e54d589cf00f006684cbabd07202705c09736449",
+      "exitStatus": 1,
+      "preparationExitStatus": null,
+      "timeout": null,
+      "sourcesBefore": {
+        "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+        "test/helpers/require-isolation.cjs": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+        "tools/backtest-worker-env.js": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+        "tools/campaign-integrity.js": "f791df60378b17b947a6bae1862af475860ee30f30210a4ee314a090a4f250a4",
+        "tools/matrix-sweep.js": "5934cfe2e6eba7dea104a751749624f2c589e5897b5e66a403a145c92b7f34dd",
+        "tools/strategy-lab.js": "57f7dac582243a0225b3310c345c5c71eb52dab77a01fcd14e2a1942973c7582"
+      },
+      "sourcesUnchanged": true,
+      "checks": [],
+      "caseResults": [
+        {
+          "stdoutLine": 45,
+          "name": "single",
+          "exitCode": 1,
+          "signal": null,
+          "error": null,
+          "reportPath": "/tmp/matrix-native/single/matrix-tsla-1m-RSI-conf-2026-12-01-1796159365150.json",
+          "parsed": 0,
+          "failed": 1
+        }
+      ],
+      "observations": [],
+      "fixtureResult": null,
+      "artifactLines": 6,
+      "artifactMatches": 6,
+      "artifactErrors": [],
+      "restorationChecks": [
+        {
+          "path": "config/internals.json",
+          "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "config/settings.json",
+          "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/ExitContractManager.js",
+          "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/StateManager.js",
+          "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/TradingLoop.js",
+          "sha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/dto/DecisionLedgerSchema.js",
+          "sha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "foundation/ConfigLoader.js",
+          "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/DonchianBreakout.js",
+          "sha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/EMATrendRetest.js",
+          "sha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/PropSafeEMAPullback.js",
+          "sha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/RSI2MeanReversion.js",
+          "sha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/TimeSeriesMomentum.js",
+          "sha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogz-meta/pipeline-phase10-statemachine.js",
+          "sha256": "9a2a51c9f2f473c406534eb340dee598f61372144ea1607dbbe40d72f9cd4fa0",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogz-meta/specs/decision-ledger-schema.json",
+          "sha256": "cea623e917bf5e5a89e23b5b01b2ee3ab1b23860261d605dced1028a3b1fa0ba",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogzprime-ssl-server.js",
+          "sha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/mercury-astra-challenger.test.js",
+          "sha256": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/session-router-fail-safe.test.js",
+          "sha256": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/trade-replay-capture-contract.test.js",
+          "sha256": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "tools/data-parity-check.js",
+          "sha256": "e4b8dbe9295c8402297b359a54c59bf0b4b2f380ad62f70e03988e173f084f31",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "trai_brain/mercury-bridge/react-loop.js",
+          "sha256": "00d124bbf097343878fd163b15f3ca817595393a67f5691f9e1326b1dfab9644",
+          "matchesRecordedHashAndGitBase": true
+        }
+      ],
+      "consumerInputChecks": [],
+      "stdout.log": {
+        "sha256": "d62bcae24dba64f32498fed073c9b4d91a0c505b6a827ec59d80764c3ec9ed30",
+        "bytes": 414846,
+        "lines": 51
+      },
+      "stderr.log": {
+        "sha256": "a32b004fb837277feb346564911b52567f23c566c0a5d8eec77c87cd67856aba",
+        "bytes": 1262,
+        "lines": 28
+      },
+      "identityMismatches": []
+    },
+    {
+      "name": "candidate-04",
+      "receiptSha256": "2ed72114bce7bfec699369bd9c4fb0829e20591f486269e4829b3651126bd43d",
+      "exitStatus": 1,
+      "preparationExitStatus": null,
+      "timeout": null,
+      "sourcesBefore": {
+        "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+        "test/helpers/require-isolation.cjs": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+        "tools/backtest-worker-env.js": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+        "tools/campaign-integrity.js": "e4b7f6a6db6a0695d4a0dd5699e2ef5ac00033a7b16903397233551f0531da3d",
+        "tools/matrix-sweep.js": "42e5a6fbb77f0eeec159c42699e9d57c0a673de23ca93a8a9850111f8f7327b4",
+        "tools/strategy-lab.js": "57f7dac582243a0225b3310c345c5c71eb52dab77a01fcd14e2a1942973c7582"
+      },
+      "sourcesUnchanged": true,
+      "checks": [
+        {
+          "stdoutLine": 193,
+          "name": "conflicting_data"
+        },
+        {
+          "stdoutLine": 195,
+          "name": "duplicate_descriptor"
+        },
+        {
+          "stdoutLine": 197,
+          "name": "missing_descriptor_value"
+        },
+        {
+          "stdoutLine": 199,
+          "name": "missing_explicit_profile"
+        },
+        {
+          "stdoutLine": 330,
+          "name": "native_failure_diagnostics_persist"
+        },
+        {
+          "stdoutLine": 332,
+          "name": "actual_native_bundle_receipt"
+        },
+        {
+          "stdoutLine": 333,
+          "name": "missing_stream"
+        },
+        {
+          "stdoutLine": 334,
+          "name": "duplicate_stream"
+        },
+        {
+          "stdoutLine": 335,
+          "name": "wrong_input_hash"
+        },
+        {
+          "stdoutLine": 336,
+          "name": "wrong_configuration"
+        },
+        {
+          "stdoutLine": 337,
+          "name": "count_mismatch"
+        },
+        {
+          "stdoutLine": 338,
+          "name": "incomplete_execution"
+        },
+        {
+          "stdoutLine": 339,
+          "name": "null_stream"
+        },
+        {
+          "stdoutLine": 340,
+          "name": "order_independent_matching"
+        },
+        {
+          "stdoutLine": 341,
+          "name": "immutable_receipt_hash_mismatch"
+        },
+        {
+          "stdoutLine": 342,
+          "name": "legacy_three_argument_report_reader"
+        },
+        {
+          "stdoutLine": 343,
+          "name": "failed_native_report_evidence_retained"
+        },
+        {
+          "stdoutLine": 344,
+          "name": "missing_parity_refused"
+        }
+      ],
+      "caseResults": [
+        {
+          "stdoutLine": 58,
+          "name": "single",
+          "exitCode": 0,
+          "signal": null,
+          "error": null,
+          "reportPath": "/tmp/matrix-native/single/matrix-tsla-1m-RSI-conf-2026-12-01-1796159610465.json",
+          "parsed": 1,
+          "failed": 0
+        },
+        {
+          "stdoutLine": 121,
+          "name": "bundle",
+          "exitCode": 0,
+          "signal": null,
+          "error": null,
+          "reportPath": "/tmp/matrix-native/bundle/matrix-native-streams-6a58177c6786-RSI-conf-2026-12-01-1796159614194.json",
+          "parsed": 1,
+          "failed": 0
+        },
+        {
+          "stdoutLine": 184,
+          "name": "single_descriptor",
+          "exitCode": 0,
+          "signal": null,
+          "error": null,
+          "reportPath": "/tmp/matrix-native/single_descriptor/matrix-tsla-1m-RSI-conf-2026-12-01-1796159617656.json",
+          "parsed": 1,
+          "failed": 0
+        },
+        {
+          "stdoutLine": 208,
+          "name": "malformed_descriptor",
+          "exitCode": 1,
+          "signal": null,
+          "error": null,
+          "reportPath": null,
+          "parsed": null,
+          "failed": null
+        },
+        {
+          "stdoutLine": 217,
+          "name": "unknown_identity_field",
+          "exitCode": 1,
+          "signal": null,
+          "error": null,
+          "reportPath": null,
+          "parsed": null,
+          "failed": null
+        },
+        {
+          "stdoutLine": 260,
+          "name": "missing_configured_stream",
+          "exitCode": 1,
+          "signal": null,
+          "error": null,
+          "reportPath": "/tmp/matrix-native/missing_configured_stream/matrix-native-streams-559f0124afca-RSI-conf-2026-12-01-1796159620661.json",
+          "parsed": 0,
+          "failed": 1
+        },
+        {
+          "stdoutLine": 271,
+          "name": "duplicate_declared_stream",
+          "exitCode": 1,
+          "signal": null,
+          "error": null,
+          "reportPath": null,
+          "parsed": null,
+          "failed": null
+        },
+        {
+          "stdoutLine": 280,
+          "name": "unavailable_file",
+          "exitCode": 1,
+          "signal": null,
+          "error": null,
+          "reportPath": null,
+          "parsed": null,
+          "failed": null
+        },
+        {
+          "stdoutLine": 323,
+          "name": "native_admission_failure",
+          "exitCode": 1,
+          "signal": null,
+          "error": null,
+          "reportPath": "/tmp/matrix-native/native_admission_failure/matrix-native-streams-d860bee25b2f-RSI-conf-2026-12-01-1796159623967.json",
+          "parsed": 0,
+          "failed": 1
+        }
+      ],
+      "observations": [],
+      "fixtureResult": null,
+      "artifactLines": 29,
+      "artifactMatches": 29,
+      "artifactErrors": [],
+      "restorationChecks": [
+        {
+          "path": "config/internals.json",
+          "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "config/settings.json",
+          "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/ExitContractManager.js",
+          "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/StateManager.js",
+          "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/TradingLoop.js",
+          "sha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/dto/DecisionLedgerSchema.js",
+          "sha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "foundation/ConfigLoader.js",
+          "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/DonchianBreakout.js",
+          "sha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/EMATrendRetest.js",
+          "sha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/PropSafeEMAPullback.js",
+          "sha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/RSI2MeanReversion.js",
+          "sha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/TimeSeriesMomentum.js",
+          "sha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogz-meta/pipeline-phase10-statemachine.js",
+          "sha256": "9a2a51c9f2f473c406534eb340dee598f61372144ea1607dbbe40d72f9cd4fa0",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogz-meta/specs/decision-ledger-schema.json",
+          "sha256": "cea623e917bf5e5a89e23b5b01b2ee3ab1b23860261d605dced1028a3b1fa0ba",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogzprime-ssl-server.js",
+          "sha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/mercury-astra-challenger.test.js",
+          "sha256": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/session-router-fail-safe.test.js",
+          "sha256": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/trade-replay-capture-contract.test.js",
+          "sha256": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "tools/data-parity-check.js",
+          "sha256": "e4b8dbe9295c8402297b359a54c59bf0b4b2f380ad62f70e03988e173f084f31",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "trai_brain/mercury-bridge/react-loop.js",
+          "sha256": "00d124bbf097343878fd163b15f3ca817595393a67f5691f9e1326b1dfab9644",
+          "matchesRecordedHashAndGitBase": true
+        }
+      ],
+      "consumerInputChecks": [],
+      "stdout.log": {
+        "sha256": "3ab0b481c73fe4e71ba60a81cedf6aa38dc8b07dd708dae0ac720a2bbfa0b19a",
+        "bytes": 1989939,
+        "lines": 344
+      },
+      "stderr.log": {
+        "sha256": "0758844c154f073448f9e988b9408cf100b75074d0863ab3263012da4e972fad",
+        "bytes": 972,
+        "lines": 9
+      },
+      "identityMismatches": []
+    },
+    {
+      "name": "candidate-05",
+      "receiptSha256": "fcadd6b6b05d787dfe74622b1ec167aaa563157193a6dbc91ae0d8ef00cdfee9",
+      "exitStatus": 0,
+      "preparationExitStatus": null,
+      "timeout": null,
+      "sourcesBefore": {
+        "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+        "test/helpers/require-isolation.cjs": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+        "tools/backtest-worker-env.js": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+        "tools/campaign-integrity.js": "437319539631301512b04a5ad93299e15be47dd57a7ec25defb6f4c3a360c355",
+        "tools/matrix-sweep.js": "56a42589e794739133925f0bfafbd98f81a4ec45ca9aaf0d5a38f129df808557",
+        "tools/strategy-lab.js": "57f7dac582243a0225b3310c345c5c71eb52dab77a01fcd14e2a1942973c7582"
+      },
+      "sourcesUnchanged": true,
+      "checks": [
+        {
+          "stdoutLine": 193,
+          "name": "conflicting_data"
+        },
+        {
+          "stdoutLine": 195,
+          "name": "duplicate_descriptor"
+        },
+        {
+          "stdoutLine": 197,
+          "name": "missing_descriptor_value"
+        },
+        {
+          "stdoutLine": 199,
+          "name": "missing_explicit_profile"
+        },
+        {
+          "stdoutLine": 330,
+          "name": "native_failure_diagnostics_persist"
+        },
+        {
+          "stdoutLine": 345,
+          "name": "actual_native_bundle_receipt"
+        },
+        {
+          "stdoutLine": 346,
+          "name": "missing_stream"
+        },
+        {
+          "stdoutLine": 347,
+          "name": "duplicate_stream"
+        },
+        {
+          "stdoutLine": 348,
+          "name": "wrong_input_hash"
+        },
+        {
+          "stdoutLine": 349,
+          "name": "wrong_configuration"
+        },
+        {
+          "stdoutLine": 350,
+          "name": "count_mismatch"
+        },
+        {
+          "stdoutLine": 351,
+          "name": "incomplete_execution"
+        },
+        {
+          "stdoutLine": 352,
+          "name": "null_stream"
+        },
+        {
+          "stdoutLine": 353,
+          "name": "order_independent_matching"
+        },
+        {
+          "stdoutLine": 354,
+          "name": "immutable_receipt_hash_mismatch"
+        },
+        {
+          "stdoutLine": 355,
+          "name": "legacy_three_argument_report_reader"
+        },
+        {
+          "stdoutLine": 356,
+          "name": "failed_native_report_evidence_retained"
+        },
+        {
+          "stdoutLine": 357,
+          "name": "missing_parity_refused"
+        },
+        {
+          "stdoutLine": 358,
+          "name": "lab_refuses_missing_parity"
+        },
+        {
+          "stdoutLine": 359,
+          "name": "one_stamp_cannot_cover_bundle"
+        },
+        {
+          "stdoutLine": 360,
+          "name": "duplicate_stamp_reference_refused"
+        },
+        {
+          "stdoutLine": 361,
+          "name": "cross_stream_stamp_refused"
+        },
+        {
+          "stdoutLine": 362,
+          "name": "wrong_stamp_hash_refused"
+        },
+        {
+          "stdoutLine": 363,
+          "name": "copied_coverage_drift_refused"
+        },
+        {
+          "stdoutLine": 364,
+          "name": "missing_native_pointer_refused"
+        },
+        {
+          "stdoutLine": 365,
+          "name": "empty_bundle_results_refused"
+        },
+        {
+          "stdoutLine": 366,
+          "name": "synthetic_bundle_integrity_mechanics"
+        },
+        {
+          "stdoutLine": 367,
+          "name": "lab_retains_all_bundle_streams"
+        },
+        {
+          "stdoutLine": 368,
+          "name": "lab_refuses_input_byte_drift"
+        },
+        {
+          "stdoutLine": 369,
+          "name": "legacy_single_file_integrity_shape"
+        },
+        {
+          "stdoutLine": 370,
+          "name": "legacy_lab_single_file"
+        }
+      ],
+      "caseResults": [
+        {
+          "stdoutLine": 58,
+          "name": "single",
+          "exitCode": 0,
+          "signal": null,
+          "error": null,
+          "reportPath": "/tmp/matrix-native/single/matrix-tsla-1m-RSI-conf-2026-12-01-1796159807187.json",
+          "parsed": 1,
+          "failed": 0
+        },
+        {
+          "stdoutLine": 121,
+          "name": "bundle",
+          "exitCode": 0,
+          "signal": null,
+          "error": null,
+          "reportPath": "/tmp/matrix-native/bundle/matrix-native-streams-35cb95e95025-RSI-conf-2026-12-01-1796159811070.json",
+          "parsed": 1,
+          "failed": 0
+        },
+        {
+          "stdoutLine": 184,
+          "name": "single_descriptor",
+          "exitCode": 0,
+          "signal": null,
+          "error": null,
+          "reportPath": "/tmp/matrix-native/single_descriptor/matrix-tsla-1m-RSI-conf-2026-12-01-1796159814383.json",
+          "parsed": 1,
+          "failed": 0
+        },
+        {
+          "stdoutLine": 208,
+          "name": "malformed_descriptor",
+          "exitCode": 1,
+          "signal": null,
+          "error": null,
+          "reportPath": null,
+          "parsed": null,
+          "failed": null
+        },
+        {
+          "stdoutLine": 217,
+          "name": "unknown_identity_field",
+          "exitCode": 1,
+          "signal": null,
+          "error": null,
+          "reportPath": null,
+          "parsed": null,
+          "failed": null
+        },
+        {
+          "stdoutLine": 260,
+          "name": "missing_configured_stream",
+          "exitCode": 1,
+          "signal": null,
+          "error": null,
+          "reportPath": "/tmp/matrix-native/missing_configured_stream/matrix-native-streams-559f0124afca-RSI-conf-2026-12-01-1796159817368.json",
+          "parsed": 0,
+          "failed": 1
+        },
+        {
+          "stdoutLine": 271,
+          "name": "duplicate_declared_stream",
+          "exitCode": 1,
+          "signal": null,
+          "error": null,
+          "reportPath": null,
+          "parsed": null,
+          "failed": null
+        },
+        {
+          "stdoutLine": 280,
+          "name": "unavailable_file",
+          "exitCode": 1,
+          "signal": null,
+          "error": null,
+          "reportPath": null,
+          "parsed": null,
+          "failed": null
+        },
+        {
+          "stdoutLine": 323,
+          "name": "native_admission_failure",
+          "exitCode": 1,
+          "signal": null,
+          "error": null,
+          "reportPath": "/tmp/matrix-native/native_admission_failure/matrix-native-streams-d860bee25b2f-RSI-conf-2026-12-01-1796159820578.json",
+          "parsed": 0,
+          "failed": 1
+        }
+      ],
+      "observations": [],
+      "fixtureResult": {
+        "stdoutLine": 403,
+        "stage": "candidate",
+        "results": [
+          {
+            "name": "single",
+            "exitCode": 0,
+            "signal": null,
+            "error": null,
+            "reportPath": "/tmp/matrix-native/single/matrix-tsla-1m-RSI-conf-2026-12-01-1796159807187.json",
+            "parsed": 1,
+            "failed": 0
+          },
+          {
+            "name": "bundle",
+            "exitCode": 0,
+            "signal": null,
+            "error": null,
+            "reportPath": "/tmp/matrix-native/bundle/matrix-native-streams-35cb95e95025-RSI-conf-2026-12-01-1796159811070.json",
+            "parsed": 1,
+            "failed": 0
+          }
+        ],
+        "checks": [
+          "conflicting_data",
+          "duplicate_descriptor",
+          "missing_descriptor_value",
+          "missing_explicit_profile",
+          "native_failure_diagnostics_persist",
+          "actual_native_bundle_receipt",
+          "missing_stream",
+          "duplicate_stream",
+          "wrong_input_hash",
+          "wrong_configuration",
+          "count_mismatch",
+          "incomplete_execution",
+          "null_stream",
+          "order_independent_matching",
+          "immutable_receipt_hash_mismatch",
+          "legacy_three_argument_report_reader",
+          "failed_native_report_evidence_retained",
+          "missing_parity_refused",
+          "lab_refuses_missing_parity",
+          "one_stamp_cannot_cover_bundle",
+          "duplicate_stamp_reference_refused",
+          "cross_stream_stamp_refused",
+          "wrong_stamp_hash_refused",
+          "copied_coverage_drift_refused",
+          "missing_native_pointer_refused",
+          "empty_bundle_results_refused",
+          "synthetic_bundle_integrity_mechanics",
+          "lab_retains_all_bundle_streams",
+          "lab_refuses_input_byte_drift",
+          "legacy_single_file_integrity_shape",
+          "legacy_lab_single_file"
+        ],
+        "actualWorkers": true,
+        "parityClaim": "synthetic offline producer/consumer mechanics only; no real market data or provider parity verified"
+      },
+      "artifactLines": 74,
+      "artifactMatches": 74,
+      "artifactErrors": [],
+      "restorationChecks": [
+        {
+          "path": "config/internals.json",
+          "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "config/settings.json",
+          "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/ExitContractManager.js",
+          "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/StateManager.js",
+          "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/TradingLoop.js",
+          "sha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/dto/DecisionLedgerSchema.js",
+          "sha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "foundation/ConfigLoader.js",
+          "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/DonchianBreakout.js",
+          "sha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/EMATrendRetest.js",
+          "sha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/PropSafeEMAPullback.js",
+          "sha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/RSI2MeanReversion.js",
+          "sha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/TimeSeriesMomentum.js",
+          "sha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogz-meta/pipeline-phase10-statemachine.js",
+          "sha256": "9a2a51c9f2f473c406534eb340dee598f61372144ea1607dbbe40d72f9cd4fa0",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogz-meta/specs/decision-ledger-schema.json",
+          "sha256": "cea623e917bf5e5a89e23b5b01b2ee3ab1b23860261d605dced1028a3b1fa0ba",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogzprime-ssl-server.js",
+          "sha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/mercury-astra-challenger.test.js",
+          "sha256": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/session-router-fail-safe.test.js",
+          "sha256": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/trade-replay-capture-contract.test.js",
+          "sha256": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "tools/data-parity-check.js",
+          "sha256": "e4b8dbe9295c8402297b359a54c59bf0b4b2f380ad62f70e03988e173f084f31",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "trai_brain/mercury-bridge/react-loop.js",
+          "sha256": "00d124bbf097343878fd163b15f3ca817595393a67f5691f9e1326b1dfab9644",
+          "matchesRecordedHashAndGitBase": true
+        }
+      ],
+      "consumerInputChecks": [],
+      "stdout.log": {
+        "sha256": "15980c4302b6f6ea138fd615bdb82b0f08a27bfe9b980de6743c4d88a7df8a55",
+        "bytes": 5534678,
+        "lines": 403
+      },
+      "stderr.log": {
+        "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+        "bytes": 94,
+        "lines": 1
+      },
+      "identityMismatches": []
+    },
+    {
+      "name": "consumers-01",
+      "receiptSha256": "265eba71bf78c83313b08e2a5731add2fd3ef542942ff4e42053414ed9ebfc69",
+      "exitStatus": 1,
+      "preparationExitStatus": null,
+      "timeout": null,
+      "sourcesBefore": {
+        "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+        "test/helpers/require-isolation.cjs": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+        "tools/backtest-worker-env.js": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+        "tools/campaign-integrity.js": "d8913744d66428f57976069e688b60b8210c2e80197489ce920991762f73f6f5",
+        "tools/matrix-sweep.js": "342ae0167c1759471801cf95b6991239687a1e6513012416c881f9d60819988c",
+        "tools/strategy-lab.js": "57f7dac582243a0225b3310c345c5c71eb52dab77a01fcd14e2a1942973c7582"
+      },
+      "sourcesUnchanged": true,
+      "checks": [
+        {
+          "stdoutLine": 5,
+          "name": "actual_native_bundle_receipt"
+        },
+        {
+          "stdoutLine": 6,
+          "name": "missing_stream"
+        },
+        {
+          "stdoutLine": 7,
+          "name": "duplicate_stream"
+        },
+        {
+          "stdoutLine": 8,
+          "name": "wrong_input_hash"
+        },
+        {
+          "stdoutLine": 9,
+          "name": "wrong_configuration"
+        },
+        {
+          "stdoutLine": 10,
+          "name": "count_mismatch"
+        },
+        {
+          "stdoutLine": 11,
+          "name": "incomplete_execution"
+        },
+        {
+          "stdoutLine": 12,
+          "name": "null_stream"
+        },
+        {
+          "stdoutLine": 13,
+          "name": "order_independent_matching"
+        },
+        {
+          "stdoutLine": 14,
+          "name": "immutable_receipt_hash_mismatch"
+        },
+        {
+          "stdoutLine": 15,
+          "name": "legacy_three_argument_report_reader"
+        },
+        {
+          "stdoutLine": 16,
+          "name": "failed_native_report_evidence_retained"
+        },
+        {
+          "stdoutLine": 17,
+          "name": "missing_parity_refused"
+        }
+      ],
+      "caseResults": [],
+      "observations": [],
+      "fixtureResult": null,
+      "artifactLines": 12,
+      "artifactMatches": 12,
+      "artifactErrors": [],
+      "restorationChecks": [
+        {
+          "path": "config/internals.json",
+          "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "config/settings.json",
+          "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/ExitContractManager.js",
+          "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/StateManager.js",
+          "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/TradingLoop.js",
+          "sha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/dto/DecisionLedgerSchema.js",
+          "sha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "foundation/ConfigLoader.js",
+          "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/DonchianBreakout.js",
+          "sha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/EMATrendRetest.js",
+          "sha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/PropSafeEMAPullback.js",
+          "sha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/RSI2MeanReversion.js",
+          "sha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/TimeSeriesMomentum.js",
+          "sha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogz-meta/pipeline-phase10-statemachine.js",
+          "sha256": "9a2a51c9f2f473c406534eb340dee598f61372144ea1607dbbe40d72f9cd4fa0",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogz-meta/specs/decision-ledger-schema.json",
+          "sha256": "cea623e917bf5e5a89e23b5b01b2ee3ab1b23860261d605dced1028a3b1fa0ba",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogzprime-ssl-server.js",
+          "sha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/mercury-astra-challenger.test.js",
+          "sha256": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/session-router-fail-safe.test.js",
+          "sha256": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/trade-replay-capture-contract.test.js",
+          "sha256": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "tools/data-parity-check.js",
+          "sha256": "e4b8dbe9295c8402297b359a54c59bf0b4b2f380ad62f70e03988e173f084f31",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "trai_brain/mercury-bridge/react-loop.js",
+          "sha256": "00d124bbf097343878fd163b15f3ca817595393a67f5691f9e1326b1dfab9644",
+          "matchesRecordedHashAndGitBase": true
+        }
+      ],
+      "consumerInputChecks": [
+        {
+          "path": "/tmp/matrix-native/single/matrix-tsla-1m-RSI-conf-2026-12-01-1796159610465.json",
+          "sha256": "74c1b51fbac8d4b4980bf2b7a8d8c5b102cf4b78b71e138c67fe84ebb2094bc0",
+          "matchesRecordedHash": true,
+          "matchesCandidate05Bytes": false
+        },
+        {
+          "path": "/tmp/matrix-native/single/runs/1796159610273-16-matrix-1796159607693-sxl6-3aafea55-d29c-4d82-9c0e-1c5537d18e40/report-TSLA.json",
+          "sha256": "11c0159d64cdfb742cdd42addd0cf81bdb6b31cccf977ae4230609f968a10187",
+          "matchesRecordedHash": true,
+          "matchesCandidate05Bytes": false
+        },
+        {
+          "path": "/tmp/matrix-native/bundle/matrix-native-streams-6a58177c6786-RSI-conf-2026-12-01-1796159614194.json",
+          "sha256": "04777403037dd8509cc357aee8d2e3884c78f48a169f6e6089b6e235a44de6ec",
+          "matchesRecordedHash": true,
+          "matchesCandidate05Bytes": false
+        },
+        {
+          "path": "/tmp/matrix-native/bundle/runs/1796159613956-34-matrix-1796159610836-c7us-8c10bcb1-2209-4c8a-9f17-271c4abebb15/report-native-streams.json",
+          "sha256": "76bcfd9bc96ee175e88b9d205cd7b8c12e9efcbd35f8df67e8cf053738d7b2a1",
+          "matchesRecordedHash": true,
+          "matchesCandidate05Bytes": false
+        }
+      ],
+      "stdout.log": {
+        "sha256": "cb8a3bc90b5f3d193eacaba8bee6239e05db7386d3d1f57c35b34486c87e612a",
+        "bytes": 399845,
+        "lines": 29
+      },
+      "stderr.log": {
+        "sha256": "ed3142d09e55944d56baaa051a4d914e53efba82b365d30e0ca917e2f9f5fd74",
+        "bytes": 983,
+        "lines": 9
+      },
+      "identityMismatches": []
+    },
+    {
+      "name": "consumers-02",
+      "receiptSha256": "9030c8be06ca4a4c58ffcc9bd4b0f87d187b9dfb5dc4519eb4d5b4bdd273fbd6",
+      "exitStatus": 0,
+      "preparationExitStatus": null,
+      "timeout": null,
+      "sourcesBefore": {
+        "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+        "test/helpers/require-isolation.cjs": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+        "tools/backtest-worker-env.js": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+        "tools/campaign-integrity.js": "d8913744d66428f57976069e688b60b8210c2e80197489ce920991762f73f6f5",
+        "tools/matrix-sweep.js": "342ae0167c1759471801cf95b6991239687a1e6513012416c881f9d60819988c",
+        "tools/strategy-lab.js": "57f7dac582243a0225b3310c345c5c71eb52dab77a01fcd14e2a1942973c7582"
+      },
+      "sourcesUnchanged": true,
+      "checks": [
+        {
+          "stdoutLine": 5,
+          "name": "actual_native_bundle_receipt"
+        },
+        {
+          "stdoutLine": 6,
+          "name": "missing_stream"
+        },
+        {
+          "stdoutLine": 7,
+          "name": "duplicate_stream"
+        },
+        {
+          "stdoutLine": 8,
+          "name": "wrong_input_hash"
+        },
+        {
+          "stdoutLine": 9,
+          "name": "wrong_configuration"
+        },
+        {
+          "stdoutLine": 10,
+          "name": "count_mismatch"
+        },
+        {
+          "stdoutLine": 11,
+          "name": "incomplete_execution"
+        },
+        {
+          "stdoutLine": 12,
+          "name": "null_stream"
+        },
+        {
+          "stdoutLine": 13,
+          "name": "order_independent_matching"
+        },
+        {
+          "stdoutLine": 14,
+          "name": "immutable_receipt_hash_mismatch"
+        },
+        {
+          "stdoutLine": 15,
+          "name": "legacy_three_argument_report_reader"
+        },
+        {
+          "stdoutLine": 16,
+          "name": "failed_native_report_evidence_retained"
+        },
+        {
+          "stdoutLine": 17,
+          "name": "missing_parity_refused"
+        },
+        {
+          "stdoutLine": 18,
+          "name": "lab_refuses_missing_parity"
+        },
+        {
+          "stdoutLine": 19,
+          "name": "one_stamp_cannot_cover_bundle"
+        },
+        {
+          "stdoutLine": 20,
+          "name": "duplicate_stamp_reference_refused"
+        },
+        {
+          "stdoutLine": 21,
+          "name": "cross_stream_stamp_refused"
+        },
+        {
+          "stdoutLine": 22,
+          "name": "wrong_stamp_hash_refused"
+        },
+        {
+          "stdoutLine": 23,
+          "name": "copied_coverage_drift_refused"
+        },
+        {
+          "stdoutLine": 24,
+          "name": "missing_native_pointer_refused"
+        },
+        {
+          "stdoutLine": 25,
+          "name": "empty_bundle_results_refused"
+        },
+        {
+          "stdoutLine": 26,
+          "name": "synthetic_bundle_integrity_mechanics"
+        },
+        {
+          "stdoutLine": 27,
+          "name": "lab_retains_all_bundle_streams"
+        },
+        {
+          "stdoutLine": 28,
+          "name": "lab_refuses_input_byte_drift"
+        },
+        {
+          "stdoutLine": 29,
+          "name": "legacy_single_file_integrity_shape"
+        },
+        {
+          "stdoutLine": 30,
+          "name": "legacy_lab_single_file"
+        }
+      ],
+      "caseResults": [],
+      "observations": [],
+      "fixtureResult": {
+        "stdoutLine": 63,
+        "checks": [
+          "actual_native_bundle_receipt",
+          "missing_stream",
+          "duplicate_stream",
+          "wrong_input_hash",
+          "wrong_configuration",
+          "count_mismatch",
+          "incomplete_execution",
+          "null_stream",
+          "order_independent_matching",
+          "immutable_receipt_hash_mismatch",
+          "legacy_three_argument_report_reader",
+          "failed_native_report_evidence_retained",
+          "missing_parity_refused",
+          "lab_refuses_missing_parity",
+          "one_stamp_cannot_cover_bundle",
+          "duplicate_stamp_reference_refused",
+          "cross_stream_stamp_refused",
+          "wrong_stamp_hash_refused",
+          "copied_coverage_drift_refused",
+          "missing_native_pointer_refused",
+          "empty_bundle_results_refused",
+          "synthetic_bundle_integrity_mechanics",
+          "lab_retains_all_bundle_streams",
+          "lab_refuses_input_byte_drift",
+          "legacy_single_file_integrity_shape",
+          "legacy_lab_single_file"
+        ],
+        "consumerOnly": true,
+        "actualWorkerEvidenceFrom": "candidate-04",
+        "parityClaim": "synthetic offline mechanics only"
+      },
+      "artifactLines": 32,
+      "artifactMatches": 32,
+      "artifactErrors": [],
+      "restorationChecks": [
+        {
+          "path": "config/internals.json",
+          "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "config/settings.json",
+          "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/ExitContractManager.js",
+          "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/StateManager.js",
+          "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/TradingLoop.js",
+          "sha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/dto/DecisionLedgerSchema.js",
+          "sha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "foundation/ConfigLoader.js",
+          "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/DonchianBreakout.js",
+          "sha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/EMATrendRetest.js",
+          "sha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/PropSafeEMAPullback.js",
+          "sha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/RSI2MeanReversion.js",
+          "sha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/TimeSeriesMomentum.js",
+          "sha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogz-meta/pipeline-phase10-statemachine.js",
+          "sha256": "9a2a51c9f2f473c406534eb340dee598f61372144ea1607dbbe40d72f9cd4fa0",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogz-meta/specs/decision-ledger-schema.json",
+          "sha256": "cea623e917bf5e5a89e23b5b01b2ee3ab1b23860261d605dced1028a3b1fa0ba",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogzprime-ssl-server.js",
+          "sha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/mercury-astra-challenger.test.js",
+          "sha256": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/session-router-fail-safe.test.js",
+          "sha256": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/trade-replay-capture-contract.test.js",
+          "sha256": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "tools/data-parity-check.js",
+          "sha256": "e4b8dbe9295c8402297b359a54c59bf0b4b2f380ad62f70e03988e173f084f31",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "trai_brain/mercury-bridge/react-loop.js",
+          "sha256": "00d124bbf097343878fd163b15f3ca817595393a67f5691f9e1326b1dfab9644",
+          "matchesRecordedHashAndGitBase": true
+        }
+      ],
+      "consumerInputChecks": [
+        {
+          "path": "/tmp/matrix-native/single/matrix-tsla-1m-RSI-conf-2026-12-01-1796159610465.json",
+          "sha256": "74c1b51fbac8d4b4980bf2b7a8d8c5b102cf4b78b71e138c67fe84ebb2094bc0",
+          "matchesRecordedHash": true,
+          "matchesCandidate05Bytes": false
+        },
+        {
+          "path": "/tmp/matrix-native/single/runs/1796159610273-16-matrix-1796159607693-sxl6-3aafea55-d29c-4d82-9c0e-1c5537d18e40/report-TSLA.json",
+          "sha256": "11c0159d64cdfb742cdd42addd0cf81bdb6b31cccf977ae4230609f968a10187",
+          "matchesRecordedHash": true,
+          "matchesCandidate05Bytes": false
+        },
+        {
+          "path": "/tmp/matrix-native/bundle/matrix-native-streams-6a58177c6786-RSI-conf-2026-12-01-1796159614194.json",
+          "sha256": "04777403037dd8509cc357aee8d2e3884c78f48a169f6e6089b6e235a44de6ec",
+          "matchesRecordedHash": true,
+          "matchesCandidate05Bytes": false
+        },
+        {
+          "path": "/tmp/matrix-native/bundle/runs/1796159613956-34-matrix-1796159610836-c7us-8c10bcb1-2209-4c8a-9f17-271c4abebb15/report-native-streams.json",
+          "sha256": "76bcfd9bc96ee175e88b9d205cd7b8c12e9efcbd35f8df67e8cf053738d7b2a1",
+          "matchesRecordedHash": true,
+          "matchesCandidate05Bytes": false
+        }
+      ],
+      "stdout.log": {
+        "sha256": "45e132c38040eb6872e66162cd2d0192f4fa27e0b3eefc3112877b52eeba196d",
+        "bytes": 3416090,
+        "lines": 63
+      },
+      "stderr.log": {
+        "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+        "bytes": 94,
+        "lines": 1
+      },
+      "identityMismatches": []
+    },
+    {
+      "name": "consumers-03",
+      "receiptSha256": "e19ad08592ffd7cadc815dee79af3e356054e8f7dc846b77b825befe63263535",
+      "exitStatus": 0,
+      "preparationExitStatus": null,
+      "timeout": null,
+      "sourcesBefore": {
+        "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+        "test/helpers/require-isolation.cjs": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+        "tools/backtest-worker-env.js": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+        "tools/campaign-integrity.js": "b933db24e6c822577d08faf9d1af221b7bd8e1becbbf1aa6b50cf9534162bd5e",
+        "tools/matrix-sweep.js": "a20614982e10254e5e0ed4c6ecb6e30a8252c7bbdbe4e6258a44c83af1a12d5c",
+        "tools/strategy-lab.js": "57f7dac582243a0225b3310c345c5c71eb52dab77a01fcd14e2a1942973c7582"
+      },
+      "sourcesUnchanged": true,
+      "checks": [
+        {
+          "stdoutLine": 5,
+          "name": "actual_native_bundle_receipt"
+        },
+        {
+          "stdoutLine": 6,
+          "name": "missing_stream"
+        },
+        {
+          "stdoutLine": 7,
+          "name": "duplicate_stream"
+        },
+        {
+          "stdoutLine": 8,
+          "name": "wrong_input_hash"
+        },
+        {
+          "stdoutLine": 9,
+          "name": "wrong_configuration"
+        },
+        {
+          "stdoutLine": 10,
+          "name": "count_mismatch"
+        },
+        {
+          "stdoutLine": 11,
+          "name": "internally_reconciled_but_unvalidated_rows"
+        },
+        {
+          "stdoutLine": 12,
+          "name": "incomplete_execution"
+        },
+        {
+          "stdoutLine": 13,
+          "name": "null_stream"
+        },
+        {
+          "stdoutLine": 14,
+          "name": "order_independent_matching"
+        },
+        {
+          "stdoutLine": 15,
+          "name": "malformed_dataset_file_receipt"
+        },
+        {
+          "stdoutLine": 16,
+          "name": "immutable_receipt_hash_mismatch"
+        },
+        {
+          "stdoutLine": 17,
+          "name": "legacy_three_argument_report_reader"
+        },
+        {
+          "stdoutLine": 18,
+          "name": "failed_native_report_evidence_retained"
+        },
+        {
+          "stdoutLine": 19,
+          "name": "missing_parity_refused"
+        },
+        {
+          "stdoutLine": 20,
+          "name": "lab_refuses_missing_parity"
+        },
+        {
+          "stdoutLine": 21,
+          "name": "one_stamp_cannot_cover_bundle"
+        },
+        {
+          "stdoutLine": 22,
+          "name": "duplicate_stamp_reference_refused"
+        },
+        {
+          "stdoutLine": 23,
+          "name": "cross_stream_stamp_refused"
+        },
+        {
+          "stdoutLine": 24,
+          "name": "wrong_stamp_hash_refused"
+        },
+        {
+          "stdoutLine": 25,
+          "name": "copied_coverage_drift_refused"
+        },
+        {
+          "stdoutLine": 26,
+          "name": "missing_native_pointer_refused"
+        },
+        {
+          "stdoutLine": 27,
+          "name": "empty_bundle_results_refused"
+        },
+        {
+          "stdoutLine": 28,
+          "name": "synthetic_bundle_integrity_mechanics"
+        },
+        {
+          "stdoutLine": 29,
+          "name": "lab_retains_all_bundle_streams"
+        },
+        {
+          "stdoutLine": 30,
+          "name": "lab_refuses_input_byte_drift"
+        },
+        {
+          "stdoutLine": 31,
+          "name": "legacy_single_file_integrity_shape"
+        },
+        {
+          "stdoutLine": 32,
+          "name": "legacy_lab_single_file"
+        }
+      ],
+      "caseResults": [],
+      "observations": [],
+      "fixtureResult": {
+        "stdoutLine": 65,
+        "checks": [
+          "actual_native_bundle_receipt",
+          "missing_stream",
+          "duplicate_stream",
+          "wrong_input_hash",
+          "wrong_configuration",
+          "count_mismatch",
+          "internally_reconciled_but_unvalidated_rows",
+          "incomplete_execution",
+          "null_stream",
+          "order_independent_matching",
+          "malformed_dataset_file_receipt",
+          "immutable_receipt_hash_mismatch",
+          "legacy_three_argument_report_reader",
+          "failed_native_report_evidence_retained",
+          "missing_parity_refused",
+          "lab_refuses_missing_parity",
+          "one_stamp_cannot_cover_bundle",
+          "duplicate_stamp_reference_refused",
+          "cross_stream_stamp_refused",
+          "wrong_stamp_hash_refused",
+          "copied_coverage_drift_refused",
+          "missing_native_pointer_refused",
+          "empty_bundle_results_refused",
+          "synthetic_bundle_integrity_mechanics",
+          "lab_retains_all_bundle_streams",
+          "lab_refuses_input_byte_drift",
+          "legacy_single_file_integrity_shape",
+          "legacy_lab_single_file"
+        ],
+        "consumerOnly": true,
+        "actualWorkerEvidenceFrom": "candidate-05",
+        "parityClaim": "synthetic offline mechanics only"
+      },
+      "artifactLines": 32,
+      "artifactMatches": 32,
+      "artifactErrors": [],
+      "restorationChecks": [
+        {
+          "path": "config/internals.json",
+          "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "config/settings.json",
+          "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/ExitContractManager.js",
+          "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/StateManager.js",
+          "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/TradingLoop.js",
+          "sha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/dto/DecisionLedgerSchema.js",
+          "sha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "foundation/ConfigLoader.js",
+          "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/DonchianBreakout.js",
+          "sha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/EMATrendRetest.js",
+          "sha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/PropSafeEMAPullback.js",
+          "sha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/RSI2MeanReversion.js",
+          "sha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/TimeSeriesMomentum.js",
+          "sha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogz-meta/pipeline-phase10-statemachine.js",
+          "sha256": "9a2a51c9f2f473c406534eb340dee598f61372144ea1607dbbe40d72f9cd4fa0",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogz-meta/specs/decision-ledger-schema.json",
+          "sha256": "cea623e917bf5e5a89e23b5b01b2ee3ab1b23860261d605dced1028a3b1fa0ba",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogzprime-ssl-server.js",
+          "sha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/mercury-astra-challenger.test.js",
+          "sha256": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/session-router-fail-safe.test.js",
+          "sha256": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/trade-replay-capture-contract.test.js",
+          "sha256": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "tools/data-parity-check.js",
+          "sha256": "e4b8dbe9295c8402297b359a54c59bf0b4b2f380ad62f70e03988e173f084f31",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "trai_brain/mercury-bridge/react-loop.js",
+          "sha256": "00d124bbf097343878fd163b15f3ca817595393a67f5691f9e1326b1dfab9644",
+          "matchesRecordedHashAndGitBase": true
+        }
+      ],
+      "consumerInputChecks": [
+        {
+          "path": "/tmp/matrix-native/single/matrix-tsla-1m-RSI-conf-2026-12-01-1796159807187.json",
+          "sha256": "e47b9e2581452230cbbd343a1550003e78cec219870a5be6c5d749da3102efba",
+          "matchesRecordedHash": true,
+          "matchesCandidate05Bytes": true
+        },
+        {
+          "path": "/tmp/matrix-native/single/runs/1796159806987-16-matrix-1796159804378-f9ob-bbfdd6ad-bde3-402d-88da-2c09d587f6a0/report-TSLA.json",
+          "sha256": "58d9c81cc7c91fec493e99daf635ea3793690e36f84bb9acb52cb4f2bb5783f7",
+          "matchesRecordedHash": true,
+          "matchesCandidate05Bytes": true
+        },
+        {
+          "path": "/tmp/matrix-native/bundle/matrix-native-streams-35cb95e95025-RSI-conf-2026-12-01-1796159811070.json",
+          "sha256": "bcf096ab0a929a339812fe509f5684de2aaefd03f49bd34f53b7140c463e7c53",
+          "matchesRecordedHash": true,
+          "matchesCandidate05Bytes": true
+        },
+        {
+          "path": "/tmp/matrix-native/bundle/runs/1796159810871-34-matrix-1796159807578-0e0m-990f6a9c-711a-40cb-a9ca-b26ed43a0798/report-native-streams.json",
+          "sha256": "5302affee885d1eb549ce10ef72cdfbf0e58da6a8ce968f80808384a56c836c8",
+          "matchesRecordedHash": true,
+          "matchesCandidate05Bytes": true
+        }
+      ],
+      "stdout.log": {
+        "sha256": "cd0ef0749c1ce5aee78c36542a48783331db98c338b34a88e54fdee5ea4d12b6",
+        "bytes": 3416238,
+        "lines": 65
+      },
+      "stderr.log": {
+        "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+        "bytes": 94,
+        "lines": 1
+      },
+      "identityMismatches": []
+    },
+    {
+      "name": "consumers-04",
+      "receiptSha256": "710ca9433413dbf12e798fe8e6f06f427fa4b458047a75a1976e5cc7b92169d6",
+      "exitStatus": 0,
+      "preparationExitStatus": null,
+      "timeout": null,
+      "sourcesBefore": {
+        "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+        "test/helpers/require-isolation.cjs": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+        "tools/backtest-worker-env.js": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+        "tools/campaign-integrity.js": "0468dff433c49cef56eaf2cd7e73ee44c3180a67eb470f2db7edb2b8e9eb7b68",
+        "tools/matrix-sweep.js": "a20614982e10254e5e0ed4c6ecb6e30a8252c7bbdbe4e6258a44c83af1a12d5c",
+        "tools/strategy-lab.js": "57f7dac582243a0225b3310c345c5c71eb52dab77a01fcd14e2a1942973c7582"
+      },
+      "sourcesUnchanged": true,
+      "checks": [
+        {
+          "stdoutLine": 5,
+          "name": "actual_native_bundle_receipt"
+        },
+        {
+          "stdoutLine": 6,
+          "name": "missing_stream"
+        },
+        {
+          "stdoutLine": 7,
+          "name": "duplicate_stream"
+        },
+        {
+          "stdoutLine": 8,
+          "name": "wrong_input_hash"
+        },
+        {
+          "stdoutLine": 9,
+          "name": "wrong_configuration"
+        },
+        {
+          "stdoutLine": 10,
+          "name": "count_mismatch"
+        },
+        {
+          "stdoutLine": 11,
+          "name": "internally_reconciled_but_unvalidated_rows"
+        },
+        {
+          "stdoutLine": 12,
+          "name": "incomplete_execution"
+        },
+        {
+          "stdoutLine": 13,
+          "name": "null_stream"
+        },
+        {
+          "stdoutLine": 14,
+          "name": "order_independent_matching"
+        },
+        {
+          "stdoutLine": 15,
+          "name": "malformed_dataset_file_receipt"
+        },
+        {
+          "stdoutLine": 16,
+          "name": "immutable_receipt_hash_mismatch"
+        },
+        {
+          "stdoutLine": 17,
+          "name": "legacy_three_argument_report_reader"
+        },
+        {
+          "stdoutLine": 18,
+          "name": "failed_native_report_evidence_retained"
+        },
+        {
+          "stdoutLine": 19,
+          "name": "missing_parity_refused"
+        },
+        {
+          "stdoutLine": 20,
+          "name": "lab_refuses_missing_parity"
+        },
+        {
+          "stdoutLine": 21,
+          "name": "one_stamp_cannot_cover_bundle"
+        },
+        {
+          "stdoutLine": 22,
+          "name": "duplicate_stamp_reference_refused"
+        },
+        {
+          "stdoutLine": 23,
+          "name": "cross_stream_stamp_refused"
+        },
+        {
+          "stdoutLine": 24,
+          "name": "wrong_stamp_hash_refused"
+        },
+        {
+          "stdoutLine": 25,
+          "name": "copied_coverage_drift_refused"
+        },
+        {
+          "stdoutLine": 26,
+          "name": "missing_native_pointer_refused"
+        },
+        {
+          "stdoutLine": 27,
+          "name": "empty_bundle_results_refused"
+        },
+        {
+          "stdoutLine": 28,
+          "name": "synthetic_bundle_integrity_mechanics"
+        },
+        {
+          "stdoutLine": 29,
+          "name": "lab_retains_all_bundle_streams"
+        },
+        {
+          "stdoutLine": 30,
+          "name": "lab_refuses_input_byte_drift"
+        },
+        {
+          "stdoutLine": 31,
+          "name": "legacy_single_file_integrity_shape"
+        },
+        {
+          "stdoutLine": 32,
+          "name": "legacy_lab_single_file"
+        },
+        {
+          "stdoutLine": 33,
+          "name": "descriptor_single_zero_trade_accepted"
+        },
+        {
+          "stdoutLine": 34,
+          "name": "descriptor_single_missing_pointer_refused"
+        },
+        {
+          "stdoutLine": 35,
+          "name": "descriptor_single_empty_results_refused"
+        },
+        {
+          "stdoutLine": 36,
+          "name": "legacy_receiptless_behavior_preserved"
+        }
+      ],
+      "caseResults": [],
+      "observations": [],
+      "fixtureResult": {
+        "stdoutLine": 77,
+        "checks": [
+          "actual_native_bundle_receipt",
+          "missing_stream",
+          "duplicate_stream",
+          "wrong_input_hash",
+          "wrong_configuration",
+          "count_mismatch",
+          "internally_reconciled_but_unvalidated_rows",
+          "incomplete_execution",
+          "null_stream",
+          "order_independent_matching",
+          "malformed_dataset_file_receipt",
+          "immutable_receipt_hash_mismatch",
+          "legacy_three_argument_report_reader",
+          "failed_native_report_evidence_retained",
+          "missing_parity_refused",
+          "lab_refuses_missing_parity",
+          "one_stamp_cannot_cover_bundle",
+          "duplicate_stamp_reference_refused",
+          "cross_stream_stamp_refused",
+          "wrong_stamp_hash_refused",
+          "copied_coverage_drift_refused",
+          "missing_native_pointer_refused",
+          "empty_bundle_results_refused",
+          "synthetic_bundle_integrity_mechanics",
+          "lab_retains_all_bundle_streams",
+          "lab_refuses_input_byte_drift",
+          "legacy_single_file_integrity_shape",
+          "legacy_lab_single_file",
+          "descriptor_single_zero_trade_accepted",
+          "descriptor_single_missing_pointer_refused",
+          "descriptor_single_empty_results_refused",
+          "legacy_receiptless_behavior_preserved"
+        ],
+        "consumerOnly": true,
+        "actualWorkerEvidenceFrom": "candidate-05",
+        "parityClaim": "synthetic offline mechanics only"
+      },
+      "artifactLines": 40,
+      "artifactMatches": 40,
+      "artifactErrors": [],
+      "restorationChecks": [
+        {
+          "path": "config/internals.json",
+          "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "config/settings.json",
+          "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/ExitContractManager.js",
+          "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/StateManager.js",
+          "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/TradingLoop.js",
+          "sha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/dto/DecisionLedgerSchema.js",
+          "sha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "foundation/ConfigLoader.js",
+          "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/DonchianBreakout.js",
+          "sha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/EMATrendRetest.js",
+          "sha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/PropSafeEMAPullback.js",
+          "sha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/RSI2MeanReversion.js",
+          "sha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/TimeSeriesMomentum.js",
+          "sha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogz-meta/pipeline-phase10-statemachine.js",
+          "sha256": "9a2a51c9f2f473c406534eb340dee598f61372144ea1607dbbe40d72f9cd4fa0",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogz-meta/specs/decision-ledger-schema.json",
+          "sha256": "cea623e917bf5e5a89e23b5b01b2ee3ab1b23860261d605dced1028a3b1fa0ba",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogzprime-ssl-server.js",
+          "sha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/mercury-astra-challenger.test.js",
+          "sha256": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/session-router-fail-safe.test.js",
+          "sha256": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/trade-replay-capture-contract.test.js",
+          "sha256": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "tools/data-parity-check.js",
+          "sha256": "e4b8dbe9295c8402297b359a54c59bf0b4b2f380ad62f70e03988e173f084f31",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "trai_brain/mercury-bridge/react-loop.js",
+          "sha256": "00d124bbf097343878fd163b15f3ca817595393a67f5691f9e1326b1dfab9644",
+          "matchesRecordedHashAndGitBase": true
+        }
+      ],
+      "consumerInputChecks": [
+        {
+          "path": "/tmp/matrix-native/single/matrix-tsla-1m-RSI-conf-2026-12-01-1796159807187.json",
+          "sha256": "e47b9e2581452230cbbd343a1550003e78cec219870a5be6c5d749da3102efba",
+          "matchesRecordedHash": true,
+          "matchesCandidate05Bytes": true
+        },
+        {
+          "path": "/tmp/matrix-native/single/runs/1796159806987-16-matrix-1796159804378-f9ob-bbfdd6ad-bde3-402d-88da-2c09d587f6a0/report-TSLA.json",
+          "sha256": "58d9c81cc7c91fec493e99daf635ea3793690e36f84bb9acb52cb4f2bb5783f7",
+          "matchesRecordedHash": true,
+          "matchesCandidate05Bytes": true
+        },
+        {
+          "path": "/tmp/matrix-native/bundle/matrix-native-streams-35cb95e95025-RSI-conf-2026-12-01-1796159811070.json",
+          "sha256": "bcf096ab0a929a339812fe509f5684de2aaefd03f49bd34f53b7140c463e7c53",
+          "matchesRecordedHash": true,
+          "matchesCandidate05Bytes": true
+        },
+        {
+          "path": "/tmp/matrix-native/bundle/runs/1796159810871-34-matrix-1796159807578-0e0m-990f6a9c-711a-40cb-a9ca-b26ed43a0798/report-native-streams.json",
+          "sha256": "5302affee885d1eb549ce10ef72cdfbf0e58da6a8ce968f80808384a56c836c8",
+          "matchesRecordedHash": true,
+          "matchesCandidate05Bytes": true
+        },
+        {
+          "path": "/tmp/matrix-native/single_descriptor/matrix-tsla-1m-RSI-conf-2026-12-01-1796159814383.json",
+          "sha256": "3fea803598287eb7f4009a45563bc67f5ee0f9f31a305cf7d0fa47f17b1aa4bc",
+          "matchesRecordedHash": true,
+          "matchesCandidate05Bytes": true
+        },
+        {
+          "path": "/tmp/matrix-native/single_descriptor/runs/1796159814163-52-matrix-1796159811526-xa8v-b603256a-92a8-4578-a728-2adfc85efa9e/report-TSLA.json",
+          "sha256": "5ca518f52aecd289310e21a35033424dcb46e2be5654ab5db5f161fbc75255c6",
+          "matchesRecordedHash": true,
+          "matchesCandidate05Bytes": true
+        }
+      ],
+      "stdout.log": {
+        "sha256": "21f980d498942e80a9d6fd183f00f3ab1c3fb4e1b23a847df553b3fcb8d37525",
+        "bytes": 4056768,
+        "lines": 77
+      },
+      "stderr.log": {
+        "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+        "bytes": 94,
+        "lines": 1
+      },
+      "identityMismatches": []
+    },
+    {
+      "name": "consumers-05",
+      "receiptSha256": "66ed855af5bbf7435b3e485fdd137cb56a54b093d7be6634af8be058cbffdfa5",
+      "exitStatus": 0,
+      "preparationExitStatus": null,
+      "timeout": null,
+      "sourcesBefore": {
+        "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+        "test/helpers/require-isolation.cjs": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+        "tools/backtest-worker-env.js": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+        "tools/campaign-integrity.js": "c139a0e6cfc16078ce6e492cdc69dd5d5e4f9f207199ae77f0c706b1a38f7029",
+        "tools/matrix-sweep.js": "a20614982e10254e5e0ed4c6ecb6e30a8252c7bbdbe4e6258a44c83af1a12d5c",
+        "tools/strategy-lab.js": "57f7dac582243a0225b3310c345c5c71eb52dab77a01fcd14e2a1942973c7582"
+      },
+      "sourcesUnchanged": true,
+      "checks": [
+        {
+          "stdoutLine": 5,
+          "name": "actual_native_bundle_receipt"
+        },
+        {
+          "stdoutLine": 6,
+          "name": "missing_stream"
+        },
+        {
+          "stdoutLine": 7,
+          "name": "duplicate_stream"
+        },
+        {
+          "stdoutLine": 8,
+          "name": "wrong_input_hash"
+        },
+        {
+          "stdoutLine": 9,
+          "name": "wrong_configuration"
+        },
+        {
+          "stdoutLine": 10,
+          "name": "count_mismatch"
+        },
+        {
+          "stdoutLine": 11,
+          "name": "internally_reconciled_but_unvalidated_rows"
+        },
+        {
+          "stdoutLine": 12,
+          "name": "incomplete_execution"
+        },
+        {
+          "stdoutLine": 13,
+          "name": "null_stream"
+        },
+        {
+          "stdoutLine": 14,
+          "name": "order_independent_matching"
+        },
+        {
+          "stdoutLine": 15,
+          "name": "malformed_dataset_file_receipt"
+        },
+        {
+          "stdoutLine": 16,
+          "name": "immutable_receipt_hash_mismatch"
+        },
+        {
+          "stdoutLine": 17,
+          "name": "legacy_three_argument_report_reader"
+        },
+        {
+          "stdoutLine": 18,
+          "name": "failed_native_report_evidence_retained"
+        },
+        {
+          "stdoutLine": 19,
+          "name": "missing_parity_refused"
+        },
+        {
+          "stdoutLine": 20,
+          "name": "lab_refuses_missing_parity"
+        },
+        {
+          "stdoutLine": 21,
+          "name": "one_stamp_cannot_cover_bundle"
+        },
+        {
+          "stdoutLine": 22,
+          "name": "duplicate_stamp_reference_refused"
+        },
+        {
+          "stdoutLine": 23,
+          "name": "cross_stream_stamp_refused"
+        },
+        {
+          "stdoutLine": 24,
+          "name": "wrong_stamp_hash_refused"
+        },
+        {
+          "stdoutLine": 25,
+          "name": "copied_coverage_drift_refused"
+        },
+        {
+          "stdoutLine": 26,
+          "name": "missing_native_pointer_refused"
+        },
+        {
+          "stdoutLine": 27,
+          "name": "empty_bundle_results_refused"
+        },
+        {
+          "stdoutLine": 28,
+          "name": "synthetic_bundle_integrity_mechanics"
+        },
+        {
+          "stdoutLine": 29,
+          "name": "lab_retains_all_bundle_streams"
+        },
+        {
+          "stdoutLine": 30,
+          "name": "lab_refuses_input_byte_drift"
+        },
+        {
+          "stdoutLine": 31,
+          "name": "legacy_single_file_integrity_shape"
+        },
+        {
+          "stdoutLine": 32,
+          "name": "legacy_lab_single_file"
+        },
+        {
+          "stdoutLine": 33,
+          "name": "descriptor_single_zero_trade_accepted"
+        },
+        {
+          "stdoutLine": 34,
+          "name": "descriptor_single_missing_pointer_refused"
+        },
+        {
+          "stdoutLine": 35,
+          "name": "descriptor_single_empty_results_refused"
+        },
+        {
+          "stdoutLine": 36,
+          "name": "legacy_receiptless_behavior_preserved"
+        }
+      ],
+      "caseResults": [],
+      "observations": [],
+      "fixtureResult": {
+        "stdoutLine": 77,
+        "checks": [
+          "actual_native_bundle_receipt",
+          "missing_stream",
+          "duplicate_stream",
+          "wrong_input_hash",
+          "wrong_configuration",
+          "count_mismatch",
+          "internally_reconciled_but_unvalidated_rows",
+          "incomplete_execution",
+          "null_stream",
+          "order_independent_matching",
+          "malformed_dataset_file_receipt",
+          "immutable_receipt_hash_mismatch",
+          "legacy_three_argument_report_reader",
+          "failed_native_report_evidence_retained",
+          "missing_parity_refused",
+          "lab_refuses_missing_parity",
+          "one_stamp_cannot_cover_bundle",
+          "duplicate_stamp_reference_refused",
+          "cross_stream_stamp_refused",
+          "wrong_stamp_hash_refused",
+          "copied_coverage_drift_refused",
+          "missing_native_pointer_refused",
+          "empty_bundle_results_refused",
+          "synthetic_bundle_integrity_mechanics",
+          "lab_retains_all_bundle_streams",
+          "lab_refuses_input_byte_drift",
+          "legacy_single_file_integrity_shape",
+          "legacy_lab_single_file",
+          "descriptor_single_zero_trade_accepted",
+          "descriptor_single_missing_pointer_refused",
+          "descriptor_single_empty_results_refused",
+          "legacy_receiptless_behavior_preserved"
+        ],
+        "consumerOnly": true,
+        "actualWorkerEvidenceFrom": "candidate-05",
+        "parityClaim": "synthetic offline mechanics only"
+      },
+      "artifactLines": 40,
+      "artifactMatches": 40,
+      "artifactErrors": [],
+      "restorationChecks": [
+        {
+          "path": "config/internals.json",
+          "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "config/settings.json",
+          "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/ExitContractManager.js",
+          "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/StateManager.js",
+          "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/TradingLoop.js",
+          "sha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/dto/DecisionLedgerSchema.js",
+          "sha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "foundation/ConfigLoader.js",
+          "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/DonchianBreakout.js",
+          "sha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/EMATrendRetest.js",
+          "sha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/PropSafeEMAPullback.js",
+          "sha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/RSI2MeanReversion.js",
+          "sha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/TimeSeriesMomentum.js",
+          "sha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogz-meta/pipeline-phase10-statemachine.js",
+          "sha256": "9a2a51c9f2f473c406534eb340dee598f61372144ea1607dbbe40d72f9cd4fa0",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogz-meta/specs/decision-ledger-schema.json",
+          "sha256": "cea623e917bf5e5a89e23b5b01b2ee3ab1b23860261d605dced1028a3b1fa0ba",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogzprime-ssl-server.js",
+          "sha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/mercury-astra-challenger.test.js",
+          "sha256": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/session-router-fail-safe.test.js",
+          "sha256": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/trade-replay-capture-contract.test.js",
+          "sha256": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "tools/data-parity-check.js",
+          "sha256": "e4b8dbe9295c8402297b359a54c59bf0b4b2f380ad62f70e03988e173f084f31",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "trai_brain/mercury-bridge/react-loop.js",
+          "sha256": "00d124bbf097343878fd163b15f3ca817595393a67f5691f9e1326b1dfab9644",
+          "matchesRecordedHashAndGitBase": true
+        }
+      ],
+      "consumerInputChecks": [
+        {
+          "path": "/tmp/matrix-native/single/matrix-tsla-1m-RSI-conf-2026-12-01-1796159807187.json",
+          "sha256": "e47b9e2581452230cbbd343a1550003e78cec219870a5be6c5d749da3102efba",
+          "matchesRecordedHash": true,
+          "matchesCandidate05Bytes": true
+        },
+        {
+          "path": "/tmp/matrix-native/single/runs/1796159806987-16-matrix-1796159804378-f9ob-bbfdd6ad-bde3-402d-88da-2c09d587f6a0/report-TSLA.json",
+          "sha256": "58d9c81cc7c91fec493e99daf635ea3793690e36f84bb9acb52cb4f2bb5783f7",
+          "matchesRecordedHash": true,
+          "matchesCandidate05Bytes": true
+        },
+        {
+          "path": "/tmp/matrix-native/bundle/matrix-native-streams-35cb95e95025-RSI-conf-2026-12-01-1796159811070.json",
+          "sha256": "bcf096ab0a929a339812fe509f5684de2aaefd03f49bd34f53b7140c463e7c53",
+          "matchesRecordedHash": true,
+          "matchesCandidate05Bytes": true
+        },
+        {
+          "path": "/tmp/matrix-native/bundle/runs/1796159810871-34-matrix-1796159807578-0e0m-990f6a9c-711a-40cb-a9ca-b26ed43a0798/report-native-streams.json",
+          "sha256": "5302affee885d1eb549ce10ef72cdfbf0e58da6a8ce968f80808384a56c836c8",
+          "matchesRecordedHash": true,
+          "matchesCandidate05Bytes": true
+        },
+        {
+          "path": "/tmp/matrix-native/single_descriptor/matrix-tsla-1m-RSI-conf-2026-12-01-1796159814383.json",
+          "sha256": "3fea803598287eb7f4009a45563bc67f5ee0f9f31a305cf7d0fa47f17b1aa4bc",
+          "matchesRecordedHash": true,
+          "matchesCandidate05Bytes": true
+        },
+        {
+          "path": "/tmp/matrix-native/single_descriptor/runs/1796159814163-52-matrix-1796159811526-xa8v-b603256a-92a8-4578-a728-2adfc85efa9e/report-TSLA.json",
+          "sha256": "5ca518f52aecd289310e21a35033424dcb46e2be5654ab5db5f161fbc75255c6",
+          "matchesRecordedHash": true,
+          "matchesCandidate05Bytes": true
+        }
+      ],
+      "stdout.log": {
+        "sha256": "17e5dd3603001322a6fa90354147e6fa3c9051d86f8b3c09879abf581c9d50c3",
+        "bytes": 4061704,
+        "lines": 77
+      },
+      "stderr.log": {
+        "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+        "bytes": 94,
+        "lines": 1
+      },
+      "identityMismatches": []
+    },
+    {
+      "name": "fingerprint-01",
+      "receiptSha256": "3a516a3c01dfc8424805d893f5ec60337739c485bc8a4ff229b4e2692993589b",
+      "exitStatus": 0,
+      "preparationExitStatus": null,
+      "timeout": null,
+      "sourcesBefore": {
+        "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+        "test/helpers/require-isolation.cjs": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+        "tools/backtest-worker-env.js": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+        "tools/campaign-integrity.js": "f791df60378b17b947a6bae1862af475860ee30f30210a4ee314a090a4f250a4",
+        "tools/matrix-sweep.js": "5934cfe2e6eba7dea104a751749624f2c589e5897b5e66a403a145c92b7f34dd",
+        "tools/strategy-lab.js": "57f7dac582243a0225b3310c345c5c71eb52dab77a01fcd14e2a1942973c7582"
+      },
+      "sourcesUnchanged": true,
+      "checks": [],
+      "caseResults": [],
+      "observations": [],
+      "fixtureResult": {
+        "stdoutLine": 4,
+        "stage": "candidate",
+        "diagnosticOnly": true,
+        "syntheticCredentials": true,
+        "noWorkersLaunched": true
+      },
+      "artifactLines": 0,
+      "artifactMatches": 0,
+      "artifactErrors": [],
+      "restorationChecks": [
+        {
+          "path": "config/internals.json",
+          "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "config/settings.json",
+          "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/ExitContractManager.js",
+          "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/StateManager.js",
+          "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/TradingLoop.js",
+          "sha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/dto/DecisionLedgerSchema.js",
+          "sha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "foundation/ConfigLoader.js",
+          "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/DonchianBreakout.js",
+          "sha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/EMATrendRetest.js",
+          "sha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/PropSafeEMAPullback.js",
+          "sha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/RSI2MeanReversion.js",
+          "sha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/TimeSeriesMomentum.js",
+          "sha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogz-meta/pipeline-phase10-statemachine.js",
+          "sha256": "9a2a51c9f2f473c406534eb340dee598f61372144ea1607dbbe40d72f9cd4fa0",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogz-meta/specs/decision-ledger-schema.json",
+          "sha256": "cea623e917bf5e5a89e23b5b01b2ee3ab1b23860261d605dced1028a3b1fa0ba",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogzprime-ssl-server.js",
+          "sha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/mercury-astra-challenger.test.js",
+          "sha256": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/session-router-fail-safe.test.js",
+          "sha256": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/trade-replay-capture-contract.test.js",
+          "sha256": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "tools/data-parity-check.js",
+          "sha256": "e4b8dbe9295c8402297b359a54c59bf0b4b2f380ad62f70e03988e173f084f31",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "trai_brain/mercury-bridge/react-loop.js",
+          "sha256": "00d124bbf097343878fd163b15f3ca817595393a67f5691f9e1326b1dfab9644",
+          "matchesRecordedHashAndGitBase": true
+        }
+      ],
+      "consumerInputChecks": [],
+      "stdout.log": {
+        "sha256": "0905a45cc5a5874ffeb685b5b9598e0dd99fe489b4a7fd1641adc73ac216bd6f",
+        "bytes": 5690,
+        "lines": 4
+      },
+      "stderr.log": {
+        "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+        "bytes": 94,
+        "lines": 1
+      },
+      "identityMismatches": []
+    },
+    {
+      "name": "single-gap-after-01",
+      "receiptSha256": "f4fa09f55fa4a3b38b1ef5232db9c796fdb9a66d9bf23fd3386c37f2ee883d07",
+      "exitStatus": 0,
+      "preparationExitStatus": null,
+      "timeout": null,
+      "sourcesBefore": {
+        "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+        "test/helpers/require-isolation.cjs": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+        "tools/backtest-worker-env.js": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+        "tools/campaign-integrity.js": "c139a0e6cfc16078ce6e492cdc69dd5d5e4f9f207199ae77f0c706b1a38f7029",
+        "tools/matrix-sweep.js": "a20614982e10254e5e0ed4c6ecb6e30a8252c7bbdbe4e6258a44c83af1a12d5c",
+        "tools/strategy-lab.js": "57f7dac582243a0225b3310c345c5c71eb52dab77a01fcd14e2a1942973c7582"
+      },
+      "sourcesUnchanged": true,
+      "checks": [],
+      "caseResults": [],
+      "observations": [
+        {
+          "stdoutLine": 5,
+          "name": "untouched_actual_zero_trade_single",
+          "accepted": true,
+          "expected": true
+        },
+        {
+          "stdoutLine": 6,
+          "name": "untouched_single_lab_admission",
+          "accepted": true,
+          "expected": true
+        },
+        {
+          "stdoutLine": 8,
+          "name": "tampered_matrix_native_fields",
+          "accepted": false,
+          "expected": false
+        },
+        {
+          "stdoutLine": 10,
+          "name": "tampered_worker_native_fields",
+          "accepted": false,
+          "expected": false
+        },
+        {
+          "stdoutLine": 11,
+          "name": "wrong_single_parity_symbol",
+          "accepted": false,
+          "expected": false
+        },
+        {
+          "stdoutLine": 12,
+          "name": "new_valid_B_parity_against_consumed_A",
+          "accepted": false,
+          "expected": false
+        },
+        {
+          "stdoutLine": 14,
+          "name": "lab_new_valid_B_parity_against_consumed_A",
+          "accepted": false,
+          "expected": false
+        },
+        {
+          "stdoutLine": 15,
+          "name": "untouched_actual_zero_trade_bundle",
+          "accepted": true,
+          "expected": true
+        },
+        {
+          "stdoutLine": 16,
+          "name": "untouched_bundle_lab_admission",
+          "accepted": true,
+          "expected": true
+        }
+      ],
+      "fixtureResult": {
+        "stdoutLine": 17,
+        "stage": "candidate",
+        "observations": [
+          {
+            "name": "untouched_actual_zero_trade_single",
+            "accepted": true,
+            "expected": true
+          },
+          {
+            "name": "untouched_single_lab_admission",
+            "accepted": true,
+            "expected": true
+          },
+          {
+            "name": "tampered_matrix_native_fields",
+            "accepted": false,
+            "expected": false
+          },
+          {
+            "name": "tampered_worker_native_fields",
+            "accepted": false,
+            "expected": false
+          },
+          {
+            "name": "wrong_single_parity_symbol",
+            "accepted": false,
+            "expected": false
+          },
+          {
+            "name": "new_valid_B_parity_against_consumed_A",
+            "accepted": false,
+            "expected": false
+          },
+          {
+            "name": "lab_new_valid_B_parity_against_consumed_A",
+            "accepted": false,
+            "expected": false
+          },
+          {
+            "name": "untouched_actual_zero_trade_bundle",
+            "accepted": true,
+            "expected": true
+          },
+          {
+            "name": "untouched_bundle_lab_admission",
+            "accepted": true,
+            "expected": true
+          }
+        ],
+        "workerEvidence": "saved actual candidate-05 outputs",
+        "newWorkers": false,
+        "parityClaim": "synthetic offline mechanics only"
+      },
+      "artifactLines": 21,
+      "artifactMatches": 21,
+      "artifactErrors": [],
+      "restorationChecks": [
+        {
+          "path": "config/internals.json",
+          "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "config/settings.json",
+          "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/ExitContractManager.js",
+          "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/StateManager.js",
+          "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/TradingLoop.js",
+          "sha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/dto/DecisionLedgerSchema.js",
+          "sha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "foundation/ConfigLoader.js",
+          "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/DonchianBreakout.js",
+          "sha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/EMATrendRetest.js",
+          "sha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/PropSafeEMAPullback.js",
+          "sha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/RSI2MeanReversion.js",
+          "sha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/TimeSeriesMomentum.js",
+          "sha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogz-meta/pipeline-phase10-statemachine.js",
+          "sha256": "9a2a51c9f2f473c406534eb340dee598f61372144ea1607dbbe40d72f9cd4fa0",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogz-meta/specs/decision-ledger-schema.json",
+          "sha256": "cea623e917bf5e5a89e23b5b01b2ee3ab1b23860261d605dced1028a3b1fa0ba",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogzprime-ssl-server.js",
+          "sha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/mercury-astra-challenger.test.js",
+          "sha256": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/session-router-fail-safe.test.js",
+          "sha256": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/trade-replay-capture-contract.test.js",
+          "sha256": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "tools/data-parity-check.js",
+          "sha256": "e4b8dbe9295c8402297b359a54c59bf0b4b2f380ad62f70e03988e173f084f31",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "trai_brain/mercury-bridge/react-loop.js",
+          "sha256": "00d124bbf097343878fd163b15f3ca817595393a67f5691f9e1326b1dfab9644",
+          "matchesRecordedHashAndGitBase": true
+        }
+      ],
+      "consumerInputChecks": [
+        {
+          "path": "/tmp/matrix-native/single/matrix-tsla-1m-RSI-conf-2026-12-01-1796159807187.json",
+          "sha256": "e47b9e2581452230cbbd343a1550003e78cec219870a5be6c5d749da3102efba",
+          "matchesRecordedHash": true,
+          "matchesCandidate05Bytes": true
+        },
+        {
+          "path": "/tmp/matrix-native/single/runs/1796159806987-16-matrix-1796159804378-f9ob-bbfdd6ad-bde3-402d-88da-2c09d587f6a0/report-TSLA.json",
+          "sha256": "58d9c81cc7c91fec493e99daf635ea3793690e36f84bb9acb52cb4f2bb5783f7",
+          "matchesRecordedHash": true,
+          "matchesCandidate05Bytes": true
+        },
+        {
+          "path": "/tmp/matrix-native/bundle/matrix-native-streams-35cb95e95025-RSI-conf-2026-12-01-1796159811070.json",
+          "sha256": "bcf096ab0a929a339812fe509f5684de2aaefd03f49bd34f53b7140c463e7c53",
+          "matchesRecordedHash": true,
+          "matchesCandidate05Bytes": true
+        },
+        {
+          "path": "/tmp/matrix-native/bundle/runs/1796159810871-34-matrix-1796159807578-0e0m-990f6a9c-711a-40cb-a9ca-b26ed43a0798/report-native-streams.json",
+          "sha256": "5302affee885d1eb549ce10ef72cdfbf0e58da6a8ce968f80808384a56c836c8",
+          "matchesRecordedHash": true,
+          "matchesCandidate05Bytes": true
+        },
+        {
+          "path": "/tmp/matrix-native/single_descriptor/matrix-tsla-1m-RSI-conf-2026-12-01-1796159814383.json",
+          "sha256": "3fea803598287eb7f4009a45563bc67f5ee0f9f31a305cf7d0fa47f17b1aa4bc",
+          "matchesRecordedHash": true,
+          "matchesCandidate05Bytes": true
+        },
+        {
+          "path": "/tmp/matrix-native/single_descriptor/runs/1796159814163-52-matrix-1796159811526-xa8v-b603256a-92a8-4578-a728-2adfc85efa9e/report-TSLA.json",
+          "sha256": "5ca518f52aecd289310e21a35033424dcb46e2be5654ab5db5f161fbc75255c6",
+          "matchesRecordedHash": true,
+          "matchesCandidate05Bytes": true
+        }
+      ],
+      "stdout.log": {
+        "sha256": "6d80a089f900f80ab4dfc00516feabf3e2c14487d023c1cd13f187ed4733df8f",
+        "bytes": 1208658,
+        "lines": 38
+      },
+      "stderr.log": {
+        "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+        "bytes": 94,
+        "lines": 1
+      },
+      "identityMismatches": []
+    },
+    {
+      "name": "single-gap-before-01",
+      "receiptSha256": "e2662202407601082b0ca1cc468f710d28239c2c1fa1e1a212d21da9a73abbc5",
+      "exitStatus": 0,
+      "preparationExitStatus": null,
+      "timeout": null,
+      "sourcesBefore": {
+        "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+        "test/helpers/require-isolation.cjs": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+        "tools/backtest-worker-env.js": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+        "tools/campaign-integrity.js": "0468dff433c49cef56eaf2cd7e73ee44c3180a67eb470f2db7edb2b8e9eb7b68",
+        "tools/matrix-sweep.js": "a20614982e10254e5e0ed4c6ecb6e30a8252c7bbdbe4e6258a44c83af1a12d5c",
+        "tools/strategy-lab.js": "57f7dac582243a0225b3310c345c5c71eb52dab77a01fcd14e2a1942973c7582"
+      },
+      "sourcesUnchanged": true,
+      "checks": [],
+      "caseResults": [],
+      "observations": [
+        {
+          "stdoutLine": 5,
+          "name": "untouched_actual_zero_trade_single",
+          "accepted": true,
+          "expected": true
+        },
+        {
+          "stdoutLine": 6,
+          "name": "untouched_single_lab_admission",
+          "accepted": true,
+          "expected": true
+        },
+        {
+          "stdoutLine": 7,
+          "name": "tampered_matrix_native_fields",
+          "accepted": true,
+          "expected": true
+        },
+        {
+          "stdoutLine": 8,
+          "name": "tampered_worker_native_fields",
+          "accepted": true,
+          "expected": true
+        },
+        {
+          "stdoutLine": 9,
+          "name": "wrong_single_parity_symbol",
+          "accepted": true,
+          "expected": true
+        },
+        {
+          "stdoutLine": 10,
+          "name": "new_valid_B_parity_against_consumed_A",
+          "accepted": true,
+          "expected": true
+        },
+        {
+          "stdoutLine": 11,
+          "name": "lab_new_valid_B_parity_against_consumed_A",
+          "accepted": true,
+          "expected": true
+        },
+        {
+          "stdoutLine": 12,
+          "name": "untouched_actual_zero_trade_bundle",
+          "accepted": true,
+          "expected": true
+        },
+        {
+          "stdoutLine": 13,
+          "name": "untouched_bundle_lab_admission",
+          "accepted": true,
+          "expected": true
+        }
+      ],
+      "fixtureResult": {
+        "stdoutLine": 14,
+        "stage": "baseline",
+        "observations": [
+          {
+            "name": "untouched_actual_zero_trade_single",
+            "accepted": true,
+            "expected": true
+          },
+          {
+            "name": "untouched_single_lab_admission",
+            "accepted": true,
+            "expected": true
+          },
+          {
+            "name": "tampered_matrix_native_fields",
+            "accepted": true,
+            "expected": true
+          },
+          {
+            "name": "tampered_worker_native_fields",
+            "accepted": true,
+            "expected": true
+          },
+          {
+            "name": "wrong_single_parity_symbol",
+            "accepted": true,
+            "expected": true
+          },
+          {
+            "name": "new_valid_B_parity_against_consumed_A",
+            "accepted": true,
+            "expected": true
+          },
+          {
+            "name": "lab_new_valid_B_parity_against_consumed_A",
+            "accepted": true,
+            "expected": true
+          },
+          {
+            "name": "untouched_actual_zero_trade_bundle",
+            "accepted": true,
+            "expected": true
+          },
+          {
+            "name": "untouched_bundle_lab_admission",
+            "accepted": true,
+            "expected": true
+          }
+        ],
+        "workerEvidence": "saved actual candidate-05 outputs",
+        "newWorkers": false,
+        "parityClaim": "synthetic offline mechanics only"
+      },
+      "artifactLines": 21,
+      "artifactMatches": 21,
+      "artifactErrors": [],
+      "restorationChecks": [
+        {
+          "path": "config/internals.json",
+          "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "config/settings.json",
+          "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/ExitContractManager.js",
+          "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/StateManager.js",
+          "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/TradingLoop.js",
+          "sha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "core/dto/DecisionLedgerSchema.js",
+          "sha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "foundation/ConfigLoader.js",
+          "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/DonchianBreakout.js",
+          "sha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/EMATrendRetest.js",
+          "sha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/PropSafeEMAPullback.js",
+          "sha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/RSI2MeanReversion.js",
+          "sha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "modules/TimeSeriesMomentum.js",
+          "sha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogz-meta/pipeline-phase10-statemachine.js",
+          "sha256": "9a2a51c9f2f473c406534eb340dee598f61372144ea1607dbbe40d72f9cd4fa0",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogz-meta/specs/decision-ledger-schema.json",
+          "sha256": "cea623e917bf5e5a89e23b5b01b2ee3ab1b23860261d605dced1028a3b1fa0ba",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "ogzprime-ssl-server.js",
+          "sha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/mercury-astra-challenger.test.js",
+          "sha256": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/session-router-fail-safe.test.js",
+          "sha256": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "test/trade-replay-capture-contract.test.js",
+          "sha256": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "tools/data-parity-check.js",
+          "sha256": "e4b8dbe9295c8402297b359a54c59bf0b4b2f380ad62f70e03988e173f084f31",
+          "matchesRecordedHashAndGitBase": true
+        },
+        {
+          "path": "trai_brain/mercury-bridge/react-loop.js",
+          "sha256": "00d124bbf097343878fd163b15f3ca817595393a67f5691f9e1326b1dfab9644",
+          "matchesRecordedHashAndGitBase": true
+        }
+      ],
+      "consumerInputChecks": [
+        {
+          "path": "/tmp/matrix-native/single/matrix-tsla-1m-RSI-conf-2026-12-01-1796159807187.json",
+          "sha256": "e47b9e2581452230cbbd343a1550003e78cec219870a5be6c5d749da3102efba",
+          "matchesRecordedHash": true,
+          "matchesCandidate05Bytes": true
+        },
+        {
+          "path": "/tmp/matrix-native/single/runs/1796159806987-16-matrix-1796159804378-f9ob-bbfdd6ad-bde3-402d-88da-2c09d587f6a0/report-TSLA.json",
+          "sha256": "58d9c81cc7c91fec493e99daf635ea3793690e36f84bb9acb52cb4f2bb5783f7",
+          "matchesRecordedHash": true,
+          "matchesCandidate05Bytes": true
+        },
+        {
+          "path": "/tmp/matrix-native/bundle/matrix-native-streams-35cb95e95025-RSI-conf-2026-12-01-1796159811070.json",
+          "sha256": "bcf096ab0a929a339812fe509f5684de2aaefd03f49bd34f53b7140c463e7c53",
+          "matchesRecordedHash": true,
+          "matchesCandidate05Bytes": true
+        },
+        {
+          "path": "/tmp/matrix-native/bundle/runs/1796159810871-34-matrix-1796159807578-0e0m-990f6a9c-711a-40cb-a9ca-b26ed43a0798/report-native-streams.json",
+          "sha256": "5302affee885d1eb549ce10ef72cdfbf0e58da6a8ce968f80808384a56c836c8",
+          "matchesRecordedHash": true,
+          "matchesCandidate05Bytes": true
+        },
+        {
+          "path": "/tmp/matrix-native/single_descriptor/matrix-tsla-1m-RSI-conf-2026-12-01-1796159814383.json",
+          "sha256": "3fea803598287eb7f4009a45563bc67f5ee0f9f31a305cf7d0fa47f17b1aa4bc",
+          "matchesRecordedHash": true,
+          "matchesCandidate05Bytes": true
+        },
+        {
+          "path": "/tmp/matrix-native/single_descriptor/runs/1796159814163-52-matrix-1796159811526-xa8v-b603256a-92a8-4578-a728-2adfc85efa9e/report-TSLA.json",
+          "sha256": "5ca518f52aecd289310e21a35033424dcb46e2be5654ab5db5f161fbc75255c6",
+          "matchesRecordedHash": true,
+          "matchesCandidate05Bytes": true
+        }
+      ],
+      "stdout.log": {
+        "sha256": "c65a491973f47ec7f376677be7484de06d03da00bb367bdf72a0c6cf0e249b66",
+        "bytes": 1202831,
+        "lines": 35
+      },
+      "stderr.log": {
+        "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+        "bytes": 94,
+        "lines": 1
+      },
+      "identityMismatches": []
+    }
+  ]
+}

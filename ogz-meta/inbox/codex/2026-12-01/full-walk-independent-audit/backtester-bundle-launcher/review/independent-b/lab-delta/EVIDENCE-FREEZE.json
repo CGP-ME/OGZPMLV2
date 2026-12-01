@@ -1,0 +1,60 @@
+{
+  "frozenAtUtc": "2026-12-01T22:37:38.937483+00:00",
+  "phase": "Post-source-freeze Lab evidence assessment and final bounded four-source delivery verdict",
+  "finalTree": "94d0c8a43b9ebc608b0e6455b18811974408c052",
+  "base": "b945efe24bd871c379488f3dcc0df92a95c0c8e9",
+  "sourceFirstFreezeSha256": "db0f3b034d69330ec5b5c9cdcb88cf9a7e0951821a784bc7efe22bea1faac3ba",
+  "authorFreezeSha256": "b2349bb7bdcd2d32551732f791d30f2ee9446f908d0ede13666e58c73bbe3f98",
+  "authorOriginalArtifactsVerified": 56,
+  "rawExportsMatched": 26,
+  "artifacts": [
+    {
+      "path": "EVIDENCE-ASSESSMENT.md",
+      "sha256": "538c9b8b39a01930358030a79f5004ef5b0099f9d54671303e5465159382b26b",
+      "bytes": 6674,
+      "lines": 38
+    },
+    {
+      "path": "FINAL-DELIVERY-VERDICT.md",
+      "sha256": "867f944614ea91ea572d53d58f3b8991fa594131de514408fdeb1fe76721ff07",
+      "bytes": 7170,
+      "lines": 35
+    },
+    {
+      "path": "EVIDENCE-VALIDATION.json",
+      "sha256": "9c5200c63c03b2ddcaafc46209f8cc8a630d4a36acb3313effbdb1d509f4eb8b",
+      "bytes": 23877,
+      "lines": 610
+    },
+    {
+      "path": "EVIDENCE-OUTCOMES.json",
+      "sha256": "248a34e833538a80f3d3e804ba897c4261e026aeb1334fc390fee4598413ec3e",
+      "bytes": 16794,
+      "lines": 445
+    },
+    {
+      "path": "EVIDENCE-READ-MANIFEST.json",
+      "sha256": "7de0594c1591101a4313356359d04079c0906bb0925ffb04bc8eb6b6ab690928",
+      "bytes": 9657,
+      "lines": 238
+    },
+    {
+      "path": "FINAL-IDENTITY-AND-CUSTODY.json",
+      "sha256": "ae192fbcbc09fa05617c148faef0cb44cc431df223c53f655a8476a8ad412e9d",
+      "bytes": 2844,
+      "lines": 86
+    },
+    {
+      "path": "EVIDENCE-MANIFEST.md",
+      "sha256": "232499ad8f807e577875f9c3b88f9235fd9b90d1f2ca42410c4f8ccf2b5704d0",
+      "bytes": 1708,
+      "lines": 19
+    }
+  ],
+  "artifactCount": 7,
+  "verdict": "Bounded four-source delivery supported; named limits remain; no positive nonzero Lab admission or complete final-tree campaign acceptance claim",
+  "peerOrPanelConsensusClaim": false,
+  "newTargetExecutionOrImport": false,
+  "productionOrGitMutation": false,
+  "priorFreezesImmutable": true
+}

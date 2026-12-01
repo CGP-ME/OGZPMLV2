@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "launchProfile": "backtest-all",
+  "identity": {
+    "broker": "alpaca",
+    "assetClass": "stocks",
+    "tradingPair": "TSLA",
+    "candleTimeframe": "15m",
+    "symbols": [
+      "TSLA",
+      "MSFT"
+    ]
+  },
+  "data": {
+    "streams": [
+      {
+        "candleFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/fixtures/MSFT-15m.json",
+        "symbol": "MSFT",
+        "timeframe": "15m",
+        "provider": "alpaca",
+        "feed": "iex",
+        "adjustment": "all",
+        "sessionProfile": "extended"
+      },
+      {
+        "candleFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/fixtures/MSFT-1m.json",
+        "symbol": "MSFT",
+        "timeframe": "1m",
+        "provider": "alpaca",
+        "feed": "iex",
+        "adjustment": "all",
+        "sessionProfile": "extended"
+      },
+      {
+        "candleFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/fixtures/TSLA-15m.json",
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "provider": "alpaca",
+        "feed": "iex",
+        "adjustment": "all",
+        "sessionProfile": "extended"
+      },
+      {
+        "candleFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/fixtures/TSLA-1m.json",
+        "symbol": "TSLA",
+        "timeframe": "1m",
+        "provider": "alpaca",
+        "feed": "iex",
+        "adjustment": "all",
+        "sessionProfile": "extended"
+      }
+    ]
+  },
+  "report": {
+    "tag": "matrix-1796162660667-segv",
+    "outputDir": "/tmp/matrix-stop-receipt/results"
+  },
+  "state": {
+    "stateFile": "/tmp/matrix-stop-receipt/results/worker-state/matrix-1796162660667-segv/account.json",
+    "dataDir": "/tmp/matrix-stop-receipt/results/worker-state/matrix-1796162660667-segv",
+    "freshStart": true
+  },
+  "services": {
+    "dashboard": false,
+    "notifications": false,
+    "sentry": false,
+    "webhookOrders": false
+  },
+  "tuningProfile": "native-probe",
+  "feeProfile": "ttp_real",
+  "overrides": {
+    "strategies.soloFilter": [
+      "RSI"
+    ],
+    "strategies.RSI.regimeMaFilter.enabled": false,
+    "strategies.RSI.exitAbove": 99,
+    "confidence.minTradeConfidence": 0.1,
+    "positionSizing.maxPositionSize": 0.25,
+    "exitContracts.RSI.stopLossPercent": -10,
+    "exitContracts.RSI.takeProfitPercent": 50,
+    "exitContracts.RSI.profitManagement.trail.enabled": false,
+    "exitContracts.RSI.profitManagement.tieredExit.enabled": true,
+    "exitContracts.RSI.profitManagement.tieredExit.enableMarketAdaptation": false,
+    "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier1": 0.002,
+    "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier2": 0.5,
+    "exitContracts.RSI.profitManagement.tieredExit.profitTiers.tier3": 0.7,
+    "exitContracts.RSI.profitManagement.tieredExit.profitTiers.final": 1,
+    "exitContracts.RSI.profitManagement.tieredExit.tier1ExitFraction": 0.5
+  }
+}

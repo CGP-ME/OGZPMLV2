@@ -55,7 +55,9 @@ const { spawn } = require('child_process');
 const fs = require('fs');
 const path = require('path');
 const os = require('os');
+const { createHash } = require('crypto');
 const ConfigLoader = require('../foundation/ConfigLoader');
+const { validateDatasetReceipt, validateNativeDatasetReport } = require('./campaign-integrity');
 
 // ===================================================================
 // HARDWARE DETECTION
@@ -160,7 +162,12 @@ function summarizeFailedResult(result) {
   var error = result.error || getWorkerFailureReason(result);
   return {
     name: result.name,
+    nameMeaning: result.nameMeaning,
     strategy: result.strategy,
+    lockedSL: result.lockedSL,
+    lockedSLMeaning: result.lockedSLMeaning,
+    stopLossPercent: result.stopLossPercent,
+    stopLossMeaning: result.stopLossMeaning,
     elapsed: result.elapsed,
     exitCode: result.exitCode,
     exitSignal: result.exitSignal || null,
@@ -173,17 +180,24 @@ function summarizeFailedResult(result) {
     workerLogPath: result.workerLogPath || null,
     requestedOverrides: { ...((result.config && result.config.overrides) || {}) },
     resolvedWorkerConfig: result.workerEnv || null,
+    dataset: result.dataset || null,
+    overrideReceipt: result.overrideReceipt || null,
+    inputAdmission: result.inputAdmission || null,
+    dataCoverage: result.dataCoverage || null,
+    configuration: result.configuration || null,
+    frameScope: result.frameScope || null,
+    failureStage: result.failureStage || null,
   };
 }
 
-function buildWorkerProcessErrorResult(config, env, reportTag, output, err, elapsed, workerLogDir) {
+function buildWorkerProcessErrorResult(config, env, reportTag, output, err, elapsed, workerLogDir, workerEnvReceipt) {
   var workerLogPath = writeWorkerOutputLog(reportTag, output, workerLogDir);
   return {
-    ...buildWorkerResult(config),
+    ...buildWorkerResult(config, workerEnvReceipt?.stopInput),
     exitCode: null,
     exitSignal: null,
     config: config,
-    workerEnv: summarizeWorkerEnv(env),
+    workerEnv: workerEnvReceipt || summarizeWorkerEnv(env),
     error: err.message,
     elapsed: elapsed,
     workerLogPath: workerLogPath,
@@ -213,6 +227,78 @@ function getDataLabel(dataFile) {
   base = base.replace(/-5m-/, '-');
   base = base.replace(/-1h-/, '-');
   return base;
+}
+
+// The input projection carries only native identity/data and declared overrides.
+// Profiles, worker paths and services remain owned by the existing launcher.
+function prepareMatrixDataset(dataFile, descriptorPath) {
+  const errors = [];
+  const object = value => value !== null && typeof value === 'object' && !Array.isArray(value);
+  const exactKeys = (value, allowed, required, label) => {
+    if (!object(value)) { errors.push(label + ' must be an object'); return false; }
+    for (const key of Object.keys(value)) if (!allowed.includes(key)) errors.push(label + ' unknown field ' + key);
+    for (const key of required) if (!Object.hasOwn(value, key)) errors.push(label + ' missing ' + key);
+    return true;
+  };
+  const hash = bytes => createHash('sha256').update(bytes).digest('hex');
+  try {
+    let identity, data, declaredOverrides, source;
+    if (descriptorPath) {
+      const sourcePath = path.resolve(PROJECT_ROOT, descriptorPath);
+      const bytes = fs.readFileSync(sourcePath);
+      const supplied = JSON.parse(bytes);
+      if (!exactKeys(supplied, ['schemaVersion', 'identity', 'data', 'overrides'], ['schemaVersion', 'identity', 'data', 'overrides'], 'dataset')) {
+        return { ok: false, errors };
+      }
+      if (supplied.schemaVersion !== 1) errors.push('dataset schemaVersion must be 1');
+      const identityKeys = ['broker', 'assetClass', 'tradingPair', 'symbols', 'candleTimeframe'];
+      if (exactKeys(supplied.identity, identityKeys, identityKeys, 'identity')) {
+        for (const key of identityKeys.filter(key => key !== 'symbols')) {
+          if (typeof supplied.identity[key] !== 'string' || !supplied.identity[key].trim()) errors.push('identity ' + key + ' must be a nonempty string');
+        }
+        if (!Array.isArray(supplied.identity.symbols) || !supplied.identity.symbols.length
+            || supplied.identity.symbols.some(value => typeof value !== 'string' || !value.trim())) errors.push('identity symbols must be nonempty strings');
+      }
+      if (exactKeys(supplied.data, ['candleFile', 'streams'], [], 'data')) {
+        if (Object.keys(supplied.data).length !== 1) errors.push('data requires exactly one of candleFile/streams');
+        if (Object.hasOwn(supplied.data, 'candleFile')) {
+          if (typeof supplied.data.candleFile !== 'string' || !supplied.data.candleFile.trim()) errors.push('data candleFile must be a nonempty path');
+        } else if (!Array.isArray(supplied.data.streams) || !supplied.data.streams.length) errors.push('data streams must be a nonempty array');
+        else supplied.data.streams.forEach((stream, index) => {
+          const required = ['candleFile', 'symbol', 'timeframe', 'provider'];
+          if (exactKeys(stream, [...required, 'feed', 'adjustment', 'sessionProfile'], required, 'stream ' + index)) {
+            for (const key of Object.keys(stream)) if (typeof stream[key] !== 'string' || !stream[key].trim()) errors.push('stream ' + index + ' ' + key + ' must be a nonempty string');
+          }
+        });
+      }
+      if (!object(supplied.overrides)) errors.push('overrides must be an object');
+      if (errors.length) return { ok: false, errors };
+      identity = supplied.identity;
+      data = supplied.data;
+      declaredOverrides = supplied.overrides;
+      source = { kind: 'dataset_descriptor', path: sourcePath, sha256: hash(bytes) };
+    } else {
+      identity = resolveInstrumentFromDataFile(dataFile);
+      data = { candleFile: dataFile };
+      declaredOverrides = {};
+      source = { kind: 'single_file', path: path.resolve(PROJECT_ROOT, dataFile) };
+    }
+    const bundle = Array.isArray(data.streams);
+    data = bundle ? { streams: data.streams.map(stream => ({ ...stream, candleFile: path.resolve(PROJECT_ROOT, stream.candleFile) })) }
+      : { candleFile: path.resolve(PROJECT_ROOT, data.candleFile) };
+    const declarations = bundle ? data.streams : [{ candleFile: data.candleFile, symbol: identity.tradingPair,
+      timeframe: identity.candleTimeframe, broker: identity.broker }];
+    const files = declarations.map(stream => ({ ...stream, sha256: hash(fs.readFileSync(stream.candleFile)) }));
+    if (!descriptorPath) source.sha256 = files[0].sha256;
+    const receipt = { schemaVersion: 1, source, identity, data, declaredOverrides, files };
+    const dataset = { serialization: 'JSON.stringify(receipt)', sha256: hash(JSON.stringify(receipt)), receipt };
+    const checked = validateDatasetReceipt(dataset);
+    if (!checked.ok) return checked;
+    const freeze = value => { if (value && typeof value === 'object') { Object.values(value).forEach(freeze); Object.freeze(value); } return value; };
+    return { ok: true, dataset: freeze(dataset) };
+  } catch (error) {
+    return { ok: false, errors: ['dataset input unreadable/invalid: ' + error.message] };
+  }
 }
 
 // Build the full strict-monotonic tier cube (tier1 < tier2 < tier3) from a
@@ -476,7 +562,7 @@ function filterStrategiesForPhase(strategies, phase) {
 function generateMatrix(strategies, grid, phase, candleTimeframe) {
   const configs = [];
   const phaseStrategies = filterStrategiesForPhase(strategies, phase).runnable;
-  const resolvedTimeframe = String(candleTimeframe).trim();
+  const resolvedTimeframe = candleTimeframe == null ? null : String(candleTimeframe).trim();
 
   for (const strat of phaseStrategies) {
     // Confidence phase tests entry threshold against the locked exit contract.
@@ -506,6 +592,7 @@ function generateMatrix(strategies, grid, phase, candleTimeframe) {
 
               configs.push({
                 name,
+                nameMeaning: 'generated_trial_request',
                 strategy: strat,
                 timeframe: resolvedTimeframe,
                 strategyParams: paramCombo.values,
@@ -531,29 +618,57 @@ function generateMatrix(strategies, grid, phase, candleTimeframe) {
 // (Same pattern as parallel-backtest.js)
 // ===================================================================
 
-function runWorker(config, dataFile, stockMode, profileName, feeProfileName, resultsDir) {
+function runWorker(config, dataset, stockMode, profileName, feeProfileName, resultsDir) {
   return new Promise(function(resolve) {
     var startTime = Date.now();
     var uid = 'matrix-' + Date.now() + '-' + Math.random().toString(36).substr(2, 4);
     var dataDir = path.join(resultsDir, 'worker-state', uid);
     var stateFile = path.join(dataDir, 'account.json');
 
-    var instrumentIdentity = resolveInstrumentFromDataFile(dataFile);
-
-    var env = buildBacktestWorkerEnv({
-      sourceEnv: process.env,
-      projectRoot: PROJECT_ROOT,
-      dataFile: dataFile,
-      stateFile: stateFile,
-      dataDir: dataDir,
-      reportTag: uid,
-      outputDir: resultsDir,
-      freshStart: true,
-      profileName: profileName,
-      feeProfileName: feeProfileName,
-      overrides: config.overrides,
-      instrumentIdentity: instrumentIdentity,
-    });
+    var declared = dataset.receipt.declaredOverrides;
+    var effective = { ...declared, ...config.overrides };
+    var overrideReceipt = { declared, generated: config.overrides, effective,
+      replacedDeclared: Object.keys(config.overrides).filter(key => Object.hasOwn(declared, key))
+        .map(key => ({ path: key, declaredValue: declared[key], generatedValue: config.overrides[key] })), resolved: null };
+    var env, workerEnv;
+    try {
+      env = buildBacktestWorkerEnv({
+        sourceEnv: process.env,
+        projectRoot: PROJECT_ROOT,
+        ...(dataset.receipt.data.streams ? { streams: dataset.receipt.data.streams } : { dataFile: dataset.receipt.data.candleFile }),
+        stateFile: stateFile,
+        dataDir: dataDir,
+        reportTag: uid,
+        outputDir: resultsDir,
+        freshStart: true,
+        profileName: profileName,
+        feeProfileName: feeProfileName,
+        overrides: effective,
+        instrumentIdentity: dataset.receipt.identity,
+      });
+      workerEnv = summarizeWorkerEnv(env);
+      workerEnv.fingerprintScope = 'descriptor_preflight_without_dotenv';
+      // Use the exact child environment and ConfigLoader's normal dotenv path.
+      // Persist identities only; the resolved configuration contains credentials.
+      var runtimeSnapshot = ConfigLoader.snapshot(env, {
+        role: 'bot', silent: true, runDescriptorPath: env.BACKTEST_RUN_DESCRIPTOR_PATH,
+      });
+      workerEnv.runtimeConfiguration = {
+        fingerprint: runtimeSnapshot.fingerprint,
+        role: runtimeSnapshot.role,
+        revisions: runtimeSnapshot.revisions,
+        descriptorPath: runtimeSnapshot.runDescriptor.path,
+        descriptorHash: runtimeSnapshot.runDescriptor.hash,
+        validation: { errors: [...runtimeSnapshot.errors], warnings: [...runtimeSnapshot.warnings] },
+      };
+      workerEnv.stopInput = buildStopInputReceipt(config, runtimeSnapshot);
+      overrideReceipt.resolved = workerEnv.overrides;
+    } catch (error) {
+      if (env) removeBacktestRunDescriptor(env);
+      resolve({ ...buildWorkerResult(config, workerEnv?.stopInput), config, dataset, overrideReceipt, workerEnv: workerEnv || null,
+        failureStage: 'worker_descriptor', error: error.message, exitCode: null, elapsed: ((Date.now() - startTime) / 1000).toFixed(1) });
+      return;
+    }
 
     var output = '';
     var settled = false;
@@ -577,10 +692,10 @@ function runWorker(config, dataFile, stockMode, profileName, feeProfileName, res
     child.on('close', function(code, signal) {
       if (settled) return;
       var elapsed = ((Date.now() - startTime) / 1000).toFixed(1);
-      var result = buildWorkerResult(config);
-      var reportResult = code === 0 ? tryReadReport(PROJECT_ROOT, uid, resultsDir) : null;
+      var result = buildWorkerResult(config, workerEnv.stopInput);
+      var reportResult = tryReadReport(PROJECT_ROOT, uid, resultsDir, { dataset, workerEnv });
       if (reportResult) Object.assign(result, reportResult);
-      else result.error = code === 0
+      if (!reportResult || code !== 0) result.error = code === 0
         ? 'No completed worker report with required financial metrics'
         : (signal ? 'Worker terminated by ' + signal : 'Worker exited with code ' + code);
 
@@ -588,11 +703,12 @@ function runWorker(config, dataFile, stockMode, profileName, feeProfileName, res
       result.exitCode = code;
       result.exitSignal = signal || null;
       result.config = config;
-      result.workerEnv = summarizeWorkerEnv(env);
+      result.workerEnv = workerEnv;
+      result.dataset = dataset;
+      result.overrideReceipt = overrideReceipt;
       result.workerErrors = normalizeWorkerErrors(result.workerErrors);
+      result.workerLogPath = writeWorkerOutputLog(uid, output, path.join(resultsDir, 'worker-logs'));
       if (hasWorkerError(result)) {
-        var workerLogPath = writeWorkerOutputLog(uid, output);
-        if (workerLogPath) result.workerLogPath = workerLogPath;
         if (!result.error) result.error = getWorkerFailureReason(result);
       }
 
@@ -606,20 +722,39 @@ function runWorker(config, dataFile, stockMode, profileName, feeProfileName, res
         uid,
         output,
         err,
-        ((Date.now() - startTime) / 1000).toFixed(1)
+        ((Date.now() - startTime) / 1000).toFixed(1),
+        path.join(resultsDir, 'worker-logs'),
+        workerEnv
       );
+      Object.assign(failure, { dataset, overrideReceipt, workerEnv });
       finish(failure);
     });
   });
 }
 
-function buildWorkerResult(config) {
+function buildStopInputReceipt(config, runtimeSnapshot) {
+  var stopPath = 'exitContracts.' + config.strategy + '.stopLossPercent';
+  var resolved = runtimeSnapshot.config.exitContracts?.[config.strategy]?.stopLossPercent;
+  return {
+    path: stopPath,
+    scope: 'strategy_configuration_before_trade_contract',
+    resolvedPercent: Number.isFinite(resolved) ? resolved : null,
+    source: Number.isFinite(resolved) ? (runtimeSnapshot.sources[stopPath] ?? null) : null,
+    canonicalBaselineMagnitudePercent: config.lockedSL,
+    generatedOverridePercent: Object.hasOwn(config.overrides, stopPath) ? config.overrides[stopPath] : null,
+  };
+}
+
+function buildWorkerResult(config, stopInput) {
   return {
     name: config.name,
+    nameMeaning: 'generated_trial_request',
     strategy: config.strategy,
     timeframe: config.timeframe || null,
     lockedSL: config.lockedSL,
-    stopLossPercent: config.sl,
+    lockedSLMeaning: 'canonical_baseline_magnitude',
+    stopLossPercent: Number.isFinite(stopInput?.resolvedPercent) ? Math.abs(stopInput.resolvedPercent) : null,
+    stopLossMeaning: 'strategy_configuration_magnitude_before_trade_contract',
     tiers: config.tiers,
     conf: config.conf,
     finalBalance: null,
@@ -635,6 +770,10 @@ function buildWorkerResult(config) {
     avgLoss: null,
     workerErrors: 0,
   };
+}
+
+function formatConfiguredStopInput(value) {
+  return value == null ? 'unavailable' : value + '%';
 }
 
 function finiteNumber(value) {
@@ -661,7 +800,7 @@ function listTaggedReports(scanDir, tag) {
   return reports;
 }
 
-function tryReadReport(projectRoot, tag, outputRoot) {
+function tryReadReport(projectRoot, tag, outputRoot, expected = null) {
   try {
     if (!tag) return null;
     // FIX 2026-04-22: per-worker tag filter — prevents race condition under parallelism.
@@ -684,11 +823,23 @@ function tryReadReport(projectRoot, tag, outputRoot) {
     // via BACKTEST_REPORT_TAG uid, and tryReadReport filters by tag (scanDir logic above).
 
     var summary = data.summary || {};
+    var evidence = expected ? {
+      reportPath, dataset: expected.dataset, inputAdmission: data.inputAdmission || null,
+      dataCoverage: data.dataCoverage || null, configuration: data.configuration || null,
+      executionComplete: summary.executionComplete === true,
+      frameScope: { observationTimeframes: data.dataCoverage?.scheduling?.observationOrder || null,
+        entryTimeframes: data.dataCoverage?.scheduling?.entryOrder || null },
+    } : {};
+    if (expected) {
+      var admitted = validateNativeDatasetReport(data, expected);
+      if (!admitted.ok) return { ...evidence, error: admitted.errors.join('; '), failureStage: 'worker_report' };
+    }
     if (summary.executionComplete !== true) return null;
     var totalTrades = finiteNumber(data.metrics && data.metrics.totalTrades);
     var reportedWinRate = finiteNumber(data.metrics && data.metrics.winRate);
     var netPnl = finiteNumber(summary.totalPnL);
-    if (totalTrades == null || reportedWinRate == null || netPnl == null) return null;
+    if (totalTrades == null || reportedWinRate == null || netPnl == null) return expected
+      ? { ...evidence, error: 'Completed worker report missing required financial metrics', failureStage: 'worker_report' } : null;
     var tradeList = data.trades || [];
 
     // CC-A Change 3 (Option B): aggregate pattern dimensions per (strategy,
@@ -726,6 +877,7 @@ function tryReadReport(projectRoot, tag, outputRoot) {
 
     // Financial fields come from the completed runner report, never console text.
     return {
+      ...evidence,
       finalBalance: finiteNumber(summary.finalBalance),
       startingBalance: finiteNumber(summary.initialBalance),
       trades: totalTrades,
@@ -743,14 +895,16 @@ function tryReadReport(projectRoot, tag, outputRoot) {
       // CC-A Change 3: aggregated pattern dimensions for harvester
       dimensionAgg: Object.values(dimensionAgg),
     };
-  } catch (e) { return null; }
+  } catch (e) { return expected ? { error: 'Worker report unreadable: ' + e.message, failureStage: 'worker_report' } : null; }
 }
 
 // ===================================================================
 // PARALLEL RUNNER
 // ===================================================================
 
-async function runMatrix(configs, dataFile, stockMode, soloStrategy, phase, profileName, feeProfileName, resultsDir = RESULTS_DIR, harvestOptions = {}) {
+async function runMatrix(configs, dataset, stockMode, soloStrategy, phase, profileName, feeProfileName, resultsDir = RESULTS_DIR, harvestOptions = {}) {
+  var bundle = Array.isArray(dataset.receipt.data.streams);
+  var dataFile = bundle ? null : dataset.receipt.data.candleFile;
   var tuningProfile = resolveTuningProfile(profileName);
   var feeProfile = resolveFeeProfile(feeProfileName);
   var totalStart = Date.now();
@@ -759,7 +913,7 @@ async function runMatrix(configs, dataFile, stockMode, soloStrategy, phase, prof
   console.log('  OGZPrime MATRIX SWEEP' + (stockMode ? ' [STOCK MODE]' : ''));
   console.log('  ' + cpuModel + ' | ' + threadCount + ' threads | ' + MAX_WORKERS + ' workers');
   console.log('  ' + configs.length + ' configurations to test');
-  console.log('  Data: ' + dataFile);
+  console.log('  Data: ' + (bundle ? 'native streams ' + dataset.sha256 : dataFile));
   console.log('  Profile: ' + tuningProfile.name);
   console.log('  Fee profile: ' + feeProfile.name);
   console.log('  ETA: ~' + Math.ceil(configs.length / MAX_WORKERS * 30 / 60) + ' minutes');
@@ -783,7 +937,7 @@ async function runMatrix(configs, dataFile, stockMode, soloStrategy, phase, prof
     process.stdout.write('  Batch ' + batchNum + '/' + totalBatches + ' (' + pct + '% done, ' + batch.length + ' workers)...');
 
     var batchResults = await Promise.all(
-      batch.map(function(c) { return runWorker(c, dataFile, stockMode, tuningProfile.name, feeProfile.name, resultsDir); })
+      batch.map(function(c) { return runWorker(c, dataset, stockMode, tuningProfile.name, feeProfile.name, resultsDir); })
     );
 
     batchResults.forEach(function(r) { results.push(r); });
@@ -835,7 +989,7 @@ async function runMatrix(configs, dataFile, stockMode, soloStrategy, phase, prof
 
     console.log('\n  +-- ' + strat + ' (' + stratResults.length + ' configs tested) -----');
     console.log('  |');
-    console.log('  |  BEST:   Config=' + best.name + ' StopSetting=' + best.stopLossPercent + '% LockedSL=' + best.lockedSL + '% Tiers=' + formatTiers(best.tiers) + ' Conf=' + (best.conf * 100).toFixed(0) + '%');
+    console.log('  |  BEST:   GeneratedTrial=' + best.name + ' ConfiguredStopInput=' + formatConfiguredStopInput(best.stopLossPercent) + ' CanonicalStopBaselineMagnitude=' + best.lockedSL + '% Tiers=' + formatTiers(best.tiers) + ' Conf=' + (best.conf * 100).toFixed(0) + '%');
     console.log('  |          P&L: $' + best.netPnl.toFixed(2) + ' | ' + (best.trades != null ? best.trades : '?') + ' trades | WR: ' + (best.winRate != null ? best.winRate.toFixed(1) : '?') + '%');
     if (best.maxDrawdown != null) {
       console.log('  |          DD: ' + best.maxDrawdown.toFixed(1) + '% | PF: ' + (best.profitFactor != null ? best.profitFactor.toFixed(2) : '?'));
@@ -848,7 +1002,7 @@ async function runMatrix(configs, dataFile, stockMode, soloStrategy, phase, prof
     // Show top 5
     console.log('  |  Top 5:');
     stratResults.slice(0, 5).forEach(function(r, idx) {
-      console.log('  |   #' + (idx + 1) + ' Config=' + r.name + ' TF=' + (r.timeframe || 'default') + ' StopSetting=' + r.stopLossPercent + '% LockedSL=' + r.lockedSL + ' Tiers=' + formatTiers(r.tiers) + ' C=' + (r.conf * 100).toFixed(0) + '%  ->  $' + r.netPnl.toFixed(2) + ' | ' + (r.trades != null ? r.trades : '?') + ' trades | WR ' + (r.winRate != null ? r.winRate.toFixed(1) : '?') + '%');
+      console.log('  |   #' + (idx + 1) + ' GeneratedTrial=' + r.name + ' TF=' + (r.timeframe || (bundle ? 'native-streams' : 'unavailable')) + ' ConfiguredStopInput=' + formatConfiguredStopInput(r.stopLossPercent) + ' CanonicalStopBaselineMagnitude=' + r.lockedSL + '% Tiers=' + formatTiers(r.tiers) + ' C=' + (r.conf * 100).toFixed(0) + '%  ->  $' + r.netPnl.toFixed(2) + ' | ' + (r.trades != null ? r.trades : '?') + ' trades | WR ' + (r.winRate != null ? r.winRate.toFixed(1) : '?') + '%');
     });
 
     // Report the measured top-three profitability without turning it into an
@@ -864,19 +1018,20 @@ async function runMatrix(configs, dataFile, stockMode, soloStrategy, phase, prof
 
   // -- Cross-strategy summary --
   console.log('\n' + '='.repeat(72));
-  console.log('  BEST HONORED SWEEP CONFIG PER STRATEGY');
+  console.log('  BEST MEASURED GENERATED TRIAL PER STRATEGY');
   console.log('='.repeat(72));
+  console.log('  ConfiguredStopInput is the resolved configuration magnitude before each trade contract; it is not every frozen trade stop.');
 
   Object.entries(bestPerStrategy).forEach(function(e) {
     var stName = e[0], b = e[1];
-    console.log('  ' + stName + ': Config=' + b.name + ' timeframe=' + (b.timeframe || 'default') + ' conf=' + (b.conf * 100).toFixed(0) + '% tiers=' + formatTiers(b.tiers) + ' StopSetting=' + b.stopLossPercent + '% LockedSL=' + b.lockedSL + '% -> $' + b.netPnl.toFixed(2));
+    console.log('  ' + stName + ': GeneratedTrial=' + b.name + ' timeframe=' + (b.timeframe || (bundle ? 'native-streams' : 'unavailable')) + ' conf=' + (b.conf * 100).toFixed(0) + '% tiers=' + formatTiers(b.tiers) + ' ConfiguredStopInput=' + formatConfiguredStopInput(b.stopLossPercent) + ' CanonicalStopBaselineMagnitude=' + b.lockedSL + '% -> $' + b.netPnl.toFixed(2));
   });
 
   // -- Save results --
   // FIX 2026-04-22: human-readable leaderboard filenames — ticker/strategy/phase/date
   // before the timestamp suffix so multiple sweeps in a day don't collide but are
   // still identifiable at a glance.
-  var dataLabel = getDataLabel(dataFile);
+  var dataLabel = bundle ? 'native-streams-' + dataset.sha256.slice(0, 12) : getDataLabel(dataFile);
   var stratLabel = soloStrategy || 'all';
   var phaseLabel = phase || 'full';
   var dateStr = new Date().toISOString().slice(0, 10);
@@ -891,6 +1046,7 @@ async function runMatrix(configs, dataFile, stockMode, soloStrategy, phase, prof
     timestamp: new Date().toISOString(),
     hardware: { cpu: cpuModel, threads: threadCount, workers: MAX_WORKERS },
     dataFile: dataFile,
+    dataset: dataset,
     stockMode: stockMode,
     tuningProfile: summarizeTuningProfile(tuningProfile),
     feeProfile: summarizeFeeProfile(feeProfile),
@@ -906,7 +1062,7 @@ async function runMatrix(configs, dataFile, stockMode, soloStrategy, phase, prof
   console.log('\nJSON: ' + reportPath);
 
   // CSV for spreadsheet analysis
-  var csvHeader = 'strategy,configurationName,timeframe,lockedStopLoss,stopLossPercent,tierLabel,tier1Target,tier2Target,tier3Target,confidence,netPnl,trades,winRate,maxDrawdown,profitFactor,expectancy,avgWin,avgLoss,fees,elapsed';
+  var csvHeader = 'strategy,configurationName,timeframe,lockedStopLoss,stopLossPercent,tierLabel,tier1Target,tier2Target,tier3Target,confidence,netPnl,trades,winRate,maxDrawdown,profitFactor,expectancy,avgWin,avgLoss,fees,elapsed,coverageMode,datasetSha256,configurationNameMeaning,lockedStopLossMeaning,stopLossMeaning';
   var csvRows = parsed.map(function(r) {
     var tiers = r.tiers || {};
     return [r.strategy, r.name, r.timeframe || '', r.lockedSL, r.stopLossPercent == null ? '' : r.stopLossPercent, tiers.label || 'default', tiers.t1 || '', tiers.t2 || '', tiers.t3 || '', r.conf,
@@ -918,7 +1074,7 @@ async function runMatrix(configs, dataFile, stockMode, soloStrategy, phase, prof
       r.avgWin != null ? r.avgWin.toFixed(2) : '',
       r.avgLoss != null ? r.avgLoss.toFixed(2) : '',
       r.fees != null ? r.fees.toFixed(2) : '',
-      r.elapsed].join(',');
+      r.elapsed, r.dataCoverage?.coverageMode || '', dataset.sha256, r.nameMeaning, r.lockedSLMeaning, r.stopLossMeaning].join(',');
   });
   fs.writeFileSync(csvPath, [csvHeader].concat(csvRows).join('\n'));
   console.log('CSV: ' + csvPath);
@@ -926,7 +1082,7 @@ async function runMatrix(configs, dataFile, stockMode, soloStrategy, phase, prof
   // -- Summary --
   var overallBest = parsed.sort(function(a, b) { return b.netPnl - a.netPnl; })[0];
   if (overallBest) {
-    console.log('\nOVERALL BEST: ' + overallBest.strategy + ' Config=' + overallBest.name + ' TF=' + (overallBest.timeframe || 'default') + ' StopSetting=' + overallBest.stopLossPercent + '% LockedSL=' + overallBest.lockedSL + '% Tiers=' + formatTiers(overallBest.tiers) + ' Conf=' + (overallBest.conf * 100).toFixed(0) + '%');
+    console.log('\nOVERALL BEST: ' + overallBest.strategy + ' GeneratedTrial=' + overallBest.name + ' TF=' + (overallBest.timeframe || (bundle ? 'native-streams' : 'unavailable')) + ' ConfiguredStopInput=' + formatConfiguredStopInput(overallBest.stopLossPercent) + ' CanonicalStopBaselineMagnitude=' + overallBest.lockedSL + '% Tiers=' + formatTiers(overallBest.tiers) + ' Conf=' + (overallBest.conf * 100).toFixed(0) + '%');
     console.log('   P&L: $' + overallBest.netPnl.toFixed(2) + ' | Trades: ' + overallBest.trades + ' | WR: ' + (overallBest.winRate != null ? overallBest.winRate.toFixed(1) : '?') + '%');
   }
 
@@ -966,6 +1122,11 @@ async function runMatrix(configs, dataFile, stockMode, soloStrategy, phase, prof
 async function main() {
   var args = process.argv.slice(2);
   var dataFile = DEFAULT_DATA;
+  var datasetDescriptorPath = null;
+  var datasetDescriptorCount = 0;
+  var explicitData = false;
+  var explicitProfile = false;
+  var inputErrors = [];
   var stockMode = false;
   var phase = 'full';       // full | exits | conf | quick
   var soloStrategy = null;  // null = all validated strategies
@@ -976,11 +1137,20 @@ async function main() {
   var harvestOptions = { ...MATRIX_SWEEP_CONFIG.harvestDefaults };
 
   for (var i = 0; i < args.length; i++) {
-    if (args[i] === '--data' && args[i + 1]) {
+    if (args[i] === '--dataset-descriptor' || args[i].startsWith('--dataset-descriptor=')) {
+      datasetDescriptorCount += 1;
+      if (args[i] === '--dataset-descriptor') {
+        if (!args[i + 1] || args[i + 1].startsWith('--')) inputErrors.push('--dataset-descriptor requires a path');
+        else datasetDescriptorPath = args[++i];
+      } else datasetDescriptorPath = args[i].slice('--dataset-descriptor='.length);
+      if (!datasetDescriptorPath?.trim()) inputErrors.push('--dataset-descriptor requires a nonempty path');
+    } else if (args[i] === '--data' && args[i + 1]) {
+      explicitData = true;
       var val = args[++i].toLowerCase();
       dataFile = DATA_SHORTCUTS[val] || args[i];
       if (isStockTickerShortcut(val)) stockMode = true;
     } else if (args[i].indexOf('--data=') === 0) {
+      explicitData = true;
       var dval = args[i].split('=')[1].toLowerCase();
       dataFile = DATA_SHORTCUTS[dval] || args[i].split('=')[1];
       if (isStockTickerShortcut(dval)) stockMode = true;
@@ -989,8 +1159,10 @@ async function main() {
     } else if (args[i].indexOf('--phase=') === 0) {
       phase = args[i].split('=')[1];
     } else if (args[i] === '--profile' && args[i + 1]) {
+      explicitProfile = true;
       profileName = args[++i];
     } else if (args[i].indexOf('--profile=') === 0) {
+      explicitProfile = true;
       profileName = args[i].split('=')[1];
     } else if (args[i] === '--fee-profile' && args[i + 1]) {
       feeProfileName = args[++i];
@@ -1025,6 +1197,7 @@ async function main() {
     } else if (args[i] === '--stocks') {
       stockMode = true;
     } else if (DATA_SHORTCUTS[args[i] ? args[i].toLowerCase() : '']) {
+      explicitData = true;
       var key = args[i].toLowerCase();
       dataFile = DATA_SHORTCUTS[key];
       if (isStockTickerShortcut(key)) stockMode = true;
@@ -1049,6 +1222,8 @@ async function main() {
       console.log('Data:');
       console.log('  --data tsla    TSLA 15m 2-year (default)');
       console.log('  --data spy     SPY, --data qqq, nvda, riot, etc.');
+      console.log('  --dataset-descriptor PATH  Native identity/data/overrides projection; requires explicit --profile and --fee-profile');
+      console.log('                             Relative descriptor and candle paths resolve from PROJECT_ROOT');
       console.log('  --stocks       Force stock instrument validation\n');
       console.log('Examples:');
       console.log('  node tools/matrix-sweep.js --data tsla --fee-profile=ttp_real');
@@ -1063,7 +1238,23 @@ async function main() {
     }
   }
 
-  var resolvedInstrument = resolveInstrumentFromDataFile(dataFile);
+  if (datasetDescriptorCount > 1) inputErrors.push('--dataset-descriptor may be supplied only once');
+  if (datasetDescriptorCount && explicitData) inputErrors.push('--dataset-descriptor conflicts with --data or a data shortcut');
+  if (datasetDescriptorCount && (!explicitProfile || !profileName?.trim() || profileName.startsWith('--')
+      || !feeProfileName?.trim() || feeProfileName.startsWith('--'))) inputErrors.push('--dataset-descriptor requires explicit --profile and --fee-profile');
+  if (inputErrors.length) {
+    console.error(JSON.stringify({ stage: 'dataset_input', errors: inputErrors }));
+    process.exitCode = 1;
+    return;
+  }
+  var prepared = prepareMatrixDataset(dataFile, datasetDescriptorPath);
+  if (!prepared.ok) {
+    console.error(JSON.stringify({ stage: 'dataset_input', errors: prepared.errors }));
+    process.exitCode = 1;
+    return;
+  }
+  var dataset = prepared.dataset;
+  var resolvedInstrument = dataset.receipt.identity;
   if (stockMode && resolvedInstrument.assetClass !== 'stocks') {
     throw new Error('--stocks conflicts with ' + dataFile + ', which resolves to ' + resolvedInstrument.assetClass);
   }
@@ -1102,7 +1293,7 @@ async function main() {
   }
 
   // Generate matrix
-  var configs = generateMatrix(strategies, GRID[phase], phase, resolvedInstrument.candleTimeframe);
+  var configs = generateMatrix(strategies, GRID[phase], phase, dataset.receipt.data.streams ? null : resolvedInstrument.candleTimeframe);
 
   if (configs.length === 0) {
     console.error('No configurations generated. Check strategy name and phase.');
@@ -1123,7 +1314,8 @@ async function main() {
       throw new Error('Invalid harvest option ' + optionName);
     }
   }
-  await runMatrix(configs, dataFile, stockMode, soloStrategy, phase, profileName, feeProfileName, resultsDir, harvestOptions);
+  var report = await runMatrix(configs, dataset, stockMode, soloStrategy, phase, profileName, feeProfileName, resultsDir, harvestOptions);
+  if (report.erroredConfigs > 0) process.exitCode = 1;
 }
 
 if (require.main === module) {

@@ -1,0 +1,51 @@
+[
+  {
+    "path": "tools/campaign-integrity.js",
+    "sha256": "c139a0e6cfc16078ce6e492cdc69dd5d5e4f9f207199ae77f0c706b1a38f7029",
+    "lines": 715,
+    "bytes": 34345,
+    "matchesPriorFrozen": true
+  },
+  {
+    "path": "tools/strategy-lab.js",
+    "sha256": "57f7dac582243a0225b3310c345c5c71eb52dab77a01fcd14e2a1942973c7582",
+    "lines": 589,
+    "bytes": 21416,
+    "matchesPriorFrozen": true
+  },
+  {
+    "path": "tools/backtest-worker-env.js",
+    "sha256": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+    "lines": 240,
+    "bytes": 10136,
+    "matchesPriorFrozen": true
+  },
+  {
+    "path": "foundation/ConfigLoader.js",
+    "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+    "lines": 4706,
+    "bytes": 270380,
+    "matchesPriorFrozen": true
+  },
+  {
+    "path": "core/BacktestRunner.js",
+    "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+    "lines": 830,
+    "bytes": 45234,
+    "matchesPriorFrozen": true
+  },
+  {
+    "path": "core/ExitContractManager.js",
+    "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+    "lines": 1110,
+    "bytes": 47331,
+    "matchesPriorFrozen": null
+  },
+  {
+    "path": "run-empire-v2.js",
+    "sha256": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+    "lines": 4049,
+    "bytes": 190903,
+    "matchesPriorFrozen": true
+  }
+]

@@ -1,0 +1,1089 @@
+{
+  "createdAt": "2026-12-01T21:54:22.069319+00:00",
+  "method": "Static saved-byte, JSON, CSV and arithmetic assessment only; no target-module import or new worker execution.",
+  "freezeSha256": "20b49615f0c552ba9d86c3c0512f207dd98b9bb5ce3e1ad695dd4ae483eac2bd",
+  "artifactCount": 133,
+  "artifactBytes": 17229632,
+  "mismatches": [],
+  "attempts": [
+    {
+      "name": "acceptance-01",
+      "receiptSha256": "7e23d7dcc46f25b8fe8bfca63b5e784ed5b8273ed710b3c9b9e613b86fceb67a",
+      "exitStatus": 1,
+      "timeout": null,
+      "sourcesBefore": {
+        "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+        "test/helpers/require-isolation.cjs": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+        "tools/backtest-worker-env.js": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+        "tools/campaign-integrity.js": "c139a0e6cfc16078ce6e492cdc69dd5d5e4f9f207199ae77f0c706b1a38f7029",
+        "tools/matrix-sweep.js": "a20614982e10254e5e0ed4c6ecb6e30a8252c7bbdbe4e6258a44c83af1a12d5c",
+        "tools/strategy-lab.js": "57f7dac582243a0225b3310c345c5c71eb52dab77a01fcd14e2a1942973c7582"
+      },
+      "sourcesUnchanged": true,
+      "logHashes": {
+        "stdout.log": {
+          "sha256": "fbbb64646e62beac98b798f7fe18dd2e2f47e02cdfe3c4b956b44d013268b48b",
+          "matchesReceipt": true
+        },
+        "stderr.log": {
+          "sha256": "3974918a9af3aab41ee7befde1b6b4d5baf55a3364691293f37bf232bf151fcc",
+          "matchesReceipt": true
+        }
+      },
+      "sourceSnapshotMatches": {
+        "scripts/test-isolated.py": true,
+        "test/helpers/require-isolation.cjs": true,
+        "tools/backtest-worker-env.js": true,
+        "tools/campaign-integrity.js": true,
+        "tools/matrix-sweep.js": true,
+        "tools/strategy-lab.js": true
+      },
+      "restorationMatches": [
+        {
+          "path": "config/internals.json",
+          "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "config/settings.json",
+          "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "core/ExitContractManager.js",
+          "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "core/StateManager.js",
+          "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "core/TradingLoop.js",
+          "sha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "core/dto/DecisionLedgerSchema.js",
+          "sha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "foundation/ConfigLoader.js",
+          "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "modules/DonchianBreakout.js",
+          "sha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "modules/EMATrendRetest.js",
+          "sha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "modules/PropSafeEMAPullback.js",
+          "sha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "modules/RSI2MeanReversion.js",
+          "sha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "modules/TimeSeriesMomentum.js",
+          "sha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "ogz-meta/pipeline-phase10-statemachine.js",
+          "sha256": "9a2a51c9f2f473c406534eb340dee598f61372144ea1607dbbe40d72f9cd4fa0",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "ogz-meta/specs/decision-ledger-schema.json",
+          "sha256": "cea623e917bf5e5a89e23b5b01b2ee3ab1b23860261d605dced1028a3b1fa0ba",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "ogzprime-ssl-server.js",
+          "sha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "test/mercury-astra-challenger.test.js",
+          "sha256": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "test/session-router-fail-safe.test.js",
+          "sha256": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "test/trade-replay-capture-contract.test.js",
+          "sha256": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "tools/data-parity-check.js",
+          "sha256": "e4b8dbe9295c8402297b359a54c59bf0b4b2f380ad62f70e03988e173f084f31",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "trai_brain/mercury-bridge/react-loop.js",
+          "sha256": "00d124bbf097343878fd163b15f3ca817595393a67f5691f9e1326b1dfab9644",
+          "matchesHashAndRecordedGitBase": true
+        }
+      ],
+      "artifactsMatched": 29,
+      "artifactErrors": [],
+      "nonArtifactLines": [
+        {
+          "line": 1,
+          "text": "CASE_RESULT {\"label\": \"isolation-guard\", \"argv\": [\"node\", \"-e\", \"require('./test/helpers/require-isolation.cjs')()\"], \"exitCode\": 0, \"stdoutBytes\": 0, \"stderrBytes\": 0, \"stdoutSha256\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\", \"stderrSha256\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\", \"timeout\": null}"
+        },
+        {
+          "line": 2,
+          "text": "CASE_RESULT {\"label\": \"matrix\", \"argv\": [\"node\", \"--require\", \"/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/matrix-observer-preload.cjs\", \"tools/matrix-sweep.js\", \"--dataset-descriptor\", \"ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/dataset.json\", \"--solo\", \"RSI\", \"--phase\", \"conf\", \"--profile\", \"native-probe\", \"--fee-profile\", \"ttp_real\", \"--output-dir\", \"/tmp/matrix-nonzero/results\"], \"exitCode\": 0, \"stdoutBytes\": 1992, \"stderrBytes\": 0, \"stdoutSha256\": \"93b0535701e77f6d999dbcd3a99cb844f35489a6576a393021ff8d94ad5d1002\", \"stderrSha256\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\", \"timeout\": null}"
+        }
+      ]
+    },
+    {
+      "name": "reconciliation-01",
+      "receiptSha256": "f7a9591eadcfa9ef4bd3ac9e9f128c59d66488b1783b592feb96d028404c8080",
+      "exitStatus": 0,
+      "timeout": null,
+      "sourcesBefore": {
+        "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+        "test/helpers/require-isolation.cjs": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+        "tools/backtest-worker-env.js": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+        "tools/campaign-integrity.js": "c139a0e6cfc16078ce6e492cdc69dd5d5e4f9f207199ae77f0c706b1a38f7029",
+        "tools/matrix-sweep.js": "a20614982e10254e5e0ed4c6ecb6e30a8252c7bbdbe4e6258a44c83af1a12d5c",
+        "tools/strategy-lab.js": "57f7dac582243a0225b3310c345c5c71eb52dab77a01fcd14e2a1942973c7582"
+      },
+      "sourcesUnchanged": true,
+      "logHashes": {
+        "stdout.log": {
+          "sha256": "23ddb0779c5f05df85bcd4bb842d37b9f91797a9401580add0f9f86e60b8a59f",
+          "matchesReceipt": true
+        },
+        "stderr.log": {
+          "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+          "matchesReceipt": true
+        }
+      },
+      "sourceSnapshotMatches": {
+        "scripts/test-isolated.py": true,
+        "test/helpers/require-isolation.cjs": true,
+        "tools/backtest-worker-env.js": true,
+        "tools/campaign-integrity.js": true,
+        "tools/matrix-sweep.js": true,
+        "tools/strategy-lab.js": true
+      },
+      "restorationMatches": [
+        {
+          "path": "config/internals.json",
+          "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "config/settings.json",
+          "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "core/ExitContractManager.js",
+          "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "core/StateManager.js",
+          "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "core/TradingLoop.js",
+          "sha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "core/dto/DecisionLedgerSchema.js",
+          "sha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "foundation/ConfigLoader.js",
+          "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "modules/DonchianBreakout.js",
+          "sha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "modules/EMATrendRetest.js",
+          "sha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "modules/PropSafeEMAPullback.js",
+          "sha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "modules/RSI2MeanReversion.js",
+          "sha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "modules/TimeSeriesMomentum.js",
+          "sha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "ogz-meta/pipeline-phase10-statemachine.js",
+          "sha256": "9a2a51c9f2f473c406534eb340dee598f61372144ea1607dbbe40d72f9cd4fa0",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "ogz-meta/specs/decision-ledger-schema.json",
+          "sha256": "cea623e917bf5e5a89e23b5b01b2ee3ab1b23860261d605dced1028a3b1fa0ba",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "ogzprime-ssl-server.js",
+          "sha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "test/mercury-astra-challenger.test.js",
+          "sha256": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "test/session-router-fail-safe.test.js",
+          "sha256": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "test/trade-replay-capture-contract.test.js",
+          "sha256": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "tools/data-parity-check.js",
+          "sha256": "e4b8dbe9295c8402297b359a54c59bf0b4b2f380ad62f70e03988e173f084f31",
+          "matchesHashAndRecordedGitBase": true
+        },
+        {
+          "path": "trai_brain/mercury-bridge/react-loop.js",
+          "sha256": "00d124bbf097343878fd163b15f3ca817595393a67f5691f9e1326b1dfab9644",
+          "matchesHashAndRecordedGitBase": true
+        }
+      ],
+      "artifactsMatched": 33,
+      "artifactErrors": [],
+      "nonArtifactLines": [
+        {
+          "line": 1,
+          "text": "FIXTURE_RESULT {\"actualWorkerEvidence\": {\"origin\": \"acceptance-01\", \"workersExecutedThisAttempt\": false, \"sourceReceiptSha256\": \"7e23d7dcc46f25b8fe8bfca63b5e784ed5b8273ed710b3c9b9e613b86fceb67a\", \"savedPackSha256\": \"e4ee6fb7a7e97cbf0ecad01466a98b8c59aa44dfaa1a3bf77dc12d81b2f0ec13\", \"preservedArtifactCount\": 29}, \"observedExecution\": true, \"sourceUnchanged\": true, \"matrixReport\": \"/tmp/matrix-nonzero/results/matrix-native-streams-bfe1be6ed607-RSI-conf-2026-12-01-1796161359684.json\", \"nativeReport\": \"/tmp/matrix-nonzero/results/runs/1796161359465-17-matrix-1796161357072-pbgm-1a95e9e1-3a14-4036-a47d-be9643913ddf/report-native-streams.json\", \"csv\": \"/tmp/matrix-nonzero/results/runs/1796161359465-17-matrix-1796161357072-pbgm-1a95e9e1-3a14-4036-a47d-be9643913ddf/trades.csv\", \"workerTag\": \"matrix-1796161357072-pbgm\", \"datasetSha256\": \"bfe1be6ed60794b7869b1df4cc91ee8ca57cad76236a7c0c38b376504ee39837\", \"nativeCsvRows\": 4, \"distinctPositions\": 2, \"naturalEntries\": 2, \"successfulExits\": 4, \"finalActivePositions\": 0, \"suppliedRows\": 114, \"rowCalculations\": [{\"tradeNumber\": 1, \"tradeId\": \"SIM_1796161359246_dnaca1\", \"symbol\": \"TSLA\", \"quantity\": 10.0, \"entryOrderQuantity\": 20.0, \"raw\": 2.0035000000001446, \"entryOrderFee\": 0.75, \"allocatedEntryFee\": 0.375, \"exitFee\": 0.75, \"fees\": 1.125, \"net\": 0.8785000000001446}, {\"tradeNumber\": 2, \"tradeId\": \"SIM_1796161359302_bkrwqc\", \"symbol\": \"MSFT\", \"quantity\": 4.0, \"entryOrderQuantity\": 8.0, \"raw\": 1.6028000000001157, \"entryOrderFee\": 0.75, \"allocatedEntryFee\": 0.375, \"exitFee\": 0.75, \"fees\": 1.125, \"net\": 0.4778000000001157}, {\"tradeNumber\": 3, \"tradeId\": \"SIM_1796161359302_bkrwqc\", \"symbol\": \"MSFT\", \"quantity\": 4.0, \"entryOrderQuantity\": 8.0, \"raw\": 1.6028000000001157, \"entryOrderFee\": 0.75, \"allocatedEntryFee\": 0.375, \"exitFee\": 0.75, \"fees\": 1.125, \"net\": 0.4778000000001157}, {\"tradeNumber\": 4, \"tradeId\": \"SIM_1796161359246_dnaca1\", \"symbol\": \"TSLA\", \"quantity\": 10.0, \"entryOrderQuantity\": 20.0, \"raw\": 3.0030000000002133, \"entryOrderFee\": 0.75, \"allocatedEntryFee\": 0.375, \"exitFee\": 0.75, \"fees\": 1.125, \"net\": 1.8780000000002133}], \"totalFees\": 4.5, \"netPnl\": 3.7121000000005893, \"initialBalance\": 10000, \"finalBalance\": 10003.712100000002, \"stateRealizedPnL\": 3.7121000000004187, \"checks\": 139, \"parityClaim\": \"none\", \"policyChange\": \"none\"}"
+        }
+      ]
+    }
+  ],
+  "preservedOriginalArtifacts": [
+    {
+      "path": "actual-matrix-receipt.json",
+      "sha256": "98b47e55f9743969657e0bb0a24d5c08398b7cf5e553f7c8b115e84fa7bbca44",
+      "matchesSavedAndActualBytes": true
+    },
+    {
+      "path": "applied-source.json",
+      "sha256": "160a91606f2d10df0e03f48a0aab06c8de535ef0a8e945ff08aeb9e318530833",
+      "matchesSavedAndActualBytes": true
+    },
+    {
+      "path": "checks.json",
+      "sha256": "ae6ba4dbc83ba75bb7344985e4352e8bcee5fc5cc433420beb72ac909be14333",
+      "matchesSavedAndActualBytes": true
+    },
+    {
+      "path": "execution-observations.json",
+      "sha256": "3ad5f8b5bd9ab7a567803fadffd0b55c715764813c45fb77d4110cfd242d2acf",
+      "matchesSavedAndActualBytes": true
+    },
+    {
+      "path": "isolation-guard.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matchesSavedAndActualBytes": true
+    },
+    {
+      "path": "isolation-guard.stdout.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matchesSavedAndActualBytes": true
+    },
+    {
+      "path": "matrix.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matchesSavedAndActualBytes": true
+    },
+    {
+      "path": "matrix.stdout.log",
+      "sha256": "93b0535701e77f6d999dbcd3a99cb844f35489a6576a393021ff8d94ad5d1002",
+      "matchesSavedAndActualBytes": true
+    },
+    {
+      "path": "processes.json",
+      "sha256": "6ad1a26cd6246844c43ca774dc04a84e4032074c366688fa6a88ca2f3571e152",
+      "matchesSavedAndActualBytes": true
+    },
+    {
+      "path": "results/ledger/autopsy_2026-12-01.jsonl",
+      "sha256": "4f13332f9b252da69397219c35241c696a7f8cc7991c81e6f74c393c40d3757c",
+      "matchesSavedAndActualBytes": true
+    },
+    {
+      "path": "results/ledger/decisions_2026-12-01.jsonl",
+      "sha256": "b21826c9921413e35814e3ceec95f2d4440f20b297423093c0890dfdd765c4db",
+      "matchesSavedAndActualBytes": true
+    },
+    {
+      "path": "results/matrix-native-streams-bfe1be6ed607-RSI-conf-2026-12-01-1796161359684.csv",
+      "sha256": "0c17ffdbc3ac38cf20d7f6256687ae49fab13c7922838615074bda424691e5fa",
+      "matchesSavedAndActualBytes": true
+    },
+    {
+      "path": "results/matrix-native-streams-bfe1be6ed607-RSI-conf-2026-12-01-1796161359684.json",
+      "sha256": "643ab8659fda49b43ffd377dbe8dbfb52beabd7389183aef9d21019624f1e69e",
+      "matchesSavedAndActualBytes": true
+    },
+    {
+      "path": "results/runs/1796161359465-17-matrix-1796161357072-pbgm-1a95e9e1-3a14-4036-a47d-be9643913ddf/report-native-streams.json",
+      "sha256": "d4063d805b1904cd089d043aa9e8f6449bf42d8b13c147169b0cc4dee87d4d10",
+      "matchesSavedAndActualBytes": true
+    },
+    {
+      "path": "results/runs/1796161359465-17-matrix-1796161357072-pbgm-1a95e9e1-3a14-4036-a47d-be9643913ddf/trades.csv",
+      "sha256": "703942ceee76d8858d08ac8804fcaa0d9b7735c712dcb0abd8f16dda8275d206",
+      "matchesSavedAndActualBytes": true
+    },
+    {
+      "path": "results/worker-logs/matrix-1796161357072-pbgm.log",
+      "sha256": "3da4df9f88807ee0a2cd9b457554bb9f2691a4b1ea531ee4d3c4128c07087409",
+      "matchesSavedAndActualBytes": true
+    },
+    {
+      "path": "results/worker-state/matrix-1796161357072-pbgm/final-state.json",
+      "sha256": "c1f1aa59ecd2fee839dc048006b73e60c779af01d409de07dd6f0db7e284cdc6",
+      "matchesSavedAndActualBytes": true
+    },
+    {
+      "path": "results/worker-state/matrix-1796161357072-pbgm/observed-child-exit.json",
+      "sha256": "15be0125d9f58c6733b6339ac9596a1f477f9815afdcf720701a0a2e9e2e9c33",
+      "matchesSavedAndActualBytes": true
+    },
+    {
+      "path": "results/worker-state/matrix-1796161357072-pbgm/observed-child-invocation.json",
+      "sha256": "f32e37590dbcc40c6998af3af98e89decabfeb039cfc8e8b5e84bb5ac9da2c16",
+      "matchesSavedAndActualBytes": true
+    },
+    {
+      "path": "results/worker-state/matrix-1796161357072-pbgm/observed-child.stderr.log",
+      "sha256": "c65e71915961844da135b50f90cda279931cd927cda539d40cc708582e656e4e",
+      "matchesSavedAndActualBytes": true
+    },
+    {
+      "path": "results/worker-state/matrix-1796161357072-pbgm/observed-child.stdout.log",
+      "sha256": "422c3a906039e887c0812496e471f3f40b289d9cce67de2a512ab64c83b025ba",
+      "matchesSavedAndActualBytes": true
+    },
+    {
+      "path": "results/worker-state/matrix-1796161357072-pbgm/observed-worker-descriptor.json",
+      "sha256": "e0d92e7a9b837fa7a629d6e6e1fc9b3f38a54668ea1a34523e45c1dfef2b255a",
+      "matchesSavedAndActualBytes": true
+    },
+    {
+      "path": "results/worker-state/matrix-1796161357072-pbgm/observed.jsonl",
+      "sha256": "8fbc03d3433bd99c240ade6d23465e1180d6498fc7e33b37ce8ddc79796040fd",
+      "matchesSavedAndActualBytes": true
+    },
+    {
+      "path": "supplied-dataset.json",
+      "sha256": "81b5ab47578a4ca34fbcafb6cc3e1fa53c6e41947008b4e3809d346c51fdfca9",
+      "matchesSavedAndActualBytes": true
+    },
+    {
+      "path": "synthetic-config-changes.json",
+      "sha256": "2244180afbc62b25c8f45f02cb81dd26574ead2b5b38828d4386e7ca6bd944fb",
+      "matchesSavedAndActualBytes": true
+    },
+    {
+      "path": "synthetic-dotenv-receipt.json",
+      "sha256": "66482e8f53e64f5ea153d10de0c1d9619813273c774b926b9da1e5ca11c63743",
+      "matchesSavedAndActualBytes": true
+    },
+    {
+      "path": "synthetic-internals.json",
+      "sha256": "c37faa7afb28f6164ec07dda3d13e8ed7ea6682df6eb2875cfdc16dd5c824790",
+      "matchesSavedAndActualBytes": true
+    },
+    {
+      "path": "synthetic-settings.json",
+      "sha256": "d193347d8bcd8af070e77d15694f0de7d67e1f9a72b7b205783add856269a091",
+      "matchesSavedAndActualBytes": true
+    },
+    {
+      "path": "unchanged-fee-profile.json",
+      "sha256": "0809b5d2169e141579300f13469f328cb97291646737cd8e3e871effc8e32863",
+      "matchesSavedAndActualBytes": true
+    }
+  ],
+  "actual": {
+    "matrixSha256": "643ab8659fda49b43ffd377dbe8dbfb52beabd7389183aef9d21019624f1e69e",
+    "nativeSha256": "d4063d805b1904cd089d043aa9e8f6449bf42d8b13c147169b0cc4dee87d4d10",
+    "matrixParsed": 1,
+    "matrixFailed": 0,
+    "nativeSummary": {
+      "totalTrades": 4,
+      "winners": 4,
+      "losers": 0,
+      "breakeven": 0,
+      "winRate": "100.0",
+      "startingBalance": 10000,
+      "finalBalance": 10003.7121,
+      "netPnlDollars": 3.7121000000005893,
+      "netPnlPercent": "0.04",
+      "totalFeesPaid": 4.5,
+      "avgWinnerDollars": 0.9280250000001473,
+      "avgLoserDollars": 0,
+      "avgWinnerPercent": "0.10",
+      "avgLoserPercent": 0,
+      "maxDrawdownPercent": "0.00",
+      "maxDrawdownDollars": "0.00",
+      "profitFactor": "N/A",
+      "expectancy": "0.93",
+      "maxLosingStreak": 0,
+      "maxWinningStreak": 4,
+      "bestTrade": {
+        "number": 4,
+        "strategy": "RSI",
+        "pnl": "1.88"
+      },
+      "worstTrade": {
+        "number": 2,
+        "strategy": "RSI",
+        "pnl": "0.48"
+      },
+      "strategyStats": {
+        "RSI": {
+          "wins": 4,
+          "losses": 0,
+          "pnl": 3.7121000000005893,
+          "count": 4
+        }
+      },
+      "exitStats": {
+        "profit_tier_1": {
+          "count": 2,
+          "pnl": 1.35630000000026
+        },
+        "BACKTEST_END_CLOSE": {
+          "count": 2,
+          "pnl": 2.355800000000329
+        }
+      },
+      "initialBalance": 10000,
+      "totalReturn": 0.03712099999999552,
+      "totalPnL": 3.7121000000005893,
+      "duration": "0.7s",
+      "candlesProcessed": 114,
+      "candlesAttempted": 114,
+      "candlesAccepted": 114,
+      "candlesRejected": 0,
+      "inputErrors": 0,
+      "errors": 0,
+      "executionErrors": 0,
+      "windowEndErrors": 0,
+      "executionComplete": true
+    },
+    "rowCalculations": [
+      {
+        "csvLine": 2,
+        "tradeId": "SIM_1796161359246_dnaca1",
+        "symbol": "TSLA",
+        "entryQuantity": 20.0,
+        "closeQuantity": 10.0,
+        "grossCalculated": 2.0035000000001446,
+        "entryOrderFeeCalculated": 0.75,
+        "allocatedEntryFeeCalculated": 0.375,
+        "exitFeeCalculated": 0.75,
+        "netCalculated": 0.8785000000001446,
+        "nativeMatches": {
+          "rawPnlDollars": true,
+          "entryOrderFeeDollars": true,
+          "entryFeeDollars": true,
+          "exitFeeDollars": true,
+          "feesDollars": true,
+          "netPnlDollars": true,
+          "balanceAfter": true
+        },
+        "nativeStop": -10,
+        "frozenPolicyKeys": [
+          "version",
+          "source",
+          "strategyName",
+          "builtAtMs",
+          "configuration",
+          "contract",
+          "mtfConfluenceSnapshot",
+          "profitManagement",
+          "fees",
+          "policyHash"
+        ],
+        "frozenPolicyTopLevelStop": null,
+        "frozenContractStop": -10,
+        "frozenFees": {
+          "model": "per_share_minimum",
+          "makerFee": 0,
+          "takerFee": 0,
+          "slippage": 0.0005,
+          "totalRoundTrip": 0,
+          "safetyBuffer": 0,
+          "perShare": 0.005,
+          "minOrderFee": 0.75
+        }
+      },
+      {
+        "csvLine": 3,
+        "tradeId": "SIM_1796161359302_bkrwqc",
+        "symbol": "MSFT",
+        "entryQuantity": 8.0,
+        "closeQuantity": 4.0,
+        "grossCalculated": 1.6028000000001157,
+        "entryOrderFeeCalculated": 0.75,
+        "allocatedEntryFeeCalculated": 0.375,
+        "exitFeeCalculated": 0.75,
+        "netCalculated": 0.4778000000001157,
+        "nativeMatches": {
+          "rawPnlDollars": true,
+          "entryOrderFeeDollars": true,
+          "entryFeeDollars": true,
+          "exitFeeDollars": true,
+          "feesDollars": true,
+          "netPnlDollars": true,
+          "balanceAfter": true
+        },
+        "nativeStop": -10,
+        "frozenPolicyKeys": [
+          "version",
+          "source",
+          "strategyName",
+          "builtAtMs",
+          "configuration",
+          "contract",
+          "mtfConfluenceSnapshot",
+          "profitManagement",
+          "fees",
+          "policyHash"
+        ],
+        "frozenPolicyTopLevelStop": null,
+        "frozenContractStop": -10,
+        "frozenFees": {
+          "model": "per_share_minimum",
+          "makerFee": 0,
+          "takerFee": 0,
+          "slippage": 0.0005,
+          "totalRoundTrip": 0,
+          "safetyBuffer": 0,
+          "perShare": 0.005,
+          "minOrderFee": 0.75
+        }
+      },
+      {
+        "csvLine": 4,
+        "tradeId": "SIM_1796161359302_bkrwqc",
+        "symbol": "MSFT",
+        "entryQuantity": 8.0,
+        "closeQuantity": 4.0,
+        "grossCalculated": 1.6028000000001157,
+        "entryOrderFeeCalculated": 0.75,
+        "allocatedEntryFeeCalculated": 0.375,
+        "exitFeeCalculated": 0.75,
+        "netCalculated": 0.4778000000001157,
+        "nativeMatches": {
+          "rawPnlDollars": true,
+          "entryOrderFeeDollars": true,
+          "entryFeeDollars": true,
+          "exitFeeDollars": true,
+          "feesDollars": true,
+          "netPnlDollars": true,
+          "balanceAfter": true
+        },
+        "nativeStop": -10,
+        "frozenPolicyKeys": [
+          "version",
+          "source",
+          "strategyName",
+          "builtAtMs",
+          "configuration",
+          "contract",
+          "mtfConfluenceSnapshot",
+          "profitManagement",
+          "fees",
+          "policyHash"
+        ],
+        "frozenPolicyTopLevelStop": null,
+        "frozenContractStop": -10,
+        "frozenFees": {
+          "model": "per_share_minimum",
+          "makerFee": 0,
+          "takerFee": 0,
+          "slippage": 0.0005,
+          "totalRoundTrip": 0,
+          "safetyBuffer": 0,
+          "perShare": 0.005,
+          "minOrderFee": 0.75
+        }
+      },
+      {
+        "csvLine": 5,
+        "tradeId": "SIM_1796161359246_dnaca1",
+        "symbol": "TSLA",
+        "entryQuantity": 20.0,
+        "closeQuantity": 10.0,
+        "grossCalculated": 3.0030000000002133,
+        "entryOrderFeeCalculated": 0.75,
+        "allocatedEntryFeeCalculated": 0.375,
+        "exitFeeCalculated": 0.75,
+        "netCalculated": 1.8780000000002133,
+        "nativeMatches": {
+          "rawPnlDollars": true,
+          "entryOrderFeeDollars": true,
+          "entryFeeDollars": true,
+          "exitFeeDollars": true,
+          "feesDollars": true,
+          "netPnlDollars": true,
+          "balanceAfter": true
+        },
+        "nativeStop": -10,
+        "frozenPolicyKeys": [
+          "version",
+          "source",
+          "strategyName",
+          "builtAtMs",
+          "configuration",
+          "contract",
+          "mtfConfluenceSnapshot",
+          "profitManagement",
+          "fees",
+          "policyHash"
+        ],
+        "frozenPolicyTopLevelStop": null,
+        "frozenContractStop": -10,
+        "frozenFees": {
+          "model": "per_share_minimum",
+          "makerFee": 0,
+          "takerFee": 0,
+          "slippage": 0.0005,
+          "totalRoundTrip": 0,
+          "safetyBuffer": 0,
+          "perShare": 0.005,
+          "minOrderFee": 0.75
+        }
+      }
+    ],
+    "groups": {
+      "SIM_1796161359246_dnaca1": [
+        {
+          "quantity": 10.0,
+          "entryFeeAllocated": 0.375,
+          "partial": "true",
+          "exit": "profit_tier_1"
+        },
+        {
+          "quantity": 10.0,
+          "entryFeeAllocated": 0.375,
+          "partial": "false",
+          "exit": "BACKTEST_END_CLOSE"
+        }
+      ],
+      "SIM_1796161359302_bkrwqc": [
+        {
+          "quantity": 4.0,
+          "entryFeeAllocated": 0.375,
+          "partial": "true",
+          "exit": "profit_tier_1"
+        },
+        {
+          "quantity": 4.0,
+          "entryFeeAllocated": 0.375,
+          "partial": "false",
+          "exit": "BACKTEST_END_CLOSE"
+        }
+      ]
+    },
+    "totalFeesCalculated": 4.5,
+    "netCalculated": 3.7121000000005893,
+    "finalBalanceCalculated": 10003.712100000002,
+    "matrixFinancial": {
+      "trades": 4,
+      "netPnl": 3.7121000000005893,
+      "fees": 4.5,
+      "startingBalance": 10000,
+      "finalBalance": 10003.7121,
+      "stopLossPercent": 0.8,
+      "lockedSL": 0.8,
+      "name": "RSI_lockedsl0.8_def_c10"
+    },
+    "stateBalance": 10000,
+    "stateRealizedPnL": 3.7121000000004187,
+    "activeTrades": [],
+    "position": 0,
+    "successfulEntries": [
+      {
+        "kind": "executeResult",
+        "action": "BUY",
+        "traceId": "candle_1796161359201_jq733n",
+        "price": 99.5,
+        "symbol": "TSLA",
+        "timeframe": "1m",
+        "executionEventTimeMs": 1736196300000,
+        "candleStartMs": 1736196240000,
+        "candleEndMs": 1736196300000,
+        "success": true,
+        "reason": null,
+        "executionScope": {
+          "symbol": "TSLA",
+          "timeframe": "1m",
+          "brokerId": "alpaca",
+          "accountId": "backtest",
+          "assetClass": "stocks",
+          "executionMode": "backtest"
+        }
+      },
+      {
+        "kind": "executeResult",
+        "action": "BUY",
+        "traceId": "candle_1796161359206_pz44gi",
+        "price": 199,
+        "symbol": "MSFT",
+        "timeframe": "1m",
+        "executionEventTimeMs": 1736196300000,
+        "candleStartMs": 1736196240000,
+        "candleEndMs": 1736196300000,
+        "success": true,
+        "reason": null,
+        "executionScope": {
+          "symbol": "MSFT",
+          "timeframe": "1m",
+          "brokerId": "alpaca",
+          "accountId": "backtest",
+          "assetClass": "stocks",
+          "executionMode": "backtest"
+        }
+      }
+    ],
+    "successfulExits": [
+      {
+        "kind": "executeResult",
+        "action": "SELL",
+        "exitReason": "profit_tier_1",
+        "traceId": "candle_1796161359368_7oko79",
+        "tradeId": "SIM_1796161359246_dnaca1",
+        "price": 99.8,
+        "symbol": "TSLA",
+        "timeframe": "1m",
+        "executionEventTimeMs": 1736199000000,
+        "candleStartMs": 1736198940000,
+        "candleEndMs": 1736199000000,
+        "success": true,
+        "reason": null,
+        "executionScope": {
+          "symbol": "TSLA",
+          "timeframe": "1m",
+          "brokerId": "alpaca",
+          "accountId": "backtest",
+          "assetClass": "stocks",
+          "executionMode": "backtest"
+        }
+      },
+      {
+        "kind": "executeResult",
+        "action": "SELL",
+        "exitReason": "profit_tier_1",
+        "traceId": "candle_1796161359372_9f2fu0",
+        "tradeId": "SIM_1796161359302_bkrwqc",
+        "price": 199.6,
+        "symbol": "MSFT",
+        "timeframe": "1m",
+        "executionEventTimeMs": 1736199000000,
+        "candleStartMs": 1736198940000,
+        "candleEndMs": 1736199000000,
+        "success": true,
+        "reason": null,
+        "executionScope": {
+          "symbol": "MSFT",
+          "timeframe": "1m",
+          "brokerId": "alpaca",
+          "accountId": "backtest",
+          "assetClass": "stocks",
+          "executionMode": "backtest"
+        }
+      },
+      {
+        "kind": "executeResult",
+        "action": "SELL",
+        "exitReason": "BACKTEST_END_CLOSE",
+        "tradeId": "SIM_1796161359302_bkrwqc",
+        "price": 199.6,
+        "symbol": "MSFT",
+        "timeframe": "1m",
+        "executionEventTimeMs": 1736199000000,
+        "success": true,
+        "reason": null,
+        "executionScope": {
+          "symbol": "MSFT",
+          "timeframe": "1m",
+          "brokerId": "alpaca",
+          "accountId": "backtest",
+          "assetClass": "stocks",
+          "executionMode": "backtest"
+        }
+      },
+      {
+        "kind": "executeResult",
+        "action": "SELL",
+        "exitReason": "BACKTEST_END_CLOSE",
+        "tradeId": "SIM_1796161359246_dnaca1",
+        "price": 99.9,
+        "symbol": "TSLA",
+        "timeframe": "1m",
+        "executionEventTimeMs": 1736199900000,
+        "success": true,
+        "reason": null,
+        "executionScope": {
+          "symbol": "TSLA",
+          "timeframe": "1m",
+          "brokerId": "alpaca",
+          "accountId": "backtest",
+          "assetClass": "stocks",
+          "executionMode": "backtest"
+        }
+      }
+    ],
+    "blockedAttempts": [
+      {
+        "kind": "executeResult",
+        "action": "BUY",
+        "traceId": "candle_1796161359203_x1y653",
+        "price": 99.5,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "executionEventTimeMs": 1736196300000,
+        "candleStartMs": 1736195400000,
+        "candleEndMs": 1736196300000,
+        "success": false,
+        "reason": "contract_max_concurrent_entries",
+        "executionScope": {
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "brokerId": "alpaca",
+          "accountId": "backtest",
+          "assetClass": "stocks",
+          "executionMode": "backtest"
+        }
+      },
+      {
+        "kind": "executeResult",
+        "action": "BUY",
+        "traceId": "candle_1796161359207_kfaxkd",
+        "price": 199,
+        "symbol": "MSFT",
+        "timeframe": "15m",
+        "executionEventTimeMs": 1736196300000,
+        "candleStartMs": 1736195400000,
+        "candleEndMs": 1736196300000,
+        "success": false,
+        "reason": "contract_max_concurrent_entries",
+        "executionScope": {
+          "symbol": "MSFT",
+          "timeframe": "15m",
+          "brokerId": "alpaca",
+          "accountId": "backtest",
+          "assetClass": "stocks",
+          "executionMode": "backtest"
+        }
+      },
+      {
+        "kind": "executeResult",
+        "action": "BUY",
+        "traceId": "candle_1796161359316_2qypbd",
+        "price": 99.6,
+        "symbol": "TSLA",
+        "timeframe": "1m",
+        "executionEventTimeMs": 1736197200000,
+        "candleStartMs": 1736197140000,
+        "candleEndMs": 1736197200000,
+        "success": false,
+        "reason": "contract_max_concurrent_entries",
+        "executionScope": {
+          "symbol": "TSLA",
+          "timeframe": "1m",
+          "brokerId": "alpaca",
+          "accountId": "backtest",
+          "assetClass": "stocks",
+          "executionMode": "backtest"
+        }
+      },
+      {
+        "kind": "executeResult",
+        "action": "BUY",
+        "traceId": "candle_1796161359317_68ohnx",
+        "price": 99.6,
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "executionEventTimeMs": 1736197200000,
+        "candleStartMs": 1736196300000,
+        "candleEndMs": 1736197200000,
+        "success": false,
+        "reason": "contract_max_concurrent_entries",
+        "executionScope": {
+          "symbol": "TSLA",
+          "timeframe": "15m",
+          "brokerId": "alpaca",
+          "accountId": "backtest",
+          "assetClass": "stocks",
+          "executionMode": "backtest"
+        }
+      },
+      {
+        "kind": "executeResult",
+        "action": "BUY",
+        "traceId": "candle_1796161359319_kjdgwe",
+        "price": 199.2,
+        "symbol": "MSFT",
+        "timeframe": "1m",
+        "executionEventTimeMs": 1736197200000,
+        "candleStartMs": 1736197140000,
+        "candleEndMs": 1736197200000,
+        "success": false,
+        "reason": "contract_max_concurrent_entries",
+        "executionScope": {
+          "symbol": "MSFT",
+          "timeframe": "1m",
+          "brokerId": "alpaca",
+          "accountId": "backtest",
+          "assetClass": "stocks",
+          "executionMode": "backtest"
+        }
+      },
+      {
+        "kind": "executeResult",
+        "action": "BUY",
+        "traceId": "candle_1796161359319_vrkk9j",
+        "price": 199.2,
+        "symbol": "MSFT",
+        "timeframe": "15m",
+        "executionEventTimeMs": 1736197200000,
+        "candleStartMs": 1736196300000,
+        "candleEndMs": 1736197200000,
+        "success": false,
+        "reason": "contract_max_concurrent_entries",
+        "executionScope": {
+          "symbol": "MSFT",
+          "timeframe": "15m",
+          "brokerId": "alpaca",
+          "accountId": "backtest",
+          "assetClass": "stocks",
+          "executionMode": "backtest"
+        }
+      }
+    ],
+    "streams": [
+      {
+        "symbol": "TSLA",
+        "timeframe": "1m",
+        "inputSha256": "bd369c6639c8e1c5a600f5c0e04afffd65d5c53e8d777292fc928d0a4b85e961",
+        "nativeSha256": "bd369c6639c8e1c5a600f5c0e04afffd65d5c53e8d777292fc928d0a4b85e961",
+        "receiptSha256": "bd369c6639c8e1c5a600f5c0e04afffd65d5c53e8d777292fc928d0a4b85e961",
+        "allHashesMatch": true,
+        "expected": 29,
+        "processed": 29
+      },
+      {
+        "symbol": "TSLA",
+        "timeframe": "15m",
+        "inputSha256": "9a2b00671fcc6215ceb4d8e19c01471c1d8179dcac3b49485dd4c09b1cca9b24",
+        "nativeSha256": "9a2b00671fcc6215ceb4d8e19c01471c1d8179dcac3b49485dd4c09b1cca9b24",
+        "receiptSha256": "9a2b00671fcc6215ceb4d8e19c01471c1d8179dcac3b49485dd4c09b1cca9b24",
+        "allHashesMatch": true,
+        "expected": 29,
+        "processed": 29
+      },
+      {
+        "symbol": "MSFT",
+        "timeframe": "1m",
+        "inputSha256": "1f34ad95ccac2d34a7c34cb606a0d2ed8715e921c7da9689e200d1d23d42c553",
+        "nativeSha256": "1f34ad95ccac2d34a7c34cb606a0d2ed8715e921c7da9689e200d1d23d42c553",
+        "receiptSha256": "1f34ad95ccac2d34a7c34cb606a0d2ed8715e921c7da9689e200d1d23d42c553",
+        "allHashesMatch": true,
+        "expected": 28,
+        "processed": 28
+      },
+      {
+        "symbol": "MSFT",
+        "timeframe": "15m",
+        "inputSha256": "2a2c236ccb1bc5647587bd4f8b3fe7a9fdaa088012464e534d512aafa06357f7",
+        "nativeSha256": "2a2c236ccb1bc5647587bd4f8b3fe7a9fdaa088012464e534d512aafa06357f7",
+        "receiptSha256": "2a2c236ccb1bc5647587bd4f8b3fe7a9fdaa088012464e534d512aafa06357f7",
+        "allHashesMatch": true,
+        "expected": 28,
+        "processed": 28
+      }
+    ],
+    "configurationIdentity": [
+      "c3126d1cbcb8a038d6d12b3de7c81ad8f982137dcde22ee0a5d4deb68ac6bfaa",
+      "c3126d1cbcb8a038d6d12b3de7c81ad8f982137dcde22ee0a5d4deb68ac6bfaa",
+      "c3126d1cbcb8a038d6d12b3de7c81ad8f982137dcde22ee0a5d4deb68ac6bfaa"
+    ],
+    "rawDescriptorHash": "e0d92e7a9b837fa7a629d6e6e1fc9b3f38a54668ea1a34523e45c1dfef2b255a",
+    "invocationRawHash": "e0d92e7a9b837fa7a629d6e6e1fc9b3f38a54668ea1a34523e45c1dfef2b255a",
+    "canonicalDescriptorHashes": [
+      "a4c038e980bc638d932947b561b0dd6c3467ddda1cf605de85038917ef24ed1f",
+      "a4c038e980bc638d932947b561b0dd6c3467ddda1cf605de85038917ef24ed1f"
+    ],
+    "declaredStop": -10,
+    "effectiveStop": -10,
+    "matrixIntegrityStampPresent": false,
+    "nativeIntegrityStampPresent": false
+  },
+  "notes": [
+    "The initial static projection looked for a top-level frozenExitPolicy.stopLossPercent and found null; the actual schema is frozenExitPolicy.contract.stopLossPercent. Both the top-level null and nested -10 values are retained. No runtime assertion or outcome changed."
+  ]
+}

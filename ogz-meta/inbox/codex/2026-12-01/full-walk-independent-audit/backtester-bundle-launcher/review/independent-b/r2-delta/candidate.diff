@@ -1,0 +1,177 @@
+--- d512d2ba/tools/matrix-sweep.js
++++ b538d29c316fd5ba30b70225a51197c408449358/tools/matrix-sweep.js
+@@ -162,7 +162,12 @@
+   var error = result.error || getWorkerFailureReason(result);
+   return {
+     name: result.name,
++    nameMeaning: result.nameMeaning,
+     strategy: result.strategy,
++    lockedSL: result.lockedSL,
++    lockedSLMeaning: result.lockedSLMeaning,
++    stopLossPercent: result.stopLossPercent,
++    stopLossMeaning: result.stopLossMeaning,
+     elapsed: result.elapsed,
+     exitCode: result.exitCode,
+     exitSignal: result.exitSignal || null,
+@@ -185,14 +190,14 @@
+   };
+ }
+ 
+-function buildWorkerProcessErrorResult(config, env, reportTag, output, err, elapsed, workerLogDir) {
++function buildWorkerProcessErrorResult(config, env, reportTag, output, err, elapsed, workerLogDir, workerEnvReceipt) {
+   var workerLogPath = writeWorkerOutputLog(reportTag, output, workerLogDir);
+   return {
+-    ...buildWorkerResult(config),
++    ...buildWorkerResult(config, workerEnvReceipt?.stopInput),
+     exitCode: null,
+     exitSignal: null,
+     config: config,
+-    workerEnv: summarizeWorkerEnv(env),
++    workerEnv: workerEnvReceipt || summarizeWorkerEnv(env),
+     error: err.message,
+     elapsed: elapsed,
+     workerLogPath: workerLogPath,
+@@ -587,6 +592,7 @@
+ 
+               configs.push({
+                 name,
++                nameMeaning: 'generated_trial_request',
+                 strategy: strat,
+                 timeframe: resolvedTimeframe,
+                 strategyParams: paramCombo.values,
+@@ -655,10 +661,11 @@
+         descriptorHash: runtimeSnapshot.runDescriptor.hash,
+         validation: { errors: [...runtimeSnapshot.errors], warnings: [...runtimeSnapshot.warnings] },
+       };
++      workerEnv.stopInput = buildStopInputReceipt(config, runtimeSnapshot);
+       overrideReceipt.resolved = workerEnv.overrides;
+     } catch (error) {
+       if (env) removeBacktestRunDescriptor(env);
+-      resolve({ ...buildWorkerResult(config), config, dataset, overrideReceipt,
++      resolve({ ...buildWorkerResult(config, workerEnv?.stopInput), config, dataset, overrideReceipt, workerEnv: workerEnv || null,
+         failureStage: 'worker_descriptor', error: error.message, exitCode: null, elapsed: ((Date.now() - startTime) / 1000).toFixed(1) });
+       return;
+     }
+@@ -685,7 +692,7 @@
+     child.on('close', function(code, signal) {
+       if (settled) return;
+       var elapsed = ((Date.now() - startTime) / 1000).toFixed(1);
+-      var result = buildWorkerResult(config);
++      var result = buildWorkerResult(config, workerEnv.stopInput);
+       var reportResult = tryReadReport(PROJECT_ROOT, uid, resultsDir, { dataset, workerEnv });
+       if (reportResult) Object.assign(result, reportResult);
+       if (!reportResult || code !== 0) result.error = code === 0
+@@ -716,7 +723,8 @@
+         output,
+         err,
+         ((Date.now() - startTime) / 1000).toFixed(1),
+-        path.join(resultsDir, 'worker-logs')
++        path.join(resultsDir, 'worker-logs'),
++        workerEnv
+       );
+       Object.assign(failure, { dataset, overrideReceipt, workerEnv });
+       finish(failure);
+@@ -724,13 +732,29 @@
+   });
+ }
+ 
+-function buildWorkerResult(config) {
++function buildStopInputReceipt(config, runtimeSnapshot) {
++  var stopPath = 'exitContracts.' + config.strategy + '.stopLossPercent';
++  var resolved = runtimeSnapshot.config.exitContracts?.[config.strategy]?.stopLossPercent;
++  return {
++    path: stopPath,
++    scope: 'strategy_configuration_before_trade_contract',
++    resolvedPercent: Number.isFinite(resolved) ? resolved : null,
++    source: Number.isFinite(resolved) ? (runtimeSnapshot.sources[stopPath] ?? null) : null,
++    canonicalBaselineMagnitudePercent: config.lockedSL,
++    generatedOverridePercent: Object.hasOwn(config.overrides, stopPath) ? config.overrides[stopPath] : null,
++  };
++}
++
++function buildWorkerResult(config, stopInput) {
+   return {
+     name: config.name,
++    nameMeaning: 'generated_trial_request',
+     strategy: config.strategy,
+     timeframe: config.timeframe || null,
+     lockedSL: config.lockedSL,
+-    stopLossPercent: config.sl,
++    lockedSLMeaning: 'canonical_baseline_magnitude',
++    stopLossPercent: Number.isFinite(stopInput?.resolvedPercent) ? Math.abs(stopInput.resolvedPercent) : null,
++    stopLossMeaning: 'strategy_configuration_magnitude_before_trade_contract',
+     tiers: config.tiers,
+     conf: config.conf,
+     finalBalance: null,
+@@ -746,6 +770,10 @@
+     avgLoss: null,
+     workerErrors: 0,
+   };
++}
++
++function formatConfiguredStopInput(value) {
++  return value == null ? 'unavailable' : value + '%';
+ }
+ 
+ function finiteNumber(value) {
+@@ -961,7 +989,7 @@
+ 
+     console.log('\n  +-- ' + strat + ' (' + stratResults.length + ' configs tested) -----');
+     console.log('  |');
+-    console.log('  |  BEST:   Config=' + best.name + ' StopSetting=' + best.stopLossPercent + '% LockedSL=' + best.lockedSL + '% Tiers=' + formatTiers(best.tiers) + ' Conf=' + (best.conf * 100).toFixed(0) + '%');
++    console.log('  |  BEST:   GeneratedTrial=' + best.name + ' ConfiguredStopInput=' + formatConfiguredStopInput(best.stopLossPercent) + ' CanonicalStopBaselineMagnitude=' + best.lockedSL + '% Tiers=' + formatTiers(best.tiers) + ' Conf=' + (best.conf * 100).toFixed(0) + '%');
+     console.log('  |          P&L: $' + best.netPnl.toFixed(2) + ' | ' + (best.trades != null ? best.trades : '?') + ' trades | WR: ' + (best.winRate != null ? best.winRate.toFixed(1) : '?') + '%');
+     if (best.maxDrawdown != null) {
+       console.log('  |          DD: ' + best.maxDrawdown.toFixed(1) + '% | PF: ' + (best.profitFactor != null ? best.profitFactor.toFixed(2) : '?'));
+@@ -974,7 +1002,7 @@
+     // Show top 5
+     console.log('  |  Top 5:');
+     stratResults.slice(0, 5).forEach(function(r, idx) {
+-      console.log('  |   #' + (idx + 1) + ' Config=' + r.name + ' TF=' + (r.timeframe || (bundle ? 'native-streams' : 'unavailable')) + ' StopSetting=' + r.stopLossPercent + '% LockedSL=' + r.lockedSL + ' Tiers=' + formatTiers(r.tiers) + ' C=' + (r.conf * 100).toFixed(0) + '%  ->  $' + r.netPnl.toFixed(2) + ' | ' + (r.trades != null ? r.trades : '?') + ' trades | WR ' + (r.winRate != null ? r.winRate.toFixed(1) : '?') + '%');
++      console.log('  |   #' + (idx + 1) + ' GeneratedTrial=' + r.name + ' TF=' + (r.timeframe || (bundle ? 'native-streams' : 'unavailable')) + ' ConfiguredStopInput=' + formatConfiguredStopInput(r.stopLossPercent) + ' CanonicalStopBaselineMagnitude=' + r.lockedSL + '% Tiers=' + formatTiers(r.tiers) + ' C=' + (r.conf * 100).toFixed(0) + '%  ->  $' + r.netPnl.toFixed(2) + ' | ' + (r.trades != null ? r.trades : '?') + ' trades | WR ' + (r.winRate != null ? r.winRate.toFixed(1) : '?') + '%');
+     });
+ 
+     // Report the measured top-three profitability without turning it into an
+@@ -990,12 +1018,13 @@
+ 
+   // -- Cross-strategy summary --
+   console.log('\n' + '='.repeat(72));
+-  console.log('  BEST HONORED SWEEP CONFIG PER STRATEGY');
++  console.log('  BEST MEASURED GENERATED TRIAL PER STRATEGY');
+   console.log('='.repeat(72));
++  console.log('  ConfiguredStopInput is the resolved configuration magnitude before each trade contract; it is not every frozen trade stop.');
+ 
+   Object.entries(bestPerStrategy).forEach(function(e) {
+     var stName = e[0], b = e[1];
+-    console.log('  ' + stName + ': Config=' + b.name + ' timeframe=' + (b.timeframe || (bundle ? 'native-streams' : 'unavailable')) + ' conf=' + (b.conf * 100).toFixed(0) + '% tiers=' + formatTiers(b.tiers) + ' StopSetting=' + b.stopLossPercent + '% LockedSL=' + b.lockedSL + '% -> $' + b.netPnl.toFixed(2));
++    console.log('  ' + stName + ': GeneratedTrial=' + b.name + ' timeframe=' + (b.timeframe || (bundle ? 'native-streams' : 'unavailable')) + ' conf=' + (b.conf * 100).toFixed(0) + '% tiers=' + formatTiers(b.tiers) + ' ConfiguredStopInput=' + formatConfiguredStopInput(b.stopLossPercent) + ' CanonicalStopBaselineMagnitude=' + b.lockedSL + '% -> $' + b.netPnl.toFixed(2));
+   });
+ 
+   // -- Save results --
+@@ -1033,7 +1062,7 @@
+   console.log('\nJSON: ' + reportPath);
+ 
+   // CSV for spreadsheet analysis
+-  var csvHeader = 'strategy,configurationName,timeframe,lockedStopLoss,stopLossPercent,tierLabel,tier1Target,tier2Target,tier3Target,confidence,netPnl,trades,winRate,maxDrawdown,profitFactor,expectancy,avgWin,avgLoss,fees,elapsed,coverageMode,datasetSha256';
++  var csvHeader = 'strategy,configurationName,timeframe,lockedStopLoss,stopLossPercent,tierLabel,tier1Target,tier2Target,tier3Target,confidence,netPnl,trades,winRate,maxDrawdown,profitFactor,expectancy,avgWin,avgLoss,fees,elapsed,coverageMode,datasetSha256,configurationNameMeaning,lockedStopLossMeaning,stopLossMeaning';
+   var csvRows = parsed.map(function(r) {
+     var tiers = r.tiers || {};
+     return [r.strategy, r.name, r.timeframe || '', r.lockedSL, r.stopLossPercent == null ? '' : r.stopLossPercent, tiers.label || 'default', tiers.t1 || '', tiers.t2 || '', tiers.t3 || '', r.conf,
+@@ -1045,7 +1074,7 @@
+       r.avgWin != null ? r.avgWin.toFixed(2) : '',
+       r.avgLoss != null ? r.avgLoss.toFixed(2) : '',
+       r.fees != null ? r.fees.toFixed(2) : '',
+-      r.elapsed, r.dataCoverage?.coverageMode || '', dataset.sha256].join(',');
++      r.elapsed, r.dataCoverage?.coverageMode || '', dataset.sha256, r.nameMeaning, r.lockedSLMeaning, r.stopLossMeaning].join(',');
+   });
+   fs.writeFileSync(csvPath, [csvHeader].concat(csvRows).join('\n'));
+   console.log('CSV: ' + csvPath);
+@@ -1053,7 +1082,7 @@
+   // -- Summary --
+   var overallBest = parsed.sort(function(a, b) { return b.netPnl - a.netPnl; })[0];
+   if (overallBest) {
+-    console.log('\nOVERALL BEST: ' + overallBest.strategy + ' Config=' + overallBest.name + ' TF=' + (overallBest.timeframe || (bundle ? 'native-streams' : 'unavailable')) + ' StopSetting=' + overallBest.stopLossPercent + '% LockedSL=' + overallBest.lockedSL + '% Tiers=' + formatTiers(overallBest.tiers) + ' Conf=' + (overallBest.conf * 100).toFixed(0) + '%');
++    console.log('\nOVERALL BEST: ' + overallBest.strategy + ' GeneratedTrial=' + overallBest.name + ' TF=' + (overallBest.timeframe || (bundle ? 'native-streams' : 'unavailable')) + ' ConfiguredStopInput=' + formatConfiguredStopInput(overallBest.stopLossPercent) + ' CanonicalStopBaselineMagnitude=' + overallBest.lockedSL + '% Tiers=' + formatTiers(overallBest.tiers) + ' Conf=' + (overallBest.conf * 100).toFixed(0) + '%');
+     console.log('   P&L: $' + overallBest.netPnl.toFixed(2) + ' | Trades: ' + overallBest.trades + ' | WR: ' + (overallBest.winRate != null ? overallBest.winRate.toFixed(1) : '?') + '%');
+   }
+ 

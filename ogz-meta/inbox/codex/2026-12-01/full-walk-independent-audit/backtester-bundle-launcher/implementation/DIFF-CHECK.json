@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "git",
+    "diff",
+    "--check",
+    "5da3ecd139df610e742ac90569fdc143f16a1ea6",
+    "--",
+    "tools/matrix-sweep.js",
+    "tools/campaign-integrity.js",
+    "tools/strategy-lab.js"
+  ],
+  "exitStatus": 0,
+  "stdout": "",
+  "stderr": ""
+}

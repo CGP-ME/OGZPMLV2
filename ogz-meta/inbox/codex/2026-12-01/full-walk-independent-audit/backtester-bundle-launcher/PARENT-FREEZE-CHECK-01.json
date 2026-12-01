@@ -1,0 +1,55 @@
+{
+  "atUtc": "2026-12-01T22:24:16.279975+00:00",
+  "verified": [
+    {
+      "path": "implementation/FREEZE.json",
+      "sha256": "ecbb7420399d64c51c670cc152404fcc5019daed760df5686664eba134d877cb",
+      "artifactsVerified": 496
+    },
+    {
+      "path": "nonzero-acceptance/FREEZE.json",
+      "sha256": "20b49615f0c552ba9d86c3c0512f207dd98b9bb5ce3e1ad695dd4ae483eac2bd",
+      "artifactsVerified": 133
+    },
+    {
+      "path": "campaign-projection/AUTHOR-FREEZE.json",
+      "sha256": "05046db7612b0abfe317b82b33810971ce97408ec7e8b5653144534e4a7040ba",
+      "artifactsVerified": 57
+    },
+    {
+      "path": "stop-receipt/FREEZE.json",
+      "sha256": "3d105fc0a2df3da1e611e357adf95017bcb3db24c1ca71b1897e4a07de79d296",
+      "artifactsVerified": 252
+    },
+    {
+      "path": "lab-stop-display/FREEZE.json",
+      "sha256": "b2349bb7bdcd2d32551732f791d30f2ee9446f908d0ede13666e58c73bbe3f98",
+      "artifactsVerified": 56
+    },
+    {
+      "path": "review/independent-b/EVIDENCE-FREEZE.json",
+      "sha256": "b25de720a9f2023fd478f404dcbcc72e4827c7b22919ef2015d4e94068ff0572",
+      "artifactsVerified": 8
+    },
+    {
+      "path": "review/independent-b/r1-delta/SOURCE-DELTA-FREEZE.json",
+      "sha256": "74e9b4fb534fbb616a99413d48b6422fdcd82c6acbb3609500ff0428ffa445c0",
+      "artifactsVerified": 5
+    },
+    {
+      "path": "review/independent-b/r1-delta/EVIDENCE-FREEZE.json",
+      "sha256": "229b764d29367051ffffbf4f46ffa8270e7339ba215eaa4559471313edeef441",
+      "artifactsVerified": 3
+    },
+    {
+      "path": "review/independent-b/r2-delta/SOURCE-DELTA-FREEZE.json",
+      "sha256": "7ce7240381e72cb20f4bd60bdcee0d5df0b94684110e81e40ccb53decc084e5c",
+      "artifactsVerified": 14
+    },
+    {
+      "path": "review/independent-b/r2-delta/EVIDENCE-FREEZE.json",
+      "sha256": "736b06cb33854044e44df9ff0f6f9117fabd267b268b3c865458f571b6a01d9a",
+      "artifactsVerified": 6
+    }
+  ]
+}
