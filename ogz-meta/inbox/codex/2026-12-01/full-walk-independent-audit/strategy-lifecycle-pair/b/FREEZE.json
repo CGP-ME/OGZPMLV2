@@ -1,0 +1,130 @@
+{
+  "independent_freeze_utc": "2026-12-01T17:29:45.787787+00:00",
+  "investigator": "strategy_lifecycle_b",
+  "repository": "/opt/ogzprime/OGZPMLV2",
+  "branch": "codex/archive-legacy-env",
+  "HEAD": "dde3efb048bc8dffb4db49d3826f70e38ab618f0",
+  "staged_name_status": "",
+  "peer_or_prior_findings_read": false,
+  "parent_substantive_comparison_received": false,
+  "investigated_source_drift": [],
+  "inherited_non_changelog_source_count": 19,
+  "inherited_source_drift": [],
+  "production_mutations_by_investigator": false,
+  "runtime_or_provider_operations": false,
+  "successful_diagnostics_rerun_for_counts": false,
+  "limitations": "Source and bounded method evidence only. No natural full lifecycle, broker execution, live account, actual bank/journal, browser or crash-recovery acceptance. Failed initial execution-fixture bytes were not retained; hash and full output are preserved.",
+  "artifacts": [
+    {
+      "path": "ALIGNMENT-RECEIPT.md",
+      "bytes": 9786,
+      "sha256": "3477fba51898cc5773671e6341b02f49fa03e2056e60caa9ebca18eadf42f1de"
+    },
+    {
+      "path": "ARCHITECTURE-MAP.md",
+      "bytes": 17229,
+      "sha256": "00305b21554de31723fa8afaa1a6f66989d6452a57397d2156f11fab7f784e43"
+    },
+    {
+      "path": "ARTIFACT-CHECK.json",
+      "bytes": 327,
+      "sha256": "7adab24164cce4246f8048c1609b3f2ef0cd722436206cda93707c90eb3e8615"
+    },
+    {
+      "path": "DIAGNOSTIC-RECEIPT.md",
+      "bytes": 5845,
+      "sha256": "8b80603707ea9a34ed1aa08ca45a54ad29de90f047ff824be4497ef4c77214f9"
+    },
+    {
+      "path": "PACKET-INDEX.md",
+      "bytes": 3153,
+      "sha256": "ae8b8bc7e3c0e203a3245b98d8a6c82c4732bc80b73dde434d09d4eb57a358c8"
+    },
+    {
+      "path": "REPORT.md",
+      "bytes": 32575,
+      "sha256": "b8668fcce6786a431ebe85d504687bba530e3f5a7faa3c5bfbed2d7509bf2fb3"
+    },
+    {
+      "path": "SOURCE-IDENTITY.json",
+      "bytes": 44848,
+      "sha256": "978c4f5fe0aae0b51ce8fadc319d72f097a51b44bb3b9331882637cbefc21832"
+    },
+    {
+      "path": "SOURCE-READ-RECEIPT.md",
+      "bytes": 14130,
+      "sha256": "a73774836407ccece4785d4e3a342119bb437a2e894c7c446082226284a1e40c"
+    },
+    {
+      "path": "START-SOURCE-IDENTITY.json",
+      "bytes": 3370,
+      "sha256": "a055d1d4ea2ff875cfacd3228cf34c9a3d690e91b0662989b039a93b8426f678"
+    },
+    {
+      "path": "STRATEGY-MATRIX.md",
+      "bytes": 23929,
+      "sha256": "c365418eef011a59956b014936799af1992a1aa6836bf40e51191d29ec19e54a"
+    },
+    {
+      "path": "configuration-selected.json",
+      "bytes": 50931,
+      "sha256": "edb129f6612655c1a687769768b910fcc10a9d0ca12b942e32426ec59393d9fc"
+    },
+    {
+      "path": "diagnostic-runs.json",
+      "bytes": 2906,
+      "sha256": "3aa141d4fe511108aff2ac7b477749cdbf663467458fde352746ca2e9fcb2871"
+    },
+    {
+      "path": "execution-boundaries-attempt-1-fixture.sha256",
+      "bytes": 127,
+      "sha256": "eeec29635b0a5b274e8cd2729dff132bb7bf0db5dbaf293ce4a3ff4273c42275"
+    },
+    {
+      "path": "execution-boundaries-attempt-1.log",
+      "bytes": 2148,
+      "sha256": "2d46a7ae18b31a97b32b9dab6e9036a2ed3e2a33843fc931ae078c180d0fbef7"
+    },
+    {
+      "path": "execution-boundaries-result.json",
+      "bytes": 11811,
+      "sha256": "312b4d70c87db1fd8e793d730df106cf85955188006f410da351aa6ef9490513"
+    },
+    {
+      "path": "execution-boundaries-run.log",
+      "bytes": 9706,
+      "sha256": "82a9f2144cae6bf3f32ba3396fbccfa29dde62d5808ed0e8c57614b8a4e1cd11"
+    },
+    {
+      "path": "fixtures/execution-boundaries.cjs",
+      "bytes": 9917,
+      "sha256": "7ce6c3aac6310e813dd4b56e8e93e2466a5ee1f066aaf25260c79e75793c6fca"
+    },
+    {
+      "path": "fixtures/strategy-boundaries.cjs",
+      "bytes": 5855,
+      "sha256": "7387a1f0434d41668ab81bb17d561eef0271615f5c6f65b3c1b2ffe6bf084bc2"
+    },
+    {
+      "path": "read_source.py",
+      "bytes": 958,
+      "sha256": "fd5dac76ba59d02059261646d66dd6b57366cc0425456a38714cf7a1a75429b7"
+    },
+    {
+      "path": "source-read-manifest.jsonl",
+      "bytes": 51113,
+      "sha256": "1d8d59e52e4ea0df045470509ac850f01fe4aefa54e2f764b7d6f19a7b129e79"
+    },
+    {
+      "path": "strategy-boundaries-result.json",
+      "bytes": 5660,
+      "sha256": "a5c13322cd0d0afffc1f677820b77741d000453533e887043b68fe662af077d1"
+    },
+    {
+      "path": "strategy-boundaries-run.log",
+      "bytes": 5194,
+      "sha256": "9b9a20f97850623284c8872f15a5a847b46a8d32ed66c9bfccb95ce650283b07"
+    }
+  ],
+  "freeze_hash_rule": "FREEZE.sha256 hashes all artifacts plus FREEZE.json; it does not hash itself."
+}

@@ -1,0 +1,52 @@
+# Post-freeze neutral/hold pattern reachability — investigator A
+
+Recorded 2026-12-01T17:38:41.603052+00:00; branch `codex/archive-legacy-env`; HEAD `dde3efb048bc8dffb4db49d3826f70e38ab618f0`. Shared exchange SHA-256: `77c34a8a4f17e8c4bda8efafdf237bcaf64d0d9fee044f8e55d847c096f934ca`. Original independent freeze SHA-256: `941dbdff40b728cdc125d4d28f2a315f63632218cbbf11f504ba4fe50f07e6d7`. All 17 original artifacts and A's first post-freeze ballot remain unchanged.
+
+**Question:** Does the current enabled producer path establish that CandlePattern loses an otherwise eligible directional candidate because a higher-scored neutral or hold pattern is selected first?
+
+**A's one equal vote: UNSUPPORTED for promotion as a current reachable defect.** The consumer has the stated selection-before-eligibility behavior, but the current canonical producers and thresholds do not establish the higher-scored neutral/hold input needed to suppress another eligible directional pattern. This is a source-based reachability judgment under the inspected configuration, not a claim of universal impossibility under future configuration, alternate callers or retained optional code.
+
+**Qualification of my frozen report:** `REPORT.md:67` overstates current reachability when read as an active defect. The wrapper behavior remains true, but the neutral/hold preemption sentence and the related S06 matrix wording should be treated as a conditional consumer weakness, not an established current loss of an otherwise eligible directional candidate. This addendum records that qualification explicitly; the original report and matrix remain untouched. The separate feature-schema and learned-direction findings are not withdrawn or resolved by this exchange.
+
+## Producer-to-consumer evidence
+
+1. **The consumer selects first.** `core/StrategyOrchestrator.js:1842-1849` reduces the supplied array to its highest confidence, then returns null for absent/neutral direction. It does not first select among directional patterns. Lines 1851-1857 impose a minimum and otherwise return the chosen direction; `hold` is not explicitly rejected at this wrapper boundary. Thus an injected neutral .9 and directional .8 array can show the local weakness. That input alone is not a current producer trace.
+
+2. **Canonical intake contains raw patterns plus one learned result.** The runner constructs `EnhancedPatternChecker` at `run-empire-v2.js:655`; its constructor gets the `UnifiedPatternMemory` singleton at `EnhancedPatternRecognition.js:378-382`. `TradingLoop.js:1993-2016` calls this analyzer, calls `CandlePatternDetector.detect`, filters raw patterns by `confidence.candlePatternMinConfidence`, then concatenates raw survivors with memory patterns. `settings.json:4-6` sets that raw intake floor to .7. `TradingLoop.js:1343-1367` forwards the resulting array to the orchestrator, whose context retains it at `StrategyOrchestrator.js:2270-2275`.
+
+3. **Raw doji does not reach arbitration at current confidence.** `CandlePatternDetector.js:184-195` emits neutral doji with exactly the configured dojiConfidence. `internals.json:138-139` sets it to .4. `detect` merely collects and sorts outputs (`CandlePatternDetector.js:46-124`); it does not boost the doji afterward. The .7 intake filter therefore removes it. The direction-output search found the other fixed-direction raw patterns as buy/sell; the variable flag direction is buy or sell at `CandlePatternDetector.js:522`.
+
+4. **The wedge's apparent neutral fallback is excluded by its own entry condition.** `CandlePatternDetector.js:543-545` requires convergence before returning a wedge at 551-561. Its direction is neutral only if lowSlope is not positive and highSlope is not negative (553). For finite slopes, let highSlope ≥ 0 and lowSlope ≤ 0: the first convergence branch is false, and `abs(highSlope - lowSlope)` equals `abs(highSlope) + abs(lowSlope)`, so the second branch's strict inequality is false as well. A returned finite-input wedge therefore selects buy or sell. Seeing the literal neutral fallback in the ternary is not evidence of a reachable high-confidence neutral producer. This is source reasoning; no new numerical probe was run.
+
+5. **The normal memory producer cannot outrank a raw directional survivor with hold.** `EnhancedPatternRecognition.analyzePatterns` returns either an empty list for unavailable features, a zero-confidence invalid-input hold, or one pushed result (`407-455`). In the normal evaluation branch it delegates to `UnifiedPatternMemory.evaluatePattern` (`594-617`). That method returns confidence 0/hold for unknown patterns or disabled decision reads (`1122-1134`), and maps confidence ≥ .6 to buy, ≤ .4 to sell, and only the open interval (.4,.6) to hold (`1137-1142`; thresholds at `internals.json:1409-1410`). The confidence and direction come from the same result. Therefore a normal learned hold is below .6 and cannot beat any raw directional pattern that survived the .7 filter. The analyzer emits only one learned result, so there is no second learned directional candidate in this array for that hold to preempt. At ≥ .6 the learned result is buy, not hold. Unknown/unavailable cases do not supply a high neutral either.
+
+6. **The inspected intervening metadata/display steps do not supply the missing boost.** `TradingLoop.js:2035-2065` adds feature/maturity evidence. `PatternMaturity.js:72-81` updates sample counts, maturity and isNew, not confidence or direction. The pattern broadcast maps to separate dashboard objects (`run-empire-v2.js:3458-3463,3598-3619`); it does not replace the decision patterns with scaled display confidences. The loop returns its patterns at `TradingLoop.js:2116`, and the registered evaluator receives that context at `StrategyOrchestrator.js:2335-2337`.
+
+## Contrary evidence and limits
+
+The retained fast/scalper shortcut is the relevant contrary route. `EnhancedPatternRecognition.js:605-607` selects it only when `evalOptions.scalperMode` or `evalOptions.fastPath` is truthy. In that branch, an exact match uses average P&L for direction but win rate/recent-success mix for confidence (`631-656`); zero average P&L can therefore pair hold with confidence that is not bounded by the normal .6 direction threshold. This is a plausible conditional producer and means the consumer weakness is not a universal impossibility. However, neither flag is set in the current `patternRecognition` object (`settings.json:117-128`), nor supplied by the canonical `analyzePatterns` call (`TradingLoop.js:1994-2002`). The spread scope contains identity fields only (`TradingLoop.js:730-756`). The existence of fast-path thresholds alone does not enable the branch. Its no-match hold is .1 under current settings (`settings.json:126-127`; `EnhancedPatternRecognition.js:666-675`). No current enabled high-confidence hold producer was established through that route.
+
+An actual enabled alternate caller or configuration that produces a high-confidence neutral/hold, together with a simultaneous lower-confidence otherwise eligible directional pattern and the canonical path into this wrapper, would change the reachability conclusion. Such evidence was not supplied or found here. No live configuration, real learned bank, process state or natural-market example was inspected. Unsupported means the claim should not be promoted on the present evidence; it does not certify every aspect of CandlePattern eligibility or hold-only behavior, and it does not authorize a repair.
+
+I did not read B's response or infer its vote. The only peer-result exposure was the characterization supplied equally in the exchange. The parent clarified equally to both seats that B's quoted passage is at frozen `REPORT.md:190`, not 189; this receipt uses that correction. The shared exchange itself was not edited. This ballot is separate from sizing and supplies no combined tally or claim of consensus.
+
+## Focused read and identity receipt
+
+| Source | Actual ranges read for this exchange | Total lines | SHA-256 |
+|---|---|---:|---|
+| `ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/EXCHANGE-02-PATTERN-REACHABILITY.md` | 1-14 | 14 | `77c34a8a4f17e8c4bda8efafdf237bcaf64d0d9fee044f8e55d847c096f934ca` |
+| `core/StrategyOrchestrator.js` | 1839-1860; 2252-2343 | 3121 | `df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c` |
+| `core/TradingLoop.js` | 730-767; 1323-1376; 1985-2155 | 2312 | `b22380af3e28e1085a9dd490bed9fd6f201b46adb778408e2b312f806e98d200` |
+| `core/EnhancedPatternRecognition.js` | 355-470; 580-681 | 786 | `3358f596a02c93fd2f468c5160e44493d2db38013e3f0f1d77c8e4bf5bfb9d39` |
+| `core/CandlePatternDetector.js` | 1-140; 174-210; 490-599 | 599 | `ccabedf2e3f2f744137a9bc0c2da14b2a3b6fedf10a92cff3a6151326f7914a8` |
+| `core/UnifiedPatternMemory.js` | 385-469; 1120-1152 | 1229 | `5cb8fd7cf79f3f2b7b47872f21fb733ab5dc769f78dc540518794c26d1017fb5` |
+| `config/settings.json` | 1-14; 110-135 | 3948 | `f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae` |
+| `config/internals.json` | 121-145; 186-202; 1394-1416; 2829-2844 | 2939 | `a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b` |
+| `core/PatternMaturity.js` | 1-95 | 95 | `4900b8a6e23206d305a5a9767d8d05ed5c15e283236f7c59f527057bd72ab878` |
+| `run-empire-v2.js` | 646-659; 1335-1345; 3435-3550; 3570-3637 | 4054 | `d8b46386f3963305367b032e5eeb24c60e2fb4c3fb8bdc7c04b96e2e3948c437` |
+
+All 8 previously pinned source/configuration files in this focused reread match their original frozen hashes. `core/PatternMaturity.js` is a supplemental post-freeze source read limited to the already identified pattern-intake metadata step; its identity is recorded above without modifying the original source manifest. The original manifest remains the record of original independent reading.
+
+Targeted searches additionally inspected producer direction literals, neutral/hold occurrences, pattern-array callers, confidence/fast-path configuration names and the maturity/display callsites in the named producer/consumer files and `foundation/ConfigLoader.js`. Search results are not represented as full reads. All requested range outputs were complete; no truncation remains unresolved.
+
+No diagnostics were run. No production/configuration file, frozen artifact, first ballot or shared exchange was edited. No real credential/state/journal/bank read, provider/broker/external call, runtime action, staging, commit, push or unrelated investigation occurred. This response is the only new output.

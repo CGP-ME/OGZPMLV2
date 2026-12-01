@@ -1,0 +1,10 @@
+{
+  "verification": "document consistency only; no trading methods executed",
+  "citation_range_checks": 113,
+  "citation_issues": [],
+  "raw_log_to_result_json_equal": true,
+  "fixture_and_log_hashes_match_receipts": true,
+  "inherited_19_unchanged": true,
+  "source_drift": [],
+  "staged_index_empty_at_source_check": true
+}

@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "investigator": "strategy_lifecycle_a",
+  "frozenAt": "2026-12-01T17:28:48.751384+00:00",
+  "independentFreezeBeforePeerOrHistoryComparison": true,
+  "branch": "codex/archive-legacy-env",
+  "head": "dde3efb048bc8dffb4db49d3826f70e38ab618f0",
+  "stagedEmpty": true,
+  "trackedInventoryMatchesSourceManifest": true,
+  "sourceHashDrift": [],
+  "alignmentHashDrift": [],
+  "artifactCount": 17,
+  "artifacts": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/ALIGNMENT-RECEIPT.md",
+      "sha256": "11639467823b2dc9a21e25dd9f290bd3b475060d3c05638020871272aa7b9b32",
+      "bytes": 10268
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/ARCHITECTURE.md",
+      "sha256": "815199dd850d850227d79e77377900703f010d9927e7f5989281f65e7e4c62b5",
+      "bytes": 12803
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/COVERAGE-MATRIX.md",
+      "sha256": "bbff31ecb27e21f62eafc41e3adaab396f9d94bbf58dce531c4b889a527e37e0",
+      "bytes": 26983
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/DIAGNOSTIC-RECEIPT.json",
+      "sha256": "e06796c454583826ef06b50392bb466795e62798b0d4524f4c55731cbec74bda",
+      "bytes": 2077
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/DIAGNOSTICS.md",
+      "sha256": "0909e42adecf7262ee9f9c27377164ac3d75e0071b4cd0ecc6c2ee12a0cc8f0c",
+      "bytes": 5357
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/READ-MANIFEST.md",
+      "sha256": "9f2b72f87ce09fa966c3d44d5284eb0ae0f6d327f6e9c26778799faec9013d89",
+      "bytes": 17033
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/REPORT.md",
+      "sha256": "56f5022617128346a9633705040e4d9fcf447171ddb8a0bd7e8eff3c156f1f2c",
+      "bytes": 39511
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/SOURCE-MANIFEST.json",
+      "sha256": "dbd73929fd1ee95bdf44d3cb1dc59dac0751c7ea81f610ad6b24aa757f9c9423",
+      "bytes": 63592
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/diagnostic-boundaries-01.log",
+      "sha256": "eda72a5e79b05b0f59fcac737f88f2a3fc0baa1f779806b79bc6ebc019f3fb3a",
+      "bytes": 1551
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/diagnostic-boundaries-02.log",
+      "sha256": "25ce1e61c12e8c9bf32c1bd545fc91ca71c1e87b3a946ad65ea8f35cdc3b34be",
+      "bytes": 1133
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/diagnostic-boundaries-03.log",
+      "sha256": "7efba91b7b89d90e8cd11d897e3973bcedc0a4fa817d90baf240d4bf99c317b8",
+      "bytes": 6413
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/diagnostic-boundaries-04.log",
+      "sha256": "f194c3417ece14f17406e3ce9dbe70409f9a26b9537225d2cf31ad599d020e94",
+      "bytes": 7207
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/diagnostic-boundaries-05.log",
+      "sha256": "e453aa814892b3aae756bc8094bfe54946966bc1198f4b91fa55312857ce742a",
+      "bytes": 8732
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/diagnostic-boundaries-06.log",
+      "sha256": "c06c48e298cd1cc10488307e068c9d684303739ce99ee4d024a48ef78b74c65c",
+      "bytes": 11303
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/diagnostic-boundaries-07.log",
+      "sha256": "5661fac0a4830ca54312f7ad46cb031ab73611458eb4f23adffae3fdb4a05b8b",
+      "bytes": 11925
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/fixtures/lifecycle-boundaries.cjs",
+      "sha256": "563361b987de7bc89f43cb860fdb6630480b4196456fae4d494e5be493cc954f",
+      "bytes": 11839
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/source-reads.jsonl",
+      "sha256": "ae4e65066001054ed7879452cec1e3da5477cff3181f570508ed582dfc5a6083",
+      "bytes": 47197
+    }
+  ],
+  "packetChecks": {
+    "explicitFilenameCitationsResolvedAndWithinActuallyReadRanges": 152,
+    "matrixStrategies": 17,
+    "matrixRowsPerStrategy": 2,
+    "sourceFiles": 64,
+    "fullSourceReads": 42,
+    "partialSourceReads": 22,
+    "readCalls": 229,
+    "uniqueSourceLinesRead": 34779,
+    "finalDiagnosticExitStatus": 0,
+    "checksAreMetadataValidationNotRuntimeAcceptance": true
+  },
+  "limits": [
+    "No peer or historical technical findings read before this freeze.",
+    "Source research and bounded isolated diagnostics do not establish natural full strategy lifecycles, real broker behavior, profitability or running-state correctness.",
+    "Earlier diagnostic fixture versions are unavailable; attempt-04 original exit status is unknown.",
+    "No production/configuration edit, PM2/runtime action, provider/broker/paid request, real credentials/state/journal/bank read, stage/commit/push or child dispatch by this investigator."
+  ],
+  "preservation": "These artifacts form the independent result. Any subsequent comparison, correction or addendum must be separate and disclose this freeze; do not silently rewrite the frozen packet."
+}

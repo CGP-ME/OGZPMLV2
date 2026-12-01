@@ -1,0 +1,37 @@
+{
+  "receipt_utc": "2026-12-01T17:25:53.090298+00:00",
+  "cwd": "/opt/ogzprime/OGZPMLV2",
+  "runs": [
+    {
+      "id": "strategy-boundaries",
+      "invocation": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/fixtures/strategy-boundaries.cjs -- node ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/fixtures/strategy-boundaries.cjs > ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/strategy-boundaries-run.log 2>&1",
+      "fixture": "fixtures/strategy-boundaries.cjs",
+      "fixture_sha256": "7387a1f0434d41668ab81bb17d561eef0271615f5c6f65b3c1b2ffe6bf084bc2",
+      "stdout_stderr": "strategy-boundaries-run.log",
+      "stdout_stderr_sha256": "9b9a20f97850623284c8872f15a5a847b46a8d32ed66c9bfccb95ce650283b07",
+      "exit_status": 0,
+      "status_provenance": "recorded original tool exit status; not rerun"
+    },
+    {
+      "id": "execution-boundaries-attempt-1",
+      "invocation": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/fixtures/execution-boundaries.cjs -- node ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/fixtures/execution-boundaries.cjs > ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/execution-boundaries-run.log 2>&1",
+      "fixture": "original unsaved version of fixtures/execution-boundaries.cjs",
+      "fixture_sha256": "6b526d9c2143c286afc27d01d4503c54fbef6d1f801503c1f4ab3e3e424b5d93",
+      "stdout_stderr": "execution-boundaries-attempt-1.log",
+      "stdout_stderr_sha256": "2d46a7ae18b31a97b32b9dab6e9036a2ed3e2a33843fc931ae078c180d0fbef7",
+      "exit_status": 1,
+      "status_provenance": "recorded original tool exit status; log preserved under attempt-1 name before correction; original fixture bytes not retained"
+    },
+    {
+      "id": "execution-boundaries",
+      "invocation": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/fixtures/execution-boundaries.cjs -- node ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/fixtures/execution-boundaries.cjs > ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/execution-boundaries-run.log 2>&1",
+      "fixture": "fixtures/execution-boundaries.cjs",
+      "fixture_sha256": "7ce6c3aac6310e813dd4b56e8e93e2466a5ee1f066aaf25260c79e75793c6fca",
+      "stdout_stderr": "execution-boundaries-run.log",
+      "stdout_stderr_sha256": "82a9f2144cae6bf3f32ba3396fbccfa29dde62d5808ed0e8c57614b8a4e1cd11",
+      "exit_status": 0,
+      "status_provenance": "recorded original tool exit status; not rerun"
+    }
+  ],
+  "no_successful_reruns": true
+}

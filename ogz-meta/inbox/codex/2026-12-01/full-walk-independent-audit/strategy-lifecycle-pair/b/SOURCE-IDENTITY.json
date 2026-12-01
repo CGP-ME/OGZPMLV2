@@ -1,0 +1,1740 @@
+{
+  "utc": "2026-12-01T17:27:01.438568+00:00",
+  "repository": "/opt/ogzprime/OGZPMLV2",
+  "branch": "codex/archive-legacy-env",
+  "HEAD": "dde3efb048bc8dffb4db49d3826f70e38ab618f0",
+  "local_upstream_reference": "dde3efb048bc8dffb4db49d3826f70e38ab618f0",
+  "remote_contacted": false,
+  "staged_name_status": "",
+  "tracked_status": " M CHANGELOG.md\n M config/internals.json\n M config/settings.json\n M core/ExitContractManager.js\n M core/OrderExecutor.js\n M core/StateManager.js\n M core/StrategyOrchestrator.js\n M core/TradingLoop.js\n M core/dto/DecisionLedgerSchema.js\n M foundation/ConfigLoader.js\n M modules/DonchianBreakout.js\n M modules/EMATrendRetest.js\n M modules/PropSafeEMAPullback.js\n M modules/RSI2MeanReversion.js\n M modules/TimeSeriesMomentum.js\n M ogzprime-ssl-server.js\n M test/mercury-astra-challenger.test.js\n M test/session-router-fail-safe.test.js\n M test/trade-replay-capture-contract.test.js\n M trai_brain/mercury-bridge/react-loop.js\n",
+  "technical_start_HEAD": "eb4fbb57c5fa172abe3fba7f5f6afbce98f3fceb",
+  "dirty_identity_at_start_file": "START-SOURCE-IDENTITY.json",
+  "start_dirty_current_sha256": {
+    "CHANGELOG.md": "3183c389befa70b8ab78a2f0612968455292dce3e8f0236134ff4972bf390f72",
+    "config/internals.json": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+    "config/settings.json": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae",
+    "core/ExitContractManager.js": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+    "core/OrderExecutor.js": "599cc7a3badbff5c700a2be649cd1ae52b28f9119da579582326b70ff38a7e4b",
+    "core/StateManager.js": "94d1c878d1f1dc1e72f4474b344428faf405ac130aa88bb2022818b485a1fd28",
+    "core/StrategyOrchestrator.js": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+    "core/TradingLoop.js": "b22380af3e28e1085a9dd490bed9fd6f201b46adb778408e2b312f806e98d200",
+    "core/dto/DecisionLedgerSchema.js": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+    "foundation/ConfigLoader.js": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+    "modules/DonchianBreakout.js": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+    "modules/EMATrendRetest.js": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3",
+    "modules/PropSafeEMAPullback.js": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1",
+    "modules/RSI2MeanReversion.js": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+    "modules/TimeSeriesMomentum.js": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/README.md": "a6dba2f1860adceab7f8e98a0d3517fabaea749a27f75ed73cbdf76632497a20",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/RESEARCH-COVERAGE.md": "7c134227a53a72e0ead93673a15f316f164e5e88dc9f63def2fed30ff09ab926",
+    "ogzprime-ssl-server.js": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+    "test/mercury-astra-challenger.test.js": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+    "test/session-router-fail-safe.test.js": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+    "test/trade-replay-capture-contract.test.js": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+    "trai_brain/mercury-bridge/react-loop.js": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c"
+  },
+  "start_dirty_drift": [
+    {
+      "path": "CHANGELOG.md",
+      "baseline_sha256": "5ade3262a06f250bef5370b2782a92c8303f70807bdd3c25dd49b19c14e9c112",
+      "current_sha256": "3183c389befa70b8ab78a2f0612968455292dce3e8f0236134ff4972bf390f72"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/README.md",
+      "baseline_sha256": "66e60fb2fd5024e3477b35537957f7ddf7e387971b90bf89b08bada9bd1d5573",
+      "current_sha256": "a6dba2f1860adceab7f8e98a0d3517fabaea749a27f75ed73cbdf76632497a20"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/RESEARCH-COVERAGE.md",
+      "baseline_sha256": "b069450fb1cab20caeda841288266bd8c7a1f179d3c506f1b275d1ff574c4f2b",
+      "current_sha256": "7c134227a53a72e0ead93673a15f316f164e5e88dc9f63def2fed30ff09ab926"
+    }
+  ],
+  "inherited_non_changelog_source_count": 19,
+  "inherited_non_changelog_source_unchanged": true,
+  "read_sources_drift": [],
+  "request_record_count": 168,
+  "truncation_excluded_request_records": [
+    83,
+    84,
+    85,
+    159,
+    160,
+    161,
+    162
+  ],
+  "truncation_adjusted_request_records": {
+    "21": [
+      152,
+      215
+    ],
+    "22": [
+      595,
+      651
+    ]
+  },
+  "sources": [
+    {
+      "path": "config/internals.json",
+      "line_count": 2939,
+      "actual_line_ranges": [
+        [
+          1,
+          110
+        ],
+        [
+          1205,
+          1240
+        ]
+      ],
+      "unique_lines_read": 146,
+      "not_line_read_ranges": [
+        [
+          111,
+          1204
+        ],
+        [
+          1241,
+          2939
+        ]
+      ],
+      "full_line_read": false,
+      "selected_field_reads": [
+        {
+          "utc": "2026-12-01T17:14:43.822569+00:00",
+          "selected_json_fields": [
+            "strategies.DonchianBreakout",
+            "strategies.TimeSeriesMomentum",
+            "strategies.RSI2MeanReversion",
+            "strategies.PropSafeEMAPullback",
+            "strategies.EMATrendRetest",
+            "strategies.NoWickImbalance",
+            "strategies.SmartMoneySweep",
+            "strategies.LiquiditySweep"
+          ],
+          "method": "selected JSON fields displayed; not full line read"
+        }
+      ],
+      "sha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "recorded_sha256": [
+        "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        20,
+        92,
+        168
+      ]
+    },
+    {
+      "path": "config/settings.json",
+      "line_count": 3948,
+      "actual_line_ranges": [
+        [
+          3152,
+          3760
+        ]
+      ],
+      "unique_lines_read": 609,
+      "not_line_read_ranges": [
+        [
+          1,
+          3151
+        ],
+        [
+          3761,
+          3948
+        ]
+      ],
+      "full_line_read": false,
+      "selected_field_reads": [
+        {
+          "method": "partial JSON selection",
+          "json_paths": [
+            "confidence",
+            "launchProfiles.*.execution/pipeline/strategies/strategyBehavior/risk/positionSizing/confidence/filters",
+            "positionSizing",
+            "regimeBoosts",
+            "volumeProfileBoosts",
+            "exitContracts.* selected fields: stopType,stopLossPercent,takeProfitPercent,trailType,trailingStopPercent,trailingActivation,maxHoldMode,maxHoldTimeMinutes,tpMode,atrPeriod,partialExit,invalidationConditions,minConfidence,atrMinPercent,rsiExitLong,profitManagement,timeframes"
+          ],
+          "read_lines": null
+        },
+        {
+          "utc": "2026-12-01T17:04:33.239431+00:00",
+          "method": "JSON selected fields displayed; not full file read",
+          "fields": [
+            "confidence",
+            "positionSizing",
+            "entryLogic",
+            "orchestrator",
+            "execution",
+            "strategyBehavior",
+            "features",
+            "launchProfiles.*.mode/confidence/strategies/confluence/strategyBehavior"
+          ]
+        },
+        {
+          "utc": "2026-12-01T17:14:43.817926+00:00",
+          "selected_json_fields": [
+            "strategies.DonchianBreakout",
+            "strategies.TimeSeriesMomentum",
+            "strategies.RSI2MeanReversion",
+            "strategies.PropSafeEMAPullback",
+            "strategies.EMATrendRetest",
+            "strategies.NoWickImbalance",
+            "strategies.SmartMoneySweep",
+            "strategies.LiquiditySweep"
+          ],
+          "method": "selected JSON fields displayed; not full line read"
+        }
+      ],
+      "sha256": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae",
+      "recorded_sha256": [
+        "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        19,
+        23,
+        144,
+        167
+      ]
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "line_count": 742,
+      "actual_line_ranges": [
+        [
+          305,
+          485
+        ]
+      ],
+      "unique_lines_read": 181,
+      "not_line_read_ranges": [
+        [
+          1,
+          304
+        ],
+        [
+          486,
+          742
+        ]
+      ],
+      "full_line_read": false,
+      "selected_field_reads": [],
+      "sha256": "2d9ee034496f7bc571f0f2f9f876c068e3207650e722e94e6d38c8564d3ec24f",
+      "recorded_sha256": [
+        "2d9ee034496f7bc571f0f2f9f876c068e3207650e722e94e6d38c8564d3ec24f"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        157,
+        158
+      ]
+    },
+    {
+      "path": "core/CandlePatternDetector.js",
+      "line_count": 599,
+      "actual_line_ranges": [
+        [
+          1,
+          599
+        ]
+      ],
+      "unique_lines_read": 599,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "ccabedf2e3f2f744137a9bc0c2da14b2a3b6fedf10a92cff3a6151326f7914a8",
+      "recorded_sha256": [
+        "ccabedf2e3f2f744137a9bc0c2da14b2a3b6fedf10a92cff3a6151326f7914a8"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        54,
+        55
+      ]
+    },
+    {
+      "path": "core/CandleProcessor.js",
+      "line_count": 1266,
+      "actual_line_ranges": [
+        [
+          456,
+          601
+        ]
+      ],
+      "unique_lines_read": 146,
+      "not_line_read_ranges": [
+        [
+          1,
+          455
+        ],
+        [
+          602,
+          1266
+        ]
+      ],
+      "full_line_read": false,
+      "selected_field_reads": [],
+      "sha256": "ee750ecee3ea9bffea57687ba3470a9c9b336b4677c2fc7ffda0cab39f88ddd9",
+      "recorded_sha256": [
+        "ee750ecee3ea9bffea57687ba3470a9c9b336b4677c2fc7ffda0cab39f88ddd9"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        84,
+        86
+      ]
+    },
+    {
+      "path": "core/CandleStore.js",
+      "line_count": 363,
+      "actual_line_ranges": [
+        [
+          1,
+          103
+        ]
+      ],
+      "unique_lines_read": 103,
+      "not_line_read_ranges": [
+        [
+          104,
+          363
+        ]
+      ],
+      "full_line_read": false,
+      "selected_field_reads": [],
+      "sha256": "4dfcd6b8af14c02f2f7c95e5967f5d6bd327f751b86a1b1c42923ec65e7cdfe0",
+      "recorded_sha256": [
+        "4dfcd6b8af14c02f2f7c95e5967f5d6bd327f751b86a1b1c42923ec65e7cdfe0"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        83,
+        88
+      ]
+    },
+    {
+      "path": "core/DecisionLedgerLogger.js",
+      "line_count": 134,
+      "actual_line_ranges": [
+        [
+          1,
+          134
+        ]
+      ],
+      "unique_lines_read": 134,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "367aa42bc0d6f2be49129b61190e446fe6b7ef806c8f6175227d36d6d0476fb1",
+      "recorded_sha256": [
+        "367aa42bc0d6f2be49129b61190e446fe6b7ef806c8f6175227d36d6d0476fb1"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        102
+      ]
+    },
+    {
+      "path": "core/EnhancedPatternRecognition.js",
+      "line_count": 786,
+      "actual_line_ranges": [
+        [
+          378,
+          720
+        ]
+      ],
+      "unique_lines_read": 343,
+      "not_line_read_ranges": [
+        [
+          1,
+          377
+        ],
+        [
+          721,
+          786
+        ]
+      ],
+      "full_line_read": false,
+      "selected_field_reads": [],
+      "sha256": "3358f596a02c93fd2f468c5160e44493d2db38013e3f0f1d77c8e4bf5bfb9d39",
+      "recorded_sha256": [
+        "3358f596a02c93fd2f468c5160e44493d2db38013e3f0f1d77c8e4bf5bfb9d39"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        58,
+        103,
+        148
+      ]
+    },
+    {
+      "path": "core/ExitContractManager.js",
+      "line_count": 1111,
+      "actual_line_ranges": [
+        [
+          1,
+          1111
+        ]
+      ],
+      "unique_lines_read": 1111,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+      "recorded_sha256": [
+        "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        16,
+        17,
+        18,
+        121,
+        128,
+        152
+      ]
+    },
+    {
+      "path": "core/FeeModel.js",
+      "line_count": 174,
+      "actual_line_ranges": [
+        [
+          1,
+          174
+        ]
+      ],
+      "unique_lines_read": 174,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "recorded_sha256": [
+        "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        80
+      ]
+    },
+    {
+      "path": "core/MarketRegimeDetector.js",
+      "line_count": 797,
+      "actual_line_ranges": [
+        [
+          35,
+          151
+        ]
+      ],
+      "unique_lines_read": 117,
+      "not_line_read_ranges": [
+        [
+          1,
+          34
+        ],
+        [
+          152,
+          797
+        ]
+      ],
+      "full_line_read": false,
+      "selected_field_reads": [],
+      "sha256": "7e6bb22acd5f9afd75a11d72561d108a04eadfe0865aeca0adc197aafa9bc7ab",
+      "recorded_sha256": [
+        "7e6bb22acd5f9afd75a11d72561d108a04eadfe0865aeca0adc197aafa9bc7ab"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        155
+      ]
+    },
+    {
+      "path": "core/OgzTpoIntegration.js",
+      "line_count": 583,
+      "actual_line_ranges": [
+        [
+          1,
+          583
+        ]
+      ],
+      "unique_lines_read": 583,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "3c25f1f3463d0ddac84fa934401bab2b95a69511c01aace2547a6f2160001f35",
+      "recorded_sha256": [
+        "3c25f1f3463d0ddac84fa934401bab2b95a69511c01aace2547a6f2160001f35"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        43,
+        44
+      ]
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "line_count": 5839,
+      "actual_line_ranges": [
+        [
+          1,
+          287
+        ],
+        [
+          1129,
+          1230
+        ],
+        [
+          1427,
+          1573
+        ],
+        [
+          1769,
+          5839
+        ]
+      ],
+      "unique_lines_read": 4607,
+      "not_line_read_ranges": [
+        [
+          288,
+          1128
+        ],
+        [
+          1231,
+          1426
+        ],
+        [
+          1574,
+          1768
+        ]
+      ],
+      "full_line_read": false,
+      "selected_field_reads": [],
+      "sha256": "599cc7a3badbff5c700a2be649cd1ae52b28f9119da579582326b70ff38a7e4b",
+      "recorded_sha256": [
+        "599cc7a3badbff5c700a2be649cd1ae52b28f9119da579582326b70ff38a7e4b"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        89,
+        90,
+        95,
+        96,
+        132,
+        153
+      ]
+    },
+    {
+      "path": "core/PolicyBuilder.js",
+      "line_count": 574,
+      "actual_line_ranges": [
+        [
+          1,
+          574
+        ]
+      ],
+      "unique_lines_read": 574,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+      "recorded_sha256": [
+        "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        47,
+        48,
+        154
+      ]
+    },
+    {
+      "path": "core/PositionSizer.js",
+      "line_count": 188,
+      "actual_line_ranges": [
+        [
+          1,
+          188
+        ]
+      ],
+      "unique_lines_read": 188,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "e98e07537ffcf3d857871f6aff518eddd0d06c071d979620afa8a609a5dffcba",
+      "recorded_sha256": [
+        "e98e07537ffcf3d857871f6aff518eddd0d06c071d979620afa8a609a5dffcba"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        42
+      ]
+    },
+    {
+      "path": "core/ProfitExitPlanner.js",
+      "line_count": 338,
+      "actual_line_ranges": [
+        [
+          1,
+          338
+        ]
+      ],
+      "unique_lines_read": 338,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3",
+      "recorded_sha256": [
+        "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        75
+      ]
+    },
+    {
+      "path": "core/RegimeDetector.js",
+      "line_count": 311,
+      "actual_line_ranges": [
+        [
+          1,
+          311
+        ]
+      ],
+      "unique_lines_read": 311,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "f719e946821e818fbe40c2f20eaf7dda42e8bc15e6b68c664574d93f78835a48",
+      "recorded_sha256": [
+        "f719e946821e818fbe40c2f20eaf7dda42e8bc15e6b68c664574d93f78835a48"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        56
+      ]
+    },
+    {
+      "path": "core/StateManager.js",
+      "line_count": 5116,
+      "actual_line_ranges": [
+        [
+          454,
+          521
+        ],
+        [
+          698,
+          925
+        ],
+        [
+          1175,
+          1525
+        ],
+        [
+          3054,
+          3912
+        ],
+        [
+          4222,
+          4655
+        ],
+        [
+          4851,
+          4965
+        ]
+      ],
+      "unique_lines_read": 2055,
+      "not_line_read_ranges": [
+        [
+          1,
+          453
+        ],
+        [
+          522,
+          697
+        ],
+        [
+          926,
+          1174
+        ],
+        [
+          1526,
+          3053
+        ],
+        [
+          3913,
+          4221
+        ],
+        [
+          4656,
+          4850
+        ],
+        [
+          4966,
+          5116
+        ]
+      ],
+      "full_line_read": false,
+      "selected_field_reads": [],
+      "sha256": "94d1c878d1f1dc1e72f4474b344428faf405ac130aa88bb2022818b485a1fd28",
+      "recorded_sha256": [
+        "94d1c878d1f1dc1e72f4474b344428faf405ac130aa88bb2022818b485a1fd28"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        70,
+        71,
+        72,
+        73,
+        74,
+        97,
+        100,
+        109,
+        129,
+        130,
+        131,
+        145
+      ]
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "line_count": 3121,
+      "actual_line_ranges": [
+        [
+          1,
+          3121
+        ]
+      ],
+      "unique_lines_read": 3121,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+      "recorded_sha256": [
+        "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        57,
+        119,
+        122,
+        125,
+        126,
+        133,
+        135,
+        150
+      ]
+    },
+    {
+      "path": "core/SymbolTradingContext.js",
+      "line_count": 135,
+      "actual_line_ranges": [
+        [
+          35,
+          135
+        ]
+      ],
+      "unique_lines_read": 101,
+      "not_line_read_ranges": [
+        [
+          1,
+          34
+        ]
+      ],
+      "full_line_read": false,
+      "selected_field_reads": [],
+      "sha256": "b51a97564d335c1d1687f58de52abeadf80603ecc93def6f9d4792c7c73e117f",
+      "recorded_sha256": [
+        "b51a97564d335c1d1687f58de52abeadf80603ecc93def6f9d4792c7c73e117f"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        81
+      ]
+    },
+    {
+      "path": "core/TradeJournal.js",
+      "line_count": 1512,
+      "actual_line_ranges": [
+        [
+          847,
+          1013
+        ]
+      ],
+      "unique_lines_read": 167,
+      "not_line_read_ranges": [
+        [
+          1,
+          846
+        ],
+        [
+          1014,
+          1512
+        ]
+      ],
+      "full_line_read": false,
+      "selected_field_reads": [],
+      "sha256": "b44734bdbc0db3f415c8a6da94b2472e03fa87f413bd3eeacdb21a79e7c51e97",
+      "recorded_sha256": [
+        "b44734bdbc0db3f415c8a6da94b2472e03fa87f413bd3eeacdb21a79e7c51e97"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        108
+      ]
+    },
+    {
+      "path": "core/TradeJournalBridge.js",
+      "line_count": 1767,
+      "actual_line_ranges": [
+        [
+          732,
+          789
+        ],
+        [
+          1009,
+          1153
+        ]
+      ],
+      "unique_lines_read": 203,
+      "not_line_read_ranges": [
+        [
+          1,
+          731
+        ],
+        [
+          790,
+          1008
+        ],
+        [
+          1154,
+          1767
+        ]
+      ],
+      "full_line_read": false,
+      "selected_field_reads": [],
+      "sha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+      "recorded_sha256": [
+        "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        99,
+        107
+      ]
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "line_count": 2312,
+      "actual_line_ranges": [
+        [
+          1,
+          2312
+        ]
+      ],
+      "unique_lines_read": 2312,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "b22380af3e28e1085a9dd490bed9fd6f201b46adb778408e2b312f806e98d200",
+      "recorded_sha256": [
+        "b22380af3e28e1085a9dd490bed9fd6f201b46adb778408e2b312f806e98d200"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        49,
+        50,
+        51,
+        52,
+        53,
+        91,
+        93,
+        94,
+        147,
+        149
+      ]
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "line_count": 1229,
+      "actual_line_ranges": [
+        [
+          205,
+          475
+        ],
+        [
+          1047,
+          1096
+        ],
+        [
+          1122,
+          1158
+        ]
+      ],
+      "unique_lines_read": 358,
+      "not_line_read_ranges": [
+        [
+          1,
+          204
+        ],
+        [
+          476,
+          1046
+        ],
+        [
+          1097,
+          1121
+        ],
+        [
+          1159,
+          1229
+        ]
+      ],
+      "full_line_read": false,
+      "selected_field_reads": [],
+      "sha256": "5cb8fd7cf79f3f2b7b47872f21fb733ab5dc769f78dc540518794c26d1017fb5",
+      "recorded_sha256": [
+        "5cb8fd7cf79f3f2b7b47872f21fb733ab5dc769f78dc540518794c26d1017fb5"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        101,
+        105,
+        151
+      ]
+    },
+    {
+      "path": "core/exit/BreakEvenManager.js",
+      "line_count": 90,
+      "actual_line_ranges": [
+        [
+          1,
+          90
+        ]
+      ],
+      "unique_lines_read": 90,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "f2dbe9294f5b8d7d0c6d3e6eba35af76f4e825f344fbe5cd8da7dc87ebbb72b7",
+      "recorded_sha256": [
+        "f2dbe9294f5b8d7d0c6d3e6eba35af76f4e825f344fbe5cd8da7dc87ebbb72b7"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        78
+      ]
+    },
+    {
+      "path": "core/exit/MaxHoldChecker.js",
+      "line_count": 55,
+      "actual_line_ranges": [
+        [
+          1,
+          55
+        ]
+      ],
+      "unique_lines_read": 55,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b",
+      "recorded_sha256": [
+        "84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        76
+      ]
+    },
+    {
+      "path": "core/exit/StopLossChecker.js",
+      "line_count": 86,
+      "actual_line_ranges": [
+        [
+          1,
+          86
+        ]
+      ],
+      "unique_lines_read": 86,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d",
+      "recorded_sha256": [
+        "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        77
+      ]
+    },
+    {
+      "path": "core/exit/TakeProfitChecker.js",
+      "line_count": 38,
+      "actual_line_ranges": [
+        [
+          1,
+          38
+        ]
+      ],
+      "unique_lines_read": 38,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "cf599d44caf1f985409857a3a2d7671640a1607861e5f3a3cc617777683fbf6b",
+      "recorded_sha256": [
+        "cf599d44caf1f985409857a3a2d7671640a1607861e5f3a3cc617777683fbf6b"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        79
+      ]
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "line_count": 4658,
+      "actual_line_ranges": [
+        [
+          2090,
+          2365
+        ],
+        [
+          2498,
+          2580
+        ]
+      ],
+      "unique_lines_read": 359,
+      "not_line_read_ranges": [
+        [
+          1,
+          2089
+        ],
+        [
+          2366,
+          2497
+        ],
+        [
+          2581,
+          4658
+        ]
+      ],
+      "full_line_read": false,
+      "selected_field_reads": [],
+      "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "recorded_sha256": [
+        "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        106,
+        110,
+        113,
+        115
+      ]
+    },
+    {
+      "path": "modules/BreakAndRetest.js",
+      "line_count": 664,
+      "actual_line_ranges": [
+        [
+          1,
+          664
+        ]
+      ],
+      "unique_lines_read": 664,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "7fdc3f2144be8ae34de5cad9e640a0222486f52118a613221912eca23fdf7fb0",
+      "recorded_sha256": [
+        "7fdc3f2144be8ae34de5cad9e640a0222486f52118a613221912eca23fdf7fb0"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        35,
+        36,
+        116,
+        118
+      ]
+    },
+    {
+      "path": "modules/DonchianBreakout.js",
+      "line_count": 190,
+      "actual_line_ranges": [
+        [
+          1,
+          190
+        ]
+      ],
+      "unique_lines_read": 190,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+      "recorded_sha256": [
+        "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        12,
+        161,
+        163
+      ]
+    },
+    {
+      "path": "modules/EMASMACrossoverSignal.js",
+      "line_count": 651,
+      "actual_line_ranges": [
+        [
+          1,
+          651
+        ]
+      ],
+      "unique_lines_read": 651,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "1165fea5ed6b505b518c10be20752418d6bf4373eb1fdf39c73e1575ce7fddc0",
+      "recorded_sha256": [
+        "1165fea5ed6b505b518c10be20752418d6bf4373eb1fdf39c73e1575ce7fddc0"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        21,
+        22,
+        24,
+        25,
+        26
+      ]
+    },
+    {
+      "path": "modules/EMATrendRetest.js",
+      "line_count": 348,
+      "actual_line_ranges": [
+        [
+          1,
+          348
+        ]
+      ],
+      "unique_lines_read": 348,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3",
+      "recorded_sha256": [
+        "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        13,
+        162,
+        166
+      ]
+    },
+    {
+      "path": "modules/FairValueGapDetector.js",
+      "line_count": 233,
+      "actual_line_ranges": [
+        [
+          1,
+          233
+        ]
+      ],
+      "unique_lines_read": 233,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "c59c640bbedc6fa1d7ea1ac67c01dfa4e31f0edea957221cdca094a2fe8ee6bd",
+      "recorded_sha256": [
+        "c59c640bbedc6fa1d7ea1ac67c01dfa4e31f0edea957221cdca094a2fe8ee6bd"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        34
+      ]
+    },
+    {
+      "path": "modules/LiquiditySweepDetector.js",
+      "line_count": 553,
+      "actual_line_ranges": [
+        [
+          1,
+          553
+        ]
+      ],
+      "unique_lines_read": 553,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "91f353ccd60991a2e943d434f9fdc7ef4cd2070d9f4bad7998b9b32474df5f40",
+      "recorded_sha256": [
+        "91f353ccd60991a2e943d434f9fdc7ef4cd2070d9f4bad7998b9b32474df5f40"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        29,
+        32,
+        134,
+        136
+      ]
+    },
+    {
+      "path": "modules/MADynamicSR.js",
+      "line_count": 1171,
+      "actual_line_ranges": [
+        [
+          1,
+          1171
+        ]
+      ],
+      "unique_lines_read": 1171,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "3ffcd8c3eb4b06520f2567848b42bdd9d50cc4d8852bcf0230e8519d354cee1a",
+      "recorded_sha256": [
+        "3ffcd8c3eb4b06520f2567848b42bdd9d50cc4d8852bcf0230e8519d354cee1a"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        27,
+        28,
+        30
+      ]
+    },
+    {
+      "path": "modules/NoWickImbalance.js",
+      "line_count": 632,
+      "actual_line_ranges": [
+        [
+          1,
+          632
+        ]
+      ],
+      "unique_lines_read": 632,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "d838e1f44cae20a3e98a175bc08c5e95f6b2fa1787e01baa5927c2471bcd341e",
+      "recorded_sha256": [
+        "d838e1f44cae20a3e98a175bc08c5e95f6b2fa1787e01baa5927c2471bcd341e"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        40,
+        41
+      ]
+    },
+    {
+      "path": "modules/OpeningRangeBreakout.js",
+      "line_count": 581,
+      "actual_line_ranges": [
+        [
+          1,
+          581
+        ]
+      ],
+      "unique_lines_read": 581,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042",
+      "recorded_sha256": [
+        "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        31,
+        33,
+        123,
+        124,
+        127
+      ]
+    },
+    {
+      "path": "modules/PropSafeEMAPullback.js",
+      "line_count": 365,
+      "actual_line_ranges": [
+        [
+          1,
+          365
+        ]
+      ],
+      "unique_lines_read": 365,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1",
+      "recorded_sha256": [
+        "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        15,
+        160,
+        165
+      ]
+    },
+    {
+      "path": "modules/RSI2MeanReversion.js",
+      "line_count": 191,
+      "actual_line_ranges": [
+        [
+          1,
+          191
+        ]
+      ],
+      "unique_lines_read": 191,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+      "recorded_sha256": [
+        "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        11
+      ]
+    },
+    {
+      "path": "modules/SmartMoneySweep.js",
+      "line_count": 1052,
+      "actual_line_ranges": [
+        [
+          1,
+          1052
+        ]
+      ],
+      "unique_lines_read": 1052,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "777dfbd28beaebd5a88286e0173f227804554bbf232f6d81d35084819f2bca7e",
+      "recorded_sha256": [
+        "777dfbd28beaebd5a88286e0173f227804554bbf232f6d81d35084819f2bca7e"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        37,
+        38,
+        39,
+        98,
+        117,
+        120
+      ]
+    },
+    {
+      "path": "modules/TimeSeriesMomentum.js",
+      "line_count": 178,
+      "actual_line_ranges": [
+        [
+          1,
+          178
+        ]
+      ],
+      "unique_lines_read": 178,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+      "recorded_sha256": [
+        "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        14,
+        159,
+        164
+      ]
+    },
+    {
+      "path": "package.json",
+      "line_count": 85,
+      "actual_line_ranges": [
+        [
+          1,
+          85
+        ]
+      ],
+      "unique_lines_read": 85,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d",
+      "recorded_sha256": [
+        "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        1
+      ]
+    },
+    {
+      "path": "pine-transpiler/core/PineStrategyBridge.js",
+      "line_count": 174,
+      "actual_line_ranges": [
+        [
+          1,
+          174
+        ]
+      ],
+      "unique_lines_read": 174,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "f3cee47a117158d2840b1e7601aff85c0cbb32c59ecdd429bdcc5670d98e33a6",
+      "recorded_sha256": [
+        "f3cee47a117158d2840b1e7601aff85c0cbb32c59ecdd429bdcc5670d98e33a6"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        46
+      ]
+    },
+    {
+      "path": "pine-transpiler/corpus/10-macd-strategy.pine",
+      "line_count": 13,
+      "actual_line_ranges": [
+        [
+          1,
+          13
+        ]
+      ],
+      "unique_lines_read": 13,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "081bd6e43c5424c0652af615b5bed2d2e3011121d21fbf224e460e2686db04b7",
+      "recorded_sha256": [
+        "081bd6e43c5424c0652af615b5bed2d2e3011121d21fbf224e460e2686db04b7"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        139
+      ]
+    },
+    {
+      "path": "pine-transpiler/corpus/18-supertrend-strategy.pine",
+      "line_count": 56,
+      "actual_line_ranges": [
+        [
+          1,
+          56
+        ]
+      ],
+      "unique_lines_read": 56,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "b3b34859493456dbd754dd26c3aa7d023fae151443a2d9f6a6dc5f46963c904f",
+      "recorded_sha256": [
+        "b3b34859493456dbd754dd26c3aa7d023fae151443a2d9f6a6dc5f46963c904f"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        141
+      ]
+    },
+    {
+      "path": "pine-transpiler/corpus/20-rsi-strategy.pine",
+      "line_count": 99,
+      "actual_line_ranges": [
+        [
+          1,
+          99
+        ]
+      ],
+      "unique_lines_read": 99,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "60f6938005d5f7528562a88312b6235490de192d5543af4a2eb15075610b5c76",
+      "recorded_sha256": [
+        "60f6938005d5f7528562a88312b6235490de192d5543af4a2eb15075610b5c76"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        142
+      ]
+    },
+    {
+      "path": "pine-transpiler/corpus/22-bollinger-bands-strategy.pine",
+      "line_count": 20,
+      "actual_line_ranges": [
+        [
+          1,
+          20
+        ]
+      ],
+      "unique_lines_read": 20,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "cd54ba9036321a7a05c49cb8c1406b3c7b2323f62ef824e90f9a0455ea7b9cef",
+      "recorded_sha256": [
+        "cd54ba9036321a7a05c49cb8c1406b3c7b2323f62ef824e90f9a0455ea7b9cef"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        140
+      ]
+    },
+    {
+      "path": "pine-transpiler/corpus/25-parabolic-sar-strategy.pine",
+      "line_count": 55,
+      "actual_line_ranges": [
+        [
+          1,
+          55
+        ]
+      ],
+      "unique_lines_read": 55,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "f965bd25f0f667ba7b0f3140414c52c2207e3c0a6d7682bd7345ebe577431013",
+      "recorded_sha256": [
+        "f965bd25f0f667ba7b0f3140414c52c2207e3c0a6d7682bd7345ebe577431013"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        143
+      ]
+    },
+    {
+      "path": "pine-transpiler/modules/SmartMoneySweep-v4.js",
+      "line_count": 730,
+      "actual_line_ranges": [
+        [
+          1,
+          730
+        ]
+      ],
+      "unique_lines_read": 730,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "37d840c7f199293d190cde43f10e40462ce34d4cca69e72dd36bd3eead3087dd",
+      "recorded_sha256": [
+        "37d840c7f199293d190cde43f10e40462ce34d4cca69e72dd36bd3eead3087dd"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        111,
+        112,
+        114
+      ]
+    },
+    {
+      "path": "public/js/panels/confidence-heatbar.js",
+      "line_count": 383,
+      "actual_line_ranges": [
+        [
+          36,
+          150
+        ],
+        [
+          280,
+          358
+        ]
+      ],
+      "unique_lines_read": 194,
+      "not_line_read_ranges": [
+        [
+          1,
+          35
+        ],
+        [
+          151,
+          279
+        ],
+        [
+          359,
+          383
+        ]
+      ],
+      "full_line_read": false,
+      "selected_field_reads": [],
+      "sha256": "9cf6137f810bebab5413cfc61b11162ba1427ec6dcfa8d4e3333640c53fb9d4f",
+      "recorded_sha256": [
+        "9cf6137f810bebab5413cfc61b11162ba1427ec6dcfa8d4e3333640c53fb9d4f"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        137,
+        138
+      ]
+    },
+    {
+      "path": "public/js/panels/live-report.js",
+      "line_count": 1219,
+      "actual_line_ranges": [
+        [
+          960,
+          1017
+        ]
+      ],
+      "unique_lines_read": 58,
+      "not_line_read_ranges": [
+        [
+          1,
+          959
+        ],
+        [
+          1018,
+          1219
+        ]
+      ],
+      "full_line_read": false,
+      "selected_field_reads": [],
+      "sha256": "7d6e930c37d439ada3f25c5ca2c96ef917673178abbf1aafce7578ba42f9d242",
+      "recorded_sha256": [
+        "7d6e930c37d439ada3f25c5ca2c96ef917673178abbf1aafce7578ba42f9d242"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        146
+      ]
+    },
+    {
+      "path": "run-empire-v2.js",
+      "line_count": 4054,
+      "actual_line_ranges": [
+        [
+          943,
+          1063
+        ],
+        [
+          1834,
+          1972
+        ]
+      ],
+      "unique_lines_read": 260,
+      "not_line_read_ranges": [
+        [
+          1,
+          942
+        ],
+        [
+          1064,
+          1833
+        ],
+        [
+          1973,
+          4054
+        ]
+      ],
+      "full_line_read": false,
+      "selected_field_reads": [],
+      "sha256": "d8b46386f3963305367b032e5eeb24c60e2fb4c3fb8bdc7c04b96e2e3948c437",
+      "recorded_sha256": [
+        "d8b46386f3963305367b032e5eeb24c60e2fb4c3fb8bdc7c04b96e2e3948c437"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        82,
+        85,
+        87
+      ]
+    },
+    {
+      "path": "scripts/test-isolated.py",
+      "line_count": 114,
+      "actual_line_ranges": [
+        [
+          1,
+          114
+        ]
+      ],
+      "unique_lines_read": 114,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "recorded_sha256": [
+        "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        104
+      ]
+    },
+    {
+      "path": "src/indicators/ogzTwoPoleOscillator.js",
+      "line_count": 354,
+      "actual_line_ranges": [
+        [
+          1,
+          354
+        ]
+      ],
+      "unique_lines_read": 354,
+      "not_line_read_ranges": [],
+      "full_line_read": true,
+      "selected_field_reads": [],
+      "sha256": "a0e62233882e4a24c475e0ac6767871591fd1f18459edd8098b29da410734906",
+      "recorded_sha256": [
+        "a0e62233882e4a24c475e0ac6767871591fd1f18459edd8098b29da410734906"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        45
+      ]
+    },
+    {
+      "path": "tools/strategy-parity.js",
+      "line_count": 240,
+      "actual_line_ranges": [
+        [
+          108,
+          153
+        ]
+      ],
+      "unique_lines_read": 46,
+      "not_line_read_ranges": [
+        [
+          1,
+          107
+        ],
+        [
+          154,
+          240
+        ]
+      ],
+      "full_line_read": false,
+      "selected_field_reads": [],
+      "sha256": "59db5f1e200fcfb620bed76fe84b8e7a17695fa4b55ad3067822cab90bec158a",
+      "recorded_sha256": [
+        "59db5f1e200fcfb620bed76fe84b8e7a17695fa4b55ad3067822cab90bec158a"
+      ],
+      "drift_from_any_recorded_read": false,
+      "request_record_numbers": [
+        156
+      ]
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "createdAt": "2026-12-01T17:41:25.408918+00:00",
+  "purpose": "completed independent strategy research, comparison and synthetic evidence; no production or runtime change",
+  "branch": "codex/archive-legacy-env",
+  "baseHead": "dde3efb048bc8dffb4db49d3826f70e38ab618f0",
+  "artifacts": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/README.md",
+      "sha256": "c8fa8bfc18a434202d76dd1a8b12d88a289b55aafcde20928789d83e2e11312f",
+      "bytes": 26288
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/RESEARCH-COVERAGE.md",
+      "sha256": "b43c1639e53b9d71352be701e1e164bab8c57c80b8b0066d590665ae0c117160",
+      "bytes": 8329
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/ALIGNMENT-VERIFICATION.md",
+      "sha256": "25c4cd0265c4a00416ec88b7a3d84bb8aa5eb2bc0d9e61d3a813cec2fe312662",
+      "bytes": 2761
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/COMPARISON.md",
+      "sha256": "3fd22af41ab2238f5c533b70d05042f759c039e8ebfd27344af2781f356edfae",
+      "bytes": 17095
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/EXCHANGE-01-SIZING.md",
+      "sha256": "52f4c4d94c5c8a1af4e237dd95f270df049a020c87eba546170bb58b840808f7",
+      "bytes": 2365
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/EXCHANGE-02-PATTERN-REACHABILITY.md",
+      "sha256": "77c34a8a4f17e8c4bda8efafdf237bcaf64d0d9fee044f8e55d847c096f934ca",
+      "bytes": 2225
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/PAIR-PROMPT.md",
+      "sha256": "61e2a9540e5eae5cbc7ee2ba6ba8ea146061161ec988e4015d0d758ac4bc873c",
+      "bytes": 7582
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/PARENT-VERIFICATION.json",
+      "sha256": "41086d768d37f048eee7d5e5ae2436da716f58cc7fe2098d83fe9754e260c92f",
+      "bytes": 61109
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/ALIGNMENT-RECEIPT.md",
+      "sha256": "11639467823b2dc9a21e25dd9f290bd3b475060d3c05638020871272aa7b9b32",
+      "bytes": 10268
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/ARCHITECTURE.md",
+      "sha256": "815199dd850d850227d79e77377900703f010d9927e7f5989281f65e7e4c62b5",
+      "bytes": 12803
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/COVERAGE-MATRIX.md",
+      "sha256": "bbff31ecb27e21f62eafc41e3adaab396f9d94bbf58dce531c4b889a527e37e0",
+      "bytes": 26983
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/DIAGNOSTIC-RECEIPT.json",
+      "sha256": "e06796c454583826ef06b50392bb466795e62798b0d4524f4c55731cbec74bda",
+      "bytes": 2077
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/DIAGNOSTICS.md",
+      "sha256": "0909e42adecf7262ee9f9c27377164ac3d75e0071b4cd0ecc6c2ee12a0cc8f0c",
+      "bytes": 5357
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/FREEZE.json",
+      "sha256": "941dbdff40b728cdc125d4d28f2a315f63632218cbbf11f504ba4fe50f07e6d7",
+      "bytes": 5740
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/POST-FREEZE-PATTERN-REACHABILITY.md",
+      "sha256": "9a6d39724ada06a2a84ce6a4a29fee0e161f2311a106112fc3818d3e1dfef76c",
+      "bytes": 10541
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/POST-FREEZE-SIZING.md",
+      "sha256": "e881123cae927c12ed996bed86964cf3fa56d7889431362ee41e52d2c42cede0",
+      "bytes": 6306
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/READ-MANIFEST.md",
+      "sha256": "9f2b72f87ce09fa966c3d44d5284eb0ae0f6d327f6e9c26778799faec9013d89",
+      "bytes": 17033
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/REPORT.md",
+      "sha256": "56f5022617128346a9633705040e4d9fcf447171ddb8a0bd7e8eff3c156f1f2c",
+      "bytes": 39511
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/SOURCE-MANIFEST.json",
+      "sha256": "dbd73929fd1ee95bdf44d3cb1dc59dac0751c7ea81f610ad6b24aa757f9c9423",
+      "bytes": 63592
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/diagnostic-boundaries-01.log",
+      "sha256": "eda72a5e79b05b0f59fcac737f88f2a3fc0baa1f779806b79bc6ebc019f3fb3a",
+      "bytes": 1551
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/diagnostic-boundaries-02.log",
+      "sha256": "25ce1e61c12e8c9bf32c1bd545fc91ca71c1e87b3a946ad65ea8f35cdc3b34be",
+      "bytes": 1133
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/diagnostic-boundaries-03.log",
+      "sha256": "7efba91b7b89d90e8cd11d897e3973bcedc0a4fa817d90baf240d4bf99c317b8",
+      "bytes": 6413
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/diagnostic-boundaries-04.log",
+      "sha256": "f194c3417ece14f17406e3ce9dbe70409f9a26b9537225d2cf31ad599d020e94",
+      "bytes": 7207
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/diagnostic-boundaries-05.log",
+      "sha256": "e453aa814892b3aae756bc8094bfe54946966bc1198f4b91fa55312857ce742a",
+      "bytes": 8732
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/diagnostic-boundaries-06.log",
+      "sha256": "c06c48e298cd1cc10488307e068c9d684303739ce99ee4d024a48ef78b74c65c",
+      "bytes": 11303
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/diagnostic-boundaries-07.log",
+      "sha256": "5661fac0a4830ca54312f7ad46cb031ab73611458eb4f23adffae3fdb4a05b8b",
+      "bytes": 11925
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/fixtures/lifecycle-boundaries.cjs",
+      "sha256": "563361b987de7bc89f43cb860fdb6630480b4196456fae4d494e5be493cc954f",
+      "bytes": 11839
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/source-reads.jsonl",
+      "sha256": "ae4e65066001054ed7879452cec1e3da5477cff3181f570508ed582dfc5a6083",
+      "bytes": 47197
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/ALIGNMENT-RECEIPT.md",
+      "sha256": "3477fba51898cc5773671e6341b02f49fa03e2056e60caa9ebca18eadf42f1de",
+      "bytes": 9786
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/ARCHITECTURE-MAP.md",
+      "sha256": "00305b21554de31723fa8afaa1a6f66989d6452a57397d2156f11fab7f784e43",
+      "bytes": 17229
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/ARTIFACT-CHECK.json",
+      "sha256": "7adab24164cce4246f8048c1609b3f2ef0cd722436206cda93707c90eb3e8615",
+      "bytes": 327
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/DIAGNOSTIC-RECEIPT.md",
+      "sha256": "8b80603707ea9a34ed1aa08ca45a54ad29de90f047ff824be4497ef4c77214f9",
+      "bytes": 5845
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/FREEZE.json",
+      "sha256": "b30476341b2b5b7f14344a678958164e3d318a54e534ace09ee9400cca819e7d",
+      "bytes": 4531
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/FREEZE.sha256",
+      "sha256": "3ec7f6e15ef05542cdd63a24e12e60b2231841c3d42bf492afa3b595c5311717",
+      "bytes": 2090
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/PACKET-INDEX.md",
+      "sha256": "ae8b8bc7e3c0e203a3245b98d8a6c82c4732bc80b73dde434d09d4eb57a358c8",
+      "bytes": 3153
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/POST-FREEZE-PATTERN-REACHABILITY.md",
+      "sha256": "dbd2bfbaa20668ab24e53a27412d8ef5a9a8a9f8f718020d7facb29aaf823bd3",
+      "bytes": 9968
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/POST-FREEZE-SIZING.md",
+      "sha256": "893a2e3569c286a28e0b3f0cce753a73eb809cabd58d72d251fc0b5f2c73d1df",
+      "bytes": 9041
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/REPORT.md",
+      "sha256": "b8668fcce6786a431ebe85d504687bba530e3f5a7faa3c5bfbed2d7509bf2fb3",
+      "bytes": 32575
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/SOURCE-IDENTITY.json",
+      "sha256": "978c4f5fe0aae0b51ce8fadc319d72f097a51b44bb3b9331882637cbefc21832",
+      "bytes": 44848
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/SOURCE-READ-RECEIPT.md",
+      "sha256": "a73774836407ccece4785d4e3a342119bb437a2e894c7c446082226284a1e40c",
+      "bytes": 14130
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/START-SOURCE-IDENTITY.json",
+      "sha256": "a055d1d4ea2ff875cfacd3228cf34c9a3d690e91b0662989b039a93b8426f678",
+      "bytes": 3370
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/STRATEGY-MATRIX.md",
+      "sha256": "c365418eef011a59956b014936799af1992a1aa6836bf40e51191d29ec19e54a",
+      "bytes": 23929
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/configuration-selected.json",
+      "sha256": "edb129f6612655c1a687769768b910fcc10a9d0ca12b942e32426ec59393d9fc",
+      "bytes": 50931
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/diagnostic-runs.json",
+      "sha256": "3aa141d4fe511108aff2ac7b477749cdbf663467458fde352746ca2e9fcb2871",
+      "bytes": 2906
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/execution-boundaries-attempt-1-fixture.sha256",
+      "sha256": "eeec29635b0a5b274e8cd2729dff132bb7bf0db5dbaf293ce4a3ff4273c42275",
+      "bytes": 127
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/execution-boundaries-attempt-1.log",
+      "sha256": "2d46a7ae18b31a97b32b9dab6e9036a2ed3e2a33843fc931ae078c180d0fbef7",
+      "bytes": 2148
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/execution-boundaries-result.json",
+      "sha256": "312b4d70c87db1fd8e793d730df106cf85955188006f410da351aa6ef9490513",
+      "bytes": 11811
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/execution-boundaries-run.log",
+      "sha256": "82a9f2144cae6bf3f32ba3396fbccfa29dde62d5808ed0e8c57614b8a4e1cd11",
+      "bytes": 9706
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/fixtures/execution-boundaries.cjs",
+      "sha256": "7ce6c3aac6310e813dd4b56e8e93e2466a5ee1f066aaf25260c79e75793c6fca",
+      "bytes": 9917
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/fixtures/strategy-boundaries.cjs",
+      "sha256": "7387a1f0434d41668ab81bb17d561eef0271615f5c6f65b3c1b2ffe6bf084bc2",
+      "bytes": 5855
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/read_source.py",
+      "sha256": "fd5dac76ba59d02059261646d66dd6b57366cc0425456a38714cf7a1a75429b7",
+      "bytes": 958
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/source-read-manifest.jsonl",
+      "sha256": "1d8d59e52e4ea0df045470509ac850f01fe4aefa54e2f764b7d6f19a7b129e79",
+      "bytes": 51113
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/strategy-boundaries-result.json",
+      "sha256": "a5c13322cd0d0afffc1f677820b77741d000453533e887043b68fe662af077d1",
+      "bytes": 5660
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/strategy-boundaries-run.log",
+      "sha256": "9b9a20f97850623284c8872f15a5a847b46a8d32ed66c9bfccb95ce650283b07",
+      "bytes": 5194
+    }
+  ],
+  "manifestSelfRule": "This manifest is included in delivery but does not hash itself.",
+  "changelog": {
+    "path": "CHANGELOG.md",
+    "scope": "only the owned new entry prepended to committed HEAD content; unrelated working-tree suffix excluded",
+    "entrySha256": "15251a3922bb0697be5c42c00712286faec97e9ea0ee1ce5f95b704158dc4ecf",
+    "plannedStagedContentSha256": "700259e9ca208bd6706867da3d39b627b27774051eb202e377fdad86648a4a63",
+    "plannedStagedBlob": "60ce08df1138a40f28dda6aeaeba58c3876481c8"
+  },
+  "preservation": "All original independent freeze artifacts remain byte-identical; post-freeze ballots and parent documents are additional files. Inherited source/configuration and raw private data are excluded.",
+  "limitations": "Source and bounded isolated evidence only. No natural full strategy lifecycle, running bot, real broker/account/bank/journal, browser or profitability acceptance."
+}

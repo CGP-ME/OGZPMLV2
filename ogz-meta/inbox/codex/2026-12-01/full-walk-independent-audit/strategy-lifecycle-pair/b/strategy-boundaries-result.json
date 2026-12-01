@@ -1,0 +1,226 @@
+{
+  "configuration": {
+    "fingerprint": "7610facd45c44a93c155143aee3d425b355402f30859b58068f745e33216dfbe",
+    "role": "bot",
+    "settings": 24,
+    "internals": 15,
+    "settingsHash": "c92994f0cf4affa279f11af3ba983c07fb08b0c39e10885a4f259435d5b7659a",
+    "internalsHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf"
+  },
+  "boundaries": [
+    {
+      "name": "sms_history_capacity",
+      "inputs": {
+        "minutes": 1,
+        "historyBars": 250,
+        "requiredBars": 1950
+      },
+      "actual": {
+        "volumeProfileCalls": 0,
+        "signal": null
+      },
+      "limits": "Observed actual update method; synthetic price history is not a natural setup or profitability proof."
+    },
+    {
+      "name": "sms_history_capacity",
+      "inputs": {
+        "minutes": 5,
+        "historyBars": 250,
+        "requiredBars": 390
+      },
+      "actual": {
+        "volumeProfileCalls": 0,
+        "signal": null
+      },
+      "limits": "Observed actual update method; synthetic price history is not a natural setup or profitability proof."
+    },
+    {
+      "name": "sms_history_capacity",
+      "inputs": {
+        "minutes": 15,
+        "historyBars": 250,
+        "requiredBars": 130
+      },
+      "actual": {
+        "volumeProfileCalls": 1,
+        "signal": null
+      },
+      "limits": "Observed actual update method; synthetic price history is not a natural setup or profitability proof."
+    },
+    {
+      "name": "sms_session_clock",
+      "inputs": {
+        "iso": "2026-11-30T13:45:00Z",
+        "actualNewYorkClock": "08:45"
+      },
+      "actual": {
+        "inCash": true,
+        "inValid": true
+      },
+      "limits": "Actual session methods compared with system IANA timezone; no exchange holiday/calendar claim."
+    },
+    {
+      "name": "sms_session_clock",
+      "inputs": {
+        "iso": "2026-11-30T20:30:00Z",
+        "actualNewYorkClock": "15:30"
+      },
+      "actual": {
+        "inCash": false,
+        "inValid": false
+      },
+      "limits": "Actual session methods compared with system IANA timezone; no exchange holiday/calendar claim."
+    },
+    {
+      "name": "sms_session_clock",
+      "inputs": {
+        "iso": "2026-03-02T13:45:00Z",
+        "actualNewYorkClock": "08:45"
+      },
+      "actual": {
+        "inCash": true,
+        "inValid": true
+      },
+      "limits": "Actual session methods compared with system IANA timezone; no exchange holiday/calendar claim."
+    },
+    {
+      "name": "sms_session_clock",
+      "inputs": {
+        "iso": "2026-12-01T14:45:00Z",
+        "actualNewYorkClock": "09:45"
+      },
+      "actual": {
+        "inCash": true,
+        "inValid": true
+      },
+      "limits": "Actual session methods compared with system IANA timezone; no exchange holiday/calendar claim."
+    },
+    {
+      "name": "break_retest_duplicate_observation",
+      "inputs": {
+        "seededBreak": "bullish level 100; completed breakout is injected",
+        "uniqueRetestCandles": 1
+      },
+      "actual": {
+        "storedBattleCandles": 2,
+        "sameObjectTwice": true
+      },
+      "limits": "Real update, retest and history methods; pre-existing activeBreak injected. Does not prove natural breakout detection."
+    },
+    {
+      "name": "market_regime_vocabulary",
+      "inputs": {
+        "currentRegime": "trending_up",
+        "confidence": 0.9
+      },
+      "actual": {
+        "signal": null
+      },
+      "limits": "Actual registered evaluator called directly; MarketRegime is disabled in canonical paper profile."
+    },
+    {
+      "name": "market_regime_vocabulary",
+      "inputs": {
+        "currentRegime": "trending_down",
+        "confidence": 0.9
+      },
+      "actual": {
+        "signal": null
+      },
+      "limits": "Actual registered evaluator called directly; MarketRegime is disabled in canonical paper profile."
+    },
+    {
+      "name": "candle_pattern_neutral_mask",
+      "inputs": {
+        "patterns": [
+          "neutral confidence .9",
+          "bullish confidence .8"
+        ]
+      },
+      "actual": {
+        "signal": null
+      },
+      "limits": "Injected upstream patterns; producer reachability must be established separately from source."
+    }
+  ],
+  "profile": "paper",
+  "inventory": [
+    {
+      "name": "EMASMACrossover",
+      "enabled": true
+    },
+    {
+      "name": "MADynamicSR",
+      "enabled": true
+    },
+    {
+      "name": "LiquiditySweep",
+      "enabled": true
+    },
+    {
+      "name": "BreakRetest",
+      "enabled": true
+    },
+    {
+      "name": "RSI",
+      "enabled": true
+    },
+    {
+      "name": "CandlePattern",
+      "enabled": true
+    },
+    {
+      "name": "MarketRegime",
+      "enabled": false
+    },
+    {
+      "name": "OGZTPO",
+      "enabled": true
+    },
+    {
+      "name": "OpeningRangeBreakout",
+      "enabled": true
+    },
+    {
+      "name": "SmartMoneySweep",
+      "enabled": true
+    },
+    {
+      "name": "NoWickImbalance",
+      "enabled": true
+    },
+    {
+      "name": "DonchianBreakout",
+      "enabled": true
+    },
+    {
+      "name": "PropSafeEMAPullback",
+      "enabled": true
+    },
+    {
+      "name": "EMATrendRetest",
+      "enabled": true
+    },
+    {
+      "name": "RSI2MeanReversion",
+      "enabled": true
+    },
+    {
+      "name": "TimeSeriesMomentum",
+      "enabled": true
+    }
+  ],
+  "positionSizing": {
+    "basePositionSize": 0.01,
+    "maxPositionSize": 0.05,
+    "maxTotalExposure": 0.25,
+    "maxPositions": 3,
+    "confluenceMultipliers": {
+      "1": 1,
+      "2": 1.5,
+      "3": 2,
+      "4": 2.5
+    }
+  },
+  "completion": "All listed assertions passed; no live runtime or natural-signal claim."
+}

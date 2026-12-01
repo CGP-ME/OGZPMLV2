@@ -1,0 +1,2200 @@
+{
+  "schemaVersion": 1,
+  "investigator": "strategy_lifecycle_a",
+  "root": "/opt/ogzprime/OGZPMLV2",
+  "independentBeforePeerHistoryComparison": true,
+  "gitState": {
+    "capturedAt": "2026-12-01T17:27:40.763603+00:00",
+    "branch": "codex/archive-legacy-env",
+    "head": "dde3efb048bc8dffb4db49d3826f70e38ab618f0",
+    "initialHead": "eb4fbb57c5fa172abe3fba7f5f6afbce98f3fceb",
+    "stagedNameStatus": "",
+    "trackedStatus": " M CHANGELOG.md\n M config/internals.json\n M config/settings.json\n M core/ExitContractManager.js\n M core/OrderExecutor.js\n M core/StateManager.js\n M core/StrategyOrchestrator.js\n M core/TradingLoop.js\n M core/dto/DecisionLedgerSchema.js\n M foundation/ConfigLoader.js\n M modules/DonchianBreakout.js\n M modules/EMATrendRetest.js\n M modules/PropSafeEMAPullback.js\n M modules/RSI2MeanReversion.js\n M modules/TimeSeriesMomentum.js\n M ogzprime-ssl-server.js\n M test/mercury-astra-challenger.test.js\n M test/session-router-fail-safe.test.js\n M test/trade-replay-capture-contract.test.js\n M trai_brain/mercury-bridge/react-loop.js",
+    "inheritedModifiedPaths": [
+      "CHANGELOG.md",
+      "config/internals.json",
+      "config/settings.json",
+      "core/ExitContractManager.js",
+      "core/OrderExecutor.js",
+      "core/StateManager.js",
+      "core/StrategyOrchestrator.js",
+      "core/TradingLoop.js",
+      "core/dto/DecisionLedgerSchema.js",
+      "foundation/ConfigLoader.js",
+      "modules/DonchianBreakout.js",
+      "modules/EMATrendRetest.js",
+      "modules/PropSafeEMAPullback.js",
+      "modules/RSI2MeanReversion.js",
+      "modules/TimeSeriesMomentum.js",
+      "ogzprime-ssl-server.js",
+      "test/mercury-astra-challenger.test.js",
+      "test/session-router-fail-safe.test.js",
+      "test/trade-replay-capture-contract.test.js",
+      "trai_brain/mercury-bridge/react-loop.js"
+    ],
+    "inheritedPathCurrentHashes": [
+      {
+        "path": "CHANGELOG.md",
+        "sha256": "3183c389befa70b8ab78a2f0612968455292dce3e8f0236134ff4972bf390f72",
+        "contentReadClaim": false
+      },
+      {
+        "path": "config/internals.json",
+        "sha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+        "contentReadClaim": true
+      },
+      {
+        "path": "config/settings.json",
+        "sha256": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae",
+        "contentReadClaim": true
+      },
+      {
+        "path": "core/ExitContractManager.js",
+        "sha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+        "contentReadClaim": true
+      },
+      {
+        "path": "core/OrderExecutor.js",
+        "sha256": "599cc7a3badbff5c700a2be649cd1ae52b28f9119da579582326b70ff38a7e4b",
+        "contentReadClaim": true
+      },
+      {
+        "path": "core/StateManager.js",
+        "sha256": "94d1c878d1f1dc1e72f4474b344428faf405ac130aa88bb2022818b485a1fd28",
+        "contentReadClaim": true
+      },
+      {
+        "path": "core/StrategyOrchestrator.js",
+        "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+        "contentReadClaim": true
+      },
+      {
+        "path": "core/TradingLoop.js",
+        "sha256": "b22380af3e28e1085a9dd490bed9fd6f201b46adb778408e2b312f806e98d200",
+        "contentReadClaim": true
+      },
+      {
+        "path": "core/dto/DecisionLedgerSchema.js",
+        "sha256": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+        "contentReadClaim": false
+      },
+      {
+        "path": "foundation/ConfigLoader.js",
+        "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+        "contentReadClaim": true
+      },
+      {
+        "path": "modules/DonchianBreakout.js",
+        "sha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+        "contentReadClaim": true
+      },
+      {
+        "path": "modules/EMATrendRetest.js",
+        "sha256": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3",
+        "contentReadClaim": true
+      },
+      {
+        "path": "modules/PropSafeEMAPullback.js",
+        "sha256": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1",
+        "contentReadClaim": true
+      },
+      {
+        "path": "modules/RSI2MeanReversion.js",
+        "sha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+        "contentReadClaim": true
+      },
+      {
+        "path": "modules/TimeSeriesMomentum.js",
+        "sha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+        "contentReadClaim": true
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+        "contentReadClaim": true
+      },
+      {
+        "path": "test/mercury-astra-challenger.test.js",
+        "sha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+        "contentReadClaim": false
+      },
+      {
+        "path": "test/session-router-fail-safe.test.js",
+        "sha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+        "contentReadClaim": false
+      },
+      {
+        "path": "test/trade-replay-capture-contract.test.js",
+        "sha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+        "contentReadClaim": false
+      },
+      {
+        "path": "trai_brain/mercury-bridge/react-loop.js",
+        "sha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+        "contentReadClaim": false
+      }
+    ],
+    "headMovementQualification": "Parent reported documentation-only preservation/assignment commits. Investigator did not read their coordination narratives or inspect remote state. Inspected-source hashes are independently rechecked below; unread inherited paths have hash identity only."
+  },
+  "alignmentAndAssignmentReads": [
+    {
+      "path": "AGENTS.md",
+      "lineCount": 233,
+      "actualReadRanges": [
+        [
+          1,
+          233
+        ]
+      ],
+      "sha256AtRead": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e",
+      "sha256AtFreezeCheck": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e",
+      "drift": false,
+      "lineCountAtFreezeCheck": 233
+    },
+    {
+      "path": "ogz-meta/AGENTS.md",
+      "lineCount": 529,
+      "actualReadRanges": [
+        [
+          1,
+          529
+        ]
+      ],
+      "sha256AtRead": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+      "sha256AtFreezeCheck": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+      "drift": false,
+      "lineCountAtFreezeCheck": 529
+    },
+    {
+      "path": "ogz-meta/Alignment/README.md",
+      "lineCount": 175,
+      "actualReadRanges": [
+        [
+          1,
+          175
+        ]
+      ],
+      "sha256AtRead": "191391b82c7c5711cef7a2e443c64fc4e54b13258b4a7c736af2f82126cb7d15",
+      "sha256AtFreezeCheck": "191391b82c7c5711cef7a2e443c64fc4e54b13258b4a7c736af2f82126cb7d15",
+      "drift": false,
+      "lineCountAtFreezeCheck": 175
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-DOCTRINE-FABLE-LANE.md",
+      "lineCount": 81,
+      "actualReadRanges": [
+        [
+          1,
+          81
+        ]
+      ],
+      "sha256AtRead": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209",
+      "sha256AtFreezeCheck": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209",
+      "drift": false,
+      "lineCountAtFreezeCheck": 81
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-RULINGS.md",
+      "lineCount": 49,
+      "actualReadRanges": [
+        [
+          1,
+          49
+        ]
+      ],
+      "sha256AtRead": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2",
+      "sha256AtFreezeCheck": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2",
+      "drift": false,
+      "lineCountAtFreezeCheck": 49
+    },
+    {
+      "path": "trai_brain/mercury-bridge/README.md",
+      "lineCount": 287,
+      "actualReadRanges": [
+        [
+          1,
+          287
+        ]
+      ],
+      "sha256AtRead": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a",
+      "sha256AtFreezeCheck": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a",
+      "drift": false,
+      "lineCountAtFreezeCheck": 287
+    },
+    {
+      "path": "mercury.ignore",
+      "lineCount": 53,
+      "actualReadRanges": [
+        [
+          1,
+          53
+        ]
+      ],
+      "sha256AtRead": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840",
+      "sha256AtFreezeCheck": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840",
+      "drift": false,
+      "lineCountAtFreezeCheck": 53
+    },
+    {
+      "path": "ogz-meta/ROUTING.md",
+      "lineCount": 24,
+      "actualReadRanges": [
+        [
+          1,
+          24
+        ]
+      ],
+      "sha256AtRead": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647",
+      "sha256AtFreezeCheck": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647",
+      "drift": false,
+      "lineCountAtFreezeCheck": 24
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/ALIGNMENT-DISPATCH.md",
+      "lineCount": 57,
+      "actualReadRanges": [
+        [
+          1,
+          57
+        ]
+      ],
+      "sha256AtRead": "f9e19b4fa2fea84547ae963f8303faa5de7466981557cc1c0f6725a3500a4c02",
+      "sha256AtFreezeCheck": "f9e19b4fa2fea84547ae963f8303faa5de7466981557cc1c0f6725a3500a4c02",
+      "drift": false,
+      "lineCountAtFreezeCheck": 57
+    },
+    {
+      "path": "ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md",
+      "lineCount": 266,
+      "actualReadRanges": [
+        [
+          1,
+          168
+        ],
+        [
+          234,
+          252
+        ]
+      ],
+      "sha256AtRead": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+      "sha256AtFreezeCheck": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+      "drift": false,
+      "lineCountAtFreezeCheck": 266
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/PAIR-PROMPT.md",
+      "lineCount": 43,
+      "actualReadRanges": [
+        [
+          1,
+          43
+        ]
+      ],
+      "sha256AtRead": "61e2a9540e5eae5cbc7ee2ba6ba8ea146061161ec988e4015d0d758ac4bc873c",
+      "sha256AtFreezeCheck": "61e2a9540e5eae5cbc7ee2ba6ba8ea146061161ec988e4015d0d758ac4bc873c",
+      "drift": false,
+      "lineCountAtFreezeCheck": 43
+    }
+  ],
+  "sourceReadCalls": 229,
+  "sourceFileCount": 64,
+  "fullSourceFileCount": 42,
+  "partialSourceFileCount": 22,
+  "uniqueSourceLinesRead": 34779,
+  "sourceDriftPaths": [],
+  "alignmentDriftPaths": [],
+  "sources": [
+    {
+      "path": "config/internals.json",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/config/internals.json",
+      "lineCount": 2939,
+      "sha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "uniqueReadRanges": [
+        [
+          1,
+          120
+        ],
+        [
+          1214,
+          1263
+        ],
+        [
+          2808,
+          2825
+        ]
+      ],
+      "uniqueLinesRead": 188,
+      "unreadRanges": [
+        [
+          121,
+          1213
+        ],
+        [
+          1264,
+          2807
+        ],
+        [
+          2826,
+          2939
+        ]
+      ],
+      "readCoverage": "partial",
+      "readCalls": 3,
+      "firstReadAt": "2026-12-01T16:40:19.737609+00:00",
+      "lastReadAt": "2026-12-01T16:54:13.793177+00:00",
+      "recordedReadHashes": [
+        "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "config/settings.json",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/config/settings.json",
+      "lineCount": 3948,
+      "sha256": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae",
+      "uniqueReadRanges": [
+        [
+          1,
+          3948
+        ]
+      ],
+      "uniqueLinesRead": 3948,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 13,
+      "firstReadAt": "2026-12-01T16:40:19.602692+00:00",
+      "lastReadAt": "2026-12-01T17:07:32.059896+00:00",
+      "recordedReadHashes": [
+        "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "core/BotStateFrame.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/BotStateFrame.js",
+      "lineCount": 181,
+      "sha256": "873a02e9ee1ed1d0e484b05db41190dfabdaaaa35d614bc940770fd019aefb4e",
+      "uniqueReadRanges": [
+        [
+          1,
+          181
+        ]
+      ],
+      "uniqueLinesRead": 181,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 2,
+      "firstReadAt": "2026-12-01T17:05:40.904595+00:00",
+      "lastReadAt": "2026-12-01T17:05:51.626364+00:00",
+      "recordedReadHashes": [
+        "873a02e9ee1ed1d0e484b05db41190dfabdaaaa35d614bc940770fd019aefb4e"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "core/CandlePatternDetector.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/CandlePatternDetector.js",
+      "lineCount": 599,
+      "sha256": "ccabedf2e3f2f744137a9bc0c2da14b2a3b6fedf10a92cff3a6151326f7914a8",
+      "uniqueReadRanges": [
+        [
+          1,
+          599
+        ]
+      ],
+      "uniqueLinesRead": 599,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 2,
+      "firstReadAt": "2026-12-01T16:46:11.873332+00:00",
+      "lastReadAt": "2026-12-01T16:46:17.692607+00:00",
+      "recordedReadHashes": [
+        "ccabedf2e3f2f744137a9bc0c2da14b2a3b6fedf10a92cff3a6151326f7914a8"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "core/CandleStore.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/CandleStore.js",
+      "lineCount": 363,
+      "sha256": "4dfcd6b8af14c02f2f7c95e5967f5d6bd327f751b86a1b1c42923ec65e7cdfe0",
+      "uniqueReadRanges": [
+        [
+          1,
+          85
+        ]
+      ],
+      "uniqueLinesRead": 85,
+      "unreadRanges": [
+        [
+          86,
+          363
+        ]
+      ],
+      "readCoverage": "partial",
+      "readCalls": 1,
+      "firstReadAt": "2026-12-01T16:53:49.941347+00:00",
+      "lastReadAt": "2026-12-01T16:53:49.941347+00:00",
+      "recordedReadHashes": [
+        "4dfcd6b8af14c02f2f7c95e5967f5d6bd327f751b86a1b1c42923ec65e7cdfe0"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "core/DashboardBroadcaster.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/DashboardBroadcaster.js",
+      "lineCount": 197,
+      "sha256": "bb3c6543e1de4a156617e65bf86b6dcce8d23b1f3fefe5f2d642592076542b0b",
+      "uniqueReadRanges": [
+        [
+          1,
+          197
+        ]
+      ],
+      "uniqueLinesRead": 197,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 1,
+      "firstReadAt": "2026-12-01T17:03:40.277927+00:00",
+      "lastReadAt": "2026-12-01T17:03:40.277927+00:00",
+      "recordedReadHashes": [
+        "bb3c6543e1de4a156617e65bf86b6dcce8d23b1f3fefe5f2d642592076542b0b"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "core/EnhancedPatternRecognition.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/EnhancedPatternRecognition.js",
+      "lineCount": 786,
+      "sha256": "3358f596a02c93fd2f468c5160e44493d2db38013e3f0f1d77c8e4bf5bfb9d39",
+      "uniqueReadRanges": [
+        [
+          1,
+          786
+        ]
+      ],
+      "uniqueLinesRead": 786,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 8,
+      "firstReadAt": "2026-12-01T16:46:24.069484+00:00",
+      "lastReadAt": "2026-12-01T17:09:05.466254+00:00",
+      "recordedReadHashes": [
+        "3358f596a02c93fd2f468c5160e44493d2db38013e3f0f1d77c8e4bf5bfb9d39"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "core/ExitContractManager.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/ExitContractManager.js",
+      "lineCount": 1111,
+      "sha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+      "uniqueReadRanges": [
+        [
+          1,
+          1111
+        ]
+      ],
+      "uniqueLinesRead": 1111,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 7,
+      "firstReadAt": "2026-12-01T16:46:26.706583+00:00",
+      "lastReadAt": "2026-12-01T17:04:11.856634+00:00",
+      "recordedReadHashes": [
+        "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "core/FeatureExtractor.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/FeatureExtractor.js",
+      "lineCount": 319,
+      "sha256": "b5be346ab3c8d62be1c42b2ca81b7161ff1c26f7b9bbd918e1cdab352ae7daf4",
+      "uniqueReadRanges": [
+        [
+          1,
+          319
+        ]
+      ],
+      "uniqueLinesRead": 319,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 3,
+      "firstReadAt": "2026-12-01T16:55:07.445777+00:00",
+      "lastReadAt": "2026-12-01T17:06:50.825810+00:00",
+      "recordedReadHashes": [
+        "b5be346ab3c8d62be1c42b2ca81b7161ff1c26f7b9bbd918e1cdab352ae7daf4"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "core/FibonacciDetector.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/FibonacciDetector.js",
+      "lineCount": 372,
+      "sha256": "c8973ba0b14ae27a1e7dca771b6189d72bf01cca5b28d5a1a4d42d98e4330330",
+      "uniqueReadRanges": [
+        [
+          1,
+          117
+        ],
+        [
+          250,
+          372
+        ]
+      ],
+      "uniqueLinesRead": 240,
+      "unreadRanges": [
+        [
+          118,
+          249
+        ]
+      ],
+      "readCoverage": "partial",
+      "readCalls": 2,
+      "firstReadAt": "2026-12-01T16:55:07.387798+00:00",
+      "lastReadAt": "2026-12-01T16:55:07.464611+00:00",
+      "recordedReadHashes": [
+        "c8973ba0b14ae27a1e7dca771b6189d72bf01cca5b28d5a1a4d42d98e4330330"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "core/ModuleAutoLoader.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/ModuleAutoLoader.js",
+      "lineCount": 452,
+      "sha256": "182e0df810fd622767b0aa0ddda326210865b0ea8cc06185b25e08c35c716b78",
+      "uniqueReadRanges": [
+        [
+          1,
+          452
+        ]
+      ],
+      "uniqueLinesRead": 452,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 3,
+      "firstReadAt": "2026-12-01T16:54:01.833489+00:00",
+      "lastReadAt": "2026-12-01T17:04:32.287628+00:00",
+      "recordedReadHashes": [
+        "182e0df810fd622767b0aa0ddda326210865b0ea8cc06185b25e08c35c716b78"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "core/OgzTpoIntegration.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/OgzTpoIntegration.js",
+      "lineCount": 583,
+      "sha256": "3c25f1f3463d0ddac84fa934401bab2b95a69511c01aace2547a6f2160001f35",
+      "uniqueReadRanges": [
+        [
+          1,
+          583
+        ]
+      ],
+      "uniqueLinesRead": 583,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 2,
+      "firstReadAt": "2026-12-01T16:45:24.979800+00:00",
+      "lastReadAt": "2026-12-01T16:45:30.850298+00:00",
+      "recordedReadHashes": [
+        "3c25f1f3463d0ddac84fa934401bab2b95a69511c01aace2547a6f2160001f35"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/OrderExecutor.js",
+      "lineCount": 5839,
+      "sha256": "599cc7a3badbff5c700a2be649cd1ae52b28f9119da579582326b70ff38a7e4b",
+      "uniqueReadRanges": [
+        [
+          1,
+          480
+        ],
+        [
+          1769,
+          2200
+        ],
+        [
+          2578,
+          2695
+        ],
+        [
+          2835,
+          2905
+        ],
+        [
+          3023,
+          5839
+        ]
+      ],
+      "uniqueLinesRead": 3918,
+      "unreadRanges": [
+        [
+          481,
+          1768
+        ],
+        [
+          2201,
+          2577
+        ],
+        [
+          2696,
+          2834
+        ],
+        [
+          2906,
+          3022
+        ]
+      ],
+      "readCoverage": "partial",
+      "readCalls": 26,
+      "firstReadAt": "2026-12-01T16:47:16.000110+00:00",
+      "lastReadAt": "2026-12-01T17:09:06.048435+00:00",
+      "recordedReadHashes": [
+        "599cc7a3badbff5c700a2be649cd1ae52b28f9119da579582326b70ff38a7e4b"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "core/OrderRouter.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/OrderRouter.js",
+      "lineCount": 663,
+      "sha256": "2413addbfeb41edce08d11096c5a98d1b08d4a389519c7195bd3b2259cb6bf2b",
+      "uniqueReadRanges": [
+        [
+          145,
+          260
+        ]
+      ],
+      "uniqueLinesRead": 116,
+      "unreadRanges": [
+        [
+          1,
+          144
+        ],
+        [
+          261,
+          663
+        ]
+      ],
+      "readCoverage": "partial",
+      "readCalls": 1,
+      "firstReadAt": "2026-12-01T17:03:24.297443+00:00",
+      "lastReadAt": "2026-12-01T17:03:24.297443+00:00",
+      "recordedReadHashes": [
+        "2413addbfeb41edce08d11096c5a98d1b08d4a389519c7195bd3b2259cb6bf2b"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "core/PIDController.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/PIDController.js",
+      "lineCount": 378,
+      "sha256": "0547d70f57b72b1a6f44ea5562a4d21036c4b31bdd4bb24711e7959ac93213d4",
+      "uniqueReadRanges": [
+        [
+          1,
+          378
+        ]
+      ],
+      "uniqueLinesRead": 378,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 2,
+      "firstReadAt": "2026-12-01T16:54:13.734224+00:00",
+      "lastReadAt": "2026-12-01T16:54:18.510758+00:00",
+      "recordedReadHashes": [
+        "0547d70f57b72b1a6f44ea5562a4d21036c4b31bdd4bb24711e7959ac93213d4"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "core/PatternScope.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/PatternScope.js",
+      "lineCount": 93,
+      "sha256": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+      "uniqueReadRanges": [
+        [
+          1,
+          93
+        ]
+      ],
+      "uniqueLinesRead": 93,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 1,
+      "firstReadAt": "2026-12-01T16:54:58.141016+00:00",
+      "lastReadAt": "2026-12-01T16:54:58.141016+00:00",
+      "recordedReadHashes": [
+        "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "core/PerformanceAnalyzer.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/PerformanceAnalyzer.js",
+      "lineCount": 1175,
+      "sha256": "c7c39eca75304124e1f9f197d0cd885759115dc7b3ade45c1ba0c5a5b8214ab2",
+      "uniqueReadRanges": [
+        [
+          160,
+          300
+        ]
+      ],
+      "uniqueLinesRead": 141,
+      "unreadRanges": [
+        [
+          1,
+          159
+        ],
+        [
+          301,
+          1175
+        ]
+      ],
+      "readCoverage": "partial",
+      "readCalls": 1,
+      "firstReadAt": "2026-12-01T17:23:47.762582+00:00",
+      "lastReadAt": "2026-12-01T17:23:47.762582+00:00",
+      "recordedReadHashes": [
+        "c7c39eca75304124e1f9f197d0cd885759115dc7b3ade45c1ba0c5a5b8214ab2"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "core/PolicyBuilder.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/PolicyBuilder.js",
+      "lineCount": 574,
+      "sha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+      "uniqueReadRanges": [
+        [
+          1,
+          574
+        ]
+      ],
+      "uniqueLinesRead": 574,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 2,
+      "firstReadAt": "2026-12-01T16:46:56.171465+00:00",
+      "lastReadAt": "2026-12-01T16:46:59.268796+00:00",
+      "recordedReadHashes": [
+        "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "core/PositionTracker.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/PositionTracker.js",
+      "lineCount": 566,
+      "sha256": "3ec7bcbee8f23e700a6a84985b6524e8ef708ecd10bf7b2a1160ac76fbf0f4ea",
+      "uniqueReadRanges": [
+        [
+          123,
+          238
+        ]
+      ],
+      "uniqueLinesRead": 116,
+      "unreadRanges": [
+        [
+          1,
+          122
+        ],
+        [
+          239,
+          566
+        ]
+      ],
+      "readCoverage": "partial",
+      "readCalls": 1,
+      "firstReadAt": "2026-12-01T17:04:12.046444+00:00",
+      "lastReadAt": "2026-12-01T17:04:12.046444+00:00",
+      "recordedReadHashes": [
+        "3ec7bcbee8f23e700a6a84985b6524e8ef708ecd10bf7b2a1160ac76fbf0f4ea"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "core/ProfitExitPlanner.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/ProfitExitPlanner.js",
+      "lineCount": 338,
+      "sha256": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3",
+      "uniqueReadRanges": [
+        [
+          1,
+          338
+        ]
+      ],
+      "uniqueLinesRead": 338,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 2,
+      "firstReadAt": "2026-12-01T16:47:04.495646+00:00",
+      "lastReadAt": "2026-12-01T17:09:05.651480+00:00",
+      "recordedReadHashes": [
+        "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "core/RegimeDetector.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/RegimeDetector.js",
+      "lineCount": 311,
+      "sha256": "f719e946821e818fbe40c2f20eaf7dda42e8bc15e6b68c664574d93f78835a48",
+      "uniqueReadRanges": [
+        [
+          1,
+          311
+        ]
+      ],
+      "uniqueLinesRead": 311,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 4,
+      "firstReadAt": "2026-12-01T16:46:08.007027+00:00",
+      "lastReadAt": "2026-12-01T16:57:43.867316+00:00",
+      "recordedReadHashes": [
+        "f719e946821e818fbe40c2f20eaf7dda42e8bc15e6b68c664574d93f78835a48"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "core/RiskManager.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/RiskManager.js",
+      "lineCount": 145,
+      "sha256": "4b7ba8b85de938eb410e2053764eb92f4799ffea8fd08e571afbaf48c19b23f0",
+      "uniqueReadRanges": [
+        [
+          1,
+          145
+        ]
+      ],
+      "uniqueLinesRead": 145,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 1,
+      "firstReadAt": "2026-12-01T16:54:18.538033+00:00",
+      "lastReadAt": "2026-12-01T16:54:18.538033+00:00",
+      "recordedReadHashes": [
+        "4b7ba8b85de938eb410e2053764eb92f4799ffea8fd08e571afbaf48c19b23f0"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "core/SessionRouter.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/SessionRouter.js",
+      "lineCount": 2032,
+      "sha256": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563",
+      "uniqueReadRanges": [
+        [
+          175,
+          260
+        ],
+        [
+          450,
+          553
+        ],
+        [
+          1952,
+          2007
+        ]
+      ],
+      "uniqueLinesRead": 246,
+      "unreadRanges": [
+        [
+          1,
+          174
+        ],
+        [
+          261,
+          449
+        ],
+        [
+          554,
+          1951
+        ],
+        [
+          2008,
+          2032
+        ]
+      ],
+      "readCoverage": "partial",
+      "readCalls": 3,
+      "firstReadAt": "2026-12-01T17:06:37.959225+00:00",
+      "lastReadAt": "2026-12-01T17:07:31.691027+00:00",
+      "recordedReadHashes": [
+        "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "core/StateManager.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/StateManager.js",
+      "lineCount": 5116,
+      "sha256": "94d1c878d1f1dc1e72f4474b344428faf405ac130aa88bb2022818b485a1fd28",
+      "uniqueReadRanges": [
+        [
+          1219,
+          1545
+        ],
+        [
+          3045,
+          3930
+        ],
+        [
+          4851,
+          4943
+        ],
+        [
+          4960,
+          5068
+        ]
+      ],
+      "uniqueLinesRead": 1415,
+      "unreadRanges": [
+        [
+          1,
+          1218
+        ],
+        [
+          1546,
+          3044
+        ],
+        [
+          3931,
+          4850
+        ],
+        [
+          4944,
+          4959
+        ],
+        [
+          5069,
+          5116
+        ]
+      ],
+      "readCoverage": "partial",
+      "readCalls": 8,
+      "firstReadAt": "2026-12-01T16:53:14.093774+00:00",
+      "lastReadAt": "2026-12-01T17:25:42.822677+00:00",
+      "recordedReadHashes": [
+        "94d1c878d1f1dc1e72f4474b344428faf405ac130aa88bb2022818b485a1fd28"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/StrategyOrchestrator.js",
+      "lineCount": 3121,
+      "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+      "uniqueReadRanges": [
+        [
+          1,
+          3121
+        ]
+      ],
+      "uniqueLinesRead": 3121,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 33,
+      "firstReadAt": "2026-12-01T16:39:24.869528+00:00",
+      "lastReadAt": "2026-12-01T17:11:08.382863+00:00",
+      "recordedReadHashes": [
+        "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "core/SymbolTradingContext.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/SymbolTradingContext.js",
+      "lineCount": 135,
+      "sha256": "b51a97564d335c1d1687f58de52abeadf80603ecc93def6f9d4792c7c73e117f",
+      "uniqueReadRanges": [
+        [
+          1,
+          135
+        ]
+      ],
+      "uniqueLinesRead": 135,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 1,
+      "firstReadAt": "2026-12-01T16:53:49.977113+00:00",
+      "lastReadAt": "2026-12-01T16:53:49.977113+00:00",
+      "recordedReadHashes": [
+        "b51a97564d335c1d1687f58de52abeadf80603ecc93def6f9d4792c7c73e117f"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "core/TRAIDecisionModule.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/TRAIDecisionModule.js",
+      "lineCount": 1195,
+      "sha256": "8fe62ee8f07d9456cfe2bd3b7b0a8008358846f09fb245dc7c5bc05eb28f1a97",
+      "uniqueReadRanges": [
+        [
+          39,
+          358
+        ]
+      ],
+      "uniqueLinesRead": 320,
+      "unreadRanges": [
+        [
+          1,
+          38
+        ],
+        [
+          359,
+          1195
+        ]
+      ],
+      "readCoverage": "partial",
+      "readCalls": 1,
+      "firstReadAt": "2026-12-01T16:54:18.570247+00:00",
+      "lastReadAt": "2026-12-01T16:54:18.570247+00:00",
+      "recordedReadHashes": [
+        "8fe62ee8f07d9456cfe2bd3b7b0a8008358846f09fb245dc7c5bc05eb28f1a97"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "core/TradeJournalBridge.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/TradeJournalBridge.js",
+      "lineCount": 1767,
+      "sha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+      "uniqueReadRanges": [
+        [
+          159,
+          201
+        ],
+        [
+          732,
+          789
+        ],
+        [
+          1009,
+          1153
+        ]
+      ],
+      "uniqueLinesRead": 246,
+      "unreadRanges": [
+        [
+          1,
+          158
+        ],
+        [
+          202,
+          731
+        ],
+        [
+          790,
+          1008
+        ],
+        [
+          1154,
+          1767
+        ]
+      ],
+      "readCoverage": "partial",
+      "readCalls": 3,
+      "firstReadAt": "2026-12-01T16:54:23.805024+00:00",
+      "lastReadAt": "2026-12-01T16:54:23.846907+00:00",
+      "recordedReadHashes": [
+        "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/TradingLoop.js",
+      "lineCount": 2312,
+      "sha256": "b22380af3e28e1085a9dd490bed9fd6f201b46adb778408e2b312f806e98d200",
+      "uniqueReadRanges": [
+        [
+          1,
+          2312
+        ]
+      ],
+      "uniqueLinesRead": 2312,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 11,
+      "firstReadAt": "2026-12-01T16:45:38.047027+00:00",
+      "lastReadAt": "2026-12-01T17:06:50.342787+00:00",
+      "recordedReadHashes": [
+        "b22380af3e28e1085a9dd490bed9fd6f201b46adb778408e2b312f806e98d200"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/UnifiedPatternMemory.js",
+      "lineCount": 1229,
+      "sha256": "5cb8fd7cf79f3f2b7b47872f21fb733ab5dc769f78dc540518794c26d1017fb5",
+      "uniqueReadRanges": [
+        [
+          151,
+          475
+        ],
+        [
+          500,
+          570
+        ],
+        [
+          735,
+          890
+        ],
+        [
+          921,
+          991
+        ],
+        [
+          1047,
+          1171
+        ]
+      ],
+      "uniqueLinesRead": 748,
+      "unreadRanges": [
+        [
+          1,
+          150
+        ],
+        [
+          476,
+          499
+        ],
+        [
+          571,
+          734
+        ],
+        [
+          891,
+          920
+        ],
+        [
+          992,
+          1046
+        ],
+        [
+          1172,
+          1229
+        ]
+      ],
+      "readCoverage": "partial",
+      "readCalls": 8,
+      "firstReadAt": "2026-12-01T16:53:55.558241+00:00",
+      "lastReadAt": "2026-12-01T17:09:05.270027+00:00",
+      "recordedReadHashes": [
+        "5cb8fd7cf79f3f2b7b47872f21fb733ab5dc769f78dc540518794c26d1017fb5"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "core/WebSocketManager.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/WebSocketManager.js",
+      "lineCount": 527,
+      "sha256": "318df3b733589c19862a36edd4e19189120e780e88ae8b8b8fe1a8777df7e98b",
+      "uniqueReadRanges": [
+        [
+          88,
+          150
+        ]
+      ],
+      "uniqueLinesRead": 63,
+      "unreadRanges": [
+        [
+          1,
+          87
+        ],
+        [
+          151,
+          527
+        ]
+      ],
+      "readCoverage": "partial",
+      "readCalls": 1,
+      "firstReadAt": "2026-12-01T16:54:23.979788+00:00",
+      "lastReadAt": "2026-12-01T16:54:23.979788+00:00",
+      "recordedReadHashes": [
+        "318df3b733589c19862a36edd4e19189120e780e88ae8b8b8fe1a8777df7e98b"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "core/dto/ExitContractOwnership.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/dto/ExitContractOwnership.js",
+      "lineCount": 17,
+      "sha256": "5574b18d725b7ce0c544ccc47e39d1bd33d84cd82b6e402808a137b55ba0e3aa",
+      "uniqueReadRanges": [
+        [
+          1,
+          17
+        ]
+      ],
+      "uniqueLinesRead": 17,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 1,
+      "firstReadAt": "2026-12-01T16:46:32.420386+00:00",
+      "lastReadAt": "2026-12-01T16:46:32.420386+00:00",
+      "recordedReadHashes": [
+        "5574b18d725b7ce0c544ccc47e39d1bd33d84cd82b6e402808a137b55ba0e3aa"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "core/dto/FrozenExitPolicy.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/dto/FrozenExitPolicy.js",
+      "lineCount": 70,
+      "sha256": "76300ec0b959d5964fa14a49cefbf9614718a35b723e22e7062bb8fe84f359f4",
+      "uniqueReadRanges": [
+        [
+          1,
+          70
+        ]
+      ],
+      "uniqueLinesRead": 70,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 1,
+      "firstReadAt": "2026-12-01T16:46:32.272145+00:00",
+      "lastReadAt": "2026-12-01T16:46:32.272145+00:00",
+      "recordedReadHashes": [
+        "76300ec0b959d5964fa14a49cefbf9614718a35b723e22e7062bb8fe84f359f4"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "core/exit/BreakEvenManager.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/exit/BreakEvenManager.js",
+      "lineCount": 90,
+      "sha256": "f2dbe9294f5b8d7d0c6d3e6eba35af76f4e825f344fbe5cd8da7dc87ebbb72b7",
+      "uniqueReadRanges": [
+        [
+          1,
+          90
+        ]
+      ],
+      "uniqueLinesRead": 90,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 1,
+      "firstReadAt": "2026-12-01T16:47:09.943426+00:00",
+      "lastReadAt": "2026-12-01T16:47:09.943426+00:00",
+      "recordedReadHashes": [
+        "f2dbe9294f5b8d7d0c6d3e6eba35af76f4e825f344fbe5cd8da7dc87ebbb72b7"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "core/exit/MaxHoldChecker.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/exit/MaxHoldChecker.js",
+      "lineCount": 55,
+      "sha256": "84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b",
+      "uniqueReadRanges": [
+        [
+          1,
+          55
+        ]
+      ],
+      "uniqueLinesRead": 55,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 1,
+      "firstReadAt": "2026-12-01T16:46:51.767483+00:00",
+      "lastReadAt": "2026-12-01T16:46:51.767483+00:00",
+      "recordedReadHashes": [
+        "84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "core/exit/StopLossChecker.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/exit/StopLossChecker.js",
+      "lineCount": 86,
+      "sha256": "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d",
+      "uniqueReadRanges": [
+        [
+          1,
+          86
+        ]
+      ],
+      "uniqueLinesRead": 86,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 1,
+      "firstReadAt": "2026-12-01T16:46:51.612343+00:00",
+      "lastReadAt": "2026-12-01T16:46:51.612343+00:00",
+      "recordedReadHashes": [
+        "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "core/exit/TakeProfitChecker.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/exit/TakeProfitChecker.js",
+      "lineCount": 38,
+      "sha256": "cf599d44caf1f985409857a3a2d7671640a1607861e5f3a3cc617777683fbf6b",
+      "uniqueReadRanges": [
+        [
+          1,
+          38
+        ]
+      ],
+      "uniqueLinesRead": 38,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 1,
+      "firstReadAt": "2026-12-01T16:47:09.775900+00:00",
+      "lastReadAt": "2026-12-01T16:47:09.775900+00:00",
+      "recordedReadHashes": [
+        "cf599d44caf1f985409857a3a2d7671640a1607861e5f3a3cc617777683fbf6b"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "core/indicators/IndicatorEngine.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/indicators/IndicatorEngine.js",
+      "lineCount": 1680,
+      "sha256": "1d144ca06465809b222295d2fa7239f85442fbbdced854f9b2e4c57106392bf9",
+      "uniqueReadRanges": [
+        [
+          1,
+          185
+        ],
+        [
+          194,
+          215
+        ],
+        [
+          300,
+          450
+        ],
+        [
+          496,
+          540
+        ]
+      ],
+      "uniqueLinesRead": 403,
+      "unreadRanges": [
+        [
+          186,
+          193
+        ],
+        [
+          216,
+          299
+        ],
+        [
+          451,
+          495
+        ],
+        [
+          541,
+          1680
+        ]
+      ],
+      "readCoverage": "partial",
+      "readCalls": 4,
+      "firstReadAt": "2026-12-01T16:53:49.891356+00:00",
+      "lastReadAt": "2026-12-01T16:54:01.757562+00:00",
+      "recordedReadHashes": [
+        "1d144ca06465809b222295d2fa7239f85442fbbdced854f9b2e4c57106392bf9"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/foundation/ConfigLoader.js",
+      "lineCount": 4658,
+      "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "uniqueReadRanges": [
+        [
+          1044,
+          1230
+        ],
+        [
+          2235,
+          2355
+        ],
+        [
+          2490,
+          2582
+        ],
+        [
+          4190,
+          4410
+        ]
+      ],
+      "uniqueLinesRead": 622,
+      "unreadRanges": [
+        [
+          1,
+          1043
+        ],
+        [
+          1231,
+          2234
+        ],
+        [
+          2356,
+          2489
+        ],
+        [
+          2583,
+          4189
+        ],
+        [
+          4411,
+          4658
+        ]
+      ],
+      "readCoverage": "partial",
+      "readCalls": 7,
+      "firstReadAt": "2026-12-01T16:47:09.227366+00:00",
+      "lastReadAt": "2026-12-01T16:57:01.385355+00:00",
+      "recordedReadHashes": [
+        "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "modules/BreakAndRetest.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/modules/BreakAndRetest.js",
+      "lineCount": 664,
+      "sha256": "7fdc3f2144be8ae34de5cad9e640a0222486f52118a613221912eca23fdf7fb0",
+      "uniqueReadRanges": [
+        [
+          1,
+          664
+        ]
+      ],
+      "uniqueLinesRead": 664,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 5,
+      "firstReadAt": "2026-12-01T16:41:03.156626+00:00",
+      "lastReadAt": "2026-12-01T16:55:30.126678+00:00",
+      "recordedReadHashes": [
+        "7fdc3f2144be8ae34de5cad9e640a0222486f52118a613221912eca23fdf7fb0"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "modules/DonchianBreakout.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/modules/DonchianBreakout.js",
+      "lineCount": 190,
+      "sha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+      "uniqueReadRanges": [
+        [
+          1,
+          190
+        ]
+      ],
+      "uniqueLinesRead": 190,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 1,
+      "firstReadAt": "2026-12-01T16:40:23.447291+00:00",
+      "lastReadAt": "2026-12-01T16:40:23.447291+00:00",
+      "recordedReadHashes": [
+        "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "modules/EMASMACrossoverSignal.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/modules/EMASMACrossoverSignal.js",
+      "lineCount": 651,
+      "sha256": "1165fea5ed6b505b518c10be20752418d6bf4373eb1fdf39c73e1575ce7fddc0",
+      "uniqueReadRanges": [
+        [
+          1,
+          651
+        ]
+      ],
+      "uniqueLinesRead": 651,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 2,
+      "firstReadAt": "2026-12-01T16:40:37.673501+00:00",
+      "lastReadAt": "2026-12-01T16:40:37.853717+00:00",
+      "recordedReadHashes": [
+        "1165fea5ed6b505b518c10be20752418d6bf4373eb1fdf39c73e1575ce7fddc0"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "modules/EMATrendRetest.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/modules/EMATrendRetest.js",
+      "lineCount": 348,
+      "sha256": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3",
+      "uniqueReadRanges": [
+        [
+          1,
+          348
+        ]
+      ],
+      "uniqueLinesRead": 348,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 1,
+      "firstReadAt": "2026-12-01T16:40:29.942955+00:00",
+      "lastReadAt": "2026-12-01T16:40:29.942955+00:00",
+      "recordedReadHashes": [
+        "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "modules/FairValueGapDetector.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/modules/FairValueGapDetector.js",
+      "lineCount": 233,
+      "sha256": "c59c640bbedc6fa1d7ea1ac67c01dfa4e31f0edea957221cdca094a2fe8ee6bd",
+      "uniqueReadRanges": [
+        [
+          1,
+          233
+        ]
+      ],
+      "uniqueLinesRead": 233,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 1,
+      "firstReadAt": "2026-12-01T16:45:34.001875+00:00",
+      "lastReadAt": "2026-12-01T16:45:34.001875+00:00",
+      "recordedReadHashes": [
+        "c59c640bbedc6fa1d7ea1ac67c01dfa4e31f0edea957221cdca094a2fe8ee6bd"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "modules/LiquiditySweepDetector.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/modules/LiquiditySweepDetector.js",
+      "lineCount": 553,
+      "sha256": "91f353ccd60991a2e943d434f9fdc7ef4cd2070d9f4bad7998b9b32474df5f40",
+      "uniqueReadRanges": [
+        [
+          1,
+          553
+        ]
+      ],
+      "uniqueLinesRead": 553,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 2,
+      "firstReadAt": "2026-12-01T16:40:57.513337+00:00",
+      "lastReadAt": "2026-12-01T16:40:57.666772+00:00",
+      "recordedReadHashes": [
+        "91f353ccd60991a2e943d434f9fdc7ef4cd2070d9f4bad7998b9b32474df5f40"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "modules/MADynamicSR.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/modules/MADynamicSR.js",
+      "lineCount": 1171,
+      "sha256": "3ffcd8c3eb4b06520f2567848b42bdd9d50cc4d8852bcf0230e8519d354cee1a",
+      "uniqueReadRanges": [
+        [
+          1,
+          1171
+        ]
+      ],
+      "uniqueLinesRead": 1171,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 3,
+      "firstReadAt": "2026-12-01T16:41:14.389982+00:00",
+      "lastReadAt": "2026-12-01T16:41:20.435204+00:00",
+      "recordedReadHashes": [
+        "3ffcd8c3eb4b06520f2567848b42bdd9d50cc4d8852bcf0230e8519d354cee1a"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "modules/MultiTimeframeAdapter.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/modules/MultiTimeframeAdapter.js",
+      "lineCount": 519,
+      "sha256": "18fb966ad5e34782e24e7bc86e9b020f5a7cc647f2937ef57ec6c54a00f36e0a",
+      "uniqueReadRanges": [
+        [
+          73,
+          291
+        ],
+        [
+          351,
+          519
+        ]
+      ],
+      "uniqueLinesRead": 388,
+      "unreadRanges": [
+        [
+          1,
+          72
+        ],
+        [
+          292,
+          350
+        ]
+      ],
+      "readCoverage": "partial",
+      "readCalls": 2,
+      "firstReadAt": "2026-12-01T16:54:58.093484+00:00",
+      "lastReadAt": "2026-12-01T16:54:58.114705+00:00",
+      "recordedReadHashes": [
+        "18fb966ad5e34782e24e7bc86e9b020f5a7cc647f2937ef57ec6c54a00f36e0a"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "modules/NoWickImbalance.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/modules/NoWickImbalance.js",
+      "lineCount": 632,
+      "sha256": "d838e1f44cae20a3e98a175bc08c5e95f6b2fa1787e01baa5927c2471bcd341e",
+      "uniqueReadRanges": [
+        [
+          1,
+          632
+        ]
+      ],
+      "uniqueLinesRead": 632,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 2,
+      "firstReadAt": "2026-12-01T16:40:51.906095+00:00",
+      "lastReadAt": "2026-12-01T16:40:52.058352+00:00",
+      "recordedReadHashes": [
+        "d838e1f44cae20a3e98a175bc08c5e95f6b2fa1787e01baa5927c2471bcd341e"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "modules/OpeningRangeBreakout.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/modules/OpeningRangeBreakout.js",
+      "lineCount": 581,
+      "sha256": "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042",
+      "uniqueReadRanges": [
+        [
+          1,
+          581
+        ]
+      ],
+      "uniqueLinesRead": 581,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 2,
+      "firstReadAt": "2026-12-01T16:40:41.602013+00:00",
+      "lastReadAt": "2026-12-01T16:40:41.787588+00:00",
+      "recordedReadHashes": [
+        "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "modules/PropSafeEMAPullback.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/modules/PropSafeEMAPullback.js",
+      "lineCount": 365,
+      "sha256": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1",
+      "uniqueReadRanges": [
+        [
+          1,
+          365
+        ]
+      ],
+      "uniqueLinesRead": 365,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 1,
+      "firstReadAt": "2026-12-01T16:40:29.929967+00:00",
+      "lastReadAt": "2026-12-01T16:40:29.929967+00:00",
+      "recordedReadHashes": [
+        "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "modules/RSI2MeanReversion.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/modules/RSI2MeanReversion.js",
+      "lineCount": 191,
+      "sha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+      "uniqueReadRanges": [
+        [
+          1,
+          191
+        ]
+      ],
+      "uniqueLinesRead": 191,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 1,
+      "firstReadAt": "2026-12-01T16:40:23.385637+00:00",
+      "lastReadAt": "2026-12-01T16:40:23.385637+00:00",
+      "recordedReadHashes": [
+        "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "modules/SmartMoneySweep.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/modules/SmartMoneySweep.js",
+      "lineCount": 1052,
+      "sha256": "777dfbd28beaebd5a88286e0173f227804554bbf232f6d81d35084819f2bca7e",
+      "uniqueReadRanges": [
+        [
+          1,
+          1052
+        ]
+      ],
+      "uniqueLinesRead": 1052,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 6,
+      "firstReadAt": "2026-12-01T16:45:20.028484+00:00",
+      "lastReadAt": "2026-12-01T16:55:48.325270+00:00",
+      "recordedReadHashes": [
+        "777dfbd28beaebd5a88286e0173f227804554bbf232f6d81d35084819f2bca7e"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "modules/TimeSeriesMomentum.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/modules/TimeSeriesMomentum.js",
+      "lineCount": 178,
+      "sha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+      "uniqueReadRanges": [
+        [
+          1,
+          178
+        ]
+      ],
+      "uniqueLinesRead": 178,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 1,
+      "firstReadAt": "2026-12-01T16:40:23.409534+00:00",
+      "lastReadAt": "2026-12-01T16:40:23.409534+00:00",
+      "recordedReadHashes": [
+        "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/PAIR-PROMPT.md",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/PAIR-PROMPT.md",
+      "lineCount": 43,
+      "sha256": "61e2a9540e5eae5cbc7ee2ba6ba8ea146061161ec988e4015d0d758ac4bc873c",
+      "uniqueReadRanges": [
+        [
+          1,
+          43
+        ]
+      ],
+      "uniqueLinesRead": 43,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 2,
+      "firstReadAt": "2026-12-01T16:54:37.319330+00:00",
+      "lastReadAt": "2026-12-01T17:03:13.413923+00:00",
+      "recordedReadHashes": [
+        "61e2a9540e5eae5cbc7ee2ba6ba8ea146061161ec988e4015d0d758ac4bc873c"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/ogzprime-ssl-server.js",
+      "lineCount": 2393,
+      "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "uniqueReadRanges": [
+        [
+          2115,
+          2188
+        ]
+      ],
+      "uniqueLinesRead": 74,
+      "unreadRanges": [
+        [
+          1,
+          2114
+        ],
+        [
+          2189,
+          2393
+        ]
+      ],
+      "readCoverage": "partial",
+      "readCalls": 1,
+      "firstReadAt": "2026-12-01T16:54:23.900139+00:00",
+      "lastReadAt": "2026-12-01T16:54:23.900139+00:00",
+      "recordedReadHashes": [
+        "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "pine-transpiler/core/PineRuntime.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/pine-transpiler/core/PineRuntime.js",
+      "lineCount": 2026,
+      "sha256": "129939e8794fb661f0a4ec0718259a653f75192ca11649df7e4b1e258d379a52",
+      "uniqueReadRanges": [
+        [
+          204,
+          248
+        ],
+        [
+          814,
+          905
+        ]
+      ],
+      "uniqueLinesRead": 137,
+      "unreadRanges": [
+        [
+          1,
+          203
+        ],
+        [
+          249,
+          813
+        ],
+        [
+          906,
+          2026
+        ]
+      ],
+      "readCoverage": "partial",
+      "readCalls": 2,
+      "firstReadAt": "2026-12-01T17:04:12.228716+00:00",
+      "lastReadAt": "2026-12-01T17:04:12.403573+00:00",
+      "recordedReadHashes": [
+        "129939e8794fb661f0a4ec0718259a653f75192ca11649df7e4b1e258d379a52"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "pine-transpiler/core/PineStrategyBridge.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/pine-transpiler/core/PineStrategyBridge.js",
+      "lineCount": 174,
+      "sha256": "f3cee47a117158d2840b1e7601aff85c0cbb32c59ecdd429bdcc5670d98e33a6",
+      "uniqueReadRanges": [
+        [
+          1,
+          174
+        ]
+      ],
+      "uniqueLinesRead": 174,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 1,
+      "firstReadAt": "2026-12-01T17:03:23.796954+00:00",
+      "lastReadAt": "2026-12-01T17:03:23.796954+00:00",
+      "recordedReadHashes": [
+        "f3cee47a117158d2840b1e7601aff85c0cbb32c59ecdd429bdcc5670d98e33a6"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "pine-transpiler/modules/SmartMoneySweep-v4.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/pine-transpiler/modules/SmartMoneySweep-v4.js",
+      "lineCount": 730,
+      "sha256": "37d840c7f199293d190cde43f10e40462ce34d4cca69e72dd36bd3eead3087dd",
+      "uniqueReadRanges": [
+        [
+          1,
+          730
+        ]
+      ],
+      "uniqueLinesRead": 730,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 4,
+      "firstReadAt": "2026-12-01T17:03:23.953869+00:00",
+      "lastReadAt": "2026-12-01T17:03:47.991660+00:00",
+      "recordedReadHashes": [
+        "37d840c7f199293d190cde43f10e40462ce34d4cca69e72dd36bd3eead3087dd"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "public/js/panels/configuration-settings.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/public/js/panels/configuration-settings.js",
+      "lineCount": 657,
+      "sha256": "cc187751605195eae2a9afbd69e56c90061bf59259a50413f15a300ca0ea6c43",
+      "uniqueReadRanges": [
+        [
+          433,
+          554
+        ]
+      ],
+      "uniqueLinesRead": 122,
+      "unreadRanges": [
+        [
+          1,
+          432
+        ],
+        [
+          555,
+          657
+        ]
+      ],
+      "readCoverage": "partial",
+      "readCalls": 1,
+      "firstReadAt": "2026-12-01T17:03:48.148792+00:00",
+      "lastReadAt": "2026-12-01T17:03:48.148792+00:00",
+      "recordedReadHashes": [
+        "cc187751605195eae2a9afbd69e56c90061bf59259a50413f15a300ca0ea6c43"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "public/js/panels/open-positions.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/public/js/panels/open-positions.js",
+      "lineCount": 1172,
+      "sha256": "028e61b2d6ef3024705ec84eb4f7e0c91b861305a7c452bbb45851fe6df3b19f",
+      "uniqueReadRanges": [
+        [
+          770,
+          835
+        ],
+        [
+          1025,
+          1055
+        ]
+      ],
+      "uniqueLinesRead": 97,
+      "unreadRanges": [
+        [
+          1,
+          769
+        ],
+        [
+          836,
+          1024
+        ],
+        [
+          1056,
+          1172
+        ]
+      ],
+      "readCoverage": "partial",
+      "readCalls": 2,
+      "firstReadAt": "2026-12-01T17:03:40.628077+00:00",
+      "lastReadAt": "2026-12-01T17:03:48.305343+00:00",
+      "recordedReadHashes": [
+        "028e61b2d6ef3024705ec84eb4f7e0c91b861305a7c452bbb45851fe6df3b19f"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "public/js/panels/strategy-leaderboard.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/public/js/panels/strategy-leaderboard.js",
+      "lineCount": 366,
+      "sha256": "444c9d7cc6840c64225c0353621d1f8565a7f240700307fbba1c173f392910c0",
+      "uniqueReadRanges": [
+        [
+          1,
+          70
+        ],
+        [
+          260,
+          366
+        ]
+      ],
+      "uniqueLinesRead": 177,
+      "unreadRanges": [
+        [
+          71,
+          259
+        ]
+      ],
+      "readCoverage": "partial",
+      "readCalls": 2,
+      "firstReadAt": "2026-12-01T17:03:31.246801+00:00",
+      "lastReadAt": "2026-12-01T17:03:31.422173+00:00",
+      "recordedReadHashes": [
+        "444c9d7cc6840c64225c0353621d1f8565a7f240700307fbba1c173f392910c0"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "run-empire-v2.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/run-empire-v2.js",
+      "lineCount": 4054,
+      "sha256": "d8b46386f3963305367b032e5eeb24c60e2fb4c3fb8bdc7c04b96e2e3948c437",
+      "uniqueReadRanges": [
+        [
+          655,
+          750
+        ],
+        [
+          960,
+          1105
+        ],
+        [
+          1298,
+          1454
+        ],
+        [
+          3190,
+          3385
+        ],
+        [
+          3872,
+          4030
+        ]
+      ],
+      "uniqueLinesRead": 754,
+      "unreadRanges": [
+        [
+          1,
+          654
+        ],
+        [
+          751,
+          959
+        ],
+        [
+          1106,
+          1297
+        ],
+        [
+          1455,
+          3189
+        ],
+        [
+          3386,
+          3871
+        ],
+        [
+          4031,
+          4054
+        ]
+      ],
+      "readCoverage": "partial",
+      "readCalls": 8,
+      "firstReadAt": "2026-12-01T16:39:47.198936+00:00",
+      "lastReadAt": "2026-12-01T17:06:51.008882+00:00",
+      "recordedReadHashes": [
+        "d8b46386f3963305367b032e5eeb24c60e2fb4c3fb8bdc7c04b96e2e3948c437"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "scripts/test-isolated.py",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/scripts/test-isolated.py",
+      "lineCount": 114,
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "uniqueReadRanges": [
+        [
+          1,
+          114
+        ]
+      ],
+      "uniqueLinesRead": 114,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 1,
+      "firstReadAt": "2026-12-01T16:55:21.508417+00:00",
+      "lastReadAt": "2026-12-01T16:55:21.508417+00:00",
+      "recordedReadHashes": [
+        "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    },
+    {
+      "path": "src/indicators/ogzTwoPoleOscillator.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/src/indicators/ogzTwoPoleOscillator.js",
+      "lineCount": 354,
+      "sha256": "a0e62233882e4a24c475e0ac6767871591fd1f18459edd8098b29da410734906",
+      "uniqueReadRanges": [
+        [
+          1,
+          354
+        ]
+      ],
+      "uniqueLinesRead": 354,
+      "unreadRanges": [],
+      "readCoverage": "full",
+      "readCalls": 1,
+      "firstReadAt": "2026-12-01T16:45:33.819333+00:00",
+      "lastReadAt": "2026-12-01T16:45:33.819333+00:00",
+      "recordedReadHashes": [
+        "a0e62233882e4a24c475e0ac6767871591fd1f18459edd8098b29da410734906"
+      ],
+      "driftFromReadVersions": false,
+      "lineCountChanged": false
+    }
+  ],
+  "limits": [
+    "A file census, hash check or rg match is not a complete read. Full coverage means the union of displayed, recovered read ranges spans the file.",
+    "The ledger records source-read commands; repeated ranges count once in unique coverage. Truncation handling and incidental exposures are qualified in READ-MANIFEST.md.",
+    "No peer reports, earlier technical reports, changelog narratives or archived technical memories were read before this freeze.",
+    "No current runtime, actual account, credentials, state, journals or learned banks were inspected. No provider/broker/paid requests occurred."
+  ]
+}

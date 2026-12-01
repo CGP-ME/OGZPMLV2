@@ -1,0 +1,20 @@
+{
+  "recordedAt": "2026-12-01T17:08:29.869257+00:00",
+  "branch": "codex/archive-legacy-env",
+  "headAtReceipt": "dde3efb048bc8dffb4db49d3826f70e38ab618f0",
+  "invocation": "python3 scripts/test-isolated.py --fixture ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/fixtures/lifecycle-boundaries.cjs -- node ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/fixtures/lifecycle-boundaries.cjs > ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/diagnostic-boundaries-07.log 2>&1",
+  "exitStatus": 0,
+  "exitStatusEvidence": "exec session 32220 completed with exit_code 0",
+  "fixture": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/fixtures/lifecycle-boundaries.cjs",
+    "sha256": "563361b987de7bc89f43cb860fdb6630480b4196456fae4d494e5be493cc954f"
+  },
+  "stdoutStderr": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/diagnostic-boundaries-07.log",
+    "sha256": "5661fac0a4830ca54312f7ad46cb031ab73611458eb4f23adffae3fdb4a05b8b",
+    "complete": true
+  },
+  "syntheticOnly": true,
+  "boundaries": "Disposable isolated source snapshot; fixture writes synthetic credential strings only inside helper. Config.load(loadDotenv:false). No real state, credentials, journals, learned banks, broker or provider requests. Method results and stubbed boundaries are in complete JSON output.",
+  "earlierRuns": "Logs 01-06 retained as diagnostic development evidence. 01 credential validation refusal; 02 import shape error; 03 RegimeDetector import shape error; 04 first five methods observed (original exit status not recovered here); 05 added arbitration boundary lacked required mtf input, exit 2; 06 arbitration/ORB probe succeeded, exit 0. Fixture changed between these runs; do not associate their logs with the final fixture hash. Final run 07 includes every reported diagnostic and browser consumer boundary. No successful check was repeated only for counts."
+}

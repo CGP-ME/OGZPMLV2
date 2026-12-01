@@ -1,0 +1,246 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[Narrator] Enabled mode=USER seed=ogzprime…
+[ORB] Initialized: session=09:30 America/New_York, OR=15min, entry=top
+[EMASMACrossover][CONFIG] {"module":"EMASMACrossover","entryEventsOnly":false,"confirmBars":0,"warmupBars":10,"baseConfidence":0.4,"confluenceWeight":0.4,"freshCrossoverBonusPerCross":0.05,"freshCrossoverBonusMax":0.15,"maxConfidence":1,"velocityWindowBars":5,"velocityScale":0.12,"elasticityBandAtr":[0.5,2.5],"decayBars":10,"decayMinMultiplier":0.6}
+[MADynamicSR] initialized (Trader DNA CORRECTED)
+[OGZTPO] OgzTpoIntegration initialized
+   Mode: standard
+   Dynamic SL: YES
+   Confluence: DISABLED
+   Vote Weight: 0.25
+[PIPELINE] Disabled 1 strategies: MarketRegime
+[PIPELINE] Active strategies: EMASMACrossover, MADynamicSR, LiquiditySweep, BreakRetest, RSI, CandlePattern, OGZTPO, OpeningRangeBreakout, SmartMoneySweep, NoWickImbalance, DonchianBreakout, PropSafeEMAPullback, EMATrendRetest, RSI2MeanReversion, TimeSeriesMomentum (15/16)
+[IndicatorEngine] OGZ TPO module loaded successfully
+[BreakRetest] Bar 1: RETEST_BULLISH - Price returned to 100.00 — entering Battle Zone
+[SMS-LEVELS] price=$100.00 SL=$99.00 TP=$102.00
+[SMS-LEVELS] price=$100.00 SL=$99.00 TP=$102.00
+[StrategyOrchestrator] STRATEGY_UNAVAILABLE strategy=RSI source=strategy.evaluate reason=strategy_exception error=Cannot read properties of undefined (reading 'confluence')
+LIFECYCLE_DIAGNOSTIC_JSON={
+  "createdAt": "2026-12-01T17:05:26.882Z",
+  "results": [
+    {
+      "name": "resolved_source_configuration",
+      "status": "observed",
+      "profile": "paper",
+      "engineEmaPeriods": [
+        20,
+        50,
+        200
+      ],
+      "candleStoreCap": 250,
+      "strategyFlags": {
+        "enableRSI": true,
+        "enableMADynamicSR": true,
+        "enableEMACrossover": true,
+        "enableLiquiditySweep": true,
+        "enableCandlePattern": true,
+        "enableBreakRetest": true,
+        "enableMarketRegime": false,
+        "enableOGZTPO": true,
+        "enableOpeningRangeBreakout": true,
+        "enableSmartMoneySweep": true,
+        "enableNoWickImbalance": true,
+        "enableDonchianBreakout": true,
+        "enablePropSafeEMAPullback": true,
+        "enableEMATrendRetest": true,
+        "enableRSI2MeanReversion": true,
+        "enableTimeSeriesMomentum": true,
+        "directionFilter": "both"
+      },
+      "traiMode": "passive",
+      "pidEnabled": true
+    },
+    {
+      "name": "registered_inventory",
+      "status": "observed",
+      "registeredNames": [
+        "EMASMACrossover",
+        "MADynamicSR",
+        "LiquiditySweep",
+        "BreakRetest",
+        "RSI",
+        "CandlePattern",
+        "MarketRegime",
+        "OGZTPO",
+        "OpeningRangeBreakout",
+        "SmartMoneySweep",
+        "NoWickImbalance",
+        "DonchianBreakout",
+        "PropSafeEMAPullback",
+        "EMATrendRetest",
+        "RSI2MeanReversion",
+        "TimeSeriesMomentum"
+      ],
+      "activeNames": [
+        "EMASMACrossover",
+        "MADynamicSR",
+        "LiquiditySweep",
+        "BreakRetest",
+        "RSI",
+        "CandlePattern",
+        "OGZTPO",
+        "OpeningRangeBreakout",
+        "SmartMoneySweep",
+        "NoWickImbalance",
+        "DonchianBreakout",
+        "PropSafeEMAPullback",
+        "EMATrendRetest",
+        "RSI2MeanReversion",
+        "TimeSeriesMomentum"
+      ]
+    },
+    {
+      "name": "regime_producer_consumer",
+      "status": "observed",
+      "actualProducer": {
+        "regime": "trending_up",
+        "confidence": 1,
+        "details": {
+          "directionalDominance": 1,
+          "trendStrength": 0.15444015444015444,
+          "trendDirection": 1,
+          "trendConsistency": 1,
+          "volatility": 0.005,
+          "reason": "slope_15.44pct_dom_100pct"
+        }
+      },
+      "actualVote": null,
+      "vocabularyControl": {
+        "direction": "buy",
+        "confidence": 0.8,
+        "reason": "Regime: bullish + Trend: bullish [aligned]",
+        "signalData": {
+          "currentRegime": "bullish",
+          "confidence": 1
+        }
+      },
+      "boundary": "direct registered evaluator; does not enable disabled strategy in runtime"
+    },
+    {
+      "name": "ema_snapshot_and_exit_invalidation",
+      "status": "observed",
+      "actualEma9": null,
+      "actualEma20": 102.61577875432687,
+      "actualRegimeKeyPresent": false,
+      "missing": {
+        "triggered": false,
+        "reason": null
+      },
+      "positiveControl": {
+        "triggered": true,
+        "reason": "EMA cross reversed against long (bullish/flat to bearish)"
+      },
+      "regimeMissing": {
+        "triggered": false,
+        "reason": null
+      },
+      "regimeControl": {
+        "triggered": true,
+        "reason": "Regime changed: trending_up → trending_down"
+      }
+    },
+    {
+      "name": "break_retest_duplicate_candle",
+      "status": "observed",
+      "inputTimestamp": 1796080500000,
+      "signal": {
+        "direction": "neutral",
+        "confidence": 0,
+        "reason": "",
+        "stopLoss": null,
+        "takeProfit": null,
+        "entryType": null,
+        "ntz": null,
+        "activeBreak": {
+          "level": 100,
+          "direction": "bullish",
+          "barsWaiting": 1
+        },
+        "battleZone": {
+          "level": 100,
+          "candles": 1,
+          "direction": "bullish"
+        },
+        "keyLevels": []
+      },
+      "battleTimestamps": [
+        1796080500000,
+        1796080500000
+      ],
+      "stubbed": [
+        "_updateKeyLevels",
+        "_updateNTZ"
+      ],
+      "actualMethods": [
+        "update",
+        "_detectRetest",
+        "_calcATR",
+        "_isInvalidated"
+      ]
+    },
+    {
+      "name": "break_retest_flag_includes_current",
+      "status": "observed",
+      "priorFlagHigh": 101.1,
+      "close": 103,
+      "currentHigh": 103.2,
+      "resultingFlagHigh": 103.2,
+      "signal": {
+        "direction": "neutral",
+        "confidence": 0,
+        "reason": "",
+        "stopLoss": null,
+        "takeProfit": null,
+        "entryType": null,
+        "ntz": null,
+        "activeBreak": {
+          "barsWaiting": 0
+        },
+        "battleZone": {
+          "level": 100,
+          "candles": 3,
+          "direction": "bullish"
+        },
+        "keyLevels": []
+      },
+      "stubbed": [],
+      "injected": "existing battle-zone state; valid OHLC breakout, no defending wick alternative"
+    },
+    {
+      "name": "sms_fixed_length_freshness",
+      "status": "observed",
+      "firstTimestamp": 1796273100000,
+      "shiftedTimestamp": 1796274000000,
+      "firstSignal": true,
+      "shiftedWindowSignal": false,
+      "growingWindowControl": true,
+      "lastLongSweepBar": 249,
+      "stubbed": [
+        "_buildVpSlice",
+        "_computeVolumeProfile",
+        "_updateIVB",
+        "_smaVolume",
+        "_computeATR",
+        "_inCashSession",
+        "_inValidSession",
+        "_classifyCandle",
+        "_updateCVD",
+        "_computeCVDDivergence",
+        "_detectExhaustion",
+        "_detectSweeps",
+        "_scoreLong",
+        "_computeExitLevels"
+      ],
+      "actualMethods": [
+        "_update freshness, consumption and normalization",
+        "_detectTimeframe"
+      ],
+      "limit": "isolates freshness identity; does not prove natural sweep scoring"
+    },
+    {
+      "name": "selection_tie_and_intent_boundary",
+      "status": "diagnostic_error",
+      "error": "TypeError: Cannot read properties of undefined (reading 'confluence')\n    at StrategyOrchestrator._getMtfConfluenceForEvaluation (/opt/ogzprime/OGZPMLV2/core/StrategyOrchestrator.js:1004:57)\n    at StrategyOrchestrator.evaluate (/opt/ogzprime/OGZPMLV2/core/StrategyOrchestrator.js:2784:12)\n    at runCandidates (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/fixtures/lifecycle-boundaries.cjs:112:17)\n    at /opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/fixtures/lifecycle-boundaries.cjs:117:19\n    at probe (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/fixtures/lifecycle-boundaries.cjs:14:53)\n    at Object.<anonymous> (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/a/fixtures/lifecycle-boundaries.cjs:101:1)\n    at Module._compile (node:internal/modules/cjs/loader:1705:14)\n    at Module._extensions..js (node:internal/modules/cjs/loader:1838:10)\n    at Module.load (node:internal/modules/cjs/loader:1441:32)\n    at Module._load (node:internal/modules/cjs/loader:1263:12)"
+    }
+  ]
+}

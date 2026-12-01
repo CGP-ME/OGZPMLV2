@@ -1,0 +1,24 @@
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+[Narrator] Enabled mode=USER seed=ogzprime…
+[ORB] Initialized: session=09:30 America/New_York, OR=15min, entry=top
+[ORB] Initialized: session=09:30 America/New_York, OR=15min, entry=top
+[EMASMACrossover][CONFIG] {"module":"EMASMACrossover","entryEventsOnly":false,"confirmBars":0,"warmupBars":10,"baseConfidence":0.4,"confluenceWeight":0.4,"freshCrossoverBonusPerCross":0.05,"freshCrossoverBonusMax":0.15,"maxConfidence":1,"velocityWindowBars":5,"velocityScale":0.12,"elasticityBandAtr":[0.5,2.5],"decayBars":10,"decayMinMultiplier":0.6}
+[MADynamicSR] initialized (Trader DNA CORRECTED)
+[OGZTPO] OgzTpoIntegration initialized
+   Mode: standard
+   Dynamic SL: YES
+   Confluence: DISABLED
+   Vote Weight: 0.25
+[PIPELINE] Disabled 1 strategies: MarketRegime
+[PIPELINE] Active strategies: EMASMACrossover, MADynamicSR, LiquiditySweep, BreakRetest, RSI, CandlePattern, OGZTPO, OpeningRangeBreakout, SmartMoneySweep, NoWickImbalance, DonchianBreakout, PropSafeEMAPullback, EMATrendRetest, RSI2MeanReversion, TimeSeriesMomentum (15/16)
+TypeError: Cannot read properties of undefined (reading 'confluence')
+    at StrategyOrchestrator._getMtfConfluenceForEvaluation (/opt/ogzprime/OGZPMLV2/core/StrategyOrchestrator.js:1004:57)
+    at StrategyOrchestrator.evaluate (/opt/ogzprime/OGZPMLV2/core/StrategyOrchestrator.js:2784:12)
+    at main (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/fixtures/execution-boundaries.cjs:30:31)
+    at Object.<anonymous> (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-lifecycle-pair/b/fixtures/execution-boundaries.cjs:95:1)
+    at Module._compile (node:internal/modules/cjs/loader:1705:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1838:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Module._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
