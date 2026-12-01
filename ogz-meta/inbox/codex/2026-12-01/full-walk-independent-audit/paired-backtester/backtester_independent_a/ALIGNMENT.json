@@ -1,0 +1,224 @@
+{
+  "seat": "/root/backtester_independent_a",
+  "written_utc": "2026-12-01T08:11:19.568472+00:00",
+  "phase1_verified_utc": "2026-12-01T08:01:33Z",
+  "parent_acceptance": "Parent checked displayed coverage, applied constraints, exposure disclosures and all line counts/SHA-256 identities. Phase 2 explicitly released under unchanged PAIR-PROMPT SHA-256 c37c38135c8347602efa3e82436ad712e82d6b9a8b9f5afd2d57ec01bf331695.",
+  "reads": [
+    {
+      "path": "AGENTS.md",
+      "displayed_spans": [
+        [
+          1,
+          120
+        ],
+        [
+          121,
+          233
+        ]
+      ],
+      "line_count": 233,
+      "sha256": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e",
+      "partial_file": false
+    },
+    {
+      "path": "ogz-meta/AGENTS.md",
+      "displayed_spans": [
+        [
+          1,
+          100
+        ],
+        [
+          101,
+          200
+        ],
+        [
+          201,
+          290
+        ],
+        [
+          291,
+          380
+        ],
+        [
+          381,
+          455
+        ],
+        [
+          456,
+          529
+        ]
+      ],
+      "line_count": 529,
+      "sha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+      "partial_file": false
+    },
+    {
+      "path": "ogz-meta/Alignment/README.md",
+      "displayed_spans": [
+        [
+          1,
+          100
+        ],
+        [
+          101,
+          175
+        ]
+      ],
+      "line_count": 175,
+      "sha256": "191391b82c7c5711cef7a2e443c64fc4e54b13258b4a7c736af2f82126cb7d15",
+      "partial_file": false
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-DOCTRINE-FABLE-LANE.md",
+      "displayed_spans": [
+        [
+          1,
+          81
+        ]
+      ],
+      "line_count": 81,
+      "sha256": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209",
+      "partial_file": false
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-RULINGS.md",
+      "displayed_spans": [
+        [
+          1,
+          49
+        ]
+      ],
+      "line_count": 49,
+      "sha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2",
+      "partial_file": false
+    },
+    {
+      "path": "trai_brain/mercury-bridge/README.md",
+      "displayed_spans": [
+        [
+          1,
+          100
+        ],
+        [
+          101,
+          200
+        ],
+        [
+          201,
+          287
+        ]
+      ],
+      "line_count": 287,
+      "sha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a",
+      "partial_file": false
+    },
+    {
+      "path": "mercury.ignore",
+      "displayed_spans": [
+        [
+          1,
+          53
+        ]
+      ],
+      "line_count": 53,
+      "sha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840",
+      "partial_file": false
+    },
+    {
+      "path": "ogz-meta/ROUTING.md",
+      "displayed_spans": [
+        [
+          1,
+          24
+        ]
+      ],
+      "line_count": 24,
+      "sha256": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647",
+      "partial_file": false
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-backtester/PAIR-PROMPT.md",
+      "displayed_spans": [
+        [
+          1,
+          49
+        ]
+      ],
+      "line_count": 49,
+      "sha256": "c37c38135c8347602efa3e82436ad712e82d6b9a8b9f5afd2d57ec01bf331695",
+      "partial_file": false
+    },
+    {
+      "path": "ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md",
+      "displayed_spans": [
+        [
+          1,
+          85
+        ],
+        [
+          86,
+          168
+        ],
+        [
+          234,
+          252
+        ]
+      ],
+      "line_count": 266,
+      "sha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+      "partial_file": true
+    }
+  ],
+  "coverage": {
+    "full_documents": 9,
+    "partial_documents": 1,
+    "displayed_lines": 1667
+  },
+  "git": {
+    "branch": "codex/archive-legacy-env",
+    "head": "d82db7e8903313f67f20aa18a65bc209fc609979",
+    "head_tree": "9d97ddc680c126a572555cd0b293b67aa70d3b3b",
+    "cached_diff": "empty",
+    "tracked_modifications": [
+      "CHANGELOG.md",
+      "config/internals.json",
+      "config/settings.json",
+      "core/ExitContractManager.js",
+      "core/OrderExecutor.js",
+      "core/StateManager.js",
+      "core/StrategyOrchestrator.js",
+      "core/TradingLoop.js",
+      "core/dto/DecisionLedgerSchema.js",
+      "foundation/ConfigLoader.js",
+      "modules/DonchianBreakout.js",
+      "modules/EMATrendRetest.js",
+      "modules/PropSafeEMAPullback.js",
+      "modules/RSI2MeanReversion.js",
+      "modules/TimeSeriesMomentum.js",
+      "ogzprime-ssl-server.js",
+      "test/mercury-astra-challenger.test.js",
+      "test/session-router-fail-safe.test.js",
+      "test/trade-replay-capture-contract.test.js",
+      "trai_brain/mercury-bridge/react-loop.js"
+    ]
+  },
+  "applied_constraints": [
+    "Read current production producers and consumers independently; historical narratives, parent baseline and peer findings remain excluded until freeze.",
+    "Fourth Shape: repair invalid-state producers; external boundary failures route detect/flatten/symbol halt/trace; do not propose internal invariant throws as repair.",
+    "One trade per asset across frames, strategies and directions. Broker-native configured frames; no local aggregation.",
+    "Two canonical configuration sources; verify actual current consumers. Normal sizing up to 5%, boosted up to 7.5%, later aggregate cap 25%; missing coefficients are questions.",
+    "Backtests never read learned banks. Isolated harvesting may write its own category. Preserve five bank categories.",
+    "Actual production-method probes only through scripts/test-isolated.py with synthetic fixtures; no host imports, new Jest suite, method-under-test mocks, timeout wrappers or output loss.",
+    "No application/configuration/runtime changes, credentials, PM2, provider/Mercury/network calls, installs, child agents, real state, private datasets or learned banks.",
+    "Only own assigned directory writable; parent owns CHANGELOG, repair proposals, comparison, staging, commits and push. No git write-tree or other Git mutations.",
+    "Mercury rules understood: one neutral behavior per sequential dispatch, production trigger/consequence/current evidence, independent first pass, same exchange and equal votes, full answers, 7750 tokens, no unrequested iteration cap, diagnose failed requests before retry, canonical exclusions preserved. Assignment does not authorize dispatch.",
+    "Source maps and limited executions do not certify complete parity. Report counted coverage, source identity, unresolved boundaries, actual receipts and source drift."
+  ],
+  "exposure": [
+    "App-supplied historical memory summary mentioned former runner/TSLA observations, configuration work, Mercury migration and SessionRouter. No memory files opened; no historical claim accepted as current behavior.",
+    "Required operating documents contain historical architecture claims and example backtest command names. They are not current behavior proof.",
+    "Initial Git status mistakenly included untracked names and was truncated; it exposed historical evidence-directory/fixture names including parent baseline. No contents opened. Corrected status suppressed untracked files. Five recent Git commit subjects were visible as bootstrap metadata."
+  ],
+  "phase1_actions": "Read-only operating-document reads and Git metadata only. No writes, tests, investigation, imports, providers or runtime operations before release.",
+  "conflict_resolution": "Current assignment explicitly postpones historical bootstrap reads; current selected branch and one-trade/native-frame rulings supersede older alternatives. Parent owns delivery despite general standing commit/push instruction."
+}

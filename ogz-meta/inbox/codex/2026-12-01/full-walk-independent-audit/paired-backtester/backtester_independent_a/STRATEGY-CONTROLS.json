@@ -1,0 +1,792 @@
+[
+  {
+    "strategy": "RSI",
+    "exit": {
+      "stopLossPercent": -0.8,
+      "takeProfitPercent": 1,
+      "trailingStopPercent": 0.6,
+      "trailingActivation": 0.8,
+      "maxHoldTimeMinutes": 240,
+      "useStructuralExits": false,
+      "minConfidence": 0.6,
+      "atrMinPercent": null,
+      "stopType": "percent",
+      "trailType": "percent",
+      "tpMode": "percent",
+      "maxHoldMode": "minutes",
+      "partialExit": {
+        "enabled": false,
+        "triggerR": 1,
+        "fraction": 0.5,
+        "remainderTrail": "atr"
+      },
+      "invalidationConditions": [
+        "rsi_exit_long"
+      ],
+      "_validated": "2026-03-20"
+    },
+    "entry": {
+      "period": 5,
+      "buyBelow": 35,
+      "exitAbove": 50,
+      "regimeMaFilter": {
+        "enabled": true,
+        "period": 200,
+        "timeframe": "trading"
+      },
+      "confidenceBase": 0.5,
+      "confidenceDepthRange": 15,
+      "confidenceDepthMultiplier": 0.4,
+      "maxConfidence": 0.9,
+      "confluenceBoost": {
+        "enabled": false,
+        "weight": 0
+      }
+    }
+  },
+  {
+    "strategy": "EMASMACrossover",
+    "exit": {
+      "stopLossPercent": -0.5,
+      "takeProfitPercent": 1,
+      "trailingStopPercent": 0.8,
+      "trailingActivation": 1,
+      "maxHoldTimeMinutes": 300,
+      "useStructuralExits": false,
+      "minConfidence": null,
+      "atrMinPercent": null,
+      "stopType": "percent",
+      "trailType": "percent",
+      "tpMode": "percent",
+      "maxHoldMode": "minutes",
+      "partialExit": {
+        "enabled": false,
+        "triggerR": 1,
+        "fraction": 0.5,
+        "remainderTrail": "atr"
+      },
+      "invalidationConditions": [
+        "ema_cross_reversal"
+      ],
+      "_validated": "2026-03-20"
+    },
+    "entry": {
+      "decayBars": 10,
+      "decayMinMultiplier": 0.6,
+      "velocityWindowBars": 5,
+      "velocityAtrPeriod": 14,
+      "velocityScale": 0.12,
+      "velocityMaxBoost": 0.12,
+      "velocityMaxPenalty": 0.18,
+      "elasticityMinAtr": 0.5,
+      "elasticityMaxAtr": 2.5,
+      "elasticityScale": 0.08,
+      "elasticityMaxBoost": 0.08,
+      "elasticityMaxPenalty": 0.25,
+      "baseConfidence": 0.4,
+      "confluenceWeight": 0.4,
+      "freshCrossoverBonusPerCross": 0.05,
+      "freshCrossoverBonusMax": 0.15,
+      "maxConfidence": 1,
+      "confluenceBoost": {
+        "enabled": false,
+        "weight": 0
+      }
+    }
+  },
+  {
+    "strategy": "MADynamicSR",
+    "exit": {
+      "stopLossPercent": -0.8,
+      "takeProfitPercent": 1,
+      "trailingStopPercent": 0.5,
+      "trailingActivation": 0.7,
+      "maxHoldTimeMinutes": 180,
+      "useStructuralExits": false,
+      "minConfidence": null,
+      "atrMinPercent": null,
+      "stopType": "percent",
+      "trailType": "percent",
+      "tpMode": "percent",
+      "maxHoldMode": "minutes",
+      "partialExit": {
+        "enabled": false,
+        "triggerR": 1,
+        "fraction": 0.5,
+        "remainderTrail": "atr"
+      },
+      "invalidationConditions": [],
+      "_validated": "2026-03-20"
+    },
+    "entry": {
+      "entryMaPeriod": 20,
+      "srMaPeriod": 200,
+      "touchZonePct": 0.6,
+      "srTestCount": 2,
+      "swingLookback": 3,
+      "srZonePct": 1,
+      "slopeLookback": 5,
+      "minSlopePct": 0.03,
+      "maxExtensionAtr": 2,
+      "atrPeriod": 14,
+      "patternPersistBars": 15,
+      "baseConfidence": 0.5,
+      "touchQualityWeight": 0.3,
+      "maxConfidence": 1,
+      "conditionFlags": {
+        "trendGate": true,
+        "approachSide": true,
+        "extension": true,
+        "firstTouchAfterParabolic": true,
+        "pullbackCooldown": true,
+        "confirmationCandle": true,
+        "srAlignment": true,
+        "structuralValidity": true
+      },
+      "approachRules": {
+        "allowLongFromAbove": true,
+        "allowLongFromBelowBullReclaim": false,
+        "allowLongFromBelowOutsideBull": false,
+        "allowShortFromBelow": true,
+        "allowShortFromAboveBearReclaim": false,
+        "allowShortFromAboveOutsideBear": false
+      },
+      "multipliers": {
+        "extensionMin": 0.7,
+        "extensionPenaltyScale": 0.12,
+        "firstTouchAfterParabolic": 0.7,
+        "pullbackCooldown": 0.6,
+        "confirmationAligned": 1.08,
+        "confirmationMissing": 0.9,
+        "confirmationConflict": 0.75,
+        "srAligned": 1.08,
+        "srMissing": 0.95,
+        "srWrongSide": 0.8,
+        "structuralValid": 1.05,
+        "structuralInvalid": 0.7
+      },
+      "structural": {
+        "atrBufferMultiplier": 1,
+        "rewardRiskTarget": 3,
+        "minRewardRisk": 1.5,
+        "minTakeProfitPct": 0.007
+      },
+      "confluenceBoost": {
+        "enabled": false,
+        "weight": 0
+      }
+    }
+  },
+  {
+    "strategy": "LiquiditySweep",
+    "exit": {
+      "stopLossPercent": -2,
+      "takeProfitPercent": 2.5,
+      "trailingStopPercent": 0.5,
+      "trailingActivation": 0.7,
+      "maxHoldTimeMinutes": 180,
+      "useStructuralExits": true,
+      "minConfidence": null,
+      "atrMinPercent": null,
+      "stopType": "percent",
+      "trailType": "percent",
+      "tpMode": "percent",
+      "maxHoldMode": "minutes",
+      "partialExit": {
+        "enabled": false,
+        "triggerR": 1,
+        "fraction": 0.5,
+        "remainderTrail": "atr"
+      },
+      "invalidationConditions": [],
+      "_validated": "2026-03-20"
+    },
+    "entry": {
+      "sweepLookbackBars": 50,
+      "sweepMinExtensionPct": 0.1,
+      "sweepExtensionBandMult": 5,
+      "atrMultiplier": 0.25,
+      "atrPeriod": 14,
+      "entryWindowMinutes": 90,
+      "openingRangeMinutes": 15,
+      "hammerBodyMaxPct": 0.35,
+      "hammerWickMinRatio": 2,
+      "engulfMinRatio": 1,
+      "stopBufferPct": 0.05,
+      "sessionOpenHour": 14,
+      "sessionOpenMinute": 30,
+      "weights": {
+        "manipCandle": 0.2,
+        "wickSweep": 0.15,
+        "sweepReject": 0.15,
+        "hammerPattern": 0.25,
+        "engulfPattern": 0.25
+      },
+      "confluenceBoost": {
+        "enabled": false,
+        "weight": 0
+      }
+    }
+  },
+  {
+    "strategy": "SmartMoneySweep",
+    "exit": {
+      "stopLossPercent": -0.3,
+      "takeProfitPercent": 1.5,
+      "trailingStopPercent": 0.5,
+      "trailingActivation": 0.5,
+      "maxHoldTimeMinutes": 900,
+      "useStructuralExits": true,
+      "minConfidence": null,
+      "atrMinPercent": null,
+      "stopType": "percent",
+      "trailType": "percent",
+      "tpMode": "percent",
+      "maxHoldMode": "minutes",
+      "partialExit": {
+        "enabled": false,
+        "triggerR": 1,
+        "fraction": 0.5,
+        "remainderTrail": "atr"
+      },
+      "invalidationConditions": []
+    },
+    "entry": {
+      "minimumHistoryBars": 30,
+      "vpDays": 5,
+      "vpBins": 50,
+      "valueAreaPct": 70,
+      "bodyWeightPct": 70,
+      "lvnPctile": 20,
+      "ivbMinutes": 30,
+      "cashSessionStartHour": 9,
+      "cashSessionStartMinute": 30,
+      "cashSessionEndHour": 16,
+      "cashSessionEndMinute": 0,
+      "volAvgLen": 20,
+      "absorbBodyPct": 35,
+      "absorbWickPct": 60,
+      "absorbVolMult": 1.2,
+      "initBodyPct": 60,
+      "absorbBodyProgPct": 50,
+      "absorbWickProgPct": 40,
+      "absorbVolProgMult": 0.9,
+      "initBodyProgPct": 45,
+      "cvdDivLen": 10,
+      "atrLen": 14,
+      "lowConvATRMult": 0.5,
+      "midConvATRMult": 1,
+      "highConvATRMult": 1.5,
+      "slBufferPct": 0.15,
+      "maxLossPct": 0.3,
+      "maxHoldBars": 60,
+      "useSessionFilter": true,
+      "validSessionStartHour": 9,
+      "validSessionStartMinute": 45,
+      "validSessionEndHour": 15,
+      "validSessionEndMinute": 45,
+      "vpRthOnly": true,
+      "vpLookbackBars": 0,
+      "sweepMaxOffset": 3,
+      "minConditionsGate": 0,
+      "tierHigh": 0.975,
+      "tierMid": 0.775,
+      "tierFloor": 0.625,
+      "breakHigh": 5,
+      "breakMid": 3,
+      "confidenceMode": "tiered",
+      "confluenceBoost": {
+        "enabled": false,
+        "weight": 0
+      }
+    }
+  },
+  {
+    "strategy": "OGZTPO",
+    "exit": {
+      "stopLossPercent": -2,
+      "takeProfitPercent": 2.5,
+      "trailingStopPercent": 0.6,
+      "trailingActivation": 0.8,
+      "maxHoldTimeMinutes": 240,
+      "useStructuralExits": false,
+      "minConfidence": null,
+      "atrMinPercent": null,
+      "stopType": "percent",
+      "trailType": "percent",
+      "tpMode": "percent",
+      "maxHoldMode": "minutes",
+      "partialExit": {
+        "enabled": false,
+        "triggerR": 1,
+        "fraction": 0.5,
+        "remainderTrail": "atr"
+      },
+      "invalidationConditions": []
+    },
+    "entry": {
+      "mode": "standard",
+      "dynamicSL": true,
+      "confluence": false,
+      "voteWeight": 0.25,
+      "adaptive": false,
+      "tpoLength": 20,
+      "normLength": 25,
+      "volLength": 20,
+      "lagBars": 4,
+      "maxHistory": 200,
+      "lastSignalTtlBars": 0,
+      "confluenceBonusStrength": 0.1,
+      "strengthConfidenceMultiplier": 10,
+      "dynamicLevelMultipliers": {
+        "conservative": 2,
+        "standard": 1.5,
+        "aggressive": 1
+      },
+      "modes": {
+        "conservative": {
+          "minStrength": 0.03,
+          "zoneRequired": true,
+          "voteMultiplier": 0.8
+        },
+        "standard": {
+          "minStrength": 0.02,
+          "zoneRequired": false,
+          "voteMultiplier": 1
+        },
+        "aggressive": {
+          "minStrength": 0.01,
+          "zoneRequired": false,
+          "voteMultiplier": 1.2
+        }
+      },
+      "confluenceBoost": {
+        "enabled": false,
+        "weight": 0
+      }
+    }
+  },
+  {
+    "strategy": "OpeningRangeBreakout",
+    "exit": {
+      "stopLossPercent": -2,
+      "takeProfitPercent": 2.5,
+      "trailingStopPercent": 0.6,
+      "trailingActivation": 0.8,
+      "maxHoldTimeMinutes": 180,
+      "useStructuralExits": true,
+      "minConfidence": null,
+      "atrMinPercent": null,
+      "stopType": "percent",
+      "trailType": "percent",
+      "tpMode": "percent",
+      "maxHoldMode": "minutes",
+      "partialExit": {
+        "enabled": false,
+        "triggerR": 1,
+        "fraction": 0.5,
+        "remainderTrail": "atr"
+      },
+      "invalidationConditions": [],
+      "stopBufferPct": 0.05,
+      "targetRR": 2
+    },
+    "entry": {
+      "sessionOpenHourUTC": 14,
+      "sessionOpenET": "09:30",
+      "sessionTimeZone": "America/New_York",
+      "orDurationMinutes": 15,
+      "orMinWidthAtr": 0,
+      "fvgScanBars": 10,
+      "minFVGPercent": 0.05,
+      "maxFVGPercent": 2,
+      "entryLevel": "top",
+      "confluenceBoost": {
+        "enabled": false,
+        "weight": 0
+      }
+    }
+  },
+  {
+    "strategy": "CandlePattern",
+    "exit": {
+      "stopLossPercent": -0.8,
+      "takeProfitPercent": 1,
+      "trailingStopPercent": 0.5,
+      "trailingActivation": 0.7,
+      "maxHoldTimeMinutes": 150,
+      "useStructuralExits": false,
+      "minConfidence": null,
+      "atrMinPercent": null,
+      "stopType": "percent",
+      "trailType": "percent",
+      "tpMode": "percent",
+      "maxHoldMode": "minutes",
+      "partialExit": {
+        "enabled": false,
+        "triggerR": 1,
+        "fraction": 0.5,
+        "remainderTrail": "atr"
+      },
+      "invalidationConditions": []
+    },
+    "entry": {
+      "confluenceBoost": {
+        "enabled": false,
+        "weight": 0
+      }
+    }
+  },
+  {
+    "strategy": "NoWickImbalance",
+    "exit": {
+      "stopLossPercent": -1.5,
+      "takeProfitPercent": 1.5,
+      "trailingStopPercent": null,
+      "trailingActivation": null,
+      "maxHoldTimeMinutes": 240,
+      "useStructuralExits": true,
+      "maxConcurrentEntries": 2,
+      "stopType": "percent",
+      "trailType": "percent",
+      "tpMode": "percent",
+      "maxHoldMode": "minutes",
+      "partialExit": {
+        "enabled": false,
+        "triggerR": 1,
+        "fraction": 0.5,
+        "remainderTrail": "terrain"
+      },
+      "scaleIn": {
+        "enabled": false,
+        "maxAdds": 0,
+        "addTriggerClass": "none",
+        "requireProfitConfirmation": true,
+        "aggregateRiskCap": 1,
+        "addSizingLadder": []
+      },
+      "minConfidence": null,
+      "atrMinPercent": null,
+      "stopLookbackBars": 10,
+      "stopBufferAtr": 0.1,
+      "targetRR": 1,
+      "invalidationConditions": [],
+      "_validated": null
+    },
+    "entry": {
+      "maxCandleAge": 9,
+      "swingLookback": 20,
+      "minBodyPercent": 0.3,
+      "entrySideWickMaxPct": 5,
+      "entryMode": "rejection",
+      "swingExtremeLookback": 20,
+      "almostTouchPct": 0.05,
+      "twinSplitEnabled": true,
+      "twinProximityBars": 1,
+      "confidence": 0.7,
+      "debug": false,
+      "confluenceBoost": {
+        "enabled": false,
+        "weight": 0
+      }
+    }
+  },
+  {
+    "strategy": "BreakRetest",
+    "exit": {
+      "stopLossPercent": -2,
+      "takeProfitPercent": 2.5,
+      "trailingStopPercent": 0.6,
+      "trailingActivation": 0.8,
+      "maxHoldTimeMinutes": 240,
+      "useStructuralExits": true,
+      "minConfidence": null,
+      "atrMinPercent": null,
+      "stopType": "percent",
+      "trailType": "percent",
+      "tpMode": "percent",
+      "maxHoldMode": "minutes",
+      "partialExit": {
+        "enabled": false,
+        "triggerR": 1,
+        "fraction": 0.5,
+        "remainderTrail": "atr"
+      },
+      "invalidationConditions": [],
+      "rewardRiskRatio": 1.5,
+      "stopBufferAtrMultiplier": 0.2,
+      "_validated": null
+    },
+    "entry": {
+      "sessionLookback": 96,
+      "srZonePct": 0.5,
+      "minLevelTests": 2,
+      "swingLookback": 5,
+      "breakConfirmPct": 0.15,
+      "minBreakerBodyRatio": 0.4,
+      "retestZonePct": 0.3,
+      "maxRetestWait": 20,
+      "minBattleCandles": 3,
+      "maxBattleCandles": 15,
+      "ntzMaxRangePct": 2,
+      "minimumHistoryBars": 30,
+      "recentBufferExtraBars": 50,
+      "atrPeriod": 14,
+      "keyLevelRefreshBars": 10,
+      "minimumLevelHistoryBars": 20,
+      "maxKeyLevels": 10,
+      "wickProximityFraction": 0.002,
+      "strongCandleAtrMultiplier": 0.5,
+      "minimumDefendingWicks": 2,
+      "secondaryTargetRiskMultiplier": 2.5,
+      "baseConfidence": 0.35,
+      "wickConfidencePerCount": 0.05,
+      "wickConfidenceMax": 0.15,
+      "engulfingConfidenceBoost": 0.15,
+      "strongCandleConfidenceBoost": 0.05,
+      "battleConfidenceOffsetBars": 2,
+      "battleConfidencePerBar": 0.03,
+      "battleConfidenceMax": 0.15,
+      "levelTestConfidencePerCount": 0.05,
+      "levelTestConfidenceMax": 0.1,
+      "maxConfidence": 0.9,
+      "invalidationThresholdMultiplier": 2,
+      "fibDistance": 0.5,
+      "fibBoostNormal": 0.08,
+      "fibBoostGolden": 0.12,
+      "confluenceBoost": {
+        "enabled": false,
+        "weight": 0
+      }
+    }
+  },
+  {
+    "strategy": "DonchianBreakout",
+    "exit": {
+      "stopLossPercent": -2.5,
+      "atrStopMult": 2.5,
+      "takeProfitPercent": null,
+      "tpAtrMultiple": null,
+      "trailingStopPercent": null,
+      "trailingActivation": null,
+      "trailAtrMult": null,
+      "trailChannelBars": 10,
+      "maxHoldTimeMinutes": null,
+      "partialExit": {
+        "enabled": false,
+        "triggerR": 1,
+        "fraction": 0.5,
+        "remainderTrail": "terrain"
+      },
+      "useStructuralExits": true,
+      "minConfidence": null,
+      "atrMinPercent": null,
+      "invalidationConditions": [
+        "donchian_channel_reentry"
+      ],
+      "_validated": null
+    },
+    "entry": {
+      "entryPeriod": 20,
+      "atrPeriod": 20,
+      "allowShorts": false,
+      "confluenceBoost": {
+        "enabled": false,
+        "weight": 0
+      }
+    }
+  },
+  {
+    "strategy": "PropSafeEMAPullback",
+    "exit": {
+      "stopLossPercent": -1.1,
+      "takeProfitPercent": 3.3,
+      "trailingStopPercent": 1.1,
+      "trailingActivation": 1.65,
+      "maxHoldTimeMinutes": 240,
+      "atrStopMult": 1.5,
+      "targetRR": 3,
+      "trailActivationR": 1.5,
+      "trailDistanceR": 1,
+      "useStructuralExits": false,
+      "minConfidence": 0.68,
+      "atrMinPercent": null,
+      "stopType": "percent",
+      "trailType": "percent",
+      "tpMode": "percent",
+      "maxHoldMode": "minutes",
+      "partialExit": {
+        "enabled": false,
+        "triggerR": 1,
+        "fraction": 0.5,
+        "remainderTrail": "atr"
+      },
+      "invalidationConditions": [],
+      "_validated": null
+    },
+    "entry": {
+      "fastEmaPeriod": 9,
+      "pullbackEmaPeriod": 21,
+      "trendEmaPeriod": 50,
+      "atrPeriod": 14,
+      "crossLookbackBars": 3,
+      "pullbackLookbackBars": 4,
+      "pullbackMinAtr": 0,
+      "pullbackMaxAtr": 1,
+      "confidenceBase": 0.62,
+      "confidenceTrendBonus": 0.06,
+      "confidencePullbackBonus": 0.08,
+      "confidenceConfirmationBonus": 0.08,
+      "confidenceFreshCrossBonus": 0.06,
+      "maxConfidence": 0.9,
+      "requireRth": true,
+      "rthStartET": "09:30",
+      "rthEndET": "16:00",
+      "sessionTimeZone": "America/New_York",
+      "allowShorts": false,
+      "confluenceBoost": {
+        "enabled": false,
+        "weight": 0
+      }
+    }
+  },
+  {
+    "strategy": "EMATrendRetest",
+    "exit": {
+      "stopLossPercent": -1,
+      "takeProfitPercent": 3,
+      "trailingStopPercent": 1,
+      "trailingActivation": 1.5,
+      "maxHoldTimeMinutes": 240,
+      "atrStopMult": 1.5,
+      "targetRR": 3,
+      "trailActivationR": 1.5,
+      "trailDistanceR": 1,
+      "useStructuralExits": false,
+      "minConfidence": 0.7,
+      "atrMinPercent": null,
+      "stopType": "percent",
+      "trailType": "percent",
+      "tpMode": "percent",
+      "maxHoldMode": "minutes",
+      "partialExit": {
+        "enabled": false,
+        "triggerR": 1,
+        "fraction": 0.5,
+        "remainderTrail": "atr"
+      },
+      "invalidationConditions": [],
+      "_validated": null
+    },
+    "entry": {
+      "emaPeriods": "9,20,21,50,100,200",
+      "atrPeriod": 14,
+      "slopeLookbackBars": 5,
+      "minSlopePct": 0.03,
+      "retestLookbackBars": 4,
+      "touchZoneAtr": 0.35,
+      "closeAwayAtr": 0.12,
+      "maxExtensionAtr": 2.5,
+      "confidenceBase": 0.58,
+      "confidenceSlopeBonus": 0.08,
+      "confidenceRetestBonus": 0.12,
+      "confidenceConfirmationBonus": 0.08,
+      "maxConfidence": 0.88,
+      "requireRth": true,
+      "rthStartET": "09:30",
+      "rthEndET": "16:00",
+      "sessionTimeZone": "America/New_York",
+      "allowShorts": false,
+      "confluenceBoost": {
+        "enabled": false,
+        "weight": 0
+      }
+    }
+  },
+  {
+    "strategy": "RSI2MeanReversion",
+    "exit": {
+      "stopLossPercent": -1,
+      "takeProfitPercent": 1.5,
+      "trailingStopPercent": 0.6,
+      "trailingActivation": 0.8,
+      "maxHoldTimeMinutes": 240,
+      "useStructuralExits": false,
+      "minConfidence": 0.62,
+      "atrMinPercent": null,
+      "rsiPeriod": 2,
+      "rsiExitLong": 80,
+      "stopType": "percent",
+      "trailType": "percent",
+      "tpMode": "percent",
+      "maxHoldMode": "minutes",
+      "partialExit": {
+        "enabled": false,
+        "triggerR": 1,
+        "fraction": 0.5,
+        "remainderTrail": "atr"
+      },
+      "invalidationConditions": [
+        "rsi2_exit_long",
+        "regime_change"
+      ],
+      "_validated": null
+    },
+    "entry": {
+      "rsiPeriod": 2,
+      "rsiEntry": 10,
+      "rsiEntryOB": 95,
+      "trendPeriod": 200,
+      "allowShorts": false,
+      "confidenceBase": 0.5,
+      "confidenceDepthMultiplier": 0.4,
+      "maxConfidence": 0.9,
+      "confluenceBoost": {
+        "enabled": false,
+        "weight": 0
+      }
+    }
+  },
+  {
+    "strategy": "TimeSeriesMomentum",
+    "exit": {
+      "stopLossPercent": -2,
+      "stopType": "atr",
+      "atrStopMult": 2,
+      "takeProfitPercent": null,
+      "tpAtrMultiple": null,
+      "trailingStopPercent": null,
+      "trailingActivation": null,
+      "trailAtrMult": 2,
+      "trailChannelBars": null,
+      "maxHoldTimeMinutes": null,
+      "useStructuralExits": false,
+      "partialExit": {
+        "enabled": false,
+        "triggerR": 1,
+        "fraction": 0.5,
+        "remainderTrail": "atr"
+      },
+      "minConfidence": 0.6,
+      "atrMinPercent": null,
+      "invalidationConditions": [
+        "tsm_return_flip"
+      ],
+      "_validated": null
+    },
+    "entry": {
+      "lookback": 100,
+      "trendPeriod": 200,
+      "atrPeriod": 14,
+      "minReturn": 0,
+      "allowShorts": false,
+      "confidenceBase": 0.5,
+      "confidenceReturnMultiplier": 4,
+      "maxConfidence": 0.85,
+      "confluenceBoost": {
+        "enabled": false,
+        "weight": 0
+      }
+    }
+  }
+]

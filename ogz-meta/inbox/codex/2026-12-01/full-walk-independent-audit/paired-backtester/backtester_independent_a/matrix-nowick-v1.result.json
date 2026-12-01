@@ -1,0 +1,13 @@
+{
+  "command": [
+    "/usr/bin/node",
+    "/opt/ogzprime/OGZPMLV2/tools/matrix-sweep.js",
+    "--solo=NoWickImbalance",
+    "--conf",
+    "--data",
+    "/tmp/independent-a-matrix/alpaca-TSLA-15m-synthetic.json",
+    "--fee-profile=ttp_real",
+    "--output-dir=/tmp/independent-a-matrix/reports"
+  ],
+  "status": 1
+}

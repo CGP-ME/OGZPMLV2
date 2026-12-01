@@ -1,0 +1,21 @@
+{
+  "name": "replay-v3",
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-backtester/backtester_independent_a/fixtures/replay-v3.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-backtester/backtester_independent_a/fixtures/state-observer-v1.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-backtester/backtester_independent_a/fixtures/replay-v3.cjs"
+  ],
+  "fixtureSha256": "b5c138a61ee1359448e5776795c1c8595872d56db8b5444298ce5ce4b27de656",
+  "observerSha256": "15492017d92f2745bac5d69db42a45059c068b03784461cdeb5f4161b345875e",
+  "startedUtc": "2026-12-01T08:40:11.764622+00:00",
+  "endedUtc": "2026-12-01T08:40:15.273391+00:00",
+  "exitCode": 0,
+  "stdoutBytes": 505406,
+  "stderrBytes": 94
+}

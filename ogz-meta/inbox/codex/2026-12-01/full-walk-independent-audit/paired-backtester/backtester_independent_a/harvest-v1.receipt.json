@@ -1,0 +1,17 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-backtester/backtester_independent_a/fixtures/harvest-v1.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-backtester/backtester_independent_a/fixtures/harvest-v1.cjs"
+  ],
+  "fixtureSha256": {
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-backtester/backtester_independent_a/fixtures/harvest-v1.cjs": "e863bdda987426d3530b424a57615c43db4c1842a9b0cbfc7271e9b678a87911"
+  },
+  "startedUtc": "2026-12-01T08:30:15.281042+00:00",
+  "finishedUtc": "2026-12-01T08:30:15.902768+00:00",
+  "exitCode": 0
+}

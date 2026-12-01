@@ -1,0 +1,1443 @@
+{
+  "writtenUtc": "2026-12-01T09:10:42.616886+00:00",
+  "root": "/opt/ogzprime/OGZPMLV2",
+  "sourceReadLog": "source-reads.jsonl",
+  "readSpanMeaning": "Requested displayed spans; overlapping/recovery reads are retained. Required operating-document truncation was recovered and accepted by parent in ALIGNMENT.json. Technical partial reads are partial; semantic JSON selections are not full line reads. Search-only exposures and depth limitations are in EVIDENCE/EXPOSURES.",
+  "sources": [
+    {
+      "path": "backtest.ps1",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/backtest.ps1",
+      "sha256": "0b815589e2cc8dea9ea488f58c23138f2a6ec88ec9d3b8340f95318dfe492d07",
+      "bytes": 4690,
+      "lineCount": 106,
+      "firstReadUtc": "2026-12-01T08:31:59.254259+00:00",
+      "lastReadUtc": "2026-12-01T08:31:59.254259+00:00",
+      "observedReadHashes": [
+        "0b815589e2cc8dea9ea488f58c23138f2a6ec88ec9d3b8340f95318dfe492d07"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          1,
+          106
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "0b815589e2cc8dea9ea488f58c23138f2a6ec88ec9d3b8340f95318dfe492d07"
+    },
+    {
+      "path": "backtest.sh",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/backtest.sh",
+      "sha256": "9ab864e542adec22b82f534faea826a3e58c47a14f3ada942bd1080405ed900b",
+      "bytes": 4272,
+      "lineCount": 121,
+      "firstReadUtc": "2026-12-01T08:31:59.330464+00:00",
+      "lastReadUtc": "2026-12-01T08:31:59.330464+00:00",
+      "observedReadHashes": [
+        "9ab864e542adec22b82f534faea826a3e58c47a14f3ada942bd1080405ed900b"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          1,
+          121
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "9ab864e542adec22b82f534faea826a3e58c47a14f3ada942bd1080405ed900b"
+    },
+    {
+      "path": "backtest/OptimizedBacktestEngine.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/backtest/OptimizedBacktestEngine.js",
+      "sha256": "054de1f67f48ecf5a29b202370fb89e0593cb0a6a219114eef32fa075d6d4199",
+      "bytes": 13353,
+      "lineCount": 386,
+      "firstReadUtc": "2026-12-01T08:25:09.121372+00:00",
+      "lastReadUtc": "2026-12-01T08:31:14.160595+00:00",
+      "observedReadHashes": [
+        "054de1f67f48ecf5a29b202370fb89e0593cb0a6a219114eef32fa075d6d4199"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          1,
+          210
+        ],
+        [
+          210,
+          386
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "054de1f67f48ecf5a29b202370fb89e0593cb0a6a219114eef32fa075d6d4199"
+    },
+    {
+      "path": "backtest/backtest-api.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/backtest/backtest-api.js",
+      "sha256": "42e709f3f9daabdb8bbdbc52bc44f490d7065f64c57879d9c2f8a6548be27b97",
+      "bytes": 21974,
+      "lineCount": 798,
+      "firstReadUtc": "2026-12-01T08:24:59.358888+00:00",
+      "lastReadUtc": "2026-12-01T08:43:17.618296+00:00",
+      "observedReadHashes": [
+        "42e709f3f9daabdb8bbdbc52bc44f490d7065f64c57879d9c2f8a6548be27b97"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          15,
+          220
+        ],
+        [
+          218,
+          335
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "42e709f3f9daabdb8bbdbc52bc44f490d7065f64c57879d9c2f8a6548be27b97"
+    },
+    {
+      "path": "config/internals.json",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/config/internals.json",
+      "sha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "bytes": 104035,
+      "lineCount": 2939,
+      "firstReadUtc": "2026-12-01T08:14:17.937682+00:00",
+      "lastReadUtc": "2026-12-01T08:14:17.937682+00:00",
+      "observedReadHashes": [
+        "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b"
+      ],
+      "requestedDisplayedSpans": [],
+      "semanticJsonSelections": [
+        [
+          "tooling.parallelBacktest",
+          "tooling.matrixSweep",
+          "backtest",
+          "paths"
+        ]
+      ],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b"
+    },
+    {
+      "path": "config/settings.json",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/config/settings.json",
+      "sha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+      "bytes": 136721,
+      "lineCount": 3931,
+      "firstReadUtc": "2026-12-01T08:14:17.936792+00:00",
+      "lastReadUtc": "2026-12-01T08:14:17.936792+00:00",
+      "observedReadHashes": [
+        "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f"
+      ],
+      "requestedDisplayedSpans": [],
+      "semanticJsonSelections": [
+        [
+          "launchProfiles",
+          "tuningProfiles",
+          "feeProfiles",
+          "execution",
+          "features",
+          "strategies",
+          "confidence",
+          "positionSizing",
+          "filters",
+          "orchestrator",
+          "strategyBehavior",
+          "trai",
+          "pid"
+        ]
+      ],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f"
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/BacktestRecorder.js",
+      "sha256": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6",
+      "bytes": 34726,
+      "lineCount": 807,
+      "firstReadUtc": "2026-12-01T08:22:44.093107+00:00",
+      "lastReadUtc": "2026-12-01T08:45:59.663482+00:00",
+      "observedReadHashes": [
+        "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          155,
+          365
+        ],
+        [
+          1,
+          158
+        ],
+        [
+          438,
+          570
+        ],
+        [
+          570,
+          670
+        ],
+        [
+          488,
+          513
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6"
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/BacktestRunner.js",
+      "sha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e",
+      "bytes": 27598,
+      "lineCount": 580,
+      "firstReadUtc": "2026-12-01T08:12:11.908078+00:00",
+      "lastReadUtc": "2026-12-01T08:45:06.819717+00:00",
+      "observedReadHashes": [
+        "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          1,
+          220
+        ],
+        [
+          221,
+          420
+        ],
+        [
+          421,
+          580
+        ],
+        [
+          58,
+          99
+        ],
+        [
+          210,
+          344
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e"
+    },
+    {
+      "path": "core/CandleAggregator.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/CandleAggregator.js",
+      "sha256": "905ebcd54e300cf3679d250e2e4c3ba93114f62ccf0325a47bc2177807f91a8a",
+      "bytes": 6600,
+      "lineCount": 230,
+      "firstReadUtc": "2026-12-01T08:21:34.413242+00:00",
+      "lastReadUtc": "2026-12-01T08:21:34.413242+00:00",
+      "observedReadHashes": [
+        "905ebcd54e300cf3679d250e2e4c3ba93114f62ccf0325a47bc2177807f91a8a"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          1,
+          230
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "905ebcd54e300cf3679d250e2e4c3ba93114f62ccf0325a47bc2177807f91a8a"
+    },
+    {
+      "path": "core/CandleProcessor.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/CandleProcessor.js",
+      "sha256": "ee750ecee3ea9bffea57687ba3470a9c9b336b4677c2fc7ffda0cab39f88ddd9",
+      "bytes": 56356,
+      "lineCount": 1266,
+      "firstReadUtc": "2026-12-01T08:21:34.453957+00:00",
+      "lastReadUtc": "2026-12-01T08:45:16.520625+00:00",
+      "observedReadHashes": [
+        "ee750ecee3ea9bffea57687ba3470a9c9b336b4677c2fc7ffda0cab39f88ddd9"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          400,
+          605
+        ],
+        [
+          900,
+          1138
+        ],
+        [
+          506,
+          553
+        ],
+        [
+          1084,
+          1138
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "ee750ecee3ea9bffea57687ba3470a9c9b336b4677c2fc7ffda0cab39f88ddd9"
+    },
+    {
+      "path": "core/EnhancedPatternRecognition.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/EnhancedPatternRecognition.js",
+      "sha256": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+      "bytes": 28324,
+      "lineCount": 785,
+      "firstReadUtc": "2026-12-01T08:23:43.364550+00:00",
+      "lastReadUtc": "2026-12-01T08:23:43.364550+00:00",
+      "observedReadHashes": [
+        "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          373,
+          515
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e"
+    },
+    {
+      "path": "core/EvalRuleEngine.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/EvalRuleEngine.js",
+      "sha256": "4d6c6418914f9da34212333750e2a3955ccbd836d1c9dadf27b61f7a5b7a0413",
+      "bytes": 26552,
+      "lineCount": 752,
+      "firstReadUtc": "2026-12-01T08:43:17.073181+00:00",
+      "lastReadUtc": "2026-12-01T08:43:17.201537+00:00",
+      "observedReadHashes": [
+        "4d6c6418914f9da34212333750e2a3955ccbd836d1c9dadf27b61f7a5b7a0413"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          1,
+          45
+        ],
+        [
+          107,
+          188
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "4d6c6418914f9da34212333750e2a3955ccbd836d1c9dadf27b61f7a5b7a0413"
+    },
+    {
+      "path": "core/ExitContractManager.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/ExitContractManager.js",
+      "sha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+      "bytes": 47411,
+      "lineCount": 1111,
+      "firstReadUtc": "2026-12-01T08:25:50.857671+00:00",
+      "lastReadUtc": "2026-12-01T08:25:50.857671+00:00",
+      "observedReadHashes": [
+        "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          329,
+          439
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf"
+    },
+    {
+      "path": "core/FeeModel.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/FeeModel.js",
+      "sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "bytes": 5238,
+      "lineCount": 174,
+      "firstReadUtc": "2026-12-01T08:23:21.140969+00:00",
+      "lastReadUtc": "2026-12-01T08:23:21.140969+00:00",
+      "observedReadHashes": [
+        "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          1,
+          174
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/OrderExecutor.js",
+      "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+      "bytes": 267123,
+      "lineCount": 5835,
+      "firstReadUtc": "2026-12-01T08:22:03.416448+00:00",
+      "lastReadUtc": "2026-12-01T08:42:17.015855+00:00",
+      "observedReadHashes": [
+        "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          3180,
+          3415
+        ],
+        [
+          2578,
+          2650
+        ],
+        [
+          1750,
+          1815
+        ],
+        [
+          4630,
+          4790
+        ],
+        [
+          2040,
+          2140
+        ],
+        [
+          3390,
+          3532
+        ],
+        [
+          2880,
+          2955
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76"
+    },
+    {
+      "path": "core/PIDController.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/PIDController.js",
+      "sha256": "0547d70f57b72b1a6f44ea5562a4d21036c4b31bdd4bb24711e7959ac93213d4",
+      "bytes": 12470,
+      "lineCount": 378,
+      "firstReadUtc": "2026-12-01T08:39:22.607051+00:00",
+      "lastReadUtc": "2026-12-01T08:39:22.607051+00:00",
+      "observedReadHashes": [
+        "0547d70f57b72b1a6f44ea5562a4d21036c4b31bdd4bb24711e7959ac93213d4"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          1,
+          175
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "0547d70f57b72b1a6f44ea5562a4d21036c4b31bdd4bb24711e7959ac93213d4"
+    },
+    {
+      "path": "core/PerformanceAnalyzer.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/PerformanceAnalyzer.js",
+      "sha256": "c7c39eca75304124e1f9f197d0cd885759115dc7b3ade45c1ba0c5a5b8214ab2",
+      "bytes": 43881,
+      "lineCount": 1175,
+      "firstReadUtc": "2026-12-01T08:46:48.061139+00:00",
+      "lastReadUtc": "2026-12-01T08:46:48.061139+00:00",
+      "observedReadHashes": [
+        "c7c39eca75304124e1f9f197d0cd885759115dc7b3ade45c1ba0c5a5b8214ab2"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          1018,
+          1078
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "c7c39eca75304124e1f9f197d0cd885759115dc7b3ade45c1ba0c5a5b8214ab2"
+    },
+    {
+      "path": "core/ProfitExitPlanner.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/ProfitExitPlanner.js",
+      "sha256": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3",
+      "bytes": 12233,
+      "lineCount": 338,
+      "firstReadUtc": "2026-12-01T08:41:46.125385+00:00",
+      "lastReadUtc": "2026-12-01T08:41:46.125385+00:00",
+      "observedReadHashes": [
+        "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          1,
+          155
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3"
+    },
+    {
+      "path": "core/SessionRouter.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/SessionRouter.js",
+      "sha256": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563",
+      "bytes": 84696,
+      "lineCount": 2032,
+      "firstReadUtc": "2026-12-01T08:25:50.835056+00:00",
+      "lastReadUtc": "2026-12-01T08:25:50.835056+00:00",
+      "observedReadHashes": [
+        "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          288,
+          350
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563"
+    },
+    {
+      "path": "core/StateManager.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/StateManager.js",
+      "sha256": "9eb964c9622d1b4ec899b70fb4c84202e165d2a228dc65e3d047bd2d84ecccaf",
+      "bytes": 208898,
+      "lineCount": 5114,
+      "firstReadUtc": "2026-12-01T08:22:44.120600+00:00",
+      "lastReadUtc": "2026-12-01T08:45:16.746974+00:00",
+      "observedReadHashes": [
+        "9eb964c9622d1b4ec899b70fb4c84202e165d2a228dc65e3d047bd2d84ecccaf"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          1648,
+          1849
+        ],
+        [
+          675,
+          740
+        ],
+        [
+          1710,
+          1758
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "9eb964c9622d1b4ec899b70fb4c84202e165d2a228dc65e3d047bd2d84ecccaf"
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/StrategyOrchestrator.js",
+      "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+      "bytes": 136510,
+      "lineCount": 3121,
+      "firstReadUtc": "2026-12-01T08:21:53.551736+00:00",
+      "lastReadUtc": "2026-12-01T08:45:51.632649+00:00",
+      "observedReadHashes": [
+        "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          2270,
+          2435
+        ],
+        [
+          2500,
+          2892
+        ],
+        [
+          2885,
+          2985
+        ],
+        [
+          1535,
+          1750
+        ],
+        [
+          1790,
+          1970
+        ],
+        [
+          1970,
+          2210
+        ],
+        [
+          1750,
+          1789
+        ],
+        [
+          2395,
+          2440
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c"
+    },
+    {
+      "path": "core/SymbolTradingContext.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/SymbolTradingContext.js",
+      "sha256": "b51a97564d335c1d1687f58de52abeadf80603ecc93def6f9d4792c7c73e117f",
+      "bytes": 7557,
+      "lineCount": 135,
+      "firstReadUtc": "2026-12-01T08:41:36.642680+00:00",
+      "lastReadUtc": "2026-12-01T08:41:36.642680+00:00",
+      "observedReadHashes": [
+        "b51a97564d335c1d1687f58de52abeadf80603ecc93def6f9d4792c7c73e117f"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          1,
+          135
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "b51a97564d335c1d1687f58de52abeadf80603ecc93def6f9d4792c7c73e117f"
+    },
+    {
+      "path": "core/TRAIDecisionModule.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/TRAIDecisionModule.js",
+      "sha256": "b0f50bb1a43f353ce8608812815a24dc5a35f335bf69a08500b508b32209d701",
+      "bytes": 48851,
+      "lineCount": 1195,
+      "firstReadUtc": "2026-12-01T08:23:43.322699+00:00",
+      "lastReadUtc": "2026-12-01T08:23:43.322699+00:00",
+      "observedReadHashes": [
+        "b0f50bb1a43f353ce8608812815a24dc5a35f335bf69a08500b508b32209d701"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          32,
+          184
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "b0f50bb1a43f353ce8608812815a24dc5a35f335bf69a08500b508b32209d701"
+    },
+    {
+      "path": "core/TRAIPatternIntegration.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/TRAIPatternIntegration.js",
+      "sha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+      "bytes": 7940,
+      "lineCount": 243,
+      "firstReadUtc": "2026-12-01T08:28:20.864529+00:00",
+      "lastReadUtc": "2026-12-01T08:28:20.864529+00:00",
+      "observedReadHashes": [
+        "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          1,
+          235
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/TradingLoop.js",
+      "sha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e",
+      "bytes": 101360,
+      "lineCount": 2312,
+      "firstReadUtc": "2026-12-01T08:21:11.451566+00:00",
+      "lastReadUtc": "2026-12-01T08:45:16.635490+00:00",
+      "observedReadHashes": [
+        "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          1010,
+          1210
+        ],
+        [
+          1250,
+          1555
+        ],
+        [
+          1830,
+          2115
+        ],
+        [
+          2145,
+          2177
+        ],
+        [
+          1550,
+          1765
+        ],
+        [
+          1017,
+          1047
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e"
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/UnifiedPatternMemory.js",
+      "sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+      "bytes": 48335,
+      "lineCount": 1210,
+      "firstReadUtc": "2026-12-01T08:22:26.410812+00:00",
+      "lastReadUtc": "2026-12-01T08:22:26.444844+00:00",
+      "observedReadHashes": [
+        "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          165,
+          267
+        ],
+        [
+          724,
+          858
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712"
+    },
+    {
+      "path": "core/indicators/IndicatorEngine.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/indicators/IndicatorEngine.js",
+      "sha256": "1d144ca06465809b222295d2fa7239f85442fbbdced854f9b2e4c57106392bf9",
+      "bytes": 57706,
+      "lineCount": 1680,
+      "firstReadUtc": "2026-12-01T08:41:45.837332+00:00",
+      "lastReadUtc": "2026-12-01T08:41:45.969951+00:00",
+      "observedReadHashes": [
+        "1d144ca06465809b222295d2fa7239f85442fbbdced854f9b2e4c57106392bf9"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          37,
+          125
+        ],
+        [
+          209,
+          406
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "1d144ca06465809b222295d2fa7239f85442fbbdced854f9b2e4c57106392bf9"
+    },
+    {
+      "path": "core/persistent_llm_client.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/persistent_llm_client.js",
+      "sha256": "fe775717cd69489036a244d890d5c50ec5daf2d27f75a2b8f228234a9e5b6039",
+      "bytes": 30014,
+      "lineCount": 828,
+      "firstReadUtc": "2026-12-01T08:25:09.057954+00:00",
+      "lastReadUtc": "2026-12-01T08:25:09.057954+00:00",
+      "observedReadHashes": [
+        "fe775717cd69489036a244d890d5c50ec5daf2d27f75a2b8f228234a9e5b6039"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          1,
+          180
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "fe775717cd69489036a244d890d5c50ec5daf2d27f75a2b8f228234a9e5b6039"
+    },
+    {
+      "path": "core/trai_core.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/core/trai_core.js",
+      "sha256": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810",
+      "bytes": 46423,
+      "lineCount": 1132,
+      "firstReadUtc": "2026-12-01T08:24:59.347799+00:00",
+      "lastReadUtc": "2026-12-01T08:24:59.347799+00:00",
+      "observedReadHashes": [
+        "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          54,
+          180
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/foundation/ConfigLoader.js",
+      "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "bytes": 267123,
+      "lineCount": 4658,
+      "firstReadUtc": "2026-12-01T08:15:43.796384+00:00",
+      "lastReadUtc": "2026-12-01T08:46:48.487919+00:00",
+      "observedReadHashes": [
+        "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          824,
+          1035
+        ],
+        [
+          2190,
+          2305
+        ],
+        [
+          2498,
+          2548
+        ],
+        [
+          660,
+          824
+        ],
+        [
+          963,
+          984
+        ],
+        [
+          2251,
+          2292
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b"
+    },
+    {
+      "path": "modules/EMATrendRetest.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/modules/EMATrendRetest.js",
+      "sha256": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3",
+      "bytes": 12638,
+      "lineCount": 348,
+      "firstReadUtc": "2026-12-01T08:41:37.153490+00:00",
+      "lastReadUtc": "2026-12-01T08:41:37.153490+00:00",
+      "observedReadHashes": [
+        "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          295,
+          340
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3"
+    },
+    {
+      "path": "modules/MultiTimeframeAdapter.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/modules/MultiTimeframeAdapter.js",
+      "sha256": "18fb966ad5e34782e24e7bc86e9b020f5a7cc647f2937ef57ec6c54a00f36e0a",
+      "bytes": 21525,
+      "lineCount": 519,
+      "firstReadUtc": "2026-12-01T08:22:18.287384+00:00",
+      "lastReadUtc": "2026-12-01T08:22:18.287384+00:00",
+      "observedReadHashes": [
+        "18fb966ad5e34782e24e7bc86e9b020f5a7cc647f2937ef57ec6c54a00f36e0a"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          72,
+          294
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "18fb966ad5e34782e24e7bc86e9b020f5a7cc647f2937ef57ec6c54a00f36e0a"
+    },
+    {
+      "path": "modules/PropSafeEMAPullback.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/modules/PropSafeEMAPullback.js",
+      "sha256": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1",
+      "bytes": 14012,
+      "lineCount": 365,
+      "firstReadUtc": "2026-12-01T08:41:37.014090+00:00",
+      "lastReadUtc": "2026-12-01T08:41:37.014090+00:00",
+      "observedReadHashes": [
+        "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          305,
+          355
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1"
+    },
+    {
+      "path": "modules/TimeSeriesMomentum.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/modules/TimeSeriesMomentum.js",
+      "sha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+      "bytes": 7594,
+      "lineCount": 178,
+      "firstReadUtc": "2026-12-01T08:41:36.879580+00:00",
+      "lastReadUtc": "2026-12-01T08:41:36.879580+00:00",
+      "observedReadHashes": [
+        "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          125,
+          170
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367"
+    },
+    {
+      "path": "package.json",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/package.json",
+      "sha256": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d",
+      "bytes": 3014,
+      "lineCount": 85,
+      "firstReadUtc": "2026-12-01T08:11:45.699154+00:00",
+      "lastReadUtc": "2026-12-01T08:11:45.699154+00:00",
+      "observedReadHashes": [
+        "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          1,
+          85
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "eb9038d2fcbf61fc38af4c46346679ff92e0c05bed58f929c17bcdc8b1e62f3d"
+    },
+    {
+      "path": "public/command-center.html",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/public/command-center.html",
+      "sha256": "6bcaf43a6bf873c085a53851be362d6e7bc570fffd7e547e1481d0a9c7114fd2",
+      "bytes": 42739,
+      "lineCount": 705,
+      "firstReadUtc": "2026-12-01T08:31:14.186941+00:00",
+      "lastReadUtc": "2026-12-01T08:45:59.811107+00:00",
+      "observedReadHashes": [
+        "6bcaf43a6bf873c085a53851be362d6e7bc570fffd7e547e1481d0a9c7114fd2"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          157,
+          265
+        ],
+        [
+          262,
+          305
+        ],
+        [
+          200,
+          276
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "6bcaf43a6bf873c085a53851be362d6e7bc570fffd7e547e1481d0a9c7114fd2"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/run-empire-v2.js",
+      "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+      "bytes": 190935,
+      "lineCount": 4050,
+      "firstReadUtc": "2026-12-01T08:14:01.242475+00:00",
+      "lastReadUtc": "2026-12-01T08:43:17.330461+00:00",
+      "observedReadHashes": [
+        "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          1,
+          180
+        ],
+        [
+          620,
+          880
+        ],
+        [
+          881,
+          1165
+        ],
+        [
+          1041,
+          1165
+        ],
+        [
+          881,
+          1040
+        ],
+        [
+          1207,
+          1489
+        ],
+        [
+          1980,
+          2138
+        ],
+        [
+          3270,
+          3385
+        ],
+        [
+          3625,
+          3675
+        ],
+        [
+          2560,
+          2655
+        ],
+        [
+          1318,
+          1365
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8"
+    },
+    {
+      "path": "scripts/fetch-stock-data.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/scripts/fetch-stock-data.js",
+      "sha256": "5623f30bdafad8a3f1989b2cd0e8661c9d88f75abdbb50302a86508d501d7f14",
+      "bytes": 9240,
+      "lineCount": 262,
+      "firstReadUtc": "2026-12-01T08:28:42.996661+00:00",
+      "lastReadUtc": "2026-12-01T08:46:36.777142+00:00",
+      "observedReadHashes": [
+        "5623f30bdafad8a3f1989b2cd0e8661c9d88f75abdbb50302a86508d501d7f14"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          1,
+          215
+        ],
+        [
+          210,
+          262
+        ],
+        [
+          76,
+          150
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "5623f30bdafad8a3f1989b2cd0e8661c9d88f75abdbb50302a86508d501d7f14"
+    },
+    {
+      "path": "scripts/test-isolated.py",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/scripts/test-isolated.py",
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "bytes": 6207,
+      "lineCount": 114,
+      "firstReadUtc": "2026-12-01T08:14:01.254719+00:00",
+      "lastReadUtc": "2026-12-01T08:14:01.254719+00:00",
+      "observedReadHashes": [
+        "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          1,
+          114
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+    },
+    {
+      "path": "start-ogzprime.sh",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/start-ogzprime.sh",
+      "sha256": "d4af8a3e48dbd13a18b79f022ede0f7dbbb237d36339d3259675999d4cbded1c",
+      "bytes": 2033,
+      "lineCount": 49,
+      "firstReadUtc": "2026-12-01T08:31:59.291416+00:00",
+      "lastReadUtc": "2026-12-01T08:31:59.291416+00:00",
+      "observedReadHashes": [
+        "d4af8a3e48dbd13a18b79f022ede0f7dbbb237d36339d3259675999d4cbded1c"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          1,
+          49
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "d4af8a3e48dbd13a18b79f022ede0f7dbbb237d36339d3259675999d4cbded1c"
+    },
+    {
+      "path": "tools/backtest-matrix.py",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/tools/backtest-matrix.py",
+      "sha256": "6fc4d360cdbe4e3749b9fe7e7bbef5a187509c2ed35f36e4b9df94ec48d09ad8",
+      "bytes": 44582,
+      "lineCount": 745,
+      "firstReadUtc": "2026-12-01T08:12:25.308327+00:00",
+      "lastReadUtc": "2026-12-01T08:12:43.787344+00:00",
+      "observedReadHashes": [
+        "6fc4d360cdbe4e3749b9fe7e7bbef5a187509c2ed35f36e4b9df94ec48d09ad8"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          1,
+          230
+        ],
+        [
+          231,
+          460
+        ],
+        [
+          461,
+          745
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "6fc4d360cdbe4e3749b9fe7e7bbef5a187509c2ed35f36e4b9df94ec48d09ad8"
+    },
+    {
+      "path": "tools/backtest-worker-env.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/tools/backtest-worker-env.js",
+      "sha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+      "bytes": 9580,
+      "lineCount": 235,
+      "firstReadUtc": "2026-12-01T08:12:11.924644+00:00",
+      "lastReadUtc": "2026-12-01T08:46:48.335807+00:00",
+      "observedReadHashes": [
+        "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          1,
+          235
+        ],
+        [
+          80,
+          158
+        ],
+        [
+          130,
+          158
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473"
+    },
+    {
+      "path": "tools/campaign-integrity.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/tools/campaign-integrity.js",
+      "sha256": "43480f6a456ec9bcd4d2f0ebeef7fc6f22fd9c403743518ba8e3a48fe76f9bbf",
+      "bytes": 21411,
+      "lineCount": 541,
+      "firstReadUtc": "2026-12-01T08:31:14.268952+00:00",
+      "lastReadUtc": "2026-12-01T08:40:29.911993+00:00",
+      "observedReadHashes": [
+        "43480f6a456ec9bcd4d2f0ebeef7fc6f22fd9c403743518ba8e3a48fe76f9bbf"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          215,
+          295
+        ],
+        [
+          353,
+          475
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "43480f6a456ec9bcd4d2f0ebeef7fc6f22fd9c403743518ba8e3a48fe76f9bbf"
+    },
+    {
+      "path": "tools/data-parity-check.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/tools/data-parity-check.js",
+      "sha256": "e4b8dbe9295c8402297b359a54c59bf0b4b2f380ad62f70e03988e173f084f31",
+      "bytes": 20260,
+      "lineCount": 573,
+      "firstReadUtc": "2026-12-01T08:40:48.729519+00:00",
+      "lastReadUtc": "2026-12-01T08:40:48.902728+00:00",
+      "observedReadHashes": [
+        "e4b8dbe9295c8402297b359a54c59bf0b4b2f380ad62f70e03988e173f084f31"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          144,
+          294
+        ],
+        [
+          330,
+          390
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "e4b8dbe9295c8402297b359a54c59bf0b4b2f380ad62f70e03988e173f084f31"
+    },
+    {
+      "path": "tools/fetch-candles.py",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/tools/fetch-candles.py",
+      "sha256": "18aa669f7f32f38d0e3ee4d2c530e65c06eba72d5522ad88c8fe4dc455306bba",
+      "bytes": 40098,
+      "lineCount": 785,
+      "firstReadUtc": "2026-12-01T08:28:42.969650+00:00",
+      "lastReadUtc": "2026-12-01T08:29:16.403881+00:00",
+      "observedReadHashes": [
+        "18aa669f7f32f38d0e3ee4d2c530e65c06eba72d5522ad88c8fe4dc455306bba"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          1,
+          785
+        ],
+        [
+          160,
+          388
+        ],
+        [
+          389,
+          650
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "18aa669f7f32f38d0e3ee4d2c530e65c06eba72d5522ad88c8fe4dc455306bba"
+    },
+    {
+      "path": "tools/grid-search-confidence.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/tools/grid-search-confidence.js",
+      "sha256": "6ffb79ede57f3b672f5293a4de8e63f6bf4b96b9df5f4cf3fc90f102e987534f",
+      "bytes": 9510,
+      "lineCount": 256,
+      "firstReadUtc": "2026-12-01T08:27:13.944213+00:00",
+      "lastReadUtc": "2026-12-01T08:27:13.944213+00:00",
+      "observedReadHashes": [
+        "6ffb79ede57f3b672f5293a4de8e63f6bf4b96b9df5f4cf3fc90f102e987534f"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          1,
+          256
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "6ffb79ede57f3b672f5293a4de8e63f6bf4b96b9df5f4cf3fc90f102e987534f"
+    },
+    {
+      "path": "tools/harvest-pattern-pack.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/tools/harvest-pattern-pack.js",
+      "sha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+      "bytes": 11531,
+      "lineCount": 333,
+      "firstReadUtc": "2026-12-01T08:28:20.845259+00:00",
+      "lastReadUtc": "2026-12-01T08:28:20.845259+00:00",
+      "observedReadHashes": [
+        "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          48,
+          288
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa"
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/tools/matrix-sweep.js",
+      "sha256": "461b95e9f4cd4be243edbe4d21a988efab008a6691de8afe2b2add11b034a0c0",
+      "bytes": 50400,
+      "lineCount": 1199,
+      "firstReadUtc": "2026-12-01T08:12:43.819992+00:00",
+      "lastReadUtc": "2026-12-01T08:45:59.398940+00:00",
+      "observedReadHashes": [
+        "461b95e9f4cd4be243edbe4d21a988efab008a6691de8afe2b2add11b034a0c0"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          1,
+          225
+        ],
+        [
+          226,
+          531
+        ],
+        [
+          532,
+          785
+        ],
+        [
+          786,
+          1015
+        ],
+        [
+          1016,
+          1199
+        ],
+        [
+          1050,
+          1178
+        ],
+        [
+          944,
+          1006
+        ],
+        [
+          942,
+          975
+        ],
+        [
+          317,
+          405
+        ],
+        [
+          439,
+          501
+        ],
+        [
+          617,
+          692
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "461b95e9f4cd4be243edbe4d21a988efab008a6691de8afe2b2add11b034a0c0"
+    },
+    {
+      "path": "tools/parallel-backtest.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/tools/parallel-backtest.js",
+      "sha256": "07dbefc865903c5100e93119015656d839c953ec877ce5ef73dc5c0833a73e72",
+      "bytes": 38464,
+      "lineCount": 910,
+      "firstReadUtc": "2026-12-01T08:12:55.206049+00:00",
+      "lastReadUtc": "2026-12-01T08:45:59.534309+00:00",
+      "observedReadHashes": [
+        "07dbefc865903c5100e93119015656d839c953ec877ce5ef73dc5c0833a73e72"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          1,
+          210
+        ],
+        [
+          211,
+          470
+        ],
+        [
+          321,
+          355
+        ],
+        [
+          471,
+          660
+        ],
+        [
+          661,
+          910
+        ],
+        [
+          686,
+          735
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "07dbefc865903c5100e93119015656d839c953ec877ce5ef73dc5c0833a73e72"
+    },
+    {
+      "path": "tools/single-backtest.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/tools/single-backtest.js",
+      "sha256": "5417027ed2cb97420f8638408cc086978ec72d1ed9827f8167cadefdd406ccc4",
+      "bytes": 5774,
+      "lineCount": 187,
+      "firstReadUtc": "2026-12-01T08:14:01.220605+00:00",
+      "lastReadUtc": "2026-12-01T08:14:01.220605+00:00",
+      "observedReadHashes": [
+        "5417027ed2cb97420f8638408cc086978ec72d1ed9827f8167cadefdd406ccc4"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          1,
+          187
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "5417027ed2cb97420f8638408cc086978ec72d1ed9827f8167cadefdd406ccc4"
+    },
+    {
+      "path": "tools/strategy-lab.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/tools/strategy-lab.js",
+      "sha256": "9801d7d4fb7f9241e4878d04350a066d72a7a6bb509c02415181be6799409191",
+      "bytes": 19287,
+      "lineCount": 552,
+      "firstReadUtc": "2026-12-01T08:27:13.996292+00:00",
+      "lastReadUtc": "2026-12-01T08:40:34.974883+00:00",
+      "observedReadHashes": [
+        "9801d7d4fb7f9241e4878d04350a066d72a7a6bb509c02415181be6799409191"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          1,
+          145
+        ],
+        [
+          223,
+          411
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "9801d7d4fb7f9241e4878d04350a066d72a7a6bb509c02415181be6799409191"
+    },
+    {
+      "path": "tools/weekend-campaign-gauntlet.js",
+      "absolutePath": "/opt/ogzprime/OGZPMLV2/tools/weekend-campaign-gauntlet.js",
+      "sha256": "dfe1968f3e838b86477df090c64b1394f5754ee6d7502401d88c6f95d3e14494",
+      "bytes": 42450,
+      "lineCount": 1207,
+      "firstReadUtc": "2026-12-01T08:40:29.672478+00:00",
+      "lastReadUtc": "2026-12-01T08:40:34.833148+00:00",
+      "observedReadHashes": [
+        "dfe1968f3e838b86477df090c64b1394f5754ee6d7502401d88c6f95d3e14494"
+      ],
+      "requestedDisplayedSpans": [
+        [
+          622,
+          691
+        ],
+        [
+          978,
+          1112
+        ],
+        [
+          1,
+          65
+        ],
+        [
+          885,
+          977
+        ]
+      ],
+      "semanticJsonSelections": [],
+      "unchangedAcrossRecordedReadsAndCompletion": true,
+      "completionCheckSha256": "dfe1968f3e838b86477df090c64b1394f5754ee6d7502401d88c6f95d3e14494"
+    }
+  ],
+  "observedSourceDrift": [],
+  "executionSourceIdentityLimit": "The isolation launcher snapshots current working source including inherited edits. Per-file first reads and final hashes match as recorded; a separate complete runtime-source manifest was not exported from each transient helper snapshot. Config hashes/fingerprints are exported by actual runners; they are ConfigLoader receipt identities, not necessarily raw-file SHA-256. Do not infer every transitive unexamined module was independently read or execution-pinned."
+}

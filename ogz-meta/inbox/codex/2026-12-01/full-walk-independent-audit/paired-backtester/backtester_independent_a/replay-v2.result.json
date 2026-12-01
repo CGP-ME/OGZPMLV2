@@ -1,0 +1,12 @@
+{
+  "command": [
+    "/usr/bin/node",
+    "--require",
+    "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-backtester/backtester_independent_a/fixtures/state-observer-v1.cjs",
+    "/opt/ogzprime/OGZPMLV2/run-empire-v2.js"
+  ],
+  "status": 0,
+  "signal": null,
+  "error": null,
+  "explicitBoundary": "trai.enabled=false in disposable descriptor only; configured TRAI/remote participation is NOT VERIFIED"
+}

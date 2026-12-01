@@ -1,0 +1,1340 @@
+{
+  "agent": "backtester_independent_b",
+  "coverageNotes": [
+    "Numbered reads are consolidated from READS.jsonl; known output truncations were recovered before reporting completion.",
+    "Parsed selections are partial-file inspection; complete raw-file hashes do not imply full-file reading.",
+    "Additional current configuration sections are preserved in CONFIG-INVENTORY.json and discussed in COVERAGE.md; those parsed values are not represented as full numbered reads.",
+    "This manifest pins inspected source and operating files. It is not a complete hash manifest or numerical certification of every transitive dependency.",
+    "Initial discovery included scoped filename/caller searches; accidental historical search-hit exposures are disclosed in REPORT.md and are not promoted into technical evidence."
+  ],
+  "identity": "Current working-tree bytes, including inherited modifications; not HEAD-only",
+  "operatingAlignment": [
+    {
+      "acceptedReadRanges": "1-233",
+      "acceptedSha256": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e",
+      "finalSha256": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e",
+      "path": "AGENTS.md",
+      "totalLines": 233,
+      "unchanged": true
+    },
+    {
+      "acceptedReadRanges": "1-180,181-360,361-529",
+      "acceptedSha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+      "finalSha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+      "path": "ogz-meta/AGENTS.md",
+      "totalLines": 529,
+      "unchanged": true
+    },
+    {
+      "acceptedReadRanges": "1-175",
+      "acceptedSha256": "191391b82c7c5711cef7a2e443c64fc4e54b13258b4a7c736af2f82126cb7d15",
+      "finalSha256": "191391b82c7c5711cef7a2e443c64fc4e54b13258b4a7c736af2f82126cb7d15",
+      "path": "ogz-meta/Alignment/README.md",
+      "totalLines": 175,
+      "unchanged": true
+    },
+    {
+      "acceptedReadRanges": "1-81",
+      "acceptedSha256": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209",
+      "finalSha256": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209",
+      "path": "ogz-meta/Alignment/TREY-DOCTRINE-FABLE-LANE.md",
+      "totalLines": 81,
+      "unchanged": true
+    },
+    {
+      "acceptedReadRanges": "1-49",
+      "acceptedSha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2",
+      "finalSha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2",
+      "path": "ogz-meta/Alignment/TREY-RULINGS.md",
+      "totalLines": 49,
+      "unchanged": true
+    },
+    {
+      "acceptedReadRanges": "1-145,146-287",
+      "acceptedSha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a",
+      "finalSha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a",
+      "path": "trai_brain/mercury-bridge/README.md",
+      "totalLines": 287,
+      "unchanged": true
+    },
+    {
+      "acceptedReadRanges": "1-53",
+      "acceptedSha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840",
+      "finalSha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840",
+      "path": "mercury.ignore",
+      "totalLines": 53,
+      "unchanged": true
+    },
+    {
+      "acceptedReadRanges": "1-24",
+      "acceptedSha256": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647",
+      "finalSha256": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647",
+      "path": "ogz-meta/ROUTING.md",
+      "totalLines": 24,
+      "unchanged": true
+    },
+    {
+      "acceptedReadRanges": "Partial only: 1-168,234-252",
+      "acceptedSha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+      "finalSha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+      "path": "ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md",
+      "totalLines": 266,
+      "unchanged": true
+    },
+    {
+      "acceptedReadRanges": "1-49, reread numbered",
+      "acceptedSha256": "c37c38135c8347602efa3e82436ad712e82d6b9a8b9f5afd2d57ec01bf331695",
+      "finalSha256": "c37c38135c8347602efa3e82436ad712e82d6b9a8b9f5afd2d57ec01bf331695",
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-backtester/PAIR-PROMPT.md",
+      "totalLines": 49,
+      "unchanged": true
+    }
+  ],
+  "readLedgerSha256": "933fb51fd6e77220943cae4185ec0ae770b6f53dc0d896b76a45a0d2462595fb",
+  "recordedAtUtc": "2026-12-01T09:00:16.651949+00:00",
+  "repository": "/opt/ogzprime/OGZPMLV2",
+  "schemaVersion": 1,
+  "sourceCount": 52,
+  "sources": [
+    {
+      "allObservedSha256": [
+        "054de1f67f48ecf5a29b202370fb89e0593cb0a6a219114eef32fa075d6d4199"
+      ],
+      "bytes": 13353,
+      "finalSha256": "054de1f67f48ecf5a29b202370fb89e0593cb0a6a219114eef32fa075d6d4199",
+      "firstObservedSha256": "054de1f67f48ecf5a29b202370fb89e0593cb0a6a219114eef32fa075d6d4199",
+      "inheritedDirty": false,
+      "numberedReadComplete": true,
+      "numberedReadRanges": [
+        [
+          1,
+          386
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "backtest/OptimizedBacktestEngine.js",
+      "recordCount": 2,
+      "totalLines": 386,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "42e709f3f9daabdb8bbdbc52bc44f490d7065f64c57879d9c2f8a6548be27b97"
+      ],
+      "bytes": 21974,
+      "finalSha256": "42e709f3f9daabdb8bbdbc52bc44f490d7065f64c57879d9c2f8a6548be27b97",
+      "firstObservedSha256": "42e709f3f9daabdb8bbdbc52bc44f490d7065f64c57879d9c2f8a6548be27b97",
+      "inheritedDirty": false,
+      "numberedReadComplete": true,
+      "numberedReadRanges": [
+        [
+          1,
+          798
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "backtest/backtest-api.js",
+      "recordCount": 3,
+      "totalLines": 798,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b"
+      ],
+      "bytes": 104035,
+      "finalSha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "firstObservedSha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "inheritedDirty": true,
+      "numberedReadComplete": false,
+      "numberedReadRanges": [],
+      "parsedSelections": [
+        [
+          "tooling.matrixSweep",
+          "tooling.parallelBacktest",
+          "backtest",
+          "patternMemory"
+        ]
+      ],
+      "path": "config/internals.json",
+      "recordCount": 1,
+      "totalLines": 2939,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f"
+      ],
+      "bytes": 136721,
+      "finalSha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+      "firstObservedSha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+      "inheritedDirty": true,
+      "numberedReadComplete": false,
+      "numberedReadRanges": [
+        [
+          1635,
+          1738
+        ]
+      ],
+      "parsedSelections": [
+        [
+          "launchProfiles",
+          "tuningProfiles",
+          "feeProfiles"
+        ]
+      ],
+      "path": "config/settings.json",
+      "recordCount": 2,
+      "totalLines": 3931,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6"
+      ],
+      "bytes": 34726,
+      "finalSha256": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6",
+      "firstObservedSha256": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6",
+      "inheritedDirty": false,
+      "numberedReadComplete": false,
+      "numberedReadRanges": [
+        [
+          1,
+          555
+        ],
+        [
+          560,
+          697
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "core/BacktestRecorder.js",
+      "recordCount": 6,
+      "totalLines": 807,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e"
+      ],
+      "bytes": 27598,
+      "finalSha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e",
+      "firstObservedSha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e",
+      "inheritedDirty": false,
+      "numberedReadComplete": true,
+      "numberedReadRanges": [
+        [
+          1,
+          580
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "core/BacktestRunner.js",
+      "recordCount": 3,
+      "totalLines": 580,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "ee750ecee3ea9bffea57687ba3470a9c9b336b4677c2fc7ffda0cab39f88ddd9"
+      ],
+      "bytes": 56356,
+      "finalSha256": "ee750ecee3ea9bffea57687ba3470a9c9b336b4677c2fc7ffda0cab39f88ddd9",
+      "firstObservedSha256": "ee750ecee3ea9bffea57687ba3470a9c9b336b4677c2fc7ffda0cab39f88ddd9",
+      "inheritedDirty": false,
+      "numberedReadComplete": false,
+      "numberedReadRanges": [
+        [
+          430,
+          620
+        ],
+        [
+          927,
+          1138
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "core/CandleProcessor.js",
+      "recordCount": 2,
+      "totalLines": 1266,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "f0695f028b6a16ede82c2f91781da668141900a62688c35f7e00c7a49defe4b9"
+      ],
+      "bytes": 4709,
+      "finalSha256": "f0695f028b6a16ede82c2f91781da668141900a62688c35f7e00c7a49defe4b9",
+      "firstObservedSha256": "f0695f028b6a16ede82c2f91781da668141900a62688c35f7e00c7a49defe4b9",
+      "inheritedDirty": false,
+      "numberedReadComplete": true,
+      "numberedReadRanges": [
+        [
+          1,
+          129
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "core/DataFileInstrument.js",
+      "recordCount": 2,
+      "totalLines": 129,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e"
+      ],
+      "bytes": 28324,
+      "finalSha256": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+      "firstObservedSha256": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+      "inheritedDirty": false,
+      "numberedReadComplete": false,
+      "numberedReadRanges": [
+        [
+          25,
+          150
+        ],
+        [
+          380,
+          515
+        ],
+        [
+          570,
+          665
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "core/EnhancedPatternRecognition.js",
+      "recordCount": 3,
+      "totalLines": 785,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf"
+      ],
+      "bytes": 47411,
+      "finalSha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+      "firstObservedSha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+      "inheritedDirty": true,
+      "numberedReadComplete": false,
+      "numberedReadRanges": [
+        [
+          329,
+          515
+        ],
+        [
+          975,
+          1111
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "core/ExitContractManager.js",
+      "recordCount": 2,
+      "totalLines": 1111,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a"
+      ],
+      "bytes": 5238,
+      "finalSha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "firstObservedSha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "inheritedDirty": false,
+      "numberedReadComplete": true,
+      "numberedReadRanges": [
+        [
+          1,
+          174
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "core/FeeModel.js",
+      "recordCount": 1,
+      "totalLines": 174,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "182e0df810fd622767b0aa0ddda326210865b0ea8cc06185b25e08c35c716b78"
+      ],
+      "bytes": 14212,
+      "finalSha256": "182e0df810fd622767b0aa0ddda326210865b0ea8cc06185b25e08c35c716b78",
+      "firstObservedSha256": "182e0df810fd622767b0aa0ddda326210865b0ea8cc06185b25e08c35c716b78",
+      "inheritedDirty": false,
+      "numberedReadComplete": false,
+      "numberedReadRanges": [
+        [
+          1,
+          230
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "core/ModuleAutoLoader.js",
+      "recordCount": 1,
+      "totalLines": 452,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76"
+      ],
+      "bytes": 267123,
+      "finalSha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+      "firstObservedSha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+      "inheritedDirty": true,
+      "numberedReadComplete": false,
+      "numberedReadRanges": [
+        [
+          60,
+          99
+        ],
+        [
+          2578,
+          2698
+        ],
+        [
+          3016,
+          3085
+        ],
+        [
+          3260,
+          3410
+        ],
+        [
+          3780,
+          3870
+        ],
+        [
+          4635,
+          4745
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "core/OrderExecutor.js",
+      "recordCount": 7,
+      "totalLines": 5835,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "0547d70f57b72b1a6f44ea5562a4d21036c4b31bdd4bb24711e7959ac93213d4"
+      ],
+      "bytes": 12470,
+      "finalSha256": "0547d70f57b72b1a6f44ea5562a4d21036c4b31bdd4bb24711e7959ac93213d4",
+      "firstObservedSha256": "0547d70f57b72b1a6f44ea5562a4d21036c4b31bdd4bb24711e7959ac93213d4",
+      "inheritedDirty": false,
+      "numberedReadComplete": false,
+      "numberedReadRanges": [
+        [
+          124,
+          310
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "core/PIDController.js",
+      "recordCount": 1,
+      "totalLines": 378,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6"
+      ],
+      "bytes": 23884,
+      "finalSha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+      "firstObservedSha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+      "inheritedDirty": false,
+      "numberedReadComplete": true,
+      "numberedReadRanges": [
+        [
+          1,
+          574
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "core/PolicyBuilder.js",
+      "recordCount": 1,
+      "totalLines": 574,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3"
+      ],
+      "bytes": 12233,
+      "finalSha256": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3",
+      "firstObservedSha256": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3",
+      "inheritedDirty": false,
+      "numberedReadComplete": true,
+      "numberedReadRanges": [
+        [
+          1,
+          338
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "core/ProfitExitPlanner.js",
+      "recordCount": 1,
+      "totalLines": 338,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563"
+      ],
+      "bytes": 84696,
+      "finalSha256": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563",
+      "firstObservedSha256": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563",
+      "inheritedDirty": false,
+      "numberedReadComplete": false,
+      "numberedReadRanges": [
+        [
+          288,
+          346
+        ],
+        [
+          1830,
+          1905
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "core/SessionRouter.js",
+      "recordCount": 2,
+      "totalLines": 2032,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "9eb964c9622d1b4ec899b70fb4c84202e165d2a228dc65e3d047bd2d84ecccaf"
+      ],
+      "bytes": 208898,
+      "finalSha256": "9eb964c9622d1b4ec899b70fb4c84202e165d2a228dc65e3d047bd2d84ecccaf",
+      "firstObservedSha256": "9eb964c9622d1b4ec899b70fb4c84202e165d2a228dc65e3d047bd2d84ecccaf",
+      "inheritedDirty": true,
+      "numberedReadComplete": false,
+      "numberedReadRanges": [
+        [
+          1219,
+          1296
+        ],
+        [
+          1648,
+          1760
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "core/StateManager.js",
+      "recordCount": 2,
+      "totalLines": 5114,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c"
+      ],
+      "bytes": 136510,
+      "finalSha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+      "firstObservedSha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+      "inheritedDirty": true,
+      "numberedReadComplete": false,
+      "numberedReadRanges": [
+        [
+          860,
+          1040
+        ],
+        [
+          1190,
+          1280
+        ],
+        [
+          1530,
+          2440
+        ],
+        [
+          2530,
+          3058
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "core/StrategyOrchestrator.js",
+      "recordCount": 10,
+      "totalLines": 3121,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "b0f50bb1a43f353ce8608812815a24dc5a35f335bf69a08500b508b32209d701"
+      ],
+      "bytes": 48851,
+      "finalSha256": "b0f50bb1a43f353ce8608812815a24dc5a35f335bf69a08500b508b32209d701",
+      "firstObservedSha256": "b0f50bb1a43f353ce8608812815a24dc5a35f335bf69a08500b508b32209d701",
+      "inheritedDirty": false,
+      "numberedReadComplete": false,
+      "numberedReadRanges": [
+        [
+          1,
+          240
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "core/TRAIDecisionModule.js",
+      "recordCount": 1,
+      "totalLines": 1195,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e"
+      ],
+      "bytes": 7940,
+      "finalSha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+      "firstObservedSha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+      "inheritedDirty": false,
+      "numberedReadComplete": false,
+      "numberedReadRanges": [
+        [
+          1,
+          225
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "core/TRAIPatternIntegration.js",
+      "recordCount": 1,
+      "totalLines": 243,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e"
+      ],
+      "bytes": 101360,
+      "finalSha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e",
+      "firstObservedSha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e",
+      "inheritedDirty": true,
+      "numberedReadComplete": false,
+      "numberedReadRanges": [
+        [
+          1250,
+          1665
+        ],
+        [
+          1850,
+          1952
+        ],
+        [
+          1983,
+          2177
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "core/TradingLoop.js",
+      "recordCount": 4,
+      "totalLines": 2312,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712"
+      ],
+      "bytes": 48335,
+      "finalSha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+      "firstObservedSha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+      "inheritedDirty": false,
+      "numberedReadComplete": false,
+      "numberedReadRanges": [
+        [
+          150,
+          263
+        ],
+        [
+          724,
+          795
+        ],
+        [
+          1090,
+          1166
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "core/UnifiedPatternMemory.js",
+      "recordCount": 3,
+      "totalLines": 1210,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b"
+      ],
+      "bytes": 1830,
+      "finalSha256": "84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b",
+      "firstObservedSha256": "84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b",
+      "inheritedDirty": false,
+      "numberedReadComplete": true,
+      "numberedReadRanges": [
+        [
+          1,
+          55
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "core/exit/MaxHoldChecker.js",
+      "recordCount": 1,
+      "totalLines": 55,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d"
+      ],
+      "bytes": 3244,
+      "finalSha256": "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d",
+      "firstObservedSha256": "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d",
+      "inheritedDirty": false,
+      "numberedReadComplete": true,
+      "numberedReadRanges": [
+        [
+          1,
+          86
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "core/exit/StopLossChecker.js",
+      "recordCount": 1,
+      "totalLines": 86,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "1d144ca06465809b222295d2fa7239f85442fbbdced854f9b2e4c57106392bf9"
+      ],
+      "bytes": 57706,
+      "finalSha256": "1d144ca06465809b222295d2fa7239f85442fbbdced854f9b2e4c57106392bf9",
+      "firstObservedSha256": "1d144ca06465809b222295d2fa7239f85442fbbdced854f9b2e4c57106392bf9",
+      "inheritedDirty": false,
+      "numberedReadComplete": false,
+      "numberedReadRanges": [
+        [
+          208,
+          347
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "core/indicators/IndicatorEngine.js",
+      "recordCount": 2,
+      "totalLines": 1680,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b"
+      ],
+      "bytes": 267123,
+      "finalSha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "firstObservedSha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "inheritedDirty": true,
+      "numberedReadComplete": false,
+      "numberedReadRanges": [
+        [
+          1,
+          130
+        ],
+        [
+          780,
+          1035
+        ],
+        [
+          1144,
+          1318
+        ],
+        [
+          2240,
+          2360
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "foundation/ConfigLoader.js",
+      "recordCount": 6,
+      "totalLines": 4658,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2"
+      ],
+      "bytes": 6696,
+      "finalSha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+      "firstObservedSha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+      "inheritedDirty": true,
+      "numberedReadComplete": false,
+      "numberedReadRanges": [
+        [
+          118,
+          179
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "modules/DonchianBreakout.js",
+      "recordCount": 1,
+      "totalLines": 190,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3"
+      ],
+      "bytes": 12638,
+      "finalSha256": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3",
+      "firstObservedSha256": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3",
+      "inheritedDirty": true,
+      "numberedReadComplete": false,
+      "numberedReadRanges": [
+        [
+          300,
+          338
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "modules/EMATrendRetest.js",
+      "recordCount": 1,
+      "totalLines": 348,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "18fb966ad5e34782e24e7bc86e9b020f5a7cc647f2937ef57ec6c54a00f36e0a"
+      ],
+      "bytes": 21525,
+      "finalSha256": "18fb966ad5e34782e24e7bc86e9b020f5a7cc647f2937ef57ec6c54a00f36e0a",
+      "firstObservedSha256": "18fb966ad5e34782e24e7bc86e9b020f5a7cc647f2937ef57ec6c54a00f36e0a",
+      "inheritedDirty": false,
+      "numberedReadComplete": false,
+      "numberedReadRanges": [
+        [
+          1,
+          405
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "modules/MultiTimeframeAdapter.js",
+      "recordCount": 2,
+      "totalLines": 519,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042"
+      ],
+      "bytes": 20376,
+      "finalSha256": "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042",
+      "firstObservedSha256": "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042",
+      "inheritedDirty": false,
+      "numberedReadComplete": false,
+      "numberedReadRanges": [
+        [
+          447,
+          513
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "modules/OpeningRangeBreakout.js",
+      "recordCount": 1,
+      "totalLines": 581,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1"
+      ],
+      "bytes": 14012,
+      "finalSha256": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1",
+      "firstObservedSha256": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1",
+      "inheritedDirty": true,
+      "numberedReadComplete": false,
+      "numberedReadRanges": [
+        [
+          318,
+          353
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "modules/PropSafeEMAPullback.js",
+      "recordCount": 1,
+      "totalLines": 365,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f"
+      ],
+      "bytes": 6981,
+      "finalSha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+      "firstObservedSha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+      "inheritedDirty": true,
+      "numberedReadComplete": false,
+      "numberedReadRanges": [
+        [
+          115,
+          178
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "modules/RSI2MeanReversion.js",
+      "recordCount": 1,
+      "totalLines": 191,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367"
+      ],
+      "bytes": 7594,
+      "finalSha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+      "firstObservedSha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+      "inheritedDirty": true,
+      "numberedReadComplete": false,
+      "numberedReadRanges": [
+        [
+          110,
+          175
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "modules/TimeSeriesMomentum.js",
+      "recordCount": 1,
+      "totalLines": 178,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "6bcaf43a6bf873c085a53851be362d6e7bc570fffd7e547e1481d0a9c7114fd2"
+      ],
+      "bytes": 42739,
+      "finalSha256": "6bcaf43a6bf873c085a53851be362d6e7bc570fffd7e547e1481d0a9c7114fd2",
+      "firstObservedSha256": "6bcaf43a6bf873c085a53851be362d6e7bc570fffd7e547e1481d0a9c7114fd2",
+      "inheritedDirty": false,
+      "numberedReadComplete": false,
+      "numberedReadRanges": [
+        [
+          160,
+          278
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "public/command-center.html",
+      "recordCount": 1,
+      "totalLines": 705,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8"
+      ],
+      "bytes": 190935,
+      "finalSha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+      "firstObservedSha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+      "inheritedDirty": false,
+      "numberedReadComplete": false,
+      "numberedReadRanges": [
+        [
+          1,
+          150
+        ],
+        [
+          480,
+          610
+        ],
+        [
+          730,
+          880
+        ],
+        [
+          1060,
+          1225
+        ],
+        [
+          1260,
+          1498
+        ],
+        [
+          1976,
+          2095
+        ],
+        [
+          2422,
+          2600
+        ],
+        [
+          3303,
+          3398
+        ],
+        [
+          3633,
+          3780
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "run-empire-v2.js",
+      "recordCount": 11,
+      "totalLines": 4050,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "ccd2ec52d7b46adc0cc311b415be812844ad50fefdd704d706c2e3a38888c1f7"
+      ],
+      "bytes": 4488,
+      "finalSha256": "ccd2ec52d7b46adc0cc311b415be812844ad50fefdd704d706c2e3a38888c1f7",
+      "firstObservedSha256": "ccd2ec52d7b46adc0cc311b415be812844ad50fefdd704d706c2e3a38888c1f7",
+      "inheritedDirty": false,
+      "numberedReadComplete": true,
+      "numberedReadRanges": [
+        [
+          1,
+          140
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "scripts/fetch-historical-candles.js",
+      "recordCount": 1,
+      "totalLines": 140,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+      ],
+      "bytes": 6207,
+      "finalSha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "firstObservedSha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "inheritedDirty": false,
+      "numberedReadComplete": true,
+      "numberedReadRanges": [
+        [
+          1,
+          114
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "scripts/test-isolated.py",
+      "recordCount": 1,
+      "totalLines": 114,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "6fc4d360cdbe4e3749b9fe7e7bbef5a187509c2ed35f36e4b9df94ec48d09ad8"
+      ],
+      "bytes": 44582,
+      "finalSha256": "6fc4d360cdbe4e3749b9fe7e7bbef5a187509c2ed35f36e4b9df94ec48d09ad8",
+      "firstObservedSha256": "6fc4d360cdbe4e3749b9fe7e7bbef5a187509c2ed35f36e4b9df94ec48d09ad8",
+      "inheritedDirty": false,
+      "numberedReadComplete": true,
+      "numberedReadRanges": [
+        [
+          1,
+          745
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "tools/backtest-matrix.py",
+      "recordCount": 7,
+      "totalLines": 745,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473"
+      ],
+      "bytes": 9580,
+      "finalSha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+      "firstObservedSha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+      "inheritedDirty": false,
+      "numberedReadComplete": true,
+      "numberedReadRanges": [
+        [
+          1,
+          235
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "tools/backtest-worker-env.js",
+      "recordCount": 1,
+      "totalLines": 235,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "43480f6a456ec9bcd4d2f0ebeef7fc6f22fd9c403743518ba8e3a48fe76f9bbf"
+      ],
+      "bytes": 21411,
+      "finalSha256": "43480f6a456ec9bcd4d2f0ebeef7fc6f22fd9c403743518ba8e3a48fe76f9bbf",
+      "firstObservedSha256": "43480f6a456ec9bcd4d2f0ebeef7fc6f22fd9c403743518ba8e3a48fe76f9bbf",
+      "inheritedDirty": false,
+      "numberedReadComplete": false,
+      "numberedReadRanges": [
+        [
+          158,
+          347
+        ],
+        [
+          353,
+          541
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "tools/campaign-integrity.js",
+      "recordCount": 2,
+      "totalLines": 541,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "e4b8dbe9295c8402297b359a54c59bf0b4b2f380ad62f70e03988e173f084f31"
+      ],
+      "bytes": 20260,
+      "finalSha256": "e4b8dbe9295c8402297b359a54c59bf0b4b2f380ad62f70e03988e173f084f31",
+      "firstObservedSha256": "e4b8dbe9295c8402297b359a54c59bf0b4b2f380ad62f70e03988e173f084f31",
+      "inheritedDirty": false,
+      "numberedReadComplete": false,
+      "numberedReadRanges": [
+        [
+          156,
+          294
+        ],
+        [
+          330,
+          529
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "tools/data-parity-check.js",
+      "recordCount": 2,
+      "totalLines": 573,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283"
+      ],
+      "bytes": 1456,
+      "finalSha256": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283",
+      "firstObservedSha256": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283",
+      "inheritedDirty": false,
+      "numberedReadComplete": true,
+      "numberedReadRanges": [
+        [
+          1,
+          50
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "tools/fee-profiles.js",
+      "recordCount": 1,
+      "totalLines": 50,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "6ffb79ede57f3b672f5293a4de8e63f6bf4b96b9df5f4cf3fc90f102e987534f"
+      ],
+      "bytes": 9510,
+      "finalSha256": "6ffb79ede57f3b672f5293a4de8e63f6bf4b96b9df5f4cf3fc90f102e987534f",
+      "firstObservedSha256": "6ffb79ede57f3b672f5293a4de8e63f6bf4b96b9df5f4cf3fc90f102e987534f",
+      "inheritedDirty": false,
+      "numberedReadComplete": true,
+      "numberedReadRanges": [
+        [
+          1,
+          256
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "tools/grid-search-confidence.js",
+      "recordCount": 2,
+      "totalLines": 256,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa"
+      ],
+      "bytes": 11531,
+      "finalSha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+      "firstObservedSha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+      "inheritedDirty": false,
+      "numberedReadComplete": true,
+      "numberedReadRanges": [
+        [
+          1,
+          333
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "tools/harvest-pattern-pack.js",
+      "recordCount": 6,
+      "totalLines": 333,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "d5875a4050f36d91c551d24698ce5ef2ef03229cdfb83053e9f8ecc6956c7375"
+      ],
+      "bytes": 325,
+      "finalSha256": "d5875a4050f36d91c551d24698ce5ef2ef03229cdfb83053e9f8ecc6956c7375",
+      "firstObservedSha256": "d5875a4050f36d91c551d24698ce5ef2ef03229cdfb83053e9f8ecc6956c7375",
+      "inheritedDirty": false,
+      "numberedReadComplete": true,
+      "numberedReadRanges": [
+        [
+          1,
+          15
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "tools/instrument-env.js",
+      "recordCount": 1,
+      "totalLines": 15,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "461b95e9f4cd4be243edbe4d21a988efab008a6691de8afe2b2add11b034a0c0"
+      ],
+      "bytes": 50400,
+      "finalSha256": "461b95e9f4cd4be243edbe4d21a988efab008a6691de8afe2b2add11b034a0c0",
+      "firstObservedSha256": "461b95e9f4cd4be243edbe4d21a988efab008a6691de8afe2b2add11b034a0c0",
+      "inheritedDirty": false,
+      "numberedReadComplete": true,
+      "numberedReadRanges": [
+        [
+          1,
+          1199
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "tools/matrix-sweep.js",
+      "recordCount": 12,
+      "totalLines": 1199,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "07dbefc865903c5100e93119015656d839c953ec877ce5ef73dc5c0833a73e72"
+      ],
+      "bytes": 38464,
+      "finalSha256": "07dbefc865903c5100e93119015656d839c953ec877ce5ef73dc5c0833a73e72",
+      "firstObservedSha256": "07dbefc865903c5100e93119015656d839c953ec877ce5ef73dc5c0833a73e72",
+      "inheritedDirty": false,
+      "numberedReadComplete": true,
+      "numberedReadRanges": [
+        [
+          1,
+          910
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "tools/parallel-backtest.js",
+      "recordCount": 4,
+      "totalLines": 910,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "5417027ed2cb97420f8638408cc086978ec72d1ed9827f8167cadefdd406ccc4"
+      ],
+      "bytes": 5774,
+      "finalSha256": "5417027ed2cb97420f8638408cc086978ec72d1ed9827f8167cadefdd406ccc4",
+      "firstObservedSha256": "5417027ed2cb97420f8638408cc086978ec72d1ed9827f8167cadefdd406ccc4",
+      "inheritedDirty": false,
+      "numberedReadComplete": true,
+      "numberedReadRanges": [
+        [
+          1,
+          187
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "tools/single-backtest.js",
+      "recordCount": 1,
+      "totalLines": 187,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "9801d7d4fb7f9241e4878d04350a066d72a7a6bb509c02415181be6799409191"
+      ],
+      "bytes": 19287,
+      "finalSha256": "9801d7d4fb7f9241e4878d04350a066d72a7a6bb509c02415181be6799409191",
+      "firstObservedSha256": "9801d7d4fb7f9241e4878d04350a066d72a7a6bb509c02415181be6799409191",
+      "inheritedDirty": false,
+      "numberedReadComplete": false,
+      "numberedReadRanges": [
+        [
+          244,
+          411
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "tools/strategy-lab.js",
+      "recordCount": 1,
+      "totalLines": 552,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "0dfd1d884d7e317f08bf785474769a9d7a96dbd292ce682bee909b0f0a3d813d"
+      ],
+      "bytes": 1239,
+      "finalSha256": "0dfd1d884d7e317f08bf785474769a9d7a96dbd292ce682bee909b0f0a3d813d",
+      "firstObservedSha256": "0dfd1d884d7e317f08bf785474769a9d7a96dbd292ce682bee909b0f0a3d813d",
+      "inheritedDirty": false,
+      "numberedReadComplete": true,
+      "numberedReadRanges": [
+        [
+          1,
+          39
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "tools/tuning-profiles.js",
+      "recordCount": 1,
+      "totalLines": 39,
+      "unchanged": true
+    },
+    {
+      "allObservedSha256": [
+        "dfe1968f3e838b86477df090c64b1394f5754ee6d7502401d88c6f95d3e14494"
+      ],
+      "bytes": 42450,
+      "finalSha256": "dfe1968f3e838b86477df090c64b1394f5754ee6d7502401d88c6f95d3e14494",
+      "firstObservedSha256": "dfe1968f3e838b86477df090c64b1394f5754ee6d7502401d88c6f95d3e14494",
+      "inheritedDirty": false,
+      "numberedReadComplete": false,
+      "numberedReadRanges": [
+        [
+          1,
+          65
+        ],
+        [
+          413,
+          457
+        ],
+        [
+          622,
+          691
+        ],
+        [
+          978,
+          1112
+        ]
+      ],
+      "parsedSelections": [],
+      "path": "tools/weekend-campaign-gauntlet.js",
+      "recordCount": 4,
+      "totalLines": 1207,
+      "unchanged": true
+    }
+  ]
+}

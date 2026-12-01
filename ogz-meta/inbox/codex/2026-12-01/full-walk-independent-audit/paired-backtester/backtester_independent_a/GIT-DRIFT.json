@@ -1,0 +1,69 @@
+{
+  "observedUtc": "2026-12-01T09:10:42.616886+00:00",
+  "initial": {
+    "branch": "codex/archive-legacy-env",
+    "head": "d82db7e8903313f67f20aa18a65bc209fc609979",
+    "head_tree": "9d97ddc680c126a572555cd0b293b67aa70d3b3b",
+    "cached_diff": "empty",
+    "tracked_modifications": [
+      "CHANGELOG.md",
+      "config/internals.json",
+      "config/settings.json",
+      "core/ExitContractManager.js",
+      "core/OrderExecutor.js",
+      "core/StateManager.js",
+      "core/StrategyOrchestrator.js",
+      "core/TradingLoop.js",
+      "core/dto/DecisionLedgerSchema.js",
+      "foundation/ConfigLoader.js",
+      "modules/DonchianBreakout.js",
+      "modules/EMATrendRetest.js",
+      "modules/PropSafeEMAPullback.js",
+      "modules/RSI2MeanReversion.js",
+      "modules/TimeSeriesMomentum.js",
+      "ogzprime-ssl-server.js",
+      "test/mercury-astra-challenger.test.js",
+      "test/session-router-fail-safe.test.js",
+      "test/trade-replay-capture-contract.test.js",
+      "trai_brain/mercury-bridge/react-loop.js"
+    ]
+  },
+  "current": {
+    "branch": "codex/archive-legacy-env",
+    "head": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+    "headTree": "f66b7d23cab98fe1e9e2ee7d33426738518c1c96",
+    "trackedStatus": "## codex/archive-legacy-env...origin/codex/archive-legacy-env\n M CHANGELOG.md\n M config/internals.json\n M config/settings.json\n M core/ExitContractManager.js\n M core/OrderExecutor.js\n M core/StateManager.js\n M core/StrategyOrchestrator.js\n M core/TradingLoop.js\n M core/dto/DecisionLedgerSchema.js\n M foundation/ConfigLoader.js\n M modules/DonchianBreakout.js\n M modules/EMATrendRetest.js\n M modules/PropSafeEMAPullback.js\n M modules/RSI2MeanReversion.js\n M modules/TimeSeriesMomentum.js\n M ogzprime-ssl-server.js\n M test/mercury-astra-challenger.test.js\n M test/session-router-fail-safe.test.js\n M test/trade-replay-capture-contract.test.js\n M trai_brain/mercury-bridge/react-loop.js",
+    "cachedDiffNames": [],
+    "modifiedTrackedPaths": [
+      "CHANGELOG.md",
+      "config/internals.json",
+      "config/settings.json",
+      "core/ExitContractManager.js",
+      "core/OrderExecutor.js",
+      "core/StateManager.js",
+      "core/StrategyOrchestrator.js",
+      "core/TradingLoop.js",
+      "core/dto/DecisionLedgerSchema.js",
+      "foundation/ConfigLoader.js",
+      "modules/DonchianBreakout.js",
+      "modules/EMATrendRetest.js",
+      "modules/PropSafeEMAPullback.js",
+      "modules/RSI2MeanReversion.js",
+      "modules/TimeSeriesMomentum.js",
+      "ogzprime-ssl-server.js",
+      "test/mercury-astra-challenger.test.js",
+      "test/session-router-fail-safe.test.js",
+      "test/trade-replay-capture-contract.test.js",
+      "trai_brain/mercury-bridge/react-loop.js"
+    ]
+  },
+  "headAdvance": {
+    "parentReportedCommit": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+    "changedPathCount": 14,
+    "pathsOutsideChangeLogOrOgzMeta": [],
+    "classification": "Only CHANGELOG.md and/or ogz-meta paths changed between initial and current HEAD; contents not opened. Working source byte stability checked separately."
+  },
+  "workingSourceDriftCount": 0,
+  "inheritedTrackedPathSetUnchanged": true,
+  "gitMutationsByThisSeat": []
+}

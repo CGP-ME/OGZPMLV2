@@ -1,0 +1,30 @@
+{
+  "reviewedUtc": "2026-12-01T09:10:42.616886+00:00",
+  "type": "artifact/source integrity self-review; no new trading execution",
+  "reviewer": "/root/backtester_independent_a",
+  "sourceFiles": 52,
+  "sourceDriftCount": 0,
+  "fixtureReceiptsChecked": [
+    "components-v1",
+    "harvest-v1",
+    "matrix-nowick-v1",
+    "replay-v1",
+    "replay-v2",
+    "replay-v3"
+  ],
+  "allRecordedFixtureHashesMatch": true,
+  "jsonAndJsonlParse": true,
+  "indexEmpty": true,
+  "inheritedTrackedPathSetUnchanged": true,
+  "parentDocOnlyHeadAdvance": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+  "promptHashUnchanged": true,
+  "reviewedDocuments": [
+    "REPORT.md",
+    "ARCHITECTURE.md",
+    "MATRIX-COVERAGE.md",
+    "EVIDENCE.md",
+    "EXPOSURES.json",
+    "MANIFEST.md"
+  ],
+  "clarification": "Changed ambiguous references to winning strategy names to selected strategy owners; profitable winners remain separately counted (5 wins, 7 losses). No independent reviewer, provider review, full matrix verification or runtime activation is claimed."
+}

@@ -1,0 +1,20 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-backtester/backtester_independent_a/fixtures/replay-v2.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-backtester/backtester_independent_a/fixtures/state-observer-v1.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-backtester/backtester_independent_a/fixtures/replay-v2.cjs"
+  ],
+  "fixtureSha256": {
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-backtester/backtester_independent_a/fixtures/replay-v2.cjs": "2ee6a76f3ea16d61877ade46314ff26ce0a13496e998c5a5737055baf1b444b8",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-backtester/backtester_independent_a/fixtures/state-observer-v1.cjs": "15492017d92f2745bac5d69db42a45059c068b03784461cdeb5f4161b345875e"
+  },
+  "startedUtc": "2026-12-01T08:30:15.234572+00:00",
+  "finishedUtc": "2026-12-01T08:30:18.360818+00:00",
+  "exitCode": 0
+}

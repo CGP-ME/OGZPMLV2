@@ -1,0 +1,249 @@
+{
+  "purpose": "Compact source-pinned independent first-pass research delivery; raw synthetic artifacts remain sealed on VPS",
+  "baseCommit": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+  "files": [
+    {
+      "path": "COMPARISON.md",
+      "sha256": "f253a1680e3bb617a1ddec0fa4525c9aa41a3818ae7c2e08325b546d55b02996",
+      "bytes": 8833
+    },
+    {
+      "path": "backtester_independent_a/ALIGNMENT.json",
+      "sha256": "d3341b6514fe8add672f9442b3c75a74b4134f8bba289ca3a8e3d9f80267a83f",
+      "bytes": 7894
+    },
+    {
+      "path": "backtester_independent_a/ARCHITECTURE.md",
+      "sha256": "f974c499034012579a5d1549fccdbacc5c906db1540bfa2b62a99a9f98351c09",
+      "bytes": 17216
+    },
+    {
+      "path": "backtester_independent_a/CONFIG-INVENTORY.json",
+      "sha256": "05cd587c01b496621696b0d73a1c0123728ca3117c50eb76ce2d45e802f6e55d",
+      "bytes": 142705
+    },
+    {
+      "path": "backtester_independent_a/EVIDENCE.md",
+      "sha256": "70efa4548ace487443e3a1a23172614b3ca28ea284ede21d1b7a85687c54f54e",
+      "bytes": 11158
+    },
+    {
+      "path": "backtester_independent_a/EXECUTION-RESULTS.json",
+      "sha256": "c44e6c43f2f06941b3618e9aec1bbc4a59c18ac28426481a80d2f54b6d819d14",
+      "bytes": 69400
+    },
+    {
+      "path": "backtester_independent_a/EXPOSURES.json",
+      "sha256": "0b31f2c15df5bf45f92168b020092c26e6d6451313b7ef9ab28105f184fdcaa9",
+      "bytes": 4575
+    },
+    {
+      "path": "backtester_independent_a/FREEZE.json",
+      "sha256": "88458b3a7665b7fcfa38b08a5573463f45d115cd9897e59f92f6397435f58bc3",
+      "bytes": 13924
+    },
+    {
+      "path": "backtester_independent_a/GIT-DRIFT.json",
+      "sha256": "3e70a90bd03b006ca0b063e1f149d9a48bf985a0455f8567d0bb6cc9ec055575",
+      "bytes": 3202
+    },
+    {
+      "path": "backtester_independent_a/MANIFEST.md",
+      "sha256": "ab265029d88f56e6593af70453b271d08483d16f14e48929ca287ed6c3920df4",
+      "bytes": 1686
+    },
+    {
+      "path": "backtester_independent_a/MATRIX-COVERAGE.md",
+      "sha256": "c426ef50ca4384eeda3591e639ba3daf04b5124ffaf88003e3f1486beae463b0",
+      "bytes": 17318
+    },
+    {
+      "path": "backtester_independent_a/REPORT.md",
+      "sha256": "a715216b43e2454887a1e0eb5aad46e9fc5977aef4ed2a53b4870d5febd7dbb7",
+      "bytes": 27552
+    },
+    {
+      "path": "backtester_independent_a/SELF-REVIEW.json",
+      "sha256": "0eab9a278213a3776f45a3a4b37eab489fe194a9027408dcd25065ac26b09b95",
+      "bytes": 1043
+    },
+    {
+      "path": "backtester_independent_a/SOURCE-MANIFEST.json",
+      "sha256": "d637f3a321cb0b7ae7401e97e94d4dce92c1ade4604b3e6b4731e33131c009fb",
+      "bytes": 45644
+    },
+    {
+      "path": "backtester_independent_a/STRATEGY-CONTROLS.json",
+      "sha256": "dfd2c21acd4963ff1c7d9ede2e1971f92d7aa67951ead6830d765241a4d7ecff",
+      "bytes": 20436
+    },
+    {
+      "path": "backtester_independent_a/components-v1.receipt.json",
+      "sha256": "01eac857dd5d43de4caf81f9578b531b3e010ee1dd9587f7ecf4cb65c1d3d30b",
+      "bytes": 591
+    },
+    {
+      "path": "backtester_independent_a/components-v1.result.json",
+      "sha256": "b7efb846fd544b5ce17d70621b55f570e2a535a6481d89384da115b7863fd56b",
+      "bytes": 48646
+    },
+    {
+      "path": "backtester_independent_a/harvest-v1.receipt.json",
+      "sha256": "bade4d7c22b069d120c39ca23694b9e9d410cd3cdce6317c89efcd9ab8423bfa",
+      "bytes": 725
+    },
+    {
+      "path": "backtester_independent_a/harvest-v1.result.json",
+      "sha256": "9f339f81aa4d01fd4c495b30bd32b60ba74d88a08a48b9b520875ea7d78eb53e",
+      "bytes": 1797
+    },
+    {
+      "path": "backtester_independent_a/matrix-nowick-v1.receipt.json",
+      "sha256": "621779efde83261a4e5f12a3165af2138fa1fb382f68b8c14baa84a667316796",
+      "bytes": 597
+    },
+    {
+      "path": "backtester_independent_a/matrix-nowick-v1.result.json",
+      "sha256": "65d37658624bd80a0926a7cf0ad585bd63ab6b6ebc61de52a90222a154fd0afb",
+      "bytes": 316
+    },
+    {
+      "path": "backtester_independent_a/replay-v1.receipt.json",
+      "sha256": "5bbceabab7e9c08bfda5d7919d65b6dd39b97b05e757857cc4cfbc1468f87ffd",
+      "bytes": 583
+    },
+    {
+      "path": "backtester_independent_a/replay-v2.receipt.json",
+      "sha256": "9da8abb35eb8c31d678b3609cf5f5f8972d97fb0c3ab01e136c8165ebbb48ea7",
+      "bytes": 1089
+    },
+    {
+      "path": "backtester_independent_a/replay-v2.result.json",
+      "sha256": "4d14074e9f280cfeb354b22a2b9c4475ddfdaeaf66b82ec3dc2ddc2ced8d59e8",
+      "bytes": 449
+    },
+    {
+      "path": "backtester_independent_a/replay-v3.receipt.json",
+      "sha256": "aff33e51cb137a91e2c1dc95bb112ede216d33692f72a39f28a53632625123a5",
+      "bytes": 895
+    },
+    {
+      "path": "backtester_independent_a/replay-v3.result.json",
+      "sha256": "4d14074e9f280cfeb354b22a2b9c4475ddfdaeaf66b82ec3dc2ddc2ced8d59e8",
+      "bytes": 449
+    },
+    {
+      "path": "backtester_independent_a/source-reads.jsonl",
+      "sha256": "dc022cb142e481a4bc138792733bf12566532c54e063399fa1c99caccec22b10",
+      "bytes": 30172
+    },
+    {
+      "path": "backtester_independent_a/fixtures/components-v1.cjs",
+      "sha256": "dad7db714caef38d7d8505e30712d6336c32b46fa4d88486311c70785aff0e62",
+      "bytes": 3344
+    },
+    {
+      "path": "backtester_independent_a/fixtures/harvest-v1.cjs",
+      "sha256": "e863bdda987426d3530b424a57615c43db4c1842a9b0cbfc7271e9b678a87911",
+      "bytes": 1225
+    },
+    {
+      "path": "backtester_independent_a/fixtures/matrix-nowick-v1.cjs",
+      "sha256": "2903f6563728d46a8880c7b535dacaf97d6020887d47152bc0f31eef5b9a0504",
+      "bytes": 640
+    },
+    {
+      "path": "backtester_independent_a/fixtures/replay-v1.cjs",
+      "sha256": "8ab05eb86cfe92ce0cd4289dca69da1ab13e745a9eb31a3e1bd78a1a49030c7c",
+      "bytes": 2147
+    },
+    {
+      "path": "backtester_independent_a/fixtures/replay-v2.cjs",
+      "sha256": "2ee6a76f3ea16d61877ade46314ff26ce0a13496e998c5a5737055baf1b444b8",
+      "bytes": 2311
+    },
+    {
+      "path": "backtester_independent_a/fixtures/replay-v3.cjs",
+      "sha256": "b5c138a61ee1359448e5776795c1c8595872d56db8b5444298ce5ce4b27de656",
+      "bytes": 2536
+    },
+    {
+      "path": "backtester_independent_a/fixtures/state-observer-v1.cjs",
+      "sha256": "15492017d92f2745bac5d69db42a45059c068b03784461cdeb5f4161b345875e",
+      "bytes": 398
+    },
+    {
+      "path": "backtester_independent_b/ALIGNMENT.md",
+      "sha256": "8ba981eecb92564c0cc0d4d2cae75fdf1e809681e486cb6c1761be407139c895",
+      "bytes": 6915
+    },
+    {
+      "path": "backtester_independent_b/CONFIG-INVENTORY.json",
+      "sha256": "84ca59a6bb0d2628fae3efda79c4c5de5b7ad9b4e2f59fe700149211bcbc0645",
+      "bytes": 141595
+    },
+    {
+      "path": "backtester_independent_b/COVERAGE.md",
+      "sha256": "ab534757cf6262269f15c0fdff76920bb003de3520f1a0032024d8f84b6784b7",
+      "bytes": 22900
+    },
+    {
+      "path": "backtester_independent_b/FREEZE.json",
+      "sha256": "f1b2b9bbdb4bebaa877f5b618bd108e47bb8f278bc85b7c141c28039bbff975c",
+      "bytes": 20609
+    },
+    {
+      "path": "backtester_independent_b/MANIFEST.md",
+      "sha256": "edee9cc786559f5d1e7565c3dc7536a06b0a73b5a9a5e7bd084b350067082666",
+      "bytes": 2449
+    },
+    {
+      "path": "backtester_independent_b/OBSERVATIONS.json",
+      "sha256": "bfe4b57abbf63a35622e68cfd5a589400a7952df86a6755f9c3e0182e04888c0",
+      "bytes": 27066
+    },
+    {
+      "path": "backtester_independent_b/READS.jsonl",
+      "sha256": "933fb51fd6e77220943cae4185ec0ae770b6f53dc0d896b76a45a0d2462595fb",
+      "bytes": 22562
+    },
+    {
+      "path": "backtester_independent_b/REPORT.md",
+      "sha256": "b5c2fda686b6802980d5aabd5a8ee211c9035fb7179cff27f10c2f197364859a",
+      "bytes": 29362
+    },
+    {
+      "path": "backtester_independent_b/SOURCE-DRIFT.json",
+      "sha256": "a57b8e38190c02609210aae2964cd2d41170d34327be2c8589776f52c1a61087",
+      "bytes": 8778
+    },
+    {
+      "path": "backtester_independent_b/SOURCE-MANIFEST.json",
+      "sha256": "a8a8a89504052c5e8e6f3252a5c6dabb6214dc3bcbaba23f6b0ee32903aba3a3",
+      "bytes": 39611
+    },
+    {
+      "path": "backtester_independent_b/VERIFICATION.md",
+      "sha256": "792910971fd6f2d15a048eb15681061c3ef1f98a272060d7b33de06dc750b2e0",
+      "bytes": 10006
+    },
+    {
+      "path": "backtester_independent_b/fixtures/harvest_consumers_v3.py",
+      "sha256": "3de960da1c9dcc9ba6bb3b005200f2fb7312cf24e46f13f9d04e2c33ae9d5228",
+      "bytes": 3442
+    },
+    {
+      "path": "backtester_independent_b/fixtures/native_consumers_v2.py",
+      "sha256": "e726965636c3759be4061c270060cc6f59d18ee8818e4c51272654e9ad95a51c",
+      "bytes": 6430
+    },
+    {
+      "path": "backtester_independent_b/fixtures/native_replay_v1.py",
+      "sha256": "746f6fdbf441a70da89ab826e2b8c5a32fe48154b740dcb19cc2245efcacf7bc",
+      "bytes": 4259
+    }
+  ],
+  "count": 48,
+  "bytes": 837480,
+  "review": "Parent read both reports, compared findings and checked complete freeze hashes; no implementation or parity acceptance implied"
+}

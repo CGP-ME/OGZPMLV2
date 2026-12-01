@@ -1,0 +1,97 @@
+{
+  "writtenUtc": "2026-12-01T09:09:59.079589+00:00",
+  "seat": "/root/backtester_independent_a",
+  "independenceClaim": "Independent investigation without parent baseline, peer findings or historical technical answers; not an unexposed blind pass.",
+  "memoryFilesOpened": [],
+  "exposures": [
+    {
+      "phase": "injected context",
+      "kind": "historical memory summary",
+      "detail": "The desktop injected earlier runner/TSLA observations, configuration work, Mercury migration and SessionRouter material. No memory file or exported memory was opened. These claims were not used as current technical proof.",
+      "exactFileRanges": null
+    },
+    {
+      "phase": "required alignment",
+      "kind": "embedded historical claims and example commands",
+      "detail": "Operating documents contained technical claims and example backtest commands; read for operating constraints only. Exact read identities and ranges are preserved in ALIGNMENT.json. Links into historical technical narratives were not followed.",
+      "reference": "ALIGNMENT.json"
+    },
+    {
+      "phase": "Phase 1",
+      "kind": "Git metadata",
+      "detail": "Initial status accidentally included untracked evidence-directory/fixture names including parent baseline and was truncated. Exact initial path list is not recoverable from the retained alignment receipt; no contents were opened or inferred. Corrected status suppressed untracked files. Five recent commit subjects were visible as bootstrap metadata.",
+      "exactPathsRecoverable": false
+    },
+    {
+      "phase": "Phase 2",
+      "kind": "accidental broad-search question text",
+      "pathsAndLines": [
+        {
+          "path": "tools/run-audit-revised-part2.js",
+          "lines": [
+            86
+          ]
+        },
+        {
+          "path": "tools/run-audit-apex.js",
+          "lines": [
+            57,
+            58,
+            59
+          ]
+        },
+        {
+          "path": "tools/run-audit-revised.js",
+          "lines": [
+            69,
+            74,
+            79,
+            85
+          ]
+        },
+        {
+          "path": "public/_ds/ogzprime-design-system-802711b8-5fec-4a65-9ea6-0c4f5160d99c/_ds_bundle.js",
+          "lines": [
+            1647
+          ],
+          "additionalText": "Generated output was truncated; no invented full range."
+        }
+      ],
+      "detail": "Historical audit questions and generated public text were inadvertently returned by search, not prior answers. Parent informed. These files were not opened or their questions followed. Later source discovery was scoped to executable entry points and explicit callers."
+    },
+    {
+      "phase": "Phase 2",
+      "kind": "filenames only",
+      "paths": [
+        "backtest/results/7dcf4a74-23fb-4608-b21c-cffabd800938.json",
+        "backtest/results/fe2296d2-a8f1-4bd2-9024-41b6c6eed55d.json",
+        "ogz-meta/inbox/codex/2026-07-14/worktree-collapse/OGZPMLV2-profile-verify-20260604/untracked/test/backtest-worker-env.test.js",
+        "ogz-meta/inbox/codex/2026-07-14/worktree-collapse/OGZPMLV2-profile-verify-20260604/untracked/tools/backtest-worker-env.js",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/fixtures/backtest-boundary.js",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/receipts/backtest-01-fixture.js",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/receipts/backtest-02-fixture.js",
+        "ogz-meta/ledger/backtest.sh",
+        "ogz-meta/ledger/matrix-sweep.js",
+        "BASELINE-matrix-2026-04-07.json"
+      ],
+      "nameFragmentsWhereFullPathsNotRetained": [
+        "backtest-config-overrides",
+        "backtest-recorder-scope",
+        "backtest-report-asset-slug",
+        "backtest-runner-runtime-path",
+        "backtest-worker-env",
+        "matrix-sweep-surface",
+        "parallel-backtest-solo-env",
+        "matrix-boundaries",
+        "doctrine",
+        "observation",
+        "stock-identity",
+        "strategy-admission"
+      ],
+      "detail": "Discovery exposed result/history/test names, including an inadvertently recursive git ls-files glob. No listed file contents were read. Name fragments are not represented as exact paths."
+    }
+  ],
+  "parentOrPeerFindingsOpenedBeforeFreeze": false,
+  "historicalTechnicalReportsOpenedBeforeFreeze": false,
+  "limits": "Some metadata/question text can influence awareness despite independent source-led verification. The report makes the narrower independence claim and preserves this disclosure."
+}

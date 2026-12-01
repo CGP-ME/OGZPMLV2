@@ -1,0 +1,25 @@
+const fs=require('fs'),path=require('path');
+const root=process.cwd(), work='/tmp/independent-a-components'; fs.mkdirSync(work,{recursive:true});
+const Config=require(path.join(root,'foundation/ConfigLoader'));
+const builder=require(path.join(root,'tools/backtest-worker-env'));
+const candleFile=path.join(work,'alpaca-TSLA-15m-synthetic.json');fs.writeFileSync(candleFile,'[]');
+const options={projectRoot:root,dataFile:candleFile,stateFile:path.join(work,'state.json'),dataDir:path.join(work,'data'),reportTag:'independent-a-components',outputDir:path.join(work,'reports'),profileName:'current-eval',feeProfileName:'ttp_real',freshStart:true};
+const env=builder.buildBacktestWorkerEnv(options);process.env.BACKTEST_RUN_DESCRIPTOR_PATH=env.BACKTEST_RUN_DESCRIPTOR_PATH;
+const resolved=Config.load({role:'bot',loadDotenv:false,silent:true});
+if(resolved.errors.length)throw new Error(JSON.stringify(resolved.errors));
+const Fee=require(path.join(root,'core/FeeModel')); const Recorder=require(path.join(root,'core/BacktestRecorder'));
+const fee=Fee.fromTradingConfig();const rec=new Recorder({startingBalance:10000,feeModel:fee});
+const scope={symbol:'TSLA',brokerId:'alpaca',accountId:'backtest',accountIdSource:'backtest',assetClass:'stocks',executionMode:'backtest',timeframe:'15m',scopeKey:'backtest:alpaca:backtest:stocks:TSLA:15m'};
+const rows=[4,6].map((q,i)=>rec.recordTrade({...scope,tradeId:'synthetic-one-entry',direction:'long',entryPrice:100,exitPrice:100,entryOrderQuantity:10,closedOrderQuantity:q,entryFeeQuantity:q,exitFeeQuantity:q,entryTime:1704205800000,exitTime:1704206700000+i*900000,isPartialClose:i===0,partialFraction:i===0?.4:null,strategyName:'RSI'}));
+const actualOrderFees=[{notionalUsd:1000,quantity:10,side:'entry'},{notionalUsd:400,quantity:4,side:'exit'},{notionalUsd:600,quantity:6,side:'exit'}].map(x=>fee.calculateOrderFee(x));
+const bankPath=path.join(options.dataDir,'unified-patterns.backtest.TSLA.json');fs.mkdirSync(options.dataDir,{recursive:true});
+fs.writeFileSync(bankPath,JSON.stringify({version:2,patterns:{synthetic_marker:{synthetic:true,notARealPattern:true}},stats:{}}));
+const {UnifiedPatternMemory}=require(path.join(root,'core/UnifiedPatternMemory'));const memory=new UnifiedPatternMemory();
+const {StrategyOrchestrator}=require(path.join(root,'core/StrategyOrchestrator'));
+const {CandleAggregator}=require(path.join(root,'core/CandleAggregator'));
+const orch=new StrategyOrchestrator({candleAggregator:new CandleAggregator(),mtfBaseTimeframe:'1m',minStrategyConfidence:Config.get('confidence.minStrategyConfidence')});
+let last;
+for(let i=0;i<80;i++){const t=1704205800000+i*900000;last={...scope,t,etime:t+900000,o:100+i*.02,h:101+i*.02,l:99+i*.02,c:100.1+i*.02,v:1000,timeframe:'15m'};orch.ingestMarketCandle('TSLA',last);}
+const mtf=orch.captureDecisionMtf('TSLA',last);
+process.stdout.write('\nRESULT_JSON='+JSON.stringify({configuration:Config.getReceipt(),fees:{actualOrderFees,totalActualOrderFees:actualOrderFees.reduce((a,b)=>a+b,0),recorderTotalFees:rows.reduce((a,b)=>a+b.feesDollars,0),recorderBalance:rec.balance,rows,summary:rec.getSummary()},patternBank:{path:memory.storagePath,persist:memory.config.persistToDisk,loadedKeys:Object.keys(memory.patterns)},mtf,registered:orch.strategies.map(s=>s.name)},null,2)+'\n');
+if(memory._saveTimer)clearInterval(memory._saveTimer);

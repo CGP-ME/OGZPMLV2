@@ -1,0 +1,180 @@
+{
+  "final": {
+    "branch": "codex/archive-legacy-env",
+    "cachedDiffEmpty": true,
+    "head": "dd4e7cce8b54994d565a3383f8d7184e19148912",
+    "tree": "f66b7d23cab98fe1e9e2ee7d33426738518c1c96",
+    "unstagedPaths": [
+      "CHANGELOG.md",
+      "config/internals.json",
+      "config/settings.json",
+      "core/ExitContractManager.js",
+      "core/OrderExecutor.js",
+      "core/StateManager.js",
+      "core/StrategyOrchestrator.js",
+      "core/TradingLoop.js",
+      "core/dto/DecisionLedgerSchema.js",
+      "foundation/ConfigLoader.js",
+      "modules/DonchianBreakout.js",
+      "modules/EMATrendRetest.js",
+      "modules/PropSafeEMAPullback.js",
+      "modules/RSI2MeanReversion.js",
+      "modules/TimeSeriesMomentum.js",
+      "ogzprime-ssl-server.js",
+      "test/mercury-astra-challenger.test.js",
+      "test/session-router-fail-safe.test.js",
+      "test/trade-replay-capture-contract.test.js",
+      "trai_brain/mercury-bridge/react-loop.js"
+    ]
+  },
+  "gitCommands": {
+    "branch": {
+      "command": [
+        "git",
+        "branch",
+        "--show-current"
+      ],
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "codex/archive-legacy-env\n"
+    },
+    "cachedDiff": {
+      "command": [
+        "git",
+        "diff",
+        "--cached",
+        "--quiet"
+      ],
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": ""
+    },
+    "currentUnstagedNamesOnly": {
+      "command": [
+        "git",
+        "diff",
+        "--name-only"
+      ],
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "CHANGELOG.md\nconfig/internals.json\nconfig/settings.json\ncore/ExitContractManager.js\ncore/OrderExecutor.js\ncore/StateManager.js\ncore/StrategyOrchestrator.js\ncore/TradingLoop.js\ncore/dto/DecisionLedgerSchema.js\nfoundation/ConfigLoader.js\nmodules/DonchianBreakout.js\nmodules/EMATrendRetest.js\nmodules/PropSafeEMAPullback.js\nmodules/RSI2MeanReversion.js\nmodules/TimeSeriesMomentum.js\nogzprime-ssl-server.js\ntest/mercury-astra-challenger.test.js\ntest/session-router-fail-safe.test.js\ntest/trade-replay-capture-contract.test.js\ntrai_brain/mercury-bridge/react-loop.js\n"
+    },
+    "head": {
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "dd4e7cce8b54994d565a3383f8d7184e19148912\n"
+    },
+    "headAdvanceNamesOnly": {
+      "command": [
+        "git",
+        "diff",
+        "--name-status",
+        "d82db7e8903313f67f20aa18a65bc209fc609979",
+        "HEAD"
+      ],
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "M\tCHANGELOG.md\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-baseline/BASELINE.json\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-baseline/CATALOG-SUMMARY.json\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-baseline/PARENT-CHECKS.json\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-baseline/README.md\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-baseline/RECEIPT.json\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-baseline/fixtures/matrix-catalog-v2.cjs\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-baseline/fixtures/matrix-catalog.cjs\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-baseline/matrix-catalog-execution.json\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-baseline/matrix-catalog-v2-execution.json\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-baseline/native-replay-execution.json\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-baseline/synthetic-trade-rows.csv\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-backtester/PAIR-PROMPT.md\nA\togz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-backtester/README.md\n"
+    },
+    "trackedStatus": {
+      "command": [
+        "git",
+        "status",
+        "--short",
+        "--branch",
+        "--untracked-files=no"
+      ],
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "## codex/archive-legacy-env...origin/codex/archive-legacy-env\n M CHANGELOG.md\n M config/internals.json\n M config/settings.json\n M core/ExitContractManager.js\n M core/OrderExecutor.js\n M core/StateManager.js\n M core/StrategyOrchestrator.js\n M core/TradingLoop.js\n M core/dto/DecisionLedgerSchema.js\n M foundation/ConfigLoader.js\n M modules/DonchianBreakout.js\n M modules/EMATrendRetest.js\n M modules/PropSafeEMAPullback.js\n M modules/RSI2MeanReversion.js\n M modules/TimeSeriesMomentum.js\n M ogzprime-ssl-server.js\n M test/mercury-astra-challenger.test.js\n M test/session-router-fail-safe.test.js\n M test/trade-replay-capture-contract.test.js\n M trai_brain/mercury-bridge/react-loop.js\n"
+    },
+    "tree": {
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD^{tree}"
+      ],
+      "exitCode": 0,
+      "stderr": "",
+      "stdout": "f66b7d23cab98fe1e9e2ee7d33426738518c1c96\n"
+    }
+  },
+  "headAdvance": {
+    "applicationOrConfigurationPathInCommitDiff": false,
+    "changedPathNames": [
+      "CHANGELOG.md",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-baseline/BASELINE.json",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-baseline/CATALOG-SUMMARY.json",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-baseline/PARENT-CHECKS.json",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-baseline/README.md",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-baseline/RECEIPT.json",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-baseline/fixtures/matrix-catalog-v2.cjs",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-baseline/fixtures/matrix-catalog.cjs",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-baseline/matrix-catalog-execution.json",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-baseline/matrix-catalog-v2-execution.json",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-baseline/native-replay-execution.json",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-baseline/synthetic-trade-rows.csv",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-backtester/PAIR-PROMPT.md",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-backtester/README.md"
+    ],
+    "contentNotOpened": true,
+    "metadataOnlyChecked": true,
+    "parentReportedDocumentationDelivery": "dd4e7cce8b54994d565a3383f8d7184e19148912"
+  },
+  "initial": {
+    "branch": "codex/archive-legacy-env",
+    "cachedDiffEmpty": true,
+    "head": "d82db7e8903313f67f20aa18a65bc209fc609979",
+    "inheritedUnstagedPaths": [
+      "CHANGELOG.md",
+      "config/internals.json",
+      "config/settings.json",
+      "core/ExitContractManager.js",
+      "core/OrderExecutor.js",
+      "core/StateManager.js",
+      "core/StrategyOrchestrator.js",
+      "core/TradingLoop.js",
+      "core/dto/DecisionLedgerSchema.js",
+      "foundation/ConfigLoader.js",
+      "modules/DonchianBreakout.js",
+      "modules/EMATrendRetest.js",
+      "modules/PropSafeEMAPullback.js",
+      "modules/RSI2MeanReversion.js",
+      "modules/TimeSeriesMomentum.js",
+      "ogzprime-ssl-server.js",
+      "test/mercury-astra-challenger.test.js",
+      "test/session-router-fail-safe.test.js",
+      "test/trade-replay-capture-contract.test.js",
+      "trai_brain/mercury-bridge/react-loop.js"
+    ],
+    "tree": "9d97ddc680c126a572555cd0b293b67aa70d3b3b"
+  },
+  "ownership": {
+    "authoredOnlyAssignedPacket": true,
+    "limitations": "No application writes were made by this investigator. Only inspected files have first-observation byte comparisons; unchanged tracked status is not a whole-checkout byte proof. Parent documentation paths were seen as names only.",
+    "noApplicationConfigurationRuntimeWrites": true,
+    "uninspectedInheritedPaths": [
+      "CHANGELOG.md",
+      "core/dto/DecisionLedgerSchema.js",
+      "ogzprime-ssl-server.js",
+      "test/mercury-astra-challenger.test.js",
+      "test/session-router-fail-safe.test.js",
+      "test/trade-replay-capture-contract.test.js",
+      "trai_brain/mercury-bridge/react-loop.js"
+    ]
+  },
+  "recordedAtUtc": "2026-12-01T09:00:16.651949+00:00",
+  "schemaVersion": 1,
+  "sourceComparison": {
+    "allInspectedSourceUnchanged": true,
+    "allOperatingUnchanged": true,
+    "changes": [],
+    "inspectedApplicationConfigurationFiles": 52,
+    "operatingFiles": 10
+  }
+}

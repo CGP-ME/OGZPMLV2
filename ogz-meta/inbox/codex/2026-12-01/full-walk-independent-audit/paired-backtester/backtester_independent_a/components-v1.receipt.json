@@ -1,0 +1,15 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-backtester/backtester_independent_a/fixtures/components-v1.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/paired-backtester/backtester_independent_a/fixtures/components-v1.cjs"
+  ],
+  "fixtureSha256": "dad7db714caef38d7d8505e30712d6336c32b46fa4d88486311c70785aff0e62",
+  "startedUtc": "2026-12-01T08:24:35.049874+00:00",
+  "finishedUtc": "2026-12-01T08:24:35.956561+00:00",
+  "exitCode": 0
+}

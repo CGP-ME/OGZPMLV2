@@ -1,0 +1,76 @@
+{
+  "result": {
+    "patterns": 1,
+    "antiPatterns": 0,
+    "totalTrades": 25,
+    "scannedFiles": 1,
+    "skippedFiles": 0,
+    "dimensionCount": 1,
+    "outputPath": "/tmp/independent-a-harvest/pack.json",
+    "reportPath": "/tmp/independent-a-harvest/pattern-harvest-report.json"
+  },
+  "pack": {
+    "version": "2.0-harvested",
+    "generated": "2026-12-01T08:30:15.830Z",
+    "source": "explicit-synthetic-fixture",
+    "totalTrades": 25,
+    "filters": {
+      "minTrades": 20,
+      "boostThreshold": 0.55,
+      "penaltyThreshold": 0.4
+    },
+    "patterns": [
+      {
+        "id": "PAT-RSI-MORNIN-TUE-SCALP",
+        "dimensions": {
+          "strategy": "RSI",
+          "session": "morning",
+          "dayOfWeek": "Tue",
+          "holdBucket": "scalp",
+          "confidenceTier": "high",
+          "exitType": "take_profit"
+        },
+        "confidenceBoost": 1.2,
+        "stats": {
+          "trades": 25,
+          "winRate": 1,
+          "avgPnl": 2,
+          "source": "explicit-synthetic-fixture"
+        }
+      }
+    ],
+    "antiPatterns": []
+  },
+  "signal": {
+    "strategy": "RSI",
+    "direction": "buy",
+    "confidence": 80
+  },
+  "context": {
+    "timestamp": 1704211200000,
+    "session": "morning",
+    "dayOfWeek": "Tue",
+    "strategy": "RSI",
+    "holdEstimate": 15,
+    "confidenceTier": "high",
+    "exitType": "take_profit",
+    "entryPrice": 100
+  },
+  "actualDimensions": {
+    "direction": "buy",
+    "session": "morning",
+    "dayOfWeek": "Tue",
+    "confTier": "high",
+    "holdBucket": "scalp",
+    "priceBucket": "low"
+  },
+  "evaluation": {
+    "confidenceMultiplier": 1,
+    "matchedPatterns": [],
+    "matchedAntiPatterns": [],
+    "patternBoost": 1,
+    "patternPenalty": 1,
+    "recommendation": "neutral",
+    "adjustedConfidence": 80
+  }
+}
