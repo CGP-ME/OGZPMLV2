@@ -1,0 +1,15 @@
+{
+  "preparedUtc": "2026-12-01T11:37:56.124737+00:00",
+  "committedBase": "7466d8fbc224a494e29d8212f35e8bacc6bc617c",
+  "base": "e21ab16b0402f7d99b681e9e62ee87f35c66c53c",
+  "candidate": "c83988b122cdb7d0d4116f8013ce58c00c0f8d33",
+  "changedFiles": [
+    "tools/grid-search-confidence.js",
+    "tools/matrix-sweep.js",
+    "tools/parallel-backtest.js",
+    "tools/single-backtest.js",
+    "core/RuntimeAuditSink.js",
+    "run-empire-v2.js"
+  ],
+  "reviewStatus": "pending"
+}

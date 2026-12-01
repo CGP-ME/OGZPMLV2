@@ -1,0 +1,468 @@
+{
+  "scope": "Actual worker state and learned-bank path ownership; no trade or profit certification",
+  "observations": {
+    "final-base": {
+      "tree": "59c78c2befdb66c86d46858f2ae25fd926302e49",
+      "reports": [
+        {
+          "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/runs/1796122286435-16-matrix-1796122284896-cbit-6cebb52d-a75d-4f65-8b34-903492597232/report-TSLA.json",
+          "candles": 24,
+          "errors": 0,
+          "complete": true,
+          "tradeRows": 0
+        },
+        {
+          "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/runs/1796122286400-10-matrix-1796122284771-8453-88d567d9-9b03-4c07-8ab6-2c144e3f701c/report-TSLA.json",
+          "candles": 24,
+          "errors": 0,
+          "complete": true,
+          "tradeRows": 0
+        },
+        {
+          "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/runs/1796122288860-46-parallel-second-1796122287302-9fgu-d9b0849d-5b06-4d9d-9002-a01688d93dad/report-TSLA.json",
+          "candles": 24,
+          "errors": 0,
+          "complete": true,
+          "tradeRows": 0
+        },
+        {
+          "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/runs/1796122288787-39-parallel-first-1796122287167-pz9e-5f569b6b-4dfb-4cd8-9161-e6175eb8f724/report-TSLA.json",
+          "candles": 24,
+          "errors": 0,
+          "complete": true,
+          "tradeRows": 0
+        },
+        {
+          "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/single/runs/1796122291268-68-single-1796122289518-61-03c5f5c1-6279-4ea4-9e13-7318c62154d2/report-TSLA.json",
+          "candles": 24,
+          "errors": 0,
+          "complete": true,
+          "tradeRows": 0
+        },
+        {
+          "path": "backtest-results/runs/1796122293645-93-grid-70pct-1796122291750-454907ef-f47d-47a8-acf8-7fccdba8d41d/report-TSLA.json",
+          "candles": 24,
+          "errors": 0,
+          "complete": true,
+          "tradeRows": 0
+        },
+        {
+          "path": "backtest-results/runs/1796122293425-86-grid-60pct-1796122291623-4ae9e8d3-af75-4571-9ce7-85dff39ff679/report-TSLA.json",
+          "candles": 24,
+          "errors": 0,
+          "complete": true,
+          "tradeRows": 0
+        }
+      ],
+      "banks": [
+        {
+          "path": "data/backtest/unified-patterns.backtest.TSLA.json",
+          "observations": 60,
+          "outcomes": 0
+        }
+      ],
+      "descriptorStates": [
+        {
+          "stateFile": "/opt/ogzprime/OGZPMLV2/data/state-parallel-first-1796122287167-pz9e.json",
+          "dataDir": "/opt/ogzprime/OGZPMLV2/data/backtest",
+          "freshStart": false
+        },
+        {
+          "stateFile": "/opt/ogzprime/OGZPMLV2/data/state-parallel-second-1796122287302-9fgu.json",
+          "dataDir": "/opt/ogzprime/OGZPMLV2/data/backtest",
+          "freshStart": false
+        },
+        {
+          "stateFile": "/opt/ogzprime/OGZPMLV2/data/state-matrix-1796122284771-8453.json",
+          "dataDir": "/opt/ogzprime/OGZPMLV2/data/backtest",
+          "freshStart": false
+        },
+        {
+          "stateFile": "/opt/ogzprime/OGZPMLV2/data/state-matrix-1796122284896-cbit.json",
+          "dataDir": "/opt/ogzprime/OGZPMLV2/data/backtest",
+          "freshStart": false
+        }
+      ],
+      "unrelatedEvidenceExists": false,
+      "resultSha256": "cca8da634a45b2117a2b299f1445210265b16aa8b8c1cdc224b47971eb4c8c7c"
+    },
+    "final-candidate": {
+      "tree": "2874391a0cbc24ee8837175955c85b3e0773f178",
+      "reports": [
+        {
+          "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/runs/1796122286642-10-matrix-1796122284902-dnrq-fe5d5fce-7b32-458e-bfd4-0eb13fda015f/report-TSLA.json",
+          "candles": 24,
+          "errors": 0,
+          "complete": true,
+          "tradeRows": 0
+        },
+        {
+          "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/runs/1796122286510-16-matrix-1796122285033-hc8q-c4159e7a-a022-4b94-a6c2-8d9dc3066017/report-TSLA.json",
+          "candles": 24,
+          "errors": 0,
+          "complete": true,
+          "tradeRows": 0
+        },
+        {
+          "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/runs/1796122289077-45-parallel-second-1796122287371-adxk-d821d349-9829-49da-ab7a-0313b44dbb46/report-TSLA.json",
+          "candles": 24,
+          "errors": 0,
+          "complete": true,
+          "tradeRows": 0
+        },
+        {
+          "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/runs/1796122288966-39-parallel-first-1796122287247-igs7-bec60937-11bc-4778-9b55-f6ea607e68c2/report-TSLA.json",
+          "candles": 24,
+          "errors": 0,
+          "complete": true,
+          "tradeRows": 0
+        },
+        {
+          "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/single/runs/1796122291597-68-single-1796122289780-61-1e04455f-5ed7-48e9-8d75-18261018bda7/report-TSLA.json",
+          "candles": 24,
+          "errors": 0,
+          "complete": true,
+          "tradeRows": 0
+        },
+        {
+          "path": "backtest-results/runs/1796122293913-93-grid-70pct-1796122292132-7ab62cb4-3572-4ac5-89c7-10a830c32aab/report-TSLA.json",
+          "candles": 24,
+          "errors": 0,
+          "complete": true,
+          "tradeRows": 0
+        },
+        {
+          "path": "backtest-results/runs/1796122293789-86-grid-60pct-1796122291987-0d6f30d9-c746-416c-b9c2-33e8d7d237a8/report-TSLA.json",
+          "candles": 24,
+          "errors": 0,
+          "complete": true,
+          "tradeRows": 0
+        }
+      ],
+      "banks": [
+        {
+          "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/worker-state/matrix-1796122285033-hc8q/unified-patterns.backtest.TSLA.json",
+          "observations": 15,
+          "outcomes": 0
+        },
+        {
+          "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/worker-state/matrix-1796122284902-dnrq/unified-patterns.backtest.TSLA.json",
+          "observations": 15,
+          "outcomes": 0
+        },
+        {
+          "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/worker-state/parallel-second-1796122287371-adxk/unified-patterns.backtest.TSLA.json",
+          "observations": 15,
+          "outcomes": 0
+        },
+        {
+          "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/worker-state/parallel-first-1796122287247-igs7/unified-patterns.backtest.TSLA.json",
+          "observations": 15,
+          "outcomes": 0
+        },
+        {
+          "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/single/worker-state/single-1796122289780-61/unified-patterns.backtest.TSLA.json",
+          "observations": 15,
+          "outcomes": 0
+        },
+        {
+          "path": "backtest-results/worker-state/grid-70pct-1796122292132/unified-patterns.backtest.TSLA.json",
+          "observations": 15,
+          "outcomes": 0
+        },
+        {
+          "path": "backtest-results/worker-state/grid-60pct-1796122291987/unified-patterns.backtest.TSLA.json",
+          "observations": 15,
+          "outcomes": 0
+        }
+      ],
+      "descriptorStates": [
+        {
+          "stateFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/worker-state/parallel-first-1796122287247-igs7/account.json",
+          "dataDir": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/worker-state/parallel-first-1796122287247-igs7",
+          "freshStart": true
+        },
+        {
+          "stateFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/worker-state/parallel-second-1796122287371-adxk/account.json",
+          "dataDir": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/worker-state/parallel-second-1796122287371-adxk",
+          "freshStart": true
+        },
+        {
+          "stateFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/worker-state/matrix-1796122284902-dnrq/account.json",
+          "dataDir": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/worker-state/matrix-1796122284902-dnrq",
+          "freshStart": true
+        },
+        {
+          "stateFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/worker-state/matrix-1796122285033-hc8q/account.json",
+          "dataDir": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/worker-state/matrix-1796122285033-hc8q",
+          "freshStart": true
+        }
+      ],
+      "unrelatedEvidenceExists": true,
+      "resultSha256": "db67a7b64d7009d0f809d9d892354149f8d35ed3a04d4b78afdd255476b14940"
+    }
+  },
+  "checks": [
+    {
+      "check": "final-base artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/sweep-1796122289202.json",
+      "pass": true
+    },
+    {
+      "check": "final-base artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/ledger/autopsy_2026-12-01.jsonl",
+      "pass": true
+    },
+    {
+      "check": "final-base artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/matrix-tsla-synthetic-RSI-conf-2026-12-01-1796122286804.csv",
+      "pass": true
+    },
+    {
+      "check": "final-base artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/matrix-tsla-synthetic-RSI-conf-2026-12-01-1796122286804.json",
+      "pass": true
+    },
+    {
+      "check": "final-base artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/ledger/autopsy_2026-12-01.jsonl",
+      "pass": true
+    },
+    {
+      "check": "final-base artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/runs/1796122286435-16-matrix-1796122284896-cbit-6cebb52d-a75d-4f65-8b34-903492597232/trades.csv",
+      "pass": true
+    },
+    {
+      "check": "final-base artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/runs/1796122286435-16-matrix-1796122284896-cbit-6cebb52d-a75d-4f65-8b34-903492597232/report-TSLA.json",
+      "pass": true
+    },
+    {
+      "check": "final-base artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/runs/1796122286400-10-matrix-1796122284771-8453-88d567d9-9b03-4c07-8ab6-2c144e3f701c/trades.csv",
+      "pass": true
+    },
+    {
+      "check": "final-base artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/runs/1796122286400-10-matrix-1796122284771-8453-88d567d9-9b03-4c07-8ab6-2c144e3f701c/report-TSLA.json",
+      "pass": true
+    },
+    {
+      "check": "final-base artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/runs/1796122288860-46-parallel-second-1796122287302-9fgu-d9b0849d-5b06-4d9d-9002-a01688d93dad/trades.csv",
+      "pass": true
+    },
+    {
+      "check": "final-base artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/runs/1796122288860-46-parallel-second-1796122287302-9fgu-d9b0849d-5b06-4d9d-9002-a01688d93dad/report-TSLA.json",
+      "pass": true
+    },
+    {
+      "check": "final-base artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/runs/1796122288787-39-parallel-first-1796122287167-pz9e-5f569b6b-4dfb-4cd8-9161-e6175eb8f724/trades.csv",
+      "pass": true
+    },
+    {
+      "check": "final-base artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/runs/1796122288787-39-parallel-first-1796122287167-pz9e-5f569b6b-4dfb-4cd8-9161-e6175eb8f724/report-TSLA.json",
+      "pass": true
+    },
+    {
+      "check": "final-base artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/single/ledger/autopsy_2026-12-01.jsonl",
+      "pass": true
+    },
+    {
+      "check": "final-base artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/single/runs/1796122291268-68-single-1796122289518-61-03c5f5c1-6279-4ea4-9e13-7318c62154d2/trades.csv",
+      "pass": true
+    },
+    {
+      "check": "final-base artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/single/runs/1796122291268-68-single-1796122289518-61-03c5f5c1-6279-4ea4-9e13-7318c62154d2/report-TSLA.json",
+      "pass": true
+    },
+    {
+      "check": "final-base artifact data/backtest/unified-patterns.backtest.TSLA.json",
+      "pass": true
+    },
+    {
+      "check": "final-base artifact data/backtest/unified-patterns.backtest.TSLA.backup.json",
+      "pass": true
+    },
+    {
+      "check": "final-base artifact backtest-results/ledger/decisions_2026-12-01.jsonl",
+      "pass": true
+    },
+    {
+      "check": "final-base artifact backtest-results/ledger/autopsy_2026-12-01.jsonl",
+      "pass": true
+    },
+    {
+      "check": "final-base artifact backtest-results/runs/1796122293645-93-grid-70pct-1796122291750-454907ef-f47d-47a8-acf8-7fccdba8d41d/trades.csv",
+      "pass": true
+    },
+    {
+      "check": "final-base artifact backtest-results/runs/1796122293645-93-grid-70pct-1796122291750-454907ef-f47d-47a8-acf8-7fccdba8d41d/report-TSLA.json",
+      "pass": true
+    },
+    {
+      "check": "final-base artifact backtest-results/runs/1796122293425-86-grid-60pct-1796122291623-4ae9e8d3-af75-4571-9ce7-85dff39ff679/trades.csv",
+      "pass": true
+    },
+    {
+      "check": "final-base artifact backtest-results/runs/1796122293425-86-grid-60pct-1796122291623-4ae9e8d3-af75-4571-9ce7-85dff39ff679/report-TSLA.json",
+      "pass": true
+    },
+    {
+      "check": "final-base all four CLIs exit 0",
+      "pass": true
+    },
+    {
+      "check": "final-base seven native workers complete 24 provided rows with zero errors",
+      "pass": true
+    },
+    {
+      "check": "final-base no natural trades in short ownership probe",
+      "pass": true
+    },
+    {
+      "check": "final-candidate artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/sweep-1796122289422.json",
+      "pass": true
+    },
+    {
+      "check": "final-candidate artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/ledger/autopsy_2026-12-01.jsonl",
+      "pass": true
+    },
+    {
+      "check": "final-candidate artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/matrix-tsla-synthetic-RSI-conf-2026-12-01-1796122286931.csv",
+      "pass": true
+    },
+    {
+      "check": "final-candidate artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/matrix-tsla-synthetic-RSI-conf-2026-12-01-1796122286931.json",
+      "pass": true
+    },
+    {
+      "check": "final-candidate artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/ledger/autopsy_2026-12-01.jsonl",
+      "pass": true
+    },
+    {
+      "check": "final-candidate artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/worker-state/matrix-1796122285033-hc8q/unified-patterns.backtest.TSLA.json",
+      "pass": true
+    },
+    {
+      "check": "final-candidate artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/worker-state/matrix-1796122284902-dnrq/unified-patterns.backtest.TSLA.json",
+      "pass": true
+    },
+    {
+      "check": "final-candidate artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/runs/1796122286642-10-matrix-1796122284902-dnrq-fe5d5fce-7b32-458e-bfd4-0eb13fda015f/trades.csv",
+      "pass": true
+    },
+    {
+      "check": "final-candidate artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/runs/1796122286642-10-matrix-1796122284902-dnrq-fe5d5fce-7b32-458e-bfd4-0eb13fda015f/report-TSLA.json",
+      "pass": true
+    },
+    {
+      "check": "final-candidate artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/runs/1796122286510-16-matrix-1796122285033-hc8q-c4159e7a-a022-4b94-a6c2-8d9dc3066017/trades.csv",
+      "pass": true
+    },
+    {
+      "check": "final-candidate artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/runs/1796122286510-16-matrix-1796122285033-hc8q-c4159e7a-a022-4b94-a6c2-8d9dc3066017/report-TSLA.json",
+      "pass": true
+    },
+    {
+      "check": "final-candidate artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/worker-state/parallel-second-1796122287371-adxk/unified-patterns.backtest.TSLA.json",
+      "pass": true
+    },
+    {
+      "check": "final-candidate artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/worker-state/parallel-first-1796122287247-igs7/unified-patterns.backtest.TSLA.json",
+      "pass": true
+    },
+    {
+      "check": "final-candidate artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/runs/1796122289077-45-parallel-second-1796122287371-adxk-d821d349-9829-49da-ab7a-0313b44dbb46/trades.csv",
+      "pass": true
+    },
+    {
+      "check": "final-candidate artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/runs/1796122289077-45-parallel-second-1796122287371-adxk-d821d349-9829-49da-ab7a-0313b44dbb46/report-TSLA.json",
+      "pass": true
+    },
+    {
+      "check": "final-candidate artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/runs/1796122288966-39-parallel-first-1796122287247-igs7-bec60937-11bc-4778-9b55-f6ea607e68c2/trades.csv",
+      "pass": true
+    },
+    {
+      "check": "final-candidate artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/runs/1796122288966-39-parallel-first-1796122287247-igs7-bec60937-11bc-4778-9b55-f6ea607e68c2/report-TSLA.json",
+      "pass": true
+    },
+    {
+      "check": "final-candidate artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/single/ledger/autopsy_2026-12-01.jsonl",
+      "pass": true
+    },
+    {
+      "check": "final-candidate artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/single/worker-state/single-1796122289780-61/unified-patterns.backtest.TSLA.json",
+      "pass": true
+    },
+    {
+      "check": "final-candidate artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/single/runs/1796122291597-68-single-1796122289780-61-1e04455f-5ed7-48e9-8d75-18261018bda7/trades.csv",
+      "pass": true
+    },
+    {
+      "check": "final-candidate artifact ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/single/runs/1796122291597-68-single-1796122289780-61-1e04455f-5ed7-48e9-8d75-18261018bda7/report-TSLA.json",
+      "pass": true
+    },
+    {
+      "check": "final-candidate artifact data/state-parallel-unrelated-evidence.json",
+      "pass": true
+    },
+    {
+      "check": "final-candidate artifact backtest-results/ledger/decisions_2026-12-01.jsonl",
+      "pass": true
+    },
+    {
+      "check": "final-candidate artifact backtest-results/ledger/autopsy_2026-12-01.jsonl",
+      "pass": true
+    },
+    {
+      "check": "final-candidate artifact backtest-results/worker-state/grid-70pct-1796122292132/unified-patterns.backtest.TSLA.json",
+      "pass": true
+    },
+    {
+      "check": "final-candidate artifact backtest-results/worker-state/grid-60pct-1796122291987/unified-patterns.backtest.TSLA.json",
+      "pass": true
+    },
+    {
+      "check": "final-candidate artifact backtest-results/runs/1796122293913-93-grid-70pct-1796122292132-7ab62cb4-3572-4ac5-89c7-10a830c32aab/trades.csv",
+      "pass": true
+    },
+    {
+      "check": "final-candidate artifact backtest-results/runs/1796122293913-93-grid-70pct-1796122292132-7ab62cb4-3572-4ac5-89c7-10a830c32aab/report-TSLA.json",
+      "pass": true
+    },
+    {
+      "check": "final-candidate artifact backtest-results/runs/1796122293789-86-grid-60pct-1796122291987-0d6f30d9-c746-416c-b9c2-33e8d7d237a8/trades.csv",
+      "pass": true
+    },
+    {
+      "check": "final-candidate artifact backtest-results/runs/1796122293789-86-grid-60pct-1796122291987-0d6f30d9-c746-416c-b9c2-33e8d7d237a8/report-TSLA.json",
+      "pass": true
+    },
+    {
+      "check": "final-candidate all four CLIs exit 0",
+      "pass": true
+    },
+    {
+      "check": "final-candidate seven native workers complete 24 provided rows with zero errors",
+      "pass": true
+    },
+    {
+      "check": "final-candidate no natural trades in short ownership probe",
+      "pass": true
+    },
+    {
+      "check": "base shared bank reproduced",
+      "pass": true
+    },
+    {
+      "check": "candidate seven unique banks",
+      "pass": true
+    },
+    {
+      "check": "candidate banks retain only own 15 observations",
+      "pass": true
+    },
+    {
+      "check": "four persisted matrix/parallel descriptor receipts fresh and owned",
+      "pass": true
+    },
+    {
+      "check": "unrelated synthetic evidence preserved after broad cleanup removal",
+      "pass": true
+    }
+  ],
+  "failures": []
+}

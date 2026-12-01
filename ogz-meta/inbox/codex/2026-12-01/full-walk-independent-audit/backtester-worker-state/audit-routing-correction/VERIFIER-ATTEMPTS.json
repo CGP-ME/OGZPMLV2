@@ -1,0 +1,14 @@
+[
+  {
+    "attempt": 1,
+    "outcome": "assertion failure over saved artifacts",
+    "expectation": "error message contains ALPACA_API_SECRET",
+    "actual": "[Alpaca] apiSecret is required",
+    "classification": "verifier wording mistake; native failures and source restoration were unaffected"
+  },
+  {
+    "attempt": 2,
+    "outcome": "all saved-evidence checks satisfied",
+    "correction": "compare the actual producer message"
+  }
+]

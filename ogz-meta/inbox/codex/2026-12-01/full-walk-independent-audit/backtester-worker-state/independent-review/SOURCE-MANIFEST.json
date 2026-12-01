@@ -1,0 +1,191 @@
+[
+  {
+    "path": "tools/matrix-sweep.js",
+    "ref": "59c78c2befdb66c86d46858f2ae25fd926302e49",
+    "label": "base",
+    "blob": "90707dd629857b98b2f9bf4f40a6ac9ce4f68f59",
+    "sha256": "f071b9525c5cfc3a004df614cb8a068a95c18a09974f6bbdbc7875ecd63acd90",
+    "bytes": 50571,
+    "lines": 1199
+  },
+  {
+    "path": "tools/parallel-backtest.js",
+    "ref": "59c78c2befdb66c86d46858f2ae25fd926302e49",
+    "label": "base",
+    "blob": "0a304dfcfe35946c21d12d8e5a36593115672a4e",
+    "sha256": "07dbefc865903c5100e93119015656d839c953ec877ce5ef73dc5c0833a73e72",
+    "bytes": 38464,
+    "lines": 910
+  },
+  {
+    "path": "tools/single-backtest.js",
+    "ref": "59c78c2befdb66c86d46858f2ae25fd926302e49",
+    "label": "base",
+    "blob": "4b6e85ca057026d13bd4daf47048521f8c0eafa4",
+    "sha256": "5417027ed2cb97420f8638408cc086978ec72d1ed9827f8167cadefdd406ccc4",
+    "bytes": 5774,
+    "lines": 187
+  },
+  {
+    "path": "tools/grid-search-confidence.js",
+    "ref": "59c78c2befdb66c86d46858f2ae25fd926302e49",
+    "label": "base",
+    "blob": "b93386eb275a95f686e74ff00087dd53e2ca8f09",
+    "sha256": "6ffb79ede57f3b672f5293a4de8e63f6bf4b96b9df5f4cf3fc90f102e987534f",
+    "bytes": 9510,
+    "lines": 256
+  },
+  {
+    "path": "tools/matrix-sweep.js",
+    "ref": "2874391a0cbc24ee8837175955c85b3e0773f178",
+    "label": "candidate",
+    "blob": "0625bd7249cad703bd9c64c7f863d63bd4853d2a",
+    "sha256": "c2d2ae5114e3ea947e29f091ebbb044ae672a4d39178877b29ad7af4ac629af8",
+    "bytes": 50573,
+    "lines": 1200
+  },
+  {
+    "path": "tools/parallel-backtest.js",
+    "ref": "2874391a0cbc24ee8837175955c85b3e0773f178",
+    "label": "candidate",
+    "blob": "dd7b727cf6ae8359e71112d7e5fb3335a7709118",
+    "sha256": "94912200344bc146569ecba69806c40a6da075adf574077e76fb804a1d2f095d",
+    "bytes": 38038,
+    "lines": 898
+  },
+  {
+    "path": "tools/single-backtest.js",
+    "ref": "2874391a0cbc24ee8837175955c85b3e0773f178",
+    "label": "candidate",
+    "blob": "ef5644f83a339cdbc489e818461129375291f0ed",
+    "sha256": "70330b0565221ac268e2072f02ccf9f0f1753cffc40f5a5aed5dda2a28e5c494",
+    "bytes": 5755,
+    "lines": 187
+  },
+  {
+    "path": "tools/grid-search-confidence.js",
+    "ref": "2874391a0cbc24ee8837175955c85b3e0773f178",
+    "label": "candidate",
+    "blob": "37cecdf67a5b883181f7bd42ebcf2327e96f13c9",
+    "sha256": "e89d1c3afca9dabb5cbb2f08354aec32cbd284f7173f62c9dd5bfaf1fc9d18fd",
+    "bytes": 9521,
+    "lines": 256
+  },
+  {
+    "path": "tools/backtest-worker-env.js",
+    "ref": "2874391a0cbc24ee8837175955c85b3e0773f178",
+    "label": "candidate",
+    "blob": "7e20694c8fbb35d25b59b72f6773b30e88a5d99e",
+    "sha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+    "bytes": 9580,
+    "lines": 235
+  },
+  {
+    "path": "foundation/ConfigLoader.js",
+    "ref": "2874391a0cbc24ee8837175955c85b3e0773f178",
+    "label": "candidate",
+    "blob": "07be7cbb7247cecf92a0ee28e4aad15d8288930b",
+    "sha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+    "bytes": 267638,
+    "lines": 4668
+  },
+  {
+    "path": "core/OutputPaths.js",
+    "ref": "2874391a0cbc24ee8837175955c85b3e0773f178",
+    "label": "candidate",
+    "blob": "d0817a2e029a1546cd763ab2cff336fda6aca6a6",
+    "sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+    "bytes": 2815,
+    "lines": 95
+  },
+  {
+    "path": "core/UnifiedPatternMemory.js",
+    "ref": "2874391a0cbc24ee8837175955c85b3e0773f178",
+    "label": "candidate",
+    "blob": "77b9f16601e21d92d41dce4c3b8b2c393b254d19",
+    "sha256": "4b097815f60dc7b86400babd89eb34ca6faabf3370bfb90e73c86e0df29ecf73",
+    "bytes": 48334,
+    "lines": 1210
+  },
+  {
+    "path": "core/StateManager.js",
+    "ref": "2874391a0cbc24ee8837175955c85b3e0773f178",
+    "label": "candidate",
+    "blob": "809d3825c1ec3cc5503de33856f0da7c9ff6cea7",
+    "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+    "bytes": 208949,
+    "lines": 5115
+  },
+  {
+    "path": "run-empire-v2.js",
+    "ref": "2874391a0cbc24ee8837175955c85b3e0773f178",
+    "label": "candidate",
+    "blob": "eaf9e58a8ab87e247db9dbe33221df830a3d0ab2",
+    "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+    "bytes": 190935,
+    "lines": 4050
+  },
+  {
+    "path": "core/RuntimeAuditSink.js",
+    "ref": "2874391a0cbc24ee8837175955c85b3e0773f178",
+    "label": "candidate",
+    "blob": "c35d21c0c4971b8b0773aa5898cb231887ed671e",
+    "sha256": "66b08094c50cad8179b75f138fe0bd4689cc35bd66720629ef93d19196cb1704",
+    "bytes": 16766,
+    "lines": 469
+  },
+  {
+    "path": "core/PerformanceAnalyzer.js",
+    "ref": "2874391a0cbc24ee8837175955c85b3e0773f178",
+    "label": "candidate",
+    "blob": "2ebed7fca86455da9766497b3311449979ae5b47",
+    "sha256": "c7c39eca75304124e1f9f197d0cd885759115dc7b3ade45c1ba0c5a5b8214ab2",
+    "bytes": 43881,
+    "lines": 1175
+  },
+  {
+    "path": "core/DecisionLedgerLogger.js",
+    "ref": "2874391a0cbc24ee8837175955c85b3e0773f178",
+    "label": "candidate",
+    "blob": "62318054a639ce5f1e0a24da8ecd990141962ed1",
+    "sha256": "367aa42bc0d6f2be49129b61190e446fe6b7ef806c8f6175227d36d6d0476fb1",
+    "bytes": 3932,
+    "lines": 134
+  },
+  {
+    "path": "core/DecisionAutopsyLogger.js",
+    "ref": "2874391a0cbc24ee8837175955c85b3e0773f178",
+    "label": "candidate",
+    "blob": "321e00474e68dad85d5b02946f4df01db6c31d2f",
+    "sha256": "bfc8289809490d509e0ddf2ab651fdac40ac3f23b89810ad204ebceea807f9ca",
+    "bytes": 2678,
+    "lines": 81
+  },
+  {
+    "path": "core/PipelineSnapshot.js",
+    "ref": "2874391a0cbc24ee8837175955c85b3e0773f178",
+    "label": "candidate",
+    "blob": "242fee05b2d514878dac180ce06a12f19c07658c",
+    "sha256": "138d289b9b45129b455f81037fe37bdbe89a914532ecfb877032cbc61348db47",
+    "bytes": 14713,
+    "lines": 492
+  },
+  {
+    "path": "core/TradeJournalBridge.js",
+    "ref": "2874391a0cbc24ee8837175955c85b3e0773f178",
+    "label": "candidate",
+    "blob": "240998548cfe9e0fc74fff9eec0b674666c6911e",
+    "sha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+    "bytes": 80566,
+    "lines": 1767
+  },
+  {
+    "path": "core/TradeJournal.js",
+    "ref": "2874391a0cbc24ee8837175955c85b3e0773f178",
+    "label": "candidate",
+    "blob": "ad887d930ea86129c87de28c7a92ac63d6dce111",
+    "sha256": "b44734bdbc0db3f415c8a6da94b2472e03fa87f413bd3eeacdb21a79e7c51e97",
+    "bytes": 66712,
+    "lines": 1512
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "base": "4bdee783bb31982180a5bbd7650d6ccf6a1a7b98",
+  "candidate": "9e479a865cd5dc2a282f1dc780c97a8de2ba2f74",
+  "description": "Delivered fee, matrix, input and learned-bank changes plus pending reviewed terminal and worker ownership candidates; exact-source integration, no host production edits."
+}

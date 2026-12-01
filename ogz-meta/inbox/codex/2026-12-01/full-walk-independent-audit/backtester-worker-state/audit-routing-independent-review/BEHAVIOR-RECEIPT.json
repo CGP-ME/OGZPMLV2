@@ -1,0 +1,482 @@
+{
+  "base": "e21ab16b0402f7d99b681e9e62ee87f35c66c53c",
+  "candidate": "c83988b122cdb7d0d4116f8013ce58c00c0f8d33",
+  "dependency": "7466d8fbc224a494e29d8212f35e8bacc6bc617c",
+  "disposition": "No new candidate defect found in the focused routing review; reproduced prior external-root defect is corrected. Bounded proof, not whole-worker approval.",
+  "nativeRuns": {
+    "base": 2,
+    "candidate": 2,
+    "expectedExit": 1,
+    "trigger": "Deliberately missing synthetic Alpaca API secret",
+    "tradingRows": 0
+  },
+  "allEvidenceChecksConsistent": true,
+  "checks": [
+    {
+      "name": "pinned archive identities",
+      "consistent": true,
+      "observed": {
+        "paths": 283,
+        "archiveSha256": "a0e832f0a65b59b2941c08bc0f39dc3eb7c10b6706df739dc3824933690afb9d",
+        "gzipSha256": "24d2f1852baa5f01b4a062b9ac8f8b5ab7478db94f619b6f14975632c8bad568"
+      }
+    },
+    {
+      "name": "all candidate sources explicitly restored before application imports",
+      "consistent": true,
+      "observed": []
+    },
+    {
+      "name": "source after native/method runs differs only by declared TRAI-off fixture settings",
+      "consistent": true,
+      "observed": [
+        "config/settings.json"
+      ]
+    },
+    {
+      "name": "exact base replacement core/RuntimeAuditSink.js",
+      "consistent": true,
+      "observed": "66b08094c50cad8179b75f138fe0bd4689cc35bd66720629ef93d19196cb1704"
+    },
+    {
+      "name": "exact base replacement run-empire-v2.js",
+      "consistent": true,
+      "observed": "82591cfdff07d098963ca0aba3229ccf3e2fcf88b7ad93378652204cc213483f"
+    },
+    {
+      "name": "mandatory isolation and exact fixture identity",
+      "consistent": true,
+      "observed": {
+        "command": [
+          "python3",
+          "scripts/test-isolated.py",
+          "--fixture",
+          "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/audit-routing-independent-review/fixtures/audit-routing-v1.py",
+          "--",
+          "python3",
+          "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/audit-routing-independent-review/fixtures/audit-routing-v1.py"
+        ],
+        "fixtureSha256": "ad6831f42912504b9fc28629a9acf9164cf1b90548f0c624506d08ee3b401033",
+        "exitCode": 0
+      }
+    },
+    {
+      "name": "complete synthetic artifact transport reconciles",
+      "consistent": true,
+      "observed": {
+        "artifacts": 34,
+        "mismatches": []
+      }
+    },
+    {
+      "name": "base two concurrent native failures and descriptor cleanup",
+      "consistent": true,
+      "observed": {
+        "results": [
+          {
+            "command": [
+              "node",
+              "tools/single-backtest.js",
+              "--name=same-external-label",
+              "--data=/opt/ogzprime/OGZPMLV2/audit-routing-evidence/alpaca-tsla-15m-synthetic.json",
+              "--solo=CandlePattern",
+              "--direction=both",
+              "--profile=current-eval",
+              "--fee-profile=ttp_real",
+              "--output-dir=/tmp/audit-routing-external-output"
+            ],
+            "exitCode": 1,
+            "startedUtc": "2026-12-01T11:43:03.588304+00:00",
+            "finishedUtc": "2026-12-01T11:43:05.462446+00:00"
+          },
+          {
+            "command": [
+              "node",
+              "tools/single-backtest.js",
+              "--name=same-external-label",
+              "--data=/opt/ogzprime/OGZPMLV2/audit-routing-evidence/alpaca-tsla-15m-synthetic.json",
+              "--solo=CandlePattern",
+              "--direction=both",
+              "--profile=current-eval",
+              "--fee-profile=ttp_real",
+              "--output-dir=/tmp/audit-routing-external-output"
+            ],
+            "exitCode": 1,
+            "startedUtc": "2026-12-01T11:43:03.589839+00:00",
+            "finishedUtc": "2026-12-01T11:43:05.462536+00:00"
+          }
+        ],
+        "dataDirs": [
+          "/tmp/audit-routing-external-output/worker-state/same-external-label-1796125383916-5",
+          "/tmp/audit-routing-external-output/worker-state/same-external-label-1796125383928-4"
+        ]
+      }
+    },
+    {
+      "name": "base repeats original shared-audit regression",
+      "consistent": true,
+      "observed": {
+        "initialSha256": "540b36f41ccb2901dd554497ae094cf88e5e1c2658d3e08d31262cf6d1f93e4c",
+        "currentSha256": "11f42d766546a8915a5399657e1469644551a7869b20dacbc27c89c859763bcf",
+        "unchanged": false,
+        "lines": 3,
+        "ownedAuditFiles": []
+      }
+    },
+    {
+      "name": "candidate two concurrent native failures and descriptor cleanup",
+      "consistent": true,
+      "observed": {
+        "results": [
+          {
+            "command": [
+              "node",
+              "tools/single-backtest.js",
+              "--name=same-external-label",
+              "--data=/opt/ogzprime/OGZPMLV2/audit-routing-evidence/alpaca-tsla-15m-synthetic.json",
+              "--solo=CandlePattern",
+              "--direction=both",
+              "--profile=current-eval",
+              "--fee-profile=ttp_real",
+              "--output-dir=/tmp/audit-routing-external-output"
+            ],
+            "exitCode": 1,
+            "startedUtc": "2026-12-01T11:43:05.884567+00:00",
+            "finishedUtc": "2026-12-01T11:43:07.958996+00:00"
+          },
+          {
+            "command": [
+              "node",
+              "tools/single-backtest.js",
+              "--name=same-external-label",
+              "--data=/opt/ogzprime/OGZPMLV2/audit-routing-evidence/alpaca-tsla-15m-synthetic.json",
+              "--solo=CandlePattern",
+              "--direction=both",
+              "--profile=current-eval",
+              "--fee-profile=ttp_real",
+              "--output-dir=/tmp/audit-routing-external-output"
+            ],
+            "exitCode": 1,
+            "startedUtc": "2026-12-01T11:43:05.885764+00:00",
+            "finishedUtc": "2026-12-01T11:43:07.959195+00:00"
+          }
+        ],
+        "dataDirs": [
+          "/tmp/audit-routing-external-output/worker-state/same-external-label-1796125386156-41",
+          "/tmp/audit-routing-external-output/worker-state/same-external-label-1796125386190-40"
+        ]
+      }
+    },
+    {
+      "name": "candidate repairs ownership and retains worker scope and runtime receipt fields",
+      "consistent": true,
+      "observed": {
+        "audit": {
+          "initialSha256": "540b36f41ccb2901dd554497ae094cf88e5e1c2658d3e08d31262cf6d1f93e4c",
+          "currentSha256": "540b36f41ccb2901dd554497ae094cf88e5e1c2658d3e08d31262cf6d1f93e4c",
+          "unchanged": true,
+          "lines": 1,
+          "ownedAuditFiles": [
+            "/tmp/audit-routing-external-output/worker-state/same-external-label-1796125386156-41/runtime-audit/fatal-events.jsonl",
+            "/tmp/audit-routing-external-output/worker-state/same-external-label-1796125386190-40/runtime-audit/fatal-events.jsonl"
+          ]
+        },
+        "owned": [
+          {
+            "dataDir": "/tmp/audit-routing-external-output/worker-state/same-external-label-1796125386156-41",
+            "path": "run-v1/artifacts/candidate-native/worker-files/0/runtime-audit/fatal-events.jsonl",
+            "rows": [
+              {
+                "timestamp": "2026-12-01T11:43:07.677Z",
+                "eventType": "mainFatal",
+                "message": "[Alpaca] apiSecret is required",
+                "name": "Error",
+                "stack": null,
+                "code": null,
+                "cause": null,
+                "raw": null,
+                "processRole": "ogz-prime-v2",
+                "phase": "bot_construction",
+                "sourceReceiptId": "config:2d2cc905afd2aba57a8a502128d2cbc4b70b26745dbcb87b6e6c1d04ca290aa4",
+                "runtimeScope": "main_start",
+                "configFingerprint": "2d2cc905afd2aba57a8a502128d2cbc4b70b26745dbcb87b6e6c1d04ca290aa4",
+                "scope": {
+                  "executionMode": "backtest",
+                  "brokerId": "alpaca",
+                  "accountId": "backtest",
+                  "assetClass": "stocks",
+                  "symbol": "TSLA",
+                  "timeframe": "15m",
+                  "scopeKey": null
+                },
+                "env": {
+                  "pid": 54,
+                  "nodeVersion": "v22.22.1",
+                  "pm2Id": null,
+                  "pm2Name": null,
+                  "nodeAppInstance": null,
+                  "cwd": "/opt/ogzprime/OGZPMLV2"
+                },
+                "context": {}
+              }
+            ]
+          },
+          {
+            "dataDir": "/tmp/audit-routing-external-output/worker-state/same-external-label-1796125386190-40",
+            "path": "run-v1/artifacts/candidate-native/worker-files/1/runtime-audit/fatal-events.jsonl",
+            "rows": [
+              {
+                "timestamp": "2026-12-01T11:43:07.870Z",
+                "eventType": "mainFatal",
+                "message": "[Alpaca] apiSecret is required",
+                "name": "Error",
+                "stack": null,
+                "code": null,
+                "cause": null,
+                "raw": null,
+                "processRole": "ogz-prime-v2",
+                "phase": "bot_construction",
+                "sourceReceiptId": "config:e0fcc7cf4461812ae00f551c59f9a9cad6233ab4989ce7bd2617b234106a4dc8",
+                "runtimeScope": "main_start",
+                "configFingerprint": "e0fcc7cf4461812ae00f551c59f9a9cad6233ab4989ce7bd2617b234106a4dc8",
+                "scope": {
+                  "executionMode": "backtest",
+                  "brokerId": "alpaca",
+                  "accountId": "backtest",
+                  "assetClass": "stocks",
+                  "symbol": "TSLA",
+                  "timeframe": "15m",
+                  "scopeKey": null
+                },
+                "env": {
+                  "pid": 60,
+                  "nodeVersion": "v22.22.1",
+                  "pm2Id": null,
+                  "pm2Name": null,
+                  "nodeAppInstance": null,
+                  "cwd": "/opt/ogzprime/OGZPMLV2"
+                },
+                "context": {}
+              }
+            ]
+          }
+        ],
+        "launcherPreflightSourceReceiptIds": [
+          "config:c1c8a41b00f71d914404ed257052ae21aeb3aaa150e1b41f914da22f0ca81257",
+          "config:0396ceb4170e8ed2082addf59f0bf53f15816423c6b6d2a1a3d5a473004ed2b2"
+        ],
+        "fingerprintQualification": "Launcher preflight disables dotenv; child runtime loads it. These are different configuration/provenance fingerprints, not asserted equal. See RECONCILIATION-ATTEMPTS.json."
+      }
+    },
+    {
+      "name": "base actual-method command completed",
+      "consistent": true,
+      "observed": {
+        "command": [
+          "node",
+          "audit-routing-method.cjs",
+          "/opt/ogzprime/OGZPMLV2/audit-routing-evidence/base-methods.json"
+        ],
+        "exitCode": 0
+      }
+    },
+    {
+      "name": "base paper config producer retains false gate and contained audit",
+      "consistent": true,
+      "observed": {
+        "mode": {
+          "launchProfile": "paper",
+          "execution": "paper",
+          "confirmLive": false,
+          "backtest": false,
+          "paperTrading": true,
+          "liveTrading": false,
+          "confirmLiveTrading": false,
+          "testMode": false,
+          "candleSource": "live"
+        },
+        "runDescriptor": null,
+        "dataDir": "/tmp/audit-routing-paper-configured-data",
+        "path": "/opt/ogzprime/OGZPMLV2/data/runtime-audit/fatal-events.jsonl",
+        "allowOutsideRepo": false
+      }
+    },
+    {
+      "name": "base legacy one-argument and inside paths preserved",
+      "consistent": true,
+      "observed": {
+        "legacy": "/opt/ogzprime/OGZPMLV2/data/runtime-audit/fatal-events.jsonl",
+        "inside": "/opt/ogzprime/OGZPMLV2/audit-routing-evidence/method-inside/base-methods.json/runtime-audit/fatal-events.jsonl"
+      }
+    },
+    {
+      "name": "base failed persistence retains original diagnostic on stderr",
+      "consistent": true,
+      "observed": {
+        "capture": {
+          "success": false,
+          "filePath": "/opt/ogzprime/OGZPMLV2/audit-routing-evidence/blocked-store/base-methods.json/runtime-audit/fatal-events.jsonl",
+          "record": {
+            "timestamp": "2026-12-01T11:43:05.854Z",
+            "eventType": "syntheticOriginalFatal",
+            "message": "synthetic original diagnostic",
+            "name": "Error",
+            "stack": null,
+            "code": null,
+            "cause": null,
+            "raw": null,
+            "processRole": "synthetic-write-failure",
+            "phase": "bootstrap",
+            "sourceReceiptId": "bootstrap:synthetic-write-failure:32:2026-12-01T11:43:05.854Z",
+            "runtimeScope": null,
+            "configFingerprint": null,
+            "scope": {
+              "executionMode": null,
+              "brokerId": null,
+              "accountId": null,
+              "assetClass": null,
+              "symbol": null,
+              "timeframe": null,
+              "scopeKey": null
+            },
+            "env": {
+              "pid": 32,
+              "nodeVersion": "v22.22.1",
+              "pm2Id": null,
+              "pm2Name": null,
+              "nodeAppInstance": null,
+              "cwd": "/opt/ogzprime/OGZPMLV2"
+            },
+            "context": {}
+          },
+          "error": "EEXIST: file already exists, mkdir '/opt/ogzprime/OGZPMLV2/audit-routing-evidence/blocked-store/base-methods.json/runtime-audit'"
+        },
+        "fallback": {
+          "timestamp": "2026-12-01T11:43:05.854Z",
+          "eventType": "syntheticOriginalFatal",
+          "auditSinkFailure": true,
+          "auditFilePath": "/opt/ogzprime/OGZPMLV2/audit-routing-evidence/blocked-store/base-methods.json/runtime-audit/fatal-events.jsonl",
+          "auditError": "EEXIST: file already exists, mkdir '/opt/ogzprime/OGZPMLV2/audit-routing-evidence/blocked-store/base-methods.json/runtime-audit'",
+          "message": "synthetic original diagnostic",
+          "name": "Error",
+          "code": null,
+          "cause": null,
+          "processRole": "synthetic-write-failure",
+          "phase": "bootstrap",
+          "sourceReceiptId": "bootstrap:synthetic-write-failure:32:2026-12-01T11:43:05.854Z",
+          "runtimeScope": null,
+          "pid": 32
+        }
+      }
+    },
+    {
+      "name": "candidate actual-method command completed",
+      "consistent": true,
+      "observed": {
+        "command": [
+          "node",
+          "audit-routing-method.cjs",
+          "/opt/ogzprime/OGZPMLV2/audit-routing-evidence/candidate-methods.json"
+        ],
+        "exitCode": 0
+      }
+    },
+    {
+      "name": "candidate paper config producer retains false gate and contained audit",
+      "consistent": true,
+      "observed": {
+        "mode": {
+          "launchProfile": "paper",
+          "execution": "paper",
+          "confirmLive": false,
+          "backtest": false,
+          "paperTrading": true,
+          "liveTrading": false,
+          "confirmLiveTrading": false,
+          "testMode": false,
+          "candleSource": "live"
+        },
+        "runDescriptor": null,
+        "dataDir": "/tmp/audit-routing-paper-configured-data",
+        "path": "/opt/ogzprime/OGZPMLV2/data/runtime-audit/fatal-events.jsonl",
+        "allowOutsideRepo": false
+      }
+    },
+    {
+      "name": "candidate legacy one-argument and inside paths preserved",
+      "consistent": true,
+      "observed": {
+        "legacy": "/opt/ogzprime/OGZPMLV2/data/runtime-audit/fatal-events.jsonl",
+        "inside": "/opt/ogzprime/OGZPMLV2/audit-routing-evidence/method-inside/candidate-methods.json/runtime-audit/fatal-events.jsonl"
+      }
+    },
+    {
+      "name": "candidate failed persistence retains original diagnostic on stderr",
+      "consistent": true,
+      "observed": {
+        "capture": {
+          "success": false,
+          "filePath": "/opt/ogzprime/OGZPMLV2/audit-routing-evidence/blocked-store/candidate-methods.json/runtime-audit/fatal-events.jsonl",
+          "record": {
+            "timestamp": "2026-12-01T11:43:08.310Z",
+            "eventType": "syntheticOriginalFatal",
+            "message": "synthetic original diagnostic",
+            "name": "Error",
+            "stack": null,
+            "code": null,
+            "cause": null,
+            "raw": null,
+            "processRole": "synthetic-write-failure",
+            "phase": "bootstrap",
+            "sourceReceiptId": "bootstrap:synthetic-write-failure:68:2026-12-01T11:43:08.310Z",
+            "runtimeScope": null,
+            "configFingerprint": null,
+            "scope": {
+              "executionMode": null,
+              "brokerId": null,
+              "accountId": null,
+              "assetClass": null,
+              "symbol": null,
+              "timeframe": null,
+              "scopeKey": null
+            },
+            "env": {
+              "pid": 68,
+              "nodeVersion": "v22.22.1",
+              "pm2Id": null,
+              "pm2Name": null,
+              "nodeAppInstance": null,
+              "cwd": "/opt/ogzprime/OGZPMLV2"
+            },
+            "context": {}
+          },
+          "error": "EEXIST: file already exists, mkdir '/opt/ogzprime/OGZPMLV2/audit-routing-evidence/blocked-store/candidate-methods.json/runtime-audit'"
+        },
+        "fallback": {
+          "timestamp": "2026-12-01T11:43:08.310Z",
+          "eventType": "syntheticOriginalFatal",
+          "auditSinkFailure": true,
+          "auditFilePath": "/opt/ogzprime/OGZPMLV2/audit-routing-evidence/blocked-store/candidate-methods.json/runtime-audit/fatal-events.jsonl",
+          "auditError": "EEXIST: file already exists, mkdir '/opt/ogzprime/OGZPMLV2/audit-routing-evidence/blocked-store/candidate-methods.json/runtime-audit'",
+          "message": "synthetic original diagnostic",
+          "name": "Error",
+          "code": null,
+          "cause": null,
+          "processRole": "synthetic-write-failure",
+          "phase": "bootstrap",
+          "sourceReceiptId": "bootstrap:synthetic-write-failure:68:2026-12-01T11:43:08.310Z",
+          "runtimeScope": null,
+          "pid": 68
+        }
+      }
+    },
+    {
+      "name": "base and candidate paper/legacy routing identical",
+      "consistent": true,
+      "observed": {
+        "paper-configured-external": "/opt/ogzprime/OGZPMLV2/data/runtime-audit/fatal-events.jsonl",
+        "legacy-one-argument-external": "/opt/ogzprime/OGZPMLV2/data/runtime-audit/fatal-events.jsonl"
+      }
+    }
+  ]
+}

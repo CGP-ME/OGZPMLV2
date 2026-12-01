@@ -1,0 +1,9 @@
+{
+  "attempt1": {
+    "result": "19 of 20 evidence assertions consistent; unsupported launcher/runtime fingerprint equality assertion failed",
+    "savedReceipt": "reconciliation-attempt-1.json",
+    "savedProcessor": "reconcile-attempt-1.py.txt",
+    "explanation": "summarizeWorkerEnv uses ConfigLoader.snapshot with loadDotenv:false at tools/backtest-worker-env.js:164-165. The actual child loads dotenv by default at run-empire-v2.js:121 and ConfigLoader.js:2264-2265,2297-2299; fingerprint includes applicable credential set/unset state and sources at ConfigLoader.js:2195-2203,2218-2228. Equality was not a valid attribution requirement. Native output and source are unchanged.",
+    "correction": "Check actual worker-owned files, event/scope and record sourceReceiptId-to-configFingerprint consistency; retain launcher fingerprints as different observed metadata. Do not claim an independently reconciled launcher-to-runtime fingerprint."
+  }
+}

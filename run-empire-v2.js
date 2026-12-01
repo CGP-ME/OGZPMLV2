@@ -120,7 +120,10 @@ const ConfigLoader = require('./foundation/ConfigLoader');
 const { load: loadConfig } = ConfigLoader;
 resolvedConfig = loadConfig({ silent: true, role: 'bot' }); // Silent here, verbose logging comes later
 runtimeAuditSink.bindConfiguration(resolvedConfig);
-runtimeAuditSink.setDataDir(resolvedConfig.config.paths.dataDir);
+runtimeAuditSink.setDataDir(
+  resolvedConfig.config.paths.dataDir,
+  resolvedConfig.config.mode.backtest && Boolean(resolvedConfig.runDescriptor)
+);
 runtimeAuditSink.setSourceReceiptId(`config:${resolvedConfig.fingerprint}`);
 runtimeAuditSink.setPhase('service_initialization');
 const { resolveTraiLlmConfig } = require('./core/trai_llm_config');

@@ -1,0 +1,17 @@
+{
+  "command": [
+    "git",
+    "grep",
+    "-n",
+    "setDataDir(\\|new RuntimeAuditSink\\|allowOutsideRepo",
+    "c83988b122cdb7d0d4116f8013ce58c00c0f8d33",
+    "--",
+    "*.js",
+    ":!test/*",
+    ":!ogz-meta/*",
+    ":!trai_brain/mercury-bridge/*"
+  ],
+  "exitCode": 0,
+  "stdout": "c83988b122cdb7d0d4116f8013ce58c00c0f8d33:core/RuntimeAuditSink.js:305:  if (options.allowOutsideRepo === true) return candidate;\nc83988b122cdb7d0d4116f8013ce58c00c0f8d33:core/RuntimeAuditSink.js:393:  setDataDir(dataDir, allowOutsideRepo) {\nc83988b122cdb7d0d4116f8013ce58c00c0f8d33:core/RuntimeAuditSink.js:396:      this.filePath = resolveAuditFilePath({ cwd: this.cwd, dataDir, allowOutsideRepo });\nc83988b122cdb7d0d4116f8013ce58c00c0f8d33:ogzprime-ssl-server.js:48:const runtimeAuditSink = new RuntimeAuditSink({\nc83988b122cdb7d0d4116f8013ce58c00c0f8d33:public/stripe-checkout.js:15:  ? new RuntimeAuditSink({\nc83988b122cdb7d0d4116f8013ce58c00c0f8d33:run-empire-v2.js:8:const runtimeAuditSink = new RuntimeAuditSink({\nc83988b122cdb7d0d4116f8013ce58c00c0f8d33:run-empire-v2.js:123:runtimeAuditSink.setDataDir(\nc83988b122cdb7d0d4116f8013ce58c00c0f8d33:scripts/supervisor-daemon.js:32:const runtimeAuditSink = new RuntimeAuditSink({\n",
+  "stderr": ""
+}

@@ -1,0 +1,128 @@
+[
+  {
+    "ref": "e21ab16b0402f7d99b681e9e62ee87f35c66c53c",
+    "path": "core/RuntimeAuditSink.js",
+    "label": "base",
+    "blob": "c35d21c0c4971b8b0773aa5898cb231887ed671e",
+    "sha256": "66b08094c50cad8179b75f138fe0bd4689cc35bd66720629ef93d19196cb1704",
+    "bytes": 16766,
+    "lines": 469
+  },
+  {
+    "ref": "e21ab16b0402f7d99b681e9e62ee87f35c66c53c",
+    "path": "run-empire-v2.js",
+    "label": "base",
+    "blob": "440e51c52e4a110cf843f6d9fd36d8aef9305fda",
+    "sha256": "82591cfdff07d098963ca0aba3229ccf3e2fcf88b7ad93378652204cc213483f",
+    "bytes": 190985,
+    "lines": 4051
+  },
+  {
+    "ref": "c83988b122cdb7d0d4116f8013ce58c00c0f8d33",
+    "path": "core/RuntimeAuditSink.js",
+    "label": "candidate",
+    "blob": "f9867a06838ca7b48e39041b83c1b6e40fec654f",
+    "sha256": "7ea463b9c37952e07fb57290eccb44c202c034a7003a784fd26f3d77faa587df",
+    "bytes": 16802,
+    "lines": 469
+  },
+  {
+    "ref": "c83988b122cdb7d0d4116f8013ce58c00c0f8d33",
+    "path": "run-empire-v2.js",
+    "label": "candidate",
+    "blob": "1d74c9acd830cbff8914eaf5cf39092309e69188",
+    "sha256": "d8b46386f3963305367b032e5eeb24c60e2fb4c3fb8bdc7c04b96e2e3948c437",
+    "bytes": 191069,
+    "lines": 4054
+  },
+  {
+    "ref": "c83988b122cdb7d0d4116f8013ce58c00c0f8d33",
+    "path": "foundation/ConfigLoader.js",
+    "label": "candidate",
+    "blob": "07be7cbb7247cecf92a0ee28e4aad15d8288930b",
+    "sha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+    "bytes": 267638,
+    "lines": 4668
+  },
+  {
+    "ref": "c83988b122cdb7d0d4116f8013ce58c00c0f8d33",
+    "path": "tools/backtest-worker-env.js",
+    "label": "candidate",
+    "blob": "7e20694c8fbb35d25b59b72f6773b30e88a5d99e",
+    "sha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+    "bytes": 9580,
+    "lines": 235
+  },
+  {
+    "ref": "c83988b122cdb7d0d4116f8013ce58c00c0f8d33",
+    "path": "tools/single-backtest.js",
+    "label": "candidate",
+    "blob": "ef5644f83a339cdbc489e818461129375291f0ed",
+    "sha256": "70330b0565221ac268e2072f02ccf9f0f1753cffc40f5a5aed5dda2a28e5c494",
+    "bytes": 5755,
+    "lines": 187
+  },
+  {
+    "ref": "c83988b122cdb7d0d4116f8013ce58c00c0f8d33",
+    "path": "tools/matrix-sweep.js",
+    "label": "candidate",
+    "blob": "0625bd7249cad703bd9c64c7f863d63bd4853d2a",
+    "sha256": "c2d2ae5114e3ea947e29f091ebbb044ae672a4d39178877b29ad7af4ac629af8",
+    "bytes": 50573,
+    "lines": 1200
+  },
+  {
+    "ref": "c83988b122cdb7d0d4116f8013ce58c00c0f8d33",
+    "path": "tools/parallel-backtest.js",
+    "label": "candidate",
+    "blob": "dd7b727cf6ae8359e71112d7e5fb3335a7709118",
+    "sha256": "94912200344bc146569ecba69806c40a6da075adf574077e76fb804a1d2f095d",
+    "bytes": 38038,
+    "lines": 898
+  },
+  {
+    "ref": "c83988b122cdb7d0d4116f8013ce58c00c0f8d33",
+    "path": "tools/grid-search-confidence.js",
+    "label": "candidate",
+    "blob": "37cecdf67a5b883181f7bd42ebcf2327e96f13c9",
+    "sha256": "e89d1c3afca9dabb5cbb2f08354aec32cbd284f7173f62c9dd5bfaf1fc9d18fd",
+    "bytes": 9521,
+    "lines": 256
+  },
+  {
+    "ref": "c83988b122cdb7d0d4116f8013ce58c00c0f8d33",
+    "path": "core/OutputPaths.js",
+    "label": "candidate",
+    "blob": "d0817a2e029a1546cd763ab2cff336fda6aca6a6",
+    "sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+    "bytes": 2815,
+    "lines": 95
+  },
+  {
+    "ref": "c83988b122cdb7d0d4116f8013ce58c00c0f8d33",
+    "path": "ogzprime-ssl-server.js",
+    "label": "candidate",
+    "blob": "8d144d831f86fe5a8f6063f15f2e909ef2213b85",
+    "sha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+    "bytes": 97137,
+    "lines": 2389
+  },
+  {
+    "ref": "c83988b122cdb7d0d4116f8013ce58c00c0f8d33",
+    "path": "public/stripe-checkout.js",
+    "label": "candidate",
+    "blob": "af9d9d2a14290d1091f29a87b1dc3a7271fcbaf1",
+    "sha256": "262a7b9a515f51539b71f13c6f53dfbcc102121800b591ac5641e199519203ef",
+    "bytes": 4307,
+    "lines": 131
+  },
+  {
+    "ref": "c83988b122cdb7d0d4116f8013ce58c00c0f8d33",
+    "path": "scripts/supervisor-daemon.js",
+    "label": "candidate",
+    "blob": "07e046e02168ad83291d46da3b289b75e3b516c9",
+    "sha256": "4da0a416174ab0aa9e4ef496215a4980db04cc5c82f91ab2a469e20e4cf4048c",
+    "bytes": 24816,
+    "lines": 575
+  }
+]

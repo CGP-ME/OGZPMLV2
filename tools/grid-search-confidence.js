@@ -38,10 +38,10 @@ function buildGridSearchEnv(threshold, reportTag, stateFile, dataFile, sourceEnv
     projectRoot: WORK_DIR,
     dataFile,
     stateFile,
-    dataDir: path.join(WORK_DIR, 'data', 'backtest'),
+    dataDir: path.dirname(stateFile),
     reportTag,
     outputDir: path.join(WORK_DIR, 'backtest-results'),
-    freshStart: false,
+    freshStart: true,
     overrides: { 'confidence.minTradeConfidence': threshold },
     instrumentIdentity: resolveInstrumentFromDataFile(dataFile),
     feeProfileName,
@@ -53,7 +53,7 @@ function runBacktest(threshold, dataFile) {
     const pct = (threshold * 100).toFixed(0);
     const logFile = path.join(WORK_DIR, `grid-${pct}pct.log`);
     const reportTag = `grid-${pct}pct-${Date.now()}`;
-    const stateFile = path.join(WORK_DIR, 'data', `state-${reportTag}.json`);
+    const stateFile = path.join(WORK_DIR, 'backtest-results', 'worker-state', reportTag, 'account.json');
     const startTime = Date.now();
 
     console.log(`[${pct}%] Starting backtest...`);

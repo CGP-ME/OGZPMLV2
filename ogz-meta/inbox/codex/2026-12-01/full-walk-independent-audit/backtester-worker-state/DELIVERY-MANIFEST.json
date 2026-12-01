@@ -1,0 +1,152 @@
+{
+  "preparedUtc": "2026-12-01T11:52:23.140505+00:00",
+  "base": "117245f108f2ac6feb83913b2cf840ba34a59569",
+  "candidate": "c83988b122cdb7d0d4116f8013ce58c00c0f8d33",
+  "sourceFiles": [
+    {
+      "path": "core/RuntimeAuditSink.js",
+      "sha256": "7ea463b9c37952e07fb57290eccb44c202c034a7003a784fd26f3d77faa587df"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "sha256": "d8b46386f3963305367b032e5eeb24c60e2fb4c3fb8bdc7c04b96e2e3948c437"
+    },
+    {
+      "path": "tools/grid-search-confidence.js",
+      "sha256": "e89d1c3afca9dabb5cbb2f08354aec32cbd284f7173f62c9dd5bfaf1fc9d18fd"
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "sha256": "c2d2ae5114e3ea947e29f091ebbb044ae672a4d39178877b29ad7af4ac629af8"
+    },
+    {
+      "path": "tools/parallel-backtest.js",
+      "sha256": "94912200344bc146569ecba69806c40a6da075adf574077e76fb804a1d2f095d"
+    },
+    {
+      "path": "tools/single-backtest.js",
+      "sha256": "70330b0565221ac268e2072f02ccf9f0f1753cffc40f5a5aed5dda2a28e5c494"
+    }
+  ],
+  "reviewedLauncherCandidate": "2874391a0cbc24ee8837175955c85b3e0773f178",
+  "reviewedAuditCandidate": "c83988b122cdb7d0d4116f8013ce58c00c0f8d33",
+  "activation": "not performed",
+  "supportingFiles": [
+    {
+      "path": "DELIVERY-SOURCE-PRESERVATION.json",
+      "bytes": 3497,
+      "sha256": "881a44110e27544f41323f30f0861459f8fc85ac62bfdb3ccd42c883b9d1d5fb"
+    },
+    {
+      "path": "SOURCE.json",
+      "bytes": 644,
+      "sha256": "8fb60210085476012b196f729b6bc87efd92787d65583faedbb6bd92c93c5dd5"
+    },
+    {
+      "path": "FINAL-VERIFICATION.json",
+      "bytes": 23231,
+      "sha256": "c74fe3ecea39caeb459e339d6476d907f42ed98fa654dcfe520cffb024fffc8a"
+    },
+    {
+      "path": "current-integration/SOURCE.json",
+      "bytes": 306,
+      "sha256": "08f34162c50ca47e410236954fd993820d02fd559dca3df20fa7e3b5de748d30"
+    },
+    {
+      "path": "current-integration/RECEIPT.md",
+      "bytes": 1576,
+      "sha256": "f76bf7f6b5ffa639e5aeff945f5b6e4cf477c7f54f019f95e04b2254716cc547"
+    },
+    {
+      "path": "current-integration/VERIFICATION.json",
+      "bytes": 14234,
+      "sha256": "c3bec500a2c7d0f80faf939541a6d0553169c16cc088eaa79f840a7ab9ed65ab"
+    },
+    {
+      "path": "current-integration/FREEZE.json",
+      "bytes": 1249,
+      "sha256": "da75a761409562c911fd34ce10e348e8582f542866176973a565b70d6faf2108"
+    },
+    {
+      "path": "independent-review/REVIEW.md",
+      "bytes": 14460,
+      "sha256": "7d3cc48e86ac4816a91ea2a04b31efd047b338372599430303d86a2ed0d44d45"
+    },
+    {
+      "path": "independent-review/SOURCE-MANIFEST.json",
+      "bytes": 6405,
+      "sha256": "4cbe8833165b311aa859eb9c7441c85c5344beb6a5854da14260add2797d3ee2"
+    },
+    {
+      "path": "independent-review/BEHAVIOR-RECEIPT.json",
+      "bytes": 25587,
+      "sha256": "aacb28e02bf2024eef805300e5f7542fdb8a33d98940f069d4af090a8a6f9940"
+    },
+    {
+      "path": "independent-review/REVIEW-FREEZE.json",
+      "bytes": 46794,
+      "sha256": "42958b9373876b9031612d9b6cdb8749b3d96788513e364a4f18f734d562bba3"
+    },
+    {
+      "path": "independent-review/PROBE-ATTEMPTS.json",
+      "bytes": 633,
+      "sha256": "9f91778c7701baadc151754ac9491ecda4d20c1b9ce825cf555d37634b126c27"
+    },
+    {
+      "path": "audit-routing-correction/SOURCE.json",
+      "bytes": 475,
+      "sha256": "a008db030f5c7543d3850ddde8dfbb06286cded7f1ccb7c77f3f67fee0ac8e31"
+    },
+    {
+      "path": "audit-routing-correction/RECEIPT.md",
+      "bytes": 2160,
+      "sha256": "eed3e3a47f322718351f61dd07519f2a5666901314d662b612d803baec6ce665"
+    },
+    {
+      "path": "audit-routing-correction/VERIFICATION.json",
+      "bytes": 2171,
+      "sha256": "37ea87da0b44624e45745e25be10d7a04bcc244107d26a040f2d5e65d64f7b69"
+    },
+    {
+      "path": "audit-routing-correction/VERIFIER-ATTEMPTS.json",
+      "bytes": 440,
+      "sha256": "9ef0560029d0a0c86f04d4fd869ebb94a88148451e5e4db415682ae6fa4da182"
+    },
+    {
+      "path": "audit-routing-correction/FREEZE.json",
+      "bytes": 5751,
+      "sha256": "011c621778fa4e1651d75f692f4d55b8375c7c91512f47040174c4572644837f"
+    },
+    {
+      "path": "audit-routing-independent-review/REVIEW.md",
+      "bytes": 10305,
+      "sha256": "ae850d5cf3d8be849189c5d309d101b254caebc91a78faadfb157f2ca501a055"
+    },
+    {
+      "path": "audit-routing-independent-review/SOURCE-MANIFEST.json",
+      "bytes": 4259,
+      "sha256": "404ae42d43201884cca0d183239a3053b102e27891981e6ba68af7456e1f3708"
+    },
+    {
+      "path": "audit-routing-independent-review/BEHAVIOR-RECEIPT.json",
+      "bytes": 18649,
+      "sha256": "0c7b838d7cdd3ab350063000ba5b688021714415516932f96502b2986b6911b8"
+    },
+    {
+      "path": "audit-routing-independent-review/REVIEW-FREEZE.json",
+      "bytes": 12565,
+      "sha256": "9ce144cde7298a66b9f29faf40ed08323bc29db14a3936da2f720bc3a4544e72"
+    },
+    {
+      "path": "audit-routing-independent-review/RECONCILIATION-ATTEMPTS.json",
+      "bytes": 953,
+      "sha256": "e8e9918d909318dfb0eda7b03aaa983bd13b0b528be3bfadedf94a55ffde8f41"
+    },
+    {
+      "path": "audit-routing-independent-review/CALLER-TRACE.json",
+      "bytes": 1249,
+      "sha256": "cb3bbd670158b87c69a0410726acb8bfc988beb607e77da3672c388f3110e825"
+    }
+  ],
+  "localOnly": "Raw synthetic logs, archives and fixtures remain local and identified by published artifact seals."
+}

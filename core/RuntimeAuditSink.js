@@ -390,10 +390,10 @@ class RuntimeAuditSink {
     this.sourceReceiptId = cleanAuditScopeValue(sourceReceiptId) || this.sourceReceiptId;
   }
 
-  setDataDir(dataDir) {
+  setDataDir(dataDir, allowOutsideRepo) {
     if (!dataDir) return this.filePath;
     try {
-      this.filePath = resolveAuditFilePath({ cwd: this.cwd, dataDir });
+      this.filePath = resolveAuditFilePath({ cwd: this.cwd, dataDir, allowOutsideRepo });
     } catch (error) {
       this.writeFailureFallback('auditOutputRebindFailed', error, error);
     }

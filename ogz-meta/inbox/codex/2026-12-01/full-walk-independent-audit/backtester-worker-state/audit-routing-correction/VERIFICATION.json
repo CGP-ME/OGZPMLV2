@@ -1,0 +1,82 @@
+{
+  "checkedUtc": "2026-12-01T11:40:13.788147+00:00",
+  "source": {
+    "preparedUtc": "2026-12-01T11:37:56.124737+00:00",
+    "committedBase": "7466d8fbc224a494e29d8212f35e8bacc6bc617c",
+    "base": "e21ab16b0402f7d99b681e9e62ee87f35c66c53c",
+    "candidate": "c83988b122cdb7d0d4116f8013ce58c00c0f8d33",
+    "changedFiles": [
+      "tools/grid-search-confidence.js",
+      "tools/matrix-sweep.js",
+      "tools/parallel-backtest.js",
+      "tools/single-backtest.js",
+      "core/RuntimeAuditSink.js",
+      "run-empire-v2.js"
+    ],
+    "reviewStatus": "pending"
+  },
+  "checks": [
+    {
+      "name": "uncorrected worker routing changed shared synthetic audit",
+      "passed": true
+    },
+    {
+      "name": "corrected worker routing preserved shared audit exactly",
+      "passed": true
+    },
+    {
+      "name": "corrected routing created two external worker audit files",
+      "passed": true
+    },
+    {
+      "name": "base two actual native failures recorded",
+      "passed": true
+    },
+    {
+      "name": "base two independent descriptor directories",
+      "passed": true
+    },
+    {
+      "name": "base own descriptors removed",
+      "passed": true
+    },
+    {
+      "name": "candidate two actual native failures recorded",
+      "passed": true
+    },
+    {
+      "name": "candidate two independent descriptor directories",
+      "passed": true
+    },
+    {
+      "name": "candidate own descriptors removed",
+      "passed": true
+    },
+    {
+      "name": "one mainFatal per worker same-external-label-1796125127764-34",
+      "passed": true
+    },
+    {
+      "name": "actual Alpaca missing-secret error same-external-label-1796125127764-34",
+      "passed": true
+    },
+    {
+      "name": "one mainFatal per worker same-external-label-1796125127770-33",
+      "passed": true
+    },
+    {
+      "name": "actual Alpaca missing-secret error same-external-label-1796125127770-33",
+      "passed": true
+    },
+    {
+      "name": "distinct configuration receipt identities",
+      "passed": true
+    },
+    {
+      "name": "all 290 source bytes restored before initialization",
+      "passed": true
+    }
+  ],
+  "failed": 0,
+  "syntheticOnly": true
+}

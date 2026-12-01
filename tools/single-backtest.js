@@ -109,8 +109,8 @@ function runSingleBacktest(options) {
   }
 
   const runId = `${safeLabel(options.name)}-${Date.now()}-${process.pid}`;
-  const stateFile = path.join(PROJECT_ROOT, 'data', `state-backtest-${runId}.json`);
-  const dataDir = path.join(PROJECT_ROOT, 'data', 'backtest');
+  const dataDir = path.resolve(options.outputDir, 'worker-state', runId);
+  const stateFile = path.join(dataDir, 'account.json');
   const descriptorPath = `${stateFile}.run.json`;
   const overrides = {
     'strategies.soloFilter': [...options.soloFilter],
@@ -125,7 +125,7 @@ function runSingleBacktest(options) {
     reportTag: runId,
     outputDir: options.outputDir,
     descriptorPath,
-    freshStart: false,
+    freshStart: true,
     profileName: options.profileName,
     feeProfileName: options.feeProfileName,
     overrides,

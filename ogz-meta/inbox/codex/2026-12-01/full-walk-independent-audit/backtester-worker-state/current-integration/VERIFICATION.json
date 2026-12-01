@@ -1,0 +1,290 @@
+{
+  "source": {
+    "base": "4bdee783bb31982180a5bbd7650d6ccf6a1a7b98",
+    "candidate": "9e479a865cd5dc2a282f1dc780c97a8de2ba2f74",
+    "description": "Delivered fee, matrix, input and learned-bank changes plus pending reviewed terminal and worker ownership candidates; exact-source integration, no host production edits."
+  },
+  "checks": [
+    {
+      "check": "matrix actual launcher success",
+      "ok": true
+    },
+    {
+      "check": "matrix foreign evidence preserved",
+      "ok": true
+    },
+    {
+      "check": "parallel actual launcher success",
+      "ok": true
+    },
+    {
+      "check": "parallel foreign evidence preserved",
+      "ok": true
+    },
+    {
+      "check": "single actual launcher success",
+      "ok": true
+    },
+    {
+      "check": "single foreign evidence preserved",
+      "ok": true
+    },
+    {
+      "check": "confidence actual launcher success",
+      "ok": true
+    },
+    {
+      "check": "confidence foreign evidence preserved",
+      "ok": true
+    },
+    {
+      "check": "parallel-first-1796124050037-syht fresh job-owned state",
+      "ok": true
+    },
+    {
+      "check": "parallel-second-1796124050157-a1e8 fresh job-owned state",
+      "ok": true
+    },
+    {
+      "check": "matrix-1796124047759-l1yk fresh job-owned state",
+      "ok": true
+    },
+    {
+      "check": "matrix-1796124047899-sg5m fresh job-owned state",
+      "ok": true
+    },
+    {
+      "check": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/worker-state/matrix-1796124047899-sg5m/unified-patterns.backtest.TSLA.json independent 15 observations",
+      "ok": true
+    },
+    {
+      "check": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/worker-state/matrix-1796124047759-l1yk/unified-patterns.backtest.TSLA.json independent 15 observations",
+      "ok": true
+    },
+    {
+      "check": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/runs/1796124049370-17-matrix-1796124047899-sg5m-1811a8b8-1ae3-4b08-b68f-aa7f2ddd5884/report-TSLA.json complete 24 bars",
+      "ok": true
+    },
+    {
+      "check": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/runs/1796124049370-17-matrix-1796124047899-sg5m-1811a8b8-1ae3-4b08-b68f-aa7f2ddd5884/report-TSLA.json learned decisions disabled",
+      "ok": true
+    },
+    {
+      "check": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/runs/1796124049318-10-matrix-1796124047759-l1yk-2c68572e-c7dc-4134-a8dc-a14aa398287d/report-TSLA.json complete 24 bars",
+      "ok": true
+    },
+    {
+      "check": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/runs/1796124049318-10-matrix-1796124047759-l1yk-2c68572e-c7dc-4134-a8dc-a14aa398287d/report-TSLA.json learned decisions disabled",
+      "ok": true
+    },
+    {
+      "check": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/worker-state/parallel-second-1796124050157-a1e8/unified-patterns.backtest.TSLA.json independent 15 observations",
+      "ok": true
+    },
+    {
+      "check": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/worker-state/parallel-first-1796124050037-syht/unified-patterns.backtest.TSLA.json independent 15 observations",
+      "ok": true
+    },
+    {
+      "check": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/runs/1796124051543-46-parallel-second-1796124050157-a1e8-c5121b63-4dd3-4d6b-97de-ad873dbf9291/report-TSLA.json complete 24 bars",
+      "ok": true
+    },
+    {
+      "check": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/runs/1796124051543-46-parallel-second-1796124050157-a1e8-c5121b63-4dd3-4d6b-97de-ad873dbf9291/report-TSLA.json learned decisions disabled",
+      "ok": true
+    },
+    {
+      "check": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/runs/1796124051492-39-parallel-first-1796124050037-syht-fd39522b-77f0-42b3-b781-707090ce1cf6/report-TSLA.json complete 24 bars",
+      "ok": true
+    },
+    {
+      "check": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/runs/1796124051492-39-parallel-first-1796124050037-syht-fd39522b-77f0-42b3-b781-707090ce1cf6/report-TSLA.json learned decisions disabled",
+      "ok": true
+    },
+    {
+      "check": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/single/worker-state/single-1796124052194-61/unified-patterns.backtest.TSLA.json independent 15 observations",
+      "ok": true
+    },
+    {
+      "check": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/single/runs/1796124053789-68-single-1796124052194-61-086112c1-4267-49d3-9f36-3b798869a1f2/report-TSLA.json complete 24 bars",
+      "ok": true
+    },
+    {
+      "check": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/single/runs/1796124053789-68-single-1796124052194-61-086112c1-4267-49d3-9f36-3b798869a1f2/report-TSLA.json learned decisions disabled",
+      "ok": true
+    },
+    {
+      "check": "backtest-results/worker-state/grid-70pct-1796124054294/unified-patterns.backtest.TSLA.json independent 15 observations",
+      "ok": true
+    },
+    {
+      "check": "backtest-results/worker-state/grid-60pct-1796124054169/unified-patterns.backtest.TSLA.json independent 15 observations",
+      "ok": true
+    },
+    {
+      "check": "backtest-results/runs/1796124056094-92-grid-70pct-1796124054294-d0f14839-5db7-4b5e-b843-755e8b6b5411/report-TSLA.json complete 24 bars",
+      "ok": true
+    },
+    {
+      "check": "backtest-results/runs/1796124056094-92-grid-70pct-1796124054294-d0f14839-5db7-4b5e-b843-755e8b6b5411/report-TSLA.json learned decisions disabled",
+      "ok": true
+    },
+    {
+      "check": "backtest-results/runs/1796124055874-86-grid-60pct-1796124054169-853a1407-69f9-46c2-90f1-3ac8e6740d1e/report-TSLA.json complete 24 bars",
+      "ok": true
+    },
+    {
+      "check": "backtest-results/runs/1796124055874-86-grid-60pct-1796124054169-853a1407-69f9-46c2-90f1-3ac8e6740d1e/report-TSLA.json learned decisions disabled",
+      "ok": true
+    },
+    {
+      "check": "seven actual workers",
+      "ok": true
+    },
+    {
+      "check": "seven separate harvested banks",
+      "ok": true
+    },
+    {
+      "check": "four available matrix/parallel descriptor receipts",
+      "ok": true
+    }
+  ],
+  "failures": [],
+  "reports": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/runs/1796124049370-17-matrix-1796124047899-sg5m-1811a8b8-1ae3-4b08-b68f-aa7f2ddd5884/report-TSLA.json",
+      "candles": 24,
+      "trades": 0,
+      "terminal": 0,
+      "policy": "backtest_harvest_only"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/runs/1796124049318-10-matrix-1796124047759-l1yk-2c68572e-c7dc-4134-a8dc-a14aa398287d/report-TSLA.json",
+      "candles": 24,
+      "trades": 0,
+      "terminal": 0,
+      "policy": "backtest_harvest_only"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/runs/1796124051543-46-parallel-second-1796124050157-a1e8-c5121b63-4dd3-4d6b-97de-ad873dbf9291/report-TSLA.json",
+      "candles": 24,
+      "trades": 0,
+      "terminal": 0,
+      "policy": "backtest_harvest_only"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/runs/1796124051492-39-parallel-first-1796124050037-syht-fd39522b-77f0-42b3-b781-707090ce1cf6/report-TSLA.json",
+      "candles": 24,
+      "trades": 0,
+      "terminal": 0,
+      "policy": "backtest_harvest_only"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/single/runs/1796124053789-68-single-1796124052194-61-086112c1-4267-49d3-9f36-3b798869a1f2/report-TSLA.json",
+      "candles": 24,
+      "trades": 0,
+      "terminal": 0,
+      "policy": "backtest_harvest_only"
+    },
+    {
+      "path": "backtest-results/runs/1796124056094-92-grid-70pct-1796124054294-d0f14839-5db7-4b5e-b843-755e8b6b5411/report-TSLA.json",
+      "candles": 24,
+      "trades": 1,
+      "terminal": 1,
+      "policy": "backtest_harvest_only"
+    },
+    {
+      "path": "backtest-results/runs/1796124055874-86-grid-60pct-1796124054169-853a1407-69f9-46c2-90f1-3ac8e6740d1e/report-TSLA.json",
+      "candles": 24,
+      "trades": 1,
+      "terminal": 1,
+      "policy": "backtest_harvest_only"
+    }
+  ],
+  "banks": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/worker-state/matrix-1796124047899-sg5m/unified-patterns.backtest.TSLA.json",
+      "observations": 15,
+      "outcomes": 0
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/worker-state/matrix-1796124047759-l1yk/unified-patterns.backtest.TSLA.json",
+      "observations": 15,
+      "outcomes": 0
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/worker-state/parallel-second-1796124050157-a1e8/unified-patterns.backtest.TSLA.json",
+      "observations": 15,
+      "outcomes": 0
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/worker-state/parallel-first-1796124050037-syht/unified-patterns.backtest.TSLA.json",
+      "observations": 15,
+      "outcomes": 0
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/single/worker-state/single-1796124052194-61/unified-patterns.backtest.TSLA.json",
+      "observations": 15,
+      "outcomes": 0
+    },
+    {
+      "path": "backtest-results/worker-state/grid-70pct-1796124054294/unified-patterns.backtest.TSLA.json",
+      "observations": 15,
+      "outcomes": 1
+    },
+    {
+      "path": "backtest-results/worker-state/grid-60pct-1796124054169/unified-patterns.backtest.TSLA.json",
+      "observations": 15,
+      "outcomes": 1
+    }
+  ],
+  "workers": [
+    {
+      "tag": "parallel-first-1796124050037-syht",
+      "state": {
+        "stateFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/worker-state/parallel-first-1796124050037-syht/account.json",
+        "dataDir": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/worker-state/parallel-first-1796124050037-syht",
+        "freshStart": true
+      },
+      "outputDir": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs",
+      "fingerprint": "f9d61b74e261caee181f6409fd5c63505fc42e552e2a83b249ff990be4e47281"
+    },
+    {
+      "tag": "parallel-second-1796124050157-a1e8",
+      "state": {
+        "stateFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/worker-state/parallel-second-1796124050157-a1e8/account.json",
+        "dataDir": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/worker-state/parallel-second-1796124050157-a1e8",
+        "freshStart": true
+      },
+      "outputDir": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs",
+      "fingerprint": "2f015152445cb2fd7a1f710451ec257fec18262adcdd3c94ef6a244ee7d07560"
+    },
+    {
+      "tag": "matrix-1796124047759-l1yk",
+      "state": {
+        "stateFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/worker-state/matrix-1796124047759-l1yk/account.json",
+        "dataDir": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/worker-state/matrix-1796124047759-l1yk",
+        "freshStart": true
+      },
+      "outputDir": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix",
+      "fingerprint": "c3351f27cbac1b07eeb6552ebe61067a68d8551bf55600dfc2d323c37eacee7b"
+    },
+    {
+      "tag": "matrix-1796124047899-sg5m",
+      "state": {
+        "stateFile": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/worker-state/matrix-1796124047899-sg5m/account.json",
+        "dataDir": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix/worker-state/matrix-1796124047899-sg5m",
+        "freshStart": true
+      },
+      "outputDir": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/fixtures/outputs/matrix",
+      "fingerprint": "7da6dd15c930b364dd5bdad59113a55157c359d123b0226707dfe488f8f495c1"
+    }
+  ],
+  "artifactSha256": "9df692d5a47f9c4d66b0d7c2f82dfe79ef49acd45d3bda01e61bbc44b2d021a0",
+  "limits": [
+    "Synthetic 24-bar jobs, TRAI disabled in fixture; no broker/provider access.",
+    "Matrix/parallel persist four descriptor summaries; single/grid bank paths and production source establish their scope, with separate independent review.",
+    "Combined terminal integration adds one recorded final close in each grid job; prior standalone ownership proof had no recorded close."
+  ]
+}

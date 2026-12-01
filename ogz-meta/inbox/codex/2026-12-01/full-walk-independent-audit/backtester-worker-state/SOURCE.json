@@ -1,0 +1,11 @@
+{
+  "baseTree": "70e589a01276fca6e4f6e6827d0ea5159ab9948c",
+  "candidateTree": "e61aab78f9fb0b018a53d48bcc1845f1e05e611f",
+  "hashes": {
+    "tools/matrix-sweep.js": "27558856201d981262c708b4612d5629f1cb5bb8ba4fa9c451a42b77d40218f6",
+    "tools/parallel-backtest.js": "94912200344bc146569ecba69806c40a6da075adf574077e76fb804a1d2f095d",
+    "tools/single-backtest.js": "70330b0565221ac268e2072f02ccf9f0f1753cffc40f5a5aed5dda2a28e5c494",
+    "tools/grid-search-confidence.js": "e89d1c3afca9dabb5cbb2f08354aec32cbd284f7173f62c9dd5bfaf1fc9d18fd"
+  },
+  "note": "Pending matrix ownership source is an explicit dependency. No host source changed."
+}

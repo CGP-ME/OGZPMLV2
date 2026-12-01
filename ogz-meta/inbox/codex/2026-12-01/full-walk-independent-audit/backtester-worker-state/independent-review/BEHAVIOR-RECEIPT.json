@@ -1,0 +1,689 @@
+{
+  "base": "59c78c2befdb66c86d46858f2ae25fd926302e49",
+  "candidate": "2874391a0cbc24ee8837175955c85b3e0773f178",
+  "dependency": "1ae7abbb67e530be9ceedfe47da0f8ba7ebe22e6",
+  "disposition": "One reproduced conditional audit-ownership regression; no clean candidate verdict.",
+  "meaning": "These checks reconcile observations, including a reproduced defect. Consistency is not production approval.",
+  "allEvidenceChecksConsistent": true,
+  "successfulNativeWorkers": 8,
+  "candlesPerSuccessfulWorker": 240,
+  "recordedCloseRows": 130,
+  "ownership": [
+    {
+      "group": "candidate-parallel",
+      "tag": "parallel-baseline-1796123861469-nd6d",
+      "dataDir": "/opt/ogzprime/OGZPMLV2/backtest-results/worker-state/parallel-baseline-1796123861469-nd6d",
+      "stateFile": "/opt/ogzprime/OGZPMLV2/backtest-results/worker-state/parallel-baseline-1796123861469-nd6d/account.json",
+      "descriptorPath": "backtest-results/worker-state/parallel-baseline-1796123861469-nd6d/account.json.run.json",
+      "after": {
+        "descriptorExists": false,
+        "stateFileExists": false,
+        "dataDirExists": true,
+        "files": []
+      }
+    },
+    {
+      "group": "candidate-parallel",
+      "tag": "parallel-atr-off-1796123861652-j95d",
+      "dataDir": "/opt/ogzprime/OGZPMLV2/backtest-results/worker-state/parallel-atr-off-1796123861652-j95d",
+      "stateFile": "/opt/ogzprime/OGZPMLV2/backtest-results/worker-state/parallel-atr-off-1796123861652-j95d/account.json",
+      "descriptorPath": "backtest-results/worker-state/parallel-atr-off-1796123861652-j95d/account.json.run.json",
+      "after": {
+        "descriptorExists": false,
+        "stateFileExists": false,
+        "dataDirExists": true,
+        "files": []
+      }
+    },
+    {
+      "group": "candidate-matrix",
+      "tag": "matrix-1796123865730-4g5v",
+      "dataDir": "/opt/ogzprime/OGZPMLV2/worker-state-evidence/matrix-output/worker-state/matrix-1796123865730-4g5v",
+      "stateFile": "/opt/ogzprime/OGZPMLV2/worker-state-evidence/matrix-output/worker-state/matrix-1796123865730-4g5v/account.json",
+      "descriptorPath": "/opt/ogzprime/OGZPMLV2/worker-state-evidence/matrix-output/worker-state/matrix-1796123865730-4g5v/account.json.run.json",
+      "after": {
+        "descriptorExists": false,
+        "stateFileExists": false,
+        "dataDirExists": true,
+        "files": []
+      }
+    },
+    {
+      "group": "candidate-matrix",
+      "tag": "matrix-1796123865877-udw0",
+      "dataDir": "/opt/ogzprime/OGZPMLV2/worker-state-evidence/matrix-output/worker-state/matrix-1796123865877-udw0",
+      "stateFile": "/opt/ogzprime/OGZPMLV2/worker-state-evidence/matrix-output/worker-state/matrix-1796123865877-udw0/account.json",
+      "descriptorPath": "/opt/ogzprime/OGZPMLV2/worker-state-evidence/matrix-output/worker-state/matrix-1796123865877-udw0/account.json.run.json",
+      "after": {
+        "descriptorExists": false,
+        "stateFileExists": false,
+        "dataDirExists": true,
+        "files": []
+      }
+    },
+    {
+      "group": "candidate-single",
+      "tag": "shared-label-1796123869920-87",
+      "dataDir": "/opt/ogzprime/OGZPMLV2/worker-state-evidence/single-output/worker-state/shared-label-1796123869920-87",
+      "stateFile": "/opt/ogzprime/OGZPMLV2/worker-state-evidence/single-output/worker-state/shared-label-1796123869920-87/account.json",
+      "descriptorPath": "/opt/ogzprime/OGZPMLV2/worker-state-evidence/single-output/worker-state/shared-label-1796123869920-87/account.json.run.json",
+      "after": {
+        "descriptorExists": false,
+        "stateFileExists": false,
+        "dataDirExists": true,
+        "files": []
+      }
+    },
+    {
+      "group": "candidate-single",
+      "tag": "shared-label-1796123869936-86",
+      "dataDir": "/opt/ogzprime/OGZPMLV2/worker-state-evidence/single-output/worker-state/shared-label-1796123869936-86",
+      "stateFile": "/opt/ogzprime/OGZPMLV2/worker-state-evidence/single-output/worker-state/shared-label-1796123869936-86/account.json",
+      "descriptorPath": "/opt/ogzprime/OGZPMLV2/worker-state-evidence/single-output/worker-state/shared-label-1796123869936-86/account.json.run.json",
+      "after": {
+        "descriptorExists": false,
+        "stateFileExists": false,
+        "dataDirExists": true,
+        "files": []
+      }
+    },
+    {
+      "group": "candidate-grid",
+      "tag": "grid-5pct-1796123873555",
+      "dataDir": "/opt/ogzprime/OGZPMLV2/backtest-results/worker-state/grid-5pct-1796123873555",
+      "stateFile": "/opt/ogzprime/OGZPMLV2/backtest-results/worker-state/grid-5pct-1796123873555/account.json",
+      "descriptorPath": "backtest-results/worker-state/grid-5pct-1796123873555/account.json.run.json",
+      "after": {
+        "descriptorExists": false,
+        "stateFileExists": false,
+        "dataDirExists": true,
+        "files": []
+      }
+    },
+    {
+      "group": "candidate-grid",
+      "tag": "grid-10pct-1796123873688",
+      "dataDir": "/opt/ogzprime/OGZPMLV2/backtest-results/worker-state/grid-10pct-1796123873688",
+      "stateFile": "/opt/ogzprime/OGZPMLV2/backtest-results/worker-state/grid-10pct-1796123873688/account.json",
+      "descriptorPath": "backtest-results/worker-state/grid-10pct-1796123873688/account.json.run.json",
+      "after": {
+        "descriptorExists": false,
+        "stateFileExists": false,
+        "dataDirExists": true,
+        "files": []
+      }
+    }
+  ],
+  "checks": [
+    {
+      "name": "archive identities",
+      "consistent": true,
+      "observed": {
+        "archiveSha256": "cc6acc37ebc36061ca4316123053d87e5445fec598889979d5afb50bc471b3b5",
+        "gzipSha256": "e5bad3e4253e9490cd01f0c83be0c28c93959e109dfc7619cf73eb2aaebb234e",
+        "files": 290
+      }
+    },
+    {
+      "name": "all restored bytes match pinned Git blobs",
+      "consistent": true,
+      "observed": 290
+    },
+    {
+      "name": "run-v1 exact restoration before fixture changes",
+      "consistent": true,
+      "observed": []
+    },
+    {
+      "name": "run-v1 mandatory isolation command and fixture identity",
+      "consistent": true,
+      "observed": {
+        "command": [
+          "python3",
+          "scripts/test-isolated.py",
+          "--fixture",
+          "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/independent-review/fixtures/worker-state-v1.py",
+          "--",
+          "python3",
+          "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/independent-review/fixtures/worker-state-v1.py"
+        ],
+        "fixtureSha256": "77709e0269d74068b66165f0fe40d0ebf01c84e1fcba5eb1d566aec97275574a",
+        "exitCode": 0
+      }
+    },
+    {
+      "name": "run-v1 complete transport artifact hashes",
+      "consistent": true,
+      "observed": {
+        "count": 68,
+        "mismatches": []
+      }
+    },
+    {
+      "name": "run-v2 exact restoration before fixture changes",
+      "consistent": true,
+      "observed": []
+    },
+    {
+      "name": "run-v2 mandatory isolation command and fixture identity",
+      "consistent": true,
+      "observed": {
+        "command": [
+          "python3",
+          "scripts/test-isolated.py",
+          "--fixture",
+          "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/independent-review/fixtures/worker-state-v2.py",
+          "--",
+          "python3",
+          "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/independent-review/fixtures/worker-state-v2.py"
+        ],
+        "fixtureSha256": "8326885b6a872ee08f2e76ba57089ec753ccd05e396c09005e5c39d8758a641a",
+        "exitCode": 0
+      }
+    },
+    {
+      "name": "run-v2 complete transport artifact hashes",
+      "consistent": true,
+      "observed": {
+        "count": 78,
+        "mismatches": []
+      }
+    },
+    {
+      "name": "run-persistence-v1 exact restoration before fixture changes",
+      "consistent": true,
+      "observed": []
+    },
+    {
+      "name": "run-persistence-v1 mandatory isolation command and fixture identity",
+      "consistent": true,
+      "observed": {
+        "command": [
+          "python3",
+          "scripts/test-isolated.py",
+          "--fixture",
+          "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/independent-review/fixtures/worker-persistence-v1.py",
+          "--",
+          "python3",
+          "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/independent-review/fixtures/worker-persistence-v1.py"
+        ],
+        "fixtureSha256": "0f229544f03d8392fc1950f32e6e80ac5be3e364546a61d6ca5d23c7ac348a35",
+        "exitCode": 0
+      }
+    },
+    {
+      "name": "run-persistence-v1 complete transport artifact hashes",
+      "consistent": true,
+      "observed": {
+        "count": 18,
+        "mismatches": []
+      }
+    },
+    {
+      "name": "run-external-v1 exact restoration before fixture changes",
+      "consistent": true,
+      "observed": []
+    },
+    {
+      "name": "run-external-v1 mandatory isolation command and fixture identity",
+      "consistent": true,
+      "observed": {
+        "command": [
+          "python3",
+          "scripts/test-isolated.py",
+          "--fixture",
+          "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/independent-review/fixtures/worker-external-output-v1.py",
+          "--",
+          "python3",
+          "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-worker-state/independent-review/fixtures/worker-external-output-v1.py"
+        ],
+        "fixtureSha256": "64a622b7c35ca87858efcfed0e4adf9816b8eeb0721302d482434e237516198b",
+        "exitCode": 0
+      }
+    },
+    {
+      "name": "run-external-v1 complete transport artifact hashes",
+      "consistent": true,
+      "observed": {
+        "count": 23,
+        "mismatches": []
+      }
+    },
+    {
+      "name": "v2 post-run source changes limited to declared fixture config",
+      "consistent": true,
+      "observed": [
+        "config/internals.json",
+        "config/settings.json"
+      ]
+    },
+    {
+      "name": "base launcher exact tools/matrix-sweep.js",
+      "consistent": true,
+      "observed": "f071b9525c5cfc3a004df614cb8a068a95c18a09974f6bbdbc7875ecd63acd90"
+    },
+    {
+      "name": "base launcher exact tools/parallel-backtest.js",
+      "consistent": true,
+      "observed": "07dbefc865903c5100e93119015656d839c953ec877ce5ef73dc5c0833a73e72"
+    },
+    {
+      "name": "base launcher exact tools/single-backtest.js",
+      "consistent": true,
+      "observed": "5417027ed2cb97420f8638408cc086978ec72d1ed9827f8167cadefdd406ccc4"
+    },
+    {
+      "name": "base launcher exact tools/grid-search-confidence.js",
+      "consistent": true,
+      "observed": "6ffb79ede57f3b672f5293a4de8e63f6bf4b96b9df5f4cf3fc90f102e987534f"
+    },
+    {
+      "name": "candidate-parallel two actual captured descriptors and own cleanup",
+      "consistent": true,
+      "observed": [
+        "backtest-results/worker-state/parallel-baseline-1796123861469-nd6d/account.json.run.json",
+        "backtest-results/worker-state/parallel-atr-off-1796123861652-j95d/account.json.run.json"
+      ]
+    },
+    {
+      "name": "candidate-parallel all five foreign sentinels untouched",
+      "consistent": true,
+      "observed": [
+        "data/state-parallel-foreign.json",
+        "data/state-parallel-foreign.json.run.json",
+        "data/unrelated-sentinel.json",
+        "backtest-results/worker-state/foreign-job/keep.json",
+        "data/backtest/unified-patterns.backtest.TSLA.json"
+      ]
+    },
+    {
+      "name": "candidate-parallel native controller exits",
+      "consistent": true,
+      "observed": [
+        0
+      ]
+    },
+    {
+      "name": "candidate-matrix two actual captured descriptors and own cleanup",
+      "consistent": true,
+      "observed": [
+        "/opt/ogzprime/OGZPMLV2/worker-state-evidence/matrix-output/worker-state/matrix-1796123865730-4g5v/account.json.run.json",
+        "/opt/ogzprime/OGZPMLV2/worker-state-evidence/matrix-output/worker-state/matrix-1796123865877-udw0/account.json.run.json"
+      ]
+    },
+    {
+      "name": "candidate-matrix all five foreign sentinels untouched",
+      "consistent": true,
+      "observed": [
+        "data/state-parallel-foreign.json",
+        "data/state-parallel-foreign.json.run.json",
+        "data/unrelated-sentinel.json",
+        "backtest-results/worker-state/foreign-job/keep.json",
+        "data/backtest/unified-patterns.backtest.TSLA.json"
+      ]
+    },
+    {
+      "name": "candidate-matrix native controller exits",
+      "consistent": true,
+      "observed": [
+        0
+      ]
+    },
+    {
+      "name": "candidate-single two actual captured descriptors and own cleanup",
+      "consistent": true,
+      "observed": [
+        "/opt/ogzprime/OGZPMLV2/worker-state-evidence/single-output/worker-state/shared-label-1796123869920-87/account.json.run.json",
+        "/opt/ogzprime/OGZPMLV2/worker-state-evidence/single-output/worker-state/shared-label-1796123869936-86/account.json.run.json"
+      ]
+    },
+    {
+      "name": "candidate-single all five foreign sentinels untouched",
+      "consistent": true,
+      "observed": [
+        "data/state-parallel-foreign.json",
+        "data/state-parallel-foreign.json.run.json",
+        "data/unrelated-sentinel.json",
+        "backtest-results/worker-state/foreign-job/keep.json",
+        "data/backtest/unified-patterns.backtest.TSLA.json"
+      ]
+    },
+    {
+      "name": "candidate-single native controller exits",
+      "consistent": true,
+      "observed": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "candidate-grid two actual captured descriptors and own cleanup",
+      "consistent": true,
+      "observed": [
+        "backtest-results/worker-state/grid-5pct-1796123873555/account.json.run.json",
+        "backtest-results/worker-state/grid-10pct-1796123873688/account.json.run.json"
+      ]
+    },
+    {
+      "name": "candidate-grid all five foreign sentinels untouched",
+      "consistent": true,
+      "observed": [
+        "data/state-parallel-foreign.json",
+        "data/state-parallel-foreign.json.run.json",
+        "data/unrelated-sentinel.json",
+        "backtest-results/worker-state/foreign-job/keep.json",
+        "data/backtest/unified-patterns.backtest.TSLA.json"
+      ]
+    },
+    {
+      "name": "candidate-grid native controller exits",
+      "consistent": true,
+      "observed": [
+        0
+      ]
+    },
+    {
+      "name": "all eight candidate data directories distinct",
+      "consistent": true,
+      "observed": [
+        "/opt/ogzprime/OGZPMLV2/backtest-results/worker-state/parallel-baseline-1796123861469-nd6d",
+        "/opt/ogzprime/OGZPMLV2/backtest-results/worker-state/parallel-atr-off-1796123861652-j95d",
+        "/opt/ogzprime/OGZPMLV2/worker-state-evidence/matrix-output/worker-state/matrix-1796123865730-4g5v",
+        "/opt/ogzprime/OGZPMLV2/worker-state-evidence/matrix-output/worker-state/matrix-1796123865877-udw0",
+        "/opt/ogzprime/OGZPMLV2/worker-state-evidence/single-output/worker-state/shared-label-1796123869920-87",
+        "/opt/ogzprime/OGZPMLV2/worker-state-evidence/single-output/worker-state/shared-label-1796123869936-86",
+        "/opt/ogzprime/OGZPMLV2/backtest-results/worker-state/grid-5pct-1796123873555",
+        "/opt/ogzprime/OGZPMLV2/backtest-results/worker-state/grid-10pct-1796123873688"
+      ]
+    },
+    {
+      "name": "eight complete native reports with 130 recorded closes",
+      "consistent": true,
+      "observed": [
+        {
+          "path": "run-v2/artifacts/candidate-runtime/backtest-results/runs/1796123864859-40-parallel-atr-off-1796123861652-j95d-32a74d12-b0c0-42d7-929d-da05120b5d85/report-TSLA.json",
+          "closeRows": 11,
+          "candlesProcessed": 240,
+          "expectedCandles": 240,
+          "errors": 0,
+          "executionErrors": 0,
+          "windowEndErrors": 0,
+          "executionComplete": true,
+          "dataCoverageComplete": true
+        },
+        {
+          "path": "run-v2/artifacts/candidate-runtime/backtest-results/runs/1796123864869-33-parallel-baseline-1796123861469-nd6d-aed6cbea-77b3-4952-b088-149b6ee0eac0/report-TSLA.json",
+          "closeRows": 11,
+          "candlesProcessed": 240,
+          "expectedCandles": 240,
+          "errors": 0,
+          "executionErrors": 0,
+          "windowEndErrors": 0,
+          "executionComplete": true,
+          "dataCoverageComplete": true
+        },
+        {
+          "path": "run-v2/artifacts/candidate-runtime/backtest-results/runs/1796123877339-136-grid-10pct-1796123873688-b861f814-99e2-4f30-a76a-c4bcf84dd2aa/report-TSLA.json",
+          "closeRows": 24,
+          "candlesProcessed": 240,
+          "expectedCandles": 240,
+          "errors": 0,
+          "executionErrors": 0,
+          "windowEndErrors": 0,
+          "executionComplete": true,
+          "dataCoverageComplete": true
+        },
+        {
+          "path": "run-v2/artifacts/candidate-runtime/backtest-results/runs/1796123877466-130-grid-5pct-1796123873555-5ff065a2-efc9-4ccd-b748-e9974af35220/report-TSLA.json",
+          "closeRows": 24,
+          "candlesProcessed": 240,
+          "expectedCandles": 240,
+          "errors": 0,
+          "executionErrors": 0,
+          "windowEndErrors": 0,
+          "executionComplete": true,
+          "dataCoverageComplete": true
+        },
+        {
+          "path": "run-v2/artifacts/matrix-output/runs/1796123869102-63-matrix-1796123865730-4g5v-251f96e8-03f3-4a76-b19b-43bc2eecd610/report-TSLA.json",
+          "closeRows": 19,
+          "candlesProcessed": 240,
+          "expectedCandles": 240,
+          "errors": 0,
+          "executionErrors": 0,
+          "windowEndErrors": 0,
+          "executionComplete": true,
+          "dataCoverageComplete": true
+        },
+        {
+          "path": "run-v2/artifacts/matrix-output/runs/1796123869345-69-matrix-1796123865877-udw0-e0f1ef9c-8973-4867-8dfb-76c0aa2583f3/report-TSLA.json",
+          "closeRows": 19,
+          "candlesProcessed": 240,
+          "expectedCandles": 240,
+          "errors": 0,
+          "executionErrors": 0,
+          "windowEndErrors": 0,
+          "executionComplete": true,
+          "dataCoverageComplete": true
+        },
+        {
+          "path": "run-v2/artifacts/single-output/runs/1796123873181-100-shared-label-1796123869920-87-8f77b52b-fab8-4c05-aa36-357a18043880/report-TSLA.json",
+          "closeRows": 11,
+          "candlesProcessed": 240,
+          "expectedCandles": 240,
+          "errors": 0,
+          "executionErrors": 0,
+          "windowEndErrors": 0,
+          "executionComplete": true,
+          "dataCoverageComplete": true
+        },
+        {
+          "path": "run-v2/artifacts/single-output/runs/1796123873192-101-shared-label-1796123869936-86-f596b0ba-9d13-4ce7-a752-a90d8531d571/report-TSLA.json",
+          "closeRows": 11,
+          "candlesProcessed": 240,
+          "expectedCandles": 240,
+          "errors": 0,
+          "executionErrors": 0,
+          "windowEndErrors": 0,
+          "executionComplete": true,
+          "dataCoverageComplete": true
+        }
+      ]
+    },
+    {
+      "name": "base deletes two foreign state-parallel files",
+      "consistent": true,
+      "observed": [
+        "data/state-parallel-foreign.json",
+        "data/state-parallel-foreign.json.run.json"
+      ]
+    },
+    {
+      "name": "base parallel descriptors share legacy data directory",
+      "consistent": true,
+      "observed": [
+        {
+          "stateFile": "/opt/ogzprime/OGZPMLV2/data/state-parallel-baseline-1796123859311-8jeo.json",
+          "dataDir": "/opt/ogzprime/OGZPMLV2/data/backtest",
+          "freshStart": false
+        },
+        {
+          "stateFile": "/opt/ogzprime/OGZPMLV2/data/state-parallel-atr-off-1796123859439-emxj.json",
+          "dataDir": "/opt/ogzprime/OGZPMLV2/data/backtest",
+          "freshStart": false
+        }
+      ]
+    },
+    {
+      "name": "base sweep records both worker failures despite controller exit zero",
+      "consistent": true,
+      "observed": [
+        {
+          "path": "run-v2/artifacts/base-parallel/backtest-results/sweep-1796123861029.json",
+          "failed": 2,
+          "workerExitCodes": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "actual persistence keeps two outcomes separate and first reads only its own bank",
+      "consistent": true,
+      "observed": [
+        {
+          "storagePath": "/opt/ogzprime/OGZPMLV2/backtest-results/worker-state/parallel-baseline-1796123861469-nd6d/unified-patterns.backtest.TSLA.json",
+          "before": null,
+          "after": {
+            "timesSeen": 1,
+            "wins": 1,
+            "losses": 0,
+            "totalPnL": 10,
+            "results": [
+              {
+                "timestamp": 1796124078925,
+                "pnl": 10,
+                "success": true
+              }
+            ],
+            "firstSeen": 1796124078925,
+            "lastSeen": 1796124078925
+          },
+          "saved": {
+            "success": true,
+            "result": "/opt/ogzprime/OGZPMLV2/backtest-results/worker-state/parallel-baseline-1796123861469-nd6d/unified-patterns.backtest.TSLA.json"
+          }
+        },
+        {
+          "storagePath": "/opt/ogzprime/OGZPMLV2/backtest-results/worker-state/parallel-atr-off-1796123861652-j95d/unified-patterns.backtest.TSLA.json",
+          "before": null,
+          "after": {
+            "timesSeen": 1,
+            "wins": 1,
+            "losses": 0,
+            "totalPnL": 20,
+            "results": [
+              {
+                "timestamp": 1796124079340,
+                "pnl": 20,
+                "success": true
+              }
+            ],
+            "firstSeen": 1796124079340,
+            "lastSeen": 1796124079340
+          },
+          "saved": {
+            "success": true,
+            "result": "/opt/ogzprime/OGZPMLV2/backtest-results/worker-state/parallel-atr-off-1796123861652-j95d/unified-patterns.backtest.TSLA.json"
+          }
+        },
+        {
+          "storagePath": "/opt/ogzprime/OGZPMLV2/backtest-results/worker-state/parallel-baseline-1796123861469-nd6d/unified-patterns.backtest.TSLA.json",
+          "before": {
+            "timesSeen": 1,
+            "wins": 1,
+            "losses": 0,
+            "totalPnL": 10,
+            "results": [
+              {
+                "timestamp": 1796124078925,
+                "pnl": 10,
+                "success": true
+              }
+            ],
+            "firstSeen": 1796124078925,
+            "lastSeen": 1796124078925
+          },
+          "after": {
+            "timesSeen": 1,
+            "wins": 1,
+            "losses": 0,
+            "totalPnL": 10,
+            "results": [
+              {
+                "timestamp": 1796124078925,
+                "pnl": 10,
+                "success": true
+              }
+            ],
+            "firstSeen": 1796124078925,
+            "lastSeen": 1796124078925
+          },
+          "saved": {
+            "success": true,
+            "result": "/opt/ogzprime/OGZPMLV2/backtest-results/worker-state/parallel-baseline-1796123861469-nd6d/unified-patterns.backtest.TSLA.json"
+          }
+        }
+      ]
+    },
+    {
+      "name": "persistence actual-method commands succeed",
+      "consistent": true,
+      "observed": 3
+    },
+    {
+      "name": "DEFECT reproduced: candidate external worker errors append to shared operator audit",
+      "consistent": true,
+      "observed": {
+        "base": {
+          "initialSha256": "540b36f41ccb2901dd554497ae094cf88e5e1c2658d3e08d31262cf6d1f93e4c",
+          "currentSha256": "540b36f41ccb2901dd554497ae094cf88e5e1c2658d3e08d31262cf6d1f93e4c",
+          "unchanged": true,
+          "lines": 1,
+          "externalAuditFiles": [],
+          "internalBacktestAuditFiles": [
+            "data/backtest/runtime-audit/fatal-events.jsonl"
+          ]
+        },
+        "candidate": {
+          "initialSha256": "540b36f41ccb2901dd554497ae094cf88e5e1c2658d3e08d31262cf6d1f93e4c",
+          "currentSha256": "3844aacc7f4398c7ec5f010138140f1e436b38acdcfd03242f1ea6dd8d8a2603",
+          "unchanged": false,
+          "lines": 3,
+          "externalAuditFiles": [],
+          "internalBacktestAuditFiles": [
+            "data/backtest/runtime-audit/fatal-events.jsonl"
+          ]
+        },
+        "sourceReceiptIds": [
+          "config:3e04aeea0a253ccc14f1cc42445c03c903c35898515104d84d12846584dcf74a",
+          "config:e364d53b0045f62d4887e7da6140b90ca940e748f4a8516ed3d2791089318813"
+        ]
+      }
+    },
+    {
+      "name": "external base two actual failures and own descriptor cleanup",
+      "consistent": true,
+      "observed": {
+        "codes": [
+          1,
+          1
+        ],
+        "dataDirs": [
+          "/opt/ogzprime/OGZPMLV2/data/backtest",
+          "/opt/ogzprime/OGZPMLV2/data/backtest"
+        ]
+      }
+    },
+    {
+      "name": "external candidate two actual failures and own descriptor cleanup",
+      "consistent": true,
+      "observed": {
+        "codes": [
+          1,
+          1
+        ],
+        "dataDirs": [
+          "/tmp/worker-state-external-output/worker-state/same-external-label-1796124310220-33",
+          "/tmp/worker-state-external-output/worker-state/same-external-label-1796124310235-34"
+        ]
+      }
+    },
+    {
+      "name": "candidate internal-backtest audit copy is unchanged base residue",
+      "consistent": true,
+      "observed": "d7546b3b697f8464166c2a21395d97ed2657664b863ec603ca3677cf7d79977d"
+    }
+  ]
+}

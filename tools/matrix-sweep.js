@@ -537,7 +537,8 @@ function runWorker(config, dataFile, stockMode, profileName, feeProfileName, res
   return new Promise(function(resolve) {
     var startTime = Date.now();
     var uid = 'matrix-' + Date.now() + '-' + Math.random().toString(36).substr(2, 4);
-    var stateFile = path.join(PROJECT_ROOT, 'data', 'state-' + uid + '.json');
+    var dataDir = path.join(resultsDir, 'worker-state', uid);
+    var stateFile = path.join(dataDir, 'account.json');
 
     var instrumentIdentity = resolveInstrumentFromDataFile(dataFile);
 
@@ -546,10 +547,10 @@ function runWorker(config, dataFile, stockMode, profileName, feeProfileName, res
       projectRoot: PROJECT_ROOT,
       dataFile: dataFile,
       stateFile: stateFile,
-      dataDir: path.join(PROJECT_ROOT, 'data', 'backtest'),
+      dataDir: dataDir,
       reportTag: uid,
       outputDir: resultsDir,
-      freshStart: false,
+      freshStart: true,
       profileName: profileName,
       feeProfileName: feeProfileName,
       overrides: config.overrides,

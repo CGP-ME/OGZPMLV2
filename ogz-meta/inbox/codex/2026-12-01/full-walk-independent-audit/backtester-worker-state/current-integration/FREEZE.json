@@ -1,0 +1,45 @@
+{
+  "frozenUtc": "2026-12-01T11:22:10.394727+00:00",
+  "files": [
+    {
+      "path": "RECEIPT.md",
+      "bytes": 1576,
+      "sha256": "f76bf7f6b5ffa639e5aeff945f5b6e4cf477c7f54f019f95e04b2254716cc547"
+    },
+    {
+      "path": "RESULT.json",
+      "bytes": 1141748,
+      "sha256": "9df692d5a47f9c4d66b0d7c2f82dfe79ef49acd45d3bda01e61bbc44b2d021a0"
+    },
+    {
+      "path": "SOURCE.json",
+      "bytes": 306,
+      "sha256": "08f34162c50ca47e410236954fd993820d02fd559dca3df20fa7e3b5de748d30"
+    },
+    {
+      "path": "VERIFICATION.json",
+      "bytes": 14234,
+      "sha256": "c3bec500a2c7d0f80faf939541a6d0553169c16cc088eaa79f840a7ab9ed65ab"
+    },
+    {
+      "path": "execution.json",
+      "bytes": 364,
+      "sha256": "3a210fbe1c5f5f3bd4de26c947976cc5b0e8f27ae66b31e1a80e8ef8dffae68b"
+    },
+    {
+      "path": "source-input.json",
+      "bytes": 2164511,
+      "sha256": "95d9610c9d6d7cf8fb46c5e24f72df2e95537c3c6aa37b7a2d01b85fb5b9539b"
+    },
+    {
+      "path": "stderr",
+      "bytes": 94,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    },
+    {
+      "path": "stdout",
+      "bytes": 1068634,
+      "sha256": "ed6a6f58444ad3ffac1961aad5a36e91c71d18b59eec5044dccec1802121748f"
+    }
+  ]
+}

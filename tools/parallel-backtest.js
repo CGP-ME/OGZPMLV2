@@ -77,18 +77,6 @@ function prepareResultsDir() {
   if (!fs.existsSync(RESULTS_DIR)) fs.mkdirSync(RESULTS_DIR, { recursive: true });
 }
 
-function cleanupParallelStateFiles() {
-  // Clean up any leftover state files from previous runs.
-  try {
-    const dataDir = path.join(PROJECT_ROOT, 'data');
-    if (fs.existsSync(dataDir)) {
-      fs.readdirSync(dataDir)
-        .filter(f => f.startsWith('state-parallel-'))
-        .forEach(f => { try { fs.unlinkSync(path.join(dataDir, f)); } catch(e) {} });
-    }
-  } catch(e) {}
-}
-
 function normalizeWorkerErrors(value) {
   if (value == null || value === false) return 0;
   if (Array.isArray(value)) return value.length;
@@ -360,8 +348,9 @@ function runSingleBacktest(config, dataFile, stockMode = false, profileName = DE
   return new Promise((resolve) => {
     const startTime = Date.now();
     const uniqueId = `${config.name}-${Date.now()}-${Math.random().toString(36).substr(2,4)}`;
-    const stateFile = path.join(PROJECT_ROOT, 'data', `state-parallel-${uniqueId}.json`);
     const reportTag = `parallel-${uniqueId}`;
+    const dataDir = path.join(RESULTS_DIR, 'worker-state', reportTag);
+    const stateFile = path.join(dataDir, 'account.json');
     
     const instrumentIdentity = resolveInstrumentFromDataFile(dataFile);
     const env = buildBacktestWorkerEnv({
@@ -369,10 +358,10 @@ function runSingleBacktest(config, dataFile, stockMode = false, profileName = DE
       projectRoot: PROJECT_ROOT,
       dataFile,
       stateFile,
-      dataDir: path.join(PROJECT_ROOT, 'data', 'backtest'),
+      dataDir,
       reportTag,
       outputDir: RESULTS_DIR,
-      freshStart: false,
+      freshStart: true,
       profileName,
       feeProfileName,
       overrides: config.overrides || {},
@@ -724,7 +713,6 @@ async function runParallelSweep(configs, dataFile, stockMode = false, profileNam
 
 async function main() {
   prepareResultsDir();
-  cleanupParallelStateFiles();
 
   const args = process.argv.slice(2);
   let sweepName = 'real';  // Default to canonical typed overrides only

@@ -1,0 +1,51 @@
+Focused independent audit-routing review, 2026-12-01 UTC.
+
+**No new defect was found in this correction. The reproduced external-output audit-routing defect is corrected at the assigned candidate.** Two actual native workers each retained their fatal event beneath their configured external data directory, while the synthetic shared operator audit stayed unchanged. The same probe against the assigned base reproduced the original misrouting. This conclusion is limited to this two-file correction; the original worker-state review and its non-clean verdict remain sealed and unchanged.
+
+Authority: candidate tree `c83988b122cdb7d0d4116f8013ce58c00c0f8d33` against base tree `e21ab16b0402f7d99b681e9e62ee87f35c66c53c`, committed dependency `7466d8fbc224a494e29d8212f35e8bacc6bc617c`. Only `core/RuntimeAuditSink.js` and `run-empire-v2.js` differ for this correction. The four launcher ownership changes are present in both trees. All code citations below refer to exact candidate copies under this packet's `source/candidate/`, unless marked base. `SOURCE-MANIFEST.json`, `RESTORE-MANIFEST.json`, and `candidate.diff` identify the bytes.
+
+**Producer-to-consumer evidence.**
+
+Single accepts an external output directory and places its worker data directory beneath it (`tools/single-backtest.js:52-53,111-128`). The shared descriptor builder resolves and validates its paths before starting the worker (`tools/backtest-worker-env.js:118-150`). `ConfigLoader` loads and validates the descriptor, requires a file-backed non-live backtest profile, and transfers its data directory to configuration (`foundation/ConfigLoader.js:855-866,899-904,952-963`). Its successful snapshot exposes a frozen descriptor receipt at `foundation/ConfigLoader.js:2359`; a backtest without a typed descriptor is rejected at `1830-1838`. `mode.backtest` is a real boolean derived from the profile mode at `1184-1190`.
+
+The changed runner call at `run-empire-v2.js:123-126` passes permission to use an external audit directory only when both `mode.backtest` and the resolved descriptor are present. `RuntimeAuditSink.setDataDir` forwards that permission to the existing resolver (`core/RuntimeAuditSink.js:393-400`). The resolver accepts the external location only for the literal boolean true; otherwise its previous containment behavior remains (`core/RuntimeAuditSink.js:294-306`). The writer still creates `<dataDir>/runtime-audit` and appends the fatal record there (`416-422`). No account, broker, trade or fee producer changes in this diff.
+
+This resolves the previously proved disagreement: the launcher deliberately supplied a valid external worker directory, but the sink substituted the shared repository audit path. Matrix and parallel use the same descriptor/configuration/runner/sink path, so the correction applies statically to their external data directories too. Native reproduction in this follow-up is single only. Grid uses the same runner but its current launcher supplies a repository-internal directory.
+
+**Executed evidence and contrary checks.**
+
+One bounded fixture ran through `python3 scripts/test-isolated.py --fixture <assigned fixture> -- python3 <assigned fixture>`. It restored 283 pinned source/configuration/package files before any application import. Base execution substituted only the two exact base files, then candidate execution restored their exact candidate bytes. No application method, clock, random generator, process spawn, filesystem call, order or signal was mocked.
+
+The native trigger was the same supported external `--output-dir` used in the original reproduction. Two concurrent CLI launches with the same requested run name used a valid synthetic TSLA candle and deliberately omitted the synthetic Alpaca API secret. Each child reached the real initialization error `[Alpaca] apiSecret is required`, produced `mainFatal`, and exited 1 before trading or broker/provider access.
+
+| Observation | Assigned base | Correction candidate |
+| --- | --- | --- |
+| Concurrent native children | 2 | 2 |
+| Distinct configured worker data directories | 2 | 2 |
+| Shared audit lines after native failures | 3, including both failures | 1, unchanged sentinel |
+| Worker-owned fatal-audit files | 0 | 2, one event in each |
+| Own descriptors after child termination | Both removed | Both removed |
+
+The candidate records retain backtest/Alpaca/TSLA/15m scope, their native child process IDs, separate runtime configuration receipt IDs, and the original failure message. Its shared audit SHA-256 remained `540b36f41ccb2901dd554497ae094cf88e5e1c2658d3e08d31262cf6d1f93e4c`. Evidence is under `run-v1/artifacts/{base-native,candidate-native}/`: descriptors, commands/timestamps, audit-custody receipts, complete child stdout/stderr and the candidate's two actual `worker-files/*/runtime-audit/fatal-events.jsonl` files. There were no trade rows in this intentionally failing startup probe.
+
+Two additional actual-method processes, one per version, exercised real `ConfigLoader.snapshot` and `RuntimeAuditSink` methods. The paper-profile snapshot resolved `mode.backtest=false`, `mode.execution=paper`, and `runDescriptor=null`, with a deliberately external configured data directory. Its false gate retained the repository-contained audit path in both versions. A legacy one-argument `setDataDir(external)` also retained containment in both versions, and an internal directory remained writable in both.
+
+The same method probe placed a synthetic file where the audit subdirectory needed to be. Both versions returned `success=false` from capture and emitted `[FATAL-AUDIT-FAILED]` with `auditSinkFailure=true` and the original diagnostic to stderr. This is contrary evidence against silently reporting a successful audit when its actual storage write fails. It does not prove delivery through every operating-system failure. The existing fallback remains at `core/RuntimeAuditSink.js:423-474`; it does not silently send the record to another disk directory.
+
+The scoped caller search found only the runner invoking `setDataDir`. Dashboard, standalone checkout and supervisor instantiate the unchanged constructor (`ogzprime-ssl-server.js:47-51`, `public/stripe-checkout.js:12-19`, `scripts/supervisor-daemon.js:31-35`). They do not acquire the new external-path permission from this change. `CALLER-TRACE.json` preserves the pinned search. Live mode is statically excluded by the same boolean producer and runner gate; no live bot was started.
+
+**Receipt correction, fixture deviations and source custody.**
+
+One postprocessing assertion initially equated the launcher's preflight fingerprint with the child's runtime fingerprint. That assertion was invalid: `summarizeWorkerEnv` uses `loadDotenv:false` (`tools/backtest-worker-env.js:164-165`), while the child loads dotenv (`run-empire-v2.js:121`; `foundation/ConfigLoader.js:2264-2265,2297-2299`). Fingerprints include applicable credential set/unset state and provenance (`foundation/ConfigLoader.js:2195-2203,2218-2228`). The unequal fingerprints were preserved, and are not presented as equal or independently joined. `reconciliation-attempt-1.json`, `reconcile-attempt-1.py.txt`, and `RECONCILIATION-ATTEMPTS.json` retain that failure and its explanation. The corrected check verifies actual file ownership, event/scope, distinct runtime IDs, and each record's receipt ID matching its own runtime fingerprint. Native artifacts and application source were not changed or rerun to obtain that result.
+
+The native fixture changed `settings.trai.enabled` from true to false to avoid provider activity. This is a fixture deviation, not a production default. The paper actual-method checks temporarily changed `internals.paths.dataDir` from `data` to `/tmp/audit-routing-paper-configured-data`, then restored it before the next native case. All credentials, candle data, sentinel files and failures were synthetic. No real state or banks were copied. The final source-hash receipt differs from the exact restored tree only in the declared TRAI-off settings file. No strategy grid was modified in this follow-up.
+
+The mandatory isolation launcher excluded host runtime, credentials and network. Complete helper stdout/stderr and all 34 transported synthetic artifacts are retained. `reconcile.py` is a saved-artifact processor, imports no application modules, and reconciles 20 checks. `BEHAVIOR-RECEIPT.json` records their precise meaning. Source manifests and end custody independently verify the pinned files and the original 240-artifact worker-state seal. No host application/configuration/state/index edits, commits, pushes, paid providers, PM2 operations or broker calls were performed by this reviewer.
+
+**Material limits.**
+
+The native execution proves post-configuration `mainFatal` routing on four controlled startup failures; it does not prove successful trading or financial parity. Paper behavior was checked with the actual configuration producer and sink methods, not a complete running paper bot. Live behavior, dashboard, checkout, supervisor, matrix and parallel are source-traced for this correction, not restarted or comprehensively rerun. No crash-kill, full disk, filesystem permission, symlink, cross-platform or long-duration campaign was conducted. The previous eight-worker campaign belongs to its original source pin and is not recast as execution at this new pin.
+
+Failures before validated configuration is available still use the initial shared bootstrap sink: it is constructed at `run-empire-v2.js:7-11` and rebound only after `loadConfig` succeeds at `121-126`. That preexisting boundary is not repaired or newly introduced here. The existing fixed grid log/summary paths and other shared output limitations remain as recorded in the original review; this focused correction does not address them. No direct monetary loss from this correction was found or simulated.
+
+This is a follow-up by the reviewer who found the original audit-routing defect, with the previously disclosed matrix author and wider backtester exposure. It is independent of the correction author's narrative/results, not a fresh unexposed pass. No parent correction author results or peer conclusions were opened before this freeze. Governing hashes were checked unchanged; the original non-clean worker-state packet remains immutable.

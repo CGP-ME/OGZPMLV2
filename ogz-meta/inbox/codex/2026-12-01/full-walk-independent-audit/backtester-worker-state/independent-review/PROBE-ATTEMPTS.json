@@ -1,0 +1,12 @@
+{
+  "v1": {
+    "fixture": "fixtures/worker-state-v1.py",
+    "failure": "Synthetic fixture supplied ALPACA_SECRET_KEY, but pinned ConfigLoader consumes ALPACA_API_SECRET. All candidate native workers stopped at AlpacaAdapter constructor. No successful replay claim from v1. Expected base malformed-bank failure and independent fatal-audit paths remain observed.",
+    "evidence": "run-v1/",
+    "source": "foundation/ConfigLoader.js:1238"
+  },
+  "v2": {
+    "fixture": "fixtures/worker-state-v2.py",
+    "change": "Only synthetic credential key corrected to ALPACA_API_SECRET; no application or config implementation change."
+  }
+}
