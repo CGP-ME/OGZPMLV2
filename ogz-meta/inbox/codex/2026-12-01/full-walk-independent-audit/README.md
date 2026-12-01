@@ -19,12 +19,12 @@ Each topic is examined in full, including its own producers, callers, consumers,
 
 | Seat | Complete topic | Walk coverage | Research state |
 | --- | --- | --- | --- |
-| Decisions | Signal generation, score meanings, confidence contributions, candidate-specific confluence, selection and rejection receipts | Stop 3 | Alignment dispatched |
+| Decisions | Signal generation, score meanings, confidence contributions, candidate-specific confluence, selection and rejection receipts | Stop 3 | [Research complete; parent reviewed](decisions/PARENT-REVIEW.md). Frozen report and authority qualifications preserved. Stop 3 is not closed. |
 | Sizing | Capital and reservations, sizing, exposure limits, entry eligibility, quantity/units and order construction | Stop 4 | [Research complete; parent reviewed](sizing/PARENT-REVIEW.md). Original first pass and authority correction preserved. Stop 4 is not closed. |
 | Accounting | Order acknowledgements/fills, position creation, partial/final execution, fees, persistence and complete trade outcomes | Stops 5 and 7 | Alignment dispatched |
-| Exits | Strategy-owned position management, stop/target/trailing behavior, partials, manual flattening and per-trade changes | Stop 6 | Fresh Astra Max alignment dispatched; topic release pending parent verification |
-| Reconciliation | Broker truth, known/unknown exposure, account/mode authority, fault recovery/clearance, crashes and session switching | Stop 8 and recovery boundaries | Queued |
-| Learning | Pattern production/retrieval/outcomes, five bank categories, harvesting, PID and actual decision influence | Stop 9 | Queued |
+| Exits | Strategy-owned position management, stop/target/trailing behavior, partials, manual flattening and per-trade changes | Stop 6 | Alignment parent-verified; independent topic research released |
+| Reconciliation | Broker truth, known/unknown exposure, account/mode authority, fault recovery/clearance, crashes and session switching | Stop 8 and recovery boundaries | Fresh Astra Max alignment dispatched; topic release pending parent verification |
+| Learning | Pattern production/retrieval/outcomes, five bank categories, harvesting, PID and actual decision influence | Stop 9 | Fresh Astra Max alignment dispatched; topic release pending parent verification |
 | TRAI | Context production, retrieval/tools, model path, decision correlation, learning and truthful explanations | Stop 10 | Queued |
 | Backtest | Historical execution parity, event time, execution assumptions, input/run/results, job ownership and isolation | Stop 11 historical execution | Queued |
 | Frontend | Main website, dashboard, command center, authentication/settings, controls, backtest UI and truthful public surfaces | Stop 11 application surfaces | Queued |

@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "topic": "Stop 3 independent decisions",
+  "status": "INDEPENDENT_FIRST_PASS_FROZEN",
+  "frozenAtUtc": "2026-12-01T02:29:13.823301+00:00",
+  "author": "/root/walk_decisions_independent",
+  "artifacts": {
+    "REPORT.md": {
+      "sha256": "ff33f98e0fa7e092b23f2a60b8aaff23ddec45dc86ce3d4affc007f7cc184d6d",
+      "bytes": 86165
+    },
+    "SOURCE-MANIFEST.json": {
+      "sha256": "23c9a48f7279dda7db478a412173e1a36e195ec251c7e71097a8779298c2b081",
+      "bytes": 147493
+    },
+    "ALIGNMENT-RECEIPT.md": {
+      "sha256": "b9aa7b7016c679c3efeeb1bddfea9740ff46caaccc9814eded2764969f36e965",
+      "bytes": 22385
+    }
+  },
+  "sourceHead": "d4a294f59aeef22bc2361cf104cd1b8e8c027196",
+  "releasedHead": "136f7617907dd9deebda53e71f2af2cc749430b4",
+  "branch": "codex/archive-legacy-env",
+  "sourceTree": "181c387ea05c8edebd4d96277d8fcddce8012154",
+  "sourceManifestPath": "/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/SOURCE-MANIFEST.json",
+  "coverage": {
+    "completeFiles": 54,
+    "completePhysicalLines": 30626,
+    "targetedFiles": 7,
+    "targetedCoveredPhysicalLines": 5941,
+    "selectedParsedConfigFiles": 2,
+    "structuralFiles": 218,
+    "structuralInterestHits": 315,
+    "structuralParseErrors": 0
+  },
+  "reportFindings": 23,
+  "reportReadBeforeFreeze": [
+    [
+      1,
+      215
+    ]
+  ],
+  "validation": {
+    "localReportLinksChecked": 236,
+    "sourceAndConfigFilesHashChecked": 63,
+    "structuralFilesHashChecked": 218,
+    "inheritedNonChangelogSourceHashesChecked": 19,
+    "originalRunReceiptsHashChecked": 8,
+    "fixtureFilesHashChecked": 5,
+    "alignmentReceiptHashChecked": true,
+    "sourceChangedDuringFinalization": false,
+    "originalRunReceiptsModified": false,
+    "additionalNativeDiagnosticDuringFinalization": false
+  },
+  "outsideComparisonReadBeforeFreeze": false,
+  "independenceLimitation": "Historical Codex MEMORY.md90\u2013104 exposure, including finding lines97\u201399, disclosed before release and retained in report/alignment. No exposed finding used as lead; no rollout or other-worker report read. Parent asked to qualify original pending-count wording; source-only check recorded in D22.",
+  "failedFixtureIdentityLimitation": "decision-boundaries runs1\u20133 exact prior fixture bytes unavailable; full commands/output/status preserved, not reconstructed. Corrected run4 and state/input/structural fixture identities recorded in manifest.",
+  "operationBoundary": "Research-only writes in assigned directory. No production/config edits, real state/journal/bank/credential reads, broker/provider inference, PM2, dependencies, staging/commits/pushes or child agents.",
+  "subsequentReconciliation": "Preserve this frozen report; any outside-comparison corrections belong in a separately labelled artifact."
+}

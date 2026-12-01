@@ -1,0 +1,3636 @@
+{
+  "schemaVersion": 1,
+  "topic": "Stop 3 decisions",
+  "author": "/root/walk_decisions_independent",
+  "createdAtUtc": "2026-12-01T02:26:45.612687+00:00",
+  "repo": "/opt/ogzprime/OGZPMLV2",
+  "coverageMethod": "Effective ranges are cumulative unions, not one-shot reads. Original chunk/recovery ranges included where retained. Hash/AST coverage does not establish manual reading.",
+  "sourceIdentity": {
+    "releasedHead": "136f7617907dd9deebda53e71f2af2cc749430b4",
+    "releasedTree": "ab247b268a23156e7c0f44f4c2482f3acc1249fd",
+    "finalHead": "d4a294f59aeef22bc2361cf104cd1b8e8c027196",
+    "finalTree": "181c387ea05c8edebd4d96277d8fcddce8012154",
+    "branch": "codex/archive-legacy-env",
+    "parentOnlyCommitsAfterRelease": [
+      "d4a294f59aeef22bc2361cf104cd1b8e8c027196 docs(walk): separate backtest and frontend research seats",
+      "27fdc9c0bf17cf41dcde289b767de8bacd90601c docs(walk): deliver independent sizing and entry audit",
+      "c12314cccf496bcca779df0bf7ed43fa92c6f392 docs(research): ground confidence validation questions",
+      "391042161e00c3bf981ba096b514ab32f5a7a41b docs(walk): reference broker execution contracts",
+      "2c9c258dfcda2c3a19bb789040c579ec82214f5c docs(walk): map research coverage to user requirements"
+    ],
+    "committedPathsAfterRelease": [
+      "CHANGELOG.md",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/README.md",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/REQUIREMENTS-COVERAGE.md",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/VALIDATION-RESEARCH.md",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/VENUE-CONTRACT-REFERENCES.md",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/ALIGNMENT-RECEIPT.md",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/AUTHORITY-CORRECTION.md",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/FREEZE-RECEIPT.json",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/PARENT-REVIEW.md",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/REPORT.md",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/SOURCE-MANIFEST.json",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/entry-contract-probe-01.log",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/entry-contract-probe-01.receipt.json",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/entry-contract-probe-02.log",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/entry-contract-probe-02.receipt.json",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/entry-contract-probe-03.log",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/entry-contract-probe-03.receipt.json",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/entry-contract-probe-v1.cjs",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/entry-contract-probe-v2.cjs",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/entry-contract-probe.cjs",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/signal-gate-probe-v1.cjs",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/signal-gate-probe-v2.cjs",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/signal-gate-probe.cjs",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/fixtures/venue-contract-probe.cjs",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/frozen-first-pass/ALIGNMENT-RECEIPT.md",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/frozen-first-pass/FREEZE-RECEIPT.json",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/frozen-first-pass/REPORT.md",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/frozen-first-pass/SOURCE-MANIFEST.json",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/signal-gate-probe-01.log",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/signal-gate-probe-01.receipt.json",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/signal-gate-probe-02.log",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/signal-gate-probe-02.receipt.json",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/signal-gate-probe-03.log",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/signal-gate-probe-03.receipt.json",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/source-comparison.receipt.json",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/venue-contract-probe-01.log",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/venue-contract-probe-01.receipt.json"
+    ],
+    "allCommittedPathsAfterReleaseAreNonProductionResearch": true,
+    "otherWorkerArtifactContentRead": false,
+    "runtimeLoadedSource": "not inspected; no PM2 claim",
+    "knownConfigSha256Checks": {
+      "config/settings.json": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+      "config/internals.json": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b"
+    },
+    "all218StructuralSourceHashesUnchanged": true,
+    "nineKnownPrimaryHashesVerifiedBeforeFirstManifestBuildError": true
+  },
+  "coverageSummary": {
+    "completeFiles": 54,
+    "completePhysicalLines": 30626,
+    "targetedFiles": 7,
+    "targetedCoveredPhysicalLines": 5941,
+    "selectedParsedConfigFiles": 2,
+    "structuralFiles": 218,
+    "structuralInterestHits": 315,
+    "structuralParseErrors": 0
+  },
+  "manualSourceCoverage": [
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+      "bytes": 136510,
+      "physicalLines": 3121,
+      "releasedHeadBlob": "196d163f2530b9c19262e4d9b62bf33d6f419833",
+      "finalHeadBlob": "196d163f2530b9c19262e4d9b62bf33d6f419833",
+      "worktreeGitBlob": "1bcc18c5ca8c809a042c58c0f62182acb0ac2154",
+      "worktreeDiffersFromReleasedHead": true,
+      "worktreeDiffersFromFinalHead": true,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          3121
+        ]
+      ],
+      "coveredPhysicalLines": 3121
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "sha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e",
+      "bytes": 101360,
+      "physicalLines": 2312,
+      "releasedHeadBlob": "4f6b346a680d6c1407ef825dd2148c0254f5733f",
+      "finalHeadBlob": "4f6b346a680d6c1407ef825dd2148c0254f5733f",
+      "worktreeGitBlob": "b88393bc19e37ffa67e6c28aa3e130ff2f8956ce",
+      "worktreeDiffersFromReleasedHead": true,
+      "worktreeDiffersFromFinalHead": true,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          2312
+        ]
+      ],
+      "coveredPhysicalLines": 2312,
+      "recoveredOrRecheckedRanges": [
+        [
+          1495,
+          1525
+        ]
+      ]
+    },
+    {
+      "path": "modules/EMASMACrossoverSignal.js",
+      "sha256": "1165fea5ed6b505b518c10be20752418d6bf4373eb1fdf39c73e1575ce7fddc0",
+      "bytes": 24349,
+      "physicalLines": 651,
+      "releasedHeadBlob": "d7ca12c3cffd93fe6182c7275224ca6f9dcead19",
+      "finalHeadBlob": "d7ca12c3cffd93fe6182c7275224ca6f9dcead19",
+      "worktreeGitBlob": "d7ca12c3cffd93fe6182c7275224ca6f9dcead19",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          651
+        ]
+      ],
+      "coveredPhysicalLines": 651
+    },
+    {
+      "path": "modules/MADynamicSR.js",
+      "sha256": "3ffcd8c3eb4b06520f2567848b42bdd9d50cc4d8852bcf0230e8519d354cee1a",
+      "bytes": 39770,
+      "physicalLines": 1171,
+      "releasedHeadBlob": "b618530d549709c86d84a5cca79ecab3d0d7595a",
+      "finalHeadBlob": "b618530d549709c86d84a5cca79ecab3d0d7595a",
+      "worktreeGitBlob": "b618530d549709c86d84a5cca79ecab3d0d7595a",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          1171
+        ]
+      ],
+      "coveredPhysicalLines": 1171
+    },
+    {
+      "path": "modules/LiquiditySweepDetector.js",
+      "sha256": "91f353ccd60991a2e943d434f9fdc7ef4cd2070d9f4bad7998b9b32474df5f40",
+      "bytes": 24300,
+      "physicalLines": 553,
+      "releasedHeadBlob": "3e7ec09d4c0229c2888ae9d85c6b44f61c1ec946",
+      "finalHeadBlob": "3e7ec09d4c0229c2888ae9d85c6b44f61c1ec946",
+      "worktreeGitBlob": "3e7ec09d4c0229c2888ae9d85c6b44f61c1ec946",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          553
+        ]
+      ],
+      "coveredPhysicalLines": 553
+    },
+    {
+      "path": "modules/BreakAndRetest.js",
+      "sha256": "7fdc3f2144be8ae34de5cad9e640a0222486f52118a613221912eca23fdf7fb0",
+      "bytes": 26967,
+      "physicalLines": 664,
+      "releasedHeadBlob": "eecf9046d03300fb9933c0718ca3b493e33c9684",
+      "finalHeadBlob": "eecf9046d03300fb9933c0718ca3b493e33c9684",
+      "worktreeGitBlob": "eecf9046d03300fb9933c0718ca3b493e33c9684",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          664
+        ]
+      ],
+      "coveredPhysicalLines": 664
+    },
+    {
+      "path": "modules/OpeningRangeBreakout.js",
+      "sha256": "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042",
+      "bytes": 20376,
+      "physicalLines": 581,
+      "releasedHeadBlob": "4c4bfb55d449ec5abf049d9c27784e10a5432a53",
+      "finalHeadBlob": "4c4bfb55d449ec5abf049d9c27784e10a5432a53",
+      "worktreeGitBlob": "4c4bfb55d449ec5abf049d9c27784e10a5432a53",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          581
+        ]
+      ],
+      "coveredPhysicalLines": 581
+    },
+    {
+      "path": "modules/NoWickImbalance.js",
+      "sha256": "d838e1f44cae20a3e98a175bc08c5e95f6b2fa1787e01baa5927c2471bcd341e",
+      "bytes": 24126,
+      "physicalLines": 632,
+      "releasedHeadBlob": "59012bc129d9b2f493015e90fea9a6c5396270a8",
+      "finalHeadBlob": "59012bc129d9b2f493015e90fea9a6c5396270a8",
+      "worktreeGitBlob": "59012bc129d9b2f493015e90fea9a6c5396270a8",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          632
+        ]
+      ],
+      "coveredPhysicalLines": 632
+    },
+    {
+      "path": "modules/SmartMoneySweep.js",
+      "sha256": "777dfbd28beaebd5a88286e0173f227804554bbf232f6d81d35084819f2bca7e",
+      "bytes": 45471,
+      "physicalLines": 1052,
+      "releasedHeadBlob": "52e36db304f3559a1582696d996b525cf642d43e",
+      "finalHeadBlob": "52e36db304f3559a1582696d996b525cf642d43e",
+      "worktreeGitBlob": "52e36db304f3559a1582696d996b525cf642d43e",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          1052
+        ]
+      ],
+      "coveredPhysicalLines": 1052
+    },
+    {
+      "path": "modules/DonchianBreakout.js",
+      "sha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+      "bytes": 6696,
+      "physicalLines": 190,
+      "releasedHeadBlob": "dc51a0b0e25d83bcf0d85ad2f807d525e9066c86",
+      "finalHeadBlob": "dc51a0b0e25d83bcf0d85ad2f807d525e9066c86",
+      "worktreeGitBlob": "a05c6f90af7a27cd5083e9a53743a7368f2d15a4",
+      "worktreeDiffersFromReleasedHead": true,
+      "worktreeDiffersFromFinalHead": true,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          190
+        ]
+      ],
+      "coveredPhysicalLines": 190
+    },
+    {
+      "path": "modules/PropSafeEMAPullback.js",
+      "sha256": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1",
+      "bytes": 14012,
+      "physicalLines": 365,
+      "releasedHeadBlob": "a488fa8777d348fa3cd42ce8a34f70a861db0586",
+      "finalHeadBlob": "a488fa8777d348fa3cd42ce8a34f70a861db0586",
+      "worktreeGitBlob": "8df72c45530b44031be99fdd56e646d3b60614a2",
+      "worktreeDiffersFromReleasedHead": true,
+      "worktreeDiffersFromFinalHead": true,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          365
+        ]
+      ],
+      "coveredPhysicalLines": 365
+    },
+    {
+      "path": "modules/EMATrendRetest.js",
+      "sha256": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3",
+      "bytes": 12638,
+      "physicalLines": 348,
+      "releasedHeadBlob": "6f04c4fadda99c2121708fb420f56ad9864c470c",
+      "finalHeadBlob": "6f04c4fadda99c2121708fb420f56ad9864c470c",
+      "worktreeGitBlob": "0073c452032ce25022a2b13c3173c920db64cab7",
+      "worktreeDiffersFromReleasedHead": true,
+      "worktreeDiffersFromFinalHead": true,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          348
+        ]
+      ],
+      "coveredPhysicalLines": 348
+    },
+    {
+      "path": "modules/RSI2MeanReversion.js",
+      "sha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+      "bytes": 6981,
+      "physicalLines": 191,
+      "releasedHeadBlob": "bb1b0fb377d473fe8a6eb103a2c76b0a26eef72c",
+      "finalHeadBlob": "bb1b0fb377d473fe8a6eb103a2c76b0a26eef72c",
+      "worktreeGitBlob": "f4d6e5d0d4a417dc298303e4fdbd1e4f97208ac6",
+      "worktreeDiffersFromReleasedHead": true,
+      "worktreeDiffersFromFinalHead": true,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          191
+        ]
+      ],
+      "coveredPhysicalLines": 191
+    },
+    {
+      "path": "modules/TimeSeriesMomentum.js",
+      "sha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+      "bytes": 7594,
+      "physicalLines": 178,
+      "releasedHeadBlob": "a251cf1bdd53c05b7c7be34af581ed7ba794cf24",
+      "finalHeadBlob": "a251cf1bdd53c05b7c7be34af581ed7ba794cf24",
+      "worktreeGitBlob": "3dd2b9cf686b559eb48476aecc2dba89c9ba0eec",
+      "worktreeDiffersFromReleasedHead": true,
+      "worktreeDiffersFromFinalHead": true,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          178
+        ]
+      ],
+      "coveredPhysicalLines": 178
+    },
+    {
+      "path": "modules/MultiTimeframeAdapter.js",
+      "sha256": "18fb966ad5e34782e24e7bc86e9b020f5a7cc647f2937ef57ec6c54a00f36e0a",
+      "bytes": 21525,
+      "physicalLines": 519,
+      "releasedHeadBlob": "a1e73f0633f5e8d649c31da9a93c286d04d69a58",
+      "finalHeadBlob": "a1e73f0633f5e8d649c31da9a93c286d04d69a58",
+      "worktreeGitBlob": "a1e73f0633f5e8d649c31da9a93c286d04d69a58",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          519
+        ]
+      ],
+      "coveredPhysicalLines": 519
+    },
+    {
+      "path": "modules/FairValueGapDetector.js",
+      "sha256": "c59c640bbedc6fa1d7ea1ac67c01dfa4e31f0edea957221cdca094a2fe8ee6bd",
+      "bytes": 6684,
+      "physicalLines": 233,
+      "releasedHeadBlob": "5213d03527c82c63f4c58040d9f36997de8b7ec3",
+      "finalHeadBlob": "5213d03527c82c63f4c58040d9f36997de8b7ec3",
+      "worktreeGitBlob": "5213d03527c82c63f4c58040d9f36997de8b7ec3",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          233
+        ]
+      ],
+      "coveredPhysicalLines": 233
+    },
+    {
+      "path": "core/OgzTpoIntegration.js",
+      "sha256": "3c25f1f3463d0ddac84fa934401bab2b95a69511c01aace2547a6f2160001f35",
+      "bytes": 22375,
+      "physicalLines": 583,
+      "releasedHeadBlob": "630e34a7bc3e50c9c52450a928effd420ccb8781",
+      "finalHeadBlob": "630e34a7bc3e50c9c52450a928effd420ccb8781",
+      "worktreeGitBlob": "630e34a7bc3e50c9c52450a928effd420ccb8781",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          583
+        ]
+      ],
+      "coveredPhysicalLines": 583
+    },
+    {
+      "path": "src/indicators/ogzTwoPoleOscillator.js",
+      "sha256": "a0e62233882e4a24c475e0ac6767871591fd1f18459edd8098b29da410734906",
+      "bytes": 12614,
+      "physicalLines": 354,
+      "releasedHeadBlob": "3c08687bbd819c19a01e4e170529fefb231dada1",
+      "finalHeadBlob": "3c08687bbd819c19a01e4e170529fefb231dada1",
+      "worktreeGitBlob": "3c08687bbd819c19a01e4e170529fefb231dada1",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          354
+        ]
+      ],
+      "coveredPhysicalLines": 354
+    },
+    {
+      "path": "core/indicators/TwoPoleOscillator.js",
+      "sha256": "495301abddc08bd79b4489fc0775c9862cae256f2656e3ec5c93e27dd3b56a5e",
+      "bytes": 12020,
+      "physicalLines": 361,
+      "releasedHeadBlob": "14bb9115dfb932ba8a55591179896ed34d2020c6",
+      "finalHeadBlob": "14bb9115dfb932ba8a55591179896ed34d2020c6",
+      "worktreeGitBlob": "14bb9115dfb932ba8a55591179896ed34d2020c6",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          361
+        ]
+      ],
+      "coveredPhysicalLines": 361
+    },
+    {
+      "path": "core/SymbolTradingContext.js",
+      "sha256": "b51a97564d335c1d1687f58de52abeadf80603ecc93def6f9d4792c7c73e117f",
+      "bytes": 7557,
+      "physicalLines": 135,
+      "releasedHeadBlob": "c04b73b4a4121dd51e449bc8622762d65b9ebee7",
+      "finalHeadBlob": "c04b73b4a4121dd51e449bc8622762d65b9ebee7",
+      "worktreeGitBlob": "c04b73b4a4121dd51e449bc8622762d65b9ebee7",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          135
+        ]
+      ],
+      "coveredPhysicalLines": 135
+    },
+    {
+      "path": "core/CandleProcessor.js",
+      "sha256": "ee750ecee3ea9bffea57687ba3470a9c9b336b4677c2fc7ffda0cab39f88ddd9",
+      "bytes": 56356,
+      "physicalLines": 1266,
+      "releasedHeadBlob": "59074f92ab3fcd96f213da8b4ac6f790a2f2b3a6",
+      "finalHeadBlob": "59074f92ab3fcd96f213da8b4ac6f790a2f2b3a6",
+      "worktreeGitBlob": "59074f92ab3fcd96f213da8b4ac6f790a2f2b3a6",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          1266
+        ]
+      ],
+      "coveredPhysicalLines": 1266
+    },
+    {
+      "path": "core/CandleStore.js",
+      "sha256": "4dfcd6b8af14c02f2f7c95e5967f5d6bd327f751b86a1b1c42923ec65e7cdfe0",
+      "bytes": 14621,
+      "physicalLines": 363,
+      "releasedHeadBlob": "a45f5734500c485b695207a2621f4821fb71782e",
+      "finalHeadBlob": "a45f5734500c485b695207a2621f4821fb71782e",
+      "worktreeGitBlob": "a45f5734500c485b695207a2621f4821fb71782e",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          363
+        ]
+      ],
+      "coveredPhysicalLines": 363,
+      "recoveredOrRecheckedRanges": [
+        [
+          253,
+          363
+        ]
+      ]
+    },
+    {
+      "path": "core/RegimeDetector.js",
+      "sha256": "f719e946821e818fbe40c2f20eaf7dda42e8bc15e6b68c664574d93f78835a48",
+      "bytes": 12458,
+      "physicalLines": 311,
+      "releasedHeadBlob": "cb5c5286545705c0654fe364d04a7677d0d885e9",
+      "finalHeadBlob": "cb5c5286545705c0654fe364d04a7677d0d885e9",
+      "worktreeGitBlob": "cb5c5286545705c0654fe364d04a7677d0d885e9",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          311
+        ]
+      ],
+      "coveredPhysicalLines": 311,
+      "recoveredOrRecheckedRanges": [
+        [
+          1,
+          98
+        ]
+      ]
+    },
+    {
+      "path": "core/IndicatorCalculator.js",
+      "sha256": "6f6f7c813740a5f02839584f87bf8dcf0b01fb57e9acee70377fe5a52e0ba155",
+      "bytes": 19723,
+      "physicalLines": 518,
+      "releasedHeadBlob": "2aab7d9a3017912c6dba8420866a060a9eaa27fb",
+      "finalHeadBlob": "2aab7d9a3017912c6dba8420866a060a9eaa27fb",
+      "worktreeGitBlob": "2aab7d9a3017912c6dba8420866a060a9eaa27fb",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          518
+        ]
+      ],
+      "coveredPhysicalLines": 518
+    },
+    {
+      "path": "core/CandlePatternDetector.js",
+      "sha256": "ccabedf2e3f2f744137a9bc0c2da14b2a3b6fedf10a92cff3a6151326f7914a8",
+      "bytes": 29749,
+      "physicalLines": 599,
+      "releasedHeadBlob": "3e23169c0792874a0e299f71ab87caaf3adbd153",
+      "finalHeadBlob": "3e23169c0792874a0e299f71ab87caaf3adbd153",
+      "worktreeGitBlob": "3e23169c0792874a0e299f71ab87caaf3adbd153",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          599
+        ]
+      ],
+      "coveredPhysicalLines": 599
+    },
+    {
+      "path": "core/EnhancedPatternRecognition.js",
+      "sha256": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+      "bytes": 28324,
+      "physicalLines": 785,
+      "releasedHeadBlob": "9ac1cf7f3237ce3325149896e00fbbf3e3af736f",
+      "finalHeadBlob": "9ac1cf7f3237ce3325149896e00fbbf3e3af736f",
+      "worktreeGitBlob": "9ac1cf7f3237ce3325149896e00fbbf3e3af736f",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          785
+        ]
+      ],
+      "coveredPhysicalLines": 785,
+      "recordedReadChunks": [
+        [
+          1,
+          430
+        ],
+        [
+          431,
+          785
+        ]
+      ]
+    },
+    {
+      "path": "core/FibonacciDetector.js",
+      "sha256": "c8973ba0b14ae27a1e7dca771b6189d72bf01cca5b28d5a1a4d42d98e4330330",
+      "bytes": 14002,
+      "physicalLines": 372,
+      "releasedHeadBlob": "a618b502104a0b1b7024ec7427f622b696831744",
+      "finalHeadBlob": "a618b502104a0b1b7024ec7427f622b696831744",
+      "worktreeGitBlob": "a618b502104a0b1b7024ec7427f622b696831744",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          372
+        ]
+      ],
+      "coveredPhysicalLines": 372
+    },
+    {
+      "path": "core/VolumeProfile.js",
+      "sha256": "6aa7a3068825e53644623e43606582069207771e2ffe23ffb3c4963f18966c51",
+      "bytes": 15127,
+      "physicalLines": 428,
+      "releasedHeadBlob": "f448ecea44b21914a5723ae057e9bdbcaa8d8080",
+      "finalHeadBlob": "f448ecea44b21914a5723ae057e9bdbcaa8d8080",
+      "worktreeGitBlob": "f448ecea44b21914a5723ae057e9bdbcaa8d8080",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          428
+        ]
+      ],
+      "coveredPhysicalLines": 428
+    },
+    {
+      "path": "scripts/test-isolated.py",
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "bytes": 6207,
+      "physicalLines": 114,
+      "releasedHeadBlob": "a8cecbf24b5ab53620ffca2c3d5cc67c2974b5f6",
+      "finalHeadBlob": "a8cecbf24b5ab53620ffca2c3d5cc67c2974b5f6",
+      "worktreeGitBlob": "a8cecbf24b5ab53620ffca2c3d5cc67c2974b5f6",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          114
+        ]
+      ],
+      "coveredPhysicalLines": 114
+    },
+    {
+      "path": "core/PolicyBuilder.js",
+      "sha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+      "bytes": 23884,
+      "physicalLines": 574,
+      "releasedHeadBlob": "2800ba69e3a7d8dd9dfde0f8741ca2af3c0e5777",
+      "finalHeadBlob": "2800ba69e3a7d8dd9dfde0f8741ca2af3c0e5777",
+      "worktreeGitBlob": "2800ba69e3a7d8dd9dfde0f8741ca2af3c0e5777",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          574
+        ]
+      ],
+      "coveredPhysicalLines": 574
+    },
+    {
+      "path": "core/DynamicPositionSizer.js",
+      "sha256": "14f5141e872b2ff74b7c2e0cd3a245a322f065fc99905c4c77ef80f5e6bc7f29",
+      "bytes": 16498,
+      "physicalLines": 387,
+      "releasedHeadBlob": "9b20e1c56a3b50b026cef384e3448b1203846601",
+      "finalHeadBlob": "9b20e1c56a3b50b026cef384e3448b1203846601",
+      "worktreeGitBlob": "9b20e1c56a3b50b026cef384e3448b1203846601",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          387
+        ]
+      ],
+      "coveredPhysicalLines": 387
+    },
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+      "bytes": 48335,
+      "physicalLines": 1210,
+      "releasedHeadBlob": "3dbe5608ec74bc1391f4fcd2d65349fccc2cfd62",
+      "finalHeadBlob": "3dbe5608ec74bc1391f4fcd2d65349fccc2cfd62",
+      "worktreeGitBlob": "3dbe5608ec74bc1391f4fcd2d65349fccc2cfd62",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          1210
+        ]
+      ],
+      "coveredPhysicalLines": 1210,
+      "recoveredOrRecheckedRanges": [
+        [
+          1033,
+          1107
+        ]
+      ],
+      "recordedReadChunks": [
+        [
+          1,
+          430
+        ],
+        [
+          431,
+          830
+        ],
+        [
+          831,
+          1210
+        ]
+      ]
+    },
+    {
+      "path": "core/PIDController.js",
+      "sha256": "0547d70f57b72b1a6f44ea5562a4d21036c4b31bdd4bb24711e7959ac93213d4",
+      "bytes": 12470,
+      "physicalLines": 378,
+      "releasedHeadBlob": "1fe992c93cf4ee5d70c182707dabce4c2a752c4f",
+      "finalHeadBlob": "1fe992c93cf4ee5d70c182707dabce4c2a752c4f",
+      "worktreeGitBlob": "1fe992c93cf4ee5d70c182707dabce4c2a752c4f",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          378
+        ]
+      ],
+      "coveredPhysicalLines": 378
+    },
+    {
+      "path": "core/PatternScope.js",
+      "sha256": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+      "bytes": 3091,
+      "physicalLines": 93,
+      "releasedHeadBlob": "54aa0ba33805dc2cdb2c182c51730e7ca366dbcd",
+      "finalHeadBlob": "54aa0ba33805dc2cdb2c182c51730e7ca366dbcd",
+      "worktreeGitBlob": "54aa0ba33805dc2cdb2c182c51730e7ca366dbcd",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          93
+        ]
+      ],
+      "coveredPhysicalLines": 93
+    },
+    {
+      "path": "core/PatternMaturity.js",
+      "sha256": "4900b8a6e23206d305a5a9767d8d05ed5c15e283236f7c59f527057bd72ab878",
+      "bytes": 2970,
+      "physicalLines": 95,
+      "releasedHeadBlob": "96551d9c50f4d989f30b6cdcf24306779821f0de",
+      "finalHeadBlob": "96551d9c50f4d989f30b6cdcf24306779821f0de",
+      "worktreeGitBlob": "96551d9c50f4d989f30b6cdcf24306779821f0de",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          95
+        ]
+      ],
+      "coveredPhysicalLines": 95
+    },
+    {
+      "path": "core/ExitContractManager.js",
+      "sha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+      "bytes": 47411,
+      "physicalLines": 1111,
+      "releasedHeadBlob": "20e302fc6349d6d8ae959c47ba527da0edd21bb9",
+      "finalHeadBlob": "20e302fc6349d6d8ae959c47ba527da0edd21bb9",
+      "worktreeGitBlob": "6da01b36dbe60e7587042aae0ae00dddf65e6c27",
+      "worktreeDiffersFromReleasedHead": true,
+      "worktreeDiffersFromFinalHead": true,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          1111
+        ]
+      ],
+      "coveredPhysicalLines": 1111,
+      "recordedReadChunks": [
+        [
+          1,
+          370
+        ],
+        [
+          371,
+          740
+        ],
+        [
+          741,
+          1111
+        ]
+      ]
+    },
+    {
+      "path": "core/indicators/IndicatorEngine.js",
+      "sha256": "1d144ca06465809b222295d2fa7239f85442fbbdced854f9b2e4c57106392bf9",
+      "bytes": 57706,
+      "physicalLines": 1680,
+      "releasedHeadBlob": "ac18e75e89f16dfa0e8f1192241f7eea43bb9c35",
+      "finalHeadBlob": "ac18e75e89f16dfa0e8f1192241f7eea43bb9c35",
+      "worktreeGitBlob": "ac18e75e89f16dfa0e8f1192241f7eea43bb9c35",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          1680
+        ]
+      ],
+      "coveredPhysicalLines": 1680,
+      "recordedReadChunks": [
+        [
+          1,
+          420
+        ],
+        [
+          421,
+          840
+        ],
+        [
+          841,
+          1260
+        ],
+        [
+          1261,
+          1680
+        ]
+      ]
+    },
+    {
+      "path": "core/FeatureExtractor.js",
+      "sha256": "b5be346ab3c8d62be1c42b2ca81b7161ff1c26f7b9bbd918e1cdab352ae7daf4",
+      "bytes": 11695,
+      "physicalLines": 319,
+      "releasedHeadBlob": "171582007f383da63389b773ad78bb6b8e9e534e",
+      "finalHeadBlob": "171582007f383da63389b773ad78bb6b8e9e534e",
+      "worktreeGitBlob": "171582007f383da63389b773ad78bb6b8e9e534e",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          319
+        ]
+      ],
+      "coveredPhysicalLines": 319
+    },
+    {
+      "path": "core/DecisionLedgerLogger.js",
+      "sha256": "367aa42bc0d6f2be49129b61190e446fe6b7ef806c8f6175227d36d6d0476fb1",
+      "bytes": 3932,
+      "physicalLines": 134,
+      "releasedHeadBlob": "62318054a639ce5f1e0a24da8ecd990141962ed1",
+      "finalHeadBlob": "62318054a639ce5f1e0a24da8ecd990141962ed1",
+      "worktreeGitBlob": "62318054a639ce5f1e0a24da8ecd990141962ed1",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          134
+        ]
+      ],
+      "coveredPhysicalLines": 134
+    },
+    {
+      "path": "core/dto/DecisionLedgerSchema.js",
+      "sha256": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+      "bytes": 8013,
+      "physicalLines": 254,
+      "releasedHeadBlob": "7196e9d38040b3b57d1e31539ec5efedfd861afc",
+      "finalHeadBlob": "7196e9d38040b3b57d1e31539ec5efedfd861afc",
+      "worktreeGitBlob": "a710e8666e8bbb7f58f4a96f22b50ffcf5b139c6",
+      "worktreeDiffersFromReleasedHead": true,
+      "worktreeDiffersFromFinalHead": true,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          254
+        ]
+      ],
+      "coveredPhysicalLines": 254
+    },
+    {
+      "path": "core/OptimizedIndicators.js",
+      "sha256": "4d267fd3fc955b05e42732e02f679bb34cbfe91627b0078dcf784c5058df7c76",
+      "bytes": 19053,
+      "physicalLines": 592,
+      "releasedHeadBlob": "933a3dbfefcd5e0e074675b8c78f459c3ac16a76",
+      "finalHeadBlob": "933a3dbfefcd5e0e074675b8c78f459c3ac16a76",
+      "worktreeGitBlob": "933a3dbfefcd5e0e074675b8c78f459c3ac16a76",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          592
+        ]
+      ],
+      "coveredPhysicalLines": 592,
+      "recordedReadChunks": [
+        [
+          1,
+          320
+        ],
+        [
+          321,
+          592
+        ]
+      ]
+    },
+    {
+      "path": "core/ModuleInitializer.js",
+      "sha256": "bda4267081c6b13cf64ce3d42be79bdb12e6f1161f98a47ac1f50e7b39d45beb",
+      "bytes": 1154,
+      "physicalLines": 39,
+      "releasedHeadBlob": "fe2c11d60360622fe0506d9ff89473e19c25178e",
+      "finalHeadBlob": "fe2c11d60360622fe0506d9ff89473e19c25178e",
+      "worktreeGitBlob": "fe2c11d60360622fe0506d9ff89473e19c25178e",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          39
+        ]
+      ],
+      "coveredPhysicalLines": 39
+    },
+    {
+      "path": "core/ModuleAutoLoader.js",
+      "sha256": "182e0df810fd622767b0aa0ddda326210865b0ea8cc06185b25e08c35c716b78",
+      "bytes": 14212,
+      "physicalLines": 452,
+      "releasedHeadBlob": "20658dfe281e297f11ca95b184cdaeb24e110620",
+      "finalHeadBlob": "20658dfe281e297f11ca95b184cdaeb24e110620",
+      "worktreeGitBlob": "20658dfe281e297f11ca95b184cdaeb24e110620",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          452
+        ]
+      ],
+      "coveredPhysicalLines": 452,
+      "recordedReadChunks": [
+        [
+          1,
+          260
+        ],
+        [
+          261,
+          452
+        ]
+      ]
+    },
+    {
+      "path": "public/js/panels/confidence-heatbar.js",
+      "sha256": "9cf6137f810bebab5413cfc61b11162ba1427ec6dcfa8d4e3333640c53fb9d4f",
+      "bytes": 15204,
+      "physicalLines": 383,
+      "releasedHeadBlob": "d0d32603355046af74c89690890c4449472e0b7d",
+      "finalHeadBlob": "d0d32603355046af74c89690890c4449472e0b7d",
+      "worktreeGitBlob": "d0d32603355046af74c89690890c4449472e0b7d",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          383
+        ]
+      ],
+      "coveredPhysicalLines": 383
+    },
+    {
+      "path": "public/js/panels/bot-intelligence.js",
+      "sha256": "3d44341559e046d4479f14831e122b7a8f896a38b435c063647a845459792010",
+      "bytes": 3487,
+      "physicalLines": 65,
+      "releasedHeadBlob": "c940e32ca78e9cdc6bded2eb3202978d310737c2",
+      "finalHeadBlob": "c940e32ca78e9cdc6bded2eb3202978d310737c2",
+      "worktreeGitBlob": "c940e32ca78e9cdc6bded2eb3202978d310737c2",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          65
+        ]
+      ],
+      "coveredPhysicalLines": 65
+    },
+    {
+      "path": "core/DecisionAutopsyLogger.js",
+      "sha256": "bfc8289809490d509e0ddf2ab651fdac40ac3f23b89810ad204ebceea807f9ca",
+      "bytes": 2678,
+      "physicalLines": 81,
+      "releasedHeadBlob": "321e00474e68dad85d5b02946f4df01db6c31d2f",
+      "finalHeadBlob": "321e00474e68dad85d5b02946f4df01db6c31d2f",
+      "worktreeGitBlob": "321e00474e68dad85d5b02946f4df01db6c31d2f",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          81
+        ]
+      ],
+      "coveredPhysicalLines": 81
+    },
+    {
+      "path": "core/dto/FrozenExitPolicy.js",
+      "sha256": "76300ec0b959d5964fa14a49cefbf9614718a35b723e22e7062bb8fe84f359f4",
+      "bytes": 1475,
+      "physicalLines": 70,
+      "releasedHeadBlob": "d9e46ad4525800c9b2df6df5210ec93783eb66e7",
+      "finalHeadBlob": "d9e46ad4525800c9b2df6df5210ec93783eb66e7",
+      "worktreeGitBlob": "d9e46ad4525800c9b2df6df5210ec93783eb66e7",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          70
+        ]
+      ],
+      "coveredPhysicalLines": 70
+    },
+    {
+      "path": "core/dto/ExitContractOwnership.js",
+      "sha256": "5574b18d725b7ce0c544ccc47e39d1bd33d84cd82b6e402808a137b55ba0e3aa",
+      "bytes": 661,
+      "physicalLines": 17,
+      "releasedHeadBlob": "f6954522a2b16d92edee3893e9c601ecefca2ad0",
+      "finalHeadBlob": "f6954522a2b16d92edee3893e9c601ecefca2ad0",
+      "worktreeGitBlob": "f6954522a2b16d92edee3893e9c601ecefca2ad0",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          17
+        ]
+      ],
+      "coveredPhysicalLines": 17
+    },
+    {
+      "path": "core/PatternQualityScoring.js",
+      "sha256": "7aef5d7033cc2f24dae3c31449764cb53ae8e9c9dc738f2455b761db6b0aff93",
+      "bytes": 6559,
+      "physicalLines": 209,
+      "releasedHeadBlob": "c932117e191235ffefd06b0d77d99b86c58c4c46",
+      "finalHeadBlob": "c932117e191235ffefd06b0d77d99b86c58c4c46",
+      "worktreeGitBlob": "c932117e191235ffefd06b0d77d99b86c58c4c46",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          209
+        ]
+      ],
+      "coveredPhysicalLines": 209
+    },
+    {
+      "path": "core/PositionSizer.js",
+      "sha256": "e98e07537ffcf3d857871f6aff518eddd0d06c071d979620afa8a609a5dffcba",
+      "bytes": 6304,
+      "physicalLines": 188,
+      "releasedHeadBlob": "0b6d216a801856665df76bb3d7aa126f07fb8025",
+      "finalHeadBlob": "0b6d216a801856665df76bb3d7aa126f07fb8025",
+      "worktreeGitBlob": "0b6d216a801856665df76bb3d7aa126f07fb8025",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          188
+        ]
+      ],
+      "coveredPhysicalLines": 188
+    },
+    {
+      "path": "core/TradeIntelligenceEngine.js",
+      "sha256": "29d9e341738cf900ebda0498a639881a865081aef31880181ff5ab87fe2c28d0",
+      "bytes": 56872,
+      "physicalLines": 1378,
+      "releasedHeadBlob": "700f51aab365d6a541000311e55394ca692a378a",
+      "finalHeadBlob": "700f51aab365d6a541000311e55394ca692a378a",
+      "worktreeGitBlob": "700f51aab365d6a541000311e55394ca692a378a",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          1378
+        ]
+      ],
+      "coveredPhysicalLines": 1378,
+      "recordedReadChunks": [
+        [
+          1,
+          400
+        ],
+        [
+          401,
+          800
+        ],
+        [
+          801,
+          1120
+        ],
+        [
+          1121,
+          1378
+        ]
+      ]
+    },
+    {
+      "path": "core/PatternBasedExitModel.js",
+      "sha256": "ab3976d2905f489c0d1d130fe310330cca78546c04906e8cd24998fe69dcba52",
+      "bytes": 18011,
+      "physicalLines": 529,
+      "releasedHeadBlob": "e23c00f16ed4057e7fe9010a3f3d261c1bf9b950",
+      "finalHeadBlob": "e23c00f16ed4057e7fe9010a3f3d261c1bf9b950",
+      "worktreeGitBlob": "e23c00f16ed4057e7fe9010a3f3d261c1bf9b950",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          529
+        ]
+      ],
+      "coveredPhysicalLines": 529,
+      "recordedReadChunks": [
+        [
+          1,
+          300
+        ],
+        [
+          301,
+          529
+        ]
+      ]
+    },
+    {
+      "path": "core/TRAIPatternIntegration.js",
+      "sha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+      "bytes": 7940,
+      "physicalLines": 243,
+      "releasedHeadBlob": "20043b992ffe0c258476c35e9c774df38253bc8b",
+      "finalHeadBlob": "20043b992ffe0c258476c35e9c774df38253bc8b",
+      "worktreeGitBlob": "20043b992ffe0c258476c35e9c774df38253bc8b",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          243
+        ]
+      ],
+      "coveredPhysicalLines": 243
+    },
+    {
+      "path": "core/TRAIDecisionModule.js",
+      "sha256": "b0f50bb1a43f353ce8608812815a24dc5a35f335bf69a08500b508b32209d701",
+      "bytes": 48851,
+      "physicalLines": 1195,
+      "releasedHeadBlob": "b35cac1dd6ab08c235ae0dfd0695b4e9d5ac72b7",
+      "finalHeadBlob": "b35cac1dd6ab08c235ae0dfd0695b4e9d5ac72b7",
+      "worktreeGitBlob": "b35cac1dd6ab08c235ae0dfd0695b4e9d5ac72b7",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "complete",
+      "effectiveReadRanges": [
+        [
+          1,
+          1195
+        ]
+      ],
+      "coveredPhysicalLines": 1195,
+      "recordedReadChunks": [
+        [
+          1,
+          330
+        ],
+        [
+          331,
+          760
+        ],
+        [
+          761,
+          1195
+        ]
+      ]
+    },
+    {
+      "path": "run-empire-v2.js",
+      "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+      "bytes": 190935,
+      "physicalLines": 4050,
+      "releasedHeadBlob": "eaf9e58a8ab87e247db9dbe33221df830a3d0ab2",
+      "finalHeadBlob": "eaf9e58a8ab87e247db9dbe33221df830a3d0ab2",
+      "worktreeGitBlob": "eaf9e58a8ab87e247db9dbe33221df830a3d0ab2",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "targeted",
+      "effectiveReadRanges": [
+        [
+          600,
+          1020
+        ],
+        [
+          1050,
+          1080
+        ],
+        [
+          2560,
+          2720
+        ],
+        [
+          3280,
+          3423
+        ]
+      ],
+      "coveredPhysicalLines": 757,
+      "recoveredOrRecheckedRanges": [
+        [
+          800,
+          827
+        ]
+      ]
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "bytes": 267123,
+      "physicalLines": 4658,
+      "releasedHeadBlob": "07be7cbb7247cecf92a0ee28e4aad15d8288930b",
+      "finalHeadBlob": "07be7cbb7247cecf92a0ee28e4aad15d8288930b",
+      "worktreeGitBlob": "fd2787963c8f0bc5f8ae44734c8fb9517216a67f",
+      "worktreeDiffersFromReleasedHead": true,
+      "worktreeDiffersFromFinalHead": true,
+      "readMode": "targeted",
+      "effectiveReadRanges": [
+        [
+          1,
+          190
+        ],
+        [
+          401,
+          575
+        ],
+        [
+          1045,
+          1295
+        ],
+        [
+          2190,
+          2590
+        ]
+      ],
+      "coveredPhysicalLines": 1017
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+      "bytes": 267123,
+      "physicalLines": 5835,
+      "releasedHeadBlob": "ef40d46d071a7f02154cf78614c971641859e564",
+      "finalHeadBlob": "ef40d46d071a7f02154cf78614c971641859e564",
+      "worktreeGitBlob": "b21324ca865b4b6efd836aa37d6912d290096028",
+      "worktreeDiffersFromReleasedHead": true,
+      "worktreeDiffersFromFinalHead": true,
+      "readMode": "targeted",
+      "effectiveReadRanges": [
+        [
+          48,
+          286
+        ],
+        [
+          486,
+          555
+        ],
+        [
+          880,
+          950
+        ],
+        [
+          1750,
+          1808
+        ],
+        [
+          2020,
+          2140
+        ],
+        [
+          2550,
+          2770
+        ],
+        [
+          3010,
+          5835
+        ]
+      ],
+      "coveredPhysicalLines": 3607,
+      "recoveredOrRecheckedRanges": [
+        [
+          1755,
+          1808
+        ],
+        [
+          3010,
+          3065
+        ],
+        [
+          3162,
+          3250
+        ]
+      ]
+    },
+    {
+      "path": "core/StateManager.js",
+      "sha256": "9eb964c9622d1b4ec899b70fb4c84202e165d2a228dc65e3d047bd2d84ecccaf",
+      "bytes": 208898,
+      "physicalLines": 5114,
+      "releasedHeadBlob": "f9d96239b847b87c3c9628772cf6374ab8c4ad0e",
+      "finalHeadBlob": "f9d96239b847b87c3c9628772cf6374ab8c4ad0e",
+      "worktreeGitBlob": "6ad430879b0b7e560c5e1021002b8412822bdc27",
+      "worktreeDiffersFromReleasedHead": true,
+      "worktreeDiffersFromFinalHead": true,
+      "readMode": "targeted",
+      "effectiveReadRanges": [
+        [
+          800,
+          834
+        ],
+        [
+          1173,
+          1204
+        ],
+        [
+          1260,
+          1395
+        ],
+        [
+          3670,
+          3725
+        ],
+        [
+          3864,
+          3900
+        ]
+      ],
+      "coveredPhysicalLines": 296
+    },
+    {
+      "path": "public/js/panels/live-readouts.js",
+      "sha256": "e88bdcf1ffbe6b056944b71c68ac44d91762e98ef146486487dca2b1f3aeddc9",
+      "bytes": 31056,
+      "physicalLines": 825,
+      "releasedHeadBlob": "906201b24147ccdc9ce417b4c296f038c5b79b0d",
+      "finalHeadBlob": "906201b24147ccdc9ce417b4c296f038c5b79b0d",
+      "worktreeGitBlob": "906201b24147ccdc9ce417b4c296f038c5b79b0d",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "targeted",
+      "effectiveReadRanges": [
+        [
+          610,
+          650
+        ]
+      ],
+      "coveredPhysicalLines": 41
+    },
+    {
+      "path": "public/js/panels/size-preview.js",
+      "sha256": "69c43583facebfe06862546efee72302f912de30f4aa67b14b785400406d2036",
+      "bytes": 12905,
+      "physicalLines": 311,
+      "releasedHeadBlob": "3ee82740b7731e5124e8f11d97cbebdb419bd435",
+      "finalHeadBlob": "3ee82740b7731e5124e8f11d97cbebdb419bd435",
+      "worktreeGitBlob": "3ee82740b7731e5124e8f11d97cbebdb419bd435",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "targeted",
+      "effectiveReadRanges": [
+        [
+          250,
+          291
+        ]
+      ],
+      "coveredPhysicalLines": 42
+    },
+    {
+      "path": "core/trai_core.js",
+      "sha256": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810",
+      "bytes": 46423,
+      "physicalLines": 1132,
+      "releasedHeadBlob": "5a0539cf895c2a16ee1630e1610b205916f9b2f4",
+      "finalHeadBlob": "5a0539cf895c2a16ee1630e1610b205916f9b2f4",
+      "worktreeGitBlob": "5a0539cf895c2a16ee1630e1610b205916f9b2f4",
+      "worktreeDiffersFromReleasedHead": false,
+      "worktreeDiffersFromFinalHead": false,
+      "readMode": "targeted",
+      "effectiveReadRanges": [
+        [
+          680,
+          860
+        ]
+      ],
+      "coveredPhysicalLines": 181
+    }
+  ],
+  "selectedConfigCoverage": [
+    {
+      "path": "config/settings.json",
+      "sha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+      "bytes": 136721,
+      "physicalLines": 3931,
+      "releasedHeadBlob": "937df125f754f8372d63ae77364f76cd36c5b3df",
+      "finalHeadBlob": "937df125f754f8372d63ae77364f76cd36c5b3df",
+      "worktreeGitBlob": "210b9c51cea813a2632339f8bf483697a33083f3",
+      "worktreeDiffersFromReleasedHead": true,
+      "worktreeDiffersFromFinalHead": true,
+      "readMode": "Parsed JSON; selected decision/strategy/exit/indicator/learning/sizing/timeframe sections and full inherited diff, not manual whole-file text coverage",
+      "effectiveTextReadRanges": [
+        [
+          3690,
+          3745
+        ]
+      ],
+      "semanticCanonicalSha256": "8734da58002082f3d13d00f32b46276b0b169f72760f3dd4b41dbe471a1274c4"
+    },
+    {
+      "path": "config/internals.json",
+      "sha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "bytes": 104035,
+      "physicalLines": 2939,
+      "releasedHeadBlob": "3b23b6faff2587f105ab7968475ab888b281e689",
+      "finalHeadBlob": "3b23b6faff2587f105ab7968475ab888b281e689",
+      "worktreeGitBlob": "3170279c1179b299f58648db9a67232c25ef2800",
+      "worktreeDiffersFromReleasedHead": true,
+      "worktreeDiffersFromFinalHead": true,
+      "readMode": "Parsed JSON; selected decision/strategy/exit/indicator/learning/sizing/timeframe sections and full inherited diff, not manual whole-file text coverage",
+      "effectiveTextReadRanges": [],
+      "semanticCanonicalSha256": "87d269ec9454ca2e8a5d75b64bf087d0c1d785f374be3012e6ad04e30ad6d2b5"
+    }
+  ],
+  "searchOnlyOrAdditionalCoverage": [
+    {
+      "path": "core/PatternMemoryBank.js",
+      "mode": "caller/export/autoload search only; not full audit"
+    },
+    {
+      "path": "core/FeatureFlagManager.js",
+      "mode": "feature activation references"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "mode": "extra caller hits, notably387,395,1440,3244,3648"
+    },
+    {
+      "path": "core/StateManager.js",
+      "mode": "extra frozen policy/broker-order references, notably2907"
+    },
+    {
+      "path": "core/trai_core.js",
+      "mode": "getter149 plus targeted ranges"
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "mode": "dashboard/script route search; not full dirty audit"
+    },
+    {
+      "path": "BacktestRunner/SessionRouter callers",
+      "mode": "AST/text shared TradingLoop/executeTrade or exit-only boundaries; not full runtime/session audit"
+    },
+    {
+      "path": "public HTML/public JS",
+      "mode": "consumer searches plus listed panels; no browser execution"
+    }
+  ],
+  "inheritedDirtyTrackedState": [
+    {
+      "status": " M",
+      "path": "CHANGELOG.md",
+      "ownership": "parent-owned prose, content not used for findings"
+    },
+    {
+      "status": " M",
+      "path": "config/internals.json",
+      "ownership": "inherited source/config/test",
+      "sha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "bytes": 104035,
+      "physicalLines": 2939,
+      "releasedHeadBlob": "3b23b6faff2587f105ab7968475ab888b281e689",
+      "finalHeadBlob": "3b23b6faff2587f105ab7968475ab888b281e689",
+      "worktreeGitBlob": "3170279c1179b299f58648db9a67232c25ef2800",
+      "worktreeDiffersFromReleasedHead": true,
+      "worktreeDiffersFromFinalHead": true
+    },
+    {
+      "status": " M",
+      "path": "config/settings.json",
+      "ownership": "inherited source/config/test",
+      "sha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+      "bytes": 136721,
+      "physicalLines": 3931,
+      "releasedHeadBlob": "937df125f754f8372d63ae77364f76cd36c5b3df",
+      "finalHeadBlob": "937df125f754f8372d63ae77364f76cd36c5b3df",
+      "worktreeGitBlob": "210b9c51cea813a2632339f8bf483697a33083f3",
+      "worktreeDiffersFromReleasedHead": true,
+      "worktreeDiffersFromFinalHead": true
+    },
+    {
+      "status": " M",
+      "path": "core/ExitContractManager.js",
+      "ownership": "inherited source/config/test",
+      "sha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+      "bytes": 47411,
+      "physicalLines": 1111,
+      "releasedHeadBlob": "20e302fc6349d6d8ae959c47ba527da0edd21bb9",
+      "finalHeadBlob": "20e302fc6349d6d8ae959c47ba527da0edd21bb9",
+      "worktreeGitBlob": "6da01b36dbe60e7587042aae0ae00dddf65e6c27",
+      "worktreeDiffersFromReleasedHead": true,
+      "worktreeDiffersFromFinalHead": true
+    },
+    {
+      "status": " M",
+      "path": "core/OrderExecutor.js",
+      "ownership": "inherited source/config/test",
+      "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+      "bytes": 267123,
+      "physicalLines": 5835,
+      "releasedHeadBlob": "ef40d46d071a7f02154cf78614c971641859e564",
+      "finalHeadBlob": "ef40d46d071a7f02154cf78614c971641859e564",
+      "worktreeGitBlob": "b21324ca865b4b6efd836aa37d6912d290096028",
+      "worktreeDiffersFromReleasedHead": true,
+      "worktreeDiffersFromFinalHead": true
+    },
+    {
+      "status": " M",
+      "path": "core/StateManager.js",
+      "ownership": "inherited source/config/test",
+      "sha256": "9eb964c9622d1b4ec899b70fb4c84202e165d2a228dc65e3d047bd2d84ecccaf",
+      "bytes": 208898,
+      "physicalLines": 5114,
+      "releasedHeadBlob": "f9d96239b847b87c3c9628772cf6374ab8c4ad0e",
+      "finalHeadBlob": "f9d96239b847b87c3c9628772cf6374ab8c4ad0e",
+      "worktreeGitBlob": "6ad430879b0b7e560c5e1021002b8412822bdc27",
+      "worktreeDiffersFromReleasedHead": true,
+      "worktreeDiffersFromFinalHead": true
+    },
+    {
+      "status": " M",
+      "path": "core/StrategyOrchestrator.js",
+      "ownership": "inherited source/config/test",
+      "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+      "bytes": 136510,
+      "physicalLines": 3121,
+      "releasedHeadBlob": "196d163f2530b9c19262e4d9b62bf33d6f419833",
+      "finalHeadBlob": "196d163f2530b9c19262e4d9b62bf33d6f419833",
+      "worktreeGitBlob": "1bcc18c5ca8c809a042c58c0f62182acb0ac2154",
+      "worktreeDiffersFromReleasedHead": true,
+      "worktreeDiffersFromFinalHead": true
+    },
+    {
+      "status": " M",
+      "path": "core/TradingLoop.js",
+      "ownership": "inherited source/config/test",
+      "sha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e",
+      "bytes": 101360,
+      "physicalLines": 2312,
+      "releasedHeadBlob": "4f6b346a680d6c1407ef825dd2148c0254f5733f",
+      "finalHeadBlob": "4f6b346a680d6c1407ef825dd2148c0254f5733f",
+      "worktreeGitBlob": "b88393bc19e37ffa67e6c28aa3e130ff2f8956ce",
+      "worktreeDiffersFromReleasedHead": true,
+      "worktreeDiffersFromFinalHead": true
+    },
+    {
+      "status": " M",
+      "path": "core/dto/DecisionLedgerSchema.js",
+      "ownership": "inherited source/config/test",
+      "sha256": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+      "bytes": 8013,
+      "physicalLines": 254,
+      "releasedHeadBlob": "7196e9d38040b3b57d1e31539ec5efedfd861afc",
+      "finalHeadBlob": "7196e9d38040b3b57d1e31539ec5efedfd861afc",
+      "worktreeGitBlob": "a710e8666e8bbb7f58f4a96f22b50ffcf5b139c6",
+      "worktreeDiffersFromReleasedHead": true,
+      "worktreeDiffersFromFinalHead": true
+    },
+    {
+      "status": " M",
+      "path": "foundation/ConfigLoader.js",
+      "ownership": "inherited source/config/test",
+      "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+      "bytes": 267123,
+      "physicalLines": 4658,
+      "releasedHeadBlob": "07be7cbb7247cecf92a0ee28e4aad15d8288930b",
+      "finalHeadBlob": "07be7cbb7247cecf92a0ee28e4aad15d8288930b",
+      "worktreeGitBlob": "fd2787963c8f0bc5f8ae44734c8fb9517216a67f",
+      "worktreeDiffersFromReleasedHead": true,
+      "worktreeDiffersFromFinalHead": true
+    },
+    {
+      "status": " M",
+      "path": "modules/DonchianBreakout.js",
+      "ownership": "inherited source/config/test",
+      "sha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+      "bytes": 6696,
+      "physicalLines": 190,
+      "releasedHeadBlob": "dc51a0b0e25d83bcf0d85ad2f807d525e9066c86",
+      "finalHeadBlob": "dc51a0b0e25d83bcf0d85ad2f807d525e9066c86",
+      "worktreeGitBlob": "a05c6f90af7a27cd5083e9a53743a7368f2d15a4",
+      "worktreeDiffersFromReleasedHead": true,
+      "worktreeDiffersFromFinalHead": true
+    },
+    {
+      "status": " M",
+      "path": "modules/EMATrendRetest.js",
+      "ownership": "inherited source/config/test",
+      "sha256": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3",
+      "bytes": 12638,
+      "physicalLines": 348,
+      "releasedHeadBlob": "6f04c4fadda99c2121708fb420f56ad9864c470c",
+      "finalHeadBlob": "6f04c4fadda99c2121708fb420f56ad9864c470c",
+      "worktreeGitBlob": "0073c452032ce25022a2b13c3173c920db64cab7",
+      "worktreeDiffersFromReleasedHead": true,
+      "worktreeDiffersFromFinalHead": true
+    },
+    {
+      "status": " M",
+      "path": "modules/PropSafeEMAPullback.js",
+      "ownership": "inherited source/config/test",
+      "sha256": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1",
+      "bytes": 14012,
+      "physicalLines": 365,
+      "releasedHeadBlob": "a488fa8777d348fa3cd42ce8a34f70a861db0586",
+      "finalHeadBlob": "a488fa8777d348fa3cd42ce8a34f70a861db0586",
+      "worktreeGitBlob": "8df72c45530b44031be99fdd56e646d3b60614a2",
+      "worktreeDiffersFromReleasedHead": true,
+      "worktreeDiffersFromFinalHead": true
+    },
+    {
+      "status": " M",
+      "path": "modules/RSI2MeanReversion.js",
+      "ownership": "inherited source/config/test",
+      "sha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+      "bytes": 6981,
+      "physicalLines": 191,
+      "releasedHeadBlob": "bb1b0fb377d473fe8a6eb103a2c76b0a26eef72c",
+      "finalHeadBlob": "bb1b0fb377d473fe8a6eb103a2c76b0a26eef72c",
+      "worktreeGitBlob": "f4d6e5d0d4a417dc298303e4fdbd1e4f97208ac6",
+      "worktreeDiffersFromReleasedHead": true,
+      "worktreeDiffersFromFinalHead": true
+    },
+    {
+      "status": " M",
+      "path": "modules/TimeSeriesMomentum.js",
+      "ownership": "inherited source/config/test",
+      "sha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+      "bytes": 7594,
+      "physicalLines": 178,
+      "releasedHeadBlob": "a251cf1bdd53c05b7c7be34af581ed7ba794cf24",
+      "finalHeadBlob": "a251cf1bdd53c05b7c7be34af581ed7ba794cf24",
+      "worktreeGitBlob": "3dd2b9cf686b559eb48476aecc2dba89c9ba0eec",
+      "worktreeDiffersFromReleasedHead": true,
+      "worktreeDiffersFromFinalHead": true
+    },
+    {
+      "status": " M",
+      "path": "ogzprime-ssl-server.js",
+      "ownership": "inherited source/config/test",
+      "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "bytes": 97289,
+      "physicalLines": 2393,
+      "releasedHeadBlob": "8d144d831f86fe5a8f6063f15f2e909ef2213b85",
+      "finalHeadBlob": "8d144d831f86fe5a8f6063f15f2e909ef2213b85",
+      "worktreeGitBlob": "38f7f23aa1383cf7a462f29501db0ccbb1bb4149",
+      "worktreeDiffersFromReleasedHead": true,
+      "worktreeDiffersFromFinalHead": true
+    },
+    {
+      "status": " M",
+      "path": "test/mercury-astra-challenger.test.js",
+      "ownership": "inherited source/config/test",
+      "sha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "bytes": 23185,
+      "physicalLines": 323,
+      "releasedHeadBlob": "ca2f46fd3e740f9ef87bf31816e296fe793042b2",
+      "finalHeadBlob": "ca2f46fd3e740f9ef87bf31816e296fe793042b2",
+      "worktreeGitBlob": "e5ce8fb89536d6929a15a9db22f0edafbd693cec",
+      "worktreeDiffersFromReleasedHead": true,
+      "worktreeDiffersFromFinalHead": true
+    },
+    {
+      "status": " M",
+      "path": "test/session-router-fail-safe.test.js",
+      "ownership": "inherited source/config/test",
+      "sha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "bytes": 31470,
+      "physicalLines": 759,
+      "releasedHeadBlob": "9632b584c50e486bb245066265dd7ae0de0e9fed",
+      "finalHeadBlob": "9632b584c50e486bb245066265dd7ae0de0e9fed",
+      "worktreeGitBlob": "97c94f0f8f1ba3f194f0ba90ffbd47aa8a510dec",
+      "worktreeDiffersFromReleasedHead": true,
+      "worktreeDiffersFromFinalHead": true
+    },
+    {
+      "status": " M",
+      "path": "test/trade-replay-capture-contract.test.js",
+      "ownership": "inherited source/config/test",
+      "sha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "bytes": 9715,
+      "physicalLines": 232,
+      "releasedHeadBlob": "8c816e954440697b45b5574d03530fc1467475f8",
+      "finalHeadBlob": "8c816e954440697b45b5574d03530fc1467475f8",
+      "worktreeGitBlob": "782a46317abeb6ce0d2d4dd87f1b15553b72498f",
+      "worktreeDiffersFromReleasedHead": true,
+      "worktreeDiffersFromFinalHead": true
+    },
+    {
+      "status": " M",
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "ownership": "inherited source/config/test",
+      "sha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+      "bytes": 55088,
+      "physicalLines": 1256,
+      "releasedHeadBlob": "4dd99a31ebdbbb1b9e735f69bf23bb4770eeb540",
+      "finalHeadBlob": "4dd99a31ebdbbb1b9e735f69bf23bb4770eeb540",
+      "worktreeGitBlob": "d453dd4661421015e1e99e1c701f7e6121cedc28",
+      "worktreeDiffersFromReleasedHead": true,
+      "worktreeDiffersFromFinalHead": true
+    }
+  ],
+  "inheritedNonChangelogSourcePathCount": 19,
+  "dirtyDifferenceQualification": {
+    "core/StrategyOrchestrator.js": "two blank lines",
+    "core/ExitContractManager.js": "comment only",
+    "core/dto/DecisionLedgerSchema.js": "comments only",
+    "fiveNewerStrategyModules": "configuration validators; scoring unchanged",
+    "core/TradingLoop.js": "same-symbol/global-position entry guards differ",
+    "core/OrderExecutor.js": "same-symbol/in-flight reservations, budgets and equity-based sizing differ",
+    "config/settings.json": "cap .15 to .075, total .25; unsupported invalidations removed; zero configured paper fee model; slippage unchanged",
+    "config/internals.json": "format-only semantic diff",
+    "foundation/ConfigLoader.js": "live launch acceptance removed; validation added",
+    "otherDirtyPaths": "inherited; recorded ranges/hashes only, no blanket verification"
+  },
+  "structuralInventory": {
+    "receipt": "source-structure-run-1.json",
+    "scope": {
+      "roots": [
+        "core",
+        "modules",
+        "foundation",
+        "src",
+        "utils",
+        "public/js",
+        "brokers",
+        "adapters"
+      ],
+      "rootJsFiles": true,
+      "excluded": "tests, scripts, archives, inbox, generated public bundle; not a dynamic call graph"
+    },
+    "files": [
+      {
+        "file": "TierFeatureFlags.js",
+        "sha256": "273c3be752a94d47244596c8b0cc0961d291c53a3390d305813abb81d01f3d55",
+        "lines": 258,
+        "finalSha256": "273c3be752a94d47244596c8b0cc0961d291c53a3390d305813abb81d01f3d55",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "TradingProfileManager.js",
+        "sha256": "5a1299332b02700d9d42f377886acfcbe432d23ff2c83de96e62020e0a20e350",
+        "lines": 23,
+        "finalSha256": "5a1299332b02700d9d42f377886acfcbe432d23ff2c83de96e62020e0a20e350",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "brokers/AlpacaAdapter.js",
+        "sha256": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+        "lines": 1364,
+        "finalSha256": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "brokers/BinanceAdapter.js",
+        "sha256": "17e49eb1b427a9e01e4218d7d2fee497ddf98199fa8b13964a37160da1c23ec5",
+        "lines": 607,
+        "finalSha256": "17e49eb1b427a9e01e4218d7d2fee497ddf98199fa8b13964a37160da1c23ec5",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "brokers/BrokerFactory.js",
+        "sha256": "3a5172db5d0b5b6deab3aedc494d6d289038a39b1ef5c6dc44015e582f988e6c",
+        "lines": 65,
+        "finalSha256": "3a5172db5d0b5b6deab3aedc494d6d289038a39b1ef5c6dc44015e582f988e6c",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "brokers/BrokerRegistry.js",
+        "sha256": "2533590a406e3cc1572e4dc7734e9d1502a5c23bdaa658ad326e1e74ff5d5da2",
+        "lines": 275,
+        "finalSha256": "2533590a406e3cc1572e4dc7734e9d1502a5c23bdaa658ad326e1e74ff5d5da2",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "brokers/CMEAdapter.js",
+        "sha256": "7ecdaa48c48771b98ccd06fd6b4b013e13af9764a38bb7a24b6a1f42c6b641c4",
+        "lines": 443,
+        "finalSha256": "7ecdaa48c48771b98ccd06fd6b4b013e13af9764a38bb7a24b6a1f42c6b641c4",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "brokers/CoinbaseAdapter.js",
+        "sha256": "215001f1479be30eeec43cc7507812ece939d77a91f6914ba1a29dd367ba7f79",
+        "lines": 528,
+        "finalSha256": "215001f1479be30eeec43cc7507812ece939d77a91f6914ba1a29dd367ba7f79",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "brokers/GeminiAdapter.js",
+        "sha256": "311c25bb5733ab2fd9a0a7523b0b1eb69232c912b37a2ce4bd169f539bb5e72f",
+        "lines": 568,
+        "finalSha256": "311c25bb5733ab2fd9a0a7523b0b1eb69232c912b37a2ce4bd169f539bb5e72f",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "brokers/IBrokerAdapter.js",
+        "sha256": "ee21c31e3f6a11915ad9a5430fe0b906f4f09bff4dad6f4a46a07783e2cae0cb",
+        "lines": 307,
+        "finalSha256": "ee21c31e3f6a11915ad9a5430fe0b906f4f09bff4dad6f4a46a07783e2cae0cb",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "brokers/InteractiveBrokersAdapter.js",
+        "sha256": "1f52939cac50fd97bb3b552b14b8cdae86bd198aa5e749113799f4c41f9c9f60",
+        "lines": 463,
+        "finalSha256": "1f52939cac50fd97bb3b552b14b8cdae86bd198aa5e749113799f4c41f9c9f60",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "brokers/KrakenIBrokerAdapter.js",
+        "sha256": "8f7f045d5d7e6ec24088dc696601c8ee41522839878c3d3e7f6d9166262e6a52",
+        "lines": 586,
+        "finalSha256": "8f7f045d5d7e6ec24088dc696601c8ee41522839878c3d3e7f6d9166262e6a52",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "brokers/OandaAdapter.js",
+        "sha256": "40a7f2aeb10136df153878c362750e0be14c3878eca50491cfdffa7c6ff6cdef",
+        "lines": 499,
+        "finalSha256": "40a7f2aeb10136df153878c362750e0be14c3878eca50491cfdffa7c6ff6cdef",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "brokers/SchwabAdapter.js",
+        "sha256": "14e79b0cad51bf7d8bfcc0afa70973cfb207f9fa350c383c990de52f9a890675",
+        "lines": 584,
+        "finalSha256": "14e79b0cad51bf7d8bfcc0afa70973cfb207f9fa350c383c990de52f9a890675",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "brokers/TastyworksAdapter.js",
+        "sha256": "ac3dc2a9e570c1d2caa4d979dc1eae701213a44bd8f635e35d7d32d4454c929c",
+        "lines": 477,
+        "finalSha256": "ac3dc2a9e570c1d2caa4d979dc1eae701213a44bd8f635e35d7d32d4454c929c",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "brokers/UpholdAdapter.js",
+        "sha256": "2aa1dd1a15ad1b7caad99e50c31820e2163614c1fadccd1de9db02cb6d47bf87",
+        "lines": 440,
+        "finalSha256": "2aa1dd1a15ad1b7caad99e50c31820e2163614c1fadccd1de9db02cb6d47bf87",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/AdaptiveTimeframeSelector.js",
+        "sha256": "bf899c9e1ab9a29cbabc54f464589066bf2cb6db71cfdd2c4cbdbf51217dc2ef",
+        "lines": 256,
+        "finalSha256": "bf899c9e1ab9a29cbabc54f464589066bf2cb6db71cfdd2c4cbdbf51217dc2ef",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/AssetConfigManager.js",
+        "sha256": "801919412b92a17f6a95098e4fabd4ee70be0f001241b7cf50e02ba4f19b37c1",
+        "lines": 575,
+        "finalSha256": "801919412b92a17f6a95098e4fabd4ee70be0f001241b7cf50e02ba4f19b37c1",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/AssetRegistry.js",
+        "sha256": "cd3041e6ed5c8e23d9fae27fafc15cc33ee001c6972426a8bad862b13e92a0d7",
+        "lines": 74,
+        "finalSha256": "cd3041e6ed5c8e23d9fae27fafc15cc33ee001c6972426a8bad862b13e92a0d7",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/AtomicWrite.js",
+        "sha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+        "lines": 57,
+        "finalSha256": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/AuthFailureGuard.js",
+        "sha256": "279a0c9a2a90512c0f241388c683c696e1da9e092de643e9f88a78aa131fcc3a",
+        "lines": 133,
+        "finalSha256": "279a0c9a2a90512c0f241388c683c696e1da9e092de643e9f88a78aa131fcc3a",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/BacktestRecorder.js",
+        "sha256": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6",
+        "lines": 807,
+        "finalSha256": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/BacktestRunner.js",
+        "sha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e",
+        "lines": 580,
+        "finalSha256": "251a095951d2b2fe686df147461d2dcc14d52b1b0b11178e5c71f2b8d2fc9d0e",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/BotStateFrame.js",
+        "sha256": "873a02e9ee1ed1d0e484b05db41190dfabdaaaa35d614bc940770fd019aefb4e",
+        "lines": 181,
+        "finalSha256": "873a02e9ee1ed1d0e484b05db41190dfabdaaaa35d614bc940770fd019aefb4e",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/CandleAggregator.js",
+        "sha256": "905ebcd54e300cf3679d250e2e4c3ba93114f62ccf0325a47bc2177807f91a8a",
+        "lines": 230,
+        "finalSha256": "905ebcd54e300cf3679d250e2e4c3ba93114f62ccf0325a47bc2177807f91a8a",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/CandleHelper.js",
+        "sha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+        "lines": 104,
+        "finalSha256": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/CandlePatternDetector.js",
+        "sha256": "ccabedf2e3f2f744137a9bc0c2da14b2a3b6fedf10a92cff3a6151326f7914a8",
+        "lines": 599,
+        "finalSha256": "ccabedf2e3f2f744137a9bc0c2da14b2a3b6fedf10a92cff3a6151326f7914a8",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/CandleProcessor.js",
+        "sha256": "ee750ecee3ea9bffea57687ba3470a9c9b336b4677c2fc7ffda0cab39f88ddd9",
+        "lines": 1266,
+        "finalSha256": "ee750ecee3ea9bffea57687ba3470a9c9b336b4677c2fc7ffda0cab39f88ddd9",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/CandleStore.js",
+        "sha256": "4dfcd6b8af14c02f2f7c95e5967f5d6bd327f751b86a1b1c42923ec65e7cdfe0",
+        "lines": 363,
+        "finalSha256": "4dfcd6b8af14c02f2f7c95e5967f5d6bd327f751b86a1b1c42923ec65e7cdfe0",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/ContractValidator.js",
+        "sha256": "d18f2e5f7cfae85fbaef6e943263f3408b09cd7c408a36bbc77f05fae6462b09",
+        "lines": 374,
+        "finalSha256": "d18f2e5f7cfae85fbaef6e943263f3408b09cd7c408a36bbc77f05fae6462b09",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/CryptoMarketFeed.js",
+        "sha256": "62cf9a4840c9ea8519c752ac09bd6854aba0b4887c5bb336cec50194dd74b489",
+        "lines": 322,
+        "finalSha256": "62cf9a4840c9ea8519c752ac09bd6854aba0b4887c5bb336cec50194dd74b489",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/DashboardBroadcaster.js",
+        "sha256": "bb3c6543e1de4a156617e65bf86b6dcce8d23b1f3fefe5f2d642592076542b0b",
+        "lines": 197,
+        "finalSha256": "bb3c6543e1de4a156617e65bf86b6dcce8d23b1f3fefe5f2d642592076542b0b",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/DashboardDepthCoalescer.js",
+        "sha256": "594026ccdfd6ce2697da4a979dfda99e6c6ba94cfa2e2a3a14b47663d519c925",
+        "lines": 118,
+        "finalSha256": "594026ccdfd6ce2697da4a979dfda99e6c6ba94cfa2e2a3a14b47663d519c925",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/DataFileInstrument.js",
+        "sha256": "f0695f028b6a16ede82c2f91781da668141900a62688c35f7e00c7a49defe4b9",
+        "lines": 129,
+        "finalSha256": "f0695f028b6a16ede82c2f91781da668141900a62688c35f7e00c7a49defe4b9",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/DecisionAutopsyLogger.js",
+        "sha256": "bfc8289809490d509e0ddf2ab651fdac40ac3f23b89810ad204ebceea807f9ca",
+        "lines": 81,
+        "finalSha256": "bfc8289809490d509e0ddf2ab651fdac40ac3f23b89810ad204ebceea807f9ca",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/DecisionLedgerLogger.js",
+        "sha256": "367aa42bc0d6f2be49129b61190e446fe6b7ef806c8f6175227d36d6d0476fb1",
+        "lines": 134,
+        "finalSha256": "367aa42bc0d6f2be49129b61190e446fe6b7ef806c8f6175227d36d6d0476fb1",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/DrawdownTracker.js",
+        "sha256": "3417b5fd6260338bae821bffd4b6728fb67f6815b5cae283289d3e8783ae5f9a",
+        "lines": 63,
+        "finalSha256": "3417b5fd6260338bae821bffd4b6728fb67f6815b5cae283289d3e8783ae5f9a",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/DynamicPositionSizer.js",
+        "sha256": "14f5141e872b2ff74b7c2e0cd3a245a322f065fc99905c4c77ef80f5e6bc7f29",
+        "lines": 387,
+        "finalSha256": "14f5141e872b2ff74b7c2e0cd3a245a322f065fc99905c4c77ef80f5e6bc7f29",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/EMACalibrator.js",
+        "sha256": "d78e50e80a3760534c45ddb4bb003405351a6e844736ca7e85c1d39aacde28c5",
+        "lines": 211,
+        "finalSha256": "d78e50e80a3760534c45ddb4bb003405351a6e844736ca7e85c1d39aacde28c5",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/EnhancedPatternRecognition.js",
+        "sha256": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+        "lines": 785,
+        "finalSha256": "750cbb3a7b40056a949d70ead9249af65d5566c1b0751179eeccbd940e2c862e",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/ErrorHandler.js",
+        "sha256": "7ab8076eff5cb3264d4982f1418f0a633ff3525d212a0b61f27694c473f8e547",
+        "lines": 159,
+        "finalSha256": "7ab8076eff5cb3264d4982f1418f0a633ff3525d212a0b61f27694c473f8e547",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/EvalRuleEngine.js",
+        "sha256": "4d6c6418914f9da34212333750e2a3955ccbd836d1c9dadf27b61f7a5b7a0413",
+        "lines": 752,
+        "finalSha256": "4d6c6418914f9da34212333750e2a3955ccbd836d1c9dadf27b61f7a5b7a0413",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/EventLoopMonitor.js",
+        "sha256": "39675e75a298272cfd65ac78b6e446fed6f75acff5fb8f7cbcb093bac0580072",
+        "lines": 306,
+        "finalSha256": "39675e75a298272cfd65ac78b6e446fed6f75acff5fb8f7cbcb093bac0580072",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/ExitContractManager.js",
+        "sha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+        "lines": 1111,
+        "finalSha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/FeatureExtractor.js",
+        "sha256": "b5be346ab3c8d62be1c42b2ca81b7161ff1c26f7b9bbd918e1cdab352ae7daf4",
+        "lines": 319,
+        "finalSha256": "b5be346ab3c8d62be1c42b2ca81b7161ff1c26f7b9bbd918e1cdab352ae7daf4",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/FeatureFlagManager.js",
+        "sha256": "38d64b660fe2a4e93efa6cd2c402c07d3596d641cd08ccf0fb01ed7806569efd",
+        "lines": 323,
+        "finalSha256": "38d64b660fe2a4e93efa6cd2c402c07d3596d641cd08ccf0fb01ed7806569efd",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/FeeModel.js",
+        "sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+        "lines": 174,
+        "finalSha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/FibonacciDetector.js",
+        "sha256": "c8973ba0b14ae27a1e7dca771b6189d72bf01cca5b28d5a1a4d42d98e4330330",
+        "lines": 372,
+        "finalSha256": "c8973ba0b14ae27a1e7dca771b6189d72bf01cca5b28d5a1a4d42d98e4330330",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/IndicatorCalculator.js",
+        "sha256": "6f6f7c813740a5f02839584f87bf8dcf0b01fb57e9acee70377fe5a52e0ba155",
+        "lines": 518,
+        "finalSha256": "6f6f7c813740a5f02839584f87bf8dcf0b01fb57e9acee70377fe5a52e0ba155",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/KillSwitch.js",
+        "sha256": "92eff1dc3f5b3ddf1441b2f75c965143215be9fefee3d8043920e18e1fa81bd6",
+        "lines": 184,
+        "finalSha256": "92eff1dc3f5b3ddf1441b2f75c965143215be9fefee3d8043920e18e1fa81bd6",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/KrakenAdapterV2.js",
+        "sha256": "86d98ed9583d7e7feb3f696225142e68aeed327f8fc70e44b9a663333f6d396c",
+        "lines": 357,
+        "finalSha256": "86d98ed9583d7e7feb3f696225142e68aeed327f8fc70e44b9a663333f6d396c",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/MAExtensionFilter.js",
+        "sha256": "a4244d38b06c494d0a9d2a5a628991f76514469b934ef6dd1ba4e84452c7654a",
+        "lines": 421,
+        "finalSha256": "a4244d38b06c494d0a9d2a5a628991f76514469b934ef6dd1ba4e84452c7654a",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/MarketRegimeDetector.js",
+        "sha256": "7e6bb22acd5f9afd75a11d72561d108a04eadfe0865aeca0adc197aafa9bc7ab",
+        "lines": 797,
+        "finalSha256": "7e6bb22acd5f9afd75a11d72561d108a04eadfe0865aeca0adc197aafa9bc7ab",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/MemoryManager.js",
+        "sha256": "8a0e4790b85c378e0fc54524e8c5bebb19c28d7534eaf03996b86116ab8d082d",
+        "lines": 254,
+        "finalSha256": "8a0e4790b85c378e0fc54524e8c5bebb19c28d7534eaf03996b86116ab8d082d",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/MessageQueue.js",
+        "sha256": "d584c8d8b13ba3f1b444128a727a67c5d9dc20c58a52d1ea8673ab09e7ae6883",
+        "lines": 119,
+        "finalSha256": "d584c8d8b13ba3f1b444128a727a67c5d9dc20c58a52d1ea8673ab09e7ae6883",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/ModuleAutoLoader.js",
+        "sha256": "182e0df810fd622767b0aa0ddda326210865b0ea8cc06185b25e08c35c716b78",
+        "lines": 452,
+        "finalSha256": "182e0df810fd622767b0aa0ddda326210865b0ea8cc06185b25e08c35c716b78",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/ModuleInitializer.js",
+        "sha256": "bda4267081c6b13cf64ce3d42be79bdb12e6f1161f98a47ac1f50e7b39d45beb",
+        "lines": 39,
+        "finalSha256": "bda4267081c6b13cf64ce3d42be79bdb12e6f1161f98a47ac1f50e7b39d45beb",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/MultiAssetManager.js",
+        "sha256": "9fb0f1d5fc75d7aeb5c4248d70e1e258696ea1044fcc2ad2f8efced4159d6763",
+        "lines": 277,
+        "finalSha256": "9fb0f1d5fc75d7aeb5c4248d70e1e258696ea1044fcc2ad2f8efced4159d6763",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/NewsSearchProvider.js",
+        "sha256": "332d4015b794b16b5b561293b6d793f8fa9d3bb539035f703582e917b413b324",
+        "lines": 579,
+        "finalSha256": "332d4015b794b16b5b561293b6d793f8fa9d3bb539035f703582e917b413b324",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/NtfyTraceNotifier.js",
+        "sha256": "5622808576607c3420f0cc8afca2118d5d50fd4d65f9f661e5d5100455d9946b",
+        "lines": 214,
+        "finalSha256": "5622808576607c3420f0cc8afca2118d5d50fd4d65f9f661e5d5100455d9946b",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/OgzTpoIntegration.js",
+        "sha256": "3c25f1f3463d0ddac84fa934401bab2b95a69511c01aace2547a6f2160001f35",
+        "lines": 583,
+        "finalSha256": "3c25f1f3463d0ddac84fa934401bab2b95a69511c01aace2547a6f2160001f35",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/OptimizedIndicators.js",
+        "sha256": "4d267fd3fc955b05e42732e02f679bb34cbfe91627b0078dcf784c5058df7c76",
+        "lines": 592,
+        "finalSha256": "4d267fd3fc955b05e42732e02f679bb34cbfe91627b0078dcf784c5058df7c76",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/OrderExecutor.js",
+        "sha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+        "lines": 5835,
+        "finalSha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/OrderRouter.js",
+        "sha256": "2413addbfeb41edce08d11096c5a98d1b08d4a389519c7195bd3b2259cb6bf2b",
+        "lines": 663,
+        "finalSha256": "2413addbfeb41edce08d11096c5a98d1b08d4a389519c7195bd3b2259cb6bf2b",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/OutputPaths.js",
+        "sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+        "lines": 95,
+        "finalSha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/PIDController.js",
+        "sha256": "0547d70f57b72b1a6f44ea5562a4d21036c4b31bdd4bb24711e7959ac93213d4",
+        "lines": 378,
+        "finalSha256": "0547d70f57b72b1a6f44ea5562a4d21036c4b31bdd4bb24711e7959ac93213d4",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/PatternBasedExitModel.js",
+        "sha256": "ab3976d2905f489c0d1d130fe310330cca78546c04906e8cd24998fe69dcba52",
+        "lines": 529,
+        "finalSha256": "ab3976d2905f489c0d1d130fe310330cca78546c04906e8cd24998fe69dcba52",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/PatternMaturity.js",
+        "sha256": "4900b8a6e23206d305a5a9767d8d05ed5c15e283236f7c59f527057bd72ab878",
+        "lines": 95,
+        "finalSha256": "4900b8a6e23206d305a5a9767d8d05ed5c15e283236f7c59f527057bd72ab878",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/PatternMemoryBank.js",
+        "sha256": "02a9d1c60dce0b2736d9993d008f05ed8ce85b48d8410a31449c5d9447a27707",
+        "lines": 1181,
+        "finalSha256": "02a9d1c60dce0b2736d9993d008f05ed8ce85b48d8410a31449c5d9447a27707",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/PatternQualityScoring.js",
+        "sha256": "7aef5d7033cc2f24dae3c31449764cb53ae8e9c9dc738f2455b761db6b0aff93",
+        "lines": 209,
+        "finalSha256": "7aef5d7033cc2f24dae3c31449764cb53ae8e9c9dc738f2455b761db6b0aff93",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/PatternScope.js",
+        "sha256": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+        "lines": 93,
+        "finalSha256": "872a2a74cb4ad1085a665505f228a2d30b8c4adfeaaa143b92d2b7aa4b41a9ce",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/PerformanceAnalyzer.js",
+        "sha256": "c7c39eca75304124e1f9f197d0cd885759115dc7b3ade45c1ba0c5a5b8214ab2",
+        "lines": 1175,
+        "finalSha256": "c7c39eca75304124e1f9f197d0cd885759115dc7b3ade45c1ba0c5a5b8214ab2",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/PerformanceDashboardIntegration.js",
+        "sha256": "ea526c5d71d26ee45d5ffa8d1197f37097727b8988524aa6c3b76761a3bde57e",
+        "lines": 205,
+        "finalSha256": "ea526c5d71d26ee45d5ffa8d1197f37097727b8988524aa6c3b76761a3bde57e",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/PerformanceValidator.js",
+        "sha256": "a5d5b551330a5d28c6a9b218db672ae6c309d0f92620fe72cd9eb8243fffd47e",
+        "lines": 419,
+        "finalSha256": "a5d5b551330a5d28c6a9b218db672ae6c309d0f92620fe72cd9eb8243fffd47e",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/PerformanceVisualizer.js",
+        "sha256": "80014fb993ba729a067b4e2918e9de4b7cc2d9329204b8d2464a8409cd64de22",
+        "lines": 911,
+        "finalSha256": "80014fb993ba729a067b4e2918e9de4b7cc2d9329204b8d2464a8409cd64de22",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/PipelineSnapshot.js",
+        "sha256": "138d289b9b45129b455f81037fe37bdbe89a914532ecfb877032cbc61348db47",
+        "lines": 492,
+        "finalSha256": "138d289b9b45129b455f81037fe37bdbe89a914532ecfb877032cbc61348db47",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/PnLCalculator.js",
+        "sha256": "1179fca7b3abc8f9f4c895d0002d5d9e85f25d6634fb33fc7237aa817c688f0b",
+        "lines": 175,
+        "finalSha256": "1179fca7b3abc8f9f4c895d0002d5d9e85f25d6634fb33fc7237aa817c688f0b",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/PnLTracker.js",
+        "sha256": "93d1dbd9d98e2f156e7a0dc65bb54d987cd37518c725a5c58b0fb085f04e407c",
+        "lines": 90,
+        "finalSha256": "93d1dbd9d98e2f156e7a0dc65bb54d987cd37518c725a5c58b0fb085f04e407c",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/PolicyBuilder.js",
+        "sha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+        "lines": 574,
+        "finalSha256": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/PositionEffect.js",
+        "sha256": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0",
+        "lines": 50,
+        "finalSha256": "70a5a4df27ccfd8972ab6bbfa954776abc64839ba1e80e8f061bca704f35e0b0",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/PositionSizer.js",
+        "sha256": "e98e07537ffcf3d857871f6aff518eddd0d06c071d979620afa8a609a5dffcba",
+        "lines": 188,
+        "finalSha256": "e98e07537ffcf3d857871f6aff518eddd0d06c071d979620afa8a609a5dffcba",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/PositionTracker.js",
+        "sha256": "3ec7bcbee8f23e700a6a84985b6524e8ef708ecd10bf7b2a1160ac76fbf0f4ea",
+        "lines": 566,
+        "finalSha256": "3ec7bcbee8f23e700a6a84985b6524e8ef708ecd10bf7b2a1160ac76fbf0f4ea",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/ProfitExitPlanner.js",
+        "sha256": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3",
+        "lines": 338,
+        "finalSha256": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/RegimeDetector.js",
+        "sha256": "f719e946821e818fbe40c2f20eaf7dda42e8bc15e6b68c664574d93f78835a48",
+        "lines": 311,
+        "finalSha256": "f719e946821e818fbe40c2f20eaf7dda42e8bc15e6b68c664574d93f78835a48",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/ReplayClosedCandleBoundary.js",
+        "sha256": "dae0b940c1f11321326472449cdb78fa2271ea00e8af5dea0e9943d8d292657e",
+        "lines": 32,
+        "finalSha256": "dae0b940c1f11321326472449cdb78fa2271ea00e8af5dea0e9943d8d292657e",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/RiskManager.js",
+        "sha256": "4b7ba8b85de938eb410e2053764eb92f4799ffea8fd08e571afbaf48c19b23f0",
+        "lines": 145,
+        "finalSha256": "4b7ba8b85de938eb410e2053764eb92f4799ffea8fd08e571afbaf48c19b23f0",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/RuntimeAuditSink.js",
+        "sha256": "66b08094c50cad8179b75f138fe0bd4689cc35bd66720629ef93d19196cb1704",
+        "lines": 469,
+        "finalSha256": "66b08094c50cad8179b75f138fe0bd4689cc35bd66720629ef93d19196cb1704",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/RuntimeConfigProof.js",
+        "sha256": "10c053c65ceaa9787de5d936baf202bf757d2e8d82b4c5f014d850ddb8bdd790",
+        "lines": 188,
+        "finalSha256": "10c053c65ceaa9787de5d936baf202bf757d2e8d82b4c5f014d850ddb8bdd790",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/SessionRouter.js",
+        "sha256": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563",
+        "lines": 2032,
+        "finalSha256": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/SingletonLock.js",
+        "sha256": "b6e89a882656150397c35e58f0b6772c582ba638f398296fc9074434961f3c84",
+        "lines": 503,
+        "finalSha256": "b6e89a882656150397c35e58f0b6772c582ba638f398296fc9074434961f3c84",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/StateManager.js",
+        "sha256": "9eb964c9622d1b4ec899b70fb4c84202e165d2a228dc65e3d047bd2d84ecccaf",
+        "lines": 5114,
+        "finalSha256": "9eb964c9622d1b4ec899b70fb4c84202e165d2a228dc65e3d047bd2d84ecccaf",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/StrategyOrchestrator.js",
+        "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+        "lines": 3121,
+        "finalSha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/Supervisor.js",
+        "sha256": "42b3891f7685e496d7899a67ad077c740b0e72babfd93fd5be9370160c88a8ac",
+        "lines": 1066,
+        "finalSha256": "42b3891f7685e496d7899a67ad077c740b0e72babfd93fd5be9370160c88a8ac",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/SupportResistanceDetector.js",
+        "sha256": "1edb5b485b880f06ac34f7c90c3d6bee4b75c421a0aecd75f9b2dc8adc06d26a",
+        "lines": 528,
+        "finalSha256": "1edb5b485b880f06ac34f7c90c3d6bee4b75c421a0aecd75f9b2dc8adc06d26a",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/SymbolTradingContext.js",
+        "sha256": "b51a97564d335c1d1687f58de52abeadf80603ecc93def6f9d4792c7c73e117f",
+        "lines": 135,
+        "finalSha256": "b51a97564d335c1d1687f58de52abeadf80603ecc93def6f9d4792c7c73e117f",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/TRAIDecisionModule.js",
+        "sha256": "b0f50bb1a43f353ce8608812815a24dc5a35f335bf69a08500b508b32209d701",
+        "lines": 1195,
+        "finalSha256": "b0f50bb1a43f353ce8608812815a24dc5a35f335bf69a08500b508b32209d701",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/TRAIPatternIntegration.js",
+        "sha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+        "lines": 243,
+        "finalSha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/TRAIWebContext.js",
+        "sha256": "001d8c6ce77fdd352adebed714f5d8e0f003c8c871de00ea602cc18b532d81d8",
+        "lines": 303,
+        "finalSha256": "001d8c6ce77fdd352adebed714f5d8e0f003c8c871de00ea602cc18b532d81d8",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/Telemetry.js",
+        "sha256": "9571ec6091e19c09a5501a67fe695b3b53ef968c6f81d79905475be448e6045a",
+        "lines": 232,
+        "finalSha256": "9571ec6091e19c09a5501a67fe695b3b53ef968c6f81d79905475be448e6045a",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/TimeFrameManager.js",
+        "sha256": "7cf1b2a22c606c5fb831abae4d160868c40fb6862cf42dbd0a375bc7e78c7ba6",
+        "lines": 1040,
+        "finalSha256": "7cf1b2a22c606c5fb831abae4d160868c40fb6862cf42dbd0a375bc7e78c7ba6",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/TimeframeEngine.js",
+        "sha256": "43ce0bdd3f71d107105436ceee6f42fe61194ff40a237e0cd631f71fb99f52af",
+        "lines": 421,
+        "finalSha256": "43ce0bdd3f71d107105436ceee6f42fe61194ff40a237e0cd631f71fb99f52af",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/TraceSpine.js",
+        "sha256": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5",
+        "lines": 335,
+        "finalSha256": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/TradeIntelligenceEngine.js",
+        "sha256": "29d9e341738cf900ebda0498a639881a865081aef31880181ff5ab87fe2c28d0",
+        "lines": 1378,
+        "finalSha256": "29d9e341738cf900ebda0498a639881a865081aef31880181ff5ab87fe2c28d0",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/TradeJournal.js",
+        "sha256": "b44734bdbc0db3f415c8a6da94b2472e03fa87f413bd3eeacdb21a79e7c51e97",
+        "lines": 1512,
+        "finalSha256": "b44734bdbc0db3f415c8a6da94b2472e03fa87f413bd3eeacdb21a79e7c51e97",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/TradeJournalBridge.js",
+        "sha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+        "lines": 1767,
+        "finalSha256": "d0018f5a26d42fc3e8c0b58125e815e3c5d9ac435f513d08e7ed66a74570e4e5",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/TradeNarrator.js",
+        "sha256": "47b14c6a487eb8c78cdf8f1cad0764f7fe46fd248ca916f8c21cd6dae423cae0",
+        "lines": 958,
+        "finalSha256": "47b14c6a487eb8c78cdf8f1cad0764f7fe46fd248ca916f8c21cd6dae423cae0",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/TradeReplayCapture.js",
+        "sha256": "9486de296e800801415d41c752edbcccdf98646905d8e9fb15beef5eafef879a",
+        "lines": 436,
+        "finalSha256": "9486de296e800801415d41c752edbcccdf98646905d8e9fb15beef5eafef879a",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/TradingLoop.js",
+        "sha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e",
+        "lines": 2312,
+        "finalSha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/TtpCutoffEnforcer.js",
+        "sha256": "8f9fbdc66d6818c50916511c89e8346c14f420f065097f2cd3362cfc13256876",
+        "lines": 989,
+        "finalSha256": "8f9fbdc66d6818c50916511c89e8346c14f420f065097f2cd3362cfc13256876",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/TwoPoleOscillator.js",
+        "sha256": "4a13da74535c91332a7bc1cbe16deb1382e1376e9576303366d2a2e46ffafba1",
+        "lines": 472,
+        "finalSha256": "4a13da74535c91332a7bc1cbe16deb1382e1376e9576303366d2a2e46ffafba1",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/UnifiedPatternMemory.js",
+        "sha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+        "lines": 1210,
+        "finalSha256": "25129ac09fbf3f1e1c98e6d805cd6d2a8dce6e7165bb4eb0967bb58e9b15d712",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/VolumeProfile.js",
+        "sha256": "6aa7a3068825e53644623e43606582069207771e2ffe23ffb3c4963f18966c51",
+        "lines": 428,
+        "finalSha256": "6aa7a3068825e53644623e43606582069207771e2ffe23ffb3c4963f18966c51",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/WebSocketManager.js",
+        "sha256": "318df3b733589c19862a36edd4e19189120e780e88ae8b8b8fe1a8777df7e98b",
+        "lines": 527,
+        "finalSha256": "318df3b733589c19862a36edd4e19189120e780e88ae8b8b8fe1a8777df7e98b",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/WebhookOrderAdapter.js",
+        "sha256": "7c15d70259bd1a502ece9fccd9dbf26bc5e4512d9ddf862399b8d4a91b7c5ec2",
+        "lines": 236,
+        "finalSha256": "7c15d70259bd1a502ece9fccd9dbf26bc5e4512d9ddf862399b8d4a91b7c5ec2",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/WhaleFilings.js",
+        "sha256": "0227af520fb17f59091d5a28466316fc0089616c0f81307fd383a35162713272",
+        "lines": 282,
+        "finalSha256": "0227af520fb17f59091d5a28466316fc0089616c0f81307fd383a35162713272",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/dto/DecisionLedgerSchema.js",
+        "sha256": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+        "lines": 254,
+        "finalSha256": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/dto/ExitContractOwnership.js",
+        "sha256": "5574b18d725b7ce0c544ccc47e39d1bd33d84cd82b6e402808a137b55ba0e3aa",
+        "lines": 17,
+        "finalSha256": "5574b18d725b7ce0c544ccc47e39d1bd33d84cd82b6e402808a137b55ba0e3aa",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/dto/FrozenExitPolicy.js",
+        "sha256": "76300ec0b959d5964fa14a49cefbf9614718a35b723e22e7062bb8fe84f359f4",
+        "lines": 70,
+        "finalSha256": "76300ec0b959d5964fa14a49cefbf9614718a35b723e22e7062bb8fe84f359f4",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/dto/IndicatorSnapshotDTO.js",
+        "sha256": "77e2e0d313aedff1bf606fb39b4e4e802e658d0cedcf022b6994cd9c8f98b00e",
+        "lines": 85,
+        "finalSha256": "77e2e0d313aedff1bf606fb39b4e4e802e658d0cedcf022b6994cd9c8f98b00e",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/exit/BreakEvenManager.js",
+        "sha256": "f2dbe9294f5b8d7d0c6d3e6eba35af76f4e825f344fbe5cd8da7dc87ebbb72b7",
+        "lines": 90,
+        "finalSha256": "f2dbe9294f5b8d7d0c6d3e6eba35af76f4e825f344fbe5cd8da7dc87ebbb72b7",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/exit/DynamicTrailingStop.js",
+        "sha256": "736607dcf9b6a2db83e058713cf7891d43b0a1d2e299dd6003a75301bf49d52f",
+        "lines": 261,
+        "finalSha256": "736607dcf9b6a2db83e058713cf7891d43b0a1d2e299dd6003a75301bf49d52f",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/exit/MaxHoldChecker.js",
+        "sha256": "84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b",
+        "lines": 55,
+        "finalSha256": "84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/exit/StopLossChecker.js",
+        "sha256": "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d",
+        "lines": 86,
+        "finalSha256": "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/exit/TakeProfitChecker.js",
+        "sha256": "cf599d44caf1f985409857a3a2d7671640a1607861e5f3a3cc617777683fbf6b",
+        "lines": 38,
+        "finalSha256": "cf599d44caf1f985409857a3a2d7671640a1607861e5f3a3cc617777683fbf6b",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/exit/TrailingStopChecker.js",
+        "sha256": "0f1347d006a512aaa42c9406d53be519d6936a533ccb5aa55085b9caf616b3c0",
+        "lines": 89,
+        "finalSha256": "0f1347d006a512aaa42c9406d53be519d6936a533ccb5aa55085b9caf616b3c0",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/indicators/IndicatorEngine.js",
+        "sha256": "1d144ca06465809b222295d2fa7239f85442fbbdced854f9b2e4c57106392bf9",
+        "lines": 1680,
+        "finalSha256": "1d144ca06465809b222295d2fa7239f85442fbbdced854f9b2e4c57106392bf9",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/indicators/TwoPoleOscillator.js",
+        "sha256": "495301abddc08bd79b4489fc0775c9862cae256f2656e3ec5c93e27dd3b56a5e",
+        "lines": 361,
+        "finalSha256": "495301abddc08bd79b4489fc0775c9862cae256f2656e3ec5c93e27dd3b56a5e",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/invariants.js",
+        "sha256": "30b80f035651e754ac1e737cf250ae4292a1c2e305a389999d041672058d89b5",
+        "lines": 33,
+        "finalSha256": "30b80f035651e754ac1e737cf250ae4292a1c2e305a389999d041672058d89b5",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/ogzTwoPoleOscillator.js",
+        "sha256": "de3d5d551f310630558a1864e5b73ecf603a69aad63e9944b4a6f51c0adfe1a1",
+        "lines": 349,
+        "finalSha256": "de3d5d551f310630558a1864e5b73ecf603a69aad63e9944b4a6f51c0adfe1a1",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/persistent_llm_client.js",
+        "sha256": "fe775717cd69489036a244d890d5c50ec5daf2d27f75a2b8f228234a9e5b6039",
+        "lines": 828,
+        "finalSha256": "fe775717cd69489036a244d890d5c50ec5daf2d27f75a2b8f228234a9e5b6039",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/session-router/TransitionStore.js",
+        "sha256": "534cd8b626287720feaa9d44fa403ca5e07d238127ba12758e2b175674fec524",
+        "lines": 629,
+        "finalSha256": "534cd8b626287720feaa9d44fa403ca5e07d238127ba12758e2b175674fec524",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/tradeLogger.js",
+        "sha256": "a3ec58eed9e334f49878eb7ba7a3d3cd825e69f7650fc22c223a3cdc9c6a8829",
+        "lines": 574,
+        "finalSha256": "a3ec58eed9e334f49878eb7ba7a3d3cd825e69f7650fc22c223a3cdc9c6a8829",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/trai_core.js",
+        "sha256": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810",
+        "lines": 1132,
+        "finalSha256": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/trai_llm_config.js",
+        "sha256": "f4e38657aa260078b9a5f2c22b7476e1bc8998f3bcf26a16b4f9bea5046a5df2",
+        "lines": 85,
+        "finalSha256": "f4e38657aa260078b9a5f2c22b7476e1bc8998f3bcf26a16b4f9bea5046a5df2",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "core/trai_symbol_extractor.js",
+        "sha256": "0b3f8dbf1f1f9ef6169348d7f98eaf605457ee396ff353ee5fcbfcf15e530c9b",
+        "lines": 35,
+        "finalSha256": "0b3f8dbf1f1f9ef6169348d7f98eaf605457ee396ff353ee5fcbfcf15e530c9b",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "ecosystem.config.js",
+        "sha256": "26a2a68118ea16c2e3c06b75b51c3aed1fe89fc56fcb0912e5095fea9716b555",
+        "lines": 103,
+        "finalSha256": "26a2a68118ea16c2e3c06b75b51c3aed1fe89fc56fcb0912e5095fea9716b555",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "ecosystem.watch.config.js",
+        "sha256": "bfe66e3341ec964df7b5c0cfed525bd344238c27d4b2a3fa064a8a9df8a55cda",
+        "lines": 5,
+        "finalSha256": "bfe66e3341ec964df7b5c0cfed525bd344238c27d4b2a3fa064a8a9df8a55cda",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "foundation/ConfigLoader.js",
+        "sha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+        "lines": 4658,
+        "finalSha256": "254a1b9ec86ece1032282cf27df7ce97bca2a2db000810cd6550f88a9d35fb8b",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "foundation/IBrokerAdapter.js",
+        "sha256": "6823e26424624ca856e503630c5326793e43d6b4fbdf20587aec96b65e83f617",
+        "lines": 467,
+        "finalSha256": "6823e26424624ca856e503630c5326793e43d6b4fbdf20587aec96b65e83f617",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "foundation/Instrument.js",
+        "sha256": "c1182391d7a49d3e556e2dcab079e4a922ac9c0091f9507b0c0532a06602ffc3",
+        "lines": 447,
+        "finalSha256": "c1182391d7a49d3e556e2dcab079e4a922ac9c0091f9507b0c0532a06602ffc3",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "foundation/MarketCalendar.js",
+        "sha256": "a8696a6efceb8607e137748c974967c74c64cb489baf0c3f8f6735294d8563a6",
+        "lines": 536,
+        "finalSha256": "a8696a6efceb8607e137748c974967c74c64cb489baf0c3f8f6735294d8563a6",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "foundation/ResilientWebSocket.js",
+        "sha256": "aa3ceb00c034dd43496f6c62d3aa541cc7058459eae6f70bb5ff6d1751612d72",
+        "lines": 556,
+        "finalSha256": "aa3ceb00c034dd43496f6c62d3aa541cc7058459eae6f70bb5ff6d1751612d72",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "foundation/ohlc-normalize.js",
+        "sha256": "d2e36fa331c19c859efb60b00b34e276a5bc4b9caa9e8d073808832b3390d0df",
+        "lines": 112,
+        "finalSha256": "d2e36fa331c19c859efb60b00b34e276a5bc4b9caa9e8d073808832b3390d0df",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "instrument.js",
+        "sha256": "2cd89f545e9fc21a13ad03f0a14aa6fbad8b53812b28cc09c5e7d1073e86acb7",
+        "lines": 68,
+        "finalSha256": "2cd89f545e9fc21a13ad03f0a14aa6fbad8b53812b28cc09c5e7d1073e86acb7",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "kraken_adapter_simple.js",
+        "sha256": "4078a049b53a52ec7b235dacf857b47ca92ef5bcff5d3617fb566cd25e7fc5bf",
+        "lines": 1480,
+        "finalSha256": "4078a049b53a52ec7b235dacf857b47ca92ef5bcff5d3617fb566cd25e7fc5bf",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "modules/BreakAndRetest.js",
+        "sha256": "7fdc3f2144be8ae34de5cad9e640a0222486f52118a613221912eca23fdf7fb0",
+        "lines": 664,
+        "finalSha256": "7fdc3f2144be8ae34de5cad9e640a0222486f52118a613221912eca23fdf7fb0",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "modules/DonchianBreakout.js",
+        "sha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+        "lines": 190,
+        "finalSha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "modules/EMASMACrossoverSignal.js",
+        "sha256": "1165fea5ed6b505b518c10be20752418d6bf4373eb1fdf39c73e1575ce7fddc0",
+        "lines": 651,
+        "finalSha256": "1165fea5ed6b505b518c10be20752418d6bf4373eb1fdf39c73e1575ce7fddc0",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "modules/EMATrendRetest.js",
+        "sha256": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3",
+        "lines": 348,
+        "finalSha256": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "modules/FairValueGapDetector.js",
+        "sha256": "c59c640bbedc6fa1d7ea1ac67c01dfa4e31f0edea957221cdca094a2fe8ee6bd",
+        "lines": 233,
+        "finalSha256": "c59c640bbedc6fa1d7ea1ac67c01dfa4e31f0edea957221cdca094a2fe8ee6bd",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "modules/LiquiditySweepDetector.js",
+        "sha256": "91f353ccd60991a2e943d434f9fdc7ef4cd2070d9f4bad7998b9b32474df5f40",
+        "lines": 553,
+        "finalSha256": "91f353ccd60991a2e943d434f9fdc7ef4cd2070d9f4bad7998b9b32474df5f40",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "modules/MADynamicSR.js",
+        "sha256": "3ffcd8c3eb4b06520f2567848b42bdd9d50cc4d8852bcf0230e8519d354cee1a",
+        "lines": 1171,
+        "finalSha256": "3ffcd8c3eb4b06520f2567848b42bdd9d50cc4d8852bcf0230e8519d354cee1a",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "modules/MultiTimeframeAdapter.js",
+        "sha256": "18fb966ad5e34782e24e7bc86e9b020f5a7cc647f2937ef57ec6c54a00f36e0a",
+        "lines": 519,
+        "finalSha256": "18fb966ad5e34782e24e7bc86e9b020f5a7cc647f2937ef57ec6c54a00f36e0a",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "modules/NoWickImbalance.js",
+        "sha256": "d838e1f44cae20a3e98a175bc08c5e95f6b2fa1787e01baa5927c2471bcd341e",
+        "lines": 632,
+        "finalSha256": "d838e1f44cae20a3e98a175bc08c5e95f6b2fa1787e01baa5927c2471bcd341e",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "modules/OpeningRangeBreakout.js",
+        "sha256": "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042",
+        "lines": 581,
+        "finalSha256": "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "modules/PropSafeEMAPullback.js",
+        "sha256": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1",
+        "lines": 365,
+        "finalSha256": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "modules/RSI2MeanReversion.js",
+        "sha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+        "lines": 191,
+        "finalSha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "modules/SmartMoneySweep.js",
+        "sha256": "777dfbd28beaebd5a88286e0173f227804554bbf232f6d81d35084819f2bca7e",
+        "lines": 1052,
+        "finalSha256": "777dfbd28beaebd5a88286e0173f227804554bbf232f6d81d35084819f2bca7e",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "modules/TimeSeriesMomentum.js",
+        "sha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+        "lines": 178,
+        "finalSha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "ogzprime-ssl-server.js",
+        "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+        "lines": 2393,
+        "finalSha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/ChartManager.js",
+        "sha256": "2dc031c05b4aa30ae5bc37360cf0bbedc98394800a798df06cb3c2b9876ebe28",
+        "lines": 154,
+        "finalSha256": "2dc031c05b4aa30ae5bc37360cf0bbedc98394800a798df06cb3c2b9876ebe28",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/IndicatorAdapter.js",
+        "sha256": "b0b291df14cdc166e75d0fc2138db04a9d648552bc6f1c0953ebbb861438b109",
+        "lines": 285,
+        "finalSha256": "b0b291df14cdc166e75d0fc2138db04a9d648552bc6f1c0953ebbb861438b109",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/chart.js",
+        "sha256": "b68f05a6242f73f414b1122091e5be2215f677b64af7fa23194597ce46f93b36",
+        "lines": 1102,
+        "finalSha256": "b68f05a6242f73f414b1122091e5be2215f677b64af7fa23194597ce46f93b36",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/command-palette.js",
+        "sha256": "a7bfebc57c0a9c17f624aa6de51e893f17c3ccc0f483d944110163688e5dcbd5",
+        "lines": 1067,
+        "finalSha256": "a7bfebc57c0a9c17f624aa6de51e893f17c3ccc0f483d944110163688e5dcbd5",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/core.js",
+        "sha256": "0470d22842d84762d4c117d8484f817dbd9819d5a6f4e9bbe515570a66942c90",
+        "lines": 361,
+        "finalSha256": "0470d22842d84762d4c117d8484f817dbd9819d5a6f4e9bbe515570a66942c90",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/drawing-tools.js",
+        "sha256": "766db7112d12bda85c9310e0b05a65a572922cfe6f752a382da51d417d582f42",
+        "lines": 43,
+        "finalSha256": "766db7112d12bda85c9310e0b05a65a572922cfe6f752a382da51d417d582f42",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/indicators.js",
+        "sha256": "0a6fbda2e5597ea36c35c61a58e9f10a35a25dddf43e93cf3a007dc45c357e1f",
+        "lines": 205,
+        "finalSha256": "0a6fbda2e5597ea36c35c61a58e9f10a35a25dddf43e93cf3a007dc45c357e1f",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/operator/trade-manager.js",
+        "sha256": "8a0cf7ddd86ecde4ac3f79a962fe312b0e9a0d5a456949f7364614a4d535248f",
+        "lines": 167,
+        "finalSha256": "8a0cf7ddd86ecde4ac3f79a962fe312b0e9a0d5a456949f7364614a4d535248f",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/ambient-fx.js",
+        "sha256": "9fc85b09fe549849132122e8d2405d6fbc83b554341975ae63ac72823d8ce8f2",
+        "lines": 309,
+        "finalSha256": "9fc85b09fe549849132122e8d2405d6fbc83b554341975ae63ac72823d8ce8f2",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/asset-tf-card.js",
+        "sha256": "4c9c8171184eaeb43350e5e601e42728f364e197f41587b4014a6b37d6e1f140",
+        "lines": 120,
+        "finalSha256": "4c9c8171184eaeb43350e5e601e42728f364e197f41587b4014a6b37d6e1f140",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/bot-intelligence.js",
+        "sha256": "3d44341559e046d4479f14831e122b7a8f896a38b435c063647a845459792010",
+        "lines": 65,
+        "finalSha256": "3d44341559e046d4479f14831e122b7a8f896a38b435c063647a845459792010",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/candle-countdown.js",
+        "sha256": "dadd5b93e6f2502ee504e7bbe9641304cd585d6f93186cc4ab1cd4b0d92b47a0",
+        "lines": 256,
+        "finalSha256": "dadd5b93e6f2502ee504e7bbe9641304cd585d6f93186cc4ab1cd4b0d92b47a0",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/celebration.js",
+        "sha256": "205d8d4f484a7c52a1c53ed17b715e7ddc8a9574a43d70f714120e1837d8c2f0",
+        "lines": 551,
+        "finalSha256": "205d8d4f484a7c52a1c53ed17b715e7ddc8a9574a43d70f714120e1837d8c2f0",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/chain-of-thought.js",
+        "sha256": "28dd8a467348f2a4127c5944c10eede369a87980225360d8602361d0b2f1d8a3",
+        "lines": 732,
+        "finalSha256": "28dd8a467348f2a4127c5944c10eede369a87980225360d8602361d0b2f1d8a3",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/chart-panel.js",
+        "sha256": "9fdef0b1418f0713af349dad2b8b5cda9bbd927ff521e1f4e6463809134a3ae6",
+        "lines": 2685,
+        "finalSha256": "9fdef0b1418f0713af349dad2b8b5cda9bbd927ff521e1f4e6463809134a3ae6",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/confidence-heatbar.js",
+        "sha256": "9cf6137f810bebab5413cfc61b11162ba1427ec6dcfa8d4e3333640c53fb9d4f",
+        "lines": 383,
+        "finalSha256": "9cf6137f810bebab5413cfc61b11162ba1427ec6dcfa8d4e3333640c53fb9d4f",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/configuration-settings.js",
+        "sha256": "cc187751605195eae2a9afbd69e56c90061bf59259a50413f15a300ca0ea6c43",
+        "lines": 657,
+        "finalSha256": "cc187751605195eae2a9afbd69e56c90061bf59259a50413f15a300ca0ea6c43",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/custom-alerts.js",
+        "sha256": "251406acf7fa98134973e9c610cf6ccdbec46acca3fe6aa7a1c6a93f85ebbf1e",
+        "lines": 482,
+        "finalSha256": "251406acf7fa98134973e9c610cf6ccdbec46acca3fe6aa7a1c6a93f85ebbf1e",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/edge-analytics-panel.js",
+        "sha256": "5a72ee8a817539fbeace18eb61d480f4b494352beaff58d495951b3b6e2e9ee2",
+        "lines": 495,
+        "finalSha256": "5a72ee8a817539fbeace18eb61d480f4b494352beaff58d495951b3b6e2e9ee2",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/edge-analytics.js",
+        "sha256": "64b92db0f958ed406a70e5926aa268261899bc9c845b64139a332145148b3837",
+        "lines": 90,
+        "finalSha256": "64b92db0f958ed406a70e5926aa268261899bc9c845b64139a332145148b3837",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/equity-curve.js",
+        "sha256": "345fe83a9874fad4e18406ff5fe63b70b13724e2233c168409e6b02730bf332e",
+        "lines": 987,
+        "finalSha256": "345fe83a9874fad4e18406ff5fe63b70b13724e2233c168409e6b02730bf332e",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/gate-meter.js",
+        "sha256": "95e05ad9e5ef6e6db58d8bf520dd43805a8f20ec4ff03b553d64e089585b6722",
+        "lines": 422,
+        "finalSha256": "95e05ad9e5ef6e6db58d8bf520dd43805a8f20ec4ff03b553d64e089585b6722",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/goal-tracker.js",
+        "sha256": "84b2b63fda16fc4367baac051bf9ea23a8745cf435ba52910dfec4d50453f050",
+        "lines": 385,
+        "finalSha256": "84b2b63fda16fc4367baac051bf9ea23a8745cf435ba52910dfec4d50453f050",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/header-strip.js",
+        "sha256": "5e93ca609b16898f0ca482eb3c543524d5df0f8b15b82dab02e96d46856301bb",
+        "lines": 1096,
+        "finalSha256": "5e93ca609b16898f0ca482eb3c543524d5df0f8b15b82dab02e96d46856301bb",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/layout-switcher.js",
+        "sha256": "77cc618bb47fe9e55d296f8cce9e3d514280425839600c0531fab420ec80d7c2",
+        "lines": 452,
+        "finalSha256": "77cc618bb47fe9e55d296f8cce9e3d514280425839600c0531fab420ec80d7c2",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/live-readouts.js",
+        "sha256": "e88bdcf1ffbe6b056944b71c68ac44d91762e98ef146486487dca2b1f3aeddc9",
+        "lines": 825,
+        "finalSha256": "e88bdcf1ffbe6b056944b71c68ac44d91762e98ef146486487dca2b1f3aeddc9",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/live-report.js",
+        "sha256": "7d6e930c37d439ada3f25c5ca2c96ef917673178abbf1aafce7578ba42f9d242",
+        "lines": 1219,
+        "finalSha256": "7d6e930c37d439ada3f25c5ca2c96ef917673178abbf1aafce7578ba42f9d242",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/loss-recovery.js",
+        "sha256": "8887591880c37a3fe537a2686eacd0135b990853ad6dcfebaaf3020f30dfbb5b",
+        "lines": 217,
+        "finalSha256": "8887591880c37a3fe537a2686eacd0135b990853ad6dcfebaaf3020f30dfbb5b",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/milestone-effects.js",
+        "sha256": "3df4a2bfad9d00ed079451b31a4cf1332703becd6cd9833969727b99f1f3d843",
+        "lines": 480,
+        "finalSha256": "3df4a2bfad9d00ed079451b31a4cf1332703becd6cd9833969727b99f1f3d843",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/news-ticker.js",
+        "sha256": "0a459e09316d8f530ab5bbecacc4295376a2d237b99ad0560702b3b443fd5cd4",
+        "lines": 783,
+        "finalSha256": "0a459e09316d8f530ab5bbecacc4295376a2d237b99ad0560702b3b443fd5cd4",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/open-positions.js",
+        "sha256": "028e61b2d6ef3024705ec84eb4f7e0c91b861305a7c452bbb45851fe6df3b19f",
+        "lines": 1172,
+        "finalSha256": "028e61b2d6ef3024705ec84eb4f7e0c91b861305a7c452bbb45851fe6df3b19f",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/pattern-card.js",
+        "sha256": "46c17424f943e691fa30178c4a4b657ae3cf01e533ed9576c11f8022f253d09a",
+        "lines": 1195,
+        "finalSha256": "46c17424f943e691fa30178c4a4b657ae3cf01e533ed9576c11f8022f253d09a",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/pattern-sparkline.js",
+        "sha256": "e226df50234636ae95301855945b96a3b6f37064bdbafc3248a9c8fdca2dd858",
+        "lines": 210,
+        "finalSha256": "e226df50234636ae95301855945b96a3b6f37064bdbafc3248a9c8fdca2dd858",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/rail-resize.js",
+        "sha256": "626f94c82d3d2b689471200d2468c6513f43d1573d27ef48ddf75445fd39b059",
+        "lines": 121,
+        "finalSha256": "626f94c82d3d2b689471200d2468c6513f43d1573d27ef48ddf75445fd39b059",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/risk-gauge.js",
+        "sha256": "7d60e17480c6460d4fe0bfe423f7bb80867022add942d5acb8ade8f926b83226",
+        "lines": 521,
+        "finalSha256": "7d60e17480c6460d4fe0bfe423f7bb80867022add942d5acb8ade8f926b83226",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/session-phase.js",
+        "sha256": "22816099f829e8701108c56a24472661c16d338a9b1e01c4a97b014d8f31c07f",
+        "lines": 263,
+        "finalSha256": "22816099f829e8701108c56a24472661c16d338a9b1e01c4a97b014d8f31c07f",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/size-preview.js",
+        "sha256": "69c43583facebfe06862546efee72302f912de30f4aa67b14b785400406d2036",
+        "lines": 311,
+        "finalSha256": "69c43583facebfe06862546efee72302f912de30f4aa67b14b785400406d2036",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/spoofing-detector.js",
+        "sha256": "522256dc9557e08c1eb3d62827780d2a5a37155d0f87f593fe46b2cc8578bb16",
+        "lines": 53,
+        "finalSha256": "522256dc9557e08c1eb3d62827780d2a5a37155d0f87f593fe46b2cc8578bb16",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/strategy-leaderboard.js",
+        "sha256": "444c9d7cc6840c64225c0353621d1f8565a7f240700307fbba1c173f392910c0",
+        "lines": 366,
+        "finalSha256": "444c9d7cc6840c64225c0353621d1f8565a7f240700307fbba1c173f392910c0",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/supervisor-recovery.js",
+        "sha256": "2ccf9a2ead86f5ebb7ed0200be7481dd1f5b80473c441593a5eec3b63000d4ca",
+        "lines": 109,
+        "finalSha256": "2ccf9a2ead86f5ebb7ed0200be7481dd1f5b80473c441593a5eec3b63000d4ca",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/system-health.js",
+        "sha256": "ea0d5412c442c6852962298a476acee8506ad201f2f590d6630868ea82e04b18",
+        "lines": 827,
+        "finalSha256": "ea0d5412c442c6852962298a476acee8506ad201f2f590d6630868ea82e04b18",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/system-snapshot.js",
+        "sha256": "fe429dd7f3c59db6643f979ebb88209243d88f55ee3e08ce8e4b38cee494ed54",
+        "lines": 34,
+        "finalSha256": "fe429dd7f3c59db6643f979ebb88209243d88f55ee3e08ce8e4b38cee494ed54",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/trade-log.js",
+        "sha256": "174ca880fad7d57b7878323d39c5eba11adf2833ba0801ae0eb56a3d0ac8ccfc",
+        "lines": 152,
+        "finalSha256": "174ca880fad7d57b7878323d39c5eba11adf2833ba0801ae0eb56a3d0ac8ccfc",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/trade-replay.js",
+        "sha256": "559caca221a5fff324534ac7e4b617674b792211b533f18ca3c3671ba540480f",
+        "lines": 1006,
+        "finalSha256": "559caca221a5fff324534ac7e4b617674b792211b533f18ca3c3671ba540480f",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/trai-brain.js",
+        "sha256": "4514158fa830b5b363bb1c8a94e660126ac2688b575babd5e6e4e7f0a411bab8",
+        "lines": 1079,
+        "finalSha256": "4514158fa830b5b363bb1c8a94e660126ac2688b575babd5e6e4e7f0a411bab8",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/victory-animations.js",
+        "sha256": "70e8ed7c3985051b770b92e9144e05df5269a256182f967b912f51bad4bfc1b5",
+        "lines": 245,
+        "finalSha256": "70e8ed7c3985051b770b92e9144e05df5269a256182f967b912f51bad4bfc1b5",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/voice-fx.js",
+        "sha256": "a3846f0d0894a5acb8ac563bf2a262f7c188f1aa07d45d19eac84c869f47d187",
+        "lines": 236,
+        "finalSha256": "a3846f0d0894a5acb8ac563bf2a262f7c188f1aa07d45d19eac84c869f47d187",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/voice-manager.js",
+        "sha256": "a7d46a0ef0368f20ac88906af4329884de3d75209ff070d73b2d030af6ab3175",
+        "lines": 240,
+        "finalSha256": "a7d46a0ef0368f20ac88906af4329884de3d75209ff070d73b2d030af6ab3175",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/panels/watchlist-strip.js",
+        "sha256": "81151b6452c8096df030f232a7d84b8ec013f1233d98bb21e29b86a2b463ed9d",
+        "lines": 862,
+        "finalSha256": "81151b6452c8096df030f232a7d84b8ec013f1233d98bb21e29b86a2b463ed9d",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/posthog-init.js",
+        "sha256": "83cc4a555be7aa946eb55370dc281c87a213c971852f9c35cbf321c9ef9df19b",
+        "lines": 37,
+        "finalSha256": "83cc4a555be7aa946eb55370dc281c87a213c971852f9c35cbf321c9ef9df19b",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/run-frontend-empire-v2.js",
+        "sha256": "ea7891f80af511f6affad18a8e76af11493bed8ab94682283ee12aa102700c19",
+        "lines": 709,
+        "finalSha256": "ea7891f80af511f6affad18a8e76af11493bed8ab94682283ee12aa102700c19",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/theme-customizer.js",
+        "sha256": "5627ad3c06306ab35a111e0c92602ad1045814dd44905c88d3ddaa8447274b7c",
+        "lines": 110,
+        "finalSha256": "5627ad3c06306ab35a111e0c92602ad1045814dd44905c88d3ddaa8447274b7c",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "public/js/websocket.js",
+        "sha256": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+        "lines": 541,
+        "finalSha256": "349c9be860e77dd503cf29dd1f88a393428dc52d43b8e1aa06cd25584bcdf532",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "run-empire-v2.js",
+        "sha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+        "lines": 4050,
+        "finalSha256": "a196f8a598e98773351922268b3761429117093a1d299a6ede0b4d2ecb7796d8",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "src/indicators/ogzTwoPoleOscillator.js",
+        "sha256": "a0e62233882e4a24c475e0ac6767871591fd1f18459edd8098b29da410734906",
+        "lines": 354,
+        "finalSha256": "a0e62233882e4a24c475e0ac6767871591fd1f18459edd8098b29da410734906",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "utils/discordNotifier.js",
+        "sha256": "4a84d98a383b1eaaeda861d15256cedb7f56a2ddabccfd6bddee4778b29aebb7",
+        "lines": 554,
+        "finalSha256": "4a84d98a383b1eaaeda861d15256cedb7f56a2ddabccfd6bddee4778b29aebb7",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "utils/telegramNotifier.js",
+        "sha256": "62532b02dc961a2fae8c28e972ba6c0d8bf57ac973aa1c2580ba76f750ab0efe",
+        "lines": 254,
+        "finalSha256": "62532b02dc961a2fae8c28e972ba6c0d8bf57ac973aa1c2580ba76f750ab0efe",
+        "unchangedSinceReceipt": true
+      },
+      {
+        "file": "utils/tradeLogger.js",
+        "sha256": "b256177814aed7091be666c11d0dc04d81a39f11c8dae66136e673ee4be04f2c",
+        "lines": 3,
+        "finalSha256": "b256177814aed7091be666c11d0dc04d81a39f11c8dae66136e673ee4be04f2c",
+        "unchangedSinceReceipt": true
+      }
+    ],
+    "fullCallEvidenceInReceipt": true
+  },
+  "alignment": {
+    "path": "ALIGNMENT-RECEIPT.md",
+    "sha256": "b9aa7b7016c679c3efeeb1bddfea9740ff46caaccc9814eded2764969f36e965",
+    "reviewedRanges": [
+      [
+        1,
+        177
+      ]
+    ],
+    "repositoryDocuments": 25,
+    "archiveMembers": 47,
+    "contents": 72,
+    "lines": 8329,
+    "parentVerifiedBeforeRelease": true,
+    "originalResponseTimestamp": "2026-12-01T01:31:34.572Z",
+    "originalResponseSha256": "e2451bae3f050880063fe7463bbfad66d6a697ac6150cddf6c925db29c14c59a",
+    "missingPostponedRecovery": "Exact missing live Claude index, four unread postponed narratives and recovered ranges in receipt."
+  },
+  "independence": {
+    "otherWorkerFindingsRead": false,
+    "priorInvestigationNarrativesRead": false,
+    "historicalExposure": "Optional Codex MEMORY.md90\u2013104 exposed findings97\u201399 before release. Disclosed; no rollout read or finding line used as evidence/search lead. Governing documents contain history; not perfect blinding.",
+    "parentDraftRequest": "Qualify own pending-count wording against reservation lifetime; source-only, no outside finding or new diagnostic.",
+    "outsideComparison": "none before freeze"
+  },
+  "receipts": [
+    {
+      "path": "decision-boundaries-run-1.json",
+      "sha256": "0cf2d6064f121aa758a157c10902fd8a0f532242fd8c3e39e14030d85b5f5d15",
+      "command": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/decision-boundaries.cjs",
+        "--",
+        "node",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/decision-boundaries.cjs"
+      ],
+      "start": "2026-12-01T01:45:00.359788+00:00",
+      "end": "2026-12-01T01:45:01.189043+00:00",
+      "exitStatus": 1,
+      "fullStdoutStderrPreserved": true,
+      "fixturePath": null,
+      "fixtureSha256": null,
+      "launchRecordedFixtureSha256": null,
+      "qualification": "Exact original bytes overwritten/unavailable; incorrect module export fixture setup; no bot-failure claim.",
+      "recordedObservationErrors": [
+        {
+          "name": "tied_direction_candidates",
+          "error": "TypeError: StrategyOrchestrator is not a constructor\n    at select (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/decision-boundaries.cjs:30:16)\n    at /opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/decision-boundaries.cjs:38:11\n    at run (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/decision-boundaries.cjs:12:43)\n    at Object.<anonymous> (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/decision-boundaries.cjs:36:1)\n    at Module._compile (node:internal/modules/cjs/loader:1705:14)\n    at Module._extensions..js (node:internal/modules/cjs/loader:1838:10)\n    at Module.load (node:internal/modules/cjs/loader:1441:32)\n    at Module._load (node:internal/modules/cjs/loader:1263:12)\n    at TracingChannel.traceSync (node:diagnostics_channel:328:14)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)"
+        },
+        {
+          "name": "canonical_regime_reaches_builtin",
+          "error": "TypeError: StrategyOrchestrator is not a constructor\n    at /opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/decision-boundaries.cjs:42:16\n    at run (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/decision-boundaries.cjs:12:43)\n    at Object.<anonymous> (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/decision-boundaries.cjs:41:1)\n    at Module._compile (node:internal/modules/cjs/loader:1705:14)\n    at Module._extensions..js (node:internal/modules/cjs/loader:1838:10)\n    at Module.load (node:internal/modules/cjs/loader:1441:32)\n    at Module._load (node:internal/modules/cjs/loader:1263:12)\n    at TracingChannel.traceSync (node:diagnostics_channel:328:14)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)\n    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)"
+        },
+        {
+          "name": "orb_producer_and_selection_output",
+          "error": "TypeError: StrategyOrchestrator is not a constructor\n    at select (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/decision-boundaries.cjs:30:16)\n    at /opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/decision-boundaries.cjs:53:16\n    at run (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/decision-boundaries.cjs:12:43)\n    at Object.<anonymous> (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/decision-boundaries.cjs:49:1)\n    at Module._compile (node:internal/modules/cjs/loader:1705:14)\n    at Module._extensions..js (node:internal/modules/cjs/loader:1838:10)\n    at Module.load (node:internal/modules/cjs/loader:1441:32)\n    at Module._load (node:internal/modules/cjs/loader:1263:12)\n    at TracingChannel.traceSync (node:diagnostics_channel:328:14)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)"
+        }
+      ]
+    },
+    {
+      "path": "decision-boundaries-run-2.json",
+      "sha256": "9926ddf6ceedd3c793013e7767f57666522b9e17fe70095ec01b82ad4c7df55f",
+      "command": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/decision-boundaries.cjs",
+        "--",
+        "node",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/decision-boundaries.cjs"
+      ],
+      "start": "2026-12-01T01:45:17.984630+00:00",
+      "end": "2026-12-01T01:45:18.904761+00:00",
+      "exitStatus": 1,
+      "fullStdoutStderrPreserved": true,
+      "fixturePath": null,
+      "fixtureSha256": null,
+      "launchRecordedFixtureSha256": null,
+      "qualification": "Exact original bytes overwritten/unavailable; missing fixture MTF packet and wrong regime config setup.",
+      "recordedObservationErrors": [
+        {
+          "name": "tied_direction_candidates",
+          "error": "TypeError: Cannot read properties of undefined (reading 'confluence')\n    at StrategyOrchestrator._getMtfConfluenceForEvaluation (/opt/ogzprime/OGZPMLV2/core/StrategyOrchestrator.js:1004:57)\n    at StrategyOrchestrator.evaluate (/opt/ogzprime/OGZPMLV2/core/StrategyOrchestrator.js:2784:12)\n    at select (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/decision-boundaries.cjs:34:15)\n    at /opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/decision-boundaries.cjs:38:11\n    at run (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/decision-boundaries.cjs:12:43)\n    at Object.<anonymous> (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/decision-boundaries.cjs:36:1)\n    at Module._compile (node:internal/modules/cjs/loader:1705:14)\n    at Module._extensions..js (node:internal/modules/cjs/loader:1838:10)\n    at Module.load (node:internal/modules/cjs/loader:1441:32)\n    at Module._load (node:internal/modules/cjs/loader:1263:12)"
+        },
+        {
+          "name": "orb_producer_and_selection_output",
+          "error": "TypeError: Cannot read properties of undefined (reading 'confluence')\n    at StrategyOrchestrator._getMtfConfluenceForEvaluation (/opt/ogzprime/OGZPMLV2/core/StrategyOrchestrator.js:1004:57)\n    at StrategyOrchestrator.evaluate (/opt/ogzprime/OGZPMLV2/core/StrategyOrchestrator.js:2784:12)\n    at select (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/decision-boundaries.cjs:34:15)\n    at /opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/decision-boundaries.cjs:53:16\n    at run (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/decision-boundaries.cjs:12:43)\n    at Object.<anonymous> (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/decision-boundaries.cjs:49:1)\n    at Module._compile (node:internal/modules/cjs/loader:1705:14)\n    at Module._extensions..js (node:internal/modules/cjs/loader:1838:10)\n    at Module.load (node:internal/modules/cjs/loader:1441:32)\n    at Module._load (node:internal/modules/cjs/loader:1263:12)"
+        }
+      ]
+    },
+    {
+      "path": "decision-boundaries-run-3.json",
+      "sha256": "72e71c7a2027e7b474defcb2d44b1cc1b63eae07bfc099309ff0f601af449c38",
+      "command": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/decision-boundaries.cjs",
+        "--",
+        "node",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/decision-boundaries.cjs"
+      ],
+      "start": "2026-12-01T01:45:38.038832+00:00",
+      "end": "2026-12-01T01:45:38.970468+00:00",
+      "exitStatus": 0,
+      "fullStdoutStderrPreserved": true,
+      "fixturePath": null,
+      "fixtureSha256": null,
+      "launchRecordedFixtureSha256": null,
+      "qualification": "Exact original bytes overwritten/unavailable; wrong candidate-list injection and weak regime input; exit0 not intended-test success.",
+      "recordedObservationErrors": []
+    },
+    {
+      "path": "decision-boundaries-run-4.json",
+      "sha256": "0f32e2fdc79588470faea80196ec795fc1da0e0ef1c34c4db0b14af8aca18e14",
+      "command": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/decision-boundaries.cjs",
+        "--",
+        "node",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/decision-boundaries.cjs"
+      ],
+      "start": "2026-12-01T01:46:04.602519+00:00",
+      "end": "2026-12-01T01:46:05.433706+00:00",
+      "exitStatus": 0,
+      "fullStdoutStderrPreserved": true,
+      "fixturePath": "fixtures/decision-boundaries.cjs",
+      "fixtureSha256": "f726817dd6a823ac9c6737452c993c8198ba3d1a57055c646380bfa5994a88b3",
+      "launchRecordedFixtureSha256": null,
+      "qualification": "Current run4 fixture; hash captured at final inventory, not launch.",
+      "recordedObservationErrors": []
+    },
+    {
+      "path": "decision-state-boundaries-run-1.json",
+      "sha256": "8bd399f27412783521ac52d395ed32932cadc3caa3b4bf8eb23bc5867bc6da46",
+      "command": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/decision-state-boundaries.cjs",
+        "--",
+        "node",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/decision-state-boundaries.cjs"
+      ],
+      "start": "2026-12-01T01:53:45.893165+00:00",
+      "end": "2026-12-01T01:53:47.003645+00:00",
+      "exitStatus": 1,
+      "fullStdoutStderrPreserved": true,
+      "fixturePath": "fixtures/decision-state-boundaries-v1.cjs",
+      "fixtureSha256": "f7f972c56155445e0fedb96ff7886a203f6fbf9ee01a74a16d9c0eef8e98ec38",
+      "launchRecordedFixtureSha256": null,
+      "qualification": "Exact original snapshot copied before correction; hash at final inventory. Wrong BreakRetest key and initial SMS time outside intended window.",
+      "recordedObservationErrors": [
+        {
+          "name": "battle_zone_distinct_candles",
+          "error": "TypeError: Cannot read properties of undefined (reading 'minimumHistoryBars')\n    at BreakAndRetest._update (/opt/ogzprime/OGZPMLV2/modules/BreakAndRetest.js:84:55)\n    at BreakAndRetest.update (/opt/ogzprime/OGZPMLV2/modules/BreakAndRetest.js:78:46)\n    at /opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/decision-state-boundaries.cjs:40:18\n    at run (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/decision-state-boundaries.cjs:16:86)\n    at Object.<anonymous> (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/decision-state-boundaries.cjs:35:1)\n    at Module._compile (node:internal/modules/cjs/loader:1705:14)\n    at Module._extensions..js (node:internal/modules/cjs/loader:1838:10)\n    at Module.load (node:internal/modules/cjs/loader:1441:32)\n    at Module._load (node:internal/modules/cjs/loader:1263:12)\n    at TracingChannel.traceSync (node:diagnostics_channel:328:14)"
+        }
+      ]
+    },
+    {
+      "path": "decision-state-boundaries-run-2.json",
+      "sha256": "36dec05ec98a5496668268969aaf57fa51ff142e7ee987bc3beb8816767820ab",
+      "command": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/decision-state-boundaries.cjs",
+        "--",
+        "node",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/decision-state-boundaries.cjs"
+      ],
+      "start": "2026-12-01T01:54:14.012836+00:00",
+      "end": "2026-12-01T01:54:14.932518+00:00",
+      "exitStatus": 0,
+      "fullStdoutStderrPreserved": true,
+      "fixturePath": "fixtures/decision-state-boundaries.cjs",
+      "fixtureSha256": "ec7cf318f399647894dfd0522863a3e2a90604c0ada76d675a9b3bdd15ff5b52",
+      "launchRecordedFixtureSha256": "ec7cf318f399647894dfd0522863a3e2a90604c0ada76d675a9b3bdd15ff5b52",
+      "qualification": "Hash at launch; corrected setup; injected detector boundary and reduced retention qualified.",
+      "recordedObservationErrors": []
+    },
+    {
+      "path": "decision-input-contracts-run-1.json",
+      "sha256": "f6ae12da67bc46ae8380447757864b42d6417a30bacace389c508c196c313554",
+      "command": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/decision-input-contracts.cjs",
+        "--",
+        "node",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/decision-input-contracts.cjs"
+      ],
+      "start": "2026-12-01T02:04:03.434253+00:00",
+      "end": "2026-12-01T02:04:04.339842+00:00",
+      "exitStatus": 0,
+      "fullStdoutStderrPreserved": true,
+      "fixturePath": "fixtures/decision-input-contracts.cjs",
+      "fixtureSha256": "0bc0b694a3bf059f2ad95c75a53763c071a4365c9b5b6061d14bc2d25fa8fe53",
+      "launchRecordedFixtureSha256": "0bc0b694a3bf059f2ad95c75a53763c071a4365c9b5b6061d14bc2d25fa8fe53",
+      "qualification": "Hash at launch; actual production methods with synthetic inputs.",
+      "recordedObservationErrors": []
+    },
+    {
+      "path": "source-structure-run-1.json",
+      "sha256": "53597f9718015c5590bd2fc98489a7c6a7b4bccc80ee27ffe49dbeb527081bd8",
+      "command": [
+        "python3",
+        "scripts/test-isolated.py",
+        "--fixture",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/source-structure.cjs",
+        "--",
+        "node",
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/fixtures/source-structure.cjs"
+      ],
+      "start": "2026-12-01T01:55:18.771430+00:00",
+      "end": "2026-12-01T01:55:21.333620+00:00",
+      "exitStatus": 0,
+      "fullStdoutStderrPreserved": true,
+      "fixturePath": "fixtures/source-structure.cjs",
+      "fixtureSha256": "52a40916478f71cb3e8bf073cb46dfa2ae7a14d90592bdf5a95cd06eb9dfc6c3",
+      "launchRecordedFixtureSha256": "52a40916478f71cb3e8bf073cb46dfa2ae7a14d90592bdf5a95cd06eb9dfc6c3",
+      "qualification": "Hash at launch; AST inventory, not full manual/dynamic call coverage.",
+      "recordedObservationErrors": []
+    }
+  ],
+  "fixtureFiles": [
+    {
+      "path": "fixtures/decision-boundaries.cjs",
+      "sha256": "f726817dd6a823ac9c6737452c993c8198ba3d1a57055c646380bfa5994a88b3",
+      "bytes": 6063
+    },
+    {
+      "path": "fixtures/decision-input-contracts.cjs",
+      "sha256": "0bc0b694a3bf059f2ad95c75a53763c071a4365c9b5b6061d14bc2d25fa8fe53",
+      "bytes": 4886
+    },
+    {
+      "path": "fixtures/decision-state-boundaries-v1.cjs",
+      "sha256": "f7f972c56155445e0fedb96ff7886a203f6fbf9ee01a74a16d9c0eef8e98ec38",
+      "bytes": 5558
+    },
+    {
+      "path": "fixtures/decision-state-boundaries.cjs",
+      "sha256": "ec7cf318f399647894dfd0522863a3e2a90604c0ada76d675a9b3bdd15ff5b52",
+      "bytes": 5548
+    },
+    {
+      "path": "fixtures/source-structure.cjs",
+      "sha256": "52a40916478f71cb3e8bf073cb46dfa2ae7a14d90592bdf5a95cd06eb9dfc6c3",
+      "bytes": 2727
+    }
+  ],
+  "externalPrimarySources": [
+    {
+      "url": "https://scikit-learn.org/stable/modules/calibration.html",
+      "use": "Reliability/proper scoring validation proposal; no OGZ probability result"
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html",
+      "use": "Ordering/gap/equally spaced caveat; irregular trade labels need explicit policy"
+    },
+    {
+      "url": "https://www.davidhbailey.com/dhbpapers/backtest-prob.pdf",
+      "use": "Experiment selection/inventory; no PBO computed/universal coefficients"
+    },
+    {
+      "url": "https://www.tradingview.com/support/solutions/43000634738-supertrend/",
+      "use": "Band reset recurrence reference, not trading policy authority"
+    }
+  ],
+  "excludedOperations": [
+    "real bank/state/journal/credential reads",
+    "broker/provider inference",
+    "PM2/runtime operations",
+    "Jest suite",
+    "dependency install",
+    "production/config edits",
+    "staging/commits/pushes",
+    "child agents"
+  ],
+  "reportIdentity": "Report and manifest SHA256 values in COMPLETION-RECEIPT.json avoid circular hashes.",
+  "artifactBuildNote": "Two metadata assembly attempts failed before writing a manifest: a nested observation result was a list, then a prose-extension assertion rejected parent-delivered nonproduction JSON/log/synthetic fixtures. Corrected extraction type check and nonproduction path qualification. No trading module imported, no tests rerun, no other worker artifact contents read."
+}
