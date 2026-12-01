@@ -1,3 +1,11 @@
+## 2026-12-01 — Make launch boundaries explicit in the research assignments
+
+- Request: Trey reinforced that the independent audit must cover everything needed to make the bot correct and launch, including complete topics and their connections rather than a narrow selection of files.
+- Change: extend the existing research dispatch, index and [requirements checklist](ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/REQUIREMENTS-COVERAGE.md) with explicit deployment/service ownership, fault-reporting consumers, existing customer purchase/access routes and public/control authentication boundaries. Each seat must distinguish examined and unexamined paths, correct behavior, conditional findings and unresolved policy. Active agents received the coverage instruction without peer diagnoses.
+- Review/evidence: rechecked the user-authored walk and later Stop 11 addition; bounded source inventories locate the existing ecosystem, dashboard-session authentication, public customer pages and Stripe checkout/status handlers. These inventories establish areas to trace, not their correctness. The checkout service is public/stripe-checkout.js, as named by ecosystem.config.js; a guessed ogzprime-stripe.js search target was absent and supplied no evidence.
+- Limits: this clarifies research scope and ownership. It does not invent a licensing/customer architecture, require a feature merely because it is absent, claim external billing or public endpoint verification, or close any launch requirement. Source review and isolated diagnostics remain separate from later live acceptance.
+- Delivery/runtime: documentation only, with all inherited source and changelog bytes preserved. No production/config/state edit, real customer/broker/provider request, dependency upgrade, paid review, new test suite or PM2 operation. No Mercury call is required for the prose-only scope record.
+
 ## 2026-12-01 — Reconcile the earlier Hermes trace with current source
 
 - Problem: the November 18 Stop 3 report contains historical observations that must be checked before being treated as current defects or duplicate repair requests. Read its complete 332 lines and preserve its source identity and original limits.

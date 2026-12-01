@@ -27,11 +27,13 @@ Each topic is examined in full, including its own producers, callers, consumers,
 | Learning | Pattern production/retrieval/outcomes, five bank categories, harvesting, PID and actual decision influence | Stop 9 | Alignment and supplemental references parent-verified; independent topic research released |
 | TRAI | Context production, retrieval/tools, model path, decision correlation, learning and truthful explanations | Stop 10 | Queued |
 | Backtest | Historical execution parity, event time, execution assumptions, input/run/results, job ownership and isolation | Stop 11 historical execution | Queued |
-| Frontend | Main website, dashboard, command center, authentication/settings, controls, backtest UI and truthful public surfaces | Stop 11 application surfaces | Queued |
-| Boot and configuration | Startup/process ownership, canonical configuration provenance, settings activation, profile/scope and paper-on-boot | Stop 1 | Queued |
+| Frontend | Main website, dashboard, command center, authentication/settings, controls, backtest UI, existing purchase/access routes and truthful public surfaces | Stop 11 application surfaces and launch boundaries | Queued |
+| Boot and configuration | Startup/process ownership, canonical configuration provenance, settings activation, profile/scope, paper-on-boot and deployment/service ownership | Stop 1 and launch operations | Queued |
 | Market data | Broker-native timeframe intake, symbol/scope, history/live ownership, timing/completeness, recovery and dashboard delivery | Stop 2 | Queued |
 
 Three fresh agents can work concurrently alongside the parent. Queued topics receive fresh independent seats as slots become available. Required alignment is completed before each topic is released. A subsequent evidence challenge may reuse an aligned seat after the independent report is fixed in the record.
+
+Trey reinforced that the audit must cover what is needed to make the bot correct and launch, rather than narrowly selected modules. Every seat must identify its examined and unexamined boundaries, including alternate paths, customer/account/profile differences, interruptions and recording/display consumers. Frontend owns existing purchase/access routes and public authentication/secret boundaries; Boot owns actual deployment/service/dependency ownership; Reconciliation owns actionable fault/recovery reporting. Shared interfaces receive comparison after independent freezes. The parent's requirements checklist now names these launch boundaries. An absent product capability is recorded with the promise or caller requiring it, not silently turned into a new feature request.
 
 The [alignment coverage correction](ALIGNMENT-COVERAGE-CORRECTION.md) records four reference reads missing from the first wave's accepted receipts and six unlinked archive members omitted from its inventory. Supplemental checks for those three completed seats remain queued; their original reports are preserved with that process limitation. The next wave completed the four references before release. The dispatch now names them explicitly and requires the complete non-postponed archive inventory.
 
