@@ -1,0 +1,13 @@
+{
+  "createdUtc": "2026-12-01T23:11:56.414036+00:00",
+  "scope": "Source/official-doc preparation only; no trading imports, tests, probes, market-data download, credential values, runtime/state/bank access, source/config changes, git mutations or agents.",
+  "priorExposure": "Earlier native/Matrix/CSV reviews and frozen historical inventory; retained and not described as blind. No prior findings or other agent reports opened in this task.",
+  "searchDisclosure": [
+    "Initial rg searched scripts/tools/core/foundation/public and an absent adapters directory; rg reported that missing path. Later bounded pinned AlpacaAdapter excerpts traced the named feed/adjustment owner only; no broker/runtime audit followed.",
+    "Initial working-tree rg exposed matching lines from the concurrent CSV parser amendment; all intake claims use the pinned committed HTML instead.",
+    "Filename and symbol/profile/source-string exposure came from current tracked source; no broad private filename inventory or historical payload contents were read in this task.",
+    "Parent pointed to canonical feed/adjustment owners before the source freeze. Their committed locations differ from working line numbers; both committed values and selected inherited values were compared, with source consumers read. The draft missing-feed item was corrected before freeze."
+  ],
+  "truncationRecovery": "CONFIG-PROJECTION.json display exceeded the terminal budget because profile override-key lists were long. The complete projection remains local-only, unchanged; all relevant profile names/launch profiles/counts, fee applicability and grid dimensions were recovered in a small bounded display and CONFIG-SUMMARY.json. The printed ConfigLoader source ranges followed the truncated projection and were visible completely. No full manual read of every config profile override is claimed. A metadata-generation output lost across compaction was recovered by checking all generated files, parsing their JSON and printing compact keys/hashes; no incomplete generation is assumed.",
+  "templateLimit": "Shell/Python command blocks in PLAN.md were authored and manually checked as source-derived templates but were not executed or syntax/runtime tested. Missing parameters and offline-source/bootstrap/output-capture prerequisites remain explicit."
+}

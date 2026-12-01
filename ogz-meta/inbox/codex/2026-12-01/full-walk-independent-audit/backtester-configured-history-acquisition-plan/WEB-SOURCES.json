@@ -1,0 +1,23 @@
+{
+  "readAtUtc": "2026-12-01T23:11:56.413870+00:00",
+  "method": "Official broker documentation via web tool only; no market-data API request, credentials, source parameters or proprietary code transmitted. Generic search terms and documentation URLs only.",
+  "queries": [
+    "site:docs.alpaca.markets reference stockbars timeframe next_page_token limit end start historical stock bars",
+    "site:docs.alpaca.markets market data stock daily bars New York timezone daily aggregation extended hours"
+  ],
+  "citedSources": [
+    {
+      "url": "https://docs.alpaca.markets/us/reference/stockbars",
+      "title": "Alpaca historical stock bars",
+      "usedFor": "Native request frame vocabulary, inclusive request bounds, pagination limits/tokens, asof behavior.",
+      "readScope": "Rendered endpoint documentation, lines 24-229; no Try It/API action."
+    },
+    {
+      "url": "https://docs.alpaca.markets/us/docs/market-data-faq",
+      "title": "Alpaca Market Data FAQ",
+      "usedFor": "Credential role distinctions, feed/access qualifications, New York daily-bar and eligible-trade semantics.",
+      "readScope": "Relevant authentication/feed and aggregation sections, including lines 31-60,72-132,266-359. Other rendered page sections were incidentally exposed but are not conclusions."
+    }
+  ],
+  "qualification": "URLs and access time identify the consulted official documentation. No claim of hashing the original live web-page bytes. Limited paraphrases; no long quotations."
+}

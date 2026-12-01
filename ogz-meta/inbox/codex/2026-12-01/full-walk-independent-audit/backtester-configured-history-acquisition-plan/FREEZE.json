@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "frozenUtc": "2026-12-01T23:20:22.988429+00:00",
+  "status": "preparation_complete_not_executed",
+  "sourceCommit": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+  "sourceTree": "af6d1096e9ffb2202d312ba9afd94a825c1b1d7c",
+  "sourceConclusion": "SOURCE-CONCLUSION.md",
+  "plan": "PLAN.md",
+  "manifest": "MANIFEST.md",
+  "deliverableArtifacts": [
+    {
+      "path": "SOURCE-CONCLUSION.md",
+      "bytes": 13339,
+      "sha256": "dd10cb396265250550e56b6d892c803284b19e597562ba444ee02c9c4fc5f1b2"
+    },
+    {
+      "path": "PLAN.md",
+      "bytes": 19325,
+      "sha256": "8379b177b7e34e5b1d14c1116766de045916efd6d92793b0a34b978c6ebd2f77"
+    },
+    {
+      "path": "ALIGNMENT-CONTINUITY.json",
+      "bytes": 5072,
+      "sha256": "aac59ed4734f54b764aaf9c8c2ab17762c050ba95da032e9837c60b7ed7f19c0"
+    },
+    {
+      "path": "SOURCE-READS.jsonl",
+      "bytes": 14726,
+      "sha256": "d4aa641d50f84b0e272edc418610929e65fe77f09f454f8fed4e4d57557be546"
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "bytes": 17277,
+      "sha256": "9028ea0ca80a770cd8b2e8fc2b66716a6f9f88363ac71f35801888f90f772bc4"
+    },
+    {
+      "path": "CONFIG-SUMMARY.json",
+      "bytes": 4424,
+      "sha256": "96696dba72ae3338065a31834076e4bfc0bed60cbc245fb968496c95da4fc7c7"
+    },
+    {
+      "path": "WEB-SOURCES.json",
+      "bytes": 1496,
+      "sha256": "3f26dc17b8aa82bdbdc08e95a7544c7132e039e51368dbad2c61a984c37199b0"
+    },
+    {
+      "path": "READ-LIMITS.json",
+      "bytes": 2324,
+      "sha256": "61a5c7ba595f700a3ef3fa5493dcf744cee1726b616f8dcc991d99cd56230938"
+    },
+    {
+      "path": "FINAL-BOUNDARY.json",
+      "bytes": 14264,
+      "sha256": "a4b00b3b4db95a179ce503a4da261274623ad052bf4f9173a1aa9e2c012790c2"
+    },
+    {
+      "path": "MANIFEST.md",
+      "bytes": 3525,
+      "sha256": "9c919663778a7c8abd322528197265721588b73a59c81e2a0634eb0ea3a5fba7"
+    }
+  ],
+  "localOnlySupportingArtifacts": [
+    {
+      "path": "CONFIG-PROJECTION.json",
+      "bytes": 41725,
+      "sha256": "0a29c8d18d65509a87d5537d9c04f69a76d21ae304e5fe057de6c41847883494"
+    }
+  ],
+  "deliverableBytesExcludingFreeze": 95772,
+  "verification": "Source reads, operating/source hash continuity and primary-document research only. No acquisition, imports/tests, runtime acceptance, providers or commands in PLAN.md executed. JSON/JSONL artifact parsing here checks record serialization only.",
+  "deliveryBoundary": "Parent review and separate documentation delivery. Existing freezes and production/config source preserved; no git mutations by this task. CONFIG-PROJECTION.json remains local-only."
+}

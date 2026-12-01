@@ -1,0 +1,22 @@
+# Parent assessment of configured-history preparation
+
+The [plan](PLAN.md) identifies an existing acquisition and production-replay route for all five configured stocks and seven native frames. It does not establish that a new dataset exists, that provider access succeeds or that full configured acceptance has passed. No command template was executed.
+
+The parent read the complete plan, source conclusion and custody manifest; verified the ten frozen deliverables and separately preserved local-only projection; checked all 25 source identities against `c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3`; and inspected the current canonical feed/adjustment owners. The CSV delivery advanced HEAD to `f4f92ee6cdd515f8bec2ef5ba63de33e9d2b3b56` after this preparation. Its page change does not alter the acquisition or runner source, and this packet remains pinned to its actual source basis.
+
+The parent identified already-existing IEX/raw settings during preparation. The investigator then traced `broker.alpacaHistorical` and `tooling.stockDownload` and corrected its draft before freezing. These are existing historical-data settings, not an unanswered new feed decision. Dashboard IEX/split has a separate owner. The standalone Python downloader has its own SIP/raw defaults; the plan supplies IEX/raw explicitly. That distinction is recorded, not repaired by editing any configuration or downloader. Relevant six working-tree values match their pinned counterparts despite other inherited changes in those files.
+
+The provider interface supports the seven requested frames, pagination and explicit feed/adjustment selection. The parent checked the primary [historical-bars documentation](https://docs.alpaca.markets/us/reference/stockbars) and [aggregation/authentication FAQ](https://docs.alpaca.markets/us/docs/market-data-faq). These establish interface semantics, not account entitlement, historical completeness or actual performance. The request template has no silent data-source substitution or local candle aggregation.
+
+The important remaining execution boundaries are concrete:
+
+- Select the historical period and intended evaluation question. Consumer-specific maturity is not one universal bar count. Supplied warmup bars currently participate in replay and can create positions, so whole-run P&L cannot be labeled as a later evaluation-only period.
+- Select the credential source, request scope and new private fixture destination before acquisition. No credentials were read and no API bill or access condition is assumed. File counts are not storage estimates.
+- Inspect all actual retrieval receipts before building the 35-stream descriptor. `coverageUnknown` remains unknown; pagination success does not prove session/calendar coverage or readiness for every enabled strategy. The older stock downloader's omitted pagination is documented, not silently used for this plan.
+- Check daily interval meaning against the replay's fixed-duration contract. This plan neither proves an actual failing stock period nor authorizes the separate candidate that also touches live broker code.
+- Restore the selected source/configuration bytes inside the mandatory isolation environment, supply an already-reviewed synthetic offline bootstrap and preserve output before the sandbox is removed. Inherited working files are not silently accepted as the committed source.
+- Select the applicable fee/experiment profile explicitly. A full `backtest-all` run and a Matrix solo/parameter experiment answer different questions. Existing Matrix commands expand into multiple cells; no nonexistent single-worker or dry-run switch is promised.
+
+The command blocks are source-derived templates with prerequisites, not a rehearsed one-click acceptance procedure or a claim of additional operator approvals. Their shell/API request deadlines do not wrap or terminate trading replays. Choosing a supported later action must follow existing session authority; the investigator's read-only assignment is not a new blanket rule against parent execution.
+
+The frozen metadata is retained as one reviewed documentation change. No new test, provider request, replay, real state/bank/journal read, production/config edit, PM2 operation, paid-model call or branch action occurred. Existing packets and the local-only `CONFIG-PROJECTION.json` remain untouched. See [parent identity checks](PARENT-VALIDATION.json) and the original [source/date/retention manifest](MANIFEST.md).

@@ -1,0 +1,569 @@
+{
+  "createdUtc": "2026-12-01T23:18:06.829378+00:00",
+  "sourceCommit": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+  "sourceTree": "af6d1096e9ffb2202d312ba9afd94a825c1b1d7c",
+  "headAtManifest": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+  "branch": "codex/archive-legacy-env",
+  "files": [
+    {
+      "path": "scripts/fetch-stock-data.js",
+      "ref": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+      "sha256": "5623f30bdafad8a3f1989b2cd0e8661c9d88f75abdbb50302a86508d501d7f14",
+      "readRanges": [
+        [
+          1,
+          262
+        ]
+      ],
+      "readingQualifications": [],
+      "workingSha256Observations": [
+        "5623f30bdafad8a3f1989b2cd0e8661c9d88f75abdbb50302a86508d501d7f14"
+      ],
+      "bytes": 9240,
+      "lines": 262,
+      "currentWorkingSha256": "5623f30bdafad8a3f1989b2cd0e8661c9d88f75abdbb50302a86508d501d7f14",
+      "workingMatchesPinned": true
+    },
+    {
+      "path": "scripts/fetch-historical-candles.js",
+      "ref": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+      "sha256": "ccd2ec52d7b46adc0cc311b415be812844ad50fefdd704d706c2e3a38888c1f7",
+      "readRanges": [
+        [
+          1,
+          140
+        ]
+      ],
+      "readingQualifications": [],
+      "workingSha256Observations": [
+        "ccd2ec52d7b46adc0cc311b415be812844ad50fefdd704d706c2e3a38888c1f7"
+      ],
+      "bytes": 4488,
+      "lines": 140,
+      "currentWorkingSha256": "ccd2ec52d7b46adc0cc311b415be812844ad50fefdd704d706c2e3a38888c1f7",
+      "workingMatchesPinned": true
+    },
+    {
+      "path": "tools/fetch-candles.py",
+      "ref": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+      "sha256": "18aa669f7f32f38d0e3ee4d2c530e65c06eba72d5522ad88c8fe4dc455306bba",
+      "readRanges": [
+        [
+          1,
+          785
+        ]
+      ],
+      "readingQualifications": [],
+      "workingSha256Observations": [
+        "18aa669f7f32f38d0e3ee4d2c530e65c06eba72d5522ad88c8fe4dc455306bba"
+      ],
+      "bytes": 40098,
+      "lines": 785,
+      "currentWorkingSha256": "18aa669f7f32f38d0e3ee4d2c530e65c06eba72d5522ad88c8fe4dc455306bba",
+      "workingMatchesPinned": true
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "ref": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+      "sha256": "df9016ea62a5faf74907867007bdba9022f0ee013efb2c6f1c7a611e9f7e0579",
+      "readRanges": [
+        [
+          1,
+          96
+        ],
+        [
+          220,
+          747
+        ],
+        [
+          870,
+          947
+        ],
+        [
+          1113,
+          1347
+        ]
+      ],
+      "readingQualifications": [],
+      "workingSha256Observations": [
+        "df9016ea62a5faf74907867007bdba9022f0ee013efb2c6f1c7a611e9f7e0579"
+      ],
+      "bytes": 61015,
+      "lines": 1347,
+      "currentWorkingSha256": "df9016ea62a5faf74907867007bdba9022f0ee013efb2c6f1c7a611e9f7e0579",
+      "workingMatchesPinned": true
+    },
+    {
+      "path": "tools/backtest-worker-env.js",
+      "ref": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+      "sha256": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+      "readRanges": [
+        [
+          1,
+          240
+        ]
+      ],
+      "readingQualifications": [],
+      "workingSha256Observations": [
+        "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293"
+      ],
+      "bytes": 10136,
+      "lines": 240,
+      "currentWorkingSha256": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+      "workingMatchesPinned": true
+    },
+    {
+      "path": "scripts/test-isolated.py",
+      "ref": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "readRanges": [
+        [
+          1,
+          114
+        ]
+      ],
+      "readingQualifications": [],
+      "workingSha256Observations": [
+        "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+      ],
+      "bytes": 6207,
+      "lines": 114,
+      "currentWorkingSha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "workingMatchesPinned": true
+    },
+    {
+      "path": "tools/tuning-profiles.js",
+      "ref": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+      "sha256": "0dfd1d884d7e317f08bf785474769a9d7a96dbd292ce682bee909b0f0a3d813d",
+      "readRanges": [
+        [
+          1,
+          39
+        ]
+      ],
+      "readingQualifications": [],
+      "workingSha256Observations": [
+        "0dfd1d884d7e317f08bf785474769a9d7a96dbd292ce682bee909b0f0a3d813d"
+      ],
+      "bytes": 1239,
+      "lines": 39,
+      "currentWorkingSha256": "0dfd1d884d7e317f08bf785474769a9d7a96dbd292ce682bee909b0f0a3d813d",
+      "workingMatchesPinned": true
+    },
+    {
+      "path": "tools/fee-profiles.js",
+      "ref": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+      "sha256": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283",
+      "readRanges": [
+        [
+          1,
+          50
+        ]
+      ],
+      "readingQualifications": [],
+      "workingSha256Observations": [
+        "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283"
+      ],
+      "bytes": 1456,
+      "lines": 50,
+      "currentWorkingSha256": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283",
+      "workingMatchesPinned": true
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "ref": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "readRanges": [
+        [
+          1,
+          245
+        ],
+        [
+          286,
+          388
+        ],
+        [
+          440,
+          533
+        ]
+      ],
+      "readingQualifications": [],
+      "workingSha256Observations": [
+        "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b"
+      ],
+      "bytes": 45234,
+      "lines": 830,
+      "currentWorkingSha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "workingMatchesPinned": true
+    },
+    {
+      "path": "public/command-center.html",
+      "ref": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+      "sha256": "f04a5c2a895fc07b4861bc0d179782443c7dfcea477958eecf8d90bc8a8f5021",
+      "readRanges": [
+        [
+          180,
+          250
+        ],
+        [
+          755,
+          790
+        ]
+      ],
+      "readingQualifications": [],
+      "workingSha256Observations": [
+        "ebe1634ed6905d02d23a383df017b0bf3cbeb01c4fdcd37e45e281d266a5ef58"
+      ],
+      "bytes": 48345,
+      "lines": 806,
+      "currentWorkingSha256": "ebe1634ed6905d02d23a383df017b0bf3cbeb01c4fdcd37e45e281d266a5ef58",
+      "workingMatchesPinned": false
+    },
+    {
+      "path": "config/settings.json",
+      "ref": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+      "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+      "readRanges": [
+        [
+          419,
+          488
+        ],
+        [
+          3845,
+          3911
+        ]
+      ],
+      "readingQualifications": [
+        "Complete JSON parse; selected noncredential execution, frame and tooling/profile keys only displayed"
+      ],
+      "workingSha256Observations": [
+        "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae"
+      ],
+      "bytes": 137656,
+      "lines": 3964,
+      "currentWorkingSha256": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae",
+      "workingMatchesPinned": false
+    },
+    {
+      "path": "config/internals.json",
+      "ref": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+      "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "readRanges": [
+        [
+          954,
+          990
+        ],
+        [
+          1090,
+          1140
+        ],
+        [
+          1277,
+          1313
+        ],
+        [
+          1410,
+          1470
+        ]
+      ],
+      "readingQualifications": [
+        "Complete JSON parse; selected noncredential execution, frame and tooling/profile keys only displayed"
+      ],
+      "workingSha256Observations": [
+        "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b"
+      ],
+      "bytes": 104109,
+      "lines": 2949,
+      "currentWorkingSha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "workingMatchesPinned": false
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "ref": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+      "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+      "readRanges": [
+        [
+          612,
+          661
+        ],
+        [
+          770,
+          855
+        ],
+        [
+          899,
+          1029
+        ],
+        [
+          1645,
+          1667
+        ],
+        [
+          1834,
+          1877
+        ],
+        [
+          2295,
+          2335
+        ]
+      ],
+      "readingQualifications": [],
+      "workingSha256Observations": [
+        "9b6c17b32d32b958b1832704fb96788e471d9f8e1aa9ddb60493fc51048f50eb"
+      ],
+      "bytes": 270380,
+      "lines": 4706,
+      "currentWorkingSha256": "9b6c17b32d32b958b1832704fb96788e471d9f8e1aa9ddb60493fc51048f50eb",
+      "workingMatchesPinned": false
+    },
+    {
+      "path": "core/CandleAggregator.js",
+      "ref": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+      "sha256": "905ebcd54e300cf3679d250e2e4c3ba93114f62ccf0325a47bc2177807f91a8a",
+      "readRanges": [
+        [
+          1,
+          75
+        ],
+        [
+          220,
+          230
+        ]
+      ],
+      "readingQualifications": [],
+      "workingSha256Observations": [
+        "905ebcd54e300cf3679d250e2e4c3ba93114f62ccf0325a47bc2177807f91a8a"
+      ],
+      "bytes": 6600,
+      "lines": 230,
+      "currentWorkingSha256": "905ebcd54e300cf3679d250e2e4c3ba93114f62ccf0325a47bc2177807f91a8a",
+      "workingMatchesPinned": true
+    },
+    {
+      "path": "tools/strategy-lab.js",
+      "ref": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+      "sha256": "752ee957474375f4060e43348abab18f6352a755c79400da1ed0851f920e330d",
+      "readRanges": [
+        [
+          536,
+          590
+        ]
+      ],
+      "readingQualifications": [],
+      "workingSha256Observations": [
+        "752ee957474375f4060e43348abab18f6352a755c79400da1ed0851f920e330d"
+      ],
+      "bytes": 22489,
+      "lines": 600,
+      "currentWorkingSha256": "752ee957474375f4060e43348abab18f6352a755c79400da1ed0851f920e330d",
+      "workingMatchesPinned": true
+    },
+    {
+      "path": "run-empire-v2.js",
+      "ref": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+      "sha256": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+      "readRanges": [
+        [
+          110,
+          134
+        ],
+        [
+          1458,
+          1495
+        ],
+        [
+          3635,
+          3655
+        ]
+      ],
+      "readingQualifications": [
+        "Search matches only: BacktestRunner/runBacktest/backtestRunner/ConfigLoader load/.run("
+      ],
+      "workingSha256Observations": [
+        "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e"
+      ],
+      "bytes": 190903,
+      "lines": 4049,
+      "currentWorkingSha256": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+      "workingMatchesPinned": true
+    },
+    {
+      "path": "tools/backtest-matrix.py",
+      "ref": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+      "sha256": "172a4cf4627adbdebe4b9d13c0c81a657e6f2c83f214831e118151459daa98b1",
+      "readRanges": [
+        [
+          198,
+          250
+        ],
+        [
+          672,
+          715
+        ]
+      ],
+      "readingQualifications": [],
+      "workingSha256Observations": [
+        "172a4cf4627adbdebe4b9d13c0c81a657e6f2c83f214831e118151459daa98b1"
+      ],
+      "bytes": 44566,
+      "lines": 745,
+      "currentWorkingSha256": "172a4cf4627adbdebe4b9d13c0c81a657e6f2c83f214831e118151459daa98b1",
+      "workingMatchesPinned": true
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "ref": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+      "sha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+      "readRanges": [
+        [
+          1320,
+          1353
+        ]
+      ],
+      "readingQualifications": [],
+      "workingSha256Observations": [
+        "80b2458a86a02685ff6206b981fde1cf5576699fbed3fd4d15ff75ae2488f5e7"
+      ],
+      "bytes": 102611,
+      "lines": 2328,
+      "currentWorkingSha256": "80b2458a86a02685ff6206b981fde1cf5576699fbed3fd4d15ff75ae2488f5e7",
+      "workingMatchesPinned": false
+    },
+    {
+      "path": "modules/MultiTimeframeAdapter.js",
+      "ref": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+      "sha256": "18fb966ad5e34782e24e7bc86e9b020f5a7cc647f2937ef57ec6c54a00f36e0a",
+      "readRanges": [
+        [
+          270,
+          299
+        ]
+      ],
+      "readingQualifications": [],
+      "workingSha256Observations": [
+        "18fb966ad5e34782e24e7bc86e9b020f5a7cc647f2937ef57ec6c54a00f36e0a"
+      ],
+      "bytes": 21525,
+      "lines": 519,
+      "currentWorkingSha256": "18fb966ad5e34782e24e7bc86e9b020f5a7cc647f2937ef57ec6c54a00f36e0a",
+      "workingMatchesPinned": true
+    },
+    {
+      "path": "modules/MADynamicSR.js",
+      "ref": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+      "sha256": "3ffcd8c3eb4b06520f2567848b42bdd9d50cc4d8852bcf0230e8519d354cee1a",
+      "readRanges": [
+        [
+          304,
+          307
+        ]
+      ],
+      "readingQualifications": [],
+      "workingSha256Observations": [
+        "3ffcd8c3eb4b06520f2567848b42bdd9d50cc4d8852bcf0230e8519d354cee1a"
+      ],
+      "bytes": 39770,
+      "lines": 1171,
+      "currentWorkingSha256": "3ffcd8c3eb4b06520f2567848b42bdd9d50cc4d8852bcf0230e8519d354cee1a",
+      "workingMatchesPinned": true
+    },
+    {
+      "path": "modules/EMATrendRetest.js",
+      "ref": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+      "sha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+      "readRanges": [
+        [
+          184,
+          201
+        ]
+      ],
+      "readingQualifications": [],
+      "workingSha256Observations": [
+        "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3"
+      ],
+      "bytes": 12569,
+      "lines": 346,
+      "currentWorkingSha256": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3",
+      "workingMatchesPinned": false
+    },
+    {
+      "path": "modules/RSI2MeanReversion.js",
+      "ref": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+      "sha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+      "readRanges": [
+        [
+          103,
+          116
+        ]
+      ],
+      "readingQualifications": [],
+      "workingSha256Observations": [
+        "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f"
+      ],
+      "bytes": 6912,
+      "lines": 189,
+      "currentWorkingSha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+      "workingMatchesPinned": false
+    },
+    {
+      "path": "modules/TimeSeriesMomentum.js",
+      "ref": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+      "sha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+      "readRanges": [
+        [
+          87,
+          97
+        ]
+      ],
+      "readingQualifications": [],
+      "workingSha256Observations": [
+        "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367"
+      ],
+      "bytes": 7525,
+      "lines": 176,
+      "currentWorkingSha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+      "workingMatchesPinned": false
+    },
+    {
+      "path": "brokers/AlpacaAdapter.js",
+      "ref": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+      "sha256": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+      "readRanges": [
+        [
+          697,
+          740
+        ],
+        [
+          1058,
+          1086
+        ],
+        [
+          1281,
+          1309
+        ]
+      ],
+      "readingQualifications": [],
+      "workingSha256Observations": [],
+      "bytes": 61647,
+      "lines": 1364,
+      "currentWorkingSha256": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+      "workingMatchesPinned": true
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "ref": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+      "sha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+      "readRanges": [],
+      "readingQualifications": [
+        "Search operation only; no matching source excerpts read in this task."
+      ],
+      "workingSha256Observations": [],
+      "bytes": 97137,
+      "lines": 2389,
+      "currentWorkingSha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "workingMatchesPinned": false
+    }
+  ],
+  "qualification": "Current committed-source trace, not a review of inherited working changes or the concurrent CSV repair. Ranges are complete unless a reading qualification says search/parse-only. The oversized config projection was recovered as a bounded summary; it is not a full manual reading claim for all profile overrides.",
+  "parentLead": "Before freeze, parent identified canonical feed/adjustment ownership. Pinned source and selected working owner values were independently read; no author/peer report was opened."
+}

@@ -1,0 +1,191 @@
+{
+  "ref": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+  "execution": {
+    "broker": "alpaca",
+    "assetClass": "stocks",
+    "tradingPair": "TSLA",
+    "symbols": [
+      "TSLA",
+      "NVDA",
+      "COIN",
+      "MARA",
+      "RIOT"
+    ],
+    "candleTimeframe": "15m",
+    "candleSource": "live"
+  },
+  "observationFrames": [
+    "1m",
+    "5m",
+    "15m",
+    "30m",
+    "1h",
+    "4h",
+    "1d"
+  ],
+  "entryFrames": [
+    "1m",
+    "5m",
+    "15m",
+    "1h",
+    "4h"
+  ],
+  "defaultTuningProfile": "current-eval",
+  "matrixHarvestDefaults": {
+    "enabled": false,
+    "minTrades": 20,
+    "boostThreshold": 0.55,
+    "penaltyThreshold": 0.4
+  },
+  "tuningProfiles": {
+    "current-eval": {
+      "launchProfile": "backtest-all",
+      "overrideCount": 119
+    },
+    "backtest-masr": {
+      "launchProfile": "backtest-masr",
+      "overrideCount": 0
+    },
+    "backtest-rsi": {
+      "launchProfile": "backtest-rsi",
+      "overrideCount": 0
+    },
+    "ttp-5k-max": {
+      "launchProfile": "backtest-ttp-5k-max",
+      "overrideCount": 129
+    },
+    "trey-spec": {
+      "launchProfile": "backtest-trey-spec",
+      "overrideCount": 72
+    },
+    "legacy-wide": {
+      "launchProfile": "backtest-all",
+      "overrideCount": 117
+    }
+  },
+  "feeProfiles": {
+    "ttp_real": {
+      "assetClasses": [
+        "stocks"
+      ],
+      "overrideCount": 8
+    },
+    "zero": {
+      "assetClasses": [
+        "stocks"
+      ],
+      "overrideCount": 8
+    },
+    "crypto_placeholder": {
+      "assetClasses": [
+        "crypto"
+      ],
+      "overrideCount": 8
+    }
+  },
+  "matrixGridDimensions": {
+    "full": {
+      "confidenceCount": 8,
+      "stopLossCount": 13,
+      "tierPresetCount": 4,
+      "tierGridValueCount": 0,
+      "globalParamValueCounts": {},
+      "strategyParamNames": []
+    },
+    "quick": {
+      "confidenceCount": 3,
+      "stopLossCount": 3,
+      "tierPresetCount": 3,
+      "tierGridValueCount": 0,
+      "globalParamValueCounts": {},
+      "strategyParamNames": []
+    },
+    "exits": {
+      "confidenceCount": 1,
+      "stopLossCount": 8,
+      "tierPresetCount": 0,
+      "tierGridValueCount": 10,
+      "globalParamValueCounts": {},
+      "strategyParamNames": []
+    },
+    "conf": {
+      "confidenceCount": 12,
+      "stopLossCount": 1,
+      "tierPresetCount": 0,
+      "tierGridValueCount": 0,
+      "globalParamValueCounts": {
+        "orchestrator.mtfConfluenceService.minReadyTimeframes": 2
+      },
+      "strategyParamNames": [
+        "PropSafeEMAPullback",
+        "NoWickImbalance",
+        "SmartMoneySweep",
+        "OpeningRangeBreakout"
+      ]
+    }
+  },
+  "examplesFromSourceArithmetic": {
+    "RSI_conf_cells": 24,
+    "RSI_quick_cells": 27,
+    "execution": "not executed; generated-loop dimensions and current config only"
+  },
+  "maturityChecked": {
+    "entryWarmup": 15,
+    "mtfReadiness": 30,
+    "mtfSlowSma": 50,
+    "MADynamicSR": 225,
+    "EMATrendRetest": 207,
+    "RSI2MeanReversion": 202,
+    "TimeSeriesMomentum": 202,
+    "qualification": "Consumer-specific checked examples, not universal admission thresholds or exhaustive maturity certification."
+  },
+  "feedAdjustmentOwners": [
+    {
+      "path": "config/internals.json",
+      "owner": "broker.alpacaHistorical",
+      "feed": "iex",
+      "adjustment": "raw",
+      "readLines": [
+        962,
+        971
+      ],
+      "workingValuesMatch": true,
+      "consumer": "brokers/AlpacaAdapter.js:703-718"
+    },
+    {
+      "path": "config/internals.json",
+      "owner": "tooling.stockDownload",
+      "feed": "iex",
+      "adjustment": "raw",
+      "readLines": [
+        1285,
+        1295
+      ],
+      "workingValuesMatch": true,
+      "consumer": "foundation/ConfigLoader.js:631-655; scripts/fetch-stock-data.js:12-21,79-85"
+    },
+    {
+      "path": "config/settings.json",
+      "owner": "services.dashboard.stockData",
+      "feed": "iex",
+      "adjustment": "split",
+      "readLines": [
+        3893,
+        3907
+      ],
+      "workingValuesMatch": true,
+      "qualification": "Separate dashboard role; not selected as the historical acquisition baseline."
+    },
+    {
+      "path": "tools/fetch-candles.py",
+      "owner": "standalone CLI defaults",
+      "feed": "sip",
+      "adjustment": "raw",
+      "readLines": [
+        79,
+        80
+      ],
+      "qualification": "Does not load the JSON configuration owners; plan passes iex/raw explicitly."
+    }
+  ]
+}
