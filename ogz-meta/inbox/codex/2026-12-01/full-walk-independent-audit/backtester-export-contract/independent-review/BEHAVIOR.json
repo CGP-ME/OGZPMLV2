@@ -1,0 +1,348 @@
+{
+  "base": "7466d8fbc224a494e29d8212f35e8bacc6bc617c",
+  "candidate": "a7e7591b7a18ca3680b50ace8cdae997f0d903e5",
+  "sourceRestoration": {
+    "files": 284,
+    "allBeforeHashesMatch": true,
+    "afterDeltas": [
+      {
+        "path": "config/settings.json",
+        "sha256": "48d07c4cce1afb88a032d02dffacdffbb878c64f51993d49bf13bf604b336680"
+      }
+    ],
+    "expectedConfigDelta": [
+      {
+        "file": "config/settings.json",
+        "path": "trai.enabled",
+        "before": true,
+        "after": false,
+        "reason": "Explicit synthetic no-provider fixture setting; not the production default"
+      }
+    ]
+  },
+  "native": {
+    "report": "run-v1/artifacts/native/reports/runs/1796127089107-10-csv-review-1796127085636-3-c78fd3bf-0079-4389-8a94-8224773b602d/report-TSLA.json",
+    "reportSha256": "4f717f42b18a28a1628a438bc8f687a1e16ea3a8a6050f100931aa29a84bf1e8",
+    "command": {
+      "command": [
+        "node",
+        "tools/single-backtest.js",
+        "--name=csv-review",
+        "--data=/opt/ogzprime/OGZPMLV2/export-contract-evidence/alpaca-tsla-15m-synthetic.json",
+        "--solo=CandlePattern",
+        "--direction=both",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--output-dir=/opt/ogzprime/OGZPMLV2/export-contract-evidence/native/reports"
+      ],
+      "startedUtc": "2026-12-01T12:11:25.279744+00:00",
+      "exitCode": 0,
+      "finishedUtc": "2026-12-01T12:11:29.211502+00:00"
+    },
+    "summary": {
+      "totalTrades": 11,
+      "winners": 11,
+      "losers": 0,
+      "breakeven": 0,
+      "winRate": "100.0",
+      "startingBalance": 10000,
+      "finalBalance": 10044.19337604835,
+      "netPnlDollars": 44.19337604834993,
+      "netPnlPercent": "0.44",
+      "totalFeesPaid": 16.5,
+      "avgWinnerDollars": 4.0175796407590845,
+      "avgLoserDollars": 0,
+      "avgWinnerPercent": "0.99",
+      "avgLoserPercent": 0,
+      "maxDrawdownPercent": "0.00",
+      "maxDrawdownDollars": "0.00",
+      "profitFactor": "N/A",
+      "expectancy": "4.02",
+      "maxLosingStreak": 0,
+      "maxWinningStreak": 11,
+      "bestTrade": {
+        "number": 11,
+        "strategy": "CandlePattern",
+        "pnl": "5.09"
+      },
+      "worstTrade": {
+        "number": 1,
+        "strategy": "CandlePattern",
+        "pnl": "2.18"
+      },
+      "strategyStats": {
+        "CandlePattern": {
+          "wins": 11,
+          "losses": 0,
+          "pnl": 44.19337604834993,
+          "count": 11
+        }
+      },
+      "exitStats": {
+        "take_profit": {
+          "count": 11,
+          "pnl": 44.19337604834993
+        }
+      },
+      "initialBalance": 10000,
+      "totalReturn": 0.44193376048349275,
+      "totalPnL": 44.19337604834993,
+      "duration": "1.9s",
+      "candlesProcessed": 240,
+      "candlesAttempted": 240,
+      "candlesAccepted": 240,
+      "candlesRejected": 0,
+      "inputErrors": 0,
+      "errors": 0,
+      "executionErrors": 0,
+      "windowEndErrors": 0,
+      "executionComplete": true
+    },
+    "dataCoverage": {
+      "dataFile": "/opt/ogzprime/OGZPMLV2/export-contract-evidence/alpaca-tsla-15m-synthetic.json",
+      "symbol": "TSLA",
+      "timeframe": "15m",
+      "expectedCandles": 240,
+      "validatedCandles": 240,
+      "attemptedCandles": 240,
+      "acceptedCandles": 240,
+      "rejectedCandles": 0,
+      "candlesProcessed": 240,
+      "startTimestamp": 1736173800000,
+      "endTimestamp": 1736388900000,
+      "startIso": "2025-01-06T14:30:00.000Z",
+      "endIso": "2025-01-09T02:15:00.000Z",
+      "lastAcceptedTimestamp": 1736388900000,
+      "coverageBasis": "provided_rows",
+      "complete": true
+    },
+    "directions": {
+      "long": 6,
+      "short": 5
+    },
+    "partialCloses": 0,
+    "exitReasons": {
+      "take_profit": 11
+    },
+    "windowEndPositions": [],
+    "all61CsvColumnsPresent": true,
+    "nativeTradeIdentityTimeFeeQuantityPartialScopeFieldsMatchJson": true,
+    "nativePolicyHashesMatchJson": true,
+    "warnings": {
+      "PerformanceAnalyzerLowQuality": 11,
+      "PatternFeaturesUnavailable": 5
+    }
+  },
+  "actualMethodChecks": {
+    "base": [
+      {
+        "name": "legacy-ogz-ms-imports",
+        "ok": true
+      },
+      {
+        "name": "matrix-imports",
+        "ok": true
+      },
+      {
+        "name": "tradingview-imports",
+        "ok": true
+      },
+      {
+        "name": "mt4-imports",
+        "ok": true
+      },
+      {
+        "name": "generic-imports",
+        "ok": true
+      },
+      {
+        "name": "generic-tsv-imports",
+        "ok": true
+      },
+      {
+        "name": "legacy-historical-date",
+        "ok": true
+      },
+      {
+        "name": "base-real-ISO-rejection",
+        "ok": true
+      },
+      {
+        "name": "base-recorder-ISO-rejection",
+        "ok": true
+      }
+    ],
+    "candidate": [
+      {
+        "name": "legacy-ogz-ms-imports",
+        "ok": true
+      },
+      {
+        "name": "matrix-imports",
+        "ok": true
+      },
+      {
+        "name": "tradingview-imports",
+        "ok": true
+      },
+      {
+        "name": "mt4-imports",
+        "ok": true
+      },
+      {
+        "name": "generic-imports",
+        "ok": true
+      },
+      {
+        "name": "generic-tsv-imports",
+        "ok": true
+      },
+      {
+        "name": "legacy-historical-date",
+        "ok": true
+      },
+      {
+        "name": "candidate-native-import",
+        "ok": true
+      },
+      {
+        "name": "candidate-method-import",
+        "ok": true
+      },
+      {
+        "name": "candidate-legacy-optional-metadata-absent",
+        "ok": true
+      },
+      {
+        "name": "native-replay-all-retained-fields",
+        "ok": true
+      },
+      {
+        "name": "native-replay-save-and-load-rich-rows",
+        "ok": true
+      },
+      {
+        "name": "method-rows-all-retained-fields",
+        "ok": true
+      },
+      {
+        "name": "method-rows-save-and-load-rich-rows",
+        "ok": true
+      },
+      {
+        "name": "candidate-partial-identity-and-fee-allocation",
+        "ok": true
+      }
+    ],
+    "baseErrorsExpected": [
+      {
+        "name": "method-rows",
+        "error": {
+          "name": "RangeError",
+          "message": "Invalid time value",
+          "stack": "RangeError: Invalid time value\n    at Date.toISOString (<anonymous>)\n    at public/command-center.html:inline:115:61\n    at Array.map (<anonymous>)\n    at processOGZPrime (public/command-center.html:inline:113:27)\n    at Object.processData (public/command-center.html:inline:44:48)\n    at consume (/opt/ogzprime/OGZPMLV2/export-contract-method.cjs:38:22)\n    at main (/opt/ogzprime/OGZPMLV2/export-contract-method.cjs:71:22)\n    at Object.<anonymous> (/opt/ogzprime/OGZPMLV2/export-contract-method.cjs:140:1)\n    at Module._compile (node:internal/modules/cjs/loader:1705:14)\n    at Module._extensions..js (node:internal/modules/cjs/loader:1838:10)"
+        }
+      },
+      {
+        "name": "native-replay",
+        "error": {
+          "name": "RangeError",
+          "message": "Invalid time value",
+          "stack": "RangeError: Invalid time value\n    at Date.toISOString (<anonymous>)\n    at public/command-center.html:inline:115:61\n    at Array.map (<anonymous>)\n    at processOGZPrime (public/command-center.html:inline:113:27)\n    at Object.processData (public/command-center.html:inline:44:48)\n    at consume (/opt/ogzprime/OGZPMLV2/export-contract-method.cjs:38:22)\n    at main (/opt/ogzprime/OGZPMLV2/export-contract-method.cjs:72:18)\n    at Object.<anonymous> (/opt/ogzprime/OGZPMLV2/export-contract-method.cjs:140:1)\n    at Module._compile (node:internal/modules/cjs/loader:1705:14)\n    at Module._extensions..js (node:internal/modules/cjs/loader:1838:10)"
+        }
+      }
+    ],
+    "unexpectedErrors": [],
+    "recorderColumnsBefore": 60,
+    "recorderColumnsAfter": 61,
+    "recorderCsvEqualAfterRemovingAddedTradeId": true,
+    "recorderJsonRowsEqual": true
+  },
+  "compatibility": {
+    "legacy-ogz-ms": {
+      "baseFormat": "ogzprime",
+      "candidateFormat": "ogzprime",
+      "rows": 2,
+      "retainedDataEqual": true
+    },
+    "matrix": {
+      "baseFormat": "matrix",
+      "candidateFormat": "matrix",
+      "rows": 2,
+      "retainedDataEqual": true
+    },
+    "tradingview": {
+      "baseFormat": "tradingview",
+      "candidateFormat": "tradingview",
+      "rows": 2,
+      "retainedDataEqual": true
+    },
+    "mt4": {
+      "baseFormat": "mt4",
+      "candidateFormat": "mt4",
+      "rows": 2,
+      "retainedDataEqual": true
+    },
+    "generic": {
+      "baseFormat": "generic",
+      "candidateFormat": "generic",
+      "rows": 2,
+      "retainedDataEqual": true
+    },
+    "generic-tsv": {
+      "baseFormat": "generic",
+      "candidateFormat": "generic",
+      "rows": 2,
+      "retainedDataEqual": true
+    }
+  },
+  "savedProfitFactor": [
+    {
+      "variant": "candidate",
+      "name": "native",
+      "rows": 11,
+      "beforeInfinite": true,
+      "afterProfitFactor": null,
+      "beforeShowsInfinity": true,
+      "afterShowsZero": true,
+      "afterShowsLossColor": true
+    },
+    {
+      "variant": "base",
+      "name": "legacy-all-winning",
+      "rows": 1,
+      "beforeInfinite": true,
+      "afterProfitFactor": null,
+      "beforeShowsInfinity": true,
+      "afterShowsZero": true,
+      "afterShowsLossColor": true
+    },
+    {
+      "variant": "candidate",
+      "name": "legacy-all-winning",
+      "rows": 1,
+      "beforeInfinite": true,
+      "afterProfitFactor": null,
+      "beforeShowsInfinity": true,
+      "afterShowsZero": true,
+      "afterShowsLossColor": true
+    }
+  ],
+  "roundingObservation": {
+    "nativeNetPnlDollars": 44.19337604834993,
+    "csvImportedNetPnl": 44.2,
+    "nativeFinalBalance": 10044.19337604835,
+    "csvImportedFinalBalance": 10044.19,
+    "csvBalanceDelta": 44.19000000000051,
+    "differenceImportedNetFromFullPrecision": 0.006623951650070126,
+    "fullPrecisionFees": 16.5,
+    "importedFees": 16.5,
+    "provenance": "Preexisting writer toFixed(2) on each net row and balance; unchanged importer sums rounded net rows."
+  },
+  "disposition": {
+    "candidateSpecificReachableDefectFound": false,
+    "wholeNativeCsvSavedRunPathClean": false,
+    "unresolvedPreexistingFinding": "P2 all-winning import changes PF from infinity to red 0.00 after JSON persistence/reload",
+    "qualification": "No clean end-to-end saved-run approval; target ISO-time/field-retention delta works in bounded evidence. No broker order path changes observed or claimed."
+  }
+}

@@ -424,6 +424,7 @@ class BacktestRecorder {
     exportCSV(filepath = './backtest-trades.csv') {
         const headers = [
             'trade_number',
+            'trade_id',
             'entry_time',
             'exit_time',
             'direction',
@@ -488,6 +489,7 @@ class BacktestRecorder {
 
         const rows = this.trades.map(t => [
             t.tradeNumber,
+            t.tradeId,
             t.entryTime,
             t.exitTime,
             t.direction,

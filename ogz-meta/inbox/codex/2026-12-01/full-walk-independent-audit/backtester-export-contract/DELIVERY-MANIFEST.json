@@ -1,0 +1,75 @@
+{
+  "preparedUtc": "2026-12-01T12:22:56.966654+00:00",
+  "base": "60a3467de07f4b4110dd7595ba37a0ac0adb78f6",
+  "reviewBase": "7466d8fbc224a494e29d8212f35e8bacc6bc617c",
+  "candidate": "a7e7591b7a18ca3680b50ace8cdae997f0d903e5",
+  "sourceFiles": [
+    {
+      "path": "core/BacktestRecorder.js",
+      "sha256": "4d473582d0e3cf6e4e3e3cb08b18e3bc4c3fe434cf77ffd9a33f4b060cca2dbb"
+    },
+    {
+      "path": "public/command-center.html",
+      "sha256": "92673dbbb35f835a92f19482ecbec9c1924aa7da17eb53140ec595178fc72884"
+    }
+  ],
+  "supportingFiles": [
+    {
+      "path": "repair-candidate/REPORT.md",
+      "bytes": 7620,
+      "sha256": "532174be7564640a5e52f2b01328533987637b32df05d97fe4fe514c43983056"
+    },
+    {
+      "path": "repair-candidate/MANIFEST.md",
+      "bytes": 1556,
+      "sha256": "7398a5428d607510e8dd37a638cbf3469a3225b9f4e12630babbcd4469a11c4d"
+    },
+    {
+      "path": "repair-candidate/SOURCE.json",
+      "bytes": 9848,
+      "sha256": "a15b49b1e61e411185c16f03c54294f48992c330fbb717f9df6e9d0a98cb3df6"
+    },
+    {
+      "path": "repair-candidate/PROOF-CHECK.json",
+      "bytes": 2169,
+      "sha256": "49f93837b1b28f87db50aba03635f9371425b1c9b5ca2a23d63d13c8fcb00bbe"
+    },
+    {
+      "path": "repair-candidate/FREEZE.json",
+      "bytes": 7404,
+      "sha256": "35d0bedfeb63b2406e83b09bae3e8ffa206095bb58e152750ef6ae03b1607f60"
+    },
+    {
+      "path": "independent-review/REVIEW.md",
+      "bytes": 14335,
+      "sha256": "7b5860d3959344f26dd9d8713fb196802de9be2e953d00f81977f83cca67107c"
+    },
+    {
+      "path": "independent-review/BEHAVIOR.json",
+      "bytes": 10501,
+      "sha256": "435863267c7b545809685035e8233070d60eab6cc765129b6ca469f05c6a36f4"
+    },
+    {
+      "path": "independent-review/SOURCE-MANIFEST.json",
+      "bytes": 2427,
+      "sha256": "9d358ad9d4f69cdc120cb027ec149a107a79ee421ee7e7e8e1799a1230ba2675"
+    },
+    {
+      "path": "independent-review/SUPPLEMENTAL-SOURCE.json",
+      "bytes": 249,
+      "sha256": "d873c44ce2103a08f88c7a649e3fbc892aee1453b787bf02a75d853a260bdc19"
+    },
+    {
+      "path": "independent-review/REVIEW-FREEZE.json",
+      "bytes": 23445,
+      "sha256": "08d45a09d99c138201a24ca9adf66cf74c9d8f71b3390fc1c0fb1115f4cdf0e2"
+    },
+    {
+      "path": "DELIVERY-SOURCE-PRESERVATION.json",
+      "bytes": 4195,
+      "sha256": "06a75feb6d2ac16d820101e1c6fc43db0a241385940820d497a4253c4b1d4b8e"
+    }
+  ],
+  "localOnly": "Raw synthetic source copies, fixture output and archives remain local and are hash-sealed in the published freezes.",
+  "activation": "No PM2 restart; public HTML changed on disk, fresh browser loading unverified."
+}

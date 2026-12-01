@@ -1,0 +1,658 @@
+{
+  "frozenUtc": "2026-12-01T12:19:57.807720+00:00",
+  "base": "7466d8fbc224a494e29d8212f35e8bacc6bc617c",
+  "candidate": "a7e7591b7a18ca3680b50ace8cdae997f0d903e5",
+  "report": "REVIEW.md",
+  "reportSha256": "7b5860d3959344f26dd9d8713fb196802de9be2e953d00f81977f83cca67107c",
+  "artifactCount": 129,
+  "totalArtifactBytes": 5711443,
+  "sourceDisposition": "No reachable candidate-specific defect found; bounded evidence supports the exact two-file correction.",
+  "savedRunDisposition": "Non-clean broader saved-run behavior: proven preexisting Infinity-to-null-to-zero PF; inherited CSV rounding discrepancy.",
+  "files": [
+    {
+      "path": "BEHAVIOR.json",
+      "bytes": 10501,
+      "sha256": "435863267c7b545809685035e8233070d60eab6cc765129b6ca469f05c6a36f4"
+    },
+    {
+      "path": "END-CUSTODY.json",
+      "bytes": 7596,
+      "sha256": "863d90fea9dfd190b395c67ecffe337c05bcffd6603bdbb2b242c66be22563f0"
+    },
+    {
+      "path": "FINAL-CHECK.json",
+      "bytes": 2529,
+      "sha256": "02e3dc2f603e753198228032caaf7763ad8b6e89b9d786884d52c1483501c79f"
+    },
+    {
+      "path": "RESTORE-MANIFEST.json",
+      "bytes": 70478,
+      "sha256": "1785dbc5132cc13a334bf3a26fe167581a149b9e1df762c069e1ed712b3ae397"
+    },
+    {
+      "path": "REVIEW.md",
+      "bytes": 14335,
+      "sha256": "7b5860d3959344f26dd9d8713fb196802de9be2e953d00f81977f83cca67107c"
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "bytes": 2427,
+      "sha256": "9d358ad9d4f69cdc120cb027ec149a107a79ee421ee7e7e8e1799a1230ba2675"
+    },
+    {
+      "path": "START-CUSTODY.json",
+      "bytes": 6818,
+      "sha256": "d64a019387e18db58ee403c5ffa092a8be83b780a30546112995e75d5dd87fca"
+    },
+    {
+      "path": "SUPPLEMENTAL-SOURCE.json",
+      "bytes": 249,
+      "sha256": "d873c44ce2103a08f88c7a649e3fbc892aee1453b787bf02a75d853a260bdc19"
+    },
+    {
+      "path": "candidate.diff",
+      "bytes": 4695,
+      "sha256": "94cbc82c7b72709f256ab30144445753a609951a2babe89584db043da7be91d8"
+    },
+    {
+      "path": "execute_probe.py",
+      "bytes": 1495,
+      "sha256": "0b8496a08be6e217a0eae582f5bb65dc6777d9be2875bf67a36d4f226477444f"
+    },
+    {
+      "path": "fixtures/csv-review-v1.py",
+      "bytes": 1975043,
+      "sha256": "b14921fa10217de9319d9ccd93ef43b5ed04d7584434b5fe90bc74d1ddff551b"
+    },
+    {
+      "path": "fixtures/importer-check.cjs",
+      "bytes": 11164,
+      "sha256": "e236f8e98861eef61b8fe43a8acd455afd2ce65695aac2127015db68fa60bd8e"
+    },
+    {
+      "path": "fixtures/review-template.py",
+      "bytes": 4783,
+      "sha256": "e68912d606f46336ef49b2c963114b9f3dc4a8a25bab114588b448ffdd5239ea"
+    },
+    {
+      "path": "fixtures/saved-metric-check.cjs",
+      "bytes": 2302,
+      "sha256": "cd967384e58220aa96bb7375ed98a168f52b04f4ce26f21691e09ba3bc4a7f96"
+    },
+    {
+      "path": "fixtures/saved-metric-template.py",
+      "bytes": 1323,
+      "sha256": "d29eee1ce561d02e391b83d52aa2f3cc30d5526e910bf3e8f7a57b0136d5b092"
+    },
+    {
+      "path": "fixtures/saved-metric-v1.py",
+      "bytes": 129423,
+      "sha256": "f20321ba38c4392766d772753efdbc2f1f5243fc6ad92cbcbdd198b9ba840a5b"
+    },
+    {
+      "path": "run-v1/artifacts/alpaca-tsla-15m-synthetic.json",
+      "bytes": 51790,
+      "sha256": "39d95a11753b63eb634a3c38643be8c6164e9d5edac3e90cf640bc1d06bc5e49"
+    },
+    {
+      "path": "run-v1/artifacts/base/actual-recorder.csv",
+      "bytes": 2142,
+      "sha256": "b428316dffae40ee75e59f17df0739de3c89a66557792542fccd73180d9b5c8c"
+    },
+    {
+      "path": "run-v1/artifacts/base/generic-import.json",
+      "bytes": 1469,
+      "sha256": "06eb2e1dfe82b8e254a938d7eb3fb31a33772d1e92bc4e516a5266807e270ae5"
+    },
+    {
+      "path": "run-v1/artifacts/base/generic-parsed.json",
+      "bytes": 385,
+      "sha256": "3dca9d4026471986fc704e886f78173a5d6eda0faeec4ffaefad928684598cdf"
+    },
+    {
+      "path": "run-v1/artifacts/base/generic-rendered-trades.html",
+      "bytes": 1339,
+      "sha256": "b9d4ef9824198ca46e71031c69139c151c529d9c8ffd72e61431197d1f2dd7e6"
+    },
+    {
+      "path": "run-v1/artifacts/base/generic-tsv-import.json",
+      "bytes": 1469,
+      "sha256": "06eb2e1dfe82b8e254a938d7eb3fb31a33772d1e92bc4e516a5266807e270ae5"
+    },
+    {
+      "path": "run-v1/artifacts/base/generic-tsv-parsed.json",
+      "bytes": 385,
+      "sha256": "3dca9d4026471986fc704e886f78173a5d6eda0faeec4ffaefad928684598cdf"
+    },
+    {
+      "path": "run-v1/artifacts/base/generic-tsv-rendered-trades.html",
+      "bytes": 1339,
+      "sha256": "b9d4ef9824198ca46e71031c69139c151c529d9c8ffd72e61431197d1f2dd7e6"
+    },
+    {
+      "path": "run-v1/artifacts/base/generic-tsv.csv",
+      "bytes": 85,
+      "sha256": "6fd0330b42cc032387ba405c2a8194504fc81fdd84abafb806af9c5269095a18"
+    },
+    {
+      "path": "run-v1/artifacts/base/generic.csv",
+      "bytes": 85,
+      "sha256": "0ccf51c5fe7a487bd0bcb690fe89db046af0339291b5b0de7725d057ccd8b443"
+    },
+    {
+      "path": "run-v1/artifacts/base/legacy-ogz-ms-import.json",
+      "bytes": 1642,
+      "sha256": "2bf8534fc77ac3a7595370447bd4733ec7c667878f82e7d6ad313e1e45a8734b"
+    },
+    {
+      "path": "run-v1/artifacts/base/legacy-ogz-ms-parsed.json",
+      "bytes": 1238,
+      "sha256": "4bcd27e9a35a928e1821f785e704558dac48e0e01ae00495ccb10c383f44b696"
+    },
+    {
+      "path": "run-v1/artifacts/base/legacy-ogz-ms-rendered-trades.html",
+      "bytes": 1351,
+      "sha256": "86401e9df3782be655bc0989d7382aa24881c952f0f6bb0c8e9bfcd2f5e50d0d"
+    },
+    {
+      "path": "run-v1/artifacts/base/legacy-ogz-ms.csv",
+      "bytes": 356,
+      "sha256": "32a1d16d46464232f30f69b164fd5b05ba504151eccebcd8b693529d23e2d181"
+    },
+    {
+      "path": "run-v1/artifacts/base/matrix-import.json",
+      "bytes": 1463,
+      "sha256": "a8463822427b66896533228a7c089a308eb28de3e77d365d093876041c9c2d49"
+    },
+    {
+      "path": "run-v1/artifacts/base/matrix-parsed.json",
+      "bytes": 995,
+      "sha256": "1f92787f7d3bac5e9b3f5d33fca585ed51624418ecc59aee500a6718adc04bb4"
+    },
+    {
+      "path": "run-v1/artifacts/base/matrix.csv",
+      "bytes": 225,
+      "sha256": "34c7a615a7a9ea63f98f44b97194282afae7fba85c6c9136d537b142015ff88c"
+    },
+    {
+      "path": "run-v1/artifacts/base/method-results.json",
+      "bytes": 14930,
+      "sha256": "52ea702785c1e6d2539550d7ae79a223ac2ab534ff924dd3dbade056923e1de5"
+    },
+    {
+      "path": "run-v1/artifacts/base/method-rows.csv",
+      "bytes": 2142,
+      "sha256": "b428316dffae40ee75e59f17df0739de3c89a66557792542fccd73180d9b5c8c"
+    },
+    {
+      "path": "run-v1/artifacts/base/mt4-import.json",
+      "bytes": 1469,
+      "sha256": "06eb2e1dfe82b8e254a938d7eb3fb31a33772d1e92bc4e516a5266807e270ae5"
+    },
+    {
+      "path": "run-v1/artifacts/base/mt4-parsed.json",
+      "bytes": 373,
+      "sha256": "cefc54243d3801f853b599f7496fbd3be680dd7a8374f365e953b9e96aa02fa2"
+    },
+    {
+      "path": "run-v1/artifacts/base/mt4-rendered-trades.html",
+      "bytes": 1339,
+      "sha256": "b9d4ef9824198ca46e71031c69139c151c529d9c8ffd72e61431197d1f2dd7e6"
+    },
+    {
+      "path": "run-v1/artifacts/base/mt4.csv",
+      "bytes": 81,
+      "sha256": "aec58d8d60a7b7b68e3d0da12fb58a73eb6ad900bd57758c50a3df1be853dcbf"
+    },
+    {
+      "path": "run-v1/artifacts/base/native-replay.csv",
+      "bytes": 7400,
+      "sha256": "9f9d44db2d07bb704f67aa17aa88eddfcb22fc6e6c32431d002b79d85e3973b4"
+    },
+    {
+      "path": "run-v1/artifacts/base/recorder-input.json",
+      "bytes": 3354,
+      "sha256": "1124a8d950007ad61d13e59d468d6a0e48ad07433fc88501160343484b88370b"
+    },
+    {
+      "path": "run-v1/artifacts/base/recorder-rows.json",
+      "bytes": 6434,
+      "sha256": "c4d47951343a2b17fbf4ddc6b031f174870aeb418a25ec8187b802e6e1418f09"
+    },
+    {
+      "path": "run-v1/artifacts/base/recorder-summary.json",
+      "bytes": 979,
+      "sha256": "c7a7e8003cedd55a37c7ed3d2df43f3317de48b98eb02fb67baf9c7ef30d92a9"
+    },
+    {
+      "path": "run-v1/artifacts/base/tradingview-import.json",
+      "bytes": 1124,
+      "sha256": "8b9faf266d40a46f05962996f0ac9459f8bf47900573e41d699c599bc7a74002"
+    },
+    {
+      "path": "run-v1/artifacts/base/tradingview-parsed.json",
+      "bytes": 765,
+      "sha256": "e53019c2f528be92c17cf8a69b1ebfed9c0f4de4cb0f0179ce1acd0ba3db8efb"
+    },
+    {
+      "path": "run-v1/artifacts/base/tradingview-rendered-trades.html",
+      "bytes": 907,
+      "sha256": "093a47d20f892476fa30d424506b697a5a0121fa6e73272dad3a7c2a6559e319"
+    },
+    {
+      "path": "run-v1/artifacts/base/tradingview.csv",
+      "bytes": 158,
+      "sha256": "1297d80b2939659af4e14249d5c41e9e481e6f4711c0e8e29343bff611d86d1f"
+    },
+    {
+      "path": "run-v1/artifacts/base-command.json",
+      "bytes": 428,
+      "sha256": "3a1f04efb23ccd5bdced6e1d50522e083df486e11dc1520770a5d4b4135d3891"
+    },
+    {
+      "path": "run-v1/artifacts/base.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "run-v1/artifacts/base.stdout",
+      "bytes": 719,
+      "sha256": "895818827f5893df3a02ba73620b4f71e0d21010f48c8641587be0231512e45b"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/actual-recorder.csv",
+      "bytes": 2230,
+      "sha256": "9998d2d690d3737b525ad6933e3e6a97142d915b63391e35a49e5d4cf7838c99"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/generic-import.json",
+      "bytes": 1469,
+      "sha256": "06eb2e1dfe82b8e254a938d7eb3fb31a33772d1e92bc4e516a5266807e270ae5"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/generic-parsed.json",
+      "bytes": 385,
+      "sha256": "3dca9d4026471986fc704e886f78173a5d6eda0faeec4ffaefad928684598cdf"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/generic-rendered-trades.html",
+      "bytes": 1339,
+      "sha256": "b9d4ef9824198ca46e71031c69139c151c529d9c8ffd72e61431197d1f2dd7e6"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/generic-tsv-import.json",
+      "bytes": 1469,
+      "sha256": "06eb2e1dfe82b8e254a938d7eb3fb31a33772d1e92bc4e516a5266807e270ae5"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/generic-tsv-parsed.json",
+      "bytes": 385,
+      "sha256": "3dca9d4026471986fc704e886f78173a5d6eda0faeec4ffaefad928684598cdf"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/generic-tsv-rendered-trades.html",
+      "bytes": 1339,
+      "sha256": "b9d4ef9824198ca46e71031c69139c151c529d9c8ffd72e61431197d1f2dd7e6"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/generic-tsv.csv",
+      "bytes": 85,
+      "sha256": "6fd0330b42cc032387ba405c2a8194504fc81fdd84abafb806af9c5269095a18"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/generic.csv",
+      "bytes": 85,
+      "sha256": "0ccf51c5fe7a487bd0bcb690fe89db046af0339291b5b0de7725d057ccd8b443"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/legacy-ogz-ms-import.json",
+      "bytes": 3652,
+      "sha256": "aaa06cd90c40455e95aff3e246fe3a2f574ec3abad5904307628fe5d91a802e4"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/legacy-ogz-ms-parsed.json",
+      "bytes": 1238,
+      "sha256": "4bcd27e9a35a928e1821f785e704558dac48e0e01ae00495ccb10c383f44b696"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/legacy-ogz-ms-rendered-trades.html",
+      "bytes": 1351,
+      "sha256": "86401e9df3782be655bc0989d7382aa24881c952f0f6bb0c8e9bfcd2f5e50d0d"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/legacy-ogz-ms.csv",
+      "bytes": 356,
+      "sha256": "32a1d16d46464232f30f69b164fd5b05ba504151eccebcd8b693529d23e2d181"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/matrix-import.json",
+      "bytes": 1463,
+      "sha256": "a8463822427b66896533228a7c089a308eb28de3e77d365d093876041c9c2d49"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/matrix-parsed.json",
+      "bytes": 995,
+      "sha256": "1f92787f7d3bac5e9b3f5d33fca585ed51624418ecc59aee500a6718adc04bb4"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/matrix.csv",
+      "bytes": 225,
+      "sha256": "34c7a615a7a9ea63f98f44b97194282afae7fba85c6c9136d537b142015ff88c"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/method-results.json",
+      "bytes": 44943,
+      "sha256": "466ad9386ad884665eb4ddbf19136b3583b6324fc155df4b8131347b121bf568"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/method-rows-import.json",
+      "bytes": 5427,
+      "sha256": "e3f1d4855037291f487d028fc9f207010d39173bf84dc9f61f3a3d08259334eb"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/method-rows-parsed.json",
+      "bytes": 7853,
+      "sha256": "3d11e80115d02c95514cc244671c101271f37888866fec56501289ac9a04097d"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/method-rows-rendered-trades.html",
+      "bytes": 1789,
+      "sha256": "acfcb2727a8c1185e342c625bb183c61b868aa8d23294f7ad268f3548e2d66b6"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/method-rows-saved-run.json",
+      "bytes": 5427,
+      "sha256": "e3f1d4855037291f487d028fc9f207010d39173bf84dc9f61f3a3d08259334eb"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/method-rows.csv",
+      "bytes": 2230,
+      "sha256": "9998d2d690d3737b525ad6933e3e6a97142d915b63391e35a49e5d4cf7838c99"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/mt4-import.json",
+      "bytes": 1469,
+      "sha256": "06eb2e1dfe82b8e254a938d7eb3fb31a33772d1e92bc4e516a5266807e270ae5"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/mt4-parsed.json",
+      "bytes": 373,
+      "sha256": "cefc54243d3801f853b599f7496fbd3be680dd7a8374f365e953b9e96aa02fa2"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/mt4-rendered-trades.html",
+      "bytes": 1339,
+      "sha256": "b9d4ef9824198ca46e71031c69139c151c529d9c8ffd72e61431197d1f2dd7e6"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/mt4.csv",
+      "bytes": 81,
+      "sha256": "aec58d8d60a7b7b68e3d0da12fb58a73eb6ad900bd57758c50a3df1be853dcbf"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/native-replay-import.json",
+      "bytes": 18206,
+      "sha256": "13cc657b501370e7dea212284235cadd77b84c31838578d8e7421cc922e2c200"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/native-replay-parsed.json",
+      "bytes": 26711,
+      "sha256": "0e4fb9c8d46e928ecdbec4c8caa24cda0d9bf60561567a039427a2245e50877e"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/native-replay-rendered-trades.html",
+      "bytes": 5351,
+      "sha256": "0091cf45cc37d214ee02b8a89034c8ab6df554a377123ce5e313b69d480cbdd9"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/native-replay-saved-run.json",
+      "bytes": 18206,
+      "sha256": "13cc657b501370e7dea212284235cadd77b84c31838578d8e7421cc922e2c200"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/native-replay.csv",
+      "bytes": 7400,
+      "sha256": "9f9d44db2d07bb704f67aa17aa88eddfcb22fc6e6c32431d002b79d85e3973b4"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/recorder-input.json",
+      "bytes": 3354,
+      "sha256": "1124a8d950007ad61d13e59d468d6a0e48ad07433fc88501160343484b88370b"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/recorder-rows.json",
+      "bytes": 6434,
+      "sha256": "c4d47951343a2b17fbf4ddc6b031f174870aeb418a25ec8187b802e6e1418f09"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/recorder-summary.json",
+      "bytes": 979,
+      "sha256": "c7a7e8003cedd55a37c7ed3d2df43f3317de48b98eb02fb67baf9c7ef30d92a9"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/tradingview-import.json",
+      "bytes": 1124,
+      "sha256": "8b9faf266d40a46f05962996f0ac9459f8bf47900573e41d699c599bc7a74002"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/tradingview-parsed.json",
+      "bytes": 765,
+      "sha256": "e53019c2f528be92c17cf8a69b1ebfed9c0f4de4cb0f0179ce1acd0ba3db8efb"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/tradingview-rendered-trades.html",
+      "bytes": 907,
+      "sha256": "093a47d20f892476fa30d424506b697a5a0121fa6e73272dad3a7c2a6559e319"
+    },
+    {
+      "path": "run-v1/artifacts/candidate/tradingview.csv",
+      "bytes": 158,
+      "sha256": "1297d80b2939659af4e14249d5c41e9e481e6f4711c0e8e29343bff611d86d1f"
+    },
+    {
+      "path": "run-v1/artifacts/candidate-command.json",
+      "bytes": 438,
+      "sha256": "05c278ceed1423da506fae5e1b4121d0f1519a806cfc392e0fb760bdf1935c18"
+    },
+    {
+      "path": "run-v1/artifacts/candidate.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "run-v1/artifacts/candidate.stdout",
+      "bytes": 1079,
+      "sha256": "71fddb9a0c501e68cc9f5f6467713313ed162e2446660d2bac77bda2461ef887"
+    },
+    {
+      "path": "run-v1/artifacts/fixture-config-delta.json",
+      "bytes": 206,
+      "sha256": "f4ccb6eff75e080561cbd42f5a702c5d9faee50060892ae3d67490930dd0ba6c"
+    },
+    {
+      "path": "run-v1/artifacts/native/command.json",
+      "bytes": 500,
+      "sha256": "558eacc5e871be0c8b623e494146bebf034ac31d59b2860c23848dcc6a22cdef"
+    },
+    {
+      "path": "run-v1/artifacts/native/reports/ledger/autopsy_2026-12-01.jsonl",
+      "bytes": 580286,
+      "sha256": "ce0a8eac850259214428799d1777efe5d9405212400d6ae124ee0c2a3c65883a"
+    },
+    {
+      "path": "run-v1/artifacts/native/reports/ledger/decisions_2026-12-01.jsonl",
+      "bytes": 87400,
+      "sha256": "f5b117395e76ac00f6351408573684dacaa9f653277eff7a52a689967effbeea"
+    },
+    {
+      "path": "run-v1/artifacts/native/reports/runs/1796127089107-10-csv-review-1796127085636-3-c78fd3bf-0079-4389-8a94-8224773b602d/report-TSLA.json",
+      "bytes": 116165,
+      "sha256": "4f717f42b18a28a1628a438bc8f687a1e16ea3a8a6050f100931aa29a84bf1e8"
+    },
+    {
+      "path": "run-v1/artifacts/native/reports/runs/1796127089107-10-csv-review-1796127085636-3-c78fd3bf-0079-4389-8a94-8224773b602d/trades.csv",
+      "bytes": 7400,
+      "sha256": "9f9d44db2d07bb704f67aa17aa88eddfcb22fc6e6c32431d002b79d85e3973b4"
+    },
+    {
+      "path": "run-v1/artifacts/native/stderr",
+      "bytes": 405,
+      "sha256": "94e9ceeb7c80bc40623a29b0f9522cd9a4514f6c1704442b4dbb96da31a62ed0"
+    },
+    {
+      "path": "run-v1/artifacts/native/stdout",
+      "bytes": 3737,
+      "sha256": "9e6d599fc1eb38a5a887c5c378ac7de52bb618dd84f2ce4c557a1fd352e764d0"
+    },
+    {
+      "path": "run-v1/artifacts/restored-source.json",
+      "bytes": 44007,
+      "sha256": "cc9a2a7745280dd48af36e2f6bb7c70d6caa352f5c580ab0a72fdbd18a321618"
+    },
+    {
+      "path": "run-v1/artifacts/source-after.json",
+      "bytes": 38465,
+      "sha256": "ae6a3016d90eceff3638d7c390f1de8a4895850fcfc4774696ebeae7e42477f5"
+    },
+    {
+      "path": "run-v1/command.json",
+      "bytes": 493,
+      "sha256": "ae628dee7ce237f1845e4c7878a54d79d81510d2c72fb85a43ade7f520b63564"
+    },
+    {
+      "path": "run-v1/stderr",
+      "bytes": 94,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    },
+    {
+      "path": "run-v1/stdout",
+      "bytes": 1573177,
+      "sha256": "7d303621b61f9e790801d05424e2ac4d9db6bd03fae823db693c4c59de3f45c3"
+    },
+    {
+      "path": "saved-metric-v1/artifacts/base-legacy-all-winning-after.html",
+      "bytes": 990,
+      "sha256": "e9e7d24809136b7a74c9ca7ef39c5fb0203c804ccf7c7ba998a8547debffbdde"
+    },
+    {
+      "path": "saved-metric-v1/artifacts/base-legacy-all-winning-before.html",
+      "bytes": 989,
+      "sha256": "6b5bbc22465e0399f4031581102e2679d980eb9d41083f9b2be7e2839f6068d9"
+    },
+    {
+      "path": "saved-metric-v1/artifacts/base-legacy-all-winning-saved.json",
+      "bytes": 741,
+      "sha256": "b26361f08336da0b034c14d48ed5a901d39f0d6915939c5679f5b1cbc6087abe"
+    },
+    {
+      "path": "saved-metric-v1/artifacts/candidate-legacy-all-winning-after.html",
+      "bytes": 990,
+      "sha256": "e9e7d24809136b7a74c9ca7ef39c5fb0203c804ccf7c7ba998a8547debffbdde"
+    },
+    {
+      "path": "saved-metric-v1/artifacts/candidate-legacy-all-winning-before.html",
+      "bytes": 989,
+      "sha256": "6b5bbc22465e0399f4031581102e2679d980eb9d41083f9b2be7e2839f6068d9"
+    },
+    {
+      "path": "saved-metric-v1/artifacts/candidate-legacy-all-winning-saved.json",
+      "bytes": 1501,
+      "sha256": "57df80a2c697c38d4533b727014269bfcfc229512e988decd068ff555e4c745f"
+    },
+    {
+      "path": "saved-metric-v1/artifacts/candidate-native-after.html",
+      "bytes": 993,
+      "sha256": "6afc920fa06945c5084d19f56a1b130d0d25ddd6433e7c66dbc4e2e86ed4baa6"
+    },
+    {
+      "path": "saved-metric-v1/artifacts/candidate-native-before.html",
+      "bytes": 992,
+      "sha256": "419cd1332bbc493c2308b6512f4d18f7ede7e1287d111ab31c8089abcd817acd"
+    },
+    {
+      "path": "saved-metric-v1/artifacts/candidate-native-saved.json",
+      "bytes": 13552,
+      "sha256": "34c11776486561579894593ec0e7001ee742397ae66cc289ce987f661e5e36af"
+    },
+    {
+      "path": "saved-metric-v1/artifacts/command.json",
+      "bytes": 1509,
+      "sha256": "d1f017a8ceb2cb4bc26f4a3c2ac836b8528c267a5a5c4d489a99b1e25812e4b0"
+    },
+    {
+      "path": "saved-metric-v1/artifacts/results.json",
+      "bytes": 700,
+      "sha256": "ef096d2ac3c24b2dbbd4566fe5a9d8c3c8329f75135e3198811c5539fa0c2efd"
+    },
+    {
+      "path": "saved-metric-v1/artifacts/stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "saved-metric-v1/artifacts/stdout",
+      "bytes": 538,
+      "sha256": "39d79e7cbeff0671f09194c9708a204684202ded7fc63cdd439f88838a6cbba8"
+    },
+    {
+      "path": "saved-metric-v1/command.json",
+      "bytes": 497,
+      "sha256": "197f8b837ceb0f8c77f10a589dce96deb85f39977e08e7338aae22bd664b65a9"
+    },
+    {
+      "path": "saved-metric-v1/stderr",
+      "bytes": 94,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    },
+    {
+      "path": "saved-metric-v1/stdout",
+      "bytes": 34611,
+      "sha256": "6aeb67ea68ae3abf1afd42f0a1167a2fbd543fcb27e71026b5297657bb0cb389"
+    },
+    {
+      "path": "source/base/core/BacktestRecorder.js",
+      "bytes": 34774,
+      "sha256": "dfbc6d3ceb29cd6429b930a75925a922bc403d132fae13beea0ba6495de7ee9f"
+    },
+    {
+      "path": "source/base/public/command-center.html",
+      "bytes": 42739,
+      "sha256": "6bcaf43a6bf873c085a53851be362d6e7bc570fffd7e547e1481d0a9c7114fd2"
+    },
+    {
+      "path": "source/candidate/core/BacktestRecorder.js",
+      "bytes": 34821,
+      "sha256": "4d473582d0e3cf6e4e3e3cb08b18e3bc4c3fe434cf77ffd9a33f4b060cca2dbb"
+    },
+    {
+      "path": "source/candidate/core/BacktestRunner.js",
+      "bytes": 36439,
+      "sha256": "2d9ee034496f7bc571f0f2f9f876c068e3207650e722e94e6d38c8564d3ec24f"
+    },
+    {
+      "path": "source/candidate/core/OrderExecutor.js",
+      "bytes": 263702,
+      "sha256": "f6bae8e02cde1e0a68cea5385c99ecdff9fef5fefd202206f63a0753cbc03804"
+    },
+    {
+      "path": "source/candidate/public/command-center.html",
+      "bytes": 44978,
+      "sha256": "92673dbbb35f835a92f19482ecbec9c1924aa7da17eb53140ec595178fc72884"
+    },
+    {
+      "path": "source/candidate/run-empire-v2.js",
+      "bytes": 190985,
+      "sha256": "82591cfdff07d098963ca0aba3229ccf3e2fcf88b7ad93378652204cc213483f"
+    },
+    {
+      "path": "source/candidate/tools/backtest-worker-env.js",
+      "bytes": 9580,
+      "sha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473"
+    },
+    {
+      "path": "source/candidate/tools/single-backtest.js",
+      "bytes": 5774,
+      "sha256": "5417027ed2cb97420f8638408cc086978ec72d1ed9827f8167cadefdd406ccc4"
+    }
+  ]
+}

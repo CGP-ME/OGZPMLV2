@@ -1,0 +1,91 @@
+{
+  "nativeAssertions": {
+    "passed": 52,
+    "total": 52,
+    "source": "runs/native-partial-roundtrip/output/consumer-result.json"
+  },
+  "custodyChecks": [
+    {
+      "check": "52 actual isolated assertions passed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Exactly one successful candidate native worker",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Consumer verification process exits zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "42 committed restorations and two overlays match the pin",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Tree differs only in two authorized sources",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Candidate file matches reviewed Git blob: core/BacktestRecorder.js",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Host production file remains committed base: core/BacktestRecorder.js",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Candidate file matches reviewed Git blob: public/command-center.html",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Host production file remains committed base: public/command-center.html",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Inherited dirty source unchanged",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "Shared index empty",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All ten governing identities unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Host isolation launcher matches pin",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "All 75 frozen trace artifacts preserved",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "Exact source diff has no whitespace errors",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "HEAD drift is parent-reported delivery only",
+      "passed": true,
+      "detail": "60a3467de07f4b4110dd7595ba37a0ac0adb78f6"
+    }
+  ],
+  "passed": 16,
+  "total": 16
+}

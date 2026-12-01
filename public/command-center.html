@@ -260,21 +260,61 @@
     }
 
     function processOGZPrime(rows) {
-      const trades = rows.map((r, i) => ({
-        id: Number(r.trade_number) || i + 1,
-        date: r.entry_time ? new Date(Number(r.entry_time)).toISOString().slice(0, 10) : r.date || '',
-        direction: r.direction || 'long',
-        entry: Number(r.entry_price) || 0,
-        exit: Number(r.exit_price) || 0,
-        pnl: Number(r.net_pnl_dollars) || Number(r.pnl) || 0,
-        pnlPct: Number(r.net_pnl_percent) || 0,
-        fees: Number(r.fees_dollars) || 0,
-        strategy: r.strategy_name || 'Unknown',
-        confidence: Number(r.confidence) || 0,
-        exitReason: r.exit_reason || 'unknown',
-        balance: Number(r.balance_after) || 0,
-        holdMins: Number(r.hold_time_minutes) || 0,
-      }));
+      const isoTime = value => value
+        ? new Date(Number.isFinite(Number(value)) ? Number(value) : value).toISOString()
+        : null;
+      const optionalNumber = value => value == null || value === '' ? null : Number(value);
+      const optionalBoolean = value => value === 'true' ? true : value === 'false' ? false : null;
+      const trades = rows.map((r, i) => {
+        const entryTime = isoTime(r.entry_time);
+        return {
+          id: Number(r.trade_number) || i + 1,
+          tradeId: r.trade_id || null,
+          entryTime,
+          exitTime: isoTime(r.exit_time),
+          date: entryTime ? entryTime.slice(0, 10) : r.date || '',
+          direction: r.direction || 'long',
+          positionEffect: r.position_effect || null,
+          entry: Number(r.entry_price) || 0,
+          exit: Number(r.exit_price) || 0,
+          pnl: Number(r.net_pnl_dollars) || Number(r.pnl) || 0,
+          pnlPct: Number(r.net_pnl_percent) || 0,
+          fees: Number(r.fees_dollars) || 0,
+          sizeUsd: optionalNumber(r.size_usd),
+          rawPnlDollars: optionalNumber(r.raw_pnl_dollars),
+          entryOrderFeeDollars: optionalNumber(r.entry_order_fee_dollars),
+          entryFeeDollars: optionalNumber(r.entry_fee_dollars),
+          exitFeeDollars: optionalNumber(r.exit_fee_dollars),
+          entryOrderQuantity: optionalNumber(r.entry_order_quantity),
+          entryOrderQuantityUnit: r.entry_order_quantity_unit || null,
+          remainingOrderQuantityBeforeExit: optionalNumber(r.remaining_order_quantity_before_exit),
+          remainingOrderQuantityUnit: r.remaining_order_quantity_unit || null,
+          exitOrderQuantity: optionalNumber(r.exit_order_quantity),
+          exitOrderQuantityUnit: r.exit_order_quantity_unit || null,
+          closedOrderQuantity: optionalNumber(r.closed_order_quantity),
+          quantityUnit: r.quantity_unit || null,
+          entryFeeQuantity: optionalNumber(r.entry_fee_quantity),
+          exitFeeQuantity: optionalNumber(r.exit_fee_quantity),
+          isPartialClose: optionalBoolean(r.is_partial_close),
+          partialFraction: optionalNumber(r.partial_fraction),
+          symbol: r.symbol || null,
+          brokerId: r.broker_id || null,
+          accountId: r.account_id || null,
+          accountIdSource: r.account_id_source || null,
+          assetClass: r.asset_class || null,
+          executionMode: r.execution_mode || null,
+          timeframe: r.timeframe || null,
+          scopeKey: r.scope_key || null,
+          scopeKeyVersion: optionalNumber(r.scope_key_version),
+          scopeComplete: optionalBoolean(r.scope_complete),
+          frozenExitPolicyHash: r.frozen_exit_policy_hash || null,
+          strategy: r.strategy_name || 'Unknown',
+          confidence: Number(r.confidence) || 0,
+          exitReason: r.exit_reason || 'unknown',
+          balance: Number(r.balance_after) || 0,
+          holdMins: Number(r.hold_time_minutes) || 0,
+        };
+      });
       return buildMetrics(trades, 'OGZPrime Backtest');
     }
 

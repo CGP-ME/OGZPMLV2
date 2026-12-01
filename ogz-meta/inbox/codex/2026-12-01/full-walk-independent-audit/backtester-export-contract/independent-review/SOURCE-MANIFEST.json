@@ -1,0 +1,74 @@
+[
+  {
+    "label": "base",
+    "ref": "7466d8fbc224a494e29d8212f35e8bacc6bc617c",
+    "path": "core/BacktestRecorder.js",
+    "blob": "4f2b2fe8a3522e30d9f7ecca7e2008e90ca78b17",
+    "sha256": "dfbc6d3ceb29cd6429b930a75925a922bc403d132fae13beea0ba6495de7ee9f",
+    "bytes": 34774,
+    "lines": 803
+  },
+  {
+    "label": "base",
+    "ref": "7466d8fbc224a494e29d8212f35e8bacc6bc617c",
+    "path": "public/command-center.html",
+    "blob": "559ccf3322fc10e2a1faf647512c63a9e1ce2963",
+    "sha256": "6bcaf43a6bf873c085a53851be362d6e7bc570fffd7e547e1481d0a9c7114fd2",
+    "bytes": 42739,
+    "lines": 705
+  },
+  {
+    "label": "candidate",
+    "ref": "a7e7591b7a18ca3680b50ace8cdae997f0d903e5",
+    "path": "core/BacktestRecorder.js",
+    "blob": "a5b6f6409e220cd42e95fd474bedcd825a452d68",
+    "sha256": "4d473582d0e3cf6e4e3e3cb08b18e3bc4c3fe434cf77ffd9a33f4b060cca2dbb",
+    "bytes": 34821,
+    "lines": 805
+  },
+  {
+    "label": "candidate",
+    "ref": "a7e7591b7a18ca3680b50ace8cdae997f0d903e5",
+    "path": "public/command-center.html",
+    "blob": "fe7610ecb72b2f7757108789e959c24fbf82a02f",
+    "sha256": "92673dbbb35f835a92f19482ecbec9c1924aa7da17eb53140ec595178fc72884",
+    "bytes": 44978,
+    "lines": 745
+  },
+  {
+    "label": "candidate",
+    "ref": "a7e7591b7a18ca3680b50ace8cdae997f0d903e5",
+    "path": "core/BacktestRunner.js",
+    "blob": "0c36c445354ee7d1dd88427a8e5d08a7bcd67461",
+    "sha256": "2d9ee034496f7bc571f0f2f9f876c068e3207650e722e94e6d38c8564d3ec24f",
+    "bytes": 36439,
+    "lines": 742
+  },
+  {
+    "label": "candidate",
+    "ref": "a7e7591b7a18ca3680b50ace8cdae997f0d903e5",
+    "path": "core/OrderExecutor.js",
+    "blob": "f0a2d84404d4b4310ae026057ec241a19d480d0e",
+    "sha256": "f6bae8e02cde1e0a68cea5385c99ecdff9fef5fefd202206f63a0753cbc03804",
+    "bytes": 263702,
+    "lines": 5781
+  },
+  {
+    "label": "candidate",
+    "ref": "a7e7591b7a18ca3680b50ace8cdae997f0d903e5",
+    "path": "run-empire-v2.js",
+    "blob": "440e51c52e4a110cf843f6d9fd36d8aef9305fda",
+    "sha256": "82591cfdff07d098963ca0aba3229ccf3e2fcf88b7ad93378652204cc213483f",
+    "bytes": 190985,
+    "lines": 4051
+  },
+  {
+    "label": "candidate",
+    "ref": "a7e7591b7a18ca3680b50ace8cdae997f0d903e5",
+    "path": "tools/single-backtest.js",
+    "blob": "4b6e85ca057026d13bd4daf47048521f8c0eafa4",
+    "sha256": "5417027ed2cb97420f8638408cc086978ec72d1ed9827f8167cadefdd406ccc4",
+    "bytes": 5774,
+    "lines": 187
+  }
+]
