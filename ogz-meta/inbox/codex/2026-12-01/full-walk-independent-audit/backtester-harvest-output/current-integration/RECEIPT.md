@@ -1,0 +1,7 @@
+# Current-source harvest integration
+
+Base `71d71da31666cbb706a11bd65a3cce7791a5976a`; composed candidate `455b4747bb7c9721fd322245de2b6d9c87ce1ba5`. The original independently reviewed one-line output destination is applied after delivered worker ownership, native CSV identity and completed-report reader changes. No other code differs in this candidate.
+
+Executed the actual matrix CLI, native application/Runner, Recorder/report reader and automatic harvester once on each source through the mandatory isolation launcher, using the unchanged synthetic 24-bar author fixture. Both workers completed all provided rows with no trades. Both matrix consumers retain numeric zero trade count, rate and net P&L from the native report. The base overwrites the synthetic shared pack; the composed candidate preserves it and saves a pack beneath its matrix report identity. This checks the actual combined caller path after the intervening reader change, not pattern quality or profitability.
+
+SOURCE.json, VERIFICATION.json, native-run output and RESULT.json retain exact source/input/output identities. The transport payload was reconstructed and matched against its sandbox-reported size/SHA-256. All inputs, account files and credentials were disposable synthetic files. No host production/configuration/PM2/broker/provider or real learned pack changed. The independent original review's stated limitations continue to apply; final source reconciliation is a separate receipt.

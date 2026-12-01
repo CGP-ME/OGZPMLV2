@@ -1,0 +1,12 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-output/fixtures/native-harvest.py",
+    "--",
+    "python3",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-output/fixtures/native-harvest.py"
+  ],
+  "exitCode": 0
+}

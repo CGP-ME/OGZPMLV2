@@ -1,0 +1,353 @@
+{
+  "createdAt": "2026-12-01T12:40:14.790705+00:00",
+  "baseCommit": "71d71da31666cbb706a11bd65a3cce7791a5976a",
+  "baseTree": "31cafdfac9c15fea7a7ca4404780f6ce31931e9c",
+  "candidateTree": "455b4747bb7c9721fd322245de2b6d9c87ce1ba5",
+  "priorReviewedCandidate": "9608bb737fc510848de26e67a806b26fdee792f1",
+  "priorFreeze": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-output/independent-review/FREEZE.json",
+    "sha256": "f4aa4f59c2d85d4d935fae3046c420adde39892225b91494d4659818e0ac3b02"
+  },
+  "diffScope": "Exactly one changed line in tools/matrix-sweep.js:939; no other changed paths.",
+  "sourceOnly": true,
+  "nativeExecutions": 0,
+  "priorNativeEvidenceIsNotReattributedToThisTree": true,
+  "parentCompositionResultsRead": false,
+  "sources": [
+    {
+      "path": "tools/matrix-sweep.js",
+      "currentReadRanges": [
+        [
+          1,
+          85
+        ],
+        [
+          431,
+          746
+        ],
+        [
+          734,
+          965
+        ],
+        [
+          965,
+          980
+        ],
+        [
+          989,
+          1010
+        ],
+        [
+          1102,
+          1131
+        ]
+      ],
+      "coverage": "Current ranges only; other lines identity-checked against the prior frozen review, not reread here.",
+      "versions": [
+        {
+          "ref": "9608bb737fc510848de26e67a806b26fdee792f1",
+          "blob": "e12636b2441bec6b2dc9c976a4cc5b65b9baa88e",
+          "sha256": "7cf015ab3638ee0d1bcabb8577d70ee3a91150718be015bc21e526ce5cf0daee",
+          "bytes": 50610,
+          "lines": 1200
+        },
+        {
+          "ref": "71d71da31666cbb706a11bd65a3cce7791a5976a",
+          "blob": "c8a1ff9c712b7203d5fb2d607b9a45e2bf7b2069",
+          "sha256": "ac2f9e2c5adf18dbc55df5c7f1f918060dd9e52edfdd58580d5757ab3e1b896d",
+          "bytes": 47893,
+          "lines": 1154
+        },
+        {
+          "ref": "455b4747bb7c9721fd322245de2b6d9c87ce1ba5",
+          "blob": "e713f6561bf248dc629fe3df709bd44b535c1c7c",
+          "sha256": "7b282ded9859dfe5f974f622b80b0ef2ea6de6f972a5974b08e9d420638b0c08",
+          "bytes": 47930,
+          "lines": 1154
+        }
+      ],
+      "unchangedFromPriorReviewedCandidate": false
+    },
+    {
+      "path": "tools/backtest-worker-env.js",
+      "currentReadRanges": [
+        [
+          82,
+          202
+        ]
+      ],
+      "coverage": "Current ranges only; other lines identity-checked against the prior frozen review, not reread here.",
+      "versions": [
+        {
+          "ref": "9608bb737fc510848de26e67a806b26fdee792f1",
+          "blob": "7e20694c8fbb35d25b59b72f6773b30e88a5d99e",
+          "sha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+          "bytes": 9580,
+          "lines": 235
+        },
+        {
+          "ref": "71d71da31666cbb706a11bd65a3cce7791a5976a",
+          "blob": "7e20694c8fbb35d25b59b72f6773b30e88a5d99e",
+          "sha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+          "bytes": 9580,
+          "lines": 235
+        },
+        {
+          "ref": "455b4747bb7c9721fd322245de2b6d9c87ce1ba5",
+          "blob": "7e20694c8fbb35d25b59b72f6773b30e88a5d99e",
+          "sha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+          "bytes": 9580,
+          "lines": 235
+        }
+      ],
+      "unchangedFromPriorReviewedCandidate": true
+    },
+    {
+      "path": "tools/harvest-pattern-pack.js",
+      "currentReadRanges": [
+        [
+          247,
+          286
+        ]
+      ],
+      "coverage": "Current ranges only; other lines identity-checked against the prior frozen review, not reread here.",
+      "versions": [
+        {
+          "ref": "9608bb737fc510848de26e67a806b26fdee792f1",
+          "blob": "99fc9e819a317ee1e365c4881e2396bf1386df9b",
+          "sha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+          "bytes": 11531,
+          "lines": 333
+        },
+        {
+          "ref": "71d71da31666cbb706a11bd65a3cce7791a5976a",
+          "blob": "99fc9e819a317ee1e365c4881e2396bf1386df9b",
+          "sha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+          "bytes": 11531,
+          "lines": 333
+        },
+        {
+          "ref": "455b4747bb7c9721fd322245de2b6d9c87ce1ba5",
+          "blob": "99fc9e819a317ee1e365c4881e2396bf1386df9b",
+          "sha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa",
+          "bytes": 11531,
+          "lines": 333
+        }
+      ],
+      "unchangedFromPriorReviewedCandidate": true
+    },
+    {
+      "path": "core/TRAIDecisionModule.js",
+      "currentReadRanges": [
+        [
+          61,
+          71
+        ]
+      ],
+      "coverage": "Current ranges only; other lines identity-checked against the prior frozen review, not reread here.",
+      "versions": [
+        {
+          "ref": "9608bb737fc510848de26e67a806b26fdee792f1",
+          "blob": "38ed64de0a1eff9bf6ef1352744e4ae5795f1a49",
+          "sha256": "8fe62ee8f07d9456cfe2bd3b7b0a8008358846f09fb245dc7c5bc05eb28f1a97",
+          "bytes": 49137,
+          "lines": 1195
+        },
+        {
+          "ref": "71d71da31666cbb706a11bd65a3cce7791a5976a",
+          "blob": "38ed64de0a1eff9bf6ef1352744e4ae5795f1a49",
+          "sha256": "8fe62ee8f07d9456cfe2bd3b7b0a8008358846f09fb245dc7c5bc05eb28f1a97",
+          "bytes": 49137,
+          "lines": 1195
+        },
+        {
+          "ref": "455b4747bb7c9721fd322245de2b6d9c87ce1ba5",
+          "blob": "38ed64de0a1eff9bf6ef1352744e4ae5795f1a49",
+          "sha256": "8fe62ee8f07d9456cfe2bd3b7b0a8008358846f09fb245dc7c5bc05eb28f1a97",
+          "bytes": 49137,
+          "lines": 1195
+        }
+      ],
+      "unchangedFromPriorReviewedCandidate": true
+    },
+    {
+      "path": "config/settings.json",
+      "currentReadRanges": [
+        [
+          3857,
+          3868
+        ]
+      ],
+      "coverage": "Current ranges only; other lines identity-checked against the prior frozen review, not reread here.",
+      "versions": [
+        {
+          "ref": "9608bb737fc510848de26e67a806b26fdee792f1",
+          "blob": "e99e9eb31779c1bf5d34270ae7475af39cb48e39",
+          "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+          "bytes": 137656,
+          "lines": 3964
+        },
+        {
+          "ref": "71d71da31666cbb706a11bd65a3cce7791a5976a",
+          "blob": "e99e9eb31779c1bf5d34270ae7475af39cb48e39",
+          "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+          "bytes": 137656,
+          "lines": 3964
+        },
+        {
+          "ref": "455b4747bb7c9721fd322245de2b6d9c87ce1ba5",
+          "blob": "e99e9eb31779c1bf5d34270ae7475af39cb48e39",
+          "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+          "bytes": 137656,
+          "lines": 3964
+        }
+      ],
+      "unchangedFromPriorReviewedCandidate": true
+    },
+    {
+      "path": "core/TRAIPatternIntegration.js",
+      "currentReadRanges": [],
+      "coverage": "Current ranges only; other lines identity-checked against the prior frozen review, not reread here.",
+      "versions": [
+        {
+          "ref": "9608bb737fc510848de26e67a806b26fdee792f1",
+          "blob": "20043b992ffe0c258476c35e9c774df38253bc8b",
+          "sha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+          "bytes": 7940,
+          "lines": 243
+        },
+        {
+          "ref": "71d71da31666cbb706a11bd65a3cce7791a5976a",
+          "blob": "20043b992ffe0c258476c35e9c774df38253bc8b",
+          "sha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+          "bytes": 7940,
+          "lines": 243
+        },
+        {
+          "ref": "455b4747bb7c9721fd322245de2b6d9c87ce1ba5",
+          "blob": "20043b992ffe0c258476c35e9c774df38253bc8b",
+          "sha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+          "bytes": 7940,
+          "lines": 243
+        }
+      ],
+      "unchangedFromPriorReviewedCandidate": true
+    },
+    {
+      "path": "core/OutputPaths.js",
+      "currentReadRanges": [],
+      "coverage": "Current ranges only; other lines identity-checked against the prior frozen review, not reread here.",
+      "versions": [
+        {
+          "ref": "9608bb737fc510848de26e67a806b26fdee792f1",
+          "blob": "d0817a2e029a1546cd763ab2cff336fda6aca6a6",
+          "sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+          "bytes": 2815,
+          "lines": 95
+        },
+        {
+          "ref": "71d71da31666cbb706a11bd65a3cce7791a5976a",
+          "blob": "d0817a2e029a1546cd763ab2cff336fda6aca6a6",
+          "sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+          "bytes": 2815,
+          "lines": 95
+        },
+        {
+          "ref": "455b4747bb7c9721fd322245de2b6d9c87ce1ba5",
+          "blob": "d0817a2e029a1546cd763ab2cff336fda6aca6a6",
+          "sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+          "bytes": 2815,
+          "lines": 95
+        }
+      ],
+      "unchangedFromPriorReviewedCandidate": true
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "currentReadRanges": [],
+      "coverage": "Current ranges only; other lines identity-checked against the prior frozen review, not reread here.",
+      "versions": [
+        {
+          "ref": "9608bb737fc510848de26e67a806b26fdee792f1",
+          "blob": "95573b5dbc230df9dc26b47bbb55e909613d61a8",
+          "sha256": "476b5cc1070e976fbffeab41345f6395652e5cc5e625c3c6b755097145dd84ff",
+          "bytes": 101090,
+          "lines": 2310
+        },
+        {
+          "ref": "71d71da31666cbb706a11bd65a3cce7791a5976a",
+          "blob": "95573b5dbc230df9dc26b47bbb55e909613d61a8",
+          "sha256": "476b5cc1070e976fbffeab41345f6395652e5cc5e625c3c6b755097145dd84ff",
+          "bytes": 101090,
+          "lines": 2310
+        },
+        {
+          "ref": "455b4747bb7c9721fd322245de2b6d9c87ce1ba5",
+          "blob": "95573b5dbc230df9dc26b47bbb55e909613d61a8",
+          "sha256": "476b5cc1070e976fbffeab41345f6395652e5cc5e625c3c6b755097145dd84ff",
+          "bytes": 101090,
+          "lines": 2310
+        }
+      ],
+      "unchangedFromPriorReviewedCandidate": true
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "currentReadRanges": [],
+      "coverage": "Current ranges only; other lines identity-checked against the prior frozen review, not reread here.",
+      "versions": [
+        {
+          "ref": "9608bb737fc510848de26e67a806b26fdee792f1",
+          "blob": "f0a2d84404d4b4310ae026057ec241a19d480d0e",
+          "sha256": "f6bae8e02cde1e0a68cea5385c99ecdff9fef5fefd202206f63a0753cbc03804",
+          "bytes": 263702,
+          "lines": 5781
+        },
+        {
+          "ref": "71d71da31666cbb706a11bd65a3cce7791a5976a",
+          "blob": "f0a2d84404d4b4310ae026057ec241a19d480d0e",
+          "sha256": "f6bae8e02cde1e0a68cea5385c99ecdff9fef5fefd202206f63a0753cbc03804",
+          "bytes": 263702,
+          "lines": 5781
+        },
+        {
+          "ref": "455b4747bb7c9721fd322245de2b6d9c87ce1ba5",
+          "blob": "f0a2d84404d4b4310ae026057ec241a19d480d0e",
+          "sha256": "f6bae8e02cde1e0a68cea5385c99ecdff9fef5fefd202206f63a0753cbc03804",
+          "bytes": 263702,
+          "lines": 5781
+        }
+      ],
+      "unchangedFromPriorReviewedCandidate": true
+    },
+    {
+      "path": "config/internals.json",
+      "currentReadRanges": [],
+      "coverage": "Current ranges only; other lines identity-checked against the prior frozen review, not reread here.",
+      "versions": [
+        {
+          "ref": "9608bb737fc510848de26e67a806b26fdee792f1",
+          "blob": "3b23b6faff2587f105ab7968475ab888b281e689",
+          "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+          "bytes": 104109,
+          "lines": 2949
+        },
+        {
+          "ref": "71d71da31666cbb706a11bd65a3cce7791a5976a",
+          "blob": "3b23b6faff2587f105ab7968475ab888b281e689",
+          "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+          "bytes": 104109,
+          "lines": 2949
+        },
+        {
+          "ref": "455b4747bb7c9721fd322245de2b6d9c87ce1ba5",
+          "blob": "3b23b6faff2587f105ab7968475ab888b281e689",
+          "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+          "bytes": 104109,
+          "lines": 2949
+        }
+      ],
+      "unchangedFromPriorReviewedCandidate": true
+    }
+  ]
+}

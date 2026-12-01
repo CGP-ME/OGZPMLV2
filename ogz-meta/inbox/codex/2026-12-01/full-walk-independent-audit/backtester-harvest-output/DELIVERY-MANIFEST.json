@@ -1,0 +1,101 @@
+{
+  "preparedUtc": "2026-12-01T12:43:07.616481+00:00",
+  "base": "71d71da31666cbb706a11bd65a3cce7791a5976a",
+  "candidate": "455b4747bb7c9721fd322245de2b6d9c87ce1ba5",
+  "sourceFiles": [
+    {
+      "path": "tools/matrix-sweep.js",
+      "sha256": "7b282ded9859dfe5f974f622b80b0ef2ea6de6f972a5974b08e9d420638b0c08"
+    }
+  ],
+  "verifiedSeals": [
+    {
+      "path": "FREEZE.json",
+      "sha256": "94859ff901c52c625df90cb00bd68dc1cb40e3d83d0789ee0a678a88585c42e1",
+      "checkedFiles": 13,
+      "checkedBytes": 2464301
+    },
+    {
+      "path": "independent-review/FREEZE.json",
+      "sha256": "f4aa4f59c2d85d4d935fae3046c420adde39892225b91494d4659818e0ac3b02",
+      "checkedFiles": 29,
+      "checkedBytes": 10713721
+    },
+    {
+      "path": "current-integration/FREEZE.json",
+      "sha256": "fef6225e84451b7bc7c8a06380b4e153123887745c21e520377b5803b2ceec20",
+      "checkedFiles": 9,
+      "checkedBytes": 2352979
+    },
+    {
+      "path": "integration-review/FREEZE.json",
+      "sha256": "48f49e3a4ab0703ce02a0970008f05ffbf5e8b138a8e02adac871ac02ea139c9",
+      "checkedFiles": 9,
+      "checkedBytes": 173406
+    }
+  ],
+  "supportingFiles": [
+    {
+      "path": "independent-review/REPORT.md",
+      "bytes": 12947,
+      "sha256": "93a126970f635f943445b614e384f354ed0a057e015c686d55f8895f958d3f6b"
+    },
+    {
+      "path": "independent-review/SOURCE-MANIFEST.json",
+      "bytes": 151749,
+      "sha256": "4526b3c211492edbb6641089da8f04780e096c788a7ce090485077bd4623ec86"
+    },
+    {
+      "path": "independent-review/FREEZE.json",
+      "bytes": 5165,
+      "sha256": "f4aa4f59c2d85d4d935fae3046c420adde39892225b91494d4659818e0ac3b02"
+    },
+    {
+      "path": "current-integration/RECEIPT.md",
+      "bytes": 1475,
+      "sha256": "f0c7eef444f158b5bbff87e903e6c32acabe818ac68961e4bf7d2511957736e8"
+    },
+    {
+      "path": "current-integration/SOURCE.json",
+      "bytes": 626,
+      "sha256": "25cf067f572d150e6b0f0783e0bc56e0c7d4a7b31503a7e3b8d29174668d5730"
+    },
+    {
+      "path": "current-integration/VERIFICATION.json",
+      "bytes": 4041,
+      "sha256": "fbc7feadee53d3a78b51cb9cddae69c871bca15a3f8740f7364c823fbef9c64d"
+    },
+    {
+      "path": "current-integration/COMMAND.json",
+      "bytes": 368,
+      "sha256": "672a38c0766a59a1f1afcbe4a1d5dddf9ef9859f02cc3ed1d24ea16b0c7d2b93"
+    },
+    {
+      "path": "current-integration/FREEZE.json",
+      "bytes": 1414,
+      "sha256": "fef6225e84451b7bc7c8a06380b4e153123887745c21e520377b5803b2ceec20"
+    },
+    {
+      "path": "integration-review/RECONCILIATION.md",
+      "bytes": 7222,
+      "sha256": "7ca36698f92b826ab8d04beac7df3ccdd7ada75c5c592ba8b24cae830315e2a8"
+    },
+    {
+      "path": "integration-review/SOURCE-MANIFEST.json",
+      "bytes": 12628,
+      "sha256": "077d9f3602012c10390d868263cf314a5ee70f9c055d4eb36660c5a525eeb386"
+    },
+    {
+      "path": "integration-review/FREEZE.json",
+      "bytes": 1809,
+      "sha256": "48f49e3a4ab0703ce02a0970008f05ffbf5e8b138a8e02adac871ac02ea139c9"
+    },
+    {
+      "path": "DELIVERY-SOURCE-PRESERVATION.json",
+      "bytes": 5525,
+      "sha256": "c3512f6fa46ab8937626f5e56569d5c1c91c8985e43daa2934da86e94022487d"
+    }
+  ],
+  "localOnly": "Raw synthetic sources, fixtures, logs and execution outputs remain local and are identified by published seals.",
+  "activation": "No PM2 or live runtime activation."
+}

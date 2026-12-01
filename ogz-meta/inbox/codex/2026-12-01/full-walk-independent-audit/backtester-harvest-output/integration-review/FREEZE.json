@@ -1,0 +1,57 @@
+{
+  "frozenAt": "2026-12-01T12:40:41.960387+00:00",
+  "disposition": "Unchanged: no introduced blocker for saved harvest-output ownership; bounded source reconciliation only.",
+  "baseCommit": "71d71da31666cbb706a11bd65a3cce7791a5976a",
+  "candidateTree": "455b4747bb7c9721fd322245de2b6d9c87ce1ba5",
+  "fileCount": 9,
+  "totalBytes": 173406,
+  "files": [
+    {
+      "path": "END.json",
+      "sha256": "6e421aa69bd5dca28492517679fe6eeb663cfc5d5d8691a576140682151f27d3",
+      "bytes": 5098
+    },
+    {
+      "path": "READ-EXCERPTS.txt",
+      "sha256": "4e5800d8fa76a3df6d8a234d128d5d14e0a89347903a647a56b6e936bbe660fd",
+      "bytes": 42514
+    },
+    {
+      "path": "RECONCILIATION.md",
+      "sha256": "7ca36698f92b826ab8d04beac7df3ccdd7ada75c5c592ba8b24cae830315e2a8",
+      "bytes": 7222
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "sha256": "077d9f3602012c10390d868263cf314a5ee70f9c055d4eb36660c5a525eeb386",
+      "bytes": 12628
+    },
+    {
+      "path": "START.json",
+      "sha256": "ef31054fc50f33eee8b5532c63df8372e3f061ec10d95f153e72d4a3623b3a6c",
+      "bytes": 7670
+    },
+    {
+      "path": "STATIC-COMMANDS.json",
+      "sha256": "cabd7f9f93c9a48a96557ec8893327c0f69d66ad8a14676e4e047782cb8f8f9d",
+      "bytes": 1619
+    },
+    {
+      "path": "source/base/tools/matrix-sweep.js",
+      "sha256": "ac2f9e2c5adf18dbc55df5c7f1f918060dd9e52edfdd58580d5757ab3e1b896d",
+      "bytes": 47893
+    },
+    {
+      "path": "source/candidate/tools/matrix-sweep.js",
+      "sha256": "7b282ded9859dfe5f974f622b80b0ef2ea6de6f972a5974b08e9d420638b0c08",
+      "bytes": 47930
+    },
+    {
+      "path": "source.diff",
+      "sha256": "686a3e65c1876a842a48a20d912eb5386a6109cecabc0e4192719cbccf583625",
+      "bytes": 832
+    }
+  ],
+  "priorReviewImmutable": true,
+  "nativeExecutions": 0
+}

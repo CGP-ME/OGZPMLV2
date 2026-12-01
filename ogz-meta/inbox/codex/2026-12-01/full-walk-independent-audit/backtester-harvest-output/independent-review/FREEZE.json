@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "frozenAt": "2026-12-01T12:30:00.659525+00:00",
+  "baseRef": "60a3467de07f4b4110dd7595ba37a0ac0adb78f6",
+  "candidateTree": "9608bb737fc510848de26e67a806b26fdee792f1",
+  "disposition": "No introduced blocker for saved harvest-output ownership; schema/input validity/promotion and direct order/PnL effects not certified.",
+  "outsideAuthorOrPeerOutcomesReadBeforeFreeze": false,
+  "fileCount": 29,
+  "totalBytes": 10713721,
+  "files": [
+    {
+      "path": "REPORT.md",
+      "bytes": 12947,
+      "sha256": "93a126970f635f943445b614e384f354ed0a057e015c686d55f8895f958d3f6b"
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "bytes": 151749,
+      "sha256": "4526b3c211492edbb6641089da8f04780e096c788a7ce090485077bd4623ec86"
+    },
+    {
+      "path": "START.json",
+      "bytes": 7924,
+      "sha256": "47e5318f0c09de7d0dbc68561b5f38bce7fd809a1fde04cd1604a1852e2cc519"
+    },
+    {
+      "path": "STATIC-RECEIPTS.json",
+      "bytes": 6858,
+      "sha256": "20bbc71bd124eb79af862a66332ec107c40af6ba4ba9747cc2b49efd91d6878c"
+    },
+    {
+      "path": "WORKSPACE-END.json",
+      "bytes": 8339,
+      "sha256": "ec63280f86ca4a9fa4e485ef4458102ceee4c0196eab2299c31513a774d7fbb5"
+    },
+    {
+      "path": "fixtures/native-worker-v1.cjs",
+      "bytes": 2003,
+      "sha256": "44527b5869a672b1efabff802135d8787dc098f240e6639e029f6119025a7f45"
+    },
+    {
+      "path": "fixtures/pin-guard-v1.cjs",
+      "bytes": 1158,
+      "sha256": "78cd82f0957892343a41b663aedd3338b27b550970f82749fe1ff4f99b56fc9b"
+    },
+    {
+      "path": "fixtures/probe-v1.cjs",
+      "bytes": 7917,
+      "sha256": "97bad715db611b513e40d10380c3219ffca824db54b87a9b2a999370a4b02f30"
+    },
+    {
+      "path": "fixtures/run-v1.py",
+      "bytes": 2030,
+      "sha256": "6d85e5bc8173094cd4889c070b0eda95d2cdbc0159a2876dbe70c4c863b1adb7"
+    },
+    {
+      "path": "fixtures/source-bundle-v1.json",
+      "bytes": 9788364,
+      "sha256": "2bccd92601f0b0a206affca64b2e482ff399460ae698fdaa3065bea2e2dc6de6"
+    },
+    {
+      "path": "runs/01-base/COMMAND.json",
+      "bytes": 2109,
+      "sha256": "7e04f5d81a4db5dc5835103341aa2a48df73435ac6c60ccb10f6dc6368c70951"
+    },
+    {
+      "path": "runs/01-base/OBSERVATIONS.json",
+      "bytes": 73068,
+      "sha256": "f1a4e76434c7e7b98f15ddeff11ecdd484b8dc39854717e247722eb4f94ed627"
+    },
+    {
+      "path": "runs/01-base/STATUS.json",
+      "bytes": 2218,
+      "sha256": "0c7f4c957403332edfa4386cc2d8407721b067c9447092dec8991da0511b7a55"
+    },
+    {
+      "path": "runs/01-base/stderr.txt",
+      "bytes": 94,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    },
+    {
+      "path": "runs/01-base/stdout.txt",
+      "bytes": 11503,
+      "sha256": "be4aa51694bcc7c0ba330366d1b0359089f3062fa7736c5faa2dafcacdf0ce3a"
+    },
+    {
+      "path": "runs/01-candidate/COMMAND.json",
+      "bytes": 2114,
+      "sha256": "0e974195b3ba9f532c646a18ea1409d727f4c0fd6b706299959ca24fd1033952"
+    },
+    {
+      "path": "runs/01-candidate/OBSERVATIONS.json",
+      "bytes": 145203,
+      "sha256": "db89ce103b062dd55f11fe736b5d147a1a29068230f73f09921fff8af4298ebb"
+    },
+    {
+      "path": "runs/01-candidate/STATUS.json",
+      "bytes": 2222,
+      "sha256": "d24a87f7cdafbc39a8fc5d9066ce8c38d299508f0c493507432bc7ffde943cd5"
+    },
+    {
+      "path": "runs/01-candidate/stderr.txt",
+      "bytes": 94,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    },
+    {
+      "path": "runs/01-candidate/stdout.txt",
+      "bytes": 20087,
+      "sha256": "176d89d482267e65f7253be0aaaf57418973c7e697a3375403e2ccc584a893ef"
+    },
+    {
+      "path": "source.diff",
+      "bytes": 832,
+      "sha256": "4251783d8d7054142aedf07293fe31b07c5fd1ad2fe70ae71761b585878f2ea2"
+    },
+    {
+      "path": "sources/config/internals.json",
+      "bytes": 104109,
+      "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7"
+    },
+    {
+      "path": "sources/config/settings.json",
+      "bytes": 137656,
+      "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf"
+    },
+    {
+      "path": "sources/core/OutputPaths.js",
+      "bytes": 2815,
+      "sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237"
+    },
+    {
+      "path": "sources/core/TRAIDecisionModule.js",
+      "bytes": 49137,
+      "sha256": "8fe62ee8f07d9456cfe2bd3b7b0a8008358846f09fb245dc7c5bc05eb28f1a97"
+    },
+    {
+      "path": "sources/core/TRAIPatternIntegration.js",
+      "bytes": 7940,
+      "sha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e"
+    },
+    {
+      "path": "sources/core/TradingLoop.js",
+      "bytes": 101090,
+      "sha256": "476b5cc1070e976fbffeab41345f6395652e5cc5e625c3c6b755097145dd84ff"
+    },
+    {
+      "path": "sources/tools/harvest-pattern-pack.js",
+      "bytes": 11531,
+      "sha256": "cb355e711452f77d7145c651f35d8a7d031958b31d47e6668f4475c5b4ec77fa"
+    },
+    {
+      "path": "sources/tools/matrix-sweep.js",
+      "bytes": 50610,
+      "sha256": "7cf015ab3638ee0d1bcabb8577d70ee3a91150718be015bc21e526ce5cf0daee"
+    }
+  ],
+  "excludesOnly": "FREEZE.json"
+}

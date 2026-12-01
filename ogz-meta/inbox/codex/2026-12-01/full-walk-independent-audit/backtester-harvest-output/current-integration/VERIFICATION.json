@@ -1,0 +1,88 @@
+{
+  "source": {
+    "base": "71d71da31666cbb706a11bd65a3cce7791a5976a",
+    "candidate": "455b4747bb7c9721fd322245de2b6d9c87ce1ba5",
+    "reviewedBase": "60a3467de07f4b4110dd7595ba37a0ac0adb78f6",
+    "reviewedCandidate": "9608bb737fc510848de26e67a806b26fdee792f1",
+    "createdUtc": "2026-12-01T12:34:21.128437+00:00",
+    "sourceFile": "tools/matrix-sweep.js",
+    "baseSha256": "ac2f9e2c5adf18dbc55df5c7f1f918060dd9e52edfdd58580d5757ab3e1b896d",
+    "candidateSha256": "7b282ded9859dfe5f974f622b80b0ef2ea6de6f972a5974b08e9d420638b0c08",
+    "scope": "Same reviewed one-line harvest destination, composed with delivered report readers and CSV identity."
+  },
+  "payloadIdentity": {
+    "bytes": 525800,
+    "sha256": "2848ea88b470ef48ba5d43ff5e4470bceee5e0fb688b0d01aacf2dcfc105cff3"
+  },
+  "observations": {
+    "base": {
+      "exitCode": 0,
+      "executionComplete": true,
+      "processed": 24,
+      "tradeCount": 0,
+      "sharedPreserved": false,
+      "packPaths": [],
+      "matrixKeys": [
+        "timestamp",
+        "hardware",
+        "dataFile",
+        "stockMode",
+        "tuningProfile",
+        "feeProfile",
+        "totalConfigs",
+        "parsedConfigs",
+        "erroredConfigs",
+        "totalTime",
+        "bestPerStrategy",
+        "results",
+        "failed"
+      ],
+      "stdoutTail": " $0.00\n\nJSON: /opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-output/fixtures/outputs/base/matrix-tsla-synthetic-RSI-conf-2026-12-01-1796128493888.json\nCSV: /opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-output/fixtures/outputs/base/matrix-tsla-synthetic-RSI-conf-2026-12-01-1796128493888.csv\n\nOVERALL BEST: RSI TF=15m LockedSL=0.8% Tiers=default Conf=60%\n   P&L: $0.00 | Trades: 0 | WR: 0.0%\n\n[TRAI] Auto-harvesting pattern pack from sweep results...\n[TRAI] Pattern pack: 0 patterns, 0 anti-patterns from 0 trades (0 dimensions)\n[TRAI] Output: /opt/ogzprime/OGZPMLV2/data/pattern-pack.json\n",
+      "matrixResult": {
+        "trades": 0,
+        "winRate": 0,
+        "netPnl": 0,
+        "fees": null,
+        "exitCode": 0,
+        "error": null,
+        "executionComplete": true
+      }
+    },
+    "candidate": {
+      "exitCode": 0,
+      "executionComplete": true,
+      "processed": 24,
+      "tradeCount": 0,
+      "sharedPreserved": true,
+      "packPaths": [
+        "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-output/fixtures/outputs/candidate/harvest/matrix-tsla-synthetic-RSI-conf-2026-12-01-1796128496014/pattern-pack.json"
+      ],
+      "matrixKeys": [
+        "timestamp",
+        "hardware",
+        "dataFile",
+        "stockMode",
+        "tuningProfile",
+        "feeProfile",
+        "totalConfigs",
+        "parsedConfigs",
+        "erroredConfigs",
+        "totalTime",
+        "bestPerStrategy",
+        "results",
+        "failed"
+      ],
+      "stdoutTail": "026-12-01-1796128496014.json\nCSV: /opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-output/fixtures/outputs/candidate/matrix-tsla-synthetic-RSI-conf-2026-12-01-1796128496014.csv\n\nOVERALL BEST: RSI TF=15m LockedSL=0.8% Tiers=default Conf=60%\n   P&L: $0.00 | Trades: 0 | WR: 0.0%\n\n[TRAI] Auto-harvesting pattern pack from sweep results...\n[TRAI] Pattern pack: 0 patterns, 0 anti-patterns from 0 trades (0 dimensions)\n[TRAI] Output: /opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-output/fixtures/outputs/candidate/harvest/matrix-tsla-synthetic-RSI-conf-2026-12-01-1796128496014/pattern-pack.json\n",
+      "matrixResult": {
+        "trades": 0,
+        "winRate": 0,
+        "netPnl": 0,
+        "fees": null,
+        "exitCode": 0,
+        "error": null,
+        "executionComplete": true
+      }
+    }
+  },
+  "scope": "Actual 24-bar matrix CLI, native worker and harvester on composed current source, zero trades; not a pattern quality or profitability proof."
+}

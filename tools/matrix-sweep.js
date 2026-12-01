@@ -936,7 +936,7 @@ async function runMatrix(configs, dataFile, stockMode, soloStrategy, phase, prof
       var runReportTags = Array.from(new Set(results
         .map(function(result) { return result.workerEnv && result.workerEnv.report && result.workerEnv.report.tag; })
         .filter(Boolean)));
-      var packOutputPath = path.join(PROJECT_ROOT, 'data', 'pattern-pack.json');
+      var packOutputPath = path.join(resultsDir, 'harvest', path.basename(reportPath, '.json'), 'pattern-pack.json');
       var harvestResult = harvestModule.harvest(resultsDir, packOutputPath, {
         minTrades: harvestOptions.minTrades,
         boostThreshold: harvestOptions.boostThreshold,

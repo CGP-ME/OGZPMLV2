@@ -1,0 +1,11 @@
+{
+  "base": "71d71da31666cbb706a11bd65a3cce7791a5976a",
+  "candidate": "455b4747bb7c9721fd322245de2b6d9c87ce1ba5",
+  "reviewedBase": "60a3467de07f4b4110dd7595ba37a0ac0adb78f6",
+  "reviewedCandidate": "9608bb737fc510848de26e67a806b26fdee792f1",
+  "createdUtc": "2026-12-01T12:34:21.128437+00:00",
+  "sourceFile": "tools/matrix-sweep.js",
+  "baseSha256": "ac2f9e2c5adf18dbc55df5c7f1f918060dd9e52edfdd58580d5757ab3e1b896d",
+  "candidateSha256": "7b282ded9859dfe5f974f622b80b0ef2ea6de6f972a5974b08e9d420638b0c08",
+  "scope": "Same reviewed one-line harvest destination, composed with delivered report readers and CSV identity."
+}

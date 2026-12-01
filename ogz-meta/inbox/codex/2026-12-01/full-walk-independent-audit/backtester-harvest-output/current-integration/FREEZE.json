@@ -1,0 +1,50 @@
+{
+  "frozenUtc": "2026-12-01T12:36:54.004038+00:00",
+  "files": [
+    {
+      "path": "COMMAND.json",
+      "bytes": 368,
+      "sha256": "672a38c0766a59a1f1afcbe4a1d5dddf9ef9859f02cc3ed1d24ea16b0c7d2b93"
+    },
+    {
+      "path": "RECEIPT.md",
+      "bytes": 1475,
+      "sha256": "f0c7eef444f158b5bbff87e903e6c32acabe818ac68961e4bf7d2511957736e8"
+    },
+    {
+      "path": "RESULT.json",
+      "bytes": 525800,
+      "sha256": "2848ea88b470ef48ba5d43ff5e4470bceee5e0fb688b0d01aacf2dcfc105cff3"
+    },
+    {
+      "path": "SOURCE.json",
+      "bytes": 626,
+      "sha256": "25cf067f572d150e6b0f0783e0bc56e0c7d4a7b31503a7e3b8d29174668d5730"
+    },
+    {
+      "path": "VERIFICATION.json",
+      "bytes": 4041,
+      "sha256": "fbc7feadee53d3a78b51cb9cddae69c871bca15a3f8740f7364c823fbef9c64d"
+    },
+    {
+      "path": "candidate.patch",
+      "bytes": 832,
+      "sha256": "686a3e65c1876a842a48a20d912eb5386a6109cecabc0e4192719cbccf583625"
+    },
+    {
+      "path": "native-run.stderr",
+      "bytes": 94,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    },
+    {
+      "path": "native-run.stdout",
+      "bytes": 64887,
+      "sha256": "8758cc9ca639ec44208df5a9541d693278b7802ca75cb33b64f8271cdcb50967"
+    },
+    {
+      "path": "source-input.json",
+      "bytes": 1754856,
+      "sha256": "b090c23ef644cccf6e6ec0e39274bd6200f0ef96999aaa9c7db46b705ff0e696"
+    }
+  ]
+}
