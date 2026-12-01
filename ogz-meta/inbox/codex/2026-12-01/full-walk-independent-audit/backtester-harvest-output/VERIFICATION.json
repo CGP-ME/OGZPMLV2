@@ -1,0 +1,139 @@
+{
+  "createdUtc": "2026-12-01T12:14:34.314787+00:00",
+  "source": {
+    "base": "60a3467de07f4b4110dd7595ba37a0ac0adb78f6",
+    "candidate": "9608bb737fc510848de26e67a806b26fdee792f1",
+    "createdUtc": "2026-12-01T12:07:20.415027+00:00",
+    "sourceFile": "tools/matrix-sweep.js",
+    "baseSha256": "c2d2ae5114e3ea947e29f091ebbb044ae672a4d39178877b29ad7af4ac629af8",
+    "candidateSha256": "7cf015ab3638ee0d1bcabb8577d70ee3a91150718be015bc21e526ce5cf0daee",
+    "scope": "Optional automatic harvest output ownership only; schema/feature validity remains separate. No host production edit."
+  },
+  "resultSha256": "1f2073853f9a81e5aedfbb35347c62e7bf32ca05de891ab856aec007f4e4b8aa",
+  "checks": [
+    {
+      "check": "base: exactly one completed native worker",
+      "pass": true
+    },
+    {
+      "check": "base: all provided rows processed",
+      "pass": true
+    },
+    {
+      "check": "base: no strategy outcomes fabricated",
+      "pass": true
+    },
+    {
+      "check": "base: learned bank decisions disabled",
+      "pass": true
+    },
+    {
+      "check": "candidate: exactly one completed native worker",
+      "pass": true
+    },
+    {
+      "check": "candidate: all provided rows processed",
+      "pass": true
+    },
+    {
+      "check": "candidate: no strategy outcomes fabricated",
+      "pass": true
+    },
+    {
+      "check": "candidate: learned bank decisions disabled",
+      "pass": true
+    },
+    {
+      "check": "base overwrites synthetic shared pack",
+      "pass": true
+    },
+    {
+      "check": "candidate preserves synthetic shared pack",
+      "pass": true
+    },
+    {
+      "check": "candidate writes one job-owned pack",
+      "pass": true
+    },
+    {
+      "check": "pack belongs to this matrix report identity",
+      "pass": true
+    },
+    {
+      "check": "companion report follows job ownership",
+      "pass": true
+    },
+    {
+      "check": "ownership change leaves outcome metrics unchanged",
+      "pass": true
+    }
+  ],
+  "observations": {
+    "base": {
+      "exitCode": 0,
+      "sharedPackPreserved": false,
+      "report": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-output/fixtures/outputs/base/runs/1796127180470-10-matrix-1796127179087-c09i-bdddcbbf-4731-4a0f-8f26-faaa2882f182/report-TSLA.json",
+      "summary": {
+        "totalTrades": 0,
+        "message": "No trades recorded",
+        "initialBalance": 10000,
+        "finalBalance": 10000,
+        "totalReturn": 0,
+        "totalPnL": 0,
+        "duration": "0.2s",
+        "candlesProcessed": 24,
+        "candlesAttempted": 24,
+        "candlesAccepted": 24,
+        "candlesRejected": 0,
+        "inputErrors": 0,
+        "errors": 0,
+        "executionErrors": 0,
+        "windowEndErrors": 0,
+        "executionComplete": true
+      },
+      "metrics": {
+        "totalTrades": 0,
+        "winningTrades": 0,
+        "losingTrades": 0,
+        "winRate": 0,
+        "totalPnL": 0
+      }
+    },
+    "candidate": {
+      "exitCode": 0,
+      "sharedPackPreserved": true,
+      "report": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-output/fixtures/outputs/candidate/runs/1796127182664-28-matrix-1796127181092-oys9-1c5ccfe8-3502-42ef-8bb4-7911bc61cb39/report-TSLA.json",
+      "summary": {
+        "totalTrades": 0,
+        "message": "No trades recorded",
+        "initialBalance": 10000,
+        "finalBalance": 10000,
+        "totalReturn": 0,
+        "totalPnL": 0,
+        "duration": "0.2s",
+        "candlesProcessed": 24,
+        "candlesAttempted": 24,
+        "candlesAccepted": 24,
+        "candlesRejected": 0,
+        "inputErrors": 0,
+        "errors": 0,
+        "executionErrors": 0,
+        "windowEndErrors": 0,
+        "executionComplete": true
+      },
+      "metrics": {
+        "totalTrades": 0,
+        "winningTrades": 0,
+        "losingTrades": 0,
+        "winRate": 0,
+        "totalPnL": 0
+      }
+    }
+  },
+  "candidatePackPath": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-output/fixtures/outputs/candidate/harvest/matrix-tsla-synthetic-RSI-conf-2026-12-01-1796127182940/pattern-pack.json",
+  "limitations": [
+    "One synthetic 24-bar zero-trade run per source; no profitability or nonempty pack validation.",
+    "No host operator state, live pattern pack, provider, broker or PM2 access.",
+    "Harvest schema, entry-known features, input acceptance and explicit promotion remain separate."
+  ]
+}

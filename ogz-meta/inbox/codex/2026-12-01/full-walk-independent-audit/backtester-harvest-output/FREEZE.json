@@ -1,0 +1,70 @@
+{
+  "createdUtc": "2026-12-01T12:14:34.320509+00:00",
+  "files": [
+    {
+      "path": "MANIFEST.md",
+      "bytes": 412,
+      "sha256": "05175becccad42308c8967e1607c6749a25f91cc4bfb6604e2d08830faafaf3e"
+    },
+    {
+      "path": "RECEIPT.md",
+      "bytes": 2500,
+      "sha256": "2c5125a870765938440f3a484632e8cd45b5fb25e51019e06db9219c2c4aeab1"
+    },
+    {
+      "path": "RESULT.json",
+      "bytes": 525417,
+      "sha256": "1f2073853f9a81e5aedfbb35347c62e7bf32ca05de891ab856aec007f4e4b8aa"
+    },
+    {
+      "path": "SOURCE.json",
+      "bytes": 513,
+      "sha256": "e5b218b88b8cae57ea89eae88b384bad28daf3fb3991fd69b51ec0ab05f2818a"
+    },
+    {
+      "path": "VERIFICATION.json",
+      "bytes": 4458,
+      "sha256": "7e10f473a92801aea91202d862571e75024280e9a1d184228453a7bf4706c98a"
+    },
+    {
+      "path": "base.js",
+      "bytes": 50573,
+      "sha256": "c2d2ae5114e3ea947e29f091ebbb044ae672a4d39178877b29ad7af4ac629af8"
+    },
+    {
+      "path": "candidate.js",
+      "bytes": 50610,
+      "sha256": "7cf015ab3638ee0d1bcabb8577d70ee3a91150718be015bc21e526ce5cf0daee"
+    },
+    {
+      "path": "candidate.patch",
+      "bytes": 832,
+      "sha256": "4251783d8d7054142aedf07293fe31b07c5fd1ad2fe70ae71761b585878f2ea2"
+    },
+    {
+      "path": "fixtures/native-harvest.py",
+      "bytes": 3520,
+      "sha256": "76d8d3892f024b43d3c51112c040f77dfb684873cbf395626ba3ce3e59c1713f"
+    },
+    {
+      "path": "native-run-command.json",
+      "bytes": 368,
+      "sha256": "672a38c0766a59a1f1afcbe4a1d5dddf9ef9859f02cc3ed1d24ea16b0c7d2b93"
+    },
+    {
+      "path": "native-run.stderr",
+      "bytes": 94,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    },
+    {
+      "path": "native-run.stdout",
+      "bytes": 64691,
+      "sha256": "3470cf981c8bc5cdc3c41163424f05e49b92f4afff6224f8f61cd8d7dcd4281c"
+    },
+    {
+      "path": "source-input.json",
+      "bytes": 1760313,
+      "sha256": "869a9407ed4fa7c5fe10cccae8397e30a29569a44915589a3de81a9456958a46"
+    }
+  ]
+}

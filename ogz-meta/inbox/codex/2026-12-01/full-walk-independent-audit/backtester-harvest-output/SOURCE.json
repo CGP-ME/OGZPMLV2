@@ -1,0 +1,9 @@
+{
+  "base": "60a3467de07f4b4110dd7595ba37a0ac0adb78f6",
+  "candidate": "9608bb737fc510848de26e67a806b26fdee792f1",
+  "createdUtc": "2026-12-01T12:07:20.415027+00:00",
+  "sourceFile": "tools/matrix-sweep.js",
+  "baseSha256": "c2d2ae5114e3ea947e29f091ebbb044ae672a4d39178877b29ad7af4ac629af8",
+  "candidateSha256": "7cf015ab3638ee0d1bcabb8577d70ee3a91150718be015bc21e526ce5cf0daee",
+  "scope": "Optional automatic harvest output ownership only; schema/feature validity remains separate. No host production edit."
+}

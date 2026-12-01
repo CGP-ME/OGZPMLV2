@@ -1,0 +1,3 @@
+# Native replay preparation evidence
+
+Source: exact commit 60a3467de07f4b4110dd7595ba37a0ac0adb78f6, read-only source preparation by the aligned backtester seat, and Trey's subsequent direct timing/visibility decisions. Date: 2026-12-01 UTC. Kept to make single-stream limitations, reusable production modules, unresolved policy and the approved same-close visibility decision inspectable before implementation. Preparation is frozen independently; later policy is a separate file. Source copies remain local and hash-sealed by preparation/FREEZE.json. No executed parity, provider-calendar validation or live runtime proof is claimed.

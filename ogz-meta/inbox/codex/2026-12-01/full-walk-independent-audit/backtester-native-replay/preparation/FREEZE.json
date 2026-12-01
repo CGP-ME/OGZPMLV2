@@ -1,0 +1,139 @@
+{
+  "frozenAt": "2026-12-01T12:14:02.710708+00:00",
+  "sourceRef": "60a3467de07f4b4110dd7595ba37a0ac0adb78f6",
+  "artifactCount": 26,
+  "totalBytes": 1585205,
+  "artifacts": [
+    {
+      "path": "ALIGNMENT.json",
+      "bytes": 2386,
+      "sha256": "20567f16105fc6c686a352e1b49df7919d4051d5f80ed91c9ea75393300b0bbb"
+    },
+    {
+      "path": "CUSTODY.final.json",
+      "bytes": 1162,
+      "sha256": "e08f6b86cd7b5ddbe58eb40f2e288426ffaf8678c1f679529f6bc0f8e6070900"
+    },
+    {
+      "path": "CUSTODY.initial.json",
+      "bytes": 892,
+      "sha256": "1729b0885c343baeb038d96d66bc3acf7c27fa1764ec3557777be1089997e3f5"
+    },
+    {
+      "path": "PREPARATION.md",
+      "bytes": 11937,
+      "sha256": "23ecf59c3e2d48a29e1ff6181772a63a44ca6143f8c1fe740c84511ad60f9346"
+    },
+    {
+      "path": "SOURCE.json",
+      "bytes": 4630,
+      "sha256": "3f09b71f6d1bb9a02a2bc42f3d0a7016766aabb848cd452e811aa3d6a1a54a8b"
+    },
+    {
+      "path": "source/config/settings.json",
+      "bytes": 137656,
+      "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf"
+    },
+    {
+      "path": "source/core/BacktestRunner.js",
+      "bytes": 36439,
+      "sha256": "2d9ee034496f7bc571f0f2f9f876c068e3207650e722e94e6d38c8564d3ec24f"
+    },
+    {
+      "path": "source/core/CandleAggregator.js",
+      "bytes": 6600,
+      "sha256": "905ebcd54e300cf3679d250e2e4c3ba93114f62ccf0325a47bc2177807f91a8a"
+    },
+    {
+      "path": "source/core/CandleProcessor.js",
+      "bytes": 56356,
+      "sha256": "ee750ecee3ea9bffea57687ba3470a9c9b336b4677c2fc7ffda0cab39f88ddd9"
+    },
+    {
+      "path": "source/core/CandleStore.js",
+      "bytes": 14621,
+      "sha256": "4dfcd6b8af14c02f2f7c95e5967f5d6bd327f751b86a1b1c42923ec65e7cdfe0"
+    },
+    {
+      "path": "source/core/DataFileInstrument.js",
+      "bytes": 4709,
+      "sha256": "f0695f028b6a16ede82c2f91781da668141900a62688c35f7e00c7a49defe4b9"
+    },
+    {
+      "path": "source/core/OrderExecutor.js",
+      "bytes": 263702,
+      "sha256": "f6bae8e02cde1e0a68cea5385c99ecdff9fef5fefd202206f63a0753cbc03804"
+    },
+    {
+      "path": "source/core/ReplayClosedCandleBoundary.js",
+      "bytes": 1482,
+      "sha256": "dae0b940c1f11321326472449cdb78fa2271ea00e8af5dea0e9943d8d292657e"
+    },
+    {
+      "path": "source/core/StateManager.js",
+      "bytes": 208949,
+      "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff"
+    },
+    {
+      "path": "source/core/StrategyOrchestrator.js",
+      "bytes": 136508,
+      "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739"
+    },
+    {
+      "path": "source/core/SymbolTradingContext.js",
+      "bytes": 7557,
+      "sha256": "b51a97564d335c1d1687f58de52abeadf80603ecc93def6f9d4792c7c73e117f"
+    },
+    {
+      "path": "source/core/TradingLoop.js",
+      "bytes": 101090,
+      "sha256": "476b5cc1070e976fbffeab41345f6395652e5cc5e625c3c6b755097145dd84ff"
+    },
+    {
+      "path": "source/foundation/ConfigLoader.js",
+      "bytes": 267638,
+      "sha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869"
+    },
+    {
+      "path": "source/modules/MultiTimeframeAdapter.js",
+      "bytes": 21525,
+      "sha256": "18fb966ad5e34782e24e7bc86e9b020f5a7cc647f2937ef57ec6c54a00f36e0a"
+    },
+    {
+      "path": "source/run-empire-v2.js",
+      "bytes": 191069,
+      "sha256": "d8b46386f3963305367b032e5eeb24c60e2fb4c3fb8bdc7c04b96e2e3948c437"
+    },
+    {
+      "path": "source/scripts/fetch-historical-candles.js",
+      "bytes": 4488,
+      "sha256": "ccd2ec52d7b46adc0cc311b415be812844ad50fefdd704d706c2e3a38888c1f7"
+    },
+    {
+      "path": "source/scripts/fetch-stock-data.js",
+      "bytes": 9240,
+      "sha256": "5623f30bdafad8a3f1989b2cd0e8661c9d88f75abdbb50302a86508d501d7f14"
+    },
+    {
+      "path": "source/tools/backtest-matrix.py",
+      "bytes": 44566,
+      "sha256": "172a4cf4627adbdebe4b9d13c0c81a657e6f2c83f214831e118151459daa98b1"
+    },
+    {
+      "path": "source/tools/backtest-worker-env.js",
+      "bytes": 9580,
+      "sha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473"
+    },
+    {
+      "path": "source/tools/fetch-candles.py",
+      "bytes": 40098,
+      "sha256": "18aa669f7f32f38d0e3ee4d2c530e65c06eba72d5522ad88c8fe4dc455306bba"
+    },
+    {
+      "path": "source/tools/instrument-env.js",
+      "bytes": 325,
+      "sha256": "d5875a4050f36d91c551d24698ce5ef2ef03229cdfb83053e9f8ecc6956c7375"
+    }
+  ],
+  "runtimeVerification": "Not performed; static preparation only"
+}

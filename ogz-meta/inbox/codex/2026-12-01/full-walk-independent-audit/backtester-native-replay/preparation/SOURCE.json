@@ -1,0 +1,131 @@
+{
+  "ref": "60a3467de07f4b4110dd7595ba37a0ac0adb78f6",
+  "sources": [
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "eb21c93899d74fdd874a06fcf42175b4451f67b5d0c7ad9e25d9816335cfb869",
+      "blob": "07be7cbb7247cecf92a0ee28e4aad15d8288930b",
+      "lines": 4668
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+      "blob": "e99e9eb31779c1bf5d34270ae7475af39cb48e39",
+      "lines": 3964
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "sha256": "2d9ee034496f7bc571f0f2f9f876c068e3207650e722e94e6d38c8564d3ec24f",
+      "blob": "0c36c445354ee7d1dd88427a8e5d08a7bcd67461",
+      "lines": 742
+    },
+    {
+      "path": "run-empire-v2.js",
+      "sha256": "d8b46386f3963305367b032e5eeb24c60e2fb4c3fb8bdc7c04b96e2e3948c437",
+      "blob": "1d74c9acd830cbff8914eaf5cf39092309e69188",
+      "lines": 4054
+    },
+    {
+      "path": "core/CandleProcessor.js",
+      "sha256": "ee750ecee3ea9bffea57687ba3470a9c9b336b4677c2fc7ffda0cab39f88ddd9",
+      "blob": "59074f92ab3fcd96f213da8b4ac6f790a2f2b3a6",
+      "lines": 1266
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "sha256": "476b5cc1070e976fbffeab41345f6395652e5cc5e625c3c6b755097145dd84ff",
+      "blob": "95573b5dbc230df9dc26b47bbb55e909613d61a8",
+      "lines": 2310
+    },
+    {
+      "path": "core/CandleStore.js",
+      "sha256": "4dfcd6b8af14c02f2f7c95e5967f5d6bd327f751b86a1b1c42923ec65e7cdfe0",
+      "blob": "a45f5734500c485b695207a2621f4821fb71782e",
+      "lines": 363
+    },
+    {
+      "path": "core/SymbolTradingContext.js",
+      "sha256": "b51a97564d335c1d1687f58de52abeadf80603ecc93def6f9d4792c7c73e117f",
+      "blob": "c04b73b4a4121dd51e449bc8622762d65b9ebee7",
+      "lines": 135
+    },
+    {
+      "path": "core/CandleAggregator.js",
+      "sha256": "905ebcd54e300cf3679d250e2e4c3ba93114f62ccf0325a47bc2177807f91a8a",
+      "blob": "911c4685d435111fbe57e845ea46873a537c1f13",
+      "lines": 230
+    },
+    {
+      "path": "core/ReplayClosedCandleBoundary.js",
+      "sha256": "dae0b940c1f11321326472449cdb78fa2271ea00e8af5dea0e9943d8d292657e",
+      "blob": "3d0ae62b3ae489c61adacc20060741b3d4ddb511",
+      "lines": 32
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+      "blob": "196d163f2530b9c19262e4d9b62bf33d6f419833",
+      "lines": 3119
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "f6bae8e02cde1e0a68cea5385c99ecdff9fef5fefd202206f63a0753cbc03804",
+      "blob": "f0a2d84404d4b4310ae026057ec241a19d480d0e",
+      "lines": 5781
+    },
+    {
+      "path": "tools/backtest-worker-env.js",
+      "sha256": "4e5b057d65dd6257a58118ca81317e215869d4feb97491914c3ee5840fdd0473",
+      "blob": "7e20694c8fbb35d25b59b72f6773b30e88a5d99e",
+      "lines": 235
+    },
+    {
+      "path": "modules/MultiTimeframeAdapter.js",
+      "sha256": "18fb966ad5e34782e24e7bc86e9b020f5a7cc647f2937ef57ec6c54a00f36e0a",
+      "blob": "a1e73f0633f5e8d649c31da9a93c286d04d69a58",
+      "lines": 519
+    },
+    {
+      "path": "core/StateManager.js",
+      "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+      "blob": "809d3825c1ec3cc5503de33856f0da7c9ff6cea7",
+      "lines": 5115
+    },
+    {
+      "path": "core/DataFileInstrument.js",
+      "sha256": "f0695f028b6a16ede82c2f91781da668141900a62688c35f7e00c7a49defe4b9",
+      "blob": "070cbf7a1367f3d436f3f0c0b4c5026a38c89a93",
+      "lines": 129
+    },
+    {
+      "path": "scripts/fetch-stock-data.js",
+      "sha256": "5623f30bdafad8a3f1989b2cd0e8661c9d88f75abdbb50302a86508d501d7f14",
+      "blob": "1053e3f0e416d4965d679018a0ee94231c3da3e1",
+      "lines": 262
+    },
+    {
+      "path": "scripts/fetch-historical-candles.js",
+      "sha256": "ccd2ec52d7b46adc0cc311b415be812844ad50fefdd704d706c2e3a38888c1f7",
+      "blob": "c82967265360061f32b4b3c011fb9b78fee83d1b",
+      "lines": 140
+    },
+    {
+      "path": "tools/fetch-candles.py",
+      "sha256": "18aa669f7f32f38d0e3ee4d2c530e65c06eba72d5522ad88c8fe4dc455306bba",
+      "blob": "52742efc8ae21ff579720ecd1d41ba5603a7a4cd",
+      "lines": 785
+    },
+    {
+      "path": "tools/instrument-env.js",
+      "sha256": "d5875a4050f36d91c551d24698ce5ef2ef03229cdfb83053e9f8ecc6956c7375",
+      "blob": "0e6906f31ae46abe518b8337af4e4dfe394c6345",
+      "lines": 15
+    },
+    {
+      "path": "tools/backtest-matrix.py",
+      "sha256": "172a4cf4627adbdebe4b9d13c0c81a657e6f2c83f214831e118151459daa98b1",
+      "blob": "448ce1192d64037ec3ac2ddf0443aa6a05059b6f",
+      "lines": 745
+    }
+  ]
+}

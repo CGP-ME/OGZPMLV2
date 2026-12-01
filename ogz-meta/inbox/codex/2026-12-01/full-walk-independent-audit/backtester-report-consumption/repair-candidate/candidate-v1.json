@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-01T12:01:27.031411+00:00",
+  "baseTree": "c83988b122cdb7d0d4116f8013ce58c00c0f8d33",
+  "candidateTree": "f015c43f0734a116ebc981a58a664a6c8e33f100",
+  "changed": [
+    {
+      "path": "test/matrix-sweep-surface.test.js",
+      "mode": "100644",
+      "blob": "3f8995e6ec07f7450f27ef6cc77547ee7f126a65",
+      "sha256": "42cd010c9f90f9bc3d5fdef75a88e94651593d1ec1e48c4ccb62b9265c3fe142",
+      "bytes": 28450
+    },
+    {
+      "path": "test/parallel-backtest-solo-env.test.js",
+      "mode": "100644",
+      "blob": "4917b7fa10ca8a5312e1f302eedbca6bc7d27d41",
+      "sha256": "3947a7af7fc33b0283298705469081205e8d9da04980db6236f58960ba31f30e",
+      "bytes": 19354
+    },
+    {
+      "path": "tools/grid-search-confidence.js",
+      "mode": "100644",
+      "blob": "a949fe6f973d82cafc30a061a2d9d5dc7001da99",
+      "sha256": "82ef627be966e672db8d113937fa5dac59b648e16b9bcf600fac09c12dabc3d7",
+      "bytes": 10239
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "mode": "100644",
+      "blob": "c8a1ff9c712b7203d5fb2d607b9a45e2bf7b2069",
+      "sha256": "ac2f9e2c5adf18dbc55df5c7f1f918060dd9e52edfdd58580d5757ab3e1b896d",
+      "bytes": 47893
+    },
+    {
+      "path": "tools/parallel-backtest.js",
+      "mode": "100644",
+      "blob": "3cc1d01108251d55d6778a42f684ed89dbbad202",
+      "sha256": "289d3d3275affe58ff3e9b54e73a1cc6fa9e80b78ad8dd6dcdfb99950c145af4",
+      "bytes": 35485
+    }
+  ],
+  "realIndexUsedForConstruction": false
+}
