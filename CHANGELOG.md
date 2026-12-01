@@ -1,3 +1,10 @@
+## 2026-12-01 — Reconcile backtester delivery status with the complete walk coverage
+
+- Problem: the central research index still labelled backtesting queued after its paired investigation and eight delivered repairs. That stale status and abbreviated progress reports obscured the continuing strategy, TRAI, learning, exit, recovery and customer-path work.
+- Change: link each delivered backtester change to its commit and delivery manifest, identify the worker-storage/results/export checks in progress, and retain native multi-frame/portfolio parity, effective axes, harvest and alternate-engine questions as open. Explain the operator's decision to finish backtester repairs before releasing the broader research pair. Clarify that the source census assigned coverage rather than certifying queued topics.
+- Verification/review: parent reviewed the scoped prose diff, checked all 28 local links, and checked the eight commit references against this branch's history. Existing frozen reports and their limitations remain intact. Research completion is explicitly separated from repaired behavior, runtime acceptance and stop closure; no Mercury call is required for this prose-only update.
+- Status: strategies and TRAI remain included with their existing research packets. No stop is closed, no broader pair is released, and no production/configuration/runtime change is included. Inherited dirty work is preserved. This documentation update is committed and pushed under Trey's standing delivery instruction.
+
 ## 2026-12-01 — Record end-of-replay liquidation through the production executor
 
 - Problem: the native runner closed leftover positions directly through StateManager and put them in a separate diagnostic array. The ordinary trade report omitted the terminal fill and its P&L, fees and executed slippage, so a completed replay could disagree with its actual account.
