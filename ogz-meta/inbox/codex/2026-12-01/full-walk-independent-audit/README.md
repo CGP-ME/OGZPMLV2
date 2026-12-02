@@ -2,6 +2,8 @@
 
 ## Current status — work paused, December 2, 2026 UTC
 
+**Planning update, December 1 Pacific:** Trey authorized drafting the [backtester finish plan](backtester-finish-plan/PLAN.md) while fetching Poke's findings. This resumes planning only. The draft identifies the bounded execution and acceptance sequence for review; source edits, replay and investigator dispatch remain paused.
+
 Trey directed a closeout before supplying Poke's research-versus-code findings and jointly planning the backtester finish. No investigator or replay is running. The configured replay was deliberately interrupted; **the backtester is not verified complete**. Current state, pending source ownership and evidence locations are recorded in the [closeout manifest](../../2026-12-02/backtester-pause-closeout/MANIFEST.md) and the top `CHANGELOG.md` entry. Earlier directions below are historical and do not authorize resuming work.
 
 **Verification boundary:** these are research packets with uneven verification. Hash checks, selected source inspections, bounded diagnostics and independent comparisons exist; comprehensive independent verification of every finding does not. Parent review previously missed a hidden-control reachability issue later corrected. A frozen or pushed report is not a verified defect list. Poke's new findings are pending intake.
