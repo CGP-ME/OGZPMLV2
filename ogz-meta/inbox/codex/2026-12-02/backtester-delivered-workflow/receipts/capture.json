@@ -1,0 +1,286 @@
+{
+  "launcherExit": 0,
+  "elapsedSeconds": 189.2639925479889,
+  "extractionError": null,
+  "fixture": {
+    "sourceCommit": "88721f1778770cf1972ed76efa9d507826727f7c",
+    "childArgv": [
+      [
+        "node",
+        "tools/matrix-sweep.js",
+        "--dataset-descriptor",
+        "/tmp/matrix-fee-comparison/dataset.json",
+        "--solo",
+        "CandlePattern",
+        "--phase",
+        "conf",
+        "--profile",
+        "current-eval",
+        "--fee-profile",
+        "zero",
+        "--output-dir",
+        "/tmp/matrix-fee-comparison/zero-1"
+      ],
+      [
+        "node",
+        "tools/matrix-sweep.js",
+        "--dataset-descriptor",
+        "/tmp/matrix-fee-comparison/dataset.json",
+        "--solo",
+        "CandlePattern",
+        "--phase",
+        "conf",
+        "--profile",
+        "current-eval",
+        "--fee-profile",
+        "zero",
+        "--output-dir",
+        "/tmp/matrix-fee-comparison/zero-2"
+      ],
+      [
+        "node",
+        "tools/matrix-sweep.js",
+        "--dataset-descriptor",
+        "/tmp/matrix-fee-comparison/dataset.json",
+        "--solo",
+        "CandlePattern",
+        "--phase",
+        "conf",
+        "--profile",
+        "current-eval",
+        "--fee-profile",
+        "ttp_real",
+        "--output-dir",
+        "/tmp/matrix-fee-comparison/commissions"
+      ]
+    ],
+    "childStarted": true,
+    "childExit": 0,
+    "fixtureError": null,
+    "archiveError": null,
+    "stdoutStart": 0,
+    "stderrStart": 94,
+    "stdoutEnd": 7135,
+    "stderrEnd": 94,
+    "archiveStart": 7135,
+    "archiveEnd": 3252538,
+    "fixtureExit": 0
+  },
+  "files": [
+    {
+      "path": "capture-inputs.json",
+      "bytes": 14464,
+      "sha256": "a9de425c600c7424e94278b6200abc813fd47347ac9a421d1ff8756cf6371e8d"
+    },
+    {
+      "path": "child.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "child.stdout",
+      "bytes": 7135,
+      "sha256": "63fbc6c42ad30d65c90f4ffb45f03f2facc77264a841220e2d4d0f79ced65b92"
+    },
+    {
+      "path": "generated/run/cases.json",
+      "bytes": 1320,
+      "sha256": "58f845bac6667b80a8a126f53dd2d68fee9496b776034ae206bee955659cbd84"
+    },
+    {
+      "path": "generated/run/commissions/ledger/autopsy_2026-12-02.jsonl",
+      "bytes": 17374155,
+      "sha256": "0ac29ee06ba6b1283052b50eae5f0d25d36aa33d61b02b95836020f0081dc45a"
+    },
+    {
+      "path": "generated/run/commissions/ledger/decisions_2026-12-02.jsonl",
+      "bytes": 708435,
+      "sha256": "98aee7df92fb20eca902790d8c7805582ee0f4d5fcedb85894bc0a12b6c02165"
+    },
+    {
+      "path": "generated/run/commissions/matrix-native-streams-8727acc3bb45-CandlePattern-conf-2026-12-02-1796244568202.csv",
+      "bytes": 618,
+      "sha256": "59acfc03848938c6737a162d9b8e51eeebeae6b8d41c9743e3cf7b2c6c2b6b1c"
+    },
+    {
+      "path": "generated/run/commissions/matrix-native-streams-8727acc3bb45-CandlePattern-conf-2026-12-02-1796244568202.json",
+      "bytes": 329079,
+      "sha256": "629a4d1a28dfdf2d48d9ba4b2343bdece013768225326d65388a1e5253e49d8a"
+    },
+    {
+      "path": "generated/run/commissions/runs/1796244567886-53-matrix-1796244502601-9wvn-fec6958e-caf3-4c57-a75b-1b4d23acc2b5/report-native-streams.json",
+      "bytes": 936295,
+      "sha256": "a0dd9c67069aab21fb9a7c2ac6f3468838cfc47d4949bb64c6d0728cf4f91f39"
+    },
+    {
+      "path": "generated/run/commissions/runs/1796244567886-53-matrix-1796244502601-9wvn-fec6958e-caf3-4c57-a75b-1b4d23acc2b5/trades.csv",
+      "bytes": 58499,
+      "sha256": "e6c5f07e3ac3f20effe648a90a06bcacadff1bd63b3a71c740d5087423bed133"
+    },
+    {
+      "path": "generated/run/commissions/worker-logs/matrix-1796244502601-9wvn.log",
+      "bytes": 414534,
+      "sha256": "f39dc05853832547c4d598aacc3b798abca9c7965c8165fed613a879e738d201"
+    },
+    {
+      "path": "generated/run/commissions/worker-state/matrix-1796244502601-9wvn/runtime-audit/fatal-events.jsonl",
+      "bytes": 806,
+      "sha256": "1bc0f8d95c6c6e31dbf086f654ab718c39cdec7a3c9b7ebd6155f7be73cc59c2"
+    },
+    {
+      "path": "generated/run/dataset.json",
+      "bytes": 10475,
+      "sha256": "83cb7a2f2500aa144b2e801873536cdbd23df44c2d7b32ddcc495f0738434f37"
+    },
+    {
+      "path": "generated/run/executed-config-identities.json",
+      "bytes": 192,
+      "sha256": "8565e545745f41707105e16ce610908a4f47bddf710f03a6c405524826de069c"
+    },
+    {
+      "path": "generated/run/fixture-receipt.json",
+      "bytes": 1337,
+      "sha256": "7e3b9b8b91d915999016566ef674c4cdc8abb39d3124d76e2eedd253e5cab421"
+    },
+    {
+      "path": "generated/run/input-verification.json",
+      "bytes": 26963,
+      "sha256": "1e2af98805250c3e9c01d5e806b85b2eba14a0ef8563bd7ecfb23963db94185a"
+    },
+    {
+      "path": "generated/run/isolation-guard.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "generated/run/isolation-guard.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "generated/run/source-verification.json",
+      "bytes": 127728,
+      "sha256": "9096e143c1b87004112d10fcdf8d2a0bb3d15ad0b9d1b89dc485e2bcb46aad01"
+    },
+    {
+      "path": "generated/run/sweep-case-selection.json",
+      "bytes": 1580,
+      "sha256": "b35e3f6a68614c8a7c686cb78e3e8945f431612db1c9239938f9e0463772fcdb"
+    },
+    {
+      "path": "generated/run/zero-1/ledger/autopsy_2026-12-02.jsonl",
+      "bytes": 17374165,
+      "sha256": "9ab1b3c437bd8388287eace845648570b2b6c9cffc3406401ae428cba36285a0"
+    },
+    {
+      "path": "generated/run/zero-1/ledger/decisions_2026-12-02.jsonl",
+      "bytes": 707341,
+      "sha256": "3e548cb2ae262f6a348c09ea5f5e3e39becdb10ebc4b3a7601f6a335b7cd25d1"
+    },
+    {
+      "path": "generated/run/zero-1/matrix-native-streams-8727acc3bb45-CandlePattern-conf-2026-12-02-1796244442275.csv",
+      "bytes": 612,
+      "sha256": "1df57148d8f729b006aa456e1fc754c721108e1204f190de6ceff7f86488d2cc"
+    },
+    {
+      "path": "generated/run/zero-1/matrix-native-streams-8727acc3bb45-CandlePattern-conf-2026-12-02-1796244442275.json",
+      "bytes": 328341,
+      "sha256": "ed3f3745c759cd0270978162f381153ed5f0f1b24235612a19224502f1669dd2"
+    },
+    {
+      "path": "generated/run/zero-1/runs/1796244441939-17-matrix-1796244381133-f8en-96060b3f-92c3-4a13-979a-19561df5b2f8/report-native-streams.json",
+      "bytes": 933994,
+      "sha256": "488b6b64423ed2c43f17107c2f746c1efdda6814321a0296e4a735982af482da"
+    },
+    {
+      "path": "generated/run/zero-1/runs/1796244441939-17-matrix-1796244381133-f8en-96060b3f-92c3-4a13-979a-19561df5b2f8/trades.csv",
+      "bytes": 57545,
+      "sha256": "0523f4fbb91c614f9c1b1655b1bb802bdd7d6555f1332e358924e5ee71d05977"
+    },
+    {
+      "path": "generated/run/zero-1/worker-logs/matrix-1796244381133-f8en.log",
+      "bytes": 414527,
+      "sha256": "3f90eb4099e88eb80e6fbb09c2b7480e616fb8a4b07c9dc7c4e76ab3913c0c90"
+    },
+    {
+      "path": "generated/run/zero-1/worker-state/matrix-1796244381133-f8en/runtime-audit/fatal-events.jsonl",
+      "bytes": 806,
+      "sha256": "0699f524b31d39074030e65293abf79d67e55378da3acf9f44be07986794aa7a"
+    },
+    {
+      "path": "generated/run/zero-2/ledger/autopsy_2026-12-02.jsonl",
+      "bytes": 17374165,
+      "sha256": "26be4477e371f4ea6ba63bad35c53de8ef93a39a9659e1cd976a6901e746893d"
+    },
+    {
+      "path": "generated/run/zero-2/ledger/decisions_2026-12-02.jsonl",
+      "bytes": 707341,
+      "sha256": "f1f5b123fde4809c7c47a63ee3e18fecc5fc121b3dae56bf7599372d535be040"
+    },
+    {
+      "path": "generated/run/zero-2/matrix-native-streams-8727acc3bb45-CandlePattern-conf-2026-12-02-1796244502235.csv",
+      "bytes": 612,
+      "sha256": "a23898069be313f2cdc634e3e4a6a5c408d4a4fa73c3f3f20c99335896e32fff"
+    },
+    {
+      "path": "generated/run/zero-2/matrix-native-streams-8727acc3bb45-CandlePattern-conf-2026-12-02-1796244502235.json",
+      "bytes": 328341,
+      "sha256": "80cbb02582135fd18055b732f68dc1bec28f6340a595003cfb52e20c0910af65"
+    },
+    {
+      "path": "generated/run/zero-2/runs/1796244501926-35-matrix-1796244442637-b2k2-c1b3847f-e5c9-47d4-946b-5f32d68b0a52/report-native-streams.json",
+      "bytes": 933994,
+      "sha256": "8be39d5a6969d1830301819530e231c8a891fabd7e877f6223867a797d2b5bfa"
+    },
+    {
+      "path": "generated/run/zero-2/runs/1796244501926-35-matrix-1796244442637-b2k2-c1b3847f-e5c9-47d4-946b-5f32d68b0a52/trades.csv",
+      "bytes": 57545,
+      "sha256": "15359632754a450144cf5ce38b4d5939f846b05f7765992c2f2fa9795f2342c5"
+    },
+    {
+      "path": "generated/run/zero-2/worker-logs/matrix-1796244442637-b2k2.log",
+      "bytes": 414527,
+      "sha256": "1d73eb4c91dd4561248d2f565c9603d21a24cd9003f9c1f1b6d9e8accb67ac12"
+    },
+    {
+      "path": "generated/run/zero-2/worker-state/matrix-1796244442637-b2k2/runtime-audit/fatal-events.jsonl",
+      "bytes": 806,
+      "sha256": "559c70b8a0547cca81489af3e7455c70c17bd43135193fae237e91c5652bd487"
+    },
+    {
+      "path": "generated/workspace/logs/metrics.json",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "generated/workspace/logs/telemetry.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "generated/workspace/trai_brain/trai_journal.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "generated.tar.gz",
+      "bytes": 3245403,
+      "sha256": "b3c6bcb32ef44cd88719fe446fc0c7f41a80e85c8e9bebb4643cbb585269b3d7"
+    },
+    {
+      "path": "launcher.stderr",
+      "bytes": 94,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    },
+    {
+      "path": "transport.stderr",
+      "bytes": 1127,
+      "sha256": "4cff2abb17c9ca9319a8e9f22a38c0d6d18c2232f6e93f9c69fe6ba4b0705e45"
+    },
+    {
+      "path": "transport.stdout",
+      "bytes": 3252538,
+      "sha256": "78a5a997f8924121a3358bec8afd5cc06fe759139b4284fae61ba291fd2b4ce5"
+    }
+  ]
+}
