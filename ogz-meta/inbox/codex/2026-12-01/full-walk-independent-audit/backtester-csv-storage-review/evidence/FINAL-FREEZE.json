@@ -1,0 +1,33 @@
+{
+  "frozenAtUtc": "2026-12-02T01:32:20.787531+00:00",
+  "phase": "INDEPENDENT_RELEASED_EVIDENCE_REVIEW",
+  "candidateTree": "e984c1c57e63c1d997231b4f6952782f78df02f6",
+  "verdict": "Released evidence supports the bounded storage-outcome repair; no material contradiction or introduced delivery blocker identified. Matrix sample/synthetic-browser limits remain explicit.",
+  "sourceFreezeSha256": "8a6b522dab704ddb6bb88d1f7a1babbca6a2b74a34d5bd416e72d34ecd2e4057",
+  "authorFreezeSha256": "7983db22b0f939319b5684558a3dfc20eb521a031d0a08c95497af2842634f85",
+  "members": [
+    {
+      "path": "FINAL-REVIEW.md",
+      "sha256": "c46aaf1c0b054658a20f49eec7319e46a1889e46d1cc8170ff566a11d91a0427",
+      "bytes": 5722,
+      "lines": 22
+    },
+    {
+      "path": "EVIDENCE-RECONCILIATION.json",
+      "sha256": "6c14c2d5f8e963a70dc7d1690a96ebe673c0e9e89fa3ea218597bdc34d6e8193",
+      "bytes": 25055,
+      "lines": 766
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "bc1ee495c95be1ffb029596ce7faa95303b11a3113395b7324a81810237da175",
+      "bytes": 811,
+      "lines": 6
+    }
+  ],
+  "memberCount": 3,
+  "memberBytes": 31588,
+  "selfHashPolicy": "Freeze excludes itself; exact SHA-256 supplied in handoff.",
+  "newTargetRuns": 0,
+  "deliveryOwner": "parent"
+}

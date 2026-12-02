@@ -1,0 +1,766 @@
+{
+  "dateUtc": "2026-12-02T01:32:20.785029+00:00",
+  "purpose": "Independent examination of already captured evidence; no target execution or new helper run",
+  "candidateTree": "e984c1c57e63c1d997231b4f6952782f78df02f6",
+  "candidatePageSha256": "e0e6b8b20071730c77a041409d354d5f178c81375779f5e07d9cbb839a39f64e",
+  "sourceFreeze": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-review/source/SOURCE-FREEZE.json",
+    "sha256": "8a6b522dab704ddb6bb88d1f7a1babbca6a2b74a34d5bd416e72d34ecd2e4057",
+    "bytes": 1487,
+    "lines": 33
+  },
+  "sourceMembersUnchanged": true,
+  "authorFreeze": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/AUTHOR-FREEZE.json",
+    "sha256": "7983db22b0f939319b5684558a3dfc20eb521a031d0a08c95497af2842634f85",
+    "bytes": 11239,
+    "lines": 199
+  },
+  "authorMemberCount": 20,
+  "authorMemberBytes": 955669,
+  "authorMembers": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/BASELINE.json",
+      "sha256": "baa00272387c7c87b1b1b5c1b965244d58a4bb90709823eac419eee5f8d9a874",
+      "bytes": 844,
+      "lines": 16,
+      "identityMatched": true,
+      "readMode": "Complete text/JSON read"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/CANDIDATE.patch",
+      "sha256": "65de704b283a4002145a5b7324071206e4482133f8fdf52b2fab127279c6c68e",
+      "bytes": 9320,
+      "lines": 192,
+      "identityMatched": true,
+      "readMode": "Complete byte identity matches the completely read source-phase diff"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/SOURCE-MANIFEST.json",
+      "sha256": "2c5c48c295f5b697d3ca6470f98c029bdfa84caf085ee58cadd8b7cc6a547a57",
+      "bytes": 2189,
+      "lines": 39,
+      "identityMatched": true,
+      "readMode": "Complete text/JSON read"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/PROOF-PLAN.md",
+      "sha256": "c4bb9ed4229e6e071db128af3c8d8e92de97f962052e2342b5601e85fd1545a3",
+      "bytes": 4801,
+      "lines": 26,
+      "identityMatched": true,
+      "readMode": "Complete text/JSON read"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/FIXTURE-MANIFEST.json",
+      "sha256": "e27f4a69481919383f34cfedff23e545fdf64cfe6ed0bd46804a0293217d0317",
+      "bytes": 5158,
+      "lines": 97,
+      "identityMatched": true,
+      "readMode": "Complete text/JSON read"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/FIXTURE-REVIEW-DELTA.patch",
+      "sha256": "f288b4fe34dde296c50ddee0816ba8a3519e09615d3efec878f53f07a7f1434d",
+      "bytes": 1443,
+      "lines": 22,
+      "identityMatched": true,
+      "readMode": "Complete text/JSON read"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/PREPARATION-NOTE.md",
+      "sha256": "02f938e4eea6b7c47fbf93898a31e95c40130fdd255e6e54b24e6a8e8d4b23cd",
+      "bytes": 2622,
+      "lines": 27,
+      "identityMatched": true,
+      "readMode": "Complete text/JSON read"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/capture-run.py",
+      "sha256": "3cfff6a63f98c9b874f4e22810dc4f72c5fd9c91e7253a4c38c7049be4a98ac2",
+      "bytes": 2805,
+      "lines": 61,
+      "identityMatched": true,
+      "readMode": "Complete text/JSON read"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/baseline.html",
+      "sha256": "59f558de51f91c7b8e7e831bb248809f0a71da9f03b5ccc2224076fc77081e24",
+      "bytes": 53353,
+      "lines": 885,
+      "identityMatched": true,
+      "readMode": "Complete byte identity check and equality with pinned Git source; relevant source ranges already read in immutable source phase, not a new full human page read"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/candidate.html",
+      "sha256": "e0e6b8b20071730c77a041409d354d5f178c81375779f5e07d9cbb839a39f64e",
+      "bytes": 57003,
+      "lines": 964,
+      "identityMatched": true,
+      "readMode": "Complete byte identity check and equality with pinned Git source; relevant source ranges already read in immutable source phase, not a new full human page read"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/browser-harness.cjs",
+      "sha256": "df03b27b24d20fb324308146d78c647cab83c9cbc7e4755caba76d66ddb76668",
+      "bytes": 5034,
+      "lines": 115,
+      "identityMatched": true,
+      "readMode": "Complete text/JSON read"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/identities.json",
+      "sha256": "ae8144ac1e697f77ed3ba1589d92246fd6cde9141c7fd677dc1e86b00314f05f",
+      "bytes": 1805,
+      "lines": 38,
+      "identityMatched": true,
+      "readMode": "Complete text/JSON read"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/inputs.json",
+      "sha256": "7250ac01a47c1e5cd4b239c13e765f133760c6558ed74b1545d4c77b90d71eca",
+      "bytes": 5076,
+      "lines": 30,
+      "identityMatched": true,
+      "readMode": "Complete text/JSON read"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/storage-01.cjs",
+      "sha256": "524bef4d634a7aa0a72961a6c70be9a56e8dc1db3aae8157101a96850398c9b1",
+      "bytes": 17879,
+      "lines": 237,
+      "identityMatched": true,
+      "readMode": "Complete text/JSON read"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/runs/storage-01/INVOCATION.json",
+      "sha256": "ad133096f25071c53e41f0df61dd7f685ea39b84cd057caad1a4692d32677935",
+      "bytes": 3542,
+      "lines": 72,
+      "identityMatched": true,
+      "readMode": "Complete text/JSON read"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/runs/storage-01/STATUS.json",
+      "sha256": "16f1e78c798650c1a6bfd91e1a346b53e11cc9a3ccb1db945878693aef841dcd",
+      "bytes": 910,
+      "lines": 24,
+      "identityMatched": true,
+      "readMode": "Complete text/JSON read"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/runs/storage-01/stdout.log",
+      "sha256": "4a66a94d8c883a9558b6998004f175f6e113082c41dc1f1385e350192b98b1a4",
+      "bytes": 386210,
+      "lines": 5184,
+      "identityMatched": true,
+      "readMode": "Complete byte read/JSON parse; all 30 observations, 100 steps, complete unique data/list/catalog content and all storage operations/state transitions reconciled; repeated strings represented by verified hashes"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/runs/storage-01/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "lines": 1,
+      "identityMatched": true,
+      "readMode": "Complete text/JSON read"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/runs/storage-01/OBSERVATIONS.json",
+      "sha256": "a696065a07f04b6dc9b07776ae8dcd5a5a4425aa20d0f290826488339878a9af",
+      "bytes": 386176,
+      "lines": 5182,
+      "identityMatched": true,
+      "readMode": "Complete byte read/JSON parse; all 30 observations, 100 steps, complete unique data/list/catalog content and all storage operations/state transitions reconciled; repeated strings represented by verified hashes"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/RESULTS.md",
+      "sha256": "6fa6d86ac3ea462b20994a50d84c2b83c7f4ddfb37ed388748601805e0c9fb9a",
+      "bytes": 9405,
+      "lines": 33,
+      "identityMatched": true,
+      "readMode": "Complete text/JSON read"
+    }
+  ],
+  "pinReconciliation": "Author ec5b2b4a baseline and parent b77314d3 baseline have identical page bytes. Both saved pages were compared byte-for-byte with the pinned Git source during this evidence phase. The source-phase diff hash also matches CANDIDATE.patch. No worktree source was substituted.",
+  "rawReconciliation": {
+    "stdoutBytes": 386210,
+    "observationsBytes": 386176,
+    "stdoutPayloadEqualsSavedJson": true,
+    "observations": 30,
+    "fixtureCompletedChecks": 22,
+    "storageSnapshots": 19,
+    "dataSnapshots": 2,
+    "distinctListHtmlStrings": 6,
+    "allSnapshotHashesMatch": true,
+    "all100StepStorageStatesMatchRecordedOperations": true,
+    "totalStorageOperations": 120,
+    "countsByVersion": {
+      "before": {
+        "observations": 15,
+        "steps": 50,
+        "actionSteps": 35,
+        "invokedActions": 25,
+        "unavailableActions": 10,
+        "initializationErrors": 2,
+        "callbackErrors": 1,
+        "storageOperations": 58,
+        "failedStorageOperations": 9,
+        "attemptedMutations": 20,
+        "successfulMutations": 16,
+        "pendingFaultsAtEnd": 1,
+        "fileReaderDeliveries": 6
+      },
+      "after": {
+        "observations": 15,
+        "steps": 50,
+        "actionSteps": 35,
+        "invokedActions": 35,
+        "unavailableActions": 0,
+        "initializationErrors": 0,
+        "callbackErrors": 0,
+        "storageOperations": 62,
+        "failedStorageOperations": 10,
+        "attemptedMutations": 16,
+        "successfulMutations": 12,
+        "pendingFaultsAtEnd": 0,
+        "fileReaderDeliveries": 8
+      }
+    },
+    "failure": null,
+    "unhandledRejections": [],
+    "actualChildExit": 0,
+    "launcherExit": 0,
+    "cases": [
+      {
+        "version": "before",
+        "case": "normal-empty",
+        "invokedActionsByKind": {
+          "import": 1,
+          "back": 1
+        },
+        "startupError": null,
+        "unavailableSteps": [
+          "new-open"
+        ],
+        "callbackErrorSteps": [],
+        "pendingFaultsAtEnd": 0,
+        "rawObservationLines": [
+          3,
+          137
+        ]
+      },
+      {
+        "version": "after",
+        "case": "normal-empty",
+        "invokedActionsByKind": {
+          "import": 1,
+          "back": 1,
+          "open": 1
+        },
+        "startupError": null,
+        "unavailableSteps": [],
+        "callbackErrorSteps": [],
+        "pendingFaultsAtEnd": 0,
+        "rawObservationLines": [
+          138,
+          312
+        ]
+      },
+      {
+        "version": "before",
+        "case": "normal-seeded",
+        "invokedActionsByKind": {
+          "import": 1,
+          "back": 1,
+          "open": 1
+        },
+        "startupError": null,
+        "unavailableSteps": [
+          "new-open",
+          "back-before-delete",
+          "new-delete"
+        ],
+        "callbackErrorSteps": [],
+        "pendingFaultsAtEnd": 0,
+        "rawObservationLines": [
+          313,
+          647
+        ]
+      },
+      {
+        "version": "after",
+        "case": "normal-seeded",
+        "invokedActionsByKind": {
+          "import": 1,
+          "back": 2,
+          "open": 2,
+          "delete": 1
+        },
+        "startupError": null,
+        "unavailableSteps": [],
+        "callbackErrorSteps": [],
+        "pendingFaultsAtEnd": 0,
+        "rawObservationLines": [
+          648,
+          1051
+        ]
+      },
+      {
+        "version": "before",
+        "case": "catalog-read",
+        "invokedActionsByKind": {
+          "import": 1,
+          "back": 1
+        },
+        "startupError": null,
+        "unavailableSteps": [],
+        "callbackErrorSteps": [],
+        "pendingFaultsAtEnd": 0,
+        "rawObservationLines": [
+          1052,
+          1167
+        ]
+      },
+      {
+        "version": "after",
+        "case": "catalog-read",
+        "invokedActionsByKind": {
+          "import": 1,
+          "back": 1
+        },
+        "startupError": null,
+        "unavailableSteps": [],
+        "callbackErrorSteps": [],
+        "pendingFaultsAtEnd": 0,
+        "rawObservationLines": [
+          1168,
+          1270
+        ]
+      },
+      {
+        "version": "before",
+        "case": "catalog-json",
+        "invokedActionsByKind": {},
+        "startupError": {
+          "name": "SyntaxError",
+          "message": "Expected property name or '}' in JSON at position 1 (line 1 column 2)"
+        },
+        "unavailableSteps": [
+          "import",
+          "back"
+        ],
+        "callbackErrorSteps": [],
+        "pendingFaultsAtEnd": 0,
+        "rawObservationLines": [
+          1271,
+          1358
+        ]
+      },
+      {
+        "version": "after",
+        "case": "catalog-json",
+        "invokedActionsByKind": {
+          "import": 1,
+          "back": 1
+        },
+        "startupError": null,
+        "unavailableSteps": [],
+        "callbackErrorSteps": [],
+        "pendingFaultsAtEnd": 0,
+        "rawObservationLines": [
+          1359,
+          1455
+        ]
+      },
+      {
+        "version": "before",
+        "case": "catalog-shape",
+        "invokedActionsByKind": {},
+        "startupError": {
+          "name": "TypeError",
+          "message": "runs.map is not a function"
+        },
+        "unavailableSteps": [
+          "import",
+          "back"
+        ],
+        "callbackErrorSteps": [],
+        "pendingFaultsAtEnd": 0,
+        "rawObservationLines": [
+          1456,
+          1543
+        ]
+      },
+      {
+        "version": "after",
+        "case": "catalog-shape",
+        "invokedActionsByKind": {
+          "import": 1,
+          "back": 1
+        },
+        "startupError": null,
+        "unavailableSteps": [],
+        "callbackErrorSteps": [],
+        "pendingFaultsAtEnd": 0,
+        "rawObservationLines": [
+          1544,
+          1640
+        ]
+      },
+      {
+        "version": "before",
+        "case": "result-write",
+        "invokedActionsByKind": {
+          "import": 1,
+          "back": 1
+        },
+        "startupError": null,
+        "unavailableSteps": [],
+        "callbackErrorSteps": [],
+        "pendingFaultsAtEnd": 0,
+        "rawObservationLines": [
+          1641,
+          1805
+        ]
+      },
+      {
+        "version": "after",
+        "case": "result-write",
+        "invokedActionsByKind": {
+          "import": 1,
+          "back": 1
+        },
+        "startupError": null,
+        "unavailableSteps": [],
+        "callbackErrorSteps": [],
+        "pendingFaultsAtEnd": 0,
+        "rawObservationLines": [
+          1806,
+          1964
+        ]
+      },
+      {
+        "version": "before",
+        "case": "catalog-write",
+        "invokedActionsByKind": {
+          "import": 1,
+          "back": 1
+        },
+        "startupError": null,
+        "unavailableSteps": [],
+        "callbackErrorSteps": [],
+        "pendingFaultsAtEnd": 0,
+        "rawObservationLines": [
+          1965,
+          2129
+        ]
+      },
+      {
+        "version": "after",
+        "case": "catalog-write",
+        "invokedActionsByKind": {
+          "import": 1,
+          "back": 1
+        },
+        "startupError": null,
+        "unavailableSteps": [],
+        "callbackErrorSteps": [],
+        "pendingFaultsAtEnd": 0,
+        "rawObservationLines": [
+          2130,
+          2294
+        ]
+      },
+      {
+        "version": "before",
+        "case": "save-refresh",
+        "invokedActionsByKind": {
+          "import": 1,
+          "back": 1
+        },
+        "startupError": null,
+        "unavailableSteps": [],
+        "callbackErrorSteps": [],
+        "pendingFaultsAtEnd": 1,
+        "rawObservationLines": [
+          2295,
+          2471
+        ]
+      },
+      {
+        "version": "after",
+        "case": "save-refresh",
+        "invokedActionsByKind": {
+          "import": 1,
+          "back": 1
+        },
+        "startupError": null,
+        "unavailableSteps": [],
+        "callbackErrorSteps": [],
+        "pendingFaultsAtEnd": 0,
+        "rawObservationLines": [
+          2472,
+          2641
+        ]
+      },
+      {
+        "version": "before",
+        "case": "reopen-read",
+        "invokedActionsByKind": {
+          "open": 2
+        },
+        "startupError": null,
+        "unavailableSteps": [],
+        "callbackErrorSteps": [],
+        "pendingFaultsAtEnd": 0,
+        "rawObservationLines": [
+          2642,
+          2795
+        ]
+      },
+      {
+        "version": "after",
+        "case": "reopen-read",
+        "invokedActionsByKind": {
+          "open": 2
+        },
+        "startupError": null,
+        "unavailableSteps": [],
+        "callbackErrorSteps": [],
+        "pendingFaultsAtEnd": 0,
+        "rawObservationLines": [
+          2796,
+          2949
+        ]
+      },
+      {
+        "version": "before",
+        "case": "reopen-missing",
+        "invokedActionsByKind": {
+          "open": 2
+        },
+        "startupError": null,
+        "unavailableSteps": [],
+        "callbackErrorSteps": [],
+        "pendingFaultsAtEnd": 0,
+        "rawObservationLines": [
+          2950,
+          3124
+        ]
+      },
+      {
+        "version": "after",
+        "case": "reopen-missing",
+        "invokedActionsByKind": {
+          "open": 2
+        },
+        "startupError": null,
+        "unavailableSteps": [],
+        "callbackErrorSteps": [],
+        "pendingFaultsAtEnd": 0,
+        "rawObservationLines": [
+          3125,
+          3299
+        ]
+      },
+      {
+        "version": "before",
+        "case": "reopen-json",
+        "invokedActionsByKind": {
+          "open": 2
+        },
+        "startupError": null,
+        "unavailableSteps": [],
+        "callbackErrorSteps": [
+          "selected-open"
+        ],
+        "pendingFaultsAtEnd": 0,
+        "rawObservationLines": [
+          3300,
+          3454
+        ]
+      },
+      {
+        "version": "after",
+        "case": "reopen-json",
+        "invokedActionsByKind": {
+          "open": 2
+        },
+        "startupError": null,
+        "unavailableSteps": [],
+        "callbackErrorSteps": [],
+        "pendingFaultsAtEnd": 0,
+        "rawObservationLines": [
+          3455,
+          3605
+        ]
+      },
+      {
+        "version": "before",
+        "case": "delete-read",
+        "invokedActionsByKind": {
+          "delete": 1
+        },
+        "startupError": null,
+        "unavailableSteps": [
+          "survivor-open"
+        ],
+        "callbackErrorSteps": [],
+        "pendingFaultsAtEnd": 0,
+        "rawObservationLines": [
+          3606,
+          3735
+        ]
+      },
+      {
+        "version": "after",
+        "case": "delete-read",
+        "invokedActionsByKind": {
+          "delete": 1,
+          "open": 1
+        },
+        "startupError": null,
+        "unavailableSteps": [],
+        "callbackErrorSteps": [],
+        "pendingFaultsAtEnd": 0,
+        "rawObservationLines": [
+          3736,
+          3889
+        ]
+      },
+      {
+        "version": "before",
+        "case": "delete-remove",
+        "invokedActionsByKind": {
+          "delete": 1,
+          "open": 1
+        },
+        "startupError": null,
+        "unavailableSteps": [],
+        "callbackErrorSteps": [],
+        "pendingFaultsAtEnd": 0,
+        "rawObservationLines": [
+          3890,
+          4045
+        ]
+      },
+      {
+        "version": "after",
+        "case": "delete-remove",
+        "invokedActionsByKind": {
+          "delete": 1,
+          "open": 1
+        },
+        "startupError": null,
+        "unavailableSteps": [],
+        "callbackErrorSteps": [],
+        "pendingFaultsAtEnd": 0,
+        "rawObservationLines": [
+          4046,
+          4205
+        ]
+      },
+      {
+        "version": "before",
+        "case": "delete-write",
+        "invokedActionsByKind": {
+          "delete": 1,
+          "open": 1
+        },
+        "startupError": null,
+        "unavailableSteps": [],
+        "callbackErrorSteps": [],
+        "pendingFaultsAtEnd": 0,
+        "rawObservationLines": [
+          4206,
+          4377
+        ]
+      },
+      {
+        "version": "after",
+        "case": "delete-write",
+        "invokedActionsByKind": {
+          "delete": 1,
+          "open": 1
+        },
+        "startupError": null,
+        "unavailableSteps": [],
+        "callbackErrorSteps": [],
+        "pendingFaultsAtEnd": 0,
+        "rawObservationLines": [
+          4378,
+          4543
+        ]
+      },
+      {
+        "version": "before",
+        "case": "delete-refresh",
+        "invokedActionsByKind": {
+          "delete": 1
+        },
+        "startupError": null,
+        "unavailableSteps": [
+          "survivor-open"
+        ],
+        "callbackErrorSteps": [],
+        "pendingFaultsAtEnd": 0,
+        "rawObservationLines": [
+          4544,
+          4673
+        ]
+      },
+      {
+        "version": "after",
+        "case": "delete-refresh",
+        "invokedActionsByKind": {
+          "delete": 1,
+          "open": 1
+        },
+        "startupError": null,
+        "unavailableSteps": [],
+        "callbackErrorSteps": [],
+        "pendingFaultsAtEnd": 0,
+        "rawObservationLines": [
+          4674,
+          4844
+        ]
+      }
+    ]
+  },
+  "sampleCoverage": {
+    "importCsvCount": 1,
+    "importCsvBytes": 594,
+    "importCsvSha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37",
+    "type": "JavaScript Matrix aggregate CSV, one configuration containing a four-trade aggregate; not individual native-trade rows",
+    "seedRecords": 2,
+    "distinctSeedResultBodies": 1,
+    "resultJsonSha256": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9",
+    "capturedMetricsHtmlSha256": "44375f22eb0c884e675287aedfed9149aa463587cd251e90d4a67fe8d7e18f0d",
+    "metricLimit": "Complete result JSON is available and was byte-compared. Metrics HTML itself is not retained, only the hash captured by the actual fixture. Equality of captured hashes is not financial or visual certification.",
+    "provenanceLimit": "Embedded input/record strings and their declared hashes were reconciled. Older producer/receipt paths named in identities.json were not opened in this phase."
+  },
+  "preparationHistory": {
+    "recordedHelperAttempts": 1,
+    "fixtureRevision": "Two assertions/four net lines before the single captured run; reconstructed earlier 233-line version matches 2a7e923d... but is not a separately saved original",
+    "metadataFailure": "KeyError savedEntries was a disclosed pre-run metadata preparation failure; preserved in PREPARATION-NOTE.md, not counted as a helper attempt"
+  },
+  "readBoundary": {
+    "releasedFilesOnly": true,
+    "additionalReads": "Own immutable source conclusion/freeze and member identity checks; pinned Git page equality checks",
+    "rawReadMethod": "Full saved payload parsed; every observation/step projected for inspection; all unique data, catalog and list strings inspected and all recorded storage transitions reconciled. Repeated full strings remain in the original payload, not copied here.",
+    "truncationRecovery": "One all-observation terminal projection was clipped. All 30 observations were recovered in complete groups [0:8], [8:16], [16:24], [24:30]; raw artifacts were never truncated or changed.",
+    "newTargetExecutions": 0,
+    "productionWrites": 0,
+    "providerCalls": 0,
+    "realSavedUserDataReads": 0,
+    "gitMutations": 0,
+    "otherReviewerPacketsRead": 0
+  },
+  "reviewLimits": [
+    "Synthetic DOM/localStorage and synchronous FileReader, not a graphical browser or real quota/privacy/durability test",
+    "One Matrix payload only; ordinary/native/Pine/generic result-format round trips remain unobserved",
+    "Same-document Back/list reopen is demonstrated; seeded legacy-shape records demonstrate a limited startup path, not disk durability or migration",
+    "Two seeded bodies are identical: correct key reads and per-key storage preservation are observed, but body equality alone cannot discriminate selecting distinct experiment contents",
+    "Two-key partial completion, cross-tab races, Date.now collisions, truthy invalid stored schemas and unescaped list labels remain as recorded in the immutable source conclusion",
+    "No monetary/timestamp policy, trading performance, runtime activation or public-route acceptance"
+  ]
+}

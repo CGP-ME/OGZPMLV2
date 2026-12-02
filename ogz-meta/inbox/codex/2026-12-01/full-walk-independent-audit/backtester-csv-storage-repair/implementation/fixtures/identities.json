@@ -1,0 +1,38 @@
+{
+  "baselinePageSha256": "59f558de51f91c7b8e7e831bb248809f0a71da9f03b5ccc2224076fc77081e24",
+  "candidatePageSha256": "e0e6b8b20071730c77a041409d354d5f178c81375779f5e07d9cbb839a39f64e",
+  "inputCarrier": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/inputs.json",
+    "sha256": "7250ac01a47c1e5cd4b239c13e765f133760c6558ed74b1545d4c77b90d71eca",
+    "bytes": 5076
+  },
+  "genuineCsvOriginal": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/nonzero-01/artifacts/results/matrix-native-streams-ec4e92dfacfa-RSI-conf-2026-12-01-1796162663263.csv",
+    "sha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37",
+    "bytes": 594
+  },
+  "priorObservationSource": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/runs/provenance-01/OBSERVATIONS.json",
+    "sha256": "2fa1ba28d19d52ddb73d0b5c5c230f5f5783e7ef97ccb2941f086dce6cefeea6",
+    "bytes": 157945
+  },
+  "priorHarness": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/fixtures/browser-harness.cjs",
+    "sha256": "ef8d737699c746f507bd509fbe34ec4b6a5d9fd00531bb63eafdd3151f52fda0",
+    "bytes": 3967
+  },
+  "recordSources": [
+    {
+      "version": "after",
+      "name": "genuine",
+      "key": "run:1796171919437",
+      "savedJsonSha256": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+    },
+    {
+      "version": "after",
+      "name": "mixed-headers",
+      "key": "run:1796171919450",
+      "savedJsonSha256": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+    }
+  ]
+}

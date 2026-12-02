@@ -1,0 +1,22 @@
+--- reviewed/storage-01.cjs
++++ final/storage-01.cjs
+@@ -139,7 +139,10 @@
+     const after = results[`after/${name}`], startup = stepAt(after, 'startup');
+     assert.strictEqual(after.initializationError, null);
+     assert.deepStrictEqual(startup.handlers, { drop: true, list: true, back: true });
+-    for (const step of after.steps.slice(1)) assert.strictEqual(step.callbackError, null);
++    for (const step of after.steps.slice(1)) {
++      assert.strictEqual(step.callbackError, null);
++      if (step.statusText) assert.strictEqual(step.statusDisplay, 'block');
++    }
+     assert.strictEqual(after.steps.at(-1).pendingFaults.length, 0);
+     if (name !== 'normal-empty') for (const step of after.steps) assert.strictEqual(storedAt(step).get(survivor), inputs.records[1].savedJson);
+     assert(!evidence.unhandledRejections.some(error => error.case === `after/${name}`));
+@@ -155,6 +158,7 @@
+     }
+   });
+   check('successful body/list publication, same-page list/reopen and selected deletion preserve valid data', () => {
++    assert.strictEqual(dataAt(stepAt(results['before/normal-empty'], 'import')), expectedData);
+     for (const name of ['normal-empty', 'normal-seeded']) {
+       const after = results[`after/${name}`], imported = stepAt(after, 'import'), key = after.newKey;
+       assert.deepStrictEqual(mutations(imported).map(operation => [operation.method, operation.key]), [['setItem', key], ['setItem', catalogKey]]);

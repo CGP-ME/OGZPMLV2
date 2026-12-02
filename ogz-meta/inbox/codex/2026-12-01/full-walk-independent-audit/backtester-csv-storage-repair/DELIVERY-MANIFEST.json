@@ -1,0 +1,293 @@
+{
+  "recordedAtUtc": "2026-12-02T01:34:23.666491+00:00",
+  "logicalChange": "Preserve actual browser storage outcomes and existing CSV result records",
+  "sourceBase": "b77314d3ec0580a7da39f93feb90e893385a90f1",
+  "reviewedSourceTree": "e984c1c57e63c1d997231b4f6952782f78df02f6",
+  "productionFiles": [
+    {
+      "path": "public/command-center.html",
+      "sha256": "e0e6b8b20071730c77a041409d354d5f178c81375779f5e07d9cbb839a39f64e",
+      "bytes": 57003,
+      "lines": 964
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "public/command-center.html",
+      "sha256": "e0e6b8b20071730c77a041409d354d5f178c81375779f5e07d9cbb839a39f64e",
+      "bytes": 57003,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/BASELINE.json",
+      "sha256": "baa00272387c7c87b1b1b5c1b965244d58a4bb90709823eac419eee5f8d9a874",
+      "bytes": 844,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/CANDIDATE.patch",
+      "sha256": "65de704b283a4002145a5b7324071206e4482133f8fdf52b2fab127279c6c68e",
+      "bytes": 9320,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/SOURCE-MANIFEST.json",
+      "sha256": "2c5c48c295f5b697d3ca6470f98c029bdfa84caf085ee58cadd8b7cc6a547a57",
+      "bytes": 2189,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/PROOF-PLAN.md",
+      "sha256": "c4bb9ed4229e6e071db128af3c8d8e92de97f962052e2342b5601e85fd1545a3",
+      "bytes": 4801,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/FIXTURE-MANIFEST.json",
+      "sha256": "e27f4a69481919383f34cfedff23e545fdf64cfe6ed0bd46804a0293217d0317",
+      "bytes": 5158,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/FIXTURE-REVIEW-DELTA.patch",
+      "sha256": "f288b4fe34dde296c50ddee0816ba8a3519e09615d3efec878f53f07a7f1434d",
+      "bytes": 1443,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/PREPARATION-NOTE.md",
+      "sha256": "02f938e4eea6b7c47fbf93898a31e95c40130fdd255e6e54b24e6a8e8d4b23cd",
+      "bytes": 2622,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/capture-run.py",
+      "sha256": "3cfff6a63f98c9b874f4e22810dc4f72c5fd9c91e7253a4c38c7049be4a98ac2",
+      "bytes": 2805,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/baseline.html",
+      "sha256": "59f558de51f91c7b8e7e831bb248809f0a71da9f03b5ccc2224076fc77081e24",
+      "bytes": 53353,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/candidate.html",
+      "sha256": "e0e6b8b20071730c77a041409d354d5f178c81375779f5e07d9cbb839a39f64e",
+      "bytes": 57003,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/browser-harness.cjs",
+      "sha256": "df03b27b24d20fb324308146d78c647cab83c9cbc7e4755caba76d66ddb76668",
+      "bytes": 5034,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/identities.json",
+      "sha256": "ae8144ac1e697f77ed3ba1589d92246fd6cde9141c7fd677dc1e86b00314f05f",
+      "bytes": 1805,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/inputs.json",
+      "sha256": "7250ac01a47c1e5cd4b239c13e765f133760c6558ed74b1545d4c77b90d71eca",
+      "bytes": 5076,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/storage-01.cjs",
+      "sha256": "524bef4d634a7aa0a72961a6c70be9a56e8dc1db3aae8157101a96850398c9b1",
+      "bytes": 17879,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/runs/storage-01/INVOCATION.json",
+      "sha256": "ad133096f25071c53e41f0df61dd7f685ea39b84cd057caad1a4692d32677935",
+      "bytes": 3542,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/runs/storage-01/STATUS.json",
+      "sha256": "16f1e78c798650c1a6bfd91e1a346b53e11cc9a3ccb1db945878693aef841dcd",
+      "bytes": 910,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/runs/storage-01/stdout.log",
+      "sha256": "4a66a94d8c883a9558b6998004f175f6e113082c41dc1f1385e350192b98b1a4",
+      "bytes": 386210,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/runs/storage-01/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/runs/storage-01/OBSERVATIONS.json",
+      "sha256": "a696065a07f04b6dc9b07776ae8dcd5a5a4425aa20d0f290826488339878a9af",
+      "bytes": 386176,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/RESULTS.md",
+      "sha256": "6fa6d86ac3ea462b20994a50d84c2b83c7f4ddfb37ed388748601805e0c9fb9a",
+      "bytes": 9405,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/AUTHOR-FREEZE.json",
+      "sha256": "7983db22b0f939319b5684558a3dfc20eb521a031d0a08c95497af2842634f85",
+      "bytes": 11239,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/preparation/SOURCE-AND-PROPOSAL.md",
+      "sha256": "35d92ad33250929a34ecc2b528a3ae81c9f3465d02899ac24bf80ac565eb21c5",
+      "bytes": 11525,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/preparation/IDENTITY-MANIFEST.json",
+      "sha256": "7f7c50e1b19ad1e6f4f36d8d6110655779c9c528609951de3c4b3ca9a6f6590d",
+      "bytes": 8076,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/PARENT-CANDIDATE-PIN.json",
+      "sha256": "baac109ed6ae4960d423a8f596279fa070fb122ed8349326738d9d0e31dd083d",
+      "bytes": 644,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/README.md",
+      "sha256": "9e5c575d8406c5353b86a5220d434a4b0985f6038d34b6b729034e6d0a475a9f",
+      "bytes": 3544,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/MANIFEST.md",
+      "sha256": "a03ac60b5bce721a8527cad73a754bddacc536c959063c7f66dd4439fdca256d",
+      "bytes": 796,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-review/ALIGNMENT-CONTINUITY.json",
+      "sha256": "e39249c086fe54f109d2b8821597e9c5cd0a83838ad8430ad0fc7fe6f52a09a4",
+      "bytes": 10932,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-review/source/SOURCE-FREEZE.json",
+      "sha256": "8a6b522dab704ddb6bb88d1f7a1babbca6a2b74a34d5bd416e72d34ecd2e4057",
+      "bytes": 1487,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-review/source/SOURCE-CONCLUSION.md",
+      "sha256": "702eb33f2c858a85134bc9a2b945cb524c3670a81793f8c1c49a5250d8913806",
+      "bytes": 8526,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-review/source/SOURCE-IDENTITY.json",
+      "sha256": "f82d06f371f8d75e9242247978b1f1ec546a3d7c15aad60d1d4b12709dadeb84",
+      "bytes": 7238,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-review/source/MANIFEST.md",
+      "sha256": "d156b7722518c9c0b922a31c673b4b68b50bd03ddf653fb4aa51e2a0fee28120",
+      "bytes": 1121,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-review/evidence/FINAL-FREEZE.json",
+      "sha256": "140066a604a7f6ca4a41e6325905e79833689f9662a772c0df4f719f2759097c",
+      "bytes": 1270,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-review/evidence/FINAL-REVIEW.md",
+      "sha256": "c46aaf1c0b054658a20f49eec7319e46a1889e46d1cc8170ff566a11d91a0427",
+      "bytes": 5722,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-review/evidence/EVIDENCE-RECONCILIATION.json",
+      "sha256": "6c14c2d5f8e963a70dc7d1690a96ebe673c0e9e89fa3ea218597bdc34d6e8193",
+      "bytes": 25055,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-review/evidence/MANIFEST.md",
+      "sha256": "bc1ee495c95be1ffb029596ce7faa95303b11a3113395b7324a81810237da175",
+      "bytes": 811,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/PARENT-VALIDATION.json",
+      "sha256": "d94e212fa71f0cfe99f927eb606a842db069cfeb258a57a743be385ebed56901",
+      "bytes": 1477,
+      "source": "working file"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "4fbed7657a811e29c88515afdb78dde06c6a584cc0739b9fef4336be5323c269",
+      "bytes": 2177206,
+      "source": "staged own entry plus HEAD"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/README.md",
+      "sha256": "d770eb7b7960d8f34b2c7a7c940ec0a8ba875117a48f569dc1de877d8be0966d",
+      "bytes": 38400,
+      "source": "working file"
+    }
+  ],
+  "deliveryAllowlist": [
+    "public/command-center.html",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/BASELINE.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/CANDIDATE.patch",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/SOURCE-MANIFEST.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/PROOF-PLAN.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/FIXTURE-MANIFEST.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/FIXTURE-REVIEW-DELTA.patch",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/PREPARATION-NOTE.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/capture-run.py",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/baseline.html",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/candidate.html",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/browser-harness.cjs",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/identities.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/inputs.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/storage-01.cjs",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/runs/storage-01/INVOCATION.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/runs/storage-01/STATUS.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/runs/storage-01/stdout.log",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/runs/storage-01/stderr.log",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/runs/storage-01/OBSERVATIONS.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/RESULTS.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/AUTHOR-FREEZE.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/preparation/SOURCE-AND-PROPOSAL.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/preparation/IDENTITY-MANIFEST.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/PARENT-CANDIDATE-PIN.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/README.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/MANIFEST.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-review/ALIGNMENT-CONTINUITY.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-review/source/SOURCE-FREEZE.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-review/source/SOURCE-CONCLUSION.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-review/source/SOURCE-IDENTITY.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-review/source/MANIFEST.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-review/evidence/FINAL-FREEZE.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-review/evidence/FINAL-REVIEW.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-review/evidence/EVIDENCE-RECONCILIATION.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-review/evidence/MANIFEST.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/PARENT-VALIDATION.json",
+    "CHANGELOG.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/README.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/DELIVERY-MANIFEST.json"
+  ],
+  "excluded": "Unrelated dirty sources and changelog tail; real user records, runtime state, timestamp investigation and all other intake. Manifest excludes its own hash."
+}

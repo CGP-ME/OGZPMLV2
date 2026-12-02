@@ -1,0 +1,72 @@
+{
+  "startedUtc": "2026-12-02T01:13:58.846662+00:00",
+  "cwd": "/opt/ogzprime/OGZPMLV2",
+  "argv": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/storage-01.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/browser-harness.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/identities.json",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/baseline.html",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/candidate.html",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/inputs.json",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/storage-01.cjs"
+  ],
+  "timeout": null,
+  "sourceBefore": {
+    "path": "public/command-center.html",
+    "sha256": "e0e6b8b20071730c77a041409d354d5f178c81375779f5e07d9cbb839a39f64e",
+    "bytes": 57003
+  },
+  "launcher": {
+    "path": "scripts/test-isolated.py",
+    "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+    "bytes": 6207
+  },
+  "captureWrapper": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/capture-run.py",
+    "sha256": "3cfff6a63f98c9b874f4e22810dc4f72c5fd9c91e7253a4c38c7049be4a98ac2",
+    "bytes": 2805
+  },
+  "fixtures": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/storage-01.cjs",
+      "sha256": "524bef4d634a7aa0a72961a6c70be9a56e8dc1db3aae8157101a96850398c9b1",
+      "bytes": 17879
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/browser-harness.cjs",
+      "sha256": "df03b27b24d20fb324308146d78c647cab83c9cbc7e4755caba76d66ddb76668",
+      "bytes": 5034
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/identities.json",
+      "sha256": "ae8144ac1e697f77ed3ba1589d92246fd6cde9141c7fd677dc1e86b00314f05f",
+      "bytes": 1805
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/baseline.html",
+      "sha256": "59f558de51f91c7b8e7e831bb248809f0a71da9f03b5ccc2224076fc77081e24",
+      "bytes": 53353
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/candidate.html",
+      "sha256": "e0e6b8b20071730c77a041409d354d5f178c81375779f5e07d9cbb839a39f64e",
+      "bytes": 57003
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/inputs.json",
+      "sha256": "7250ac01a47c1e5cd4b239c13e765f133760c6558ed74b1545d4c77b90d71eca",
+      "bytes": 5076
+    }
+  ],
+  "fixturePreservation": "One immutable baseline/current fixture set; no per-run source copies."
+}

@@ -1,0 +1,22 @@
+{
+  "checkedAtUtc": "2026-12-02T01:34:23.666491+00:00",
+  "sourceBase": "b77314d3ec0580a7da39f93feb90e893385a90f1",
+  "reviewedSourceTree": "e984c1c57e63c1d997231b4f6952782f78df02f6",
+  "pageSha256": "e0e6b8b20071730c77a041409d354d5f178c81375779f5e07d9cbb839a39f64e",
+  "authorArtifactsVerified": 20,
+  "independentSourceArtifactsVerified": 3,
+  "independentEvidenceArtifactsVerified": 3,
+  "rawPayloadMatchesSavedObservations": true,
+  "storageSnapshotHashesVerified": 19,
+  "dataSnapshotHashesVerified": 2,
+  "parentReadBoundary": "Complete patch, fixture/capture and authored results; all case operations/statuses and data equality checks, complete source/final review conclusions and reconciliation metadata. Repeated raw JSON values were compared programmatically, not represented as a fresh graphical browser review.",
+  "independentVerdict": "Bounded correction supported; no material contradiction or introduced delivery blocker.",
+  "inheritedSourcesUnchanged": 19,
+  "inheritedWorkingChangelogTailSha256": "2f7c94972bcff87dc0233b36f99eb3b971e11522e5f16d7d97ef906322bebf99",
+  "inspectionCorrections": [
+    "Read-only parent receipt lookup initially requested stdout.txt; corrected to captured stdout.log.",
+    "Read-only parent callback inspection initially indexed callbackError on startup snapshots; corrected to check action snapshots. Neither command executed the page or changed files."
+  ],
+  "runtimeActions": false,
+  "publicServedVersionVerified": false
+}

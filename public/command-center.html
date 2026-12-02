@@ -100,6 +100,7 @@
   </style>
 </head>
 <body>
+  <div id="storage-status" class="format-info" role="status" style="display:none;margin:12px auto;max-width:1368px"></div>
   <div id="landing" class="landing">
     <div class="logo">
       <div class="logo-text"><span class="logo-gold">OGZ</span><span class="logo-red">Prime</span></div>
@@ -177,12 +178,18 @@
 
     let state = { data: null, tab: 'overview', tradePage: 0, savedRuns: [] };
 
-    // Storage (localStorage fallback)
+    // Browser storage outcomes stay distinct from missing keys.
     const storage = {
-      get: k => { try { return { value: localStorage.getItem(k) }; } catch { return null; } },
-      set: (k, v) => { try { localStorage.setItem(k, v); } catch {} },
-      delete: k => { try { localStorage.removeItem(k); } catch {} }
+      get: k => { try { return { ok: true, value: localStorage.getItem(k) }; } catch (error) { return { ok: false, error }; } },
+      set: (k, v) => { try { localStorage.setItem(k, v); return { ok: true }; } catch (error) { return { ok: false, error }; } },
+      delete: k => { try { localStorage.removeItem(k); return { ok: true }; } catch (error) { return { ok: false, error }; } }
     };
+
+    function showStorageStatus(message, error) {
+      const element = document.getElementById('storage-status');
+      element.textContent = error === undefined ? message : `${message} ${error?.message ?? String(error)}`;
+      element.style.display = 'block';
+    }
 
     // CSV Parser
     function detectFormat(headers) {
@@ -809,25 +816,53 @@
     }
 
     // Storage
-    async function saveRun(data) {
+    function saveRun(data) {
+      const loaded = loadRunList();
+      if (!loaded.ok) return { ...loaded, phase: 'catalog-read' };
       const key = `run:${Date.now()}`;
-      const runs = JSON.parse(storage.get('ogz-run-list')?.value || '[]');
-      runs.push({ key, name: data.source, date: new Date().toISOString(), trades: data.summary.totalTrades, pf: data.summary.profitFactor, pnl: data.summary.netPnL });
-      storage.set('ogz-run-list', JSON.stringify(runs));
-      storage.set(key, JSON.stringify(data));
-      return key;
+      let body, catalog;
+      try {
+        const runs = [...loaded.value, { key, name: data.source, date: new Date().toISOString(), trades: data.summary.totalTrades, pf: data.summary.profitFactor, pnl: data.summary.netPnL }];
+        body = JSON.stringify(data);
+        catalog = JSON.stringify(runs);
+      } catch (error) { return { ok: false, phase: 'serialization', error }; }
+      const written = storage.set(key, body);
+      if (!written.ok) return { ...written, phase: 'result-write' };
+      const published = storage.set('ogz-run-list', catalog);
+      return { ...published, key, bodySaved: true, phase: 'catalog-write' };
     }
 
     function loadRunList() {
-      return JSON.parse(storage.get('ogz-run-list')?.value || '[]');
+      const stored = storage.get('ogz-run-list');
+      if (!stored.ok) return stored;
+      if (stored.value === null) return { ok: true, value: [] };
+      try {
+        const runs = JSON.parse(stored.value);
+        return Array.isArray(runs) ? { ok: true, value: runs } : { ok: false, error: 'Saved run list is not a JSON array.' };
+      } catch (error) { return { ok: false, error }; }
+    }
+
+    function deleteRun(key) {
+      const loaded = loadRunList();
+      if (!loaded.ok) return { ...loaded, phase: 'catalog-read' };
+      let catalog;
+      try { catalog = JSON.stringify(loaded.value.filter(run => run.key !== key)); }
+      catch (error) { return { ok: false, phase: 'serialization', error }; }
+      const removed = storage.delete(key);
+      if (!removed.ok) return { ...removed, phase: 'result-remove' };
+      const published = storage.set('ogz-run-list', catalog);
+      return { ...published, recordRemoved: true, phase: 'catalog-write' };
     }
 
     function renderSavedRuns() {
-      const runs = loadRunList();
-      state.savedRuns = runs;
-      if (runs.length === 0) { document.getElementById('saved-runs').style.display = 'none'; return; }
-      document.getElementById('saved-runs').style.display = 'block';
-      document.getElementById('runs-list').innerHTML = runs.map(r => `
+      const loaded = loadRunList();
+      if (!loaded.ok) {
+        showStorageStatus('Saved Runs could not be loaded.', loaded.error);
+        return loaded;
+      }
+      const runs = loaded.value;
+      let html;
+      try { html = runs.map(r => `
         <div class="run-item" data-key="${r.key}">
           <div><span class="run-name">${r.name}</span><span class="run-date">${new Date(r.date).toLocaleDateString()}</span></div>
           <div class="run-stats mono">
@@ -837,7 +872,15 @@
             <button class="run-delete" data-key="${r.key}">×</button>
           </div>
         </div>
-      `).join('');
+      `).join(''); }
+      catch (error) {
+        showStorageStatus('Saved Runs could not be displayed.', error);
+        return { ok: false, error };
+      }
+      state.savedRuns = runs;
+      document.getElementById('saved-runs').style.display = runs.length === 0 ? 'none' : 'block';
+      document.getElementById('runs-list').innerHTML = html;
+      return { ok: true };
     }
 
     // Event handlers
@@ -852,15 +895,26 @@
           return;
         }
         document.getElementById('format-info').innerHTML = `Detected: <span style="color:${C.gold}">${parsed.format}</span> · ${parsed.rows.length} rows · ${parsed.headers.length} columns`;
-        if (metrics) { state.data = metrics; saveRun(metrics); render(); }
+        if (metrics) {
+          state.data = metrics;
+          const saved = saveRun(metrics);
+          render();
+          if (saved.ok) {
+            const refreshed = renderSavedRuns();
+            if (refreshed.ok) showStorageStatus('Result saved in this browser.');
+            else showStorageStatus('Result saved, but Saved Runs could not be refreshed.', refreshed.error);
+          } else {
+            showStorageStatus(saved.bodySaved
+              ? 'Result data was written, but Saved Runs was not updated.'
+              : 'Import completed, but this result was not saved.', saved.error);
+          }
+        }
       };
       reader.readAsText(file);
     }
 
     // Init
     document.addEventListener('DOMContentLoaded', () => {
-      renderSavedRuns();
-
       const dz = document.getElementById('dropzone');
       dz.addEventListener('dragover', e => { e.preventDefault(); dz.classList.add('drag'); });
       dz.addEventListener('dragleave', () => dz.classList.remove('drag'));
@@ -869,15 +923,40 @@
 
       document.getElementById('runs-list').addEventListener('click', e => {
         const del = e.target.closest('.run-delete');
-        if (del) { e.stopPropagation(); const key = del.dataset.key; storage.delete(key); const runs = loadRunList().filter(r => r.key !== key); storage.set('ogz-run-list', JSON.stringify(runs)); renderSavedRuns(); return; }
+        if (del) {
+          e.stopPropagation();
+          const deleted = deleteRun(del.dataset.key);
+          if (deleted.ok) {
+            const refreshed = renderSavedRuns();
+            if (refreshed.ok) showStorageStatus('Saved run deleted.');
+            else showStorageStatus('Saved run deleted, but Saved Runs could not be refreshed.', refreshed.error);
+          } else {
+            showStorageStatus(deleted.recordRemoved
+              ? 'Result data was removed, but Saved Runs was not updated.'
+              : 'Saved run was not deleted.', deleted.error);
+          }
+          return;
+        }
         const item = e.target.closest('.run-item');
-        if (item) { const d = JSON.parse(storage.get(item.dataset.key)?.value || 'null'); if (d) { state.data = d; render(); } }
+        if (item) {
+          const stored = storage.get(item.dataset.key);
+          if (!stored.ok) { showStorageStatus('Saved run could not be read.', stored.error); return; }
+          if (stored.value === null) { showStorageStatus('Saved run data is missing; its list entry was not changed.'); return; }
+          let data;
+          try { data = JSON.parse(stored.value); }
+          catch (error) { showStorageStatus('Saved run could not be parsed.', error); return; }
+          if (!data) { showStorageStatus('Saved run contains no result; its list entry was not changed.'); return; }
+          state.data = data;
+          render();
+          showStorageStatus('Opened saved run.');
+        }
       });
 
       document.querySelector('.tabs').addEventListener('click', e => { if (e.target.classList.contains('tab')) { state.tab = e.target.dataset.tab; state.tradePage = 0; render(); } });
       document.getElementById('back-btn').addEventListener('click', () => { state.data = null; render(); });
       document.getElementById('tab-trades').addEventListener('click', e => { const btn = e.target.closest('.page-btn'); if (btn) { state.tradePage = parseInt(btn.dataset.page); render(); } });
 
+      renderSavedRuns();
       render();
     });
   </script>

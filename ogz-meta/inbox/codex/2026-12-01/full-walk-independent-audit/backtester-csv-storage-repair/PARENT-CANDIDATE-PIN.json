@@ -1,0 +1,12 @@
+{
+  "pinnedAtUtc": "2026-12-02T00:58:31.956674+00:00",
+  "base": "b77314d3ec0580a7da39f93feb90e893385a90f1",
+  "candidateTree": "e984c1c57e63c1d997231b4f6952782f78df02f6",
+  "productionPaths": [
+    "public/command-center.html"
+  ],
+  "pageSha256": "e0e6b8b20071730c77a041409d354d5f178c81375779f5e07d9cbb839a39f64e",
+  "diffSha256": "65de704b283a4002145a5b7324071206e4482133f8fdf52b2fab127279c6c68e",
+  "parentRead": "Complete source diff and existing producer/consumer persistence path; no execution yet.",
+  "note": "Only authorized page is staged. ec5b2b4a is the identical page baseline; later HEAD changed timestamp documentation only."
+}

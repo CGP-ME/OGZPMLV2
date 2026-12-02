@@ -1,0 +1,30 @@
+{
+  "genuineCsv": "strategy,configurationName,timeframe,lockedStopLoss,stopLossPercent,tierLabel,tier1Target,tier2Target,tier3Target,confidence,netPnl,trades,winRate,maxDrawdown,profitFactor,expectancy,avgWin,avgLoss,fees,elapsed,coverageMode,datasetSha256,configurationNameMeaning,lockedStopLossMeaning,stopLossMeaning\nRSI,RSI_lockedsl0.8_def_c10,,0.8,10,default,,,,0.1,3.71,4,100.00,0.00,,0.93,0.93,0.00,4.50,2.4,configured_native_streams,ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048,generated_trial_request,canonical_baseline_magnitude,strategy_configuration_magnitude_before_trade_contract",
+  "records": [
+    {
+      "observation": "genuine",
+      "entry": {
+        "key": "run:1796171919437",
+        "name": "Matrix Sweep \u00b7 RSI",
+        "date": "2026-12-02T00:38:39.437Z",
+        "trades": 4,
+        "pf": null,
+        "pnl": 3.71
+      },
+      "savedJson": "{\"source\":\"Matrix Sweep \u00b7 RSI\",\"isMatrix\":true,\"summary\":{\"strategyName\":\"RSI\",\"startDate\":\"\u2014\",\"endDate\":\"\u2014\",\"startBalance\":0,\"finalBalance\":0,\"netPnL\":3.71,\"netPnLPct\":0,\"totalTrades\":4,\"winners\":1,\"losers\":0,\"winRate\":100,\"profitFactor\":null,\"avgWin\":0.93,\"avgLoss\":0,\"maxDrawdownPct\":0,\"losingStreak\":0,\"winningStreak\":0,\"totalFees\":0,\"configCount\":1,\"bestNetPnl\":3.71,\"bestStrategy\":\"RSI\",\"bestParams\":\"Generated trial RSI_lockedsl0.8_def_c10 \u00b7 TF N/A \u00b7 Configured stop magnitude (before final trade contract) 10% \u00b7 Canonical stop baseline magnitude 0.8% \u00b7 Tiers default (N/A / N/A / N/A) \u00b7 conf 10% \u00b7 Coverage mode (supplied): configured_native_streams \u00b7 Dataset receipt SHA-256 (supplied reference): ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048\",\"worstNetPnl\":3.71,\"avgProfitFactor\":null,\"profitableConfigs\":1},\"configs\":[{\"rank\":1,\"strategy\":\"RSI\",\"parameterFormat\":\"native\",\"configurationName\":\"RSI_lockedsl0.8_def_c10\",\"timeframe\":null,\"stopLossPercent\":10,\"lockedStopLoss\":0.8,\"tierLabel\":\"default\",\"tier1Target\":null,\"tier2Target\":null,\"tier3Target\":null,\"stopLoss\":null,\"takeProfit\":null,\"confidence\":0.1,\"netPnl\":3.71,\"trades\":4,\"winRate\":100,\"maxDrawdown\":0,\"profitFactor\":null,\"expectancy\":0.93,\"avgWin\":0.93,\"avgLoss\":0,\"fees\":4.5,\"elapsed\":2.4,\"coverageMode\":\"configured_native_streams\",\"datasetSha256\":\"ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048\",\"configurationNameMeaning\":\"generated_trial_request\",\"lockedStopLossMeaning\":\"canonical_baseline_magnitude\",\"stopLossMeaning\":\"strategy_configuration_magnitude_before_trade_contract\"}],\"trades\":[],\"equityCurve\":[],\"exitBreakdown\":[]}"
+    },
+    {
+      "observation": "mixed-headers",
+      "entry": {
+        "key": "run:1796171919450",
+        "name": "Matrix Sweep \u00b7 RSI",
+        "date": "2026-12-02T00:38:39.450Z",
+        "trades": 4,
+        "pf": null,
+        "pnl": 3.71
+      },
+      "savedJson": "{\"source\":\"Matrix Sweep \u00b7 RSI\",\"isMatrix\":true,\"summary\":{\"strategyName\":\"RSI\",\"startDate\":\"\u2014\",\"endDate\":\"\u2014\",\"startBalance\":0,\"finalBalance\":0,\"netPnL\":3.71,\"netPnLPct\":0,\"totalTrades\":4,\"winners\":1,\"losers\":0,\"winRate\":100,\"profitFactor\":null,\"avgWin\":0.93,\"avgLoss\":0,\"maxDrawdownPct\":0,\"losingStreak\":0,\"winningStreak\":0,\"totalFees\":0,\"configCount\":1,\"bestNetPnl\":3.71,\"bestStrategy\":\"RSI\",\"bestParams\":\"Generated trial RSI_lockedsl0.8_def_c10 \u00b7 TF N/A \u00b7 Configured stop magnitude (before final trade contract) 10% \u00b7 Canonical stop baseline magnitude 0.8% \u00b7 Tiers default (N/A / N/A / N/A) \u00b7 conf 10% \u00b7 Coverage mode (supplied): configured_native_streams \u00b7 Dataset receipt SHA-256 (supplied reference): ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048\",\"worstNetPnl\":3.71,\"avgProfitFactor\":null,\"profitableConfigs\":1},\"configs\":[{\"rank\":1,\"strategy\":\"RSI\",\"parameterFormat\":\"native\",\"configurationName\":\"RSI_lockedsl0.8_def_c10\",\"timeframe\":null,\"stopLossPercent\":10,\"lockedStopLoss\":0.8,\"tierLabel\":\"default\",\"tier1Target\":null,\"tier2Target\":null,\"tier3Target\":null,\"stopLoss\":null,\"takeProfit\":null,\"confidence\":0.1,\"netPnl\":3.71,\"trades\":4,\"winRate\":100,\"maxDrawdown\":0,\"profitFactor\":null,\"expectancy\":0.93,\"avgWin\":0.93,\"avgLoss\":0,\"fees\":4.5,\"elapsed\":2.4,\"coverageMode\":\"configured_native_streams\",\"datasetSha256\":\"ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048\",\"configurationNameMeaning\":\"generated_trial_request\",\"lockedStopLossMeaning\":\"canonical_baseline_magnitude\",\"stopLossMeaning\":\"strategy_configuration_magnitude_before_trade_contract\"}],\"trades\":[],\"equityCurve\":[],\"exitBreakdown\":[]}"
+    }
+  ],
+  "basis": "CSV is unchanged prior native output. Record bodies/list entries are exact prior after/genuine and after/mixed-headers synthetic browser saves; no new trading or real browser data."
+}

@@ -1,0 +1,97 @@
+{
+  "capturedAtUtc": "2026-12-02T01:13:16.629892+00:00",
+  "status": "Fixture/capture prepared and read in full; no execution at capture. Parent released exact final fixture for one isolated run.",
+  "source": {
+    "path": "public/command-center.html",
+    "sha256": "e0e6b8b20071730c77a041409d354d5f178c81375779f5e07d9cbb839a39f64e",
+    "bytes": 57003,
+    "lines": 964
+  },
+  "sourceBase": "ec5b2b4a9669cc9cf790874dfca4e9c822632824",
+  "headAtCapture": "b77314d3ec0580a7da39f93feb90e893385a90f1",
+  "parentStagedTree": "e984c1c57e63c1d997231b4f6952782f78df02f6",
+  "sourceManifest": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/SOURCE-MANIFEST.json",
+    "sha256": "2c5c48c295f5b697d3ca6470f98c029bdfa84caf085ee58cadd8b7cc6a547a57",
+    "bytes": 2189,
+    "lines": 39
+  },
+  "launcher": {
+    "path": "scripts/test-isolated.py",
+    "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+    "bytes": 6207,
+    "lines": 114
+  },
+  "artifacts": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/PROOF-PLAN.md",
+      "sha256": "c4bb9ed4229e6e071db128af3c8d8e92de97f962052e2342b5601e85fd1545a3",
+      "bytes": 4801,
+      "lines": 26
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/capture-run.py",
+      "sha256": "3cfff6a63f98c9b874f4e22810dc4f72c5fd9c91e7253a4c38c7049be4a98ac2",
+      "bytes": 2805,
+      "lines": 61
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/storage-01.cjs",
+      "sha256": "524bef4d634a7aa0a72961a6c70be9a56e8dc1db3aae8157101a96850398c9b1",
+      "bytes": 17879,
+      "lines": 237
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/browser-harness.cjs",
+      "sha256": "df03b27b24d20fb324308146d78c647cab83c9cbc7e4755caba76d66ddb76668",
+      "bytes": 5034,
+      "lines": 115
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/inputs.json",
+      "sha256": "7250ac01a47c1e5cd4b239c13e765f133760c6558ed74b1545d4c77b90d71eca",
+      "bytes": 5076,
+      "lines": 30
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/identities.json",
+      "sha256": "ae8144ac1e697f77ed3ba1589d92246fd6cde9141c7fd677dc1e86b00314f05f",
+      "bytes": 1805,
+      "lines": 38
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/baseline.html",
+      "sha256": "59f558de51f91c7b8e7e831bb248809f0a71da9f03b5ccc2224076fc77081e24",
+      "bytes": 53353,
+      "lines": 885
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/candidate.html",
+      "sha256": "e0e6b8b20071730c77a041409d354d5f178c81375779f5e07d9cbb839a39f64e",
+      "bytes": 57003,
+      "lines": 964
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/FIXTURE-REVIEW-DELTA.patch",
+      "sha256": "f288b4fe34dde296c50ddee0816ba8a3519e09615d3efec878f53f07a7f1434d",
+      "bytes": 1443,
+      "lines": 22
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/PREPARATION-NOTE.md",
+      "sha256": "02f938e4eea6b7c47fbf93898a31e95c40130fdd255e6e54b24e6a8e8d4b23cd",
+      "bytes": 2622,
+      "lines": 27
+    }
+  ],
+  "plannedCaptureArgv": [
+    "python3",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/capture-run.py",
+    "storage-01"
+  ],
+  "actualPathCoverage": "Two complete inline scripts; actual registered drop/FileReader callback, Back, visible saved-row open and explicit deletion. Fifteen before/after boundary cases in one isolated run.",
+  "externalFaultScope": "Only synthetic localStorage.getItem/setItem/removeItem calls; stored malformed JSON/container inputs. No page-function/result substitution, trading module, real browser storage or provider.",
+  "rawEvidence": "Full stdout/stderr and child/launcher exits. Deduplicated full storage/data snapshots plus full per-step storage operations, callback errors, availability and status/list contents in one payload.",
+  "exposure": "Only own previous complete-page harness and own genuine native/Matrix output plus prior synthetic browser saves; no independent reviewer packet or conclusions.",
+  "limits": "Synthetic browser I/O and view state, not installed-browser layout or actual quota/private-mode behavior. No new trade/fee proof, cross-tab transaction, retry/cleanup/migration, new schema or date/key policy. Existing Matrix financial/provenance interpretation unchanged."
+}

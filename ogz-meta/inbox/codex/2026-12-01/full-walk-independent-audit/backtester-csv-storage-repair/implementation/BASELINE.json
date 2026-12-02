@@ -1,0 +1,16 @@
+{
+  "capturedAtUtc": "2026-12-02T00:55:41.289308+00:00",
+  "sourceBase": "ec5b2b4a9669cc9cf790874dfca4e9c822632824",
+  "headAtCapture": "b77314d3ec0580a7da39f93feb90e893385a90f1",
+  "branch": "codex/archive-legacy-env",
+  "page": {
+    "path": "public/command-center.html",
+    "sha256": "59f558de51f91c7b8e7e831bb248809f0a71da9f03b5ccc2224076fc77081e24",
+    "bytes": 53353,
+    "lines": 885,
+    "gitBlob": "49f3801d99e48718142a37315eebceded8efcf02"
+  },
+  "operatingContinuity": "All ten accepted operating SHA-256 identities/counts rechecked unchanged before edits; accepted complete/ranged reads reused.",
+  "preparationManifestSha256": "7f7c50e1b19ad1e6f4f36d8d6110655779c9c528609951de3c4b3ca9a6f6590d",
+  "scope": "Page-only checked browser persistence and truthful status. No helper execution before parent candidate/fixture review."
+}

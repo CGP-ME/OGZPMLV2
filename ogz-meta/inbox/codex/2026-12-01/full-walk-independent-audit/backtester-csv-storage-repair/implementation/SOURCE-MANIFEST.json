@@ -1,0 +1,39 @@
+{
+  "capturedAtUtc": "2026-12-02T00:57:08.630396+00:00",
+  "status": "Candidate 01 source frozen; full diff read. No helper execution.",
+  "sourceBase": "ec5b2b4a9669cc9cf790874dfca4e9c822632824",
+  "headAtCapture": "b77314d3ec0580a7da39f93feb90e893385a90f1",
+  "source": {
+    "path": "public/command-center.html",
+    "sha256": "e0e6b8b20071730c77a041409d354d5f178c81375779f5e07d9cbb839a39f64e",
+    "bytes": 57003,
+    "lines": 964
+  },
+  "baseline": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/baseline.html",
+    "sha256": "59f558de51f91c7b8e7e831bb248809f0a71da9f03b5ccc2224076fc77081e24",
+    "bytes": 53353,
+    "lines": 885
+  },
+  "candidateSnapshot": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/candidate.html",
+    "sha256": "e0e6b8b20071730c77a041409d354d5f178c81375779f5e07d9cbb839a39f64e",
+    "bytes": 57003,
+    "lines": 964
+  },
+  "diff": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/CANDIDATE.patch",
+    "sha256": "65de704b283a4002145a5b7324071206e4482133f8fdf52b2fab127279c6c68e",
+    "bytes": 9320,
+    "lines": 192
+  },
+  "baselineReceipt": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/BASELINE.json",
+    "sha256": "baa00272387c7c87b1b1b5c1b965244d58a4bb90709823eac419eee5f8d9a874",
+    "bytes": 844,
+    "lines": 16
+  },
+  "scope": "Only page-local browser persistence outcomes, dependent save/delete publication, visible shared status, checked list/reopen and refresh. Existing keys, values, metrics, date conventions and explicit selected-record deletion preserved.",
+  "limits": "Two-key storage remains non-transactional. No cleanup/retry/migration, generic financial interpretation, blanket saved-record schema redesign or trading change. Foreign parseable record schemas remain outside compatibility evidence.",
+  "verification": "Source review by author only; isolated complete-page behavior fixture pending parent inspection/release."
+}
