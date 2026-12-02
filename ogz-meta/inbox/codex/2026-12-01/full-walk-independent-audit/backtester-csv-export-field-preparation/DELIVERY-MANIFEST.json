@@ -1,0 +1,47 @@
+{
+  "recordedAtUtc": "2026-12-02T00:28:45.183274+00:00",
+  "change": "Read-only CSV export field ownership and consumer compatibility trace",
+  "sourceCommit": "92582b9784b6e3b0902b780f71cfbeb02eabc04a",
+  "sourceTree": "ec4f75ef6ba2fd89bb11e2702ef4edcd27ecaadd",
+  "independentFreezeSha256": "00e34ddbf27a0e51cb19e5cd0f2e4fa160f835e8dbd1c00257cf0381034ae666",
+  "productionChanges": false,
+  "executionPerformed": false,
+  "review": "Parent read complete findings and checked source identities and selected producer/consumer ranges; details in PARENT-ASSESSMENT.md.",
+  "artifacts": [
+    {
+      "path": "ALIGNMENT-CONTINUITY.json",
+      "sha256": "70cd9810bb3c0d7e79d40884180767dd616851d26537ac72994b1ef0a3c852c2",
+      "bytes": 8838
+    },
+    {
+      "path": "SOURCE-CONCLUSION.md",
+      "sha256": "b2da9238e803afb96b550f638ffd32efdb224f0e87790bbdfbf3dee756ca5d78",
+      "bytes": 7259
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "sha256": "f3c3c4198781b41adaa8df7c375b8683bd6fa500e2918c3b9d60c114751b17fc",
+      "bytes": 15341
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "0d0ecd27b77ae179a7f3dbda41fc4ada81395c0b683e1a2e45c79551aafd4bd7",
+      "bytes": 920
+    },
+    {
+      "path": "FREEZE.json",
+      "sha256": "00e34ddbf27a0e51cb19e5cd0f2e4fa160f835e8dbd1c00257cf0381034ae666",
+      "bytes": 1159
+    },
+    {
+      "path": "PARENT-ASSESSMENT.md",
+      "sha256": "1be6d9d8095c93d9b22793b35d88afac67a530b318fb255e14839457accd8cbb",
+      "bytes": 2616
+    },
+    {
+      "path": "PARENT-VALIDATION.json",
+      "sha256": "bba596d2714d5bfdc1890e40ce48045c8279ea456f9274e70d79ac99eded7eee",
+      "bytes": 782
+    }
+  ]
+}

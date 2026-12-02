@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "frozenAtUtc": "2026-12-02T00:15:22.647249+00:00",
+  "phase": "independent source-only CSV export field preparation before any later diagnostics or other findings",
+  "sourceCommit": "92582b9784b6e3b0902b780f71cfbeb02eabc04a",
+  "sourceTree": "ec4f75ef6ba2fd89bb11e2702ef4edcd27ecaadd",
+  "authorOrPeerFindingsRead": false,
+  "targetExecuted": false,
+  "productionOrGitMutated": false,
+  "sourceCopiesCreated": false,
+  "artifacts": [
+    {
+      "path": "ALIGNMENT-CONTINUITY.json",
+      "sha256": "70cd9810bb3c0d7e79d40884180767dd616851d26537ac72994b1ef0a3c852c2",
+      "bytes": 8838,
+      "lines": 207
+    },
+    {
+      "path": "SOURCE-CONCLUSION.md",
+      "sha256": "b2da9238e803afb96b550f638ffd32efdb224f0e87790bbdfbf3dee756ca5d78",
+      "bytes": 7259,
+      "lines": 18
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "sha256": "f3c3c4198781b41adaa8df7c375b8683bd6fa500e2918c3b9d60c114751b17fc",
+      "bytes": 15341,
+      "lines": 593
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "0d0ecd27b77ae179a7f3dbda41fc4ada81395c0b683e1a2e45c79551aafd4bd7",
+      "bytes": 920,
+      "lines": 8
+    }
+  ]
+}

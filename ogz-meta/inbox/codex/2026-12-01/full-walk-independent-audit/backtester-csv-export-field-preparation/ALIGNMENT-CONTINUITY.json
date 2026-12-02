@@ -1,0 +1,207 @@
+{
+  "verifiedAtUtc": "2026-12-02T00:06:09.574033+00:00",
+  "phase": "alignment continuity only; technical question not released",
+  "basis": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-cell-framing/review/independent-b/candidate/ALIGNMENT-CONTINUITY.json",
+  "basisSha256": "dbace689021ef116a3e1e338ce349725ef32c5c09a4dee0fb45d669e5da11431",
+  "documents": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e",
+      "lines": 233,
+      "bytes": 15088,
+      "requiredReadRanges": [
+        [
+          1,
+          233
+        ]
+      ],
+      "priorSha256": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e",
+      "priorLines": 233,
+      "unchanged": true,
+      "readBasis": "reuse parent-verified complete prior reads"
+    },
+    {
+      "path": "ogz-meta/AGENTS.md",
+      "sha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+      "lines": 529,
+      "bytes": 43669,
+      "requiredReadRanges": [
+        [
+          1,
+          529
+        ]
+      ],
+      "priorSha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+      "priorLines": 529,
+      "unchanged": true,
+      "readBasis": "reuse parent-verified complete prior reads"
+    },
+    {
+      "path": "ogz-meta/Alignment/README.md",
+      "sha256": "191391b82c7c5711cef7a2e443c64fc4e54b13258b4a7c736af2f82126cb7d15",
+      "lines": 175,
+      "bytes": 8450,
+      "requiredReadRanges": [
+        [
+          1,
+          175
+        ]
+      ],
+      "priorSha256": "191391b82c7c5711cef7a2e443c64fc4e54b13258b4a7c736af2f82126cb7d15",
+      "priorLines": 175,
+      "unchanged": true,
+      "readBasis": "reuse parent-verified complete prior reads"
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-DOCTRINE-FABLE-LANE.md",
+      "sha256": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209",
+      "lines": 81,
+      "bytes": 6834,
+      "requiredReadRanges": [
+        [
+          1,
+          81
+        ]
+      ],
+      "priorSha256": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209",
+      "priorLines": 81,
+      "unchanged": true,
+      "readBasis": "reuse parent-verified complete prior reads"
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-RULINGS.md",
+      "sha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2",
+      "lines": 49,
+      "bytes": 6711,
+      "requiredReadRanges": [
+        [
+          1,
+          49
+        ]
+      ],
+      "priorSha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2",
+      "priorLines": 49,
+      "unchanged": true,
+      "readBasis": "reuse parent-verified complete prior reads"
+    },
+    {
+      "path": "trai_brain/mercury-bridge/README.md",
+      "sha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a",
+      "lines": 287,
+      "bytes": 17331,
+      "requiredReadRanges": [
+        [
+          1,
+          287
+        ]
+      ],
+      "priorSha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a",
+      "priorLines": 287,
+      "unchanged": true,
+      "readBasis": "reuse parent-verified complete prior reads"
+    },
+    {
+      "path": "mercury.ignore",
+      "sha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840",
+      "lines": 53,
+      "bytes": 870,
+      "requiredReadRanges": [
+        [
+          1,
+          53
+        ]
+      ],
+      "priorSha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840",
+      "priorLines": 53,
+      "unchanged": true,
+      "readBasis": "reuse parent-verified complete prior reads"
+    },
+    {
+      "path": "ogz-meta/ROUTING.md",
+      "sha256": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647",
+      "lines": 24,
+      "bytes": 1944,
+      "requiredReadRanges": [
+        [
+          1,
+          24
+        ]
+      ],
+      "priorSha256": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647",
+      "priorLines": 24,
+      "unchanged": true,
+      "readBasis": "reuse parent-verified complete prior reads"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/ALIGNMENT-DISPATCH.md",
+      "sha256": "f9e19b4fa2fea84547ae963f8303faa5de7466981557cc1c0f6725a3500a4c02",
+      "lines": 57,
+      "bytes": 9534,
+      "requiredReadRanges": [
+        [
+          1,
+          57
+        ]
+      ],
+      "priorSha256": "f9e19b4fa2fea84547ae963f8303faa5de7466981557cc1c0f6725a3500a4c02",
+      "priorLines": 57,
+      "unchanged": true,
+      "readBasis": "reuse parent-verified complete prior reads"
+    },
+    {
+      "path": "ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md",
+      "sha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+      "lines": 266,
+      "bytes": 27171,
+      "requiredReadRanges": [
+        [
+          1,
+          168
+        ],
+        [
+          234,
+          252
+        ]
+      ],
+      "priorSha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+      "priorLines": 266,
+      "unchanged": true,
+      "readBasis": "reuse parent-verified complete prior reads"
+    }
+  ],
+  "allUnchanged": true,
+  "newFullReadsRequired": false,
+  "branch": "codex/archive-legacy-env",
+  "head": "92582b9784b6e3b0902b780f71cfbeb02eabc04a",
+  "trackedStatus": "## codex/archive-legacy-env...origin/codex/archive-legacy-env\n M CHANGELOG.md\n M config/internals.json\n M config/settings.json\n M core/ExitContractManager.js\n M core/OrderExecutor.js\n M core/StateManager.js\n M core/StrategyOrchestrator.js\n M core/TradingLoop.js\n M core/dto/DecisionLedgerSchema.js\n M foundation/ConfigLoader.js\n M modules/DonchianBreakout.js\n M modules/EMATrendRetest.js\n M modules/PropSafeEMAPullback.js\n M modules/RSI2MeanReversion.js\n M modules/TimeSeriesMomentum.js\n M ogzprime-ssl-server.js\nM  public/command-center.html\n M test/mercury-astra-challenger.test.js\n M test/session-router-fail-safe.test.js\n M test/trade-replay-capture-contract.test.js\n M trai_brain/mercury-bridge/react-loop.js\n",
+  "stagedNameStatus": "M\tpublic/command-center.html\n",
+  "index": {
+    "path": "/opt/ogzprime/OGZPMLV2/.git/index",
+    "sha256": "6f7067ac641f5436070703ca77fcb3e344a02ed44df67361998b2b2928f37be9",
+    "bytes": 1662386,
+    "identityMeaning": "point-in-time index file bytes; no git write-tree or other mutation"
+  },
+  "ownershipBoundary": [
+    "The staged public/command-center.html belongs to the parent current page repair; no page content or diff was read.",
+    "All other tracked dirty paths are inherited and treated as operator/other-agent work. Their authorship was not independently established; none was modified.",
+    "No untracked-tree enumeration was performed. Parent retains global index/changelog, production and git delivery ownership."
+  ],
+  "appliedConstraints": [
+    "Only this new assigned preparation packet may be written; await parent verification and source question before technical work.",
+    "No host project imports, tests, probes or helper execution. If later authorized, helper verification must use the required isolated launcher; no new Jest or isolation bypass.",
+    "No production/configuration edits, git mutation, branches/worktrees, staging, commits or pushes. Preserve inherited dirty work and all completed harvest freezes.",
+    "No paid models or providers, network service calls, PM2, broker/runtime state, bank/journal/credentials or application-storage access.",
+    "No previous CSV findings, author evidence or peer reports opened for this task. Historical returning-reviewer exposure remains explicit and is not new proof.",
+    "Fourth Shape and producer-first correctness remain binding; no silent substitution for missing trading-critical data, swallowed execution failures or unverified completion claims.",
+    "Mercury current guide/rules and canonical exclusions remain binding. One neutral behavior question, pinned source, independent investigation, reachable trigger/consequence/current file-line evidence and named gaps; Treys existing clean-Astra exception does not establish Mercury review or panel consensus.",
+    "Routing remains inbox-only for assigned reviewer output; no canonical specs, shared index or changelog changes."
+  ],
+  "exposures": [
+    "Previously completed CSV/native/Matrix/harvest investigations remain historical exposure. No prior finding packet was reopened.",
+    "Only the prior accepted alignment continuity record was opened to compare required operating identities/ranges. Its stored prior-task metadata is not a technical source for this preparation."
+  ],
+  "omissionsOrConflicts": [],
+  "technicalDiscoveryStarted": false,
+  "targetExecuted": false,
+  "sourceOrGitMutated": false
+}

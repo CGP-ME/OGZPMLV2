@@ -1,0 +1,12 @@
+{
+  "verifiedAtUtc": "2026-12-02T00:20:12.510603+00:00",
+  "sourceCommit": "92582b9784b6e3b0902b780f71cfbeb02eabc04a",
+  "freezeSha256": "00e34ddbf27a0e51cb19e5cd0f2e4fa160f835e8dbd1c00257cf0381034ae666",
+  "frozenArtifactsVerified": 4,
+  "sourceManifestSha256": "f3c3c4198781b41adaa8df7c375b8683bd6fa500e2918c3b9d60c114751b17fc",
+  "gitSourceIdentitiesVerified": 23,
+  "actualSourceReadDepth": "Investigator manifest; parent additionally inspected named writer, Phase10 consumer and input-domain ranges. Hash checking is not a full-file audit.",
+  "sourceExecution": false,
+  "productionChanges": false,
+  "assessment": "Conditional encoding limit retained; no active problematic generated row established. Reader compatibility dependency and separate projection loss recorded."
+}

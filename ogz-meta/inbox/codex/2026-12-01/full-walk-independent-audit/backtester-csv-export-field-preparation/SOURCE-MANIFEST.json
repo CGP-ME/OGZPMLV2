@@ -1,0 +1,593 @@
+{
+  "schemaVersion": 1,
+  "createdAtUtc": "2026-12-02T00:15:22.642824+00:00",
+  "sourceCommit": "92582b9784b6e3b0902b780f71cfbeb02eabc04a",
+  "sourceTree": "ec4f75ef6ba2fd89bb11e2702ef4edcd27ecaadd",
+  "alignmentCheckpointSha256": "70cd9810bb3c0d7e79d40884180767dd616851d26537ac72994b1ef0a3c852c2",
+  "sourceReadMethod": "git show from the pinned commit; no working production content or duplicate source copies",
+  "sources": [
+    {
+      "path": "core/BacktestRecorder.js",
+      "gitBlob": "081ba492a6fc60e44f6f98df5a3ef2a1eb404e44",
+      "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "bytes": 34825,
+      "totalLines": 806,
+      "completeContextReadRanges": [
+        [
+          1,
+          130
+        ],
+        [
+          145,
+          170
+        ],
+        [
+          229,
+          575
+        ]
+      ],
+      "contextLinesRead": 503
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "gitBlob": "2b59675f4243dacec8d8ae5d0d0dbc1aedd93df5",
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "bytes": 45234,
+      "totalLines": 830,
+      "completeContextReadRanges": [
+        [
+          320,
+          353
+        ],
+        [
+          680,
+          708
+        ],
+        [
+          769,
+          802
+        ]
+      ],
+      "contextLinesRead": 97
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "gitBlob": "803ba8006c9256e1fb541d9b6b95d06a5d39df55",
+      "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+      "bytes": 265206,
+      "totalLines": 5811,
+      "completeContextReadRanges": [
+        [
+          450,
+          480
+        ],
+        [
+          4650,
+          4760
+        ],
+        [
+          5274,
+          5364
+        ]
+      ],
+      "contextLinesRead": 233
+    },
+    {
+      "path": "public/command-center.html",
+      "gitBlob": "936aef4f329ebcaaa2a5c0f41839d92b78b58ff6",
+      "sha256": "ebe1634ed6905d02d23a383df017b0bf3cbeb01c4fdcd37e45e281d266a5ef58",
+      "bytes": 51369,
+      "totalLines": 865,
+      "completeContextReadRanges": [
+        [
+          176,
+          435
+        ],
+        [
+          496,
+          548
+        ],
+        [
+          785,
+          858
+        ]
+      ],
+      "contextLinesRead": 387
+    },
+    {
+      "path": "ogz-meta/pipeline-phase10-statemachine.js",
+      "gitBlob": "ad5597cfd6c0b4f742afb3bce7a00ec49169beeb",
+      "sha256": "2c47c7c5254f91c8a8b8ce2cddbb9168bafe2a5b68957e137b78f3af15625936",
+      "bytes": 13049,
+      "totalLines": 322,
+      "completeContextReadRanges": [
+        [
+          1,
+          197
+        ],
+        [
+          272,
+          322
+        ]
+      ],
+      "contextLinesRead": 248
+    },
+    {
+      "path": "config/internals.json",
+      "gitBlob": "3b23b6faff2587f105ab7968475ab888b281e689",
+      "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "bytes": 104109,
+      "totalLines": 2949,
+      "completeContextReadRanges": [
+        [
+          2280,
+          2518
+        ]
+      ],
+      "contextLinesRead": 239
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "gitBlob": "96c06af3ef4f6f7920a24437ef780f6edfe1a528",
+      "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+      "bytes": 270380,
+      "totalLines": 4706,
+      "completeContextReadRanges": [
+        [
+          4585,
+          4610
+        ]
+      ],
+      "contextLinesRead": 26
+    },
+    {
+      "path": "core/DataFileInstrument.js",
+      "gitBlob": "070cbf7a1367f3d436f3f0c0b4c5026a38c89a93",
+      "sha256": "f0695f028b6a16ede82c2f91781da668141900a62688c35f7e00c7a49defe4b9",
+      "bytes": 4709,
+      "totalLines": 129,
+      "completeContextReadRanges": [
+        [
+          1,
+          129
+        ]
+      ],
+      "contextLinesRead": 129
+    },
+    {
+      "path": "core/MarketRegimeDetector.js",
+      "gitBlob": "40b5826161d39b2c31d279ca2b4efefc3bf03be6",
+      "sha256": "7e6bb22acd5f9afd75a11d72561d108a04eadfe0865aeca0adc197aafa9bc7ab",
+      "bytes": 26528,
+      "totalLines": 797,
+      "completeContextReadRanges": [
+        [
+          75,
+          105
+        ]
+      ],
+      "contextLinesRead": 31
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "gitBlob": "196d163f2530b9c19262e4d9b62bf33d6f419833",
+      "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+      "bytes": 136508,
+      "totalLines": 3119,
+      "completeContextReadRanges": [
+        [
+          2324,
+          2364
+        ],
+        [
+          2998,
+          3021
+        ],
+        [
+          3077,
+          3105
+        ]
+      ],
+      "contextLinesRead": 94
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "gitBlob": "46f175e6f432cecdf359f3c3bc1e291aa45e1799",
+      "sha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+      "bytes": 102611,
+      "totalLines": 2328,
+      "completeContextReadRanges": [
+        [
+          1180,
+          1244
+        ],
+        [
+          1654,
+          1668
+        ]
+      ],
+      "contextLinesRead": 80
+    },
+    {
+      "path": "core/ExitContractManager.js",
+      "gitBlob": "20e302fc6349d6d8ae959c47ba527da0edd21bb9",
+      "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+      "bytes": 47331,
+      "totalLines": 1110,
+      "completeContextReadRanges": [
+        [
+          365,
+          427
+        ],
+        [
+          640,
+          700
+        ]
+      ],
+      "contextLinesRead": 124
+    },
+    {
+      "path": "core/ProfitExitPlanner.js",
+      "gitBlob": "45266da6c09ddea7a5e05b3630cf5970c6513cbb",
+      "sha256": "0d51678b5746e5b15811550560a4d6f06834435a94812b70ad25b04fda5f2ef3",
+      "bytes": 12233,
+      "totalLines": 338,
+      "completeContextReadRanges": [
+        [
+          274,
+          303
+        ]
+      ],
+      "contextLinesRead": 30
+    },
+    {
+      "path": "core/exit/StopLossChecker.js",
+      "gitBlob": "6ef0cea65325ad2290f7051c11b69e34e72ab7e5",
+      "sha256": "417f319632b7935a451ba599c0ea770dc2c2530a126abb150136bec0a903249d",
+      "bytes": 3244,
+      "totalLines": 86,
+      "completeContextReadRanges": [
+        [
+          1,
+          86
+        ]
+      ],
+      "contextLinesRead": 86
+    },
+    {
+      "path": "core/exit/MaxHoldChecker.js",
+      "gitBlob": "89d8ba4e05e0a8205eb533a558f642ad94b2d3e8",
+      "sha256": "84aeefd5e9243466168ce63101617a9bb427c05d15fa8ca46d0fce37e337797b",
+      "bytes": 1830,
+      "totalLines": 55,
+      "completeContextReadRanges": [
+        [
+          1,
+          55
+        ]
+      ],
+      "contextLinesRead": 55
+    },
+    {
+      "path": "run-empire-v2.js",
+      "gitBlob": "1ff130fbd5b2ed71b5193c41dd58c729846a8462",
+      "sha256": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+      "bytes": 190903,
+      "totalLines": 4049,
+      "completeContextReadRanges": [
+        [
+          244,
+          263
+        ],
+        [
+          730,
+          748
+        ]
+      ],
+      "contextLinesRead": 39
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "gitBlob": "213b0dad99319d9fd16655c5af5f697dd1b47b21",
+      "sha256": "351d772933d723ca6c1310562ec465e2874c6ecc55007594e6eee84d06b743bb",
+      "bytes": 61337,
+      "totalLines": 1356,
+      "completeContextReadRanges": [
+        [
+          94,
+          160
+        ],
+        [
+          300,
+          344
+        ],
+        [
+          360,
+          405
+        ],
+        [
+          460,
+          530
+        ],
+        [
+          562,
+          612
+        ],
+        [
+          621,
+          686
+        ],
+        [
+          692,
+          716
+        ],
+        [
+          741,
+          779
+        ],
+        [
+          803,
+          842
+        ],
+        [
+          898,
+          963
+        ],
+        [
+          980,
+          1123
+        ],
+        [
+          1125,
+          1214
+        ],
+        [
+          1257,
+          1318
+        ],
+        [
+          1334,
+          1356
+        ]
+      ],
+      "contextLinesRead": 835
+    },
+    {
+      "path": "tools/instrument-env.js",
+      "gitBlob": "0e6906f31ae46abe518b8337af4e4dfe394c6345",
+      "sha256": "d5875a4050f36d91c551d24698ce5ef2ef03229cdfb83053e9f8ecc6956c7375",
+      "bytes": 325,
+      "totalLines": 15,
+      "completeContextReadRanges": [
+        [
+          1,
+          15
+        ]
+      ],
+      "contextLinesRead": 15
+    },
+    {
+      "path": "tools/tuning-profiles.js",
+      "gitBlob": "8dee480e5e3aa51197208291ecbc24b0ec6127de",
+      "sha256": "0dfd1d884d7e317f08bf785474769a9d7a96dbd292ce682bee909b0f0a3d813d",
+      "bytes": 1239,
+      "totalLines": 39,
+      "completeContextReadRanges": [
+        [
+          1,
+          39
+        ]
+      ],
+      "contextLinesRead": 39
+    },
+    {
+      "path": "tools/strategy-lab.js",
+      "gitBlob": "92875f12fe15e7de300411ff2f80cc5275704041",
+      "sha256": "752ee957474375f4060e43348abab18f6352a755c79400da1ed0851f920e330d",
+      "bytes": 22489,
+      "totalLines": 600,
+      "completeContextReadRanges": [
+        [
+          1,
+          30
+        ],
+        [
+          177,
+          255
+        ],
+        [
+          402,
+          431
+        ]
+      ],
+      "contextLinesRead": 139
+    },
+    {
+      "path": "tools/weekend-campaign-gauntlet.js",
+      "gitBlob": "3742c9edb79b55b52984e725a7f943af1645d267",
+      "sha256": "1db8c9b0a318fa3601a46400fdb51a2375b650d6336483e93299a453d7c0bf00",
+      "bytes": 42516,
+      "totalLines": 1209,
+      "completeContextReadRanges": [
+        [
+          633,
+          677
+        ]
+      ],
+      "contextLinesRead": 45
+    },
+    {
+      "path": "tools/harvest-pattern-pack.js",
+      "gitBlob": "5601342265f4a2ec3056eea07f8903708d63a174",
+      "sha256": "d443accfbea693ad062a30a04a1d46b65712aaac6d6c39f5b4a79822ab272804",
+      "bytes": 14083,
+      "totalLines": 401,
+      "completeContextReadRanges": [
+        [
+          104,
+          153
+        ],
+        [
+          320,
+          352
+        ]
+      ],
+      "contextLinesRead": 83
+    },
+    {
+      "path": "tools/backtest-matrix.py",
+      "gitBlob": "448ce1192d64037ec3ac2ddf0443aa6a05059b6f",
+      "sha256": "172a4cf4627adbdebe4b9d13c0c81a657e6f2c83f214831e118151459daa98b1",
+      "bytes": 44566,
+      "totalLines": 745,
+      "completeContextReadRanges": [
+        [
+          646,
+          667
+        ]
+      ],
+      "contextLinesRead": 22
+    }
+  ],
+  "searchCoverage": [
+    {
+      "purpose": "Locate requested CSV writers/import caller",
+      "paths": [
+        "core/BacktestRecorder.js",
+        "tools/matrix-sweep.js",
+        "public/command-center.html"
+      ],
+      "terms": [
+        "exportCSV",
+        "CSV writer/escape names",
+        ".csv",
+        "parseCSV"
+      ]
+    },
+    {
+      "purpose": "Native recorder callers and textual producers",
+      "paths": [
+        "run-empire-v2.js",
+        "core/OrderExecutor.js",
+        "core/TradingLoop.js",
+        "core/BacktestRunner.js",
+        "core/ExitContractManager.js",
+        "core/StrategyOrchestrator.js",
+        "core/ProfitExitPlanner.js",
+        "core/exit/StopLossChecker.js",
+        "core/exit/MaxHoldChecker.js"
+      ],
+      "terms": [
+        "recordTrade",
+        "exitReason",
+        "strategyName",
+        "registerStrategy",
+        "regimeAtEntry",
+        "accountId",
+        "scopeKey"
+      ]
+    },
+    {
+      "purpose": "Matrix text domains and consumers",
+      "paths": [
+        "tools/matrix-sweep.js",
+        "config/internals.json",
+        "foundation/ConfigLoader.js",
+        "tools/tuning-profiles.js",
+        "tools/instrument-env.js",
+        "core/DataFileInstrument.js",
+        "tools/strategy-lab.js",
+        "tools/weekend-campaign-gauntlet.js",
+        "tools/harvest-pattern-pack.js"
+      ],
+      "terms": [
+        "generateMatrix",
+        "runMatrix",
+        "name",
+        "label",
+        "timeframe",
+        "coverageMode",
+        "Meaning",
+        "readJson",
+        "JSON.parse"
+      ]
+    },
+    {
+      "purpose": "Other CSV consumer discovery",
+      "paths": [
+        "core",
+        "tools",
+        "scripts",
+        "public",
+        "root-level .js and .py",
+        "ogz-meta root-level .js"
+      ],
+      "terms": [
+        "backtest-trades",
+        "trades.csv",
+        "trade_number",
+        "net_pnl_dollars",
+        "matrix CSV references",
+        "configurationName",
+        "tierLabel",
+        "csv/CSV filename inventory"
+      ],
+      "exclusions": [
+        "tools/run-audit* after initial incidental exposure",
+        "public backup/archive paths",
+        "script archive paths",
+        "all inbox/author/peer/research packets",
+        "all result/data/runtime/storage directories"
+      ],
+      "limits": "Bounded literal/source reference discovery, not proof no other ad hoc or external consumer exists."
+    }
+  ],
+  "searchOnlyEvidence": [
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "basis": "Pinned name/strategyName search shows built-in names and contributor identifiers; full strategy engine not read."
+    },
+    {
+      "path": "core/StateManager.js",
+      "basis": "Scope/account field search only; no runtime state read and no source-behavior conclusion depends on this file."
+    },
+    {
+      "path": "core/SessionRouter.js",
+      "basis": "Scope/account search only; live broker account paths not pursued."
+    },
+    {
+      "path": "core/RegimeDetector.js",
+      "basis": "Regime assignment search only; no behavior conclusion."
+    },
+    {
+      "path": "tools/parallel-backtest.js",
+      "basis": "CSV search returned a header comment only; it was not accepted as live behavior evidence."
+    },
+    {
+      "path": "tools/BACKTEST-MATRIX.md",
+      "basis": "Filename-only CSV inventory hit; document not opened."
+    }
+  ],
+  "exposures": [
+    "Returning investigator has historical CSV/native/Matrix/harvest knowledge; no previous findings, author packet or peer report reopened.",
+    "Initial bounded caller search included tools/run-audit-revised.js question strings at lines 46,47,72 and tools/run-audit-revised-part2.js:66. These are old questions, not findings, and were not followed.",
+    "A combined output of recorder, Matrix and page source was truncated in Matrix 980\u20131100. That exact full range was reread completely in the next output. Other displayed ranges were complete; no missing read is counted.",
+    "Parent-owned staged Command Center header fix was neither opened nor evaluated."
+  ],
+  "notPerformed": [
+    "target execution",
+    "source imports",
+    "tests or diagnostics",
+    "provider/paid-model calls",
+    "real datasets or bank/journal/credential/runtime/storage reads",
+    "git mutations",
+    "production edits",
+    "full source copies",
+    "candidate review"
+  ],
+  "limits": [
+    "Native text-domain coverage is bounded; arbitrary custom strategies and every dynamic contributor were not audited.",
+    "No currently generated delimiter-bearing native or ordinary Matrix CLI row was established; examples in the report are source-derived conditionals.",
+    "No browser/storage execution, spreadsheet execution, external consumer audit, monetary/date policy or future implementation acceptance."
+  ]
+}
