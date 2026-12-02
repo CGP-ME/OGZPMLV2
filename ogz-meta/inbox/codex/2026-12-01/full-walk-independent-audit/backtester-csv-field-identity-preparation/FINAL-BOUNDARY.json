@@ -1,0 +1,76 @@
+{
+  "createdUtc": "2026-12-01T23:49:32.232964+00:00",
+  "sourceCommit": "6d969a192b11816d86e24eb311cf5f0fd7c8afec",
+  "sourceTree": "aebeaa857882e7ed8f10a2ff78c21ab59b6f74c2",
+  "headAtFreezeCheck": "6d969a192b11816d86e24eb311cf5f0fd7c8afec",
+  "branch": "codex/archive-legacy-env",
+  "trackedStatusOnly": " M CHANGELOG.md\n M config/internals.json\n M config/settings.json\n M core/ExitContractManager.js\n M core/OrderExecutor.js\n M core/StateManager.js\n M core/StrategyOrchestrator.js\n M core/TradingLoop.js\n M core/dto/DecisionLedgerSchema.js\n M foundation/ConfigLoader.js\n M modules/DonchianBreakout.js\n M modules/EMATrendRetest.js\n M modules/PropSafeEMAPullback.js\n M modules/RSI2MeanReversion.js\n M modules/TimeSeriesMomentum.js\n M ogzprime-ssl-server.js\n M test/mercury-astra-challenger.test.js\n M test/session-router-fail-safe.test.js\n M test/trade-replay-capture-contract.test.js\nM  tools/harvest-pattern-pack.js\nM  tools/matrix-sweep.js\n M trai_brain/mercury-bridge/react-loop.js",
+  "stagedPaths": [
+    "tools/harvest-pattern-pack.js",
+    "tools/matrix-sweep.js"
+  ],
+  "operatingCheck": {
+    "allTenMatch": true,
+    "acceptedRangesAndIdentities": "ALIGNMENT-CONTINUITY.json",
+    "alignmentReceiptSha256": "97b30b1408803c2be6629d9a8b5d7fcf9767209d00ef6081b6d912cb93a599f2"
+  },
+  "sourceFiles": [
+    {
+      "path": "public/command-center.html",
+      "pinnedSha256": "ebe1634ed6905d02d23a383df017b0bf3cbeb01c4fdcd37e45e281d266a5ef58",
+      "currentHeadSha256": "ebe1634ed6905d02d23a383df017b0bf3cbeb01c4fdcd37e45e281d266a5ef58",
+      "workingSha256": "ebe1634ed6905d02d23a383df017b0bf3cbeb01c4fdcd37e45e281d266a5ef58",
+      "currentHeadMatchesPin": true,
+      "workingMatchesPin": true
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "pinnedSha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "currentHeadSha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "workingSha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "currentHeadMatchesPin": true,
+      "workingMatchesPin": true
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "pinnedSha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "currentHeadSha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "workingSha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "currentHeadMatchesPin": true,
+      "workingMatchesPin": true
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "pinnedSha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+      "currentHeadSha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+      "workingSha256": "522df41fd0ec9aef33b551ffce097dd764251edb51ada42fb41c14ec6418be91",
+      "currentHeadMatchesPin": true,
+      "workingMatchesPin": false
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "pinnedSha256": "df9016ea62a5faf74907867007bdba9022f0ee013efb2c6f1c7a611e9f7e0579",
+      "currentHeadSha256": "df9016ea62a5faf74907867007bdba9022f0ee013efb2c6f1c7a611e9f7e0579",
+      "workingSha256": "351d772933d723ca6c1310562ec465e2874c6ecc55007594e6eee84d06b743bb",
+      "currentHeadMatchesPin": true,
+      "workingMatchesPin": false
+    },
+    {
+      "path": "tools/backtest-matrix.py",
+      "pinnedSha256": "172a4cf4627adbdebe4b9d13c0c81a657e6f2c83f214831e118151459daa98b1",
+      "currentHeadSha256": "172a4cf4627adbdebe4b9d13c0c81a657e6f2c83f214831e118151459daa98b1",
+      "workingSha256": "172a4cf4627adbdebe4b9d13c0c81a657e6f2c83f214831e118151459daa98b1",
+      "currentHeadMatchesPin": true,
+      "workingMatchesPin": true
+    },
+    {
+      "path": "public/js/posthog-init.js",
+      "pinnedSha256": "83cc4a555be7aa946eb55370dc281c87a213c971852f9c35cbf321c9ef9df19b",
+      "currentHeadSha256": "83cc4a555be7aa946eb55370dc281c87a213c971852f9c35cbf321c9ef9df19b",
+      "workingSha256": "83cc4a555be7aa946eb55370dc281c87a213c971852f9c35cbf321c9ef9df19b",
+      "currentHeadMatchesPin": true,
+      "workingMatchesPin": true
+    }
+  ],
+  "actionBoundary": "Only this preparation packet was written. No production/config edits, git mutations, runtime, imports/tests, providers, downloads, credential-file or real saved-user-data access. Concurrent parent/agent changes are not this review pin."
+}

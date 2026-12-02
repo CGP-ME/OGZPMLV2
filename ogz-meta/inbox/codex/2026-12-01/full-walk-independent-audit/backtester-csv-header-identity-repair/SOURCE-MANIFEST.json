@@ -1,0 +1,32 @@
+{
+  "frozenAtUtc": "2026-12-02T00:00:19.805487+00:00",
+  "phase": "SOURCE_CANDIDATE_ONLY_BEFORE_BEHAVIOR_AND_INDEPENDENT_REVIEW",
+  "base": "92582b9784b6e3b0902b780f71cfbeb02eabc04a",
+  "branch": "codex/archive-legacy-env",
+  "source": {
+    "path": "public/command-center.html",
+    "sha256": "815acf62368a00c7008d74d4103afa6b8e1bd56f30c0d112d243c265124cdbcb",
+    "bytes": 51382,
+    "lines": 865,
+    "snapshot": "fixtures/candidate.html"
+  },
+  "baseline": {
+    "sha256": "ebe1634ed6905d02d23a383df017b0bf3cbeb01c4fdcd37e45e281d266a5ef58",
+    "bytes": 51369,
+    "snapshot": "fixtures/baseline.html",
+    "gitBlob": "936aef4f329ebcaaa2a5c0f41839d92b78b58ff6"
+  },
+  "diff": {
+    "path": "CANDIDATE.patch",
+    "sha256": "67cdecd43117e9f22ecd421d9b2b726fe5759b8a308a602add6bf11c79bf68fa",
+    "bytes": 5011
+  },
+  "operatingContinuity": "10 of 10 accepted document hashes/counts rechecked unchanged; completed full/ranged reads reused. BASELINE-AND-CONTINUITY.json records ranges.",
+  "changedProductionPaths": [
+    "public/command-center.html"
+  ],
+  "sourceScope": "Canonical trimmed lowercase header keys at parsing; detector and Matrix/signal input readers use those keys; case/trim collisions return existing visible importError. Cell framing, null-prototype rows, projected/saved names, metrics and policies unchanged.",
+  "execution": "No helper/page execution yet; parent reviews fixture plan before execution.",
+  "sourceFreeze": "Do not change the page without reporting cause to parent and preserving this source pin.",
+  "review": "No independent verdict or delivery claimed."
+}

@@ -1,0 +1,70 @@
+{
+  "preparedAtUtc": "2026-12-02T00:07:12.306858+00:00",
+  "phase": "FIXTURE_PREPARED_NOT_EXECUTED_PENDING_PARENT_REVIEW",
+  "sourceSha256": "815acf62368a00c7008d74d4103afa6b8e1bd56f30c0d112d243c265124cdbcb",
+  "parentCandidateTree": "da3c2e007f9aed209c37a0c9f07848b9f15bad94",
+  "fixtures": [
+    {
+      "path": "PROOF-PLAN.md",
+      "sha256": "db9df1ac54486f41e397db29ccf2bd093cd3fc569ab3ebfd309c921eb9a2721f",
+      "bytes": 4061,
+      "lines": 20
+    },
+    {
+      "path": "capture-run.py",
+      "sha256": "c5d31896cd3bbf1d854c217ee603db7ea73398259cd3da978328317365adc1c6",
+      "bytes": 2842,
+      "lines": 61
+    },
+    {
+      "path": "fixtures/header-identity.cjs",
+      "sha256": "9e295e44e4be6f8fe7d359f02910e7250c28cfa5afb684ac8bf4aa0777538e53",
+      "bytes": 11258,
+      "lines": 196
+    },
+    {
+      "path": "fixtures/browser-harness.cjs",
+      "sha256": "ef8d737699c746f507bd509fbe34ec4b6a5d9fd00531bb63eafdd3151f52fda0",
+      "bytes": 3967,
+      "lines": 94
+    },
+    {
+      "path": "fixtures/identities.json",
+      "sha256": "15ac38252b75268e3c2385be1fb07ee7be3c4258351fd0e7e8dab0aad9049f06",
+      "bytes": 1509,
+      "lines": 25
+    },
+    {
+      "path": "fixtures/baseline.html",
+      "sha256": "ebe1634ed6905d02d23a383df017b0bf3cbeb01c4fdcd37e45e281d266a5ef58",
+      "bytes": 51369,
+      "lines": 865
+    },
+    {
+      "path": "fixtures/candidate.html",
+      "sha256": "815acf62368a00c7008d74d4103afa6b8e1bd56f30c0d112d243c265124cdbcb",
+      "bytes": 51382,
+      "lines": 865
+    },
+    {
+      "path": "fixtures/native.csv",
+      "sha256": "1e74ac88a3fbb92625315d9a0c5a49aadd7d9016010e4a6be18c26d65b11bde6",
+      "bytes": 3815,
+      "lines": 5
+    },
+    {
+      "path": "fixtures/matrix.csv",
+      "sha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37",
+      "bytes": 594,
+      "lines": 2
+    }
+  ],
+  "launcher": {
+    "path": "scripts/test-isolated.py",
+    "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+    "bytes": 6207
+  },
+  "scope": "Only complete inline page behavior with synthetic DOM/FileReader/localStorage; exact genuine saved CSVs are inputs, no trading/module/provider calls. Every header transform retains the exact post-header body. Identical native original/lower bytes reuse the same observation.",
+  "preservation": "Keep these fixture identities immutable for execution. No per-run source copies, no peer/parent packet collection.",
+  "attempts": 0
+}

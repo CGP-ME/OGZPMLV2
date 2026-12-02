@@ -1,0 +1,25 @@
+{
+  "baselinePageSha256": "ebe1634ed6905d02d23a383df017b0bf3cbeb01c4fdcd37e45e281d266a5ef58",
+  "candidatePageSha256": "815acf62368a00c7008d74d4103afa6b8e1bd56f30c0d112d243c265124cdbcb",
+  "controls": [
+    {
+      "fixture": "native.csv",
+      "origin": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/nonzero-01/artifacts/results/runs/1796162663036-17-matrix-1796162660667-segv-56d3cd09-f52a-4f55-a78d-a1343d6d88ea/trades.csv",
+      "sha256": "1e74ac88a3fbb92625315d9a0c5a49aadd7d9016010e4a6be18c26d65b11bde6",
+      "bytes": 3815,
+      "nature": "Previously executed genuine native/Matrix output, reused; no new worker execution."
+    },
+    {
+      "fixture": "matrix.csv",
+      "origin": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/nonzero-01/artifacts/results/matrix-native-streams-ec4e92dfacfa-RSI-conf-2026-12-01-1796162663263.csv",
+      "sha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37",
+      "bytes": 594,
+      "nature": "Previously executed genuine native/Matrix output, reused; no new worker execution."
+    }
+  ],
+  "harness": {
+    "origin": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-cell-framing/fixtures/browser-harness.cjs",
+    "sha256": "ef8d737699c746f507bd509fbe34ec4b6a5d9fd00531bb63eafdd3151f52fda0",
+    "reuse": "Unchanged synthetic DOM/FileReader/storage only; no page function override."
+  }
+}

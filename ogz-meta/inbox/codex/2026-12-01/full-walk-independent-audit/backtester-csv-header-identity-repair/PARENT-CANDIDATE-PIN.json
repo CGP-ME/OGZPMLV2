@@ -1,0 +1,8 @@
+{
+  "atUtc": "2026-12-02T00:00:35.708520+00:00",
+  "baseCommit": "92582b9784b6e3b0902b780f71cfbeb02eabc04a",
+  "candidateTree": "da3c2e007f9aed209c37a0c9f07848b9f15bad94",
+  "path": "public/command-center.html",
+  "sha256": "815acf62368a00c7008d74d4103afa6b8e1bd56f30c0d112d243c265124cdbcb",
+  "status": "Parent inspected source diff; pinned for independent source review before author behavior evidence."
+}

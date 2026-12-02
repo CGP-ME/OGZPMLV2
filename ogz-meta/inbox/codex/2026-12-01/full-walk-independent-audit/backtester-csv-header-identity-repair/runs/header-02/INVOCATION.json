@@ -1,0 +1,72 @@
+{
+  "startedUtc": "2026-12-02T00:10:14.936293+00:00",
+  "cwd": "/opt/ogzprime/OGZPMLV2",
+  "argv": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-header-identity-repair/fixtures/header-identity-02.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-header-identity-repair/fixtures/browser-harness.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-header-identity-repair/fixtures/identities.json",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-header-identity-repair/fixtures/baseline.html",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-header-identity-repair/fixtures/candidate.html",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-header-identity-repair/fixtures/csv-inputs.json",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-header-identity-repair/fixtures/header-identity-02.cjs"
+  ],
+  "timeout": null,
+  "sourceBefore": {
+    "path": "public/command-center.html",
+    "sha256": "815acf62368a00c7008d74d4103afa6b8e1bd56f30c0d112d243c265124cdbcb",
+    "bytes": 51382
+  },
+  "launcher": {
+    "path": "scripts/test-isolated.py",
+    "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+    "bytes": 6207
+  },
+  "captureWrapper": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-header-identity-repair/capture-run-02.py",
+    "sha256": "adc0296249979596f8819cbf6ac9ac8b37be928f1e3a7b9107e2287dc1758cce",
+    "bytes": 2839
+  },
+  "fixtures": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-header-identity-repair/fixtures/header-identity-02.cjs",
+      "sha256": "bbc0fec3187ea5aa5a52518ebddc63e91a0c5d4dda7a6ef53ad086579de7ac33",
+      "bytes": 11396
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-header-identity-repair/fixtures/browser-harness.cjs",
+      "sha256": "ef8d737699c746f507bd509fbe34ec4b6a5d9fd00531bb63eafdd3151f52fda0",
+      "bytes": 3967
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-header-identity-repair/fixtures/identities.json",
+      "sha256": "15ac38252b75268e3c2385be1fb07ee7be3c4258351fd0e7e8dab0aad9049f06",
+      "bytes": 1509
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-header-identity-repair/fixtures/baseline.html",
+      "sha256": "ebe1634ed6905d02d23a383df017b0bf3cbeb01c4fdcd37e45e281d266a5ef58",
+      "bytes": 51369
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-header-identity-repair/fixtures/candidate.html",
+      "sha256": "815acf62368a00c7008d74d4103afa6b8e1bd56f30c0d112d243c265124cdbcb",
+      "bytes": 51382
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-header-identity-repair/fixtures/csv-inputs.json",
+      "sha256": "344291274b6c103b3a14ed0aced85c094954727e10def57eb786f4c3d8b6e03e",
+      "bytes": 4457
+    }
+  ],
+  "fixturePreservation": "One immutable baseline/current fixture set; no redundant per-run copies."
+}

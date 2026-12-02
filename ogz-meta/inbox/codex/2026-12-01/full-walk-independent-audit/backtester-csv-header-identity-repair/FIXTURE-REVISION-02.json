@@ -1,0 +1,60 @@
+{
+  "preparedAtUtc": "2026-12-02T00:09:18.951775+00:00",
+  "failedAttempt": "runs/header-01",
+  "launcherExit": 2,
+  "actualChildExit": null,
+  "diagnosis": "SOURCE_SUFFIXES in scripts/test-isolated.py excludes .csv, so explicitly supplied .csv fixtures were refused before child execution. This is a fixture packaging mistake, not a page behavior result.",
+  "correction": "Additive revision carries exact verified CSV text inside allowed JSON; revised read helper exposes the identical strings. No launcher bypass, new result assertions or source change.",
+  "preserved": [
+    "FIXTURE-MANIFEST.json",
+    "capture-run.py",
+    "fixtures/header-identity.cjs",
+    "fixtures/native.csv",
+    "fixtures/matrix.csv",
+    "runs/header-01"
+  ],
+  "revisedArtifacts": [
+    {
+      "path": "fixtures/csv-inputs.json",
+      "sha256": "344291274b6c103b3a14ed0aced85c094954727e10def57eb786f4c3d8b6e03e",
+      "bytes": 4457,
+      "lines": 4
+    },
+    {
+      "path": "fixtures/header-identity-02.cjs",
+      "sha256": "bbc0fec3187ea5aa5a52518ebddc63e91a0c5d4dda7a6ef53ad086579de7ac33",
+      "bytes": 11396,
+      "lines": 197
+    },
+    {
+      "path": "capture-run-02.py",
+      "sha256": "adc0296249979596f8819cbf6ac9ac8b37be928f1e3a7b9107e2287dc1758cce",
+      "bytes": 2839,
+      "lines": 61
+    },
+    {
+      "path": "FIXTURE-REVISION-02.patch",
+      "sha256": "e5b85b11d1063ccac87a3693e254510abfa75b29944506606d961cdbe0df77ed",
+      "bytes": 1685,
+      "lines": 30
+    }
+  ],
+  "controls": [
+    {
+      "originalFixture": "native.csv",
+      "carrier": "fixtures/csv-inputs.json",
+      "decodedSha256": "1e74ac88a3fbb92625315d9a0c5a49aadd7d9016010e4a6be18c26d65b11bde6",
+      "decodedBytes": 3815,
+      "exactOriginalBytes": true
+    },
+    {
+      "originalFixture": "matrix.csv",
+      "carrier": "fixtures/csv-inputs.json",
+      "decodedSha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37",
+      "decodedBytes": 594,
+      "exactOriginalBytes": true
+    }
+  ],
+  "sourceSha256": "815acf62368a00c7008d74d4103afa6b8e1bd56f30c0d112d243c265124cdbcb",
+  "execution": "Revision 02 not run; awaiting parent review of the fixture-only delta."
+}

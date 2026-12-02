@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "frozenUtc": "2026-12-01T23:49:32.279679+00:00",
+  "status": "source_preparation_complete_no_execution",
+  "sourceCommit": "6d969a192b11816d86e24eb311cf5f0fd7c8afec",
+  "sourceTree": "aebeaa857882e7ed8f10a2ff78c21ab59b6f74c2",
+  "conclusion": "SOURCE-CONCLUSION.md",
+  "manifest": "MANIFEST.md",
+  "artifacts": [
+    {
+      "path": "SOURCE-CONCLUSION.md",
+      "bytes": 12848,
+      "sha256": "34aad1358acde7c47bf78eab2bbc3b5f681f7b77cf8090ad7369d4b6a4cbfd9b"
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "bytes": 6132,
+      "sha256": "07af997d64b4a95f36d4deceaabe778160e95b33b4c5c5279d4df2800ed51c11"
+    },
+    {
+      "path": "FIELD-OWNERSHIP.json",
+      "bytes": 3826,
+      "sha256": "31108343cc8a4e8b27c142b54c2877dd9ec7a957c2bdb7b2e8c84c7a399860b8"
+    },
+    {
+      "path": "ALIGNMENT-CONTINUITY.json",
+      "bytes": 5216,
+      "sha256": "97b30b1408803c2be6629d9a8b5d7fcf9767209d00ef6081b6d912cb93a599f2"
+    },
+    {
+      "path": "READ-LIMITS.json",
+      "bytes": 1923,
+      "sha256": "69822c7256d97d3f2e794231e0e2e6ca542dc6339545fb48a3a6801564823ef0"
+    },
+    {
+      "path": "FINAL-BOUNDARY.json",
+      "bytes": 4392,
+      "sha256": "c82cf39fa842b670306c45fab468122b2a93dc9c6f65cc44ddc703fbb5233ca2"
+    },
+    {
+      "path": "MANIFEST.md",
+      "bytes": 2353,
+      "sha256": "14eebc6f31596d972be8f5a161ea1f8e06e76704f8dc1225b8fc430ea236dc2f"
+    }
+  ],
+  "bytesExcludingFreeze": 36690,
+  "limits": "No implementation, runtime reproduction, provider call, real saved data, generic money policy or production approval. Full prior exposure and exact read boundaries recorded."
+}

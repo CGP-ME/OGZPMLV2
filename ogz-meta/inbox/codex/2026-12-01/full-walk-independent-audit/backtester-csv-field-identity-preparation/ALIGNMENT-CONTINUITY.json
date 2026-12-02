@@ -1,0 +1,149 @@
+{
+  "createdUtc": "2026-12-01T23:38:07.134476+00:00",
+  "acceptedFullReadBasis": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-history-acquisition-plan/ALIGNMENT-CONTINUITY.json",
+  "basisSha256": "aac59ed4734f54b764aaf9c8c2ab17762c050ba95da032e9837c60b7ed7f19c0",
+  "requiredDocuments": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e",
+      "lines": 233,
+      "requiredReadRanges": [
+        [
+          1,
+          233
+        ]
+      ],
+      "matchesAccepted": true
+    },
+    {
+      "path": "ogz-meta/AGENTS.md",
+      "sha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+      "lines": 529,
+      "requiredReadRanges": [
+        [
+          1,
+          529
+        ]
+      ],
+      "matchesAccepted": true
+    },
+    {
+      "path": "ogz-meta/Alignment/README.md",
+      "sha256": "191391b82c7c5711cef7a2e443c64fc4e54b13258b4a7c736af2f82126cb7d15",
+      "lines": 175,
+      "requiredReadRanges": [
+        [
+          1,
+          175
+        ]
+      ],
+      "matchesAccepted": true
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-DOCTRINE-FABLE-LANE.md",
+      "sha256": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209",
+      "lines": 81,
+      "requiredReadRanges": [
+        [
+          1,
+          81
+        ]
+      ],
+      "matchesAccepted": true
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-RULINGS.md",
+      "sha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2",
+      "lines": 49,
+      "requiredReadRanges": [
+        [
+          1,
+          49
+        ]
+      ],
+      "matchesAccepted": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/README.md",
+      "sha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a",
+      "lines": 287,
+      "requiredReadRanges": [
+        [
+          1,
+          287
+        ]
+      ],
+      "matchesAccepted": true
+    },
+    {
+      "path": "mercury.ignore",
+      "sha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840",
+      "lines": 53,
+      "requiredReadRanges": [
+        [
+          1,
+          53
+        ]
+      ],
+      "matchesAccepted": true
+    },
+    {
+      "path": "ogz-meta/ROUTING.md",
+      "sha256": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647",
+      "lines": 24,
+      "requiredReadRanges": [
+        [
+          1,
+          24
+        ]
+      ],
+      "matchesAccepted": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/ALIGNMENT-DISPATCH.md",
+      "sha256": "f9e19b4fa2fea84547ae963f8303faa5de7466981557cc1c0f6725a3500a4c02",
+      "lines": 57,
+      "requiredReadRanges": [
+        [
+          1,
+          57
+        ]
+      ],
+      "matchesAccepted": true
+    },
+    {
+      "path": "ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md",
+      "sha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+      "lines": 266,
+      "requiredReadRanges": [
+        [
+          1,
+          168
+        ],
+        [
+          234,
+          252
+        ]
+      ],
+      "matchesAccepted": true
+    }
+  ],
+  "sourceCommit": "6d969a192b11816d86e24eb311cf5f0fd7c8afec",
+  "sourceTree": "aebeaa857882e7ed8f10a2ff78c21ab59b6f74c2",
+  "head": "6d969a192b11816d86e24eb311cf5f0fd7c8afec",
+  "branch": "codex/archive-legacy-env",
+  "trackedStatusOnly": " M CHANGELOG.md\n M config/internals.json\n M config/settings.json\n M core/ExitContractManager.js\n M core/OrderExecutor.js\n M core/StateManager.js\n M core/StrategyOrchestrator.js\n M core/TradingLoop.js\n M core/dto/DecisionLedgerSchema.js\n M foundation/ConfigLoader.js\n M modules/DonchianBreakout.js\n M modules/EMATrendRetest.js\n M modules/PropSafeEMAPullback.js\n M modules/RSI2MeanReversion.js\n M modules/TimeSeriesMomentum.js\n M ogzprime-ssl-server.js\n M test/mercury-astra-challenger.test.js\n M test/session-router-fail-safe.test.js\n M test/trade-replay-capture-contract.test.js\nM  tools/harvest-pattern-pack.js\nM  tools/matrix-sweep.js\n M trai_brain/mercury-bridge/react-loop.js",
+  "stagedPaths": [
+    "tools/harvest-pattern-pack.js",
+    "tools/matrix-sweep.js"
+  ],
+  "constraints": [
+    "Source-only timestamp/header preparation; trace pinned producers/preview/save/reopen/display before prior technical findings.",
+    "No production edits, imports/tests, providers/downloads, saved-user-data/state/runtime reads, git mutations or agents.",
+    "Only this new packet may be written. Existing frozen packets remain unchanged.",
+    "Fourth Shape and isolation rules remain binding; no diagnostic execution authorized.",
+    "No generic monetary-schema meaning, pending user policy decision or browser/engine audit."
+  ],
+  "priorExposure": "This agent previously reviewed CSV input-kind handling, native/Matrix result identity and prepared history-acquisition commands. That history is retained; no prior findings or author/peer packets are opened for this source-first preparation.",
+  "continuity": "Parent-verified completed full reads are reused only where current bytes and required line counts match."
+}

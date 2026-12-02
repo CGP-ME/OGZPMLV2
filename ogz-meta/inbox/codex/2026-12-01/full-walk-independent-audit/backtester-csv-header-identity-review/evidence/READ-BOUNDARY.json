@@ -1,0 +1,181 @@
+{
+  "readRelease": "Only AUTHOR-FREEZE.json and its explicit 30 author members, plus own existing source-freeze identity verification.",
+  "authorFreezeLinesRead": [
+    1,
+    206
+  ],
+  "members": [
+    {
+      "path": "BASELINE-AND-CONTINUITY.json",
+      "lines": 143,
+      "method": "Complete numbered text read."
+    },
+    {
+      "path": "CANDIDATE.patch",
+      "lines": 90,
+      "method": "Complete numbered text read."
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "lines": 32,
+      "method": "Complete numbered text read."
+    },
+    {
+      "path": "PROOF-PLAN.md",
+      "lines": 20,
+      "method": "Complete numbered text read."
+    },
+    {
+      "path": "FIXTURE-MANIFEST.json",
+      "lines": 70,
+      "method": "Complete numbered text read."
+    },
+    {
+      "path": "capture-run.py",
+      "lines": 61,
+      "method": "Complete numbered text read."
+    },
+    {
+      "path": "capture-run-02.py",
+      "lines": 61,
+      "method": "Complete numbered text read."
+    },
+    {
+      "path": "FIXTURE-REVISION-02.patch",
+      "lines": 30,
+      "method": "Complete numbered text read."
+    },
+    {
+      "path": "FIXTURE-REVISION-02.json",
+      "lines": 60,
+      "method": "Complete numbered text read."
+    },
+    {
+      "path": "fixtures/baseline.html",
+      "lines": 865,
+      "method": "Exact byte identity matched the previously completed independent source reads; script extraction/hash only, no duplicate full source reading."
+    },
+    {
+      "path": "fixtures/candidate.html",
+      "lines": 865,
+      "method": "Exact byte identity matched the previously completed independent source reads; script extraction/hash only, no duplicate full source reading."
+    },
+    {
+      "path": "fixtures/browser-harness.cjs",
+      "lines": 94,
+      "method": "Complete numbered text read."
+    },
+    {
+      "path": "fixtures/identities.json",
+      "lines": 25,
+      "method": "Complete numbered text read."
+    },
+    {
+      "path": "fixtures/header-identity.cjs",
+      "lines": 196,
+      "method": "Complete numbered text read."
+    },
+    {
+      "path": "fixtures/header-identity-02.cjs",
+      "lines": 197,
+      "method": "Complete numbered text read."
+    },
+    {
+      "path": "fixtures/native.csv",
+      "lines": 5,
+      "method": "Complete numbered text read."
+    },
+    {
+      "path": "fixtures/matrix.csv",
+      "lines": 2,
+      "method": "Complete numbered text read."
+    },
+    {
+      "path": "fixtures/csv-inputs.json",
+      "lines": 4,
+      "method": "Complete numbered text read."
+    },
+    {
+      "path": "runs/header-01/INVOCATION.json",
+      "lines": 79,
+      "method": "Complete numbered text read."
+    },
+    {
+      "path": "runs/header-01/STATUS.json",
+      "lines": 23,
+      "method": "Complete numbered text read."
+    },
+    {
+      "path": "runs/header-01/stdout.log",
+      "lines": 0,
+      "method": "Read complete empty file; zero bytes."
+    },
+    {
+      "path": "runs/header-01/stderr.log",
+      "lines": 2,
+      "method": "Complete numbered text read."
+    },
+    {
+      "path": "runs/header-02/INVOCATION.json",
+      "lines": 72,
+      "method": "Complete numbered text read."
+    },
+    {
+      "path": "runs/header-02/STATUS.json",
+      "lines": 24,
+      "method": "Complete numbered text read."
+    },
+    {
+      "path": "runs/header-02/stdout.log",
+      "lines": 10788,
+      "method": "Whole bytes and parsed payload examined; stdout exact-framing/payload match. All 48 records covered via complete unique object views plus every remaining record field and cross-record comparisons; raw formatting not separately replayed twice."
+    },
+    {
+      "path": "runs/header-02/stderr.log",
+      "lines": 1,
+      "method": "Complete numbered text read."
+    },
+    {
+      "path": "runs/header-02/OBSERVATIONS.json",
+      "lines": 10786,
+      "method": "Whole bytes and parsed payload examined; stdout exact-framing/payload match. All 48 records covered via complete unique object views plus every remaining record field and cross-record comparisons; raw formatting not separately replayed twice."
+    },
+    {
+      "path": "ATTEMPTS.json",
+      "lines": 28,
+      "method": "Complete numbered text read."
+    },
+    {
+      "path": "RESULTS.md",
+      "lines": 51,
+      "method": "Complete numbered text read."
+    },
+    {
+      "path": "MANIFEST.md",
+      "lines": 7,
+      "method": "Complete numbered text read."
+    }
+  ],
+  "truncationRecovery": [
+    {
+      "artifact": "FIXTURE-MANIFEST.json",
+      "reason": "Combined tool output truncated a portion of this metadata document.",
+      "recoveredCompleteRange": [
+        1,
+        70
+      ]
+    }
+  ],
+  "priorExposure": "Previously completed independent source preparation and frozen candidate source review; author evidence opened only after explicit release. No other investigator report opened.",
+  "notPerformed": [
+    "No page/fixture rerun or production module imports.",
+    "No git, runtime, provider or paid-model actions.",
+    "No production/config/source edits.",
+    "No real saved-user-data reads or origin-worker-packet reads.",
+    "No storage investigation after the synchronous baseline duplicate-key observation.",
+    "No redefinition of monetary/timestamp policy."
+  ],
+  "sourceFreezePreserved": true,
+  "operatingContinuity": "Parent-verified unchanged operating continuity remains binding; no duplicate operating packet created.",
+  "writesLimitedTo": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-header-identity-review/evidence"
+}

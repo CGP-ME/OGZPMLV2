@@ -1,0 +1,206 @@
+{
+  "frozenAtUtc": "2026-12-02T00:13:59.791728+00:00",
+  "phase": "AUTHOR_SOURCE_AND_BEHAVIOR_EVIDENCE_BEFORE_INDEPENDENT_REVIEW_VERDICT",
+  "immutable": true,
+  "base": "92582b9784b6e3b0902b780f71cfbeb02eabc04a",
+  "parentCandidateTree": "da3c2e007f9aed209c37a0c9f07848b9f15bad94",
+  "productionPageSha256": "815acf62368a00c7008d74d4103afa6b8e1bd56f30c0d112d243c265124cdbcb",
+  "operatingContinuity": "10/10 accepted hashes and counts still match; exact prior full/ranged reading recorded in BASELINE-AND-CONTINUITY.json.",
+  "sourceScope": [
+    "public/command-center.html"
+  ],
+  "attemptCount": 2,
+  "executedChildCount": 1,
+  "successfulObservations": 48,
+  "completedChecks": 14,
+  "artifactCount": 30,
+  "totalBytes": 952594,
+  "artifacts": [
+    {
+      "path": "BASELINE-AND-CONTINUITY.json",
+      "sha256": "5b3050f193978d6e671fdd702b4769b102a85cb41fa47ee128caefb506e5f946",
+      "bytes": 3862
+    },
+    {
+      "path": "CANDIDATE.patch",
+      "sha256": "67cdecd43117e9f22ecd421d9b2b726fe5759b8a308a602add6bf11c79bf68fa",
+      "bytes": 5011
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "sha256": "28b5edacfdf1041abc98cf08d07265d9df589519e73bb6e65b96f320db0e7eb2",
+      "bytes": 1598
+    },
+    {
+      "path": "PROOF-PLAN.md",
+      "sha256": "db9df1ac54486f41e397db29ccf2bd093cd3fc569ab3ebfd309c921eb9a2721f",
+      "bytes": 4061
+    },
+    {
+      "path": "FIXTURE-MANIFEST.json",
+      "sha256": "dcdcd5fa61c40596d69c17175057cdcb353265d29c21f06d0eb2eb11ee7ac169",
+      "bytes": 2481
+    },
+    {
+      "path": "capture-run.py",
+      "sha256": "c5d31896cd3bbf1d854c217ee603db7ea73398259cd3da978328317365adc1c6",
+      "bytes": 2842
+    },
+    {
+      "path": "capture-run-02.py",
+      "sha256": "adc0296249979596f8819cbf6ac9ac8b37be928f1e3a7b9107e2287dc1758cce",
+      "bytes": 2839
+    },
+    {
+      "path": "FIXTURE-REVISION-02.patch",
+      "sha256": "e5b85b11d1063ccac87a3693e254510abfa75b29944506606d961cdbe0df77ed",
+      "bytes": 1685
+    },
+    {
+      "path": "FIXTURE-REVISION-02.json",
+      "sha256": "2c005cd5d82d24ca9331ebbac348f8ed9905ec1aa6539bae14e8af6941aa78a5",
+      "bytes": 2178
+    },
+    {
+      "path": "fixtures/baseline.html",
+      "sha256": "ebe1634ed6905d02d23a383df017b0bf3cbeb01c4fdcd37e45e281d266a5ef58",
+      "bytes": 51369
+    },
+    {
+      "path": "fixtures/candidate.html",
+      "sha256": "815acf62368a00c7008d74d4103afa6b8e1bd56f30c0d112d243c265124cdbcb",
+      "bytes": 51382
+    },
+    {
+      "path": "fixtures/browser-harness.cjs",
+      "sha256": "ef8d737699c746f507bd509fbe34ec4b6a5d9fd00531bb63eafdd3151f52fda0",
+      "bytes": 3967
+    },
+    {
+      "path": "fixtures/identities.json",
+      "sha256": "15ac38252b75268e3c2385be1fb07ee7be3c4258351fd0e7e8dab0aad9049f06",
+      "bytes": 1509
+    },
+    {
+      "path": "fixtures/header-identity.cjs",
+      "sha256": "9e295e44e4be6f8fe7d359f02910e7250c28cfa5afb684ac8bf4aa0777538e53",
+      "bytes": 11258
+    },
+    {
+      "path": "fixtures/header-identity-02.cjs",
+      "sha256": "bbc0fec3187ea5aa5a52518ebddc63e91a0c5d4dda7a6ef53ad086579de7ac33",
+      "bytes": 11396
+    },
+    {
+      "path": "fixtures/native.csv",
+      "sha256": "1e74ac88a3fbb92625315d9a0c5a49aadd7d9016010e4a6be18c26d65b11bde6",
+      "bytes": 3815
+    },
+    {
+      "path": "fixtures/matrix.csv",
+      "sha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37",
+      "bytes": 594
+    },
+    {
+      "path": "fixtures/csv-inputs.json",
+      "sha256": "344291274b6c103b3a14ed0aced85c094954727e10def57eb786f4c3d8b6e03e",
+      "bytes": 4457
+    },
+    {
+      "path": "runs/header-01/INVOCATION.json",
+      "sha256": "16d2a130b3ea674d04d9736e230bb2a2a6fe2daf5e2aaf10a9fdb515e40a968d",
+      "bytes": 3853
+    },
+    {
+      "path": "runs/header-01/STATUS.json",
+      "sha256": "dd78eb0f2e1235c2c5fe5dfdcba05dc21ce9bdbc0c6e10dca497cf74f1dc2bab",
+      "bytes": 878
+    },
+    {
+      "path": "runs/header-01/stdout.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "runs/header-01/stderr.log",
+      "sha256": "07e6eea05fe5b2d8013cffc58bb46209c0f7473c2d8eaef96562ae0e01fa6a6e",
+      "bytes": 144
+    },
+    {
+      "path": "runs/header-02/INVOCATION.json",
+      "sha256": "12d9aa3c232b946732b1a70aca785dfc0026f23d89e047d91ff11fe12b737743",
+      "bytes": 3482
+    },
+    {
+      "path": "runs/header-02/STATUS.json",
+      "sha256": "3b2b769e077de06195730a68352dae7dd8395935a812bfc89e21d7d7627659d2",
+      "bytes": 894
+    },
+    {
+      "path": "runs/header-02/stdout.log",
+      "sha256": "57b7bda91d07f11cb210475b395d4317e1fcd513227dd76d6434f96e5ac14dd2",
+      "bytes": 383295
+    },
+    {
+      "path": "runs/header-02/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "runs/header-02/OBSERVATIONS.json",
+      "sha256": "53481f6309426755f3119ae0bbfb4f3ddff2451a6e44eb241174190daf3487c3",
+      "bytes": 383253
+    },
+    {
+      "path": "ATTEMPTS.json",
+      "sha256": "947af7a8d08658f7f1a10737b35c66fa888aef117918aaa4a7dc3ebd0f7b9411",
+      "bytes": 944
+    },
+    {
+      "path": "RESULTS.md",
+      "sha256": "d0f70fb000675aec3cd798958e03fd7b5e6a16e3734b0572c704fd285b2154ed",
+      "bytes": 8417
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "2c0574f9749a2e1cf76ac4eb1a77e164be370782dd56e8763bf87d168b20c89b",
+      "bytes": 1036
+    }
+  ],
+  "deliveryAllowlist": [
+    "BASELINE-AND-CONTINUITY.json",
+    "CANDIDATE.patch",
+    "SOURCE-MANIFEST.json",
+    "PROOF-PLAN.md",
+    "FIXTURE-MANIFEST.json",
+    "capture-run.py",
+    "capture-run-02.py",
+    "FIXTURE-REVISION-02.patch",
+    "FIXTURE-REVISION-02.json",
+    "fixtures/baseline.html",
+    "fixtures/candidate.html",
+    "fixtures/browser-harness.cjs",
+    "fixtures/identities.json",
+    "fixtures/header-identity.cjs",
+    "fixtures/header-identity-02.cjs",
+    "fixtures/native.csv",
+    "fixtures/matrix.csv",
+    "fixtures/csv-inputs.json",
+    "runs/header-01/INVOCATION.json",
+    "runs/header-01/STATUS.json",
+    "runs/header-01/stdout.log",
+    "runs/header-01/stderr.log",
+    "runs/header-02/INVOCATION.json",
+    "runs/header-02/STATUS.json",
+    "runs/header-02/stdout.log",
+    "runs/header-02/stderr.log",
+    "runs/header-02/OBSERVATIONS.json",
+    "ATTEMPTS.json",
+    "RESULTS.md",
+    "MANIFEST.md",
+    "AUTHOR-FREEZE.json"
+  ],
+  "exclusions": "Explicit author paths only. PARENT-CANDIDATE-PIN.json and every reviewer/parent artifact excluded without reading or collecting them. No directory-wide discovery or collection.",
+  "reviewStatus": "Author behavior proof only; parent owns independent review, delivery and any separate verdict. No Mercury/Astra review or commit/push claimed by this author.",
+  "runtimeStatus": "No activation, real browser/storage, provider or trading-worker execution."
+}

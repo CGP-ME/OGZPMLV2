@@ -1,0 +1,47 @@
+{
+  "createdUtc": "2026-12-02T00:08:28.083592+00:00",
+  "phase": "Independent source conclusion before author behavior evidence",
+  "candidateTree": "da3c2e007f9aed209c37a0c9f07848b9f15bad94",
+  "baseCommit": "92582b9784b6e3b0902b780f71cfbeb02eabc04a",
+  "artifacts": [
+    {
+      "path": "ALIGNMENT-CONTINUITY.json",
+      "sha256": "d8392ff954fd1e6badfaa487f51836c21ed3a6d63303f52df33308699395c002",
+      "bytes": 5426,
+      "lines": 153
+    },
+    {
+      "path": "DEPENDENCY-CONTINUITY.json",
+      "sha256": "c5eec5c5c86b9476561d7f6fdea44167d2ed00d191f0bcb96d0e55d6e5c44fa1",
+      "bytes": 2973,
+      "lines": 113
+    },
+    {
+      "path": "SOURCE-CONCLUSION.md",
+      "sha256": "42d70c3e9165a3c9033d03907daebd812ff25348ef5a74b5801d697c19578130",
+      "bytes": 7820,
+      "lines": 41
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "5513dc1b0ec2204708bb461402e8b0ab53489e8577f309a0848d8c5225ed7fb6",
+      "bytes": 1606,
+      "lines": 16
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "sha256": "40ccd0c48c1b74f27ee6b4111e71b39a511103b4b840329955ba4eb9fa209477",
+      "bytes": 7635,
+      "lines": 242
+    },
+    {
+      "path": "FINAL-BOUNDARY.json",
+      "sha256": "94c00ce5668990a99d00bf578767c76177da3cae7b1125b4affd606fc0fb82a1",
+      "bytes": 3758,
+      "lines": 82
+    }
+  ],
+  "totalBytesExcludingFreeze": 29218,
+  "artifactCountExcludingFreeze": 6,
+  "preserveImmutable": true
+}

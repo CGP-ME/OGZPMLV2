@@ -1,0 +1,28 @@
+{
+  "attempts": [
+    {
+      "attempt": "header-01",
+      "invocation": "runs/header-01/INVOCATION.json",
+      "status": "runs/header-01/STATUS.json",
+      "launcherExit": 2,
+      "actualChildExit": null,
+      "observations": null,
+      "completedChecks": null,
+      "meaning": "Fixture admission refused before child execution; .csv suffix excluded.",
+      "timeout": null
+    },
+    {
+      "attempt": "header-02",
+      "invocation": "runs/header-02/INVOCATION.json",
+      "status": "runs/header-02/STATUS.json",
+      "launcherExit": 0,
+      "actualChildExit": 0,
+      "observations": 48,
+      "completedChecks": 14,
+      "meaning": "Complete inline before/current callback/save/reopen diagnostic completed.",
+      "timeout": null
+    }
+  ],
+  "rerunReason": "Revision 02 fixes only the diagnosed fixture suffix admission mistake; both original and revised files remain.",
+  "furtherExecution": "None required or planned."
+}

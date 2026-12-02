@@ -1,0 +1,44 @@
+{
+  "frozenAtUtc": "2026-12-02T00:22:37.171092+00:00",
+  "phase": "Independent final evidence verdict after immutable source conclusion",
+  "candidateTree": "da3c2e007f9aed209c37a0c9f07848b9f15bad94",
+  "authorFreezeSha256": "9e107f6986f0d947bac0a333372e7e5e9d85ce7954bd716fa18d595985506afe",
+  "priorSourceFreezeSha256": "779df3d9daaf631dfca21f0ae998837f8c83ae9a6114cc5b4f9012cd2ec97f7d",
+  "verdict": "Supports bounded header-binding correction; no material contradiction identified; stated empirical limits remain.",
+  "artifacts": [
+    {
+      "path": "FINAL-REVIEW.md",
+      "sha256": "2b0cd88bd81c7ce48c94449d93d087b695906dcdb45a5759f27c871e8b043bed",
+      "bytes": 7345,
+      "lines": 38
+    },
+    {
+      "path": "IDENTITY-CHECKS.json",
+      "sha256": "c1aaf66e5278113d8e291cd221e49d525631ac149cb0d4658337011c77eb7bc2",
+      "bytes": 9748,
+      "lines": 297
+    },
+    {
+      "path": "OBSERVATION-RECONCILIATION.json",
+      "sha256": "b2db5c14e35d9c5b0f5514f7e19e07fbc0a740d473c59a242e90d51f1470901f",
+      "bytes": 69122,
+      "lines": 1913
+    },
+    {
+      "path": "READ-BOUNDARY.json",
+      "sha256": "1f9c291837de7749f214090669c31de0be6612ee300ae2bbff653a033389c9ed",
+      "bytes": 5579,
+      "lines": 181
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "b5a7f2321386a0a8f1904e8e3c4fccd06c9a3eb9f6149f5bdc9f5d45753caf53",
+      "bytes": 1309,
+      "lines": 13
+    }
+  ],
+  "artifactCountExcludingFreeze": 5,
+  "totalBytesExcludingFreeze": 93103,
+  "immutable": true,
+  "scope": "Only new own evidence review artifacts; author and prior source freezes remain unchanged."
+}

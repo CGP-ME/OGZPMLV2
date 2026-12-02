@@ -186,7 +186,7 @@
 
     // CSV Parser
     function detectFormat(headers) {
-      const h = headers.map(x => x.toLowerCase().trim());
+      const h = headers;
       if (h.includes('trade_number') && h.includes('entry_price')) return 'ogzprime';
       // CHANGE 2026-04-22: matrix-sweep leaderboards (tools/matrix-sweep.js).
       // Each row is a full backtest with aggregate stats — NOT a single trade.
@@ -217,11 +217,11 @@
           if (headers === null) {
             if (headerSeparators.size > 1) return error('The header contains both comma and tab separators; quote literal separators to make the format unambiguous.');
             separator = headerSeparators.has('\t') ? '\t' : ',';
-            headers = record.map(header => header.trim());
+            headers = record.map(header => header.trim().toLowerCase());
             const seen = new Set();
             for (let index = 0; index < headers.length; index++) {
               if (headers[index] === '') return error('Header names must not be empty.', index + 1);
-              if (seen.has(headers[index])) return error('Header names must not be duplicated.', index + 1);
+              if (seen.has(headers[index])) return error('Header names must be unique after trimming and ignoring letter case.', index + 1);
               seen.add(headers[index]);
             }
           } else {
@@ -306,26 +306,26 @@
       const configs = rows.map((r, i) => ({
         rank: i + 1,
         strategy: r.strategy || 'Unknown',
-        parameterFormat: ['timeframe', 'lockedStopLoss', 'tierLabel', 'tier1Target', 'tier2Target', 'tier3Target'].some(key => Object.prototype.hasOwnProperty.call(r, key)) ? 'native' : 'legacy',
-        configurationName: r.configurationName || null,
+        parameterFormat: ['timeframe', 'lockedstoploss', 'tierlabel', 'tier1target', 'tier2target', 'tier3target'].some(key => Object.prototype.hasOwnProperty.call(r, key)) ? 'native' : 'legacy',
+        configurationName: r.configurationname || null,
         timeframe: r.timeframe || null,
-        stopLossPercent: parameterNumber(r.stopLossPercent),
-        lockedStopLoss: parameterNumber(r.lockedStopLoss),
-        tierLabel: r.tierLabel || null,
-        tier1Target: parameterNumber(r.tier1Target),
-        tier2Target: parameterNumber(r.tier2Target),
-        tier3Target: parameterNumber(r.tier3Target),
-        stopLoss: parameterNumber(r.stopLoss),
-        takeProfit: parameterNumber(r.takeProfit),
+        stopLossPercent: parameterNumber(r.stoplosspercent),
+        lockedStopLoss: parameterNumber(r.lockedstoploss),
+        tierLabel: r.tierlabel || null,
+        tier1Target: parameterNumber(r.tier1target),
+        tier2Target: parameterNumber(r.tier2target),
+        tier3Target: parameterNumber(r.tier3target),
+        stopLoss: parameterNumber(r.stoploss),
+        takeProfit: parameterNumber(r.takeprofit),
         confidence: Number(r.confidence) || 0,
-        netPnl: Number(r.netPnl) || 0,
+        netPnl: Number(r.netpnl) || 0,
         trades: Number(r.trades) || 0,
-        winRate: Number(r.winRate) || 0,
-        maxDrawdown: Number(r.maxDrawdown) || 0,
-        profitFactor: profitFactorValue(r.profitFactor),
+        winRate: Number(r.winrate) || 0,
+        maxDrawdown: Number(r.maxdrawdown) || 0,
+        profitFactor: profitFactorValue(r.profitfactor),
         expectancy: Number(r.expectancy) || 0,
-        avgWin: Number(r.avgWin) || 0,
-        avgLoss: Number(r.avgLoss) || 0,
+        avgWin: Number(r.avgwin) || 0,
+        avgLoss: Number(r.avgloss) || 0,
         fees: Number(r.fees) || 0,
         elapsed: Number(r.elapsed) || 0,
       })).sort((a, b) => b.netPnl - a.netPnl).map((c, i) => ({ ...c, rank: i + 1 }));
@@ -437,7 +437,7 @@
       let openTrade = null, tradeId = 0;
       for (const r of rows) {
         const price = Number(r.close), time = Number(r.time) * 1000;
-        const isLong = r.Long === '1', isShort = r.Short === '1';
+        const isLong = r.long === '1', isShort = r.short === '1';
         if (!isLong && !isShort) {
           if (openTrade) {
             const isL = openTrade.direction === 'long';
@@ -466,8 +466,8 @@
           id: tradeId, date: new Date(time).toISOString().slice(0, 10),
           direction: isLong ? 'long' : 'short', entry: price, exit: 0, pnl: 0, pnlPct: 0, fees: 0,
           strategy: 'TradingView Signal', confidence: 75, exitReason: '', balance: 0, holdMins: 0,
-          sl: isLong ? (Number(r['Long SL']) || 0) : (Number(r['Short SL']) || 0),
-          tp: isLong ? (Number(r['Long TP']) || 0) : (Number(r['Short TP']) || 0),
+          sl: isLong ? (Number(r['long sl']) || 0) : (Number(r['short sl']) || 0),
+          tp: isLong ? (Number(r['long tp']) || 0) : (Number(r['short tp']) || 0),
         };
       }
       let bal = 10000;

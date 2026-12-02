@@ -1,0 +1,297 @@
+{
+  "checkedUtc": "2026-12-02T00:22:06.139334+00:00",
+  "authorFreeze": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-header-identity-repair/AUTHOR-FREEZE.json",
+    "sha256": "9e107f6986f0d947bac0a333372e7e5e9d85ce7954bd716fa18d595985506afe",
+    "matchesReleasedIdentity": true,
+    "memberCount": 30,
+    "memberBytes": 952594
+  },
+  "members": [
+    {
+      "path": "BASELINE-AND-CONTINUITY.json",
+      "sha256": "5b3050f193978d6e671fdd702b4769b102a85cb41fa47ee128caefb506e5f946",
+      "bytes": 3862,
+      "lines": 143,
+      "matchesFrozenHashAndLength": true
+    },
+    {
+      "path": "CANDIDATE.patch",
+      "sha256": "67cdecd43117e9f22ecd421d9b2b726fe5759b8a308a602add6bf11c79bf68fa",
+      "bytes": 5011,
+      "lines": 90,
+      "matchesFrozenHashAndLength": true
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "sha256": "28b5edacfdf1041abc98cf08d07265d9df589519e73bb6e65b96f320db0e7eb2",
+      "bytes": 1598,
+      "lines": 32,
+      "matchesFrozenHashAndLength": true
+    },
+    {
+      "path": "PROOF-PLAN.md",
+      "sha256": "db9df1ac54486f41e397db29ccf2bd093cd3fc569ab3ebfd309c921eb9a2721f",
+      "bytes": 4061,
+      "lines": 20,
+      "matchesFrozenHashAndLength": true
+    },
+    {
+      "path": "FIXTURE-MANIFEST.json",
+      "sha256": "dcdcd5fa61c40596d69c17175057cdcb353265d29c21f06d0eb2eb11ee7ac169",
+      "bytes": 2481,
+      "lines": 70,
+      "matchesFrozenHashAndLength": true
+    },
+    {
+      "path": "capture-run.py",
+      "sha256": "c5d31896cd3bbf1d854c217ee603db7ea73398259cd3da978328317365adc1c6",
+      "bytes": 2842,
+      "lines": 61,
+      "matchesFrozenHashAndLength": true
+    },
+    {
+      "path": "capture-run-02.py",
+      "sha256": "adc0296249979596f8819cbf6ac9ac8b37be928f1e3a7b9107e2287dc1758cce",
+      "bytes": 2839,
+      "lines": 61,
+      "matchesFrozenHashAndLength": true
+    },
+    {
+      "path": "FIXTURE-REVISION-02.patch",
+      "sha256": "e5b85b11d1063ccac87a3693e254510abfa75b29944506606d961cdbe0df77ed",
+      "bytes": 1685,
+      "lines": 30,
+      "matchesFrozenHashAndLength": true
+    },
+    {
+      "path": "FIXTURE-REVISION-02.json",
+      "sha256": "2c005cd5d82d24ca9331ebbac348f8ed9905ec1aa6539bae14e8af6941aa78a5",
+      "bytes": 2178,
+      "lines": 60,
+      "matchesFrozenHashAndLength": true
+    },
+    {
+      "path": "fixtures/baseline.html",
+      "sha256": "ebe1634ed6905d02d23a383df017b0bf3cbeb01c4fdcd37e45e281d266a5ef58",
+      "bytes": 51369,
+      "lines": 865,
+      "matchesFrozenHashAndLength": true
+    },
+    {
+      "path": "fixtures/candidate.html",
+      "sha256": "815acf62368a00c7008d74d4103afa6b8e1bd56f30c0d112d243c265124cdbcb",
+      "bytes": 51382,
+      "lines": 865,
+      "matchesFrozenHashAndLength": true
+    },
+    {
+      "path": "fixtures/browser-harness.cjs",
+      "sha256": "ef8d737699c746f507bd509fbe34ec4b6a5d9fd00531bb63eafdd3151f52fda0",
+      "bytes": 3967,
+      "lines": 94,
+      "matchesFrozenHashAndLength": true
+    },
+    {
+      "path": "fixtures/identities.json",
+      "sha256": "15ac38252b75268e3c2385be1fb07ee7be3c4258351fd0e7e8dab0aad9049f06",
+      "bytes": 1509,
+      "lines": 25,
+      "matchesFrozenHashAndLength": true
+    },
+    {
+      "path": "fixtures/header-identity.cjs",
+      "sha256": "9e295e44e4be6f8fe7d359f02910e7250c28cfa5afb684ac8bf4aa0777538e53",
+      "bytes": 11258,
+      "lines": 196,
+      "matchesFrozenHashAndLength": true
+    },
+    {
+      "path": "fixtures/header-identity-02.cjs",
+      "sha256": "bbc0fec3187ea5aa5a52518ebddc63e91a0c5d4dda7a6ef53ad086579de7ac33",
+      "bytes": 11396,
+      "lines": 197,
+      "matchesFrozenHashAndLength": true
+    },
+    {
+      "path": "fixtures/native.csv",
+      "sha256": "1e74ac88a3fbb92625315d9a0c5a49aadd7d9016010e4a6be18c26d65b11bde6",
+      "bytes": 3815,
+      "lines": 5,
+      "matchesFrozenHashAndLength": true
+    },
+    {
+      "path": "fixtures/matrix.csv",
+      "sha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37",
+      "bytes": 594,
+      "lines": 2,
+      "matchesFrozenHashAndLength": true
+    },
+    {
+      "path": "fixtures/csv-inputs.json",
+      "sha256": "344291274b6c103b3a14ed0aced85c094954727e10def57eb786f4c3d8b6e03e",
+      "bytes": 4457,
+      "lines": 4,
+      "matchesFrozenHashAndLength": true
+    },
+    {
+      "path": "runs/header-01/INVOCATION.json",
+      "sha256": "16d2a130b3ea674d04d9736e230bb2a2a6fe2daf5e2aaf10a9fdb515e40a968d",
+      "bytes": 3853,
+      "lines": 79,
+      "matchesFrozenHashAndLength": true
+    },
+    {
+      "path": "runs/header-01/STATUS.json",
+      "sha256": "dd78eb0f2e1235c2c5fe5dfdcba05dc21ce9bdbc0c6e10dca497cf74f1dc2bab",
+      "bytes": 878,
+      "lines": 23,
+      "matchesFrozenHashAndLength": true
+    },
+    {
+      "path": "runs/header-01/stdout.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "lines": 0,
+      "matchesFrozenHashAndLength": true
+    },
+    {
+      "path": "runs/header-01/stderr.log",
+      "sha256": "07e6eea05fe5b2d8013cffc58bb46209c0f7473c2d8eaef96562ae0e01fa6a6e",
+      "bytes": 144,
+      "lines": 2,
+      "matchesFrozenHashAndLength": true
+    },
+    {
+      "path": "runs/header-02/INVOCATION.json",
+      "sha256": "12d9aa3c232b946732b1a70aca785dfc0026f23d89e047d91ff11fe12b737743",
+      "bytes": 3482,
+      "lines": 72,
+      "matchesFrozenHashAndLength": true
+    },
+    {
+      "path": "runs/header-02/STATUS.json",
+      "sha256": "3b2b769e077de06195730a68352dae7dd8395935a812bfc89e21d7d7627659d2",
+      "bytes": 894,
+      "lines": 24,
+      "matchesFrozenHashAndLength": true
+    },
+    {
+      "path": "runs/header-02/stdout.log",
+      "sha256": "57b7bda91d07f11cb210475b395d4317e1fcd513227dd76d6434f96e5ac14dd2",
+      "bytes": 383295,
+      "lines": 10788,
+      "matchesFrozenHashAndLength": true
+    },
+    {
+      "path": "runs/header-02/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "lines": 1,
+      "matchesFrozenHashAndLength": true
+    },
+    {
+      "path": "runs/header-02/OBSERVATIONS.json",
+      "sha256": "53481f6309426755f3119ae0bbfb4f3ddff2451a6e44eb241174190daf3487c3",
+      "bytes": 383253,
+      "lines": 10786,
+      "matchesFrozenHashAndLength": true
+    },
+    {
+      "path": "ATTEMPTS.json",
+      "sha256": "947af7a8d08658f7f1a10737b35c66fa888aef117918aaa4a7dc3ebd0f7b9411",
+      "bytes": 944,
+      "lines": 28,
+      "matchesFrozenHashAndLength": true
+    },
+    {
+      "path": "RESULTS.md",
+      "sha256": "d0f70fb000675aec3cd798958e03fd7b5e6a16e3734b0572c704fd285b2154ed",
+      "bytes": 8417,
+      "lines": 51,
+      "matchesFrozenHashAndLength": true
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "2c0574f9749a2e1cf76ac4eb1a77e164be370782dd56e8763bf87d168b20c89b",
+      "bytes": 1036,
+      "lines": 7,
+      "matchesFrozenHashAndLength": true
+    }
+  ],
+  "pages": [
+    {
+      "path": "fixtures/baseline.html",
+      "pageSha256": "ebe1634ed6905d02d23a383df017b0bf3cbeb01c4fdcd37e45e281d266a5ef58",
+      "matchesIndependentSourceIdentity": true,
+      "inlineCount": 1,
+      "inlineSha256": "487bf77e098b804c52439f71bae401cf7d65e1c395534c8345f55a6e7fa4ed92",
+      "matchesObservedInlineSha256": true
+    },
+    {
+      "path": "fixtures/candidate.html",
+      "pageSha256": "815acf62368a00c7008d74d4103afa6b8e1bd56f30c0d112d243c265124cdbcb",
+      "matchesIndependentSourceIdentity": true,
+      "inlineCount": 1,
+      "inlineSha256": "5400567ece7c062e24d2a5f250708b31027c525d2c28aa469904acd3b42f24db",
+      "matchesObservedInlineSha256": true
+    }
+  ],
+  "carrierChecks": [
+    {
+      "fixture": "fixtures/native.csv",
+      "sha256": "1e74ac88a3fbb92625315d9a0c5a49aadd7d9016010e4a6be18c26d65b11bde6",
+      "decodedSha256": "1e74ac88a3fbb92625315d9a0c5a49aadd7d9016010e4a6be18c26d65b11bde6",
+      "decodedBytes": 3815,
+      "exactByteEquality": true
+    },
+    {
+      "fixture": "fixtures/matrix.csv",
+      "sha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37",
+      "decodedSha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37",
+      "decodedBytes": 594,
+      "exactByteEquality": true
+    }
+  ],
+  "stdout": {
+    "sha256": "57b7bda91d07f11cb210475b395d4317e1fcd513227dd76d6434f96e5ac14dd2",
+    "bytes": 383295,
+    "exactFramingAndObservationPayload": true,
+    "observationSha256": "53481f6309426755f3119ae0bbfb4f3ddff2451a6e44eb241174190daf3487c3",
+    "observationBytes": 383253,
+    "extraStdoutOutsideExpectedFraming": false
+  },
+  "preservedSourceFreeze": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-header-identity-review/source/SOURCE-FREEZE.json",
+    "sha256": "779df3d9daaf631dfca21f0ae998837f8c83ae9a6114cc5b4f9012cd2ec97f7d",
+    "matchesAcceptedIdentity": true,
+    "members": [
+      {
+        "path": "ALIGNMENT-CONTINUITY.json",
+        "matchesFrozenHashAndLength": true
+      },
+      {
+        "path": "DEPENDENCY-CONTINUITY.json",
+        "matchesFrozenHashAndLength": true
+      },
+      {
+        "path": "SOURCE-CONCLUSION.md",
+        "matchesFrozenHashAndLength": true
+      },
+      {
+        "path": "MANIFEST.md",
+        "matchesFrozenHashAndLength": true
+      },
+      {
+        "path": "SOURCE-MANIFEST.json",
+        "matchesFrozenHashAndLength": true
+      },
+      {
+        "path": "FINAL-BOUNDARY.json",
+        "matchesFrozenHashAndLength": true
+      }
+    ]
+  },
+  "mismatches": [],
+  "limitation": "Origin paths, isolation launcher implementation and real runtime were not opened or executed in this evidence phase; identities in those receipts are attributed, not independently re-proven."
+}

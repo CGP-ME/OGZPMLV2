@@ -1,0 +1,174 @@
+{
+  "createdUtc": "2026-12-01T23:46:17.722386+00:00",
+  "sourceCommit": "6d969a192b11816d86e24eb311cf5f0fd7c8afec",
+  "sourceTree": "aebeaa857882e7ed8f10a2ff78c21ab59b6f74c2",
+  "headAtManifest": "6d969a192b11816d86e24eb311cf5f0fd7c8afec",
+  "branch": "codex/archive-legacy-env",
+  "files": [
+    {
+      "path": "public/command-center.html",
+      "sha256": "ebe1634ed6905d02d23a383df017b0bf3cbeb01c4fdcd37e45e281d266a5ef58",
+      "gitBlob": "936aef4f329ebcaaa2a5c0f41839d92b78b58ff6",
+      "bytes": 51369,
+      "lines": 865,
+      "readRanges": [
+        [
+          1,
+          865
+        ]
+      ],
+      "qualification": "Full pinned page; initial combined output truncation over roughly lines 514-600 was recovered by a complete 496-616 reread.",
+      "workingSha256": "ebe1634ed6905d02d23a383df017b0bf3cbeb01c4fdcd37e45e281d266a5ef58",
+      "workingMatchesPin": true
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "gitBlob": "081ba492a6fc60e44f6f98df5a3ef2a1eb404e44",
+      "bytes": 34825,
+      "lines": 806,
+      "readRanges": [
+        [
+          1,
+          576
+        ]
+      ],
+      "qualification": "Recorder construction, record append/time fields and complete CSV header/row writer; the later summary methods were not read.",
+      "workingSha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "workingMatchesPin": true
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "gitBlob": "2b59675f4243dacec8d8ae5d0d0dbc1aedd93df5",
+      "bytes": 45234,
+      "lines": 830,
+      "readRanges": [
+        [
+          765,
+          794
+        ]
+      ],
+      "qualification": "Actual native CSV-export call and output path.",
+      "workingSha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "workingMatchesPin": true
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+      "gitBlob": "803ba8006c9256e1fb541d9b6b95d06a5d39df55",
+      "bytes": 265206,
+      "lines": 5811,
+      "readRanges": [
+        [
+          451,
+          487
+        ],
+        [
+          4675,
+          4738
+        ],
+        [
+          5292,
+          5355
+        ]
+      ],
+      "qualification": "Pinned direct recorder forwarder and long/short exit-time producers; search matches elsewhere were routing leads, not a whole execution-path review.",
+      "workingSha256": "522df41fd0ec9aef33b551ffce097dd764251edb51ada42fb41c14ec6418be91",
+      "workingMatchesPin": false
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "sha256": "df9016ea62a5faf74907867007bdba9022f0ee013efb2c6f1c7a611e9f7e0579",
+      "gitBlob": "b85a183aaa1529e8b8b71bcf2547b0078f1b1ef5",
+      "bytes": 61015,
+      "lines": 1347,
+      "readRanges": [
+        [
+          562,
+          605
+        ],
+        [
+          740,
+          775
+        ],
+        [
+          1015,
+          1085
+        ]
+      ],
+      "qualification": "Generated configuration identity, result-field owners and full native JSON/CSV publication block. Concurrent staged harvest edits excluded.",
+      "workingSha256": "351d772933d723ca6c1310562ec465e2874c6ecc55007594e6eee84d06b743bb",
+      "workingMatchesPin": false
+    },
+    {
+      "path": "tools/backtest-matrix.py",
+      "sha256": "172a4cf4627adbdebe4b9d13c0c81a657e6f2c83f214831e118151459daa98b1",
+      "gitBlob": "448ce1192d64037ec3ac2ddf0443aa6a05059b6f",
+      "bytes": 44566,
+      "lines": 745,
+      "readRanges": [
+        [
+          638,
+          668
+        ]
+      ],
+      "qualification": "Separate Python aggregate CSV writer, used only to delimit format ownership; no generic monetary interpretation adopted.",
+      "workingSha256": "172a4cf4627adbdebe4b9d13c0c81a657e6f2c83f214831e118151459daa98b1",
+      "workingMatchesPin": true
+    },
+    {
+      "path": "public/js/posthog-init.js",
+      "sha256": "83cc4a555be7aa946eb55370dc281c87a213c971852f9c35cbf321c9ef9df19b",
+      "gitBlob": "fd5a4485ce0d4ffa2be5a108f7b0c68238739e17",
+      "bytes": 1394,
+      "lines": 37,
+      "readRanges": [
+        [
+          1,
+          37
+        ]
+      ],
+      "qualification": "Complete locally referenced bootstrap; no parser row/header references. Remote SDK was not fetched or inspected; public client project identifier appeared in the source read and is not copied into this packet.",
+      "workingSha256": "83cc4a555be7aa946eb55370dc281c87a213c971852f9c35cbf321c9ef9df19b",
+      "workingMatchesPin": true
+    }
+  ],
+  "searches": [
+    {
+      "paths": [
+        "public/command-center.html",
+        "tools/matrix-sweep.js",
+        "core/BacktestRunner.js",
+        "tools/strategy-lab.js",
+        "tools/backtest-matrix.py"
+      ],
+      "purpose": "Locate importer state/persistence/header/time and actual native/Matrix CSV publishers."
+    },
+    {
+      "paths": [
+        "core",
+        "foundation",
+        "modules",
+        "tools",
+        "run-empire-v2.js"
+      ],
+      "purpose": "Find BacktestRecorder/exportCSV/recordTrade declarations and callers; matching unrelated trade-recording symbols were routing exposure only."
+    },
+    {
+      "paths": [
+        "public/**/*.html",
+        "public/**/*.js",
+        "tools/**/*.js",
+        "core/**/*.js",
+        "foundation/**/*.js",
+        "server/**/*.js",
+        "modules/**/*.js",
+        "run-empire-v2.js"
+      ],
+      "pattern": "parseCSVRecords|parseCSV\\(|processOGZPrime\\(|processMatrixSweep\\(|processTradingView\\(|processGeneric\\(|saveRun\\(",
+      "result": "Only command-center.html matches. No parseCSVRecords declaration/call in these pinned production paths. Earlier shallow glob search returned the same matches."
+    }
+  ],
+  "searchBoundaries": "Pinned tracked source paths only; no prior findings/fixtures/author packets or real saved-user-data read. Broad search-only files are not claimed as full reads or copied as source snapshots."
+}

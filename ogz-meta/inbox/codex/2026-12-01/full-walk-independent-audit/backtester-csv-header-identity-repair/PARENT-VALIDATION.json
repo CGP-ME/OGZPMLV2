@@ -1,0 +1,79 @@
+{
+  "verifiedAtUtc": "2026-12-02T00:24:43.195545+00:00",
+  "baseCommit": "92582b9784b6e3b0902b780f71cfbeb02eabc04a",
+  "candidateTree": "da3c2e007f9aed209c37a0c9f07848b9f15bad94",
+  "productionPath": "public/command-center.html",
+  "productionSha256": "815acf62368a00c7008d74d4103afa6b8e1bd56f30c0d112d243c265124cdbcb",
+  "verifiedFreezes": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-header-identity-repair/AUTHOR-FREEZE.json",
+      "sha256": "9e107f6986f0d947bac0a333372e7e5e9d85ce7954bd716fa18d595985506afe",
+      "verifiedMembers": 30
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-field-identity-preparation/FREEZE.json",
+      "sha256": "54032679a993749cfdde3aa9796c8c31fb204c1803656328efeabb4c56e37443",
+      "verifiedMembers": 7
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-header-identity-review/source/SOURCE-FREEZE.json",
+      "sha256": "779df3d9daaf631dfca21f0ae998837f8c83ae9a6114cc5b4f9012cd2ec97f7d",
+      "verifiedMembers": 6
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-header-identity-review/evidence/FINAL-FREEZE.json",
+      "sha256": "cef765ed03cf288bb9a7ad2e88708de6971eccfa4bff12e2901d1a65f413bc54",
+      "verifiedMembers": 5
+    }
+  ],
+  "reviewSourceIdentitiesVerified": 7,
+  "parentReadCoverage": [
+    "complete source diff and relevant live producer/consumer ranges",
+    "196-line initial fixture, 61-line capture, 94-line browser harness and complete revised delta",
+    "full author results and independent source/final verdicts",
+    "actual saved summaries, all 20 candidate family references, four collision refusals, full stdout payload identity and original CSV controls"
+  ],
+  "actualEvidence": {
+    "launcherAttempts": 2,
+    "executedChildren": 1,
+    "observations": 48,
+    "checks": 14,
+    "stdoutMatchesObservedPayload": true,
+    "nativeCloseRows": 4,
+    "nativePositions": 2,
+    "nativeNet": 3.7121000000005893,
+    "nativeFees": 4.5,
+    "nativeFinalBalance": 10003.712100000002,
+    "reopenAndSavedDataReconciled": true
+  },
+  "inheritedSourcePathsVerifiedUnchanged": [
+    "config/internals.json",
+    "config/settings.json",
+    "core/ExitContractManager.js",
+    "core/OrderExecutor.js",
+    "core/StateManager.js",
+    "core/StrategyOrchestrator.js",
+    "core/TradingLoop.js",
+    "core/dto/DecisionLedgerSchema.js",
+    "foundation/ConfigLoader.js",
+    "modules/DonchianBreakout.js",
+    "modules/EMATrendRetest.js",
+    "modules/PropSafeEMAPullback.js",
+    "modules/RSI2MeanReversion.js",
+    "modules/TimeSeriesMomentum.js",
+    "ogzprime-ssl-server.js",
+    "test/mercury-astra-challenger.test.js",
+    "test/session-router-fail-safe.test.js",
+    "test/trade-replay-capture-contract.test.js",
+    "trai_brain/mercury-bridge/react-loop.js"
+  ],
+  "inheritedChangelogTailSha256": "2f7c94972bcff87dc0233b36f99eb3b971e11522e5f16d7d97ef906322bebf99",
+  "independentVerdict": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-header-identity-review/evidence/FINAL-REVIEW.md",
+  "limits": [
+    "Synthetic synchronous browser APIs; no graphical browser/public-route acceptance",
+    "No new trading worker or full historical replay",
+    "Unexercised positive optional Matrix/legacy fields and unchanged prior-save policy",
+    "Pending generic monetary and timestamp/provenance work remain separate"
+  ],
+  "pm2OrProviderAction": false
+}

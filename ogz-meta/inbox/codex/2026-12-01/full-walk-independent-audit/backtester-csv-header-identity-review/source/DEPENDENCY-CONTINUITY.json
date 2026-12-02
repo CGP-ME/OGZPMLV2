@@ -1,0 +1,113 @@
+{
+  "candidateTree": "da3c2e007f9aed209c37a0c9f07848b9f15bad94",
+  "verifiedReadBasis": "backtester-csv-field-identity-preparation/SOURCE-MANIFEST.json",
+  "files": [
+    {
+      "path": "public/command-center.html",
+      "sha256": "815acf62368a00c7008d74d4103afa6b8e1bd56f30c0d112d243c265124cdbcb",
+      "lines": 865,
+      "matchesCompletedRead": false,
+      "priorSha256": "ebe1634ed6905d02d23a383df017b0bf3cbeb01c4fdcd37e45e281d266a5ef58",
+      "completedReadRanges": [
+        [
+          1,
+          865
+        ]
+      ]
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "lines": 806,
+      "matchesCompletedRead": true,
+      "priorSha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "completedReadRanges": [
+        [
+          1,
+          576
+        ]
+      ]
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "lines": 830,
+      "matchesCompletedRead": true,
+      "priorSha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "completedReadRanges": [
+        [
+          765,
+          794
+        ]
+      ]
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+      "lines": 5811,
+      "matchesCompletedRead": true,
+      "priorSha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+      "completedReadRanges": [
+        [
+          451,
+          487
+        ],
+        [
+          4675,
+          4738
+        ],
+        [
+          5292,
+          5355
+        ]
+      ]
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "sha256": "351d772933d723ca6c1310562ec465e2874c6ecc55007594e6eee84d06b743bb",
+      "lines": 1356,
+      "matchesCompletedRead": false,
+      "priorSha256": "df9016ea62a5faf74907867007bdba9022f0ee013efb2c6f1c7a611e9f7e0579",
+      "completedReadRanges": [
+        [
+          562,
+          605
+        ],
+        [
+          740,
+          775
+        ],
+        [
+          1015,
+          1085
+        ]
+      ]
+    },
+    {
+      "path": "tools/backtest-matrix.py",
+      "sha256": "172a4cf4627adbdebe4b9d13c0c81a657e6f2c83f214831e118151459daa98b1",
+      "lines": 745,
+      "matchesCompletedRead": true,
+      "priorSha256": "172a4cf4627adbdebe4b9d13c0c81a657e6f2c83f214831e118151459daa98b1",
+      "completedReadRanges": [
+        [
+          638,
+          668
+        ]
+      ]
+    },
+    {
+      "path": "public/js/posthog-init.js",
+      "sha256": "83cc4a555be7aa946eb55370dc281c87a213c971852f9c35cbf321c9ef9df19b",
+      "lines": 37,
+      "matchesCompletedRead": true,
+      "priorSha256": "83cc4a555be7aa946eb55370dc281c87a213c971852f9c35cbf321c9ef9df19b",
+      "completedReadRanges": [
+        [
+          1,
+          37
+        ]
+      ]
+    }
+  ]
+}

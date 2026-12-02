@@ -1,0 +1,242 @@
+{
+  "candidateTree": "da3c2e007f9aed209c37a0c9f07848b9f15bad94",
+  "baseCommit": "92582b9784b6e3b0902b780f71cfbeb02eabc04a",
+  "changedPaths": [
+    "public/command-center.html"
+  ],
+  "baseHtml": {
+    "gitBlob": "936aef4f329ebcaaa2a5c0f41839d92b78b58ff6",
+    "sha256": "ebe1634ed6905d02d23a383df017b0bf3cbeb01c4fdcd37e45e281d266a5ef58",
+    "lines": 865
+  },
+  "sourceFiles": [
+    {
+      "path": "public/command-center.html",
+      "gitBlob": "47e5c69a46287b4e90079a7454ef68d4ad107365",
+      "sha256": "815acf62368a00c7008d74d4103afa6b8e1bd56f30c0d112d243c265124cdbcb",
+      "bytes": 51382,
+      "lines": 865,
+      "freshCompletedReadRanges": [
+        [
+          1,
+          865
+        ]
+      ],
+      "reusedVerifiedReadRanges": [],
+      "reuseWholeFileIdentityMatches": false
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "gitBlob": "081ba492a6fc60e44f6f98df5a3ef2a1eb404e44",
+      "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "bytes": 34825,
+      "lines": 806,
+      "freshCompletedReadRanges": [],
+      "reusedVerifiedReadRanges": [
+        [
+          1,
+          576
+        ]
+      ],
+      "reuseWholeFileIdentityMatches": true
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "gitBlob": "2b59675f4243dacec8d8ae5d0d0dbc1aedd93df5",
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "bytes": 45234,
+      "lines": 830,
+      "freshCompletedReadRanges": [
+        [
+          765,
+          794
+        ]
+      ],
+      "reusedVerifiedReadRanges": [
+        [
+          765,
+          794
+        ]
+      ],
+      "reuseWholeFileIdentityMatches": true
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "gitBlob": "803ba8006c9256e1fb541d9b6b95d06a5d39df55",
+      "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+      "bytes": 265206,
+      "lines": 5811,
+      "freshCompletedReadRanges": [],
+      "reusedVerifiedReadRanges": [
+        [
+          451,
+          487
+        ],
+        [
+          4675,
+          4738
+        ],
+        [
+          5292,
+          5355
+        ]
+      ],
+      "reuseWholeFileIdentityMatches": true
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "gitBlob": "213b0dad99319d9fd16655c5af5f697dd1b47b21",
+      "sha256": "351d772933d723ca6c1310562ec465e2874c6ecc55007594e6eee84d06b743bb",
+      "bytes": 61337,
+      "lines": 1356,
+      "freshCompletedReadRanges": [
+        [
+          562,
+          605
+        ],
+        [
+          740,
+          775
+        ],
+        [
+          1015,
+          1088
+        ]
+      ],
+      "reusedVerifiedReadRanges": [],
+      "reuseWholeFileIdentityMatches": false
+    },
+    {
+      "path": "tools/backtest-matrix.py",
+      "gitBlob": "448ce1192d64037ec3ac2ddf0443aa6a05059b6f",
+      "sha256": "172a4cf4627adbdebe4b9d13c0c81a657e6f2c83f214831e118151459daa98b1",
+      "bytes": 44566,
+      "lines": 745,
+      "freshCompletedReadRanges": [
+        [
+          638,
+          668
+        ]
+      ],
+      "reusedVerifiedReadRanges": [
+        [
+          638,
+          668
+        ]
+      ],
+      "reuseWholeFileIdentityMatches": true
+    },
+    {
+      "path": "public/js/posthog-init.js",
+      "gitBlob": "fd5a4485ce0d4ffa2be5a108f7b0c68238739e17",
+      "sha256": "83cc4a555be7aa946eb55370dc281c87a213c971852f9c35cbf321c9ef9df19b",
+      "bytes": 1394,
+      "lines": 37,
+      "freshCompletedReadRanges": [],
+      "reusedVerifiedReadRanges": [
+        [
+          1,
+          37
+        ]
+      ],
+      "reuseWholeFileIdentityMatches": true
+    }
+  ],
+  "priorVerifiedReadBasis": "../backtester-csv-field-identity-preparation/SOURCE-MANIFEST.json",
+  "diff": {
+    "argv": [
+      "git",
+      "diff",
+      "--no-ext-diff",
+      "92582b9784b6e3b0902b780f71cfbeb02eabc04a",
+      "da3c2e007f9aed209c37a0c9f07848b9f15bad94",
+      "--",
+      "public/command-center.html"
+    ],
+    "sha256": "67cdecd43117e9f22ecd421d9b2b726fe5759b8a308a602add6bf11c79bf68fa",
+    "bytes": 5011,
+    "completeRead": true,
+    "storedCopy": false
+  },
+  "callerSearch": {
+    "argv": [
+      "git",
+      "grep",
+      "-n",
+      "-E",
+      "parseCSVRecords|parseCSV\\(|processOGZPrime\\(|processMatrixSweep\\(|processTradingView\\(|processGeneric\\(|saveRun\\(",
+      "da3c2e007f9aed209c37a0c9f07848b9f15bad94",
+      "--",
+      "public/**/*.html",
+      "public/**/*.js",
+      "public/*.html",
+      "tools/**/*.js",
+      "tools/*.js",
+      "core/**/*.js",
+      "core/*.js",
+      "foundation/**/*.js",
+      "foundation/*.js",
+      "server/**/*.js",
+      "server/*.js",
+      "modules/**/*.js",
+      "modules/*.js",
+      "run-empire-v2.js"
+    ],
+    "sha256": "bc2863957f33922a03d64315dae8f7763098e3d31812356e96480a30ca5e4d32",
+    "output": "da3c2e007f9aed209c37a0c9f07848b9f15bad94:public/command-center.html:203:    function parseCSV(text) {\nda3c2e007f9aed209c37a0c9f07848b9f15bad94:public/command-center.html:280:      if (parsed.format === 'ogzprime') return processOGZPrime(parsed.rows);\nda3c2e007f9aed209c37a0c9f07848b9f15bad94:public/command-center.html:281:      if (parsed.format === 'matrix') return processMatrixSweep(parsed.rows);\nda3c2e007f9aed209c37a0c9f07848b9f15bad94:public/command-center.html:282:      if (parsed.format === 'tradingview') return processTradingView(parsed.rows);\nda3c2e007f9aed209c37a0c9f07848b9f15bad94:public/command-center.html:283:      return processGeneric(parsed.rows, parsed.headers);\nda3c2e007f9aed209c37a0c9f07848b9f15bad94:public/command-center.html:304:    function processMatrixSweep(rows) {\nda3c2e007f9aed209c37a0c9f07848b9f15bad94:public/command-center.html:376:    function processOGZPrime(rows) {\nda3c2e007f9aed209c37a0c9f07848b9f15bad94:public/command-center.html:435:    function processTradingView(rows) {\nda3c2e007f9aed209c37a0c9f07848b9f15bad94:public/command-center.html:478:    function processGeneric(rows, headers) {\nda3c2e007f9aed209c37a0c9f07848b9f15bad94:public/command-center.html:792:    async function saveRun(data) {\nda3c2e007f9aed209c37a0c9f07848b9f15bad94:public/command-center.html:827:        const parsed = parseCSV(e.target.result);\nda3c2e007f9aed209c37a0c9f07848b9f15bad94:public/command-center.html:835:        if (metrics) { state.data = metrics; saveRun(metrics); render(); }\n",
+    "limitation": "Static textual search within the named production paths; remote SDK, browser extensions and arbitrary dynamic callers are unexamined."
+  },
+  "readRecovery": {
+    "initialCandidateChunks": [
+      [
+        1,
+        280
+      ],
+      [
+        281,
+        560
+      ],
+      [
+        561,
+        865
+      ]
+    ],
+    "truncation": "The third output contained a truncation marker in the rendering section. No full-read claim was made until recovery.",
+    "fullyReturnedRecovery": [
+      [
+        617,
+        789
+      ]
+    ],
+    "furtherTargetedRereads": [
+      [
+        180,
+        284
+      ],
+      [
+        285,
+        303
+      ],
+      [
+        304,
+        493
+      ],
+      [
+        496,
+        549
+      ],
+      [
+        790,
+        865
+      ]
+    ],
+    "candidatePageCoveredInFull": true
+  },
+  "boundary": [
+    "Pinned source/diff and continuity records only; no author packets or behavior evidence.",
+    "No trading modules, source execution, tests or diagnostics.",
+    "Five unchanged prior source identities supported reuse; the changed current Matrix exporter ranges were read again.",
+    "Prior preparation and earlier result-import reviews are acknowledged exposure.",
+    "No source copies or private user payloads saved."
+  ]
+}

@@ -1,0 +1,20 @@
+# Header identity proof plan
+
+Source is frozen at SHA256 `815acf62368a00c7008d74d4103afa6b8e1bd56f30c0d112d243c265124cdbcb`, baseline commit `92582b9784b6e3b0902b780f71cfbeb02eabc04a`. Parent candidate tree is `da3c2e007f9aed209c37a0c9f07848b9f15bad94`. Only `public/command-center.html` changes. The two page fixtures are the exact before/current bytes; no duplicate per-attempt page copies are planned.
+
+The fixture will evaluate each complete inline page script unchanged in the already-owned synthetic DOM/FileReader/localStorage harness, call the actual drop/file callback, inspect parsing and processed output, inspect the actual saved JSON, and reopen through the registered saved-run click handler in a fresh context. All checks run through `python3 scripts/test-isolated.py`; no production modules, workers, provider calls, real storage or external scripts run. This is isolated complete-inline-script behavior evidence, not a real-browser rendering claim.
+
+| Bounded case | Proof sought |
+| --- | --- |
+| Genuine native close-outcome CSV; original, uppercase, lowercase, mixed-case headers | Candidate projections, saved field names/values and reopened records equal the original-header baseline; raw cell values retained. Record baseline failures or omissions without substituting expected results. |
+| Genuine Matrix CSV; the same four header variants | Preserve configuration fields, known stop input/baseline, metrics and aggregate row ownership; case alone cannot discard camel-case producer fields. |
+| Synthetic signal, generic and MT4-recognized inputs; four variants each | Existing processors produce the same ordinary-header result for every case spelling. Signal input uses existing long/short and SL/TP fields; no change to its financial/date behavior. MT4 continues through the existing generic reader. |
+| Case/trim collisions and existing exact duplicate | Existing visible importError, no file save, no replacement of a previously loaded record; collision refusal is structural rather than choosing a column. |
+| Quoted comma/tab/newline/doubled-quote/mixed-case values, ordinary TSV whitespace record, legacy edge-apostrophe value | Data values and existing framed-cell behavior remain unchanged while keys canonicalize. Quote decoding and monetary conversion are not redefined. |
+| Null-prototype row with inherited-property names; old saved processed record | Keys cannot overwrite inherited properties; saved records reopen directly without migration or field renaming. |
+
+Native control: own frozen `backtester-bundle-launcher/stop-receipt/runs/nonzero-01/artifacts/results/runs/1796162663036-17-matrix-1796162660667-segv-56d3cd09-f52a-4f55-a78d-a1343d6d88ea/trades.csv`, SHA256 `1e74ac88a3fbb92625315d9a0c5a49aadd7d9016010e4a6be18c26d65b11bde6` (3,815 bytes). Matrix control: same packet `runs/nonzero-01/artifacts/results/matrix-native-streams-ec4e92dfacfa-RSI-conf-2026-12-01-1796162663263.csv`, SHA256 `9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37` (594 bytes). These are historical genuine outputs reused exactly; this task does not re-prove their trading or fee execution.
+
+Capture one fresh attempt ID. Preserve exact invocation, fixture/source/launcher hashes, complete stdout/stderr, child and launcher exits, complete emitted observations and actual failure details. Avoid repeated HTML/source dumps: retain observed processed/saved data plus render fingerprints, and assert comparisons using actual results. A failed attempt stays intact; rerun only for a diagnosed fixture failure, source change or unresolved material observation. Send fixture/capture hashes to parent for review before execution.
+
+Prior exposure: this author wrote the earlier framing correction and its synthetic browser harness; only that owned harness/capture scaffolding and the named genuine CSVs are being reused. No independent reviewer packet is read. Pending generic money-format policy remains unresolved and unchanged. Parent owns review/delivery; its pin and all reviewer files are excluded from this author packet.
