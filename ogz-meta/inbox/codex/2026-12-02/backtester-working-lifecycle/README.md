@@ -29,8 +29,14 @@ The capture finished in 74.56 seconds, launcher and child exit zero. [Reconciled
 - No same-asset overlap in the recorded entry-to-exit intervals. No reported positions remained at the end.
 - Exit reasons include stop loss, trailing stop, take profit, invalidation, channel trail and maximum-hold exits.
 
-This is bounded mechanical evidence, not profitability, all-strategy maturity or live execution proof. No partial exits occurred. Full internal/journal reconciliation, repeated comparisons and actual CSV-page acceptance remain open. Passive TRAI cannot reach its provider in mandatory isolation; its visible offline errors are not online TRAI verification. The existing 250-bar retention and strategy readiness limits are unchanged.
+This is bounded mechanical evidence, not profitability, all-strategy maturity or live execution proof. No partial exits occurred. The subsequent completed-position repair and repeated replay are documented below; controlled Matrix comparison and actual CSV-page acceptance remain open. Passive TRAI cannot reach its provider in mandatory isolation; its visible offline errors are not online TRAI verification. The existing 250-bar retention and strategy readiness limits are unchanged.
 
 ## Review and delivery
 
 The [independent Astra source review](REVIEW.md) returned `no_break_found` for candidate `7e49d845a8f68674c76eb1f0d9f82ee399ae14c6` under Trey's standing Mercury exception. The parent separately verified actual fee behavior and bounded replay outputs. Only the fee-selection logical change is delivered with these supporting receipts. No live PM2 process, operator state, journal or learned bank was modified by the isolated replay. The active repair does not restart the bot.
+
+## Completed-position repair and second replay
+
+The next [logical repair](../backtester-position-outcomes/README.md) corrects whole-position records after partial exits and commissions. Its actual production-method cases are separate from the historical sample. [Replay comparison](REPLAY-COMPARISON.json) proves the second bounded native run matches all 38 prior rows across 25 economic fields, the final balance and all 38 persisted decision net outcomes. The second capture completed in 73.62 seconds. Its [source manifest](fixtures/source-manifest-after.json), [input manifest](fixtures/HISTORY-AFTER.json), capture helper and [lossless report](receipts/native-report-after.json.gz) retain the executed identity. Full output remains locally in `attempt-02/`. The capture helper's inherited introductory comment says “not yet run”; this section and the actual capture receipt supersede that pre-execution comment without rewriting executed helper bytes.
+
+These runs compare economic behavior before and after a reporting-only repair. They are not yet the planned one-parameter Matrix experiment. Native report metrics remain exit-row based; corrected state/ledger/header statistics concern whole completed positions. They coincide in this no-partial window, which does not establish general equivalence. No live activation occurred.

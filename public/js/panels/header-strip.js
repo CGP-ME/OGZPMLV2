@@ -819,13 +819,11 @@
             state.sessionTradeCount = trades;
 
             // Authoritative win stats (StateManager closedTrades ledger).
-            // Only accept when both fields are finite numbers — partial
-            // frames leave the previous values untouched.
-            const closedCount = Number(s.closedTradeCount);
-            const wins = Number(s.winningTrades);
-            if (Number.isFinite(closedCount) && Number.isFinite(wins)) {
-                state.closedTradeCount = closedCount;
-                state.winningTrades = wins;
+            // An explicit unavailable outcome clears stale percentages.
+            // null must not become a fabricated zero through Number(null).
+            if ('closedTradeCount' in s || 'winningTrades' in s) {
+                state.closedTradeCount = Number.isFinite(s.closedTradeCount) ? s.closedTradeCount : null;
+                state.winningTrades = Number.isFinite(s.winningTrades) ? s.winningTrades : null;
             }
 
             // Capture session-open equity on first real state_update.

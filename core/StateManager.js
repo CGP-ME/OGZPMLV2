@@ -195,6 +195,62 @@ function holdTimeMsOrNull(trade, now = Date.now()) {
   return startedAt === null ? null : now - startedAt;
 }
 
+// Position totals belong to applied fills, independently of optional journals.
+// Older active trades can be reconstructed only from complete recorded legs.
+function accumulateExitEconomics(trade, leg) {
+  const empty = { closedQuantity: 0, closedEntryNotionalUsd: 0, rawPnlDollars: 0, exitFeeDollars: 0 };
+  const keys = Object.keys(empty);
+  let prior = trade.exitEconomics;
+  const previouslyClosed = trade.entryOrderQuantity - trade.remainingOrderQuantity;
+  const tolerance = ConfigLoader.getInternalsFileValue('singleton.stateManagerPolicy.fillQuantityTolerance');
+  if (prior === undefined && previouslyClosed === 0) {
+    prior = empty; // The recorded quantities prove that no exit has occurred.
+  } else if (prior === undefined && Array.isArray(trade.decisionLedger?.exits)) {
+    prior = { ...empty };
+    const direction = strictActiveTradeDirection(trade);
+    for (const exit of trade.decisionLedger.exits) {
+      if (!direction || ![exit.exitOrderQuantity, exit.exitSize, exit.exitPrice, exit.netPnlDollars].every(Number.isFinite)) {
+        prior = null;
+        break;
+      }
+      const exitNotional = exit.exitOrderQuantity * exit.exitPrice;
+      const gross = direction === 'short' ? exit.exitSize - exitNotional : exitNotional - exit.exitSize;
+      prior.closedQuantity += exit.exitOrderQuantity;
+      prior.closedEntryNotionalUsd += exit.exitSize;
+      prior.rawPnlDollars += gross;
+      prior.exitFeeDollars += gross - exit.netPnlDollars;
+    }
+  }
+  if (!prior || !keys.every(key => Number.isFinite(prior[key])) || prior.closedQuantity < 0 ||
+      prior.closedEntryNotionalUsd < 0 || prior.exitFeeDollars < 0 ||
+      !Number.isFinite(previouslyClosed) || Math.abs(prior.closedQuantity - previouslyClosed) > tolerance) {
+    return { status: 'unavailable', reason: 'prior_exit_economics_not_reconstructable' };
+  }
+  return {
+    status: 'complete',
+    closedQuantity: prior.closedQuantity + leg.quantity,
+    closedEntryNotionalUsd: prior.closedEntryNotionalUsd + leg.entryNotionalUsd,
+    rawPnlDollars: prior.rawPnlDollars + leg.pnl,
+    exitFeeDollars: prior.exitFeeDollars + leg.fee,
+  };
+}
+
+function completedPositionEconomics(trade, exits) {
+  const complete = exits.status === 'complete' && Number.isFinite(trade.entryFee) && trade.entryFee >= 0;
+  if (!complete) {
+    console.error(`[POSITION_OUTCOME_UNAVAILABLE] trade=${trade.id || trade.orderId} reason=${exits.reason || 'entry_fee_unavailable'}`);
+    return { outcomeStatus: 'unavailable', outcomeReason: exits.reason || 'entry_fee_unavailable',
+      pnl: null, pnlPercent: null, rawPnlDollars: null, rawPnlPercent: null, netPnlDollars: null,
+      netPnlPercent: null, entryFeeDollars: null, exitFeeDollars: null };
+  }
+  const net = exits.rawPnlDollars - trade.entryFee - exits.exitFeeDollars;
+  return { outcomeStatus: 'complete', pnl: net, pnlPercent: net / exits.closedEntryNotionalUsd * 100,
+    rawPnlDollars: exits.rawPnlDollars, netPnlDollars: net,
+    rawPnlPercent: exits.rawPnlDollars / exits.closedEntryNotionalUsd * 100,
+    netPnlPercent: net / exits.closedEntryNotionalUsd * 100,
+    entryFeeDollars: trade.entryFee, exitFeeDollars: exits.exitFeeDollars };
+}
+
 function clonePlain(value) {
   if (value === null || value === undefined) {
     return value;
@@ -686,6 +742,20 @@ class StateManager {
     }
     this.state[key] = value;
     return value;
+  }
+
+  getClosedTradeStatistics() {
+    const closed = this.state.closedTrades;
+    const known = closed.filter(trade => trade.outcomeStatus === 'complete' && Number.isFinite(trade.netPnlDollars));
+    const unknownOutcomeCount = closed.length - known.length;
+    const wins = known.filter(trade => trade.netPnlDollars > 0).length;
+    return {
+      closedTradeCount: closed.length,
+      unknownOutcomeCount,
+      winningTrades: unknownOutcomeCount ? null : wins,
+      losingTrades: unknownOutcomeCount ? null : known.filter(trade => trade.netPnlDollars < 0).length,
+      winRate: unknownOutcomeCount || closed.length === 0 ? null : wins / closed.length * 100,
+    };
   }
 
   /**
@@ -1343,6 +1413,7 @@ class StateManager {
       timeframe: tradeScope.timeframe,
       scopeKey: tradeScope.key,
       scopeKeyVersion: 2,
+      exitEconomics: { closedQuantity: 0, closedEntryNotionalUsd: 0, rawPnlDollars: 0, exitFeeDollars: 0 },
     };
 
     // L1: Attach decision ledger skeleton at trade birth
@@ -1733,6 +1804,11 @@ class StateManager {
       // NO balance principal movement
       const netRealizedResult = pnl - exitFee;
 
+      const exitEconomics = accumulateExitEconomics(trade, {
+        quantity: trade.remainingOrderQuantity, entryNotionalUsd: closeSize, pnl, fee: exitFee,
+      });
+      const positionEconomics = completedPositionEconomics(trade, exitEconomics);
+
       // L8: Persist decision ledger to JSONL on full close (after netRealizedResult computed)
       const closedAt = Date.now();
       const exitReason = firstNonEmptyString(context.exitReason, context.reason);
@@ -1745,10 +1821,10 @@ class StateManager {
             exitPrice: price,
             exitTime: closedAt,
             positionEffect,
-            pnlDollars: pnl,
-            pnlPercent,
-            exitFee,
-            netPnlDollars: netRealizedResult,
+            ...positionEconomics,
+            pnlDollars: positionEconomics.rawPnlDollars,
+            pnlPercent: positionEconomics.rawPnlPercent,
+            exitFee: positionEconomics.exitFeeDollars,
             exitReason,
             holdTimeMs,
           },
@@ -1769,8 +1845,7 @@ class StateManager {
       const closedTradeRecord = {
         tradeId,
         symbol: trade.symbol || null,  // FIX S10-BUG-1: carry symbol for per-ticker analytics
-        pnl,
-        pnlPercent,
+        ...positionEconomics,
         direction: tradeDirection,
         positionEffect,
         entryPrice: tradeEntryPrice,
@@ -1970,6 +2045,9 @@ class StateManager {
       const remainingOrderQuantity = hasBrokerQuantity
         ? Math.max(0, priorOrderQuantity - (hasClosedBrokerQuantity ? closedOrderQuantity : priorOrderQuantity * fraction))
         : null;
+      nextTrade.exitEconomics = accumulateExitEconomics(trade, {
+        quantity: priorOrderQuantity - remainingOrderQuantity, entryNotionalUsd: closeSize, pnl, fee: exitFee,
+      });
       if (remainingSize <= 0) {
         nextActiveTrades.delete(tradeId);
       } else {
@@ -3672,6 +3750,9 @@ class StateManager {
         : filledSizeUsd - closedEntryNotionalUsd;
       const pnlPercent = closedEntryNotionalUsd > 0 ? (pnl / closedEntryNotionalUsd) * 100 : 0;
       const netRealizedResult = pnl - fee;
+      const exitEconomics = accumulateExitEconomics(trade, {
+        quantity: filledQuantity, entryNotionalUsd: closedEntryNotionalUsd, pnl, fee,
+      });
       const noActiveTradeRemainder = computedRemainingQuantity <= tolerance || remainingSizeUsd <= tolerance;
       const rawExitReason = firstNonEmptyString(fill.exitReason, pending.exitReason, pending.reason, lifecycleState);
       const exitReason = normalizeDecisionLedgerExitReason(rawExitReason);
@@ -3694,6 +3775,8 @@ class StateManager {
             realizedPnLPercent: pnlPercent,
             triggeredBy: firstNonEmptyString(fill.triggeredBy, pending.triggeredBy, 'StateManager.applyFill'),
             netPnlDollars: netRealizedResult,
+            rawPnlDollars: pnl,
+            exitFee: fee,
             fillId,
             brokerOrderId,
             intentId,
@@ -3744,6 +3827,7 @@ class StateManager {
       let ledgerToWrite = null;
 
       if (noActiveTradeRemainder) {
+        const positionEconomics = completedPositionEconomics(trade, exitEconomics);
         nextActiveTrades.delete(tradeId);
         if (nextDecisionLedger) {
           ledgerToWrite = {
@@ -3752,10 +3836,10 @@ class StateManager {
               exitPrice: fillPrice,
               exitTime: eventTimeMs,
               positionEffect,
-              pnlDollars: pnl,
-              pnlPercent,
-              exitFee: fee,
-              netPnlDollars: netRealizedResult,
+              ...positionEconomics,
+              pnlDollars: positionEconomics.rawPnlDollars,
+              pnlPercent: positionEconomics.rawPnlPercent,
+              exitFee: positionEconomics.exitFeeDollars,
               exitReason,
               rawExitReason,
               holdTimeMs: holdTimeMsOrNull(trade, eventTimeMs),
@@ -3765,8 +3849,7 @@ class StateManager {
         closedTradeRecord = {
           tradeId,
           symbol: trade.symbol || null,
-          pnl,
-          pnlPercent,
+          ...positionEconomics,
           direction: tradeDirection,
           positionEffect,
           entryPrice: trade.entryPrice,
@@ -3800,6 +3883,7 @@ class StateManager {
           : null;
         const nextTrade = {
           ...trade,
+          exitEconomics,
           tradeRevision: nextRevision,
           pendingExitIntent: nextPendingExitIntent,
           processedFillIds: Array.from(new Set([...processedFillIds, fillId])),
@@ -4993,9 +5077,7 @@ class StateManager {
       // previously divided a browser-session-local win tally by the lifetime
       // tradeCount — structurally wrong (mixed scopes) and rendered WIN 0%
       // on any dashboard that connected after wins occurred.
-      const closedTrades = Array.isArray(state.closedTrades) ? state.closedTrades : [];
-      const winningTrades = closedTrades.filter(t => Number(t && t.pnl) > 0).length;
-      const losingTrades = closedTrades.filter(t => Number(t && t.pnl) < 0).length;
+      const closedTradeStatistics = this.getClosedTradeStatistics();
 
       const dashboardState = {
         pauseReason: state.pauseReason,
@@ -5016,9 +5098,7 @@ class StateManager {
         pnlMissingPriceSymbols: pricingStatus.pnlMissingPriceSymbols,
         equityIntegrity: state.equityIntegrity || { status: 'trusted', excludedTrades: [] },
         tradeCount: state.tradeCount,
-        closedTradeCount: closedTrades.length,
-        winningTrades,
-        losingTrades,
+        ...closedTradeStatistics,
         dailyTradeCount: state.dailyTradeCount,
         quarantinedTrades: state.quarantinedTrades || [],
         ttpCutoffQuarantine: state.ttpCutoffQuarantine || null,

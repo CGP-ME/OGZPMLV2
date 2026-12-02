@@ -4,6 +4,10 @@ Prepared December 1, 2026, Pacific time; active December 2 UTC. After [Poke reco
 
 The objective is a reusable backtester that runs the bot's actual production modules, exposes complete simulated trades and truthful accounting, and lets Trey compare approved parameter changes using identical inputs. Tonight's plan must cover the replay, a small real comparison and the existing result-viewing workflow. Producing another research packet is not the acceptance result.
 
+## Current evidence checkpoint
+
+Stock zero-commission defaults with explicit fee-profile opt-in were reviewed and pushed as `413e658a`. The [completed-position outcome repair](../../../2026-12-02/backtester-position-outcomes/README.md) has sixteen passing isolated production-method cases, twelve persisted complete decision outcomes and an independent Astra source review. The [second native replay](../../../2026-12-02/backtester-working-lifecycle/REPLAY-COMPARISON.json) preserves all 38 economic outcomes and reconciles all 38 decision net values. These are bounded working-source receipts, with inherited changes identified rather than silently delivered. Controlled Matrix parameter comparison, result population/conversion correctness and actual browser acceptance remain open. No live restart is included.
+
 ## Proposed execution order and evidence
 
 | Step | Work | Evidence required before moving on |

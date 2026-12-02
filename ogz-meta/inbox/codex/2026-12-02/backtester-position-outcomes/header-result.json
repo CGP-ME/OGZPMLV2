@@ -1,0 +1,1 @@
+{"scope":"Actual header event/display functions with a minimal display target. Status lights and risk callbacks stubbed; not an installed-browser check.","observations":[{"label":"before","unknownOutcomeDisplay":"0%","knownNetLossDisplay":"0%"},{"label":"after","unknownOutcomeDisplay":"--","knownNetLossDisplay":"0%"}]}

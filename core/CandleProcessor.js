@@ -1159,8 +1159,7 @@ class CandleProcessor {
         const totalPnL = totalAccountValue - initialBalance;  // Correct: includes open position
         // Phase 4 REWRITE: executionLayer deleted - use stateManager for trade stats
         const closedTrades = stateManager.get('closedTrades') || [];
-        const winningTrades = closedTrades.filter(t => t.pnl > 0).length;
-        const winRate = closedTrades.length > 0 ? (winningTrades / closedTrades.length) * 100 : 0;
+        const { winRate } = stateManager.getClosedTradeStatistics();
 
         const dashboardSymbol = candle.symbol;
         const dashboardTimeframe = candle.timeframe;
