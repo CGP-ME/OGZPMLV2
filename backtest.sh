@@ -12,7 +12,7 @@
 
 PRESET="${1:-help}"
 LONG_ONLY_OVERRIDE=false
-FEE_PROFILE="ttp_real"
+FEE_PROFILE="zero"
 
 shift 2>/dev/null
 for arg in "$@"; do
@@ -69,7 +69,7 @@ case $PRESET in
         echo "  Usage: ./backtest.sh <preset> [--long-only] [--fee-profile=ttp_real|zero]"
         echo "  Options:"
         echo "    --long-only  Override preset to disable shorts"
-        echo "    --fee-profile Venue economics profile (default: ttp_real)"
+        echo "    --fee-profile Optional fee profile (default: zero; ttp_real enables stock commissions)"
         echo ""
         exit 0
         ;;

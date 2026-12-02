@@ -13,7 +13,7 @@ param(
     [Parameter(Position=0)]
     [string]$Preset = "help",
     [switch]$longonly,
-    [string]$feeprofile = "ttp_real"
+    [string]$feeprofile = "zero"
 )
 
 # ─── Preset configs ───
@@ -57,7 +57,7 @@ if ($Preset -eq "help" -or -not $presets.ContainsKey($Preset)) {
     Write-Host "  Usage: .\backtest.ps1 <preset> [-longonly] [-feeprofile ttp_real|zero]"
     Write-Host "  Options:"
     Write-Host "    -longonly   Override preset to disable shorts"
-    Write-Host "    -feeprofile Canonical venue economics profile (default: ttp_real)"
+    Write-Host "    -feeprofile Optional fee profile (default: zero; ttp_real enables stock commissions)"
     Write-Host ""
     exit
 }
@@ -73,6 +73,7 @@ Write-Host "  Preset:    $Preset" -ForegroundColor Cyan
 Write-Host "  Strategy:  $($config.Strategy)" -ForegroundColor Cyan
 Write-Host "  Data:      $($config.DataFile)" -ForegroundColor Cyan
 Write-Host "  Shorts:    $useShorts" -ForegroundColor Cyan
+Write-Host "  Fees:      $feeprofile" -ForegroundColor Cyan
 Write-Host "  Desc:      $($config.Desc)" -ForegroundColor Cyan
 Write-Host "═══════════════════════════════════════════════════════" -ForegroundColor White
 Write-Host ""

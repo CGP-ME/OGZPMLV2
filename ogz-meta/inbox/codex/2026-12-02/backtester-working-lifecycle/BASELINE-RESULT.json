@@ -1,0 +1,48 @@
+{
+  "reportPath": "ogz-meta/inbox/codex/2026-12-02/backtester-working-lifecycle/attempt-01/generated/run/reports/runs/1796224180487-10-working-lifecycle-two-sessions-01-3d7386e3-3cd2-4b9c-9899-d219d66a5c17/report-native-streams.json",
+  "reportSha256": "b2680e02e247dfe12ef14ea4ba84cf087e45e64b149004894dc7fac564d8d88d",
+  "sourceHead": "4db2fe6bf0eee3e1ac1d1dd0dbbe74ca2ed0bee5",
+  "sourceMode": "Recorded working source including inherited changes and the stock fee opt-in repair. Not a clean committed candidate.",
+  "candles": 4831,
+  "executionComplete": true,
+  "recordedCloseRows": 38,
+  "distinctPositions": 38,
+  "partialRows": 0,
+  "directions": {
+    "long": 24,
+    "short": 14
+  },
+  "symbols": {
+    "MARA": 21,
+    "RIOT": 15,
+    "NVDA": 2
+  },
+  "exitReasons": {
+    "trailing_stop": 6,
+    "stop_loss": 21,
+    "take_profit": 3,
+    "invalidation": 1,
+    "max_hold_loser": 2,
+    "channel_trail": 3,
+    "max_hold_winner": 2
+  },
+  "calculatedFinalBalance": 10039.124160000001,
+  "reportedFinalBalance": 10039.124160000001,
+  "netPnl": 39.12416000000109,
+  "fees": 0,
+  "moneyReconciliationErrors": [],
+  "sameAssetOverlaps": [],
+  "executionFailures": [],
+  "processingFailures": [],
+  "windowEndFailures": [],
+  "windowEndPositions": [],
+  "limits": [
+    "Output arithmetic and recorded occupancy checked; all internal state/journal consumers are not yet reconciled.",
+    "No partial exits occurred in this window.",
+    "No installed-browser proof or repeat comparison yet.",
+    "TRAI network unavailable by mandatory isolation; no online TRAI acceptance.",
+    "Two-session window cannot establish all-strategy maturity or profitability."
+  ],
+  "publishedReport": "receipts/native-report.json.gz",
+  "publishedTrades": "receipts/trades.csv"
+}

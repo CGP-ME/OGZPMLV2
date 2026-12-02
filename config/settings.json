@@ -1543,7 +1543,7 @@
       },
       "zero": {
         "name": "zero",
-        "description": "Historical zero-commission stock backtest posture for side-by-side anchor comparison only.",
+        "description": "Zero-commission stock backtest baseline. Select an explicit nonzero fee profile to model stock commissions; slippage remains separately configured.",
         "assetClasses": [
           "stocks"
         ],

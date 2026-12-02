@@ -1,0 +1,68 @@
+{
+  "observations": [
+    {
+      "case": "default",
+      "selectedProfile": "zero",
+      "identity": {
+        "broker": "alpaca",
+        "assetClass": "stocks",
+        "tradingPair": "TSLA",
+        "symbols": [
+          "TSLA"
+        ],
+        "candleTimeframe": "15m"
+      },
+      "fees": {
+        "model": "percent",
+        "makerFee": 0,
+        "takerFee": 0,
+        "perShare": 0,
+        "minOrderFee": 0,
+        "slippage": 0.0005,
+        "totalRoundTrip": 0,
+        "safetyBuffer": 0
+      },
+      "entryFee": 0,
+      "exitFee": 0,
+      "configurationErrors": [],
+      "descriptorHash": "c83af3ba5ad21d51b50d1fd66a0bbb9a1d3a375347eee7cc89710c1097f4664c"
+    },
+    {
+      "case": "explicit",
+      "selectedProfile": "ttp_real",
+      "identity": {
+        "broker": "alpaca",
+        "assetClass": "stocks",
+        "tradingPair": "TSLA",
+        "symbols": [
+          "TSLA"
+        ],
+        "candleTimeframe": "15m"
+      },
+      "fees": {
+        "model": "per_share_minimum",
+        "makerFee": 0,
+        "takerFee": 0,
+        "perShare": 0.005,
+        "minOrderFee": 0.75,
+        "slippage": 0.0005,
+        "totalRoundTrip": 0,
+        "safetyBuffer": 0
+      },
+      "entryFee": 0.75,
+      "exitFee": 0.75,
+      "configurationErrors": [],
+      "descriptorHash": "0b2138253e11e4744ff0d1d2f71b21c052c13ad51042ca336c1ac2ba4870f4ef"
+    }
+  ],
+  "scope": "Actual Bash launcher argument transport, production descriptor resolution and FeeModel arithmetic. Not a trade execution or PowerShell runtime test.",
+  "helperExit": 0,
+  "initialAttempt": {
+    "stdout": "fee-option.stdout",
+    "stderr": "fee-option.stderr",
+    "exit": 1,
+    "reason": "Fixture string quoting SyntaxError before imports or behavior execution; corrected in fixture only."
+  },
+  "fixtureSha256": "38342eadbcd260e1170937807c0fd23e8cd846a3fadd0ce49d18fcc37629706a",
+  "fullOutput": "fee-option-02.stdout and fee-option-02.stderr (retained locally)"
+}
