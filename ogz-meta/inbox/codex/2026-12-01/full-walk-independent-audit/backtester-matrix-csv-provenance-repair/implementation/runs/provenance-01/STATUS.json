@@ -1,0 +1,24 @@
+{
+  "finishedUtc": "2026-12-02T00:38:39.583439+00:00",
+  "launcherExit": 0,
+  "sourceAfter": {
+    "path": "public/command-center.html",
+    "sha256": "59f558de51f91c7b8e7e831bb248809f0a71da9f03b5ccc2224076fc77081e24",
+    "bytes": 53353
+  },
+  "stdout": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/runs/provenance-01/stdout.log",
+    "sha256": "c65ff593180c68fd7c607b46176b2f35c22ae2968efe71bb05b9f06408a92b84",
+    "bytes": 157991
+  },
+  "stderr": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/runs/provenance-01/stderr.log",
+    "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "bytes": 94
+  },
+  "actualChildExit": 0,
+  "observationCount": 16,
+  "completedCheckCount": 15,
+  "failure": null,
+  "sourceUnchangedDuringRun": true
+}

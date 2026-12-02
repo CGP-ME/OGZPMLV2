@@ -1,0 +1,3761 @@
+MATRIX_PROVENANCE_BEGIN
+{
+  "observations": [
+    {
+      "version": "before",
+      "name": "genuine",
+      "basis": "Unmodified owned genuine native Matrix CSV; reused prior execution evidence.",
+      "inputSha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37",
+      "inputBytes": 594,
+      "parsed": {
+        "format": "matrix",
+        "headers": [
+          "strategy",
+          "configurationname",
+          "timeframe",
+          "lockedstoploss",
+          "stoplosspercent",
+          "tierlabel",
+          "tier1target",
+          "tier2target",
+          "tier3target",
+          "confidence",
+          "netpnl",
+          "trades",
+          "winrate",
+          "maxdrawdown",
+          "profitfactor",
+          "expectancy",
+          "avgwin",
+          "avgloss",
+          "fees",
+          "elapsed",
+          "coveragemode",
+          "datasetsha256",
+          "configurationnamemeaning",
+          "lockedstoplossmeaning",
+          "stoplossmeaning"
+        ],
+        "rows": [
+          {
+            "strategy": "RSI",
+            "configurationname": "RSI_lockedsl0.8_def_c10",
+            "timeframe": "",
+            "lockedstoploss": "0.8",
+            "stoplosspercent": "10",
+            "tierlabel": "default",
+            "tier1target": "",
+            "tier2target": "",
+            "tier3target": "",
+            "confidence": "0.1",
+            "netpnl": "3.71",
+            "trades": "4",
+            "winrate": "100.00",
+            "maxdrawdown": "0.00",
+            "profitfactor": "",
+            "expectancy": "0.93",
+            "avgwin": "0.93",
+            "avgloss": "0.00",
+            "fees": "4.50",
+            "elapsed": "2.4",
+            "coveragemode": "configured_native_streams",
+            "datasetsha256": "ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048",
+            "configurationnamemeaning": "generated_trial_request",
+            "lockedstoplossmeaning": "canonical_baseline_magnitude",
+            "stoplossmeaning": "strategy_configuration_magnitude_before_trade_contract"
+          }
+        ]
+      },
+      "nullPrototypeRows": true,
+      "callbackError": null,
+      "fileReaderReads": [
+        {
+          "name": "genuine.csv",
+          "bytes": 594,
+          "sha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37"
+        }
+      ],
+      "visibleError": "",
+      "data": {
+        "source": "Matrix Sweep · RSI",
+        "isMatrix": true,
+        "summary": {
+          "strategyName": "RSI",
+          "startDate": "—",
+          "endDate": "—",
+          "startBalance": 0,
+          "finalBalance": 0,
+          "netPnL": 3.71,
+          "netPnLPct": 0,
+          "totalTrades": 4,
+          "winners": 1,
+          "losers": 0,
+          "winRate": 100,
+          "profitFactor": null,
+          "avgWin": 0.93,
+          "avgLoss": 0,
+          "maxDrawdownPct": 0,
+          "losingStreak": 0,
+          "winningStreak": 0,
+          "totalFees": 0,
+          "configCount": 1,
+          "bestNetPnl": 3.71,
+          "bestStrategy": "RSI",
+          "bestParams": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+          "worstNetPnl": 3.71,
+          "avgProfitFactor": null,
+          "profitableConfigs": 1
+        },
+        "configs": [
+          {
+            "rank": 1,
+            "strategy": "RSI",
+            "parameterFormat": "native",
+            "configurationName": "RSI_lockedsl0.8_def_c10",
+            "timeframe": null,
+            "stopLossPercent": 10,
+            "lockedStopLoss": 0.8,
+            "tierLabel": "default",
+            "tier1Target": null,
+            "tier2Target": null,
+            "tier3Target": null,
+            "stopLoss": null,
+            "takeProfit": null,
+            "confidence": 0.1,
+            "netPnl": 3.71,
+            "trades": 4,
+            "winRate": 100,
+            "maxDrawdown": 0,
+            "profitFactor": null,
+            "expectancy": 0.93,
+            "avgWin": 0.93,
+            "avgLoss": 0,
+            "fees": 4.5,
+            "elapsed": 2.4
+          }
+        ],
+        "trades": [],
+        "equityCurve": [],
+        "exitBreakdown": []
+      },
+      "savedJson": "{\"source\":\"Matrix Sweep · RSI\",\"isMatrix\":true,\"summary\":{\"strategyName\":\"RSI\",\"startDate\":\"—\",\"endDate\":\"—\",\"startBalance\":0,\"finalBalance\":0,\"netPnL\":3.71,\"netPnLPct\":0,\"totalTrades\":4,\"winners\":1,\"losers\":0,\"winRate\":100,\"profitFactor\":null,\"avgWin\":0.93,\"avgLoss\":0,\"maxDrawdownPct\":0,\"losingStreak\":0,\"winningStreak\":0,\"totalFees\":0,\"configCount\":1,\"bestNetPnl\":3.71,\"bestStrategy\":\"RSI\",\"bestParams\":\"Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%\",\"worstNetPnl\":3.71,\"avgProfitFactor\":null,\"profitableConfigs\":1},\"configs\":[{\"rank\":1,\"strategy\":\"RSI\",\"parameterFormat\":\"native\",\"configurationName\":\"RSI_lockedsl0.8_def_c10\",\"timeframe\":null,\"stopLossPercent\":10,\"lockedStopLoss\":0.8,\"tierLabel\":\"default\",\"tier1Target\":null,\"tier2Target\":null,\"tier3Target\":null,\"stopLoss\":null,\"takeProfit\":null,\"confidence\":0.1,\"netPnl\":3.71,\"trades\":4,\"winRate\":100,\"maxDrawdown\":0,\"profitFactor\":null,\"expectancy\":0.93,\"avgWin\":0.93,\"avgLoss\":0,\"fees\":4.5,\"elapsed\":2.4}],\"trades\":[],\"equityCurve\":[],\"exitBreakdown\":[]}",
+      "savedRunList": [
+        {
+          "key": "run:1796171919400",
+          "name": "Matrix Sweep · RSI",
+          "date": "2026-12-02T00:38:39.400Z",
+          "trades": 4,
+          "pf": null,
+          "pnl": 3.71
+        }
+      ],
+      "writes": 2,
+      "render": {
+        "hashes": {
+          "metricsHtml": {
+            "sha256": "44375f22eb0c884e675287aedfed9149aa463587cd251e90d4a67fe8d7e18f0d",
+            "bytes": 1128
+          },
+          "overviewHtml": {
+            "sha256": "ea770ab86f2ab94f43b7e51ef6f78fb8a4995a4e09586bf917c366c3ff6c3ca7",
+            "bytes": 1939
+          },
+          "tradesHtml": {
+            "sha256": "6edacebc302b9826586be7b6f464949fffaf6bde09f509dd887300369309e3db",
+            "bytes": 1367
+          },
+          "analysisHtml": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          }
+        },
+        "panelTitles": [
+          "Top 10 Configs · Net P&L",
+          "Best Config",
+          "Top 10 Leaderboard"
+        ],
+        "parameters": [
+          {
+            "text": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "html": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "overviewOccurrences": 2,
+            "leaderboardOccurrences": 1
+          }
+        ]
+      },
+      "reopenMatchesSaved": true,
+      "reopenDataSha256": "cedbcca11fc8b7e45513f50b6cfcdcd58353bb196f11164e2f2b1b003a72b891",
+      "reopenStorageWrites": 0,
+      "reopenRender": {
+        "hashes": {
+          "metricsHtml": {
+            "sha256": "44375f22eb0c884e675287aedfed9149aa463587cd251e90d4a67fe8d7e18f0d",
+            "bytes": 1128
+          },
+          "overviewHtml": {
+            "sha256": "ea770ab86f2ab94f43b7e51ef6f78fb8a4995a4e09586bf917c366c3ff6c3ca7",
+            "bytes": 1939
+          },
+          "tradesHtml": {
+            "sha256": "6edacebc302b9826586be7b6f464949fffaf6bde09f509dd887300369309e3db",
+            "bytes": 1367
+          },
+          "analysisHtml": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          }
+        },
+        "panelTitles": [
+          "Top 10 Configs · Net P&L",
+          "Best Config",
+          "Top 10 Leaderboard"
+        ],
+        "parameters": [
+          {
+            "text": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "html": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "overviewOccurrences": 2,
+            "leaderboardOccurrences": 1
+          }
+        ]
+      }
+    },
+    {
+      "version": "after",
+      "name": "genuine",
+      "basis": "Unmodified owned genuine native Matrix CSV; reused prior execution evidence.",
+      "inputSha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37",
+      "inputBytes": 594,
+      "parsed": {
+        "format": "matrix",
+        "headers": [
+          "strategy",
+          "configurationname",
+          "timeframe",
+          "lockedstoploss",
+          "stoplosspercent",
+          "tierlabel",
+          "tier1target",
+          "tier2target",
+          "tier3target",
+          "confidence",
+          "netpnl",
+          "trades",
+          "winrate",
+          "maxdrawdown",
+          "profitfactor",
+          "expectancy",
+          "avgwin",
+          "avgloss",
+          "fees",
+          "elapsed",
+          "coveragemode",
+          "datasetsha256",
+          "configurationnamemeaning",
+          "lockedstoplossmeaning",
+          "stoplossmeaning"
+        ],
+        "rows": [
+          {
+            "strategy": "RSI",
+            "configurationname": "RSI_lockedsl0.8_def_c10",
+            "timeframe": "",
+            "lockedstoploss": "0.8",
+            "stoplosspercent": "10",
+            "tierlabel": "default",
+            "tier1target": "",
+            "tier2target": "",
+            "tier3target": "",
+            "confidence": "0.1",
+            "netpnl": "3.71",
+            "trades": "4",
+            "winrate": "100.00",
+            "maxdrawdown": "0.00",
+            "profitfactor": "",
+            "expectancy": "0.93",
+            "avgwin": "0.93",
+            "avgloss": "0.00",
+            "fees": "4.50",
+            "elapsed": "2.4",
+            "coveragemode": "configured_native_streams",
+            "datasetsha256": "ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048",
+            "configurationnamemeaning": "generated_trial_request",
+            "lockedstoplossmeaning": "canonical_baseline_magnitude",
+            "stoplossmeaning": "strategy_configuration_magnitude_before_trade_contract"
+          }
+        ]
+      },
+      "nullPrototypeRows": true,
+      "callbackError": null,
+      "fileReaderReads": [
+        {
+          "name": "genuine.csv",
+          "bytes": 594,
+          "sha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37"
+        }
+      ],
+      "visibleError": "",
+      "data": {
+        "source": "Matrix Sweep · RSI",
+        "isMatrix": true,
+        "summary": {
+          "strategyName": "RSI",
+          "startDate": "—",
+          "endDate": "—",
+          "startBalance": 0,
+          "finalBalance": 0,
+          "netPnL": 3.71,
+          "netPnLPct": 0,
+          "totalTrades": 4,
+          "winners": 1,
+          "losers": 0,
+          "winRate": 100,
+          "profitFactor": null,
+          "avgWin": 0.93,
+          "avgLoss": 0,
+          "maxDrawdownPct": 0,
+          "losingStreak": 0,
+          "winningStreak": 0,
+          "totalFees": 0,
+          "configCount": 1,
+          "bestNetPnl": 3.71,
+          "bestStrategy": "RSI",
+          "bestParams": "Generated trial RSI_lockedsl0.8_def_c10 · TF N/A · Configured stop magnitude (before final trade contract) 10% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 10% · Coverage mode (supplied): configured_native_streams · Dataset receipt SHA-256 (supplied reference): ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048",
+          "worstNetPnl": 3.71,
+          "avgProfitFactor": null,
+          "profitableConfigs": 1
+        },
+        "configs": [
+          {
+            "rank": 1,
+            "strategy": "RSI",
+            "parameterFormat": "native",
+            "configurationName": "RSI_lockedsl0.8_def_c10",
+            "timeframe": null,
+            "stopLossPercent": 10,
+            "lockedStopLoss": 0.8,
+            "tierLabel": "default",
+            "tier1Target": null,
+            "tier2Target": null,
+            "tier3Target": null,
+            "stopLoss": null,
+            "takeProfit": null,
+            "confidence": 0.1,
+            "netPnl": 3.71,
+            "trades": 4,
+            "winRate": 100,
+            "maxDrawdown": 0,
+            "profitFactor": null,
+            "expectancy": 0.93,
+            "avgWin": 0.93,
+            "avgLoss": 0,
+            "fees": 4.5,
+            "elapsed": 2.4,
+            "coverageMode": "configured_native_streams",
+            "datasetSha256": "ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048",
+            "configurationNameMeaning": "generated_trial_request",
+            "lockedStopLossMeaning": "canonical_baseline_magnitude",
+            "stopLossMeaning": "strategy_configuration_magnitude_before_trade_contract"
+          }
+        ],
+        "trades": [],
+        "equityCurve": [],
+        "exitBreakdown": []
+      },
+      "savedJson": "{\"source\":\"Matrix Sweep · RSI\",\"isMatrix\":true,\"summary\":{\"strategyName\":\"RSI\",\"startDate\":\"—\",\"endDate\":\"—\",\"startBalance\":0,\"finalBalance\":0,\"netPnL\":3.71,\"netPnLPct\":0,\"totalTrades\":4,\"winners\":1,\"losers\":0,\"winRate\":100,\"profitFactor\":null,\"avgWin\":0.93,\"avgLoss\":0,\"maxDrawdownPct\":0,\"losingStreak\":0,\"winningStreak\":0,\"totalFees\":0,\"configCount\":1,\"bestNetPnl\":3.71,\"bestStrategy\":\"RSI\",\"bestParams\":\"Generated trial RSI_lockedsl0.8_def_c10 · TF N/A · Configured stop magnitude (before final trade contract) 10% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 10% · Coverage mode (supplied): configured_native_streams · Dataset receipt SHA-256 (supplied reference): ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048\",\"worstNetPnl\":3.71,\"avgProfitFactor\":null,\"profitableConfigs\":1},\"configs\":[{\"rank\":1,\"strategy\":\"RSI\",\"parameterFormat\":\"native\",\"configurationName\":\"RSI_lockedsl0.8_def_c10\",\"timeframe\":null,\"stopLossPercent\":10,\"lockedStopLoss\":0.8,\"tierLabel\":\"default\",\"tier1Target\":null,\"tier2Target\":null,\"tier3Target\":null,\"stopLoss\":null,\"takeProfit\":null,\"confidence\":0.1,\"netPnl\":3.71,\"trades\":4,\"winRate\":100,\"maxDrawdown\":0,\"profitFactor\":null,\"expectancy\":0.93,\"avgWin\":0.93,\"avgLoss\":0,\"fees\":4.5,\"elapsed\":2.4,\"coverageMode\":\"configured_native_streams\",\"datasetSha256\":\"ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048\",\"configurationNameMeaning\":\"generated_trial_request\",\"lockedStopLossMeaning\":\"canonical_baseline_magnitude\",\"stopLossMeaning\":\"strategy_configuration_magnitude_before_trade_contract\"}],\"trades\":[],\"equityCurve\":[],\"exitBreakdown\":[]}",
+      "savedRunList": [
+        {
+          "key": "run:1796171919437",
+          "name": "Matrix Sweep · RSI",
+          "date": "2026-12-02T00:38:39.437Z",
+          "trades": 4,
+          "pf": null,
+          "pnl": 3.71
+        }
+      ],
+      "writes": 2,
+      "render": {
+        "hashes": {
+          "metricsHtml": {
+            "sha256": "44375f22eb0c884e675287aedfed9149aa463587cd251e90d4a67fe8d7e18f0d",
+            "bytes": 1128
+          },
+          "overviewHtml": {
+            "sha256": "cd94b9165ce225f9c36499742ed0116fcecb1f28d4cdc2c8b9d5be991fd5884a",
+            "bytes": 2447
+          },
+          "tradesHtml": {
+            "sha256": "9649b5543491bbde7ad56a14d5f096fe6e00df00e322d8153aa1227a32ea0ed3",
+            "bytes": 1612
+          },
+          "analysisHtml": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          }
+        },
+        "panelTitles": [
+          "Top 10 Configs · Net P&L",
+          "Best measured generated trial",
+          "Top 10 Leaderboard"
+        ],
+        "parameters": [
+          {
+            "text": "Generated trial RSI_lockedsl0.8_def_c10 · TF N/A · Configured stop magnitude (before final trade contract) 10% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 10% · Coverage mode (supplied): configured_native_streams · Dataset receipt SHA-256 (supplied reference): ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048",
+            "html": "Generated trial RSI_lockedsl0.8_def_c10 · TF N/A · Configured stop magnitude (before final trade contract) 10% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 10% · Coverage mode (supplied): configured_native_streams · Dataset receipt SHA-256 (supplied reference): ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048",
+            "overviewOccurrences": 2,
+            "leaderboardOccurrences": 1
+          }
+        ]
+      },
+      "reopenMatchesSaved": true,
+      "reopenDataSha256": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9",
+      "reopenStorageWrites": 0,
+      "reopenRender": {
+        "hashes": {
+          "metricsHtml": {
+            "sha256": "44375f22eb0c884e675287aedfed9149aa463587cd251e90d4a67fe8d7e18f0d",
+            "bytes": 1128
+          },
+          "overviewHtml": {
+            "sha256": "cd94b9165ce225f9c36499742ed0116fcecb1f28d4cdc2c8b9d5be991fd5884a",
+            "bytes": 2447
+          },
+          "tradesHtml": {
+            "sha256": "9649b5543491bbde7ad56a14d5f096fe6e00df00e322d8153aa1227a32ea0ed3",
+            "bytes": 1612
+          },
+          "analysisHtml": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          }
+        },
+        "panelTitles": [
+          "Top 10 Configs · Net P&L",
+          "Best measured generated trial",
+          "Top 10 Leaderboard"
+        ],
+        "parameters": [
+          {
+            "text": "Generated trial RSI_lockedsl0.8_def_c10 · TF N/A · Configured stop magnitude (before final trade contract) 10% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 10% · Coverage mode (supplied): configured_native_streams · Dataset receipt SHA-256 (supplied reference): ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048",
+            "html": "Generated trial RSI_lockedsl0.8_def_c10 · TF N/A · Configured stop magnitude (before final trade contract) 10% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 10% · Coverage mode (supplied): configured_native_streams · Dataset receipt SHA-256 (supplied reference): ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048",
+            "overviewOccurrences": 2,
+            "leaderboardOccurrences": 1
+          }
+        ]
+      }
+    },
+    {
+      "version": "before",
+      "name": "mixed-headers",
+      "basis": "Synthetic header case only; genuine data-cell bytes unchanged.",
+      "inputSha256": "29e8b78bcb39cfd16dc4dbda809b009aff78329fb806237cf577f0823e1708c0",
+      "inputBytes": 594,
+      "parsed": {
+        "format": "matrix",
+        "headers": [
+          "strategy",
+          "configurationname",
+          "timeframe",
+          "lockedstoploss",
+          "stoplosspercent",
+          "tierlabel",
+          "tier1target",
+          "tier2target",
+          "tier3target",
+          "confidence",
+          "netpnl",
+          "trades",
+          "winrate",
+          "maxdrawdown",
+          "profitfactor",
+          "expectancy",
+          "avgwin",
+          "avgloss",
+          "fees",
+          "elapsed",
+          "coveragemode",
+          "datasetsha256",
+          "configurationnamemeaning",
+          "lockedstoplossmeaning",
+          "stoplossmeaning"
+        ],
+        "rows": [
+          {
+            "strategy": "RSI",
+            "configurationname": "RSI_lockedsl0.8_def_c10",
+            "timeframe": "",
+            "lockedstoploss": "0.8",
+            "stoplosspercent": "10",
+            "tierlabel": "default",
+            "tier1target": "",
+            "tier2target": "",
+            "tier3target": "",
+            "confidence": "0.1",
+            "netpnl": "3.71",
+            "trades": "4",
+            "winrate": "100.00",
+            "maxdrawdown": "0.00",
+            "profitfactor": "",
+            "expectancy": "0.93",
+            "avgwin": "0.93",
+            "avgloss": "0.00",
+            "fees": "4.50",
+            "elapsed": "2.4",
+            "coveragemode": "configured_native_streams",
+            "datasetsha256": "ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048",
+            "configurationnamemeaning": "generated_trial_request",
+            "lockedstoplossmeaning": "canonical_baseline_magnitude",
+            "stoplossmeaning": "strategy_configuration_magnitude_before_trade_contract"
+          }
+        ]
+      },
+      "nullPrototypeRows": true,
+      "callbackError": null,
+      "fileReaderReads": [
+        {
+          "name": "mixed-headers.csv",
+          "bytes": 594,
+          "sha256": "29e8b78bcb39cfd16dc4dbda809b009aff78329fb806237cf577f0823e1708c0"
+        }
+      ],
+      "visibleError": "",
+      "data": {
+        "source": "Matrix Sweep · RSI",
+        "isMatrix": true,
+        "summary": {
+          "strategyName": "RSI",
+          "startDate": "—",
+          "endDate": "—",
+          "startBalance": 0,
+          "finalBalance": 0,
+          "netPnL": 3.71,
+          "netPnLPct": 0,
+          "totalTrades": 4,
+          "winners": 1,
+          "losers": 0,
+          "winRate": 100,
+          "profitFactor": null,
+          "avgWin": 0.93,
+          "avgLoss": 0,
+          "maxDrawdownPct": 0,
+          "losingStreak": 0,
+          "winningStreak": 0,
+          "totalFees": 0,
+          "configCount": 1,
+          "bestNetPnl": 3.71,
+          "bestStrategy": "RSI",
+          "bestParams": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+          "worstNetPnl": 3.71,
+          "avgProfitFactor": null,
+          "profitableConfigs": 1
+        },
+        "configs": [
+          {
+            "rank": 1,
+            "strategy": "RSI",
+            "parameterFormat": "native",
+            "configurationName": "RSI_lockedsl0.8_def_c10",
+            "timeframe": null,
+            "stopLossPercent": 10,
+            "lockedStopLoss": 0.8,
+            "tierLabel": "default",
+            "tier1Target": null,
+            "tier2Target": null,
+            "tier3Target": null,
+            "stopLoss": null,
+            "takeProfit": null,
+            "confidence": 0.1,
+            "netPnl": 3.71,
+            "trades": 4,
+            "winRate": 100,
+            "maxDrawdown": 0,
+            "profitFactor": null,
+            "expectancy": 0.93,
+            "avgWin": 0.93,
+            "avgLoss": 0,
+            "fees": 4.5,
+            "elapsed": 2.4
+          }
+        ],
+        "trades": [],
+        "equityCurve": [],
+        "exitBreakdown": []
+      },
+      "savedJson": "{\"source\":\"Matrix Sweep · RSI\",\"isMatrix\":true,\"summary\":{\"strategyName\":\"RSI\",\"startDate\":\"—\",\"endDate\":\"—\",\"startBalance\":0,\"finalBalance\":0,\"netPnL\":3.71,\"netPnLPct\":0,\"totalTrades\":4,\"winners\":1,\"losers\":0,\"winRate\":100,\"profitFactor\":null,\"avgWin\":0.93,\"avgLoss\":0,\"maxDrawdownPct\":0,\"losingStreak\":0,\"winningStreak\":0,\"totalFees\":0,\"configCount\":1,\"bestNetPnl\":3.71,\"bestStrategy\":\"RSI\",\"bestParams\":\"Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%\",\"worstNetPnl\":3.71,\"avgProfitFactor\":null,\"profitableConfigs\":1},\"configs\":[{\"rank\":1,\"strategy\":\"RSI\",\"parameterFormat\":\"native\",\"configurationName\":\"RSI_lockedsl0.8_def_c10\",\"timeframe\":null,\"stopLossPercent\":10,\"lockedStopLoss\":0.8,\"tierLabel\":\"default\",\"tier1Target\":null,\"tier2Target\":null,\"tier3Target\":null,\"stopLoss\":null,\"takeProfit\":null,\"confidence\":0.1,\"netPnl\":3.71,\"trades\":4,\"winRate\":100,\"maxDrawdown\":0,\"profitFactor\":null,\"expectancy\":0.93,\"avgWin\":0.93,\"avgLoss\":0,\"fees\":4.5,\"elapsed\":2.4}],\"trades\":[],\"equityCurve\":[],\"exitBreakdown\":[]}",
+      "savedRunList": [
+        {
+          "key": "run:1796171919446",
+          "name": "Matrix Sweep · RSI",
+          "date": "2026-12-02T00:38:39.446Z",
+          "trades": 4,
+          "pf": null,
+          "pnl": 3.71
+        }
+      ],
+      "writes": 2,
+      "render": {
+        "hashes": {
+          "metricsHtml": {
+            "sha256": "44375f22eb0c884e675287aedfed9149aa463587cd251e90d4a67fe8d7e18f0d",
+            "bytes": 1128
+          },
+          "overviewHtml": {
+            "sha256": "ea770ab86f2ab94f43b7e51ef6f78fb8a4995a4e09586bf917c366c3ff6c3ca7",
+            "bytes": 1939
+          },
+          "tradesHtml": {
+            "sha256": "6edacebc302b9826586be7b6f464949fffaf6bde09f509dd887300369309e3db",
+            "bytes": 1367
+          },
+          "analysisHtml": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          }
+        },
+        "panelTitles": [
+          "Top 10 Configs · Net P&L",
+          "Best Config",
+          "Top 10 Leaderboard"
+        ],
+        "parameters": [
+          {
+            "text": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "html": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "overviewOccurrences": 2,
+            "leaderboardOccurrences": 1
+          }
+        ]
+      },
+      "reopenMatchesSaved": true,
+      "reopenDataSha256": "cedbcca11fc8b7e45513f50b6cfcdcd58353bb196f11164e2f2b1b003a72b891",
+      "reopenStorageWrites": 0,
+      "reopenRender": {
+        "hashes": {
+          "metricsHtml": {
+            "sha256": "44375f22eb0c884e675287aedfed9149aa463587cd251e90d4a67fe8d7e18f0d",
+            "bytes": 1128
+          },
+          "overviewHtml": {
+            "sha256": "ea770ab86f2ab94f43b7e51ef6f78fb8a4995a4e09586bf917c366c3ff6c3ca7",
+            "bytes": 1939
+          },
+          "tradesHtml": {
+            "sha256": "6edacebc302b9826586be7b6f464949fffaf6bde09f509dd887300369309e3db",
+            "bytes": 1367
+          },
+          "analysisHtml": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          }
+        },
+        "panelTitles": [
+          "Top 10 Configs · Net P&L",
+          "Best Config",
+          "Top 10 Leaderboard"
+        ],
+        "parameters": [
+          {
+            "text": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "html": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "overviewOccurrences": 2,
+            "leaderboardOccurrences": 1
+          }
+        ]
+      }
+    },
+    {
+      "version": "after",
+      "name": "mixed-headers",
+      "basis": "Synthetic header case only; genuine data-cell bytes unchanged.",
+      "inputSha256": "29e8b78bcb39cfd16dc4dbda809b009aff78329fb806237cf577f0823e1708c0",
+      "inputBytes": 594,
+      "parsed": {
+        "format": "matrix",
+        "headers": [
+          "strategy",
+          "configurationname",
+          "timeframe",
+          "lockedstoploss",
+          "stoplosspercent",
+          "tierlabel",
+          "tier1target",
+          "tier2target",
+          "tier3target",
+          "confidence",
+          "netpnl",
+          "trades",
+          "winrate",
+          "maxdrawdown",
+          "profitfactor",
+          "expectancy",
+          "avgwin",
+          "avgloss",
+          "fees",
+          "elapsed",
+          "coveragemode",
+          "datasetsha256",
+          "configurationnamemeaning",
+          "lockedstoplossmeaning",
+          "stoplossmeaning"
+        ],
+        "rows": [
+          {
+            "strategy": "RSI",
+            "configurationname": "RSI_lockedsl0.8_def_c10",
+            "timeframe": "",
+            "lockedstoploss": "0.8",
+            "stoplosspercent": "10",
+            "tierlabel": "default",
+            "tier1target": "",
+            "tier2target": "",
+            "tier3target": "",
+            "confidence": "0.1",
+            "netpnl": "3.71",
+            "trades": "4",
+            "winrate": "100.00",
+            "maxdrawdown": "0.00",
+            "profitfactor": "",
+            "expectancy": "0.93",
+            "avgwin": "0.93",
+            "avgloss": "0.00",
+            "fees": "4.50",
+            "elapsed": "2.4",
+            "coveragemode": "configured_native_streams",
+            "datasetsha256": "ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048",
+            "configurationnamemeaning": "generated_trial_request",
+            "lockedstoplossmeaning": "canonical_baseline_magnitude",
+            "stoplossmeaning": "strategy_configuration_magnitude_before_trade_contract"
+          }
+        ]
+      },
+      "nullPrototypeRows": true,
+      "callbackError": null,
+      "fileReaderReads": [
+        {
+          "name": "mixed-headers.csv",
+          "bytes": 594,
+          "sha256": "29e8b78bcb39cfd16dc4dbda809b009aff78329fb806237cf577f0823e1708c0"
+        }
+      ],
+      "visibleError": "",
+      "data": {
+        "source": "Matrix Sweep · RSI",
+        "isMatrix": true,
+        "summary": {
+          "strategyName": "RSI",
+          "startDate": "—",
+          "endDate": "—",
+          "startBalance": 0,
+          "finalBalance": 0,
+          "netPnL": 3.71,
+          "netPnLPct": 0,
+          "totalTrades": 4,
+          "winners": 1,
+          "losers": 0,
+          "winRate": 100,
+          "profitFactor": null,
+          "avgWin": 0.93,
+          "avgLoss": 0,
+          "maxDrawdownPct": 0,
+          "losingStreak": 0,
+          "winningStreak": 0,
+          "totalFees": 0,
+          "configCount": 1,
+          "bestNetPnl": 3.71,
+          "bestStrategy": "RSI",
+          "bestParams": "Generated trial RSI_lockedsl0.8_def_c10 · TF N/A · Configured stop magnitude (before final trade contract) 10% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 10% · Coverage mode (supplied): configured_native_streams · Dataset receipt SHA-256 (supplied reference): ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048",
+          "worstNetPnl": 3.71,
+          "avgProfitFactor": null,
+          "profitableConfigs": 1
+        },
+        "configs": [
+          {
+            "rank": 1,
+            "strategy": "RSI",
+            "parameterFormat": "native",
+            "configurationName": "RSI_lockedsl0.8_def_c10",
+            "timeframe": null,
+            "stopLossPercent": 10,
+            "lockedStopLoss": 0.8,
+            "tierLabel": "default",
+            "tier1Target": null,
+            "tier2Target": null,
+            "tier3Target": null,
+            "stopLoss": null,
+            "takeProfit": null,
+            "confidence": 0.1,
+            "netPnl": 3.71,
+            "trades": 4,
+            "winRate": 100,
+            "maxDrawdown": 0,
+            "profitFactor": null,
+            "expectancy": 0.93,
+            "avgWin": 0.93,
+            "avgLoss": 0,
+            "fees": 4.5,
+            "elapsed": 2.4,
+            "coverageMode": "configured_native_streams",
+            "datasetSha256": "ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048",
+            "configurationNameMeaning": "generated_trial_request",
+            "lockedStopLossMeaning": "canonical_baseline_magnitude",
+            "stopLossMeaning": "strategy_configuration_magnitude_before_trade_contract"
+          }
+        ],
+        "trades": [],
+        "equityCurve": [],
+        "exitBreakdown": []
+      },
+      "savedJson": "{\"source\":\"Matrix Sweep · RSI\",\"isMatrix\":true,\"summary\":{\"strategyName\":\"RSI\",\"startDate\":\"—\",\"endDate\":\"—\",\"startBalance\":0,\"finalBalance\":0,\"netPnL\":3.71,\"netPnLPct\":0,\"totalTrades\":4,\"winners\":1,\"losers\":0,\"winRate\":100,\"profitFactor\":null,\"avgWin\":0.93,\"avgLoss\":0,\"maxDrawdownPct\":0,\"losingStreak\":0,\"winningStreak\":0,\"totalFees\":0,\"configCount\":1,\"bestNetPnl\":3.71,\"bestStrategy\":\"RSI\",\"bestParams\":\"Generated trial RSI_lockedsl0.8_def_c10 · TF N/A · Configured stop magnitude (before final trade contract) 10% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 10% · Coverage mode (supplied): configured_native_streams · Dataset receipt SHA-256 (supplied reference): ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048\",\"worstNetPnl\":3.71,\"avgProfitFactor\":null,\"profitableConfigs\":1},\"configs\":[{\"rank\":1,\"strategy\":\"RSI\",\"parameterFormat\":\"native\",\"configurationName\":\"RSI_lockedsl0.8_def_c10\",\"timeframe\":null,\"stopLossPercent\":10,\"lockedStopLoss\":0.8,\"tierLabel\":\"default\",\"tier1Target\":null,\"tier2Target\":null,\"tier3Target\":null,\"stopLoss\":null,\"takeProfit\":null,\"confidence\":0.1,\"netPnl\":3.71,\"trades\":4,\"winRate\":100,\"maxDrawdown\":0,\"profitFactor\":null,\"expectancy\":0.93,\"avgWin\":0.93,\"avgLoss\":0,\"fees\":4.5,\"elapsed\":2.4,\"coverageMode\":\"configured_native_streams\",\"datasetSha256\":\"ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048\",\"configurationNameMeaning\":\"generated_trial_request\",\"lockedStopLossMeaning\":\"canonical_baseline_magnitude\",\"stopLossMeaning\":\"strategy_configuration_magnitude_before_trade_contract\"}],\"trades\":[],\"equityCurve\":[],\"exitBreakdown\":[]}",
+      "savedRunList": [
+        {
+          "key": "run:1796171919450",
+          "name": "Matrix Sweep · RSI",
+          "date": "2026-12-02T00:38:39.450Z",
+          "trades": 4,
+          "pf": null,
+          "pnl": 3.71
+        }
+      ],
+      "writes": 2,
+      "render": {
+        "hashes": {
+          "metricsHtml": {
+            "sha256": "44375f22eb0c884e675287aedfed9149aa463587cd251e90d4a67fe8d7e18f0d",
+            "bytes": 1128
+          },
+          "overviewHtml": {
+            "sha256": "cd94b9165ce225f9c36499742ed0116fcecb1f28d4cdc2c8b9d5be991fd5884a",
+            "bytes": 2447
+          },
+          "tradesHtml": {
+            "sha256": "9649b5543491bbde7ad56a14d5f096fe6e00df00e322d8153aa1227a32ea0ed3",
+            "bytes": 1612
+          },
+          "analysisHtml": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          }
+        },
+        "panelTitles": [
+          "Top 10 Configs · Net P&L",
+          "Best measured generated trial",
+          "Top 10 Leaderboard"
+        ],
+        "parameters": [
+          {
+            "text": "Generated trial RSI_lockedsl0.8_def_c10 · TF N/A · Configured stop magnitude (before final trade contract) 10% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 10% · Coverage mode (supplied): configured_native_streams · Dataset receipt SHA-256 (supplied reference): ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048",
+            "html": "Generated trial RSI_lockedsl0.8_def_c10 · TF N/A · Configured stop magnitude (before final trade contract) 10% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 10% · Coverage mode (supplied): configured_native_streams · Dataset receipt SHA-256 (supplied reference): ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048",
+            "overviewOccurrences": 2,
+            "leaderboardOccurrences": 1
+          }
+        ]
+      },
+      "reopenMatchesSaved": true,
+      "reopenDataSha256": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9",
+      "reopenStorageWrites": 0,
+      "reopenRender": {
+        "hashes": {
+          "metricsHtml": {
+            "sha256": "44375f22eb0c884e675287aedfed9149aa463587cd251e90d4a67fe8d7e18f0d",
+            "bytes": 1128
+          },
+          "overviewHtml": {
+            "sha256": "cd94b9165ce225f9c36499742ed0116fcecb1f28d4cdc2c8b9d5be991fd5884a",
+            "bytes": 2447
+          },
+          "tradesHtml": {
+            "sha256": "9649b5543491bbde7ad56a14d5f096fe6e00df00e322d8153aa1227a32ea0ed3",
+            "bytes": 1612
+          },
+          "analysisHtml": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          }
+        },
+        "panelTitles": [
+          "Top 10 Configs · Net P&L",
+          "Best measured generated trial",
+          "Top 10 Leaderboard"
+        ],
+        "parameters": [
+          {
+            "text": "Generated trial RSI_lockedsl0.8_def_c10 · TF N/A · Configured stop magnitude (before final trade contract) 10% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 10% · Coverage mode (supplied): configured_native_streams · Dataset receipt SHA-256 (supplied reference): ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048",
+            "html": "Generated trial RSI_lockedsl0.8_def_c10 · TF N/A · Configured stop magnitude (before final trade contract) 10% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 10% · Coverage mode (supplied): configured_native_streams · Dataset receipt SHA-256 (supplied reference): ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048",
+            "overviewOccurrences": 2,
+            "leaderboardOccurrences": 1
+          }
+        ]
+      }
+    },
+    {
+      "version": "before",
+      "name": "missing-provenance",
+      "basis": "Synthetic native-shaped legacy projection; five metadata columns omitted.",
+      "inputSha256": "f21e0b7552d40b78bdc69218fc492d4d6b6c95e854baf735582bcf9cb27ebc1e",
+      "inputBytes": 386,
+      "parsed": {
+        "format": "matrix",
+        "headers": [
+          "strategy",
+          "configurationname",
+          "timeframe",
+          "lockedstoploss",
+          "stoplosspercent",
+          "tierlabel",
+          "tier1target",
+          "tier2target",
+          "tier3target",
+          "confidence",
+          "netpnl",
+          "trades",
+          "winrate",
+          "maxdrawdown",
+          "profitfactor",
+          "expectancy",
+          "avgwin",
+          "avgloss",
+          "fees",
+          "elapsed"
+        ],
+        "rows": [
+          {
+            "strategy": "RSI",
+            "configurationname": "RSI_lockedsl0.8_def_c10",
+            "timeframe": "",
+            "lockedstoploss": "0.8",
+            "stoplosspercent": "10",
+            "tierlabel": "default",
+            "tier1target": "",
+            "tier2target": "",
+            "tier3target": "",
+            "confidence": "0.1",
+            "netpnl": "3.71",
+            "trades": "4",
+            "winrate": "100.00",
+            "maxdrawdown": "0.00",
+            "profitfactor": "",
+            "expectancy": "0.93",
+            "avgwin": "0.93",
+            "avgloss": "0.00",
+            "fees": "4.50",
+            "elapsed": "2.4"
+          }
+        ]
+      },
+      "nullPrototypeRows": true,
+      "callbackError": null,
+      "fileReaderReads": [
+        {
+          "name": "missing-provenance.csv",
+          "bytes": 386,
+          "sha256": "f21e0b7552d40b78bdc69218fc492d4d6b6c95e854baf735582bcf9cb27ebc1e"
+        }
+      ],
+      "visibleError": "",
+      "data": {
+        "source": "Matrix Sweep · RSI",
+        "isMatrix": true,
+        "summary": {
+          "strategyName": "RSI",
+          "startDate": "—",
+          "endDate": "—",
+          "startBalance": 0,
+          "finalBalance": 0,
+          "netPnL": 3.71,
+          "netPnLPct": 0,
+          "totalTrades": 4,
+          "winners": 1,
+          "losers": 0,
+          "winRate": 100,
+          "profitFactor": null,
+          "avgWin": 0.93,
+          "avgLoss": 0,
+          "maxDrawdownPct": 0,
+          "losingStreak": 0,
+          "winningStreak": 0,
+          "totalFees": 0,
+          "configCount": 1,
+          "bestNetPnl": 3.71,
+          "bestStrategy": "RSI",
+          "bestParams": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+          "worstNetPnl": 3.71,
+          "avgProfitFactor": null,
+          "profitableConfigs": 1
+        },
+        "configs": [
+          {
+            "rank": 1,
+            "strategy": "RSI",
+            "parameterFormat": "native",
+            "configurationName": "RSI_lockedsl0.8_def_c10",
+            "timeframe": null,
+            "stopLossPercent": 10,
+            "lockedStopLoss": 0.8,
+            "tierLabel": "default",
+            "tier1Target": null,
+            "tier2Target": null,
+            "tier3Target": null,
+            "stopLoss": null,
+            "takeProfit": null,
+            "confidence": 0.1,
+            "netPnl": 3.71,
+            "trades": 4,
+            "winRate": 100,
+            "maxDrawdown": 0,
+            "profitFactor": null,
+            "expectancy": 0.93,
+            "avgWin": 0.93,
+            "avgLoss": 0,
+            "fees": 4.5,
+            "elapsed": 2.4
+          }
+        ],
+        "trades": [],
+        "equityCurve": [],
+        "exitBreakdown": []
+      },
+      "savedJson": "{\"source\":\"Matrix Sweep · RSI\",\"isMatrix\":true,\"summary\":{\"strategyName\":\"RSI\",\"startDate\":\"—\",\"endDate\":\"—\",\"startBalance\":0,\"finalBalance\":0,\"netPnL\":3.71,\"netPnLPct\":0,\"totalTrades\":4,\"winners\":1,\"losers\":0,\"winRate\":100,\"profitFactor\":null,\"avgWin\":0.93,\"avgLoss\":0,\"maxDrawdownPct\":0,\"losingStreak\":0,\"winningStreak\":0,\"totalFees\":0,\"configCount\":1,\"bestNetPnl\":3.71,\"bestStrategy\":\"RSI\",\"bestParams\":\"Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%\",\"worstNetPnl\":3.71,\"avgProfitFactor\":null,\"profitableConfigs\":1},\"configs\":[{\"rank\":1,\"strategy\":\"RSI\",\"parameterFormat\":\"native\",\"configurationName\":\"RSI_lockedsl0.8_def_c10\",\"timeframe\":null,\"stopLossPercent\":10,\"lockedStopLoss\":0.8,\"tierLabel\":\"default\",\"tier1Target\":null,\"tier2Target\":null,\"tier3Target\":null,\"stopLoss\":null,\"takeProfit\":null,\"confidence\":0.1,\"netPnl\":3.71,\"trades\":4,\"winRate\":100,\"maxDrawdown\":0,\"profitFactor\":null,\"expectancy\":0.93,\"avgWin\":0.93,\"avgLoss\":0,\"fees\":4.5,\"elapsed\":2.4}],\"trades\":[],\"equityCurve\":[],\"exitBreakdown\":[]}",
+      "savedRunList": [
+        {
+          "key": "run:1796171919456",
+          "name": "Matrix Sweep · RSI",
+          "date": "2026-12-02T00:38:39.456Z",
+          "trades": 4,
+          "pf": null,
+          "pnl": 3.71
+        }
+      ],
+      "writes": 2,
+      "render": {
+        "hashes": {
+          "metricsHtml": {
+            "sha256": "44375f22eb0c884e675287aedfed9149aa463587cd251e90d4a67fe8d7e18f0d",
+            "bytes": 1128
+          },
+          "overviewHtml": {
+            "sha256": "ea770ab86f2ab94f43b7e51ef6f78fb8a4995a4e09586bf917c366c3ff6c3ca7",
+            "bytes": 1939
+          },
+          "tradesHtml": {
+            "sha256": "6edacebc302b9826586be7b6f464949fffaf6bde09f509dd887300369309e3db",
+            "bytes": 1367
+          },
+          "analysisHtml": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          }
+        },
+        "panelTitles": [
+          "Top 10 Configs · Net P&L",
+          "Best Config",
+          "Top 10 Leaderboard"
+        ],
+        "parameters": [
+          {
+            "text": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "html": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "overviewOccurrences": 2,
+            "leaderboardOccurrences": 1
+          }
+        ]
+      },
+      "reopenMatchesSaved": true,
+      "reopenDataSha256": "cedbcca11fc8b7e45513f50b6cfcdcd58353bb196f11164e2f2b1b003a72b891",
+      "reopenStorageWrites": 0,
+      "reopenRender": {
+        "hashes": {
+          "metricsHtml": {
+            "sha256": "44375f22eb0c884e675287aedfed9149aa463587cd251e90d4a67fe8d7e18f0d",
+            "bytes": 1128
+          },
+          "overviewHtml": {
+            "sha256": "ea770ab86f2ab94f43b7e51ef6f78fb8a4995a4e09586bf917c366c3ff6c3ca7",
+            "bytes": 1939
+          },
+          "tradesHtml": {
+            "sha256": "6edacebc302b9826586be7b6f464949fffaf6bde09f509dd887300369309e3db",
+            "bytes": 1367
+          },
+          "analysisHtml": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          }
+        },
+        "panelTitles": [
+          "Top 10 Configs · Net P&L",
+          "Best Config",
+          "Top 10 Leaderboard"
+        ],
+        "parameters": [
+          {
+            "text": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "html": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "overviewOccurrences": 2,
+            "leaderboardOccurrences": 1
+          }
+        ]
+      }
+    },
+    {
+      "version": "after",
+      "name": "missing-provenance",
+      "basis": "Synthetic native-shaped legacy projection; five metadata columns omitted.",
+      "inputSha256": "f21e0b7552d40b78bdc69218fc492d4d6b6c95e854baf735582bcf9cb27ebc1e",
+      "inputBytes": 386,
+      "parsed": {
+        "format": "matrix",
+        "headers": [
+          "strategy",
+          "configurationname",
+          "timeframe",
+          "lockedstoploss",
+          "stoplosspercent",
+          "tierlabel",
+          "tier1target",
+          "tier2target",
+          "tier3target",
+          "confidence",
+          "netpnl",
+          "trades",
+          "winrate",
+          "maxdrawdown",
+          "profitfactor",
+          "expectancy",
+          "avgwin",
+          "avgloss",
+          "fees",
+          "elapsed"
+        ],
+        "rows": [
+          {
+            "strategy": "RSI",
+            "configurationname": "RSI_lockedsl0.8_def_c10",
+            "timeframe": "",
+            "lockedstoploss": "0.8",
+            "stoplosspercent": "10",
+            "tierlabel": "default",
+            "tier1target": "",
+            "tier2target": "",
+            "tier3target": "",
+            "confidence": "0.1",
+            "netpnl": "3.71",
+            "trades": "4",
+            "winrate": "100.00",
+            "maxdrawdown": "0.00",
+            "profitfactor": "",
+            "expectancy": "0.93",
+            "avgwin": "0.93",
+            "avgloss": "0.00",
+            "fees": "4.50",
+            "elapsed": "2.4"
+          }
+        ]
+      },
+      "nullPrototypeRows": true,
+      "callbackError": null,
+      "fileReaderReads": [
+        {
+          "name": "missing-provenance.csv",
+          "bytes": 386,
+          "sha256": "f21e0b7552d40b78bdc69218fc492d4d6b6c95e854baf735582bcf9cb27ebc1e"
+        }
+      ],
+      "visibleError": "",
+      "data": {
+        "source": "Matrix Sweep · RSI",
+        "isMatrix": true,
+        "summary": {
+          "strategyName": "RSI",
+          "startDate": "—",
+          "endDate": "—",
+          "startBalance": 0,
+          "finalBalance": 0,
+          "netPnL": 3.71,
+          "netPnLPct": 0,
+          "totalTrades": 4,
+          "winners": 1,
+          "losers": 0,
+          "winRate": 100,
+          "profitFactor": null,
+          "avgWin": 0.93,
+          "avgLoss": 0,
+          "maxDrawdownPct": 0,
+          "losingStreak": 0,
+          "winningStreak": 0,
+          "totalFees": 0,
+          "configCount": 1,
+          "bestNetPnl": 3.71,
+          "bestStrategy": "RSI",
+          "bestParams": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+          "worstNetPnl": 3.71,
+          "avgProfitFactor": null,
+          "profitableConfigs": 1
+        },
+        "configs": [
+          {
+            "rank": 1,
+            "strategy": "RSI",
+            "parameterFormat": "native",
+            "configurationName": "RSI_lockedsl0.8_def_c10",
+            "timeframe": null,
+            "stopLossPercent": 10,
+            "lockedStopLoss": 0.8,
+            "tierLabel": "default",
+            "tier1Target": null,
+            "tier2Target": null,
+            "tier3Target": null,
+            "stopLoss": null,
+            "takeProfit": null,
+            "confidence": 0.1,
+            "netPnl": 3.71,
+            "trades": 4,
+            "winRate": 100,
+            "maxDrawdown": 0,
+            "profitFactor": null,
+            "expectancy": 0.93,
+            "avgWin": 0.93,
+            "avgLoss": 0,
+            "fees": 4.5,
+            "elapsed": 2.4
+          }
+        ],
+        "trades": [],
+        "equityCurve": [],
+        "exitBreakdown": []
+      },
+      "savedJson": "{\"source\":\"Matrix Sweep · RSI\",\"isMatrix\":true,\"summary\":{\"strategyName\":\"RSI\",\"startDate\":\"—\",\"endDate\":\"—\",\"startBalance\":0,\"finalBalance\":0,\"netPnL\":3.71,\"netPnLPct\":0,\"totalTrades\":4,\"winners\":1,\"losers\":0,\"winRate\":100,\"profitFactor\":null,\"avgWin\":0.93,\"avgLoss\":0,\"maxDrawdownPct\":0,\"losingStreak\":0,\"winningStreak\":0,\"totalFees\":0,\"configCount\":1,\"bestNetPnl\":3.71,\"bestStrategy\":\"RSI\",\"bestParams\":\"Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%\",\"worstNetPnl\":3.71,\"avgProfitFactor\":null,\"profitableConfigs\":1},\"configs\":[{\"rank\":1,\"strategy\":\"RSI\",\"parameterFormat\":\"native\",\"configurationName\":\"RSI_lockedsl0.8_def_c10\",\"timeframe\":null,\"stopLossPercent\":10,\"lockedStopLoss\":0.8,\"tierLabel\":\"default\",\"tier1Target\":null,\"tier2Target\":null,\"tier3Target\":null,\"stopLoss\":null,\"takeProfit\":null,\"confidence\":0.1,\"netPnl\":3.71,\"trades\":4,\"winRate\":100,\"maxDrawdown\":0,\"profitFactor\":null,\"expectancy\":0.93,\"avgWin\":0.93,\"avgLoss\":0,\"fees\":4.5,\"elapsed\":2.4}],\"trades\":[],\"equityCurve\":[],\"exitBreakdown\":[]}",
+      "savedRunList": [
+        {
+          "key": "run:1796171919460",
+          "name": "Matrix Sweep · RSI",
+          "date": "2026-12-02T00:38:39.460Z",
+          "trades": 4,
+          "pf": null,
+          "pnl": 3.71
+        }
+      ],
+      "writes": 2,
+      "render": {
+        "hashes": {
+          "metricsHtml": {
+            "sha256": "44375f22eb0c884e675287aedfed9149aa463587cd251e90d4a67fe8d7e18f0d",
+            "bytes": 1128
+          },
+          "overviewHtml": {
+            "sha256": "ea770ab86f2ab94f43b7e51ef6f78fb8a4995a4e09586bf917c366c3ff6c3ca7",
+            "bytes": 1939
+          },
+          "tradesHtml": {
+            "sha256": "6edacebc302b9826586be7b6f464949fffaf6bde09f509dd887300369309e3db",
+            "bytes": 1367
+          },
+          "analysisHtml": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          }
+        },
+        "panelTitles": [
+          "Top 10 Configs · Net P&L",
+          "Best Config",
+          "Top 10 Leaderboard"
+        ],
+        "parameters": [
+          {
+            "text": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "html": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "overviewOccurrences": 2,
+            "leaderboardOccurrences": 1
+          }
+        ]
+      },
+      "reopenMatchesSaved": true,
+      "reopenDataSha256": "cedbcca11fc8b7e45513f50b6cfcdcd58353bb196f11164e2f2b1b003a72b891",
+      "reopenStorageWrites": 0,
+      "reopenRender": {
+        "hashes": {
+          "metricsHtml": {
+            "sha256": "44375f22eb0c884e675287aedfed9149aa463587cd251e90d4a67fe8d7e18f0d",
+            "bytes": 1128
+          },
+          "overviewHtml": {
+            "sha256": "ea770ab86f2ab94f43b7e51ef6f78fb8a4995a4e09586bf917c366c3ff6c3ca7",
+            "bytes": 1939
+          },
+          "tradesHtml": {
+            "sha256": "6edacebc302b9826586be7b6f464949fffaf6bde09f509dd887300369309e3db",
+            "bytes": 1367
+          },
+          "analysisHtml": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          }
+        },
+        "panelTitles": [
+          "Top 10 Configs · Net P&L",
+          "Best Config",
+          "Top 10 Leaderboard"
+        ],
+        "parameters": [
+          {
+            "text": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "html": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "overviewOccurrences": 2,
+            "leaderboardOccurrences": 1
+          }
+        ]
+      }
+    },
+    {
+      "version": "before",
+      "name": "empty-provenance",
+      "basis": "Synthetic explicit empty metadata cells; columns remain supplied.",
+      "inputSha256": "bb35343374e5d50b56dbc8ba69dd20880d0099eb8a18d4ca23ee2a3fb4436e2e",
+      "inputBytes": 501,
+      "parsed": {
+        "format": "matrix",
+        "headers": [
+          "strategy",
+          "configurationname",
+          "timeframe",
+          "lockedstoploss",
+          "stoplosspercent",
+          "tierlabel",
+          "tier1target",
+          "tier2target",
+          "tier3target",
+          "confidence",
+          "netpnl",
+          "trades",
+          "winrate",
+          "maxdrawdown",
+          "profitfactor",
+          "expectancy",
+          "avgwin",
+          "avgloss",
+          "fees",
+          "elapsed",
+          "coveragemode",
+          "datasetsha256",
+          "configurationnamemeaning",
+          "lockedstoplossmeaning",
+          "stoplossmeaning"
+        ],
+        "rows": [
+          {
+            "strategy": "RSI",
+            "configurationname": "RSI_lockedsl0.8_def_c10",
+            "timeframe": "",
+            "lockedstoploss": "0.8",
+            "stoplosspercent": "10",
+            "tierlabel": "default",
+            "tier1target": "",
+            "tier2target": "",
+            "tier3target": "",
+            "confidence": "0.1",
+            "netpnl": "3.71",
+            "trades": "4",
+            "winrate": "100.00",
+            "maxdrawdown": "0.00",
+            "profitfactor": "",
+            "expectancy": "0.93",
+            "avgwin": "0.93",
+            "avgloss": "0.00",
+            "fees": "4.50",
+            "elapsed": "2.4",
+            "coveragemode": "",
+            "datasetsha256": "",
+            "configurationnamemeaning": "",
+            "lockedstoplossmeaning": "",
+            "stoplossmeaning": ""
+          }
+        ]
+      },
+      "nullPrototypeRows": true,
+      "callbackError": null,
+      "fileReaderReads": [
+        {
+          "name": "empty-provenance.csv",
+          "bytes": 501,
+          "sha256": "bb35343374e5d50b56dbc8ba69dd20880d0099eb8a18d4ca23ee2a3fb4436e2e"
+        }
+      ],
+      "visibleError": "",
+      "data": {
+        "source": "Matrix Sweep · RSI",
+        "isMatrix": true,
+        "summary": {
+          "strategyName": "RSI",
+          "startDate": "—",
+          "endDate": "—",
+          "startBalance": 0,
+          "finalBalance": 0,
+          "netPnL": 3.71,
+          "netPnLPct": 0,
+          "totalTrades": 4,
+          "winners": 1,
+          "losers": 0,
+          "winRate": 100,
+          "profitFactor": null,
+          "avgWin": 0.93,
+          "avgLoss": 0,
+          "maxDrawdownPct": 0,
+          "losingStreak": 0,
+          "winningStreak": 0,
+          "totalFees": 0,
+          "configCount": 1,
+          "bestNetPnl": 3.71,
+          "bestStrategy": "RSI",
+          "bestParams": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+          "worstNetPnl": 3.71,
+          "avgProfitFactor": null,
+          "profitableConfigs": 1
+        },
+        "configs": [
+          {
+            "rank": 1,
+            "strategy": "RSI",
+            "parameterFormat": "native",
+            "configurationName": "RSI_lockedsl0.8_def_c10",
+            "timeframe": null,
+            "stopLossPercent": 10,
+            "lockedStopLoss": 0.8,
+            "tierLabel": "default",
+            "tier1Target": null,
+            "tier2Target": null,
+            "tier3Target": null,
+            "stopLoss": null,
+            "takeProfit": null,
+            "confidence": 0.1,
+            "netPnl": 3.71,
+            "trades": 4,
+            "winRate": 100,
+            "maxDrawdown": 0,
+            "profitFactor": null,
+            "expectancy": 0.93,
+            "avgWin": 0.93,
+            "avgLoss": 0,
+            "fees": 4.5,
+            "elapsed": 2.4
+          }
+        ],
+        "trades": [],
+        "equityCurve": [],
+        "exitBreakdown": []
+      },
+      "savedJson": "{\"source\":\"Matrix Sweep · RSI\",\"isMatrix\":true,\"summary\":{\"strategyName\":\"RSI\",\"startDate\":\"—\",\"endDate\":\"—\",\"startBalance\":0,\"finalBalance\":0,\"netPnL\":3.71,\"netPnLPct\":0,\"totalTrades\":4,\"winners\":1,\"losers\":0,\"winRate\":100,\"profitFactor\":null,\"avgWin\":0.93,\"avgLoss\":0,\"maxDrawdownPct\":0,\"losingStreak\":0,\"winningStreak\":0,\"totalFees\":0,\"configCount\":1,\"bestNetPnl\":3.71,\"bestStrategy\":\"RSI\",\"bestParams\":\"Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%\",\"worstNetPnl\":3.71,\"avgProfitFactor\":null,\"profitableConfigs\":1},\"configs\":[{\"rank\":1,\"strategy\":\"RSI\",\"parameterFormat\":\"native\",\"configurationName\":\"RSI_lockedsl0.8_def_c10\",\"timeframe\":null,\"stopLossPercent\":10,\"lockedStopLoss\":0.8,\"tierLabel\":\"default\",\"tier1Target\":null,\"tier2Target\":null,\"tier3Target\":null,\"stopLoss\":null,\"takeProfit\":null,\"confidence\":0.1,\"netPnl\":3.71,\"trades\":4,\"winRate\":100,\"maxDrawdown\":0,\"profitFactor\":null,\"expectancy\":0.93,\"avgWin\":0.93,\"avgLoss\":0,\"fees\":4.5,\"elapsed\":2.4}],\"trades\":[],\"equityCurve\":[],\"exitBreakdown\":[]}",
+      "savedRunList": [
+        {
+          "key": "run:1796171919464",
+          "name": "Matrix Sweep · RSI",
+          "date": "2026-12-02T00:38:39.464Z",
+          "trades": 4,
+          "pf": null,
+          "pnl": 3.71
+        }
+      ],
+      "writes": 2,
+      "render": {
+        "hashes": {
+          "metricsHtml": {
+            "sha256": "44375f22eb0c884e675287aedfed9149aa463587cd251e90d4a67fe8d7e18f0d",
+            "bytes": 1128
+          },
+          "overviewHtml": {
+            "sha256": "ea770ab86f2ab94f43b7e51ef6f78fb8a4995a4e09586bf917c366c3ff6c3ca7",
+            "bytes": 1939
+          },
+          "tradesHtml": {
+            "sha256": "6edacebc302b9826586be7b6f464949fffaf6bde09f509dd887300369309e3db",
+            "bytes": 1367
+          },
+          "analysisHtml": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          }
+        },
+        "panelTitles": [
+          "Top 10 Configs · Net P&L",
+          "Best Config",
+          "Top 10 Leaderboard"
+        ],
+        "parameters": [
+          {
+            "text": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "html": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "overviewOccurrences": 2,
+            "leaderboardOccurrences": 1
+          }
+        ]
+      },
+      "reopenMatchesSaved": true,
+      "reopenDataSha256": "cedbcca11fc8b7e45513f50b6cfcdcd58353bb196f11164e2f2b1b003a72b891",
+      "reopenStorageWrites": 0,
+      "reopenRender": {
+        "hashes": {
+          "metricsHtml": {
+            "sha256": "44375f22eb0c884e675287aedfed9149aa463587cd251e90d4a67fe8d7e18f0d",
+            "bytes": 1128
+          },
+          "overviewHtml": {
+            "sha256": "ea770ab86f2ab94f43b7e51ef6f78fb8a4995a4e09586bf917c366c3ff6c3ca7",
+            "bytes": 1939
+          },
+          "tradesHtml": {
+            "sha256": "6edacebc302b9826586be7b6f464949fffaf6bde09f509dd887300369309e3db",
+            "bytes": 1367
+          },
+          "analysisHtml": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          }
+        },
+        "panelTitles": [
+          "Top 10 Configs · Net P&L",
+          "Best Config",
+          "Top 10 Leaderboard"
+        ],
+        "parameters": [
+          {
+            "text": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "html": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "overviewOccurrences": 2,
+            "leaderboardOccurrences": 1
+          }
+        ]
+      }
+    },
+    {
+      "version": "after",
+      "name": "empty-provenance",
+      "basis": "Synthetic explicit empty metadata cells; columns remain supplied.",
+      "inputSha256": "bb35343374e5d50b56dbc8ba69dd20880d0099eb8a18d4ca23ee2a3fb4436e2e",
+      "inputBytes": 501,
+      "parsed": {
+        "format": "matrix",
+        "headers": [
+          "strategy",
+          "configurationname",
+          "timeframe",
+          "lockedstoploss",
+          "stoplosspercent",
+          "tierlabel",
+          "tier1target",
+          "tier2target",
+          "tier3target",
+          "confidence",
+          "netpnl",
+          "trades",
+          "winrate",
+          "maxdrawdown",
+          "profitfactor",
+          "expectancy",
+          "avgwin",
+          "avgloss",
+          "fees",
+          "elapsed",
+          "coveragemode",
+          "datasetsha256",
+          "configurationnamemeaning",
+          "lockedstoplossmeaning",
+          "stoplossmeaning"
+        ],
+        "rows": [
+          {
+            "strategy": "RSI",
+            "configurationname": "RSI_lockedsl0.8_def_c10",
+            "timeframe": "",
+            "lockedstoploss": "0.8",
+            "stoplosspercent": "10",
+            "tierlabel": "default",
+            "tier1target": "",
+            "tier2target": "",
+            "tier3target": "",
+            "confidence": "0.1",
+            "netpnl": "3.71",
+            "trades": "4",
+            "winrate": "100.00",
+            "maxdrawdown": "0.00",
+            "profitfactor": "",
+            "expectancy": "0.93",
+            "avgwin": "0.93",
+            "avgloss": "0.00",
+            "fees": "4.50",
+            "elapsed": "2.4",
+            "coveragemode": "",
+            "datasetsha256": "",
+            "configurationnamemeaning": "",
+            "lockedstoplossmeaning": "",
+            "stoplossmeaning": ""
+          }
+        ]
+      },
+      "nullPrototypeRows": true,
+      "callbackError": null,
+      "fileReaderReads": [
+        {
+          "name": "empty-provenance.csv",
+          "bytes": 501,
+          "sha256": "bb35343374e5d50b56dbc8ba69dd20880d0099eb8a18d4ca23ee2a3fb4436e2e"
+        }
+      ],
+      "visibleError": "",
+      "data": {
+        "source": "Matrix Sweep · RSI",
+        "isMatrix": true,
+        "summary": {
+          "strategyName": "RSI",
+          "startDate": "—",
+          "endDate": "—",
+          "startBalance": 0,
+          "finalBalance": 0,
+          "netPnL": 3.71,
+          "netPnLPct": 0,
+          "totalTrades": 4,
+          "winners": 1,
+          "losers": 0,
+          "winRate": 100,
+          "profitFactor": null,
+          "avgWin": 0.93,
+          "avgLoss": 0,
+          "maxDrawdownPct": 0,
+          "losingStreak": 0,
+          "winningStreak": 0,
+          "totalFees": 0,
+          "configCount": 1,
+          "bestNetPnl": 3.71,
+          "bestStrategy": "RSI",
+          "bestParams": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+          "worstNetPnl": 3.71,
+          "avgProfitFactor": null,
+          "profitableConfigs": 1
+        },
+        "configs": [
+          {
+            "rank": 1,
+            "strategy": "RSI",
+            "parameterFormat": "native",
+            "configurationName": "RSI_lockedsl0.8_def_c10",
+            "timeframe": null,
+            "stopLossPercent": 10,
+            "lockedStopLoss": 0.8,
+            "tierLabel": "default",
+            "tier1Target": null,
+            "tier2Target": null,
+            "tier3Target": null,
+            "stopLoss": null,
+            "takeProfit": null,
+            "confidence": 0.1,
+            "netPnl": 3.71,
+            "trades": 4,
+            "winRate": 100,
+            "maxDrawdown": 0,
+            "profitFactor": null,
+            "expectancy": 0.93,
+            "avgWin": 0.93,
+            "avgLoss": 0,
+            "fees": 4.5,
+            "elapsed": 2.4,
+            "coverageMode": "",
+            "datasetSha256": "",
+            "configurationNameMeaning": "",
+            "lockedStopLossMeaning": "",
+            "stopLossMeaning": ""
+          }
+        ],
+        "trades": [],
+        "equityCurve": [],
+        "exitBreakdown": []
+      },
+      "savedJson": "{\"source\":\"Matrix Sweep · RSI\",\"isMatrix\":true,\"summary\":{\"strategyName\":\"RSI\",\"startDate\":\"—\",\"endDate\":\"—\",\"startBalance\":0,\"finalBalance\":0,\"netPnL\":3.71,\"netPnLPct\":0,\"totalTrades\":4,\"winners\":1,\"losers\":0,\"winRate\":100,\"profitFactor\":null,\"avgWin\":0.93,\"avgLoss\":0,\"maxDrawdownPct\":0,\"losingStreak\":0,\"winningStreak\":0,\"totalFees\":0,\"configCount\":1,\"bestNetPnl\":3.71,\"bestStrategy\":\"RSI\",\"bestParams\":\"Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%\",\"worstNetPnl\":3.71,\"avgProfitFactor\":null,\"profitableConfigs\":1},\"configs\":[{\"rank\":1,\"strategy\":\"RSI\",\"parameterFormat\":\"native\",\"configurationName\":\"RSI_lockedsl0.8_def_c10\",\"timeframe\":null,\"stopLossPercent\":10,\"lockedStopLoss\":0.8,\"tierLabel\":\"default\",\"tier1Target\":null,\"tier2Target\":null,\"tier3Target\":null,\"stopLoss\":null,\"takeProfit\":null,\"confidence\":0.1,\"netPnl\":3.71,\"trades\":4,\"winRate\":100,\"maxDrawdown\":0,\"profitFactor\":null,\"expectancy\":0.93,\"avgWin\":0.93,\"avgLoss\":0,\"fees\":4.5,\"elapsed\":2.4,\"coverageMode\":\"\",\"datasetSha256\":\"\",\"configurationNameMeaning\":\"\",\"lockedStopLossMeaning\":\"\",\"stopLossMeaning\":\"\"}],\"trades\":[],\"equityCurve\":[],\"exitBreakdown\":[]}",
+      "savedRunList": [
+        {
+          "key": "run:1796171919468",
+          "name": "Matrix Sweep · RSI",
+          "date": "2026-12-02T00:38:39.468Z",
+          "trades": 4,
+          "pf": null,
+          "pnl": 3.71
+        }
+      ],
+      "writes": 2,
+      "render": {
+        "hashes": {
+          "metricsHtml": {
+            "sha256": "44375f22eb0c884e675287aedfed9149aa463587cd251e90d4a67fe8d7e18f0d",
+            "bytes": 1128
+          },
+          "overviewHtml": {
+            "sha256": "ea770ab86f2ab94f43b7e51ef6f78fb8a4995a4e09586bf917c366c3ff6c3ca7",
+            "bytes": 1939
+          },
+          "tradesHtml": {
+            "sha256": "6edacebc302b9826586be7b6f464949fffaf6bde09f509dd887300369309e3db",
+            "bytes": 1367
+          },
+          "analysisHtml": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          }
+        },
+        "panelTitles": [
+          "Top 10 Configs · Net P&L",
+          "Best Config",
+          "Top 10 Leaderboard"
+        ],
+        "parameters": [
+          {
+            "text": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "html": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "overviewOccurrences": 2,
+            "leaderboardOccurrences": 1
+          }
+        ]
+      },
+      "reopenMatchesSaved": true,
+      "reopenDataSha256": "f11142bebb6bfbddd2e43d0cfbe88952bbe6c8c48ad29c6d494d681e0c07bfcd",
+      "reopenStorageWrites": 0,
+      "reopenRender": {
+        "hashes": {
+          "metricsHtml": {
+            "sha256": "44375f22eb0c884e675287aedfed9149aa463587cd251e90d4a67fe8d7e18f0d",
+            "bytes": 1128
+          },
+          "overviewHtml": {
+            "sha256": "ea770ab86f2ab94f43b7e51ef6f78fb8a4995a4e09586bf917c366c3ff6c3ca7",
+            "bytes": 1939
+          },
+          "tradesHtml": {
+            "sha256": "6edacebc302b9826586be7b6f464949fffaf6bde09f509dd887300369309e3db",
+            "bytes": 1367
+          },
+          "analysisHtml": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          }
+        },
+        "panelTitles": [
+          "Top 10 Configs · Net P&L",
+          "Best Config",
+          "Top 10 Leaderboard"
+        ],
+        "parameters": [
+          {
+            "text": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "html": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "overviewOccurrences": 2,
+            "leaderboardOccurrences": 1
+          }
+        ]
+      }
+    },
+    {
+      "version": "before",
+      "name": "unknown-provenance",
+      "basis": "Synthetic unknown and near-match tokens with quoted separators, whitespace, newline and HTML metacharacters.",
+      "inputSha256": "404ecf7a3f3b2cf33d38b2d09833951885e87b96062ebe6ad2a019ada002ab8b",
+      "inputBytes": 704,
+      "parsed": {
+        "format": "matrix",
+        "headers": [
+          "strategy",
+          "configurationname",
+          "timeframe",
+          "lockedstoploss",
+          "stoplosspercent",
+          "tierlabel",
+          "tier1target",
+          "tier2target",
+          "tier3target",
+          "confidence",
+          "netpnl",
+          "trades",
+          "winrate",
+          "maxdrawdown",
+          "profitfactor",
+          "expectancy",
+          "avgwin",
+          "avgloss",
+          "fees",
+          "elapsed",
+          "coveragemode",
+          "datasetsha256",
+          "configurationnamemeaning",
+          "lockedstoplossmeaning",
+          "stoplossmeaning"
+        ],
+        "rows": [
+          {
+            "strategy": "RSI",
+            "configurationname": "RSI_lockedsl0.8_def_c10",
+            "timeframe": "",
+            "lockedstoploss": "0.8",
+            "stoplosspercent": "10",
+            "tierlabel": "default",
+            "tier1target": "",
+            "tier2target": "",
+            "tier3target": "",
+            "confidence": "0.1",
+            "netpnl": "3.71",
+            "trades": "4",
+            "winrate": "100.00",
+            "maxdrawdown": "0.00",
+            "profitfactor": "",
+            "expectancy": "0.93",
+            "avgwin": "0.93",
+            "avgloss": "0.00",
+            "fees": "4.50",
+            "elapsed": "2.4",
+            "coveragemode": "  synthetic mode, <cover>&\"'\t\nkept  ",
+            "datasetsha256": "  supplied-reference,<digest>&\"'\nend  ",
+            "configurationnamemeaning": "generated_trial_request ",
+            "lockedstoplossmeaning": "CANONICAL_BASELINE_MAGNITUDE",
+            "stoplossmeaning": "strategy_configuration_magnitude_before_trade_contract<unknown>&\"'\n tail  "
+          }
+        ]
+      },
+      "nullPrototypeRows": true,
+      "callbackError": null,
+      "fileReaderReads": [
+        {
+          "name": "unknown-provenance.csv",
+          "bytes": 704,
+          "sha256": "404ecf7a3f3b2cf33d38b2d09833951885e87b96062ebe6ad2a019ada002ab8b"
+        }
+      ],
+      "visibleError": "",
+      "data": {
+        "source": "Matrix Sweep · RSI",
+        "isMatrix": true,
+        "summary": {
+          "strategyName": "RSI",
+          "startDate": "—",
+          "endDate": "—",
+          "startBalance": 0,
+          "finalBalance": 0,
+          "netPnL": 3.71,
+          "netPnLPct": 0,
+          "totalTrades": 4,
+          "winners": 1,
+          "losers": 0,
+          "winRate": 100,
+          "profitFactor": null,
+          "avgWin": 0.93,
+          "avgLoss": 0,
+          "maxDrawdownPct": 0,
+          "losingStreak": 0,
+          "winningStreak": 0,
+          "totalFees": 0,
+          "configCount": 1,
+          "bestNetPnl": 3.71,
+          "bestStrategy": "RSI",
+          "bestParams": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+          "worstNetPnl": 3.71,
+          "avgProfitFactor": null,
+          "profitableConfigs": 1
+        },
+        "configs": [
+          {
+            "rank": 1,
+            "strategy": "RSI",
+            "parameterFormat": "native",
+            "configurationName": "RSI_lockedsl0.8_def_c10",
+            "timeframe": null,
+            "stopLossPercent": 10,
+            "lockedStopLoss": 0.8,
+            "tierLabel": "default",
+            "tier1Target": null,
+            "tier2Target": null,
+            "tier3Target": null,
+            "stopLoss": null,
+            "takeProfit": null,
+            "confidence": 0.1,
+            "netPnl": 3.71,
+            "trades": 4,
+            "winRate": 100,
+            "maxDrawdown": 0,
+            "profitFactor": null,
+            "expectancy": 0.93,
+            "avgWin": 0.93,
+            "avgLoss": 0,
+            "fees": 4.5,
+            "elapsed": 2.4
+          }
+        ],
+        "trades": [],
+        "equityCurve": [],
+        "exitBreakdown": []
+      },
+      "savedJson": "{\"source\":\"Matrix Sweep · RSI\",\"isMatrix\":true,\"summary\":{\"strategyName\":\"RSI\",\"startDate\":\"—\",\"endDate\":\"—\",\"startBalance\":0,\"finalBalance\":0,\"netPnL\":3.71,\"netPnLPct\":0,\"totalTrades\":4,\"winners\":1,\"losers\":0,\"winRate\":100,\"profitFactor\":null,\"avgWin\":0.93,\"avgLoss\":0,\"maxDrawdownPct\":0,\"losingStreak\":0,\"winningStreak\":0,\"totalFees\":0,\"configCount\":1,\"bestNetPnl\":3.71,\"bestStrategy\":\"RSI\",\"bestParams\":\"Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%\",\"worstNetPnl\":3.71,\"avgProfitFactor\":null,\"profitableConfigs\":1},\"configs\":[{\"rank\":1,\"strategy\":\"RSI\",\"parameterFormat\":\"native\",\"configurationName\":\"RSI_lockedsl0.8_def_c10\",\"timeframe\":null,\"stopLossPercent\":10,\"lockedStopLoss\":0.8,\"tierLabel\":\"default\",\"tier1Target\":null,\"tier2Target\":null,\"tier3Target\":null,\"stopLoss\":null,\"takeProfit\":null,\"confidence\":0.1,\"netPnl\":3.71,\"trades\":4,\"winRate\":100,\"maxDrawdown\":0,\"profitFactor\":null,\"expectancy\":0.93,\"avgWin\":0.93,\"avgLoss\":0,\"fees\":4.5,\"elapsed\":2.4}],\"trades\":[],\"equityCurve\":[],\"exitBreakdown\":[]}",
+      "savedRunList": [
+        {
+          "key": "run:1796171919474",
+          "name": "Matrix Sweep · RSI",
+          "date": "2026-12-02T00:38:39.474Z",
+          "trades": 4,
+          "pf": null,
+          "pnl": 3.71
+        }
+      ],
+      "writes": 2,
+      "render": {
+        "hashes": {
+          "metricsHtml": {
+            "sha256": "44375f22eb0c884e675287aedfed9149aa463587cd251e90d4a67fe8d7e18f0d",
+            "bytes": 1128
+          },
+          "overviewHtml": {
+            "sha256": "ea770ab86f2ab94f43b7e51ef6f78fb8a4995a4e09586bf917c366c3ff6c3ca7",
+            "bytes": 1939
+          },
+          "tradesHtml": {
+            "sha256": "6edacebc302b9826586be7b6f464949fffaf6bde09f509dd887300369309e3db",
+            "bytes": 1367
+          },
+          "analysisHtml": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          }
+        },
+        "panelTitles": [
+          "Top 10 Configs · Net P&L",
+          "Best Config",
+          "Top 10 Leaderboard"
+        ],
+        "parameters": [
+          {
+            "text": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "html": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "overviewOccurrences": 2,
+            "leaderboardOccurrences": 1
+          }
+        ]
+      },
+      "reopenMatchesSaved": true,
+      "reopenDataSha256": "cedbcca11fc8b7e45513f50b6cfcdcd58353bb196f11164e2f2b1b003a72b891",
+      "reopenStorageWrites": 0,
+      "reopenRender": {
+        "hashes": {
+          "metricsHtml": {
+            "sha256": "44375f22eb0c884e675287aedfed9149aa463587cd251e90d4a67fe8d7e18f0d",
+            "bytes": 1128
+          },
+          "overviewHtml": {
+            "sha256": "ea770ab86f2ab94f43b7e51ef6f78fb8a4995a4e09586bf917c366c3ff6c3ca7",
+            "bytes": 1939
+          },
+          "tradesHtml": {
+            "sha256": "6edacebc302b9826586be7b6f464949fffaf6bde09f509dd887300369309e3db",
+            "bytes": 1367
+          },
+          "analysisHtml": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          }
+        },
+        "panelTitles": [
+          "Top 10 Configs · Net P&L",
+          "Best Config",
+          "Top 10 Leaderboard"
+        ],
+        "parameters": [
+          {
+            "text": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "html": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "overviewOccurrences": 2,
+            "leaderboardOccurrences": 1
+          }
+        ]
+      }
+    },
+    {
+      "version": "after",
+      "name": "unknown-provenance",
+      "basis": "Synthetic unknown and near-match tokens with quoted separators, whitespace, newline and HTML metacharacters.",
+      "inputSha256": "404ecf7a3f3b2cf33d38b2d09833951885e87b96062ebe6ad2a019ada002ab8b",
+      "inputBytes": 704,
+      "parsed": {
+        "format": "matrix",
+        "headers": [
+          "strategy",
+          "configurationname",
+          "timeframe",
+          "lockedstoploss",
+          "stoplosspercent",
+          "tierlabel",
+          "tier1target",
+          "tier2target",
+          "tier3target",
+          "confidence",
+          "netpnl",
+          "trades",
+          "winrate",
+          "maxdrawdown",
+          "profitfactor",
+          "expectancy",
+          "avgwin",
+          "avgloss",
+          "fees",
+          "elapsed",
+          "coveragemode",
+          "datasetsha256",
+          "configurationnamemeaning",
+          "lockedstoplossmeaning",
+          "stoplossmeaning"
+        ],
+        "rows": [
+          {
+            "strategy": "RSI",
+            "configurationname": "RSI_lockedsl0.8_def_c10",
+            "timeframe": "",
+            "lockedstoploss": "0.8",
+            "stoplosspercent": "10",
+            "tierlabel": "default",
+            "tier1target": "",
+            "tier2target": "",
+            "tier3target": "",
+            "confidence": "0.1",
+            "netpnl": "3.71",
+            "trades": "4",
+            "winrate": "100.00",
+            "maxdrawdown": "0.00",
+            "profitfactor": "",
+            "expectancy": "0.93",
+            "avgwin": "0.93",
+            "avgloss": "0.00",
+            "fees": "4.50",
+            "elapsed": "2.4",
+            "coveragemode": "  synthetic mode, <cover>&\"'\t\nkept  ",
+            "datasetsha256": "  supplied-reference,<digest>&\"'\nend  ",
+            "configurationnamemeaning": "generated_trial_request ",
+            "lockedstoplossmeaning": "CANONICAL_BASELINE_MAGNITUDE",
+            "stoplossmeaning": "strategy_configuration_magnitude_before_trade_contract<unknown>&\"'\n tail  "
+          }
+        ]
+      },
+      "nullPrototypeRows": true,
+      "callbackError": null,
+      "fileReaderReads": [
+        {
+          "name": "unknown-provenance.csv",
+          "bytes": 704,
+          "sha256": "404ecf7a3f3b2cf33d38b2d09833951885e87b96062ebe6ad2a019ada002ab8b"
+        }
+      ],
+      "visibleError": "",
+      "data": {
+        "source": "Matrix Sweep · RSI",
+        "isMatrix": true,
+        "summary": {
+          "strategyName": "RSI",
+          "startDate": "—",
+          "endDate": "—",
+          "startBalance": 0,
+          "finalBalance": 0,
+          "netPnL": 3.71,
+          "netPnLPct": 0,
+          "totalTrades": 4,
+          "winners": 1,
+          "losers": 0,
+          "winRate": 100,
+          "profitFactor": null,
+          "avgWin": 0.93,
+          "avgLoss": 0,
+          "maxDrawdownPct": 0,
+          "losingStreak": 0,
+          "winningStreak": 0,
+          "totalFees": 0,
+          "configCount": 1,
+          "bestNetPnl": 3.71,
+          "bestStrategy": "RSI",
+          "bestParams": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10% · Coverage mode (supplied):   synthetic mode, <cover>&\"'\t\nkept   · Dataset receipt SHA-256 (supplied reference):   supplied-reference,<digest>&\"'\nend   · Name meaning (supplied): generated_trial_request  · Baseline meaning (supplied): CANONICAL_BASELINE_MAGNITUDE · Stop meaning (supplied): strategy_configuration_magnitude_before_trade_contract<unknown>&\"'\n tail  ",
+          "worstNetPnl": 3.71,
+          "avgProfitFactor": null,
+          "profitableConfigs": 1
+        },
+        "configs": [
+          {
+            "rank": 1,
+            "strategy": "RSI",
+            "parameterFormat": "native",
+            "configurationName": "RSI_lockedsl0.8_def_c10",
+            "timeframe": null,
+            "stopLossPercent": 10,
+            "lockedStopLoss": 0.8,
+            "tierLabel": "default",
+            "tier1Target": null,
+            "tier2Target": null,
+            "tier3Target": null,
+            "stopLoss": null,
+            "takeProfit": null,
+            "confidence": 0.1,
+            "netPnl": 3.71,
+            "trades": 4,
+            "winRate": 100,
+            "maxDrawdown": 0,
+            "profitFactor": null,
+            "expectancy": 0.93,
+            "avgWin": 0.93,
+            "avgLoss": 0,
+            "fees": 4.5,
+            "elapsed": 2.4,
+            "coverageMode": "  synthetic mode, <cover>&\"'\t\nkept  ",
+            "datasetSha256": "  supplied-reference,<digest>&\"'\nend  ",
+            "configurationNameMeaning": "generated_trial_request ",
+            "lockedStopLossMeaning": "CANONICAL_BASELINE_MAGNITUDE",
+            "stopLossMeaning": "strategy_configuration_magnitude_before_trade_contract<unknown>&\"'\n tail  "
+          }
+        ],
+        "trades": [],
+        "equityCurve": [],
+        "exitBreakdown": []
+      },
+      "savedJson": "{\"source\":\"Matrix Sweep · RSI\",\"isMatrix\":true,\"summary\":{\"strategyName\":\"RSI\",\"startDate\":\"—\",\"endDate\":\"—\",\"startBalance\":0,\"finalBalance\":0,\"netPnL\":3.71,\"netPnLPct\":0,\"totalTrades\":4,\"winners\":1,\"losers\":0,\"winRate\":100,\"profitFactor\":null,\"avgWin\":0.93,\"avgLoss\":0,\"maxDrawdownPct\":0,\"losingStreak\":0,\"winningStreak\":0,\"totalFees\":0,\"configCount\":1,\"bestNetPnl\":3.71,\"bestStrategy\":\"RSI\",\"bestParams\":\"Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10% · Coverage mode (supplied):   synthetic mode, <cover>&\\\"'\\t\\nkept   · Dataset receipt SHA-256 (supplied reference):   supplied-reference,<digest>&\\\"'\\nend   · Name meaning (supplied): generated_trial_request  · Baseline meaning (supplied): CANONICAL_BASELINE_MAGNITUDE · Stop meaning (supplied): strategy_configuration_magnitude_before_trade_contract<unknown>&\\\"'\\n tail  \",\"worstNetPnl\":3.71,\"avgProfitFactor\":null,\"profitableConfigs\":1},\"configs\":[{\"rank\":1,\"strategy\":\"RSI\",\"parameterFormat\":\"native\",\"configurationName\":\"RSI_lockedsl0.8_def_c10\",\"timeframe\":null,\"stopLossPercent\":10,\"lockedStopLoss\":0.8,\"tierLabel\":\"default\",\"tier1Target\":null,\"tier2Target\":null,\"tier3Target\":null,\"stopLoss\":null,\"takeProfit\":null,\"confidence\":0.1,\"netPnl\":3.71,\"trades\":4,\"winRate\":100,\"maxDrawdown\":0,\"profitFactor\":null,\"expectancy\":0.93,\"avgWin\":0.93,\"avgLoss\":0,\"fees\":4.5,\"elapsed\":2.4,\"coverageMode\":\"  synthetic mode, <cover>&\\\"'\\t\\nkept  \",\"datasetSha256\":\"  supplied-reference,<digest>&\\\"'\\nend  \",\"configurationNameMeaning\":\"generated_trial_request \",\"lockedStopLossMeaning\":\"CANONICAL_BASELINE_MAGNITUDE\",\"stopLossMeaning\":\"strategy_configuration_magnitude_before_trade_contract<unknown>&\\\"'\\n tail  \"}],\"trades\":[],\"equityCurve\":[],\"exitBreakdown\":[]}",
+      "savedRunList": [
+        {
+          "key": "run:1796171919478",
+          "name": "Matrix Sweep · RSI",
+          "date": "2026-12-02T00:38:39.478Z",
+          "trades": 4,
+          "pf": null,
+          "pnl": 3.71
+        }
+      ],
+      "writes": 2,
+      "render": {
+        "hashes": {
+          "metricsHtml": {
+            "sha256": "44375f22eb0c884e675287aedfed9149aa463587cd251e90d4a67fe8d7e18f0d",
+            "bytes": 1128
+          },
+          "overviewHtml": {
+            "sha256": "a28315dea817a66b03dadf2f4984faf07cfcea9daf63644517815d54750854bf",
+            "bytes": 2795
+          },
+          "tradesHtml": {
+            "sha256": "8f048dc74d89c579041b86b0687e8a791d8b62c7f20b3374116264e150ab9c09",
+            "bytes": 1795
+          },
+          "analysisHtml": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          }
+        },
+        "panelTitles": [
+          "Top 10 Configs · Net P&L",
+          "Best Config",
+          "Top 10 Leaderboard"
+        ],
+        "parameters": [
+          {
+            "text": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10% · Coverage mode (supplied):   synthetic mode, <cover>&\"'\t\nkept   · Dataset receipt SHA-256 (supplied reference):   supplied-reference,<digest>&\"'\nend   · Name meaning (supplied): generated_trial_request  · Baseline meaning (supplied): CANONICAL_BASELINE_MAGNITUDE · Stop meaning (supplied): strategy_configuration_magnitude_before_trade_contract<unknown>&\"'\n tail  ",
+            "html": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10% · Coverage mode (supplied):   synthetic mode, &lt;cover&gt;&amp;&quot;&#39;\t\nkept   · Dataset receipt SHA-256 (supplied reference):   supplied-reference,&lt;digest&gt;&amp;&quot;&#39;\nend   · Name meaning (supplied): generated_trial_request  · Baseline meaning (supplied): CANONICAL_BASELINE_MAGNITUDE · Stop meaning (supplied): strategy_configuration_magnitude_before_trade_contract&lt;unknown&gt;&amp;&quot;&#39;\n tail  ",
+            "overviewOccurrences": 2,
+            "leaderboardOccurrences": 1
+          }
+        ]
+      },
+      "reopenMatchesSaved": true,
+      "reopenDataSha256": "db4c5275c458dfb58206edfb1ff22c9c62982c862c53b98f8395e86a4559a31d",
+      "reopenStorageWrites": 0,
+      "reopenRender": {
+        "hashes": {
+          "metricsHtml": {
+            "sha256": "44375f22eb0c884e675287aedfed9149aa463587cd251e90d4a67fe8d7e18f0d",
+            "bytes": 1128
+          },
+          "overviewHtml": {
+            "sha256": "a28315dea817a66b03dadf2f4984faf07cfcea9daf63644517815d54750854bf",
+            "bytes": 2795
+          },
+          "tradesHtml": {
+            "sha256": "8f048dc74d89c579041b86b0687e8a791d8b62c7f20b3374116264e150ab9c09",
+            "bytes": 1795
+          },
+          "analysisHtml": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          }
+        },
+        "panelTitles": [
+          "Top 10 Configs · Net P&L",
+          "Best Config",
+          "Top 10 Leaderboard"
+        ],
+        "parameters": [
+          {
+            "text": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10% · Coverage mode (supplied):   synthetic mode, <cover>&\"'\t\nkept   · Dataset receipt SHA-256 (supplied reference):   supplied-reference,<digest>&\"'\nend   · Name meaning (supplied): generated_trial_request  · Baseline meaning (supplied): CANONICAL_BASELINE_MAGNITUDE · Stop meaning (supplied): strategy_configuration_magnitude_before_trade_contract<unknown>&\"'\n tail  ",
+            "html": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10% · Coverage mode (supplied):   synthetic mode, &lt;cover&gt;&amp;&quot;&#39;\t\nkept   · Dataset receipt SHA-256 (supplied reference):   supplied-reference,&lt;digest&gt;&amp;&quot;&#39;\nend   · Name meaning (supplied): generated_trial_request  · Baseline meaning (supplied): CANONICAL_BASELINE_MAGNITUDE · Stop meaning (supplied): strategy_configuration_magnitude_before_trade_contract&lt;unknown&gt;&amp;&quot;&#39;\n tail  ",
+            "overviewOccurrences": 2,
+            "leaderboardOccurrences": 1
+          }
+        ]
+      }
+    },
+    {
+      "version": "before",
+      "name": "known-quoted-name",
+      "basis": "Synthetic quoted configuration name with known supplied meaning tokens; no execution-identity claim.",
+      "inputSha256": "fb5de599d5c1ac4cf36b1e38bbfa3a9ef16a4e9c69a42ecc418ed19e8b4b1f95",
+      "inputBytes": 698,
+      "parsed": {
+        "format": "matrix",
+        "headers": [
+          "strategy",
+          "configurationname",
+          "timeframe",
+          "lockedstoploss",
+          "stoplosspercent",
+          "tierlabel",
+          "tier1target",
+          "tier2target",
+          "tier3target",
+          "confidence",
+          "netpnl",
+          "trades",
+          "winrate",
+          "maxdrawdown",
+          "profitfactor",
+          "expectancy",
+          "avgwin",
+          "avgloss",
+          "fees",
+          "elapsed",
+          "coveragemode",
+          "datasetsha256",
+          "configurationnamemeaning",
+          "lockedstoplossmeaning",
+          "stoplossmeaning"
+        ],
+        "rows": [
+          {
+            "strategy": "RSI",
+            "configurationname": "  Trial,<name>&\"'\t\nkept  ",
+            "timeframe": "",
+            "lockedstoploss": "0.8",
+            "stoplosspercent": "10",
+            "tierlabel": "default",
+            "tier1target": "",
+            "tier2target": "",
+            "tier3target": "",
+            "confidence": "0.1",
+            "netpnl": "3.71",
+            "trades": "4",
+            "winrate": "100.00",
+            "maxdrawdown": "0.00",
+            "profitfactor": "",
+            "expectancy": "0.93",
+            "avgwin": "0.93",
+            "avgloss": "0.00",
+            "fees": "4.50",
+            "elapsed": "2.4",
+            "coveragemode": "configured_native_streams",
+            "datasetsha256": "ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048",
+            "configurationnamemeaning": "generated_trial_request",
+            "lockedstoplossmeaning": "canonical_baseline_magnitude",
+            "stoplossmeaning": "strategy_configuration_magnitude_before_trade_contract"
+          }
+        ]
+      },
+      "nullPrototypeRows": true,
+      "callbackError": null,
+      "fileReaderReads": [
+        {
+          "name": "known-quoted-name.csv",
+          "bytes": 698,
+          "sha256": "fb5de599d5c1ac4cf36b1e38bbfa3a9ef16a4e9c69a42ecc418ed19e8b4b1f95"
+        }
+      ],
+      "visibleError": "",
+      "data": {
+        "source": "Matrix Sweep · RSI",
+        "isMatrix": true,
+        "summary": {
+          "strategyName": "RSI",
+          "startDate": "—",
+          "endDate": "—",
+          "startBalance": 0,
+          "finalBalance": 0,
+          "netPnL": 3.71,
+          "netPnLPct": 0,
+          "totalTrades": 4,
+          "winners": 1,
+          "losers": 0,
+          "winRate": 100,
+          "profitFactor": null,
+          "avgWin": 0.93,
+          "avgLoss": 0,
+          "maxDrawdownPct": 0,
+          "losingStreak": 0,
+          "winningStreak": 0,
+          "totalFees": 0,
+          "configCount": 1,
+          "bestNetPnl": 3.71,
+          "bestStrategy": "RSI",
+          "bestParams": "Config   Trial,<name>&\"'\t\nkept   · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+          "worstNetPnl": 3.71,
+          "avgProfitFactor": null,
+          "profitableConfigs": 1
+        },
+        "configs": [
+          {
+            "rank": 1,
+            "strategy": "RSI",
+            "parameterFormat": "native",
+            "configurationName": "  Trial,<name>&\"'\t\nkept  ",
+            "timeframe": null,
+            "stopLossPercent": 10,
+            "lockedStopLoss": 0.8,
+            "tierLabel": "default",
+            "tier1Target": null,
+            "tier2Target": null,
+            "tier3Target": null,
+            "stopLoss": null,
+            "takeProfit": null,
+            "confidence": 0.1,
+            "netPnl": 3.71,
+            "trades": 4,
+            "winRate": 100,
+            "maxDrawdown": 0,
+            "profitFactor": null,
+            "expectancy": 0.93,
+            "avgWin": 0.93,
+            "avgLoss": 0,
+            "fees": 4.5,
+            "elapsed": 2.4
+          }
+        ],
+        "trades": [],
+        "equityCurve": [],
+        "exitBreakdown": []
+      },
+      "savedJson": "{\"source\":\"Matrix Sweep · RSI\",\"isMatrix\":true,\"summary\":{\"strategyName\":\"RSI\",\"startDate\":\"—\",\"endDate\":\"—\",\"startBalance\":0,\"finalBalance\":0,\"netPnL\":3.71,\"netPnLPct\":0,\"totalTrades\":4,\"winners\":1,\"losers\":0,\"winRate\":100,\"profitFactor\":null,\"avgWin\":0.93,\"avgLoss\":0,\"maxDrawdownPct\":0,\"losingStreak\":0,\"winningStreak\":0,\"totalFees\":0,\"configCount\":1,\"bestNetPnl\":3.71,\"bestStrategy\":\"RSI\",\"bestParams\":\"Config   Trial,<name>&\\\"'\\t\\nkept   · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%\",\"worstNetPnl\":3.71,\"avgProfitFactor\":null,\"profitableConfigs\":1},\"configs\":[{\"rank\":1,\"strategy\":\"RSI\",\"parameterFormat\":\"native\",\"configurationName\":\"  Trial,<name>&\\\"'\\t\\nkept  \",\"timeframe\":null,\"stopLossPercent\":10,\"lockedStopLoss\":0.8,\"tierLabel\":\"default\",\"tier1Target\":null,\"tier2Target\":null,\"tier3Target\":null,\"stopLoss\":null,\"takeProfit\":null,\"confidence\":0.1,\"netPnl\":3.71,\"trades\":4,\"winRate\":100,\"maxDrawdown\":0,\"profitFactor\":null,\"expectancy\":0.93,\"avgWin\":0.93,\"avgLoss\":0,\"fees\":4.5,\"elapsed\":2.4}],\"trades\":[],\"equityCurve\":[],\"exitBreakdown\":[]}",
+      "savedRunList": [
+        {
+          "key": "run:1796171919482",
+          "name": "Matrix Sweep · RSI",
+          "date": "2026-12-02T00:38:39.482Z",
+          "trades": 4,
+          "pf": null,
+          "pnl": 3.71
+        }
+      ],
+      "writes": 2,
+      "render": {
+        "hashes": {
+          "metricsHtml": {
+            "sha256": "44375f22eb0c884e675287aedfed9149aa463587cd251e90d4a67fe8d7e18f0d",
+            "bytes": 1128
+          },
+          "overviewHtml": {
+            "sha256": "6ecbb4654607158ead67295b1ad04fe131fe6239e1a2de5fd2acd9b3fc73fc50",
+            "bytes": 1981
+          },
+          "tradesHtml": {
+            "sha256": "23882bf714a5152652788845a1bf7eec305fe8d5801b3e17cf6dbbb0b39ec426",
+            "bytes": 1388
+          },
+          "analysisHtml": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          }
+        },
+        "panelTitles": [
+          "Top 10 Configs · Net P&L",
+          "Best Config",
+          "Top 10 Leaderboard"
+        ],
+        "parameters": [
+          {
+            "text": "Config   Trial,<name>&\"'\t\nkept   · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "html": "Config   Trial,&lt;name&gt;&amp;&quot;&#39;\t\nkept   · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "overviewOccurrences": 2,
+            "leaderboardOccurrences": 1
+          }
+        ]
+      },
+      "reopenMatchesSaved": true,
+      "reopenDataSha256": "6d77d9cd2d3afb822fb9eb04efde3dd35a9735d15f01bd4827674251818ea3bd",
+      "reopenStorageWrites": 0,
+      "reopenRender": {
+        "hashes": {
+          "metricsHtml": {
+            "sha256": "44375f22eb0c884e675287aedfed9149aa463587cd251e90d4a67fe8d7e18f0d",
+            "bytes": 1128
+          },
+          "overviewHtml": {
+            "sha256": "6ecbb4654607158ead67295b1ad04fe131fe6239e1a2de5fd2acd9b3fc73fc50",
+            "bytes": 1981
+          },
+          "tradesHtml": {
+            "sha256": "23882bf714a5152652788845a1bf7eec305fe8d5801b3e17cf6dbbb0b39ec426",
+            "bytes": 1388
+          },
+          "analysisHtml": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          }
+        },
+        "panelTitles": [
+          "Top 10 Configs · Net P&L",
+          "Best Config",
+          "Top 10 Leaderboard"
+        ],
+        "parameters": [
+          {
+            "text": "Config   Trial,<name>&\"'\t\nkept   · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "html": "Config   Trial,&lt;name&gt;&amp;&quot;&#39;\t\nkept   · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "overviewOccurrences": 2,
+            "leaderboardOccurrences": 1
+          }
+        ]
+      }
+    },
+    {
+      "version": "after",
+      "name": "known-quoted-name",
+      "basis": "Synthetic quoted configuration name with known supplied meaning tokens; no execution-identity claim.",
+      "inputSha256": "fb5de599d5c1ac4cf36b1e38bbfa3a9ef16a4e9c69a42ecc418ed19e8b4b1f95",
+      "inputBytes": 698,
+      "parsed": {
+        "format": "matrix",
+        "headers": [
+          "strategy",
+          "configurationname",
+          "timeframe",
+          "lockedstoploss",
+          "stoplosspercent",
+          "tierlabel",
+          "tier1target",
+          "tier2target",
+          "tier3target",
+          "confidence",
+          "netpnl",
+          "trades",
+          "winrate",
+          "maxdrawdown",
+          "profitfactor",
+          "expectancy",
+          "avgwin",
+          "avgloss",
+          "fees",
+          "elapsed",
+          "coveragemode",
+          "datasetsha256",
+          "configurationnamemeaning",
+          "lockedstoplossmeaning",
+          "stoplossmeaning"
+        ],
+        "rows": [
+          {
+            "strategy": "RSI",
+            "configurationname": "  Trial,<name>&\"'\t\nkept  ",
+            "timeframe": "",
+            "lockedstoploss": "0.8",
+            "stoplosspercent": "10",
+            "tierlabel": "default",
+            "tier1target": "",
+            "tier2target": "",
+            "tier3target": "",
+            "confidence": "0.1",
+            "netpnl": "3.71",
+            "trades": "4",
+            "winrate": "100.00",
+            "maxdrawdown": "0.00",
+            "profitfactor": "",
+            "expectancy": "0.93",
+            "avgwin": "0.93",
+            "avgloss": "0.00",
+            "fees": "4.50",
+            "elapsed": "2.4",
+            "coveragemode": "configured_native_streams",
+            "datasetsha256": "ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048",
+            "configurationnamemeaning": "generated_trial_request",
+            "lockedstoplossmeaning": "canonical_baseline_magnitude",
+            "stoplossmeaning": "strategy_configuration_magnitude_before_trade_contract"
+          }
+        ]
+      },
+      "nullPrototypeRows": true,
+      "callbackError": null,
+      "fileReaderReads": [
+        {
+          "name": "known-quoted-name.csv",
+          "bytes": 698,
+          "sha256": "fb5de599d5c1ac4cf36b1e38bbfa3a9ef16a4e9c69a42ecc418ed19e8b4b1f95"
+        }
+      ],
+      "visibleError": "",
+      "data": {
+        "source": "Matrix Sweep · RSI",
+        "isMatrix": true,
+        "summary": {
+          "strategyName": "RSI",
+          "startDate": "—",
+          "endDate": "—",
+          "startBalance": 0,
+          "finalBalance": 0,
+          "netPnL": 3.71,
+          "netPnLPct": 0,
+          "totalTrades": 4,
+          "winners": 1,
+          "losers": 0,
+          "winRate": 100,
+          "profitFactor": null,
+          "avgWin": 0.93,
+          "avgLoss": 0,
+          "maxDrawdownPct": 0,
+          "losingStreak": 0,
+          "winningStreak": 0,
+          "totalFees": 0,
+          "configCount": 1,
+          "bestNetPnl": 3.71,
+          "bestStrategy": "RSI",
+          "bestParams": "Generated trial   Trial,<name>&\"'\t\nkept   · TF N/A · Configured stop magnitude (before final trade contract) 10% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 10% · Coverage mode (supplied): configured_native_streams · Dataset receipt SHA-256 (supplied reference): ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048",
+          "worstNetPnl": 3.71,
+          "avgProfitFactor": null,
+          "profitableConfigs": 1
+        },
+        "configs": [
+          {
+            "rank": 1,
+            "strategy": "RSI",
+            "parameterFormat": "native",
+            "configurationName": "  Trial,<name>&\"'\t\nkept  ",
+            "timeframe": null,
+            "stopLossPercent": 10,
+            "lockedStopLoss": 0.8,
+            "tierLabel": "default",
+            "tier1Target": null,
+            "tier2Target": null,
+            "tier3Target": null,
+            "stopLoss": null,
+            "takeProfit": null,
+            "confidence": 0.1,
+            "netPnl": 3.71,
+            "trades": 4,
+            "winRate": 100,
+            "maxDrawdown": 0,
+            "profitFactor": null,
+            "expectancy": 0.93,
+            "avgWin": 0.93,
+            "avgLoss": 0,
+            "fees": 4.5,
+            "elapsed": 2.4,
+            "coverageMode": "configured_native_streams",
+            "datasetSha256": "ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048",
+            "configurationNameMeaning": "generated_trial_request",
+            "lockedStopLossMeaning": "canonical_baseline_magnitude",
+            "stopLossMeaning": "strategy_configuration_magnitude_before_trade_contract"
+          }
+        ],
+        "trades": [],
+        "equityCurve": [],
+        "exitBreakdown": []
+      },
+      "savedJson": "{\"source\":\"Matrix Sweep · RSI\",\"isMatrix\":true,\"summary\":{\"strategyName\":\"RSI\",\"startDate\":\"—\",\"endDate\":\"—\",\"startBalance\":0,\"finalBalance\":0,\"netPnL\":3.71,\"netPnLPct\":0,\"totalTrades\":4,\"winners\":1,\"losers\":0,\"winRate\":100,\"profitFactor\":null,\"avgWin\":0.93,\"avgLoss\":0,\"maxDrawdownPct\":0,\"losingStreak\":0,\"winningStreak\":0,\"totalFees\":0,\"configCount\":1,\"bestNetPnl\":3.71,\"bestStrategy\":\"RSI\",\"bestParams\":\"Generated trial   Trial,<name>&\\\"'\\t\\nkept   · TF N/A · Configured stop magnitude (before final trade contract) 10% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 10% · Coverage mode (supplied): configured_native_streams · Dataset receipt SHA-256 (supplied reference): ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048\",\"worstNetPnl\":3.71,\"avgProfitFactor\":null,\"profitableConfigs\":1},\"configs\":[{\"rank\":1,\"strategy\":\"RSI\",\"parameterFormat\":\"native\",\"configurationName\":\"  Trial,<name>&\\\"'\\t\\nkept  \",\"timeframe\":null,\"stopLossPercent\":10,\"lockedStopLoss\":0.8,\"tierLabel\":\"default\",\"tier1Target\":null,\"tier2Target\":null,\"tier3Target\":null,\"stopLoss\":null,\"takeProfit\":null,\"confidence\":0.1,\"netPnl\":3.71,\"trades\":4,\"winRate\":100,\"maxDrawdown\":0,\"profitFactor\":null,\"expectancy\":0.93,\"avgWin\":0.93,\"avgLoss\":0,\"fees\":4.5,\"elapsed\":2.4,\"coverageMode\":\"configured_native_streams\",\"datasetSha256\":\"ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048\",\"configurationNameMeaning\":\"generated_trial_request\",\"lockedStopLossMeaning\":\"canonical_baseline_magnitude\",\"stopLossMeaning\":\"strategy_configuration_magnitude_before_trade_contract\"}],\"trades\":[],\"equityCurve\":[],\"exitBreakdown\":[]}",
+      "savedRunList": [
+        {
+          "key": "run:1796171919485",
+          "name": "Matrix Sweep · RSI",
+          "date": "2026-12-02T00:38:39.485Z",
+          "trades": 4,
+          "pf": null,
+          "pnl": 3.71
+        }
+      ],
+      "writes": 2,
+      "render": {
+        "hashes": {
+          "metricsHtml": {
+            "sha256": "44375f22eb0c884e675287aedfed9149aa463587cd251e90d4a67fe8d7e18f0d",
+            "bytes": 1128
+          },
+          "overviewHtml": {
+            "sha256": "2b3f55206cbfa14fa7132c7425e71c09603f6e649b02d2227ea0d25ec6205133",
+            "bytes": 2489
+          },
+          "tradesHtml": {
+            "sha256": "c2f2ceda22b4c04a17a62fd6bdac307af1650f4325918e594f1a9895d1c1142e",
+            "bytes": 1633
+          },
+          "analysisHtml": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          }
+        },
+        "panelTitles": [
+          "Top 10 Configs · Net P&L",
+          "Best measured generated trial",
+          "Top 10 Leaderboard"
+        ],
+        "parameters": [
+          {
+            "text": "Generated trial   Trial,<name>&\"'\t\nkept   · TF N/A · Configured stop magnitude (before final trade contract) 10% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 10% · Coverage mode (supplied): configured_native_streams · Dataset receipt SHA-256 (supplied reference): ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048",
+            "html": "Generated trial   Trial,&lt;name&gt;&amp;&quot;&#39;\t\nkept   · TF N/A · Configured stop magnitude (before final trade contract) 10% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 10% · Coverage mode (supplied): configured_native_streams · Dataset receipt SHA-256 (supplied reference): ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048",
+            "overviewOccurrences": 2,
+            "leaderboardOccurrences": 1
+          }
+        ]
+      },
+      "reopenMatchesSaved": true,
+      "reopenDataSha256": "d6da83e871604c4b1a165cc10f5a4c84c9ddfebafd60886918d0c58bd9a66248",
+      "reopenStorageWrites": 0,
+      "reopenRender": {
+        "hashes": {
+          "metricsHtml": {
+            "sha256": "44375f22eb0c884e675287aedfed9149aa463587cd251e90d4a67fe8d7e18f0d",
+            "bytes": 1128
+          },
+          "overviewHtml": {
+            "sha256": "2b3f55206cbfa14fa7132c7425e71c09603f6e649b02d2227ea0d25ec6205133",
+            "bytes": 2489
+          },
+          "tradesHtml": {
+            "sha256": "c2f2ceda22b4c04a17a62fd6bdac307af1650f4325918e594f1a9895d1c1142e",
+            "bytes": 1633
+          },
+          "analysisHtml": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          }
+        },
+        "panelTitles": [
+          "Top 10 Configs · Net P&L",
+          "Best measured generated trial",
+          "Top 10 Leaderboard"
+        ],
+        "parameters": [
+          {
+            "text": "Generated trial   Trial,<name>&\"'\t\nkept   · TF N/A · Configured stop magnitude (before final trade contract) 10% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 10% · Coverage mode (supplied): configured_native_streams · Dataset receipt SHA-256 (supplied reference): ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048",
+            "html": "Generated trial   Trial,&lt;name&gt;&amp;&quot;&#39;\t\nkept   · TF N/A · Configured stop magnitude (before final trade contract) 10% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 10% · Coverage mode (supplied): configured_native_streams · Dataset receipt SHA-256 (supplied reference): ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048",
+            "overviewOccurrences": 2,
+            "leaderboardOccurrences": 1
+          }
+        ]
+      }
+    },
+    {
+      "version": "before",
+      "name": "two-row-identities",
+      "basis": "Synthetic distinct row identities and net values, input order intentionally ascending.",
+      "inputSha256": "264dadbe0661c57be5bdc4e0bebc6d5b4b455fc43da5f0f1941adfa4da7c8777",
+      "inputBytes": 909,
+      "parsed": {
+        "format": "matrix",
+        "headers": [
+          "strategy",
+          "configurationname",
+          "timeframe",
+          "lockedstoploss",
+          "stoplosspercent",
+          "tierlabel",
+          "tier1target",
+          "tier2target",
+          "tier3target",
+          "confidence",
+          "netpnl",
+          "trades",
+          "winrate",
+          "maxdrawdown",
+          "profitfactor",
+          "expectancy",
+          "avgwin",
+          "avgloss",
+          "fees",
+          "elapsed",
+          "coveragemode",
+          "datasetsha256",
+          "configurationnamemeaning",
+          "lockedstoplossmeaning",
+          "stoplossmeaning"
+        ],
+        "rows": [
+          {
+            "strategy": "RSI",
+            "configurationname": "synthetic-low",
+            "timeframe": "",
+            "lockedstoploss": "0.8",
+            "stoplosspercent": "10",
+            "tierlabel": "default",
+            "tier1target": "",
+            "tier2target": "",
+            "tier3target": "",
+            "confidence": "0.1",
+            "netpnl": "1",
+            "trades": "4",
+            "winrate": "100.00",
+            "maxdrawdown": "0.00",
+            "profitfactor": "",
+            "expectancy": "0.93",
+            "avgwin": "0.93",
+            "avgloss": "0.00",
+            "fees": "4.50",
+            "elapsed": "2.4",
+            "coveragemode": "single_stream",
+            "datasetsha256": "synthetic-ref-low",
+            "configurationnamemeaning": "generated_trial_request",
+            "lockedstoplossmeaning": "canonical_baseline_magnitude",
+            "stoplossmeaning": "strategy_configuration_magnitude_before_trade_contract"
+          },
+          {
+            "strategy": "RSI",
+            "configurationname": "synthetic-high",
+            "timeframe": "",
+            "lockedstoploss": "0.8",
+            "stoplosspercent": "10",
+            "tierlabel": "default",
+            "tier1target": "",
+            "tier2target": "",
+            "tier3target": "",
+            "confidence": "0.1",
+            "netpnl": "9",
+            "trades": "4",
+            "winrate": "100.00",
+            "maxdrawdown": "0.00",
+            "profitfactor": "",
+            "expectancy": "0.93",
+            "avgwin": "0.93",
+            "avgloss": "0.00",
+            "fees": "4.50",
+            "elapsed": "2.4",
+            "coveragemode": "configured_native_streams",
+            "datasetsha256": "synthetic-ref-high",
+            "configurationnamemeaning": "generated_trial_request",
+            "lockedstoplossmeaning": "canonical_baseline_magnitude",
+            "stoplossmeaning": "strategy_configuration_magnitude_before_trade_contract"
+          }
+        ]
+      },
+      "nullPrototypeRows": true,
+      "callbackError": null,
+      "fileReaderReads": [
+        {
+          "name": "two-row-identities.csv",
+          "bytes": 909,
+          "sha256": "264dadbe0661c57be5bdc4e0bebc6d5b4b455fc43da5f0f1941adfa4da7c8777"
+        }
+      ],
+      "visibleError": "",
+      "data": {
+        "source": "Matrix Sweep · RSI",
+        "isMatrix": true,
+        "summary": {
+          "strategyName": "RSI",
+          "startDate": "—",
+          "endDate": "—",
+          "startBalance": 0,
+          "finalBalance": 0,
+          "netPnL": 9,
+          "netPnLPct": 0,
+          "totalTrades": 8,
+          "winners": 2,
+          "losers": 0,
+          "winRate": 100,
+          "profitFactor": null,
+          "avgWin": 0.93,
+          "avgLoss": 0,
+          "maxDrawdownPct": 0,
+          "losingStreak": 0,
+          "winningStreak": 0,
+          "totalFees": 0,
+          "configCount": 2,
+          "bestNetPnl": 9,
+          "bestStrategy": "RSI",
+          "bestParams": "Config synthetic-high · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+          "worstNetPnl": 1,
+          "avgProfitFactor": null,
+          "profitableConfigs": 2
+        },
+        "configs": [
+          {
+            "rank": 1,
+            "strategy": "RSI",
+            "parameterFormat": "native",
+            "configurationName": "synthetic-high",
+            "timeframe": null,
+            "stopLossPercent": 10,
+            "lockedStopLoss": 0.8,
+            "tierLabel": "default",
+            "tier1Target": null,
+            "tier2Target": null,
+            "tier3Target": null,
+            "stopLoss": null,
+            "takeProfit": null,
+            "confidence": 0.1,
+            "netPnl": 9,
+            "trades": 4,
+            "winRate": 100,
+            "maxDrawdown": 0,
+            "profitFactor": null,
+            "expectancy": 0.93,
+            "avgWin": 0.93,
+            "avgLoss": 0,
+            "fees": 4.5,
+            "elapsed": 2.4
+          },
+          {
+            "rank": 2,
+            "strategy": "RSI",
+            "parameterFormat": "native",
+            "configurationName": "synthetic-low",
+            "timeframe": null,
+            "stopLossPercent": 10,
+            "lockedStopLoss": 0.8,
+            "tierLabel": "default",
+            "tier1Target": null,
+            "tier2Target": null,
+            "tier3Target": null,
+            "stopLoss": null,
+            "takeProfit": null,
+            "confidence": 0.1,
+            "netPnl": 1,
+            "trades": 4,
+            "winRate": 100,
+            "maxDrawdown": 0,
+            "profitFactor": null,
+            "expectancy": 0.93,
+            "avgWin": 0.93,
+            "avgLoss": 0,
+            "fees": 4.5,
+            "elapsed": 2.4
+          }
+        ],
+        "trades": [],
+        "equityCurve": [],
+        "exitBreakdown": []
+      },
+      "savedJson": "{\"source\":\"Matrix Sweep · RSI\",\"isMatrix\":true,\"summary\":{\"strategyName\":\"RSI\",\"startDate\":\"—\",\"endDate\":\"—\",\"startBalance\":0,\"finalBalance\":0,\"netPnL\":9,\"netPnLPct\":0,\"totalTrades\":8,\"winners\":2,\"losers\":0,\"winRate\":100,\"profitFactor\":null,\"avgWin\":0.93,\"avgLoss\":0,\"maxDrawdownPct\":0,\"losingStreak\":0,\"winningStreak\":0,\"totalFees\":0,\"configCount\":2,\"bestNetPnl\":9,\"bestStrategy\":\"RSI\",\"bestParams\":\"Config synthetic-high · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%\",\"worstNetPnl\":1,\"avgProfitFactor\":null,\"profitableConfigs\":2},\"configs\":[{\"rank\":1,\"strategy\":\"RSI\",\"parameterFormat\":\"native\",\"configurationName\":\"synthetic-high\",\"timeframe\":null,\"stopLossPercent\":10,\"lockedStopLoss\":0.8,\"tierLabel\":\"default\",\"tier1Target\":null,\"tier2Target\":null,\"tier3Target\":null,\"stopLoss\":null,\"takeProfit\":null,\"confidence\":0.1,\"netPnl\":9,\"trades\":4,\"winRate\":100,\"maxDrawdown\":0,\"profitFactor\":null,\"expectancy\":0.93,\"avgWin\":0.93,\"avgLoss\":0,\"fees\":4.5,\"elapsed\":2.4},{\"rank\":2,\"strategy\":\"RSI\",\"parameterFormat\":\"native\",\"configurationName\":\"synthetic-low\",\"timeframe\":null,\"stopLossPercent\":10,\"lockedStopLoss\":0.8,\"tierLabel\":\"default\",\"tier1Target\":null,\"tier2Target\":null,\"tier3Target\":null,\"stopLoss\":null,\"takeProfit\":null,\"confidence\":0.1,\"netPnl\":1,\"trades\":4,\"winRate\":100,\"maxDrawdown\":0,\"profitFactor\":null,\"expectancy\":0.93,\"avgWin\":0.93,\"avgLoss\":0,\"fees\":4.5,\"elapsed\":2.4}],\"trades\":[],\"equityCurve\":[],\"exitBreakdown\":[]}",
+      "savedRunList": [
+        {
+          "key": "run:1796171919489",
+          "name": "Matrix Sweep · RSI",
+          "date": "2026-12-02T00:38:39.489Z",
+          "trades": 8,
+          "pf": null,
+          "pnl": 9
+        }
+      ],
+      "writes": 2,
+      "render": {
+        "hashes": {
+          "metricsHtml": {
+            "sha256": "0122cca4c6e569c49eb50a7d9416f43e9d8916a707175fe15a558bd1fba12d3a",
+            "bytes": 1128
+          },
+          "overviewHtml": {
+            "sha256": "868bf815e13e36d55bec4fc2185c21862fcd4a48c23374961283188b1b179b95",
+            "bytes": 2454
+          },
+          "tradesHtml": {
+            "sha256": "dd313273825800945505e3cd6611879345c47fe36241329dd3a98083a0ddd9e8",
+            "bytes": 2021
+          },
+          "analysisHtml": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          }
+        },
+        "panelTitles": [
+          "Top 10 Configs · Net P&L",
+          "Best Config",
+          "Top 10 Leaderboard"
+        ],
+        "parameters": [
+          {
+            "text": "Config synthetic-high · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "html": "Config synthetic-high · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "overviewOccurrences": 2,
+            "leaderboardOccurrences": 1
+          },
+          {
+            "text": "Config synthetic-low · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "html": "Config synthetic-low · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "overviewOccurrences": 1,
+            "leaderboardOccurrences": 1
+          }
+        ]
+      },
+      "reopenMatchesSaved": true,
+      "reopenDataSha256": "c3b6ed2785953518a13efdd247d3572a01b9692564eb7443d042f84e82a228fc",
+      "reopenStorageWrites": 0,
+      "reopenRender": {
+        "hashes": {
+          "metricsHtml": {
+            "sha256": "0122cca4c6e569c49eb50a7d9416f43e9d8916a707175fe15a558bd1fba12d3a",
+            "bytes": 1128
+          },
+          "overviewHtml": {
+            "sha256": "868bf815e13e36d55bec4fc2185c21862fcd4a48c23374961283188b1b179b95",
+            "bytes": 2454
+          },
+          "tradesHtml": {
+            "sha256": "dd313273825800945505e3cd6611879345c47fe36241329dd3a98083a0ddd9e8",
+            "bytes": 2021
+          },
+          "analysisHtml": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          }
+        },
+        "panelTitles": [
+          "Top 10 Configs · Net P&L",
+          "Best Config",
+          "Top 10 Leaderboard"
+        ],
+        "parameters": [
+          {
+            "text": "Config synthetic-high · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "html": "Config synthetic-high · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "overviewOccurrences": 2,
+            "leaderboardOccurrences": 1
+          },
+          {
+            "text": "Config synthetic-low · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "html": "Config synthetic-low · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+            "overviewOccurrences": 1,
+            "leaderboardOccurrences": 1
+          }
+        ]
+      }
+    },
+    {
+      "version": "after",
+      "name": "two-row-identities",
+      "basis": "Synthetic distinct row identities and net values, input order intentionally ascending.",
+      "inputSha256": "264dadbe0661c57be5bdc4e0bebc6d5b4b455fc43da5f0f1941adfa4da7c8777",
+      "inputBytes": 909,
+      "parsed": {
+        "format": "matrix",
+        "headers": [
+          "strategy",
+          "configurationname",
+          "timeframe",
+          "lockedstoploss",
+          "stoplosspercent",
+          "tierlabel",
+          "tier1target",
+          "tier2target",
+          "tier3target",
+          "confidence",
+          "netpnl",
+          "trades",
+          "winrate",
+          "maxdrawdown",
+          "profitfactor",
+          "expectancy",
+          "avgwin",
+          "avgloss",
+          "fees",
+          "elapsed",
+          "coveragemode",
+          "datasetsha256",
+          "configurationnamemeaning",
+          "lockedstoplossmeaning",
+          "stoplossmeaning"
+        ],
+        "rows": [
+          {
+            "strategy": "RSI",
+            "configurationname": "synthetic-low",
+            "timeframe": "",
+            "lockedstoploss": "0.8",
+            "stoplosspercent": "10",
+            "tierlabel": "default",
+            "tier1target": "",
+            "tier2target": "",
+            "tier3target": "",
+            "confidence": "0.1",
+            "netpnl": "1",
+            "trades": "4",
+            "winrate": "100.00",
+            "maxdrawdown": "0.00",
+            "profitfactor": "",
+            "expectancy": "0.93",
+            "avgwin": "0.93",
+            "avgloss": "0.00",
+            "fees": "4.50",
+            "elapsed": "2.4",
+            "coveragemode": "single_stream",
+            "datasetsha256": "synthetic-ref-low",
+            "configurationnamemeaning": "generated_trial_request",
+            "lockedstoplossmeaning": "canonical_baseline_magnitude",
+            "stoplossmeaning": "strategy_configuration_magnitude_before_trade_contract"
+          },
+          {
+            "strategy": "RSI",
+            "configurationname": "synthetic-high",
+            "timeframe": "",
+            "lockedstoploss": "0.8",
+            "stoplosspercent": "10",
+            "tierlabel": "default",
+            "tier1target": "",
+            "tier2target": "",
+            "tier3target": "",
+            "confidence": "0.1",
+            "netpnl": "9",
+            "trades": "4",
+            "winrate": "100.00",
+            "maxdrawdown": "0.00",
+            "profitfactor": "",
+            "expectancy": "0.93",
+            "avgwin": "0.93",
+            "avgloss": "0.00",
+            "fees": "4.50",
+            "elapsed": "2.4",
+            "coveragemode": "configured_native_streams",
+            "datasetsha256": "synthetic-ref-high",
+            "configurationnamemeaning": "generated_trial_request",
+            "lockedstoplossmeaning": "canonical_baseline_magnitude",
+            "stoplossmeaning": "strategy_configuration_magnitude_before_trade_contract"
+          }
+        ]
+      },
+      "nullPrototypeRows": true,
+      "callbackError": null,
+      "fileReaderReads": [
+        {
+          "name": "two-row-identities.csv",
+          "bytes": 909,
+          "sha256": "264dadbe0661c57be5bdc4e0bebc6d5b4b455fc43da5f0f1941adfa4da7c8777"
+        }
+      ],
+      "visibleError": "",
+      "data": {
+        "source": "Matrix Sweep · RSI",
+        "isMatrix": true,
+        "summary": {
+          "strategyName": "RSI",
+          "startDate": "—",
+          "endDate": "—",
+          "startBalance": 0,
+          "finalBalance": 0,
+          "netPnL": 9,
+          "netPnLPct": 0,
+          "totalTrades": 8,
+          "winners": 2,
+          "losers": 0,
+          "winRate": 100,
+          "profitFactor": null,
+          "avgWin": 0.93,
+          "avgLoss": 0,
+          "maxDrawdownPct": 0,
+          "losingStreak": 0,
+          "winningStreak": 0,
+          "totalFees": 0,
+          "configCount": 2,
+          "bestNetPnl": 9,
+          "bestStrategy": "RSI",
+          "bestParams": "Generated trial synthetic-high · TF N/A · Configured stop magnitude (before final trade contract) 10% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 10% · Coverage mode (supplied): configured_native_streams · Dataset receipt SHA-256 (supplied reference): synthetic-ref-high",
+          "worstNetPnl": 1,
+          "avgProfitFactor": null,
+          "profitableConfigs": 2
+        },
+        "configs": [
+          {
+            "rank": 1,
+            "strategy": "RSI",
+            "parameterFormat": "native",
+            "configurationName": "synthetic-high",
+            "timeframe": null,
+            "stopLossPercent": 10,
+            "lockedStopLoss": 0.8,
+            "tierLabel": "default",
+            "tier1Target": null,
+            "tier2Target": null,
+            "tier3Target": null,
+            "stopLoss": null,
+            "takeProfit": null,
+            "confidence": 0.1,
+            "netPnl": 9,
+            "trades": 4,
+            "winRate": 100,
+            "maxDrawdown": 0,
+            "profitFactor": null,
+            "expectancy": 0.93,
+            "avgWin": 0.93,
+            "avgLoss": 0,
+            "fees": 4.5,
+            "elapsed": 2.4,
+            "coverageMode": "configured_native_streams",
+            "datasetSha256": "synthetic-ref-high",
+            "configurationNameMeaning": "generated_trial_request",
+            "lockedStopLossMeaning": "canonical_baseline_magnitude",
+            "stopLossMeaning": "strategy_configuration_magnitude_before_trade_contract"
+          },
+          {
+            "rank": 2,
+            "strategy": "RSI",
+            "parameterFormat": "native",
+            "configurationName": "synthetic-low",
+            "timeframe": null,
+            "stopLossPercent": 10,
+            "lockedStopLoss": 0.8,
+            "tierLabel": "default",
+            "tier1Target": null,
+            "tier2Target": null,
+            "tier3Target": null,
+            "stopLoss": null,
+            "takeProfit": null,
+            "confidence": 0.1,
+            "netPnl": 1,
+            "trades": 4,
+            "winRate": 100,
+            "maxDrawdown": 0,
+            "profitFactor": null,
+            "expectancy": 0.93,
+            "avgWin": 0.93,
+            "avgLoss": 0,
+            "fees": 4.5,
+            "elapsed": 2.4,
+            "coverageMode": "single_stream",
+            "datasetSha256": "synthetic-ref-low",
+            "configurationNameMeaning": "generated_trial_request",
+            "lockedStopLossMeaning": "canonical_baseline_magnitude",
+            "stopLossMeaning": "strategy_configuration_magnitude_before_trade_contract"
+          }
+        ],
+        "trades": [],
+        "equityCurve": [],
+        "exitBreakdown": []
+      },
+      "savedJson": "{\"source\":\"Matrix Sweep · RSI\",\"isMatrix\":true,\"summary\":{\"strategyName\":\"RSI\",\"startDate\":\"—\",\"endDate\":\"—\",\"startBalance\":0,\"finalBalance\":0,\"netPnL\":9,\"netPnLPct\":0,\"totalTrades\":8,\"winners\":2,\"losers\":0,\"winRate\":100,\"profitFactor\":null,\"avgWin\":0.93,\"avgLoss\":0,\"maxDrawdownPct\":0,\"losingStreak\":0,\"winningStreak\":0,\"totalFees\":0,\"configCount\":2,\"bestNetPnl\":9,\"bestStrategy\":\"RSI\",\"bestParams\":\"Generated trial synthetic-high · TF N/A · Configured stop magnitude (before final trade contract) 10% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 10% · Coverage mode (supplied): configured_native_streams · Dataset receipt SHA-256 (supplied reference): synthetic-ref-high\",\"worstNetPnl\":1,\"avgProfitFactor\":null,\"profitableConfigs\":2},\"configs\":[{\"rank\":1,\"strategy\":\"RSI\",\"parameterFormat\":\"native\",\"configurationName\":\"synthetic-high\",\"timeframe\":null,\"stopLossPercent\":10,\"lockedStopLoss\":0.8,\"tierLabel\":\"default\",\"tier1Target\":null,\"tier2Target\":null,\"tier3Target\":null,\"stopLoss\":null,\"takeProfit\":null,\"confidence\":0.1,\"netPnl\":9,\"trades\":4,\"winRate\":100,\"maxDrawdown\":0,\"profitFactor\":null,\"expectancy\":0.93,\"avgWin\":0.93,\"avgLoss\":0,\"fees\":4.5,\"elapsed\":2.4,\"coverageMode\":\"configured_native_streams\",\"datasetSha256\":\"synthetic-ref-high\",\"configurationNameMeaning\":\"generated_trial_request\",\"lockedStopLossMeaning\":\"canonical_baseline_magnitude\",\"stopLossMeaning\":\"strategy_configuration_magnitude_before_trade_contract\"},{\"rank\":2,\"strategy\":\"RSI\",\"parameterFormat\":\"native\",\"configurationName\":\"synthetic-low\",\"timeframe\":null,\"stopLossPercent\":10,\"lockedStopLoss\":0.8,\"tierLabel\":\"default\",\"tier1Target\":null,\"tier2Target\":null,\"tier3Target\":null,\"stopLoss\":null,\"takeProfit\":null,\"confidence\":0.1,\"netPnl\":1,\"trades\":4,\"winRate\":100,\"maxDrawdown\":0,\"profitFactor\":null,\"expectancy\":0.93,\"avgWin\":0.93,\"avgLoss\":0,\"fees\":4.5,\"elapsed\":2.4,\"coverageMode\":\"single_stream\",\"datasetSha256\":\"synthetic-ref-low\",\"configurationNameMeaning\":\"generated_trial_request\",\"lockedStopLossMeaning\":\"canonical_baseline_magnitude\",\"stopLossMeaning\":\"strategy_configuration_magnitude_before_trade_contract\"}],\"trades\":[],\"equityCurve\":[],\"exitBreakdown\":[]}",
+      "savedRunList": [
+        {
+          "key": "run:1796171919496",
+          "name": "Matrix Sweep · RSI",
+          "date": "2026-12-02T00:38:39.496Z",
+          "trades": 8,
+          "pf": null,
+          "pnl": 9
+        }
+      ],
+      "writes": 2,
+      "render": {
+        "hashes": {
+          "metricsHtml": {
+            "sha256": "0122cca4c6e569c49eb50a7d9416f43e9d8916a707175fe15a558bd1fba12d3a",
+            "bytes": 1128
+          },
+          "overviewHtml": {
+            "sha256": "60598e728323e6c4220a794b59e63d58a83798bad39ef95f2e3011a190a620d4",
+            "bytes": 3056
+          },
+          "tradesHtml": {
+            "sha256": "53784b422220612619b9017063e7c615d5e2d0488ffc791933b6370e772175ee",
+            "bytes": 2406
+          },
+          "analysisHtml": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          }
+        },
+        "panelTitles": [
+          "Top 10 Configs · Net P&L",
+          "Best measured generated trial",
+          "Top 10 Leaderboard"
+        ],
+        "parameters": [
+          {
+            "text": "Generated trial synthetic-high · TF N/A · Configured stop magnitude (before final trade contract) 10% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 10% · Coverage mode (supplied): configured_native_streams · Dataset receipt SHA-256 (supplied reference): synthetic-ref-high",
+            "html": "Generated trial synthetic-high · TF N/A · Configured stop magnitude (before final trade contract) 10% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 10% · Coverage mode (supplied): configured_native_streams · Dataset receipt SHA-256 (supplied reference): synthetic-ref-high",
+            "overviewOccurrences": 2,
+            "leaderboardOccurrences": 1
+          },
+          {
+            "text": "Generated trial synthetic-low · TF N/A · Configured stop magnitude (before final trade contract) 10% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 10% · Coverage mode (supplied): single_stream · Dataset receipt SHA-256 (supplied reference): synthetic-ref-low",
+            "html": "Generated trial synthetic-low · TF N/A · Configured stop magnitude (before final trade contract) 10% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 10% · Coverage mode (supplied): single_stream · Dataset receipt SHA-256 (supplied reference): synthetic-ref-low",
+            "overviewOccurrences": 1,
+            "leaderboardOccurrences": 1
+          }
+        ]
+      },
+      "reopenMatchesSaved": true,
+      "reopenDataSha256": "f2124b2aaf4b96900f67f5f7296a1f5a6bf9181b04fc4538bcc4bd25f1d575d7",
+      "reopenStorageWrites": 0,
+      "reopenRender": {
+        "hashes": {
+          "metricsHtml": {
+            "sha256": "0122cca4c6e569c49eb50a7d9416f43e9d8916a707175fe15a558bd1fba12d3a",
+            "bytes": 1128
+          },
+          "overviewHtml": {
+            "sha256": "60598e728323e6c4220a794b59e63d58a83798bad39ef95f2e3011a190a620d4",
+            "bytes": 3056
+          },
+          "tradesHtml": {
+            "sha256": "53784b422220612619b9017063e7c615d5e2d0488ffc791933b6370e772175ee",
+            "bytes": 2406
+          },
+          "analysisHtml": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          }
+        },
+        "panelTitles": [
+          "Top 10 Configs · Net P&L",
+          "Best measured generated trial",
+          "Top 10 Leaderboard"
+        ],
+        "parameters": [
+          {
+            "text": "Generated trial synthetic-high · TF N/A · Configured stop magnitude (before final trade contract) 10% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 10% · Coverage mode (supplied): configured_native_streams · Dataset receipt SHA-256 (supplied reference): synthetic-ref-high",
+            "html": "Generated trial synthetic-high · TF N/A · Configured stop magnitude (before final trade contract) 10% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 10% · Coverage mode (supplied): configured_native_streams · Dataset receipt SHA-256 (supplied reference): synthetic-ref-high",
+            "overviewOccurrences": 2,
+            "leaderboardOccurrences": 1
+          },
+          {
+            "text": "Generated trial synthetic-low · TF N/A · Configured stop magnitude (before final trade contract) 10% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 10% · Coverage mode (supplied): single_stream · Dataset receipt SHA-256 (supplied reference): synthetic-ref-low",
+            "html": "Generated trial synthetic-low · TF N/A · Configured stop magnitude (before final trade contract) 10% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 10% · Coverage mode (supplied): single_stream · Dataset receipt SHA-256 (supplied reference): synthetic-ref-low",
+            "overviewOccurrences": 1,
+            "leaderboardOccurrences": 1
+          }
+        ]
+      }
+    },
+    {
+      "version": "before",
+      "name": "legacy-matrix",
+      "basis": "Synthetic existing stopLoss/takeProfit Matrix shape without new metadata.",
+      "inputSha256": "a6be3b8dd4d57edc0b0f3d4b929dfdf6ea0e68b5f4c097eee85be40963f8e11a",
+      "inputBytes": 267,
+      "parsed": {
+        "format": "matrix",
+        "headers": [
+          "strategy",
+          "configurationname",
+          "stoploss",
+          "takeprofit",
+          "confidence",
+          "netpnl",
+          "trades",
+          "winrate",
+          "profitfactor",
+          "maxdrawdown",
+          "expectancy",
+          "avgwin",
+          "avgloss",
+          "fees",
+          "elapsed"
+        ],
+        "rows": [
+          {
+            "strategy": "RSI",
+            "configurationname": "legacy-trial",
+            "stoploss": "0.8",
+            "takeprofit": "1.5",
+            "confidence": "0.1",
+            "netpnl": "3.71",
+            "trades": "4",
+            "winrate": "100",
+            "profitfactor": "",
+            "maxdrawdown": "0",
+            "expectancy": "0.93",
+            "avgwin": "0.93",
+            "avgloss": "0",
+            "fees": "4.5",
+            "elapsed": "2.4"
+          }
+        ]
+      },
+      "nullPrototypeRows": true,
+      "callbackError": null,
+      "fileReaderReads": [
+        {
+          "name": "legacy-matrix.csv",
+          "bytes": 267,
+          "sha256": "a6be3b8dd4d57edc0b0f3d4b929dfdf6ea0e68b5f4c097eee85be40963f8e11a"
+        }
+      ],
+      "visibleError": "",
+      "data": {
+        "source": "Matrix Sweep · RSI",
+        "isMatrix": true,
+        "summary": {
+          "strategyName": "RSI",
+          "startDate": "—",
+          "endDate": "—",
+          "startBalance": 0,
+          "finalBalance": 0,
+          "netPnL": 3.71,
+          "netPnLPct": 0,
+          "totalTrades": 4,
+          "winners": 1,
+          "losers": 0,
+          "winRate": 100,
+          "profitFactor": null,
+          "avgWin": 0.93,
+          "avgLoss": 0,
+          "maxDrawdownPct": 0,
+          "losingStreak": 0,
+          "winningStreak": 0,
+          "totalFees": 0,
+          "configCount": 1,
+          "bestNetPnl": 3.71,
+          "bestStrategy": "RSI",
+          "bestParams": "Config legacy-trial · SL 0.8 · TP 1.5 · conf 10%",
+          "worstNetPnl": 3.71,
+          "avgProfitFactor": null,
+          "profitableConfigs": 1
+        },
+        "configs": [
+          {
+            "rank": 1,
+            "strategy": "RSI",
+            "parameterFormat": "legacy",
+            "configurationName": "legacy-trial",
+            "timeframe": null,
+            "stopLossPercent": null,
+            "lockedStopLoss": null,
+            "tierLabel": null,
+            "tier1Target": null,
+            "tier2Target": null,
+            "tier3Target": null,
+            "stopLoss": 0.8,
+            "takeProfit": 1.5,
+            "confidence": 0.1,
+            "netPnl": 3.71,
+            "trades": 4,
+            "winRate": 100,
+            "maxDrawdown": 0,
+            "profitFactor": null,
+            "expectancy": 0.93,
+            "avgWin": 0.93,
+            "avgLoss": 0,
+            "fees": 4.5,
+            "elapsed": 2.4
+          }
+        ],
+        "trades": [],
+        "equityCurve": [],
+        "exitBreakdown": []
+      },
+      "savedJson": "{\"source\":\"Matrix Sweep · RSI\",\"isMatrix\":true,\"summary\":{\"strategyName\":\"RSI\",\"startDate\":\"—\",\"endDate\":\"—\",\"startBalance\":0,\"finalBalance\":0,\"netPnL\":3.71,\"netPnLPct\":0,\"totalTrades\":4,\"winners\":1,\"losers\":0,\"winRate\":100,\"profitFactor\":null,\"avgWin\":0.93,\"avgLoss\":0,\"maxDrawdownPct\":0,\"losingStreak\":0,\"winningStreak\":0,\"totalFees\":0,\"configCount\":1,\"bestNetPnl\":3.71,\"bestStrategy\":\"RSI\",\"bestParams\":\"Config legacy-trial · SL 0.8 · TP 1.5 · conf 10%\",\"worstNetPnl\":3.71,\"avgProfitFactor\":null,\"profitableConfigs\":1},\"configs\":[{\"rank\":1,\"strategy\":\"RSI\",\"parameterFormat\":\"legacy\",\"configurationName\":\"legacy-trial\",\"timeframe\":null,\"stopLossPercent\":null,\"lockedStopLoss\":null,\"tierLabel\":null,\"tier1Target\":null,\"tier2Target\":null,\"tier3Target\":null,\"stopLoss\":0.8,\"takeProfit\":1.5,\"confidence\":0.1,\"netPnl\":3.71,\"trades\":4,\"winRate\":100,\"maxDrawdown\":0,\"profitFactor\":null,\"expectancy\":0.93,\"avgWin\":0.93,\"avgLoss\":0,\"fees\":4.5,\"elapsed\":2.4}],\"trades\":[],\"equityCurve\":[],\"exitBreakdown\":[]}",
+      "savedRunList": [
+        {
+          "key": "run:1796171919500",
+          "name": "Matrix Sweep · RSI",
+          "date": "2026-12-02T00:38:39.500Z",
+          "trades": 4,
+          "pf": null,
+          "pnl": 3.71
+        }
+      ],
+      "writes": 2,
+      "render": {
+        "hashes": {
+          "metricsHtml": {
+            "sha256": "44375f22eb0c884e675287aedfed9149aa463587cd251e90d4a67fe8d7e18f0d",
+            "bytes": 1128
+          },
+          "overviewHtml": {
+            "sha256": "02a4cf31b69b7dde8d706780d7ace13475af8962da528ebd5e372b54d1a9c410",
+            "bytes": 1791
+          },
+          "tradesHtml": {
+            "sha256": "65a6f80567f564ca488957de8536544fef95dafa34fa4cae8de47c0f251657fe",
+            "bytes": 1293
+          },
+          "analysisHtml": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          }
+        },
+        "panelTitles": [
+          "Top 10 Configs · Net P&L",
+          "Best Config",
+          "Top 10 Leaderboard"
+        ],
+        "parameters": [
+          {
+            "text": "Config legacy-trial · SL 0.8 · TP 1.5 · conf 10%",
+            "html": "Config legacy-trial · SL 0.8 · TP 1.5 · conf 10%",
+            "overviewOccurrences": 2,
+            "leaderboardOccurrences": 1
+          }
+        ]
+      },
+      "reopenMatchesSaved": true,
+      "reopenDataSha256": "5c475b7ad1f5adcf260c836840682a6f0d6fea84f4f0a1d0625c9259bf84e516",
+      "reopenStorageWrites": 0,
+      "reopenRender": {
+        "hashes": {
+          "metricsHtml": {
+            "sha256": "44375f22eb0c884e675287aedfed9149aa463587cd251e90d4a67fe8d7e18f0d",
+            "bytes": 1128
+          },
+          "overviewHtml": {
+            "sha256": "02a4cf31b69b7dde8d706780d7ace13475af8962da528ebd5e372b54d1a9c410",
+            "bytes": 1791
+          },
+          "tradesHtml": {
+            "sha256": "65a6f80567f564ca488957de8536544fef95dafa34fa4cae8de47c0f251657fe",
+            "bytes": 1293
+          },
+          "analysisHtml": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          }
+        },
+        "panelTitles": [
+          "Top 10 Configs · Net P&L",
+          "Best Config",
+          "Top 10 Leaderboard"
+        ],
+        "parameters": [
+          {
+            "text": "Config legacy-trial · SL 0.8 · TP 1.5 · conf 10%",
+            "html": "Config legacy-trial · SL 0.8 · TP 1.5 · conf 10%",
+            "overviewOccurrences": 2,
+            "leaderboardOccurrences": 1
+          }
+        ]
+      }
+    },
+    {
+      "version": "after",
+      "name": "legacy-matrix",
+      "basis": "Synthetic existing stopLoss/takeProfit Matrix shape without new metadata.",
+      "inputSha256": "a6be3b8dd4d57edc0b0f3d4b929dfdf6ea0e68b5f4c097eee85be40963f8e11a",
+      "inputBytes": 267,
+      "parsed": {
+        "format": "matrix",
+        "headers": [
+          "strategy",
+          "configurationname",
+          "stoploss",
+          "takeprofit",
+          "confidence",
+          "netpnl",
+          "trades",
+          "winrate",
+          "profitfactor",
+          "maxdrawdown",
+          "expectancy",
+          "avgwin",
+          "avgloss",
+          "fees",
+          "elapsed"
+        ],
+        "rows": [
+          {
+            "strategy": "RSI",
+            "configurationname": "legacy-trial",
+            "stoploss": "0.8",
+            "takeprofit": "1.5",
+            "confidence": "0.1",
+            "netpnl": "3.71",
+            "trades": "4",
+            "winrate": "100",
+            "profitfactor": "",
+            "maxdrawdown": "0",
+            "expectancy": "0.93",
+            "avgwin": "0.93",
+            "avgloss": "0",
+            "fees": "4.5",
+            "elapsed": "2.4"
+          }
+        ]
+      },
+      "nullPrototypeRows": true,
+      "callbackError": null,
+      "fileReaderReads": [
+        {
+          "name": "legacy-matrix.csv",
+          "bytes": 267,
+          "sha256": "a6be3b8dd4d57edc0b0f3d4b929dfdf6ea0e68b5f4c097eee85be40963f8e11a"
+        }
+      ],
+      "visibleError": "",
+      "data": {
+        "source": "Matrix Sweep · RSI",
+        "isMatrix": true,
+        "summary": {
+          "strategyName": "RSI",
+          "startDate": "—",
+          "endDate": "—",
+          "startBalance": 0,
+          "finalBalance": 0,
+          "netPnL": 3.71,
+          "netPnLPct": 0,
+          "totalTrades": 4,
+          "winners": 1,
+          "losers": 0,
+          "winRate": 100,
+          "profitFactor": null,
+          "avgWin": 0.93,
+          "avgLoss": 0,
+          "maxDrawdownPct": 0,
+          "losingStreak": 0,
+          "winningStreak": 0,
+          "totalFees": 0,
+          "configCount": 1,
+          "bestNetPnl": 3.71,
+          "bestStrategy": "RSI",
+          "bestParams": "Config legacy-trial · SL 0.8 · TP 1.5 · conf 10%",
+          "worstNetPnl": 3.71,
+          "avgProfitFactor": null,
+          "profitableConfigs": 1
+        },
+        "configs": [
+          {
+            "rank": 1,
+            "strategy": "RSI",
+            "parameterFormat": "legacy",
+            "configurationName": "legacy-trial",
+            "timeframe": null,
+            "stopLossPercent": null,
+            "lockedStopLoss": null,
+            "tierLabel": null,
+            "tier1Target": null,
+            "tier2Target": null,
+            "tier3Target": null,
+            "stopLoss": 0.8,
+            "takeProfit": 1.5,
+            "confidence": 0.1,
+            "netPnl": 3.71,
+            "trades": 4,
+            "winRate": 100,
+            "maxDrawdown": 0,
+            "profitFactor": null,
+            "expectancy": 0.93,
+            "avgWin": 0.93,
+            "avgLoss": 0,
+            "fees": 4.5,
+            "elapsed": 2.4
+          }
+        ],
+        "trades": [],
+        "equityCurve": [],
+        "exitBreakdown": []
+      },
+      "savedJson": "{\"source\":\"Matrix Sweep · RSI\",\"isMatrix\":true,\"summary\":{\"strategyName\":\"RSI\",\"startDate\":\"—\",\"endDate\":\"—\",\"startBalance\":0,\"finalBalance\":0,\"netPnL\":3.71,\"netPnLPct\":0,\"totalTrades\":4,\"winners\":1,\"losers\":0,\"winRate\":100,\"profitFactor\":null,\"avgWin\":0.93,\"avgLoss\":0,\"maxDrawdownPct\":0,\"losingStreak\":0,\"winningStreak\":0,\"totalFees\":0,\"configCount\":1,\"bestNetPnl\":3.71,\"bestStrategy\":\"RSI\",\"bestParams\":\"Config legacy-trial · SL 0.8 · TP 1.5 · conf 10%\",\"worstNetPnl\":3.71,\"avgProfitFactor\":null,\"profitableConfigs\":1},\"configs\":[{\"rank\":1,\"strategy\":\"RSI\",\"parameterFormat\":\"legacy\",\"configurationName\":\"legacy-trial\",\"timeframe\":null,\"stopLossPercent\":null,\"lockedStopLoss\":null,\"tierLabel\":null,\"tier1Target\":null,\"tier2Target\":null,\"tier3Target\":null,\"stopLoss\":0.8,\"takeProfit\":1.5,\"confidence\":0.1,\"netPnl\":3.71,\"trades\":4,\"winRate\":100,\"maxDrawdown\":0,\"profitFactor\":null,\"expectancy\":0.93,\"avgWin\":0.93,\"avgLoss\":0,\"fees\":4.5,\"elapsed\":2.4}],\"trades\":[],\"equityCurve\":[],\"exitBreakdown\":[]}",
+      "savedRunList": [
+        {
+          "key": "run:1796171919504",
+          "name": "Matrix Sweep · RSI",
+          "date": "2026-12-02T00:38:39.504Z",
+          "trades": 4,
+          "pf": null,
+          "pnl": 3.71
+        }
+      ],
+      "writes": 2,
+      "render": {
+        "hashes": {
+          "metricsHtml": {
+            "sha256": "44375f22eb0c884e675287aedfed9149aa463587cd251e90d4a67fe8d7e18f0d",
+            "bytes": 1128
+          },
+          "overviewHtml": {
+            "sha256": "02a4cf31b69b7dde8d706780d7ace13475af8962da528ebd5e372b54d1a9c410",
+            "bytes": 1791
+          },
+          "tradesHtml": {
+            "sha256": "65a6f80567f564ca488957de8536544fef95dafa34fa4cae8de47c0f251657fe",
+            "bytes": 1293
+          },
+          "analysisHtml": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          }
+        },
+        "panelTitles": [
+          "Top 10 Configs · Net P&L",
+          "Best Config",
+          "Top 10 Leaderboard"
+        ],
+        "parameters": [
+          {
+            "text": "Config legacy-trial · SL 0.8 · TP 1.5 · conf 10%",
+            "html": "Config legacy-trial · SL 0.8 · TP 1.5 · conf 10%",
+            "overviewOccurrences": 2,
+            "leaderboardOccurrences": 1
+          }
+        ]
+      },
+      "reopenMatchesSaved": true,
+      "reopenDataSha256": "5c475b7ad1f5adcf260c836840682a6f0d6fea84f4f0a1d0625c9259bf84e516",
+      "reopenStorageWrites": 0,
+      "reopenRender": {
+        "hashes": {
+          "metricsHtml": {
+            "sha256": "44375f22eb0c884e675287aedfed9149aa463587cd251e90d4a67fe8d7e18f0d",
+            "bytes": 1128
+          },
+          "overviewHtml": {
+            "sha256": "02a4cf31b69b7dde8d706780d7ace13475af8962da528ebd5e372b54d1a9c410",
+            "bytes": 1791
+          },
+          "tradesHtml": {
+            "sha256": "65a6f80567f564ca488957de8536544fef95dafa34fa4cae8de47c0f251657fe",
+            "bytes": 1293
+          },
+          "analysisHtml": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          }
+        },
+        "panelTitles": [
+          "Top 10 Configs · Net P&L",
+          "Best Config",
+          "Top 10 Leaderboard"
+        ],
+        "parameters": [
+          {
+            "text": "Config legacy-trial · SL 0.8 · TP 1.5 · conf 10%",
+            "html": "Config legacy-trial · SL 0.8 · TP 1.5 · conf 10%",
+            "overviewOccurrences": 2,
+            "leaderboardOccurrences": 1
+          }
+        ]
+      }
+    }
+  ],
+  "checks": [
+    "exact complete-page, JSON carrier, harness and supplied CSV identities",
+    "genuine: exact per-row provenance, previous metrics/order, real callback/save/reopen",
+    "mixed-headers: exact per-row provenance, previous metrics/order, real callback/save/reopen",
+    "missing-provenance: exact per-row provenance, previous metrics/order, real callback/save/reopen",
+    "empty-provenance: exact per-row provenance, previous metrics/order, real callback/save/reopen",
+    "unknown-provenance: exact per-row provenance, previous metrics/order, real callback/save/reopen",
+    "known-quoted-name: exact per-row provenance, previous metrics/order, real callback/save/reopen",
+    "two-row-identities: exact per-row provenance, previous metrics/order, real callback/save/reopen",
+    "legacy-matrix: exact per-row provenance, previous metrics/order, real callback/save/reopen",
+    "known supplied meanings, configured magnitude, baseline and receipt-reference labels",
+    "absent, explicitly empty and legacy metadata do not acquire known meaning",
+    "unknown/near-match tokens remain exact and explicit without known-token label inference",
+    "raw saved text and exact single HTML escaping at overview and leaderboard output",
+    "sort order retains each supplied row identity without first-row substitution",
+    "old processed saved data reopens without migration, inferred provenance or changed legacy display"
+  ],
+  "oldSavedRecord": {
+    "baselineObservation": "before/genuine",
+    "savedJson": "{\"source\":\"Matrix Sweep · RSI\",\"isMatrix\":true,\"summary\":{\"strategyName\":\"RSI\",\"startDate\":\"—\",\"endDate\":\"—\",\"startBalance\":0,\"finalBalance\":0,\"netPnL\":3.71,\"netPnLPct\":0,\"totalTrades\":4,\"winners\":1,\"losers\":0,\"winRate\":100,\"profitFactor\":null,\"avgWin\":0.93,\"avgLoss\":0,\"maxDrawdownPct\":0,\"losingStreak\":0,\"winningStreak\":0,\"totalFees\":0,\"configCount\":1,\"bestNetPnl\":3.71,\"bestStrategy\":\"RSI\",\"bestParams\":\"Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%\",\"worstNetPnl\":3.71,\"avgProfitFactor\":null,\"profitableConfigs\":1},\"configs\":[{\"rank\":1,\"strategy\":\"RSI\",\"parameterFormat\":\"native\",\"configurationName\":\"RSI_lockedsl0.8_def_c10\",\"timeframe\":null,\"stopLossPercent\":10,\"lockedStopLoss\":0.8,\"tierLabel\":\"default\",\"tier1Target\":null,\"tier2Target\":null,\"tier3Target\":null,\"stopLoss\":null,\"takeProfit\":null,\"confidence\":0.1,\"netPnl\":3.71,\"trades\":4,\"winRate\":100,\"maxDrawdown\":0,\"profitFactor\":null,\"expectancy\":0.93,\"avgWin\":0.93,\"avgLoss\":0,\"fees\":4.5,\"elapsed\":2.4}],\"trades\":[],\"equityCurve\":[],\"exitBreakdown\":[]}",
+    "reopenedDataSha256": "cedbcca11fc8b7e45513f50b6cfcdcd58353bb196f11164e2f2b1b003a72b891",
+    "matchesSaved": true,
+    "storageOperations": [
+      {
+        "method": "getItem",
+        "key": "ogz-run-list"
+      },
+      {
+        "method": "getItem",
+        "key": "run:1796171919400"
+      }
+    ],
+    "render": {
+      "hashes": {
+        "metricsHtml": {
+          "sha256": "44375f22eb0c884e675287aedfed9149aa463587cd251e90d4a67fe8d7e18f0d",
+          "bytes": 1128
+        },
+        "overviewHtml": {
+          "sha256": "ea770ab86f2ab94f43b7e51ef6f78fb8a4995a4e09586bf917c366c3ff6c3ca7",
+          "bytes": 1939
+        },
+        "tradesHtml": {
+          "sha256": "6edacebc302b9826586be7b6f464949fffaf6bde09f509dd887300369309e3db",
+          "bytes": 1367
+        },
+        "analysisHtml": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        }
+      },
+      "panelTitles": [
+        "Top 10 Configs · Net P&L",
+        "Best Config",
+        "Top 10 Leaderboard"
+      ],
+      "parameters": [
+        {
+          "text": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+          "html": "Config RSI_lockedsl0.8_def_c10 · TF N/A · Stop setting 10% · Locked SL 0.8% · Tiers default (N/A / N/A / N/A) · conf 10%",
+          "overviewOccurrences": 2,
+          "leaderboardOccurrences": 1
+        }
+      ]
+    }
+  },
+  "failure": null,
+  "actualChildExit": 0,
+  "identities": {
+    "baselinePageSha256": "815acf62368a00c7008d74d4103afa6b8e1bd56f30c0d112d243c265124cdbcb",
+    "candidatePageSha256": "59f558de51f91c7b8e7e831bb248809f0a71da9f03b5ccc2224076fc77081e24",
+    "genuineMatrixOriginal": {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/nonzero-01/artifacts/results/matrix-native-streams-ec4e92dfacfa-RSI-conf-2026-12-01-1796162663263.csv",
+      "sha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37",
+      "bytes": 594
+    },
+    "genuineOwnedCopy": {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-header-identity-repair/fixtures/matrix.csv",
+      "sha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37",
+      "bytes": 594
+    },
+    "harnessOriginal": {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-header-identity-repair/fixtures/browser-harness.cjs",
+      "sha256": "ef8d737699c746f507bd509fbe34ec4b6a5d9fd00531bb63eafdd3151f52fda0",
+      "bytes": 3967
+    },
+    "csvCarrier": {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/fixtures/csv-inputs.json",
+      "sha256": "f18a0f22a614f05fb45e82d41c68211472e899ac9b3b2d5220abba56b6076dd4",
+      "bytes": 6583
+    },
+    "cases": [
+      {
+        "name": "genuine",
+        "basis": "Unmodified owned genuine native Matrix CSV; reused prior execution evidence.",
+        "sha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37",
+        "bytes": 594
+      },
+      {
+        "name": "mixed-headers",
+        "basis": "Synthetic header case only; genuine data-cell bytes unchanged.",
+        "sha256": "29e8b78bcb39cfd16dc4dbda809b009aff78329fb806237cf577f0823e1708c0",
+        "bytes": 594
+      },
+      {
+        "name": "missing-provenance",
+        "basis": "Synthetic native-shaped legacy projection; five metadata columns omitted.",
+        "sha256": "f21e0b7552d40b78bdc69218fc492d4d6b6c95e854baf735582bcf9cb27ebc1e",
+        "bytes": 386
+      },
+      {
+        "name": "empty-provenance",
+        "basis": "Synthetic explicit empty metadata cells; columns remain supplied.",
+        "sha256": "bb35343374e5d50b56dbc8ba69dd20880d0099eb8a18d4ca23ee2a3fb4436e2e",
+        "bytes": 501
+      },
+      {
+        "name": "unknown-provenance",
+        "basis": "Synthetic unknown and near-match tokens with quoted separators, whitespace, newline and HTML metacharacters.",
+        "sha256": "404ecf7a3f3b2cf33d38b2d09833951885e87b96062ebe6ad2a019ada002ab8b",
+        "bytes": 704
+      },
+      {
+        "name": "known-quoted-name",
+        "basis": "Synthetic quoted configuration name with known supplied meaning tokens; no execution-identity claim.",
+        "sha256": "fb5de599d5c1ac4cf36b1e38bbfa3a9ef16a4e9c69a42ecc418ed19e8b4b1f95",
+        "bytes": 698
+      },
+      {
+        "name": "two-row-identities",
+        "basis": "Synthetic distinct row identities and net values, input order intentionally ascending.",
+        "sha256": "264dadbe0661c57be5bdc4e0bebc6d5b4b455fc43da5f0f1941adfa4da7c8777",
+        "bytes": 909
+      },
+      {
+        "name": "legacy-matrix",
+        "basis": "Synthetic existing stopLoss/takeProfit Matrix shape without new metadata.",
+        "sha256": "a6be3b8dd4d57edc0b0f3d4b929dfdf6ea0e68b5f4c097eee85be40963f8e11a",
+        "bytes": 267
+      }
+    ]
+  },
+  "completeInlineScriptSha256": {
+    "before": "5400567ece7c062e24d2a5f250708b31027c525d2c28aa469904acd3b42f24db",
+    "after": "d62cffa7b5ac2a266bc925dd99888ba05275543b9217db894bcb5749a5047d2d"
+  }
+}
+MATRIX_PROVENANCE_END

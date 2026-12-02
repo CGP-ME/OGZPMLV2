@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "frozenAtUtc": "2026-12-02T00:46:44.652556+00:00",
+  "candidateTree": "9533c806ddc35339fcbb9ee645221f7c28b094e5",
+  "base": "c50372c6ff4630a566deca00a6bddb5c3268cdba",
+  "candidatePageSha256": "59f558de51f91c7b8e7e831bb248809f0a71da9f03b5ccc2224076fc77081e24",
+  "authorFreezeSha256": "32ea67a38ce12e6cfd349dec82c550bfcb97094477883cac033a49de632e0b32",
+  "sourceFreezeSha256": "28ebb97137bb3f9a3a9f61ab57071e0242263c1f8e557767e9588d12890fd652",
+  "verdict": "Bounded delivery supported; no material contradiction established. Synthetic browser, reused CSV, unchanged storage failure and other named limits remain.",
+  "artifacts": [
+    {
+      "path": "FINAL-VERDICT.md",
+      "sha256": "b1ef24958c514681bfaeae3728c08f108cfe61aa9d8ca0b7fb7e41fabe63fb21",
+      "bytes": 3650,
+      "lines": 7
+    },
+    {
+      "path": "EVIDENCE-MANIFEST.json",
+      "sha256": "f14156ba434a0bf0c7f86ca2bf3ffc50beada009b055e1f2935ac171dd4b9edd",
+      "bytes": 26780,
+      "lines": 690
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "07f152a5af64c21c81940b7ff141a8ae7054b67cff21f02a49a633398cda7c55",
+      "bytes": 778,
+      "lines": 3
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "createdAtUtc": "2026-12-02T00:37:32.279628+00:00",
+  "question": "How does this fail or cost me money in production? Behavior: a JavaScript Matrix CSV row identity/parameter meaning is imported, saved, reopened and displayed by Command Center.",
+  "base": "c50372c6ff4630a566deca00a6bddb5c3268cdba",
+  "candidateTree": "9533c806ddc35339fcbb9ee645221f7c28b094e5",
+  "changedProductionPaths": [
+    "public/command-center.html"
+  ],
+  "alignmentCheckpointSha256": "6862075d19e6363b6831fa171435ccbb98648b751731f967a348c7dd6576e700",
+  "readBasis": "Pinned git show source only; complete diff inspected; no working production source, prior author/peer packet or duplicate full source copy.",
+  "diff": {
+    "sha256": "a8044068720b471e75029be2f5d67656c2ee94c5cf7a4a83523ac9b2530ea4e3",
+    "bytes": 4576,
+    "completeRead": true
+  },
+  "sources": [
+    {
+      "ref": "c50372c6ff4630a566deca00a6bddb5c3268cdba",
+      "path": "public/command-center.html",
+      "blob": "47e5c69a46287b4e90079a7454ef68d4ad107365",
+      "sha256": "815acf62368a00c7008d74d4103afa6b8e1bd56f30c0d112d243c265124cdbcb",
+      "bytes": 51382,
+      "totalLines": 865,
+      "completeReadRanges": [
+        [
+          290,
+          374
+        ],
+        [
+          791,
+          858
+        ]
+      ]
+    },
+    {
+      "ref": "9533c806ddc35339fcbb9ee645221f7c28b094e5",
+      "path": "public/command-center.html",
+      "blob": "49f3801d99e48718142a37315eebceded8efcf02",
+      "sha256": "59f558de51f91c7b8e7e831bb248809f0a71da9f03b5ccc2224076fc77081e24",
+      "bytes": 53353,
+      "totalLines": 885,
+      "completeReadRanges": [
+        [
+          176,
+          394
+        ],
+        [
+          599,
+          725
+        ],
+        [
+          765,
+          885
+        ]
+      ]
+    },
+    {
+      "ref": "9533c806ddc35339fcbb9ee645221f7c28b094e5",
+      "path": "tools/matrix-sweep.js",
+      "blob": "213b0dad99319d9fd16655c5af5f697dd1b47b21",
+      "sha256": "351d772933d723ca6c1310562ec465e2874c6ecc55007594e6eee84d06b743bb",
+      "bytes": 61337,
+      "totalLines": 1356,
+      "completeReadRanges": [
+        [
+          562,
+          605
+        ],
+        [
+          727,
+          772
+        ],
+        [
+          1043,
+          1079
+        ]
+      ]
+    },
+    {
+      "ref": "9533c806ddc35339fcbb9ee645221f7c28b094e5",
+      "path": "core/BacktestRunner.js",
+      "blob": "2b59675f4243dacec8d8ae5d0d0dbc1aedd93df5",
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "bytes": 45234,
+      "totalLines": 830,
+      "completeReadRanges": [
+        [
+          680,
+          707
+        ]
+      ]
+    }
+  ],
+  "searches": [
+    {
+      "ref": "9533c806ddc35339fcbb9ee645221f7c28b094e5",
+      "paths": [
+        "public/command-center.html"
+      ],
+      "terms": [
+        "matrixParameterText",
+        "matrixParameterHtml",
+        "bestParams",
+        "configurationNameMeaning",
+        "datasetSha256",
+        "fetch(",
+        "WebSocket",
+        "XMLHttpRequest"
+      ],
+      "result": "All parameter display sinks and metadata references traced; no network-call hit in this page search."
+    },
+    {
+      "ref": "9533c806ddc35339fcbb9ee645221f7c28b094e5",
+      "paths": [
+        "public",
+        "server",
+        "core",
+        "tools"
+      ],
+      "term": "ogz-run-list",
+      "exclusions": [
+        "tools/run-audit*",
+        "public backup/archive paths"
+      ],
+      "result": "Matches only in the reviewed Command Center page; bounded repository search, not an assertion about external consumers."
+    }
+  ],
+  "sourceAssessment": {
+    "introducedMaterialDefectEstablished": false,
+    "existingReachableLimit": "localStorage write failure is swallowed and run-list/payload persistence is separate; current render does not prove reopen availability.",
+    "behaviorExecuted": false
+  },
+  "priorExposure": "Returning investigator previously traced native/Matrix CSV writers, Command Center projection/storage callers and Phase10 at 92582b97, plus earlier Matrix/native/CSV/harvest work. This candidate was independently read before author evidence.",
+  "omissions": [
+    "No CSS/full non-Matrix renderer audit",
+    "No real CSV/dataset or browser/storage access",
+    "No quota/layout experiment",
+    "No external hash or worker verification",
+    "No third-party financial/date schema decision",
+    "No new implementation or production delivery verdict"
+  ],
+  "truncation": "None in this review phase; every listed read range and the full diff were displayed completely.",
+  "mutations": "Only new documents in this source review directory; no source, shared-document, runtime, provider or Git mutation."
+}

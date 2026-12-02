@@ -291,10 +291,25 @@
       const value = number => Number.isFinite(number) ? String(number) : 'N/A';
       const percent = number => Number.isFinite(number) ? `${number}%` : 'N/A';
       const tierPercent = target => Number.isFinite(target) ? percent(target * 100) : 'N/A';
+      const nameLabel = config.configurationNameMeaning === 'generated_trial_request' ? 'Generated trial' : 'Config';
+      const stopLabel = config.stopLossMeaning === 'strategy_configuration_magnitude_before_trade_contract'
+        ? 'Configured stop magnitude (before final trade contract)' : 'Stop setting';
+      const baselineLabel = config.lockedStopLossMeaning === 'canonical_baseline_magnitude'
+        ? 'Canonical stop baseline magnitude' : 'Locked SL';
       const parameters = config.parameterFormat === 'native'
-        ? `TF ${config.timeframe ?? 'N/A'} · Stop setting ${percent(config.stopLossPercent)} · Locked SL ${percent(config.lockedStopLoss)} · Tiers ${config.tierLabel ?? 'N/A'} (${tierPercent(config.tier1Target)} / ${tierPercent(config.tier2Target)} / ${tierPercent(config.tier3Target)})`
+        ? `TF ${config.timeframe ?? 'N/A'} · ${stopLabel} ${percent(config.stopLossPercent)} · ${baselineLabel} ${percent(config.lockedStopLoss)} · Tiers ${config.tierLabel ?? 'N/A'} (${tierPercent(config.tier1Target)} / ${tierPercent(config.tier2Target)} / ${tierPercent(config.tier3Target)})`
         : `SL ${value(config.stopLoss)} · TP ${value(config.takeProfit)}`;
-      return `${config.configurationName ? 'Config ' + config.configurationName + ' · ' : ''}${parameters} · conf ${Number.isFinite(config.confidence) ? (config.confidence * 100).toFixed(0) + '%' : 'N/A'}`;
+      const provenance = [];
+      if (config.coverageMode) provenance.push(`Coverage mode (supplied): ${config.coverageMode}`);
+      if (config.datasetSha256) provenance.push(`Dataset receipt SHA-256 (supplied reference): ${config.datasetSha256}`);
+      for (const [label, supplied, known] of [
+        ['Name meaning', config.configurationNameMeaning, 'generated_trial_request'],
+        ['Baseline meaning', config.lockedStopLossMeaning, 'canonical_baseline_magnitude'],
+        ['Stop meaning', config.stopLossMeaning, 'strategy_configuration_magnitude_before_trade_contract'],
+      ]) {
+        if (supplied && supplied !== known) provenance.push(`${label} (supplied): ${supplied}`);
+      }
+      return `${config.configurationName ? nameLabel + ' ' + config.configurationName + ' · ' : ''}${parameters} · conf ${Number.isFinite(config.confidence) ? (config.confidence * 100).toFixed(0) + '%' : 'N/A'}${provenance.length ? ' · ' + provenance.join(' · ') : ''}`;
     }
 
     function matrixParameterHtml(config) {
@@ -328,6 +343,11 @@
         avgLoss: Number(r.avgloss) || 0,
         fees: Number(r.fees) || 0,
         elapsed: Number(r.elapsed) || 0,
+        ...(Object.prototype.hasOwnProperty.call(r, 'coveragemode') ? { coverageMode: r.coveragemode } : {}),
+        ...(Object.prototype.hasOwnProperty.call(r, 'datasetsha256') ? { datasetSha256: r.datasetsha256 } : {}),
+        ...(Object.prototype.hasOwnProperty.call(r, 'configurationnamemeaning') ? { configurationNameMeaning: r.configurationnamemeaning } : {}),
+        ...(Object.prototype.hasOwnProperty.call(r, 'lockedstoplossmeaning') ? { lockedStopLossMeaning: r.lockedstoplossmeaning } : {}),
+        ...(Object.prototype.hasOwnProperty.call(r, 'stoplossmeaning') ? { stopLossMeaning: r.stoplossmeaning } : {}),
       })).sort((a, b) => b.netPnl - a.netPnl).map((c, i) => ({ ...c, rank: i + 1 }));
 
       const best = configs[0] || {};
@@ -646,7 +666,7 @@
       return `<div class="overview-grid">
         <div class="panel"><div class="panel-title">Top 10 Configs · Net P&L</div>${bestBars}</div>
         <div class="side-panels">
-          <div class="panel"><div class="panel-title">Best Config</div>
+          <div class="panel"><div class="panel-title">${configs[0]?.configurationNameMeaning === 'generated_trial_request' ? 'Best measured generated trial' : 'Best Config'}</div>
             <div style="font-size:13px;color:${C.gold};font-weight:600;margin-bottom:4px">${data.summary.bestStrategy}</div>
             <div style="font-size:11px;color:${C.textMid};font-family:'JetBrains Mono',monospace;margin-bottom:8px">${matrixParameterHtml(configs[0] || {})}</div>
             <div class="streaks-grid">

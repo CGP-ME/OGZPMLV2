@@ -1,0 +1,16 @@
+{
+  "capturedAtUtc": "2026-12-02T00:30:18.594589+00:00",
+  "base": "c50372c6ff4630a566deca00a6bddb5c3268cdba",
+  "branch": "codex/archive-legacy-env",
+  "headerDelivery": "70cafecf841437b327937ea7f19f6b4742ecf7e2",
+  "page": {
+    "path": "public/command-center.html",
+    "sha256": "815acf62368a00c7008d74d4103afa6b8e1bd56f30c0d112d243c265124cdbcb",
+    "bytes": 51382,
+    "gitBlob": "47e5c69a46287b4e90079a7454ef68d4ad107365",
+    "equalsHEAD": true
+  },
+  "continuity": "10 accepted operating hashes/counts rechecked unchanged before edits; prior complete/ranged reads reused from frozen preparation.",
+  "preparationManifestSha256": "0a1957519d978b747f60d8732d884daafb3f5b99d05c839bb3dae8d95f7d17c6",
+  "scope": "Only public/command-center.html and this implementation lane. Parent concurrent documentation delivery preserved. No execution before candidate/fixture review."
+}

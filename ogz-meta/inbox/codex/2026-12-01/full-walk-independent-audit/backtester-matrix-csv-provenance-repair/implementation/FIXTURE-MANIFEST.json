@@ -1,0 +1,81 @@
+{
+  "capturedAtUtc": "2026-12-02T00:38:10.518391+00:00",
+  "state": "Prepared and source-read; no helper, Node, browser or fixture execution. Awaiting parent execution release.",
+  "source": {
+    "path": "public/command-center.html",
+    "sha256": "59f558de51f91c7b8e7e831bb248809f0a71da9f03b5ccc2224076fc77081e24",
+    "bytes": 53353,
+    "lines": 885
+  },
+  "sourceManifest": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/SOURCE-MANIFEST.json",
+    "sha256": "86164fc3a3619452b7c56fde4a00d2eab6200e3c15ba74d921906bfe196cf11e",
+    "bytes": 1959,
+    "lines": 38
+  },
+  "parentReportedCandidateTree": "9533c806ddc35339fcbb9ee645221f7c28b094e5",
+  "fixtureArtifacts": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/PROOF-PLAN.md",
+      "sha256": "d3bf102fb29dfb08f1bcaa43dec03e1c03f8c0c2746775c14d7863c29ff854c5",
+      "bytes": 4208,
+      "lines": 17
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/capture-run.py",
+      "sha256": "25094cc6d0fc313a1e71666727d4fc0042752435e3711cf1bdc024253a8122b0",
+      "bytes": 2826,
+      "lines": 61
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/fixtures/provenance-01.cjs",
+      "sha256": "032c3bf7a64ef489104228836ae19663a1930f9f7e211dc74aad3fa97adde4f6",
+      "bytes": 12330,
+      "lines": 195
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/fixtures/browser-harness.cjs",
+      "sha256": "ef8d737699c746f507bd509fbe34ec4b6a5d9fd00531bb63eafdd3151f52fda0",
+      "bytes": 3967,
+      "lines": 94
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/fixtures/identities.json",
+      "sha256": "bbce7819dfd42fa62f0503c7f2221b85c4b9a414f4f5d76f0862aa965fdee53d",
+      "bytes": 3356,
+      "lines": 74
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/fixtures/csv-inputs.json",
+      "sha256": "f18a0f22a614f05fb45e82d41c68211472e899ac9b3b2d5220abba56b6076dd4",
+      "bytes": 6583,
+      "lines": 44
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/fixtures/baseline.html",
+      "sha256": "815acf62368a00c7008d74d4103afa6b8e1bd56f30c0d112d243c265124cdbcb",
+      "bytes": 51382,
+      "lines": 865
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/fixtures/candidate.html",
+      "sha256": "59f558de51f91c7b8e7e831bb248809f0a71da9f03b5ccc2224076fc77081e24",
+      "bytes": 53353,
+      "lines": 885
+    }
+  ],
+  "launcher": {
+    "path": "scripts/test-isolated.py",
+    "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+    "bytes": 6207,
+    "lines": 114
+  },
+  "plannedInvocation": [
+    "python3",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/capture-run.py",
+    "provenance-01"
+  ],
+  "captureBehavior": "Exact mandatory-launcher child argv persisted in INVOCATION.json; full stdout/stderr, actual exits, observations and post-run source identity. No timeout or trading worker.",
+  "exposure": "Only own prior frozen browser scaffold, own genuine CSV original/copy and current page/preparation. No reviewer packets read.",
+  "scope": "Eight CSV inputs before/after plus reopening one baseline-processed save; actual complete page callback/projection/render/storage with synthetic I/O. No new cases or reruns absent evidence."
+}

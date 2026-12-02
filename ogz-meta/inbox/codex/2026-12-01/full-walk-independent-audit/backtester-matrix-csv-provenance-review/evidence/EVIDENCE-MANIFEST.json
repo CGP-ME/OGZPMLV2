@@ -1,0 +1,690 @@
+{
+  "reviewedAtUtc": "2026-12-02T00:45:25.052076+00:00",
+  "scope": "Independent assessment of existing saved evidence only; no target execution or rerun. Source conclusion remains immutable.",
+  "base": "c50372c6ff4630a566deca00a6bddb5c3268cdba",
+  "candidateTree": "9533c806ddc35339fcbb9ee645221f7c28b094e5",
+  "authorFreeze": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/AUTHOR-FREEZE.json",
+    "sha256": "32ea67a38ce12e6cfd349dec82c550bfcb97094477883cac033a49de632e0b32",
+    "bytes": 6961,
+    "lines": 130
+  },
+  "sourceFreeze": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-review/source/FREEZE.json",
+    "sha256": "28ebb97137bb3f9a3a9f61ab57071e0242263c1f8e557767e9588d12890fd652",
+    "bytes": 1067,
+    "lines": 32
+  },
+  "sourceConclusion": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-review/source/SOURCE-CONCLUSION.md",
+    "sha256": "b3bef13a823f3d37de31b47a2fe74b8b130edf741ed77ad5fba2b002bcb8f941",
+    "bytes": 4875,
+    "lines": 15
+  },
+  "sourceAndInlineIdentity": [
+    {
+      "ref": "c50372c6ff4630a566deca00a6bddb5c3268cdba",
+      "pageSha256": "815acf62368a00c7008d74d4103afa6b8e1bd56f30c0d112d243c265124cdbcb",
+      "fixtureEqualsPinnedGit": true,
+      "inlineSha256": "5400567ece7c062e24d2a5f250708b31027c525d2c28aa469904acd3b42f24db",
+      "inlineMatchesObservation": true
+    },
+    {
+      "ref": "9533c806ddc35339fcbb9ee645221f7c28b094e5",
+      "pageSha256": "59f558de51f91c7b8e7e831bb248809f0a71da9f03b5ccc2224076fc77081e24",
+      "fixtureEqualsPinnedGit": true,
+      "inlineSha256": "d62cffa7b5ac2a266bc925dd99888ba05275543b9217db894bcb5749a5047d2d",
+      "inlineMatchesObservation": true
+    }
+  ],
+  "sourceDiffSha256": "a8044068720b471e75029be2f5d67656c2ee94c5cf7a4a83523ac9b2530ea4e3",
+  "authorArtifactCount": 19,
+  "authorArtifactBytes": 480116,
+  "allAuthorMembersMatch": true,
+  "authorArtifacts": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/BASELINE.json",
+      "sha256": "3089f95b8ac2f9420e516045a95404ece9a5e0711dab4b54e46207d6a389cb3b",
+      "bytes": 881,
+      "lines": 16,
+      "matchesFrozenBytes": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/CANDIDATE.patch",
+      "sha256": "a8044068720b471e75029be2f5d67656c2ee94c5cf7a4a83523ac9b2530ea4e3",
+      "bytes": 4576,
+      "lines": 53,
+      "matchesFrozenBytes": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/SOURCE-MANIFEST.json",
+      "sha256": "86164fc3a3619452b7c56fde4a00d2eab6200e3c15ba74d921906bfe196cf11e",
+      "bytes": 1959,
+      "lines": 38,
+      "matchesFrozenBytes": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/PROOF-PLAN.md",
+      "sha256": "d3bf102fb29dfb08f1bcaa43dec03e1c03f8c0c2746775c14d7863c29ff854c5",
+      "bytes": 4208,
+      "lines": 17,
+      "matchesFrozenBytes": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/FIXTURE-MANIFEST.json",
+      "sha256": "6d626b284f3634fe5ff82fc19cc2c4628218e9500f833232fb0bf641a3c33672",
+      "bytes": 4017,
+      "lines": 81,
+      "matchesFrozenBytes": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/capture-run.py",
+      "sha256": "25094cc6d0fc313a1e71666727d4fc0042752435e3711cf1bdc024253a8122b0",
+      "bytes": 2826,
+      "lines": 61,
+      "matchesFrozenBytes": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/fixtures/baseline.html",
+      "sha256": "815acf62368a00c7008d74d4103afa6b8e1bd56f30c0d112d243c265124cdbcb",
+      "bytes": 51382,
+      "lines": 865,
+      "matchesFrozenBytes": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/fixtures/candidate.html",
+      "sha256": "59f558de51f91c7b8e7e831bb248809f0a71da9f03b5ccc2224076fc77081e24",
+      "bytes": 53353,
+      "lines": 885,
+      "matchesFrozenBytes": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/fixtures/browser-harness.cjs",
+      "sha256": "ef8d737699c746f507bd509fbe34ec4b6a5d9fd00531bb63eafdd3151f52fda0",
+      "bytes": 3967,
+      "lines": 94,
+      "matchesFrozenBytes": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/fixtures/csv-inputs.json",
+      "sha256": "f18a0f22a614f05fb45e82d41c68211472e899ac9b3b2d5220abba56b6076dd4",
+      "bytes": 6583,
+      "lines": 44,
+      "matchesFrozenBytes": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/fixtures/identities.json",
+      "sha256": "bbce7819dfd42fa62f0503c7f2221b85c4b9a414f4f5d76f0862aa965fdee53d",
+      "bytes": 3356,
+      "lines": 74,
+      "matchesFrozenBytes": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/fixtures/provenance-01.cjs",
+      "sha256": "032c3bf7a64ef489104228836ae19663a1930f9f7e211dc74aad3fa97adde4f6",
+      "bytes": 12330,
+      "lines": 195,
+      "matchesFrozenBytes": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/runs/provenance-01/INVOCATION.json",
+      "sha256": "4e95edb4d0834f36a116b0602834510af85085c5a55e0e828efd8b0d128c13f0",
+      "bytes": 3699,
+      "lines": 72,
+      "matchesFrozenBytes": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/runs/provenance-01/STATUS.json",
+      "sha256": "66b0491793992b7c7e2bcd22b7538927d7e487c6c574ccdd13fc895625170717",
+      "bytes": 936,
+      "lines": 24,
+      "matchesFrozenBytes": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/runs/provenance-01/stdout.log",
+      "sha256": "c65ff593180c68fd7c607b46176b2f35c22ae2968efe71bb05b9f06408a92b84",
+      "bytes": 157991,
+      "lines": 3761,
+      "matchesFrozenBytes": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/runs/provenance-01/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "lines": 1,
+      "matchesFrozenBytes": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/runs/provenance-01/OBSERVATIONS.json",
+      "sha256": "2fa1ba28d19d52ddb73d0b5c5c230f5f5783e7ef97ccb2941f086dce6cefeea6",
+      "bytes": 157945,
+      "lines": 3759,
+      "matchesFrozenBytes": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/RESULTS.md",
+      "sha256": "68ef642b6b729935c1664256ad5449bfb5b621cce7949ef974c1daac637eea0f",
+      "bytes": 7215,
+      "lines": 40,
+      "matchesFrozenBytes": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/DELIVERY-ALLOWLIST.txt",
+      "sha256": "4ecfc5e29b173dc1580c72f0304e4e4afd22deec33631f278830c88c2f6f25e6",
+      "bytes": 2798,
+      "lines": 21,
+      "matchesFrozenBytes": true
+    }
+  ],
+  "reusedInputIdentityChecks": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/nonzero-01/artifacts/results/matrix-native-streams-ec4e92dfacfa-RSI-conf-2026-12-01-1796162663263.csv",
+      "sha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37",
+      "bytes": 594,
+      "lines": 2,
+      "role": "genuineMatrixOriginal",
+      "matchesDeclared": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-header-identity-repair/fixtures/matrix.csv",
+      "sha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37",
+      "bytes": 594,
+      "lines": 2,
+      "role": "genuineOwnedCopy",
+      "matchesDeclared": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-header-identity-repair/fixtures/browser-harness.cjs",
+      "sha256": "ef8d737699c746f507bd509fbe34ec4b6a5d9fd00531bb63eafdd3151f52fda0",
+      "bytes": 3967,
+      "lines": 94,
+      "role": "harnessOriginal",
+      "matchesDeclared": true
+    }
+  ],
+  "captureIdentity": {
+    "fixtureInvocationHashesMatch": true,
+    "wrapperHashMatches": true,
+    "launcherPinnedSha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+    "launcherFullReadRange": [
+      1,
+      114
+    ],
+    "sourceBeforeAfterIdentical": true
+  },
+  "run": {
+    "id": "provenance-01",
+    "startedUtc": "2026-12-02T00:38:38.732057+00:00",
+    "finishedUtc": "2026-12-02T00:38:39.583439+00:00",
+    "timeout": null,
+    "launcherExit": 0,
+    "fixtureReportedChildExit": 0,
+    "failure": null,
+    "observations": 16,
+    "completedChecks": 15,
+    "stdoutPayloadExactObservationBytes": true,
+    "stdoutOutsidePayload": "Only the two framing markers and final newline; no other stdout.",
+    "stderrComplete": "[helper isolation] disposable source snapshot; host runtime, credentials and network excluded\n"
+  },
+  "savedOutputComparisons": [
+    {
+      "case": "genuine",
+      "basis": "Unmodified owned genuine native Matrix CSV; reused prior execution evidence.",
+      "inputSha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37",
+      "parsedDataEqualBeforeAfter": true,
+      "priorDataEqualExceptFiveFieldsAndBestParams": true,
+      "metricsReceiptEqualBeforeAfter": true,
+      "baselineFieldsAbsent": true,
+      "candidateRows": [
+        {
+          "configurationName": "RSI_lockedsl0.8_def_c10",
+          "rank": 1,
+          "uniqueInputRow": true,
+          "fieldsExactIncludingAbsence": true
+        }
+      ],
+      "eachBeforeAfterRecord": {
+        "inputMatches": true,
+        "savedJsonExactData": true,
+        "savedHashMatchesReopenHash": true,
+        "reopenMatchesSavedRecorded": true,
+        "allRenderReceiptsEqualAfterReopen": true,
+        "allParameterHtmlExactEscaping": true,
+        "summaryTextEqualsBestRowText": true,
+        "callbackErrorsAbsent": true,
+        "twoSaveWritesZeroReopenWrites": true,
+        "oneReaderReadAtExactInputIdentity": true
+      },
+      "savedJson": [
+        {
+          "version": "before",
+          "savedJsonSha256": "cedbcca11fc8b7e45513f50b6cfcdcd58353bb196f11164e2f2b1b003a72b891",
+          "savedJsonBytes": 1098,
+          "occurrences": [
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "version": "after",
+          "savedJsonSha256": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9",
+          "savedJsonBytes": 1652,
+          "occurrences": [
+            [
+              2,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "case": "mixed-headers",
+      "basis": "Synthetic header case only; genuine data-cell bytes unchanged.",
+      "inputSha256": "29e8b78bcb39cfd16dc4dbda809b009aff78329fb806237cf577f0823e1708c0",
+      "parsedDataEqualBeforeAfter": true,
+      "priorDataEqualExceptFiveFieldsAndBestParams": true,
+      "metricsReceiptEqualBeforeAfter": true,
+      "baselineFieldsAbsent": true,
+      "candidateRows": [
+        {
+          "configurationName": "RSI_lockedsl0.8_def_c10",
+          "rank": 1,
+          "uniqueInputRow": true,
+          "fieldsExactIncludingAbsence": true
+        }
+      ],
+      "eachBeforeAfterRecord": {
+        "inputMatches": true,
+        "savedJsonExactData": true,
+        "savedHashMatchesReopenHash": true,
+        "reopenMatchesSavedRecorded": true,
+        "allRenderReceiptsEqualAfterReopen": true,
+        "allParameterHtmlExactEscaping": true,
+        "summaryTextEqualsBestRowText": true,
+        "callbackErrorsAbsent": true,
+        "twoSaveWritesZeroReopenWrites": true,
+        "oneReaderReadAtExactInputIdentity": true
+      },
+      "savedJson": [
+        {
+          "version": "before",
+          "savedJsonSha256": "cedbcca11fc8b7e45513f50b6cfcdcd58353bb196f11164e2f2b1b003a72b891",
+          "savedJsonBytes": 1098,
+          "occurrences": [
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "version": "after",
+          "savedJsonSha256": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9",
+          "savedJsonBytes": 1652,
+          "occurrences": [
+            [
+              2,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "case": "missing-provenance",
+      "basis": "Synthetic native-shaped legacy projection; five metadata columns omitted.",
+      "inputSha256": "f21e0b7552d40b78bdc69218fc492d4d6b6c95e854baf735582bcf9cb27ebc1e",
+      "parsedDataEqualBeforeAfter": true,
+      "priorDataEqualExceptFiveFieldsAndBestParams": true,
+      "metricsReceiptEqualBeforeAfter": true,
+      "baselineFieldsAbsent": true,
+      "candidateRows": [
+        {
+          "configurationName": "RSI_lockedsl0.8_def_c10",
+          "rank": 1,
+          "uniqueInputRow": true,
+          "fieldsExactIncludingAbsence": true
+        }
+      ],
+      "eachBeforeAfterRecord": {
+        "inputMatches": true,
+        "savedJsonExactData": true,
+        "savedHashMatchesReopenHash": true,
+        "reopenMatchesSavedRecorded": true,
+        "allRenderReceiptsEqualAfterReopen": true,
+        "allParameterHtmlExactEscaping": true,
+        "summaryTextEqualsBestRowText": true,
+        "callbackErrorsAbsent": true,
+        "twoSaveWritesZeroReopenWrites": true,
+        "oneReaderReadAtExactInputIdentity": true
+      },
+      "savedJson": [
+        {
+          "version": "before",
+          "savedJsonSha256": "cedbcca11fc8b7e45513f50b6cfcdcd58353bb196f11164e2f2b1b003a72b891",
+          "savedJsonBytes": 1098,
+          "occurrences": [
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "version": "after",
+          "savedJsonSha256": "cedbcca11fc8b7e45513f50b6cfcdcd58353bb196f11164e2f2b1b003a72b891",
+          "savedJsonBytes": 1098,
+          "occurrences": [
+            [
+              2,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "case": "empty-provenance",
+      "basis": "Synthetic explicit empty metadata cells; columns remain supplied.",
+      "inputSha256": "bb35343374e5d50b56dbc8ba69dd20880d0099eb8a18d4ca23ee2a3fb4436e2e",
+      "parsedDataEqualBeforeAfter": true,
+      "priorDataEqualExceptFiveFieldsAndBestParams": true,
+      "metricsReceiptEqualBeforeAfter": true,
+      "baselineFieldsAbsent": true,
+      "candidateRows": [
+        {
+          "configurationName": "RSI_lockedsl0.8_def_c10",
+          "rank": 1,
+          "uniqueInputRow": true,
+          "fieldsExactIncludingAbsence": true
+        }
+      ],
+      "eachBeforeAfterRecord": {
+        "inputMatches": true,
+        "savedJsonExactData": true,
+        "savedHashMatchesReopenHash": true,
+        "reopenMatchesSavedRecorded": true,
+        "allRenderReceiptsEqualAfterReopen": true,
+        "allParameterHtmlExactEscaping": true,
+        "summaryTextEqualsBestRowText": true,
+        "callbackErrorsAbsent": true,
+        "twoSaveWritesZeroReopenWrites": true,
+        "oneReaderReadAtExactInputIdentity": true
+      },
+      "savedJson": [
+        {
+          "version": "before",
+          "savedJsonSha256": "cedbcca11fc8b7e45513f50b6cfcdcd58353bb196f11164e2f2b1b003a72b891",
+          "savedJsonBytes": 1098,
+          "occurrences": [
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "version": "after",
+          "savedJsonSha256": "f11142bebb6bfbddd2e43d0cfbe88952bbe6c8c48ad29c6d494d681e0c07bfcd",
+          "savedJsonBytes": 1213,
+          "occurrences": [
+            [
+              2,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "case": "unknown-provenance",
+      "basis": "Synthetic unknown and near-match tokens with quoted separators, whitespace, newline and HTML metacharacters.",
+      "inputSha256": "404ecf7a3f3b2cf33d38b2d09833951885e87b96062ebe6ad2a019ada002ab8b",
+      "parsedDataEqualBeforeAfter": true,
+      "priorDataEqualExceptFiveFieldsAndBestParams": true,
+      "metricsReceiptEqualBeforeAfter": true,
+      "baselineFieldsAbsent": true,
+      "candidateRows": [
+        {
+          "configurationName": "RSI_lockedsl0.8_def_c10",
+          "rank": 1,
+          "uniqueInputRow": true,
+          "fieldsExactIncludingAbsence": true
+        }
+      ],
+      "eachBeforeAfterRecord": {
+        "inputMatches": true,
+        "savedJsonExactData": true,
+        "savedHashMatchesReopenHash": true,
+        "reopenMatchesSavedRecorded": true,
+        "allRenderReceiptsEqualAfterReopen": true,
+        "allParameterHtmlExactEscaping": true,
+        "summaryTextEqualsBestRowText": true,
+        "callbackErrorsAbsent": true,
+        "twoSaveWritesZeroReopenWrites": true,
+        "oneReaderReadAtExactInputIdentity": true
+      },
+      "savedJson": [
+        {
+          "version": "before",
+          "savedJsonSha256": "cedbcca11fc8b7e45513f50b6cfcdcd58353bb196f11164e2f2b1b003a72b891",
+          "savedJsonBytes": 1098,
+          "occurrences": [
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "version": "after",
+          "savedJsonSha256": "db4c5275c458dfb58206edfb1ff22c9c62982c862c53b98f8395e86a4559a31d",
+          "savedJsonBytes": 1798,
+          "occurrences": [
+            [
+              2,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "case": "known-quoted-name",
+      "basis": "Synthetic quoted configuration name with known supplied meaning tokens; no execution-identity claim.",
+      "inputSha256": "fb5de599d5c1ac4cf36b1e38bbfa3a9ef16a4e9c69a42ecc418ed19e8b4b1f95",
+      "parsedDataEqualBeforeAfter": true,
+      "priorDataEqualExceptFiveFieldsAndBestParams": true,
+      "metricsReceiptEqualBeforeAfter": true,
+      "baselineFieldsAbsent": true,
+      "candidateRows": [
+        {
+          "configurationName": "  Trial,<name>&\"'\t\nkept  ",
+          "rank": 1,
+          "uniqueInputRow": true,
+          "fieldsExactIncludingAbsence": true
+        }
+      ],
+      "eachBeforeAfterRecord": {
+        "inputMatches": true,
+        "savedJsonExactData": true,
+        "savedHashMatchesReopenHash": true,
+        "reopenMatchesSavedRecorded": true,
+        "allRenderReceiptsEqualAfterReopen": true,
+        "allParameterHtmlExactEscaping": true,
+        "summaryTextEqualsBestRowText": true,
+        "callbackErrorsAbsent": true,
+        "twoSaveWritesZeroReopenWrites": true,
+        "oneReaderReadAtExactInputIdentity": true
+      },
+      "savedJson": [
+        {
+          "version": "before",
+          "savedJsonSha256": "6d77d9cd2d3afb822fb9eb04efde3dd35a9735d15f01bd4827674251818ea3bd",
+          "savedJsonBytes": 1108,
+          "occurrences": [
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "version": "after",
+          "savedJsonSha256": "d6da83e871604c4b1a165cc10f5a4c84c9ddfebafd60886918d0c58bd9a66248",
+          "savedJsonBytes": 1662,
+          "occurrences": [
+            [
+              2,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "case": "two-row-identities",
+      "basis": "Synthetic distinct row identities and net values, input order intentionally ascending.",
+      "inputSha256": "264dadbe0661c57be5bdc4e0bebc6d5b4b455fc43da5f0f1941adfa4da7c8777",
+      "parsedDataEqualBeforeAfter": true,
+      "priorDataEqualExceptFiveFieldsAndBestParams": true,
+      "metricsReceiptEqualBeforeAfter": true,
+      "baselineFieldsAbsent": true,
+      "candidateRows": [
+        {
+          "configurationName": "synthetic-high",
+          "rank": 1,
+          "uniqueInputRow": true,
+          "fieldsExactIncludingAbsence": true
+        },
+        {
+          "configurationName": "synthetic-low",
+          "rank": 2,
+          "uniqueInputRow": true,
+          "fieldsExactIncludingAbsence": true
+        }
+      ],
+      "eachBeforeAfterRecord": {
+        "inputMatches": true,
+        "savedJsonExactData": true,
+        "savedHashMatchesReopenHash": true,
+        "reopenMatchesSavedRecorded": true,
+        "allRenderReceiptsEqualAfterReopen": true,
+        "allParameterHtmlExactEscaping": true,
+        "summaryTextEqualsBestRowText": true,
+        "callbackErrorsAbsent": true,
+        "twoSaveWritesZeroReopenWrites": true,
+        "oneReaderReadAtExactInputIdentity": true
+      },
+      "savedJson": [
+        {
+          "version": "before",
+          "savedJsonSha256": "c3b6ed2785953518a13efdd247d3572a01b9692564eb7443d042f84e82a228fc",
+          "savedJsonBytes": 1489,
+          "occurrences": [
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "version": "after",
+          "savedJsonSha256": "f2124b2aaf4b96900f67f5f7296a1f5a6bf9181b04fc4538bcc4bd25f1d575d7",
+          "savedJsonBytes": 2201,
+          "occurrences": [
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "case": "legacy-matrix",
+      "basis": "Synthetic existing stopLoss/takeProfit Matrix shape without new metadata.",
+      "inputSha256": "a6be3b8dd4d57edc0b0f3d4b929dfdf6ea0e68b5f4c097eee85be40963f8e11a",
+      "parsedDataEqualBeforeAfter": true,
+      "priorDataEqualExceptFiveFieldsAndBestParams": true,
+      "metricsReceiptEqualBeforeAfter": true,
+      "baselineFieldsAbsent": true,
+      "candidateRows": [
+        {
+          "configurationName": "legacy-trial",
+          "rank": 1,
+          "uniqueInputRow": true,
+          "fieldsExactIncludingAbsence": true
+        }
+      ],
+      "eachBeforeAfterRecord": {
+        "inputMatches": true,
+        "savedJsonExactData": true,
+        "savedHashMatchesReopenHash": true,
+        "reopenMatchesSavedRecorded": true,
+        "allRenderReceiptsEqualAfterReopen": true,
+        "allParameterHtmlExactEscaping": true,
+        "summaryTextEqualsBestRowText": true,
+        "callbackErrorsAbsent": true,
+        "twoSaveWritesZeroReopenWrites": true,
+        "oneReaderReadAtExactInputIdentity": true
+      },
+      "savedJson": [
+        {
+          "version": "before",
+          "savedJsonSha256": "5c475b7ad1f5adcf260c836840682a6f0d6fea84f4f0a1d0625c9259bf84e516",
+          "savedJsonBytes": 1009,
+          "occurrences": [
+            [
+              2,
+              1
+            ]
+          ]
+        },
+        {
+          "version": "after",
+          "savedJsonSha256": "5c475b7ad1f5adcf260c836840682a6f0d6fea84f4f0a1d0625c9259bf84e516",
+          "savedJsonBytes": 1009,
+          "occurrences": [
+            [
+              2,
+              1
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "oldSavedRecordComparisons": {
+    "savedJsonEqualsBaselineGenuine": true,
+    "savedShaMatchesReopenedSha": true,
+    "recordedMatchesSaved": true,
+    "renderEqualsBaselineGenuine": true,
+    "onlyReads": true
+  },
+  "readBasis": {
+    "authorNarrativeAndScaffold": "Full RESULTS 1-40, PROOF-PLAN 1-17, capture 1-61, harness 1-94, diagnostic 1-195, identities 1-74, input JSON 1-44, invocation 1-72, status 1-24, source/fixture/baseline manifests and allowlist fully read.",
+    "sourceCopies": "Exact byte equality with pinned pages; source ranges retained in immutable source manifest, not falsely claimed as fresh whole-page semantic reads.",
+    "output": "All 16 complete observation objects, all top-level fields, old-save record and full stderr reviewed. Saved JSON and duplicate reopen records inspected by full equality/hash comparisons against the displayed data/render records; all raw bytes preserved in author packet.",
+    "truncationRecovery": "One aggregate tool output clipped the middle of observations 8-15. Both ranges were recovered completely in a subsequent bounded read; no evidence artifact or target run was repeated."
+  },
+  "limits": [
+    "DOM/FileReader/localStorage are synthetic; storage is an in-memory Map whose writes always succeed. No real browser, disk durability, quota/denied storage, asynchronous FileReader failure, layout/accessibility or external analytics proof.",
+    "Rendered output evidence retains exact parameter fragments, titles, occurrence counts and whole-region hashes; it does not retain full rendered-region HTML or separately serialized reopened data. Fixture source, raw saved JSON, reopened JSON hashes and complete region-hash comparisons establish the stated bounded observations.",
+    "One genuine CSV is reused historical output; seven cases are synthetic. No fresh Matrix/native worker, trade, fee, dataset receipt verification or overall backtester acceptance.",
+    "Unchanged storage exception swallowing and non-atomic list/payload writes remain open as recorded in source conclusion. No recovery of metadata dropped from old saves.",
+    "No Mercury or panel review claimed; independent review under the authorized clean-Astra exception."
+  ],
+  "exposure": "Author evidence first read only after source freeze/release. Prior native/Matrix/CSV exposure already disclosed. Exact reused CSV/harness bytes read for custody only; no neighboring prior/peer reports. A brief memory registry search returned general correctness/scope guidance plus historical alignment/runtime snippets; none supplied current technical findings or verdict."
+}

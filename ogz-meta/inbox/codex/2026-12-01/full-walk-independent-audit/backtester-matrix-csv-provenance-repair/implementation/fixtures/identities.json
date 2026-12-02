@@ -1,0 +1,74 @@
+{
+  "baselinePageSha256": "815acf62368a00c7008d74d4103afa6b8e1bd56f30c0d112d243c265124cdbcb",
+  "candidatePageSha256": "59f558de51f91c7b8e7e831bb248809f0a71da9f03b5ccc2224076fc77081e24",
+  "genuineMatrixOriginal": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/nonzero-01/artifacts/results/matrix-native-streams-ec4e92dfacfa-RSI-conf-2026-12-01-1796162663263.csv",
+    "sha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37",
+    "bytes": 594
+  },
+  "genuineOwnedCopy": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-header-identity-repair/fixtures/matrix.csv",
+    "sha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37",
+    "bytes": 594
+  },
+  "harnessOriginal": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-header-identity-repair/fixtures/browser-harness.cjs",
+    "sha256": "ef8d737699c746f507bd509fbe34ec4b6a5d9fd00531bb63eafdd3151f52fda0",
+    "bytes": 3967
+  },
+  "csvCarrier": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/fixtures/csv-inputs.json",
+    "sha256": "f18a0f22a614f05fb45e82d41c68211472e899ac9b3b2d5220abba56b6076dd4",
+    "bytes": 6583
+  },
+  "cases": [
+    {
+      "name": "genuine",
+      "basis": "Unmodified owned genuine native Matrix CSV; reused prior execution evidence.",
+      "sha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37",
+      "bytes": 594
+    },
+    {
+      "name": "mixed-headers",
+      "basis": "Synthetic header case only; genuine data-cell bytes unchanged.",
+      "sha256": "29e8b78bcb39cfd16dc4dbda809b009aff78329fb806237cf577f0823e1708c0",
+      "bytes": 594
+    },
+    {
+      "name": "missing-provenance",
+      "basis": "Synthetic native-shaped legacy projection; five metadata columns omitted.",
+      "sha256": "f21e0b7552d40b78bdc69218fc492d4d6b6c95e854baf735582bcf9cb27ebc1e",
+      "bytes": 386
+    },
+    {
+      "name": "empty-provenance",
+      "basis": "Synthetic explicit empty metadata cells; columns remain supplied.",
+      "sha256": "bb35343374e5d50b56dbc8ba69dd20880d0099eb8a18d4ca23ee2a3fb4436e2e",
+      "bytes": 501
+    },
+    {
+      "name": "unknown-provenance",
+      "basis": "Synthetic unknown and near-match tokens with quoted separators, whitespace, newline and HTML metacharacters.",
+      "sha256": "404ecf7a3f3b2cf33d38b2d09833951885e87b96062ebe6ad2a019ada002ab8b",
+      "bytes": 704
+    },
+    {
+      "name": "known-quoted-name",
+      "basis": "Synthetic quoted configuration name with known supplied meaning tokens; no execution-identity claim.",
+      "sha256": "fb5de599d5c1ac4cf36b1e38bbfa3a9ef16a4e9c69a42ecc418ed19e8b4b1f95",
+      "bytes": 698
+    },
+    {
+      "name": "two-row-identities",
+      "basis": "Synthetic distinct row identities and net values, input order intentionally ascending.",
+      "sha256": "264dadbe0661c57be5bdc4e0bebc6d5b4b455fc43da5f0f1941adfa4da7c8777",
+      "bytes": 909
+    },
+    {
+      "name": "legacy-matrix",
+      "basis": "Synthetic existing stopLoss/takeProfit Matrix shape without new metadata.",
+      "sha256": "a6be3b8dd4d57edc0b0f3d4b929dfdf6ea0e68b5f4c097eee85be40963f8e11a",
+      "bytes": 267
+    }
+  ]
+}

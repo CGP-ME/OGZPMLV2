@@ -1,0 +1,3 @@
+# Evidence provenance
+
+Source: current Command Center and Matrix producer code pinned to `c50372c6`, candidate tree `9533c806`, one isolated before/after page execution on 2026-12-02 UTC, and an independent Astra source/evidence review. Kept because it records an actual importer projection loss and its bounded correction without altering backtest values or trading behavior. `DELIVERY-MANIFEST.json` lists the exact author, parent and review artifacts with SHA-256 identities; the original author and reviewer freezes are retained. The evidence packet began under the December 1 full-walk collection and continues here to preserve its existing links. This is an inbox evidence packet, not a canonical policy promotion or a live deployment receipt.

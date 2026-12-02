@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "frozenAtUtc": "2026-12-02T00:37:32.280919+00:00",
+  "phase": "independent source review before author evidence",
+  "base": "c50372c6ff4630a566deca00a6bddb5c3268cdba",
+  "candidateTree": "9533c806ddc35339fcbb9ee645221f7c28b094e5",
+  "candidatePageSha256": "59f558de51f91c7b8e7e831bb248809f0a71da9f03b5ccc2224076fc77081e24",
+  "diffSha256": "a8044068720b471e75029be2f5d67656c2ee94c5cf7a4a83523ac9b2530ea4e3",
+  "authorOrPeerFindingsRead": false,
+  "targetExecuted": false,
+  "productionOrGitMutated": false,
+  "artifacts": [
+    {
+      "path": "SOURCE-CONCLUSION.md",
+      "sha256": "b3bef13a823f3d37de31b47a2fe74b8b130edf741ed77ad5fba2b002bcb8f941",
+      "bytes": 4875,
+      "lines": 15
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "sha256": "bdeea70d10059ca0b0d6ab498758a5cd932e484a8dff74286e2b6ff7ea93f941",
+      "bytes": 4722,
+      "lines": 145
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "4ee0f3c04cabe74ecc9cd80a58e1f62092d7fbe6b20f52dc255a9f75d8d7d07b",
+      "bytes": 800,
+      "lines": 7
+    }
+  ]
+}

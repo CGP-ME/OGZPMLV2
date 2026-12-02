@@ -1,0 +1,11 @@
+{
+  "pinnedAtUtc": "2026-12-02T00:33:30.651222+00:00",
+  "base": "c50372c6ff4630a566deca00a6bddb5c3268cdba",
+  "candidateTree": "9533c806ddc35339fcbb9ee645221f7c28b094e5",
+  "productionPaths": [
+    "public/command-center.html"
+  ],
+  "pageSha256": "59f558de51f91c7b8e7e831bb248809f0a71da9f03b5ccc2224076fc77081e24",
+  "diffSha256": "a8044068720b471e75029be2f5d67656c2ee94c5cf7a4a83523ac9b2530ea4e3",
+  "note": "Parent inspected full source diff and staged only this authorized logical change. Inherited work remains unstaged; no commit or activation yet."
+}

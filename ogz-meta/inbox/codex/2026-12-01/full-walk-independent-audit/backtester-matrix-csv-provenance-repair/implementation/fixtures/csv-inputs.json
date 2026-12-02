@@ -1,0 +1,44 @@
+{
+  "cases": [
+    {
+      "name": "genuine",
+      "basis": "Unmodified owned genuine native Matrix CSV; reused prior execution evidence.",
+      "csv": "strategy,configurationName,timeframe,lockedStopLoss,stopLossPercent,tierLabel,tier1Target,tier2Target,tier3Target,confidence,netPnl,trades,winRate,maxDrawdown,profitFactor,expectancy,avgWin,avgLoss,fees,elapsed,coverageMode,datasetSha256,configurationNameMeaning,lockedStopLossMeaning,stopLossMeaning\nRSI,RSI_lockedsl0.8_def_c10,,0.8,10,default,,,,0.1,3.71,4,100.00,0.00,,0.93,0.93,0.00,4.50,2.4,configured_native_streams,ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048,generated_trial_request,canonical_baseline_magnitude,strategy_configuration_magnitude_before_trade_contract"
+    },
+    {
+      "name": "mixed-headers",
+      "basis": "Synthetic header case only; genuine data-cell bytes unchanged.",
+      "csv": "StRaTeGy,cOnFiGuRaTiOnNaMe,tImEfRaMe,lOcKeDsToPlOsS,StOpLoSsPeRcEnT,TiErLaBeL,TiEr1tArGeT,TiEr2tArGeT,TiEr3tArGeT,CoNfIdEnCe,nEtPnL,TrAdEs,wInRaTe,mAxDrAwDoWn,pRoFiTfAcToR,ExPeCtAnCy,aVgWiN,AvGlOsS,FeEs,eLaPsEd,cOvErAgEmOdE,DaTaSeTsHa256,CoNfIgUrAtIoNnAmEmEaNiNg,lOcKeDsToPlOsSmEaNiNg,sToPlOsSmEaNiNg\nRSI,RSI_lockedsl0.8_def_c10,,0.8,10,default,,,,0.1,3.71,4,100.00,0.00,,0.93,0.93,0.00,4.50,2.4,configured_native_streams,ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048,generated_trial_request,canonical_baseline_magnitude,strategy_configuration_magnitude_before_trade_contract"
+    },
+    {
+      "name": "missing-provenance",
+      "basis": "Synthetic native-shaped legacy projection; five metadata columns omitted.",
+      "csv": "\"strategy\",\"configurationName\",\"timeframe\",\"lockedStopLoss\",\"stopLossPercent\",\"tierLabel\",\"tier1Target\",\"tier2Target\",\"tier3Target\",\"confidence\",\"netPnl\",\"trades\",\"winRate\",\"maxDrawdown\",\"profitFactor\",\"expectancy\",\"avgWin\",\"avgLoss\",\"fees\",\"elapsed\"\n\"RSI\",\"RSI_lockedsl0.8_def_c10\",\"\",\"0.8\",\"10\",\"default\",\"\",\"\",\"\",\"0.1\",\"3.71\",\"4\",\"100.00\",\"0.00\",\"\",\"0.93\",\"0.93\",\"0.00\",\"4.50\",\"2.4\"\n"
+    },
+    {
+      "name": "empty-provenance",
+      "basis": "Synthetic explicit empty metadata cells; columns remain supplied.",
+      "csv": "\"strategy\",\"configurationName\",\"timeframe\",\"lockedStopLoss\",\"stopLossPercent\",\"tierLabel\",\"tier1Target\",\"tier2Target\",\"tier3Target\",\"confidence\",\"netPnl\",\"trades\",\"winRate\",\"maxDrawdown\",\"profitFactor\",\"expectancy\",\"avgWin\",\"avgLoss\",\"fees\",\"elapsed\",\"coverageMode\",\"datasetSha256\",\"configurationNameMeaning\",\"lockedStopLossMeaning\",\"stopLossMeaning\"\n\"RSI\",\"RSI_lockedsl0.8_def_c10\",\"\",\"0.8\",\"10\",\"default\",\"\",\"\",\"\",\"0.1\",\"3.71\",\"4\",\"100.00\",\"0.00\",\"\",\"0.93\",\"0.93\",\"0.00\",\"4.50\",\"2.4\",\"\",\"\",\"\",\"\",\"\"\n"
+    },
+    {
+      "name": "unknown-provenance",
+      "basis": "Synthetic unknown and near-match tokens with quoted separators, whitespace, newline and HTML metacharacters.",
+      "csv": "\"strategy\",\"configurationName\",\"timeframe\",\"lockedStopLoss\",\"stopLossPercent\",\"tierLabel\",\"tier1Target\",\"tier2Target\",\"tier3Target\",\"confidence\",\"netPnl\",\"trades\",\"winRate\",\"maxDrawdown\",\"profitFactor\",\"expectancy\",\"avgWin\",\"avgLoss\",\"fees\",\"elapsed\",\"coverageMode\",\"datasetSha256\",\"configurationNameMeaning\",\"lockedStopLossMeaning\",\"stopLossMeaning\"\n\"RSI\",\"RSI_lockedsl0.8_def_c10\",\"\",\"0.8\",\"10\",\"default\",\"\",\"\",\"\",\"0.1\",\"3.71\",\"4\",\"100.00\",\"0.00\",\"\",\"0.93\",\"0.93\",\"0.00\",\"4.50\",\"2.4\",\"  synthetic mode, <cover>&\"\"'\t\nkept  \",\"  supplied-reference,<digest>&\"\"'\nend  \",\"generated_trial_request \",\"CANONICAL_BASELINE_MAGNITUDE\",\"strategy_configuration_magnitude_before_trade_contract<unknown>&\"\"'\n tail  \"\n"
+    },
+    {
+      "name": "known-quoted-name",
+      "basis": "Synthetic quoted configuration name with known supplied meaning tokens; no execution-identity claim.",
+      "csv": "\"strategy\",\"configurationName\",\"timeframe\",\"lockedStopLoss\",\"stopLossPercent\",\"tierLabel\",\"tier1Target\",\"tier2Target\",\"tier3Target\",\"confidence\",\"netPnl\",\"trades\",\"winRate\",\"maxDrawdown\",\"profitFactor\",\"expectancy\",\"avgWin\",\"avgLoss\",\"fees\",\"elapsed\",\"coverageMode\",\"datasetSha256\",\"configurationNameMeaning\",\"lockedStopLossMeaning\",\"stopLossMeaning\"\n\"RSI\",\"  Trial,<name>&\"\"'\t\nkept  \",\"\",\"0.8\",\"10\",\"default\",\"\",\"\",\"\",\"0.1\",\"3.71\",\"4\",\"100.00\",\"0.00\",\"\",\"0.93\",\"0.93\",\"0.00\",\"4.50\",\"2.4\",\"configured_native_streams\",\"ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048\",\"generated_trial_request\",\"canonical_baseline_magnitude\",\"strategy_configuration_magnitude_before_trade_contract\"\n"
+    },
+    {
+      "name": "two-row-identities",
+      "basis": "Synthetic distinct row identities and net values, input order intentionally ascending.",
+      "csv": "\"strategy\",\"configurationName\",\"timeframe\",\"lockedStopLoss\",\"stopLossPercent\",\"tierLabel\",\"tier1Target\",\"tier2Target\",\"tier3Target\",\"confidence\",\"netPnl\",\"trades\",\"winRate\",\"maxDrawdown\",\"profitFactor\",\"expectancy\",\"avgWin\",\"avgLoss\",\"fees\",\"elapsed\",\"coverageMode\",\"datasetSha256\",\"configurationNameMeaning\",\"lockedStopLossMeaning\",\"stopLossMeaning\"\n\"RSI\",\"synthetic-low\",\"\",\"0.8\",\"10\",\"default\",\"\",\"\",\"\",\"0.1\",\"1\",\"4\",\"100.00\",\"0.00\",\"\",\"0.93\",\"0.93\",\"0.00\",\"4.50\",\"2.4\",\"single_stream\",\"synthetic-ref-low\",\"generated_trial_request\",\"canonical_baseline_magnitude\",\"strategy_configuration_magnitude_before_trade_contract\"\n\"RSI\",\"synthetic-high\",\"\",\"0.8\",\"10\",\"default\",\"\",\"\",\"\",\"0.1\",\"9\",\"4\",\"100.00\",\"0.00\",\"\",\"0.93\",\"0.93\",\"0.00\",\"4.50\",\"2.4\",\"configured_native_streams\",\"synthetic-ref-high\",\"generated_trial_request\",\"canonical_baseline_magnitude\",\"strategy_configuration_magnitude_before_trade_contract\"\n"
+    },
+    {
+      "name": "legacy-matrix",
+      "basis": "Synthetic existing stopLoss/takeProfit Matrix shape without new metadata.",
+      "csv": "\"strategy\",\"configurationName\",\"stopLoss\",\"takeProfit\",\"confidence\",\"netPnl\",\"trades\",\"winRate\",\"profitFactor\",\"maxDrawdown\",\"expectancy\",\"avgWin\",\"avgLoss\",\"fees\",\"elapsed\"\n\"RSI\",\"legacy-trial\",\"0.8\",\"1.5\",\"0.1\",\"3.71\",\"4\",\"100\",\"\",\"0\",\"0.93\",\"0.93\",\"0\",\"4.5\",\"2.4\"\n"
+    }
+  ]
+}

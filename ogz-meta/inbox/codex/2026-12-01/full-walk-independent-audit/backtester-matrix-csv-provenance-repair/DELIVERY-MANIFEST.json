@@ -1,0 +1,190 @@
+{
+  "recordedAtUtc": "2026-12-02T00:50:31.605011+00:00",
+  "logicalChange": "Preserve supplied Matrix CSV provenance in the existing result viewer",
+  "sourceBase": "c50372c6ff4630a566deca00a6bddb5c3268cdba",
+  "reviewedSourceTree": "9533c806ddc35339fcbb9ee645221f7c28b094e5",
+  "productionFiles": [
+    {
+      "path": "public/command-center.html",
+      "sha256": "59f558de51f91c7b8e7e831bb248809f0a71da9f03b5ccc2224076fc77081e24"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/MANIFEST.md",
+      "sha256": "225b1d4319ac9d8866508b795f808296be2b10a08f0466968ff7ccf71dd58e65",
+      "bytes": 750
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/PARENT-CANDIDATE-PIN.json",
+      "sha256": "1b1668c722be0e9ac914ea52ac810e1ad799c2bcbe359cb73e84188149b3338c",
+      "bytes": 559
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/PARENT-VALIDATION.json",
+      "sha256": "8369d7865b223823cb753ba2b21ac838c37a38e511f9397e0428bd2048357151",
+      "bytes": 1331
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/README.md",
+      "sha256": "92962a275ac7a66a49a75fa67aebd065595847af9bee9421525b4c2b3f684881",
+      "bytes": 3000
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/AUTHOR-FREEZE.json",
+      "sha256": "32ea67a38ce12e6cfd349dec82c550bfcb97094477883cac033a49de632e0b32",
+      "bytes": 6961
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/BASELINE.json",
+      "sha256": "3089f95b8ac2f9420e516045a95404ece9a5e0711dab4b54e46207d6a389cb3b",
+      "bytes": 881
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/CANDIDATE.patch",
+      "sha256": "a8044068720b471e75029be2f5d67656c2ee94c5cf7a4a83523ac9b2530ea4e3",
+      "bytes": 4576
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/DELIVERY-ALLOWLIST.txt",
+      "sha256": "4ecfc5e29b173dc1580c72f0304e4e4afd22deec33631f278830c88c2f6f25e6",
+      "bytes": 2798
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/FIXTURE-MANIFEST.json",
+      "sha256": "6d626b284f3634fe5ff82fc19cc2c4628218e9500f833232fb0bf641a3c33672",
+      "bytes": 4017
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/PROOF-PLAN.md",
+      "sha256": "d3bf102fb29dfb08f1bcaa43dec03e1c03f8c0c2746775c14d7863c29ff854c5",
+      "bytes": 4208
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/RESULTS.md",
+      "sha256": "68ef642b6b729935c1664256ad5449bfb5b621cce7949ef974c1daac637eea0f",
+      "bytes": 7215
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/SOURCE-MANIFEST.json",
+      "sha256": "86164fc3a3619452b7c56fde4a00d2eab6200e3c15ba74d921906bfe196cf11e",
+      "bytes": 1959
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/capture-run.py",
+      "sha256": "25094cc6d0fc313a1e71666727d4fc0042752435e3711cf1bdc024253a8122b0",
+      "bytes": 2826
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/fixtures/baseline.html",
+      "sha256": "815acf62368a00c7008d74d4103afa6b8e1bd56f30c0d112d243c265124cdbcb",
+      "bytes": 51382
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/fixtures/browser-harness.cjs",
+      "sha256": "ef8d737699c746f507bd509fbe34ec4b6a5d9fd00531bb63eafdd3151f52fda0",
+      "bytes": 3967
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/fixtures/candidate.html",
+      "sha256": "59f558de51f91c7b8e7e831bb248809f0a71da9f03b5ccc2224076fc77081e24",
+      "bytes": 53353
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/fixtures/csv-inputs.json",
+      "sha256": "f18a0f22a614f05fb45e82d41c68211472e899ac9b3b2d5220abba56b6076dd4",
+      "bytes": 6583
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/fixtures/identities.json",
+      "sha256": "bbce7819dfd42fa62f0503c7f2221b85c4b9a414f4f5d76f0862aa965fdee53d",
+      "bytes": 3356
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/fixtures/provenance-01.cjs",
+      "sha256": "032c3bf7a64ef489104228836ae19663a1930f9f7e211dc74aad3fa97adde4f6",
+      "bytes": 12330
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/runs/provenance-01/INVOCATION.json",
+      "sha256": "4e95edb4d0834f36a116b0602834510af85085c5a55e0e828efd8b0d128c13f0",
+      "bytes": 3699
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/runs/provenance-01/OBSERVATIONS.json",
+      "sha256": "2fa1ba28d19d52ddb73d0b5c5c230f5f5783e7ef97ccb2941f086dce6cefeea6",
+      "bytes": 157945
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/runs/provenance-01/STATUS.json",
+      "sha256": "66b0491793992b7c7e2bcd22b7538927d7e487c6c574ccdd13fc895625170717",
+      "bytes": 936
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/runs/provenance-01/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/runs/provenance-01/stdout.log",
+      "sha256": "c65ff593180c68fd7c607b46176b2f35c22ae2968efe71bb05b9f06408a92b84",
+      "bytes": 157991
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/preparation/IDENTITY-MANIFEST.json",
+      "sha256": "0a1957519d978b747f60d8732d884daafb3f5b99d05c839bb3dae8d95f7d17c6",
+      "bytes": 9090
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/preparation/SOURCE-AND-PROPOSAL.md",
+      "sha256": "bbc7b9a5a8e0d06566506e1ff2ae012eabbbda8188d8487a6d534c388d3f01b0",
+      "bytes": 8855
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-review/ALIGNMENT-CONTINUITY.json",
+      "sha256": "6862075d19e6363b6831fa171435ccbb98648b751731f967a348c7dd6576e700",
+      "bytes": 6703
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-review/evidence/EVIDENCE-MANIFEST.json",
+      "sha256": "f14156ba434a0bf0c7f86ca2bf3ffc50beada009b055e1f2935ac171dd4b9edd",
+      "bytes": 26780
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-review/evidence/FINAL-VERDICT.md",
+      "sha256": "b1ef24958c514681bfaeae3728c08f108cfe61aa9d8ca0b7fb7e41fabe63fb21",
+      "bytes": 3650
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-review/evidence/FREEZE.json",
+      "sha256": "20b26662b70320440d7a524ff1ad15ded52112edad63d33a0cc0671399306a90",
+      "bytes": 1174
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-review/evidence/MANIFEST.md",
+      "sha256": "07f152a5af64c21c81940b7ff141a8ae7054b67cff21f02a49a633398cda7c55",
+      "bytes": 778
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-review/source/FREEZE.json",
+      "sha256": "28ebb97137bb3f9a3a9f61ab57071e0242263c1f8e557767e9588d12890fd652",
+      "bytes": 1067
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-review/source/MANIFEST.md",
+      "sha256": "4ee0f3c04cabe74ecc9cd80a58e1f62092d7fbe6b20f52dc255a9f75d8d7d07b",
+      "bytes": 800
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-review/source/SOURCE-CONCLUSION.md",
+      "sha256": "b3bef13a823f3d37de31b47a2fe74b8b130edf741ed77ad5fba2b002bcb8f941",
+      "bytes": 4875
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-review/source/SOURCE-MANIFEST.json",
+      "sha256": "bdeea70d10059ca0b0d6ab498758a5cd932e484a8dff74286e2b6ff7ea93f941",
+      "bytes": 4722
+    }
+  ],
+  "excluded": "Unrelated working files, generic money decision, timestamp/storage preparation, raw private data and runtime activation."
+}

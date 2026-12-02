@@ -1,0 +1,20 @@
+{
+  "checkedAtUtc": "2026-12-02T00:50:31.602331+00:00",
+  "sourceBase": "c50372c6ff4630a566deca00a6bddb5c3268cdba",
+  "sourceCandidateTree": "9533c806ddc35339fcbb9ee645221f7c28b094e5",
+  "sourcePageSha256": "59f558de51f91c7b8e7e831bb248809f0a71da9f03b5ccc2224076fc77081e24",
+  "authorFrozenMembersVerified": 19,
+  "independentSourceFrozenMembersVerified": 3,
+  "independentEvidenceFrozenMembersVerified": 3,
+  "parentReadBoundary": "Complete source patch, producer/consumer ranges, diagnostic/capture and result records. Full raw stdout payload matched saved observations; all before/after pairs and old-save output inspected. Complete independent verdict/evidence manifest reviewed. Not a fresh full-file audit or target rerun.",
+  "actualExecution": "One isolated author attempt; full page callbacks with synthetic browser I/O. Genuine CSV is reused earlier module-output evidence.",
+  "independentVerdict": "Bounded delivery supported; no material contradiction or evidence gap requiring another run.",
+  "inheritedSourcesUnchanged": 19,
+  "inheritedChangelogTailUnchanged": true,
+  "runtimeActivation": false,
+  "limits": [
+    "No real browser or storage-failure acceptance.",
+    "No fresh trading, fees, provider or dataset verification.",
+    "Existing persistence errors and historical-data acceptance remain open."
+  ]
+}

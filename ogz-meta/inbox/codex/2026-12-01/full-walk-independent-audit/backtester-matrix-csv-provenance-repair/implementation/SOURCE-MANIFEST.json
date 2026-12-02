@@ -1,0 +1,38 @@
+{
+  "capturedAtUtc": "2026-12-02T00:32:54.148391+00:00",
+  "sourceFreeze": "Candidate 01; production bytes must remain stable pending independent review. No behavior execution yet.",
+  "base": "c50372c6ff4630a566deca00a6bddb5c3268cdba",
+  "branch": "codex/archive-legacy-env",
+  "source": {
+    "path": "public/command-center.html",
+    "sha256": "59f558de51f91c7b8e7e831bb248809f0a71da9f03b5ccc2224076fc77081e24",
+    "bytes": 53353,
+    "lines": 885
+  },
+  "baseline": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/fixtures/baseline.html",
+    "sha256": "815acf62368a00c7008d74d4103afa6b8e1bd56f30c0d112d243c265124cdbcb",
+    "bytes": 51382,
+    "lines": 865
+  },
+  "snapshot": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/fixtures/candidate.html",
+    "sha256": "59f558de51f91c7b8e7e831bb248809f0a71da9f03b5ccc2224076fc77081e24",
+    "bytes": 53353,
+    "lines": 885
+  },
+  "diff": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/CANDIDATE.patch",
+    "sha256": "a8044068720b471e75029be2f5d67656c2ee94c5cf7a4a83523ac9b2530ea4e3",
+    "bytes": 4576,
+    "lines": 53
+  },
+  "baselineReceipt": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-repair/implementation/BASELINE.json",
+    "sha256": "3089f95b8ac2f9420e516045a95404ece9a5e0711dab4b54e46207d6a389cb3b",
+    "bytes": 881,
+    "lines": 16
+  },
+  "scope": "One Matrix CSV projection/display correction only; five exact supplied strings, raw saved parameter text, existing HTML escape boundary. No generic, numeric, strategy, date, storage, runtime or config changes.",
+  "verification": "Source diff read in full; isolated behavior proof not executed. No review verdict or delivery claim."
+}
