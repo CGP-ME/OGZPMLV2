@@ -1,0 +1,11 @@
+{
+  "requestedUtc": "2026-12-02T03:38:14.195686+00:00",
+  "reason": "Trey directed a time-out and challenged the ongoing work and usage; stop isolated replay and pause work.",
+  "targetPid": 327993,
+  "targetParentPid": 327985,
+  "signal": "SIGTERM",
+  "scope": "Only the identified isolated native backtest child. No PM2 or live process action.",
+  "acceptance": "Intentionally interrupted; not a completed or accepted full-year replay. Capture wrapper may finish exporting already generated evidence.",
+  "escalatedUtc": "2026-12-02T03:39:06.804076+00:00",
+  "escalation": "SIGTERM did not terminate the identified isolated child; SIGKILL sent only to that same child to honor Trey's stop. Capture wrapper remains to preserve already generated artifacts."
+}

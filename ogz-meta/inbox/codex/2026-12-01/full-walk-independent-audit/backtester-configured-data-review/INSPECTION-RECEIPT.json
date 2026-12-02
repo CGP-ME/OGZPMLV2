@@ -1,0 +1,18 @@
+{
+  "kind": "read_only_standard_library_data_inspection",
+  "execution": "python3 heredoc; no repository module/helper imported or invoked",
+  "sourceRecord": "INSPECTION-SOURCE.txt",
+  "argv": [
+    "python3",
+    "-"
+  ],
+  "actualExitCode": 0,
+  "sessionId": 52224,
+  "timeoutUsed": false,
+  "outputRecord": "INSPECTION-OUTPUT.txt",
+  "outputScope": "Complete combined exec/write_stdin PTY output; not represented as separately captured stdout and stderr",
+  "firstChunk": "8d6837",
+  "finalChunk": "56c3f7",
+  "inputDataSource": "Original private files named by ACQUISITION-RELEASE.json; no credentials read",
+  "writes": "Assigned review metadata only; original data unchanged"
+}

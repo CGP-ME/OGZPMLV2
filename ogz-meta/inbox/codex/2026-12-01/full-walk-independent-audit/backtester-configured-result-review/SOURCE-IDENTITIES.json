@@ -1,0 +1,408 @@
+{
+  "status": "source_checklist_prepared_actual_result_reconciliation_pending",
+  "createdUtc": "2026-12-02T03:19:07.561945+00:00",
+  "repository": "/opt/ogzprime/OGZPMLV2",
+  "author": "strategy_lifecycle_b",
+  "readCommit": "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+  "currentHead": "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+  "branch": "codex/archive-legacy-env",
+  "stagedPaths": [],
+  "trackedStatus": [
+    " M CHANGELOG.md",
+    " M config/internals.json",
+    " M config/settings.json",
+    " M core/ExitContractManager.js",
+    " M core/OrderExecutor.js",
+    " M core/StateManager.js",
+    " M core/StrategyOrchestrator.js",
+    " M core/TradingLoop.js",
+    " M core/dto/DecisionLedgerSchema.js",
+    " M foundation/ConfigLoader.js",
+    " M modules/DonchianBreakout.js",
+    " M modules/EMATrendRetest.js",
+    " M modules/PropSafeEMAPullback.js",
+    " M modules/RSI2MeanReversion.js",
+    " M modules/TimeSeriesMomentum.js",
+    " M ogzprime-ssl-server.js",
+    " M test/mercury-astra-challenger.test.js",
+    " M test/session-router-fail-safe.test.js",
+    " M test/trade-replay-capture-contract.test.js",
+    " M trai_brain/mercury-bridge/react-loop.js"
+  ],
+  "operatingContinuity": {
+    "allTenUnchanged": true,
+    "basis": "Accepted completed full/ranged reads reused; identity/count verification is not a claim of fresh full rereading.",
+    "previousReceipt": {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/REVIEW-MANIFEST.json",
+      "sha256": "dfdb175584195dfc9c8639df98dfdae575246b0e814fec394e250edc16fc3f34",
+      "bytes": 10229,
+      "lines": 284
+    },
+    "authority": {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-web-research/ALIGNMENT-VERIFICATION.json",
+      "sha256": "ae1a6f0ee861f31fd9eceafde895b014f750c1f7bf93edc3d9d1ed3980488351",
+      "bytes": 4953,
+      "lines": 146
+    },
+    "documents": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e",
+        "bytes": 15088,
+        "lines": 233,
+        "acceptedReadRanges": [
+          [
+            1,
+            233
+          ]
+        ],
+        "unchanged": true
+      },
+      {
+        "path": "ogz-meta/AGENTS.md",
+        "sha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+        "bytes": 43669,
+        "lines": 529,
+        "acceptedReadRanges": [
+          [
+            1,
+            529
+          ]
+        ],
+        "unchanged": true
+      },
+      {
+        "path": "ogz-meta/Alignment/README.md",
+        "sha256": "191391b82c7c5711cef7a2e443c64fc4e54b13258b4a7c736af2f82126cb7d15",
+        "bytes": 8450,
+        "lines": 175,
+        "acceptedReadRanges": [
+          [
+            1,
+            175
+          ]
+        ],
+        "unchanged": true
+      },
+      {
+        "path": "ogz-meta/Alignment/TREY-DOCTRINE-FABLE-LANE.md",
+        "sha256": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209",
+        "bytes": 6834,
+        "lines": 81,
+        "acceptedReadRanges": [
+          [
+            1,
+            81
+          ]
+        ],
+        "unchanged": true
+      },
+      {
+        "path": "ogz-meta/Alignment/TREY-RULINGS.md",
+        "sha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2",
+        "bytes": 6711,
+        "lines": 49,
+        "acceptedReadRanges": [
+          [
+            1,
+            49
+          ]
+        ],
+        "unchanged": true
+      },
+      {
+        "path": "trai_brain/mercury-bridge/README.md",
+        "sha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a",
+        "bytes": 17331,
+        "lines": 287,
+        "acceptedReadRanges": [
+          [
+            1,
+            287
+          ]
+        ],
+        "unchanged": true
+      },
+      {
+        "path": "mercury.ignore",
+        "sha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840",
+        "bytes": 870,
+        "lines": 53,
+        "acceptedReadRanges": [
+          [
+            1,
+            53
+          ]
+        ],
+        "unchanged": true
+      },
+      {
+        "path": "ogz-meta/ROUTING.md",
+        "sha256": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647",
+        "bytes": 1944,
+        "lines": 24,
+        "acceptedReadRanges": [
+          [
+            1,
+            24
+          ]
+        ],
+        "unchanged": true
+      },
+      {
+        "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/ALIGNMENT-DISPATCH.md",
+        "sha256": "f9e19b4fa2fea84547ae963f8303faa5de7466981557cc1c0f6725a3500a4c02",
+        "bytes": 9534,
+        "lines": 57,
+        "acceptedReadRanges": [
+          [
+            1,
+            57
+          ]
+        ],
+        "unchanged": true
+      },
+      {
+        "path": "ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md",
+        "sha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+        "bytes": 27171,
+        "lines": 266,
+        "acceptedReadRanges": [
+          [
+            1,
+            168
+          ],
+          [
+            234,
+            252
+          ]
+        ],
+        "unchanged": true
+      }
+    ]
+  },
+  "sourceIdentities": [
+    {
+      "path": "core/BacktestRecorder.js",
+      "commit": "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+      "gitBlob": "081ba492a6fc60e44f6f98df5a3ef2a1eb404e44",
+      "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "bytes": 34825,
+      "lines": 806,
+      "currentTaskReadRanges": [
+        "135-336",
+        "567-580",
+        "630-646"
+      ],
+      "workingSha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "workingEqualsReadCommit": true,
+      "reusedPriorReadRanges": [
+        "190-217",
+        "278-305",
+        "567-580",
+        "637-644"
+      ],
+      "equalsAcceptedPriorSourcePin": true
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "commit": "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+      "gitBlob": "2b59675f4243dacec8d8ae5d0d0dbc1aedd93df5",
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "bytes": 45234,
+      "lines": 830,
+      "currentTaskReadRanges": [
+        "400-444",
+        "520-562",
+        "649-744",
+        "797-825"
+      ],
+      "workingSha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "workingEqualsReadCommit": true,
+      "reusedPriorReadRanges": [
+        "40-57",
+        "165-213",
+        "310-400",
+        "440-625",
+        "625-674",
+        "674-830"
+      ],
+      "equalsAcceptedPriorSourcePin": true
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "commit": "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+      "gitBlob": "803ba8006c9256e1fb541d9b6b95d06a5d39df55",
+      "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+      "bytes": 265206,
+      "lines": 5811,
+      "currentTaskReadRanges": [
+        "4618-4640",
+        "4665-4736",
+        "4755-4815",
+        "5240-5265",
+        "5283-5352",
+        "5365-5425"
+      ],
+      "workingSha256": "522df41fd0ec9aef33b551ffce097dd764251edb51ada42fb41c14ec6418be91",
+      "workingEqualsReadCommit": false,
+      "reusedPriorReadRanges": [
+        "3763-3805"
+      ],
+      "equalsAcceptedPriorSourcePin": true
+    },
+    {
+      "path": "core/StateManager.js",
+      "commit": "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+      "gitBlob": "809d3825c1ec3cc5503de33856f0da7c9ff6cea7",
+      "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+      "bytes": 208949,
+      "lines": 5115,
+      "currentTaskReadRanges": [
+        "694-815",
+        "1470-1502",
+        "3015-3030",
+        "3444-3525",
+        "3595-3870",
+        "4225-4278"
+      ],
+      "workingSha256": "94d1c878d1f1dc1e72f4474b344428faf405ac130aa88bb2022818b485a1fd28",
+      "workingEqualsReadCommit": false
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "commit": "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+      "gitBlob": "96c06af3ef4f6f7920a24437ef780f6edfe1a528",
+      "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+      "bytes": 270380,
+      "lines": 4706,
+      "currentTaskReadRanges": [
+        "840-858",
+        "2330-2428",
+        "2611-2649"
+      ],
+      "workingSha256": "9b6c17b32d32b958b1832704fb96788e471d9f8e1aa9ddb60493fc51048f50eb",
+      "workingEqualsReadCommit": false,
+      "reusedPriorReadRanges": [
+        "433-510",
+        "770-1028",
+        "1170-1315",
+        "1834-1877",
+        "2291-2365"
+      ],
+      "equalsAcceptedPriorSourcePin": true
+    },
+    {
+      "path": "core/FeeModel.js",
+      "commit": "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+      "gitBlob": "7fd28afa389811f7849277d85a9344261bb49130",
+      "sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "bytes": 5238,
+      "lines": 174,
+      "currentTaskReadRanges": [
+        "119-136"
+      ],
+      "workingSha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "workingEqualsReadCommit": true,
+      "reusedPriorReadRanges": [
+        "31-77",
+        "119-136"
+      ],
+      "equalsAcceptedPriorSourcePin": true
+    },
+    {
+      "path": "run-empire-v2.js",
+      "commit": "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+      "gitBlob": "1ff130fbd5b2ed71b5193c41dd58c729846a8462",
+      "sha256": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+      "bytes": 190903,
+      "lines": 4049,
+      "currentTaskReadRanges": [
+        "3637-3665"
+      ],
+      "workingSha256": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+      "workingEqualsReadCommit": true,
+      "reusedPriorReadRanges": [
+        "675-706",
+        "791-807",
+        "3217-3304",
+        "3630-3670"
+      ],
+      "equalsAcceptedPriorSourcePin": true
+    },
+    {
+      "path": "config/internals.json",
+      "commit": "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+      "gitBlob": "3b23b6faff2587f105ab7968475ab888b281e689",
+      "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "bytes": 104109,
+      "lines": 2949,
+      "currentTaskReadRanges": [
+        "1102 (exact search match only)"
+      ],
+      "workingSha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "workingEqualsReadCommit": false,
+      "reusedPriorReadRanges": [
+        "954-975",
+        "1024-1090",
+        "1280-1300",
+        "2708-2733",
+        "2750-2808"
+      ],
+      "equalsAcceptedPriorSourcePin": true
+    }
+  ],
+  "priorReadManifest": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-acceptance-execution-prep/SOURCE-IDENTITIES.json",
+    "sha256": "d508627190b2237f9821ed100424487a2659bebaaab9af5f060d433fbd6be4d4",
+    "bytes": 26118,
+    "lines": 724
+  },
+  "acceptedInputEvidence": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/DATA-OBSERVATIONS.json",
+      "sha256": "dc1b9c9ce13d6c9426d3279f9b2a368ad6ea43156f7629f5d437000eb3acd519",
+      "bytes": 151962,
+      "lines": 4741
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/FREEZE.json",
+      "sha256": "61563df62963fec64646f92344a31bda0439f79407dd321d83b03a4aaf75894c",
+      "bytes": 2311,
+      "lines": 53
+    }
+  ],
+  "preparationArtifact": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-result-review/SOURCE-CHECKLIST.md",
+    "sha256": "d436c78ec3a1b944841c968c77a1d446aaf9e4d39b1cc75c589a9c8a98740157",
+    "bytes": 8086,
+    "lines": 20
+  },
+  "boundaries": {
+    "noProductionOrConfigEdits": true,
+    "noGitMutation": true,
+    "noProductionImportsOrHelpersOrReplayExecution": true,
+    "noProvidersOrCredentials": true,
+    "noRealTradingStateBankOrJournalReads": true,
+    "noCaptureFixtureOrPeerResultRead": true,
+    "noPolling": true,
+    "writeScope": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-result-review",
+    "inheritedWorkingChangesExcludedFromSourceClaims": true
+  },
+  "exposure": [
+    "Own accepted source/data preparation reused; exact identities above.",
+    "Parent disclosed the capture uses the normal entrypoint without an added state observer. This is not runtime proof.",
+    "Earlier clipped broad search was not treated as a full read; cited owner ranges were recovered.",
+    "Adjacent ConfigLoader 2406-2428 and 2617-2649 were incidentally visible; no task expansion."
+  ],
+  "limits": [
+    "Actual artifact paths and outputs have not been supplied.",
+    "A clean Runner remainingTrades check is bounded source-backed terminal evidence; independent StateManager snapshot remains unproved without an existing output.",
+    "No added observer or rerun is required or authorized.",
+    "No successful replay, profitability, strategy readiness, independent review, commit or runtime activation is claimed."
+  ],
+  "deliveryAllowlist": [
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-result-review/SOURCE-CHECKLIST.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-result-review/SOURCE-IDENTITIES.json"
+  ]
+}

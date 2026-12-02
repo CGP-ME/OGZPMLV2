@@ -1,0 +1,284 @@
+{
+  "status": "independent_data_review_complete_not_replay_acceptance",
+  "finishedUtc": "2026-12-02T03:08:48.189018+00:00",
+  "branch": "codex/archive-legacy-env",
+  "head": "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+  "stagedPaths": [],
+  "operatingContinuity": {
+    "allTenUnchanged": true,
+    "reuse": "parent-accepted completed full/ranged reads; current SHA/count verification only",
+    "authority": {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-web-research/ALIGNMENT-VERIFICATION.json",
+      "sha256": "ae1a6f0ee861f31fd9eceafde895b014f750c1f7bf93edc3d9d1ed3980488351",
+      "bytes": 4953,
+      "lines": 146
+    },
+    "documents": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e",
+        "bytes": 15088,
+        "lines": 233,
+        "requiredReadRanges": [
+          [
+            1,
+            233
+          ]
+        ],
+        "unchanged": true
+      },
+      {
+        "path": "ogz-meta/AGENTS.md",
+        "sha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+        "bytes": 43669,
+        "lines": 529,
+        "requiredReadRanges": [
+          [
+            1,
+            529
+          ]
+        ],
+        "unchanged": true
+      },
+      {
+        "path": "ogz-meta/Alignment/README.md",
+        "sha256": "191391b82c7c5711cef7a2e443c64fc4e54b13258b4a7c736af2f82126cb7d15",
+        "bytes": 8450,
+        "lines": 175,
+        "requiredReadRanges": [
+          [
+            1,
+            175
+          ]
+        ],
+        "unchanged": true
+      },
+      {
+        "path": "ogz-meta/Alignment/TREY-DOCTRINE-FABLE-LANE.md",
+        "sha256": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209",
+        "bytes": 6834,
+        "lines": 81,
+        "requiredReadRanges": [
+          [
+            1,
+            81
+          ]
+        ],
+        "unchanged": true
+      },
+      {
+        "path": "ogz-meta/Alignment/TREY-RULINGS.md",
+        "sha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2",
+        "bytes": 6711,
+        "lines": 49,
+        "requiredReadRanges": [
+          [
+            1,
+            49
+          ]
+        ],
+        "unchanged": true
+      },
+      {
+        "path": "trai_brain/mercury-bridge/README.md",
+        "sha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a",
+        "bytes": 17331,
+        "lines": 287,
+        "requiredReadRanges": [
+          [
+            1,
+            287
+          ]
+        ],
+        "unchanged": true
+      },
+      {
+        "path": "mercury.ignore",
+        "sha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840",
+        "bytes": 870,
+        "lines": 53,
+        "requiredReadRanges": [
+          [
+            1,
+            53
+          ]
+        ],
+        "unchanged": true
+      },
+      {
+        "path": "ogz-meta/ROUTING.md",
+        "sha256": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647",
+        "bytes": 1944,
+        "lines": 24,
+        "requiredReadRanges": [
+          [
+            1,
+            24
+          ]
+        ],
+        "unchanged": true
+      },
+      {
+        "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/ALIGNMENT-DISPATCH.md",
+        "sha256": "f9e19b4fa2fea84547ae963f8303faa5de7466981557cc1c0f6725a3500a4c02",
+        "bytes": 9534,
+        "lines": 57,
+        "requiredReadRanges": [
+          [
+            1,
+            57
+          ]
+        ],
+        "unchanged": true
+      },
+      {
+        "path": "ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md",
+        "sha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+        "bytes": 27171,
+        "lines": 266,
+        "requiredReadRanges": [
+          [
+            1,
+            168
+          ],
+          [
+            234,
+            252
+          ]
+        ],
+        "unchanged": true
+      }
+    ]
+  },
+  "reusedSourcePins": {
+    "manifest": {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-acceptance-execution-prep/SOURCE-IDENTITIES.json",
+      "sha256": "d508627190b2237f9821ed100424487a2659bebaaab9af5f060d433fbd6be4d4",
+      "bytes": 26118,
+      "lines": 724
+    },
+    "all28StillMatchCommittedHead": true,
+    "workingDirtySourcesExcluded": true
+  },
+  "additionalSourceReads": [
+    {
+      "path": "tools/fetch-candles.py",
+      "commit": "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+      "sha256": "18aa669f7f32f38d0e3ee4d2c530e65c06eba72d5522ad88c8fe4dc455306bba",
+      "additionalReadRanges": [
+        "133-192",
+        "330-366",
+        "574-785"
+      ],
+      "workingEqualsCommit": true
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "commit": "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "additionalReadRanges": [
+        "40-57",
+        "172-205"
+      ],
+      "workingEqualsCommit": true
+    }
+  ],
+  "acquisitionMetadata": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/ACQUISITION-RELEASE.json",
+      "sha256": "42b7504349246b5b4128c136acf0b0eb890a741118edfb40d1da4edbd71b3ddb",
+      "bytes": 30070,
+      "lines": 1280
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/ACQUISITION-STATUS.json",
+      "sha256": "8f6e8704712bfadd85c665a859f3bf6f464144ae11be0315c7883a95936740ec",
+      "bytes": 10262,
+      "lines": 393
+    }
+  ],
+  "dataReading": {
+    "originalFiles": 140,
+    "allOriginalBytesStillMatchFirstInspection": true,
+    "streams": 35,
+    "normalizedRows": 635348,
+    "admittedRawRows": 635353,
+    "pages": 299,
+    "filteredRows": 5,
+    "rowOrReceiptContradictions": 0,
+    "pinsStoredIn": "DATA-OBSERVATIONS.json:originalFilePins",
+    "noPrivateDataCopiesInDelivery": true
+  },
+  "executionBoundary": {
+    "productionImports": false,
+    "downloaderOrProviderInvocations": false,
+    "repositoryHelperOrNativeReplayInvocations": false,
+    "standardLibraryReadOnlyDataInspection": true,
+    "inspectionExitCode": 0,
+    "credentialsOpened": false,
+    "runtimeActions": false,
+    "gitMutations": false,
+    "sourceOrConfigEdits": false
+  },
+  "exposure": [
+    "Own frozen execution source/maturity proposal and accepted complete operating reads reused.",
+    "Acquisition release and status were authorized inputs; the parent announced success and an actual daily-boundary observation, but supplied no parent manifest or validation conclusions for this independent inspection.",
+    "Initial full release display clipped a middle range; all seven COIN request objects were recovered, and every argv was compared to the expected 35-identity specification.",
+    "No HISTORY-MANIFEST.json, private calendar candidate, peer/reviewer packet, credential values, real trading state/journals/banks or unrelated private data was opened."
+  ],
+  "resultsLimits": [
+    "Input inspection is not actual production Runner admission/execution.",
+    "All 1245 supplied daily bars agree with 24-hour duration; no universal calendar or market-completeness claim.",
+    "coverageUnknown remains true; admitted raw fields are not retained complete HTTP bodies.",
+    "Stateful readiness and configured SmartMoneySweep retained-history limitation remain separate from file counts."
+  ],
+  "artifacts": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/REVIEW-SCOPE.md",
+      "sha256": "fa0d818374c0a78651d6207b4396f58f5f1bdb3b2e4b27c2840cfafd820d2f78",
+      "bytes": 4252,
+      "lines": 19
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/DATA-OBSERVATIONS.json",
+      "sha256": "dc1b9c9ce13d6c9426d3279f9b2a368ad6ea43156f7629f5d437000eb3acd519",
+      "bytes": 151962,
+      "lines": 4741
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/INSPECTION-SOURCE.txt",
+      "sha256": "6583c05901d93923ee5bcdbf9cd94b878e6e0ba5ea26c28a174c4da7fa8f1084",
+      "bytes": 13119,
+      "lines": 191
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/INSPECTION-OUTPUT.txt",
+      "sha256": "a52ed298fc972a70cf978a6d48b61c70c2b1962aefe828cfc6d9788f684a546f",
+      "bytes": 11439,
+      "lines": 45
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/INSPECTION-RECEIPT.json",
+      "sha256": "af0453a3533acb73cf000cafa8437918526974a608aa392b3e7cd7090eb4ee72",
+      "bytes": 685,
+      "lines": 18
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/RESULTS.md",
+      "sha256": "6f113d0b115f278144282a6fcb95eaaed9c0bb0822d0a8c1f1db798ebe9b829e",
+      "bytes": 6655,
+      "lines": 36
+    }
+  ],
+  "deliveryAllowlist": [
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/REVIEW-SCOPE.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/DATA-OBSERVATIONS.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/INSPECTION-SOURCE.txt",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/INSPECTION-OUTPUT.txt",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/INSPECTION-RECEIPT.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/RESULTS.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/REVIEW-MANIFEST.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/FREEZE.json"
+  ],
+  "priorPackets": "unchanged; no parent/reviewer artifacts included"
+}

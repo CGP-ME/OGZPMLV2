@@ -1,0 +1,191 @@
+from pathlib import Path
+from decimal import Decimal
+from datetime import datetime, timezone, timedelta
+from zoneinfo import ZoneInfo
+from collections import Counter
+import json, hashlib, re
+
+ROOT = Path.cwd()
+BASE = ROOT / 'ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit'
+OUT = BASE / 'backtester-configured-data-review'
+release_path = BASE / 'backtester-configured-native-run/ACQUISITION-RELEASE.json'
+status_path = BASE / 'backtester-configured-native-run/ACQUISITION-STATUS.json'
+release = json.loads(release_path.read_text())
+status = json.loads(status_path.read_text())
+private_root = Path(release['destination'])
+UTC = timezone.utc
+NY = ZoneInfo('America/New_York')
+start = int(datetime(2025,1,1,tzinfo=UTC).timestamp()*1000)
+end = int(datetime(2026,1,1,tzinfo=UTC).timestamp()*1000)
+frames = {'1m':60000,'5m':300000,'15m':900000,'30m':1800000,'1h':3600000,'4h':14400000,'1d':86400000}
+thresholds = [15,22,30,50,55,200,202,207,225]
+failures = []
+file_pins = []
+streams = []
+
+def sha(b):
+    return hashlib.sha256(b).hexdigest()
+def iso(t):
+    return datetime.fromtimestamp(t/1000,UTC).isoformat().replace('+00:00','Z')
+def read(path, numeric=False):
+    b = path.read_bytes()
+    file_pins.append({'path':str(path),'sha256':sha(b),'bytes':len(b)})
+    return json.loads(b, parse_float=Decimal) if numeric else json.loads(b)
+def checked(name, condition, identity, details=None):
+    if not condition:
+        failures.append({'identity':identity,'check':name,'details':details})
+def stamp(s):
+    return int(datetime.fromisoformat(s.replace('Z','+00:00')).timestamp()*1000)
+def completion(t, frame):
+    if frame == '1d':
+        return int((datetime.fromtimestamp(t/1000,NY)+timedelta(days=1)).timestamp()*1000)
+    return t+frames[frame]
+def values(row, raw=False):
+    keys = ['o','h','l','c','v'] if raw else ['open','high','low','close','volume']
+    return tuple(Decimal(str(row[k])) for k in keys)
+def valid_numbers(vals):
+    o,h,l,c,v=vals
+    return all(x.is_finite() for x in vals) and min(o,h,l,c)>0 and v>=0 and l<=min(o,c)<=max(o,c)<=h
+
+expected_identities = [(s,f) for s in ['TSLA','NVDA','COIN','MARA','RIOT'] for f in frames]
+checked('release_identity_product',[(r['symbol'],r['timeframe']) for r in release['requests']]==expected_identities,'all')
+checked('status_identity_product',[(r['symbol'],r['timeframe']) for r in status['results']]==expected_identities,'all')
+checked('status_acquired',status['status']=='acquired' and status['requestedIdentities']==35 and status['attemptedIdentities']==35,'all')
+for request in release['requests']:
+    symbol,frame=request['symbol'],request['timeframe']
+    identity=symbol+'-'+frame
+    folder=private_root/identity
+    receipt=read(folder/'receipt.json')
+    attempt=read(folder/'attempt-01-alpaca.json')
+    rows=read(folder/'candles.json',True)
+    expected_receipt={'symbol':symbol,'asset':'stocks','timeframe':frame,'start':'2025-01-01T00:00:00Z','end':'2026-01-01T00:00:00Z','feed':'iex','adjustment':'raw','source':'alpaca','sourceSwitch':False,'status':'success','endPolicy':'explicit','coverageUnknown':True}
+    checked('receipt_identity_and_basis',all(receipt.get(k)==v for k,v in expected_receipt.items()),identity)
+    checked('single_attempt_exact',receipt['attempts']==[attempt],identity)
+    expected_attempt={'source':'alpaca','status':'success','statusScope':'retrieval_only','paginationExhausted':True,'requestedWindowScanned':True,'retries':0,'rawPagesFile':'attempt-01-alpaca-pages.jsonl'}
+    checked('attempt_completion',all(attempt.get(k)==v for k,v in expected_attempt.items()),identity)
+    status_row=next(r for r in status['results'] if (r['symbol'],r['timeframe'])==(symbol,frame))
+    checked('status_receipt_count',status_row['exitCode']==0 and status_row['receiptStatus']=='success' and status_row['bars']==len(rows)==receipt['bars']==attempt['bars'] and status_row['requests']==attempt['requestsAttempted'],identity)
+    checked('nonempty_list',isinstance(rows,list) and len(rows)>0,identity)
+    expected_params={'symbols':symbol,'timeframe':frame[:-1]+{'m':'Min','h':'Hour','d':'Day'}[frame[-1]],'start':'2025-01-01T00:00:00Z','end':'2026-01-01T00:00:00Z','limit':10000,'adjustment':'raw','feed':'iex','sort':'asc','asof':'-'}
+    page_path=folder/'attempt-01-alpaca-pages.jsonl'
+    page_bytes=page_path.read_bytes()
+    file_pins.append({'path':str(page_path),'sha256':sha(page_bytes),'bytes':len(page_bytes)})
+    pages=[json.loads(line,parse_float=Decimal) for line in page_bytes.splitlines() if line.strip()]
+    checked('page_count',len(pages)==attempt['pages']==attempt['requestsAttempted']==len(attempt['responseEvidence']) and len(pages)<=100,identity)
+    raw_rows=[]
+    page_counts=[]
+    for index,page in enumerate(pages):
+        response=page['response']
+        checked('page_request_provenance',page['endpoint']=='https://data.alpaca.markets/v2/stocks/bars' and page['parameters']==expected_params,identity,{'page':index+1})
+        checked('page_symbol',set(response['bars'])=={symbol},identity,{'page':index+1})
+        checked('token_presence_sequence',response['nextPageTokenPresent'] is (index<len(pages)-1),identity,{'page':index+1})
+        extracted=response['bars'][symbol]
+        page_counts.append(len(extracted))
+        raw_rows.extend(extracted)
+        evidence=attempt['responseEvidence'][index]
+        checked('response_evidence',evidence['request']==index+1 and evidence['source']=='alpaca' and evidence['endpoint']==page['endpoint'] and evidence['parameters']==expected_params and evidence['transport']=='http_body_bytes' and evidence['wireAbsence'] is None and evidence['outcome']=='candle_fields_admitted',identity,{'page':index+1})
+        exchanges=evidence['exchanges']
+        checked('response_byte_receipt',len(exchanges)==1 and exchanges[0]['retry']==0 and exchanges[0]['bodyScope']=='complete' and exchanges[0]['absence'] is None and exchanges[0]['byteLength']>0 and bool(re.fullmatch('[0-9a-f]{64}',exchanges[0]['sha256'])),identity,{'page':index+1})
+    unique={}
+    duplicate_count=0
+    raw_order_decreases=0
+    last_raw=None
+    for index,row in enumerate(raw_rows):
+        checked('raw_fields',set(row)=={'t','o','h','l','c','v'},identity,{'rawIndex':index})
+        t=stamp(row['t'])
+        vals=values(row,True)
+        checked('raw_ohlcv',valid_numbers(vals),identity,{'rawIndex':index})
+        if last_raw is not None and t<last_raw:
+            raw_order_decreases+=1
+        last_raw=t
+        if t in unique:
+            duplicate_count+=1
+            checked('duplicate_equivalence',unique[t]==vals,identity,{'rawIndex':index,'timestamp':t})
+        else:
+            unique[t]=vals
+    asof=stamp(receipt['asOf'])
+    filtered=[]
+    normalized_expected=[]
+    for t,vals in sorted(unique.items()):
+        actual_end=completion(t,frame)
+        if t<start or actual_end>min(end,asof):
+            filtered.append({'startIso':iso(t),'completionIso':iso(actual_end),'reason':'before_start' if t<start else 'completion_after_requested_end_or_asof'})
+        else:
+            normalized_expected.append((t,vals))
+    checked('normalization_count_actions',duplicate_count==attempt['identicalDuplicates'] and len(filtered)==attempt['filteredBars'] and bool(raw_order_decreases)==attempt['sortedNetworkResponse'] and len(normalized_expected)==len(rows),identity)
+    bad_row_counts=Counter()
+    last_t=None
+    last_end=None
+    gap_count=0
+    max_gap=0
+    durations=Counter()
+    ny_hours=Counter()
+    daily_disagreements=[]
+    daily_transition_examples=[]
+    shape_keys=set()
+    for index,row in enumerate(rows):
+        shape_keys.add(tuple(sorted(row)))
+        t=row['timestamp']
+        vals=values(row)
+        checks={
+            'identity':row.get('symbol')==symbol and row.get('timeframe')==frame and row.get('source')=='alpaca',
+            'complete_flag':row.get('complete') is True,
+            'timestamp_integer':type(t) is int and 0<t<2**53,
+            'ohlcv':valid_numbers(vals),
+            'actual_window':t>=start and completion(t,frame)<=min(end,asof),
+            'raw_exact_projection':index<len(normalized_expected) and (t,vals)==normalized_expected[index],
+            'strict_order':last_t is None or t>last_t,
+            'runner_nonoverlap':last_end is None or t>=last_end,
+        }
+        for name,ok in checks.items():
+            if not ok:
+                bad_row_counts[name]+=1
+                if bad_row_counts[name]<=3: checked('normalized_'+name,False,identity,{'rowIndex':index,'timestamp':t})
+        if last_end is not None and t>last_end:
+            gap_count+=1
+            max_gap=max(max_gap,t-last_end)
+        last_t=t
+        last_end=t+frames[frame]
+        if frame=='1d':
+            true_end=completion(t,frame)
+            durations[(true_end-t)//3600000]+=1
+            local=datetime.fromtimestamp(t/1000,NY)
+            ny_hours[local.strftime('%H:%M:%S')]+=1
+            if true_end != t+86400000:
+                daily_disagreements.append({'rowIndex':index,'startIso':iso(t),'calendarEndIso':iso(true_end),'runnerEndIso':iso(t+86400000)})
+            if local.date().isoformat() in ['2025-03-07','2025-03-10','2025-10-31','2025-11-03']:
+                daily_transition_examples.append({'rowIndex':index,'startIso':iso(t),'localStart':local.isoformat(),'calendarEndIso':iso(true_end),'runnerEndIso':iso(t+86400000)})
+    checked('attempt_boundaries',rows[0]['timestamp']==attempt['firstTimestamp'] and rows[-1]['timestamp']==attempt['lastTimestamp'],identity)
+    checked('receipt_absences',attempt['leadingAbsenceMs']==rows[0]['timestamp']-start and attempt['trailingAbsenceMs']==max(0,min(end,asof)-completion(rows[-1]['timestamp'],frame)),identity)
+    maturity={}
+    for count in thresholds:
+        maturity[str(count)]=None if len(rows)<count else {'rowIndex':count-1,'startIso':iso(rows[count-1]['timestamp']),'availableIso':iso(completion(rows[count-1]['timestamp'],frame)),'subsequentRows':len(rows)-count}
+    streams.append({
+        'identity':identity,'symbol':symbol,'timeframe':frame,
+        'statusExitCode':status_row['exitCode'],'receiptStatus':receipt['status'],'statusScope':attempt['statusScope'],
+        'count':len(rows),'rawCount':len(raw_rows),'pages':len(pages),'pageCounts':page_counts,
+        'identicalDuplicates':duplicate_count,'rawOrderDecreases':raw_order_decreases,'filteredRows':filtered,
+        'numericOrStructuralRowFailures':dict(bad_row_counts),'normalizedKeys':[list(k) for k in sorted(shape_keys)],
+        'firstStartIso':iso(rows[0]['timestamp']),'lastStartIso':iso(rows[-1]['timestamp']),'lastAvailableIso':iso(completion(rows[-1]['timestamp'],frame)),
+        'leadingAbsenceMs':attempt['leadingAbsenceMs'],'trailingAbsenceMs':attempt['trailingAbsenceMs'],
+        'boundaryShortfallToleranceMs':attempt['boundaryShortfallToleranceMs'],
+        'interbarGapsNotClassified':gap_count,'maximumGapAfterPriorFixedEndMs':max_gap,
+        'coverageUnknown':receipt['coverageUnknown'],'coverageNote':receipt['coverageNote'],'gapAssessment':attempt['gapAssessment'],
+        'warnings':attempt['warnings'],'maturityCountAttainment':maturity,
+        'daily':None if frame!='1d' else {'calendarDurationHoursCounts':dict(durations),'localStartClockCounts':dict(ny_hours),'runnerDurationDisagreements':daily_disagreements,'transitionExamples':daily_transition_examples}
+    })
+result={
+    'inspectionKind':'standard_library_read_only_data_analysis_not_native_admission_or_replay',
+    'releaseSha256':sha(release_path.read_bytes()),'statusSha256':sha(status_path.read_bytes()),
+    'privateRoot':str(private_root),'streamsInspected':len(streams),'totalNormalizedRows':sum(s['count'] for s in streams),
+    'totalRawRows':sum(s['rawCount'] for s in streams),'totalPages':sum(s['pages'] for s in streams),
+    'totalFilteredRows':sum(len(s['filteredRows']) for s in streams),
+    'failures':failures,'streams':streams,'originalFilePins':file_pins,
+    'limits':['No HTTP bodies are retained here; exchange SHA receipts cannot be recomputed from admitted-field extracts.','Tokens are omitted by the producer; only token-presence progression and exhaustion receipts are inspected.','Market completeness, no-ticks versus outage, stateful strategy readiness and actual Runner admission/execution are not proved.','Original data remained private and unchanged; only metadata and date-boundary examples are written.']
+}
+target=OUT/'DATA-OBSERVATIONS.json'
+target.write_text(json.dumps(result,indent=2)+'\n')
+print(json.dumps({'streams':len(streams),'normalizedRows':result['totalNormalizedRows'],'rawRows':result['totalRawRows'],'pages':result['totalPages'],'filteredRows':result['totalFilteredRows'],'failureCount':len(failures),'failures':failures},indent=2))
+for s in streams:
+    print(json.dumps({'identity':s['identity'],'count':s['count'],'rawCount':s['rawCount'],'pages':s['pages'],'first':s['firstStartIso'],'last':s['lastStartIso'],'available':s['lastAvailableIso'],'filtered':s['filteredRows'],'daily':s['daily']},separators=(',',':')))
+print('OBSERVATIONS_SHA256',sha(target.read_bytes()),'BYTES',target.stat().st_size)

@@ -1,0 +1,255 @@
+{
+  "createdAtUtc": "2026-12-02T03:36:20.173409+00:00",
+  "scope": "Read-only comparison of exactly five inherited working source files against the frozen native occupancy source pin. No authorship or delivery approval inferred.",
+  "baseCommit": "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+  "comparisonKind": "Pinned commit to working bytes, not a clean-HEAD claim",
+  "files": [
+    {
+      "path": "config/settings.json",
+      "working": {
+        "sha256": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae",
+        "bytes": 137355,
+        "lines": 3948
+      },
+      "pinned": {
+        "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+        "bytes": 137656,
+        "lines": 3964
+      },
+      "diff": {
+        "sha256": "6da1a42e030c2bbed7c9a448e759e69005d18fd46abda6898e696d2bb2611489",
+        "bytes": 4785,
+        "lines": 193
+      },
+      "diffArgv": [
+        "git",
+        "diff",
+        "--no-ext-diff",
+        "--unified=5",
+        "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+        "--",
+        "config/settings.json"
+      ],
+      "coverage": {
+        "completeDiffReadRanges": [
+          [
+            1,
+            193
+          ]
+        ],
+        "workingTargetedSearch": "maxPositions, maxTotalExposure, maxConcurrentEntries, absoluteCapPercent; complete JSON structural comparison"
+      }
+    },
+    {
+      "path": "config/internals.json",
+      "working": {
+        "sha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+        "bytes": 104035,
+        "lines": 2939
+      },
+      "pinned": {
+        "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+        "bytes": 104109,
+        "lines": 2949
+      },
+      "diff": {
+        "sha256": "2839162c3c3ce68b3d6d1d67702d020a21fdc144018715cdc32f092f435a7487",
+        "bytes": 18542,
+        "lines": 697
+      },
+      "diffArgv": [
+        "git",
+        "diff",
+        "--no-ext-diff",
+        "--unified=5",
+        "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+        "--",
+        "config/internals.json"
+      ],
+      "coverage": {
+        "completeDiffReadRanges": [
+          [
+            1,
+            240
+          ],
+          [
+            241,
+            697
+          ]
+        ],
+        "workingTargetedSearch": "Complete JSON object equality comparison with pinned bytes"
+      }
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "working": {
+        "sha256": "80b2458a86a02685ff6206b981fde1cf5576699fbed3fd4d15ff75ae2488f5e7",
+        "bytes": 102929,
+        "lines": 2330
+      },
+      "pinned": {
+        "sha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+        "bytes": 102611,
+        "lines": 2328
+      },
+      "diff": {
+        "sha256": "308288998459f2b0bb72520e4c44485e8c1d34504b21658034ff4852bee4152f",
+        "bytes": 2878,
+        "lines": 55
+      },
+      "diffArgv": [
+        "git",
+        "diff",
+        "--no-ext-diff",
+        "--unified=5",
+        "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+        "--",
+        "core/TradingLoop.js"
+      ],
+      "coverage": {
+        "completeDiffReadRanges": [
+          [
+            1,
+            55
+          ]
+        ],
+        "workingReadRanges": [
+          [
+            1635,
+            1664
+          ],
+          [
+            1845,
+            1932
+          ]
+        ]
+      }
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "working": {
+        "sha256": "522df41fd0ec9aef33b551ffce097dd764251edb51ada42fb41c14ec6418be91",
+        "bytes": 268829,
+        "lines": 5869
+      },
+      "pinned": {
+        "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+        "bytes": 265206,
+        "lines": 5811
+      },
+      "diff": {
+        "sha256": "ac73a6e86fe8e4a05fa88109bebb1775170870ea0d642e4cb2ffa8720fa8f5bc",
+        "bytes": 28909,
+        "lines": 485
+      },
+      "diffArgv": [
+        "git",
+        "diff",
+        "--no-ext-diff",
+        "--unified=5",
+        "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+        "--",
+        "core/OrderExecutor.js"
+      ],
+      "coverage": {
+        "completeDiffReadRanges": [
+          [
+            1,
+            250
+          ],
+          [
+            251,
+            485
+          ]
+        ],
+        "workingReadRanges": [
+          [
+            37,
+            53
+          ],
+          [
+            1768,
+            1810
+          ],
+          [
+            3020,
+            3055
+          ],
+          [
+            3180,
+            3230
+          ],
+          [
+            3395,
+            3433
+          ]
+        ],
+        "recovery": "Combined display clipped part of first diff chunk. Recovered stored original diff around 193-250 and read working wrapper 3020-3055; no missing wrapper evidence."
+      }
+    },
+    {
+      "path": "core/StateManager.js",
+      "working": {
+        "sha256": "94d1c878d1f1dc1e72f4474b344428faf405ac130aa88bb2022818b485a1fd28",
+        "bytes": 209027,
+        "lines": 5116
+      },
+      "pinned": {
+        "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+        "bytes": 208949,
+        "lines": 5115
+      },
+      "diff": {
+        "sha256": "f75e6348459d9dc0766271c205089ee632d7a780660d59c8acf91e20d53f40f2",
+        "bytes": 785,
+        "lines": 18
+      },
+      "diffArgv": [
+        "git",
+        "diff",
+        "--no-ext-diff",
+        "--unified=5",
+        "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+        "--",
+        "core/StateManager.js"
+      ],
+      "coverage": {
+        "completeDiffReadRanges": [
+          [
+            1,
+            18
+          ]
+        ],
+        "workingReadRanges": [
+          [
+            1406,
+            1426
+          ],
+          [
+            4923,
+            4940
+          ]
+        ]
+      }
+    }
+  ],
+  "workingHashesStableAcrossCheck": true,
+  "internalsParsedJsonEqual": true,
+  "settingsParsedJsonEqual": false,
+  "staticComparisonMethod": "Python standard-library byte hashing and JSON parsing; read-only git show and diff. No target module imports, helpers, tests or runtime execution.",
+  "acceptedAlignment": "Reused unchanged accepted operating reads and the existing ALIGNMENT-CONTINUITY.json in this lane; no claim of new full operating reads.",
+  "priorExposure": "Own frozen source investigation and authored configured-native-run capture mechanism. Current five inherited working diffs were read for this continuation only. No peer findings or earlier unrelated technical packets opened.",
+  "originalSourceFreeze": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-occupancy-trace/SOURCE-FREEZE.json",
+    "sha256": "e66d9d568959aab7d078828697745f11f83cf0053d5b87b4d4edc3404c539f0a",
+    "allFourMembersVerifiedUnchanged": true
+  },
+  "boundaries": [
+    "No active-run artifact opened or hashed",
+    "No production/config edits",
+    "No staging, commits, branch or other Git mutations",
+    "No tests, target imports, execution, providers, credentials, real storage or runtime access",
+    "Only new additive evidence files written in the assigned lane",
+    "Broader inherited sizing/config correctness, broker-fill lifecycle and bypass callers not certified"
+  ]
+}

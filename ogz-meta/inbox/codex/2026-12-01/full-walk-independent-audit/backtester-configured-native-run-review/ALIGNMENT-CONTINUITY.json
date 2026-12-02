@@ -1,0 +1,168 @@
+{
+  "recordedUtc": "2026-12-02T02:58:19.517927+00:00",
+  "recordedAuthor": "Independent agent B (pine_complete_b)",
+  "phase": "Operating continuity before configured native replay readiness source review",
+  "acceptedBasis": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity-review/ALIGNMENT-CONTINUITY.json",
+    "sha256": "3e087b076139b5d8f0406aa0bd24b56aa272b7e7aa7414850942c86b93d9f16f"
+  },
+  "method": "Fresh live identity/count checks; unchanged previously completed and parent-verified full/ranged reads reused. Not fresh full reads.",
+  "documents": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e",
+      "bytes": 15088,
+      "lines": 233,
+      "acceptedRequiredReadRanges": [
+        [
+          1,
+          233
+        ]
+      ],
+      "matchesAcceptedCompleteRead": true
+    },
+    {
+      "path": "ogz-meta/AGENTS.md",
+      "sha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+      "bytes": 43669,
+      "lines": 529,
+      "acceptedRequiredReadRanges": [
+        [
+          1,
+          529
+        ]
+      ],
+      "matchesAcceptedCompleteRead": true
+    },
+    {
+      "path": "ogz-meta/Alignment/README.md",
+      "sha256": "191391b82c7c5711cef7a2e443c64fc4e54b13258b4a7c736af2f82126cb7d15",
+      "bytes": 8450,
+      "lines": 175,
+      "acceptedRequiredReadRanges": [
+        [
+          1,
+          175
+        ]
+      ],
+      "matchesAcceptedCompleteRead": true
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-DOCTRINE-FABLE-LANE.md",
+      "sha256": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209",
+      "bytes": 6834,
+      "lines": 81,
+      "acceptedRequiredReadRanges": [
+        [
+          1,
+          81
+        ]
+      ],
+      "matchesAcceptedCompleteRead": true
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-RULINGS.md",
+      "sha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2",
+      "bytes": 6711,
+      "lines": 49,
+      "acceptedRequiredReadRanges": [
+        [
+          1,
+          49
+        ]
+      ],
+      "matchesAcceptedCompleteRead": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/README.md",
+      "sha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a",
+      "bytes": 17331,
+      "lines": 287,
+      "acceptedRequiredReadRanges": [
+        [
+          1,
+          287
+        ]
+      ],
+      "matchesAcceptedCompleteRead": true
+    },
+    {
+      "path": "mercury.ignore",
+      "sha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840",
+      "bytes": 870,
+      "lines": 53,
+      "acceptedRequiredReadRanges": [
+        [
+          1,
+          53
+        ]
+      ],
+      "matchesAcceptedCompleteRead": true
+    },
+    {
+      "path": "ogz-meta/ROUTING.md",
+      "sha256": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647",
+      "bytes": 1944,
+      "lines": 24,
+      "acceptedRequiredReadRanges": [
+        [
+          1,
+          24
+        ]
+      ],
+      "matchesAcceptedCompleteRead": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/ALIGNMENT-DISPATCH.md",
+      "sha256": "f9e19b4fa2fea84547ae963f8303faa5de7466981557cc1c0f6725a3500a4c02",
+      "bytes": 9534,
+      "lines": 57,
+      "acceptedRequiredReadRanges": [
+        [
+          1,
+          57
+        ]
+      ],
+      "matchesAcceptedCompleteRead": true
+    },
+    {
+      "path": "ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md",
+      "sha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+      "bytes": 27171,
+      "lines": 266,
+      "acceptedRequiredReadRanges": [
+        [
+          1,
+          168
+        ],
+        [
+          234,
+          252
+        ]
+      ],
+      "matchesAcceptedCompleteRead": true
+    }
+  ],
+  "allTenUnchanged": true,
+  "changedOrMissing": [],
+  "workspace": {
+    "branch": "codex/archive-legacy-env",
+    "head": "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+    "trackedStatus": "M CHANGELOG.md\n M config/internals.json\n M config/settings.json\n M core/ExitContractManager.js\n M core/OrderExecutor.js\n M core/StateManager.js\n M core/StrategyOrchestrator.js\n M core/TradingLoop.js\n M core/dto/DecisionLedgerSchema.js\n M foundation/ConfigLoader.js\n M modules/DonchianBreakout.js\n M modules/EMATrendRetest.js\n M modules/PropSafeEMAPullback.js\n M modules/RSI2MeanReversion.js\n M modules/TimeSeriesMomentum.js\n M ogzprime-ssl-server.js\n M test/mercury-astra-challenger.test.js\n M test/session-router-fail-safe.test.js\n M test/trade-replay-capture-contract.test.js\n M trai_brain/mercury-bridge/react-loop.js",
+    "stagedNames": "",
+    "indexSha256": "37264673995d0b02f240d69329740ed846d31f77ad819980d13514207b22b231",
+    "indexBytes": 1711865,
+    "ownership": "Preserve all inherited changes. Parent owns delivery/execution; no source, staging or Git mutation. Untracked tree not enumerated."
+  },
+  "sourceTarget": "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+  "constraints": [
+    "Only readiness review of proposed one stock-native replay and its capture; no replay/helper/target import/test execution.",
+    "Use proposal and metadata as specification; independently verify pinned execution source. Author scripts not yet frozen; final readiness awaits their exact pin.",
+    "Full Mercury guide/rules/exclusions and Fourth Shape remain binding. Existing independent clean-Astra exception is not Mercury/panel consensus.",
+    "No production/config/shared-doc/Git mutations, live state/banks/journals/credentials, provider/paid calls or extra agents.",
+    "Only write this assigned review folder. Keep previous source/evidence freezes immutable.",
+    "Required isolation launcher/offline namespace and no-new-Jest rule remain binding; parent alone owns any execution release."
+  ],
+  "priorExposure": "Returning native/Matrix, storage and date reviewer; not a blank slate. Prior accepted source/evidence knowledge remains explicit and will be verified against this pin. No parent conclusions read for this new readiness task. Earlier lightweight memory-registry pass concerned only standing correctness/scope preferences.",
+  "technicalReviewStarted": false
+}

@@ -1,0 +1,36 @@
+{
+  "createdUtc": "2026-12-02T03:35:07.986817+00:00",
+  "sourceCommit": "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+  "scope": "Immutable source-only feature-warning trace; no runtime output beyond released message strings.",
+  "custody": "Authoritative source identity/read manifest is SOURCE-MANIFEST-v2.json. MANIFEST.md names the preserved first version; v2 corrects only an incidental navigation count. The original first freeze remains byte-verified and unchanged.",
+  "priorFreeze": {
+    "path": "FREEZE.json",
+    "sha256": "b37c9c68436776eb3099981780848395d8f00eb1063e3660c3f7508cafef4daa"
+  },
+  "members": [
+    {
+      "path": "ALIGNMENT-CONTINUITY.json",
+      "sha256": "30555a01c67ce60f2f71e3f90e4d300d96c0cf77469ac10755c17fc7ab599a67",
+      "bytes": 5706,
+      "lines": 164
+    },
+    {
+      "path": "SOURCE-CONCLUSION.md",
+      "sha256": "a6bf7cf4693bfccb3527d61fbf8c2902d4a0d94b0caf892b74d27e5eb825c5c2",
+      "bytes": 9032,
+      "lines": 26
+    },
+    {
+      "path": "SOURCE-MANIFEST-v2.json",
+      "sha256": "a73716201db8030922ffde090f309003008ab597789e902cfd2475f06858f37f",
+      "bytes": 10565,
+      "lines": 426
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "9d4b7584482dd658692aa992d77ff428f5955135b4bc2ce23b44e9fee7b41049",
+      "bytes": 1052,
+      "lines": 10
+    }
+  ]
+}

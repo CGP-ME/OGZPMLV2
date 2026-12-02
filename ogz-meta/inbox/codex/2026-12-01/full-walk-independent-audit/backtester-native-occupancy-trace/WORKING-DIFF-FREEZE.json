@@ -1,0 +1,21 @@
+{
+  "status": "frozen_additive_source_only_ownership_check",
+  "createdAtUtc": "2026-12-02T03:36:20.175048+00:00",
+  "baseCommit": "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+  "artifacts": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-occupancy-trace/WORKING-DIFF-ADDENDUM.md",
+      "sha256": "c92cfe758b076afa741e3021a548840a5e922e345caafc054c459afcb29e3c56",
+      "bytes": 4482,
+      "lines": 21
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-occupancy-trace/WORKING-DIFF-IDENTITIES.json",
+      "sha256": "68b204500e0bb89ce8ad5e11a643affa5a75c0b79708bd46220683400a1b98c4",
+      "bytes": 7317,
+      "lines": 255
+    }
+  ],
+  "preservedOriginalFreezeSha256": "e66d9d568959aab7d078828697745f11f83cf0053d5b87b4d4edc3404c539f0a",
+  "scope": "No behavior verification or delivery approval; existing working guards identified without altering shared source."
+}

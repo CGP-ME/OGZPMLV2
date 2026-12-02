@@ -1,0 +1,650 @@
+{
+  "recordedUtc": "2026-12-02T03:50:49.179684+00:00",
+  "scope": "Documentation and evidence closeout only; implementation, research and replay remain paused pending Poke review and agreement with Trey.",
+  "branch": "codex/archive-legacy-env",
+  "baseCommit": "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+  "remoteConfirmedBeforeCloseout": "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+  "stagedTreeBeforeCloseout": "a12d3f893e4d931bf7f887493f59cd20c520cb29",
+  "stagedBeforeCloseout": [
+    "CHANGELOG.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/README.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-acceptance-execution-prep/EXECUTION-PROPOSAL.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-acceptance-execution-prep/SOURCE-IDENTITIES.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/DATA-OBSERVATIONS.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/FREEZE.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/INSPECTION-OUTPUT.txt",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/INSPECTION-RECEIPT.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/INSPECTION-SOURCE.txt",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/RESULTS.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/REVIEW-MANIFEST.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/REVIEW-SCOPE.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run-review/ALIGNMENT-CONTINUITY.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run-review/MANIFEST.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run-review/SCRIPT-FREEZE.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run-review/SCRIPT-IDENTITY-CHECKS.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run-review/SCRIPT-READINESS.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run-review/SOURCE-BOUNDARY.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run-review/SOURCE-FREEZE.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run-review/SOURCE-MANIFEST.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/ACQUISITION-RELEASE.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/ACQUISITION-STATUS.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/DELIVERY-MANIFEST.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/PARENT-DATA-ASSESSMENT.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/PARENT-DATA-CHECKS.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/README.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/RUN-RELEASE.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/ALIGNMENT-CONTINUITY.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/HISTORY-MANIFEST.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/PREPARATION-FREEZE.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/PREPARATION.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/SOURCE-IDENTITIES.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/capture-run.py",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/run-native.py",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/source-pack.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-result-review/SOURCE-CHECKLIST.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-result-review/SOURCE-IDENTITIES.json"
+  ],
+  "inheritedSource": [
+    {
+      "path": "config/internals.json",
+      "sha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "bytes": 104035,
+      "status": "preserved uncommitted; author/approval/completeness not established by closeout"
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae",
+      "bytes": 137355,
+      "status": "preserved uncommitted; author/approval/completeness not established by closeout"
+    },
+    {
+      "path": "core/ExitContractManager.js",
+      "sha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+      "bytes": 47411,
+      "status": "preserved uncommitted; author/approval/completeness not established by closeout"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "522df41fd0ec9aef33b551ffce097dd764251edb51ada42fb41c14ec6418be91",
+      "bytes": 268829,
+      "status": "preserved uncommitted; author/approval/completeness not established by closeout"
+    },
+    {
+      "path": "core/StateManager.js",
+      "sha256": "94d1c878d1f1dc1e72f4474b344428faf405ac130aa88bb2022818b485a1fd28",
+      "bytes": 209027,
+      "status": "preserved uncommitted; author/approval/completeness not established by closeout"
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+      "bytes": 136510,
+      "status": "preserved uncommitted; author/approval/completeness not established by closeout"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "sha256": "80b2458a86a02685ff6206b981fde1cf5576699fbed3fd4d15ff75ae2488f5e7",
+      "bytes": 102929,
+      "status": "preserved uncommitted; author/approval/completeness not established by closeout"
+    },
+    {
+      "path": "core/dto/DecisionLedgerSchema.js",
+      "sha256": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+      "bytes": 8013,
+      "status": "preserved uncommitted; author/approval/completeness not established by closeout"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "9b6c17b32d32b958b1832704fb96788e471d9f8e1aa9ddb60493fc51048f50eb",
+      "bytes": 269865,
+      "status": "preserved uncommitted; author/approval/completeness not established by closeout"
+    },
+    {
+      "path": "modules/DonchianBreakout.js",
+      "sha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+      "bytes": 6696,
+      "status": "preserved uncommitted; author/approval/completeness not established by closeout"
+    },
+    {
+      "path": "modules/EMATrendRetest.js",
+      "sha256": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3",
+      "bytes": 12638,
+      "status": "preserved uncommitted; author/approval/completeness not established by closeout"
+    },
+    {
+      "path": "modules/PropSafeEMAPullback.js",
+      "sha256": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1",
+      "bytes": 14012,
+      "status": "preserved uncommitted; author/approval/completeness not established by closeout"
+    },
+    {
+      "path": "modules/RSI2MeanReversion.js",
+      "sha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+      "bytes": 6981,
+      "status": "preserved uncommitted; author/approval/completeness not established by closeout"
+    },
+    {
+      "path": "modules/TimeSeriesMomentum.js",
+      "sha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+      "bytes": 7594,
+      "status": "preserved uncommitted; author/approval/completeness not established by closeout"
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "bytes": 97289,
+      "status": "preserved uncommitted; author/approval/completeness not established by closeout"
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "sha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "bytes": 23185,
+      "status": "preserved uncommitted; author/approval/completeness not established by closeout"
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "sha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "bytes": 31470,
+      "status": "preserved uncommitted; author/approval/completeness not established by closeout"
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "sha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "bytes": 9715,
+      "status": "preserved uncommitted; author/approval/completeness not established by closeout"
+    },
+    {
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "sha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+      "bytes": 55088,
+      "status": "preserved uncommitted; author/approval/completeness not established by closeout"
+    }
+  ],
+  "inheritedChangelogTailSha256": "2f7c94972bcff87dc0233b36f99eb3b971e11522e5f16d7d97ef906322bebf99",
+  "localPreservationFiles": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-02/backtester-pause-closeout/private/inherited-source.patch",
+      "bytes": 77899,
+      "sha256": "14a9c7c8d39c4eb3cd86be09b18f9bd2f14c7f26573705d7991120ce05ec5322"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-02/backtester-pause-closeout/private/inherited-changelog-tail.md",
+      "bytes": 2269851,
+      "sha256": "2f7c94972bcff87dc0233b36f99eb3b971e11522e5f16d7d97ef906322bebf99"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-02/backtester-pause-closeout/private/staged-before-closeout.patch",
+      "bytes": 1010401,
+      "sha256": "1335e0f049c24df198b4b3c9f0e5ab131b7b42c9fd4ebf407d775a62f12b15b1"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-02/backtester-pause-closeout/private/new-entry-before-closeout.md",
+      "bytes": 4012,
+      "sha256": "d612edb12ce36a8df8b51ee594c63b9c4a4486622a30c55196fa736f7b6efed1"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-02/backtester-pause-closeout/private/committed-changelog-prefix.bin",
+      "bytes": 79485,
+      "sha256": "f1ea839d2d3f18d50b65d9175839584d0c677eeea16b253efddd27d39d2b2787"
+    }
+  ],
+  "remainingPacketInventory": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-acceptance-execution-prep/EXECUTION-PROPOSAL.md",
+      "bytes": 18526
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-acceptance-execution-prep/SOURCE-IDENTITIES.json",
+      "bytes": 26118
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/DATA-OBSERVATIONS.json",
+      "bytes": 151962
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/FREEZE.json",
+      "bytes": 2311
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/INSPECTION-OUTPUT.txt",
+      "bytes": 11439
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/INSPECTION-RECEIPT.json",
+      "bytes": 685
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/INSPECTION-SOURCE.txt",
+      "bytes": 13119
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/RESULTS.md",
+      "bytes": 6655
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/REVIEW-MANIFEST.json",
+      "bytes": 10229
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/REVIEW-SCOPE.md",
+      "bytes": 4252
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run-review/ALIGNMENT-CONTINUITY.json",
+      "bytes": 6336
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run-review/MANIFEST.md",
+      "bytes": 840
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run-review/SCRIPT-FREEZE.json",
+      "bytes": 763
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run-review/SCRIPT-IDENTITY-CHECKS.json",
+      "bytes": 24417
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run-review/SCRIPT-READINESS.md",
+      "bytes": 5423
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run-review/SOURCE-BOUNDARY.md",
+      "bytes": 7461
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run-review/SOURCE-FREEZE.json",
+      "bytes": 850
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run-review/SOURCE-MANIFEST.json",
+      "bytes": 11518
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/ACQUISITION-RELEASE.json",
+      "bytes": 30070
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/ACQUISITION-STATUS.json",
+      "bytes": 10262
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/DELIVERY-MANIFEST.json",
+      "bytes": 9504
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/PARENT-DATA-ASSESSMENT.md",
+      "bytes": 3872
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/PARENT-DATA-CHECKS.json",
+      "bytes": 76588
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/README.md",
+      "bytes": 6260
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/RUN-RELEASE.json",
+      "bytes": 8021
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/attempt-01/STOP-REQUEST.json",
+      "bytes": 760
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/attempt-01/capture-inputs.json",
+      "bytes": 16647
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/attempt-01/capture-receipt.json",
+      "bytes": 3860
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/attempt-01/child.stderr",
+      "bytes": 1756894
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/attempt-01/child.stdout",
+      "bytes": 121049
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/attempt-01/generated/run/fixture-receipt.json",
+      "bytes": 327
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/attempt-01/generated/run/input-verification.json",
+      "bytes": 22720
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/attempt-01/generated/run/isolation-guard.stderr",
+      "bytes": 0
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/attempt-01/generated/run/isolation-guard.stdout",
+      "bytes": 0
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/attempt-01/generated/run/reports/ledger/autopsy_2026-12-02.jsonl",
+      "bytes": 136062557
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/attempt-01/generated/run/reports/ledger/decisions_2026-12-02.jsonl",
+      "bytes": 6443083
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/attempt-01/generated/run/run-descriptor.json",
+      "bytes": 12080
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/attempt-01/generated/run/source-verification.json",
+      "bytes": 8063
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/attempt-01/generated/run/state/runtime-audit/fatal-events.jsonl",
+      "bytes": 806
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/attempt-01/generated/workspace/logs/metrics.json",
+      "bytes": 0
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/attempt-01/generated/workspace/logs/telemetry.jsonl",
+      "bytes": 0
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/attempt-01/generated/workspace/trai_brain/trai_journal.jsonl",
+      "bytes": 0
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/attempt-01/generated.tar.gz",
+      "bytes": 9099021
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/attempt-01/launcher.stderr",
+      "bytes": 94
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/attempt-01/transport.stderr",
+      "bytes": 1757327
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/attempt-01/transport.stdout",
+      "bytes": 9220070
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/ALIGNMENT-CONTINUITY.json",
+      "bytes": 4483
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/HISTORY-MANIFEST.json",
+      "bytes": 27880
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/PREPARATION-FREEZE.json",
+      "bytes": 2031
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/PREPARATION.md",
+      "bytes": 8884
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/SOURCE-IDENTITIES.json",
+      "bytes": 32994
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/capture-run.py",
+      "bytes": 6256
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/COIN-15m.json",
+      "bytes": 1107237
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/COIN-1d.json",
+      "bytes": 41629
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/COIN-1h.json",
+      "bytes": 306070
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/COIN-1m.json",
+      "bytes": 11949455
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/COIN-30m.json",
+      "bytes": 567824
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/COIN-4h.json",
+      "bytes": 100626
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/COIN-5m.json",
+      "bytes": 3174497
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/MARA-15m.json",
+      "bytes": 1239918
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/MARA-1d.json",
+      "bytes": 40836
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/MARA-1h.json",
+      "bytes": 327019
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/MARA-1m.json",
+      "bytes": 15894111
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/MARA-30m.json",
+      "bytes": 634196
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/MARA-4h.json",
+      "bytes": 102837
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/MARA-5m.json",
+      "bytes": 3572003
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/NVDA-15m.json",
+      "bytes": 1291156
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/NVDA-1d.json",
+      "bytes": 41923
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/NVDA-1h.json",
+      "bytes": 346403
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/NVDA-1m.json",
+      "bytes": 16792565
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/NVDA-30m.json",
+      "bytes": 672806
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/NVDA-4h.json",
+      "bytes": 106720
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/NVDA-5m.json",
+      "bytes": 3590004
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/RIOT-15m.json",
+      "bytes": 1159187
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/RIOT-1d.json",
+      "bytes": 40511
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/RIOT-1h.json",
+      "bytes": 305977
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/RIOT-1m.json",
+      "bytes": 14987968
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/RIOT-30m.json",
+      "bytes": 589145
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/RIOT-4h.json",
+      "bytes": 95259
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/RIOT-5m.json",
+      "bytes": 3348604
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/TSLA-15m.json",
+      "bytes": 1177171
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/TSLA-1d.json",
+      "bytes": 41746
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/TSLA-1h.json",
+      "bytes": 325874
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/TSLA-1m.json",
+      "bytes": 15956184
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/TSLA-30m.json",
+      "bytes": 611587
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/TSLA-4h.json",
+      "bytes": 107730
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/history/TSLA-5m.json",
+      "bytes": 3350979
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/run-native.py",
+      "bytes": 7078
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/source-pack.json",
+      "bytes": 403871
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-result-review/DELIVERY-SOURCE-RECEIPT.json",
+      "bytes": 76394
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-result-review/SOURCE-CHECKLIST.md",
+      "bytes": 8086
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-result-review/SOURCE-IDENTITIES.json",
+      "bytes": 13488
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-occupancy-trace/ALIGNMENT-CONTINUITY.json",
+      "bytes": 3996
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-occupancy-trace/MANIFEST.md",
+      "bytes": 557
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-occupancy-trace/SOURCE-CONCLUSION.md",
+      "bytes": 7930
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-occupancy-trace/SOURCE-FREEZE.json",
+      "bytes": 1280
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-occupancy-trace/SOURCE-IDENTITIES.json",
+      "bytes": 11505
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-occupancy-trace/WORKING-DIFF-ADDENDUM.md",
+      "bytes": 4482
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-occupancy-trace/WORKING-DIFF-FREEZE.json",
+      "bytes": 977
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-occupancy-trace/WORKING-DIFF-IDENTITIES.json",
+      "bytes": 7317
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-occupancy-trace/observations/OBSERVATION-RECEIPT.json",
+      "bytes": 2914
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-occupancy-trace/observations/first-two-closed-trades.jsonl",
+      "bytes": 15414
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-feature-trace/ALIGNMENT-CONTINUITY.json",
+      "bytes": 5706
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-feature-trace/FREEZE-v2.json",
+      "bytes": 1323
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-feature-trace/FREEZE.json",
+      "bytes": 941
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-feature-trace/MANIFEST.md",
+      "bytes": 1052
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-feature-trace/SOURCE-CONCLUSION.md",
+      "bytes": 9032
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-feature-trace/SOURCE-MANIFEST-v2.json",
+      "bytes": 10565
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-feature-trace/SOURCE-MANIFEST.json",
+      "bytes": 10142
+    }
+  ],
+  "agentStateAtCloseout": {
+    "pine_complete_a": "completed; no new task",
+    "pine_complete_b": "completed; no new task",
+    "strategy_lifecycle_b": "interrupted; final delivery and output reconciliation incomplete"
+  },
+  "targetPids": {
+    "327950": "absent",
+    "327985": "absent",
+    "327993": "absent"
+  },
+  "researchVerification": "Integrity checks, selected source checks, bounded diagnostics and comparisons exist; no complete independent verification of all claims and no full backtester acceptance.",
+  "notAuthorizedByCloseout": [
+    "production repair",
+    "configuration or policy change",
+    "backtest or diagnostic execution",
+    "new or resumed investigator",
+    "PM2 restart",
+    "broker order",
+    "paid provider call",
+    "raw history or journal publication"
+  ]
+}

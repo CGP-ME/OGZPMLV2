@@ -1,0 +1,28 @@
+{
+  "status": "frozen_source_only",
+  "sourceCommit": "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+  "createdAtUtc": "2026-12-02T03:30:46.308764+00:00",
+  "artifacts": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-occupancy-trace/ALIGNMENT-CONTINUITY.json",
+      "sha256": "0b8701a0866a2ba0084f354580442f1cc7a00971442e8ed8e8cc992fd491eb67",
+      "bytes": 3996
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-occupancy-trace/SOURCE-CONCLUSION.md",
+      "sha256": "a1b36a435baedbd8400ae5dc0c6e38a3cb0d2c2988457bda58edfa9e6504d7be",
+      "bytes": 7930
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-occupancy-trace/SOURCE-IDENTITIES.json",
+      "sha256": "23fa92ed4d386e2f99bb211ab60c6dafb2b3a31650930b73450e1ac1f4ce2439",
+      "bytes": 11505
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-occupancy-trace/MANIFEST.md",
+      "sha256": "987d016169060efae69da7c75a7f1d018ca3f3dabbeaaf9d42acf239b83b062a",
+      "bytes": 557
+    }
+  ],
+  "preservation": "Immutable source conclusion; runtime evidence review, if later released, must be additive."
+}

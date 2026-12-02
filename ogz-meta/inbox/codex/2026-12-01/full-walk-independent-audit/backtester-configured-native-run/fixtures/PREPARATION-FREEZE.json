@@ -1,0 +1,44 @@
+{
+  "status": "frozen_preparation_only_not_an_execution_release",
+  "createdAtUtc": "2026-12-02T03:16:23.195892+00:00",
+  "sourceCommit": "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+  "author": "/root/pine_complete_a",
+  "artifacts": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/ALIGNMENT-CONTINUITY.json",
+      "sha256": "8ef50e13c1e1c3186fdb122d1bd5174a3f4b61f0245e179b90a664d5cb5dfc11",
+      "bytes": 4483
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/run-native.py",
+      "sha256": "13da318b7a7c9036889d3234dbd86da354874017161d19ed2a73c65866163b4c",
+      "bytes": 7078
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/capture-run.py",
+      "sha256": "ab5216d08051336f565e1fbaa75415510a5511693f36a7cdd5149b45c854e1ff",
+      "bytes": 6256
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/source-pack.json",
+      "sha256": "38d7f80e918836ed45a5bf731c7dcbf0a98b0440644d0f618b2959ede536fc97",
+      "bytes": 403871
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/PREPARATION.md",
+      "sha256": "67932c7665352e00fb08cf1578dc62b88c546c1c9a0947a5bf23864c0b890297",
+      "bytes": 8884
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/SOURCE-IDENTITIES.json",
+      "sha256": "0e2729e8561249fbd8b8d0b45dd9d9c1bc1252056d333ff3172fb5737cabd80f",
+      "bytes": 32994
+    }
+  ],
+  "parentOwnedExcluded": [
+    "HISTORY-MANIFEST.json",
+    "history/",
+    "future run release and run evidence"
+  ],
+  "preservation": "This freeze and its six members are immutable. Any correction must be an explicit additive revision reviewed before run."
+}

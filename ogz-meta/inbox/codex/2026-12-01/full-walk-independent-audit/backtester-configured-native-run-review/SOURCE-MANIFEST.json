@@ -1,0 +1,496 @@
+{
+  "schemaVersion": 1,
+  "sourceCommit": "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+  "phase": "independent source boundary before fixture/capture release",
+  "operatingContinuity": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run-review/ALIGNMENT-CONTINUITY.json",
+    "sha256": "6bba0e4424d083fdfc8228315a8219bea3b8acf80c8f2234797d04f2c01f81d1",
+    "basis": "unchanged prior parent-verified complete/ranged reads reused"
+  },
+  "sources": [
+    {
+      "path": "scripts/test-isolated.py",
+      "gitBlob": "a8cecbf24b5ab53620ffca2c3d5cc67c2974b5f6",
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "bytes": 6207,
+      "lines": 114,
+      "readRanges": [
+        [
+          1,
+          114
+        ]
+      ]
+    },
+    {
+      "path": "test/helpers/require-isolation.cjs",
+      "gitBlob": "ea1811be60656a348d346961bab8bc9b9c4ff5eb",
+      "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "bytes": 853,
+      "lines": 17,
+      "readRanges": [
+        [
+          1,
+          17
+        ]
+      ]
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "gitBlob": "96c06af3ef4f6f7920a24437ef780f6edfe1a528",
+      "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+      "bytes": 270380,
+      "lines": 4706,
+      "readRanges": [
+        [
+          1,
+          90
+        ],
+        [
+          351,
+          370
+        ],
+        [
+          390,
+          510
+        ],
+        [
+          700,
+          1028
+        ],
+        [
+          1084,
+          1115
+        ],
+        [
+          1120,
+          1147
+        ],
+        [
+          1170,
+          1315
+        ],
+        [
+          1834,
+          1877
+        ],
+        [
+          2291,
+          2420
+        ],
+        [
+          2600,
+          2645
+        ]
+      ]
+    },
+    {
+      "path": "config/settings.json",
+      "gitBlob": "e99e9eb31779c1bf5d34270ae7475af39cb48e39",
+      "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+      "bytes": 137656,
+      "lines": 3964,
+      "readRanges": [
+        [
+          155,
+          195
+        ],
+        [
+          419,
+          540
+        ],
+        [
+          1525,
+          1545
+        ],
+        [
+          3613,
+          3645
+        ],
+        [
+          3667,
+          3695
+        ],
+        [
+          3845,
+          3895
+        ],
+        [
+          3957,
+          3964
+        ]
+      ]
+    },
+    {
+      "path": "config/internals.json",
+      "gitBlob": "3b23b6faff2587f105ab7968475ab888b281e689",
+      "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "bytes": 104109,
+      "lines": 2949,
+      "readRanges": [
+        [
+          35,
+          61
+        ],
+        [
+          126,
+          150
+        ],
+        [
+          954,
+          975
+        ],
+        [
+          1050,
+          1070
+        ]
+      ]
+    },
+    {
+      "path": "run-empire-v2.js",
+      "gitBlob": "1ff130fbd5b2ed71b5193c41dd58c729846a8462",
+      "sha256": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+      "bytes": 190903,
+      "lines": 4049,
+      "readRanges": [
+        [
+          1,
+          100
+        ],
+        [
+          105,
+          140
+        ],
+        [
+          267,
+          305
+        ],
+        [
+          630,
+          706
+        ],
+        [
+          738,
+          752
+        ],
+        [
+          790,
+          867
+        ],
+        [
+          1084,
+          1106
+        ],
+        [
+          1208,
+          1232
+        ],
+        [
+          1337,
+          1358
+        ],
+        [
+          1448,
+          1514
+        ],
+        [
+          1980,
+          2030
+        ],
+        [
+          2040,
+          2095
+        ],
+        [
+          3630,
+          3665
+        ],
+        [
+          3890,
+          3992
+        ],
+        [
+          4015,
+          4049
+        ]
+      ]
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "gitBlob": "2b59675f4243dacec8d8ae5d0d0dbc1aedd93df5",
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "bytes": 45234,
+      "lines": 830,
+      "readRanges": [
+        [
+          1,
+          830
+        ]
+      ]
+    },
+    {
+      "path": "brokers/AlpacaAdapter.js",
+      "gitBlob": "cee6df91d7370d9e58b32e4f456447dd2289ec83",
+      "sha256": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+      "bytes": 61647,
+      "lines": 1364,
+      "readRanges": [
+        [
+          1,
+          145
+        ],
+        [
+          267,
+          315
+        ]
+      ]
+    },
+    {
+      "path": "brokers/BrokerFactory.js",
+      "gitBlob": "9902aa6369ca0843702d115cb4939d5a08b77d77",
+      "sha256": "3a5172db5d0b5b6deab3aedc494d6d289038a39b1ef5c6dc44015e582f988e6c",
+      "bytes": 2114,
+      "lines": 65,
+      "readRanges": [
+        [
+          1,
+          65
+        ]
+      ]
+    },
+    {
+      "path": "core/SessionRouter.js",
+      "gitBlob": "5722c368bdf9b07bccd1183afac523feb386028e",
+      "sha256": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563",
+      "bytes": 84696,
+      "lines": 2032,
+      "readRanges": [
+        [
+          288,
+          351
+        ],
+        [
+          1881,
+          1924
+        ]
+      ]
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "gitBlob": "081ba492a6fc60e44f6f98df5a3ef2a1eb404e44",
+      "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "bytes": 34825,
+      "lines": 806,
+      "readRanges": [
+        [
+          424,
+          567
+        ]
+      ]
+    },
+    {
+      "path": "core/OutputPaths.js",
+      "gitBlob": "d0817a2e029a1546cd763ab2cff336fda6aca6a6",
+      "sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "bytes": 2815,
+      "lines": 95,
+      "readRanges": [
+        [
+          1,
+          95
+        ]
+      ]
+    },
+    {
+      "path": "core/trai_llm_config.js",
+      "gitBlob": "2483741a9e6649912f191bbedd63c31fc6b0b70a",
+      "sha256": "f4e38657aa260078b9a5f2c22b7476e1bc8998f3bcf26a16b4f9bea5046a5df2",
+      "bytes": 3523,
+      "lines": 85,
+      "readRanges": [
+        [
+          1,
+          85
+        ]
+      ]
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "gitBlob": "46f175e6f432cecdf359f3c3bc1e291aa45e1799",
+      "sha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+      "bytes": 102611,
+      "lines": 2328,
+      "readRanges": [
+        [
+          1453,
+          1497
+        ],
+        [
+          2168,
+          2189
+        ]
+      ]
+    },
+    {
+      "path": "core/TRAIDecisionModule.js",
+      "gitBlob": "38ed64de0a1eff9bf6ef1352744e4ae5795f1a49",
+      "sha256": "8fe62ee8f07d9456cfe2bd3b7b0a8008358846f09fb245dc7c5bc05eb28f1a97",
+      "bytes": 49137,
+      "lines": 1195,
+      "readRanges": [
+        [
+          39,
+          185
+        ],
+        [
+          275,
+          333
+        ],
+        [
+          680,
+          707
+        ]
+      ]
+    },
+    {
+      "path": "core/trai_core.js",
+      "gitBlob": "5a0539cf895c2a16ee1630e1610b205916f9b2f4",
+      "sha256": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810",
+      "bytes": 46423,
+      "lines": 1132,
+      "readRanges": [
+        [
+          152,
+          185
+        ],
+        [
+          410,
+          426
+        ]
+      ]
+    },
+    {
+      "path": "core/OrderRouter.js",
+      "gitBlob": "4ecbabe1039010ecb0ae0d7d9071f65f83892abe",
+      "sha256": "2413addbfeb41edce08d11096c5a98d1b08d4a389519c7195bd3b2259cb6bf2b",
+      "bytes": 23257,
+      "lines": 663,
+      "readRanges": [
+        [
+          1,
+          108
+        ]
+      ]
+    },
+    {
+      "path": "core/FeeModel.js",
+      "gitBlob": "7fd28afa389811f7849277d85a9344261bb49130",
+      "sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "bytes": 5238,
+      "lines": 174,
+      "readRanges": [
+        [
+          1,
+          174
+        ]
+      ]
+    },
+    {
+      "path": "tools/fee-profiles.js",
+      "gitBlob": "c3ff91497ed4741ddc1f99fe869f2cf8f3d4f2d4",
+      "sha256": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283",
+      "bytes": 1456,
+      "lines": 50,
+      "readRanges": [
+        [
+          1,
+          50
+        ]
+      ]
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "gitBlob": "803ba8006c9256e1fb541d9b6b95d06a5d39df55",
+      "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+      "bytes": 265206,
+      "lines": 5811,
+      "readRanges": [
+        [
+          3038,
+          3094
+        ],
+        [
+          3430,
+          3444
+        ],
+        [
+          3475,
+          3494
+        ],
+        [
+          3570,
+          3589
+        ],
+        [
+          3765,
+          3815
+        ]
+      ]
+    }
+  ],
+  "releasedDocuments": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-acceptance-execution-prep/EXECUTION-PROPOSAL.md",
+      "sha256": "7807a6c40b46ac5f42d46c854e7d8625bb32b79ec67cf808ef4e9b87e417c15b",
+      "bytes": 18526,
+      "lines": 82,
+      "readRanges": [
+        [
+          1,
+          82
+        ]
+      ],
+      "role": "execution specification, not inherited proof"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-acceptance-execution-prep/SOURCE-IDENTITIES.json",
+      "sha256": "d508627190b2237f9821ed100424487a2659bebaaab9af5f060d433fbd6be4d4",
+      "bytes": 26118,
+      "lines": 724,
+      "readRanges": [
+        [
+          1,
+          724
+        ]
+      ],
+      "role": "execution specification, not inherited proof"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/HISTORY-MANIFEST.json",
+      "sha256": "9edb78ad11b72cc57b4a5c8496db5611c7b3522d07a27e128765c41e891a7294",
+      "bytes": 27880,
+      "lines": 622,
+      "readRanges": [
+        [
+          1,
+          622
+        ]
+      ],
+      "role": "released input manifest only; payloads/provider receipts not read"
+    }
+  ],
+  "navigation": {
+    "method": "bounded git grep/ls-tree and numbered git-show reads; no working production source reads",
+    "boundedSearchOnly": [
+      "RuntimeAuditSink/OrderExecutor/StateManager ConfigLoader grep, first 70 results only; not whole-path coverage"
+    ],
+    "truncationRecovery": "Initial combined ConfigLoader/run-empire reads were clipped. ConfigLoader 81\u201390 and 700\u2013898, then run-empire 1\u2013100,267\u2013305,630\u2013706,790\u2013867 were read again untruncated; declared ranges reflect recovered coverage."
+  },
+  "limits": [
+    "No target execution/imports, providers, paid models, private state/bank/journal/credential access or Git mutations.",
+    "No fixture/capture scripts read yet. Final readiness requires their exact pin.",
+    "No history payload/provider receipt inspection; manifest values are not independently established market coverage.",
+    "No complete strategy/financial/provider audit; the exact dependency ranges above bound the conclusions.",
+    "Prior own native/Matrix investigations remain exposure; no new parent/peer verdict used.",
+    "Independent Astra exception only; no Mercury or panel review claimed."
+  ]
+}

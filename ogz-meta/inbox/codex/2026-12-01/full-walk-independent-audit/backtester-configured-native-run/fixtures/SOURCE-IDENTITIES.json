@@ -1,0 +1,872 @@
+{
+  "status": "prepared_not_executed",
+  "createdAtUtc": "2026-12-02T03:16:23.175006+00:00",
+  "sourceCommit": "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+  "head": "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+  "branch": "codex/archive-legacy-env",
+  "stagedPaths": [],
+  "alignmentReceipt": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/ALIGNMENT-CONTINUITY.json",
+    "sha256": "8ef50e13c1e1c3186fdb122d1bd5174a3f4b61f0245e179b90a664d5cb5dfc11"
+  },
+  "sourcePack": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/source-pack.json",
+    "sha256": "38d7f80e918836ed45a5bf731c7dcbf0a98b0440644d0f618b2959ede536fc97",
+    "restoreCount": 19,
+    "verifyCount": 45
+  },
+  "sources": [
+    {
+      "path": "brokers/AlpacaAdapter.js",
+      "sha256": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+      "bytes": 61647,
+      "lines": 1364,
+      "gitBlob": "cee6df91d7370d9e58b32e4f456447dd2289ec83",
+      "rangesReadThisTask": [
+        [
+          35,
+          100
+        ]
+      ],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": false
+    },
+    {
+      "path": "config/internals.json",
+      "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "bytes": 104109,
+      "lines": 2949,
+      "gitBlob": "3b23b6faff2587f105ab7968475ab888b281e689",
+      "rangesReadThisTask": [],
+      "searchOrSelectedReads": [
+        "JSON selection: paths object and TRAI keys whose names contain path/log; no secret values"
+      ],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": true
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+      "bytes": 137656,
+      "lines": 3964,
+      "gitBlob": "e99e9eb31779c1bf5d34270ae7475af39cb48e39",
+      "rangesReadThisTask": [
+        [
+          419,
+          540
+        ],
+        [
+          1525,
+          1545
+        ],
+        [
+          3610,
+          3645
+        ],
+        [
+          3850,
+          3888
+        ],
+        [
+          3957,
+          3964
+        ]
+      ],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": true
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "bytes": 34825,
+      "lines": 806,
+      "gitBlob": "081ba492a6fc60e44f6f98df5a3ef2a1eb404e44",
+      "rangesReadThisTask": [],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": false
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "bytes": 45234,
+      "lines": 830,
+      "gitBlob": "2b59675f4243dacec8d8ae5d0d0dbc1aedd93df5",
+      "rangesReadThisTask": [
+        [
+          1,
+          45
+        ],
+        [
+          310,
+          399
+        ],
+        [
+          590,
+          830
+        ]
+      ],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": false
+    },
+    {
+      "path": "core/CandleStore.js",
+      "sha256": "4dfcd6b8af14c02f2f7c95e5967f5d6bd327f751b86a1b1c42923ec65e7cdfe0",
+      "bytes": 14621,
+      "lines": 363,
+      "gitBlob": "a45f5734500c485b695207a2621f4821fb71782e",
+      "rangesReadThisTask": [],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": false
+    },
+    {
+      "path": "core/ExitContractManager.js",
+      "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+      "bytes": 47331,
+      "lines": 1110,
+      "gitBlob": "20e302fc6349d6d8ae959c47ba527da0edd21bb9",
+      "rangesReadThisTask": [],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": true
+    },
+    {
+      "path": "core/FeeModel.js",
+      "sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+      "bytes": 5238,
+      "lines": 174,
+      "gitBlob": "7fd28afa389811f7849277d85a9344261bb49130",
+      "rangesReadThisTask": [],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": false
+    },
+    {
+      "path": "core/OgzTpoIntegration.js",
+      "sha256": "3c25f1f3463d0ddac84fa934401bab2b95a69511c01aace2547a6f2160001f35",
+      "bytes": 22375,
+      "lines": 583,
+      "gitBlob": "630e34a7bc3e50c9c52450a928effd420ccb8781",
+      "rangesReadThisTask": [],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": false
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+      "bytes": 265206,
+      "lines": 5811,
+      "gitBlob": "803ba8006c9256e1fb541d9b6b95d06a5d39df55",
+      "rangesReadThisTask": [],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": true
+    },
+    {
+      "path": "core/OutputPaths.js",
+      "sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+      "bytes": 2815,
+      "lines": 95,
+      "gitBlob": "d0817a2e029a1546cd763ab2cff336fda6aca6a6",
+      "rangesReadThisTask": [
+        [
+          1,
+          95
+        ]
+      ],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": false
+    },
+    {
+      "path": "core/RuntimeAuditSink.js",
+      "sha256": "7ea463b9c37952e07fb57290eccb44c202c034a7003a784fd26f3d77faa587df",
+      "bytes": 16802,
+      "lines": 469,
+      "gitBlob": "f9867a06838ca7b48e39041b83c1b6e40fec654f",
+      "rangesReadThisTask": [],
+      "searchOrSelectedReads": [
+        "mkdir/writeFile/filePath/logDirectory/dataDir/journalPath/stateFile/logPath matches:297-302,311,393-400,420-422,428,448"
+      ],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": false
+    },
+    {
+      "path": "core/SessionRouter.js",
+      "sha256": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563",
+      "bytes": 84696,
+      "lines": 2032,
+      "gitBlob": "5722c368bdf9b07bccd1183afac523feb386028e",
+      "rangesReadThisTask": [
+        [
+          289,
+          330
+        ],
+        [
+          1855,
+          1910
+        ]
+      ],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": false
+    },
+    {
+      "path": "core/StateManager.js",
+      "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+      "bytes": 208949,
+      "lines": 5115,
+      "gitBlob": "809d3825c1ec3cc5503de33856f0da7c9ff6cea7",
+      "rangesReadThisTask": [],
+      "searchOrSelectedReads": [
+        "generated save path matches:4232-4237,4268-4270,4330-4334"
+      ],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": true
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+      "bytes": 136508,
+      "lines": 3119,
+      "gitBlob": "196d163f2530b9c19262e4d9b62bf33d6f419833",
+      "rangesReadThisTask": [],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": true
+    },
+    {
+      "path": "core/SymbolTradingContext.js",
+      "sha256": "b51a97564d335c1d1687f58de52abeadf80603ecc93def6f9d4792c7c73e117f",
+      "bytes": 7557,
+      "lines": 135,
+      "gitBlob": "c04b73b4a4121dd51e449bc8622762d65b9ebee7",
+      "rangesReadThisTask": [],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": false
+    },
+    {
+      "path": "core/TRAIDecisionModule.js",
+      "sha256": "8fe62ee8f07d9456cfe2bd3b7b0a8008358846f09fb245dc7c5bc05eb28f1a97",
+      "bytes": 49137,
+      "lines": 1195,
+      "gitBlob": "38ed64de0a1eff9bf6ef1352744e4ae5795f1a49",
+      "rangesReadThisTask": [
+        [
+          1,
+          185
+        ],
+        [
+          310,
+          335
+        ],
+        [
+          674,
+          699
+        ]
+      ],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": false
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "sha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+      "bytes": 102611,
+      "lines": 2328,
+      "gitBlob": "46f175e6f432cecdf359f3c3bc1e291aa45e1799",
+      "rangesReadThisTask": [
+        [
+          1465,
+          1498
+        ],
+        [
+          2168,
+          2190
+        ]
+      ],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": true
+    },
+    {
+      "path": "core/dto/DecisionLedgerSchema.js",
+      "sha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+      "bytes": 7860,
+      "lines": 252,
+      "gitBlob": "7196e9d38040b3b57d1e31539ec5efedfd861afc",
+      "rangesReadThisTask": [],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": true
+    },
+    {
+      "path": "core/trai_core.js",
+      "sha256": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810",
+      "bytes": 46423,
+      "lines": 1132,
+      "gitBlob": "5a0539cf895c2a16ee1630e1610b205916f9b2f4",
+      "rangesReadThisTask": [
+        [
+          1,
+          90
+        ]
+      ],
+      "searchOrSelectedReads": [
+        "generated journal path match:98"
+      ],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": false
+    },
+    {
+      "path": "core/trai_llm_config.js",
+      "sha256": "f4e38657aa260078b9a5f2c22b7476e1bc8998f3bcf26a16b4f9bea5046a5df2",
+      "bytes": 3523,
+      "lines": 85,
+      "gitBlob": "2483741a9e6649912f191bbedd63c31fc6b0b70a",
+      "rangesReadThisTask": [
+        [
+          1,
+          85
+        ]
+      ],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": false
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+      "bytes": 270380,
+      "lines": 4706,
+      "gitBlob": "96c06af3ef4f6f7920a24437ef780f6edfe1a528",
+      "rangesReadThisTask": [
+        [
+          401,
+          432
+        ],
+        [
+          899,
+          1028
+        ],
+        [
+          1120,
+          1140
+        ],
+        [
+          1230,
+          1248
+        ],
+        [
+          1834,
+          1877
+        ],
+        [
+          2291,
+          2365
+        ]
+      ],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": true
+    },
+    {
+      "path": "modules/BreakAndRetest.js",
+      "sha256": "7fdc3f2144be8ae34de5cad9e640a0222486f52118a613221912eca23fdf7fb0",
+      "bytes": 26967,
+      "lines": 664,
+      "gitBlob": "eecf9046d03300fb9933c0718ca3b493e33c9684",
+      "rangesReadThisTask": [],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": false
+    },
+    {
+      "path": "modules/DonchianBreakout.js",
+      "sha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+      "bytes": 6627,
+      "lines": 188,
+      "gitBlob": "dc51a0b0e25d83bcf0d85ad2f807d525e9066c86",
+      "rangesReadThisTask": [],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": true
+    },
+    {
+      "path": "modules/EMASMACrossoverSignal.js",
+      "sha256": "1165fea5ed6b505b518c10be20752418d6bf4373eb1fdf39c73e1575ce7fddc0",
+      "bytes": 24349,
+      "lines": 651,
+      "gitBlob": "d7ca12c3cffd93fe6182c7275224ca6f9dcead19",
+      "rangesReadThisTask": [],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": false
+    },
+    {
+      "path": "modules/EMATrendRetest.js",
+      "sha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+      "bytes": 12569,
+      "lines": 346,
+      "gitBlob": "6f04c4fadda99c2121708fb420f56ad9864c470c",
+      "rangesReadThisTask": [],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": true
+    },
+    {
+      "path": "modules/LiquiditySweepDetector.js",
+      "sha256": "91f353ccd60991a2e943d434f9fdc7ef4cd2070d9f4bad7998b9b32474df5f40",
+      "bytes": 24300,
+      "lines": 553,
+      "gitBlob": "3e7ec09d4c0229c2888ae9d85c6b44f61c1ec946",
+      "rangesReadThisTask": [],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": false
+    },
+    {
+      "path": "modules/MADynamicSR.js",
+      "sha256": "3ffcd8c3eb4b06520f2567848b42bdd9d50cc4d8852bcf0230e8519d354cee1a",
+      "bytes": 39770,
+      "lines": 1171,
+      "gitBlob": "b618530d549709c86d84a5cca79ecab3d0d7595a",
+      "rangesReadThisTask": [],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": false
+    },
+    {
+      "path": "modules/MultiTimeframeAdapter.js",
+      "sha256": "18fb966ad5e34782e24e7bc86e9b020f5a7cc647f2937ef57ec6c54a00f36e0a",
+      "bytes": 21525,
+      "lines": 519,
+      "gitBlob": "a1e73f0633f5e8d649c31da9a93c286d04d69a58",
+      "rangesReadThisTask": [],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": false
+    },
+    {
+      "path": "modules/OpeningRangeBreakout.js",
+      "sha256": "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042",
+      "bytes": 20376,
+      "lines": 581,
+      "gitBlob": "4c4bfb55d449ec5abf049d9c27784e10a5432a53",
+      "rangesReadThisTask": [],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": false
+    },
+    {
+      "path": "modules/PropSafeEMAPullback.js",
+      "sha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+      "bytes": 13948,
+      "lines": 363,
+      "gitBlob": "a488fa8777d348fa3cd42ce8a34f70a861db0586",
+      "rangesReadThisTask": [],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": true
+    },
+    {
+      "path": "modules/RSI2MeanReversion.js",
+      "sha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+      "bytes": 6912,
+      "lines": 189,
+      "gitBlob": "bb1b0fb377d473fe8a6eb103a2c76b0a26eef72c",
+      "rangesReadThisTask": [],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": true
+    },
+    {
+      "path": "modules/SmartMoneySweep.js",
+      "sha256": "777dfbd28beaebd5a88286e0173f227804554bbf232f6d81d35084819f2bca7e",
+      "bytes": 45471,
+      "lines": 1052,
+      "gitBlob": "52e36db304f3559a1582696d996b525cf642d43e",
+      "rangesReadThisTask": [],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": false
+    },
+    {
+      "path": "modules/TimeSeriesMomentum.js",
+      "sha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+      "bytes": 7525,
+      "lines": 176,
+      "gitBlob": "a251cf1bdd53c05b7c7be34af581ed7ba794cf24",
+      "rangesReadThisTask": [],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": true
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "sha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+      "bytes": 97137,
+      "lines": 2389,
+      "gitBlob": "8d144d831f86fe5a8f6063f15f2e909ef2213b85",
+      "rangesReadThisTask": [],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": true
+    },
+    {
+      "path": "run-empire-v2.js",
+      "sha256": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+      "bytes": 190903,
+      "lines": 4049,
+      "gitBlob": "1ff130fbd5b2ed71b5193c41dd58c729846a8462",
+      "rangesReadThisTask": [
+        [
+          1,
+          145
+        ],
+        [
+          237,
+          295
+        ],
+        [
+          730,
+          845
+        ],
+        [
+          1480,
+          1525
+        ],
+        [
+          1977,
+          2105
+        ],
+        [
+          3630,
+          3670
+        ],
+        [
+          3860,
+          3995
+        ]
+      ],
+      "searchOrSelectedReads": [
+        "credential/config/shutdown and TRAI getter symbol search; returned matches only"
+      ],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": false
+    },
+    {
+      "path": "scripts/test-isolated.py",
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "bytes": 6207,
+      "lines": 114,
+      "gitBlob": "a8cecbf24b5ab53620ffca2c3d5cc67c2974b5f6",
+      "rangesReadThisTask": [
+        [
+          1,
+          114
+        ]
+      ],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": false
+    },
+    {
+      "path": "test/helpers/require-isolation.cjs",
+      "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "bytes": 853,
+      "lines": 17,
+      "gitBlob": "ea1811be60656a348d346961bab8bc9b9c4ff5eb",
+      "rangesReadThisTask": [
+        [
+          1,
+          17
+        ]
+      ],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": false
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "sha256": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689",
+      "bytes": 22479,
+      "lines": 313,
+      "gitBlob": "ca2f46fd3e740f9ef87bf31816e296fe793042b2",
+      "rangesReadThisTask": [],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": true
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "sha256": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a",
+      "bytes": 30117,
+      "lines": 728,
+      "gitBlob": "9632b584c50e486bb245066265dd7ae0de0e9fed",
+      "rangesReadThisTask": [],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": true
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "sha256": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43",
+      "bytes": 5042,
+      "lines": 157,
+      "gitBlob": "8c816e954440697b45b5574d03530fc1467475f8",
+      "rangesReadThisTask": [],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": true
+    },
+    {
+      "path": "tools/fee-profiles.js",
+      "sha256": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283",
+      "bytes": 1456,
+      "lines": 50,
+      "gitBlob": "c3ff91497ed4741ddc1f99fe869f2cf8f3d4f2d4",
+      "rangesReadThisTask": [],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": false
+    },
+    {
+      "path": "tools/fetch-candles.py",
+      "sha256": "18aa669f7f32f38d0e3ee4d2c530e65c06eba72d5522ad88c8fe4dc455306bba",
+      "bytes": 40098,
+      "lines": 785,
+      "gitBlob": "52742efc8ae21ff579720ecd1d41ba5603a7a4cd",
+      "rangesReadThisTask": [],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": false
+    },
+    {
+      "path": "trai_brain/memory_store.js",
+      "sha256": "6516ce04653475b4b71595c78ee7fbfe0e15e8c7ed77db6a7016edcea3afff96",
+      "bytes": 7639,
+      "lines": 243,
+      "gitBlob": "c6badc2f70cafd5dfe90f3e8804d11d7742c13c3",
+      "rangesReadThisTask": [],
+      "searchOrSelectedReads": [
+        "journal path/write matches:15,21-22,40,48,52,216,237"
+      ],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": false
+    },
+    {
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "sha256": "00d124bbf097343878fd163b15f3ca817595393a67f5691f9e1326b1dfab9644",
+      "bytes": 53791,
+      "lines": 1245,
+      "gitBlob": "4dd99a31ebdbbb1b9e735f69bf23bb4770eeb540",
+      "rangesReadThisTask": [],
+      "searchOrSelectedReads": [],
+      "coverage": "Listed actual ranges/searches only; remaining content hash-verified, not a full manual read claim",
+      "restorationCarrier": true
+    }
+  ],
+  "additionalSourceSearches": [
+    {
+      "path": "core/UnifiedPatternMemory.js",
+      "sha256": "5cb8fd7cf79f3f2b7b47872f21fb733ab5dc769f78dc540518794c26d1017fb5",
+      "bytes": 49341,
+      "lines": 1229,
+      "coverage": "artifact-path search only; no full read",
+      "search": [
+        "generated storage path/write matches:188-189,224-225,720,724,826,900,905"
+      ]
+    },
+    {
+      "path": "core/EnhancedPatternRecognition.js",
+      "sha256": "3358f596a02c93fd2f468c5160e44493d2db38013e3f0f1d77c8e4bf5bfb9d39",
+      "bytes": 28422,
+      "lines": 786,
+      "coverage": "artifact-path search only; no full read",
+      "search": [
+        "path/write search returned no matches"
+      ]
+    }
+  ],
+  "releasedReferences": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-acceptance-execution-prep/EXECUTION-PROPOSAL.md",
+      "sha256": "7807a6c40b46ac5f42d46c854e7d8625bb32b79ec67cf808ef4e9b87e417c15b",
+      "bytes": 18526,
+      "lines": 82,
+      "rangesRead": [
+        [
+          1,
+          82
+        ]
+      ],
+      "note": "complete; released C preparation"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-acceptance-execution-prep/SOURCE-IDENTITIES.json",
+      "sha256": "d508627190b2237f9821ed100424487a2659bebaaab9af5f060d433fbd6be4d4",
+      "bytes": 26118,
+      "lines": 724,
+      "rangesRead": [
+        [
+          1,
+          724
+        ]
+      ],
+      "note": "complete; initial clipped output recovered in four chunks"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/campaign-projection/capture.py",
+      "sha256": "6a80a667f088eecb2e852ebf11291e2ef023e70db574617f5201b2abe79fcba5",
+      "bytes": 3048,
+      "lines": 56,
+      "rangesRead": [
+        [
+          1,
+          56
+        ]
+      ],
+      "note": "complete owned capture example; no result packet read"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/nonzero-acceptance/fixtures/matrix-nonzero.py",
+      "sha256": "6ea6f24ac59b3832b3d876fa3f25ca93579457fbc5276367b99bebf2b67441f0",
+      "bytes": 18840,
+      "lines": 329,
+      "rangesRead": [
+        [
+          1,
+          155
+        ],
+        [
+          275,
+          329
+        ]
+      ],
+      "note": "selected mechanism reads; prior tuning/financial assertions exposed but not adopted"
+    }
+  ],
+  "history": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/HISTORY-MANIFEST.json",
+    "sha256": "9edb78ad11b72cc57b4a5c8496db5611c7b3522d07a27e128765c41e891a7294",
+    "streams": 35,
+    "declaredRows": 635348,
+    "declaredBytes": 103997757,
+    "readBoundary": "Full JSON parsed for metadata; originalPath excluded from displayed projection and never followed. No candle content read or private acquisition payload access. First clipped metadata projection recovered with all 35 stream projections. History and manifest unchanged; no independent acquisition validation claimed."
+  },
+  "workingBoundary": {
+    "restorePaths": [
+      {
+        "path": "config/internals.json",
+        "workingSha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+        "committedSha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7"
+      },
+      {
+        "path": "config/settings.json",
+        "workingSha256": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae",
+        "committedSha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf"
+      },
+      {
+        "path": "core/ExitContractManager.js",
+        "workingSha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+        "committedSha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb"
+      },
+      {
+        "path": "core/OrderExecutor.js",
+        "workingSha256": "522df41fd0ec9aef33b551ffce097dd764251edb51ada42fb41c14ec6418be91",
+        "committedSha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47"
+      },
+      {
+        "path": "core/StateManager.js",
+        "workingSha256": "94d1c878d1f1dc1e72f4474b344428faf405ac130aa88bb2022818b485a1fd28",
+        "committedSha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff"
+      },
+      {
+        "path": "core/StrategyOrchestrator.js",
+        "workingSha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+        "committedSha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739"
+      },
+      {
+        "path": "core/TradingLoop.js",
+        "workingSha256": "80b2458a86a02685ff6206b981fde1cf5576699fbed3fd4d15ff75ae2488f5e7",
+        "committedSha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9"
+      },
+      {
+        "path": "core/dto/DecisionLedgerSchema.js",
+        "workingSha256": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+        "committedSha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf"
+      },
+      {
+        "path": "foundation/ConfigLoader.js",
+        "workingSha256": "9b6c17b32d32b958b1832704fb96788e471d9f8e1aa9ddb60493fc51048f50eb",
+        "committedSha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3"
+      },
+      {
+        "path": "modules/DonchianBreakout.js",
+        "workingSha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+        "committedSha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9"
+      },
+      {
+        "path": "modules/EMATrendRetest.js",
+        "workingSha256": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3",
+        "committedSha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba"
+      },
+      {
+        "path": "modules/PropSafeEMAPullback.js",
+        "workingSha256": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1",
+        "committedSha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393"
+      },
+      {
+        "path": "modules/RSI2MeanReversion.js",
+        "workingSha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+        "committedSha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611"
+      },
+      {
+        "path": "modules/TimeSeriesMomentum.js",
+        "workingSha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+        "committedSha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900"
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "workingSha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+        "committedSha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2"
+      },
+      {
+        "path": "test/mercury-astra-challenger.test.js",
+        "workingSha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+        "committedSha256": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689"
+      },
+      {
+        "path": "test/session-router-fail-safe.test.js",
+        "workingSha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+        "committedSha256": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a"
+      },
+      {
+        "path": "test/trade-replay-capture-contract.test.js",
+        "workingSha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+        "committedSha256": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43"
+      },
+      {
+        "path": "trai_brain/mercury-bridge/react-loop.js",
+        "workingSha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+        "committedSha256": "00d124bbf097343878fd163b15f3ca817595393a67f5691f9e1326b1dfab9644"
+      }
+    ],
+    "parentOwnedChangelog": "not modified; no unrelated untracked inventory"
+  },
+  "priorExposure": "Earlier own source research/reviews, authorized C execution proposal, owned capture example and selected nonzero fixture mechanism. B supplied exact TRAI credential lead; pinned getter/resolver/config and passive observer owners were independently read. No current run evidence exists.",
+  "scopeLimits": [
+    "Parent owns acquisition/data review, execution release, actual run and delivery.",
+    "No helper/target execution, module imports, provider calls, production/config/history writes, credential/real-state/bank reads or Git mutations.",
+    "Source carrier copies pinned bytes only after guard inside disposable snapshot.",
+    "Full configured runtime, actual child outcomes and exported evidence have not yet been observed.",
+    "Parent reports static syntax parsing and source/body identity checks; this is not runtime verification."
+  ]
+}

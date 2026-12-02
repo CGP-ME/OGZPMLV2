@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "frozenAt": "2026-12-02T03:09:27.630301+00:00",
+  "sourceCommit": "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+  "scope": "source boundary; script readiness and execution not established",
+  "artifacts": [
+    {
+      "path": "ALIGNMENT-CONTINUITY.json",
+      "sha256": "6bba0e4424d083fdfc8228315a8219bea3b8acf80c8f2234797d04f2c01f81d1",
+      "bytes": 6336
+    },
+    {
+      "path": "SOURCE-BOUNDARY.md",
+      "sha256": "c16fe4ad119bee3543307330cf82c8ebff49907db5b0e318be4ed39f8bde209f",
+      "bytes": 7461
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "sha256": "9b552523f560e91b78ad12f85de68a803df514d28f501c5172bba3c138e1b0a5",
+      "bytes": 11518
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "bbe52871b6843dacc98a0a69c5b46806b4840ef147b799164c3c99a9b3ea73fc",
+      "bytes": 840
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "frozenUtc": "2026-12-02T03:08:48.202421+00:00",
+  "author": "/root/strategy_lifecycle_b",
+  "scope": "independent read-only review of the original configured 2025 acquisition",
+  "status": "frozen",
+  "artifacts": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/REVIEW-SCOPE.md",
+      "sha256": "fa0d818374c0a78651d6207b4396f58f5f1bdb3b2e4b27c2840cfafd820d2f78",
+      "bytes": 4252,
+      "lines": 19
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/DATA-OBSERVATIONS.json",
+      "sha256": "dc1b9c9ce13d6c9426d3279f9b2a368ad6ea43156f7629f5d437000eb3acd519",
+      "bytes": 151962,
+      "lines": 4741
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/INSPECTION-SOURCE.txt",
+      "sha256": "6583c05901d93923ee5bcdbf9cd94b878e6e0ba5ea26c28a174c4da7fa8f1084",
+      "bytes": 13119,
+      "lines": 191
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/INSPECTION-OUTPUT.txt",
+      "sha256": "a52ed298fc972a70cf978a6d48b61c70c2b1962aefe828cfc6d9788f684a546f",
+      "bytes": 11439,
+      "lines": 45
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/INSPECTION-RECEIPT.json",
+      "sha256": "af0453a3533acb73cf000cafa8437918526974a608aa392b3e7cd7090eb4ee72",
+      "bytes": 685,
+      "lines": 18
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/RESULTS.md",
+      "sha256": "6f113d0b115f278144282a6fcb95eaaed9c0bb0822d0a8c1f1db798ebe9b829e",
+      "bytes": 6655,
+      "lines": 36
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/REVIEW-MANIFEST.json",
+      "sha256": "dfdb175584195dfc9c8639df98dfdae575246b0e814fec394e250edc16fc3f34",
+      "bytes": 10229,
+      "lines": 284
+    }
+  ],
+  "originalDataRehashMismatches": [],
+  "head": "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+  "subsequentChangeRule": "Preserve these originals; use a separate addendum for any later evidence or correction."
+}

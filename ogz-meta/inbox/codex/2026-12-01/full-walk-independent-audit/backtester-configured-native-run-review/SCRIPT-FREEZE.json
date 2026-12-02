@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "frozenAt": "2026-12-02T03:20:08.997437+00:00",
+  "sourceCommit": "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+  "verdict": "ready_for_parent_authorized_single_diagnostic_replay_not_execution_acceptance",
+  "priorSourceFreezeSha256": "52cecb2371f83bdfa4dde80e2d7f9812c8807fe51c21aa500da384240447b433",
+  "preparationFreezeSha256": "95c09685221465fa34ebb86e45ebe06b8f205a5d0271ec2afa63a24a4ea4b820",
+  "artifacts": [
+    {
+      "path": "SCRIPT-READINESS.md",
+      "sha256": "abf4b1045115843471eec1636de7a635142955fe321af2806b9f09b8f6bd29bf",
+      "bytes": 5423
+    },
+    {
+      "path": "SCRIPT-IDENTITY-CHECKS.json",
+      "sha256": "6607c37691438cab1251a9de292810035e6081b31bc23031b31e9a56301b5724",
+      "bytes": 24417
+    }
+  ]
+}

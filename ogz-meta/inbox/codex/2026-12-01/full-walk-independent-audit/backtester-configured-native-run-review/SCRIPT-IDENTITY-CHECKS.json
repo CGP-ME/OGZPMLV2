@@ -1,0 +1,632 @@
+{
+  "sourceCommit": "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+  "preparationFreezeSha256": "95c09685221465fa34ebb86e45ebe06b8f205a5d0271ec2afa63a24a4ea4b820",
+  "artifactChecks": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/ALIGNMENT-CONTINUITY.json",
+      "sha256": "8ef50e13c1e1c3186fdb122d1bd5174a3f4b61f0245e179b90a664d5cb5dfc11",
+      "bytes": 4483,
+      "matches": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/run-native.py",
+      "sha256": "13da318b7a7c9036889d3234dbd86da354874017161d19ed2a73c65866163b4c",
+      "bytes": 7078,
+      "matches": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/capture-run.py",
+      "sha256": "ab5216d08051336f565e1fbaa75415510a5511693f36a7cdd5149b45c854e1ff",
+      "bytes": 6256,
+      "matches": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/source-pack.json",
+      "sha256": "38d7f80e918836ed45a5bf731c7dcbf0a98b0440644d0f618b2959ede536fc97",
+      "bytes": 403871,
+      "matches": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/PREPARATION.md",
+      "sha256": "67932c7665352e00fb08cf1578dc62b88c546c1c9a0947a5bf23864c0b890297",
+      "bytes": 8884,
+      "matches": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/SOURCE-IDENTITIES.json",
+      "sha256": "0e2729e8561249fbd8b8d0b45dd9d9c1bc1252056d333ff3172fb5737cabd80f",
+      "bytes": 32994,
+      "matches": true
+    }
+  ],
+  "carrier": {
+    "sha256": "38d7f80e918836ed45a5bf731c7dcbf0a98b0440644d0f618b2959ede536fc97",
+    "sourceCommit": "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+    "restoration": [
+      {
+        "path": "config/internals.json",
+        "decodedSha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+        "bytes": 104109,
+        "matchesDeclared": true,
+        "matchesCommittedBytes": true,
+        "currentWorkingSha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+        "matchesKnownWorkingOrCommitted": true,
+        "safeRelativePath": true
+      },
+      {
+        "path": "config/settings.json",
+        "decodedSha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+        "bytes": 137656,
+        "matchesDeclared": true,
+        "matchesCommittedBytes": true,
+        "currentWorkingSha256": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae",
+        "matchesKnownWorkingOrCommitted": true,
+        "safeRelativePath": true
+      },
+      {
+        "path": "core/ExitContractManager.js",
+        "decodedSha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+        "bytes": 47331,
+        "matchesDeclared": true,
+        "matchesCommittedBytes": true,
+        "currentWorkingSha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+        "matchesKnownWorkingOrCommitted": true,
+        "safeRelativePath": true
+      },
+      {
+        "path": "core/OrderExecutor.js",
+        "decodedSha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+        "bytes": 265206,
+        "matchesDeclared": true,
+        "matchesCommittedBytes": true,
+        "currentWorkingSha256": "522df41fd0ec9aef33b551ffce097dd764251edb51ada42fb41c14ec6418be91",
+        "matchesKnownWorkingOrCommitted": true,
+        "safeRelativePath": true
+      },
+      {
+        "path": "core/StateManager.js",
+        "decodedSha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+        "bytes": 208949,
+        "matchesDeclared": true,
+        "matchesCommittedBytes": true,
+        "currentWorkingSha256": "94d1c878d1f1dc1e72f4474b344428faf405ac130aa88bb2022818b485a1fd28",
+        "matchesKnownWorkingOrCommitted": true,
+        "safeRelativePath": true
+      },
+      {
+        "path": "core/StrategyOrchestrator.js",
+        "decodedSha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+        "bytes": 136508,
+        "matchesDeclared": true,
+        "matchesCommittedBytes": true,
+        "currentWorkingSha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+        "matchesKnownWorkingOrCommitted": true,
+        "safeRelativePath": true
+      },
+      {
+        "path": "core/TradingLoop.js",
+        "decodedSha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+        "bytes": 102611,
+        "matchesDeclared": true,
+        "matchesCommittedBytes": true,
+        "currentWorkingSha256": "80b2458a86a02685ff6206b981fde1cf5576699fbed3fd4d15ff75ae2488f5e7",
+        "matchesKnownWorkingOrCommitted": true,
+        "safeRelativePath": true
+      },
+      {
+        "path": "core/dto/DecisionLedgerSchema.js",
+        "decodedSha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+        "bytes": 7860,
+        "matchesDeclared": true,
+        "matchesCommittedBytes": true,
+        "currentWorkingSha256": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+        "matchesKnownWorkingOrCommitted": true,
+        "safeRelativePath": true
+      },
+      {
+        "path": "foundation/ConfigLoader.js",
+        "decodedSha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+        "bytes": 270380,
+        "matchesDeclared": true,
+        "matchesCommittedBytes": true,
+        "currentWorkingSha256": "9b6c17b32d32b958b1832704fb96788e471d9f8e1aa9ddb60493fc51048f50eb",
+        "matchesKnownWorkingOrCommitted": true,
+        "safeRelativePath": true
+      },
+      {
+        "path": "modules/DonchianBreakout.js",
+        "decodedSha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+        "bytes": 6627,
+        "matchesDeclared": true,
+        "matchesCommittedBytes": true,
+        "currentWorkingSha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+        "matchesKnownWorkingOrCommitted": true,
+        "safeRelativePath": true
+      },
+      {
+        "path": "modules/EMATrendRetest.js",
+        "decodedSha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+        "bytes": 12569,
+        "matchesDeclared": true,
+        "matchesCommittedBytes": true,
+        "currentWorkingSha256": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3",
+        "matchesKnownWorkingOrCommitted": true,
+        "safeRelativePath": true
+      },
+      {
+        "path": "modules/PropSafeEMAPullback.js",
+        "decodedSha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+        "bytes": 13948,
+        "matchesDeclared": true,
+        "matchesCommittedBytes": true,
+        "currentWorkingSha256": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1",
+        "matchesKnownWorkingOrCommitted": true,
+        "safeRelativePath": true
+      },
+      {
+        "path": "modules/RSI2MeanReversion.js",
+        "decodedSha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+        "bytes": 6912,
+        "matchesDeclared": true,
+        "matchesCommittedBytes": true,
+        "currentWorkingSha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+        "matchesKnownWorkingOrCommitted": true,
+        "safeRelativePath": true
+      },
+      {
+        "path": "modules/TimeSeriesMomentum.js",
+        "decodedSha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+        "bytes": 7525,
+        "matchesDeclared": true,
+        "matchesCommittedBytes": true,
+        "currentWorkingSha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+        "matchesKnownWorkingOrCommitted": true,
+        "safeRelativePath": true
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "decodedSha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+        "bytes": 97137,
+        "matchesDeclared": true,
+        "matchesCommittedBytes": true,
+        "currentWorkingSha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+        "matchesKnownWorkingOrCommitted": true,
+        "safeRelativePath": true
+      },
+      {
+        "path": "test/mercury-astra-challenger.test.js",
+        "decodedSha256": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689",
+        "bytes": 22479,
+        "matchesDeclared": true,
+        "matchesCommittedBytes": true,
+        "currentWorkingSha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+        "matchesKnownWorkingOrCommitted": true,
+        "safeRelativePath": true
+      },
+      {
+        "path": "test/session-router-fail-safe.test.js",
+        "decodedSha256": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a",
+        "bytes": 30117,
+        "matchesDeclared": true,
+        "matchesCommittedBytes": true,
+        "currentWorkingSha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+        "matchesKnownWorkingOrCommitted": true,
+        "safeRelativePath": true
+      },
+      {
+        "path": "test/trade-replay-capture-contract.test.js",
+        "decodedSha256": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43",
+        "bytes": 5042,
+        "matchesDeclared": true,
+        "matchesCommittedBytes": true,
+        "currentWorkingSha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+        "matchesKnownWorkingOrCommitted": true,
+        "safeRelativePath": true
+      },
+      {
+        "path": "trai_brain/mercury-bridge/react-loop.js",
+        "decodedSha256": "00d124bbf097343878fd163b15f3ca817595393a67f5691f9e1326b1dfab9644",
+        "bytes": 53791,
+        "matchesDeclared": true,
+        "matchesCommittedBytes": true,
+        "currentWorkingSha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+        "matchesKnownWorkingOrCommitted": true,
+        "safeRelativePath": true
+      }
+    ],
+    "verification": [
+      {
+        "path": "brokers/AlpacaAdapter.js",
+        "sha256": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d",
+        "matchesCommittedIdentity": true,
+        "bytes": 61647
+      },
+      {
+        "path": "config/internals.json",
+        "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+        "matchesCommittedIdentity": true,
+        "bytes": 104109
+      },
+      {
+        "path": "config/settings.json",
+        "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+        "matchesCommittedIdentity": true,
+        "bytes": 137656
+      },
+      {
+        "path": "core/BacktestRecorder.js",
+        "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+        "matchesCommittedIdentity": true,
+        "bytes": 34825
+      },
+      {
+        "path": "core/BacktestRunner.js",
+        "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+        "matchesCommittedIdentity": true,
+        "bytes": 45234
+      },
+      {
+        "path": "core/CandleStore.js",
+        "sha256": "4dfcd6b8af14c02f2f7c95e5967f5d6bd327f751b86a1b1c42923ec65e7cdfe0",
+        "matchesCommittedIdentity": true,
+        "bytes": 14621
+      },
+      {
+        "path": "core/ExitContractManager.js",
+        "sha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+        "matchesCommittedIdentity": true,
+        "bytes": 47331
+      },
+      {
+        "path": "core/FeeModel.js",
+        "sha256": "1cfc40f1d61f553ed48abc66aff05e563d4357a729080dfd7969ff0a1cacd74a",
+        "matchesCommittedIdentity": true,
+        "bytes": 5238
+      },
+      {
+        "path": "core/OgzTpoIntegration.js",
+        "sha256": "3c25f1f3463d0ddac84fa934401bab2b95a69511c01aace2547a6f2160001f35",
+        "matchesCommittedIdentity": true,
+        "bytes": 22375
+      },
+      {
+        "path": "core/OrderExecutor.js",
+        "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+        "matchesCommittedIdentity": true,
+        "bytes": 265206
+      },
+      {
+        "path": "core/OutputPaths.js",
+        "sha256": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+        "matchesCommittedIdentity": true,
+        "bytes": 2815
+      },
+      {
+        "path": "core/RuntimeAuditSink.js",
+        "sha256": "7ea463b9c37952e07fb57290eccb44c202c034a7003a784fd26f3d77faa587df",
+        "matchesCommittedIdentity": true,
+        "bytes": 16802
+      },
+      {
+        "path": "core/SessionRouter.js",
+        "sha256": "75c6285df4c9db67f41589d3f3e1da6ee7c6a4e73caa19256d029141a6c8f563",
+        "matchesCommittedIdentity": true,
+        "bytes": 84696
+      },
+      {
+        "path": "core/StateManager.js",
+        "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+        "matchesCommittedIdentity": true,
+        "bytes": 208949
+      },
+      {
+        "path": "core/StrategyOrchestrator.js",
+        "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+        "matchesCommittedIdentity": true,
+        "bytes": 136508
+      },
+      {
+        "path": "core/SymbolTradingContext.js",
+        "sha256": "b51a97564d335c1d1687f58de52abeadf80603ecc93def6f9d4792c7c73e117f",
+        "matchesCommittedIdentity": true,
+        "bytes": 7557
+      },
+      {
+        "path": "core/TRAIDecisionModule.js",
+        "sha256": "8fe62ee8f07d9456cfe2bd3b7b0a8008358846f09fb245dc7c5bc05eb28f1a97",
+        "matchesCommittedIdentity": true,
+        "bytes": 49137
+      },
+      {
+        "path": "core/TradingLoop.js",
+        "sha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+        "matchesCommittedIdentity": true,
+        "bytes": 102611
+      },
+      {
+        "path": "core/dto/DecisionLedgerSchema.js",
+        "sha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+        "matchesCommittedIdentity": true,
+        "bytes": 7860
+      },
+      {
+        "path": "core/trai_core.js",
+        "sha256": "29d7f4df3e0380fd6875a8e8b26c6f0cce443a62692e62e9c749e768ab92e810",
+        "matchesCommittedIdentity": true,
+        "bytes": 46423
+      },
+      {
+        "path": "core/trai_llm_config.js",
+        "sha256": "f4e38657aa260078b9a5f2c22b7476e1bc8998f3bcf26a16b4f9bea5046a5df2",
+        "matchesCommittedIdentity": true,
+        "bytes": 3523
+      },
+      {
+        "path": "foundation/ConfigLoader.js",
+        "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+        "matchesCommittedIdentity": true,
+        "bytes": 270380
+      },
+      {
+        "path": "modules/BreakAndRetest.js",
+        "sha256": "7fdc3f2144be8ae34de5cad9e640a0222486f52118a613221912eca23fdf7fb0",
+        "matchesCommittedIdentity": true,
+        "bytes": 26967
+      },
+      {
+        "path": "modules/DonchianBreakout.js",
+        "sha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+        "matchesCommittedIdentity": true,
+        "bytes": 6627
+      },
+      {
+        "path": "modules/EMASMACrossoverSignal.js",
+        "sha256": "1165fea5ed6b505b518c10be20752418d6bf4373eb1fdf39c73e1575ce7fddc0",
+        "matchesCommittedIdentity": true,
+        "bytes": 24349
+      },
+      {
+        "path": "modules/EMATrendRetest.js",
+        "sha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+        "matchesCommittedIdentity": true,
+        "bytes": 12569
+      },
+      {
+        "path": "modules/LiquiditySweepDetector.js",
+        "sha256": "91f353ccd60991a2e943d434f9fdc7ef4cd2070d9f4bad7998b9b32474df5f40",
+        "matchesCommittedIdentity": true,
+        "bytes": 24300
+      },
+      {
+        "path": "modules/MADynamicSR.js",
+        "sha256": "3ffcd8c3eb4b06520f2567848b42bdd9d50cc4d8852bcf0230e8519d354cee1a",
+        "matchesCommittedIdentity": true,
+        "bytes": 39770
+      },
+      {
+        "path": "modules/MultiTimeframeAdapter.js",
+        "sha256": "18fb966ad5e34782e24e7bc86e9b020f5a7cc647f2937ef57ec6c54a00f36e0a",
+        "matchesCommittedIdentity": true,
+        "bytes": 21525
+      },
+      {
+        "path": "modules/OpeningRangeBreakout.js",
+        "sha256": "f2c3c0ada9e4e22c1894d19bf9cc08e566265883d9a9bdce713a33eb7d752042",
+        "matchesCommittedIdentity": true,
+        "bytes": 20376
+      },
+      {
+        "path": "modules/PropSafeEMAPullback.js",
+        "sha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+        "matchesCommittedIdentity": true,
+        "bytes": 13948
+      },
+      {
+        "path": "modules/RSI2MeanReversion.js",
+        "sha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+        "matchesCommittedIdentity": true,
+        "bytes": 6912
+      },
+      {
+        "path": "modules/SmartMoneySweep.js",
+        "sha256": "777dfbd28beaebd5a88286e0173f227804554bbf232f6d81d35084819f2bca7e",
+        "matchesCommittedIdentity": true,
+        "bytes": 45471
+      },
+      {
+        "path": "modules/TimeSeriesMomentum.js",
+        "sha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+        "matchesCommittedIdentity": true,
+        "bytes": 7525
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "sha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+        "matchesCommittedIdentity": true,
+        "bytes": 97137
+      },
+      {
+        "path": "run-empire-v2.js",
+        "sha256": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+        "matchesCommittedIdentity": true,
+        "bytes": 190903
+      },
+      {
+        "path": "scripts/test-isolated.py",
+        "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+        "matchesCommittedIdentity": true,
+        "bytes": 6207
+      },
+      {
+        "path": "test/helpers/require-isolation.cjs",
+        "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+        "matchesCommittedIdentity": true,
+        "bytes": 853
+      },
+      {
+        "path": "test/mercury-astra-challenger.test.js",
+        "sha256": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689",
+        "matchesCommittedIdentity": true,
+        "bytes": 22479
+      },
+      {
+        "path": "test/session-router-fail-safe.test.js",
+        "sha256": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a",
+        "matchesCommittedIdentity": true,
+        "bytes": 30117
+      },
+      {
+        "path": "test/trade-replay-capture-contract.test.js",
+        "sha256": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43",
+        "matchesCommittedIdentity": true,
+        "bytes": 5042
+      },
+      {
+        "path": "tools/fee-profiles.js",
+        "sha256": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283",
+        "matchesCommittedIdentity": true,
+        "bytes": 1456
+      },
+      {
+        "path": "tools/fetch-candles.py",
+        "sha256": "18aa669f7f32f38d0e3ee4d2c530e65c06eba72d5522ad88c8fe4dc455306bba",
+        "matchesCommittedIdentity": true,
+        "bytes": 40098
+      },
+      {
+        "path": "trai_brain/memory_store.js",
+        "sha256": "6516ce04653475b4b71595c78ee7fbfe0e15e8c7ed77db6a7016edcea3afff96",
+        "matchesCommittedIdentity": true,
+        "bytes": 7639
+      },
+      {
+        "path": "trai_brain/mercury-bridge/react-loop.js",
+        "sha256": "00d124bbf097343878fd163b15f3ca817595393a67f5691f9e1326b1dfab9644",
+        "matchesCommittedIdentity": true,
+        "bytes": 53791
+      }
+    ]
+  },
+  "trackedSourceBoundary": {
+    "head": "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+    "branch": "codex/archive-legacy-env",
+    "unexpectedNonDocumentationPaths": [],
+    "stagedPaths": [],
+    "coveredRestorationPaths": [
+      "config/internals.json",
+      "config/settings.json",
+      "core/ExitContractManager.js",
+      "core/OrderExecutor.js",
+      "core/StateManager.js",
+      "core/StrategyOrchestrator.js",
+      "core/TradingLoop.js",
+      "core/dto/DecisionLedgerSchema.js",
+      "foundation/ConfigLoader.js",
+      "modules/DonchianBreakout.js",
+      "modules/EMATrendRetest.js",
+      "modules/PropSafeEMAPullback.js",
+      "modules/RSI2MeanReversion.js",
+      "modules/TimeSeriesMomentum.js",
+      "ogzprime-ssl-server.js",
+      "test/mercury-astra-challenger.test.js",
+      "test/session-router-fail-safe.test.js",
+      "test/trade-replay-capture-contract.test.js",
+      "trai_brain/mercury-bridge/react-loop.js"
+    ],
+    "excludedDocumentationPaths": [
+      "CHANGELOG.md"
+    ]
+  },
+  "historyManifest": {
+    "sha256": "9edb78ad11b72cc57b4a5c8496db5611c7b3522d07a27e128765c41e891a7294",
+    "streams": 35,
+    "orderedCartesianMatch": true,
+    "declaredRows": 635348,
+    "declaredBytes": 103997757,
+    "dataPayloadsRead": false,
+    "providerReceiptsRead": false
+  },
+  "sourceFreezePreservation": {
+    "sha256": "52cecb2371f83bdfa4dde80e2d7f9812c8807fe51c21aa500da384240447b433",
+    "allMembersUnchanged": true
+  },
+  "readCoverage": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/run-native.py",
+      "sha256": "13da318b7a7c9036889d3234dbd86da354874017161d19ed2a73c65866163b4c",
+      "readRanges": [
+        [
+          1,
+          142
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/capture-run.py",
+      "sha256": "ab5216d08051336f565e1fbaa75415510a5511693f36a7cdd5149b45c854e1ff",
+      "readRanges": [
+        [
+          1,
+          127
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/PREPARATION-FREEZE.json",
+      "sha256": "95c09685221465fa34ebb86e45ebe06b8f205a5d0271ec2afa63a24a4ea4b820",
+      "readRanges": [
+        [
+          1,
+          44
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/PREPARATION.md",
+      "sha256": "67932c7665352e00fb08cf1578dc62b88c546c1c9a0947a5bf23864c0b890297",
+      "readRanges": [
+        [
+          1,
+          41
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/SOURCE-IDENTITIES.json",
+      "sha256": "0e2729e8561249fbd8b8d0b45dd9d9c1bc1252056d333ff3172fb5737cabd80f",
+      "readRanges": [
+        [
+          1,
+          872
+        ]
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/source-pack.json",
+      "sha256": "38d7f80e918836ed45a5bf731c7dcbf0a98b0440644d0f618b2959ede536fc97",
+      "coverage": "Complete JSON structure inspected; all 19 compressed bodies decoded and compared byte-for-byte to pinned source, not executed; all 45 verification records checked. This is identity coverage, not a full semantic reread of all carried modules."
+    }
+  ],
+  "additionalSourceRead": {
+    "path": "core/StateManager.js",
+    "sourceCommit": "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+    "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+    "bytes": 208949,
+    "lines": 5115,
+    "readRanges": [
+      [
+        4213,
+        4244
+      ]
+    ],
+    "exposure": "Parent supplied persistence-skip lead after initial source freeze; verified independently from pinned source."
+  },
+  "truncationRecovery": "Initial combined preparation metadata output clipped SOURCE-IDENTITIES.json; complete 1\u2013872 recovered in three numbered reads. Both scripts, PREPARATION.md and preparation freeze read completely.",
+  "notPerformed": [
+    "No helper or target execution/import",
+    "No independent candle/provider-receipt validation",
+    "No real credentials/state/bank/journals access",
+    "No source/config/Git mutation",
+    "No Mercury or panel run"
+  ]
+}

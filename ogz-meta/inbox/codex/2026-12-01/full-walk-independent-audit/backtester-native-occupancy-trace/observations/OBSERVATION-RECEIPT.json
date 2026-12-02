@@ -1,0 +1,71 @@
+{
+  "collectedUtc": "2026-12-02T03:33:30.167350+00:00",
+  "status": "partial_run_observation_not_final_replay_acceptance",
+  "nativeChildPidAtCollection": 327993,
+  "childArgvAtCollection": "node run-empire-v2.js",
+  "sourceCommit": "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+  "sourcePathDuringRun": "/proc/327993/root/tmp/configured-history-2025/reports/ledger/decisions_2026-12-02.jsonl",
+  "expectedFinalExportPath": "backtester-configured-native-run/attempt-01/generated/run/reports/ledger/decisions_2026-12-02.jsonl",
+  "byteRange": {
+    "start": 0,
+    "endExclusive": 15414
+  },
+  "sourceLines": [
+    1,
+    2
+  ],
+  "retainedPrefixSha256": "08b31e393506310ebf29914d0422517f40a7ce1ed9aab352d167dd8e994c14ff",
+  "runReleaseSha256": "043ada4fdeb46f09b8d885470c6e0a4ba4ddb461652857107861af0a834b0918",
+  "provenance": {
+    "source-verification.json": {
+      "sha256": "887e93f633b27cd214150c8e390a8901327cecf40bed3361911fc5a16461b273",
+      "bytes": 8063
+    },
+    "input-verification.json": {
+      "sha256": "4040de8154cfdcf454fe04c8b6f198db48213f1a1cb206018d5fbcf01803aa76",
+      "bytes": 22720
+    },
+    "run-descriptor.json": {
+      "sha256": "3480ff80c7d6ed3d47a3b9f91c4cd7801454a92d3a6fdb4f10b7040fb835c06f",
+      "bytes": 12080
+    }
+  },
+  "interpretationSource": {
+    "holdDuration": "core/StateManager.js:191-195",
+    "finalOutcome": "core/StateManager.js:3746-3763"
+  },
+  "facts": [
+    {
+      "tradeId": "SIM_1796181609309_uy65lq",
+      "symbol": "MARA",
+      "direction": "long",
+      "timeframe": "1m",
+      "strategy": "CandlePattern",
+      "derivedEntryTimeMs": 1735829220000,
+      "exitTimeMs": 1735829580000,
+      "derivedEntryUtc": "2025-01-02T14:47:00+00:00",
+      "exitUtc": "2025-01-02T14:53:00+00:00",
+      "entryPrice": 17.98899,
+      "closedOrderQuantity": 8,
+      "remainingOrderQuantity": 0,
+      "configurationFingerprint": "edef84135250ce67ddf80e10d3bd0ac92180d22039499554cf62c56d5c9fe846"
+    },
+    {
+      "tradeId": "SIM_1796181609403_pm6g2u",
+      "symbol": "MARA",
+      "direction": "long",
+      "timeframe": "1m",
+      "strategy": "OpeningRangeBreakout",
+      "derivedEntryTimeMs": 1735829280000,
+      "exitTimeMs": 1735829820000,
+      "derivedEntryUtc": "2025-01-02T14:48:00+00:00",
+      "exitUtc": "2025-01-02T14:57:00+00:00",
+      "entryPrice": 18.02901,
+      "closedOrderQuantity": 6,
+      "remainingOrderQuantity": 0,
+      "configurationFingerprint": "edef84135250ce67ddf80e10d3bd0ac92180d22039499554cf62c56d5c9fe846"
+    }
+  ],
+  "strictOverlapMs": 300000,
+  "limits": "These are two actual full-close ledger rows from the active isolated replay. Final native report, total counts, complete run accounting, independent reconciliation and live deployment remain unverified. Entry instant is reconstructed from actual final exitTime minus holdTimeMs according to pinned StateManager source; candleTimestamp alone is not used."
+}

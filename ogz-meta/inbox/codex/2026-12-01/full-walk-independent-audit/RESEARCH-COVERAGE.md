@@ -1,5 +1,7 @@
 # Remaining research and complete-topic coverage
 
+**Current status, December 2, 2026 UTC:** all research and implementation are paused at Trey's instruction. The assignments below are historical coverage records, not active dispatches. Their freezes, selected source checks, diagnostics and comparisons do not constitute comprehensive independent verification of every claim. Poke's research-versus-code findings are pending intake. See the [closeout manifest](../../2026-12-02/backtester-pause-closeout/MANIFEST.md) for preserved work, incomplete verification and the boundary before the next agreed backtester plan.
+
 Checkpoint: December 1, 2026. Authority: Trey's instruction to halt backtester repairs and finish the remaining research, followed by his explicit requirement to investigate entire topics rather than isolated issues. This ledger is an assignment and evidence map, not a declaration that the bot is launch-ready.
 
 ## Current assignments

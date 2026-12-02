@@ -1,0 +1,426 @@
+{
+  "createdUtc": "2026-12-02T03:34:30.051969+00:00",
+  "sourceCommit": "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+  "sourceMethod": "Read-only git show and bounded git grep; no source copies or target execution.",
+  "sources": [
+    {
+      "path": "core/FeatureExtractor.js",
+      "gitBlob": "171582007f383da63389b773ad78bb6b8e9e534e",
+      "sha256": "b5be346ab3c8d62be1c42b2ca81b7161ff1c26f7b9bbd918e1cdab352ae7daf4",
+      "bytes": 11695,
+      "lines": 319,
+      "readRanges": [
+        [
+          1,
+          319
+        ]
+      ],
+      "readLines": 319,
+      "wholeFileRead": true
+    },
+    {
+      "path": "core/EnhancedPatternRecognition.js",
+      "gitBlob": "b6c605e97d6e6ffb7820bb87861461b459788c13",
+      "sha256": "3358f596a02c93fd2f468c5160e44493d2db38013e3f0f1d77c8e4bf5bfb9d39",
+      "bytes": 28422,
+      "lines": 786,
+      "readRanges": [
+        [
+          1,
+          95
+        ],
+        [
+          130,
+          462
+        ],
+        [
+          468,
+          557
+        ],
+        [
+          560,
+          610
+        ],
+        [
+          738,
+          786
+        ]
+      ],
+      "readLines": 618,
+      "wholeFileRead": false
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "gitBlob": "46f175e6f432cecdf359f3c3bc1e291aa45e1799",
+      "sha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+      "bytes": 102611,
+      "lines": 2328,
+      "readRanges": [
+        [
+          1,
+          72
+        ],
+        [
+          523,
+          655
+        ],
+        [
+          1010,
+          1045
+        ],
+        [
+          1300,
+          1388
+        ],
+        [
+          1640,
+          1748
+        ],
+        [
+          1913,
+          1933
+        ],
+        [
+          1950,
+          2133
+        ]
+      ],
+      "readLines": 644,
+      "wholeFileRead": false
+    },
+    {
+      "path": "core/OptimizedIndicators.js",
+      "gitBlob": "933a3dbfefcd5e0e074675b8c78f459c3ac16a76",
+      "sha256": "4d267fd3fc955b05e42732e02f679bb34cbfe91627b0078dcf784c5058df7c76",
+      "bytes": 19053,
+      "lines": 592,
+      "readRanges": [
+        [
+          1,
+          127
+        ],
+        [
+          209,
+          329
+        ],
+        [
+          345,
+          463
+        ],
+        [
+          572,
+          592
+        ]
+      ],
+      "readLines": 388,
+      "wholeFileRead": false
+    },
+    {
+      "path": "core/SymbolTradingContext.js",
+      "gitBlob": "c04b73b4a4121dd51e449bc8622762d65b9ebee7",
+      "sha256": "b51a97564d335c1d1687f58de52abeadf80603ecc93def6f9d4792c7c73e117f",
+      "bytes": 7557,
+      "lines": 135,
+      "readRanges": [
+        [
+          1,
+          135
+        ]
+      ],
+      "readLines": 135,
+      "wholeFileRead": true
+    },
+    {
+      "path": "core/indicators/IndicatorEngine.js",
+      "gitBlob": "ac18e75e89f16dfa0e8f1192241f7eea43bb9c35",
+      "sha256": "1d144ca06465809b222295d2fa7239f85442fbbdced854f9b2e4c57106392bf9",
+      "bytes": 57706,
+      "lines": 1680,
+      "readRanges": [
+        [
+          1,
+          69
+        ],
+        [
+          105,
+          149
+        ],
+        [
+          180,
+          248
+        ],
+        [
+          251,
+          310
+        ],
+        [
+          313,
+          441
+        ],
+        [
+          531,
+          637
+        ],
+        [
+          824,
+          862
+        ],
+        [
+          1063,
+          1086
+        ]
+      ],
+      "readLines": 542,
+      "wholeFileRead": false
+    },
+    {
+      "path": "core/CandleProcessor.js",
+      "gitBlob": "59074f92ab3fcd96f213da8b4ac6f790a2f2b3a6",
+      "sha256": "ee750ecee3ea9bffea57687ba3470a9c9b336b4677c2fc7ffda0cab39f88ddd9",
+      "bytes": 56356,
+      "lines": 1266,
+      "readRanges": [
+        [
+          525,
+          580
+        ]
+      ],
+      "readLines": 56,
+      "wholeFileRead": false
+    },
+    {
+      "path": "core/CandlePatternDetector.js",
+      "gitBlob": "3e23169c0792874a0e299f71ab87caaf3adbd153",
+      "sha256": "ccabedf2e3f2f744137a9bc0c2da14b2a3b6fedf10a92cff3a6151326f7914a8",
+      "bytes": 29749,
+      "lines": 599,
+      "readRanges": [
+        [
+          1,
+          240
+        ],
+        [
+          270,
+          337
+        ]
+      ],
+      "readLines": 308,
+      "wholeFileRead": false
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "gitBlob": "196d163f2530b9c19262e4d9b62bf33d6f419833",
+      "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+      "bytes": 136508,
+      "lines": 3119,
+      "readRanges": [
+        [
+          495,
+          591
+        ],
+        [
+          1536,
+          1553
+        ],
+        [
+          1575,
+          1620
+        ],
+        [
+          1800,
+          1920
+        ],
+        [
+          2190,
+          2395
+        ]
+      ],
+      "readLines": 488,
+      "wholeFileRead": false
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "gitBlob": "803ba8006c9256e1fb541d9b6b95d06a5d39df55",
+      "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+      "bytes": 265206,
+      "lines": 5811,
+      "readRanges": [
+        [
+          501,
+          515
+        ],
+        [
+          2063,
+          2130
+        ],
+        [
+          3946,
+          3970
+        ]
+      ],
+      "readLines": 108,
+      "wholeFileRead": false
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "gitBlob": "2b59675f4243dacec8d8ae5d0d0dbc1aedd93df5",
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "bytes": 45234,
+      "lines": 830,
+      "readRanges": [
+        [
+          51,
+          102
+        ],
+        [
+          127,
+          218
+        ],
+        [
+          288,
+          311
+        ],
+        [
+          440,
+          510
+        ]
+      ],
+      "readLines": 239,
+      "wholeFileRead": false
+    },
+    {
+      "path": "core/TraceSpine.js",
+      "gitBlob": "32b749a1296dd5936451887e70d58730be096fb5",
+      "sha256": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5",
+      "bytes": 12247,
+      "lines": 335,
+      "readRanges": [
+        [
+          1,
+          220
+        ],
+        [
+          222,
+          335
+        ]
+      ],
+      "readLines": 334,
+      "wholeFileRead": false
+    },
+    {
+      "path": "core/dto/IndicatorSnapshotDTO.js",
+      "gitBlob": "c44cc00bf18a1a9216d1d6f58396dd5d8f0d6756",
+      "sha256": "77e2e0d313aedff1bf606fb39b4e4e802e658d0cedcf022b6994cd9c8f98b00e",
+      "bytes": 3180,
+      "lines": 85,
+      "readRanges": [
+        [
+          1,
+          85
+        ]
+      ],
+      "readLines": 85,
+      "wholeFileRead": true
+    },
+    {
+      "path": "run-empire-v2.js",
+      "gitBlob": "1ff130fbd5b2ed71b5193c41dd58c729846a8462",
+      "sha256": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+      "bytes": 190903,
+      "lines": 4049,
+      "readRanges": [
+        [
+          1118,
+          1141
+        ],
+        [
+          3220,
+          3256
+        ]
+      ],
+      "readLines": 61,
+      "wholeFileRead": false
+    },
+    {
+      "path": "config/settings.json",
+      "gitBlob": "e99e9eb31779c1bf5d34270ae7475af39cb48e39",
+      "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+      "bytes": 137656,
+      "lines": 3964,
+      "readRanges": [
+        [
+          1,
+          155
+        ],
+        [
+          419,
+          427
+        ],
+        [
+          510,
+          537
+        ],
+        [
+          3170,
+          3204
+        ]
+      ],
+      "readLines": 227,
+      "wholeFileRead": false
+    },
+    {
+      "path": "config/internals.json",
+      "gitBlob": "3b23b6faff2587f105ab7968475ab888b281e689",
+      "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "bytes": 104109,
+      "lines": 2949,
+      "readRanges": [
+        [
+          40,
+          52
+        ],
+        [
+          965,
+          1033
+        ],
+        [
+          1243,
+          1262
+        ],
+        [
+          2650,
+          2690
+        ],
+        [
+          2761,
+          2813
+        ]
+      ],
+      "readLines": 196,
+      "wholeFileRead": false
+    }
+  ],
+  "coverage": "Two warning producers, configured indicator producers, native input admission/frame routing, pattern caller, strategy and outcome consumers, trace visibility. Other strategy internals, indicator parity, provider/feed semantics and learning-bank correctness are not reviewed.",
+  "navigationOnly": [
+    "foundation/ConfigLoader.js matching configuration/navigation lines; no technical claim relies on an unread range."
+  ],
+  "readRecovery": [
+    {
+      "issue": "One combined functions.exec response truncated its aggregate output, although the underlying three commands completed.",
+      "recovered": "Recovered CandlePatternDetector 174-240, the complete IndicatorEngine/CandleProcessor/TraceSpine navigation grep and OrderExecutor 501-515/2063-2130 in separate bounded results; visible Runner/TraceSpine ranges and other portions were complete. No unresolved cited-range truncation."
+    }
+  ],
+  "incidentalExposure": "The bounded core grep displayed four legacy EnhancedPatternRecognition.js.pipeline-backup matches (names/call sites). Earlier directory navigation also named IndicatorEngine.js.pipeline-backup. No backup body or prior topic report was opened, and those entries are not current evidence.",
+  "priorExposure": "Returning native/Matrix reviewer; own readiness/source exposure retained. No previous feature-topic conclusions consulted before discovery. Parent runtime observation limited to two message strings. No active artifacts polled.",
+  "execution": "None. Python standard library used only to format/read pinned text and record document identities; no trading source imports or calculations executed.",
+  "readinessFreezePreserved": {
+    "path": "../backtester-configured-native-run-review/SCRIPT-FREEZE.json",
+    "sha256": "2553953f5dc48ab0c7675e6684d99639fc8529ef8b16a3958380e63a27818ea8"
+  },
+  "sourceConclusionScope": "Source-supported conditional routes and consequences, not identification of every active occurrence or proof of a financial result.",
+  "custodyCorrection": {
+    "supersedes": "SOURCE-MANIFEST.json",
+    "originalSha256": "63b887ff650e450dd85495439a6d3d5cf13887b3a11867024c7a1a9075c80343",
+    "reason": "Correct the incidental backup-match count before delivery. No source identity, read range or technical conclusion changes. Original manifest and first freeze retained."
+  }
+}

@@ -1,0 +1,402 @@
+{
+  "createdAtUtc": "2026-12-02T03:30:46.308001+00:00",
+  "sourceCommit": "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+  "mode": "read-only source conclusion; no reproduction or runtime verification",
+  "sources": [
+    {
+      "path": "core/StateManager.js",
+      "gitBlob": "809d3825c1ec3cc5503de33856f0da7c9ff6cea7",
+      "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+      "bytes": 208949,
+      "lines": 5115,
+      "rangesReadThisTask": [
+        [
+          875,
+          920
+        ],
+        [
+          1040,
+          1130
+        ],
+        [
+          1210,
+          1515
+        ],
+        [
+          2090,
+          2165
+        ],
+        [
+          4025,
+          4075
+        ],
+        [
+          4200,
+          4275
+        ],
+        [
+          4656,
+          4730
+        ]
+      ],
+      "coverage": "These exact selected ranges plus source searches; no whole-file manual-read claim."
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "gitBlob": "803ba8006c9256e1fb541d9b6b95d06a5d39df55",
+      "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+      "bytes": 265206,
+      "lines": 5811,
+      "rangesReadThisTask": [
+        [
+          1755,
+          1915
+        ],
+        [
+          2870,
+          2910
+        ],
+        [
+          3000,
+          3060
+        ],
+        [
+          3090,
+          3225
+        ],
+        [
+          3290,
+          3515
+        ],
+        [
+          3710,
+          3810
+        ],
+        [
+          3970,
+          4145
+        ],
+        [
+          4155,
+          4195
+        ],
+        [
+          4300,
+          4400
+        ]
+      ],
+      "coverage": "These exact selected ranges plus source searches; no whole-file manual-read claim."
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "gitBlob": "46f175e6f432cecdf359f3c3bc1e291aa45e1799",
+      "sha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+      "bytes": 102611,
+      "lines": 2328,
+      "rangesReadThisTask": [
+        [
+          1300,
+          1380
+        ],
+        [
+          1480,
+          1815
+        ],
+        [
+          1825,
+          1930
+        ],
+        [
+          1960,
+          2080
+        ]
+      ],
+      "coverage": "These exact selected ranges plus source searches; no whole-file manual-read claim."
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "gitBlob": "2b59675f4243dacec8d8ae5d0d0dbc1aedd93df5",
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "bytes": 45234,
+      "lines": 830,
+      "rangesReadThisTask": [
+        [
+          405,
+          520
+        ],
+        [
+          649,
+          685
+        ],
+        [
+          731,
+          745
+        ]
+      ],
+      "coverage": "These exact selected ranges plus source searches; no whole-file manual-read claim."
+    },
+    {
+      "path": "run-empire-v2.js",
+      "gitBlob": "1ff130fbd5b2ed71b5193c41dd58c729846a8462",
+      "sha256": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+      "bytes": 190903,
+      "lines": 4049,
+      "rangesReadThisTask": [
+        [
+          1320,
+          1373
+        ],
+        [
+          1390,
+          1462
+        ]
+      ],
+      "coverage": "These exact selected ranges plus source searches; no whole-file manual-read claim."
+    },
+    {
+      "path": "config/settings.json",
+      "gitBlob": "e99e9eb31779c1bf5d34270ae7475af39cb48e39",
+      "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+      "bytes": 137656,
+      "lines": 3964,
+      "rangesReadThisTask": [
+        [
+          419,
+          455
+        ],
+        [
+          517,
+          536
+        ],
+        [
+          1598,
+          1620
+        ],
+        [
+          2980,
+          2988
+        ],
+        [
+          3038,
+          3065
+        ],
+        [
+          3130,
+          3160
+        ],
+        [
+          3500,
+          3525
+        ]
+      ],
+      "coverage": "These exact selected ranges plus source searches; no whole-file manual-read claim."
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "gitBlob": "96c06af3ef4f6f7920a24437ef780f6edfe1a528",
+      "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+      "bytes": 270380,
+      "lines": 4706,
+      "rangesReadThisTask": [
+        [
+          1030,
+          1090
+        ],
+        [
+          1214,
+          1224
+        ],
+        [
+          3338,
+          3355
+        ]
+      ],
+      "coverage": "These exact selected ranges plus source searches; no whole-file manual-read claim."
+    },
+    {
+      "path": "core/EvalRuleEngine.js",
+      "gitBlob": "92eaea8b2bd52880b3d174b0275229249f38756a",
+      "sha256": "4d6c6418914f9da34212333750e2a3955ccbd836d1c9dadf27b61f7a5b7a0413",
+      "bytes": 26552,
+      "lines": 752,
+      "rangesReadThisTask": [
+        [
+          1,
+          90
+        ]
+      ],
+      "coverage": "These exact selected ranges plus source searches; no whole-file manual-read claim."
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "gitBlob": "196d163f2530b9c19262e4d9b62bf33d6f419833",
+      "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+      "bytes": 136508,
+      "lines": 3119,
+      "rangesReadThisTask": [
+        [
+          2950,
+          2985
+        ]
+      ],
+      "coverage": "These exact selected ranges plus source searches; no whole-file manual-read claim."
+    },
+    {
+      "path": "modules/NoWickImbalance.js",
+      "gitBlob": "59012bc129d9b2f493015e90fea9a6c5396270a8",
+      "sha256": "d838e1f44cae20a3e98a175bc08c5e95f6b2fa1787e01baa5927c2471bcd341e",
+      "bytes": 24126,
+      "lines": 632,
+      "rangesReadThisTask": [
+        [
+          340,
+          420
+        ],
+        [
+          560,
+          632
+        ]
+      ],
+      "coverage": "These exact selected ranges plus source searches; no whole-file manual-read claim."
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "gitBlob": "081ba492a6fc60e44f6f98df5a3ef2a1eb404e44",
+      "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "bytes": 34825,
+      "lines": 806,
+      "rangesReadThisTask": [
+        [
+          246,
+          308
+        ]
+      ],
+      "coverage": "These exact selected ranges plus source searches; no whole-file manual-read claim."
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-RULINGS.md",
+      "gitBlob": "9c9a5e3f7fcd37fa32ce5befb42eccb1789c8a31",
+      "sha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2",
+      "bytes": 6711,
+      "lines": 49,
+      "rangesReadThisTask": [
+        [
+          1,
+          18
+        ]
+      ],
+      "coverage": "These exact selected ranges plus source searches; no whole-file manual-read claim."
+    }
+  ],
+  "searches": [
+    {
+      "question": "locate exact warning",
+      "scope": [
+        "core",
+        "run-empire-v2.js"
+      ],
+      "pattern": "Already in position, adding to it"
+    },
+    {
+      "question": "entry producer, same-symbol and state consumers",
+      "scope": [
+        "core/OrderExecutor.js",
+        "core/TradingLoop.js",
+        "core/StateManager.js",
+        "core/TradeEntryPipeline.js",
+        "core/TradeRouter.js",
+        "run-empire-v2.js"
+      ],
+      "pattern": "openPosition/getTradesBySymbol/hasOpenPosition/same-symbol/asset-position variants"
+    },
+    {
+      "question": "position limits/concurrency configuration and callers",
+      "scope": [
+        "config/settings.json",
+        "config/internals.json",
+        "foundation/ConfigLoader.js",
+        "core/OrderExecutor.js",
+        "core/TradingLoop.js",
+        "run-empire-v2.js",
+        "core/BacktestRunner.js"
+      ],
+      "pattern": "maxPositions/maxConcurrentEntries/_entryConcurrencyBlock/_checkRiskAndBuildDecision/openPosition"
+    },
+    {
+      "question": "contrary entry owners and existing gates",
+      "scope": [
+        "core/OrderExecutor.js",
+        "core/EntryDecider.js",
+        "core/RiskManager.js",
+        "core/TradeExecutionLayer.js",
+        "core/BacktestRunner.js",
+        "core/StrategyOrchestrator.js"
+      ],
+      "pattern": "activeTrades/hasPosition/hasOpenPosition/already-position/positionCount/maxPositions/entryDecider/entryPlan/isEntryAllowed"
+    },
+    {
+      "question": "actual pre-order gate injection and configuration",
+      "scope": [
+        "run-empire-v2.js",
+        "core/OrderExecutor.js",
+        "foundation/ConfigLoader.js",
+        "core/EvalRuleEngine.js"
+      ],
+      "pattern": "preOrderEntryGate/entryGate/EntryDecider/positionSizing/riskManager/riskGate/evalRuleEngine/EvalRuleEngine/enabled/check"
+    },
+    {
+      "question": "scalar exposure, state mutation and record normalization",
+      "scope": [
+        "core/StateManager.js"
+      ],
+      "pattern": "signed exposure/position assignments/duplicate/same-symbol/_applyStateUpdatesLocked/validateUpdates/_normalizeActiveTradesInput/identity and quantity validation"
+    },
+    {
+      "question": "visible fanout producer/consumer and enabled policy",
+      "scope": [
+        "modules/NoWickImbalance.js",
+        "core/StrategyOrchestrator.js",
+        "config/settings.json"
+      ],
+      "pattern": "entryFanout/entryGroupType/twin/twinSplit/NoWickImbalance"
+    },
+    {
+      "question": "existing evidence field ownership",
+      "scope": [
+        "core/BacktestRecorder.js"
+      ],
+      "pattern": "tradeId/entryTime/exitTime/isPartialClose"
+    }
+  ],
+  "truncationRecovery": [
+    "Combined selected-range/search output clipped; ConfigLoader ranges and the entire search were reread with commit-prefix removal.",
+    "OrderExecutor 3783-3806 clipped in a long range output; recovered 3769-3807 in full.",
+    "No relevant source truncation remains in the listed ranges."
+  ],
+  "suppliedObservation": {
+    "text": "[StateManager] Already in position, adding to it",
+    "reportedLocation": "backtester-configured-native-run/attempt-01/transport.stderr",
+    "basis": "parent supplied exact line; this agent did not open, hash or inspect the active transport/artifacts",
+    "missing": [
+      "symbol",
+      "order/trade ID",
+      "execution event ordering",
+      "state mutation result",
+      "configuration receipt",
+      "complete-run trade intervals"
+    ]
+  },
+  "exposure": [
+    "Reused completed parent-accepted operating alignment after ten identical hash/count checks.",
+    "Prior native, Matrix and configured-run source/capture preparation is known; no prior occupancy conclusion or peer result opened.",
+    "Existing source comments mentioning past fixes and retired owners were read as source comments; historical reports were not opened.",
+    "B readiness notification before this assignment mentioned absent backtest stateFile; current save/journal behavior was independently checked in pinned source."
+  ],
+  "notDone": [
+    "No target execution/imports/probes/provider calls.",
+    "No active run log or generated-artifact reads.",
+    "No production or shared-document changes, no Git mutations.",
+    "No implementation proposal or broader Stop 1/2 audit."
+  ],
+  "openEvidenceQuestion": "Whether this running 2025 replay actually has overlapping distinct active IDs for a symbol, their strategy/frame attribution and financial impact; use completed original outputs, not the warning as a proxy."
+}

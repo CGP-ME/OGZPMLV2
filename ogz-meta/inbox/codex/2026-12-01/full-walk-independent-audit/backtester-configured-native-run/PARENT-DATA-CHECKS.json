@@ -1,0 +1,2776 @@
+{
+  "status": "actual_acquired_rows_checked",
+  "windowSemantics": "UTC half-open; complete bars only. Daily2025-12-31ends2026-01-01T05Z and is outside this requested window. No full-calendar-year or consolidated-market completeness claim.",
+  "privateRoot": "/home/linuxuser/.local/share/ogzprime/backtest-acquisitions/configured-2025-20261202T025748Z",
+  "streams": [
+    {
+      "symbol": "TSLA",
+      "timeframe": "1m",
+      "requests": 10,
+      "pages": 10,
+      "filteredBars": 0,
+      "gaps": "not_assessed_stock_sessions_and_holidays",
+      "dailyDurationDifferences": [],
+      "thresholdAttainment": {
+        "15": {
+          "startMs": 1735828620000,
+          "availableMs": 1735828680000
+        },
+        "22": {
+          "startMs": 1735829040000,
+          "availableMs": 1735829100000
+        },
+        "30": {
+          "startMs": 1735829520000,
+          "availableMs": 1735829580000
+        },
+        "50": {
+          "startMs": 1735830720000,
+          "availableMs": 1735830780000
+        },
+        "55": {
+          "startMs": 1735831020000,
+          "availableMs": 1735831080000
+        },
+        "200": {
+          "startMs": 1735839780000,
+          "availableMs": 1735839840000
+        },
+        "202": {
+          "startMs": 1735839900000,
+          "availableMs": 1735839960000
+        },
+        "207": {
+          "startMs": 1735840200000,
+          "availableMs": 1735840260000
+        },
+        "225": {
+          "startMs": 1735841280000,
+          "availableMs": 1735841340000
+        },
+        "250": {
+          "startMs": 1735842900000,
+          "availableMs": 1735842960000
+        },
+        "390": {
+          "startMs": 1735851420000,
+          "availableMs": 1735851480000
+        },
+        "1950": {
+          "startMs": 1736520300000,
+          "availableMs": 1736520360000
+        }
+      },
+      "privateArtifacts": [
+        {
+          "file": "attempt-01-alpaca-pages.jsonl",
+          "sha256": "37687f600ca6408335d19ee6008afdc8c85c57e4d168952c1cb08d1aa7bc831e",
+          "bytes": 7937047
+        },
+        {
+          "file": "attempt-01-alpaca.json",
+          "sha256": "a38ea4c9138d6f627c76f10bb713ed30ce0c02d9ce38964ddf6aef0f0eda02b8",
+          "bytes": 5846
+        },
+        {
+          "file": "candles.json",
+          "sha256": "94c7726afab3be2236aecd0bfa8c7d68a240618ae9767df71a0a0b3af0bd5a26",
+          "bytes": 15956184
+        },
+        {
+          "file": "receipt.json",
+          "sha256": "ba94c35020cc8d6dc3694254156c1b091d65b90651ad744f0c022f8f8f6e57de",
+          "bytes": 6379
+        }
+      ]
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "5m",
+      "requests": 10,
+      "pages": 10,
+      "filteredBars": 0,
+      "gaps": "not_assessed_stock_sessions_and_holidays",
+      "dailyDurationDifferences": [],
+      "thresholdAttainment": {
+        "15": {
+          "startMs": 1735830900000,
+          "availableMs": 1735831200000
+        },
+        "22": {
+          "startMs": 1735833000000,
+          "availableMs": 1735833300000
+        },
+        "30": {
+          "startMs": 1735835400000,
+          "availableMs": 1735835700000
+        },
+        "50": {
+          "startMs": 1735841400000,
+          "availableMs": 1735841700000
+        },
+        "55": {
+          "startMs": 1735842900000,
+          "availableMs": 1735843200000
+        },
+        "200": {
+          "startMs": 1736183700000,
+          "availableMs": 1736184000000
+        },
+        "202": {
+          "startMs": 1736184300000,
+          "availableMs": 1736184600000
+        },
+        "207": {
+          "startMs": 1736185800000,
+          "availableMs": 1736186100000
+        },
+        "225": {
+          "startMs": 1736191200000,
+          "availableMs": 1736191500000
+        },
+        "250": {
+          "startMs": 1736260500000,
+          "availableMs": 1736260800000
+        },
+        "390": {
+          "startMs": 1736365500000,
+          "availableMs": 1736365800000
+        },
+        "1950": {
+          "startMs": 1738947600000,
+          "availableMs": 1738947900000
+        }
+      },
+      "privateArtifacts": [
+        {
+          "file": "attempt-01-alpaca-pages.jsonl",
+          "sha256": "8e1914f7df7694f089e4661a44ae3f00beca5d14758822fd72b2db7de9e86546",
+          "bytes": 1675117
+        },
+        {
+          "file": "attempt-01-alpaca.json",
+          "sha256": "225b9a09f842dd1a42039a478c8bb3556cc7ba607c765f7f61432c97e837cb21",
+          "bytes": 5837
+        },
+        {
+          "file": "candles.json",
+          "sha256": "5dde053a93a8d9cf8773c72932370dbd00dcf1d821f0727cb3ce0813cb120da1",
+          "bytes": 3350979
+        },
+        {
+          "file": "receipt.json",
+          "sha256": "1ad91c7181380fada6a8c5a4ef6e8afb677c950a65e4cc1ba5426e56e35a335b",
+          "bytes": 6370
+        }
+      ]
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "15m",
+      "requests": 10,
+      "pages": 10,
+      "filteredBars": 0,
+      "gaps": "not_assessed_stock_sessions_and_holidays",
+      "dailyDurationDifferences": [],
+      "thresholdAttainment": {
+        "15": {
+          "startMs": 1735839000000,
+          "availableMs": 1735839900000
+        },
+        "22": {
+          "startMs": 1735845300000,
+          "availableMs": 1735846200000
+        },
+        "30": {
+          "startMs": 1735914600000,
+          "availableMs": 1735915500000
+        },
+        "50": {
+          "startMs": 1735932600000,
+          "availableMs": 1735933500000
+        },
+        "55": {
+          "startMs": 1735937100000,
+          "availableMs": 1735938000000
+        },
+        "200": {
+          "startMs": 1736868600000,
+          "availableMs": 1736869500000
+        },
+        "202": {
+          "startMs": 1736870400000,
+          "availableMs": 1736871300000
+        },
+        "207": {
+          "startMs": 1736874900000,
+          "availableMs": 1736875800000
+        },
+        "225": {
+          "startMs": 1736951400000,
+          "availableMs": 1736952300000
+        },
+        "250": {
+          "startMs": 1736973900000,
+          "availableMs": 1736974800000
+        },
+        "390": {
+          "startMs": 1737736200000,
+          "availableMs": 1737737100000
+        },
+        "1950": {
+          "startMs": 1744725600000,
+          "availableMs": 1744726500000
+        }
+      },
+      "privateArtifacts": [
+        {
+          "file": "attempt-01-alpaca-pages.jsonl",
+          "sha256": "bbe84dd178c2902b914ec9e1f50a7279400f7e826ac9e2f0187de02e04143355",
+          "bytes": 588296
+        },
+        {
+          "file": "attempt-01-alpaca.json",
+          "sha256": "04d60dc216b7864d64f390f4997e997831aa280c3780bd2a6b1d8698dbc51d1c",
+          "bytes": 5836
+        },
+        {
+          "file": "candles.json",
+          "sha256": "9613ea18d3dc56a9aa7b5becd52eb7eefb75c839ed0b45efa65309e92f17e796",
+          "bytes": 1177171
+        },
+        {
+          "file": "receipt.json",
+          "sha256": "ff2b0dedb6e2e7c3e1009bf929b43f15068ba028b6022dc7f32dda2a52b7ca1c",
+          "bytes": 6369
+        }
+      ]
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "30m",
+      "requests": 10,
+      "pages": 10,
+      "filteredBars": 0,
+      "gaps": "not_assessed_stock_sessions_and_holidays",
+      "dailyDurationDifferences": [],
+      "thresholdAttainment": {
+        "15": {
+          "startMs": 1735909200000,
+          "availableMs": 1735911000000
+        },
+        "22": {
+          "startMs": 1735925400000,
+          "availableMs": 1735927200000
+        },
+        "30": {
+          "startMs": 1736170200000,
+          "availableMs": 1736172000000
+        },
+        "50": {
+          "startMs": 1736265600000,
+          "availableMs": 1736267400000
+        },
+        "55": {
+          "startMs": 1736274600000,
+          "availableMs": 1736276400000
+        },
+        "200": {
+          "startMs": 1737736200000,
+          "availableMs": 1737738000000
+        },
+        "202": {
+          "startMs": 1737739800000,
+          "availableMs": 1737741600000
+        },
+        "207": {
+          "startMs": 1737748800000,
+          "availableMs": 1737750600000
+        },
+        "225": {
+          "startMs": 1738011600000,
+          "availableMs": 1738013400000
+        },
+        "250": {
+          "startMs": 1738179000000,
+          "availableMs": 1738180800000
+        },
+        "390": {
+          "startMs": 1739383200000,
+          "availableMs": 1739385000000
+        },
+        "1950": {
+          "startMs": 1752687000000,
+          "availableMs": 1752688800000
+        }
+      },
+      "privateArtifacts": [
+        {
+          "file": "attempt-01-alpaca-pages.jsonl",
+          "sha256": "81e61a65fdd273600f4c02d25ce3d23f20b9d1b5c6c9cb0d41e3322174ba725e",
+          "bytes": 307304
+        },
+        {
+          "file": "attempt-01-alpaca.json",
+          "sha256": "23eb77357940d28a1d0c59a61362a5339994481495f43595286bb3642cce1ef9",
+          "bytes": 5836
+        },
+        {
+          "file": "candles.json",
+          "sha256": "efa6e2bea9341c3694d682e61da7738f8dfda41dd666c683b73dd753cc5779d4",
+          "bytes": 611587
+        },
+        {
+          "file": "receipt.json",
+          "sha256": "10141603432bf8c28d5c1618cbacef8f2e583ed93df32f47f79933d147028453",
+          "bytes": 6369
+        }
+      ]
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "1h",
+      "requests": 10,
+      "pages": 10,
+      "filteredBars": 0,
+      "gaps": "not_assessed_stock_sessions_and_holidays",
+      "dailyDurationDifferences": [],
+      "thresholdAttainment": {
+        "15": {
+          "startMs": 1735934400000,
+          "availableMs": 1735938000000
+        },
+        "22": {
+          "startMs": 1736190000000,
+          "availableMs": 1736193600000
+        },
+        "30": {
+          "startMs": 1736276400000,
+          "availableMs": 1736280000000
+        },
+        "50": {
+          "startMs": 1736784000000,
+          "availableMs": 1736787600000
+        },
+        "55": {
+          "startMs": 1736859600000,
+          "availableMs": 1736863200000
+        },
+        "200": {
+          "startMs": 1739286000000,
+          "availableMs": 1739289600000
+        },
+        "202": {
+          "startMs": 1739293200000,
+          "availableMs": 1739296800000
+        },
+        "207": {
+          "startMs": 1739365200000,
+          "availableMs": 1739368800000
+        },
+        "225": {
+          "startMs": 1739545200000,
+          "availableMs": 1739548800000
+        },
+        "250": {
+          "startMs": 1740070800000,
+          "availableMs": 1740074400000
+        },
+        "390": {
+          "startMs": 1742396400000,
+          "availableMs": 1742400000000
+        },
+        "1950": {
+          "startMs": 1767186000000,
+          "availableMs": 1767189600000
+        }
+      },
+      "privateArtifacts": [
+        {
+          "file": "attempt-01-alpaca-pages.jsonl",
+          "sha256": "3607ff1fffb8824d54a738ebf98fede3f2a1862ed7424906c03633e14c63c6a4",
+          "bytes": 166432
+        },
+        {
+          "file": "attempt-01-alpaca.json",
+          "sha256": "c0be49b6578439514e0fa8d6a7a3ed3d4444bde07df562055467861f7cb8db6c",
+          "bytes": 5836
+        },
+        {
+          "file": "candles.json",
+          "sha256": "3df9e2511b54c775dcb02fe09e98fdd830b5274dbedc8a5db57fa1f55a5e6c18",
+          "bytes": 325874
+        },
+        {
+          "file": "receipt.json",
+          "sha256": "ef2492052c0e3086fb5df83d09edccde56acc679864aa1f0f88220e563995b0a",
+          "bytes": 6368
+        }
+      ]
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "4h",
+      "requests": 10,
+      "pages": 10,
+      "filteredBars": 0,
+      "gaps": "not_assessed_stock_sessions_and_holidays",
+      "dailyDurationDifferences": [],
+      "thresholdAttainment": {
+        "15": {
+          "startMs": 1736366400000,
+          "availableMs": 1736380800000
+        },
+        "22": {
+          "startMs": 1736856000000,
+          "availableMs": 1736870400000
+        },
+        "30": {
+          "startMs": 1737057600000,
+          "availableMs": 1737072000000
+        },
+        "50": {
+          "startMs": 1738080000000,
+          "availableMs": 1738094400000
+        },
+        "55": {
+          "startMs": 1738238400000,
+          "availableMs": 1738252800000
+        },
+        "200": {
+          "startMs": 1745265600000,
+          "availableMs": 1745280000000
+        },
+        "202": {
+          "startMs": 1745337600000,
+          "availableMs": 1745352000000
+        },
+        "207": {
+          "startMs": 1745496000000,
+          "availableMs": 1745510400000
+        },
+        "225": {
+          "startMs": 1746532800000,
+          "availableMs": 1746547200000
+        },
+        "250": {
+          "startMs": 1747742400000,
+          "availableMs": 1747756800000
+        },
+        "390": {
+          "startMs": 1754582400000,
+          "availableMs": 1754596800000
+        },
+        "1950": null
+      },
+      "privateArtifacts": [
+        {
+          "file": "attempt-01-alpaca-pages.jsonl",
+          "sha256": "2c10a712bf6e2c43b91cf081a2f4dacb111197d9db4daba9bb8ffa48434bbe3b",
+          "bytes": 57101
+        },
+        {
+          "file": "attempt-01-alpaca.json",
+          "sha256": "138170d3378a7456747890d8931cd52c0efbdd7fb5829b261d3244282a3473f5",
+          "bytes": 5818
+        },
+        {
+          "file": "candles.json",
+          "sha256": "fc9020d1c35c53e9c2bac34eff34dab80c2da989517592d83ee5a3e618af854c",
+          "bytes": 107730
+        },
+        {
+          "file": "receipt.json",
+          "sha256": "b539074f36035b0e18ace37519fada395dca4d55e6a9a8b8a3078e432fd3fdfd",
+          "bytes": 6349
+        }
+      ]
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "1d",
+      "requests": 1,
+      "pages": 1,
+      "filteredBars": 1,
+      "gaps": "not_assessed_stock_sessions_and_holidays",
+      "dailyDurationDifferences": [],
+      "thresholdAttainment": {
+        "15": {
+          "startMs": 1737694800000,
+          "availableMs": 1737781200000
+        },
+        "22": {
+          "startMs": 1738645200000,
+          "availableMs": 1738731600000
+        },
+        "30": {
+          "startMs": 1739509200000,
+          "availableMs": 1739595600000
+        },
+        "50": {
+          "startMs": 1742184000000,
+          "availableMs": 1742270400000
+        },
+        "55": {
+          "startMs": 1742788800000,
+          "availableMs": 1742875200000
+        },
+        "200": {
+          "startMs": 1760932800000,
+          "availableMs": 1761019200000
+        },
+        "202": {
+          "startMs": 1761105600000,
+          "availableMs": 1761192000000
+        },
+        "207": {
+          "startMs": 1761710400000,
+          "availableMs": 1761796800000
+        },
+        "225": {
+          "startMs": 1763960400000,
+          "availableMs": 1764046800000
+        },
+        "250": null,
+        "390": null,
+        "1950": null
+      },
+      "privateArtifacts": [
+        {
+          "file": "attempt-01-alpaca-pages.jsonl",
+          "sha256": "ca058225addf544980552acbfbde71d311fa7939c6cc8cc6c08c2e71770ad54a",
+          "bytes": 21460
+        },
+        {
+          "file": "attempt-01-alpaca.json",
+          "sha256": "16ce7447cc849f37d237ab5bdbdad20e132a14d54945ab5b366d650e4a63bbf6",
+          "bytes": 1105
+        },
+        {
+          "file": "candles.json",
+          "sha256": "958ac72f1047951e2991dd2aa5599cb0a854186cc7a85d54f855db723cd682cd",
+          "bytes": 41746
+        },
+        {
+          "file": "receipt.json",
+          "sha256": "3c7590dde5babad9e2197904edd5d8067f7538dc7be691c952ef5f3e02688435",
+          "bytes": 1636
+        }
+      ]
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "1m",
+      "requests": 11,
+      "pages": 11,
+      "filteredBars": 0,
+      "gaps": "not_assessed_stock_sessions_and_holidays",
+      "dailyDurationDifferences": [],
+      "thresholdAttainment": {
+        "15": {
+          "startMs": 1735828920000,
+          "availableMs": 1735828980000
+        },
+        "22": {
+          "startMs": 1735829340000,
+          "availableMs": 1735829400000
+        },
+        "30": {
+          "startMs": 1735829820000,
+          "availableMs": 1735829880000
+        },
+        "50": {
+          "startMs": 1735831020000,
+          "availableMs": 1735831080000
+        },
+        "55": {
+          "startMs": 1735831320000,
+          "availableMs": 1735831380000
+        },
+        "200": {
+          "startMs": 1735840020000,
+          "availableMs": 1735840080000
+        },
+        "202": {
+          "startMs": 1735840140000,
+          "availableMs": 1735840200000
+        },
+        "207": {
+          "startMs": 1735840440000,
+          "availableMs": 1735840500000
+        },
+        "225": {
+          "startMs": 1735841520000,
+          "availableMs": 1735841580000
+        },
+        "250": {
+          "startMs": 1735843020000,
+          "availableMs": 1735843080000
+        },
+        "390": {
+          "startMs": 1735851420000,
+          "availableMs": 1735851480000
+        },
+        "1950": {
+          "startMs": 1736367480000,
+          "availableMs": 1736367540000
+        }
+      },
+      "privateArtifacts": [
+        {
+          "file": "attempt-01-alpaca-pages.jsonl",
+          "sha256": "69593457fc8f1fe0652482b1f0d99862dbf5c945425a868cfc082a46ddaa84a3",
+          "bytes": 8394333
+        },
+        {
+          "file": "attempt-01-alpaca.json",
+          "sha256": "81d6394be3f3f7cf18e1922e567c254919fc01fca73375666db5184738bed68d",
+          "bytes": 6375
+        },
+        {
+          "file": "candles.json",
+          "sha256": "5d86872b246f3896b4e9dc5cfbbe100585cd22cde1b73206b24d6a06bcb16915",
+          "bytes": 16792565
+        },
+        {
+          "file": "receipt.json",
+          "sha256": "6abdecaf967aa8f570ec832ba1d54ad4543a6af62cd5ff78afd28299dea98983",
+          "bytes": 6909
+        }
+      ]
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "5m",
+      "requests": 11,
+      "pages": 11,
+      "filteredBars": 0,
+      "gaps": "not_assessed_stock_sessions_and_holidays",
+      "dailyDurationDifferences": [],
+      "thresholdAttainment": {
+        "15": {
+          "startMs": 1735831800000,
+          "availableMs": 1735832100000
+        },
+        "22": {
+          "startMs": 1735833900000,
+          "availableMs": 1735834200000
+        },
+        "30": {
+          "startMs": 1735836300000,
+          "availableMs": 1735836600000
+        },
+        "50": {
+          "startMs": 1735842300000,
+          "availableMs": 1735842600000
+        },
+        "55": {
+          "startMs": 1735843800000,
+          "availableMs": 1735844100000
+        },
+        "200": {
+          "startMs": 1736183400000,
+          "availableMs": 1736183700000
+        },
+        "202": {
+          "startMs": 1736184000000,
+          "availableMs": 1736184300000
+        },
+        "207": {
+          "startMs": 1736185500000,
+          "availableMs": 1736185800000
+        },
+        "225": {
+          "startMs": 1736190900000,
+          "availableMs": 1736191200000
+        },
+        "250": {
+          "startMs": 1736257500000,
+          "availableMs": 1736257800000
+        },
+        "390": {
+          "startMs": 1736361000000,
+          "availableMs": 1736361300000
+        },
+        "1950": {
+          "startMs": 1738764600000,
+          "availableMs": 1738764900000
+        }
+      },
+      "privateArtifacts": [
+        {
+          "file": "attempt-01-alpaca-pages.jsonl",
+          "sha256": "4c2ac5bb946fd09d31215de847cd3a2ec2529e80f97b9ddbc06927f97f5b53fc",
+          "bytes": 1802722
+        },
+        {
+          "file": "attempt-01-alpaca.json",
+          "sha256": "90c6d1e1ffb08e3123a63108627853291ac03f2faaa2427818a040b1cacc0030",
+          "bytes": 6363
+        },
+        {
+          "file": "candles.json",
+          "sha256": "ededb05d60a5a2bfdf3bfcc2d906f644c9ad0b56e009dcc7f77de1003827a556",
+          "bytes": 3590004
+        },
+        {
+          "file": "receipt.json",
+          "sha256": "12dbc4311f4dd0f731b231f1bb9723b6a1cb66a2b7101f4a0ce21adbc3b6e4d0",
+          "bytes": 6896
+        }
+      ]
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "15m",
+      "requests": 11,
+      "pages": 11,
+      "filteredBars": 0,
+      "gaps": "not_assessed_stock_sessions_and_holidays",
+      "dailyDurationDifferences": [],
+      "thresholdAttainment": {
+        "15": {
+          "startMs": 1735839900000,
+          "availableMs": 1735840800000
+        },
+        "22": {
+          "startMs": 1735846200000,
+          "availableMs": 1735847100000
+        },
+        "30": {
+          "startMs": 1735913700000,
+          "availableMs": 1735914600000
+        },
+        "50": {
+          "startMs": 1735931700000,
+          "availableMs": 1735932600000
+        },
+        "55": {
+          "startMs": 1735936200000,
+          "availableMs": 1735937100000
+        },
+        "200": {
+          "startMs": 1736793000000,
+          "availableMs": 1736793900000
+        },
+        "202": {
+          "startMs": 1736794800000,
+          "availableMs": 1736795700000
+        },
+        "207": {
+          "startMs": 1736799300000,
+          "availableMs": 1736800200000
+        },
+        "225": {
+          "startMs": 1736878500000,
+          "availableMs": 1736879400000
+        },
+        "250": {
+          "startMs": 1736959500000,
+          "availableMs": 1736960400000
+        },
+        "390": {
+          "startMs": 1737640800000,
+          "availableMs": 1737641700000
+        },
+        "1950": {
+          "startMs": 1743770700000,
+          "availableMs": 1743771600000
+        }
+      },
+      "privateArtifacts": [
+        {
+          "file": "attempt-01-alpaca-pages.jsonl",
+          "sha256": "1ec834362988211032b854bf32870202bedaf920e86700ab3f6c08ae8afae2b2",
+          "bytes": 647392
+        },
+        {
+          "file": "attempt-01-alpaca.json",
+          "sha256": "93df943196278462ba20299e609dec317271098d953697c66e1547bc531ccea1",
+          "bytes": 6362
+        },
+        {
+          "file": "candles.json",
+          "sha256": "586d4f747c75d19d101d56cae8606bbc7b91e63c7e688ae264892ed6a3f9f912",
+          "bytes": 1291156
+        },
+        {
+          "file": "receipt.json",
+          "sha256": "88a05bf4b51dbc3ef9372b9df6a3259d087697ae3c7986af1c507bffc3d7230b",
+          "bytes": 6895
+        }
+      ]
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "30m",
+      "requests": 11,
+      "pages": 11,
+      "filteredBars": 0,
+      "gaps": "not_assessed_stock_sessions_and_holidays",
+      "dailyDurationDifferences": [],
+      "thresholdAttainment": {
+        "15": {
+          "startMs": 1735911000000,
+          "availableMs": 1735912800000
+        },
+        "22": {
+          "startMs": 1735923600000,
+          "availableMs": 1735925400000
+        },
+        "30": {
+          "startMs": 1736170200000,
+          "availableMs": 1736172000000
+        },
+        "50": {
+          "startMs": 1736262000000,
+          "availableMs": 1736263800000
+        },
+        "55": {
+          "startMs": 1736271000000,
+          "availableMs": 1736272800000
+        },
+        "200": {
+          "startMs": 1737574200000,
+          "availableMs": 1737576000000
+        },
+        "202": {
+          "startMs": 1737577800000,
+          "availableMs": 1737579600000
+        },
+        "207": {
+          "startMs": 1737644400000,
+          "availableMs": 1737646200000
+        },
+        "225": {
+          "startMs": 1737734400000,
+          "availableMs": 1737736200000
+        },
+        "250": {
+          "startMs": 1738006200000,
+          "availableMs": 1738008000000
+        },
+        "390": {
+          "startMs": 1738875600000,
+          "availableMs": 1738877400000
+        },
+        "1950": {
+          "startMs": 1750955400000,
+          "availableMs": 1750957200000
+        }
+      },
+      "privateArtifacts": [
+        {
+          "file": "attempt-01-alpaca-pages.jsonl",
+          "sha256": "895097f30c936c81800fd2b7d9884eba7b3c9b010e4dd090ef91a04d0c743b44",
+          "bytes": 339338
+        },
+        {
+          "file": "attempt-01-alpaca.json",
+          "sha256": "5130f56267a484fa554e5f5b964a36761ac971070101205fe8cbaaf44b29ddd0",
+          "bytes": 6362
+        },
+        {
+          "file": "candles.json",
+          "sha256": "bc480abb68ec357cef73eaf0402a86162cf647b17d92059e110dce88e0aa44eb",
+          "bytes": 672806
+        },
+        {
+          "file": "receipt.json",
+          "sha256": "8f01a9cb4a2701108d640fb4c14a6b0a901bf781d6d9a6068c0fa2b3290b1c4a",
+          "bytes": 6895
+        }
+      ]
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "1h",
+      "requests": 11,
+      "pages": 11,
+      "filteredBars": 0,
+      "gaps": "not_assessed_stock_sessions_and_holidays",
+      "dailyDurationDifferences": [],
+      "thresholdAttainment": {
+        "15": {
+          "startMs": 1735930800000,
+          "availableMs": 1735934400000
+        },
+        "22": {
+          "startMs": 1736186400000,
+          "availableMs": 1736190000000
+        },
+        "30": {
+          "startMs": 1736269200000,
+          "availableMs": 1736272800000
+        },
+        "50": {
+          "startMs": 1736539200000,
+          "availableMs": 1736542800000
+        },
+        "55": {
+          "startMs": 1736787600000,
+          "availableMs": 1736791200000
+        },
+        "200": {
+          "startMs": 1738868400000,
+          "availableMs": 1738872000000
+        },
+        "202": {
+          "startMs": 1738875600000,
+          "availableMs": 1738879200000
+        },
+        "207": {
+          "startMs": 1738947600000,
+          "availableMs": 1738951200000
+        },
+        "225": {
+          "startMs": 1739296800000,
+          "availableMs": 1739300400000
+        },
+        "250": {
+          "startMs": 1739559600000,
+          "availableMs": 1739563200000
+        },
+        "390": {
+          "startMs": 1741870800000,
+          "availableMs": 1741874400000
+        },
+        "1950": {
+          "startMs": 1765306800000,
+          "availableMs": 1765310400000
+        }
+      },
+      "privateArtifacts": [
+        {
+          "file": "attempt-01-alpaca-pages.jsonl",
+          "sha256": "9eb3a7ae179a69412e3fad29ff68c5af32529f8cc897615504e58557e591e867",
+          "bytes": 177549
+        },
+        {
+          "file": "attempt-01-alpaca.json",
+          "sha256": "ef0184fa4691f1601cf47c38bb0edf3795167138ebe66055f39dfd03d63ae139",
+          "bytes": 6362
+        },
+        {
+          "file": "candles.json",
+          "sha256": "19e0c927fce62cd77f7f33dafe9028f5d560c7e3ceda1e837605e257ec617ecc",
+          "bytes": 346403
+        },
+        {
+          "file": "receipt.json",
+          "sha256": "728144d863a8f5a44a403cdba985f7b4bbf5f7b1a8090dda65e9a0a66b9b3ab5",
+          "bytes": 6894
+        }
+      ]
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "4h",
+      "requests": 11,
+      "pages": 11,
+      "filteredBars": 0,
+      "gaps": "not_assessed_stock_sessions_and_holidays",
+      "dailyDurationDifferences": [],
+      "thresholdAttainment": {
+        "15": {
+          "startMs": 1736366400000,
+          "availableMs": 1736380800000
+        },
+        "22": {
+          "startMs": 1736856000000,
+          "availableMs": 1736870400000
+        },
+        "30": {
+          "startMs": 1737057600000,
+          "availableMs": 1737072000000
+        },
+        "50": {
+          "startMs": 1738080000000,
+          "availableMs": 1738094400000
+        },
+        "55": {
+          "startMs": 1738238400000,
+          "availableMs": 1738252800000
+        },
+        "200": {
+          "startMs": 1745236800000,
+          "availableMs": 1745251200000
+        },
+        "202": {
+          "startMs": 1745323200000,
+          "availableMs": 1745337600000
+        },
+        "207": {
+          "startMs": 1745510400000,
+          "availableMs": 1745524800000
+        },
+        "225": {
+          "startMs": 1746216000000,
+          "availableMs": 1746230400000
+        },
+        "250": {
+          "startMs": 1747396800000,
+          "availableMs": 1747411200000
+        },
+        "390": {
+          "startMs": 1755014400000,
+          "availableMs": 1755028800000
+        },
+        "1950": null
+      },
+      "privateArtifacts": [
+        {
+          "file": "attempt-01-alpaca-pages.jsonl",
+          "sha256": "a512ab35636b99f1f923cb42ad8a2dcfe2685ecfb008412329ac6ff9db60ba2a",
+          "bytes": 57137
+        },
+        {
+          "file": "attempt-01-alpaca.json",
+          "sha256": "5b10b0de7682b98fa19765e9ace13027a85535587cd115edbe2956fc3205ee22",
+          "bytes": 6343
+        },
+        {
+          "file": "candles.json",
+          "sha256": "141998d07f70a671911652683b679fe697e64f93b3b09e95560d3339b7de15d1",
+          "bytes": 106720
+        },
+        {
+          "file": "receipt.json",
+          "sha256": "902a430266e49370c30071c151898f7195144ee9d7a3a03119be6cf3dd14e6a0",
+          "bytes": 6874
+        }
+      ]
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "1d",
+      "requests": 1,
+      "pages": 1,
+      "filteredBars": 1,
+      "gaps": "not_assessed_stock_sessions_and_holidays",
+      "dailyDurationDifferences": [],
+      "thresholdAttainment": {
+        "15": {
+          "startMs": 1737694800000,
+          "availableMs": 1737781200000
+        },
+        "22": {
+          "startMs": 1738645200000,
+          "availableMs": 1738731600000
+        },
+        "30": {
+          "startMs": 1739509200000,
+          "availableMs": 1739595600000
+        },
+        "50": {
+          "startMs": 1742184000000,
+          "availableMs": 1742270400000
+        },
+        "55": {
+          "startMs": 1742788800000,
+          "availableMs": 1742875200000
+        },
+        "200": {
+          "startMs": 1760932800000,
+          "availableMs": 1761019200000
+        },
+        "202": {
+          "startMs": 1761105600000,
+          "availableMs": 1761192000000
+        },
+        "207": {
+          "startMs": 1761710400000,
+          "availableMs": 1761796800000
+        },
+        "225": {
+          "startMs": 1763960400000,
+          "availableMs": 1764046800000
+        },
+        "250": null,
+        "390": null,
+        "1950": null
+      },
+      "privateArtifacts": [
+        {
+          "file": "attempt-01-alpaca-pages.jsonl",
+          "sha256": "c9ccf63158d87c0dc97eaccfd889ff989647255b2016a209d335619055477521",
+          "bytes": 21637
+        },
+        {
+          "file": "attempt-01-alpaca.json",
+          "sha256": "dfe1e01f69ebc8f80cedb2cdae763975e7399386b01fc70c2635cecd3e31e4e0",
+          "bytes": 1105
+        },
+        {
+          "file": "candles.json",
+          "sha256": "188e9af6b9aa898c620430622d63182ae7666052b4236cff428bfc71953bbb02",
+          "bytes": 41923
+        },
+        {
+          "file": "receipt.json",
+          "sha256": "6e37b54696c3af1075707298acaece5c36c4627cec13c1c0e38d2f40ee5c2908",
+          "bytes": 1636
+        }
+      ]
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "1m",
+      "requests": 8,
+      "pages": 8,
+      "filteredBars": 0,
+      "gaps": "not_assessed_stock_sessions_and_holidays",
+      "dailyDurationDifferences": [],
+      "thresholdAttainment": {
+        "15": {
+          "startMs": 1735828920000,
+          "availableMs": 1735828980000
+        },
+        "22": {
+          "startMs": 1735829340000,
+          "availableMs": 1735829400000
+        },
+        "30": {
+          "startMs": 1735829940000,
+          "availableMs": 1735830000000
+        },
+        "50": {
+          "startMs": 1735831320000,
+          "availableMs": 1735831380000
+        },
+        "55": {
+          "startMs": 1735831680000,
+          "availableMs": 1735831740000
+        },
+        "200": {
+          "startMs": 1735849740000,
+          "availableMs": 1735849800000
+        },
+        "202": {
+          "startMs": 1735849860000,
+          "availableMs": 1735849920000
+        },
+        "207": {
+          "startMs": 1735850220000,
+          "availableMs": 1735850280000
+        },
+        "225": {
+          "startMs": 1735914720000,
+          "availableMs": 1735914780000
+        },
+        "250": {
+          "startMs": 1735916700000,
+          "availableMs": 1735916760000
+        },
+        "390": {
+          "startMs": 1735930200000,
+          "availableMs": 1735930260000
+        },
+        "1950": {
+          "startMs": 1736875860000,
+          "availableMs": 1736875920000
+        }
+      },
+      "privateArtifacts": [
+        {
+          "file": "attempt-01-alpaca-pages.jsonl",
+          "sha256": "bdb292b9116cbb3f19494f1b451e9e8b6cc10901a0227d00226835b7eb20d224",
+          "bytes": 5917074
+        },
+        {
+          "file": "attempt-01-alpaca.json",
+          "sha256": "518ad87a1bf9c7fcbf32b12475fc115975e8cb6a8222ea31e489f4c7ffb9b1f3",
+          "bytes": 4790
+        },
+        {
+          "file": "candles.json",
+          "sha256": "b7bbc58d8abbfe9b9def79d7b5fa5c266fffd14c03c04e2dd46e9624d3e3b59b",
+          "bytes": 11949455
+        },
+        {
+          "file": "receipt.json",
+          "sha256": "db16613bff5ee9206f1184542d8b6dec7041e8701340b9a612e24ff3e656f57c",
+          "bytes": 5323
+        }
+      ]
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "5m",
+      "requests": 8,
+      "pages": 8,
+      "filteredBars": 0,
+      "gaps": "not_assessed_stock_sessions_and_holidays",
+      "dailyDurationDifferences": [],
+      "thresholdAttainment": {
+        "15": {
+          "startMs": 1735831800000,
+          "availableMs": 1735832100000
+        },
+        "22": {
+          "startMs": 1735833900000,
+          "availableMs": 1735834200000
+        },
+        "30": {
+          "startMs": 1735836600000,
+          "availableMs": 1735836900000
+        },
+        "50": {
+          "startMs": 1735844400000,
+          "availableMs": 1735844700000
+        },
+        "55": {
+          "startMs": 1735845900000,
+          "availableMs": 1735846200000
+        },
+        "200": {
+          "startMs": 1736188200000,
+          "availableMs": 1736188500000
+        },
+        "202": {
+          "startMs": 1736188800000,
+          "availableMs": 1736189100000
+        },
+        "207": {
+          "startMs": 1736190300000,
+          "availableMs": 1736190600000
+        },
+        "225": {
+          "startMs": 1736196000000,
+          "availableMs": 1736196300000
+        },
+        "250": {
+          "startMs": 1736266200000,
+          "availableMs": 1736266500000
+        },
+        "390": {
+          "startMs": 1736520600000,
+          "availableMs": 1736520900000
+        },
+        "1950": {
+          "startMs": 1739205900000,
+          "availableMs": 1739206200000
+        }
+      },
+      "privateArtifacts": [
+        {
+          "file": "attempt-01-alpaca-pages.jsonl",
+          "sha256": "f12b94b5b234ed5879c59b07b70f76f03a0d75c2e5da996a1bbc1c2b9ca37d50",
+          "bytes": 1578881
+        },
+        {
+          "file": "attempt-01-alpaca.json",
+          "sha256": "fe614b6f555859712b1e26848667adb51871d919cfb75af9179e8f7fc6df6088",
+          "bytes": 4782
+        },
+        {
+          "file": "candles.json",
+          "sha256": "2955a832f0bc2f3222beda483fb4a6c9a6d5b00b163518f374fcd35eb7843c85",
+          "bytes": 3174497
+        },
+        {
+          "file": "receipt.json",
+          "sha256": "87f1a1a1e3a00abbf9809194a82bc8ae4fca4834d065052d5063d79e405dff19",
+          "bytes": 5315
+        }
+      ]
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "15m",
+      "requests": 8,
+      "pages": 8,
+      "filteredBars": 0,
+      "gaps": "not_assessed_stock_sessions_and_holidays",
+      "dailyDurationDifferences": [],
+      "thresholdAttainment": {
+        "15": {
+          "startMs": 1735839900000,
+          "availableMs": 1735840800000
+        },
+        "22": {
+          "startMs": 1735847100000,
+          "availableMs": 1735848000000
+        },
+        "30": {
+          "startMs": 1735917300000,
+          "availableMs": 1735918200000
+        },
+        "50": {
+          "startMs": 1735935300000,
+          "availableMs": 1735936200000
+        },
+        "55": {
+          "startMs": 1736175600000,
+          "availableMs": 1736176500000
+        },
+        "200": {
+          "startMs": 1736878500000,
+          "availableMs": 1736879400000
+        },
+        "202": {
+          "startMs": 1736880300000,
+          "availableMs": 1736881200000
+        },
+        "207": {
+          "startMs": 1736884800000,
+          "availableMs": 1736885700000
+        },
+        "225": {
+          "startMs": 1736961300000,
+          "availableMs": 1736962200000
+        },
+        "250": {
+          "startMs": 1737046800000,
+          "availableMs": 1737047700000
+        },
+        "390": {
+          "startMs": 1737744300000,
+          "availableMs": 1737745200000
+        },
+        "1950": {
+          "startMs": 1745415900000,
+          "availableMs": 1745416800000
+        }
+      },
+      "privateArtifacts": [
+        {
+          "file": "attempt-01-alpaca-pages.jsonl",
+          "sha256": "6fda0d027a6ff2c7f54480f427213bf9132d8ca6d175ff528461f7a90ba013d7",
+          "bytes": 550356
+        },
+        {
+          "file": "attempt-01-alpaca.json",
+          "sha256": "b2e07be799a06cb855886268af5a884a25eb3629c62c5c8ef9d8a282b5ca8b35",
+          "bytes": 4784
+        },
+        {
+          "file": "candles.json",
+          "sha256": "6c0304ebcd0139d2e60ca0ddeeef0370caad6e4b7584c62d37d5b221d7c223cf",
+          "bytes": 1107237
+        },
+        {
+          "file": "receipt.json",
+          "sha256": "4e3927c0dfa8cdc18236f16e82590e76f1990a52abd162b82d5f7bec60726761",
+          "bytes": 5317
+        }
+      ]
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "30m",
+      "requests": 8,
+      "pages": 8,
+      "filteredBars": 0,
+      "gaps": "not_assessed_stock_sessions_and_holidays",
+      "dailyDurationDifferences": [],
+      "thresholdAttainment": {
+        "15": {
+          "startMs": 1735914600000,
+          "availableMs": 1735916400000
+        },
+        "22": {
+          "startMs": 1735927200000,
+          "availableMs": 1735929000000
+        },
+        "30": {
+          "startMs": 1736177400000,
+          "availableMs": 1736179200000
+        },
+        "50": {
+          "startMs": 1736274600000,
+          "availableMs": 1736276400000
+        },
+        "55": {
+          "startMs": 1736346600000,
+          "availableMs": 1736348400000
+        },
+        "200": {
+          "startMs": 1737745200000,
+          "availableMs": 1737747000000
+        },
+        "202": {
+          "startMs": 1737748800000,
+          "availableMs": 1737750600000
+        },
+        "207": {
+          "startMs": 1737993600000,
+          "availableMs": 1737995400000
+        },
+        "225": {
+          "startMs": 1738089000000,
+          "availableMs": 1738090800000
+        },
+        "250": {
+          "startMs": 1738260000000,
+          "availableMs": 1738261800000
+        },
+        "390": {
+          "startMs": 1739545200000,
+          "availableMs": 1739547000000
+        },
+        "1950": {
+          "startMs": 1754316000000,
+          "availableMs": 1754317800000
+        }
+      },
+      "privateArtifacts": [
+        {
+          "file": "attempt-01-alpaca-pages.jsonl",
+          "sha256": "c716bc2381dda105665c4f5cdac13eb45ee361b476a513b0e0e464026be843db",
+          "bytes": 283943
+        },
+        {
+          "file": "attempt-01-alpaca.json",
+          "sha256": "7c21e2b62c34be5f077d7e495f0c19a7921a023e0efb377e8d7468a73f0fc116",
+          "bytes": 4782
+        },
+        {
+          "file": "candles.json",
+          "sha256": "98051bbf92929d27d14aedaf7fdd32a3f136c0e4db453bdb6cc247c2ac748ab3",
+          "bytes": 567824
+        },
+        {
+          "file": "receipt.json",
+          "sha256": "d5213a5ddc424d420bdcfb0cc03ef2d42b1179b96476cd7bc1b48139ae39f810",
+          "bytes": 5315
+        }
+      ]
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "1h",
+      "requests": 8,
+      "pages": 8,
+      "filteredBars": 0,
+      "gaps": "not_assessed_stock_sessions_and_holidays",
+      "dailyDurationDifferences": [],
+      "thresholdAttainment": {
+        "15": {
+          "startMs": 1735934400000,
+          "availableMs": 1735938000000
+        },
+        "22": {
+          "startMs": 1736193600000,
+          "availableMs": 1736197200000
+        },
+        "30": {
+          "startMs": 1736280000000,
+          "availableMs": 1736283600000
+        },
+        "50": {
+          "startMs": 1736791200000,
+          "availableMs": 1736794800000
+        },
+        "55": {
+          "startMs": 1736870400000,
+          "availableMs": 1736874000000
+        },
+        "200": {
+          "startMs": 1739379600000,
+          "availableMs": 1739383200000
+        },
+        "202": {
+          "startMs": 1739386800000,
+          "availableMs": 1739390400000
+        },
+        "207": {
+          "startMs": 1739466000000,
+          "availableMs": 1739469600000
+        },
+        "225": {
+          "startMs": 1739908800000,
+          "availableMs": 1739912400000
+        },
+        "250": {
+          "startMs": 1740409200000,
+          "availableMs": 1740412800000
+        },
+        "390": {
+          "startMs": 1742842800000,
+          "availableMs": 1742846400000
+        },
+        "1950": null
+      },
+      "privateArtifacts": [
+        {
+          "file": "attempt-01-alpaca-pages.jsonl",
+          "sha256": "8df4be5279fe9354f4d028bb2660cbc18e67464e70a5568ecc836efece8f31e0",
+          "bytes": 155326
+        },
+        {
+          "file": "attempt-01-alpaca.json",
+          "sha256": "a1d0d081eef0a144d2344f4f797484128cd18427d01402a1e6aa724d07332c85",
+          "bytes": 4781
+        },
+        {
+          "file": "candles.json",
+          "sha256": "c56926504631ef84e84bb56f7598a5b1f73ffa6a7a31e34fee49de5fec7423d5",
+          "bytes": 306070
+        },
+        {
+          "file": "receipt.json",
+          "sha256": "9f3356c150e7cfde9a08895d3357642be7901e4cef94ca331cdd13c8895a18f9",
+          "bytes": 5313
+        }
+      ]
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "4h",
+      "requests": 8,
+      "pages": 8,
+      "filteredBars": 0,
+      "gaps": "not_assessed_stock_sessions_and_holidays",
+      "dailyDurationDifferences": [],
+      "thresholdAttainment": {
+        "15": {
+          "startMs": 1736366400000,
+          "availableMs": 1736380800000
+        },
+        "22": {
+          "startMs": 1736856000000,
+          "availableMs": 1736870400000
+        },
+        "30": {
+          "startMs": 1737057600000,
+          "availableMs": 1737072000000
+        },
+        "50": {
+          "startMs": 1738080000000,
+          "availableMs": 1738094400000
+        },
+        "55": {
+          "startMs": 1738238400000,
+          "availableMs": 1738252800000
+        },
+        "200": {
+          "startMs": 1745856000000,
+          "availableMs": 1745870400000
+        },
+        "202": {
+          "startMs": 1745942400000,
+          "availableMs": 1745956800000
+        },
+        "207": {
+          "startMs": 1746187200000,
+          "availableMs": 1746201600000
+        },
+        "225": {
+          "startMs": 1747310400000,
+          "availableMs": 1747324800000
+        },
+        "250": {
+          "startMs": 1748635200000,
+          "availableMs": 1748649600000
+        },
+        "390": {
+          "startMs": 1756814400000,
+          "availableMs": 1756828800000
+        },
+        "1950": null
+      },
+      "privateArtifacts": [
+        {
+          "file": "attempt-01-alpaca-pages.jsonl",
+          "sha256": "747be5114de1cc4abc521cf2aa5c8dae1a0785c7d0c8a4a8c7b9666e2966f602",
+          "bytes": 52802
+        },
+        {
+          "file": "attempt-01-alpaca.json",
+          "sha256": "4104d41ae25392cf635a672319f5c3fda0e21c4c8d12dae30150eb1311b3c5bb",
+          "bytes": 4767
+        },
+        {
+          "file": "candles.json",
+          "sha256": "1623cfc4b523c192a11097f8c0bc128cac6be4c1d812ebcce06f95850ada2d7a",
+          "bytes": 100626
+        },
+        {
+          "file": "receipt.json",
+          "sha256": "51249e55d49ee50d8e1d81e1eb039a9cd0bc6247876de77b73c7ef661596c5a6",
+          "bytes": 5298
+        }
+      ]
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "1d",
+      "requests": 1,
+      "pages": 1,
+      "filteredBars": 1,
+      "gaps": "not_assessed_stock_sessions_and_holidays",
+      "dailyDurationDifferences": [],
+      "thresholdAttainment": {
+        "15": {
+          "startMs": 1737694800000,
+          "availableMs": 1737781200000
+        },
+        "22": {
+          "startMs": 1738645200000,
+          "availableMs": 1738731600000
+        },
+        "30": {
+          "startMs": 1739509200000,
+          "availableMs": 1739595600000
+        },
+        "50": {
+          "startMs": 1742184000000,
+          "availableMs": 1742270400000
+        },
+        "55": {
+          "startMs": 1742788800000,
+          "availableMs": 1742875200000
+        },
+        "200": {
+          "startMs": 1760932800000,
+          "availableMs": 1761019200000
+        },
+        "202": {
+          "startMs": 1761105600000,
+          "availableMs": 1761192000000
+        },
+        "207": {
+          "startMs": 1761710400000,
+          "availableMs": 1761796800000
+        },
+        "225": {
+          "startMs": 1763960400000,
+          "availableMs": 1764046800000
+        },
+        "250": null,
+        "390": null,
+        "1950": null
+      },
+      "privateArtifacts": [
+        {
+          "file": "attempt-01-alpaca-pages.jsonl",
+          "sha256": "4005c26595a281a0730d0dbdadf51751695f6f7006202224859e4d1228f52152",
+          "bytes": 21343
+        },
+        {
+          "file": "attempt-01-alpaca.json",
+          "sha256": "0564b16bdec5b1dd80b870935adff46cf5f72505876afea7565d3107604d3875",
+          "bytes": 1105
+        },
+        {
+          "file": "candles.json",
+          "sha256": "db11c5fcc77a15c94d88a2032f8c2188c0beb7ee58cfa00989ce0758ca339324",
+          "bytes": 41629
+        },
+        {
+          "file": "receipt.json",
+          "sha256": "364e636d6b41604e2bf316004d5706bec8c5dd3cb4b0fa9082ec84f3f0a285e4",
+          "bytes": 1636
+        }
+      ]
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "1m",
+      "requests": 10,
+      "pages": 10,
+      "filteredBars": 0,
+      "gaps": "not_assessed_stock_sessions_and_holidays",
+      "dailyDurationDifferences": [],
+      "thresholdAttainment": {
+        "15": {
+          "startMs": 1735829040000,
+          "availableMs": 1735829100000
+        },
+        "22": {
+          "startMs": 1735829460000,
+          "availableMs": 1735829520000
+        },
+        "30": {
+          "startMs": 1735829940000,
+          "availableMs": 1735830000000
+        },
+        "50": {
+          "startMs": 1735831140000,
+          "availableMs": 1735831200000
+        },
+        "55": {
+          "startMs": 1735831440000,
+          "availableMs": 1735831500000
+        },
+        "200": {
+          "startMs": 1735840620000,
+          "availableMs": 1735840680000
+        },
+        "202": {
+          "startMs": 1735840800000,
+          "availableMs": 1735840860000
+        },
+        "207": {
+          "startMs": 1735841100000,
+          "availableMs": 1735841160000
+        },
+        "225": {
+          "startMs": 1735842300000,
+          "availableMs": 1735842360000
+        },
+        "250": {
+          "startMs": 1735844040000,
+          "availableMs": 1735844100000
+        },
+        "390": {
+          "startMs": 1735916040000,
+          "availableMs": 1735916100000
+        },
+        "1950": {
+          "startMs": 1736527320000,
+          "availableMs": 1736527380000
+        }
+      },
+      "privateArtifacts": [
+        {
+          "file": "attempt-01-alpaca-pages.jsonl",
+          "sha256": "61eee99aa8095bb18f87aaea592066d708995b412d14a61e40d050d8412d5188",
+          "bytes": 7720843
+        },
+        {
+          "file": "attempt-01-alpaca.json",
+          "sha256": "5cfec3eca37770abf98d32a37eb51faa0f02d9dfcc8a8d308efa6f1dbedaefc9",
+          "bytes": 5837
+        },
+        {
+          "file": "candles.json",
+          "sha256": "c9593e8182424a9c18820fd2a0a5df6cae7f60a12b5cd796e5c362012dc3d9af",
+          "bytes": 15894111
+        },
+        {
+          "file": "receipt.json",
+          "sha256": "2bd3ac8fb1198340c19c4f38c655a346495e6c4a737b811d57577bbf9663a841",
+          "bytes": 6370
+        }
+      ]
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "5m",
+      "requests": 10,
+      "pages": 10,
+      "filteredBars": 0,
+      "gaps": "not_assessed_stock_sessions_and_holidays",
+      "dailyDurationDifferences": [],
+      "thresholdAttainment": {
+        "15": {
+          "startMs": 1735832400000,
+          "availableMs": 1735832700000
+        },
+        "22": {
+          "startMs": 1735834500000,
+          "availableMs": 1735834800000
+        },
+        "30": {
+          "startMs": 1735836900000,
+          "availableMs": 1735837200000
+        },
+        "50": {
+          "startMs": 1735842900000,
+          "availableMs": 1735843200000
+        },
+        "55": {
+          "startMs": 1735844400000,
+          "availableMs": 1735844700000
+        },
+        "200": {
+          "startMs": 1736186400000,
+          "availableMs": 1736186700000
+        },
+        "202": {
+          "startMs": 1736187000000,
+          "availableMs": 1736187300000
+        },
+        "207": {
+          "startMs": 1736188500000,
+          "availableMs": 1736188800000
+        },
+        "225": {
+          "startMs": 1736193900000,
+          "availableMs": 1736194200000
+        },
+        "250": {
+          "startMs": 1736264400000,
+          "availableMs": 1736264700000
+        },
+        "390": {
+          "startMs": 1736369400000,
+          "availableMs": 1736369700000
+        },
+        "1950": {
+          "startMs": 1738952400000,
+          "availableMs": 1738952700000
+        }
+      },
+      "privateArtifacts": [
+        {
+          "file": "attempt-01-alpaca-pages.jsonl",
+          "sha256": "e60693267ce234f04ff82aa85a77b872a26f57576f3b16ff2ba35a6f144fe049",
+          "bytes": 1743587
+        },
+        {
+          "file": "attempt-01-alpaca.json",
+          "sha256": "3a84d482a13b9ad3aba013b506160078afe0c2ab1b24da66c5aa3e8c8914eddb",
+          "bytes": 5837
+        },
+        {
+          "file": "candles.json",
+          "sha256": "770b144f813573c61b9d880f4d476e17769e4e6cdae280fc417ad05fc508ca89",
+          "bytes": 3572003
+        },
+        {
+          "file": "receipt.json",
+          "sha256": "44a74e1881c7b122d152e7fd32876ac3085ab7497307d04532387966c1c72649",
+          "bytes": 6370
+        }
+      ]
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "15m",
+      "requests": 10,
+      "pages": 10,
+      "filteredBars": 0,
+      "gaps": "not_assessed_stock_sessions_and_holidays",
+      "dailyDurationDifferences": [],
+      "thresholdAttainment": {
+        "15": {
+          "startMs": 1735840800000,
+          "availableMs": 1735841700000
+        },
+        "22": {
+          "startMs": 1735847100000,
+          "availableMs": 1735848000000
+        },
+        "30": {
+          "startMs": 1735917300000,
+          "availableMs": 1735918200000
+        },
+        "50": {
+          "startMs": 1735935300000,
+          "availableMs": 1735936200000
+        },
+        "55": {
+          "startMs": 1736174700000,
+          "availableMs": 1736175600000
+        },
+        "200": {
+          "startMs": 1736876700000,
+          "availableMs": 1736877600000
+        },
+        "202": {
+          "startMs": 1736878500000,
+          "availableMs": 1736879400000
+        },
+        "207": {
+          "startMs": 1736883000000,
+          "availableMs": 1736883900000
+        },
+        "225": {
+          "startMs": 1736959500000,
+          "availableMs": 1736960400000
+        },
+        "250": {
+          "startMs": 1737043200000,
+          "availableMs": 1737044100000
+        },
+        "390": {
+          "startMs": 1737738000000,
+          "availableMs": 1737738900000
+        },
+        "1950": {
+          "startMs": 1744902900000,
+          "availableMs": 1744903800000
+        }
+      },
+      "privateArtifacts": [
+        {
+          "file": "attempt-01-alpaca-pages.jsonl",
+          "sha256": "4b7d2fb2708e0726b4832b471a267975ae2fa5a1fd3e7c767f5ee526e88bd7d7",
+          "bytes": 605095
+        },
+        {
+          "file": "attempt-01-alpaca.json",
+          "sha256": "c5f406e044bf4a67ac7f83db3fdbe73c6e060033698bd290057590a1f76e9469",
+          "bytes": 5836
+        },
+        {
+          "file": "candles.json",
+          "sha256": "0d163a13091fb5d8855ab96d14ceec279ca94000e04221e1d9b5b86ea1a095df",
+          "bytes": 1239918
+        },
+        {
+          "file": "receipt.json",
+          "sha256": "b88c388a3c9cb68d8141852cae962b10b0fcea639f48fb24694a90f61f4891c7",
+          "bytes": 6369
+        }
+      ]
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "30m",
+      "requests": 10,
+      "pages": 10,
+      "filteredBars": 0,
+      "gaps": "not_assessed_stock_sessions_and_holidays",
+      "dailyDurationDifferences": [],
+      "thresholdAttainment": {
+        "15": {
+          "startMs": 1735916400000,
+          "availableMs": 1735918200000
+        },
+        "22": {
+          "startMs": 1735929000000,
+          "availableMs": 1735930800000
+        },
+        "30": {
+          "startMs": 1736177400000,
+          "availableMs": 1736179200000
+        },
+        "50": {
+          "startMs": 1736276400000,
+          "availableMs": 1736278200000
+        },
+        "55": {
+          "startMs": 1736348400000,
+          "availableMs": 1736350200000
+        },
+        "200": {
+          "startMs": 1737734400000,
+          "availableMs": 1737736200000
+        },
+        "202": {
+          "startMs": 1737738000000,
+          "availableMs": 1737739800000
+        },
+        "207": {
+          "startMs": 1737747000000,
+          "availableMs": 1737748800000
+        },
+        "225": {
+          "startMs": 1738074600000,
+          "availableMs": 1738076400000
+        },
+        "250": {
+          "startMs": 1738180800000,
+          "availableMs": 1738182600000
+        },
+        "390": {
+          "startMs": 1739388600000,
+          "availableMs": 1739390400000
+        },
+        "1950": {
+          "startMs": 1752517800000,
+          "availableMs": 1752519600000
+        }
+      },
+      "privateArtifacts": [
+        {
+          "file": "attempt-01-alpaca-pages.jsonl",
+          "sha256": "dd9d5488208d1ab0e60fca87a7d9503ac5079b9d33f4065c5e58d723a3413727",
+          "bytes": 311349
+        },
+        {
+          "file": "attempt-01-alpaca.json",
+          "sha256": "818ab056008b85b86da84e36a77358fe3a7ca813c2cb1d8dd39b1dad00442c2f",
+          "bytes": 5836
+        },
+        {
+          "file": "candles.json",
+          "sha256": "294be66abc34ed545ba08d3cde16045e7d3ca34ae45ce7f0e89351ca4e1c6752",
+          "bytes": 634196
+        },
+        {
+          "file": "receipt.json",
+          "sha256": "9ad6ce9e266071a5c3abd1d0a005bbf926643b0abcb7f1f18ff3438d1058d966",
+          "bytes": 6369
+        }
+      ]
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "1h",
+      "requests": 10,
+      "pages": 10,
+      "filteredBars": 0,
+      "gaps": "not_assessed_stock_sessions_and_holidays",
+      "dailyDurationDifferences": [],
+      "thresholdAttainment": {
+        "15": {
+          "startMs": 1736168400000,
+          "availableMs": 1736172000000
+        },
+        "22": {
+          "startMs": 1736193600000,
+          "availableMs": 1736197200000
+        },
+        "30": {
+          "startMs": 1736344800000,
+          "availableMs": 1736348400000
+        },
+        "50": {
+          "startMs": 1736794800000,
+          "availableMs": 1736798400000
+        },
+        "55": {
+          "startMs": 1736874000000,
+          "availableMs": 1736877600000
+        },
+        "200": {
+          "startMs": 1739293200000,
+          "availableMs": 1739296800000
+        },
+        "202": {
+          "startMs": 1739300400000,
+          "availableMs": 1739304000000
+        },
+        "207": {
+          "startMs": 1739376000000,
+          "availableMs": 1739379600000
+        },
+        "225": {
+          "startMs": 1739563200000,
+          "availableMs": 1739566800000
+        },
+        "250": {
+          "startMs": 1740150000000,
+          "availableMs": 1740153600000
+        },
+        "390": {
+          "startMs": 1742493600000,
+          "availableMs": 1742497200000
+        },
+        "1950": {
+          "startMs": 1766160000000,
+          "availableMs": 1766163600000
+        }
+      },
+      "privateArtifacts": [
+        {
+          "file": "attempt-01-alpaca-pages.jsonl",
+          "sha256": "52064fb91902fb1a28512ce9e83f96d806cd7a580da7f43a80bd1d584ea2d452",
+          "bytes": 163427
+        },
+        {
+          "file": "attempt-01-alpaca.json",
+          "sha256": "4c8ccccb6782ea69647b673bd65d87860a2ea270d12bfa88e6c00e53cf37e17e",
+          "bytes": 5836
+        },
+        {
+          "file": "candles.json",
+          "sha256": "2284e949485af5bd686a5f5a5586f98c0a4ca109e6e28ba0fecd915c985f6b40",
+          "bytes": 327019
+        },
+        {
+          "file": "receipt.json",
+          "sha256": "95900eefbbbcd6a4763d1b5e3f5b0376f2f9f39d229766862adfba4627ff2256",
+          "bytes": 6368
+        }
+      ]
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "4h",
+      "requests": 10,
+      "pages": 10,
+      "filteredBars": 0,
+      "gaps": "not_assessed_stock_sessions_and_holidays",
+      "dailyDurationDifferences": [],
+      "thresholdAttainment": {
+        "15": {
+          "startMs": 1736366400000,
+          "availableMs": 1736380800000
+        },
+        "22": {
+          "startMs": 1736856000000,
+          "availableMs": 1736870400000
+        },
+        "30": {
+          "startMs": 1737057600000,
+          "availableMs": 1737072000000
+        },
+        "50": {
+          "startMs": 1738080000000,
+          "availableMs": 1738094400000
+        },
+        "55": {
+          "startMs": 1738238400000,
+          "availableMs": 1738252800000
+        },
+        "200": {
+          "startMs": 1745856000000,
+          "availableMs": 1745870400000
+        },
+        "202": {
+          "startMs": 1745942400000,
+          "availableMs": 1745956800000
+        },
+        "207": {
+          "startMs": 1746187200000,
+          "availableMs": 1746201600000
+        },
+        "225": {
+          "startMs": 1747238400000,
+          "availableMs": 1747252800000
+        },
+        "250": {
+          "startMs": 1748865600000,
+          "availableMs": 1748880000000
+        },
+        "390": {
+          "startMs": 1755777600000,
+          "availableMs": 1755792000000
+        },
+        "1950": null
+      },
+      "privateArtifacts": [
+        {
+          "file": "attempt-01-alpaca-pages.jsonl",
+          "sha256": "e170a9ab3491c517a86b45970f7505f883bb8b38cbc132085cea260958ba44ed",
+          "bytes": 53536
+        },
+        {
+          "file": "attempt-01-alpaca.json",
+          "sha256": "f5a7e82418308b44396b06416d370bed3a70a5a77c52e3cd5aa25066d12b7811",
+          "bytes": 5818
+        },
+        {
+          "file": "candles.json",
+          "sha256": "4ad6d4dea0956d6f1754bad3ca5fd968b02cba9df3ff9a3772d1e0534684d6e9",
+          "bytes": 102837
+        },
+        {
+          "file": "receipt.json",
+          "sha256": "fc5d9c917ac15f2978a7bc90eed8a4127503bc51d852033b5e5f6ff3c9d4d3a0",
+          "bytes": 6349
+        }
+      ]
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "1d",
+      "requests": 1,
+      "pages": 1,
+      "filteredBars": 1,
+      "gaps": "not_assessed_stock_sessions_and_holidays",
+      "dailyDurationDifferences": [],
+      "thresholdAttainment": {
+        "15": {
+          "startMs": 1737694800000,
+          "availableMs": 1737781200000
+        },
+        "22": {
+          "startMs": 1738645200000,
+          "availableMs": 1738731600000
+        },
+        "30": {
+          "startMs": 1739509200000,
+          "availableMs": 1739595600000
+        },
+        "50": {
+          "startMs": 1742184000000,
+          "availableMs": 1742270400000
+        },
+        "55": {
+          "startMs": 1742788800000,
+          "availableMs": 1742875200000
+        },
+        "200": {
+          "startMs": 1760932800000,
+          "availableMs": 1761019200000
+        },
+        "202": {
+          "startMs": 1761105600000,
+          "availableMs": 1761192000000
+        },
+        "207": {
+          "startMs": 1761710400000,
+          "availableMs": 1761796800000
+        },
+        "225": {
+          "startMs": 1763960400000,
+          "availableMs": 1764046800000
+        },
+        "250": null,
+        "390": null,
+        "1950": null
+      },
+      "privateArtifacts": [
+        {
+          "file": "attempt-01-alpaca-pages.jsonl",
+          "sha256": "e7b0264bdb839ea7f1cac6441e7c96961bb28ca97db3748f764c0ae6f84fb939",
+          "bytes": 20543
+        },
+        {
+          "file": "attempt-01-alpaca.json",
+          "sha256": "ca64d749ac5850112ed5d58b20b0fcfe9d7058edbb4cc5690c41e0d47200f486",
+          "bytes": 1105
+        },
+        {
+          "file": "candles.json",
+          "sha256": "b0693a6ec7c32c47c9e3a5fcbd0ce4bf139b519c47d5e34bb3fdf3242ae73a22",
+          "bytes": 40836
+        },
+        {
+          "file": "receipt.json",
+          "sha256": "25997cf34756b74fd99f5bec862318190a51a3126e2adc7aa34f7030f24a98b9",
+          "bytes": 1636
+        }
+      ]
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "1m",
+      "requests": 10,
+      "pages": 10,
+      "filteredBars": 0,
+      "gaps": "not_assessed_stock_sessions_and_holidays",
+      "dailyDurationDifferences": [],
+      "thresholdAttainment": {
+        "15": {
+          "startMs": 1735828920000,
+          "availableMs": 1735828980000
+        },
+        "22": {
+          "startMs": 1735829340000,
+          "availableMs": 1735829400000
+        },
+        "30": {
+          "startMs": 1735829820000,
+          "availableMs": 1735829880000
+        },
+        "50": {
+          "startMs": 1735831080000,
+          "availableMs": 1735831140000
+        },
+        "55": {
+          "startMs": 1735831380000,
+          "availableMs": 1735831440000
+        },
+        "200": {
+          "startMs": 1735840860000,
+          "availableMs": 1735840920000
+        },
+        "202": {
+          "startMs": 1735840980000,
+          "availableMs": 1735841040000
+        },
+        "207": {
+          "startMs": 1735841400000,
+          "availableMs": 1735841460000
+        },
+        "225": {
+          "startMs": 1735842600000,
+          "availableMs": 1735842660000
+        },
+        "250": {
+          "startMs": 1735844280000,
+          "availableMs": 1735844340000
+        },
+        "390": {
+          "startMs": 1735916880000,
+          "availableMs": 1735916940000
+        },
+        "1950": {
+          "startMs": 1736524020000,
+          "availableMs": 1736524080000
+        }
+      },
+      "privateArtifacts": [
+        {
+          "file": "attempt-01-alpaca-pages.jsonl",
+          "sha256": "4a95f90a8b2a6372c53879287d34733c20ce7c9748f2ad9ba06cdc18cb597614",
+          "bytes": 7232356
+        },
+        {
+          "file": "attempt-01-alpaca.json",
+          "sha256": "c86d6e109b71564624f000d8bd90e2610be5c0c73cf2093d5e3f34bbcbb6c6e7",
+          "bytes": 5837
+        },
+        {
+          "file": "candles.json",
+          "sha256": "293b49d88a8c72441ff3c4912406672210b45fb00ed87b8137acda20fc390e73",
+          "bytes": 14987968
+        },
+        {
+          "file": "receipt.json",
+          "sha256": "c5f949ced11f1ee16b512ac9481367e44f70af690ee8ccc41266ddf6e3c6d229",
+          "bytes": 6370
+        }
+      ]
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "5m",
+      "requests": 10,
+      "pages": 10,
+      "filteredBars": 0,
+      "gaps": "not_assessed_stock_sessions_and_holidays",
+      "dailyDurationDifferences": [],
+      "thresholdAttainment": {
+        "15": {
+          "startMs": 1735831800000,
+          "availableMs": 1735832100000
+        },
+        "22": {
+          "startMs": 1735833900000,
+          "availableMs": 1735834200000
+        },
+        "30": {
+          "startMs": 1735836300000,
+          "availableMs": 1735836600000
+        },
+        "50": {
+          "startMs": 1735842300000,
+          "availableMs": 1735842600000
+        },
+        "55": {
+          "startMs": 1735843800000,
+          "availableMs": 1735844100000
+        },
+        "200": {
+          "startMs": 1736186100000,
+          "availableMs": 1736186400000
+        },
+        "202": {
+          "startMs": 1736186700000,
+          "availableMs": 1736187000000
+        },
+        "207": {
+          "startMs": 1736188200000,
+          "availableMs": 1736188500000
+        },
+        "225": {
+          "startMs": 1736193600000,
+          "availableMs": 1736193900000
+        },
+        "250": {
+          "startMs": 1736264100000,
+          "availableMs": 1736264400000
+        },
+        "390": {
+          "startMs": 1736369100000,
+          "availableMs": 1736369400000
+        },
+        "1950": {
+          "startMs": 1738954800000,
+          "availableMs": 1738955100000
+        }
+      },
+      "privateArtifacts": [
+        {
+          "file": "attempt-01-alpaca-pages.jsonl",
+          "sha256": "66d5573da683b97d9d8423d2af8c97f3e76921b0d8bd56e65f0f33016e79ba7d",
+          "bytes": 1623772
+        },
+        {
+          "file": "attempt-01-alpaca.json",
+          "sha256": "befc9abae0e6ff6ea14dfb1849f6eb8f2704995f7d9ff398bfd8104f020b1451",
+          "bytes": 5836
+        },
+        {
+          "file": "candles.json",
+          "sha256": "31ab28e2b4a3e9f17bc53e9dc4539966ffb7ab502762e12214d6d321c9b2ade4",
+          "bytes": 3348604
+        },
+        {
+          "file": "receipt.json",
+          "sha256": "60b8a4db3c5bf6abf94ec6931f004c1120b8c9689e38cdddebca539ae20d5ba5",
+          "bytes": 6369
+        }
+      ]
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "15m",
+      "requests": 10,
+      "pages": 10,
+      "filteredBars": 0,
+      "gaps": "not_assessed_stock_sessions_and_holidays",
+      "dailyDurationDifferences": [],
+      "thresholdAttainment": {
+        "15": {
+          "startMs": 1735839900000,
+          "availableMs": 1735840800000
+        },
+        "22": {
+          "startMs": 1735846200000,
+          "availableMs": 1735847100000
+        },
+        "30": {
+          "startMs": 1735916400000,
+          "availableMs": 1735917300000
+        },
+        "50": {
+          "startMs": 1735934400000,
+          "availableMs": 1735935300000
+        },
+        "55": {
+          "startMs": 1736174700000,
+          "availableMs": 1736175600000
+        },
+        "200": {
+          "startMs": 1736879400000,
+          "availableMs": 1736880300000
+        },
+        "202": {
+          "startMs": 1736881200000,
+          "availableMs": 1736882100000
+        },
+        "207": {
+          "startMs": 1736885700000,
+          "availableMs": 1736886600000
+        },
+        "225": {
+          "startMs": 1736964900000,
+          "availableMs": 1736965800000
+        },
+        "250": {
+          "startMs": 1737049500000,
+          "availableMs": 1737050400000
+        },
+        "390": {
+          "startMs": 1737739800000,
+          "availableMs": 1737740700000
+        },
+        "1950": {
+          "startMs": 1744896600000,
+          "availableMs": 1744897500000
+        }
+      },
+      "privateArtifacts": [
+        {
+          "file": "attempt-01-alpaca-pages.jsonl",
+          "sha256": "f523372ede7a4cff564d7239cd3059704b77587fbbb5718bc8e01c4584e3d1ff",
+          "bytes": 562248
+        },
+        {
+          "file": "attempt-01-alpaca.json",
+          "sha256": "e0016fbb49b3f5c40471cdc743cc8ca06c667e9456dc121248c2311c4d303bd0",
+          "bytes": 5836
+        },
+        {
+          "file": "candles.json",
+          "sha256": "90da00d2c6cab6902bbac7fb6d60e36b156296f1cf8006266d33555fe5c18bb7",
+          "bytes": 1159187
+        },
+        {
+          "file": "receipt.json",
+          "sha256": "68f393576091f0f3cc7c9b7b6c8ad50761647f8cb604a773771bca40e1dae111",
+          "bytes": 6369
+        }
+      ]
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "30m",
+      "requests": 10,
+      "pages": 10,
+      "filteredBars": 0,
+      "gaps": "not_assessed_stock_sessions_and_holidays",
+      "dailyDurationDifferences": [],
+      "thresholdAttainment": {
+        "15": {
+          "startMs": 1735914600000,
+          "availableMs": 1735916400000
+        },
+        "22": {
+          "startMs": 1735927200000,
+          "availableMs": 1735929000000
+        },
+        "30": {
+          "startMs": 1736177400000,
+          "availableMs": 1736179200000
+        },
+        "50": {
+          "startMs": 1736276400000,
+          "availableMs": 1736278200000
+        },
+        "55": {
+          "startMs": 1736348400000,
+          "availableMs": 1736350200000
+        },
+        "200": {
+          "startMs": 1737741600000,
+          "availableMs": 1737743400000
+        },
+        "202": {
+          "startMs": 1737745200000,
+          "availableMs": 1737747000000
+        },
+        "207": {
+          "startMs": 1737990000000,
+          "availableMs": 1737991800000
+        },
+        "225": {
+          "startMs": 1738083600000,
+          "availableMs": 1738085400000
+        },
+        "250": {
+          "startMs": 1738252800000,
+          "availableMs": 1738254600000
+        },
+        "390": {
+          "startMs": 1739467800000,
+          "availableMs": 1739469600000
+        },
+        "1950": {
+          "startMs": 1752678000000,
+          "availableMs": 1752679800000
+        }
+      },
+      "privateArtifacts": [
+        {
+          "file": "attempt-01-alpaca-pages.jsonl",
+          "sha256": "4878cf0c23a1a99989032b94072ef700e2b9fdfcaf637d48dddda9ae39491e0c",
+          "bytes": 287550
+        },
+        {
+          "file": "attempt-01-alpaca.json",
+          "sha256": "ff2bedc79a73b4ab0a8792b3620ec317bf1cedcaaefeaafa7b9da159dd972c10",
+          "bytes": 5836
+        },
+        {
+          "file": "candles.json",
+          "sha256": "f17f9f9f7e77b8c45d8689d913ff637ab460870d05780ee6dfbe9c56db538b05",
+          "bytes": 589145
+        },
+        {
+          "file": "receipt.json",
+          "sha256": "70c445cb9e00a560ad6d8751cee11f7c1c0f97153b5242646e6604f61f81e6a9",
+          "bytes": 6369
+        }
+      ]
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "1h",
+      "requests": 10,
+      "pages": 10,
+      "filteredBars": 0,
+      "gaps": "not_assessed_stock_sessions_and_holidays",
+      "dailyDurationDifferences": [],
+      "thresholdAttainment": {
+        "15": {
+          "startMs": 1736172000000,
+          "availableMs": 1736175600000
+        },
+        "22": {
+          "startMs": 1736258400000,
+          "availableMs": 1736262000000
+        },
+        "30": {
+          "startMs": 1736348400000,
+          "availableMs": 1736352000000
+        },
+        "50": {
+          "startMs": 1736863200000,
+          "availableMs": 1736866800000
+        },
+        "55": {
+          "startMs": 1736881200000,
+          "availableMs": 1736884800000
+        },
+        "200": {
+          "startMs": 1739368800000,
+          "availableMs": 1739372400000
+        },
+        "202": {
+          "startMs": 1739376000000,
+          "availableMs": 1739379600000
+        },
+        "207": {
+          "startMs": 1739455200000,
+          "availableMs": 1739458800000
+        },
+        "225": {
+          "startMs": 1739901600000,
+          "availableMs": 1739905200000
+        },
+        "250": {
+          "startMs": 1740168000000,
+          "availableMs": 1740171600000
+        },
+        "390": {
+          "startMs": 1742832000000,
+          "availableMs": 1742835600000
+        },
+        "1950": null
+      },
+      "privateArtifacts": [
+        {
+          "file": "attempt-01-alpaca-pages.jsonl",
+          "sha256": "dd397019c21ca614a99a1a0b2b59000a78f4047b2548e2a88328bb0bb280ca18",
+          "bytes": 152096
+        },
+        {
+          "file": "attempt-01-alpaca.json",
+          "sha256": "a16b649d0a6841c8a8dec2ce4803072e226405a686135cd536d0c867603400cb",
+          "bytes": 5835
+        },
+        {
+          "file": "candles.json",
+          "sha256": "0eb9859e416cf8148df7263139ddf94593fc35233eafe43a5821e76a2e41b6d3",
+          "bytes": 305977
+        },
+        {
+          "file": "receipt.json",
+          "sha256": "1e8b408df4c0c8a80480a3d34bc86bf4496ebf9767e03612d0ca0096d41b97a0",
+          "bytes": 6367
+        }
+      ]
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "4h",
+      "requests": 10,
+      "pages": 10,
+      "filteredBars": 0,
+      "gaps": "not_assessed_stock_sessions_and_holidays",
+      "dailyDurationDifferences": [],
+      "thresholdAttainment": {
+        "15": {
+          "startMs": 1736366400000,
+          "availableMs": 1736380800000
+        },
+        "22": {
+          "startMs": 1736856000000,
+          "availableMs": 1736870400000
+        },
+        "30": {
+          "startMs": 1737057600000,
+          "availableMs": 1737072000000
+        },
+        "50": {
+          "startMs": 1738080000000,
+          "availableMs": 1738094400000
+        },
+        "55": {
+          "startMs": 1738238400000,
+          "availableMs": 1738252800000
+        },
+        "200": {
+          "startMs": 1745856000000,
+          "availableMs": 1745870400000
+        },
+        "202": {
+          "startMs": 1745942400000,
+          "availableMs": 1745956800000
+        },
+        "207": {
+          "startMs": 1746129600000,
+          "availableMs": 1746144000000
+        },
+        "225": {
+          "startMs": 1747238400000,
+          "availableMs": 1747252800000
+        },
+        "250": {
+          "startMs": 1748952000000,
+          "availableMs": 1748966400000
+        },
+        "390": {
+          "startMs": 1757592000000,
+          "availableMs": 1757606400000
+        },
+        "1950": null
+      },
+      "privateArtifacts": [
+        {
+          "file": "attempt-01-alpaca-pages.jsonl",
+          "sha256": "4ecde460f9ac85a3f015c790fa6dc89ae9ca7a3ee60e6d77790d576a2ec0a98c",
+          "bytes": 49610
+        },
+        {
+          "file": "attempt-01-alpaca.json",
+          "sha256": "1210f186c9bd1efc145823c1269b291aab1187dd424af3b1584d7abb95bd737a",
+          "bytes": 5818
+        },
+        {
+          "file": "candles.json",
+          "sha256": "52b4634222f5fd4ccf9d8fbacb4cc30debf4c01b595254cdc594584b0228e578",
+          "bytes": 95259
+        },
+        {
+          "file": "receipt.json",
+          "sha256": "72f40c00809c5ad944873a5482ef3586ecba6c037c90326457c576adf520a4a7",
+          "bytes": 6349
+        }
+      ]
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "1d",
+      "requests": 1,
+      "pages": 1,
+      "filteredBars": 1,
+      "gaps": "not_assessed_stock_sessions_and_holidays",
+      "dailyDurationDifferences": [],
+      "thresholdAttainment": {
+        "15": {
+          "startMs": 1737694800000,
+          "availableMs": 1737781200000
+        },
+        "22": {
+          "startMs": 1738645200000,
+          "availableMs": 1738731600000
+        },
+        "30": {
+          "startMs": 1739509200000,
+          "availableMs": 1739595600000
+        },
+        "50": {
+          "startMs": 1742184000000,
+          "availableMs": 1742270400000
+        },
+        "55": {
+          "startMs": 1742788800000,
+          "availableMs": 1742875200000
+        },
+        "200": {
+          "startMs": 1760932800000,
+          "availableMs": 1761019200000
+        },
+        "202": {
+          "startMs": 1761105600000,
+          "availableMs": 1761192000000
+        },
+        "207": {
+          "startMs": 1761710400000,
+          "availableMs": 1761796800000
+        },
+        "225": {
+          "startMs": 1763960400000,
+          "availableMs": 1764046800000
+        },
+        "250": null,
+        "390": null,
+        "1950": null
+      },
+      "privateArtifacts": [
+        {
+          "file": "attempt-01-alpaca-pages.jsonl",
+          "sha256": "9574dd2c736857c0939614f7cefd2672eddc0ae8c9b08d6223bd0cf417dc9610",
+          "bytes": 20221
+        },
+        {
+          "file": "attempt-01-alpaca.json",
+          "sha256": "3fece78b5677e5e1abbc5cf60f493db6abd3183d62d710da5b034cbf66ea5a57",
+          "bytes": 1105
+        },
+        {
+          "file": "candles.json",
+          "sha256": "c8649e043bd62718f4c34a19f8a43c3219374d23b68fd82535da980ff72a542b",
+          "bytes": 40511
+        },
+        {
+          "file": "receipt.json",
+          "sha256": "3b9a542f039c0171dd8720a1070b980e79b61f2818ca2a0d2a553549aa656b8a",
+          "bytes": 1636
+        }
+      ]
+    }
+  ]
+}

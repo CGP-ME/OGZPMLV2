@@ -1,0 +1,194 @@
+{
+  "createdUtc": "2026-12-02T03:30:21.503533+00:00",
+  "sourceCommit": "3f830060c1e779613f58fa6b1dc612b1b1be4049",
+  "scope": "Historical acquisition, reviewed preparation and interrupted execution evidence; documentary closeout only. Backtester acceptance and final output review incomplete.",
+  "sourceAndWhyKept": "Existing downloader and committed native bot inputs, December 2 2026; retained to establish actual historical-data identity, independent inspection and exact isolated execution release.",
+  "rawDataPolicy": "Original provider extracts, 35 historical JSON fixtures, complete attempt logs/generated journals and raw observed rows remain local. Only non-secret summaries, stop/capture receipts and frozen source-review artifacts are delivered.",
+  "artifacts": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-acceptance-execution-prep/EXECUTION-PROPOSAL.md",
+      "sha256": "7807a6c40b46ac5f42d46c854e7d8625bb32b79ec67cf808ef4e9b87e417c15b",
+      "bytes": 18526
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-acceptance-execution-prep/SOURCE-IDENTITIES.json",
+      "sha256": "d508627190b2237f9821ed100424487a2659bebaaab9af5f060d433fbd6be4d4",
+      "bytes": 26118
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/DATA-OBSERVATIONS.json",
+      "sha256": "dc1b9c9ce13d6c9426d3279f9b2a368ad6ea43156f7629f5d437000eb3acd519",
+      "bytes": 151962
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/FREEZE.json",
+      "sha256": "61563df62963fec64646f92344a31bda0439f79407dd321d83b03a4aaf75894c",
+      "bytes": 2311
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/INSPECTION-OUTPUT.txt",
+      "sha256": "a52ed298fc972a70cf978a6d48b61c70c2b1962aefe828cfc6d9788f684a546f",
+      "bytes": 11439
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/INSPECTION-RECEIPT.json",
+      "sha256": "af0453a3533acb73cf000cafa8437918526974a608aa392b3e7cd7090eb4ee72",
+      "bytes": 685
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/INSPECTION-SOURCE.txt",
+      "sha256": "6583c05901d93923ee5bcdbf9cd94b878e6e0ba5ea26c28a174c4da7fa8f1084",
+      "bytes": 13119
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/RESULTS.md",
+      "sha256": "6f113d0b115f278144282a6fcb95eaaed9c0bb0822d0a8c1f1db798ebe9b829e",
+      "bytes": 6655
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/REVIEW-MANIFEST.json",
+      "sha256": "dfdb175584195dfc9c8639df98dfdae575246b0e814fec394e250edc16fc3f34",
+      "bytes": 10229
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-data-review/REVIEW-SCOPE.md",
+      "sha256": "fa0d818374c0a78651d6207b4396f58f5f1bdb3b2e4b27c2840cfafd820d2f78",
+      "bytes": 4252
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/README.md",
+      "sha256": "159728847034b8b939fa7646198b9e71f2e11addb517c10341aab6903ac4ef23",
+      "bytes": 7776
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/ACQUISITION-RELEASE.json",
+      "sha256": "42b7504349246b5b4128c136acf0b0eb890a741118edfb40d1da4edbd71b3ddb",
+      "bytes": 30070
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/ACQUISITION-STATUS.json",
+      "sha256": "8f6e8704712bfadd85c665a859f3bf6f464144ae11be0315c7883a95936740ec",
+      "bytes": 10262
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/PARENT-DATA-ASSESSMENT.md",
+      "sha256": "ca23384742701556b7aa89e8b2bf71197421fedd0a0d890aafef2ec978cdb9e4",
+      "bytes": 3872
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/PARENT-DATA-CHECKS.json",
+      "sha256": "8b4ede65c057fc88e95fe8d574880e7a986764d9d7a760fdb9c519745cf2624c",
+      "bytes": 76588
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/RUN-RELEASE.json",
+      "sha256": "043ada4fdeb46f09b8d885470c6e0a4ba4ddb461652857107861af0a834b0918",
+      "bytes": 8021
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/run-native.py",
+      "sha256": "13da318b7a7c9036889d3234dbd86da354874017161d19ed2a73c65866163b4c",
+      "bytes": 7078
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/capture-run.py",
+      "sha256": "ab5216d08051336f565e1fbaa75415510a5511693f36a7cdd5149b45c854e1ff",
+      "bytes": 6256
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/source-pack.json",
+      "sha256": "38d7f80e918836ed45a5bf731c7dcbf0a98b0440644d0f618b2959ede536fc97",
+      "bytes": 403871
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/HISTORY-MANIFEST.json",
+      "sha256": "9edb78ad11b72cc57b4a5c8496db5611c7b3522d07a27e128765c41e891a7294",
+      "bytes": 27880
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/PREPARATION.md",
+      "sha256": "67932c7665352e00fb08cf1578dc62b88c546c1c9a0947a5bf23864c0b890297",
+      "bytes": 8884
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/SOURCE-IDENTITIES.json",
+      "sha256": "0e2729e8561249fbd8b8d0b45dd9d9c1bc1252056d333ff3172fb5737cabd80f",
+      "bytes": 32994
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/ALIGNMENT-CONTINUITY.json",
+      "sha256": "8ef50e13c1e1c3186fdb122d1bd5174a3f4b61f0245e179b90a664d5cb5dfc11",
+      "bytes": 4483
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/fixtures/PREPARATION-FREEZE.json",
+      "sha256": "95c09685221465fa34ebb86e45ebe06b8f205a5d0271ec2afa63a24a4ea4b820",
+      "bytes": 2031
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run-review/ALIGNMENT-CONTINUITY.json",
+      "sha256": "6bba0e4424d083fdfc8228315a8219bea3b8acf80c8f2234797d04f2c01f81d1",
+      "bytes": 6336
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run-review/MANIFEST.md",
+      "sha256": "bbe52871b6843dacc98a0a69c5b46806b4840ef147b799164c3c99a9b3ea73fc",
+      "bytes": 840
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run-review/SCRIPT-FREEZE.json",
+      "sha256": "2553953f5dc48ab0c7675e6684d99639fc8529ef8b16a3958380e63a27818ea8",
+      "bytes": 763
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run-review/SCRIPT-IDENTITY-CHECKS.json",
+      "sha256": "6607c37691438cab1251a9de292810035e6081b31bc23031b31e9a56301b5724",
+      "bytes": 24417
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run-review/SCRIPT-READINESS.md",
+      "sha256": "abf4b1045115843471eec1636de7a635142955fe321af2806b9f09b8f6bd29bf",
+      "bytes": 5423
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run-review/SOURCE-BOUNDARY.md",
+      "sha256": "c16fe4ad119bee3543307330cf82c8ebff49907db5b0e318be4ed39f8bde209f",
+      "bytes": 7461
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run-review/SOURCE-FREEZE.json",
+      "sha256": "52cecb2371f83bdfa4dde80e2d7f9812c8807fe51c21aa500da384240447b433",
+      "bytes": 850
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run-review/SOURCE-MANIFEST.json",
+      "sha256": "9b552523f560e91b78ad12f85de68a803df514d28f501c5172bba3c138e1b0a5",
+      "bytes": 11518
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-result-review/SOURCE-CHECKLIST.md",
+      "sha256": "d436c78ec3a1b944841c968c77a1d446aaf9e4d39b1cc75c589a9c8a98740157",
+      "bytes": 8086
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-result-review/SOURCE-IDENTITIES.json",
+      "sha256": "ba4db0596adfeff5cfafb1c0afae7b0ff680ae50bb62df7610616741137a8b30",
+      "bytes": 13488
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/attempt-01/capture-receipt.json",
+      "sha256": "8427650562834c4b2acec975dedf9a6baca84ef9529182efe9b854496c2c6d11",
+      "bytes": 3860
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-configured-native-run/attempt-01/STOP-REQUEST.json",
+      "sha256": "286c5bd78206736f87d1a72c9daaa278d3d6009577f3289ffee8f902671b99f2",
+      "bytes": 760
+    }
+  ],
+  "preservedInheritedSourceCount": 19,
+  "inheritedChangelogTailSha256": "2f7c94972bcff87dc0233b36f99eb3b971e11522e5f16d7d97ef906322bebf99",
+  "executionStatusAtDelivery": "operator-stopped; launcher 137, child -9; capture exported; no full replay or financial acceptance",
+  "updatedUtc": "2026-12-02T03:52:56.131748+00:00",
+  "finalReviewStatus": "Prior readiness/data reviews preserved; final delivery/output reviewer interrupted. Closeout checked as documentation by parent; no new independent verdict."
+}
