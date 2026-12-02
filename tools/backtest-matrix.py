@@ -353,6 +353,20 @@ def consumer_evidence(report, plan, cell, resolved=None):
     return evidence
 
 
+def position_counts_match(report):
+    """Reconcile completed-position count separately from preserved exit rows."""
+    trades = report.get('trades')
+    summary = report.get('summary')
+    if not isinstance(trades, list) or not isinstance(summary, dict):
+        return False
+    if any(not isinstance(t, dict) or type(t.get('isPartialClose')) is not bool for t in trades):
+        return False
+    completed = sum(t['isPartialClose'] is False for t in trades)
+    return (type(summary.get('totalTrades')) is int
+            and summary['totalTrades'] == completed
+            and ('totalExitEvents' not in summary or summary['totalExitEvents'] == len(trades)))
+
+
 def run_cell(payload):
     """Execute the real bot in the disposable source tree, never on the host."""
     isolation = require_isolation()
@@ -494,7 +508,7 @@ console.log(JSON.stringify({resolved, fingerprint: s.fingerprint, fees: s.config
         outcome['failure'] = 'runner_incomplete'
     elif report.get('configuration', {}).get('fingerprint') != resolved['fingerprint']:
         outcome['failure'] = 'runner_configuration_identity_mismatch'
-    elif coverage.get('candlesProcessed') != len(payload['candles']) or len(report.get('trades', [])) != summary.get('totalTrades'):
+    elif coverage.get('candlesProcessed') != len(payload['candles']) or not position_counts_match(report):
         outcome['failure'] = 'report_count_mismatch'
     elif outcome['consumerEvidence']['mismatches']:
         outcome['failure'] = 'requested_parameters_differ_from_observed_trade_policy'
@@ -600,7 +614,7 @@ def execute_matrix(plan, candles, output, workers=1):
                     result = failure('worker_report', 'Success requires completed runner execution and coverage')
                 elif not isinstance(result.get('fingerprint'), str) or not result['fingerprint'] or configuration.get('fingerprint') != result['fingerprint']:
                     result = failure('worker_report', 'Success configuration fingerprints must match')
-                elif type(summary.get('totalTrades')) is not int or summary['totalTrades'] != len(trades) or type(coverage.get('candlesProcessed')) is not int or coverage['candlesProcessed'] != len(candles):
+                elif not position_counts_match(report) or type(coverage.get('candlesProcessed')) is not int or coverage['candlesProcessed'] != len(candles):
                     result = failure('worker_report', 'Success report counts do not reconcile')
                 elif result['status'] != ('complete' if trades else 'no_trades'):
                     result = failure('worker_report', 'Success status conflicts with trade count')

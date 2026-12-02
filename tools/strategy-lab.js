@@ -7,6 +7,7 @@ const {
 } = require('./matrix-sweep');
 const {
   assertLabIntegrity,
+  validatePositionResults,
 } = require('./campaign-integrity');
 const { resolveFeeProfile } = require('./fee-profiles');
 
@@ -319,7 +320,7 @@ function applyWorkerReport(dossiers, report, filePath, requiredFeeProfile, optio
   }
   validateWorkerFeeEvidence(filePath, ensureArray(report.trades), requiredFeeProfile);
   const tradesByStrategy = {};
-  for (const trade of ensureArray(report.trades)) {
+  for (const trade of validatePositionResults(report).positions) {
     const strategy = trade.strategyName || trade.strategy || 'unknown';
     if (!tradesByStrategy[strategy]) tradesByStrategy[strategy] = [];
     tradesByStrategy[strategy].push(trade);

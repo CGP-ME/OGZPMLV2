@@ -1,0 +1,46 @@
+{
+  "observedUtc": "2026-12-02T20:02:23.122394+00:00",
+  "operation": "read-only pm2 jlist with allowlisted projection; full environment not recorded",
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 4115641,
+      "status": "online",
+      "startedUtc": "2026-12-01T06:44:35.511000+00:00",
+      "restarts": 0,
+      "launchProfile": null
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 4115642,
+      "status": "online",
+      "startedUtc": "2026-12-01T06:44:35.521000+00:00",
+      "restarts": 0,
+      "launchProfile": null
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 4115643,
+      "status": "online",
+      "startedUtc": "2026-12-01T06:44:35.542000+00:00",
+      "restarts": 0,
+      "launchProfile": null
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 4115645,
+      "status": "online",
+      "startedUtc": "2026-12-01T06:44:35.543000+00:00",
+      "restarts": 0,
+      "launchProfile": "paper"
+    }
+  ],
+  "activatedThisRepair": false,
+  "acceptance": "No live acceptance claimed for the December 2 shared-accounting repair; process status is not behavioral proof",
+  "repairCommits": [
+    "ca0ac40a8cde9abee98c8627c9a627412376e18a 2026-12-02T16:29:15Z fix(backtest): preserve numeric truth in CSV results",
+    "70fc3f6f7929323b6793f5f99b7d5de76128b5e8 2026-12-02T16:26:12Z docs(backtest): prove the Matrix fee comparison",
+    "29bbcf5eb89c43b3d5f2e9eee0d35dbe06ab1f5a 2026-12-02T16:01:48Z fix(accounting): record whole-position net outcomes",
+    "413e658a70d395fb784e8748ba4e508315b17cfc 2026-12-02T15:34:18Z fix(backtest): make stock commissions opt in"
+  ]
+}

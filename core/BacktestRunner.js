@@ -557,8 +557,8 @@ class BacktestRunner {
       // that caused confusion in debugging sessions.
       const trades = this.ctx.backtestRecorder?.trades || [];
       this.assertScopedReportTrades(trades);
-      const winners = trades.filter(t => t.netPnlDollars > 0);
-      const losers = trades.filter(t => t.netPnlDollars < 0);
+      const recorderSummary = this.ctx.backtestRecorder.getSummary();
+      const positionResults = recorderSummary.positionResults;
       const totalPnL = trades.reduce((sum, t) => sum + (t.netPnlDollars || 0), 0);
       // CRIT-08-followup-A: refuse $10K phantom default in backtest report.
       // If backtestRecorder.startingBalance is missing, the final balance and
@@ -581,7 +581,8 @@ class BacktestRunner {
 
       const candlesComplete = inputAdmission.status === 'accepted' && errorCount === 0
         && acceptedCount === expectedCount && processedCount === expectedCount;
-      const executionComplete = candlesComplete && executionFailures.length === 0 && windowEndFailures.length === 0;
+      const executionComplete = candlesComplete && executionFailures.length === 0 && windowEndFailures.length === 0
+        && positionResults.errors.length === 0 && positionResults.pending.length === 0;
       console.log(`\n${executionComplete ? 'BACKTEST PROCESSING COMPLETE' : 'BACKTEST PROCESSING INCOMPLETE'}: ${processedCount}/${expectedCount ?? 'unknown'} candles, ${errorCount} candle errors, ${executionFailures.length} state mutation failures, ${windowEndFailures.length} window-close failures`);
       console.log(`   📊 Candles processed: ${processedCount.toLocaleString()}`);
       console.log(`   ⏱️  Duration: ${totalTime}s`);
@@ -589,7 +590,10 @@ class BacktestRunner {
       console.log(`   ❌ Errors: ${errorCount}`);
       console.log(`   💰 Final Balance: $${finalBalance.toFixed(2)}`);
       console.log(`   📈 Total P&L: $${totalPnL.toFixed(2)} (${totalReturn.toFixed(2)}%)`);
-      console.log(`   📊 Trades: ${trades.length} (${winners.length}W / ${losers.length}L)`);
+      console.log(`   Completed trades: ${recorderSummary.totalTrades ?? 'unavailable'} (${recorderSummary.winners ?? (trades.length === 0 ? 0 : 'unavailable')}W / ${recorderSummary.losers ?? (trades.length === 0 ? 0 : 'unavailable')}L); exit events: ${trades.length}`);
+      if (positionResults.errors.length || positionResults.pending.length) {
+        console.error('Position result reconciliation incomplete:', JSON.stringify({ errors: positionResults.errors, pending: positionResults.pending }));
+      }
 
       // Pattern Learning Summary - Visual proof patterns are being recorded
       if (this.ctx.patternChecker?.getMemoryStats) {
@@ -651,9 +655,6 @@ class BacktestRunner {
       //   only saw finalBalance/totalReturn/totalPnL. Now full metric set (profitFactor, expectancy,
       //   drawdown, streaks, strategy/exit breakdowns) flows into JSON.
       //   `totalReturn` preserved as alias for grid-search-confidence.js:77 back-compat.
-      const recorderSummary = this.ctx.backtestRecorder?.getSummary
-        ? this.ctx.backtestRecorder.getSummary()
-        : {};
       const report = {
         configuration: getConfigurationReceipt(),
         summary: {
@@ -721,10 +722,11 @@ class BacktestRunner {
           complete: candlesComplete,
         },
         metrics: {
-          totalTrades: trades.length,
-          winningTrades: winners.length,
-          losingTrades: losers.length,
-          winRate: trades.length > 0 ? winners.length / trades.length : 0,
+          totalTrades: recorderSummary.totalTrades,
+          totalExitEvents: trades.length,
+          winningTrades: recorderSummary.winners ?? (trades.length === 0 ? 0 : null),
+          losingTrades: recorderSummary.losers ?? (trades.length === 0 ? 0 : null),
+          winRate: recorderSummary.totalTrades === null ? null : recorderSummary.totalTrades > 0 ? recorderSummary.winners / recorderSummary.totalTrades : 0,
           totalPnL: totalPnL
         },
         mtfConfluenceBooster: globalThis.__OGZ_MTF_CONFLUENCE_STATS

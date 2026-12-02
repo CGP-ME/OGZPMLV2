@@ -16,6 +16,7 @@ const fs = require('fs');
 const path = require('path');
 const ConfigLoader = require('../foundation/ConfigLoader');
 const { exitPositionEffectForDirection } = require('./PositionEffect');
+const { collectPositionResults } = require('../public/js/position-results');
 
 class BacktestRecorder {
     static finiteNumberOrNull(value) {
@@ -565,13 +566,18 @@ class BacktestRecorder {
      * Get comprehensive summary statistics
      */
     getSummary() {
+        const positions = collectPositionResults(this.trades);
+        const completed = positions.completed;
+        const positionResults = { errors: positions.errors, pending: positions.pending };
+        if (positions.errors.length) return { totalTrades: null, totalExitEvents: this.trades.length,
+            positionResults, message: 'Position results unavailable: exit records do not reconcile' };
         if (this.trades.length === 0) {
-            return { totalTrades: 0, message: 'No trades recorded' };
+            return { totalTrades: 0, totalExitEvents: 0, positionResults, message: 'No trades recorded' };
         }
 
-        const winners = this.trades.filter(t => t.netPnlDollars > 0);
-        const losers = this.trades.filter(t => t.netPnlDollars < 0);
-        const breakeven = this.trades.filter(t => t.netPnlDollars === 0);
+        const winners = completed.filter(t => t.netPnlDollars > 0);
+        const losers = completed.filter(t => t.netPnlDollars < 0);
+        const breakeven = completed.filter(t => t.netPnlDollars === 0);
 
         const totalPnl = this.trades.reduce((sum, t) => sum + t.netPnlDollars, 0);
         const totalFees = this.trades.reduce((sum, t) => sum + t.feesDollars, 0);
@@ -583,14 +589,14 @@ class BacktestRecorder {
             ? losers.reduce((sum, t) => sum + t.netPnlDollars, 0) / losers.length
             : 0;
 
-        const bestTrade = this.trades.reduce((best, t) =>
-            t.netPnlDollars > best.netPnlDollars ? t : best, this.trades[0]);
-        const worstTrade = this.trades.reduce((worst, t) =>
-            t.netPnlDollars < worst.netPnlDollars ? t : worst, this.trades[0]);
+        const bestTrade = completed.reduce((best, t) =>
+            t.netPnlDollars > best.netPnlDollars ? t : best, completed[0]);
+        const worstTrade = completed.reduce((worst, t) =>
+            t.netPnlDollars < worst.netPnlDollars ? t : worst, completed[0]);
 
-        // Strategy breakdown
+        // Strategy breakdown counts completed positions.
         const strategyStats = {};
-        this.trades.forEach(t => {
+        completed.forEach(t => {
             if (!strategyStats[t.strategyName]) {
                 strategyStats[t.strategyName] = { wins: 0, losses: 0, pnl: 0, count: 0 };
             }
@@ -615,7 +621,7 @@ class BacktestRecorder {
         let maxLosingStreak = 0;
         let currentWinningStreak = 0;
         let maxWinningStreak = 0;
-        this.trades.forEach(t => {
+        completed.forEach(t => {
             if (t.netPnlDollars < 0) {
                 currentLosingStreak++;
                 currentWinningStreak = 0;
@@ -629,11 +635,13 @@ class BacktestRecorder {
 
         return {
             // Core metrics
-            totalTrades: this.trades.length,
+            totalTrades: completed.length,
+            totalExitEvents: this.trades.length,
+            positionResults,
             winners: winners.length,
             losers: losers.length,
             breakeven: breakeven.length,
-            winRate: (winners.length / this.trades.length * 100).toFixed(1),
+            winRate: (completed.length ? winners.length / completed.length * 100 : 0).toFixed(1),
 
             // P&L
             startingBalance: this.startingBalance,
@@ -658,23 +666,23 @@ class BacktestRecorder {
             profitFactor: losers.length > 0
                 ? (winners.reduce((sum, t) => sum + t.netPnlDollars, 0) / Math.abs(losers.reduce((sum, t) => sum + t.netPnlDollars, 0))).toFixed(2)
                 : 'N/A',
-            expectancy: this.trades.length > 0
-                ? (((winners.length / this.trades.length) * avgWinner) + ((losers.length / this.trades.length) * avgLoser)).toFixed(2)
+            expectancy: completed.length > 0
+                ? (((winners.length / completed.length) * avgWinner) + ((losers.length / completed.length) * avgLoser)).toFixed(2)
                 : '0.00',
             maxLosingStreak,
             maxWinningStreak,
 
             // Extremes
-            bestTrade: {
+            bestTrade: bestTrade ? {
                 number: bestTrade.tradeNumber,
                 strategy: bestTrade.strategyName,
                 pnl: bestTrade.netPnlDollars.toFixed(2)
-            },
-            worstTrade: {
+            } : null,
+            worstTrade: worstTrade ? {
                 number: worstTrade.tradeNumber,
                 strategy: worstTrade.strategyName,
                 pnl: worstTrade.netPnlDollars.toFixed(2)
-            },
+            } : null,
 
             // Breakdowns
             strategyStats,
@@ -688,13 +696,17 @@ class BacktestRecorder {
     printSummary() {
         const s = this.getSummary();
 
+        if (s.totalTrades === null) {
+            console.error('BACKTEST SUMMARY unavailable:', JSON.stringify(s.positionResults.errors));
+            return;
+        }
         if (s.totalTrades === 0) {
-            console.log('\n📊 BACKTEST SUMMARY: No trades recorded');
+            console.log(`BACKTEST SUMMARY: No completed positions; ${s.totalExitEvents} exit events`);
             return;
         }
 
         console.log('\n' + '═'.repeat(60));
-        console.log('📊 BACKTEST SUMMARY (after 0.52% round-trip fees)');
+        console.log('BACKTEST SUMMARY (recorded fees; completed-position statistics)');
         console.log('═'.repeat(60));
 
         console.log(`\n💰 ACCOUNT:`);
@@ -704,7 +716,7 @@ class BacktestRecorder {
         console.log(`   Total Fees Paid:   $${s.totalFeesPaid.toFixed(2)}`);
 
         console.log(`\n📈 PERFORMANCE:`);
-        console.log(`   Total Trades:      ${s.totalTrades}`);
+        console.log(`   Completed Trades:  ${s.totalTrades} (${s.totalExitEvents} exit events)`);
         console.log(`   Win Rate:          ${s.winRate}% (${s.winners}W / ${s.losers}L)`);
         console.log(`   Avg Winner:        +$${s.avgWinnerDollars.toFixed(2)} (+${s.avgWinnerPercent}%)`);
         console.log(`   Avg Loser:         $${s.avgLoserDollars.toFixed(2)} (${s.avgLoserPercent}%)`);
@@ -726,7 +738,7 @@ class BacktestRecorder {
 
         console.log(`\n🚪 BY EXIT REASON:`);
         Object.entries(s.exitStats).forEach(([reason, stats]) => {
-            console.log(`   ${reason}: ${stats.count} trades | ${stats.pnl >= 0 ? '+' : ''}$${stats.pnl.toFixed(2)}`);
+            console.log(`   ${reason}: ${stats.count} exit events | ${stats.pnl >= 0 ? '+' : ''}$${stats.pnl.toFixed(2)}`);
         });
 
         console.log('\n' + '═'.repeat(60));

@@ -1,0 +1,38 @@
+Trade #1: CandlePattern LONG | +$58.80 (+9.80%) | Balance: $10058.80 UP
+Trade #2: CandlePattern LONG | +$9.10 (+4.55%) | Balance: $10067.90 UP
+Trade #3: CandlePattern LONG | $-20.90 (-10.45%) | Balance: $10047.00 DOWN
+Trade #4: CandlePattern SHORT | $-61.20 (-10.20%) | Balance: $9985.80 DOWN
+Trade #5: CandlePattern SHORT | +$9.10 (+4.55%) | Balance: $9994.90 UP
+Trade #6: CandlePattern SHORT | +$19.10 (+9.55%) | Balance: $10014.00 UP
+Trade #7: CandlePattern LONG | $-0.50 (-0.05%) | Balance: $10013.50 DOWN
+Trade #8: CandlePattern LONG | +$0.00 (+0.00%) | Balance: $10013.50 UP
+[helper isolation] disposable source snapshot; host runtime, credentials and network excluded
+node:assert:150
+  throw new AssertionError(obj);
+  ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
++ actual - expected
+
++ 7.500000000000001
+- 7.5
+     ^
+
+    at Object.<anonymous> (/opt/ogzprime/OGZPMLV2/ogz-meta/inbox/codex/2026-12-02/backtester-position-counts/fixtures/position-counts.cjs:45:8)
+    at Module._compile (node:internal/modules/cjs/loader:1705:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1838:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Module._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 7.500000000000001,
+  expected: 7.5,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v22.22.1

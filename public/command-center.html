@@ -149,6 +149,7 @@
     </div>
   </div>
 
+  <script src="/js/position-results.js"></script>
   <script>
     const C = { gold: '#FFB800', red: '#FF2D2D', green: '#00E676', text: '#D4C9A8', textDim: '#665E45', textMid: '#998F6E', white: '#F0E8D0' };
     const fmt = (n, d = 2) => n == null || !Number.isFinite(Number(n)) ? 'N/A' : Number(n).toFixed(d);
@@ -494,7 +495,14 @@
           holdMins: r.hold_time_minutes,
         };
       });
-      return buildMetrics(trades, 'OGZPrime Backtest');
+      const positionResults = collectPositionResults(trades.map(t => ({ ...t,
+        entryPrice: t.entry, netPnlDollars: t.pnl, feesDollars: t.fees, strategyName: t.strategy })));
+      if (positionResults.errors.length) return {
+        importError: `Position result error: ${positionResults.errors.map(e => `row ${e.row}: ${e.code}`).join('; ')}. No rows were imported.`
+      };
+      const positions = positionResults.completed.map(t => ({ ...t, pnl: t.netPnlDollars,
+        pnlPct: t.netPnlPercent, fees: t.feesDollars, sizeUsd: t.size }));
+      return buildMetrics(trades, 'OGZPrime Backtest', { positions, pending: positionResults.pending });
     }
 
     function processTradingView(rows) {
@@ -575,10 +583,11 @@
       };
     }
 
-    function buildMetrics(trades, source) {
+    function buildMetrics(trades, source, positionResults = null) {
       if (!trades.length) return null;
       const entryDates = source === 'OGZPrime Backtest' ? nativeEntryDateBounds(trades) : null;
-      const winners = trades.filter(t => t.pnl > 0), losers = trades.filter(t => t.pnl <= 0);
+      const observations = positionResults ? positionResults.positions : trades;
+      const winners = observations.filter(t => t.pnl > 0), losers = observations.filter(t => t.pnl < 0);
       const grossW = winners.reduce((s, t) => s + t.pnl, 0);
       const grossL = Math.abs(losers.reduce((s, t) => s + t.pnl, 0));
       const ratio = grossL > 0 ? grossW / grossL : null;
@@ -600,9 +609,9 @@
         eq.push({ trade: t.id, equity: runBal, pnl: t.pnl });
       }
       let ws = 0, ls = 0, maxWs = 0, maxLs = 0;
-      for (const t of trades) {
+      for (const t of observations) {
         if (t.pnl > 0) { ws++; ls = 0; if (ws > maxWs) maxWs = ws; }
-        else { ls++; ws = 0; if (ls > maxLs) maxLs = ls; }
+        else if (t.pnl < 0) { ls++; ws = 0; if (ls > maxLs) maxLs = ls; }
       }
       const exitMap = {};
       for (const t of trades) {
@@ -620,8 +629,11 @@
           endDate: entryDates ? entryDates.endDate : trades[trades.length - 1].date,
           startBalance: startBal, finalBalance: endBal,
           netPnL: totalPnl, netPnLPct: startBal > 0 ? (totalPnl / startBal) * 100 : 0,
-          totalTrades: trades.length, winners: winners.length, losers: losers.length,
-          winRate: trades.length > 0 ? (winners.length / trades.length) * 100 : 0,
+          totalTrades: observations.length, winners: winners.length, losers: losers.length,
+          breakeven: observations.filter(t => t.pnl === 0).length,
+          ...(positionResults ? { population: 'completed_positions', totalExitEvents: trades.length,
+            pendingPositions: positionResults.pending.length } : {}),
+          winRate: observations.length > 0 ? (winners.length / observations.length) * 100 : 0,
           profitFactor,
           avgWin: winners.length > 0 ? grossW / winners.length : 0,
           avgLoss: losers.length > 0 ? -(grossL / losers.length) : 0,
@@ -629,6 +641,7 @@
           totalFees: trades.reduce((s, t) => s + (t.fees || 0), 0),
         },
         equityCurve: eq, exitBreakdown, trades,
+        ...(positionResults ? { positionTrades: observations, pendingPositions: positionResults.pending } : {}),
       };
     }
 
@@ -652,7 +665,7 @@
       return `
         <div class="metric-card"><div class="metric-label">Net P&L</div><div class="metric-value mono" style="color:${pnlClr}">${fmtUsd(s.netPnL)}</div><div class="metric-sub">${fmtPct(s.netPnLPct)}</div></div>
         <div class="metric-card"><div class="metric-label">Profit Factor</div><div class="metric-value mono" style="color:${pfClr}">${formatProfitFactor(s.profitFactor)}</div><div class="metric-sub">${s.winners}W / ${s.losers}L</div></div>
-        <div class="metric-card"><div class="metric-label">Win Rate</div><div class="metric-value mono" style="color:${s.winRate >= 50 ? C.green : C.gold}">${fmt(s.winRate, 1)}%</div><div class="metric-sub">${s.totalTrades} trades</div></div>
+        <div class="metric-card"><div class="metric-label">Win Rate</div><div class="metric-value mono" style="color:${s.winRate >= 50 ? C.green : C.gold}">${fmt(s.winRate, 1)}%</div><div class="metric-sub">${s.totalTrades} ${s.population === 'completed_positions' ? `completed positions · ${s.totalExitEvents} exit events · ${s.pendingPositions} pending` : 'trades'}</div></div>
         <div class="metric-card"><div class="metric-label">Max Drawdown</div><div class="metric-value mono" style="color:${C.red}">${fmt(s.maxDrawdownPct, 1)}%</div></div>
         <div class="metric-card"><div class="metric-label">Avg Win</div><div class="metric-value mono" style="color:${C.green}">${fmtUsd(s.avgWin)}</div></div>
         <div class="metric-card"><div class="metric-label">Avg Loss</div><div class="metric-value mono" style="color:${C.red}">$${fmt(Math.abs(s.avgLoss))}</div></div>
@@ -769,7 +782,7 @@
 
     function renderOverview(data) {
       const { summary: s, equityCurve, exitBreakdown } = data;
-      const exitBar = exitBreakdown.map(d => `<div style="width:${(d.count / s.totalTrades) * 100}%;background:${d.color}"></div>`).join('');
+      const exitBar = exitBreakdown.map(d => `<div style="width:${(d.count / (s.totalExitEvents ?? s.totalTrades)) * 100}%;background:${d.color}"></div>`).join('');
       const exitItems = exitBreakdown.map(d => `
         <div class="exit-item"><div><span class="exit-dot" style="background:${d.color}"></span><span style="color:${C.textMid}">${d.reason.replace(/_/g, ' ')}</span></div>
         <span class="mono" style="color:${d.pnl >= 0 ? C.green : C.red}">${d.count} · ${fmtUsd(d.pnl)}</span></div>
@@ -854,7 +867,7 @@
 
       // Relabel the middle tab for matrix sweeps ("Trades" → "Configs")
       const tradesTab = document.querySelector('.tab[data-tab="trades"]');
-      if (tradesTab) tradesTab.textContent = isMatrix ? 'Configs' : 'Trades';
+      if (tradesTab) tradesTab.textContent = isMatrix ? 'Configs' : isNative ? 'Exit events' : 'Trades';
       const analysisTab = document.querySelector('.tab[data-tab="analysis"]');
       if (analysisTab) analysisTab.style.display = isMatrix ? 'none' : '';
 
@@ -874,7 +887,7 @@
           : renderTrades(data.trades, tradePage, isNative ? (entryDates ? 'Entry date (UTC)' : 'Date (as stored)') : 'Date');
       }
       if (tab === 'analysis' && !isMatrix) {
-        document.getElementById('tab-analysis').innerHTML = renderAnalysis(data.trades);
+        document.getElementById('tab-analysis').innerHTML = renderAnalysis(data.positionTrades ?? data.trades);
       }
     }
 

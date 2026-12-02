@@ -1,0 +1,143 @@
+{
+  "files": [
+    {
+      "path": "config/internals.json",
+      "originalSha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "currentSha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "verifiedAfterSubtractingOwnCommits": [],
+      "status": "preserved; excluded from this repair delivery"
+    },
+    {
+      "path": "config/settings.json",
+      "originalSha256": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae",
+      "currentSha256": "7d014269e1f92655fbd58eb22879704549eec1346103ceef5c074ec8d9b92a83",
+      "verifiedAfterSubtractingOwnCommits": [
+        "413e658a"
+      ],
+      "status": "preserved; excluded from this repair delivery"
+    },
+    {
+      "path": "core/ExitContractManager.js",
+      "originalSha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+      "currentSha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+      "verifiedAfterSubtractingOwnCommits": [],
+      "status": "preserved; excluded from this repair delivery"
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "originalSha256": "522df41fd0ec9aef33b551ffce097dd764251edb51ada42fb41c14ec6418be91",
+      "currentSha256": "522df41fd0ec9aef33b551ffce097dd764251edb51ada42fb41c14ec6418be91",
+      "verifiedAfterSubtractingOwnCommits": [],
+      "status": "preserved; excluded from this repair delivery"
+    },
+    {
+      "path": "core/StateManager.js",
+      "originalSha256": "94d1c878d1f1dc1e72f4474b344428faf405ac130aa88bb2022818b485a1fd28",
+      "currentSha256": "4dfea14ea7fe4428f20a33de5ac53680c1086f0c58c682ec87b5a75a430baa3a",
+      "verifiedAfterSubtractingOwnCommits": [
+        "29bbcf5e"
+      ],
+      "status": "preserved; excluded from this repair delivery"
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "originalSha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+      "currentSha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+      "verifiedAfterSubtractingOwnCommits": [],
+      "status": "preserved; excluded from this repair delivery"
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "originalSha256": "80b2458a86a02685ff6206b981fde1cf5576699fbed3fd4d15ff75ae2488f5e7",
+      "currentSha256": "80b2458a86a02685ff6206b981fde1cf5576699fbed3fd4d15ff75ae2488f5e7",
+      "verifiedAfterSubtractingOwnCommits": [],
+      "status": "preserved; excluded from this repair delivery"
+    },
+    {
+      "path": "core/dto/DecisionLedgerSchema.js",
+      "originalSha256": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+      "currentSha256": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+      "verifiedAfterSubtractingOwnCommits": [],
+      "status": "preserved; excluded from this repair delivery"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "originalSha256": "9b6c17b32d32b958b1832704fb96788e471d9f8e1aa9ddb60493fc51048f50eb",
+      "currentSha256": "9b6c17b32d32b958b1832704fb96788e471d9f8e1aa9ddb60493fc51048f50eb",
+      "verifiedAfterSubtractingOwnCommits": [],
+      "status": "preserved; excluded from this repair delivery"
+    },
+    {
+      "path": "modules/DonchianBreakout.js",
+      "originalSha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+      "currentSha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+      "verifiedAfterSubtractingOwnCommits": [],
+      "status": "preserved; excluded from this repair delivery"
+    },
+    {
+      "path": "modules/EMATrendRetest.js",
+      "originalSha256": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3",
+      "currentSha256": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3",
+      "verifiedAfterSubtractingOwnCommits": [],
+      "status": "preserved; excluded from this repair delivery"
+    },
+    {
+      "path": "modules/PropSafeEMAPullback.js",
+      "originalSha256": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1",
+      "currentSha256": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1",
+      "verifiedAfterSubtractingOwnCommits": [],
+      "status": "preserved; excluded from this repair delivery"
+    },
+    {
+      "path": "modules/RSI2MeanReversion.js",
+      "originalSha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+      "currentSha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+      "verifiedAfterSubtractingOwnCommits": [],
+      "status": "preserved; excluded from this repair delivery"
+    },
+    {
+      "path": "modules/TimeSeriesMomentum.js",
+      "originalSha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+      "currentSha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+      "verifiedAfterSubtractingOwnCommits": [],
+      "status": "preserved; excluded from this repair delivery"
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "originalSha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "currentSha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "verifiedAfterSubtractingOwnCommits": [],
+      "status": "preserved; excluded from this repair delivery"
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "originalSha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "currentSha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "verifiedAfterSubtractingOwnCommits": [],
+      "status": "preserved; excluded from this repair delivery"
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "originalSha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "currentSha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "verifiedAfterSubtractingOwnCommits": [],
+      "status": "preserved; excluded from this repair delivery"
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "originalSha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "currentSha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "verifiedAfterSubtractingOwnCommits": [],
+      "status": "preserved; excluded from this repair delivery"
+    },
+    {
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "originalSha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+      "currentSha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+      "verifiedAfterSubtractingOwnCommits": [],
+      "status": "preserved; excluded from this repair delivery"
+    }
+  ],
+  "inheritedChangelogTailSha256": "2f7c94972bcff87dc0233b36f99eb3b971e11522e5f16d7d97ef906322bebf99",
+  "allPreserved": true
+}

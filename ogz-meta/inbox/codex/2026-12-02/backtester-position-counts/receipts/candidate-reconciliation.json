@@ -1,0 +1,2500 @@
+{
+  "sourceTree": "d1fc5926d01fd1c57afd04d514f92c9771903d3e",
+  "baseCommit": "ca0ac40a8cde9abee98c8627c9a627412376e18a",
+  "verifiedFileCount": 853,
+  "candidateSourceManifestSha256": "00004147eb4137258992d629eedcbc33ac21e9264b11d8cab4fd6cfd1d274fed",
+  "restoredInsideDisposableSnapshotOnly": [
+    "config/internals.json",
+    "config/settings.json",
+    "core/ExitContractManager.js",
+    "core/OrderExecutor.js",
+    "core/StateManager.js",
+    "core/StrategyOrchestrator.js",
+    "core/TradingLoop.js",
+    "core/dto/DecisionLedgerSchema.js",
+    "foundation/ConfigLoader.js",
+    "modules/DonchianBreakout.js",
+    "modules/EMATrendRetest.js",
+    "modules/PropSafeEMAPullback.js",
+    "modules/RSI2MeanReversion.js",
+    "modules/TimeSeriesMomentum.js",
+    "ogzprime-ssl-server.js",
+    "test/mercury-astra-challenger.test.js",
+    "test/session-router-fail-safe.test.js",
+    "test/trade-replay-capture-contract.test.js",
+    "trai_brain/mercury-bridge/react-loop.js",
+    "CHANGELOG.md"
+  ],
+  "candidateReportSha256": "6fc37f4ba32ec0bb71248ba88698eff440964804113bb257f1e821a733f009f4",
+  "sourceReport": "ogz-meta/inbox/codex/2026-12-02/backtester-position-counts/candidate-run/generated/run/reports/runs/1796242090007-18-working-lifecycle-two-sessions-02-859be819-e7b9-4932-a624-cae2864869b6/report-native-streams.json",
+  "executionCapture": {
+    "launcherExit": 0,
+    "elapsedSeconds": 80.25647044181824,
+    "extractionError": null,
+    "fixture": {
+      "sourceCommit": "ca0ac40a8cde9abee98c8627c9a627412376e18a",
+      "childArgv": [
+        "node",
+        "run-empire-v2.js"
+      ],
+      "childStarted": true,
+      "childExit": 0,
+      "fixtureError": null,
+      "archiveError": null,
+      "stdoutStart": 0,
+      "stderrStart": 94,
+      "stdoutEnd": 16235,
+      "stderrEnd": 313206,
+      "archiveStart": 16235,
+      "archiveEnd": 1624374,
+      "fixtureExit": 0
+    },
+    "files": [
+      {
+        "path": "capture-inputs.json",
+        "bytes": 15469,
+        "sha256": "79f1e1881f278b833e90efc9171b94de16852803e607c7d9aa3f9e7dfbdf570f"
+      },
+      {
+        "path": "child.stderr",
+        "bytes": 313112,
+        "sha256": "7fabb44cd9e40bf8a2a1f44ad0ab3b1a7dc773b3feef900fe4e5bd2c1787f7ea"
+      },
+      {
+        "path": "child.stdout",
+        "bytes": 16235,
+        "sha256": "55269c45b0770b41dba719d3990438bbae4a0516d5879e2ba919948f2d91e4ef"
+      },
+      {
+        "path": "generated/run/fixture-receipt.json",
+        "bytes": 323,
+        "sha256": "ef4742ca3c790d55bcef1402979a71f7c35cfd85a4f836dc8e980f17788b2523"
+      },
+      {
+        "path": "generated/run/input-verification.json",
+        "bytes": 26963,
+        "sha256": "128008ef4ec71c96740adbf3c4cceb35468e7e971efe19870aa6c0e30359d98c"
+      },
+      {
+        "path": "generated/run/isolation-guard.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "generated/run/isolation-guard.stdout",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "generated/run/position-counts.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "generated/run/position-counts.stdout",
+        "bytes": 26143,
+        "sha256": "a3b5e8fc3508d2e6f54e6fbb0fb086e1043ece642ccbb85ed05e3e593a023ffb"
+      },
+      {
+        "path": "generated/run/reports/ledger/autopsy_2026-12-02.jsonl",
+        "bytes": 23221766,
+        "sha256": "2bbf8187e7477c4ca14ef511ff457b6a69c4b2b0c0543dc118ff5769378b84f7"
+      },
+      {
+        "path": "generated/run/reports/ledger/decisions_2026-12-02.jsonl",
+        "bytes": 804305,
+        "sha256": "93074a48c8e61b64f2d0ddcbf614dc98deb188088f66db00333c558663d889b2"
+      },
+      {
+        "path": "generated/run/reports/runs/1796242090007-18-working-lifecycle-two-sessions-02-859be819-e7b9-4932-a624-cae2864869b6/report-native-streams.json",
+        "bytes": 1028051,
+        "sha256": "6fc37f4ba32ec0bb71248ba88698eff440964804113bb257f1e821a733f009f4"
+      },
+      {
+        "path": "generated/run/reports/runs/1796242090007-18-working-lifecycle-two-sessions-02-859be819-e7b9-4932-a624-cae2864869b6/trades.csv",
+        "bytes": 57529,
+        "sha256": "402b96727296c822250d604adf941f6391ae2813de750e6e5d6d47e35f7641b6"
+      },
+      {
+        "path": "generated/run/run-descriptor.json",
+        "bytes": 10984,
+        "sha256": "cd120434f401bf4ddd6921634820d4419b6b27dbc3398768a0e8ce95caca7ef8"
+      },
+      {
+        "path": "generated/run/source-verification.json",
+        "bytes": 127728,
+        "sha256": "6ec6261208f16ce867d4d15cd56fc5eed1f4a7fc4e4a10606d1640c746369d59"
+      },
+      {
+        "path": "generated/run/state/runtime-audit/fatal-events.jsonl",
+        "bytes": 806,
+        "sha256": "41030809624edd5e2941d47aa3858132fcc9ec51b5e9a17ae4d851358b9dc19a"
+      },
+      {
+        "path": "generated/workspace/logs/metrics.json",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "generated/workspace/logs/telemetry.jsonl",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "generated/workspace/trai_brain/trai_journal.jsonl",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "generated.tar.gz",
+        "bytes": 1608139,
+        "sha256": "a97c5524d0557f1ca86e1c0d73b1c6d69f585bf6fee6a70742cce505df8de526"
+      },
+      {
+        "path": "launcher.stderr",
+        "bytes": 94,
+        "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+      },
+      {
+        "path": "transport.stderr",
+        "bytes": 313539,
+        "sha256": "8ad3c1af6af7861de9e2a3b9f1af34d9e6cd010a218c7e0892c46d0eeeb42208"
+      },
+      {
+        "path": "transport.stdout",
+        "bytes": 1624374,
+        "sha256": "d0c6e04ad0edaa634fc3ad813a1b3a43af81c3a67517236f793a921b4cf78b17"
+      }
+    ]
+  },
+  "summary": {
+    "totalTrades": 83,
+    "totalExitEvents": 83,
+    "positionResults": {
+      "errors": [],
+      "pending": []
+    },
+    "winners": 38,
+    "losers": 45,
+    "breakeven": 0,
+    "winRate": "45.8",
+    "startingBalance": 10000,
+    "finalBalance": 10111.340300000002,
+    "netPnlDollars": 111.34030000000226,
+    "netPnlPercent": "1.11",
+    "totalFeesPaid": 0,
+    "avgWinnerDollars": 4.6040118421052965,
+    "avgLoserDollars": -1.4136033333333102,
+    "avgWinnerPercent": "1.86",
+    "avgLoserPercent": "-0.79",
+    "maxDrawdownPercent": "0.41",
+    "maxDrawdownDollars": "41.25",
+    "profitFactor": "2.75",
+    "expectancy": "1.34",
+    "maxLosingStreak": 13,
+    "maxWinningStreak": 12,
+    "bestTrade": {
+      "number": 63,
+      "strategy": "DonchianBreakout",
+      "pnl": "29.97"
+    },
+    "worstTrade": {
+      "number": 46,
+      "strategy": "TimeSeriesMomentum",
+      "pnl": "-4.12"
+    },
+    "strategyStats": {
+      "CandlePattern": {
+        "wins": 16,
+        "losses": 30,
+        "pnl": -22.84569499999882,
+        "count": 46
+      },
+      "OpeningRangeBreakout": {
+        "wins": 1,
+        "losses": 1,
+        "pnl": -0.3555149999999756,
+        "count": 2
+      },
+      "DonchianBreakout": {
+        "wins": 3,
+        "losses": 5,
+        "pnl": 61.767895000000195,
+        "count": 8
+      },
+      "BreakRetest": {
+        "wins": 0,
+        "losses": 1,
+        "pnl": -2.296329999999955,
+        "count": 1
+      },
+      "NoWickImbalance": {
+        "wins": 1,
+        "losses": 1,
+        "pnl": 0.36630000000001894,
+        "count": 2
+      },
+      "PropSafeEMAPullback": {
+        "wins": 6,
+        "losses": 3,
+        "pnl": 22.773147500000373,
+        "count": 9
+      },
+      "TimeSeriesMomentum": {
+        "wins": 6,
+        "losses": 2,
+        "pnl": 30.068542500000113,
+        "count": 8
+      },
+      "EMATrendRetest": {
+        "wins": 3,
+        "losses": 2,
+        "pnl": 18.314335000000177,
+        "count": 5
+      },
+      "RSI2MeanReversion": {
+        "wins": 2,
+        "losses": 0,
+        "pnl": 3.5476200000001477,
+        "count": 2
+      }
+    },
+    "exitStats": {
+      "trailing_stop": {
+        "count": 18,
+        "pnl": 40.8363650000004
+      },
+      "stop_loss": {
+        "count": 31,
+        "pnl": -58.69373499999929
+      },
+      "invalidation": {
+        "count": 6,
+        "pnl": 2.17748500000018
+      },
+      "take_profit": {
+        "count": 12,
+        "pnl": 47.98488000000041
+      },
+      "max_hold_winner": {
+        "count": 7,
+        "pnl": 17.54664250000027
+      },
+      "max_hold_loser": {
+        "count": 4,
+        "pnl": -2.126367499999869
+      },
+      "channel_trail": {
+        "count": 2,
+        "pnl": 53.84130000000019
+      },
+      "BACKTEST_END_CLOSE": {
+        "count": 3,
+        "pnl": 9.773730000000008
+      }
+    },
+    "initialBalance": 10000,
+    "totalReturn": 1.113403000000024,
+    "totalPnL": 111.34030000000226,
+    "duration": "76.5s",
+    "candlesProcessed": 4831,
+    "candlesAttempted": 4831,
+    "candlesAccepted": 4831,
+    "candlesRejected": 0,
+    "inputErrors": 0,
+    "errors": 0,
+    "executionErrors": 0,
+    "windowEndErrors": 0,
+    "executionComplete": true
+  },
+  "metrics": {
+    "totalTrades": 83,
+    "totalExitEvents": 83,
+    "winningTrades": 38,
+    "losingTrades": 45,
+    "winRate": 0.4578313253012048,
+    "totalPnL": 111.34030000000226
+  },
+  "rowArithmeticReconciled": 83,
+  "decisionOutcomesReconciled": 83,
+  "positionCountProbePassed": true,
+  "symbolCounts": {
+    "MARA": 38,
+    "RIOT": 31,
+    "NVDA": 14
+  },
+  "directionCounts": {
+    "long": 66,
+    "short": 17
+  },
+  "entryFrameCounts": {
+    "1m": 30,
+    "5m": 37,
+    "15m": 16
+  },
+  "windowEndCloseCount": 3,
+  "windowEndFailureCount": 0,
+  "noRemainingPositionsBasis": "BacktestRunner.js reads stateManager.getAllTrades after closing exhausted symbols and records replay_ended_with_open_positions when nonempty; no such failure was reported. windowEndPositions contains close records, not retained positions.",
+  "wholeBacktesterAccepted": false,
+  "blockingFinding": "The exact candidate retains the base same-symbol guard that rejects opposite-direction trades but permits concurrent same-direction trades. The working checkout contains an uncommitted correction; it is excluded from this reporting repair.",
+  "overlapPairCount": 68,
+  "overlaps": [
+    {
+      "symbol": "MARA",
+      "first": {
+        "tradeId": "SIM_1796242014116_8vhncc",
+        "direction": "long",
+        "strategyName": "CandlePattern",
+        "entryTime": "2025-01-02T14:47:00.000Z",
+        "exitTime": "2025-01-02T14:53:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242014200_2v1xzv",
+        "direction": "long",
+        "strategyName": "OpeningRangeBreakout",
+        "entryTime": "2025-01-02T14:48:00.000Z",
+        "exitTime": "2025-01-02T14:57:00.000Z"
+      }
+    },
+    {
+      "symbol": "MARA",
+      "first": {
+        "tradeId": "SIM_1796242014200_2v1xzv",
+        "direction": "long",
+        "strategyName": "OpeningRangeBreakout",
+        "entryTime": "2025-01-02T14:48:00.000Z",
+        "exitTime": "2025-01-02T14:57:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242014599_ok3di3",
+        "direction": "long",
+        "strategyName": "CandlePattern",
+        "entryTime": "2025-01-02T14:55:00.000Z",
+        "exitTime": "2025-01-02T14:59:00.000Z"
+      }
+    },
+    {
+      "symbol": "RIOT",
+      "first": {
+        "tradeId": "SIM_1796242014220_og3scb",
+        "direction": "long",
+        "strategyName": "OpeningRangeBreakout",
+        "entryTime": "2025-01-02T14:48:00.000Z",
+        "exitTime": "2025-01-02T14:57:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242014345_urmc17",
+        "direction": "long",
+        "strategyName": "DonchianBreakout",
+        "entryTime": "2025-01-02T14:50:00.000Z",
+        "exitTime": "2025-01-02T14:59:00.000Z"
+      }
+    },
+    {
+      "symbol": "RIOT",
+      "first": {
+        "tradeId": "SIM_1796242014220_og3scb",
+        "direction": "long",
+        "strategyName": "OpeningRangeBreakout",
+        "entryTime": "2025-01-02T14:48:00.000Z",
+        "exitTime": "2025-01-02T14:57:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242014621_9hiuj8",
+        "direction": "long",
+        "strategyName": "CandlePattern",
+        "entryTime": "2025-01-02T14:55:00.000Z",
+        "exitTime": "2025-01-02T15:00:00.000Z"
+      }
+    },
+    {
+      "symbol": "RIOT",
+      "first": {
+        "tradeId": "SIM_1796242014345_urmc17",
+        "direction": "long",
+        "strategyName": "DonchianBreakout",
+        "entryTime": "2025-01-02T14:50:00.000Z",
+        "exitTime": "2025-01-02T14:59:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242014621_9hiuj8",
+        "direction": "long",
+        "strategyName": "CandlePattern",
+        "entryTime": "2025-01-02T14:55:00.000Z",
+        "exitTime": "2025-01-02T15:00:00.000Z"
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "first": {
+        "tradeId": "SIM_1796242020234_st3k53",
+        "direction": "long",
+        "strategyName": "DonchianBreakout",
+        "entryTime": "2025-01-02T17:05:00.000Z",
+        "exitTime": "2025-01-02T17:06:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242019904_96rhqb",
+        "direction": "long",
+        "strategyName": "BreakRetest",
+        "entryTime": "2025-01-02T17:00:00.000Z",
+        "exitTime": "2025-01-02T17:27:00.000Z"
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "first": {
+        "tradeId": "SIM_1796242020234_st3k53",
+        "direction": "long",
+        "strategyName": "DonchianBreakout",
+        "entryTime": "2025-01-02T17:05:00.000Z",
+        "exitTime": "2025-01-02T17:06:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242019370_xt0qfo",
+        "direction": "long",
+        "strategyName": "CandlePattern",
+        "entryTime": "2025-01-02T16:50:00.000Z",
+        "exitTime": "2025-01-02T17:28:00.000Z"
+      }
+    },
+    {
+      "symbol": "RIOT",
+      "first": {
+        "tradeId": "SIM_1796242021159_5n6b4e",
+        "direction": "long",
+        "strategyName": "DonchianBreakout",
+        "entryTime": "2025-01-02T17:20:00.000Z",
+        "exitTime": "2025-01-02T17:21:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242020266_wdrrts",
+        "direction": "long",
+        "strategyName": "NoWickImbalance",
+        "entryTime": "2025-01-02T17:05:00.000Z",
+        "exitTime": "2025-01-02T17:50:00.000Z"
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "first": {
+        "tradeId": "SIM_1796242019904_96rhqb",
+        "direction": "long",
+        "strategyName": "BreakRetest",
+        "entryTime": "2025-01-02T17:00:00.000Z",
+        "exitTime": "2025-01-02T17:27:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242019370_xt0qfo",
+        "direction": "long",
+        "strategyName": "CandlePattern",
+        "entryTime": "2025-01-02T16:50:00.000Z",
+        "exitTime": "2025-01-02T17:28:00.000Z"
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "first": {
+        "tradeId": "SIM_1796242038602_6epgup",
+        "direction": "long",
+        "strategyName": "CandlePattern",
+        "entryTime": "2025-01-03T14:30:00.000Z",
+        "exitTime": "2025-01-03T14:33:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242038497_mzypts",
+        "direction": "long",
+        "strategyName": "DonchianBreakout",
+        "entryTime": "2025-01-03T13:45:00.000Z",
+        "exitTime": "2025-01-04T05:00:00.000Z"
+      }
+    },
+    {
+      "symbol": "MARA",
+      "first": {
+        "tradeId": "SIM_1796242039382_apva4i",
+        "direction": "long",
+        "strategyName": "CandlePattern",
+        "entryTime": "2025-01-03T14:38:00.000Z",
+        "exitTime": "2025-01-03T14:40:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242039205_pt5kss",
+        "direction": "long",
+        "strategyName": "TimeSeriesMomentum",
+        "entryTime": "2025-01-03T14:36:00.000Z",
+        "exitTime": "2025-01-03T14:48:00.000Z"
+      }
+    },
+    {
+      "symbol": "MARA",
+      "first": {
+        "tradeId": "SIM_1796242039382_apva4i",
+        "direction": "long",
+        "strategyName": "CandlePattern",
+        "entryTime": "2025-01-03T14:38:00.000Z",
+        "exitTime": "2025-01-03T14:40:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242039084_pw97rg",
+        "direction": "long",
+        "strategyName": "DonchianBreakout",
+        "entryTime": "2025-01-03T14:35:00.000Z",
+        "exitTime": "2025-01-03T17:57:00.000Z"
+      }
+    },
+    {
+      "symbol": "MARA",
+      "first": {
+        "tradeId": "SIM_1796242039205_pt5kss",
+        "direction": "long",
+        "strategyName": "TimeSeriesMomentum",
+        "entryTime": "2025-01-03T14:36:00.000Z",
+        "exitTime": "2025-01-03T14:48:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242039694_60afsc",
+        "direction": "long",
+        "strategyName": "PropSafeEMAPullback",
+        "entryTime": "2025-01-03T14:40:00.000Z",
+        "exitTime": "2025-01-03T15:18:00.000Z"
+      }
+    },
+    {
+      "symbol": "MARA",
+      "first": {
+        "tradeId": "SIM_1796242039205_pt5kss",
+        "direction": "long",
+        "strategyName": "TimeSeriesMomentum",
+        "entryTime": "2025-01-03T14:36:00.000Z",
+        "exitTime": "2025-01-03T14:48:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242039084_pw97rg",
+        "direction": "long",
+        "strategyName": "DonchianBreakout",
+        "entryTime": "2025-01-03T14:35:00.000Z",
+        "exitTime": "2025-01-03T17:57:00.000Z"
+      }
+    },
+    {
+      "symbol": "RIOT",
+      "first": {
+        "tradeId": "SIM_1796242039811_xpyhkr",
+        "direction": "long",
+        "strategyName": "PropSafeEMAPullback",
+        "entryTime": "2025-01-03T14:41:00.000Z",
+        "exitTime": "2025-01-03T14:48:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242039924_rkkuqo",
+        "direction": "long",
+        "strategyName": "TimeSeriesMomentum",
+        "entryTime": "2025-01-03T14:42:00.000Z",
+        "exitTime": "2025-01-03T14:52:00.000Z"
+      }
+    },
+    {
+      "symbol": "RIOT",
+      "first": {
+        "tradeId": "SIM_1796242039811_xpyhkr",
+        "direction": "long",
+        "strategyName": "PropSafeEMAPullback",
+        "entryTime": "2025-01-03T14:41:00.000Z",
+        "exitTime": "2025-01-03T14:48:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242039111_xn6a6p",
+        "direction": "long",
+        "strategyName": "DonchianBreakout",
+        "entryTime": "2025-01-03T14:35:00.000Z",
+        "exitTime": "2025-01-03T17:13:00.000Z"
+      }
+    },
+    {
+      "symbol": "MARA",
+      "first": {
+        "tradeId": "SIM_1796242040677_tot8lz",
+        "direction": "long",
+        "strategyName": "TimeSeriesMomentum",
+        "entryTime": "2025-01-03T14:49:00.000Z",
+        "exitTime": "2025-01-03T14:52:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242039694_60afsc",
+        "direction": "long",
+        "strategyName": "PropSafeEMAPullback",
+        "entryTime": "2025-01-03T14:40:00.000Z",
+        "exitTime": "2025-01-03T15:18:00.000Z"
+      }
+    },
+    {
+      "symbol": "MARA",
+      "first": {
+        "tradeId": "SIM_1796242040677_tot8lz",
+        "direction": "long",
+        "strategyName": "TimeSeriesMomentum",
+        "entryTime": "2025-01-03T14:49:00.000Z",
+        "exitTime": "2025-01-03T14:52:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242039084_pw97rg",
+        "direction": "long",
+        "strategyName": "DonchianBreakout",
+        "entryTime": "2025-01-03T14:35:00.000Z",
+        "exitTime": "2025-01-03T17:57:00.000Z"
+      }
+    },
+    {
+      "symbol": "RIOT",
+      "first": {
+        "tradeId": "SIM_1796242039924_rkkuqo",
+        "direction": "long",
+        "strategyName": "TimeSeriesMomentum",
+        "entryTime": "2025-01-03T14:42:00.000Z",
+        "exitTime": "2025-01-03T14:52:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242040872_zamyy8",
+        "direction": "long",
+        "strategyName": "EMATrendRetest",
+        "entryTime": "2025-01-03T14:50:00.000Z",
+        "exitTime": "2025-01-03T14:53:00.000Z"
+      }
+    },
+    {
+      "symbol": "RIOT",
+      "first": {
+        "tradeId": "SIM_1796242039924_rkkuqo",
+        "direction": "long",
+        "strategyName": "TimeSeriesMomentum",
+        "entryTime": "2025-01-03T14:42:00.000Z",
+        "exitTime": "2025-01-03T14:52:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242039111_xn6a6p",
+        "direction": "long",
+        "strategyName": "DonchianBreakout",
+        "entryTime": "2025-01-03T14:35:00.000Z",
+        "exitTime": "2025-01-03T17:13:00.000Z"
+      }
+    },
+    {
+      "symbol": "RIOT",
+      "first": {
+        "tradeId": "SIM_1796242040872_zamyy8",
+        "direction": "long",
+        "strategyName": "EMATrendRetest",
+        "entryTime": "2025-01-03T14:50:00.000Z",
+        "exitTime": "2025-01-03T14:53:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242039111_xn6a6p",
+        "direction": "long",
+        "strategyName": "DonchianBreakout",
+        "entryTime": "2025-01-03T14:35:00.000Z",
+        "exitTime": "2025-01-03T17:13:00.000Z"
+      }
+    },
+    {
+      "symbol": "RIOT",
+      "first": {
+        "tradeId": "SIM_1796242041355_gdxu7z",
+        "direction": "long",
+        "strategyName": "EMATrendRetest",
+        "entryTime": "2025-01-03T14:54:00.000Z",
+        "exitTime": "2025-01-03T15:09:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242041558_15oz9b",
+        "direction": "long",
+        "strategyName": "TimeSeriesMomentum",
+        "entryTime": "2025-01-03T14:55:00.000Z",
+        "exitTime": "2025-01-03T15:19:00.000Z"
+      }
+    },
+    {
+      "symbol": "RIOT",
+      "first": {
+        "tradeId": "SIM_1796242041355_gdxu7z",
+        "direction": "long",
+        "strategyName": "EMATrendRetest",
+        "entryTime": "2025-01-03T14:54:00.000Z",
+        "exitTime": "2025-01-03T15:09:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242039111_xn6a6p",
+        "direction": "long",
+        "strategyName": "DonchianBreakout",
+        "entryTime": "2025-01-03T14:35:00.000Z",
+        "exitTime": "2025-01-03T17:13:00.000Z"
+      }
+    },
+    {
+      "symbol": "MARA",
+      "first": {
+        "tradeId": "SIM_1796242039694_60afsc",
+        "direction": "long",
+        "strategyName": "PropSafeEMAPullback",
+        "entryTime": "2025-01-03T14:40:00.000Z",
+        "exitTime": "2025-01-03T15:18:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242041196_011y6v",
+        "direction": "long",
+        "strategyName": "EMATrendRetest",
+        "entryTime": "2025-01-03T14:53:00.000Z",
+        "exitTime": "2025-01-03T15:19:00.000Z"
+      }
+    },
+    {
+      "symbol": "MARA",
+      "first": {
+        "tradeId": "SIM_1796242039694_60afsc",
+        "direction": "long",
+        "strategyName": "PropSafeEMAPullback",
+        "entryTime": "2025-01-03T14:40:00.000Z",
+        "exitTime": "2025-01-03T15:18:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242039084_pw97rg",
+        "direction": "long",
+        "strategyName": "DonchianBreakout",
+        "entryTime": "2025-01-03T14:35:00.000Z",
+        "exitTime": "2025-01-03T17:57:00.000Z"
+      }
+    },
+    {
+      "symbol": "MARA",
+      "first": {
+        "tradeId": "SIM_1796242041196_011y6v",
+        "direction": "long",
+        "strategyName": "EMATrendRetest",
+        "entryTime": "2025-01-03T14:53:00.000Z",
+        "exitTime": "2025-01-03T15:19:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242039084_pw97rg",
+        "direction": "long",
+        "strategyName": "DonchianBreakout",
+        "entryTime": "2025-01-03T14:35:00.000Z",
+        "exitTime": "2025-01-03T17:57:00.000Z"
+      }
+    },
+    {
+      "symbol": "RIOT",
+      "first": {
+        "tradeId": "SIM_1796242041558_15oz9b",
+        "direction": "long",
+        "strategyName": "TimeSeriesMomentum",
+        "entryTime": "2025-01-03T14:55:00.000Z",
+        "exitTime": "2025-01-03T15:19:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242039111_xn6a6p",
+        "direction": "long",
+        "strategyName": "DonchianBreakout",
+        "entryTime": "2025-01-03T14:35:00.000Z",
+        "exitTime": "2025-01-03T17:13:00.000Z"
+      }
+    },
+    {
+      "symbol": "MARA",
+      "first": {
+        "tradeId": "SIM_1796242044825_n5m9ea",
+        "direction": "long",
+        "strategyName": "RSI2MeanReversion",
+        "entryTime": "2025-01-03T15:20:00.000Z",
+        "exitTime": "2025-01-03T15:23:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242039084_pw97rg",
+        "direction": "long",
+        "strategyName": "DonchianBreakout",
+        "entryTime": "2025-01-03T14:35:00.000Z",
+        "exitTime": "2025-01-03T17:57:00.000Z"
+      }
+    },
+    {
+      "symbol": "RIOT",
+      "first": {
+        "tradeId": "SIM_1796242045010_a0bh2x",
+        "direction": "long",
+        "strategyName": "RSI2MeanReversion",
+        "entryTime": "2025-01-03T15:21:00.000Z",
+        "exitTime": "2025-01-03T15:23:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242044867_6m6x6c",
+        "direction": "long",
+        "strategyName": "TimeSeriesMomentum",
+        "entryTime": "2025-01-03T15:20:00.000Z",
+        "exitTime": "2025-01-03T16:06:00.000Z"
+      }
+    },
+    {
+      "symbol": "RIOT",
+      "first": {
+        "tradeId": "SIM_1796242045010_a0bh2x",
+        "direction": "long",
+        "strategyName": "RSI2MeanReversion",
+        "entryTime": "2025-01-03T15:21:00.000Z",
+        "exitTime": "2025-01-03T15:23:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242039111_xn6a6p",
+        "direction": "long",
+        "strategyName": "DonchianBreakout",
+        "entryTime": "2025-01-03T14:35:00.000Z",
+        "exitTime": "2025-01-03T17:13:00.000Z"
+      }
+    },
+    {
+      "symbol": "MARA",
+      "first": {
+        "tradeId": "SIM_1796242045484_q0xr6g",
+        "direction": "long",
+        "strategyName": "PropSafeEMAPullback",
+        "entryTime": "2025-01-03T15:25:00.000Z",
+        "exitTime": "2025-01-03T15:33:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242045319_2bq1nw",
+        "direction": "long",
+        "strategyName": "TimeSeriesMomentum",
+        "entryTime": "2025-01-03T15:24:00.000Z",
+        "exitTime": "2025-01-03T16:07:00.000Z"
+      }
+    },
+    {
+      "symbol": "MARA",
+      "first": {
+        "tradeId": "SIM_1796242045484_q0xr6g",
+        "direction": "long",
+        "strategyName": "PropSafeEMAPullback",
+        "entryTime": "2025-01-03T15:25:00.000Z",
+        "exitTime": "2025-01-03T15:33:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242039084_pw97rg",
+        "direction": "long",
+        "strategyName": "DonchianBreakout",
+        "entryTime": "2025-01-03T14:35:00.000Z",
+        "exitTime": "2025-01-03T17:57:00.000Z"
+      }
+    },
+    {
+      "symbol": "RIOT",
+      "first": {
+        "tradeId": "SIM_1796242045686_0m9tfm",
+        "direction": "long",
+        "strategyName": "EMATrendRetest",
+        "entryTime": "2025-01-03T15:27:00.000Z",
+        "exitTime": "2025-01-03T15:43:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242044867_6m6x6c",
+        "direction": "long",
+        "strategyName": "TimeSeriesMomentum",
+        "entryTime": "2025-01-03T15:20:00.000Z",
+        "exitTime": "2025-01-03T16:06:00.000Z"
+      }
+    },
+    {
+      "symbol": "RIOT",
+      "first": {
+        "tradeId": "SIM_1796242045686_0m9tfm",
+        "direction": "long",
+        "strategyName": "EMATrendRetest",
+        "entryTime": "2025-01-03T15:27:00.000Z",
+        "exitTime": "2025-01-03T15:43:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242039111_xn6a6p",
+        "direction": "long",
+        "strategyName": "DonchianBreakout",
+        "entryTime": "2025-01-03T14:35:00.000Z",
+        "exitTime": "2025-01-03T17:13:00.000Z"
+      }
+    },
+    {
+      "symbol": "RIOT",
+      "first": {
+        "tradeId": "SIM_1796242048195_hqeil1",
+        "direction": "long",
+        "strategyName": "CandlePattern",
+        "entryTime": "2025-01-03T15:48:00.000Z",
+        "exitTime": "2025-01-03T16:04:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242044867_6m6x6c",
+        "direction": "long",
+        "strategyName": "TimeSeriesMomentum",
+        "entryTime": "2025-01-03T15:20:00.000Z",
+        "exitTime": "2025-01-03T16:06:00.000Z"
+      }
+    },
+    {
+      "symbol": "RIOT",
+      "first": {
+        "tradeId": "SIM_1796242048195_hqeil1",
+        "direction": "long",
+        "strategyName": "CandlePattern",
+        "entryTime": "2025-01-03T15:48:00.000Z",
+        "exitTime": "2025-01-03T16:04:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242039111_xn6a6p",
+        "direction": "long",
+        "strategyName": "DonchianBreakout",
+        "entryTime": "2025-01-03T14:35:00.000Z",
+        "exitTime": "2025-01-03T17:13:00.000Z"
+      }
+    },
+    {
+      "symbol": "RIOT",
+      "first": {
+        "tradeId": "SIM_1796242044867_6m6x6c",
+        "direction": "long",
+        "strategyName": "TimeSeriesMomentum",
+        "entryTime": "2025-01-03T15:20:00.000Z",
+        "exitTime": "2025-01-03T16:06:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242039111_xn6a6p",
+        "direction": "long",
+        "strategyName": "DonchianBreakout",
+        "entryTime": "2025-01-03T14:35:00.000Z",
+        "exitTime": "2025-01-03T17:13:00.000Z"
+      }
+    },
+    {
+      "symbol": "MARA",
+      "first": {
+        "tradeId": "SIM_1796242045319_2bq1nw",
+        "direction": "long",
+        "strategyName": "TimeSeriesMomentum",
+        "entryTime": "2025-01-03T15:24:00.000Z",
+        "exitTime": "2025-01-03T16:07:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242039084_pw97rg",
+        "direction": "long",
+        "strategyName": "DonchianBreakout",
+        "entryTime": "2025-01-03T14:35:00.000Z",
+        "exitTime": "2025-01-03T17:57:00.000Z"
+      }
+    },
+    {
+      "symbol": "MARA",
+      "first": {
+        "tradeId": "SIM_1796242045319_2bq1nw",
+        "direction": "long",
+        "strategyName": "TimeSeriesMomentum",
+        "entryTime": "2025-01-03T15:24:00.000Z",
+        "exitTime": "2025-01-03T16:07:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242046768_gdddlx",
+        "direction": "long",
+        "strategyName": "PropSafeEMAPullback",
+        "entryTime": "2025-01-03T15:35:00.000Z",
+        "exitTime": "2025-01-03T19:35:00.000Z"
+      }
+    },
+    {
+      "symbol": "MARA",
+      "first": {
+        "tradeId": "SIM_1796242050499_um4uq3",
+        "direction": "long",
+        "strategyName": "TimeSeriesMomentum",
+        "entryTime": "2025-01-03T16:08:00.000Z",
+        "exitTime": "2025-01-03T16:21:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242039084_pw97rg",
+        "direction": "long",
+        "strategyName": "DonchianBreakout",
+        "entryTime": "2025-01-03T14:35:00.000Z",
+        "exitTime": "2025-01-03T17:57:00.000Z"
+      }
+    },
+    {
+      "symbol": "MARA",
+      "first": {
+        "tradeId": "SIM_1796242050499_um4uq3",
+        "direction": "long",
+        "strategyName": "TimeSeriesMomentum",
+        "entryTime": "2025-01-03T16:08:00.000Z",
+        "exitTime": "2025-01-03T16:21:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242046768_gdddlx",
+        "direction": "long",
+        "strategyName": "PropSafeEMAPullback",
+        "entryTime": "2025-01-03T15:35:00.000Z",
+        "exitTime": "2025-01-03T19:35:00.000Z"
+      }
+    },
+    {
+      "symbol": "MARA",
+      "first": {
+        "tradeId": "SIM_1796242052283_x5vl6q",
+        "direction": "long",
+        "strategyName": "EMATrendRetest",
+        "entryTime": "2025-01-03T16:25:00.000Z",
+        "exitTime": "2025-01-03T16:27:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242039084_pw97rg",
+        "direction": "long",
+        "strategyName": "DonchianBreakout",
+        "entryTime": "2025-01-03T14:35:00.000Z",
+        "exitTime": "2025-01-03T17:57:00.000Z"
+      }
+    },
+    {
+      "symbol": "MARA",
+      "first": {
+        "tradeId": "SIM_1796242052283_x5vl6q",
+        "direction": "long",
+        "strategyName": "EMATrendRetest",
+        "entryTime": "2025-01-03T16:25:00.000Z",
+        "exitTime": "2025-01-03T16:27:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242046768_gdddlx",
+        "direction": "long",
+        "strategyName": "PropSafeEMAPullback",
+        "entryTime": "2025-01-03T15:35:00.000Z",
+        "exitTime": "2025-01-03T19:35:00.000Z"
+      }
+    },
+    {
+      "symbol": "MARA",
+      "first": {
+        "tradeId": "SIM_1796242052582_ytd7dk",
+        "direction": "long",
+        "strategyName": "TimeSeriesMomentum",
+        "entryTime": "2025-01-03T16:28:00.000Z",
+        "exitTime": "2025-01-03T16:47:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242039084_pw97rg",
+        "direction": "long",
+        "strategyName": "DonchianBreakout",
+        "entryTime": "2025-01-03T14:35:00.000Z",
+        "exitTime": "2025-01-03T17:57:00.000Z"
+      }
+    },
+    {
+      "symbol": "MARA",
+      "first": {
+        "tradeId": "SIM_1796242052582_ytd7dk",
+        "direction": "long",
+        "strategyName": "TimeSeriesMomentum",
+        "entryTime": "2025-01-03T16:28:00.000Z",
+        "exitTime": "2025-01-03T16:47:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242046768_gdddlx",
+        "direction": "long",
+        "strategyName": "PropSafeEMAPullback",
+        "entryTime": "2025-01-03T15:35:00.000Z",
+        "exitTime": "2025-01-03T19:35:00.000Z"
+      }
+    },
+    {
+      "symbol": "MARA",
+      "first": {
+        "tradeId": "SIM_1796242055259_yep5bu",
+        "direction": "long",
+        "strategyName": "CandlePattern",
+        "entryTime": "2025-01-03T16:50:00.000Z",
+        "exitTime": "2025-01-03T17:13:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242039084_pw97rg",
+        "direction": "long",
+        "strategyName": "DonchianBreakout",
+        "entryTime": "2025-01-03T14:35:00.000Z",
+        "exitTime": "2025-01-03T17:57:00.000Z"
+      }
+    },
+    {
+      "symbol": "MARA",
+      "first": {
+        "tradeId": "SIM_1796242055259_yep5bu",
+        "direction": "long",
+        "strategyName": "CandlePattern",
+        "entryTime": "2025-01-03T16:50:00.000Z",
+        "exitTime": "2025-01-03T17:13:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242046768_gdddlx",
+        "direction": "long",
+        "strategyName": "PropSafeEMAPullback",
+        "entryTime": "2025-01-03T15:35:00.000Z",
+        "exitTime": "2025-01-03T19:35:00.000Z"
+      }
+    },
+    {
+      "symbol": "RIOT",
+      "first": {
+        "tradeId": "SIM_1796242039111_xn6a6p",
+        "direction": "long",
+        "strategyName": "DonchianBreakout",
+        "entryTime": "2025-01-03T14:35:00.000Z",
+        "exitTime": "2025-01-03T17:13:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242055285_7lot0f",
+        "direction": "long",
+        "strategyName": "CandlePattern",
+        "entryTime": "2025-01-03T16:50:00.000Z",
+        "exitTime": "2025-01-03T17:29:00.000Z"
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "first": {
+        "tradeId": "SIM_1796242046105_yrui0z",
+        "direction": "long",
+        "strategyName": "CandlePattern",
+        "entryTime": "2025-01-03T15:30:00.000Z",
+        "exitTime": "2025-01-03T17:54:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242040825_qjwdje",
+        "direction": "long",
+        "strategyName": "PropSafeEMAPullback",
+        "entryTime": "2025-01-03T14:50:00.000Z",
+        "exitTime": "2025-01-03T18:50:00.000Z"
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "first": {
+        "tradeId": "SIM_1796242046105_yrui0z",
+        "direction": "long",
+        "strategyName": "CandlePattern",
+        "entryTime": "2025-01-03T15:30:00.000Z",
+        "exitTime": "2025-01-03T17:54:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242038497_mzypts",
+        "direction": "long",
+        "strategyName": "DonchianBreakout",
+        "entryTime": "2025-01-03T13:45:00.000Z",
+        "exitTime": "2025-01-04T05:00:00.000Z"
+      }
+    },
+    {
+      "symbol": "MARA",
+      "first": {
+        "tradeId": "SIM_1796242039084_pw97rg",
+        "direction": "long",
+        "strategyName": "DonchianBreakout",
+        "entryTime": "2025-01-03T14:35:00.000Z",
+        "exitTime": "2025-01-03T17:57:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242046768_gdddlx",
+        "direction": "long",
+        "strategyName": "PropSafeEMAPullback",
+        "entryTime": "2025-01-03T15:35:00.000Z",
+        "exitTime": "2025-01-03T19:35:00.000Z"
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "first": {
+        "tradeId": "SIM_1796242040825_qjwdje",
+        "direction": "long",
+        "strategyName": "PropSafeEMAPullback",
+        "entryTime": "2025-01-03T14:50:00.000Z",
+        "exitTime": "2025-01-03T18:50:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242063520_keksko",
+        "direction": "long",
+        "strategyName": "CandlePattern",
+        "entryTime": "2025-01-03T18:00:00.000Z",
+        "exitTime": "2025-01-03T20:30:00.000Z"
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "first": {
+        "tradeId": "SIM_1796242040825_qjwdje",
+        "direction": "long",
+        "strategyName": "PropSafeEMAPullback",
+        "entryTime": "2025-01-03T14:50:00.000Z",
+        "exitTime": "2025-01-03T18:50:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242038497_mzypts",
+        "direction": "long",
+        "strategyName": "DonchianBreakout",
+        "entryTime": "2025-01-03T13:45:00.000Z",
+        "exitTime": "2025-01-04T05:00:00.000Z"
+      }
+    },
+    {
+      "symbol": "RIOT",
+      "first": {
+        "tradeId": "SIM_1796242064128_5mo2am",
+        "direction": "long",
+        "strategyName": "CandlePattern",
+        "entryTime": "2025-01-03T18:05:00.000Z",
+        "exitTime": "2025-01-03T19:07:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242063584_i1osk3",
+        "direction": "long",
+        "strategyName": "NoWickImbalance",
+        "entryTime": "2025-01-03T18:00:00.000Z",
+        "exitTime": "2025-01-04T00:00:00.000Z"
+      }
+    },
+    {
+      "symbol": "RIOT",
+      "first": {
+        "tradeId": "SIM_1796242064128_5mo2am",
+        "direction": "long",
+        "strategyName": "CandlePattern",
+        "entryTime": "2025-01-03T18:05:00.000Z",
+        "exitTime": "2025-01-03T19:07:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242065375_gnr11x",
+        "direction": "long",
+        "strategyName": "PropSafeEMAPullback",
+        "entryTime": "2025-01-03T18:15:00.000Z",
+        "exitTime": "2025-01-04T05:00:00.000Z"
+      }
+    },
+    {
+      "symbol": "RIOT",
+      "first": {
+        "tradeId": "SIM_1796242073393_7s4mhx",
+        "direction": "long",
+        "strategyName": "CandlePattern",
+        "entryTime": "2025-01-03T19:15:00.000Z",
+        "exitTime": "2025-01-03T19:25:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242063584_i1osk3",
+        "direction": "long",
+        "strategyName": "NoWickImbalance",
+        "entryTime": "2025-01-03T18:00:00.000Z",
+        "exitTime": "2025-01-04T00:00:00.000Z"
+      }
+    },
+    {
+      "symbol": "RIOT",
+      "first": {
+        "tradeId": "SIM_1796242073393_7s4mhx",
+        "direction": "long",
+        "strategyName": "CandlePattern",
+        "entryTime": "2025-01-03T19:15:00.000Z",
+        "exitTime": "2025-01-03T19:25:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242065375_gnr11x",
+        "direction": "long",
+        "strategyName": "PropSafeEMAPullback",
+        "entryTime": "2025-01-03T18:15:00.000Z",
+        "exitTime": "2025-01-04T05:00:00.000Z"
+      }
+    },
+    {
+      "symbol": "MARA",
+      "first": {
+        "tradeId": "SIM_1796242046768_gdddlx",
+        "direction": "long",
+        "strategyName": "PropSafeEMAPullback",
+        "entryTime": "2025-01-03T15:35:00.000Z",
+        "exitTime": "2025-01-03T19:35:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242065328_ima83m",
+        "direction": "long",
+        "strategyName": "CandlePattern",
+        "entryTime": "2025-01-03T18:15:00.000Z",
+        "exitTime": "2025-01-03T20:04:00.000Z"
+      }
+    },
+    {
+      "symbol": "RIOT",
+      "first": {
+        "tradeId": "SIM_1796242075269_p3cgru",
+        "direction": "long",
+        "strategyName": "CandlePattern",
+        "entryTime": "2025-01-03T19:30:00.000Z",
+        "exitTime": "2025-01-03T20:17:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242063584_i1osk3",
+        "direction": "long",
+        "strategyName": "NoWickImbalance",
+        "entryTime": "2025-01-03T18:00:00.000Z",
+        "exitTime": "2025-01-04T00:00:00.000Z"
+      }
+    },
+    {
+      "symbol": "RIOT",
+      "first": {
+        "tradeId": "SIM_1796242075269_p3cgru",
+        "direction": "long",
+        "strategyName": "CandlePattern",
+        "entryTime": "2025-01-03T19:30:00.000Z",
+        "exitTime": "2025-01-03T20:17:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242065375_gnr11x",
+        "direction": "long",
+        "strategyName": "PropSafeEMAPullback",
+        "entryTime": "2025-01-03T18:15:00.000Z",
+        "exitTime": "2025-01-04T05:00:00.000Z"
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "first": {
+        "tradeId": "SIM_1796242063520_keksko",
+        "direction": "long",
+        "strategyName": "CandlePattern",
+        "entryTime": "2025-01-03T18:00:00.000Z",
+        "exitTime": "2025-01-03T20:30:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242038497_mzypts",
+        "direction": "long",
+        "strategyName": "DonchianBreakout",
+        "entryTime": "2025-01-03T13:45:00.000Z",
+        "exitTime": "2025-01-04T05:00:00.000Z"
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "first": {
+        "tradeId": "SIM_1796242084458_9r7gxu",
+        "direction": "long",
+        "strategyName": "CandlePattern",
+        "entryTime": "2025-01-03T20:30:00.000Z",
+        "exitTime": "2025-01-04T00:00:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242086999_4bnr8e",
+        "direction": "long",
+        "strategyName": "PropSafeEMAPullback",
+        "entryTime": "2025-01-03T20:45:00.000Z",
+        "exitTime": "2025-01-04T05:00:00.000Z"
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "first": {
+        "tradeId": "SIM_1796242084458_9r7gxu",
+        "direction": "long",
+        "strategyName": "CandlePattern",
+        "entryTime": "2025-01-03T20:30:00.000Z",
+        "exitTime": "2025-01-04T00:00:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242038497_mzypts",
+        "direction": "long",
+        "strategyName": "DonchianBreakout",
+        "entryTime": "2025-01-03T13:45:00.000Z",
+        "exitTime": "2025-01-04T05:00:00.000Z"
+      }
+    },
+    {
+      "symbol": "RIOT",
+      "first": {
+        "tradeId": "SIM_1796242063584_i1osk3",
+        "direction": "long",
+        "strategyName": "NoWickImbalance",
+        "entryTime": "2025-01-03T18:00:00.000Z",
+        "exitTime": "2025-01-04T00:00:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242065375_gnr11x",
+        "direction": "long",
+        "strategyName": "PropSafeEMAPullback",
+        "entryTime": "2025-01-03T18:15:00.000Z",
+        "exitTime": "2025-01-04T05:00:00.000Z"
+      }
+    },
+    {
+      "symbol": "RIOT",
+      "first": {
+        "tradeId": "SIM_1796242063584_i1osk3",
+        "direction": "long",
+        "strategyName": "NoWickImbalance",
+        "entryTime": "2025-01-03T18:00:00.000Z",
+        "exitTime": "2025-01-04T00:00:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242084533_j98rkv",
+        "direction": "long",
+        "strategyName": "CandlePattern",
+        "entryTime": "2025-01-03T20:30:00.000Z",
+        "exitTime": "2025-01-04T05:00:00.000Z"
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "first": {
+        "tradeId": "SIM_1796242086999_4bnr8e",
+        "direction": "long",
+        "strategyName": "PropSafeEMAPullback",
+        "entryTime": "2025-01-03T20:45:00.000Z",
+        "exitTime": "2025-01-04T05:00:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242038497_mzypts",
+        "direction": "long",
+        "strategyName": "DonchianBreakout",
+        "entryTime": "2025-01-03T13:45:00.000Z",
+        "exitTime": "2025-01-04T05:00:00.000Z"
+      }
+    },
+    {
+      "symbol": "MARA",
+      "first": {
+        "tradeId": "SIM_1796242088797_xbd9h5",
+        "direction": "long",
+        "strategyName": "PropSafeEMAPullback",
+        "entryTime": "2025-01-03T20:55:00.000Z",
+        "exitTime": "2025-01-04T05:00:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242089737_2vlw60",
+        "direction": "long",
+        "strategyName": "DonchianBreakout",
+        "entryTime": "2025-01-03T21:00:00.000Z",
+        "exitTime": "2025-01-04T05:00:00.000Z"
+      }
+    },
+    {
+      "symbol": "RIOT",
+      "first": {
+        "tradeId": "SIM_1796242065375_gnr11x",
+        "direction": "long",
+        "strategyName": "PropSafeEMAPullback",
+        "entryTime": "2025-01-03T18:15:00.000Z",
+        "exitTime": "2025-01-04T05:00:00.000Z"
+      },
+      "second": {
+        "tradeId": "SIM_1796242084533_j98rkv",
+        "direction": "long",
+        "strategyName": "CandlePattern",
+        "entryTime": "2025-01-03T20:30:00.000Z",
+        "exitTime": "2025-01-04T05:00:00.000Z"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "tradeId": "SIM_1796242014116_8vhncc",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 8,
+      "gross": 0.25596000000001595,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 0.25596000000001595,
+      "balance": 10000.25596,
+      "ledgerNet": 0.25596000000001595
+    },
+    {
+      "tradeId": "SIM_1796242014200_2v1xzv",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 6,
+      "gross": -0.4379549999999881,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -0.4379549999999881,
+      "balance": 9999.818005000001,
+      "ledgerNet": -0.4379549999999881
+    },
+    {
+      "tradeId": "SIM_1796242014220_og3scb",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 9,
+      "gross": 0.0824400000000125,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 0.0824400000000125,
+      "balance": 9999.900445000001,
+      "ledgerNet": 0.08244000000001961
+    },
+    {
+      "tradeId": "SIM_1796242014599_ok3di3",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 9,
+      "gross": -1.782810000000005,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -1.782810000000005,
+      "balance": 9998.117635,
+      "ledgerNet": -1.782810000000012
+    },
+    {
+      "tradeId": "SIM_1796242014345_urmc17",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 7,
+      "gross": -0.4609675000000131,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -0.4609675000000131,
+      "balance": 9997.656667500001,
+      "ledgerNet": -0.4609675000000095
+    },
+    {
+      "tradeId": "SIM_1796242014621_9hiuj8",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 16,
+      "gross": -1.7742399999999634,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -1.7742399999999634,
+      "balance": 9995.8824275,
+      "ledgerNet": -1.7742399999999634
+    },
+    {
+      "tradeId": "SIM_1796242014971_mmyqa3",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 13,
+      "gross": -2.1202024999999693,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -2.1202024999999693,
+      "balance": 9993.762225,
+      "ledgerNet": -2.1202024999999765
+    },
+    {
+      "tradeId": "SIM_1796242015045_gaozsq",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 13,
+      "gross": -1.3094249999999619,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -1.3094249999999619,
+      "balance": 9992.452800000001,
+      "ledgerNet": -1.3094249999999477
+    },
+    {
+      "tradeId": "SIM_1796242015204_1lvvu5",
+      "symbol": "MARA",
+      "direction": "short",
+      "quantity": 11,
+      "gross": 2.6650800000000494,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 2.6650800000000494,
+      "balance": 9995.117880000002,
+      "ledgerNet": 2.6650800000000743
+    },
+    {
+      "tradeId": "SIM_1796242015996_aufr9v",
+      "symbol": "MARA",
+      "direction": "short",
+      "quantity": 7,
+      "gross": 0.33433750000003215,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 0.33433750000003215,
+      "balance": 9995.452217500002,
+      "ledgerNet": 0.33433750000003215
+    },
+    {
+      "tradeId": "SIM_1796242016811_dan6zz",
+      "symbol": "MARA",
+      "direction": "short",
+      "quantity": 7,
+      "gross": -0.1210299999999691,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -0.1210299999999691,
+      "balance": 9995.331187500002,
+      "ledgerNet": -0.12102999999997621
+    },
+    {
+      "tradeId": "SIM_1796242017052_o93yga",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 7,
+      "gross": -1.030574999999967,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -1.030574999999967,
+      "balance": 9994.300612500001,
+      "ledgerNet": -1.0305749999999705
+    },
+    {
+      "tradeId": "SIM_1796242017265_krhmgz",
+      "symbol": "MARA",
+      "direction": "short",
+      "quantity": 8,
+      "gross": -1.2978599999999858,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -1.2978599999999858,
+      "balance": 9993.0027525,
+      "ledgerNet": -1.2978599999999858
+    },
+    {
+      "tradeId": "SIM_1796242016539_0nu0a0",
+      "symbol": "NVDA",
+      "direction": "short",
+      "quantity": 2,
+      "gross": -2.48466499999995,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -2.48466499999995,
+      "balance": 9990.5180875,
+      "ledgerNet": -2.48466499999995
+    },
+    {
+      "tradeId": "SIM_1796242018257_ki6dg1",
+      "symbol": "MARA",
+      "direction": "short",
+      "quantity": 10,
+      "gross": -1.5746999999999645,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -1.5746999999999645,
+      "balance": 9988.943387500001,
+      "ledgerNet": -1.5746999999999503
+    },
+    {
+      "tradeId": "SIM_1796242020234_st3k53",
+      "symbol": "NVDA",
+      "direction": "long",
+      "quantity": 2,
+      "gross": -0.3775699999999915,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -0.3775699999999915,
+      "balance": 9988.5658175,
+      "ledgerNet": -0.3775699999999915
+    },
+    {
+      "tradeId": "SIM_1796242021159_5n6b4e",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 7,
+      "gross": -0.28416499999998557,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -0.28416499999998557,
+      "balance": 9988.281652500002,
+      "ledgerNet": -0.28416499999997313
+    },
+    {
+      "tradeId": "SIM_1796242019904_96rhqb",
+      "symbol": "NVDA",
+      "direction": "long",
+      "quantity": 2,
+      "gross": -2.296329999999955,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -2.296329999999955,
+      "balance": 9985.985322500002,
+      "ledgerNet": -2.296329999999955
+    },
+    {
+      "tradeId": "SIM_1796242019370_xt0qfo",
+      "symbol": "NVDA",
+      "direction": "long",
+      "quantity": 2,
+      "gross": -2.496029999999905,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -2.496029999999905,
+      "balance": 9983.489292500002,
+      "ledgerNet": -2.496029999999905
+    },
+    {
+      "tradeId": "SIM_1796242020255_x66tsf",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 7,
+      "gross": -1.6620800000000209,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -1.6620800000000209,
+      "balance": 9981.827212500002,
+      "ledgerNet": -1.6620800000000315
+    },
+    {
+      "tradeId": "SIM_1796242021944_m4199y",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 8,
+      "gross": -1.3380399999999781,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -1.3380399999999781,
+      "balance": 9980.489172500002,
+      "ledgerNet": -1.3380399999999781
+    },
+    {
+      "tradeId": "SIM_1796242022617_1fyr0y",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 8,
+      "gross": -1.176919999999967,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -1.176919999999967,
+      "balance": 9979.312252500002,
+      "ledgerNet": -1.176919999999967
+    },
+    {
+      "tradeId": "SIM_1796242020266_wdrrts",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 11,
+      "gross": -2.8093724999999896,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -2.8093724999999896,
+      "balance": 9976.502880000002,
+      "ledgerNet": -2.8093724999999807
+    },
+    {
+      "tradeId": "SIM_1796242023392_5jgvcn",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 8,
+      "gross": 0.42348000000001207,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 0.42348000000001207,
+      "balance": 9976.926360000001,
+      "ledgerNet": 0.42348000000001207
+    },
+    {
+      "tradeId": "SIM_1796242023714_ej4r8j",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 12,
+      "gross": -1.08359999999999,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -1.08359999999999,
+      "balance": 9975.842760000001,
+      "ledgerNet": -1.08359999999999
+    },
+    {
+      "tradeId": "SIM_1796242024404_p4g8vf",
+      "symbol": "MARA",
+      "direction": "short",
+      "quantity": 7,
+      "gross": -1.2749624999999725,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -1.2749624999999725,
+      "balance": 9974.567797500002,
+      "ledgerNet": -1.2749624999999583
+    },
+    {
+      "tradeId": "SIM_1796242024425_phbdj5",
+      "symbol": "RIOT",
+      "direction": "short",
+      "quantity": 15,
+      "gross": -1.8048749999999902,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -1.8048749999999902,
+      "balance": 9972.762922500002,
+      "ledgerNet": -1.8048749999999814
+    },
+    {
+      "tradeId": "SIM_1796242024758_dh179m",
+      "symbol": "RIOT",
+      "direction": "short",
+      "quantity": 14,
+      "gross": 1.5355200000000373,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 1.5355200000000373,
+      "balance": 9974.298442500001,
+      "ledgerNet": 1.535520000000048
+    },
+    {
+      "tradeId": "SIM_1796242025386_hnauk2",
+      "symbol": "MARA",
+      "direction": "short",
+      "quantity": 8,
+      "gross": 0.103160000000031,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 0.103160000000031,
+      "balance": 9974.401602500002,
+      "ledgerNet": 0.103160000000031
+    },
+    {
+      "tradeId": "SIM_1796242024389_1mgtmq",
+      "symbol": "NVDA",
+      "direction": "short",
+      "quantity": 2,
+      "gross": -2.4318799999999783,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -2.4318799999999783,
+      "balance": 9971.969722500002,
+      "ledgerNet": -2.4318799999999783
+    },
+    {
+      "tradeId": "SIM_1796242026679_0i7gqt",
+      "symbol": "MARA",
+      "direction": "short",
+      "quantity": 8,
+      "gross": -1.176840000000027,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -1.176840000000027,
+      "balance": 9970.792882500002,
+      "ledgerNet": -1.176840000000027
+    },
+    {
+      "tradeId": "SIM_1796242028561_0zw13k",
+      "symbol": "NVDA",
+      "direction": "short",
+      "quantity": 2,
+      "gross": -2.494070000000022,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -2.494070000000022,
+      "balance": 9968.298812500001,
+      "ledgerNet": -2.494070000000022
+    },
+    {
+      "tradeId": "SIM_1796242030436_ey1osh",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 11,
+      "gross": -1.673237499999935,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -1.673237499999935,
+      "balance": 9966.625575000002,
+      "ledgerNet": -1.6732374999999138
+    },
+    {
+      "tradeId": "SIM_1796242026028_3pua5r",
+      "symbol": "RIOT",
+      "direction": "short",
+      "quantity": 14,
+      "gross": -1.404549999999972,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -1.404549999999972,
+      "balance": 9965.221025000003,
+      "ledgerNet": -1.404549999999972
+    },
+    {
+      "tradeId": "SIM_1796242033851_8khx1b",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 7,
+      "gross": -0.2474324999999773,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -0.2474324999999773,
+      "balance": 9964.973592500002,
+      "ledgerNet": -0.24743249999998795
+    },
+    {
+      "tradeId": "SIM_1796242032688_ezz2we",
+      "symbol": "MARA",
+      "direction": "short",
+      "quantity": 11,
+      "gross": -1.8931274999999737,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -1.8931274999999737,
+      "balance": 9963.080465000003,
+      "ledgerNet": -1.893127499999963
+    },
+    {
+      "tradeId": "SIM_1796242035080_adwkp6",
+      "symbol": "RIOT",
+      "direction": "short",
+      "quantity": 13,
+      "gross": -1.1754599999999762,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -1.1754599999999762,
+      "balance": 9961.905005000002,
+      "ledgerNet": -1.1754599999999868
+    },
+    {
+      "tradeId": "SIM_1796242033807_idupld",
+      "symbol": "NVDA",
+      "direction": "long",
+      "quantity": 2,
+      "gross": 0.7238600000000588,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 0.7238600000000588,
+      "balance": 9962.628865000002,
+      "ledgerNet": 0.7238600000000588
+    },
+    {
+      "tradeId": "SIM_1796242035064_26ntcr",
+      "symbol": "MARA",
+      "direction": "short",
+      "quantity": 10,
+      "gross": -0.8719499999999769,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -0.8719499999999769,
+      "balance": 9961.756915000002,
+      "ledgerNet": -0.8719499999999698
+    },
+    {
+      "tradeId": "SIM_1796242037701_u857y2",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 25,
+      "gross": -0.13668749999995455,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -0.13668749999995455,
+      "balance": 9961.620227500001,
+      "ledgerNet": -0.1366874999999368
+    },
+    {
+      "tradeId": "SIM_1796242038602_6epgup",
+      "symbol": "NVDA",
+      "direction": "long",
+      "quantity": 2,
+      "gross": 2.8688450000000216,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 2.8688450000000216,
+      "balance": 9964.489072500002,
+      "ledgerNet": 2.8688450000000216
+    },
+    {
+      "tradeId": "SIM_1796242039382_apva4i",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 11,
+      "gross": 2.1146950000000366,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 2.1146950000000366,
+      "balance": 9966.603767500003,
+      "ledgerNet": 2.11469500000004
+    },
+    {
+      "tradeId": "SIM_1796242039205_pt5kss",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 4,
+      "gross": 0.9292400000000072,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 0.9292400000000072,
+      "balance": 9967.533007500002,
+      "ledgerNet": 0.9292400000000072
+    },
+    {
+      "tradeId": "SIM_1796242039811_xpyhkr",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 22,
+      "gross": -0.24111999999993827,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -0.24111999999993827,
+      "balance": 9967.291887500001,
+      "ledgerNet": -0.24111999999993827
+    },
+    {
+      "tradeId": "SIM_1796242040677_tot8lz",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 5,
+      "gross": -0.5138374999999762,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -0.5138374999999762,
+      "balance": 9966.77805,
+      "ledgerNet": -0.5138374999999797
+    },
+    {
+      "tradeId": "SIM_1796242039924_rkkuqo",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 20,
+      "gross": -4.119149999999969,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -4.119149999999969,
+      "balance": 9962.6589,
+      "ledgerNet": -4.119149999999962
+    },
+    {
+      "tradeId": "SIM_1796242040872_zamyy8",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 29,
+      "gross": -3.6524774999999643,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -3.6524774999999643,
+      "balance": 9959.0064225,
+      "ledgerNet": -3.652477499999975
+    },
+    {
+      "tradeId": "SIM_1796242041355_gdxu7z",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 36,
+      "gross": 12.20022000000003,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 12.20022000000003,
+      "balance": 9971.206642500001,
+      "ledgerNet": 12.200220000000058
+    },
+    {
+      "tradeId": "SIM_1796242039694_60afsc",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 14,
+      "gross": 2.6884900000000584,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 2.6884900000000584,
+      "balance": 9973.895132500002,
+      "ledgerNet": 2.6884900000000584
+    },
+    {
+      "tradeId": "SIM_1796242041196_011y6v",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 18,
+      "gross": 3.4571700000000547,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 3.4571700000000547,
+      "balance": 9977.352302500001,
+      "ledgerNet": 3.457170000000076
+    },
+    {
+      "tradeId": "SIM_1796242041558_15oz9b",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 11,
+      "gross": 2.848065000000039,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 2.848065000000039,
+      "balance": 9980.200367500001,
+      "ledgerNet": 2.848065000000034
+    },
+    {
+      "tradeId": "SIM_1796242044825_n5m9ea",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 17,
+      "gross": 0.8833200000000794,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 0.8833200000000794,
+      "balance": 9981.083687500002,
+      "ledgerNet": 0.8833200000000829
+    },
+    {
+      "tradeId": "SIM_1796242045010_a0bh2x",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 30,
+      "gross": 2.6643000000000683,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 2.6643000000000683,
+      "balance": 9983.747987500003,
+      "ledgerNet": 2.6643000000000825
+    },
+    {
+      "tradeId": "SIM_1796242045484_q0xr6g",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 18,
+      "gross": 6.955425000000041,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 6.955425000000041,
+      "balance": 9990.703412500003,
+      "ledgerNet": 6.955425000000048
+    },
+    {
+      "tradeId": "SIM_1796242045686_0m9tfm",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 27,
+      "gross": 8.999572500000088,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 8.999572500000088,
+      "balance": 9999.702985000004,
+      "ledgerNet": 8.999572500000113
+    },
+    {
+      "tradeId": "SIM_1796242048195_hqeil1",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 19,
+      "gross": 2.2436150000000463,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 2.2436150000000463,
+      "balance": 10001.946600000003,
+      "ledgerNet": 2.2436150000000623
+    },
+    {
+      "tradeId": "SIM_1796242044867_6m6x6c",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 29,
+      "gross": 19.67461500000001,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 19.67461500000001,
+      "balance": 10021.621215000003,
+      "ledgerNet": 19.674615000000017
+    },
+    {
+      "tradeId": "SIM_1796242045319_2bq1nw",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 10,
+      "gross": 10.112650000000016,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 10.112650000000016,
+      "balance": 10031.733865000002,
+      "ledgerNet": 10.11265000000003
+    },
+    {
+      "tradeId": "SIM_1796242050499_um4uq3",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 16,
+      "gross": 0.6518399999999929,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 0.6518399999999929,
+      "balance": 10032.385705000002,
+      "ledgerNet": 0.6518399999999929
+    },
+    {
+      "tradeId": "SIM_1796242052283_x5vl6q",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 20,
+      "gross": -2.690150000000031,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -2.690150000000031,
+      "balance": 10029.695555000002,
+      "ledgerNet": -2.690150000000017
+    },
+    {
+      "tradeId": "SIM_1796242052582_ytd7dk",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 8,
+      "gross": 0.4851199999999949,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 0.4851199999999949,
+      "balance": 10030.180675000001,
+      "ledgerNet": 0.4851199999999949
+    },
+    {
+      "tradeId": "SIM_1796242055259_yep5bu",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 8,
+      "gross": -1.514919999999961,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -1.514919999999961,
+      "balance": 10028.665755000002,
+      "ledgerNet": -1.514919999999961
+    },
+    {
+      "tradeId": "SIM_1796242039111_xn6a6p",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 25,
+      "gross": 29.96812500000008,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 29.96812500000008,
+      "balance": 10058.633880000001,
+      "ledgerNet": 29.9681250000001
+    },
+    {
+      "tradeId": "SIM_1796242055285_7lot0f",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 13,
+      "gross": 0.10373999999999839,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 0.10373999999999839,
+      "balance": 10058.737620000002,
+      "ledgerNet": 0.10373999999998773
+    },
+    {
+      "tradeId": "SIM_1796242046105_yrui0z",
+      "symbol": "NVDA",
+      "direction": "long",
+      "quantity": 2,
+      "gross": 2.752239999999972,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 2.752239999999972,
+      "balance": 10061.489860000001,
+      "ledgerNet": 2.752239999999972
+    },
+    {
+      "tradeId": "SIM_1796242060243_lcnq59",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 10,
+      "gross": -1.220049999999997,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -1.220049999999997,
+      "balance": 10060.269810000002,
+      "ledgerNet": -1.2200500000000005
+    },
+    {
+      "tradeId": "SIM_1796242039084_pw97rg",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 15,
+      "gross": 23.873175000000106,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 23.873175000000106,
+      "balance": 10084.142985000002,
+      "ledgerNet": 23.873175000000117
+    },
+    {
+      "tradeId": "SIM_1796242040825_qjwdje",
+      "symbol": "NVDA",
+      "direction": "long",
+      "quantity": 2,
+      "gross": 2.6527700000000323,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 2.6527700000000323,
+      "balance": 10086.795755000003,
+      "ledgerNet": 2.6527700000000323
+    },
+    {
+      "tradeId": "SIM_1796242064128_5mo2am",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 22,
+      "gross": 2.703745000000051,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 2.703745000000051,
+      "balance": 10089.499500000004,
+      "ledgerNet": 2.7037450000000263
+    },
+    {
+      "tradeId": "SIM_1796242073393_7s4mhx",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 22,
+      "gross": -2.576694999999976,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -2.576694999999976,
+      "balance": 10086.922805000004,
+      "ledgerNet": -2.5766949999999724
+    },
+    {
+      "tradeId": "SIM_1796242046768_gdddlx",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 15,
+      "gross": 6.913800000000023,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 6.913800000000023,
+      "balance": 10093.836605000004,
+      "ledgerNet": 6.9138000000000375
+    },
+    {
+      "tradeId": "SIM_1796242065328_ima83m",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 8,
+      "gross": -1.3544399999999825,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -1.3544399999999825,
+      "balance": 10092.482165000005,
+      "ledgerNet": -1.3544399999999825
+    },
+    {
+      "tradeId": "SIM_1796242075269_p3cgru",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 11,
+      "gross": 1.4615425000000162,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 1.4615425000000162,
+      "balance": 10093.943707500004,
+      "ledgerNet": 1.4615425000000357
+    },
+    {
+      "tradeId": "SIM_1796242063520_keksko",
+      "symbol": "NVDA",
+      "direction": "long",
+      "quantity": 2,
+      "gross": -0.9089299999999412,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -0.9089299999999412,
+      "balance": 10093.034777500005,
+      "ledgerNet": -0.9089299999999412
+    },
+    {
+      "tradeId": "SIM_1796242081804_36crb8",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 8,
+      "gross": 1.4843800000000158,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 1.4843800000000158,
+      "balance": 10094.519157500004,
+      "ledgerNet": 1.4843800000000158
+    },
+    {
+      "tradeId": "SIM_1796242084458_9r7gxu",
+      "symbol": "NVDA",
+      "direction": "long",
+      "quantity": 2,
+      "gross": -0.06872999999995955,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -0.06872999999995955,
+      "balance": 10094.450427500004,
+      "ledgerNet": -0.06872999999995955
+    },
+    {
+      "tradeId": "SIM_1796242063584_i1osk3",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 9,
+      "gross": 3.175672500000008,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 3.175672500000008,
+      "balance": 10097.626100000003,
+      "ledgerNet": 3.1756725000000046
+    },
+    {
+      "tradeId": "SIM_1796242086999_4bnr8e",
+      "symbol": "NVDA",
+      "direction": "long",
+      "quantity": 2,
+      "gross": -0.20879999999999654,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -0.20879999999999654,
+      "balance": 10097.417300000003,
+      "ledgerNet": -0.20879999999999654
+    },
+    {
+      "tradeId": "SIM_1796242088797_xbd9h5",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 19,
+      "gross": 0.8628375000000901,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 0.8628375000000901,
+      "balance": 10098.280137500004,
+      "ledgerNet": 0.8628375000001256
+    },
+    {
+      "tradeId": "SIM_1796242065375_gnr11x",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 13,
+      "gross": 3.286432500000018,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 3.286432500000018,
+      "balance": 10101.566570000003,
+      "ledgerNet": 3.286432500000018
+    },
+    {
+      "tradeId": "SIM_1796242038497_mzypts",
+      "symbol": "NVDA",
+      "direction": "long",
+      "quantity": 2,
+      "gross": 9.335969999999975,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 9.335969999999975,
+      "balance": 10110.902540000003,
+      "ledgerNet": 9.335969999999975
+    },
+    {
+      "tradeId": "SIM_1796242089737_2vlw60",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 2,
+      "gross": -0.03923999999999239,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": -0.03923999999999239,
+      "balance": 10110.863300000003,
+      "ledgerNet": -0.03923999999999239
+    },
+    {
+      "tradeId": "SIM_1796242084533_j98rkv",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 10,
+      "gross": 0.4770000000000252,
+      "entryFee": 0,
+      "exitFee": 0,
+      "net": 0.4770000000000252,
+      "balance": 10111.340300000003,
+      "ledgerNet": 0.4770000000000323
+    }
+  ],
+  "onlineTraiVerified": false,
+  "livePaperActivation": false,
+  "mercuryCalls": 0
+}

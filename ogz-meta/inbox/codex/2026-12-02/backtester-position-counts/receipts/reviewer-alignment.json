@@ -1,0 +1,90 @@
+{
+  "agent": "/root/backtester_independent_a",
+  "basis": "Previously completed full alignment; agent and parent verified all 21 identities unchanged before review; one parent transcription typo corrected without file changes",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e"
+    },
+    {
+      "path": "ogz-meta/AGENTS.md",
+      "sha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf"
+    },
+    {
+      "path": "ogz-meta/Alignment/README.md",
+      "sha256": "191391b82c7c5711cef7a2e443c64fc4e54b13258b4a7c736af2f82126cb7d15"
+    },
+    {
+      "path": "ogz-meta/Alignment/OGZ-MASTER-ALIGNMENT.md",
+      "sha256": "61f703c455bab1c3561e1a07735c4f01e82e2b12147458b8edda78ccb04d9533"
+    },
+    {
+      "path": "ogz-meta/Alignment/OGZ-MASTER-ALIGNMENT-2026-05-19.md",
+      "sha256": "e060ebca40c7d6d3cddda57a7753a6c6d88604d399f81cb1914b76d01ad18b88"
+    },
+    {
+      "path": "ogz-meta/Alignment/OGZ-DIGEST-2026-05-19-VERIFIED.md",
+      "sha256": "1bd4b67b2de06bc38c53dcfacc76163101d19d4494edc25d9eb776738dab94b7"
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-DOCTRINE-FABLE-LANE.md",
+      "sha256": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209"
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-RULINGS.md",
+      "sha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2"
+    },
+    {
+      "path": "claude.md",
+      "sha256": "d66123861188bde6d4cbf2d85c8e9222b6b31506a6c94c1b0c8281e2ce1e642d"
+    },
+    {
+      "path": "CLAUDE.md",
+      "sha256": "f41f25ebd8b3d512a93c69cf20b072f3c3646ef52a8f6f42576d47a91df206ee"
+    },
+    {
+      "path": "ogz-meta/04_guardrails-and-rules.md",
+      "sha256": "719b924ab0ec4439b539e909415100ce5586378ce9e17a483c4160e9b19f736b"
+    },
+    {
+      "path": "ogz-meta/05_landmines-and-gotchas.md",
+      "sha256": "41c65a30837f43be26f2da52b21f16a13d5f11105054aac79de4b5fd8fdc2002"
+    },
+    {
+      "path": "ogz-meta/claudito_context.md",
+      "sha256": "ba169d1924d3f99d1ee2e3d1d5f294478822c238ed8221d904e257785da83f63"
+    },
+    {
+      "path": "ogz-meta/GRAND-SCHEME.md",
+      "sha256": "0f45f935861020c731d5a25b68b36086455c3e506507b2cae40d0686fc053cfe"
+    },
+    {
+      "path": "ogz-meta/BACKTEST-OPS.md",
+      "sha256": "0368cc89e522c01bea0d8d9bc616ca9426899bc481ccd4cd1529861b0bfc9d4a"
+    },
+    {
+      "path": "ogz-meta/ROUTING.md",
+      "sha256": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647"
+    },
+    {
+      "path": "trai_brain/mercury-bridge/README.md",
+      "sha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a"
+    },
+    {
+      "path": "trai_brain/mercury-bridge/config.js",
+      "sha256": "a841f41ec893322d55fdaead1b61b16b8eb20bb7e54a375ec63dfda1b3d52ba7"
+    },
+    {
+      "path": "mercury.config.json",
+      "sha256": "220bf31139090e7b16012aaff6c40c617a8e39bd4a63c62941f62909344e964b"
+    },
+    {
+      "path": "mercury.ignore",
+      "sha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840"
+    },
+    {
+      "path": "ogz-meta/claudememories.zip",
+      "sha256": "903dc7bd2172932b9ab158a2b19ea714a3ed3d2b27dabeec2b8041973ba7be6f"
+    }
+  ]
+}

@@ -45,6 +45,7 @@
 const fs = require('fs');
 const path = require('path');
 const ConfigLoader = require('../foundation/ConfigLoader');
+const { collectPositionResults } = require('../public/js/position-results');
 
 const HARVEST_DEFAULTS = ConfigLoader.getMatrixSweepConfig().harvestDefaults;
 
@@ -105,6 +106,7 @@ function addDimensionAggregates(agg, dimensions) {
  */
 function aggregateReports(inputDir, opts) {
   const agg = new Map();
+  const positionErrors = [];
   let totalTrades = 0;
   let scannedFiles = 0;
   let skippedFiles = 0;
@@ -145,7 +147,12 @@ function aggregateReports(inputDir, opts) {
     }
 
     if (Array.isArray(data.trades)) {
-      for (const t of data.trades) {
+      const positions = collectPositionResults(data.trades);
+      if (positions.errors.length || positions.pending.length) {
+        positionErrors.push({ file, errors: positions.errors, pending: positions.pending });
+        continue;
+      }
+      for (const t of positions.completed) {
         const key = [
           t.strategyName || 'unknown',
           t.dayOfWeek || 'unknown',
@@ -166,7 +173,7 @@ function aggregateReports(inputDir, opts) {
           });
         }
         const slot = agg.get(key);
-        const pnl = t.netPnlDollars || 0;
+        const pnl = t.netPnlDollars;
         slot.count++;
         if (pnl > 0) slot.wins++;
         else if (pnl < 0) slot.losses++;
@@ -180,7 +187,7 @@ function aggregateReports(inputDir, opts) {
     skippedFiles++;
   }
 
-  return { agg, totalTrades, scannedFiles, skippedFiles };
+  return { agg, totalTrades, scannedFiles, skippedFiles, positionErrors };
 }
 
 /**
@@ -265,7 +272,7 @@ function resolveHarvestOptions(opts) {
 function writeHarvest(inputDir, outputPath, opts, aggregation, evidence) {
   const { agg, totalTrades, scannedFiles, skippedFiles } = aggregation;
   const pack = buildPatternPack(agg, opts, totalTrades);
-  const writePack = evidence.status !== 'skipped_no_eligible_reports';
+  const writePack = evidence.status === 'completed';
 
   // Write main pattern-pack.json
   fs.mkdirSync(path.dirname(outputPath), { recursive: true });
@@ -300,8 +307,10 @@ function writeHarvest(inputDir, outputPath, opts, aggregation, evidence) {
 /** Manual directory input is not a Matrix worker-admission verdict. */
 function harvest(inputDir, outputPath, opts = {}) {
   const merged = resolveHarvestOptions(opts);
-  return writeHarvest(inputDir, outputPath, merged, aggregateReports(inputDir, merged), {
-    status: 'completed', evidenceBasis: 'manual_directory_unvetted',
+  const aggregation = aggregateReports(inputDir, merged);
+  return writeHarvest(inputDir, outputPath, merged, aggregation, {
+    status: aggregation.positionErrors.length ? 'incomplete_position_results' : 'completed',
+    evidenceBasis: 'manual_directory_unvetted', positionErrors: aggregation.positionErrors,
   });
 }
 
@@ -392,7 +401,11 @@ if (require.main === module) {
     console.log(`[harvest] evidence basis=${r.evidenceBasis}`);
     console.log(`[harvest] scanned=${r.scannedFiles} skipped=${r.skippedFiles} dimensions=${r.dimensionCount} trades=${r.totalTrades}`);
     console.log(`[harvest] patterns=${r.patterns} antiPatterns=${r.antiPatterns}`);
-    console.log(`[harvest] pack written to ${r.outputPath}`);
+    if (r.outputPath) console.log(`[harvest] pack written to ${r.outputPath}`);
+    else {
+      console.error(`[harvest] no pack written: ${r.status}`, JSON.stringify(r.positionErrors));
+      process.exitCode = 1;
+    }
     console.log(`[harvest] raw report at ${r.reportPath}`);
   } catch (e) {
     console.error(`[harvest] failed: ${e.message}`);

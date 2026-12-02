@@ -1,5 +1,7 @@
 'use strict';
 
+const { collectPositionResults } = require('../public/js/position-results');
+
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
@@ -397,18 +399,28 @@ function validateCoverage(report, expectedCoverage) {
   return { ok: errors.length === 0, errors, coverage, expectedCoverage };
 }
 
+function validatePositionResults(report) {
+  const trades = Array.isArray(report.trades) ? report.trades : [];
+  const positions = collectPositionResults(trades);
+  const errors = positions.errors.map(error => `position row ${error.row}: ${error.code}`);
+  if (positions.pending.length) errors.push(`${positions.pending.length} positions have only partial exits`);
+  for (const [name, count] of [['summary', report.summary?.totalTrades], ['metrics', report.metrics?.totalTrades]]) {
+    if (count !== positions.completed.length) errors.push(`${name}.totalTrades ${count} != completed positions ${positions.completed.length}`);
+  }
+  if (report.summary?.totalExitEvents !== undefined && report.summary.totalExitEvents !== trades.length) {
+    errors.push(`report totalExitEvents ${report.summary.totalExitEvents} != exit rows ${trades.length}`);
+  }
+  return { ok: errors.length === 0, errors, reportTrades: report.summary?.totalTrades,
+    tradeRows: trades.length, positions: positions.completed };
+}
+
 function validateWorkerReport(reportPath, expectedCoverage = null, expectedDataset = null) {
   const report = readJson(reportPath);
-  const trades = Array.isArray(report.trades) ? report.trades : [];
-  const reportTradeCount = finiteNumber(report.summary?.totalTrades ?? report.metrics?.totalTrades);
-  const lifecycleErrors = [];
-  if (reportTradeCount !== trades.length) {
-    lifecycleErrors.push(`report totalTrades ${reportTradeCount} != trades.length ${trades.length}`);
-  }
+  const lifecycleResult = validatePositionResults(report);
+  const { positions, ...lifecycle } = lifecycleResult;
   const accounting = validateAccounting(report);
   const fields = validateFields(report);
   const coverage = expectedDataset ? validateNativeDatasetReport(report, expectedDataset) : validateCoverage(report, expectedCoverage);
-  const lifecycle = { ok: lifecycleErrors.length === 0, errors: lifecycleErrors, reportTrades: reportTradeCount, tradeRows: trades.length };
   const checks = {
     accounting,
     lifecycle,
@@ -418,7 +430,7 @@ function validateWorkerReport(reportPath, expectedCoverage = null, expectedDatas
   return {
     reportPath,
     status: Object.values(checks).every(check => check.ok) ? 'PASS' : 'FAIL',
-    trades: trades.length,
+    trades: positions.length,
     checks,
   };
 }
@@ -535,7 +547,7 @@ function validateMatrixRun({ matrixReportPath, outputDir = null, dataParityStamp
   const matrixTradeCount = (matrix.results || []).reduce((sum, result) => sum + (finiteNumber(result.trades) ?? 0), 0);
   const lifecycleErrors = [];
   if (matrixTradeCount !== totalTradesFromWorkers) {
-    lifecycleErrors.push(`matrix trades ${matrixTradeCount} != worker trade rows ${totalTradesFromWorkers}`);
+    lifecycleErrors.push(`matrix trades ${matrixTradeCount} != worker completed positions ${totalTradesFromWorkers}`);
   }
   const reportTradeIds = new Set();
   const windowEndTradeIds = new Set();
@@ -699,8 +711,9 @@ function assertLabIntegrity(filePath, report) {
     : dataset ? stamp.version === 1 && validateDataParityStamp(dataParity,
       { dataset, dataFile: dataset.receipt?.data?.candleFile }).ok
       : Boolean(dataParity.dataFileSha256 && dataParity.stampedAt);
-  if (!nativeEvidenceComplete || !provenanceComplete) {
-    throw new Error(`Strategy Lab refuses ${filePath}: data parity provenance detail incomplete`);
+  const positionEvidenceComplete = !Array.isArray(report.trades) || validatePositionResults(report).ok;
+  if (!nativeEvidenceComplete || !provenanceComplete || !positionEvidenceComplete) {
+    throw new Error(`Strategy Lab refuses ${filePath}: data parity provenance or position-result evidence incomplete`);
   }
 }
 
@@ -710,6 +723,7 @@ module.exports = {
   findLatestMatrixReport,
   validateMatrixRun,
   validateWorkerReport,
+  validatePositionResults,
   validateDatasetReceipt,
   validateNativeDatasetReport,
 };

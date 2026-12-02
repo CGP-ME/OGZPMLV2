@@ -57,7 +57,7 @@ const path = require('path');
 const os = require('os');
 const { createHash } = require('crypto');
 const ConfigLoader = require('../foundation/ConfigLoader');
-const { validateDatasetReceipt, validateNativeDatasetReport } = require('./campaign-integrity');
+const { validateDatasetReceipt, validateNativeDatasetReport, validatePositionResults } = require('./campaign-integrity');
 
 // ===================================================================
 // HARDWARE DETECTION
@@ -840,7 +840,9 @@ function tryReadReport(projectRoot, tag, outputRoot, expected = null) {
     var netPnl = finiteNumber(summary.totalPnL);
     if (totalTrades == null || reportedWinRate == null || netPnl == null) return expected
       ? { ...evidence, error: 'Completed worker report missing required financial metrics', failureStage: 'worker_report' } : null;
-    var tradeList = data.trades || [];
+    var positionEvidence = validatePositionResults(data);
+    if (!positionEvidence.ok) return { ...evidence, error: positionEvidence.errors.join('; '), failureStage: 'worker_report' };
+    var tradeList = positionEvidence.positions;
 
     // CC-A Change 3 (Option B): aggregate pattern dimensions per (strategy,
     // dayOfWeek, session, holdBucket, confidenceTier, exitType) instead of
@@ -867,7 +869,7 @@ function tryReadReport(projectRoot, tag, outputRoot, expected = null) {
           count: 0, wins: 0, losses: 0, totalPnl: 0
         };
       }
-      var pnl = t.netPnlDollars || 0;
+      var pnl = t.netPnlDollars;
       dimensionAgg[key].count++;
       if (pnl > 0) dimensionAgg[key].wins++;
       else if (pnl < 0) dimensionAgg[key].losses++;

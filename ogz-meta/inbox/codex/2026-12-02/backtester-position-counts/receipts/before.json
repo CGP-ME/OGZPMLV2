@@ -1,0 +1,81 @@
+{
+  "source": "ca0ac40a",
+  "summary": {
+    "totalTrades": 8,
+    "winners": 4,
+    "losers": 3,
+    "breakeven": 1,
+    "winRate": "50.0",
+    "startingBalance": 10000,
+    "finalBalance": 10013.5,
+    "netPnlDollars": 13.499999999999934,
+    "netPnlPercent": "0.14",
+    "totalFeesPaid": 7.500000000000001,
+    "avgWinnerDollars": 24.025,
+    "avgLoserDollars": -27.53333333333335,
+    "avgWinnerPercent": "7.11",
+    "avgLoserPercent": "-6.90",
+    "maxDrawdownPercent": "0.82",
+    "maxDrawdownDollars": "82.10",
+    "profitFactor": "1.16",
+    "expectancy": "1.69",
+    "maxLosingStreak": 2,
+    "maxWinningStreak": 2,
+    "bestTrade": {
+      "number": 1,
+      "strategy": "CandlePattern",
+      "pnl": "58.80"
+    },
+    "worstTrade": {
+      "number": 4,
+      "strategy": "CandlePattern",
+      "pnl": "-61.20"
+    },
+    "strategyStats": {
+      "CandlePattern": {
+        "wins": 4,
+        "losses": 3,
+        "pnl": 13.499999999999934,
+        "count": 8
+      }
+    },
+    "exitStats": {
+      "profit_tier": {
+        "count": 4,
+        "pnl": 15.799999999999988
+      },
+      "manual_close": {
+        "count": 4,
+        "pnl": -2.300000000000054
+      }
+    }
+  },
+  "csv": "trade_number,trade_id,entry_time,exit_time,direction,position_effect,entry_price,exit_price,stop_loss,take_profit,size_usd,entry_order_quantity,entry_order_quantity_unit,remaining_order_quantity_before_exit,remaining_order_quantity_unit,exit_order_quantity,exit_order_quantity_unit,closed_order_quantity,quantity_unit,entry_fee_quantity,exit_fee_quantity,raw_pnl_dollars,entry_order_fee_dollars,entry_fee_dollars,exit_fee_dollars,fees_dollars,net_pnl_dollars,net_pnl_percent,strategy_name,confidence,exit_reason,balance_after,hold_time_minutes,day_of_week,hour_et,session,hold_bucket,confidence_tier,symbol,broker_id,account_id,account_id_source,asset_class,execution_mode,timeframe,scope_key,scope_key_version,scope_complete,pnl_per_share,exit_type,atr_at_entry,regime_at_entry,rsi_at_entry,confidence_contributors,mtf_confluence_direction,mtf_confluence_score,mtf_confluence_confidence,mtf_ready_timeframes,is_partial_close,partial_fraction,frozen_exit_policy_hash\n1,long-partials,1735830000000,1735830060000,long,close_long,100,110,0,0,600,10,shares,10,shares,6,shares,6,shares,6,6,60,0.75,0.45,0.75,1.2,58.8,9.799999999999999,CandlePattern,0.5,profit_tier,10058.8,2.0,Thu,10,morning_open,scalp,medium,TEST,alpaca,synthetic-account,trade,stocks,paper,1m,paper:alpaca:synthetic-account:stocks:TEST:1m,2,true,9.799999999999999,profit_tier,,,,,,,,,true,,\n2,long-partials,1735830000000,1735830120000,long,close_long,100,105,0,0,200,10,shares,4,shares,2,shares,2,shares,2,2,10,0.75,0.15,0.75,0.9,9.1,4.55,CandlePattern,0.5,profit_tier,10067.9,3.0,Thu,10,morning_open,scalp,medium,TEST,alpaca,synthetic-account,trade,stocks,paper,1m,paper:alpaca:synthetic-account:stocks:TEST:1m,2,true,4.55,profit_tier,,,,,,,,,true,,\n3,long-partials,1735830000000,1735830180000,long,close_long,100,90,0,0,200,10,shares,2,shares,2,shares,2,shares,2,2,-20,0.75,0.15,0.75,0.9,-20.9,-10.45,CandlePattern,0.5,manual_close,10047,4.0,Thu,10,morning_open,scalp,medium,TEST,alpaca,synthetic-account,trade,stocks,paper,1m,paper:alpaca:synthetic-account:stocks:TEST:1m,2,true,-10.45,manual_close,,,,,,,,,false,,\n4,short-partials,1735830240000,1735830540000,short,close_short,100,110,0,0,600,10,shares,10,shares,6,shares,6,shares,6,6,-60,0.75,0.45,0.75,1.2,-61.2,-10.200000000000001,CandlePattern,0.5,profit_tier,9985.8,6.0,Thu,10,morning_open,scalp,medium,TEST,alpaca,synthetic-account,trade,stocks,paper,1m,paper:alpaca:synthetic-account:stocks:TEST:1m,2,true,-10.200000000000001,profit_tier,,,,,,,,,true,,\n5,short-partials,1735830240000,1735830600000,short,close_short,100,95,0,0,200,10,shares,4,shares,2,shares,2,shares,2,2,10,0.75,0.15,0.75,0.9,9.1,4.55,CandlePattern,0.5,profit_tier,9994.9,7.0,Thu,10,morning_open,scalp,medium,TEST,alpaca,synthetic-account,trade,stocks,paper,1m,paper:alpaca:synthetic-account:stocks:TEST:1m,2,true,4.55,profit_tier,,,,,,,,,true,,\n6,short-partials,1735830240000,1735830660000,short,close_short,100,90,0,0,200,10,shares,2,shares,2,shares,2,shares,2,2,20,0.75,0.15,0.75,0.9,19.1,9.55,CandlePattern,0.5,manual_close,10014,8.0,Thu,10,morning_open,scalp,medium,TEST,alpaca,synthetic-account,trade,stocks,paper,1m,paper:alpaca:synthetic-account:stocks:TEST:1m,2,true,9.55,manual_close,,,,,,,,,false,,\n7,gross-win-net-loss,1735830480000,1735831020000,long,close_long,100,100.1,0,0,1000,10,shares,10,shares,10,shares,10,shares,10,10,0.9999999999999432,0.75,0.75,0.75,1.5,-0.5000000000000568,-0.05000000000000568,CandlePattern,0.5,manual_close,10013.5,10.0,Thu,10,morning_open,scalp,medium,TEST,alpaca,synthetic-account,trade,stocks,paper,1m,paper:alpaca:synthetic-account:stocks:TEST:1m,2,true,-0.050000000000005686,manual_close,,,,,,,,,false,,\n8,breakeven,1735830600000,1735831260000,long,close_long,100,100,0,0,1000,10,shares,10,shares,10,shares,10,shares,10,10,0,0,0,0,0,0,0,CandlePattern,0.5,manual_close,10013.5,12.0,Thu,10,morning_open,scalp,medium,TEST,alpaca,synthetic-account,trade,stocks,paper,1m,paper:alpaca:synthetic-account:stocks:TEST:1m,2,true,0,manual_close,,,,,,,,,false,,",
+  "browser": {
+    "summary": {
+      "strategyName": "CandlePattern",
+      "startDate": "2025-01-02",
+      "endDate": "2025-01-02",
+      "startBalance": 10000,
+      "finalBalance": 10013.5,
+      "netPnL": 13.499999999999934,
+      "netPnLPct": 0.13499999999999934,
+      "totalTrades": 8,
+      "winners": 4,
+      "losers": 4,
+      "winRate": 50,
+      "profitFactor": 1.1634382566585948,
+      "avgWin": 24.025,
+      "avgLoss": -20.650000000000013,
+      "maxDrawdownPct": 0.8154630061879873,
+      "losingStreak": 2,
+      "winningStreak": 2,
+      "totalFees": 7.500000000000001
+    },
+    "exitRows": 8,
+    "metricsHtml": "\n        <div class=\"metric-card\"><div class=\"metric-label\">Net P&L</div><div class=\"metric-value mono\" style=\"color:#00E676\">+$13.50</div><div class=\"metric-sub\">+0.13%</div></div>\n        <div class=\"metric-card\"><div class=\"metric-label\">Profit Factor</div><div class=\"metric-value mono\" style=\"color:#FFB800\">1.16</div><div class=\"metric-sub\">4W / 4L</div></div>\n        <div class=\"metric-card\"><div class=\"metric-label\">Win Rate</div><div class=\"metric-value mono\" style=\"color:#00E676\">50.0%</div><div class=\"metric-sub\">8 trades</div></div>\n        <div class=\"metric-card\"><div class=\"metric-label\">Max Drawdown</div><div class=\"metric-value mono\" style=\"color:#FF2D2D\">0.8%</div></div>\n        <div class=\"metric-card\"><div class=\"metric-label\">Avg Win</div><div class=\"metric-value mono\" style=\"color:#00E676\">+$24.02</div></div>\n        <div class=\"metric-card\"><div class=\"metric-label\">Avg Loss</div><div class=\"metric-value mono\" style=\"color:#FF2D2D\">$20.65</div></div>\n      ",
+    "analysisHtml": "<div class=\"analysis-grid\">\n        <div class=\"panel\"><div class=\"panel-title\">Direction Split</div><div class=\"split-row\"><div><span class=\"dir-badge dir-long\">LONG</span><span style=\"color:#998F6E;font-size:12px;margin-left:8px\">5</span></div>\n          <div class=\"mono\" style=\"font-size:12px\"><span style=\"color:#998F6E;margin-right:14px\">40%</span><span style=\"color:#00E676;font-weight:600\">+$46.50</span></div></div><div class=\"split-row\"><div><span class=\"dir-badge dir-short\">SHORT</span><span style=\"color:#998F6E;font-size:12px;margin-left:8px\">3</span></div>\n          <div class=\"mono\" style=\"font-size:12px\"><span style=\"color:#998F6E;margin-right:14px\">67%</span><span style=\"color:#FF2D2D;font-weight:600\">-$33.00</span></div></div></div>\n        <div class=\"panel\"><div class=\"panel-title\">Confidence Tiers</div><div class=\"tier-row\"><span style=\"color:#998F6E\">Low (0-40%)</span>\n          <div class=\"mono\"><span style=\"color:#665E45;margin-right:14px\">8</span><span style=\"color:#998F6E;margin-right:14px\">50%</span><span style=\"color:#00E676\">+$13.50</span></div></div><div class=\"tier-row\"><span style=\"color:#998F6E\">Mid (40-70%)</span>\n          <div class=\"mono\"><span style=\"color:#665E45;margin-right:14px\">0</span><span style=\"color:#998F6E;margin-right:14px\">0%</span><span style=\"color:#00E676\">+$0.00</span></div></div><div class=\"tier-row\"><span style=\"color:#998F6E\">High (70-90%)</span>\n          <div class=\"mono\"><span style=\"color:#665E45;margin-right:14px\">0</span><span style=\"color:#998F6E;margin-right:14px\">0%</span><span style=\"color:#00E676\">+$0.00</span></div></div><div class=\"tier-row\"><span style=\"color:#998F6E\">Max (90%+)</span>\n          <div class=\"mono\"><span style=\"color:#665E45;margin-right:14px\">0</span><span style=\"color:#998F6E;margin-right:14px\">0%</span><span style=\"color:#00E676\">+$0.00</span></div></div><div class=\"tier-row\"><span style=\"color:#998F6E\">Unavailable</span>\n          <div class=\"mono\"><span style=\"color:#665E45;margin-right:14px\">0</span><span style=\"color:#998F6E;margin-right:14px\">0%</span><span style=\"color:#00E676\">+$0.00</span></div></div></div>\n      </div>",
+    "reopenMatches": true
+  },
+  "checks": []
+}
