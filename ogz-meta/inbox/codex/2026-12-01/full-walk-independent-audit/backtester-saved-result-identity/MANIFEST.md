@@ -1,0 +1,5 @@
+Source: OGZPMLV2 `053ca99f64de9b3f8940a6ec629a0dc6f2a36566` and the source-only candidate tree `9267ed46dd686d15468044bd9de5f3f33b629caa`. Date: 2026-12-02.
+
+Kept to connect the same-clock saved-result overwrite with its single producer correction and actual import/reopen/delete evidence. Preparation, fixture plan and source freezes remain immutable; additive release and execution artifacts identify the exact version actually run. Native/Matrix CSV inputs are reused synthetic offline worker outputs, with original provenance in `fixture-plan/PROVENANCE.json`; they contain no real account evidence.
+
+The author and independent reviewer freeze their own evidence. `PARENT-CANDIDATE-PIN.json` records the source-only stage; `PARENT-VALIDATION.json` records raw evidence reconciliation; `DELIVERY-MANIFEST.json` defines the exact delivery allowlist. The shared changelog remains the primary change record. No real browser state, credentials, unrelated source edits or loose intake files belong to this delivery.

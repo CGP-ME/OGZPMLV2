@@ -1,0 +1,142 @@
+{
+  "frozenAtUtc": "2026-12-02T02:25:19.509182+00:00",
+  "status": "ONE_AUTHORIZED_ISOLATED_CAPTURE_COMPLETED_AUTHOR_EVIDENCE_READY_FOR_INDEPENDENT_REVIEW",
+  "pathBase": "repository root",
+  "baseCommit": "053ca99f64de9b3f8940a6ec629a0dc6f2a36566",
+  "candidateTree": "9267ed46dd686d15468044bd9de5f3f33b629caa",
+  "candidatePageSha256": "0cb218b7cdcda79dba789cb400e0d3c0ddd7b66acdd9d7d780ef668b1da1befc",
+  "parentPinReference": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/PARENT-CANDIDATE-PIN.json",
+    "sha256": "1524980be1ca701cd47196e130c0fc680ed7153af9190554cdf1ac65b6e04c3f",
+    "scope": "Parent-owned pre-execution source pin, referenced without editing or treating its historical behaviorExecuted:false as a current result."
+  },
+  "memberCount": 17,
+  "memberBytes": 490674,
+  "members": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/implementation/SOURCE-IDENTITY.json",
+      "sha256": "0ad6935b3c8a17490fec94cc5cb14c68534e22c98f78e1fb744f1ba3d91452af",
+      "bytes": 11493,
+      "lines": 339
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/implementation/saved-result-identity.patch",
+      "sha256": "a5dcb942e811ed7362d2bb69f3442c78d8ad22be086de47314617a4fe02fdc55",
+      "bytes": 980,
+      "lines": 22
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/implementation/MANIFEST.md",
+      "sha256": "3136c2e0e75f1cc6ca1d95db158bfad91464fe6533ddb0a360028c36255c10b8",
+      "bytes": 2135,
+      "lines": 11
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/attempt-01/capture-run.py",
+      "sha256": "b66874490170133a42a6a2114c59dc69f77ed6e52e83bde52d67aedfe632fa1b",
+      "bytes": 2808,
+      "lines": 61
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/attempt-01/fixtures/identity-01.cjs",
+      "sha256": "a3a7fc539decb5a59254a842286560c95810ba0a22ac1cfbb12d3ebd9874b809",
+      "bytes": 16107,
+      "lines": 236
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/attempt-01/fixtures/browser-harness.cjs",
+      "sha256": "a16ccb31e1278574595a5062613f7e8ac94c49955cd26565a2180e121bc9d415",
+      "bytes": 4255,
+      "lines": 96
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/attempt-01/fixtures/csv-inputs.json",
+      "sha256": "344291274b6c103b3a14ed0aced85c094954727e10def57eb786f4c3d8b6e03e",
+      "bytes": 4457,
+      "lines": 4
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/attempt-01/fixtures/before.html",
+      "sha256": "d9f6c44150424b170daa51b916c9e9e786b3f5def725b98fecfb2e11073278bb",
+      "bytes": 58401,
+      "lines": 986
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/attempt-01/fixtures/after.html",
+      "sha256": "0cb218b7cdcda79dba789cb400e0d3c0ddd7b66acdd9d7d780ef668b1da1befc",
+      "bytes": 58738,
+      "lines": 995
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/implementation/PRE-RUN-FREEZE.json",
+      "sha256": "4a3c7639dd535e85c4c1c2f212494c7647caa13f6b9b493e4e4bc463c61acf84",
+      "bytes": 3129,
+      "lines": 67
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/attempt-01/fixtures/release.json",
+      "sha256": "42e6c417b8c9994a8e9dd10817d6540a0c102e7bfdba06f6c3d5a8f12a37f05e",
+      "bytes": 410,
+      "lines": 11
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/attempt-01/runs/identity-01/INVOCATION.json",
+      "sha256": "91ecc8e760a6efe199d8dee7754d023d976adb9d11a71cbfd82dd340746693ea",
+      "bytes": 3520,
+      "lines": 72
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/attempt-01/runs/identity-01/STATUS.json",
+      "sha256": "25201e0fded48d201ca0aab6c454be4a74f8eda80b7be73bf99fb4477ecd58e5",
+      "bytes": 909,
+      "lines": 24
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/attempt-01/runs/identity-01/stdout.log",
+      "sha256": "47720652377e2fe63b086af88c14d8ada0d88768b1668fdb258cd15face9fe74",
+      "bytes": 159074,
+      "lines": 4261
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/attempt-01/runs/identity-01/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "lines": 1
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/attempt-01/runs/identity-01/OBSERVATIONS.json",
+      "sha256": "740eb91fe179db50fa8d0eae12399856bc0974f39763c1ec0aa5aa45bfdba7ad",
+      "bytes": 159034,
+      "lines": 4259
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/implementation/RESULTS.md",
+      "sha256": "fcfc5adff0b1d5038d32b0bc2d13a9105618c08b94a5bb9c8969c53a62bad8b7",
+      "bytes": 5130,
+      "lines": 18
+    }
+  ],
+  "execution": {
+    "targetCaptures": 1,
+    "retries": 0,
+    "launcherExit": 0,
+    "childExit": 0,
+    "observations": 12,
+    "pageBoots": 14,
+    "steps": 86,
+    "checks": 7,
+    "failedChecks": 0,
+    "recordedStorageOperations": 133,
+    "rawOutputPreserved": true,
+    "workingPageUnchangedDuringCapture": true
+  },
+  "finalBoundary": {
+    "head": "053ca99f64de9b3f8940a6ec629a0dc6f2a36566",
+    "indexPaths": [
+      "public/command-center.html"
+    ],
+    "indexOwnership": "Parent staged the candidate; this agent performed no Git mutations.",
+    "inheritedSourceHashesUnchanged": 19
+  },
+  "scope": "Author behavior evidence for one synchronous saved-result key allocator. Independent review/delivery remain parent-owned; no Mercury call or runtime activation."
+}

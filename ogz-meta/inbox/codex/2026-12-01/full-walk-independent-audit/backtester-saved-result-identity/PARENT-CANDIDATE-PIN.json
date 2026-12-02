@@ -1,0 +1,14 @@
+{
+  "recordedAtUtc": "2026-12-02T02:17:54.164254+00:00",
+  "baseCommit": "053ca99f64de9b3f8940a6ec629a0dc6f2a36566",
+  "candidateTree": "9267ed46dd686d15468044bd9de5f3f33b629caa",
+  "sourcePaths": [
+    "public/command-center.html"
+  ],
+  "beforeSha256": "d9f6c44150424b170daa51b916c9e9e786b3f5def725b98fecfb2e11073278bb",
+  "candidatePageSha256": "0cb218b7cdcda79dba789cb400e0d3c0ddd7b66acdd9d7d780ef668b1da1befc",
+  "preRunFreezeSha256": "4a3c7639dd535e85c4c1c2f212494c7647caa13f6b9b493e4e4bc463c61acf84",
+  "verifiedFreezeMembers": 9,
+  "sourceOnlyReview": true,
+  "behaviorExecuted": false
+}

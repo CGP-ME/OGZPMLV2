@@ -841,7 +841,16 @@
     function saveRun(data) {
       const loaded = loadRunList();
       if (!loaded.ok) return { ...loaded, phase: 'catalog-read' };
-      const key = `run:${Date.now()}`;
+      const stem = `run:${Date.now()}`;
+      let key = stem, suffix = 0;
+      while (true) {
+        if (!loaded.value.some(run => run?.key === key)) {
+          const existing = storage.get(key);
+          if (!existing.ok) return { ...existing, phase: 'identity-read' };
+          if (existing.value === null) break;
+        }
+        key = `${stem}:${++suffix}`;
+      }
       let body, catalog;
       try {
         const runs = [...loaded.value, { key, name: data.source, date: new Date().toISOString(), trades: data.summary.totalTrades, pf: data.summary.profitFactor, pnl: data.summary.netPnL }];

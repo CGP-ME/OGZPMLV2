@@ -1,0 +1,162 @@
+{
+  "recordedUtc": "2026-12-02T02:24:55.402158+00:00",
+  "recordedAuthor": "Independent agent B (pine_complete_b)",
+  "phase": "Independent source-first saved-result identity review before author evidence",
+  "question": "How does saving and subsequently reopening/deleting imported backtest results fail or cost Trey money in production?",
+  "alignmentContinuity": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity-review/ALIGNMENT-CONTINUITY.json",
+    "sha256": "3e087b076139b5d8f0406aa0bd24b56aa272b7e7aa7414850942c86b93d9f16f",
+    "bytes": 6691,
+    "lines": 173
+  },
+  "sourcePin": {
+    "base": "053ca99f64de9b3f8940a6ec629a0dc6f2a36566",
+    "candidateTree": "9267ed46dd686d15468044bd9de5f3f33b629caa",
+    "changedPaths": [
+      "public/command-center.html"
+    ],
+    "candidate": {
+      "ref": "9267ed46dd686d15468044bd9de5f3f33b629caa",
+      "path": "public/command-center.html",
+      "sha256": "0cb218b7cdcda79dba789cb400e0d3c0ddd7b66acdd9d7d780ef668b1da1befc",
+      "bytes": 58738,
+      "lines": 995,
+      "blob": "ceb08d9fcd63ca6f2e39bc9c367cceee205a9978"
+    },
+    "baseline": {
+      "ref": "053ca99f64de9b3f8940a6ec629a0dc6f2a36566",
+      "path": "public/command-center.html",
+      "sha256": "d9f6c44150424b170daa51b916c9e9e786b3f5def725b98fecfb2e11073278bb",
+      "bytes": 58401,
+      "lines": 986,
+      "blob": "0cec8aa15a195d6d49d6feed8734fe7b5df911c0"
+    }
+  },
+  "readCoverage": {
+    "candidateRanges": [
+      [
+        1,
+        23
+      ],
+      [
+        97,
+        995
+      ]
+    ],
+    "candidateScope": "Complete inline JavaScript, import routing, all result processors, metrics/rendering, storage wrappers, allocation, catalog, reopen/delete and event callers. CSS-only lines 24-96 not read.",
+    "baseline": "Complete 40-line unified-12 diff, baseline hunk 832-856; unchanged candidate source read directly. No full baseline reread claimed.",
+    "completeDiff": {
+      "sha256": "b054fc1f9030a95fb9f1dcfcc0516be4f09c41b80e2f75e008e63178c578c3bf",
+      "bytes": 1767,
+      "lines": 40,
+      "command": [
+        "git",
+        "diff",
+        "--no-ext-diff",
+        "--no-textconv",
+        "--unified=12",
+        "053ca99f64de9b3f8940a6ec629a0dc6f2a36566",
+        "9267ed46dd686d15468044bd9de5f3f33b629caa",
+        "--",
+        "public/command-center.html"
+      ]
+    },
+    "sourceCopiesCreated": false,
+    "truncation": false
+  },
+  "navigation": {
+    "catalogConsumerSearch": {
+      "command": [
+        "git",
+        "grep",
+        "-n",
+        "-F",
+        "ogz-run-list",
+        "9267ed46dd686d15468044bd9de5f3f33b629caa",
+        "--",
+        "public",
+        "core",
+        "tools",
+        "foundation",
+        "modules",
+        "ogzprime-ssl-server.js"
+      ],
+      "matches": [
+        "public/command-center.html:862",
+        "public/command-center.html:867",
+        "public/command-center.html:884"
+      ],
+      "scopeLimit": "Literal tracked-source search within named production paths; not a whole-repository or computed-key proof."
+    },
+    "pageSurfaceSearch": "Read-only pinned-text search for storage, run keys, FileReader, event handlers and network/coordination APIs. No trading/network action in the reviewed inline script; external analytics script was identified but not audited.",
+    "externalProducers": "No backtest engine or CSV writer reread needed for the changed browser-key allocation: all current page processors converge on saveRun independently of their input identifiers."
+  },
+  "conclusions": [
+    {
+      "status": "source-supported correction",
+      "trigger": "Sequential save invocations share a Date.now value or later revisit an occupied clock stem.",
+      "behavior": "Catalog and stored body occupancy both reserve the full key; suffix allocation precedes serialization/writes.",
+      "evidence": [
+        "public/command-center.html:844-863"
+      ]
+    },
+    {
+      "status": "source-supported compatibility",
+      "trigger": "New suffixed or existing unique unsuffixed catalog entry is opened/deleted.",
+      "behavior": "Full opaque string passes through data-key to exact storage lookup/removal and catalog equality; no timestamp parsing.",
+      "evidence": [
+        "public/command-center.html:876-885",
+        "public/command-center.html:897-903",
+        "public/command-center.html:955-982"
+      ]
+    },
+    {
+      "status": "unchanged residual",
+      "trigger": "Catalog already has duplicate keys from earlier same-clock saves.",
+      "consequence": "Both labels still select one body; deleting either filters all entries for that key. No old body reconstruction/migration.",
+      "evidence": [
+        "baseline public/command-center.html:841-854",
+        "public/command-center.html:856",
+        "public/command-center.html:880-885",
+        "public/command-center.html:973-982"
+      ]
+    },
+    {
+      "status": "unchanged explicit partial outcome",
+      "trigger": "Body write/removal succeeds and subsequent catalog write fails.",
+      "consequence": "Unlisted body or stale catalog entry; UI reports partial completion. Later allocator preserves occupied orphan body.",
+      "evidence": [
+        "public/command-center.html:848-850",
+        "public/command-center.html:860-863",
+        "public/command-center.html:882-885",
+        "public/command-center.html:938-940",
+        "public/command-center.html:965-967"
+      ]
+    }
+  ],
+  "contraryEvidence": "Identity-read error returns before writes; wrappers distinguish null from failed access; valid complete keys are retained end to end; only the key-selection block changed. No imported result-body or financial transformation is added.",
+  "materialLimits": [
+    "Source only: no target execution or installed-browser evidence.",
+    "No cross-context transaction/coordination guarantee; simultaneous-tab behavior unverified.",
+    "Pre-existing duplicate keys are not repaired and overwritten bodies cannot be reconstructed from this change.",
+    "Existing malformed catalog/result-schema and unrelated import/rendering behavior not accepted.",
+    "No trading engine, profitability, financial-policy, runtime activation or full-browser acceptance."
+  ],
+  "evidencePhaseFocus": [
+    "Same-clock distinct imports keep separate bodies and catalog entries.",
+    "Catalog-only, body-only and successive occupied suffixes are preserved.",
+    "Suffixed and legacy unique entries reopen/delete by full key without affecting others.",
+    "Identity-read failure yields visible not-saved outcome without overwriting existing storage.",
+    "Assess preserved author observations when parent releases; no new run requested."
+  ],
+  "priorExposure": "Returning reviewer with earlier storage/CSV/date source and evidence exposure. A lightweight memory-registry lookup read only standing scope/correctness preferences at MEMORY.md:230-234. No historical technical finding or current author/peer packet used in this source phase.",
+  "boundaries": {
+    "targetExecution": false,
+    "authorEvidenceRead": false,
+    "sourceConfigSharedDocsGitRuntimeProviderMutation": false,
+    "realStateOrStorageRead": false,
+    "childAgents": false,
+    "reviewType": "Independent Astra under Trey exception, not Mercury/panel consensus"
+  },
+  "whyKept": "Records the independent source conclusion, exact identities and named residuals before behavioral evidence exchange."
+}

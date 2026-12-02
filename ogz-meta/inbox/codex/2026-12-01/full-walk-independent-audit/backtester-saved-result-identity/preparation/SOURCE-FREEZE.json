@@ -1,0 +1,39 @@
+{
+  "frozenAtUtc": "2026-12-02T01:46:19.343612+00:00",
+  "phase": "READ_ONLY_SOURCE_PREPARATION",
+  "sourcePin": "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+  "outcome": "Current clock-only key can overwrite another import; propose occupied-key-aware allocation at saveRun with date fields unchanged. Cross-tab atomic reservation and existing aliases remain explicit limits.",
+  "members": [
+    {
+      "path": "ALIGNMENT-CONTINUITY.json",
+      "sha256": "95f57603debe3d40ed59539a4af7604f14f911de4f3c2097243ca2b03a1f934a",
+      "bytes": 5380,
+      "lines": 153
+    },
+    {
+      "path": "SOURCE-IDENTITY.json",
+      "sha256": "910ec68752a836fa3446241237689397c0f58266c899eed76232bf2dd4c0a840",
+      "bytes": 6573,
+      "lines": 163
+    },
+    {
+      "path": "SOURCE-PROPOSAL.md",
+      "sha256": "a879db058662dab455f331256527714befe64744a69ab409b0e6cd9957f35845",
+      "bytes": 5765,
+      "lines": 20
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "415bfaf23d9e3b38c56c29a41018fe20b0e785a786378454fc25830894298578",
+      "bytes": 975,
+      "lines": 7
+    }
+  ],
+  "memberCount": 4,
+  "memberBytes": 18693,
+  "newTargetExecutions": 0,
+  "productionChanges": 0,
+  "gitMutations": 0,
+  "nextAction": "Parent inspection before implementation",
+  "selfHashPolicy": "Freeze excludes itself; exact hash supplied in handoff."
+}

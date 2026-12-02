@@ -1,0 +1,67 @@
+{
+  "frozenAtUtc": "2026-12-02T02:16:22.353406+00:00",
+  "status": "PRE_RUN_SOURCE_AND_FIXTURES_AWAITING_PARENT_PIN_INSPECTION_AND_EXECUTION_RELEASE",
+  "pathBase": "repository root",
+  "members": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/implementation/SOURCE-IDENTITY.json",
+      "sha256": "0ad6935b3c8a17490fec94cc5cb14c68534e22c98f78e1fb744f1ba3d91452af",
+      "bytes": 11493,
+      "lines": 339
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/implementation/saved-result-identity.patch",
+      "sha256": "a5dcb942e811ed7362d2bb69f3442c78d8ad22be086de47314617a4fe02fdc55",
+      "bytes": 980,
+      "lines": 22
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/implementation/MANIFEST.md",
+      "sha256": "3136c2e0e75f1cc6ca1d95db158bfad91464fe6533ddb0a360028c36255c10b8",
+      "bytes": 2135,
+      "lines": 11
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/attempt-01/capture-run.py",
+      "sha256": "b66874490170133a42a6a2114c59dc69f77ed6e52e83bde52d67aedfe632fa1b",
+      "bytes": 2808,
+      "lines": 61
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/attempt-01/fixtures/identity-01.cjs",
+      "sha256": "a3a7fc539decb5a59254a842286560c95810ba0a22ac1cfbb12d3ebd9874b809",
+      "bytes": 16107,
+      "lines": 236
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/attempt-01/fixtures/browser-harness.cjs",
+      "sha256": "a16ccb31e1278574595a5062613f7e8ac94c49955cd26565a2180e121bc9d415",
+      "bytes": 4255,
+      "lines": 96
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/attempt-01/fixtures/csv-inputs.json",
+      "sha256": "344291274b6c103b3a14ed0aced85c094954727e10def57eb786f4c3d8b6e03e",
+      "bytes": 4457,
+      "lines": 4
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/attempt-01/fixtures/before.html",
+      "sha256": "d9f6c44150424b170daa51b916c9e9e786b3f5def725b98fecfb2e11073278bb",
+      "bytes": 58401,
+      "lines": 986
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/attempt-01/fixtures/after.html",
+      "sha256": "0cb218b7cdcda79dba789cb400e0d3c0ddd7b66acdd9d7d780ef668b1da1befc",
+      "bytes": 58738,
+      "lines": 995
+    }
+  ],
+  "memberCount": 9,
+  "memberBytes": 159374,
+  "candidateTree": null,
+  "pendingArtifact": "attempt-01/fixtures/release.json will be added only using the parent-supplied tree identity; existing freeze members stay unchanged.",
+  "targetExecutions": 0,
+  "verification": "Static full-page delta equality, inherited-file preservation, operating-read continuity and fixture/source hash checks only."
+}

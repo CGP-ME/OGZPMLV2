@@ -1,0 +1,339 @@
+{
+  "status": "SOURCE_PREPARED_NOT_EXECUTED_AWAITING_PARENT_PIN",
+  "baselineBoundary": {
+    "observedAtUtc": "2026-12-02T02:12:39.064423+00:00",
+    "head": "053ca99f64de9b3f8940a6ec629a0dc6f2a36566",
+    "branch": "codex/archive-legacy-env",
+    "indexPaths": [],
+    "inheritedTrackedDirty": [
+      {
+        "path": "CHANGELOG.md",
+        "sha256": "037b79746944049d72932eb8b2a2f6a6312888fd3cc70bcab6caebae2961c6c1",
+        "bytes": 2342617
+      },
+      {
+        "path": "config/internals.json",
+        "sha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+        "bytes": 104035
+      },
+      {
+        "path": "config/settings.json",
+        "sha256": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae",
+        "bytes": 137355
+      },
+      {
+        "path": "core/ExitContractManager.js",
+        "sha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+        "bytes": 47411
+      },
+      {
+        "path": "core/OrderExecutor.js",
+        "sha256": "522df41fd0ec9aef33b551ffce097dd764251edb51ada42fb41c14ec6418be91",
+        "bytes": 268829
+      },
+      {
+        "path": "core/StateManager.js",
+        "sha256": "94d1c878d1f1dc1e72f4474b344428faf405ac130aa88bb2022818b485a1fd28",
+        "bytes": 209027
+      },
+      {
+        "path": "core/StrategyOrchestrator.js",
+        "sha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+        "bytes": 136510
+      },
+      {
+        "path": "core/TradingLoop.js",
+        "sha256": "80b2458a86a02685ff6206b981fde1cf5576699fbed3fd4d15ff75ae2488f5e7",
+        "bytes": 102929
+      },
+      {
+        "path": "core/dto/DecisionLedgerSchema.js",
+        "sha256": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+        "bytes": 8013
+      },
+      {
+        "path": "foundation/ConfigLoader.js",
+        "sha256": "9b6c17b32d32b958b1832704fb96788e471d9f8e1aa9ddb60493fc51048f50eb",
+        "bytes": 269865
+      },
+      {
+        "path": "modules/DonchianBreakout.js",
+        "sha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+        "bytes": 6696
+      },
+      {
+        "path": "modules/EMATrendRetest.js",
+        "sha256": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3",
+        "bytes": 12638
+      },
+      {
+        "path": "modules/PropSafeEMAPullback.js",
+        "sha256": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1",
+        "bytes": 14012
+      },
+      {
+        "path": "modules/RSI2MeanReversion.js",
+        "sha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+        "bytes": 6981
+      },
+      {
+        "path": "modules/TimeSeriesMomentum.js",
+        "sha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+        "bytes": 7594
+      },
+      {
+        "path": "ogzprime-ssl-server.js",
+        "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+        "bytes": 97289
+      },
+      {
+        "path": "test/mercury-astra-challenger.test.js",
+        "sha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+        "bytes": 23185
+      },
+      {
+        "path": "test/session-router-fail-safe.test.js",
+        "sha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+        "bytes": 31470
+      },
+      {
+        "path": "test/trade-replay-capture-contract.test.js",
+        "sha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+        "bytes": 9715
+      },
+      {
+        "path": "trai_brain/mercury-bridge/react-loop.js",
+        "sha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+        "bytes": 55088
+      }
+    ]
+  },
+  "preparedAtUtc": "2026-12-02T02:15:17.402716+00:00",
+  "scope": "Only saveRun key allocation changes; target execution awaits parent pin and fixture inspection.",
+  "source": {
+    "baseCommit": "053ca99f64de9b3f8940a6ec629a0dc6f2a36566",
+    "before": {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/attempt-01/fixtures/before.html",
+      "sha256": "d9f6c44150424b170daa51b916c9e9e786b3f5def725b98fecfb2e11073278bb",
+      "bytes": 58401,
+      "lines": 986
+    },
+    "candidateWorkingBytes": {
+      "path": "public/command-center.html",
+      "sha256": "0cb218b7cdcda79dba789cb400e0d3c0ddd7b66acdd9d7d780ef668b1da1befc",
+      "bytes": 58738,
+      "lines": 995
+    },
+    "candidateBlobSha1": "ceb08d9fcd63ca6f2e39bc9c367cceee205a9978",
+    "candidateTree": null,
+    "candidateTreeAuthority": "Parent will supply the staged source tree; no candidate tree is fabricated or created here.",
+    "afterFixture": {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/attempt-01/fixtures/after.html",
+      "sha256": "0cb218b7cdcda79dba789cb400e0d3c0ddd7b66acdd9d7d780ef668b1da1befc",
+      "bytes": 58738,
+      "lines": 995
+    },
+    "patch": {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/implementation/saved-result-identity.patch",
+      "sha256": "a5dcb942e811ed7362d2bb69f3442c78d8ad22be086de47314617a4fe02fdc55",
+      "bytes": 980,
+      "lines": 22
+    },
+    "wholePageComparison": "Candidate is byte-for-byte baseline with exactly one replacement: former key declaration becomes the allocation loop. No other bytes differ."
+  },
+  "sourceReadRanges": {
+    "basePage": [
+      [
+        170,
+        195
+      ],
+      [
+        835,
+        986
+      ]
+    ],
+    "candidatePage": [
+      [
+        838,
+        865
+      ],
+      [
+        925,
+        945
+      ]
+    ],
+    "priorAcceptedSourcePreparation": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/preparation/SOURCE-FREEZE.json"
+  },
+  "operatingContinuity": {
+    "basis": {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/preparation/ALIGNMENT-CONTINUITY.json",
+      "sha256": "95f57603debe3d40ed59539a4af7604f14f911de4f3c2097243ca2b03a1f934a",
+      "bytes": 5380,
+      "lines": 153
+    },
+    "claim": "Hash/count continuity only. Reused unchanged parent-accepted complete reads, including full Mercury usage/rules; not new full reads.",
+    "requiredDocuments": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e",
+        "lines": 233,
+        "acceptedReadRangesReused": [
+          [
+            1,
+            233
+          ]
+        ]
+      },
+      {
+        "path": "ogz-meta/AGENTS.md",
+        "sha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+        "lines": 529,
+        "acceptedReadRangesReused": [
+          [
+            1,
+            529
+          ]
+        ]
+      },
+      {
+        "path": "ogz-meta/Alignment/README.md",
+        "sha256": "191391b82c7c5711cef7a2e443c64fc4e54b13258b4a7c736af2f82126cb7d15",
+        "lines": 175,
+        "acceptedReadRangesReused": [
+          [
+            1,
+            175
+          ]
+        ]
+      },
+      {
+        "path": "ogz-meta/Alignment/TREY-DOCTRINE-FABLE-LANE.md",
+        "sha256": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209",
+        "lines": 81,
+        "acceptedReadRangesReused": [
+          [
+            1,
+            81
+          ]
+        ]
+      },
+      {
+        "path": "ogz-meta/Alignment/TREY-RULINGS.md",
+        "sha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2",
+        "lines": 49,
+        "acceptedReadRangesReused": [
+          [
+            1,
+            49
+          ]
+        ]
+      },
+      {
+        "path": "trai_brain/mercury-bridge/README.md",
+        "sha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a",
+        "lines": 287,
+        "acceptedReadRangesReused": [
+          [
+            1,
+            287
+          ]
+        ]
+      },
+      {
+        "path": "mercury.ignore",
+        "sha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840",
+        "lines": 53,
+        "acceptedReadRangesReused": [
+          [
+            1,
+            53
+          ]
+        ]
+      },
+      {
+        "path": "ogz-meta/ROUTING.md",
+        "sha256": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647",
+        "lines": 24,
+        "acceptedReadRangesReused": [
+          [
+            1,
+            24
+          ]
+        ]
+      },
+      {
+        "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/ALIGNMENT-DISPATCH.md",
+        "sha256": "f9e19b4fa2fea84547ae963f8303faa5de7466981557cc1c0f6725a3500a4c02",
+        "lines": 57,
+        "acceptedReadRangesReused": [
+          [
+            1,
+            57
+          ]
+        ]
+      },
+      {
+        "path": "ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md",
+        "sha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+        "lines": 266,
+        "acceptedReadRangesReused": [
+          [
+            1,
+            168
+          ],
+          [
+            234,
+            252
+          ]
+        ]
+      }
+    ],
+    "changedOrMissing": []
+  },
+  "fixturePreparation": {
+    "planFreeze": {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/fixture-plan/FIXTURE-PLAN-FREEZE.json",
+      "sha256": "e38ef02b078c4c1bfab83f4e158213ea53851dca39b7ff3071dcd45553f6be81",
+      "bytes": 2087,
+      "lines": 57
+    },
+    "unchangedPreparedFixtures": [
+      "identity-01.cjs",
+      "browser-harness.cjs",
+      "csv-inputs.json"
+    ],
+    "captureOriginal": {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/capture-run.py",
+      "sha256": "3cfff6a63f98c9b874f4e22810dc4f72c5fd9c91e7253a4c38c7049be4a98ac2",
+      "bytes": 2805,
+      "lines": 61
+    },
+    "captureDerived": {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/attempt-01/capture-run.py",
+      "sha256": "b66874490170133a42a6a2114c59dc69f77ed6e52e83bde52d67aedfe632fa1b",
+      "bytes": 2808,
+      "lines": 61
+    },
+    "captureChanges": "Fixture names, driver entrypoint and payload markers only.",
+    "releaseJson": "Absent pending exact parent-supplied candidate tree and execution release.",
+    "targetExecutions": 0
+  },
+  "finalBoundary": {
+    "head": "053ca99f64de9b3f8940a6ec629a0dc6f2a36566",
+    "indexPaths": [],
+    "inheritedSourceFilesUnchanged": 19,
+    "otherInheritedChangesObserved": [],
+    "preservedSourceFreeze": {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/preparation/SOURCE-FREEZE.json",
+      "sha256": "dd2e322a3085d74200fe6aea70057b2ada27db9d20f35f72f0150337c9e8c52c",
+      "bytes": 1344,
+      "lines": 39
+    }
+  },
+  "verification": "Static diff and exact byte/hash checks only; no target/helper/syntax-check execution, no runtime/provider/Git mutation.",
+  "limits": [
+    "Synchronous page allocation; no atomic concurrent-tab reservation or catalog transaction redesign.",
+    "No migration or recovery of historically overwritten results.",
+    "Browser, behavior and failure-path execution remain unverified until released isolated run."
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "checkedAtUtc": "2026-12-02T01:37:03.604402+00:00",
+  "basis": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-review/ALIGNMENT-CONTINUITY.json",
+    "sha256": "e39249c086fe54f109d2b8821597e9c5cd0a83838ad8430ad0fc7fe6f52a09a4"
+  },
+  "readingClaim": "Reused parent-accepted complete operating reads after all ten current byte hashes/counts matched; this hash check is not a new full read. Nine complete documents plus the designated 187 walk lines remain covered.",
+  "requiredDocuments": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e",
+      "lines": 233,
+      "acceptedCompletedRanges": [
+        [
+          1,
+          233
+        ]
+      ],
+      "matchesAcceptedIdentityAndCount": true
+    },
+    {
+      "path": "ogz-meta/AGENTS.md",
+      "sha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+      "lines": 529,
+      "acceptedCompletedRanges": [
+        [
+          1,
+          529
+        ]
+      ],
+      "matchesAcceptedIdentityAndCount": true
+    },
+    {
+      "path": "ogz-meta/Alignment/README.md",
+      "sha256": "191391b82c7c5711cef7a2e443c64fc4e54b13258b4a7c736af2f82126cb7d15",
+      "lines": 175,
+      "acceptedCompletedRanges": [
+        [
+          1,
+          175
+        ]
+      ],
+      "matchesAcceptedIdentityAndCount": true
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-DOCTRINE-FABLE-LANE.md",
+      "sha256": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209",
+      "lines": 81,
+      "acceptedCompletedRanges": [
+        [
+          1,
+          81
+        ]
+      ],
+      "matchesAcceptedIdentityAndCount": true
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-RULINGS.md",
+      "sha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2",
+      "lines": 49,
+      "acceptedCompletedRanges": [
+        [
+          1,
+          49
+        ]
+      ],
+      "matchesAcceptedIdentityAndCount": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/README.md",
+      "sha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a",
+      "lines": 287,
+      "acceptedCompletedRanges": [
+        [
+          1,
+          287
+        ]
+      ],
+      "matchesAcceptedIdentityAndCount": true
+    },
+    {
+      "path": "mercury.ignore",
+      "sha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840",
+      "lines": 53,
+      "acceptedCompletedRanges": [
+        [
+          1,
+          53
+        ]
+      ],
+      "matchesAcceptedIdentityAndCount": true
+    },
+    {
+      "path": "ogz-meta/ROUTING.md",
+      "sha256": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647",
+      "lines": 24,
+      "acceptedCompletedRanges": [
+        [
+          1,
+          24
+        ]
+      ],
+      "matchesAcceptedIdentityAndCount": true
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/ALIGNMENT-DISPATCH.md",
+      "sha256": "f9e19b4fa2fea84547ae963f8303faa5de7466981557cc1c0f6725a3500a4c02",
+      "lines": 57,
+      "acceptedCompletedRanges": [
+        [
+          1,
+          57
+        ]
+      ],
+      "matchesAcceptedIdentityAndCount": true
+    },
+    {
+      "path": "ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md",
+      "sha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+      "lines": 266,
+      "acceptedCompletedRanges": [
+        [
+          1,
+          168
+        ],
+        [
+          234,
+          252
+        ]
+      ],
+      "matchesAcceptedIdentityAndCount": true
+    }
+  ],
+  "changedOrMissing": [],
+  "checkoutBoundary": {
+    "parentReportedDeliveredCommit": "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+    "gitOperationsThisTask": 0,
+    "headBranchIndexIndependentlyRechecked": false,
+    "reason": "Current assignment explicitly forbids Git operations. Current source bytes will be identified directly without claiming a clean checkout."
+  },
+  "appliedRules": [
+    "Correctness first; read current producer/consumer source before conclusions; prior Date.now collision and persistence review exposure disclosed.",
+    "Fourth Shape: propose producer correction without internal-invariant throws or silent substitution; distinguish identity from presentation dates.",
+    "Full Mercury README 1-287 and current rules remain covered by unchanged accepted reads; this is independent Astra preparation, with no Mercury/provider or paid calls.",
+    "No production/config/shared-doc edits, imports/tests/helper runs, real storage/state/credentials/PM2, Git operations or new subtasks. Preserve inherited edits and all earlier freezes.",
+    "Only assigned preparation output may be written. Scope is imported-result identity creation/lookup; exclude transactions, migration, cross-tab catalog redesign and HTML escaping. Parent inspects before implementation."
+  ],
+  "priorExposure": [
+    "Prior source review identified the Date.now key construction and its conditional replacement risk.",
+    "Earlier header evidence exposed a synchronous baseline collision; it will not be represented as a new current-source reproduction.",
+    "Prior persistence source/evidence reviewed the save/list/reopen/delete path. No prior technical packet is reopened for this source preparation."
+  ]
+}

@@ -1,0 +1,4261 @@
+SAVED_IDENTITY_BEGIN
+{
+  "observations": [
+    {
+      "version": "before",
+      "name": "control-native",
+      "steps": [
+        {
+          "name": "startup-1",
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "value": null
+            }
+          ],
+          "storageSha": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [],
+          "renderedKeys": [],
+          "listHtmlSha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": "",
+          "statusDisplay": null,
+          "sourceLabel": "",
+          "dateRangeLabel": "",
+          "footerTimestamp": "",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "none",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "import",
+          "kind": "import",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [
+            {
+              "name": "native.csv",
+              "bytes": 3815,
+              "sha256": "1e74ac88a3fbb92625315d9a0c5a49aadd7d9016010e4a6be18c26d65b11bde6"
+            }
+          ],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "value": null
+            },
+            {
+              "method": "setItem",
+              "key": "run:1700000000000",
+              "ok": true,
+              "valueSha": "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646"
+            },
+            {
+              "method": "setItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "165fb5419a7a6ce601db60a5638c88138ba8a9154269d4a147b5e119c0b32574"
+            },
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "165fb5419a7a6ce601db60a5638c88138ba8a9154269d4a147b5e119c0b32574"
+            }
+          ],
+          "storageSha": "43553690e49cc219f0c5c6f7eebbd43ac2255c067b48a84780f1cac7a33e3231",
+          "dataSha": "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646",
+          "catalogKeys": [
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "1ea7509522e0bedcdf8ce0d965697e756d961940a1cce32ba08cac373dc98e99",
+          "status": "Result saved in this browser.",
+          "statusDisplay": "block",
+          "sourceLabel": "OGZPrime Backtest",
+          "dateRangeLabel": "Entry dates (UTC): 2025-01-06 → 2025-01-06",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "none",
+          "dashboardDisplay": "block",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "back",
+          "kind": "back",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [],
+          "storageSha": "43553690e49cc219f0c5c6f7eebbd43ac2255c067b48a84780f1cac7a33e3231",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "1ea7509522e0bedcdf8ce0d965697e756d961940a1cce32ba08cac373dc98e99",
+          "status": "Result saved in this browser.",
+          "statusDisplay": "block",
+          "sourceLabel": "OGZPrime Backtest",
+          "dateRangeLabel": "Entry dates (UTC): 2025-01-06 → 2025-01-06",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "reopen",
+          "kind": "open",
+          "key": "run:1700000000000",
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "run:1700000000000",
+              "ok": true,
+              "valueSha": "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646"
+            }
+          ],
+          "storageSha": "43553690e49cc219f0c5c6f7eebbd43ac2255c067b48a84780f1cac7a33e3231",
+          "dataSha": "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646",
+          "catalogKeys": [
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "1ea7509522e0bedcdf8ce0d965697e756d961940a1cce32ba08cac373dc98e99",
+          "status": "Opened saved run.",
+          "statusDisplay": "block",
+          "sourceLabel": "OGZPrime Backtest",
+          "dateRangeLabel": "Entry dates (UTC): 2025-01-06 → 2025-01-06",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "none",
+          "dashboardDisplay": "block",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        }
+      ],
+      "boots": [
+        {
+          "clockMillis": 1700000000000,
+          "initializationError": null
+        }
+      ]
+    },
+    {
+      "version": "before",
+      "name": "control-matrix",
+      "steps": [
+        {
+          "name": "startup-1",
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "value": null
+            }
+          ],
+          "storageSha": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [],
+          "renderedKeys": [],
+          "listHtmlSha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": "",
+          "statusDisplay": null,
+          "sourceLabel": "",
+          "dateRangeLabel": "",
+          "footerTimestamp": "",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "none",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "import",
+          "kind": "import",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [
+            {
+              "name": "matrix.csv",
+              "bytes": 594,
+              "sha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37"
+            }
+          ],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "value": null
+            },
+            {
+              "method": "setItem",
+              "key": "run:1700000000000",
+              "ok": true,
+              "valueSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+            },
+            {
+              "method": "setItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "ce1b974ec91c3350eb5107d7c7b4c5b8336bb3d58a88461623818fbb877333cc"
+            },
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "ce1b974ec91c3350eb5107d7c7b4c5b8336bb3d58a88461623818fbb877333cc"
+            }
+          ],
+          "storageSha": "5db7132b10383a32eff8314042b785e2552412cebcd6b1f828fc5d9365112ca3",
+          "dataSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9",
+          "catalogKeys": [
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "e892306c99e4de80e5bea2e7fd8613a3bbfcf917f0541005d663adad4cac0244",
+          "status": "Result saved in this browser.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "none",
+          "dashboardDisplay": "block",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "back",
+          "kind": "back",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [],
+          "storageSha": "5db7132b10383a32eff8314042b785e2552412cebcd6b1f828fc5d9365112ca3",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "e892306c99e4de80e5bea2e7fd8613a3bbfcf917f0541005d663adad4cac0244",
+          "status": "Result saved in this browser.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "reopen",
+          "kind": "open",
+          "key": "run:1700000000000",
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "run:1700000000000",
+              "ok": true,
+              "valueSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+            }
+          ],
+          "storageSha": "5db7132b10383a32eff8314042b785e2552412cebcd6b1f828fc5d9365112ca3",
+          "dataSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9",
+          "catalogKeys": [
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "e892306c99e4de80e5bea2e7fd8613a3bbfcf917f0541005d663adad4cac0244",
+          "status": "Opened saved run.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "none",
+          "dashboardDisplay": "block",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        }
+      ],
+      "boots": [
+        {
+          "clockMillis": 1700000000000,
+          "initializationError": null
+        }
+      ]
+    },
+    {
+      "version": "before",
+      "name": "repeated-clock",
+      "steps": [
+        {
+          "name": "startup-1",
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "value": null
+            }
+          ],
+          "storageSha": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [],
+          "renderedKeys": [],
+          "listHtmlSha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": "",
+          "statusDisplay": null,
+          "sourceLabel": "",
+          "dateRangeLabel": "",
+          "footerTimestamp": "",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "none",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "native-import",
+          "kind": "import",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [
+            {
+              "name": "native.csv",
+              "bytes": 3815,
+              "sha256": "1e74ac88a3fbb92625315d9a0c5a49aadd7d9016010e4a6be18c26d65b11bde6"
+            }
+          ],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "value": null
+            },
+            {
+              "method": "setItem",
+              "key": "run:1700000000000",
+              "ok": true,
+              "valueSha": "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646"
+            },
+            {
+              "method": "setItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "165fb5419a7a6ce601db60a5638c88138ba8a9154269d4a147b5e119c0b32574"
+            },
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "165fb5419a7a6ce601db60a5638c88138ba8a9154269d4a147b5e119c0b32574"
+            }
+          ],
+          "storageSha": "43553690e49cc219f0c5c6f7eebbd43ac2255c067b48a84780f1cac7a33e3231",
+          "dataSha": "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646",
+          "catalogKeys": [
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "1ea7509522e0bedcdf8ce0d965697e756d961940a1cce32ba08cac373dc98e99",
+          "status": "Result saved in this browser.",
+          "statusDisplay": "block",
+          "sourceLabel": "OGZPrime Backtest",
+          "dateRangeLabel": "Entry dates (UTC): 2025-01-06 → 2025-01-06",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "none",
+          "dashboardDisplay": "block",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "back-1",
+          "kind": "back",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [],
+          "storageSha": "43553690e49cc219f0c5c6f7eebbd43ac2255c067b48a84780f1cac7a33e3231",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "1ea7509522e0bedcdf8ce0d965697e756d961940a1cce32ba08cac373dc98e99",
+          "status": "Result saved in this browser.",
+          "statusDisplay": "block",
+          "sourceLabel": "OGZPrime Backtest",
+          "dateRangeLabel": "Entry dates (UTC): 2025-01-06 → 2025-01-06",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "matrix-import",
+          "kind": "import",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [
+            {
+              "name": "matrix.csv",
+              "bytes": 594,
+              "sha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37"
+            }
+          ],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "165fb5419a7a6ce601db60a5638c88138ba8a9154269d4a147b5e119c0b32574"
+            },
+            {
+              "method": "setItem",
+              "key": "run:1700000000000",
+              "ok": true,
+              "valueSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+            },
+            {
+              "method": "setItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "f7538e1b46508154595d43fa60a7195a8f03ee1512de96c1bfd33c1635d50a67"
+            },
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "f7538e1b46508154595d43fa60a7195a8f03ee1512de96c1bfd33c1635d50a67"
+            }
+          ],
+          "storageSha": "c35e1fbcdb791784050e100865393cc7e2afb71e78c55dc731bfd50383f7f06d",
+          "dataSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "200900f162b8127d6c0df638f367204de5c65b7fa727a425bc5da357a8cfd70b",
+          "status": "Result saved in this browser.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "none",
+          "dashboardDisplay": "block",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "back-2",
+          "kind": "back",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [],
+          "storageSha": "c35e1fbcdb791784050e100865393cc7e2afb71e78c55dc731bfd50383f7f06d",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "200900f162b8127d6c0df638f367204de5c65b7fa727a425bc5da357a8cfd70b",
+          "status": "Result saved in this browser.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "native-open",
+          "kind": "open",
+          "key": "run:1700000000000",
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "run:1700000000000",
+              "ok": true,
+              "valueSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+            }
+          ],
+          "storageSha": "c35e1fbcdb791784050e100865393cc7e2afb71e78c55dc731bfd50383f7f06d",
+          "dataSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "200900f162b8127d6c0df638f367204de5c65b7fa727a425bc5da357a8cfd70b",
+          "status": "Opened saved run.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "none",
+          "dashboardDisplay": "block",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "back-3",
+          "kind": "back",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [],
+          "storageSha": "c35e1fbcdb791784050e100865393cc7e2afb71e78c55dc731bfd50383f7f06d",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "200900f162b8127d6c0df638f367204de5c65b7fa727a425bc5da357a8cfd70b",
+          "status": "Opened saved run.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "matrix-open",
+          "kind": "open",
+          "key": "run:1700000000000",
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "run:1700000000000",
+              "ok": true,
+              "valueSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+            }
+          ],
+          "storageSha": "c35e1fbcdb791784050e100865393cc7e2afb71e78c55dc731bfd50383f7f06d",
+          "dataSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "200900f162b8127d6c0df638f367204de5c65b7fa727a425bc5da357a8cfd70b",
+          "status": "Opened saved run.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "none",
+          "dashboardDisplay": "block",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "back-4",
+          "kind": "back",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [],
+          "storageSha": "c35e1fbcdb791784050e100865393cc7e2afb71e78c55dc731bfd50383f7f06d",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "200900f162b8127d6c0df638f367204de5c65b7fa727a425bc5da357a8cfd70b",
+          "status": "Opened saved run.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "native-delete",
+          "kind": "delete",
+          "key": "run:1700000000000",
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "f7538e1b46508154595d43fa60a7195a8f03ee1512de96c1bfd33c1635d50a67"
+            },
+            {
+              "method": "removeItem",
+              "key": "run:1700000000000",
+              "ok": true
+            },
+            {
+              "method": "setItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            }
+          ],
+          "storageSha": "72cf37f353b363c4dd973f5e6f58db0b74d7a533f89645f1ffbe7186fe22b358",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [],
+          "renderedKeys": [],
+          "listHtmlSha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": "Saved run deleted.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "none",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "survivor-open",
+          "kind": "open",
+          "key": "run:1700000000000",
+          "invoked": false,
+          "unavailable": "Selected row is not available.",
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [],
+          "storageSha": "72cf37f353b363c4dd973f5e6f58db0b74d7a533f89645f1ffbe7186fe22b358",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [],
+          "renderedKeys": [],
+          "listHtmlSha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": "Saved run deleted.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "none",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "back-5",
+          "kind": "back",
+          "key": null,
+          "invoked": false,
+          "unavailable": "Back is not available.",
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [],
+          "storageSha": "72cf37f353b363c4dd973f5e6f58db0b74d7a533f89645f1ffbe7186fe22b358",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [],
+          "renderedKeys": [],
+          "listHtmlSha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": "Saved run deleted.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "none",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "matrix-delete",
+          "kind": "delete",
+          "key": "run:1700000000000",
+          "invoked": false,
+          "unavailable": "Selected row is not available.",
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [],
+          "storageSha": "72cf37f353b363c4dd973f5e6f58db0b74d7a533f89645f1ffbe7186fe22b358",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [],
+          "renderedKeys": [],
+          "listHtmlSha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": "Saved run deleted.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "none",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        }
+      ],
+      "boots": [
+        {
+          "clockMillis": 1700000000000,
+          "initializationError": null
+        }
+      ],
+      "keys": {
+        "firstKey": "run:1700000000000",
+        "secondKey": "run:1700000000000"
+      }
+    },
+    {
+      "version": "before",
+      "name": "occupied-reload",
+      "steps": [
+        {
+          "name": "startup-1",
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "ca30d534ead08ea5d42b611a7e26a52098ed2f42a2a8e9720f8b03aeaaf1f781"
+            }
+          ],
+          "storageSha": "ca672105b829d53cea58e76ceb278f9c0454dca7ca408d03974f6e27f849121d",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1"
+          ],
+          "listHtmlSha": "cc1f35408fa8c221ba2e9715a22c6746472d2419a665753b756f0452d365fef5",
+          "status": "",
+          "statusDisplay": null,
+          "sourceLabel": "",
+          "dateRangeLabel": "",
+          "footerTimestamp": "",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "matrix-import",
+          "kind": "import",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [
+            {
+              "name": "matrix.csv",
+              "bytes": 594,
+              "sha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37"
+            }
+          ],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "ca30d534ead08ea5d42b611a7e26a52098ed2f42a2a8e9720f8b03aeaaf1f781"
+            },
+            {
+              "method": "setItem",
+              "key": "run:1700000000000",
+              "ok": true,
+              "valueSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+            },
+            {
+              "method": "setItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "cd5e584072ba1ecea4b1b5fc11b4c970b6aeefd79d663a926dcff89d78e6f7a5"
+            },
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "cd5e584072ba1ecea4b1b5fc11b4c970b6aeefd79d663a926dcff89d78e6f7a5"
+            }
+          ],
+          "storageSha": "8c0916ed7f7a41faca8920e1856811c7799153e6d794baac20214fae03f108e8",
+          "dataSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "002225125b253714f2c54ade8fd3a1d81851ec11ff46ef107c8be2e597d78da8",
+          "status": "Result saved in this browser.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "none",
+          "dashboardDisplay": "block",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "startup-2",
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "cd5e584072ba1ecea4b1b5fc11b4c970b6aeefd79d663a926dcff89d78e6f7a5"
+            }
+          ],
+          "storageSha": "8c0916ed7f7a41faca8920e1856811c7799153e6d794baac20214fae03f108e8",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "002225125b253714f2c54ade8fd3a1d81851ec11ff46ef107c8be2e597d78da8",
+          "status": "",
+          "statusDisplay": null,
+          "sourceLabel": "",
+          "dateRangeLabel": "",
+          "footerTimestamp": "",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "native-import-after-reload",
+          "kind": "import",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [
+            {
+              "name": "native.csv",
+              "bytes": 3815,
+              "sha256": "1e74ac88a3fbb92625315d9a0c5a49aadd7d9016010e4a6be18c26d65b11bde6"
+            }
+          ],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "cd5e584072ba1ecea4b1b5fc11b4c970b6aeefd79d663a926dcff89d78e6f7a5"
+            },
+            {
+              "method": "setItem",
+              "key": "run:1700000000000",
+              "ok": true,
+              "valueSha": "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646"
+            },
+            {
+              "method": "setItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "00f5efa4f1d6e6428340987eb5647852f6a920f3a4806a36c2f3009c9b586992"
+            },
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "00f5efa4f1d6e6428340987eb5647852f6a920f3a4806a36c2f3009c9b586992"
+            }
+          ],
+          "storageSha": "2e2e99e3398caa0518d12994688fe9d1d79ec9fd4a13007038ec3ffb4ce57931",
+          "dataSha": "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000",
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000",
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "4907114459001b7d97fe8e396cf821097d4768c963fcba38306d915984cf37dd",
+          "status": "Result saved in this browser.",
+          "statusDisplay": "block",
+          "sourceLabel": "OGZPrime Backtest",
+          "dateRangeLabel": "Entry dates (UTC): 2025-01-06 → 2025-01-06",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "none",
+          "dashboardDisplay": "block",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "back-1",
+          "kind": "back",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [],
+          "storageSha": "2e2e99e3398caa0518d12994688fe9d1d79ec9fd4a13007038ec3ffb4ce57931",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000",
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000",
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "4907114459001b7d97fe8e396cf821097d4768c963fcba38306d915984cf37dd",
+          "status": "Result saved in this browser.",
+          "statusDisplay": "block",
+          "sourceLabel": "OGZPrime Backtest",
+          "dateRangeLabel": "Entry dates (UTC): 2025-01-06 → 2025-01-06",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "matrix-open",
+          "kind": "open",
+          "key": "run:1700000000000",
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "run:1700000000000",
+              "ok": true,
+              "valueSha": "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646"
+            }
+          ],
+          "storageSha": "2e2e99e3398caa0518d12994688fe9d1d79ec9fd4a13007038ec3ffb4ce57931",
+          "dataSha": "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000",
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000",
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "4907114459001b7d97fe8e396cf821097d4768c963fcba38306d915984cf37dd",
+          "status": "Opened saved run.",
+          "statusDisplay": "block",
+          "sourceLabel": "OGZPrime Backtest",
+          "dateRangeLabel": "Entry dates (UTC): 2025-01-06 → 2025-01-06",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "none",
+          "dashboardDisplay": "block",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "back-2",
+          "kind": "back",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [],
+          "storageSha": "2e2e99e3398caa0518d12994688fe9d1d79ec9fd4a13007038ec3ffb4ce57931",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000",
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000",
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "4907114459001b7d97fe8e396cf821097d4768c963fcba38306d915984cf37dd",
+          "status": "Opened saved run.",
+          "statusDisplay": "block",
+          "sourceLabel": "OGZPrime Backtest",
+          "dateRangeLabel": "Entry dates (UTC): 2025-01-06 → 2025-01-06",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "native-open",
+          "kind": "open",
+          "key": "run:1700000000000",
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "run:1700000000000",
+              "ok": true,
+              "valueSha": "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646"
+            }
+          ],
+          "storageSha": "2e2e99e3398caa0518d12994688fe9d1d79ec9fd4a13007038ec3ffb4ce57931",
+          "dataSha": "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000",
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000",
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "4907114459001b7d97fe8e396cf821097d4768c963fcba38306d915984cf37dd",
+          "status": "Opened saved run.",
+          "statusDisplay": "block",
+          "sourceLabel": "OGZPrime Backtest",
+          "dateRangeLabel": "Entry dates (UTC): 2025-01-06 → 2025-01-06",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "none",
+          "dashboardDisplay": "block",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "back-3",
+          "kind": "back",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [],
+          "storageSha": "2e2e99e3398caa0518d12994688fe9d1d79ec9fd4a13007038ec3ffb4ce57931",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000",
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000",
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "4907114459001b7d97fe8e396cf821097d4768c963fcba38306d915984cf37dd",
+          "status": "Opened saved run.",
+          "statusDisplay": "block",
+          "sourceLabel": "OGZPrime Backtest",
+          "dateRangeLabel": "Entry dates (UTC): 2025-01-06 → 2025-01-06",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "matrix-delete",
+          "kind": "delete",
+          "key": "run:1700000000000",
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "00f5efa4f1d6e6428340987eb5647852f6a920f3a4806a36c2f3009c9b586992"
+            },
+            {
+              "method": "removeItem",
+              "key": "run:1700000000000",
+              "ok": true
+            },
+            {
+              "method": "setItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "dad50967ca3ca0651494e0b15fde5577ab13a33b82d03f74ca79599c01e8c269"
+            },
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "dad50967ca3ca0651494e0b15fde5577ab13a33b82d03f74ca79599c01e8c269"
+            }
+          ],
+          "storageSha": "98fe03560e54bc393709e36b980d587e70a9dbc90fed1d832e2acfd720204858",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000:1"
+          ],
+          "renderedKeys": [
+            "run:1700000000000:1"
+          ],
+          "listHtmlSha": "26396c4c06d9b38822b796e9c03ea53978228336c9eace44bc32bd54fc222552",
+          "status": "Saved run deleted.",
+          "statusDisplay": "block",
+          "sourceLabel": "OGZPrime Backtest",
+          "dateRangeLabel": "Entry dates (UTC): 2025-01-06 → 2025-01-06",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "survivor-open",
+          "kind": "open",
+          "key": "run:1700000000000",
+          "invoked": false,
+          "unavailable": "Selected row is not available.",
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [],
+          "storageSha": "98fe03560e54bc393709e36b980d587e70a9dbc90fed1d832e2acfd720204858",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000:1"
+          ],
+          "renderedKeys": [
+            "run:1700000000000:1"
+          ],
+          "listHtmlSha": "26396c4c06d9b38822b796e9c03ea53978228336c9eace44bc32bd54fc222552",
+          "status": "Saved run deleted.",
+          "statusDisplay": "block",
+          "sourceLabel": "OGZPrime Backtest",
+          "dateRangeLabel": "Entry dates (UTC): 2025-01-06 → 2025-01-06",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "back-4",
+          "kind": "back",
+          "key": null,
+          "invoked": false,
+          "unavailable": "Back is not available.",
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [],
+          "storageSha": "98fe03560e54bc393709e36b980d587e70a9dbc90fed1d832e2acfd720204858",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000:1"
+          ],
+          "renderedKeys": [
+            "run:1700000000000:1"
+          ],
+          "listHtmlSha": "26396c4c06d9b38822b796e9c03ea53978228336c9eace44bc32bd54fc222552",
+          "status": "Saved run deleted.",
+          "statusDisplay": "block",
+          "sourceLabel": "OGZPrime Backtest",
+          "dateRangeLabel": "Entry dates (UTC): 2025-01-06 → 2025-01-06",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "native-delete",
+          "kind": "delete",
+          "key": "run:1700000000000",
+          "invoked": false,
+          "unavailable": "Selected row is not available.",
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [],
+          "storageSha": "98fe03560e54bc393709e36b980d587e70a9dbc90fed1d832e2acfd720204858",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000:1"
+          ],
+          "renderedKeys": [
+            "run:1700000000000:1"
+          ],
+          "listHtmlSha": "26396c4c06d9b38822b796e9c03ea53978228336c9eace44bc32bd54fc222552",
+          "status": "Saved run deleted.",
+          "statusDisplay": "block",
+          "sourceLabel": "OGZPrime Backtest",
+          "dateRangeLabel": "Entry dates (UTC): 2025-01-06 → 2025-01-06",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        }
+      ],
+      "boots": [
+        {
+          "clockMillis": 1700000000000,
+          "initializationError": null
+        },
+        {
+          "clockMillis": 1700000000000,
+          "initializationError": null
+        }
+      ],
+      "syntheticSeed": {
+        "fromControl": "control-native/import",
+        "catalogOnly": "run:1700000000000:1",
+        "bodyOnly": "run:1700000000000:2",
+        "bodyOnlyFromControl": "control-matrix/import"
+      },
+      "keys": {
+        "firstKey": "run:1700000000000",
+        "secondKey": "run:1700000000000"
+      }
+    },
+    {
+      "version": "before",
+      "name": "lookup-failure",
+      "steps": [
+        {
+          "name": "startup-1",
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "165fb5419a7a6ce601db60a5638c88138ba8a9154269d4a147b5e119c0b32574"
+            }
+          ],
+          "storageSha": "43553690e49cc219f0c5c6f7eebbd43ac2255c067b48a84780f1cac7a33e3231",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "1ea7509522e0bedcdf8ce0d965697e756d961940a1cce32ba08cac373dc98e99",
+          "status": "",
+          "statusDisplay": null,
+          "sourceLabel": "",
+          "dateRangeLabel": "",
+          "footerTimestamp": "",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "matrix-import",
+          "kind": "import",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [
+            {
+              "name": "matrix.csv",
+              "bytes": 594,
+              "sha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37"
+            }
+          ],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "165fb5419a7a6ce601db60a5638c88138ba8a9154269d4a147b5e119c0b32574"
+            },
+            {
+              "method": "setItem",
+              "key": "run:1700000000000",
+              "ok": true,
+              "valueSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+            },
+            {
+              "method": "setItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "f7538e1b46508154595d43fa60a7195a8f03ee1512de96c1bfd33c1635d50a67"
+            },
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "f7538e1b46508154595d43fa60a7195a8f03ee1512de96c1bfd33c1635d50a67"
+            }
+          ],
+          "storageSha": "c35e1fbcdb791784050e100865393cc7e2afb71e78c55dc731bfd50383f7f06d",
+          "dataSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "200900f162b8127d6c0df638f367204de5c65b7fa727a425bc5da357a8cfd70b",
+          "status": "Result saved in this browser.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "none",
+          "dashboardDisplay": "block",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": [
+            {
+              "method": "getItem",
+              "keyPrefix": "run:",
+              "occurrence": 1,
+              "message": "synthetic identity lookup failure",
+              "remaining": 1
+            }
+          ]
+        },
+        {
+          "name": "back",
+          "kind": "back",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [],
+          "storageSha": "c35e1fbcdb791784050e100865393cc7e2afb71e78c55dc731bfd50383f7f06d",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "200900f162b8127d6c0df638f367204de5c65b7fa727a425bc5da357a8cfd70b",
+          "status": "Result saved in this browser.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": [
+            {
+              "method": "getItem",
+              "keyPrefix": "run:",
+              "occurrence": 1,
+              "message": "synthetic identity lookup failure",
+              "remaining": 1
+            }
+          ]
+        }
+      ],
+      "boots": [
+        {
+          "clockMillis": 1700000000000,
+          "initializationError": null
+        }
+      ]
+    },
+    {
+      "version": "before",
+      "name": "unused-clock",
+      "steps": [
+        {
+          "name": "startup-1",
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "165fb5419a7a6ce601db60a5638c88138ba8a9154269d4a147b5e119c0b32574"
+            }
+          ],
+          "storageSha": "43553690e49cc219f0c5c6f7eebbd43ac2255c067b48a84780f1cac7a33e3231",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "1ea7509522e0bedcdf8ce0d965697e756d961940a1cce32ba08cac373dc98e99",
+          "status": "",
+          "statusDisplay": null,
+          "sourceLabel": "",
+          "dateRangeLabel": "",
+          "footerTimestamp": "",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "matrix-import",
+          "kind": "import",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [
+            {
+              "name": "matrix.csv",
+              "bytes": 594,
+              "sha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37"
+            }
+          ],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "165fb5419a7a6ce601db60a5638c88138ba8a9154269d4a147b5e119c0b32574"
+            },
+            {
+              "method": "setItem",
+              "key": "run:1700000001000",
+              "ok": true,
+              "valueSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+            },
+            {
+              "method": "setItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "207dc5a9d45c434eddc8ee547b4586e1269b5fca1f89f5b1461ed6bfaca3e406"
+            },
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "207dc5a9d45c434eddc8ee547b4586e1269b5fca1f89f5b1461ed6bfaca3e406"
+            }
+          ],
+          "storageSha": "b6e1f1bbdee9b7706ae721088e7a46c15e459215a05690c76c71e32c7ee1d7f4",
+          "dataSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000001000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000001000"
+          ],
+          "listHtmlSha": "b68a50e24e1dc8b81e1f0e172d727e481e4307aedd2a422775739880f65ea19e",
+          "status": "Result saved in this browser.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "none",
+          "dashboardDisplay": "block",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "back",
+          "kind": "back",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [],
+          "storageSha": "b6e1f1bbdee9b7706ae721088e7a46c15e459215a05690c76c71e32c7ee1d7f4",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000001000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000001000"
+          ],
+          "listHtmlSha": "b68a50e24e1dc8b81e1f0e172d727e481e4307aedd2a422775739880f65ea19e",
+          "status": "Result saved in this browser.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "reopen",
+          "kind": "open",
+          "key": "run:1700000001000",
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "run:1700000001000",
+              "ok": true,
+              "valueSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+            }
+          ],
+          "storageSha": "b6e1f1bbdee9b7706ae721088e7a46c15e459215a05690c76c71e32c7ee1d7f4",
+          "dataSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000001000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000001000"
+          ],
+          "listHtmlSha": "b68a50e24e1dc8b81e1f0e172d727e481e4307aedd2a422775739880f65ea19e",
+          "status": "Opened saved run.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "none",
+          "dashboardDisplay": "block",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "back-2",
+          "kind": "back",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [],
+          "storageSha": "b6e1f1bbdee9b7706ae721088e7a46c15e459215a05690c76c71e32c7ee1d7f4",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000001000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000001000"
+          ],
+          "listHtmlSha": "b68a50e24e1dc8b81e1f0e172d727e481e4307aedd2a422775739880f65ea19e",
+          "status": "Opened saved run.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "delete",
+          "kind": "delete",
+          "key": "run:1700000001000",
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "207dc5a9d45c434eddc8ee547b4586e1269b5fca1f89f5b1461ed6bfaca3e406"
+            },
+            {
+              "method": "removeItem",
+              "key": "run:1700000001000",
+              "ok": true
+            },
+            {
+              "method": "setItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "165fb5419a7a6ce601db60a5638c88138ba8a9154269d4a147b5e119c0b32574"
+            },
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "165fb5419a7a6ce601db60a5638c88138ba8a9154269d4a147b5e119c0b32574"
+            }
+          ],
+          "storageSha": "43553690e49cc219f0c5c6f7eebbd43ac2255c067b48a84780f1cac7a33e3231",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "1ea7509522e0bedcdf8ce0d965697e756d961940a1cce32ba08cac373dc98e99",
+          "status": "Saved run deleted.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        }
+      ],
+      "boots": [
+        {
+          "clockMillis": 1700000001000,
+          "initializationError": null
+        }
+      ],
+      "key": "run:1700000001000"
+    },
+    {
+      "version": "after",
+      "name": "control-native",
+      "steps": [
+        {
+          "name": "startup-1",
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "value": null
+            }
+          ],
+          "storageSha": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [],
+          "renderedKeys": [],
+          "listHtmlSha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": "",
+          "statusDisplay": null,
+          "sourceLabel": "",
+          "dateRangeLabel": "",
+          "footerTimestamp": "",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "none",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "import",
+          "kind": "import",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [
+            {
+              "name": "native.csv",
+              "bytes": 3815,
+              "sha256": "1e74ac88a3fbb92625315d9a0c5a49aadd7d9016010e4a6be18c26d65b11bde6"
+            }
+          ],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "value": null
+            },
+            {
+              "method": "getItem",
+              "key": "run:1700000000000",
+              "ok": true,
+              "value": null
+            },
+            {
+              "method": "setItem",
+              "key": "run:1700000000000",
+              "ok": true,
+              "valueSha": "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646"
+            },
+            {
+              "method": "setItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "165fb5419a7a6ce601db60a5638c88138ba8a9154269d4a147b5e119c0b32574"
+            },
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "165fb5419a7a6ce601db60a5638c88138ba8a9154269d4a147b5e119c0b32574"
+            }
+          ],
+          "storageSha": "43553690e49cc219f0c5c6f7eebbd43ac2255c067b48a84780f1cac7a33e3231",
+          "dataSha": "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646",
+          "catalogKeys": [
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "1ea7509522e0bedcdf8ce0d965697e756d961940a1cce32ba08cac373dc98e99",
+          "status": "Result saved in this browser.",
+          "statusDisplay": "block",
+          "sourceLabel": "OGZPrime Backtest",
+          "dateRangeLabel": "Entry dates (UTC): 2025-01-06 → 2025-01-06",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "none",
+          "dashboardDisplay": "block",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "back",
+          "kind": "back",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [],
+          "storageSha": "43553690e49cc219f0c5c6f7eebbd43ac2255c067b48a84780f1cac7a33e3231",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "1ea7509522e0bedcdf8ce0d965697e756d961940a1cce32ba08cac373dc98e99",
+          "status": "Result saved in this browser.",
+          "statusDisplay": "block",
+          "sourceLabel": "OGZPrime Backtest",
+          "dateRangeLabel": "Entry dates (UTC): 2025-01-06 → 2025-01-06",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "reopen",
+          "kind": "open",
+          "key": "run:1700000000000",
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "run:1700000000000",
+              "ok": true,
+              "valueSha": "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646"
+            }
+          ],
+          "storageSha": "43553690e49cc219f0c5c6f7eebbd43ac2255c067b48a84780f1cac7a33e3231",
+          "dataSha": "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646",
+          "catalogKeys": [
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "1ea7509522e0bedcdf8ce0d965697e756d961940a1cce32ba08cac373dc98e99",
+          "status": "Opened saved run.",
+          "statusDisplay": "block",
+          "sourceLabel": "OGZPrime Backtest",
+          "dateRangeLabel": "Entry dates (UTC): 2025-01-06 → 2025-01-06",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "none",
+          "dashboardDisplay": "block",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        }
+      ],
+      "boots": [
+        {
+          "clockMillis": 1700000000000,
+          "initializationError": null
+        }
+      ]
+    },
+    {
+      "version": "after",
+      "name": "control-matrix",
+      "steps": [
+        {
+          "name": "startup-1",
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "value": null
+            }
+          ],
+          "storageSha": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [],
+          "renderedKeys": [],
+          "listHtmlSha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": "",
+          "statusDisplay": null,
+          "sourceLabel": "",
+          "dateRangeLabel": "",
+          "footerTimestamp": "",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "none",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "import",
+          "kind": "import",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [
+            {
+              "name": "matrix.csv",
+              "bytes": 594,
+              "sha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37"
+            }
+          ],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "value": null
+            },
+            {
+              "method": "getItem",
+              "key": "run:1700000000000",
+              "ok": true,
+              "value": null
+            },
+            {
+              "method": "setItem",
+              "key": "run:1700000000000",
+              "ok": true,
+              "valueSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+            },
+            {
+              "method": "setItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "ce1b974ec91c3350eb5107d7c7b4c5b8336bb3d58a88461623818fbb877333cc"
+            },
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "ce1b974ec91c3350eb5107d7c7b4c5b8336bb3d58a88461623818fbb877333cc"
+            }
+          ],
+          "storageSha": "5db7132b10383a32eff8314042b785e2552412cebcd6b1f828fc5d9365112ca3",
+          "dataSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9",
+          "catalogKeys": [
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "e892306c99e4de80e5bea2e7fd8613a3bbfcf917f0541005d663adad4cac0244",
+          "status": "Result saved in this browser.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "none",
+          "dashboardDisplay": "block",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "back",
+          "kind": "back",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [],
+          "storageSha": "5db7132b10383a32eff8314042b785e2552412cebcd6b1f828fc5d9365112ca3",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "e892306c99e4de80e5bea2e7fd8613a3bbfcf917f0541005d663adad4cac0244",
+          "status": "Result saved in this browser.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "reopen",
+          "kind": "open",
+          "key": "run:1700000000000",
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "run:1700000000000",
+              "ok": true,
+              "valueSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+            }
+          ],
+          "storageSha": "5db7132b10383a32eff8314042b785e2552412cebcd6b1f828fc5d9365112ca3",
+          "dataSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9",
+          "catalogKeys": [
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "e892306c99e4de80e5bea2e7fd8613a3bbfcf917f0541005d663adad4cac0244",
+          "status": "Opened saved run.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "none",
+          "dashboardDisplay": "block",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        }
+      ],
+      "boots": [
+        {
+          "clockMillis": 1700000000000,
+          "initializationError": null
+        }
+      ]
+    },
+    {
+      "version": "after",
+      "name": "repeated-clock",
+      "steps": [
+        {
+          "name": "startup-1",
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "value": null
+            }
+          ],
+          "storageSha": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [],
+          "renderedKeys": [],
+          "listHtmlSha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": "",
+          "statusDisplay": null,
+          "sourceLabel": "",
+          "dateRangeLabel": "",
+          "footerTimestamp": "",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "none",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "native-import",
+          "kind": "import",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [
+            {
+              "name": "native.csv",
+              "bytes": 3815,
+              "sha256": "1e74ac88a3fbb92625315d9a0c5a49aadd7d9016010e4a6be18c26d65b11bde6"
+            }
+          ],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "value": null
+            },
+            {
+              "method": "getItem",
+              "key": "run:1700000000000",
+              "ok": true,
+              "value": null
+            },
+            {
+              "method": "setItem",
+              "key": "run:1700000000000",
+              "ok": true,
+              "valueSha": "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646"
+            },
+            {
+              "method": "setItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "165fb5419a7a6ce601db60a5638c88138ba8a9154269d4a147b5e119c0b32574"
+            },
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "165fb5419a7a6ce601db60a5638c88138ba8a9154269d4a147b5e119c0b32574"
+            }
+          ],
+          "storageSha": "43553690e49cc219f0c5c6f7eebbd43ac2255c067b48a84780f1cac7a33e3231",
+          "dataSha": "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646",
+          "catalogKeys": [
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "1ea7509522e0bedcdf8ce0d965697e756d961940a1cce32ba08cac373dc98e99",
+          "status": "Result saved in this browser.",
+          "statusDisplay": "block",
+          "sourceLabel": "OGZPrime Backtest",
+          "dateRangeLabel": "Entry dates (UTC): 2025-01-06 → 2025-01-06",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "none",
+          "dashboardDisplay": "block",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "back-1",
+          "kind": "back",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [],
+          "storageSha": "43553690e49cc219f0c5c6f7eebbd43ac2255c067b48a84780f1cac7a33e3231",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "1ea7509522e0bedcdf8ce0d965697e756d961940a1cce32ba08cac373dc98e99",
+          "status": "Result saved in this browser.",
+          "statusDisplay": "block",
+          "sourceLabel": "OGZPrime Backtest",
+          "dateRangeLabel": "Entry dates (UTC): 2025-01-06 → 2025-01-06",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "matrix-import",
+          "kind": "import",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [
+            {
+              "name": "matrix.csv",
+              "bytes": 594,
+              "sha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37"
+            }
+          ],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "165fb5419a7a6ce601db60a5638c88138ba8a9154269d4a147b5e119c0b32574"
+            },
+            {
+              "method": "getItem",
+              "key": "run:1700000000000:1",
+              "ok": true,
+              "value": null
+            },
+            {
+              "method": "setItem",
+              "key": "run:1700000000000:1",
+              "ok": true,
+              "valueSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+            },
+            {
+              "method": "setItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "6e63f04bf5bf7f46464e71efccb2b8962f48e4021d16b1f02c077c88b4c0b04e"
+            },
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "6e63f04bf5bf7f46464e71efccb2b8962f48e4021d16b1f02c077c88b4c0b04e"
+            }
+          ],
+          "storageSha": "d47160ba7fc2f5aba26890b095baf816f37271ddc566ac06d645e74e53437883",
+          "dataSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1"
+          ],
+          "listHtmlSha": "6bf8a197a9b6932a42869fc20efb5514968516e47a19f71daad168378cf339b5",
+          "status": "Result saved in this browser.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "none",
+          "dashboardDisplay": "block",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "back-2",
+          "kind": "back",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [],
+          "storageSha": "d47160ba7fc2f5aba26890b095baf816f37271ddc566ac06d645e74e53437883",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1"
+          ],
+          "listHtmlSha": "6bf8a197a9b6932a42869fc20efb5514968516e47a19f71daad168378cf339b5",
+          "status": "Result saved in this browser.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "native-open",
+          "kind": "open",
+          "key": "run:1700000000000",
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "run:1700000000000",
+              "ok": true,
+              "valueSha": "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646"
+            }
+          ],
+          "storageSha": "d47160ba7fc2f5aba26890b095baf816f37271ddc566ac06d645e74e53437883",
+          "dataSha": "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1"
+          ],
+          "listHtmlSha": "6bf8a197a9b6932a42869fc20efb5514968516e47a19f71daad168378cf339b5",
+          "status": "Opened saved run.",
+          "statusDisplay": "block",
+          "sourceLabel": "OGZPrime Backtest",
+          "dateRangeLabel": "Entry dates (UTC): 2025-01-06 → 2025-01-06",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "none",
+          "dashboardDisplay": "block",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "back-3",
+          "kind": "back",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [],
+          "storageSha": "d47160ba7fc2f5aba26890b095baf816f37271ddc566ac06d645e74e53437883",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1"
+          ],
+          "listHtmlSha": "6bf8a197a9b6932a42869fc20efb5514968516e47a19f71daad168378cf339b5",
+          "status": "Opened saved run.",
+          "statusDisplay": "block",
+          "sourceLabel": "OGZPrime Backtest",
+          "dateRangeLabel": "Entry dates (UTC): 2025-01-06 → 2025-01-06",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "matrix-open",
+          "kind": "open",
+          "key": "run:1700000000000:1",
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "run:1700000000000:1",
+              "ok": true,
+              "valueSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+            }
+          ],
+          "storageSha": "d47160ba7fc2f5aba26890b095baf816f37271ddc566ac06d645e74e53437883",
+          "dataSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1"
+          ],
+          "listHtmlSha": "6bf8a197a9b6932a42869fc20efb5514968516e47a19f71daad168378cf339b5",
+          "status": "Opened saved run.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "none",
+          "dashboardDisplay": "block",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "back-4",
+          "kind": "back",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [],
+          "storageSha": "d47160ba7fc2f5aba26890b095baf816f37271ddc566ac06d645e74e53437883",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1"
+          ],
+          "listHtmlSha": "6bf8a197a9b6932a42869fc20efb5514968516e47a19f71daad168378cf339b5",
+          "status": "Opened saved run.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "native-delete",
+          "kind": "delete",
+          "key": "run:1700000000000",
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "6e63f04bf5bf7f46464e71efccb2b8962f48e4021d16b1f02c077c88b4c0b04e"
+            },
+            {
+              "method": "removeItem",
+              "key": "run:1700000000000",
+              "ok": true
+            },
+            {
+              "method": "setItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "db87587f3e225c1e35c545d9b118f8f51af3f5cc75df582e77182a135b85d40e"
+            },
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "db87587f3e225c1e35c545d9b118f8f51af3f5cc75df582e77182a135b85d40e"
+            }
+          ],
+          "storageSha": "5daaed38a0e8e81db4a202f813a85b7a23d1a8aac3c9e0622aba5c7760b4e0d7",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000:1"
+          ],
+          "renderedKeys": [
+            "run:1700000000000:1"
+          ],
+          "listHtmlSha": "7b3a709235eb2d8dc22db507f5ce2526b9ced5601ff505735e539ed1704d76d2",
+          "status": "Saved run deleted.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "survivor-open",
+          "kind": "open",
+          "key": "run:1700000000000:1",
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "run:1700000000000:1",
+              "ok": true,
+              "valueSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+            }
+          ],
+          "storageSha": "5daaed38a0e8e81db4a202f813a85b7a23d1a8aac3c9e0622aba5c7760b4e0d7",
+          "dataSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9",
+          "catalogKeys": [
+            "run:1700000000000:1"
+          ],
+          "renderedKeys": [
+            "run:1700000000000:1"
+          ],
+          "listHtmlSha": "7b3a709235eb2d8dc22db507f5ce2526b9ced5601ff505735e539ed1704d76d2",
+          "status": "Opened saved run.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "none",
+          "dashboardDisplay": "block",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "back-5",
+          "kind": "back",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [],
+          "storageSha": "5daaed38a0e8e81db4a202f813a85b7a23d1a8aac3c9e0622aba5c7760b4e0d7",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000:1"
+          ],
+          "renderedKeys": [
+            "run:1700000000000:1"
+          ],
+          "listHtmlSha": "7b3a709235eb2d8dc22db507f5ce2526b9ced5601ff505735e539ed1704d76d2",
+          "status": "Opened saved run.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "matrix-delete",
+          "kind": "delete",
+          "key": "run:1700000000000:1",
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "db87587f3e225c1e35c545d9b118f8f51af3f5cc75df582e77182a135b85d40e"
+            },
+            {
+              "method": "removeItem",
+              "key": "run:1700000000000:1",
+              "ok": true
+            },
+            {
+              "method": "setItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            }
+          ],
+          "storageSha": "72cf37f353b363c4dd973f5e6f58db0b74d7a533f89645f1ffbe7186fe22b358",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [],
+          "renderedKeys": [],
+          "listHtmlSha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "status": "Saved run deleted.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "none",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        }
+      ],
+      "boots": [
+        {
+          "clockMillis": 1700000000000,
+          "initializationError": null
+        }
+      ],
+      "keys": {
+        "firstKey": "run:1700000000000",
+        "secondKey": "run:1700000000000:1"
+      }
+    },
+    {
+      "version": "after",
+      "name": "occupied-reload",
+      "steps": [
+        {
+          "name": "startup-1",
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "ca30d534ead08ea5d42b611a7e26a52098ed2f42a2a8e9720f8b03aeaaf1f781"
+            }
+          ],
+          "storageSha": "ca672105b829d53cea58e76ceb278f9c0454dca7ca408d03974f6e27f849121d",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1"
+          ],
+          "listHtmlSha": "cc1f35408fa8c221ba2e9715a22c6746472d2419a665753b756f0452d365fef5",
+          "status": "",
+          "statusDisplay": null,
+          "sourceLabel": "",
+          "dateRangeLabel": "",
+          "footerTimestamp": "",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "matrix-import",
+          "kind": "import",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [
+            {
+              "name": "matrix.csv",
+              "bytes": 594,
+              "sha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37"
+            }
+          ],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "ca30d534ead08ea5d42b611a7e26a52098ed2f42a2a8e9720f8b03aeaaf1f781"
+            },
+            {
+              "method": "getItem",
+              "key": "run:1700000000000:2",
+              "ok": true,
+              "valueSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+            },
+            {
+              "method": "getItem",
+              "key": "run:1700000000000:3",
+              "ok": true,
+              "value": null
+            },
+            {
+              "method": "setItem",
+              "key": "run:1700000000000:3",
+              "ok": true,
+              "valueSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+            },
+            {
+              "method": "setItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "c7837b7a6618d7a9693f8a9973b7bec43de7aac5b4cede21bc72faf01810f74f"
+            },
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "c7837b7a6618d7a9693f8a9973b7bec43de7aac5b4cede21bc72faf01810f74f"
+            }
+          ],
+          "storageSha": "2d7d00db422c0a6b537059bec2bab81d37acd6f7ce1ca651b415a52fb00c3b6d",
+          "dataSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000:3"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000:3"
+          ],
+          "listHtmlSha": "5fc000d9906cdc343b03c16bd8f8852c1802e82b692dc3d552e9e8e672b8624b",
+          "status": "Result saved in this browser.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "none",
+          "dashboardDisplay": "block",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "startup-2",
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "c7837b7a6618d7a9693f8a9973b7bec43de7aac5b4cede21bc72faf01810f74f"
+            }
+          ],
+          "storageSha": "2d7d00db422c0a6b537059bec2bab81d37acd6f7ce1ca651b415a52fb00c3b6d",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000:3"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000:3"
+          ],
+          "listHtmlSha": "5fc000d9906cdc343b03c16bd8f8852c1802e82b692dc3d552e9e8e672b8624b",
+          "status": "",
+          "statusDisplay": null,
+          "sourceLabel": "",
+          "dateRangeLabel": "",
+          "footerTimestamp": "",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "native-import-after-reload",
+          "kind": "import",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [
+            {
+              "name": "native.csv",
+              "bytes": 3815,
+              "sha256": "1e74ac88a3fbb92625315d9a0c5a49aadd7d9016010e4a6be18c26d65b11bde6"
+            }
+          ],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "c7837b7a6618d7a9693f8a9973b7bec43de7aac5b4cede21bc72faf01810f74f"
+            },
+            {
+              "method": "getItem",
+              "key": "run:1700000000000:2",
+              "ok": true,
+              "valueSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+            },
+            {
+              "method": "getItem",
+              "key": "run:1700000000000:4",
+              "ok": true,
+              "value": null
+            },
+            {
+              "method": "setItem",
+              "key": "run:1700000000000:4",
+              "ok": true,
+              "valueSha": "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646"
+            },
+            {
+              "method": "setItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "f00563c219540e1f0fb78f16b9018e0a62c0b4493e72d0904717036afc306333"
+            },
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "f00563c219540e1f0fb78f16b9018e0a62c0b4493e72d0904717036afc306333"
+            }
+          ],
+          "storageSha": "effeee4b9cf9d62de85610c8ac734a2ea20843850d0e23efa5f3518933395458",
+          "dataSha": "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000:3",
+            "run:1700000000000:4"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000:3",
+            "run:1700000000000:4"
+          ],
+          "listHtmlSha": "bd4a795e906d55f141142b85c2ca9e1aa8b3943931f6f20a6c9123220173fd32",
+          "status": "Result saved in this browser.",
+          "statusDisplay": "block",
+          "sourceLabel": "OGZPrime Backtest",
+          "dateRangeLabel": "Entry dates (UTC): 2025-01-06 → 2025-01-06",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "none",
+          "dashboardDisplay": "block",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "back-1",
+          "kind": "back",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [],
+          "storageSha": "effeee4b9cf9d62de85610c8ac734a2ea20843850d0e23efa5f3518933395458",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000:3",
+            "run:1700000000000:4"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000:3",
+            "run:1700000000000:4"
+          ],
+          "listHtmlSha": "bd4a795e906d55f141142b85c2ca9e1aa8b3943931f6f20a6c9123220173fd32",
+          "status": "Result saved in this browser.",
+          "statusDisplay": "block",
+          "sourceLabel": "OGZPrime Backtest",
+          "dateRangeLabel": "Entry dates (UTC): 2025-01-06 → 2025-01-06",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "matrix-open",
+          "kind": "open",
+          "key": "run:1700000000000:3",
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "run:1700000000000:3",
+              "ok": true,
+              "valueSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+            }
+          ],
+          "storageSha": "effeee4b9cf9d62de85610c8ac734a2ea20843850d0e23efa5f3518933395458",
+          "dataSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000:3",
+            "run:1700000000000:4"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000:3",
+            "run:1700000000000:4"
+          ],
+          "listHtmlSha": "bd4a795e906d55f141142b85c2ca9e1aa8b3943931f6f20a6c9123220173fd32",
+          "status": "Opened saved run.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "none",
+          "dashboardDisplay": "block",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "back-2",
+          "kind": "back",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [],
+          "storageSha": "effeee4b9cf9d62de85610c8ac734a2ea20843850d0e23efa5f3518933395458",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000:3",
+            "run:1700000000000:4"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000:3",
+            "run:1700000000000:4"
+          ],
+          "listHtmlSha": "bd4a795e906d55f141142b85c2ca9e1aa8b3943931f6f20a6c9123220173fd32",
+          "status": "Opened saved run.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "native-open",
+          "kind": "open",
+          "key": "run:1700000000000:4",
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "run:1700000000000:4",
+              "ok": true,
+              "valueSha": "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646"
+            }
+          ],
+          "storageSha": "effeee4b9cf9d62de85610c8ac734a2ea20843850d0e23efa5f3518933395458",
+          "dataSha": "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000:3",
+            "run:1700000000000:4"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000:3",
+            "run:1700000000000:4"
+          ],
+          "listHtmlSha": "bd4a795e906d55f141142b85c2ca9e1aa8b3943931f6f20a6c9123220173fd32",
+          "status": "Opened saved run.",
+          "statusDisplay": "block",
+          "sourceLabel": "OGZPrime Backtest",
+          "dateRangeLabel": "Entry dates (UTC): 2025-01-06 → 2025-01-06",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "none",
+          "dashboardDisplay": "block",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "back-3",
+          "kind": "back",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [],
+          "storageSha": "effeee4b9cf9d62de85610c8ac734a2ea20843850d0e23efa5f3518933395458",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000:3",
+            "run:1700000000000:4"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000:3",
+            "run:1700000000000:4"
+          ],
+          "listHtmlSha": "bd4a795e906d55f141142b85c2ca9e1aa8b3943931f6f20a6c9123220173fd32",
+          "status": "Opened saved run.",
+          "statusDisplay": "block",
+          "sourceLabel": "OGZPrime Backtest",
+          "dateRangeLabel": "Entry dates (UTC): 2025-01-06 → 2025-01-06",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "matrix-delete",
+          "kind": "delete",
+          "key": "run:1700000000000:3",
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "f00563c219540e1f0fb78f16b9018e0a62c0b4493e72d0904717036afc306333"
+            },
+            {
+              "method": "removeItem",
+              "key": "run:1700000000000:3",
+              "ok": true
+            },
+            {
+              "method": "setItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "b9e7655c3a0ebfbe2e50f96d7b00eefe998c7bec6425325c548dd94bb58da4d7"
+            },
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "b9e7655c3a0ebfbe2e50f96d7b00eefe998c7bec6425325c548dd94bb58da4d7"
+            }
+          ],
+          "storageSha": "d4a766b124b8bebe4af31b0860ba19038a4be852c6f409216a084c7908f88e1c",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000:4"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000:4"
+          ],
+          "listHtmlSha": "dc9e4beec05e6cb2f776cec09a2b3e5bfbd3ca4621ee08fcfd7f3de2aaf157bc",
+          "status": "Saved run deleted.",
+          "statusDisplay": "block",
+          "sourceLabel": "OGZPrime Backtest",
+          "dateRangeLabel": "Entry dates (UTC): 2025-01-06 → 2025-01-06",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "survivor-open",
+          "kind": "open",
+          "key": "run:1700000000000:4",
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "run:1700000000000:4",
+              "ok": true,
+              "valueSha": "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646"
+            }
+          ],
+          "storageSha": "d4a766b124b8bebe4af31b0860ba19038a4be852c6f409216a084c7908f88e1c",
+          "dataSha": "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000:4"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000:4"
+          ],
+          "listHtmlSha": "dc9e4beec05e6cb2f776cec09a2b3e5bfbd3ca4621ee08fcfd7f3de2aaf157bc",
+          "status": "Opened saved run.",
+          "statusDisplay": "block",
+          "sourceLabel": "OGZPrime Backtest",
+          "dateRangeLabel": "Entry dates (UTC): 2025-01-06 → 2025-01-06",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "none",
+          "dashboardDisplay": "block",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "back-4",
+          "kind": "back",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [],
+          "storageSha": "d4a766b124b8bebe4af31b0860ba19038a4be852c6f409216a084c7908f88e1c",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000:4"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1",
+            "run:1700000000000:4"
+          ],
+          "listHtmlSha": "dc9e4beec05e6cb2f776cec09a2b3e5bfbd3ca4621ee08fcfd7f3de2aaf157bc",
+          "status": "Opened saved run.",
+          "statusDisplay": "block",
+          "sourceLabel": "OGZPrime Backtest",
+          "dateRangeLabel": "Entry dates (UTC): 2025-01-06 → 2025-01-06",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "native-delete",
+          "kind": "delete",
+          "key": "run:1700000000000:4",
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "b9e7655c3a0ebfbe2e50f96d7b00eefe998c7bec6425325c548dd94bb58da4d7"
+            },
+            {
+              "method": "removeItem",
+              "key": "run:1700000000000:4",
+              "ok": true
+            },
+            {
+              "method": "setItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "ca30d534ead08ea5d42b611a7e26a52098ed2f42a2a8e9720f8b03aeaaf1f781"
+            },
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "ca30d534ead08ea5d42b611a7e26a52098ed2f42a2a8e9720f8b03aeaaf1f781"
+            }
+          ],
+          "storageSha": "ca672105b829d53cea58e76ceb278f9c0454dca7ca408d03974f6e27f849121d",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000000000:1"
+          ],
+          "listHtmlSha": "cc1f35408fa8c221ba2e9715a22c6746472d2419a665753b756f0452d365fef5",
+          "status": "Saved run deleted.",
+          "statusDisplay": "block",
+          "sourceLabel": "OGZPrime Backtest",
+          "dateRangeLabel": "Entry dates (UTC): 2025-01-06 → 2025-01-06",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        }
+      ],
+      "boots": [
+        {
+          "clockMillis": 1700000000000,
+          "initializationError": null
+        },
+        {
+          "clockMillis": 1700000000000,
+          "initializationError": null
+        }
+      ],
+      "syntheticSeed": {
+        "fromControl": "control-native/import",
+        "catalogOnly": "run:1700000000000:1",
+        "bodyOnly": "run:1700000000000:2",
+        "bodyOnlyFromControl": "control-matrix/import"
+      },
+      "keys": {
+        "firstKey": "run:1700000000000:3",
+        "secondKey": "run:1700000000000:4"
+      }
+    },
+    {
+      "version": "after",
+      "name": "lookup-failure",
+      "steps": [
+        {
+          "name": "startup-1",
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "165fb5419a7a6ce601db60a5638c88138ba8a9154269d4a147b5e119c0b32574"
+            }
+          ],
+          "storageSha": "43553690e49cc219f0c5c6f7eebbd43ac2255c067b48a84780f1cac7a33e3231",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "1ea7509522e0bedcdf8ce0d965697e756d961940a1cce32ba08cac373dc98e99",
+          "status": "",
+          "statusDisplay": null,
+          "sourceLabel": "",
+          "dateRangeLabel": "",
+          "footerTimestamp": "",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "matrix-import",
+          "kind": "import",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [
+            {
+              "name": "matrix.csv",
+              "bytes": 594,
+              "sha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37"
+            }
+          ],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "165fb5419a7a6ce601db60a5638c88138ba8a9154269d4a147b5e119c0b32574"
+            },
+            {
+              "method": "getItem",
+              "key": "run:1700000000000:1",
+              "ok": false,
+              "error": {
+                "name": "SyntheticStorageError",
+                "message": "synthetic identity lookup failure"
+              }
+            }
+          ],
+          "storageSha": "43553690e49cc219f0c5c6f7eebbd43ac2255c067b48a84780f1cac7a33e3231",
+          "dataSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9",
+          "catalogKeys": [
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "1ea7509522e0bedcdf8ce0d965697e756d961940a1cce32ba08cac373dc98e99",
+          "status": "Import completed, but this result was not saved. synthetic identity lookup failure",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "none",
+          "dashboardDisplay": "block",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "back",
+          "kind": "back",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [],
+          "storageSha": "43553690e49cc219f0c5c6f7eebbd43ac2255c067b48a84780f1cac7a33e3231",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "1ea7509522e0bedcdf8ce0d965697e756d961940a1cce32ba08cac373dc98e99",
+          "status": "Import completed, but this result was not saved. synthetic identity lookup failure",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        }
+      ],
+      "boots": [
+        {
+          "clockMillis": 1700000000000,
+          "initializationError": null
+        }
+      ]
+    },
+    {
+      "version": "after",
+      "name": "unused-clock",
+      "steps": [
+        {
+          "name": "startup-1",
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "165fb5419a7a6ce601db60a5638c88138ba8a9154269d4a147b5e119c0b32574"
+            }
+          ],
+          "storageSha": "43553690e49cc219f0c5c6f7eebbd43ac2255c067b48a84780f1cac7a33e3231",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "1ea7509522e0bedcdf8ce0d965697e756d961940a1cce32ba08cac373dc98e99",
+          "status": "",
+          "statusDisplay": null,
+          "sourceLabel": "",
+          "dateRangeLabel": "",
+          "footerTimestamp": "",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "matrix-import",
+          "kind": "import",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [
+            {
+              "name": "matrix.csv",
+              "bytes": 594,
+              "sha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37"
+            }
+          ],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "165fb5419a7a6ce601db60a5638c88138ba8a9154269d4a147b5e119c0b32574"
+            },
+            {
+              "method": "getItem",
+              "key": "run:1700000001000",
+              "ok": true,
+              "value": null
+            },
+            {
+              "method": "setItem",
+              "key": "run:1700000001000",
+              "ok": true,
+              "valueSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+            },
+            {
+              "method": "setItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "207dc5a9d45c434eddc8ee547b4586e1269b5fca1f89f5b1461ed6bfaca3e406"
+            },
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "207dc5a9d45c434eddc8ee547b4586e1269b5fca1f89f5b1461ed6bfaca3e406"
+            }
+          ],
+          "storageSha": "b6e1f1bbdee9b7706ae721088e7a46c15e459215a05690c76c71e32c7ee1d7f4",
+          "dataSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000001000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000001000"
+          ],
+          "listHtmlSha": "b68a50e24e1dc8b81e1f0e172d727e481e4307aedd2a422775739880f65ea19e",
+          "status": "Result saved in this browser.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "none",
+          "dashboardDisplay": "block",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "back",
+          "kind": "back",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [],
+          "storageSha": "b6e1f1bbdee9b7706ae721088e7a46c15e459215a05690c76c71e32c7ee1d7f4",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000001000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000001000"
+          ],
+          "listHtmlSha": "b68a50e24e1dc8b81e1f0e172d727e481e4307aedd2a422775739880f65ea19e",
+          "status": "Result saved in this browser.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "reopen",
+          "kind": "open",
+          "key": "run:1700000001000",
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "run:1700000001000",
+              "ok": true,
+              "valueSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+            }
+          ],
+          "storageSha": "b6e1f1bbdee9b7706ae721088e7a46c15e459215a05690c76c71e32c7ee1d7f4",
+          "dataSha": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000001000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000001000"
+          ],
+          "listHtmlSha": "b68a50e24e1dc8b81e1f0e172d727e481e4307aedd2a422775739880f65ea19e",
+          "status": "Opened saved run.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "none",
+          "dashboardDisplay": "block",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "back-2",
+          "kind": "back",
+          "key": null,
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [],
+          "storageSha": "b6e1f1bbdee9b7706ae721088e7a46c15e459215a05690c76c71e32c7ee1d7f4",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000",
+            "run:1700000001000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000",
+            "run:1700000001000"
+          ],
+          "listHtmlSha": "b68a50e24e1dc8b81e1f0e172d727e481e4307aedd2a422775739880f65ea19e",
+          "status": "Opened saved run.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        },
+        {
+          "name": "delete",
+          "kind": "delete",
+          "key": "run:1700000001000",
+          "invoked": true,
+          "unavailable": null,
+          "callbackError": null,
+          "fileReads": [],
+          "operations": [
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "207dc5a9d45c434eddc8ee547b4586e1269b5fca1f89f5b1461ed6bfaca3e406"
+            },
+            {
+              "method": "removeItem",
+              "key": "run:1700000001000",
+              "ok": true
+            },
+            {
+              "method": "setItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "165fb5419a7a6ce601db60a5638c88138ba8a9154269d4a147b5e119c0b32574"
+            },
+            {
+              "method": "getItem",
+              "key": "ogz-run-list",
+              "ok": true,
+              "valueSha": "165fb5419a7a6ce601db60a5638c88138ba8a9154269d4a147b5e119c0b32574"
+            }
+          ],
+          "storageSha": "43553690e49cc219f0c5c6f7eebbd43ac2255c067b48a84780f1cac7a33e3231",
+          "dataSha": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "catalogKeys": [
+            "run:1700000000000"
+          ],
+          "renderedKeys": [
+            "run:1700000000000"
+          ],
+          "listHtmlSha": "1ea7509522e0bedcdf8ce0d965697e756d961940a1cce32ba08cac373dc98e99",
+          "status": "Saved run deleted.",
+          "statusDisplay": "block",
+          "sourceLabel": "Matrix Sweep · RSI",
+          "dateRangeLabel": "1 configs",
+          "footerTimestamp": "Viewed (UTC): 2023-11-14 22:13",
+          "landingDisplay": "block",
+          "dashboardDisplay": "none",
+          "savedRunsDisplay": "block",
+          "handlers": {
+            "drop": true,
+            "list": true,
+            "back": true
+          },
+          "pendingFaults": []
+        }
+      ],
+      "boots": [
+        {
+          "clockMillis": 1700000001000,
+          "initializationError": null
+        }
+      ],
+      "key": "run:1700000001000"
+    }
+  ],
+  "values": {
+    "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b": "null",
+    "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646": "{\"source\":\"OGZPrime Backtest\",\"summary\":{\"strategyName\":\"RSI\",\"startDate\":\"2025-01-06\",\"endDate\":\"2025-01-06\",\"startBalance\":10000,\"finalBalance\":10003.712100000002,\"netPnL\":3.7121000000005893,\"netPnLPct\":0.03712100000000589,\"totalTrades\":4,\"winners\":4,\"losers\":0,\"winRate\":100,\"profitFactor\":\"unbounded\",\"avgWin\":0.9280250000001473,\"avgLoss\":0,\"maxDrawdownPct\":0,\"losingStreak\":0,\"winningStreak\":4,\"totalFees\":4.5},\"equityCurve\":[{\"trade\":0,\"equity\":10000},{\"trade\":1,\"equity\":10000.8785,\"pnl\":0.8785000000001446},{\"trade\":2,\"equity\":10001.356300000001,\"pnl\":0.47780000000011547},{\"trade\":3,\"equity\":10001.834100000002,\"pnl\":0.47780000000011547},{\"trade\":4,\"equity\":10003.712100000002,\"pnl\":1.8780000000002137}],\"exitBreakdown\":[{\"reason\":\"profit_tier_1\",\"count\":2,\"pnl\":1.35630000000026,\"color\":\"#69F0AE\"},{\"reason\":\"BACKTEST_END_CLOSE\",\"count\":2,\"pnl\":2.355800000000329,\"color\":\"#665E45\"}],\"trades\":[{\"id\":1,\"tradeId\":\"SIM_1796162662806_m1cduh\",\"entryTime\":\"2025-01-06T20:45:00.000Z\",\"exitTime\":\"2025-01-06T21:30:00.000Z\",\"date\":\"2025-01-06\",\"direction\":\"long\",\"positionEffect\":\"close_long\",\"entry\":99.54974999999999,\"exit\":99.7501,\"pnl\":0.8785000000001446,\"pnlPct\":0.08824733361963688,\"fees\":1.125,\"sizeUsd\":995.4975,\"rawPnlDollars\":2.0035000000001446,\"entryOrderFeeDollars\":0.75,\"entryFeeDollars\":0.375,\"exitFeeDollars\":0.75,\"entryOrderQuantity\":20,\"entryOrderQuantityUnit\":\"shares\",\"remainingOrderQuantityBeforeExit\":20,\"remainingOrderQuantityUnit\":\"shares\",\"exitOrderQuantity\":10,\"exitOrderQuantityUnit\":\"shares\",\"closedOrderQuantity\":10,\"quantityUnit\":\"shares\",\"entryFeeQuantity\":10,\"exitFeeQuantity\":10,\"isPartialClose\":true,\"partialFraction\":0.5,\"symbol\":\"TSLA\",\"brokerId\":\"alpaca\",\"accountId\":\"backtest\",\"accountIdSource\":\"backtest\",\"assetClass\":\"stocks\",\"executionMode\":\"backtest\",\"timeframe\":\"1m\",\"scopeKey\":\"backtest:alpaca:backtest:stocks:TSLA:1m\",\"scopeKeyVersion\":2,\"scopeComplete\":true,\"frozenExitPolicyHash\":\"65cc0ac9b269a548b68397a838512051fe66861d17bda62fc43487cd89703b44\",\"strategy\":\"RSI\",\"confidence\":82.8,\"exitReason\":\"profit_tier_1\",\"balance\":10000.8785,\"holdMins\":45},{\"id\":2,\"tradeId\":\"SIM_1796162662874_pgn440\",\"entryTime\":\"2025-01-06T20:45:00.000Z\",\"exitTime\":\"2025-01-06T21:30:00.000Z\",\"date\":\"2025-01-06\",\"direction\":\"long\",\"positionEffect\":\"close_long\",\"entry\":199.09949999999998,\"exit\":199.5002,\"pnl\":0.47780000000011547,\"pnlPct\":0.05999512806412315,\"fees\":1.125,\"sizeUsd\":796.3979999999999,\"rawPnlDollars\":1.6028000000001155,\"entryOrderFeeDollars\":0.75,\"entryFeeDollars\":0.375,\"exitFeeDollars\":0.75,\"entryOrderQuantity\":8,\"entryOrderQuantityUnit\":\"shares\",\"remainingOrderQuantityBeforeExit\":8,\"remainingOrderQuantityUnit\":\"shares\",\"exitOrderQuantity\":4,\"exitOrderQuantityUnit\":\"shares\",\"closedOrderQuantity\":4,\"quantityUnit\":\"shares\",\"entryFeeQuantity\":4,\"exitFeeQuantity\":4,\"isPartialClose\":true,\"partialFraction\":0.5,\"symbol\":\"MSFT\",\"brokerId\":\"alpaca\",\"accountId\":\"backtest\",\"accountIdSource\":\"backtest\",\"assetClass\":\"stocks\",\"executionMode\":\"backtest\",\"timeframe\":\"1m\",\"scopeKey\":\"backtest:alpaca:backtest:stocks:MSFT:1m\",\"scopeKeyVersion\":2,\"scopeComplete\":true,\"frozenExitPolicyHash\":\"65cc0ac9b269a548b68397a838512051fe66861d17bda62fc43487cd89703b44\",\"strategy\":\"RSI\",\"confidence\":82.8,\"exitReason\":\"profit_tier_1\",\"balance\":10001.356300000001,\"holdMins\":45},{\"id\":3,\"tradeId\":\"SIM_1796162662874_pgn440\",\"entryTime\":\"2025-01-06T20:45:00.000Z\",\"exitTime\":\"2025-01-06T21:30:00.000Z\",\"date\":\"2025-01-06\",\"direction\":\"long\",\"positionEffect\":\"close_long\",\"entry\":199.09949999999998,\"exit\":199.5002,\"pnl\":0.47780000000011547,\"pnlPct\":0.05999512806412315,\"fees\":1.125,\"sizeUsd\":796.3979999999999,\"rawPnlDollars\":1.6028000000001155,\"entryOrderFeeDollars\":0.75,\"entryFeeDollars\":0.375,\"exitFeeDollars\":0.75,\"entryOrderQuantity\":8,\"entryOrderQuantityUnit\":\"shares\",\"remainingOrderQuantityBeforeExit\":4,\"remainingOrderQuantityUnit\":\"shares\",\"exitOrderQuantity\":4,\"exitOrderQuantityUnit\":\"shares\",\"closedOrderQuantity\":4,\"quantityUnit\":\"shares\",\"entryFeeQuantity\":4,\"exitFeeQuantity\":4,\"isPartialClose\":false,\"partialFraction\":0,\"symbol\":\"MSFT\",\"brokerId\":\"alpaca\",\"accountId\":\"backtest\",\"accountIdSource\":\"backtest\",\"assetClass\":\"stocks\",\"executionMode\":\"backtest\",\"timeframe\":\"1m\",\"scopeKey\":\"backtest:alpaca:backtest:stocks:MSFT:1m\",\"scopeKeyVersion\":2,\"scopeComplete\":true,\"frozenExitPolicyHash\":\"65cc0ac9b269a548b68397a838512051fe66861d17bda62fc43487cd89703b44\",\"strategy\":\"RSI\",\"confidence\":82.8,\"exitReason\":\"BACKTEST_END_CLOSE\",\"balance\":10001.834100000002,\"holdMins\":45},{\"id\":4,\"tradeId\":\"SIM_1796162662806_m1cduh\",\"entryTime\":\"2025-01-06T20:45:00.000Z\",\"exitTime\":\"2025-01-06T21:45:00.000Z\",\"date\":\"2025-01-06\",\"direction\":\"long\",\"positionEffect\":\"close_long\",\"entry\":99.54974999999999,\"exit\":99.85005000000001,\"pnl\":1.8780000000002137,\"pnlPct\":0.1886493938960383,\"fees\":1.125,\"sizeUsd\":995.4975,\"rawPnlDollars\":3.0030000000002137,\"entryOrderFeeDollars\":0.75,\"entryFeeDollars\":0.375,\"exitFeeDollars\":0.75,\"entryOrderQuantity\":20,\"entryOrderQuantityUnit\":\"shares\",\"remainingOrderQuantityBeforeExit\":10,\"remainingOrderQuantityUnit\":\"shares\",\"exitOrderQuantity\":10,\"exitOrderQuantityUnit\":\"shares\",\"closedOrderQuantity\":10,\"quantityUnit\":\"shares\",\"entryFeeQuantity\":10,\"exitFeeQuantity\":10,\"isPartialClose\":false,\"partialFraction\":0,\"symbol\":\"TSLA\",\"brokerId\":\"alpaca\",\"accountId\":\"backtest\",\"accountIdSource\":\"backtest\",\"assetClass\":\"stocks\",\"executionMode\":\"backtest\",\"timeframe\":\"1m\",\"scopeKey\":\"backtest:alpaca:backtest:stocks:TSLA:1m\",\"scopeKeyVersion\":2,\"scopeComplete\":true,\"frozenExitPolicyHash\":\"65cc0ac9b269a548b68397a838512051fe66861d17bda62fc43487cd89703b44\",\"strategy\":\"RSI\",\"confidence\":82.8,\"exitReason\":\"BACKTEST_END_CLOSE\",\"balance\":10003.712100000002,\"holdMins\":60}]}",
+    "165fb5419a7a6ce601db60a5638c88138ba8a9154269d4a147b5e119c0b32574": "[{\"key\":\"run:1700000000000\",\"name\":\"OGZPrime Backtest\",\"date\":\"2023-11-14T22:13:20.000Z\",\"trades\":4,\"pf\":\"unbounded\",\"pnl\":3.7121000000005893}]",
+    "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9": "{\"source\":\"Matrix Sweep · RSI\",\"isMatrix\":true,\"summary\":{\"strategyName\":\"RSI\",\"startDate\":\"—\",\"endDate\":\"—\",\"startBalance\":0,\"finalBalance\":0,\"netPnL\":3.71,\"netPnLPct\":0,\"totalTrades\":4,\"winners\":1,\"losers\":0,\"winRate\":100,\"profitFactor\":null,\"avgWin\":0.93,\"avgLoss\":0,\"maxDrawdownPct\":0,\"losingStreak\":0,\"winningStreak\":0,\"totalFees\":0,\"configCount\":1,\"bestNetPnl\":3.71,\"bestStrategy\":\"RSI\",\"bestParams\":\"Generated trial RSI_lockedsl0.8_def_c10 · TF N/A · Configured stop magnitude (before final trade contract) 10% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 10% · Coverage mode (supplied): configured_native_streams · Dataset receipt SHA-256 (supplied reference): ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048\",\"worstNetPnl\":3.71,\"avgProfitFactor\":null,\"profitableConfigs\":1},\"configs\":[{\"rank\":1,\"strategy\":\"RSI\",\"parameterFormat\":\"native\",\"configurationName\":\"RSI_lockedsl0.8_def_c10\",\"timeframe\":null,\"stopLossPercent\":10,\"lockedStopLoss\":0.8,\"tierLabel\":\"default\",\"tier1Target\":null,\"tier2Target\":null,\"tier3Target\":null,\"stopLoss\":null,\"takeProfit\":null,\"confidence\":0.1,\"netPnl\":3.71,\"trades\":4,\"winRate\":100,\"maxDrawdown\":0,\"profitFactor\":null,\"expectancy\":0.93,\"avgWin\":0.93,\"avgLoss\":0,\"fees\":4.5,\"elapsed\":2.4,\"coverageMode\":\"configured_native_streams\",\"datasetSha256\":\"ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048\",\"configurationNameMeaning\":\"generated_trial_request\",\"lockedStopLossMeaning\":\"canonical_baseline_magnitude\",\"stopLossMeaning\":\"strategy_configuration_magnitude_before_trade_contract\"}],\"trades\":[],\"equityCurve\":[],\"exitBreakdown\":[]}",
+    "ce1b974ec91c3350eb5107d7c7b4c5b8336bb3d58a88461623818fbb877333cc": "[{\"key\":\"run:1700000000000\",\"name\":\"Matrix Sweep · RSI\",\"date\":\"2023-11-14T22:13:20.000Z\",\"trades\":4,\"pf\":null,\"pnl\":3.71}]",
+    "f7538e1b46508154595d43fa60a7195a8f03ee1512de96c1bfd33c1635d50a67": "[{\"key\":\"run:1700000000000\",\"name\":\"OGZPrime Backtest\",\"date\":\"2023-11-14T22:13:20.000Z\",\"trades\":4,\"pf\":\"unbounded\",\"pnl\":3.7121000000005893},{\"key\":\"run:1700000000000\",\"name\":\"Matrix Sweep · RSI\",\"date\":\"2023-11-14T22:13:20.000Z\",\"trades\":4,\"pf\":null,\"pnl\":3.71}]",
+    "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945": "[]",
+    "ca30d534ead08ea5d42b611a7e26a52098ed2f42a2a8e9720f8b03aeaaf1f781": "[{\"key\":\"run:1700000000000\",\"name\":\"OGZPrime Backtest\",\"date\":\"2023-11-14T22:13:20.000Z\",\"trades\":4,\"pf\":\"unbounded\",\"pnl\":3.7121000000005893},{\"key\":\"run:1700000000000:1\",\"name\":\"OGZPrime Backtest\",\"date\":\"2023-11-14T22:13:20.000Z\",\"trades\":4,\"pf\":\"unbounded\",\"pnl\":3.7121000000005893}]",
+    "cd5e584072ba1ecea4b1b5fc11b4c970b6aeefd79d663a926dcff89d78e6f7a5": "[{\"key\":\"run:1700000000000\",\"name\":\"OGZPrime Backtest\",\"date\":\"2023-11-14T22:13:20.000Z\",\"trades\":4,\"pf\":\"unbounded\",\"pnl\":3.7121000000005893},{\"key\":\"run:1700000000000:1\",\"name\":\"OGZPrime Backtest\",\"date\":\"2023-11-14T22:13:20.000Z\",\"trades\":4,\"pf\":\"unbounded\",\"pnl\":3.7121000000005893},{\"key\":\"run:1700000000000\",\"name\":\"Matrix Sweep · RSI\",\"date\":\"2023-11-14T22:13:20.000Z\",\"trades\":4,\"pf\":null,\"pnl\":3.71}]",
+    "00f5efa4f1d6e6428340987eb5647852f6a920f3a4806a36c2f3009c9b586992": "[{\"key\":\"run:1700000000000\",\"name\":\"OGZPrime Backtest\",\"date\":\"2023-11-14T22:13:20.000Z\",\"trades\":4,\"pf\":\"unbounded\",\"pnl\":3.7121000000005893},{\"key\":\"run:1700000000000:1\",\"name\":\"OGZPrime Backtest\",\"date\":\"2023-11-14T22:13:20.000Z\",\"trades\":4,\"pf\":\"unbounded\",\"pnl\":3.7121000000005893},{\"key\":\"run:1700000000000\",\"name\":\"Matrix Sweep · RSI\",\"date\":\"2023-11-14T22:13:20.000Z\",\"trades\":4,\"pf\":null,\"pnl\":3.71},{\"key\":\"run:1700000000000\",\"name\":\"OGZPrime Backtest\",\"date\":\"2023-11-14T22:13:20.000Z\",\"trades\":4,\"pf\":\"unbounded\",\"pnl\":3.7121000000005893}]",
+    "dad50967ca3ca0651494e0b15fde5577ab13a33b82d03f74ca79599c01e8c269": "[{\"key\":\"run:1700000000000:1\",\"name\":\"OGZPrime Backtest\",\"date\":\"2023-11-14T22:13:20.000Z\",\"trades\":4,\"pf\":\"unbounded\",\"pnl\":3.7121000000005893}]",
+    "207dc5a9d45c434eddc8ee547b4586e1269b5fca1f89f5b1461ed6bfaca3e406": "[{\"key\":\"run:1700000000000\",\"name\":\"OGZPrime Backtest\",\"date\":\"2023-11-14T22:13:20.000Z\",\"trades\":4,\"pf\":\"unbounded\",\"pnl\":3.7121000000005893},{\"key\":\"run:1700000001000\",\"name\":\"Matrix Sweep · RSI\",\"date\":\"2023-11-14T22:13:21.000Z\",\"trades\":4,\"pf\":null,\"pnl\":3.71}]",
+    "6e63f04bf5bf7f46464e71efccb2b8962f48e4021d16b1f02c077c88b4c0b04e": "[{\"key\":\"run:1700000000000\",\"name\":\"OGZPrime Backtest\",\"date\":\"2023-11-14T22:13:20.000Z\",\"trades\":4,\"pf\":\"unbounded\",\"pnl\":3.7121000000005893},{\"key\":\"run:1700000000000:1\",\"name\":\"Matrix Sweep · RSI\",\"date\":\"2023-11-14T22:13:20.000Z\",\"trades\":4,\"pf\":null,\"pnl\":3.71}]",
+    "db87587f3e225c1e35c545d9b118f8f51af3f5cc75df582e77182a135b85d40e": "[{\"key\":\"run:1700000000000:1\",\"name\":\"Matrix Sweep · RSI\",\"date\":\"2023-11-14T22:13:20.000Z\",\"trades\":4,\"pf\":null,\"pnl\":3.71}]",
+    "c7837b7a6618d7a9693f8a9973b7bec43de7aac5b4cede21bc72faf01810f74f": "[{\"key\":\"run:1700000000000\",\"name\":\"OGZPrime Backtest\",\"date\":\"2023-11-14T22:13:20.000Z\",\"trades\":4,\"pf\":\"unbounded\",\"pnl\":3.7121000000005893},{\"key\":\"run:1700000000000:1\",\"name\":\"OGZPrime Backtest\",\"date\":\"2023-11-14T22:13:20.000Z\",\"trades\":4,\"pf\":\"unbounded\",\"pnl\":3.7121000000005893},{\"key\":\"run:1700000000000:3\",\"name\":\"Matrix Sweep · RSI\",\"date\":\"2023-11-14T22:13:20.000Z\",\"trades\":4,\"pf\":null,\"pnl\":3.71}]",
+    "f00563c219540e1f0fb78f16b9018e0a62c0b4493e72d0904717036afc306333": "[{\"key\":\"run:1700000000000\",\"name\":\"OGZPrime Backtest\",\"date\":\"2023-11-14T22:13:20.000Z\",\"trades\":4,\"pf\":\"unbounded\",\"pnl\":3.7121000000005893},{\"key\":\"run:1700000000000:1\",\"name\":\"OGZPrime Backtest\",\"date\":\"2023-11-14T22:13:20.000Z\",\"trades\":4,\"pf\":\"unbounded\",\"pnl\":3.7121000000005893},{\"key\":\"run:1700000000000:3\",\"name\":\"Matrix Sweep · RSI\",\"date\":\"2023-11-14T22:13:20.000Z\",\"trades\":4,\"pf\":null,\"pnl\":3.71},{\"key\":\"run:1700000000000:4\",\"name\":\"OGZPrime Backtest\",\"date\":\"2023-11-14T22:13:20.000Z\",\"trades\":4,\"pf\":\"unbounded\",\"pnl\":3.7121000000005893}]",
+    "b9e7655c3a0ebfbe2e50f96d7b00eefe998c7bec6425325c548dd94bb58da4d7": "[{\"key\":\"run:1700000000000\",\"name\":\"OGZPrime Backtest\",\"date\":\"2023-11-14T22:13:20.000Z\",\"trades\":4,\"pf\":\"unbounded\",\"pnl\":3.7121000000005893},{\"key\":\"run:1700000000000:1\",\"name\":\"OGZPrime Backtest\",\"date\":\"2023-11-14T22:13:20.000Z\",\"trades\":4,\"pf\":\"unbounded\",\"pnl\":3.7121000000005893},{\"key\":\"run:1700000000000:4\",\"name\":\"OGZPrime Backtest\",\"date\":\"2023-11-14T22:13:20.000Z\",\"trades\":4,\"pf\":\"unbounded\",\"pnl\":3.7121000000005893}]"
+  },
+  "storageStates": {
+    "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945": [],
+    "43553690e49cc219f0c5c6f7eebbd43ac2255c067b48a84780f1cac7a33e3231": [
+      [
+        "ogz-run-list",
+        "165fb5419a7a6ce601db60a5638c88138ba8a9154269d4a147b5e119c0b32574"
+      ],
+      [
+        "run:1700000000000",
+        "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646"
+      ]
+    ],
+    "5db7132b10383a32eff8314042b785e2552412cebcd6b1f828fc5d9365112ca3": [
+      [
+        "ogz-run-list",
+        "ce1b974ec91c3350eb5107d7c7b4c5b8336bb3d58a88461623818fbb877333cc"
+      ],
+      [
+        "run:1700000000000",
+        "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+      ]
+    ],
+    "c35e1fbcdb791784050e100865393cc7e2afb71e78c55dc731bfd50383f7f06d": [
+      [
+        "ogz-run-list",
+        "f7538e1b46508154595d43fa60a7195a8f03ee1512de96c1bfd33c1635d50a67"
+      ],
+      [
+        "run:1700000000000",
+        "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+      ]
+    ],
+    "72cf37f353b363c4dd973f5e6f58db0b74d7a533f89645f1ffbe7186fe22b358": [
+      [
+        "ogz-run-list",
+        "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      ]
+    ],
+    "ca672105b829d53cea58e76ceb278f9c0454dca7ca408d03974f6e27f849121d": [
+      [
+        "ogz-run-list",
+        "ca30d534ead08ea5d42b611a7e26a52098ed2f42a2a8e9720f8b03aeaaf1f781"
+      ],
+      [
+        "run:1700000000000",
+        "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646"
+      ],
+      [
+        "run:1700000000000:2",
+        "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+      ]
+    ],
+    "8c0916ed7f7a41faca8920e1856811c7799153e6d794baac20214fae03f108e8": [
+      [
+        "ogz-run-list",
+        "cd5e584072ba1ecea4b1b5fc11b4c970b6aeefd79d663a926dcff89d78e6f7a5"
+      ],
+      [
+        "run:1700000000000",
+        "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+      ],
+      [
+        "run:1700000000000:2",
+        "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+      ]
+    ],
+    "2e2e99e3398caa0518d12994688fe9d1d79ec9fd4a13007038ec3ffb4ce57931": [
+      [
+        "ogz-run-list",
+        "00f5efa4f1d6e6428340987eb5647852f6a920f3a4806a36c2f3009c9b586992"
+      ],
+      [
+        "run:1700000000000",
+        "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646"
+      ],
+      [
+        "run:1700000000000:2",
+        "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+      ]
+    ],
+    "98fe03560e54bc393709e36b980d587e70a9dbc90fed1d832e2acfd720204858": [
+      [
+        "ogz-run-list",
+        "dad50967ca3ca0651494e0b15fde5577ab13a33b82d03f74ca79599c01e8c269"
+      ],
+      [
+        "run:1700000000000:2",
+        "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+      ]
+    ],
+    "b6e1f1bbdee9b7706ae721088e7a46c15e459215a05690c76c71e32c7ee1d7f4": [
+      [
+        "ogz-run-list",
+        "207dc5a9d45c434eddc8ee547b4586e1269b5fca1f89f5b1461ed6bfaca3e406"
+      ],
+      [
+        "run:1700000000000",
+        "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646"
+      ],
+      [
+        "run:1700000001000",
+        "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+      ]
+    ],
+    "d47160ba7fc2f5aba26890b095baf816f37271ddc566ac06d645e74e53437883": [
+      [
+        "ogz-run-list",
+        "6e63f04bf5bf7f46464e71efccb2b8962f48e4021d16b1f02c077c88b4c0b04e"
+      ],
+      [
+        "run:1700000000000",
+        "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646"
+      ],
+      [
+        "run:1700000000000:1",
+        "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+      ]
+    ],
+    "5daaed38a0e8e81db4a202f813a85b7a23d1a8aac3c9e0622aba5c7760b4e0d7": [
+      [
+        "ogz-run-list",
+        "db87587f3e225c1e35c545d9b118f8f51af3f5cc75df582e77182a135b85d40e"
+      ],
+      [
+        "run:1700000000000:1",
+        "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+      ]
+    ],
+    "2d7d00db422c0a6b537059bec2bab81d37acd6f7ce1ca651b415a52fb00c3b6d": [
+      [
+        "ogz-run-list",
+        "c7837b7a6618d7a9693f8a9973b7bec43de7aac5b4cede21bc72faf01810f74f"
+      ],
+      [
+        "run:1700000000000",
+        "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646"
+      ],
+      [
+        "run:1700000000000:2",
+        "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+      ],
+      [
+        "run:1700000000000:3",
+        "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+      ]
+    ],
+    "effeee4b9cf9d62de85610c8ac734a2ea20843850d0e23efa5f3518933395458": [
+      [
+        "ogz-run-list",
+        "f00563c219540e1f0fb78f16b9018e0a62c0b4493e72d0904717036afc306333"
+      ],
+      [
+        "run:1700000000000",
+        "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646"
+      ],
+      [
+        "run:1700000000000:2",
+        "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+      ],
+      [
+        "run:1700000000000:3",
+        "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+      ],
+      [
+        "run:1700000000000:4",
+        "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646"
+      ]
+    ],
+    "d4a766b124b8bebe4af31b0860ba19038a4be852c6f409216a084c7908f88e1c": [
+      [
+        "ogz-run-list",
+        "b9e7655c3a0ebfbe2e50f96d7b00eefe998c7bec6425325c548dd94bb58da4d7"
+      ],
+      [
+        "run:1700000000000",
+        "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646"
+      ],
+      [
+        "run:1700000000000:2",
+        "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+      ],
+      [
+        "run:1700000000000:4",
+        "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646"
+      ]
+    ]
+  },
+  "checks": [
+    {
+      "name": "distinct native/Matrix payloads and unchanged controls",
+      "ok": true
+    },
+    {
+      "name": "before repeated clock demonstrates aliasing with distinct actual imports",
+      "ok": true
+    },
+    {
+      "name": "repeated-clock: independent identity, reopen and selected deletion",
+      "ok": true
+    },
+    {
+      "name": "occupied-reload: independent identity, reopen and selected deletion",
+      "ok": true
+    },
+    {
+      "name": "lookup failure consumes the injected fault without any write",
+      "ok": true
+    },
+    {
+      "name": "normal unused key and selected deletion retain prior state",
+      "ok": true
+    },
+    {
+      "name": "candidate callbacks are all reachable and do not escape",
+      "ok": true
+    }
+  ],
+  "unhandledRejections": [],
+  "failure": null,
+  "actualChildExit": 0,
+  "identities": {
+    "before": {
+      "gitRef": "053ca99f64de9b3f8940a6ec629a0dc6f2a36566",
+      "sha256": "d9f6c44150424b170daa51b916c9e9e786b3f5def725b98fecfb2e11073278bb"
+    },
+    "after": {
+      "gitRef": "9267ed46dd686d15468044bd9de5f3f33b629caa",
+      "sha256": "0cb218b7cdcda79dba789cb400e0d3c0ddd7b66acdd9d7d780ef668b1da1befc"
+    },
+    "inputCarrierSha256": "344291274b6c103b3a14ed0aced85c094954727e10def57eb786f4c3d8b6e03e"
+  },
+  "completeInlineScriptSha256": {
+    "before": "3aa07f2d06e429ed83de2e571b106c0f2050a1fb2b91d8245f276868ad7ffa86",
+    "after": "c90902eb4ccc6d7fed55c22cd43acc79c3cae25673a3f4cadfa4ce13b8155557"
+  }
+}
+SAVED_IDENTITY_END

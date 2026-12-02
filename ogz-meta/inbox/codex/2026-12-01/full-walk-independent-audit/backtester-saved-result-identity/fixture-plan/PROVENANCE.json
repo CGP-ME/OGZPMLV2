@@ -1,0 +1,86 @@
+{
+  "preparedAtUtc": "2026-12-02T01:56:21.035974+00:00",
+  "status": "UNEXECUTED_FIXTURE_PREPARATION_AWAITING_POST_DATE_BASELINE_AND_CANDIDATE_RELEASE",
+  "sourceFreeze": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/preparation/SOURCE-FREEZE.json",
+    "sha256": "dd2e322a3085d74200fe6aea70057b2ada27db9d20f35f72f0150337c9e8c52c",
+    "bytes": 1344,
+    "lines": 39
+  },
+  "controlCarrier": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-header-identity-repair/fixtures/csv-inputs.json",
+    "sha256": "344291274b6c103b3a14ed0aced85c094954727e10def57eb786f4c3d8b6e03e",
+    "bytes": 4457,
+    "lines": 4
+  },
+  "controlIdentityReceipt": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-header-identity-repair/fixtures/identities.json",
+    "sha256": "15ac38252b75268e3c2385be1fb07ee7be3c4258351fd0e7e8dab0aad9049f06",
+    "bytes": 1509,
+    "lines": 25
+  },
+  "controls": [
+    {
+      "fixture": "native.csv",
+      "origin": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/nonzero-01/artifacts/results/runs/1796162663036-17-matrix-1796162660667-segv-56d3cd09-f52a-4f55-a78d-a1343d6d88ea/trades.csv",
+      "sha256": "1e74ac88a3fbb92625315d9a0c5a49aadd7d9016010e4a6be18c26d65b11bde6",
+      "bytes": 3815,
+      "nature": "Previously executed genuine native/Matrix output, reused; no new worker execution.",
+      "originalBytesRecheckedAndEqual": true
+    },
+    {
+      "fixture": "matrix.csv",
+      "origin": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/nonzero-01/artifacts/results/matrix-native-streams-ec4e92dfacfa-RSI-conf-2026-12-01-1796162663263.csv",
+      "sha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37",
+      "bytes": 594,
+      "nature": "Previously executed genuine native/Matrix output, reused; no new worker execution.",
+      "originalBytesRecheckedAndEqual": true
+    }
+  ],
+  "controlNature": "Actual prior offline native/Matrix exports from an isolated synthetic backtest; broker/account fields in the native fixture identify backtest execution, not real account state. No new trading execution or provider call.",
+  "priorHarness": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/browser-harness.cjs",
+    "sha256": "df03b27b24d20fb324308146d78c647cab83c9cbc7e4755caba76d66ddb76668",
+    "bytes": 5034,
+    "lines": 115
+  },
+  "harnessChanges": [
+    "Removed unused inspect/reopen helpers",
+    "Added an explicit synthetic clock argument and Date subclass; explicit timestamp constructors remain based on their supplied values",
+    "Kept synthetic DOM/storage/FileReader and actual page callbacks; no page function replacement"
+  ],
+  "plannedCaptureReuse": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/capture-run.py",
+    "sha256": "3cfff6a63f98c9b874f4e22810dc4f72c5fd9c91e7253a4c38c7049be4a98ac2",
+    "bytes": 2805,
+    "lines": 61,
+    "readRange": "1-61",
+    "plannedChanges": "Copy to the future attempt directory; change only fixture names, driver entrypoint and payload markers. Not copied or executed during preparation."
+  },
+  "isolationGuard": {
+    "path": "test/helpers/require-isolation.cjs",
+    "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+    "bytes": 853,
+    "lines": 17
+  },
+  "intendedImportClockMillis": 1700000000000,
+  "clockMeaning": "Synthetic browser import clock only; not a market-history window or trade timestamp.",
+  "pendingInputs": [
+    "Parent-released post-date baseline page snapshot and identity",
+    "Parent-released identity candidate page snapshot/tree and identity",
+    "release.json containing those exact identities"
+  ],
+  "sourceOrEvidenceOpened": [
+    "Exact prior control carrier and its identity receipt",
+    "Both exact original CSV paths from that receipt, byte-compared with the carrier",
+    "Earlier storage browser harness in full",
+    "Earlier header driver lines 1-25 for guard/import conventions",
+    "Current test/helpers/require-isolation.cjs lines 1-17",
+    "Earlier storage capture-run.py lines 1-61"
+  ],
+  "discoveryExposure": "A bounded filename listing of prior header/storage fixture directories included parent/report filenames; no parent conclusions, previous result narratives or other reviewer findings were opened.",
+  "executionCount": 0,
+  "productionEdits": 0,
+  "gitMutations": 0,
+  "runtimeOrProviderCalls": 0
+}

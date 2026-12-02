@@ -1,0 +1,11 @@
+{
+  "before": {
+    "gitRef": "053ca99f64de9b3f8940a6ec629a0dc6f2a36566",
+    "sha256": "d9f6c44150424b170daa51b916c9e9e786b3f5def725b98fecfb2e11073278bb"
+  },
+  "after": {
+    "gitRef": "9267ed46dd686d15468044bd9de5f3f33b629caa",
+    "sha256": "0cb218b7cdcda79dba789cb400e0d3c0ddd7b66acdd9d7d780ef668b1da1befc"
+  },
+  "inputCarrierSha256": "344291274b6c103b3a14ed0aced85c094954727e10def57eb786f4c3d8b6e03e"
+}

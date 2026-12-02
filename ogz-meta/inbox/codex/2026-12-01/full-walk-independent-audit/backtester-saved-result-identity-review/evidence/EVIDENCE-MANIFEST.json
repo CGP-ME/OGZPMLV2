@@ -1,0 +1,210 @@
+{
+  "recordedUtc": "2026-12-02T02:35:28.204593+00:00",
+  "recordedAuthor": "Independent agent B (pine_complete_b)",
+  "phase": "Independent behavior-evidence assessment after source freeze",
+  "verdict": "Bounded delivery supported; no material contradiction or blocking gap for the sequential saved-result key allocator.",
+  "source": {
+    "base": "053ca99f64de9b3f8940a6ec629a0dc6f2a36566",
+    "candidateTree": "9267ed46dd686d15468044bd9de5f3f33b629caa",
+    "path": "public/command-center.html",
+    "baselineSha256": "d9f6c44150424b170daa51b916c9e9e786b3f5def725b98fecfb2e11073278bb",
+    "candidateSha256": "0cb218b7cdcda79dba789cb400e0d3c0ddd7b66acdd9d7d780ef668b1da1befc",
+    "baselineInlineSha256": "3aa07f2d06e429ed83de2e571b106c0f2050a1fb2b91d8245f276868ad7ffa86",
+    "candidateInlineSha256": "c90902eb4ccc6d7fed55c22cd43acc79c3cae25673a3f4cadfa4ce13b8155557",
+    "snapshotsEqualPinnedGitBytes": true,
+    "independentSourceFreeze": {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity-review/FREEZE.json",
+      "sha256": "64a7de56ebc878e818f4faa3bbacd096215ab4d728bd1a7804cd5810129771cf",
+      "bytes": 1450,
+      "lines": 37
+    },
+    "independentSourceMembersUnchanged": 4
+  },
+  "authorFreeze": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/implementation/AUTHOR-FREEZE.json",
+    "sha256": "a22c4f8077f8b82ecf35d92c81b07acf21677fa908470858bf0b24a150efd09b",
+    "bytes": 6450,
+    "lines": 142
+  },
+  "authorMemberVerification": {
+    "members": 17,
+    "bytes": 490674,
+    "allSha256BytesLinesMatch": true,
+    "explicitIdentityList": "The hash-pinned author freeze carries all 17 members; no duplicate raw files copied."
+  },
+  "fixtureAndCaptureIdentities": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/attempt-01/fixtures/identity-01.cjs",
+      "sha256": "a3a7fc539decb5a59254a842286560c95810ba0a22ac1cfbb12d3ebd9874b809",
+      "bytes": 16107,
+      "lines": 236
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/attempt-01/fixtures/browser-harness.cjs",
+      "sha256": "a16ccb31e1278574595a5062613f7e8ac94c49955cd26565a2180e121bc9d415",
+      "bytes": 4255,
+      "lines": 96
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/attempt-01/fixtures/csv-inputs.json",
+      "sha256": "344291274b6c103b3a14ed0aced85c094954727e10def57eb786f4c3d8b6e03e",
+      "bytes": 4457,
+      "lines": 4
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/attempt-01/fixtures/release.json",
+      "sha256": "42e6c417b8c9994a8e9dd10817d6540a0c102e7bfdba06f6c3d5a8f12a37f05e",
+      "bytes": 410,
+      "lines": 11
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/attempt-01/capture-run.py",
+      "sha256": "b66874490170133a42a6a2114c59dc69f77ed6e52e83bde52d67aedfe632fa1b",
+      "bytes": 2808,
+      "lines": 61
+    }
+  ],
+  "runIdentities": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/attempt-01/runs/identity-01/INVOCATION.json",
+      "sha256": "91ecc8e760a6efe199d8dee7754d023d976adb9d11a71cbfd82dd340746693ea",
+      "bytes": 3520,
+      "lines": 72
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/attempt-01/runs/identity-01/STATUS.json",
+      "sha256": "25201e0fded48d201ca0aab6c454be4a74f8eda80b7be73bf99fb4477ecd58e5",
+      "bytes": 909,
+      "lines": 24
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/attempt-01/runs/identity-01/stdout.log",
+      "sha256": "47720652377e2fe63b086af88c14d8ada0d88768b1668fdb258cd15face9fe74",
+      "bytes": 159074,
+      "lines": 4261
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/attempt-01/runs/identity-01/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "lines": 1
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/attempt-01/runs/identity-01/OBSERVATIONS.json",
+      "sha256": "740eb91fe179db50fa8d0eae12399856bc0974f39763c1ec0aa5aa45bfdba7ad",
+      "bytes": 159034,
+      "lines": 4259
+    }
+  ],
+  "resultsIdentity": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/implementation/RESULTS.md",
+    "sha256": "fcfc5adff0b1d5038d32b0bc2d13a9105618c08b94a5bb9c8969c53a62bad8b7",
+    "bytes": 5130,
+    "lines": 18
+  },
+  "readCoverage": {
+    "full": "Complete observer (236 lines), harness (96), capture (61), release (11), input carrier (4), invocation (72), status (24), author SOURCE-IDENTITY (339), PRE-RUN-FREEZE (67), patch (22), manifest (11), results (18) and final freeze; all raw observations, interned values and state references resolved.",
+    "pageSnapshots": "Whole-file byte comparison to pinned Git; relevant complete inline source ranges remain documented in immutable SOURCE-MANIFEST.json. No claim of rereading unrelated CSS.",
+    "truncationRecovery": "Two aggregate tool displays clipped. Recovered the manifest/input tail, every interned value, all 15 state maps and all 86 steps/133 operations through bounded compact traversals. No unresolved declared read gap.",
+    "excluded": "Parent PARENT-VALIDATION, other reviewers, unrelated author preparation narratives, real browser storage/runtime."
+  },
+  "executionAssessment": {
+    "retainedTargetRuns": 1,
+    "reviewerTargetRuns": 0,
+    "launcherExit": 0,
+    "fixtureReportedChildExit": 0,
+    "childStatusQualification": "Payload records child status; actual launcher exit is separately captured.",
+    "sourceBeforeAfterEqualCandidate": true,
+    "stdoutExactFramedPayload": true,
+    "stderr": "94-byte helper-isolation notice only",
+    "observations": 12,
+    "pageBoots": 14,
+    "steps": 86,
+    "operations": {
+      "getItem": 87,
+      "setItem": 38,
+      "removeItem": 8
+    },
+    "operationStateMismatches": 0,
+    "internedValueStrings": 17,
+    "internedValueBytes": 11365,
+    "storageStates": 15,
+    "missingOrOrphanReferences": 0,
+    "initializationErrors": 0,
+    "callbackErrors": 0,
+    "unhandledRejections": 0,
+    "soleFailedOperation": "after/lookup-failure matrix-import getItem(run:1700000000000:1): SyntheticStorageError; no following mutation",
+    "baselineUnavailableActions": 6,
+    "candidateUnavailableActions": 0,
+    "assertionTotalsUsedAsCorrectness": false
+  },
+  "observedCases": [
+    {
+      "case": "distinct controls",
+      "result": "Native and Matrix bodies differ from one another and are each byte-identical across versions; both independently reopen."
+    },
+    {
+      "case": "repeated clock",
+      "baseline": "Second import replaces base-key native body with Matrix; either alias reopens Matrix and first delete removes both catalog entries.",
+      "candidate": "Base and :1 retain distinct bodies; each reopens correctly; first delete preserves Matrix; second leaves only empty catalog."
+    },
+    {
+      "case": "occupied slots plus reload",
+      "candidate": "Preserves base body/catalog, catalog-only :1, body-only :2. Allocates :3 then :4 after fresh page context; full-key reopen works; deleting new results restores exact initial seed."
+    },
+    {
+      "case": "lookup fault",
+      "candidate": "Fault consumed on :1 read; original storage byte-identical, no set/remove, Matrix view shown with visible not-saved error.",
+      "baseline": "Fault remains pending because no allocation read occurs; baseline still overwrites base body."
+    },
+    {
+      "case": "ordinary unused clock",
+      "result": "Both versions allocate run:1700000001000, reopen it and restore exact prior native storage after deletion."
+    }
+  ],
+  "bodyPreservation": {
+    "native": {
+      "sha256": "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646",
+      "bytes": 5721
+    },
+    "matrix": {
+      "sha256": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9",
+      "bytes": 1652
+    },
+    "completeWithinFormatBeforeAfterEquality": true,
+    "financialLimit": "Unchanged Matrix summary.totalFees=0 and configs[0].fees=4.5 retained; no cross-format monetary-policy claim."
+  },
+  "inputProvenance": [
+    {
+      "input": "native.csv",
+      "origin": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/nonzero-01/artifacts/results/runs/1796162663036-17-matrix-1796162660667-segv-56d3cd09-f52a-4f55-a78d-a1343d6d88ea/trades.csv",
+      "sha256": "1e74ac88a3fbb92625315d9a0c5a49aadd7d9016010e4a6be18c26d65b11bde6",
+      "bytes": 3815,
+      "exactBytesMatch": true
+    },
+    {
+      "input": "matrix.csv",
+      "origin": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/nonzero-01/artifacts/results/matrix-native-streams-ec4e92dfacfa-RSI-conf-2026-12-01-1796162663263.csv",
+      "sha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37",
+      "bytes": 594,
+      "exactBytesMatch": true
+    }
+  ],
+  "isolationAndOwnership": {
+    "launcherSha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+    "commandOwner": "Reviewed capture invokes scripts/test-isolated.py with six explicit fixtures, then Node driver; no timeout.",
+    "pageOwner": "Complete inline page script in each exact page snapshot; no target function replacement. External analytics omitted.",
+    "syntheticOwner": "DOM adapters, synchronous FileReader, Map storage, injected lookup error and declared fixed Date clock. Driver reads state for observation and invokes registered callbacks; fresh context seeded from prior observed storage.",
+    "preRunCustody": "Historical prepared/not-executed statuses and comments retained; additive release/run artifacts supply the later source pin and actual execution status."
+  },
+  "materialDiscrepancies": [],
+  "limits": [
+    "No installed-browser, public-route, real DOM parse, asynchronous FileReader timing or durable reload proof.",
+    "Full saved-list HTML text not retained; extracted rendered keys and listHtmlSha are retained.",
+    "No atomic cross-tab reservation or catalog transaction guarantee.",
+    "Quota and unchanged partial body/catalog write/remove failures are not exercised in this run.",
+    "No repair/reconstruction of historically duplicated or overwritten results; malformed schemas and all-format behavior not certified.",
+    "Reused offline native/Matrix exports only; no new strategy/trading/financial-policy/runtime acceptance."
+  ],
+  "independenceAndBoundaries": "Parent accepted source freeze before author evidence release. Prior storage/date exposure remains disclosed; no blank-slate, Mercury or panel claim. Parent PARENT-VALIDATION not read. No new execution, production/config/shared-doc/Git/runtime/provider change; additive assigned review evidence only."
+}

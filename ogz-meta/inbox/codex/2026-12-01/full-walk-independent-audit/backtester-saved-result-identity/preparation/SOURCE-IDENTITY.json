@@ -1,0 +1,163 @@
+{
+  "capturedAtUtc": "2026-12-02T01:46:19.342376+00:00",
+  "question": "What is the smallest producer-level correction, if needed, that prevents one imported result replacing a different result under the same saved-result identity?",
+  "sourcePin": "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+  "sources": [
+    {
+      "path": "public/command-center.html",
+      "gitRef": "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+      "sha256": "e0e6b8b20071730c77a041409d354d5f178c81375779f5e07d9cbb839a39f64e",
+      "bytes": 57003,
+      "lines": 964,
+      "completeReadRanges": [
+        [
+          103,
+          170
+        ],
+        [
+          175,
+          295
+        ],
+        [
+          326,
+          460
+        ],
+        [
+          510,
+          575
+        ],
+        [
+          773,
+          964
+        ]
+      ]
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "gitRef": "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+      "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "bytes": 34825,
+      "lines": 806,
+      "completeReadRanges": [
+        [
+          424,
+          576
+        ]
+      ]
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "gitRef": "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "bytes": 45234,
+      "lines": 830,
+      "completeReadRanges": [
+        [
+          765,
+          801
+        ]
+      ]
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "gitRef": "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+      "sha256": "351d772933d723ca6c1310562ec465e2874c6ecc55007594e6eee84d06b743bb",
+      "bytes": 61337,
+      "lines": 1356,
+      "completeReadRanges": [
+        [
+          1030,
+          1090
+        ]
+      ]
+    }
+  ],
+  "totalNumberedSourceLinesRead": 833,
+  "alignmentReceipt": {
+    "path": "ALIGNMENT-CONTINUITY.json",
+    "sha256": "95f57603debe3d40ed59539a4af7604f14f911de4f3c2097243ca2b03a1f934a",
+    "tenOperatingIdentitiesAndRangesMatched": true
+  },
+  "checkout": {
+    "observedHead": "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+    "branch": "codex/archive-legacy-env",
+    "indexNameStatus": [],
+    "trackedDirtyAtObservation": [
+      "CHANGELOG.md",
+      "config/internals.json",
+      "config/settings.json",
+      "core/ExitContractManager.js",
+      "core/OrderExecutor.js",
+      "core/StateManager.js",
+      "core/StrategyOrchestrator.js",
+      "core/TradingLoop.js",
+      "core/dto/DecisionLedgerSchema.js",
+      "foundation/ConfigLoader.js",
+      "modules/DonchianBreakout.js",
+      "modules/EMATrendRetest.js",
+      "modules/PropSafeEMAPullback.js",
+      "modules/RSI2MeanReversion.js",
+      "modules/TimeSeriesMomentum.js",
+      "ogzprime-ssl-server.js",
+      "public/command-center.html",
+      "test/mercury-astra-challenger.test.js",
+      "test/session-router-fail-safe.test.js",
+      "test/trade-replay-capture-contract.test.js",
+      "trai_brain/mercury-bridge/react-loop.js"
+    ],
+    "untrackedTreeEnumerated": false,
+    "cleanCheckoutClaim": false,
+    "gitClarification": "Parent clarified after the initial continuity receipt that read-only Git is allowed. Read-only rev-parse/status/show/diff then established this pin and index boundary. The earlier receipt remains unchanged as a chronological record."
+  },
+  "concurrentPageBoundary": {
+    "initialWorkingPageSha256": "e0e6b8b20071730c77a041409d354d5f178c81375779f5e07d9cbb839a39f64e",
+    "laterWorkingPageSha256": "f0d3b1c1252fc44350bb890c6a47c3a15490638bc53267cc8903fc4e97670ea0",
+    "laterWorkingPageBytes": 58346,
+    "laterWorkingPageLines": 986,
+    "diffSha256": "58cbf2201b1d8621051e7f66711fa82c98de3591f034a40718b977e3f6873287",
+    "diffBytes": 5389,
+    "diffLines": 95,
+    "hunkHeaders": [
+      "@@ -520,8 +520,26 @@",
+      "@@ -559,7 +577,8 @@",
+      "@@ -729,7 +748,7 @@",
+      "@@ -742,7 +761,7 @@",
+      "@@ -781,12 +800,15 @@",
+      "@@ -808,7 +830,7 @@",
+      "@@ -864,7 +886,7 @@"
+    ],
+    "saveRunLoadRunListDeleteRunByteEqualToPin": true,
+    "meaning": "Parent announced a concurrent date repair. Its diff was read mechanically for identity/hunk headers and the three persistence function bodies were compared, but no date candidate review or correctness claim is made. All substantive line citations use the delivered pin."
+  },
+  "discovery": {
+    "searchScopes": [
+      "public/command-center.html: named parser, import, storage, key and date callers",
+      "public, tools, core: JavaScript/HTML occurrences of ogz-run-list, saveRun and deleteRun",
+      "core, foundation, tools, run-empire-v2.js: JavaScript trade_number and CSV exporter declarations"
+    ],
+    "ownerResult": "Only public/command-center.html was found owning the browser catalog/key consumers within the bounded search. Actual native exporter and caller are BacktestRecorder.exportCSV and BacktestRunner; actual Matrix CSV producer is tools/matrix-sweep.js.",
+    "methodCorrection": "One preliminary rg named nonexistent core/TradeTracker.js and exited 2 while returning Matrix matches. Bounded source discovery then found the actual core/BacktestRecorder.js producer. An initial combined rev-parse with --abbrev-ref printed branch names rather than a commit; standalone git rev-parse HEAD established the exact hash. Neither attempt imported or executed target code.",
+    "incidentalExposure": "BacktestRunner 765-778 includes the adjacent optional analysis block; BacktestRecorder 564-576 includes the start of summary code. These lines were read but not investigated or used for the identity conclusion."
+  },
+  "independence": {
+    "priorExposure": [
+      "Earlier source/persistence review of Date.now saved-result identity",
+      "Historical synchronous baseline collision in earlier CSV evidence, not re-opened or used as a new reproduction",
+      "Earlier native/Matrix import producer familiarity"
+    ],
+    "priorTechnicalPacketsReopened": false,
+    "authorOrPeerPacketsOpened": false,
+    "newTargetExecutions": 0,
+    "productionEdits": 0,
+    "runtimeOrProviderCalls": 0,
+    "realStoredUserDataReads": 0,
+    "gitMutations": 0,
+    "newAgents": 0
+  },
+  "limits": [
+    "Source conclusion, not reproduced current collision or tested correction",
+    "No all-browser or cross-tab key-reservation guarantee; catalog transactions and cross-tab coordination are outside scope",
+    "No migration, historical duplicate repair, HTML escaping or date-label policy change",
+    "No full source copies in this preparation packet"
+  ]
+}

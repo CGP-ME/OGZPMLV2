@@ -1,0 +1,64 @@
+{
+  "recordedAtUtc": "2026-12-02T02:23:23.978935+00:00",
+  "candidateTree": "9267ed46dd686d15468044bd9de5f3f33b629caa",
+  "candidatePageSha256": "0cb218b7cdcda79dba789cb400e0d3c0ddd7b66acdd9d7d780ef668b1da1befc",
+  "stdoutSha256": "47720652377e2fe63b086af88c14d8ada0d88768b1668fdb258cd15face9fe74",
+  "observationsSha256": "740eb91fe179db50fa8d0eae12399856bc0974f39763c1ec0aa5aa45bfdba7ad",
+  "actualExecutions": 1,
+  "parentActivity": "Static inspection/reconciliation of retained evidence, no new target execution",
+  "observations": 12,
+  "checkGroups": 7,
+  "distinctValuesRehashed": 17,
+  "storageStatesRehashed": 15,
+  "stepsReconciled": 86,
+  "callbacksInvoked": 66,
+  "operationCounts": {
+    "getItem": 87,
+    "setItem": 38,
+    "removeItem": 8
+  },
+  "reportedOperationFailures": 1,
+  "allSuccessfulOperationsReconciled": true,
+  "controlsIdenticalBeforeAfter": {
+    "native": "173fbdc671a87c9a4305bd5cc58a33c5c909bc2707f88211751db4ca668bc646",
+    "matrix": "300582c5373d07943adc94be75ffeab61e78f9fabdbf0aaca5d3c24522b4e5e9"
+  },
+  "nativeFinancialControl": {
+    "strategyName": "RSI",
+    "startDate": "2025-01-06",
+    "endDate": "2025-01-06",
+    "startBalance": 10000,
+    "finalBalance": 10003.712100000002,
+    "netPnL": 3.7121000000005893,
+    "netPnLPct": 0.03712100000000589,
+    "totalTrades": 4,
+    "winners": 4,
+    "losers": 0,
+    "winRate": 100,
+    "profitFactor": "unbounded",
+    "avgWin": 0.9280250000001473,
+    "avgLoss": 0,
+    "maxDrawdownPct": 0,
+    "losingStreak": 0,
+    "winningStreak": 4,
+    "totalFees": 4.5
+  },
+  "baselineAliasingReproduced": true,
+  "candidateIndependentReopenDeletion": true,
+  "occupiedKeysAndReloadVerified": true,
+  "lookupFailureNoWritesOriginalStatePreserved": true,
+  "ordinaryKeyAndDeletionRestoreOriginalState": true,
+  "independentReview": {
+    "outcome": "Bounded delivery supported; no material contradiction or blocking evidence gap",
+    "verdictPath": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity-review/evidence/FINAL-VERDICT.md",
+    "verdictSha256": "120a22b1514e2a2647bb65d2462739219764d8ef305f1d6c0f826f3ff055a6ed",
+    "finalFreezeSha256": "1193d18ff1d9288ef1e7ea9fb03998458dc5b556e9638c1cb79974e045b876f7",
+    "type": "Independent Astra under Trey exception; no Mercury or panel claim"
+  },
+  "limits": [
+    "Synthetic DOM/FileReader/storage/clock; complete actual inline scripts and actual registered callbacks.",
+    "No installed-browser, cross-tab atomicity, old-alias recovery, fresh strategy/financial acceptance or runtime claim."
+  ],
+  "inheritedSourcesPreserved": 19,
+  "rawEvidenceDisplayRecovery": "One oversized parent presentation clipped; compact per-case transitions and all operation/state/value reconciliations recovered before delivery."
+}

@@ -1,0 +1,57 @@
+{
+  "frozenAtUtc": "2026-12-02T02:08:17.193949+00:00",
+  "status": "UNEXECUTED_PREPARATION",
+  "scope": "One future bounded before/after isolated actual-page identity diagnostic; source and execution release pending.",
+  "sourceFreeze": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-saved-result-identity/preparation/SOURCE-FREEZE.json",
+    "sha256": "dd2e322a3085d74200fe6aea70057b2ada27db9d20f35f72f0150337c9e8c52c"
+  },
+  "members": [
+    {
+      "path": "CAPTURE-PLAN.md",
+      "sha256": "fd4284f0cfea2e6f5e0efe0ce138c1bc2bf62f63a782b1fa4ce91ea7410858bb",
+      "bytes": 6525,
+      "lines": 30
+    },
+    {
+      "path": "PROVENANCE.json",
+      "sha256": "968404d2ed7c4a8de48bbd86e85eeaa5bc28a3480fff95edf66652fa02921048",
+      "bytes": 4712,
+      "lines": 86
+    },
+    {
+      "path": "fixtures/csv-inputs.json",
+      "sha256": "344291274b6c103b3a14ed0aced85c094954727e10def57eb786f4c3d8b6e03e",
+      "bytes": 4457,
+      "lines": 4
+    },
+    {
+      "path": "fixtures/browser-harness.cjs",
+      "sha256": "a16ccb31e1278574595a5062613f7e8ac94c49955cd26565a2180e121bc9d415",
+      "bytes": 4255,
+      "lines": 96
+    },
+    {
+      "path": "fixtures/identity-01.cjs",
+      "sha256": "a3a7fc539decb5a59254a842286560c95810ba0a22ac1cfbb12d3ebd9874b809",
+      "bytes": 16107,
+      "lines": 236
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "1406c1254aba890c6d4d374d6b9e12798e397cb95136b8cb474b2a687b96e391",
+      "bytes": 1206,
+      "lines": 9
+    }
+  ],
+  "memberCount": 6,
+  "memberBytes": 37262,
+  "verification": "Static source inspection and exact file/input hash reconciliation only. No target execution, helper run, test or syntax-check execution.",
+  "pending": [
+    "Post-date delivered baseline page and git identity",
+    "Parent-released identity candidate page and tree identity",
+    "release.json and future attempt capture-wrapper adaptation",
+    "Explicit implementation/execution release"
+  ],
+  "mutations": "Own new fixture-plan artifacts only; no production/shared-doc/Git/runtime mutations."
+}
