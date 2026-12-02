@@ -1,0 +1,221 @@
+{
+  "recordedUtc": "2026-12-02T14:55:27.094401+00:00",
+  "purpose": "Targeted read-only reconciliation of Poke findings for a proposed backtester finish plan. No behavioral execution or whole-bundle verification.",
+  "branch": "codex/archive-legacy-env",
+  "headBeforeDocumentation": "469dea940ed11eda892405f2fd3a86f57935caed",
+  "currentSource": [
+    {
+      "path": "public/command-center.html",
+      "workingSha256": "0cb218b7cdcda79dba789cb400e0d3c0ddd7b66acdd9d7d780ef668b1da1befc",
+      "headSha256": "0cb218b7cdcda79dba789cb400e0d3c0ddd7b66acdd9d7d780ef668b1da1befc",
+      "differsFromHead": false
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "workingSha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "headSha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "differsFromHead": false
+    },
+    {
+      "path": "core/EvalRuleEngine.js",
+      "workingSha256": "4d6c6418914f9da34212333750e2a3955ccbd836d1c9dadf27b61f7a5b7a0413",
+      "headSha256": "4d6c6418914f9da34212333750e2a3955ccbd836d1c9dadf27b61f7a5b7a0413",
+      "differsFromHead": false
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "workingSha256": "522df41fd0ec9aef33b551ffce097dd764251edb51ada42fb41c14ec6418be91",
+      "headSha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+      "differsFromHead": true
+    },
+    {
+      "path": "core/StateManager.js",
+      "workingSha256": "94d1c878d1f1dc1e72f4474b344428faf405ac130aa88bb2022818b485a1fd28",
+      "headSha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+      "differsFromHead": true
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "workingSha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+      "headSha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+      "differsFromHead": true
+    },
+    {
+      "path": "config/settings.json",
+      "workingSha256": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae",
+      "headSha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+      "differsFromHead": true
+    },
+    {
+      "path": "config/internals.json",
+      "workingSha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "headSha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "differsFromHead": true
+    }
+  ],
+  "historicalManifests": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/decisions/SOURCE-MANIFEST.json",
+      "sha256": "23c9a48f7279dda7db478a412173e1a36e195ec251c7e71097a8779298c2b081",
+      "reportedHead": "136f7617907dd9deebda53e71f2af2cc749430b4",
+      "releaseHead": "136f7617907dd9deebda53e71f2af2cc749430b4",
+      "selectedWorkingPins": [
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "pinnedWorkingSha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+          "matchesCurrentWorkingFile": true
+        },
+        {
+          "path": "core/OrderExecutor.js",
+          "pinnedWorkingSha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+          "matchesCurrentWorkingFile": false
+        },
+        {
+          "path": "core/StateManager.js",
+          "pinnedWorkingSha256": "9eb964c9622d1b4ec899b70fb4c84202e165d2a228dc65e3d047bd2d84ecccaf",
+          "matchesCurrentWorkingFile": false
+        },
+        {
+          "path": "config/settings.json",
+          "pinnedWorkingSha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+          "matchesCurrentWorkingFile": false
+        },
+        {
+          "path": "config/internals.json",
+          "pinnedWorkingSha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+          "matchesCurrentWorkingFile": true
+        },
+        {
+          "path": "core/BacktestRecorder.js",
+          "pinnedWorkingSha256": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6",
+          "matchesCurrentWorkingFile": false
+        },
+        {
+          "path": "core/EvalRuleEngine.js",
+          "pinnedWorkingSha256": "4d6c6418914f9da34212333750e2a3955ccbd836d1c9dadf27b61f7a5b7a0413",
+          "matchesCurrentWorkingFile": true
+        }
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/sizing/SOURCE-MANIFEST.json",
+      "sha256": "d7d850e8821c093feb41222a26c3ab61ce6afd1d4ed02a72868774201400b9d6",
+      "reportedHead": "c12314cccf496bcca779df0bf7ed43fa92c6f392",
+      "releaseHead": "136f7617907dd9deebda53e71f2af2cc749430b4",
+      "selectedWorkingPins": [
+        {
+          "path": "core/OrderExecutor.js",
+          "pinnedWorkingSha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+          "matchesCurrentWorkingFile": false
+        },
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "pinnedWorkingSha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+          "matchesCurrentWorkingFile": true
+        },
+        {
+          "path": "core/StateManager.js",
+          "pinnedWorkingSha256": "9eb964c9622d1b4ec899b70fb4c84202e165d2a228dc65e3d047bd2d84ecccaf",
+          "matchesCurrentWorkingFile": false
+        },
+        {
+          "path": "config/settings.json",
+          "pinnedWorkingSha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+          "matchesCurrentWorkingFile": false
+        },
+        {
+          "path": "config/internals.json",
+          "pinnedWorkingSha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+          "matchesCurrentWorkingFile": true
+        },
+        {
+          "path": "core/EvalRuleEngine.js",
+          "pinnedWorkingSha256": "4d6c6418914f9da34212333750e2a3955ccbd836d1c9dadf27b61f7a5b7a0413",
+          "matchesCurrentWorkingFile": true
+        }
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/accounting/SOURCE-MANIFEST.json",
+      "sha256": "ffdcf1ccd362f86609b88dc33aaeb67bcd123823452bad5f3802b96bafa2e73c",
+      "reportedHead": "136f7617907dd9deebda53e71f2af2cc749430b4",
+      "releaseHead": null,
+      "selectedWorkingPins": [
+        {
+          "path": "core/OrderExecutor.js",
+          "pinnedWorkingSha256": "dd2eb22f274825093c8e1dc6a05f2d1ae8aee0447c38ab8602515971ccc21b76",
+          "matchesCurrentWorkingFile": false
+        },
+        {
+          "path": "core/StateManager.js",
+          "pinnedWorkingSha256": "9eb964c9622d1b4ec899b70fb4c84202e165d2a228dc65e3d047bd2d84ecccaf",
+          "matchesCurrentWorkingFile": false
+        },
+        {
+          "path": "core/BacktestRecorder.js",
+          "pinnedWorkingSha256": "3377ecc4bf9f6c52056a6daed50909c9f860e28c7fb6078ce979bc4aac6c77a6",
+          "matchesCurrentWorkingFile": false
+        },
+        {
+          "path": "config/settings.json",
+          "pinnedWorkingSha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+          "matchesCurrentWorkingFile": false
+        },
+        {
+          "path": "config/internals.json",
+          "pinnedWorkingSha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+          "matchesCurrentWorkingFile": true
+        },
+        {
+          "path": "core/StrategyOrchestrator.js",
+          "pinnedWorkingSha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+          "matchesCurrentWorkingFile": true
+        }
+      ]
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-money-contract/SOURCE-MANIFEST.json",
+      "sha256": "c09dff3128b4e11c3885bf9b22b6931e8a89f7bc055092b0bb7c36d0cb61464e",
+      "reportedHead": "b945efe24bd871c379488f3dcc0df92a95c0c8e9",
+      "releaseHead": null,
+      "selectedWorkingPins": [
+        {
+          "path": "public/command-center.html",
+          "pinnedWorkingSha256": "f04a5c2a895fc07b4861bc0d179782443c7dfcea477958eecf8d90bc8a8f5021",
+          "matchesCurrentWorkingFile": false
+        }
+      ]
+    }
+  ],
+  "commitIdentities": {
+    "136f761": "136f7617907dd9deebda53e71f2af2cc749430b4",
+    "c62d1cd": "c62d1cd556c5dec054f458ee6eb7bc3f8ef59fd3",
+    "f4f92ee6": "f4f92ee6cdd515f8bec2ef5ba63de33e9d2b3b56"
+  },
+  "selectedCanonicalSettings": {
+    "positionSizing": {
+      "basePositionSize": 0.01,
+      "maxPositionSize": 0.05,
+      "maxTotalExposure": 0.25
+    },
+    "absoluteCapPercent": 0.075,
+    "profileTtpMaster": {
+      "production": true,
+      "paper": false,
+      "backtest-all": false
+    }
+  },
+  "preservation": {
+    "inventory": "ogz-meta/inbox/codex/2026-12-02/backtester-pause-closeout/INVENTORY.json",
+    "unchangedInheritedSourceCount": 19,
+    "changedInheritedSources": [],
+    "inheritedChangelogTailSha256": "2f7c94972bcff87dc0233b36f99eb3b971e11522e5f16d7d97ef906322bebf99",
+    "inheritedTailPreserved": true
+  },
+  "limitations": [
+    "Relevant current source patterns inspected; no new dynamic reproduction.",
+    "Historical diagnostics and source hashes do not establish runtime deployment or complete research accuracy.",
+    "No re-audit of all halt codes, all strategy formulas or every rule/caller.",
+    "No implementation, test, replay, broker operation, paid review, agent dispatch or PM2 activation."
+  ]
+}
