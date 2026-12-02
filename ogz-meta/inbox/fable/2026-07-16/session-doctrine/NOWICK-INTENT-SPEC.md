@@ -1,4 +1,7 @@
 # NOWICK-INTENT-SPEC — canonical source rules
+
+> **Operator correction — December 2, 2026:** Trey explicitly rejected this document's split-position interpretation: NoWick was never intended to produce two half-size trades. The intended strategy is a specific mechanical setup determined from the preceding candles. The historical SPLIT RULE below is retained as provenance, not current authority. The original indicator/video rules have not yet been recovered and verified; this agent-authored summary must not substitute for them. Do not infer a confidence value or win probability from Trey's approximate pattern-frequency description. The earlier half-versus-normal sizing question is withdrawn.
+
 Source: B Effects "compensation play" via backtest video transcript (Trey-supplied 2026-07-11)
 Purpose: grading document for the NoWickImbalance strategy walk. Code is graded
 against THIS, not against what the code currently does.
