@@ -1,0 +1,189 @@
+{
+  "checkedUtc": "2026-12-02T00:30:39.865348+00:00",
+  "phase": "ALIGNMENT_CONTINUITY_ONLY_AWAIT_PARENT_VERIFICATION_AND_SOURCE_RELEASE",
+  "agent": "/root/pine_complete_a",
+  "acceptedReadBasis": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-web-research/ALIGNMENT-VERIFICATION.json",
+  "acceptedReadBasisSha256": "ae1a6f0ee861f31fd9eceafde895b014f750c1f7bf93edc3d9d1ed3980488351",
+  "readingClaim": "The parent-accepted completed reads remain the basis only where current hashes/counts match. No new full operating read is claimed. The basis metadata was read completely in this continuity turn.",
+  "requiredDocuments": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e",
+      "lines": 233,
+      "requiredAndPreviouslyCompletedRanges": [
+        [
+          1,
+          233
+        ]
+      ],
+      "matchesAcceptedIdentityAndLineCount": true,
+      "readingStatus": "Reuse parent-accepted complete/ranged reads; current operation is an identity check, not a new full read."
+    },
+    {
+      "path": "ogz-meta/AGENTS.md",
+      "sha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+      "lines": 529,
+      "requiredAndPreviouslyCompletedRanges": [
+        [
+          1,
+          529
+        ]
+      ],
+      "matchesAcceptedIdentityAndLineCount": true,
+      "readingStatus": "Reuse parent-accepted complete/ranged reads; current operation is an identity check, not a new full read."
+    },
+    {
+      "path": "ogz-meta/Alignment/README.md",
+      "sha256": "191391b82c7c5711cef7a2e443c64fc4e54b13258b4a7c736af2f82126cb7d15",
+      "lines": 175,
+      "requiredAndPreviouslyCompletedRanges": [
+        [
+          1,
+          175
+        ]
+      ],
+      "matchesAcceptedIdentityAndLineCount": true,
+      "readingStatus": "Reuse parent-accepted complete/ranged reads; current operation is an identity check, not a new full read."
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-DOCTRINE-FABLE-LANE.md",
+      "sha256": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209",
+      "lines": 81,
+      "requiredAndPreviouslyCompletedRanges": [
+        [
+          1,
+          81
+        ]
+      ],
+      "matchesAcceptedIdentityAndLineCount": true,
+      "readingStatus": "Reuse parent-accepted complete/ranged reads; current operation is an identity check, not a new full read."
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-RULINGS.md",
+      "sha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2",
+      "lines": 49,
+      "requiredAndPreviouslyCompletedRanges": [
+        [
+          1,
+          49
+        ]
+      ],
+      "matchesAcceptedIdentityAndLineCount": true,
+      "readingStatus": "Reuse parent-accepted complete/ranged reads; current operation is an identity check, not a new full read."
+    },
+    {
+      "path": "trai_brain/mercury-bridge/README.md",
+      "sha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a",
+      "lines": 287,
+      "requiredAndPreviouslyCompletedRanges": [
+        [
+          1,
+          287
+        ]
+      ],
+      "matchesAcceptedIdentityAndLineCount": true,
+      "readingStatus": "Reuse parent-accepted complete/ranged reads; current operation is an identity check, not a new full read."
+    },
+    {
+      "path": "mercury.ignore",
+      "sha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840",
+      "lines": 53,
+      "requiredAndPreviouslyCompletedRanges": [
+        [
+          1,
+          53
+        ]
+      ],
+      "matchesAcceptedIdentityAndLineCount": true,
+      "readingStatus": "Reuse parent-accepted complete/ranged reads; current operation is an identity check, not a new full read."
+    },
+    {
+      "path": "ogz-meta/ROUTING.md",
+      "sha256": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647",
+      "lines": 24,
+      "requiredAndPreviouslyCompletedRanges": [
+        [
+          1,
+          24
+        ]
+      ],
+      "matchesAcceptedIdentityAndLineCount": true,
+      "readingStatus": "Reuse parent-accepted complete/ranged reads; current operation is an identity check, not a new full read."
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/ALIGNMENT-DISPATCH.md",
+      "sha256": "f9e19b4fa2fea84547ae963f8303faa5de7466981557cc1c0f6725a3500a4c02",
+      "lines": 57,
+      "requiredAndPreviouslyCompletedRanges": [
+        [
+          1,
+          57
+        ]
+      ],
+      "matchesAcceptedIdentityAndLineCount": true,
+      "readingStatus": "Reuse parent-accepted complete/ranged reads; current operation is an identity check, not a new full read."
+    },
+    {
+      "path": "ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md",
+      "sha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+      "lines": 266,
+      "requiredAndPreviouslyCompletedRanges": [
+        [
+          1,
+          168
+        ],
+        [
+          234,
+          252
+        ]
+      ],
+      "matchesAcceptedIdentityAndLineCount": true,
+      "readingStatus": "Reuse parent-accepted complete/ranged reads; current operation is an identity check, not a new full read."
+    }
+  ],
+  "coverage": {
+    "requiredDocuments": 10,
+    "completeOperatingDocuments": 9,
+    "designatedWalkLines": 187,
+    "totalRequiredLines": 1675,
+    "missingPreviouslyAcceptedCoverage": [],
+    "changedOrMissingDocuments": [],
+    "freshFullReadsRequired": []
+  },
+  "mercuryContinuity": {
+    "fullUsageGuide": "trai_brain/mercury-bridge/README.md:1-287",
+    "fullRulesBasis": [
+      "AGENTS.md:1-233",
+      "ogz-meta/AGENTS.md:1-529",
+      "trai_brain/mercury-bridge/README.md:1-287",
+      "mercury.ignore:1-53"
+    ],
+    "applied": "One specific neutral production-behavior question per independent review; reachable trigger, consequence, exact source/file:line evidence and gaps; no required defect or preferred verdict. Pinned source and full response examination. Standard Mercury max tokens 7750, no iteration ceiling unless Trey supplies one, canonical exclusions retained. This lane uses the explicit independent Astra exception; no Mercury/provider/paid call or retry is authorized."
+  },
+  "checkout": {
+    "branch": "codex/archive-legacy-env",
+    "head": "c50372c6ff4630a566deca00a6bddb5c3268cdba",
+    "stagedPaths": [],
+    "trackedStatusOnly": "M CHANGELOG.md\n M config/internals.json\n M config/settings.json\n M core/ExitContractManager.js\n M core/OrderExecutor.js\n M core/StateManager.js\n M core/StrategyOrchestrator.js\n M core/TradingLoop.js\n M core/dto/DecisionLedgerSchema.js\n M foundation/ConfigLoader.js\n M modules/DonchianBreakout.js\n M modules/EMATrendRetest.js\n M modules/PropSafeEMAPullback.js\n M modules/RSI2MeanReversion.js\n M modules/TimeSeriesMomentum.js\n M ogzprime-ssl-server.js\n M public/command-center.html\n M test/mercury-astra-challenger.test.js\n M test/session-router-fail-safe.test.js\n M test/trade-replay-capture-contract.test.js\n M trai_brain/mercury-bridge/react-loop.js",
+    "untrackedEnumerationPerformed": false,
+    "cleanCheckoutClaim": false,
+    "boundary": "Read-only git metadata; inherited dirty changes preserved. Path names do not establish technical source findings."
+  },
+  "appliedConstraints": [
+    "Alignment-only until parent verifies and explicitly releases the timestamp preparation; no timestamp source investigation started.",
+    "Fourth Shape remains binding: fix internal producers; do not add invariant throws/defaults as substitutes. External invalid conditions use detect, flatten, halt symbol and trace under existing ownership.",
+    "No production/source/config/shared-document changes, git mutations, branch/worktree actions or runtime activation.",
+    "No providers, paid retries, helper runs, imports/tests, new Jest, state/journal/bank/credential access or PM2. Any later authorized native diagnostic would require scripts/test-isolated.py and explicit synthetic fixtures, not host trading imports.",
+    "Source-first, exact producer/consumer ownership, current pinned identities, reachable evidence and explicit empirical limits; do not infer monetary or timestamp policy.",
+    "Preserve all prior frozen packets and inherited work; do not read peer evidence or author findings for the next task.",
+    "Write only this compact continuity record under the assigned timestamp-preparation path. Parent owns verification, later task release and delivery."
+  ],
+  "priorExposure": [
+    "Authored the accepted backtester-csv-field-identity-preparation source packet, which covered recognized headers and adjacent timestamp/display ownership from native/Matrix producers through import/save/reopen. That prior knowledge is disclosed; it is not a new source investigation in this turn.",
+    "Completed the header-identity candidate source review and released author evidence review, including native/Matrix captured values and direct saved-result reopening. Their immutable freezes remain unchanged.",
+    "Earlier native replay, Matrix identity and CSV-admission reviews provide related familiarity; this agent is reused and is not described as blind to that history.",
+    "No new technical source, peer evidence or real saved-user data was opened during this alignment checkpoint."
+  ],
+  "conflictsOrOmissions": [],
+  "nextAction": "Wait for parent verification and explicit timestamp source release."
+}

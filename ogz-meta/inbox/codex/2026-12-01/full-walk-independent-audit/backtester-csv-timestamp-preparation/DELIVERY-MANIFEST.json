@@ -1,0 +1,44 @@
+{
+  "recordedAtUtc": "2026-12-02T00:45:44.020203+00:00",
+  "logicalChange": "Record CSV timestamp ownership and presentation boundaries",
+  "sourceCommit": "c50372c6ff4630a566deca00a6bddb5c3268cdba",
+  "productionChange": false,
+  "executionPerformed": false,
+  "artifacts": [
+    {
+      "path": "ALIGNMENT-CONTINUITY.json",
+      "sha256": "60c859b9e436af8925f18ffb74446d4a9dba5c9ccea9f3fdec761eb4f95543fa",
+      "bytes": 9474
+    },
+    {
+      "path": "SOURCE-CONCLUSION.md",
+      "sha256": "628bf814917c4a032627049dbba26a25f4f7bfbd5e7a26ead5e7e0585d8da777",
+      "bytes": 9734
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "sha256": "1b4feefeeca757ce011ad2a54bdbaf06ad10263a83ee7f2fa4342009fc7c3191",
+      "bytes": 13550
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "401480e4a4b784b8116647d358f1d8838ed4a4e279f878fbcc90bb9623f49000",
+      "bytes": 1382
+    },
+    {
+      "path": "SOURCE-FREEZE.json",
+      "sha256": "435786d8e5526eb490af899536edb289efb527c49c82b233e3b3ee610bd12900",
+      "bytes": 1394
+    },
+    {
+      "path": "PARENT-ASSESSMENT.md",
+      "sha256": "aaed51a4a400dbf6f59c0225f270a2d54eadbdd13384301755d13bc9b2121ded",
+      "bytes": 2403
+    },
+    {
+      "path": "PARENT-VALIDATION.json",
+      "sha256": "2339096b616b7250ecbb59911a4fee3af19009fe783faf679afc507fc606c5c0",
+      "bytes": 625
+    }
+  ]
+}

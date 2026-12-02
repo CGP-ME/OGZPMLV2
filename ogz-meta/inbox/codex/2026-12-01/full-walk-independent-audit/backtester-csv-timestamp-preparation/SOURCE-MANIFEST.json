@@ -1,0 +1,443 @@
+{
+  "task": "Timestamp ownership source preparation only",
+  "created_at_utc": "2026-12-02T00:41:46.149020+00:00",
+  "source_pin": "c50372c6ff4630a566deca00a6bddb5c3268cdba",
+  "source_pin_tree": "b0a11d84b7d8c11cc0a2cb045a76df132d26478a",
+  "branch_at_freeze_preparation": "codex/archive-legacy-env",
+  "head_at_freeze_preparation": "c50372c6ff4630a566deca00a6bddb5c3268cdba",
+  "staged_paths_at_freeze_preparation": [
+    "public/command-center.html"
+  ],
+  "tracked_status_at_freeze_preparation": [
+    " M CHANGELOG.md",
+    " M config/internals.json",
+    " M config/settings.json",
+    " M core/ExitContractManager.js",
+    " M core/OrderExecutor.js",
+    " M core/StateManager.js",
+    " M core/StrategyOrchestrator.js",
+    " M core/TradingLoop.js",
+    " M core/dto/DecisionLedgerSchema.js",
+    " M foundation/ConfigLoader.js",
+    " M modules/DonchianBreakout.js",
+    " M modules/EMATrendRetest.js",
+    " M modules/PropSafeEMAPullback.js",
+    " M modules/RSI2MeanReversion.js",
+    " M modules/TimeSeriesMomentum.js",
+    " M ogzprime-ssl-server.js",
+    "M  public/command-center.html",
+    " M test/mercury-astra-challenger.test.js",
+    " M test/session-router-fail-safe.test.js",
+    " M test/trade-replay-capture-contract.test.js",
+    " M trai_brain/mercury-bridge/react-loop.js"
+  ],
+  "working_source_policy": "All cited production contents came from git show at source_pin. Concurrently staged/working page changes were not read. Tracked dirty state is custody context, not part of this pin; no untracked-tree enumeration.",
+  "alignment": {
+    "receipt": "ALIGNMENT-CONTINUITY.json",
+    "sha256": "60c859b9e436af8925f18ffb74446d4a9dba5c9ccea9f3fdec761eb4f95543fa",
+    "status": "Parent accepted all ten unchanged identities/counts and actual prior complete required read coverage before technical release; no new full-read claim."
+  },
+  "source_identity_method": "git show <pin>:<path> read as bytes for SHA-256/line counts; git rev-parse <pin>:<path> for blob. Numbered range reads use git show | nl -ba | awk. Whole-file hashing mechanically reads full bytes and does not represent a human full read.",
+  "sources": [
+    {
+      "path": "public/command-center.html",
+      "git_blob": "47e5c69a46287b4e90079a7454ef68d4ad107365",
+      "sha256": "815acf62368a00c7008d74d4103afa6b8e1bd56f30c0d112d243c265124cdbcb",
+      "bytes": 51382,
+      "lines": 865,
+      "numbered_read_ranges_this_phase": [
+        [
+          112,
+          175
+        ],
+        [
+          180,
+          284
+        ],
+        [
+          304,
+          432
+        ],
+        [
+          435,
+          547
+        ],
+        [
+          663,
+          723
+        ],
+        [
+          746,
+          865
+        ]
+      ],
+      "unique_numbered_lines": 592,
+      "additional_search_hit_reads": "Named-path git grep searches below; whole-file byte hashing is not a full human read."
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "git_blob": "081ba492a6fc60e44f6f98df5a3ef2a1eb404e44",
+      "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "bytes": 34825,
+      "lines": 806,
+      "numbered_read_ranges_this_phase": [
+        [
+          1,
+          90
+        ],
+        [
+          145,
+          180
+        ],
+        [
+          230,
+          565
+        ]
+      ],
+      "unique_numbered_lines": 462,
+      "additional_search_hit_reads": "Named-path git grep searches below; whole-file byte hashing is not a full human read."
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "git_blob": "2b59675f4243dacec8d8ae5d0d0dbc1aedd93df5",
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "bytes": 45234,
+      "lines": 830,
+      "numbered_read_ranges_this_phase": [
+        [
+          63,
+          93
+        ],
+        [
+          163,
+          199
+        ],
+        [
+          242,
+          267
+        ],
+        [
+          300,
+          337
+        ],
+        [
+          390,
+          523
+        ],
+        [
+          729,
+          787
+        ]
+      ],
+      "unique_numbered_lines": 325,
+      "additional_search_hit_reads": "Named-path git grep searches below; whole-file byte hashing is not a full human read."
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "git_blob": "803ba8006c9256e1fb541d9b6b95d06a5d39df55",
+      "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+      "bytes": 265206,
+      "lines": 5811,
+      "numbered_read_ranges_this_phase": [
+        [
+          451,
+          487
+        ],
+        [
+          3008,
+          3018
+        ],
+        [
+          3455,
+          3494
+        ],
+        [
+          3798,
+          3808
+        ],
+        [
+          3890,
+          3965
+        ],
+        [
+          4060,
+          4084
+        ],
+        [
+          4335,
+          4360
+        ],
+        [
+          4615,
+          4635
+        ],
+        [
+          4680,
+          4740
+        ],
+        [
+          5238,
+          5252
+        ],
+        [
+          5298,
+          5357
+        ]
+      ],
+      "unique_numbered_lines": 383,
+      "additional_search_hit_reads": "Named-path git grep searches below; whole-file byte hashing is not a full human read."
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "git_blob": "213b0dad99319d9fd16655c5af5f697dd1b47b21",
+      "sha256": "351d772933d723ca6c1310562ec465e2874c6ecc55007594e6eee84d06b743bb",
+      "bytes": 61337,
+      "lines": 1356,
+      "numbered_read_ranges_this_phase": [
+        [
+          638,
+          647
+        ],
+        [
+          687,
+          708
+        ],
+        [
+          1029,
+          1079
+        ]
+      ],
+      "unique_numbered_lines": 83,
+      "additional_search_hit_reads": "Named-path git grep searches below; whole-file byte hashing is not a full human read."
+    },
+    {
+      "path": "tools/backtest-matrix.py",
+      "git_blob": "448ce1192d64037ec3ac2ddf0443aa6a05059b6f",
+      "sha256": "172a4cf4627adbdebe4b9d13c0c81a657e6f2c83f214831e118151459daa98b1",
+      "bytes": 44566,
+      "lines": 745,
+      "numbered_read_ranges_this_phase": [
+        [
+          638,
+          668
+        ]
+      ],
+      "unique_numbered_lines": 31,
+      "additional_search_hit_reads": "Named-path git grep searches below; whole-file byte hashing is not a full human read."
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "git_blob": "46f175e6f432cecdf359f3c3bc1e291aa45e1799",
+      "sha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+      "bytes": 102611,
+      "lines": 2328,
+      "numbered_read_ranges_this_phase": [
+        [
+          1,
+          85
+        ],
+        [
+          1040,
+          1068
+        ],
+        [
+          1080,
+          1135
+        ],
+        [
+          1145,
+          1165
+        ],
+        [
+          1214,
+          1229
+        ],
+        [
+          1257,
+          1285
+        ],
+        [
+          1520,
+          1565
+        ],
+        [
+          1904,
+          1935
+        ]
+      ],
+      "unique_numbered_lines": 314,
+      "additional_search_hit_reads": "Named-path git grep searches below; whole-file byte hashing is not a full human read."
+    },
+    {
+      "path": "core/StateManager.js",
+      "git_blob": "809d3825c1ec3cc5503de33856f0da7c9ff6cea7",
+      "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+      "bytes": 208949,
+      "lines": 5115,
+      "numbered_read_ranges_this_phase": [
+        [
+          1235,
+          1325
+        ]
+      ],
+      "unique_numbered_lines": 91,
+      "additional_search_hit_reads": "Named-path git grep searches below; whole-file byte hashing is not a full human read."
+    },
+    {
+      "path": "run-empire-v2.js",
+      "git_blob": "1ff130fbd5b2ed71b5193c41dd58c729846a8462",
+      "sha256": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+      "bytes": 190903,
+      "lines": 4049,
+      "numbered_read_ranges_this_phase": [
+        [
+          735,
+          750
+        ],
+        [
+          1320,
+          1346
+        ],
+        [
+          1386,
+          1406
+        ],
+        [
+          1408,
+          1456
+        ],
+        [
+          1458,
+          1481
+        ],
+        [
+          3307,
+          3365
+        ],
+        [
+          3399,
+          3425
+        ],
+        [
+          3633,
+          3655
+        ]
+      ],
+      "unique_numbered_lines": 246,
+      "additional_search_hit_reads": "Named-path git grep searches below; whole-file byte hashing is not a full human read."
+    }
+  ],
+  "search_boundary": [
+    {
+      "kind": "timestamp/header/persistence discovery",
+      "scope": [
+        "public/command-center.html",
+        "core/BacktestRecorder.js",
+        "core/BacktestRunner.js",
+        "core/OrderExecutor.js",
+        "tools/matrix-sweep.js",
+        "tools/backtest-matrix.py"
+      ],
+      "method": "Pinned git grep followed by numbered ranges; no packet or real data searches."
+    },
+    {
+      "kind": "bounded actual producer/caller discovery",
+      "pattern": "parseCSV\\(|processOGZPrime\\(|processTradingView\\(|processGeneric\\(|processMatrixSweep\\(|saveRun\\(|backtestRecorder\\.recordTrade\\(",
+      "pathspecs": [
+        "public/**/*.html",
+        "public/**/*.js",
+        "public/*.html",
+        "tools/**/*.js",
+        "tools/*.js",
+        "core/**/*.js",
+        "core/*.js",
+        "foundation/**/*.js",
+        "foundation/*.js",
+        "server/**/*.js",
+        "server/*.js",
+        "modules/**/*.js",
+        "modules/*.js",
+        "run-empire-v2.js"
+      ],
+      "outcome": "Matches in the Command Center page and core/OrderExecutor.js:464. This bounded static search is not proof against every dynamically assembled caller."
+    },
+    {
+      "kind": "clock/call binding discovery",
+      "scope": [
+        "core/TradingLoop.js",
+        "core/StateManager.js",
+        "core/OrderExecutor.js",
+        "core/BacktestRunner.js",
+        "run-empire-v2.js",
+        "tools/matrix-sweep.js",
+        "foundation/TradingConfig.js"
+      ],
+      "method": "Pinned git grep for entryTime, executionEventTimeMs, executeTrade, context bindings, runTradingCycle, backtestRunner and elapsed/startTime. foundation/TradingConfig.js was a named no-hit path; it supplied no evidence. Matrix startTime at line 623 was read as a full grep matching line."
+    },
+    {
+      "kind": "complete named-page timestamp-use search",
+      "scope": [
+        "public/command-center.html"
+      ],
+      "pattern": "entryTime|exitTime|\\.date|Date\\(|time(frame|stamp)?|startDate|endDate|holdMins|hour_et",
+      "method": "Pinned git grep; returned all matching lines, no output truncation."
+    }
+  ],
+  "truncation_and_recovery": {
+    "occurred": true,
+    "detail": "One parallel display batch exceeded the orchestration output limit. Required affected portions were recovered explicitly before conclusion. Subsequent batches were bounded.",
+    "recovered_ranges": {
+      "core/OrderExecutor.js": [
+        [
+          5330,
+          5357
+        ]
+      ],
+      "core/BacktestRecorder.js": [
+        [
+          145,
+          180
+        ],
+        [
+          370,
+          419
+        ]
+      ],
+      "core/BacktestRunner.js": [
+        [
+          242,
+          267
+        ]
+      ]
+    },
+    "outstanding_required_truncation": false
+  },
+  "prior_exposure": [
+    "Prior native replay, Matrix identity, CSV field preparation, and header-repair source/evidence reviews are known from this ongoing assignment. No blind-history claim.",
+    "No earlier technical conclusion, author result, author fixture, or peer packet was opened during this timestamp source phase.",
+    "A developer-required lightweight memory registry search returned operating-alignment/scope guidance at MEMORY.md lines 66, 90, 95, 103, 213 and 226. No rollout summary or memory technical evidence file was opened, and no timestamp conclusion relies on those entries.",
+    "Unrelated surrounding source lines needed for bounded caller context were visible; they were not investigated or promoted to findings."
+  ],
+  "evidence_level": {
+    "production_execution": false,
+    "module_import": false,
+    "tests_or_helpers": false,
+    "browser_execution": false,
+    "real_input_or_saved_storage_read": false,
+    "provider_or_broker_call": false,
+    "source_or_config_edit": false,
+    "git_mutation": false,
+    "new_agent": false,
+    "own_documentation_writes_only": true,
+    "independent_clean_astra_exception": "This source preparation is not a Mercury run or panel verdict."
+  },
+  "known_limits": [
+    "Valid generated native ISO timestamps traced in source; no dynamic preservation assertion or current-data prevalence measured.",
+    "Cross-asset entry-date inversion is source-conditional and not reproduced from actual current strategy output.",
+    "No choice of date range, display timezone, external numeric units, timestamp schema, or monetary policy.",
+    "No browser/localStorage implementation acceptance, old-record inventory/migration, broader execution-clock audit, broker calendar/data acquisition acceptance, or whole pipeline review.",
+    "No behavior proof was authorized in this phase. Future proof ideas are text only; no synthetic fixture was created."
+  ],
+  "outputs": "Only this assigned timestamp-preparation directory; prior packets and alignment receipt preserved.",
+  "status_metadata_observed_at_utc": "2026-12-02T00:43:21.379107+00:00"
+}

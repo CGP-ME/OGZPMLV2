@@ -1,0 +1,11 @@
+{
+  "checkedAtUtc": "2026-12-02T00:45:44.019921+00:00",
+  "sourceCommit": "c50372c6ff4630a566deca00a6bddb5c3268cdba",
+  "freezeSha256": "435786d8e5526eb490af899536edb289efb527c49c82b233e3b3ee610bd12900",
+  "frozenMembersVerified": 4,
+  "sourceIdentitiesVerified": 9,
+  "actualReadBoundary": "Full investigator conclusion/manifest; parent checked named page producer/summary/render/save ranges. Not a full nine-file audit.",
+  "executionPerformed": false,
+  "productionChanges": false,
+  "disposition": "Preserve current native ISO behavior; conditional range/display and external timestamp contract questions remain open."
+}
