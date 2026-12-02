@@ -1,0 +1,31 @@
+{
+  "frozenUtc": "2026-12-02T01:48:47.422564+00:00",
+  "recordedAuthor": "Independent agent B (pine_complete_b)",
+  "phase": "Independent source-first conclusion before author evidence",
+  "candidateTree": "795e3139b9266865bd490fd9c112ff9fde80f664",
+  "base": "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+  "candidatePageSha256": "d9f6c44150424b170daa51b916c9e9e786b3f5def725b98fecfb2e11073278bb",
+  "sourceOutcome": "No material introduced date-presentation defect established in the traced producer paths; actual candidate behavior is not yet assessed.",
+  "memberCount": 3,
+  "members": [
+    {
+      "path": "SOURCE-CONCLUSION.md",
+      "sha256": "94808bd52ff7615242c3e35db84c242c0c19561eecd83d6e188b5dd1cafaefa1",
+      "bytes": 5203,
+      "lines": 13
+    },
+    {
+      "path": "SOURCE-MANIFEST.json",
+      "sha256": "151a87f9c875e2fd1e3fbcef585b305aafdef79ae4590df71abf132d12e59374",
+      "bytes": 11904,
+      "lines": 344
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "60181c7f2d8d0b5946648ed93b9f2e116f921997a1b2e9615d53ffc874036c33",
+      "bytes": 915,
+      "lines": 5
+    }
+  ],
+  "custody": "Earlier preparation/observation freezes immutable. No author proposal, fixture, result or parent/peer candidate conclusion read; no candidate execution. FREEZE.json excludes itself."
+}

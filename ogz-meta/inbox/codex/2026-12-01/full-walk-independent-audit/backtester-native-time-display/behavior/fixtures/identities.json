@@ -1,0 +1,23 @@
+{
+  "sourcePin": "b77314d3ec0580a7da39f93feb90e893385a90f1",
+  "pagePath": "public/command-center.html",
+  "pageSha256": "59f558de51f91c7b8e7e831bb248809f0a71da9f03b5ccc2224076fc77081e24",
+  "pageBytes": 53353,
+  "pageGitBlob": "49f3801d99e48718142a37315eebceded8efcf02",
+  "inputCarrierSha256": "4a97071316beb135324ee859adbd537f367245269de4b8ff4b9a4013b31dc51f",
+  "cases": [
+    {
+      "name": "native-close-order",
+      "sha256": "ac0dbb1c4a72f094cc948768abca7d3bcc4383b7b9bedce7080584db4107d2c2",
+      "bytes": 1525
+    },
+    {
+      "name": "matrix-no-historical-range",
+      "sha256": "d25683eb2ff3e0aa3b7843c13ce04cfe53089f0b87ef679c5ccb866a1d8e8a1a",
+      "bytes": 583
+    }
+  ],
+  "launcherSha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+  "executionOwnership": "Only fixtures/pinned-page.html inline script is executed. Concurrent working public/command-center.html copied by the required launcher is not read or evaluated by this diagnostic.",
+  "isolationGuardSha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee"
+}

@@ -1,0 +1,84 @@
+{
+  "scope": "Only actual page import/save/reopen presentation and unchanged data. Genuine CSVs reuse prior isolated native worker output. All clocks, storage and other controls are synthetic; no new trading execution.",
+  "clock": {
+    "importIso": "2030-07-02T23:58:00.000Z",
+    "viewIso": "2030-07-03T00:02:00.000Z"
+  },
+  "imports": [
+    {
+      "name": "genuine-native",
+      "format": "ogzprime",
+      "nature": "Unchanged previously executed native Recorder CSV.",
+      "csv": "trade_number,trade_id,entry_time,exit_time,direction,position_effect,entry_price,exit_price,stop_loss,take_profit,size_usd,entry_order_quantity,entry_order_quantity_unit,remaining_order_quantity_before_exit,remaining_order_quantity_unit,exit_order_quantity,exit_order_quantity_unit,closed_order_quantity,quantity_unit,entry_fee_quantity,exit_fee_quantity,raw_pnl_dollars,entry_order_fee_dollars,entry_fee_dollars,exit_fee_dollars,fees_dollars,net_pnl_dollars,net_pnl_percent,strategy_name,confidence,exit_reason,balance_after,hold_time_minutes,day_of_week,hour_et,session,hold_bucket,confidence_tier,symbol,broker_id,account_id,account_id_source,asset_class,execution_mode,timeframe,scope_key,scope_key_version,scope_complete,pnl_per_share,exit_type,atr_at_entry,regime_at_entry,rsi_at_entry,confidence_contributors,mtf_confluence_direction,mtf_confluence_score,mtf_confluence_confidence,mtf_ready_timeframes,is_partial_close,partial_fraction,frozen_exit_policy_hash\n1,SIM_1796162662806_m1cduh,2025-01-06T20:45:00.000Z,2025-01-06T21:30:00.000Z,long,close_long,99.54974999999999,99.7501,-10,50,995.4975,20,shares,20,shares,10,shares,10,shares,10,10,2.0035000000001446,0.75,0.375,0.75,1.125,0.8785000000001446,0.08824733361963688,RSI,82.8,profit_tier_1,10000.8785,45.0,Mon,15,close,short_swing,very_high,TSLA,alpaca,backtest,backtest,stocks,backtest,1m,backtest:alpaca:backtest:stocks:TSLA:1m,2,true,0.08785000000001446,profit_tier,0.6523367683166873,ranging,17.600778091500146,strategy_signal|exit_contract_confidence_gate|atr_pre_entry_filter|regime_boost|volume_profile_boost,neutral,0,0,,true,0.5,65cc0ac9b269a548b68397a838512051fe66861d17bda62fc43487cd89703b44\n2,SIM_1796162662874_pgn440,2025-01-06T20:45:00.000Z,2025-01-06T21:30:00.000Z,long,close_long,199.09949999999998,199.5002,-10,50,796.3979999999999,8,shares,8,shares,4,shares,4,shares,4,4,1.6028000000001155,0.75,0.375,0.75,1.125,0.47780000000011547,0.05999512806412315,RSI,82.8,profit_tier_1,10001.356300000001,45.0,Mon,15,close,short_swing,very_high,MSFT,alpaca,backtest,backtest,stocks,backtest,1m,backtest:alpaca:backtest:stocks:MSFT:1m,2,true,0.11945000000002887,profit_tier,1.3046735366333746,ranging,17.600778091500146,strategy_signal|exit_contract_confidence_gate|atr_pre_entry_filter|regime_boost|volume_profile_boost,neutral,0,0,,true,0.5,65cc0ac9b269a548b68397a838512051fe66861d17bda62fc43487cd89703b44\n3,SIM_1796162662874_pgn440,2025-01-06T20:45:00.000Z,2025-01-06T21:30:00.000Z,long,close_long,199.09949999999998,199.5002,-10,50,796.3979999999999,8,shares,4,shares,4,shares,4,shares,4,4,1.6028000000001155,0.75,0.375,0.75,1.125,0.47780000000011547,0.05999512806412315,RSI,82.8,BACKTEST_END_CLOSE,10001.834100000002,45.0,Mon,15,close,short_swing,very_high,MSFT,alpaca,backtest,backtest,stocks,backtest,1m,backtest:alpaca:backtest:stocks:MSFT:1m,2,true,0.11945000000002887,backtest_end_close,1.3046735366333746,ranging,17.600778091500146,strategy_signal|exit_contract_confidence_gate|atr_pre_entry_filter|regime_boost|volume_profile_boost,neutral,0,0,,false,0,65cc0ac9b269a548b68397a838512051fe66861d17bda62fc43487cd89703b44\n4,SIM_1796162662806_m1cduh,2025-01-06T20:45:00.000Z,2025-01-06T21:45:00.000Z,long,close_long,99.54974999999999,99.85005000000001,-10,50,995.4975,20,shares,10,shares,10,shares,10,shares,10,10,3.0030000000002137,0.75,0.375,0.75,1.125,1.8780000000002137,0.1886493938960383,RSI,82.8,BACKTEST_END_CLOSE,10003.712100000002,60.0,Mon,15,close,swing,very_high,TSLA,alpaca,backtest,backtest,stocks,backtest,1m,backtest:alpaca:backtest:stocks:TSLA:1m,2,true,0.18780000000002137,backtest_end_close,0.6523367683166873,ranging,17.600778091500146,strategy_signal|exit_contract_confidence_gate|atr_pre_entry_filter|regime_boost|volume_profile_boost,neutral,0,0,,false,0,65cc0ac9b269a548b68397a838512051fe66861d17bda62fc43487cd89703b44",
+      "expectedBounds": [
+        "2025-01-06",
+        "2025-01-06"
+      ]
+    },
+    {
+      "name": "native-close-order",
+      "format": "ogzprime",
+      "nature": "Exact authorized B synthetic two-outcome close-order CSV.",
+      "csv": "trade_number,trade_id,entry_time,exit_time,direction,position_effect,entry_price,exit_price,stop_loss,take_profit,size_usd,entry_order_quantity,entry_order_quantity_unit,remaining_order_quantity_before_exit,remaining_order_quantity_unit,exit_order_quantity,exit_order_quantity_unit,closed_order_quantity,quantity_unit,entry_fee_quantity,exit_fee_quantity,raw_pnl_dollars,entry_order_fee_dollars,entry_fee_dollars,exit_fee_dollars,fees_dollars,net_pnl_dollars,net_pnl_percent,strategy_name,confidence,exit_reason,balance_after,hold_time_minutes,day_of_week,hour_et,session,hold_bucket,confidence_tier,symbol,broker_id,account_id,account_id_source,asset_class,execution_mode,timeframe,scope_key,scope_key_version,scope_complete,pnl_per_share,exit_type,atr_at_entry,regime_at_entry,rsi_at_entry,confidence_contributors,mtf_confluence_direction,mtf_confluence_score,mtf_confluence_confidence,mtf_ready_timeframes,is_partial_close,partial_fraction,frozen_exit_policy_hash\n1,synthetic-B,2026-01-06T00:00:00.000Z,2026-01-06T00:01:00.000Z,long,close_long,100,102,-1,2,100,1,shares,1,shares,1,shares,1,shares,1,1,2,0.0625,0.0625,0.0625,0.125,1.875,1.875,SYNTHETIC_TIME_ONLY,50,synthetic_close,10001.875,1,,,,,,SYNTH-B,,,,,backtest,1m,,,,,,,,,,,,,,false,,\n2,synthetic-A,2026-01-05T23:58:00.000Z,2026-01-06T00:02:00.000Z,long,close_long,100,99,-1,2,100,1,shares,1,shares,1,shares,1,shares,1,1,-1,0.0625,0.0625,0.0625,0.125,-1.125,-1.125,SYNTHETIC_TIME_ONLY,50,synthetic_close,10000.75,4,,,,,,SYNTH-A,,,,,backtest,1m,,,,,,,,,,,,,,false,,",
+      "expectedBounds": [
+        "2026-01-05",
+        "2026-01-06"
+      ]
+    },
+    {
+      "name": "native-interior-extrema",
+      "format": "ogzprime",
+      "nature": "Four synthetic distinct-symbol rows; minimum and maximum entry instants are interior rows. Existing B numerical row facts repeated with cumulative balances; close instants increase. Consumer proof only.",
+      "csv": "trade_number,trade_id,entry_time,exit_time,direction,position_effect,entry_price,exit_price,stop_loss,take_profit,size_usd,entry_order_quantity,entry_order_quantity_unit,remaining_order_quantity_before_exit,remaining_order_quantity_unit,exit_order_quantity,exit_order_quantity_unit,closed_order_quantity,quantity_unit,entry_fee_quantity,exit_fee_quantity,raw_pnl_dollars,entry_order_fee_dollars,entry_fee_dollars,exit_fee_dollars,fees_dollars,net_pnl_dollars,net_pnl_percent,strategy_name,confidence,exit_reason,balance_after,hold_time_minutes,day_of_week,hour_et,session,hold_bucket,confidence_tier,symbol,broker_id,account_id,account_id_source,asset_class,execution_mode,timeframe,scope_key,scope_key_version,scope_complete,pnl_per_share,exit_type,atr_at_entry,regime_at_entry,rsi_at_entry,confidence_contributors,mtf_confluence_direction,mtf_confluence_score,mtf_confluence_confidence,mtf_ready_timeframes,is_partial_close,partial_fraction,frozen_exit_policy_hash\n1,interior-1,2026-01-06T00:00:00.000Z,2026-01-08T00:00:00.000Z,long,close_long,100,102,-1,2,100,1,shares,1,shares,1,shares,1,shares,1,1,2,0.0625,0.0625,0.0625,0.125,1.875,1.875,SYNTHETIC_TIME_ONLY,50,synthetic_close,10001.875,2880.0,,,,,,INTERIOR-1,,,,,backtest,1m,,,,,,,,,,,,,,false,,\n2,interior-2,2026-01-04T23:58:00.000Z,2026-01-08T00:01:00.000Z,long,close_long,100,99,-1,2,100,1,shares,1,shares,1,shares,1,shares,1,1,-1,0.0625,0.0625,0.0625,0.125,-1.125,-1.125,SYNTHETIC_TIME_ONLY,50,synthetic_close,10000.75,4323.0,,,,,,INTERIOR-2,,,,,backtest,1m,,,,,,,,,,,,,,false,,\n3,interior-3,2026-01-07T23:59:00.000Z,2026-01-08T00:02:00.000Z,long,close_long,100,102,-1,2,100,1,shares,1,shares,1,shares,1,shares,1,1,2,0.0625,0.0625,0.0625,0.125,1.875,1.875,SYNTHETIC_TIME_ONLY,50,synthetic_close,10002.625,3.0,,,,,,INTERIOR-3,,,,,backtest,1m,,,,,,,,,,,,,,false,,\n4,interior-4,2026-01-05T22:00:00.000Z,2026-01-08T00:03:00.000Z,long,close_long,100,99,-1,2,100,1,shares,1,shares,1,shares,1,shares,1,1,-1,0.0625,0.0625,0.0625,0.125,-1.125,-1.125,SYNTHETIC_TIME_ONLY,50,synthetic_close,10001.5,3003.0,,,,,,INTERIOR-4,,,,,backtest,1m,,,,,,,,,,,,,,false,,\n",
+      "expectedBounds": [
+        "2026-01-04",
+        "2026-01-07"
+      ]
+    },
+    {
+      "name": "genuine-matrix",
+      "format": "matrix",
+      "nature": "Unchanged previously executed Matrix CSV. Existing summary totalFees=0 remains distinct from configuration fees=4.5.",
+      "csv": "strategy,configurationName,timeframe,lockedStopLoss,stopLossPercent,tierLabel,tier1Target,tier2Target,tier3Target,confidence,netPnl,trades,winRate,maxDrawdown,profitFactor,expectancy,avgWin,avgLoss,fees,elapsed,coverageMode,datasetSha256,configurationNameMeaning,lockedStopLossMeaning,stopLossMeaning\nRSI,RSI_lockedsl0.8_def_c10,,0.8,10,default,,,,0.1,3.71,4,100.00,0.00,,0.93,0.93,0.00,4.50,2.4,configured_native_streams,ec4e92dfacfaa1bde8db343ab270f969e69adf8e00286f675f54597bd9a41048,generated_trial_request,canonical_baseline_magnitude,strategy_configuration_magnitude_before_trade_contract"
+    },
+    {
+      "name": "generic-stored-dates",
+      "format": "generic",
+      "nature": "Simple generic compatibility control; existing raw date interpretation is not changed.",
+      "csv": "date,side,entry,exit,pnl\n2026-01-06,long,100,112.5,12.5\n2026-01-05,long,100,97.5,-2.5\n"
+    }
+  ],
+  "existingNative": {
+    "key": "run:1909267080000",
+    "storedEntries": [
+      [
+        "ogz-run-list",
+        "[{\"key\":\"run:1909267080000\",\"name\":\"OGZPrime Backtest\",\"date\":\"2030-07-02T23:58:00.000Z\",\"trades\":2,\"pf\":1.6666666666666667,\"pnl\":0.75}]"
+      ],
+      [
+        "run:1909267080000",
+        "{\"source\":\"OGZPrime Backtest\",\"summary\":{\"strategyName\":\"SYNTHETIC_TIME_ONLY\",\"startDate\":\"2026-01-06\",\"endDate\":\"2026-01-05\",\"startBalance\":10000,\"finalBalance\":10000.75,\"netPnL\":0.75,\"netPnLPct\":0.0075,\"totalTrades\":2,\"winners\":1,\"losers\":1,\"winRate\":50,\"profitFactor\":1.6666666666666667,\"avgWin\":1.875,\"avgLoss\":-1.125,\"maxDrawdownPct\":0.011247891020433668,\"losingStreak\":1,\"winningStreak\":1,\"totalFees\":0.25},\"equityCurve\":[{\"trade\":0,\"equity\":10000},{\"trade\":1,\"equity\":10001.875,\"pnl\":1.875},{\"trade\":2,\"equity\":10000.75,\"pnl\":-1.125}],\"exitBreakdown\":[{\"reason\":\"synthetic_close\",\"count\":2,\"pnl\":0.75,\"color\":\"#665E45\"}],\"trades\":[{\"id\":1,\"tradeId\":\"synthetic-B\",\"entryTime\":\"2026-01-06T00:00:00.000Z\",\"exitTime\":\"2026-01-06T00:01:00.000Z\",\"date\":\"2026-01-06\",\"direction\":\"long\",\"positionEffect\":\"close_long\",\"entry\":100,\"exit\":102,\"pnl\":1.875,\"pnlPct\":1.875,\"fees\":0.125,\"sizeUsd\":100,\"rawPnlDollars\":2,\"entryOrderFeeDollars\":0.0625,\"entryFeeDollars\":0.0625,\"exitFeeDollars\":0.0625,\"entryOrderQuantity\":1,\"entryOrderQuantityUnit\":\"shares\",\"remainingOrderQuantityBeforeExit\":1,\"remainingOrderQuantityUnit\":\"shares\",\"exitOrderQuantity\":1,\"exitOrderQuantityUnit\":\"shares\",\"closedOrderQuantity\":1,\"quantityUnit\":\"shares\",\"entryFeeQuantity\":1,\"exitFeeQuantity\":1,\"isPartialClose\":false,\"partialFraction\":null,\"symbol\":\"SYNTH-B\",\"brokerId\":null,\"accountId\":null,\"accountIdSource\":null,\"assetClass\":null,\"executionMode\":\"backtest\",\"timeframe\":\"1m\",\"scopeKey\":null,\"scopeKeyVersion\":null,\"scopeComplete\":null,\"frozenExitPolicyHash\":null,\"strategy\":\"SYNTHETIC_TIME_ONLY\",\"confidence\":50,\"exitReason\":\"synthetic_close\",\"balance\":10001.875,\"holdMins\":1},{\"id\":2,\"tradeId\":\"synthetic-A\",\"entryTime\":\"2026-01-05T23:58:00.000Z\",\"exitTime\":\"2026-01-06T00:02:00.000Z\",\"date\":\"2026-01-05\",\"direction\":\"long\",\"positionEffect\":\"close_long\",\"entry\":100,\"exit\":99,\"pnl\":-1.125,\"pnlPct\":-1.125,\"fees\":0.125,\"sizeUsd\":100,\"rawPnlDollars\":-1,\"entryOrderFeeDollars\":0.0625,\"entryFeeDollars\":0.0625,\"exitFeeDollars\":0.0625,\"entryOrderQuantity\":1,\"entryOrderQuantityUnit\":\"shares\",\"remainingOrderQuantityBeforeExit\":1,\"remainingOrderQuantityUnit\":\"shares\",\"exitOrderQuantity\":1,\"exitOrderQuantityUnit\":\"shares\",\"closedOrderQuantity\":1,\"quantityUnit\":\"shares\",\"entryFeeQuantity\":1,\"exitFeeQuantity\":1,\"isPartialClose\":false,\"partialFraction\":null,\"symbol\":\"SYNTH-A\",\"brokerId\":null,\"accountId\":null,\"accountIdSource\":null,\"assetClass\":null,\"executionMode\":\"backtest\",\"timeframe\":\"1m\",\"scopeKey\":null,\"scopeKeyVersion\":null,\"scopeComplete\":null,\"frozenExitPolicyHash\":null,\"strategy\":\"SYNTHETIC_TIME_ONLY\",\"confidence\":50,\"exitReason\":\"synthetic_close\",\"balance\":10000.75,\"holdMins\":4}]}"
+      ]
+    ],
+    "savedJson": "{\"source\":\"OGZPrime Backtest\",\"summary\":{\"strategyName\":\"SYNTHETIC_TIME_ONLY\",\"startDate\":\"2026-01-06\",\"endDate\":\"2026-01-05\",\"startBalance\":10000,\"finalBalance\":10000.75,\"netPnL\":0.75,\"netPnLPct\":0.0075,\"totalTrades\":2,\"winners\":1,\"losers\":1,\"winRate\":50,\"profitFactor\":1.6666666666666667,\"avgWin\":1.875,\"avgLoss\":-1.125,\"maxDrawdownPct\":0.011247891020433668,\"losingStreak\":1,\"winningStreak\":1,\"totalFees\":0.25},\"equityCurve\":[{\"trade\":0,\"equity\":10000},{\"trade\":1,\"equity\":10001.875,\"pnl\":1.875},{\"trade\":2,\"equity\":10000.75,\"pnl\":-1.125}],\"exitBreakdown\":[{\"reason\":\"synthetic_close\",\"count\":2,\"pnl\":0.75,\"color\":\"#665E45\"}],\"trades\":[{\"id\":1,\"tradeId\":\"synthetic-B\",\"entryTime\":\"2026-01-06T00:00:00.000Z\",\"exitTime\":\"2026-01-06T00:01:00.000Z\",\"date\":\"2026-01-06\",\"direction\":\"long\",\"positionEffect\":\"close_long\",\"entry\":100,\"exit\":102,\"pnl\":1.875,\"pnlPct\":1.875,\"fees\":0.125,\"sizeUsd\":100,\"rawPnlDollars\":2,\"entryOrderFeeDollars\":0.0625,\"entryFeeDollars\":0.0625,\"exitFeeDollars\":0.0625,\"entryOrderQuantity\":1,\"entryOrderQuantityUnit\":\"shares\",\"remainingOrderQuantityBeforeExit\":1,\"remainingOrderQuantityUnit\":\"shares\",\"exitOrderQuantity\":1,\"exitOrderQuantityUnit\":\"shares\",\"closedOrderQuantity\":1,\"quantityUnit\":\"shares\",\"entryFeeQuantity\":1,\"exitFeeQuantity\":1,\"isPartialClose\":false,\"partialFraction\":null,\"symbol\":\"SYNTH-B\",\"brokerId\":null,\"accountId\":null,\"accountIdSource\":null,\"assetClass\":null,\"executionMode\":\"backtest\",\"timeframe\":\"1m\",\"scopeKey\":null,\"scopeKeyVersion\":null,\"scopeComplete\":null,\"frozenExitPolicyHash\":null,\"strategy\":\"SYNTHETIC_TIME_ONLY\",\"confidence\":50,\"exitReason\":\"synthetic_close\",\"balance\":10001.875,\"holdMins\":1},{\"id\":2,\"tradeId\":\"synthetic-A\",\"entryTime\":\"2026-01-05T23:58:00.000Z\",\"exitTime\":\"2026-01-06T00:02:00.000Z\",\"date\":\"2026-01-05\",\"direction\":\"long\",\"positionEffect\":\"close_long\",\"entry\":100,\"exit\":99,\"pnl\":-1.125,\"pnlPct\":-1.125,\"fees\":0.125,\"sizeUsd\":100,\"rawPnlDollars\":-1,\"entryOrderFeeDollars\":0.0625,\"entryFeeDollars\":0.0625,\"exitFeeDollars\":0.0625,\"entryOrderQuantity\":1,\"entryOrderQuantityUnit\":\"shares\",\"remainingOrderQuantityBeforeExit\":1,\"remainingOrderQuantityUnit\":\"shares\",\"exitOrderQuantity\":1,\"exitOrderQuantityUnit\":\"shares\",\"closedOrderQuantity\":1,\"quantityUnit\":\"shares\",\"entryFeeQuantity\":1,\"exitFeeQuantity\":1,\"isPartialClose\":false,\"partialFraction\":null,\"symbol\":\"SYNTH-A\",\"brokerId\":null,\"accountId\":null,\"accountIdSource\":null,\"assetClass\":null,\"executionMode\":\"backtest\",\"timeframe\":\"1m\",\"scopeKey\":null,\"scopeKeyVersion\":null,\"scopeComplete\":null,\"frozenExitPolicyHash\":null,\"strategy\":\"SYNTHETIC_TIME_ONLY\",\"confidence\":50,\"exitReason\":\"synthetic_close\",\"balance\":10000.75,\"holdMins\":4}]}",
+    "nature": "Exact B observation-01 browser-produced synthetic native save. It retains its old reversed summary dates; reopening must not write or migrate it."
+  },
+  "legacyVariants": [
+    {
+      "name": "missing-entry-instant",
+      "operation": "delete"
+    },
+    {
+      "name": "invalid-entry-instant",
+      "entryTime": "not-an-instant"
+    },
+    {
+      "name": "date-only-entry-value",
+      "entryTime": "2026-01-06"
+    },
+    {
+      "name": "offset-entry-value",
+      "entryTime": "2026-01-06T00:00:00+00:00"
+    }
+  ]
+}

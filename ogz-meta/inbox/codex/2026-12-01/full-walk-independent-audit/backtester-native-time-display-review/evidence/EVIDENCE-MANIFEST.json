@@ -1,0 +1,215 @@
+{
+  "recordedUtc": "2026-12-02T02:06:19.926166+00:00",
+  "recordedAuthor": "Independent agent B (pine_complete_b)",
+  "verdict": "Bounded delivery supported; no material contradiction or blocking gap established for the reviewed native date-presentation change.",
+  "source": {
+    "base": "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+    "candidateTree": "795e3139b9266865bd490fd9c112ff9fde80f664",
+    "path": "public/command-center.html",
+    "candidateSha256": "d9f6c44150424b170daa51b916c9e9e786b3f5def725b98fecfb2e11073278bb",
+    "baselineSha256": "e0e6b8b20071730c77a041409d354d5f178c81375779f5e07d9cbb839a39f64e",
+    "candidateInlineSha256": "3aa07f2d06e429ed83de2e571b106c0f2050a1fb2b91d8245f276868ad7ffa86",
+    "baselineInlineSha256": "6f7975265a6f136bc9c13007b5770114a18e5e19c3d4322828b07734a9cf9312",
+    "completeCandidateRead": "Lines 1-986 across source and evidence phases; evidence phase completed 1-117 and 625-730. Pinned Git source, no target evaluation.",
+    "sourceFreeze": {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-review/source/FREEZE.json",
+      "sha256": "5d0daad2a921ccd14303474ee77ee85b38a5496c772601dc41b5f702ad988d23",
+      "bytes": 1307,
+      "lines": 31
+    },
+    "sourceMembersUnchanged": 3
+  },
+  "operatingContinuity": "Ten previously completed operating identities/counts verified unchanged in the immutable source manifest; accepted complete reads reused, not described as new full reads.",
+  "authorFreeze": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/AUTHOR-FREEZE.json",
+    "sha256": "956ac0f63b7d243e779eda13836f8514832c22b70936a122641de82ccb44cf79",
+    "bytes": 11756,
+    "lines": 204
+  },
+  "authorMemberVerification": {
+    "members": 19,
+    "bytes": 551332,
+    "sha256BytesLinesMatch": true,
+    "explicitMemberList": "See the hash-pinned AUTHOR-FREEZE.json; no parent/reviewer artifacts included."
+  },
+  "keyEvidence": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/RESULTS.md",
+      "sha256": "be23b9f4564705f6b060f3258b532fa19710923e13d48aee4b4ccc9ca6c6d0d4",
+      "bytes": 5431,
+      "lines": 21
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/PROOF-PLAN.md",
+      "sha256": "e97023e651420b7da4ace3e458b8b3a9946e24f1d602ca92a1200ea13eaf93c7",
+      "bytes": 5065,
+      "lines": 17
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/FIXTURE-MANIFEST.json",
+      "sha256": "3c0bc23c06259adeefa871e20bd3a62e1abf096b0b4890fba7ebffdcf5825072",
+      "bytes": 6960,
+      "lines": 129
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/SOURCE-MANIFEST-02.json",
+      "sha256": "bd2e9ed262d0dada30148fa57aa0f21438fd743a5d0168dcfac9daa3be97913e",
+      "bytes": 2091,
+      "lines": 32
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/date-display-01.cjs",
+      "sha256": "aa305902b958f944b6aca391b91e2675100b79f591facfb63aaf8138a6053388",
+      "bytes": 14464,
+      "lines": 189
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/browser-harness.cjs",
+      "sha256": "ca6f760ca1c5fc96ee1565da06107650037a7b0e38a4be10b82209e6ce6ad06a",
+      "bytes": 5354,
+      "lines": 120
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/identities.json",
+      "sha256": "2f7177700986646192e3ce4a752d223eeeeac7b268d5fc30e27be141476458d6",
+      "bytes": 4818,
+      "lines": 113
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/inputs.json",
+      "sha256": "33aea72b6d435d7e7d54f7bf57938db068077686f2ee35411b5ce57ca1a4d17d",
+      "bytes": 16680,
+      "lines": 84
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/page-baseline.json",
+      "sha256": "4c781cb27112de84e5a58e98b2acee88ade2ec8809a0a1eb43de7427b36a3a18",
+      "bytes": 58743,
+      "lines": 1
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/capture-run.py",
+      "sha256": "d7165e9a4f8e8bba537300dc6751298ca2d31c6a717f2ae4bb507db327a259cb",
+      "bytes": 2868,
+      "lines": 61
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/runs/date-display-01/INVOCATION.json",
+      "sha256": "c1d3bafe5d513d96195258ec7cdb367fa4a5b7cd2bfa2389b88b1c95b706a1a6",
+      "bytes": 3285,
+      "lines": 65
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/runs/date-display-01/STATUS.json",
+      "sha256": "13fd8af3b1d209bf33cd64a5a08d90911e3144575a7d17e726e31a18e22acbc9",
+      "bytes": 936,
+      "lines": 24
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/runs/date-display-01/stdout.log",
+      "sha256": "b2749d84a43d964b4f231a5ea787b9c4220cccca651acb1d4e3fcd709b928061",
+      "bytes": 203188,
+      "lines": 2860
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/runs/date-display-01/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "lines": 1
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/runs/date-display-01/OBSERVATIONS.json",
+      "sha256": "ca9841037fdd51782cc2eb39d268ff55c4e4fe346228aeadc738be66fac67ed2",
+      "bytes": 203138,
+      "lines": 2858
+    }
+  ],
+  "readCoverage": {
+    "completeTextAndPayload": "Current proof plan, fixture manifest, source-manifest-02, observer, browser harness, identities, inputs, baseline carrier, capture, invocation, status, stdout, stderr, observations, results, author manifest and freeze. Every content-addressed observation resolved; unique data/HTML inspected, paired repeated values compared exactly.",
+    "historicalAuthorArtifacts": "Initial candidate.patch and SOURCE-MANIFEST.json identity-checked only, not used for the current verdict; candidate-02.patch identity-checked with the complete pinned Git delta independently read. Prior author preparation references were not needed or read.",
+    "truncationRecovery": "Two combined displays clipped: recovered all 20 observations through compact value/callback/storage traversal and paired comparisons; recovered complete RESULTS and MANIFEST separately. No remaining declared read gap."
+  },
+  "executedEvidence": {
+    "attempt": "date-display-01",
+    "newReviewerRuns": 0,
+    "launcherExit": 0,
+    "fixtureReportedChildExit": 0,
+    "childStatusQualification": "Fixture payload field corroborated by launcher exit; no separate per-child status stream claimed.",
+    "observations": 20,
+    "pairedCases": 10,
+    "completedAuthorChecks": 41,
+    "assertionCountUsedAsProof": false,
+    "callbacksRecordedWithoutError": 60,
+    "unhandledRejections": 0,
+    "failure": null,
+    "stdoutExactlyFramedObservations": true,
+    "stderr": "Only the 94-byte isolation notice.",
+    "valueBlobsVerified": 47,
+    "decodedBlobBytes": 74098,
+    "missingOrOrphanReferences": 0,
+    "storageReadsReconciled": 60,
+    "storageWritesReconciled": 20,
+    "storageDeletes": 0,
+    "storageReconciliationViolations": 0,
+    "pageBeforeAfterMatchesCandidate": true
+  },
+  "behaviorAssessment": [
+    {
+      "case": "native-close-order",
+      "observed": "Header/new summary Jan 6 to Jan 5 becomes Jan 5 to Jan 6; original Jan 6, Jan 5 table order retained."
+    },
+    {
+      "case": "native-interior-extrema",
+      "observed": "Header/new summary Jan 6 to Jan 5 becomes Jan 4 to Jan 7; row order Jan 6, Jan 4, Jan 7, Jan 5 retained."
+    },
+    {
+      "case": "exact old native save",
+      "observed": "Displayed bounds corrected; old reversed summary and complete stored object unchanged; reads only."
+    },
+    {
+      "case": "four legacy entryTime variants",
+      "observed": "Missing, invalid, date-only and offset first-entry values retain stored dates under explicit stored-date labels; no writes."
+    },
+    {
+      "case": "reused genuine native, reused genuine Matrix, synthetic generic",
+      "observed": "Native entry-date labels explicit; Matrix still 1 configs; generic date behavior unchanged. Values and row order retained."
+    },
+    {
+      "case": "all ten pairs",
+      "observed": "Only two new native summary startDate/endDate pairs differ. Complete trades, instants, numeric metrics, equity and row order equal. Metrics/overview HTML equal; table differs only by date heading."
+    },
+    {
+      "case": "clock and persistence",
+      "observed": "Viewed (UTC) advances 2030-07-02 23:58 to 2030-07-03 00:02. Catalog retains 2030-07-02T23:58:00.000Z and renders Saved (local date): 7/2/2030 under en-US/America_New_York."
+    }
+  ],
+  "inputProvenance": {
+    "verification": "Carrier values compared with the exact disclosed origin files; no neighboring narrative used.",
+    "reusedNativeCsvSha256": "1e74ac88a3fbb92625315d9a0c5a49aadd7d9016010e4a6be18c26d65b11bde6",
+    "reusedMatrixCsvSha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37",
+    "ownPriorSyntheticCsvSha256": "ac0dbb1c4a72f094cc948768abca7d3bcc4383b7b9bedce7080584db4107d2c2",
+    "syntheticInteriorCsvSha256": "2aa81bb10cd2f396252c383f58f98dea04d479f1ad2079ccde9bada43e003db8",
+    "syntheticGenericCsvSha256": "0702f09a007b22eb04ad39e9427933dca4f99c6f5f805e2bbbf68d11a5e133b9",
+    "exactOldSavedJsonSha256": "af1d61ed77dc152b68e03e9e574dab3bfee766071f2183d0b6723db4dd1330a8",
+    "legacyMutationBoundary": "Only first trade entryTime deleted or changed to the declared invalid/date-only/offset value; other saved fields exact."
+  },
+  "isolationAndHarness": {
+    "sourceEvaluation": "Complete page inline script executed in author run; no target functions mocked. Synthetic DOM/FileReader/storage and injected clock; external analytics omitted.",
+    "harnessReuse": "Exact earlier storage harness with clock injection only; origin SHA df03b27b24d20fb324308146d78c647cab83c9cbc7e4755caba76d66ddb76668.",
+    "launcherSha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+    "guardSha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+    "guardQualification": "Retained guard identity matches and fixture calls guard before page read; fixture does not self-hash loaded guard at runtime.",
+    "newImportsReopen": "Same-page Back/list/reopen after advancing clock.",
+    "oldSavedControlsReopen": "Separate fresh page seeded with old stored data; no migration writes."
+  },
+  "materialDiscrepancies": [],
+  "limits": [
+    "Synthetic browser I/O; no installed-browser layout, event timing or reload proof.",
+    "Successful in-memory storage only; no new storage-failure assessment.",
+    "Reused worker CSV and explicitly synthetic reordered/legacy controls; no new native execution or strategy-generated reordered trigger.",
+    "Unchanged Matrix summary totalFees=0 versus configuration fees=4.5 preserved; no financial-policy acceptance.",
+    "Unchanged malformed nonempty raw timestamp conversion may fail before save; no new parsing/timezone contract or contradictory saved-schema acceptance.",
+    "No all-format, trading-engine, profitability, runtime activation, Mercury or panel claim."
+  ],
+  "independenceAndCustody": "Own prior timestamp observation disclosed. Current source freeze preceded author evidence release. Earlier own/author freezes immutable. Review under Trey independent-Astra exception. Only this additive evidence packet written; no target execution, production/config/shared-doc/Git/provider/runtime changes."
+}

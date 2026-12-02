@@ -1,0 +1,384 @@
+{
+  "recordedUtc": "2026-12-02T02:08:35.518722+00:00",
+  "logicalChange": "Native result entry-date bounds and explicit display-clock semantics",
+  "baseCommit": "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+  "reviewedSourceTree": "795e3139b9266865bd490fd9c112ff9fde80f664",
+  "independentReview": "Clean bounded Astra source and behavior-evidence review under Trey exception",
+  "files": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/PROOF-PLAN.md",
+      "sha256": "e97023e651420b7da4ace3e458b8b3a9946e24f1d602ca92a1200ea13eaf93c7",
+      "bytes": 5065,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/capture-run.py",
+      "sha256": "d7165e9a4f8e8bba537300dc6751298ca2d31c6a717f2ae4bb507db327a259cb",
+      "bytes": 2868,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/date-display-01.cjs",
+      "sha256": "aa305902b958f944b6aca391b91e2675100b79f591facfb63aaf8138a6053388",
+      "bytes": 14464,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/browser-harness.cjs",
+      "sha256": "ca6f760ca1c5fc96ee1565da06107650037a7b0e38a4be10b82209e6ce6ad06a",
+      "bytes": 5354,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/identities.json",
+      "sha256": "2f7177700986646192e3ce4a752d223eeeeac7b268d5fc30e27be141476458d6",
+      "bytes": 4818,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/page-baseline.json",
+      "sha256": "4c781cb27112de84e5a58e98b2acee88ade2ec8809a0a1eb43de7427b36a3a18",
+      "bytes": 58743,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/inputs.json",
+      "sha256": "33aea72b6d435d7e7d54f7bf57938db068077686f2ee35411b5ce57ca1a4d17d",
+      "bytes": 16680,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/candidate-02.patch",
+      "sha256": "7b8c99fede0108123b8e90b73f666babf17878993a37d8f72853e2cc570bb5db",
+      "bytes": 5444,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/SOURCE-MANIFEST-02.json",
+      "sha256": "bd2e9ed262d0dada30148fa57aa0f21438fd743a5d0168dcfac9daa3be97913e",
+      "bytes": 2091,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/candidate.patch",
+      "sha256": "58cbf2201b1d8621051e7f66711fa82c98de3591f034a40718b977e3f6873287",
+      "bytes": 5389,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/SOURCE-MANIFEST.json",
+      "sha256": "6a14fb064d4de4448dfddd35a8c6c1d0b7ef3f24d0c58e900726cbf4886c9828",
+      "bytes": 6664,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/FIXTURE-MANIFEST.json",
+      "sha256": "3c0bc23c06259adeefa871e20bd3a62e1abf096b0b4890fba7ebffdcf5825072",
+      "bytes": 6960,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/runs/date-display-01/INVOCATION.json",
+      "sha256": "c1d3bafe5d513d96195258ec7cdb367fa4a5b7cd2bfa2389b88b1c95b706a1a6",
+      "bytes": 3285,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/runs/date-display-01/STATUS.json",
+      "sha256": "13fd8af3b1d209bf33cd64a5a08d90911e3144575a7d17e726e31a18e22acbc9",
+      "bytes": 936,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/runs/date-display-01/stdout.log",
+      "sha256": "b2749d84a43d964b4f231a5ea787b9c4220cccca651acb1d4e3fcd709b928061",
+      "bytes": 203188,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/runs/date-display-01/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/runs/date-display-01/OBSERVATIONS.json",
+      "sha256": "ca9841037fdd51782cc2eb39d268ff55c4e4fe346228aeadc738be66fac67ed2",
+      "bytes": 203138,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/RESULTS.md",
+      "sha256": "be23b9f4564705f6b060f3258b532fa19710923e13d48aee4b4ccc9ca6c6d0d4",
+      "bytes": 5431,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/MANIFEST.md",
+      "sha256": "8f70d9a0e5f156420d772708bf5d75491e820e7ef17961a73d832a1d1357453b",
+      "bytes": 720,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/preparation/SOURCE-AND-PROPOSAL.md",
+      "sha256": "7947abc514636b9fddcda1d16112abf69dc6416870e6a1ba9bf62902119e4e56",
+      "bytes": 7143,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/preparation/IDENTITY-MANIFEST.json",
+      "sha256": "3f39c052febb9de93375712b26c571dd5dd5807f2d71f12861c6c2742382c29c",
+      "bytes": 9140,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/AUTHOR-FREEZE.json",
+      "sha256": "956ac0f63b7d243e779eda13836f8514832c22b70936a122641de82ccb44cf79",
+      "bytes": 11756,
+      "source": "working file"
+    },
+    {
+      "path": "public/command-center.html",
+      "sha256": "d9f6c44150424b170daa51b916c9e9e786b3f5def725b98fecfb2e11073278bb",
+      "bytes": 58401,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-review/source/SOURCE-CONCLUSION.md",
+      "sha256": "94808bd52ff7615242c3e35db84c242c0c19561eecd83d6e188b5dd1cafaefa1",
+      "bytes": 5203,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-review/source/SOURCE-MANIFEST.json",
+      "sha256": "151a87f9c875e2fd1e3fbcef585b305aafdef79ae4590df71abf132d12e59374",
+      "bytes": 11904,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-review/source/MANIFEST.md",
+      "sha256": "60181c7f2d8d0b5946648ed93b9f2e116f921997a1b2e9615d53ffc874036c33",
+      "bytes": 915,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-review/source/FREEZE.json",
+      "sha256": "5d0daad2a921ccd14303474ee77ee85b38a5496c772601dc41b5f702ad988d23",
+      "bytes": 1307,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-review/evidence/FINAL-VERDICT.md",
+      "sha256": "988c1711acd8990da56f4265937efe7ac2ff41fee78352445f35540ea067bd18",
+      "bytes": 3445,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-review/evidence/EVIDENCE-MANIFEST.json",
+      "sha256": "a5c7ba8b6ed7b4fbf53c198144f1a0536721f79718a8ad8957a32a4c07300407",
+      "bytes": 12573,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-review/evidence/MANIFEST.md",
+      "sha256": "6ca856b0f63911ef311164005de431ab77ed5cd79e8af9f7fe8fc5db5c58e54a",
+      "bytes": 641,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-review/evidence/FREEZE.json",
+      "sha256": "b3c026675cb3738ab04a065773504fdf22cd032f2c9fe7e4a7e0ffd3aa173815",
+      "bytes": 1450,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/fixtures/pinned-page.html",
+      "sha256": "59f558de51f91c7b8e7e831bb248809f0a71da9f03b5ccc2224076fc77081e24",
+      "bytes": 53353,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/fixtures/inputs.json",
+      "sha256": "4a97071316beb135324ee859adbd537f367245269de4b8ff4b9a4013b31dc51f",
+      "bytes": 6601,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/fixtures/identities.json",
+      "sha256": "5dedee87803f046e94257f6f868da4062460f271b595b3bde9251492a1017a27",
+      "bytes": 1085,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/fixtures/observe-01.cjs",
+      "sha256": "0def4969bab3b2a3823fc4f378a954b40556e7e36cbfc93931e23e86418820e2",
+      "bytes": 11253,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/capture-run.py",
+      "sha256": "31b37c987de35e6d9ee8b2f90da64f4e5162445841c7c8ea4788872ae69198a7",
+      "bytes": 3301,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/MANIFEST.md",
+      "sha256": "1b85c83a0d1112caad6ef9b649de59b394f6ebe0d572b50d7a1a3d98073bd4a7",
+      "bytes": 3252,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/PREPARED-MANIFEST.json",
+      "sha256": "4e050620e18ebe0adfb3434506cea280c9834d9b94a55a4431eae6a0d745a30d",
+      "bytes": 4274,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/runs/observation-01/INVOCATION.json",
+      "sha256": "eda771e584a5db4e08d8dded3e5c2a8d9d5cc57e731a912f76980daaf226ac5c",
+      "bytes": 2738,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/runs/observation-01/STATUS.json",
+      "sha256": "ad48e6f2fa283bdbd062e8de828171d007667abc0434c65dfffcf1deea959d5b",
+      "bytes": 1842,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/runs/observation-01/stdout.log",
+      "sha256": "772ccea526a907c43f7bc723dc67f27de722061557cfb02e991f758754197beb",
+      "bytes": 98032,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/runs/observation-01/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/runs/observation-01/OBSERVATIONS.json",
+      "sha256": "91086d96dd6d6f02af05fc13ba8118f266edb80c4693529219d7a02717feaa1d",
+      "bytes": 97982,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/RESULTS.md",
+      "sha256": "eba80ed25347ddeffdc45164ebc0e178a94952bd02df52be39bfbc4128d50404",
+      "bytes": 4617,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/FREEZE.json",
+      "sha256": "678951689462e597873d24c49829d8fd75ad3adf90fa9112975ad2ef5dd70f30",
+      "bytes": 6791,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/preparation/SOURCE-AND-PROOF-PLAN.md",
+      "sha256": "aa12d42c1ef586033c468a4e1bb441d371be4ca1ce21ac219b565db3e334f71a",
+      "bytes": 6605,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/preparation/SOURCE-MANIFEST.json",
+      "sha256": "b670007550380f786e7b924383880435312e6659c0ce625c3118d52e7097566c",
+      "bytes": 11675,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/README.md",
+      "sha256": "1581b42ecd759525ca1d9b9ca08e181adee473ff077d2f110e4456c9c9519b06",
+      "bytes": 4072,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/MANIFEST.md",
+      "sha256": "9a491f1aa834a8d85ce931843afec2415a18b09ac48fda95adaaf9d26d52de2f",
+      "bytes": 1436,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/PARENT-CANDIDATE-PIN.json",
+      "sha256": "e531220a3c468a53b6cdf687442649eea2ff61de2e076af0a501d3f0543bcac6",
+      "bytes": 482,
+      "source": "working file"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/PARENT-VALIDATION.json",
+      "sha256": "072b02eb07e468f8bcd8f7e07ebe7180fbde4ecfa91f4e4ecd6dc9d0bc330251",
+      "bytes": 2468,
+      "source": "working file"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "03ad5221a8b1761c90899f1285c0ebd0e95080e09b35a9f32cbfa9a50bdacbb9",
+      "bytes": 2180795,
+      "source": "staged own entry plus HEAD"
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/README.md",
+      "sha256": "3ef7546cf34da1b9663bcec31805cf89e9c552b5a4ba5b41cf1ec1471656c505",
+      "bytes": 39070,
+      "source": "working file"
+    }
+  ],
+  "deliveryAllowlist": [
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/PROOF-PLAN.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/capture-run.py",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/date-display-01.cjs",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/browser-harness.cjs",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/identities.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/page-baseline.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/inputs.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/candidate-02.patch",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/SOURCE-MANIFEST-02.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/candidate.patch",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/SOURCE-MANIFEST.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/FIXTURE-MANIFEST.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/runs/date-display-01/INVOCATION.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/runs/date-display-01/STATUS.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/runs/date-display-01/stdout.log",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/runs/date-display-01/stderr.log",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/runs/date-display-01/OBSERVATIONS.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/RESULTS.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/MANIFEST.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/preparation/SOURCE-AND-PROPOSAL.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/preparation/IDENTITY-MANIFEST.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/AUTHOR-FREEZE.json",
+    "public/command-center.html",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-review/source/SOURCE-CONCLUSION.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-review/source/SOURCE-MANIFEST.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-review/source/MANIFEST.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-review/source/FREEZE.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-review/evidence/FINAL-VERDICT.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-review/evidence/EVIDENCE-MANIFEST.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-review/evidence/MANIFEST.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-review/evidence/FREEZE.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/fixtures/pinned-page.html",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/fixtures/inputs.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/fixtures/identities.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/fixtures/observe-01.cjs",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/capture-run.py",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/MANIFEST.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/PREPARED-MANIFEST.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/runs/observation-01/INVOCATION.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/runs/observation-01/STATUS.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/runs/observation-01/stdout.log",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/runs/observation-01/stderr.log",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/runs/observation-01/OBSERVATIONS.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/RESULTS.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/FREEZE.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/preparation/SOURCE-AND-PROOF-PLAN.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/preparation/SOURCE-MANIFEST.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/README.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/MANIFEST.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/PARENT-CANDIDATE-PIN.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/PARENT-VALIDATION.json",
+    "CHANGELOG.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/README.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/DELIVERY-MANIFEST.json"
+  ],
+  "excluded": "Inherited dirty sources and unrelated changelog tail; all other intake, saved-identity preparation, real state/private data. Manifest excludes its own hash."
+}

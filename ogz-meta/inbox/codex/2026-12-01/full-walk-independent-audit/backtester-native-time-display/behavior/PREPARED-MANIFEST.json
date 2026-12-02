@@ -1,0 +1,93 @@
+{
+  "preparedAtUtc": "2026-12-02T01:17:08.914440+00:00",
+  "status": "Prepared and statically read; NOT EXECUTED. Awaiting parent inspection/release.",
+  "sourcePin": "b77314d3ec0580a7da39f93feb90e893385a90f1",
+  "sourcePageSha256": "59f558de51f91c7b8e7e831bb248809f0a71da9f03b5ccc2224076fc77081e24",
+  "sourceGitBlob": "49f3801d99e48718142a37315eebceded8efcf02",
+  "sourcePreparation": {
+    "planSha256": "aa12d42c1ef586033c468a4e1bb441d371be4ca1ce21ac219b565db3e334f71a",
+    "readManifestSha256": "b670007550380f786e7b924383880435312e6659c0ce625c3118d52e7097566c"
+  },
+  "artifacts": [
+    {
+      "path": "fixtures/pinned-page.html",
+      "sha256": "59f558de51f91c7b8e7e831bb248809f0a71da9f03b5ccc2224076fc77081e24",
+      "bytes": 53353,
+      "lines": 885
+    },
+    {
+      "path": "fixtures/inputs.json",
+      "sha256": "4a97071316beb135324ee859adbd537f367245269de4b8ff4b9a4013b31dc51f",
+      "bytes": 6601,
+      "lines": 125
+    },
+    {
+      "path": "fixtures/identities.json",
+      "sha256": "5dedee87803f046e94257f6f868da4062460f271b595b3bde9251492a1017a27",
+      "bytes": 1085,
+      "lines": 23
+    },
+    {
+      "path": "fixtures/observe-01.cjs",
+      "sha256": "0def4969bab3b2a3823fc4f378a954b40556e7e36cbfc93931e23e86418820e2",
+      "bytes": 11253,
+      "lines": 208
+    },
+    {
+      "path": "capture-run.py",
+      "sha256": "31b37c987de35e6d9ee8b2f90da64f4e5162445841c7c8ea4788872ae69198a7",
+      "bytes": 3301,
+      "lines": 70
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "1b85c83a0d1112caad6ef9b649de59b394f6ebe0d572b50d7a1a3d98073bd4a7",
+      "bytes": 3252,
+      "lines": 11
+    }
+  ],
+  "plannedArgv": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/fixtures/observe-01.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/fixtures/pinned-page.html",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/fixtures/inputs.json",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/fixtures/identities.json",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/fixtures/observe-01.cjs"
+  ],
+  "dependencyIdentities": {
+    "launcherSha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+    "isolationGuardSha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+    "guardReadRange": [
+      1,
+      17
+    ]
+  },
+  "inputs": [
+    {
+      "name": "native-close-order",
+      "sha256": "ac0dbb1c4a72f094cc948768abca7d3bcc4383b7b9bedce7080584db4107d2c2",
+      "bytes": 1525
+    },
+    {
+      "name": "matrix-no-historical-range",
+      "sha256": "d25683eb2ff3e0aa3b7843c13ce04cfe53089f0b87ef679c5ccb866a1d8e8a1a",
+      "bytes": 583
+    }
+  ],
+  "clock": {
+    "importIso": "2030-07-02T23:58:00.000Z",
+    "reopenIso": "2030-07-03T00:02:00.000Z"
+  },
+  "scope": "All records and I/O synthetic. Consumer import/reopen behavior only; no strategy-generated trigger, worker campaign, timestamp/financial policy, real browser/storage or runtime proof.",
+  "sourceOwnership": "Only fixtures/pinned-page.html inline script is executed. Concurrent working public/command-center.html copied by the required launcher is not read or evaluated by this diagnostic.",
+  "preparedValidation": "Full observer and capture text statically read. Input/header/page and artifact hashes checked by data/file inspection only; no Node, capture, launcher, syntax test or helper execution. No result, PASS or acceptance claim.",
+  "futureCustody": "Preserve these fixture bytes. Retain every future attempt and raw output. If correction is required, create a separately versioned fixture/manifest before a new explicitly released attempt.",
+  "operatingContinuity": "All ten live operating hashes/counts rechecked unchanged against accepted complete/ranged reads; no operating drift found. No paid calls, production/config/shared-document/Git changes, real state/storage or extra agents."
+}

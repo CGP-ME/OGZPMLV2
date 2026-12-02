@@ -1,0 +1,43 @@
+{
+  "finishedUtc": "2026-12-02T01:19:56.004428+00:00",
+  "launched": true,
+  "launcherExit": 0,
+  "stdout": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/runs/observation-01/stdout.log",
+    "sha256": "772ccea526a907c43f7bc723dc67f27de722061557cfb02e991f758754197beb",
+    "bytes": 98032
+  },
+  "stderr": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/runs/observation-01/stderr.log",
+    "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "bytes": 94
+  },
+  "fixturesAfter": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/fixtures/observe-01.cjs",
+      "sha256": "0def4969bab3b2a3823fc4f378a954b40556e7e36cbfc93931e23e86418820e2",
+      "bytes": 11253
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/fixtures/pinned-page.html",
+      "sha256": "59f558de51f91c7b8e7e831bb248809f0a71da9f03b5ccc2224076fc77081e24",
+      "bytes": 53353
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/fixtures/inputs.json",
+      "sha256": "4a97071316beb135324ee859adbd537f367245269de4b8ff4b9a4013b31dc51f",
+      "bytes": 6601
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/fixtures/identities.json",
+      "sha256": "5dedee87803f046e94257f6f868da4062460f271b595b3bde9251492a1017a27",
+      "bytes": 1085
+    }
+  ],
+  "fixturePlannedChildExit": 0,
+  "caseCount": 2,
+  "completedCheckCount": 4,
+  "captureError": null,
+  "fixtureFailure": null,
+  "fixturesUnchanged": true
+}

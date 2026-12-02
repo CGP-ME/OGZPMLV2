@@ -1,0 +1,129 @@
+{
+  "preparedAtUtc": "2026-12-02T01:49:37.462882+00:00",
+  "status": "Prepared, source and fixture statically read, no helper executed. Awaiting parent inspection/release.",
+  "baseCommit": "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+  "headAtPreparation": "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+  "source": {
+    "path": "public/command-center.html",
+    "sha256": "d9f6c44150424b170daa51b916c9e9e786b3f5def725b98fecfb2e11073278bb",
+    "bytes": 58401,
+    "lines": 986
+  },
+  "sourceEqualsParentStagedPage": true,
+  "sourceStagedBy": "Parent; this author made no Git mutation.",
+  "sourceManifest": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/SOURCE-MANIFEST-02.json",
+    "sha256": "bd2e9ed262d0dada30148fa57aa0f21438fd743a5d0168dcfac9daa3be97913e",
+    "bytes": 2091,
+    "lines": 32
+  },
+  "members": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/PROOF-PLAN.md",
+      "sha256": "e97023e651420b7da4ace3e458b8b3a9946e24f1d602ca92a1200ea13eaf93c7",
+      "bytes": 5065,
+      "lines": 17
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/capture-run.py",
+      "sha256": "d7165e9a4f8e8bba537300dc6751298ca2d31c6a717f2ae4bb507db327a259cb",
+      "bytes": 2868,
+      "lines": 61
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/date-display-01.cjs",
+      "sha256": "aa305902b958f944b6aca391b91e2675100b79f591facfb63aaf8138a6053388",
+      "bytes": 14464,
+      "lines": 189
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/browser-harness.cjs",
+      "sha256": "ca6f760ca1c5fc96ee1565da06107650037a7b0e38a4be10b82209e6ce6ad06a",
+      "bytes": 5354,
+      "lines": 120
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/identities.json",
+      "sha256": "2f7177700986646192e3ce4a752d223eeeeac7b268d5fc30e27be141476458d6",
+      "bytes": 4818,
+      "lines": 113
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/page-baseline.json",
+      "sha256": "4c781cb27112de84e5a58e98b2acee88ade2ec8809a0a1eb43de7427b36a3a18",
+      "bytes": 58743,
+      "lines": 1
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/inputs.json",
+      "sha256": "33aea72b6d435d7e7d54f7bf57938db068077686f2ee35411b5ce57ca1a4d17d",
+      "bytes": 16680,
+      "lines": 84
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/candidate-02.patch",
+      "sha256": "7b8c99fede0108123b8e90b73f666babf17878993a37d8f72853e2cc570bb5db",
+      "bytes": 5444,
+      "lines": 95
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/SOURCE-MANIFEST-02.json",
+      "sha256": "bd2e9ed262d0dada30148fa57aa0f21438fd743a5d0168dcfac9daa3be97913e",
+      "bytes": 2091,
+      "lines": 32
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/candidate.patch",
+      "sha256": "58cbf2201b1d8621051e7f66711fa82c98de3591f034a40718b977e3f6873287",
+      "bytes": 5389,
+      "lines": 95
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/SOURCE-MANIFEST.json",
+      "sha256": "6a14fb064d4de4448dfddd35a8c6c1d0b7ef3f24d0c58e900726cbf4886c9828",
+      "bytes": 6664,
+      "lines": 177
+    }
+  ],
+  "plannedCapture": [
+    "python3",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/capture-run.py",
+    "date-display-01"
+  ],
+  "plannedIsolatedArgv": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/date-display-01.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/browser-harness.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/identities.json",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/page-baseline.json",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/inputs.json",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/date-display-01.cjs"
+  ],
+  "timeout": null,
+  "launcher": {
+    "path": "scripts/test-isolated.py",
+    "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+    "bytes": 6207,
+    "lines": 114
+  },
+  "isolationGuard": {
+    "path": "test/helpers/require-isolation.cjs",
+    "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+    "bytes": 853,
+    "lines": 17
+  },
+  "inputScope": "Five import controls and five saved-object controls against each complete page. Full import/tab/Back/reopen/storage observations; no native worker execution or broad date/financial policy retest.",
+  "dependencyScope": "Only complete pinned page scripts, built-in Node modules, explicit synthetic browser harness, input JSON and isolation guard execute. Other inherited source in the disposable launcher snapshot is not imported/read by the fixture.",
+  "staticChecks": "Both full page identities, committed baseline carrier and staged/current candidate equality checked. Genuine CSV copies equal original recorded bytes. Exact B native saved JSON/catalog retained. Capture/fixture text read completely; this is not runtime/syntax proof.",
+  "exposure": "B behavior read after independent source preparation and candidate-01 freeze, as authorized. Reuse and origins disclosed in PROOF-PLAN and fixture identities. Initial candidate preserved and canonical ISO refinement pinned separately.",
+  "custody": "Explicit author files only; parent/reviewer files excluded. Preserve all future outputs and failed attempts; do not change source or rerun without diagnosed need and parent review.",
+  "helperAttempts": 0
+}

@@ -1,0 +1,65 @@
+{
+  "startedUtc": "2026-12-02T01:51:37.230712+00:00",
+  "cwd": "/opt/ogzprime/OGZPMLV2",
+  "argv": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/date-display-01.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/browser-harness.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/identities.json",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/page-baseline.json",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/inputs.json",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/date-display-01.cjs"
+  ],
+  "timeout": null,
+  "sourceBefore": {
+    "path": "public/command-center.html",
+    "sha256": "d9f6c44150424b170daa51b916c9e9e786b3f5def725b98fecfb2e11073278bb",
+    "bytes": 58401
+  },
+  "launcher": {
+    "path": "scripts/test-isolated.py",
+    "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+    "bytes": 6207
+  },
+  "captureWrapper": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/capture-run.py",
+    "sha256": "d7165e9a4f8e8bba537300dc6751298ca2d31c6a717f2ae4bb507db327a259cb",
+    "bytes": 2868
+  },
+  "fixtures": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/date-display-01.cjs",
+      "sha256": "aa305902b958f944b6aca391b91e2675100b79f591facfb63aaf8138a6053388",
+      "bytes": 14464
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/browser-harness.cjs",
+      "sha256": "ca6f760ca1c5fc96ee1565da06107650037a7b0e38a4be10b82209e6ce6ad06a",
+      "bytes": 5354
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/identities.json",
+      "sha256": "2f7177700986646192e3ce4a752d223eeeeac7b268d5fc30e27be141476458d6",
+      "bytes": 4818
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/page-baseline.json",
+      "sha256": "4c781cb27112de84e5a58e98b2acee88ade2ec8809a0a1eb43de7427b36a3a18",
+      "bytes": 58743
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/inputs.json",
+      "sha256": "33aea72b6d435d7e7d54f7bf57938db068077686f2ee35411b5ce57ca1a4d17d",
+      "bytes": 16680
+    }
+  ],
+  "fixturePreservation": "Committed baseline JSON carrier and pinned current page from the source snapshot; no per-run source copies."
+}

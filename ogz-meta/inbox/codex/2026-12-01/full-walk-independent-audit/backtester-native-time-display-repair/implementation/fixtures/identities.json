@@ -1,0 +1,113 @@
+{
+  "baselinePageSha256": "e0e6b8b20071730c77a041409d354d5f178c81375779f5e07d9cbb839a39f64e",
+  "candidatePageSha256": "d9f6c44150424b170daa51b916c9e9e786b3f5def725b98fecfb2e11073278bb",
+  "baselineCarrier": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/page-baseline.json",
+    "sha256": "4c781cb27112de84e5a58e98b2acee88ade2ec8809a0a1eb43de7427b36a3a18",
+    "bytes": 58743,
+    "lines": 1
+  },
+  "inputCarrier": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/fixtures/inputs.json",
+    "sha256": "33aea72b6d435d7e7d54f7bf57938db068077686f2ee35411b5ce57ca1a4d17d",
+    "bytes": 16680,
+    "lines": 84
+  },
+  "imports": [
+    {
+      "name": "genuine-native",
+      "sha256": "1e74ac88a3fbb92625315d9a0c5a49aadd7d9016010e4a6be18c26d65b11bde6",
+      "bytes": 3815
+    },
+    {
+      "name": "native-close-order",
+      "sha256": "ac0dbb1c4a72f094cc948768abca7d3bcc4383b7b9bedce7080584db4107d2c2",
+      "bytes": 1525
+    },
+    {
+      "name": "native-interior-extrema",
+      "sha256": "2aa81bb10cd2f396252c383f58f98dea04d479f1ad2079ccde9bada43e003db8",
+      "bytes": 2109
+    },
+    {
+      "name": "genuine-matrix",
+      "sha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37",
+      "bytes": 594
+    },
+    {
+      "name": "generic-stored-dates",
+      "sha256": "0702f09a007b22eb04ad39e9427933dca4f99c6f5f805e2bbbf68d11a5e133b9",
+      "bytes": 86
+    }
+  ],
+  "genuineOrigins": [
+    {
+      "reused": {
+        "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-header-identity-repair/fixtures/native.csv",
+        "sha256": "1e74ac88a3fbb92625315d9a0c5a49aadd7d9016010e4a6be18c26d65b11bde6",
+        "bytes": 3815,
+        "lines": 5
+      },
+      "original": {
+        "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/nonzero-01/artifacts/results/runs/1796162663036-17-matrix-1796162660667-segv-56d3cd09-f52a-4f55-a78d-a1343d6d88ea/trades.csv",
+        "sha256": "1e74ac88a3fbb92625315d9a0c5a49aadd7d9016010e4a6be18c26d65b11bde6",
+        "bytes": 3815,
+        "lines": 5
+      }
+    },
+    {
+      "reused": {
+        "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-header-identity-repair/fixtures/matrix.csv",
+        "sha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37",
+        "bytes": 594,
+        "lines": 2
+      },
+      "original": {
+        "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-bundle-launcher/stop-receipt/runs/nonzero-01/artifacts/results/matrix-native-streams-ec4e92dfacfa-RSI-conf-2026-12-01-1796162663263.csv",
+        "sha256": "9133721b673a4a5f542d20ad84eae32aaa64a51029d8582597647fe409326c37",
+        "bytes": 594,
+        "lines": 2
+      }
+    }
+  ],
+  "peerReuse": {
+    "FREEZE.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/FREEZE.json",
+      "sha256": "678951689462e597873d24c49829d8fd75ad3adf90fa9112975ad2ef5dd70f30",
+      "bytes": 6791,
+      "lines": 136
+    },
+    "fixtures/inputs.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/fixtures/inputs.json",
+      "sha256": "4a97071316beb135324ee859adbd537f367245269de4b8ff4b9a4013b31dc51f",
+      "bytes": 6601,
+      "lines": 125
+    },
+    "runs/observation-01/OBSERVATIONS.json": {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/runs/observation-01/OBSERVATIONS.json",
+      "sha256": "91086d96dd6d6f02af05fc13ba8118f266edb80c4693529219d7a02717feaa1d",
+      "bytes": 97982,
+      "lines": 1297
+    }
+  },
+  "peerSavedJsonSha256": "af1d61ed77dc152b68e03e9e574dab3bfee766071f2183d0b6723db4dd1330a8",
+  "harnessOrigin": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-csv-storage-repair/implementation/fixtures/browser-harness.cjs",
+    "sha256": "df03b27b24d20fb324308146d78c647cab83c9cbc7e4755caba76d66ddb76668",
+    "bytes": 5034,
+    "lines": 115
+  },
+  "harnessAdaptation": "Add an injected external clock only; synthetic DOM/FileReader/storage and complete page functions remain unchanged.",
+  "launcher": {
+    "path": "scripts/test-isolated.py",
+    "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+    "bytes": 6207,
+    "lines": 114
+  },
+  "isolationGuard": {
+    "path": "test/helpers/require-isolation.cjs",
+    "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+    "bytes": 853,
+    "lines": 17
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "frozenUtc": "2026-12-02T01:26:18.627259+00:00",
+  "recordedAuthor": "Independent agent B (pine_complete_b)",
+  "status": "One authorized isolated consumer observation completed; raw evidence assessed. No production repair or strategy-generated acceptance claimed.",
+  "sourcePin": "b77314d3ec0580a7da39f93feb90e893385a90f1",
+  "sourcePageSha256": "59f558de51f91c7b8e7e831bb248809f0a71da9f03b5ccc2224076fc77081e24",
+  "sourceGitBlob": "49f3801d99e48718142a37315eebceded8efcf02",
+  "sourcePreparation": {
+    "planSha256": "aa12d42c1ef586033c468a4e1bb441d371be4ca1ce21ac219b565db3e334f71a",
+    "readManifestSha256": "b670007550380f786e7b924383880435312e6659c0ce625c3118d52e7097566c"
+  },
+  "preparedManifestSha256": "4e050620e18ebe0adfb3434506cea280c9834d9b94a55a4431eae6a0d745a30d",
+  "whyKept": "Preserves the reviewed diagnostic, exact synthetic inputs and complete single-run evidence for the source-derived date/time presentation question.",
+  "members": [
+    {
+      "path": "fixtures/pinned-page.html",
+      "sha256": "59f558de51f91c7b8e7e831bb248809f0a71da9f03b5ccc2224076fc77081e24",
+      "bytes": 53353,
+      "lines": 885
+    },
+    {
+      "path": "fixtures/inputs.json",
+      "sha256": "4a97071316beb135324ee859adbd537f367245269de4b8ff4b9a4013b31dc51f",
+      "bytes": 6601,
+      "lines": 125
+    },
+    {
+      "path": "fixtures/identities.json",
+      "sha256": "5dedee87803f046e94257f6f868da4062460f271b595b3bde9251492a1017a27",
+      "bytes": 1085,
+      "lines": 23
+    },
+    {
+      "path": "fixtures/observe-01.cjs",
+      "sha256": "0def4969bab3b2a3823fc4f378a954b40556e7e36cbfc93931e23e86418820e2",
+      "bytes": 11253,
+      "lines": 208
+    },
+    {
+      "path": "capture-run.py",
+      "sha256": "31b37c987de35e6d9ee8b2f90da64f4e5162445841c7c8ea4788872ae69198a7",
+      "bytes": 3301,
+      "lines": 70
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "1b85c83a0d1112caad6ef9b649de59b394f6ebe0d572b50d7a1a3d98073bd4a7",
+      "bytes": 3252,
+      "lines": 11
+    },
+    {
+      "path": "PREPARED-MANIFEST.json",
+      "sha256": "4e050620e18ebe0adfb3434506cea280c9834d9b94a55a4431eae6a0d745a30d",
+      "bytes": 4274,
+      "lines": 93
+    },
+    {
+      "path": "runs/observation-01/INVOCATION.json",
+      "sha256": "eda771e584a5db4e08d8dded3e5c2a8d9d5cc57e731a912f76980daaf226ac5c",
+      "bytes": 2738,
+      "lines": 55
+    },
+    {
+      "path": "runs/observation-01/STATUS.json",
+      "sha256": "ad48e6f2fa283bdbd062e8de828171d007667abc0434c65dfffcf1deea959d5b",
+      "bytes": 1842,
+      "lines": 43
+    },
+    {
+      "path": "runs/observation-01/stdout.log",
+      "sha256": "772ccea526a907c43f7bc723dc67f27de722061557cfb02e991f758754197beb",
+      "bytes": 98032,
+      "lines": 1299
+    },
+    {
+      "path": "runs/observation-01/stderr.log",
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+      "bytes": 94,
+      "lines": 1
+    },
+    {
+      "path": "runs/observation-01/OBSERVATIONS.json",
+      "sha256": "91086d96dd6d6f02af05fc13ba8118f266edb80c4693529219d7a02717feaa1d",
+      "bytes": 97982,
+      "lines": 1297
+    },
+    {
+      "path": "RESULTS.md",
+      "sha256": "eba80ed25347ddeffdc45164ebc0e178a94952bd02df52be39bfbc4128d50404",
+      "bytes": 4617,
+      "lines": 13
+    }
+  ],
+  "memberCount": 13,
+  "execution": {
+    "attempt": "observation-01",
+    "attemptCount": 1,
+    "captureExit": 0,
+    "launcherExit": 0,
+    "fixturePlannedChildExit": 0,
+    "captureError": null,
+    "fixtureFailure": null,
+    "caseCount": 2,
+    "node": "v22.22.1",
+    "locale": "en-US",
+    "timezone": "America/New_York",
+    "executedInlineSha256": "d62cffa7b5ac2a266bc925dd99888ba05275543b9217db894bcb5749a5047d2d",
+    "dependencyIdentities": {
+      "launcherSha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+      "isolationGuardSha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+      "guardReadRange": [
+        1,
+        17
+      ]
+    }
+  },
+  "evidenceAssessment": {
+    "reviewBasis": "Complete metadata and parsed payload; all unique parsed rows, processed data, emitted HTML/text, stored strings and reader/storage operations read. Duplicate views/data were compared exactly. Fixture and capture read completely; inputs reused from the accepted complete preparation read.",
+    "displayRecovery": "One combined tool response was clipped; missing native tail and observer opening were recovered. Raw files were not truncated or changed.",
+    "sourceIdentity": "Pinned page bytes equal git-show source and loaded hash; extracted inline SHA matches loaded receipt. Prepared six member identities and manifest are unchanged; input, capture, launcher, guard and fixture before/after identities match.",
+    "rawOutput": "OBSERVATIONS.json exactly equals complete stdout payload between the single begin/end markers; no additional stdout content. Entire 94-byte stderr is the isolation notice.",
+    "persistence": "Both complete saved JSON objects equal imported, later-render and reopened data. Recorded write strings match captured storage. Each import has two successful synthetic writes; each reopen has reads only. Reopened table, metric and overview HTML equal import HTML.",
+    "nativeObserved": "Close rows B then A retained; header and table use entry days 2026-01-06 then 2026-01-05. Complete entry/exit instants and supplied row money survive. This is a synthetic reachable consumer condition, not generated native history.",
+    "clockObserved": "Footer advances from 2030-07-02 23:58 to 2030-07-03 00:02. Saved date remains 2030-07-02T23:58:00.000Z and list shows 7/2/2030 in the recorded locale/timezone.",
+    "matrixObserved": "Header 1 configs; summary date bounds are em dashes. Timeframe 1m, elapsed 7.5 and row money survive. No historical date interval inferred.",
+    "moneyScope": "Row preservation only. Existing Matrix summary totalFees is 0 while its configuration fees is 0.25; retained unchanged and not validated or repaired here."
+  },
+  "limits": [
+    "Two synthetic source-shaped inputs, no strategy-generated trigger or worker campaign.",
+    "Synthetic DOM, synchronous FileReader and successful in-memory storage; no real browser layout/storage or storage-failure proof.",
+    "One locale/timezone; no all-format/date-edge or external timestamp contract claim.",
+    "No financial-policy, native-scope, trading, Mercury or panel acceptance.",
+    "Concurrent storage repair and other timestamp packet excluded; page pinned independently."
+  ],
+  "custody": "All prepared artifacts and preparation manifest remain immutable, including historical not-executed wording. Full single attempt preserved. No corrective rerun. FREEZE.json intentionally excludes itself from its explicit members."
+}

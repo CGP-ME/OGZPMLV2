@@ -1,0 +1,32 @@
+{
+  "frozenAtUtc": "2026-12-02T01:40:56.638520+00:00",
+  "status": "Replacement source candidate frozen; no helper execution.",
+  "baseCommit": "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+  "page": {
+    "path": "public/command-center.html",
+    "sha256": "d9f6c44150424b170daa51b916c9e9e786b3f5def725b98fecfb2e11073278bb",
+    "bytes": 58401,
+    "lines": 986
+  },
+  "patch": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/candidate-02.patch",
+    "sha256": "7b8c99fede0108123b8e90b73f666babf17878993a37d8f72853e2cc570bb5db",
+    "bytes": 5444,
+    "lines": 95
+  },
+  "initialManifestPreserved": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/SOURCE-MANIFEST.json",
+    "sha256": "6a14fb064d4de4448dfddd35a8c6c1d0b7ef3f24d0c58e900726cbf4886c9828",
+    "bytes": 6664,
+    "lines": 177
+  },
+  "initialPatchPreserved": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/candidate.patch",
+    "sha256": "58cbf2201b1d8621051e7f66711fa82c98de3591f034a40718b977e3f6873287",
+    "bytes": 5389,
+    "lines": 95
+  },
+  "refinement": "Parent source review required finite instant plus exact ISO round-trip equality before describing native UTC entry-date bounds. Date-only, offset, missing and invalid legacy fields keep Stored dates / Date (as stored). One condition changed; no raw CSV parser or stored-schema change.",
+  "exposureAfterInitialFreeze": "Read authorized B behavior FREEZE.json, RESULTS.md, PREPARED-MANIFEST.json, inputs.json and native saved-object fields from OBSERVATIONS.json. B freeze hash 678951689462e597873d24c49829d8fd75ad3adf90fa9112975ad2ef5dd70f30 matched. Reuse is for the bounded fixture, not independent author source proof. Originals unchanged.",
+  "continuity": "All baseline/source/operating/preservation fields in initial manifest remain applicable; canonical ISO refinement only. No other production path or Git mutation."
+}

@@ -1,0 +1,395 @@
+{
+  "recordedAtUtc": "2026-12-02T01:06:42.009368+00:00",
+  "purpose": "Source-only preparation for native and JavaScript Matrix CSV date/time presentation through import and reopen; preserve source evidence and smallest proposed observable check.",
+  "sourcePin": "b77314d3ec0580a7da39f93feb90e893385a90f1",
+  "sourceMethod": "git show/read-only git grep; no working production source or in-progress staged page read.",
+  "alignment": {
+    "basisSha256": "6862075d19e6363b6831fa171435ccbb98648b751731f967a348c7dd6576e700",
+    "documents": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e",
+        "lines": 233,
+        "requiredReadRanges": [
+          [
+            1,
+            233
+          ]
+        ],
+        "unchanged": true
+      },
+      {
+        "path": "ogz-meta/AGENTS.md",
+        "sha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+        "lines": 529,
+        "requiredReadRanges": [
+          [
+            1,
+            529
+          ]
+        ],
+        "unchanged": true
+      },
+      {
+        "path": "ogz-meta/Alignment/README.md",
+        "sha256": "191391b82c7c5711cef7a2e443c64fc4e54b13258b4a7c736af2f82126cb7d15",
+        "lines": 175,
+        "requiredReadRanges": [
+          [
+            1,
+            175
+          ]
+        ],
+        "unchanged": true
+      },
+      {
+        "path": "ogz-meta/Alignment/TREY-DOCTRINE-FABLE-LANE.md",
+        "sha256": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209",
+        "lines": 81,
+        "requiredReadRanges": [
+          [
+            1,
+            81
+          ]
+        ],
+        "unchanged": true
+      },
+      {
+        "path": "ogz-meta/Alignment/TREY-RULINGS.md",
+        "sha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2",
+        "lines": 49,
+        "requiredReadRanges": [
+          [
+            1,
+            49
+          ]
+        ],
+        "unchanged": true
+      },
+      {
+        "path": "trai_brain/mercury-bridge/README.md",
+        "sha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a",
+        "lines": 287,
+        "requiredReadRanges": [
+          [
+            1,
+            287
+          ]
+        ],
+        "unchanged": true
+      },
+      {
+        "path": "mercury.ignore",
+        "sha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840",
+        "lines": 53,
+        "requiredReadRanges": [
+          [
+            1,
+            53
+          ]
+        ],
+        "unchanged": true
+      },
+      {
+        "path": "ogz-meta/ROUTING.md",
+        "sha256": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647",
+        "lines": 24,
+        "requiredReadRanges": [
+          [
+            1,
+            24
+          ]
+        ],
+        "unchanged": true
+      },
+      {
+        "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/ALIGNMENT-DISPATCH.md",
+        "sha256": "f9e19b4fa2fea84547ae963f8303faa5de7466981557cc1c0f6725a3500a4c02",
+        "lines": 57,
+        "requiredReadRanges": [
+          [
+            1,
+            57
+          ]
+        ],
+        "unchanged": true
+      },
+      {
+        "path": "ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md",
+        "sha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+        "lines": 266,
+        "requiredReadRanges": [
+          [
+            1,
+            168
+          ],
+          [
+            234,
+            252
+          ]
+        ],
+        "unchanged": true
+      }
+    ],
+    "allTenUnchanged": true,
+    "commands": [
+      {
+        "command": [
+          "git",
+          "branch",
+          "--show-current"
+        ],
+        "output": "codex/archive-legacy-env\n"
+      },
+      {
+        "command": [
+          "git",
+          "rev-parse",
+          "HEAD"
+        ],
+        "output": "b77314d3ec0580a7da39f93feb90e893385a90f1\n"
+      },
+      {
+        "command": [
+          "git",
+          "status",
+          "--short",
+          "--untracked-files=no"
+        ],
+        "output": " M CHANGELOG.md\n M config/internals.json\n M config/settings.json\n M core/ExitContractManager.js\n M core/OrderExecutor.js\n M core/StateManager.js\n M core/StrategyOrchestrator.js\n M core/TradingLoop.js\n M core/dto/DecisionLedgerSchema.js\n M foundation/ConfigLoader.js\n M modules/DonchianBreakout.js\n M modules/EMATrendRetest.js\n M modules/PropSafeEMAPullback.js\n M modules/RSI2MeanReversion.js\n M modules/TimeSeriesMomentum.js\n M ogzprime-ssl-server.js\nM  public/command-center.html\n M test/mercury-astra-challenger.test.js\n M test/session-router-fail-safe.test.js\n M test/trade-replay-capture-contract.test.js\n M trai_brain/mercury-bridge/react-loop.js\n"
+      },
+      {
+        "command": [
+          "git",
+          "diff",
+          "--cached",
+          "--name-status"
+        ],
+        "output": "M\tpublic/command-center.html\n"
+      }
+    ],
+    "index": {
+      "sha256": "e4d7e7046d0b72f0b34b4534a44f501fc8778b3eb8ad401b11d13d7a29f59d48",
+      "bytes": 1683850
+    }
+  },
+  "alignmentMethod": "Fresh identity/count comparison against accepted complete/ranged reads. All ten unchanged; no full operating reread claimed and no changed/missing operating material. Full Mercury usage/rules, Fourth Shape, canonical exclusions, read-only scope and required isolation remain binding.",
+  "ownership": "Current staged page and all inherited tracked edits belong to parent/operator/other agents; no authorship inferred, no Git mutation or untracked-tree enumeration. Existing freezes unchanged.",
+  "sources": [
+    {
+      "path": "public/command-center.html",
+      "gitBlob": "49f3801d99e48718142a37315eebceded8efcf02",
+      "sha256": "59f558de51f91c7b8e7e831bb248809f0a71da9f03b5ccc2224076fc77081e24",
+      "bytes": 53353,
+      "lines": 885,
+      "completeReadRanges": [
+        [
+          118,
+          148
+        ],
+        [
+          176,
+          317
+        ],
+        [
+          319,
+          455
+        ],
+        [
+          515,
+          572
+        ],
+        [
+          715,
+          885
+        ]
+      ],
+      "fullTextSearches": "Date/time/CSV/recordTrade/clock/caller patterns within these exact six source paths only; selected full contexts listed."
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "gitBlob": "081ba492a6fc60e44f6f98df5a3ef2a1eb404e44",
+      "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "bytes": 34825,
+      "lines": 806,
+      "completeReadRanges": [
+        [
+          150,
+          175
+        ],
+        [
+          209,
+          280
+        ],
+        [
+          285,
+          378
+        ],
+        [
+          382,
+          400
+        ],
+        [
+          404,
+          419
+        ],
+        [
+          421,
+          560
+        ]
+      ],
+      "fullTextSearches": "Date/time/CSV/recordTrade/clock/caller patterns within these exact six source paths only; selected full contexts listed."
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "gitBlob": "2b59675f4243dacec8d8ae5d0d0dbc1aedd93df5",
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "bytes": 45234,
+      "lines": 830,
+      "completeReadRanges": [
+        [
+          67,
+          83
+        ],
+        [
+          166,
+          205
+        ],
+        [
+          242,
+          263
+        ],
+        [
+          397,
+          432
+        ],
+        [
+          439,
+          548
+        ],
+        [
+          680,
+          707
+        ],
+        [
+          772,
+          790
+        ]
+      ],
+      "fullTextSearches": "Date/time/CSV/recordTrade/clock/caller patterns within these exact six source paths only; selected full contexts listed."
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "gitBlob": "213b0dad99319d9fd16655c5af5f697dd1b47b21",
+      "sha256": "351d772933d723ca6c1310562ec465e2874c6ecc55007594e6eee84d06b743bb",
+      "bytes": 61337,
+      "lines": 1356,
+      "completeReadRanges": [
+        [
+          615,
+          628
+        ],
+        [
+          685,
+          708
+        ],
+        [
+          1028,
+          1081
+        ]
+      ],
+      "fullTextSearches": "Date/time/CSV/recordTrade/clock/caller patterns within these exact six source paths only; selected full contexts listed."
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "gitBlob": "803ba8006c9256e1fb541d9b6b95d06a5d39df55",
+      "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+      "bytes": 265206,
+      "lines": 5811,
+      "completeReadRanges": [
+        [
+          447,
+          480
+        ],
+        [
+          3470,
+          3492
+        ],
+        [
+          3795,
+          3808
+        ],
+        [
+          3902,
+          3960
+        ],
+        [
+          4060,
+          4078
+        ],
+        [
+          4338,
+          4355
+        ],
+        [
+          4615,
+          4628
+        ],
+        [
+          4680,
+          4740
+        ],
+        [
+          5238,
+          5247
+        ],
+        [
+          5295,
+          5353
+        ]
+      ],
+      "fullTextSearches": "Date/time/CSV/recordTrade/clock/caller patterns within these exact six source paths only; selected full contexts listed."
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "gitBlob": "46f175e6f432cecdf359f3c3bc1e291aa45e1799",
+      "sha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+      "bytes": 102611,
+      "lines": 2328,
+      "completeReadRanges": [
+        [
+          1083,
+          1140
+        ],
+        [
+          1150,
+          1163
+        ],
+        [
+          1216,
+          1230
+        ],
+        [
+          1899,
+          1934
+        ]
+      ],
+      "fullTextSearches": "Date/time/CSV/recordTrade/clock/caller patterns within these exact six source paths only; selected full contexts listed."
+    }
+  ],
+  "sourceConclusion": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/preparation/SOURCE-AND-PROOF-PLAN.md",
+    "sha256": "aa12d42c1ef586033c468a4e1bb441d371be4ca1ce21ac219b565db3e334f71a",
+    "bytes": 6605,
+    "lines": 22
+  },
+  "readRecovery": "One combined output clipped tools/matrix-sweep.js 615-628,685-708,1028-1081; all three ranges fully recovered immediately in a separate bounded read. Runner line 489 subsequently read to complete 439-548 context.",
+  "independence": "Returning investigator retains prior native/Matrix/CSV source/evidence exposure. No timestamp agent packet, parent conclusions, neighboring audit narratives or new author/peer evidence opened. No prior findings treated as current proof.",
+  "limits": [
+    "Six source files; no general calendar, broker/feed, trading-engine, monetary/date-schema or external timestamp interpretation audit.",
+    "Full ISO entry/exit instants and UI source semantics established statically. Reversed range is conditional source reachability, not an observed real worker outcome.",
+    "Storage work remains separately owned. No real browser/storage, diagnostic creation/execution, target import, test, provider/Mercury, runtime, production/shared-doc/Git change or new agents.",
+    "Proposed two-input isolated observation is a plan only; neither source correction nor new experiment date/timezone policy is selected."
+  ],
+  "outputBoundary": "Only SOURCE-AND-PROOF-PLAN.md and this identity/read manifest under backtester-native-time-display/preparation/. No source copies or fixtures."
+}

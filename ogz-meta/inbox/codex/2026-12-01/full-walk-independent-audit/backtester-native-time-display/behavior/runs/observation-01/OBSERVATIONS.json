@@ -1,0 +1,1297 @@
+{
+  "scope": "Synthetic consumer observation only; no strategy-generated trigger or trading acceptance.",
+  "cases": [
+    {
+      "name": "native-close-order",
+      "format": "ogzprime",
+      "inputSha256": "ac0dbb1c4a72f094cc948768abca7d3bcc4383b7b9bedce7080584db4107d2c2",
+      "inputBytes": 1525,
+      "parsed": {
+        "format": "ogzprime",
+        "headers": [
+          "trade_number",
+          "trade_id",
+          "entry_time",
+          "exit_time",
+          "direction",
+          "position_effect",
+          "entry_price",
+          "exit_price",
+          "stop_loss",
+          "take_profit",
+          "size_usd",
+          "entry_order_quantity",
+          "entry_order_quantity_unit",
+          "remaining_order_quantity_before_exit",
+          "remaining_order_quantity_unit",
+          "exit_order_quantity",
+          "exit_order_quantity_unit",
+          "closed_order_quantity",
+          "quantity_unit",
+          "entry_fee_quantity",
+          "exit_fee_quantity",
+          "raw_pnl_dollars",
+          "entry_order_fee_dollars",
+          "entry_fee_dollars",
+          "exit_fee_dollars",
+          "fees_dollars",
+          "net_pnl_dollars",
+          "net_pnl_percent",
+          "strategy_name",
+          "confidence",
+          "exit_reason",
+          "balance_after",
+          "hold_time_minutes",
+          "day_of_week",
+          "hour_et",
+          "session",
+          "hold_bucket",
+          "confidence_tier",
+          "symbol",
+          "broker_id",
+          "account_id",
+          "account_id_source",
+          "asset_class",
+          "execution_mode",
+          "timeframe",
+          "scope_key",
+          "scope_key_version",
+          "scope_complete",
+          "pnl_per_share",
+          "exit_type",
+          "atr_at_entry",
+          "regime_at_entry",
+          "rsi_at_entry",
+          "confidence_contributors",
+          "mtf_confluence_direction",
+          "mtf_confluence_score",
+          "mtf_confluence_confidence",
+          "mtf_ready_timeframes",
+          "is_partial_close",
+          "partial_fraction",
+          "frozen_exit_policy_hash"
+        ],
+        "rows": [
+          {
+            "trade_number": "1",
+            "trade_id": "synthetic-B",
+            "entry_time": "2026-01-06T00:00:00.000Z",
+            "exit_time": "2026-01-06T00:01:00.000Z",
+            "direction": "long",
+            "position_effect": "close_long",
+            "entry_price": "100",
+            "exit_price": "102",
+            "stop_loss": "-1",
+            "take_profit": "2",
+            "size_usd": "100",
+            "entry_order_quantity": "1",
+            "entry_order_quantity_unit": "shares",
+            "remaining_order_quantity_before_exit": "1",
+            "remaining_order_quantity_unit": "shares",
+            "exit_order_quantity": "1",
+            "exit_order_quantity_unit": "shares",
+            "closed_order_quantity": "1",
+            "quantity_unit": "shares",
+            "entry_fee_quantity": "1",
+            "exit_fee_quantity": "1",
+            "raw_pnl_dollars": "2",
+            "entry_order_fee_dollars": "0.0625",
+            "entry_fee_dollars": "0.0625",
+            "exit_fee_dollars": "0.0625",
+            "fees_dollars": "0.125",
+            "net_pnl_dollars": "1.875",
+            "net_pnl_percent": "1.875",
+            "strategy_name": "SYNTHETIC_TIME_ONLY",
+            "confidence": "50",
+            "exit_reason": "synthetic_close",
+            "balance_after": "10001.875",
+            "hold_time_minutes": "1",
+            "day_of_week": "",
+            "hour_et": "",
+            "session": "",
+            "hold_bucket": "",
+            "confidence_tier": "",
+            "symbol": "SYNTH-B",
+            "broker_id": "",
+            "account_id": "",
+            "account_id_source": "",
+            "asset_class": "",
+            "execution_mode": "backtest",
+            "timeframe": "1m",
+            "scope_key": "",
+            "scope_key_version": "",
+            "scope_complete": "",
+            "pnl_per_share": "",
+            "exit_type": "",
+            "atr_at_entry": "",
+            "regime_at_entry": "",
+            "rsi_at_entry": "",
+            "confidence_contributors": "",
+            "mtf_confluence_direction": "",
+            "mtf_confluence_score": "",
+            "mtf_confluence_confidence": "",
+            "mtf_ready_timeframes": "",
+            "is_partial_close": "false",
+            "partial_fraction": "",
+            "frozen_exit_policy_hash": ""
+          },
+          {
+            "trade_number": "2",
+            "trade_id": "synthetic-A",
+            "entry_time": "2026-01-05T23:58:00.000Z",
+            "exit_time": "2026-01-06T00:02:00.000Z",
+            "direction": "long",
+            "position_effect": "close_long",
+            "entry_price": "100",
+            "exit_price": "99",
+            "stop_loss": "-1",
+            "take_profit": "2",
+            "size_usd": "100",
+            "entry_order_quantity": "1",
+            "entry_order_quantity_unit": "shares",
+            "remaining_order_quantity_before_exit": "1",
+            "remaining_order_quantity_unit": "shares",
+            "exit_order_quantity": "1",
+            "exit_order_quantity_unit": "shares",
+            "closed_order_quantity": "1",
+            "quantity_unit": "shares",
+            "entry_fee_quantity": "1",
+            "exit_fee_quantity": "1",
+            "raw_pnl_dollars": "-1",
+            "entry_order_fee_dollars": "0.0625",
+            "entry_fee_dollars": "0.0625",
+            "exit_fee_dollars": "0.0625",
+            "fees_dollars": "0.125",
+            "net_pnl_dollars": "-1.125",
+            "net_pnl_percent": "-1.125",
+            "strategy_name": "SYNTHETIC_TIME_ONLY",
+            "confidence": "50",
+            "exit_reason": "synthetic_close",
+            "balance_after": "10000.75",
+            "hold_time_minutes": "4",
+            "day_of_week": "",
+            "hour_et": "",
+            "session": "",
+            "hold_bucket": "",
+            "confidence_tier": "",
+            "symbol": "SYNTH-A",
+            "broker_id": "",
+            "account_id": "",
+            "account_id_source": "",
+            "asset_class": "",
+            "execution_mode": "backtest",
+            "timeframe": "1m",
+            "scope_key": "",
+            "scope_key_version": "",
+            "scope_complete": "",
+            "pnl_per_share": "",
+            "exit_type": "",
+            "atr_at_entry": "",
+            "regime_at_entry": "",
+            "rsi_at_entry": "",
+            "confidence_contributors": "",
+            "mtf_confluence_direction": "",
+            "mtf_confluence_score": "",
+            "mtf_confluence_confidence": "",
+            "mtf_ready_timeframes": "",
+            "is_partial_close": "false",
+            "partial_fraction": "",
+            "frozen_exit_policy_hash": ""
+          }
+        ]
+      },
+      "imported": {
+        "data": {
+          "source": "OGZPrime Backtest",
+          "summary": {
+            "strategyName": "SYNTHETIC_TIME_ONLY",
+            "startDate": "2026-01-06",
+            "endDate": "2026-01-05",
+            "startBalance": 10000,
+            "finalBalance": 10000.75,
+            "netPnL": 0.75,
+            "netPnLPct": 0.0075,
+            "totalTrades": 2,
+            "winners": 1,
+            "losers": 1,
+            "winRate": 50,
+            "profitFactor": 1.6666666666666667,
+            "avgWin": 1.875,
+            "avgLoss": -1.125,
+            "maxDrawdownPct": 0.011247891020433668,
+            "losingStreak": 1,
+            "winningStreak": 1,
+            "totalFees": 0.25
+          },
+          "equityCurve": [
+            {
+              "trade": 0,
+              "equity": 10000
+            },
+            {
+              "trade": 1,
+              "equity": 10001.875,
+              "pnl": 1.875
+            },
+            {
+              "trade": 2,
+              "equity": 10000.75,
+              "pnl": -1.125
+            }
+          ],
+          "exitBreakdown": [
+            {
+              "reason": "synthetic_close",
+              "count": 2,
+              "pnl": 0.75,
+              "color": "#665E45"
+            }
+          ],
+          "trades": [
+            {
+              "id": 1,
+              "tradeId": "synthetic-B",
+              "entryTime": "2026-01-06T00:00:00.000Z",
+              "exitTime": "2026-01-06T00:01:00.000Z",
+              "date": "2026-01-06",
+              "direction": "long",
+              "positionEffect": "close_long",
+              "entry": 100,
+              "exit": 102,
+              "pnl": 1.875,
+              "pnlPct": 1.875,
+              "fees": 0.125,
+              "sizeUsd": 100,
+              "rawPnlDollars": 2,
+              "entryOrderFeeDollars": 0.0625,
+              "entryFeeDollars": 0.0625,
+              "exitFeeDollars": 0.0625,
+              "entryOrderQuantity": 1,
+              "entryOrderQuantityUnit": "shares",
+              "remainingOrderQuantityBeforeExit": 1,
+              "remainingOrderQuantityUnit": "shares",
+              "exitOrderQuantity": 1,
+              "exitOrderQuantityUnit": "shares",
+              "closedOrderQuantity": 1,
+              "quantityUnit": "shares",
+              "entryFeeQuantity": 1,
+              "exitFeeQuantity": 1,
+              "isPartialClose": false,
+              "partialFraction": null,
+              "symbol": "SYNTH-B",
+              "brokerId": null,
+              "accountId": null,
+              "accountIdSource": null,
+              "assetClass": null,
+              "executionMode": "backtest",
+              "timeframe": "1m",
+              "scopeKey": null,
+              "scopeKeyVersion": null,
+              "scopeComplete": null,
+              "frozenExitPolicyHash": null,
+              "strategy": "SYNTHETIC_TIME_ONLY",
+              "confidence": 50,
+              "exitReason": "synthetic_close",
+              "balance": 10001.875,
+              "holdMins": 1
+            },
+            {
+              "id": 2,
+              "tradeId": "synthetic-A",
+              "entryTime": "2026-01-05T23:58:00.000Z",
+              "exitTime": "2026-01-06T00:02:00.000Z",
+              "date": "2026-01-05",
+              "direction": "long",
+              "positionEffect": "close_long",
+              "entry": 100,
+              "exit": 99,
+              "pnl": -1.125,
+              "pnlPct": -1.125,
+              "fees": 0.125,
+              "sizeUsd": 100,
+              "rawPnlDollars": -1,
+              "entryOrderFeeDollars": 0.0625,
+              "entryFeeDollars": 0.0625,
+              "exitFeeDollars": 0.0625,
+              "entryOrderQuantity": 1,
+              "entryOrderQuantityUnit": "shares",
+              "remainingOrderQuantityBeforeExit": 1,
+              "remainingOrderQuantityUnit": "shares",
+              "exitOrderQuantity": 1,
+              "exitOrderQuantityUnit": "shares",
+              "closedOrderQuantity": 1,
+              "quantityUnit": "shares",
+              "entryFeeQuantity": 1,
+              "exitFeeQuantity": 1,
+              "isPartialClose": false,
+              "partialFraction": null,
+              "symbol": "SYNTH-A",
+              "brokerId": null,
+              "accountId": null,
+              "accountIdSource": null,
+              "assetClass": null,
+              "executionMode": "backtest",
+              "timeframe": "1m",
+              "scopeKey": null,
+              "scopeKeyVersion": null,
+              "scopeComplete": null,
+              "frozenExitPolicyHash": null,
+              "strategy": "SYNTHETIC_TIME_ONLY",
+              "confidence": 50,
+              "exitReason": "synthetic_close",
+              "balance": 10000.75,
+              "holdMins": 4
+            }
+          ]
+        },
+        "headerText": "2026-01-06 → 2026-01-05",
+        "footerText": "2030-07-02 23:58",
+        "tableHtml": "<div class=\"panel\"><div style=\"overflow-x:auto\"><table>\n        <thead><tr><th>#</th><th>Date</th><th>Dir</th><th>Entry</th><th>Exit</th><th>P&L</th><th>Exit</th><th>Conf</th></tr></thead>\n        <tbody><tr>\n        <td style=\"color:#665E45\">1</td>\n        <td style=\"color:#998F6E\">2026-01-06</td>\n        <td><span class=\"dir-badge dir-long\">LONG</span></td>\n        <td class=\"mono\" style=\"color:#D4C9A8\">$100.00</td>\n        <td class=\"mono\" style=\"color:#D4C9A8\">$102.00</td>\n        <td class=\"mono pnl-pos\">+$1.88</td>\n        <td style=\"color:#998F6E;font-size:11px\">synthetic close</td>\n        <td style=\"color:#665E45\">50%</td>\n      </tr><tr>\n        <td style=\"color:#665E45\">2</td>\n        <td style=\"color:#998F6E\">2026-01-05</td>\n        <td><span class=\"dir-badge dir-long\">LONG</span></td>\n        <td class=\"mono\" style=\"color:#D4C9A8\">$100.00</td>\n        <td class=\"mono\" style=\"color:#D4C9A8\">$99.00</td>\n        <td class=\"mono pnl-neg\">-$1.13</td>\n        <td style=\"color:#998F6E;font-size:11px\">synthetic close</td>\n        <td style=\"color:#665E45\">50%</td>\n      </tr></tbody>\n      </table></div>\n      <div class=\"pagination\"><span class=\"page-info\">1–2 of 2</span>\n        <div class=\"page-btns\"><button class=\"page-btn\" data-page=\"0\">←</button><button class=\"page-btn\" data-page=\"0\">→</button></div>\n      </div></div>",
+        "tableRows": [
+          {
+            "html": "<tr>\n        <td style=\"color:#665E45\">1</td>\n        <td style=\"color:#998F6E\">2026-01-06</td>\n        <td><span class=\"dir-badge dir-long\">LONG</span></td>\n        <td class=\"mono\" style=\"color:#D4C9A8\">$100.00</td>\n        <td class=\"mono\" style=\"color:#D4C9A8\">$102.00</td>\n        <td class=\"mono pnl-pos\">+$1.88</td>\n        <td style=\"color:#998F6E;font-size:11px\">synthetic close</td>\n        <td style=\"color:#665E45\">50%</td>\n      </tr>",
+            "cells": [
+              "1",
+              "2026-01-06",
+              "<span class=\"dir-badge dir-long\">LONG</span>",
+              "$100.00",
+              "$102.00",
+              "+$1.88",
+              "synthetic close",
+              "50%"
+            ]
+          },
+          {
+            "html": "<tr>\n        <td style=\"color:#665E45\">2</td>\n        <td style=\"color:#998F6E\">2026-01-05</td>\n        <td><span class=\"dir-badge dir-long\">LONG</span></td>\n        <td class=\"mono\" style=\"color:#D4C9A8\">$100.00</td>\n        <td class=\"mono\" style=\"color:#D4C9A8\">$99.00</td>\n        <td class=\"mono pnl-neg\">-$1.13</td>\n        <td style=\"color:#998F6E;font-size:11px\">synthetic close</td>\n        <td style=\"color:#665E45\">50%</td>\n      </tr>",
+            "cells": [
+              "2",
+              "2026-01-05",
+              "<span class=\"dir-badge dir-long\">LONG</span>",
+              "$100.00",
+              "$99.00",
+              "-$1.13",
+              "synthetic close",
+              "50%"
+            ]
+          }
+        ],
+        "savedListHtml": "",
+        "savedListDates": [],
+        "metricsHtml": "\n        <div class=\"metric-card\"><div class=\"metric-label\">Net P&L</div><div class=\"metric-value mono\" style=\"color:#00E676\">+$0.75</div><div class=\"metric-sub\">+0.01%</div></div>\n        <div class=\"metric-card\"><div class=\"metric-label\">Profit Factor</div><div class=\"metric-value mono\" style=\"color:#00E676\">1.67</div><div class=\"metric-sub\">1W / 1L</div></div>\n        <div class=\"metric-card\"><div class=\"metric-label\">Win Rate</div><div class=\"metric-value mono\" style=\"color:#00E676\">50.0%</div><div class=\"metric-sub\">2 trades</div></div>\n        <div class=\"metric-card\"><div class=\"metric-label\">Max Drawdown</div><div class=\"metric-value mono\" style=\"color:#FF2D2D\">0.0%</div></div>\n        <div class=\"metric-card\"><div class=\"metric-label\">Avg Win</div><div class=\"metric-value mono\" style=\"color:#00E676\">+$1.88</div></div>\n        <div class=\"metric-card\"><div class=\"metric-label\">Avg Loss</div><div class=\"metric-value mono\" style=\"color:#FF2D2D\">$1.13</div></div>\n      ",
+        "overviewHtml": "<div class=\"overview-grid\">\n        <div class=\"panel\"><div class=\"panel-title\">Equity Curve</div><svg viewBox=\"0 0 800 260\" style=\"width:100%;height:auto\">\n        <defs><linearGradient id=\"eg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#FFB800\" stop-opacity=\"0.15\"/><stop offset=\"100%\" stop-color=\"#FFB800\" stop-opacity=\"0\"/></linearGradient></defs>\n        <line x1=\"60\" y1=\"235\" x2=\"780\" y2=\"235\" stroke=\"rgba(255,184,0,0.04)\"/>\n         <text x=\"52\" y=\"239\" text-anchor=\"end\" fill=\"#665E45\" font-size=\"9\" font-family=\"'JetBrains Mono', monospace\">$10000</text><line x1=\"60\" y1=\"181.25\" x2=\"780\" y2=\"181.25\" stroke=\"rgba(255,184,0,0.04)\"/>\n         <text x=\"52\" y=\"185.25\" text-anchor=\"end\" fill=\"#665E45\" font-size=\"9\" font-family=\"'JetBrains Mono', monospace\">$10000</text><line x1=\"60\" y1=\"127.5\" x2=\"780\" y2=\"127.5\" stroke=\"rgba(255,184,0,0.04)\"/>\n         <text x=\"52\" y=\"131.5\" text-anchor=\"end\" fill=\"#665E45\" font-size=\"9\" font-family=\"'JetBrains Mono', monospace\">$10001</text><line x1=\"60\" y1=\"73.75\" x2=\"780\" y2=\"73.75\" stroke=\"rgba(255,184,0,0.04)\"/>\n         <text x=\"52\" y=\"77.75\" text-anchor=\"end\" fill=\"#665E45\" font-size=\"9\" font-family=\"'JetBrains Mono', monospace\">$10001</text><line x1=\"60\" y1=\"20\" x2=\"780\" y2=\"20\" stroke=\"rgba(255,184,0,0.04)\"/>\n         <text x=\"52\" y=\"24\" text-anchor=\"end\" fill=\"#665E45\" font-size=\"9\" font-family=\"'JetBrains Mono', monospace\">$10002</text>\n        <path d=\"M60.0,235.0 L420.0,20.0 L780.0,149.0 L780.0,235.0 L60,235.0 Z\" fill=\"url(#eg)\"/><path d=\"M60.0,235.0 L420.0,20.0 L780.0,149.0\" fill=\"none\" stroke=\"#FFB800\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/>\n        <circle cx=\"780\" cy=\"149\" r=\"3\" fill=\"#FFB800\"/>\n      </svg></div>\n        <div class=\"side-panels\">\n          <div class=\"panel\"><div class=\"panel-title\">Exit Breakdown</div><div class=\"exit-bar\"><div style=\"width:100%;background:#665E45\"></div></div>\n        <div class=\"exit-item\"><div><span class=\"exit-dot\" style=\"background:#665E45\"></span><span style=\"color:#998F6E\">synthetic close</span></div>\n        <span class=\"mono\" style=\"color:#00E676\">2 · +$0.75</span></div>\n      </div>\n          <div class=\"panel\"><div class=\"streaks-grid\">\n            <div><div class=\"streak-label\">Win Streak</div><div class=\"streak-value mono\" style=\"color:#FFB800\">1</div></div>\n            <div><div class=\"streak-label\">Loss Streak</div><div class=\"streak-value mono\" style=\"color:#FF2D2D\">1</div></div>\n            <div><div class=\"streak-label\">Fees</div><div class=\"streak-value mono\" style=\"color:#998F6E\">$0.25</div></div>\n          </div></div>\n        </div>\n      </div>",
+        "formatInfoText": "",
+        "formatInfoHtml": "Detected: <span style=\"color:#FFB800\">ogzprime</span> · 2 rows · 61 columns"
+      },
+      "laterRender": {
+        "data": {
+          "source": "OGZPrime Backtest",
+          "summary": {
+            "strategyName": "SYNTHETIC_TIME_ONLY",
+            "startDate": "2026-01-06",
+            "endDate": "2026-01-05",
+            "startBalance": 10000,
+            "finalBalance": 10000.75,
+            "netPnL": 0.75,
+            "netPnLPct": 0.0075,
+            "totalTrades": 2,
+            "winners": 1,
+            "losers": 1,
+            "winRate": 50,
+            "profitFactor": 1.6666666666666667,
+            "avgWin": 1.875,
+            "avgLoss": -1.125,
+            "maxDrawdownPct": 0.011247891020433668,
+            "losingStreak": 1,
+            "winningStreak": 1,
+            "totalFees": 0.25
+          },
+          "equityCurve": [
+            {
+              "trade": 0,
+              "equity": 10000
+            },
+            {
+              "trade": 1,
+              "equity": 10001.875,
+              "pnl": 1.875
+            },
+            {
+              "trade": 2,
+              "equity": 10000.75,
+              "pnl": -1.125
+            }
+          ],
+          "exitBreakdown": [
+            {
+              "reason": "synthetic_close",
+              "count": 2,
+              "pnl": 0.75,
+              "color": "#665E45"
+            }
+          ],
+          "trades": [
+            {
+              "id": 1,
+              "tradeId": "synthetic-B",
+              "entryTime": "2026-01-06T00:00:00.000Z",
+              "exitTime": "2026-01-06T00:01:00.000Z",
+              "date": "2026-01-06",
+              "direction": "long",
+              "positionEffect": "close_long",
+              "entry": 100,
+              "exit": 102,
+              "pnl": 1.875,
+              "pnlPct": 1.875,
+              "fees": 0.125,
+              "sizeUsd": 100,
+              "rawPnlDollars": 2,
+              "entryOrderFeeDollars": 0.0625,
+              "entryFeeDollars": 0.0625,
+              "exitFeeDollars": 0.0625,
+              "entryOrderQuantity": 1,
+              "entryOrderQuantityUnit": "shares",
+              "remainingOrderQuantityBeforeExit": 1,
+              "remainingOrderQuantityUnit": "shares",
+              "exitOrderQuantity": 1,
+              "exitOrderQuantityUnit": "shares",
+              "closedOrderQuantity": 1,
+              "quantityUnit": "shares",
+              "entryFeeQuantity": 1,
+              "exitFeeQuantity": 1,
+              "isPartialClose": false,
+              "partialFraction": null,
+              "symbol": "SYNTH-B",
+              "brokerId": null,
+              "accountId": null,
+              "accountIdSource": null,
+              "assetClass": null,
+              "executionMode": "backtest",
+              "timeframe": "1m",
+              "scopeKey": null,
+              "scopeKeyVersion": null,
+              "scopeComplete": null,
+              "frozenExitPolicyHash": null,
+              "strategy": "SYNTHETIC_TIME_ONLY",
+              "confidence": 50,
+              "exitReason": "synthetic_close",
+              "balance": 10001.875,
+              "holdMins": 1
+            },
+            {
+              "id": 2,
+              "tradeId": "synthetic-A",
+              "entryTime": "2026-01-05T23:58:00.000Z",
+              "exitTime": "2026-01-06T00:02:00.000Z",
+              "date": "2026-01-05",
+              "direction": "long",
+              "positionEffect": "close_long",
+              "entry": 100,
+              "exit": 99,
+              "pnl": -1.125,
+              "pnlPct": -1.125,
+              "fees": 0.125,
+              "sizeUsd": 100,
+              "rawPnlDollars": -1,
+              "entryOrderFeeDollars": 0.0625,
+              "entryFeeDollars": 0.0625,
+              "exitFeeDollars": 0.0625,
+              "entryOrderQuantity": 1,
+              "entryOrderQuantityUnit": "shares",
+              "remainingOrderQuantityBeforeExit": 1,
+              "remainingOrderQuantityUnit": "shares",
+              "exitOrderQuantity": 1,
+              "exitOrderQuantityUnit": "shares",
+              "closedOrderQuantity": 1,
+              "quantityUnit": "shares",
+              "entryFeeQuantity": 1,
+              "exitFeeQuantity": 1,
+              "isPartialClose": false,
+              "partialFraction": null,
+              "symbol": "SYNTH-A",
+              "brokerId": null,
+              "accountId": null,
+              "accountIdSource": null,
+              "assetClass": null,
+              "executionMode": "backtest",
+              "timeframe": "1m",
+              "scopeKey": null,
+              "scopeKeyVersion": null,
+              "scopeComplete": null,
+              "frozenExitPolicyHash": null,
+              "strategy": "SYNTHETIC_TIME_ONLY",
+              "confidence": 50,
+              "exitReason": "synthetic_close",
+              "balance": 10000.75,
+              "holdMins": 4
+            }
+          ]
+        },
+        "headerText": "2026-01-06 → 2026-01-05",
+        "footerText": "2030-07-03 00:02",
+        "tableHtml": "<div class=\"panel\"><div style=\"overflow-x:auto\"><table>\n        <thead><tr><th>#</th><th>Date</th><th>Dir</th><th>Entry</th><th>Exit</th><th>P&L</th><th>Exit</th><th>Conf</th></tr></thead>\n        <tbody><tr>\n        <td style=\"color:#665E45\">1</td>\n        <td style=\"color:#998F6E\">2026-01-06</td>\n        <td><span class=\"dir-badge dir-long\">LONG</span></td>\n        <td class=\"mono\" style=\"color:#D4C9A8\">$100.00</td>\n        <td class=\"mono\" style=\"color:#D4C9A8\">$102.00</td>\n        <td class=\"mono pnl-pos\">+$1.88</td>\n        <td style=\"color:#998F6E;font-size:11px\">synthetic close</td>\n        <td style=\"color:#665E45\">50%</td>\n      </tr><tr>\n        <td style=\"color:#665E45\">2</td>\n        <td style=\"color:#998F6E\">2026-01-05</td>\n        <td><span class=\"dir-badge dir-long\">LONG</span></td>\n        <td class=\"mono\" style=\"color:#D4C9A8\">$100.00</td>\n        <td class=\"mono\" style=\"color:#D4C9A8\">$99.00</td>\n        <td class=\"mono pnl-neg\">-$1.13</td>\n        <td style=\"color:#998F6E;font-size:11px\">synthetic close</td>\n        <td style=\"color:#665E45\">50%</td>\n      </tr></tbody>\n      </table></div>\n      <div class=\"pagination\"><span class=\"page-info\">1–2 of 2</span>\n        <div class=\"page-btns\"><button class=\"page-btn\" data-page=\"0\">←</button><button class=\"page-btn\" data-page=\"0\">→</button></div>\n      </div></div>",
+        "tableRows": [
+          {
+            "html": "<tr>\n        <td style=\"color:#665E45\">1</td>\n        <td style=\"color:#998F6E\">2026-01-06</td>\n        <td><span class=\"dir-badge dir-long\">LONG</span></td>\n        <td class=\"mono\" style=\"color:#D4C9A8\">$100.00</td>\n        <td class=\"mono\" style=\"color:#D4C9A8\">$102.00</td>\n        <td class=\"mono pnl-pos\">+$1.88</td>\n        <td style=\"color:#998F6E;font-size:11px\">synthetic close</td>\n        <td style=\"color:#665E45\">50%</td>\n      </tr>",
+            "cells": [
+              "1",
+              "2026-01-06",
+              "<span class=\"dir-badge dir-long\">LONG</span>",
+              "$100.00",
+              "$102.00",
+              "+$1.88",
+              "synthetic close",
+              "50%"
+            ]
+          },
+          {
+            "html": "<tr>\n        <td style=\"color:#665E45\">2</td>\n        <td style=\"color:#998F6E\">2026-01-05</td>\n        <td><span class=\"dir-badge dir-long\">LONG</span></td>\n        <td class=\"mono\" style=\"color:#D4C9A8\">$100.00</td>\n        <td class=\"mono\" style=\"color:#D4C9A8\">$99.00</td>\n        <td class=\"mono pnl-neg\">-$1.13</td>\n        <td style=\"color:#998F6E;font-size:11px\">synthetic close</td>\n        <td style=\"color:#665E45\">50%</td>\n      </tr>",
+            "cells": [
+              "2",
+              "2026-01-05",
+              "<span class=\"dir-badge dir-long\">LONG</span>",
+              "$100.00",
+              "$99.00",
+              "-$1.13",
+              "synthetic close",
+              "50%"
+            ]
+          }
+        ],
+        "savedListHtml": "",
+        "savedListDates": [],
+        "metricsHtml": "\n        <div class=\"metric-card\"><div class=\"metric-label\">Net P&L</div><div class=\"metric-value mono\" style=\"color:#00E676\">+$0.75</div><div class=\"metric-sub\">+0.01%</div></div>\n        <div class=\"metric-card\"><div class=\"metric-label\">Profit Factor</div><div class=\"metric-value mono\" style=\"color:#00E676\">1.67</div><div class=\"metric-sub\">1W / 1L</div></div>\n        <div class=\"metric-card\"><div class=\"metric-label\">Win Rate</div><div class=\"metric-value mono\" style=\"color:#00E676\">50.0%</div><div class=\"metric-sub\">2 trades</div></div>\n        <div class=\"metric-card\"><div class=\"metric-label\">Max Drawdown</div><div class=\"metric-value mono\" style=\"color:#FF2D2D\">0.0%</div></div>\n        <div class=\"metric-card\"><div class=\"metric-label\">Avg Win</div><div class=\"metric-value mono\" style=\"color:#00E676\">+$1.88</div></div>\n        <div class=\"metric-card\"><div class=\"metric-label\">Avg Loss</div><div class=\"metric-value mono\" style=\"color:#FF2D2D\">$1.13</div></div>\n      ",
+        "overviewHtml": "<div class=\"overview-grid\">\n        <div class=\"panel\"><div class=\"panel-title\">Equity Curve</div><svg viewBox=\"0 0 800 260\" style=\"width:100%;height:auto\">\n        <defs><linearGradient id=\"eg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#FFB800\" stop-opacity=\"0.15\"/><stop offset=\"100%\" stop-color=\"#FFB800\" stop-opacity=\"0\"/></linearGradient></defs>\n        <line x1=\"60\" y1=\"235\" x2=\"780\" y2=\"235\" stroke=\"rgba(255,184,0,0.04)\"/>\n         <text x=\"52\" y=\"239\" text-anchor=\"end\" fill=\"#665E45\" font-size=\"9\" font-family=\"'JetBrains Mono', monospace\">$10000</text><line x1=\"60\" y1=\"181.25\" x2=\"780\" y2=\"181.25\" stroke=\"rgba(255,184,0,0.04)\"/>\n         <text x=\"52\" y=\"185.25\" text-anchor=\"end\" fill=\"#665E45\" font-size=\"9\" font-family=\"'JetBrains Mono', monospace\">$10000</text><line x1=\"60\" y1=\"127.5\" x2=\"780\" y2=\"127.5\" stroke=\"rgba(255,184,0,0.04)\"/>\n         <text x=\"52\" y=\"131.5\" text-anchor=\"end\" fill=\"#665E45\" font-size=\"9\" font-family=\"'JetBrains Mono', monospace\">$10001</text><line x1=\"60\" y1=\"73.75\" x2=\"780\" y2=\"73.75\" stroke=\"rgba(255,184,0,0.04)\"/>\n         <text x=\"52\" y=\"77.75\" text-anchor=\"end\" fill=\"#665E45\" font-size=\"9\" font-family=\"'JetBrains Mono', monospace\">$10001</text><line x1=\"60\" y1=\"20\" x2=\"780\" y2=\"20\" stroke=\"rgba(255,184,0,0.04)\"/>\n         <text x=\"52\" y=\"24\" text-anchor=\"end\" fill=\"#665E45\" font-size=\"9\" font-family=\"'JetBrains Mono', monospace\">$10002</text>\n        <path d=\"M60.0,235.0 L420.0,20.0 L780.0,149.0 L780.0,235.0 L60,235.0 Z\" fill=\"url(#eg)\"/><path d=\"M60.0,235.0 L420.0,20.0 L780.0,149.0\" fill=\"none\" stroke=\"#FFB800\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/>\n        <circle cx=\"780\" cy=\"149\" r=\"3\" fill=\"#FFB800\"/>\n      </svg></div>\n        <div class=\"side-panels\">\n          <div class=\"panel\"><div class=\"panel-title\">Exit Breakdown</div><div class=\"exit-bar\"><div style=\"width:100%;background:#665E45\"></div></div>\n        <div class=\"exit-item\"><div><span class=\"exit-dot\" style=\"background:#665E45\"></span><span style=\"color:#998F6E\">synthetic close</span></div>\n        <span class=\"mono\" style=\"color:#00E676\">2 · +$0.75</span></div>\n      </div>\n          <div class=\"panel\"><div class=\"streaks-grid\">\n            <div><div class=\"streak-label\">Win Streak</div><div class=\"streak-value mono\" style=\"color:#FFB800\">1</div></div>\n            <div><div class=\"streak-label\">Loss Streak</div><div class=\"streak-value mono\" style=\"color:#FF2D2D\">1</div></div>\n            <div><div class=\"streak-label\">Fees</div><div class=\"streak-value mono\" style=\"color:#998F6E\">$0.25</div></div>\n          </div></div>\n        </div>\n      </div>",
+        "formatInfoText": "",
+        "formatInfoHtml": "Detected: <span style=\"color:#FFB800\">ogzprime</span> · 2 rows · 61 columns"
+      },
+      "listBeforeReopen": {
+        "data": null,
+        "headerText": "",
+        "footerText": "",
+        "tableHtml": "",
+        "tableRows": [],
+        "savedListHtml": "\n        <div class=\"run-item\" data-key=\"run:1909267080000\">\n          <div><span class=\"run-name\">OGZPrime Backtest</span><span class=\"run-date\">7/2/2030</span></div>\n          <div class=\"run-stats mono\">\n            <span style=\"color:#998F6E\">2 trades</span>\n            <span style=\"color:#00E676\">PF 1.67</span>\n            <span style=\"color:#00E676\">+$0.75</span>\n            <button class=\"run-delete\" data-key=\"run:1909267080000\">×</button>\n          </div>\n        </div>\n      ",
+        "savedListDates": [
+          "7/2/2030"
+        ],
+        "metricsHtml": "",
+        "overviewHtml": "",
+        "formatInfoText": "",
+        "formatInfoHtml": ""
+      },
+      "reopened": {
+        "data": {
+          "source": "OGZPrime Backtest",
+          "summary": {
+            "strategyName": "SYNTHETIC_TIME_ONLY",
+            "startDate": "2026-01-06",
+            "endDate": "2026-01-05",
+            "startBalance": 10000,
+            "finalBalance": 10000.75,
+            "netPnL": 0.75,
+            "netPnLPct": 0.0075,
+            "totalTrades": 2,
+            "winners": 1,
+            "losers": 1,
+            "winRate": 50,
+            "profitFactor": 1.6666666666666667,
+            "avgWin": 1.875,
+            "avgLoss": -1.125,
+            "maxDrawdownPct": 0.011247891020433668,
+            "losingStreak": 1,
+            "winningStreak": 1,
+            "totalFees": 0.25
+          },
+          "equityCurve": [
+            {
+              "trade": 0,
+              "equity": 10000
+            },
+            {
+              "trade": 1,
+              "equity": 10001.875,
+              "pnl": 1.875
+            },
+            {
+              "trade": 2,
+              "equity": 10000.75,
+              "pnl": -1.125
+            }
+          ],
+          "exitBreakdown": [
+            {
+              "reason": "synthetic_close",
+              "count": 2,
+              "pnl": 0.75,
+              "color": "#665E45"
+            }
+          ],
+          "trades": [
+            {
+              "id": 1,
+              "tradeId": "synthetic-B",
+              "entryTime": "2026-01-06T00:00:00.000Z",
+              "exitTime": "2026-01-06T00:01:00.000Z",
+              "date": "2026-01-06",
+              "direction": "long",
+              "positionEffect": "close_long",
+              "entry": 100,
+              "exit": 102,
+              "pnl": 1.875,
+              "pnlPct": 1.875,
+              "fees": 0.125,
+              "sizeUsd": 100,
+              "rawPnlDollars": 2,
+              "entryOrderFeeDollars": 0.0625,
+              "entryFeeDollars": 0.0625,
+              "exitFeeDollars": 0.0625,
+              "entryOrderQuantity": 1,
+              "entryOrderQuantityUnit": "shares",
+              "remainingOrderQuantityBeforeExit": 1,
+              "remainingOrderQuantityUnit": "shares",
+              "exitOrderQuantity": 1,
+              "exitOrderQuantityUnit": "shares",
+              "closedOrderQuantity": 1,
+              "quantityUnit": "shares",
+              "entryFeeQuantity": 1,
+              "exitFeeQuantity": 1,
+              "isPartialClose": false,
+              "partialFraction": null,
+              "symbol": "SYNTH-B",
+              "brokerId": null,
+              "accountId": null,
+              "accountIdSource": null,
+              "assetClass": null,
+              "executionMode": "backtest",
+              "timeframe": "1m",
+              "scopeKey": null,
+              "scopeKeyVersion": null,
+              "scopeComplete": null,
+              "frozenExitPolicyHash": null,
+              "strategy": "SYNTHETIC_TIME_ONLY",
+              "confidence": 50,
+              "exitReason": "synthetic_close",
+              "balance": 10001.875,
+              "holdMins": 1
+            },
+            {
+              "id": 2,
+              "tradeId": "synthetic-A",
+              "entryTime": "2026-01-05T23:58:00.000Z",
+              "exitTime": "2026-01-06T00:02:00.000Z",
+              "date": "2026-01-05",
+              "direction": "long",
+              "positionEffect": "close_long",
+              "entry": 100,
+              "exit": 99,
+              "pnl": -1.125,
+              "pnlPct": -1.125,
+              "fees": 0.125,
+              "sizeUsd": 100,
+              "rawPnlDollars": -1,
+              "entryOrderFeeDollars": 0.0625,
+              "entryFeeDollars": 0.0625,
+              "exitFeeDollars": 0.0625,
+              "entryOrderQuantity": 1,
+              "entryOrderQuantityUnit": "shares",
+              "remainingOrderQuantityBeforeExit": 1,
+              "remainingOrderQuantityUnit": "shares",
+              "exitOrderQuantity": 1,
+              "exitOrderQuantityUnit": "shares",
+              "closedOrderQuantity": 1,
+              "quantityUnit": "shares",
+              "entryFeeQuantity": 1,
+              "exitFeeQuantity": 1,
+              "isPartialClose": false,
+              "partialFraction": null,
+              "symbol": "SYNTH-A",
+              "brokerId": null,
+              "accountId": null,
+              "accountIdSource": null,
+              "assetClass": null,
+              "executionMode": "backtest",
+              "timeframe": "1m",
+              "scopeKey": null,
+              "scopeKeyVersion": null,
+              "scopeComplete": null,
+              "frozenExitPolicyHash": null,
+              "strategy": "SYNTHETIC_TIME_ONLY",
+              "confidence": 50,
+              "exitReason": "synthetic_close",
+              "balance": 10000.75,
+              "holdMins": 4
+            }
+          ]
+        },
+        "headerText": "2026-01-06 → 2026-01-05",
+        "footerText": "2030-07-03 00:02",
+        "tableHtml": "<div class=\"panel\"><div style=\"overflow-x:auto\"><table>\n        <thead><tr><th>#</th><th>Date</th><th>Dir</th><th>Entry</th><th>Exit</th><th>P&L</th><th>Exit</th><th>Conf</th></tr></thead>\n        <tbody><tr>\n        <td style=\"color:#665E45\">1</td>\n        <td style=\"color:#998F6E\">2026-01-06</td>\n        <td><span class=\"dir-badge dir-long\">LONG</span></td>\n        <td class=\"mono\" style=\"color:#D4C9A8\">$100.00</td>\n        <td class=\"mono\" style=\"color:#D4C9A8\">$102.00</td>\n        <td class=\"mono pnl-pos\">+$1.88</td>\n        <td style=\"color:#998F6E;font-size:11px\">synthetic close</td>\n        <td style=\"color:#665E45\">50%</td>\n      </tr><tr>\n        <td style=\"color:#665E45\">2</td>\n        <td style=\"color:#998F6E\">2026-01-05</td>\n        <td><span class=\"dir-badge dir-long\">LONG</span></td>\n        <td class=\"mono\" style=\"color:#D4C9A8\">$100.00</td>\n        <td class=\"mono\" style=\"color:#D4C9A8\">$99.00</td>\n        <td class=\"mono pnl-neg\">-$1.13</td>\n        <td style=\"color:#998F6E;font-size:11px\">synthetic close</td>\n        <td style=\"color:#665E45\">50%</td>\n      </tr></tbody>\n      </table></div>\n      <div class=\"pagination\"><span class=\"page-info\">1–2 of 2</span>\n        <div class=\"page-btns\"><button class=\"page-btn\" data-page=\"0\">←</button><button class=\"page-btn\" data-page=\"0\">→</button></div>\n      </div></div>",
+        "tableRows": [
+          {
+            "html": "<tr>\n        <td style=\"color:#665E45\">1</td>\n        <td style=\"color:#998F6E\">2026-01-06</td>\n        <td><span class=\"dir-badge dir-long\">LONG</span></td>\n        <td class=\"mono\" style=\"color:#D4C9A8\">$100.00</td>\n        <td class=\"mono\" style=\"color:#D4C9A8\">$102.00</td>\n        <td class=\"mono pnl-pos\">+$1.88</td>\n        <td style=\"color:#998F6E;font-size:11px\">synthetic close</td>\n        <td style=\"color:#665E45\">50%</td>\n      </tr>",
+            "cells": [
+              "1",
+              "2026-01-06",
+              "<span class=\"dir-badge dir-long\">LONG</span>",
+              "$100.00",
+              "$102.00",
+              "+$1.88",
+              "synthetic close",
+              "50%"
+            ]
+          },
+          {
+            "html": "<tr>\n        <td style=\"color:#665E45\">2</td>\n        <td style=\"color:#998F6E\">2026-01-05</td>\n        <td><span class=\"dir-badge dir-long\">LONG</span></td>\n        <td class=\"mono\" style=\"color:#D4C9A8\">$100.00</td>\n        <td class=\"mono\" style=\"color:#D4C9A8\">$99.00</td>\n        <td class=\"mono pnl-neg\">-$1.13</td>\n        <td style=\"color:#998F6E;font-size:11px\">synthetic close</td>\n        <td style=\"color:#665E45\">50%</td>\n      </tr>",
+            "cells": [
+              "2",
+              "2026-01-05",
+              "<span class=\"dir-badge dir-long\">LONG</span>",
+              "$100.00",
+              "$99.00",
+              "-$1.13",
+              "synthetic close",
+              "50%"
+            ]
+          }
+        ],
+        "savedListHtml": "\n        <div class=\"run-item\" data-key=\"run:1909267080000\">\n          <div><span class=\"run-name\">OGZPrime Backtest</span><span class=\"run-date\">7/2/2030</span></div>\n          <div class=\"run-stats mono\">\n            <span style=\"color:#998F6E\">2 trades</span>\n            <span style=\"color:#00E676\">PF 1.67</span>\n            <span style=\"color:#00E676\">+$0.75</span>\n            <button class=\"run-delete\" data-key=\"run:1909267080000\">×</button>\n          </div>\n        </div>\n      ",
+        "savedListDates": [
+          "7/2/2030"
+        ],
+        "metricsHtml": "\n        <div class=\"metric-card\"><div class=\"metric-label\">Net P&L</div><div class=\"metric-value mono\" style=\"color:#00E676\">+$0.75</div><div class=\"metric-sub\">+0.01%</div></div>\n        <div class=\"metric-card\"><div class=\"metric-label\">Profit Factor</div><div class=\"metric-value mono\" style=\"color:#00E676\">1.67</div><div class=\"metric-sub\">1W / 1L</div></div>\n        <div class=\"metric-card\"><div class=\"metric-label\">Win Rate</div><div class=\"metric-value mono\" style=\"color:#00E676\">50.0%</div><div class=\"metric-sub\">2 trades</div></div>\n        <div class=\"metric-card\"><div class=\"metric-label\">Max Drawdown</div><div class=\"metric-value mono\" style=\"color:#FF2D2D\">0.0%</div></div>\n        <div class=\"metric-card\"><div class=\"metric-label\">Avg Win</div><div class=\"metric-value mono\" style=\"color:#00E676\">+$1.88</div></div>\n        <div class=\"metric-card\"><div class=\"metric-label\">Avg Loss</div><div class=\"metric-value mono\" style=\"color:#FF2D2D\">$1.13</div></div>\n      ",
+        "overviewHtml": "<div class=\"overview-grid\">\n        <div class=\"panel\"><div class=\"panel-title\">Equity Curve</div><svg viewBox=\"0 0 800 260\" style=\"width:100%;height:auto\">\n        <defs><linearGradient id=\"eg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#FFB800\" stop-opacity=\"0.15\"/><stop offset=\"100%\" stop-color=\"#FFB800\" stop-opacity=\"0\"/></linearGradient></defs>\n        <line x1=\"60\" y1=\"235\" x2=\"780\" y2=\"235\" stroke=\"rgba(255,184,0,0.04)\"/>\n         <text x=\"52\" y=\"239\" text-anchor=\"end\" fill=\"#665E45\" font-size=\"9\" font-family=\"'JetBrains Mono', monospace\">$10000</text><line x1=\"60\" y1=\"181.25\" x2=\"780\" y2=\"181.25\" stroke=\"rgba(255,184,0,0.04)\"/>\n         <text x=\"52\" y=\"185.25\" text-anchor=\"end\" fill=\"#665E45\" font-size=\"9\" font-family=\"'JetBrains Mono', monospace\">$10000</text><line x1=\"60\" y1=\"127.5\" x2=\"780\" y2=\"127.5\" stroke=\"rgba(255,184,0,0.04)\"/>\n         <text x=\"52\" y=\"131.5\" text-anchor=\"end\" fill=\"#665E45\" font-size=\"9\" font-family=\"'JetBrains Mono', monospace\">$10001</text><line x1=\"60\" y1=\"73.75\" x2=\"780\" y2=\"73.75\" stroke=\"rgba(255,184,0,0.04)\"/>\n         <text x=\"52\" y=\"77.75\" text-anchor=\"end\" fill=\"#665E45\" font-size=\"9\" font-family=\"'JetBrains Mono', monospace\">$10001</text><line x1=\"60\" y1=\"20\" x2=\"780\" y2=\"20\" stroke=\"rgba(255,184,0,0.04)\"/>\n         <text x=\"52\" y=\"24\" text-anchor=\"end\" fill=\"#665E45\" font-size=\"9\" font-family=\"'JetBrains Mono', monospace\">$10002</text>\n        <path d=\"M60.0,235.0 L420.0,20.0 L780.0,149.0 L780.0,235.0 L60,235.0 Z\" fill=\"url(#eg)\"/><path d=\"M60.0,235.0 L420.0,20.0 L780.0,149.0\" fill=\"none\" stroke=\"#FFB800\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/>\n        <circle cx=\"780\" cy=\"149\" r=\"3\" fill=\"#FFB800\"/>\n      </svg></div>\n        <div class=\"side-panels\">\n          <div class=\"panel\"><div class=\"panel-title\">Exit Breakdown</div><div class=\"exit-bar\"><div style=\"width:100%;background:#665E45\"></div></div>\n        <div class=\"exit-item\"><div><span class=\"exit-dot\" style=\"background:#665E45\"></span><span style=\"color:#998F6E\">synthetic close</span></div>\n        <span class=\"mono\" style=\"color:#00E676\">2 · +$0.75</span></div>\n      </div>\n          <div class=\"panel\"><div class=\"streaks-grid\">\n            <div><div class=\"streak-label\">Win Streak</div><div class=\"streak-value mono\" style=\"color:#FFB800\">1</div></div>\n            <div><div class=\"streak-label\">Loss Streak</div><div class=\"streak-value mono\" style=\"color:#FF2D2D\">1</div></div>\n            <div><div class=\"streak-label\">Fees</div><div class=\"streak-value mono\" style=\"color:#998F6E\">$0.25</div></div>\n          </div></div>\n        </div>\n      </div>",
+        "formatInfoText": "",
+        "formatInfoHtml": ""
+      },
+      "savedJson": "{\"source\":\"OGZPrime Backtest\",\"summary\":{\"strategyName\":\"SYNTHETIC_TIME_ONLY\",\"startDate\":\"2026-01-06\",\"endDate\":\"2026-01-05\",\"startBalance\":10000,\"finalBalance\":10000.75,\"netPnL\":0.75,\"netPnLPct\":0.0075,\"totalTrades\":2,\"winners\":1,\"losers\":1,\"winRate\":50,\"profitFactor\":1.6666666666666667,\"avgWin\":1.875,\"avgLoss\":-1.125,\"maxDrawdownPct\":0.011247891020433668,\"losingStreak\":1,\"winningStreak\":1,\"totalFees\":0.25},\"equityCurve\":[{\"trade\":0,\"equity\":10000},{\"trade\":1,\"equity\":10001.875,\"pnl\":1.875},{\"trade\":2,\"equity\":10000.75,\"pnl\":-1.125}],\"exitBreakdown\":[{\"reason\":\"synthetic_close\",\"count\":2,\"pnl\":0.75,\"color\":\"#665E45\"}],\"trades\":[{\"id\":1,\"tradeId\":\"synthetic-B\",\"entryTime\":\"2026-01-06T00:00:00.000Z\",\"exitTime\":\"2026-01-06T00:01:00.000Z\",\"date\":\"2026-01-06\",\"direction\":\"long\",\"positionEffect\":\"close_long\",\"entry\":100,\"exit\":102,\"pnl\":1.875,\"pnlPct\":1.875,\"fees\":0.125,\"sizeUsd\":100,\"rawPnlDollars\":2,\"entryOrderFeeDollars\":0.0625,\"entryFeeDollars\":0.0625,\"exitFeeDollars\":0.0625,\"entryOrderQuantity\":1,\"entryOrderQuantityUnit\":\"shares\",\"remainingOrderQuantityBeforeExit\":1,\"remainingOrderQuantityUnit\":\"shares\",\"exitOrderQuantity\":1,\"exitOrderQuantityUnit\":\"shares\",\"closedOrderQuantity\":1,\"quantityUnit\":\"shares\",\"entryFeeQuantity\":1,\"exitFeeQuantity\":1,\"isPartialClose\":false,\"partialFraction\":null,\"symbol\":\"SYNTH-B\",\"brokerId\":null,\"accountId\":null,\"accountIdSource\":null,\"assetClass\":null,\"executionMode\":\"backtest\",\"timeframe\":\"1m\",\"scopeKey\":null,\"scopeKeyVersion\":null,\"scopeComplete\":null,\"frozenExitPolicyHash\":null,\"strategy\":\"SYNTHETIC_TIME_ONLY\",\"confidence\":50,\"exitReason\":\"synthetic_close\",\"balance\":10001.875,\"holdMins\":1},{\"id\":2,\"tradeId\":\"synthetic-A\",\"entryTime\":\"2026-01-05T23:58:00.000Z\",\"exitTime\":\"2026-01-06T00:02:00.000Z\",\"date\":\"2026-01-05\",\"direction\":\"long\",\"positionEffect\":\"close_long\",\"entry\":100,\"exit\":99,\"pnl\":-1.125,\"pnlPct\":-1.125,\"fees\":0.125,\"sizeUsd\":100,\"rawPnlDollars\":-1,\"entryOrderFeeDollars\":0.0625,\"entryFeeDollars\":0.0625,\"exitFeeDollars\":0.0625,\"entryOrderQuantity\":1,\"entryOrderQuantityUnit\":\"shares\",\"remainingOrderQuantityBeforeExit\":1,\"remainingOrderQuantityUnit\":\"shares\",\"exitOrderQuantity\":1,\"exitOrderQuantityUnit\":\"shares\",\"closedOrderQuantity\":1,\"quantityUnit\":\"shares\",\"entryFeeQuantity\":1,\"exitFeeQuantity\":1,\"isPartialClose\":false,\"partialFraction\":null,\"symbol\":\"SYNTH-A\",\"brokerId\":null,\"accountId\":null,\"accountIdSource\":null,\"assetClass\":null,\"executionMode\":\"backtest\",\"timeframe\":\"1m\",\"scopeKey\":null,\"scopeKeyVersion\":null,\"scopeComplete\":null,\"frozenExitPolicyHash\":null,\"strategy\":\"SYNTHETIC_TIME_ONLY\",\"confidence\":50,\"exitReason\":\"synthetic_close\",\"balance\":10000.75,\"holdMins\":4}]}",
+      "savedRunList": [
+        {
+          "key": "run:1909267080000",
+          "name": "OGZPrime Backtest",
+          "date": "2030-07-02T23:58:00.000Z",
+          "trades": 2,
+          "pf": 1.6666666666666667,
+          "pnl": 0.75
+        }
+      ],
+      "storedEntries": [
+        [
+          "ogz-run-list",
+          "[{\"key\":\"run:1909267080000\",\"name\":\"OGZPrime Backtest\",\"date\":\"2030-07-02T23:58:00.000Z\",\"trades\":2,\"pf\":1.6666666666666667,\"pnl\":0.75}]"
+        ],
+        [
+          "run:1909267080000",
+          "{\"source\":\"OGZPrime Backtest\",\"summary\":{\"strategyName\":\"SYNTHETIC_TIME_ONLY\",\"startDate\":\"2026-01-06\",\"endDate\":\"2026-01-05\",\"startBalance\":10000,\"finalBalance\":10000.75,\"netPnL\":0.75,\"netPnLPct\":0.0075,\"totalTrades\":2,\"winners\":1,\"losers\":1,\"winRate\":50,\"profitFactor\":1.6666666666666667,\"avgWin\":1.875,\"avgLoss\":-1.125,\"maxDrawdownPct\":0.011247891020433668,\"losingStreak\":1,\"winningStreak\":1,\"totalFees\":0.25},\"equityCurve\":[{\"trade\":0,\"equity\":10000},{\"trade\":1,\"equity\":10001.875,\"pnl\":1.875},{\"trade\":2,\"equity\":10000.75,\"pnl\":-1.125}],\"exitBreakdown\":[{\"reason\":\"synthetic_close\",\"count\":2,\"pnl\":0.75,\"color\":\"#665E45\"}],\"trades\":[{\"id\":1,\"tradeId\":\"synthetic-B\",\"entryTime\":\"2026-01-06T00:00:00.000Z\",\"exitTime\":\"2026-01-06T00:01:00.000Z\",\"date\":\"2026-01-06\",\"direction\":\"long\",\"positionEffect\":\"close_long\",\"entry\":100,\"exit\":102,\"pnl\":1.875,\"pnlPct\":1.875,\"fees\":0.125,\"sizeUsd\":100,\"rawPnlDollars\":2,\"entryOrderFeeDollars\":0.0625,\"entryFeeDollars\":0.0625,\"exitFeeDollars\":0.0625,\"entryOrderQuantity\":1,\"entryOrderQuantityUnit\":\"shares\",\"remainingOrderQuantityBeforeExit\":1,\"remainingOrderQuantityUnit\":\"shares\",\"exitOrderQuantity\":1,\"exitOrderQuantityUnit\":\"shares\",\"closedOrderQuantity\":1,\"quantityUnit\":\"shares\",\"entryFeeQuantity\":1,\"exitFeeQuantity\":1,\"isPartialClose\":false,\"partialFraction\":null,\"symbol\":\"SYNTH-B\",\"brokerId\":null,\"accountId\":null,\"accountIdSource\":null,\"assetClass\":null,\"executionMode\":\"backtest\",\"timeframe\":\"1m\",\"scopeKey\":null,\"scopeKeyVersion\":null,\"scopeComplete\":null,\"frozenExitPolicyHash\":null,\"strategy\":\"SYNTHETIC_TIME_ONLY\",\"confidence\":50,\"exitReason\":\"synthetic_close\",\"balance\":10001.875,\"holdMins\":1},{\"id\":2,\"tradeId\":\"synthetic-A\",\"entryTime\":\"2026-01-05T23:58:00.000Z\",\"exitTime\":\"2026-01-06T00:02:00.000Z\",\"date\":\"2026-01-05\",\"direction\":\"long\",\"positionEffect\":\"close_long\",\"entry\":100,\"exit\":99,\"pnl\":-1.125,\"pnlPct\":-1.125,\"fees\":0.125,\"sizeUsd\":100,\"rawPnlDollars\":-1,\"entryOrderFeeDollars\":0.0625,\"entryFeeDollars\":0.0625,\"exitFeeDollars\":0.0625,\"entryOrderQuantity\":1,\"entryOrderQuantityUnit\":\"shares\",\"remainingOrderQuantityBeforeExit\":1,\"remainingOrderQuantityUnit\":\"shares\",\"exitOrderQuantity\":1,\"exitOrderQuantityUnit\":\"shares\",\"closedOrderQuantity\":1,\"quantityUnit\":\"shares\",\"entryFeeQuantity\":1,\"exitFeeQuantity\":1,\"isPartialClose\":false,\"partialFraction\":null,\"symbol\":\"SYNTH-A\",\"brokerId\":null,\"accountId\":null,\"accountIdSource\":null,\"assetClass\":null,\"executionMode\":\"backtest\",\"timeframe\":\"1m\",\"scopeKey\":null,\"scopeKeyVersion\":null,\"scopeComplete\":null,\"frozenExitPolicyHash\":null,\"strategy\":\"SYNTHETIC_TIME_ONLY\",\"confidence\":50,\"exitReason\":\"synthetic_close\",\"balance\":10000.75,\"holdMins\":4}]}"
+        ]
+      ],
+      "importOperations": [
+        {
+          "method": "getItem",
+          "key": "ogz-run-list"
+        },
+        {
+          "method": "getItem",
+          "key": "ogz-run-list"
+        },
+        {
+          "method": "setItem",
+          "key": "ogz-run-list",
+          "value": "[{\"key\":\"run:1909267080000\",\"name\":\"OGZPrime Backtest\",\"date\":\"2030-07-02T23:58:00.000Z\",\"trades\":2,\"pf\":1.6666666666666667,\"pnl\":0.75}]"
+        },
+        {
+          "method": "setItem",
+          "key": "run:1909267080000",
+          "value": "{\"source\":\"OGZPrime Backtest\",\"summary\":{\"strategyName\":\"SYNTHETIC_TIME_ONLY\",\"startDate\":\"2026-01-06\",\"endDate\":\"2026-01-05\",\"startBalance\":10000,\"finalBalance\":10000.75,\"netPnL\":0.75,\"netPnLPct\":0.0075,\"totalTrades\":2,\"winners\":1,\"losers\":1,\"winRate\":50,\"profitFactor\":1.6666666666666667,\"avgWin\":1.875,\"avgLoss\":-1.125,\"maxDrawdownPct\":0.011247891020433668,\"losingStreak\":1,\"winningStreak\":1,\"totalFees\":0.25},\"equityCurve\":[{\"trade\":0,\"equity\":10000},{\"trade\":1,\"equity\":10001.875,\"pnl\":1.875},{\"trade\":2,\"equity\":10000.75,\"pnl\":-1.125}],\"exitBreakdown\":[{\"reason\":\"synthetic_close\",\"count\":2,\"pnl\":0.75,\"color\":\"#665E45\"}],\"trades\":[{\"id\":1,\"tradeId\":\"synthetic-B\",\"entryTime\":\"2026-01-06T00:00:00.000Z\",\"exitTime\":\"2026-01-06T00:01:00.000Z\",\"date\":\"2026-01-06\",\"direction\":\"long\",\"positionEffect\":\"close_long\",\"entry\":100,\"exit\":102,\"pnl\":1.875,\"pnlPct\":1.875,\"fees\":0.125,\"sizeUsd\":100,\"rawPnlDollars\":2,\"entryOrderFeeDollars\":0.0625,\"entryFeeDollars\":0.0625,\"exitFeeDollars\":0.0625,\"entryOrderQuantity\":1,\"entryOrderQuantityUnit\":\"shares\",\"remainingOrderQuantityBeforeExit\":1,\"remainingOrderQuantityUnit\":\"shares\",\"exitOrderQuantity\":1,\"exitOrderQuantityUnit\":\"shares\",\"closedOrderQuantity\":1,\"quantityUnit\":\"shares\",\"entryFeeQuantity\":1,\"exitFeeQuantity\":1,\"isPartialClose\":false,\"partialFraction\":null,\"symbol\":\"SYNTH-B\",\"brokerId\":null,\"accountId\":null,\"accountIdSource\":null,\"assetClass\":null,\"executionMode\":\"backtest\",\"timeframe\":\"1m\",\"scopeKey\":null,\"scopeKeyVersion\":null,\"scopeComplete\":null,\"frozenExitPolicyHash\":null,\"strategy\":\"SYNTHETIC_TIME_ONLY\",\"confidence\":50,\"exitReason\":\"synthetic_close\",\"balance\":10001.875,\"holdMins\":1},{\"id\":2,\"tradeId\":\"synthetic-A\",\"entryTime\":\"2026-01-05T23:58:00.000Z\",\"exitTime\":\"2026-01-06T00:02:00.000Z\",\"date\":\"2026-01-05\",\"direction\":\"long\",\"positionEffect\":\"close_long\",\"entry\":100,\"exit\":99,\"pnl\":-1.125,\"pnlPct\":-1.125,\"fees\":0.125,\"sizeUsd\":100,\"rawPnlDollars\":-1,\"entryOrderFeeDollars\":0.0625,\"entryFeeDollars\":0.0625,\"exitFeeDollars\":0.0625,\"entryOrderQuantity\":1,\"entryOrderQuantityUnit\":\"shares\",\"remainingOrderQuantityBeforeExit\":1,\"remainingOrderQuantityUnit\":\"shares\",\"exitOrderQuantity\":1,\"exitOrderQuantityUnit\":\"shares\",\"closedOrderQuantity\":1,\"quantityUnit\":\"shares\",\"entryFeeQuantity\":1,\"exitFeeQuantity\":1,\"isPartialClose\":false,\"partialFraction\":null,\"symbol\":\"SYNTH-A\",\"brokerId\":null,\"accountId\":null,\"accountIdSource\":null,\"assetClass\":null,\"executionMode\":\"backtest\",\"timeframe\":\"1m\",\"scopeKey\":null,\"scopeKeyVersion\":null,\"scopeComplete\":null,\"frozenExitPolicyHash\":null,\"strategy\":\"SYNTHETIC_TIME_ONLY\",\"confidence\":50,\"exitReason\":\"synthetic_close\",\"balance\":10000.75,\"holdMins\":4}]}"
+        }
+      ],
+      "reopenOperations": [
+        {
+          "method": "getItem",
+          "key": "ogz-run-list"
+        },
+        {
+          "method": "getItem",
+          "key": "run:1909267080000"
+        }
+      ],
+      "readerCalls": [
+        {
+          "name": "native-close-order.csv",
+          "sha256": "ac0dbb1c4a72f094cc948768abca7d3bcc4383b7b9bedce7080584db4107d2c2",
+          "bytes": 1525
+        }
+      ]
+    },
+    {
+      "name": "matrix-no-historical-range",
+      "format": "matrix",
+      "inputSha256": "d25683eb2ff3e0aa3b7843c13ce04cfe53089f0b87ef679c5ccb866a1d8e8a1a",
+      "inputBytes": 583,
+      "parsed": {
+        "format": "matrix",
+        "headers": [
+          "strategy",
+          "configurationname",
+          "timeframe",
+          "lockedstoploss",
+          "stoplosspercent",
+          "tierlabel",
+          "tier1target",
+          "tier2target",
+          "tier3target",
+          "confidence",
+          "netpnl",
+          "trades",
+          "winrate",
+          "maxdrawdown",
+          "profitfactor",
+          "expectancy",
+          "avgwin",
+          "avgloss",
+          "fees",
+          "elapsed",
+          "coveragemode",
+          "datasetsha256",
+          "configurationnamemeaning",
+          "lockedstoplossmeaning",
+          "stoplossmeaning"
+        ],
+        "rows": [
+          {
+            "strategy": "SYNTHETIC_MATRIX",
+            "configurationname": "synthetic-time-only",
+            "timeframe": "1m",
+            "lockedstoploss": "0.8",
+            "stoplosspercent": "1.5",
+            "tierlabel": "default",
+            "tier1target": "",
+            "tier2target": "",
+            "tier3target": "",
+            "confidence": "0.25",
+            "netpnl": "0.75",
+            "trades": "2",
+            "winrate": "50",
+            "maxdrawdown": "0.01125",
+            "profitfactor": "1.6666666666666667",
+            "expectancy": "0.375",
+            "avgwin": "1.875",
+            "avgloss": "1.125",
+            "fees": "0.25",
+            "elapsed": "7.5",
+            "coveragemode": "single_stream",
+            "datasetsha256": "synthetic-reference-not-verified",
+            "configurationnamemeaning": "generated_trial_request",
+            "lockedstoplossmeaning": "canonical_baseline_magnitude",
+            "stoplossmeaning": "strategy_configuration_magnitude_before_trade_contract"
+          }
+        ]
+      },
+      "imported": {
+        "data": {
+          "source": "Matrix Sweep · SYNTHETIC_MATRIX",
+          "isMatrix": true,
+          "summary": {
+            "strategyName": "SYNTHETIC_MATRIX",
+            "startDate": "—",
+            "endDate": "—",
+            "startBalance": 0,
+            "finalBalance": 0,
+            "netPnL": 0.75,
+            "netPnLPct": 0,
+            "totalTrades": 2,
+            "winners": 1,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": 1.6666666666666667,
+            "avgWin": 1.875,
+            "avgLoss": 1.125,
+            "maxDrawdownPct": 0.01125,
+            "losingStreak": 0,
+            "winningStreak": 0,
+            "totalFees": 0,
+            "configCount": 1,
+            "bestNetPnl": 0.75,
+            "bestStrategy": "SYNTHETIC_MATRIX",
+            "bestParams": "Generated trial synthetic-time-only · TF 1m · Configured stop magnitude (before final trade contract) 1.5% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 25% · Coverage mode (supplied): single_stream · Dataset receipt SHA-256 (supplied reference): synthetic-reference-not-verified",
+            "worstNetPnl": 0.75,
+            "avgProfitFactor": 1.6666666666666667,
+            "profitableConfigs": 1
+          },
+          "configs": [
+            {
+              "rank": 1,
+              "strategy": "SYNTHETIC_MATRIX",
+              "parameterFormat": "native",
+              "configurationName": "synthetic-time-only",
+              "timeframe": "1m",
+              "stopLossPercent": 1.5,
+              "lockedStopLoss": 0.8,
+              "tierLabel": "default",
+              "tier1Target": null,
+              "tier2Target": null,
+              "tier3Target": null,
+              "stopLoss": null,
+              "takeProfit": null,
+              "confidence": 0.25,
+              "netPnl": 0.75,
+              "trades": 2,
+              "winRate": 50,
+              "maxDrawdown": 0.01125,
+              "profitFactor": 1.6666666666666667,
+              "expectancy": 0.375,
+              "avgWin": 1.875,
+              "avgLoss": 1.125,
+              "fees": 0.25,
+              "elapsed": 7.5,
+              "coverageMode": "single_stream",
+              "datasetSha256": "synthetic-reference-not-verified",
+              "configurationNameMeaning": "generated_trial_request",
+              "lockedStopLossMeaning": "canonical_baseline_magnitude",
+              "stopLossMeaning": "strategy_configuration_magnitude_before_trade_contract"
+            }
+          ],
+          "trades": [],
+          "equityCurve": [],
+          "exitBreakdown": []
+        },
+        "headerText": "1 configs",
+        "footerText": "2030-07-02 23:58",
+        "tableHtml": "<div class=\"panel\"><div class=\"panel-title\">Parameter Leaderboard · Sorted by Net P&L</div>\n        <div style=\"overflow-x:auto\"><table>\n          <thead><tr>\n            <th>#</th><th>Strategy</th><th>Parameters</th>\n            <th>Net P&L</th><th>Trades</th><th>Win %</th><th>PF</th><th>Max DD</th><th>Expectancy</th>\n          </tr></thead>\n          <tbody><tr>\n          <td style=\"color:#665E45\">1</td>\n          <td style=\"color:#FFB800;font-weight:600\">SYNTHETIC_MATRIX</td>\n          <td class=\"mono\" style=\"color:#998F6E\">Generated trial synthetic-time-only · TF 1m · Configured stop magnitude (before final trade contract) 1.5% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 25% · Coverage mode (supplied): single_stream · Dataset receipt SHA-256 (supplied reference): synthetic-reference-not-verified</td>\n          <td class=\"mono\" style=\"color:#00E676;font-weight:600\">+$0.75</td>\n          <td class=\"mono\" style=\"color:#D4C9A8\">2</td>\n          <td class=\"mono\" style=\"color:#00E676\">50.0%</td>\n          <td class=\"mono\" style=\"color:#00E676\">1.67</td>\n          <td class=\"mono\" style=\"color:#998F6E\">0.01%</td>\n          <td class=\"mono\" style=\"color:#00E676\">0.38</td>\n        </tr></tbody>\n        </table></div>\n        <div class=\"pagination\">\n          <span class=\"page-info\">1–1 of 1 configs</span>\n          <div class=\"page-btns\">\n            <button class=\"page-btn\" data-page=\"0\">←</button>\n            <button class=\"page-btn\" data-page=\"0\">→</button>\n          </div>\n        </div>\n      </div>",
+        "tableRows": [
+          {
+            "html": "<tr>\n          <td style=\"color:#665E45\">1</td>\n          <td style=\"color:#FFB800;font-weight:600\">SYNTHETIC_MATRIX</td>\n          <td class=\"mono\" style=\"color:#998F6E\">Generated trial synthetic-time-only · TF 1m · Configured stop magnitude (before final trade contract) 1.5% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 25% · Coverage mode (supplied): single_stream · Dataset receipt SHA-256 (supplied reference): synthetic-reference-not-verified</td>\n          <td class=\"mono\" style=\"color:#00E676;font-weight:600\">+$0.75</td>\n          <td class=\"mono\" style=\"color:#D4C9A8\">2</td>\n          <td class=\"mono\" style=\"color:#00E676\">50.0%</td>\n          <td class=\"mono\" style=\"color:#00E676\">1.67</td>\n          <td class=\"mono\" style=\"color:#998F6E\">0.01%</td>\n          <td class=\"mono\" style=\"color:#00E676\">0.38</td>\n        </tr>",
+            "cells": [
+              "1",
+              "SYNTHETIC_MATRIX",
+              "Generated trial synthetic-time-only · TF 1m · Configured stop magnitude (before final trade contract) 1.5% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 25% · Coverage mode (supplied): single_stream · Dataset receipt SHA-256 (supplied reference): synthetic-reference-not-verified",
+              "+$0.75",
+              "2",
+              "50.0%",
+              "1.67",
+              "0.01%",
+              "0.38"
+            ]
+          }
+        ],
+        "savedListHtml": "",
+        "savedListDates": [],
+        "metricsHtml": "\n          <div class=\"metric-card\"><div class=\"metric-label\">Best Net P&L</div><div class=\"metric-value mono\" style=\"color:#00E676\">+$0.75</div><div class=\"metric-sub\">SYNTHETIC_MATRIX</div></div>\n          <div class=\"metric-card\"><div class=\"metric-label\">Best PF</div><div class=\"metric-value mono\" style=\"color:#00E676\">1.67</div><div class=\"metric-sub\">top config</div></div>\n          <div class=\"metric-card\"><div class=\"metric-label\">Configs Tested</div><div class=\"metric-value mono\" style=\"color:#FFB800\">1</div><div class=\"metric-sub\">1 profitable</div></div>\n          <div class=\"metric-card\"><div class=\"metric-label\">Best Max DD</div><div class=\"metric-value mono\" style=\"color:#FF2D2D\">0.01%</div><div class=\"metric-sub\">of top config</div></div>\n          <div class=\"metric-card\"><div class=\"metric-label\">Total Trades</div><div class=\"metric-value mono\" style=\"color:#998F6E\">2</div><div class=\"metric-sub\">across sweep</div></div>\n          <div class=\"metric-card\"><div class=\"metric-label\">Avg PF</div><div class=\"metric-value mono\" style=\"color:#00E676\">1.67</div><div class=\"metric-sub\">sweep-wide</div></div>\n        ",
+        "overviewHtml": "<div class=\"overview-grid\">\n        <div class=\"panel\"><div class=\"panel-title\">Top 10 Configs · Net P&L</div><svg viewBox=\"0 0 800 240\" style=\"width:100%;height:auto\">\n          <line x1=\"60\" y1=\"200\" x2=\"780\" y2=\"200\" stroke=\"#665E45\" stroke-dasharray=\"2,3\"/>\n          <text x=\"52\" y=\"204\" text-anchor=\"end\" fill=\"#665E45\" font-size=\"9\">$0</text>\n          <rect x=\"63\" y=\"20\" width=\"714\" height=\"180\" fill=\"#00E676\" opacity=\"0.8\"/>\n            <text x=\"420\" y=\"214\" text-anchor=\"middle\" fill=\"#665E45\" font-size=\"9\" font-family=\"'JetBrains Mono', monospace\">#1</text>\n        </svg></div>\n        <div class=\"side-panels\">\n          <div class=\"panel\"><div class=\"panel-title\">Best measured generated trial</div>\n            <div style=\"font-size:13px;color:#FFB800;font-weight:600;margin-bottom:4px\">SYNTHETIC_MATRIX</div>\n            <div style=\"font-size:11px;color:#998F6E;font-family:'JetBrains Mono',monospace;margin-bottom:8px\">Generated trial synthetic-time-only · TF 1m · Configured stop magnitude (before final trade contract) 1.5% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 25% · Coverage mode (supplied): single_stream · Dataset receipt SHA-256 (supplied reference): synthetic-reference-not-verified</div>\n            <div class=\"streaks-grid\">\n              <div><div class=\"streak-label\">Net P&L</div><div class=\"streak-value mono\" style=\"color:#00E676\">+$0.75</div></div>\n              <div><div class=\"streak-label\">PF</div><div class=\"streak-value mono\" style=\"color:#FFB800\">1.67</div></div>\n              <div><div class=\"streak-label\">Max DD</div><div class=\"streak-value mono\" style=\"color:#FF2D2D\">0.01%</div></div>\n            </div>\n          </div>\n          <div class=\"panel\"><div class=\"panel-title\">Top 10 Leaderboard</div><div class=\"tier-row\">\n        <span style=\"color:#998F6E\">#1 · <span style=\"color:#FFB800\">SYNTHETIC_MATRIX</span> · Generated trial synthetic-time-only · TF 1m · Configured stop magnitude (before final trade contract) 1.5% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 25% · Coverage mode (supplied): single_stream · Dataset receipt SHA-256 (supplied reference): synthetic-reference-not-verified</span>\n        <span class=\"mono\" style=\"color:#00E676;font-weight:600\">+$0.75</span>\n      </div></div>\n        </div>\n      </div>",
+        "formatInfoText": "",
+        "formatInfoHtml": "Detected: <span style=\"color:#FFB800\">matrix</span> · 1 rows · 25 columns"
+      },
+      "laterRender": {
+        "data": {
+          "source": "Matrix Sweep · SYNTHETIC_MATRIX",
+          "isMatrix": true,
+          "summary": {
+            "strategyName": "SYNTHETIC_MATRIX",
+            "startDate": "—",
+            "endDate": "—",
+            "startBalance": 0,
+            "finalBalance": 0,
+            "netPnL": 0.75,
+            "netPnLPct": 0,
+            "totalTrades": 2,
+            "winners": 1,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": 1.6666666666666667,
+            "avgWin": 1.875,
+            "avgLoss": 1.125,
+            "maxDrawdownPct": 0.01125,
+            "losingStreak": 0,
+            "winningStreak": 0,
+            "totalFees": 0,
+            "configCount": 1,
+            "bestNetPnl": 0.75,
+            "bestStrategy": "SYNTHETIC_MATRIX",
+            "bestParams": "Generated trial synthetic-time-only · TF 1m · Configured stop magnitude (before final trade contract) 1.5% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 25% · Coverage mode (supplied): single_stream · Dataset receipt SHA-256 (supplied reference): synthetic-reference-not-verified",
+            "worstNetPnl": 0.75,
+            "avgProfitFactor": 1.6666666666666667,
+            "profitableConfigs": 1
+          },
+          "configs": [
+            {
+              "rank": 1,
+              "strategy": "SYNTHETIC_MATRIX",
+              "parameterFormat": "native",
+              "configurationName": "synthetic-time-only",
+              "timeframe": "1m",
+              "stopLossPercent": 1.5,
+              "lockedStopLoss": 0.8,
+              "tierLabel": "default",
+              "tier1Target": null,
+              "tier2Target": null,
+              "tier3Target": null,
+              "stopLoss": null,
+              "takeProfit": null,
+              "confidence": 0.25,
+              "netPnl": 0.75,
+              "trades": 2,
+              "winRate": 50,
+              "maxDrawdown": 0.01125,
+              "profitFactor": 1.6666666666666667,
+              "expectancy": 0.375,
+              "avgWin": 1.875,
+              "avgLoss": 1.125,
+              "fees": 0.25,
+              "elapsed": 7.5,
+              "coverageMode": "single_stream",
+              "datasetSha256": "synthetic-reference-not-verified",
+              "configurationNameMeaning": "generated_trial_request",
+              "lockedStopLossMeaning": "canonical_baseline_magnitude",
+              "stopLossMeaning": "strategy_configuration_magnitude_before_trade_contract"
+            }
+          ],
+          "trades": [],
+          "equityCurve": [],
+          "exitBreakdown": []
+        },
+        "headerText": "1 configs",
+        "footerText": "2030-07-03 00:02",
+        "tableHtml": "<div class=\"panel\"><div class=\"panel-title\">Parameter Leaderboard · Sorted by Net P&L</div>\n        <div style=\"overflow-x:auto\"><table>\n          <thead><tr>\n            <th>#</th><th>Strategy</th><th>Parameters</th>\n            <th>Net P&L</th><th>Trades</th><th>Win %</th><th>PF</th><th>Max DD</th><th>Expectancy</th>\n          </tr></thead>\n          <tbody><tr>\n          <td style=\"color:#665E45\">1</td>\n          <td style=\"color:#FFB800;font-weight:600\">SYNTHETIC_MATRIX</td>\n          <td class=\"mono\" style=\"color:#998F6E\">Generated trial synthetic-time-only · TF 1m · Configured stop magnitude (before final trade contract) 1.5% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 25% · Coverage mode (supplied): single_stream · Dataset receipt SHA-256 (supplied reference): synthetic-reference-not-verified</td>\n          <td class=\"mono\" style=\"color:#00E676;font-weight:600\">+$0.75</td>\n          <td class=\"mono\" style=\"color:#D4C9A8\">2</td>\n          <td class=\"mono\" style=\"color:#00E676\">50.0%</td>\n          <td class=\"mono\" style=\"color:#00E676\">1.67</td>\n          <td class=\"mono\" style=\"color:#998F6E\">0.01%</td>\n          <td class=\"mono\" style=\"color:#00E676\">0.38</td>\n        </tr></tbody>\n        </table></div>\n        <div class=\"pagination\">\n          <span class=\"page-info\">1–1 of 1 configs</span>\n          <div class=\"page-btns\">\n            <button class=\"page-btn\" data-page=\"0\">←</button>\n            <button class=\"page-btn\" data-page=\"0\">→</button>\n          </div>\n        </div>\n      </div>",
+        "tableRows": [
+          {
+            "html": "<tr>\n          <td style=\"color:#665E45\">1</td>\n          <td style=\"color:#FFB800;font-weight:600\">SYNTHETIC_MATRIX</td>\n          <td class=\"mono\" style=\"color:#998F6E\">Generated trial synthetic-time-only · TF 1m · Configured stop magnitude (before final trade contract) 1.5% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 25% · Coverage mode (supplied): single_stream · Dataset receipt SHA-256 (supplied reference): synthetic-reference-not-verified</td>\n          <td class=\"mono\" style=\"color:#00E676;font-weight:600\">+$0.75</td>\n          <td class=\"mono\" style=\"color:#D4C9A8\">2</td>\n          <td class=\"mono\" style=\"color:#00E676\">50.0%</td>\n          <td class=\"mono\" style=\"color:#00E676\">1.67</td>\n          <td class=\"mono\" style=\"color:#998F6E\">0.01%</td>\n          <td class=\"mono\" style=\"color:#00E676\">0.38</td>\n        </tr>",
+            "cells": [
+              "1",
+              "SYNTHETIC_MATRIX",
+              "Generated trial synthetic-time-only · TF 1m · Configured stop magnitude (before final trade contract) 1.5% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 25% · Coverage mode (supplied): single_stream · Dataset receipt SHA-256 (supplied reference): synthetic-reference-not-verified",
+              "+$0.75",
+              "2",
+              "50.0%",
+              "1.67",
+              "0.01%",
+              "0.38"
+            ]
+          }
+        ],
+        "savedListHtml": "",
+        "savedListDates": [],
+        "metricsHtml": "\n          <div class=\"metric-card\"><div class=\"metric-label\">Best Net P&L</div><div class=\"metric-value mono\" style=\"color:#00E676\">+$0.75</div><div class=\"metric-sub\">SYNTHETIC_MATRIX</div></div>\n          <div class=\"metric-card\"><div class=\"metric-label\">Best PF</div><div class=\"metric-value mono\" style=\"color:#00E676\">1.67</div><div class=\"metric-sub\">top config</div></div>\n          <div class=\"metric-card\"><div class=\"metric-label\">Configs Tested</div><div class=\"metric-value mono\" style=\"color:#FFB800\">1</div><div class=\"metric-sub\">1 profitable</div></div>\n          <div class=\"metric-card\"><div class=\"metric-label\">Best Max DD</div><div class=\"metric-value mono\" style=\"color:#FF2D2D\">0.01%</div><div class=\"metric-sub\">of top config</div></div>\n          <div class=\"metric-card\"><div class=\"metric-label\">Total Trades</div><div class=\"metric-value mono\" style=\"color:#998F6E\">2</div><div class=\"metric-sub\">across sweep</div></div>\n          <div class=\"metric-card\"><div class=\"metric-label\">Avg PF</div><div class=\"metric-value mono\" style=\"color:#00E676\">1.67</div><div class=\"metric-sub\">sweep-wide</div></div>\n        ",
+        "overviewHtml": "<div class=\"overview-grid\">\n        <div class=\"panel\"><div class=\"panel-title\">Top 10 Configs · Net P&L</div><svg viewBox=\"0 0 800 240\" style=\"width:100%;height:auto\">\n          <line x1=\"60\" y1=\"200\" x2=\"780\" y2=\"200\" stroke=\"#665E45\" stroke-dasharray=\"2,3\"/>\n          <text x=\"52\" y=\"204\" text-anchor=\"end\" fill=\"#665E45\" font-size=\"9\">$0</text>\n          <rect x=\"63\" y=\"20\" width=\"714\" height=\"180\" fill=\"#00E676\" opacity=\"0.8\"/>\n            <text x=\"420\" y=\"214\" text-anchor=\"middle\" fill=\"#665E45\" font-size=\"9\" font-family=\"'JetBrains Mono', monospace\">#1</text>\n        </svg></div>\n        <div class=\"side-panels\">\n          <div class=\"panel\"><div class=\"panel-title\">Best measured generated trial</div>\n            <div style=\"font-size:13px;color:#FFB800;font-weight:600;margin-bottom:4px\">SYNTHETIC_MATRIX</div>\n            <div style=\"font-size:11px;color:#998F6E;font-family:'JetBrains Mono',monospace;margin-bottom:8px\">Generated trial synthetic-time-only · TF 1m · Configured stop magnitude (before final trade contract) 1.5% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 25% · Coverage mode (supplied): single_stream · Dataset receipt SHA-256 (supplied reference): synthetic-reference-not-verified</div>\n            <div class=\"streaks-grid\">\n              <div><div class=\"streak-label\">Net P&L</div><div class=\"streak-value mono\" style=\"color:#00E676\">+$0.75</div></div>\n              <div><div class=\"streak-label\">PF</div><div class=\"streak-value mono\" style=\"color:#FFB800\">1.67</div></div>\n              <div><div class=\"streak-label\">Max DD</div><div class=\"streak-value mono\" style=\"color:#FF2D2D\">0.01%</div></div>\n            </div>\n          </div>\n          <div class=\"panel\"><div class=\"panel-title\">Top 10 Leaderboard</div><div class=\"tier-row\">\n        <span style=\"color:#998F6E\">#1 · <span style=\"color:#FFB800\">SYNTHETIC_MATRIX</span> · Generated trial synthetic-time-only · TF 1m · Configured stop magnitude (before final trade contract) 1.5% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 25% · Coverage mode (supplied): single_stream · Dataset receipt SHA-256 (supplied reference): synthetic-reference-not-verified</span>\n        <span class=\"mono\" style=\"color:#00E676;font-weight:600\">+$0.75</span>\n      </div></div>\n        </div>\n      </div>",
+        "formatInfoText": "",
+        "formatInfoHtml": "Detected: <span style=\"color:#FFB800\">matrix</span> · 1 rows · 25 columns"
+      },
+      "listBeforeReopen": {
+        "data": null,
+        "headerText": "",
+        "footerText": "",
+        "tableHtml": "",
+        "tableRows": [],
+        "savedListHtml": "\n        <div class=\"run-item\" data-key=\"run:1909267080000\">\n          <div><span class=\"run-name\">Matrix Sweep · SYNTHETIC_MATRIX</span><span class=\"run-date\">7/2/2030</span></div>\n          <div class=\"run-stats mono\">\n            <span style=\"color:#998F6E\">2 trades</span>\n            <span style=\"color:#00E676\">PF 1.67</span>\n            <span style=\"color:#00E676\">+$0.75</span>\n            <button class=\"run-delete\" data-key=\"run:1909267080000\">×</button>\n          </div>\n        </div>\n      ",
+        "savedListDates": [
+          "7/2/2030"
+        ],
+        "metricsHtml": "",
+        "overviewHtml": "",
+        "formatInfoText": "",
+        "formatInfoHtml": ""
+      },
+      "reopened": {
+        "data": {
+          "source": "Matrix Sweep · SYNTHETIC_MATRIX",
+          "isMatrix": true,
+          "summary": {
+            "strategyName": "SYNTHETIC_MATRIX",
+            "startDate": "—",
+            "endDate": "—",
+            "startBalance": 0,
+            "finalBalance": 0,
+            "netPnL": 0.75,
+            "netPnLPct": 0,
+            "totalTrades": 2,
+            "winners": 1,
+            "losers": 0,
+            "winRate": 100,
+            "profitFactor": 1.6666666666666667,
+            "avgWin": 1.875,
+            "avgLoss": 1.125,
+            "maxDrawdownPct": 0.01125,
+            "losingStreak": 0,
+            "winningStreak": 0,
+            "totalFees": 0,
+            "configCount": 1,
+            "bestNetPnl": 0.75,
+            "bestStrategy": "SYNTHETIC_MATRIX",
+            "bestParams": "Generated trial synthetic-time-only · TF 1m · Configured stop magnitude (before final trade contract) 1.5% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 25% · Coverage mode (supplied): single_stream · Dataset receipt SHA-256 (supplied reference): synthetic-reference-not-verified",
+            "worstNetPnl": 0.75,
+            "avgProfitFactor": 1.6666666666666667,
+            "profitableConfigs": 1
+          },
+          "configs": [
+            {
+              "rank": 1,
+              "strategy": "SYNTHETIC_MATRIX",
+              "parameterFormat": "native",
+              "configurationName": "synthetic-time-only",
+              "timeframe": "1m",
+              "stopLossPercent": 1.5,
+              "lockedStopLoss": 0.8,
+              "tierLabel": "default",
+              "tier1Target": null,
+              "tier2Target": null,
+              "tier3Target": null,
+              "stopLoss": null,
+              "takeProfit": null,
+              "confidence": 0.25,
+              "netPnl": 0.75,
+              "trades": 2,
+              "winRate": 50,
+              "maxDrawdown": 0.01125,
+              "profitFactor": 1.6666666666666667,
+              "expectancy": 0.375,
+              "avgWin": 1.875,
+              "avgLoss": 1.125,
+              "fees": 0.25,
+              "elapsed": 7.5,
+              "coverageMode": "single_stream",
+              "datasetSha256": "synthetic-reference-not-verified",
+              "configurationNameMeaning": "generated_trial_request",
+              "lockedStopLossMeaning": "canonical_baseline_magnitude",
+              "stopLossMeaning": "strategy_configuration_magnitude_before_trade_contract"
+            }
+          ],
+          "trades": [],
+          "equityCurve": [],
+          "exitBreakdown": []
+        },
+        "headerText": "1 configs",
+        "footerText": "2030-07-03 00:02",
+        "tableHtml": "<div class=\"panel\"><div class=\"panel-title\">Parameter Leaderboard · Sorted by Net P&L</div>\n        <div style=\"overflow-x:auto\"><table>\n          <thead><tr>\n            <th>#</th><th>Strategy</th><th>Parameters</th>\n            <th>Net P&L</th><th>Trades</th><th>Win %</th><th>PF</th><th>Max DD</th><th>Expectancy</th>\n          </tr></thead>\n          <tbody><tr>\n          <td style=\"color:#665E45\">1</td>\n          <td style=\"color:#FFB800;font-weight:600\">SYNTHETIC_MATRIX</td>\n          <td class=\"mono\" style=\"color:#998F6E\">Generated trial synthetic-time-only · TF 1m · Configured stop magnitude (before final trade contract) 1.5% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 25% · Coverage mode (supplied): single_stream · Dataset receipt SHA-256 (supplied reference): synthetic-reference-not-verified</td>\n          <td class=\"mono\" style=\"color:#00E676;font-weight:600\">+$0.75</td>\n          <td class=\"mono\" style=\"color:#D4C9A8\">2</td>\n          <td class=\"mono\" style=\"color:#00E676\">50.0%</td>\n          <td class=\"mono\" style=\"color:#00E676\">1.67</td>\n          <td class=\"mono\" style=\"color:#998F6E\">0.01%</td>\n          <td class=\"mono\" style=\"color:#00E676\">0.38</td>\n        </tr></tbody>\n        </table></div>\n        <div class=\"pagination\">\n          <span class=\"page-info\">1–1 of 1 configs</span>\n          <div class=\"page-btns\">\n            <button class=\"page-btn\" data-page=\"0\">←</button>\n            <button class=\"page-btn\" data-page=\"0\">→</button>\n          </div>\n        </div>\n      </div>",
+        "tableRows": [
+          {
+            "html": "<tr>\n          <td style=\"color:#665E45\">1</td>\n          <td style=\"color:#FFB800;font-weight:600\">SYNTHETIC_MATRIX</td>\n          <td class=\"mono\" style=\"color:#998F6E\">Generated trial synthetic-time-only · TF 1m · Configured stop magnitude (before final trade contract) 1.5% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 25% · Coverage mode (supplied): single_stream · Dataset receipt SHA-256 (supplied reference): synthetic-reference-not-verified</td>\n          <td class=\"mono\" style=\"color:#00E676;font-weight:600\">+$0.75</td>\n          <td class=\"mono\" style=\"color:#D4C9A8\">2</td>\n          <td class=\"mono\" style=\"color:#00E676\">50.0%</td>\n          <td class=\"mono\" style=\"color:#00E676\">1.67</td>\n          <td class=\"mono\" style=\"color:#998F6E\">0.01%</td>\n          <td class=\"mono\" style=\"color:#00E676\">0.38</td>\n        </tr>",
+            "cells": [
+              "1",
+              "SYNTHETIC_MATRIX",
+              "Generated trial synthetic-time-only · TF 1m · Configured stop magnitude (before final trade contract) 1.5% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 25% · Coverage mode (supplied): single_stream · Dataset receipt SHA-256 (supplied reference): synthetic-reference-not-verified",
+              "+$0.75",
+              "2",
+              "50.0%",
+              "1.67",
+              "0.01%",
+              "0.38"
+            ]
+          }
+        ],
+        "savedListHtml": "\n        <div class=\"run-item\" data-key=\"run:1909267080000\">\n          <div><span class=\"run-name\">Matrix Sweep · SYNTHETIC_MATRIX</span><span class=\"run-date\">7/2/2030</span></div>\n          <div class=\"run-stats mono\">\n            <span style=\"color:#998F6E\">2 trades</span>\n            <span style=\"color:#00E676\">PF 1.67</span>\n            <span style=\"color:#00E676\">+$0.75</span>\n            <button class=\"run-delete\" data-key=\"run:1909267080000\">×</button>\n          </div>\n        </div>\n      ",
+        "savedListDates": [
+          "7/2/2030"
+        ],
+        "metricsHtml": "\n          <div class=\"metric-card\"><div class=\"metric-label\">Best Net P&L</div><div class=\"metric-value mono\" style=\"color:#00E676\">+$0.75</div><div class=\"metric-sub\">SYNTHETIC_MATRIX</div></div>\n          <div class=\"metric-card\"><div class=\"metric-label\">Best PF</div><div class=\"metric-value mono\" style=\"color:#00E676\">1.67</div><div class=\"metric-sub\">top config</div></div>\n          <div class=\"metric-card\"><div class=\"metric-label\">Configs Tested</div><div class=\"metric-value mono\" style=\"color:#FFB800\">1</div><div class=\"metric-sub\">1 profitable</div></div>\n          <div class=\"metric-card\"><div class=\"metric-label\">Best Max DD</div><div class=\"metric-value mono\" style=\"color:#FF2D2D\">0.01%</div><div class=\"metric-sub\">of top config</div></div>\n          <div class=\"metric-card\"><div class=\"metric-label\">Total Trades</div><div class=\"metric-value mono\" style=\"color:#998F6E\">2</div><div class=\"metric-sub\">across sweep</div></div>\n          <div class=\"metric-card\"><div class=\"metric-label\">Avg PF</div><div class=\"metric-value mono\" style=\"color:#00E676\">1.67</div><div class=\"metric-sub\">sweep-wide</div></div>\n        ",
+        "overviewHtml": "<div class=\"overview-grid\">\n        <div class=\"panel\"><div class=\"panel-title\">Top 10 Configs · Net P&L</div><svg viewBox=\"0 0 800 240\" style=\"width:100%;height:auto\">\n          <line x1=\"60\" y1=\"200\" x2=\"780\" y2=\"200\" stroke=\"#665E45\" stroke-dasharray=\"2,3\"/>\n          <text x=\"52\" y=\"204\" text-anchor=\"end\" fill=\"#665E45\" font-size=\"9\">$0</text>\n          <rect x=\"63\" y=\"20\" width=\"714\" height=\"180\" fill=\"#00E676\" opacity=\"0.8\"/>\n            <text x=\"420\" y=\"214\" text-anchor=\"middle\" fill=\"#665E45\" font-size=\"9\" font-family=\"'JetBrains Mono', monospace\">#1</text>\n        </svg></div>\n        <div class=\"side-panels\">\n          <div class=\"panel\"><div class=\"panel-title\">Best measured generated trial</div>\n            <div style=\"font-size:13px;color:#FFB800;font-weight:600;margin-bottom:4px\">SYNTHETIC_MATRIX</div>\n            <div style=\"font-size:11px;color:#998F6E;font-family:'JetBrains Mono',monospace;margin-bottom:8px\">Generated trial synthetic-time-only · TF 1m · Configured stop magnitude (before final trade contract) 1.5% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 25% · Coverage mode (supplied): single_stream · Dataset receipt SHA-256 (supplied reference): synthetic-reference-not-verified</div>\n            <div class=\"streaks-grid\">\n              <div><div class=\"streak-label\">Net P&L</div><div class=\"streak-value mono\" style=\"color:#00E676\">+$0.75</div></div>\n              <div><div class=\"streak-label\">PF</div><div class=\"streak-value mono\" style=\"color:#FFB800\">1.67</div></div>\n              <div><div class=\"streak-label\">Max DD</div><div class=\"streak-value mono\" style=\"color:#FF2D2D\">0.01%</div></div>\n            </div>\n          </div>\n          <div class=\"panel\"><div class=\"panel-title\">Top 10 Leaderboard</div><div class=\"tier-row\">\n        <span style=\"color:#998F6E\">#1 · <span style=\"color:#FFB800\">SYNTHETIC_MATRIX</span> · Generated trial synthetic-time-only · TF 1m · Configured stop magnitude (before final trade contract) 1.5% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 25% · Coverage mode (supplied): single_stream · Dataset receipt SHA-256 (supplied reference): synthetic-reference-not-verified</span>\n        <span class=\"mono\" style=\"color:#00E676;font-weight:600\">+$0.75</span>\n      </div></div>\n        </div>\n      </div>",
+        "formatInfoText": "",
+        "formatInfoHtml": ""
+      },
+      "savedJson": "{\"source\":\"Matrix Sweep · SYNTHETIC_MATRIX\",\"isMatrix\":true,\"summary\":{\"strategyName\":\"SYNTHETIC_MATRIX\",\"startDate\":\"—\",\"endDate\":\"—\",\"startBalance\":0,\"finalBalance\":0,\"netPnL\":0.75,\"netPnLPct\":0,\"totalTrades\":2,\"winners\":1,\"losers\":0,\"winRate\":100,\"profitFactor\":1.6666666666666667,\"avgWin\":1.875,\"avgLoss\":1.125,\"maxDrawdownPct\":0.01125,\"losingStreak\":0,\"winningStreak\":0,\"totalFees\":0,\"configCount\":1,\"bestNetPnl\":0.75,\"bestStrategy\":\"SYNTHETIC_MATRIX\",\"bestParams\":\"Generated trial synthetic-time-only · TF 1m · Configured stop magnitude (before final trade contract) 1.5% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 25% · Coverage mode (supplied): single_stream · Dataset receipt SHA-256 (supplied reference): synthetic-reference-not-verified\",\"worstNetPnl\":0.75,\"avgProfitFactor\":1.6666666666666667,\"profitableConfigs\":1},\"configs\":[{\"rank\":1,\"strategy\":\"SYNTHETIC_MATRIX\",\"parameterFormat\":\"native\",\"configurationName\":\"synthetic-time-only\",\"timeframe\":\"1m\",\"stopLossPercent\":1.5,\"lockedStopLoss\":0.8,\"tierLabel\":\"default\",\"tier1Target\":null,\"tier2Target\":null,\"tier3Target\":null,\"stopLoss\":null,\"takeProfit\":null,\"confidence\":0.25,\"netPnl\":0.75,\"trades\":2,\"winRate\":50,\"maxDrawdown\":0.01125,\"profitFactor\":1.6666666666666667,\"expectancy\":0.375,\"avgWin\":1.875,\"avgLoss\":1.125,\"fees\":0.25,\"elapsed\":7.5,\"coverageMode\":\"single_stream\",\"datasetSha256\":\"synthetic-reference-not-verified\",\"configurationNameMeaning\":\"generated_trial_request\",\"lockedStopLossMeaning\":\"canonical_baseline_magnitude\",\"stopLossMeaning\":\"strategy_configuration_magnitude_before_trade_contract\"}],\"trades\":[],\"equityCurve\":[],\"exitBreakdown\":[]}",
+      "savedRunList": [
+        {
+          "key": "run:1909267080000",
+          "name": "Matrix Sweep · SYNTHETIC_MATRIX",
+          "date": "2030-07-02T23:58:00.000Z",
+          "trades": 2,
+          "pf": 1.6666666666666667,
+          "pnl": 0.75
+        }
+      ],
+      "storedEntries": [
+        [
+          "ogz-run-list",
+          "[{\"key\":\"run:1909267080000\",\"name\":\"Matrix Sweep · SYNTHETIC_MATRIX\",\"date\":\"2030-07-02T23:58:00.000Z\",\"trades\":2,\"pf\":1.6666666666666667,\"pnl\":0.75}]"
+        ],
+        [
+          "run:1909267080000",
+          "{\"source\":\"Matrix Sweep · SYNTHETIC_MATRIX\",\"isMatrix\":true,\"summary\":{\"strategyName\":\"SYNTHETIC_MATRIX\",\"startDate\":\"—\",\"endDate\":\"—\",\"startBalance\":0,\"finalBalance\":0,\"netPnL\":0.75,\"netPnLPct\":0,\"totalTrades\":2,\"winners\":1,\"losers\":0,\"winRate\":100,\"profitFactor\":1.6666666666666667,\"avgWin\":1.875,\"avgLoss\":1.125,\"maxDrawdownPct\":0.01125,\"losingStreak\":0,\"winningStreak\":0,\"totalFees\":0,\"configCount\":1,\"bestNetPnl\":0.75,\"bestStrategy\":\"SYNTHETIC_MATRIX\",\"bestParams\":\"Generated trial synthetic-time-only · TF 1m · Configured stop magnitude (before final trade contract) 1.5% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 25% · Coverage mode (supplied): single_stream · Dataset receipt SHA-256 (supplied reference): synthetic-reference-not-verified\",\"worstNetPnl\":0.75,\"avgProfitFactor\":1.6666666666666667,\"profitableConfigs\":1},\"configs\":[{\"rank\":1,\"strategy\":\"SYNTHETIC_MATRIX\",\"parameterFormat\":\"native\",\"configurationName\":\"synthetic-time-only\",\"timeframe\":\"1m\",\"stopLossPercent\":1.5,\"lockedStopLoss\":0.8,\"tierLabel\":\"default\",\"tier1Target\":null,\"tier2Target\":null,\"tier3Target\":null,\"stopLoss\":null,\"takeProfit\":null,\"confidence\":0.25,\"netPnl\":0.75,\"trades\":2,\"winRate\":50,\"maxDrawdown\":0.01125,\"profitFactor\":1.6666666666666667,\"expectancy\":0.375,\"avgWin\":1.875,\"avgLoss\":1.125,\"fees\":0.25,\"elapsed\":7.5,\"coverageMode\":\"single_stream\",\"datasetSha256\":\"synthetic-reference-not-verified\",\"configurationNameMeaning\":\"generated_trial_request\",\"lockedStopLossMeaning\":\"canonical_baseline_magnitude\",\"stopLossMeaning\":\"strategy_configuration_magnitude_before_trade_contract\"}],\"trades\":[],\"equityCurve\":[],\"exitBreakdown\":[]}"
+        ]
+      ],
+      "importOperations": [
+        {
+          "method": "getItem",
+          "key": "ogz-run-list"
+        },
+        {
+          "method": "getItem",
+          "key": "ogz-run-list"
+        },
+        {
+          "method": "setItem",
+          "key": "ogz-run-list",
+          "value": "[{\"key\":\"run:1909267080000\",\"name\":\"Matrix Sweep · SYNTHETIC_MATRIX\",\"date\":\"2030-07-02T23:58:00.000Z\",\"trades\":2,\"pf\":1.6666666666666667,\"pnl\":0.75}]"
+        },
+        {
+          "method": "setItem",
+          "key": "run:1909267080000",
+          "value": "{\"source\":\"Matrix Sweep · SYNTHETIC_MATRIX\",\"isMatrix\":true,\"summary\":{\"strategyName\":\"SYNTHETIC_MATRIX\",\"startDate\":\"—\",\"endDate\":\"—\",\"startBalance\":0,\"finalBalance\":0,\"netPnL\":0.75,\"netPnLPct\":0,\"totalTrades\":2,\"winners\":1,\"losers\":0,\"winRate\":100,\"profitFactor\":1.6666666666666667,\"avgWin\":1.875,\"avgLoss\":1.125,\"maxDrawdownPct\":0.01125,\"losingStreak\":0,\"winningStreak\":0,\"totalFees\":0,\"configCount\":1,\"bestNetPnl\":0.75,\"bestStrategy\":\"SYNTHETIC_MATRIX\",\"bestParams\":\"Generated trial synthetic-time-only · TF 1m · Configured stop magnitude (before final trade contract) 1.5% · Canonical stop baseline magnitude 0.8% · Tiers default (N/A / N/A / N/A) · conf 25% · Coverage mode (supplied): single_stream · Dataset receipt SHA-256 (supplied reference): synthetic-reference-not-verified\",\"worstNetPnl\":0.75,\"avgProfitFactor\":1.6666666666666667,\"profitableConfigs\":1},\"configs\":[{\"rank\":1,\"strategy\":\"SYNTHETIC_MATRIX\",\"parameterFormat\":\"native\",\"configurationName\":\"synthetic-time-only\",\"timeframe\":\"1m\",\"stopLossPercent\":1.5,\"lockedStopLoss\":0.8,\"tierLabel\":\"default\",\"tier1Target\":null,\"tier2Target\":null,\"tier3Target\":null,\"stopLoss\":null,\"takeProfit\":null,\"confidence\":0.25,\"netPnl\":0.75,\"trades\":2,\"winRate\":50,\"maxDrawdown\":0.01125,\"profitFactor\":1.6666666666666667,\"expectancy\":0.375,\"avgWin\":1.875,\"avgLoss\":1.125,\"fees\":0.25,\"elapsed\":7.5,\"coverageMode\":\"single_stream\",\"datasetSha256\":\"synthetic-reference-not-verified\",\"configurationNameMeaning\":\"generated_trial_request\",\"lockedStopLossMeaning\":\"canonical_baseline_magnitude\",\"stopLossMeaning\":\"strategy_configuration_magnitude_before_trade_contract\"}],\"trades\":[],\"equityCurve\":[],\"exitBreakdown\":[]}"
+        }
+      ],
+      "reopenOperations": [
+        {
+          "method": "getItem",
+          "key": "ogz-run-list"
+        },
+        {
+          "method": "getItem",
+          "key": "run:1909267080000"
+        }
+      ],
+      "readerCalls": [
+        {
+          "name": "matrix-no-historical-range.csv",
+          "sha256": "d25683eb2ff3e0aa3b7843c13ce04cfe53089f0b87ef679c5ccb866a1d8e8a1a",
+          "bytes": 583
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "two synthetic inputs used the actual callback and identical data survived persistence/reopen",
+    "footer follows advancing render clock while saved-list date remains save time",
+    "native close order is retained; entry-day header reverses while exact exit instants and money survive",
+    "Matrix retains timeframe and elapsed duration without inventing historical dates"
+  ],
+  "failure": null,
+  "plannedChildExit": 0,
+  "identities": {
+    "sourcePin": "b77314d3ec0580a7da39f93feb90e893385a90f1",
+    "pagePath": "public/command-center.html",
+    "pageSha256": "59f558de51f91c7b8e7e831bb248809f0a71da9f03b5ccc2224076fc77081e24",
+    "pageBytes": 53353,
+    "pageGitBlob": "49f3801d99e48718142a37315eebceded8efcf02",
+    "inputCarrierSha256": "4a97071316beb135324ee859adbd537f367245269de4b8ff4b9a4013b31dc51f",
+    "cases": [
+      {
+        "name": "native-close-order",
+        "sha256": "ac0dbb1c4a72f094cc948768abca7d3bcc4383b7b9bedce7080584db4107d2c2",
+        "bytes": 1525
+      },
+      {
+        "name": "matrix-no-historical-range",
+        "sha256": "d25683eb2ff3e0aa3b7843c13ce04cfe53089f0b87ef679c5ccb866a1d8e8a1a",
+        "bytes": 583
+      }
+    ],
+    "launcherSha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+    "executionOwnership": "Only fixtures/pinned-page.html inline script is executed. Concurrent working public/command-center.html copied by the required launcher is not read or evaluated by this diagnostic.",
+    "isolationGuardSha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee"
+  },
+  "loaded": {
+    "pageSha256": "59f558de51f91c7b8e7e831bb248809f0a71da9f03b5ccc2224076fc77081e24",
+    "inlineSha256": "d62cffa7b5ac2a266bc925dd99888ba05275543b9217db894bcb5749a5047d2d",
+    "node": "v22.22.1",
+    "locale": {
+      "locale": "en-US",
+      "calendar": "gregory",
+      "numberingSystem": "latn",
+      "timeZone": "America/New_York",
+      "year": "numeric",
+      "month": "numeric",
+      "day": "numeric"
+    }
+  },
+  "clock": {
+    "importIso": "2030-07-02T23:58:00.000Z",
+    "reopenIso": "2030-07-03T00:02:00.000Z"
+  }
+}

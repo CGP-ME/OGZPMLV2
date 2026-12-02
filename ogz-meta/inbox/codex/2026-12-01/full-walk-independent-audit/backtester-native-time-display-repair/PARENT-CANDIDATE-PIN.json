@@ -1,0 +1,10 @@
+{
+  "pinnedAtUtc": "2026-12-02T01:41:28.069439+00:00",
+  "base": "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+  "candidateTree": "795e3139b9266865bd490fd9c112ff9fde80f664",
+  "sourcePath": "public/command-center.html",
+  "sha256": "d9f6c44150424b170daa51b916c9e9e786b3f5def725b98fecfb2e11073278bb",
+  "sourceRevision": "SOURCE-MANIFEST-02.json",
+  "sourceOnlyStaged": true,
+  "scope": "Native entry-date bounds and date meaning labels; financial values and trade order unchanged."
+}

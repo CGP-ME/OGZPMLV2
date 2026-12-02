@@ -1,0 +1,24 @@
+{
+  "finishedUtc": "2026-12-02T01:51:37.996667+00:00",
+  "launcherExit": 0,
+  "sourceAfter": {
+    "path": "public/command-center.html",
+    "sha256": "d9f6c44150424b170daa51b916c9e9e786b3f5def725b98fecfb2e11073278bb",
+    "bytes": 58401
+  },
+  "stdout": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/runs/date-display-01/stdout.log",
+    "sha256": "b2749d84a43d964b4f231a5ea787b9c4220cccca651acb1d4e3fcd709b928061",
+    "bytes": 203188
+  },
+  "stderr": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/runs/date-display-01/stderr.log",
+    "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e",
+    "bytes": 94
+  },
+  "actualChildExit": 0,
+  "observationCount": 20,
+  "completedCheckCount": 41,
+  "failure": null,
+  "sourceUnchangedDuringRun": true
+}

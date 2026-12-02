@@ -1,0 +1,35 @@
+{
+  "checkedAtUtc": "2026-12-02T02:08:12.135740+00:00",
+  "baseCommit": "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+  "sourceTree": "795e3139b9266865bd490fd9c112ff9fde80f664",
+  "pageSha256": "d9f6c44150424b170daa51b916c9e9e786b3f5def725b98fecfb2e11073278bb",
+  "authorFreezeSha256": "956ac0f63b7d243e779eda13836f8514832c22b70936a122641de82ccb44cf79",
+  "authorMembersVerified": 19,
+  "earlierDiagnosisMembersVerified": 13,
+  "independentSourceMembersVerified": 3,
+  "independentEvidenceStatus": "Bounded delivery supported; no material contradiction or delivery blocker.",
+  "rawPayloadMatchesSavedObservations": true,
+  "blobHashesVerified": 47,
+  "callbackStepsReconciled": 60,
+  "postStartupStorageOperationsReconciled": 60,
+  "startupReads": 20,
+  "pairedDataComparisons": 10,
+  "allowedDataChanges": "New native summary startDate/endDate only; saved records unchanged.",
+  "readBoundary": "Complete source patches, diagnostic and browser harness, capture, proof plan and author results. Complete raw JSON parsed and all blob hashes/storage operations/data comparisons reconciled programmatically; meaningful displayed header/footer fields inspected. No graphical browser execution.",
+  "inheritedSourceHashesUnchanged": 19,
+  "inheritedWorkingChangelogTailSha256": "2f7c94972bcff87dc0233b36f99eb3b971e11522e5f16d7d97ef906322bebf99",
+  "reviewBoundary": "Independent source review frozen before new author evidence; returning reviewer disclosed its earlier timestamp observation. Final evidence review is separate.",
+  "runtimeActions": false,
+  "servedVersionVerified": false,
+  "independentEvidenceMembersVerified": 3,
+  "independentEvidenceFreezeSha256": "b3c026675cb3738ab04a065773504fdf22cd032f2c9fe7e4a7e0ffd3aa173815",
+  "independentVerdictRead": "Complete FINAL-VERDICT and evidence manifest read; all three frozen members verified.",
+  "diffCheck": {
+    "allContentExceptTwoImmutableRawPatches": 0,
+    "rawPatchContextWhitespace": "Full diff check reported the ordinary single-space blank-context marker at lines 8,45,76 of each preserved .patch. Verified exact bytes; not production trailing whitespace. Raw evidence remains unchanged.",
+    "excludedPaths": [
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/candidate.patch",
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display-repair/implementation/candidate-02.patch"
+    ]
+  }
+}

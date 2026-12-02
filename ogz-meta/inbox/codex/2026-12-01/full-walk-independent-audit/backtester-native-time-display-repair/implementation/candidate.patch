@@ -1,0 +1,95 @@
+diff --git a/public/command-center.html b/public/command-center.html
+index f5b2fec3..a2148959 100644
+--- a/public/command-center.html
++++ b/public/command-center.html
+@@ -520,8 +520,26 @@
+       return buildMetrics(trades, 'Imported Strategy');
+     }
+ 
++    function nativeEntryDateBounds(trades) {
++      if (!Array.isArray(trades) || !trades.length) return null;
++      let earliest = Infinity, latest = -Infinity;
++      for (const trade of trades) {
++        // Native imports already normalize entryTime; no raw CSV date is interpreted here.
++        if (typeof trade.entryTime !== 'string' || !trade.entryTime) return null;
++        const instant = new Date(trade.entryTime).getTime();
++        if (!Number.isFinite(instant)) return null;
++        earliest = Math.min(earliest, instant);
++        latest = Math.max(latest, instant);
++      }
++      return {
++        startDate: new Date(earliest).toISOString().slice(0, 10),
++        endDate: new Date(latest).toISOString().slice(0, 10),
++      };
++    }
++
+     function buildMetrics(trades, source) {
+       if (!trades.length) return null;
++      const entryDates = source === 'OGZPrime Backtest' ? nativeEntryDateBounds(trades) : null;
+       const winners = trades.filter(t => t.pnl > 0), losers = trades.filter(t => t.pnl <= 0);
+       const grossW = winners.reduce((s, t) => s + t.pnl, 0);
+       const grossL = Math.abs(losers.reduce((s, t) => s + t.pnl, 0));
+@@ -559,7 +577,8 @@
+         source,
+         summary: {
+           strategyName: [...new Set(trades.map(t => t.strategy))].join(', '),
+-          startDate: trades[0].date, endDate: trades[trades.length - 1].date,
++          startDate: entryDates ? entryDates.startDate : trades[0].date,
++          endDate: entryDates ? entryDates.endDate : trades[trades.length - 1].date,
+           startBalance: startBal, finalBalance: endBal,
+           netPnL: totalPnl, netPnLPct: startBal > 0 ? (totalPnl / startBal) * 100 : 0,
+           totalTrades: trades.length, winners: winners.length, losers: losers.length,
+@@ -729,7 +748,7 @@
+       </div>`;
+     }
+ 
+-    function renderTrades(trades, page) {
++    function renderTrades(trades, page, dateLabel = 'Date') {
+       const pp = 20, tp = Math.ceil(trades.length / pp), sl = trades.slice(page * pp, (page + 1) * pp);
+       const rows = sl.map(t => `<tr>
+         <td style="color:${C.textDim}">${t.id}</td>
+@@ -742,7 +761,7 @@
+         <td style="color:${C.textDim}">${t.confidence > 0 ? t.confidence.toFixed(0) + '%' : ''}</td>
+       </tr>`).join('');
+       return `<div class="panel"><div style="overflow-x:auto"><table>
+-        <thead><tr><th>#</th><th>Date</th><th>Dir</th><th>Entry</th><th>Exit</th><th>P&L</th><th>Exit</th><th>Conf</th></tr></thead>
++        <thead><tr><th>#</th><th>${dateLabel}</th><th>Dir</th><th>Entry</th><th>Exit</th><th>P&L</th><th>Exit</th><th>Conf</th></tr></thead>
+         <tbody>${rows}</tbody>
+       </table></div>
+       <div class="pagination"><span class="page-info">${page * pp + 1}–${Math.min((page + 1) * pp, trades.length)} of ${trades.length}</span>
+@@ -781,12 +800,15 @@
+       document.getElementById('dashboard').style.display = 'block';
+       const { summary: s } = data;
+       const isMatrix = !!data.isMatrix;
++      const isNative = !isMatrix && data.source === 'OGZPrime Backtest';
++      const entryDates = isNative ? nativeEntryDateBounds(data.trades) : null;
+       document.getElementById('source').textContent = data.source;
+       document.getElementById('strategy').textContent = s.strategyName;
+       document.getElementById('date-range').textContent = isMatrix
+         ? `${s.configCount} configs`
+-        : `${s.startDate} → ${s.endDate}`;
+-      document.getElementById('timestamp').textContent = new Date().toISOString().slice(0, 16).replace('T', ' ');
++        : entryDates ? `Entry dates (UTC): ${entryDates.startDate} → ${entryDates.endDate}`
++        : `${isNative ? 'Stored dates: ' : ''}${s.startDate} → ${s.endDate}`;
++      document.getElementById('timestamp').textContent = `Viewed (UTC): ${new Date().toISOString().slice(0, 16).replace('T', ' ')}`;
+       document.getElementById('metrics').innerHTML = renderMetrics(s, isMatrix);
+ 
+       // Relabel the middle tab for matrix sweeps ("Trades" → "Configs")
+@@ -808,7 +830,7 @@
+       if (tab === 'trades') {
+         document.getElementById('tab-trades').innerHTML = isMatrix
+           ? renderMatrixLeaderboard(data, tradePage)
+-          : renderTrades(data.trades, tradePage);
++          : renderTrades(data.trades, tradePage, isNative ? (entryDates ? 'Entry date (UTC)' : 'Date (as stored)') : 'Date');
+       }
+       if (tab === 'analysis' && !isMatrix) {
+         document.getElementById('tab-analysis').innerHTML = renderAnalysis(data.trades);
+@@ -864,7 +886,7 @@
+       let html;
+       try { html = runs.map(r => `
+         <div class="run-item" data-key="${r.key}">
+-          <div><span class="run-name">${r.name}</span><span class="run-date">${new Date(r.date).toLocaleDateString()}</span></div>
++          <div><span class="run-name">${r.name}</span><span class="run-date">Saved (local date): ${new Date(r.date).toLocaleDateString()}</span></div>
+           <div class="run-stats mono">
+             <span style="color:${C.textMid}">${r.trades} trades</span>
+             <span style="color:${profitFactorColor(r.pf, 1)}">PF ${formatProfitFactor(r.pf)}</span>

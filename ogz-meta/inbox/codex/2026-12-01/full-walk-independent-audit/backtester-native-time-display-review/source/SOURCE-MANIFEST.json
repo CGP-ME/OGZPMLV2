@@ -1,0 +1,344 @@
+{
+  "recordedUtc": "2026-12-02T01:48:09.664Z",
+  "recordedAuthor": "Independent agent B (pine_complete_b)",
+  "phase": "Source-only first conclusion; author packet unopened and candidate unexecuted",
+  "question": "How does the candidate's native-result date presentation, from imported or saved outcome rows through displayed date labels, fail or cost Trey money in production?",
+  "alignmentContinuity": {
+    "verifiedUtc": "2026-12-02T01:42:11.876270+00:00",
+    "basisPath": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-matrix-csv-provenance-review/ALIGNMENT-CONTINUITY.json",
+    "basisSha256": "6862075d19e6363b6831fa171435ccbb98648b751731f967a348c7dd6576e700",
+    "method": "Fresh identity/count checks; reuse previously completed and parent-verified full/ranged reads only when unchanged. Not fresh full reads.",
+    "documents": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e",
+        "lines": 233,
+        "requiredReadRanges": [
+          [
+            1,
+            233
+          ]
+        ],
+        "matchesAcceptedRead": true
+      },
+      {
+        "path": "ogz-meta/AGENTS.md",
+        "sha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+        "lines": 529,
+        "requiredReadRanges": [
+          [
+            1,
+            529
+          ]
+        ],
+        "matchesAcceptedRead": true
+      },
+      {
+        "path": "ogz-meta/Alignment/README.md",
+        "sha256": "191391b82c7c5711cef7a2e443c64fc4e54b13258b4a7c736af2f82126cb7d15",
+        "lines": 175,
+        "requiredReadRanges": [
+          [
+            1,
+            175
+          ]
+        ],
+        "matchesAcceptedRead": true
+      },
+      {
+        "path": "ogz-meta/Alignment/TREY-DOCTRINE-FABLE-LANE.md",
+        "sha256": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209",
+        "lines": 81,
+        "requiredReadRanges": [
+          [
+            1,
+            81
+          ]
+        ],
+        "matchesAcceptedRead": true
+      },
+      {
+        "path": "ogz-meta/Alignment/TREY-RULINGS.md",
+        "sha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2",
+        "lines": 49,
+        "requiredReadRanges": [
+          [
+            1,
+            49
+          ]
+        ],
+        "matchesAcceptedRead": true
+      },
+      {
+        "path": "trai_brain/mercury-bridge/README.md",
+        "sha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a",
+        "lines": 287,
+        "requiredReadRanges": [
+          [
+            1,
+            287
+          ]
+        ],
+        "matchesAcceptedRead": true
+      },
+      {
+        "path": "mercury.ignore",
+        "sha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840",
+        "lines": 53,
+        "requiredReadRanges": [
+          [
+            1,
+            53
+          ]
+        ],
+        "matchesAcceptedRead": true
+      },
+      {
+        "path": "ogz-meta/ROUTING.md",
+        "sha256": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647",
+        "lines": 24,
+        "requiredReadRanges": [
+          [
+            1,
+            24
+          ]
+        ],
+        "matchesAcceptedRead": true
+      },
+      {
+        "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/ALIGNMENT-DISPATCH.md",
+        "sha256": "f9e19b4fa2fea84547ae963f8303faa5de7466981557cc1c0f6725a3500a4c02",
+        "lines": 57,
+        "requiredReadRanges": [
+          [
+            1,
+            57
+          ]
+        ],
+        "matchesAcceptedRead": true
+      },
+      {
+        "path": "ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md",
+        "sha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+        "lines": 266,
+        "requiredReadRanges": [
+          [
+            1,
+            168
+          ],
+          [
+            234,
+            252
+          ]
+        ],
+        "matchesAcceptedRead": true
+      }
+    ],
+    "allTenUnchanged": true
+  },
+  "operatingConstraints": [
+    "Fourth Shape, producer-first correctness and explicit evidence limits remain binding.",
+    "Full current Mercury usage/rules and canonical exclusions are reused from unchanged accepted reads; independent Astra exception is not Mercury or panel consensus.",
+    "No source/configuration/shared-document/Git mutation, provider/paid-model/runtime/bank/journal/credential/storage access, helper execution, imports, tests or extra agents.",
+    "Read-only Git source; no working production content or author/peer date-repair packets.",
+    "Preserve earlier immutable packets and all inherited changes; write only this assigned source-review lane.",
+    "Required isolated launcher and no-new-Jest rule remain binding if execution is separately released."
+  ],
+  "workspaceBoundary": {
+    "branch": "codex/archive-legacy-env",
+    "head": "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+    "stagedNameStatus": "M\tpublic/command-center.html",
+    "unstagedTrackedPaths": [
+      "CHANGELOG.md",
+      "config/internals.json",
+      "config/settings.json",
+      "core/ExitContractManager.js",
+      "core/OrderExecutor.js",
+      "core/StateManager.js",
+      "core/StrategyOrchestrator.js",
+      "core/TradingLoop.js",
+      "core/dto/DecisionLedgerSchema.js",
+      "foundation/ConfigLoader.js",
+      "modules/DonchianBreakout.js",
+      "modules/EMATrendRetest.js",
+      "modules/PropSafeEMAPullback.js",
+      "modules/RSI2MeanReversion.js",
+      "modules/TimeSeriesMomentum.js",
+      "ogzprime-ssl-server.js",
+      "test/mercury-astra-challenger.test.js",
+      "test/session-router-fail-safe.test.js",
+      "test/trade-replay-capture-contract.test.js",
+      "trai_brain/mercury-bridge/react-loop.js"
+    ],
+    "indexSha256": "6668c2fd1caf562c7f30add5d38e12c970c68ece073582a547e253f788c81c6f",
+    "indexBytes": 1691156,
+    "ownership": "Observed before technical reads. All preexisting changes remain parent/operator/other-agent owned; no authorship inference or untracked-tree enumeration. Only pinned Git content reviewed."
+  },
+  "sourcePin": {
+    "candidate": "795e3139b9266865bd490fd9c112ff9fde80f664",
+    "base": "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+    "changedPaths": [
+      "public/command-center.html"
+    ]
+  },
+  "sources": [
+    {
+      "path": "public/command-center.html",
+      "ref": "795e3139b9266865bd490fd9c112ff9fde80f664",
+      "sha256": "d9f6c44150424b170daa51b916c9e9e786b3f5def725b98fecfb2e11073278bb",
+      "bytes": 58401,
+      "lines": 986,
+      "blob": "0cec8aa15a195d6d49d6feed8734fe7b5df911c0",
+      "unchangedFromBase": false,
+      "readRanges": [
+        [
+          118,
+          624
+        ],
+        [
+          731,
+          986
+        ]
+      ],
+      "method": "Fresh bounded line-numbered git-show read; whole-file identity separately computed."
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "ref": "795e3139b9266865bd490fd9c112ff9fde80f664",
+      "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "bytes": 34825,
+      "lines": 806,
+      "blob": "081ba492a6fc60e44f6f98df5a3ef2a1eb404e44",
+      "unchangedFromBase": true,
+      "readRanges": [
+        [
+          150,
+          175
+        ],
+        [
+          209,
+          280
+        ],
+        [
+          382,
+          419
+        ],
+        [
+          421,
+          560
+        ]
+      ],
+      "method": "Fresh bounded line-numbered git-show read; whole-file identity separately computed."
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "ref": "795e3139b9266865bd490fd9c112ff9fde80f664",
+      "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+      "bytes": 265206,
+      "lines": 5811,
+      "blob": "803ba8006c9256e1fb541d9b6b95d06a5d39df55",
+      "unchangedFromBase": true,
+      "readRanges": [
+        [
+          447,
+          480
+        ],
+        [
+          4680,
+          4740
+        ],
+        [
+          5295,
+          5353
+        ]
+      ],
+      "method": "Fresh bounded line-numbered git-show read; whole-file identity separately computed."
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "ref": "795e3139b9266865bd490fd9c112ff9fde80f664",
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "bytes": 45234,
+      "lines": 830,
+      "blob": "2b59675f4243dacec8d8ae5d0d0dbc1aedd93df5",
+      "unchangedFromBase": true,
+      "readRanges": [
+        [
+          397,
+          432
+        ],
+        [
+          439,
+          548
+        ],
+        [
+          772,
+          790
+        ]
+      ],
+      "method": "Fresh bounded line-numbered git-show read; whole-file identity separately computed."
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "ref": "795e3139b9266865bd490fd9c112ff9fde80f664",
+      "sha256": "351d772933d723ca6c1310562ec465e2874c6ecc55007594e6eee84d06b743bb",
+      "bytes": 61337,
+      "lines": 1356,
+      "blob": "213b0dad99319d9fd16655c5af5f697dd1b47b21",
+      "unchangedFromBase": true,
+      "readRanges": [
+        [
+          1028,
+          1081
+        ]
+      ],
+      "method": "Fresh bounded line-numbered git-show read; whole-file identity separately computed."
+    }
+  ],
+  "basePage": {
+    "ref": "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+    "path": "public/command-center.html",
+    "sha256": "e0e6b8b20071730c77a041409d354d5f178c81375779f5e07d9cbb839a39f64e",
+    "blob": "f5b2fec3e763bcedd053e021294fb5e5ac063e5d",
+    "bytes": 57003,
+    "lines": 964,
+    "readBasis": "Complete 204-line diff and its base-side context; not a full-file reread."
+  },
+  "completeDiff": {
+    "argv": [
+      "git",
+      "diff",
+      "--no-ext-diff",
+      "--no-renames",
+      "--unified=12",
+      "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+      "795e3139b9266865bd490fd9c112ff9fde80f664",
+      "--",
+      "public/command-center.html"
+    ],
+    "sha256": "210fe2f3c129d51a0e9529ac3683c04daa7541d70c90e68b96e42de57e6c191d",
+    "bytes": 11612,
+    "lines": 204,
+    "read": "complete"
+  },
+  "navigation": "Date/timestamp/entryTime/exitTime/render/save/import references were scanned across the pinned page, followed by the declared complete ranges. No prior or author findings used for this navigation.",
+  "coverageLimits": [
+    "Bounded date-presentation contract; full unchanged page CSS/charts and entire trading modules were not read.",
+    "No actual candidate import/render/reopen run, browser layout, locale matrix or storage-schema diagnostic.",
+    "Malformed raw timestamp behavior is unchanged; no new external timestamp/date policy inferred.",
+    "No native strategy campaign, monetary correctness, full backtester or production-runtime acceptance."
+  ],
+  "priorExposure": {
+    "ownSourcePlan": "backtester-native-time-display/preparation/SOURCE-AND-PROOF-PLAN.md",
+    "ownPlanSha256": "aa12d42c1ef586033c468a4e1bb441d371be4ca1ce21ac219b565db3e334f71a",
+    "ownObservationFreeze": "backtester-native-time-display/behavior/FREEZE.json",
+    "ownObservationFreezeSha256": "678951689462e597873d24c49829d8fd75ad3adf90fa9112975ad2ef5dd70f30",
+    "earlierPagePin": "b77314d3ec0580a7da39f93feb90e893385a90f1",
+    "scope": "Returning reviewer authored the earlier synthetic observation and has previous native/Matrix/CSV source-review exposure. No new author proposal/manifest/fixture/results or parent/peer candidate conclusions were read."
+  },
+  "readRecovery": "No source-review tool response was truncated; all declared ranges and the complete diff were available in full.",
+  "targetExecution": false,
+  "authorEvidenceRead": false,
+  "sourceOrGitMutation": false,
+  "whyKept": "Reproducible source/read identity and operational boundary for the independently frozen date-presentation conclusion."
+}

@@ -1,0 +1,55 @@
+{
+  "startedUtc": "2026-12-02T01:19:55.422056+00:00",
+  "cwd": "/opt/ogzprime/OGZPMLV2",
+  "argv": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/fixtures/observe-01.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/fixtures/pinned-page.html",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/fixtures/inputs.json",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/fixtures/identities.json",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/fixtures/observe-01.cjs"
+  ],
+  "timeout": null,
+  "sourcePin": "b77314d3ec0580a7da39f93feb90e893385a90f1",
+  "executedPage": "59f558de51f91c7b8e7e831bb248809f0a71da9f03b5ccc2224076fc77081e24",
+  "sourceOwnership": "Only fixtures/pinned-page.html inline script is executed. Concurrent working public/command-center.html copied by the required launcher is not read or evaluated by this diagnostic.",
+  "fixturesBefore": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/fixtures/observe-01.cjs",
+      "sha256": "0def4969bab3b2a3823fc4f378a954b40556e7e36cbfc93931e23e86418820e2",
+      "bytes": 11253
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/fixtures/pinned-page.html",
+      "sha256": "59f558de51f91c7b8e7e831bb248809f0a71da9f03b5ccc2224076fc77081e24",
+      "bytes": 53353
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/fixtures/inputs.json",
+      "sha256": "4a97071316beb135324ee859adbd537f367245269de4b8ff4b9a4013b31dc51f",
+      "bytes": 6601
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/fixtures/identities.json",
+      "sha256": "5dedee87803f046e94257f6f868da4062460f271b595b3bde9251492a1017a27",
+      "bytes": 1085
+    }
+  ],
+  "launcher": {
+    "path": "scripts/test-isolated.py",
+    "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+    "bytes": 6207
+  },
+  "capture": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-native-time-display/behavior/capture-run.py",
+    "sha256": "31b37c987de35e6d9ee8b2f90da64f4e5162445841c7c8ea4788872ae69198a7",
+    "bytes": 3301
+  }
+}

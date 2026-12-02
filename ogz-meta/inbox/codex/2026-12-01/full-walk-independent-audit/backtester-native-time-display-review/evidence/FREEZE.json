@@ -1,0 +1,33 @@
+{
+  "frozenUtc": "2026-12-02T02:06:19.926166+00:00",
+  "recordedAuthor": "Independent agent B (pine_complete_b)",
+  "phase": "Independent evidence assessment after immutable source conclusion",
+  "candidateTree": "795e3139b9266865bd490fd9c112ff9fde80f664",
+  "base": "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+  "candidatePageSha256": "d9f6c44150424b170daa51b916c9e9e786b3f5def725b98fecfb2e11073278bb",
+  "sourceFreezeSha256": "5d0daad2a921ccd14303474ee77ee85b38a5496c772601dc41b5f702ad988d23",
+  "authorFreezeSha256": "956ac0f63b7d243e779eda13836f8514832c22b70936a122641de82ccb44cf79",
+  "outcome": "Bounded delivery supported; no material contradiction or blocking gap established for the reviewed native date-presentation change.",
+  "memberCount": 3,
+  "members": [
+    {
+      "path": "FINAL-VERDICT.md",
+      "sha256": "988c1711acd8990da56f4265937efe7ac2ff41fee78352445f35540ea067bd18",
+      "bytes": 3445,
+      "lines": 9
+    },
+    {
+      "path": "EVIDENCE-MANIFEST.json",
+      "sha256": "a5c7ba8b6ed7b4fbf53c198144f1a0536721f79718a8ad8957a32a4c07300407",
+      "bytes": 12573,
+      "lines": 215
+    },
+    {
+      "path": "MANIFEST.md",
+      "sha256": "6ca856b0f63911ef311164005de431ab77ed5cd79e8af9f7fe8fc5db5c58e54a",
+      "bytes": 641,
+      "lines": 5
+    }
+  ],
+  "custody": "Additive review evidence only; earlier freezes unchanged. No reviewer execution or source/Git/runtime/provider action. FREEZE.json excludes itself."
+}
