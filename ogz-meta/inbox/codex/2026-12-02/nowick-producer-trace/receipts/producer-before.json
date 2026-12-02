@@ -1,0 +1,1967 @@
+{
+  "sourceHead": "185dda4ad2ae24430f7b4ee1c6e531c0745f6519",
+  "moduleSha256": "d838e1f44cae20a3e98a175bc08c5e95f6b2fa1787e01baa5927c2471bcd341e",
+  "scope": "Synthetic candles through the real NoWick producer; no executor or broker invoked; no stubbed strategy methods",
+  "cases": [
+    {
+      "direction": "long",
+      "formations": 1,
+      "entryRequestCount": 1,
+      "multipliers": [
+        "normal single-entry path"
+      ],
+      "pendingLevelsAfterEmission": 0,
+      "signal": {
+        "direction": "buy",
+        "confidence": 0.7,
+        "entryFanout": [],
+        "entryGroupType": "single",
+        "entryGroupId": null,
+        "entryTriggerClass": "nowick_retrace",
+        "reason": "NoWick bullish imbalance rejection @ 109.00 after 1 candles | trend=uptrend | 1:1 RR",
+        "signalData": {
+          "type": "bullish",
+          "level": 109,
+          "age": 1,
+          "trend": "uptrend",
+          "entryMode": "rejection",
+          "structuralLevel": 103.5,
+          "stopBuffer": 0.1,
+          "risk": 7.799999999999997,
+          "entryPrice": 111.2,
+          "twinSplit": {
+            "active": false
+          }
+        },
+        "overrideLevels": {
+          "stopLoss": 103.4,
+          "takeProfit": 119
+        }
+      },
+      "inputCandles": [
+        {
+          "o": 99.9,
+          "h": 100.5,
+          "l": 99.5,
+          "c": 100.1,
+          "v": 1000,
+          "t": 1735828200000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 102.30000000000001,
+          "h": 102.9,
+          "l": 101.9,
+          "c": 102.5,
+          "v": 1000,
+          "t": 1735829100000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 100.7,
+          "h": 101.3,
+          "l": 100.3,
+          "c": 100.89999999999999,
+          "v": 1000,
+          "t": 1735830000000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 99.10000000000001,
+          "h": 99.7,
+          "l": 98.7,
+          "c": 99.3,
+          "v": 1000,
+          "t": 1735830900000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 101.5,
+          "h": 102.1,
+          "l": 101.1,
+          "c": 101.69999999999999,
+          "v": 1000,
+          "t": 1735831800000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 103.9,
+          "h": 104.5,
+          "l": 103.5,
+          "c": 104.1,
+          "v": 1000,
+          "t": 1735832700000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 102.30000000000001,
+          "h": 102.9,
+          "l": 101.9,
+          "c": 102.5,
+          "v": 1000,
+          "t": 1735833600000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 100.7,
+          "h": 101.3,
+          "l": 100.3,
+          "c": 100.89999999999999,
+          "v": 1000,
+          "t": 1735834500000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 103.10000000000001,
+          "h": 103.7,
+          "l": 102.7,
+          "c": 103.3,
+          "v": 1000,
+          "t": 1735835400000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 105.5,
+          "h": 106.1,
+          "l": 105.1,
+          "c": 105.69999999999999,
+          "v": 1000,
+          "t": 1735836300000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 103.9,
+          "h": 104.5,
+          "l": 103.5,
+          "c": 104.1,
+          "v": 1000,
+          "t": 1735837200000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 102.30000000000001,
+          "h": 102.9,
+          "l": 101.9,
+          "c": 102.5,
+          "v": 1000,
+          "t": 1735838100000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 104.7,
+          "h": 105.3,
+          "l": 104.3,
+          "c": 104.89999999999999,
+          "v": 1000,
+          "t": 1735839000000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 107.10000000000001,
+          "h": 107.7,
+          "l": 106.7,
+          "c": 107.3,
+          "v": 1000,
+          "t": 1735839900000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 105.5,
+          "h": 106.1,
+          "l": 105.1,
+          "c": 105.69999999999999,
+          "v": 1000,
+          "t": 1735840800000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 103.9,
+          "h": 104.5,
+          "l": 103.5,
+          "c": 104.1,
+          "v": 1000,
+          "t": 1735841700000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 106.30000000000001,
+          "h": 106.9,
+          "l": 105.9,
+          "c": 106.5,
+          "v": 1000,
+          "t": 1735842600000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 108.7,
+          "h": 109.3,
+          "l": 108.3,
+          "c": 108.89999999999999,
+          "v": 1000,
+          "t": 1735843500000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 107.10000000000001,
+          "h": 107.7,
+          "l": 106.7,
+          "c": 107.3,
+          "v": 1000,
+          "t": 1735844400000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 105.5,
+          "h": 106.1,
+          "l": 105.1,
+          "c": 105.69999999999999,
+          "v": 1000,
+          "t": 1735845300000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 109,
+          "l": 109,
+          "c": 110,
+          "h": 110.3,
+          "v": 1000,
+          "t": 1735846200000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 111,
+          "h": 112,
+          "l": 108.5,
+          "c": 111.2,
+          "v": 1000,
+          "t": 1735847100000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        }
+      ]
+    },
+    {
+      "direction": "long",
+      "formations": 2,
+      "entryRequestCount": 2,
+      "multipliers": [
+        0.5,
+        0.5
+      ],
+      "pendingLevelsAfterEmission": 0,
+      "signal": {
+        "direction": "buy",
+        "confidence": 0.7,
+        "entryFanout": [
+          {
+            "fanoutIndex": 0,
+            "fanoutCount": 2,
+            "entryGroupType": "twin",
+            "entryGroupId": "bullish:2:3",
+            "direction": "buy",
+            "confidence": 0.7,
+            "sizingMultiplier": 0.5,
+            "reason": "NoWick bullish imbalance rejection @ 110.00 after 1 candles | trend=uptrend | 1:1 RR",
+            "signalData": {
+              "type": "bullish",
+              "level": 110,
+              "age": 1,
+              "trend": "uptrend",
+              "entryMode": "rejection",
+              "structuralLevel": 103.5,
+              "stopBuffer": 0.1,
+              "risk": 8.799999999999997,
+              "entryPrice": 112.2,
+              "twinSplit": {
+                "active": true,
+                "fanoutIndex": 0,
+                "fanoutCount": 2
+              }
+            },
+            "overrideLevels": {
+              "stopLoss": 103.4,
+              "takeProfit": 121
+            }
+          },
+          {
+            "fanoutIndex": 1,
+            "fanoutCount": 2,
+            "entryGroupType": "twin",
+            "entryGroupId": "bullish:2:3",
+            "direction": "buy",
+            "confidence": 0.7,
+            "sizingMultiplier": 0.5,
+            "reason": "NoWick bullish imbalance rejection @ 109.00 after 2 candles | trend=uptrend | 1:1 RR",
+            "signalData": {
+              "type": "bullish",
+              "level": 109,
+              "age": 2,
+              "trend": "uptrend",
+              "entryMode": "rejection",
+              "structuralLevel": 103.5,
+              "stopBuffer": 0.1,
+              "risk": 8.799999999999997,
+              "entryPrice": 112.2,
+              "twinSplit": {
+                "active": true,
+                "fanoutIndex": 1,
+                "fanoutCount": 2
+              }
+            },
+            "overrideLevels": {
+              "stopLoss": 103.4,
+              "takeProfit": 121
+            }
+          }
+        ],
+        "entryGroupType": "twin",
+        "entryGroupId": "bullish:2:3",
+        "entryTriggerClass": "nowick_retrace",
+        "reason": "NoWick bullish imbalance rejection @ 110.00 after 1 candles | trend=uptrend | 1:1 RR",
+        "signalData": {
+          "type": "bullish",
+          "level": 110,
+          "age": 1,
+          "trend": "uptrend",
+          "entryMode": "rejection",
+          "structuralLevel": 103.5,
+          "stopBuffer": 0.1,
+          "risk": 8.799999999999997,
+          "entryPrice": 112.2,
+          "twinSplit": {
+            "active": true,
+            "fanoutCount": 2,
+            "pairedLevels": [
+              {
+                "level": 109,
+                "type": "bullish",
+                "age": 2
+              }
+            ]
+          }
+        },
+        "overrideLevels": {
+          "stopLoss": 103.4,
+          "takeProfit": 121
+        }
+      },
+      "inputCandles": [
+        {
+          "o": 99.9,
+          "h": 100.5,
+          "l": 99.5,
+          "c": 100.1,
+          "v": 1000,
+          "t": 1735828200000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 102.30000000000001,
+          "h": 102.9,
+          "l": 101.9,
+          "c": 102.5,
+          "v": 1000,
+          "t": 1735829100000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 100.7,
+          "h": 101.3,
+          "l": 100.3,
+          "c": 100.89999999999999,
+          "v": 1000,
+          "t": 1735830000000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 99.10000000000001,
+          "h": 99.7,
+          "l": 98.7,
+          "c": 99.3,
+          "v": 1000,
+          "t": 1735830900000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 101.5,
+          "h": 102.1,
+          "l": 101.1,
+          "c": 101.69999999999999,
+          "v": 1000,
+          "t": 1735831800000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 103.9,
+          "h": 104.5,
+          "l": 103.5,
+          "c": 104.1,
+          "v": 1000,
+          "t": 1735832700000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 102.30000000000001,
+          "h": 102.9,
+          "l": 101.9,
+          "c": 102.5,
+          "v": 1000,
+          "t": 1735833600000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 100.7,
+          "h": 101.3,
+          "l": 100.3,
+          "c": 100.89999999999999,
+          "v": 1000,
+          "t": 1735834500000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 103.10000000000001,
+          "h": 103.7,
+          "l": 102.7,
+          "c": 103.3,
+          "v": 1000,
+          "t": 1735835400000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 105.5,
+          "h": 106.1,
+          "l": 105.1,
+          "c": 105.69999999999999,
+          "v": 1000,
+          "t": 1735836300000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 103.9,
+          "h": 104.5,
+          "l": 103.5,
+          "c": 104.1,
+          "v": 1000,
+          "t": 1735837200000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 102.30000000000001,
+          "h": 102.9,
+          "l": 101.9,
+          "c": 102.5,
+          "v": 1000,
+          "t": 1735838100000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 104.7,
+          "h": 105.3,
+          "l": 104.3,
+          "c": 104.89999999999999,
+          "v": 1000,
+          "t": 1735839000000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 107.10000000000001,
+          "h": 107.7,
+          "l": 106.7,
+          "c": 107.3,
+          "v": 1000,
+          "t": 1735839900000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 105.5,
+          "h": 106.1,
+          "l": 105.1,
+          "c": 105.69999999999999,
+          "v": 1000,
+          "t": 1735840800000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 103.9,
+          "h": 104.5,
+          "l": 103.5,
+          "c": 104.1,
+          "v": 1000,
+          "t": 1735841700000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 106.30000000000001,
+          "h": 106.9,
+          "l": 105.9,
+          "c": 106.5,
+          "v": 1000,
+          "t": 1735842600000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 108.7,
+          "h": 109.3,
+          "l": 108.3,
+          "c": 108.89999999999999,
+          "v": 1000,
+          "t": 1735843500000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 107.10000000000001,
+          "h": 107.7,
+          "l": 106.7,
+          "c": 107.3,
+          "v": 1000,
+          "t": 1735844400000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 105.5,
+          "h": 106.1,
+          "l": 105.1,
+          "c": 105.69999999999999,
+          "v": 1000,
+          "t": 1735845300000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 109,
+          "l": 109,
+          "c": 110,
+          "h": 110.3,
+          "v": 1000,
+          "t": 1735846200000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 110,
+          "l": 110,
+          "c": 111,
+          "h": 111.3,
+          "v": 1000,
+          "t": 1735847100000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 112,
+          "h": 113,
+          "l": 108.5,
+          "c": 112.2,
+          "v": 1000,
+          "t": 1735848000000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        }
+      ]
+    },
+    {
+      "direction": "long",
+      "formations": 3,
+      "entryRequestCount": 3,
+      "multipliers": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "pendingLevelsAfterEmission": 0,
+      "signal": {
+        "direction": "buy",
+        "confidence": 0.7,
+        "entryFanout": [
+          {
+            "fanoutIndex": 0,
+            "fanoutCount": 3,
+            "entryGroupType": "twin",
+            "entryGroupId": "bullish:2:3",
+            "direction": "buy",
+            "confidence": 0.7,
+            "sizingMultiplier": 0.5,
+            "reason": "NoWick bullish imbalance rejection @ 111.00 after 1 candles | trend=uptrend | 1:1 RR",
+            "signalData": {
+              "type": "bullish",
+              "level": 111,
+              "age": 1,
+              "trend": "uptrend",
+              "entryMode": "rejection",
+              "structuralLevel": 103.5,
+              "stopBuffer": 0.1,
+              "risk": 9.799999999999997,
+              "entryPrice": 113.2,
+              "twinSplit": {
+                "active": true,
+                "fanoutIndex": 0,
+                "fanoutCount": 3
+              }
+            },
+            "overrideLevels": {
+              "stopLoss": 103.4,
+              "takeProfit": 123
+            }
+          },
+          {
+            "fanoutIndex": 1,
+            "fanoutCount": 3,
+            "entryGroupType": "twin",
+            "entryGroupId": "bullish:2:3",
+            "direction": "buy",
+            "confidence": 0.7,
+            "sizingMultiplier": 0.5,
+            "reason": "NoWick bullish imbalance rejection @ 109.00 after 3 candles | trend=uptrend | 1:1 RR",
+            "signalData": {
+              "type": "bullish",
+              "level": 109,
+              "age": 3,
+              "trend": "uptrend",
+              "entryMode": "rejection",
+              "structuralLevel": 103.5,
+              "stopBuffer": 0.1,
+              "risk": 9.799999999999997,
+              "entryPrice": 113.2,
+              "twinSplit": {
+                "active": true,
+                "fanoutIndex": 1,
+                "fanoutCount": 3
+              }
+            },
+            "overrideLevels": {
+              "stopLoss": 103.4,
+              "takeProfit": 123
+            }
+          },
+          {
+            "fanoutIndex": 2,
+            "fanoutCount": 3,
+            "entryGroupType": "twin",
+            "entryGroupId": "bullish:2:3",
+            "direction": "buy",
+            "confidence": 0.7,
+            "sizingMultiplier": 0.5,
+            "reason": "NoWick bullish imbalance rejection @ 110.00 after 2 candles | trend=uptrend | 1:1 RR",
+            "signalData": {
+              "type": "bullish",
+              "level": 110,
+              "age": 2,
+              "trend": "uptrend",
+              "entryMode": "rejection",
+              "structuralLevel": 103.5,
+              "stopBuffer": 0.1,
+              "risk": 9.799999999999997,
+              "entryPrice": 113.2,
+              "twinSplit": {
+                "active": true,
+                "fanoutIndex": 2,
+                "fanoutCount": 3
+              }
+            },
+            "overrideLevels": {
+              "stopLoss": 103.4,
+              "takeProfit": 123
+            }
+          }
+        ],
+        "entryGroupType": "twin",
+        "entryGroupId": "bullish:2:3",
+        "entryTriggerClass": "nowick_retrace",
+        "reason": "NoWick bullish imbalance rejection @ 111.00 after 1 candles | trend=uptrend | 1:1 RR",
+        "signalData": {
+          "type": "bullish",
+          "level": 111,
+          "age": 1,
+          "trend": "uptrend",
+          "entryMode": "rejection",
+          "structuralLevel": 103.5,
+          "stopBuffer": 0.1,
+          "risk": 9.799999999999997,
+          "entryPrice": 113.2,
+          "twinSplit": {
+            "active": true,
+            "fanoutCount": 3,
+            "pairedLevels": [
+              {
+                "level": 109,
+                "type": "bullish",
+                "age": 3
+              },
+              {
+                "level": 110,
+                "type": "bullish",
+                "age": 2
+              }
+            ]
+          }
+        },
+        "overrideLevels": {
+          "stopLoss": 103.4,
+          "takeProfit": 123
+        }
+      },
+      "inputCandles": [
+        {
+          "o": 99.9,
+          "h": 100.5,
+          "l": 99.5,
+          "c": 100.1,
+          "v": 1000,
+          "t": 1735828200000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 102.30000000000001,
+          "h": 102.9,
+          "l": 101.9,
+          "c": 102.5,
+          "v": 1000,
+          "t": 1735829100000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 100.7,
+          "h": 101.3,
+          "l": 100.3,
+          "c": 100.89999999999999,
+          "v": 1000,
+          "t": 1735830000000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 99.10000000000001,
+          "h": 99.7,
+          "l": 98.7,
+          "c": 99.3,
+          "v": 1000,
+          "t": 1735830900000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 101.5,
+          "h": 102.1,
+          "l": 101.1,
+          "c": 101.69999999999999,
+          "v": 1000,
+          "t": 1735831800000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 103.9,
+          "h": 104.5,
+          "l": 103.5,
+          "c": 104.1,
+          "v": 1000,
+          "t": 1735832700000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 102.30000000000001,
+          "h": 102.9,
+          "l": 101.9,
+          "c": 102.5,
+          "v": 1000,
+          "t": 1735833600000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 100.7,
+          "h": 101.3,
+          "l": 100.3,
+          "c": 100.89999999999999,
+          "v": 1000,
+          "t": 1735834500000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 103.10000000000001,
+          "h": 103.7,
+          "l": 102.7,
+          "c": 103.3,
+          "v": 1000,
+          "t": 1735835400000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 105.5,
+          "h": 106.1,
+          "l": 105.1,
+          "c": 105.69999999999999,
+          "v": 1000,
+          "t": 1735836300000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 103.9,
+          "h": 104.5,
+          "l": 103.5,
+          "c": 104.1,
+          "v": 1000,
+          "t": 1735837200000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 102.30000000000001,
+          "h": 102.9,
+          "l": 101.9,
+          "c": 102.5,
+          "v": 1000,
+          "t": 1735838100000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 104.7,
+          "h": 105.3,
+          "l": 104.3,
+          "c": 104.89999999999999,
+          "v": 1000,
+          "t": 1735839000000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 107.10000000000001,
+          "h": 107.7,
+          "l": 106.7,
+          "c": 107.3,
+          "v": 1000,
+          "t": 1735839900000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 105.5,
+          "h": 106.1,
+          "l": 105.1,
+          "c": 105.69999999999999,
+          "v": 1000,
+          "t": 1735840800000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 103.9,
+          "h": 104.5,
+          "l": 103.5,
+          "c": 104.1,
+          "v": 1000,
+          "t": 1735841700000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 106.30000000000001,
+          "h": 106.9,
+          "l": 105.9,
+          "c": 106.5,
+          "v": 1000,
+          "t": 1735842600000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 108.7,
+          "h": 109.3,
+          "l": 108.3,
+          "c": 108.89999999999999,
+          "v": 1000,
+          "t": 1735843500000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 107.10000000000001,
+          "h": 107.7,
+          "l": 106.7,
+          "c": 107.3,
+          "v": 1000,
+          "t": 1735844400000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 105.5,
+          "h": 106.1,
+          "l": 105.1,
+          "c": 105.69999999999999,
+          "v": 1000,
+          "t": 1735845300000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 109,
+          "l": 109,
+          "c": 110,
+          "h": 110.3,
+          "v": 1000,
+          "t": 1735846200000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 110,
+          "l": 110,
+          "c": 111,
+          "h": 111.3,
+          "v": 1000,
+          "t": 1735847100000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 111,
+          "l": 111,
+          "c": 112,
+          "h": 112.3,
+          "v": 1000,
+          "t": 1735848000000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 113,
+          "h": 114,
+          "l": 108.5,
+          "c": 113.2,
+          "v": 1000,
+          "t": 1735848900000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        }
+      ]
+    },
+    {
+      "direction": "short",
+      "formations": 1,
+      "entryRequestCount": 1,
+      "multipliers": [
+        "normal single-entry path"
+      ],
+      "pendingLevelsAfterEmission": 0,
+      "signal": {
+        "direction": "sell",
+        "confidence": 0.7,
+        "entryFanout": [],
+        "entryGroupType": "single",
+        "entryGroupId": null,
+        "entryTriggerClass": "nowick_retrace",
+        "reason": "NoWick bearish imbalance rejection @ 111.00 after 1 candles | trend=downtrend | 1:1 RR",
+        "signalData": {
+          "type": "bearish",
+          "level": 111,
+          "age": 1,
+          "trend": "downtrend",
+          "entryMode": "rejection",
+          "structuralLevel": 116.5,
+          "stopBuffer": 0.1,
+          "risk": 7.799999999999997,
+          "entryPrice": 108.8,
+          "twinSplit": {
+            "active": false
+          }
+        },
+        "overrideLevels": {
+          "stopLoss": 116.6,
+          "takeProfit": 101
+        }
+      },
+      "inputCandles": [
+        {
+          "o": 120.1,
+          "h": 120.5,
+          "l": 119.5,
+          "c": 119.9,
+          "v": 1000,
+          "t": 1735828200000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 117.69999999999999,
+          "h": 118.1,
+          "l": 117.1,
+          "c": 117.5,
+          "v": 1000,
+          "t": 1735829100000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 119.3,
+          "h": 119.7,
+          "l": 118.7,
+          "c": 119.10000000000001,
+          "v": 1000,
+          "t": 1735830000000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 120.89999999999999,
+          "h": 121.3,
+          "l": 120.3,
+          "c": 120.7,
+          "v": 1000,
+          "t": 1735830900000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 118.5,
+          "h": 118.9,
+          "l": 117.9,
+          "c": 118.30000000000001,
+          "v": 1000,
+          "t": 1735831800000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 116.1,
+          "h": 116.5,
+          "l": 115.5,
+          "c": 115.9,
+          "v": 1000,
+          "t": 1735832700000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 117.69999999999999,
+          "h": 118.1,
+          "l": 117.1,
+          "c": 117.5,
+          "v": 1000,
+          "t": 1735833600000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 119.3,
+          "h": 119.7,
+          "l": 118.7,
+          "c": 119.10000000000001,
+          "v": 1000,
+          "t": 1735834500000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 116.89999999999999,
+          "h": 117.3,
+          "l": 116.3,
+          "c": 116.7,
+          "v": 1000,
+          "t": 1735835400000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 114.5,
+          "h": 114.9,
+          "l": 113.9,
+          "c": 114.30000000000001,
+          "v": 1000,
+          "t": 1735836300000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 116.1,
+          "h": 116.5,
+          "l": 115.5,
+          "c": 115.9,
+          "v": 1000,
+          "t": 1735837200000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 117.69999999999999,
+          "h": 118.1,
+          "l": 117.1,
+          "c": 117.5,
+          "v": 1000,
+          "t": 1735838100000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 115.3,
+          "h": 115.7,
+          "l": 114.7,
+          "c": 115.10000000000001,
+          "v": 1000,
+          "t": 1735839000000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 112.89999999999999,
+          "h": 113.3,
+          "l": 112.3,
+          "c": 112.7,
+          "v": 1000,
+          "t": 1735839900000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 114.5,
+          "h": 114.9,
+          "l": 113.9,
+          "c": 114.30000000000001,
+          "v": 1000,
+          "t": 1735840800000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 116.1,
+          "h": 116.5,
+          "l": 115.5,
+          "c": 115.9,
+          "v": 1000,
+          "t": 1735841700000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 113.69999999999999,
+          "h": 114.1,
+          "l": 113.1,
+          "c": 113.5,
+          "v": 1000,
+          "t": 1735842600000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 111.3,
+          "h": 111.7,
+          "l": 110.7,
+          "c": 111.10000000000001,
+          "v": 1000,
+          "t": 1735843500000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 112.89999999999999,
+          "h": 113.3,
+          "l": 112.3,
+          "c": 112.7,
+          "v": 1000,
+          "t": 1735844400000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 114.5,
+          "h": 114.9,
+          "l": 113.9,
+          "c": 114.30000000000001,
+          "v": 1000,
+          "t": 1735845300000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 111,
+          "h": 111,
+          "l": 109.7,
+          "c": 110,
+          "v": 1000,
+          "t": 1735846200000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 109,
+          "h": 111.5,
+          "l": 108,
+          "c": 108.8,
+          "v": 1000,
+          "t": 1735847100000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        }
+      ]
+    },
+    {
+      "direction": "short",
+      "formations": 2,
+      "entryRequestCount": 2,
+      "multipliers": [
+        0.5,
+        0.5
+      ],
+      "pendingLevelsAfterEmission": 0,
+      "signal": {
+        "direction": "sell",
+        "confidence": 0.7,
+        "entryFanout": [
+          {
+            "fanoutIndex": 0,
+            "fanoutCount": 2,
+            "entryGroupType": "twin",
+            "entryGroupId": "bearish:2:3",
+            "direction": "sell",
+            "confidence": 0.7,
+            "sizingMultiplier": 0.5,
+            "reason": "NoWick bearish imbalance rejection @ 110.00 after 1 candles | trend=downtrend | 1:1 RR",
+            "signalData": {
+              "type": "bearish",
+              "level": 110,
+              "age": 1,
+              "trend": "downtrend",
+              "entryMode": "rejection",
+              "structuralLevel": 116.5,
+              "stopBuffer": 0.1,
+              "risk": 8.799999999999997,
+              "entryPrice": 107.8,
+              "twinSplit": {
+                "active": true,
+                "fanoutIndex": 0,
+                "fanoutCount": 2
+              }
+            },
+            "overrideLevels": {
+              "stopLoss": 116.6,
+              "takeProfit": 99
+            }
+          },
+          {
+            "fanoutIndex": 1,
+            "fanoutCount": 2,
+            "entryGroupType": "twin",
+            "entryGroupId": "bearish:2:3",
+            "direction": "sell",
+            "confidence": 0.7,
+            "sizingMultiplier": 0.5,
+            "reason": "NoWick bearish imbalance rejection @ 111.00 after 2 candles | trend=downtrend | 1:1 RR",
+            "signalData": {
+              "type": "bearish",
+              "level": 111,
+              "age": 2,
+              "trend": "downtrend",
+              "entryMode": "rejection",
+              "structuralLevel": 116.5,
+              "stopBuffer": 0.1,
+              "risk": 8.799999999999997,
+              "entryPrice": 107.8,
+              "twinSplit": {
+                "active": true,
+                "fanoutIndex": 1,
+                "fanoutCount": 2
+              }
+            },
+            "overrideLevels": {
+              "stopLoss": 116.6,
+              "takeProfit": 99
+            }
+          }
+        ],
+        "entryGroupType": "twin",
+        "entryGroupId": "bearish:2:3",
+        "entryTriggerClass": "nowick_retrace",
+        "reason": "NoWick bearish imbalance rejection @ 110.00 after 1 candles | trend=downtrend | 1:1 RR",
+        "signalData": {
+          "type": "bearish",
+          "level": 110,
+          "age": 1,
+          "trend": "downtrend",
+          "entryMode": "rejection",
+          "structuralLevel": 116.5,
+          "stopBuffer": 0.1,
+          "risk": 8.799999999999997,
+          "entryPrice": 107.8,
+          "twinSplit": {
+            "active": true,
+            "fanoutCount": 2,
+            "pairedLevels": [
+              {
+                "level": 111,
+                "type": "bearish",
+                "age": 2
+              }
+            ]
+          }
+        },
+        "overrideLevels": {
+          "stopLoss": 116.6,
+          "takeProfit": 99
+        }
+      },
+      "inputCandles": [
+        {
+          "o": 120.1,
+          "h": 120.5,
+          "l": 119.5,
+          "c": 119.9,
+          "v": 1000,
+          "t": 1735828200000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 117.69999999999999,
+          "h": 118.1,
+          "l": 117.1,
+          "c": 117.5,
+          "v": 1000,
+          "t": 1735829100000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 119.3,
+          "h": 119.7,
+          "l": 118.7,
+          "c": 119.10000000000001,
+          "v": 1000,
+          "t": 1735830000000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 120.89999999999999,
+          "h": 121.3,
+          "l": 120.3,
+          "c": 120.7,
+          "v": 1000,
+          "t": 1735830900000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 118.5,
+          "h": 118.9,
+          "l": 117.9,
+          "c": 118.30000000000001,
+          "v": 1000,
+          "t": 1735831800000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 116.1,
+          "h": 116.5,
+          "l": 115.5,
+          "c": 115.9,
+          "v": 1000,
+          "t": 1735832700000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 117.69999999999999,
+          "h": 118.1,
+          "l": 117.1,
+          "c": 117.5,
+          "v": 1000,
+          "t": 1735833600000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 119.3,
+          "h": 119.7,
+          "l": 118.7,
+          "c": 119.10000000000001,
+          "v": 1000,
+          "t": 1735834500000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 116.89999999999999,
+          "h": 117.3,
+          "l": 116.3,
+          "c": 116.7,
+          "v": 1000,
+          "t": 1735835400000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 114.5,
+          "h": 114.9,
+          "l": 113.9,
+          "c": 114.30000000000001,
+          "v": 1000,
+          "t": 1735836300000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 116.1,
+          "h": 116.5,
+          "l": 115.5,
+          "c": 115.9,
+          "v": 1000,
+          "t": 1735837200000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 117.69999999999999,
+          "h": 118.1,
+          "l": 117.1,
+          "c": 117.5,
+          "v": 1000,
+          "t": 1735838100000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 115.3,
+          "h": 115.7,
+          "l": 114.7,
+          "c": 115.10000000000001,
+          "v": 1000,
+          "t": 1735839000000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 112.89999999999999,
+          "h": 113.3,
+          "l": 112.3,
+          "c": 112.7,
+          "v": 1000,
+          "t": 1735839900000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 114.5,
+          "h": 114.9,
+          "l": 113.9,
+          "c": 114.30000000000001,
+          "v": 1000,
+          "t": 1735840800000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 116.1,
+          "h": 116.5,
+          "l": 115.5,
+          "c": 115.9,
+          "v": 1000,
+          "t": 1735841700000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 113.69999999999999,
+          "h": 114.1,
+          "l": 113.1,
+          "c": 113.5,
+          "v": 1000,
+          "t": 1735842600000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 111.3,
+          "h": 111.7,
+          "l": 110.7,
+          "c": 111.10000000000001,
+          "v": 1000,
+          "t": 1735843500000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 112.89999999999999,
+          "h": 113.3,
+          "l": 112.3,
+          "c": 112.7,
+          "v": 1000,
+          "t": 1735844400000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 114.5,
+          "h": 114.9,
+          "l": 113.9,
+          "c": 114.30000000000001,
+          "v": 1000,
+          "t": 1735845300000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 111,
+          "h": 111,
+          "l": 109.7,
+          "c": 110,
+          "v": 1000,
+          "t": 1735846200000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 110,
+          "h": 110,
+          "l": 108.7,
+          "c": 109,
+          "v": 1000,
+          "t": 1735847100000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 108,
+          "h": 111.5,
+          "l": 107,
+          "c": 107.8,
+          "v": 1000,
+          "t": 1735848000000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        }
+      ]
+    },
+    {
+      "direction": "short",
+      "formations": 3,
+      "entryRequestCount": 3,
+      "multipliers": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "pendingLevelsAfterEmission": 0,
+      "signal": {
+        "direction": "sell",
+        "confidence": 0.7,
+        "entryFanout": [
+          {
+            "fanoutIndex": 0,
+            "fanoutCount": 3,
+            "entryGroupType": "twin",
+            "entryGroupId": "bearish:2:3",
+            "direction": "sell",
+            "confidence": 0.7,
+            "sizingMultiplier": 0.5,
+            "reason": "NoWick bearish imbalance rejection @ 109.00 after 1 candles | trend=downtrend | 1:1 RR",
+            "signalData": {
+              "type": "bearish",
+              "level": 109,
+              "age": 1,
+              "trend": "downtrend",
+              "entryMode": "rejection",
+              "structuralLevel": 116.5,
+              "stopBuffer": 0.1,
+              "risk": 9.799999999999997,
+              "entryPrice": 106.8,
+              "twinSplit": {
+                "active": true,
+                "fanoutIndex": 0,
+                "fanoutCount": 3
+              }
+            },
+            "overrideLevels": {
+              "stopLoss": 116.6,
+              "takeProfit": 97
+            }
+          },
+          {
+            "fanoutIndex": 1,
+            "fanoutCount": 3,
+            "entryGroupType": "twin",
+            "entryGroupId": "bearish:2:3",
+            "direction": "sell",
+            "confidence": 0.7,
+            "sizingMultiplier": 0.5,
+            "reason": "NoWick bearish imbalance rejection @ 111.00 after 3 candles | trend=downtrend | 1:1 RR",
+            "signalData": {
+              "type": "bearish",
+              "level": 111,
+              "age": 3,
+              "trend": "downtrend",
+              "entryMode": "rejection",
+              "structuralLevel": 116.5,
+              "stopBuffer": 0.1,
+              "risk": 9.799999999999997,
+              "entryPrice": 106.8,
+              "twinSplit": {
+                "active": true,
+                "fanoutIndex": 1,
+                "fanoutCount": 3
+              }
+            },
+            "overrideLevels": {
+              "stopLoss": 116.6,
+              "takeProfit": 97
+            }
+          },
+          {
+            "fanoutIndex": 2,
+            "fanoutCount": 3,
+            "entryGroupType": "twin",
+            "entryGroupId": "bearish:2:3",
+            "direction": "sell",
+            "confidence": 0.7,
+            "sizingMultiplier": 0.5,
+            "reason": "NoWick bearish imbalance rejection @ 110.00 after 2 candles | trend=downtrend | 1:1 RR",
+            "signalData": {
+              "type": "bearish",
+              "level": 110,
+              "age": 2,
+              "trend": "downtrend",
+              "entryMode": "rejection",
+              "structuralLevel": 116.5,
+              "stopBuffer": 0.1,
+              "risk": 9.799999999999997,
+              "entryPrice": 106.8,
+              "twinSplit": {
+                "active": true,
+                "fanoutIndex": 2,
+                "fanoutCount": 3
+              }
+            },
+            "overrideLevels": {
+              "stopLoss": 116.6,
+              "takeProfit": 97
+            }
+          }
+        ],
+        "entryGroupType": "twin",
+        "entryGroupId": "bearish:2:3",
+        "entryTriggerClass": "nowick_retrace",
+        "reason": "NoWick bearish imbalance rejection @ 109.00 after 1 candles | trend=downtrend | 1:1 RR",
+        "signalData": {
+          "type": "bearish",
+          "level": 109,
+          "age": 1,
+          "trend": "downtrend",
+          "entryMode": "rejection",
+          "structuralLevel": 116.5,
+          "stopBuffer": 0.1,
+          "risk": 9.799999999999997,
+          "entryPrice": 106.8,
+          "twinSplit": {
+            "active": true,
+            "fanoutCount": 3,
+            "pairedLevels": [
+              {
+                "level": 111,
+                "type": "bearish",
+                "age": 3
+              },
+              {
+                "level": 110,
+                "type": "bearish",
+                "age": 2
+              }
+            ]
+          }
+        },
+        "overrideLevels": {
+          "stopLoss": 116.6,
+          "takeProfit": 97
+        }
+      },
+      "inputCandles": [
+        {
+          "o": 120.1,
+          "h": 120.5,
+          "l": 119.5,
+          "c": 119.9,
+          "v": 1000,
+          "t": 1735828200000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 117.69999999999999,
+          "h": 118.1,
+          "l": 117.1,
+          "c": 117.5,
+          "v": 1000,
+          "t": 1735829100000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 119.3,
+          "h": 119.7,
+          "l": 118.7,
+          "c": 119.10000000000001,
+          "v": 1000,
+          "t": 1735830000000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 120.89999999999999,
+          "h": 121.3,
+          "l": 120.3,
+          "c": 120.7,
+          "v": 1000,
+          "t": 1735830900000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 118.5,
+          "h": 118.9,
+          "l": 117.9,
+          "c": 118.30000000000001,
+          "v": 1000,
+          "t": 1735831800000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 116.1,
+          "h": 116.5,
+          "l": 115.5,
+          "c": 115.9,
+          "v": 1000,
+          "t": 1735832700000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 117.69999999999999,
+          "h": 118.1,
+          "l": 117.1,
+          "c": 117.5,
+          "v": 1000,
+          "t": 1735833600000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 119.3,
+          "h": 119.7,
+          "l": 118.7,
+          "c": 119.10000000000001,
+          "v": 1000,
+          "t": 1735834500000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 116.89999999999999,
+          "h": 117.3,
+          "l": 116.3,
+          "c": 116.7,
+          "v": 1000,
+          "t": 1735835400000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 114.5,
+          "h": 114.9,
+          "l": 113.9,
+          "c": 114.30000000000001,
+          "v": 1000,
+          "t": 1735836300000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 116.1,
+          "h": 116.5,
+          "l": 115.5,
+          "c": 115.9,
+          "v": 1000,
+          "t": 1735837200000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 117.69999999999999,
+          "h": 118.1,
+          "l": 117.1,
+          "c": 117.5,
+          "v": 1000,
+          "t": 1735838100000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 115.3,
+          "h": 115.7,
+          "l": 114.7,
+          "c": 115.10000000000001,
+          "v": 1000,
+          "t": 1735839000000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 112.89999999999999,
+          "h": 113.3,
+          "l": 112.3,
+          "c": 112.7,
+          "v": 1000,
+          "t": 1735839900000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 114.5,
+          "h": 114.9,
+          "l": 113.9,
+          "c": 114.30000000000001,
+          "v": 1000,
+          "t": 1735840800000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 116.1,
+          "h": 116.5,
+          "l": 115.5,
+          "c": 115.9,
+          "v": 1000,
+          "t": 1735841700000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 113.69999999999999,
+          "h": 114.1,
+          "l": 113.1,
+          "c": 113.5,
+          "v": 1000,
+          "t": 1735842600000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 111.3,
+          "h": 111.7,
+          "l": 110.7,
+          "c": 111.10000000000001,
+          "v": 1000,
+          "t": 1735843500000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 112.89999999999999,
+          "h": 113.3,
+          "l": 112.3,
+          "c": 112.7,
+          "v": 1000,
+          "t": 1735844400000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 114.5,
+          "h": 114.9,
+          "l": 113.9,
+          "c": 114.30000000000001,
+          "v": 1000,
+          "t": 1735845300000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 111,
+          "h": 111,
+          "l": 109.7,
+          "c": 110,
+          "v": 1000,
+          "t": 1735846200000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 110,
+          "h": 110,
+          "l": 108.7,
+          "c": 109,
+          "v": 1000,
+          "t": 1735847100000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 109,
+          "h": 109,
+          "l": 107.7,
+          "c": 108,
+          "v": 1000,
+          "t": 1735848000000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        },
+        {
+          "o": 107,
+          "h": 111.5,
+          "l": 106,
+          "c": 106.8,
+          "v": 1000,
+          "t": 1735848900000,
+          "symbol": "TSLA",
+          "timeframe": "15m"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-02/nowick-producer-trace/fixtures/producer.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-02/nowick-producer-trace/fixtures/config.json",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-02/nowick-producer-trace/fixtures/producer.cjs"
+  ],
+  "exitCode": 0,
+  "recordedUtc": "2026-12-02T21:39:52.810024+00:00"
+}

@@ -1,0 +1,26 @@
+{
+  "sourceHead": "185dda4ad2ae24430f7b4ee1c6e531c0745f6519",
+  "moduleSha256": "d838e1f44cae20a3e98a175bc08c5e95f6b2fa1787e01baa5927c2471bcd341e",
+  "strategy": {
+    "maxCandleAge": 9,
+    "swingLookback": 20,
+    "minBodyPercent": 0.3,
+    "entrySideWickMaxPct": 5,
+    "entryMode": "rejection",
+    "swingExtremeLookback": 20,
+    "almostTouchPct": 0.05,
+    "twinSplitEnabled": true,
+    "twinProximityBars": 1,
+    "confidence": 0.7,
+    "debug": false,
+    "confluenceBoost": {
+      "enabled": false,
+      "weight": 0
+    }
+  },
+  "exit": {
+    "stopLookbackBars": 10,
+    "stopBufferAtr": 0.1,
+    "targetRR": 1
+  }
+}
