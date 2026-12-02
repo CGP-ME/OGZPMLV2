@@ -1,0 +1,64 @@
+{
+  "logicalChange": "Source trace of backtest harvest feature contract and required policy boundary",
+  "baseCommit": "74f144e19e1a2cc55b30807241eed68d18756434",
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "9d077e59e9a3873d7aae2ecceeddbf9f0a65b4c19cbcb6886206024500fc6af5",
+      "bytes": 2187514
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/README.md",
+      "sha256": "e38913811f4fed0c00121a5c490a4cf4c62d2abf3f1165c620aa0cb15aa061b6",
+      "bytes": 39447
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-feature-contract/MANIFEST.md",
+      "sha256": "787017e1738b977c599ba0ba6b42226c6858f2b9a22c0e1bd6737acb17c08613",
+      "bytes": 905
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-feature-contract/PARENT-ASSESSMENT.md",
+      "sha256": "12155879cddd399a6ac5766c5b0e88fc6f655cb3e771e08aa473b79840d6138b",
+      "bytes": 3379
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-feature-contract/PARENT-VALIDATION.json",
+      "sha256": "1cf70f5b007028932f213df1c9cec27011290e4050b5d30653b2e4f0005cd82c",
+      "bytes": 3393
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-feature-contract/preparation/FREEZE.json",
+      "sha256": "812e5cc61cc351fdb859349e94879f55a767c941f3269518f755b9a6d309dbdb",
+      "bytes": 1535
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-feature-contract/preparation/IDENTITY-MANIFEST.json",
+      "sha256": "079bfa6db690299c6c1d3b88fe4121f65172c54211d18917f31daf652de9c2fb",
+      "bytes": 21693
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-feature-contract/preparation/SOURCE-AND-PROPOSAL.md",
+      "sha256": "66be8e38b774135e301c9a0efebc112a6fe15d8300132b0231b076c0bd27bfee",
+      "bytes": 14966
+    }
+  ],
+  "deliveryAllowlist": [
+    "CHANGELOG.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/README.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-feature-contract/DELIVERY-MANIFEST.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-feature-contract/MANIFEST.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-feature-contract/PARENT-ASSESSMENT.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-feature-contract/PARENT-VALIDATION.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-feature-contract/preparation/FREEZE.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-feature-contract/preparation/IDENTITY-MANIFEST.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-feature-contract/preparation/SOURCE-AND-PROPOSAL.md"
+  ],
+  "selfHashPolicy": "Manifest allowlisted; recursive self hash omitted.",
+  "excluded": [
+    "Production files",
+    "Inherited changelog tail",
+    "Unrelated research/intake",
+    "Any private credentials, bank, account or runtime state"
+  ]
+}

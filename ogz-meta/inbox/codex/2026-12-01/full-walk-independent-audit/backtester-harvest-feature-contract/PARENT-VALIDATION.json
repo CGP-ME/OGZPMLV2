@@ -1,0 +1,94 @@
+{
+  "recordedUtc": "2026-12-02T02:40:47.956087+00:00",
+  "authorSourcePin": "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+  "parentHead": "74f144e19e1a2cc55b30807241eed68d18756434",
+  "sourceChecks": [
+    {
+      "path": "tools/harvest-pattern-pack.js",
+      "sha256": "d443accfbea693ad062a30a04a1d46b65712aaac6d6c39f5b4a79822ab272804",
+      "matchesAuthorPin": true,
+      "workingMatchesCommitted": true
+    },
+    {
+      "path": "core/TRAIPatternIntegration.js",
+      "sha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+      "matchesAuthorPin": true,
+      "workingMatchesCommitted": true
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "matchesAuthorPin": true,
+      "workingMatchesCommitted": true
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "sha256": "351d772933d723ca6c1310562ec465e2874c6ecc55007594e6eee84d06b743bb",
+      "matchesAuthorPin": true,
+      "workingMatchesCommitted": true
+    },
+    {
+      "path": "core/TRAIDecisionModule.js",
+      "sha256": "8fe62ee8f07d9456cfe2bd3b7b0a8008358846f09fb245dc7c5bc05eb28f1a97",
+      "matchesAuthorPin": true,
+      "workingMatchesCommitted": true
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+      "matchesAuthorPin": true,
+      "workingMatchesCommitted": false
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "sha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+      "matchesAuthorPin": true,
+      "workingMatchesCommitted": false
+    },
+    {
+      "path": "core/StateManager.js",
+      "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+      "matchesAuthorPin": true,
+      "workingMatchesCommitted": false
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+      "matchesAuthorPin": true,
+      "workingMatchesCommitted": false
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "matchesAuthorPin": true,
+      "workingMatchesCommitted": true
+    },
+    {
+      "path": "run-empire-v2.js",
+      "sha256": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+      "matchesAuthorPin": true,
+      "workingMatchesCommitted": true
+    },
+    {
+      "path": "tools/strategy-lab.js",
+      "sha256": "752ee957474375f4060e43348abab18f6352a755c79400da1ed0851f920e330d",
+      "matchesAuthorPin": true,
+      "workingMatchesCommitted": true
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+      "matchesAuthorPin": true,
+      "workingMatchesCommitted": false
+    }
+  ],
+  "committedSourcesVerified": 13,
+  "inheritedDifferingSourceCount": 5,
+  "authorFreezeSha256": "812e5cc61cc351fdb859349e94879f55a767c941f3269518f755b9a6d309dbdb",
+  "parentReview": "Complete source report read; relevant actual producer/consumer and limits independently inspected, as recorded in PARENT-ASSESSMENT.md.",
+  "inheritedSourceFilesPreserved": 19,
+  "newTargetExecutions": 0,
+  "productionEdits": 0,
+  "policyDecisionsMade": false,
+  "runtimeOrProviderActions": false
+}

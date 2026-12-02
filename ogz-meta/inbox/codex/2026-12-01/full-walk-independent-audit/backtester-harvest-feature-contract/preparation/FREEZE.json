@@ -1,0 +1,29 @@
+{
+  "status": "author source conclusion frozen before peer/history comparison",
+  "createdAtUtc": "2026-12-02T02:16:08.757821+00:00",
+  "sourceHead": "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+  "artifacts": [
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-feature-contract/preparation/SOURCE-AND-PROPOSAL.md",
+      "sha256": "66be8e38b774135e301c9a0efebc112a6fe15d8300132b0231b076c0bd27bfee",
+      "bytes": 14966,
+      "lines": 43
+    },
+    {
+      "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-feature-contract/preparation/IDENTITY-MANIFEST.json",
+      "sha256": "079bfa6db690299c6c1d3b88fe4121f65172c54211d18917f31daf652de9c2fb",
+      "bytes": 21693,
+      "lines": 636
+    }
+  ],
+  "deliveryAllowlist": [
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-feature-contract/preparation/SOURCE-AND-PROPOSAL.md",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-feature-contract/preparation/IDENTITY-MANIFEST.json",
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-feature-contract/preparation/FREEZE.json"
+  ],
+  "sourcePins": "IDENTITY-MANIFEST.json sources; current committed Git objects, no copies",
+  "executions": 0,
+  "sourceEdits": 0,
+  "gitMutations": 0,
+  "limitations": "Source preparation only; no reviewer verdict, implementation, matching diagnostic, live bank access, runtime effect or policy approval claimed."
+}

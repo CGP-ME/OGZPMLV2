@@ -1,0 +1,636 @@
+{
+  "status": "frozen read-only independent source preparation; no implementation or execution",
+  "createdAtUtc": "2026-12-02T02:16:08.722381+00:00",
+  "agent": "/root/strategy_lifecycle_b",
+  "repo": "/opt/ogzprime/OGZPMLV2",
+  "branch": "codex/archive-legacy-env",
+  "sourceHead": "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+  "headAtFinalCapture": "053ca99f64de9b3f8940a6ec629a0dc6f2a36566",
+  "gitState": {
+    "stagedPaths": [],
+    "unstagedTrackedPaths": [
+      "CHANGELOG.md",
+      "config/internals.json",
+      "config/settings.json",
+      "core/ExitContractManager.js",
+      "core/OrderExecutor.js",
+      "core/StateManager.js",
+      "core/StrategyOrchestrator.js",
+      "core/TradingLoop.js",
+      "core/dto/DecisionLedgerSchema.js",
+      "foundation/ConfigLoader.js",
+      "modules/DonchianBreakout.js",
+      "modules/EMATrendRetest.js",
+      "modules/PropSafeEMAPullback.js",
+      "modules/RSI2MeanReversion.js",
+      "modules/TimeSeriesMomentum.js",
+      "ogzprime-ssl-server.js",
+      "public/command-center.html",
+      "test/mercury-astra-challenger.test.js",
+      "test/session-router-fail-safe.test.js",
+      "test/trade-replay-capture-contract.test.js",
+      "trai_brain/mercury-bridge/react-loop.js"
+    ],
+    "untrackedInventory": "Not enumerated",
+    "writes": "Only the three explicit author preparation files; no source/config/Git/runtime writes"
+  },
+  "operatingContinuity": {
+    "acceptedVerificationPath": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/strategy-web-research/ALIGNMENT-VERIFICATION.json",
+    "acceptedVerificationSha256": "ae1a6f0ee861f31fd9eceafde895b014f750c1f7bf93edc3d9d1ed3980488351",
+    "documents": [
+      {
+        "path": "AGENTS.md",
+        "lines": 233,
+        "sha256": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e",
+        "requiredReadRanges": [
+          [
+            1,
+            233
+          ]
+        ],
+        "bytes": 15088,
+        "currentSha256": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e",
+        "currentLines": 233,
+        "unchanged": true,
+        "readingBasis": "Previously completed parent-accepted full/ranged read reused; hash and count rechecked before technical work and at freeze."
+      },
+      {
+        "path": "ogz-meta/AGENTS.md",
+        "lines": 529,
+        "sha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+        "requiredReadRanges": [
+          [
+            1,
+            529
+          ]
+        ],
+        "bytes": 43669,
+        "currentSha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+        "currentLines": 529,
+        "unchanged": true,
+        "readingBasis": "Previously completed parent-accepted full/ranged read reused; hash and count rechecked before technical work and at freeze."
+      },
+      {
+        "path": "ogz-meta/Alignment/README.md",
+        "lines": 175,
+        "sha256": "191391b82c7c5711cef7a2e443c64fc4e54b13258b4a7c736af2f82126cb7d15",
+        "requiredReadRanges": [
+          [
+            1,
+            175
+          ]
+        ],
+        "bytes": 8450,
+        "currentSha256": "191391b82c7c5711cef7a2e443c64fc4e54b13258b4a7c736af2f82126cb7d15",
+        "currentLines": 175,
+        "unchanged": true,
+        "readingBasis": "Previously completed parent-accepted full/ranged read reused; hash and count rechecked before technical work and at freeze."
+      },
+      {
+        "path": "ogz-meta/Alignment/TREY-DOCTRINE-FABLE-LANE.md",
+        "lines": 81,
+        "sha256": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209",
+        "requiredReadRanges": [
+          [
+            1,
+            81
+          ]
+        ],
+        "bytes": 6834,
+        "currentSha256": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209",
+        "currentLines": 81,
+        "unchanged": true,
+        "readingBasis": "Previously completed parent-accepted full/ranged read reused; hash and count rechecked before technical work and at freeze."
+      },
+      {
+        "path": "ogz-meta/Alignment/TREY-RULINGS.md",
+        "lines": 49,
+        "sha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2",
+        "requiredReadRanges": [
+          [
+            1,
+            49
+          ]
+        ],
+        "bytes": 6711,
+        "currentSha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2",
+        "currentLines": 49,
+        "unchanged": true,
+        "readingBasis": "Previously completed parent-accepted full/ranged read reused; hash and count rechecked before technical work and at freeze."
+      },
+      {
+        "path": "trai_brain/mercury-bridge/README.md",
+        "lines": 287,
+        "sha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a",
+        "requiredReadRanges": [
+          [
+            1,
+            287
+          ]
+        ],
+        "bytes": 17331,
+        "currentSha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a",
+        "currentLines": 287,
+        "unchanged": true,
+        "readingBasis": "Previously completed parent-accepted full/ranged read reused; hash and count rechecked before technical work and at freeze."
+      },
+      {
+        "path": "mercury.ignore",
+        "lines": 53,
+        "sha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840",
+        "requiredReadRanges": [
+          [
+            1,
+            53
+          ]
+        ],
+        "bytes": 870,
+        "currentSha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840",
+        "currentLines": 53,
+        "unchanged": true,
+        "readingBasis": "Previously completed parent-accepted full/ranged read reused; hash and count rechecked before technical work and at freeze."
+      },
+      {
+        "path": "ogz-meta/ROUTING.md",
+        "lines": 24,
+        "sha256": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647",
+        "requiredReadRanges": [
+          [
+            1,
+            24
+          ]
+        ],
+        "bytes": 1944,
+        "currentSha256": "dea7ba3fbef1791ed0de21bf7b6b28a1210b4b88f6911b9fa062837e74f08647",
+        "currentLines": 24,
+        "unchanged": true,
+        "readingBasis": "Previously completed parent-accepted full/ranged read reused; hash and count rechecked before technical work and at freeze."
+      },
+      {
+        "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/ALIGNMENT-DISPATCH.md",
+        "lines": 57,
+        "sha256": "f9e19b4fa2fea84547ae963f8303faa5de7466981557cc1c0f6725a3500a4c02",
+        "requiredReadRanges": [
+          [
+            1,
+            57
+          ]
+        ],
+        "bytes": 9534,
+        "currentSha256": "f9e19b4fa2fea84547ae963f8303faa5de7466981557cc1c0f6725a3500a4c02",
+        "currentLines": 57,
+        "unchanged": true,
+        "readingBasis": "Previously completed parent-accepted full/ranged read reused; hash and count rechecked before technical work and at freeze."
+      },
+      {
+        "path": "ogz-meta/inbox/fable/2026-09-09/OGZ-WALK-SPEC-2026-09-03-TREY-VERBATIM.md",
+        "lines": 266,
+        "sha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+        "requiredReadRanges": [
+          [
+            1,
+            168
+          ],
+          [
+            234,
+            252
+          ]
+        ],
+        "bytes": 27171,
+        "currentSha256": "31b446954c1c80be0ec6d7338b54383aa49625b10e517afc0f45ecec8a1a54bf",
+        "currentLines": 266,
+        "unchanged": true,
+        "readingBasis": "Previously completed parent-accepted full/ranged read reused; hash and count rechecked before technical work and at freeze."
+      }
+    ],
+    "drift": [],
+    "rulesRetained": [
+      "Fourth Shape: fix producers; no invented throws or missing-data defaults",
+      "Preserve inherited work; source claims are pinned committed facts",
+      "No real state, banks, journals, credentials, browser storage or providers",
+      "Mandatory isolated launcher and no Jest if future verification is released; no helper executed here",
+      "Parent owns review and atomic delivery; no staging/commit/push by this agent",
+      "Mercury unavailable; direct Trey clean-Astra exception already supplied by parent; neither Mercury nor new review claimed"
+    ]
+  },
+  "sources": [
+    {
+      "path": "tools/harvest-pattern-pack.js",
+      "ref": "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+      "gitBlob": "5601342265f4a2ec3056eea07f8903708d63a174",
+      "sha256": "d443accfbea693ad062a30a04a1d46b65712aaac6d6c39f5b4a79822ab272804",
+      "bytes": 14083,
+      "lines": 401,
+      "actualReadRanges": [
+        [
+          1,
+          401
+        ]
+      ],
+      "readKind": "full",
+      "worktreeSha256": "d443accfbea693ad062a30a04a1d46b65712aaac6d6c39f5b4a79822ab272804",
+      "worktreeMatchesPin": true,
+      "evidenceBasis": "Committed git show source; working bytes hashed only to identify inherited divergence."
+    },
+    {
+      "path": "core/TRAIPatternIntegration.js",
+      "ref": "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+      "gitBlob": "20043b992ffe0c258476c35e9c774df38253bc8b",
+      "sha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+      "bytes": 7940,
+      "lines": 243,
+      "actualReadRanges": [
+        [
+          1,
+          243
+        ]
+      ],
+      "readKind": "full",
+      "worktreeSha256": "899dd389c58c6cc5c00f6b074f791588b385d0e34424a383f3a6f332e1dd119e",
+      "worktreeMatchesPin": true,
+      "evidenceBasis": "Committed git show source; working bytes hashed only to identify inherited divergence."
+    },
+    {
+      "path": "core/BacktestRecorder.js",
+      "ref": "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+      "gitBlob": "081ba492a6fc60e44f6f98df5a3ef2a1eb404e44",
+      "sha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "bytes": 34825,
+      "lines": 806,
+      "actualReadRanges": [
+        [
+          140,
+          180
+        ],
+        [
+          195,
+          424
+        ],
+        [
+          561,
+          620
+        ]
+      ],
+      "readKind": "ranged source read",
+      "worktreeSha256": "a0aec68cd1851a98d9b886138e5691b0ef4e8381b854f1ba240fda2182cacd87",
+      "worktreeMatchesPin": true,
+      "evidenceBasis": "Committed git show source; working bytes hashed only to identify inherited divergence."
+    },
+    {
+      "path": "tools/matrix-sweep.js",
+      "ref": "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+      "gitBlob": "213b0dad99319d9fd16655c5af5f697dd1b47b21",
+      "sha256": "351d772933d723ca6c1310562ec465e2874c6ecc55007594e6eee84d06b743bb",
+      "bytes": 61337,
+      "lines": 1356,
+      "actualReadRanges": [
+        [
+          112,
+          138
+        ],
+        [
+          770,
+          905
+        ],
+        [
+          950,
+          1069
+        ],
+        [
+          1074,
+          1128
+        ]
+      ],
+      "readKind": "ranged source read",
+      "worktreeSha256": "351d772933d723ca6c1310562ec465e2874c6ecc55007594e6eee84d06b743bb",
+      "worktreeMatchesPin": true,
+      "evidenceBasis": "Committed git show source; working bytes hashed only to identify inherited divergence."
+    },
+    {
+      "path": "core/TRAIDecisionModule.js",
+      "ref": "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+      "gitBlob": "38ed64de0a1eff9bf6ef1352744e4ae5795f1a49",
+      "sha256": "8fe62ee8f07d9456cfe2bd3b7b0a8008358846f09fb245dc7c5bc05eb28f1a97",
+      "bytes": 49137,
+      "lines": 1195,
+      "actualReadRanges": [
+        [
+          1,
+          160
+        ],
+        [
+          180,
+          444
+        ],
+        [
+          680,
+          730
+        ]
+      ],
+      "readKind": "ranged source read",
+      "worktreeSha256": "8fe62ee8f07d9456cfe2bd3b7b0a8008358846f09fb245dc7c5bc05eb28f1a97",
+      "worktreeMatchesPin": true,
+      "evidenceBasis": "Committed git show source; working bytes hashed only to identify inherited divergence."
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "ref": "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+      "gitBlob": "803ba8006c9256e1fb541d9b6b95d06a5d39df55",
+      "sha256": "acc57fa631c126ad1b31e94fd44144f4000360ab8b0ebe95aa0ff7169ffe2a47",
+      "bytes": 265206,
+      "lines": 5811,
+      "actualReadRanges": [
+        [
+          413,
+          449
+        ],
+        [
+          455,
+          472
+        ],
+        [
+          3185,
+          3235
+        ],
+        [
+          3938,
+          3984
+        ],
+        [
+          3990,
+          4017
+        ],
+        [
+          4047,
+          4088
+        ],
+        [
+          4326,
+          4372
+        ],
+        [
+          4613,
+          4626
+        ],
+        [
+          4650,
+          4675
+        ],
+        [
+          4680,
+          4750
+        ],
+        [
+          5236,
+          5248
+        ],
+        [
+          5270,
+          5356
+        ]
+      ],
+      "readKind": "ranged source read",
+      "worktreeSha256": "522df41fd0ec9aef33b551ffce097dd764251edb51ada42fb41c14ec6418be91",
+      "worktreeMatchesPin": false,
+      "evidenceBasis": "Committed git show source; working bytes hashed only to identify inherited divergence."
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "ref": "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+      "gitBlob": "46f175e6f432cecdf359f3c3bc1e291aa45e1799",
+      "sha256": "8facad1919b319f643a772c9c60da4b72d417abb52bd658f20061e6370fc2df9",
+      "bytes": 102611,
+      "lines": 2328,
+      "actualReadRanges": [
+        [
+          1386,
+          1401
+        ],
+        [
+          1461,
+          1498
+        ],
+        [
+          1655,
+          1726
+        ],
+        [
+          1902,
+          1935
+        ],
+        [
+          1967,
+          2010
+        ],
+        [
+          2110,
+          2240
+        ]
+      ],
+      "readKind": "ranged source read",
+      "worktreeSha256": "80b2458a86a02685ff6206b981fde1cf5576699fbed3fd4d15ff75ae2488f5e7",
+      "worktreeMatchesPin": false,
+      "evidenceBasis": "Committed git show source; working bytes hashed only to identify inherited divergence."
+    },
+    {
+      "path": "core/StateManager.js",
+      "ref": "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+      "gitBlob": "809d3825c1ec3cc5503de33856f0da7c9ff6cea7",
+      "sha256": "6c57f51239a6d8a79131faf0c30a4927d9d764a0d465898ec2143dcdc407daff",
+      "bytes": 208949,
+      "lines": 5115,
+      "actualReadRanges": [
+        [
+          1134,
+          1146
+        ],
+        [
+          1219,
+          1348
+        ],
+        [
+          1360,
+          1458
+        ],
+        [
+          1480,
+          1548
+        ]
+      ],
+      "readKind": "ranged source read",
+      "worktreeSha256": "94d1c878d1f1dc1e72f4474b344428faf405ac130aa88bb2022818b485a1fd28",
+      "worktreeMatchesPin": false,
+      "evidenceBasis": "Committed git show source; working bytes hashed only to identify inherited divergence."
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "ref": "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+      "gitBlob": "196d163f2530b9c19262e4d9b62bf33d6f419833",
+      "sha256": "07d8ae8a09fc590570422f55f13e5ca40617aa94870508dc32271fbef52d1739",
+      "bytes": 136508,
+      "lines": 3119,
+      "actualReadRanges": [
+        [
+          2930,
+          2972
+        ],
+        [
+          2997,
+          3015
+        ]
+      ],
+      "readKind": "ranged source read",
+      "worktreeSha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+      "worktreeMatchesPin": false,
+      "evidenceBasis": "Committed git show source; working bytes hashed only to identify inherited divergence."
+    },
+    {
+      "path": "core/BacktestRunner.js",
+      "ref": "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+      "gitBlob": "2b59675f4243dacec8d8ae5d0d0dbc1aedd93df5",
+      "sha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "bytes": 45234,
+      "lines": 830,
+      "actualReadRanges": [
+        [
+          555,
+          582
+        ],
+        [
+          598,
+          767
+        ]
+      ],
+      "readKind": "ranged source read",
+      "worktreeSha256": "7c9916c8b1110184f28b6784a0b25794b02dc6e5e53eecd5ff4214174d3b4f5b",
+      "worktreeMatchesPin": true,
+      "evidenceBasis": "Committed git show source; working bytes hashed only to identify inherited divergence."
+    },
+    {
+      "path": "run-empire-v2.js",
+      "ref": "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+      "gitBlob": "1ff130fbd5b2ed71b5193c41dd58c729846a8462",
+      "sha256": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+      "bytes": 190903,
+      "lines": 4049,
+      "actualReadRanges": [
+        [
+          1477,
+          1508
+        ],
+        [
+          3399,
+          3425
+        ]
+      ],
+      "readKind": "ranged source read",
+      "worktreeSha256": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+      "worktreeMatchesPin": true,
+      "evidenceBasis": "Committed git show source; working bytes hashed only to identify inherited divergence."
+    },
+    {
+      "path": "tools/strategy-lab.js",
+      "ref": "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+      "gitBlob": "92875f12fe15e7de300411ff2f80cc5275704041",
+      "sha256": "752ee957474375f4060e43348abab18f6352a755c79400da1ed0851f920e330d",
+      "bytes": 22489,
+      "lines": 600,
+      "actualReadRanges": [
+        [
+          1,
+          14
+        ],
+        [
+          250,
+          302
+        ]
+      ],
+      "readKind": "ranged source read",
+      "worktreeSha256": "752ee957474375f4060e43348abab18f6352a755c79400da1ed0851f920e330d",
+      "worktreeMatchesPin": true,
+      "evidenceBasis": "Committed git show source; working bytes hashed only to identify inherited divergence."
+    },
+    {
+      "path": "config/settings.json",
+      "ref": "7163c6fff9f4516eff2d81f397e6ea5de29bc4b3",
+      "gitBlob": "e99e9eb31779c1bf5d34270ae7475af39cb48e39",
+      "sha256": "4fab3c38d6efa2df84a3eb1ad2e1dd42da16ab2c727a46251aa0b97c5b18c0cf",
+      "bytes": 137656,
+      "lines": 3964,
+      "actualReadRanges": [
+        [
+          3864,
+          3864
+        ]
+      ],
+      "readKind": "single key search result",
+      "worktreeSha256": "f70e40496f72489bf17d832123cb193a39dedc2977558cf9b39adb890fd25cae",
+      "worktreeMatchesPin": false,
+      "evidenceBasis": "Committed git show source; working bytes hashed only to identify inherited divergence."
+    }
+  ],
+  "callerSearches": [
+    {
+      "basis": "git grep at fixed sourceHead, tracked current source paths",
+      "terms": [
+        "harvest-pattern-pack",
+        "harvestAcceptedReports",
+        "patternPackPath",
+        "TRAIPatternIntegration",
+        "dimensionAgg",
+        "confidenceBoost",
+        "confidencePenalty"
+      ],
+      "result": "Matrix accepted-result caller plus standalone writer; TRAIDecisionModule constructs the reader. Strategy Lab imports Matrix inventory and consumes Matrix/native reports."
+    },
+    {
+      "basis": "git grep at fixed sourceHead, tracked JS/TS excluding test/tests/ogz-meta/archive/backup/backups",
+      "terms": [
+        "pattern-pack.json",
+        "2.0-harvested",
+        "harvestAcceptedReports",
+        "TRAIPatternIntegration"
+      ],
+      "result": "Confirmed writer/reader/caller paths listed in sources; no second pack consumer found in this searched source set. Not a claim about every possible external caller."
+    },
+    {
+      "basis": "bounded producer/caller searches in core, run-empire-v2.js and tools",
+      "terms": [
+        "recordTrade",
+        "_recordBacktestTrade",
+        "openPosition",
+        "entryStrategy",
+        "holdDuration",
+        "processDecision",
+        "_runTRAI",
+        "_lastTraiDecision",
+        "executeTrade",
+        "confidence",
+        "trades"
+      ],
+      "result": "Conclusion-bearing producers and consumers read in the recorded ranges."
+    }
+  ],
+  "readLimitations": [
+    "One broad confidence search result clipped; no completeness claim derives from it. Relevant orchestrator, order storage, confidence normalization and execution lines recovered in bounded searches/reads.",
+    "Source hashes cover all bytes, but semantic reading coverage is only the exact ranges listed.",
+    "Current source comments were encountered; historical narratives and prior harvest findings were not opened.",
+    "Tracked filename search exposed core/EnhancedPatternRecognition.js.pipeline-backup; no backup content read."
+  ],
+  "priorExposure": "Same researcher previously authored Matrix/native/admission repairs and has prior complete strategy context. This is fresh committed-source tracing, not a blind new researcher. No prior harvest conclusion/peer packet opened for this task.",
+  "prohibitedActionsPerformed": [],
+  "executionEvidence": "None. Examples and consequences are source deductions; proposed isolated proof is unexecuted.",
+  "materialDecisionOpen": "Agree entry-only feature keys and one existing confidence/session partition owner; no threshold, grouping policy, legacy migration, promotion or execution activation adopted.",
+  "artifact": {
+    "path": "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-harvest-feature-contract/preparation/SOURCE-AND-PROPOSAL.md",
+    "sha256": "66be8e38b774135e301c9a0efebc112a6fe15d8300132b0231b076c0bd27bfee",
+    "bytes": 14966,
+    "lines": 43
+  },
+  "authorArtifactAllowlist": [
+    "SOURCE-AND-PROPOSAL.md",
+    "IDENTITY-MANIFEST.json",
+    "FREEZE.json"
+  ],
+  "exclusions": "Every prior frozen packet and parent/reviewer files. No source copies added."
+}
