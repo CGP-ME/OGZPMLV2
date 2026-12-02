@@ -29,7 +29,7 @@ The capture finished in 74.56 seconds, launcher and child exit zero. [Reconciled
 - No same-asset overlap in the recorded entry-to-exit intervals. No reported positions remained at the end.
 - Exit reasons include stop loss, trailing stop, take profit, invalidation, channel trail and maximum-hold exits.
 
-This is bounded mechanical evidence, not profitability, all-strategy maturity or live execution proof. No partial exits occurred. The subsequent completed-position repair and repeated replay are documented below; controlled Matrix comparison is now recorded below; actual CSV-page acceptance remains separately tracked. Passive TRAI cannot reach its provider in mandatory isolation; its visible offline errors are not online TRAI verification. The existing 250-bar retention and strategy readiness limits are unchanged.
+This is bounded mechanical evidence, not profitability, all-strategy maturity or live execution proof. No partial exits occurred. The subsequent completed-position repair and repeated replay are documented below; the controlled Matrix comparison is recorded below. [Actual Chrome import/save/reopen proof](../backtester-csv-numbers/README.md) now covers these generated native/Matrix samples; partial-exit population semantics remain open. Passive TRAI cannot reach its provider in mandatory isolation; its visible offline errors are not online TRAI verification. The existing 250-bar retention and strategy readiness limits are unchanged.
 
 ## Review and delivery
 

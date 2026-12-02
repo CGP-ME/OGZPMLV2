@@ -1,0 +1,105 @@
+{
+  "stage": "before",
+  "observations": [
+    {
+      "name": "native-real-zero-not-alias",
+      "importError": null,
+      "net": 123,
+      "fees": 0,
+      "finalBalance": 10000.25596
+    },
+    {
+      "name": "native-malformed-net",
+      "importError": null,
+      "net": 0,
+      "fees": 0,
+      "finalBalance": 10000.25596
+    },
+    {
+      "name": "native-infinite-fees",
+      "importError": null,
+      "net": 0.25596000000001595,
+      "fees": null,
+      "finalBalance": 10000.25596
+    },
+    {
+      "name": "native-missing-fee",
+      "importError": null,
+      "net": 0.25596000000001595,
+      "fees": 0,
+      "finalBalance": 10000.25596
+    },
+    {
+      "name": "native-valid-zero-balance",
+      "importError": null,
+      "net": 0.25596000000001595,
+      "fees": 0,
+      "finalBalance": 10000.25596
+    },
+    {
+      "name": "matrix-malformed-net",
+      "importError": null,
+      "net": 0,
+      "fees": 0,
+      "finalBalance": 0
+    },
+    {
+      "name": "matrix-infinite-fees",
+      "importError": null,
+      "net": 0,
+      "fees": 0,
+      "finalBalance": 0
+    },
+    {
+      "name": "matrix-valid-zero",
+      "importError": null,
+      "net": 0,
+      "fees": 0,
+      "finalBalance": 0
+    }
+  ],
+  "actualNative": {
+    "rows": 38,
+    "summary": {
+      "strategyName": "CandlePattern, OpeningRangeBreakout, NoWickImbalance, DonchianBreakout, PropSafeEMAPullback",
+      "startDate": "2025-01-02",
+      "endDate": "2025-01-03",
+      "startBalance": 10000,
+      "finalBalance": 10039.124160000001,
+      "netPnL": 39.12416000000109,
+      "netPnLPct": 0.39124160000001096,
+      "totalTrades": 38,
+      "winners": 13,
+      "losers": 25,
+      "winRate": 34.21052631578947,
+      "profitFactor": 2.0737559960954712,
+      "avgWin": 5.812376346153883,
+      "avgLoss": -1.4574692999999757,
+      "maxDrawdownPct": 0.29818161774330804,
+      "losingStreak": 9,
+      "winningStreak": 4,
+      "totalFees": 0
+    },
+    "reopenedSummary": {
+      "strategyName": "CandlePattern, OpeningRangeBreakout, NoWickImbalance, DonchianBreakout, PropSafeEMAPullback",
+      "startDate": "2025-01-02",
+      "endDate": "2025-01-03",
+      "startBalance": 10000,
+      "finalBalance": 10039.124160000001,
+      "netPnL": 39.12416000000109,
+      "netPnLPct": 0.39124160000001096,
+      "totalTrades": 38,
+      "winners": 13,
+      "losers": 25,
+      "winRate": 34.21052631578947,
+      "profitFactor": 2.0737559960954712,
+      "avgWin": 5.812376346153883,
+      "avgLoss": -1.4574692999999757,
+      "maxDrawdownPct": 0.29818161774330804,
+      "losingStreak": 9,
+      "winningStreak": 4,
+      "totalFees": 0
+    }
+  },
+  "scope": "Actual page script; synthetic DOM and localStorage, not an installed browser."
+}

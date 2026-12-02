@@ -151,9 +151,9 @@
 
   <script>
     const C = { gold: '#FFB800', red: '#FF2D2D', green: '#00E676', text: '#D4C9A8', textDim: '#665E45', textMid: '#998F6E', white: '#F0E8D0' };
-    const fmt = (n, d = 2) => Number(n).toFixed(d);
-    const fmtUsd = n => (n >= 0 ? '+$' : '-$') + Math.abs(n).toFixed(2);
-    const fmtPct = n => (n >= 0 ? '+' : '') + Number(n).toFixed(2) + '%';
+    const fmt = (n, d = 2) => n == null || !Number.isFinite(Number(n)) ? 'N/A' : Number(n).toFixed(d);
+    const fmtUsd = n => n == null || !Number.isFinite(Number(n)) ? 'N/A' : (n >= 0 ? '+$' : '-$') + Math.abs(n).toFixed(2);
+    const fmtPct = n => n == null || !Number.isFinite(Number(n)) ? 'N/A' : (n >= 0 ? '+' : '') + Number(n).toFixed(2) + '%';
 
     // Profit factor stays JSON-safe: finite number, 'unbounded', or unavailable null.
     // Old null saves lost their meaning; do not infer zero or no-loss performance.
@@ -199,6 +199,7 @@
       // Each row is a full backtest with aggregate stats — NOT a single trade.
       // Detect early so we don't misread them as individual trades.
       if (h.includes('strategy') && h.includes('netpnl') && h.includes('profitfactor') && h.includes('winrate')) return 'matrix';
+      if (['id', 'status', 'totaltrades', 'totalpnl', 'totalfeespaid'].every(x => h.includes(x))) return 'matrix-worker';
       if (h.includes('vah') && h.includes('val') && h.includes('long')) return 'tradingview';
       if (h.includes('type') && h.includes('profit')) return 'mt4';
       if (['open', 'high', 'low', 'close'].every(x => h.includes(x))
@@ -286,6 +287,9 @@
       };
       if (parsed.format === 'ogzprime') return processOGZPrime(parsed.rows);
       if (parsed.format === 'matrix') return processMatrixSweep(parsed.rows);
+      if (parsed.format === 'matrix-worker') return {
+        importError: 'This matrix.csv contains worker-run summaries, including run status, rather than individual trades. This page does not support that result schema. Inspect its companion matrix.json and worker receipts; no rows were imported.'
+      };
       if (parsed.format === 'tradingview') return processTradingView(parsed.rows);
       return processGeneric(parsed.rows, parsed.headers);
     }
@@ -323,7 +327,33 @@
       return matrixParameterText(config).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
     }
 
+    // Admit financial inputs before metrics, rendering or persistence. Empty
+    // optional fields stay unavailable; malformed present values reject the file.
+    function readResultNumbers(rows, required, optional = []) {
+      const normalized = [];
+      for (const [index, row] of rows.entries()) {
+        const next = { ...row };
+        for (const field of [...required, ...optional]) {
+          const raw = row[field];
+          const missing = raw == null || String(raw).trim() === '';
+          if (missing && !required.includes(field)) { next[field] = null; continue; }
+          const value = missing ? NaN : Number(raw);
+          if (!Number.isFinite(value)) return {
+            importError: `Result import error at data row ${index + 1}, column "${field}": a finite number is required. No rows were imported.`
+          };
+          next[field] = value;
+        }
+        normalized.push(next);
+      }
+      return { rows: normalized };
+    }
+
     function processMatrixSweep(rows) {
+      const admitted = readResultNumbers(rows,
+        ['confidence', 'netpnl', 'trades', 'winrate', 'elapsed'],
+        ['maxdrawdown', 'fees', 'expectancy', 'avgwin', 'avgloss']);
+      if (admitted.importError) return admitted;
+      rows = admitted.rows;
       const parameterNumber = value => value == null || String(value).trim() === '' || !Number.isFinite(Number(value)) ? null : Number(value);
       const configs = rows.map((r, i) => ({
         rank: i + 1,
@@ -339,17 +369,17 @@
         tier3Target: parameterNumber(r.tier3target),
         stopLoss: parameterNumber(r.stoploss),
         takeProfit: parameterNumber(r.takeprofit),
-        confidence: Number(r.confidence) || 0,
-        netPnl: Number(r.netpnl) || 0,
-        trades: Number(r.trades) || 0,
-        winRate: Number(r.winrate) || 0,
-        maxDrawdown: Number(r.maxdrawdown) || 0,
+        confidence: r.confidence,
+        netPnl: r.netpnl,
+        trades: r.trades,
+        winRate: r.winrate,
+        maxDrawdown: r.maxdrawdown,
         profitFactor: profitFactorValue(r.profitfactor),
-        expectancy: Number(r.expectancy) || 0,
-        avgWin: Number(r.avgwin) || 0,
-        avgLoss: Number(r.avgloss) || 0,
-        fees: Number(r.fees) || 0,
-        elapsed: Number(r.elapsed) || 0,
+        expectancy: r.expectancy,
+        avgWin: r.avgwin,
+        avgLoss: r.avgloss,
+        fees: r.fees,
+        elapsed: r.elapsed,
         ...(Object.prototype.hasOwnProperty.call(r, 'coveragemode') ? { coverageMode: r.coveragemode } : {}),
         ...(Object.prototype.hasOwnProperty.call(r, 'datasetsha256') ? { datasetSha256: r.datasetsha256 } : {}),
         ...(Object.prototype.hasOwnProperty.call(r, 'configurationnamemeaning') ? { configurationNameMeaning: r.configurationnamemeaning } : {}),
@@ -384,7 +414,7 @@
           avgWin: best.avgWin, avgLoss: best.avgLoss,
           maxDrawdownPct: best.maxDrawdown,
           losingStreak: 0, winningStreak: 0,
-          totalFees: 0,
+          totalFees: configs.some(config => config.fees === null) ? null : configs.reduce((sum, config) => sum + config.fees, 0),
           // Matrix-specific
           configCount: configs.length,
           bestNetPnl: best.netPnl,
@@ -401,43 +431,51 @@
     }
 
     function processOGZPrime(rows) {
+      if (!rows.length) return null;
+      const netField = Object.prototype.hasOwnProperty.call(rows[0], 'net_pnl_dollars') ? 'net_pnl_dollars' : 'pnl';
+      const admitted = readResultNumbers(rows,
+        ['trade_number', 'entry_price', 'exit_price', netField, 'net_pnl_percent', 'fees_dollars', 'balance_after'],
+        ['size_usd', 'raw_pnl_dollars', 'entry_order_fee_dollars', 'entry_fee_dollars', 'exit_fee_dollars',
+         'entry_order_quantity', 'remaining_order_quantity_before_exit', 'exit_order_quantity', 'closed_order_quantity',
+         'entry_fee_quantity', 'exit_fee_quantity', 'partial_fraction', 'scope_key_version', 'confidence', 'hold_time_minutes']);
+      if (admitted.importError) return admitted;
+      rows = admitted.rows;
       const isoTime = value => value
         ? new Date(Number.isFinite(Number(value)) ? Number(value) : value).toISOString()
         : null;
-      const optionalNumber = value => value == null || value === '' ? null : Number(value);
       const optionalBoolean = value => value === 'true' ? true : value === 'false' ? false : null;
       const trades = rows.map((r, i) => {
         const entryTime = isoTime(r.entry_time);
         return {
-          id: Number(r.trade_number) || i + 1,
+          id: r.trade_number,
           tradeId: r.trade_id || null,
           entryTime,
           exitTime: isoTime(r.exit_time),
           date: entryTime ? entryTime.slice(0, 10) : r.date || '',
           direction: r.direction || 'long',
           positionEffect: r.position_effect || null,
-          entry: Number(r.entry_price) || 0,
-          exit: Number(r.exit_price) || 0,
-          pnl: Number(r.net_pnl_dollars) || Number(r.pnl) || 0,
-          pnlPct: Number(r.net_pnl_percent) || 0,
-          fees: Number(r.fees_dollars) || 0,
-          sizeUsd: optionalNumber(r.size_usd),
-          rawPnlDollars: optionalNumber(r.raw_pnl_dollars),
-          entryOrderFeeDollars: optionalNumber(r.entry_order_fee_dollars),
-          entryFeeDollars: optionalNumber(r.entry_fee_dollars),
-          exitFeeDollars: optionalNumber(r.exit_fee_dollars),
-          entryOrderQuantity: optionalNumber(r.entry_order_quantity),
+          entry: r.entry_price,
+          exit: r.exit_price,
+          pnl: r[netField],
+          pnlPct: r.net_pnl_percent,
+          fees: r.fees_dollars,
+          sizeUsd: r.size_usd,
+          rawPnlDollars: r.raw_pnl_dollars,
+          entryOrderFeeDollars: r.entry_order_fee_dollars,
+          entryFeeDollars: r.entry_fee_dollars,
+          exitFeeDollars: r.exit_fee_dollars,
+          entryOrderQuantity: r.entry_order_quantity,
           entryOrderQuantityUnit: r.entry_order_quantity_unit || null,
-          remainingOrderQuantityBeforeExit: optionalNumber(r.remaining_order_quantity_before_exit),
+          remainingOrderQuantityBeforeExit: r.remaining_order_quantity_before_exit,
           remainingOrderQuantityUnit: r.remaining_order_quantity_unit || null,
-          exitOrderQuantity: optionalNumber(r.exit_order_quantity),
+          exitOrderQuantity: r.exit_order_quantity,
           exitOrderQuantityUnit: r.exit_order_quantity_unit || null,
-          closedOrderQuantity: optionalNumber(r.closed_order_quantity),
+          closedOrderQuantity: r.closed_order_quantity,
           quantityUnit: r.quantity_unit || null,
-          entryFeeQuantity: optionalNumber(r.entry_fee_quantity),
-          exitFeeQuantity: optionalNumber(r.exit_fee_quantity),
+          entryFeeQuantity: r.entry_fee_quantity,
+          exitFeeQuantity: r.exit_fee_quantity,
           isPartialClose: optionalBoolean(r.is_partial_close),
-          partialFraction: optionalNumber(r.partial_fraction),
+          partialFraction: r.partial_fraction,
           symbol: r.symbol || null,
           brokerId: r.broker_id || null,
           accountId: r.account_id || null,
@@ -446,14 +484,14 @@
           executionMode: r.execution_mode || null,
           timeframe: r.timeframe || null,
           scopeKey: r.scope_key || null,
-          scopeKeyVersion: optionalNumber(r.scope_key_version),
+          scopeKeyVersion: r.scope_key_version,
           scopeComplete: optionalBoolean(r.scope_complete),
           frozenExitPolicyHash: r.frozen_exit_policy_hash || null,
           strategy: r.strategy_name || 'Unknown',
-          confidence: Number(r.confidence) || 0,
+          confidence: r.confidence,
           exitReason: r.exit_reason || 'unknown',
-          balance: Number(r.balance_after) || 0,
-          holdMins: Number(r.hold_time_minutes) || 0,
+          balance: r.balance_after,
+          holdMins: r.hold_time_minutes,
         };
       });
       return buildMetrics(trades, 'OGZPrime Backtest');
@@ -548,13 +586,14 @@
         ? (Number.isFinite(ratio) ? ratio : null)
         : grossW > 0 ? 'unbounded' : null;
       const totalPnl = trades.reduce((s, t) => s + t.pnl, 0);
-      const startBal = trades[0].balance ? trades[0].balance - trades[0].pnl : 10000;
-      const endBal = trades[trades.length - 1].balance || startBal + totalPnl;
+      const native = source === 'OGZPrime Backtest';
+      const startBal = native || trades[0].balance ? trades[0].balance - trades[0].pnl : 10000;
+      const endBal = native ? trades[trades.length - 1].balance : trades[trades.length - 1].balance || startBal + totalPnl;
       let peak = startBal, maxDD = 0;
       const eq = [{ trade: 0, equity: startBal }];
       let runBal = startBal;
       for (const t of trades) {
-        runBal = t.balance || runBal + t.pnl;
+        runBal = native ? t.balance : t.balance || runBal + t.pnl;
         if (runBal > peak) peak = runBal;
         const dd = peak > 0 ? ((peak - runBal) / peak) * 100 : 0;
         if (dd > maxDD) maxDD = dd;
@@ -777,8 +816,10 @@
         return `<div class="split-row"><div><span class="dir-badge ${dir === 'long' ? 'dir-long' : 'dir-short'}">${dir.toUpperCase()}</span><span style="color:${C.textMid};font-size:12px;margin-left:8px">${dt.length}</span></div>
           <div class="mono" style="font-size:12px"><span style="color:${C.textMid};margin-right:14px">${dt.length > 0 ? ((wins / dt.length) * 100).toFixed(0) : 0}%</span><span style="color:${pnl >= 0 ? C.green : C.red};font-weight:600">${fmtUsd(pnl)}</span></div></div>`;
       }).join('');
-      const tiers = [{ l: 'Low (0-40%)', a: 0, b: 40 }, { l: 'Mid (40-70%)', a: 40, b: 70 }, { l: 'High (70-90%)', a: 70, b: 90 }, { l: 'Max (90%+)', a: 90, b: 101 }].map(tier => {
-        const tt = trades.filter(t => t.confidence >= tier.a && t.confidence < tier.b);
+      const tiers = [{ l: 'Low (0-40%)', a: 0, b: 40 }, { l: 'Mid (40-70%)', a: 40, b: 70 }, { l: 'High (70-90%)', a: 70, b: 90 }, { l: 'Max (90%+)', a: 90, b: 101 }, { l: 'Unavailable', unavailable: true }].map(tier => {
+        const tt = trades.filter(t => tier.unavailable
+          ? t.confidence == null
+          : t.confidence != null && t.confidence >= tier.a && t.confidence < tier.b);
         const w = tt.filter(t => t.pnl > 0).length, p = tt.reduce((s, t) => s + t.pnl, 0);
         return `<div class="tier-row"><span style="color:${C.textMid}">${tier.l}</span>
           <div class="mono"><span style="color:${C.textDim};margin-right:14px">${tt.length}</span><span style="color:${C.textMid};margin-right:14px">${tt.length > 0 ? ((w / tt.length) * 100).toFixed(0) : 0}%</span><span style="color:${p >= 0 ? C.green : C.red}">${fmtUsd(p)}</span></div></div>`;
