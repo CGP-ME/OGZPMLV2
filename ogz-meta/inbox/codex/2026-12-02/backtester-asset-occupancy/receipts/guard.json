@@ -1,0 +1,69 @@
+{
+  "base": "2b36a0665a21e53ce90f7837b25dd38ac5d73482",
+  "receipts": [
+    {
+      "direction": "long",
+      "action": "BUY",
+      "before": null,
+      "after": {
+        "reason": "asset_already_open",
+        "nextDirection": "long",
+        "existingDirection": "long",
+        "existingTradeId": "synthetic-long"
+      }
+    },
+    {
+      "direction": "long",
+      "action": "SELL_SHORT",
+      "before": {
+        "reason": "same_symbol_hedge_blocked",
+        "nextDirection": "short",
+        "existingDirection": "long",
+        "existingTradeId": "synthetic-long"
+      },
+      "after": {
+        "reason": "asset_already_open",
+        "nextDirection": "short",
+        "existingDirection": "long",
+        "existingTradeId": "synthetic-long"
+      }
+    },
+    {
+      "direction": "long",
+      "exitsUnaffected": true,
+      "differentAssetEligible": true
+    },
+    {
+      "direction": "short",
+      "action": "BUY",
+      "before": {
+        "reason": "same_symbol_hedge_blocked",
+        "nextDirection": "long",
+        "existingDirection": "short",
+        "existingTradeId": "synthetic-short"
+      },
+      "after": {
+        "reason": "asset_already_open",
+        "nextDirection": "long",
+        "existingDirection": "short",
+        "existingTradeId": "synthetic-short"
+      }
+    },
+    {
+      "direction": "short",
+      "action": "SELL_SHORT",
+      "before": null,
+      "after": {
+        "reason": "asset_already_open",
+        "nextDirection": "short",
+        "existingDirection": "short",
+        "existingTradeId": "synthetic-short"
+      }
+    },
+    {
+      "direction": "short",
+      "exitsUnaffected": true,
+      "differentAssetEligible": true
+    }
+  ]
+}

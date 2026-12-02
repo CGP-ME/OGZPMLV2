@@ -1,0 +1,78 @@
+{
+  "sourceSha256": "f6de9758a79740ba5f4178cd333f2bf0f31688ec2f9953f5f5884d48ba4c1cdc",
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/158.0.8127.107",
+    "revision": "@03768130ff041b65ae5b9ec12e4f1902756ffb44",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "jsVersion": "15.8.62.84"
+  },
+  "observations": [
+    {
+      "name": "native",
+      "summary": {
+        "strategyName": "CandlePattern, OpeningRangeBreakout, NoWickImbalance, DonchianBreakout, PropSafeEMAPullback",
+        "startDate": "2025-01-02",
+        "endDate": "2025-01-03",
+        "startBalance": 10000,
+        "finalBalance": 10034.2761575,
+        "netPnL": 34.27615750000112,
+        "netPnLPct": 0.3427615750000112,
+        "totalTrades": 42,
+        "winners": 14,
+        "losers": 28,
+        "breakeven": 0,
+        "population": "completed_positions",
+        "totalExitEvents": 42,
+        "pendingPositions": 0,
+        "winRate": 33.33333333333333,
+        "profitFactor": 1.8031540569685085,
+        "avgWin": 5.496649821428605,
+        "avgLoss": -1.524176428571406,
+        "maxDrawdownPct": 0.3557894182140606,
+        "losingStreak": 10,
+        "winningStreak": 4,
+        "totalFees": 0
+      },
+      "configs": null,
+      "storageStatus": "Result saved in this browser.",
+      "keys": [
+        "run:1796243108748"
+      ],
+      "reopenedSummary": {
+        "strategyName": "CandlePattern, OpeningRangeBreakout, NoWickImbalance, DonchianBreakout, PropSafeEMAPullback",
+        "startDate": "2025-01-02",
+        "endDate": "2025-01-03",
+        "startBalance": 10000,
+        "finalBalance": 10034.2761575,
+        "netPnL": 34.27615750000112,
+        "netPnLPct": 0.3427615750000112,
+        "totalTrades": 42,
+        "winners": 14,
+        "losers": 28,
+        "breakeven": 0,
+        "population": "completed_positions",
+        "totalExitEvents": 42,
+        "pendingPositions": 0,
+        "winRate": 33.33333333333333,
+        "profitFactor": 1.8031540569685085,
+        "avgWin": 5.496649821428605,
+        "avgLoss": -1.524176428571406,
+        "maxDrawdownPct": 0.3557894182140606,
+        "losingStreak": 10,
+        "winningStreak": 4,
+        "totalFees": 0
+      }
+    }
+  ],
+  "exceptions": [],
+  "screenshots": {
+    "native": "browser-native.png"
+  },
+  "isolation": "scripts/test-isolated.py",
+  "rejectedImport": {
+    "message": "Result import error at data row 1, column \"net_pnl_dollars\": a finite number is required. No rows were imported.",
+    "sameData": true,
+    "sameStorage": true
+  }
+}

@@ -1,0 +1,1041 @@
+{
+  "sourceTree": "6838e58f0788e7e9d3ae9a5bfcd954485ec189c7",
+  "baseCommit": "2b36a0665a21e53ce90f7837b25dd38ac5d73482",
+  "sourceFileCount": 853,
+  "sourceManifestSha256": "140a26a7941a1342890bdd0b17a57b6ece8391e09c55bb4484e5d29c11a47e69",
+  "changedSourcePathsSinceBeforeReplay": [
+    "CHANGELOG.md",
+    "core/OrderExecutor.js"
+  ],
+  "sameHistoricalInputs": true,
+  "beforeReceipt": "ogz-meta/inbox/codex/2026-12-02/backtester-position-counts/receipts/candidate-reconciliation.json",
+  "beforeOverlappingPairs": 68,
+  "afterOverlappingPairs": 0,
+  "summary": {
+    "totalTrades": 42,
+    "totalExitEvents": 42,
+    "positionResults": {
+      "errors": [],
+      "pending": []
+    },
+    "winners": 14,
+    "losers": 28,
+    "breakeven": 0,
+    "winRate": "33.3",
+    "startingBalance": 10000,
+    "finalBalance": 10034.2761575,
+    "netPnlDollars": 34.27615750000112,
+    "netPnlPercent": "0.34",
+    "totalFeesPaid": 0,
+    "avgWinnerDollars": 5.496649821428605,
+    "avgLoserDollars": -1.524176428571406,
+    "avgWinnerPercent": "2.32",
+    "avgLoserPercent": "-0.92",
+    "maxDrawdownPercent": "0.36",
+    "maxDrawdownDollars": "35.58",
+    "profitFactor": "1.80",
+    "expectancy": "0.82",
+    "maxLosingStreak": 10,
+    "maxWinningStreak": 4,
+    "bestTrade": {
+      "number": 36,
+      "strategy": "DonchianBreakout",
+      "pnl": "29.97"
+    },
+    "worstTrade": {
+      "number": 18,
+      "strategy": "NoWickImbalance",
+      "pnl": "-2.81"
+    },
+    "strategyStats": {
+      "CandlePattern": {
+        "wins": 8,
+        "losses": 25,
+        "pnl": -31.672424999999183,
+        "count": 33
+      },
+      "OpeningRangeBreakout": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 0.09160000000001389,
+        "count": 1
+      },
+      "NoWickImbalance": {
+        "wins": 1,
+        "losses": 1,
+        "pnl": 0.7191525000000194,
+        "count": 2
+      },
+      "DonchianBreakout": {
+        "wins": 3,
+        "losses": 1,
+        "pnl": 62.92983750000018,
+        "count": 4
+      },
+      "PropSafeEMAPullback": {
+        "wins": 1,
+        "losses": 1,
+        "pnl": 2.207992500000074,
+        "count": 2
+      }
+    },
+    "exitStats": {
+      "trailing_stop": {
+        "count": 6,
+        "pnl": 1.087507500000136
+      },
+      "stop_loss": {
+        "count": 24,
+        "pnl": -41.29983999999948
+      },
+      "take_profit": {
+        "count": 3,
+        "pnl": 5.970225000000106
+      },
+      "invalidation": {
+        "count": 1,
+        "pnl": -0.24743249999997732
+      },
+      "max_hold_winner": {
+        "count": 3,
+        "pnl": 6.5970650000000965
+      },
+      "max_hold_loser": {
+        "count": 2,
+        "pnl": -1.0086374999999315
+      },
+      "channel_trail": {
+        "count": 2,
+        "pnl": 53.84130000000019
+      },
+      "BACKTEST_END_CLOSE": {
+        "count": 1,
+        "pnl": 9.335969999999975
+      }
+    },
+    "initialBalance": 10000,
+    "totalReturn": 0.3427615749999946,
+    "totalPnL": 34.27615750000112,
+    "duration": "70.4s",
+    "candlesProcessed": 4831,
+    "candlesAttempted": 4831,
+    "candlesAccepted": 4831,
+    "candlesRejected": 0,
+    "inputErrors": 0,
+    "errors": 0,
+    "executionErrors": 0,
+    "windowEndErrors": 0,
+    "executionComplete": true
+  },
+  "rowsReconciled": 42,
+  "persistedOutcomesReconciled": 42,
+  "rows": [
+    {
+      "tradeId": "SIM_1796242902194_dc3ggh",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 8,
+      "gross": 0.25596000000001595,
+      "fees": 0,
+      "net": 0.25596000000001595,
+      "balance": 10000.25596,
+      "ledgerNet": 0.25596000000001595
+    },
+    {
+      "tradeId": "SIM_1796242902557_hh7w2e",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 10,
+      "gross": -2.330724999999987,
+      "fees": 0,
+      "net": -2.330724999999987,
+      "balance": 9997.925235,
+      "ledgerNet": -2.3307249999999726
+    },
+    {
+      "tradeId": "SIM_1796242902305_muzifo",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 10,
+      "gross": 0.09160000000001389,
+      "fees": 0,
+      "net": 0.09160000000001389,
+      "balance": 9998.016835,
+      "ledgerNet": 0.09160000000001389
+    },
+    {
+      "tradeId": "SIM_1796242902665_cmugsj",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 17,
+      "gross": -1.7991525,
+      "fees": 0,
+      "net": -1.7991525,
+      "balance": 9996.2176825,
+      "ledgerNet": -1.799152499999991
+    },
+    {
+      "tradeId": "SIM_1796242902927_uykux3",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 13,
+      "gross": -2.1202024999999693,
+      "fees": 0,
+      "net": -2.1202024999999693,
+      "balance": 9994.09748,
+      "ledgerNet": -2.1202024999999765
+    },
+    {
+      "tradeId": "SIM_1796242903024_m14o4n",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 13,
+      "gross": -1.3094249999999619,
+      "fees": 0,
+      "net": -1.3094249999999619,
+      "balance": 9992.788055,
+      "ledgerNet": -1.3094249999999477
+    },
+    {
+      "tradeId": "SIM_1796242903187_ydj0w9",
+      "symbol": "MARA",
+      "direction": "short",
+      "quantity": 11,
+      "gross": 2.6650800000000494,
+      "fees": 0,
+      "net": 2.6650800000000494,
+      "balance": 9995.453135000002,
+      "ledgerNet": 2.6650800000000743
+    },
+    {
+      "tradeId": "SIM_1796242903884_d4otmv",
+      "symbol": "MARA",
+      "direction": "short",
+      "quantity": 7,
+      "gross": 0.33433750000003215,
+      "fees": 0,
+      "net": 0.33433750000003215,
+      "balance": 9995.787472500002,
+      "ledgerNet": 0.33433750000003215
+    },
+    {
+      "tradeId": "SIM_1796242904567_d3pipn",
+      "symbol": "MARA",
+      "direction": "short",
+      "quantity": 7,
+      "gross": -0.1210299999999691,
+      "fees": 0,
+      "net": -0.1210299999999691,
+      "balance": 9995.666442500002,
+      "ledgerNet": -0.12102999999997621
+    },
+    {
+      "tradeId": "SIM_1796242904848_fke273",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 7,
+      "gross": -1.030574999999967,
+      "fees": 0,
+      "net": -1.030574999999967,
+      "balance": 9994.635867500001,
+      "ledgerNet": -1.0305749999999705
+    },
+    {
+      "tradeId": "SIM_1796242905175_4hekht",
+      "symbol": "MARA",
+      "direction": "short",
+      "quantity": 8,
+      "gross": -1.2978599999999858,
+      "fees": 0,
+      "net": -1.2978599999999858,
+      "balance": 9993.3380075,
+      "ledgerNet": -1.2978599999999858
+    },
+    {
+      "tradeId": "SIM_1796242904332_gyefjc",
+      "symbol": "NVDA",
+      "direction": "short",
+      "quantity": 2,
+      "gross": -2.48466499999995,
+      "fees": 0,
+      "net": -2.48466499999995,
+      "balance": 9990.8533425,
+      "ledgerNet": -2.48466499999995
+    },
+    {
+      "tradeId": "SIM_1796242906467_2ibzpz",
+      "symbol": "MARA",
+      "direction": "short",
+      "quantity": 10,
+      "gross": -1.5746999999999645,
+      "fees": 0,
+      "net": -1.5746999999999645,
+      "balance": 9989.278642500001,
+      "ledgerNet": -1.5746999999999503
+    },
+    {
+      "tradeId": "SIM_1796242907595_lm4xtu",
+      "symbol": "NVDA",
+      "direction": "long",
+      "quantity": 2,
+      "gross": -2.496029999999905,
+      "fees": 0,
+      "net": -2.496029999999905,
+      "balance": 9986.782612500001,
+      "ledgerNet": -2.496029999999905
+    },
+    {
+      "tradeId": "SIM_1796242908228_pmbgg9",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 8,
+      "gross": -1.8995200000000239,
+      "fees": 0,
+      "net": -1.8995200000000239,
+      "balance": 9984.8830925,
+      "ledgerNet": -1.8995200000000239
+    },
+    {
+      "tradeId": "SIM_1796242909362_zak38m",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 8,
+      "gross": -1.3380399999999781,
+      "fees": 0,
+      "net": -1.3380399999999781,
+      "balance": 9983.5450525,
+      "ledgerNet": -1.3380399999999781
+    },
+    {
+      "tradeId": "SIM_1796242909821_2rfy0o",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 8,
+      "gross": -1.176919999999967,
+      "fees": 0,
+      "net": -1.176919999999967,
+      "balance": 9982.3681325,
+      "ledgerNet": -1.176919999999967
+    },
+    {
+      "tradeId": "SIM_1796242908236_0r8jca",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 11,
+      "gross": -2.8093724999999896,
+      "fees": 0,
+      "net": -2.8093724999999896,
+      "balance": 9979.55876,
+      "ledgerNet": -2.8093724999999807
+    },
+    {
+      "tradeId": "SIM_1796242910349_gh2leb",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 8,
+      "gross": 0.42348000000001207,
+      "fees": 0,
+      "net": 0.42348000000001207,
+      "balance": 9979.98224,
+      "ledgerNet": 0.42348000000001207
+    },
+    {
+      "tradeId": "SIM_1796242910720_tyyh06",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 12,
+      "gross": -1.08359999999999,
+      "fees": 0,
+      "net": -1.08359999999999,
+      "balance": 9978.89864,
+      "ledgerNet": -1.08359999999999
+    },
+    {
+      "tradeId": "SIM_1796242911424_ruajyg",
+      "symbol": "MARA",
+      "direction": "short",
+      "quantity": 7,
+      "gross": -1.2749624999999725,
+      "fees": 0,
+      "net": -1.2749624999999725,
+      "balance": 9977.6236775,
+      "ledgerNet": -1.2749624999999583
+    },
+    {
+      "tradeId": "SIM_1796242911441_tyv0s8",
+      "symbol": "RIOT",
+      "direction": "short",
+      "quantity": 15,
+      "gross": -1.8048749999999902,
+      "fees": 0,
+      "net": -1.8048749999999902,
+      "balance": 9975.8188025,
+      "ledgerNet": -1.8048749999999814
+    },
+    {
+      "tradeId": "SIM_1796242911739_u717dl",
+      "symbol": "RIOT",
+      "direction": "short",
+      "quantity": 14,
+      "gross": 1.5355200000000373,
+      "fees": 0,
+      "net": 1.5355200000000373,
+      "balance": 9977.3543225,
+      "ledgerNet": 1.535520000000048
+    },
+    {
+      "tradeId": "SIM_1796242912335_xqnil7",
+      "symbol": "MARA",
+      "direction": "short",
+      "quantity": 8,
+      "gross": 0.103160000000031,
+      "fees": 0,
+      "net": 0.103160000000031,
+      "balance": 9977.4574825,
+      "ledgerNet": 0.103160000000031
+    },
+    {
+      "tradeId": "SIM_1796242911408_dgcald",
+      "symbol": "NVDA",
+      "direction": "short",
+      "quantity": 2,
+      "gross": -2.4318799999999783,
+      "fees": 0,
+      "net": -2.4318799999999783,
+      "balance": 9975.0256025,
+      "ledgerNet": -2.4318799999999783
+    },
+    {
+      "tradeId": "SIM_1796242913734_v6285r",
+      "symbol": "MARA",
+      "direction": "short",
+      "quantity": 8,
+      "gross": -1.176840000000027,
+      "fees": 0,
+      "net": -1.176840000000027,
+      "balance": 9973.8487625,
+      "ledgerNet": -1.176840000000027
+    },
+    {
+      "tradeId": "SIM_1796242915690_jq03u7",
+      "symbol": "NVDA",
+      "direction": "short",
+      "quantity": 2,
+      "gross": -2.494070000000022,
+      "fees": 0,
+      "net": -2.494070000000022,
+      "balance": 9971.3546925,
+      "ledgerNet": -2.494070000000022
+    },
+    {
+      "tradeId": "SIM_1796242917663_ltg13v",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 11,
+      "gross": -1.673237499999935,
+      "fees": 0,
+      "net": -1.673237499999935,
+      "balance": 9969.681455,
+      "ledgerNet": -1.6732374999999138
+    },
+    {
+      "tradeId": "SIM_1796242913090_67odrf",
+      "symbol": "RIOT",
+      "direction": "short",
+      "quantity": 14,
+      "gross": -1.404549999999972,
+      "fees": 0,
+      "net": -1.404549999999972,
+      "balance": 9968.276905,
+      "ledgerNet": -1.404549999999972
+    },
+    {
+      "tradeId": "SIM_1796242921003_ycw000",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 7,
+      "gross": -0.2474324999999773,
+      "fees": 0,
+      "net": -0.2474324999999773,
+      "balance": 9968.0294725,
+      "ledgerNet": -0.24743249999998795
+    },
+    {
+      "tradeId": "SIM_1796242919756_nh44r6",
+      "symbol": "MARA",
+      "direction": "short",
+      "quantity": 11,
+      "gross": -1.8931274999999737,
+      "fees": 0,
+      "net": -1.8931274999999737,
+      "balance": 9966.136345,
+      "ledgerNet": -1.893127499999963
+    },
+    {
+      "tradeId": "SIM_1796242922508_txcqzf",
+      "symbol": "RIOT",
+      "direction": "short",
+      "quantity": 13,
+      "gross": -1.1754599999999762,
+      "fees": 0,
+      "net": -1.1754599999999762,
+      "balance": 9964.960885,
+      "ledgerNet": -1.1754599999999868
+    },
+    {
+      "tradeId": "SIM_1796242920957_9tu1uw",
+      "symbol": "NVDA",
+      "direction": "long",
+      "quantity": 2,
+      "gross": 0.7238600000000588,
+      "fees": 0,
+      "net": 0.7238600000000588,
+      "balance": 9965.684745,
+      "ledgerNet": 0.7238600000000588
+    },
+    {
+      "tradeId": "SIM_1796242922479_q3pgkt",
+      "symbol": "MARA",
+      "direction": "short",
+      "quantity": 10,
+      "gross": -0.8719499999999769,
+      "fees": 0,
+      "net": -0.8719499999999769,
+      "balance": 9964.812795,
+      "ledgerNet": -0.8719499999999698
+    },
+    {
+      "tradeId": "SIM_1796242924969_7cx747",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 25,
+      "gross": -0.13668749999995455,
+      "fees": 0,
+      "net": -0.13668749999995455,
+      "balance": 9964.6761075,
+      "ledgerNet": -0.1366874999999368
+    },
+    {
+      "tradeId": "SIM_1796242926349_ejnc8k",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 25,
+      "gross": 29.96812500000008,
+      "fees": 0,
+      "net": 29.96812500000008,
+      "balance": 9994.644232499999,
+      "ledgerNet": 29.9681250000001
+    },
+    {
+      "tradeId": "SIM_1796242943720_0i7qvg",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 15,
+      "gross": 1.769625000000019,
+      "fees": 0,
+      "net": 1.769625000000019,
+      "balance": 9996.4138575,
+      "ledgerNet": 1.769625000000019
+    },
+    {
+      "tradeId": "SIM_1796242945561_an2m5s",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 10,
+      "gross": -1.220049999999997,
+      "fees": 0,
+      "net": -1.220049999999997,
+      "balance": 9995.1938075,
+      "ledgerNet": -1.2200500000000005
+    },
+    {
+      "tradeId": "SIM_1796242926337_g7byj0",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 15,
+      "gross": 23.873175000000106,
+      "fees": 0,
+      "net": 23.873175000000106,
+      "balance": 10019.0669825,
+      "ledgerNet": 23.873175000000117
+    },
+    {
+      "tradeId": "SIM_1796242949112_f1q6pd",
+      "symbol": "MARA",
+      "direction": "long",
+      "quantity": 9,
+      "gross": 2.3446800000000287,
+      "fees": 0,
+      "net": 2.3446800000000287,
+      "balance": 10021.4116625,
+      "ledgerNet": 2.344680000000011
+    },
+    {
+      "tradeId": "SIM_1796242949138_cu9hsn",
+      "symbol": "RIOT",
+      "direction": "long",
+      "quantity": 10,
+      "gross": 3.528525000000009,
+      "fees": 0,
+      "net": 3.528525000000009,
+      "balance": 10024.9401875,
+      "ledgerNet": 3.528525000000016
+    },
+    {
+      "tradeId": "SIM_1796242925667_w84ea2",
+      "symbol": "NVDA",
+      "direction": "long",
+      "quantity": 2,
+      "gross": 9.335969999999975,
+      "fees": 0,
+      "net": 9.335969999999975,
+      "balance": 10034.2761575,
+      "ledgerNet": 9.335969999999975
+    }
+  ],
+  "successfulReentriesAfterClose": [
+    {
+      "symbol": "MARA",
+      "previousTradeId": "SIM_1796242902194_dc3ggh",
+      "previousExit": "2025-01-02T14:53:00.000Z",
+      "nextTradeId": "SIM_1796242902557_hh7w2e",
+      "nextEntry": "2025-01-02T14:55:00.000Z"
+    },
+    {
+      "symbol": "MARA",
+      "previousTradeId": "SIM_1796242902557_hh7w2e",
+      "previousExit": "2025-01-02T14:57:00.000Z",
+      "nextTradeId": "SIM_1796242902927_uykux3",
+      "nextEntry": "2025-01-02T15:05:00.000Z"
+    },
+    {
+      "symbol": "MARA",
+      "previousTradeId": "SIM_1796242902927_uykux3",
+      "previousExit": "2025-01-02T15:07:00.000Z",
+      "nextTradeId": "SIM_1796242903187_ydj0w9",
+      "nextEntry": "2025-01-02T15:12:00.000Z"
+    },
+    {
+      "symbol": "MARA",
+      "previousTradeId": "SIM_1796242903187_ydj0w9",
+      "previousExit": "2025-01-02T15:20:00.000Z",
+      "nextTradeId": "SIM_1796242903884_d4otmv",
+      "nextEntry": "2025-01-02T15:34:00.000Z"
+    },
+    {
+      "symbol": "MARA",
+      "previousTradeId": "SIM_1796242903884_d4otmv",
+      "previousExit": "2025-01-02T15:49:00.000Z",
+      "nextTradeId": "SIM_1796242904567_d3pipn",
+      "nextEntry": "2025-01-02T15:50:00.000Z"
+    },
+    {
+      "symbol": "MARA",
+      "previousTradeId": "SIM_1796242904567_d3pipn",
+      "previousExit": "2025-01-02T15:55:00.000Z",
+      "nextTradeId": "SIM_1796242904848_fke273",
+      "nextEntry": "2025-01-02T15:55:00.000Z"
+    },
+    {
+      "symbol": "MARA",
+      "previousTradeId": "SIM_1796242904848_fke273",
+      "previousExit": "2025-01-02T16:00:00.000Z",
+      "nextTradeId": "SIM_1796242905175_4hekht",
+      "nextEntry": "2025-01-02T16:00:00.000Z"
+    },
+    {
+      "symbol": "MARA",
+      "previousTradeId": "SIM_1796242905175_4hekht",
+      "previousExit": "2025-01-02T16:24:00.000Z",
+      "nextTradeId": "SIM_1796242906467_2ibzpz",
+      "nextEntry": "2025-01-02T16:25:00.000Z"
+    },
+    {
+      "symbol": "MARA",
+      "previousTradeId": "SIM_1796242906467_2ibzpz",
+      "previousExit": "2025-01-02T16:41:00.000Z",
+      "nextTradeId": "SIM_1796242908228_pmbgg9",
+      "nextEntry": "2025-01-02T17:05:00.000Z"
+    },
+    {
+      "symbol": "MARA",
+      "previousTradeId": "SIM_1796242908228_pmbgg9",
+      "previousExit": "2025-01-02T17:30:00.000Z",
+      "nextTradeId": "SIM_1796242909362_zak38m",
+      "nextEntry": "2025-01-02T17:30:00.000Z"
+    },
+    {
+      "symbol": "MARA",
+      "previousTradeId": "SIM_1796242909362_zak38m",
+      "previousExit": "2025-01-02T17:36:00.000Z",
+      "nextTradeId": "SIM_1796242909821_2rfy0o",
+      "nextEntry": "2025-01-02T17:40:00.000Z"
+    },
+    {
+      "symbol": "MARA",
+      "previousTradeId": "SIM_1796242909821_2rfy0o",
+      "previousExit": "2025-01-02T17:49:00.000Z",
+      "nextTradeId": "SIM_1796242910349_gh2leb",
+      "nextEntry": "2025-01-02T17:50:00.000Z"
+    },
+    {
+      "symbol": "MARA",
+      "previousTradeId": "SIM_1796242910349_gh2leb",
+      "previousExit": "2025-01-02T18:03:00.000Z",
+      "nextTradeId": "SIM_1796242911424_ruajyg",
+      "nextEntry": "2025-01-02T18:05:00.000Z"
+    },
+    {
+      "symbol": "MARA",
+      "previousTradeId": "SIM_1796242911424_ruajyg",
+      "previousExit": "2025-01-02T18:09:00.000Z",
+      "nextTradeId": "SIM_1796242912335_xqnil7",
+      "nextEntry": "2025-01-02T18:20:00.000Z"
+    },
+    {
+      "symbol": "MARA",
+      "previousTradeId": "SIM_1796242912335_xqnil7",
+      "previousExit": "2025-01-02T18:38:00.000Z",
+      "nextTradeId": "SIM_1796242913734_v6285r",
+      "nextEntry": "2025-01-02T18:40:00.000Z"
+    },
+    {
+      "symbol": "MARA",
+      "previousTradeId": "SIM_1796242913734_v6285r",
+      "previousExit": "2025-01-02T19:26:00.000Z",
+      "nextTradeId": "SIM_1796242917663_ltg13v",
+      "nextEntry": "2025-01-02T19:30:00.000Z"
+    },
+    {
+      "symbol": "MARA",
+      "previousTradeId": "SIM_1796242917663_ltg13v",
+      "previousExit": "2025-01-02T19:59:00.000Z",
+      "nextTradeId": "SIM_1796242919756_nh44r6",
+      "nextEntry": "2025-01-02T20:00:00.000Z"
+    },
+    {
+      "symbol": "MARA",
+      "previousTradeId": "SIM_1796242919756_nh44r6",
+      "previousExit": "2025-01-02T20:29:00.000Z",
+      "nextTradeId": "SIM_1796242922479_q3pgkt",
+      "nextEntry": "2025-01-02T20:30:00.000Z"
+    },
+    {
+      "symbol": "MARA",
+      "previousTradeId": "SIM_1796242922479_q3pgkt",
+      "previousExit": "2025-01-03T00:00:00.000Z",
+      "nextTradeId": "SIM_1796242926337_g7byj0",
+      "nextEntry": "2025-01-03T14:35:00.000Z"
+    },
+    {
+      "symbol": "MARA",
+      "previousTradeId": "SIM_1796242926337_g7byj0",
+      "previousExit": "2025-01-03T17:57:00.000Z",
+      "nextTradeId": "SIM_1796242949112_f1q6pd",
+      "nextEntry": "2025-01-03T18:00:00.000Z"
+    },
+    {
+      "symbol": "NVDA",
+      "previousTradeId": "SIM_1796242904332_gyefjc",
+      "previousExit": "2025-01-02T16:25:00.000Z",
+      "nextTradeId": "SIM_1796242907595_lm4xtu",
+      "nextEntry": "2025-01-02T16:50:00.000Z"
+    },
+    {
+      "symbol": "NVDA",
+      "previousTradeId": "SIM_1796242907595_lm4xtu",
+      "previousExit": "2025-01-02T17:28:00.000Z",
+      "nextTradeId": "SIM_1796242911408_dgcald",
+      "nextEntry": "2025-01-02T18:05:00.000Z"
+    },
+    {
+      "symbol": "NVDA",
+      "previousTradeId": "SIM_1796242911408_dgcald",
+      "previousExit": "2025-01-02T19:05:00.000Z",
+      "nextTradeId": "SIM_1796242915690_jq03u7",
+      "nextEntry": "2025-01-02T19:05:00.000Z"
+    },
+    {
+      "symbol": "NVDA",
+      "previousTradeId": "SIM_1796242915690_jq03u7",
+      "previousExit": "2025-01-02T19:49:00.000Z",
+      "nextTradeId": "SIM_1796242920957_9tu1uw",
+      "nextEntry": "2025-01-02T20:15:00.000Z"
+    },
+    {
+      "symbol": "NVDA",
+      "previousTradeId": "SIM_1796242920957_9tu1uw",
+      "previousExit": "2025-01-03T00:00:00.000Z",
+      "nextTradeId": "SIM_1796242925667_w84ea2",
+      "nextEntry": "2025-01-03T13:45:00.000Z"
+    },
+    {
+      "symbol": "RIOT",
+      "previousTradeId": "SIM_1796242902305_muzifo",
+      "previousExit": "2025-01-02T14:57:00.000Z",
+      "nextTradeId": "SIM_1796242902665_cmugsj",
+      "nextEntry": "2025-01-02T14:58:00.000Z"
+    },
+    {
+      "symbol": "RIOT",
+      "previousTradeId": "SIM_1796242902665_cmugsj",
+      "previousExit": "2025-01-02T15:06:00.000Z",
+      "nextTradeId": "SIM_1796242903024_m14o4n",
+      "nextEntry": "2025-01-02T15:07:00.000Z"
+    },
+    {
+      "symbol": "RIOT",
+      "previousTradeId": "SIM_1796242903024_m14o4n",
+      "previousExit": "2025-01-02T15:12:00.000Z",
+      "nextTradeId": "SIM_1796242908236_0r8jca",
+      "nextEntry": "2025-01-02T17:05:00.000Z"
+    },
+    {
+      "symbol": "RIOT",
+      "previousTradeId": "SIM_1796242908236_0r8jca",
+      "previousExit": "2025-01-02T17:50:00.000Z",
+      "nextTradeId": "SIM_1796242910720_tyyh06",
+      "nextEntry": "2025-01-02T17:55:00.000Z"
+    },
+    {
+      "symbol": "RIOT",
+      "previousTradeId": "SIM_1796242910720_tyyh06",
+      "previousExit": "2025-01-02T18:04:00.000Z",
+      "nextTradeId": "SIM_1796242911441_tyv0s8",
+      "nextEntry": "2025-01-02T18:05:00.000Z"
+    },
+    {
+      "symbol": "RIOT",
+      "previousTradeId": "SIM_1796242911441_tyv0s8",
+      "previousExit": "2025-01-02T18:10:00.000Z",
+      "nextTradeId": "SIM_1796242911739_u717dl",
+      "nextEntry": "2025-01-02T18:10:00.000Z"
+    },
+    {
+      "symbol": "RIOT",
+      "previousTradeId": "SIM_1796242911739_u717dl",
+      "previousExit": "2025-01-02T18:27:00.000Z",
+      "nextTradeId": "SIM_1796242913090_67odrf",
+      "nextEntry": "2025-01-02T18:30:00.000Z"
+    },
+    {
+      "symbol": "RIOT",
+      "previousTradeId": "SIM_1796242913090_67odrf",
+      "previousExit": "2025-01-02T20:14:00.000Z",
+      "nextTradeId": "SIM_1796242921003_ycw000",
+      "nextEntry": "2025-01-02T20:15:00.000Z"
+    },
+    {
+      "symbol": "RIOT",
+      "previousTradeId": "SIM_1796242921003_ycw000",
+      "previousExit": "2025-01-02T20:16:00.000Z",
+      "nextTradeId": "SIM_1796242922508_txcqzf",
+      "nextEntry": "2025-01-02T20:30:00.000Z"
+    },
+    {
+      "symbol": "RIOT",
+      "previousTradeId": "SIM_1796242922508_txcqzf",
+      "previousExit": "2025-01-02T20:52:00.000Z",
+      "nextTradeId": "SIM_1796242924969_7cx747",
+      "nextEntry": "2025-01-02T20:55:00.000Z"
+    },
+    {
+      "symbol": "RIOT",
+      "previousTradeId": "SIM_1796242924969_7cx747",
+      "previousExit": "2025-01-03T05:00:00.000Z",
+      "nextTradeId": "SIM_1796242926349_ejnc8k",
+      "nextEntry": "2025-01-03T14:35:00.000Z"
+    },
+    {
+      "symbol": "RIOT",
+      "previousTradeId": "SIM_1796242926349_ejnc8k",
+      "previousExit": "2025-01-03T17:13:00.000Z",
+      "nextTradeId": "SIM_1796242943720_0i7qvg",
+      "nextEntry": "2025-01-03T17:15:00.000Z"
+    },
+    {
+      "symbol": "RIOT",
+      "previousTradeId": "SIM_1796242943720_0i7qvg",
+      "previousExit": "2025-01-03T17:26:00.000Z",
+      "nextTradeId": "SIM_1796242945561_an2m5s",
+      "nextEntry": "2025-01-03T17:30:00.000Z"
+    },
+    {
+      "symbol": "RIOT",
+      "previousTradeId": "SIM_1796242945561_an2m5s",
+      "previousExit": "2025-01-03T17:54:00.000Z",
+      "nextTradeId": "SIM_1796242949138_cu9hsn",
+      "nextEntry": "2025-01-03T18:00:00.000Z"
+    }
+  ],
+  "windowEndCloseCount": 1,
+  "entryRefusalLogCount": 441,
+  "refusalExamples": [
+    "[ENTRY] Refusing BUY for MARA: asset_already_open existing=long trade=SIM_1796242902194_dc3ggh next=long",
+    "[ENTRY] Refusing BUY for RIOT: asset_already_open existing=long trade=SIM_1796242902305_muzifo next=long",
+    "[ENTRY] Refusing BUY for RIOT: asset_already_open existing=long trade=SIM_1796242902305_muzifo next=long"
+  ],
+  "symbolCounts": {
+    "MARA": 21,
+    "RIOT": 15,
+    "NVDA": 6
+  },
+  "directionCounts": {
+    "long": 25,
+    "short": 17
+  },
+  "entryFrameCounts": {
+    "1m": 9,
+    "5m": 26,
+    "15m": 7
+  },
+  "capture": {
+    "launcherExit": 0,
+    "elapsedSeconds": 73.6654405593872,
+    "extractionError": null,
+    "fixture": {
+      "sourceCommit": "2b36a0665a21e53ce90f7837b25dd38ac5d73482",
+      "childArgv": [
+        "node",
+        "run-empire-v2.js"
+      ],
+      "childStarted": true,
+      "childExit": 0,
+      "fixtureError": null,
+      "archiveError": null,
+      "stdoutStart": 0,
+      "stderrStart": 94,
+      "stdoutEnd": 8803,
+      "stderrEnd": 343601,
+      "archiveStart": 8803,
+      "archiveEnd": 1437820,
+      "fixtureExit": 0
+    },
+    "files": [
+      {
+        "path": "capture-inputs.json",
+        "bytes": 15069,
+        "sha256": "1f58510cf15874370f179ae784bcdbf8dbaf73f9c5f0cbf73193f88e799517ce"
+      },
+      {
+        "path": "child.stderr",
+        "bytes": 343507,
+        "sha256": "05b847ef4375001db9571175d42adcd436d2d6595625f5dc55964da345b5b42d"
+      },
+      {
+        "path": "child.stdout",
+        "bytes": 8803,
+        "sha256": "2d6f0d320b799e373318f0d9172b084ee7dd31433db344534fe1be675c368473"
+      },
+      {
+        "path": "generated/run/fixture-receipt.json",
+        "bytes": 321,
+        "sha256": "97b8d64fc591e0ae8c650598d31a8a1a9702455a510c34c51e3629d35ac93511"
+      },
+      {
+        "path": "generated/run/input-verification.json",
+        "bytes": 26963,
+        "sha256": "bb88c4e681413ff5920bae20bc85c5926c504fee53929c26fc11803925a8cf83"
+      },
+      {
+        "path": "generated/run/isolation-guard.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "generated/run/isolation-guard.stdout",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "generated/run/occupancy.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "generated/run/occupancy.stdout",
+        "bytes": 2419,
+        "sha256": "e20785727d93a8f873b2c820b6fd3143340de1d5e747bb167c9a2cf8ab6ab957"
+      },
+      {
+        "path": "generated/run/reports/ledger/autopsy_2026-12-02.jsonl",
+        "bytes": 21621903,
+        "sha256": "54df0a747302586075a1f67455805bf34a3d78ed924a3d208135472f25946bd9"
+      },
+      {
+        "path": "generated/run/reports/ledger/decisions_2026-12-02.jsonl",
+        "bytes": 357036,
+        "sha256": "281f6ea70b565aec2c37d55923a8efac86d8d1728f877cee18d7dd74dc676dcc"
+      },
+      {
+        "path": "generated/run/reports/runs/1796242972025-17-working-lifecycle-two-sessions-02-bbd5a749-d024-487f-95b4-cf0a8b4e377e/report-native-streams.json",
+        "bytes": 495831,
+        "sha256": "01707b6ced5094139772b4640f3db65f6155d307fe169910ab325a61313c3cd6"
+      },
+      {
+        "path": "generated/run/reports/runs/1796242972025-17-working-lifecycle-two-sessions-02-bbd5a749-d024-487f-95b4-cf0a8b4e377e/trades.csv",
+        "bytes": 28604,
+        "sha256": "95368fa4b796a01471a6d9b4a56934dd9031b01b473c48950dc92a69e89e79ed"
+      },
+      {
+        "path": "generated/run/run-descriptor.json",
+        "bytes": 10984,
+        "sha256": "cd120434f401bf4ddd6921634820d4419b6b27dbc3398768a0e8ce95caca7ef8"
+      },
+      {
+        "path": "generated/run/source-verification.json",
+        "bytes": 127728,
+        "sha256": "70c778657387cc229da205329496c49d429a7ba36712a0050ee4eac4d44c0086"
+      },
+      {
+        "path": "generated/run/state/runtime-audit/fatal-events.jsonl",
+        "bytes": 806,
+        "sha256": "db4ca57f2e06e22acf14b44b7923c1c6adf641290837fe2227fbafb7211e7cf6"
+      },
+      {
+        "path": "generated/workspace/data/state-paper.json",
+        "bytes": 2843,
+        "sha256": "5a51caf324213b4f755910983d07b4915fca926300b1f06b396a8bcffd650208"
+      },
+      {
+        "path": "generated/workspace/logs/metrics.json",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "generated/workspace/logs/telemetry.jsonl",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "generated/workspace/trai_brain/trai_journal.jsonl",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "generated.tar.gz",
+        "bytes": 1429017,
+        "sha256": "ae7e6881fa589c0961a6a6a986554731fd7717d1336cc61b11afda45c9f5fdbf"
+      },
+      {
+        "path": "launcher.stderr",
+        "bytes": 94,
+        "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+      },
+      {
+        "path": "transport.stderr",
+        "bytes": 343932,
+        "sha256": "6aa6d1f984ffed0a0bd370a2a19d1a331989f447f1fbb088debba66303d880ee"
+      },
+      {
+        "path": "transport.stdout",
+        "bytes": 1437820,
+        "sha256": "961484893ab5ec8438c09756c1962c41839d2f463a0c958666682da294600921"
+      }
+    ]
+  },
+  "reportSha256": "01707b6ced5094139772b4640f3db65f6155d307fe169910ab325a61313c3cd6",
+  "all19SharedSourceFilesUnchanged": true,
+  "livePaperActivation": false,
+  "mercuryCalls": 0
+}

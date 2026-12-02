@@ -1769,7 +1769,6 @@ class OrderExecutor {
       return null;
     }
     const nextDirection = action === 'BUY' ? 'long' : 'short';
-    const oppositeDirection = nextDirection === 'long' ? 'short' : 'long';
     const activeTrades = typeof stateManager.getTradesBySymbol === 'function'
       ? stateManager.getTradesBySymbol(symbol)
       : [];
@@ -1789,18 +1788,14 @@ class OrderExecutor {
       };
     }
 
-    const oppositeTrade = activeTrades.find((trade) => {
-      if (!trade || typeof trade !== 'object') return false;
-      const direction = this._activeTradeDirection(trade);
-      return direction === oppositeDirection;
-    });
-    if (!oppositeTrade) return null;
+    const existingTrade = activeTrades[0];
+    if (!existingTrade) return null;
 
     return {
-      reason: 'same_symbol_hedge_blocked',
+      reason: 'asset_already_open',
       nextDirection,
-      existingDirection: oppositeDirection,
-      existingTradeId: oppositeTrade.orderId || oppositeTrade.id || null,
+      existingDirection: this._activeTradeDirection(existingTrade),
+      existingTradeId: existingTrade.orderId || existingTrade.id || null,
     };
   }
 
@@ -3156,7 +3151,7 @@ class OrderExecutor {
       }
       const hedgeBlock = this._sameSymbolHedgeBlock(decision.action, symbol);
       if (hedgeBlock) {
-        console.error(`[ENTRY] Refusing ${decision.action} for ${symbol}: same-symbol hedge blocked existing=${hedgeBlock.existingDirection} trade=${hedgeBlock.existingTradeId || 'unknown'} next=${hedgeBlock.nextDirection}`);
+        console.error(`[ENTRY] Refusing ${decision.action} for ${symbol}: ${hedgeBlock.reason} existing=${hedgeBlock.existingDirection} trade=${hedgeBlock.existingTradeId || 'unknown'} next=${hedgeBlock.nextDirection}`);
         emitTrace(this.ctx, 'ORDER_BLOCKED', {
           ...executionScope,
           traceId,
