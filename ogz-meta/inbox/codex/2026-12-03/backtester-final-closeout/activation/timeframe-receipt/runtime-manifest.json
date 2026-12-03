@@ -1,0 +1,64 @@
+{
+  "sourceCommit": "7233d13b76d13ef13a20bf311bb5c4d0f49e75af",
+  "workingTradingLoopSha256": "65fe4c168fcf383bcd3778169278f9c8d534a30fcce3a232cda5bd1c8cf9e2aa",
+  "observationWindowEnd": "2026-12-03T15:55:31+00:00",
+  "stateCaptureAt": "2026-12-03T15:55:32.111848+00:00",
+  "files": {
+    "RUNTIME-RECEIPTS.md": {
+      "sha256": "183c0d22b951752ae4348011bfd2a3b056a026bd0d28339a17507ba35ac42eb3",
+      "bytes": 5842
+    },
+    "RUNTIME-REVIEW.md": {
+      "sha256": "cfbb88634f8bd49d07512ceb1450addbe22472012c103472b695679ced21cfc6",
+      "bytes": 5744
+    },
+    "restart.json": {
+      "sha256": "ace7bd61652d42997a07d9910064bd4a3fab971197663e1a7de749f141652528",
+      "bytes": 640
+    },
+    "before-boundary.json": {
+      "sha256": "75f8420f6a852dcd0406285500353291ea8dee737b5d1b91e01670f1f019b2d5",
+      "bytes": 4479
+    },
+    "after-boundary.json": {
+      "sha256": "1011746017d5b2dc496dc85da7f4067d1cb9c99f726ffc68f24c048fb5a6653a",
+      "bytes": 5512
+    },
+    "final-boundary.json": {
+      "sha256": "40f177b603180a3cf246a89b37b9ba36d767bf81d6b1c19ee6b12cd14f5e0a7b",
+      "bytes": 7558
+    },
+    "log-windows.json": {
+      "sha256": "81fbca1b2bb93fd080111498fe7741acbb9e9ba12dc668da00f808f3c1293c15",
+      "bytes": 3499
+    },
+    "runtime-observation.json": {
+      "sha256": "152e2826ec9446903b8f502cec5c0a4d65e33c182bed60d4c3e5db86f6103fbe",
+      "bytes": 12640
+    },
+    "live-timeframe-verification.json": {
+      "sha256": "386aa669b5befcaa89c8e73c17e96d49029e59b78a29eb57d237291983dff7d6",
+      "bytes": 15037
+    },
+    "preservation-scope.json": {
+      "sha256": "434d68e9ac99c62f9865d2b85d341291abde2de17be3db233686439725ca8069",
+      "bytes": 4385
+    },
+    "retained-observations.json": {
+      "sha256": "452a0c0d79bcb9dde450e95f2da34abe8d1b30e0037b706806e4aed810866f85",
+      "bytes": 1880
+    },
+    "fixtures/capture-boundary.py": {
+      "sha256": "3e4db31ebcc79e2831fb3073c578116d35c36cf6c5e0bfb27c98c03eab69819a",
+      "bytes": 7495
+    },
+    "fixtures/capture-log-windows.py": {
+      "sha256": "a2b9979c0a9f4145ac67632604b5f8f288ced59bd0f363f9f6782a2e8434eda9",
+      "bytes": 1773
+    },
+    "fixtures/verify-live-timeframes.py": {
+      "sha256": "6e02c2efa5ac11b3d5533b1771fd1d06cc4861930341f9e2752eccfc644b767e",
+      "bytes": 3415
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "startedAt": "2026-12-03T15:53:06.432298+00:00",
+  "completedAt": "2026-12-03T15:53:07.636602+00:00",
+  "command": [
+    "pm2",
+    "restart",
+    "ecosystem.config.js",
+    "--only",
+    "ogz-prime-v2",
+    "--update-env"
+  ],
+  "launchEnvironment": {
+    "PATH": "/usr/local/bin:/usr/bin:/bin",
+    "HOME": "/home/linuxuser",
+    "LANG": "C.UTF-8",
+    "LC_ALL": "C.UTF-8",
+    "PM2_HOME": "/home/linuxuser/.pm2"
+  },
+  "returnCode": 0,
+  "sourceCommit": "7233d13b76d13ef13a20bf311bb5c4d0f49e75af",
+  "approval": "Trey explicitly authorized restart/reload after completed fixes; bot-only follow-up loads reviewed trace correction."
+}

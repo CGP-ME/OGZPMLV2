@@ -1,0 +1,114 @@
+{
+  "scope": "Append-only journal streams are distinct from mutable post-exit replay snapshots. See core/TradeReplayCapture.js:352-389.",
+  "jsonlFilesBefore": 46,
+  "captures": {
+    "after": {
+      "capturedAt": "2026-12-03T15:53:19.095968+00:00",
+      "allOriginalJournalPathsPresent": true,
+      "allJsonlPrefixesPreserved": true,
+      "mutableSnapshotsChanged": [
+        {
+          "pathSha256": "29803e34d68679be7ec1f093ca0edb2d06183ec895d7fb80aa5fb50203abc6ff",
+          "filename": "SIM_1796311981183_0exzs3.json",
+          "suffix": ".json",
+          "postExitReplaySnapshot": true
+        },
+        {
+          "pathSha256": "704095899318b7ef5f7d4922f30ba8186b72c540776424b15dad4b88522d031c",
+          "filename": "SIM_1796312400926_s7ke19.json",
+          "suffix": ".json",
+          "postExitReplaySnapshot": true
+        }
+      ],
+      "originalPositionsRetainedOrClosedWithReceipt": true,
+      "completePriorClosedRowsPreserved": true
+    },
+    "final": {
+      "capturedAt": "2026-12-03T15:55:32.111848+00:00",
+      "allOriginalJournalPathsPresent": true,
+      "allJsonlPrefixesPreserved": true,
+      "mutableSnapshotsChanged": [
+        {
+          "pathSha256": "29803e34d68679be7ec1f093ca0edb2d06183ec895d7fb80aa5fb50203abc6ff",
+          "filename": "SIM_1796311981183_0exzs3.json",
+          "suffix": ".json",
+          "postExitReplaySnapshot": true
+        },
+        {
+          "pathSha256": "5c44c24bd84f2fcf9d4e1649437ba8b3f5eb33c0bca2101a0dcc99465f4cfb93",
+          "filename": "SIM_1796309103407_3mj0s2.json",
+          "suffix": ".json",
+          "postExitReplaySnapshot": true
+        },
+        {
+          "pathSha256": "704095899318b7ef5f7d4922f30ba8186b72c540776424b15dad4b88522d031c",
+          "filename": "SIM_1796312400926_s7ke19.json",
+          "suffix": ".json",
+          "postExitReplaySnapshot": true
+        },
+        {
+          "pathSha256": "26ddb449a2621cc22f0ffb2ce347249c918b61be83db8d631e05c53cd24ae684",
+          "filename": "SIM_1796240401128_fw0g86.json",
+          "suffix": ".json",
+          "postExitReplaySnapshot": true
+        },
+        {
+          "pathSha256": "512f2fb56d40a713235d69cdb995db470d7908fd206045472f6b52ecceca9cfa",
+          "filename": "SIM_1796308503144_5jcbpi.json",
+          "suffix": ".json",
+          "postExitReplaySnapshot": true
+        },
+        {
+          "pathSha256": "fd1c530b1dbb0ef1c423550d89589a087a3feb418cc0ef64eac8532c675f6461",
+          "filename": "SIM_1796309403567_pvobx6.json",
+          "suffix": ".json",
+          "postExitReplaySnapshot": true
+        },
+        {
+          "pathSha256": "a5d7c1a985bade6e4bcd728401f4665554e31f25cc354b3eba2aa690092d59e7",
+          "filename": "SIM_1796309703403_uqyx3o.json",
+          "suffix": ".json",
+          "postExitReplaySnapshot": true
+        },
+        {
+          "pathSha256": "8b34557da9da241419922e43eb4bfbe38594a9a9673abe73384efbd80edbfab1",
+          "filename": "SIM_1796311203737_q2a57q.json",
+          "suffix": ".json",
+          "postExitReplaySnapshot": true
+        },
+        {
+          "pathSha256": "2673fb432895f47079e6e7911002c4115b91b6dae3a19f45f44338cd6c23b927",
+          "filename": "SIM_1796312103343_rgw6iv.json",
+          "suffix": ".json",
+          "postExitReplaySnapshot": true
+        },
+        {
+          "pathSha256": "de7edc5800277c16a72a15c68e283a1862368dec4a957cdeee7c8b1fcd2494fa",
+          "filename": "SIM_1796238301784_0r7pi3.json",
+          "suffix": ".json",
+          "postExitReplaySnapshot": true
+        },
+        {
+          "pathSha256": "c3b46cd9efe442ab1a983bbcf5babae7f5f975dcb32a7e47af1ebdf3a1abc6b4",
+          "filename": "SIM_1796242201528_mv7pyk.json",
+          "suffix": ".json",
+          "postExitReplaySnapshot": true
+        },
+        {
+          "pathSha256": "c345dbedf0be3c9519e6c1daf21c4e852de7d7553161feb22efd37a845b2e136",
+          "filename": "SIM_1796243101254_dq6o02.json",
+          "suffix": ".json",
+          "postExitReplaySnapshot": true
+        },
+        {
+          "pathSha256": "aa98a25edc6542d01f182e28835209beca07ab9ae25aa13e2f7868dff41b0e1e",
+          "filename": "SIM_1796311204254_ge9zsm.json",
+          "suffix": ".json",
+          "postExitReplaySnapshot": true
+        }
+      ],
+      "originalPositionsRetainedOrClosedWithReceipt": true,
+      "completePriorClosedRowsPreserved": true
+    }
+  }
+}

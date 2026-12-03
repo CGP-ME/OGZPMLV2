@@ -1,0 +1,51 @@
+{
+  "observationWindowEnd": "2026-12-03T15:55:31+00:00",
+  "entryRefusals": [
+    {
+      "symbol": "NVDA",
+      "traceId": "candle_1796313301397_kfcggb",
+      "timeframe": "5m",
+      "action": "SELL_SHORT",
+      "calculatedBudgetUsd": 103.0,
+      "sharePriceUsd": 150.04,
+      "requiredMinimumShares": 2,
+      "affordableWholeShares": 0,
+      "result": "refused_before_order",
+      "reason": "stock_share_range_impossible:min=2:max=0"
+    },
+    {
+      "symbol": "COIN",
+      "traceId": "candle_1796313301800_q3lfuf",
+      "timeframe": "5m",
+      "action": "SELL_SHORT",
+      "calculatedBudgetUsd": 98.83,
+      "sharePriceUsd": 99.78,
+      "requiredMinimumShares": 2,
+      "affordableWholeShares": 0,
+      "result": "refused_before_order",
+      "reason": "stock_share_range_impossible:min=2:max=0"
+    }
+  ],
+  "refusalSource": [
+    "core/OrderExecutor.js:2458",
+    "core/OrderExecutor.js:2511",
+    "core/OrderExecutor.js:3380"
+  ],
+  "refusalInterpretation": "The computed entry budgets cannot fund one whole share and do not meet the configured two-share minimum. Existing caps refuse these entries; this receipt does not approve or change the broader sizing policy.",
+  "notificationErrors": {
+    "provider": "ntfy",
+    "httpStatus": 429,
+    "count": 2,
+    "result": "two external trace notification deliveries failed; execution and persisted decision verification remained observable"
+  },
+  "restartWindowWebsocketClosure": {
+    "count": 1,
+    "subsequentBotStateRelayConnectionsObserved": true
+  },
+  "otherRoleStderrBytes": {
+    "supervisor": 0,
+    "websocket": 0,
+    "stripe": 0
+  },
+  "limits": "No new fill occurred during this final two-minute notification check. Earlier all-four activation has separately reconciled entry and exit receipts. Alert throttling and wider sizing/trace/strategy acceptance remain visible follow-up work."
+}
