@@ -1,0 +1,549 @@
+{
+  "sourceBase": "d72f1d19f7c0170bdff33f6659913dd7962bfb9c",
+  "candidateTool": {
+    "path": "tools/parallel-backtest.js",
+    "sha256": "5a5562b31402da052699515575ecdae0f2b65f17be90231fa6e26cc3b8cd965b"
+  },
+  "coverage": {
+    "declared": 14,
+    "valid": 6,
+    "invalid": 8,
+    "invalidPreviouslyReachedWorker": 7,
+    "sourceAndConfigIdentityPairsChecked": 96
+  },
+  "correspondence": {
+    "contractNameSource": "ConfigLoader.getConfigFileValue('exitContracts'), excluding the existing generic default contract",
+    "canonicalNames": [
+      "EMASMACrossover",
+      "LiquiditySweep",
+      "BreakRetest",
+      "RSI",
+      "MADynamicSR",
+      "CandlePattern",
+      "MarketRegime",
+      "OGZTPO",
+      "OpeningRangeBreakout",
+      "SmartMoneySweep",
+      "DonchianBreakout",
+      "PropSafeEMAPullback",
+      "EMATrendRetest",
+      "RSI2MeanReversion",
+      "TimeSeriesMomentum",
+      "NoWickImbalance"
+    ],
+    "actualRegistrationObserved": "Exact same 16 names in both all-names and no-selector commands, before and candidate",
+    "scope": "Correspondence verified for the pinned built-in registration path; not a new universal strategy registry or custom-plugin policy"
+  },
+  "results": [
+    {
+      "id": "unknown-inline",
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--solo=RSI_TYPO"
+      ],
+      "valid": false,
+      "beforeExit": 73,
+      "candidateExit": 1,
+      "beforeWorkerRequests": 1,
+      "candidateWorkerRequests": 0,
+      "candidateObservedWrites": 0,
+      "candidateArtifacts": [],
+      "candidateDiagnostic": {
+        "stage": "cli_input",
+        "errors": [
+          "--solo contains unknown strategies: rsi_typo"
+        ]
+      },
+      "beforeRegisteredStrategies": [],
+      "beforeRequestedSoloFilter": [
+        "RSI_TYPO"
+      ]
+    },
+    {
+      "id": "unknown-separated",
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--strategy",
+        "RSI_TYPO"
+      ],
+      "valid": false,
+      "beforeExit": 73,
+      "candidateExit": 1,
+      "beforeWorkerRequests": 1,
+      "candidateWorkerRequests": 0,
+      "candidateObservedWrites": 0,
+      "candidateArtifacts": [],
+      "candidateDiagnostic": {
+        "stage": "cli_input",
+        "errors": [
+          "--strategy contains unknown strategies: rsi_typo"
+        ]
+      },
+      "beforeRegisteredStrategies": [],
+      "beforeRequestedSoloFilter": [
+        "RSI_TYPO"
+      ]
+    },
+    {
+      "id": "mixed-inline",
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--solo=RSI,RSI_TYPO"
+      ],
+      "valid": false,
+      "beforeExit": 73,
+      "candidateExit": 1,
+      "beforeWorkerRequests": 1,
+      "candidateWorkerRequests": 0,
+      "candidateObservedWrites": 0,
+      "candidateArtifacts": [],
+      "candidateDiagnostic": {
+        "stage": "cli_input",
+        "errors": [
+          "--solo contains unknown strategies: rsi_typo"
+        ]
+      },
+      "beforeRegisteredStrategies": [
+        "RSI"
+      ],
+      "beforeRequestedSoloFilter": [
+        "RSI",
+        "RSI_TYPO"
+      ]
+    },
+    {
+      "id": "mixed-separated",
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--strategy",
+        " RSI_TYPO , RSI "
+      ],
+      "valid": false,
+      "beforeExit": 73,
+      "candidateExit": 1,
+      "beforeWorkerRequests": 1,
+      "candidateWorkerRequests": 0,
+      "candidateObservedWrites": 0,
+      "candidateArtifacts": [],
+      "candidateDiagnostic": {
+        "stage": "cli_input",
+        "errors": [
+          "--strategy contains unknown strategies: rsi_typo"
+        ]
+      },
+      "beforeRegisteredStrategies": [
+        "RSI"
+      ],
+      "beforeRequestedSoloFilter": [
+        "RSI_TYPO",
+        "RSI"
+      ]
+    },
+    {
+      "id": "partial-name",
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--solo=EMA"
+      ],
+      "valid": false,
+      "beforeExit": 73,
+      "candidateExit": 1,
+      "beforeWorkerRequests": 1,
+      "candidateWorkerRequests": 0,
+      "candidateObservedWrites": 0,
+      "candidateArtifacts": [],
+      "candidateDiagnostic": {
+        "stage": "cli_input",
+        "errors": [
+          "--solo contains unknown strategies: ema"
+        ]
+      },
+      "beforeRegisteredStrategies": [],
+      "beforeRequestedSoloFilter": [
+        "EMA"
+      ]
+    },
+    {
+      "id": "feature-name",
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--solo=VolumeProfile"
+      ],
+      "valid": false,
+      "beforeExit": 73,
+      "candidateExit": 1,
+      "beforeWorkerRequests": 1,
+      "candidateWorkerRequests": 0,
+      "candidateObservedWrites": 0,
+      "candidateArtifacts": [],
+      "candidateDiagnostic": {
+        "stage": "cli_input",
+        "errors": [
+          "--solo contains unknown strategies: volumeprofile"
+        ]
+      },
+      "beforeRegisteredStrategies": [],
+      "beforeRequestedSoloFilter": [
+        "VolumeProfile"
+      ]
+    },
+    {
+      "id": "generic-contract-name",
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--solo=default"
+      ],
+      "valid": false,
+      "beforeExit": 73,
+      "candidateExit": 1,
+      "beforeWorkerRequests": 1,
+      "candidateWorkerRequests": 0,
+      "candidateObservedWrites": 0,
+      "candidateArtifacts": [],
+      "candidateDiagnostic": {
+        "stage": "cli_input",
+        "errors": [
+          "--solo contains unknown strategies: default"
+        ]
+      },
+      "beforeRegisteredStrategies": [],
+      "beforeRequestedSoloFilter": [
+        "default"
+      ]
+    },
+    {
+      "id": "valid-rsi",
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--solo=RSI"
+      ],
+      "valid": true,
+      "beforeExit": 73,
+      "candidateExit": 73,
+      "beforeWorkerRequests": 1,
+      "candidateWorkerRequests": 1,
+      "candidateObservedWrites": 1,
+      "candidateArtifacts": [
+        "backtest-results/worker-state/parallel-baseline-1796309890212-l6ju/account.json.run.json"
+      ],
+      "beforeRequestSha256": "408ee5da6a82a7e34f5cdce3e0520f88587f4379159dbf0197948c528504d191",
+      "candidateRequestSha256": "408ee5da6a82a7e34f5cdce3e0520f88587f4379159dbf0197948c528504d191",
+      "generatedConfigurations": 1,
+      "requestedSoloFilter": [
+        "RSI"
+      ],
+      "registeredStrategies": [
+        "RSI"
+      ],
+      "enabledStrategies": [
+        "RSI"
+      ]
+    },
+    {
+      "id": "valid-case-insensitive",
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--solo=rsi"
+      ],
+      "valid": true,
+      "beforeExit": 73,
+      "candidateExit": 73,
+      "beforeWorkerRequests": 1,
+      "candidateWorkerRequests": 1,
+      "candidateObservedWrites": 1,
+      "candidateArtifacts": [
+        "backtest-results/worker-state/parallel-baseline-1796309891050-1267/account.json.run.json"
+      ],
+      "beforeRequestSha256": "8bab2accb4cfc2fcc5e65942a5485a944766813eff472796e66ae7b4291237d2",
+      "candidateRequestSha256": "8bab2accb4cfc2fcc5e65942a5485a944766813eff472796e66ae7b4291237d2",
+      "generatedConfigurations": 1,
+      "requestedSoloFilter": [
+        "rsi"
+      ],
+      "registeredStrategies": [
+        "RSI"
+      ],
+      "enabledStrategies": [
+        "RSI"
+      ]
+    },
+    {
+      "id": "valid-list",
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--strategy",
+        " rSi , mAdYnaMicSR , "
+      ],
+      "valid": true,
+      "beforeExit": 73,
+      "candidateExit": 73,
+      "beforeWorkerRequests": 1,
+      "candidateWorkerRequests": 1,
+      "candidateObservedWrites": 1,
+      "candidateArtifacts": [
+        "backtest-results/worker-state/parallel-baseline-1796309891888-pizy/account.json.run.json"
+      ],
+      "beforeRequestSha256": "6aa65c714529c8f05eca6c6b25033f0de205039c02c43ebc8b7a12293de2eefa",
+      "candidateRequestSha256": "6aa65c714529c8f05eca6c6b25033f0de205039c02c43ebc8b7a12293de2eefa",
+      "generatedConfigurations": 1,
+      "requestedSoloFilter": [
+        "rSi",
+        "mAdYnaMicSR"
+      ],
+      "registeredStrategies": [
+        "MADynamicSR",
+        "RSI"
+      ],
+      "enabledStrategies": [
+        "MADynamicSR",
+        "RSI"
+      ]
+    },
+    {
+      "id": "valid-market-regime",
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--solo=MarketRegime"
+      ],
+      "valid": true,
+      "beforeExit": 73,
+      "candidateExit": 73,
+      "beforeWorkerRequests": 1,
+      "candidateWorkerRequests": 1,
+      "candidateObservedWrites": 1,
+      "candidateArtifacts": [
+        "backtest-results/worker-state/parallel-baseline-1796309892839-q546/account.json.run.json"
+      ],
+      "beforeRequestSha256": "b309e4801fa4bac2164155793281cff14e75e7759f74bb8a5872122a02a7600d",
+      "candidateRequestSha256": "b309e4801fa4bac2164155793281cff14e75e7759f74bb8a5872122a02a7600d",
+      "generatedConfigurations": 1,
+      "requestedSoloFilter": [
+        "MarketRegime"
+      ],
+      "registeredStrategies": [
+        "MarketRegime"
+      ],
+      "enabledStrategies": []
+    },
+    {
+      "id": "valid-all-builtins",
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--solo=EMASMACrossover,LiquiditySweep,BreakRetest,RSI,MADynamicSR,CandlePattern,MarketRegime,OGZTPO,OpeningRangeBreakout,SmartMoneySweep,DonchianBreakout,PropSafeEMAPullback,EMATrendRetest,RSI2MeanReversion,TimeSeriesMomentum,NoWickImbalance"
+      ],
+      "valid": true,
+      "beforeExit": 73,
+      "candidateExit": 73,
+      "beforeWorkerRequests": 1,
+      "candidateWorkerRequests": 1,
+      "candidateObservedWrites": 1,
+      "candidateArtifacts": [
+        "backtest-results/worker-state/parallel-baseline-1796309893573-xr7t/account.json.run.json"
+      ],
+      "beforeRequestSha256": "788dc1e7f2441943d50f98f3fc9fd46bc4f6f92ffb2c0eda5b9fc3e5bf904397",
+      "candidateRequestSha256": "788dc1e7f2441943d50f98f3fc9fd46bc4f6f92ffb2c0eda5b9fc3e5bf904397",
+      "generatedConfigurations": 1,
+      "requestedSoloFilter": [
+        "EMASMACrossover",
+        "LiquiditySweep",
+        "BreakRetest",
+        "RSI",
+        "MADynamicSR",
+        "CandlePattern",
+        "MarketRegime",
+        "OGZTPO",
+        "OpeningRangeBreakout",
+        "SmartMoneySweep",
+        "DonchianBreakout",
+        "PropSafeEMAPullback",
+        "EMATrendRetest",
+        "RSI2MeanReversion",
+        "TimeSeriesMomentum",
+        "NoWickImbalance"
+      ],
+      "registeredStrategies": [
+        "EMASMACrossover",
+        "MADynamicSR",
+        "LiquiditySweep",
+        "BreakRetest",
+        "RSI",
+        "CandlePattern",
+        "MarketRegime",
+        "OGZTPO",
+        "OpeningRangeBreakout",
+        "SmartMoneySweep",
+        "NoWickImbalance",
+        "DonchianBreakout",
+        "PropSafeEMAPullback",
+        "EMATrendRetest",
+        "RSI2MeanReversion",
+        "TimeSeriesMomentum"
+      ],
+      "enabledStrategies": [
+        "EMASMACrossover",
+        "MADynamicSR",
+        "LiquiditySweep",
+        "BreakRetest",
+        "RSI",
+        "CandlePattern",
+        "OGZTPO",
+        "OpeningRangeBreakout",
+        "SmartMoneySweep",
+        "NoWickImbalance",
+        "DonchianBreakout",
+        "PropSafeEMAPullback",
+        "EMATrendRetest",
+        "RSI2MeanReversion",
+        "TimeSeriesMomentum"
+      ]
+    },
+    {
+      "id": "valid-no-selector",
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real"
+      ],
+      "valid": true,
+      "beforeExit": 73,
+      "candidateExit": 73,
+      "beforeWorkerRequests": 1,
+      "candidateWorkerRequests": 1,
+      "candidateObservedWrites": 1,
+      "candidateArtifacts": [
+        "backtest-results/worker-state/parallel-baseline-1796309894320-0ouz/account.json.run.json"
+      ],
+      "beforeRequestSha256": "4bc0a0e84e753954ac0aadfd4c7415b9a36702f9a7daa3a37bd169a1af7f88b8",
+      "candidateRequestSha256": "4bc0a0e84e753954ac0aadfd4c7415b9a36702f9a7daa3a37bd169a1af7f88b8",
+      "generatedConfigurations": 1,
+      "requestedSoloFilter": [],
+      "registeredStrategies": [
+        "EMASMACrossover",
+        "MADynamicSR",
+        "LiquiditySweep",
+        "BreakRetest",
+        "RSI",
+        "CandlePattern",
+        "MarketRegime",
+        "OGZTPO",
+        "OpeningRangeBreakout",
+        "SmartMoneySweep",
+        "NoWickImbalance",
+        "DonchianBreakout",
+        "PropSafeEMAPullback",
+        "EMATrendRetest",
+        "RSI2MeanReversion",
+        "TimeSeriesMomentum"
+      ],
+      "enabledStrategies": [
+        "EMASMACrossover",
+        "MADynamicSR",
+        "LiquiditySweep",
+        "BreakRetest",
+        "RSI",
+        "CandlePattern",
+        "OGZTPO",
+        "OpeningRangeBreakout",
+        "SmartMoneySweep",
+        "NoWickImbalance",
+        "DonchianBreakout",
+        "PropSafeEMAPullback",
+        "EMATrendRetest",
+        "RSI2MeanReversion",
+        "TimeSeriesMomentum"
+      ]
+    },
+    {
+      "id": "delimiter-only-regression",
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--solo= , "
+      ],
+      "valid": false,
+      "beforeExit": 1,
+      "candidateExit": 1,
+      "beforeWorkerRequests": 0,
+      "candidateWorkerRequests": 0,
+      "candidateObservedWrites": 0,
+      "candidateArtifacts": [],
+      "candidateDiagnostic": {
+        "stage": "cli_input",
+        "errors": [
+          "--solo must name at least one strategy"
+        ]
+      }
+    }
+  ],
+  "normalization": "Only generated report.tag and its same substring in state.stateFile/state.dataDir are replaced. All other request fields, registered/enabled strategy names and generated configuration counts are compared.",
+  "limitations": [
+    "Actual CLI, descriptor/ConfigLoader, and real StrategyOrchestrator constructor/registration only. Observer exits 73 before first trading worker spawn; no strategy evaluation, broker or completed trades.",
+    "MarketRegime is a recognized registered name but current-eval disables its pipeline toggle; that inherited behavior remains visible and unchanged.",
+    "Empty OutputPaths directory initialization and the existing per-share fee validation warning remain unchanged.",
+    "The earlier 47-case and 10-case receipts identify their own source versions. Parent native replay pinned d72f1d19 does not contain this later CLI-only delta."
+  ],
+  "hashes": {
+    "membership-before.log": "7b35ff75abe095ee261dc1bf26079de1dd16767ed9649762f1b5339701dbd182",
+    "membership-candidate.log": "ee85092f9a46da012015b3d48501ec1ec5831c952b0066db4be465191349a66b",
+    "membership-before-source-identity.json": "60b4788f2c7b53c853462dcfc1ef05f7503de2095ec3cdc40f8cc0bfcfe20360",
+    "membership-candidate-source-identity.json": "efbd4c0ea99e05d39323b496d00a78fd792f539c5785fedeebc4650ddef8667f",
+    "fixtures/membership-source-pin.json": "4f661476a54de87db938f883d6a0c48b28ee259a7d80280873d4b9646091e3ab",
+    "fixtures/membership-cases.json": "07dca72a5a2be0f4f2c8ff3b4f05ca0d6e9a42700d203c81c417944aa9f5ce87",
+    "fixtures/run-membership-cases.py": "8e28aa981f48f24b430d6f31c48d86da41e63817dde4cf3c8e846368d2fef56f",
+    "fixtures/observe-membership-worker.cjs": "1afcd930757f0f1136bd378c9f00a1487efc9166358217140ef16b4747554acd",
+    "fixtures/alpaca-tsla-15m-2y.json": "1bf200ffa744984209415b67b4e141e7443b8f5863bdad2efbfbc7b1a328797e"
+  }
+}

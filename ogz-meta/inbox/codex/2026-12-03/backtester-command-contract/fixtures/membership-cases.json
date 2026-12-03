@@ -1,0 +1,186 @@
+[
+  {
+    "id": "unknown-inline",
+    "valid": false,
+    "tool": "tools/parallel-backtest.js",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--solo=RSI_TYPO"
+    ]
+  },
+  {
+    "id": "unknown-separated",
+    "valid": false,
+    "tool": "tools/parallel-backtest.js",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--strategy",
+      "RSI_TYPO"
+    ]
+  },
+  {
+    "id": "mixed-inline",
+    "valid": false,
+    "tool": "tools/parallel-backtest.js",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--solo=RSI,RSI_TYPO"
+    ]
+  },
+  {
+    "id": "mixed-separated",
+    "valid": false,
+    "tool": "tools/parallel-backtest.js",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--strategy",
+      " RSI_TYPO , RSI "
+    ]
+  },
+  {
+    "id": "partial-name",
+    "valid": false,
+    "tool": "tools/parallel-backtest.js",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--solo=EMA"
+    ]
+  },
+  {
+    "id": "feature-name",
+    "valid": false,
+    "tool": "tools/parallel-backtest.js",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--solo=VolumeProfile"
+    ]
+  },
+  {
+    "id": "generic-contract-name",
+    "valid": false,
+    "tool": "tools/parallel-backtest.js",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--solo=default"
+    ]
+  },
+  {
+    "id": "valid-rsi",
+    "valid": true,
+    "tool": "tools/parallel-backtest.js",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--solo=RSI"
+    ]
+  },
+  {
+    "id": "valid-case-insensitive",
+    "valid": true,
+    "tool": "tools/parallel-backtest.js",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--solo=rsi"
+    ]
+  },
+  {
+    "id": "valid-list",
+    "valid": true,
+    "tool": "tools/parallel-backtest.js",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--strategy",
+      " rSi , mAdYnaMicSR , "
+    ]
+  },
+  {
+    "id": "valid-market-regime",
+    "valid": true,
+    "tool": "tools/parallel-backtest.js",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--solo=MarketRegime"
+    ]
+  },
+  {
+    "id": "valid-all-builtins",
+    "valid": true,
+    "tool": "tools/parallel-backtest.js",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--solo=EMASMACrossover,LiquiditySweep,BreakRetest,RSI,MADynamicSR,CandlePattern,MarketRegime,OGZTPO,OpeningRangeBreakout,SmartMoneySweep,DonchianBreakout,PropSafeEMAPullback,EMATrendRetest,RSI2MeanReversion,TimeSeriesMomentum,NoWickImbalance"
+    ]
+  },
+  {
+    "id": "valid-no-selector",
+    "valid": true,
+    "tool": "tools/parallel-backtest.js",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real"
+    ]
+  },
+  {
+    "id": "delimiter-only-regression",
+    "valid": false,
+    "tool": "tools/parallel-backtest.js",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--solo= , "
+    ]
+  }
+]

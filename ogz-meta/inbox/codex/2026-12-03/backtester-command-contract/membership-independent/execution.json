@@ -1,0 +1,23 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-03/backtester-command-contract/membership-independent/fixtures/pinned-source.json",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-03/backtester-command-contract/membership-independent/fixtures/capture.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-03/backtester-command-contract/membership-independent/fixtures/review.py",
+    "--",
+    "python3",
+    "ogz-meta/inbox/codex/2026-12-03/backtester-command-contract/membership-independent/fixtures/review.py"
+  ],
+  "fixtures": {
+    "ogz-meta/inbox/codex/2026-12-03/backtester-command-contract/membership-independent/fixtures/pinned-source.json": "f382218c99188ed1ee7f2cd72bd6cdea0a96a0ca4761f09dfd35a74f8a6b9b7c",
+    "ogz-meta/inbox/codex/2026-12-03/backtester-command-contract/membership-independent/fixtures/capture.cjs": "ffb6094068a36804a9a81263f6b475fa7b5cfc6bf6421fc206695512d4705733",
+    "ogz-meta/inbox/codex/2026-12-03/backtester-command-contract/membership-independent/fixtures/review.py": "1169ab2b7d73a2ab220dda002b8cf4ba3a9a95019e9731c2e1de029769725f54"
+  },
+  "startedAtEpoch": 1796310387.2235665,
+  "exitCode": 0,
+  "finishedAtEpoch": 1796310403.842727
+}

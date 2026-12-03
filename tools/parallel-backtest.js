@@ -687,10 +687,22 @@ async function main() {
       process.exitCode = 1;
       return;
     }
-    if ((option === '--solo' || option === '--strategy') && parseSoloStrategies(value).length === 0) {
-      console.error(JSON.stringify({ stage: 'cli_input', errors: [`${option} must name at least one strategy`] }));
-      process.exitCode = 1;
-      return;
+    if (option === '--solo' || option === '--strategy') {
+      const selected = parseSoloStrategies(value);
+      if (selected.length === 0) {
+        console.error(JSON.stringify({ stage: 'cli_input', errors: [`${option} must name at least one strategy`] }));
+        process.exitCode = 1;
+        return;
+      }
+      const strategyNames = Object.keys(ConfigLoader.getConfigFileValue('exitContracts'))
+        .filter(name => name !== 'default')
+        .map(name => name.toLowerCase());
+      const unknown = selected.filter(name => !strategyNames.includes(name));
+      if (unknown.length > 0) {
+        console.error(JSON.stringify({ stage: 'cli_input', errors: [`${option} contains unknown strategies: ${unknown.join(', ')}`] }));
+        process.exitCode = 1;
+        return;
+      }
     }
     if (args[i] === '--sweep' && args[i+1]) sweepName = args[++i];
     else if (args[i] === '--data' && args[i+1]) {
