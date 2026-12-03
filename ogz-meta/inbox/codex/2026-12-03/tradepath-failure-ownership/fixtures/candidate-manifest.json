@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-03",
+  "source": "Authorized request-ownership correction and actual isolated HTTP/cycle verification",
+  "whyKept": "Reproduce the reachable cutoff request hang correction and qualify its exact source bytes without publishing duplicate private sources or full runtime logs.",
+  "baseCommit": "00e49464dd7cf5e5c4dcf0a930b7a2bc2accdf79",
+  "productionReviewTree": "89f2b722e24ab74b09e2a05082da6e8f7bef39cb",
+  "reviewTreeScope": "Parent-pinned base plus only the three production files; test and receipts are recorded separately.",
+  "candidateFiles": [
+    {
+      "path": "run-empire-v2.js",
+      "baseSha256": "126a1cd8129f3427c90d61e1fc30e14bcd01a926f9596fa6a9fd60ec5ceec56e",
+      "candidateSha256": "bcf51aef73090580593192c756f99e554c962c86b6b0f70c31ff57832cdcf8f0"
+    },
+    {
+      "path": "core/TtpCutoffEnforcer.js",
+      "baseSha256": "8f9fbdc66d6818c50916511c89e8346c14f420f065097f2cd3362cfc13256876",
+      "candidateSha256": "f4a7ad5ff859b1d5f058014a0dd7f8987fcf0984728fff093cb74ee0d07b45ac"
+    },
+    {
+      "path": "core/OrderRouter.js",
+      "baseSha256": "2413addbfeb41edce08d11096c5a98d1b08d4a389519c7195bd3b2259cb6bf2b",
+      "candidateSha256": "e2b3cc6d8c3530cb78b34ac2246ef6f5e706f2f2485783197a4c12f1895e107f"
+    },
+    {
+      "path": "test/ttp-cutoff-enforcer.test.js",
+      "baseSha256": "f1006f2ec37efba598100176f78436b9dd9e65c4962c7cd202d83d76331a8762",
+      "candidateSha256": "284ccafa82116ccc03b22ca2a81480e3aeafb9234774b620ae8c6047f0f270b6"
+    }
+  ],
+  "fixture": {
+    "path": "ogz-meta/inbox/codex/2026-12-03/tradepath-failure-ownership/fixtures/cutoff-request-ownership.cjs",
+    "sha256": "e0585549380d8d709601f0d6c56a4b12ed4a6ce3867fa2f432dcac108a5f94de"
+  },
+  "executedFixtureForJest": {
+    "path": "ogz-meta/inbox/codex/2026-12-03/tradepath-failure-ownership/fixtures/cutoff-request-ownership.run1.cjs",
+    "sha256": "c111434a9b7c3b11daa5106e8468ecd2b2ec81187d55809d1f6972df3a722dcf",
+    "difference": "HTTP setup field changed from config.executionMode to config.mode.execution and an explicit paper-execution assertion was added after this Jest run; production/test bytes and Jest mode unchanged."
+  },
+  "policy": {
+    "path": "config/internals.json",
+    "key": "executionPolicy.orderExecutor.brokerRequestDeadlineMs",
+    "value": 15000,
+    "newPolicyDefaultsOrThrows": false
+  },
+  "verification": {
+    "productionProfile": "production",
+    "productionProfileExecutionMode": "paper",
+    "productionCutoffEnabled": true,
+    "concurrent": {
+      "observedRequests": 1,
+      "completedCycles": 1,
+      "exitDispatches": [
+        "TSLA",
+        "BTC-USD"
+      ],
+      "cutoffInFlight": true,
+      "httpSignalAborted": false
+    },
+    "cancelledRequest": {
+      "signalReason": "TimeoutError",
+      "transportDisconnectedWithoutResponse": true,
+      "acceptedToDisconnectMs": 14980,
+      "inFlightHeldDuringPendingDisposition": true,
+      "incompleteTruthReason": "broker_position_truth_unavailable",
+      "brokerFlatVerified": false,
+      "affectedSymbols": [
+        "TSLA"
+      ]
+    },
+    "recovery": {
+      "completedCycles": 3,
+      "cutoffInFlight": false,
+      "affectedSymbols": [
+        "TSLA"
+      ],
+      "exitDispatches": [
+        "TSLA",
+        "BTC-USD",
+        "TSLA",
+        "BTC-USD",
+        "TSLA",
+        "BTC-USD"
+      ],
+      "completedKey": false,
+      "unverifiedKey": true
+    },
+    "laterHealthyRead": {
+      "successfulHttpReads": 4,
+      "freshUnabortedSignals": true,
+      "inFlight": false,
+      "brokerFlatVerified": false,
+      "requiresManualReconciliation": true,
+      "remainingFailureReason": "state_trade_open_without_broker_position"
+    },
+    "paperProfile": {
+      "profile": "paper",
+      "executionMode": "paper",
+      "node": "v22.22.1",
+      "axiosVersion": "1.13.6",
+      "axiosDefaultTimeout": 0,
+      "brokerRequestDeadlineMs": 15000,
+      "marketState": {
+        "enabled": false,
+        "ruleId": "TTP_MARKET_TIME"
+      },
+      "fixtureBoundaries": [
+        "synthetic positions",
+        "isolated loopback HTTP",
+        "exit dispatch observer",
+        "quarantine persistence and halt recorders",
+        "no broker connection/startup"
+      ]
+    },
+    "paperControl": {
+      "profile": "paper",
+      "observedRequests": 0,
+      "completedCycles": 1,
+      "exitDispatches": [
+        "TSLA",
+        "BTC-USD"
+      ],
+      "cutoffInFlight": false,
+      "quarantines": 0
+    },
+    "existingJestSuitesPassed": 4,
+    "existingJestTestsPassed": 72,
+    "syntaxChecksPassed": [
+      "run-empire-v2.js",
+      "core/TtpCutoffEnforcer.js",
+      "core/OrderRouter.js",
+      "test/ttp-cutoff-enforcer.test.js"
+    ],
+    "scopedDiffCheck": "passed"
+  },
+  "recordedSourceIdentityChecks": [
+    {
+      "mode": "production",
+      "recordedApplicationPolicyVerificationFiles": 163,
+      "dependencyFiles": 824,
+      "mismatches": [],
+      "fullOutput": "ogz-meta/inbox/codex/2026-12-03/tradepath-failure-ownership/fixtures/candidate.production.run2.log",
+      "outputSha256": "f699fc0df15633248ba7b0cc087c5bbc5e2a19e09cfad635848e1c24d1c55939",
+      "outputBytes": 223886
+    },
+    {
+      "mode": "paper",
+      "recordedApplicationPolicyVerificationFiles": 163,
+      "dependencyFiles": 820,
+      "mismatches": [],
+      "fullOutput": "ogz-meta/inbox/codex/2026-12-03/tradepath-failure-ownership/fixtures/candidate.paper.run2.log",
+      "outputSha256": "773c87c2cc0def861f3d3342583189d7963e7bff37545a9d334cd0037b5a42fe",
+      "outputBytes": 218394
+    },
+    {
+      "mode": "jest",
+      "recordedApplicationPolicyVerificationFiles": 11,
+      "dependencyFiles": 2,
+      "mismatches": [],
+      "fullOutput": "ogz-meta/inbox/codex/2026-12-03/tradepath-failure-ownership/fixtures/candidate.jest.run1.log",
+      "outputSha256": "9db3afa339a6885567b726ef7fb48000071a21e0aa6a42e7811c749c2858fc2a",
+      "outputBytes": 17137
+    }
+  ],
+  "sourceManifestCoverage": "Each HTTP log includes the full require.cache hash manifest plus explicitly listed policy, candidate, test and launcher identities. Listed files are not all individually executed. Jest mode records input file identities; child Jest imports are not captured in the parent require.cache.",
+  "criticalSourceIdentities": [
+    {
+      "path": "brokers/AlpacaAdapter.js",
+      "sha256": "c42ad3486f914d43c4056461de0659b3d796ba9595aafd10d509c8ede555d78d"
+    },
+    {
+      "path": "config/internals.json",
+      "sha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7"
+    },
+    {
+      "path": "config/settings.json",
+      "sha256": "da485db8199bc9124ab702bb14fc12dd78a2b0a8ca4a70581265099e5388592b"
+    },
+    {
+      "path": "core/EvalRuleEngine.js",
+      "sha256": "4d6c6418914f9da34212333750e2a3955ccbd836d1c9dadf27b61f7a5b7a0413"
+    },
+    {
+      "path": "core/OrderRouter.js",
+      "sha256": "e2b3cc6d8c3530cb78b34ac2246ef6f5e706f2f2485783197a4c12f1895e107f"
+    },
+    {
+      "path": "core/StateManager.js",
+      "sha256": "3dfa449c965baa5cd16f59d1891a72ff8565e77260aacac922a3b2b5ac823e92"
+    },
+    {
+      "path": "core/TtpCutoffEnforcer.js",
+      "sha256": "f4a7ad5ff859b1d5f058014a0dd7f8987fcf0984728fff093cb74ee0d07b45ac"
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "sha256": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3"
+    },
+    {
+      "path": "node_modules/axios/lib/defaults/index.js",
+      "sha256": "ae6f37f13a9a5d735c009b58abfa233d4d99d2fbcf5c78495b17e2e7c581c923"
+    },
+    {
+      "path": "node_modules/axios/package.json",
+      "sha256": "104413d1400cbeb96381c962ce88a37654c0bd642040e6706c1f605656fe0a02"
+    },
+    {
+      "path": "run-empire-v2.js",
+      "sha256": "bcf51aef73090580593192c756f99e554c962c86b6b0f70c31ff57832cdcf8f0"
+    },
+    {
+      "path": "scripts/test-isolated.py",
+      "sha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+    },
+    {
+      "path": "test/helpers/require-isolation.cjs",
+      "sha256": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee"
+    },
+    {
+      "path": "test/ttp-cutoff-enforcer.test.js",
+      "sha256": "284ccafa82116ccc03b22ca2a81480e3aeafb9234774b620ae8c6047f0f270b6"
+    }
+  ],
+  "privateSourcePin": {
+    "path": "ogz-meta/inbox/codex/2026-12-03/tradepath-failure-ownership/fixtures/candidate-head-pin.private.json",
+    "sha256": "f80495b22a6755728cd94f8c175534f11deebf07aa1712f04678df39876d4ec9",
+    "publish": false
+  },
+  "limitations": [
+    "No runtime inspection or activation; profile selection in PM2 is unverified.",
+    "The fixture proves actual request cancellation, runner dispatch progress and existing disposition receipts, not actual order fills or persisted host state.",
+    "The existing cancel-open-orders, executeTrade, orphan sendOrder and persistence/halt awaits have no additional cutoff-owned deadline in this change.",
+    "The actual HTTP proof covers the Alpaca position adapter; it does not prove cancellation compliance of every registered adapter.",
+    "Independent review and delivery are parent-owned and pending at receipt creation."
+  ]
+}

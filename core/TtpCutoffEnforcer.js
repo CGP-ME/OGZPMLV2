@@ -14,6 +14,7 @@ class TtpCutoffEnforcer {
     brokerReconciliationEnabled = true,
     brokerPositionReadEnabled = brokerReconciliationEnabled,
     brokerOrderManagementEnabled = brokerReconciliationEnabled,
+    brokerRequestDeadlineMs,
     now = () => Date.now(),
     logger = console,
   } = {}) {
@@ -29,6 +30,7 @@ class TtpCutoffEnforcer {
     this.brokerReconciliationEnabled = brokerReconciliationEnabled === true;
     this.brokerPositionReadEnabled = brokerPositionReadEnabled === true;
     this.brokerOrderManagementEnabled = brokerOrderManagementEnabled === true;
+    this.brokerRequestDeadlineMs = brokerRequestDeadlineMs;
     this.symbols = this._buildSymbolScope(this.baseSymbols);
     this.now = now;
     this.logger = logger;
@@ -62,6 +64,9 @@ class TtpCutoffEnforcer {
     if (!this._isTtpStockAssetClass(this.assetClass)) {
       return { enforced: false, reason: 'non_ttp_asset_class', state };
     }
+    if (this.inFlight) {
+      return { enforced: true, alreadyInFlight: true, state };
+    }
 
     const key = `${state.currentDateET}:${state.cutoffMinute}`;
     const alreadyCompleted = this.completedKeys.has(key);
@@ -87,56 +92,52 @@ class TtpCutoffEnforcer {
     const hasOvernightTtpStockTrades = activeTrades.some(trade => (
       this._isTtpStockTrade(trade) && this._tradeOpenedBeforeEtDate(trade, state.currentDateET)
     ));
-    let initialBrokerPositions = [];
-    let initialBrokerRead = this._completeBrokerPositionRead([]);
-    const premarketRecoveryCheck = String(state.phase || '').toLowerCase() === 'pre';
-    if (brokerPositionReadAvailable && (state.blocksNewEntries === true || premarketRecoveryCheck)) {
-      initialBrokerRead = await this._getBrokerPositions(symbolScope);
-      if (initialBrokerRead.complete === false) {
-        return this._routeBrokerPositionTruthUnavailable(state, key, symbolScope, null, [], [], initialBrokerRead);
-      }
-      initialBrokerPositions = initialBrokerRead.positions;
-    }
-    const targetBrokerPositionsForDecision = brokerPositionReadAvailable
-      ? this._ttpBrokerPositions(initialBrokerPositions, symbolScope, targetAllBrokerStocks)
-      : [];
-    const pastCutoffClock = Number.isFinite(state.currentMinuteET)
-      && Number.isFinite(state.cutoffMinute)
-      && state.currentMinuteET >= state.cutoffMinute;
-    const closedSessionRecovery = ['ah', 'closed', 'holiday'].includes(String(state.phase || '').toLowerCase());
-    const premarketOvernightRecovery = premarketRecoveryCheck && (
-      hasOvernightTtpStockTrades
-      || (targetBrokerPositionsForDecision.length > 0 && !hasTrackedTtpStockTrades)
-    );
-    const missedCutoffRecovery = state.inLiquidationWindow !== true
-      && (state.blocksNewEntries === true || premarketOvernightRecovery)
-      && (
-        hasTrackedTtpStockTrades
-        || targetBrokerPositionsForDecision.length > 0
-        || ((pastCutoffClock || closedSessionRecovery) && !alreadyCompleted && !alreadyUnverified)
-      );
-
-    if (alreadyUnverified && !hasTrackedTtpStockTrades && targetBrokerPositionsForDecision.length === 0) {
-      return {
-        enforced: false,
-        alreadyUnverified: true,
-        requiresManualReconciliation: true,
-        brokerFlatVerified: false,
-        state,
-      };
-    }
-    if (state.inLiquidationWindow !== true && missedCutoffRecovery !== true) {
-      return { enforced: false, state };
-    }
-    if (this.inFlight) {
-      return { enforced: true, alreadyInFlight: true, state };
-    }
-
     this.inFlight = true;
     let cancelResult = null;
     const closed = [];
     const orphanClosed = [];
     try {
+      let initialBrokerPositions = [];
+      let initialBrokerRead = this._completeBrokerPositionRead([]);
+      const premarketRecoveryCheck = String(state.phase || '').toLowerCase() === 'pre';
+      if (brokerPositionReadAvailable && (state.blocksNewEntries === true || premarketRecoveryCheck)) {
+        initialBrokerRead = await this._getBrokerPositions(symbolScope);
+        if (initialBrokerRead.complete === false) {
+          return await this._routeBrokerPositionTruthUnavailable(state, key, symbolScope, null, [], [], initialBrokerRead);
+        }
+        initialBrokerPositions = initialBrokerRead.positions;
+      }
+      const targetBrokerPositionsForDecision = brokerPositionReadAvailable
+        ? this._ttpBrokerPositions(initialBrokerPositions, symbolScope, targetAllBrokerStocks)
+        : [];
+      const pastCutoffClock = Number.isFinite(state.currentMinuteET)
+        && Number.isFinite(state.cutoffMinute)
+        && state.currentMinuteET >= state.cutoffMinute;
+      const closedSessionRecovery = ['ah', 'closed', 'holiday'].includes(String(state.phase || '').toLowerCase());
+      const premarketOvernightRecovery = premarketRecoveryCheck && (
+        hasOvernightTtpStockTrades
+        || (targetBrokerPositionsForDecision.length > 0 && !hasTrackedTtpStockTrades)
+      );
+      const missedCutoffRecovery = state.inLiquidationWindow !== true
+        && (state.blocksNewEntries === true || premarketOvernightRecovery)
+        && (
+          hasTrackedTtpStockTrades
+          || targetBrokerPositionsForDecision.length > 0
+          || ((pastCutoffClock || closedSessionRecovery) && !alreadyCompleted && !alreadyUnverified)
+        );
+
+      if (alreadyUnverified && !hasTrackedTtpStockTrades && targetBrokerPositionsForDecision.length === 0) {
+        return {
+          enforced: false,
+          alreadyUnverified: true,
+          requiresManualReconciliation: true,
+          brokerFlatVerified: false,
+          state,
+        };
+      }
+      if (state.inLiquidationWindow !== true && missedCutoffRecovery !== true) {
+        return { enforced: false, state };
+      }
       cancelResult = await this._cancelOpenOrders(symbolScope);
       if (cancelResult && cancelResult.success === false) {
         const failures = [{
@@ -164,7 +165,7 @@ class TtpCutoffEnforcer {
         ? (initialBrokerPositions.length > 0 ? initialBrokerRead : await this._getBrokerPositions(symbolScope))
         : this._completeBrokerPositionRead([]);
       if (brokerRead.complete === false) {
-        return this._routeBrokerPositionTruthUnavailable(state, key, symbolScope, cancelResult, closed, orphanClosed, brokerRead);
+        return await this._routeBrokerPositionTruthUnavailable(state, key, symbolScope, cancelResult, closed, orphanClosed, brokerRead);
       }
       const brokerPositions = brokerRead.positions;
       const targetBrokerPositions = this._ttpBrokerPositions(brokerPositions, symbolScope, targetAllBrokerStocks);
@@ -240,7 +241,7 @@ class TtpCutoffEnforcer {
         ? await this._getBrokerPositions(symbolScope)
         : this._completeBrokerPositionRead([]);
       if (refreshedRead.complete === false) {
-        return this._routeBrokerPositionTruthUnavailable(state, key, symbolScope, cancelResult, closed, orphanClosed, refreshedRead);
+        return await this._routeBrokerPositionTruthUnavailable(state, key, symbolScope, cancelResult, closed, orphanClosed, refreshedRead);
       }
       const refreshedPositions = refreshedRead.positions;
       const brokerOrphans = brokerPositionReadAvailable
@@ -265,7 +266,7 @@ class TtpCutoffEnforcer {
         ? await this._getBrokerPositions(symbolScope)
         : this._completeBrokerPositionRead([]);
       if (finalRead.complete === false) {
-        return this._routeBrokerPositionTruthUnavailable(state, key, symbolScope, cancelResult, closed, orphanClosed, finalRead);
+        return await this._routeBrokerPositionTruthUnavailable(state, key, symbolScope, cancelResult, closed, orphanClosed, finalRead);
       }
       const finalPositions = brokerPositionReadAvailable
         ? this._ttpBrokerPositions(finalRead.positions, symbolScope, targetAllBrokerStocks)
@@ -341,7 +342,7 @@ class TtpCutoffEnforcer {
       this.logger.log(`[TTP_MARKET_TIME] cutoff enforcement complete date=${state.currentDateET} closed=${closed.length} orphanClosed=${orphanClosed.length} cancelled=${cancelResult?.cancelled || 0} brokerFlatVerified=${brokerFlatVerified}`);
       return { enforced: true, alreadyCompleted, state, cancelResult, closed, orphanClosed, brokerFlatVerified };
     } catch (error) {
-      return this._routeEnforcementException(error, {
+      return await this._routeEnforcementException(error, {
         state,
         key,
         symbolScope,
@@ -644,7 +645,10 @@ class TtpCutoffEnforcer {
       return this._completeBrokerPositionRead([]);
     }
     return this._normalizeBrokerPositionReadResult(
-      await this.orderRouter.getAllPositions(this._routerScope(symbolScope))
+      await this.orderRouter.getAllPositions({
+        ...this._routerScope(symbolScope),
+        signal: AbortSignal.timeout(this.brokerRequestDeadlineMs),
+      })
     );
   }
 

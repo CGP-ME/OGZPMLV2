@@ -283,7 +283,7 @@ class OrderRouter extends EventEmitter {
           continue;
         }
 
-        const positions = await adapter.getPositions();
+        const positions = await adapter.getPositions({ signal: options.signal });
         if (!Array.isArray(positions)) {
           const status = this._positionUnavailableStatus(name, 'broker_positions_not_array', {
             returnedType: Object.prototype.toString.call(positions),

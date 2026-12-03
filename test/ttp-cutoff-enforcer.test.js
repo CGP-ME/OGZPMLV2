@@ -2,6 +2,7 @@
 
 const TtpCutoffEnforcer = require('../core/TtpCutoffEnforcer');
 const EvalRuleEngine = require('../core/EvalRuleEngine');
+const brokerRequestDeadlineMs = require('../config/internals.json').executionPolicy.orderExecutor.brokerRequestDeadlineMs;
 
 function makeRuleEngine(now) {
   return new EvalRuleEngine({
@@ -46,6 +47,7 @@ describe('TtpCutoffEnforcer', () => {
       getAllPositions: jest.fn(),
     };
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager: { get: jest.fn(() => activeTrades) },
       orderRouter,
@@ -76,6 +78,7 @@ describe('TtpCutoffEnforcer', () => {
         .mockResolvedValueOnce([]),
     };
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager: { get: jest.fn(() => activeTrades) },
       orderRouter,
@@ -114,6 +117,7 @@ describe('TtpCutoffEnforcer', () => {
     const haltSymbol = jest.fn(async () => ({ success: true }));
     const logger = { log: jest.fn(), error: jest.fn() };
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager: { get: jest.fn(() => activeTrades), updateState, haltSymbol },
       orderRouter: {
@@ -187,6 +191,7 @@ describe('TtpCutoffEnforcer', () => {
     };
     const logger = { log: jest.fn() };
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager,
       orderRouter,
@@ -227,6 +232,7 @@ describe('TtpCutoffEnforcer', () => {
       getAllPositions: jest.fn(),
     };
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager: {
         get: jest.fn(() => activeTrades),
@@ -277,6 +283,7 @@ describe('TtpCutoffEnforcer', () => {
     };
     const logger = { log: jest.fn() };
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager,
       orderRouter,
@@ -354,6 +361,7 @@ describe('TtpCutoffEnforcer', () => {
     };
     const logger = { log: jest.fn(), warn: jest.fn() };
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager,
       orderRouter,
@@ -425,6 +433,7 @@ describe('TtpCutoffEnforcer', () => {
     };
     const logger = { log: jest.fn(), warn: jest.fn(), error: jest.fn() };
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager,
       orderRouter,
@@ -461,7 +470,10 @@ describe('TtpCutoffEnforcer', () => {
       manualReconciliationRequired: true,
       affectedSymbols: ['TSLA'],
     }));
-    expect(orderRouter.getAllPositions).toHaveBeenCalledWith({ brokerNames: ['alpaca'] });
+    expect(orderRouter.getAllPositions).toHaveBeenCalledWith({
+      brokerNames: ['alpaca'],
+      signal: expect.any(AbortSignal),
+    });
     expect(orderRouter.cancelAllOpenOrders).not.toHaveBeenCalled();
     expect(orderRouter.sendOrder).not.toHaveBeenCalled();
     expect(stateManager.updateState).toHaveBeenCalledWith(
@@ -491,6 +503,7 @@ describe('TtpCutoffEnforcer', () => {
     };
     const logger = { log: jest.fn(), warn: jest.fn() };
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager,
       orderRouter,
@@ -542,6 +555,7 @@ describe('TtpCutoffEnforcer', () => {
     const logger = { log: jest.fn(), warn: jest.fn() };
     const executeTrade = jest.fn();
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager,
       orderRouter,
@@ -598,6 +612,7 @@ describe('TtpCutoffEnforcer', () => {
     };
     const executeTrade = jest.fn();
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager,
       orderRouter,
@@ -649,6 +664,7 @@ describe('TtpCutoffEnforcer', () => {
     };
     const executeTrade = jest.fn();
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager,
       orderRouter,
@@ -698,6 +714,7 @@ describe('TtpCutoffEnforcer', () => {
     };
     const executeTrade = jest.fn();
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager,
       orderRouter,
@@ -747,6 +764,7 @@ describe('TtpCutoffEnforcer', () => {
     };
     const executeTrade = jest.fn();
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager,
       orderRouter,
@@ -797,6 +815,7 @@ describe('TtpCutoffEnforcer', () => {
     };
     const executeTrade = jest.fn();
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager,
       orderRouter,
@@ -844,6 +863,7 @@ describe('TtpCutoffEnforcer', () => {
       updateState: jest.fn(async () => ({ success: true })),
     };
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager,
       orderRouter,
@@ -905,6 +925,7 @@ describe('TtpCutoffEnforcer', () => {
       updateState: jest.fn(async () => ({ success: true })),
     };
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager,
       orderRouter: {},
@@ -942,6 +963,7 @@ describe('TtpCutoffEnforcer', () => {
     })]]);
     const executeTrade = jest.fn();
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager: { get: jest.fn(() => activeTrades) },
       orderRouter: {},
@@ -984,6 +1006,7 @@ describe('TtpCutoffEnforcer', () => {
       updateState: jest.fn(async () => ({ success: true })),
     };
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager,
       orderRouter: {},
@@ -1020,6 +1043,7 @@ describe('TtpCutoffEnforcer', () => {
       activeTrades.delete('BUY_1');
     });
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager: {
         get: jest.fn(() => activeTrades),
@@ -1054,6 +1078,7 @@ describe('TtpCutoffEnforcer', () => {
     const now = () => new Date('2026-05-22T19:50:00.000Z').getTime();
     const activeTrades = new Map([['BUY_1', makeTrade({ remainingOrderQuantity: 1 })]]);
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager: {
         get: jest.fn(() => activeTrades),
@@ -1101,6 +1126,7 @@ describe('TtpCutoffEnforcer', () => {
       updateState: jest.fn(async () => ({ success: true })),
     };
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager,
       orderRouter: {
@@ -1141,6 +1167,7 @@ describe('TtpCutoffEnforcer', () => {
       pauseTrading: jest.fn(async () => ({ success: true })),
     };
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager,
       orderRouter: {
@@ -1175,6 +1202,7 @@ describe('TtpCutoffEnforcer', () => {
     const now = () => new Date('2026-05-22T19:50:00.000Z').getTime();
     const logger = { log: jest.fn(), error: jest.fn() };
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager: { get: jest.fn(() => ({ BUY_1: makeTrade() })) },
       orderRouter: {
@@ -1210,6 +1238,7 @@ describe('TtpCutoffEnforcer', () => {
     const now = () => new Date('2026-05-22T19:50:00.000Z').getTime();
     const activeTrades = new Map([['BUY_1', makeTrade()]]);
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager: {
         get: jest.fn(() => activeTrades),
@@ -1260,6 +1289,7 @@ describe('TtpCutoffEnforcer', () => {
         .mockResolvedValueOnce([]),
     };
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager: { get: jest.fn(() => activeTrades) },
       orderRouter,
@@ -1288,6 +1318,7 @@ describe('TtpCutoffEnforcer', () => {
   test('quarantines when pending order cancellation skips a target broker', async () => {
     const now = () => new Date('2026-05-22T19:50:00.000Z').getTime();
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager: { get: jest.fn(() => new Map()) },
       orderRouter: {
@@ -1335,6 +1366,7 @@ describe('TtpCutoffEnforcer', () => {
       }),
     };
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager,
       orderRouter: {
@@ -1384,6 +1416,7 @@ describe('TtpCutoffEnforcer', () => {
       sendOrder: jest.fn(async () => ({ orderId: 'CLOSE_1' })),
     };
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager: { get: jest.fn(() => new Map()) },
       orderRouter,
@@ -1423,6 +1456,7 @@ describe('TtpCutoffEnforcer', () => {
       sendOrder: jest.fn(async () => ({ orderId: 'CLOSE_1' })),
     };
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager: { get: jest.fn(() => new Map()) },
       orderRouter,
@@ -1466,6 +1500,7 @@ describe('TtpCutoffEnforcer', () => {
       sendOrder: jest.fn(async () => ({ orderId: 'CLOSE_LATE' })),
     };
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager: { get: jest.fn(() => new Map()) },
       orderRouter,
@@ -1509,6 +1544,7 @@ describe('TtpCutoffEnforcer', () => {
       sendOrder: jest.fn(async () => ({ orderId: 'CLOSE_MSFT' })),
     };
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager: { get: jest.fn(() => new Map()) },
       orderRouter,
@@ -1524,7 +1560,10 @@ describe('TtpCutoffEnforcer', () => {
     const result = await enforcer.enforce();
 
     expect(orderRouter.cancelAllOpenOrders).toHaveBeenCalledWith({ brokerNames: ['alpaca'] });
-    expect(orderRouter.getAllPositions).toHaveBeenCalledWith({ brokerNames: ['alpaca'] });
+    expect(orderRouter.getAllPositions).toHaveBeenCalledWith({
+      brokerNames: ['alpaca'],
+      signal: expect.any(AbortSignal),
+    });
     expect(orderRouter.sendOrder).toHaveBeenCalledWith({
       symbol: 'MSFT',
       side: 'sell',
@@ -1551,6 +1590,7 @@ describe('TtpCutoffEnforcer', () => {
         .mockResolvedValueOnce([]),
     };
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager: { get: jest.fn(() => new Map()) },
       orderRouter,
@@ -1580,6 +1620,7 @@ describe('TtpCutoffEnforcer', () => {
       sendOrder: jest.fn(async () => ({ orderId: 'CLOSE_1' })),
     };
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager: { get: jest.fn(() => new Map()) },
       orderRouter,
@@ -1613,6 +1654,7 @@ describe('TtpCutoffEnforcer', () => {
       getAllPositions: jest.fn(),
     };
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager: { get: jest.fn(() => new Map([['BUY_1', makeTrade({ assetClass: 'crypto', symbol: 'BTC-USD' })]])) },
       orderRouter,
@@ -1640,6 +1682,7 @@ describe('TtpCutoffEnforcer', () => {
         .mockResolvedValueOnce([]),
     };
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager: { get: jest.fn(() => new Map()) },
       orderRouter,
@@ -1677,6 +1720,7 @@ describe('TtpCutoffEnforcer', () => {
         .mockResolvedValueOnce([]),
     };
     const enforcer = new TtpCutoffEnforcer({
+      brokerRequestDeadlineMs,
       evalRuleEngine: makeRuleEngine(now),
       stateManager: { get: jest.fn(() => activeTrades) },
       orderRouter,

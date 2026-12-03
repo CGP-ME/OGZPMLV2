@@ -1406,6 +1406,7 @@ class OGZPrimeV14Bot {
       brokerNames: ttpCutoffBrokerNames,
       brokerReconciliationEnabled: !webhookExecutionRoute,
       brokerPositionReadEnabled: isTtpStockAssetClass,
+      brokerRequestDeadlineMs: resolvedConfig.config.internals.executionPolicy.orderExecutor.brokerRequestDeadlineMs,
       brokerOrderManagementEnabled: this.config.executionMode === 'live' && !webhookExecutionRoute,
     });
 

@@ -1,0 +1,23 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-03/tradepath-failure-ownership/independent/fixtures/pinned-source.json",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-03/tradepath-failure-ownership/independent/fixtures/review.cjs",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-03/tradepath-failure-ownership/independent/fixtures/review.py",
+    "--",
+    "python3",
+    "ogz-meta/inbox/codex/2026-12-03/tradepath-failure-ownership/independent/fixtures/review.py"
+  ],
+  "fixtures": {
+    "ogz-meta/inbox/codex/2026-12-03/tradepath-failure-ownership/independent/fixtures/pinned-source.json": "5449afd42c8199f3a331aa26251e39f06f14b2e5fe1e02c6dac1e1bc1742cd72",
+    "ogz-meta/inbox/codex/2026-12-03/tradepath-failure-ownership/independent/fixtures/review.cjs": "0804226e22e7d3ab2449f38569274af9805dd2631facecb0477f917a86750131",
+    "ogz-meta/inbox/codex/2026-12-03/tradepath-failure-ownership/independent/fixtures/review.py": "8af004ffc00b4cd71ee6ca7a9e2ca6677e99922cf81c438629e5d23c9ee40c75"
+  },
+  "startedAtEpoch": 1796295049.4477763,
+  "exitCode": 0,
+  "finishedAtEpoch": 1796295051.6294403
+}
