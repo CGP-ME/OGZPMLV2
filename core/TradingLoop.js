@@ -1841,123 +1841,83 @@ class TradingLoop {
           riskGates,
         };
       }
-      const executionItems = isEntryAction && Array.isArray(orchResult.entryFanout) && orchResult.entryFanout.length > 0
-        ? orchResult.entryFanout.map((entry, index) => {
-          const fanoutSignalId = `${decision.signalId}:fanout:${index + 1}`;
-          const fanoutOrchResult = {
-            ...orchResult,
-            ...entry,
-            entryFanout: [],
-            signalBreakdown: {
-              ...(orchResult.signalBreakdown || {}),
-              fanoutIndex: entry.fanoutIndex,
-              fanoutCount: entry.fanoutCount,
-              fanoutSizingMultiplier: entry.sizingMultiplier,
-            },
-          };
-          const fanoutDecision = {
-            ...decision,
-            signalId: fanoutSignalId,
-            entryGroupType: entry.entryGroupType || orchResult.entryGroupType || null,
-            entryGroupId: entry.entryGroupId || orchResult.entryGroupId || null,
-            fanoutIndex: entry.fanoutIndex,
-            fanoutCount: entry.fanoutCount,
-            entryTriggerClass: entry.entryTriggerClass || orchResult.entryTriggerClass || null,
-            ledgerData: decision.ledgerData ? {
-              ...decision.ledgerData,
-              signalId: fanoutSignalId,
-              exitContract: entry.exitContract || decision.ledgerData.exitContract,
-              confluence: {
-                ...(decision.ledgerData.confluence || {}),
-                sizingMultiplier: entry.sizingMultiplier,
-              },
-            } : null,
-          };
-          return { decision: fanoutDecision, orchResult: fanoutOrchResult };
-        })
-        : [{ decision, orchResult }];
-
-      for (const item of executionItems) {
-        const executionDecision = item.decision;
-        const executionOrchResult = item.orchResult;
-        const executionPrice = selectedExitContext !== null
-          ? selectedExitContext.price
-          : this.ctx.backtestMode ? price : stateManager.getLastPrice(symbol);
-        emitTrace(this.ctx, 'EXECUTE_HANDOFF', {
-          ...(selectedExitContext === null ? analysisScope : selectedExitContext.executionScope),
-          traceId: executionDecision.traceId,
-          signalId: executionDecision.signalId,
+      const executionPrice = selectedExitContext !== null
+        ? selectedExitContext.price
+        : this.ctx.backtestMode ? price : stateManager.getLastPrice(symbol);
+      emitTrace(this.ctx, 'EXECUTE_HANDOFF', {
+        ...(selectedExitContext === null ? analysisScope : selectedExitContext.executionScope),
+        traceId: decision.traceId,
+        signalId: decision.signalId,
+        symbol,
+        action: decision.action,
+        direction: decision.direction || null,
+        positionEffect: positionEffectFromAction(decision.action),
+        confidencePct: decision.confidence,
+        winner: orchResult.winnerStrategy || null,
+        signalBasis: orchResult.allResults?.find(r => r.strategyName === orchResult.winnerStrategy)?.signalData?.signalBasis || null,
+        crossoverCount: orchResult.allResults?.find(r => r.strategyName === orchResult.winnerStrategy)?.signalData?.crossoverCount ?? null,
+        riskGateCount: riskGates.length,
+        candleTimestamp: marketData.timestamp,
+        candleEndTime: marketData.etime,
+        signalPrice: price,
+        executionPrice,
+        executionPriceSource: selectedExitContext !== null ? 'exit_context' : this.ctx.backtestMode ? 'backtest_close' : 'live_mark',
+      });
+      if (isEntryAction) {
+        this._broadcastGateEvent({
+          traceId: decision.traceId,
+          signalId: decision.signalId,
           symbol,
-          action: executionDecision.action,
-          direction: executionDecision.direction || null,
-          positionEffect: positionEffectFromAction(executionDecision.action),
-          confidencePct: executionDecision.confidence,
-          winner: executionOrchResult.winnerStrategy || null,
-          signalBasis: executionOrchResult.allResults?.find(r => r.strategyName === executionOrchResult.winnerStrategy)?.signalData?.signalBasis || null,
-          crossoverCount: executionOrchResult.allResults?.find(r => r.strategyName === executionOrchResult.winnerStrategy)?.signalData?.crossoverCount ?? null,
-          riskGateCount: riskGates.length,
-          candleTimestamp: marketData.timestamp,
-          candleEndTime: marketData.etime,
-          signalPrice: price,
-          executionPrice,
-          executionPriceSource: selectedExitContext !== null ? 'exit_context' : this.ctx.backtestMode ? 'backtest_close' : 'live_mark',
-        });
-        if (isEntryAction) {
-          this._broadcastGateEvent({
-            traceId: executionDecision.traceId,
-            signalId: executionDecision.signalId,
-            symbol,
-            action: executionDecision.action,
-            kind: 'eval_pass',
-            decision: executionDecision,
-            riskGates,
-            timeframe: analysisTimeframe,
-          });
-        }
-        const executionResult = await this.ctx.executeTrade(
-          executionDecision,
-          confidenceData,
-          executionPrice,
-          selectedExitContext === null ? indicators : selectedExitContext.indicators,
-          patterns,
-          null,
-          executionOrchResult,
-          symbol,
-          selectedExitContext === null ? analysisTimeframe : selectedExitContext.exitTimeframe,
-          decisionInput
-        );
-        const executionSuccess = typeof executionResult?.success === 'boolean'
-          ? executionResult.success
-          : false;
-        const executionReason = executionResult?.reason
-          || (typeof executionResult?.success === 'boolean' ? null : 'execute_trade_return_missing_success');
-        this._diag('EXECUTE_RETURN', {
-          symbol,
-          action: executionDecision.action,
-          positionEffect: positionEffectFromAction(executionDecision.action),
-          success: executionSuccess,
-          orderId: executionResult?.orderId || null,
-          reason: executionReason,
-          orderAccepted: executionResult?.orderAccepted ?? null,
-          stateMutationSucceeded: executionResult?.stateMutationSucceeded ?? null
-        });
-        emitTrace(this.ctx, 'EXECUTE_RETURN', {
-          timeframe: executionResult?.timeframe,
-          brokerId: executionResult?.brokerId,
-          accountId: executionResult?.accountId,
-          assetClass: executionResult?.assetClass,
-          executionMode: executionResult?.executionMode,
-          traceId: executionDecision.traceId,
-          signalId: executionDecision.signalId,
-          symbol,
-          action: executionDecision.action,
-          success: executionSuccess,
-          orderId: executionResult?.orderId || null,
-          reason: executionReason,
-          orderAccepted: executionResult?.orderAccepted ?? null,
-          stateMutationSucceeded: executionResult?.stateMutationSucceeded ?? null,
+          action: decision.action,
+          kind: 'eval_pass',
+          decision: decision,
+          riskGates,
+          timeframe: analysisTimeframe,
         });
       }
+      const executionResult = await this.ctx.executeTrade(
+        decision,
+        confidenceData,
+        executionPrice,
+        selectedExitContext === null ? indicators : selectedExitContext.indicators,
+        patterns,
+        null,
+        orchResult,
+        symbol,
+        selectedExitContext === null ? analysisTimeframe : selectedExitContext.exitTimeframe,
+        decisionInput
+      );
+      const executionSuccess = typeof executionResult?.success === 'boolean'
+        ? executionResult.success
+        : false;
+      const executionReason = executionResult?.reason
+        || (typeof executionResult?.success === 'boolean' ? null : 'execute_trade_return_missing_success');
+      this._diag('EXECUTE_RETURN', {
+        symbol,
+        action: decision.action,
+        positionEffect: positionEffectFromAction(decision.action),
+        success: executionSuccess,
+        orderId: executionResult?.orderId || null,
+        reason: executionReason,
+        orderAccepted: executionResult?.orderAccepted ?? null,
+        stateMutationSucceeded: executionResult?.stateMutationSucceeded ?? null
+      });
+      emitTrace(this.ctx, 'EXECUTE_RETURN', {
+        timeframe: executionResult?.timeframe,
+        brokerId: executionResult?.brokerId,
+        accountId: executionResult?.accountId,
+        assetClass: executionResult?.assetClass,
+        executionMode: executionResult?.executionMode,
+        traceId: decision.traceId,
+        signalId: decision.signalId,
+        symbol,
+        action: decision.action,
+        success: executionSuccess,
+        orderId: executionResult?.orderId || null,
+        reason: executionReason,
+        orderAccepted: executionResult?.orderAccepted ?? null,
+        stateMutationSucceeded: executionResult?.stateMutationSucceeded ?? null,
+      });
     }
   }
 

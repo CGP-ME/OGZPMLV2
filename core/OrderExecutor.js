@@ -1871,7 +1871,7 @@ class OrderExecutor {
         maxConcurrentEntries,
       };
     }
-    if (sameStrategyTrades.length === 0 || entryPlan.entryGroupType === 'twin') {
+    if (sameStrategyTrades.length === 0) {
       return null;
     }
 
@@ -2661,10 +2661,6 @@ class OrderExecutor {
       confidenceMultiplier,
       entryVolatility,
       sizingMultiplier,
-      entryGroupType: orchResult.entryGroupType || decision.entryGroupType || null,
-      entryGroupId: orchResult.entryGroupId || decision.entryGroupId || null,
-      fanoutIndex: Number.isInteger(orchResult.fanoutIndex) ? orchResult.fanoutIndex : null,
-      fanoutCount: Number.isInteger(orchResult.fanoutCount) ? orchResult.fanoutCount : null,
       entryTriggerClass: orchResult.entryTriggerClass || decision.entryTriggerClass || null,
       orderQuantity,
       quantityUnit,
@@ -4070,10 +4066,6 @@ class OrderExecutor {
             bearishScore: orchResult?.bearishScore || 0,
             reasoning: orchResult?.reasoning || '',
             entryStrategy: entryStrategy,
-            entryGroupType: entryPlan.entryGroupType,
-            entryGroupId: entryPlan.entryGroupId,
-            fanoutIndex: entryPlan.fanoutIndex,
-            fanoutCount: entryPlan.fanoutCount,
             entryTriggerClass: entryPlan.entryTriggerClass,
             exitContract: exitContract,
             frozenExitPolicy,
@@ -4346,10 +4338,6 @@ class OrderExecutor {
             bearishScore: orchResult?.bearishScore || 0,
             reasoning: orchResult?.reasoning || '',
             entryStrategy: entryStrategy,
-            entryGroupType: entryPlan.entryGroupType,
-            entryGroupId: entryPlan.entryGroupId,
-            fanoutIndex: entryPlan.fanoutIndex,
-            fanoutCount: entryPlan.fanoutCount,
             entryTriggerClass: entryPlan.entryTriggerClass,
             exitContract: exitContract,
             frozenExitPolicy,

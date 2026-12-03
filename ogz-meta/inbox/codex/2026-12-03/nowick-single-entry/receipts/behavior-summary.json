@@ -1,0 +1,160 @@
+{
+  "productionProbe": {
+    "command": [
+      "python3",
+      "scripts/test-isolated.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-03/nowick-single-entry/fixtures/source.json",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-03/nowick-single-entry/fixtures/run.py",
+      "--fixture",
+      "ogz-meta/inbox/codex/2026-12-03/nowick-single-entry/fixtures/behavior.cjs",
+      "--",
+      "python3",
+      "ogz-meta/inbox/codex/2026-12-03/nowick-single-entry/fixtures/run.py"
+    ],
+    "fixtures": {
+      "ogz-meta/inbox/codex/2026-12-03/nowick-single-entry/fixtures/source.json": "6d5e264bf5fed173e53544956ca6124f7fa72af316756e8c877a28f07f95803d",
+      "ogz-meta/inbox/codex/2026-12-03/nowick-single-entry/fixtures/run.py": "17a1ef082634744a035023539cebaadc9cc973fe312799bc76f4e668d073c760",
+      "ogz-meta/inbox/codex/2026-12-03/nowick-single-entry/fixtures/behavior.cjs": "7a405581c0c33204dcca1f6e42be9a3719bd37d3809295a4247f3f08f89b7a77"
+    },
+    "startedAtEpoch": 1796293454.8314688,
+    "exitCode": 0,
+    "finishedAtEpoch": 1796293459.905598
+  },
+  "comparison": {
+    "producerGeometryConfidenceAndSelectionUnchanged": true,
+    "helperMethodHashesUnchanged": true,
+    "ordinarySizingPreserved": true,
+    "singleHandoffForEachCandidate": true,
+    "sourceFilesVerifiedPerVariant": 853,
+    "scope": "synthetic candles and declared indicator/optional pattern inputs through actual producer, orchestrator, TradingLoop and entry planning; no order submission or fills"
+  },
+  "pipeline": [
+    {
+      "direction": "long",
+      "formations": 1,
+      "requestsBefore": 1,
+      "requestsAfter": 1,
+      "baseBudgetUsd": 1000,
+      "ordinaryMultiplier": 1,
+      "requestedUsdBefore": [
+        1000
+      ],
+      "requestedUsdAfter": [
+        1000
+      ],
+      "remainingLevels": 0,
+      "stopLossPercent": -7.0143884892086295,
+      "takeProfitPercent": 7.0143884892086295,
+      "actualFills": 0
+    },
+    {
+      "direction": "long",
+      "formations": 2,
+      "requestsBefore": 2,
+      "requestsAfter": 1,
+      "baseBudgetUsd": 1000,
+      "ordinaryMultiplier": 1,
+      "requestedUsdBefore": [
+        500,
+        500
+      ],
+      "requestedUsdAfter": [
+        1000
+      ],
+      "remainingLevels": 1,
+      "stopLossPercent": -7.843137254901958,
+      "takeProfitPercent": 7.843137254901958,
+      "actualFills": 0
+    },
+    {
+      "direction": "long",
+      "formations": 3,
+      "requestsBefore": 3,
+      "requestsAfter": 1,
+      "baseBudgetUsd": 1000,
+      "ordinaryMultiplier": 1,
+      "requestedUsdBefore": [
+        500,
+        500,
+        500
+      ],
+      "requestedUsdAfter": [
+        1000
+      ],
+      "remainingLevels": 2,
+      "stopLossPercent": -8.657243816254415,
+      "takeProfitPercent": 8.657243816254415,
+      "actualFills": 0
+    },
+    {
+      "direction": "short",
+      "formations": 1,
+      "requestsBefore": 1,
+      "requestsAfter": 1,
+      "baseBudgetUsd": 1000,
+      "ordinaryMultiplier": 1,
+      "requestedUsdBefore": [
+        1000
+      ],
+      "requestedUsdAfter": [
+        1000
+      ],
+      "remainingLevels": 0,
+      "stopLossPercent": -7.169117647058822,
+      "takeProfitPercent": 7.169117647058822,
+      "actualFills": 0
+    },
+    {
+      "direction": "short",
+      "formations": 2,
+      "requestsBefore": 2,
+      "requestsAfter": 1,
+      "baseBudgetUsd": 1000,
+      "ordinaryMultiplier": 1,
+      "requestedUsdBefore": [
+        500,
+        500
+      ],
+      "requestedUsdAfter": [
+        1000
+      ],
+      "remainingLevels": 1,
+      "stopLossPercent": -8.163265306122447,
+      "takeProfitPercent": 8.163265306122447,
+      "actualFills": 0
+    },
+    {
+      "direction": "short",
+      "formations": 3,
+      "requestsBefore": 3,
+      "requestsAfter": 1,
+      "baseBudgetUsd": 1000,
+      "ordinaryMultiplier": 1,
+      "requestedUsdBefore": [
+        500,
+        500,
+        500
+      ],
+      "requestedUsdAfter": [
+        1000
+      ],
+      "remainingLevels": 2,
+      "stopLossPercent": -9.176029962546814,
+      "takeProfitPercent": 9.176029962546814,
+      "actualFills": 0
+    }
+  ],
+  "sourceFreeze": {
+    "modules/NoWickImbalance.js": "afc39642bcc25484da4e1439dcc6a1a8db69e20299963ae1119831917f85dc39",
+    "core/StrategyOrchestrator.js": "46b20f0b3d742b7a086733817405c614a3a691ceac8e4f2f11e7d6b19d73f3ae",
+    "core/TradingLoop.js": "e89bf1aadc997de404af06db6a3cc7bc14eb6027a702351b5e0316877b7b7f58",
+    "core/OrderExecutor.js": "07933a01e499cb0eb49945dcabf0314c4a715b0270ce5e4fd2d35725e16da3fc",
+    "config/settings.json": "978f7b8104d67e8fb03be7af59f5430ec7ad37480273a2979185b60ed3314e19",
+    "foundation/ConfigLoader.js": "edee5868bb4d06d0fd06691f456e01e6ed510166411cfa887ee1386195798b74",
+    "test/nowick-imbalance-scope.test.js": "c84f1dcd7b4d7fc13ae22b85a36b1a91d5cb0cb269e162e672078df405e45361",
+    "test/trading-loop-trace-spine.test.js": "8f373c34d3ba2c1683d8df46e31f9f345596e47c06e4ee1138690a00dd6136b6",
+    "test/strategy-orchestrator-pipeline-toggles.test.js": "7e16735906c5eb4cbc166826349b9abc8db044cde7d9a6e37cc784ab066065fe"
+  }
+}

@@ -1259,50 +1259,42 @@ describe('TradingLoop trace spine', () => {
     }));
   });
 
-  test('executes NoWick twin fanout as two entry handoffs', async () => {
+  test('executes one NoWick entry handoff with ordinary sizing', async () => {
+    mockDecisionAutopsyLogger.writeAutopsy.mockReturnValueOnce({ success: true, persisted: true });
     const ctx = baseEntryContext({
-      executeTrade: jest.fn().mockResolvedValue({ success: true, orderId: 'NOWICK_TWIN' }),
+      executeTrade: jest.fn().mockResolvedValue({ success: true, orderId: 'NOWICK_SINGLE' }),
     });
-    const firstContract = { stopLossPercent: -1, takeProfitPercent: 1, useStructuralExits: true, maxConcurrentEntries: 2, scaleIn: { enabled: false } };
-    const secondContract = { stopLossPercent: -1.5, takeProfitPercent: 1.5, useStructuralExits: true, maxConcurrentEntries: 2, scaleIn: { enabled: false } };
+    ctx.getSymbolTimeframeContext = () => ({ timeframe: '15m' });
+    const firstContract = { stopLossPercent: -1, takeProfitPercent: 1, useStructuralExits: true, maxConcurrentEntries: 1, scaleIn: { enabled: false } };
     ctx.strategyOrchestrator.evaluate = jest.fn(() => ({
       direction: 'buy',
       confidence: 80,
       winnerStrategy: 'NoWickImbalance',
-      allResults: [{ strategyName: 'NoWickImbalance', direction: 'buy', confidence: 0.8, reason: 'twin proof' }],
+      allResults: [{
+        strategyName: 'NoWickImbalance', direction: 'buy', confidence: 0.8, reason: 'selected-level signal',
+        decisionAttribution: { strategyName: 'NoWickImbalance', baseConfidence: 0.8, publicConfidence: 0.8, contributors: [] },
+      }],
       exitContract: firstContract,
       confluence: { count: 1, strategies: ['NoWickImbalance'] },
       sizingMultiplier: 1,
-      entryFanout: [{
-        fanoutIndex: 0,
-        fanoutCount: 2,
-        entryGroupType: 'twin',
-        entryGroupId: 'bullish:1:2',
-        entryTriggerClass: 'nowick_retrace',
-        sizingMultiplier: 0.5,
-        exitContract: firstContract,
-      }, {
-        fanoutIndex: 1,
-        fanoutCount: 2,
-        entryGroupType: 'twin',
-        entryGroupId: 'bullish:1:2',
-        entryTriggerClass: 'nowick_retrace',
-        sizingMultiplier: 0.5,
-        exitContract: secondContract,
-      }],
     }));
     const loop = new TradingLoop(ctx);
     stubGatherData(loop);
 
-    await loop._analyze('TSLA', 'trace_nowick_twin_fanout_1');
+    await loop._analyze('TSLA', 'trace_nowick_single_1', '15m', {
+      priceHistory: ctx.priceHistory,
+      marketData: ctx.marketData,
+      emaCrossoverSignal: null,
+      maDynamicSRSignal: null,
+      liquiditySweepSignal: null,
+      volumeProfile: null,
+      mtf: null,
+    });
 
-    expect(ctx.executeTrade).toHaveBeenCalledTimes(2);
-    expect(ctx.executeTrade.mock.calls.map(call => call[0].signalId)).toEqual([
-      'trace_nowick_twin_fanout_1:signal:fanout:1',
-      'trace_nowick_twin_fanout_1:signal:fanout:2',
-    ]);
-    expect(ctx.executeTrade.mock.calls.map(call => call[6].sizingMultiplier)).toEqual([0.5, 0.5]);
-    expect(ctx.executeTrade.mock.calls.map(call => call[6].exitContract.stopLossPercent)).toEqual([-1, -1.5]);
+    expect(ctx.executeTrade).toHaveBeenCalledTimes(1);
+    expect(ctx.executeTrade.mock.calls[0][0].signalId).toBe('trace_nowick_single_1:signal');
+    expect(ctx.executeTrade.mock.calls[0][6].sizingMultiplier).toBe(1);
+    expect(ctx.executeTrade.mock.calls[0][6].exitContract).toBe(firstContract);
   });
 
   test('allows short entry on the next evaluation after the long exit contract closes', async () => {

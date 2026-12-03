@@ -1,0 +1,23 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-03/nowick-single-entry/fixtures/source.json",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-03/nowick-single-entry/fixtures/run.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-03/nowick-single-entry/fixtures/behavior.cjs",
+    "--",
+    "python3",
+    "ogz-meta/inbox/codex/2026-12-03/nowick-single-entry/fixtures/run.py"
+  ],
+  "fixtures": {
+    "ogz-meta/inbox/codex/2026-12-03/nowick-single-entry/fixtures/source.json": "6d5e264bf5fed173e53544956ca6124f7fa72af316756e8c877a28f07f95803d",
+    "ogz-meta/inbox/codex/2026-12-03/nowick-single-entry/fixtures/run.py": "17a1ef082634744a035023539cebaadc9cc973fe312799bc76f4e668d073c760",
+    "ogz-meta/inbox/codex/2026-12-03/nowick-single-entry/fixtures/behavior.cjs": "7a405581c0c33204dcca1f6e42be9a3719bd37d3809295a4247f3f08f89b7a77"
+  },
+  "startedAtEpoch": 1796293454.8314688,
+  "exitCode": 0,
+  "finishedAtEpoch": 1796293459.905598
+}

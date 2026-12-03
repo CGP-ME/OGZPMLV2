@@ -367,43 +367,21 @@ describe('NoWickImbalance scoped pending levels', () => {
     expect(orchestrator.noWickModule.scopedState.size).toBe(0);
   });
 
-  test('orchestrator expands NoWick twin split into two entry fanout legs', () => {
+  test('orchestrator carries one NoWick entry with ordinary sizing', () => {
     const { StrategyOrchestrator } = require('../core/StrategyOrchestrator');
     const orchestrator = new StrategyOrchestrator({ minConfluenceCount: 1, mtfBaseTimeframe: '15m' });
-    const noWickTwinStrategy = {
+    const noWickStrategy = {
       name: 'NoWickImbalance',
       evaluate: () => ({
         direction: 'buy',
         confidence: 0.8,
-        reason: 'NoWick twin split proof',
+        reason: 'NoWick selected-level signal',
         overrideLevels: { stopLoss: 99, takeProfit: 105 },
-        entryGroupType: 'twin',
-        entryGroupId: 'bullish:1:2',
         entryTriggerClass: 'nowick_retrace',
-        entryFanout: [{
-          fanoutIndex: 0,
-          fanoutCount: 2,
-          entryGroupType: 'twin',
-          entryGroupId: 'bullish:1:2',
-          direction: 'buy',
-          sizingMultiplier: 0.5,
-          reason: 'NoWick twin leg 1',
-          overrideLevels: { stopLoss: 99, takeProfit: 105 },
-        }, {
-          fanoutIndex: 1,
-          fanoutCount: 2,
-          entryGroupType: 'twin',
-          entryGroupId: 'bullish:1:2',
-          direction: 'buy',
-          sizingMultiplier: 0.5,
-          reason: 'NoWick twin leg 2',
-          overrideLevels: { stopLoss: 98.5, takeProfit: 106 },
-        }],
-        signalData: { twinSplit: { active: true, fanoutCount: 2 } },
       }),
     };
-    orchestrator.strategies = [noWickTwinStrategy];
-    orchestrator.registeredStrategies = [noWickTwinStrategy];
+    orchestrator.strategies = [noWickStrategy];
+    orchestrator.registeredStrategies = [noWickStrategy];
 
     const result = orchestrator.evaluate(
       { atr: 1, volatility: 1 },
@@ -415,10 +393,7 @@ describe('NoWickImbalance scoped pending levels', () => {
 
     expect(result.action).toBe('BUY');
     expect(result.sizingMultiplier).toBe(1);
-    expect(result.entryFanout).toHaveLength(2);
-    expect(result.entryFanout.map(entry => entry.sizingMultiplier)).toEqual([0.5, 0.5]);
-    expect(result.entryFanout.map(entry => entry.exitContract.stopLossPercent))
-      .toEqual([expect.closeTo(-2.941176, 4), expect.closeTo(-3.431373, 4)]);
-    expect(result.signalBreakdown.fanoutCount).toBe(2);
+    expect(result.exitContract.stopLossPercent).toBeCloseTo(-2.941176, 4);
+    expect(result.exitContract.takeProfitPercent).toBeCloseTo(2.941176, 4);
   });
 });

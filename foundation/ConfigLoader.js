@@ -3033,14 +3033,6 @@ const EDITABLE_SETTINGS = deepFreeze({
     type: 'string', unit: 'choice', values: ['tap', 'rejection'],
     label: 'NoWick pending-level entry mode', effect: 'next_NoWick_pending_entry_evaluation',
   },
-  'strategies.NoWickImbalance.twinSplitEnabled': {
-    type: 'boolean', unit: 'boolean',
-    label: 'NoWick twin-entry split', effect: 'next_NoWick_formation_and_pending_entry_evaluation',
-  },
-  'strategies.NoWickImbalance.twinProximityBars': {
-    type: 'number', unit: 'candles', min: 0, max: Number.MAX_SAFE_INTEGER, exclusiveMin: true, integer: true,
-    label: 'NoWick twin formation proximity', effect: 'next_new_NoWick_formation_grouping',
-  },
   ...Object.fromEntries([
     ['sessionLookback', 'BreakRetest level lookback', { unit: 'candles', min: 1, max: Number.MAX_SAFE_INTEGER, integer: true }],
     ['minLevelTests', 'BreakRetest minimum level tests', { unit: 'tests', min: 1, max: Number.MAX_SAFE_INTEGER, integer: true }],

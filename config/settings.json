@@ -3047,7 +3047,7 @@
       "trailingActivation": null,
       "maxHoldTimeMinutes": 240,
       "useStructuralExits": true,
-      "maxConcurrentEntries": 2,
+      "maxConcurrentEntries": 1,
       "stopType": "percent",
       "trailType": "percent",
       "tpMode": "percent",
@@ -3511,8 +3511,6 @@
       "entryMode": "rejection",
       "swingExtremeLookback": 20,
       "almostTouchPct": 0.05,
-      "twinSplitEnabled": true,
-      "twinProximityBars": 1,
       "confidence": 0.7,
       "debug": false,
       "confluenceBoost": {

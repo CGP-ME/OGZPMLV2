@@ -32,7 +32,6 @@ const REQUIRED_NUMERIC_KEYS = [
   'entrySideWickMaxPct',
   'swingExtremeLookback',
   'almostTouchPct',
-  'twinProximityBars',
   'confidence',
 ];
 
@@ -40,7 +39,6 @@ const REQUIRED_INTEGER_KEYS = [
   'maxCandleAge',
   'swingLookback',
   'swingExtremeLookback',
-  'twinProximityBars',
 ];
 
 function readConfig(config) {
@@ -56,9 +54,6 @@ function readConfig(config) {
   }
   if (!ENTRY_MODES.has(cfg.entryMode)) {
     throw new Error(`[NoWickImbalance] entryMode must be tap or rejection (got ${cfg.entryMode})`);
-  }
-  if (typeof cfg.twinSplitEnabled !== 'boolean') {
-    throw new Error(`[NoWickImbalance] twinSplitEnabled must be boolean (got ${cfg.twinSplitEnabled})`);
   }
   for (const key of ['entrySideWickMaxPct', 'almostTouchPct']) {
     const value = Number(cfg[key]);
@@ -80,9 +75,7 @@ function readConfig(config) {
     entrySideWickMaxPct: _entrySideWickMaxPct,
     swingExtremeLookback: _swingExtremeLookback,
     almostTouchPct: _almostTouchPct,
-    twinProximityBars: _twinProximityBars,
     entryMode: _entryMode,
-    twinSplitEnabled: _twinSplitEnabled,
     ...normalizedConfig
   } = cfg;
   return {
@@ -281,7 +274,6 @@ class NoWickImbalance {
           trend: trend,
           timestamp: nowick.timestamp
         };
-        this._attachTwinGroup(state, pendingLevel);
         state.pendingLevels.push(pendingLevel);
 
         if (this.DEBUG) {
@@ -352,60 +344,9 @@ class NoWickImbalance {
         continue;
       }
 
-      const twinSiblings = this._findTouchedTwinSiblings(state, i, currentCandle);
-      const twinSplit = this.detectionConfigProvider().twinSplitEnabled && twinSiblings.length > 0;
-      const entryLegLevels = twinSplit
-        ? [{ index: i, level }, ...twinSiblings]
-        : [{ index: i, level }];
+      // Consume only the selected level; other setups remain pending.
+      state.pendingLevels.splice(i, 1);
       const confidence = this.confidenceProvider();
-      const entryFanout = entryLegLevels.map((leg, fanoutIndex) => {
-        const legExit = this._computeStructuralExit(leg.level.type, currentPrice, candles, atr);
-        return {
-          fanoutIndex,
-          fanoutCount: entryLegLevels.length,
-          entryGroupType: twinSplit ? 'twin' : 'single',
-          entryGroupId: leg.level.twinGroupId || null,
-          direction: legExit?.direction || direction,
-          confidence,
-          sizingMultiplier: twinSplit ? 0.5 : 1,
-          reason: `NoWick ${leg.level.type} imbalance ${this.detectionConfigProvider().entryMode} @ ${leg.level.level.toFixed(2)} after ${state.candleCount - leg.level.formationCount} candles | trend=${currentTrend} | ${targetRR}:1 RR`,
-          signalData: {
-            type: leg.level.type,
-            level: leg.level.level,
-            age: state.candleCount - leg.level.formationCount,
-            trend: currentTrend,
-            entryMode: this.detectionConfigProvider().entryMode,
-            structuralLevel: legExit?.structuralLevel ?? null,
-            stopBuffer: legExit?.stopBuffer ?? null,
-            risk: legExit?.risk ?? null,
-            entryPrice: currentPrice,
-            twinSplit: {
-              active: twinSplit,
-              fanoutIndex,
-              fanoutCount: entryLegLevels.length,
-            },
-          },
-          overrideLevels: legExit
-            ? {
-              stopLoss: legExit.stopLoss,
-              takeProfit: legExit.takeProfit,
-            }
-            : null,
-        };
-      }).filter(leg => (
-        leg.overrideLevels &&
-        Number.isFinite(leg.overrideLevels.stopLoss) &&
-        Number.isFinite(leg.overrideLevels.takeProfit)
-      ));
-      if (entryFanout.length !== entryLegLevels.length) {
-        state.pendingLevels.splice(i, 1);
-        continue;
-      }
-      const removeIndexes = new Set([i]);
-      if (twinSplit) twinSiblings.forEach(sibling => removeIndexes.add(sibling.index));
-      [...removeIndexes].sort((a, b) => b - a).forEach(index => state.pendingLevels.splice(index, 1));
-
-      const primaryLeg = entryFanout[0];
 
       if (this.DEBUG) {
         console.log(`[NoWick] SIGNAL ${direction.toUpperCase()} @ ${level.level.toFixed(2)} | SL=${stopLoss.toFixed(2)} TP=${takeProfit.toFixed(2)} | age=${age} candles | trend=${currentTrend}`);
@@ -414,9 +355,6 @@ class NoWickImbalance {
       return {
         direction,
         confidence,
-        entryFanout: twinSplit ? entryFanout : [],
-        entryGroupType: primaryLeg.entryGroupType,
-        entryGroupId: primaryLeg.entryGroupId,
         entryTriggerClass: 'nowick_retrace',
         reason: `NoWick ${level.type} imbalance ${this.detectionConfigProvider().entryMode} @ ${level.level.toFixed(2)} after ${age} candles | trend=${currentTrend} | ${targetRR}:1 RR`,
         signalData: {
@@ -429,17 +367,6 @@ class NoWickImbalance {
           stopBuffer,
           risk,
           entryPrice: currentPrice,
-          twinSplit: twinSplit
-            ? {
-              active: true,
-              fanoutCount: entryFanout.length,
-              pairedLevels: twinSiblings.map(sibling => ({
-                level: sibling.level.level,
-                type: sibling.level.type,
-                age: state.candleCount - sibling.level.formationCount,
-              })),
-            }
-            : { active: false },
         },
         overrideLevels: {
           stopLoss,
@@ -558,35 +485,6 @@ class NoWickImbalance {
       stopBuffer,
       risk,
     };
-  }
-
-  _attachTwinGroup(state, pendingLevel) {
-    const entryConfig = this.detectionConfigProvider();
-    if (!entryConfig.twinSplitEnabled) return;
-    const sibling = state.pendingLevels.find(level => (
-      level.type === pendingLevel.type &&
-      Math.abs(pendingLevel.formationCount - level.formationCount) <= entryConfig.twinProximityBars
-    ));
-    if (!sibling) return;
-    const groupId = sibling.twinGroupId || `${pendingLevel.type}:${sibling.formationCount}:${pendingLevel.formationCount}`;
-    sibling.twinGroupId = groupId;
-    pendingLevel.twinGroupId = groupId;
-  }
-
-  _findTouchedTwinSiblings(state, activeIndex, candle) {
-    const active = state.pendingLevels[activeIndex];
-    if (!active?.twinGroupId) return [];
-    const siblings = [];
-    for (let index = 0; index < state.pendingLevels.length; index += 1) {
-      if (index === activeIndex) continue;
-      const level = state.pendingLevels[index];
-      if (level.twinGroupId !== active.twinGroupId) continue;
-      const touch = this._getTouchState(level, candle);
-      if (!touch.touched) continue;
-      if (this.detectionConfigProvider().entryMode === 'rejection' && !touch.rejected) continue;
-      siblings.push({ index, level });
-    }
-    return siblings;
   }
 
   /**

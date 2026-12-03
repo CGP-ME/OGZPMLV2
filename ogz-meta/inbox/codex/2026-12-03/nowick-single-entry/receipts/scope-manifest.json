@@ -1,0 +1,65 @@
+{
+  "base": "00e49464dd7cf5e5c4dcf0a930b7a2bc2accdf79",
+  "paths": {
+    "modules/NoWickImbalance.js": {
+      "beforeSha256": "d838e1f44cae20a3e98a175bc08c5e95f6b2fa1787e01baa5927c2471bcd341e",
+      "afterSha256": "afc39642bcc25484da4e1439dcc6a1a8db69e20299963ae1119831917f85dc39",
+      "gitCandidateSha256": "afc39642bcc25484da4e1439dcc6a1a8db69e20299963ae1119831917f85dc39",
+      "hadInheritedDelta": false
+    },
+    "core/StrategyOrchestrator.js": {
+      "beforeSha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+      "afterSha256": "a826e8d87a2503665c83ea1eeb85a8d51c42cd61fa8f6be555e1cc84d2071dbb",
+      "gitCandidateSha256": "46b20f0b3d742b7a086733817405c614a3a691ceac8e4f2f11e7d6b19d73f3ae",
+      "hadInheritedDelta": true
+    },
+    "core/TradingLoop.js": {
+      "beforeSha256": "80b2458a86a02685ff6206b981fde1cf5576699fbed3fd4d15ff75ae2488f5e7",
+      "afterSha256": "f6fd1c6b6a1e68a0a16f126f71805fd137b41abfc13cac803b85ee0e3544c924",
+      "gitCandidateSha256": "e89bf1aadc997de404af06db6a3cc7bc14eb6027a702351b5e0316877b7b7f58",
+      "hadInheritedDelta": true
+    },
+    "core/OrderExecutor.js": {
+      "beforeSha256": "522df41fd0ec9aef33b551ffce097dd764251edb51ada42fb41c14ec6418be91",
+      "afterSha256": "a68aa6be17ea44dc04b04b7fb47d82e97987013747b10a2c5ac68f11314e2732",
+      "gitCandidateSha256": "07933a01e499cb0eb49945dcabf0314c4a715b0270ce5e4fd2d35725e16da3fc",
+      "hadInheritedDelta": true
+    },
+    "config/settings.json": {
+      "beforeSha256": "7d014269e1f92655fbd58eb22879704549eec1346103ceef5c074ec8d9b92a83",
+      "afterSha256": "11875cd14de6437a245fa9d4bbe00932b6dd2f8707644b181c0dbd75bf8c7d89",
+      "gitCandidateSha256": "978f7b8104d67e8fb03be7af59f5430ec7ad37480273a2979185b60ed3314e19",
+      "hadInheritedDelta": true
+    },
+    "foundation/ConfigLoader.js": {
+      "beforeSha256": "9b6c17b32d32b958b1832704fb96788e471d9f8e1aa9ddb60493fc51048f50eb",
+      "afterSha256": "ffd5f9aaefcf9c0dbd202d1d3cf475c9c39182333282a16d3dd3468335b921cd",
+      "gitCandidateSha256": "edee5868bb4d06d0fd06691f456e01e6ed510166411cfa887ee1386195798b74",
+      "hadInheritedDelta": true
+    },
+    "test/nowick-imbalance-scope.test.js": {
+      "beforeSha256": "ebd2c392514fd4a10b6b454fa43acc13f4dc0cd368b3e166c61bf531f19d6d11",
+      "afterSha256": "c84f1dcd7b4d7fc13ae22b85a36b1a91d5cb0cb269e162e672078df405e45361",
+      "gitCandidateSha256": "c84f1dcd7b4d7fc13ae22b85a36b1a91d5cb0cb269e162e672078df405e45361",
+      "hadInheritedDelta": false
+    },
+    "test/trading-loop-trace-spine.test.js": {
+      "beforeSha256": "89f362f0fc031d3dc251da0f9155f27bc5f9892bb606bd7c54cff7a5e7c5a665",
+      "afterSha256": "8f373c34d3ba2c1683d8df46e31f9f345596e47c06e4ee1138690a00dd6136b6",
+      "gitCandidateSha256": "8f373c34d3ba2c1683d8df46e31f9f345596e47c06e4ee1138690a00dd6136b6",
+      "hadInheritedDelta": false
+    },
+    "test/strategy-orchestrator-pipeline-toggles.test.js": {
+      "beforeSha256": "e003d1499f19573b119f8c92cf40e95564cc2ae238b6743e1185f3a9af423ee4",
+      "afterSha256": "7e16735906c5eb4cbc166826349b9abc8db044cde7d9a6e37cc784ab066065fe",
+      "gitCandidateSha256": "7e16735906c5eb4cbc166826349b9abc8db044cde7d9a6e37cc784ab066065fe",
+      "hadInheritedDelta": false
+    }
+  },
+  "laterTestOnlyCorrection": {
+    "path": "test/trading-loop-trace-spine.test.js",
+    "productionProbeSourceManifest": "receipts/git-source-manifest.json",
+    "productionProbeTestSha256": "c52ec968287985c82ed0be12d0351e75647500ed0f26f0cd0b0d7c601a32e1b1",
+    "reason": "existing case supplies current timeframe/captured decision input, autopsy mock response and strategy decision attribution; six production hashes unchanged"
+  }
+}
