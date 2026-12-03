@@ -1,0 +1,21 @@
+{
+  "matchCount": 1,
+  "matches": [
+    {
+      "path": "logs/decisions/autopsy_2026-12-03.jsonl",
+      "line": 4801,
+      "lineSha256": "becf8a24d37662f1761d2f3a0e813cfc91b80066c6c30661f32fcea5adb31945",
+      "traceId": "candle_1796311980869_4hduso",
+      "signalId": "candle_1796311980869_4hduso:signal",
+      "symbol": "COIN",
+      "timeframe": "1m",
+      "executionMode": "paper",
+      "status": "execute",
+      "timestamp": "2026-12-03T15:33:01.016Z",
+      "_persistedAt": "2026-12-03T15:33:01.018Z",
+      "action": "BUY",
+      "winnerStrategy": "EMASMACrossover"
+    }
+  ],
+  "scope": "Read-only exact-trace lookup; only non-account identifying fields retained; raw journal not copied."
+}

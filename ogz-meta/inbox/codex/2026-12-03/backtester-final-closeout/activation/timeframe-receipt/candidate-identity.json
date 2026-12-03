@@ -1,0 +1,7 @@
+{
+  "baseCommit": "f2d36865f055ecde9949e1cf7b749f4c027fa173",
+  "candidateTree": "d60aa838c0cae75219b9877bfad94e6b2145b700",
+  "candidateTradingLoopSha256": "5d0ea471490a4b49b0fcb6ff51e16d6044f5685f785768c7168df76479245a7f",
+  "workingTradingLoopSha256": "65fe4c168fcf383bcd3778169278f9c8d534a30fcce3a232cda5bd1c8cf9e2aa",
+  "sourceBoundary": "Candidate adds only the two trace producer timeframe fields to HEAD; actual working source retains separately recorded inherited edits."
+}

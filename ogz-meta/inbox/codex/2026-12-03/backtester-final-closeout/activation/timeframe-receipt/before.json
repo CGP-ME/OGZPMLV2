@@ -1,0 +1,178 @@
+{
+  "command": [
+    "python3",
+    "scripts/test-isolated.py",
+    "--fixture",
+    "ogz-meta/inbox/codex/2026-12-03/backtester-final-closeout/activation/timeframe-receipt/fixtures/emitters.cjs",
+    "--",
+    "node",
+    "ogz-meta/inbox/codex/2026-12-03/backtester-final-closeout/activation/timeframe-receipt/fixtures/emitters.cjs",
+    "before"
+  ],
+  "exitCode": 0,
+  "variant": "before",
+  "sourceSha256": {
+    "core/TradingLoop.js": "f6fd1c6b6a1e68a0a16f126f71805fd137b41abfc13cac803b85ee0e3544c924",
+    "core/TraceSpine.js": "c8bfd002d3225ea55599edbd577e5723deb4b93eb36ce84ee0a64623986ec7a5",
+    "core/DecisionAutopsyLogger.js": "bfc8289809490d509e0ddf2ab651fdac40ac3f23b89810ad204ebceea807f9ca",
+    "core/StateManager.js": "4dfea14ea7fe4428f20a33de5ac53680c1086f0c58c682ec87b5a75a430baa3a",
+    "core/OutputPaths.js": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+    "foundation/ConfigLoader.js": "ffd5f9aaefcf9c0dbd202d1d3cf475c9c39182333282a16d3dd3468335b921cd",
+    "config/settings.json": "11875cd14de6437a245fa9d4bbe00932b6dd2f8707644b181c0dbd75bf8c7d89",
+    "config/internals.json": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+    "scripts/test-isolated.py": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5"
+  },
+  "fixtureSha256": "ef73a25e493e6abf63ebe9c80742ceda4f68a3c9c6bd8d20e634f5555198adcd",
+  "configuration": {
+    "fingerprint": "56965a90d21f2d2d009ded4c7a5097c8a08a79230ab0762dbe1dabe309b0fe5a",
+    "role": "bot",
+    "settings": 24,
+    "internals": 15,
+    "settingsHash": "9326c48ce3fcf543e0e3e1fc4c4b8fbc2c7e11e072b1081f44fb01ffbc79a56e",
+    "internalsHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf"
+  },
+  "cases": [
+    {
+      "kind": "actual_analyze",
+      "timeframe": "1m",
+      "bootTimeframe": "15m",
+      "traceId": "timeframe_fixture_before_1m",
+      "stages": {
+        "ANALYSIS_START": {
+          "timeframe": "1m",
+          "fieldsTimeframe": "1m",
+          "action": null
+        },
+        "STRATEGY_DECISION": {
+          "timeframe": "15m",
+          "fieldsTimeframe": "15m",
+          "action": null
+        },
+        "DECISION_AUTOPSY": {
+          "timeframe": "15m",
+          "fieldsTimeframe": "15m",
+          "action": "BUY"
+        },
+        "EXECUTE_HANDOFF": {
+          "timeframe": "1m",
+          "fieldsTimeframe": "1m",
+          "action": "BUY"
+        },
+        "EXECUTE_RETURN": {
+          "timeframe": "1m",
+          "fieldsTimeframe": "1m",
+          "action": "BUY"
+        }
+      },
+      "persistedTimeframe": "1m",
+      "action": "BUY",
+      "handoffs": [
+        {
+          "symbol": "COIN",
+          "timeframe": "1m",
+          "action": "BUY",
+          "ledgerTimeframe": "1m"
+        }
+      ],
+      "actualFills": 0
+    },
+    {
+      "kind": "actual_analyze",
+      "timeframe": "5m",
+      "bootTimeframe": "15m",
+      "traceId": "timeframe_fixture_before_5m",
+      "stages": {
+        "ANALYSIS_START": {
+          "timeframe": "5m",
+          "fieldsTimeframe": "5m",
+          "action": null
+        },
+        "STRATEGY_DECISION": {
+          "timeframe": "15m",
+          "fieldsTimeframe": "15m",
+          "action": null
+        },
+        "DECISION_AUTOPSY": {
+          "timeframe": "15m",
+          "fieldsTimeframe": "15m",
+          "action": "BUY"
+        },
+        "EXECUTE_HANDOFF": {
+          "timeframe": "5m",
+          "fieldsTimeframe": "5m",
+          "action": "BUY"
+        },
+        "EXECUTE_RETURN": {
+          "timeframe": "5m",
+          "fieldsTimeframe": "5m",
+          "action": "BUY"
+        }
+      },
+      "persistedTimeframe": "5m",
+      "action": "BUY",
+      "handoffs": [
+        {
+          "symbol": "COIN",
+          "timeframe": "5m",
+          "action": "BUY",
+          "ledgerTimeframe": "5m"
+        }
+      ],
+      "actualFills": 0
+    },
+    {
+      "kind": "actual_autopsy_exit_caller",
+      "timeframe": "30m",
+      "bootTimeframe": "15m",
+      "traceId": "timeframe_fixture_before_exit_30m",
+      "persistedTimeframe": "30m",
+      "traceTimeframe": "15m",
+      "actualFills": 0
+    },
+    {
+      "kind": "actual_analyze",
+      "timeframe": "15m",
+      "bootTimeframe": "15m",
+      "traceId": "timeframe_fixture_before_15m",
+      "stages": {
+        "ANALYSIS_START": {
+          "timeframe": "15m",
+          "fieldsTimeframe": "15m",
+          "action": null
+        },
+        "STRATEGY_DECISION": {
+          "timeframe": "15m",
+          "fieldsTimeframe": "15m",
+          "action": null
+        },
+        "DECISION_AUTOPSY": {
+          "timeframe": "15m",
+          "fieldsTimeframe": "15m",
+          "action": "BUY"
+        },
+        "EXECUTE_HANDOFF": {
+          "timeframe": "15m",
+          "fieldsTimeframe": "15m",
+          "action": "BUY"
+        },
+        "EXECUTE_RETURN": {
+          "timeframe": "15m",
+          "fieldsTimeframe": "15m",
+          "action": "BUY"
+        }
+      },
+      "persistedTimeframe": "15m",
+      "action": "BUY",
+      "handoffs": [
+        {
+          "symbol": "COIN",
+          "timeframe": "15m",
+          "action": "BUY",
+          "ledgerTimeframe": "15m"
+        }
+      ],
+      "actualFills": 0
+    }
+  ],
+  "scope": "Actual TradingLoop._analyze, _writeDecisionAutopsy, TraceSpine subscriber payloads and persisted DecisionAutopsyLogger output in helper isolation. Synthetic strategy/market/scope dependencies; execution boundary captures and rejects requests. No broker calls or fills."
+}

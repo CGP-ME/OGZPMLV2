@@ -1,0 +1,20 @@
+diff --git a/core/TradingLoop.js b/core/TradingLoop.js
+index 2a1c8c8a..b669be61 100644
+--- a/core/TradingLoop.js
++++ b/core/TradingLoop.js
+@@ -648,6 +648,7 @@ class TradingLoop {
+         traceId,
+         symbol,
+         configuration: record.configuration,
++        timeframe: record.timeframe,
+         persisted: autopsyWrite.persisted === true,
+         skipped: autopsyWrite.skipped === true,
+         skipWriteReason: autopsyWrite.reason || null,
+@@ -1404,6 +1405,7 @@ class TradingLoop {
+     emitTrace(this.ctx, 'STRATEGY_DECISION', {
+       traceId,
+       symbol,
++      timeframe: analysisTimeframe,
+       direction: tradingDirection,
+       positionEffect: this._entryPositionEffect(tradingDirection),
+       confidencePct: orchResult.confidence,

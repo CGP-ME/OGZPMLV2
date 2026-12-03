@@ -1,0 +1,72 @@
+{
+  "baseCommit": "f2d36865f055ecde9949e1cf7b749f4c027fa173",
+  "productionPath": "core/TradingLoop.js",
+  "beforeWorkingSha256": "f6fd1c6b6a1e68a0a16f126f71805fd137b41abfc13cac803b85ee0e3544c924",
+  "afterWorkingSha256": "65fe4c168fcf383bcd3778169278f9c8d534a30fcce3a232cda5bd1c8cf9e2aa",
+  "baseGitBlob": "2a1c8c8acc1dd487a27e4596f67e37e59f5f6751",
+  "candidateGitBlob": "b669be612f18b340207963f495ac3aec3f493a3d",
+  "candidateSha256": "5d0ea471490a4b49b0fcb6ff51e16d6044f5685f785768c7168df76479245a7f",
+  "candidatePatchSha256": "e10753cd23f742d99f0c30258edb8ba5364d48d6019a221dd66997f6f81f9c5a",
+  "workingDeltaPatchSha256": "82dd9a11347179d46018b2098cd627f49281e1054764e8d492e6a5f94b746062",
+  "onlyTwoFieldAdditions": true,
+  "inheritedWorkingBytesPreserved": true,
+  "fixtureSha256": "ef73a25e493e6abf63ebe9c80742ceda4f68a3c9c6bd8d20e634f5555198adcd",
+  "verification": "before and after exit 0; same fixture and eight unchanged support source identities; receipt comparison allows only the two trace timeframe fields and test trace IDs to differ",
+  "files": {
+    "persisted-autopsy.redacted.json": {
+      "sha256": "22d2540b5539248d926190fb42f56580adfb2af3431ae4647285bd001be0d4f7",
+      "bytes": 707
+    },
+    "before.json": {
+      "sha256": "ebdbbf2930d4bda62e4864b4789619ca654450ca34997a9c27c5d6ecc12e8fa2",
+      "bytes": 5523
+    },
+    "after.json": {
+      "sha256": "d244b445d81ff73560d4ddf6d7e830c671332508bc3867e3aaee8bdf958f99a6",
+      "bytes": 5509
+    },
+    "fixtures/emitters.cjs": {
+      "sha256": "ef73a25e493e6abf63ebe9c80742ceda4f68a3c9c6bd8d20e634f5555198adcd",
+      "bytes": 8432
+    },
+    "candidate.patch": {
+      "sha256": "e10753cd23f742d99f0c30258edb8ba5364d48d6019a221dd66997f6f81f9c5a",
+      "bytes": 762
+    },
+    "private/before.log": {
+      "sha256": "9f3175a1a839ba280f3e0b62362541e2ecbc1c8d12a37f9b5714345fa4e9db10",
+      "bytes": 13037
+    },
+    "private/after.log": {
+      "sha256": "1aec8014323d0c7347fff849c80080357219c21403917946c585800e6fe974cc",
+      "bytes": 12998
+    },
+    "candidate.json": {
+      "sha256": "cac0674030ba090d5d60e10738b641e533dbe4820c0aca4a0a78a88728bef5cd",
+      "bytes": 5960
+    },
+    "fixtures/candidate.cjs": {
+      "sha256": "5eda392292bbc2781cc6d07f05fa3de8605d19e76b4a03420334e1d3c0fb5700",
+      "bytes": 734
+    },
+    "private/candidate.log": {
+      "sha256": "63d092ce814e03188fda142447c3103c09ed41a014432de9ddb5d55de2f0cf0a",
+      "bytes": 12998
+    },
+    "README.md": {
+      "sha256": "2d8834bd9850c3132e5098b7e8e4c95e7772241d4dd4bd9d4883010f88078d27",
+      "bytes": 5202
+    },
+    "REVIEW.md": {
+      "sha256": "0e22013571539b33b11f0dd801e226b3706c0ceab833210329029781565d2d84",
+      "bytes": 6070
+    },
+    "candidate-identity.json": {
+      "sha256": "b51d14c3ec627be09ffb748464f67f7ec7c0fa39a0e2ca82ace001641f1fcb5a",
+      "bytes": 483
+    }
+  },
+  "candidateTree": "d60aa838c0cae75219b9877bfad94e6b2145b700",
+  "candidateConstruction": "Root staged the same two fields on HEAD; autopsy field placement follows existing HEAD property order. Working bytes retain their inherited property order.",
+  "candidateVerification": "Same focused fixture exited 0 against exact parent candidate TradingLoop; all eight named support sources match working after receipt; case results identical to working after receipt."
+}
