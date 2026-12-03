@@ -1,0 +1,188 @@
+{
+  "basis": "9d07c4bd1cb5a0899031361d7f17da3d9b129309",
+  "method": "Reverse each later committed diff in memory only. Retain unique exact matches, trimming unchanged context when inherited nearby edits differ. No shared file changed. Final hash compared to captured activation manifest.",
+  "files": [
+    {
+      "path": "core/OrderExecutor.js",
+      "currentSha256": "a68aa6be17ea44dc04b04b7fb47d82e97987013747b10a2c5ac68f11314e2732",
+      "expectedNov29Sha256": "dbb04abbff6ed43171087791ae34a2623547a31d095f88d70fbf92da55ced8a1",
+      "reconstructedSha256": "4c2e8425b05495a3247d746c74b0252d51796611a23a4033656e95d29aeee6e3",
+      "matches": false,
+      "events": [
+        {
+          "commit": "4d8b4698edb2b725065b159c0835422dd2368d59",
+          "hunk": 0,
+          "match": "full_context"
+        },
+        {
+          "commit": "4d8b4698edb2b725065b159c0835422dd2368d59",
+          "hunk": 1,
+          "match": "exact_trimmed_context",
+          "leftContextLinesTrimmed": 7,
+          "rightContextLinesTrimmed": 0
+        },
+        {
+          "commit": "4d8b4698edb2b725065b159c0835422dd2368d59",
+          "hunk": 2,
+          "match": "full_context"
+        },
+        {
+          "commit": "4d8b4698edb2b725065b159c0835422dd2368d59",
+          "hunk": 3,
+          "match": "full_context"
+        },
+        {
+          "commit": "88721f1778770cf1972ed76efa9d507826727f7c",
+          "hunk": 0,
+          "match": "full_context"
+        },
+        {
+          "commit": "88721f1778770cf1972ed76efa9d507826727f7c",
+          "hunk": 1,
+          "match": "full_context"
+        },
+        {
+          "commit": "1416c23f1fb74029d883c9232748bbc3e13ab4a8",
+          "hunk": 0,
+          "match": "full_context"
+        },
+        {
+          "commit": "1416c23f1fb74029d883c9232748bbc3e13ab4a8",
+          "hunk": 1,
+          "match": "full_context"
+        },
+        {
+          "commit": "1416c23f1fb74029d883c9232748bbc3e13ab4a8",
+          "hunk": 2,
+          "match": "full_context"
+        },
+        {
+          "commit": "1416c23f1fb74029d883c9232748bbc3e13ab4a8",
+          "hunk": 3,
+          "match": "full_context"
+        },
+        {
+          "commit": "1416c23f1fb74029d883c9232748bbc3e13ab4a8",
+          "hunk": 4,
+          "match": "exact_trimmed_context",
+          "leftContextLinesTrimmed": 2,
+          "rightContextLinesTrimmed": 0
+        },
+        {
+          "commit": "1416c23f1fb74029d883c9232748bbc3e13ab4a8",
+          "hunk": 5,
+          "failure": "no unique exact-context inverse",
+          "candidates": 0
+        }
+      ]
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "currentSha256": "ffd5f9aaefcf9c0dbd202d1d3cf475c9c39182333282a16d3dd3468335b921cd",
+      "expectedNov29Sha256": "4c777679e4fc7071b05d4aad47fdfba09554e471b150ea001798d150e5d7cf84",
+      "reconstructedSha256": "4c777679e4fc7071b05d4aad47fdfba09554e471b150ea001798d150e5d7cf84",
+      "matches": true,
+      "events": [
+        {
+          "commit": "4d8b4698edb2b725065b159c0835422dd2368d59",
+          "hunk": 0,
+          "match": "exact_trimmed_context",
+          "leftContextLinesTrimmed": 0,
+          "rightContextLinesTrimmed": 11
+        },
+        {
+          "commit": "1416c23f1fb74029d883c9232748bbc3e13ab4a8",
+          "hunk": 0,
+          "match": "full_context"
+        },
+        {
+          "commit": "1416c23f1fb74029d883c9232748bbc3e13ab4a8",
+          "hunk": 1,
+          "match": "full_context"
+        },
+        {
+          "commit": "1416c23f1fb74029d883c9232748bbc3e13ab4a8",
+          "hunk": 2,
+          "match": "full_context"
+        },
+        {
+          "commit": "1416c23f1fb74029d883c9232748bbc3e13ab4a8",
+          "hunk": 3,
+          "match": "exact_trimmed_context",
+          "leftContextLinesTrimmed": 7,
+          "rightContextLinesTrimmed": 0
+        },
+        {
+          "commit": "078e83edc38015e0cab58f7945c9324ee17829f2",
+          "hunk": 0,
+          "match": "full_context"
+        }
+      ]
+    }
+  ],
+  "executorThreeWayAttribution": {
+    "method": "In-memory-source reconstruction using git merge-file -p on three disposable byte copies: working, current committed HEAD, recorded Nov29 commit. No shared file changed.",
+    "exitCode": 3,
+    "reconstructedSha256": "85da3e8293b6d2c99e978f7f06c43ab95f91eafb123ad95b7014f2242101b0f6",
+    "expectedSha256": "dbb04abbff6ed43171087791ae34a2623547a31d095f88d70fbf92da55ced8a1",
+    "matches": false,
+    "stderr": ""
+  },
+  "executorNarrowContextAttribution": {
+    "method": "Per-commit unique inverse using three unchanged context lines, trimmed only to find one exact match; all reconstruction in memory.",
+    "matches": false,
+    "reconstructedSha256": "6d4ffb283c01d8adfc1ed2009f5648173cc5ec50fe229718cb3eef915b737aba",
+    "expectedSha256": "dbb04abbff6ed43171087791ae34a2623547a31d095f88d70fbf92da55ced8a1",
+    "events": [
+      {
+        "commit": "4d8b4698edb2b725065b159c0835422dd2368d59",
+        "hunk": 0,
+        "leftTrim": 0,
+        "rightTrim": 0
+      },
+      {
+        "commit": "4d8b4698edb2b725065b159c0835422dd2368d59",
+        "hunk": 1,
+        "leftTrim": 0,
+        "rightTrim": 0
+      },
+      {
+        "commit": "4d8b4698edb2b725065b159c0835422dd2368d59",
+        "hunk": 2,
+        "failure": "no_unique_inverse"
+      }
+    ]
+  },
+  "executorReconstruction": {
+    "method": "Explicit resolution of disposable reverse-merge conflicts, validated only by the complete previously recorded source hash. No production file changed.",
+    "events": [
+      {
+        "conflict": 2,
+        "reconstruction": "Use pre-extraction execution body when reversing committed broker-execution extraction; retain outside-conflict inherited changes."
+      },
+      {
+        "conflict": 1,
+        "reconstruction": "Use pre-extraction execution body when reversing committed broker-execution extraction; retain outside-conflict inherited changes."
+      },
+      {
+        "conflict": 0,
+        "reconstruction": "Remove committed brokerOrderWork added after captured source; preserve inherited pendingEntries."
+      }
+    ],
+    "reconstructedSha256": "f611421f5a3a548589899f44c42aabd39c9587b889dfa5ddf344f6787349dd90",
+    "expectedSha256": "dbb04abbff6ed43171087791ae34a2623547a31d095f88d70fbf92da55ced8a1",
+    "matches": false
+  },
+  "executorWithRecordedAdoption": {
+    "method": "Retain 88721f17 occupancy hunks because that commit adopted an already-existing working-tree guard, as its changelog records. Apply its three forward hunks to the disposable historical reconstruction; compare whole-file SHA256 with captured November29 working file.",
+    "retainedAdoptionCommit": "88721f1778770cf1972ed76efa9d507826727f7c",
+    "hunks": [
+      0,
+      1,
+      2
+    ],
+    "expectedSha256": "dbb04abbff6ed43171087791ae34a2623547a31d095f88d70fbf92da55ced8a1",
+    "reconstructedSha256": "e660f77a11c8934707ed8286e388c583024fd0119c28fcce0174d2ad3d4edfdc",
+    "matches": false
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "searchedRoots": [
+    "ogz-meta/inbox/codex/2026-11-29/stop3-selection-activation",
+    "ogz-meta/inbox/codex/2026-11-28/stop3-selection-reasons",
+    "ogz-meta/inbox/codex/2026-11-28/stop3-confidence-activation"
+  ],
+  "expectedSha256": "dbb04abbff6ed43171087791ae34a2623547a31d095f88d70fbf92da55ced8a1",
+  "directBodies": [],
+  "sourceCarrierPaths": [
+    "ogz-meta/inbox/codex/2026-11-29/stop3-selection-activation/private/delivery-baseline.json",
+    "ogz-meta/inbox/codex/2026-11-28/stop3-selection-reasons/source-identity.json",
+    "ogz-meta/inbox/codex/2026-11-28/stop3-selection-reasons/private/owned-source.patch",
+    "ogz-meta/inbox/codex/2026-11-28/stop3-selection-reasons/private/baseline.json",
+    "ogz-meta/inbox/codex/2026-11-28/stop3-selection-reasons/private/initial-candidate-behavior-receipt.json",
+    "ogz-meta/inbox/codex/2026-11-28/stop3-selection-reasons/private/initial-candidate-before-pinned.json",
+    "ogz-meta/inbox/codex/2026-11-28/stop3-selection-reasons/private/candidate.json",
+    "ogz-meta/inbox/codex/2026-11-28/stop3-selection-reasons/private/initial-candidate-after-pinned.json",
+    "ogz-meta/inbox/codex/2026-11-28/stop3-selection-reasons/private/initial-candidate-before-working.json",
+    "ogz-meta/inbox/codex/2026-11-28/stop3-selection-reasons/private/initial-candidate-after-working.json",
+    "ogz-meta/inbox/codex/2026-11-28/stop3-selection-reasons/fixtures/before-working-source.json",
+    "ogz-meta/inbox/codex/2026-11-28/stop3-selection-reasons/fixtures/before-pinned-source.json",
+    "ogz-meta/inbox/codex/2026-11-28/stop3-selection-reasons/fixtures/candidate-source.json",
+    "ogz-meta/inbox/codex/2026-11-28/stop3-confidence-activation/live-candidate-receipt.json",
+    "ogz-meta/inbox/codex/2026-11-28/stop3-confidence-activation/private/candidate-delivery-baseline.json",
+    "ogz-meta/inbox/codex/2026-11-28/stop3-confidence-activation/private/delivery-baseline.json",
+    "ogz-meta/inbox/codex/2026-11-28/stop3-confidence-activation/private/candidate-observation-state.json"
+  ],
+  "knownStartingBodySha256": "522df41fd0ec9aef33b551ffce097dd764251edb51ada42fb41c14ec6418be91",
+  "matchingRetainedBodyFound": false,
+  "limit": "Named activation/selection/confidence roots plus known starting body only; no broad inbox/log scan.",
+  "embeddedBodies": [
+    {
+      "carrier": "ogz-meta/inbox/codex/2026-11-28/stop3-selection-reasons/fixtures/before-pinned-source.json",
+      "path": "core/OrderExecutor.js",
+      "decodedBytes": 249278,
+      "sha256": "7a0390bff09e1817236499127fb5b2e93f7ddbf99a3b2ce9f08630db383d9118",
+      "matches": false
+    },
+    {
+      "carrier": "ogz-meta/inbox/codex/2026-11-28/stop3-selection-reasons/fixtures/candidate-source.json",
+      "path": "core/OrderExecutor.js",
+      "decodedBytes": 249278,
+      "sha256": "7a0390bff09e1817236499127fb5b2e93f7ddbf99a3b2ce9f08630db383d9118",
+      "matches": false
+    }
+  ]
+}

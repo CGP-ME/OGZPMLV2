@@ -1,0 +1,561 @@
+{
+  "capturedAt": "2026-12-03T15:11:13.941666+00:00",
+  "head": "d72f1d19f7c0170bdff33f6659913dd7962bfb9c",
+  "branch": "codex/archive-legacy-env",
+  "scope": "Read-only preflight; no process/env/config/state change or activation by this lane. Parent owns activation.",
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 589393,
+      "status": "online",
+      "role": "supervisor",
+      "script": "/opt/ogzprime/OGZPMLV2/scripts/supervisor-daemon.js",
+      "cwd": "/opt/ogzprime/OGZPMLV2",
+      "startedAt": "2026-12-03T06:35:40.102000+00:00",
+      "restartCount": 0,
+      "launchProfile": null,
+      "nodeEnv": "production",
+      "canonicalPm2EnvMatches": true,
+      "canonicalProcessEnvMatches": true,
+      "alternateDotenvOrRunDescriptor": false,
+      "checkedLaunchKeys": [
+        "HOME",
+        "LANG",
+        "LC_ALL",
+        "NODE_ENV",
+        "PATH",
+        "PM2_HOME"
+      ]
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 589394,
+      "status": "online",
+      "role": "dashboard",
+      "script": "/opt/ogzprime/OGZPMLV2/ogzprime-ssl-server.js",
+      "cwd": "/opt/ogzprime/OGZPMLV2",
+      "startedAt": "2026-12-03T06:35:40.115000+00:00",
+      "restartCount": 0,
+      "launchProfile": null,
+      "nodeEnv": "production",
+      "canonicalPm2EnvMatches": true,
+      "canonicalProcessEnvMatches": true,
+      "alternateDotenvOrRunDescriptor": false,
+      "checkedLaunchKeys": [
+        "HOME",
+        "LANG",
+        "LC_ALL",
+        "NODE_ENV",
+        "PATH",
+        "PM2_HOME"
+      ]
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 589395,
+      "status": "online",
+      "role": "checkout",
+      "script": "/opt/ogzprime/OGZPMLV2/public/stripe-checkout.js",
+      "cwd": "/opt/ogzprime/OGZPMLV2",
+      "startedAt": "2026-12-03T06:35:40.140000+00:00",
+      "restartCount": 0,
+      "launchProfile": null,
+      "nodeEnv": "production",
+      "canonicalPm2EnvMatches": true,
+      "canonicalProcessEnvMatches": true,
+      "alternateDotenvOrRunDescriptor": false,
+      "checkedLaunchKeys": [
+        "HOME",
+        "LANG",
+        "LC_ALL",
+        "NODE_ENV",
+        "PATH",
+        "PM2_HOME"
+      ]
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 589396,
+      "status": "online",
+      "role": "bot",
+      "script": "/opt/ogzprime/OGZPMLV2/run-empire-v2.js",
+      "cwd": "/opt/ogzprime/OGZPMLV2",
+      "startedAt": "2026-12-03T06:35:40.141000+00:00",
+      "restartCount": 0,
+      "launchProfile": "paper",
+      "nodeEnv": "production",
+      "canonicalPm2EnvMatches": true,
+      "canonicalProcessEnvMatches": true,
+      "alternateDotenvOrRunDescriptor": false,
+      "checkedLaunchKeys": [
+        "HOME",
+        "LANG",
+        "LC_ALL",
+        "NODE_ENV",
+        "PATH",
+        "PM2_HOME",
+        "PROFILE"
+      ]
+    }
+  ],
+  "configuration": {
+    "canonicalSettingsPath": "config/settings.json",
+    "canonicalInternalsPath": "config/internals.json",
+    "settingsSha256": "11875cd14de6437a245fa9d4bbe00932b6dd2f8707644b181c0dbd75bf8c7d89",
+    "internalsSha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+    "currentCanonicalSettingsHash": "9326c48ce3fcf543e0e3e1fc4c4b8fbc2c7e11e072b1081f44fb01ffbc79a56e",
+    "currentCanonicalInternalsHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf",
+    "startingCanonicalSettingsHash": "55b40be1d414558c2faa9ffd5b6f2d7ef8e83b15b397662f9902135a2a55d5f1",
+    "profile": "paper",
+    "executionMode": "paper",
+    "confirmLive": false,
+    "ttpEnabled": false,
+    "freshStart": false,
+    "stateFile": "data/state-paper.json",
+    "journalDataDir": "data/journal",
+    "dotenvSource": ".env",
+    "dotenvMtimePredatesCurrentProcesses": true,
+    "ecosystemSha256": "26a2a68118ea16c2e3c06b75b51c3aed1fe89fc56fcb0912e5095fea9716b555"
+  },
+  "state": {
+    "capturedAt": "2026-12-03T15:11:13.849275+00:00",
+    "path": "data/state-paper.json",
+    "fileSha256": "f51467d2023e9e528a55687bf5265bcc16507aa2eada585cc08339f9b6ca2dd1",
+    "transitionPath": "data/session-router/transition-state.json",
+    "transitionSha256": "bd90c6911dd8c56b2bfe964a42e171e6297442c252be3d49ab1782e2b574a9c9",
+    "activePositionCount": 1,
+    "declaredPositionCount": 1,
+    "activePositions": [
+      {
+        "symbol": "MARA",
+        "direction": "short",
+        "status": "open",
+        "executionMode": "paper",
+        "brokerId": "alpaca",
+        "assetClass": "stocks",
+        "timeframe": "15m",
+        "accountPresent": true,
+        "accountMatchesRouter": true,
+        "configuration": {
+          "fingerprint": "f53966f53aa1391e070811dee1aeee896ef73439af8025bcad9d0b8d3011a831",
+          "role": "bot",
+          "settings": 24,
+          "internals": 15,
+          "settingsHash": "55b40be1d414558c2faa9ffd5b6f2d7ef8e83b15b397662f9902135a2a55d5f1",
+          "internalsHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf"
+        }
+      }
+    ],
+    "closedTradeCount": 1436,
+    "closedRecordsCanonicalSha256": "00a2c8120547ed119d53b09287f96b44a21fc9f2f8edaa8acfc7512a775e00d3",
+    "quarantineCount": 0,
+    "symbolHaltCount": 0,
+    "paused": false,
+    "transition": {
+      "state": "TARGET_ACTIVATED",
+      "activeSession": "stocks",
+      "freezeNewEntries": false,
+      "brokerId": "alpaca",
+      "symbols": [
+        "TSLA",
+        "NVDA",
+        "COIN",
+        "MARA",
+        "RIOT"
+      ],
+      "timeframe": "15m",
+      "runtimeScopeStatus": "complete",
+      "scopeComplete": true,
+      "safeModeReason": null,
+      "updatedAt": "2026-12-03T14:30:59.319Z"
+    },
+    "runtimeScope": {
+      "brokerId": "alpaca",
+      "accountIdSource": "broker:id",
+      "assetClass": "stocks",
+      "executionMode": "paper",
+      "timeframe": "15m",
+      "runtimeScopeStatus": "complete",
+      "scopeComplete": true
+    },
+    "scopeAccountPresent": true
+  },
+  "inheritedTrackedFiles": [
+    {
+      "path": "CHANGELOG.md",
+      "classification": "documentation",
+      "effect": "Inherited history plus current delivered entries; not a service dependency.",
+      "sha256": "9cf822889e765991f9c2a6b6cd4f789f7ca6dc5ffaf3cedbf1056b0fc3eea422",
+      "headSha256": "f4a9d177da077016dcbb368648e28c5d117bfe588e9a8ce2aa17ee0bdab8d1c1",
+      "startingSha256": "99c8db7727db2bd4298a30fd332c4681e378770a0507ba84a574d2adf433f44a",
+      "matchesStarting": false,
+      "nov29ActivatedSha256": null,
+      "matchesNov29ActivatedBytes": null
+    },
+    {
+      "path": "config/internals.json",
+      "classification": "runtime_configuration",
+      "effect": "Residual differs only in JSON formatting from HEAD; canonical content matches current boot/position receipts.",
+      "sha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "headSha256": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+      "startingSha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "matchesStarting": true,
+      "nov29ActivatedSha256": "7191a5e895f0426dc4ed7109bd52216fe5605f1e5df1577a2adeb73d7fcc70e2",
+      "matchesNov29ActivatedBytes": false
+    },
+    {
+      "path": "config/settings.json",
+      "classification": "runtime_configuration",
+      "effect": "Inherited 7.5% cap, 25% exposure field, percent/zero fee fields and eight empty invalidation lists; exact Nov29 residual reconstructed. Only approved NoWick configuration removal differs from starting capture.",
+      "sha256": "11875cd14de6437a245fa9d4bbe00932b6dd2f8707644b181c0dbd75bf8c7d89",
+      "headSha256": "978f7b8104d67e8fb03be7af59f5430ec7ad37480273a2979185b60ed3314e19",
+      "startingSha256": "7d014269e1f92655fbd58eb22879704549eec1346103ceef5c074ec8d9b92a83",
+      "matchesStarting": false,
+      "nov29ActivatedSha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+      "matchesNov29ActivatedBytes": false
+    },
+    {
+      "path": "core/ExitContractManager.js",
+      "classification": "comment_only",
+      "effect": "Comment about preserving frozen entry trail policy; exact Nov29 activated bytes.",
+      "sha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+      "headSha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+      "startingSha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+      "matchesStarting": true,
+      "nov29ActivatedSha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+      "matchesNov29ActivatedBytes": true
+    },
+    {
+      "path": "core/OrderExecutor.js",
+      "classification": "runtime_behavior",
+      "effect": "Inherited pending-entry/equity/share/exposure budget behavior. Current-to-starting changed lines exactly match delivered NoWick. Exact November 29 attribution remains unresolved after retained-body search and parent inverse attempts.",
+      "sha256": "a68aa6be17ea44dc04b04b7fb47d82e97987013747b10a2c5ac68f11314e2732",
+      "headSha256": "07933a01e499cb0eb49945dcabf0314c4a715b0270ce5e4fd2d35725e16da3fc",
+      "startingSha256": "522df41fd0ec9aef33b551ffce097dd764251edb51ada42fb41c14ec6418be91",
+      "matchesStarting": false,
+      "nov29ActivatedSha256": "dbb04abbff6ed43171087791ae34a2623547a31d095f88d70fbf92da55ced8a1",
+      "matchesNov29ActivatedBytes": false
+    },
+    {
+      "path": "core/StateManager.js",
+      "classification": "runtime_projection",
+      "effect": "strategyStopLossPercent position projection; exact Nov29 residual reconstructed after reversing committed changes.",
+      "sha256": "4dfea14ea7fe4428f20a33de5ac53680c1086f0c58c682ec87b5a75a430baa3a",
+      "headSha256": "3dfa449c965baa5cd16f59d1891a72ff8565e77260aacac922a3b2b5ac823e92",
+      "startingSha256": "4dfea14ea7fe4428f20a33de5ac53680c1086f0c58c682ec87b5a75a430baa3a",
+      "matchesStarting": true,
+      "nov29ActivatedSha256": "fd0d1aa72f3916557b042b5caf6d23b31d6ddc85296621342757e958f7db4710",
+      "matchesNov29ActivatedBytes": false
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "classification": "whitespace_only",
+      "effect": "Two blank lines remain versus HEAD; exact Nov29 residual reconstructed.",
+      "sha256": "a826e8d87a2503665c83ea1eeb85a8d51c42cd61fa8f6be555e1cc84d2071dbb",
+      "headSha256": "46b20f0b3d742b7a086733817405c614a3a691ceac8e4f2f11e7d6b19d73f3ae",
+      "startingSha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+      "matchesStarting": false,
+      "nov29ActivatedSha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+      "matchesNov29ActivatedBytes": false
+    },
+    {
+      "path": "core/TradingLoop.js",
+      "classification": "runtime_behavior",
+      "effect": "Inherited same-symbol/global position-count refusal and property-order change; exact Nov29 residual reconstructed.",
+      "sha256": "f6fd1c6b6a1e68a0a16f126f71805fd137b41abfc13cac803b85ee0e3544c924",
+      "headSha256": "e89bf1aadc997de404af06db6a3cc7bc14eb6027a702351b5e0316877b7b7f58",
+      "startingSha256": "80b2458a86a02685ff6206b981fde1cf5576699fbed3fd4d15ff75ae2488f5e7",
+      "matchesStarting": false,
+      "nov29ActivatedSha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e",
+      "matchesNov29ActivatedBytes": false
+    },
+    {
+      "path": "core/dto/DecisionLedgerSchema.js",
+      "classification": "comment_only",
+      "effect": "Two explanatory comments; exact Nov29 activated bytes.",
+      "sha256": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+      "headSha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+      "startingSha256": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+      "matchesStarting": true,
+      "nov29ActivatedSha256": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+      "matchesNov29ActivatedBytes": true
+    },
+    {
+      "path": "foundation/ConfigLoader.js",
+      "classification": "runtime_configuration_owner",
+      "effect": "Inherited launch/validation/registry changes. Parent unique exact-context inverse reconstruction matches November 29 hash; current-to-starting delta is exactly delivered NoWick registry removal.",
+      "sha256": "ffd5f9aaefcf9c0dbd202d1d3cf475c9c39182333282a16d3dd3468335b921cd",
+      "headSha256": "edee5868bb4d06d0fd06691f456e01e6ed510166411cfa887ee1386195798b74",
+      "startingSha256": "9b6c17b32d32b958b1832704fb96788e471d9f8e1aa9ddb60493fc51048f50eb",
+      "matchesStarting": false,
+      "nov29ActivatedSha256": "4c777679e4fc7071b05d4aad47fdfba09554e471b150ea001798d150e5d7cf84",
+      "matchesNov29ActivatedBytes": false
+    },
+    {
+      "path": "modules/DonchianBreakout.js",
+      "classification": "runtime_validation",
+      "effect": "Static validator exposure; exact Nov29 activated bytes.",
+      "sha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+      "headSha256": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+      "startingSha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+      "matchesStarting": true,
+      "nov29ActivatedSha256": "3f94f405ea7ac48cdf8084a13f5dad4547bd8f2e1f85eaa87c905bf50ceebba2",
+      "matchesNov29ActivatedBytes": true
+    },
+    {
+      "path": "modules/EMATrendRetest.js",
+      "classification": "runtime_validation",
+      "effect": "Static validator and stored-input assignment ordering; exact Nov29 activated bytes.",
+      "sha256": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3",
+      "headSha256": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+      "startingSha256": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3",
+      "matchesStarting": true,
+      "nov29ActivatedSha256": "6fee322d2101ff276da5a93dd93ad277c86424deb84dff0b4dc451aec7debdf3",
+      "matchesNov29ActivatedBytes": true
+    },
+    {
+      "path": "modules/PropSafeEMAPullback.js",
+      "classification": "runtime_validation",
+      "effect": "Static validator and stored-input assignment ordering; exact Nov29 activated bytes.",
+      "sha256": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1",
+      "headSha256": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+      "startingSha256": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1",
+      "matchesStarting": true,
+      "nov29ActivatedSha256": "2c2129affcdaa24fdeb6162fadecbfaaef1140e5362b94ac69117ed2187247c1",
+      "matchesNov29ActivatedBytes": true
+    },
+    {
+      "path": "modules/RSI2MeanReversion.js",
+      "classification": "runtime_validation",
+      "effect": "Static validator and stored-input assignment ordering; exact Nov29 activated bytes.",
+      "sha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+      "headSha256": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+      "startingSha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+      "matchesStarting": true,
+      "nov29ActivatedSha256": "6e5a1f7dea7514d596df051549b150c86cfd1808db05e4051642e0bfe6ea655f",
+      "matchesNov29ActivatedBytes": true
+    },
+    {
+      "path": "modules/TimeSeriesMomentum.js",
+      "classification": "runtime_validation",
+      "effect": "Static validator exposure; exact Nov29 activated bytes.",
+      "sha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+      "headSha256": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+      "startingSha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+      "matchesStarting": true,
+      "nov29ActivatedSha256": "f98be214b42a1bb7359312f3ff6a5db339d85c37e5f13ab1d54793b5b8ad4367",
+      "matchesNov29ActivatedBytes": true
+    },
+    {
+      "path": "ogzprime-ssl-server.js",
+      "classification": "dashboard_runtime",
+      "effect": "Bot-identify authentication check and moved comment; exact Nov29 activated bytes.",
+      "sha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "headSha256": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+      "startingSha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "matchesStarting": true,
+      "nov29ActivatedSha256": "0589e47ab9239a90e396a0764794ff1590e33ab6dbbbe146ebaacf7083874159",
+      "matchesNov29ActivatedBytes": true
+    },
+    {
+      "path": "test/mercury-astra-challenger.test.js",
+      "classification": "verification_only",
+      "effect": "Subscription environment test; not launched by ecosystem.",
+      "sha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "headSha256": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689",
+      "startingSha256": "62b341ee0d26937a7f8bc3c8a860ac350271c327bebd777ea8daac49d04637c3",
+      "matchesStarting": true,
+      "nov29ActivatedSha256": null,
+      "matchesNov29ActivatedBytes": null
+    },
+    {
+      "path": "test/session-router-fail-safe.test.js",
+      "classification": "verification_only",
+      "effect": "Broker promotion-before-hydration test; not launched by ecosystem.",
+      "sha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "headSha256": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a",
+      "startingSha256": "f39e51dcb7b4d2811f6faa5ac9bbbed70a23ddee45c91c211b6cb255422c355e",
+      "matchesStarting": true,
+      "nov29ActivatedSha256": null,
+      "matchesNov29ActivatedBytes": null
+    },
+    {
+      "path": "test/trade-replay-capture-contract.test.js",
+      "classification": "verification_only",
+      "effect": "Replay boundary/scoped capture tests; not launched by ecosystem.",
+      "sha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "headSha256": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43",
+      "startingSha256": "e720ab63a33db5cd253b6128b7c182d83cb8297797bbab7331904319c9577f7d",
+      "matchesStarting": true,
+      "nov29ActivatedSha256": null,
+      "matchesNov29ActivatedBytes": null
+    },
+    {
+      "path": "trai_brain/mercury-bridge/react-loop.js",
+      "classification": "review_tool_only",
+      "effect": "Explicit verdict/evidence completion contract; exact Nov29 inventoried bytes, not launched by ecosystem.",
+      "sha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+      "headSha256": "00d124bbf097343878fd163b15f3ca817595393a67f5691f9e1326b1dfab9644",
+      "startingSha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+      "matchesStarting": true,
+      "nov29ActivatedSha256": "0fb51b9cb23057b099008b11928bd4380f72ae8f930b43548ebd4f71badd630c",
+      "matchesNov29ActivatedBytes": true
+    }
+  ],
+  "currentAdditionalTrackedChanges": [
+    "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-finish-plan/PLAN.md",
+    "ogz-meta/inbox/codex/2026-12-03/backtester-command-contract/README.md",
+    "tools/parallel-backtest.js"
+  ],
+  "latestCuratedActivation": {
+    "path": "ogz-meta/inbox/codex/2026-11-29/stop3-selection-activation/preflight.json",
+    "sha256": "2e8d6be2113448352200db5aa0273240b876b194fb77517c266c7e01d9200e30",
+    "head": "9d07c4bd1cb5a0899031361d7f17da3d9b129309",
+    "capturedAt": "2026-11-29T05:54:10.306421+00:00",
+    "manifestCount": 58,
+    "currentExactMatches": 41
+  },
+  "startingSource": {
+    "path": "ogz-meta/inbox/codex/2026-12-03/closure-corrections/private/starting-source.json",
+    "sha256": "dfc1cba9f5560bd94721afe1f5980da1548ba3012777ced296a1071a4b1709f5",
+    "head": "00e49464dd7cf5e5c4dcf0a930b7a2bc2accdf79",
+    "observedAt": "2026-12-03T09:58:58.012703+00:00"
+  },
+  "governingRefresh": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "6d3590a7b52bf1b0ed7437996cfb7a9139510fbd09fccddf1f0ee31910bad88e",
+      "sameAsAcceptedAlignmentBase": true
+    },
+    {
+      "path": "ogz-meta/AGENTS.md",
+      "sha256": "e7dac898f4ec950c871dda9d1912bc9fde51588e909b3f351bf80183da32d6cf",
+      "sameAsAcceptedAlignmentBase": true
+    },
+    {
+      "path": "ogz-meta/Alignment/README.md",
+      "sha256": "191391b82c7c5711cef7a2e443c64fc4e54b13258b4a7c736af2f82126cb7d15",
+      "sameAsAcceptedAlignmentBase": true
+    },
+    {
+      "path": "ogz-meta/Alignment/OGZ-MASTER-ALIGNMENT.md",
+      "sha256": "61f703c455bab1c3561e1a07735c4f01e82e2b12147458b8edda78ccb04d9533",
+      "sameAsAcceptedAlignmentBase": true
+    },
+    {
+      "path": "ogz-meta/Alignment/OGZ-MASTER-ALIGNMENT-2026-05-19.md",
+      "sha256": "e060ebca40c7d6d3cddda57a7753a6c6d88604d399f81cb1914b76d01ad18b88",
+      "sameAsAcceptedAlignmentBase": true
+    },
+    {
+      "path": "ogz-meta/Alignment/OGZ-DIGEST-2026-05-19-VERIFIED.md",
+      "sha256": "1bd4b67b2de06bc38c53dcfacc76163101d19d4494edc25d9eb776738dab94b7",
+      "sameAsAcceptedAlignmentBase": true
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-RULINGS.md",
+      "sha256": "f460c5fbb0c8db96c9a76e87fdd78e4db613f05a139ab71a5201124e9773b4f2",
+      "sameAsAcceptedAlignmentBase": true
+    },
+    {
+      "path": "ogz-meta/Alignment/TREY-DOCTRINE-FABLE-LANE.md",
+      "sha256": "8ad701fffe6dfe0efab2d0dddfcb8680290e7531ac67366b63481c8aa27cb209",
+      "sameAsAcceptedAlignmentBase": true
+    },
+    {
+      "path": "trai_brain/mercury-bridge/README.md",
+      "sha256": "50086d914c99f82f513a8d0fe8fd1cc318604c3c6b401e670caca231d596809a",
+      "sameAsAcceptedAlignmentBase": true
+    },
+    {
+      "path": "mercury.config.json",
+      "sha256": "220bf31139090e7b16012aaff6c40c617a8e39bd4a63c62941f62909344e964b",
+      "sameAsAcceptedAlignmentBase": true
+    },
+    {
+      "path": "mercury.ignore",
+      "sha256": "97eaefcb94ed065dcedfdfbdf4686728cdc42253a0cfe96ca7086e2f8e300840",
+      "sameAsAcceptedAlignmentBase": true
+    },
+    {
+      "path": "ogz-meta/cognition/mercury-rules/no-banned-report-language.json",
+      "sha256": "4bce74aecb0a491a68218ab3438f6f49faca4675a3ba433771d456f8d1c3b2a5",
+      "sameAsAcceptedAlignmentBase": true
+    },
+    {
+      "path": "ogz-meta/cognition/mercury-rules/no-proof-partial-as-full-close.json",
+      "sha256": "37f2ac50307a909838bdd2f0ad640002635e811ee5a4b8244c329d43f342138d",
+      "sameAsAcceptedAlignmentBase": true
+    },
+    {
+      "path": "ogz-meta/cognition/mercury-rules/no-public-dashboard-websocket-token.json",
+      "sha256": "424adbabcf598e2e5c39379d8a78e98f73d1a5e44673088ea27e63aa17257f4a",
+      "sameAsAcceptedAlignmentBase": true
+    },
+    {
+      "path": "ogz-meta/cognition/mercury-rules/no-swallowed-trading-path-fallback.json",
+      "sha256": "89f37e00af299d44b277bab6649ac240297bc50397c61300d1a3577806fe9ca3",
+      "sameAsAcceptedAlignmentBase": true
+    }
+  ],
+  "collectorFailures": [
+    "Initial log helper read the complete 22.8 GB stdout before slicing and exited 137; replaced with seek-bounded reads. All four PM2 identities/status/restart counts remained unchanged.",
+    "Initial state-shape inspection emitted a serialized trade tuple instead of field names; corrected allowlist collector and published artifacts omit account IDs and keys.",
+    "First in-memory reverse-diff script had a syntax error before running; corrected version performed unique exact-context reconstruction, without source writes."
+  ],
+  "limits": [
+    "Latest current-process runtime configuration proof exists at 2026-12-03T06:35:41.655Z, but no current-process full code-byte source manifest was located in the bounded boot window.",
+    "Exact Nov29 attribution for OrderExecutor remains unresolved. ConfigLoader attribution is proven by parent-source-attribution.json. Bounded named-fixture body search found no matching executor copy.",
+    "Prior runtime loading does not establish correctness or independent review of every inherited behavior.",
+    "Current paper profile disables TTP; restarting this profile cannot exercise the newly repaired enabled-TTP request deadline in production. The candidate-only isolated HTTP receipt supplies that branch evidence.",
+    "State changes naturally while the bot runs; parent must capture a fresh pre-activation preservation boundary and compare post-activation state/journals. This preflight does not prove future preservation.",
+    "No provider/account REST request, trading-module import/probe, browser/runtime acceptance or paid call was performed."
+  ],
+  "parentSourceAttribution": {
+    "path": "ogz-meta/inbox/codex/2026-12-03/backtester-final-closeout/activation/parent-source-attribution.json",
+    "sha256AtRead": "b581cfa5231dc8725d63d1bdacd54a093ecf1f8fe8d3c22e7e33b841e2dc4819",
+    "configLoaderMatches": true,
+    "executorMatches": false
+  },
+  "executorBodySearch": {
+    "path": "ogz-meta/inbox/codex/2026-12-03/backtester-final-closeout/activation/executor-body-search.json",
+    "sha256": "7d8e71de2086d7fc986e4ae9c6b30eb8b90a649928780cc122be75ec0cac9cf3",
+    "matchingRetainedBodyFound": false
+  },
+  "directInverseAttribution": {
+    "basis": "9d07c4bd1cb5a0899031361d7f17da3d9b129309",
+    "headAtComparison": "d72f1d19f7c0170bdff33f6659913dd7962bfb9c",
+    "method": "git diff --unified=3 HEAD BASIS -- PATH; reverse committed changes in memory by replacing each unique exact current-side context with its old-side lines; require exact expected SHA-256. No filesystem source mutation.",
+    "results": [
+      {
+        "path": "config/settings.json",
+        "reconstructedSha256": "8b14bc3e976a0881e2f1d092c3f0ea302722bb64ebf8b2260752450ea51a467f",
+        "matches": true
+      },
+      {
+        "path": "core/StateManager.js",
+        "reconstructedSha256": "fd0d1aa72f3916557b042b5caf6d23b31d6ddc85296621342757e958f7db4710",
+        "matches": true
+      },
+      {
+        "path": "core/StrategyOrchestrator.js",
+        "reconstructedSha256": "df3ecf1d07f8043307de060bab64f5393da869f5d24fcb88cb9b387b76b8639c",
+        "matches": true
+      },
+      {
+        "path": "core/TradingLoop.js",
+        "reconstructedSha256": "fceab3a78d85ca4f8f4d5deb0681dace5c23d6cbadc7d29813b1194f7982ce5e",
+        "matches": true
+      }
+    ]
+  },
+  "finalSourceCheck": {
+    "observedAt": "2026-12-03T15:16:09.552800+00:00",
+    "head": "0149f2e8434b4588be84e83915eb211025b7153e",
+    "inheritedProductionSourceDriftSinceCapture": [],
+    "trackedDirtyCount": 21,
+    "additionalTrackedChanges": [
+      "ogz-meta/inbox/codex/2026-12-01/full-walk-independent-audit/backtester-finish-plan/PLAN.md"
+    ]
+  }
+}

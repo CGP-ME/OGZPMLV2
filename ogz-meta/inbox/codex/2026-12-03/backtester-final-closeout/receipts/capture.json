@@ -1,0 +1,130 @@
+{
+  "launcherExit": 0,
+  "elapsedSeconds": 72.84007620811462,
+  "extractionError": null,
+  "fixture": {
+    "sourceCommit": "d72f1d19f7c0170bdff33f6659913dd7962bfb9c",
+    "childArgv": [
+      "node",
+      "run-empire-v2.js"
+    ],
+    "childStarted": true,
+    "childExit": 0,
+    "fixtureError": null,
+    "archiveError": null,
+    "stdoutStart": 0,
+    "stderrStart": 94,
+    "stdoutEnd": 8863,
+    "stderrEnd": 343601,
+    "archiveStart": 8863,
+    "archiveEnd": 1435036,
+    "fixtureExit": 0
+  },
+  "files": [
+    {
+      "path": "capture-inputs.json",
+      "bytes": 14445,
+      "sha256": "aa055feaadcf6dc3f2c4c37c39234a42c095a68bea3c8d20381d99f0487384e8"
+    },
+    {
+      "path": "child.stderr",
+      "bytes": 343507,
+      "sha256": "8561159bc2c58364bff4bf90c220c0ffbb8acb42b63874785349f26a3f2d1d11"
+    },
+    {
+      "path": "child.stdout",
+      "bytes": 8863,
+      "sha256": "9610cb7e3beb95f93249ee2bebbce105ca979b5d17564470c8066e7dae89ccbc"
+    },
+    {
+      "path": "generated/run/fixture-receipt.json",
+      "bytes": 321,
+      "sha256": "eddbfed83025b0e6b95fca2663c4bfb8f98d9cd57f36ffe352c17290da8226c0"
+    },
+    {
+      "path": "generated/run/input-verification.json",
+      "bytes": 26963,
+      "sha256": "8a27dd5874dd2796f5107a455d50e6b89a97dca72807d0bfa28c53a200195413"
+    },
+    {
+      "path": "generated/run/isolation-guard.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "generated/run/isolation-guard.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "generated/run/reports/ledger/autopsy_2026-12-03.jsonl",
+      "bytes": 21620587,
+      "sha256": "cd7b35d78a87c297bf5ec7c06c2ee13a52c6db6056a4e7f27dca4f0fb874ed4d"
+    },
+    {
+      "path": "generated/run/reports/ledger/decisions_2026-12-03.jsonl",
+      "bytes": 357036,
+      "sha256": "7ce0f57d85cb064537baab554e284ca173665216524622ff689866fe013645cc"
+    },
+    {
+      "path": "generated/run/reports/runs/1796309855966-10-delivered-native-closeout-029c4426-f3d4-4998-acc0-906a346a57a6/report-native-streams.json",
+      "bytes": 494713,
+      "sha256": "70a76572b19e6f2e13ace9e4656db63354583598720179d33d21585c39ec695c"
+    },
+    {
+      "path": "generated/run/reports/runs/1796309855966-10-delivered-native-closeout-029c4426-f3d4-4998-acc0-906a346a57a6/trades.csv",
+      "bytes": 28604,
+      "sha256": "ced6e4e57c3e70f59249dfba7e84f2e195f114e27767caeaef77de0212f496e9"
+    },
+    {
+      "path": "generated/run/run-descriptor.json",
+      "bytes": 11180,
+      "sha256": "9d57fe3848630d84ffeffdb665e42a07b017b19115a293c54672b19ab2dd7ab2"
+    },
+    {
+      "path": "generated/run/source-verification.json",
+      "bytes": 127728,
+      "sha256": "a37718cd8dc0a90d57fb70ce5d1a083483f18ee57799ad0fc08258cbae17a66b"
+    },
+    {
+      "path": "generated/run/state/runtime-audit/fatal-events.jsonl",
+      "bytes": 806,
+      "sha256": "eb6014c7409ba5e4d64be591bd83d7215a133885f4c6ee2c3df631a67b0cbf3a"
+    },
+    {
+      "path": "generated/workspace/logs/metrics.json",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "generated/workspace/logs/telemetry.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "generated/workspace/trai_brain/trai_journal.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "generated.tar.gz",
+      "bytes": 1426173,
+      "sha256": "eed4c34f2c06ce7521c83fb69fb8c82d3cf385224b25ee18938b2ee32577f497"
+    },
+    {
+      "path": "launcher.stderr",
+      "bytes": 94,
+      "sha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    },
+    {
+      "path": "transport.stderr",
+      "bytes": 343932,
+      "sha256": "f6c206c5c3c9dc13b7cf790a1021f19be0197e1b9deeaf771883e51108e5ad31"
+    },
+    {
+      "path": "transport.stdout",
+      "bytes": 1435036,
+      "sha256": "ab1cf2f47e0a477cb584adeed2927432011658778337ab7e5c794416683b19e0"
+    }
+  ]
+}

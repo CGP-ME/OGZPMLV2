@@ -1,0 +1,165 @@
+{
+  "sourcePath": "/home/linuxuser/.pm2/logs/ogz-prime-v2-out.log",
+  "readInterval": [
+    21322429038,
+    21335011950
+  ],
+  "boundedSamples": [
+    {
+      "offset": 21238542958,
+      "latest": "2026-12-02T21:00:22"
+    },
+    {
+      "offset": 21506978414,
+      "latest": "2026-12-03T06:35:41"
+    },
+    {
+      "offset": 21372760686,
+      "latest": "2026-12-03T06:35:41"
+    },
+    {
+      "offset": 21305651822,
+      "latest": "2026-12-02T21:00:22"
+    },
+    {
+      "offset": 21339206254,
+      "latest": "2026-12-03T06:35:41"
+    },
+    {
+      "offset": 21322429038,
+      "latest": "2026-12-02T21:00:22"
+    },
+    {
+      "offset": 21330817646,
+      "latest": "2026-12-03T06:35:41"
+    },
+    {
+      "offset": 21326623342,
+      "latest": "2026-12-02T21:00:22"
+    }
+  ],
+  "proofs": [
+    {
+      "offset": 21328383424,
+      "line_sha256": "1e725899bbc8396f66914348966c741f7ebd0d20656f134d8b718cf311c0f674",
+      "timestamp": "2026-12-03T06:35:25.484Z",
+      "configFingerprint": "f53966f53aa1391e070811dee1aeee896ef73439af8025bcad9d0b8d3011a831",
+      "mode": {
+        "execution": {
+          "value": "paper",
+          "source": "config:settings.json:launchProfiles.paper.mode"
+        },
+        "liveTrading": {
+          "value": false,
+          "source": "derived:mode.liveTrading"
+        },
+        "paperTrading": {
+          "value": true,
+          "source": "derived:mode.paperTrading"
+        },
+        "backtest": {
+          "value": false,
+          "source": "derived:mode.backtest"
+        }
+      },
+      "broker": {
+        "id": {
+          "value": "alpaca",
+          "source": "config:settings.json:execution"
+        },
+        "assetClass": {
+          "value": "stocks",
+          "source": "config:settings.json:execution"
+        },
+        "tradingPair": {
+          "value": "TSLA",
+          "source": "config:settings.json:execution"
+        },
+        "symbols": {
+          "value": [
+            "TSLA",
+            "NVDA",
+            "COIN",
+            "MARA",
+            "RIOT"
+          ],
+          "source": "config:settings.json:execution"
+        },
+        "candleTimeframe": {
+          "value": "15m",
+          "source": "config:settings.json:execution"
+        },
+        "alpacaMode": {
+          "value": "paper",
+          "source": "derived:launchProfiles.paper.mode"
+        }
+      },
+      "ttpEnabled": {
+        "value": false,
+        "source": "config:settings.json:launchProfiles.paper.venueGuards.ttp.enabled"
+      },
+      "attribution": "Predates current PM2 uptime; process identity not assigned"
+    },
+    {
+      "offset": 21328908502,
+      "line_sha256": "e503efd92d78b4e4b86aa5f06b3c9758315bbb9aa44a9c79a0539a3a2bfef743",
+      "timestamp": "2026-12-03T06:35:41.655Z",
+      "configFingerprint": "f53966f53aa1391e070811dee1aeee896ef73439af8025bcad9d0b8d3011a831",
+      "mode": {
+        "execution": {
+          "value": "paper",
+          "source": "config:settings.json:launchProfiles.paper.mode"
+        },
+        "liveTrading": {
+          "value": false,
+          "source": "derived:mode.liveTrading"
+        },
+        "paperTrading": {
+          "value": true,
+          "source": "derived:mode.paperTrading"
+        },
+        "backtest": {
+          "value": false,
+          "source": "derived:mode.backtest"
+        }
+      },
+      "broker": {
+        "id": {
+          "value": "alpaca",
+          "source": "config:settings.json:execution"
+        },
+        "assetClass": {
+          "value": "stocks",
+          "source": "config:settings.json:execution"
+        },
+        "tradingPair": {
+          "value": "TSLA",
+          "source": "config:settings.json:execution"
+        },
+        "symbols": {
+          "value": [
+            "TSLA",
+            "NVDA",
+            "COIN",
+            "MARA",
+            "RIOT"
+          ],
+          "source": "config:settings.json:execution"
+        },
+        "candleTimeframe": {
+          "value": "15m",
+          "source": "config:settings.json:execution"
+        },
+        "alpacaMode": {
+          "value": "paper",
+          "source": "derived:launchProfiles.paper.mode"
+        }
+      },
+      "ttpEnabled": {
+        "value": false,
+        "source": "config:settings.json:launchProfiles.paper.venueGuards.ttp.enabled"
+      },
+      "attribution": "Current PM2 startup window"
+    }
+  ]
+}
