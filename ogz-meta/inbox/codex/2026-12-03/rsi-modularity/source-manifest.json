@@ -1,0 +1,68 @@
+{
+  "baseCommit": "4f3e5dc86808aa6bd6618758a46d5b5882f94282",
+  "candidateTree": "58077c20c75d74059480e487b46b224315673182",
+  "production": {
+    "core/StrategyOrchestrator.js": {
+      "committedBaseSha256": "46b20f0b3d742b7a086733817405c614a3a691ceac8e4f2f11e7d6b19d73f3ae",
+      "workingBeforeSha256": "a826e8d87a2503665c83ea1eeb85a8d51c42cd61fa8f6be555e1cc84d2071dbb",
+      "stagedCandidateSha256": "1dfedc8a023e364b31539f0acafdae038b6bb4eb8f3dff4157e0a40ca1b491da",
+      "workingAfterSha256": "7d54b9e092b4cdb20fa2ddc3891f85525d7cb57bd02c5020c82d4e18010eed8b"
+    },
+    "modules/RSIStrategy.js": {
+      "stagedCandidateSha256": "d785c5453e47667d7b0bef1891824324a10d720b22237a9de49013ec38244ff0",
+      "workingAfterSha256": "d785c5453e47667d7b0bef1891824324a10d720b22237a9de49013ec38244ff0"
+    }
+  },
+  "inheritedBoundary": {
+    "untouchedTrackedFiles": 19,
+    "unchanged": true,
+    "orchestratorTwoOriginalBlankLinesRetainedInWorkingOnly": true
+  },
+  "sharedSingleOwnerHelpers": {
+    "decision attribution": {
+      "sha256": "0fcc32d75546f79416da9690289bab91f834f73a8f2d467504900923e45f6fff",
+      "unchanged": true
+    },
+    "MTF classification/config number": {
+      "sha256": "1ebc3c21fb1d77cab749ec32fb1734191c9637419637bc1ca8e2c05d8289db55",
+      "unchanged": true
+    },
+    "MTF cache/read service": {
+      "sha256": "b5a1f7e528792e0e7b524cfb241c3719d8a01d7926c639adda716713cd8abe6c",
+      "unchanged": true
+    },
+    "global MTF booster": {
+      "sha256": "869cc783bca34bec3758d847c5e8e262b9b9933de8217a4b5834c0a85948e41d",
+      "unchanged": true
+    }
+  },
+  "exactSourceVerification": {
+    "committedBase": {
+      "sourceRef": "4f3e5dc86808aa6bd6618758a46d5b5882f94282",
+      "sourceTree": "9035d56dc5fcb71438175034a97a48be3f8c8eb6",
+      "verifiedFiles": 853,
+      "manifestSha256": "021a41fdf048ec5cc336cce62687f4d539ab3b19352814a0db8323ec119b75a7"
+    },
+    "candidate": {
+      "sourceRef": "58077c20c75d74059480e487b46b224315673182",
+      "sourceTree": "58077c20c75d74059480e487b46b224315673182",
+      "verifiedFiles": 854,
+      "manifestSha256": "7647ba9a0d71453d9fba7f6e462f28b74b16748b5a5282345ec13a2b7e905403"
+    }
+  },
+  "receiptHashes": {
+    "private/before.log": "378087af7d305d774ccb3a2a6d2bbce2ceedf62d0d17c0368cafb8a68ca81e6a",
+    "private/after.log": "7c5ada95b19485e58a33a86bbea3572e487a239c44e8f93c21f319f0b41089c3",
+    "private/committed-base.log": "4f65eb2f29b58681c5989718d33864a4c8dc87e6f6509399702ab004a39baaa3",
+    "private/staged-candidate.log": "f7a11b04148c6fc88ddb07e1d68cb98e09e402663f925024b632a114309226fa",
+    "private/before-source.json": "f23daba6e4a7bfa53d15d83c143b319245c84aad07d64a4e5864015dc2c38117",
+    "private/after-source.json": "5ca5c14eb7937fff5bafaac5ccc283625a2237fbc08b7c504f267fe20f58bcbe",
+    "private/before-observations.json": "333b585ca9bc880d3df05d33ce56245ddd43cec1bd5af0eb30709e46b100b52a",
+    "private/after.json": "715ba8f52945abda40aa8d4c398c6faf8eda8f758042fd47f3b28f8ebb22944a",
+    "private/committed-base-observations.json": "de52867de3bd9555012eeb88ac46c1137ae4937214b969f037f60f346b2de32a",
+    "private/staged-candidate-observations.json": "6c63798711aa517dadf30aa727321eeaf7d0759cd8c28139cceec3aeacce28d3",
+    "private/evidence-recovery.json": "d83d454cddad2f0e752940c858359b153760c439d10f28a4b66af603827ba668",
+    "fixtures/behavior.cjs": "76d8d4cc3ad6a3e571b4558474ac6e5777315b06ef8475bebbd80e30c4b43165",
+    "candidate.patch": "024060173742bb9eed34d9fd98d4581491e0a465e11ccd1038e86fc02c7950f3"
+  }
+}

@@ -37,8 +37,6 @@ const { getNarrator } = require('./TradeNarrator');
 const narrator = getNarrator();
 const ConfigLoader = require('../foundation/ConfigLoader');
 const { TIMEFRAME_MS } = require('./TimeframeEngine');
-const { IndicatorCalculator } = require('./IndicatorCalculator');
-const { c } = require('./CandleHelper');
 const { createTraceId, emitTrace } = require('./TraceSpine');
 const OpeningRangeBreakout = require('../modules/OpeningRangeBreakout');
 const BreakAndRetest = require('../modules/BreakAndRetest');
@@ -55,6 +53,7 @@ const SmartMoneySweep = require('../modules/SmartMoneySweep');
 const DonchianBreakout = require('../modules/DonchianBreakout');
 const PropSafeEMAPullback = require('../modules/PropSafeEMAPullback');
 const EMATrendRetest = require('../modules/EMATrendRetest');
+const RSIStrategy = require('../modules/RSIStrategy');
 const RSI2MeanReversion = require('../modules/RSI2MeanReversion');
 const TimeSeriesMomentum = require('../modules/TimeSeriesMomentum');
 const MTF_CONFLUENCE_STATS_KEY = '__OGZ_MTF_CONFLUENCE_STATS';
@@ -358,61 +357,6 @@ function finiteConfigNumber(value, label, min = null) {
     throw new Error(`[MTF-BOOSTER] ${label} must be >= ${min} (got ${value})`);
   }
   return value;
-}
-
-function requiredRsiNumber(config, key, { min = null, max = null, integer = false, path = `strategies.RSI.${key}` } = {}) {
-  const value = config?.[key];
-  const numeric = Number(value);
-  if (!Number.isFinite(numeric)) {
-    throw new Error(`[RSI-CONFIG] ${path} must be a finite number (got ${value})`);
-  }
-  if (integer && !Number.isInteger(numeric)) {
-    throw new Error(`[RSI-CONFIG] ${path} must be an integer (got ${numeric})`);
-  }
-  if (min != null && numeric < min) {
-    throw new Error(`[RSI-CONFIG] ${path} must be >= ${min} (got ${numeric})`);
-  }
-  if (max != null && numeric > max) {
-    throw new Error(`[RSI-CONFIG] ${path} must be <= ${max} (got ${numeric})`);
-  }
-  return numeric;
-}
-
-function requiredRsiConfig() {
-  const config = ConfigLoader.get('strategies.RSI');
-  if (!config || typeof config !== 'object' || Array.isArray(config)) {
-    throw new Error('[RSI-CONFIG] strategies.RSI must be an object');
-  }
-  const regimeMaFilter = config.regimeMaFilter;
-  if (!regimeMaFilter || typeof regimeMaFilter !== 'object' || Array.isArray(regimeMaFilter)) {
-    throw new Error('[RSI-CONFIG] strategies.RSI.regimeMaFilter must be an object');
-  }
-  const allowedTimeframes = ['trading', '1h', '4h'];
-  if (typeof regimeMaFilter.timeframe !== 'string' || !allowedTimeframes.includes(regimeMaFilter.timeframe)) {
-    throw new Error(`[RSI-CONFIG] strategies.RSI.regimeMaFilter.timeframe must be one of ${allowedTimeframes.join(', ')}`);
-  }
-  if (typeof regimeMaFilter.enabled !== 'boolean') {
-    throw new Error('[RSI-CONFIG] strategies.RSI.regimeMaFilter.enabled must be boolean');
-  }
-
-  const resolved = {
-    period: requiredRsiNumber(config, 'period', { min: 1, integer: true }),
-    buyBelow: requiredRsiNumber(config, 'buyBelow', { min: 1, max: 99 }),
-    exitAbove: requiredRsiNumber(config, 'exitAbove', { min: 1, max: 99 }),
-    confidenceBase: requiredRsiNumber(config, 'confidenceBase', { min: 0, max: 1 }),
-    confidenceDepthRange: requiredRsiNumber(config, 'confidenceDepthRange', { min: 0.000001 }),
-    confidenceDepthMultiplier: requiredRsiNumber(config, 'confidenceDepthMultiplier', { min: 0, max: 1 }),
-    maxConfidence: requiredRsiNumber(config, 'maxConfidence', { min: 0, max: 1 }),
-    regimeMaFilter: {
-      enabled: regimeMaFilter.enabled,
-      period: requiredRsiNumber(regimeMaFilter, 'period', { min: 1, integer: true, path: 'strategies.RSI.regimeMaFilter.period' }),
-      timeframe: regimeMaFilter.timeframe,
-    },
-  };
-  if (resolved.buyBelow >= resolved.exitAbove) {
-    throw new Error(`[RSI-CONFIG] strategies.RSI.buyBelow (${resolved.buyBelow}) must be < exitAbove (${resolved.exitAbove})`);
-  }
-  return resolved;
 }
 
 function booleanConfigValue(value, label) {
@@ -987,55 +931,6 @@ class StrategyOrchestrator {
     return this.mtfEvaluationCache.input.candles[timeframe] ?? [];
   }
 
-  _resolveRsiRegimeMa(ctx, filter) {
-    if (!filter.enabled) {
-      return { allowed: true, enabled: false, timeframe: filter.timeframe, period: filter.period };
-    }
-
-    const timeframe = filter.timeframe;
-    const period = filter.period;
-    const tradingCandles = Array.isArray(ctx.priceHistory) ? ctx.priceHistory : [];
-    let candles = tradingCandles;
-    let latestPrice = tradingCandles.length > 0 ? c(tradingCandles[tradingCandles.length - 1]) : null;
-    let ma = null;
-
-    if (timeframe === 'trading') {
-      if (period === 200 && Number.isFinite(ctx.indicators?.sma200)) {
-        ma = ctx.indicators.sma200;
-      } else {
-        ma = IndicatorCalculator.calculateSMA(candles, period);
-      }
-    } else {
-      candles = this._getMtfCandlesForEvaluation(ctx, timeframe);
-      latestPrice = candles.length > 0 ? c(candles[candles.length - 1]) : null;
-      ma = IndicatorCalculator.calculateSMA(candles, period);
-    }
-
-    if (!Number.isFinite(latestPrice) || !Number.isFinite(ma)) {
-      return {
-        allowed: false,
-        enabled: true,
-        timeframe,
-        period,
-        price: Number.isFinite(latestPrice) ? latestPrice : null,
-        ma: Number.isFinite(ma) ? ma : null,
-        reason: 'regime_ma_unavailable',
-      };
-    }
-
-    const price = Number(latestPrice);
-    const maValue = Number(ma);
-    return {
-      allowed: price > maValue,
-      enabled: true,
-      timeframe,
-      period,
-      price,
-      ma: maValue,
-      reason: price > maValue ? 'price_above_regime_ma' : 'price_not_above_regime_ma',
-    };
-  }
-
   _buildMtfUnavailableSnapshot(reason = null) {
     return deepFreezePlain({
       source: 'StrategyOrchestrator.mtfConfluence',
@@ -1246,7 +1141,7 @@ class StrategyOrchestrator {
     return changed;
   }
 
-  _applyStrategyMtfConfluence(result, ctx) {
+  _applyStrategyMtfConfluence(result, ctx, strategy) {
     const strategyMtfConfig = ConfigLoader.get('orchestrator.strategyMtfConfluence');
     if (strategyMtfConfig.enabled !== true) {
       return { disabled: true };
@@ -1306,6 +1201,13 @@ class StrategyOrchestrator {
         }
       );
     };
+
+    if (typeof strategy.applyMtfConfluence === 'function') {
+      strategy.applyMtfConfluence(result, ctx, {
+        applyPenalty, add, finiteConfigNumber, isMtfTrendConflicting,
+      });
+      return { applied: true };
+    }
 
     switch (result.strategyName) {
       case 'EMASMACrossover': {
@@ -1384,35 +1286,6 @@ class StrategyOrchestrator {
             timeframe: '4h',
             bandwidth,
             threshold: compressionThreshold,
-          });
-        }
-        break;
-      }
-      case 'RSI': {
-        const cfg = ConfigLoader.get('orchestrator.rsiMtf');
-        const tf4h = this._getMtfIndicatorsForEvaluation(ctx, '4h');
-        if (cfg.penalizeAgainst4hTrend === true && tf4h && isMtfTrendConflicting(tf4h, result.direction)) {
-          const multiplier = finiteConfigNumber(cfg.fourHourTrendConflictMultiplier, 'rsiMtf.fourHourTrendConflictMultiplier', 0);
-          applyPenalty('rsi_mtf_4h_trend_conflict_penalty', multiplier, 'RSI 4h trend conflicts with mean-reversion direction', {
-            timeframe: '4h',
-            mtfTrend: tf4h.trend,
-            direction: result.direction,
-          });
-        }
-        const tf1h = this._getMtfIndicatorsForEvaluation(ctx, '1h');
-        const hourlyRsi = tf1h?.rsi;
-        const buyMax = finiteConfigNumber(cfg.hourlyRsiBuyMax, 'rsiMtf.hourlyRsiBuyMax', 0);
-        const sellMin = finiteConfigNumber(cfg.hourlyRsiSellMin, 'rsiMtf.hourlyRsiSellMin', 0);
-        const alignedHourlyRsi = Number.isFinite(hourlyRsi) && (
-          (result.direction === 'buy' && hourlyRsi < buyMax) ||
-          (result.direction === 'sell' && hourlyRsi > sellMin)
-        );
-        if (alignedHourlyRsi) {
-          const boost = finiteConfigNumber(cfg.hourlyRsiAlignBoost, 'rsiMtf.hourlyRsiAlignBoost', 0);
-          add('rsi_mtf_1h_rsi_boost', boost, {
-            timeframe: '1h',
-            hourlyRsi,
-            direction: result.direction,
           });
         }
         break;
@@ -1751,53 +1624,11 @@ class StrategyOrchestrator {
     }
 
     // ─── 5. RSI Mean Reversion Strategy ───
-    // Trey RSI truth: RSI(5) long mean reversion with strategy-owned 200MA regime filter.
-    if (shouldRegister('RSI')) this.strategies.push({
-      name: 'RSI',
-      evaluate: (ctx) => {
-        const diagRSI = this.diagFunnel.RSI;
-        diagRSI.evaluated++;
-        const candles = ctx.priceHistory;
-        const rsiConfig = requiredRsiConfig();
-        if (!Array.isArray(candles) || candles.length < rsiConfig.period + 1) return null;
-
-        const rsi = IndicatorCalculator.calculateRSI(candles, rsiConfig.period);
-        if (!Number.isFinite(rsi)) return null;
-        diagRSI.moduleNonNull++;
-
-        if (rsi >= rsiConfig.buyBelow) return null;
-        diagRSI.nonNeutral++;
-
-        const regimeMa = this._resolveRsiRegimeMa(ctx, rsiConfig.regimeMaFilter);
-        if (!regimeMa.allowed) return null;
-
-        const strength = Math.min(1.0, (rsiConfig.buyBelow - rsi) / rsiConfig.confidenceDepthRange);
-        const confidence = Math.min(
-          rsiConfig.maxConfidence,
-          rsiConfig.confidenceBase + (strength * rsiConfig.confidenceDepthMultiplier)
-        );
-        if (confidence < this.minStrategyConfidence) return null;
-        diagRSI.passedConf++;
-
-        return {
-          direction: 'buy',
-          confidence,
-          reason: `RSI(${rsiConfig.period}) mean reversion buy (${rsi.toFixed(1)} < ${rsiConfig.buyBelow}) above ${rsiConfig.regimeMaFilter.period}MA`,
-          signalData: {
-            rsi,
-            rsiPeriod: rsiConfig.period,
-            buyBelow: rsiConfig.buyBelow,
-            exitAbove: rsiConfig.exitAbove,
-            regimeMa,
-          },
-          exitContractHint: {
-            ...getExitContractManager().getDefaultContract('RSI', { timeframe: ctx.extras?.timeframe }),
-            rsiPeriod: rsiConfig.period,
-            rsiExitLong: rsiConfig.exitAbove,
-          },
-        };
-      }
-    });
+    if (shouldRegister('RSI')) this.strategies.push(new RSIStrategy({
+      diagnostics: this.diagFunnel.RSI,
+      getMtfCandles: this._getMtfCandlesForEvaluation.bind(this),
+      getMtfIndicators: this._getMtfIndicatorsForEvaluation.bind(this),
+    }));
 
     // ─── 5. Pattern Recognition Strategy ───
     if (shouldRegister('CandlePattern')) this.strategies.push({
@@ -2394,7 +2225,7 @@ class StrategyOrchestrator {
               timeframe: signalTimeframe,
             });
           }
-          this._applyStrategyMtfConfluence(candidate, ctx);
+          this._applyStrategyMtfConfluence(candidate, ctx, strategy);
           results.push(candidate);
         }
       } catch (err) {

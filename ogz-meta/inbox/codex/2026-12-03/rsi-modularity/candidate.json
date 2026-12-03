@@ -1,0 +1,15 @@
+{
+  "baseCommit": "4f3e5dc86808aa6bd6618758a46d5b5882f94282",
+  "baseTree": "9035d56dc5fcb71438175034a97a48be3f8c8eb6",
+  "candidateTree": "58077c20c75d74059480e487b46b224315673182",
+  "candidatePaths": [
+    "core/StrategyOrchestrator.js",
+    "modules/RSIStrategy.js"
+  ],
+  "workingOrchestratorSha256": "7d54b9e092b4cdb20fa2ddc3891f85525d7cb57bd02c5020c82d4e18010eed8b",
+  "candidateOrchestratorSha256": "1dfedc8a023e364b31539f0acafdae038b6bb4eb8f3dff4157e0a40ca1b491da",
+  "rsiModuleSha256": "d785c5453e47667d7b0bef1891824324a10d720b22237a9de49013ec38244ff0",
+  "patchSha256": "024060173742bb9eed34d9fd98d4581491e0a465e11ccd1038e86fc02c7950f3",
+  "inheritedBlankLinesExcludedFromCandidate": 2,
+  "inheritedWorkingFilesPreserved": true
+}

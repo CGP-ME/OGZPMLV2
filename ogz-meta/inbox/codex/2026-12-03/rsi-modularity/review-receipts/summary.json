@@ -1,0 +1,242 @@
+{
+  "question": "RSI production and strategy selection before/after",
+  "disposition": "No introduced blocking regression found in the scoped RSI ownership change.",
+  "fullComparisonSha256": "183470fa6e4d28c1f6e706e9e8524d312126ee3e4c9a6c8d16b32f6fb906098b",
+  "source": {
+    "base": {
+      "ref": "4f3e5dc86808aa6bd6618758a46d5b5882f94282",
+      "pin": {
+        "files": 853,
+        "manifestSha256": "ccb847c228ebfa8620be7bece9a88304ee8839153e8aaaa798fceb54b1b39cca"
+      },
+      "importedRepositorySourceCount": 38,
+      "allImportedRepositorySourceHashesMatchedPin": true,
+      "importedRepositorySourceManifestSha256": "fd90ba4e0b5592109c5b0a224c7c3f14ab364c0a31aa91e80cbb3f1a933e0115",
+      "declaredSettingsChanges": [
+        "launchProfiles.paper.strategies.soloFilter=[RSI]",
+        "launchProfiles.paper.pipeline.enableRSI=false/true",
+        "strategies.RSI.regimeMaFilter.timeframe=trading/1h/4h"
+      ],
+      "completedChildExitCode": 0,
+      "stdoutSha256": "1b852a93f535bf22cb32dc653336a3fc965307f0a6b5443ea5cd5614d6739fbd",
+      "stderrSha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    },
+    "candidate": {
+      "ref": "58077c20c75d74059480e487b46b224315673182",
+      "pin": {
+        "files": 854,
+        "manifestSha256": "1b0d19ae8532f28194119d9d5c884abc83b5eaeaadce7a250a02780af7848c36"
+      },
+      "importedRepositorySourceCount": 39,
+      "allImportedRepositorySourceHashesMatchedPin": true,
+      "importedRepositorySourceManifestSha256": "02202ae451c1668179c926865d1dd4c57495f309027607d848708815ae7cc96e",
+      "declaredSettingsChanges": [
+        "launchProfiles.paper.strategies.soloFilter=[RSI]",
+        "launchProfiles.paper.pipeline.enableRSI=false/true",
+        "strategies.RSI.regimeMaFilter.timeframe=trading/1h/4h"
+      ],
+      "completedChildExitCode": 0,
+      "stdoutSha256": "363bc88efec897cd7b11f68becd3ebf3366eaea6e5b769346ca7f8dd700fc394",
+      "stderrSha256": "667c6f2d060652bf0c94e905e481dd4d6d050e0dea407f1babe28fb1f121624e"
+    }
+  },
+  "equalCapturedCaseOutputsExceptDeclaredCreatedAt": true,
+  "declaredVolatileMetadata": [
+    {
+      "case": "plain_buy",
+      "path": "exitContract.createdAt",
+      "base": 1796323108637,
+      "candidate": 1796323110637
+    },
+    {
+      "case": "mtf_conflict_and_alignment_new_symbol_frame",
+      "path": "exitContract.createdAt",
+      "base": 1796323108640,
+      "candidate": 1796323110641
+    },
+    {
+      "case": "mtf_cache_does_not_leak_back",
+      "path": "exitContract.createdAt",
+      "base": 1796323108642,
+      "candidate": 1796323110644
+    },
+    {
+      "case": "pipeline_reenabled_after_reload",
+      "path": "exitContract.createdAt",
+      "base": 1796323108809,
+      "candidate": 1796323110814
+    },
+    {
+      "case": "native_1h_regime",
+      "path": "exitContract.createdAt",
+      "base": 1796323108881,
+      "candidate": 1796323110885
+    },
+    {
+      "case": "native_4h_regime",
+      "path": "exitContract.createdAt",
+      "base": 1796323108941,
+      "candidate": 1796323110953
+    }
+  ],
+  "cases": [
+    {
+      "name": "plain_buy",
+      "symbol": "TSLA",
+      "timeframe": "1m",
+      "action": "BUY",
+      "confidence": 90,
+      "winner": "RSI",
+      "selectionScore": 0.9,
+      "rsiPeriod": 5,
+      "rsiExitLong": 50,
+      "unavailableStrategiesCount": 0
+    },
+    {
+      "name": "mtf_conflict_and_alignment_new_symbol_frame",
+      "symbol": "NVDA",
+      "timeframe": "5m",
+      "action": "BUY",
+      "confidence": 95.5,
+      "winner": "RSI",
+      "selectionScore": 0.955,
+      "rsiPeriod": 5,
+      "rsiExitLong": 50,
+      "unavailableStrategiesCount": 0
+    },
+    {
+      "name": "mtf_cache_does_not_leak_back",
+      "symbol": "TSLA",
+      "timeframe": "15m",
+      "action": "BUY",
+      "confidence": 90,
+      "winner": "RSI",
+      "selectionScore": 0.9,
+      "rsiPeriod": 5,
+      "rsiExitLong": 50,
+      "unavailableStrategiesCount": 0
+    },
+    {
+      "name": "outside_buy_threshold",
+      "symbol": "TSLA",
+      "timeframe": "1m",
+      "action": "HOLD",
+      "confidence": 0,
+      "winner": null,
+      "selectionScore": null,
+      "rsiPeriod": null,
+      "rsiExitLong": null,
+      "unavailableStrategiesCount": 0
+    },
+    {
+      "name": "price_below_regime_ma",
+      "symbol": "TSLA",
+      "timeframe": "1m",
+      "action": "HOLD",
+      "confidence": 0,
+      "winner": null,
+      "selectionScore": null,
+      "rsiPeriod": null,
+      "rsiExitLong": null,
+      "unavailableStrategiesCount": 0
+    },
+    {
+      "name": "insufficient_rsi_seed",
+      "symbol": "TSLA",
+      "timeframe": "1m",
+      "action": "HOLD",
+      "confidence": 0,
+      "winner": null,
+      "selectionScore": null,
+      "rsiPeriod": null,
+      "rsiExitLong": null,
+      "unavailableStrategiesCount": 0
+    },
+    {
+      "name": "unavailable_regime_ma",
+      "symbol": "TSLA",
+      "timeframe": "1m",
+      "action": "HOLD",
+      "confidence": 0,
+      "winner": null,
+      "selectionScore": null,
+      "rsiPeriod": null,
+      "rsiExitLong": null,
+      "unavailableStrategiesCount": 0
+    },
+    {
+      "name": "pipeline_disabled_after_reload",
+      "symbol": "TSLA",
+      "timeframe": "1m",
+      "action": "HOLD",
+      "confidence": 0,
+      "winner": null,
+      "selectionScore": null,
+      "rsiPeriod": null,
+      "rsiExitLong": null,
+      "unavailableStrategiesCount": 0
+    },
+    {
+      "name": "pipeline_reenabled_after_reload",
+      "symbol": "TSLA",
+      "timeframe": "1m",
+      "action": "BUY",
+      "confidence": 90,
+      "winner": "RSI",
+      "selectionScore": 0.9,
+      "rsiPeriod": 5,
+      "rsiExitLong": 50,
+      "unavailableStrategiesCount": 0
+    },
+    {
+      "name": "native_1h_regime",
+      "symbol": "TSLA",
+      "timeframe": "1m",
+      "action": "BUY",
+      "confidence": 90,
+      "winner": "RSI",
+      "selectionScore": 0.9,
+      "rsiPeriod": 5,
+      "rsiExitLong": 50,
+      "unavailableStrategiesCount": 0
+    },
+    {
+      "name": "native_4h_regime",
+      "symbol": "TSLA",
+      "timeframe": "1m",
+      "action": "BUY",
+      "confidence": 90,
+      "winner": "RSI",
+      "selectionScore": 0.9,
+      "rsiPeriod": 5,
+      "rsiExitLong": 50,
+      "unavailableStrategiesCount": 0
+    },
+    {
+      "name": "unavailable_native_4h_regime",
+      "symbol": "TSLA",
+      "timeframe": "1m",
+      "action": "HOLD",
+      "confidence": 0,
+      "winner": null,
+      "selectionScore": null,
+      "rsiPeriod": null,
+      "rsiExitLong": null,
+      "unavailableStrategiesCount": 0
+    }
+  ],
+  "fixtureSha256": {
+    "ogz-meta/inbox/codex/2026-12-03/rsi-modularity/fixtures/independent-parity.py": "1ff629516ee653082a89c82213fb51c0cf4dcdbc37655c7b870460fb3bae0bce",
+    "ogz-meta/inbox/codex/2026-12-03/rsi-modularity/fixtures/independent-parity.cjs": "ee95472f0a145e3a90a9328f9f0b8083afafda3323ce3f2fabb932ecc25d4304"
+  },
+  "isolationLauncherSha256": "e8c670179485432d7b42652eea2197a6a1e9aa57d751a012e0520b31c222c7b5",
+  "limitations": [
+    "Synthetic candle/MTF inputs; actual solo RSI selector and exit-contract construction. No broker, fills, TradingLoop execution, live state, full replay or performance claim. Only declared disposable settings changes.",
+    "Required RSI/regime-MA input absence still produces HOLD without an unavailableStrategies entry; inherited in both versions.",
+    "Cross-strategy competition was inspected but not executed by this RSI-only fixture."
+  ],
+  "privateEvidence": "Full parity.json, stdout/stderr, setup/collector attempts and comparison-correction.json remain local, unpublished evidence; no raw source or full case output is included here.",
+  "fixtureCorrections": "An initial isolated credential failure preceded trading imports. A public-result assertion was corrected to use decisionAttribution.selectionScore.final. The final comparison excludes only declared exitContract.createdAt metadata and reused the completed child outputs without replay.",
+  "driverAtCompletedExecutionSha256": "1b649179072c0d4a72405a95d11160181b90c9df66a4f804e993119aadc2edbd",
+  "privateComparisonCorrectionSha256": "a4ec282c5615b38c4d92070bbf8bd6f44bab05f4501f37fefa132fa6081079fc"
+}

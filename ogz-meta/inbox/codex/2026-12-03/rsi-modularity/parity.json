@@ -1,0 +1,617 @@
+{
+  "scope": "Actual registered RSI evaluator, ConfigLoader save/reload, indicator calculations, shared MTF cache, full selector and ExitContractManager; declared synthetic candles/MTF readings and one custom tie candidate. No execution or fills.",
+  "pairs": [
+    {
+      "name": "inherited_working_source",
+      "cases": 36,
+      "mismatches": 0,
+      "registrationIdentical": true,
+      "inputsIdentical": true,
+      "observationsSha256": "3784f6fa4d709258579768a222094f8aa27977343d2b5c2520f9355b61e2a761",
+      "beforeSourceHashes": {
+        "core/StrategyOrchestrator.js": "a826e8d87a2503665c83ea1eeb85a8d51c42cd61fa8f6be555e1cc84d2071dbb",
+        "core/IndicatorCalculator.js": "6f6f7c813740a5f02839584f87bf8dcf0b01fb57e9acee70377fe5a52e0ba155",
+        "core/CandleHelper.js": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+        "core/ExitContractManager.js": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+        "foundation/ConfigLoader.js": "ffd5f9aaefcf9c0dbd202d1d3cf475c9c39182333282a16d3dd3468335b921cd",
+        "config/settings.json": "11875cd14de6437a245fa9d4bbe00932b6dd2f8707644b181c0dbd75bf8c7d89",
+        "config/internals.json": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b"
+      },
+      "afterSourceHashes": {
+        "core/StrategyOrchestrator.js": "7d54b9e092b4cdb20fa2ddc3891f85525d7cb57bd02c5020c82d4e18010eed8b",
+        "core/IndicatorCalculator.js": "6f6f7c813740a5f02839584f87bf8dcf0b01fb57e9acee70377fe5a52e0ba155",
+        "core/CandleHelper.js": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+        "core/ExitContractManager.js": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+        "foundation/ConfigLoader.js": "ffd5f9aaefcf9c0dbd202d1d3cf475c9c39182333282a16d3dd3468335b921cd",
+        "config/settings.json": "11875cd14de6437a245fa9d4bbe00932b6dd2f8707644b181c0dbd75bf8c7d89",
+        "config/internals.json": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+        "modules/RSIStrategy.js": "d785c5453e47667d7b0bef1891824324a10d720b22237a9de49013ec38244ff0"
+      },
+      "beforeExactSource": null,
+      "afterExactSource": null,
+      "actualFills": 0
+    },
+    {
+      "name": "exact_git_delivery_source",
+      "cases": 36,
+      "mismatches": 0,
+      "registrationIdentical": true,
+      "inputsIdentical": true,
+      "observationsSha256": "3784f6fa4d709258579768a222094f8aa27977343d2b5c2520f9355b61e2a761",
+      "beforeSourceHashes": {
+        "core/StrategyOrchestrator.js": "46b20f0b3d742b7a086733817405c614a3a691ceac8e4f2f11e7d6b19d73f3ae",
+        "core/IndicatorCalculator.js": "6f6f7c813740a5f02839584f87bf8dcf0b01fb57e9acee70377fe5a52e0ba155",
+        "core/CandleHelper.js": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+        "core/ExitContractManager.js": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+        "foundation/ConfigLoader.js": "edee5868bb4d06d0fd06691f456e01e6ed510166411cfa887ee1386195798b74",
+        "config/settings.json": "978f7b8104d67e8fb03be7af59f5430ec7ad37480273a2979185b60ed3314e19",
+        "config/internals.json": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7"
+      },
+      "afterSourceHashes": {
+        "core/StrategyOrchestrator.js": "1dfedc8a023e364b31539f0acafdae038b6bb4eb8f3dff4157e0a40ca1b491da",
+        "core/IndicatorCalculator.js": "6f6f7c813740a5f02839584f87bf8dcf0b01fb57e9acee70377fe5a52e0ba155",
+        "core/CandleHelper.js": "33195306d283e2d0e23868849c87953ee5a6cecbbb74d1cb8c619af16701e5f3",
+        "core/ExitContractManager.js": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+        "foundation/ConfigLoader.js": "edee5868bb4d06d0fd06691f456e01e6ed510166411cfa887ee1386195798b74",
+        "config/settings.json": "978f7b8104d67e8fb03be7af59f5430ec7ad37480273a2979185b60ed3314e19",
+        "config/internals.json": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7",
+        "modules/RSIStrategy.js": "d785c5453e47667d7b0bef1891824324a10d720b22237a9de49013ec38244ff0"
+      },
+      "beforeExactSource": {
+        "sourceRef": "4f3e5dc86808aa6bd6618758a46d5b5882f94282",
+        "sourceTree": "9035d56dc5fcb71438175034a97a48be3f8c8eb6",
+        "verifiedFiles": 853,
+        "manifestSha256": "021a41fdf048ec5cc336cce62687f4d539ab3b19352814a0db8323ec119b75a7"
+      },
+      "afterExactSource": {
+        "sourceRef": "58077c20c75d74059480e487b46b224315673182",
+        "sourceTree": "58077c20c75d74059480e487b46b224315673182",
+        "verifiedFiles": 854,
+        "manifestSha256": "7647ba9a0d71453d9fba7f6e462f28b74b16748b5a5282345ec13a2b7e905403"
+      },
+      "actualFills": 0
+    }
+  ],
+  "cases": [
+    {
+      "name": "warmup",
+      "mode": "direct",
+      "identical": true,
+      "diagnosticDelta": {
+        "evaluated": 1,
+        "moduleNonNull": 0,
+        "nonNeutral": 0,
+        "passedConf": 0,
+        "traded": 0
+      },
+      "action": null,
+      "direction": null,
+      "winner": null
+    },
+    {
+      "name": "overbought_no_short",
+      "mode": "direct",
+      "identical": true,
+      "diagnosticDelta": {
+        "evaluated": 1,
+        "moduleNonNull": 1,
+        "nonNeutral": 0,
+        "passedConf": 0,
+        "traded": 0
+      },
+      "action": null,
+      "direction": null,
+      "winner": null
+    },
+    {
+      "name": "long_above_trading_ma",
+      "mode": "direct",
+      "identical": true,
+      "diagnosticDelta": {
+        "evaluated": 1,
+        "moduleNonNull": 1,
+        "nonNeutral": 1,
+        "passedConf": 1,
+        "traded": 0
+      },
+      "action": null,
+      "direction": "buy",
+      "winner": null
+    },
+    {
+      "name": "equal_ma_rejected",
+      "mode": "direct",
+      "identical": true,
+      "diagnosticDelta": {
+        "evaluated": 1,
+        "moduleNonNull": 1,
+        "nonNeutral": 1,
+        "passedConf": 0,
+        "traded": 0
+      },
+      "action": null,
+      "direction": null,
+      "winner": null
+    },
+    {
+      "name": "below_ma_rejected",
+      "mode": "direct",
+      "identical": true,
+      "diagnosticDelta": {
+        "evaluated": 1,
+        "moduleNonNull": 1,
+        "nonNeutral": 1,
+        "passedConf": 0,
+        "traded": 0
+      },
+      "action": null,
+      "direction": null,
+      "winner": null
+    },
+    {
+      "name": "missing_cached_ma_uses_actual_sma",
+      "mode": "direct",
+      "identical": true,
+      "diagnosticDelta": {
+        "evaluated": 1,
+        "moduleNonNull": 1,
+        "nonNeutral": 1,
+        "passedConf": 1,
+        "traded": 0
+      },
+      "action": null,
+      "direction": "buy",
+      "winner": null
+    },
+    {
+      "name": "ma_disabled",
+      "mode": "direct",
+      "identical": true,
+      "diagnosticDelta": {
+        "evaluated": 1,
+        "moduleNonNull": 1,
+        "nonNeutral": 1,
+        "passedConf": 1,
+        "traded": 0
+      },
+      "action": null,
+      "direction": "buy",
+      "winner": null
+    },
+    {
+      "name": "computed_short_ma_rejected",
+      "mode": "direct",
+      "identical": true,
+      "diagnosticDelta": {
+        "evaluated": 1,
+        "moduleNonNull": 1,
+        "nonNeutral": 1,
+        "passedConf": 0,
+        "traded": 0
+      },
+      "action": null,
+      "direction": null,
+      "winner": null
+    },
+    {
+      "name": "1h_ma_allowed",
+      "mode": "direct",
+      "identical": true,
+      "diagnosticDelta": {
+        "evaluated": 1,
+        "moduleNonNull": 1,
+        "nonNeutral": 1,
+        "passedConf": 1,
+        "traded": 0
+      },
+      "action": null,
+      "direction": "buy",
+      "winner": null
+    },
+    {
+      "name": "1h_ma_unavailable",
+      "mode": "direct",
+      "identical": true,
+      "diagnosticDelta": {
+        "evaluated": 1,
+        "moduleNonNull": 1,
+        "nonNeutral": 1,
+        "passedConf": 0,
+        "traded": 0
+      },
+      "action": null,
+      "direction": null,
+      "winner": null
+    },
+    {
+      "name": "1h_ma_equal_rejected",
+      "mode": "direct",
+      "identical": true,
+      "diagnosticDelta": {
+        "evaluated": 1,
+        "moduleNonNull": 1,
+        "nonNeutral": 1,
+        "passedConf": 0,
+        "traded": 0
+      },
+      "action": null,
+      "direction": null,
+      "winner": null
+    },
+    {
+      "name": "4h_ma_allowed",
+      "mode": "direct",
+      "identical": true,
+      "diagnosticDelta": {
+        "evaluated": 1,
+        "moduleNonNull": 1,
+        "nonNeutral": 1,
+        "passedConf": 1,
+        "traded": 0
+      },
+      "action": null,
+      "direction": "buy",
+      "winner": null
+    },
+    {
+      "name": "4h_ma_unavailable",
+      "mode": "direct",
+      "identical": true,
+      "diagnosticDelta": {
+        "evaluated": 1,
+        "moduleNonNull": 1,
+        "nonNeutral": 1,
+        "passedConf": 0,
+        "traded": 0
+      },
+      "action": null,
+      "direction": null,
+      "winner": null
+    },
+    {
+      "name": "4h_ma_equal_rejected",
+      "mode": "direct",
+      "identical": true,
+      "diagnosticDelta": {
+        "evaluated": 1,
+        "moduleNonNull": 1,
+        "nonNeutral": 1,
+        "passedConf": 0,
+        "traded": 0
+      },
+      "action": null,
+      "direction": null,
+      "winner": null
+    },
+    {
+      "name": "exact_buy_threshold_rejected",
+      "mode": "direct",
+      "identical": true,
+      "diagnosticDelta": {
+        "evaluated": 1,
+        "moduleNonNull": 1,
+        "nonNeutral": 0,
+        "passedConf": 0,
+        "traded": 0
+      },
+      "action": null,
+      "direction": null,
+      "winner": null
+    },
+    {
+      "name": "just_below_buy_threshold",
+      "mode": "direct",
+      "identical": true,
+      "diagnosticDelta": {
+        "evaluated": 1,
+        "moduleNonNull": 1,
+        "nonNeutral": 1,
+        "passedConf": 1,
+        "traded": 0
+      },
+      "action": null,
+      "direction": "buy",
+      "winner": null
+    },
+    {
+      "name": "confidence_below_threshold",
+      "mode": "direct",
+      "identical": true,
+      "diagnosticDelta": {
+        "evaluated": 1,
+        "moduleNonNull": 1,
+        "nonNeutral": 1,
+        "passedConf": 0,
+        "traded": 0
+      },
+      "action": null,
+      "direction": null,
+      "winner": null
+    },
+    {
+      "name": "confidence_equal_threshold",
+      "mode": "direct",
+      "identical": true,
+      "diagnosticDelta": {
+        "evaluated": 1,
+        "moduleNonNull": 1,
+        "nonNeutral": 1,
+        "passedConf": 1,
+        "traded": 0
+      },
+      "action": null,
+      "direction": "buy",
+      "winner": null
+    },
+    {
+      "name": "hot_period_exit_confidence",
+      "mode": "direct",
+      "identical": true,
+      "diagnosticDelta": {
+        "evaluated": 1,
+        "moduleNonNull": 1,
+        "nonNeutral": 1,
+        "passedConf": 1,
+        "traded": 0
+      },
+      "action": null,
+      "direction": "buy",
+      "winner": null
+    },
+    {
+      "name": "selector_no_mtf_readings",
+      "mode": "selector",
+      "identical": true,
+      "diagnosticDelta": {
+        "evaluated": 1,
+        "moduleNonNull": 1,
+        "nonNeutral": 1,
+        "passedConf": 1,
+        "traded": 0
+      },
+      "action": "BUY",
+      "direction": "buy",
+      "winner": "RSI"
+    },
+    {
+      "name": "penalty_then_boost",
+      "mode": "selector",
+      "identical": true,
+      "diagnosticDelta": {
+        "evaluated": 1,
+        "moduleNonNull": 1,
+        "nonNeutral": 1,
+        "passedConf": 1,
+        "traded": 0
+      },
+      "action": "BUY",
+      "direction": "buy",
+      "winner": "RSI"
+    },
+    {
+      "name": "four_hour_penalty_only",
+      "mode": "selector",
+      "identical": true,
+      "diagnosticDelta": {
+        "evaluated": 1,
+        "moduleNonNull": 1,
+        "nonNeutral": 1,
+        "passedConf": 1,
+        "traded": 0
+      },
+      "action": "BUY",
+      "direction": "buy",
+      "winner": "RSI"
+    },
+    {
+      "name": "hourly_boost_only",
+      "mode": "selector",
+      "identical": true,
+      "diagnosticDelta": {
+        "evaluated": 1,
+        "moduleNonNull": 1,
+        "nonNeutral": 1,
+        "passedConf": 1,
+        "traded": 0
+      },
+      "action": "BUY",
+      "direction": "buy",
+      "winner": "RSI"
+    },
+    {
+      "name": "unknown_trend_hourly_unavailable",
+      "mode": "selector",
+      "identical": true,
+      "diagnosticDelta": {
+        "evaluated": 1,
+        "moduleNonNull": 1,
+        "nonNeutral": 1,
+        "passedConf": 1,
+        "traded": 0
+      },
+      "action": "BUY",
+      "direction": "buy",
+      "winner": "RSI"
+    },
+    {
+      "name": "penalty_disabled_hot",
+      "mode": "selector",
+      "identical": true,
+      "diagnosticDelta": {
+        "evaluated": 1,
+        "moduleNonNull": 1,
+        "nonNeutral": 1,
+        "passedConf": 1,
+        "traded": 0
+      },
+      "action": "BUY",
+      "direction": "buy",
+      "winner": "RSI"
+    },
+    {
+      "name": "penalty_floor_then_boost",
+      "mode": "selector",
+      "identical": true,
+      "diagnosticDelta": {
+        "evaluated": 1,
+        "moduleNonNull": 1,
+        "nonNeutral": 1,
+        "passedConf": 1,
+        "traded": 0
+      },
+      "action": "BUY",
+      "direction": "buy",
+      "winner": "RSI"
+    },
+    {
+      "name": "additive_score_cap",
+      "mode": "selector",
+      "identical": true,
+      "diagnosticDelta": {
+        "evaluated": 1,
+        "moduleNonNull": 1,
+        "nonNeutral": 1,
+        "passedConf": 1,
+        "traded": 0
+      },
+      "action": "BUY",
+      "direction": "buy",
+      "winner": "RSI"
+    },
+    {
+      "name": "hourly_threshold_hot",
+      "mode": "selector",
+      "identical": true,
+      "diagnosticDelta": {
+        "evaluated": 1,
+        "moduleNonNull": 1,
+        "nonNeutral": 1,
+        "passedConf": 1,
+        "traded": 0
+      },
+      "action": "BUY",
+      "direction": "buy",
+      "winner": "RSI"
+    },
+    {
+      "name": "strategy_mtf_disabled",
+      "mode": "selector",
+      "identical": true,
+      "diagnosticDelta": {
+        "evaluated": 1,
+        "moduleNonNull": 1,
+        "nonNeutral": 1,
+        "passedConf": 1,
+        "traded": 0
+      },
+      "action": "BUY",
+      "direction": "buy",
+      "winner": "RSI"
+    },
+    {
+      "name": "contract_gate_precedes_mtf",
+      "mode": "selector",
+      "identical": true,
+      "diagnosticDelta": {
+        "evaluated": 1,
+        "moduleNonNull": 1,
+        "nonNeutral": 1,
+        "passedConf": 1,
+        "traded": 0
+      },
+      "action": "HOLD",
+      "direction": "hold",
+      "winner": null
+    },
+    {
+      "name": "mtf_precedes_atr_filter",
+      "mode": "selector",
+      "identical": true,
+      "diagnosticDelta": {
+        "evaluated": 1,
+        "moduleNonNull": 1,
+        "nonNeutral": 1,
+        "passedConf": 1,
+        "traded": 0
+      },
+      "action": "HOLD",
+      "direction": "hold",
+      "winner": null
+    },
+    {
+      "name": "regime_boost_after_rsi_mtf",
+      "mode": "selector",
+      "identical": true,
+      "diagnosticDelta": {
+        "evaluated": 1,
+        "moduleNonNull": 1,
+        "nonNeutral": 1,
+        "passedConf": 1,
+        "traded": 0
+      },
+      "action": "BUY",
+      "direction": "buy",
+      "winner": "RSI"
+    },
+    {
+      "name": "equal_score_rsi_first",
+      "mode": "selector",
+      "identical": true,
+      "diagnosticDelta": {
+        "evaluated": 1,
+        "moduleNonNull": 1,
+        "nonNeutral": 1,
+        "passedConf": 1,
+        "traded": 0
+      },
+      "action": "BUY",
+      "direction": "buy",
+      "winner": "RSI"
+    },
+    {
+      "name": "equal_score_competitor_first",
+      "mode": "selector",
+      "identical": true,
+      "diagnosticDelta": {
+        "evaluated": 1,
+        "moduleNonNull": 1,
+        "nonNeutral": 1,
+        "passedConf": 1,
+        "traded": 0
+      },
+      "action": "BUY",
+      "direction": "buy",
+      "winner": "FixtureCompetitor"
+    },
+    {
+      "name": "hot_pipeline_disabled",
+      "mode": "selector",
+      "identical": true,
+      "diagnosticDelta": {
+        "evaluated": 0,
+        "moduleNonNull": 0,
+        "nonNeutral": 0,
+        "passedConf": 0,
+        "traded": 0
+      },
+      "action": "HOLD",
+      "direction": "hold",
+      "winner": null
+    },
+    {
+      "name": "hot_pipeline_reenabled",
+      "mode": "selector",
+      "identical": true,
+      "diagnosticDelta": {
+        "evaluated": 1,
+        "moduleNonNull": 1,
+        "nonNeutral": 1,
+        "passedConf": 1,
+        "traded": 0
+      },
+      "action": "BUY",
+      "direction": "buy",
+      "winner": "RSI"
+    }
+  ]
+}

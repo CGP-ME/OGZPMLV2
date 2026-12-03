@@ -1,0 +1,142 @@
+{
+  "phase": "before",
+  "head": "4f3e5dc86808aa6bd6618758a46d5b5882f94282",
+  "reportPath": "ogz-meta/inbox/codex/2026-12-03/rsi-modularity/native-before/attempt-01/generated/run/reports/runs/1796322184182-10-rsi-modularity-before-8d319cae-5cd3-4938-b75b-4e08fbf1b599/report-native-streams.json",
+  "reportSha256": "1340d5114fe81ce43e34a99ae122a035cf1c9fe9e12b2b5f45665f833bfb2ad2",
+  "summary": {
+    "totalTrades": 38,
+    "totalExitEvents": 38,
+    "positionResults": {
+      "errors": [],
+      "pending": []
+    },
+    "winners": 13,
+    "losers": 25,
+    "breakeven": 0,
+    "winRate": "34.2",
+    "startingBalance": 10000,
+    "finalBalance": 10039.124160000001,
+    "netPnlDollars": 39.12416000000109,
+    "netPnlPercent": "0.39",
+    "totalFeesPaid": 0,
+    "avgWinnerDollars": 5.812376346153883,
+    "avgLoserDollars": -1.4574692999999757,
+    "avgWinnerPercent": "2.38",
+    "avgLoserPercent": "-0.92",
+    "maxDrawdownPercent": "0.30",
+    "maxDrawdownDollars": "29.82",
+    "profitFactor": "2.07",
+    "expectancy": "1.03",
+    "maxLosingStreak": 9,
+    "maxWinningStreak": 4,
+    "bestTrade": {
+      "number": 32,
+      "strategy": "DonchianBreakout",
+      "pnl": "31.17"
+    },
+    "worstTrade": {
+      "number": 17,
+      "strategy": "NoWickImbalance",
+      "pnl": "-3.06"
+    },
+    "strategyStats": {
+      "CandlePattern": {
+        "wins": 7,
+        "losses": 22,
+        "pnl": -25.772637499999277,
+        "count": 29
+      },
+      "OpeningRangeBreakout": {
+        "wins": 1,
+        "losses": 0,
+        "pnl": 0.09160000000001389,
+        "count": 1
+      },
+      "NoWickImbalance": {
+        "wins": 1,
+        "losses": 1,
+        "pnl": 0.46375500000002035,
+        "count": 2
+      },
+      "DonchianBreakout": {
+        "wins": 3,
+        "losses": 1,
+        "pnl": 62.13891750000026,
+        "count": 4
+      },
+      "PropSafeEMAPullback": {
+        "wins": 1,
+        "losses": 1,
+        "pnl": 2.202525000000076,
+        "count": 2
+      }
+    },
+    "exitStats": {
+      "trailing_stop": {
+        "count": 6,
+        "pnl": 1.1004025000001398
+      },
+      "stop_loss": {
+        "count": 21,
+        "pnl": -35.054164999999514
+      },
+      "take_profit": {
+        "count": 3,
+        "pnl": 6.0799050000001085
+      },
+      "invalidation": {
+        "count": 1,
+        "pnl": -0.24743249999997732
+      },
+      "max_hold_loser": {
+        "count": 2,
+        "pnl": -1.0141049999999296
+      },
+      "channel_trail": {
+        "count": 3,
+        "pnl": 62.386350000000235
+      },
+      "max_hold_winner": {
+        "count": 2,
+        "pnl": 5.873205000000038
+      }
+    },
+    "initialBalance": 10000,
+    "totalReturn": 0.39124160000001407,
+    "totalPnL": 39.12416000000109,
+    "duration": "70.1s",
+    "candlesProcessed": 4831,
+    "candlesAttempted": 4831,
+    "candlesAccepted": 4831,
+    "candlesRejected": 0,
+    "inputErrors": 0,
+    "errors": 0,
+    "executionErrors": 0,
+    "windowEndErrors": 0,
+    "executionComplete": true
+  },
+  "failures": {
+    "executionFailures": [],
+    "windowEndFailures": [],
+    "processingFailures": []
+  },
+  "coverage": {
+    "expectedCandles": 4831,
+    "candlesProcessed": 4831,
+    "entryEvaluationCount": 4684,
+    "rejectedCandles": 0,
+    "complete": true
+  },
+  "strategies": {
+    "CandlePattern": 29,
+    "OpeningRangeBreakout": 1,
+    "NoWickImbalance": 2,
+    "DonchianBreakout": 4,
+    "PropSafeEMAPullback": 2
+  },
+  "limitations": [
+    "Historical sample contains no completed RSI position; separate focused actual-method observations are required.",
+    "Network and credentials are excluded; TRAI network attempts fail visibly in isolation.",
+    "Inherited feature-input-unavailable warnings remain visible; this extraction does not repair feature behavior."
+  ]
+}
