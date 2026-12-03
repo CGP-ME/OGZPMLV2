@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-03T18:57:18.465505+00:00",
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "status": "online",
+      "samePidAsFixedCapture": true,
+      "restartCountUnchanged": true
+    },
+    {
+      "name": "ogz-websocket",
+      "status": "online",
+      "samePidAsFixedCapture": true,
+      "restartCountUnchanged": true
+    },
+    {
+      "name": "ogz-stripe",
+      "status": "online",
+      "samePidAsFixedCapture": true,
+      "restartCountUnchanged": true
+    },
+    {
+      "name": "ogz-prime-v2",
+      "status": "online",
+      "samePidAsFixedCapture": true,
+      "restartCountUnchanged": true
+    }
+  ],
+  "limit": "Process continuity only; behavioral acceptance is the earlier fixed runtime packet."
+}

@@ -1,0 +1,364 @@
+{
+  "verifiedAt": "2026-12-03T18:51:30.837533+00:00",
+  "fixedLogWindowsVerified": 8,
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "restartDelta": 0,
+      "pidChanged": false,
+      "online": true
+    },
+    {
+      "name": "ogz-websocket",
+      "restartDelta": 0,
+      "pidChanged": false,
+      "online": true
+    },
+    {
+      "name": "ogz-stripe",
+      "restartDelta": 0,
+      "pidChanged": false,
+      "online": true
+    },
+    {
+      "name": "ogz-prime-v2",
+      "restartDelta": 1,
+      "pidChanged": true,
+      "online": true
+    }
+  ],
+  "configuration": {
+    "settings": {
+      "revision": 24,
+      "canonicalHash": "9326c48ce3fcf543e0e3e1fc4c4b8fbc2c7e11e072b1081f44fb01ffbc79a56e",
+      "receiptHash": "9326c48ce3fcf543e0e3e1fc4c4b8fbc2c7e11e072b1081f44fb01ffbc79a56e",
+      "matches": true
+    },
+    "internals": {
+      "revision": 15,
+      "canonicalHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf",
+      "receiptHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf",
+      "matches": true
+    }
+  },
+  "positions": [
+    {
+      "symbol": "MARA",
+      "sameIdentityQuantityAndFrozenPolicy": true
+    },
+    {
+      "symbol": "RIOT",
+      "sameIdentityQuantityAndFrozenPolicy": true
+    }
+  ],
+  "closedRowsPreserved": 1459,
+  "journalPreservation": {
+    "positions": [
+      {
+        "symbol": "MARA",
+        "id": "SIM_1796322301179_8f33kn",
+        "stillOpen": true,
+        "closedRecordPresent": false,
+        "changedImmutableFields": []
+      },
+      {
+        "symbol": "RIOT",
+        "id": "SIM_1796322602095_cwcjia",
+        "stillOpen": true,
+        "closedRecordPresent": false,
+        "changedImmutableFields": []
+      }
+    ],
+    "completePriorClosedRowsPreserved": true,
+    "closedRowsBefore": 1459,
+    "closedRowsAfter": 1459,
+    "journalFilesBefore": 2344,
+    "preservedJournalPrefixes": 2344,
+    "missingJournalPaths": [],
+    "changedJournalPrefixes": [],
+    "symbolHaltsUnchanged": true,
+    "dotenvUnchanged": true
+  },
+  "freshTraceCounts": {
+    "CANDLE_ACCEPTED": 2140,
+    "BOOT_REST_HYDRATION_CANDLE": 2100,
+    "LAST_PRICE_INFLUENCE": 75,
+    "REST_HYDRATION_COMPLETE": 1,
+    "EXIT_ONLY_START": 14,
+    "DECISION_AUTOPSY": 24,
+    "CANDLE_INGRESS": 40,
+    "CANDLE_NORMALIZED": 40,
+    "CANDLE_PROCESSOR_RECEIVED": 40,
+    "TRADING_CYCLE_TRIGGER": 10,
+    "ANALYSIS_START": 10,
+    "STRATEGY_DECISION": 10,
+    "DECISION_SKIP": 10,
+    "GAP_BACKFILL_COMPLETED": 1,
+    "CANDLE_OBSERVATION_ONLY": 10
+  },
+  "nativeReceivesAfterNewConfigProof": [
+    {
+      "symbol": "COIN",
+      "timeframe": "15m",
+      "status": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "1d",
+      "status": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "1h",
+      "status": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "1m",
+      "status": "on_time",
+      "count": 2
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "30m",
+      "status": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "4h",
+      "status": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "5m",
+      "status": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "15m",
+      "status": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "1d",
+      "status": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "1h",
+      "status": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "1m",
+      "status": "on_time",
+      "count": 2
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "30m",
+      "status": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "4h",
+      "status": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "5m",
+      "status": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "15m",
+      "status": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "1d",
+      "status": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "1h",
+      "status": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "1m",
+      "status": "on_time",
+      "count": 2
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "30m",
+      "status": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "4h",
+      "status": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "5m",
+      "status": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "15m",
+      "status": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "1d",
+      "status": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "1h",
+      "status": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "1m",
+      "status": "on_time",
+      "count": 2
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "30m",
+      "status": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "4h",
+      "status": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "5m",
+      "status": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "15m",
+      "status": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "1d",
+      "status": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "1h",
+      "status": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "1m",
+      "status": "on_time",
+      "count": 2
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "30m",
+      "status": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "4h",
+      "status": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "5m",
+      "status": "on_time",
+      "count": 1
+    }
+  ],
+  "rsiEvaluatorObservations": [
+    {
+      "lineSha256": "e049700d8709c6fbd1fd6df210c0d4c5d09c78f2df4f286b17d36540e680def0",
+      "evaluation": 1,
+      "returnedNull": true
+    },
+    {
+      "lineSha256": "42cda81d82bd822b0c825a5561928e00a8444cca69fb7707c0e5b0ae0842aad4",
+      "evaluation": 2,
+      "returnedNull": true
+    },
+    {
+      "lineSha256": "badffca4d65658189faf87460f88475c844c45f374ecf315140f69201c209541",
+      "evaluation": 3,
+      "returnedNull": true
+    }
+  ],
+  "gapBackfillReceipts": [
+    {
+      "traceId": "candle_1796323680666_cw5tma",
+      "source": "gap_backfill",
+      "symbol": "MARA",
+      "timeframe": "1m",
+      "brokerId": "alpaca",
+      "accountIdSource": "broker:id",
+      "assetClass": "stocks",
+      "executionMode": "paper",
+      "sessionRouterEpoch": 486,
+      "gapStart": 1796323560000,
+      "gapEnd": 1796323680000,
+      "reason": "completed",
+      "coverage": {
+        "start": 1796323500000,
+        "end": 1796323620000,
+        "complete": true,
+        "reason": null,
+        "source": "alpaca_bars_range",
+        "pagesExhausted": true
+      },
+      "recoveredCandles": 0
+    }
+  ],
+  "completeAnalysisTracesMatchedToSavedDecisions": 10,
+  "stderrLines": [
+    "[StateManager] dashboard WebSocket closed; state_update broadcasts stopped",
+    "[GAP-RECOVERY] Gap detected: 120000ms (1 candles missing)"
+  ],
+  "limits": [
+    "No fresh fill in this fixed window; RSI null decisions do not prove a qualifying live RSI entry.",
+    "Canonical launch environments are checked for four roles; the full in-memory fingerprint is the bot owner receipt.",
+    "Runtime uses the recorded inherited working source plus the reviewed RSI change, not a clean committed checkout.",
+    "The inherited missing RSI/MA input reporting gap remains in REVIEW.md."
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "sourcePath": "logs/decisions/autopsy_2026-12-03.jsonl",
+  "savedRows": 10,
+  "rowLineHashes": {
+    "candle_1796323680011_x2f8cv": "45321e29c02903090c6cbfb06ce78c572eafb1e057e34ee47f18a48c7346c03b",
+    "candle_1796323680053_vfj5xn": "4f3a866b90bc8c1ce67f2ff397f7fd168e2171183c573a1fe1edbb1f41734c73",
+    "candle_1796323680083_ykdzwq": "e769261c0686ddac3ce69bd0f1f90947d93395ff677da489f8925537fcd1f811",
+    "candle_1796323680547_3rvj1u": "306215e5a0224d4f75fdc9f84efd225fe035ef3ab0a3cc47ad3aca01abfc9a5a",
+    "candle_1796323680666_cw5tma": "4a0567bade12c8b8837a5c2eef869140e3d63be038009651c3304a9f99b23aa9",
+    "candle_1796323740097_l9qxnp": "01aa3d69d58a62fc20cf6a0060e3467d77dd50fdcfb9d3e18279b933ee0c32f5",
+    "candle_1796323740131_rjyfxe": "f133ab8ebebcb33ce24efff9da875bfed03ad778c9c1511dca34a8630c131471",
+    "candle_1796323740344_sm08hv": "cb389e74e269035a47a2c340bd837ec120f15e3b52e52508a4aba8cacb0b1756",
+    "candle_1796323740369_gunh7h": "b689f443ceb4f6b545da4b26d5b505a6b45df4066270c51cf3a5fd236605be68",
+    "candle_1796323740403_b05hnn": "ce651af67ed10d63f5c393e69be93a9a62efb1c5802deaf3b0f60f9720075cc7"
+  },
+  "captureSha256": "d894cab6e7865f0658cf7e3118a80400fd704378f9e7e51724dd471b1b622953",
+  "capturedRowsMatchEarlierReceipt": true,
+  "note": "Exact saved rows copied after the initial read-only comparison; each row hash matches the prior fixed verification. Raw account-bearing rows remain private."
+}

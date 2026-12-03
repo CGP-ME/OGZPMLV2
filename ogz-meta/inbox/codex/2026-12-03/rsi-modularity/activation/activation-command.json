@@ -1,0 +1,22 @@
+{
+  "startedAt": "2026-12-03T18:47:05.684490+00:00",
+  "finishedAt": "2026-12-03T18:47:07.054501+00:00",
+  "command": [
+    "pm2",
+    "restart",
+    "ecosystem.config.js",
+    "--only",
+    "ogz-prime-v2",
+    "--update-env"
+  ],
+  "launchEnvironment": {
+    "PATH": "/usr/local/bin:/usr/bin:/bin",
+    "HOME": "/home/linuxuser",
+    "LANG": "C.UTF-8",
+    "LC_ALL": "C.UTF-8",
+    "PM2_HOME": "/home/linuxuser/.pm2"
+  },
+  "sourceCommit": "f6a5552f1895afb99fc338087930654ad4bb47ec",
+  "returnCode": 0,
+  "authority": "Trey explicitly approved restart/reload after completed verified fixes; bot-only activation of the reviewed RSI ownership change."
+}

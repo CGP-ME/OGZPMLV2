@@ -1,0 +1,21 @@
+{
+  "checkedAt": "2026-12-03T18:49:43.789Z",
+  "checks": {
+    "settings": {
+      "revision": 24,
+      "canonicalHash": "9326c48ce3fcf543e0e3e1fc4c4b8fbc2c7e11e072b1081f44fb01ffbc79a56e",
+      "receiptHash": "9326c48ce3fcf543e0e3e1fc4c4b8fbc2c7e11e072b1081f44fb01ffbc79a56e",
+      "matches": true
+    },
+    "internals": {
+      "revision": 15,
+      "canonicalHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf",
+      "receiptHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf",
+      "matches": true
+    }
+  },
+  "botFingerprint": "e49a044156b05b7fbc50eab02d1a00825bf4acc779bfd06dd9d43d3010ff3fb4",
+  "relayOwnerFingerprint": "e49a044156b05b7fbc50eab02d1a00825bf4acc779bfd06dd9d43d3010ff3fb4",
+  "sourceEvidence": "foundation/ConfigLoader.js:2197-2210,2284-2289",
+  "collectorNote": "Python JSON float formatting produced a different internals hash during initial receipt inspection. This data-only comparison uses the same JSON serialization as the production canonical hash; no bot module is imported."
+}

@@ -1,0 +1,353 @@
+{
+  "checkedAt": "2026-12-03T18:50:10.655829+00:00",
+  "logSha256": "6043339c3fbdf86ef7afe3a02a83c69bbe69db4fee7a2b5cc1b308006b2eb741",
+  "checkedCompleteAnalysisTraces": 10,
+  "timeframes": [
+    "1m"
+  ],
+  "mismatches": [],
+  "incompleteTraces": [],
+  "checks": [
+    {
+      "traceId": "candle_1796323680011_x2f8cv",
+      "timeframe": "1m",
+      "consistent": true,
+      "stages": {
+        "ANALYSIS_START": {
+          "symbol": "RIOT",
+          "timeframe": "1m",
+          "action": null,
+          "executionMode": "paper",
+          "persisted": null
+        },
+        "STRATEGY_DECISION": {
+          "symbol": "RIOT",
+          "timeframe": "1m",
+          "action": null,
+          "executionMode": "paper",
+          "persisted": null
+        },
+        "DECISION_AUTOPSY": {
+          "symbol": "RIOT",
+          "timeframe": "1m",
+          "action": "HOLD",
+          "executionMode": "paper",
+          "persisted": true
+        }
+      },
+      "savedDecision": {
+        "symbol": "RIOT",
+        "timeframe": "1m",
+        "executionMode": "paper",
+        "lineSha256": "45321e29c02903090c6cbfb06ce78c572eafb1e057e34ee47f18a48c7346c03b"
+      }
+    },
+    {
+      "traceId": "candle_1796323680053_vfj5xn",
+      "timeframe": "1m",
+      "consistent": true,
+      "stages": {
+        "ANALYSIS_START": {
+          "symbol": "NVDA",
+          "timeframe": "1m",
+          "action": null,
+          "executionMode": "paper",
+          "persisted": null
+        },
+        "STRATEGY_DECISION": {
+          "symbol": "NVDA",
+          "timeframe": "1m",
+          "action": null,
+          "executionMode": "paper",
+          "persisted": null
+        },
+        "DECISION_AUTOPSY": {
+          "symbol": "NVDA",
+          "timeframe": "1m",
+          "action": "HOLD",
+          "executionMode": "paper",
+          "persisted": true
+        }
+      },
+      "savedDecision": {
+        "symbol": "NVDA",
+        "timeframe": "1m",
+        "executionMode": "paper",
+        "lineSha256": "4f3a866b90bc8c1ce67f2ff397f7fd168e2171183c573a1fe1edbb1f41734c73"
+      }
+    },
+    {
+      "traceId": "candle_1796323680083_ykdzwq",
+      "timeframe": "1m",
+      "consistent": true,
+      "stages": {
+        "ANALYSIS_START": {
+          "symbol": "COIN",
+          "timeframe": "1m",
+          "action": null,
+          "executionMode": "paper",
+          "persisted": null
+        },
+        "STRATEGY_DECISION": {
+          "symbol": "COIN",
+          "timeframe": "1m",
+          "action": null,
+          "executionMode": "paper",
+          "persisted": null
+        },
+        "DECISION_AUTOPSY": {
+          "symbol": "COIN",
+          "timeframe": "1m",
+          "action": "HOLD",
+          "executionMode": "paper",
+          "persisted": true
+        }
+      },
+      "savedDecision": {
+        "symbol": "COIN",
+        "timeframe": "1m",
+        "executionMode": "paper",
+        "lineSha256": "e769261c0686ddac3ce69bd0f1f90947d93395ff677da489f8925537fcd1f811"
+      }
+    },
+    {
+      "traceId": "candle_1796323680547_3rvj1u",
+      "timeframe": "1m",
+      "consistent": true,
+      "stages": {
+        "ANALYSIS_START": {
+          "symbol": "TSLA",
+          "timeframe": "1m",
+          "action": null,
+          "executionMode": "paper",
+          "persisted": null
+        },
+        "STRATEGY_DECISION": {
+          "symbol": "TSLA",
+          "timeframe": "1m",
+          "action": null,
+          "executionMode": "paper",
+          "persisted": null
+        },
+        "DECISION_AUTOPSY": {
+          "symbol": "TSLA",
+          "timeframe": "1m",
+          "action": "HOLD",
+          "executionMode": "paper",
+          "persisted": true
+        }
+      },
+      "savedDecision": {
+        "symbol": "TSLA",
+        "timeframe": "1m",
+        "executionMode": "paper",
+        "lineSha256": "306215e5a0224d4f75fdc9f84efd225fe035ef3ab0a3cc47ad3aca01abfc9a5a"
+      }
+    },
+    {
+      "traceId": "candle_1796323680666_cw5tma",
+      "timeframe": "1m",
+      "consistent": true,
+      "stages": {
+        "ANALYSIS_START": {
+          "symbol": "MARA",
+          "timeframe": "1m",
+          "action": null,
+          "executionMode": "paper",
+          "persisted": null
+        },
+        "STRATEGY_DECISION": {
+          "symbol": "MARA",
+          "timeframe": "1m",
+          "action": null,
+          "executionMode": "paper",
+          "persisted": null
+        },
+        "DECISION_AUTOPSY": {
+          "symbol": "MARA",
+          "timeframe": "1m",
+          "action": "HOLD",
+          "executionMode": "paper",
+          "persisted": true
+        }
+      },
+      "savedDecision": {
+        "symbol": "MARA",
+        "timeframe": "1m",
+        "executionMode": "paper",
+        "lineSha256": "4a0567bade12c8b8837a5c2eef869140e3d63be038009651c3304a9f99b23aa9"
+      }
+    },
+    {
+      "traceId": "candle_1796323740097_l9qxnp",
+      "timeframe": "1m",
+      "consistent": true,
+      "stages": {
+        "ANALYSIS_START": {
+          "symbol": "COIN",
+          "timeframe": "1m",
+          "action": null,
+          "executionMode": "paper",
+          "persisted": null
+        },
+        "STRATEGY_DECISION": {
+          "symbol": "COIN",
+          "timeframe": "1m",
+          "action": null,
+          "executionMode": "paper",
+          "persisted": null
+        },
+        "DECISION_AUTOPSY": {
+          "symbol": "COIN",
+          "timeframe": "1m",
+          "action": "HOLD",
+          "executionMode": "paper",
+          "persisted": true
+        }
+      },
+      "savedDecision": {
+        "symbol": "COIN",
+        "timeframe": "1m",
+        "executionMode": "paper",
+        "lineSha256": "01aa3d69d58a62fc20cf6a0060e3467d77dd50fdcfb9d3e18279b933ee0c32f5"
+      }
+    },
+    {
+      "traceId": "candle_1796323740131_rjyfxe",
+      "timeframe": "1m",
+      "consistent": true,
+      "stages": {
+        "ANALYSIS_START": {
+          "symbol": "NVDA",
+          "timeframe": "1m",
+          "action": null,
+          "executionMode": "paper",
+          "persisted": null
+        },
+        "STRATEGY_DECISION": {
+          "symbol": "NVDA",
+          "timeframe": "1m",
+          "action": null,
+          "executionMode": "paper",
+          "persisted": null
+        },
+        "DECISION_AUTOPSY": {
+          "symbol": "NVDA",
+          "timeframe": "1m",
+          "action": "HOLD",
+          "executionMode": "paper",
+          "persisted": true
+        }
+      },
+      "savedDecision": {
+        "symbol": "NVDA",
+        "timeframe": "1m",
+        "executionMode": "paper",
+        "lineSha256": "f133ab8ebebcb33ce24efff9da875bfed03ad778c9c1511dca34a8630c131471"
+      }
+    },
+    {
+      "traceId": "candle_1796323740344_sm08hv",
+      "timeframe": "1m",
+      "consistent": true,
+      "stages": {
+        "ANALYSIS_START": {
+          "symbol": "MARA",
+          "timeframe": "1m",
+          "action": null,
+          "executionMode": "paper",
+          "persisted": null
+        },
+        "STRATEGY_DECISION": {
+          "symbol": "MARA",
+          "timeframe": "1m",
+          "action": null,
+          "executionMode": "paper",
+          "persisted": null
+        },
+        "DECISION_AUTOPSY": {
+          "symbol": "MARA",
+          "timeframe": "1m",
+          "action": "HOLD",
+          "executionMode": "paper",
+          "persisted": true
+        }
+      },
+      "savedDecision": {
+        "symbol": "MARA",
+        "timeframe": "1m",
+        "executionMode": "paper",
+        "lineSha256": "cb389e74e269035a47a2c340bd837ec120f15e3b52e52508a4aba8cacb0b1756"
+      }
+    },
+    {
+      "traceId": "candle_1796323740369_gunh7h",
+      "timeframe": "1m",
+      "consistent": true,
+      "stages": {
+        "ANALYSIS_START": {
+          "symbol": "TSLA",
+          "timeframe": "1m",
+          "action": null,
+          "executionMode": "paper",
+          "persisted": null
+        },
+        "STRATEGY_DECISION": {
+          "symbol": "TSLA",
+          "timeframe": "1m",
+          "action": null,
+          "executionMode": "paper",
+          "persisted": null
+        },
+        "DECISION_AUTOPSY": {
+          "symbol": "TSLA",
+          "timeframe": "1m",
+          "action": "HOLD",
+          "executionMode": "paper",
+          "persisted": true
+        }
+      },
+      "savedDecision": {
+        "symbol": "TSLA",
+        "timeframe": "1m",
+        "executionMode": "paper",
+        "lineSha256": "b689f443ceb4f6b545da4b26d5b505a6b45df4066270c51cf3a5fd236605be68"
+      }
+    },
+    {
+      "traceId": "candle_1796323740403_b05hnn",
+      "timeframe": "1m",
+      "consistent": true,
+      "stages": {
+        "ANALYSIS_START": {
+          "symbol": "RIOT",
+          "timeframe": "1m",
+          "action": null,
+          "executionMode": "paper",
+          "persisted": null
+        },
+        "STRATEGY_DECISION": {
+          "symbol": "RIOT",
+          "timeframe": "1m",
+          "action": null,
+          "executionMode": "paper",
+          "persisted": null
+        },
+        "DECISION_AUTOPSY": {
+          "symbol": "RIOT",
+          "timeframe": "1m",
+          "action": "HOLD",
+          "executionMode": "paper",
+          "persisted": true
+        }
+      },
+      "savedDecision": {
+        "symbol": "RIOT",
+        "timeframe": "1m",
+        "executionMode": "paper",
+        "lineSha256": "ce651af67ed10d63f5c393e69be93a9a62efb1c5802deaf3b0f60f9720075cc7"
+      }
+    }
+  ],
+  "limit": "Natural fixed paper observation. The two reviewed notification fields and saved evaluation are compared to ANALYSIS_START; execution handoff is retained separately because an exit can belong to another timeframe. Not all timeframes, strategies, fills or exit-only cases."
+}
