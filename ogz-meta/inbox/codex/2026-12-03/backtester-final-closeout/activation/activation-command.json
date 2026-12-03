@@ -1,0 +1,21 @@
+{
+  "startedAt": "2026-12-03T15:32:43.445647+00:00",
+  "completedAt": "2026-12-03T15:32:45.208831+00:00",
+  "command": [
+    "pm2",
+    "restart",
+    "ecosystem.config.js",
+    "--update-env"
+  ],
+  "environmentSource": "config/internals.json deployment.pm2.launchEnvironment plus services.supervisor.pm2Home",
+  "targets": [
+    "ogz-websocket",
+    "ogz-stripe",
+    "ogz-prime-v2",
+    "ogz-supervisor"
+  ],
+  "exitCode": 0,
+  "sourceHead": "8f1aa7bfdfd626169b41028d2d43ea3aadd32bad",
+  "sourceIdentity": "working-build/fixtures/source-manifest.json plus documented changelog-only difference",
+  "outputSha256": "b262bd691a89c7018ae98a31e745fc21378746bcc0fbdb7f2de8f22e88ec5216"
+}

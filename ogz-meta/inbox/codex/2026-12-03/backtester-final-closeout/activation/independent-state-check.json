@@ -1,0 +1,107 @@
+{
+  "stateFiles": [
+    {
+      "name": "before-state.json",
+      "sha256": "4adb0507778b7e08517a5153840a4675375c32c81fbe692304af5252211559ad"
+    },
+    {
+      "name": "after-state.json",
+      "sha256": "a25b3e01e2cda4e206ae836cbfae841eb74da7c3b3ada8012ca1f88bb19ce917"
+    },
+    {
+      "name": "final-state.json",
+      "sha256": "9576fa48c3f901db3a566f5c43e6e516e9f54c7f539dcc751c26add05ec8ce4b"
+    }
+  ],
+  "checks": {
+    "immediateAfter": {
+      "priorPositions": [
+        {
+          "symbol": "MARA",
+          "location": "active",
+          "present": true,
+          "comparedFields": [
+            "symbol",
+            "direction",
+            "entryPrice",
+            "entryTime",
+            "entryOrderQuantity",
+            "entryOrderQuantityUnit",
+            "executionMode",
+            "brokerId",
+            "accountId",
+            "frozenExitPolicy"
+          ],
+          "changedComparedFields": [],
+          "accountScopeSame": true
+        },
+        {
+          "symbol": "RIOT",
+          "location": "active",
+          "present": true,
+          "comparedFields": [
+            "symbol",
+            "direction",
+            "entryPrice",
+            "entryTime",
+            "entryOrderQuantity",
+            "entryOrderQuantityUnit",
+            "executionMode",
+            "brokerId",
+            "accountId",
+            "frozenExitPolicy"
+          ],
+          "changedComparedFields": [],
+          "accountScopeSame": true
+        }
+      ],
+      "priorClosedRowsMissingOrChanged": 0,
+      "closedCount": 1441,
+      "activeCount": 2,
+      "symbolHaltCount": 0,
+      "pauseReason": null
+    },
+    "final": {
+      "priorPositions": [
+        {
+          "symbol": "MARA",
+          "location": "closed",
+          "present": true,
+          "comparedFields": [
+            "symbol",
+            "direction",
+            "entryPrice",
+            "executionMode"
+          ],
+          "changedComparedFields": [],
+          "accountScopeSame": null
+        },
+        {
+          "symbol": "RIOT",
+          "location": "active",
+          "present": true,
+          "comparedFields": [
+            "symbol",
+            "direction",
+            "entryPrice",
+            "entryTime",
+            "entryOrderQuantity",
+            "entryOrderQuantityUnit",
+            "executionMode",
+            "brokerId",
+            "accountId",
+            "frozenExitPolicy"
+          ],
+          "changedComparedFields": [],
+          "accountScopeSame": true
+        }
+      ],
+      "priorClosedRowsMissingOrChanged": 0,
+      "closedCount": 1442,
+      "activeCount": 3,
+      "symbolHaltCount": 0,
+      "pauseReason": null
+    }
+  },
+  "collectorCorrection": "Initial reviewer lookup used id/orderId for closed records and falsely marked original MARA absent. Actual closed-row schema uses tradeId; this corrected check matches that producer field. Closed rows carry a smaller field set, so account/frozen-policy equality is checked only while a position is active. No source or runtime mutation occurred."
+}

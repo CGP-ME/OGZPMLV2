@@ -1,0 +1,28 @@
+{
+  "observedAt": "2026-12-03T15:37:21.291Z",
+  "algorithmSource": "foundation/ConfigLoader.js:2197-2210",
+  "files": [
+    {
+      "file": "config/settings.json",
+      "revision": 24,
+      "fileSha256": "11875cd14de6437a245fa9d4bbe00932b6dd2f8707644b181c0dbd75bf8c7d89",
+      "canonicalSha256": "9326c48ce3fcf543e0e3e1fc4c4b8fbc2c7e11e072b1081f44fb01ffbc79a56e",
+      "matchesEveryBotOwnerReceipt": true
+    },
+    {
+      "file": "config/internals.json",
+      "revision": 15,
+      "fileSha256": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+      "canonicalSha256": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf",
+      "matchesEveryBotOwnerReceipt": true
+    }
+  ],
+  "proofFingerprints": [
+    "e49a044156b05b7fbc50eab02d1a00825bf4acc779bfd06dd9d43d3010ff3fb4"
+  ],
+  "ownerFingerprints": [
+    "e49a044156b05b7fbc50eab02d1a00825bf4acc779bfd06dd9d43d3010ff3fb4"
+  ],
+  "botAndRelayFingerprintMatch": true,
+  "scope": "Pure built-in file reader; no application module import, connection, configuration or runtime mutation. Relay receipt is bot-owned; other role-specific fingerprints were not captured."
+}

@@ -1,0 +1,174 @@
+{
+  "restoredPositionScopeComparison": [
+    {
+      "tradeId": "SIM_1796311203737_q2a57q",
+      "symbol": "MARA",
+      "checkedScopeFields": [
+        "accountId",
+        "accountIdSource",
+        "brokerId",
+        "assetClass",
+        "executionMode",
+        "timeframe",
+        "scopeKey",
+        "scopeKeyVersion"
+      ],
+      "changedFields": []
+    },
+    {
+      "tradeId": "SIM_1796311620712_rwsxvb",
+      "symbol": "RIOT",
+      "checkedScopeFields": [
+        "accountId",
+        "accountIdSource",
+        "brokerId",
+        "assetClass",
+        "executionMode",
+        "timeframe",
+        "scopeKey",
+        "scopeKeyVersion"
+      ],
+      "changedFields": []
+    }
+  ],
+  "originalJournalFiles": 2308,
+  "originalAppendOnlyJsonlFiles": 46,
+  "allOriginalAppendOnlyJsonlPrefixesPreserved": true,
+  "allOriginalPathsPresent": true,
+  "mutableReplayFiles": [
+    {
+      "filename": "SIM_1796311020707_2fwj2a.json",
+      "pathSha256": "55e3efb6ba4fad9db16bfdbb187b62c633b506932a209ce1f2870bbb6c77e082",
+      "hasEntryAndExit": true,
+      "postExit": {
+        "complete": false,
+        "requestedCandles": 30,
+        "capturedCandles": 18
+      },
+      "postExitCandleArrayLength": 18
+    },
+    {
+      "filename": "SIM_1796309103407_3mj0s2.json",
+      "pathSha256": "5c44c24bd84f2fcf9d4e1649437ba8b3f5eb33c0bca2101a0dcc99465f4cfb93",
+      "hasEntryAndExit": true,
+      "postExit": {
+        "complete": false,
+        "requestedCandles": 30,
+        "capturedCandles": 9
+      },
+      "postExitCandleArrayLength": 9
+    },
+    {
+      "filename": "SIM_1796311080520_ar9g6i.json",
+      "pathSha256": "9714fbba0b12c5c51f884497758668dd40641acc54fc55fc4b006b239bc692d7",
+      "hasEntryAndExit": true,
+      "postExit": {
+        "complete": false,
+        "requestedCandles": 30,
+        "capturedCandles": 16
+      },
+      "postExitCandleArrayLength": 16
+    },
+    {
+      "filename": "SIM_1796240101279_bu6zd7.json",
+      "pathSha256": "275d31ec1aa714317d263638f6e7b3f74972e679851dd7b2dc93b3e8ca475eab",
+      "hasEntryAndExit": true,
+      "postExit": {
+        "complete": true,
+        "requestedCandles": 30,
+        "capturedCandles": 30
+      },
+      "postExitCandleArrayLength": 30
+    },
+    {
+      "filename": "SIM_1796240401128_fw0g86.json",
+      "pathSha256": "26ddb449a2621cc22f0ffb2ce347249c918b61be83db8d631e05c53cd24ae684",
+      "hasEntryAndExit": true,
+      "postExit": {
+        "complete": false,
+        "requestedCandles": 30,
+        "capturedCandles": 24
+      },
+      "postExitCandleArrayLength": 24
+    },
+    {
+      "filename": "SIM_1796308503144_5jcbpi.json",
+      "pathSha256": "512f2fb56d40a713235d69cdb995db470d7908fd206045472f6b52ecceca9cfa",
+      "hasEntryAndExit": true,
+      "postExit": {
+        "complete": false,
+        "requestedCandles": 30,
+        "capturedCandles": 11
+      },
+      "postExitCandleArrayLength": 11
+    },
+    {
+      "filename": "SIM_1796309403567_pvobx6.json",
+      "pathSha256": "fd1c530b1dbb0ef1c423550d89589a087a3feb418cc0ef64eac8532c675f6461",
+      "hasEntryAndExit": true,
+      "postExit": {
+        "complete": false,
+        "requestedCandles": 30,
+        "capturedCandles": 8
+      },
+      "postExitCandleArrayLength": 8
+    },
+    {
+      "filename": "SIM_1796309703403_uqyx3o.json",
+      "pathSha256": "a5d7c1a985bade6e4bcd728401f4665554e31f25cc354b3eba2aa690092d59e7",
+      "hasEntryAndExit": true,
+      "postExit": {
+        "complete": false,
+        "requestedCandles": 30,
+        "capturedCandles": 7
+      },
+      "postExitCandleArrayLength": 7
+    },
+    {
+      "filename": "SIM_1796238301784_0r7pi3.json",
+      "pathSha256": "de7edc5800277c16a72a15c68e283a1862368dec4a957cdeee7c8b1fcd2494fa",
+      "hasEntryAndExit": true,
+      "postExit": {
+        "complete": false,
+        "requestedCandles": 30,
+        "capturedCandles": 24
+      },
+      "postExitCandleArrayLength": 24
+    },
+    {
+      "filename": "SIM_1796242201528_mv7pyk.json",
+      "pathSha256": "c3b46cd9efe442ab1a983bbcf5babae7f5f975dcb32a7e47af1ebdf3a1abc6b4",
+      "hasEntryAndExit": true,
+      "postExit": {
+        "complete": false,
+        "requestedCandles": 30,
+        "capturedCandles": 21
+      },
+      "postExitCandleArrayLength": 21
+    },
+    {
+      "filename": "SIM_1796243101254_dq6o02.json",
+      "pathSha256": "c345dbedf0be3c9519e6c1daf21c4e852de7d7553161feb22efd37a845b2e136",
+      "hasEntryAndExit": true,
+      "postExit": {
+        "complete": false,
+        "requestedCandles": 30,
+        "capturedCandles": 14
+      },
+      "postExitCandleArrayLength": 14
+    },
+    {
+      "filename": "SIM_1796311204254_ge9zsm.json",
+      "pathSha256": "aa98a25edc6542d01f182e28835209beca07ab9ae25aa13e2f7868dff41b0e1e",
+      "hasEntryAndExit": true,
+      "postExit": {
+        "complete": false,
+        "requestedCandles": 30,
+        "capturedCandles": 1
+      },
+      "postExitCandleArrayLength": 1
+    }
+  ],
+  "mutableReplayOwner": "core/TradeReplayCapture.js:352-389 resumes recorded post-exit capture and rewrites its existing replay JSON",
+  "limit": "Before/after byte preservation is established immediately after reload. Later mutable replay contents are identified and classified; no claim that entire replay JSON files remain byte-identical while recording continues."
+}

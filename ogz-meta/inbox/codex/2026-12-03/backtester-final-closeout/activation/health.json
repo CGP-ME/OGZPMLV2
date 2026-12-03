@@ -1,0 +1,21 @@
+{
+  "checkedAt": "2026-12-03T15:33:45.724621+00:00",
+  "url": "http://127.0.0.1:3010/api/health",
+  "status": 200,
+  "cacheControl": "no-store",
+  "body": {
+    "status": "healthy",
+    "uptime": 61.406333635,
+    "memory": {
+      "rss": 107683840,
+      "heapTotal": 32370688,
+      "heapUsed": 17951328,
+      "external": 2698296,
+      "arrayBuffers": 253380
+    },
+    "websockets": {
+      "connections": 1
+    },
+    "timestamp": 1796312025722
+  }
+}

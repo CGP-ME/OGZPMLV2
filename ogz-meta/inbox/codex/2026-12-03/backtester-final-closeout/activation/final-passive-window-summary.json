@@ -1,0 +1,466 @@
+{
+  "observedAt": "2026-12-03T15:37:36.378439+00:00",
+  "inputs": [
+    {
+      "role": "bot",
+      "path": "ogz-meta/inbox/codex/2026-12-03/backtester-final-closeout/activation/private/final-ogz-prime-v2-stdout.log",
+      "bytes": 2168901,
+      "lines": 8625,
+      "sha256": "c14d40fb4c5dbd2307dc195cd954cec05dadd4328416a618b47f67d93752333d"
+    },
+    {
+      "role": "relay",
+      "path": "ogz-meta/inbox/codex/2026-12-03/backtester-final-closeout/activation/private/final-ogz-websocket-stdout.log",
+      "bytes": 4954,
+      "lines": 136,
+      "sha256": "4c45d3247309ebfeea61e74aadec7873346753a33fe9b9b0d6be6167dd56ddf7"
+    }
+  ],
+  "botConfigurationProofs": [
+    {
+      "role": "bot",
+      "line": 178,
+      "byteOffset": 7068,
+      "lineSha256": "dec6df66cfb41ed05057c759224af0694214acfa673fed8e79660eacba9dccef",
+      "timestamp": "2026-12-03T15:32:47.352Z",
+      "configFingerprint": "e49a044156b05b7fbc50eab02d1a00825bf4acc779bfd06dd9d43d3010ff3fb4",
+      "mode": {
+        "execution": {
+          "value": "paper",
+          "source": "config:settings.json:launchProfiles.paper.mode"
+        },
+        "liveTrading": {
+          "value": false,
+          "source": "derived:mode.liveTrading"
+        },
+        "paperTrading": {
+          "value": true,
+          "source": "derived:mode.paperTrading"
+        },
+        "backtest": {
+          "value": false,
+          "source": "derived:mode.backtest"
+        }
+      },
+      "broker": {
+        "id": {
+          "value": "alpaca",
+          "source": "config:settings.json:execution"
+        },
+        "assetClass": {
+          "value": "stocks",
+          "source": "config:settings.json:execution"
+        },
+        "tradingPair": {
+          "value": "TSLA",
+          "source": "config:settings.json:execution"
+        },
+        "symbols": {
+          "value": [
+            "TSLA",
+            "NVDA",
+            "COIN",
+            "MARA",
+            "RIOT"
+          ],
+          "source": "config:settings.json:execution"
+        },
+        "candleTimeframe": {
+          "value": "15m",
+          "source": "config:settings.json:execution"
+        },
+        "alpacaMode": {
+          "value": "paper",
+          "source": "derived:launchProfiles.paper.mode"
+        }
+      },
+      "ttpEnabled": {
+        "value": false,
+        "source": "config:settings.json:launchProfiles.paper.venueGuards.ttp.enabled"
+      }
+    }
+  ],
+  "relayConfigurationOwners": [
+    {
+      "role": "relay",
+      "line": 11,
+      "byteOffset": 467,
+      "lineSha256": "9c39b22f7386aa7eb4f20160e00f2e6cc244610f0785fa1a788177d2f4bc7e59",
+      "ownerId": "client_1796311967805_lrmcln3y3",
+      "configuration": {
+        "fingerprint": "e49a044156b05b7fbc50eab02d1a00825bf4acc779bfd06dd9d43d3010ff3fb4",
+        "role": "bot",
+        "settings": 24,
+        "internals": 15,
+        "settingsHash": "9326c48ce3fcf543e0e3e1fc4c4b8fbc2c7e11e072b1081f44fb01ffbc79a56e",
+        "internalsHash": "e83b5126028d7958b061b065ae3e1417951099c7ceb9c6876e9a2351dd4719bf"
+      }
+    }
+  ],
+  "traceCounts": {
+    "EXIT_ONLY_START": 46,
+    "DECISION_AUTOPSY": 70,
+    "CANDLE_ACCEPTED": 2154,
+    "BOOT_REST_HYDRATION_CANDLE": 2100,
+    "LAST_PRICE_INFLUENCE": 89,
+    "REST_HYDRATION_COMPLETE": 1,
+    "CANDLE_INGRESS": 54,
+    "CANDLE_NORMALIZED": 54,
+    "CANDLE_PROCESSOR_RECEIVED": 54,
+    "TRADING_CYCLE_TRIGGER": 24,
+    "ANALYSIS_START": 24,
+    "STRATEGY_DECISION": 24,
+    "DECISION_SKIP": 21,
+    "EXECUTE_HANDOFF": 3,
+    "ORDER_EXECUTE_START": 3,
+    "ORDER_PLAN": 2,
+    "EVAL_RULE_CHECK": 2,
+    "STATE_MUTATION": 3,
+    "EXECUTE_RETURN": 3,
+    "CANDLE_OBSERVATION_ONLY": 10,
+    "GAP_BACKFILL_COMPLETED": 1
+  },
+  "nativeReceiveCounts": [
+    {
+      "symbol": "COIN",
+      "timeframe": "15m",
+      "sourceEventKind": "alpaca_rest_refresh_trigger",
+      "sourceEventStatus": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "1d",
+      "sourceEventKind": "alpaca_rest_refresh_trigger",
+      "sourceEventStatus": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "1h",
+      "sourceEventKind": "alpaca_rest_refresh_trigger",
+      "sourceEventStatus": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "1m",
+      "sourceEventKind": "alpaca_minute_bar",
+      "sourceEventStatus": "on_time",
+      "count": 4
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "30m",
+      "sourceEventKind": "alpaca_rest_refresh_trigger",
+      "sourceEventStatus": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "4h",
+      "sourceEventKind": "alpaca_rest_refresh_trigger",
+      "sourceEventStatus": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "COIN",
+      "timeframe": "5m",
+      "sourceEventKind": "alpaca_rest_refresh_trigger",
+      "sourceEventStatus": "on_time",
+      "count": 2
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "15m",
+      "sourceEventKind": "alpaca_rest_refresh_trigger",
+      "sourceEventStatus": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "1d",
+      "sourceEventKind": "alpaca_rest_refresh_trigger",
+      "sourceEventStatus": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "1h",
+      "sourceEventKind": "alpaca_rest_refresh_trigger",
+      "sourceEventStatus": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "1m",
+      "sourceEventKind": "alpaca_minute_bar",
+      "sourceEventStatus": "on_time",
+      "count": 3
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "30m",
+      "sourceEventKind": "alpaca_rest_refresh_trigger",
+      "sourceEventStatus": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "4h",
+      "sourceEventKind": "alpaca_rest_refresh_trigger",
+      "sourceEventStatus": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "MARA",
+      "timeframe": "5m",
+      "sourceEventKind": "alpaca_rest_refresh_trigger",
+      "sourceEventStatus": "on_time",
+      "count": 2
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "15m",
+      "sourceEventKind": "alpaca_rest_refresh_trigger",
+      "sourceEventStatus": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "1d",
+      "sourceEventKind": "alpaca_rest_refresh_trigger",
+      "sourceEventStatus": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "1h",
+      "sourceEventKind": "alpaca_rest_refresh_trigger",
+      "sourceEventStatus": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "1m",
+      "sourceEventKind": "alpaca_minute_bar",
+      "sourceEventStatus": "on_time",
+      "count": 4
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "30m",
+      "sourceEventKind": "alpaca_rest_refresh_trigger",
+      "sourceEventStatus": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "4h",
+      "sourceEventKind": "alpaca_rest_refresh_trigger",
+      "sourceEventStatus": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "5m",
+      "sourceEventKind": "alpaca_rest_refresh_trigger",
+      "sourceEventStatus": "on_time",
+      "count": 2
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "15m",
+      "sourceEventKind": "alpaca_rest_refresh_trigger",
+      "sourceEventStatus": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "1d",
+      "sourceEventKind": "alpaca_rest_refresh_trigger",
+      "sourceEventStatus": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "1h",
+      "sourceEventKind": "alpaca_rest_refresh_trigger",
+      "sourceEventStatus": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "1m",
+      "sourceEventKind": "alpaca_minute_bar",
+      "sourceEventStatus": "on_time",
+      "count": 4
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "30m",
+      "sourceEventKind": "alpaca_rest_refresh_trigger",
+      "sourceEventStatus": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "4h",
+      "sourceEventKind": "alpaca_rest_refresh_trigger",
+      "sourceEventStatus": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "RIOT",
+      "timeframe": "5m",
+      "sourceEventKind": "alpaca_rest_refresh_trigger",
+      "sourceEventStatus": "on_time",
+      "count": 2
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "15m",
+      "sourceEventKind": "alpaca_rest_refresh_trigger",
+      "sourceEventStatus": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "1d",
+      "sourceEventKind": "alpaca_rest_refresh_trigger",
+      "sourceEventStatus": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "1h",
+      "sourceEventKind": "alpaca_rest_refresh_trigger",
+      "sourceEventStatus": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "1m",
+      "sourceEventKind": "alpaca_minute_bar",
+      "sourceEventStatus": "on_time",
+      "count": 4
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "30m",
+      "sourceEventKind": "alpaca_rest_refresh_trigger",
+      "sourceEventStatus": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "4h",
+      "sourceEventKind": "alpaca_rest_refresh_trigger",
+      "sourceEventStatus": "on_time",
+      "count": 1
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "5m",
+      "sourceEventKind": "alpaca_rest_refresh_trigger",
+      "sourceEventStatus": "on_time",
+      "count": 2
+    }
+  ],
+  "hydration": [
+    {
+      "role": "bot",
+      "line": 6824,
+      "byteOffset": 1877178,
+      "lineSha256": "88250107a05a10af236fa6f3016c2f7226b39df76de328876dfcb7bcc88da506",
+      "status": "ready",
+      "hydratedCount": 35,
+      "unavailableCount": 0,
+      "recoveryPendingCount": 0
+    }
+  ],
+  "websocketConnectionMarkers": {
+    "[WebSocketManager] Dashboard WebSocket connected": 1,
+    "[StateManager] Dashboard WebSocket connected": 1,
+    "[WS] Trading bot identified": 1
+  },
+  "executionReturns": [
+    {
+      "role": "bot",
+      "line": 7143,
+      "byteOffset": 1911887,
+      "lineSha256": "7baf798151bcd4f2679b4e95359ed8e5212cc60890c1ce8b7b2eddba0d1f6f80",
+      "afterBotProof": true,
+      "symbol": "COIN",
+      "action": "BUY",
+      "success": true,
+      "reason": null,
+      "orderAccepted": true,
+      "stateMutationSucceeded": true,
+      "executionMode": "paper"
+    },
+    {
+      "role": "bot",
+      "line": 7816,
+      "byteOffset": 2054279,
+      "lineSha256": "410d8f63f94e3e9c868f45dc64bd3b3791b98e4eb59df936de0483a328ad0f4c",
+      "afterBotProof": true,
+      "symbol": "MARA",
+      "action": "COVER",
+      "success": true,
+      "reason": null,
+      "orderAccepted": true,
+      "stateMutationSucceeded": true,
+      "executionMode": "paper"
+    },
+    {
+      "role": "bot",
+      "line": 8174,
+      "byteOffset": 2099007,
+      "lineSha256": "7829bf9f75228d15c398e50129a47b594ca5087e93b46db9ca7e5bdf04f13520",
+      "afterBotProof": true,
+      "symbol": "MARA",
+      "action": "SELL_SHORT",
+      "success": true,
+      "reason": null,
+      "orderAccepted": true,
+      "stateMutationSucceeded": true,
+      "executionMode": "paper"
+    }
+  ],
+  "parseErrors": [],
+  "botTraceCountsBeforeConfigurationProof": {
+    "EXIT_ONLY_START": 2,
+    "DECISION_AUTOPSY": 2
+  },
+  "botTraceCountsAfterConfigurationProof": {
+    "CANDLE_ACCEPTED": 2154,
+    "BOOT_REST_HYDRATION_CANDLE": 2100,
+    "LAST_PRICE_INFLUENCE": 89,
+    "REST_HYDRATION_COMPLETE": 1,
+    "CANDLE_INGRESS": 54,
+    "CANDLE_NORMALIZED": 54,
+    "CANDLE_PROCESSOR_RECEIVED": 54,
+    "TRADING_CYCLE_TRIGGER": 24,
+    "ANALYSIS_START": 24,
+    "STRATEGY_DECISION": 24,
+    "DECISION_SKIP": 21,
+    "DECISION_AUTOPSY": 68,
+    "EXECUTE_HANDOFF": 3,
+    "ORDER_EXECUTE_START": 3,
+    "ORDER_PLAN": 2,
+    "EVAL_RULE_CHECK": 2,
+    "STATE_MUTATION": 3,
+    "EXECUTE_RETURN": 3,
+    "CANDLE_OBSERVATION_ONLY": 10,
+    "EXIT_ONLY_START": 44,
+    "GAP_BACKFILL_COMPLETED": 1
+  },
+  "limits": [
+    "Parent owns source-log offsets, capture times and process attribution; this parser reads those fixed captures only.",
+    "Window totals may include the prior process; bot event counts are also split around its first captured configuration proof.",
+    "Relay configuration is the bot owner receipt, not independent full snapshots for every process role.",
+    "Native receive counts include forming updates; they do not count completed bars or fills.",
+    "Absent markers and parse errors remain visible; this collector does not assign a pass verdict."
+  ]
+}

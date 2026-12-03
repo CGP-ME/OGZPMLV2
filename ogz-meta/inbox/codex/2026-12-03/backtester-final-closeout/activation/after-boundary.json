@@ -1,0 +1,188 @@
+{
+  "capturedAt": "2026-12-03T15:32:56.316507+00:00",
+  "head": "8f1aa7bfdfd626169b41028d2d43ea3aadd32bad",
+  "processes": [
+    {
+      "name": "ogz-supervisor",
+      "pid": 702353,
+      "status": "online",
+      "startedAt": 1796311964428,
+      "restarts": 1,
+      "cwd": "/opt/ogzprime/OGZPMLV2",
+      "script": "/opt/ogzprime/OGZPMLV2/scripts/supervisor-daemon.js",
+      "canonicalEnvironmentMatches": true,
+      "canonicalEnvironment": {
+        "PATH": "/usr/local/bin:/usr/bin:/bin",
+        "HOME": "/home/linuxuser",
+        "LANG": "C.UTF-8",
+        "LC_ALL": "C.UTF-8",
+        "PM2_HOME": "/home/linuxuser/.pm2",
+        "NODE_ENV": "production"
+      },
+      "alternateOverrideKeys": [],
+      "registeredEnvironmentKeys": [
+        "HOME",
+        "LANG",
+        "LC_ALL",
+        "NODE_ENV",
+        "PATH",
+        "PM2_HOME"
+      ]
+    },
+    {
+      "name": "ogz-websocket",
+      "pid": 702342,
+      "status": "online",
+      "startedAt": 1796311964225,
+      "restarts": 1,
+      "cwd": "/opt/ogzprime/OGZPMLV2",
+      "script": "/opt/ogzprime/OGZPMLV2/ogzprime-ssl-server.js",
+      "canonicalEnvironmentMatches": true,
+      "canonicalEnvironment": {
+        "PATH": "/usr/local/bin:/usr/bin:/bin",
+        "HOME": "/home/linuxuser",
+        "LANG": "C.UTF-8",
+        "LC_ALL": "C.UTF-8",
+        "PM2_HOME": "/home/linuxuser/.pm2",
+        "NODE_ENV": "production"
+      },
+      "alternateOverrideKeys": [],
+      "registeredEnvironmentKeys": [
+        "HOME",
+        "LANG",
+        "LC_ALL",
+        "NODE_ENV",
+        "PATH",
+        "PM2_HOME"
+      ]
+    },
+    {
+      "name": "ogz-stripe",
+      "pid": 702351,
+      "status": "online",
+      "startedAt": 1796311964395,
+      "restarts": 1,
+      "cwd": "/opt/ogzprime/OGZPMLV2",
+      "script": "/opt/ogzprime/OGZPMLV2/public/stripe-checkout.js",
+      "canonicalEnvironmentMatches": true,
+      "canonicalEnvironment": {
+        "PATH": "/usr/local/bin:/usr/bin:/bin",
+        "HOME": "/home/linuxuser",
+        "LANG": "C.UTF-8",
+        "LC_ALL": "C.UTF-8",
+        "PM2_HOME": "/home/linuxuser/.pm2",
+        "NODE_ENV": "production"
+      },
+      "alternateOverrideKeys": [],
+      "registeredEnvironmentKeys": [
+        "HOME",
+        "LANG",
+        "LC_ALL",
+        "NODE_ENV",
+        "PATH",
+        "PM2_HOME"
+      ]
+    },
+    {
+      "name": "ogz-prime-v2",
+      "pid": 702391,
+      "status": "online",
+      "startedAt": 1796311965159,
+      "restarts": 1,
+      "cwd": "/opt/ogzprime/OGZPMLV2",
+      "script": "/opt/ogzprime/OGZPMLV2/run-empire-v2.js",
+      "canonicalEnvironmentMatches": true,
+      "canonicalEnvironment": {
+        "PATH": "/usr/local/bin:/usr/bin:/bin",
+        "HOME": "/home/linuxuser",
+        "LANG": "C.UTF-8",
+        "LC_ALL": "C.UTF-8",
+        "PM2_HOME": "/home/linuxuser/.pm2",
+        "NODE_ENV": "production",
+        "PROFILE": "paper"
+      },
+      "alternateOverrideKeys": [],
+      "registeredEnvironmentKeys": [
+        "HOME",
+        "LANG",
+        "LC_ALL",
+        "NODE_ENV",
+        "PATH",
+        "PM2_HOME",
+        "PROFILE"
+      ]
+    }
+  ],
+  "sourceHashesChecked": 853,
+  "sourceDifferences": [
+    "CHANGELOG.md"
+  ],
+  "configurationFiles": {
+    "config/settings.json": "11875cd14de6437a245fa9d4bbe00932b6dd2f8707644b181c0dbd75bf8c7d89",
+    "config/internals.json": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b"
+  },
+  "dotenv": {
+    "path": "/opt/ogzprime/OGZPMLV2/.env",
+    "mode": "0o600",
+    "mtimeNs": 1794259694000000000
+  },
+  "positions": [
+    {
+      "id": "SIM_1796311203737_q2a57q",
+      "symbol": "MARA",
+      "direction": "short",
+      "entryPrice": 5.897050000000001,
+      "entryTime": 1796311203737,
+      "entryOrderQuantity": 18,
+      "entryOrderQuantityUnit": "shares",
+      "remainingOrderQuantity": 18,
+      "executionMode": "paper"
+    },
+    {
+      "id": "SIM_1796311620712_rwsxvb",
+      "symbol": "RIOT",
+      "direction": "long",
+      "entryPrice": 20.550269999999998,
+      "entryTime": 1796311620712,
+      "entryOrderQuantity": 15,
+      "entryOrderQuantityUnit": "shares",
+      "remainingOrderQuantity": 15,
+      "executionMode": "paper"
+    }
+  ],
+  "closedTrades": 1441,
+  "symbolHaltCount": 0,
+  "pauseReason": null,
+  "transition": {
+    "state": "TARGET_ACTIVATED",
+    "freezeNewEntries": false,
+    "activeSession": "stocks"
+  },
+  "preservation": {
+    "positions": [
+      {
+        "symbol": "MARA",
+        "id": "SIM_1796311203737_q2a57q",
+        "stillOpen": true,
+        "closedRecordPresent": false,
+        "changedImmutableFields": []
+      },
+      {
+        "symbol": "RIOT",
+        "id": "SIM_1796311620712_rwsxvb",
+        "stillOpen": true,
+        "closedRecordPresent": false,
+        "changedImmutableFields": []
+      }
+    ],
+    "completePriorClosedRowsPreserved": true,
+    "closedRowsBefore": 1441,
+    "closedRowsAfter": 1441,
+    "journalFilesBefore": 2308,
+    "preservedJournalPrefixes": 2308,
+    "missingJournalPaths": [],
+    "changedJournalPrefixes": [],
+    "symbolHaltsUnchanged": true,
+    "dotenvUnchanged": true
+  }
+}
