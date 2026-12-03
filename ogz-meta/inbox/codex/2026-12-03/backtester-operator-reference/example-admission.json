@@ -1,0 +1,101 @@
+{
+  "checkedAtUTC": "2026-12-03T17:41:39.139806+00:00",
+  "head": "7d27c4c11680474201bec9028826e914920c13b8",
+  "boundary": "Documentation example input admission only; no trading replay, optimization, configuration edit or runtime activation. Source includes the separately recorded inherited working edits.",
+  "commands": {
+    "dataPreparation": "Exact Python block from backtester/README.md executed successfully",
+    "dryRun": "python3 scripts/test-isolated.py -- python3 -c <temporary plan/data files from stdin; tools/backtest-matrix.py --plan <file> --data <file> --dry-run>"
+  },
+  "exitCode": 0,
+  "sourceSha256": {
+    "tools/backtest-matrix.py": "f35a791bfae7dd9e667c32da0a98e9304f28579cefe1fd0f915acae157b2f5a8",
+    "tools/matrix-sweep.js": "a3a2b0db8f2791851a8322a61587865708c6c3c7bcc2f7a1bc017336517e91a9",
+    "tools/parallel-backtest.js": "5a5562b31402da052699515575ecdae0f2b65f17be90231fa6e26cc3b8cd965b",
+    "tools/single-backtest.js": "70330b0565221ac268e2072f02ccf9f0f1753cffc40f5a5aed5dda2a28e5c494",
+    "config/settings.json": "11875cd14de6437a245fa9d4bbe00932b6dd2f8707644b181c0dbd75bf8c7d89",
+    "config/internals.json": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+    "backtester/README.md": "cf82cfd4cc076117bc95f57a3a8348645102605c40f6f0b461fc046de8a4fcef",
+    "backtester/confidence-example.json": "32c17a2b24e47ae6b63750d68a40aa939e6121cc3ba5f9a4510197430b03c1c5"
+  },
+  "inputSource": {
+    "path": "tuning/alpaca-tsla-15m-2y.json",
+    "sha256": "1bf200ffa744984209415b67b4e141e7443b8f5863bdad2efbfbc7b1a328797e",
+    "nativeCandles": 14214
+  },
+  "dryRun": {
+    "cells": [
+      {
+        "id": "5abba2c140564ada",
+        "confidence": 0.4,
+        "atrMinPercent": 0.4,
+        "stopLoss": -0.5
+      },
+      {
+        "id": "0ea7b00f12f182a5",
+        "confidence": 0.5,
+        "atrMinPercent": 0.4,
+        "stopLoss": -0.5
+      },
+      {
+        "id": "35c713313e8ffbe4",
+        "confidence": 0.6,
+        "atrMinPercent": 0.4,
+        "stopLoss": -0.5
+      }
+    ],
+    "total": 3,
+    "candles": 14214,
+    "plan": {
+      "baseProfile": "paper",
+      "identity": {
+        "broker": "alpaca",
+        "assetClass": "stocks",
+        "tradingPair": "TSLA",
+        "symbols": [
+          "TSLA"
+        ],
+        "candleTimeframe": "15m"
+      },
+      "strategies": [
+        "EMASMACrossover"
+      ],
+      "feeProfile": "zero",
+      "confidence": [
+        0.4,
+        0.5,
+        0.6
+      ],
+      "atrMinPercent": [
+        0.4
+      ],
+      "stopLoss": {
+        "paths": [
+          "exitContracts.EMASMACrossover.stopLossPercent"
+        ],
+        "unit": "percent",
+        "values": [
+          -0.5
+        ]
+      }
+    }
+  },
+  "helpChecks": [
+    {
+      "command": "python3 tools/backtest-matrix.py --help",
+      "exitCode": 0
+    },
+    {
+      "command": "python3 scripts/test-isolated.py -- node tools/matrix-sweep.js --help",
+      "exitCode": 0
+    },
+    {
+      "command": "python3 scripts/test-isolated.py -- node tools/parallel-backtest.js --help",
+      "exitCode": 0
+    },
+    {
+      "command": "python3 scripts/test-isolated.py -- node tools/single-backtest.js --help",
+      "exitCode": 0
+    }
+  ],
+  "review": "Parent compared the guide with the four current parsers and canonical preset/profile values. Link targets checked. No model API call or independent production review was required for this prose/example-only change."
+}
