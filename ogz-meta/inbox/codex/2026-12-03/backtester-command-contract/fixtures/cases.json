@@ -1,0 +1,627 @@
+[
+  {
+    "id": "parallel-valid-baseline-inline",
+    "tool": "tools/parallel-backtest.js",
+    "kind": "valid",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real"
+    ]
+  },
+  {
+    "id": "parallel-valid-baseline-separated",
+    "tool": "tools/parallel-backtest.js",
+    "kind": "valid",
+    "args": [
+      "--sweep",
+      "real",
+      "--config-match",
+      "^baseline$",
+      "--data",
+      "tsla",
+      "--profile",
+      "current-eval",
+      "--fee-profile",
+      "ttp_real",
+      "--stocks"
+    ]
+  },
+  {
+    "id": "parallel-valid-bare-shortcut",
+    "tool": "tools/parallel-backtest.js",
+    "kind": "valid",
+    "args": [
+      "--quick",
+      "--match",
+      "^baseline$",
+      "tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real"
+    ]
+  },
+  {
+    "id": "parallel-valid-strategy-separated",
+    "tool": "tools/parallel-backtest.js",
+    "kind": "valid",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--strategy",
+      "RSI",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real"
+    ]
+  },
+  {
+    "id": "parallel-valid-solo-inline",
+    "tool": "tools/parallel-backtest.js",
+    "kind": "valid",
+    "args": [
+      "--real",
+      "--config-match=^baseline$",
+      "--solo=RSI",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real"
+    ]
+  },
+  {
+    "id": "parallel-valid-atr-existing",
+    "tool": "tools/parallel-backtest.js",
+    "kind": "valid",
+    "args": [
+      "--atr",
+      "--match=^atr-off$",
+      "--solo=RSI",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real"
+    ]
+  },
+  {
+    "id": "parallel-invalid-unsupported-confidence",
+    "tool": "tools/parallel-backtest.js",
+    "kind": "invalid",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--confidence=0.9"
+    ]
+  },
+  {
+    "id": "parallel-invalid-unsupported-stop",
+    "tool": "tools/parallel-backtest.js",
+    "kind": "invalid",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--stop-loss=1"
+    ]
+  },
+  {
+    "id": "parallel-invalid-unknown-token",
+    "tool": "tools/parallel-backtest.js",
+    "kind": "invalid",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "not-a-data-shortcut"
+    ]
+  },
+  {
+    "id": "parallel-invalid-boolean-value",
+    "tool": "tools/parallel-backtest.js",
+    "kind": "invalid",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--stocks=false"
+    ]
+  },
+  {
+    "id": "parallel-invalid-missing-data",
+    "tool": "tools/parallel-backtest.js",
+    "kind": "invalid",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--data"
+    ]
+  },
+  {
+    "id": "parallel-invalid-empty-data",
+    "tool": "tools/parallel-backtest.js",
+    "kind": "invalid",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--data="
+    ]
+  },
+  {
+    "id": "parallel-invalid-option-as-data",
+    "tool": "tools/parallel-backtest.js",
+    "kind": "invalid",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--data",
+      "--stocks"
+    ]
+  },
+  {
+    "id": "parallel-invalid-empty-profile",
+    "tool": "tools/parallel-backtest.js",
+    "kind": "invalid",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--profile="
+    ]
+  },
+  {
+    "id": "parallel-invalid-empty-fee",
+    "tool": "tools/parallel-backtest.js",
+    "kind": "invalid",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--fee-profile="
+    ]
+  },
+  {
+    "id": "parallel-invalid-empty-solo",
+    "tool": "tools/parallel-backtest.js",
+    "kind": "invalid",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--solo="
+    ]
+  },
+  {
+    "id": "parallel-invalid-blank-solo",
+    "tool": "tools/parallel-backtest.js",
+    "kind": "invalid",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--solo=   "
+    ]
+  },
+  {
+    "id": "parallel-invalid-extra-equals-profile",
+    "tool": "tools/parallel-backtest.js",
+    "kind": "invalid",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--profile=current-eval=ignored"
+    ]
+  },
+  {
+    "id": "parallel-invalid-missing-sweep",
+    "tool": "tools/parallel-backtest.js",
+    "kind": "invalid",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--sweep"
+    ]
+  },
+  {
+    "id": "parallel-invalid-missing-strategy",
+    "tool": "tools/parallel-backtest.js",
+    "kind": "invalid",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--strategy"
+    ]
+  },
+  {
+    "id": "parallel-invalid-empty-match",
+    "tool": "tools/parallel-backtest.js",
+    "kind": "invalid",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--match="
+    ]
+  },
+  {
+    "id": "parallel-invalid-empty-config-match",
+    "tool": "tools/parallel-backtest.js",
+    "kind": "invalid",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--config-match="
+    ]
+  },
+  {
+    "id": "parallel-invalid-unsupported-sweep-form",
+    "tool": "tools/parallel-backtest.js",
+    "kind": "invalid",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--sweep=real"
+    ]
+  },
+  {
+    "id": "matrix-valid-conf-inline",
+    "tool": "tools/matrix-sweep.js",
+    "kind": "valid",
+    "args": [
+      "--conf",
+      "--solo=RSI",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real"
+    ]
+  },
+  {
+    "id": "matrix-valid-conf-separated",
+    "tool": "tools/matrix-sweep.js",
+    "kind": "valid",
+    "args": [
+      "--phase",
+      "conf",
+      "--solo",
+      "RSI",
+      "--data",
+      "tsla",
+      "--profile",
+      "current-eval",
+      "--fee-profile",
+      "ttp_real",
+      "--output-dir",
+      "ogz-meta/inbox/codex/2026-12-03/backtester-command-contract/fixtures/matrix-output",
+      "--stocks"
+    ]
+  },
+  {
+    "id": "matrix-valid-quick-bare",
+    "tool": "tools/matrix-sweep.js",
+    "kind": "valid",
+    "args": [
+      "--quick",
+      "--solo=RSI",
+      "tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real"
+    ]
+  },
+  {
+    "id": "matrix-valid-phase-inline",
+    "tool": "tools/matrix-sweep.js",
+    "kind": "valid",
+    "args": [
+      "--phase=exits",
+      "--solo=RSI",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real"
+    ]
+  },
+  {
+    "id": "matrix-valid-harvest-values",
+    "tool": "tools/matrix-sweep.js",
+    "kind": "valid",
+    "args": [
+      "--conf",
+      "--solo=RSI",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--trai-auto-harvest",
+      "--harvest-min-trades=20",
+      "--harvest-boost-threshold=0.55",
+      "--harvest-penalty-threshold=0.4",
+      "--output-dir=ogz-meta/inbox/codex/2026-12-03/backtester-command-contract/fixtures/matrix-output"
+    ]
+  },
+  {
+    "id": "matrix-valid-dataset-descriptor",
+    "tool": "tools/matrix-sweep.js",
+    "kind": "valid",
+    "args": [
+      "--conf",
+      "--solo=RSI",
+      "--dataset-descriptor=ogz-meta/inbox/codex/2026-12-03/backtester-command-contract/fixtures/dataset.json",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real"
+    ]
+  },
+  {
+    "id": "matrix-invalid-unsupported-confidence",
+    "tool": "tools/matrix-sweep.js",
+    "kind": "invalid",
+    "args": [
+      "--conf",
+      "--solo=RSI",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--confidence=0.9"
+    ]
+  },
+  {
+    "id": "matrix-invalid-unsupported-stop",
+    "tool": "tools/matrix-sweep.js",
+    "kind": "invalid",
+    "args": [
+      "--conf",
+      "--solo=RSI",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--stop-loss=1"
+    ]
+  },
+  {
+    "id": "matrix-invalid-unknown-token",
+    "tool": "tools/matrix-sweep.js",
+    "kind": "invalid",
+    "args": [
+      "--conf",
+      "--solo=RSI",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "not-a-data-shortcut"
+    ]
+  },
+  {
+    "id": "matrix-invalid-boolean-value",
+    "tool": "tools/matrix-sweep.js",
+    "kind": "invalid",
+    "args": [
+      "--conf",
+      "--solo=RSI",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--stocks=false"
+    ]
+  },
+  {
+    "id": "matrix-invalid-missing-data",
+    "tool": "tools/matrix-sweep.js",
+    "kind": "invalid",
+    "args": [
+      "--conf",
+      "--solo=RSI",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--data"
+    ]
+  },
+  {
+    "id": "matrix-invalid-empty-data",
+    "tool": "tools/matrix-sweep.js",
+    "kind": "invalid",
+    "args": [
+      "--conf",
+      "--solo=RSI",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--data="
+    ]
+  },
+  {
+    "id": "matrix-invalid-option-as-data",
+    "tool": "tools/matrix-sweep.js",
+    "kind": "invalid",
+    "args": [
+      "--conf",
+      "--solo=RSI",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--data",
+      "--stocks"
+    ]
+  },
+  {
+    "id": "matrix-invalid-empty-profile",
+    "tool": "tools/matrix-sweep.js",
+    "kind": "invalid",
+    "args": [
+      "--conf",
+      "--solo=RSI",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--profile="
+    ]
+  },
+  {
+    "id": "matrix-invalid-empty-fee",
+    "tool": "tools/matrix-sweep.js",
+    "kind": "invalid",
+    "args": [
+      "--conf",
+      "--solo=RSI",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--fee-profile="
+    ]
+  },
+  {
+    "id": "matrix-invalid-empty-solo",
+    "tool": "tools/matrix-sweep.js",
+    "kind": "invalid",
+    "args": [
+      "--conf",
+      "--solo=RSI",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--solo="
+    ]
+  },
+  {
+    "id": "matrix-invalid-blank-solo",
+    "tool": "tools/matrix-sweep.js",
+    "kind": "invalid",
+    "args": [
+      "--conf",
+      "--solo=RSI",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--solo=   "
+    ]
+  },
+  {
+    "id": "matrix-invalid-extra-equals-profile",
+    "tool": "tools/matrix-sweep.js",
+    "kind": "invalid",
+    "args": [
+      "--conf",
+      "--solo=RSI",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--profile=current-eval=ignored"
+    ]
+  },
+  {
+    "id": "matrix-invalid-missing-phase",
+    "tool": "tools/matrix-sweep.js",
+    "kind": "invalid",
+    "args": [
+      "--conf",
+      "--solo=RSI",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--phase"
+    ]
+  },
+  {
+    "id": "matrix-invalid-empty-output",
+    "tool": "tools/matrix-sweep.js",
+    "kind": "invalid",
+    "args": [
+      "--conf",
+      "--solo=RSI",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--output-dir="
+    ]
+  },
+  {
+    "id": "matrix-invalid-missing-descriptor",
+    "tool": "tools/matrix-sweep.js",
+    "kind": "invalid",
+    "args": [
+      "--conf",
+      "--solo=RSI",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--dataset-descriptor"
+    ]
+  },
+  {
+    "id": "matrix-invalid-empty-harvest-min",
+    "tool": "tools/matrix-sweep.js",
+    "kind": "invalid",
+    "args": [
+      "--conf",
+      "--solo=RSI",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--harvest-min-trades="
+    ]
+  },
+  {
+    "id": "matrix-invalid-empty-harvest-boost",
+    "tool": "tools/matrix-sweep.js",
+    "kind": "invalid",
+    "args": [
+      "--conf",
+      "--solo=RSI",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--harvest-boost-threshold="
+    ]
+  },
+  {
+    "id": "matrix-invalid-empty-harvest-penalty",
+    "tool": "tools/matrix-sweep.js",
+    "kind": "invalid",
+    "args": [
+      "--conf",
+      "--solo=RSI",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--harvest-penalty-threshold="
+    ]
+  }
+]

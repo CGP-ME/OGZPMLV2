@@ -1,0 +1,57 @@
+{
+  "base": "00e49464dd7cf5e5c4dcf0a930b7a2bc2accdf79",
+  "phase": "before",
+  "modules": {
+    "core/AtomicWrite.js": "3d451213bba7b3680b7560e1d8c60e36650a595c7970a116a926f5d96390a924",
+    "core/DataFileInstrument.js": "f0695f028b6a16ede82c2f91781da668141900a62688c35f7e00c7a49defe4b9",
+    "core/OutputPaths.js": "0b1c1da942182adf81ae7783c630acf9142be9078151c11e2124dc1a147ce237",
+    "foundation/ConfigLoader.js": "2227158d349f7636dd99d024726411693987c697f3830b1419dbcac573d665b3",
+    "ogz-meta/inbox/codex/2026-12-03/backtester-command-contract/fixtures/observe-worker.cjs": "bd17f7a6dd8686c065f0dd0ed63b974deb6b6f6e0e9d827d1ad94ac5381da5e5",
+    "test/helpers/require-isolation.cjs": "00d1527890e1658f67d40af562fd7397f7e3dd53fb37d41e08bf7480560672ee",
+    "tools/backtest-worker-env.js": "38e2b6c5c9665f83816ec5fbb9573db218d20e061536678b26aee0d93a9db293",
+    "tools/fee-profiles.js": "4839f58e8dded6d23680822dd6b6d11291a75af05eb4a9bfe4ccc560ae2cd283",
+    "tools/instrument-env.js": "d5875a4050f36d91c551d24698ce5ef2ef03229cdfb83053e9f8ecc6956c7375",
+    "tools/parallel-backtest.js": "289d3d3275affe58ff3e9b54e73a1cc6fa9e80b78ad8dd6dcdfb99950c145af4",
+    "tools/tuning-profiles.js": "0dfd1d884d7e317f08bf785474769a9d7a96dbd292ce682bee909b0f0a3d813d",
+    "public/js/position-results.js": "a9dcadbb92a685218dd790f49a09fe9ef512d7d1cc0aa367034a28d7e2569d97",
+    "tools/campaign-integrity.js": "564c00fb771123d97b43143fc56456e1950ba72ffffeda0751c543a0f4f785ae",
+    "tools/matrix-sweep.js": "8c55d617118489e974945c4d4d089e5eb85f151564047b52dd673c0a741d12dc"
+  },
+  "configFiles": {
+    "config/settings.json": "da485db8199bc9124ab702bb14fc12dd78a2b0a8ca4a70581265099e5388592b",
+    "config/internals.json": "148df74689b176cbed305b0df06c884c02900c9ca1c4fe0c31c1a04df66714b7"
+  },
+  "toolFiles": {
+    "tools/parallel-backtest.js": "289d3d3275affe58ff3e9b54e73a1cc6fa9e80b78ad8dd6dcdfb99950c145af4",
+    "tools/matrix-sweep.js": "8c55d617118489e974945c4d4d089e5eb85f151564047b52dd673c0a741d12dc"
+  },
+  "dataSha256": "1bf200ffa744984209415b67b4e141e7443b8f5863bdad2efbfbc7b1a328797e",
+  "restoredBasePaths": [
+    "CHANGELOG.md",
+    "config/internals.json",
+    "config/settings.json",
+    "core/ExitContractManager.js",
+    "core/OrderExecutor.js",
+    "core/StateManager.js",
+    "core/StrategyOrchestrator.js",
+    "core/TradingLoop.js",
+    "core/dto/DecisionLedgerSchema.js",
+    "foundation/ConfigLoader.js",
+    "modules/DonchianBreakout.js",
+    "modules/EMATrendRetest.js",
+    "modules/NoWickImbalance.js",
+    "modules/PropSafeEMAPullback.js",
+    "modules/RSI2MeanReversion.js",
+    "modules/TimeSeriesMomentum.js",
+    "ogzprime-ssl-server.js",
+    "test/mercury-astra-challenger.test.js",
+    "test/nowick-imbalance-scope.test.js",
+    "test/session-router-fail-safe.test.js",
+    "test/strategy-orchestrator-pipeline-toggles.test.js",
+    "test/trade-replay-capture-contract.test.js",
+    "test/trading-loop-trace-spine.test.js",
+    "tools/matrix-sweep.js",
+    "tools/parallel-backtest.js",
+    "trai_brain/mercury-bridge/react-loop.js"
+  ]
+}

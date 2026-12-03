@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "identity": {
+    "broker": "alpaca",
+    "assetClass": "stocks",
+    "tradingPair": "TSLA",
+    "symbols": [
+      "TSLA"
+    ],
+    "candleTimeframe": "15m"
+  },
+  "data": {
+    "candleFile": "tuning/alpaca-tsla-15m-2y.json"
+  },
+  "overrides": {}
+}

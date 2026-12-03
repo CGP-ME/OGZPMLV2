@@ -1,0 +1,274 @@
+{
+  "sourceBase": "00e49464dd7cf5e5c4dcf0a930b7a2bc2accdf79",
+  "beforeCliTree": "bc7ad5322674e3aa4d4b97945129f2ff79404906",
+  "candidateTools": {
+    "tools/parallel-backtest.js": "e31bbeb07fafd6465a88b0f940bcb6f267c2c28d4829c65d5dd8d57285c8c81b",
+    "tools/matrix-sweep.js": "a3a2b0db8f2791851a8322a61587865708c6c3c7bcc2f7a1bc017336517e91a9"
+  },
+  "coverage": {
+    "declared": 10,
+    "valid": 4,
+    "invalid": 6,
+    "parallelDelimiterOnlyPreviouslyReachedWorker": 4,
+    "matrixPreviouslyRejected": 2,
+    "sourceAndConfigIdentityPairsChecked": 32
+  },
+  "results": [
+    {
+      "id": "parallel-solo-one-delimiter",
+      "valid": false,
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--solo=,"
+      ],
+      "beforeExit": 73,
+      "candidateExit": 1,
+      "beforeWorkerRequests": 1,
+      "candidateWorkerRequests": 0,
+      "candidateWrites": 0,
+      "candidateArtifacts": [],
+      "candidateDiagnostic": "{\"stage\":\"cli_input\",\"errors\":[\"--solo must name at least one strategy\"]}",
+      "beforeResolvedSoloFilter": []
+    },
+    {
+      "id": "parallel-solo-delimiters-spaces",
+      "valid": false,
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--solo= , , "
+      ],
+      "beforeExit": 73,
+      "candidateExit": 1,
+      "beforeWorkerRequests": 1,
+      "candidateWorkerRequests": 0,
+      "candidateWrites": 0,
+      "candidateArtifacts": [],
+      "candidateDiagnostic": "{\"stage\":\"cli_input\",\"errors\":[\"--solo must name at least one strategy\"]}",
+      "beforeResolvedSoloFilter": []
+    },
+    {
+      "id": "parallel-strategy-one-delimiter",
+      "valid": false,
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--strategy",
+        ","
+      ],
+      "beforeExit": 73,
+      "candidateExit": 1,
+      "beforeWorkerRequests": 1,
+      "candidateWorkerRequests": 0,
+      "candidateWrites": 0,
+      "candidateArtifacts": [],
+      "candidateDiagnostic": "{\"stage\":\"cli_input\",\"errors\":[\"--strategy must name at least one strategy\"]}",
+      "beforeResolvedSoloFilter": []
+    },
+    {
+      "id": "parallel-strategy-delimiters-spaces",
+      "valid": false,
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--strategy",
+        " , , "
+      ],
+      "beforeExit": 73,
+      "candidateExit": 1,
+      "beforeWorkerRequests": 1,
+      "candidateWorkerRequests": 0,
+      "candidateWrites": 0,
+      "candidateArtifacts": [],
+      "candidateDiagnostic": "{\"stage\":\"cli_input\",\"errors\":[\"--strategy must name at least one strategy\"]}",
+      "beforeResolvedSoloFilter": []
+    },
+    {
+      "id": "parallel-multi-inline",
+      "valid": true,
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--solo=RSI,MADynamicSR"
+      ],
+      "beforeExit": 73,
+      "candidateExit": 73,
+      "beforeWorkerRequests": 1,
+      "candidateWorkerRequests": 1,
+      "candidateWrites": 1,
+      "candidateArtifacts": [
+        "backtest-results/worker-state/parallel-baseline-1796294619738-jrc7/account.json.run.json"
+      ],
+      "beforeRequestSha256": "6a785dbb35a1e8650437b3fa6cc917ca1d2e8baffd1380e9c66cc704a8379863",
+      "candidateRequestSha256": "6a785dbb35a1e8650437b3fa6cc917ca1d2e8baffd1380e9c66cc704a8379863",
+      "generatedConfigurations": 1,
+      "resolvedSoloFilter": [
+        "RSI",
+        "MADynamicSR"
+      ],
+      "requestedOverrides": {
+        "strategies.soloFilter": [
+          "RSI",
+          "MADynamicSR"
+        ]
+      }
+    },
+    {
+      "id": "parallel-multi-separated",
+      "valid": true,
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--strategy",
+        " RSI , MADynamicSR , "
+      ],
+      "beforeExit": 73,
+      "candidateExit": 73,
+      "beforeWorkerRequests": 1,
+      "candidateWorkerRequests": 1,
+      "candidateWrites": 1,
+      "candidateArtifacts": [
+        "backtest-results/worker-state/parallel-baseline-1796294620333-fh3g/account.json.run.json"
+      ],
+      "beforeRequestSha256": "6a785dbb35a1e8650437b3fa6cc917ca1d2e8baffd1380e9c66cc704a8379863",
+      "candidateRequestSha256": "6a785dbb35a1e8650437b3fa6cc917ca1d2e8baffd1380e9c66cc704a8379863",
+      "generatedConfigurations": 1,
+      "resolvedSoloFilter": [
+        "RSI",
+        "MADynamicSR"
+      ],
+      "requestedOverrides": {
+        "strategies.soloFilter": [
+          "RSI",
+          "MADynamicSR"
+        ]
+      }
+    },
+    {
+      "id": "parallel-no-selector",
+      "valid": true,
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real"
+      ],
+      "beforeExit": 73,
+      "candidateExit": 73,
+      "beforeWorkerRequests": 1,
+      "candidateWorkerRequests": 1,
+      "candidateWrites": 1,
+      "candidateArtifacts": [
+        "backtest-results/worker-state/parallel-baseline-1796294621019-4qhu/account.json.run.json"
+      ],
+      "beforeRequestSha256": "09c8a24df34a16874e7b4726595531fe628cb772832f15628c0ddbe7e394e979",
+      "candidateRequestSha256": "09c8a24df34a16874e7b4726595531fe628cb772832f15628c0ddbe7e394e979",
+      "generatedConfigurations": 1,
+      "resolvedSoloFilter": [],
+      "requestedOverrides": {}
+    },
+    {
+      "id": "matrix-solo-comma",
+      "valid": false,
+      "args": [
+        "--conf",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--solo=,"
+      ],
+      "beforeExit": 1,
+      "candidateExit": 1,
+      "beforeWorkerRequests": 0,
+      "candidateWorkerRequests": 0,
+      "candidateWrites": 0,
+      "candidateArtifacts": [],
+      "candidateDiagnostic": "Unknown strategy: ,\nAvailable: RSI, EMASMACrossover, MADynamicSR, LiquiditySweep, SmartMoneySweep, OGZTPO, OpeningRangeBreakout, CandlePattern, NoWickImbalance, BreakRetest, DonchianBreakout, PropSafeEMAPullback, EMATrendRetest, RSI2MeanReversion, TimeSeriesMomentum"
+    },
+    {
+      "id": "matrix-solo-comma-spaces",
+      "valid": false,
+      "args": [
+        "--conf",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--solo",
+        " , , "
+      ],
+      "beforeExit": 1,
+      "candidateExit": 1,
+      "beforeWorkerRequests": 0,
+      "candidateWorkerRequests": 0,
+      "candidateWrites": 0,
+      "candidateArtifacts": [],
+      "candidateDiagnostic": "Unknown strategy:  , , \nAvailable: RSI, EMASMACrossover, MADynamicSR, LiquiditySweep, SmartMoneySweep, OGZTPO, OpeningRangeBreakout, CandlePattern, NoWickImbalance, BreakRetest, DonchianBreakout, PropSafeEMAPullback, EMATrendRetest, RSI2MeanReversion, TimeSeriesMomentum"
+    },
+    {
+      "id": "matrix-solo-rsi",
+      "valid": true,
+      "args": [
+        "--conf",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--solo=RSI"
+      ],
+      "beforeExit": 73,
+      "candidateExit": 73,
+      "beforeWorkerRequests": 1,
+      "candidateWorkerRequests": 1,
+      "candidateWrites": 1,
+      "candidateArtifacts": [
+        "backtest-results/worker-state/matrix-1796294622588-4rc0/account.json.run.json"
+      ],
+      "beforeRequestSha256": "9a3b0729b0ae0c4367b47ee0044e812f4bc25720805cf59157716bb37a109e75",
+      "candidateRequestSha256": "9a3b0729b0ae0c4367b47ee0044e812f4bc25720805cf59157716bb37a109e75",
+      "generatedConfigurations": 24,
+      "resolvedSoloFilter": [
+        "RSI"
+      ],
+      "requestedOverrides": {
+        "strategies.soloFilter": [
+          "RSI"
+        ],
+        "confidence.minTradeConfidence": 0.25,
+        "orchestrator.mtfConfluenceService.minReadyTimeframes": 2
+      }
+    }
+  ],
+  "normalization": "Only generated timestamp/random report-tag suffix and identical state-path segment are normalized. All other request fields and generated counts are compared.",
+  "limit": "Actual CLI and ConfigLoader translation only; observer exits 73 before first trading worker spawn. Empty OutputPaths directories remain inherited. Original 47-case receipt identifies the earlier CLI candidate; this follow-up identifies the revised candidate.",
+  "reviewStatus": "Revised candidate frozen for independent review; no staging by author.",
+  "hashes": {
+    "selection-before.log": "57ba4e5f1b09ae446fd858259083fcc91f27115813a19c130f6b6d710cd6b6c2",
+    "selection-candidate.log": "10ce9fa54ecf763c6a469496b2c448942e0a20fa66e5b8ba6e9cbc053284a170",
+    "selection-before-source-identity.json": "e3148bda85ee54080aca6579966b074b00852bf458bc0f20f3d65ddca71e9856",
+    "selection-candidate-source-identity.json": "17b6735e88f616123f7c3a2c25a58cd0831fcc8b42440fa8f507961832864683",
+    "fixtures/selection-cases.json": "9462a25d8ec38384f68f52b80627b361241090b444d8b9db33c8d22a1d13d728",
+    "fixtures/run-selection-cases.py": "f48a71a367e714737e5176bfe729443a425739c15d0bca477a76cb4389d454f5",
+    "fixtures/selection-source-pin.json": "60656c5816366e5e572966b495ab19ecf603ea6469ff59d7b3742df8d3eef345",
+    "fixtures/observe-worker.cjs": "bd17f7a6dd8686c065f0dd0ed63b974deb6b6f6e0e9d827d1ad94ac5381da5e5",
+    "fixtures/alpaca-tsla-15m-2y.json": "1bf200ffa744984209415b67b4e141e7443b8f5863bdad2efbfbc7b1a328797e"
+  }
+}

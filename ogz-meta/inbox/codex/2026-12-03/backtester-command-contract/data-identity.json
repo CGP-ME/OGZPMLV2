@@ -1,0 +1,6 @@
+{
+  "source": "tuning/alpaca-tsla-15m-2y.json",
+  "sha256": "1bf200ffa744984209415b67b4e141e7443b8f5863bdad2efbfbc7b1a328797e",
+  "bytes": 1876363,
+  "use": "Existing market bytes copied only to satisfy unchanged dataset/descriptor preflight. No trading worker executes in this probe."
+}

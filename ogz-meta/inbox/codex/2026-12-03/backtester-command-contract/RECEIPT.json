@@ -1,0 +1,851 @@
+{
+  "sourceBase": "00e49464dd7cf5e5c4dcf0a930b7a2bc2accdf79",
+  "sourceTools": {
+    "tools/parallel-backtest.js": "f0a231c33bc341c97f9b1ef205ac1199c1c6d45a8146e79dcfb3b4a50bb8bfc0",
+    "tools/matrix-sweep.js": "a3a2b0db8f2791851a8322a61587865708c6c3c7bcc2f7a1bc017336517e91a9"
+  },
+  "scope": "Actual CLI executes production parser, dataset/descriptor production and ConfigLoader resolution; test fixture stops before the first worker process is spawned. No trade execution or result accounting claim.",
+  "coverage": {
+    "declared": 47,
+    "valid": 12,
+    "invalid": 35,
+    "baselineInvalidReachedWorker": 27
+  },
+  "validCommandParity": [
+    {
+      "id": "parallel-valid-baseline-inline",
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real"
+      ],
+      "requestSha256Before": "ef1103bcc5ad4cfa376e9d7b65926aa2f08d931cb1fa2197b0406b3357e71dec",
+      "requestSha256After": "ef1103bcc5ad4cfa376e9d7b65926aa2f08d931cb1fa2197b0406b3357e71dec",
+      "generatedConfigCounts": [
+        "1"
+      ]
+    },
+    {
+      "id": "parallel-valid-baseline-separated",
+      "args": [
+        "--sweep",
+        "real",
+        "--config-match",
+        "^baseline$",
+        "--data",
+        "tsla",
+        "--profile",
+        "current-eval",
+        "--fee-profile",
+        "ttp_real",
+        "--stocks"
+      ],
+      "requestSha256Before": "ef1103bcc5ad4cfa376e9d7b65926aa2f08d931cb1fa2197b0406b3357e71dec",
+      "requestSha256After": "ef1103bcc5ad4cfa376e9d7b65926aa2f08d931cb1fa2197b0406b3357e71dec",
+      "generatedConfigCounts": [
+        "1"
+      ]
+    },
+    {
+      "id": "parallel-valid-bare-shortcut",
+      "args": [
+        "--quick",
+        "--match",
+        "^baseline$",
+        "tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real"
+      ],
+      "requestSha256Before": "ef1103bcc5ad4cfa376e9d7b65926aa2f08d931cb1fa2197b0406b3357e71dec",
+      "requestSha256After": "ef1103bcc5ad4cfa376e9d7b65926aa2f08d931cb1fa2197b0406b3357e71dec",
+      "generatedConfigCounts": [
+        "1"
+      ]
+    },
+    {
+      "id": "parallel-valid-strategy-separated",
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--strategy",
+        "RSI",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real"
+      ],
+      "requestSha256Before": "4a23e59ef85fb1dfef14ab7ea59964fbe42eaf3c6f6a6b23e75d8d36161e4ff9",
+      "requestSha256After": "4a23e59ef85fb1dfef14ab7ea59964fbe42eaf3c6f6a6b23e75d8d36161e4ff9",
+      "generatedConfigCounts": [
+        "1"
+      ]
+    },
+    {
+      "id": "parallel-valid-solo-inline",
+      "args": [
+        "--real",
+        "--config-match=^baseline$",
+        "--solo=RSI",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real"
+      ],
+      "requestSha256Before": "4a23e59ef85fb1dfef14ab7ea59964fbe42eaf3c6f6a6b23e75d8d36161e4ff9",
+      "requestSha256After": "4a23e59ef85fb1dfef14ab7ea59964fbe42eaf3c6f6a6b23e75d8d36161e4ff9",
+      "generatedConfigCounts": [
+        "1"
+      ]
+    },
+    {
+      "id": "parallel-valid-atr-existing",
+      "args": [
+        "--atr",
+        "--match=^atr-off$",
+        "--solo=RSI",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real"
+      ],
+      "requestSha256Before": "f989ba48d4d812a08892c04392a50c262391c12eaf7986fdd215487a4b920e7f",
+      "requestSha256After": "f989ba48d4d812a08892c04392a50c262391c12eaf7986fdd215487a4b920e7f",
+      "generatedConfigCounts": [
+        "1"
+      ]
+    },
+    {
+      "id": "matrix-valid-conf-inline",
+      "args": [
+        "--conf",
+        "--solo=RSI",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real"
+      ],
+      "requestSha256Before": "7b40f47877bbdf73d6ee30c05890ac28b33f1cefe4408b29aeab69b015d057f4",
+      "requestSha256After": "7b40f47877bbdf73d6ee30c05890ac28b33f1cefe4408b29aeab69b015d057f4",
+      "generatedConfigCounts": [
+        "24"
+      ]
+    },
+    {
+      "id": "matrix-valid-conf-separated",
+      "args": [
+        "--phase",
+        "conf",
+        "--solo",
+        "RSI",
+        "--data",
+        "tsla",
+        "--profile",
+        "current-eval",
+        "--fee-profile",
+        "ttp_real",
+        "--output-dir",
+        "ogz-meta/inbox/codex/2026-12-03/backtester-command-contract/fixtures/matrix-output",
+        "--stocks"
+      ],
+      "requestSha256Before": "9ef8789cad38ba0490d3df6adfb535edd3c3f1b0a62f1eab7d20e7573f45fcc2",
+      "requestSha256After": "9ef8789cad38ba0490d3df6adfb535edd3c3f1b0a62f1eab7d20e7573f45fcc2",
+      "generatedConfigCounts": [
+        "24"
+      ]
+    },
+    {
+      "id": "matrix-valid-quick-bare",
+      "args": [
+        "--quick",
+        "--solo=RSI",
+        "tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real"
+      ],
+      "requestSha256Before": "4282197e175b32c743a4cadd9559fcb8ada8a42a9aac573b78ddec7824f905e7",
+      "requestSha256After": "4282197e175b32c743a4cadd9559fcb8ada8a42a9aac573b78ddec7824f905e7",
+      "generatedConfigCounts": [
+        "27"
+      ]
+    },
+    {
+      "id": "matrix-valid-phase-inline",
+      "args": [
+        "--phase=exits",
+        "--solo=RSI",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real"
+      ],
+      "requestSha256Before": "5cb9f1d0453091635f16da896f4a8dde48d26859f553233545f1a2b694dd6ea1",
+      "requestSha256After": "5cb9f1d0453091635f16da896f4a8dde48d26859f553233545f1a2b694dd6ea1",
+      "generatedConfigCounts": [
+        "960"
+      ]
+    },
+    {
+      "id": "matrix-valid-harvest-values",
+      "args": [
+        "--conf",
+        "--solo=RSI",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--trai-auto-harvest",
+        "--harvest-min-trades=20",
+        "--harvest-boost-threshold=0.55",
+        "--harvest-penalty-threshold=0.4",
+        "--output-dir=ogz-meta/inbox/codex/2026-12-03/backtester-command-contract/fixtures/matrix-output"
+      ],
+      "requestSha256Before": "9ef8789cad38ba0490d3df6adfb535edd3c3f1b0a62f1eab7d20e7573f45fcc2",
+      "requestSha256After": "9ef8789cad38ba0490d3df6adfb535edd3c3f1b0a62f1eab7d20e7573f45fcc2",
+      "generatedConfigCounts": [
+        "24"
+      ]
+    },
+    {
+      "id": "matrix-valid-dataset-descriptor",
+      "args": [
+        "--conf",
+        "--solo=RSI",
+        "--dataset-descriptor=ogz-meta/inbox/codex/2026-12-03/backtester-command-contract/fixtures/dataset.json",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real"
+      ],
+      "requestSha256Before": "7b40f47877bbdf73d6ee30c05890ac28b33f1cefe4408b29aeab69b015d057f4",
+      "requestSha256After": "7b40f47877bbdf73d6ee30c05890ac28b33f1cefe4408b29aeab69b015d057f4",
+      "generatedConfigCounts": [
+        "24"
+      ]
+    }
+  ],
+  "invalidCommandObservations": [
+    {
+      "id": "parallel-invalid-unsupported-confidence",
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--confidence=0.9"
+      ],
+      "beforeExit": 73,
+      "beforeWorkerRequests": 1,
+      "afterExit": 1,
+      "afterWorkerRequests": 0,
+      "afterWrites": [],
+      "afterArtifacts": []
+    },
+    {
+      "id": "parallel-invalid-unsupported-stop",
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--stop-loss=1"
+      ],
+      "beforeExit": 73,
+      "beforeWorkerRequests": 1,
+      "afterExit": 1,
+      "afterWorkerRequests": 0,
+      "afterWrites": [],
+      "afterArtifacts": []
+    },
+    {
+      "id": "parallel-invalid-unknown-token",
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "not-a-data-shortcut"
+      ],
+      "beforeExit": 73,
+      "beforeWorkerRequests": 1,
+      "afterExit": 1,
+      "afterWorkerRequests": 0,
+      "afterWrites": [],
+      "afterArtifacts": []
+    },
+    {
+      "id": "parallel-invalid-boolean-value",
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--stocks=false"
+      ],
+      "beforeExit": 73,
+      "beforeWorkerRequests": 1,
+      "afterExit": 1,
+      "afterWorkerRequests": 0,
+      "afterWrites": [],
+      "afterArtifacts": []
+    },
+    {
+      "id": "parallel-invalid-missing-data",
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--data"
+      ],
+      "beforeExit": 73,
+      "beforeWorkerRequests": 1,
+      "afterExit": 1,
+      "afterWorkerRequests": 0,
+      "afterWrites": [],
+      "afterArtifacts": []
+    },
+    {
+      "id": "parallel-invalid-empty-data",
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--data="
+      ],
+      "beforeExit": 1,
+      "beforeWorkerRequests": 0,
+      "afterExit": 1,
+      "afterWorkerRequests": 0,
+      "afterWrites": [],
+      "afterArtifacts": []
+    },
+    {
+      "id": "parallel-invalid-option-as-data",
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--data",
+        "--stocks"
+      ],
+      "beforeExit": 1,
+      "beforeWorkerRequests": 0,
+      "afterExit": 1,
+      "afterWorkerRequests": 0,
+      "afterWrites": [],
+      "afterArtifacts": []
+    },
+    {
+      "id": "parallel-invalid-empty-profile",
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--profile="
+      ],
+      "beforeExit": 73,
+      "beforeWorkerRequests": 1,
+      "afterExit": 1,
+      "afterWorkerRequests": 0,
+      "afterWrites": [],
+      "afterArtifacts": []
+    },
+    {
+      "id": "parallel-invalid-empty-fee",
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--fee-profile="
+      ],
+      "beforeExit": 1,
+      "beforeWorkerRequests": 0,
+      "afterExit": 1,
+      "afterWorkerRequests": 0,
+      "afterWrites": [],
+      "afterArtifacts": []
+    },
+    {
+      "id": "parallel-invalid-empty-solo",
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--solo="
+      ],
+      "beforeExit": 73,
+      "beforeWorkerRequests": 1,
+      "afterExit": 1,
+      "afterWorkerRequests": 0,
+      "afterWrites": [],
+      "afterArtifacts": []
+    },
+    {
+      "id": "parallel-invalid-blank-solo",
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--solo=   "
+      ],
+      "beforeExit": 73,
+      "beforeWorkerRequests": 1,
+      "afterExit": 1,
+      "afterWorkerRequests": 0,
+      "afterWrites": [],
+      "afterArtifacts": []
+    },
+    {
+      "id": "parallel-invalid-extra-equals-profile",
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--profile=current-eval=ignored"
+      ],
+      "beforeExit": 73,
+      "beforeWorkerRequests": 1,
+      "afterExit": 1,
+      "afterWorkerRequests": 0,
+      "afterWrites": [],
+      "afterArtifacts": []
+    },
+    {
+      "id": "parallel-invalid-missing-sweep",
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--sweep"
+      ],
+      "beforeExit": 73,
+      "beforeWorkerRequests": 1,
+      "afterExit": 1,
+      "afterWorkerRequests": 0,
+      "afterWrites": [],
+      "afterArtifacts": []
+    },
+    {
+      "id": "parallel-invalid-missing-strategy",
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--strategy"
+      ],
+      "beforeExit": 73,
+      "beforeWorkerRequests": 1,
+      "afterExit": 1,
+      "afterWorkerRequests": 0,
+      "afterWrites": [],
+      "afterArtifacts": []
+    },
+    {
+      "id": "parallel-invalid-empty-match",
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--match="
+      ],
+      "beforeExit": 73,
+      "beforeWorkerRequests": 1,
+      "afterExit": 1,
+      "afterWorkerRequests": 0,
+      "afterWrites": [],
+      "afterArtifacts": []
+    },
+    {
+      "id": "parallel-invalid-empty-config-match",
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--config-match="
+      ],
+      "beforeExit": 73,
+      "beforeWorkerRequests": 1,
+      "afterExit": 1,
+      "afterWorkerRequests": 0,
+      "afterWrites": [],
+      "afterArtifacts": []
+    },
+    {
+      "id": "parallel-invalid-unsupported-sweep-form",
+      "args": [
+        "--real",
+        "--match=^baseline$",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--sweep=real"
+      ],
+      "beforeExit": 73,
+      "beforeWorkerRequests": 1,
+      "afterExit": 1,
+      "afterWorkerRequests": 0,
+      "afterWrites": [],
+      "afterArtifacts": []
+    },
+    {
+      "id": "matrix-invalid-unsupported-confidence",
+      "args": [
+        "--conf",
+        "--solo=RSI",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--confidence=0.9"
+      ],
+      "beforeExit": 73,
+      "beforeWorkerRequests": 1,
+      "afterExit": 1,
+      "afterWorkerRequests": 0,
+      "afterWrites": [],
+      "afterArtifacts": []
+    },
+    {
+      "id": "matrix-invalid-unsupported-stop",
+      "args": [
+        "--conf",
+        "--solo=RSI",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--stop-loss=1"
+      ],
+      "beforeExit": 73,
+      "beforeWorkerRequests": 1,
+      "afterExit": 1,
+      "afterWorkerRequests": 0,
+      "afterWrites": [],
+      "afterArtifacts": []
+    },
+    {
+      "id": "matrix-invalid-unknown-token",
+      "args": [
+        "--conf",
+        "--solo=RSI",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "not-a-data-shortcut"
+      ],
+      "beforeExit": 73,
+      "beforeWorkerRequests": 1,
+      "afterExit": 1,
+      "afterWorkerRequests": 0,
+      "afterWrites": [],
+      "afterArtifacts": []
+    },
+    {
+      "id": "matrix-invalid-boolean-value",
+      "args": [
+        "--conf",
+        "--solo=RSI",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--stocks=false"
+      ],
+      "beforeExit": 73,
+      "beforeWorkerRequests": 1,
+      "afterExit": 1,
+      "afterWorkerRequests": 0,
+      "afterWrites": [],
+      "afterArtifacts": []
+    },
+    {
+      "id": "matrix-invalid-missing-data",
+      "args": [
+        "--conf",
+        "--solo=RSI",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--data"
+      ],
+      "beforeExit": 73,
+      "beforeWorkerRequests": 1,
+      "afterExit": 1,
+      "afterWorkerRequests": 0,
+      "afterWrites": [],
+      "afterArtifacts": []
+    },
+    {
+      "id": "matrix-invalid-empty-data",
+      "args": [
+        "--conf",
+        "--solo=RSI",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--data="
+      ],
+      "beforeExit": 1,
+      "beforeWorkerRequests": 0,
+      "afterExit": 1,
+      "afterWorkerRequests": 0,
+      "afterWrites": [],
+      "afterArtifacts": []
+    },
+    {
+      "id": "matrix-invalid-option-as-data",
+      "args": [
+        "--conf",
+        "--solo=RSI",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--data",
+        "--stocks"
+      ],
+      "beforeExit": 1,
+      "beforeWorkerRequests": 0,
+      "afterExit": 1,
+      "afterWorkerRequests": 0,
+      "afterWrites": [],
+      "afterArtifacts": []
+    },
+    {
+      "id": "matrix-invalid-empty-profile",
+      "args": [
+        "--conf",
+        "--solo=RSI",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--profile="
+      ],
+      "beforeExit": 73,
+      "beforeWorkerRequests": 1,
+      "afterExit": 1,
+      "afterWorkerRequests": 0,
+      "afterWrites": [],
+      "afterArtifacts": []
+    },
+    {
+      "id": "matrix-invalid-empty-fee",
+      "args": [
+        "--conf",
+        "--solo=RSI",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--fee-profile="
+      ],
+      "beforeExit": 1,
+      "beforeWorkerRequests": 0,
+      "afterExit": 1,
+      "afterWorkerRequests": 0,
+      "afterWrites": [],
+      "afterArtifacts": []
+    },
+    {
+      "id": "matrix-invalid-empty-solo",
+      "args": [
+        "--conf",
+        "--solo=RSI",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--solo="
+      ],
+      "beforeExit": 73,
+      "beforeWorkerRequests": 1,
+      "afterExit": 1,
+      "afterWorkerRequests": 0,
+      "afterWrites": [],
+      "afterArtifacts": []
+    },
+    {
+      "id": "matrix-invalid-blank-solo",
+      "args": [
+        "--conf",
+        "--solo=RSI",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--solo=   "
+      ],
+      "beforeExit": 1,
+      "beforeWorkerRequests": 0,
+      "afterExit": 1,
+      "afterWorkerRequests": 0,
+      "afterWrites": [],
+      "afterArtifacts": []
+    },
+    {
+      "id": "matrix-invalid-extra-equals-profile",
+      "args": [
+        "--conf",
+        "--solo=RSI",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--profile=current-eval=ignored"
+      ],
+      "beforeExit": 73,
+      "beforeWorkerRequests": 1,
+      "afterExit": 1,
+      "afterWorkerRequests": 0,
+      "afterWrites": [],
+      "afterArtifacts": []
+    },
+    {
+      "id": "matrix-invalid-missing-phase",
+      "args": [
+        "--conf",
+        "--solo=RSI",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--phase"
+      ],
+      "beforeExit": 73,
+      "beforeWorkerRequests": 1,
+      "afterExit": 1,
+      "afterWorkerRequests": 0,
+      "afterWrites": [],
+      "afterArtifacts": []
+    },
+    {
+      "id": "matrix-invalid-empty-output",
+      "args": [
+        "--conf",
+        "--solo=RSI",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--output-dir="
+      ],
+      "beforeExit": 73,
+      "beforeWorkerRequests": 1,
+      "afterExit": 1,
+      "afterWorkerRequests": 0,
+      "afterWrites": [],
+      "afterArtifacts": []
+    },
+    {
+      "id": "matrix-invalid-missing-descriptor",
+      "args": [
+        "--conf",
+        "--solo=RSI",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--dataset-descriptor"
+      ],
+      "beforeExit": 1,
+      "beforeWorkerRequests": 0,
+      "afterExit": 1,
+      "afterWorkerRequests": 0,
+      "afterWrites": [],
+      "afterArtifacts": []
+    },
+    {
+      "id": "matrix-invalid-empty-harvest-min",
+      "args": [
+        "--conf",
+        "--solo=RSI",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--harvest-min-trades="
+      ],
+      "beforeExit": 73,
+      "beforeWorkerRequests": 1,
+      "afterExit": 1,
+      "afterWorkerRequests": 0,
+      "afterWrites": [],
+      "afterArtifacts": []
+    },
+    {
+      "id": "matrix-invalid-empty-harvest-boost",
+      "args": [
+        "--conf",
+        "--solo=RSI",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--harvest-boost-threshold="
+      ],
+      "beforeExit": 73,
+      "beforeWorkerRequests": 1,
+      "afterExit": 1,
+      "afterWorkerRequests": 0,
+      "afterWrites": [],
+      "afterArtifacts": []
+    },
+    {
+      "id": "matrix-invalid-empty-harvest-penalty",
+      "args": [
+        "--conf",
+        "--solo=RSI",
+        "--data=tsla",
+        "--profile=current-eval",
+        "--fee-profile=ttp_real",
+        "--harvest-penalty-threshold="
+      ],
+      "beforeExit": 73,
+      "beforeWorkerRequests": 1,
+      "afterExit": 1,
+      "afterWorkerRequests": 0,
+      "afterWrites": [],
+      "afterArtifacts": []
+    }
+  ],
+  "identityNormalization": "Replace only the generated timestamp/random suffix in report.tag and its corresponding state-path segment. Retain descriptor source/data/profile/overrides/services/output directory and resolved values. Canonical JSON uses sort_keys=True and separators=(comma,colon).",
+  "reviewStatus": "Author verification complete; independent review is owned by the parent and pending at creation of this receipt.",
+  "runtimeActivation": "None. No trading worker, provider, broker or PM2 process executed.",
+  "limits": [
+    "Valid parity observes the first descriptor and generated configuration count for each declared command, not every later worker.",
+    "Candidate invalid commands made zero observed synchronous writes, emitted no worker request and produced no files in declared output roots.",
+    "OutputPaths still creates empty directories during module load.",
+    "The baseline empty output-dir case wrote its descriptor under repo-relative worker-state, outside the two inventory roots; beforeWrites and the captured descriptor retain that evidence.",
+    "Market bytes and source-pin content are local-only fixture inputs; hashes and reproduction steps identify them."
+  ],
+  "localEvidenceHashes": {
+    "VERIFICATION.json": {
+      "bytes": 70477,
+      "sha256": "12d31b65bbf76aec8e6b28829cbd13a34b6bc710d55c5778f8cabb76d6a31fc0"
+    },
+    "before-cli.log": {
+      "bytes": 229861,
+      "sha256": "78725136ca391cb7e89cc34c77dbc8f250612a1ae33d602bc6a70c2555833a9d"
+    },
+    "candidate-cli.log": {
+      "bytes": 103716,
+      "sha256": "02ab3be8c572608080475a5f8c08626cd029f8dd1da00070726cb08af86408da"
+    },
+    "source-pin.json": {
+      "bytes": 4103896,
+      "sha256": "476a93d60f580b3cff3df9192cd773bdd9ff14eeef926bd6595b7eed88460bcb"
+    },
+    "alpaca-tsla-15m-2y.json": {
+      "bytes": 1876363,
+      "sha256": "1bf200ffa744984209415b67b4e141e7443b8f5863bdad2efbfbc7b1a328797e"
+    }
+  }
+}

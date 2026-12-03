@@ -1145,8 +1145,19 @@ async function main() {
   var feeProfileName = null;
   var resultsDir = RESULTS_DIR;
   var harvestOptions = { ...MATRIX_SWEEP_CONFIG.harvestDefaults };
+  var valueOptions = ['--dataset-descriptor', '--data', '--phase', '--profile', '--fee-profile', '--output-dir', '--solo',
+    '--harvest-min-trades', '--harvest-boost-threshold', '--harvest-penalty-threshold'];
 
   for (var i = 0; i < args.length; i++) {
+    var option = args[i].split('=', 1)[0];
+    var inlineValue = args[i].slice(option.length + 1);
+    var value = args[i] === option ? args[i + 1] : inlineValue;
+    if (valueOptions.includes(option)
+        && (typeof value !== 'string' || !value.trim() || value.startsWith('--'))) {
+      console.error(JSON.stringify({ stage: 'cli_input', errors: [option + ' requires a nonempty value'] }));
+      process.exitCode = 1;
+      return;
+    }
     if (args[i] === '--dataset-descriptor' || args[i].startsWith('--dataset-descriptor=')) {
       datasetDescriptorCount += 1;
       if (args[i] === '--dataset-descriptor') {
@@ -1161,35 +1172,35 @@ async function main() {
       if (isStockTickerShortcut(val)) stockMode = true;
     } else if (args[i].indexOf('--data=') === 0) {
       explicitData = true;
-      var dval = args[i].split('=')[1].toLowerCase();
-      dataFile = DATA_SHORTCUTS[dval] || args[i].split('=')[1];
+      var dval = inlineValue.toLowerCase();
+      dataFile = DATA_SHORTCUTS[dval] || inlineValue;
       if (isStockTickerShortcut(dval)) stockMode = true;
     } else if (args[i] === '--phase' && args[i + 1]) {
       phase = args[++i];
     } else if (args[i].indexOf('--phase=') === 0) {
-      phase = args[i].split('=')[1];
+      phase = inlineValue;
     } else if (args[i] === '--profile' && args[i + 1]) {
       explicitProfile = true;
       profileName = args[++i];
     } else if (args[i].indexOf('--profile=') === 0) {
       explicitProfile = true;
-      profileName = args[i].split('=')[1];
+      profileName = inlineValue;
     } else if (args[i] === '--fee-profile' && args[i + 1]) {
       feeProfileName = args[++i];
     } else if (args[i].indexOf('--fee-profile=') === 0) {
-      feeProfileName = args[i].split('=')[1];
+      feeProfileName = inlineValue;
     } else if (args[i] === '--output-dir' && args[i + 1]) {
       resultsDir = path.resolve(PROJECT_ROOT, args[++i]);
     } else if (args[i].indexOf('--output-dir=') === 0) {
-      resultsDir = path.resolve(PROJECT_ROOT, args[i].split('=')[1]);
+      resultsDir = path.resolve(PROJECT_ROOT, inlineValue);
     } else if (args[i] === '--trai-auto-harvest') {
       harvestOptions.enabled = true;
     } else if (args[i].indexOf('--harvest-min-trades=') === 0) {
-      harvestOptions.minTrades = Number(args[i].split('=')[1]);
+      harvestOptions.minTrades = Number(inlineValue);
     } else if (args[i].indexOf('--harvest-boost-threshold=') === 0) {
-      harvestOptions.boostThreshold = Number(args[i].split('=')[1]);
+      harvestOptions.boostThreshold = Number(inlineValue);
     } else if (args[i].indexOf('--harvest-penalty-threshold=') === 0) {
-      harvestOptions.penaltyThreshold = Number(args[i].split('=')[1]);
+      harvestOptions.penaltyThreshold = Number(inlineValue);
     } else if (args[i] === '--quick') {
       phase = 'quick';
     } else if (args[i] === '--full') {
@@ -1199,7 +1210,7 @@ async function main() {
     } else if (args[i] === '--conf') {
       phase = 'conf';
     } else if (args[i].indexOf('--solo=') === 0) {
-      soloStrategy = args[i].split('=')[1];
+      soloStrategy = inlineValue;
     } else if (args[i] === '--solo' && args[i + 1]) {
       soloStrategy = args[++i];
     } else if (args[i] === '--all-strategies') {
@@ -1245,6 +1256,10 @@ async function main() {
       console.log('  Supply explicit train/test files with --data. This tool does not select');
       console.log('  retired train/test shortcuts or impose an unruled robustness threshold.');
       process.exit(0);
+    } else {
+      console.error(JSON.stringify({ stage: 'cli_input', errors: ['Unsupported argument: ' + args[i] + '. Use --help for supported options.'] }));
+      process.exitCode = 1;
+      return;
     }
   }
 

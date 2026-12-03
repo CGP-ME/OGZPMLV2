@@ -667,8 +667,6 @@ async function runParallelSweep(configs, dataFile, stockMode = false, profileNam
 // ═══════════════════════════════════════════════════════════════
 
 async function main() {
-  prepareResultsDir();
-
   const args = process.argv.slice(2);
   let sweepName = 'real';  // Default to canonical typed overrides only
   let dataFile = DEFAULT_DATA;
@@ -677,8 +675,23 @@ async function main() {
   let profileName = DEFAULT_TUNING_PROFILE;
   let feeProfileName = null;
   let configNameMatch = null;
+  const valueOptions = ['--sweep', '--data', '--profile', '--fee-profile', '--match', '--config-match', '--strategy', '--solo'];
 
   for (let i = 0; i < args.length; i++) {
+    const option = args[i].split('=', 1)[0];
+    const inlineValue = args[i].slice(option.length + 1);
+    const value = args[i] === option ? args[i + 1] : inlineValue;
+    if (valueOptions.includes(option)
+        && (typeof value !== 'string' || !value.trim() || value.startsWith('--'))) {
+      console.error(JSON.stringify({ stage: 'cli_input', errors: [`${option} requires a nonempty value`] }));
+      process.exitCode = 1;
+      return;
+    }
+    if ((option === '--solo' || option === '--strategy') && parseSoloStrategies(value).length === 0) {
+      console.error(JSON.stringify({ stage: 'cli_input', errors: [`${option} must name at least one strategy`] }));
+      process.exitCode = 1;
+      return;
+    }
     if (args[i] === '--sweep' && args[i+1]) sweepName = args[++i];
     else if (args[i] === '--data' && args[i+1]) {
       const val = args[++i].toLowerCase();
@@ -686,30 +699,30 @@ async function main() {
       if (isStockDataShortcut(val)) stockMode = true;
     }
     else if (args[i].startsWith('--data=')) {
-      const val = args[i].split('=')[1].toLowerCase();
-      dataFile = DATA_SHORTCUTS[val] || args[i].split('=')[1];
+      const val = inlineValue.toLowerCase();
+      dataFile = DATA_SHORTCUTS[val] || inlineValue;
       if (isStockDataShortcut(val)) stockMode = true;
     }
     else if (args[i] === '--profile' && args[i+1]) {
       profileName = args[++i];
     }
     else if (args[i].startsWith('--profile=')) {
-      profileName = args[i].split('=')[1];
+      profileName = inlineValue;
     }
     else if (args[i] === '--fee-profile' && args[i+1]) {
       feeProfileName = args[++i];
     }
     else if (args[i].startsWith('--fee-profile=')) {
-      feeProfileName = args[i].split('=')[1];
+      feeProfileName = inlineValue;
     }
     else if ((args[i] === '--match' || args[i] === '--config-match') && args[i+1]) {
       configNameMatch = args[++i];
     }
     else if (args[i].startsWith('--match=')) {
-      configNameMatch = args[i].split('=')[1];
+      configNameMatch = inlineValue;
     }
     else if (args[i].startsWith('--config-match=')) {
-      configNameMatch = args[i].split('=')[1];
+      configNameMatch = inlineValue;
     }
     else if (args[i] === '--real') sweepName = 'real';
     else if (args[i] === '--quick') sweepName = 'quick';  // alias to real
@@ -728,7 +741,7 @@ async function main() {
     }
     else if (args[i].startsWith('--solo=')) {
       // Shorthand: --solo=RSI is same as --strategy RSI
-      cliSoloStrategy = args[i].split('=')[1];
+      cliSoloStrategy = inlineValue;
       console.log(`[SOLO MODE] Only testing strategy: ${cliSoloStrategy}`);
     }
     else if (args[i] === '--stocks') stockMode = true;
@@ -790,6 +803,11 @@ Notes:
 `);
       process.exit(0);
     }
+    else {
+      console.error(JSON.stringify({ stage: 'cli_input', errors: [`Unsupported argument: ${args[i]}. Use --help for supported options.`] }));
+      process.exitCode = 1;
+      return;
+    }
   }
 
   const resolvedInstrument = resolveInstrumentFromDataFile(dataFile);
@@ -821,6 +839,7 @@ Notes:
     process.exit(1);
   }
 
+  prepareResultsDir();
   await runParallelSweep(configs, dataFile, stockMode, profileName, feeProfileName);
 }
 

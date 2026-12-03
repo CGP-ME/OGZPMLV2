@@ -1,0 +1,132 @@
+[
+  {
+    "id": "parallel-solo-one-delimiter",
+    "valid": false,
+    "tool": "tools/parallel-backtest.js",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--solo=,"
+    ]
+  },
+  {
+    "id": "parallel-solo-delimiters-spaces",
+    "valid": false,
+    "tool": "tools/parallel-backtest.js",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--solo= , , "
+    ]
+  },
+  {
+    "id": "parallel-strategy-one-delimiter",
+    "valid": false,
+    "tool": "tools/parallel-backtest.js",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--strategy",
+      ","
+    ]
+  },
+  {
+    "id": "parallel-strategy-delimiters-spaces",
+    "valid": false,
+    "tool": "tools/parallel-backtest.js",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--strategy",
+      " , , "
+    ]
+  },
+  {
+    "id": "parallel-multi-inline",
+    "valid": true,
+    "tool": "tools/parallel-backtest.js",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--solo=RSI,MADynamicSR"
+    ]
+  },
+  {
+    "id": "parallel-multi-separated",
+    "valid": true,
+    "tool": "tools/parallel-backtest.js",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--strategy",
+      " RSI , MADynamicSR , "
+    ]
+  },
+  {
+    "id": "parallel-no-selector",
+    "valid": true,
+    "tool": "tools/parallel-backtest.js",
+    "args": [
+      "--real",
+      "--match=^baseline$",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real"
+    ]
+  },
+  {
+    "id": "matrix-solo-comma",
+    "valid": false,
+    "tool": "tools/matrix-sweep.js",
+    "args": [
+      "--conf",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--solo=,"
+    ]
+  },
+  {
+    "id": "matrix-solo-comma-spaces",
+    "valid": false,
+    "tool": "tools/matrix-sweep.js",
+    "args": [
+      "--conf",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--solo",
+      " , , "
+    ]
+  },
+  {
+    "id": "matrix-solo-rsi",
+    "valid": true,
+    "tool": "tools/matrix-sweep.js",
+    "args": [
+      "--conf",
+      "--data=tsla",
+      "--profile=current-eval",
+      "--fee-profile=ttp_real",
+      "--solo=RSI"
+    ]
+  }
+]
