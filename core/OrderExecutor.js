@@ -4024,12 +4024,13 @@ class OrderExecutor {
           const exitContract = entryPlan.exitContract;
           const frozenExitPolicy = entryPlan.frozenExitPolicy;
           const adjustedPositionSize = executedEntryPlan.sizeUsd;
+          const currentEquity = entryPlan.currentEquity;
 
           // PERMANENT TRADE RECEIPT - shows actual dollars/percent on EVERY trade (live, paper, backtest)
           // FIX 2026-03-28: adjustedPositionSize is already USD, no multiplication needed
           const actualDollars = adjustedPositionSize;
-          const actualPercent = currentBalance > 0 ? (actualDollars / currentBalance) * 100 : 0;
-          console.log(`[TRADE-RECEIPT] $${actualDollars.toFixed(2)} / $${currentBalance.toFixed(2)} = ${actualPercent.toFixed(1)}% of account | Conf: ${(tradeConfidence * 100).toFixed(0)}% | Confluence: ${sizingMultiplier}x | Strategy: ${entryStrategy}`);
+          const actualPercent = currentEquity > 0 ? (actualDollars / currentEquity) * 100 : 0;
+          console.log(`[TRADE-RECEIPT] $${actualDollars.toFixed(2)} / $${currentEquity.toFixed(2)} = ${actualPercent.toFixed(1)}% of account equity | Conf: ${(tradeConfidence * 100).toFixed(0)}% | Confluence: ${sizingMultiplier}x | Strategy: ${entryStrategy}`);
 
           console.log(`[ORCHESTRATOR-ENTRY] Winner: ${entryStrategy} | Sizing: ${sizingMultiplier}x | SL=${exitContract.stopLossPercent}%, TP=${exitContract.takeProfitPercent}%`);
 
@@ -4042,10 +4043,11 @@ class OrderExecutor {
               confidenceMultiplier,
               confidencePercent: baseP * confidenceMultiplier,
               confluenceMultiplier: sizingMultiplier,
-              finalPercent: currentBalance > 0 ? adjustedPositionSize / currentBalance : 0,
+              finalPercent: currentEquity > 0 ? adjustedPositionSize / currentEquity : 0,
               accountBalance: currentBalance,
+              accountEquity: currentEquity,
               finalSizeUsd: adjustedPositionSize,
-              formula: `${(baseP*100).toFixed(1)}% base × ${confidenceMultiplier.toFixed(2)} conf × ${sizingMultiplier.toFixed(2)} confluence = ${actualPercent.toFixed(2)}% of $${currentBalance.toFixed(0)} = $${adjustedPositionSize.toFixed(2)}`,
+              formula: `${(baseP*100).toFixed(1)}% base × ${confidenceMultiplier.toFixed(2)} conf × ${sizingMultiplier.toFixed(2)} confluence; after position/book caps and quantity rounding: ${actualPercent.toFixed(2)}% of equity $${currentEquity.toFixed(0)} = $${adjustedPositionSize.toFixed(2)}`,
             };
           }
 
@@ -4297,11 +4299,12 @@ class OrderExecutor {
           const exitContract = entryPlan.exitContract;
           const frozenExitPolicy = entryPlan.frozenExitPolicy;
           const adjustedPositionSize = executedEntryPlan.sizeUsd;
+          const currentEquity = entryPlan.currentEquity;
 
           // FIX 2026-03-28: adjustedPositionSize is already USD, no multiplication needed
           const actualDollars = adjustedPositionSize;
-          const actualPercent = currentBalance > 0 ? (actualDollars / currentBalance) * 100 : 0;
-          console.log(`[TRADE-RECEIPT] SHORT $${actualDollars.toFixed(2)} / $${currentBalance.toFixed(2)} = ${actualPercent.toFixed(1)}% of account | Conf: ${(tradeConfidence * 100).toFixed(0)}% | Confluence: ${sizingMultiplier}x | Strategy: ${entryStrategy}`);
+          const actualPercent = currentEquity > 0 ? (actualDollars / currentEquity) * 100 : 0;
+          console.log(`[TRADE-RECEIPT] SHORT $${actualDollars.toFixed(2)} / $${currentEquity.toFixed(2)} = ${actualPercent.toFixed(1)}% of account equity | Conf: ${(tradeConfidence * 100).toFixed(0)}% | Confluence: ${sizingMultiplier}x | Strategy: ${entryStrategy}`);
 
           console.log(`[ORCHESTRATOR-ENTRY] SHORT Winner: ${entryStrategy} | Sizing: ${sizingMultiplier}x | SL=${exitContract.stopLossPercent}%, TP=${exitContract.takeProfitPercent}%`);
 
@@ -4314,10 +4317,11 @@ class OrderExecutor {
               confidenceMultiplier,
               confidencePercent: baseP * confidenceMultiplier,
               confluenceMultiplier: sizingMultiplier,
-              finalPercent: currentBalance > 0 ? adjustedPositionSize / currentBalance : 0,
+              finalPercent: currentEquity > 0 ? adjustedPositionSize / currentEquity : 0,
               accountBalance: currentBalance,
+              accountEquity: currentEquity,
               finalSizeUsd: adjustedPositionSize,
-              formula: `${(baseP*100).toFixed(1)}% base × ${confidenceMultiplier.toFixed(2)} conf × ${sizingMultiplier.toFixed(2)} confluence = ${actualPercent.toFixed(2)}% of $${currentBalance.toFixed(0)} = $${adjustedPositionSize.toFixed(2)}`,
+              formula: `${(baseP*100).toFixed(1)}% base × ${confidenceMultiplier.toFixed(2)} conf × ${sizingMultiplier.toFixed(2)} confluence; after position/book caps and quantity rounding: ${actualPercent.toFixed(2)}% of equity $${currentEquity.toFixed(0)} = $${adjustedPositionSize.toFixed(2)}`,
             };
           }
 

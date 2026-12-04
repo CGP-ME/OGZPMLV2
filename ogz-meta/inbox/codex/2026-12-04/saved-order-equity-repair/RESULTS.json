@@ -1,0 +1,2114 @@
+{
+  "working-verification-final": {
+    "identity": {
+      "head": "9c607a2e26a1380e62910ed2781959a66f06bd2e",
+      "candidateTree": false,
+      "common": {
+        "core/StateManager.js": "4dfea14ea7fe4428f20a33de5ac53680c1086f0c58c682ec87b5a75a430baa3a",
+        "core/ExitContractManager.js": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+        "core/PolicyBuilder.js": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+        "foundation/ConfigLoader.js": "9156a0746c9fd78bd49862712f722cd83492238eb5e9170ffc69d779e79cb4cd",
+        "config/settings.json": "11875cd14de6437a245fa9d4bbe00932b6dd2f8707644b181c0dbd75bf8c7d89",
+        "config/internals.json": "c2ed827a1b4614d134c55699b2c0ff03298bd65f967823b5c5494f09acdb8bad"
+      },
+      "variants": {
+        "committed": "07933a01e499cb0eb49945dcabf0314c4a715b0270ce5e4fd2d35725e16da3fc",
+        "before": "a68aa6be17ea44dc04b04b7fb47d82e97987013747b10a2c5ac68f11314e2732",
+        "candidate": "f84d60ede68e8c730983dbc5d3c1a5dc70f5ea75c04d98aa00a9a7faa25e3797",
+        "working": "26cd46bfcd5a40418870b660c504175c87d9364f7386aab594ace1075074357d"
+      }
+    },
+    "records": [
+      {
+        "writer": "committed",
+        "reader": "committed",
+        "action": "BUY",
+        "existing": false,
+        "equityBefore": 10000,
+        "availableBefore": 10000,
+        "expectedFailure": false,
+        "savedTopLevelEquity": null,
+        "savedPlanEquity": 10000,
+        "requestedQuantity": 21,
+        "reconciliation": [
+          {
+            "success": true,
+            "reason": null,
+            "traceId": "trace_1796396412805_u3rx9w",
+            "signalId": "trace_1796396412805_u3rx9w:signal",
+            "decisionId": "dec_1796396412805_2680p6",
+            "symbol": "TSLA",
+            "action": "BUY",
+            "positionEffect": "open_long",
+            "brokerId": "alpaca",
+            "accountId": "synthetic-account",
+            "assetClass": "stocks",
+            "executionMode": "live",
+            "timeframe": "1m",
+            "executionRoute": "broker",
+            "executionVenue": "alpaca",
+            "marketDataBrokerId": "alpaca",
+            "orderId": "synthetic-handoff-order",
+            "brokerOrderId": "synthetic-handoff-order",
+            "webhookOrderIdMissing": false,
+            "webhookAcceptedWithoutOrderId": false,
+            "brokerFillConfirmed": true,
+            "brokerFillStatus": "filled",
+            "brokerFlatVerified": false,
+            "orderAccepted": true,
+            "stateMutationSucceeded": true,
+            "price": 10,
+            "amount": 210,
+            "orderQuantity": 21,
+            "quantityUnit": "shares",
+            "stockShareRangeFillViolation": null
+          }
+        ],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "direction": "long",
+            "sizeUsd": 210,
+            "remainingOrderQuantity": 21,
+            "sizing": {
+              "basePercent": 0.01,
+              "confidenceMultiplier": 2.1,
+              "confidencePercent": 0.021,
+              "confluenceMultiplier": 1,
+              "finalPercent": 0.021,
+              "accountBalance": 10000,
+              "finalSizeUsd": 210,
+              "formula": "1.0% base \u00d7 2.10 conf \u00d7 1.00 confluence = 2.10% of $10000 = $210.00"
+            }
+          }
+        ],
+        "orderAfter": {
+          "appliedQuantity": 21,
+          "settled": true,
+          "lastEvidenceIssue": null,
+          "lastEvidenceError": null
+        }
+      },
+      {
+        "writer": "before",
+        "reader": "before",
+        "action": "BUY",
+        "existing": false,
+        "equityBefore": 10000,
+        "availableBefore": 10000,
+        "expectedFailure": false,
+        "savedTopLevelEquity": 10000,
+        "savedPlanEquity": 10000,
+        "requestedQuantity": 21,
+        "reconciliation": [
+          {
+            "success": true,
+            "reason": null,
+            "traceId": "trace_1796396412979_tuh4lo",
+            "signalId": "trace_1796396412979_tuh4lo:signal",
+            "decisionId": "dec_1796396412979_oyk5j7",
+            "symbol": "TSLA",
+            "action": "BUY",
+            "positionEffect": "open_long",
+            "brokerId": "alpaca",
+            "accountId": "synthetic-account",
+            "assetClass": "stocks",
+            "executionMode": "live",
+            "timeframe": "1m",
+            "executionRoute": "broker",
+            "executionVenue": "alpaca",
+            "marketDataBrokerId": "alpaca",
+            "orderId": "synthetic-handoff-order",
+            "brokerOrderId": "synthetic-handoff-order",
+            "webhookOrderIdMissing": false,
+            "webhookAcceptedWithoutOrderId": false,
+            "brokerFillConfirmed": true,
+            "brokerFillStatus": "filled",
+            "brokerFlatVerified": false,
+            "orderAccepted": true,
+            "stateMutationSucceeded": true,
+            "price": 10,
+            "amount": 210,
+            "orderQuantity": 21,
+            "quantityUnit": "shares",
+            "stockShareRangeFillViolation": null
+          }
+        ],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "direction": "long",
+            "sizeUsd": 210,
+            "remainingOrderQuantity": 21,
+            "sizing": {
+              "basePercent": 0.01,
+              "confidenceMultiplier": 2.1,
+              "confidencePercent": 0.021,
+              "confluenceMultiplier": 1,
+              "finalPercent": 0.021,
+              "accountBalance": 10000,
+              "accountEquity": 10000,
+              "finalSizeUsd": 210,
+              "formula": "1.0% base \u00d7 2.10 conf \u00d7 1.00 confluence; after position/book caps and quantity rounding: 2.10% of equity $10000 = $210.00"
+            }
+          }
+        ],
+        "orderAfter": {
+          "appliedQuantity": 21,
+          "settled": true,
+          "lastEvidenceIssue": null,
+          "lastEvidenceError": null
+        }
+      },
+      {
+        "writer": "committed",
+        "reader": "before",
+        "action": "BUY",
+        "existing": false,
+        "equityBefore": 10000,
+        "availableBefore": 10000,
+        "expectedFailure": true,
+        "savedTopLevelEquity": null,
+        "savedPlanEquity": 10000,
+        "requestedQuantity": 21,
+        "reconciliation": [
+          {
+            "success": false,
+            "pending": true,
+            "reason": "broker_execution_processing_failed",
+            "error": "Cannot read properties of undefined (reading 'toFixed')",
+            "orderAccepted": true,
+            "stateMutationSucceeded": false
+          }
+        ],
+        "positions": [],
+        "orderAfter": {
+          "appliedQuantity": 0,
+          "settled": false,
+          "lastEvidenceIssue": "broker_execution_processing_failed",
+          "lastEvidenceError": "Cannot read properties of undefined (reading 'toFixed')"
+        }
+      },
+      {
+        "writer": "committed",
+        "reader": "candidate",
+        "action": "BUY",
+        "existing": false,
+        "equityBefore": 10000,
+        "availableBefore": 10000,
+        "expectedFailure": false,
+        "savedTopLevelEquity": null,
+        "savedPlanEquity": 10000,
+        "requestedQuantity": 21,
+        "reconciliation": [
+          {
+            "success": true,
+            "reason": null,
+            "traceId": "trace_1796396413033_vtb9pj",
+            "signalId": "trace_1796396413033_vtb9pj:signal",
+            "decisionId": "dec_1796396413033_oqui8y",
+            "symbol": "TSLA",
+            "action": "BUY",
+            "positionEffect": "open_long",
+            "brokerId": "alpaca",
+            "accountId": "synthetic-account",
+            "assetClass": "stocks",
+            "executionMode": "live",
+            "timeframe": "1m",
+            "executionRoute": "broker",
+            "executionVenue": "alpaca",
+            "marketDataBrokerId": "alpaca",
+            "orderId": "synthetic-handoff-order",
+            "brokerOrderId": "synthetic-handoff-order",
+            "webhookOrderIdMissing": false,
+            "webhookAcceptedWithoutOrderId": false,
+            "brokerFillConfirmed": true,
+            "brokerFillStatus": "filled",
+            "brokerFlatVerified": false,
+            "orderAccepted": true,
+            "stateMutationSucceeded": true,
+            "price": 10,
+            "amount": 210,
+            "orderQuantity": 21,
+            "quantityUnit": "shares",
+            "stockShareRangeFillViolation": null
+          }
+        ],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "direction": "long",
+            "sizeUsd": 210,
+            "remainingOrderQuantity": 21,
+            "sizing": {
+              "basePercent": 0.01,
+              "confidenceMultiplier": 2.1,
+              "confidencePercent": 0.021,
+              "confluenceMultiplier": 1,
+              "finalPercent": 0.021,
+              "accountBalance": 10000,
+              "accountEquity": 10000,
+              "finalSizeUsd": 210,
+              "formula": "1.0% base \u00d7 2.10 conf \u00d7 1.00 confluence; after position/book caps and quantity rounding: 2.10% of equity $10000 = $210.00"
+            }
+          }
+        ],
+        "orderAfter": {
+          "appliedQuantity": 21,
+          "settled": true,
+          "lastEvidenceIssue": null,
+          "lastEvidenceError": null
+        }
+      },
+      {
+        "writer": "candidate",
+        "reader": "candidate",
+        "action": "BUY",
+        "existing": false,
+        "equityBefore": 10000,
+        "availableBefore": 10000,
+        "expectedFailure": false,
+        "savedTopLevelEquity": null,
+        "savedPlanEquity": 10000,
+        "requestedQuantity": 21,
+        "reconciliation": [
+          {
+            "success": true,
+            "reason": null,
+            "traceId": "trace_1796396413066_e5lax0",
+            "signalId": "trace_1796396413066_e5lax0:signal",
+            "decisionId": "dec_1796396413066_yqdxdg",
+            "symbol": "TSLA",
+            "action": "BUY",
+            "positionEffect": "open_long",
+            "brokerId": "alpaca",
+            "accountId": "synthetic-account",
+            "assetClass": "stocks",
+            "executionMode": "live",
+            "timeframe": "1m",
+            "executionRoute": "broker",
+            "executionVenue": "alpaca",
+            "marketDataBrokerId": "alpaca",
+            "orderId": "synthetic-handoff-order",
+            "brokerOrderId": "synthetic-handoff-order",
+            "webhookOrderIdMissing": false,
+            "webhookAcceptedWithoutOrderId": false,
+            "brokerFillConfirmed": true,
+            "brokerFillStatus": "filled",
+            "brokerFlatVerified": false,
+            "orderAccepted": true,
+            "stateMutationSucceeded": true,
+            "price": 10,
+            "amount": 210,
+            "orderQuantity": 21,
+            "quantityUnit": "shares",
+            "stockShareRangeFillViolation": null
+          }
+        ],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "direction": "long",
+            "sizeUsd": 210,
+            "remainingOrderQuantity": 21,
+            "sizing": {
+              "basePercent": 0.01,
+              "confidenceMultiplier": 2.1,
+              "confidencePercent": 0.021,
+              "confluenceMultiplier": 1,
+              "finalPercent": 0.021,
+              "accountBalance": 10000,
+              "accountEquity": 10000,
+              "finalSizeUsd": 210,
+              "formula": "1.0% base \u00d7 2.10 conf \u00d7 1.00 confluence; after position/book caps and quantity rounding: 2.10% of equity $10000 = $210.00"
+            }
+          }
+        ],
+        "orderAfter": {
+          "appliedQuantity": 21,
+          "settled": true,
+          "lastEvidenceIssue": null,
+          "lastEvidenceError": null
+        }
+      },
+      {
+        "writer": "candidate",
+        "reader": "committed",
+        "action": "BUY",
+        "existing": false,
+        "equityBefore": 10000,
+        "availableBefore": 10000,
+        "expectedFailure": false,
+        "savedTopLevelEquity": null,
+        "savedPlanEquity": 10000,
+        "requestedQuantity": 21,
+        "reconciliation": [
+          {
+            "success": true,
+            "reason": null,
+            "traceId": "trace_1796396413093_jypgkv",
+            "signalId": "trace_1796396413093_jypgkv:signal",
+            "decisionId": "dec_1796396413093_m9cmqi",
+            "symbol": "TSLA",
+            "action": "BUY",
+            "positionEffect": "open_long",
+            "brokerId": "alpaca",
+            "accountId": "synthetic-account",
+            "assetClass": "stocks",
+            "executionMode": "live",
+            "timeframe": "1m",
+            "executionRoute": "broker",
+            "executionVenue": "alpaca",
+            "marketDataBrokerId": "alpaca",
+            "orderId": "synthetic-handoff-order",
+            "brokerOrderId": "synthetic-handoff-order",
+            "webhookOrderIdMissing": false,
+            "webhookAcceptedWithoutOrderId": false,
+            "brokerFillConfirmed": true,
+            "brokerFillStatus": "filled",
+            "brokerFlatVerified": false,
+            "orderAccepted": true,
+            "stateMutationSucceeded": true,
+            "price": 10,
+            "amount": 210,
+            "orderQuantity": 21,
+            "quantityUnit": "shares",
+            "stockShareRangeFillViolation": null
+          }
+        ],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "direction": "long",
+            "sizeUsd": 210,
+            "remainingOrderQuantity": 21,
+            "sizing": {
+              "basePercent": 0.01,
+              "confidenceMultiplier": 2.1,
+              "confidencePercent": 0.021,
+              "confluenceMultiplier": 1,
+              "finalPercent": 0.021,
+              "accountBalance": 10000,
+              "finalSizeUsd": 210,
+              "formula": "1.0% base \u00d7 2.10 conf \u00d7 1.00 confluence = 2.10% of $10000 = $210.00"
+            }
+          }
+        ],
+        "orderAfter": {
+          "appliedQuantity": 21,
+          "settled": true,
+          "lastEvidenceIssue": null,
+          "lastEvidenceError": null
+        }
+      },
+      {
+        "writer": "before",
+        "reader": "candidate",
+        "action": "BUY",
+        "existing": false,
+        "equityBefore": 10000,
+        "availableBefore": 10000,
+        "expectedFailure": false,
+        "savedTopLevelEquity": 10000,
+        "savedPlanEquity": 10000,
+        "requestedQuantity": 21,
+        "reconciliation": [
+          {
+            "success": true,
+            "reason": null,
+            "traceId": "trace_1796396413111_0ttsm8",
+            "signalId": "trace_1796396413111_0ttsm8:signal",
+            "decisionId": "dec_1796396413111_nkbgno",
+            "symbol": "TSLA",
+            "action": "BUY",
+            "positionEffect": "open_long",
+            "brokerId": "alpaca",
+            "accountId": "synthetic-account",
+            "assetClass": "stocks",
+            "executionMode": "live",
+            "timeframe": "1m",
+            "executionRoute": "broker",
+            "executionVenue": "alpaca",
+            "marketDataBrokerId": "alpaca",
+            "orderId": "synthetic-handoff-order",
+            "brokerOrderId": "synthetic-handoff-order",
+            "webhookOrderIdMissing": false,
+            "webhookAcceptedWithoutOrderId": false,
+            "brokerFillConfirmed": true,
+            "brokerFillStatus": "filled",
+            "brokerFlatVerified": false,
+            "orderAccepted": true,
+            "stateMutationSucceeded": true,
+            "price": 10,
+            "amount": 210,
+            "orderQuantity": 21,
+            "quantityUnit": "shares",
+            "stockShareRangeFillViolation": null
+          }
+        ],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "direction": "long",
+            "sizeUsd": 210,
+            "remainingOrderQuantity": 21,
+            "sizing": {
+              "basePercent": 0.01,
+              "confidenceMultiplier": 2.1,
+              "confidencePercent": 0.021,
+              "confluenceMultiplier": 1,
+              "finalPercent": 0.021,
+              "accountBalance": 10000,
+              "accountEquity": 10000,
+              "finalSizeUsd": 210,
+              "formula": "1.0% base \u00d7 2.10 conf \u00d7 1.00 confluence; after position/book caps and quantity rounding: 2.10% of equity $10000 = $210.00"
+            }
+          }
+        ],
+        "orderAfter": {
+          "appliedQuantity": 21,
+          "settled": true,
+          "lastEvidenceIssue": null,
+          "lastEvidenceError": null
+        }
+      },
+      {
+        "writer": "committed",
+        "reader": "working",
+        "action": "BUY",
+        "existing": false,
+        "equityBefore": 10000,
+        "availableBefore": 10000,
+        "expectedFailure": false,
+        "savedTopLevelEquity": null,
+        "savedPlanEquity": 10000,
+        "requestedQuantity": 21,
+        "reconciliation": [
+          {
+            "success": true,
+            "reason": null,
+            "traceId": "trace_1796396413127_6foprw",
+            "signalId": "trace_1796396413127_6foprw:signal",
+            "decisionId": "dec_1796396413127_hpe1on",
+            "symbol": "TSLA",
+            "action": "BUY",
+            "positionEffect": "open_long",
+            "brokerId": "alpaca",
+            "accountId": "synthetic-account",
+            "assetClass": "stocks",
+            "executionMode": "live",
+            "timeframe": "1m",
+            "executionRoute": "broker",
+            "executionVenue": "alpaca",
+            "marketDataBrokerId": "alpaca",
+            "orderId": "synthetic-handoff-order",
+            "brokerOrderId": "synthetic-handoff-order",
+            "webhookOrderIdMissing": false,
+            "webhookAcceptedWithoutOrderId": false,
+            "brokerFillConfirmed": true,
+            "brokerFillStatus": "filled",
+            "brokerFlatVerified": false,
+            "orderAccepted": true,
+            "stateMutationSucceeded": true,
+            "price": 10,
+            "amount": 210,
+            "orderQuantity": 21,
+            "quantityUnit": "shares",
+            "stockShareRangeFillViolation": null
+          }
+        ],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "direction": "long",
+            "sizeUsd": 210,
+            "remainingOrderQuantity": 21,
+            "sizing": {
+              "basePercent": 0.01,
+              "confidenceMultiplier": 2.1,
+              "confidencePercent": 0.021,
+              "confluenceMultiplier": 1,
+              "finalPercent": 0.021,
+              "accountBalance": 10000,
+              "accountEquity": 10000,
+              "finalSizeUsd": 210,
+              "formula": "1.0% base \u00d7 2.10 conf \u00d7 1.00 confluence; after position/book caps and quantity rounding: 2.10% of equity $10000 = $210.00"
+            }
+          }
+        ],
+        "orderAfter": {
+          "appliedQuantity": 21,
+          "settled": true,
+          "lastEvidenceIssue": null,
+          "lastEvidenceError": null
+        }
+      },
+      {
+        "writer": "working",
+        "reader": "working",
+        "action": "BUY",
+        "existing": false,
+        "equityBefore": 10000,
+        "availableBefore": 10000,
+        "expectedFailure": false,
+        "savedTopLevelEquity": null,
+        "savedPlanEquity": 10000,
+        "requestedQuantity": 21,
+        "reconciliation": [
+          {
+            "success": true,
+            "reason": null,
+            "traceId": "trace_1796396413161_sxej67",
+            "signalId": "trace_1796396413161_sxej67:signal",
+            "decisionId": "dec_1796396413161_qowizn",
+            "symbol": "TSLA",
+            "action": "BUY",
+            "positionEffect": "open_long",
+            "brokerId": "alpaca",
+            "accountId": "synthetic-account",
+            "assetClass": "stocks",
+            "executionMode": "live",
+            "timeframe": "1m",
+            "executionRoute": "broker",
+            "executionVenue": "alpaca",
+            "marketDataBrokerId": "alpaca",
+            "orderId": "synthetic-handoff-order",
+            "brokerOrderId": "synthetic-handoff-order",
+            "webhookOrderIdMissing": false,
+            "webhookAcceptedWithoutOrderId": false,
+            "brokerFillConfirmed": true,
+            "brokerFillStatus": "filled",
+            "brokerFlatVerified": false,
+            "orderAccepted": true,
+            "stateMutationSucceeded": true,
+            "price": 10,
+            "amount": 210,
+            "orderQuantity": 21,
+            "quantityUnit": "shares",
+            "stockShareRangeFillViolation": null
+          }
+        ],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "direction": "long",
+            "sizeUsd": 210,
+            "remainingOrderQuantity": 21,
+            "sizing": {
+              "basePercent": 0.01,
+              "confidenceMultiplier": 2.1,
+              "confidencePercent": 0.021,
+              "confluenceMultiplier": 1,
+              "finalPercent": 0.021,
+              "accountBalance": 10000,
+              "accountEquity": 10000,
+              "finalSizeUsd": 210,
+              "formula": "1.0% base \u00d7 2.10 conf \u00d7 1.00 confluence; after position/book caps and quantity rounding: 2.10% of equity $10000 = $210.00"
+            }
+          }
+        ],
+        "orderAfter": {
+          "appliedQuantity": 21,
+          "settled": true,
+          "lastEvidenceIssue": null,
+          "lastEvidenceError": null
+        }
+      },
+      {
+        "writer": "working",
+        "reader": "committed",
+        "action": "BUY",
+        "existing": false,
+        "equityBefore": 10000,
+        "availableBefore": 10000,
+        "expectedFailure": false,
+        "savedTopLevelEquity": null,
+        "savedPlanEquity": 10000,
+        "requestedQuantity": 21,
+        "reconciliation": [
+          {
+            "success": true,
+            "reason": null,
+            "traceId": "trace_1796396413185_7wkjtl",
+            "signalId": "trace_1796396413185_7wkjtl:signal",
+            "decisionId": "dec_1796396413185_c4h3z2",
+            "symbol": "TSLA",
+            "action": "BUY",
+            "positionEffect": "open_long",
+            "brokerId": "alpaca",
+            "accountId": "synthetic-account",
+            "assetClass": "stocks",
+            "executionMode": "live",
+            "timeframe": "1m",
+            "executionRoute": "broker",
+            "executionVenue": "alpaca",
+            "marketDataBrokerId": "alpaca",
+            "orderId": "synthetic-handoff-order",
+            "brokerOrderId": "synthetic-handoff-order",
+            "webhookOrderIdMissing": false,
+            "webhookAcceptedWithoutOrderId": false,
+            "brokerFillConfirmed": true,
+            "brokerFillStatus": "filled",
+            "brokerFlatVerified": false,
+            "orderAccepted": true,
+            "stateMutationSucceeded": true,
+            "price": 10,
+            "amount": 210,
+            "orderQuantity": 21,
+            "quantityUnit": "shares",
+            "stockShareRangeFillViolation": null
+          }
+        ],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "direction": "long",
+            "sizeUsd": 210,
+            "remainingOrderQuantity": 21,
+            "sizing": {
+              "basePercent": 0.01,
+              "confidenceMultiplier": 2.1,
+              "confidencePercent": 0.021,
+              "confluenceMultiplier": 1,
+              "finalPercent": 0.021,
+              "accountBalance": 10000,
+              "finalSizeUsd": 210,
+              "formula": "1.0% base \u00d7 2.10 conf \u00d7 1.00 confluence = 2.10% of $10000 = $210.00"
+            }
+          }
+        ],
+        "orderAfter": {
+          "appliedQuantity": 21,
+          "settled": true,
+          "lastEvidenceIssue": null,
+          "lastEvidenceError": null
+        }
+      },
+      {
+        "writer": "committed",
+        "reader": "candidate",
+        "action": "BUY",
+        "existing": true,
+        "equityBefore": 10000,
+        "availableBefore": 9000,
+        "expectedFailure": false,
+        "savedTopLevelEquity": null,
+        "savedPlanEquity": 10000,
+        "requestedQuantity": 18,
+        "reconciliation": [
+          {
+            "success": true,
+            "reason": null,
+            "traceId": "trace_1796396413213_6xmj5q",
+            "signalId": "trace_1796396413213_6xmj5q:signal",
+            "decisionId": "dec_1796396413213_cr7xi4",
+            "symbol": "TSLA",
+            "action": "BUY",
+            "positionEffect": "open_long",
+            "brokerId": "alpaca",
+            "accountId": "synthetic-account",
+            "assetClass": "stocks",
+            "executionMode": "live",
+            "timeframe": "1m",
+            "executionRoute": "broker",
+            "executionVenue": "alpaca",
+            "marketDataBrokerId": "alpaca",
+            "orderId": "synthetic-handoff-order",
+            "brokerOrderId": "synthetic-handoff-order",
+            "webhookOrderIdMissing": false,
+            "webhookAcceptedWithoutOrderId": false,
+            "brokerFillConfirmed": true,
+            "brokerFillStatus": "filled",
+            "brokerFlatVerified": false,
+            "orderAccepted": true,
+            "stateMutationSucceeded": true,
+            "price": 10,
+            "amount": 180,
+            "orderQuantity": 18,
+            "quantityUnit": "shares",
+            "stockShareRangeFillViolation": null
+          }
+        ],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "direction": "long",
+            "sizeUsd": 180,
+            "remainingOrderQuantity": 18,
+            "sizing": {
+              "basePercent": 0.01,
+              "confidenceMultiplier": 2.1,
+              "confidencePercent": 0.021,
+              "confluenceMultiplier": 1,
+              "finalPercent": 0.018,
+              "accountBalance": 9000,
+              "accountEquity": 10000,
+              "finalSizeUsd": 180,
+              "formula": "1.0% base \u00d7 2.10 conf \u00d7 1.00 confluence; after position/book caps and quantity rounding: 1.80% of equity $10000 = $180.00"
+            }
+          }
+        ],
+        "orderAfter": {
+          "appliedQuantity": 18,
+          "settled": true,
+          "lastEvidenceIssue": null,
+          "lastEvidenceError": null
+        }
+      },
+      {
+        "writer": "before",
+        "reader": "working",
+        "action": "BUY",
+        "existing": true,
+        "equityBefore": 10000,
+        "availableBefore": 9000,
+        "expectedFailure": false,
+        "savedTopLevelEquity": 10000,
+        "savedPlanEquity": 10000,
+        "requestedQuantity": 21,
+        "reconciliation": [
+          {
+            "success": true,
+            "reason": null,
+            "traceId": "trace_1796396413235_wcjukh",
+            "signalId": "trace_1796396413235_wcjukh:signal",
+            "decisionId": "dec_1796396413235_307cp4",
+            "symbol": "TSLA",
+            "action": "BUY",
+            "positionEffect": "open_long",
+            "brokerId": "alpaca",
+            "accountId": "synthetic-account",
+            "assetClass": "stocks",
+            "executionMode": "live",
+            "timeframe": "1m",
+            "executionRoute": "broker",
+            "executionVenue": "alpaca",
+            "marketDataBrokerId": "alpaca",
+            "orderId": "synthetic-handoff-order",
+            "brokerOrderId": "synthetic-handoff-order",
+            "webhookOrderIdMissing": false,
+            "webhookAcceptedWithoutOrderId": false,
+            "brokerFillConfirmed": true,
+            "brokerFillStatus": "filled",
+            "brokerFlatVerified": false,
+            "orderAccepted": true,
+            "stateMutationSucceeded": true,
+            "price": 10,
+            "amount": 210,
+            "orderQuantity": 21,
+            "quantityUnit": "shares",
+            "stockShareRangeFillViolation": null
+          }
+        ],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "direction": "long",
+            "sizeUsd": 210,
+            "remainingOrderQuantity": 21,
+            "sizing": {
+              "basePercent": 0.01,
+              "confidenceMultiplier": 2.1,
+              "confidencePercent": 0.021,
+              "confluenceMultiplier": 1,
+              "finalPercent": 0.021,
+              "accountBalance": 9000,
+              "accountEquity": 10000,
+              "finalSizeUsd": 210,
+              "formula": "1.0% base \u00d7 2.10 conf \u00d7 1.00 confluence; after position/book caps and quantity rounding: 2.10% of equity $10000 = $210.00"
+            }
+          }
+        ],
+        "orderAfter": {
+          "appliedQuantity": 21,
+          "settled": true,
+          "lastEvidenceIssue": null,
+          "lastEvidenceError": null
+        }
+      },
+      {
+        "writer": "committed",
+        "reader": "committed",
+        "action": "SELL_SHORT",
+        "existing": false,
+        "equityBefore": 10000,
+        "availableBefore": 10000,
+        "expectedFailure": false,
+        "savedTopLevelEquity": null,
+        "savedPlanEquity": 10000,
+        "requestedQuantity": 21,
+        "reconciliation": [
+          {
+            "success": true,
+            "reason": null,
+            "traceId": "trace_1796396413252_gz49lj",
+            "signalId": "trace_1796396413252_gz49lj:signal",
+            "decisionId": "dec_1796396413252_1fp4nd",
+            "symbol": "TSLA",
+            "action": "SELL_SHORT",
+            "positionEffect": "open_short",
+            "brokerId": "alpaca",
+            "accountId": "synthetic-account",
+            "assetClass": "stocks",
+            "executionMode": "live",
+            "timeframe": "1m",
+            "executionRoute": "broker",
+            "executionVenue": "alpaca",
+            "marketDataBrokerId": "alpaca",
+            "orderId": "synthetic-handoff-order",
+            "brokerOrderId": "synthetic-handoff-order",
+            "webhookOrderIdMissing": false,
+            "webhookAcceptedWithoutOrderId": false,
+            "brokerFillConfirmed": true,
+            "brokerFillStatus": "filled",
+            "brokerFlatVerified": false,
+            "orderAccepted": true,
+            "stateMutationSucceeded": true,
+            "price": 10,
+            "amount": 210,
+            "orderQuantity": 21,
+            "quantityUnit": "shares",
+            "stockShareRangeFillViolation": null
+          }
+        ],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "direction": "short",
+            "sizeUsd": 210,
+            "remainingOrderQuantity": 21,
+            "sizing": {
+              "basePercent": 0.01,
+              "confidenceMultiplier": 2.1,
+              "confidencePercent": 0.021,
+              "confluenceMultiplier": 1,
+              "finalPercent": 0.021,
+              "accountBalance": 10000,
+              "finalSizeUsd": 210,
+              "formula": "1.0% base \u00d7 2.10 conf \u00d7 1.00 confluence = 2.10% of $10000 = $210.00"
+            }
+          }
+        ],
+        "orderAfter": {
+          "appliedQuantity": 21,
+          "settled": true,
+          "lastEvidenceIssue": null,
+          "lastEvidenceError": null
+        }
+      },
+      {
+        "writer": "before",
+        "reader": "before",
+        "action": "SELL_SHORT",
+        "existing": false,
+        "equityBefore": 10000,
+        "availableBefore": 10000,
+        "expectedFailure": false,
+        "savedTopLevelEquity": 10000,
+        "savedPlanEquity": 10000,
+        "requestedQuantity": 21,
+        "reconciliation": [
+          {
+            "success": true,
+            "reason": null,
+            "traceId": "trace_1796396413271_1ukom3",
+            "signalId": "trace_1796396413271_1ukom3:signal",
+            "decisionId": "dec_1796396413271_69bm70",
+            "symbol": "TSLA",
+            "action": "SELL_SHORT",
+            "positionEffect": "open_short",
+            "brokerId": "alpaca",
+            "accountId": "synthetic-account",
+            "assetClass": "stocks",
+            "executionMode": "live",
+            "timeframe": "1m",
+            "executionRoute": "broker",
+            "executionVenue": "alpaca",
+            "marketDataBrokerId": "alpaca",
+            "orderId": "synthetic-handoff-order",
+            "brokerOrderId": "synthetic-handoff-order",
+            "webhookOrderIdMissing": false,
+            "webhookAcceptedWithoutOrderId": false,
+            "brokerFillConfirmed": true,
+            "brokerFillStatus": "filled",
+            "brokerFlatVerified": false,
+            "orderAccepted": true,
+            "stateMutationSucceeded": true,
+            "price": 10,
+            "amount": 210,
+            "orderQuantity": 21,
+            "quantityUnit": "shares",
+            "stockShareRangeFillViolation": null
+          }
+        ],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "direction": "short",
+            "sizeUsd": 210,
+            "remainingOrderQuantity": 21,
+            "sizing": {
+              "basePercent": 0.01,
+              "confidenceMultiplier": 2.1,
+              "confidencePercent": 0.021,
+              "confluenceMultiplier": 1,
+              "finalPercent": 0.021,
+              "accountBalance": 10000,
+              "accountEquity": 10000,
+              "finalSizeUsd": 210,
+              "formula": "1.0% base \u00d7 2.10 conf \u00d7 1.00 confluence; after position/book caps and quantity rounding: 2.10% of equity $10000 = $210.00"
+            }
+          }
+        ],
+        "orderAfter": {
+          "appliedQuantity": 21,
+          "settled": true,
+          "lastEvidenceIssue": null,
+          "lastEvidenceError": null
+        }
+      },
+      {
+        "writer": "committed",
+        "reader": "before",
+        "action": "SELL_SHORT",
+        "existing": false,
+        "equityBefore": 10000,
+        "availableBefore": 10000,
+        "expectedFailure": true,
+        "savedTopLevelEquity": null,
+        "savedPlanEquity": 10000,
+        "requestedQuantity": 21,
+        "reconciliation": [
+          {
+            "success": false,
+            "pending": true,
+            "reason": "broker_execution_processing_failed",
+            "error": "Cannot read properties of undefined (reading 'toFixed')",
+            "orderAccepted": true,
+            "stateMutationSucceeded": false
+          }
+        ],
+        "positions": [],
+        "orderAfter": {
+          "appliedQuantity": 0,
+          "settled": false,
+          "lastEvidenceIssue": "broker_execution_processing_failed",
+          "lastEvidenceError": "Cannot read properties of undefined (reading 'toFixed')"
+        }
+      },
+      {
+        "writer": "committed",
+        "reader": "candidate",
+        "action": "SELL_SHORT",
+        "existing": false,
+        "equityBefore": 10000,
+        "availableBefore": 10000,
+        "expectedFailure": false,
+        "savedTopLevelEquity": null,
+        "savedPlanEquity": 10000,
+        "requestedQuantity": 21,
+        "reconciliation": [
+          {
+            "success": true,
+            "reason": null,
+            "traceId": "trace_1796396413304_d3uyvj",
+            "signalId": "trace_1796396413304_d3uyvj:signal",
+            "decisionId": "dec_1796396413304_hpahal",
+            "symbol": "TSLA",
+            "action": "SELL_SHORT",
+            "positionEffect": "open_short",
+            "brokerId": "alpaca",
+            "accountId": "synthetic-account",
+            "assetClass": "stocks",
+            "executionMode": "live",
+            "timeframe": "1m",
+            "executionRoute": "broker",
+            "executionVenue": "alpaca",
+            "marketDataBrokerId": "alpaca",
+            "orderId": "synthetic-handoff-order",
+            "brokerOrderId": "synthetic-handoff-order",
+            "webhookOrderIdMissing": false,
+            "webhookAcceptedWithoutOrderId": false,
+            "brokerFillConfirmed": true,
+            "brokerFillStatus": "filled",
+            "brokerFlatVerified": false,
+            "orderAccepted": true,
+            "stateMutationSucceeded": true,
+            "price": 10,
+            "amount": 210,
+            "orderQuantity": 21,
+            "quantityUnit": "shares",
+            "stockShareRangeFillViolation": null
+          }
+        ],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "direction": "short",
+            "sizeUsd": 210,
+            "remainingOrderQuantity": 21,
+            "sizing": {
+              "basePercent": 0.01,
+              "confidenceMultiplier": 2.1,
+              "confidencePercent": 0.021,
+              "confluenceMultiplier": 1,
+              "finalPercent": 0.021,
+              "accountBalance": 10000,
+              "accountEquity": 10000,
+              "finalSizeUsd": 210,
+              "formula": "1.0% base \u00d7 2.10 conf \u00d7 1.00 confluence; after position/book caps and quantity rounding: 2.10% of equity $10000 = $210.00"
+            }
+          }
+        ],
+        "orderAfter": {
+          "appliedQuantity": 21,
+          "settled": true,
+          "lastEvidenceIssue": null,
+          "lastEvidenceError": null
+        }
+      },
+      {
+        "writer": "candidate",
+        "reader": "candidate",
+        "action": "SELL_SHORT",
+        "existing": false,
+        "equityBefore": 10000,
+        "availableBefore": 10000,
+        "expectedFailure": false,
+        "savedTopLevelEquity": null,
+        "savedPlanEquity": 10000,
+        "requestedQuantity": 21,
+        "reconciliation": [
+          {
+            "success": true,
+            "reason": null,
+            "traceId": "trace_1796396413329_s21bkv",
+            "signalId": "trace_1796396413329_s21bkv:signal",
+            "decisionId": "dec_1796396413329_11p8nm",
+            "symbol": "TSLA",
+            "action": "SELL_SHORT",
+            "positionEffect": "open_short",
+            "brokerId": "alpaca",
+            "accountId": "synthetic-account",
+            "assetClass": "stocks",
+            "executionMode": "live",
+            "timeframe": "1m",
+            "executionRoute": "broker",
+            "executionVenue": "alpaca",
+            "marketDataBrokerId": "alpaca",
+            "orderId": "synthetic-handoff-order",
+            "brokerOrderId": "synthetic-handoff-order",
+            "webhookOrderIdMissing": false,
+            "webhookAcceptedWithoutOrderId": false,
+            "brokerFillConfirmed": true,
+            "brokerFillStatus": "filled",
+            "brokerFlatVerified": false,
+            "orderAccepted": true,
+            "stateMutationSucceeded": true,
+            "price": 10,
+            "amount": 210,
+            "orderQuantity": 21,
+            "quantityUnit": "shares",
+            "stockShareRangeFillViolation": null
+          }
+        ],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "direction": "short",
+            "sizeUsd": 210,
+            "remainingOrderQuantity": 21,
+            "sizing": {
+              "basePercent": 0.01,
+              "confidenceMultiplier": 2.1,
+              "confidencePercent": 0.021,
+              "confluenceMultiplier": 1,
+              "finalPercent": 0.021,
+              "accountBalance": 10000,
+              "accountEquity": 10000,
+              "finalSizeUsd": 210,
+              "formula": "1.0% base \u00d7 2.10 conf \u00d7 1.00 confluence; after position/book caps and quantity rounding: 2.10% of equity $10000 = $210.00"
+            }
+          }
+        ],
+        "orderAfter": {
+          "appliedQuantity": 21,
+          "settled": true,
+          "lastEvidenceIssue": null,
+          "lastEvidenceError": null
+        }
+      },
+      {
+        "writer": "candidate",
+        "reader": "committed",
+        "action": "SELL_SHORT",
+        "existing": false,
+        "equityBefore": 10000,
+        "availableBefore": 10000,
+        "expectedFailure": false,
+        "savedTopLevelEquity": null,
+        "savedPlanEquity": 10000,
+        "requestedQuantity": 21,
+        "reconciliation": [
+          {
+            "success": true,
+            "reason": null,
+            "traceId": "trace_1796396413348_tm0g8g",
+            "signalId": "trace_1796396413348_tm0g8g:signal",
+            "decisionId": "dec_1796396413348_03v00d",
+            "symbol": "TSLA",
+            "action": "SELL_SHORT",
+            "positionEffect": "open_short",
+            "brokerId": "alpaca",
+            "accountId": "synthetic-account",
+            "assetClass": "stocks",
+            "executionMode": "live",
+            "timeframe": "1m",
+            "executionRoute": "broker",
+            "executionVenue": "alpaca",
+            "marketDataBrokerId": "alpaca",
+            "orderId": "synthetic-handoff-order",
+            "brokerOrderId": "synthetic-handoff-order",
+            "webhookOrderIdMissing": false,
+            "webhookAcceptedWithoutOrderId": false,
+            "brokerFillConfirmed": true,
+            "brokerFillStatus": "filled",
+            "brokerFlatVerified": false,
+            "orderAccepted": true,
+            "stateMutationSucceeded": true,
+            "price": 10,
+            "amount": 210,
+            "orderQuantity": 21,
+            "quantityUnit": "shares",
+            "stockShareRangeFillViolation": null
+          }
+        ],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "direction": "short",
+            "sizeUsd": 210,
+            "remainingOrderQuantity": 21,
+            "sizing": {
+              "basePercent": 0.01,
+              "confidenceMultiplier": 2.1,
+              "confidencePercent": 0.021,
+              "confluenceMultiplier": 1,
+              "finalPercent": 0.021,
+              "accountBalance": 10000,
+              "finalSizeUsd": 210,
+              "formula": "1.0% base \u00d7 2.10 conf \u00d7 1.00 confluence = 2.10% of $10000 = $210.00"
+            }
+          }
+        ],
+        "orderAfter": {
+          "appliedQuantity": 21,
+          "settled": true,
+          "lastEvidenceIssue": null,
+          "lastEvidenceError": null
+        }
+      },
+      {
+        "writer": "before",
+        "reader": "candidate",
+        "action": "SELL_SHORT",
+        "existing": false,
+        "equityBefore": 10000,
+        "availableBefore": 10000,
+        "expectedFailure": false,
+        "savedTopLevelEquity": 10000,
+        "savedPlanEquity": 10000,
+        "requestedQuantity": 21,
+        "reconciliation": [
+          {
+            "success": true,
+            "reason": null,
+            "traceId": "trace_1796396413363_tusjnr",
+            "signalId": "trace_1796396413363_tusjnr:signal",
+            "decisionId": "dec_1796396413363_o6br2w",
+            "symbol": "TSLA",
+            "action": "SELL_SHORT",
+            "positionEffect": "open_short",
+            "brokerId": "alpaca",
+            "accountId": "synthetic-account",
+            "assetClass": "stocks",
+            "executionMode": "live",
+            "timeframe": "1m",
+            "executionRoute": "broker",
+            "executionVenue": "alpaca",
+            "marketDataBrokerId": "alpaca",
+            "orderId": "synthetic-handoff-order",
+            "brokerOrderId": "synthetic-handoff-order",
+            "webhookOrderIdMissing": false,
+            "webhookAcceptedWithoutOrderId": false,
+            "brokerFillConfirmed": true,
+            "brokerFillStatus": "filled",
+            "brokerFlatVerified": false,
+            "orderAccepted": true,
+            "stateMutationSucceeded": true,
+            "price": 10,
+            "amount": 210,
+            "orderQuantity": 21,
+            "quantityUnit": "shares",
+            "stockShareRangeFillViolation": null
+          }
+        ],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "direction": "short",
+            "sizeUsd": 210,
+            "remainingOrderQuantity": 21,
+            "sizing": {
+              "basePercent": 0.01,
+              "confidenceMultiplier": 2.1,
+              "confidencePercent": 0.021,
+              "confluenceMultiplier": 1,
+              "finalPercent": 0.021,
+              "accountBalance": 10000,
+              "accountEquity": 10000,
+              "finalSizeUsd": 210,
+              "formula": "1.0% base \u00d7 2.10 conf \u00d7 1.00 confluence; after position/book caps and quantity rounding: 2.10% of equity $10000 = $210.00"
+            }
+          }
+        ],
+        "orderAfter": {
+          "appliedQuantity": 21,
+          "settled": true,
+          "lastEvidenceIssue": null,
+          "lastEvidenceError": null
+        }
+      },
+      {
+        "writer": "committed",
+        "reader": "working",
+        "action": "SELL_SHORT",
+        "existing": false,
+        "equityBefore": 10000,
+        "availableBefore": 10000,
+        "expectedFailure": false,
+        "savedTopLevelEquity": null,
+        "savedPlanEquity": 10000,
+        "requestedQuantity": 21,
+        "reconciliation": [
+          {
+            "success": true,
+            "reason": null,
+            "traceId": "trace_1796396413377_8riw9h",
+            "signalId": "trace_1796396413377_8riw9h:signal",
+            "decisionId": "dec_1796396413377_pnviol",
+            "symbol": "TSLA",
+            "action": "SELL_SHORT",
+            "positionEffect": "open_short",
+            "brokerId": "alpaca",
+            "accountId": "synthetic-account",
+            "assetClass": "stocks",
+            "executionMode": "live",
+            "timeframe": "1m",
+            "executionRoute": "broker",
+            "executionVenue": "alpaca",
+            "marketDataBrokerId": "alpaca",
+            "orderId": "synthetic-handoff-order",
+            "brokerOrderId": "synthetic-handoff-order",
+            "webhookOrderIdMissing": false,
+            "webhookAcceptedWithoutOrderId": false,
+            "brokerFillConfirmed": true,
+            "brokerFillStatus": "filled",
+            "brokerFlatVerified": false,
+            "orderAccepted": true,
+            "stateMutationSucceeded": true,
+            "price": 10,
+            "amount": 210,
+            "orderQuantity": 21,
+            "quantityUnit": "shares",
+            "stockShareRangeFillViolation": null
+          }
+        ],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "direction": "short",
+            "sizeUsd": 210,
+            "remainingOrderQuantity": 21,
+            "sizing": {
+              "basePercent": 0.01,
+              "confidenceMultiplier": 2.1,
+              "confidencePercent": 0.021,
+              "confluenceMultiplier": 1,
+              "finalPercent": 0.021,
+              "accountBalance": 10000,
+              "accountEquity": 10000,
+              "finalSizeUsd": 210,
+              "formula": "1.0% base \u00d7 2.10 conf \u00d7 1.00 confluence; after position/book caps and quantity rounding: 2.10% of equity $10000 = $210.00"
+            }
+          }
+        ],
+        "orderAfter": {
+          "appliedQuantity": 21,
+          "settled": true,
+          "lastEvidenceIssue": null,
+          "lastEvidenceError": null
+        }
+      },
+      {
+        "writer": "working",
+        "reader": "working",
+        "action": "SELL_SHORT",
+        "existing": false,
+        "equityBefore": 10000,
+        "availableBefore": 10000,
+        "expectedFailure": false,
+        "savedTopLevelEquity": null,
+        "savedPlanEquity": 10000,
+        "requestedQuantity": 21,
+        "reconciliation": [
+          {
+            "success": true,
+            "reason": null,
+            "traceId": "trace_1796396413393_jcwbh5",
+            "signalId": "trace_1796396413393_jcwbh5:signal",
+            "decisionId": "dec_1796396413393_rc9qxn",
+            "symbol": "TSLA",
+            "action": "SELL_SHORT",
+            "positionEffect": "open_short",
+            "brokerId": "alpaca",
+            "accountId": "synthetic-account",
+            "assetClass": "stocks",
+            "executionMode": "live",
+            "timeframe": "1m",
+            "executionRoute": "broker",
+            "executionVenue": "alpaca",
+            "marketDataBrokerId": "alpaca",
+            "orderId": "synthetic-handoff-order",
+            "brokerOrderId": "synthetic-handoff-order",
+            "webhookOrderIdMissing": false,
+            "webhookAcceptedWithoutOrderId": false,
+            "brokerFillConfirmed": true,
+            "brokerFillStatus": "filled",
+            "brokerFlatVerified": false,
+            "orderAccepted": true,
+            "stateMutationSucceeded": true,
+            "price": 10,
+            "amount": 210,
+            "orderQuantity": 21,
+            "quantityUnit": "shares",
+            "stockShareRangeFillViolation": null
+          }
+        ],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "direction": "short",
+            "sizeUsd": 210,
+            "remainingOrderQuantity": 21,
+            "sizing": {
+              "basePercent": 0.01,
+              "confidenceMultiplier": 2.1,
+              "confidencePercent": 0.021,
+              "confluenceMultiplier": 1,
+              "finalPercent": 0.021,
+              "accountBalance": 10000,
+              "accountEquity": 10000,
+              "finalSizeUsd": 210,
+              "formula": "1.0% base \u00d7 2.10 conf \u00d7 1.00 confluence; after position/book caps and quantity rounding: 2.10% of equity $10000 = $210.00"
+            }
+          }
+        ],
+        "orderAfter": {
+          "appliedQuantity": 21,
+          "settled": true,
+          "lastEvidenceIssue": null,
+          "lastEvidenceError": null
+        }
+      },
+      {
+        "writer": "working",
+        "reader": "committed",
+        "action": "SELL_SHORT",
+        "existing": false,
+        "equityBefore": 10000,
+        "availableBefore": 10000,
+        "expectedFailure": false,
+        "savedTopLevelEquity": null,
+        "savedPlanEquity": 10000,
+        "requestedQuantity": 21,
+        "reconciliation": [
+          {
+            "success": true,
+            "reason": null,
+            "traceId": "trace_1796396413418_ce0fd3",
+            "signalId": "trace_1796396413418_ce0fd3:signal",
+            "decisionId": "dec_1796396413418_ymk1t8",
+            "symbol": "TSLA",
+            "action": "SELL_SHORT",
+            "positionEffect": "open_short",
+            "brokerId": "alpaca",
+            "accountId": "synthetic-account",
+            "assetClass": "stocks",
+            "executionMode": "live",
+            "timeframe": "1m",
+            "executionRoute": "broker",
+            "executionVenue": "alpaca",
+            "marketDataBrokerId": "alpaca",
+            "orderId": "synthetic-handoff-order",
+            "brokerOrderId": "synthetic-handoff-order",
+            "webhookOrderIdMissing": false,
+            "webhookAcceptedWithoutOrderId": false,
+            "brokerFillConfirmed": true,
+            "brokerFillStatus": "filled",
+            "brokerFlatVerified": false,
+            "orderAccepted": true,
+            "stateMutationSucceeded": true,
+            "price": 10,
+            "amount": 210,
+            "orderQuantity": 21,
+            "quantityUnit": "shares",
+            "stockShareRangeFillViolation": null
+          }
+        ],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "direction": "short",
+            "sizeUsd": 210,
+            "remainingOrderQuantity": 21,
+            "sizing": {
+              "basePercent": 0.01,
+              "confidenceMultiplier": 2.1,
+              "confidencePercent": 0.021,
+              "confluenceMultiplier": 1,
+              "finalPercent": 0.021,
+              "accountBalance": 10000,
+              "finalSizeUsd": 210,
+              "formula": "1.0% base \u00d7 2.10 conf \u00d7 1.00 confluence = 2.10% of $10000 = $210.00"
+            }
+          }
+        ],
+        "orderAfter": {
+          "appliedQuantity": 21,
+          "settled": true,
+          "lastEvidenceIssue": null,
+          "lastEvidenceError": null
+        }
+      },
+      {
+        "writer": "committed",
+        "reader": "candidate",
+        "action": "SELL_SHORT",
+        "existing": true,
+        "equityBefore": 10000,
+        "availableBefore": 9000,
+        "expectedFailure": false,
+        "savedTopLevelEquity": null,
+        "savedPlanEquity": 10000,
+        "requestedQuantity": 18,
+        "reconciliation": [
+          {
+            "success": true,
+            "reason": null,
+            "traceId": "trace_1796396413438_f01gqv",
+            "signalId": "trace_1796396413438_f01gqv:signal",
+            "decisionId": "dec_1796396413438_o2fn4v",
+            "symbol": "TSLA",
+            "action": "SELL_SHORT",
+            "positionEffect": "open_short",
+            "brokerId": "alpaca",
+            "accountId": "synthetic-account",
+            "assetClass": "stocks",
+            "executionMode": "live",
+            "timeframe": "1m",
+            "executionRoute": "broker",
+            "executionVenue": "alpaca",
+            "marketDataBrokerId": "alpaca",
+            "orderId": "synthetic-handoff-order",
+            "brokerOrderId": "synthetic-handoff-order",
+            "webhookOrderIdMissing": false,
+            "webhookAcceptedWithoutOrderId": false,
+            "brokerFillConfirmed": true,
+            "brokerFillStatus": "filled",
+            "brokerFlatVerified": false,
+            "orderAccepted": true,
+            "stateMutationSucceeded": true,
+            "price": 10,
+            "amount": 180,
+            "orderQuantity": 18,
+            "quantityUnit": "shares",
+            "stockShareRangeFillViolation": null
+          }
+        ],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "direction": "short",
+            "sizeUsd": 180,
+            "remainingOrderQuantity": 18,
+            "sizing": {
+              "basePercent": 0.01,
+              "confidenceMultiplier": 2.1,
+              "confidencePercent": 0.021,
+              "confluenceMultiplier": 1,
+              "finalPercent": 0.018,
+              "accountBalance": 9000,
+              "accountEquity": 10000,
+              "finalSizeUsd": 180,
+              "formula": "1.0% base \u00d7 2.10 conf \u00d7 1.00 confluence; after position/book caps and quantity rounding: 1.80% of equity $10000 = $180.00"
+            }
+          }
+        ],
+        "orderAfter": {
+          "appliedQuantity": 18,
+          "settled": true,
+          "lastEvidenceIssue": null,
+          "lastEvidenceError": null
+        }
+      },
+      {
+        "writer": "before",
+        "reader": "working",
+        "action": "SELL_SHORT",
+        "existing": true,
+        "equityBefore": 10000,
+        "availableBefore": 9000,
+        "expectedFailure": false,
+        "savedTopLevelEquity": 10000,
+        "savedPlanEquity": 10000,
+        "requestedQuantity": 21,
+        "reconciliation": [
+          {
+            "success": true,
+            "reason": null,
+            "traceId": "trace_1796396413462_qqfuxc",
+            "signalId": "trace_1796396413462_qqfuxc:signal",
+            "decisionId": "dec_1796396413462_o3lz5q",
+            "symbol": "TSLA",
+            "action": "SELL_SHORT",
+            "positionEffect": "open_short",
+            "brokerId": "alpaca",
+            "accountId": "synthetic-account",
+            "assetClass": "stocks",
+            "executionMode": "live",
+            "timeframe": "1m",
+            "executionRoute": "broker",
+            "executionVenue": "alpaca",
+            "marketDataBrokerId": "alpaca",
+            "orderId": "synthetic-handoff-order",
+            "brokerOrderId": "synthetic-handoff-order",
+            "webhookOrderIdMissing": false,
+            "webhookAcceptedWithoutOrderId": false,
+            "brokerFillConfirmed": true,
+            "brokerFillStatus": "filled",
+            "brokerFlatVerified": false,
+            "orderAccepted": true,
+            "stateMutationSucceeded": true,
+            "price": 10,
+            "amount": 210,
+            "orderQuantity": 21,
+            "quantityUnit": "shares",
+            "stockShareRangeFillViolation": null
+          }
+        ],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "direction": "short",
+            "sizeUsd": 210,
+            "remainingOrderQuantity": 21,
+            "sizing": {
+              "basePercent": 0.01,
+              "confidenceMultiplier": 2.1,
+              "confidencePercent": 0.021,
+              "confluenceMultiplier": 1,
+              "finalPercent": 0.021,
+              "accountBalance": 9000,
+              "accountEquity": 10000,
+              "finalSizeUsd": 210,
+              "formula": "1.0% base \u00d7 2.10 conf \u00d7 1.00 confluence; after position/book caps and quantity rounding: 2.10% of equity $10000 = $210.00"
+            }
+          }
+        ],
+        "orderAfter": {
+          "appliedQuantity": 21,
+          "settled": true,
+          "lastEvidenceIssue": null,
+          "lastEvidenceError": null
+        }
+      }
+    ],
+    "completion": {
+      "complete": true,
+      "candidateTree": false,
+      "records": 24,
+      "expectedBaselineFailures": 2,
+      "limitation": "Actual saved order and local fill accounting with synthetic broker replies; no OS restart, network, journal transport or live activation."
+    },
+    "logSha256": "9449c04b399b6a606bfd62ba77aea9cb268d68f73058c707ae1fc34dd1dae0c1"
+  },
+  "candidate-verification-final": {
+    "identity": {
+      "head": "9c607a2e26a1380e62910ed2781959a66f06bd2e",
+      "candidateTree": true,
+      "common": {
+        "config/internals.json": "f29bf863fb12eb190e8749daa0655ea94a571d3448fa85e1cd59ffbb7ba301be",
+        "config/settings.json": "978f7b8104d67e8fb03be7af59f5430ec7ad37480273a2979185b60ed3314e19",
+        "core/ExitContractManager.js": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+        "core/StateManager.js": "3dfa449c965baa5cd16f59d1891a72ff8565e77260aacac922a3b2b5ac823e92",
+        "core/StrategyOrchestrator.js": "1dfedc8a023e364b31539f0acafdae038b6bb4eb8f3dff4157e0a40ca1b491da",
+        "core/TradingLoop.js": "5d0ea471490a4b49b0fcb6ff51e16d6044f5685f785768c7168df76479245a7f",
+        "core/dto/DecisionLedgerSchema.js": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+        "foundation/ConfigLoader.js": "108cfa7a56de16b84cf89c4fe02a11261edc3c3322945f7659e214ff264a9aff",
+        "modules/DonchianBreakout.js": "7b63c758d5d2b6d6b48be8eb4dc96509834aab4f2bb7b34a69005b7b0883a6c9",
+        "modules/EMATrendRetest.js": "a3d57b692ff73ae2f35b7b0310c6d7749c2d0559c63767eb4b7a427b77c9b7ba",
+        "modules/PropSafeEMAPullback.js": "8403ca2d10621dbbc1e49551a1e1d8eaedc4ef85edaccef566da6d61cbec6393",
+        "modules/RSI2MeanReversion.js": "1a87c679dcad043dd1d049614c5a598a9052849713363432bc2e78fa0fcf2611",
+        "modules/TimeSeriesMomentum.js": "b0fc74452a482ba780b3763f7854322f8e9e5711859a0ac39fc5726edd14f900",
+        "ogzprime-ssl-server.js": "17db39d7768c517bcabc66a88c2375994824f5ea9c84e870dc1ff12bc9e62bd2",
+        "test/mercury-astra-challenger.test.js": "10b4a7679656e05e43995d95f3e4b4e687d086c707b79a1c8780689d34b37689",
+        "test/session-router-fail-safe.test.js": "ea038ae0c7238d44b873b0bec938cea5105be15fb95dc6087a4e77ea56fc346a",
+        "test/trade-replay-capture-contract.test.js": "9f9934dc6b4db65b27851d0d44eb6b4ad5d35c160bc724b5d5fffb896358fd43",
+        "trai_brain/mercury-bridge/react-loop.js": "00d124bbf097343878fd163b15f3ca817595393a67f5691f9e1326b1dfab9644"
+      },
+      "variants": {
+        "committed": "07933a01e499cb0eb49945dcabf0314c4a715b0270ce5e4fd2d35725e16da3fc",
+        "before": "a68aa6be17ea44dc04b04b7fb47d82e97987013747b10a2c5ac68f11314e2732",
+        "candidate": "f84d60ede68e8c730983dbc5d3c1a5dc70f5ea75c04d98aa00a9a7faa25e3797",
+        "working": "26cd46bfcd5a40418870b660c504175c87d9364f7386aab594ace1075074357d"
+      }
+    },
+    "records": [
+      {
+        "writer": "committed",
+        "reader": "candidate",
+        "action": "BUY",
+        "existing": false,
+        "equityBefore": 10000,
+        "availableBefore": 10000,
+        "expectedFailure": false,
+        "savedTopLevelEquity": null,
+        "savedPlanEquity": 10000,
+        "requestedQuantity": 21,
+        "reconciliation": [
+          {
+            "success": true,
+            "reason": null,
+            "traceId": "trace_1796396368450_cjafml",
+            "signalId": "trace_1796396368450_cjafml:signal",
+            "decisionId": "dec_1796396368450_9cxs6g",
+            "symbol": "TSLA",
+            "action": "BUY",
+            "positionEffect": "open_long",
+            "brokerId": "alpaca",
+            "accountId": "synthetic-account",
+            "assetClass": "stocks",
+            "executionMode": "live",
+            "timeframe": "1m",
+            "executionRoute": "broker",
+            "executionVenue": "alpaca",
+            "marketDataBrokerId": "alpaca",
+            "orderId": "synthetic-handoff-order",
+            "brokerOrderId": "synthetic-handoff-order",
+            "webhookOrderIdMissing": false,
+            "webhookAcceptedWithoutOrderId": false,
+            "brokerFillConfirmed": true,
+            "brokerFillStatus": "filled",
+            "brokerFlatVerified": false,
+            "orderAccepted": true,
+            "stateMutationSucceeded": true,
+            "price": 10,
+            "amount": 210,
+            "orderQuantity": 21,
+            "quantityUnit": "shares",
+            "stockShareRangeFillViolation": null
+          }
+        ],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "direction": "long",
+            "sizeUsd": 210,
+            "remainingOrderQuantity": 21,
+            "sizing": {
+              "basePercent": 0.01,
+              "confidenceMultiplier": 2.1,
+              "confidencePercent": 0.021,
+              "confluenceMultiplier": 1,
+              "finalPercent": 0.021,
+              "accountBalance": 10000,
+              "accountEquity": 10000,
+              "finalSizeUsd": 210,
+              "formula": "1.0% base \u00d7 2.10 conf \u00d7 1.00 confluence; after position/book caps and quantity rounding: 2.10% of equity $10000 = $210.00"
+            }
+          }
+        ],
+        "orderAfter": {
+          "appliedQuantity": 21,
+          "settled": true,
+          "lastEvidenceIssue": null,
+          "lastEvidenceError": null
+        }
+      },
+      {
+        "writer": "candidate",
+        "reader": "candidate",
+        "action": "BUY",
+        "existing": false,
+        "equityBefore": 10000,
+        "availableBefore": 10000,
+        "expectedFailure": false,
+        "savedTopLevelEquity": null,
+        "savedPlanEquity": 10000,
+        "requestedQuantity": 21,
+        "reconciliation": [
+          {
+            "success": true,
+            "reason": null,
+            "traceId": "trace_1796396368661_vbzrko",
+            "signalId": "trace_1796396368661_vbzrko:signal",
+            "decisionId": "dec_1796396368661_b7rlk8",
+            "symbol": "TSLA",
+            "action": "BUY",
+            "positionEffect": "open_long",
+            "brokerId": "alpaca",
+            "accountId": "synthetic-account",
+            "assetClass": "stocks",
+            "executionMode": "live",
+            "timeframe": "1m",
+            "executionRoute": "broker",
+            "executionVenue": "alpaca",
+            "marketDataBrokerId": "alpaca",
+            "orderId": "synthetic-handoff-order",
+            "brokerOrderId": "synthetic-handoff-order",
+            "webhookOrderIdMissing": false,
+            "webhookAcceptedWithoutOrderId": false,
+            "brokerFillConfirmed": true,
+            "brokerFillStatus": "filled",
+            "brokerFlatVerified": false,
+            "orderAccepted": true,
+            "stateMutationSucceeded": true,
+            "price": 10,
+            "amount": 210,
+            "orderQuantity": 21,
+            "quantityUnit": "shares",
+            "stockShareRangeFillViolation": null
+          }
+        ],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "direction": "long",
+            "sizeUsd": 210,
+            "remainingOrderQuantity": 21,
+            "sizing": {
+              "basePercent": 0.01,
+              "confidenceMultiplier": 2.1,
+              "confidencePercent": 0.021,
+              "confluenceMultiplier": 1,
+              "finalPercent": 0.021,
+              "accountBalance": 10000,
+              "accountEquity": 10000,
+              "finalSizeUsd": 210,
+              "formula": "1.0% base \u00d7 2.10 conf \u00d7 1.00 confluence; after position/book caps and quantity rounding: 2.10% of equity $10000 = $210.00"
+            }
+          }
+        ],
+        "orderAfter": {
+          "appliedQuantity": 21,
+          "settled": true,
+          "lastEvidenceIssue": null,
+          "lastEvidenceError": null
+        }
+      },
+      {
+        "writer": "committed",
+        "reader": "candidate",
+        "action": "BUY",
+        "existing": true,
+        "equityBefore": 9999.25,
+        "availableBefore": 8999.25,
+        "expectedFailure": false,
+        "savedTopLevelEquity": null,
+        "savedPlanEquity": 9999.25,
+        "requestedQuantity": 18,
+        "reconciliation": [
+          {
+            "success": true,
+            "reason": null,
+            "traceId": "trace_1796396368683_vwnlb9",
+            "signalId": "trace_1796396368683_vwnlb9:signal",
+            "decisionId": "dec_1796396368683_2nftnn",
+            "symbol": "TSLA",
+            "action": "BUY",
+            "positionEffect": "open_long",
+            "brokerId": "alpaca",
+            "accountId": "synthetic-account",
+            "assetClass": "stocks",
+            "executionMode": "live",
+            "timeframe": "1m",
+            "executionRoute": "broker",
+            "executionVenue": "alpaca",
+            "marketDataBrokerId": "alpaca",
+            "orderId": "synthetic-handoff-order",
+            "brokerOrderId": "synthetic-handoff-order",
+            "webhookOrderIdMissing": false,
+            "webhookAcceptedWithoutOrderId": false,
+            "brokerFillConfirmed": true,
+            "brokerFillStatus": "filled",
+            "brokerFlatVerified": false,
+            "orderAccepted": true,
+            "stateMutationSucceeded": true,
+            "price": 10,
+            "amount": 180,
+            "orderQuantity": 18,
+            "quantityUnit": "shares",
+            "stockShareRangeFillViolation": null
+          }
+        ],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "direction": "long",
+            "sizeUsd": 180,
+            "remainingOrderQuantity": 18,
+            "sizing": {
+              "basePercent": 0.01,
+              "confidenceMultiplier": 2.1,
+              "confidencePercent": 0.021,
+              "confluenceMultiplier": 1,
+              "finalPercent": 0.018001350101257595,
+              "accountBalance": 8999.25,
+              "accountEquity": 9999.25,
+              "finalSizeUsd": 180,
+              "formula": "1.0% base \u00d7 2.10 conf \u00d7 1.00 confluence; after position/book caps and quantity rounding: 1.80% of equity $9999 = $180.00"
+            }
+          }
+        ],
+        "orderAfter": {
+          "appliedQuantity": 18,
+          "settled": true,
+          "lastEvidenceIssue": null,
+          "lastEvidenceError": null
+        }
+      },
+      {
+        "writer": "committed",
+        "reader": "candidate",
+        "action": "SELL_SHORT",
+        "existing": false,
+        "equityBefore": 10000,
+        "availableBefore": 10000,
+        "expectedFailure": false,
+        "savedTopLevelEquity": null,
+        "savedPlanEquity": 10000,
+        "requestedQuantity": 21,
+        "reconciliation": [
+          {
+            "success": true,
+            "reason": null,
+            "traceId": "trace_1796396368702_w3n2nd",
+            "signalId": "trace_1796396368702_w3n2nd:signal",
+            "decisionId": "dec_1796396368702_3hogw8",
+            "symbol": "TSLA",
+            "action": "SELL_SHORT",
+            "positionEffect": "open_short",
+            "brokerId": "alpaca",
+            "accountId": "synthetic-account",
+            "assetClass": "stocks",
+            "executionMode": "live",
+            "timeframe": "1m",
+            "executionRoute": "broker",
+            "executionVenue": "alpaca",
+            "marketDataBrokerId": "alpaca",
+            "orderId": "synthetic-handoff-order",
+            "brokerOrderId": "synthetic-handoff-order",
+            "webhookOrderIdMissing": false,
+            "webhookAcceptedWithoutOrderId": false,
+            "brokerFillConfirmed": true,
+            "brokerFillStatus": "filled",
+            "brokerFlatVerified": false,
+            "orderAccepted": true,
+            "stateMutationSucceeded": true,
+            "price": 10,
+            "amount": 210,
+            "orderQuantity": 21,
+            "quantityUnit": "shares",
+            "stockShareRangeFillViolation": null
+          }
+        ],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "direction": "short",
+            "sizeUsd": 210,
+            "remainingOrderQuantity": 21,
+            "sizing": {
+              "basePercent": 0.01,
+              "confidenceMultiplier": 2.1,
+              "confidencePercent": 0.021,
+              "confluenceMultiplier": 1,
+              "finalPercent": 0.021,
+              "accountBalance": 10000,
+              "accountEquity": 10000,
+              "finalSizeUsd": 210,
+              "formula": "1.0% base \u00d7 2.10 conf \u00d7 1.00 confluence; after position/book caps and quantity rounding: 2.10% of equity $10000 = $210.00"
+            }
+          }
+        ],
+        "orderAfter": {
+          "appliedQuantity": 21,
+          "settled": true,
+          "lastEvidenceIssue": null,
+          "lastEvidenceError": null
+        }
+      },
+      {
+        "writer": "candidate",
+        "reader": "candidate",
+        "action": "SELL_SHORT",
+        "existing": false,
+        "equityBefore": 10000,
+        "availableBefore": 10000,
+        "expectedFailure": false,
+        "savedTopLevelEquity": null,
+        "savedPlanEquity": 10000,
+        "requestedQuantity": 21,
+        "reconciliation": [
+          {
+            "success": true,
+            "reason": null,
+            "traceId": "trace_1796396368724_nzwu2l",
+            "signalId": "trace_1796396368724_nzwu2l:signal",
+            "decisionId": "dec_1796396368724_e8oiro",
+            "symbol": "TSLA",
+            "action": "SELL_SHORT",
+            "positionEffect": "open_short",
+            "brokerId": "alpaca",
+            "accountId": "synthetic-account",
+            "assetClass": "stocks",
+            "executionMode": "live",
+            "timeframe": "1m",
+            "executionRoute": "broker",
+            "executionVenue": "alpaca",
+            "marketDataBrokerId": "alpaca",
+            "orderId": "synthetic-handoff-order",
+            "brokerOrderId": "synthetic-handoff-order",
+            "webhookOrderIdMissing": false,
+            "webhookAcceptedWithoutOrderId": false,
+            "brokerFillConfirmed": true,
+            "brokerFillStatus": "filled",
+            "brokerFlatVerified": false,
+            "orderAccepted": true,
+            "stateMutationSucceeded": true,
+            "price": 10,
+            "amount": 210,
+            "orderQuantity": 21,
+            "quantityUnit": "shares",
+            "stockShareRangeFillViolation": null
+          }
+        ],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "direction": "short",
+            "sizeUsd": 210,
+            "remainingOrderQuantity": 21,
+            "sizing": {
+              "basePercent": 0.01,
+              "confidenceMultiplier": 2.1,
+              "confidencePercent": 0.021,
+              "confluenceMultiplier": 1,
+              "finalPercent": 0.021,
+              "accountBalance": 10000,
+              "accountEquity": 10000,
+              "finalSizeUsd": 210,
+              "formula": "1.0% base \u00d7 2.10 conf \u00d7 1.00 confluence; after position/book caps and quantity rounding: 2.10% of equity $10000 = $210.00"
+            }
+          }
+        ],
+        "orderAfter": {
+          "appliedQuantity": 21,
+          "settled": true,
+          "lastEvidenceIssue": null,
+          "lastEvidenceError": null
+        }
+      },
+      {
+        "writer": "committed",
+        "reader": "candidate",
+        "action": "SELL_SHORT",
+        "existing": true,
+        "equityBefore": 9999.25,
+        "availableBefore": 8999.25,
+        "expectedFailure": false,
+        "savedTopLevelEquity": null,
+        "savedPlanEquity": 9999.25,
+        "requestedQuantity": 18,
+        "reconciliation": [
+          {
+            "success": true,
+            "reason": null,
+            "traceId": "trace_1796396368739_tf62ua",
+            "signalId": "trace_1796396368739_tf62ua:signal",
+            "decisionId": "dec_1796396368739_1waak5",
+            "symbol": "TSLA",
+            "action": "SELL_SHORT",
+            "positionEffect": "open_short",
+            "brokerId": "alpaca",
+            "accountId": "synthetic-account",
+            "assetClass": "stocks",
+            "executionMode": "live",
+            "timeframe": "1m",
+            "executionRoute": "broker",
+            "executionVenue": "alpaca",
+            "marketDataBrokerId": "alpaca",
+            "orderId": "synthetic-handoff-order",
+            "brokerOrderId": "synthetic-handoff-order",
+            "webhookOrderIdMissing": false,
+            "webhookAcceptedWithoutOrderId": false,
+            "brokerFillConfirmed": true,
+            "brokerFillStatus": "filled",
+            "brokerFlatVerified": false,
+            "orderAccepted": true,
+            "stateMutationSucceeded": true,
+            "price": 10,
+            "amount": 180,
+            "orderQuantity": 18,
+            "quantityUnit": "shares",
+            "stockShareRangeFillViolation": null
+          }
+        ],
+        "positions": [
+          {
+            "symbol": "TSLA",
+            "direction": "short",
+            "sizeUsd": 180,
+            "remainingOrderQuantity": 18,
+            "sizing": {
+              "basePercent": 0.01,
+              "confidenceMultiplier": 2.1,
+              "confidencePercent": 0.021,
+              "confluenceMultiplier": 1,
+              "finalPercent": 0.018001350101257595,
+              "accountBalance": 8999.25,
+              "accountEquity": 9999.25,
+              "finalSizeUsd": 180,
+              "formula": "1.0% base \u00d7 2.10 conf \u00d7 1.00 confluence; after position/book caps and quantity rounding: 1.80% of equity $9999 = $180.00"
+            }
+          }
+        ],
+        "orderAfter": {
+          "appliedQuantity": 18,
+          "settled": true,
+          "lastEvidenceIssue": null,
+          "lastEvidenceError": null
+        }
+      }
+    ],
+    "completion": {
+      "complete": true,
+      "candidateTree": true,
+      "records": 6,
+      "expectedBaselineFailures": 0,
+      "limitation": "Actual saved order and local fill accounting with synthetic broker replies; no OS restart, network, journal transport or live activation."
+    },
+    "logSha256": "8d3a42762564d149936a8fc08fd46ba1c0be029ff7d6ababd908412973504f89"
+  }
+}
