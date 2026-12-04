@@ -1,0 +1,52 @@
+{
+  "base": "9a1ec95e436ee382fe0b150713e5ab6c01259a95",
+  "checks": [
+    {
+      "path": "config/internals.json",
+      "inheritedSha256": "c2ed827a1b4614d134c55699b2c0ff03298bd65f967823b5c5494f09acdb8bad",
+      "committedSha256": "f29bf863fb12eb190e8749daa0655ea94a571d3448fa85e1cd59ffbb7ba301be",
+      "method": "Parsed JSON equal, including arrays, scalar types/values and revision; no duplicate keys.",
+      "leafCount": 2051,
+      "topLevelKeys": 43
+    },
+    {
+      "path": "core/ExitContractManager.js",
+      "inheritedSha256": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+      "committedSha256": "e6a6bf6cc69afc08b346c41754c82de9c19e239fcd71a6c25d6d5b8b8ecd64bb",
+      "method": "Exact executable lines equal after removing listed comments and blank-only lines.",
+      "removedComments": [
+        "      // An old persisted policy cannot be reconstructed from today's defaults.\n"
+      ]
+    },
+    {
+      "path": "core/dto/DecisionLedgerSchema.js",
+      "inheritedSha256": "c19286872229a31493c0b8b1e5cdf63311ccabfd80dbeed9431c4b26af2c8bf3",
+      "committedSha256": "1d9da94445f5c7eb0f70e1d9f99160178c32a7e51ae2f6a93915d9959dc2cabf",
+      "method": "Exact executable lines equal after removing listed comments and blank-only lines.",
+      "removedComments": [
+        "  // Normalized off/ATR contracts intentionally have no percentage target.\n",
+        "  // Old records may lack identity. Never relabel them with today's settings.\n"
+      ]
+    },
+    {
+      "path": "core/StrategyOrchestrator.js",
+      "inheritedSha256": "7d54b9e092b4cdb20fa2ddc3891f85525d7cb57bd02c5020c82d4e18010eed8b",
+      "committedSha256": "1dfedc8a023e364b31539f0acafdae038b6bb4eb8f3dff4157e0a40ca1b491da",
+      "method": "Exact executable lines equal after removing listed comments and blank-only lines.",
+      "removedComments": []
+    }
+  ],
+  "disposition": "restored exact committed representation; no executable statement or parsed value changed",
+  "independentReview": {
+    "reviewer": "astra_backtest_commands",
+    "sourceBeforeAuthorEvidence": true,
+    "conclusion": "No introduced execution blocker established; semantic hashes canonicalize object keys. Raw file hashes change; stale source manifests remain invalid."
+  },
+  "limits": [
+    "Static source/value verification; no executed ConfigLoader fingerprint comparison.",
+    "No replay, live runtime, PM2, broker, provider or state operation.",
+    "Property enumeration order and source line numbers can differ."
+  ],
+  "otherInheritedFilesPreserved": 11,
+  "rawPatchSha256": "b9a074beb571c08dc9c5a216f9693cfe9f7a43ad7931c91cc8022e64855253be"
+}
