@@ -873,7 +873,6 @@
     "autopsyFallbackDirectory": "logs/decisions"
   },
   "dataFeed": {
-    "bootRestHydrationLimit": 60,
     "livenessBackfillLimit": 10,
     "livenessCheckIntervalMs": 60000,
     "maxDataSilenceMs": 120000,

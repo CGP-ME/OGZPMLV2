@@ -1,0 +1,191 @@
+{
+  "expected": "before",
+  "sourceHashes": {
+    "run-empire-v2.js": "bcf51aef73090580593192c756f99e554c962c86b6b0f70c31ff57832cdcf8f0",
+    "config/internals.json": "a459c02d7f5143e6b0c91c997d531636eb12ed1d666d8b9873682b6ea06f093b",
+    "config/settings.json": "11875cd14de6437a245fa9d4bbe00932b6dd2f8707644b181c0dbd75bf8c7d89",
+    "core/CandleProcessor.js": "a815a3d1c0b5e1b755a138c555bf397ec8838d2c08c9c2ec15aaa8ea169cb7db",
+    "core/CandleStore.js": "4dfcd6b8af14c02f2f7c95e5967f5d6bd327f751b86a1b1c42923ec65e7cdfe0",
+    "core/SymbolTradingContext.js": "b51a97564d335c1d1687f58de52abeadf80603ecc93def6f9d4792c7c73e117f",
+    "core/indicators/IndicatorEngine.js": "1d144ca06465809b222295d2fa7239f85442fbbdced854f9b2e4c57106392bf9",
+    "core/TradingLoop.js": "65fe4c168fcf383bcd3778169278f9c8d534a30fcce3a232cda5bd1c8cf9e2aa",
+    "core/StrategyOrchestrator.js": "7d54b9e092b4cdb20fa2ddc3891f85525d7cb57bd02c5020c82d4e18010eed8b",
+    "modules/RSIStrategy.js": "d785c5453e47667d7b0bef1891824324a10d720b22237a9de49013ec38244ff0",
+    "foundation/ConfigLoader.js": "ffd5f9aaefcf9c0dbd202d1d3cf475c9c39182333282a16d3dd3468335b921cd"
+  },
+  "receiptStatus": "ready",
+  "observations": [
+    {
+      "symbol": "TSLA",
+      "timeframe": "15m",
+      "requested": 60,
+      "received": 60,
+      "sma200": null,
+      "rsiDirection": null,
+      "regimeMa": null,
+      "dispatchedEntryCandle": null,
+      "nativeHeartbeat": null
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "1m",
+      "requested": 60,
+      "received": 60,
+      "sma200": null,
+      "rsiDirection": null,
+      "regimeMa": null,
+      "dispatchedEntryCandle": null,
+      "nativeHeartbeat": null
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "5m",
+      "requested": 60,
+      "received": 60,
+      "sma200": null,
+      "rsiDirection": null,
+      "regimeMa": null,
+      "dispatchedEntryCandle": null,
+      "nativeHeartbeat": null
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "30m",
+      "requested": 60,
+      "received": 60,
+      "sma200": null,
+      "rsiDirection": null,
+      "regimeMa": null,
+      "dispatchedEntryCandle": null,
+      "nativeHeartbeat": null
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "1h",
+      "requested": 60,
+      "received": 60,
+      "sma200": null,
+      "rsiDirection": null,
+      "regimeMa": null,
+      "dispatchedEntryCandle": null,
+      "nativeHeartbeat": null
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "4h",
+      "requested": 60,
+      "received": 60,
+      "sma200": null,
+      "rsiDirection": null,
+      "regimeMa": null,
+      "dispatchedEntryCandle": null,
+      "nativeHeartbeat": null
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "1d",
+      "requested": 60,
+      "received": 60,
+      "sma200": null,
+      "rsiDirection": null,
+      "regimeMa": null,
+      "dispatchedEntryCandle": null,
+      "nativeHeartbeat": null
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "15m",
+      "requested": 60,
+      "received": 60,
+      "sma200": null,
+      "rsiDirection": null,
+      "regimeMa": null,
+      "dispatchedEntryCandle": null,
+      "nativeHeartbeat": null
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "1m",
+      "requested": 60,
+      "received": 60,
+      "sma200": null,
+      "rsiDirection": null,
+      "regimeMa": null,
+      "dispatchedEntryCandle": null,
+      "nativeHeartbeat": null
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "5m",
+      "requested": 60,
+      "received": 60,
+      "sma200": null,
+      "rsiDirection": null,
+      "regimeMa": null,
+      "dispatchedEntryCandle": null,
+      "nativeHeartbeat": null
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "30m",
+      "requested": 60,
+      "received": 60,
+      "sma200": null,
+      "rsiDirection": null,
+      "regimeMa": null,
+      "dispatchedEntryCandle": null,
+      "nativeHeartbeat": null
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "1h",
+      "requested": 60,
+      "received": 60,
+      "sma200": null,
+      "rsiDirection": null,
+      "regimeMa": null,
+      "dispatchedEntryCandle": null,
+      "nativeHeartbeat": null
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "4h",
+      "requested": 60,
+      "received": 60,
+      "sma200": null,
+      "rsiDirection": null,
+      "regimeMa": null,
+      "dispatchedEntryCandle": null,
+      "nativeHeartbeat": null
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "1d",
+      "requested": 60,
+      "received": 60,
+      "sma200": null,
+      "rsiDirection": null,
+      "regimeMa": null,
+      "dispatchedEntryCandle": null,
+      "nativeHeartbeat": null
+    }
+  ],
+  "repeatHydrationDidNotDuplicate": true,
+  "brokerInput": "synthetic distinct native timeframe arrays, no local aggregation",
+  "executed": [
+    "actual extracted runner hydration methods",
+    "actual CandleProcessor",
+    "actual CandleStore",
+    "actual SymbolTradingContext and IndicatorEngine",
+    "actual TradingLoop.captureDecisionInput",
+    "actual RSI evaluator"
+  ],
+  "limits": [
+    "No broker network, strategy competition, order, fill or live activation is exercised.",
+    "Quarantine endpoint is an observed synthetic boundary; its financial behavior is not tested here."
+  ],
+  "custody": {
+    "stdoutSha256": "e2e364d04136c86dab1d870b7915585cb4c013bb67da37ecfe883a26786b41b4",
+    "exitCode": 0
+  }
+}

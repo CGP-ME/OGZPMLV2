@@ -1,0 +1,303 @@
+{
+  "expected": "after",
+  "sourceHashes": {
+    "run-empire-v2.js": "6ecfb5ebee85c44c16e20252c04572ebcc57435a37cb8a93d51e9977a9fbbe8b",
+    "config/internals.json": "c2ed827a1b4614d134c55699b2c0ff03298bd65f967823b5c5494f09acdb8bad",
+    "config/settings.json": "11875cd14de6437a245fa9d4bbe00932b6dd2f8707644b181c0dbd75bf8c7d89",
+    "core/CandleProcessor.js": "a815a3d1c0b5e1b755a138c555bf397ec8838d2c08c9c2ec15aaa8ea169cb7db",
+    "core/CandleStore.js": "4dfcd6b8af14c02f2f7c95e5967f5d6bd327f751b86a1b1c42923ec65e7cdfe0",
+    "core/SymbolTradingContext.js": "b51a97564d335c1d1687f58de52abeadf80603ecc93def6f9d4792c7c73e117f",
+    "core/indicators/IndicatorEngine.js": "1d144ca06465809b222295d2fa7239f85442fbbdced854f9b2e4c57106392bf9",
+    "core/TradingLoop.js": "65fe4c168fcf383bcd3778169278f9c8d534a30fcce3a232cda5bd1c8cf9e2aa",
+    "core/StrategyOrchestrator.js": "7d54b9e092b4cdb20fa2ddc3891f85525d7cb57bd02c5020c82d4e18010eed8b",
+    "modules/RSIStrategy.js": "d785c5453e47667d7b0bef1891824324a10d720b22237a9de49013ec38244ff0",
+    "foundation/ConfigLoader.js": "ffd5f9aaefcf9c0dbd202d1d3cf475c9c39182333282a16d3dd3468335b921cd"
+  },
+  "receiptStatus": "ready",
+  "observations": [
+    {
+      "symbol": "TSLA",
+      "timeframe": "15m",
+      "requested": 250,
+      "received": 250,
+      "sma200": 139.7175,
+      "rsiDirection": "buy",
+      "regimeMa": {
+        "allowed": true,
+        "enabled": true,
+        "timeframe": "trading",
+        "period": 200,
+        "price": 153,
+        "ma": 139.7175,
+        "reason": "price_above_regime_ma"
+      },
+      "dispatchedEntryCandle": null,
+      "nativeHeartbeat": null
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "1m",
+      "requested": 250,
+      "received": 250,
+      "sma200": 139.7175,
+      "rsiDirection": "buy",
+      "regimeMa": {
+        "allowed": true,
+        "enabled": true,
+        "timeframe": "trading",
+        "period": 200,
+        "price": 153,
+        "ma": 139.7175,
+        "reason": "price_above_regime_ma"
+      },
+      "dispatchedEntryCandle": null,
+      "nativeHeartbeat": null
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "5m",
+      "requested": 250,
+      "received": 250,
+      "sma200": 139.7175,
+      "rsiDirection": "buy",
+      "regimeMa": {
+        "allowed": true,
+        "enabled": true,
+        "timeframe": "trading",
+        "period": 200,
+        "price": 153,
+        "ma": 139.7175,
+        "reason": "price_above_regime_ma"
+      },
+      "dispatchedEntryCandle": null,
+      "nativeHeartbeat": null
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "30m",
+      "requested": 250,
+      "received": 250,
+      "sma200": 139.7175,
+      "rsiDirection": "buy",
+      "regimeMa": {
+        "allowed": true,
+        "enabled": true,
+        "timeframe": "trading",
+        "period": 200,
+        "price": 153,
+        "ma": 139.7175,
+        "reason": "price_above_regime_ma"
+      },
+      "dispatchedEntryCandle": null,
+      "nativeHeartbeat": null
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "1h",
+      "requested": 250,
+      "received": 250,
+      "sma200": 139.7175,
+      "rsiDirection": "buy",
+      "regimeMa": {
+        "allowed": true,
+        "enabled": true,
+        "timeframe": "trading",
+        "period": 200,
+        "price": 153,
+        "ma": 139.7175,
+        "reason": "price_above_regime_ma"
+      },
+      "dispatchedEntryCandle": null,
+      "nativeHeartbeat": null
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "4h",
+      "requested": 250,
+      "received": 250,
+      "sma200": 139.7175,
+      "rsiDirection": "buy",
+      "regimeMa": {
+        "allowed": true,
+        "enabled": true,
+        "timeframe": "trading",
+        "period": 200,
+        "price": 153,
+        "ma": 139.7175,
+        "reason": "price_above_regime_ma"
+      },
+      "dispatchedEntryCandle": null,
+      "nativeHeartbeat": null
+    },
+    {
+      "symbol": "TSLA",
+      "timeframe": "1d",
+      "requested": 250,
+      "received": 250,
+      "sma200": 139.7175,
+      "rsiDirection": "buy",
+      "regimeMa": {
+        "allowed": true,
+        "enabled": true,
+        "timeframe": "trading",
+        "period": 200,
+        "price": 153,
+        "ma": 139.7175,
+        "reason": "price_above_regime_ma"
+      },
+      "dispatchedEntryCandle": null,
+      "nativeHeartbeat": null
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "15m",
+      "requested": 250,
+      "received": 250,
+      "sma200": 139.7175,
+      "rsiDirection": "buy",
+      "regimeMa": {
+        "allowed": true,
+        "enabled": true,
+        "timeframe": "trading",
+        "period": 200,
+        "price": 153,
+        "ma": 139.7175,
+        "reason": "price_above_regime_ma"
+      },
+      "dispatchedEntryCandle": null,
+      "nativeHeartbeat": null
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "1m",
+      "requested": 250,
+      "received": 250,
+      "sma200": 139.7175,
+      "rsiDirection": "buy",
+      "regimeMa": {
+        "allowed": true,
+        "enabled": true,
+        "timeframe": "trading",
+        "period": 200,
+        "price": 153,
+        "ma": 139.7175,
+        "reason": "price_above_regime_ma"
+      },
+      "dispatchedEntryCandle": null,
+      "nativeHeartbeat": null
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "5m",
+      "requested": 250,
+      "received": 250,
+      "sma200": 139.7175,
+      "rsiDirection": "buy",
+      "regimeMa": {
+        "allowed": true,
+        "enabled": true,
+        "timeframe": "trading",
+        "period": 200,
+        "price": 153,
+        "ma": 139.7175,
+        "reason": "price_above_regime_ma"
+      },
+      "dispatchedEntryCandle": null,
+      "nativeHeartbeat": null
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "30m",
+      "requested": 250,
+      "received": 250,
+      "sma200": 139.7175,
+      "rsiDirection": "buy",
+      "regimeMa": {
+        "allowed": true,
+        "enabled": true,
+        "timeframe": "trading",
+        "period": 200,
+        "price": 153,
+        "ma": 139.7175,
+        "reason": "price_above_regime_ma"
+      },
+      "dispatchedEntryCandle": null,
+      "nativeHeartbeat": null
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "1h",
+      "requested": 250,
+      "received": 250,
+      "sma200": 139.7175,
+      "rsiDirection": "buy",
+      "regimeMa": {
+        "allowed": true,
+        "enabled": true,
+        "timeframe": "trading",
+        "period": 200,
+        "price": 153,
+        "ma": 139.7175,
+        "reason": "price_above_regime_ma"
+      },
+      "dispatchedEntryCandle": null,
+      "nativeHeartbeat": null
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "4h",
+      "requested": 250,
+      "received": 250,
+      "sma200": 139.7175,
+      "rsiDirection": "buy",
+      "regimeMa": {
+        "allowed": true,
+        "enabled": true,
+        "timeframe": "trading",
+        "period": 200,
+        "price": 153,
+        "ma": 139.7175,
+        "reason": "price_above_regime_ma"
+      },
+      "dispatchedEntryCandle": null,
+      "nativeHeartbeat": null
+    },
+    {
+      "symbol": "NVDA",
+      "timeframe": "1d",
+      "requested": 250,
+      "received": 250,
+      "sma200": 139.7175,
+      "rsiDirection": "buy",
+      "regimeMa": {
+        "allowed": true,
+        "enabled": true,
+        "timeframe": "trading",
+        "period": 200,
+        "price": 153,
+        "ma": 139.7175,
+        "reason": "price_above_regime_ma"
+      },
+      "dispatchedEntryCandle": null,
+      "nativeHeartbeat": null
+    }
+  ],
+  "repeatHydrationDidNotDuplicate": true,
+  "brokerInput": "synthetic distinct native timeframe arrays, no local aggregation",
+  "executed": [
+    "actual extracted runner hydration methods",
+    "actual CandleProcessor",
+    "actual CandleStore",
+    "actual SymbolTradingContext and IndicatorEngine",
+    "actual TradingLoop.captureDecisionInput",
+    "actual RSI evaluator"
+  ],
+  "limits": [
+    "No broker network, strategy competition, order, fill or live activation is exercised.",
+    "Quarantine endpoint is an observed synthetic boundary; its financial behavior is not tested here."
+  ],
+  "custody": {
+    "stdoutSha256": "0b94c662310c712096106b2f952203960977e4915b7544bfc3760be4fcfb6711",
+    "exitCode": 0
+  }
+}

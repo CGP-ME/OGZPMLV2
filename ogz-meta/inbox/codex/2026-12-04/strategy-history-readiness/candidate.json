@@ -1,0 +1,8 @@
+{
+  "base": "1f3158e7fd8c724b54d5ec1330e055567ed44bef",
+  "tree": "cb9c984ae5bf32c7c37f4839ed246625ed56eddb",
+  "files": {
+    "run-empire-v2.js": "6ecfb5ebee85c44c16e20252c04572ebcc57435a37cb8a93d51e9977a9fbbe8b",
+    "config/internals.json": "f29bf863fb12eb190e8749daa0655ea94a571d3448fa85e1cd59ffbb7ba301be"
+  }
+}

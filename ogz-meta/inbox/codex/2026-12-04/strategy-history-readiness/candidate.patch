@@ -1,0 +1,38 @@
+diff --git a/config/internals.json b/config/internals.json
+index 3b23b6fa..af33326e 100644
+--- a/config/internals.json
++++ b/config/internals.json
+@@ -873,7 +873,6 @@
+     "autopsyFallbackDirectory": "logs/decisions"
+   },
+   "dataFeed": {
+-    "bootRestHydrationLimit": 60,
+     "livenessBackfillLimit": 10,
+     "livenessCheckIntervalMs": 60000,
+     "maxDataSilenceMs": 120000,
+diff --git a/run-empire-v2.js b/run-empire-v2.js
+index 5bc303f5..6c3e1304 100644
+--- a/run-empire-v2.js
++++ b/run-empire-v2.js
+@@ -1851,7 +1851,9 @@ class OGZPrimeV14Bot {
+       throw new Error('[BOOT][REST-HYDRATE] no active symbols available for boot hydration');
+     }
+ 
+-    const hydrationLimit = this.config.dataFeed.bootRestHydrationLimit;
++    // Seed the history that strategy inputs actually retain. A separate boot
++    // limit can leave configured long-period indicators unavailable on every restart.
++    const hydrationLimit = this._candleStore.config.maxCandles;
+     const receipt = { source: 'boot_rest_hydration', hydrated: [], unavailable: [], recovered: [], recoveryPending: [] };
+     const session = this.sessionRouter.activeSession;
+     const epoch = this.sessionRouter.activeCallbackEpoch;
+@@ -1958,7 +1960,9 @@ class OGZPrimeV14Bot {
+             influence: markCandle ? (markUpdated ? 'mark_updated' : 'mark_rejected') : 'no_completed_rest_candle',
+           });
+         }
+-        receipt.hydrated.push({ symbol, timeframe, candles: candles.length, latestEndTime: latest.etime });
++        receipt.hydrated.push({ symbol, timeframe, candles: candles.length,
++          requestedCandles: hydrationLimit, historyComplete: candles.length >= hydrationLimit,
++          latestEndTime: latest.etime });
+         console.log(`[BOOT][REST-HYDRATE] symbol=${symbol} timeframe=${timeframe} candles=${candles.length} latest=${new Date(latest.etime).toISOString()} close=${latest.c}`);
+       }
+       for (const code of ['rest_hydration_unavailable', 'native_feed_unavailable']) {
