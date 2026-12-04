@@ -1,0 +1,3274 @@
+{
+  "status": "verification_found_defects_not_production_approval",
+  "head": "fabe7f5a02605e00ddfa467430f28b5c29854316",
+  "runs": [
+    {
+      "variant": "committed",
+      "exitCode": 0,
+      "logSha256": "4f604ae0f48ab2312668db3069f50fa8b2396d65ed6a92809111f41b0c0f041f",
+      "logPath": "ogz-meta/inbox/codex/2026-12-04/inherited-sizing-verification/private/committed-final.log",
+      "completion": {
+        "variant": "committed",
+        "records": 20,
+        "complete": true,
+        "limitations": [
+          "Synthetic offline inputs, not a market replay or live acceptance.",
+          "Request-boundary cases intentionally decline at the gate; lifecycle cases use synthetic broker transport and actual local submission, reconciliation and fill accounting.",
+          "State and money methods are real; no monkeypatches to sizing, capital or executor methods.",
+          "Entry capital reservation is measured separately from current market notional.",
+          "TradingLoop variants are source-reviewed; this fixture does not execute the loop.",
+          "Saved-order compatibility uses new executor instances and retained genuine order records, not an OS process restart."
+        ]
+      },
+      "records": [
+        {
+          "variant": "committed",
+          "name": "identity",
+          "head": "fabe7f5a02605e00ddfa467430f28b5c29854316",
+          "source": "07933a01e499cb0eb49945dcabf0314c4a715b0270ce5e4fd2d35725e16da3fc",
+          "commonSources": {
+            "core/StateManager.js": "4dfea14ea7fe4428f20a33de5ac53680c1086f0c58c682ec87b5a75a430baa3a",
+            "core/ExitContractManager.js": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+            "core/PolicyBuilder.js": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+            "foundation/ConfigLoader.js": "9156a0746c9fd78bd49862712f722cd83492238eb5e9170ffc69d779e79cb4cd",
+            "config/settings.json": "11875cd14de6437a245fa9d4bbe00932b6dd2f8707644b181c0dbd75bf8c7d89",
+            "config/internals.json": "c2ed827a1b4614d134c55699b2c0ff03298bd65f967823b5c5494f09acdb8bad"
+          },
+          "configuration": {
+            "fingerprint": "56b602f40471aa3aca296a6cd2a7b8e05053e443c9baf911da2e4acaeecac0a7",
+            "role": "bot",
+            "settings": 24,
+            "internals": 15,
+            "settingsHash": "9326c48ce3fcf543e0e3e1fc4c4b8fbc2c7e11e072b1081f44fb01ffbc79a56e",
+            "internalsHash": "2a1a419123167a38acc27d884af29da46ce7b74db112985e2bf42e40abe706d5"
+          },
+          "effective": {
+            "base": 0.01,
+            "maxPosition": 0.05,
+            "maxExposure": 0.25,
+            "maxPositions": 3,
+            "absoluteCap": 0.075,
+            "slippage": 0.0005,
+            "makerFee": 0,
+            "takerFee": 0
+          }
+        },
+        {
+          "variant": "committed",
+          "name": "flat",
+          "kind": "actual_capital_and_plan",
+          "inputs": {
+            "positions": [],
+            "orders": [],
+            "pending": [],
+            "options": {}
+          },
+          "expected": {
+            "equity": 10000,
+            "available": 10000,
+            "reserved": 0,
+            "inFlight": 0,
+            "remaining": 2500,
+            "budgetCeiling": 500
+          },
+          "actual": {
+            "symbol": "MARA",
+            "action": "BUY",
+            "sizeUsd": 500,
+            "orderQuantity": 5,
+            "quantityUnit": "shares",
+            "currentEquity": 10000,
+            "accountBalance": 10000,
+            "baseSizeUsd": 750,
+            "requestedSizeUsd": 750,
+            "budgetPrice": null,
+            "maxPositionSizeUsd": 500,
+            "absoluteCapSizeUsd": 750,
+            "openExposureUsd": null,
+            "pendingExposureUsd": null,
+            "remainingExposureUsd": null,
+            "stockShareRangeBlockReason": null,
+            "stockShareRange": {
+              "minShares": 2,
+              "maxShares": 5,
+              "reasons": [
+                "configured_position_maximum",
+                "config_max_notional"
+              ]
+            }
+          },
+          "checks": {
+            "equity": true,
+            "available": true,
+            "reservedReceipt": null,
+            "pendingReceipt": null,
+            "withinBudget": true,
+            "zeroBudgetNoOrder": true
+          }
+        },
+        {
+          "variant": "committed",
+          "name": "long_reserved",
+          "kind": "actual_capital_and_plan",
+          "inputs": {
+            "positions": [
+              {
+                "symbol": "TSLA",
+                "size": 2200
+              }
+            ],
+            "orders": [],
+            "pending": [],
+            "options": {}
+          },
+          "expected": {
+            "equity": 10000,
+            "available": 7800,
+            "reserved": 2200,
+            "inFlight": 0,
+            "remaining": 300,
+            "budgetCeiling": 300
+          },
+          "actual": {
+            "symbol": "MARA",
+            "action": "BUY",
+            "sizeUsd": 300,
+            "orderQuantity": 3,
+            "quantityUnit": "shares",
+            "currentEquity": 10000,
+            "accountBalance": 7800,
+            "baseSizeUsd": 750,
+            "requestedSizeUsd": 750,
+            "budgetPrice": null,
+            "maxPositionSizeUsd": 390,
+            "absoluteCapSizeUsd": 585,
+            "openExposureUsd": null,
+            "pendingExposureUsd": null,
+            "remainingExposureUsd": null,
+            "stockShareRangeBlockReason": null,
+            "stockShareRange": {
+              "minShares": 2,
+              "maxShares": 3,
+              "reasons": [
+                "configured_position_maximum",
+                "config_max_notional"
+              ]
+            }
+          },
+          "checks": {
+            "equity": true,
+            "available": true,
+            "reservedReceipt": null,
+            "pendingReceipt": null,
+            "withinBudget": true,
+            "zeroBudgetNoOrder": true
+          }
+        },
+        {
+          "variant": "committed",
+          "name": "short_reserved",
+          "kind": "actual_capital_and_plan",
+          "inputs": {
+            "positions": [
+              {
+                "symbol": "TSLA",
+                "size": 2200,
+                "direction": "short"
+              }
+            ],
+            "orders": [],
+            "pending": [],
+            "options": {}
+          },
+          "expected": {
+            "equity": 10000,
+            "available": 7800,
+            "reserved": 2200,
+            "inFlight": 0,
+            "remaining": 300,
+            "budgetCeiling": 300
+          },
+          "actual": {
+            "symbol": "MARA",
+            "action": "BUY",
+            "sizeUsd": 300,
+            "orderQuantity": 3,
+            "quantityUnit": "shares",
+            "currentEquity": 10000,
+            "accountBalance": 7800,
+            "baseSizeUsd": 750,
+            "requestedSizeUsd": 750,
+            "budgetPrice": null,
+            "maxPositionSizeUsd": 390,
+            "absoluteCapSizeUsd": 585,
+            "openExposureUsd": null,
+            "pendingExposureUsd": null,
+            "remainingExposureUsd": null,
+            "stockShareRangeBlockReason": null,
+            "stockShareRange": {
+              "minShares": 2,
+              "maxShares": 3,
+              "reasons": [
+                "configured_position_maximum",
+                "config_max_notional"
+              ]
+            }
+          },
+          "checks": {
+            "equity": true,
+            "available": true,
+            "reservedReceipt": null,
+            "pendingReceipt": null,
+            "withinBudget": true,
+            "zeroBudgetNoOrder": true
+          }
+        },
+        {
+          "variant": "committed",
+          "name": "mixed_marked",
+          "kind": "actual_capital_and_plan",
+          "inputs": {
+            "positions": [
+              {
+                "symbol": "TSLA",
+                "size": 1000,
+                "mark": 110
+              },
+              {
+                "symbol": "NVDA",
+                "size": 1000,
+                "direction": "short",
+                "mark": 90
+              }
+            ],
+            "orders": [],
+            "pending": [],
+            "options": {}
+          },
+          "expected": {
+            "equity": 10200,
+            "available": 8200,
+            "reserved": 2000,
+            "inFlight": 0,
+            "remaining": 550,
+            "budgetCeiling": 410
+          },
+          "actual": {
+            "symbol": "MARA",
+            "action": "BUY",
+            "sizeUsd": 400,
+            "orderQuantity": 4,
+            "quantityUnit": "shares",
+            "currentEquity": 10200,
+            "accountBalance": 8200,
+            "baseSizeUsd": 750,
+            "requestedSizeUsd": 750,
+            "budgetPrice": null,
+            "maxPositionSizeUsd": 410,
+            "absoluteCapSizeUsd": 615,
+            "openExposureUsd": null,
+            "pendingExposureUsd": null,
+            "remainingExposureUsd": null,
+            "stockShareRangeBlockReason": null,
+            "stockShareRange": {
+              "minShares": 2,
+              "maxShares": 4,
+              "reasons": [
+                "configured_position_maximum",
+                "config_max_notional"
+              ]
+            }
+          },
+          "checks": {
+            "equity": true,
+            "available": true,
+            "reservedReceipt": null,
+            "pendingReceipt": null,
+            "withinBudget": true,
+            "zeroBudgetNoOrder": true
+          }
+        },
+        {
+          "variant": "committed",
+          "name": "long_loss_at_cap",
+          "kind": "actual_capital_and_plan",
+          "inputs": {
+            "positions": [
+              {
+                "symbol": "TSLA",
+                "size": 2500,
+                "mark": 95
+              }
+            ],
+            "orders": [],
+            "pending": [],
+            "options": {}
+          },
+          "expected": {
+            "equity": 9875,
+            "available": 7375,
+            "reserved": 2500,
+            "inFlight": 0,
+            "remaining": 0,
+            "budgetCeiling": 0
+          },
+          "actual": {
+            "symbol": "MARA",
+            "action": "BUY",
+            "sizeUsd": 300,
+            "orderQuantity": 3,
+            "quantityUnit": "shares",
+            "currentEquity": 9875,
+            "accountBalance": 7375,
+            "baseSizeUsd": 750,
+            "requestedSizeUsd": 750,
+            "budgetPrice": null,
+            "maxPositionSizeUsd": 368.75,
+            "absoluteCapSizeUsd": 553.125,
+            "openExposureUsd": null,
+            "pendingExposureUsd": null,
+            "remainingExposureUsd": null,
+            "stockShareRangeBlockReason": null,
+            "stockShareRange": {
+              "minShares": 2,
+              "maxShares": 3,
+              "reasons": [
+                "configured_position_maximum",
+                "config_max_notional"
+              ]
+            }
+          },
+          "checks": {
+            "equity": true,
+            "available": true,
+            "reservedReceipt": null,
+            "pendingReceipt": null,
+            "withinBudget": false,
+            "zeroBudgetNoOrder": false
+          }
+        },
+        {
+          "variant": "committed",
+          "name": "short_loss_at_cap",
+          "kind": "actual_capital_and_plan",
+          "inputs": {
+            "positions": [
+              {
+                "symbol": "TSLA",
+                "size": 2500,
+                "direction": "short",
+                "mark": 105
+              }
+            ],
+            "orders": [],
+            "pending": [],
+            "options": {}
+          },
+          "expected": {
+            "equity": 9875,
+            "available": 7375,
+            "reserved": 2500,
+            "inFlight": 0,
+            "remaining": 0,
+            "budgetCeiling": 0
+          },
+          "actual": {
+            "symbol": "MARA",
+            "action": "BUY",
+            "sizeUsd": 300,
+            "orderQuantity": 3,
+            "quantityUnit": "shares",
+            "currentEquity": 9875,
+            "accountBalance": 7375,
+            "baseSizeUsd": 750,
+            "requestedSizeUsd": 750,
+            "budgetPrice": null,
+            "maxPositionSizeUsd": 368.75,
+            "absoluteCapSizeUsd": 553.125,
+            "openExposureUsd": null,
+            "pendingExposureUsd": null,
+            "remainingExposureUsd": null,
+            "stockShareRangeBlockReason": null,
+            "stockShareRange": {
+              "minShares": 2,
+              "maxShares": 3,
+              "reasons": [
+                "configured_position_maximum",
+                "config_max_notional"
+              ]
+            }
+          },
+          "checks": {
+            "equity": true,
+            "available": true,
+            "reservedReceipt": null,
+            "pendingReceipt": null,
+            "withinBudget": false,
+            "zeroBudgetNoOrder": false
+          }
+        },
+        {
+          "variant": "committed",
+          "name": "unfilled_broker_reservation",
+          "kind": "actual_capital_and_plan",
+          "inputs": {
+            "positions": [],
+            "orders": [
+              {
+                "symbol": "TSLA",
+                "size": 2300
+              }
+            ],
+            "pending": [],
+            "options": {}
+          },
+          "expected": {
+            "equity": 10000,
+            "available": 7700,
+            "reserved": 2300,
+            "inFlight": 0,
+            "remaining": 200,
+            "budgetCeiling": 200
+          },
+          "actual": {
+            "symbol": "MARA",
+            "action": "BUY",
+            "sizeUsd": 300,
+            "orderQuantity": 3,
+            "quantityUnit": "shares",
+            "currentEquity": 10000,
+            "accountBalance": 7700,
+            "baseSizeUsd": 750,
+            "requestedSizeUsd": 750,
+            "budgetPrice": null,
+            "maxPositionSizeUsd": 385,
+            "absoluteCapSizeUsd": 577.5,
+            "openExposureUsd": null,
+            "pendingExposureUsd": null,
+            "remainingExposureUsd": null,
+            "stockShareRangeBlockReason": null,
+            "stockShareRange": {
+              "minShares": 2,
+              "maxShares": 3,
+              "reasons": [
+                "configured_position_maximum",
+                "config_max_notional"
+              ]
+            }
+          },
+          "checks": {
+            "equity": true,
+            "available": true,
+            "reservedReceipt": null,
+            "pendingReceipt": null,
+            "withinBudget": false,
+            "zeroBudgetNoOrder": true
+          }
+        },
+        {
+          "variant": "committed",
+          "name": "partial_fill_owned_once",
+          "kind": "actual_capital_and_plan",
+          "inputs": {
+            "positions": [
+              {
+                "symbol": "TSLA",
+                "size": 400
+              }
+            ],
+            "orders": [
+              {
+                "symbol": "TSLA",
+                "size": 2300,
+                "appliedSize": 400
+              }
+            ],
+            "pending": [
+              [
+                "TSLA",
+                2300
+              ]
+            ],
+            "options": {}
+          },
+          "expected": {
+            "equity": 10000,
+            "available": 7700,
+            "reserved": 2300,
+            "inFlight": 0,
+            "remaining": 200,
+            "budgetCeiling": 200
+          },
+          "actual": {
+            "symbol": "MARA",
+            "action": "BUY",
+            "sizeUsd": 300,
+            "orderQuantity": 3,
+            "quantityUnit": "shares",
+            "currentEquity": 10000,
+            "accountBalance": 7700,
+            "baseSizeUsd": 750,
+            "requestedSizeUsd": 750,
+            "budgetPrice": null,
+            "maxPositionSizeUsd": 385,
+            "absoluteCapSizeUsd": 577.5,
+            "openExposureUsd": null,
+            "pendingExposureUsd": null,
+            "remainingExposureUsd": null,
+            "stockShareRangeBlockReason": null,
+            "stockShareRange": {
+              "minShares": 2,
+              "maxShares": 3,
+              "reasons": [
+                "configured_position_maximum",
+                "config_max_notional"
+              ]
+            }
+          },
+          "checks": {
+            "equity": true,
+            "available": true,
+            "reservedReceipt": null,
+            "pendingReceipt": null,
+            "withinBudget": false,
+            "zeroBudgetNoOrder": true
+          }
+        },
+        {
+          "variant": "committed",
+          "name": "settled_fill_owned_once",
+          "kind": "actual_capital_and_plan",
+          "inputs": {
+            "positions": [
+              {
+                "symbol": "TSLA",
+                "size": 2300
+              }
+            ],
+            "orders": [
+              {
+                "symbol": "TSLA",
+                "size": 2300,
+                "appliedSize": 2300,
+                "settled": true
+              }
+            ],
+            "pending": [
+              [
+                "TSLA",
+                2300
+              ]
+            ],
+            "options": {}
+          },
+          "expected": {
+            "equity": 10000,
+            "available": 7700,
+            "reserved": 2300,
+            "inFlight": 0,
+            "remaining": 200,
+            "budgetCeiling": 200
+          },
+          "actual": {
+            "symbol": "MARA",
+            "action": "BUY",
+            "sizeUsd": 300,
+            "orderQuantity": 3,
+            "quantityUnit": "shares",
+            "currentEquity": 10000,
+            "accountBalance": 7700,
+            "baseSizeUsd": 750,
+            "requestedSizeUsd": 750,
+            "budgetPrice": null,
+            "maxPositionSizeUsd": 385,
+            "absoluteCapSizeUsd": 577.5,
+            "openExposureUsd": null,
+            "pendingExposureUsd": null,
+            "remainingExposureUsd": null,
+            "stockShareRangeBlockReason": null,
+            "stockShareRange": {
+              "minShares": 2,
+              "maxShares": 3,
+              "reasons": [
+                "configured_position_maximum",
+                "config_max_notional"
+              ]
+            }
+          },
+          "checks": {
+            "equity": true,
+            "available": true,
+            "reservedReceipt": null,
+            "pendingReceipt": null,
+            "withinBudget": false,
+            "zeroBudgetNoOrder": true
+          }
+        },
+        {
+          "variant": "committed",
+          "name": "prebroker_pending",
+          "kind": "actual_capital_and_plan",
+          "inputs": {
+            "positions": [
+              {
+                "symbol": "TSLA",
+                "size": 2200
+              }
+            ],
+            "orders": [],
+            "pending": [
+              [
+                "NVDA",
+                200
+              ]
+            ],
+            "options": {}
+          },
+          "expected": {
+            "equity": 10000,
+            "available": 7800,
+            "reserved": 2200,
+            "inFlight": 200,
+            "remaining": 100,
+            "budgetCeiling": 100
+          },
+          "actual": {
+            "symbol": "MARA",
+            "action": "BUY",
+            "sizeUsd": 300,
+            "orderQuantity": 3,
+            "quantityUnit": "shares",
+            "currentEquity": 10000,
+            "accountBalance": 7800,
+            "baseSizeUsd": 750,
+            "requestedSizeUsd": 750,
+            "budgetPrice": null,
+            "maxPositionSizeUsd": 390,
+            "absoluteCapSizeUsd": 585,
+            "openExposureUsd": null,
+            "pendingExposureUsd": null,
+            "remainingExposureUsd": null,
+            "stockShareRangeBlockReason": null,
+            "stockShareRange": {
+              "minShares": 2,
+              "maxShares": 3,
+              "reasons": [
+                "configured_position_maximum",
+                "config_max_notional"
+              ]
+            }
+          },
+          "checks": {
+            "equity": true,
+            "available": true,
+            "reservedReceipt": null,
+            "pendingReceipt": null,
+            "withinBudget": false,
+            "zeroBudgetNoOrder": true
+          }
+        },
+        {
+          "variant": "committed",
+          "name": "stock_minimum_above_requested_budget",
+          "kind": "actual_capital_and_plan",
+          "inputs": {
+            "positions": [],
+            "orders": [],
+            "pending": [],
+            "options": {
+              "request": 100,
+              "price": 100
+            }
+          },
+          "expected": {
+            "equity": 10000,
+            "available": 10000,
+            "reserved": 0,
+            "inFlight": 0,
+            "remaining": 2500,
+            "budgetCeiling": 100
+          },
+          "actual": {
+            "symbol": "MARA",
+            "action": "BUY",
+            "sizeUsd": 200,
+            "orderQuantity": 2,
+            "quantityUnit": "shares",
+            "currentEquity": 10000,
+            "accountBalance": 10000,
+            "baseSizeUsd": 100,
+            "requestedSizeUsd": 100,
+            "budgetPrice": null,
+            "maxPositionSizeUsd": 500,
+            "absoluteCapSizeUsd": 750,
+            "openExposureUsd": null,
+            "pendingExposureUsd": null,
+            "remainingExposureUsd": null,
+            "stockShareRangeBlockReason": null,
+            "stockShareRange": {
+              "minShares": 2,
+              "maxShares": 5,
+              "reasons": [
+                "configured_position_maximum",
+                "config_max_notional"
+              ]
+            }
+          },
+          "checks": {
+            "equity": true,
+            "available": true,
+            "reservedReceipt": null,
+            "pendingReceipt": null,
+            "withinBudget": false,
+            "zeroBudgetNoOrder": true
+          }
+        },
+        {
+          "variant": "committed",
+          "name": "short_share_rounding",
+          "kind": "actual_capital_and_plan",
+          "inputs": {
+            "positions": [],
+            "orders": [],
+            "pending": [],
+            "options": {
+              "action": "SELL_SHORT",
+              "request": 500,
+              "price": 100
+            }
+          },
+          "expected": {
+            "equity": 10000,
+            "available": 10000,
+            "reserved": 0,
+            "inFlight": 0,
+            "remaining": 2500,
+            "budgetCeiling": 500
+          },
+          "actual": {
+            "symbol": "MARA",
+            "action": "SELL_SHORT",
+            "sizeUsd": 500,
+            "orderQuantity": 5,
+            "quantityUnit": "shares",
+            "currentEquity": 10000,
+            "accountBalance": 10000,
+            "baseSizeUsd": 500,
+            "requestedSizeUsd": 500,
+            "budgetPrice": null,
+            "maxPositionSizeUsd": 500,
+            "absoluteCapSizeUsd": 750,
+            "openExposureUsd": null,
+            "pendingExposureUsd": null,
+            "remainingExposureUsd": null,
+            "stockShareRangeBlockReason": null,
+            "stockShareRange": {
+              "minShares": 2,
+              "maxShares": 5,
+              "reasons": [
+                "configured_position_maximum",
+                "config_max_notional"
+              ]
+            }
+          },
+          "checks": {
+            "equity": true,
+            "available": true,
+            "reservedReceipt": null,
+            "pendingReceipt": null,
+            "withinBudget": true,
+            "zeroBudgetNoOrder": true
+          }
+        },
+        {
+          "variant": "committed",
+          "name": "crypto_fractional_boundary",
+          "kind": "actual_capital_and_plan",
+          "inputs": {
+            "positions": [],
+            "orders": [
+              {
+                "symbol": "BTC-USD",
+                "size": 2450
+              }
+            ],
+            "pending": [],
+            "options": {
+              "assetClass": "crypto",
+              "price": 30000
+            }
+          },
+          "expected": {
+            "equity": 10000,
+            "available": 7550,
+            "reserved": 2450,
+            "inFlight": 0,
+            "remaining": 50,
+            "budgetCeiling": 50
+          },
+          "actual": {
+            "symbol": "MARA",
+            "action": "BUY",
+            "sizeUsd": 377.5,
+            "orderQuantity": 0.012583333333333334,
+            "quantityUnit": "base",
+            "currentEquity": 10000,
+            "accountBalance": 7550,
+            "baseSizeUsd": 750,
+            "requestedSizeUsd": 750,
+            "budgetPrice": null,
+            "maxPositionSizeUsd": 377.5,
+            "absoluteCapSizeUsd": 566.25,
+            "openExposureUsd": null,
+            "pendingExposureUsd": null,
+            "remainingExposureUsd": null,
+            "stockShareRangeBlockReason": null,
+            "stockShareRange": null
+          },
+          "checks": {
+            "equity": true,
+            "available": true,
+            "reservedReceipt": null,
+            "pendingReceipt": null,
+            "withinBudget": false,
+            "zeroBudgetNoOrder": true
+          }
+        },
+        {
+          "variant": "committed",
+          "name": "same_asset_concurrent",
+          "kind": "actual_executeTrade_to_preorder_boundary",
+          "inputs": {
+            "positions": [],
+            "orders": [],
+            "requests": [
+              {
+                "symbol": "MARA"
+              },
+              {
+                "symbol": "MARA",
+                "action": "SELL_SHORT"
+              }
+            ]
+          },
+          "plans": [
+            {
+              "symbol": "MARA",
+              "action": "BUY",
+              "sizeUsd": 210,
+              "orderQuantity": 21,
+              "quantityUnit": "shares",
+              "currentEquity": 10000,
+              "accountBalance": 10000,
+              "baseSizeUsd": 210,
+              "requestedSizeUsd": 210,
+              "budgetPrice": null,
+              "maxPositionSizeUsd": 500,
+              "absoluteCapSizeUsd": 750,
+              "openExposureUsd": null,
+              "pendingExposureUsd": null,
+              "remainingExposureUsd": null,
+              "stockShareRangeBlockReason": null,
+              "stockShareRange": {
+                "minShares": 2,
+                "maxShares": 50,
+                "reasons": [
+                  "configured_position_maximum",
+                  "config_max_notional"
+                ]
+              }
+            },
+            {
+              "symbol": "MARA",
+              "action": "SELL_SHORT",
+              "sizeUsd": 210,
+              "orderQuantity": 21,
+              "quantityUnit": "shares",
+              "currentEquity": 10000,
+              "accountBalance": 10000,
+              "baseSizeUsd": 210,
+              "requestedSizeUsd": 210,
+              "budgetPrice": null,
+              "maxPositionSizeUsd": 500,
+              "absoluteCapSizeUsd": 750,
+              "openExposureUsd": null,
+              "pendingExposureUsd": null,
+              "remainingExposureUsd": null,
+              "stockShareRangeBlockReason": null,
+              "stockShareRange": {
+                "minShares": 2,
+                "maxShares": 50,
+                "reasons": [
+                  "configured_position_maximum",
+                  "config_max_notional"
+                ]
+              }
+            }
+          ],
+          "pendingAtGate": null,
+          "outcomes": [
+            {
+              "success": false,
+              "reason": "eval_rule_gate",
+              "occupied": null,
+              "maxPositions": null
+            },
+            {
+              "success": false,
+              "reason": "eval_rule_gate",
+              "occupied": null,
+              "maxPositions": null
+            }
+          ],
+          "pendingAfter": null,
+          "persistedPositionsAfter": 0,
+          "brokerOrdersAfter": 0
+        },
+        {
+          "variant": "committed",
+          "name": "four_distinct_concurrent",
+          "kind": "actual_executeTrade_to_preorder_boundary",
+          "inputs": {
+            "positions": [],
+            "orders": [],
+            "requests": [
+              {
+                "symbol": "MARA"
+              },
+              {
+                "symbol": "RIOT"
+              },
+              {
+                "symbol": "COIN"
+              },
+              {
+                "symbol": "PLTR"
+              }
+            ]
+          },
+          "plans": [
+            {
+              "symbol": "MARA",
+              "action": "BUY",
+              "sizeUsd": 210,
+              "orderQuantity": 21,
+              "quantityUnit": "shares",
+              "currentEquity": 10000,
+              "accountBalance": 10000,
+              "baseSizeUsd": 210,
+              "requestedSizeUsd": 210,
+              "budgetPrice": null,
+              "maxPositionSizeUsd": 500,
+              "absoluteCapSizeUsd": 750,
+              "openExposureUsd": null,
+              "pendingExposureUsd": null,
+              "remainingExposureUsd": null,
+              "stockShareRangeBlockReason": null,
+              "stockShareRange": {
+                "minShares": 2,
+                "maxShares": 50,
+                "reasons": [
+                  "configured_position_maximum",
+                  "config_max_notional"
+                ]
+              }
+            },
+            {
+              "symbol": "RIOT",
+              "action": "BUY",
+              "sizeUsd": 210,
+              "orderQuantity": 21,
+              "quantityUnit": "shares",
+              "currentEquity": 10000,
+              "accountBalance": 10000,
+              "baseSizeUsd": 210,
+              "requestedSizeUsd": 210,
+              "budgetPrice": null,
+              "maxPositionSizeUsd": 500,
+              "absoluteCapSizeUsd": 750,
+              "openExposureUsd": null,
+              "pendingExposureUsd": null,
+              "remainingExposureUsd": null,
+              "stockShareRangeBlockReason": null,
+              "stockShareRange": {
+                "minShares": 2,
+                "maxShares": 50,
+                "reasons": [
+                  "configured_position_maximum",
+                  "config_max_notional"
+                ]
+              }
+            },
+            {
+              "symbol": "COIN",
+              "action": "BUY",
+              "sizeUsd": 210,
+              "orderQuantity": 21,
+              "quantityUnit": "shares",
+              "currentEquity": 10000,
+              "accountBalance": 10000,
+              "baseSizeUsd": 210,
+              "requestedSizeUsd": 210,
+              "budgetPrice": null,
+              "maxPositionSizeUsd": 500,
+              "absoluteCapSizeUsd": 750,
+              "openExposureUsd": null,
+              "pendingExposureUsd": null,
+              "remainingExposureUsd": null,
+              "stockShareRangeBlockReason": null,
+              "stockShareRange": {
+                "minShares": 2,
+                "maxShares": 50,
+                "reasons": [
+                  "configured_position_maximum",
+                  "config_max_notional"
+                ]
+              }
+            },
+            {
+              "symbol": "PLTR",
+              "action": "BUY",
+              "sizeUsd": 210,
+              "orderQuantity": 21,
+              "quantityUnit": "shares",
+              "currentEquity": 10000,
+              "accountBalance": 10000,
+              "baseSizeUsd": 210,
+              "requestedSizeUsd": 210,
+              "budgetPrice": null,
+              "maxPositionSizeUsd": 500,
+              "absoluteCapSizeUsd": 750,
+              "openExposureUsd": null,
+              "pendingExposureUsd": null,
+              "remainingExposureUsd": null,
+              "stockShareRangeBlockReason": null,
+              "stockShareRange": {
+                "minShares": 2,
+                "maxShares": 50,
+                "reasons": [
+                  "configured_position_maximum",
+                  "config_max_notional"
+                ]
+              }
+            }
+          ],
+          "pendingAtGate": null,
+          "outcomes": [
+            {
+              "success": false,
+              "reason": "eval_rule_gate",
+              "occupied": null,
+              "maxPositions": null
+            },
+            {
+              "success": false,
+              "reason": "eval_rule_gate",
+              "occupied": null,
+              "maxPositions": null
+            },
+            {
+              "success": false,
+              "reason": "eval_rule_gate",
+              "occupied": null,
+              "maxPositions": null
+            },
+            {
+              "success": false,
+              "reason": "eval_rule_gate",
+              "occupied": null,
+              "maxPositions": null
+            }
+          ],
+          "pendingAfter": null,
+          "persistedPositionsAfter": 0,
+          "brokerOrdersAfter": 0
+        },
+        {
+          "variant": "committed",
+          "name": "three_active_then_fourth",
+          "kind": "actual_executeTrade_to_preorder_boundary",
+          "inputs": {
+            "positions": [
+              {
+                "symbol": "TSLA",
+                "size": 200
+              },
+              {
+                "symbol": "NVDA",
+                "size": 200
+              },
+              {
+                "symbol": "COIN",
+                "size": 200
+              }
+            ],
+            "orders": [],
+            "requests": [
+              {
+                "symbol": "MARA"
+              }
+            ]
+          },
+          "plans": [
+            {
+              "symbol": "MARA",
+              "action": "BUY",
+              "sizeUsd": 190,
+              "orderQuantity": 19,
+              "quantityUnit": "shares",
+              "currentEquity": 10000,
+              "accountBalance": 9400,
+              "baseSizeUsd": 197.4,
+              "requestedSizeUsd": 197.4,
+              "budgetPrice": null,
+              "maxPositionSizeUsd": 470,
+              "absoluteCapSizeUsd": 705,
+              "openExposureUsd": null,
+              "pendingExposureUsd": null,
+              "remainingExposureUsd": null,
+              "stockShareRangeBlockReason": null,
+              "stockShareRange": {
+                "minShares": 2,
+                "maxShares": 47,
+                "reasons": [
+                  "configured_position_maximum",
+                  "config_max_notional"
+                ]
+              }
+            }
+          ],
+          "pendingAtGate": null,
+          "outcomes": [
+            {
+              "success": false,
+              "reason": "eval_rule_gate",
+              "occupied": null,
+              "maxPositions": null
+            }
+          ],
+          "pendingAfter": null,
+          "persistedPositionsAfter": 3,
+          "brokerOrdersAfter": 0
+        },
+        {
+          "variant": "committed",
+          "name": "three_unfilled_then_fourth",
+          "kind": "actual_executeTrade_to_preorder_boundary",
+          "inputs": {
+            "positions": [],
+            "orders": [
+              {
+                "symbol": "TSLA",
+                "size": 200
+              },
+              {
+                "symbol": "NVDA",
+                "size": 200
+              },
+              {
+                "symbol": "COIN",
+                "size": 200
+              }
+            ],
+            "requests": [
+              {
+                "symbol": "MARA"
+              }
+            ]
+          },
+          "plans": [
+            {
+              "symbol": "MARA",
+              "action": "BUY",
+              "sizeUsd": 190,
+              "orderQuantity": 19,
+              "quantityUnit": "shares",
+              "currentEquity": 10000,
+              "accountBalance": 9400,
+              "baseSizeUsd": 197.4,
+              "requestedSizeUsd": 197.4,
+              "budgetPrice": null,
+              "maxPositionSizeUsd": 470,
+              "absoluteCapSizeUsd": 705,
+              "openExposureUsd": null,
+              "pendingExposureUsd": null,
+              "remainingExposureUsd": null,
+              "stockShareRangeBlockReason": null,
+              "stockShareRange": {
+                "minShares": 2,
+                "maxShares": 47,
+                "reasons": [
+                  "configured_position_maximum",
+                  "config_max_notional"
+                ]
+              }
+            }
+          ],
+          "pendingAtGate": null,
+          "outcomes": [
+            {
+              "success": false,
+              "reason": "eval_rule_gate",
+              "occupied": null,
+              "maxPositions": null
+            }
+          ],
+          "pendingAfter": null,
+          "persistedPositionsAfter": 0,
+          "brokerOrdersAfter": 3
+        },
+        {
+          "variant": "committed",
+          "name": "equity_basis_with_existing_short",
+          "kind": "actual_executeTrade_to_preorder_boundary",
+          "inputs": {
+            "positions": [
+              {
+                "symbol": "TSLA",
+                "size": 1000,
+                "direction": "short"
+              }
+            ],
+            "orders": [],
+            "requests": [
+              {
+                "symbol": "MARA"
+              }
+            ]
+          },
+          "plans": [
+            {
+              "symbol": "MARA",
+              "action": "BUY",
+              "sizeUsd": 180,
+              "orderQuantity": 18,
+              "quantityUnit": "shares",
+              "currentEquity": 10000,
+              "accountBalance": 9000,
+              "baseSizeUsd": 189,
+              "requestedSizeUsd": 189,
+              "budgetPrice": null,
+              "maxPositionSizeUsd": 450,
+              "absoluteCapSizeUsd": 675,
+              "openExposureUsd": null,
+              "pendingExposureUsd": null,
+              "remainingExposureUsd": null,
+              "stockShareRangeBlockReason": null,
+              "stockShareRange": {
+                "minShares": 2,
+                "maxShares": 45,
+                "reasons": [
+                  "configured_position_maximum",
+                  "config_max_notional"
+                ]
+              }
+            }
+          ],
+          "pendingAtGate": null,
+          "outcomes": [
+            {
+              "success": false,
+              "reason": "eval_rule_gate",
+              "occupied": null,
+              "maxPositions": null
+            }
+          ],
+          "pendingAfter": null,
+          "persistedPositionsAfter": 1,
+          "brokerOrdersAfter": 0
+        },
+        {
+          "variant": "committed",
+          "name": "acknowledged_unfilled_lifecycle",
+          "kind": "actual_executor_submission_and_reconciliation",
+          "maxPositions": 3,
+          "dispatched": [
+            {
+              "symbol": "TSLA",
+              "amount": 21,
+              "sizeUsd": 210
+            },
+            {
+              "symbol": "NVDA",
+              "amount": 20,
+              "sizeUsd": 200
+            },
+            {
+              "symbol": "COIN",
+              "amount": 20,
+              "sizeUsd": 200
+            },
+            {
+              "symbol": "MARA",
+              "amount": 19,
+              "sizeUsd": 190
+            }
+          ],
+          "steps": [
+            {
+              "symbol": "TSLA",
+              "result": {
+                "success": false,
+                "reason": "broker_order_pending",
+                "traceId": "trace_1796392504576_8a58i0",
+                "signalId": "trace_1796392504576_8a58i0:signal",
+                "decisionId": "dec_1796392504576_ck7vqy",
+                "symbol": "TSLA",
+                "action": "BUY",
+                "positionEffect": "open_long",
+                "brokerId": "alpaca",
+                "accountId": "synthetic-account",
+                "assetClass": "stocks",
+                "executionMode": "live",
+                "timeframe": "1m",
+                "executionRoute": "broker",
+                "executionVenue": "alpaca",
+                "marketDataBrokerId": "alpaca",
+                "pending": true,
+                "orderId": "synthetic-broker-TSLA",
+                "orderAccepted": true,
+                "stateMutationSucceeded": false
+              },
+              "active": 0,
+              "pendingMemory": null,
+              "pendingBroker": 1,
+              "available": 9790
+            },
+            {
+              "symbol": "NVDA",
+              "result": {
+                "success": false,
+                "reason": "broker_order_pending",
+                "traceId": "trace_1796392504589_x5eycs",
+                "signalId": "trace_1796392504589_x5eycs:signal",
+                "decisionId": "dec_1796392504589_p8r1qy",
+                "symbol": "NVDA",
+                "action": "BUY",
+                "positionEffect": "open_long",
+                "brokerId": "alpaca",
+                "accountId": "synthetic-account",
+                "assetClass": "stocks",
+                "executionMode": "live",
+                "timeframe": "1m",
+                "executionRoute": "broker",
+                "executionVenue": "alpaca",
+                "marketDataBrokerId": "alpaca",
+                "pending": true,
+                "orderId": "synthetic-broker-NVDA",
+                "orderAccepted": true,
+                "stateMutationSucceeded": false
+              },
+              "active": 0,
+              "pendingMemory": null,
+              "pendingBroker": 2,
+              "available": 9590
+            },
+            {
+              "symbol": "COIN",
+              "result": {
+                "success": false,
+                "reason": "broker_order_pending",
+                "traceId": "trace_1796392504600_jjffzi",
+                "signalId": "trace_1796392504600_jjffzi:signal",
+                "decisionId": "dec_1796392504600_82ytwy",
+                "symbol": "COIN",
+                "action": "BUY",
+                "positionEffect": "open_long",
+                "brokerId": "alpaca",
+                "accountId": "synthetic-account",
+                "assetClass": "stocks",
+                "executionMode": "live",
+                "timeframe": "1m",
+                "executionRoute": "broker",
+                "executionVenue": "alpaca",
+                "marketDataBrokerId": "alpaca",
+                "pending": true,
+                "orderId": "synthetic-broker-COIN",
+                "orderAccepted": true,
+                "stateMutationSucceeded": false
+              },
+              "active": 0,
+              "pendingMemory": null,
+              "pendingBroker": 3,
+              "available": 9390
+            },
+            {
+              "symbol": "MARA",
+              "result": {
+                "success": false,
+                "reason": "broker_order_pending",
+                "traceId": "trace_1796392504609_fs0m8m",
+                "signalId": "trace_1796392504609_fs0m8m:signal",
+                "decisionId": "dec_1796392504609_iozb9x",
+                "symbol": "MARA",
+                "action": "BUY",
+                "positionEffect": "open_long",
+                "brokerId": "alpaca",
+                "accountId": "synthetic-account",
+                "assetClass": "stocks",
+                "executionMode": "live",
+                "timeframe": "1m",
+                "executionRoute": "broker",
+                "executionVenue": "alpaca",
+                "marketDataBrokerId": "alpaca",
+                "pending": true,
+                "orderId": "synthetic-broker-MARA",
+                "orderAccepted": true,
+                "stateMutationSucceeded": false
+              },
+              "active": 0,
+              "pendingMemory": null,
+              "pendingBroker": 4,
+              "available": 9200
+            }
+          ],
+          "exceedsConfiguredPositionSlots": true,
+          "limitation": "Network transport and pre-order rule result are explicit fixture collaborators; no real broker was contacted."
+        }
+      ]
+    },
+    {
+      "variant": "working",
+      "exitCode": 0,
+      "logSha256": "c881d7d29fd638b7bdcc6ad688ecb700d68dd21260027f981c84b35a5bf3e50b",
+      "logPath": "ogz-meta/inbox/codex/2026-12-04/inherited-sizing-verification/private/working-final.log",
+      "completion": {
+        "variant": "working",
+        "records": 28,
+        "complete": true,
+        "limitations": [
+          "Synthetic offline inputs, not a market replay or live acceptance.",
+          "Request-boundary cases intentionally decline at the gate; lifecycle cases use synthetic broker transport and actual local submission, reconciliation and fill accounting.",
+          "State and money methods are real; no monkeypatches to sizing, capital or executor methods.",
+          "Entry capital reservation is measured separately from current market notional.",
+          "TradingLoop variants are source-reviewed; this fixture does not execute the loop.",
+          "Saved-order compatibility uses new executor instances and retained genuine order records, not an OS process restart."
+        ]
+      },
+      "records": [
+        {
+          "variant": "working",
+          "name": "identity",
+          "head": "fabe7f5a02605e00ddfa467430f28b5c29854316",
+          "source": "a68aa6be17ea44dc04b04b7fb47d82e97987013747b10a2c5ac68f11314e2732",
+          "commonSources": {
+            "core/StateManager.js": "4dfea14ea7fe4428f20a33de5ac53680c1086f0c58c682ec87b5a75a430baa3a",
+            "core/ExitContractManager.js": "57b49b897f638786ef2745c59db642ae4cf2c2622a49eec134da4f4687ce0dcf",
+            "core/PolicyBuilder.js": "a60fc316131b44d50b6f665f2bc423cc18eaa1e0b391e4ec96e2248ea8afeaa6",
+            "foundation/ConfigLoader.js": "9156a0746c9fd78bd49862712f722cd83492238eb5e9170ffc69d779e79cb4cd",
+            "config/settings.json": "11875cd14de6437a245fa9d4bbe00932b6dd2f8707644b181c0dbd75bf8c7d89",
+            "config/internals.json": "c2ed827a1b4614d134c55699b2c0ff03298bd65f967823b5c5494f09acdb8bad"
+          },
+          "configuration": {
+            "fingerprint": "b43f5b06e61c0adaca2578a45b844a71b56aec47d46bb355e2aa9fc70d3de827",
+            "role": "bot",
+            "settings": 24,
+            "internals": 15,
+            "settingsHash": "9326c48ce3fcf543e0e3e1fc4c4b8fbc2c7e11e072b1081f44fb01ffbc79a56e",
+            "internalsHash": "2a1a419123167a38acc27d884af29da46ce7b74db112985e2bf42e40abe706d5"
+          },
+          "effective": {
+            "base": 0.01,
+            "maxPosition": 0.05,
+            "maxExposure": 0.25,
+            "maxPositions": 3,
+            "absoluteCap": 0.075,
+            "slippage": 0.0005,
+            "makerFee": 0,
+            "takerFee": 0
+          }
+        },
+        {
+          "variant": "working",
+          "name": "flat",
+          "kind": "actual_capital_and_plan",
+          "inputs": {
+            "positions": [],
+            "orders": [],
+            "pending": [],
+            "options": {}
+          },
+          "expected": {
+            "equity": 10000,
+            "available": 10000,
+            "reserved": 0,
+            "inFlight": 0,
+            "remaining": 2500,
+            "budgetCeiling": 500
+          },
+          "actual": {
+            "symbol": "MARA",
+            "action": "BUY",
+            "sizeUsd": 400.2,
+            "orderQuantity": 4,
+            "quantityUnit": "shares",
+            "currentEquity": 10000,
+            "accountBalance": 10000,
+            "baseSizeUsd": 750,
+            "requestedSizeUsd": 750,
+            "budgetPrice": 100.05,
+            "maxPositionSizeUsd": 500,
+            "absoluteCapSizeUsd": 750,
+            "openExposureUsd": 0,
+            "pendingExposureUsd": 0,
+            "remainingExposureUsd": 2500,
+            "stockShareRangeBlockReason": null,
+            "stockShareRange": {
+              "minShares": 2,
+              "maxShares": 4,
+              "reasons": [
+                "entry_sizing_budget",
+                "configured_position_maximum",
+                "config_max_notional"
+              ]
+            }
+          },
+          "checks": {
+            "equity": true,
+            "available": true,
+            "reservedReceipt": true,
+            "pendingReceipt": true,
+            "withinBudget": true,
+            "zeroBudgetNoOrder": true
+          }
+        },
+        {
+          "variant": "working",
+          "name": "long_reserved",
+          "kind": "actual_capital_and_plan",
+          "inputs": {
+            "positions": [
+              {
+                "symbol": "TSLA",
+                "size": 2200
+              }
+            ],
+            "orders": [],
+            "pending": [],
+            "options": {}
+          },
+          "expected": {
+            "equity": 10000,
+            "available": 7800,
+            "reserved": 2200,
+            "inFlight": 0,
+            "remaining": 300,
+            "budgetCeiling": 300
+          },
+          "actual": {
+            "symbol": "MARA",
+            "action": "BUY",
+            "sizeUsd": 200.1,
+            "orderQuantity": 2,
+            "quantityUnit": "shares",
+            "currentEquity": 10000,
+            "accountBalance": 7800,
+            "baseSizeUsd": 750,
+            "requestedSizeUsd": 750,
+            "budgetPrice": 100.05,
+            "maxPositionSizeUsd": 390,
+            "absoluteCapSizeUsd": 750,
+            "openExposureUsd": 2200,
+            "pendingExposureUsd": 0,
+            "remainingExposureUsd": 300,
+            "stockShareRangeBlockReason": null,
+            "stockShareRange": {
+              "minShares": 2,
+              "maxShares": 2,
+              "reasons": [
+                "entry_sizing_budget",
+                "configured_position_maximum",
+                "config_max_notional"
+              ]
+            }
+          },
+          "checks": {
+            "equity": true,
+            "available": true,
+            "reservedReceipt": true,
+            "pendingReceipt": true,
+            "withinBudget": true,
+            "zeroBudgetNoOrder": true
+          }
+        },
+        {
+          "variant": "working",
+          "name": "short_reserved",
+          "kind": "actual_capital_and_plan",
+          "inputs": {
+            "positions": [
+              {
+                "symbol": "TSLA",
+                "size": 2200,
+                "direction": "short"
+              }
+            ],
+            "orders": [],
+            "pending": [],
+            "options": {}
+          },
+          "expected": {
+            "equity": 10000,
+            "available": 7800,
+            "reserved": 2200,
+            "inFlight": 0,
+            "remaining": 300,
+            "budgetCeiling": 300
+          },
+          "actual": {
+            "symbol": "MARA",
+            "action": "BUY",
+            "sizeUsd": 200.1,
+            "orderQuantity": 2,
+            "quantityUnit": "shares",
+            "currentEquity": 10000,
+            "accountBalance": 7800,
+            "baseSizeUsd": 750,
+            "requestedSizeUsd": 750,
+            "budgetPrice": 100.05,
+            "maxPositionSizeUsd": 390,
+            "absoluteCapSizeUsd": 750,
+            "openExposureUsd": 2200,
+            "pendingExposureUsd": 0,
+            "remainingExposureUsd": 300,
+            "stockShareRangeBlockReason": null,
+            "stockShareRange": {
+              "minShares": 2,
+              "maxShares": 2,
+              "reasons": [
+                "entry_sizing_budget",
+                "configured_position_maximum",
+                "config_max_notional"
+              ]
+            }
+          },
+          "checks": {
+            "equity": true,
+            "available": true,
+            "reservedReceipt": true,
+            "pendingReceipt": true,
+            "withinBudget": true,
+            "zeroBudgetNoOrder": true
+          }
+        },
+        {
+          "variant": "working",
+          "name": "mixed_marked",
+          "kind": "actual_capital_and_plan",
+          "inputs": {
+            "positions": [
+              {
+                "symbol": "TSLA",
+                "size": 1000,
+                "mark": 110
+              },
+              {
+                "symbol": "NVDA",
+                "size": 1000,
+                "direction": "short",
+                "mark": 90
+              }
+            ],
+            "orders": [],
+            "pending": [],
+            "options": {}
+          },
+          "expected": {
+            "equity": 10200,
+            "available": 8200,
+            "reserved": 2000,
+            "inFlight": 0,
+            "remaining": 550,
+            "budgetCeiling": 410
+          },
+          "actual": {
+            "symbol": "MARA",
+            "action": "BUY",
+            "sizeUsd": 400.2,
+            "orderQuantity": 4,
+            "quantityUnit": "shares",
+            "currentEquity": 10200,
+            "accountBalance": 8200,
+            "baseSizeUsd": 750,
+            "requestedSizeUsd": 750,
+            "budgetPrice": 100.05,
+            "maxPositionSizeUsd": 410,
+            "absoluteCapSizeUsd": 765,
+            "openExposureUsd": 2000,
+            "pendingExposureUsd": 0,
+            "remainingExposureUsd": 550,
+            "stockShareRangeBlockReason": null,
+            "stockShareRange": {
+              "minShares": 2,
+              "maxShares": 4,
+              "reasons": [
+                "entry_sizing_budget",
+                "configured_position_maximum",
+                "config_max_notional"
+              ]
+            }
+          },
+          "checks": {
+            "equity": true,
+            "available": true,
+            "reservedReceipt": true,
+            "pendingReceipt": true,
+            "withinBudget": true,
+            "zeroBudgetNoOrder": true
+          }
+        },
+        {
+          "variant": "working",
+          "name": "long_loss_at_cap",
+          "kind": "actual_capital_and_plan",
+          "inputs": {
+            "positions": [
+              {
+                "symbol": "TSLA",
+                "size": 2500,
+                "mark": 95
+              }
+            ],
+            "orders": [],
+            "pending": [],
+            "options": {}
+          },
+          "expected": {
+            "equity": 9875,
+            "available": 7375,
+            "reserved": 2500,
+            "inFlight": 0,
+            "remaining": 0,
+            "budgetCeiling": 0
+          },
+          "actual": {
+            "symbol": "MARA",
+            "action": "BUY",
+            "sizeUsd": 0,
+            "orderQuantity": 0,
+            "quantityUnit": "shares",
+            "currentEquity": 9875,
+            "accountBalance": 7375,
+            "baseSizeUsd": 750,
+            "requestedSizeUsd": 750,
+            "budgetPrice": 100.05,
+            "maxPositionSizeUsd": 368.75,
+            "absoluteCapSizeUsd": 740.625,
+            "openExposureUsd": 2500,
+            "pendingExposureUsd": 0,
+            "remainingExposureUsd": 0,
+            "stockShareRangeBlockReason": "max_total_exposure",
+            "stockShareRange": {
+              "minShares": 2,
+              "maxShares": 0,
+              "reasons": [
+                "entry_sizing_budget",
+                "configured_position_maximum",
+                "config_max_notional"
+              ]
+            }
+          },
+          "checks": {
+            "equity": true,
+            "available": true,
+            "reservedReceipt": true,
+            "pendingReceipt": true,
+            "withinBudget": true,
+            "zeroBudgetNoOrder": true
+          }
+        },
+        {
+          "variant": "working",
+          "name": "short_loss_at_cap",
+          "kind": "actual_capital_and_plan",
+          "inputs": {
+            "positions": [
+              {
+                "symbol": "TSLA",
+                "size": 2500,
+                "direction": "short",
+                "mark": 105
+              }
+            ],
+            "orders": [],
+            "pending": [],
+            "options": {}
+          },
+          "expected": {
+            "equity": 9875,
+            "available": 7375,
+            "reserved": 2500,
+            "inFlight": 0,
+            "remaining": 0,
+            "budgetCeiling": 0
+          },
+          "actual": {
+            "symbol": "MARA",
+            "action": "BUY",
+            "sizeUsd": 0,
+            "orderQuantity": 0,
+            "quantityUnit": "shares",
+            "currentEquity": 9875,
+            "accountBalance": 7375,
+            "baseSizeUsd": 750,
+            "requestedSizeUsd": 750,
+            "budgetPrice": 100.05,
+            "maxPositionSizeUsd": 368.75,
+            "absoluteCapSizeUsd": 740.625,
+            "openExposureUsd": 2500,
+            "pendingExposureUsd": 0,
+            "remainingExposureUsd": 0,
+            "stockShareRangeBlockReason": "max_total_exposure",
+            "stockShareRange": {
+              "minShares": 2,
+              "maxShares": 0,
+              "reasons": [
+                "entry_sizing_budget",
+                "configured_position_maximum",
+                "config_max_notional"
+              ]
+            }
+          },
+          "checks": {
+            "equity": true,
+            "available": true,
+            "reservedReceipt": true,
+            "pendingReceipt": true,
+            "withinBudget": true,
+            "zeroBudgetNoOrder": true
+          }
+        },
+        {
+          "variant": "working",
+          "name": "unfilled_broker_reservation",
+          "kind": "actual_capital_and_plan",
+          "inputs": {
+            "positions": [],
+            "orders": [
+              {
+                "symbol": "TSLA",
+                "size": 2300
+              }
+            ],
+            "pending": [],
+            "options": {}
+          },
+          "expected": {
+            "equity": 10000,
+            "available": 7700,
+            "reserved": 2300,
+            "inFlight": 0,
+            "remaining": 200,
+            "budgetCeiling": 200
+          },
+          "actual": {
+            "symbol": "MARA",
+            "action": "BUY",
+            "sizeUsd": 0,
+            "orderQuantity": 0,
+            "quantityUnit": "shares",
+            "currentEquity": 10000,
+            "accountBalance": 7700,
+            "baseSizeUsd": 750,
+            "requestedSizeUsd": 750,
+            "budgetPrice": 100.05,
+            "maxPositionSizeUsd": 385,
+            "absoluteCapSizeUsd": 750,
+            "openExposureUsd": 2300,
+            "pendingExposureUsd": 0,
+            "remainingExposureUsd": 200,
+            "stockShareRangeBlockReason": "stock_share_range_impossible:min=2:max=1",
+            "stockShareRange": {
+              "minShares": 2,
+              "maxShares": 1,
+              "reasons": [
+                "entry_sizing_budget",
+                "configured_position_maximum",
+                "config_max_notional"
+              ]
+            }
+          },
+          "checks": {
+            "equity": true,
+            "available": true,
+            "reservedReceipt": true,
+            "pendingReceipt": true,
+            "withinBudget": true,
+            "zeroBudgetNoOrder": true
+          }
+        },
+        {
+          "variant": "working",
+          "name": "partial_fill_owned_once",
+          "kind": "actual_capital_and_plan",
+          "inputs": {
+            "positions": [
+              {
+                "symbol": "TSLA",
+                "size": 400
+              }
+            ],
+            "orders": [
+              {
+                "symbol": "TSLA",
+                "size": 2300,
+                "appliedSize": 400
+              }
+            ],
+            "pending": [
+              [
+                "TSLA",
+                2300
+              ]
+            ],
+            "options": {}
+          },
+          "expected": {
+            "equity": 10000,
+            "available": 7700,
+            "reserved": 2300,
+            "inFlight": 0,
+            "remaining": 200,
+            "budgetCeiling": 200
+          },
+          "actual": {
+            "symbol": "MARA",
+            "action": "BUY",
+            "sizeUsd": 0,
+            "orderQuantity": 0,
+            "quantityUnit": "shares",
+            "currentEquity": 10000,
+            "accountBalance": 7700,
+            "baseSizeUsd": 750,
+            "requestedSizeUsd": 750,
+            "budgetPrice": 100.05,
+            "maxPositionSizeUsd": 385,
+            "absoluteCapSizeUsd": 750,
+            "openExposureUsd": 2300,
+            "pendingExposureUsd": 0,
+            "remainingExposureUsd": 200,
+            "stockShareRangeBlockReason": "stock_share_range_impossible:min=2:max=1",
+            "stockShareRange": {
+              "minShares": 2,
+              "maxShares": 1,
+              "reasons": [
+                "entry_sizing_budget",
+                "configured_position_maximum",
+                "config_max_notional"
+              ]
+            }
+          },
+          "checks": {
+            "equity": true,
+            "available": true,
+            "reservedReceipt": true,
+            "pendingReceipt": true,
+            "withinBudget": true,
+            "zeroBudgetNoOrder": true
+          }
+        },
+        {
+          "variant": "working",
+          "name": "settled_fill_owned_once",
+          "kind": "actual_capital_and_plan",
+          "inputs": {
+            "positions": [
+              {
+                "symbol": "TSLA",
+                "size": 2300
+              }
+            ],
+            "orders": [
+              {
+                "symbol": "TSLA",
+                "size": 2300,
+                "appliedSize": 2300,
+                "settled": true
+              }
+            ],
+            "pending": [
+              [
+                "TSLA",
+                2300
+              ]
+            ],
+            "options": {}
+          },
+          "expected": {
+            "equity": 10000,
+            "available": 7700,
+            "reserved": 2300,
+            "inFlight": 0,
+            "remaining": 200,
+            "budgetCeiling": 200
+          },
+          "actual": {
+            "symbol": "MARA",
+            "action": "BUY",
+            "sizeUsd": 0,
+            "orderQuantity": 0,
+            "quantityUnit": "shares",
+            "currentEquity": 10000,
+            "accountBalance": 7700,
+            "baseSizeUsd": 750,
+            "requestedSizeUsd": 750,
+            "budgetPrice": 100.05,
+            "maxPositionSizeUsd": 385,
+            "absoluteCapSizeUsd": 750,
+            "openExposureUsd": 2300,
+            "pendingExposureUsd": 0,
+            "remainingExposureUsd": 200,
+            "stockShareRangeBlockReason": "stock_share_range_impossible:min=2:max=1",
+            "stockShareRange": {
+              "minShares": 2,
+              "maxShares": 1,
+              "reasons": [
+                "entry_sizing_budget",
+                "configured_position_maximum",
+                "config_max_notional"
+              ]
+            }
+          },
+          "checks": {
+            "equity": true,
+            "available": true,
+            "reservedReceipt": true,
+            "pendingReceipt": true,
+            "withinBudget": true,
+            "zeroBudgetNoOrder": true
+          }
+        },
+        {
+          "variant": "working",
+          "name": "prebroker_pending",
+          "kind": "actual_capital_and_plan",
+          "inputs": {
+            "positions": [
+              {
+                "symbol": "TSLA",
+                "size": 2200
+              }
+            ],
+            "orders": [],
+            "pending": [
+              [
+                "NVDA",
+                200
+              ]
+            ],
+            "options": {}
+          },
+          "expected": {
+            "equity": 10000,
+            "available": 7800,
+            "reserved": 2200,
+            "inFlight": 200,
+            "remaining": 100,
+            "budgetCeiling": 100
+          },
+          "actual": {
+            "symbol": "MARA",
+            "action": "BUY",
+            "sizeUsd": 0,
+            "orderQuantity": 0,
+            "quantityUnit": "shares",
+            "currentEquity": 10000,
+            "accountBalance": 7800,
+            "baseSizeUsd": 750,
+            "requestedSizeUsd": 750,
+            "budgetPrice": 100.05,
+            "maxPositionSizeUsd": 390,
+            "absoluteCapSizeUsd": 750,
+            "openExposureUsd": 2200,
+            "pendingExposureUsd": 200,
+            "remainingExposureUsd": 100,
+            "stockShareRangeBlockReason": "stock_share_range_impossible:min=2:max=0",
+            "stockShareRange": {
+              "minShares": 2,
+              "maxShares": 0,
+              "reasons": [
+                "entry_sizing_budget",
+                "configured_position_maximum",
+                "config_max_notional"
+              ]
+            }
+          },
+          "checks": {
+            "equity": true,
+            "available": true,
+            "reservedReceipt": true,
+            "pendingReceipt": true,
+            "withinBudget": true,
+            "zeroBudgetNoOrder": true
+          }
+        },
+        {
+          "variant": "working",
+          "name": "stock_minimum_above_requested_budget",
+          "kind": "actual_capital_and_plan",
+          "inputs": {
+            "positions": [],
+            "orders": [],
+            "pending": [],
+            "options": {
+              "request": 100,
+              "price": 100
+            }
+          },
+          "expected": {
+            "equity": 10000,
+            "available": 10000,
+            "reserved": 0,
+            "inFlight": 0,
+            "remaining": 2500,
+            "budgetCeiling": 100
+          },
+          "actual": {
+            "symbol": "MARA",
+            "action": "BUY",
+            "sizeUsd": 0,
+            "orderQuantity": 0,
+            "quantityUnit": "shares",
+            "currentEquity": 10000,
+            "accountBalance": 10000,
+            "baseSizeUsd": 100,
+            "requestedSizeUsd": 100,
+            "budgetPrice": 100.05,
+            "maxPositionSizeUsd": 500,
+            "absoluteCapSizeUsd": 750,
+            "openExposureUsd": 0,
+            "pendingExposureUsd": 0,
+            "remainingExposureUsd": 2500,
+            "stockShareRangeBlockReason": "stock_share_range_impossible:min=2:max=0",
+            "stockShareRange": {
+              "minShares": 2,
+              "maxShares": 0,
+              "reasons": [
+                "entry_sizing_budget",
+                "configured_position_maximum",
+                "config_max_notional"
+              ]
+            }
+          },
+          "checks": {
+            "equity": true,
+            "available": true,
+            "reservedReceipt": true,
+            "pendingReceipt": true,
+            "withinBudget": true,
+            "zeroBudgetNoOrder": true
+          }
+        },
+        {
+          "variant": "working",
+          "name": "short_share_rounding",
+          "kind": "actual_capital_and_plan",
+          "inputs": {
+            "positions": [],
+            "orders": [],
+            "pending": [],
+            "options": {
+              "action": "SELL_SHORT",
+              "request": 500,
+              "price": 100
+            }
+          },
+          "expected": {
+            "equity": 10000,
+            "available": 10000,
+            "reserved": 0,
+            "inFlight": 0,
+            "remaining": 2500,
+            "budgetCeiling": 500
+          },
+          "actual": {
+            "symbol": "MARA",
+            "action": "SELL_SHORT",
+            "sizeUsd": 499.75,
+            "orderQuantity": 5,
+            "quantityUnit": "shares",
+            "currentEquity": 10000,
+            "accountBalance": 10000,
+            "baseSizeUsd": 500,
+            "requestedSizeUsd": 500,
+            "budgetPrice": 99.95,
+            "maxPositionSizeUsd": 500,
+            "absoluteCapSizeUsd": 750,
+            "openExposureUsd": 0,
+            "pendingExposureUsd": 0,
+            "remainingExposureUsd": 2500,
+            "stockShareRangeBlockReason": null,
+            "stockShareRange": {
+              "minShares": 2,
+              "maxShares": 5,
+              "reasons": [
+                "entry_sizing_budget",
+                "configured_position_maximum",
+                "config_max_notional"
+              ]
+            }
+          },
+          "checks": {
+            "equity": true,
+            "available": true,
+            "reservedReceipt": true,
+            "pendingReceipt": true,
+            "withinBudget": true,
+            "zeroBudgetNoOrder": true
+          }
+        },
+        {
+          "variant": "working",
+          "name": "crypto_fractional_boundary",
+          "kind": "actual_capital_and_plan",
+          "inputs": {
+            "positions": [],
+            "orders": [
+              {
+                "symbol": "BTC-USD",
+                "size": 2450
+              }
+            ],
+            "pending": [],
+            "options": {
+              "assetClass": "crypto",
+              "price": 30000
+            }
+          },
+          "expected": {
+            "equity": 10000,
+            "available": 7550,
+            "reserved": 2450,
+            "inFlight": 0,
+            "remaining": 50,
+            "budgetCeiling": 50
+          },
+          "actual": {
+            "symbol": "MARA",
+            "action": "BUY",
+            "sizeUsd": 50,
+            "orderQuantity": 0.0016658337497917708,
+            "quantityUnit": "base",
+            "currentEquity": 10000,
+            "accountBalance": 7550,
+            "baseSizeUsd": 750,
+            "requestedSizeUsd": 750,
+            "budgetPrice": 30015,
+            "maxPositionSizeUsd": 377.5,
+            "absoluteCapSizeUsd": 750,
+            "openExposureUsd": 2450,
+            "pendingExposureUsd": 0,
+            "remainingExposureUsd": 50,
+            "stockShareRangeBlockReason": null,
+            "stockShareRange": null
+          },
+          "checks": {
+            "equity": true,
+            "available": true,
+            "reservedReceipt": true,
+            "pendingReceipt": true,
+            "withinBudget": true,
+            "zeroBudgetNoOrder": true
+          }
+        },
+        {
+          "variant": "working",
+          "name": "same_asset_concurrent",
+          "kind": "actual_executeTrade_to_preorder_boundary",
+          "inputs": {
+            "positions": [],
+            "orders": [],
+            "requests": [
+              {
+                "symbol": "MARA"
+              },
+              {
+                "symbol": "MARA",
+                "action": "SELL_SHORT"
+              }
+            ]
+          },
+          "plans": [
+            {
+              "symbol": "MARA",
+              "action": "BUY",
+              "sizeUsd": 200.09999999999997,
+              "orderQuantity": 20,
+              "quantityUnit": "shares",
+              "currentEquity": 10000,
+              "accountBalance": 10000,
+              "baseSizeUsd": 210,
+              "requestedSizeUsd": 210,
+              "budgetPrice": 10.004999999999999,
+              "maxPositionSizeUsd": 500,
+              "absoluteCapSizeUsd": 750,
+              "openExposureUsd": 0,
+              "pendingExposureUsd": 0,
+              "remainingExposureUsd": 2500,
+              "stockShareRangeBlockReason": null,
+              "stockShareRange": {
+                "minShares": 2,
+                "maxShares": 20,
+                "reasons": [
+                  "entry_sizing_budget",
+                  "configured_position_maximum",
+                  "config_max_notional"
+                ]
+              }
+            }
+          ],
+          "pendingAtGate": [
+            [
+              "MARA",
+              200.09999999999997
+            ]
+          ],
+          "outcomes": [
+            {
+              "success": false,
+              "reason": "eval_rule_gate",
+              "occupied": null,
+              "maxPositions": null
+            },
+            {
+              "success": false,
+              "reason": "asset_entry_in_progress",
+              "occupied": null,
+              "maxPositions": null
+            }
+          ],
+          "pendingAfter": [],
+          "persistedPositionsAfter": 0,
+          "brokerOrdersAfter": 0
+        },
+        {
+          "variant": "working",
+          "name": "four_distinct_concurrent",
+          "kind": "actual_executeTrade_to_preorder_boundary",
+          "inputs": {
+            "positions": [],
+            "orders": [],
+            "requests": [
+              {
+                "symbol": "MARA"
+              },
+              {
+                "symbol": "RIOT"
+              },
+              {
+                "symbol": "COIN"
+              },
+              {
+                "symbol": "PLTR"
+              }
+            ]
+          },
+          "plans": [
+            {
+              "symbol": "MARA",
+              "action": "BUY",
+              "sizeUsd": 200.09999999999997,
+              "orderQuantity": 20,
+              "quantityUnit": "shares",
+              "currentEquity": 10000,
+              "accountBalance": 10000,
+              "baseSizeUsd": 210,
+              "requestedSizeUsd": 210,
+              "budgetPrice": 10.004999999999999,
+              "maxPositionSizeUsd": 500,
+              "absoluteCapSizeUsd": 750,
+              "openExposureUsd": 0,
+              "pendingExposureUsd": 0,
+              "remainingExposureUsd": 2500,
+              "stockShareRangeBlockReason": null,
+              "stockShareRange": {
+                "minShares": 2,
+                "maxShares": 20,
+                "reasons": [
+                  "entry_sizing_budget",
+                  "configured_position_maximum",
+                  "config_max_notional"
+                ]
+              }
+            },
+            {
+              "symbol": "RIOT",
+              "action": "BUY",
+              "sizeUsd": 200.09999999999997,
+              "orderQuantity": 20,
+              "quantityUnit": "shares",
+              "currentEquity": 10000,
+              "accountBalance": 10000,
+              "baseSizeUsd": 210,
+              "requestedSizeUsd": 210,
+              "budgetPrice": 10.004999999999999,
+              "maxPositionSizeUsd": 500,
+              "absoluteCapSizeUsd": 750,
+              "openExposureUsd": 0,
+              "pendingExposureUsd": 200.09999999999997,
+              "remainingExposureUsd": 2299.9,
+              "stockShareRangeBlockReason": null,
+              "stockShareRange": {
+                "minShares": 2,
+                "maxShares": 20,
+                "reasons": [
+                  "entry_sizing_budget",
+                  "configured_position_maximum",
+                  "config_max_notional"
+                ]
+              }
+            },
+            {
+              "symbol": "COIN",
+              "action": "BUY",
+              "sizeUsd": 200.09999999999997,
+              "orderQuantity": 20,
+              "quantityUnit": "shares",
+              "currentEquity": 10000,
+              "accountBalance": 10000,
+              "baseSizeUsd": 210,
+              "requestedSizeUsd": 210,
+              "budgetPrice": 10.004999999999999,
+              "maxPositionSizeUsd": 500,
+              "absoluteCapSizeUsd": 750,
+              "openExposureUsd": 0,
+              "pendingExposureUsd": 400.19999999999993,
+              "remainingExposureUsd": 2099.8,
+              "stockShareRangeBlockReason": null,
+              "stockShareRange": {
+                "minShares": 2,
+                "maxShares": 20,
+                "reasons": [
+                  "entry_sizing_budget",
+                  "configured_position_maximum",
+                  "config_max_notional"
+                ]
+              }
+            }
+          ],
+          "pendingAtGate": [
+            [
+              "MARA",
+              200.09999999999997
+            ],
+            [
+              "RIOT",
+              200.09999999999997
+            ],
+            [
+              "COIN",
+              200.09999999999997
+            ],
+            [
+              "PLTR",
+              0
+            ]
+          ],
+          "outcomes": [
+            {
+              "success": false,
+              "reason": "eval_rule_gate",
+              "occupied": null,
+              "maxPositions": null
+            },
+            {
+              "success": false,
+              "reason": "eval_rule_gate",
+              "occupied": null,
+              "maxPositions": null
+            },
+            {
+              "success": false,
+              "reason": "eval_rule_gate",
+              "occupied": null,
+              "maxPositions": null
+            },
+            {
+              "success": false,
+              "reason": "max_positions",
+              "occupied": 3,
+              "maxPositions": 3
+            }
+          ],
+          "pendingAfter": [],
+          "persistedPositionsAfter": 0,
+          "brokerOrdersAfter": 0
+        },
+        {
+          "variant": "working",
+          "name": "three_active_then_fourth",
+          "kind": "actual_executeTrade_to_preorder_boundary",
+          "inputs": {
+            "positions": [
+              {
+                "symbol": "TSLA",
+                "size": 200
+              },
+              {
+                "symbol": "NVDA",
+                "size": 200
+              },
+              {
+                "symbol": "COIN",
+                "size": 200
+              }
+            ],
+            "orders": [],
+            "requests": [
+              {
+                "symbol": "MARA"
+              }
+            ]
+          },
+          "plans": [],
+          "pendingAtGate": [
+            [
+              "MARA",
+              0
+            ]
+          ],
+          "outcomes": [
+            {
+              "success": false,
+              "reason": "max_positions",
+              "occupied": 3,
+              "maxPositions": 3
+            }
+          ],
+          "pendingAfter": [],
+          "persistedPositionsAfter": 3,
+          "brokerOrdersAfter": 0
+        },
+        {
+          "variant": "working",
+          "name": "three_unfilled_then_fourth",
+          "kind": "actual_executeTrade_to_preorder_boundary",
+          "inputs": {
+            "positions": [],
+            "orders": [
+              {
+                "symbol": "TSLA",
+                "size": 200
+              },
+              {
+                "symbol": "NVDA",
+                "size": 200
+              },
+              {
+                "symbol": "COIN",
+                "size": 200
+              }
+            ],
+            "requests": [
+              {
+                "symbol": "MARA"
+              }
+            ]
+          },
+          "plans": [
+            {
+              "symbol": "MARA",
+              "action": "BUY",
+              "sizeUsd": 200.09999999999997,
+              "orderQuantity": 20,
+              "quantityUnit": "shares",
+              "currentEquity": 10000,
+              "accountBalance": 9400,
+              "baseSizeUsd": 210,
+              "requestedSizeUsd": 210,
+              "budgetPrice": 10.004999999999999,
+              "maxPositionSizeUsd": 470,
+              "absoluteCapSizeUsd": 750,
+              "openExposureUsd": 600,
+              "pendingExposureUsd": 0,
+              "remainingExposureUsd": 1900,
+              "stockShareRangeBlockReason": null,
+              "stockShareRange": {
+                "minShares": 2,
+                "maxShares": 20,
+                "reasons": [
+                  "entry_sizing_budget",
+                  "configured_position_maximum",
+                  "config_max_notional"
+                ]
+              }
+            }
+          ],
+          "pendingAtGate": [
+            [
+              "MARA",
+              200.09999999999997
+            ]
+          ],
+          "outcomes": [
+            {
+              "success": false,
+              "reason": "eval_rule_gate",
+              "occupied": null,
+              "maxPositions": null
+            }
+          ],
+          "pendingAfter": [],
+          "persistedPositionsAfter": 0,
+          "brokerOrdersAfter": 3
+        },
+        {
+          "variant": "working",
+          "name": "equity_basis_with_existing_short",
+          "kind": "actual_executeTrade_to_preorder_boundary",
+          "inputs": {
+            "positions": [
+              {
+                "symbol": "TSLA",
+                "size": 1000,
+                "direction": "short"
+              }
+            ],
+            "orders": [],
+            "requests": [
+              {
+                "symbol": "MARA"
+              }
+            ]
+          },
+          "plans": [
+            {
+              "symbol": "MARA",
+              "action": "BUY",
+              "sizeUsd": 200.09999999999997,
+              "orderQuantity": 20,
+              "quantityUnit": "shares",
+              "currentEquity": 10000,
+              "accountBalance": 9000,
+              "baseSizeUsd": 210,
+              "requestedSizeUsd": 210,
+              "budgetPrice": 10.004999999999999,
+              "maxPositionSizeUsd": 450,
+              "absoluteCapSizeUsd": 750,
+              "openExposureUsd": 1000,
+              "pendingExposureUsd": 0,
+              "remainingExposureUsd": 1500,
+              "stockShareRangeBlockReason": null,
+              "stockShareRange": {
+                "minShares": 2,
+                "maxShares": 20,
+                "reasons": [
+                  "entry_sizing_budget",
+                  "configured_position_maximum",
+                  "config_max_notional"
+                ]
+              }
+            }
+          ],
+          "pendingAtGate": [
+            [
+              "MARA",
+              200.09999999999997
+            ]
+          ],
+          "outcomes": [
+            {
+              "success": false,
+              "reason": "eval_rule_gate",
+              "occupied": null,
+              "maxPositions": null
+            }
+          ],
+          "pendingAfter": [],
+          "persistedPositionsAfter": 1,
+          "brokerOrdersAfter": 0
+        },
+        {
+          "variant": "working",
+          "name": "acknowledged_unfilled_lifecycle",
+          "kind": "actual_executor_submission_and_reconciliation",
+          "maxPositions": 3,
+          "dispatched": [
+            {
+              "symbol": "TSLA",
+              "amount": 21,
+              "sizeUsd": 210
+            },
+            {
+              "symbol": "NVDA",
+              "amount": 21,
+              "sizeUsd": 210
+            },
+            {
+              "symbol": "COIN",
+              "amount": 21,
+              "sizeUsd": 210
+            },
+            {
+              "symbol": "MARA",
+              "amount": 21,
+              "sizeUsd": 210
+            }
+          ],
+          "steps": [
+            {
+              "symbol": "TSLA",
+              "result": {
+                "success": false,
+                "reason": "broker_order_pending",
+                "traceId": "trace_1796392504572_six0qj",
+                "signalId": "trace_1796392504572_six0qj:signal",
+                "decisionId": "dec_1796392504572_yr77pd",
+                "symbol": "TSLA",
+                "action": "BUY",
+                "positionEffect": "open_long",
+                "brokerId": "alpaca",
+                "accountId": "synthetic-account",
+                "assetClass": "stocks",
+                "executionMode": "live",
+                "timeframe": "1m",
+                "executionRoute": "broker",
+                "executionVenue": "alpaca",
+                "marketDataBrokerId": "alpaca",
+                "pending": true,
+                "orderId": "synthetic-broker-TSLA",
+                "orderAccepted": true,
+                "stateMutationSucceeded": false
+              },
+              "active": 0,
+              "pendingMemory": [],
+              "pendingBroker": 1,
+              "available": 9790
+            },
+            {
+              "symbol": "NVDA",
+              "result": {
+                "success": false,
+                "reason": "broker_order_pending",
+                "traceId": "trace_1796392504583_1j6nb3",
+                "signalId": "trace_1796392504583_1j6nb3:signal",
+                "decisionId": "dec_1796392504583_rp5z8a",
+                "symbol": "NVDA",
+                "action": "BUY",
+                "positionEffect": "open_long",
+                "brokerId": "alpaca",
+                "accountId": "synthetic-account",
+                "assetClass": "stocks",
+                "executionMode": "live",
+                "timeframe": "1m",
+                "executionRoute": "broker",
+                "executionVenue": "alpaca",
+                "marketDataBrokerId": "alpaca",
+                "pending": true,
+                "orderId": "synthetic-broker-NVDA",
+                "orderAccepted": true,
+                "stateMutationSucceeded": false
+              },
+              "active": 0,
+              "pendingMemory": [],
+              "pendingBroker": 2,
+              "available": 9580
+            },
+            {
+              "symbol": "COIN",
+              "result": {
+                "success": false,
+                "reason": "broker_order_pending",
+                "traceId": "trace_1796392504595_wp2wsw",
+                "signalId": "trace_1796392504595_wp2wsw:signal",
+                "decisionId": "dec_1796392504595_4uvj16",
+                "symbol": "COIN",
+                "action": "BUY",
+                "positionEffect": "open_long",
+                "brokerId": "alpaca",
+                "accountId": "synthetic-account",
+                "assetClass": "stocks",
+                "executionMode": "live",
+                "timeframe": "1m",
+                "executionRoute": "broker",
+                "executionVenue": "alpaca",
+                "marketDataBrokerId": "alpaca",
+                "pending": true,
+                "orderId": "synthetic-broker-COIN",
+                "orderAccepted": true,
+                "stateMutationSucceeded": false
+              },
+              "active": 0,
+              "pendingMemory": [],
+              "pendingBroker": 3,
+              "available": 9370
+            },
+            {
+              "symbol": "MARA",
+              "result": {
+                "success": false,
+                "reason": "broker_order_pending",
+                "traceId": "trace_1796392504602_xrhecn",
+                "signalId": "trace_1796392504602_xrhecn:signal",
+                "decisionId": "dec_1796392504602_c1ujvh",
+                "symbol": "MARA",
+                "action": "BUY",
+                "positionEffect": "open_long",
+                "brokerId": "alpaca",
+                "accountId": "synthetic-account",
+                "assetClass": "stocks",
+                "executionMode": "live",
+                "timeframe": "1m",
+                "executionRoute": "broker",
+                "executionVenue": "alpaca",
+                "marketDataBrokerId": "alpaca",
+                "pending": true,
+                "orderId": "synthetic-broker-MARA",
+                "orderAccepted": true,
+                "stateMutationSucceeded": false
+              },
+              "active": 0,
+              "pendingMemory": [],
+              "pendingBroker": 4,
+              "available": 9160
+            }
+          ],
+          "exceedsConfiguredPositionSlots": true,
+          "limitation": "Network transport and pre-order rule result are explicit fixture collaborators; no real broker was contacted."
+        },
+        {
+          "variant": "working",
+          "name": "saved_order_committed_to_committed_BUY",
+          "kind": "actual_saved_order_context_handoff",
+          "writer": "committed",
+          "reader": "committed",
+          "action": "BUY",
+          "savedTopLevelEquity": null,
+          "savedPlanEquity": 10000,
+          "submitted": {
+            "reason": "broker_order_pending",
+            "orderAccepted": true
+          },
+          "reconciliation": [
+            {
+              "success": true,
+              "reason": null,
+              "traceId": "trace_1796392504622_qdtask",
+              "signalId": "trace_1796392504622_qdtask:signal",
+              "decisionId": "dec_1796392504622_xvs4ev",
+              "symbol": "TSLA",
+              "action": "BUY",
+              "positionEffect": "open_long",
+              "brokerId": "alpaca",
+              "accountId": "synthetic-account",
+              "assetClass": "stocks",
+              "executionMode": "live",
+              "timeframe": "1m",
+              "executionRoute": "broker",
+              "executionVenue": "alpaca",
+              "marketDataBrokerId": "alpaca",
+              "orderId": "synthetic-handoff-order",
+              "brokerOrderId": "synthetic-handoff-order",
+              "webhookOrderIdMissing": false,
+              "webhookAcceptedWithoutOrderId": false,
+              "brokerFillConfirmed": true,
+              "brokerFillStatus": "filled",
+              "brokerFlatVerified": false,
+              "orderAccepted": true,
+              "stateMutationSucceeded": true,
+              "price": 10,
+              "amount": 210,
+              "orderQuantity": 21,
+              "quantityUnit": "shares",
+              "stockShareRangeFillViolation": null
+            }
+          ],
+          "activePositions": [
+            {
+              "symbol": "TSLA",
+              "direction": "long",
+              "sizeUsd": 210,
+              "remainingOrderQuantity": 21
+            }
+          ],
+          "orderAfter": {
+            "appliedQuantity": 21,
+            "settled": true,
+            "lastEvidenceIssue": null,
+            "lastEvidenceError": null
+          },
+          "limitation": "Uses the genuinely saved broker-order object and fresh executor instances, not an OS process restart; journal transport is absent and notifications are disabled."
+        },
+        {
+          "variant": "working",
+          "name": "saved_order_working_to_working_BUY",
+          "kind": "actual_saved_order_context_handoff",
+          "writer": "working",
+          "reader": "working",
+          "action": "BUY",
+          "savedTopLevelEquity": 10000,
+          "savedPlanEquity": 10000,
+          "submitted": {
+            "reason": "broker_order_pending",
+            "orderAccepted": true
+          },
+          "reconciliation": [
+            {
+              "success": true,
+              "reason": null,
+              "traceId": "trace_1796392504666_gsrd1i",
+              "signalId": "trace_1796392504666_gsrd1i:signal",
+              "decisionId": "dec_1796392504666_sibb93",
+              "symbol": "TSLA",
+              "action": "BUY",
+              "positionEffect": "open_long",
+              "brokerId": "alpaca",
+              "accountId": "synthetic-account",
+              "assetClass": "stocks",
+              "executionMode": "live",
+              "timeframe": "1m",
+              "executionRoute": "broker",
+              "executionVenue": "alpaca",
+              "marketDataBrokerId": "alpaca",
+              "orderId": "synthetic-handoff-order",
+              "brokerOrderId": "synthetic-handoff-order",
+              "webhookOrderIdMissing": false,
+              "webhookAcceptedWithoutOrderId": false,
+              "brokerFillConfirmed": true,
+              "brokerFillStatus": "filled",
+              "brokerFlatVerified": false,
+              "orderAccepted": true,
+              "stateMutationSucceeded": true,
+              "price": 10,
+              "amount": 210,
+              "orderQuantity": 21,
+              "quantityUnit": "shares",
+              "stockShareRangeFillViolation": null
+            }
+          ],
+          "activePositions": [
+            {
+              "symbol": "TSLA",
+              "direction": "long",
+              "sizeUsd": 210,
+              "remainingOrderQuantity": 21
+            }
+          ],
+          "orderAfter": {
+            "appliedQuantity": 21,
+            "settled": true,
+            "lastEvidenceIssue": null,
+            "lastEvidenceError": null
+          },
+          "limitation": "Uses the genuinely saved broker-order object and fresh executor instances, not an OS process restart; journal transport is absent and notifications are disabled."
+        },
+        {
+          "variant": "working",
+          "name": "saved_order_committed_to_working_BUY",
+          "kind": "actual_saved_order_context_handoff",
+          "writer": "committed",
+          "reader": "working",
+          "action": "BUY",
+          "savedTopLevelEquity": null,
+          "savedPlanEquity": 10000,
+          "submitted": {
+            "reason": "broker_order_pending",
+            "orderAccepted": true
+          },
+          "reconciliation": [
+            {
+              "success": false,
+              "pending": true,
+              "reason": "broker_execution_processing_failed",
+              "error": "Cannot read properties of undefined (reading 'toFixed')",
+              "orderAccepted": true,
+              "stateMutationSucceeded": false
+            }
+          ],
+          "activePositions": [],
+          "orderAfter": {
+            "appliedQuantity": 0,
+            "settled": false,
+            "lastEvidenceIssue": "broker_execution_processing_failed",
+            "lastEvidenceError": "Cannot read properties of undefined (reading 'toFixed')"
+          },
+          "limitation": "Uses the genuinely saved broker-order object and fresh executor instances, not an OS process restart; journal transport is absent and notifications are disabled."
+        },
+        {
+          "variant": "working",
+          "name": "saved_order_working_to_committed_BUY",
+          "kind": "actual_saved_order_context_handoff",
+          "writer": "working",
+          "reader": "committed",
+          "action": "BUY",
+          "savedTopLevelEquity": 10000,
+          "savedPlanEquity": 10000,
+          "submitted": {
+            "reason": "broker_order_pending",
+            "orderAccepted": true
+          },
+          "reconciliation": [
+            {
+              "success": true,
+              "reason": null,
+              "traceId": "trace_1796392504722_81niw4",
+              "signalId": "trace_1796392504722_81niw4:signal",
+              "decisionId": "dec_1796392504722_a1fo3r",
+              "symbol": "TSLA",
+              "action": "BUY",
+              "positionEffect": "open_long",
+              "brokerId": "alpaca",
+              "accountId": "synthetic-account",
+              "assetClass": "stocks",
+              "executionMode": "live",
+              "timeframe": "1m",
+              "executionRoute": "broker",
+              "executionVenue": "alpaca",
+              "marketDataBrokerId": "alpaca",
+              "orderId": "synthetic-handoff-order",
+              "brokerOrderId": "synthetic-handoff-order",
+              "webhookOrderIdMissing": false,
+              "webhookAcceptedWithoutOrderId": false,
+              "brokerFillConfirmed": true,
+              "brokerFillStatus": "filled",
+              "brokerFlatVerified": false,
+              "orderAccepted": true,
+              "stateMutationSucceeded": true,
+              "price": 10,
+              "amount": 210,
+              "orderQuantity": 21,
+              "quantityUnit": "shares",
+              "stockShareRangeFillViolation": null
+            }
+          ],
+          "activePositions": [
+            {
+              "symbol": "TSLA",
+              "direction": "long",
+              "sizeUsd": 210,
+              "remainingOrderQuantity": 21
+            }
+          ],
+          "orderAfter": {
+            "appliedQuantity": 21,
+            "settled": true,
+            "lastEvidenceIssue": null,
+            "lastEvidenceError": null
+          },
+          "limitation": "Uses the genuinely saved broker-order object and fresh executor instances, not an OS process restart; journal transport is absent and notifications are disabled."
+        },
+        {
+          "variant": "working",
+          "name": "saved_order_committed_to_committed_SELL_SHORT",
+          "kind": "actual_saved_order_context_handoff",
+          "writer": "committed",
+          "reader": "committed",
+          "action": "SELL_SHORT",
+          "savedTopLevelEquity": null,
+          "savedPlanEquity": 10000,
+          "submitted": {
+            "reason": "broker_order_pending",
+            "orderAccepted": true
+          },
+          "reconciliation": [
+            {
+              "success": true,
+              "reason": null,
+              "traceId": "trace_1796392504738_7gm4wf",
+              "signalId": "trace_1796392504738_7gm4wf:signal",
+              "decisionId": "dec_1796392504738_q3f0j5",
+              "symbol": "TSLA",
+              "action": "SELL_SHORT",
+              "positionEffect": "open_short",
+              "brokerId": "alpaca",
+              "accountId": "synthetic-account",
+              "assetClass": "stocks",
+              "executionMode": "live",
+              "timeframe": "1m",
+              "executionRoute": "broker",
+              "executionVenue": "alpaca",
+              "marketDataBrokerId": "alpaca",
+              "orderId": "synthetic-handoff-order",
+              "brokerOrderId": "synthetic-handoff-order",
+              "webhookOrderIdMissing": false,
+              "webhookAcceptedWithoutOrderId": false,
+              "brokerFillConfirmed": true,
+              "brokerFillStatus": "filled",
+              "brokerFlatVerified": false,
+              "orderAccepted": true,
+              "stateMutationSucceeded": true,
+              "price": 10,
+              "amount": 210,
+              "orderQuantity": 21,
+              "quantityUnit": "shares",
+              "stockShareRangeFillViolation": null
+            }
+          ],
+          "activePositions": [
+            {
+              "symbol": "TSLA",
+              "direction": "short",
+              "sizeUsd": 210,
+              "remainingOrderQuantity": 21
+            }
+          ],
+          "orderAfter": {
+            "appliedQuantity": 21,
+            "settled": true,
+            "lastEvidenceIssue": null,
+            "lastEvidenceError": null
+          },
+          "limitation": "Uses the genuinely saved broker-order object and fresh executor instances, not an OS process restart; journal transport is absent and notifications are disabled."
+        },
+        {
+          "variant": "working",
+          "name": "saved_order_working_to_working_SELL_SHORT",
+          "kind": "actual_saved_order_context_handoff",
+          "writer": "working",
+          "reader": "working",
+          "action": "SELL_SHORT",
+          "savedTopLevelEquity": 10000,
+          "savedPlanEquity": 10000,
+          "submitted": {
+            "reason": "broker_order_pending",
+            "orderAccepted": true
+          },
+          "reconciliation": [
+            {
+              "success": true,
+              "reason": null,
+              "traceId": "trace_1796392504757_0dnjgw",
+              "signalId": "trace_1796392504757_0dnjgw:signal",
+              "decisionId": "dec_1796392504757_jejsxh",
+              "symbol": "TSLA",
+              "action": "SELL_SHORT",
+              "positionEffect": "open_short",
+              "brokerId": "alpaca",
+              "accountId": "synthetic-account",
+              "assetClass": "stocks",
+              "executionMode": "live",
+              "timeframe": "1m",
+              "executionRoute": "broker",
+              "executionVenue": "alpaca",
+              "marketDataBrokerId": "alpaca",
+              "orderId": "synthetic-handoff-order",
+              "brokerOrderId": "synthetic-handoff-order",
+              "webhookOrderIdMissing": false,
+              "webhookAcceptedWithoutOrderId": false,
+              "brokerFillConfirmed": true,
+              "brokerFillStatus": "filled",
+              "brokerFlatVerified": false,
+              "orderAccepted": true,
+              "stateMutationSucceeded": true,
+              "price": 10,
+              "amount": 210,
+              "orderQuantity": 21,
+              "quantityUnit": "shares",
+              "stockShareRangeFillViolation": null
+            }
+          ],
+          "activePositions": [
+            {
+              "symbol": "TSLA",
+              "direction": "short",
+              "sizeUsd": 210,
+              "remainingOrderQuantity": 21
+            }
+          ],
+          "orderAfter": {
+            "appliedQuantity": 21,
+            "settled": true,
+            "lastEvidenceIssue": null,
+            "lastEvidenceError": null
+          },
+          "limitation": "Uses the genuinely saved broker-order object and fresh executor instances, not an OS process restart; journal transport is absent and notifications are disabled."
+        },
+        {
+          "variant": "working",
+          "name": "saved_order_committed_to_working_SELL_SHORT",
+          "kind": "actual_saved_order_context_handoff",
+          "writer": "committed",
+          "reader": "working",
+          "action": "SELL_SHORT",
+          "savedTopLevelEquity": null,
+          "savedPlanEquity": 10000,
+          "submitted": {
+            "reason": "broker_order_pending",
+            "orderAccepted": true
+          },
+          "reconciliation": [
+            {
+              "success": false,
+              "pending": true,
+              "reason": "broker_execution_processing_failed",
+              "error": "Cannot read properties of undefined (reading 'toFixed')",
+              "orderAccepted": true,
+              "stateMutationSucceeded": false
+            }
+          ],
+          "activePositions": [],
+          "orderAfter": {
+            "appliedQuantity": 0,
+            "settled": false,
+            "lastEvidenceIssue": "broker_execution_processing_failed",
+            "lastEvidenceError": "Cannot read properties of undefined (reading 'toFixed')"
+          },
+          "limitation": "Uses the genuinely saved broker-order object and fresh executor instances, not an OS process restart; journal transport is absent and notifications are disabled."
+        },
+        {
+          "variant": "working",
+          "name": "saved_order_working_to_committed_SELL_SHORT",
+          "kind": "actual_saved_order_context_handoff",
+          "writer": "working",
+          "reader": "committed",
+          "action": "SELL_SHORT",
+          "savedTopLevelEquity": 10000,
+          "savedPlanEquity": 10000,
+          "submitted": {
+            "reason": "broker_order_pending",
+            "orderAccepted": true
+          },
+          "reconciliation": [
+            {
+              "success": true,
+              "reason": null,
+              "traceId": "trace_1796392504789_byrd2r",
+              "signalId": "trace_1796392504789_byrd2r:signal",
+              "decisionId": "dec_1796392504789_wsi7o5",
+              "symbol": "TSLA",
+              "action": "SELL_SHORT",
+              "positionEffect": "open_short",
+              "brokerId": "alpaca",
+              "accountId": "synthetic-account",
+              "assetClass": "stocks",
+              "executionMode": "live",
+              "timeframe": "1m",
+              "executionRoute": "broker",
+              "executionVenue": "alpaca",
+              "marketDataBrokerId": "alpaca",
+              "orderId": "synthetic-handoff-order",
+              "brokerOrderId": "synthetic-handoff-order",
+              "webhookOrderIdMissing": false,
+              "webhookAcceptedWithoutOrderId": false,
+              "brokerFillConfirmed": true,
+              "brokerFillStatus": "filled",
+              "brokerFlatVerified": false,
+              "orderAccepted": true,
+              "stateMutationSucceeded": true,
+              "price": 10,
+              "amount": 210,
+              "orderQuantity": 21,
+              "quantityUnit": "shares",
+              "stockShareRangeFillViolation": null
+            }
+          ],
+          "activePositions": [
+            {
+              "symbol": "TSLA",
+              "direction": "short",
+              "sizeUsd": 210,
+              "remainingOrderQuantity": 21
+            }
+          ],
+          "orderAfter": {
+            "appliedQuantity": 21,
+            "settled": true,
+            "lastEvidenceIssue": null,
+            "lastEvidenceError": null
+          },
+          "limitation": "Uses the genuinely saved broker-order object and fresh executor instances, not an OS process restart; journal transport is absent and notifications are disabled."
+        }
+      ]
+    }
+  ]
+}
